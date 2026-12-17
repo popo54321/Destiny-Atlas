@@ -13,11 +13,6 @@ const EN: PlannedWords = {
       note: 'What a dream means, and its lucky numbers',
       about: 'Pick a dream from a list or type what you saw, and read what it means in the Thai, Chinese and Western traditions, side by side. Each tradition also gives the lucky numbers it links to that dream.',
     },
-    signs: {
-      name: 'Signs and everyday beliefs',
-      note: 'Twitching eyes, a calling house lizard, and things not to do',
-      about: 'What an eye twitching means, by which eye and the time of day; a house lizard calling; birds, black cats and other signs. Then the everyday dos and don’ts, such as no haircut on a Wednesday and no cutting nails at night, across several cultures.',
-    },
     names: {
       name: 'Lucky names and numbers',
       note: 'Check a name, a phone number or a car plate',
