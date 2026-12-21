@@ -1,15 +1,16 @@
 // The Holy Moo cow: a round, friendly cartoon cow with a small gold halo, drawn
-// by hand as inline SVG (no image files). One body, three poses:
+// by hand as inline SVG (no image files). One body, five poses:
 //   greet     waving hello (home, loading, empty pages)
 //   bracelet  showing off a beaded bracelet (the charms section, to come)
 //   wai       hooves joined in a ไหว้ (the places to pray section, to come)
 //   dream     a thought cloud with a moon and stars (the dream meanings section)
+//   lizard    a little house lizard on its raised hoof (the signs section, ลางบอกเหตุ)
 // CowFace is the head alone, for the header; public/favicon.svg and the app
 // icons are drawn from the same shapes (scripts/make-icons.ts).
 import type { ReactNode } from 'react'
 import { COW } from './colours.ts'
 
-export type CowPose = 'greet' | 'bracelet' | 'wai' | 'dream'
+export type CowPose = 'greet' | 'bracelet' | 'wai' | 'dream' | 'lizard'
 
 const stroke = { stroke: COW.line, strokeWidth: 3, strokeLinejoin: 'round', strokeLinecap: 'round' } as const
 
@@ -94,6 +95,25 @@ function Bracelet() {
   )
 }
 
+/** A little green house lizard (จิ้งจก) climbing up the raised arm, its tail curling down. */
+function Lizard() {
+  const leg = { fill: 'none', stroke: COW.line, strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round' } as const
+  return (
+    <g transform="translate(176 104) rotate(18)">
+      <path d="M0 12 Q2 26 -8 32 Q-16 36 -14 28" fill="none" stroke={COW.line} strokeWidth="7" strokeLinecap="round" />
+      <path d="M0 12 Q2 26 -8 32 Q-16 36 -14 28" fill="none" stroke={COW.leafLight} strokeWidth="4" strokeLinecap="round" />
+      <path d="M-5 -6 L-12 -10 L-14 -6" {...leg} />
+      <path d="M5 -6 L12 -10 L14 -6" {...leg} />
+      <path d="M-5 8 L-12 12 L-14 9" {...leg} />
+      <path d="M5 8 L12 12 L14 9" {...leg} />
+      <ellipse cx="0" cy="1" rx="7.5" ry="13" fill={COW.leafLight} stroke={COW.line} strokeWidth="2" />
+      <ellipse cx="0" cy="-16" rx="7" ry="7.5" fill={COW.leafLight} stroke={COW.line} strokeWidth="2" />
+      <circle cx="-3" cy="-18" r="1.6" fill={COW.patch} />
+      <circle cx="3" cy="-18" r="1.6" fill={COW.patch} />
+    </g>
+  )
+}
+
 /** Little gold sparkles around a pose. */
 function Sparkle({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   return <path d={`M${x} ${y - 8 * s} L${x + 2.5 * s} ${y - 2.5 * s} L${x + 8 * s} ${y} L${x + 2.5 * s} ${y + 2.5 * s} L${x} ${y + 8 * s} L${x - 2.5 * s} ${y + 2.5 * s} L${x - 8 * s} ${y} L${x - 2.5 * s} ${y - 2.5 * s} Z`} fill={COW.halo} />
@@ -130,6 +150,16 @@ const POSES: Record<CowPose, { behind?: ReactNode; front: ReactNode }> = {
         <Arm x={162} y={132} angle={20} />
         <Bracelet />
         <Sparkle x={186} y={110} s={0.9} />
+      </>
+    ),
+  },
+  lizard: {
+    front: (
+      <>
+        <Arm x={56} y={178} angle={200} />
+        <Arm x={162} y={134} angle={30} />
+        <Lizard />
+        <Sparkle x={38} y={138} s={0.8} />
       </>
     ),
   },
@@ -190,6 +220,7 @@ export const CowGreeting = (props: Omit<CowProps, 'pose'>) => <Cow {...props} po
 export const CowBracelet = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="bracelet" />
 export const CowWai = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="wai" />
 export const CowDream = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="dream" />
+export const CowLizard = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="lizard" />
 
 /** The head and halo alone, for the header (the same drawing as the app icon). */
 export function CowFace({ size = 48, title, className }: Omit<CowProps, 'pose'>) {

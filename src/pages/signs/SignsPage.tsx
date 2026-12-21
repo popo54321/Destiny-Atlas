@@ -1,0 +1,251 @@
+// Signs and everyday beliefs (ลางบอกเหตุ, ROADMAP J5): everyday omens and the
+// everyday don'ts, what each tradition says, and the ways people undo a bad sign.
+// The topic is the main way in; the tradition is a second filter. The data is in
+// src/sections/signs/data.ts.
+import { useState } from 'react'
+import { pick, useLang } from '../../i18n/lang.ts'
+import { useWords } from '../../core/text/t.ts'
+import { usePageArt } from '../../systems/pageTheme.ts'
+import { SIGNS, UNDO_WAYS } from '../../sections/signs/data.ts'
+import { SIGN_TOPICS, TRADITIONS, type Sign, type SignReading, type SignTable, type SignTopic, type Tradition } from '../../sections/signs/types.ts'
+import type { Both } from '../../sections/content.types.ts'
+import { Part, Picker, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
+import { filterSigns, orderedReadings, signTraditions, topicCounts } from './filters.ts'
+import { SIGNS_WORDS } from './words.ts'
+import './signs.css'
+
+/** An icon per topic, on the topic buttons. */
+const TOPIC_ICON: Record<SignTopic, string> = { body: '👁️', animals: '🦎', home: '🪞', taboos: '🚫' }
+
+function useText() {
+  const [lang] = useLang()
+  return (b: Both) => pick(b, lang)
+}
+
+/** The short tag for a reading's tone; a don't that is bad says "bad luck if you do it". */
+function toneLabel(r: SignReading, topic: SignTopic, w: ReturnType<typeof useWords<typeof SIGNS_WORDS.en>>): string {
+  return topic === 'taboos' && r.tone === 'bad' ? w.taboo : w.tone[r.tone]
+}
+
+function Reading({ r, topic }: { r: SignReading; topic: SignTopic }) {
+  const w = useWords(SIGNS_WORDS)
+  const t = useText()
+  return (
+    <li className={`sign-reading tone-${r.tone}`}>
+      <div className="sign-reading-head">
+        <strong>
+          {w.traditions[r.tradition]}
+          {r.where && <span className="muted"> · {t(r.where)}</span>}
+        </strong>
+        <span className={`sign-tone small tone-${r.tone}`}>{toneLabel(r, topic, w)}</span>
+      </div>
+      <p>{t(r.meaning)}</p>
+    </li>
+  )
+}
+
+function Table({ table }: { table: SignTable }) {
+  const w = useWords(SIGNS_WORDS)
+  const t = useText()
+  return (
+    <Part title={`${t(table.title)} (${w.traditions[table.tradition]})`}>
+      <div className="sign-table-wrap">
+        <table className="sign-table" role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">{t(table.rowLabel)}</th>
+              {table.columns.map((c) => (
+                <th key={c.en} scope="col" role="columnheader">
+                  {t(c)}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            {table.rows.map((row) => (
+              <tr key={row.label.en} role="row">
+                <th scope="row" role="rowheader">{t(row.label)}</th>
+                {row.cells.map((c, i) => (
+                  <td key={i} role="cell" data-label={table.columns[i] ? t(table.columns[i]) : undefined}>
+                    {t(c)}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </Part>
+  )
+}
+
+function SignDetail({ s, first, onBack }: { s: Sign; first: Tradition | null; onBack: () => void }) {
+  const [lang] = useLang()
+  const w = useWords(SIGNS_WORDS)
+  const t = useText()
+  const other = lang === 'th' ? s.names.en : s.names.th
+  const local = s.names.local?.map((n) => n.text) ?? []
+  return (
+    <ShelfDetail title={t(s.names)} sub={`${w.topic[s.topic]} · ${[other, ...local].join(' · ')}`} onBack={onBack}>
+      <Part title={w.whatTheySay}>
+        <ul className="sign-readings">
+          {orderedReadings(s, first).map((r, i) => (
+            <Reading key={i} r={r} topic={s.topic} />
+          ))}
+        </ul>
+        <p className="small muted">{w.beliefNote}</p>
+      </Part>
+      {s.tables?.map((tb) => <Table key={tb.title.en} table={tb} />)}
+      {s.undo && s.undo.length > 0 && (
+        <Part title={w.undo}>
+          <ul>
+            {s.undo.map((u) => (
+              <li key={u.text.en}>
+                <strong>{w.traditions[u.tradition]}:</strong> {t(u.text)}
+              </li>
+            ))}
+          </ul>
+        </Part>
+      )}
+      {s.known && (
+        <Part title={w.known} tone="care">
+          <p>{t(s.known)}</p>
+        </Part>
+      )}
+      <Sources sources={s.sources} />
+    </ShelfDetail>
+  )
+}
+
+/** The ways to undo bad luck, tradition by tradition. */
+function UndoWays({ tradition }: { tradition: Tradition | null }) {
+  const w = useWords(SIGNS_WORDS)
+  const t = useText()
+  const ways = UNDO_WAYS.filter((u) => !tradition || u.tradition === tradition)
+  return (
+    <>
+      <p>{w.undoIntro}</p>
+      {TRADITIONS.map((tr) => {
+        const own = ways.filter((u) => u.tradition === tr)
+        if (!own.length) return null
+        return (
+          <section key={tr} className="sign-undo-group">
+            <h3>{w.traditions[tr]}</h3>
+            {own.map((u) => (
+              <article key={u.id} className="shelf-part card sign-undo">
+                <h4>{t(u.names)}</h4>
+                {u.names.local && <p className="small muted">{u.names.local.map((n) => n.text).join(' · ')}</p>}
+                <p>{t(u.what)}</p>
+                {u.how.length > 0 && (
+                  <>
+                    <p className="small">
+                      <strong>{w.howItIsDone}</strong>
+                    </p>
+                    <ul>
+                      {u.how.map((h) => (
+                        <li key={h.en}>{t(h)}</li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+                <ul className="small sign-undo-sources">
+                  {u.sources.map((src) => (
+                    <li key={src.title}>
+                      {src.url ? (
+                        <a href={src.url} target="_blank" rel="noreferrer">
+                          {src.title}
+                        </a>
+                      ) : (
+                        src.title
+                      )}
+                      {src.by && `, ${src.by}`}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </section>
+        )
+      })}
+    </>
+  )
+}
+
+export default function SignsPage() {
+  usePageArt(null)
+  const w = useWords(SIGNS_WORDS)
+  const t = useText()
+  const [shelf, setShelf] = useState<'signs' | 'undoWays'>('signs')
+  const [topic, setTopic] = useState<SignTopic | null>(null)
+  const [tradition, setTradition] = useState<Tradition | null>(null)
+  const [open, setOpen] = useState<string | null>(null)
+  const show = (id: string | null) => {
+    setOpen(id)
+    window.scrollTo({ top: 0 })
+  }
+  const sign = open ? SIGNS.find((s) => s.id === open) : undefined
+  if (sign)
+    return (
+      <div className="shelf-page signs-page">
+        <SignDetail s={sign} first={tradition} onBack={() => show(null)} />
+      </div>
+    )
+
+  const signs = filterSigns(SIGNS, topic, tradition)
+  const counts = topicCounts(SIGNS, tradition)
+  const picker = <Picker label={w.tradition} options={signTraditions(SIGNS).map((id) => ({ id, label: w.traditions[id] }))} value={tradition} onChange={setTradition} />
+  return (
+    <div className="shelf-page signs-page">
+      <ShelfIntro pose="lizard" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+        <p>{w.intro}</p>
+      </ShelfIntro>
+      <div className="shelf-switch" role="group" aria-label={w.title}>
+        {(['signs', 'undoWays'] as const).map((s) => (
+          <button key={s} className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
+            {w[s]}
+          </button>
+        ))}
+      </div>
+      {shelf === 'undoWays' ? (
+        <>
+          <div className="shelf-filters">{picker}</div>
+          <UndoWays tradition={tradition} />
+        </>
+      ) : (
+        <>
+          <Topics
+            id="signs-topics-title"
+            title={w.topicsTitle}
+            options={SIGN_TOPICS.map((id) => ({ id, icon: TOPIC_ICON[id], label: w.topic[id], count: counts[id], countLabel: w.count(counts[id]) }))}
+            value={topic}
+            onChange={setTopic}
+          />
+          {topic && (
+            <p className="sign-chosen">
+              <strong>
+                {TOPIC_ICON[topic]} {w.topic[topic]}
+              </strong>{' '}
+              <span className="muted">{w.topicNote[topic]}</span>
+            </p>
+          )}
+          <div className="shelf-filters">{picker}</div>
+          <ShelfList pose="lizard" total={SIGNS.length} shown={signs.length} onReset={() => { setTopic(null); setTradition(null) }}>
+            {signs.map((s) => {
+              const readings = orderedReadings(s, tradition)
+              return (
+                <ShelfCard
+                  key={s.id}
+                  title={t(s.names)}
+                  sub={w.topic[s.topic]}
+                  text={t(readings[0].meaning)}
+                  tags={[...new Set(readings.map((r) => `${w.traditions[r.tradition]}: ${toneLabel(r, s.topic, w)}`))]}
+                  onOpen={() => show(s.id)}
+                />
+              )
+            })}
+          </ShelfList>
+        </>
+      )}
+    </div>
+  )
+}

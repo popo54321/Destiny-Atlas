@@ -1,0 +1,33 @@
+// The shape of the words in words.ts and words.th.ts, as a type only, so the two files
+// need not import each other.
+import type { SignTone, SignTopic, Tradition } from '../../sections/signs/types.ts'
+
+export interface SignsWords {
+  title: string
+  intro: string
+  notice: string
+  cowAlt: string
+  /** The switch between the signs and the ways to undo bad luck. */
+  signs: string
+  undoWays: string
+  topicsTitle: string
+  topic: Record<SignTopic, string>
+  /** One line under each topic: what it covers. */
+  topicNote: Record<SignTopic, string>
+  /** "12 signs" on a topic button. */
+  count: (n: number) => string
+  tradition: string
+  traditions: Record<Tradition, string>
+  /** The tone of a reading, as a short tag. */
+  tone: Record<SignTone, string>
+  /** The tone of a don't: "bad luck if you do it" rather than "a warning". */
+  taboo: string
+  whatTheySay: string
+  undo: string
+  known: string
+  /** Under the readings: these are beliefs, nothing is foretold. */
+  beliefNote: string
+  /** The intro of the ways to undo bad luck. */
+  undoIntro: string
+  howItIsDone: string
+}
