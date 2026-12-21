@@ -3,6 +3,7 @@ import type { AppWords } from './words.types.ts'
 
 export const TH: AppWords = {
   backHome: 'Holy Moo: กลับหน้าแรก',
+  toTop: 'กลับขึ้นด้านบน',
   tagline: 'รวมทุกเรื่องมู จากทั่วโลก',
   testVersion: 'เวอร์ชันทดลอง',
   loading: 'กำลังโหลด…',
