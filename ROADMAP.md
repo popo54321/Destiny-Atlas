@@ -17,9 +17,9 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | Job | What | Where | Needs first | Status |
 |---|---|---|---|---|
 | J16 | Redesign: choose what to see (an art, a culture, a family or all), for the whole app | `main` | Nothing | Done (#154) |
-| J17 | Redesign: bottom bar and slim header | `main` | J16 (done) | Open |
-| J18 | Redesign: Today and Year ahead, answer first | `main` | J16 (done) | Open |
-| J19 | Redesign: Calendar month grid with traditional dates | `main` | J16 (done) | Open |
+| J17 | Redesign: bottom bar and slim header | `main` | J16 (done) | Taken, 21 December 2026 |
+| J18 | Redesign: Today and Year ahead, answer first | `main` | J16 (done) | Taken, 21 December 2026 |
+| J19 | Redesign: Calendar month grid with traditional dates | `main` | J16 (done) | Taken, 21 December 2026 |
 | J20 | Redesign: the other pages, your choice and answer first | `main` | J17 and J18 | Waiting for J17 and J18 |
 | J21 | Redesign: a computer layout of its own | `main` | J17 | Waiting for J17 |
 | J1 | Charms: stones and gems | `main` | Po's yes on the first list of stones (given 17 December 2026: all 34) | Done (#149) |
@@ -141,7 +141,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 21 December 2026, Po's follow-up: J16 is now a choice at any level (one art, a culture, a family or all), the combined verdict shows only when "Combine the arts" is on, and J21 adds a computer layout of its own (#153).
 - 21 December 2026, Po: the redesign goes first. J16–J21 are at the top of the board, and J2, J9, J10 and J11 wait until the redesign is done (#153).
 - 21 December 2026: J16 done (#154). A "What to see" button in the header picks everything, a family, a culture or one art, and every page shows only that. The combined verdict shows only when "Combine the arts" is on. Thai readers start on Thai; English readers are asked once. On a phone, Today for a Thai reader went from about 25 screens to 7, Year ahead from 28 to 5, Compatibility from 9 to 2 (HANDOVER "What to see").
-- Left: 9 of 21 jobs. Can start now: J17, J18, J19. Waiting: J20 for J17 and J18; J21 for J17; J2, J9, J10 and J11 for the redesign. Waiting: J17, J18 and J19 for J16; J20 for J17 and J18; J21 for J17; J2, J9, J10 and J11 for the redesign.
+- 21 December 2026, Po: the rest of the jobs run in one Claude Duet task, several at a time where they don't overlap. J17, J18 and J19 are taken together; the J2 claim in #151 is left open until J2 starts.
+- Left: 9 of 21 jobs. Taken: J17, J18, J19. Waiting: J20 for J17 and J18; J21 for J17; J2, J9, J10 and J11 for the redesign.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.
