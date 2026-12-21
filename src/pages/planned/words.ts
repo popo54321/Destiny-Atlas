@@ -8,11 +8,6 @@ const EN: PlannedWords = {
   willHold: 'What it will hold',
   cowAlt: 'The cow, waving from a page still to be built',
   sections: {
-    signs: {
-      name: 'Signs and everyday beliefs',
-      note: 'Twitching eyes, a calling house lizard, and things not to do',
-      about: 'What an eye twitching means, by which eye and the time of day; a house lizard calling; birds, black cats and other signs. Then the everyday dos and don’ts, such as no haircut on a Wednesday and no cutting nails at night, across several cultures.',
-    },
     house: {
       name: 'Home',
       note: 'A feng shui compass, moving day, and where to put things',

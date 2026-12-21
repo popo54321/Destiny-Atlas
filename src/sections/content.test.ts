@@ -1,12 +1,15 @@
-// The data of the list sections (charms, places to pray, dream meanings): every entry is
+// The data of the list sections (charms, places to pray, dream meanings, signs): every entry is
 // written in both languages and names its sources.
 import { describe, expect, it } from 'vitest'
 import { CHARM_RECIPES, STONES } from './charms/data.ts'
+import { CHARM_WISHES, STONE_COLOURS } from './charms/types.ts'
 import { PLACES } from './pray/data.ts'
 import { PRAY_WISHES } from './pray/types.ts'
 import { DREAMS, DREAM_TIMING } from './dreams/data.ts'
 import { DREAM_THEMES } from './dreams/types.ts'
 import { MILLER, ZHOU } from './dreams/sources.ts'
+import { SIGNS, UNDO_WAYS } from './signs/data.ts'
+import { SIGN_TOPICS, TRADITIONS } from './signs/types.ts'
 import type { Entry } from './content.types.ts'
 
 const THAI = /[฀-๿]/
@@ -15,6 +18,8 @@ const ENTRIES: [string, readonly Entry[]][] = [
   ['charm recipes', CHARM_RECIPES],
   ['places', PLACES],
   ['dreams', DREAMS],
+  ['signs', SIGNS],
+  ['ways to undo bad luck', UNDO_WAYS],
 ]
 
 /** Every { en, th } pair inside a value. */
@@ -51,6 +56,25 @@ describe('list section data', () => {
     for (const r of CHARM_RECIPES) for (const x of r.stones) expect(STONES.map((s) => s.id), r.id).toContain(x.stone)
   })
 
+  it('fills the stones: every one with a belief, care, cleansing and a linked source', () => {
+    expect(STONES.length).toBeGreaterThanOrEqual(34)
+    for (const s of STONES) {
+      expect(s.colours.length, s.id).toBeGreaterThan(0)
+      for (const c of s.colours) expect(STONE_COLOURS, s.id).toContain(c)
+      expect(s.wishes.length, s.id).toBeGreaterThan(0)
+      expect(new Set(s.wishes).size, s.id).toBe(s.wishes.length)
+      expect(s.saidToHelp.en, s.id).toMatch(/no scientific proof/i)
+      expect(s.whatItIs, s.id).toBeTruthy()
+      expect(s.wear.length, s.id).toBeGreaterThan(0)
+      expect(s.care.length, s.id).toBeGreaterThan(0)
+      expect(s.cleanse?.length, s.id).toBeGreaterThan(0)
+      expect(s.sources.some((x) => x.url?.startsWith('https://')), s.id).toBe(true)
+      const keys = s.sources.map((x) => x.title + (x.by ?? ''))
+      expect(new Set(keys).size, s.id).toBe(keys.length)
+    }
+    for (const w of CHARM_WISHES) expect(STONES.filter((s) => s.wishes.includes(w)).length, w).toBeGreaterThanOrEqual(2)
+  })
+
   it('puts every place on the map', () => {
     for (const p of PLACES) {
       if (!p.at) continue
@@ -78,6 +102,31 @@ describe('list section data', () => {
       if (p.address) expect(p.address, p.id).not.toMatch(/unknown/i)
     }
     for (const w of PRAY_WISHES) expect(PLACES.filter((p) => p.askFor.includes(w)).length, w).toBeGreaterThanOrEqual(3)
+  })
+
+  it('fills the signs: every topic, readings from several traditions, a source with a link', () => {
+    expect(SIGNS.length).toBeGreaterThanOrEqual(30)
+    for (const t of SIGN_TOPICS) expect(SIGNS.filter((s) => s.topic === t).length, t).toBeGreaterThanOrEqual(5)
+    for (const s of SIGNS) {
+      expect(s.readings.length, s.id).toBeGreaterThan(0)
+      expect(s.sources.some((x) => x.url?.startsWith('https://')), s.id).toBe(true)
+      expect(s.names.th, s.id).toMatch(THAI)
+      for (const tb of s.tables ?? []) for (const r of tb.rows) expect(r.cells.length, `${s.id}: ${r.label.en}`).toBe(tb.columns.length)
+    }
+    // Most signs are read by more than one tradition, side by side.
+    expect(SIGNS.filter((s) => new Set(s.readings.map((r) => r.tradition)).size > 1).length).toBeGreaterThanOrEqual(SIGNS.length / 2)
+    // Every tradition reads at least three signs, and Thai the most.
+    const by = (t: string) => SIGNS.filter((s) => s.readings.some((r) => r.tradition === t)).length
+    for (const t of TRADITIONS) expect(by(t), t).toBeGreaterThanOrEqual(3)
+    expect(Math.max(...TRADITIONS.map(by))).toBe(by('thai'))
+  })
+
+  it('gives ways to undo bad luck for every tradition, each with steps and a linked source', () => {
+    for (const t of TRADITIONS) expect(UNDO_WAYS.some((u) => u.tradition === t), t).toBe(true)
+    for (const u of UNDO_WAYS) {
+      expect(u.how.length, u.id).toBeGreaterThan(0)
+      expect(u.sources.some((x) => x.url?.startsWith('https://')), u.id).toBe(true)
+    }
   })
 })
 

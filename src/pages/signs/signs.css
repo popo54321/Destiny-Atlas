@@ -1,0 +1,32 @@
+/* Signs and everyday beliefs: the readings with their tone tags, the tables, and the ways to undo bad luck. */
+.sign-chosen { padding: 0.5rem 0.8rem; border-left: 4px solid var(--accent); background: var(--card); border-radius: 8px; }
+.signs-page .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+.sign-readings { display: grid; gap: 0.5rem; padding: 0; list-style: none; }
+.sign-reading { padding: 0.45rem 0.7rem; border-left: 4px solid var(--moo-pink-mid); border-radius: 8px; background: var(--card); }
+.sign-reading.tone-good { border-left-color: #3f9a5c; }
+.sign-reading.tone-bad { border-left-color: #c4677e; }
+.sign-reading.tone-mixed { border-left-color: var(--moo-gold); }
+.sign-reading p { margin: 0.2rem 0 0; }
+.sign-reading-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.3rem 0.6rem; }
+.sign-tone { padding: 0.05rem 0.55rem; border-radius: 999px; background: var(--moo-gold-soft); color: #5a4100; }
+.sign-tone.tone-good { background: var(--moo-green-soft); color: #1f5a37; }
+.sign-tone.tone-bad { background: #fde3ea; color: #8a2f47; }
+.sign-tone.tone-neutral { background: #eee8e8; color: #4a3838; }
+.sign-table-wrap { overflow-x: auto; }
+.sign-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.sign-table th, .sign-table td { padding: 0.3rem 0.45rem; border-bottom: 1px solid var(--moo-pink-mid); text-align: left; vertical-align: top; overflow-wrap: break-word; }
+.sign-table thead th { font-weight: 600; }
+.sign-table tbody th { font-weight: 500; white-space: nowrap; }
+/* Narrow phones: each row becomes a small card, with the column name before each cell. */
+@media (max-width: 560px) {
+  .sign-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .sign-table, .sign-table tbody, .sign-table tr, .sign-table th, .sign-table td { display: block; width: auto; }
+  .sign-table tr { padding: 0.4rem 0; border-bottom: 1px solid var(--moo-pink-mid); }
+  .sign-table th, .sign-table td { border-bottom: 0; padding: 0.15rem 0.2rem; }
+  .sign-table tbody th { white-space: normal; font-weight: 700; }
+  .sign-table td[data-label]::before { content: attr(data-label) ": "; font-weight: 600; }
+}
+.sign-undo-group { display: grid; gap: 0.6rem; }
+.sign-undo-group h3 { margin: 0.4rem 0 0; }
+.sign-undo h4 { margin: 0 0 0.2rem; }
+.sign-undo-sources { padding-left: 1.1rem; }

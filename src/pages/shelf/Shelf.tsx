@@ -1,5 +1,5 @@
-// The parts the list sections share (charms, places to pray): the intro
-// with the cow, the filters (pills, drop-downs and search), the cards, the empty state, the detail frame
+// The parts the list sections share (charms, places to pray, signs): the intro
+// with the cow, the filters (topic buttons, pills and drop-downs), the cards, the empty state, the detail frame
 // and the sources.
 import type { ReactNode } from 'react'
 import { Cow, type CowPose } from '../../mascot/Cow.tsx'
@@ -44,6 +44,39 @@ export function Pills<T extends string>({ label, options, value, onChange }: { l
         ))}
       </div>
     </div>
+  )
+}
+
+export interface TopicOption<T extends string> {
+  id: T
+  icon: string
+  label: string
+  /** "12 places" under the name; a topic with nothing in it is greyed out. */
+  count: number
+  countLabel: string
+}
+
+/** The big topic buttons with an icon, a name and a count, and "All" last: the main way into a list. */
+export function Topics<T extends string>({ id, title, options, value, onChange }: { id: string; title: string; options: readonly TopicOption<T>[]; value: T | null; onChange: (v: T | null) => void }) {
+  const all = useWords(SHELF_WORDS).all
+  return (
+    <section className="shelf-topics-box" aria-labelledby={id}>
+      <h3 id={id}>{title}</h3>
+      <div className="shelf-topics" role="group" aria-labelledby={id}>
+        {options.map((o) => (
+          <button key={o.id} className={`shelf-topic${value === o.id ? ' active' : ''}`} aria-pressed={value === o.id} disabled={!o.count} onClick={() => onChange(value === o.id ? null : o.id)}>
+            <span className="shelf-topic-icon" aria-hidden="true">
+              {o.icon}
+            </span>
+            <span className="shelf-topic-name">{o.label}</span>
+            <span className="shelf-topic-count small">{o.countLabel}</span>
+          </button>
+        ))}
+        <button className={`shelf-topic shelf-topic-all${value === null ? ' active' : ''}`} aria-pressed={value === null} onClick={() => onChange(null)}>
+          <span className="shelf-topic-name">{all}</span>
+        </button>
+      </div>
+    </section>
   )
 }
 

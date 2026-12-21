@@ -15,8 +15,10 @@ export interface CharmsWords {
   colours: Record<StoneColour, string>
   saidToHelp: string
   whatItIs: string
+  goesWith: string
   howToWear: string
   care: string
+  cleanse: string
   watchOut: string
   makerIntro: string
   pickFirst: string

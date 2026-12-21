@@ -33,5 +33,5 @@ function planned(id: PlannedId, icon: string): SectionModule {
   }
 }
 
-/** In Po's order: signs, home. Dream meanings (J4), festivals (J8) and lucky names and numbers (J6, src/sections/names/) are sections of their own. */
-export const PLANNED: readonly SectionModule[] = [planned('signs', '🦎'), planned('house', '🏠')]
+/** In Po's order: home. Dream meanings (J4), festivals (J8), signs (J5) and lucky names and numbers (J6, src/sections/names/) are sections of their own. */
+export const PLANNED: readonly SectionModule[] = [planned('house', '🏠')]
