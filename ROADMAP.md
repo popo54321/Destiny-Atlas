@@ -17,7 +17,7 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | Job | What | Where | Needs first | Status |
 |---|---|---|---|---|
 | J1 | Charms: stones and gems | `main` | Po's yes on the first list of stones (given 17 December 2026: all 34) | Done (#149) |
-| J2 | Charms: make your own lucky bracelet | `main` | J1 (done) | Open |
+| J2 | Charms: make your own lucky bracelet | `main` | J1 (done) | Taken, 21 December 2026 |
 | J3 | Places to pray: add Po's research | `main` | Po's Deep Research file | Done (#128) |
 | J4 | Dream meanings (ทำนายฝัน) | `main` | Nothing | Done (#146) |
 | J5 | Signs and everyday beliefs (ลางบอกเหตุ) | `main` | Nothing | Done (#150) |
