@@ -12,6 +12,7 @@ import { createRoot, type Root } from 'react-dom/client'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache, type Lens } from '../../shared/lens/lens.ts'
 import CalendarPage from './CalendarPage.tsx'
+import { closeNewestPanel, openPanels } from '../../app/back.ts'
 
 // Po, as in src/golden/fixtures.ts (which this happy-dom test cannot load: it replaces localStorage).
 const FORM = { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }
@@ -126,6 +127,14 @@ describe('Calendar month grid', () => {
     expect(s.textContent).toContain('The day overall')
     act(() => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' })))
     expect(sheet()).toBeNull()
+    // Android's back button closes the open day before it steps back a screen (J17).
+    act(() => cell(22).click())
+    expect(openPanels()).toBe(1)
+    act(() => {
+      closeNewestPanel()
+    })
+    expect(sheet()).toBeNull()
+    expect(openPanels()).toBe(0)
   })
 
   it('opens a day in Thai, with the Thai date first for a Thai choice', () => {

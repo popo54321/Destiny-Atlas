@@ -2,7 +2,7 @@
 // bottom of the screen and holds the day's traditional date in plain words (the chosen calendar
 // first, then the others in the choice of what to see), the day's festivals, the Chinese almanac's
 // words for the person when Bazi is in the choice, and the same reading the Today tab gives.
-// Esc, the Close button or a tap outside closes it.
+// Esc, the Close button, a tap outside or Android's back button (useBackCloses, J17) closes it.
 import { useEffect, useMemo, useRef } from 'react'
 import type { CultureId } from '../../arts/ids.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
@@ -12,6 +12,7 @@ import { MONTH_GRID_WORDS } from '../../calendar/month/words.ts'
 import type { PlanDay } from '../../planner/month.ts'
 import ChineseDay from '../../calendar/month/ChineseDay.tsx'
 import { isoOf } from '../../core/time/index.ts'
+import { useBackCloses } from '../../app/back.ts'
 import { DayReading } from '../today/TodayPage.tsx'
 import { CALENDAR_PAGE_WORDS } from './words.ts'
 import { dayMonth, longDate } from './longDate.ts'
@@ -38,6 +39,7 @@ export default function DaySheet({ iso, culture, cultures, fests, plan, onClose 
   const dw = pick(CALENDAR_PAGE_WORDS, lang)
   const mw = pick(MONTH_GRID_WORDS, lang)
   const box = useRef<HTMLElement>(null)
+  useBackCloses(true, onClose)
   const [year, month, day] = iso.split('-').map(Number)
   const order = [culture, ...cultures.filter((c) => c !== culture)].join(',')
   const dates = useMemo(() => (order.split(',') as CultureId[]).map((c) => ({ c, d: tradMonth(c, year, month, lang)[day - 1] })), [order, year, month, day, lang])
