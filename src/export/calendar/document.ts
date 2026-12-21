@@ -2,7 +2,7 @@
 // details, each chosen art's profile, the periods and a day-by-day calendar over a range.
 // Every number comes from the arts' own calculation and text functions.
 import { PURPOSES } from '../../calendar/purposes.ts'
-import { findDays, rankDays } from '../../calendar/gooddays/finder.ts'
+import { findDays, rankDays, type DayResult } from '../../calendar/gooddays/finder.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'
 import { ART_NAMES } from '../../calendar/gooddays/types.ts'
 import type { ArtExport, ArtState } from './arts/types.ts'
@@ -49,7 +49,16 @@ export interface ExportTask {
   label: string
   /** The art this piece belongs to, so the preview can show it in that art's colours. */
   art?: ArtId
+  /**
+   * Steps with the same group share working state (an art's glossary, say), so they must
+   * run in order in one place. Steps of different groups can run in different workers.
+   */
+  group: string
   run: () => string
+  /** A Good days month only: the days it found, once it has run. The summary needs every month's. */
+  found?: () => DayResult[]
+  /** The Good days summary only: hands it the days of every month (in month order) when the months ran elsewhere. */
+  useFound?: (months: DayResult[][]) => void
 }
 
 const H = (n: number, t: string) => `${'#'.repeat(n)} ${t}`
@@ -110,7 +119,7 @@ export function exportTasks(req: ExportRequest): ExportTask[] {
   const n = main.days.length
   const purpose = inc.goodDays ? PURPOSES.find((p) => p.id === inc.goodDays) ?? null : null
   const tasks: ExportTask[] = []
-  const add = (label: string, run: () => string, art?: ArtId) => tasks.push({ label, run, art })
+  const add = (label: string, run: () => string, art?: ArtId, group = art ?? label, extra?: Pick<ExportTask, 'found' | 'useFound'>) => tasks.push({ label, run, art, group, ...extra })
   const first = main.days[0]
   const last = main.days[n - 1]
 
@@ -173,25 +182,29 @@ export function exportTasks(req: ExportRequest): ExportTask[] {
   if (purpose) {
     const ids = arts.map((a) => a.id as ArtId)
     const person = gdPerson(req.person.chart, req.person.name)
-    const kept: ReturnType<typeof findDays> = []
+    // The days found, one list per month in month order. Each month is a group of its own, so
+    // several workers can share them out; the summary reads them all.
+    const kept: DayResult[][] = []
     add('Good days: header', () =>
       ['', H(2, `Good days for: ${purpose.en}`), '', `From the app's Good days finder (擇日) with ${ids.length > 1 ? 'all ticked arts together' : 'one art'}: each art grades the day Excellent, Good, Fair or Avoid by its own rules for this purpose; ${ids.length > 1 ? 'the overall grade counts the arts that say Good or Excellent less those that say Avoid (Excellent when two-thirds agree with at most one against). ' : ''}Best times are local time in ${main.place.name}, between 07:00 and 21:00.`, '', 'Fields: date weekday | overall grade (arts for / against) | each art\'s grade | best times', ''].join('\n'),
     )
-    for (const ch of chunks(req.from, req.to)) {
-      add(`Good days: ${MONTH_NAMES[ch.from.month - 1]} ${ch.from.year}`, () => {
+    chunks(req.from, req.to).forEach((ch, i) => {
+      const label = `Good days: ${MONTH_NAMES[ch.from.month - 1]} ${ch.from.year}`
+      add(label, () => {
         const days = findDays(ids, { purpose, from: ch.from, days: spanDays(ch.from, ch.to), person, place: main.place })
-        kept.push(...days)
+        kept[i] = days
         return days
           .map((d) => `- ${d.iso} ${WEEKDAY[d.weekday]} | ${d.grade} (${d.agree} for, ${d.against} against) | ${d.arts.map((x) => `${ART_NAMES[x.art].name} ${x.grade}`).join(', ')} | ${list(d.arts.filter((x) => x.best).map((x) => `${ART_NAMES[x.art].name} ${x.best}`), '; ')}`)
           .join('\n')
-      })
-    }
+      }, undefined, label, { found: () => kept[i] ?? [] })
+    })
     add('Good days: summary', () => {
-      const top = rankDays(kept).slice(0, 5)
-      const worst = kept.filter((d) => d.grade === 'Avoid').map((d) => d.iso)
+      const all = kept.flat()
+      const top = rankDays(all).slice(0, 5)
+      const worst = all.filter((d) => d.grade === 'Avoid').map((d) => d.iso)
       const reasons = top.map((d) => `- ${d.iso} ${WEEKDAY[d.weekday]} (${d.grade}): ${d.arts.map((x) => `${ART_NAMES[x.art].name}: ${list(x.reasons.slice(0, 2), '; ')}${x.warnings.length ? ` (but ${x.warnings.slice(0, 1).join('')})` : ''}`).join(' · ')}`)
       return ['', 'Best days, best first:', ...(reasons.length ? reasons : ['- none in this range']), '', `Days to avoid for this purpose: ${list(worst)}.`].join('\n')
-    })
+    }, undefined, 'Good days: summary', { useFound: (months) => months.forEach((d, i) => (kept[i] = d)) })
   }
 
   add('Suggested prompt', () => {

@@ -6,6 +6,8 @@ import { computeChart } from '../../chart/engine/chart.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { _resetPeopleCache, addPerson, setActive } from '../../people/people.ts'
 import ExportPage from './ExportPage.tsx'
+import ExportResult from './ExportResult.tsx'
+import { PREVIEW_MAX, previewBlocks } from './options.ts'
 import { EXPORT_ARTS, buildExport, checkRequest, estimateChars, exportTasks, type ExportRequest } from '../../export/calendar/document.ts'
 import { presetRange, spanDays } from '../../export/calendar/range.ts'
 
@@ -188,5 +190,25 @@ describe('Export page renders', () => {
     const html = renderToString(<ExportPage />)
     expect(html).toContain('Tick at least one art.')
     expect(html).toContain('value="2026-12-15"')
+  })
+})
+
+describe('the preview of a long export', () => {
+  it('stops after PREVIEW_MAX characters, keeping the art colours, and says so', () => {
+    const parts = [{ text: 'h'.repeat(10) }, { art: 'bazi' as const, text: 'b'.repeat(30) }, { art: 'bazi' as const, text: 'c'.repeat(5) }, { art: 'thai' as const, text: 't'.repeat(40) }]
+    const whole = parts.map((p) => p.text).join('\n')
+    const all = previewBlocks(parts, 1000)
+    expect(all.shown).toBe(whole.length)
+    expect(all.blocks.map((b) => b.text).join('\n')).toBe(whole)
+    const cut = previewBlocks(parts, 25)
+    expect(cut.shown).toBe(25)
+    expect(cut.blocks.map((b) => [b.art, b.text.length])).toEqual([[undefined, 10], ['bazi', 14]])
+    expect(PREVIEW_MAX).toBe(300_000)
+    const html = renderToString(<ExportResult parts={[{ text: 'x'.repeat(PREVIEW_MAX + 5) }]} text={'x'.repeat(PREVIEW_MAX + 5)} copied={false} stale={false} copy={() => {}} saveFile={() => {}} lang="en" />)
+    expect(html).toContain('The preview shows the first 300,000 of 300,005 characters.')
+    const th = renderToString(<ExportResult parts={[{ text: 'x'.repeat(PREVIEW_MAX + 5) }]} text={'x'.repeat(PREVIEW_MAX + 5)} copied={false} stale={false} copy={() => {}} saveFile={() => {}} lang="th" />)
+    expect(th).toContain('ตัวอย่างแสดง 300,000 ตัวอักษรแรก จากทั้งหมด 300,005 ตัวอักษร')
+    const short = renderToString(<ExportResult parts={[{ text: 'short' }]} text="short" copied={false} stale={false} copy={() => {}} saveFile={() => {}} lang="en" />)
+    expect(short).not.toContain('The preview shows')
   })
 })

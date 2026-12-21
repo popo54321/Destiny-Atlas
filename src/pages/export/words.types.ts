@@ -9,6 +9,11 @@ export interface ExportPageWords {
   makeItAgain: string
   makeTheExport: string
   stop: string
+  /** Under the progress bar while workers make the export. */
+  workingInBackground: string
+  cancelled: string
+  /** Above a preview that was cut short: shown and total characters. */
+  previewCut: (shown: string, total: string) => string
   aboutCharacters: (x: string | number) => string
   thatMayBeToo: string
   of: (x: string | number, total: string | number) => string

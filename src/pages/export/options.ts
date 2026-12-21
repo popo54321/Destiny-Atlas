@@ -86,4 +86,25 @@ export function blocks(parts: Part[]): Part[] {
   return out
 }
 
+/**
+ * The most characters the preview shows. A ten-year export is about 10 MB, and drawing all of it
+ * would stop the page for seconds; Copy and Download always use the whole text.
+ */
+export const PREVIEW_MAX = 300_000
+
+/** The preview's blocks, cut after `max` characters, and how many characters they hold (counting the line breaks between them, as the whole text does). */
+export function previewBlocks(parts: Part[], max = PREVIEW_MAX): { blocks: Part[]; shown: number } {
+  const out: Part[] = []
+  let shown = 0
+  for (const b of blocks(parts)) {
+    const gap = out.length ? 1 : 0
+    if (shown + gap >= max) break
+    const room = max - shown - gap
+    const text = b.text.length > room ? b.text.slice(0, room) : b.text
+    out.push({ ...b, text })
+    shown += gap + text.length
+  }
+  return { blocks: out, shown }
+}
+
 export const fileSafe = (s: string) => s.replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'person'
