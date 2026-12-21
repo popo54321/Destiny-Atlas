@@ -31,8 +31,10 @@ export interface HouseWords {
   dirUse: Record<MansionStar, string>
   dirNoChart: string
   dirAddDetails: string
-  /** How to find which way the house faces, until the compass is built. */
+  /** How to find which way the house faces, with the app's own compass (J9). */
   dirHowToFace: string
+  /** The button that opens the feng shui compass (#compass). */
+  compassButton: string
   houseChart: string
   houseChartNote: string
   // Moving day

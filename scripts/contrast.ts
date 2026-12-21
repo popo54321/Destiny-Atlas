@@ -358,6 +358,26 @@ async function main() {
               await audit(`${tab}, first entry`)
             }
           }
+          // The feng shui compass (J9): the find card, the typing panel (a browser here has no compass),
+          // the Adjust panel, then the answer with "Why?" opened (openAll opens the folds).
+          await go('compass')
+          await audit('compass')
+          if (await adjust()) {
+            await audit('compass, Adjust panel')
+            await closePanel()
+          }
+          const typeIt = page.locator('.compass-card .compass-actions button.secondary').last()
+          if (await typeIt.count()) {
+            await typeIt.click()
+            await settle(page)
+            await audit('compass, typing the direction in')
+          }
+          const useIt = page.locator('.compass-typed .compass-actions button').first()
+          if (await useIt.count()) {
+            await useIt.click()
+            await settle(page)
+            await audit('compass, the house reading')
+          }
           // Festivals and offerings: the list, one tradition, and the first festival with its Good days links.
           await go('festivals')
           await audit('festivals')

@@ -16,7 +16,7 @@ import { ATLAS_LOOK } from '../systems/pageTheme.ts'
 import { placeOf } from './places.ts'
 
 /** Every tab, in TAB_ORDER, then the tabs it doesn't list, section by section. */
-const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'more', 'festivals', 'names']
+const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'more', 'festivals', 'names', 'compass']
 const BAR_EN = ['Today', 'Me', 'Calendar', 'Together', 'More']
 const BAR_TH = ['วันนี้', 'ดวงฉัน', 'ปฏิทิน', 'สมพงษ์', 'เพิ่มเติม']
 /** Which bar button each address marks (none for the home page). */
@@ -35,6 +35,7 @@ const PLACE_OF: Record<string, string | undefined> = {
   signs: 'More',
   house: 'More',
   festivals: 'More',
+  compass: 'More',
   names: 'More',
   learn: 'More',
   people: 'More',
@@ -78,7 +79,7 @@ describe('tabs from the registry', () => {
     expect(tabOf('nonsense').id).toBe(HOME)
   })
   it('lists the sections and their arts', () => {
-    expect(SECTIONS.map((s) => s.id)).toEqual(['charts', 'charms', 'pray', 'dreams', 'festivals', 'signs', 'names', 'house'])
+    expect(SECTIONS.map((s) => s.id)).toEqual(['charts', 'charms', 'pray', 'dreams', 'festivals', 'signs', 'names', 'house', 'compass'])
     expect(SECTIONS[0].arts).toEqual(ORDER.culture)
     for (const s of SECTIONS.slice(1)) expect(s.arts).toEqual([])
     expect(SECTIONS.filter((s) => s.placeholder)).toEqual([])
@@ -203,8 +204,8 @@ describe('the shell', () => {
     show('more')
     await until(() => box.querySelectorAll('.more-row').length > 0)
     const rows = [...box.querySelectorAll<HTMLButtonElement>('.more-row')]
-    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Charms', 'Places to pray', 'Dream meanings', 'Signs', 'Lucky home', 'Festivals and offerings', 'Lucky names and numbers', 'About the arts', 'Birth details', 'Export', 'Settings'])
-    act(() => rows[6].click())
+    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Charms', 'Places to pray', 'Dream meanings', 'Signs', 'Lucky home', 'Feng shui compass', 'Festivals and offerings', 'Lucky names and numbers', 'About the arts', 'Birth details', 'Export', 'Settings'])
+    act(() => rows[7].click())
     expect(location.hash).toBe('#names')
     expect(here()).toBe('More')
     await until(() => !!box.textContent?.includes('Car plate'))

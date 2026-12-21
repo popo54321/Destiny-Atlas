@@ -1,0 +1,26 @@
+/* Feng shui compass (J9). Shared colour tokens only; every button at least 44 px tall. */
+.compass-page .card h3 { margin: 0 0 0.4rem; }
+.compass-card, .compass-answer { margin-bottom: 0.8rem; }
+.compass-actions { display: flex; flex-wrap: wrap; gap: 0.5rem 0.75rem; align-items: center; }
+.compass-page .btn { min-height: 2.75rem; }
+.compass-live { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; }
+.compass-read { flex: 1 1 14rem; min-width: 0; }
+.compass-big { font-size: 1.15rem; font-weight: 600; margin: 0.2rem 0; overflow-wrap: anywhere; }
+.compass-term { font-size: 0.85rem; color: var(--muted); }
+.compass-warn { color: var(--fire); font-weight: 600; }
+.compass-dial { position: relative; width: 240px; max-width: 100%; margin: 0 auto; padding-top: 14px; }
+.compass-rose { width: 240px; height: 240px; max-width: 100%; }
+.compass-rose svg { display: block; max-width: 100%; height: auto; }
+.compass-pointer { position: absolute; top: 0; left: 50%; width: 0; height: 0; transform: translateX(-50%); border-left: 9px solid transparent; border-right: 9px solid transparent; border-top: 16px solid var(--accent); z-index: 1; }
+.compass-typed { display: grid; gap: 0.7rem; margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px solid var(--border); min-width: 0; }
+.compass-typed h4 { margin: 0; }
+.compass-typed .person-chip { min-height: 2.75rem; }
+.compass-field { display: grid; gap: 0.3rem; min-width: 0; }
+.compass-field input, .compass-field select { min-height: 2.75rem; max-width: 100%; font: inherit; }
+.compass-field input { width: 8rem; }
+.compass-lines { margin: 0.4rem 0; padding-left: 1.1rem; }
+.compass-lines li { margin: 0.35rem 0; overflow-wrap: anywhere; }
+.compass-why { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; margin-bottom: 0.8rem; }
+.compass-sector { flex: 1 1 14rem; min-width: 0; }
+.compass-sector h4 { margin: 0 0 0.3rem; }
+.compass-why .fs-grid { max-width: 100%; }
