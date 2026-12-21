@@ -292,12 +292,12 @@ async function main() {
         }
         if (mode === 'plain') {
           // Readings is the only page that changes with the reading mode; the rest are checked once.
-          for (const tab of ['home', 'today', 'year', 'match', 'people', 'export', 'dreams']) {
+          for (const tab of ['home', 'today', 'year', 'match', 'people', 'export', 'signs']) {
             await go(tab)
             await audit(tab)
           }
           // The list sections: the list, each switch (Make a bracelet), and the first entry opened.
-          for (const tab of ['charms', 'pray', 'house']) {
+          for (const tab of ['charms', 'pray', 'dreams', 'signs', 'house']) {
             await go(tab)
             await audit(tab)
             await each('.shelf-switch button.secondary', async (l) => {
@@ -329,6 +329,15 @@ async function main() {
           await page.locator('.festival-next').click()
           await settle(page)
           await audit('festivals, next festival')
+          // Lucky names and numbers: each part with something typed in, so its results show.
+          await go('names')
+          await page.selectOption('.names-field select', '1')
+          for (const [i, text] of [[1, 'สมศักดิ์ ใจดี'], [2, '081-234-5678'], [3, '1กข 4567']] as const) {
+            await page.locator('.shelf-switch button').nth(i - 1).click()
+            await page.fill('.names-field input', text)
+            await settle(page)
+            await audit(`names, part ${i}`)
+          }
           // How the traditions agree (core/agree): an opened topic row, and the split states. A split
           // depends on the day, so a copy of the first row is drawn split (two-colour badge and border).
           await go('today')

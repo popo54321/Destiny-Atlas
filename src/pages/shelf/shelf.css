@@ -1,4 +1,4 @@
-/* The list sections (charms, places to pray) and the planned sections. */
+/* The list sections (charms, places to pray, signs) and the planned sections. */
 .shelf-page { display: grid; gap: 1rem; }
 .shelf-page > * { min-width: 0; margin: 0; }
 .shelf-intro { display: flex; align-items: center; gap: 1rem; border: 2px solid var(--moo-pink-mid); background: linear-gradient(135deg, var(--card) 40%, var(--moo-green-soft) 100%); }
@@ -11,6 +11,16 @@
 .shelf-switch { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .shelf-filters { display: grid; gap: 0.6rem; }
 .shelf-filter { display: grid; gap: 0.3rem; min-width: 0; }
+.shelf-topics-box h3 { margin: 0 0 0.5rem; }
+.shelf-topics { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.5rem), 1fr)); }
+.shelf-topic { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 0.45rem; align-items: center; min-width: 0; margin: 0; padding: 0.35rem 0.6rem; text-align: left; font: inherit; color: var(--text); background: var(--card); border: 2px solid var(--moo-pink-mid); border-radius: 14px; cursor: pointer; }
+.shelf-topic:hover, .shelf-topic:focus-visible { border-color: var(--accent); }
+.shelf-topic.active { border-color: var(--accent); background: var(--moo-gold-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.shelf-topic:disabled { opacity: 0.55; cursor: default; }
+.shelf-topic-icon { grid-row: span 2; font-size: 1.2rem; line-height: 1; }
+.shelf-topic-name { font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; }
+.shelf-topic-count { color: var(--muted); line-height: 1.2; }
+.shelf-topic-all { grid-template-columns: minmax(0, 1fr); }
 .shelf-picker select { width: 100%; min-width: 0; padding: 0.5rem 0.7rem; border: 2px solid var(--moo-pink-mid); border-radius: 12px; background: var(--card); }
 
 .shelf-cards { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
