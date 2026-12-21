@@ -62,6 +62,14 @@ const EN: GooddaysPageWords = {
   detailsTheFullChinese: 'Details: the full Chinese almanac for this day',
   forThisZiWei: (x) => `For this, Zi Wei looks at the ${x} part of your chart.`,
   detailsHowEachArt: 'Details: how each art decides, in its own terms',
+  searchLine: (purpose, days, from) => `What for: ${purpose} · ${days} days from ${from}`,
+  adjustTitle: 'What to search for',
+  artsLabel: 'Which arts',
+  bestDays: 'The best days',
+  noGoodDay: (days) => `No good day in these ${days} days. Tap Adjust to search more days, or to change which days of the week count.`,
+  everyDay: 'Every day, with the reasons',
+  everyDayNote: 'Each art’s good hours and why, and a file for your phone calendar',
+  hideEveryDay: 'Hide the list',
 }
 
 export const GOODDAYS_PAGE_WORDS = { en: EN, th: TH }

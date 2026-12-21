@@ -50,6 +50,11 @@ const EN: MatchPageWords = {
   ashtakootaOnDrikPanchang: '(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)',
   overallHelp: 'Overall, the match is called good or hard when clearly more arts lean that way, by at least a third of them.',
   ziweiNeedsTime: 'Zi Wei needs a birth time for at least one person. With no birth time, Western and Thai leave out how you come across (the rising sign).',
+  adjustTitle: 'Who to compare, and for what',
+  pair: (a, b) => `${a} and ${b}`,
+  why: 'Why?',
+  whyMore: 'What works, what to watch, and each art',
+  hideWhy: 'Hide the detail',
   forTwoMenTwo: 'For two men, two women or any match other than a couple, the arts that read a bride and a groom put the first person on the groom’s side.',
 }
 

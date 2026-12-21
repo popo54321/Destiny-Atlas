@@ -163,7 +163,14 @@ describe('Calendar: For you, in plain words', () => {
 describe('Readings: Using your elements', () => {
   it.each(['en', 'th'] as const)('shows the guide (%s)', (lang) => {
     show(<ReadPage onEdit={() => {}} />, lang)
-    act(() => button(lang === 'th' ? 'ใช้ธาตุของคุณ' : 'Using your elements').click())
+    // Since J20 the guide sits in a fold under "More about you", drawn when it is opened.
+    const fold = box.querySelector<HTMLDetailsElement>('details.read-elements')!
+    expect(fold.querySelector('summary')!.textContent).toContain(lang === 'th' ? 'ใช้ธาตุของคุณ' : 'Using your elements')
+    expect(fold.querySelector('.el-guide')).toBeNull()
+    act(() => {
+      fold.open = true
+      fold.dispatchEvent(new Event('toggle'))
+    })
     const card = box.querySelector('.el-guide')!
     expect(card).not.toBeNull()
     if (lang === 'en') {

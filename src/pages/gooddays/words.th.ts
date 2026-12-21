@@ -61,4 +61,12 @@ export const TH: GooddaysPageWords = {
   detailsTheFullChinese: 'รายละเอียด: ปฏิทินจีนเต็มของวันนี้',
   forThisZiWei: (_x, thaiList) => `สำหรับเรื่องนี้ จื่อเวยดูเรื่อง${thaiList}ในดวงของคุณ`,
   detailsHowEachArt: 'รายละเอียด: หลักของแต่ละศาสตร์ในศัพท์ของศาสตร์นั้น',
+  searchLine: (purpose, days, from) => `ดูวันสำหรับ: ${purpose} · ${days} วัน เริ่ม ${from}`,
+  adjustTitle: 'ค้นวันแบบไหน',
+  artsLabel: 'ใช้ศาสตร์ไหน',
+  bestDays: 'วันที่ดีที่สุด',
+  noGoodDay: (days) => `ใน ${days} วันนี้ไม่มีวันที่ดีเลย แตะ "ปรับ" เพื่อค้นให้หลายวันขึ้น หรือเปลี่ยนวันในสัปดาห์ที่จะดู`,
+  everyDay: 'ดูทุกวัน พร้อมเหตุผล',
+  everyDayNote: 'ชั่วโมงดีของแต่ละศาสตร์และเหตุผล พร้อมไฟล์ลงปฏิทินในมือถือ',
+  hideEveryDay: 'ซ่อนรายการ',
 }

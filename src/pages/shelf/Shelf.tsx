@@ -6,13 +6,15 @@ import { Cow, type CowPose } from '../../mascot/Cow.tsx'
 import { useWords } from '../../core/text/t.ts'
 import type { Source } from '../../sections/content.types.ts'
 import { SHELF_WORDS } from './words.ts'
+import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
+import { ANSWER_WORDS } from '../../shared/answer/words.ts'
 import './shelf.css'
 
 /** The top of a section page: the cow, the title, what the page holds and the notice. */
 export function ShelfIntro({ pose, cowAlt, title, children, notice }: { pose: CowPose; cowAlt: string; title: string; children: ReactNode; notice: string }) {
   return (
     <section className="shelf-intro card">
-      <Cow pose={pose} size={110} title={cowAlt} className="shelf-cow" />
+      <Cow pose={pose} size={72} title={cowAlt} className="shelf-cow" />
       <div>
         <h2>{title}</h2>
         {children}
@@ -109,6 +111,26 @@ export function EmptyShelf({ pose }: { pose: CowPose }) {
         <p>{w.fillingText}</p>
       </div>
     </div>
+  )
+}
+
+/**
+ * A list's filters behind one "Adjust" button (ROADMAP J20): the line beside it says how many
+ * entries show and which filters are on; the panel holds the filters and a button to clear them.
+ */
+export function ShelfAdjust({ shown, total, on, onClear, children }: { shown: number; total: number; on: string[]; onClear?: () => void; children: ReactNode }) {
+  const w = useWords(SHELF_WORDS)
+  const a = useWords(ANSWER_WORDS)
+  const count = shown === total ? a.showingAll(total) : a.showingSome(shown, total)
+  return (
+    <AdjustRow className="shelf-adjust" title={w.filterTitle} summary={[count, ...on].join(' · ')}>
+      {children}
+      {onClear && on.length > 0 && (
+        <button type="button" className="btn secondary shelf-clear" onClick={onClear}>
+          {a.clearFilters}
+        </button>
+      )}
+    </AdjustRow>
   )
 }
 

@@ -63,7 +63,7 @@ export function MovingDay({ go }: { go: (tab: string) => void }) {
       <h3 id="house-moving-title">📦 {w.movingTitle}</h3>
       <p className="small">{w.movingText}</p>
       <p>
-        <button className="btn" onClick={() => openGoodDay(go, 'housewarming')}>
+        <button className="btn secondary" onClick={() => openGoodDay(go, 'housewarming')}>
           {w.movingButton}
         </button>
       </p>

@@ -6,7 +6,7 @@ import { ART_BASE, ORDER } from '../arts/base.ts'
 import type { ArtId, CultureId } from '../arts/ids.ts'
 import { getLang, type Lang, type Tr } from '../i18n/lang.ts'
 import { GROUPS_TH } from './groups.th.ts'
-import { KEYS, read, readJson, write, writeJson, type StorageKey } from '../core/store/index.ts'
+import { KEYS, read, write, type StorageKey } from '../core/store/index.ts'
 
 export type GroupId = CultureId
 
@@ -185,18 +185,3 @@ export function useGroupChoice(): [GroupChoice, (g: GroupId | null, focus?: ArtI
   return [c, choose, clearFocus]
 }
 
-/** Which art sections are open on the group pages (all open unless closed). */
-export function useOpenSections(): [(id: ArtId) => boolean, (id: ArtId, open: boolean) => void] {
-  const [closed, setClosed] = useState<ArtId[]>(() => {
-    const v = readJson<unknown>(KEYS.groupOpen, [])
-    return Array.isArray(v) ? v : []
-  })
-  const setOpen = (id: ArtId, open: boolean) => {
-    setClosed((prev) => {
-      const next = open ? prev.filter((x) => x !== id) : prev.includes(id) ? prev : [...prev, id]
-      writeJson(KEYS.groupOpen, next)
-      return next
-    })
-  }
-  return [(id) => !closed.includes(id), setOpen]
-}

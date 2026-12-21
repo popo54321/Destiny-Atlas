@@ -1,5 +1,6 @@
-// The Good days tab: pick the arts and a purpose, and get the best days in a
-// range, each art's reasons and hours, and a calendar file of the days picked.
+// The Good days tab, answer first (ROADMAP J20): the arts and the search sit behind Adjust, one
+// card gives the best days in the range, and every day's reasons and hours and the calendar file
+// sit in the fold below.
 // The parts are in this folder: ArtPicker, SearchControls, SearchNotes, DayCard
 // (with ArtBlock and AlmanacDetails), CalendarFileCard and SchoolsNote.
 import { useEffect, useMemo, useState } from 'react'
@@ -37,6 +38,9 @@ import ZiweiNote from './ZiweiNote.tsx'
 import CalendarFileCard from './CalendarFileCard.tsx'
 import DayCard from './DayCard.tsx'
 import SchoolsNote from './SchoolsNote.tsx'
+import BestDays from './BestDays.tsx'
+import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
+import { Fold } from '../../shared/answer/Fold.tsx'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
@@ -134,84 +138,92 @@ export default function GoodDaysView() {
     downloadIcs(`good-days-${purpose.id}-${list.length === 1 ? list[0].iso : `${byDate(list)[0].iso}-on`}.ics`, toIcs(events, `Good days: ${purpose.en}`))
   }
 
+  const artChoice = wide ? (
+    <ArtPicker art={art} setArt={setArt} chosenGroup={chosenGroup} arts={arts} all={all} lang={lang} />
+  ) : (
+    inLens.length > 1 && (
+      <div className="gd-arts" role="group" aria-label={w.artsLabel}>
+        {lens.combined && (
+          <button className={`person-chip${art === 'all' ? ' active' : ''}`} aria-pressed={art === 'all'} onClick={() => setArt('all')}>
+            {pickWords(LENS_WORDS, lang).allTogether}
+          </button>
+        )}
+        {inLens.map((a) => (
+          <button key={a} className={`person-chip${art === a ? ' active' : ''}`} aria-pressed={art === a} onClick={() => setArt(a)}>
+            {artInGroup(a, lang)}
+          </button>
+        ))}
+      </div>
+    )
+  )
+  // The line beside Adjust names the art when the page reads one art at a time.
+  const artLine = arts.length === 1 && inLens.length > 1 ? ` · ${artInGroup(arts[0], lang)}` : ''
+
   return (
     <div className="calendar good-days">
       <h2>{w.goodDayFinder}</h2>
-      {wide ? (
-        <ArtPicker art={art} setArt={setArt} chosenGroup={chosenGroup} arts={arts} all={all} lang={lang} />
-      ) : (
-        <>
-          {inLens.length > 1 && (
-            <div className="gd-arts">
-              {lens.combined && (
-                <button className={`person-chip${art === 'all' ? ' active' : ''}`} aria-pressed={art === 'all'} onClick={() => setArt('all')}>
-                  {pickWords(LENS_WORDS, lang).allTogether}
-                </button>
-              )}
-              {inLens.map((a) => (
-                <button key={a} className={`person-chip${art === a ? ' active' : ''}`} aria-pressed={art === a} onClick={() => setArt(a)}>
-                  {artInGroup(a, lang)}
-                </button>
-              ))}
-            </div>
-          )}
-          <ArtMethods arts={arts} lang={lang} />
-        </>
-      )}
-      <SearchControls
-        purposeId={purposeId}
-        setPurposeId={setPurposeId}
-        from={from}
-        setFrom={setFrom}
-        daysText={daysText}
-        setDaysText={setDaysText}
-        span={span}
-        when={when}
-        setWhen={setWhen}
-        sortBy={sortBy}
-        setSortBy={setSortBy}
-        placeChoice={placeChoice}
-        setPlaceChoice={setPlaceChoice}
-        town={town}
-        setTown={setTown}
-        place={place}
-        placeName={placeName}
-        daytime={daytime}
-        setDaytime={setDaytime}
-        useChart={useChart}
-        setUseChart={setUseChart}
-        who={who}
-        lang={lang}
-      />
+      {/* Answer first (ROADMAP J20): the search behind Adjust, one card with the best days, the rest folded. */}
+      <AdjustRow className="gd-adjust" title={w.adjustTitle} summary={`${w.searchLine(lang === 'th' ? purpose.th : purpose.en, span, from)}${artLine}`}>
+        {artChoice}
+        <SearchControls
+          purposeId={purposeId}
+          setPurposeId={setPurposeId}
+          from={from}
+          setFrom={setFrom}
+          daysText={daysText}
+          setDaysText={setDaysText}
+          span={span}
+          when={when}
+          setWhen={setWhen}
+          sortBy={sortBy}
+          setSortBy={setSortBy}
+          placeChoice={placeChoice}
+          setPlaceChoice={setPlaceChoice}
+          town={town}
+          setTown={setTown}
+          place={place}
+          placeName={placeName}
+          daytime={daytime}
+          setDaytime={setDaytime}
+          useChart={useChart}
+          setUseChart={setUseChart}
+          who={who}
+          lang={lang}
+        />
+        {all && (
+          <>
+            <label className="small gd-hide-split check">
+              <input type="checkbox" checked={hideSplit} onChange={(e) => setHideSplit(e.target.checked)} /> {pickWords(AGREE_WORDS, lang).hideSplit}
+            </label>
+            <TraditionPicker lang={lang} compact />
+          </>
+        )}
+      </AdjustRow>
       <SearchNotes days={days} max={max} all={all} who={who} useChart={useChart} person={person} noZiwei={noZiwei} arts={arts} lang={lang} />
-      <PurposeNote purpose={purpose} lang={lang} />
-      {art === 'ziwei' && <ZiweiNote purpose={purpose} lang={lang} />}
-      <p>
-        {w.goodOrFairDays(ranked.length, results.length)}{' '}
-        <button className="link-btn" onClick={() => setShowAll(!showAll)}>
-          {showAll
-            ? w.showBest10
-            : sortBy === 'score'
-              ? w.showEveryDayBest
-              : w.showEveryDay}
-        </button>
-      </p>
-      <CalendarFileCard shape={shape} setShape={setShape} tickedDays={tickedDays} ranked={ranked} save={save} all={all} lang={lang} />
-      {all && (
-        <>
-          <p className="small muted gd-legend">{w.marksKey}</p>
-          <label className="small gd-hide-split">
-            <input type="checkbox" checked={hideSplit} onChange={(e) => setHideSplit(e.target.checked)} /> {pickWords(AGREE_WORDS, lang).hideSplit}
-          </label>
-          <TraditionPicker lang={lang} compact />
-        </>
-      )}
-      <div className="good-list">
-        {shown.map((d) => (
-          <DayCard key={`${art}-${d.iso}`} d={d} all={all} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} ctx={ctxOf(d)} own={own} />
-        ))}
-      </div>
-      <SchoolsNote lang={lang} />
+      <BestDays days={ranked} searched={span} lang={lang} />
+      <Fold main className="gd-every" title={w.everyDay} note={w.everyDayNote} openTitle={w.hideEveryDay}>
+        {!wide && <ArtMethods arts={arts} lang={lang} />}
+        <PurposeNote purpose={purpose} lang={lang} />
+        {art === 'ziwei' && <ZiweiNote purpose={purpose} lang={lang} />}
+        <p>
+          {w.goodOrFairDays(ranked.length, results.length)}{' '}
+          <button className="link-btn" onClick={() => setShowAll(!showAll)}>
+            {showAll
+              ? w.showBest10
+              : sortBy === 'score'
+                ? w.showEveryDayBest
+                : w.showEveryDay}
+          </button>
+        </p>
+        <CalendarFileCard shape={shape} setShape={setShape} tickedDays={tickedDays} ranked={ranked} save={save} all={all} lang={lang} />
+        {all && <p className="small muted gd-legend">{w.marksKey}</p>}
+        <div className="good-list">
+          {shown.map((d) => (
+            <DayCard key={`${art}-${d.iso}`} d={d} all={all} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} ctx={ctxOf(d)} own={own} />
+          ))}
+        </div>
+        <SchoolsNote lang={lang} />
+      </Fold>
     </div>
   )
 }

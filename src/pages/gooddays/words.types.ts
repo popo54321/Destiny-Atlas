@@ -61,4 +61,13 @@ export interface GooddaysPageWords {
   detailsTheFullChinese: string
   forThisZiWei: (x: string | number, thaiList: string | number) => string
   detailsHowEachArt: string
+  /** Answer first (ROADMAP J20): the line beside Adjust, the panel, the answer card and the fold. */
+  searchLine: (purpose: string, days: number, from: string) => string
+  adjustTitle: string
+  artsLabel: string
+  bestDays: string
+  noGoodDay: (days: number) => string
+  everyDay: string
+  everyDayNote: string
+  hideEveryDay: string
 }

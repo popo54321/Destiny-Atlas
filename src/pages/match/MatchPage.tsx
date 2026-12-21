@@ -26,6 +26,8 @@ import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { AgreeRows } from '../../shared/agree/AgreeBlock.tsx'
 import { matchRows } from '../../shared/agree/rows.ts'
 import { useTradition } from '../../shared/tradition.ts'
+import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
+import { Fold } from '../../shared/answer/Fold.tsx'
 
 const PURPOSE_LABEL: Record<Purpose, { en: string; th: string }> = {
   love: { en: W.en.partnerOrMarriage, th: W.th.partnerOrMarriage },
@@ -183,9 +185,11 @@ function AdviceBlock({ v, lang }: { v: Advice; lang: Lang }) {
   )
 }
 
-function Summary({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string; b: string; lang: Lang; one: boolean }) {
+/** The answer card: the overall verdict (when there is one answer), each art's score and the first thing to do. */
+function AnswerCard({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string; b: string; lang: Lang; one: boolean }) {
   const ui = pick(W, lang)
-  const rows = matchRows(m.together, MATCH_ROWS, lang)
+  const aw = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
+  const first = v.watch[0]
   return (
     <div className={`card mt-summary mt-${m.tone}`}>
       <h3>
@@ -206,6 +210,23 @@ function Summary({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string; b:
           </div>
         ))}
       </div>
+      {first && (
+        <p className="small mt-first">
+          <b>{first.title}</b> <span className="muted">({first.arts.join(', ')})</span>
+          <span className="mt-tip">
+            <b>{aw.whatToDo}</b> {first.tip}
+          </span>
+        </p>
+      )}
+    </div>
+  )
+}
+
+/** Under "Why?": where the arts agree (combined), what works, what to watch, the roles and what was left out. */
+function WhyBlock({ m, v, lang, one }: { m: Match; v: Advice; lang: Lang; one: boolean }) {
+  const rows = matchRows(m.together, MATCH_ROWS, lang)
+  return (
+    <div className="card mt-why-card">
       {one && m.arts.length > 1 && <AgreeRows rows={rows} lang={lang} follow={false} note={rows.some((r) => r.result.verdict === 'split') ? <p className="small agree-split-note">{pick(AGREE_WORDS, lang).matchSplit}</p> : null} />}
       <AdviceBlock v={v} lang={lang} />
       {m.skipped.length > 0 && (
@@ -251,20 +272,29 @@ export default function MatchPage() {
     const en = lang === 'en' ? m : compare(a, b, purpose, undefined, 'en', own, lens.arts)
     return { a, b, m, en, v: matchAdvice(m, a, b, lang), vEn: matchAdvice(en, a, b, 'en') }
   }, [who.view, whoB, purpose, nA, nB, lang, own, lens.arts])
+  const one = !!result && (lens.combined || result.m.arts.length === 1)
 
   return (
     <div className="calendar match-page">
       <h2>
         {ui.compatibility} <span className="muted">合婚</span>
       </h2>
-      <p className="muted">
+      <p className="small muted">
         {ui.twoSavedPeopleCompared}
       </p>
       {people.length < 2 || !pa || !pb ? (
         <p className="card">{ui.compatibilityNeedsTwoPeople}</p>
       ) : (
         <>
-          <div className="controls">
+          <AdjustRow
+            className="mt-adjust"
+            title={ui.adjustTitle}
+            summary={
+              <>
+                <b>{ui.pair(personLabel(pa, people.indexOf(pa), getLang()), personLabel(pb, people.indexOf(pb), getLang()))}</b> · {tr(PURPOSE_LABEL[purpose], lang)}
+              </>
+            }
+          >
             <p className="small">
               {ui.firstPerson} <b>{personLabel(pa, people.indexOf(pa), getLang())}</b> <span className="muted">{ui.changeAtTheTop}</span>
             </p>
@@ -281,17 +311,20 @@ export default function MatchPage() {
                 ))}
               </select>
             </label>
-          </div>
+          </AdjustRow>
           {!result ? (
             <p className="card">{ui.oneOfThesePeople}</p>
           ) : (
             <>
               {result.m.arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}
-              <Summary m={result.m} v={result.v} a={result.a.name} b={result.b.name} lang={lang} one={lens.combined || result.m.arts.length === 1} />
-              {result.m.arts.map((x) => (
-                <ArtCard key={x.art} m={x} purpose={purpose} lang={lang} />
-              ))}
-              <CopyText text={matchText(result.en, result.a, result.b, adviceText(result.vEn))} label={ui.copyTheComparison} />
+              <AnswerCard m={result.m} v={result.v} a={result.a.name} b={result.b.name} lang={lang} one={one} />
+              <Fold main eager className="mt-why" title={ui.why} note={ui.whyMore} openTitle={ui.hideWhy}>
+                <WhyBlock m={result.m} v={result.v} lang={lang} one={one} />
+                {result.m.arts.map((x) => (
+                  <ArtCard key={x.art} m={x} purpose={purpose} lang={lang} />
+                ))}
+                <CopyText text={matchText(result.en, result.a, result.b, adviceText(result.vEn))} label={ui.copyTheComparison} />
+              </Fold>
               <details className="small muted mt-how">
                 <summary>{ui.howTheScoresWork}</summary>
                 <ul>

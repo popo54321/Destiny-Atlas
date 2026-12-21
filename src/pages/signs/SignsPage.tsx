@@ -10,7 +10,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { SIGNS, UNDO_WAYS } from '../../sections/signs/data.ts'
 import { SIGN_TOPICS, TRADITIONS, type Sign, type SignReading, type SignTable, type SignTopic, type Tradition } from '../../sections/signs/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { Part, Picker, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
+import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
 import { filterSigns, orderedReadings, signTraditions, topicCounts } from './filters.ts'
 import { SIGNS_WORDS } from './words.ts'
 import './signs.css'
@@ -210,18 +210,24 @@ export default function SignsPage() {
       </div>
       {shelf === 'undoWays' ? (
         <>
-          <div className="shelf-filters">{picker}</div>
+          <ShelfAdjust shown={UNDO_WAYS.filter((u) => !tradition || u.tradition === tradition).length} total={UNDO_WAYS.length} on={tradition ? [w.traditions[tradition]] : []} onClear={() => setTradition(null)}>
+            <div className="shelf-filters">{picker}</div>
+          </ShelfAdjust>
           <UndoWays tradition={tradition} />
         </>
       ) : (
         <>
-          <Topics
-            id="signs-topics-title"
-            title={w.topicsTitle}
-            options={SIGN_TOPICS.map((id) => ({ id, icon: TOPIC_ICON[id], label: w.topic[id], count: counts[id], countLabel: w.count(counts[id]) }))}
-            value={topic}
-            onChange={setTopic}
-          />
+          {/* The topic and the tradition sit behind Adjust (ROADMAP J20). */}
+          <ShelfAdjust shown={signs.length} total={SIGNS.length} on={[topic && `${TOPIC_ICON[topic]} ${w.topic[topic]}`, tradition && w.traditions[tradition]].filter((x): x is string => !!x)} onClear={() => { setTopic(null); setTradition(null) }}>
+            <Topics
+              id="signs-topics-title"
+              title={w.topicsTitle}
+              options={SIGN_TOPICS.map((id) => ({ id, icon: TOPIC_ICON[id], label: w.topic[id], count: counts[id], countLabel: w.count(counts[id]) }))}
+              value={topic}
+              onChange={setTopic}
+            />
+            <div className="shelf-filters">{picker}</div>
+          </ShelfAdjust>
           {topic && (
             <p className="sign-chosen">
               <strong>
@@ -230,7 +236,6 @@ export default function SignsPage() {
               <span className="muted">{w.topicNote[topic]}</span>
             </p>
           )}
-          <div className="shelf-filters">{picker}</div>
           <ShelfList pose="lizard" total={SIGNS.length} shown={signs.length} onReset={() => { setTopic(null); setTradition(null) }}>
             {signs.map((s) => {
               const readings = orderedReadings(s, tradition)

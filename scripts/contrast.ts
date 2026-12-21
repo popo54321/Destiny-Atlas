@@ -292,11 +292,29 @@ async function main() {
           await page.goto(url + '#' + tab)
           await settle(page)
         }
+        /** Opens the page's Adjust panel (ROADMAP J20), if it has one; true when it opened. */
+        const adjust = async () => {
+          const b = page.locator('.adjust-btn').first()
+          if (!(await b.count())) return false
+          await b.click()
+          await settle(page)
+          return true
+        }
+        const closePanel = async () => {
+          await page.keyboard.press('Escape')
+          await settle(page)
+        }
         if (mode === 'plain') {
           // Readings is the only page that changes with the reading mode; the rest are checked once.
           for (const tab of ['home', 'today', 'year', 'match', 'people', 'export', 'signs', 'more', 'settings']) {
             await go(tab)
             await audit(tab)
+          }
+          // Compatibility's Adjust panel: the second person and what the match is for (ROADMAP J20).
+          await go('match')
+          if (await adjust()) {
+            await audit('match, Adjust panel')
+            await closePanel()
           }
           // The header's "What to see" panel, open (ROADMAP J16).
           await page.locator('.lens-pill').click()
@@ -311,17 +329,26 @@ async function main() {
           await page.keyboard.press('Escape')
           await settle(page)
           // The list sections: the list, each switch (Make a bracelet), and the first entry opened.
+          // The filters sit in the Adjust panel (ROADMAP J20): open it, measure it, and make one choice there.
+          const oneChoice = async (where: string) => {
+            if (!(await adjust())) return
+            await audit(`${where}, Adjust panel`)
+            const pill = page.locator('.sheet .system-pills button:not(.active), .sheet .shelf-topic:not(.active):not([disabled])').first()
+            if (await pill.count()) {
+              await pill.click()
+              await settle(page)
+              await audit(`${where}, one choice`)
+            }
+            await closePanel()
+          }
           for (const tab of ['charms', 'pray', 'dreams', 'signs', 'house']) {
             await go(tab)
             await audit(tab)
+            await oneChoice(tab)
+            await go(tab)
             await each('.shelf-switch button.secondary', async (l) => {
               await audit(`${tab} ${l}`)
-              const pill = page.locator('.shelf-filter .system-pills button:not(.active)').first()
-              if (await pill.count()) {
-                await pill.click()
-                await settle(page)
-                await audit(`${tab} ${l}, one choice`)
-              }
+              await oneChoice(`${tab} ${l}`)
             })
             await go(tab)
             const card = page.locator('.shelf-card').first()
@@ -334,18 +361,19 @@ async function main() {
           // Festivals and offerings: the list, one tradition, and the first festival with its Good days links.
           await go('festivals')
           await audit('festivals')
-          const tradition = page.locator('.shelf-filter .system-pills button:not(.active)').first()
-          if (await tradition.count()) {
-            await tradition.click()
-            await settle(page)
-            await audit('festivals, one tradition')
-          }
+          await oneChoice('festivals')
           await page.locator('.festival-next').click()
           await settle(page)
           await audit('festivals, next festival')
           // Lucky names and numbers: each part with something typed in, so its results show.
           await go('names')
-          await page.selectOption('.names-field select', '1')
+          // The birth day sits in the Adjust panel (ROADMAP J20).
+          if (await adjust()) {
+            await page.selectOption('.sheet .names-field select', '1')
+            await settle(page)
+            await audit('names, Adjust panel')
+            await closePanel()
+          }
           for (const [i, text] of [[1, 'สมศักดิ์ ใจดี'], [2, '081-234-5678'], [3, '1กข 4567']] as const) {
             await page.locator('.shelf-switch button').nth(i - 1).click()
             await page.fill('.names-field input', text)
@@ -391,14 +419,21 @@ async function main() {
               await chip.click()
             }
           }
-          for (const tab of ['gooddays', 'learn']) {
-            await go(tab)
-            await audit(tab)
-            const pills = { gooddays: '.good-days .gd-arts button.person-chip, .good-days .gd-cultures button.person-chip', learn: '.learn-pills > button' }[tab]!
-            await each(pills, async (l) => {
-              await audit(`${tab} ${l}`)
+          // Good days: the best days and, opened, every day; then each art choice, which sits in the Adjust panel (ROADMAP J20).
+          await go('gooddays')
+          await audit('gooddays')
+          if (await adjust()) {
+            await audit('gooddays, Adjust panel')
+            await each('.sheet .gd-arts button.person-chip, .sheet .gd-cultures button.person-chip', async (l) => {
+              await audit(`gooddays ${l}`)
             })
+            await closePanel()
           }
+          await go('learn')
+          await audit('learn')
+          await each('.learn-pills > button', async (l) => {
+            await audit(`learn ${l}`)
+          })
           await go('calendar')
           // The month grid (ROADMAP J19), and the panel a tapped day opens over it.
           await audit('calendar month')
@@ -424,13 +459,22 @@ async function main() {
             })
           })
         }
-        await go('read')
-        await each('.read-bar .system-pills button.person-chip', (l) => audit(`read ${l}`))
+        // Readings, answer first (ROADMAP J20): everything at a glance with every art and fold opened,
+        // then each family chosen in the Adjust panel.
+        const readings = async (where: string) => {
+          await go('read')
+          await audit(where)
+          if (await adjust()) {
+            await audit(`${where}, Adjust panel`)
+            await each('.sheet .adjust-choices button.person-chip', (l) => audit(`${where} ${l}`))
+            await closePanel()
+          }
+        }
+        await readings('read')
         if (mode === 'plain') {
           // Readings again on a phone, where tables and grids take another shape.
           await page.setViewportSize({ width: 390, height: 844 })
-          await go('read')
-          await each('.read-bar .system-pills button.person-chip', (l) => audit(`phone read ${l}`))
+          await readings('phone read')
         }
         await ctx.close()
       }

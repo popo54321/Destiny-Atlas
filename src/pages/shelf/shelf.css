@@ -50,3 +50,17 @@
 .planned-card h3 { margin: 0; }
 .planned-card p { margin: 0; }
 .planned-tag { justify-self: start; padding: 0.1rem 0.7rem; border-radius: 999px; background: var(--moo-gold-soft); color: #5a4100; font-weight: 600; }
+
+/* Answer first (ROADMAP J20): a smaller intro that stays in one row on a phone, the filters behind
+   Adjust, and cards that are easy to tap. */
+.shelf-intro { padding: 0.8rem 1rem; }
+.shelf-intro h2 { font-size: 1.3rem; }
+@media (max-width: 560px) { .shelf-intro { flex-direction: row; align-items: flex-start; text-align: left; gap: 0.7rem; } .shelf-cow { width: 56px; height: auto; } }
+.shelf-adjust { margin: 0; }
+.shelf-switch .btn { min-height: 2.75rem; }
+.shelf-clear { justify-self: start; }
+.adjust-sheet .shelf-filters { gap: 0.9rem; }
+.adjust-sheet .shelf-topics { grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); }
+.adjust-sheet .shelf-picker select { min-height: 2.75rem; }
+.shelf-card { min-height: 2.75rem; }
+.shelf-detail > .btn { min-height: 2.75rem; }

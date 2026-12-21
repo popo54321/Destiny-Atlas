@@ -1,7 +1,10 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
+// One culture's readings, answer first (ROADMAP J20): the culture's name, then one card with each
+// art's main results side by side (TogetherCard), then one closed row per art that opens its full
+// reading. The art views are drawn only when opened, so a long page costs nothing until wanted.
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { ART_VIEWS } from '../../arts/views.ts'
-import { groupText, readyArts, useOpenSections, type GroupInfo } from '../../systems/groups.ts'
+import { groupText, readyArts, type GroupInfo } from '../../systems/groups.ts'
 import { useLang, pick } from '../../i18n/lang.ts'
 import { useNameEntry } from '../../arts/personData.ts'
 import { systemText } from '../../systems/systems.ts'
@@ -10,6 +13,7 @@ import TogetherCard from './TogetherCard.tsx'
 import { readTogether } from '../../systems/together.ts'
 import type { ArtId } from '../../arts/types.ts'
 import '../../systems/themes.css'
+import './readings.css'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
 
 /** One art's full existing view. */
@@ -25,8 +29,8 @@ export default function GroupPage({
   personId,
   focus,
   onFocused,
-  onPickArt,
   only,
+  extra,
   bare,
 }: {
   group: GroupInfo
@@ -36,78 +40,80 @@ export default function GroupPage({
   /** An art to open and scroll to once. */
   focus?: ArtId | null
   onFocused?: () => void
-  /** Called when one art is chosen, so the family page can hide the other cultures too. */
-  onPickArt?: () => void
   /** Show only these of the culture's arts (the app-wide choice of what to see, ROADMAP J16). */
   only?: readonly ArtId[]
-  /** Leave out the culture's header, for an art shown under another culture (numerology under Thai). */
+  /** Arts read in this culture's way too, though they sit with another (numerology under Thai). */
+  extra?: readonly ArtId[]
+  /** Leave out the culture's header and the card of main results. */
   bare?: boolean
 }) {
   const [lang] = useLang()
   const g = groupText(group, lang)
   const onlyKey = only?.join(',')
-  const arts = useMemo(() => readyArts(group).filter((a) => !onlyKey || onlyKey.split(',').includes(a)), [group, onlyKey])
-  const [isOpen, setOpen] = useOpenSections()
+  const extraKey = extra?.join(',') ?? ''
+  const arts = useMemo(() => {
+    const own = readyArts(group).filter((a) => !onlyKey || onlyKey.split(',').includes(a))
+    return [...own, ...(extraKey ? (extraKey.split(',') as ArtId[]).filter((a) => !own.includes(a)) : [])]
+  }, [group, onlyKey, extraKey])
   const [today] = useState(() => new Date())
   // The numerology names, as the numerology section reads them (the saved birth name, or the person's name).
   const entry = useNameEntry(personId)
   const birthName = entry.birth ?? name
   const { current, thai, y } = entry
   const together = useMemo(
-    () => readTogether(group.id, arts, chart, { today, personId, names: { birth: birthName, current, thai, y } }, lang),
-    [group.id, arts, chart, today, personId, birthName, current, thai, y, lang],
+    () => (bare ? null : readTogether(group.id, arts, chart, { today, personId, names: { birth: birthName, current, thai, y } }, lang)),
+    [bare, group.id, arts, chart, today, personId, birthName, current, thai, y, lang],
   )
 
-  // A filter, not a jump: choosing an art shows only that art (opened), so there is no long scroll.
-  const [show, setShow] = useState<'all' | 'together' | ArtId>(() => (focus && arts.includes(focus) ? focus : 'all'))
-  const pickArt = (id: ArtId) => {
-    setOpen(id, true)
-    setShow(id)
-    onPickArt?.()
+  // Every art starts closed; the one asked for (from the All systems page) starts open.
+  const [opened, setOpened] = useState<ArtId[]>(() => (focus && arts.includes(focus) ? [focus] : []))
+  const [seenFocus, setSeenFocus] = useState(focus)
+  if (focus !== seenFocus) {
+    setSeenFocus(focus)
+    if (focus && arts.includes(focus) && !opened.includes(focus)) setOpened([...opened, focus])
   }
-
-  // Show the art asked for (from an old saved choice or the All systems page), once.
+  const setOpen = (id: ArtId, open: boolean) => setOpened((prev) => (open ? (prev.includes(id) ? prev : [...prev, id]) : prev.filter((x) => x !== id)))
+  // An art to scroll to once it is drawn open: the one asked for, or one tapped on the card above.
+  const scrollTo = useRef<ArtId | null>(focus && arts.includes(focus) ? focus : null)
+  const jump = (id: ArtId) => {
+    scrollTo.current = id
+    setOpen(id, true)
+  }
+  useEffect(() => {
+    const id = scrollTo.current
+    if (!id) return
+    scrollTo.current = null
+    document.getElementById(`art-${id}`)?.scrollIntoView?.({ behavior: 'smooth', block: 'start' })
+  })
+  // Forget the ask once it is shown.
   useEffect(() => {
     if (!focus) return
-    if (arts.includes(focus)) setOpen(focus, true)
+    if (arts.includes(focus)) scrollTo.current = focus
     onFocused?.()
-  }, [focus, arts, setOpen, onFocused])
-  const chip = (on: boolean) => `person-chip${on ? ' active' : ''}`
+  }, [focus, arts, onFocused])
+
+  // A single art chosen in the header has no culture to compare with, so its notes are left out.
+  const notes = !(only && arts.length === 1)
 
   return (
     <div className="group-page">
-      {!bare && <header className="card group-head art-theme" style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
-        <h2>
-          {pick(W).tradition(g.name)} {group.native !== group.name && <span className="native">{group.native}</span>}
-        </h2>
-        <p>{g.origin}</p>
-      </header>}
-
-      {arts.length > 1 && (
-        <nav className="jump-bar" aria-label={pick(W).arts(g.name)}>
-          <span className="small muted">{pick(W).filterLabel}</span>
-          <button className={chip(show === 'all')} aria-pressed={show === 'all'} onClick={() => setShow('all')}>
-            {pick(W).filterAll}
-          </button>
-          <button className={chip(show === 'together')} aria-pressed={show === 'together'} onClick={() => setShow('together')}>
-            {pick(W).readTogether}
-          </button>
-          {arts.map((id) => {
-            const s = systemText(id, lang)
-            return (
-              <button key={id} className={`${chip(show === id)} jump-chip`} aria-pressed={show === id} style={themeStyle(id)} onClick={() => pickArt(id)}>
-                {s.name} <span className="small">{s.native.split(' · ')[0]}</span>
-              </button>
-            )
-          })}
-        </nav>
+      {!bare && (
+        <header className="card group-head art-theme" style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
+          <h2>
+            {pick(W).tradition(g.name)} {group.native !== group.name && <span className="native">{group.native}</span>}
+          </h2>
+          <details className="read-origin small">
+            <summary>{pick(W).whereFrom}</summary>
+            <p>{g.origin}</p>
+          </details>
+        </header>
       )}
 
-      {!(only && arts.length === 1) && !bare && (show === 'all' || show === 'together') && <TogetherCard group={g} together={together} onJump={(id) => pickArt(id as ArtId)} />}
+      {together && <TogetherCard group={g} together={notes ? together : { ...together, notes: [] }} onJump={(id) => jump(id as ArtId)} />}
 
-      {arts.filter((id) => show === 'all' || show === id).map((id) => {
+      {arts.map((id) => {
         const s = systemText(id, lang)
-        const open = isOpen(id)
+        const open = opened.includes(id)
         return (
           <section key={id} id={`art-${id}`} className={`art-section art-theme${open ? '' : ' closed'}`} style={themeStyle(id)} data-art={id}>
             <div className="art-head">
@@ -115,7 +121,7 @@ export default function GroupPage({
                 {s.name} <span className="native">{s.native.split(' · ')[0]}</span>
               </h2>
               <button className="btn secondary art-toggle" aria-expanded={open} aria-controls={`art-body-${id}`} onClick={() => setOpen(id, !open)}>
-                {open ? pick(W).hide : pick(W).show}
+                {open ? pick(W).hide : pick(W).readFull}
               </button>
             </div>
             {open && (

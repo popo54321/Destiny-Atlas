@@ -1,0 +1,60 @@
+// Good days, answer first (ROADMAP J20): one card with the best few days in the search, each with
+// its grade, one line on why and its best time. Every day and its reasons sit in the fold below.
+import type { DayResult } from '../../calendar/gooddays/finder.ts'
+import { VerdictBadge } from '../../shared/agree/AgreeBlock.tsx'
+import { daySentence } from '../../shared/agree/rows.ts'
+import { AGREE_WORDS } from '../../core/agree/index.ts'
+import { WEEKDAY_TH } from '../../calendar/words.th.ts'
+import { pick, type Lang } from '../../i18n/lang.ts'
+import { WEEK, gradeWord } from './choices.ts'
+import TermText from './TermText.tsx'
+import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
+
+/** How many days the answer card shows. */
+export const BEST_SHOWN = 3
+
+export default function BestDays({ days, searched, lang }: { days: DayResult[]; searched: number; lang: Lang }) {
+  const w = pick(W, lang)
+  const aw = pick(AGREE_WORDS, lang)
+  const best = days.filter((d) => d.grade === 'Excellent' || d.grade === 'Good').slice(0, BEST_SHOWN)
+  return (
+    <section className="card gd-best" aria-labelledby="gd-best-title">
+      <h3 id="gd-best-title">{w.bestDays}</h3>
+      {best.length === 0 ? (
+        <p className="small">{w.noGoodDay(searched)}</p>
+      ) : (
+        <ol className="gd-best-list">
+          {best.map((d) => {
+            const one = d.arts.length === 1 ? d.arts[0] : null
+            return (
+              <li key={d.iso} className={`grade-${d.grade.toLowerCase()}`}>
+                <span className="gd-best-head">
+                  <b>{d.iso}</b> <span className="muted">{lang === 'th' ? WEEKDAY_TH[WEEK[d.weekday]] : WEEK[d.weekday]}</span>{' '}
+                  {d.together ? <VerdictBadge v={d.together.head.verdict} lang={lang} /> : <span className={`grade ${d.grade.toLowerCase()}`}>{gradeWord(d.grade, lang)}</span>}
+                </span>
+                {d.together ? (
+                  <span className="small">
+                    {daySentence(d.together, lang)}
+                    {d.together.head.total > 0 && d.together.head.verdict !== 'split' && <span className="muted"> · {aw.agreeCount(d.together.head.agree, d.together.head.total)}</span>}
+                  </span>
+                ) : (
+                  one?.reasons[0] && (
+                    <span className="small">
+                      <TermText s={one.reasons[0]} />
+                    </span>
+                  )
+                )}
+                {one?.best && (
+                  <span className="small gd-best-time">
+                    {w.bestTime}
+                    <TermText s={one.best} />
+                  </span>
+                )}
+              </li>
+            )
+          })}
+        </ol>
+      )}
+    </section>
+  )
+}
