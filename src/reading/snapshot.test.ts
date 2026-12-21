@@ -67,7 +67,7 @@ function readingsFor(p: (typeof PEOPLE)[number]): Reading[] {
   const kua = kuaProfile(solarYearMonth(base.utcMillis).year, gender)
   out.push(flyingStarsReading({ kua, homes: [HOME], today }))
   out.push(nineStarReading(nineStarChart(base), today))
-  out.push(thaiReading(thaiChart(base)))
+  out.push(thaiReading(thaiChart(base, today)))
   const vc = vedicFromChart(base)
   out.push(vedicReading(vc, { gender, today, extras: vedicExtras(vc, today) }))
   out.push(westernReading(westernChart(base.utcMillis, { timeKnown: !!p.input.time, latitude: p.input.latitude, longitude: p.input.longitude }), today))

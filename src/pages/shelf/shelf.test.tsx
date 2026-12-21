@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// The two list sections' pages: the intro with the cow and the notice, the
+// The list sections' pages (charms, places to pray, signs): the intro with the cow and the notice, the
 // filters, the cards and the detail, and the "being filled in" state when a list
 // is empty. Thai and English.
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
@@ -9,6 +9,9 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import CharmsPage from '../charms/CharmsPage.tsx'
 import PrayPage from '../pray/PrayPage.tsx'
 import PlannedPage from '../planned/PlannedPage.tsx'
+import SignsPage from '../signs/SignsPage.tsx'
+import { filterSigns, orderedReadings, signTraditions, topicCounts } from '../signs/filters.ts'
+import { SIGNS } from '../../sections/signs/data.ts'
 import { filterStones } from '../charms/filters.ts'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from '../pray/filters.ts'
 import { suggestStones } from '../charms/bracelet.ts'
@@ -71,7 +74,7 @@ describe('Places to pray', () => {
     expect(box.textContent).toContain('อยากขอเรื่องอะไร')
     const countries = [...box.querySelectorAll('select option')].map((o) => o.textContent)
     expect(countries.slice(0, 3)).toEqual(['ทั้งหมด', 'ไทย', 'เมียนมา'])
-    const topic = [...box.querySelectorAll<HTMLButtonElement>('.pray-topic')].find((b) => b.textContent?.includes('ความรัก'))!
+    const topic = [...box.querySelectorAll<HTMLButtonElement>('.shelf-topic')].find((b) => b.textContent?.includes('ความรัก'))!
     act(() => topic.click())
     expect(topic.getAttribute('aria-pressed')).toBe('true')
     expect(box.querySelector('.shelf-card strong')?.textContent).toBe('ศาลพระตรีมูรติ เซ็นทรัลเวิลด์')
@@ -95,6 +98,38 @@ describe('Places to pray', () => {
   })
 })
 
+describe('Signs and everyday beliefs', () => {
+  it('lists the signs by topic, opens one with each tradition side by side, and shows the ways to undo bad luck', () => {
+    show(<SignsPage />, 'th')
+    expect(box.querySelector('[data-pose="lizard"]')).toBeTruthy()
+    expect(box.textContent).toContain('ลางแบบไหน')
+    const topic = [...box.querySelectorAll<HTMLButtonElement>('.shelf-topic')].find((b) => b.textContent?.includes('สัตว์'))!
+    act(() => topic.click())
+    expect(box.querySelector('.shelf-card strong')?.textContent).toBe('จิ้งจกทัก')
+    click('จิ้งจกทัก')
+    expect(box.textContent).toContain('แต่ละความเชื่อว่าอย่างไร')
+    expect(box.querySelectorAll('.sign-reading').length).toBeGreaterThan(2)
+    click('กลับไปที่รายการ')
+    click('วิธีแก้เคล็ด')
+    expect(box.textContent).toContain('ปล่อยปลา ปล่อยนก')
+  })
+  it('shows the eye-twitch tables in English', () => {
+    show(<SignsPage />)
+    click('Your eye twitches')
+    expect(box.querySelectorAll('.sign-table').length).toBe(2)
+    expect(box.textContent).toContain('What we know')
+  })
+  it('filters by topic and tradition, the chosen tradition first', () => {
+    expect(filterSigns(SIGNS, 'body', null).every((s) => s.topic === 'body')).toBe(true)
+    expect(filterSigns(SIGNS, null, 'korean').every((s) => s.readings.some((r) => r.tradition === 'korean'))).toBe(true)
+    expect(signTraditions(SIGNS)[0]).toBe('thai')
+    expect(Object.values(topicCounts(SIGNS, null)).reduce((a, b) => a + b, 0)).toBe(SIGNS.length)
+    const sneeze = SIGNS.find((s) => s.id === 'sneeze')!
+    expect(orderedReadings(sneeze, 'japanese')[0].tradition).toBe('japanese')
+    expect(orderedReadings(sneeze, null)[0].tradition).toBe('thai')
+  })
+})
+
 describe('empty and planned pages', () => {
   it('draws the cow with “being filled in”', () => {
     const html = renderToStaticMarkup(<EmptyShelf pose="wai" />)
@@ -103,9 +138,9 @@ describe('empty and planned pages', () => {
   })
   it('says a planned section is not started, and what it will hold', () => {
     for (const lang of ['en', 'th'] as const) {
-      show(<PlannedPage id="signs" />, lang)
+      show(<PlannedPage id="house" />, lang)
       expect(box.textContent).toContain(lang === 'en' ? 'Planned, not started yet' : 'ยังไม่ได้เริ่มทำ')
-      expect(box.textContent).toContain(lang === 'en' ? 'eye twitching' : 'ตากระตุก')
+      expect(box.textContent).toContain(lang === 'en' ? 'feng shui compass' : 'เข็มทิศฮวงจุ้ย')
       act(() => root?.unmount())
       root = null
       box.remove()

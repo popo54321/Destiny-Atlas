@@ -9,8 +9,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { PLACES } from '../../sections/pray/data.ts'
 import { PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sections/pray/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { Lines, Part, Picker, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
-import { SHELF_WORDS } from '../shelf/words.ts'
+import { Lines, Part, Picker, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from './filters.ts'
 import { PRAY_WORDS } from './words.ts'
 import './pray.css'
@@ -81,32 +80,6 @@ function PlaceDetail({ p, onBack }: { p: Place; onBack: () => void }) {
   )
 }
 
-/** The topic buttons: what to ask for, with how many places each has. */
-function Topics({ value, country, onChange }: { value: PrayWish | null; country: Country | null; onChange: (v: PrayWish | null) => void }) {
-  const w = useWords(PRAY_WORDS)
-  const all = useWords(SHELF_WORDS).all
-  const counts = wishCounts(PLACES, country)
-  return (
-    <section className="pray-topics-box" aria-labelledby="pray-topics-title">
-      <h3 id="pray-topics-title">{w.topicsTitle}</h3>
-      <div className="pray-topics" role="group" aria-labelledby="pray-topics-title">
-        {PRAY_WISHES.map((id) => (
-          <button key={id} className={`pray-topic${value === id ? ' active' : ''}`} aria-pressed={value === id} disabled={!counts[id]} onClick={() => onChange(value === id ? null : id)}>
-            <span className="pray-topic-icon" aria-hidden="true">
-              {WISH_ICON[id]}
-            </span>
-            <span className="pray-topic-name">{w.wish[id]}</span>
-            <span className="pray-topic-count small">{w.places(counts[id])}</span>
-          </button>
-        ))}
-        <button className={`pray-topic pray-topic-all${value === null ? ' active' : ''}`} aria-pressed={value === null} onClick={() => onChange(null)}>
-          <span className="pray-topic-name">{all}</span>
-        </button>
-      </div>
-    </section>
-  )
-}
-
 export default function PrayPage() {
   usePageArt(null)
   const [lang] = useLang()
@@ -128,12 +101,19 @@ export default function PrayPage() {
     )
 
   const places = filterPlaces(PLACES, country, wish)
+  const counts = wishCounts(PLACES, country)
   return (
     <div className="shelf-page pray-page">
       <ShelfIntro pose="wai" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
-      <Topics value={wish} country={country} onChange={setWish} />
+      <Topics
+        id="pray-topics-title"
+        title={w.topicsTitle}
+        options={PRAY_WISHES.map((id) => ({ id, icon: WISH_ICON[id], label: w.wish[id], count: counts[id], countLabel: w.places(counts[id]) }))}
+        value={wish}
+        onChange={setWish}
+      />
       <div className="shelf-filters">
         <Picker label={w.country} options={placeCountries(PLACES).map((id) => ({ id, label: w.countries[id] }))} value={country} onChange={setCountry} />
       </div>
