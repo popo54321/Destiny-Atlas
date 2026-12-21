@@ -54,3 +54,10 @@
 .mt-tech ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
 .mt-tech p { margin: 0.3rem 0 0; }
 .mt-tech summary { cursor: pointer; }
+
+/* Answer first (ROADMAP J20): the people and the purpose behind Adjust, one card with the verdict,
+   each art's score and the first thing to do, and the rest under "Why?". */
+.mt-first { margin: 0.7rem 0 0; }
+.mt-why > .fold-body { display: grid; gap: 0.8rem; }
+.mt-why > .fold-body > * { margin: 0; }
+.mt-how > summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; }

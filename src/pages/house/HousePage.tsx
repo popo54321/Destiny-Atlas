@@ -11,7 +11,7 @@ import { TIPS } from '../../sections/house/data.ts'
 import { HOUSE_TRADITIONS, type HouseTip, type HouseTopic, type HouseTradition } from '../../sections/house/types.ts'
 import type { Both } from '../../sections/content.types.ts'
 import type { TabProps } from '../../sections/types.ts'
-import { Lines, Part, Picker, Pills, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { Lines, Part, Picker, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { Directions, MovingDay } from './Directions.tsx'
 import { openGoodDay } from './links.ts'
 import { filterTips, tipTopics } from './filters.ts'
@@ -88,10 +88,13 @@ export default function HousePage({ go }: TabProps) {
         <Directions go={go} />
         <MovingDay go={go} />
       </div>
-      <div className="shelf-filters">
-        <Pills label={w.tradition} options={HOUSE_TRADITIONS.map((id) => ({ id, label: w.traditions[id] }))} value={tradition} onChange={setTradition} />
-        <Picker label={w.topic} options={topics.map((id) => ({ id, label: w.topics[id] }))} value={shownTopic} onChange={setTopic} />
-      </div>
+      {/* Whose belief and which part of the home sit behind Adjust (ROADMAP J20). */}
+      <ShelfAdjust shown={tips.length} total={TIPS.length} on={[tradition && w.traditions[tradition], shownTopic && w.topics[shownTopic]].filter((x): x is string => !!x)} onClear={() => { setTradition(null); setTopic(null) }}>
+        <div className="shelf-filters">
+          <Pills label={w.tradition} options={HOUSE_TRADITIONS.map((id) => ({ id, label: w.traditions[id] }))} value={tradition} onChange={setTradition} />
+          <Picker label={w.topic} options={topics.map((id) => ({ id, label: w.topics[id] }))} value={shownTopic} onChange={setTopic} />
+        </div>
+      </ShelfAdjust>
       <ShelfList pose="greet" total={TIPS.length} shown={tips.length} onReset={() => { setTradition(null); setTopic(null) }}>
         {tips.map((x) => (
           <ShelfCard key={x.id} title={t(x.names)} sub={`${w.traditions[x.tradition]} · ${w.topics[x.topic]}`} text={t(x.summary)} tags={[]} onOpen={() => show(x.id)} />

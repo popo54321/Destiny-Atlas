@@ -11,4 +11,5 @@ export const TH: ShelfWords = {
   sources: 'ที่มาของข้อมูล',
   count: (n) => `ตอนนี้มี ${n} รายการ`,
   cowAlt: 'เจ้าวัวรอให้หน้านี้มีข้อมูล',
+  filterTitle: 'เลือกสิ่งที่จะแสดง',
 }

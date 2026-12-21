@@ -37,4 +37,7 @@ export interface FestivalWords {
   findDay: string
   alsoCalled: string
   beliefNote: string
+  /** Answer first (ROADMAP J20): the heading of the Adjust panel, and the line beside Adjust. */
+  adjustTitle: string
+  shownShort: (n: number, year: number) => string
 }

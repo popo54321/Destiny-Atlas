@@ -101,8 +101,8 @@ describe('shared pages in Thai', () => {
     for (const t of ['Choose a tradition', 'How it works', 'Good at', 'Coming soon']) expect(all).not.toContain(t)
 
     const group = renderToString(<GroupPage group={GROUPS[0]} chart={po} name="Po" personId="p1" />)
-    for (const t of ['อ่านรวมกัน', 'แสดง:', 'จุดที่มาบรรจบกัน']) expect(group).toContain(t)
-    for (const t of ['Read together', 'Show:', 'Where they meet']) expect(group).not.toContain(t)
+    for (const t of ['อ่านรวมกัน', 'อ่านดวงเต็ม', 'จุดที่มาบรรจบกัน', 'ที่มาของศาสตร์']) expect(group).toContain(t)
+    for (const t of ['Read together', 'Full reading', 'Where they meet', 'Where it comes from']) expect(group).not.toContain(t)
 
     const home = renderToString(
       <HomePage sections={[{ id: 'charts', name: 'ดวงชะตา', note: 'x', links: [] }, { id: 'dreams', name: 'ทำนายฝัน', note: 'x', placeholder: true, links: [] }]} more={[]} onGo={() => {}} />,

@@ -4,24 +4,11 @@
 <div class="calendar match-page">
 <h2>Compatibility<!-- --> <span class="muted">合婚</span>
 </h2>
-<p class="muted">Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.</p>
-<div class="controls">
-<p class="small">First person:<!-- --> <b>Po</b> <span class="muted">(change at the top of the page)</span>
-</p>
-<label>Second person<!-- --> <select>
-<option value="london" selected="">London 1987<!-- --> · <!-- -->1987-11-03</option>
-<option value="tokyo">Tokyo 2000, no time<!-- --> · <!-- -->2000-02-29</option>
-</select>
-</label>
-<label>Match for<select>
-<option value="love" selected="">Partner or marriage</option>
-<option value="business">Business partners</option>
-<option value="coworker">Coworker or boss</option>
-<option value="friend">Friends</option>
-<option value="parent">Parent and child</option>
-<option value="siblings">Brothers and sisters</option>
-</select>
-</label>
+<p class="small muted">Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.</p>
+<div class="adjust-row mt-adjust">
+<span class="small adjust-summary">
+<b>Po and London 1987</b> · <!-- -->Partner or marriage</span>
+<button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
 <div class="card mt-summary mt-good">
 <h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
@@ -101,6 +88,19 @@
 <span class="small mt-num">69</span>
 </div>
 </div>
+<p class="small mt-first">
+<b>Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
+<span class="mt-tip">
+<b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
+</p>
+</div>
+<details class="fold fold-main mt-why">
+<summary class="btn fold-main-btn">
+<span class="fold-title">Why?</span>
+<span class="fold-note">What works, what to watch, and each art</span>
+</summary>
+<div class="fold-body">
+<div class="card mt-why-card">
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
@@ -669,6 +669,8 @@
 <button class="btn">Copy the comparison</button>
 <span class="small muted"> <!-- -->Paste it into any AI chat to ask follow-up questions.</span>
 </div>
+</div>
+</details>
 <details class="small muted mt-how">
 <summary>How the scores work</summary>
 <ul>
@@ -688,24 +690,11 @@
 <div class="calendar match-page">
 <h2>Compatibility<!-- --> <span class="muted">合婚</span>
 </h2>
-<p class="muted">Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.</p>
-<div class="controls">
-<p class="small">First person:<!-- --> <b>Po</b> <span class="muted">(change at the top of the page)</span>
-</p>
-<label>Second person<!-- --> <select>
-<option value="london" selected="">London 1987<!-- --> · <!-- -->1987-11-03</option>
-<option value="tokyo">Tokyo 2000, no time<!-- --> · <!-- -->2000-02-29</option>
-</select>
-</label>
-<label>Match for<select>
-<option value="love" selected="">Partner or marriage</option>
-<option value="business">Business partners</option>
-<option value="coworker">Coworker or boss</option>
-<option value="friend">Friends</option>
-<option value="parent">Parent and child</option>
-<option value="siblings">Brothers and sisters</option>
-</select>
-</label>
+<p class="small muted">Two saved people, compared in each art the way that art matches couples or partners. Every art has its own method, so they will not always agree.</p>
+<div class="adjust-row mt-adjust">
+<span class="small adjust-summary">
+<b>Po and London 1987</b> · <!-- -->Partner or marriage</span>
+<button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
 <div class="card mt-summary mt-good">
 <h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
@@ -785,6 +774,19 @@
 <span class="small mt-num">69</span>
 </div>
 </div>
+<p class="small mt-first">
+<b>Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
+<span class="mt-tip">
+<b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
+</p>
+</div>
+<details class="fold fold-main mt-why">
+<summary class="btn fold-main-btn">
+<span class="fold-title">Why?</span>
+<span class="fold-note">What works, what to watch, and each art</span>
+</summary>
+<div class="fold-body">
+<div class="card mt-why-card">
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
@@ -1353,6 +1355,8 @@
 <button class="btn">Copy the comparison</button>
 <span class="small muted"> <!-- -->วางในแชต AI ไหนก็ได้ เพื่อถามต่อ</span>
 </div>
+</div>
+</details>
 <details class="small muted mt-how">
 <summary>How the scores work</summary>
 <ul>

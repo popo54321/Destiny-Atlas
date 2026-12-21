@@ -1,6 +1,7 @@
 // Lucky names and numbers (ชื่อมงคล เบอร์มงคล ทะเบียนรถ, ROADMAP J6): a Thai name checked
 // against the ทักษา of the birth day, and a phone number or a car plate scored the common
 // Thai ways. Everything is worked out in the browser (check.ts).
+import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { useState, type ReactNode } from 'react'
 import { useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
@@ -260,19 +261,22 @@ export default function NamesPage() {
           </button>
         ))}
       </div>
-      <label className="names-field">
-        <span className="small muted">{w.birthDay}</span>
-        <select value={choice ?? ''} onChange={(e) => setPick(e.target.value === 'person' ? 'person' : e.target.value === '' ? null : (Number(e.target.value) as DayPlanet))}>
-          {!personDay && <option value="">…</option>}
-          {who && personDay && <option value="person">{w.fromPerson(who.name, w.day[personDay])}</option>}
-          {BIRTH_DAYS.map((d) => (
-            <option key={d} value={d}>
-              {w.day[d]}
-            </option>
-          ))}
-        </select>
-        <span className="small muted">{w.dayNote}</span>
-      </label>
+      {/* The birth day sits behind Adjust (ROADMAP J20); it starts on the person chosen in the header. */}
+      <AdjustRow className="shelf-adjust" title={w.birthDay} summary={birth ? `${w.bornOn(day)}${choice === 'person' && who ? ` · ${who.name}` : ''}` : w.pickDayFirst}>
+        <label className="names-field">
+          <span className="small muted">{w.birthDay}</span>
+          <select value={choice ?? ''} onChange={(e) => setPick(e.target.value === 'person' ? 'person' : e.target.value === '' ? null : (Number(e.target.value) as DayPlanet))}>
+            {!personDay && <option value="">…</option>}
+            {who && personDay && <option value="person">{w.fromPerson(who.name, w.day[personDay])}</option>}
+            {BIRTH_DAYS.map((d) => (
+              <option key={d} value={d}>
+                {w.day[d]}
+              </option>
+            ))}
+          </select>
+          <span className="small muted">{w.dayNote}</span>
+        </label>
+      </AdjustRow>
       {part === 'name' ? (
         birth ? (
           <NameCheck key={initialName} birth={birth} day={day} initial={initialName} />

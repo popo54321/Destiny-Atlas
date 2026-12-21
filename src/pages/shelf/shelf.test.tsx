@@ -61,7 +61,9 @@ describe('Charms', () => {
     show(<CharmsPage />)
     click('Make a bracelet')
     expect(box.textContent).toContain('Choose a wish or a colour')
+    click('Adjust')
     click('Love')
+    click('Done')
     expect(box.textContent).toContain('Stones that fit')
     expect(box.textContent).toContain('Rose quartz')
   })
@@ -77,12 +79,18 @@ describe('Places to pray', () => {
   it('lists the places by topic first, opens one with how to pray and a map link', () => {
     show(<PrayPage />, 'th')
     expect(box.querySelector('[data-pose="wai"]')).toBeTruthy()
-    expect(box.textContent).toContain('อยากขอเรื่องอะไร')
+    // The topics and the country sit behind "ปรับ" (Adjust, J20); the list shows at once.
+    expect(box.textContent).not.toContain('อยากขอเรื่องอะไร')
+    expect(box.querySelectorAll('.shelf-card').length).toBeGreaterThan(5)
+    click('ปรับ')
+    expect(box.querySelector('.sheet')!.textContent).toContain('อยากขอเรื่องอะไร')
     const countries = [...box.querySelectorAll('select option')].map((o) => o.textContent)
     expect(countries.slice(0, 3)).toEqual(['ทั้งหมด', 'ไทย', 'เมียนมา'])
     const topic = [...box.querySelectorAll<HTMLButtonElement>('.shelf-topic')].find((b) => b.textContent?.includes('ความรัก'))!
     act(() => topic.click())
     expect(topic.getAttribute('aria-pressed')).toBe('true')
+    click('เสร็จ')
+    expect(box.querySelector('.shelf-adjust')!.textContent).toContain('ความรัก')
     expect(box.querySelector('.shelf-card strong')?.textContent).toBe('ศาลพระตรีมูรติ เซ็นทรัลเวิลด์')
     click('ศาลท้าวมหาพรหม')
     expect(box.textContent).toContain('ไหว้อย่างไร')
@@ -108,9 +116,11 @@ describe('Signs and everyday beliefs', () => {
   it('lists the signs by topic, opens one with each tradition side by side, and shows the ways to undo bad luck', () => {
     show(<SignsPage />, 'th')
     expect(box.querySelector('[data-pose="lizard"]')).toBeTruthy()
-    expect(box.textContent).toContain('ลางแบบไหน')
+    click('ปรับ')
+    expect(box.querySelector('.sheet')!.textContent).toContain('ลางแบบไหน')
     const topic = [...box.querySelectorAll<HTMLButtonElement>('.shelf-topic')].find((b) => b.textContent?.includes('สัตว์'))!
     act(() => topic.click())
+    click('เสร็จ')
     expect(box.querySelector('.shelf-card strong')?.textContent).toBe('จิ้งจกทัก')
     click('จิ้งจกทัก')
     expect(box.textContent).toContain('แต่ละความเชื่อว่าอย่างไร')

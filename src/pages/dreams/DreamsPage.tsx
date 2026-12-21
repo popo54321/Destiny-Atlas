@@ -12,7 +12,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { DREAMS, DREAM_TIMING } from '../../sections/dreams/data.ts'
 import { DREAM_THEMES, type Dream, type DreamTheme } from '../../sections/dreams/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { Part, Picker, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { filterDreams } from './filters.ts'
 import { DREAMS_WORDS } from './words.ts'
 import './dreams.css'
@@ -177,8 +177,11 @@ export default function DreamsPage() {
           <span className="small muted">{w.search}</span>
           <input type="search" value={query} placeholder={w.searchHint} onChange={(e) => setQuery(e.target.value)} />
         </label>
-        <Picker label={w.theme} options={DREAM_THEMES.map((id) => ({ id, label: w.themes[id] }))} value={theme} onChange={setTheme} />
       </div>
+      {/* The kind of dream sits behind Adjust (ROADMAP J20); the search box stays in view. */}
+      <ShelfAdjust shown={found.length} total={DREAMS.length} on={theme ? [w.themes[theme]] : []} onClear={() => setTheme(null)}>
+        <Picker label={w.theme} options={DREAM_THEMES.map((id) => ({ id, label: w.themes[id] }))} value={theme} onChange={setTheme} />
+      </ShelfAdjust>
       <ShelfList pose="dream" total={DREAMS.length} shown={found.length} onReset={() => { setQuery(''); setTheme(null) }}>
         {found.map((d) => (
           <ShelfCard

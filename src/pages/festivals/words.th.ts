@@ -29,4 +29,6 @@ export const TH: FestivalWords = {
   findDay: 'เปิดหน้าหาฤกษ์',
   alsoCalled: 'ชื่ออื่น',
   beliefNote: 'เป็นธรรมเนียมและความเชื่อ แต่ละบ้านและแต่ละวัดทำต่างกันได้',
+  adjustTitle: 'ดูปีไหน เทศกาลของชาติไหน',
+  shownShort: (n, year) => `${n} เทศกาลในปี ${year}`,
 }

@@ -65,3 +65,17 @@
 
 /* "Times for": the town search under the place list (ROADMAP 8e). */
 .controls .gd-town { display: flex; flex-direction: column; gap: 0.25rem; flex: 1; min-width: min(240px, 100%); }
+
+/* Answer first (ROADMAP J20): the best days in one card, every day folded below. */
+.gd-best h3 { margin: 0 0 0.5rem; }
+.gd-best-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.gd-best-list li { display: grid; gap: 0.15rem; padding-left: 0.6rem; border-left: 4px solid var(--border); min-width: 0; overflow-wrap: anywhere; }
+.gd-best-list li.grade-excellent, .gd-best-list li.grade-good { border-left-color: var(--wood); }
+.gd-best-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.5rem; }
+.gd-adjust .adjust-summary { font-weight: 600; }
+.adjust-sheet .gd-arts .person-chip { min-height: 2.75rem; }
+.adjust-sheet .controls { display: grid; gap: 0.8rem; }
+.adjust-sheet .controls label { display: grid; gap: 0.3rem; }
+.adjust-sheet .controls label.check { display: flex; align-items: center; gap: 0.6rem; }
+.gd-every > .fold-body > .good-list { margin-top: 0.6rem; }
+.gd-pick { min-width: 2.75rem; min-height: 2.75rem; justify-content: center; }

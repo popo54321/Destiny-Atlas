@@ -30,6 +30,8 @@ const EN: FestivalWords = {
   findDay: 'Open Good days',
   alsoCalled: 'Also called',
   beliefNote: 'These are customs and beliefs. Families and temples keep them in different ways.',
+  adjustTitle: 'Which year, and whose festivals',
+  shownShort: (n, year) => `${n === 1 ? '1 festival' : `${n} festivals`} in ${year}`,
 }
 
 export const FESTIVAL_WORDS = { en: EN, th: TH }

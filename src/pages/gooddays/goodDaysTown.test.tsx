@@ -14,6 +14,7 @@ vi.mock('../../i18n/lang.ts', async (orig) => {
 import { renderToString } from 'react-dom/server'
 import { inLang } from '../../golden/fixtures.ts'
 import GoodDaysView from './GoodDaysView.tsx'
+import SearchControls from './SearchControls.tsx'
 import ChartForm from '../../chart/ChartForm.tsx'
 import { BUILT_IN_PLACES } from '../../chart/engine/places.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
@@ -47,13 +48,21 @@ describe('Good days times for any town', () => {
     expect(tokyo).toContain('Times are for Tokyo.')
   })
 
-  it('offers another town in Thai and English, next to Bangkok and the birth place', () => {
-    const th = inLang('th', () => renderToString(<GoodDaysView />))
+  it('offers another town in Thai and English, next to Bangkok and the birth place, in the Adjust panel', () => {
+    // Since J20 the search sits in the panel behind Adjust (SearchControls); the page shows what it searches for.
+    const noop = () => {}
+    const controls = (lang: 'en' | 'th') => (
+      <SearchControls purposeId="contract" setPurposeId={noop} from="2026-12-15" setFrom={noop} daysText="30" setDaysText={noop} span={30} when="all" setWhen={noop} sortBy="score" setSortBy={noop} placeChoice="bangkok" setPlaceChoice={noop} town={null} setTown={noop} place={BANGKOK} placeName="Bangkok" daytime={false} setDaytime={noop} useChart setUseChart={noop} who={null} lang={lang} />
+    )
+    const th = inLang('th', () => renderToString(controls('th')))
     expect(th).toContain('กรุงเทพฯ')
     expect(th).toContain('ที่เกิด')
     expect(th).toContain('เมืองอื่น…')
-    const en = inLang('en', () => renderToString(<GoodDaysView />))
-    expect(en).toContain('Another town…')
+    expect(inLang('en', () => renderToString(controls('en')))).toContain('Another town…')
+    const page = inLang('en', () => renderToString(<GoodDaysView />))
+    expect(page).toContain('What for: Signing a contract or deal · 30 days from 2026-12-15')
+    expect(page).toContain('aria-haspopup="dialog"')
+    expect(page).toContain('The best days')
   })
 
   it('Birth details uses the same search box', () => {

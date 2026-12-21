@@ -11,7 +11,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { PLACES } from '../../sections/pray/data.ts'
 import { PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sections/pray/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { Lines, Part, Picker, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
+import { Lines, Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from './filters.ts'
 import { PRAY_WORDS } from './words.ts'
 import './pray.css'
@@ -113,16 +113,19 @@ export default function PrayPage() {
       <ShelfIntro pose="wai" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
-      <Topics
-        id="pray-topics-title"
-        title={w.topicsTitle}
-        options={PRAY_WISHES.map((id) => ({ id, icon: WISH_ICON[id], label: w.wish[id], count: counts[id], countLabel: w.places(counts[id]) }))}
-        value={wish}
-        onChange={setWish}
-      />
-      <div className="shelf-filters">
-        <Picker label={w.country} options={placeCountries(PLACES).map((id) => ({ id, label: w.countries[id] }))} value={country} onChange={setCountry} />
-      </div>
+      {/* What to ask for and the country sit behind Adjust (ROADMAP J20). */}
+      <ShelfAdjust shown={places.length} total={PLACES.length} on={[wish && `${WISH_ICON[wish]} ${w.wish[wish]}`, country && w.countries[country]].filter((x): x is string => !!x)} onClear={() => { setCountry(null); setWish(null) }}>
+        <Topics
+          id="pray-topics-title"
+          title={w.topicsTitle}
+          options={PRAY_WISHES.map((id) => ({ id, icon: WISH_ICON[id], label: w.wish[id], count: counts[id], countLabel: w.places(counts[id]) }))}
+          value={wish}
+          onChange={setWish}
+        />
+        <div className="shelf-filters">
+          <Picker label={w.country} options={placeCountries(PLACES).map((id) => ({ id, label: w.countries[id] }))} value={country} onChange={setCountry} />
+        </div>
+      </ShelfAdjust>
       {wish && (
         <p className="pray-chosen">
           <strong>

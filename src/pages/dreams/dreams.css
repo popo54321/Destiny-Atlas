@@ -16,3 +16,4 @@
 .dream-about details > summary { cursor: pointer; }
 .dream-about ul, .dream-about p { margin: 0.4rem 0 0; }
 .dream-about li + li { margin-top: 0.3rem; }
+.dream-search input { min-height: 2.75rem; }

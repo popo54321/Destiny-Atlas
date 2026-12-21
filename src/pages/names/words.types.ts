@@ -10,6 +10,8 @@ export interface NamesWords {
   /** The three parts of the page. */
   parts: { name: string; phone: string; plate: string }
   birthDay: string
+  /** The line beside Adjust: the birth day the checks use (ROADMAP J20). */
+  bornOn: (day: string) => string
   /** The option that takes the birth day from the person chosen in the header. */
   fromPerson: (name: string, day: string) => string
   day: Record<DayPlanet, string>

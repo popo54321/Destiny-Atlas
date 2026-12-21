@@ -24,20 +24,28 @@ export interface ReadingsPageWords {
   whereTheyMeet: string
   tradition: (name: string | number) => string
   arts: (name: string | number) => string
-  filterLabel: string
-  filterAll: string
-  readTogether: string
   hide: string
-  show: string
+  /** The button that opens one art's full reading. */
+  readFull: string
   editDetails: string
   allSystems: string
-  /** The chip that goes back to the readings when the choice of what to see is not everything. */
-  yourReadings: string
   luckyTitle: string
   elementsTitle: string
   lifePeriods: string
   fixTheBirthDetails: string
   luckyNote: string
-  familyFilterLabel: string
-  familyFilterAll: string
+  /** The heading of the Adjust panel. */
+  adjustTitle: string
+  familyLabel: string
+  cultureLabel: string
+  everything: string
+  all: string
+  /** The line beside Adjust: what the page shows now. */
+  showing: (what: string) => string
+  /** The fold in a culture's or family's heading that holds where it comes from. */
+  whereFrom: string
+  /** The fold at the foot of "Everything" that holds the All systems page. */
+  howEachArtWorks: string
+  howEachArtWorksNote: string
+  moreAboutYou: string
 }

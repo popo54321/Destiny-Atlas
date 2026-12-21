@@ -42,20 +42,41 @@ describe('group pages render', () => {
       expect(html).toContain('--accent:')
     })
   }
-  it('an art asked for is shown on its own, open, with no long scroll', () => {
+  it('opens on the card of main results, with every art closed (answer first, J20)', () => {
+    const g = GROUPS[0]
+    const html = renderToString(<GroupPage group={g} chart={po} name="Po" personId="p1" />)
+    expect(html.indexOf(`together-${g.id}`)).toBeLessThan(html.indexOf(`id="art-${g.arts[0]}"`))
+    for (const a of g.arts) {
+      expect(html).toContain(`id="art-${a}"`)
+      expect(html).not.toContain(`id="art-body-${a}"`)
+    }
+    expect(html).toContain('Full reading')
+    // Where the arts agree or differ folds up under the card.
+    expect(html).toMatch(/<details class="together-more"><summary[^>]*>Where they meet/)
+  })
+  it('an art asked for starts open; the others stay closed', () => {
     const g = GROUPS[0]
     const html = renderToString(<GroupPage group={g} chart={po} name="Po" personId="p1" focus={g.arts[1]} />)
     expect(html).toContain(`id="art-body-${g.arts[1]}"`)
-    for (const a of g.arts.filter((x) => x !== g.arts[1])) expect(html).not.toContain(`id="art-${a}"`)
-    expect(html).not.toContain(`together-${g.id}`)
+    for (const a of g.arts.filter((x) => x !== g.arts[1])) {
+      expect(html).toContain(`id="art-${a}"`)
+      expect(html).not.toContain(`id="art-body-${a}"`)
+    }
+    expect(html).toContain(`together-${g.id}`)
   })
-  it('closed sections leave the art out', () => {
-    mem.set('bazi.groupOpen.v1', JSON.stringify(['ziwei']))
-    const html = renderToString(<GroupPage group={GROUPS[0]} chart={po} personId="p1" />)
-    expect(html).toContain('id="art-ziwei"')
-    expect(html).not.toContain('id="art-body-ziwei"')
-    expect(html).toContain('id="art-body-bazi"')
-    mem.delete('bazi.groupOpen.v1')
+  it('reads numerology with Thai on one card, when it comes along as an extra', () => {
+    const thai = GROUPS.find((g) => g.id === 'thai')!
+    const html = renderToString(<GroupPage group={thai} only={['thai']} extra={['numerology']} chart={po} name="Po" personId="p1" />)
+    expect(html).toContain('together-thai')
+    expect(html).toContain('id="art-thai"')
+    expect(html).toContain('id="art-numerology"')
+    expect(html.match(/class="together-art"/g)).toHaveLength(2)
+  })
+  it('leaves out the notes for a single art chosen in the header', () => {
+    const g = GROUPS[0]
+    const html = renderToString(<GroupPage group={g} only={[g.arts[0]]} chart={po} name="Po" personId="p1" />)
+    expect(html).toContain('At a glance')
+    expect(html).not.toContain('together-more')
   })
   it('All systems page lists every group', () => {
     const html = renderToString(<SystemsPage onPick={() => {}} onPickGroup={() => {}} />)

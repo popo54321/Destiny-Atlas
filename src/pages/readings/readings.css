@@ -1,0 +1,20 @@
+/* The Readings page, answer first (ROADMAP J20): whose chart and Adjust, each culture's card of main
+   results, one closed row per art, and the folds under "More about you". */
+.read-adjust { margin: 0 0 0.8rem; }
+.read-adjust .adjust-summary { display: grid; gap: 0.15rem; }
+.read-who .link { min-height: 2.75rem; padding: 0 0.2rem; }
+.read-origin { margin: 0.2rem 0 0; }
+.read-origin > summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; color: var(--accent); font-weight: 600; }
+.read-origin p { margin: 0 0 0.4rem; }
+.group-head h2, .family-head h2 { margin-bottom: 0; }
+.group-page > .art-section { margin: 0.5rem 0 0.8rem; }
+.art-head { flex-wrap: wrap; }
+.art-head h2 { min-width: 0; overflow-wrap: anywhere; }
+.art-toggle { min-height: 2.75rem; }
+.art-section.closed .art-head { padding: 0.6rem 0 0.5rem; }
+.together-more { margin-top: 0.4rem; }
+.together-more > summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; margin: 0; }
+.together-jump { min-height: 2.75rem; }
+.read-more { margin-top: 1.4rem; }
+.read-more > h3 { margin: 0 0 0.6rem; }
+.read-systems { margin-top: 1rem; }

@@ -66,8 +66,14 @@ describe('festivals page', () => {
     await show()
     expect(box.textContent).toContain('Festivals and offerings')
     expect(box.querySelectorAll('.shelf-card').length).toBe(FESTIVALS.length)
+    // The year and the culture sit behind Adjust (J20); the line beside it says what shows.
+    expect(box.querySelector('.shelf-adjust')!.textContent).toContain(`${FESTIVALS.length} festivals in`)
+    expect(box.querySelector('.festival-year')).toBeNull()
+    click('Adjust')
     click('Japanese')
+    click('Done')
     expect(box.querySelectorAll('.shelf-card').length).toBe(FESTIVALS.filter((f) => f.culture === 'japanese').length)
+    expect(box.querySelector('.shelf-adjust')!.textContent).toContain('Japanese')
     click('Obon')
     expect(box.textContent).toContain('What to offer')
     expect(box.textContent).toContain('cucumber horse')
@@ -76,9 +82,11 @@ describe('festivals page', () => {
 
   it('switches the year and shows that year’s date in the detail', async () => {
     await show()
+    click('Adjust')
     const now = Number(box.querySelector('.festival-year-now')!.textContent)
     click(`${now + 1} ›`)
     expect(box.querySelector('.festival-year-now')!.textContent).toBe(String(now + 1))
+    click('Done')
     click('Loy Krathong')
     expect(box.textContent).toContain(`${now + 1}:`)
   })

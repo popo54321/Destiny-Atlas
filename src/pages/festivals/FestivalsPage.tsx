@@ -15,6 +15,7 @@ import { CULTURES, type Culture, type Festival, type GoodDaysLink } from '../../
 import { askGoodDays } from '../gooddays/handoff.ts'
 import { addDays } from '../../core/time/date.ts'
 import { Lines, Part, Pills, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { dateLabel, festivalsOf, goodDaysFrom, isOver, nextFestival, daysBetween } from './list.ts'
 import { FESTIVAL_WORDS } from './words.ts'
 import './festivals.css'
@@ -148,11 +149,13 @@ export default function FestivalsPage({ go }: TabProps) {
           {CULTURE_ICON[next.f.culture]} {w.nextUp(t(next.f.names), next.days)}
         </button>
       )}
-      <div className="shelf-filters">
-        <YearSwitch year={year} onChange={setYear} />
-        <Pills label={w.culture} options={CULTURES.map((id) => ({ id, label: `${CULTURE_ICON[id]} ${w.cultures[id]}` }))} value={culture} onChange={setCulture} />
-      </div>
-      <p className="small muted">{w.shown(list.length, year)}</p>
+      {/* The year and the culture sit behind Adjust (ROADMAP J20). */}
+      <AdjustRow className="shelf-adjust" title={w.adjustTitle} summary={[w.shownShort(list.length, year), culture && `${CULTURE_ICON[culture]} ${w.cultures[culture]}`].filter(Boolean).join(' · ')}>
+        <div className="shelf-filters">
+          <YearSwitch year={year} onChange={setYear} />
+          <Pills label={w.culture} options={CULTURES.map((id) => ({ id, label: `${CULTURE_ICON[id]} ${w.cultures[id]}` }))} value={culture} onChange={setCulture} />
+        </div>
+      </AdjustRow>
       <ShelfList pose="greet" total={FESTIVALS.length} shown={list.length} onReset={() => setCulture(null)}>
         {list.map(({ f, date }) => (
           <ShelfCard

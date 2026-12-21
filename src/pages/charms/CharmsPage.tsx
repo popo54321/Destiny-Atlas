@@ -7,7 +7,8 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { CHARM_RECIPES, STONES } from '../../sections/charms/data.ts'
 import { CHARM_WISHES, STONE_COLOURS, type CharmWish, type Stone, type StoneColour } from '../../sections/charms/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { EmptyShelf, Lines, Part, Pills, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { EmptyShelf, Lines, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { recipesFor, suggestStones } from './bracelet.ts'
 import { filterStones } from './filters.ts'
 import { CHARMS_WORDS } from './words.ts'
@@ -70,13 +71,14 @@ function Maker({ onOpen }: { onOpen: (id: string) => void }) {
   return (
     <>
       <p>{w.makerIntro}</p>
-      <div className="shelf-filters">
-        <Pills label={w.forWhat} options={CHARM_WISHES.map((id) => ({ id, label: w.wish[id] }))} value={wish} onChange={setWish} />
-        <Pills label={w.colour} options={STONE_COLOURS.map((id) => ({ id, label: w.colours[id] }))} value={colour} onChange={setColour} />
-      </div>
-      {!wish && !colour ? (
-        <p className="muted">{w.pickFirst}</p>
-      ) : (
+      {/* The wish and the colour sit behind Adjust (ROADMAP J20). */}
+      <AdjustRow className="shelf-adjust" title={w.maker} summary={[wish && w.wish[wish], colour && w.colours[colour]].filter(Boolean).join(' · ') || w.pickFirst}>
+        <div className="shelf-filters">
+          <Pills label={w.forWhat} options={CHARM_WISHES.map((id) => ({ id, label: w.wish[id] }))} value={wish} onChange={setWish} />
+          <Pills label={w.colour} options={STONE_COLOURS.map((id) => ({ id, label: w.colours[id] }))} value={colour} onChange={setColour} />
+        </div>
+      </AdjustRow>
+      {!wish && !colour ? null : (
         <>
           <h3>{w.fitStones}</h3>
           {stones.length ? (
@@ -136,10 +138,12 @@ export default function CharmsPage() {
       </div>
       {shelf === 'stones' ? (
         <>
-          <div className="shelf-filters">
-            <Pills label={w.forWhat} options={CHARM_WISHES.map((id) => ({ id, label: w.wish[id] }))} value={wish} onChange={setWish} />
-            <Pills label={w.colour} options={STONE_COLOURS.map((id) => ({ id, label: w.colours[id] }))} value={colour} onChange={setColour} />
-          </div>
+          <ShelfAdjust shown={stones.length} total={STONES.length} on={[wish && w.wish[wish], colour && w.colours[colour]].filter((x): x is string => !!x)} onClear={() => { setWish(null); setColour(null) }}>
+            <div className="shelf-filters">
+              <Pills label={w.forWhat} options={CHARM_WISHES.map((id) => ({ id, label: w.wish[id] }))} value={wish} onChange={setWish} />
+              <Pills label={w.colour} options={STONE_COLOURS.map((id) => ({ id, label: w.colours[id] }))} value={colour} onChange={setColour} />
+            </div>
+          </ShelfAdjust>
           <ShelfList pose="bracelet" total={STONES.length} shown={stones.length} onReset={() => { setWish(null); setColour(null) }}>
             {stones.map((s) => (
               <ShelfCard key={s.id} title={t(s.names)} sub={s.colours.map((c) => w.colours[c]).join(', ')} text={t(s.saidToHelp)} tags={s.wishes.map((x) => w.wish[x])} onOpen={() => show(s.id)} />

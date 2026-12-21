@@ -109,8 +109,12 @@ describe('Compatibility in Thai', () => {
     _resetPeopleCache()
     const html = renderToString(<MatchPage />)
     expect(html).toContain('ดวงสมพงษ์')
-    expect(html).toContain('คนที่สอง')
+    // The second person and what the match is for sit behind "ปรับ" (Adjust), named in the line beside it (J20).
+    expect(html).toContain('Po กับ Qi')
+    expect(html).toContain('คู่ครองหรือคู่แต่งงาน')
+    expect(html).toContain('>ปรับ<')
     expect(html).toContain('ดวงจีน')
     expect(html).not.toContain('Second person')
+    expect(html).not.toContain('Adjust')
   })
 })

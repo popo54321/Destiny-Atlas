@@ -10,7 +10,9 @@ const TAG: Record<NoteKind, { en: string; th: string }> = {
   note: { en: W.en.note, th: W.th.note },
 }
 
-/** `group` carries the culture's name in the reader's language (see groupText). */
+/**
+ * The answer card of a culture's readings (ROADMAP J20): each art's main results side by side. Where
+ * the arts agree or differ folds up under it. `group` carries the culture's name in the reader's language (see groupText). */
 export default function TogetherCard({ group, together, onJump }: { group: GroupInfo; together: Together; onJump: (id: string) => void }) {
   const [lang] = useLang()
   const single = together.arts.length === 1
@@ -46,8 +48,8 @@ export default function TogetherCard({ group, together, onJump }: { group: Group
         ))}
       </div>
       {together.notes.length > 0 && (
-        <>
-          <h3 className="together-sub">{single ? pick(W).acrossTraditions : pick(W).whereTheyMeet}</h3>
+        <details className="together-more">
+          <summary className="together-sub">{single ? pick(W).acrossTraditions : pick(W).whereTheyMeet}</summary>
           <ul className="together-notes">
             {together.notes.map((n) => (
               <li key={n.title}>
@@ -55,7 +57,7 @@ export default function TogetherCard({ group, together, onJump }: { group: Group
               </li>
             ))}
           </ul>
-        </>
+        </details>
       )}
     </section>
   )
