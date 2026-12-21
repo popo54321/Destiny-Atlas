@@ -16,27 +16,29 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 
 | Job | What | Where | Needs first | Status |
 |---|---|---|---|---|
-| J1 | Charms: stones and gems | `main` | Po's yes on the first list of stones (given 17 December 2026: all 34) | Done (#149) |
-| J2 | Charms: make your own lucky bracelet | `main` | J1 (done) | Open |
-| J3 | Places to pray: add Po's research | `main` | Po's Deep Research file | Done (#128) |
-| J4 | Dream meanings (ทำนายฝัน) | `main` | Nothing | Done (#146) |
-| J5 | Signs and everyday beliefs (ลางบอกเหตุ) | `main` | Nothing | Done (#150) |
-| J6 | Lucky names and numbers (ชื่อมงคล เบอร์มงคล ทะเบียนรถ) | `main` | Nothing | Done (#145) |
-| J7 | Home (บ้านมงคล) | `main` | Nothing (add the link to the compass once J9 is done) | Done (#148) |
-| J8 | Festivals and offerings | `main` | Nothing | Done (#147) |
-| J9 | Feng shui compass (羅盤) | `main` | Nothing | Open |
-| J10 | Faster long exports | `main` | Nothing | Open |
-| J11 | Tidy old notes | `main` | Nothing | Open |
-| J12 | Make Holy Moo the live app | `next` → `main` | Po's word (given 17 December 2026) | Done (#129) |
-| J13 | Buttons inside the art pages | either | Po's decision (given 17 December 2026: Holy Moo look) | Done (#132) |
-| J14 | Check on a real phone | Po | Po's phone; best after J12 | Done (#152) |
-| J15 | Your year in plain words: month grid, element guide, Print my year | `main` | Nothing | Done (#125) |
 | J16 | Redesign: choose what to see (an art, a culture, a family or all), for the whole app | `main` | Nothing | Open |
 | J17 | Redesign: bottom bar and slim header | `main` | J16 | Waiting for J16 |
 | J18 | Redesign: Today and Year ahead, answer first | `main` | J16 | Waiting for J16 |
 | J19 | Redesign: Calendar month grid with traditional dates | `main` | J16 | Waiting for J16 |
 | J20 | Redesign: the other pages, your choice and answer first | `main` | J17 and J18 | Waiting for J17 and J18 |
 | J21 | Redesign: a computer layout of its own | `main` | J17 | Waiting for J17 |
+| J1 | Charms: stones and gems | `main` | Po's yes on the first list of stones (given 17 December 2026: all 34) | Done (#149) |
+| J2 | Charms: make your own lucky bracelet | `main` | J1 (done); the redesign first (Po, 21 December 2026) | Waiting for the redesign (J16–J21) |
+| J3 | Places to pray: add Po's research | `main` | Po's Deep Research file | Done (#128) |
+| J4 | Dream meanings (ทำนายฝัน) | `main` | Nothing | Done (#146) |
+| J5 | Signs and everyday beliefs (ลางบอกเหตุ) | `main` | Nothing | Done (#150) |
+| J6 | Lucky names and numbers (ชื่อมงคล เบอร์มงคล ทะเบียนรถ) | `main` | Nothing | Done (#145) |
+| J7 | Home (บ้านมงคล) | `main` | Nothing (add the link to the compass once J9 is done) | Done (#148) |
+| J8 | Festivals and offerings | `main` | Nothing | Done (#147) |
+| J9 | Feng shui compass (羅盤) | `main` | The redesign first (Po, 21 December 2026) | Waiting for the redesign (J16–J21) |
+| J10 | Faster long exports | `main` | The redesign first (Po, 21 December 2026) | Waiting for the redesign (J16–J21) |
+| J11 | Tidy old notes | `main` | The redesign first (Po, 21 December 2026) | Waiting for the redesign (J16–J21) |
+| J12 | Make Holy Moo the live app | `next` → `main` | Po's word (given 17 December 2026) | Done (#129) |
+| J13 | Buttons inside the art pages | either | Po's decision (given 17 December 2026: Holy Moo look) | Done (#132) |
+| J14 | Check on a real phone | Po | Po's phone; best after J12 | Done (#152) |
+| J15 | Your year in plain words: month grid, element guide, Print my year | `main` | Nothing | Done (#125) |
+
+Po, 21 December 2026: the redesign comes first, so its jobs (J16–J21) sit at the top of the table and the other open jobs wait until it is done. The numbers stay as they were, because older pull requests and notes refer to them.
 
 Status is one of: **Open** (anyone can take it), **Taken, <date>** (a chat is working on it), **Waiting for …**, or **Done (#<pull request>)**. The number of jobs marked Taken is the number of chats working on the project right now.
 
@@ -137,7 +139,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 21 December 2026: J14 done. Po checked the web app and the Android app on a real phone, and both work (#152).
 - 21 December 2026, at Po's request: five redesign jobs added to the board, J16 to J20, for a simpler phone layout: one tradition for the whole app, a bottom bar, answer-first pages and a calendar grid with traditional dates (#153).
 - 21 December 2026, Po's follow-up: J16 is now a choice at any level (one art, a culture, a family or all), the combined verdict shows only when "Combine the arts" is on, and J21 adds a computer layout of its own (#153).
-- Left: 10 of 21 jobs. Can start now: J2, J9, J10, J11, J16. Waiting: J17, J18 and J19 for J16; J20 for J17 and J18; J21 for J17.
+- 21 December 2026, Po: the redesign goes first. J16–J21 are at the top of the board, and J2, J9, J10 and J11 wait until the redesign is done (#153).
+- Left: 10 of 21 jobs. Can start now: J16. Waiting: J17, J18 and J19 for J16; J20 for J17 and J18; J21 for J17; J2, J9, J10 and J11 for the redesign.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.
