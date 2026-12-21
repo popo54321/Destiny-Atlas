@@ -400,6 +400,16 @@ async function main() {
             })
           }
           await go('calendar')
+          // The month grid (ROADMAP J19), and the panel a tapped day opens over it.
+          await audit('calendar month')
+          const cell = page.locator('.mg-day').nth(19)
+          if (await cell.count()) {
+            await cell.click()
+            await settle(page)
+            await audit('calendar month, day 20')
+            await page.keyboard.press('Escape')
+            await settle(page)
+          }
           await each('.cal-groups button.person-chip', async (g) => {
             await audit(`calendar ${g}`)
             await each('.cal-arts button.person-chip', async (a) => {

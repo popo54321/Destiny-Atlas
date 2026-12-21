@@ -3,8 +3,8 @@ import { useLens } from '../../shared/lens/lens.ts'
 import { ART_BASE, ART_IDS } from '../../arts/registry.ts'
 import { ART_CALENDARS } from '../../arts/calendars.ts'
 import type { ArtId, CalendarDayHook } from '../../arts/types.ts'
+import type { CultureId } from '../../arts/ids.ts'
 import { DayReading } from '../today/TodayPage.tsx'
-import { MONTHS_TH } from '../../calendar/words.th.ts'
 import { FAMILIES, familyArts, familyOf, groupOfArt } from '../../systems/groups.ts'
 import { tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { groupThemeStyle, themeStyle } from '../../systems/themes.ts'
@@ -17,7 +17,9 @@ import '../../shared/agree/agree.css'
 import { usePerson } from '../../people/usePerson.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
-import { artsFor, load as loadToday, weekdayOf, ymdOfIso } from '../today/dayParts.ts'
+import { load as loadToday, weekdayOf, ymdOfIso } from '../today/dayParts.ts'
+import { findDays } from '../../calendar/gooddays/finder.ts'
+import { dateCultures, dotArts, startCulture } from '../../calendar/month/choice.ts'
 import { dayAgree } from '../../calendar/gooddays/agree.ts'
 import { BANGKOK } from '../../core/time/index.ts'
 import { PURPOSES } from '../../calendar/purposes.ts'
@@ -26,6 +28,7 @@ import PlainMonth from './PlainMonth.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { CALENDAR_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
+import { longDate } from './longDate.ts'
 
 /** The calendars in the registry's order, each with the Calendar tab's own name for it. */
 const ARTS = ART_IDS.map((id) => ({ id, ...ART_BASE[id].names.calendar }))
@@ -62,7 +65,17 @@ export default function CalendarPage() {
   // detail. Closing it leaves a button to open it again; tapping a day opens it.
   // Page state only: nothing new is saved.
   const [closed, setClosed] = useState(false)
-  const heads = useDayHeads(lang)
+  // Whose dates the month grid shows (ROADMAP J19): one of the cultures in the choice of what
+  // to see. Page state only, like the month shown.
+  const [own] = useTradition()
+  const [picked, setCulture] = useState<CultureId | null>(null)
+  const cultures = dateCultures(lens.lens)
+  const culture = picked && cultures.includes(picked) ? picked : startCulture(lens.lens, own, lang)
+  const hidden = loadToday().hidden
+  // The month grid's dots: one art, or every chosen art combined. The art calendars' split
+  // corners: every chosen art, as before.
+  const headArts = view === 'plain' ? dotArts(lens.lens, lens.combined, culture, hidden) : lens.arts.filter((a) => !hidden.includes(a))
+  const heads = useDayHeads(lang, headArts, lens.combined)
   const day: CalendarDayHook = {
     onPick: () => setClosed(false),
     panel: (iso) => <DayPanel iso={iso} open={!closed} setOpen={(o) => setClosed(!o)} lang={lang} />,
@@ -83,7 +96,7 @@ export default function CalendarPage() {
     return (
       <>
         {switcher}
-        <PlainMonth head={heads.head} />
+        <PlainMonth head={heads.head} culture={culture} cultures={cultures} setCulture={setCulture} dotArts={headArts} />
       </>
     )
   return (
@@ -118,21 +131,20 @@ export default function CalendarPage() {
 
 /**
  * Every tradition's combined result for each day the page shows: the two-colour corner on the art
- * calendars (days the traditions disagree on) and the badge on "For you, in plain words". Each day is
- * read as the "Your day" panel reads it (the Today tab's purpose, place, hours and arts), for the
- * person in the header, a few days at a time after the calendar is drawn, so the month shows at once
- * and the results follow. A split the user's own tradition settles gets no corner.
+ * calendars (days the traditions disagree on) and the dots on the month grid (ROADMAP J19). Each day
+ * is read as the "Your day" panel reads it (the Today tab's purpose, place and hours), for the person
+ * in the header, with the arts given, a few days at a time after the calendar is drawn, so the month
+ * shows at once and the results follow. A split the user's own tradition settles gets no corner.
  */
-function useDayHeads(lang: 'en' | 'th') {
+function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
   const who = usePerson()
   const [own] = useTradition()
-  const lens = useLens()
   const [, bump] = useState(0)
   const person = who?.views ?? null
   const saved = loadToday()
   const place = saved.place === 'birth' && who?.birthPlace ? who.birthPlace : BANGKOK
   const purpose = PURPOSES.find((p) => p.id === saved.purpose) ?? PURPOSES[0]
-  const keyOf = (iso: string) => `head|${iso}|${purpose.id}|${place.name}|${saved.waking}|${saved.hidden.join(',')}|${own}|${lens.lens}|${lens.combined}|${lang}`
+  const keyOf = (iso: string) => `head|${iso}|${purpose.id}|${place.name}|${saved.waking}|${arts.join(',')}|${own}|${combine}|${lang}`
   const cache = memoBy(person, 'dayHeads', () => new Map<string, RowResult | null>())
   const asked: string[] = []
   /** The day's combined result: undefined while it is still being worked out, null when no art has a view. */
@@ -156,10 +168,11 @@ function useDayHeads(lang: 'en' | 'th') {
       if (stop) return
       for (const iso of todo.splice(0, 3)) {
         const date = ymdOfIso(iso)
-        const arts = artsFor(iso, purpose.id, place, saved.waking, person, lang).filter((a) => lens.has(a.art) && !saved.hidden.includes(a.art))
+        // Only the arts asked for are read, so one art's dots come quickly.
+        const found = arts.length ? findDays(arts, { purpose, from: date, days: 1, person, place, daytimeOnly: saved.waking, lang })[0]?.arts ?? [] : []
         // Several arts give one answer only when the person combines them (ROADMAP J16).
-        const one = arts.length === 1 || (arts.length > 1 && lens.combined)
-        cache.set(keyOf(iso), one ? dayAgree({ date, iso, weekday: weekdayOf(date), purpose, person, place, daytimeOnly: saved.waking, lang }, arts, { own }).head : null)
+        const one = found.length === 1 || (found.length > 1 && combine)
+        cache.set(keyOf(iso), one ? dayAgree({ date, iso, weekday: weekdayOf(date), purpose, person, place, daytimeOnly: saved.waking, lang }, found, { own }).head : null)
       }
       if (todo.length) setTimeout(step, 0)
       else bump((n) => n + 1)
@@ -171,24 +184,6 @@ function useDayHeads(lang: 'en' | 'th') {
     }
   })
   return { head, mark }
-}
-
-const WEEKDAYS: { en: string; th: string }[] = [
-  { en: W.en.sunday, th: W.th.sunday },
-  { en: W.en.monday, th: W.th.monday },
-  { en: W.en.tuesday, th: W.th.tuesday },
-  { en: W.en.wednesday, th: W.th.wednesday },
-  { en: W.en.thursday, th: W.th.thursday },
-  { en: W.en.friday, th: W.th.friday },
-  { en: W.en.saturday, th: W.th.saturday },
-]
-const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-
-/** A date in full: "Sunday 20 December 2026", or in Thai "วันอาทิตย์ที่ 20 ธันวาคม พ.ศ. 2569". */
-function longDate(iso: string, lang: Lang): string {
-  const [y, m, d] = iso.split('-').map(Number)
-  const wd = WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]
-  return lang === 'th' ? `วัน${wd.th}ที่ ${d} ${MONTHS_TH[m - 1]} พ.ศ. ${y + 543}` : `${wd.en} ${d} ${MONTHS_EN[m - 1]} ${y}`
 }
 
 /** The tapped day's reading, the same one the Today tab gives for today, with a way to close it. */

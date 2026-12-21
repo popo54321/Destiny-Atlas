@@ -1,0 +1,58 @@
+// English words for the Calendar's month grid and its traditional dates (ROADMAP J19).
+// The Thai is in words.th.ts.
+import type { MonthGridWords } from './words.types.ts'
+import { TH } from './words.th.ts'
+import { LUNAR_MONTHS } from '../../arts/vedic/panchang.ts'
+
+const ord = (n: number) => {
+  const s = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] ?? 'th'
+  return `${n}${s}`
+}
+
+const EN: MonthGridWords = {
+  culture: { thai: 'Thai', chinese: 'Chinese', japanese: 'Japanese', korean: 'Korean', indian: 'Hindu', western: 'Western' },
+  smallDate: {
+    thai: 'the Thai lunar date',
+    chinese: 'the Chinese lunar date',
+    japanese: 'the Japanese lucky-day name that wall calendars print',
+    korean: 'the Korean lunar date (month.day)',
+    indian: 'the Hindu lunar day',
+    western: 'the Moon’s shape that night',
+  },
+
+  thaiShort: (w, d) => `${w ? 'waxing' : 'waning'} ${d}`,
+  thaiMonthStart: (m, second) => (second ? 'second 8th' : `month ${m}`),
+  thaiFull: (w, d, m, second) => `Day ${d} of the ${w ? 'waxing' : 'waning'} moon, ${second ? 'second 8th' : ord(m)} Thai lunar month`,
+  holyDay: 'Holy day',
+  holyNote: 'A Buddhist holy day. Many people go to the temple, give alms and keep the precepts.',
+
+  cnFull: (m, d, leap) => `Day ${d} of the ${ord(m)} month${leap ? ' (an extra, leap month)' : ''}, Chinese lunar calendar`,
+  cnFirst: 'The 1st of the lunar month, at the new moon. Many Chinese families make offerings at home or at a shrine on the 1st and the 15th.',
+  cnFifteenth: 'The 15th of the lunar month, at the full moon. Many Chinese families make offerings at home or at a shrine on the 1st and the 15th.',
+  season: (n) => `A turn of the season: ${n}. The Chinese year has 24 of these, about two weeks apart.`,
+  koSeason: (n) => `A turn of the season: ${n}. The Korean year has 24 of these, about two weeks apart.`,
+
+  koFull: (m, d, leap) => `Day ${d} of the ${ord(m)} month${leap ? ' (an extra, leap month)' : ''}, Korean lunar calendar`,
+  koHoliday: (n, pub) => `${n}${pub ? ', a public holiday in Korea' : ''}`,
+  koMove: 'A day Koreans choose for moving house or opening a shop.',
+
+  rokuyo: (w, t) => `${w}: ${t}.`,
+  jaOld: (m, d) => `Old Japanese calendar: day ${d} of the ${ord(m)} month`,
+
+  inShort: (w, d) => `${w ? 'Shukla' : 'Krishna'} ${d}`,
+  inFull: (w, d, m, extra) => `Day ${d} of the ${w ? 'waxing' : 'waning'} moon, in the Hindu month of ${m}${extra ? ' (an extra month)' : ''}`,
+  inMonths: LUNAR_MONTHS,
+  inSpecial: {
+    Ekadashi: { label: 'Ekadashi', note: 'Ekadashi, the 11th day of the waxing or waning moon. Many Hindus fast or eat no grains.' },
+    Purnima: { label: 'Full moon', note: 'Full moon (Purnima): a day for prayer, and many festivals fall on it.' },
+    Amavasya: { label: 'New moon', note: 'New moon (Amavasya): a day to remember the ancestors. People usually put off new starts.' },
+  },
+  inWhere: 'Counted at sunrise in Bangkok.',
+
+  moonPhase: ['New moon', 'Waxing crescent', 'First quarter', 'Waxing gibbous', 'Full moon', 'Waning gibbous', 'Last quarter', 'Waning crescent'],
+  moonFull: (p, lit) => `${p}, ${lit}% lit`,
+
+  chineseTitle: 'The Chinese almanac for you',
+}
+
+export const MONTH_GRID_WORDS = { en: EN, th: TH }

@@ -9,7 +9,7 @@ import { starName } from './reading.ts'
 import { MARK_TEXT, ROKUYO_TEXT } from './texts.ts'
 import { NINESTAR_WORDS, type NineStarWords } from './words.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
-import { MARK_SHORT, NS_CAL, ROKUYO_SHORT } from './plainCalendar.ts'
+import { MARK_SHORT, MARK_TH, NS_CAL, ROKUYO_SHORT, ROKUYO_TH } from './plainCalendar.ts'
 import Tech from '../../calendar/Tech.tsx'
 import '../../calendar/calendar.css'
 import './ninestar.css'
@@ -22,25 +22,6 @@ const MONTHS: Record<Lang, string[]> = {
   th: ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม'],
 }
 const WEEK: Record<Lang, string[]> = { en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], th: ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.'] }
-/** Thai for the six-day cycle (六曜), same keys as ROKUYO_TEXT. */
-const ROKUYO_TH: Record<string, { en: string; text: string }> = {
-  大安: { en: 'สงบสุขใหญ่', text: 'ดีทั้งวัน เป็นวันยอดนิยมสำหรับแต่งงาน เปิดร้าน และย้ายบ้าน' },
-  赤口: { en: 'ปากแดง', text: 'ไม่ดี ยกเว้นช่วงเที่ยง (11 ถึง 13 นาฬิกา) ระวังไฟ ของมีคม และการทะเลาะ' },
-  先勝: { en: 'ชนะก่อน', text: 'ดีช่วงเช้า ไม่ดีช่วงบ่าย ทำอะไรให้ทำแต่เช้า' },
-  友引: { en: 'ดึงเพื่อน', text: 'ดีช่วงเช้าและเย็น ไม่ดีตอนเที่ยง เหมาะกับงานฉลอง คนมักเลี่ยงจัดงานศพ' },
-  先負: { en: 'แพ้ก่อน', text: 'ไม่ดีช่วงเช้า ช่วงบ่ายใช้ได้ อยู่เงียบ ๆ และรอจังหวะ' },
-  仏滅: { en: 'วันพระพุทธเจ้าดับขันธ์', text: 'วันที่โชคน้อยที่สุด เลี่ยงงานฉลองและการเริ่มเรื่องใหม่' },
-}
-/** Thai for the special days, same keys as MARK_TEXT. */
-const MARK_TH: Record<string, { en: string; text: string }> = {
-  天赦日: { en: 'วันสวรรค์อภัย', text: 'วันที่ดีที่สุดในปฏิทิน มีไม่กี่วันต่อปี เริ่มอะไรวันนี้ก็ราบรื่น' },
-  一粒万倍日: { en: 'เมล็ดเดียวงอกเป็นหมื่น', text: 'เริ่มอะไรไว้จะงอกเงยหลายเท่า เหมาะกับเปิดร้าน เริ่มออม หรือซื้อกระเป๋าเงิน แต่หนี้ที่ยืมก็งอกเงยเหมือนกัน' },
-  寅の日: { en: 'วันเสือ', text: 'เงินที่จ่ายออกไปจะวนกลับมา เหมาะกับเดินทางและซื้อของ' },
-  巳の日: { en: 'วันงู', text: 'วันของเทพีเบ็นไซเท็น เทพแห่งเงินและศิลปะ เหมาะกับเรื่องเงิน ดนตรี และการเรียน' },
-  己巳の日: { en: 'วันงูดิน', text: 'วันงูที่แรงที่สุด มีทุก 60 วัน โชคดีมากเรื่องเงิน' },
-  不成就日: { en: 'วันไม่สำเร็จ', text: 'เริ่มอะไรไว้มักไม่เป็นผล เลี่ยงการเริ่มเรื่องใหม่และเซ็นสัญญา' },
-  三隣亡: { en: 'หายนะสามบ้าน', text: 'คนเลี่ยงงานก่อสร้างและย้ายบ้านในวันนี้' },
-}
 const ROK_CLASS: Record<string, string> = { 大安: 'rok-taian', 仏滅: 'rok-butsumetsu' }
 
 function useMe() {

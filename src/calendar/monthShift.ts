@@ -16,3 +16,9 @@ export function thisMonth(): YearMonth {
   const d = new Date()
   return { year: d.getFullYear(), month: d.getMonth() + 1 }
 }
+
+/** Today, on the device's clock, as YYYY-MM-DD. */
+export function todayIso(): string {
+  const d = new Date()
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+}
