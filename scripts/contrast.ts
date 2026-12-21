@@ -317,6 +317,18 @@ async function main() {
               await audit(`${tab}, first entry`)
             }
           }
+          // Festivals and offerings: the list, one tradition, and the first festival with its Good days links.
+          await go('festivals')
+          await audit('festivals')
+          const tradition = page.locator('.shelf-filter .system-pills button:not(.active)').first()
+          if (await tradition.count()) {
+            await tradition.click()
+            await settle(page)
+            await audit('festivals, one tradition')
+          }
+          await page.locator('.festival-next').click()
+          await settle(page)
+          await audit('festivals, next festival')
           // Lucky names and numbers: each part with something typed in, so its results show.
           await go('names')
           await page.selectOption('.names-field select', '1')

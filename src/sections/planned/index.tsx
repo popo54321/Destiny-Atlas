@@ -32,5 +32,5 @@ function planned(id: PlannedId, icon: string): SectionModule {
   }
 }
 
-/** In Po's order: dreams, signs, home, festivals. Lucky names and numbers left on 17 December 2026 (J6, src/sections/names/). */
-export const PLANNED: readonly SectionModule[] = [planned('dreams', '💭'), planned('signs', '🦎'), planned('house', '🏠'), planned('festivals', '🏮')]
+/** In Po's order: dreams, signs, home. Festivals is a section of its own since J8, and lucky names and numbers since J6 (src/sections/names/). */
+export const PLANNED: readonly SectionModule[] = [planned('dreams', '💭'), planned('signs', '🦎'), planned('house', '🏠')]
