@@ -138,9 +138,9 @@ describe('empty and planned pages', () => {
   })
   it('says a planned section is not started, and what it will hold', () => {
     for (const lang of ['en', 'th'] as const) {
-      show(<PlannedPage id="festivals" />, lang)
+      show(<PlannedPage id="house" />, lang)
       expect(box.textContent).toContain(lang === 'en' ? 'Planned, not started yet' : 'ยังไม่ได้เริ่มทำ')
-      expect(box.textContent).toContain(lang === 'en' ? 'Songkran' : 'สงกรานต์')
+      expect(box.textContent).toContain(lang === 'en' ? 'feng shui compass' : 'เข็มทิศฮวงจุ้ย')
       act(() => root?.unmount())
       root = null
       box.remove()

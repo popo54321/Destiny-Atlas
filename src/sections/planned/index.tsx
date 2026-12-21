@@ -32,5 +32,5 @@ function planned(id: PlannedId, icon: string): SectionModule {
   }
 }
 
-/** In Po's order: dreams, lucky names and numbers, home, festivals. Signs (J5) has its own folder now. */
-export const PLANNED: readonly SectionModule[] = [planned('dreams', '💭'), planned('names', '🔢'), planned('house', '🏠'), planned('festivals', '🏮')]
+/** In Po's order: dreams, lucky names and numbers, home. Festivals (J8) and signs (J5) have their own folders now. */
+export const PLANNED: readonly SectionModule[] = [planned('dreams', '💭'), planned('names', '🔢'), planned('house', '🏠')]
