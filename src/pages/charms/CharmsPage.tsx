@@ -1,15 +1,14 @@
 // Charms (ROADMAP step 13): lucky stones and gems, and a maker for your own
-// lucky bracelet. The data is in src/sections/charms/data.ts.
+// lucky bracelet (J2, BraceletMaker.tsx). The data is in src/sections/charms/data.ts.
 import { useState } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
-import { CHARM_RECIPES, STONES } from '../../sections/charms/data.ts'
+import { STONES } from '../../sections/charms/data.ts'
 import { CHARM_WISHES, STONE_COLOURS, type CharmWish, type Stone, type StoneColour } from '../../sections/charms/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { EmptyShelf, Lines, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
-import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
-import { recipesFor, suggestStones } from './bracelet.ts'
+import { Lines, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { BraceletMaker } from './BraceletMaker.tsx'
 import { filterStones } from './filters.ts'
 import { CHARMS_WORDS } from './words.ts'
 
@@ -51,59 +50,6 @@ function StoneDetail({ s, onBack }: { s: Stone; onBack: () => void }) {
       )}
       <Sources sources={s.sources} />
     </ShelfDetail>
-  )
-}
-
-function Maker({ onOpen }: { onOpen: (id: string) => void }) {
-  const [lang] = useLang()
-  const w = useWords(CHARMS_WORDS)
-  const t = (b: Both) => pick(b, lang)
-  const [wish, setWish] = useState<CharmWish | null>(null)
-  const [colour, setColour] = useState<StoneColour | null>(null)
-  if (!STONES.length) return <EmptyShelf pose="bracelet" />
-  const choice = { wish, colours: colour ? [colour] : [] }
-  const stones = suggestStones(STONES, choice)
-  const recipes = recipesFor(CHARM_RECIPES, choice)
-  const stoneName = (id: string) => {
-    const s = STONES.find((x) => x.id === id)
-    return s ? t(s.names) : id
-  }
-  return (
-    <>
-      <p>{w.makerIntro}</p>
-      {/* The wish and the colour sit behind Adjust (ROADMAP J20). */}
-      <AdjustRow className="shelf-adjust" title={w.maker} summary={[wish && w.wish[wish], colour && w.colours[colour]].filter(Boolean).join(' · ') || w.pickFirst}>
-        <div className="shelf-filters">
-          <Pills label={w.forWhat} options={CHARM_WISHES.map((id) => ({ id, label: w.wish[id] }))} value={wish} onChange={setWish} />
-          <Pills label={w.colour} options={STONE_COLOURS.map((id) => ({ id, label: w.colours[id] }))} value={colour} onChange={setColour} />
-        </div>
-      </AdjustRow>
-      {!wish && !colour ? null : (
-        <>
-          <h3>{w.fitStones}</h3>
-          {stones.length ? (
-            <div className="shelf-cards">
-              {stones.map((s) => (
-                <ShelfCard key={s.id} title={t(s.names)} text={t(s.saidToHelp)} tags={s.wishes.map((x) => w.wish[x])} onOpen={() => onOpen(s.id)} />
-              ))}
-            </div>
-          ) : (
-            <p className="muted">{w.noFit}</p>
-          )}
-          {recipes.map((r) => (
-            <Part key={r.id} title={`${w.recipes}: ${t(r.names)}`}>
-              <Lines items={r.stones.map((x) => `${stoneName(x.stone)}: ${w.beads(x.beads)}`)} />
-              <h4>{w.steps}</h4>
-              <ol>
-                {r.steps.map((s) => (
-                  <li key={s.en}>{t(s)}</li>
-                ))}
-              </ol>
-            </Part>
-          ))}
-        </>
-      )}
-    </>
   )
 }
 
@@ -151,7 +97,7 @@ export default function CharmsPage() {
           </ShelfList>
         </>
       ) : (
-        <Maker onOpen={show} />
+        <BraceletMaker onOpen={show} />
       )}
     </div>
   )

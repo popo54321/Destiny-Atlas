@@ -1,6 +1,8 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
 import type { CharmWish, StoneColour } from '../../sections/charms/types.ts'
+import type { Fit } from '../../sections/charms/braceletGuide.ts'
+import type { BraceletSize } from './bracelet.ts'
 
 export interface CharmsWords {
   title: string
@@ -21,10 +23,42 @@ export interface CharmsWords {
   cleanse: string
   watchOut: string
   makerIntro: string
-  pickFirst: string
-  fitStones: string
-  noFit: string
-  recipes: string
-  beads: (n: number) => string
-  steps: string
+  /** The bracelet maker (ROADMAP J2). The panel's labels. */
+  wristLabel: string
+  wristHelp: string
+  beadLabel: string
+  mm: (n: number) => string
+  fitLabel: string
+  fit: Record<Fit, string>
+  anyWish: string
+  /** The line beside Adjust: "For love · 16 cm wrist · 8 mm beads". */
+  makerSummary: (wish: string | null, wristCm: number, beadMm: number) => string
+  /** The card. */
+  braceletFor: (name: string) => string
+  fromArts: (traditions: string) => string
+  noArts: string
+  noChart: string
+  noStone: string
+  ringAlt: (beads: number, parts: string) => string
+  beadsOf: (beads: number, stone: string, colour: string) => string
+  luckyIn: (traditions: string) => string
+  fitsWish: string
+  sizeLine: (s: BraceletSize) => string
+  wristHead: string
+  wristAnswer: (culture: string, answer: string) => string
+  moreWays: (n: number) => string
+  noWristWay: string
+  belief: string
+  /** The folds. */
+  makeTitle: string
+  makeSteps: (s: BraceletSize, spare: string) => string[]
+  wristTitle: string
+  whenHead: string
+  whyTitle: string
+  whyIntro: string
+  luckyColours: string
+  avoidColours: string
+  stonesLeftOut: string
+  noColours: string
+  list: (items: string[]) => string
 }

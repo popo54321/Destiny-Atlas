@@ -8,5 +8,5 @@ import type { CharmRecipe, Stone } from './types.ts'
 
 export const STONES: readonly Stone[] = [...NINE_GEMS, ...ASIAN_STONES, ...CRYSTALS]
 
-/** Ways to make a lucky bracelet or charm. None yet: job J2 writes them. */
+/** Fixed ways to make a lucky bracelet. None: since J2 the bracelet maker picks each bracelet from the person's chart (src/pages/charms/bracelet.ts). */
 export const CHARM_RECIPES: readonly CharmRecipe[] = []

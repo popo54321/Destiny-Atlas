@@ -3,6 +3,7 @@
 import { describe, expect, it } from 'vitest'
 import { CHARM_RECIPES, STONES } from './charms/data.ts'
 import { CHARM_WISHES, STONE_COLOURS } from './charms/types.ts'
+import { BRACELET_SRC, MAKING_SOURCES, WRIST_WAYS } from './charms/braceletGuide.ts'
 import { PLACES } from './pray/data.ts'
 import { PRAY_WISHES } from './pray/types.ts'
 import { TIPS } from './house/data.ts'
@@ -54,6 +55,20 @@ describe('list section data', () => {
         expect(p.en.trim(), e.id).toBeTruthy()
         expect(p.th, `${e.id}: ${p.en}`).toMatch(THAI)
       }
+  })
+
+  it('gives each tradition\'s wrist custom for the bracelet in both languages, with a linked source', () => {
+    expect(WRIST_WAYS.map((w) => w.culture)).toEqual(['chinese', 'japanese', 'thai', 'indian', 'western'])
+    for (const w of WRIST_WAYS) {
+      expect(w.sources.length, w.culture).toBeGreaterThan(0)
+      for (const src of w.sources) expect(src.url, w.culture).toMatch(/^https:\/\//)
+      expect(w.detail.length, w.culture).toBeGreaterThan(0)
+      for (const p of pairs(w)) {
+        expect(p.en.trim(), w.culture).toBeTruthy()
+        expect(p.th, `${w.culture}: ${p.en}`).toMatch(THAI)
+      }
+    }
+    for (const src of [...MAKING_SOURCES, ...Object.values(BRACELET_SRC)]) expect(src.url, src.title).toMatch(/^https:\/\//)
   })
 
   it('points charm recipes at listed stones', () => {
