@@ -19,9 +19,9 @@ const ORDER_TH = ['หน้าแรก', 'วันนี้', 'อ่าน�
 /** The tabs with a header button, in order. */
 const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'learn', 'people', 'export']
 /** The planned sections: a page and a home tile each, but no header button. */
-const PLANNED = ['names', 'house']
-/** Festivals (J8) is a section with content, but like the planned ones it has no header button. */
-const NO_HEADER = ['festivals', ...PLANNED]
+const PLANNED = ['house']
+/** Festivals (J8) and lucky names and numbers (J6) are sections with content, but like the planned ones they have no header button. */
+const NO_HEADER = ['festivals', 'names', ...PLANNED]
 const IN_HEADER = () => TABS.filter((t) => t.header !== false)
 
 describe('tabs from the registry', () => {
@@ -55,7 +55,7 @@ describe('tabs from the registry', () => {
     expect(tabOf('nonsense').id).toBe(HOME)
   })
   it('lists the sections and their arts', () => {
-    expect(SECTIONS.map((s) => s.id)).toEqual(['charts', 'charms', 'pray', 'dreams', 'festivals', 'signs', ...PLANNED])
+    expect(SECTIONS.map((s) => s.id)).toEqual(['charts', 'charms', 'pray', 'dreams', 'festivals', 'signs', 'names', ...PLANNED])
     expect(SECTIONS[0].arts).toEqual(ORDER.culture)
     for (const s of SECTIONS.slice(1)) expect(s.arts).toEqual([])
     expect(SECTIONS.filter((s) => s.placeholder).map((s) => s.id)).toEqual(PLANNED)
@@ -108,9 +108,10 @@ describe('the shell', () => {
     },
   )
   it('opens a planned section from its address, with no header button', async () => {
-    show('names')
+    show('house')
     expect(active()).toBeUndefined()
-    expect(buttons().map((b) => b.textContent)).not.toContain('Lucky names and numbers')
+    // The planned section is also called Home, so only the home page's own button may carry that name.
+    expect(buttons().filter((b) => b.textContent === 'Home')).toHaveLength(1)
     for (let i = 0; i < 40 && !box.textContent?.includes('Planned, not started yet'); i++)
       await act(async () => {
         await new Promise((r) => setTimeout(r, 50))

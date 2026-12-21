@@ -8,11 +8,6 @@ const EN: PlannedWords = {
   willHold: 'What it will hold',
   cowAlt: 'The cow, waving from a page still to be built',
   sections: {
-    names: {
-      name: 'Lucky names and numbers',
-      note: 'Check a name, a phone number or a car plate',
-      about: 'Check or choose a name, a phone number or a car number plate. Much of the working already exists in the numerology and Thai arts in the Destiny section, so this page will gather it in one place.',
-    },
     house: {
       name: 'Home',
       note: 'A feng shui compass, moving day, and where to put things',
