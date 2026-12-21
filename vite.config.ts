@@ -5,6 +5,7 @@ import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
 import { join, relative, resolve } from 'node:path'
 import react from '@vitejs/plugin-react'
 import { defineConfig, loadEnv, type Plugin } from 'vite'
+import { phoneFixRules } from './scripts/phoneFixRules.ts'
 
 /** The name the test version shows on a home screen (HANDOVER "Test version (next)"). */
 const TEST_NAME = 'Holy Moo (test)'
@@ -112,6 +113,7 @@ export default defineConfig(({ mode }) => {
     base: './',
     define: { __BUILD__: JSON.stringify(stamp) },
     plugins: [react(), versionFile(stamp), ...(next ? [testVersionNames()] : [])],
+    css: { postcss: { plugins: [phoneFixRules()] } },
     // Several Thai and golden tests read hundreds of charts. On the 4-core CI runner they take
     // about 5 s, right at Vitest's default limit, so they failed by chance. 30 s gives room.
     test: { testTimeout: 30_000 },

@@ -1,6 +1,7 @@
 import { Suspense, useEffect, useState } from 'react'
 import { PageArtContext, applyLook } from './systems/pageTheme.ts'
 import PageGuard from './shared/PageGuard.tsx'
+import BackToTop from './shared/BackToTop.tsx'
 import { useSyncMe } from './people/useSyncMe.ts'
 import PersonSwitch from './people/PersonSwitch.tsx'
 import { LANGS, tr, useLang, pick } from './i18n/lang.ts'
@@ -90,6 +91,7 @@ export default function App() {
         <b>{pick(UI_WORDS, lang).entertainmentOnly}</b>{' '}
         {pick(UI_WORDS, lang).allInBrowser}
       </footer>
+      <BackToTop />
     </div>
     </PageArtContext.Provider>
   )
