@@ -1,17 +1,27 @@
-// A purpose another page asks Good days to open on (the Home section's "Find a
-// good day" buttons). Held in memory only: Good days reads it when it opens and
-// then clears it, and nothing is saved.
-let pending: string | null = null
+// A search another page asks Good days to open with (a festival's "find a good
+// day" link): the purpose, the first day and how many days. Held in memory for
+// the next time Good days opens, then cleared once it has, so it never sticks.
 
-/** Asks Good days to open on this purpose the next time it opens. */
-export function openGoodDaysOn(purposeId: string): void {
-  pending = purposeId
+export interface GoodDaysAsk {
+  /** A purpose id from src/calendar/purposes.ts. */
+  purpose: string
+  /** The first day, "2027-01-20". */
+  from: string
+  /** How many days to search. */
+  days: number
 }
 
-/** The purpose asked for, if any. Reading it does not clear it, so React may read it twice. */
-export const askedGoodDaysPurpose = (): string | null => pending
+let pending: GoodDaysAsk | null = null
 
-/** Forgets the purpose once Good days has opened on it. */
-export function clearGoodDaysPurpose(): void {
+/** Ask Good days to open with this search the next time it opens. */
+export function askGoodDays(ask: GoodDaysAsk): void {
+  pending = ask
+}
+
+/** The waiting search, if any. Read during render (twice in React's strict mode), so it is not cleared here. */
+export const peekGoodDaysAsk = (): GoodDaysAsk | null => pending
+
+/** Forget the waiting search, once Good days has opened with it. */
+export function clearGoodDaysAsk(): void {
   pending = null
 }

@@ -5,16 +5,18 @@ import { charts } from './charts/index.tsx'
 import { charms } from './charms/index.ts'
 import { pray } from './pray/index.ts'
 import { house } from './house/index.ts'
+import { festivals } from './festivals/index.ts'
 import { PLANNED } from './planned/index.tsx'
 import type { SectionModule } from './types.ts'
 
 /**
  * Po's order (16 December 2026): Destiny, Charms, Places to pray, then the
- * planned ones. Home (J7, 17 December 2026) was the fourth planned one and is
- * the first to be built, so it comes before the four still planned. Herbs and remedies were scrapped on 17 December 2026 at Po's
- * request, so every section is about fortune and faith.
+ * planned ones. Herbs and remedies were scrapped on 17 December 2026 at Po's
+ * request, so every section is about fortune and faith. Lucky home (J7) and
+ * Festivals and offerings (J8), both built on 17 December 2026, left the planned
+ * list and come after Places to pray, in Po's planned order (home, then festivals).
  */
-export const SECTIONS: readonly SectionModule[] = [charts, charms, pray, house, ...PLANNED]
+export const SECTIONS: readonly SectionModule[] = [charts, charms, pray, house, festivals, ...PLANNED]
 
 /**
  * The header's order (Po, 16 December 2026): home first, then today, then you
