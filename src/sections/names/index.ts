@@ -1,7 +1,7 @@
 // Lucky names and numbers (ชื่อมงคล เบอร์มงคล ทะเบียนรถ, ROADMAP J6): check a Thai name
 // against the ทักษา of the birth weekday, and score a phone number or a car plate the
 // common Thai ways. One tab, loaded when first opened. It keeps the tab id 'names' it had
-// as a placeholder, and no header button, so the header stays short on a phone.
+// as a placeholder. It opens from More in the bottom bar (ROADMAP J17) and from its home tile.
 import { lazyPage } from '../../core/ui/lazyPage.ts'
 import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import type { SectionModule } from '../types.ts'
@@ -18,7 +18,6 @@ export const names: SectionModule = {
       label: { en: 'Lucky names and numbers', th: 'ชื่อและเบอร์มงคล' },
       icon: '🔢',
       note: { en: 'Name letters for your birth day, phone numbers and car plates', th: 'อักษรในชื่อตามวันเกิด เบอร์โทร และทะเบียนรถ' },
-      header: false,
       Page: lazyPage(() => import('../../pages/names/NamesPage.tsx')),
     },
   ],

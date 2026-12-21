@@ -17,4 +17,25 @@ export interface AppWords {
   whereEachArtComes: string
   birthDetails: string
   birthDetailsNote: string
+  /** The bottom bar (ROADMAP J17): its five places, and its name for screen readers. */
+  mainSections: string
+  placeToday: string
+  placeMe: string
+  placeCalendar: string
+  placeTogether: string
+  placeMore: string
+  /** The tabs at the top of the Calendar place: the month, and Good days. */
+  subCalendar: string
+  subGoodDays: string
+  /** The More page: its title and its line on the home page. */
+  more: string
+  moreNote: string
+  /** The Settings page and its parts. */
+  settings: string
+  settingsNote: string
+  languageHelp: string
+  /** The avatar in the header: its label for screen readers, and its panel. */
+  switchPerson: (name: string) => string
+  whoseReading: string
+  close: string
 }

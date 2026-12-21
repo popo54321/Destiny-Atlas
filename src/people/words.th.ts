@@ -5,6 +5,5 @@ export const TH: PeopleWords = {
   me: 'ฉัน',
   locked: 'ล็อกอยู่',
   meSuffix: ' (ฉัน)',
-  readingFor: 'ดูดวงของ',
   addOrEditPeople: 'เพิ่มหรือแก้ไขรายชื่อ…',
 }

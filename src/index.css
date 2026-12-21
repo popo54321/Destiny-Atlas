@@ -61,22 +61,14 @@ h1, h2, h3, h4 { margin: 0 0 0.5rem; line-height: 1.3; font-family: var(--displa
 h2 { color: var(--heading, var(--accent)); font-size: 1.3rem; }
 .app { max-width: 1100px; margin: 0 auto; padding: 1rem; }
 
-/* Header: the cow's face, the name and the tagline, then the tools and the tabs. */
-.app-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.8rem; padding: 0.7rem 1rem 0.9rem; margin-bottom: 1.2rem; background: var(--card); border: 2px solid var(--moo-pink-mid); border-radius: 24px; box-shadow: 0 6px 0 -1px var(--moo-pink), 0 10px 24px -16px rgb(120 40 70 / 0.45); }
-.app-header h1 { display: flex; align-items: center; gap: 0.7rem; margin: 0; font-size: 1.35rem; color: var(--text); }
+/* Header (ROADMAP J17): one slim line with the cow's face and the name, the person's
+   avatar and the "What to see" pill. The page tabs moved to the bottom bar (app/shell.css). */
+.app-header { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.35rem 0.6rem; margin-bottom: 0.9rem; background: var(--card); border: 2px solid var(--moo-pink-mid); border-radius: 20px; box-shadow: 0 4px 0 -1px var(--moo-pink), 0 10px 24px -18px rgb(120 40 70 / 0.45); }
+.app-header h1 { display: flex; align-items: center; flex: 1 1 auto; min-width: 0; margin: 0; font-size: 1.2rem; color: var(--text); }
 .seal { display: inline-grid; place-items: center; width: 2.9rem; height: 2.9rem; background: var(--accent); color: #fbf3e4; font-family: var(--cjk); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.05em; border-radius: 6px; box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.35), 0 1px 2px rgb(0 0 0 / 0.25); transform: rotate(-4deg); }
-.app-header h1 small { display: block; font-family: var(--sans); font-weight: 400; font-size: 0.85rem; color: var(--muted); }
 
-.header-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-left: auto; }
-.person-switch { display: flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; color: var(--muted); }
-.person-switch select { max-width: 12rem; padding: 0.35rem 0.7rem; border: 2px solid var(--moo-pink-mid); border-radius: 999px; background: var(--card); color: var(--text); font: inherit; font-weight: 600; }
-.lang-switch { display: flex; gap: 0.25rem; }
-.lang-switch button { padding: 0.3rem 0.75rem; border: 2px solid var(--moo-pink); border-radius: 999px; background: var(--card); color: var(--muted); font: inherit; font-size: 0.85rem; }
-.lang-switch button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-.app-tabs { display: flex; gap: 0.4rem; flex-wrap: wrap; width: 100%; }
-.app-tabs button { padding: 0.5rem 1rem; border: 2px solid var(--moo-pink); border-radius: 999px; background: var(--card); color: var(--text); font: inherit; font-weight: 500; }
-.app-tabs button:hover { border-color: var(--moo-pink-mid); background: #fff5f8; }
-.app-tabs button.active { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 3px 0 #7d2348; }
+.header-tools { display: flex; flex-wrap: nowrap; align-items: center; gap: 0.4rem; margin-left: auto; flex: 0 0 auto; }
+.header-tools .lens-pill { min-height: 2.75rem; }
 
 .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 1rem 1.2rem; margin-bottom: 1rem; box-shadow: 0 1px 0 rgb(0 0 0 / 0.03), 0 8px 22px -16px rgb(120 40 70 / 0.4); }
 button { font: inherit; cursor: pointer; color: inherit; }
@@ -134,23 +126,24 @@ fieldset { min-width: 0; }
 .seal-saju { font-family: var(--serif); font-size: 1.1rem; letter-spacing: 0; }
 .app-header .seal { transition: background-color 0.3s; }
 
-/* Holy Moo brand: the cow's face, the name, the Thai or English tagline and the test badge. */
-.app-header h1 .brand { display: flex; align-items: center; gap: 0.6rem; padding: 0; border: 0; background: none; text-align: left; font: inherit; color: inherit; }
-.app-header h1 .brand > span:last-child { font-family: var(--display); font-weight: 600; font-size: 1.7rem; line-height: 1.1; color: var(--heading); }
-.app-header h1 .brand small { font-family: var(--sans); font-weight: 400; letter-spacing: 0; margin-top: 0.15rem; }
-.app-header .moo-face { flex: 0 0 auto; width: 3.6rem; height: auto; filter: drop-shadow(0 2px 0 var(--moo-pink)); }
+/* Holy Moo brand: the cow's face, the name, the tagline (wide screens only) and the test badge. */
+.app-header h1 .brand { display: flex; align-items: center; gap: 0.5rem; min-width: 0; min-height: 2.75rem; padding: 0; border: 0; background: none; text-align: left; font: inherit; color: inherit; }
+.app-header h1 .brand-name { font-family: var(--display); font-weight: 600; font-size: 1.35rem; line-height: 1.1; color: var(--heading); white-space: nowrap; }
+.app-header h1 .brand small { display: inline; margin-left: 0.6rem; font-family: var(--sans); font-weight: 400; font-size: 0.85rem; letter-spacing: 0; color: var(--muted); }
+.app-header .moo-face { flex: 0 0 auto; width: 2.6rem; height: auto; filter: drop-shadow(0 2px 0 var(--moo-pink)); }
 .app-header .brand:hover .moo-face { animation: moo-bob 0.6s ease-in-out; }
 .app-header .test-badge { display: inline-block; margin-left: 0.5rem; padding: 0.1rem 0.5rem; border-radius: 999px; background: #a8281e; color: #fff; font-family: var(--sans); font-size: 0.75rem; font-weight: 600; letter-spacing: 0; vertical-align: middle; }
 @keyframes moo-bob { 50% { transform: translateY(-3px) rotate(-4deg); } }
 @media (prefers-reduced-motion: reduce) { .app-header .brand:hover .moo-face { animation: none; } }
-@media (max-width: 700px) {
-  .app-header { padding: 0.6rem 0.7rem 0.7rem; border-radius: 20px; }
-  .app-header h1 .brand > span:last-child { font-size: 1.45rem; }
-  .header-tools { gap: 0.4rem; margin-left: 0; }
-  .person-switch select { max-width: 7.5rem; }
-  /* One row of tabs that scrolls sideways, instead of four rows of buttons. */
-  .app-tabs { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 0.4rem; scrollbar-width: thin; }
-  .app-tabs button { flex: 0 0 auto; }
+@media (max-width: 900px) {
+  .app-header h1 .brand small { display: none; }
+}
+@media (max-width: 420px) {
+  .app-header .lens-pill { max-width: 8rem; }
+}
+/* On the narrowest phones the cow's face stands for the name (the button keeps its label). */
+@media (max-width: 359px) {
+  .app-header h1 .brand-name { display: none; }
 }
 
 /* Loading a page: the cow waves while it comes. */
@@ -164,13 +157,14 @@ fieldset { min-width: 0; }
   gap: 0.5rem;
 }
 
-/* Back to the top (shared/BackToTop.tsx): phones only, bottom right, clear of
-   the home bar on an iPhone and the gesture bar on Android. */
+/* Back to the top (shared/BackToTop.tsx): phones only, bottom right, just above the
+   bottom bar, so clear of the home bar on an iPhone and the gesture bar on Android. */
 .to-top {
   display: none;
   position: fixed;
   right: calc(1rem + env(safe-area-inset-right, 0px));
-  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  /* Above the bottom bar (app/shell.css, --bar-room). */
+  bottom: calc(var(--bar-room) + 0.75rem);
   z-index: 50;
   width: 3rem;
   height: 3rem;

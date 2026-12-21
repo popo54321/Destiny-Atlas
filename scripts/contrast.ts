@@ -233,7 +233,7 @@ async function openAll(page: Page) {
         d.setAttribute('open', '')
         opened++
       }
-      for (const b of document.querySelectorAll<HTMLButtonElement>('.art-section.closed .art-toggle, button[aria-expanded="false"]:not(.lens-pill)')) {
+      for (const b of document.querySelectorAll<HTMLButtonElement>('.art-section.closed .art-toggle, button[aria-expanded="false"]:not(.lens-pill):not(.avatar-button)')) {
         b.click()
         opened++
       }
@@ -294,7 +294,7 @@ async function main() {
         }
         if (mode === 'plain') {
           // Readings is the only page that changes with the reading mode; the rest are checked once.
-          for (const tab of ['home', 'today', 'year', 'match', 'people', 'export', 'signs']) {
+          for (const tab of ['home', 'today', 'year', 'match', 'people', 'export', 'signs', 'more', 'settings']) {
             await go(tab)
             await audit(tab)
           }
@@ -302,6 +302,12 @@ async function main() {
           await page.locator('.lens-pill').click()
           await settle(page)
           await audit('what to see panel')
+          await page.keyboard.press('Escape')
+          await settle(page)
+          // The header's avatar and its panel to switch person (ROADMAP J17).
+          await page.locator('.avatar-button').click()
+          await settle(page)
+          await audit('person panel')
           await page.keyboard.press('Escape')
           await settle(page)
           // The list sections: the list, each switch (Make a bracelet), and the first entry opened.

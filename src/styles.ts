@@ -4,6 +4,7 @@
 // also imports its own sheets; Vite keeps one copy, in this order.
 // A new style sheet can go here too; one left out loads with its page instead.
 import './index.css'
+import './app/shell.css'
 import './chart/placeSearch.css'
 import './chart/chart.css'
 import './people/people.css'

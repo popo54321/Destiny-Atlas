@@ -6,7 +6,6 @@ const EN: PeopleWords = {
   me: 'me',
   locked: 'Locked',
   meSuffix: ' (me)',
-  readingFor: 'Reading for',
   addOrEditPeople: 'Add or edit people…',
 }
 

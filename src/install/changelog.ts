@@ -10,6 +10,27 @@ export interface ChangeEntry {
 
 export const CHANGELOG: ChangeEntry[] = [
   {
+    date: '2026-12-21',
+    en: {
+      title: 'A bar at the bottom of the screen',
+      notes: [
+        'Five buttons at the bottom take you round the app: Today, Me (your readings and the year ahead), Calendar (with Find a good day for…), Together and More.',
+        'The top of the screen is one slim line: the cow, the round button with the first letter of your name (tap it to switch person) and What to see.',
+        'To change the language, open More, then Settings.',
+        'In the Android app the back button goes back one screen at a time instead of closing the app.',
+      ],
+    },
+    th: {
+      title: 'แถบปุ่มด้านล่างจอ',
+      notes: [
+        'ปุ่มห้าปุ่มด้านล่างพาไปทุกส่วนของแอป: วันนี้ ดวงฉัน (อ่านดวงและปีข้างหน้า) ปฏิทิน (มีหาวันดีสำหรับ…) สมพงษ์ และเพิ่มเติม',
+        'ด้านบนจอเหลือแถบบางๆ แถบเดียว มีวัว ปุ่มกลมที่มีตัวอักษรแรกของชื่อ (แตะเพื่อเปลี่ยนคน) และปุ่มดูศาสตร์ไหน',
+        'จะเปลี่ยนภาษา ให้กดเพิ่มเติม แล้วเลือกตั้งค่า',
+        'ในแอป Android ปุ่มย้อนกลับจะถอยทีละหน้า ไม่ปิดแอปทันที',
+      ],
+    },
+  },
+  {
     date: '2026-12-17',
     en: {
       title: 'A real Android app',

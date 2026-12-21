@@ -14,15 +14,15 @@ type SectionId = 'charts' | 'charms' | 'pray' | 'names' | 'dreams' | 'signs' | '
 export interface TabProps {
   /** Open another tab by its id (an unknown id does nothing). */
   go: (tab: string) => void
-  /** Every tab in header order, for pages that link to the others. */
+  /** Every tab in TAB_ORDER, for pages that link to the others. */
   tabs: readonly TabEntry[]
 }
 
-/** One tab in the header. */
+/** One tab: a page with its own address. The bottom bar groups the tabs into five places (src/app/places.ts). */
 export interface TabEntry {
   /** The id in the address (#today); never change one, as people keep links to them. */
   id: string
-  /** The tab's button, English and Thai. */
+  /** The tab's name, English and Thai: its row on the More page, its link on the home page, its tab at the top of Me or Calendar. */
   label: Tr
   /** The line under the tab's link on the home page. */
   note: Tr
@@ -36,8 +36,6 @@ export interface TabEntry {
   onHome?: boolean
   /** False while the page is still being built: the tab stays hidden. */
   ready?: boolean
-  /** False for a page that has no button in the header but still opens from its address and its home tile (the planned sections). */
-  header?: boolean
 }
 
 /** One section in the registry. */
@@ -49,7 +47,7 @@ export interface SectionModule {
   note: Tr
   /** The ids of the arts in the section, in its own order. Ids only, so no art code loads with the shell. */
   arts: readonly string[]
-  /** The tabs the section adds to the header. */
+  /** The section's tabs. Any tab that no place in src/app/places.ts names goes under More. */
   tabs: readonly TabEntry[]
   /** The look its tabs wear; the arts inside keep their own. Every section today wears the app's own look. */
   look: PageLook

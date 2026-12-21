@@ -1,10 +1,10 @@
 // @vitest-environment happy-dom
-// The header's tabs come from the sections registry (step 12, PR 19). Their
-// order (Po, 16 December 2026), their words, the home page's links and the
-// addresses that open them must stay as they were: people keep links such as
-// #chart. Fortune telling was removed (16 December 2026), so #fortune and
-// #iching now open the home page. Herbs and remedies were scrapped (17 December
-// 2026), so #herbs opens the home page too.
+// The tabs come from the sections registry (step 12, PR 19), and since J17 (21 December
+// 2026) the bottom bar groups them into five places: Today, Me, Calendar, Together and
+// More. The addresses that open them must stay as they were: people keep links such as
+// #chart. Fortune telling was removed (16 December 2026), so #fortune and #iching open
+// the home page. Herbs and remedies were scrapped (17 December 2026), so #herbs opens
+// the home page too.
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
@@ -13,22 +13,44 @@ import { HOME, SHELL_TABS, TABS, buildTabs, tabOf } from './tabs.tsx'
 import { SECTIONS, TAB_ORDER } from '../sections/registry.ts'
 import { ORDER } from '../arts/base.ts'
 import { ATLAS_LOOK } from '../systems/pageTheme.ts'
+import { placeOf } from './places.ts'
 
-const ORDER_EN = ['Home', 'Today', 'Readings', 'Year ahead', 'Compatibility', 'Good days', 'Calendar', 'Charms', 'Places to pray', 'Dream meanings', 'Signs', 'Lucky home', 'About the arts', 'Birth details', 'Export']
-const ORDER_TH = ['หน้าแรก', 'วันนี้', 'อ่านดวง', 'ปีข้างหน้า', 'ดวงสมพงษ์', 'หาฤกษ์', 'ปฏิทิน', 'เครื่องราง', 'ที่ขอพร', 'ทำนายฝัน', 'ลางบอกเหตุ', 'บ้านมงคล', 'เกี่ยวกับศาสตร์', 'ข้อมูลเกิด', 'ส่งออก']
-/** The tabs with a header button, in order. */
-const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export']
-/** Festivals (J8) and lucky names and numbers (J6) are sections with content but no header button. Every planned placeholder has now been built. */
-const NO_HEADER = ['festivals', 'names']
-const IN_HEADER = () => TABS.filter((t) => t.header !== false)
+/** Every tab, in TAB_ORDER, then the tabs it doesn't list, section by section. */
+const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'more', 'festivals', 'names']
+const BAR_EN = ['Today', 'Me', 'Calendar', 'Together', 'More']
+const BAR_TH = ['วันนี้', 'ดวงฉัน', 'ปฏิทิน', 'สมพงษ์', 'เพิ่มเติม']
+/** Which bar button each address marks (none for the home page). */
+const PLACE_OF: Record<string, string | undefined> = {
+  home: undefined,
+  today: 'Today',
+  read: 'Me',
+  chart: 'Me',
+  year: 'Me',
+  calendar: 'Calendar',
+  gooddays: 'Calendar',
+  match: 'Together',
+  charms: 'More',
+  pray: 'More',
+  dreams: 'More',
+  signs: 'More',
+  house: 'More',
+  festivals: 'More',
+  names: 'More',
+  learn: 'More',
+  people: 'More',
+  export: 'More',
+  settings: 'More',
+  more: 'More',
+  iching: undefined,
+  fortune: undefined,
+  herbs: undefined,
+  nonsense: undefined,
+}
 
 describe('tabs from the registry', () => {
-  it('keeps the header order', () => {
-    expect(IN_HEADER().map((t) => t.id)).toEqual(IDS)
-    expect(IN_HEADER().map((t) => t.label.en)).toEqual(ORDER_EN)
-    expect(IN_HEADER().map((t) => t.label.th)).toEqual(ORDER_TH)
-    expect([...TAB_ORDER]).toEqual(IDS)
-    expect(TABS.map((t) => t.id)).toEqual([...IDS, ...NO_HEADER])
+  it('keeps the order', () => {
+    expect([...TAB_ORDER]).toEqual(IDS.slice(0, 15))
+    expect(TABS.map((t) => t.id)).toEqual(IDS)
   })
   it('gives every tab an id once, with a label, note and icon in both languages', () => {
     const all = [...SHELL_TABS, ...SECTIONS.flatMap((s) => s.tabs)]
@@ -37,11 +59,14 @@ describe('tabs from the registry', () => {
       expect(t.label.en && t.label.th && t.note.en && t.note.th && t.icon).toBeTruthy()
     }
   })
-  it('links every tab but the home page itself from the home page', () => {
-    expect(TABS.filter((t) => t.onHome !== false).map((t) => t.id)).toEqual([...IDS, ...NO_HEADER].filter((id) => id !== 'home'))
+  it('links every tab but the home page and the More list from the home page', () => {
+    expect(TABS.filter((t) => t.onHome !== false).map((t) => t.id)).toEqual(IDS.filter((id) => id !== 'home' && id !== 'more'))
+  })
+  it('puts every tab in a place, but the home page', () => {
+    for (const id of IDS) expect(placeOf(id)?.id === undefined).toBe(id === HOME)
   })
   it('opens each tab from its own address and the old ones', () => {
-    for (const id of [...IDS, ...NO_HEADER]) {
+    for (const id of IDS) {
       expect(tabOf(id).id).toBe(id)
       expect(tabOf(`#${id}`).id).toBe(id)
     }
@@ -61,7 +86,8 @@ describe('tabs from the registry', () => {
   })
   it('puts a tab missing from TAB_ORDER last, so a new section needs no other change', () => {
     const spells = { ...SECTIONS[1], tabs: [{ ...SECTIONS[1].tabs[0], id: 'spells' }] }
-    expect(buildTabs([...SECTIONS, spells]).map((t) => t.id)).toEqual([...IDS, ...NO_HEADER, 'spells'])
+    expect(buildTabs([...SECTIONS, spells]).map((t) => t.id)).toEqual([...IDS, 'spells'])
+    expect(placeOf('spells')?.id).toBe('more')
   })
 })
 
@@ -86,41 +112,115 @@ describe('the shell', () => {
     root = createRoot(box)
     act(() => root!.render(<App />))
   }
-  const buttons = () => [...box.querySelectorAll<HTMLButtonElement>('nav.app-tabs button')]
-  const active = () => box.querySelector('nav.app-tabs button.active')?.textContent
-
-  it.each([
-    ['en', ORDER_EN],
-    ['th', ORDER_TH],
-  ] as const)('draws the tabs in order, in %s', (lang, labels) => {
-    show('', lang)
-    expect(buttons().map((b) => b.textContent)).toEqual(labels)
-    expect(active()).toBe(labels[0])
-  })
-  it.each([...IDS.map((id, i) => [id, ORDER_EN[i]]), ['chart', 'Readings'], ['iching', 'Home'], ['fortune', 'Home'], ['herbs', 'Home'], ['', 'Home'], ['nonsense', 'Home']])(
-    '#%s opens %s',
-    (hash, label) => {
-      show(hash)
-      expect(active()).toBe(label)
-      expect(document.documentElement.dataset.look).toBe('atlas')
-    },
-  )
-  it('opens a section with no header button from its address', async () => {
-    show('names')
-    expect(active()).toBeUndefined()
-    expect(buttons().map((b) => b.textContent)).not.toContain('Lucky names and numbers')
-    for (let i = 0; i < 40 && !box.textContent?.includes('Car plate'); i++)
+  const bar = () => [...box.querySelectorAll<HTMLButtonElement>('nav.bottom-bar button')]
+  const here = () => box.querySelector('nav.bottom-bar button[aria-current="page"]')?.querySelectorAll('span')[1].textContent ?? undefined
+  const sub = () => [...box.querySelectorAll<HTMLButtonElement>('nav.sub-tabs button')]
+  const until = async (ok: () => boolean) => {
+    for (let i = 0; i < 60 && !ok(); i++)
       await act(async () => {
         await new Promise((r) => setTimeout(r, 50))
       })
+  }
+
+  it.each([
+    ['en', BAR_EN],
+    ['th', BAR_TH],
+  ] as const)('draws the five places, in %s', (lang, labels) => {
+    show('', lang)
+    expect(bar().map((b) => b.querySelectorAll('span')[1].textContent)).toEqual(labels)
+    for (const b of bar()) expect(b.querySelector('.bottom-bar-icon')?.getAttribute('aria-hidden')).toBe('true')
+    expect(here()).toBeUndefined()
+  })
+  it('has no row of tabs and no language switch in the header', () => {
+    show('')
+    expect(box.querySelector('.app-header nav')).toBeNull()
+    expect(box.querySelector('.lang-switch')).toBeNull()
+    expect(box.querySelector('.app-header .avatar-button')).not.toBeNull()
+    expect(box.querySelector('.app-header .lens-pill')).not.toBeNull()
+  })
+  it.each(Object.entries(PLACE_OF))('#%s marks %s', (hash, place) => {
+    show(hash)
+    expect(here()).toBe(place)
+    expect(document.documentElement.dataset.look).toBe('atlas')
+  })
+  it.each([
+    ['read', ['Readings', 'Year ahead'], 'Readings'],
+    ['chart', ['Readings', 'Year ahead'], 'Readings'],
+    ['year', ['Readings', 'Year ahead'], 'Year ahead'],
+    ['calendar', ['Calendar', 'Find a good day for…'], 'Calendar'],
+    ['gooddays', ['Calendar', 'Find a good day for…'], 'Find a good day for…'],
+    ['today', [], undefined],
+    ['match', [], undefined],
+    ['more', [], undefined],
+    ['charms', [], undefined],
+  ])('#%s shows the tabs at the top: %j', (hash, labels, on) => {
+    show(hash)
+    expect(sub().map((b) => b.textContent)).toEqual(labels)
+    expect(box.querySelector('nav.sub-tabs button[aria-current="page"]')?.textContent).toBe(on)
+  })
+  it('gives Thai names to the tabs at the top', () => {
+    show('gooddays', 'th')
+    expect(sub().map((b) => b.textContent)).toEqual(['ปฏิทิน', 'หาวันดีสำหรับ…'])
+    act(() => root!.unmount())
+    box.remove()
+    show('year', 'th')
+    expect(sub().map((b) => b.textContent)).toEqual(['อ่านดวง', 'ปีข้างหน้า'])
+  })
+  it('moves the address when a place or a tab at the top is chosen, one history entry each', () => {
+    show('')
+    const start = history.length
+    const go = ['today', 'read', 'calendar', 'match', 'more']
+    for (const [i, b] of bar().entries()) {
+      act(() => b.click())
+      expect(location.hash).toBe(`#${go[i]}`)
+      expect(here()).toBe(BAR_EN[i])
+      expect((history.state as { moo: number }).moo).toBe(i + 1)
+    }
+    expect(history.length).toBe(start + go.length)
+    // Tapping the place already open adds nothing.
+    act(() => bar()[4].click())
+    expect(history.length).toBe(start + go.length)
+    act(() => bar()[2].click())
+    act(() => sub()[1].click())
+    expect(location.hash).toBe('#gooddays')
+    expect(here()).toBe('Calendar')
+  })
+  it('goes back a screen when the browser goes back', async () => {
+    show('')
+    act(() => bar()[1].click())
+    act(() => sub()[1].click())
+    expect(location.hash).toBe('#year')
+    await act(async () => {
+      history.back()
+      await new Promise((r) => setTimeout(r, 50))
+    })
+    await until(() => location.hash === '#read')
+    expect(location.hash).toBe('#read')
+    await until(() => box.querySelector('nav.sub-tabs button[aria-current="page"]')?.textContent === 'Readings')
+    expect(box.querySelector('nav.sub-tabs button[aria-current="page"]')?.textContent).toBe('Readings')
+  })
+  it('lists the other sections on More, and opens them', async () => {
+    show('more')
+    await until(() => box.querySelectorAll('.more-row').length > 0)
+    const rows = [...box.querySelectorAll<HTMLButtonElement>('.more-row')]
+    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Charms', 'Places to pray', 'Dream meanings', 'Signs', 'Lucky home', 'Festivals and offerings', 'Lucky names and numbers', 'About the arts', 'Birth details', 'Export', 'Settings'])
+    act(() => rows[6].click())
+    expect(location.hash).toBe('#names')
+    expect(here()).toBe('More')
+    await until(() => !!box.textContent?.includes('Car plate'))
     expect(box.textContent).toContain('Car plate')
   })
-  it('moves the address when a tab is chosen', () => {
-    show('')
-    for (const [i, b] of buttons().entries()) {
-      act(() => b.click())
-      expect(location.hash).toBe(`#${IDS[i]}`)
-      expect(active()).toBe(ORDER_EN[i])
-    }
+  it('changes the language on Settings', async () => {
+    show('settings')
+    await until(() => box.querySelectorAll('.settings-langs button').length === 2)
+    const langs = [...box.querySelectorAll<HTMLButtonElement>('.settings-langs button')]
+    expect(langs.map((b) => b.textContent)).toEqual(['English', 'ไทย'])
+    expect(langs[0].getAttribute('aria-pressed')).toBe('true')
+    act(() => langs[1].click())
+    expect(localStorage.getItem('bazi.lang.v1')).toBe('th')
+    expect(here()).toBe('เพิ่มเติม')
+    await until(() => !!box.querySelector('.settings-page h2'))
+    expect(box.querySelector('.settings-page h2')?.textContent).toBe('ตั้งค่า')
+    expect(box.querySelector('.settings-page .lens-choices')).not.toBeNull()
   })
 })
