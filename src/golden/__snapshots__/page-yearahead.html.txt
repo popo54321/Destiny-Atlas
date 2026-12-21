@@ -4,53 +4,11 @@
 <div class="calendar year-ahead">
 <h2>Year ahead<span class="small muted plain-term">流年</span>
 </h2>
-<p class="muted">Twelve months for Po, from December 2026. Each art reads the months its own way; a month is marked good or hard when clearly more of them lean that way.</p>
-<div class="controls">
-<label>Starting<select>
-<option value="2026-12" selected="">December 2026 (this month)</option>
-<option value="2027-1">January 2027</option>
-<option value="2027-2">February 2027</option>
-<option value="2027-3">March 2027</option>
-<option value="2027-4">April 2027</option>
-<option value="2027-5">May 2027</option>
-<option value="2027-6">June 2027</option>
-<option value="2027-7">July 2027</option>
-<option value="2027-8">August 2027</option>
-<option value="2027-9">September 2027</option>
-<option value="2027-10">October 2027</option>
-<option value="2027-11">November 2027</option>
-<option value="2027-12">December 2027</option>
-</select>
-</label>
-<div class="agree-picker compact">
-<label>
-<span>Which tradition do you follow most?</span> <select>
-<option value="" selected="">None: weigh them all the same</option>
-<option value="chinese">Chinese (Bazi, Zi Wei, Feng shui)</option>
-<option value="japanese">Japanese (Nine Star Ki)</option>
-<option value="korean">Korean (Saju)</option>
-<option value="thaiIndian">Thai and Indian (Thai astrology, Vedic astrology)</option>
-<option value="western">Western (Western astrology, Numerology)</option>
-</select>
-</label>
+<div class="ya-adjust-row">
+<span class="small">12 months for Po, from December 2026</span>
+<button type="button" class="btn secondary ya-adjust" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
-</div>
-<div class="print-offer">
-<button class="btn">Print my year</button>
-<span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
-</div>
-<div class="ya-filter" role="group" aria-label="Arts to show">
-<span class="small muted">Show:</span>
-<button class="person-chip active" aria-pressed="true">Bazi</button>
-<button class="person-chip active" aria-pressed="true">Hindu</button>
-<button class="person-chip active" aria-pressed="true">Western</button>
-<button class="person-chip active" aria-pressed="true">Nine Star Ki</button>
-<button class="person-chip active" aria-pressed="true">Zi Wei</button>
-<button class="person-chip active" aria-pressed="true">Numerology</button>
-<button class="person-chip active" aria-pressed="true">Thai</button>
-<button class="link-btn small">Clear all</button>
-</div>
-<div class="card ya-summary">
+<div class="card ya-year">
 <p>
 <b>Best months:</b> <!-- -->March 2027, May 2027, September 2027.</p>
 <p>
@@ -69,93 +27,24 @@
 <span class="ya-cell mixed" title="October 2027: Mixed">Oct</span>
 <span class="ya-cell good" title="November 2027: Good">Nov</span>
 </div>
+<p class="ya-next">
+<b>Next date to note:</b> <!-- -->1 Jan 2027<!-- --> · <!-- -->Numerology<!-- -->: <!-- -->From today: a year of expression and enjoyment</p>
+<div class="print-offer">
+<button type="button" class="btn ya-print">Print my year</button>
+<span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
 </div>
-<h3>Dates to note</h3>
-<ul class="ya-events">
-<li>
-<span class="ya-date">1 Jan 2027</span>
-<span class="ya-art-name">Numerology</span>
-<span class="small">
-<b>From today: a year of expression and enjoyment<!-- -->.</b> Life opens up. This is a social, creative, expressive year: good for writing, speaking, socialising, travel for pleasure and anything that shows your talents. The trap is scattering yourself; keep an eye on money and commitments.<span class="muted ya-term">Personal Year 3</span>
-</span>
-</li>
-<li>
-<span class="ya-date">4 Feb 2027</span>
-<span class="ya-art-name">Bazi</span>
-<span class="small">
-<b>The Chinese year turns: on balance a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
-</span>
-</li>
-<li>
-<span class="ya-date">4 Feb 2027</span>
-<span class="ya-art-name">Nine Star Ki</span>
-<span class="small">
-<b>For the year: a time for groundwork<!-- -->.</b> Results come slowly, so lay foundations and work steadily. It is good for health routines and family.<span class="muted ya-term">New Nine Star year from 立春: your star moves to the south-west square</span>
-</span>
-</li>
-<li>
-<span class="ya-date">6 Feb 2027</span>
-<span class="ya-art-name">Zi Wei</span>
-<span class="small">
-<b>Lunar New Year: the year brings money and earning to the fore<!-- -->.</b> This part of your life covers how you earn, handle and spend money.<span class="muted ya-term">Year palace (流年) 財帛, Wealth</span>
-</span>
-</li>
-<li>
-<span class="ya-date">10 Feb 2027</span>
-<span class="ya-art-name">Western</span>
-<span class="small">
-<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 3 Mar 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
-</span>
-</li>
-<li>
-<span class="ya-date">15 Apr 2027</span>
-<span class="ya-art-name">Western</span>
-<span class="small">
-<b>Your birthday<!-- -->.</b> A new year of your life starts. A good day to set your aims for the months ahead.<span class="muted ya-term">Solar return: the Sun is back where it was when you were born</span>
-</span>
-</li>
-<li>
-<span class="ya-date">19 Apr 2027</span>
-<span class="ya-art-name">Hindu</span>
-<span class="small">
-<b>A new stretch inside your chapter: hard work that lasts<!-- -->.</b> For about 30 months, expect patience, steadiness and results that last.<span class="muted ya-term">Jupiter–Saturn antardasha</span>
-</span>
-</li>
-<li>
-<span class="ya-date">11 Jun 2027</span>
-<span class="ya-art-name">Western</span>
-<span class="small">
-<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 5 Jul 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
-</span>
-</li>
-<li>
-<span class="ya-date">7 Oct 2027</span>
-<span class="ya-art-name">Western</span>
-<span class="small">
-<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 28 Oct 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
-</span>
-</li>
-</ul>
+</div>
 <h3>Month by month</h3>
-<div class="card ya-key small">
-<p>
-<b>How to read the marks.</b> <!-- -->Each art gives its own mark for the month:</p>
-<ul>
-<li>
-<span class="ya-tone good">Good</span> <!-- -->the art says the month works in your favour.</li>
-<li>
-<span class="ya-tone mixed">Mixed</span> <!-- -->the art sees help and trouble in about equal measure, or nothing strong either way.</li>
-<li>
-<span class="ya-tone hard">Hard</span> <!-- -->the art warns of trouble, so take more care.</li>
-<li>
-<span class="ya-tone neutral">Not rated</span> <!-- -->the art says what the month is about but does not call it good or bad. Numerology and Thai work this way, so they are left out of the count.</li>
-</ul>
-<p>The mark beside each month comes from counting the arts that rate it. It is Good when the arts saying good outnumber those saying hard by at least a third of the arts that rate the month, Hard the other way round, and Mixed otherwise. With five arts rating, that means a lead of two.</p>
-</div>
-<div class="card ya-month ya-mixed">
-<h3>December 2026<!-- --> <span class="ya-tone mixed">Mixed</span>
-<span class="small muted"> <!-- -->3 of 5 say good, 1 hard</span>
-</h3>
+<p class="small muted ya-tap">Tap a month to see what each art says.</p>
+<div class="ya-months">
+<details class="card ya-month ya-mixed">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>December 2026</b> <span class="ya-tone mixed">Mixed</span>
+</span>
+<span class="ya-month-line small">Good for work, love, health and travel; unclear for money and home and family; not a day for study.</span>
+</summary>
+<p class="small muted ya-count">3 of 5 say good, 1 hard</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
 <span class="agree-badge split">Split</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for money and home and family; not a day for study.</span> </p>
@@ -309,11 +198,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-hard">
-<h3>January 2027<!-- --> <span class="ya-tone hard">Hard</span>
-<span class="small muted"> <!-- -->2 of 5 say good, 2 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-hard">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>January 2027</b> <span class="ya-tone hard">Hard</span>
+</span>
+<span class="ya-month-line small">Good for health; unclear for work and home and family; not a day for money, travel and study.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Good for health; unclear for work and home and family; not a day for money, travel and study.</span> <span class="small muted">2 of 4 traditions agree.</span>
@@ -455,11 +348,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-mixed">
-<h3>February 2027<!-- --> <span class="ya-tone mixed">Mixed</span>
-<span class="small muted"> <!-- -->3 of 4 say good, 1 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-mixed">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>February 2027</b> <span class="ya-tone mixed">Mixed</span>
+</span>
+<span class="ya-month-line small">The traditions disagree on most things.</span>
+</summary>
+<p class="small muted ya-count">3 of 4 say good, 1 hard</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
 <span class="agree-badge split">Split</span> <span class="agree-sentence">The traditions disagree on most things.</span> </p>
@@ -608,11 +505,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>March 2027<!-- --> <span class="ya-tone good">Good</span>
-<span class="small muted"> <!-- -->4 of 5 say good, 1 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>March 2027</b> <span class="ya-tone good">Good</span>
+</span>
+<span class="ya-month-line small">Good for work, money, love, health and travel; unclear for study and home and family.</span>
+</summary>
+<p class="small muted ya-count">4 of 5 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health and travel; unclear for study and home and family.</span> <span class="small muted">3 of 4 traditions agree.</span>
@@ -749,11 +650,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-hard">
-<h3>April 2027<!-- --> <span class="ya-tone hard">Hard</span>
-<span class="small muted"> <!-- -->2 of 5 say good, 2 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-hard">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>April 2027</b> <span class="ya-tone hard">Hard</span>
+</span>
+<span class="ya-month-line small">Good for health; not a day for money, study and home and family.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Good for health; not a day for money, study and home and family.</span> <span class="small muted">1 of 4 traditions agree.</span>
@@ -889,11 +794,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>May 2027<!-- --> <span class="ya-tone good">Good</span>
-<span class="small muted"> <!-- -->2 of 5 say good, 1 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>May 2027</b> <span class="ya-tone good">Good</span>
+</span>
+<span class="ya-month-line small">Good for work and health; unclear for home and family; not a day for money and study.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work and health; unclear for home and family; not a day for money and study.</span> <span class="small muted">3 of 4 traditions agree.</span>
@@ -1031,11 +940,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-mixed">
-<h3>June 2027<!-- --> <span class="ya-tone mixed">Mixed</span>
-<span class="small muted"> <!-- -->1 of 5 say good, 2 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-mixed">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>June 2027</b> <span class="ya-tone mixed">Mixed</span>
+</span>
+<span class="ya-month-line small">Good for work, love, health, travel and study; unclear for home and family; not a day for money.</span>
+</summary>
+<p class="small muted ya-count">1 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for work, love, health, travel and study; unclear for home and family; not a day for money.</span> <span class="small muted">2 of 4 traditions agree.</span>
@@ -1178,11 +1091,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>July 2027<!-- --> <span class="ya-tone good">Good</span>
-<span class="small muted"> <!-- -->1 of 5 say good, 2 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>July 2027</b> <span class="ya-tone good">Good</span>
+</span>
+<span class="ya-month-line small">Good for work, health and travel; unclear for study and home and family; not a day for money.</span>
+</summary>
+<p class="small muted ya-count">1 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, health and travel; unclear for study and home and family; not a day for money.</span> <span class="small muted">2 of 4 traditions agree.</span>
@@ -1327,11 +1244,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>August 2027<!-- --> <span class="ya-tone good">Good</span>
-<span class="small muted"> <!-- -->2 of 5 say good, 1 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>August 2027</b> <span class="ya-tone good">Good</span>
+</span>
+<span class="ya-month-line small">Good for work, health, travel and study; not a day for money and home and family.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, health, travel and study; not a day for money and home and family.</span> <span class="small muted">3 of 4 traditions agree.</span>
@@ -1471,11 +1392,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>September 2027<!-- --> <span class="ya-tone good">Good</span>
-<span class="small muted"> <!-- -->2 of 5 say good, 2 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>September 2027</b> <span class="ya-tone good">Good</span>
+</span>
+<span class="ya-month-line small">Good for work, love, health and travel; unclear for money and study; not a day for home and family.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for money and study; not a day for home and family.</span> <span class="small muted">2 of 4 traditions agree.</span>
@@ -1620,11 +1545,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-mixed">
-<h3>October 2027<!-- --> <span class="ya-tone mixed">Mixed</span>
-<span class="small muted"> <!-- -->1 of 5 say good, 1 hard</span>
-</h3>
+</details>
+<details class="card ya-month ya-mixed">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>October 2027</b> <span class="ya-tone mixed">Mixed</span>
+</span>
+<span class="ya-month-line small">Good for love and health; unclear for work, travel and study; not a day for money and home and family.</span>
+</summary>
+<p class="small muted ya-count">1 of 5 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love and health; unclear for work, travel and study; not a day for money and home and family.</span> <span class="small muted">1 of 4 traditions agree.</span>
@@ -1771,11 +1700,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>November 2027<!-- --> <span class="ya-tone good">Good</span>
-<span class="small muted"> <!-- -->2 of 5 say good</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>November 2027</b> <span class="ya-tone good">Good</span>
+</span>
+<span class="ya-month-line small">Good for work, love, health, travel and study; unclear for money.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health, travel and study; unclear for money.</span> <span class="small muted">4 of 4 traditions agree.</span>
@@ -1917,7 +1850,95 @@
 </span>
 </li>
 </ul>
+</details>
 </div>
+<details class="card ya-dates">
+<summary>
+<b>Dates to note</b> <span class="small muted">(<!-- -->9<!-- -->)</span>
+</summary>
+<ul class="ya-events">
+<li>
+<span class="ya-date">1 Jan 2027</span>
+<span class="ya-art-name">Numerology</span>
+<span class="small">
+<b>From today: a year of expression and enjoyment<!-- -->.</b> Life opens up. This is a social, creative, expressive year: good for writing, speaking, socialising, travel for pleasure and anything that shows your talents. The trap is scattering yourself; keep an eye on money and commitments.<span class="muted ya-term">Personal Year 3</span>
+</span>
+</li>
+<li>
+<span class="ya-date">4 Feb 2027</span>
+<span class="ya-art-name">Bazi</span>
+<span class="small">
+<b>The Chinese year turns: on balance a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
+</span>
+</li>
+<li>
+<span class="ya-date">4 Feb 2027</span>
+<span class="ya-art-name">Nine Star Ki</span>
+<span class="small">
+<b>For the year: a time for groundwork<!-- -->.</b> Results come slowly, so lay foundations and work steadily. It is good for health routines and family.<span class="muted ya-term">New Nine Star year from 立春: your star moves to the south-west square</span>
+</span>
+</li>
+<li>
+<span class="ya-date">6 Feb 2027</span>
+<span class="ya-art-name">Zi Wei</span>
+<span class="small">
+<b>Lunar New Year: the year brings money and earning to the fore<!-- -->.</b> This part of your life covers how you earn, handle and spend money.<span class="muted ya-term">Year palace (流年) 財帛, Wealth</span>
+</span>
+</li>
+<li>
+<span class="ya-date">10 Feb 2027</span>
+<span class="ya-art-name">Western</span>
+<span class="small">
+<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 3 Mar 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
+</span>
+</li>
+<li>
+<span class="ya-date">15 Apr 2027</span>
+<span class="ya-art-name">Western</span>
+<span class="small">
+<b>Your birthday<!-- -->.</b> A new year of your life starts. A good day to set your aims for the months ahead.<span class="muted ya-term">Solar return: the Sun is back where it was when you were born</span>
+</span>
+</li>
+<li>
+<span class="ya-date">19 Apr 2027</span>
+<span class="ya-art-name">Hindu</span>
+<span class="small">
+<b>A new stretch inside your chapter: hard work that lasts<!-- -->.</b> For about 30 months, expect patience, steadiness and results that last.<span class="muted ya-term">Jupiter–Saturn antardasha</span>
+</span>
+</li>
+<li>
+<span class="ya-date">11 Jun 2027</span>
+<span class="ya-art-name">Western</span>
+<span class="small">
+<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 5 Jul 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
+</span>
+</li>
+<li>
+<span class="ya-date">7 Oct 2027</span>
+<span class="ya-art-name">Western</span>
+<span class="small">
+<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 28 Oct 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
+</span>
+</li>
+</ul>
+</details>
+<details class="card ya-key small">
+<summary>
+<b>How to read the marks</b>
+</summary>
+<p>Each art gives its own mark for the month:</p>
+<ul>
+<li>
+<span class="ya-tone good">Good</span> <!-- -->the art says the month works in your favour.</li>
+<li>
+<span class="ya-tone mixed">Mixed</span> <!-- -->the art sees help and trouble in about equal measure, or nothing strong either way.</li>
+<li>
+<span class="ya-tone hard">Hard</span> <!-- -->the art warns of trouble, so take more care.</li>
+<li>
+<span class="ya-tone neutral">Not rated</span> <!-- -->the art says what the month is about but does not call it good or bad. Numerology and Thai work this way, so they are left out of the count.</li>
+</ul>
+<p>The mark beside each month comes from counting the arts that rate it. It is Good when the arts saying good outnumber those saying hard by at least a third of the arts that rate the month, Hard the other way round, and Mixed otherwise. With five arts rating, that means a lead of two.</p>
+</details>
 <details class="small muted ya-how">
 <summary>How each art reads the year</summary>
 <ul>
@@ -1949,58 +1970,16 @@
 <div class="calendar year-ahead">
 <h2>ปีข้างหน้า<span class="small muted plain-term">流年</span>
 </h2>
-<p class="muted">สิบสองเดือนของPo เริ่มตั้งแต่December 2026 แต่ละศาสตร์อ่านเดือนตามแบบของตัวเอง เดือนไหนที่ศาสตร์ส่วนใหญ่เอนไปทางดีหรือหนักอย่างชัดเจน จะได้เครื่องหมายนั้น</p>
-<div class="controls">
-<label>เริ่มเดือน<select>
-<option value="2026-12" selected="">December 2026 (this month)</option>
-<option value="2027-1">January 2027</option>
-<option value="2027-2">February 2027</option>
-<option value="2027-3">March 2027</option>
-<option value="2027-4">April 2027</option>
-<option value="2027-5">May 2027</option>
-<option value="2027-6">June 2027</option>
-<option value="2027-7">July 2027</option>
-<option value="2027-8">August 2027</option>
-<option value="2027-9">September 2027</option>
-<option value="2027-10">October 2027</option>
-<option value="2027-11">November 2027</option>
-<option value="2027-12">December 2027</option>
-</select>
-</label>
-<div class="agree-picker compact">
-<label>
-<span>Which tradition do you follow most?</span> <select>
-<option value="" selected="">None: weigh them all the same</option>
-<option value="chinese">Chinese (Bazi, Zi Wei, Feng shui)</option>
-<option value="japanese">Japanese (Nine Star Ki)</option>
-<option value="korean">Korean (Saju)</option>
-<option value="thaiIndian">Thai and Indian (Thai astrology, Vedic astrology)</option>
-<option value="western">Western (Western astrology, Numerology)</option>
-</select>
-</label>
+<div class="ya-adjust-row">
+<span class="small">12 เดือนของPo เริ่มตั้งแต่December 2026</span>
+<button type="button" class="btn secondary ya-adjust" aria-haspopup="dialog" aria-expanded="false">ปรับ</button>
 </div>
-</div>
-<div class="print-offer">
-<button class="btn">Print my year</button>
-<span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
-</div>
-<div class="ya-filter" role="group" aria-label="ศาสตร์ที่จะแสดง">
-<span class="small muted">แสดง:</span>
-<button class="person-chip active" aria-pressed="true">Bazi</button>
-<button class="person-chip active" aria-pressed="true">Hindu</button>
-<button class="person-chip active" aria-pressed="true">Western</button>
-<button class="person-chip active" aria-pressed="true">Nine Star Ki</button>
-<button class="person-chip active" aria-pressed="true">Zi Wei</button>
-<button class="person-chip active" aria-pressed="true">Numerology</button>
-<button class="person-chip active" aria-pressed="true">Thai</button>
-<button class="link-btn small">ไม่เลือกเลย</button>
-</div>
-<div class="card ya-summary">
+<div class="card ya-year">
 <p>
-<b>เดือนที่ดีที่สุด:</b> <!-- -->March 2027 May 2027 September 2027</p>
+<b>Best months:</b> <!-- -->March 2027, May 2027, September 2027.</p>
 <p>
-<b>เดือนที่หนักที่สุด:</b> <!-- -->January 2027 April 2027</p>
-<div class="ya-strip" aria-label="ทีละเดือน">
+<b>Hardest months:</b> <!-- -->January 2027, April 2027.</p>
+<div class="ya-strip" aria-label="Month by month">
 <span class="ya-cell mixed" title="December 2026: กลาง ๆ">Dec</span>
 <span class="ya-cell hard" title="January 2027: หนัก">Jan</span>
 <span class="ya-cell mixed" title="February 2027: กลาง ๆ">Feb</span>
@@ -2014,93 +1993,24 @@
 <span class="ya-cell mixed" title="October 2027: กลาง ๆ">Oct</span>
 <span class="ya-cell good" title="November 2027: ดี">Nov</span>
 </div>
+<p class="ya-next">
+<b>Next date to note:</b> <!-- -->1 Jan 2027<!-- --> · <!-- -->Numerology<!-- -->: <!-- -->From today: a year of expression and enjoyment</p>
+<div class="print-offer">
+<button type="button" class="btn ya-print">Print my year</button>
+<span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
 </div>
-<h3>วันที่ควรจำ</h3>
-<ul class="ya-events">
-<li>
-<span class="ya-date">1 Jan 2027</span>
-<span class="ya-art-name">Numerology</span>
-<span class="small">
-<b>From today: a year of expression and enjoyment<!-- -->.</b> Life opens up. This is a social, creative, expressive year: good for writing, speaking, socialising, travel for pleasure and anything that shows your talents. The trap is scattering yourself; keep an eye on money and commitments.<span class="muted ya-term">Personal Year 3</span>
-</span>
-</li>
-<li>
-<span class="ya-date">4 Feb 2027</span>
-<span class="ya-art-name">Bazi</span>
-<span class="small">
-<b>The Chinese year turns: on balance a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
-</span>
-</li>
-<li>
-<span class="ya-date">4 Feb 2027</span>
-<span class="ya-art-name">Nine Star Ki</span>
-<span class="small">
-<b>For the year: a time for groundwork<!-- -->.</b> Results come slowly, so lay foundations and work steadily. It is good for health routines and family.<span class="muted ya-term">New Nine Star year from 立春: your star moves to the south-west square</span>
-</span>
-</li>
-<li>
-<span class="ya-date">6 Feb 2027</span>
-<span class="ya-art-name">Zi Wei</span>
-<span class="small">
-<b>Lunar New Year: the year brings money and earning to the fore<!-- -->.</b> This part of your life covers how you earn, handle and spend money.<span class="muted ya-term">Year palace (流年) 財帛, Wealth</span>
-</span>
-</li>
-<li>
-<span class="ya-date">10 Feb 2027</span>
-<span class="ya-art-name">Western</span>
-<span class="small">
-<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 3 Mar 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
-</span>
-</li>
-<li>
-<span class="ya-date">15 Apr 2027</span>
-<span class="ya-art-name">Western</span>
-<span class="small">
-<b>Your birthday<!-- -->.</b> A new year of your life starts. A good day to set your aims for the months ahead.<span class="muted ya-term">Solar return: the Sun is back where it was when you were born</span>
-</span>
-</li>
-<li>
-<span class="ya-date">19 Apr 2027</span>
-<span class="ya-art-name">Hindu</span>
-<span class="small">
-<b>A new stretch inside your chapter: hard work that lasts<!-- -->.</b> For about 30 months, expect patience, steadiness and results that last.<span class="muted ya-term">Jupiter–Saturn antardasha</span>
-</span>
-</li>
-<li>
-<span class="ya-date">11 Jun 2027</span>
-<span class="ya-art-name">Western</span>
-<span class="small">
-<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 5 Jul 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
-</span>
-</li>
-<li>
-<span class="ya-date">7 Oct 2027</span>
-<span class="ya-art-name">Western</span>
-<span class="small">
-<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 28 Oct 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
-</span>
-</li>
-</ul>
+</div>
 <h3>ทีละเดือน</h3>
-<div class="card ya-key small">
-<p>
-<b>วิธีอ่านเครื่องหมาย</b> <!-- -->แต่ละศาสตร์ให้เครื่องหมายของเดือนตามแบบของตัวเอง</p>
-<ul>
-<li>
-<span class="ya-tone good">ดี</span> <!-- -->ศาสตร์นั้นบอกว่าเดือนนี้เป็นใจให้คุณ</li>
-<li>
-<span class="ya-tone mixed">กลาง ๆ</span> <!-- -->ศาสตร์นั้นเห็นทั้งเรื่องดีและเรื่องยุ่งพอ ๆ กัน หรือไม่มีอะไรเด่นไปทางไหน</li>
-<li>
-<span class="ya-tone hard">หนัก</span> <!-- -->ศาสตร์นั้นเตือนว่ามีเรื่องยุ่ง ควรระวังมากขึ้น</li>
-<li>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span> <!-- -->ศาสตร์นั้นบอกว่าเดือนนี้เป็นเรื่องอะไร แต่ไม่ได้บอกว่าดีหรือไม่ดี เลขศาสตร์และโหราศาสตร์ไทยดูแบบนี้ จึงไม่ได้นับรวม</li>
-</ul>
-<p>เครื่องหมายข้างชื่อเดือนมาจากการนับศาสตร์ที่ให้คะแนน ถ้าศาสตร์ที่บอกว่าดีมีมากกว่าศาสตร์ที่บอกว่าหนักอย่างน้อยหนึ่งในสามของศาสตร์ที่ให้คะแนน เดือนนั้นได้ “ดี” ถ้ากลับกันได้ “หนัก” นอกนั้นได้ “กลาง ๆ” เช่น ถ้ามีห้าศาสตร์ให้คะแนน ฝั่งหนึ่งต้องนำอีกฝั่งสองศาสตร์</p>
-</div>
-<div class="card ya-month ya-mixed">
-<h3>December 2026<!-- --> <span class="ya-tone mixed">กลาง ๆ</span>
-<span class="small muted"> <!-- -->ดี 3 จาก 5 ศาสตร์ หนัก 1</span>
-</h3>
+<p class="small muted ya-tap">แตะเดือนเพื่อดูว่าแต่ละศาสตร์ว่าอย่างไร</p>
+<div class="ya-months">
+<details class="card ya-month ya-mixed">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>December 2026</b> <span class="ya-tone mixed">กลาง ๆ</span>
+</span>
+<span class="ya-month-line small">Good for work, love, health and travel; unclear for money and home and family; not a day for study.</span>
+</summary>
+<p class="small muted ya-count">3 of 5 say good, 1 hard</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
 <span class="agree-badge split">Split</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for money and home and family; not a day for study.</span> </p>
@@ -2254,11 +2164,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-hard">
-<h3>January 2027<!-- --> <span class="ya-tone hard">หนัก</span>
-<span class="small muted"> <!-- -->ดี 2 จาก 5 ศาสตร์ หนัก 2</span>
-</h3>
+</details>
+<details class="card ya-month ya-hard">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>January 2027</b> <span class="ya-tone hard">หนัก</span>
+</span>
+<span class="ya-month-line small">Good for health; unclear for work and home and family; not a day for money, travel and study.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Good for health; unclear for work and home and family; not a day for money, travel and study.</span> <span class="small muted">2 of 4 traditions agree.</span>
@@ -2400,11 +2314,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-mixed">
-<h3>February 2027<!-- --> <span class="ya-tone mixed">กลาง ๆ</span>
-<span class="small muted"> <!-- -->ดี 3 จาก 4 ศาสตร์ หนัก 1</span>
-</h3>
+</details>
+<details class="card ya-month ya-mixed">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>February 2027</b> <span class="ya-tone mixed">กลาง ๆ</span>
+</span>
+<span class="ya-month-line small">The traditions disagree on most things.</span>
+</summary>
+<p class="small muted ya-count">3 of 4 say good, 1 hard</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
 <span class="agree-badge split">Split</span> <span class="agree-sentence">The traditions disagree on most things.</span> </p>
@@ -2553,11 +2471,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>March 2027<!-- --> <span class="ya-tone good">ดี</span>
-<span class="small muted"> <!-- -->ดี 4 จาก 5 ศาสตร์ หนัก 1</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>March 2027</b> <span class="ya-tone good">ดี</span>
+</span>
+<span class="ya-month-line small">Good for work, money, love, health and travel; unclear for study and home and family.</span>
+</summary>
+<p class="small muted ya-count">4 of 5 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health and travel; unclear for study and home and family.</span> <span class="small muted">3 of 4 traditions agree.</span>
@@ -2694,11 +2616,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-hard">
-<h3>April 2027<!-- --> <span class="ya-tone hard">หนัก</span>
-<span class="small muted"> <!-- -->ดี 2 จาก 5 ศาสตร์ หนัก 2</span>
-</h3>
+</details>
+<details class="card ya-month ya-hard">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>April 2027</b> <span class="ya-tone hard">หนัก</span>
+</span>
+<span class="ya-month-line small">Good for health; not a day for money, study and home and family.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Good for health; not a day for money, study and home and family.</span> <span class="small muted">1 of 4 traditions agree.</span>
@@ -2834,11 +2760,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>May 2027<!-- --> <span class="ya-tone good">ดี</span>
-<span class="small muted"> <!-- -->ดี 2 จาก 5 ศาสตร์ หนัก 1</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>May 2027</b> <span class="ya-tone good">ดี</span>
+</span>
+<span class="ya-month-line small">Good for work and health; unclear for home and family; not a day for money and study.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work and health; unclear for home and family; not a day for money and study.</span> <span class="small muted">3 of 4 traditions agree.</span>
@@ -2976,11 +2906,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-mixed">
-<h3>June 2027<!-- --> <span class="ya-tone mixed">กลาง ๆ</span>
-<span class="small muted"> <!-- -->ดี 1 จาก 5 ศาสตร์ หนัก 2</span>
-</h3>
+</details>
+<details class="card ya-month ya-mixed">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>June 2027</b> <span class="ya-tone mixed">กลาง ๆ</span>
+</span>
+<span class="ya-month-line small">Good for work, love, health, travel and study; unclear for home and family; not a day for money.</span>
+</summary>
+<p class="small muted ya-count">1 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for work, love, health, travel and study; unclear for home and family; not a day for money.</span> <span class="small muted">2 of 4 traditions agree.</span>
@@ -3123,11 +3057,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>July 2027<!-- --> <span class="ya-tone good">ดี</span>
-<span class="small muted"> <!-- -->ดี 1 จาก 5 ศาสตร์ หนัก 2</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>July 2027</b> <span class="ya-tone good">ดี</span>
+</span>
+<span class="ya-month-line small">Good for work, health and travel; unclear for study and home and family; not a day for money.</span>
+</summary>
+<p class="small muted ya-count">1 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, health and travel; unclear for study and home and family; not a day for money.</span> <span class="small muted">2 of 4 traditions agree.</span>
@@ -3272,11 +3210,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>August 2027<!-- --> <span class="ya-tone good">ดี</span>
-<span class="small muted"> <!-- -->ดี 2 จาก 5 ศาสตร์ หนัก 1</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>August 2027</b> <span class="ya-tone good">ดี</span>
+</span>
+<span class="ya-month-line small">Good for work, health, travel and study; not a day for money and home and family.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, health, travel and study; not a day for money and home and family.</span> <span class="small muted">3 of 4 traditions agree.</span>
@@ -3416,11 +3358,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>September 2027<!-- --> <span class="ya-tone good">ดี</span>
-<span class="small muted"> <!-- -->ดี 2 จาก 5 ศาสตร์ หนัก 2</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>September 2027</b> <span class="ya-tone good">ดี</span>
+</span>
+<span class="ya-month-line small">Good for work, love, health and travel; unclear for money and study; not a day for home and family.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for money and study; not a day for home and family.</span> <span class="small muted">2 of 4 traditions agree.</span>
@@ -3565,11 +3511,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-mixed">
-<h3>October 2027<!-- --> <span class="ya-tone mixed">กลาง ๆ</span>
-<span class="small muted"> <!-- -->ดี 1 จาก 5 ศาสตร์ หนัก 1</span>
-</h3>
+</details>
+<details class="card ya-month ya-mixed">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>October 2027</b> <span class="ya-tone mixed">กลาง ๆ</span>
+</span>
+<span class="ya-month-line small">Good for love and health; unclear for work, travel and study; not a day for money and home and family.</span>
+</summary>
+<p class="small muted ya-count">1 of 5 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love and health; unclear for work, travel and study; not a day for money and home and family.</span> <span class="small muted">1 of 4 traditions agree.</span>
@@ -3716,11 +3666,15 @@
 </span>
 </li>
 </ul>
-</div>
-<div class="card ya-month ya-good">
-<h3>November 2027<!-- --> <span class="ya-tone good">ดี</span>
-<span class="small muted"> <!-- -->ดี 2 จาก 5 ศาสตร์</span>
-</h3>
+</details>
+<details class="card ya-month ya-good">
+<summary class="ya-month-head">
+<span class="ya-month-name">
+<b>November 2027</b> <span class="ya-tone good">ดี</span>
+</span>
+<span class="ya-month-line small">Good for work, love, health, travel and study; unclear for money.</span>
+</summary>
+<p class="small muted ya-count">2 of 5 say good</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health, travel and study; unclear for money.</span> <span class="small muted">4 of 4 traditions agree.</span>
@@ -3862,7 +3816,95 @@
 </span>
 </li>
 </ul>
+</details>
 </div>
+<details class="card ya-dates">
+<summary>
+<b>วันที่ควรจำ</b> <span class="small muted">(<!-- -->9<!-- -->)</span>
+</summary>
+<ul class="ya-events">
+<li>
+<span class="ya-date">1 Jan 2027</span>
+<span class="ya-art-name">Numerology</span>
+<span class="small">
+<b>From today: a year of expression and enjoyment<!-- -->.</b> Life opens up. This is a social, creative, expressive year: good for writing, speaking, socialising, travel for pleasure and anything that shows your talents. The trap is scattering yourself; keep an eye on money and commitments.<span class="muted ya-term">Personal Year 3</span>
+</span>
+</li>
+<li>
+<span class="ya-date">4 Feb 2027</span>
+<span class="ya-art-name">Bazi</span>
+<span class="small">
+<b>The Chinese year turns: on balance a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
+</span>
+</li>
+<li>
+<span class="ya-date">4 Feb 2027</span>
+<span class="ya-art-name">Nine Star Ki</span>
+<span class="small">
+<b>For the year: a time for groundwork<!-- -->.</b> Results come slowly, so lay foundations and work steadily. It is good for health routines and family.<span class="muted ya-term">New Nine Star year from 立春: your star moves to the south-west square</span>
+</span>
+</li>
+<li>
+<span class="ya-date">6 Feb 2027</span>
+<span class="ya-art-name">Zi Wei</span>
+<span class="small">
+<b>Lunar New Year: the year brings money and earning to the fore<!-- -->.</b> This part of your life covers how you earn, handle and spend money.<span class="muted ya-term">Year palace (流年) 財帛, Wealth</span>
+</span>
+</li>
+<li>
+<span class="ya-date">10 Feb 2027</span>
+<span class="ya-art-name">Western</span>
+<span class="small">
+<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 3 Mar 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
+</span>
+</li>
+<li>
+<span class="ya-date">15 Apr 2027</span>
+<span class="ya-art-name">Western</span>
+<span class="small">
+<b>Your birthday<!-- -->.</b> A new year of your life starts. A good day to set your aims for the months ahead.<span class="muted ya-term">Solar return: the Sun is back where it was when you were born</span>
+</span>
+</li>
+<li>
+<span class="ya-date">19 Apr 2027</span>
+<span class="ya-art-name">Hindu</span>
+<span class="small">
+<b>A new stretch inside your chapter: hard work that lasts<!-- -->.</b> For about 30 months, expect patience, steadiness and results that last.<span class="muted ya-term">Jupiter–Saturn antardasha</span>
+</span>
+</li>
+<li>
+<span class="ya-date">11 Jun 2027</span>
+<span class="ya-art-name">Western</span>
+<span class="small">
+<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 5 Jul 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
+</span>
+</li>
+<li>
+<span class="ya-date">7 Oct 2027</span>
+<span class="ya-art-name">Western</span>
+<span class="small">
+<b>Check messages, travel plans and contracts twice<!-- -->.</b> Until 28 Oct 2027. Mix-ups and delays happen more easily. A good time to review and finish things.<span class="muted ya-term">Mercury retrograde: Mercury seems to move backwards</span>
+</span>
+</li>
+</ul>
+</details>
+<details class="card ya-key small">
+<summary>
+<b>วิธีอ่านเครื่องหมาย</b>
+</summary>
+<p>แต่ละศาสตร์ให้เครื่องหมายของเดือนตามแบบของตัวเอง</p>
+<ul>
+<li>
+<span class="ya-tone good">ดี</span> <!-- -->ศาสตร์นั้นบอกว่าเดือนนี้เป็นใจให้คุณ</li>
+<li>
+<span class="ya-tone mixed">กลาง ๆ</span> <!-- -->ศาสตร์นั้นเห็นทั้งเรื่องดีและเรื่องยุ่งพอ ๆ กัน หรือไม่มีอะไรเด่นไปทางไหน</li>
+<li>
+<span class="ya-tone hard">หนัก</span> <!-- -->ศาสตร์นั้นเตือนว่ามีเรื่องยุ่ง ควรระวังมากขึ้น</li>
+<li>
+<span class="ya-tone neutral">ไม่ให้คะแนน</span> <!-- -->ศาสตร์นั้นบอกว่าเดือนนี้เป็นเรื่องอะไร แต่ไม่ได้บอกว่าดีหรือไม่ดี เลขศาสตร์และโหราศาสตร์ไทยดูแบบนี้ จึงไม่ได้นับรวม</li>
+</ul>
+<p>เครื่องหมายข้างชื่อเดือนมาจากการนับศาสตร์ที่ให้คะแนน ถ้าศาสตร์ที่บอกว่าดีมีมากกว่าศาสตร์ที่บอกว่าหนักอย่างน้อยหนึ่งในสามของศาสตร์ที่ให้คะแนน เดือนนั้นได้ “ดี” ถ้ากลับกันได้ “หนัก” นอกนั้นได้ “กลาง ๆ” เช่น ถ้ามีห้าศาสตร์ให้คะแนน ฝั่งหนึ่งต้องนำอีกฝั่งสองศาสตร์</p>
+</details>
 <details class="small muted ya-how">
 <summary>แต่ละศาสตร์อ่านปีอย่างไร</summary>
 <ul>

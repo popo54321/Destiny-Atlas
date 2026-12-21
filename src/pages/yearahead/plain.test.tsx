@@ -67,7 +67,8 @@ describe('Year ahead in plain words', () => {
     const html = renderToString(<YearAheadPage />)
     expect(html).toContain('ya-term')
     const shown = html
-      .replace(/<details[\s\S]*?<\/details>/g, '')
+      // Only "How each art reads the year" may hold the arts' terms; the months fold up but are still checked.
+      .replace(/<details class="small muted ya-how">[\s\S]*?<\/details>/g, '')
       .replace(/<span class="(muted ya-term|small muted plain-term)">[^<]*<\/span>/g, '')
       .replace(/<[^>]+>/g, ' ')
     expect(shown).not.toMatch(SCRIPT)

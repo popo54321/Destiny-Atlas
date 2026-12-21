@@ -6,7 +6,6 @@ import { thaiList } from '../../i18n/thai.ts'
 import type { RowResult } from '../../core/agree/index.ts'
 import { AgreeHeadline, type FindNearest } from '../../shared/agree/AgreeBlock.tsx'
 import { downloadIcs, toIcs, type IcsEvent } from '../gooddays/ics.ts'
-import TodayTimeline from './TodayTimeline.tsx'
 import { HOUR_ADVICE, dayAdvice } from './plainToday.ts'
 import { WORD, end } from './dayParts.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
@@ -29,13 +28,13 @@ interface Props {
   events: IcsEvent[]
   iso: string
   purpose: Purpose
-  together: TimeSlot[]
-  waking: boolean
-  minute: number | undefined
 }
 
-/** The day overall: the verdict, what to do, right now, the good stretches, the calendar file and the hours of all arts together. */
-export default function DayVerdict({ verdict, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, events, iso, purpose, together, waking, minute }: Props) {
+/**
+ * The answer card (ROADMAP J18): the verdict for the day, what to do, right now and the good
+ * stretches, and the calendar file. The hours of all arts together are under "Why?" (DayWhy).
+ */
+export default function DayVerdict({ verdict, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, events, iso, purpose }: Props) {
   return (
       <div className={`today-now card grade-${verdict.grade.toLowerCase()}`}>
         <div className="today-day">
@@ -51,7 +50,7 @@ export default function DayVerdict({ verdict, head, sentence, nearest, lang, aim
             <span className="small today-use">{tr(HOUR_ADVICE[here.rating])}</span>
           </div>
         )}
-        <div className="small">
+        <div className="today-best">
           {!live
             ? goodStretches.length
               ? pickWords(W).goodSlot(goodStretches.length === 1 ? 'stretch' : 'stretches', goodStretches.map((s) => `${hm(s.from)}–${end(s.to)}`).join(', '), thaiList(goodStretches.map((s) => `${hm(s.from)}–${end(s.to)} น.`)))
@@ -79,14 +78,6 @@ export default function DayVerdict({ verdict, head, sentence, nearest, lang, aim
             <span className="muted">{pickWords(W).downloadsACalendarFile}</span>
           </div>
         )}
-        <h4>{pickWords(W).allArtsTogetherThrough}</h4>
-        <TodayTimeline
-          plainLabel
-          slots={together}
-          waking={waking}
-          now={minute}
-          note={pickWords(W).stretchHelp}
-        />
       </div>
   )
 }

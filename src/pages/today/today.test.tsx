@@ -73,4 +73,14 @@ describe('Today page', () => {
     expect(html).toContain('Right now in each art')
     expect(html).toContain('Today overall')
   })
+
+  it('answers first: the choices behind Adjust, the detail under a closed “Why?”', () => {
+    const html = renderToString(<TodayPage />)
+    expect(html).toContain('What for: Any important matter')
+    expect(html).toMatch(/<button[^>]*class="btn secondary today-adjust"[^>]*>Adjust<\/button>/)
+    expect(html).toContain('<details class="today-why">')
+    expect(html).not.toContain('class="sheet')
+    // The answer card comes before the detail.
+    expect(html.indexOf('today-now')).toBeLessThan(html.indexOf('today-why'))
+  })
 })

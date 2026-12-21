@@ -53,4 +53,18 @@ export interface TodayPageWords {
   rightNowTitle: string
   forTheWholeDay: string
   today: string
+  /** Answer first (ROADMAP J18): the button that opens the choices, the panel's title and its close button. */
+  adjust: string
+  adjustTitle: string
+  done: string
+  /** The line beside Adjust: what the day is read for, and how many arts are switched off. */
+  readFor: (purpose: string) => string
+  artsHidden: (n: number) => string
+  /** The button that opens the detail under the answer, and what it says once open. */
+  why: string
+  whyMore: string
+  hideWhy: string
+  /** The answer card's title when several arts each answer on their own. */
+  eachArtSaysToday: string
+  eachArtSaysDay: string
 }
