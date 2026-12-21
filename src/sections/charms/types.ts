@@ -19,10 +19,14 @@ export interface Stone extends Entry {
   saidToHelp: Both
   /** What the stone is, as a geologist would say it. */
   whatItIs?: Both
+  /** What it goes with in each tradition: a birth weekday, a planet, a birth month. */
+  goesWith?: Both[]
   /** How to wear it. */
   wear: Both[]
   /** How to look after it. */
   care: Both[]
+  /** How people who believe in crystals cleanse it, and which ways would harm it. */
+  cleanse?: Both[]
   /** Anything to watch out for: fakes, dyes, fragile stones. */
   caution?: Both
 }

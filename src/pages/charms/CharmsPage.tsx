@@ -27,12 +27,22 @@ function StoneDetail({ s, onBack }: { s: Stone; onBack: () => void }) {
           <p>{t(s.whatItIs)}</p>
         </Part>
       )}
+      {s.goesWith && (
+        <Part title={w.goesWith}>
+          <Lines items={s.goesWith.map(t)} />
+        </Part>
+      )}
       <Part title={w.howToWear}>
         <Lines items={s.wear.map(t)} />
       </Part>
       <Part title={w.care}>
         <Lines items={s.care.map(t)} />
       </Part>
+      {s.cleanse && (
+        <Part title={w.cleanse}>
+          <Lines items={s.cleanse.map(t)} />
+        </Part>
+      )}
       {s.caution && (
         <Part title={w.watchOut} tone="care">
           <p>{t(s.caution)}</p>

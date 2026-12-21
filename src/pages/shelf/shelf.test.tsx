@@ -47,6 +47,13 @@ describe('Charms', () => {
     expect(box.querySelector('[data-pose="bracelet"]')).toBeTruthy()
     click('Rose quartz')
     expect(box.textContent).toContain('How to look after it')
+    expect(box.textContent).toContain('How believers cleanse it')
+  })
+  it('says what a gem goes with', () => {
+    show(<CharmsPage />)
+    click('Ruby')
+    expect(box.textContent).toContain('Goes with')
+    expect(box.textContent).toContain('people born on Sunday')
   })
   it('suggests stones in the bracelet maker', () => {
     show(<CharmsPage />)
@@ -58,7 +65,7 @@ describe('Charms', () => {
   })
   it('filters and suggests by wish and colour', () => {
     expect(filterStones(STONES, 'love', 'pink').map((s) => s.id)).toEqual(['rose-quartz'])
-    expect(filterStones(STONES, 'money', null)).toEqual([])
+    expect(filterStones(STONES, 'money', 'green').map((s) => s.id)).toEqual(['emerald', 'jade', 'green-aventurine', 'peridot'])
     expect(suggestStones(STONES, { wish: null, colours: [] })).toEqual([])
     expect(suggestStones(STONES, { wish: null, colours: ['pink'] }).map((s) => s.id)).toEqual(['rose-quartz'])
   })

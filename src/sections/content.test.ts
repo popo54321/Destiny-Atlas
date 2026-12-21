@@ -2,6 +2,7 @@
 // written in both languages and names its sources.
 import { describe, expect, it } from 'vitest'
 import { CHARM_RECIPES, STONES } from './charms/data.ts'
+import { CHARM_WISHES, STONE_COLOURS } from './charms/types.ts'
 import { PLACES } from './pray/data.ts'
 import { PRAY_WISHES } from './pray/types.ts'
 import type { Entry } from './content.types.ts'
@@ -45,6 +46,25 @@ describe('list section data', () => {
 
   it('points charm recipes at listed stones', () => {
     for (const r of CHARM_RECIPES) for (const x of r.stones) expect(STONES.map((s) => s.id), r.id).toContain(x.stone)
+  })
+
+  it('fills the stones: every one with a belief, care, cleansing and a linked source', () => {
+    expect(STONES.length).toBeGreaterThanOrEqual(34)
+    for (const s of STONES) {
+      expect(s.colours.length, s.id).toBeGreaterThan(0)
+      for (const c of s.colours) expect(STONE_COLOURS, s.id).toContain(c)
+      expect(s.wishes.length, s.id).toBeGreaterThan(0)
+      expect(new Set(s.wishes).size, s.id).toBe(s.wishes.length)
+      expect(s.saidToHelp.en, s.id).toMatch(/no scientific proof/i)
+      expect(s.whatItIs, s.id).toBeTruthy()
+      expect(s.wear.length, s.id).toBeGreaterThan(0)
+      expect(s.care.length, s.id).toBeGreaterThan(0)
+      expect(s.cleanse?.length, s.id).toBeGreaterThan(0)
+      expect(s.sources.some((x) => x.url?.startsWith('https://')), s.id).toBe(true)
+      const keys = s.sources.map((x) => x.title + (x.by ?? ''))
+      expect(new Set(keys).size, s.id).toBe(keys.length)
+    }
+    for (const w of CHARM_WISHES) expect(STONES.filter((s) => s.wishes.includes(w)).length, w).toBeGreaterThanOrEqual(2)
   })
 
   it('puts every place on the map', () => {
