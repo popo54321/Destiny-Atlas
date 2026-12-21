@@ -31,6 +31,7 @@ export const TH: ReadingsPageWords = {
   show: 'แสดง',
   editDetails: 'แก้ไขข้อมูล',
   allSystems: 'ทุกศาสตร์',
+  yourReadings: 'ดวงของคุณ',
   luckyTitle: 'สีมงคลและเลขมงคล',
   elementsTitle: 'ใช้ธาตุของคุณ',
   lifePeriods: 'ช่วงชีวิต',

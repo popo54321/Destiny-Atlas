@@ -45,6 +45,8 @@ export const KEYS = {
   calendarExport: 'bazi.calendarExport.v1',
   /** The tradition the user follows most, when the arts are combined (core/agree); missing means none. Added 16 December 2026. */
   tradition: 'bazi.tradition.v1',
+  /** What to see across the whole app: everything, a family, a culture or one art, and whether to combine the arts (src/shared/lens.ts). Added 21 December 2026 (J16). */
+  lens: 'bazi.lens.v1',
   /**
    * Fortune telling's last art and its cast histories. Fortune telling was taken
    * out on Po's request (16 December 2026), so nothing reads or writes these now.

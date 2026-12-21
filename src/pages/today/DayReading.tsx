@@ -16,6 +16,8 @@ import { memoBy } from '../../shared/agree/memo.ts'
 import { AgreeRows, TraditionPicker } from '../../shared/agree/AgreeBlock.tsx'
 import { dayRows, daySentence } from '../../shared/agree/rows.ts'
 import { usePerson } from '../../people/usePerson.ts'
+import { useLens } from '../../shared/lens/lens.ts'
+import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { FAMILIES, familyOf, groupOfArt } from '../../systems/groups.ts'
 import { BANGKOK } from '../../core/time/index.ts'
 import { combinedSlots, nextGood, nowIn, slotAt } from './today.ts'
@@ -72,12 +74,17 @@ export function DayReading({ iso: day, head }: { iso?: string; head?: ReactNode 
   const [own] = useTradition()
   const hiddenKey = saved.hidden.join(',')
   const key = `${iso}|${purposeId}|${atPlace.name}|${atPlace.latitude}|${waking}|${lang}`
-  const allArts = memoBy(person, `arts|${key}`, () => artsFor(iso, purposeId, atPlace, waking, person, lang))
-  const shownArts = (list: ArtDay[]) => list.filter((a) => !saved.hidden.includes(a.art))
+  // Only the arts in the app-wide choice of what to see (ROADMAP J16), then the page's own filter.
+  const lens = useLens()
+  const everyArt = memoBy(person, `arts|${key}`, () => artsFor(iso, purposeId, atPlace, waking, person, lang))
+  const allArts = memoBy(everyArt, `lens|${lens.lens}`, () => everyArt.filter((a) => lens.has(a.art)))
+  const shownArts = (list: ArtDay[]) => list.filter((a) => lens.has(a.art) && !saved.hidden.includes(a.art))
   const arts = memoBy(allArts, hiddenKey, () => shownArts(allArts))
+  // The combined verdict shows when the person asked for it, or when one art answers alone.
+  const oneAnswer = lens.combined || arts.length === 1
   const toggle = (a: ArtId) => set({ hidden: saved.hidden.includes(a) ? saved.hidden.filter((x) => x !== a) : [...saved.hidden, a] })
   const ctx: DayCtx = { date: { year, month, day: dd }, iso, weekday: weekdayOf({ year, month, day: dd }), purpose, person, place: atPlace, daytimeOnly: waking, lang }
-  const ag = arts.length ? memoBy(arts, `agree|${own}`, () => dayAgree(ctx, arts, { own, topics: true })) : null
+  const ag = arts.length && oneAnswer ? memoBy(arts, `agree|${own}`, () => dayAgree(ctx, arts, { own, topics: true })) : null
   const verdict = ag ? gradeOfRow(ag.head) : null
   const ids = arts.map((a) => a.art)
   // The nearest day every tradition agrees on, worked out only when a split is shown, once per row.
@@ -121,7 +128,8 @@ export function DayReading({ iso: day, head }: { iso?: string; head?: ReactNode 
       <DayControls purpose={purpose} saved={saved} set={set} who={who} allArts={allArts} toggle={toggle} />
       {arts.length === 0 && <p className="card small">{pickWords(W).noArtIsChosen}</p>}
 
-      {verdict && ag && (
+      {arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}
+      {oneAnswer && verdict && ag && (
         <DayVerdict
           verdict={verdict}
           head={ag.head}
@@ -144,7 +152,7 @@ export function DayReading({ iso: day, head }: { iso?: string; head?: ReactNode 
         />
       )}
 
-      {ag && <AgreeRows rows={dayRows(ag, lang)} lang={lang} nearest={nearest} note={<TraditionPicker lang={lang} compact />} />}
+      {lens.combined && ag && <AgreeRows rows={dayRows(ag, lang)} lang={lang} nearest={nearest} note={<TraditionPicker lang={lang} compact />} />}
 
       <DayLuck pick={pick} person={person} whoName={who?.name} date={date} weekday={weekday} />
 

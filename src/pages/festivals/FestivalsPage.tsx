@@ -3,6 +3,7 @@
 // is for, what to offer and what people do, and links to Good days. The data is in
 // src/sections/festivals/.
 import { useState } from 'react'
+import { startFilter } from '../../shared/lens/lens.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -120,7 +121,8 @@ export default function FestivalsPage({ go }: TabProps) {
   const t = (x: Both) => pick(x, lang)
   const today = todayYmd()
   const [year, setYear] = useState(today.year)
-  const [culture, setCulture] = useState<Culture | null>(null)
+  // Starts on the culture chosen in the header (ROADMAP J16).
+  const [culture, setCulture] = useState<Culture | null>(() => startFilter(CULTURES))
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {
     setOpen(id)

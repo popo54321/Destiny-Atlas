@@ -1,0 +1,22 @@
+/* The "What to see" button in the header, its panel and the first-launch question (ROADMAP J16). */
+.lens-switch { position: relative; }
+.lens-pill { padding: 0.35rem 0.85rem; border: 2px solid var(--accent); border-radius: 999px; background: #fff5f8; color: var(--accent); font: inherit; font-size: 0.9rem; font-weight: 600; white-space: nowrap; max-width: 14rem; overflow: hidden; text-overflow: ellipsis; }
+.lens-backdrop { position: fixed; inset: 0; z-index: 40; background: rgb(60 20 40 / 0.25); }
+.lens-panel { position: fixed; z-index: 41; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(36rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 2rem); overflow-y: auto; margin: 0; }
+.lens-choices { display: grid; gap: 0.8rem; margin: 0.6rem 0 1rem; }
+.lens-family h4 { margin-bottom: 0.35rem; }
+.lens-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.lens-arts { margin-top: 0.4rem; }
+.lens-row .person-chip { min-height: 2.75rem; }
+.lens-row .person-chip.sub { min-height: 2.4rem; }
+.lens-combine { display: flex; gap: 0.6rem; align-items: flex-start; padding: 0.7rem 0.8rem; border: 2px dashed var(--moo-pink-mid); border-radius: 14px; }
+.lens-combine input { width: 1.3rem; height: 1.3rem; margin-top: 0.15rem; flex: 0 0 auto; }
+.lens-done { width: 100%; }
+.lens-welcome { border: 2px solid var(--moo-pink-mid); }
+.lens-welcome .lens-row { margin: 0.6rem 0; }
+.lens-own { display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: baseline; }
+@media (max-width: 700px) {
+  .lens-pill { max-width: 9rem; }
+  /* On a phone the panel rises from the bottom, where the thumb is. */
+  .lens-panel { top: auto; bottom: 0; left: 0; transform: none; width: 100%; max-height: 85dvh; border-radius: 20px 20px 0 0; padding-bottom: calc(1rem + env(safe-area-inset-bottom)); }
+}

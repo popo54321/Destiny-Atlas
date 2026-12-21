@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useLens } from '../../shared/lens/lens.ts'
 import { ART_BASE, ART_IDS } from '../../arts/registry.ts'
 import { ART_CALENDARS } from '../../arts/calendars.ts'
 import type { ArtId, CalendarDayHook } from '../../arts/types.ts'
@@ -39,7 +40,8 @@ export default function CalendarPage() {
     setViewState(v)
     write(KEYS.calendarView, v)
   }
-  const [art, setArt] = useState<ArtId>(() => {
+  const lens = useLens()
+  const [savedArt, setArt] = useState<ArtId>(() => {
     const v = read(KEYS.calendarArt)
     return isArt(v) ? v : 'bazi'
   })
@@ -47,12 +49,15 @@ export default function CalendarPage() {
     setArt(a)
     write(KEYS.calendarArt, a)
   }
+  // The calendar shown is one in the app-wide choice of what to see (ROADMAP J16).
+  const art = lens.has(savedArt) ? savedArt : (lens.arts.find((a) => ARTS.some((x) => x.id === a)) ?? savedArt)
   usePageArt(view === 'arts' ? art : null)
   const Calendar = ART_CALENDARS[art]
   const [lang] = useLang()
   const family = familyOf(groupOfArt(art))
   // Calendars of the chosen family, culture by culture.
-  const inGroup = familyArts(family).map((id) => ARTS.find((a) => a.id === id)!)
+  const inGroup = familyArts(family).filter(lens.has).map((id) => ARTS.find((a) => a.id === id)!)
+  const families = FAMILIES.filter((f) => familyArts(f).some(lens.has))
   // A tapped day opens its Today-style reading under the calendar's own day
   // detail. Closing it leaves a button to open it again; tapping a day opens it.
   // Page state only: nothing new is saved.
@@ -84,14 +89,16 @@ export default function CalendarPage() {
   return (
     <>
       {switcher}
-      <div className="cal-groups">
-        <span className="small muted">{pickWords(W, lang).calendarOf}</span>
-        {FAMILIES.map((f) => (
-          <button key={f.id} className={`person-chip${family.id === f.id ? ' active' : ''}`} style={groupThemeStyle(f.groups[0])} onClick={() => family.id !== f.id && pick(familyArts(f)[0])}>
-            {tr(f.name, lang)} <span className="small">{f.native}</span>
-          </button>
-        ))}
-      </div>
+      {families.length > 1 && (
+        <div className="cal-groups">
+          <span className="small muted">{pickWords(W, lang).calendarOf}</span>
+          {families.map((f) => (
+            <button key={f.id} className={`person-chip${family.id === f.id ? ' active' : ''}`} style={groupThemeStyle(f.groups[0])} onClick={() => family.id !== f.id && pick(familyArts(f).filter(lens.has)[0])}>
+              {tr(f.name, lang)} <span className="small">{f.native}</span>
+            </button>
+          ))}
+        </div>
+      )}
       {inGroup.length > 1 && (
         <div className="cal-arts">
           {inGroup.map((a) => (
@@ -104,7 +111,7 @@ export default function CalendarPage() {
       <div className="art-theme cal-theme" style={themeStyle(art)} data-art={art}>
         <Calendar day={day} />
       </div>
-      <p className="small muted cal-split-key">{pickWords(AGREE_WORDS, lang).calendarKey}</p>
+      {lens.combined && <p className="small muted cal-split-key">{pickWords(AGREE_WORDS, lang).calendarKey}</p>}
     </>
   )
 }
@@ -119,12 +126,13 @@ export default function CalendarPage() {
 function useDayHeads(lang: 'en' | 'th') {
   const who = usePerson()
   const [own] = useTradition()
+  const lens = useLens()
   const [, bump] = useState(0)
   const person = who?.views ?? null
   const saved = loadToday()
   const place = saved.place === 'birth' && who?.birthPlace ? who.birthPlace : BANGKOK
   const purpose = PURPOSES.find((p) => p.id === saved.purpose) ?? PURPOSES[0]
-  const keyOf = (iso: string) => `head|${iso}|${purpose.id}|${place.name}|${saved.waking}|${saved.hidden.join(',')}|${own}|${lang}`
+  const keyOf = (iso: string) => `head|${iso}|${purpose.id}|${place.name}|${saved.waking}|${saved.hidden.join(',')}|${own}|${lens.lens}|${lens.combined}|${lang}`
   const cache = memoBy(person, 'dayHeads', () => new Map<string, RowResult | null>())
   const asked: string[] = []
   /** The day's combined result: undefined while it is still being worked out, null when no art has a view. */
@@ -148,8 +156,10 @@ function useDayHeads(lang: 'en' | 'th') {
       if (stop) return
       for (const iso of todo.splice(0, 3)) {
         const date = ymdOfIso(iso)
-        const arts = artsFor(iso, purpose.id, place, saved.waking, person, lang).filter((a) => !saved.hidden.includes(a.art))
-        cache.set(keyOf(iso), arts.length ? dayAgree({ date, iso, weekday: weekdayOf(date), purpose, person, place, daytimeOnly: saved.waking, lang }, arts, { own }).head : null)
+        const arts = artsFor(iso, purpose.id, place, saved.waking, person, lang).filter((a) => lens.has(a.art) && !saved.hidden.includes(a.art))
+        // Several arts give one answer only when the person combines them (ROADMAP J16).
+        const one = arts.length === 1 || (arts.length > 1 && lens.combined)
+        cache.set(keyOf(iso), one ? dayAgree({ date, iso, weekday: weekdayOf(date), purpose, person, place, daytimeOnly: saved.waking, lang }, arts, { own }).head : null)
       }
       if (todo.length) setTimeout(step, 0)
       else bump((n) => n + 1)

@@ -3,6 +3,8 @@
 // The topic (what to ask for) is the main way in; the country is a second filter.
 // The data is in src/sections/pray/data.ts.
 import { useState } from 'react'
+import type { CultureId } from '../../arts/ids.ts'
+import { getLensState, lensCulture } from '../../shared/lens/lens.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -80,12 +82,16 @@ function PlaceDetail({ p, onBack }: { p: Place; onBack: () => void }) {
   )
 }
 
+/** The country a culture's places start on (Western has none, so it starts on every country). */
+const HOME_COUNTRY: Partial<Record<CultureId, Country>> = { thai: 'thailand', chinese: 'china', japanese: 'japan', korean: 'korea', indian: 'india' }
+
 export default function PrayPage() {
   usePageArt(null)
   const [lang] = useLang()
   const w = useWords(PRAY_WORDS)
   const t = (b: Both) => pick(b, lang)
-  const [country, setCountry] = useState<Country | null>(null)
+  // Starts on the home country of the culture chosen in the header (ROADMAP J16).
+  const [country, setCountry] = useState<Country | null>(() => HOME_COUNTRY[lensCulture(getLensState().lens) ?? 'western'] ?? null)
   const [wish, setWish] = useState<PrayWish | null>(null)
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {

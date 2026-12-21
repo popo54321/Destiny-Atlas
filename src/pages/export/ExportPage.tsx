@@ -2,6 +2,7 @@
 // document that Claude can read: the profiles, the periods and a day-by-day calendar.
 // The form's parts are PersonFieldset, ArtsFieldset, TimeFrameFieldset and
 // IncludeFieldset; the finished document is ExportResult.
+import { useLens } from '../../shared/lens/lens.ts'
 import { useMemo, useRef, useState } from 'react'
 import { personFor, usePersonChart } from '../../people/usePerson.ts'
 import { useZiHourRule } from '../../shared/settings.ts'
@@ -32,7 +33,14 @@ export default function ExportPage() {
   const t = tFor(lang)
   const w = pickWords(W, lang)
   const [zi] = useZiHourRule()
-  const [opts, setOpts] = useState<Options>(loadOptions)
+  const [savedOpts, setOpts] = useState<Options>(loadOptions)
+  // Only the arts in the app-wide choice of what to see (ROADMAP J16); if none of the saved
+  // arts is in it, every art in it.
+  const lens = useLens()
+  const opts = useMemo<Options>(() => {
+    const arts = savedOpts.arts.filter(lens.has)
+    return { ...savedOpts, arts: arts.length || !savedOpts.arts.length ? arts : ALL_ARTS.filter(lens.has) }
+  }, [savedOpts, lens])
   usePageArt(opts.arts.length === 1 ? opts.arts[0] : null)
   const [secondId, setSecondId] = useState<string>('')
   const [result, setResult] = useState<{ key: string; parts: Part[]; name: string; from: string; to: string } | null>(null)
@@ -140,7 +148,7 @@ export default function ExportPage() {
 
         <PersonFieldset mainP={mainP} mainIndex={index(mainP.id)} secondP={secondP} setSecondId={setSecondId} lang={lang} />
 
-        <ArtsFieldset arts={opts.arts} pickOnly={pickOnly} toggleArt={toggleArt} lang={lang} />
+        <ArtsFieldset arts={opts.arts} allowed={ALL_ARTS.filter(lens.has)} pickOnly={pickOnly} toggleArt={toggleArt} lang={lang} />
 
         <TimeFrameFieldset opts={opts} update={update} range={range} days={days} noBirthPlace={noBirthPlace} lang={lang} />
 

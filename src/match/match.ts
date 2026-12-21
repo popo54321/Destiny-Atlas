@@ -8,6 +8,7 @@ import { MATCH_TONE_WORD } from '../core/tone/index.ts'
 import { combineRow, MATCH_TOPICS, type ArtScore, type MatchTopic, type RowResult, type TraditionId, type Verdict } from '../core/agree/index.ts'
 import { ARTS, ART_BASE, ORDER } from '../arts/registry.ts'
 import { overallScore } from './types.ts'
+import type { ArtId } from '../arts/ids.ts'
 
 interface Highlight extends MatchPoint {
   art: string
@@ -64,12 +65,14 @@ export function overallTone(arts: ArtMatch[], timesKnown = true, own: TraditionI
 /** The first point of each art, up to four: the summary shows the strongest from different arts. */
 const onePerArt = (xs: Highlight[]) => xs.filter((p, i) => xs.findIndex((q) => q.art === p.art) === i).slice(0, 4)
 
-export function compare(a: MatchPerson, b: MatchPerson, purpose: Purpose, today = new Date(), lang: Lang = 'en', own: TraditionId | null = null): Match {
+export function compare(a: MatchPerson, b: MatchPerson, purpose: Purpose, today = new Date(), lang: Lang = 'en', own: TraditionId | null = null, only?: readonly ArtId[]): Match {
   const w = pick(MATCH_WORDS, lang)
   const arts: ArtMatch[] = []
   const skipped: Match['skipped'] = []
   // Culture by culture, each art under this page's own name for it.
   for (const id of ORDER.culture) {
+    // Only the arts in the app-wide choice of what to see, when one is given (ROADMAP J16).
+    if (only && !only.includes(id)) continue
     const art = ARTS[id].match
     const r = safeOr(() => art.read(a, b, purpose, { today, lang }), null)
     if (r) arts.push(r)

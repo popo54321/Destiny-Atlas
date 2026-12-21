@@ -18,6 +18,7 @@ const TODAY = [
   'bazi.groupOpen.v1',
   'bazi.lang.v1',
   'bazi.learn.v1',
+  'bazi.lens.v1',
   'bazi.liuyao.history.v1',
   'bazi.match.v1',
   'bazi.myChart.v1',

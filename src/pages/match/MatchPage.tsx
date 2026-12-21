@@ -1,4 +1,6 @@
 // The Compatibility page: two saved people compared in every art, for a couple, work, friends or family.
+import { useLens } from '../../shared/lens/lens.ts'
+import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { useMemo, useState } from 'react'
 import '../../calendar/calendar.css'
 import './match.css'
@@ -181,18 +183,18 @@ function AdviceBlock({ v, lang }: { v: Advice; lang: Lang }) {
   )
 }
 
-function Summary({ m, v, a, b, lang }: { m: Match; v: Advice; a: string; b: string; lang: Lang }) {
+function Summary({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string; b: string; lang: Lang; one: boolean }) {
   const ui = pick(W, lang)
   const rows = matchRows(m.together, MATCH_ROWS, lang)
   return (
     <div className={`card mt-summary mt-${m.tone}`}>
       <h3>
-        {ui.and(a, b)} <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>
+        {ui.and(a, b)} {one && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
       </h3>
-      <p>
+      {one && <p>
         {tr(OVERALL[m.tone][m.purpose], lang)}{' '}
         {ui.ofArtsSayGood(m.good, m.arts.length, m.hard ? `, ${m.hard} hard` : '', m.score, m.hard ? ` บอกว่ายาก ${m.hard} ศาสตร์` : '')}
-      </p>
+      </p>}
       <div className="mt-bars" aria-label={ui.scoreInEachArt}>
         {m.arts.map((x) => (
           <div key={x.art} className="mt-bar-row">
@@ -204,7 +206,7 @@ function Summary({ m, v, a, b, lang }: { m: Match; v: Advice; a: string; b: stri
           </div>
         ))}
       </div>
-      <AgreeRows rows={rows} lang={lang} follow={false} note={rows.some((r) => r.result.verdict === 'split') ? <p className="small agree-split-note">{pick(AGREE_WORDS, lang).matchSplit}</p> : null} />
+      {one && m.arts.length > 1 && <AgreeRows rows={rows} lang={lang} follow={false} note={rows.some((r) => r.result.verdict === 'split') ? <p className="small agree-split-note">{pick(AGREE_WORDS, lang).matchSplit}</p> : null} />}
       <AdviceBlock v={v} lang={lang} />
       {m.skipped.length > 0 && (
         <p className="small muted">
@@ -223,6 +225,7 @@ export default function MatchPage() {
   const s = who.people
   const [zi] = useZiHourRule()
   const [own] = useTradition()
+  const lens = useLens()
   const [saved, setSaved] = useState<Saved>(loadSaved)
   const update = (x: Saved) => {
     const next = { ...saved, ...x }
@@ -243,11 +246,11 @@ export default function MatchPage() {
     const a = toMatchPerson(who.view, JSON.parse(nA))
     const b = toMatchPerson(whoB?.view, JSON.parse(nB))
     if (!a || !b) return null
-    const m = compare(a, b, purpose, undefined, lang, own)
+    const m = compare(a, b, purpose, undefined, lang, own, lens.arts)
     // The text for an AI chat stays English, whatever the page shows.
-    const en = lang === 'en' ? m : compare(a, b, purpose, undefined, 'en', own)
+    const en = lang === 'en' ? m : compare(a, b, purpose, undefined, 'en', own, lens.arts)
     return { a, b, m, en, v: matchAdvice(m, a, b, lang), vEn: matchAdvice(en, a, b, 'en') }
-  }, [who.view, whoB, purpose, nA, nB, lang, own])
+  }, [who.view, whoB, purpose, nA, nB, lang, own, lens.arts])
 
   return (
     <div className="calendar match-page">
@@ -283,7 +286,8 @@ export default function MatchPage() {
             <p className="card">{ui.oneOfThesePeople}</p>
           ) : (
             <>
-              <Summary m={result.m} v={result.v} a={result.a.name} b={result.b.name} lang={lang} />
+              {result.m.arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}
+              <Summary m={result.m} v={result.v} a={result.a.name} b={result.b.name} lang={lang} one={lens.combined || result.m.arts.length === 1} />
               {result.m.arts.map((x) => (
                 <ArtCard key={x.art} m={x} purpose={purpose} lang={lang} />
               ))}

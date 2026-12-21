@@ -6,6 +6,7 @@ import { FAMILIES, familyOf, groupOfArt, type FamilyId } from '../../systems/gro
 import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { GOOD_DAYS_IN_GROUP, GRADE_WORD, type Grade } from '../../core/tone/index.ts'
 import { KEYS, read } from '../../core/store/index.ts'
+import { lensArts, type Lens } from '../../shared/lens/lens.ts'
 
 export const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 export const MAX_ALL = 120
@@ -19,6 +20,23 @@ const groupArts = (f: FamilyId): ArtId[] => ART_ORDER.filter((a) => familyOf(gro
 export const GD_GROUPS = FAMILIES.map((f) => ({ id: f.id, name: f.name, native: f.native, gdArts: groupArts(f.id) })).filter((g) => g.gdArts.length)
 const isChoice = (v: string): v is Choice =>
   v === 'all' || (ART_ORDER as string[]).includes(v) || GD_GROUPS.some((g) => `group:${g.id}` === v)
+/**
+ * The arts the page reads for a choice. With everything chosen in the header and the arts
+ * combined, the page's own choice stands; otherwise 'all' means every art in the header's
+ * choice (ROADMAP J16).
+ */
+export const chosenArts = (c: Choice, wide: boolean, lens: Lens): ArtId[] => (wide || c !== 'all' ? artsOf(c) : lensArts(lens).filter((a) => ART_ORDER.includes(a)))
+/**
+ * The page's choice inside the header's choice of what to see. Several arts are read together
+ * only when the person combines them; otherwise the page reads one art at a time (ROADMAP J16).
+ */
+export function pageChoice(saved: Choice, lens: Lens, combined: boolean): Choice {
+  if (lens === 'all' && combined) return saved
+  const inLens = lensArts(lens).filter((a) => ART_ORDER.includes(a))
+  if (inLens.includes(saved as ArtId)) return saved
+  if (combined && inLens.length > 1) return 'all'
+  return inLens[0] ?? saved
+}
 export const artsOf = (c: Choice): ArtId[] => (c === 'all' ? ART_ORDER : c.startsWith('group:') ? groupArts(c.slice(6) as FamilyId) : [c as ArtId])
 /** The name of an art inside its culture's row (the Chinese almanac row would otherwise just say "Chinese"). */
 const IN_GROUP: Partial<Record<ArtId, Tr>> = GOOD_DAYS_IN_GROUP

@@ -1,5 +1,7 @@
 // The Year ahead page: twelve months for the person marked "me", read by every art with a monthly
 // cycle, with the dates in the window when something bigger turns over.
+import { useLens } from '../../shared/lens/lens.ts'
+import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { useMemo, useState } from 'react'
 import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
@@ -101,24 +103,28 @@ function SplitSides({ m, lang }: { m: YaMonth; lang: Lang }) {
   )
 }
 
-function MonthCard({ m, months, lang }: { m: YaMonth; months: YaMonth[]; lang: Lang }) {
+function MonthCard({ m, months, lang, one }: { m: YaMonth; months: YaMonth[]; lang: Lang; one: boolean }) {
   const w = pick(YA_WORDS, lang)
   const rated = m.arts.filter((a) => a.tone !== 'neutral').length
   const nearest = nearestMonth(months, m, lang)
   return (
     <div className={`card ya-month ya-${m.tone}`}>
       <h3>
-        {m.label} <span className={`ya-tone ${m.tone}`}>{toneWord(m.tone)}</span>
-        {m.tone !== 'neutral' && (
+        {m.label} {one && <span className={`ya-tone ${m.tone}`}>{toneWord(m.tone)}</span>}
+        {one && m.tone !== 'neutral' && (
           <span className="small muted">
             {' '}
             {pick(W).ofSayGood(m.good, rated, m.hard ? `, ${m.hard} hard` : '', m.hard ? ` หนัก ${m.hard}` : '')}
           </span>
         )}
       </h3>
-      <AgreeHeadline r={m.together.overall.result} sentence={overallSentence(m.together.overall, lang)} lang={lang} nearest={nearest} rowKey="overall" />
-      <SplitSides m={m} lang={lang} />
-      <AgreeRows rows={monthRows(m.together.topics, lang)} lang={lang} nearest={nearest} />
+      {one && m.arts.length > 1 && (
+        <>
+          <AgreeHeadline r={m.together.overall.result} sentence={overallSentence(m.together.overall, lang)} lang={lang} nearest={nearest} rowKey="overall" />
+          <SplitSides m={m} lang={lang} />
+          <AgreeRows rows={monthRows(m.together.topics, lang)} lang={lang} nearest={nearest} />
+        </>
+      )}
       <ul className="ya-arts">
         {m.arts.map((a) => (
           <li key={a.art}>
@@ -180,8 +186,15 @@ export default function YearAheadPage() {
     setHidden(next)
     saveHidden(next)
   }
-  const ya = useMemo(() => (full ? filterYear(full, hidden) : null), [full, hidden])
-  const allArts = full ? yearArts(full) : []
+  // Only the arts in the app-wide choice of what to see (ROADMAP J16), then the page's own filter.
+  const lens = useLens()
+  const everyArt = useMemo(() => (full ? yearArts(full) : []), [full])
+  const allArts = everyArt.filter(lens.has)
+  const outKey = [...hidden, ...everyArt.filter((a) => !lens.has(a))].join(',')
+  const ya = useMemo(() => (full ? filterYear(full, outKey ? (outKey.split(',') as ArtId[]) : []) : null), [full, outKey])
+  const shownCount = allArts.filter((a) => !hidden.includes(a)).length
+  // One answer per month when the person combines the arts, or when one art answers alone.
+  const one = lens.combined || shownCount === 1
   const artName = (a: ArtId) => w.art[a]?.name ?? a
   const title = <Head l={[pick(W).yearAhead, '流年']} />
   const [printing, setPrinting] = useState(false)
@@ -217,7 +230,7 @@ export default function YearAheadPage() {
             ))}
           </select>
         </label>
-        <TraditionPicker lang={lang} compact />
+        {lens.combined && <TraditionPicker lang={lang} compact />}
       </div>
       <div className="print-offer">
         <button className="btn" onClick={() => setPrinting(true)}>
@@ -226,6 +239,7 @@ export default function YearAheadPage() {
         <span className="small muted">{pick(PLANNER_WORDS, lang).printHelp}</span>
       </div>
 
+      {allArts.length > 1 && (
       <div className="ya-filter" role="group" aria-label={pick(W).artsToShow}>
         <span className="small muted">{pick(W).show}</span>
         {allArts.map((a) => (
@@ -243,8 +257,11 @@ export default function YearAheadPage() {
           </button>
         )}
       </div>
+      )}
       {allArts.every((a) => hidden.includes(a)) && <p className="card small">{pick(W).noArtIsChosen}</p>}
 
+      {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
+      {one && (
       <div className="card ya-summary">
         <p>
           <b>{pick(W).bestMonths}</b>{' '}
@@ -268,6 +285,7 @@ export default function YearAheadPage() {
           ))}
         </div>
       </div>
+      )}
 
       {ya.events.length > 0 && (
         <>
@@ -287,7 +305,7 @@ export default function YearAheadPage() {
       <h3>{pick(W).monthByMonth}</h3>
       <ToneKey />
       {ya.months.map((m) => (
-        <MonthCard key={m.label} m={m} months={ya.months} lang={lang} />
+        <MonthCard key={m.label} m={m} months={ya.months} lang={lang} one={one} />
       ))}
 
       <details className="small muted ya-how">

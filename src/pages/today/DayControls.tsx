@@ -34,6 +34,7 @@ export default function DayControls({ purpose, saved, set, who, allArts, toggle 
         </label>
       </div>
 
+      {allArts.length > 1 && (
       <div className="today-filter" role="group" aria-label={pick(W).artsToShow}>
         <span className="small muted">{pick(W).show}</span>
         {allArts.map((a) => (
@@ -51,6 +52,7 @@ export default function DayControls({ purpose, saved, set, who, allArts, toggle 
           </button>
         )}
       </div>
+      )}
     </>
   )
 }

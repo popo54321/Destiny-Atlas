@@ -11,6 +11,7 @@ import { createRoot, type Root } from 'react-dom/client'
 import { computeChart } from '../chart/engine/chart.ts'
 import { gdPerson } from '../calendar/gooddays/person.ts'
 import { _resetPeopleCache } from '../people/people.ts'
+import { _resetLensCache } from '../shared/lens/lens.ts'
 import { bestDays, monthPlan, OFFICER_ORDER } from './month.ts'
 import { MonthGrid } from './MonthGrid.tsx'
 import { renderToString } from 'react-dom/server'
@@ -27,6 +28,9 @@ const po = gdPerson(computeChart({ date: { year: 1994, month: 4, day: 15 }, time
 function savePeople() {
   localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'po', form: FORM, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }))
   _resetPeopleCache()
+  // Everything, combined: the view these tests were written for (ROADMAP J16).
+  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'all', combine: true, chosen: true }))
+  _resetLensCache()
 }
 
 describe('month plan', () => {

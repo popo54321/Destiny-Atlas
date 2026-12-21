@@ -688,3 +688,22 @@ The section `names` (ชื่อมงคล เบอร์มงคล ทะ
 **Car plate.** Both ways Wongnai describes: the digits alone, and the letters (by the letter table) plus the digits; the province is not counted. Wongnai's own worked example, 1กข 4567 = 26, is a test. With a birth day, the bad-luck digit and the bad-luck letters in the plate.
 
 **Checks.** `src/sections/names/check.test.ts`, `src/app/tabs.test.tsx` (`NO_HEADER`), `npm run contrast` (66 page views, with each of the three parts filled in). No sideways scroll at 390 px in Thai or English. Nothing native changed, so the Android app gets it through its own web update; the source links open outside the app like those of the other sections.
+
+## What to see: one choice for the whole app (J16, added 21 December 2026)
+
+Po asked for a simpler phone app (ROADMAP "Redesign for phones and computers"). The header has a "What to see" button (`src/shared/lens/LensSwitch.tsx`), and every page shows only what it holds.
+
+- **The choice** (`src/shared/lens/lens.ts`, saved under `bazi.lens.v1`) is one of: `all`, a family (`family:east`), a culture (`culture:thai`) or one art (`art:bazi`). `lensArts` gives its arts. `useLens()` gives the arts, `has(art)` and `combined`.
+- **Combine the arts** is a switch in the same panel, off by default, shown only when the choice holds more than one art. The combined verdict ("4 of 6 traditions agree", the agree rows, the split notes, the tradition picker) shows only when it is on. With one art, that art's own answer shows. With several arts and the switch off, the page says each art answers on its own and offers to combine (`EachOnItsOwn`).
+- **First launch:** English readers are asked which tradition they follow (`LensWelcome`, above every page until answered). Thai readers start on Thai and are not asked.
+- **Numerology** belongs to Western. On the Readings page a Thai choice also shows it, as it reads the Thai way too (`CULTURE_EXTRA`). Everywhere else Thai is one art, so Thai readers get one answer on Today, Year ahead and Compatibility.
+- **Pages:**
+  - Today and the Calendar's day panel and day badges: only the chosen arts; the art chips show only when there is more than one.
+  - Readings: Everything keeps the old family buttons and the All systems page. A family opens its family page; a culture or an art opens just that.
+  - Year ahead and Compatibility: only the chosen arts. The month marks, the best and hardest months and the overall match line count as the combined verdict.
+  - Good days: with several arts and the switch off, it reads one art at a time (`pageChoice` in `choices.ts`).
+  - Calendar (each art's calendar view): only the chosen calendars. Export: only the chosen arts can be ticked.
+  - Signs, Lucky home, Festivals and Places to pray: their own filter starts on the chosen culture (`startFilter`). Dreams: the chosen culture's dream book comes first, and the others fold under "What other traditions say".
+- A change of choice opens the page afresh (`main` is keyed by language and choice), so a page's filters start from the new choice.
+- With no browser (a page drawn to a string, as most tests do), the choice is Everything, combined: the view the tests were written for. Tests that draw in a browser set `bazi.lens.v1` themselves.
+- **Left for later jobs:** the Calendar's "in plain words" view still uses the Chinese almanac and Bazi whatever the choice (J19 rebuilds it). Readings still opens each art in full, so a Thai page is long (J20).
