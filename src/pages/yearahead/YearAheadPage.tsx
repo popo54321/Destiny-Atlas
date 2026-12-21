@@ -1,5 +1,7 @@
 // The Year ahead page: twelve months for the person marked "me", read by every art with a monthly
-// cycle, with the dates in the window when something bigger turns over.
+// cycle, with the dates in the window when something bigger turns over. Answer first (ROADMAP J18):
+// the year in one card, then twelve months closed to a line each, to tap open; the choices sit
+// behind "Adjust".
 import { useLens } from '../../shared/lens/lens.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { useMemo, useState } from 'react'
@@ -9,6 +11,8 @@ import './yearahead.css'
 import { usePerson } from '../../people/usePerson.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { filterYear, fmtYmd, yearAhead, yearArts, type YaMonth } from '../../yearahead/yearAhead.ts'
+import type { YearAhead } from '../../yearahead/types.ts'
+import { Sheet } from '../../shared/sheet/Sheet.tsx'
 import { YA_WORDS } from '../../yearahead/words.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { dateAtOffset } from '../../core/time/index.ts'
@@ -103,21 +107,44 @@ function SplitSides({ m, lang }: { m: YaMonth; lang: Lang }) {
   )
 }
 
+/** Today in Bangkok, as a UTC midnight time, to compare with the dates to note. */
+function todayInBangkok(now = new Date()) {
+  const d = dateAtOffset(now.getTime(), 7)
+  return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())
+}
+
+/** Short month names ("Mar", "มี.ค.") for a list of months. */
+const shortMonths = (ms: YaMonth[], lang: Lang) => ms.map((m) => STRIP[lang][m.month - 1]).join(lang === 'th' ? ' ' : ', ')
+
+/**
+ * One month, closed to a line (ROADMAP J18): its name and, when there is one answer, its mark and
+ * what it holds for each topic. Tapped open: the combined headline and topics (when combined), and
+ * what each art says.
+ */
 function MonthCard({ m, months, lang, one }: { m: YaMonth; months: YaMonth[]; lang: Lang; one: boolean }) {
   const w = pick(YA_WORDS, lang)
   const rated = m.arts.filter((a) => a.tone !== 'neutral').length
   const nearest = nearestMonth(months, m, lang)
+  const line = !one ? null : m.arts.length > 1 ? overallSentence(m.together.overall, lang) : m.arts[0]?.title
   return (
-    <div className={`card ya-month ya-${m.tone}`}>
-      <h3>
-        {m.label} {one && <span className={`ya-tone ${m.tone}`}>{toneWord(m.tone)}</span>}
-        {one && m.tone !== 'neutral' && (
-          <span className="small muted">
-            {' '}
-            {pick(W).ofSayGood(m.good, rated, m.hard ? `, ${m.hard} hard` : '', m.hard ? ` หนัก ${m.hard}` : '')}
+    <details className={`card ya-month ya-${one ? m.tone : 'neutral'}`}>
+      <summary className="ya-month-head">
+        <span className="ya-month-name">
+          <b>{m.label}</b> {one && <span className={`ya-tone ${m.tone}`}>{toneWord(m.tone)}</span>}
+        </span>
+        {line && <span className="ya-month-line small">{line}</span>}
+        {!one && m.arts.length > 0 && (
+          <span className="ya-dots" title={m.arts.map((a) => `${w.art[a.art]?.name ?? a.art}: ${toneWord(a.tone)}`).join(', ')}>
+            {m.arts.map((a) => (
+              <span key={a.art} className={`ya-dot ${a.tone}`} aria-hidden="true" />
+            ))}
+            <span className="ya-sr">{m.arts.map((a) => `${w.art[a.art]?.name ?? a.art}: ${toneWord(a.tone)}`).join(', ')}</span>
           </span>
         )}
-      </h3>
+      </summary>
+      {one && m.tone !== 'neutral' && m.arts.length > 1 && (
+        <p className="small muted ya-count">{pick(W, lang).ofSayGood(m.good, rated, m.hard ? `, ${m.hard} hard` : '', m.hard ? ` หนัก ${m.hard}` : '')}</p>
+      )}
       {one && m.arts.length > 1 && (
         <>
           <AgreeHeadline r={m.together.overall.result} sentence={overallSentence(m.together.overall, lang)} lang={lang} nearest={nearest} rowKey="overall" />
@@ -134,37 +161,125 @@ function MonthCard({ m, months, lang, one }: { m: YaMonth; months: YaMonth[]; la
           </li>
         ))}
       </ul>
-    </div>
+    </details>
   )
 }
 
-/** What the four marks mean, shown above the months so nobody has to guess. */
+/** What the four marks mean, folded under the months. */
 function ToneKey() {
   return (
-    <div className="card ya-key small">
-      <p>
-        <b>{pick(W).howToReadMarks}</b>{' '}
-        {pick(W).eachArtGivesIts}
-      </p>
+    <details className="card ya-key small">
+      <summary>
+        <b>{pick(W).howToReadMarks}</b>
+      </summary>
+      <p>{pick(W).eachArtGivesIts}</p>
       <ul>
         <li>
           <span className="ya-tone good">{toneWord('good')}</span> {pick(W).favourMeaning}
         </li>
         <li>
-          <span className="ya-tone mixed">{toneWord('mixed')}</span>{' '}
-          {pick(W).theArtSeesHelp}
+          <span className="ya-tone mixed">{toneWord('mixed')}</span> {pick(W).theArtSeesHelp}
         </li>
         <li>
           <span className="ya-tone hard">{toneWord('hard')}</span> {pick(W).warnMeaning}
         </li>
         <li>
-          <span className="ya-tone neutral">{toneWord('neutral')}</span>{' '}
-          {pick(W).theArtSaysWhat}
+          <span className="ya-tone neutral">{toneWord('neutral')}</span> {pick(W).theArtSaysWhat}
         </li>
       </ul>
-      <p>
-        {pick(W).marksHelp}
-      </p>
+      <p>{pick(W).marksHelp}</p>
+    </details>
+  )
+}
+
+/** The year in one card: the best and hardest months (one answer) or each art's own (several), the next date and Print my year. */
+function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolean; arts: ArtId[]; lang: Lang; onPrint: () => void }) {
+  const w = pick(YA_WORDS, lang)
+  const p = pick(W, lang)
+  const [todayKey] = useState(todayInBangkok)
+  const next = ya.events.find((e) => Date.UTC(e.date.year, e.date.month - 1, e.date.day) >= todayKey)
+  return (
+    <div className="card ya-year">
+      {one ? (
+        <>
+          <p>
+            <b>{p.bestMonths}</b>{' '}
+            {tr(
+              {
+                en: `${ya.best.length ? ya.best.map((m) => m.label).join(', ') : 'no month stands out as clearly good'}.`,
+                th: ya.best.length ? ya.best.map((m) => m.label).join(' ') : 'ไม่มีเดือนไหนที่ดีเด่นชัด',
+              },
+              lang,
+            )}
+          </p>
+          <p>
+            <b>{p.hardestMonths}</b>{' '}
+            {tr(
+              {
+                en: `${ya.hardest.length ? ya.hardest.map((m) => m.label).join(', ') : 'no month stands out as clearly hard'}.`,
+                th: ya.hardest.length ? ya.hardest.map((m) => m.label).join(' ') : 'ไม่มีเดือนไหนที่หนักเด่นชัด',
+              },
+              lang,
+            )}
+          </p>
+          <div className="ya-strip" aria-label={p.monthByMonth}>
+            {ya.months.map((m) => (
+              <span key={m.label} className={`ya-cell ${m.tone}`} title={`${m.label}: ${toneWord(m.tone)}`}>
+                {STRIP[lang][m.month - 1]}
+              </span>
+            ))}
+          </div>
+        </>
+      ) : (
+        <>
+          <h3>{p.eachArtsYear}</h3>
+          <ul className="ya-art-year">
+            {arts.map((art) => {
+              const own = ya.months.map((m) => ({ m, a: m.arts.find((x) => x.art === art) })).filter((x) => x.a)
+              const good = own.filter((x) => x.a!.tone === 'good').map((x) => x.m)
+              const hard = own.filter((x) => x.a!.tone === 'hard').map((x) => x.m)
+              const rated = own.some((x) => x.a!.tone !== 'neutral')
+              return (
+                <li key={art}>
+                  <b>{w.art[art]?.name ?? art}</b>{' '}
+                  <span className="small">
+                    {!rated ? (
+                      p.notRated
+                    ) : good.length || hard.length ? (
+                      <>
+                        {good.length > 0 && (
+                          <span className="ya-tone good">
+                            {p.goodIn} {shortMonths(good, lang)}
+                          </span>
+                        )}
+                        {good.length > 0 && hard.length > 0 && ' · '}
+                        {hard.length > 0 && (
+                          <span className="ya-tone hard">
+                            {p.hardIn} {shortMonths(hard, lang)}
+                          </span>
+                        )}
+                      </>
+                    ) : (
+                      p.noneStandsOut
+                    )}
+                  </span>
+                </li>
+              )
+            })}
+          </ul>
+        </>
+      )}
+      {next && (
+        <p className="ya-next">
+          <b>{p.nextDate}</b> {fmtYmd(next.date, lang)} · {w.art[next.art]?.name ?? next.art}: {next.title}
+        </p>
+      )}
+      <div className="print-offer">
+        <button type="button" className="btn ya-print" onClick={onPrint}>
+          {pick(PLANNER_WORDS, lang).printButton}
+        </button>
+        <span className="small muted">{pick(PLANNER_WORDS, lang).printHelp}</span>
+      </div>
     </div>
   )
 }
@@ -192,20 +307,21 @@ export default function YearAheadPage() {
   const allArts = everyArt.filter(lens.has)
   const outKey = [...hidden, ...everyArt.filter((a) => !lens.has(a))].join(',')
   const ya = useMemo(() => (full ? filterYear(full, outKey ? (outKey.split(',') as ArtId[]) : []) : null), [full, outKey])
-  const shownCount = allArts.filter((a) => !hidden.includes(a)).length
+  const shownArts = allArts.filter((a) => !hidden.includes(a))
+  const shownCount = shownArts.length
+  const hiddenCount = allArts.length - shownCount
   // One answer per month when the person combines the arts, or when one art answers alone.
   const one = lens.combined || shownCount === 1
   const artName = (a: ArtId) => w.art[a]?.name ?? a
   const title = <Head l={[pick(W).yearAhead, '流年']} />
   const [printing, setPrinting] = useState(false)
+  const [adjusting, setAdjusting] = useState(false)
 
   if (!who || !person || !ya) {
     return (
       <div className="calendar year-ahead">
         <h2>{title}</h2>
-        <p className="card">
-          {pick(W).needsChart}
-        </p>
+        <p className="card">{pick(W).needsChart}</p>
       </div>
     )
   }
@@ -216,80 +332,68 @@ export default function YearAheadPage() {
   return (
     <div className="calendar year-ahead">
       <h2>{title}</h2>
-      <p className="muted">
-        {pick(W).intro(who.name, start.name)}
-      </p>
-      <div className="controls">
-        <label>
-          {pick(W).starting}
-          <select value={startKey} onChange={(e) => setStartKey(e.target.value)}>
-            {choices.map((c) => (
-              <option key={c.key} value={c.key}>
-                {c.label}
-              </option>
-            ))}
-          </select>
-        </label>
-        {lens.combined && <TraditionPicker lang={lang} compact />}
-      </div>
-      <div className="print-offer">
-        <button className="btn" onClick={() => setPrinting(true)}>
-          {pick(PLANNER_WORDS, lang).printButton}
+      {/* Answer first (ROADMAP J18): the choices behind one button. */}
+      <div className="ya-adjust-row">
+        <span className="small">
+          {pick(W).yearFor(who.name, start.name)}
+          {hiddenCount > 0 && <span className="muted"> · {pick(W).artsHidden(hiddenCount)}</span>}
+        </span>
+        <button type="button" className="btn secondary ya-adjust" aria-haspopup="dialog" aria-expanded={adjusting} onClick={() => setAdjusting(true)}>
+          {pick(W).adjust}
         </button>
-        <span className="small muted">{pick(PLANNER_WORDS, lang).printHelp}</span>
       </div>
-
-      {allArts.length > 1 && (
-      <div className="ya-filter" role="group" aria-label={pick(W).artsToShow}>
-        <span className="small muted">{pick(W).show}</span>
-        {allArts.map((a) => (
-          <button key={a} className={`person-chip${hidden.includes(a) ? '' : ' active'}`} aria-pressed={!hidden.includes(a)} onClick={() => setHide(hidden.includes(a) ? hidden.filter((x) => x !== a) : [...hidden, a])}>
-            {artName(a)}
-          </button>
-        ))}
-        {hidden.some((a) => allArts.includes(a)) ? (
-          <button className="link-btn small" onClick={() => setHide([])}>
-            {pick(W).showAll}
-          </button>
-        ) : (
-          <button className="link-btn small" onClick={() => setHide([...allArts])}>
-            {pick(W).clearAll}
-          </button>
+      <Sheet open={adjusting} onClose={() => setAdjusting(false)} title={pick(W).adjustTitle} done={pick(W).done} className="ya-sheet">
+        <div className="ya-choices">
+          <label>
+            {pick(W).starting}
+            <select value={startKey} onChange={(e) => setStartKey(e.target.value)}>
+              {choices.map((c) => (
+                <option key={c.key} value={c.key}>
+                  {c.label}
+                </option>
+              ))}
+            </select>
+          </label>
+          {lens.combined && <TraditionPicker lang={lang} compact />}
+        </div>
+        {allArts.length > 1 && (
+          <div className="ya-filter" role="group" aria-label={pick(W).artsToShow}>
+            <span className="small muted">{pick(W).show}</span>
+            {allArts.map((a) => (
+              <button key={a} type="button" className={`person-chip${hidden.includes(a) ? '' : ' active'}`} aria-pressed={!hidden.includes(a)} onClick={() => setHide(hidden.includes(a) ? hidden.filter((x) => x !== a) : [...hidden, a])}>
+                {artName(a)}
+              </button>
+            ))}
+            {hidden.some((a) => allArts.includes(a)) ? (
+              <button type="button" className="link-btn small" onClick={() => setHide([])}>
+                {pick(W).showAll}
+              </button>
+            ) : (
+              <button type="button" className="link-btn small" onClick={() => setHide([...allArts])}>
+                {pick(W).clearAll}
+              </button>
+            )}
+          </div>
         )}
-      </div>
-      )}
-      {allArts.every((a) => hidden.includes(a)) && <p className="card small">{pick(W).noArtIsChosen}</p>}
+      </Sheet>
+      {shownCount === 0 && <p className="card small">{pick(W).noArtIsChosen}</p>}
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
-      {one && (
-      <div className="card ya-summary">
-        <p>
-          <b>{pick(W).bestMonths}</b>{' '}
-          {tr({
-            en: `${ya.best.length ? ya.best.map((m) => m.label).join(', ') : 'no month stands out as clearly good'}.`,
-            th: ya.best.length ? ya.best.map((m) => m.label).join(' ') : 'ไม่มีเดือนไหนที่ดีเด่นชัด',
-          })}
-        </p>
-        <p>
-          <b>{pick(W).hardestMonths}</b>{' '}
-          {tr({
-            en: `${ya.hardest.length ? ya.hardest.map((m) => m.label).join(', ') : 'no month stands out as clearly hard'}.`,
-            th: ya.hardest.length ? ya.hardest.map((m) => m.label).join(' ') : 'ไม่มีเดือนไหนที่หนักเด่นชัด',
-          })}
-        </p>
-        <div className="ya-strip" aria-label={pick(W).monthByMonth}>
-          {ya.months.map((m) => (
-            <span key={m.label} className={`ya-cell ${m.tone}`} title={`${m.label}: ${toneWord(m.tone)}`}>
-              {STRIP[lang][m.month - 1]}
-            </span>
-          ))}
-        </div>
+      {shownCount > 0 && <YearCard ya={ya} one={one} arts={shownArts} lang={lang} onPrint={() => setPrinting(true)} />}
+
+      <h3>{pick(W).monthByMonth}</h3>
+      <p className="small muted ya-tap">{pick(W).tapMonth}</p>
+      <div className="ya-months">
+        {ya.months.map((m) => (
+          <MonthCard key={m.label} m={m} months={ya.months} lang={lang} one={one} />
+        ))}
       </div>
-      )}
 
       {ya.events.length > 0 && (
-        <>
-          <h3>{pick(W).datesToNote}</h3>
+        <details className="card ya-dates">
+          <summary>
+            <b>{pick(W).datesToNote}</b> <span className="small muted">({ya.events.length})</span>
+          </summary>
           <ul className="ya-events">
             {ya.events.map((e, k) => (
               <li key={k}>
@@ -299,14 +403,9 @@ export default function YearAheadPage() {
               </li>
             ))}
           </ul>
-        </>
+        </details>
       )}
-
-      <h3>{pick(W).monthByMonth}</h3>
-      <ToneKey />
-      {ya.months.map((m) => (
-        <MonthCard key={m.label} m={m} months={ya.months} lang={lang} one={one} />
-      ))}
+      {one && <ToneKey />}
 
       <details className="small muted ya-how">
         <summary>{pick(W).howEachArtReads}</summary>
@@ -318,17 +417,14 @@ export default function YearAheadPage() {
             </li>
           ))}
           <li>
-            <b>{pick(W).fengShui}</b>{' '}
-            {pick(W).isLeftOutIts}
+            <b>{pick(W).fengShui}</b> {pick(W).isLeftOutIts}
           </li>
           {!person.timeKnown && (
             <li>
               <b>{pick(W).ziWei}</b> {pick(W).isLeftOutBecause}
             </li>
           )}
-          <li>
-            {pick(W).numerologyAndThaiSay}
-          </li>
+          <li>{pick(W).numerologyAndThaiSay}</li>
         </ul>
       </details>
     </div>

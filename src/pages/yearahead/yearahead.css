@@ -8,7 +8,6 @@
 .ya-month.ya-good { border-left-color: var(--wood); }
 .ya-month.ya-hard { border-left-color: var(--fire); }
 .ya-month.ya-mixed { border-left-color: var(--earth); }
-.ya-month h3 { margin: 0 0 0.5rem; }
 .ya-arts, .ya-events { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
 .ya-arts li { display: grid; grid-template-columns: 7.5rem 4.8rem minmax(0, 1fr); gap: 0.5rem; align-items: baseline; }
 .ya-events li { display: grid; grid-template-columns: 6.5rem 6.5rem minmax(0, 1fr); gap: 0.5rem; align-items: baseline; }
@@ -21,7 +20,7 @@
 .ya-cell.hard { background: var(--fire); color: #fff; }
 .ya-cell.mixed { background: color-mix(in srgb, var(--earth) 35%, var(--card)); color: var(--text); }
 .ya-how { margin-top: 1rem; }
-.ya-key p { margin: 0.2rem 0; }
+.ya-key p { margin: 0.4rem 0; }
 .ya-key ul { list-style: none; padding: 0; margin: 0.3rem 0; display: grid; gap: 0.25rem; }
 .ya-key .ya-tone { display: inline-block; min-width: 4.8rem; }
 @media (max-width: 560px) {
@@ -33,9 +32,45 @@
 }
 
 /* Art filter */
-.ya-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; margin: 0 0 0.8rem; }
+.ya-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.8rem 0 0; }
 .ya-filter .person-chip:not(.active) { border-style: dashed; color: var(--muted); text-decoration: line-through; }
 
 /* Plain words first: the art's own term sits under them in small grey type. */
 .year-ahead .plain-term { display: block; font-size: 0.8rem; font-weight: 400; }
 .ya-term { display: block; font-size: 0.75rem; margin-top: 0.1rem; overflow-wrap: anywhere; }
+
+/* Answer first (ROADMAP J18): the choices behind one button, the year in one card, the months closed to a line. */
+.ya-adjust-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 0.8rem; margin: 0 0 0.8rem; }
+.ya-adjust-row > span { flex: 1 1 12rem; min-width: 0; overflow-wrap: anywhere; }
+.ya-adjust { min-height: 2.75rem; padding: 0.4rem 1.2rem; }
+.ya-choices { display: grid; gap: 0.8rem; }
+.ya-choices label { display: grid; gap: 0.3rem; font-size: 0.9rem; color: var(--muted); }
+.ya-year p { margin: 0.3rem 0; }
+.ya-year h3 { margin: 0 0 0.5rem; }
+.ya-art-year { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+.ya-art-year .ya-tone { font-size: inherit; }
+.ya-year p.ya-next { margin-top: 0.7rem; overflow-wrap: anywhere; }
+.ya-year .print-offer { display: grid; gap: 0.3rem; justify-items: start; margin-top: 0.8rem; }
+.ya-print { min-height: 2.75rem; }
+.ya-tap { margin-top: -0.4rem; }
+.ya-months { display: grid; gap: 0.5rem; margin-bottom: 1rem; }
+.ya-months .ya-month { margin: 0; padding: 0; }
+.ya-month > summary { display: grid; gap: 0.15rem; min-height: 2.75rem; padding: 0.6rem 2.4rem 0.6rem 1rem; list-style: none; cursor: pointer; position: relative; align-content: center; }
+.ya-month > summary::-webkit-details-marker { display: none; }
+.ya-month > summary::after { content: '▾'; position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); color: var(--accent); font-size: 1.1rem; }
+.ya-month[open] > summary::after { content: '▴'; }
+.ya-month[open] > summary { border-bottom: 1px solid var(--border); }
+.ya-month > :not(summary) { margin-left: 1rem; margin-right: 1rem; }
+.ya-month > :last-child { margin-bottom: 0.9rem; }
+.ya-month-line { color: var(--text); }
+.ya-count { margin-top: 0.6rem; margin-bottom: 0; }
+.ya-dots { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.ya-dot { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--muted); }
+.ya-dot.good { background: var(--wood); }
+.ya-dot.hard { background: var(--fire); }
+.ya-dot.mixed { background: var(--earth); }
+.ya-dot.neutral { background: var(--border); border: 1px solid var(--muted); }
+.ya-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ya-dates > summary, .ya-key > summary, .ya-how > summary { min-height: 2.75rem; padding: 0.6rem 0; cursor: pointer; }
+.ya-dates .ya-events { margin-bottom: 0.4rem; }
+.ya-how { margin-top: 1rem; }

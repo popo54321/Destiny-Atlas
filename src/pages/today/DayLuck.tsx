@@ -9,7 +9,7 @@ import { pick as pickWords } from '../../i18n/lang.ts'
 /** Lucky colours and numbers for the day, for the person or in general. */
 export default function DayLuck({ pick, person, whoName, date, weekday }: { pick: (today: Tr, other: Tr) => string; person: GdPerson | null; whoName: string | undefined; date: YMD; weekday: number }) {
   return (
-    <details className="today-luck" open>
+    <details className="today-luck">
       <summary>
         <h3>{pick({ en: W.en.luckyToday, th: W.th.luckyToday }, { en: W.en.luckyForDay, th: W.th.luckyForDay })}</h3>
       </summary>

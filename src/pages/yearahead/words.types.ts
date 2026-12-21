@@ -13,7 +13,6 @@ export interface YearaheadPageWords {
   marksHelp: string
   yearAhead: string
   needsChart: string
-  intro: (name: string | number, name2: string | number) => string
   starting: string
   artsToShow: string
   show: string
@@ -30,4 +29,21 @@ export interface YearaheadPageWords {
   ziWei: string
   isLeftOutBecause: string
   numerologyAndThaiSay: string
+  /** Answer first (ROADMAP J18): the button that opens the choices, the panel's title and its close button. */
+  adjust: string
+  adjustTitle: string
+  done: string
+  /** The line beside Adjust: whose year and from which month, and how many arts are switched off. */
+  yearFor: (name: string, start: string) => string
+  artsHidden: (n: number) => string
+  /** The year card when several arts each answer on their own. */
+  eachArtsYear: string
+  goodIn: string
+  hardIn: string
+  noneStandsOut: string
+  notRated: string
+  /** The year card's line on the next date in the window. */
+  nextDate: string
+  /** Under "Month by month". */
+  tapMonth: string
 }

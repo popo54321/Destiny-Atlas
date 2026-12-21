@@ -1,0 +1,28 @@
+/* The panel that rises from the bottom of the screen (src/shared/sheet/Sheet.tsx, ROADMAP J18).
+   Above the header's "What to see" panel (40, 41) and any bar fixed to the bottom of the screen. */
+.sheet-backdrop { position: fixed; inset: 0; z-index: 60; background: rgb(60 20 40 / 0.3); }
+.sheet {
+  position: fixed; z-index: 61; left: 0; right: 0; bottom: 0; margin: 0 auto;
+  width: 100%; max-width: 40rem; max-height: 85vh; max-height: 85dvh;
+  display: flex; flex-direction: column;
+  padding: 0 1rem calc(1rem + env(safe-area-inset-bottom));
+  background: var(--card); color: var(--text);
+  border: 2px solid var(--moo-pink-mid); border-bottom: 0; border-radius: 20px 20px 0 0;
+  box-shadow: 0 -10px 30px -18px rgb(120 40 70 / 0.6);
+  animation: sheet-up 0.18s ease-out;
+  transition: transform 0.15s ease-out;
+  outline: none;
+}
+@keyframes sheet-up { from { transform: translateY(100%); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .sheet { animation: none; transition: none; } }
+/* The handle: a wide strip to drag down, taller than it looks so a thumb finds it. */
+.sheet-handle { flex: none; display: grid; place-items: center; min-height: 2.75rem; touch-action: none; cursor: grab; }
+.sheet-handle span { display: block; width: 2.6rem; height: 5px; border-radius: 999px; background: var(--moo-pink-mid); }
+.sheet-title { flex: none; margin: 0 0 0.6rem; }
+.sheet-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.sheet-done { flex: none; width: 100%; min-height: 2.75rem; margin-top: 0.8rem; }
+/* Choices inside a sheet: big enough for a thumb. */
+.sheet select, .sheet input:not([type='checkbox']):not([type='radio']) { min-height: 2.75rem; width: 100%; }
+.sheet input[type='checkbox'] { width: 1.3rem; height: 1.3rem; flex: none; }
+.sheet .person-chip { min-height: 2.75rem; }
+.sheet .link-btn { min-height: 2.75rem; padding: 0 0.4rem; }

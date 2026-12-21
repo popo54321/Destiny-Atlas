@@ -224,7 +224,7 @@ async function settle(page: Page) {
   await page.waitForTimeout(150)
 }
 
-/** Opens every closed toggle: <details>, closed art sections, "Details for … readers" buttons. */
+/** Opens every closed toggle: <details>, closed art sections, "Details for … readers" buttons (not the buttons that open a panel over the page). */
 async function openAll(page: Page) {
   for (let round = 0; round < 3; round++) {
     const n = await page.evaluate(() => {
@@ -233,7 +233,7 @@ async function openAll(page: Page) {
         d.setAttribute('open', '')
         opened++
       }
-      for (const b of document.querySelectorAll<HTMLButtonElement>('.art-section.closed .art-toggle, button[aria-expanded="false"]:not(.lens-pill):not(.avatar-button)')) {
+      for (const b of document.querySelectorAll<HTMLButtonElement>('.art-section.closed .art-toggle, button[aria-expanded="false"]:not(.lens-pill):not(.avatar-button):not([aria-haspopup="dialog"])')) {
         b.click()
         opened++
       }
@@ -355,6 +355,8 @@ async function main() {
           // How the traditions agree (core/agree): an opened topic row, and the split states. A split
           // depends on the day, so a copy of the first row is drawn split (two-colour badge and border).
           await go('today')
+          // The topic rows sit under Today's "Why?" (ROADMAP J18): open it first.
+          await openAll(page)
           await page.evaluate(() => {
             const row = document.querySelector('.agree-rows li.agree-row')
             if (!row) return
@@ -373,9 +375,14 @@ async function main() {
           }
           found.push(...(await page.evaluate(measure, `${lang}/${mode} today, an opened topic row and a split badge`)))
           pages++
-          // An art switched off in the Today and Year ahead filters.
-          for (const [tab, chips] of [['today', '.today-filter'], ['year', '.ya-filter']]) {
+          // An art switched off in the Today and Year ahead filters, which sit in the Adjust panel (ROADMAP J18).
+          for (const [tab, chips, adjust] of [['today', '.today-filter', '.today-adjust'], ['year', '.ya-filter', '.ya-adjust']]) {
             await go(tab)
+            if (await page.locator(adjust).count()) {
+              await page.locator(adjust).first().click()
+              await settle(page)
+              await audit(`${tab}, Adjust panel`)
+            }
             const chip = page.locator(`${chips} button.person-chip.active`).first()
             if (await chip.count()) {
               await chip.click()

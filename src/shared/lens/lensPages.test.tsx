@@ -41,11 +41,15 @@ const button = (text: string) => [...box.querySelectorAll('button')].find((b) =>
 describe('Today follows the choice of what to see', () => {
   it('shows only the chosen culture’s arts', () => {
     show(<TodayPage />, { lens: 'culture:western', combine: false, chosen: true })
+    // The art buttons sit in the panel behind "Adjust" (ROADMAP J18).
+    expect(chips()).toEqual([])
+    act(() => button('Adjust').click())
     expect(chips()).toEqual(['Western', 'Numerology'])
     expect(box.textContent).not.toContain('Almanac and Bazi')
   })
   it('gives Thai readers one answer, from Thai astrology', () => {
     show(<TodayPage />, { lens: 'culture:thai', combine: false, chosen: true })
+    act(() => button('Adjust').click())
     expect(box.querySelector('.today-filter')).toBeNull()
     expect(box.querySelector('.today-now')).not.toBeNull()
   })
@@ -53,9 +57,12 @@ describe('Today follows the choice of what to see', () => {
     show(<TodayPage />, { lens: 'all', combine: false, chosen: true })
     expect(box.querySelector('.lens-own')).not.toBeNull()
     expect(box.querySelector('.today-now')).toBeNull()
+    // Each art answers on its own, one line each, in the answer card (ROADMAP J18).
+    expect(box.querySelectorAll('.today-each li').length).toBeGreaterThan(1)
     act(() => button('Combine them into one answer').click())
     expect(getLensState().combine).toBe(true)
     expect(box.querySelector('.today-now')).not.toBeNull()
+    expect(box.querySelector('.today-each')).toBeNull()
     expect(box.querySelector('.lens-own')).toBeNull()
   })
   it('gives one art’s own answer, with no filter, when one art is chosen', () => {

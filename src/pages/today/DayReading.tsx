@@ -1,6 +1,8 @@
 // The person's reading for one day, shown on the Today tab and, for a tapped
-// day, on the Calendar tab. Its parts: DayControls, DayVerdict, DayLuck,
-// RightNowList and TodayArt.
+// day, on the Calendar tab. Answer first (ROADMAP J18): the choices sit behind
+// "Adjust" (DayControls), then one card answers (DayVerdict, or EachArtAnswer
+// when several arts answer on their own), "Why?" opens the rest (the topics,
+// RightNowList, TodayArt for each art), and the lucky colours (DayLuck) fold up.
 import { useState, type ReactNode } from 'react'
 import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
@@ -32,6 +34,8 @@ import DayVerdict from './DayVerdict.tsx'
 import DayLuck from './DayLuck.tsx'
 import RightNowList from './RightNowList.tsx'
 import TodayArt from './TodayArt.tsx'
+import TodayTimeline from './TodayTimeline.tsx'
+import EachArtAnswer from './EachArtAnswer.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
@@ -128,6 +132,7 @@ export function DayReading({ iso: day, head }: { iso?: string; head?: ReactNode 
       <DayControls purpose={purpose} saved={saved} set={set} who={who} allArts={allArts} toggle={toggle} />
       {arts.length === 0 && <p className="card small">{pickWords(W).noArtIsChosen}</p>}
 
+      {/* Answer first (ROADMAP J18): one card with the verdict, the good hours and what to do. */}
       {arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}
       {oneAnswer && verdict && ag && (
         <DayVerdict
@@ -146,46 +151,55 @@ export function DayReading({ iso: day, head }: { iso?: string; head?: ReactNode 
           events={events}
           iso={iso}
           purpose={purpose}
-          together={together}
-          waking={saved.waking}
-          minute={minute}
         />
       )}
+      {!oneAnswer && arts.length > 1 && <EachArtAnswer arts={arts} aim={aim} live={live} lang={lang} />}
 
-      {lens.combined && ag && <AgreeRows rows={dayRows(ag, lang)} lang={lang} nearest={nearest} note={<TraditionPicker lang={lang} compact />} />}
+      {/* "Why?": the topics, the hours of all the arts together and each art through the day. */}
+      {arts.length > 0 && (
+        <details className="today-why">
+          <summary className="btn today-why-btn">
+            <span className="today-why-closed">
+              {pickWords(W).why} <span className="today-why-more">{pickWords(W).whyMore}</span>
+            </span>
+            <span className="today-why-open">{pickWords(W).hideWhy}</span>
+          </summary>
+          {lens.combined && ag && <AgreeRows rows={dayRows(ag, lang)} lang={lang} nearest={nearest} note={<TraditionPicker lang={lang} compact />} />}
+          {oneAnswer && verdict && (
+            <>
+              <h4>{pickWords(W).allArtsTogetherThrough}</h4>
+              <TodayTimeline plainLabel slots={together} waking={saved.waking} now={minute} note={pickWords(W).stretchHelp} />
+            </>
+          )}
 
-      <DayLuck pick={pick} person={person} whoName={who?.name} date={date} weekday={weekday} />
+          {live && <RightNowList arts={arts} nowMinute={now.minute} />}
+          {noSlots.length > 0 && (
+            <p className="small muted">
+              {pickWords(W).theWholeDayOnly(noSlots.map((a) => artName(a.art)).join(', '), noSlots.length > 1 ? 'judge' : 'judges', noSlots.length > 1 ? 'they are' : 'it is', thaiList(noSlots.map((a) => artName(a.art))))}
+            </p>
+          )}
 
-      {live && <RightNowList arts={arts} nowMinute={now.minute} />}
-      {noSlots.length > 0 && (
-        <p className="small muted">
-          {pickWords(W).theWholeDayOnly(noSlots.map((a) => artName(a.art)).join(', '), noSlots.length > 1 ? 'judge' : 'judges', noSlots.length > 1 ? 'they are' : 'it is', thaiList(noSlots.map((a) => artName(a.art))))}
-        </p>
+          <h3>{pickWords(W).eachArtThroughDay}</h3>
+          <p className="small muted">{pickWords(W).barsHelp(purpose.en, purpose.th)}</p>
+          {byGroup.map(({ g, arts: list }) => (
+            <div key={g.id} className="gd-culture">
+              <h4 className="gd-culture-name">
+                {tr(g.name)} <span className="today-term">{g.native}</span>
+              </h4>
+              {list.map((a) => (
+                <TodayArt key={a.art} a={a} aim={aim} waking={saved.waking} now={minute} today={live} />
+              ))}
+            </div>
+          ))}
+          <p className="small muted">{pickWords(W).hoursCaveat}</p>
+          <details className="today-details small">
+            <summary>{pickWords(W).detailsHowEachArt}</summary>
+            <p className="today-term">{pickWords(W).theTwelveDoubleHours}</p>
+          </details>
+        </details>
       )}
 
-      <h3>{pickWords(W).eachArtThroughDay}</h3>
-      <p className="small muted">
-        {pickWords(W).barsHelp(purpose.en, purpose.th)}
-      </p>
-      {byGroup.map(({ g, arts: list }) => (
-        <div key={g.id} className="gd-culture">
-          <h4 className="gd-culture-name">
-            {tr(g.name)} <span className="today-term">{g.native}</span>
-          </h4>
-          {list.map((a) => (
-            <TodayArt key={a.art} a={a} aim={aim} waking={saved.waking} now={minute} today={live} />
-          ))}
-        </div>
-      ))}
-      <p className="small muted">
-        {pickWords(W).hoursCaveat}
-      </p>
-      <details className="today-details small">
-        <summary>{pickWords(W).detailsHowEachArt}</summary>
-        <p className="today-term">
-          {pickWords(W).theTwelveDoubleHours}
-        </p>
-      </details>
+      <DayLuck pick={pick} person={person} whoName={who?.name} date={date} weekday={weekday} />
     </div>
   )
 }

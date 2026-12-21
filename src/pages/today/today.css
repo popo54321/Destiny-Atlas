@@ -11,7 +11,7 @@
 .today-art-name { font-weight: 600; }
 @media (max-width: 520px) { .today-arts li { grid-template-columns: 7rem 2.8rem minmax(0, 1fr); } }
 .today-ics { margin: 0.4rem 0; }
-.today-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; margin: 0 0 0.8rem; }
+.today-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.8rem 0 0; }
 .today-filter .person-chip:not(.active) { border-style: dashed; color: var(--muted); text-decoration: line-through; }
 .today-use { display: block; }
 .today-luck { margin: 1rem 0; }
@@ -31,3 +31,26 @@ h2 .today-term, h3 .today-term, .gd-culture-name .today-term, .gd-art-head .toda
 .cal-day-date { display: block; font-size: 0.95rem; font-weight: 400; }
 .cal-day-reading .today-page { max-width: none; }
 .cal-day-reopen { margin: 1rem 0; }
+
+/* Answer first (ROADMAP J18): the choices behind one button, one answer card, the rest under "Why?". */
+.today-adjust-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 0.8rem; margin: 0 0 0.8rem; }
+.today-adjust-row > span { flex: 1 1 12rem; min-width: 0; overflow-wrap: anywhere; }
+.today-adjust { min-height: 2.75rem; padding: 0.4rem 1.2rem; }
+.today-choices { display: grid; gap: 0.8rem; }
+.today-choices label { display: grid; gap: 0.3rem; font-size: 0.9rem; color: var(--muted); }
+.today-choices .today-check { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; color: var(--text); }
+.today-best { font-weight: 600; }
+.today-ics .btn { min-height: 2.75rem; }
+.today-each h3 { margin: 0 0 0.5rem; }
+.today-each ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+.today-each li { display: grid; gap: 0.1rem; }
+.today-each-head .grade { margin-left: 0.3rem; }
+.today-why { margin: 0 0 1rem; }
+.today-why > summary { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.2rem 0.5rem; min-height: 2.75rem; list-style: none; cursor: pointer; text-align: center; }
+.today-why > summary::-webkit-details-marker { display: none; }
+.today-why-more { font-weight: 400; font-size: 0.9rem; }
+.today-why-open { display: none; }
+.today-why[open] > summary.btn { margin-bottom: 1rem; background: transparent; color: var(--accent); box-shadow: none; }
+.today-why[open] .today-why-closed { display: none; }
+.today-why[open] .today-why-open { display: inline; }
+.today-luck > summary, .today-details > summary { padding: 0.6rem 0; }
