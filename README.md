@@ -2,13 +2,13 @@
 
 Good fortune from every tradition. Holy Moo (มู as in มูเตลู, with a cow for a mascot) is a web app that reads a person's birth chart in nine traditional arts, grouped by where they come from: Chinese (Bazi, Zi Wei Dou Shu, Feng shui Flying Stars), Japanese (Nine Star Ki), Korean (Saju), Thai, Indian (Vedic) and Western (astrology, numerology). Each tradition has one page where its arts are read together.
 
-Every art has its own calendar and its own light colour theme. Other tabs show today's good and poor hours, the year ahead month by month, compatibility between two people, a good-day finder, and a page on where each art comes from. The Export tab writes a person's charts and calendar for a chosen period as one document for Claude to read. Everything runs in the browser.
+Every art has its own calendar and its own light colour theme. A bar at the bottom of the screen leads to Today (the day's good and poor hours), Me (your readings and the year ahead month by month), Calendar (a month grid with each tradition's own dates, and a good-day finder) and Together (compatibility between two people). More holds the other sections and the tools: the Export page writes a person's charts and calendar for a chosen period as one document for Claude to read. On a computer the same places sit in a sidebar. Everything runs in the browser, and the same app installs on Android.
 
-Fortune telling (Plum Blossom I Ching, three coins, finger reckoning and Great Six Ren) was taken out on Po's request on 16 December 2026. Herbs and remedies were scrapped on 17 December 2026, also at Po's request, so it is only about fortune and faith (สายมู).
+Besides the birth charts there are seven sections: Charms (34 lucky stones), Places to pray, Dream meanings, Signs and everyday beliefs, Lucky home, Festivals and offerings, and Lucky names and numbers. A "What to see" choice narrows the whole app to one art, one culture, one family of cultures or everything.
 
-Two more sections are set up: Charms (lucky stones and a bracelet maker) and Places to pray. Five more are planned and have a placeholder page each: dream meanings, signs and everyday beliefs, lucky names and numbers, the home, and festivals and offerings.
+Fortune telling (Plum Blossom I Ching, three coins, finger reckoning and Great Six Ren) was taken out on Po's request on 16 December 2026. Herbs and remedies were scrapped on 17 December 2026, also at Po's request, so the app is only about fortune and faith (สายมู).
 
-Live: https://popo54321.github.io/Destiny-Atlas/ · Full project notes: [HANDOVER.md](HANDOVER.md)
+Live: https://popo54321.github.io/Destiny-Atlas/ · What to do next: [ROADMAP.md](ROADMAP.md) · Full project notes: [HANDOVER.md](HANDOVER.md)
 
 Stack: Vite + React + TypeScript, tests with Vitest, calendar maths with [lunar-typescript](https://github.com/6tail/lunar-typescript), planets with [astronomy-engine](https://github.com/cosinekitty/astronomy), Thai calculations with [suriyayatra](https://www.npmjs.com/package/suriyayatra).
 
@@ -21,25 +21,23 @@ npm run build    # production build
 
 ## Layout
 
-- `src/shared/ganzhi.ts` – stems, branches, elements, hidden stems, ten gods (shared by all features)
-- `src/arts/bazi/` – Bazi: chart page, almanac calendar page, analysis, reading and words, Good days, Year ahead, Compatibility, Export section, lucky colours and the chart text export for Claude (`claude/`)
-- `src/core/almanac/` – the Chinese almanac and day-by-day Bazi calendar for any year (no React; the command-line calendar `scripts/calendar.ts` uses it)
+- `src/arts/` – one folder per art (`bazi`, `saju`, `ziwei`, `flyingstars`, `ninestar`, `thai`, `vedic`, `western`, `numerology`), each with its chart, reading and words, calendar, Good days scorer, Year ahead, Compatibility, Export section and article; `registry.ts` lists them, and pages reach an art only through the files at the top of `src/arts/`
+- `src/core/` – shared building blocks with no art or page code: the Chinese almanac (`almanac/`, also used by the command-line calendar `scripts/calendar.ts`), stems and branches (`ganzhi/`), the Lo Shu board (`luoshu/`), how the arts are combined (`agree/`), dates and time zones, saved settings (`store/`, every storage key) and small text helpers
 - `src/chart/` – the birth details form; maths in `src/chart/engine/`
-- `src/pages/` – one folder per tab page (home, Today, Readings, Year ahead, Compatibility, Good days, Calendar, Charms, Places to pray, About the arts, Export), loaded when the tab opens
-- `src/calendar/` – the day-choosing rules and words the Calendar and Good days tabs share
-- `src/export/calendar/` – the Export tab's document: one Markdown document for Claude with any arts' profiles and day-by-day calendar over a chosen period
+- `src/sections/` – the sections registry; one folder per section (`charts`, `charms`, `pray`, `dreams`, `festivals`, `signs`, `names`, `house`) with its data and its tabs
+- `src/pages/` – one folder per page (Today, Readings, Year ahead, Compatibility, Good days, Calendar, Export, About the arts, the home page and each section), loaded when the page opens; `src/pages/shelf/` holds the parts the section pages share
+- `src/app/` – the shell: the bottom bar, the computer sidebar, the More and Settings pages and the list of tabs
+- `src/shared/` – parts several pages use: "What to see" (`lens/`), the bottom panel (`sheet/`), the answer-first parts (`answer/`) and the combined verdict (`agree/`)
+- `src/calendar/` – the day-choosing rules and words the Calendar and Good days share, and the month grid's traditional dates (`month/`)
+- `src/yearahead/`, `src/match/`, `src/export/calendar/`, `src/lucky/`, `src/lifeperiods/` – the engines behind Year ahead, Compatibility, Export, lucky colours and life periods
+- `src/systems/` – the cultures and families (`groups.ts`), the "Read together" notes (`together.ts`) and each art's colour theme (`themes.ts`)
 - `src/people/` – saved people, download and load
-- `src/systems/` – each art in its own folder, the groups by tradition (`groups.ts`), the "Read together" summary (`together.ts`; the group page is `src/pages/readings/GroupPage.tsx`) and the per-art themes (`themes.ts`)
 - `src/astro/` – Western planet positions and houses
-- `src/pages/home/` – the home page: the cow's hello with today's luck, and a tile for each section
-- `src/mascot/` – the Holy Moo cow, drawn as SVG in three poses; `scripts/make-icons.ts` draws the app icons from it
-- `src/pages/today/` – the Today tab; `src/yearahead/` and `src/match/` – the Year ahead and Compatibility engines (their pages are in `src/pages/`)
-- `src/sections/` – the sections registry; `src/sections/charms/` and `pray/` hold each section's data and its types, and `src/pages/shelf/` the parts their pages share; `src/sections/planned/` – the five planned sections
-- `src/planner/` – your year in plain words: the Calendar's plain month grid, the "Using your elements" card and "Print my year"
-- `src/learn/` – the About the arts articles list and types (the page is `src/pages/learn/`)
-- `src/install/` – the Install the app button
-- `src/shared/settings.ts` – settings shared by every page (the 23:00 day rule)
-- `docs/decisions.md` – the rules and defaults chosen, and why
+- `src/planner/` – "Using your elements" and "Print my year"
+- `src/mascot/` – the Holy Moo cow, drawn as SVG; `scripts/make-icons.ts` draws the app icons from it
+- `src/install/` – installing the web app, the Android app's own updates and the "App and updates" card; the Android project is in `android/`
+- `src/i18n/` – English and Thai
+- `docs/decisions.md` – the Bazi rules and defaults chosen, and why; `docs/architecture.md` – the step 12 review that led to this layout (a record)
 
 ## How the chart is calculated
 
@@ -48,4 +46,4 @@ npm run build    # production build
 - Day and hour pillars follow the local clock, or true solar time if that option is ticked (longitude plus the equation of time).
 - The 23:00–00:00 hour can count towards the next day (default) or the same day. This one setting is shared with the calendar.
 - Luck pillars use the classical "3 days = 1 year" rule. Ages shown are Western (completed years) in the pillar's start year.
-- Element percentages weight hidden stems 1 / 0.5 / 0.3 (main / middle / residual qi). This is a rough first guess. It does not score seasonal strength.
+- Element and Ten God strengths use a 10-point scheme: each stem 10 points, each branch 10 points shared among its hidden stems, the month branch doubled (`docs/decisions.md`, decision 4). The "Copy for Claude" text still adds the older 1 / 0.5 / 0.3 count of hidden stems, for tools that read it.
