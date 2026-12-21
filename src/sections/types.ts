@@ -1,7 +1,7 @@
 // The shape of a section: a top level above the arts (docs/architecture.md,
-// section 8). Destiny (the chart arts), Charms and Places to pray,
-// then five planned sections that are placeholders for now (ROADMAP step
-// 13). Each is one folder plus one line in registry.ts. Types only, so any file
+// section 8). Destiny (the chart arts), Charms, Places to pray and the
+// sections built from the step 13 placeholders (all built by 21 December 2026).
+// Each is one folder plus one line in registry.ts. Types only, so any file
 // may import this.
 import type { ComponentType, LazyExoticComponent } from 'react'
 import type { Tr } from '../i18n/lang.ts'

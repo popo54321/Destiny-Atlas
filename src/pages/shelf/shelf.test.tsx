@@ -8,7 +8,6 @@ import { createRoot, type Root } from 'react-dom/client'
 import { renderToStaticMarkup } from 'react-dom/server'
 import CharmsPage from '../charms/CharmsPage.tsx'
 import PrayPage from '../pray/PrayPage.tsx'
-import PlannedPage from '../planned/PlannedPage.tsx'
 import SignsPage from '../signs/SignsPage.tsx'
 import { filterSigns, orderedReadings, signTraditions, topicCounts } from '../signs/filters.ts'
 import { SIGNS } from '../../sections/signs/data.ts'
@@ -137,20 +136,10 @@ describe('Signs and everyday beliefs', () => {
   })
 })
 
-describe('empty and planned pages', () => {
+describe('empty pages', () => {
   it('draws the cow with “being filled in”', () => {
     const html = renderToStaticMarkup(<EmptyShelf pose="wai" />)
     expect(html).toContain('data-pose="wai"')
     expect(html).toContain('Being filled in')
-  })
-  it('says a planned section is not started, and what it will hold', () => {
-    for (const lang of ['en', 'th'] as const) {
-      show(<PlannedPage id="house" />, lang)
-      expect(box.textContent).toContain(lang === 'en' ? 'Planned, not started yet' : 'ยังไม่ได้เริ่มทำ')
-      expect(box.textContent).toContain(lang === 'en' ? 'feng shui compass' : 'เข็มทิศฮวงจุ้ย')
-      act(() => root?.unmount())
-      root = null
-      box.remove()
-    }
   })
 })

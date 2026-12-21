@@ -14,14 +14,12 @@ import { SECTIONS, TAB_ORDER } from '../sections/registry.ts'
 import { ORDER } from '../arts/base.ts'
 import { ATLAS_LOOK } from '../systems/pageTheme.ts'
 
-const ORDER_EN = ['Home', 'Today', 'Readings', 'Year ahead', 'Compatibility', 'Good days', 'Calendar', 'Charms', 'Places to pray', 'Dream meanings', 'Signs', 'About the arts', 'Birth details', 'Export']
-const ORDER_TH = ['หน้าแรก', 'วันนี้', 'อ่านดวง', 'ปีข้างหน้า', 'ดวงสมพงษ์', 'หาฤกษ์', 'ปฏิทิน', 'เครื่องราง', 'ที่ขอพร', 'ทำนายฝัน', 'ลางบอกเหตุ', 'เกี่ยวกับศาสตร์', 'ข้อมูลเกิด', 'ส่งออก']
+const ORDER_EN = ['Home', 'Today', 'Readings', 'Year ahead', 'Compatibility', 'Good days', 'Calendar', 'Charms', 'Places to pray', 'Dream meanings', 'Signs', 'Lucky home', 'About the arts', 'Birth details', 'Export']
+const ORDER_TH = ['หน้าแรก', 'วันนี้', 'อ่านดวง', 'ปีข้างหน้า', 'ดวงสมพงษ์', 'หาฤกษ์', 'ปฏิทิน', 'เครื่องราง', 'ที่ขอพร', 'ทำนายฝัน', 'ลางบอกเหตุ', 'บ้านมงคล', 'เกี่ยวกับศาสตร์', 'ข้อมูลเกิด', 'ส่งออก']
 /** The tabs with a header button, in order. */
-const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'learn', 'people', 'export']
-/** The planned sections: a page and a home tile each, but no header button. */
-const PLANNED = ['house']
-/** Festivals (J8) and lucky names and numbers (J6) are sections with content, but like the planned ones they have no header button. */
-const NO_HEADER = ['festivals', 'names', ...PLANNED]
+const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export']
+/** Festivals (J8) and lucky names and numbers (J6) are sections with content but no header button. Every planned placeholder has now been built. */
+const NO_HEADER = ['festivals', 'names']
 const IN_HEADER = () => TABS.filter((t) => t.header !== false)
 
 describe('tabs from the registry', () => {
@@ -55,10 +53,10 @@ describe('tabs from the registry', () => {
     expect(tabOf('nonsense').id).toBe(HOME)
   })
   it('lists the sections and their arts', () => {
-    expect(SECTIONS.map((s) => s.id)).toEqual(['charts', 'charms', 'pray', 'dreams', 'festivals', 'signs', 'names', ...PLANNED])
+    expect(SECTIONS.map((s) => s.id)).toEqual(['charts', 'charms', 'pray', 'dreams', 'festivals', 'signs', 'names', 'house'])
     expect(SECTIONS[0].arts).toEqual(ORDER.culture)
     for (const s of SECTIONS.slice(1)) expect(s.arts).toEqual([])
-    expect(SECTIONS.filter((s) => s.placeholder).map((s) => s.id)).toEqual(PLANNED)
+    expect(SECTIONS.filter((s) => s.placeholder)).toEqual([])
     for (const t of TABS) expect(t.look).toBe(ATLAS_LOOK)
   })
   it('puts a tab missing from TAB_ORDER last, so a new section needs no other change', () => {
@@ -107,16 +105,15 @@ describe('the shell', () => {
       expect(document.documentElement.dataset.look).toBe('atlas')
     },
   )
-  it('opens a planned section from its address, with no header button', async () => {
-    show('house')
+  it('opens a section with no header button from its address', async () => {
+    show('names')
     expect(active()).toBeUndefined()
-    // The planned section is also called Home, so only the home page's own button may carry that name.
-    expect(buttons().filter((b) => b.textContent === 'Home')).toHaveLength(1)
-    for (let i = 0; i < 40 && !box.textContent?.includes('Planned, not started yet'); i++)
+    expect(buttons().map((b) => b.textContent)).not.toContain('Lucky names and numbers')
+    for (let i = 0; i < 40 && !box.textContent?.includes('Car plate'); i++)
       await act(async () => {
         await new Promise((r) => setTimeout(r, 50))
       })
-    expect(box.textContent).toContain('Planned, not started yet')
+    expect(box.textContent).toContain('Car plate')
   })
   it('moves the address when a tab is chosen', () => {
     show('')
