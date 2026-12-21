@@ -8,11 +8,6 @@ const EN: PlannedWords = {
   willHold: 'What it will hold',
   cowAlt: 'The cow, waving from a page still to be built',
   sections: {
-    dreams: {
-      name: 'Dream meanings',
-      note: 'What a dream means, and its lucky numbers',
-      about: 'Pick a dream from a list or type what you saw, and read what it means in the Thai, Chinese and Western traditions, side by side. Each tradition also gives the lucky numbers it links to that dream.',
-    },
     names: {
       name: 'Lucky names and numbers',
       note: 'Check a name, a phone number or a car plate',

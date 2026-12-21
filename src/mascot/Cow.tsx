@@ -1,15 +1,16 @@
 // The Holy Moo cow: a round, friendly cartoon cow with a small gold halo, drawn
-// by hand as inline SVG (no image files). One body, four poses:
+// by hand as inline SVG (no image files). One body, five poses:
 //   greet     waving hello (home, loading, empty pages)
 //   bracelet  showing off a beaded bracelet (the charms section, to come)
 //   wai       hooves joined in a ไหว้ (the places to pray section, to come)
+//   dream     a thought cloud with a moon and stars (the dream meanings section)
 //   lizard    a little house lizard on its raised hoof (the signs section, ลางบอกเหตุ)
 // CowFace is the head alone, for the header; public/favicon.svg and the app
 // icons are drawn from the same shapes (scripts/make-icons.ts).
 import type { ReactNode } from 'react'
 import { COW } from './colours.ts'
 
-export type CowPose = 'greet' | 'bracelet' | 'wai' | 'lizard'
+export type CowPose = 'greet' | 'bracelet' | 'wai' | 'dream' | 'lizard'
 
 const stroke = { stroke: COW.line, strokeWidth: 3, strokeLinejoin: 'round', strokeLinecap: 'round' } as const
 
@@ -118,6 +119,19 @@ function Sparkle({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   return <path d={`M${x} ${y - 8 * s} L${x + 2.5 * s} ${y - 2.5 * s} L${x + 8 * s} ${y} L${x + 2.5 * s} ${y + 2.5 * s} L${x} ${y + 8 * s} L${x - 2.5 * s} ${y + 2.5 * s} L${x - 8 * s} ${y} L${x - 2.5 * s} ${y - 2.5 * s} Z`} fill={COW.halo} />
 }
 
+/** A thought cloud over the right ear, with a crescent moon and a star in it, and the little puffs that lead to it. */
+function DreamCloud() {
+  return (
+    <g transform="translate(-8 4)">
+      <circle cx="150" cy="44" r="3.5" fill={COW.white} stroke={COW.line} strokeWidth="2" />
+      <circle cx="158" cy="33" r="5" fill={COW.white} stroke={COW.line} strokeWidth="2" />
+      <path d="M162 22 Q160 8 174 8 Q180 -2 192 6 Q204 4 202 18 Q208 30 194 32 Q186 40 174 34 Q160 36 162 22 Z" fill={COW.white} stroke={COW.line} strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M180 12 A9 9 0 1 0 186 28 A7 7 0 1 1 180 12 Z" fill={COW.haloLight} stroke={COW.halo} strokeWidth="1.5" />
+      <Sparkle x={193} y={18} s={0.55} />
+    </g>
+  )
+}
+
 /** What each pose adds: drawn before the head (behind it) and after it (in front). */
 const POSES: Record<CowPose, { behind?: ReactNode; front: ReactNode }> = {
   greet: {
@@ -159,6 +173,15 @@ const POSES: Record<CowPose, { behind?: ReactNode; front: ReactNode }> = {
       </>
     ),
   },
+  dream: {
+    front: (
+      <>
+        <Arm x={56} y={178} angle={200} />
+        <Arm x={144} y={178} angle={160} />
+        <DreamCloud />
+      </>
+    ),
+  },
 }
 
 interface CowProps {
@@ -196,6 +219,7 @@ export function Cow({ pose = 'greet', size = 120, title, className }: CowProps) 
 export const CowGreeting = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="greet" />
 export const CowBracelet = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="bracelet" />
 export const CowWai = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="wai" />
+export const CowDream = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="dream" />
 export const CowLizard = (props: Omit<CowProps, 'pose'>) => <Cow {...props} pose="lizard" />
 
 /** The head and halo alone, for the header (the same drawing as the app icon). */
