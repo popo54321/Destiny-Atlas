@@ -233,7 +233,7 @@ async function openAll(page: Page) {
         d.setAttribute('open', '')
         opened++
       }
-      for (const b of document.querySelectorAll<HTMLButtonElement>('.art-section.closed .art-toggle, button[aria-expanded="false"]')) {
+      for (const b of document.querySelectorAll<HTMLButtonElement>('.art-section.closed .art-toggle, button[aria-expanded="false"]:not(.lens-pill)')) {
         b.click()
         opened++
       }
@@ -268,6 +268,8 @@ async function main() {
           localStorage.setItem('bazi.people.v1', people)
           localStorage.setItem('bazi.lang.v1', lang)
           localStorage.setItem('bazi.readingMode.v1', mode)
+          // Everything, combined, so every art and every combined verdict is checked (ROADMAP J16).
+          localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'all', combine: true, chosen: true }))
         }, [JSON.stringify(PEOPLE), lang, mode])
         const audit = async (where: string) => {
           await openAll(page)
@@ -296,6 +298,12 @@ async function main() {
             await go(tab)
             await audit(tab)
           }
+          // The header's "What to see" panel, open (ROADMAP J16).
+          await page.locator('.lens-pill').click()
+          await settle(page)
+          await audit('what to see panel')
+          await page.keyboard.press('Escape')
+          await settle(page)
           // The list sections: the list, each switch (Make a bracelet), and the first entry opened.
           for (const tab of ['charms', 'pray', 'dreams', 'signs', 'house']) {
             await go(tab)

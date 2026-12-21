@@ -2,8 +2,11 @@
 // what the Thai dream books, the Chinese Duke of Zhou's dream book and Miller's
 // Western dream book (1901) say, with the Thai lucky numbers and where each set
 // comes from. The data is in src/sections/dreams/data.ts.
-import { useState } from 'react'
-import { pick, useLang } from '../../i18n/lang.ts'
+import { useState, type ReactNode } from 'react'
+import type { CultureId } from '../../arts/ids.ts'
+import { getLensState, lensCultures } from '../../shared/lens/lens.ts'
+import { LENS_WORDS } from '../../shared/lens/words.ts'
+import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { DREAMS, DREAM_TIMING } from '../../sections/dreams/data.ts'
@@ -26,7 +29,8 @@ function DreamDetail({ d, onBack }: { d: Dream; onBack: () => void }) {
         <p>{t(d.calm)}</p>
         <p className="small muted">{w.beliefNote}</p>
       </Part>
-      <Part title={`🇹🇭 ${w.thai}`}>
+      {sortBooks([
+      { culture: 'thai', node: <Part key="thai" title={`🇹🇭 ${w.thai}`}>
         {d.thai ? (
           <>
             <p>{t(d.thai.says)}</p>
@@ -54,8 +58,8 @@ function DreamDetail({ d, onBack }: { d: Dream; onBack: () => void }) {
         ) : (
           <p className="muted">{w.notInBook}</p>
         )}
-      </Part>
-      <Part title={`🇨🇳 ${w.chinese}`}>
+      </Part> },
+      { culture: 'chinese', node: <Part key="chinese" title={`🇨🇳 ${w.chinese}`}>
         {d.chinese ? (
           <>
             <p>{t(d.chinese.says)}</p>
@@ -71,10 +75,30 @@ function DreamDetail({ d, onBack }: { d: Dream; onBack: () => void }) {
         ) : (
           <p className="muted">{w.notInBook}</p>
         )}
-      </Part>
-      <Part title={`📖 ${w.western}`}>{d.western ? <p>{t(d.western.says)}</p> : <p className="muted">{w.notInBook}</p>}</Part>
+      </Part> },
+      { culture: 'western', node: <Part key="western" title={`📖 ${w.western}`}>{d.western ? <p>{t(d.western.says)}</p> : <p className="muted">{w.notInBook}</p>}</Part> },
+      ], lang)}
       <Sources sources={d.sources} />
     </ShelfDetail>
+  )
+}
+
+/**
+ * The dream books of the cultures chosen in the header come first; the others fold away
+ * under "What other traditions say" (ROADMAP J16). With no book from the choice, all show.
+ */
+function sortBooks(books: { culture: CultureId; node: ReactNode }[], lang: Lang): ReactNode {
+  const cultures = lensCultures(getLensState().lens)
+  const mine = books.filter((b) => cultures.includes(b.culture))
+  if (!mine.length || mine.length === books.length) return books.map((b) => b.node)
+  return (
+    <>
+      {mine.map((b) => b.node)}
+      <details className="dream-others">
+        <summary>{pick(LENS_WORDS, lang).otherTraditions}</summary>
+        {books.filter((b) => !mine.includes(b)).map((b) => b.node)}
+      </details>
+    </>
   )
 }
 

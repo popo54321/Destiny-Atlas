@@ -3,6 +3,7 @@
 // can be narrowed by whose belief and which part of the home. The data is in
 // src/sections/house/data.ts.
 import { useState } from 'react'
+import { startFilter } from '../../shared/lens/lens.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -58,7 +59,8 @@ export default function HousePage({ go }: TabProps) {
   const [lang] = useLang()
   const w = useWords(HOUSE_WORDS)
   const t = (b: Both) => pick(b, lang)
-  const [tradition, setTradition] = useState<HouseTradition | null>(null)
+  // Starts on the culture chosen in the header (ROADMAP J16).
+  const [tradition, setTradition] = useState<HouseTradition | null>(() => startFilter(HOUSE_TRADITIONS))
   const [topic, setTopic] = useState<HouseTopic | null>(null)
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {

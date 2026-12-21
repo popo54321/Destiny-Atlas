@@ -31,6 +31,8 @@ export interface ReadingsPageWords {
   show: string
   editDetails: string
   allSystems: string
+  /** The chip that goes back to the readings when the choice of what to see is not everything. */
+  yourReadings: string
   luckyTitle: string
   elementsTitle: string
   lifePeriods: string

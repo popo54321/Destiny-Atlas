@@ -2,6 +2,7 @@
 // Tapping a day on the Calendar tab opens that day's reading, the one the Today
 // tab gives (Po asked, 16 December 2026), for every art's calendar, in Thai and
 // English. Closing it leaves a button that opens it again.
+import { _resetLensCache } from '../../shared/lens/lens.ts'
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
@@ -28,6 +29,9 @@ function show(art: string, lang: 'en' | 'th') {
   localStorage.setItem('bazi.lang.v1', lang)
   localStorage.setItem('bazi.calendarArt', art)
   localStorage.setItem('bazi.calendarView.v1', 'arts')
+  // Everything, combined: the view these tests were written for (ROADMAP J16).
+  localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'all', combine: true, chosen: true }))
+  _resetLensCache()
   box = document.createElement('div')
   document.body.append(box)
   root = createRoot(box)

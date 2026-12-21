@@ -32,6 +32,7 @@ const EN: ReadingsPageWords = {
   show: 'Show',
   editDetails: 'edit details',
   allSystems: 'All systems',
+  yourReadings: 'Your readings',
   luckyTitle: 'Lucky colours and numbers',
   elementsTitle: 'Using your elements',
   lifePeriods: 'Life periods',

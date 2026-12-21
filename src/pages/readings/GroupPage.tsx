@@ -26,6 +26,8 @@ export default function GroupPage({
   focus,
   onFocused,
   onPickArt,
+  only,
+  bare,
 }: {
   group: GroupInfo
   chart: ChartResult
@@ -36,10 +38,15 @@ export default function GroupPage({
   onFocused?: () => void
   /** Called when one art is chosen, so the family page can hide the other cultures too. */
   onPickArt?: () => void
+  /** Show only these of the culture's arts (the app-wide choice of what to see, ROADMAP J16). */
+  only?: readonly ArtId[]
+  /** Leave out the culture's header, for an art shown under another culture (numerology under Thai). */
+  bare?: boolean
 }) {
   const [lang] = useLang()
   const g = groupText(group, lang)
-  const arts = useMemo(() => readyArts(group), [group])
+  const onlyKey = only?.join(',')
+  const arts = useMemo(() => readyArts(group).filter((a) => !onlyKey || onlyKey.split(',').includes(a)), [group, onlyKey])
   const [isOpen, setOpen] = useOpenSections()
   const [today] = useState(() => new Date())
   // The numerology names, as the numerology section reads them (the saved birth name, or the person's name).
@@ -69,12 +76,12 @@ export default function GroupPage({
 
   return (
     <div className="group-page">
-      <header className="card group-head art-theme" style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
+      {!bare && <header className="card group-head art-theme" style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
         <h2>
           {pick(W).tradition(g.name)} {group.native !== group.name && <span className="native">{group.native}</span>}
         </h2>
         <p>{g.origin}</p>
-      </header>
+      </header>}
 
       {arts.length > 1 && (
         <nav className="jump-bar" aria-label={pick(W).arts(g.name)}>
@@ -96,7 +103,7 @@ export default function GroupPage({
         </nav>
       )}
 
-      {(show === 'all' || show === 'together') && <TogetherCard group={g} together={together} onJump={(id) => pickArt(id as ArtId)} />}
+      {!(only && arts.length === 1) && !bare && (show === 'all' || show === 'together') && <TogetherCard group={g} together={together} onJump={(id) => pickArt(id as ArtId)} />}
 
       {arts.filter((id) => show === 'all' || show === id).map((id) => {
         const s = systemText(id, lang)

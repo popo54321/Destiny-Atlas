@@ -4,6 +4,8 @@ import PageGuard from './shared/PageGuard.tsx'
 import BackToTop from './shared/BackToTop.tsx'
 import { useSyncMe } from './people/useSyncMe.ts'
 import PersonSwitch from './people/PersonSwitch.tsx'
+import LensSwitch, { LensWelcome } from './shared/lens/LensSwitch.tsx'
+import { useLens } from './shared/lens/lens.ts'
 import { LANGS, tr, useLang, pick } from './i18n/lang.ts'
 import { HOME, TABS, tabOf } from './app/tabs.tsx'
 import { APP_WORDS as UI_WORDS } from './app/words.ts'
@@ -23,6 +25,8 @@ export default function App() {
   const [tab, setTab] = useState<string>(fromHash)
   useSyncMe()
   const [lang, setLang] = useLang()
+  // A new choice of what to see opens each page afresh, so its own filters start from it (ROADMAP J16).
+  const { lens } = useLens()
   // Each tab wears its section's look (today the Holy Moo look everywhere); only the
   // arts' own sections inside a page are themed.
   const current = tabOf(tab)
@@ -58,6 +62,7 @@ export default function App() {
         </h1>
         <div className="header-tools">
         <PersonSwitch onEdit={() => choose('people')} />
+        <LensSwitch />
         <div className="lang-switch" role="group" aria-label="Language / ภาษา">
           {LANGS.map((l) => (
             <button key={l.id} className={lang === l.id ? 'active' : ''} aria-pressed={lang === l.id} onClick={() => setLang(l.id)}>
@@ -74,7 +79,8 @@ export default function App() {
           ))}
         </nav>
       </header>
-      <main key={lang}>
+      <main key={`${lang}|${lens}`}>
+        <LensWelcome />
         <PageGuard key={tab} page={tab}>
           <Suspense
             fallback={

@@ -3,6 +3,7 @@
 // The topic is the main way in; the tradition is a second filter. The data is in
 // src/sections/signs/data.ts.
 import { useState } from 'react'
+import { startFilter } from '../../shared/lens/lens.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -177,7 +178,8 @@ export default function SignsPage() {
   const t = useText()
   const [shelf, setShelf] = useState<'signs' | 'undoWays'>('signs')
   const [topic, setTopic] = useState<SignTopic | null>(null)
-  const [tradition, setTradition] = useState<Tradition | null>(null)
+  // Starts on the culture chosen in the header (ROADMAP J16).
+  const [tradition, setTradition] = useState<Tradition | null>(() => startFilter(signTraditions(SIGNS)))
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {
     setOpen(id)
