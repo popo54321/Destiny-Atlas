@@ -1,6 +1,6 @@
 # Roadmap: Destiny Atlas
 
-Updated 17 December 2026 (evening), Bangkok time. This is the to-do list. Work from the top down: the first step that is not ticked is the next job. `HANDOVER.md` explains how the app is built; this file says what to do next.
+Updated 21 December 2026, Bangkok time. This is the to-do list. Work from the top down: the first step that is not ticked is the next job. `HANDOVER.md` explains how the app is built; this file says what to do next.
 
 ## How to pick this up in a new chat
 
@@ -10,27 +10,35 @@ Updated 17 December 2026 (evening), Bangkok time. This is the to-do list. Work f
 
 Po has given full authority to decide details and keep going until everything is done, and wants a short progress report after each step. Ask Po first only for anything that costs money, reaches other people, or needs a Po-only action such as a GitHub setting or a signing key.
 
-## Job board (17 December 2026)
+## Job board (17 December 2026, redesign jobs added 21 December 2026)
 
 This is the project's pipeline: the remaining work, split into separate jobs, each done in its own chat. The table says which jobs can start now and what each of the rest is waiting for. The details under it say what to build in each job.
 
 | Job | What | Where | Needs first | Status |
 |---|---|---|---|---|
+| J16 | Redesign: choose what to see (an art, a culture, a family or all), for the whole app | `main` | Nothing | Taken, 21 December 2026 |
+| J17 | Redesign: bottom bar and slim header | `main` | J16 | Waiting for J16 |
+| J18 | Redesign: Today and Year ahead, answer first | `main` | J16 | Waiting for J16 |
+| J19 | Redesign: Calendar month grid with traditional dates | `main` | J16 | Waiting for J16 |
+| J20 | Redesign: the other pages, your choice and answer first | `main` | J17 and J18 | Waiting for J17 and J18 |
+| J21 | Redesign: a computer layout of its own | `main` | J17 | Waiting for J17 |
 | J1 | Charms: stones and gems | `main` | Po's yes on the first list of stones (given 17 December 2026: all 34) | Done (#149) |
-| J2 | Charms: make your own lucky bracelet | `main` | J1 (done) | Open |
+| J2 | Charms: make your own lucky bracelet | `main` | J1 (done); the redesign first (Po, 21 December 2026) | Waiting for the redesign (J16–J21) |
 | J3 | Places to pray: add Po's research | `main` | Po's Deep Research file | Done (#128) |
 | J4 | Dream meanings (ทำนายฝัน) | `main` | Nothing | Done (#146) |
 | J5 | Signs and everyday beliefs (ลางบอกเหตุ) | `main` | Nothing | Done (#150) |
 | J6 | Lucky names and numbers (ชื่อมงคล เบอร์มงคล ทะเบียนรถ) | `main` | Nothing | Done (#145) |
 | J7 | Home (บ้านมงคล) | `main` | Nothing (add the link to the compass once J9 is done) | Done (#148) |
 | J8 | Festivals and offerings | `main` | Nothing | Done (#147) |
-| J9 | Feng shui compass (羅盤) | `main` | Nothing | Open |
-| J10 | Faster long exports | `main` | Nothing | Open |
-| J11 | Tidy old notes | `main` | Nothing | Open |
+| J9 | Feng shui compass (羅盤) | `main` | The redesign first (Po, 21 December 2026) | Waiting for the redesign (J16–J21) |
+| J10 | Faster long exports | `main` | The redesign first (Po, 21 December 2026) | Waiting for the redesign (J16–J21) |
+| J11 | Tidy old notes | `main` | The redesign first (Po, 21 December 2026) | Waiting for the redesign (J16–J21) |
 | J12 | Make Holy Moo the live app | `next` → `main` | Po's word (given 17 December 2026) | Done (#129) |
 | J13 | Buttons inside the art pages | either | Po's decision (given 17 December 2026: Holy Moo look) | Done (#132) |
 | J14 | Check on a real phone | Po | Po's phone; best after J12 | Done (#152) |
 | J15 | Your year in plain words: month grid, element guide, Print my year | `main` | Nothing | Done (#125) |
+
+Po, 21 December 2026: the redesign comes first, so its jobs (J16–J21) sit at the top of the table and the other open jobs wait until it is done. The numbers stay as they were, because older pull requests and notes refer to them.
 
 Status is one of: **Open** (anyone can take it), **Taken, <date>** (a chat is working on it), **Waiting for …**, or **Done (#<pull request>)**. The number of jobs marked Taken is the number of chats working on the project right now.
 
@@ -46,7 +54,7 @@ Status is one of: **Open** (anyone can take it), **Taken, <date>** (a chat is wo
    > **Done:** J<n>, <what it did in one line> (#<pull request>).
    > **Can start now:** the Open jobs, by number and name.
    > **Still waiting:** each Waiting job and what it waits for.
-   > **Left:** <how many> of 15 jobs not done.
+   > **Left:** <how many> of 21 jobs not done.
 
 Several chats can work at once. Two section jobs can both touch `src/sections/registry.ts`, `src/sections/planned/index.tsx` and the home page, so merge `main` into your branch just before you merge.
 
@@ -79,6 +87,33 @@ Several chats can work at once. Two section jobs can both touch `src/sections/re
 - **J15 Your year in plain words** (Po asked, 17 December 2026, after seeing an advert for a printed personal year planner). Three parts: on the Calendar, a "For you, in plain words" month grid with a theme word, a one-line tip and a clash mark on every day; on Readings, a "Using your elements" card (colours, directions, places, objects and work for each helpful element, and what to use less); on Year ahead, a "Print my year" button that puts the year outlook, the element guide and the 12 month grids into one page to print or save as a PDF.
 - **J11 Tidy old notes.** `docs/architecture.md` still lists fortune telling and herbs as planned. Mark it as history, or update it, and check HANDOVER for anything else that is out of date.
 
+**Redesign for phones and computers (J16–J21)**
+
+Po asked on 21 December 2026 for a simpler phone design: the app felt big, crowded and hard to find your way around. Measured on an iPhone 13 screen (844 pixels tall) on that day: the header takes about a quarter of the screen, only 3 or 4 of the 15 tabs fit in its sideways strip, and the pages run long: Today about 25 screens, Year ahead 28, Charms 12, Readings 11, Compatibility 9. Today has a purpose list, a place list, an awake-hours box and 10 tradition buttons above the reading.
+
+What stays: the Holy Moo colours, the cow, each art's own look inside its sections, and every reading and calculation. What changes is the layout and the way round the app. Po's decisions, 21 December 2026:
+
+- One choice decides what every page shows, and it works at every level: one art (only that art), one culture (only that culture's arts), one family (that family's cultures) or All (everything). The six cultures are Thai, Chinese, Japanese, Korean, Indian and Western; the three families are East Asian, Indian and Thai, and Western.
+- The combined verdict ("4 of 6 traditions agree") shows only when the person turns on "Combine the arts" and more than one art is in the choice. Otherwise each art speaks for itself, with no combined line.
+- The computer gets a layout of its own (J21), so the app is easy to use on every screen.
+- Calendar days show the short traditional date (๕ค่ำ, 初五); the plain-words version goes in the panel that opens when you tap the day.
+
+Measure each page's height on an iPhone 13 screen before and after, and put the numbers in the pull request.
+
+- **J16 Choose what to see, for the whole app.** One saved choice, asked once on first launch (Thai language starts on Thai; English asks) and changed from a small pill in the header. The picker has four levels: All; a family; a culture; a single art (Bazi, Zi Wei, Flying Stars, Nine Star Ki, Saju, Thai, Vedic, Western astrology, numerology). Every page shows only what is chosen: Today, Readings, Year ahead, Compatibility, Good days, Calendar, Export, and the sections (Charms, Places to pray, Dreams, Signs, Lucky home, Festivals, Names), which filter to it with a "Show all" button. When a choice holds several arts, each culture's main art comes first and the rest sit under "More from this tradition" (for Chinese: Bazi, then Zi Wei, Flying Stars and Nine Star Ki). Numerology counts under Western (Pythagorean, Chaldean) and Thai (เลขศาสตร์). A "Combine the arts" switch, off by default and shown only when more than one art is chosen, turns on the combined verdict on Today, Good days, the Calendar's day panel, Year ahead and Compatibility; it uses the step 8f rules on the chosen arts only. The setting "Which tradition do you follow most?" (`bazi.tradition.v1`) stays for settling splits. Keep the old storage keys (`bazi.group.v1`, `bazi.goodDaysArt`, `bazi.tradition.v1`) working, so nobody's saved choice is lost.
+- **J17 Bottom bar and slim header.** A bar fixed to the bottom of the screen with five buttons: Today; Me (Readings and Year ahead, as two tabs at the top); Calendar (with Good days folded in as "Find a good day for…"); Together (Compatibility); More (Charms, Places to pray, Dreams, Signs, Lucky home, Festivals, Names, About the arts, Birth details, Export, Settings). The header becomes one slim line: Holy Moo, the person's avatar (tap it to switch person) and the tradition pill. Language moves into a new Settings page. Old addresses such as `#chart` and `#gooddays` still open the right place. Leave room for the iPhone home bar and the Android gesture bar, and make Android's back button step back through screens rather than close the app. J21 does the computer layout.
+- **J18 Today and Year ahead, answer first.** Today opens with one card: the verdict for the day, the best hours, and one thing to do. "Why?" opens the detail. The purpose, place and awake-hours choices move behind one "Adjust" button that opens a panel from the bottom, with sensible defaults so the answer shows at once. Aim for under 3 screens with everything closed. Year ahead opens with the year in one card, then 12 month cards to swipe or tap open. One main button per screen, fewer coloured pills, buttons at least 44 points (about 1 cm) tall.
+- **J19 Calendar month grid with traditional dates.** A real seven-column month grid on phones, weeks starting on Sunday as now. Each day shows the normal date large, the chosen tradition's date small under it, and a dot for a good or bad day; festivals from the Festivals section show as a small label. Tapping a day opens a panel with the day's reading and the traditional date in plain words. When the choice holds more than one culture, a small "Dates from" choice above the grid picks whose date to show, listing only the cultures in the choice; for a single art it is that art's culture. Most of the dates are already worked out in the app: Thai `thaiMonth` (`src/arts/thai/thaiDays.ts`), Chinese and Korean `lunarDate` and `koreanMonth` (`src/arts/saju/almanac.ts`), Indian `panchangMonth` (`src/arts/vedic/panchang.ts`).
+  - Thai: waxing or waning day (๕ค่ำ), the month name on its first day, and วันพระ marked.
+  - Chinese: the lunar day (初五), the month on 初一, and 初一, 十五 and the solar terms marked.
+  - Korean: the 음력 lunar day, with Korean names.
+  - Japanese: the 六曜 day (大安, 仏滅 and the rest), which Japanese wall calendars print, with the old-calendar date in the panel. 六曜 is new code, worked out from the Chinese lunar date.
+  - Indian: the tithi (Shukla 5 and so on), with Ekadashi, full moon and new moon marked.
+  - Western: a moon phase icon, with full and new moon marked.
+- **J20 The other pages, your choice and answer first.** Bring Readings, Compatibility, Good days and the sections into the J17 layout and J18's answer-first pattern: one card that answers the question, the rest behind a tap. Check every page fits a phone with no sideways scrolling, in English and Thai, in the browser, the iPhone home-screen app and the Android app.
+
+- **J21 A computer layout of its own.** From about 1024 pixels wide, a design made for a big screen instead of the phone layout stretched. A sidebar on the left with the same five places as the phone's bottom bar and the More items listed under them, the person and the choice of what to see at its top. Pages use the width: the Calendar's month grid with the day panel open beside it rather than over it; Today's answer card beside the hours and the detail; Readings and Compatibility in two columns. Text lines stay at a readable width (about 70 characters). Keyboard use: Tab reaches everything, Esc closes panels, the arrow keys move between days on the Calendar. Tablets between about 700 and 1024 pixels get the phone layout with wider cards. Check it in the browser on a computer, and that the phone and Android layouts are unchanged.
+
 **Waiting on Po (don't start these without Po's word)**
 
 - **J12 Make Holy Moo the live app.** When Po says so, `next` replaces `main` (HANDOVER "Test version (next)"). Rename the Android app's label to Holy Moo without changing its package id `io.github.popo54321.destinyatlas`, and make a new signed release.
@@ -102,7 +137,10 @@ Several chats can work at once. Two section jobs can both touch `src/sections/re
 - 21 December 2026, at Po's request: a round "Back to the top" button on phones once the page is scrolled down, and the home-screen web app now keeps the phone layout when the phone's "desktop site" setting would show the computer layout (#149, HANDOVER "Back to the top").
 - 21 December 2026: J6 and J7 merged into `main` after J5 and J1, so both are live (#145, #148). With Lucky home built, no placeholder sections are left, so the planned-section code (`src/sections/planned/`, `src/pages/planned/`) is gone; the home page still draws a placeholder tile if a section is marked `placeholder: true`.
 - 21 December 2026: J14 done. Po checked the web app and the Android app on a real phone, and both work (#152).
-- Left: 4 of 15 jobs. Can start now: J2, J9, J10, J11. Nothing is waiting.
+- 21 December 2026, at Po's request: five redesign jobs added to the board, J16 to J20, for a simpler phone layout: one tradition for the whole app, a bottom bar, answer-first pages and a calendar grid with traditional dates (#153).
+- 21 December 2026, Po's follow-up: J16 is now a choice at any level (one art, a culture, a family or all), the combined verdict shows only when "Combine the arts" is on, and J21 adds a computer layout of its own (#153).
+- 21 December 2026, Po: the redesign goes first. J16–J21 are at the top of the board, and J2, J9, J10 and J11 wait until the redesign is done (#153).
+- Left: 10 of 21 jobs. J16 is taken (21 December 2026); nothing else can start yet. Waiting: J17, J18 and J19 for J16; J20 for J17 and J18; J21 for J17; J2, J9, J10 and J11 for the redesign.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.
