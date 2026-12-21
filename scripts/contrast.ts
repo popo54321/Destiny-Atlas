@@ -459,6 +459,28 @@ async function main() {
             })
           })
         }
+        if (mode === 'plain') {
+          // The window above is 1280 px wide, so everything so far is the computer layout (ROADMAP
+          // J21): the sidebar, Today beside its hours, the day panel beside the month. The phone
+          // layout gets its own look here: the slim header and the bottom bar, Today, the month and
+          // the day panel over it, More and Compatibility. A tablet draws the same as a phone.
+          await page.setViewportSize({ width: 390, height: 844 })
+          for (const tab of ['today', 'match', 'more']) {
+            await go(tab)
+            await audit(`phone ${tab}`)
+          }
+          await go('calendar')
+          await audit('phone calendar month')
+          const phoneDay = page.locator('.mg-day').nth(19)
+          if (await phoneDay.count()) {
+            await phoneDay.click()
+            await settle(page)
+            await audit('phone calendar month, day 20')
+            await page.keyboard.press('Escape')
+            await settle(page)
+          }
+          await page.setViewportSize({ width: 1280, height: 900 })
+        }
         // Readings, answer first (ROADMAP J20): everything at a glance with every art and fold opened,
         // then each family chosen in the Adjust panel.
         const readings = async (where: string) => {

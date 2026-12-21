@@ -1,0 +1,134 @@
+/* The computer layout (ROADMAP J21), 1024 px and wider, and the tablet touches. App.tsx puts
+   .layout-computer or .layout-tablet on .app (src/app/layout.ts chooses, from the same widths),
+   so phones, phones asking for the desktop site (html.phone-fix) and the Android phone app keep
+   the phone layout untouched. Colours are the shared tokens in index.css (4.5:1). */
+
+/* ---------- Tablets (700 to 1024 px): the phone layout. The cards already fill the width (the
+   page is up to 1100 px wide); the More list puts two cards side by side. ---------- */
+.layout-tablet .more-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+/* ---------- The computer layout: a sidebar on the left, the page on the right. ---------- */
+.app.layout-computer {
+  display: grid;
+  grid-template-columns: clamp(12.5rem, 18vw, 16rem) minmax(0, 1fr);
+  gap: 0 1.5rem;
+  align-items: start;
+  max-width: 1440px;
+  padding: 1rem 1.5rem;
+}
+.layout-computer .app-main { min-width: 0; }
+.layout-computer main:focus { outline: none; }
+
+/* For keyboard users: the first Tab shows a button that jumps past the sidebar to the page. */
+.skip-link {
+  position: absolute; z-index: 70; top: 0.5rem; left: 0.5rem;
+  padding: 0.6rem 1rem; border: 2px solid var(--accent); border-radius: 999px;
+  background: var(--card); color: var(--accent); font-weight: 600;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* The sidebar: stays in view while the page scrolls, and scrolls on its own on a short screen. */
+.side-bar {
+  position: sticky; top: 1rem;
+  display: flex; flex-direction: column; gap: 0.8rem;
+  max-height: calc(100dvh - 2rem); overflow-y: auto; overscroll-behavior: contain;
+  padding: 0.8rem 0.6rem;
+  background: var(--card); border: 2px solid var(--moo-pink-mid); border-radius: 20px;
+  box-shadow: 0 4px 0 -1px var(--moo-pink), 0 10px 24px -18px rgb(120 40 70 / 0.45);
+}
+.side-head h1 { margin: 0; font-size: 1.2rem; }
+.side-brand { display: flex; align-items: center; gap: 0.5rem; width: 100%; min-height: 2.75rem; padding: 0.2rem; border: 0; border-radius: 14px; background: none; text-align: left; color: var(--heading); }
+.side-brand .moo-face { flex: 0 0 auto; width: 2.6rem; height: auto; filter: drop-shadow(0 2px 0 var(--moo-pink)); }
+.side-brand .brand-name { display: grid; font-family: var(--display); font-weight: 600; font-size: 1.3rem; line-height: 1.15; }
+.side-brand .brand-name small { font-family: var(--sans); font-weight: 400; font-size: 0.8rem; line-height: 1.3; color: var(--muted); }
+.side-brand .test-badge { justify-self: start; padding: 0.1rem 0.5rem; border-radius: 999px; background: #a8281e; color: #fff; font-family: var(--sans); font-size: 0.75rem; font-weight: 600; }
+
+/* The person and "What to see". */
+.side-who { display: grid; gap: 0.5rem; padding-bottom: 0.8rem; border-bottom: 2px dashed var(--moo-pink-mid); }
+.avatar-button.with-name {
+  display: flex; align-items: center; justify-content: flex-start; gap: 0.6rem;
+  width: 100%; height: auto; min-height: 3rem; padding: 0.3rem 0.5rem;
+  border: 2px solid var(--moo-pink-mid); border-radius: 14px; background: var(--card);
+  color: var(--text); font-family: var(--sans); font-size: 1rem; text-align: left; overflow: visible;
+}
+.avatar-button.with-name:hover { border-color: var(--accent); }
+.avatar-circle {
+  display: grid; place-items: center; flex: 0 0 auto; width: 2.4rem; height: 2.4rem; overflow: hidden;
+  border: 2px solid var(--accent); border-radius: 50%; background: var(--moo-pink);
+  color: var(--heading); font-family: var(--display); font-size: 1.05rem; font-weight: 600; line-height: 1;
+}
+.avatar-circle .moo-face { width: 1.9rem; height: auto; }
+.avatar-name { display: grid; min-width: 0; line-height: 1.25; }
+.avatar-name .small { color: var(--muted); }
+.avatar-name b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side-who .lens-switch { display: grid; }
+.side-who .lens-pill { max-width: none; width: 100%; min-height: 2.75rem; text-align: left; }
+
+/* The five places, then the items of More under More. */
+.side-places, .side-more { display: grid; gap: 0.15rem; margin: 0; padding: 0; list-style: none; }
+.side-more { margin: 0.2rem 0 0 0.9rem; padding-left: 0.5rem; border-left: 2px solid var(--moo-pink); }
+.side-place, .side-item {
+  display: flex; align-items: center; gap: 0.6rem; width: 100%; min-height: 2.75rem; padding: 0.35rem 0.6rem;
+  border: 0; border-radius: 12px; background: none; color: var(--text); font-weight: 600; text-align: left; line-height: 1.25;
+}
+.side-item { min-height: 2.5rem; font-weight: 400; }
+.side-icon { flex: 0 0 auto; width: 1.6rem; font-size: 1.2rem; text-align: center; line-height: 1; }
+.side-item .side-icon { font-size: 1.05rem; }
+.side-place:hover, .side-item:hover { background: #fff5f8; }
+.side-place[aria-current='page'], .side-item[aria-current='page'] { background: var(--moo-pink); color: var(--accent); font-weight: 700; }
+.side-brand:focus-visible, .side-place:focus-visible, .side-item:focus-visible, .avatar-button.with-name:focus-visible, .side-who .lens-pill:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+@media screen {
+  /* Lines of text stay readable: about 70 characters at most. */
+  .layout-computer main :is(p, dd, blockquote, figcaption) { max-width: 70ch; }
+
+  /* Readings and Compatibility in two columns. The rules lean only on the shell's own wrapper
+     (main.page-read or main.page-match, then .page-body) and on the shared .card and
+     .art-section classes, not on the pages' own parts, so they keep working when a page's
+     inside changes (HANDOVER "A computer layout of its own").
+     - Plain wrapper <div>s (no .card, no role) that hold cards are see-through (display:
+       contents), up to three levels down, so their cards land in the two columns.
+     - A card (div, section, article or aside with .card) or an art's section takes one column
+       when another one stands beside it in the same group. The first card of its group (the
+       answer), a <header> card and a card or art standing alone take the whole width, and so
+       does everything else (headings, notes, choices, folded <details>). */
+  .layout-computer :is(main.page-read, main.page-match) .page-body {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1.25rem;
+    align-items: start;
+  }
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) {
+    display: contents;
+  }
+  /* Every grid item takes the whole width... */
+  .layout-computer :is(main.page-read, main.page-match) .page-body > *,
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > *,
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > *,
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > *,
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > * {
+    grid-column: 1 / -1;
+  }
+  /* ...but a card or an art's section next to another one takes one column. */
+  .layout-computer :is(main.page-read, main.page-match) .page-body > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)) ~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)),
+  .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))) {
+    grid-column: auto;
+  }
+}
+
+@media print {
+  .side-bar, .skip-link { display: none !important; }
+  .app.layout-computer { display: block; max-width: none; padding: 0; }
+}

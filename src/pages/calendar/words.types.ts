@@ -28,4 +28,7 @@ export interface CalendarPageWords {
   festivalUntil: (date: string) => string
   festivalMore: string
   noGood: string
+  /** On a computer (ROADMAP J21): the intro with the keys, and the line beside the month when no day is open. */
+  monthIntroWide: (name: string, smallDate: string) => string
+  pickADay: string
 }

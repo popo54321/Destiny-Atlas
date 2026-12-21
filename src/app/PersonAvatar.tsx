@@ -1,6 +1,7 @@
 // The person's avatar in the header (ROADMAP J17): a round button with the first letter of
 // their name (the cow's face when there is no name). Tapping it opens a panel to switch to
-// another saved person, or to add and edit people on Birth details.
+// another saved person, or to add and edit people on Birth details. In the computer layout's
+// sidebar (ROADMAP J21) the button also shows "Reading for" and the name beside the letter.
 import { useEffect, useRef, useState } from 'react'
 import { pick, useLang } from '../i18n/lang.ts'
 import { personLabel, setActive } from '../people/people.ts'
@@ -11,7 +12,7 @@ import { useBackCloses } from './back.ts'
 import { initialOf } from './initial.ts'
 import { APP_WORDS } from './words.ts'
 
-export default function PersonAvatar({ onEdit }: { onEdit: () => void }) {
+export default function PersonAvatar({ onEdit, withName = false }: { onEdit: () => void; withName?: boolean }) {
   const [lang] = useLang()
   const w = pick(APP_WORDS, lang)
   const pw = pick(PEOPLE_WORDS, lang)
@@ -36,8 +37,22 @@ export default function PersonAvatar({ onEdit }: { onEdit: () => void }) {
   }, [open])
   return (
     <div className="avatar-switch">
-      <button ref={button} type="button" className="avatar-button" aria-haspopup="dialog" aria-expanded={open} aria-label={w.switchPerson(name)} title={name} onClick={() => setOpen(!open)}>
-        {initial ? <span aria-hidden="true">{initial}</span> : <CowFace size={34} />}
+      <button ref={button} type="button" className={`avatar-button${withName ? ' with-name' : ''}`} aria-haspopup="dialog" aria-expanded={open} aria-label={w.switchPerson(name)} title={name} onClick={() => setOpen(!open)}>
+        {withName ? (
+          <>
+            <span className="avatar-circle" aria-hidden="true">
+              {initial || <CowFace size={30} />}
+            </span>
+            <span className="avatar-name" aria-hidden="true">
+              <span className="small">{w.readingFor}</span>
+              <b>{name}</b>
+            </span>
+          </>
+        ) : initial ? (
+          <span aria-hidden="true">{initial}</span>
+        ) : (
+          <CowFace size={34} />
+        )}
       </button>
       {open && (
         <>

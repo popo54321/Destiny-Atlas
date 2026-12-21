@@ -69,3 +69,15 @@
 .mg-said .cal-term { font-size: 0.8em; color: var(--muted); }
 .mg-fests { margin: 0.2rem 0; padding-left: 1.2rem; }
 .mg-cn p { margin: 0.25rem 0; }
+
+/* On a computer (ROADMAP J21, .mg-beside is drawn only there): the day panel beside the month,
+   staying in view while the page scrolls, instead of over a dimmed page. */
+@media screen {
+  .layout-computer .calendar { max-width: none; }
+  .mg-beside { display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem, 25rem); gap: 0 1.5rem; align-items: start; }
+  .mg-main { min-width: 0; }
+  .mg-side { position: sticky; top: 1rem; max-height: calc(100dvh - 2rem); overflow-y: auto; overscroll-behavior: contain; border-radius: 18px; }
+  .mg-beside-panel.mg-sheet { width: auto; max-width: none; max-height: none; overflow: visible; padding: 0.9rem 1rem 1rem; border: 2px solid var(--moo-pink-mid); border-radius: 18px; box-shadow: 0 8px 22px -16px rgb(120 40 70 / 0.4); }
+  .mg-beside-panel .mg-sheet-head { border-radius: 16px 16px 0 0; }
+  .mg-pick { margin: 0; border: 2px dashed var(--moo-pink-mid); }
+}

@@ -54,3 +54,12 @@ h2 .today-term, h3 .today-term, .gd-culture-name .today-term, .gd-art-head .toda
 .today-why[open] .today-why-closed { display: none; }
 .today-why[open] .today-why-open { display: inline; }
 .today-luck > summary, .today-details > summary { padding: 0.6rem 0; }
+
+/* On a computer (ROADMAP J21, .today-cols is drawn only there): the answer card and the lucky
+   colours on the left, staying in view, with "Why?" (open) beside them. */
+@media screen {
+  .layout-computer .today-page { max-width: none; }
+  .today-cols { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 1.5rem; align-items: start; }
+  .today-answer-col { position: sticky; top: 1rem; max-height: calc(100dvh - 2rem); overflow-y: auto; overscroll-behavior: contain; }
+  .today-detail-col { min-width: 0; }
+}

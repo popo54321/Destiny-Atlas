@@ -44,9 +44,11 @@ import { pick as pickWords } from '../../i18n/lang.ts'
  * colours and numbers. With no `iso` it reads today and follows the clock (the
  * Today tab). With an `iso` (the Calendar tab's tapped day) it reads that day;
  * if that day is today at the chosen place it still shows "right now", and on
- * any other day the parts about the present moment are left out.
+ * any other day the parts about the present moment are left out. With `wide`
+ * (the Today tab on a computer, ROADMAP J21) the answer card and the lucky
+ * colours sit in a column beside "Why?", which starts open.
  */
-export function DayReading({ iso: day, head }: { iso?: string; head?: ReactNode }) {
+export function DayReading({ iso: day, head, wide = false }: { iso?: string; head?: ReactNode; wide?: boolean }) {
   const who = usePerson()
   const [lang] = useLang()
   const [saved, setSaved] = useState(load)
@@ -110,29 +112,9 @@ export function DayReading({ iso: day, head }: { iso?: string; head?: ReactNode 
   const fileFrom = live ? now.minute : iso > now.iso ? -1 : 1440
   const events = todayEvents(date, lang === 'en' ? together : combinedSlots(fileArts, 'en', hourOpts), fileFrom, fileArts, { purpose, place, name: who && person ? who.name : undefined, waking })
 
-  return (
-    <div className="calendar good-days today-page">
-      {head}
-      <p className="today-when">
-        <b>
-          {tr(WEEK[weekday])} {iso}
-        </b>{' '}
-        · {pick({ en: W.en.in(hm(now.minute), place.name, placeName(place)), th: W.th.in(hm(now.minute), place.name, placeName(place)) }, { en: W.en.timesAreFor(place.name, placeName(place)), th: W.th.timesAreFor(place.name, placeName(place)) })}
-        {who ? (
-          <span className="muted"> · {pickWords(W).for(who.name)}</span>
-        ) : (
-          <span className="muted">
-            {' '}
-            ·{' '}
-            {pickWords(W).aGeneralReadingEnter}
-          </span>
-        )}
-      </p>
-
-      <DayControls purpose={purpose} saved={saved} set={set} who={who} allArts={allArts} toggle={toggle} />
-      {arts.length === 0 && <p className="card small">{pickWords(W).noArtIsChosen}</p>}
-
-      {/* Answer first (ROADMAP J18): one card with the verdict, the good hours and what to do. */}
+  // Answer first (ROADMAP J18): one card with the verdict, the good hours and what to do.
+  const answer = (
+    <>
       {arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}
       {oneAnswer && verdict && ag && (
         <DayVerdict
@@ -154,10 +136,13 @@ export function DayReading({ iso: day, head }: { iso?: string; head?: ReactNode 
         />
       )}
       {!oneAnswer && arts.length > 1 && <EachArtAnswer arts={arts} aim={aim} live={live} lang={lang} />}
-
-      {/* "Why?": the topics, the hours of all the arts together and each art through the day. */}
+    </>
+  )
+  // "Why?": the topics, the hours of all the arts together and each art through the day.
+  const why = (
+    <>
       {arts.length > 0 && (
-        <details className="today-why">
+        <details className="today-why" open={wide || undefined}>
           <summary className="btn today-why-btn">
             <span className="today-why-closed">
               {pickWords(W).why} <span className="today-why-more">{pickWords(W).whyMore}</span>
@@ -198,8 +183,48 @@ export function DayReading({ iso: day, head }: { iso?: string; head?: ReactNode 
           </details>
         </details>
       )}
+    </>
+  )
+  const luck = <DayLuck pick={pick} person={person} whoName={who?.name} date={date} weekday={weekday} />
 
-      <DayLuck pick={pick} person={person} whoName={who?.name} date={date} weekday={weekday} />
+  return (
+    <div className="calendar good-days today-page">
+      {head}
+      <p className="today-when">
+        <b>
+          {tr(WEEK[weekday])} {iso}
+        </b>{' '}
+        · {pick({ en: W.en.in(hm(now.minute), place.name, placeName(place)), th: W.th.in(hm(now.minute), place.name, placeName(place)) }, { en: W.en.timesAreFor(place.name, placeName(place)), th: W.th.timesAreFor(place.name, placeName(place)) })}
+        {who ? (
+          <span className="muted"> · {pickWords(W).for(who.name)}</span>
+        ) : (
+          <span className="muted">
+            {' '}
+            ·{' '}
+            {pickWords(W).aGeneralReadingEnter}
+          </span>
+        )}
+      </p>
+
+      <DayControls purpose={purpose} saved={saved} set={set} who={who} allArts={allArts} toggle={toggle} />
+      {arts.length === 0 && <p className="card small">{pickWords(W).noArtIsChosen}</p>}
+
+      {wide ? (
+        // On a computer (ROADMAP J21): the answer beside the hours and the detail.
+        <div className="today-cols">
+          <div className="today-answer-col">
+            {answer}
+            {luck}
+          </div>
+          <div className="today-detail-col">{why}</div>
+        </div>
+      ) : (
+        <>
+          {answer}
+          {why}
+          {luck}
+        </>
+      )}
     </div>
   )
 }

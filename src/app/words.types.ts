@@ -38,4 +38,7 @@ export interface AppWords {
   switchPerson: (name: string) => string
   whoseReading: string
   close: string
+  /** The computer layout (ROADMAP J21): the link past the sidebar for keyboard users, and the line above the person's name. */
+  skipToPage: string
+  readingFor: string
 }

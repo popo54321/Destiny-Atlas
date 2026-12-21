@@ -11,6 +11,8 @@ import { APP_WORDS as UI_WORDS } from './app/words.ts'
 import BottomBar from './app/BottomBar.tsx'
 import SubTabs from './app/SubTabs.tsx'
 import PersonAvatar from './app/PersonAvatar.tsx'
+import SideBar from './app/SideBar.tsx'
+import { useLayout } from './app/layout.ts'
 import { backStep, closeNewestPanel, depthOf, depthState, openPanels } from './app/back.ts'
 import { isNative } from './install/native.ts'
 import { IS_NEXT } from './core/channel/channel.ts'
@@ -19,7 +21,9 @@ import { Cow, CowFace } from './mascot/Cow.tsx'
 // The tabs, their pages and their looks all come from the registry: the shell's own tabs
 // in src/app/tabs.tsx and each section's in src/sections/ (see HANDOVER "How to add a
 // section"). The bottom bar groups them into five places (src/app/places.ts, ROADMAP
-// J17). Each page loads when its tab is first opened (src/core/ui/lazyPage.ts).
+// J17). On a computer (1024 px and wider) a sidebar holds the same places instead
+// (src/app/SideBar.tsx, src/app/layout.ts, ROADMAP J21). Each page loads when its tab
+// is first opened (src/core/ui/lazyPage.ts).
 
 const fromHash = () => tabOf(location.hash).id
 
@@ -109,9 +113,52 @@ export default function App() {
   }, [])
 
   const w = pick(UI_WORDS, lang)
+  const layout = useLayout()
+  const mainRef = useRef<HTMLElement>(null)
+  const page = (
+    <PageGuard key={tab} page={tab}>
+      <Suspense
+        fallback={
+          <p className="moo-loading small">
+            <Cow size={56} /> {w.loading}
+          </p>
+        }
+      >
+        <current.Page go={choose} tabs={TABS} />
+      </Suspense>
+    </PageGuard>
+  )
+  const footer = (
+    <footer className="app-footer">
+      <b>{w.entertainmentOnly}</b>{' '}
+      {w.allInBrowser}
+    </footer>
+  )
+  if (layout === 'computer') {
+    // The computer layout (ROADMAP J21): the sidebar on the left, the page on the right. The page
+    // sits in .page-body inside main.page-<tab>, which src/app/wide.css uses for the wide pages.
+    return (
+      <PageArtContext.Provider value={ignoreArt}>
+      <div className="app layout-computer">
+        <button type="button" className="skip-link" onClick={() => mainRef.current?.focus()}>
+          {w.skipToPage}
+        </button>
+        <SideBar tab={tab} tabs={TABS} go={choose} />
+        <div className="app-main">
+          <main key={`${lang}|${lens}`} ref={mainRef} tabIndex={-1} className={`page-${tab}`}>
+            <LensWelcome />
+            <SubTabs tab={tab} tabs={TABS} go={choose} />
+            <div className="page-body">{page}</div>
+          </main>
+          {footer}
+        </div>
+      </div>
+      </PageArtContext.Provider>
+    )
+  }
   return (
     <PageArtContext.Provider value={ignoreArt}>
-    <div className="app">
+    <div className={layout === 'tablet' ? 'app layout-tablet' : 'app'}>
       <header className="app-header">
         <h1>
           <button className="brand" onClick={() => choose(HOME)} aria-label={w.backHome}>
@@ -128,25 +175,12 @@ export default function App() {
           <LensSwitch />
         </div>
       </header>
-      <main key={`${lang}|${lens}`}>
+      <main key={`${lang}|${lens}`} className={`page-${tab}`}>
         <LensWelcome />
         <SubTabs tab={tab} tabs={TABS} go={choose} />
-        <PageGuard key={tab} page={tab}>
-          <Suspense
-            fallback={
-              <p className="moo-loading small">
-                <Cow size={56} /> {w.loading}
-              </p>
-            }
-          >
-            <current.Page go={choose} tabs={TABS} />
-          </Suspense>
-        </PageGuard>
+        {page}
       </main>
-      <footer className="app-footer">
-        <b>{w.entertainmentOnly}</b>{' '}
-        {w.allInBrowser}
-      </footer>
+      {footer}
       <BackToTop />
       <BottomBar tab={tab} go={choose} />
     </div>

@@ -32,6 +32,8 @@ const EN: AppWords = {
   switchPerson: (name) => `Reading for ${name}. Tap to switch person`,
   whoseReading: 'Whose reading?',
   close: 'Close',
+  skipToPage: 'Skip to the page',
+  readingFor: 'Reading for',
 }
 
 export const APP_WORDS = { en: EN, th: TH }

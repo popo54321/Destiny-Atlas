@@ -28,6 +28,8 @@ const EN: CalendarPageWords = {
   festivalUntil: (d) => `until ${d}`,
   festivalMore: 'More in Festivals and offerings',
   noGood: 'No day this month has a green dot for you.',
+  monthIntroWide: (n, s) => `Every day of the month for ${n}. Under each date, in small type, is ${s}. Click a day to read it beside the month. On the keyboard, the arrow keys move from day to day and Esc closes the day.`,
+  pickADay: 'Click a day in the month, or move to one with the arrow keys, and its reading shows here.',
 }
 
 export const CALENDAR_PAGE_WORDS = { en: EN, th: TH }
