@@ -9,6 +9,7 @@ import { names } from './names/index.ts'
 import { dreams } from './dreams/index.ts'
 import { festivals } from './festivals/index.ts'
 import { signs } from './signs/index.ts'
+import { compass } from './compass/index.ts'
 import type { SectionModule } from './types.ts'
 
 /**
@@ -17,9 +18,9 @@ import type { SectionModule } from './types.ts'
  * request, so every section is about fortune and faith. Dream meanings (J4),
  * Festivals and offerings (J8), Signs and everyday beliefs (J5), Lucky names
  * and numbers (J6) and Lucky home (J7) left the planned list and come after
- * Places to pray, in that order.
+ * Places to pray, in that order. The feng shui compass (J9) comes last.
  */
-export const SECTIONS: readonly SectionModule[] = [charts, charms, pray, dreams, festivals, signs, names, house]
+export const SECTIONS: readonly SectionModule[] = [charts, charms, pray, dreams, festivals, signs, names, house, compass]
 
 /**
  * The order of the tabs (Po, 16 December 2026), which the home page's links follow:

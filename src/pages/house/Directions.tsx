@@ -1,6 +1,6 @@
 // The Home page's own cards: the person's good directions (Eight Mansions, from
 // the Flying Stars art's own working, so the two always agree), a way into the
-// Flying Stars house chart, and moving day in Good days.
+// Flying Stars house chart, the feng shui compass (J9), and moving day in Good days.
 import { useMemo } from 'react'
 import { useWords } from '../../core/text/t.ts'
 import { useLang } from '../../i18n/lang.ts'
@@ -45,7 +45,12 @@ export function Directions({ go }: { go: (tab: string) => void }) {
           </button>
         </p>
       )}
-      <p className="small muted">{w.dirHowToFace}</p>
+      <p className="house-actions">
+        <span className="small muted">{w.dirHowToFace}</span>
+        <button className="btn secondary" onClick={() => go('compass')}>
+          🧭 {w.compassButton}
+        </button>
+      </p>
       <p className="house-actions">
         <button className="btn" onClick={() => openHouseChart(go)}>
           {w.houseChart}
