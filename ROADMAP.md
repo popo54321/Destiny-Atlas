@@ -23,16 +23,16 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J20 | Redesign: the other pages, your choice and answer first | `main` | J17 and J18 (done) | Done (#161) |
 | J21 | Redesign: a computer layout of its own | `main` | J17 (done) | Done (#160) |
 | J1 | Charms: stones and gems | `main` | Po's yes on the first list of stones (given 17 December 2026: all 34) | Done (#149) |
-| J2 | Charms: make your own lucky bracelet | `main` | J1 (done); the redesign first (done) | Open |
+| J2 | Charms: make your own lucky bracelet | `main` | J1 (done); the redesign first (done) | Taken, 21 December 2026 |
 | J3 | Places to pray: add Po's research | `main` | Po's Deep Research file | Done (#128) |
 | J4 | Dream meanings (ทำนายฝัน) | `main` | Nothing | Done (#146) |
 | J5 | Signs and everyday beliefs (ลางบอกเหตุ) | `main` | Nothing | Done (#150) |
 | J6 | Lucky names and numbers (ชื่อมงคล เบอร์มงคล ทะเบียนรถ) | `main` | Nothing | Done (#145) |
 | J7 | Home (บ้านมงคล) | `main` | Nothing (add the link to the compass once J9 is done) | Done (#148) |
 | J8 | Festivals and offerings | `main` | Nothing | Done (#147) |
-| J9 | Feng shui compass (羅盤) | `main` | The redesign first (done) | Open |
-| J10 | Faster long exports | `main` | The redesign first (done) | Open |
-| J11 | Tidy old notes | `main` | The redesign first (done) | Open |
+| J9 | Feng shui compass (羅盤) | `main` | The redesign first (done) | Taken, 21 December 2026 |
+| J10 | Faster long exports | `main` | The redesign first (done) | Taken, 21 December 2026 |
+| J11 | Tidy old notes | `main` | The redesign first (done) | Taken, 21 December 2026 |
 | J12 | Make Holy Moo the live app | `next` → `main` | Po's word (given 17 December 2026) | Done (#129) |
 | J13 | Buttons inside the art pages | either | Po's decision (given 17 December 2026: Holy Moo look) | Done (#132) |
 | J14 | Check on a real phone | Po | Po's phone; best after J12 | Done (#152) |
@@ -151,7 +151,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 21 December 2026: J20 done (#161). Readings, Compatibility, Good days and the sections open on one card that answers, with their choices behind an "Adjust" button that opens a panel from the bottom and the rest one tap away. Readings no longer opens every art in full: for a Thai reader it went from roughly 10 phone screens to about 1.5, Compatibility from 9 to about 1, Good days from about 4 to 1 (estimated from the layout, HANDOVER "The other pages, answer first").
 - 21 December 2026: J21 done (#160). From 1024 pixels wide the app has a computer layout of its own: a sidebar on the left with the person, "What to see", the five places and every More item; Today's answer card beside the hours and "Why?"; the Calendar's day panel beside the month, with the arrow keys moving from day to day and Esc closing it; Readings and Compatibility in two columns; lines of text at about 70 characters. "Skip to the page" is the first Tab. Phones, phones asking for the desktop site and the Android phone app keep the phone layout, and tablets (700 to 1024 pixels) get the phone layout too (HANDOVER "A computer layout of its own").
 - 21 December 2026: the redesign (J16–J21) is finished, so J2, J9, J10 and J11 can start.
-- Left: 4 of 21 jobs. Can start now: J2, J9, J10, J11.
+- 21 December 2026: J2, J9, J10 and J11 taken together in the Claude Duet task. The older J2 claim (#151) is closed in favour of this one.
+- Left: 4 of 21 jobs. Taken: J2, J9, J10, J11.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.
