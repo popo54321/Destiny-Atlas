@@ -16,6 +16,7 @@ import { filterPlaces, mapLink, placeCountries, wishCounts } from '../pray/filte
 import { suggestStones } from '../charms/bracelet.ts'
 import { EmptyShelf } from './Shelf.tsx'
 import { STONES } from '../../sections/charms/data.ts'
+import { _resetLensCache } from '../../shared/lens/lens.ts'
 import { PLACES } from '../../sections/pray/data.ts'
 
 let root: Root | null = null
@@ -57,15 +58,57 @@ describe('Charms', () => {
     expect(box.textContent).toContain('Goes with')
     expect(box.textContent).toContain('people born on Sunday')
   })
-  it('suggests stones in the bracelet maker', () => {
+  it('makes a bracelet from the chart: stones, a bead ring, the size and which wrist', () => {
     show(<CharmsPage />)
     click('Make a bracelet')
-    expect(box.textContent).toContain('Choose a wish or a colour')
+    const card = () => box.querySelector('.bracelet-card')!
+    expect(card().textContent).toContain('A bracelet for')
+    expect(card().textContent).toContain('Picked from the lucky colours')
+    expect(box.querySelectorAll('.bead-ring .bead')).toHaveLength(21)
+    expect(card().textContent).toContain('21 beads of 8 mm come to 16.8 cm, for a 16 cm wrist.')
+    expect(card().textContent).toContain('Which wrist: the Chinese way, left wrist, to draw money in.')
+    expect(box.textContent).toContain('How to make it')
+    expect(box.textContent).toContain('Which wrist and when to wear it')
+    expect(box.textContent).toContain('Why these stones')
+    expect(box.querySelector('a[href^="https://www.perlesandco.co.uk/"]')).toBeTruthy()
+    // The wish, the wrist and the bead size sit behind Adjust (ROADMAP J20).
     click('Adjust')
     click('Love')
+    const input = box.querySelector<HTMLInputElement>('.sheet .bracelet-field input')!
+    act(() => {
+      Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value')!.set!.call(input, '18')
+      input.dispatchEvent(new Event('input', { bubbles: true }))
+    })
+    click('10 mm')
     click('Done')
-    expect(box.textContent).toContain('Stones that fit')
-    expect(box.textContent).toContain('Rose quartz')
+    expect(box.querySelector('.shelf-adjust')!.textContent).toContain('For love · 18 cm wrist · 10 mm beads')
+    expect(card().textContent).toContain('19 beads of 10 mm come to 19 cm, for a 18 cm wrist.')
+    expect(card().textContent).toContain('said to help with what you chose')
+    // A stone opens its own page.
+    act(() => box.querySelector<HTMLButtonElement>('.bracelet-stone')!.click())
+    expect(box.textContent).toContain('How to look after it')
+  })
+  it('makes the bracelet in Thai, from the Thai choice of what to see', () => {
+    localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:thai', combine: false, chosen: true }))
+    _resetLensCache()
+    show(<CharmsPage />, 'th')
+    click('ร้อยกำไล')
+    const text = box.querySelector('.bracelet-card')!.textContent!
+    expect(text).toContain('กำไลของ')
+    expect(text).toContain('ศาสตร์ไทย')
+    expect(text).toContain('ตามธรรมเนียมไทย ใส่ข้างไหนก็ได้')
+    expect(text).not.toMatch(/beads|wrist|lucky/i)
+    _resetLensCache()
+  })
+  it('says when the chosen tradition gives no colours or wrist custom', () => {
+    localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:korean', combine: false, chosen: true }))
+    _resetLensCache()
+    show(<CharmsPage />)
+    click('Make a bracelet')
+    expect(box.textContent).toContain('None of the traditions you chose gives lucky colours')
+    expect(box.textContent).toContain('No source we could open says which wrist Korean custom prefers')
+    expect(box.querySelectorAll('.bead-ring .bead').length).toBeGreaterThan(0)
+    _resetLensCache()
   })
   it('filters and suggests by wish and colour', () => {
     expect(filterStones(STONES, 'love', 'pink').map((s) => s.id)).toEqual(['rose-quartz'])
