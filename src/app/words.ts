@@ -16,6 +16,22 @@ const EN: AppWords = {
   whereEachArtComes: 'Where each art comes from and how it works',
   birthDetails: 'Birth details',
   birthDetailsNote: 'Enter and save the people you read for',
+  mainSections: 'Main sections',
+  placeToday: 'Today',
+  placeMe: 'Me',
+  placeCalendar: 'Calendar',
+  placeTogether: 'Together',
+  placeMore: 'More',
+  subCalendar: 'Calendar',
+  subGoodDays: 'Find a good day for…',
+  more: 'More',
+  moreNote: 'Every other section, and the settings',
+  settings: 'Settings',
+  settingsNote: 'Language (ภาษา), what to see, and app updates',
+  languageHelp: 'Every page shows in the language you pick.',
+  switchPerson: (name) => `Reading for ${name}. Tap to switch person`,
+  whoseReading: 'Whose reading?',
+  close: 'Close',
 }
 
 export const APP_WORDS = { en: EN, th: TH }

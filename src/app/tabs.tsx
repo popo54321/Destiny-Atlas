@@ -1,5 +1,6 @@
-// The header's tabs: the shell's own (home, About the arts, Birth details)
-// and every section's, in TAB_ORDER, and which tab an address opens.
+// Every tab: the shell's own (home, About the arts, Birth details, More, Settings)
+// and every section's, in TAB_ORDER, and which tab an address opens. The bottom bar
+// groups them into five places (places.ts, ROADMAP J17).
 import { lazyPage } from '../core/ui/lazyPage.ts'
 import { tr, useLang } from '../i18n/lang.ts'
 import { SECTIONS, TAB_ORDER } from '../sections/registry.ts'
@@ -22,7 +23,7 @@ export const SHELL_TABS: readonly TabEntry[] = [
           const [lang] = useLang()
           const link = ({ id, label, note, icon }: TabEntry) => ({ id, label: tr(label, lang), note: tr(note, lang), icon })
           const sections = SECTIONS.map((s) => ({ id: s.id, name: tr(s.name, lang), note: tr(s.note, lang), placeholder: s.placeholder, links: s.tabs.filter((t) => t.ready !== false).map(link) }))
-          const more = SHELL_TABS.filter((t) => t.id !== HOME).map(link)
+          const more = SHELL_TABS.filter((t) => t.onHome !== false).map(link)
           return <HomePage sections={sections} more={more} onGo={go} />
         },
       })),
@@ -40,6 +41,9 @@ export const SHELL_TABS: readonly TabEntry[] = [
       })),
     ),
   },
+  { id: 'settings', label: { en: W.en.settings, th: W.th.settings }, icon: '⚙️', note: { en: W.en.settingsNote, th: W.th.settingsNote }, Page: lazyPage(() => import('./SettingsPage.tsx')) },
+  // The bottom bar's More button opens this list; the home page has its own links, so it is not one of them.
+  { id: 'more', label: { en: W.en.more, th: W.th.more }, icon: '☰', note: { en: W.en.moreNote, th: W.th.moreNote }, onHome: false, Page: lazyPage(() => import('./MorePage.tsx')) },
 ]
 
 /** The first tab, opened by an empty or unknown address. */

@@ -9,6 +9,7 @@ import { systemText } from '../../systems/systems.ts'
 import { groupThemeStyle } from '../../systems/themes.ts'
 import { keepLens, lensArts, setCombine, setLens, useLens, type Lens } from './lens.ts'
 import { LENS_WORDS } from './words.ts'
+import { useBackCloses } from '../../app/back.ts'
 import './lens.css'
 
 /** One choice button in the panel. */
@@ -82,6 +83,8 @@ export default function LensSwitch() {
     setOpen(false)
     button.current?.focus()
   }
+  // Android's back button closes the panel first (ROADMAP J17).
+  useBackCloses(open, close)
   useEffect(() => {
     if (!open) return
     const onKey = (e: KeyboardEvent) => {

@@ -22,12 +22,13 @@ import type { SectionModule } from './types.ts'
 export const SECTIONS: readonly SectionModule[] = [charts, charms, pray, dreams, festivals, signs, names, house]
 
 /**
- * The header's order (Po, 16 December 2026): home first, then today, then you
- * (readings, year ahead, compatibility), then planning (good days, calendar),
- * then the other sections in their home-page order (charms, places to pray, dream meanings, signs, Lucky home), then learning, and last the setup and tools (birth details, export).
- * It mixes the shell's own tabs (home, learn, people) with the sections' tabs.
- * A tab left out of this list goes at the end, so a new section needs no change
- * here unless its tabs belong somewhere else. Festivals and Lucky names and
- * numbers have no header button, so they are not listed.
+ * The order of the tabs (Po, 16 December 2026), which the home page's links follow:
+ * home first, then today, then you (readings, year ahead, compatibility), then planning
+ * (good days, calendar), then the other sections in their home-page order (charms,
+ * places to pray, dream meanings, signs, Lucky home), then learning, and last the setup
+ * and tools (birth details, export). It mixes the shell's own tabs (home, learn, people)
+ * with the sections' tabs. A tab left out of this list goes at the end. Since J17 (21
+ * December 2026) the header has no row of tabs: the bottom bar groups them into five
+ * places, and the More page has its own order (src/app/places.ts).
  */
 export const TAB_ORDER: readonly string[] = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export']
