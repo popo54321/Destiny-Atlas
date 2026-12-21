@@ -3,6 +3,8 @@
 // first, then the others in the choice of what to see), the day's festivals, the Chinese almanac's
 // words for the person when Bazi is in the choice, and the same reading the Today tab gives.
 // Esc, the Close button, a tap outside or Android's back button (useBackCloses, J17) closes it.
+// On a computer (ROADMAP J21, `beside`) it is drawn beside the month instead, as a plain part of
+// the page: no dimmed page, focus stays on the grid, and the month's own Esc key closes it.
 import { useEffect, useMemo, useRef } from 'react'
 import type { CultureId } from '../../arts/ids.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
@@ -27,19 +29,21 @@ function Line({ s, lead }: { s: Said; lead?: string }) {
   )
 }
 
-export default function DaySheet({ iso, culture, cultures, fests, plan, onClose }: {
+export default function DaySheet({ iso, culture, cultures, fests, plan, onClose, beside = false }: {
   iso: string
   culture: CultureId
   cultures: CultureId[]
   fests: DayFestival[]
   plan?: PlanDay
   onClose: () => void
+  /** Drawn beside the month on a computer, not over the page. */
+  beside?: boolean
 }) {
   const [lang] = useLang()
   const dw = pick(CALENDAR_PAGE_WORDS, lang)
   const mw = pick(MONTH_GRID_WORDS, lang)
   const box = useRef<HTMLElement>(null)
-  useBackCloses(true, onClose)
+  useBackCloses(!beside, onClose)
   const [year, month, day] = iso.split('-').map(Number)
   const order = [culture, ...cultures.filter((c) => c !== culture)].join(',')
   const dates = useMemo(() => (order.split(',') as CultureId[]).map((c) => ({ c, d: tradMonth(c, year, month, lang)[day - 1] })), [order, year, month, day, lang])
@@ -50,57 +54,69 @@ export default function DaySheet({ iso, culture, cultures, fests, plan, onClose 
     close.current = onClose
   })
   useEffect(() => {
-    box.current?.focus()
-  }, [iso])
+    if (!beside) box.current?.focus()
+  }, [iso, beside])
   useEffect(() => {
+    if (beside) return
     const esc = (e: KeyboardEvent) => {
       if (e.key === 'Escape') close.current()
     }
     document.addEventListener('keydown', esc)
     return () => document.removeEventListener('keydown', esc)
-  }, [])
+  }, [beside])
   const main = dates[0]?.d
+  const body = (
+    <>
+      <div className="mg-sheet-head">
+        <h3>{when}</h3>
+        <button className="btn secondary" onClick={onClose}>
+          {dw.close}
+        </button>
+      </div>
+      {main && (
+        <section className="mg-sheet-part">
+          <h4>{dw.datesTitle}</h4>
+          <Line s={main.full} lead={mw.culture[culture]} />
+          {main.notes.map((n) => (
+            <Line key={n.text} s={n} />
+          ))}
+          {dates.slice(1).map(({ c, d }) => d && <Line key={c} s={d.full} lead={mw.culture[c]} />)}
+        </section>
+      )}
+      {fests.length > 0 && (
+        <section className="mg-sheet-part">
+          <h4>{dw.festivalsTitle}</h4>
+          <ul className="mg-fests">
+            {fests.map((f) => (
+              <li key={f.festival.id}>
+                <b>{f.festival.names[lang]}</b>
+                {f.end && isoOf(f.end) !== iso && ` (${dw.festivalUntil(dayMonth(isoOf(f.end), lang))})`}
+              </li>
+            ))}
+          </ul>
+          <p className="small">
+            <a href="#festivals">{dw.festivalMore}</a>
+          </p>
+        </section>
+      )}
+      {plan && <ChineseDay d={plan} />}
+      <section className="mg-sheet-part">
+        <h4>{dw.yourDay}</h4>
+        <DayReading iso={iso} />
+      </section>
+    </>
+  )
+  if (beside)
+    return (
+      <section className="mg-sheet mg-beside-panel" aria-label={dw.yourDayWhen(when)}>
+        {body}
+      </section>
+    )
   return (
     <div className="mg-sheet-wrap">
       <div className="mg-sheet-back" onClick={onClose} aria-hidden="true" />
       <section className="mg-sheet" role="dialog" aria-modal="true" aria-label={dw.yourDayWhen(when)} tabIndex={-1} ref={box}>
-        <div className="mg-sheet-head">
-          <h3>{when}</h3>
-          <button className="btn secondary" onClick={onClose}>
-            {dw.close}
-          </button>
-        </div>
-        {main && (
-          <section className="mg-sheet-part">
-            <h4>{dw.datesTitle}</h4>
-            <Line s={main.full} lead={mw.culture[culture]} />
-            {main.notes.map((n) => (
-              <Line key={n.text} s={n} />
-            ))}
-            {dates.slice(1).map(({ c, d }) => d && <Line key={c} s={d.full} lead={mw.culture[c]} />)}
-          </section>
-        )}
-        {fests.length > 0 && (
-          <section className="mg-sheet-part">
-            <h4>{dw.festivalsTitle}</h4>
-            <ul className="mg-fests">
-              {fests.map((f) => (
-                <li key={f.festival.id}>
-                  <b>{f.festival.names[lang]}</b>
-                  {f.end && isoOf(f.end) !== iso && ` (${dw.festivalUntil(dayMonth(isoOf(f.end), lang))})`}
-                </li>
-              ))}
-            </ul>
-            <p className="small">
-              <a href="#festivals">{dw.festivalMore}</a>
-            </p>
-          </section>
-        )}
-        {plan && <ChineseDay d={plan} />}
-        <section className="mg-sheet-part">
-          <h4>{dw.yourDay}</h4>
-          <DayReading iso={iso} />
-        </section>
+        {body}
       </section>
     </div>
   )

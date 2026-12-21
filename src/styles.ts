@@ -5,6 +5,7 @@
 // A new style sheet can go here too; one left out loads with its page instead.
 import './index.css'
 import './app/shell.css'
+import './app/wide.css'
 import './chart/placeSearch.css'
 import './chart/chart.css'
 import './people/people.css'

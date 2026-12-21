@@ -2,8 +2,10 @@
 // the person in the header, weeks from Sunday. Each day shows its date, the date in the chosen
 // tradition's own calendar in small type, a dot for a good or hard day and a festival's name.
 // Tapping a day opens a panel with the day's reading and the traditional date in plain words.
-// Everything follows the app-wide choice of what to see (J16).
-import { useMemo, useState } from 'react'
+// Everything follows the app-wide choice of what to see (J16). On a computer (ROADMAP J21) the
+// day's panel sits beside the month instead of over it, today's day opens there at the start, and
+// the arrow keys move from day to day (Esc closes the day). The arrow keys work on any screen.
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import type { ArtId, CultureId } from '../../arts/ids.ts'
 import { ART_BASE } from '../../arts/base.ts'
 import { usePerson } from '../../people/usePerson.ts'
@@ -23,6 +25,9 @@ import { daysInMonth, isoOf } from '../../core/time/index.ts'
 import { CALENDAR_PAGE_WORDS } from './words.ts'
 import DaySheet from './DaySheet.tsx'
 import { dayMonth } from './longDate.ts'
+import { stepDay } from './dayKeys.ts'
+import { currentLayout, useLayout } from '../../app/layout.ts'
+import { openPanels } from '../../app/back.ts'
 import './month.css'
 
 export interface PlainMonthProps {
@@ -45,7 +50,21 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const lens = useLens()
   // Which month is open is page state only: it opens on this month every time.
   const [ym, setYm] = useState(thisMonth)
-  const [open, setOpen] = useState<string | null>(null)
+  const beside = useLayout() === 'computer'
+  // On a computer the panel beside the month starts on today.
+  const [open, setOpen] = useState<string | null>(() => (currentLayout() === 'computer' ? todayIso() : null))
+  const box = useRef<HTMLElement>(null)
+  // The day to give the keyboard's focus once the page has drawn it (after an arrow key or Esc).
+  const focusDay = useRef<string | null>(null)
+  useEffect(() => {
+    const iso = focusDay.current
+    if (!iso) return
+    const cell = box.current?.querySelector<HTMLElement>(`[data-iso="${iso}"]`)
+    if (cell) {
+      focusDay.current = null
+      cell.focus()
+    }
+  })
   const views = who?.views ?? null
   // The Chinese almanac's day words and clashes, only when Bazi is in the choice (J16).
   const chinese = lens.has('bazi')
@@ -65,10 +84,38 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const allIn = heads.every((h) => h !== undefined)
   const dotSource = dotArts.length > 1 ? dw.dotsAll : dotArts.length ? dw.dotsFrom(tr(ART_BASE[dotArts[0]].names.short, lang)) : ''
   const shown = open && open.startsWith(isos[0].slice(0, 8)) ? open : null
-  return (
-    <section className="plan-month mg-month">
+  /** An arrow key on a day: move to the next day, week, or into the month before or after. */
+  const onArrow = (e: KeyboardEvent<HTMLDivElement>) => {
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
+    const from = (e.target as HTMLElement).closest<HTMLElement>('[data-iso]')?.dataset.iso
+    const to = from ? stepDay(from, e.key) : null
+    if (!to) return
+    e.preventDefault()
+    const [y, m] = to.split('-').map(Number)
+    if (beside) setOpen(to)
+    const cell = box.current?.querySelector<HTMLElement>(`[data-iso="${to}"]`)
+    if (cell) cell.focus()
+    else {
+      // Another month: it draws first, then its day takes the focus.
+      focusDay.current = to
+      setYm({ year: y, month: m })
+    }
+  }
+  /** Closes the day beside the month and puts the focus back on its cell. */
+  const closeBeside = () => {
+    if (shown) focusDay.current = shown
+    setOpen(null)
+  }
+  const onEsc = (e: KeyboardEvent<HTMLElement>) => {
+    // A panel over the page (the "Adjust" panel inside the day, the header's panels) closes first.
+    if (e.key !== 'Escape' || !beside || !shown || openPanels() > 0) return
+    e.preventDefault()
+    closeBeside()
+  }
+  const month = (
+    <>
       <h3>{w.title(w.months[ym.month - 1], ym.year)}</h3>
-      <p className="small muted">{dw.monthIntro(who.name, mw.smallDate[culture])}</p>
+      <p className="small muted">{beside ? dw.monthIntroWide(who.name, mw.smallDate[culture]) : dw.monthIntro(who.name, mw.smallDate[culture])}</p>
       <div className="plan-nav">
         <button className="btn secondary" onClick={() => setYm(shift(ym, -1))} aria-label={w.prevMonth}>
           ‹ {w.prevMonth}
@@ -102,7 +149,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
           ))}
         </div>
       )}
-      <div className="mg-grid">
+      <div className="mg-grid" onKeyDown={onArrow}>
         {w.weekdays.map((d, k) => (
           <div key={d} className={`mg-wdh${k === 0 ? ' sun' : ''}`} aria-hidden="true">{d}</div>
         ))}
@@ -150,6 +197,32 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
         )
       )}
       {chinese && <HowItWorks lang={lang} />}
+    </>
+  )
+  if (beside)
+    return (
+      <section className="plan-month mg-month mg-beside" ref={box} onKeyDown={onEsc}>
+        <div className="mg-main">{month}</div>
+        <div className="mg-side">
+          {shown ? (
+            <DaySheet
+              beside
+              iso={shown}
+              culture={culture}
+              cultures={cultures}
+              fests={fests.get(shown) ?? []}
+              plan={plan.find((d) => d.iso === shown)}
+              onClose={closeBeside}
+            />
+          ) : (
+            <p className="card small mg-pick">{dw.pickADay}</p>
+          )}
+        </div>
+      </section>
+    )
+  return (
+    <section className="plan-month mg-month" ref={box}>
+      {month}
       {shown && (
         <DaySheet
           iso={shown}
@@ -192,7 +265,7 @@ function Cell({ iso, weekday, trad, fests, dot, plan, today, selected, lang, onO
   ].filter(Boolean)
   const cls = ['mg-day', weekday === 0 ? 'sun' : '', today ? 'today' : '', selected ? 'selected' : '', trad?.mark ? `mark-${trad.mark}` : ''].filter(Boolean).join(' ')
   return (
-    <button className={cls} onClick={onOpen} aria-label={said.join(', ')} title={said.slice(1).join(' · ')}>
+    <button className={cls} data-iso={iso} onClick={onOpen} aria-label={said.join(', ')} title={said.slice(1).join(' · ')}>
       {clash && <span className="mg-clash" aria-hidden="true" />}
       {dot && <span className={`mg-dot ${dot}`} aria-hidden="true" />}
       <span className="mg-num">{day}</span>

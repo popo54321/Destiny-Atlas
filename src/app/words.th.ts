@@ -31,4 +31,6 @@ export const TH: AppWords = {
   switchPerson: (name) => `กำลังดูดวงให้ ${name} แตะเพื่อเปลี่ยนคน`,
   whoseReading: 'ดูดวงให้ใคร',
   close: 'ปิด',
+  skipToPage: 'ข้ามไปที่เนื้อหา',
+  readingFor: 'ดูดวงให้',
 }
