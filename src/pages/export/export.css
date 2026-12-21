@@ -13,7 +13,8 @@
 .export-includes { display: grid; gap: 0.3rem; }
 .export-go { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-top: 0.6rem; }
 .export-go button:disabled { opacity: 0.5; cursor: not-allowed; }
-.export-progress { display: flex; gap: 0.5rem; align-items: center; margin-top: 0.5rem; }
+.export-progress { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.5rem; }
+.export-progress-note { flex-basis: 100%; }
 .export-progress progress { width: 12rem; }
 .error-text { color: var(--fire); }
 .export-result-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }

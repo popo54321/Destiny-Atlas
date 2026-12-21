@@ -3,7 +3,7 @@
 // The form's parts are PersonFieldset, ArtsFieldset, TimeFrameFieldset and
 // IncludeFieldset; the finished document is ExportResult.
 import { useLens } from '../../shared/lens/lens.ts'
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { personFor, usePersonChart } from '../../people/usePerson.ts'
 import { useZiHourRule } from '../../shared/settings.ts'
 import { useLang } from '../../i18n/lang.ts'
@@ -11,7 +11,8 @@ import { copyText, download, tFor } from '../../core/text/index.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { loadHomes, useNameEntry } from '../../arts/personData.ts'
 import { birthPlace, type ExportPerson } from '../../export/calendar/context.ts'
-import { checkRequest, estimateChars, exportTasks, type ExportRequest, type Include } from '../../export/calendar/document.ts'
+import { checkRequest, estimateChars, type ExportRequest, type Include } from '../../export/calendar/document.ts'
+import { runExport, type ExportRun, type Progress } from '../../export/worker/client.ts'
 import { MAX_YEARS, parseIso, presetRange, spanDays } from '../../export/calendar/range.ts'
 import { isoOf } from '../../core/time/index.ts'
 import type { ArtId } from '../../arts/types.ts'
@@ -44,10 +45,13 @@ export default function ExportPage() {
   usePageArt(opts.arts.length === 1 ? opts.arts[0] : null)
   const [secondId, setSecondId] = useState<string>('')
   const [result, setResult] = useState<{ key: string; parts: Part[]; name: string; from: string; to: string } | null>(null)
-  const [progress, setProgress] = useState<{ done: number; total: number; label: string } | null>(null)
+  const [progress, setProgress] = useState<Progress | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [copied, setCopied] = useState(false)
-  const run = useRef(0)
+  const [cancelled, setCancelled] = useState(false)
+  const run = useRef<ExportRun | null>(null)
+  // Leaving the page stops an export that is still running, so its workers don't go on using the processor.
+  useEffect(() => () => run.current?.cancel(), [])
 
   const update = (o: Partial<Options>) =>
     setOpts((prev) => {
@@ -85,9 +89,10 @@ export default function ExportPage() {
 
   const generate = async () => {
     if (problem || !range || !main.person) return
-    const id = ++run.current
+    run.current?.cancel()
     setError(null)
     setCopied(false)
+    setCancelled(false)
     const withHomes = (p: ExportPerson): ExportPerson => ({ ...p, homes: loadHomes(p.id) })
     const req: ExportRequest = {
       person: withHomes(main.person),
@@ -98,29 +103,39 @@ export default function ExportPage() {
       include: opts.include,
       place: opts.place,
     }
+    // The export is made in workers (src/export/worker/), so the page never stops while it runs;
+    // with no workers it is made in the page, as before.
+    setProgress({ done: 0, total: 1, label: '', where: 'workers' })
+    let mine = true
+    const me = runExport(req, { onProgress: (p) => mine && setProgress(p) })
+    const cancel = me.cancel
+    me.cancel = () => {
+      mine = false
+      cancel()
+    }
+    run.current = me
     try {
-      const tasks = exportTasks(req)
-      const parts: Part[] = []
-      for (let i = 0; i < tasks.length; i++) {
-        setProgress({ done: i, total: tasks.length, label: tasks[i].label })
-        // Let the page paint between steps, so a long range shows its progress.
-        await new Promise((r) => setTimeout(r, 0))
-        if (run.current !== id) return
-        parts.push({ art: tasks[i].art, text: tasks[i].run() })
-      }
-      setResult({ key, parts, name: main.person.name, from: isoOf(range.from), to: isoOf(range.to) })
+      const out = await me.result
+      if (run.current !== me || !out) return
+      setResult({ key, parts: out.parts, name: main.person.name, from: isoOf(range.from), to: isoOf(range.to) })
     } catch (e) {
-      setError(e instanceof Error ? e.message : String(e))
+      if (run.current === me) setError(e instanceof Error ? e.message : String(e))
     } finally {
-      if (run.current === id) setProgress(null)
+      if (run.current === me) {
+        run.current = null
+        setProgress(null)
+      }
     }
   }
   const stop = () => {
-    run.current++
+    run.current?.cancel()
+    run.current = null
     setProgress(null)
+    setCancelled(true)
   }
 
-  const text = result ? result.parts.map((p) => p.text).join('\n') : ''
+  // A ten-year export is about 10 MB of text, so it is joined once, not on every change of the form.
+  const text = useMemo(() => (result ? result.parts.map((p) => p.text).join('\n') : ''), [result])
   const stale = result !== null && result.key !== key
   const copy = async () => {
     try {
@@ -169,10 +184,12 @@ export default function ExportPage() {
           </span>
         </div>
         {progress && (
-          <div className="export-progress small">
-            <progress value={progress.done} max={progress.total} /> {progress.label} ({w.of(progress.done + 1, progress.total)})
+          <div className="export-progress small" role="status">
+            <progress value={progress.done} max={progress.total} /> {progress.label} ({w.of(Math.min(progress.done + 1, progress.total), progress.total)})
+            {progress.where === 'workers' && <div className="muted export-progress-note">{w.workingInBackground}</div>}
           </div>
         )}
+        {cancelled && !progress && <div className="small muted" role="status">{w.cancelled}</div>}
         {error && <div className="error small">{error}</div>}
         <p className="small muted">
           {lang === 'th' ? (
