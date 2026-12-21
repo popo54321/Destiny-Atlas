@@ -104,32 +104,46 @@ function show(el: React.ReactNode, lang: 'en' | 'th', people = true) {
 const button = (text: string) => [...box.querySelectorAll('button')].find((b) => b.textContent?.trim() === text)!
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
+// The Calendar's month is a seven-column grid since ROADMAP J19 (src/pages/calendar/monthGrid.test.tsx
+// has the rest). J15's words for each day now open in the day panel; the best days stay under the grid.
 describe('Calendar: For you, in plain words', () => {
+  const cell = (n: number) => box.querySelectorAll<HTMLButtonElement>('.mg-day')[n - 1]
   it('opens on this month for the person, in English', () => {
     show(<CalendarPage />, 'en')
     expect(box.querySelector('.plan-month h3')!.textContent).toBe('Your month: December 2026')
-    expect(box.querySelectorAll('.plan-day')).toHaveLength(31)
-    expect(box.textContent).toContain('Open, begin')
-    expect(box.textContent).toContain('Brings: special skills')
-    expect(box.textContent).toContain('Clashes with you')
-    expect(box.textContent).toContain('Lucky way: North-east')
+    expect(box.querySelectorAll('.mg-day')).toHaveLength(31)
     expect(box.querySelector('.plan-best')!.textContent).toContain('Fri 4 December')
+    // 5 December clashes Po's birth day: a red corner on the day, and the words in its panel.
+    expect(cell(5).querySelector('.mg-clash')).not.toBeNull()
+    act(() => cell(5).click())
+    const sheet = box.querySelector('.mg-sheet')!
+    expect(sheet.textContent).toContain('Clashes with you')
+    act(() => button('Close').click())
+    act(() => cell(1).click())
+    expect(box.querySelector('.mg-sheet')!.textContent).toContain('Open, begin')
+    expect(box.querySelector('.mg-sheet')!.textContent).toContain('Lucky way: North-east')
+    act(() => button('Close').click())
+    act(() => cell(4).click())
+    expect(box.querySelector('.mg-sheet')!.textContent).toContain('Brings: new ideas')
+    act(() => button('Close').click())
     act(() => button('Next month ›').click())
     expect(box.querySelector('.plan-month h3')!.textContent).toBe('Your month: January 2027')
-    expect(box.querySelectorAll('.plan-day')).toHaveLength(31)
+    expect(box.querySelectorAll('.mg-day')).toHaveLength(31)
   })
 
   it('in Thai, and switches to the art calendars and back', () => {
     show(<CalendarPage />, 'th')
     expect(box.querySelector('.plan-month h3')!.textContent).toBe('เดือนนี้ของคุณ: ธันวาคม พ.ศ. 2569')
-    expect(box.textContent).toContain('เด่นเรื่อง: ความรู้เฉพาะ')
-    expect(box.textContent).toContain('ทิศดี: ตะวันออกเฉียงเหนือ')
+    act(() => cell(1).click())
+    expect(box.querySelector('.mg-sheet')!.textContent).toContain('ทิศดี: ตะวันออกเฉียงเหนือ')
+    expect(box.querySelector('.mg-sheet')!.textContent).toContain('เด่นเรื่อง')
+    act(() => button('ปิด').click())
     act(() => button('ปฏิทินแต่ละศาสตร์').click())
     expect(box.querySelector('.plan-month')).toBeNull()
     expect(box.querySelectorAll('.grid button.day').length).toBe(31)
     expect(localStorage.getItem('bazi.calendarView.v1')).toBe('arts')
     act(() => button('ของคุณ แบบอ่านง่าย').click())
-    expect(box.querySelectorAll('.plan-day')).toHaveLength(31)
+    expect(box.querySelectorAll('.mg-day')).toHaveLength(31)
   })
 
   it('asks for birth details when the person has no usable birth date', () => {
@@ -139,10 +153,10 @@ describe('Calendar: For you, in plain words', () => {
     expect(box.textContent).toContain('Enter your birth details on the Birth details tab to see your own month.')
   })
 
-  it('fills in the all-traditions badge once worked out', async () => {
+  it('fills in every day’s dot once worked out (all traditions together)', async () => {
     show(<CalendarPage />, 'en')
-    for (let k = 0; k < 400 && box.querySelectorAll('.plan-grade').length < 31; k++) await act(() => sleep(50))
-    expect(box.querySelectorAll('.plan-grade')).toHaveLength(31)
+    for (let k = 0; k < 400 && box.querySelectorAll('.mg-dot').length < 31; k++) await act(() => sleep(50))
+    expect(box.querySelectorAll('.mg-dot')).toHaveLength(31)
   }, 60000)
 })
 

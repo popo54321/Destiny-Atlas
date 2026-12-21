@@ -14,4 +14,18 @@ export interface CalendarPageWords {
   yourDayWhen: (when: string | number) => string
   yourDay: string
   close: string
+  /** The month grid (ROADMAP J19). */
+  datesFrom: string
+  monthIntro: (name: string, smallDate: string) => string
+  legend: string
+  dotsFrom: (art: string) => string
+  dotsAll: string
+  clashMark: string
+  legendClash: string
+  today: string
+  datesTitle: string
+  festivalsTitle: string
+  festivalUntil: (date: string) => string
+  festivalMore: string
+  noGood: string
 }
