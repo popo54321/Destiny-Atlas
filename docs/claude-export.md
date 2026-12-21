@@ -10,12 +10,12 @@ The "Copy for Claude" button puts one block of text on the clipboard, ready to p
 
 `BaziChartInput` in `src/arts/bazi/claude/types.ts`. The chart generator only supplies the four pillars (Chinese characters), birth details, and optional luck pillars and notes. Hidden stems, Ten Gods, element counts, current luck pillar and current year are derived in `src/arts/bazi/claude/derive.ts`.
 
-## Reuse for a Claude connector
+## Changing the schema
 
-`buildClaudePayload(chart)` returns the same `bazi-chart/v1` object including `derived`. A future connector (for example an MCP tool such as `get_bazi_chart`) can return that object unchanged, and `readingPrompt()` can be offered as its prompt. Rules for changing the schema: only add optional fields within v1; anything that renames or removes a field becomes `bazi-chart/v2`.
+Only add optional fields within v1; anything that renames or removes a field becomes `bazi-chart/v2`. `buildClaudePayload(chart)` returns the same `bazi-chart/v1` object, including `derived`. It was written with a possible Claude connector in mind (an MCP tool such as `get_bazi_chart`), but Po decided against a connector: everything runs in the browser.
 
-## Assumptions (to check)
+## How the derived parts are worked out
 
-- Current year pillar switches on 4 February (Li Chun really falls on 3–5 Feb).
-- Hidden-stem weighting 1 / 0.5 / 0.3 for the "including hidden stems" element count is one common convention; schools differ.
-- The current luck pillar is chosen by Gregorian year, not exact start date.
+- The current year pillar changes at the exact moment of 立春 (Start of Spring, 3–5 February), read in Beijing time (`yearPillarFor` in `derive.ts`; `docs/decisions.md`, decision 5).
+- The "including hidden stems" element count weights hidden stems 1 / 0.5 / 0.3 (main, middle, residual qi). This is one common convention, and schools differ. The app's own strength reading uses the 10-point scheme instead (`docs/decisions.md`, decision 4); the export keeps the old count so existing readers of `elementCounts` still work.
+- The current luck pillar is picked by its exact start date when every pillar has one, and by start year otherwise (`docs/decisions.md`, decision 6).

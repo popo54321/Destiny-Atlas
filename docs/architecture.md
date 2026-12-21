@@ -1,8 +1,15 @@
-# Step 12 review: how `src/` is built today, and a plan to rebuild it
+# Step 12 review (16 December 2026): how `src/` was built then, and the plan to rebuild it
 
 Reviewed 16 December 2026 at commit `2f572d5` (main, #65). Nothing in the repository was changed.
 
-Later note: fortune telling (the oracle arts, `OracleModule`, `ORACLES` and the `fortune` section below) was taken out of the app on Po's request on 16 December 2026. This plan still describes it as it was; see HANDOVER "Fortune telling removed". All counts come from `wc -l`, `grep` and a small import-graph script run over `src/` (331 `.ts`/`.tsx` files, 58,267 lines: 175 code files with 30,680 lines, 85 word and text tables with 21,186 lines, 70 test files with 6,401 lines; 28 CSS files with 1,247 lines).
+> **History.** This file is a record of the step 12 review and plan, kept to show why the code is laid out as it is. The rebuild it plans is done (#67 to #113 and PR 21, see HANDOVER "Rebuild plan (step 12)"), so the folders, files and counts below describe the code as it was on 16 December 2026, not as it is now. For how the app is built today, read HANDOVER "What is built" and its folder map. Plans in this file that were later dropped or changed:
+>
+> - **Fortune telling** (the oracle arts, `OracleModule`, `ORACLES` and the `fortune` section) was taken out on Po's request on 16 December 2026 (HANDOVER "Fortune telling removed").
+> - **Step 13's planned sections** (spellcraft, herbs, witchcraft, pagan traditions, local beliefs about magic) were never built. Herbs and remedies were started and scrapped on 17 December 2026, when Po asked for the app to be all about fortune and faith (สายมู). The sections built instead are Charms, Places to pray, Dream meanings, Festivals and offerings, Signs and everyday beliefs, Lucky names and numbers and Lucky home (HANDOVER "History").
+> - **The header row of tabs** (`TAB_ORDER` as the header order) was replaced by a bottom bar and, on a computer, a sidebar in J17 and J21 (21 December 2026). `TAB_ORDER` now orders only the home page's links.
+> - **The feng shui compass** is still to come, as job J9 on the ROADMAP job board.
+
+All counts come from `wc -l`, `grep` and a small import-graph script run over `src/` (331 `.ts`/`.tsx` files, 58,267 lines: 175 code files with 30,680 lines, 85 word and text tables with 21,186 lines, 70 test files with 6,401 lines; 28 CSS files with 1,247 lines).
 
 ---
 
@@ -332,7 +339,7 @@ src/
     today/ gooddays/ yearahead/ match/ export/ calendar/ readings/ learn/ home/
   sections/
     types.ts             SectionModule
-    registry.ts          SECTIONS = [charts, fortune]   (step 13 adds spellcraft, herbs, … here)
+    registry.ts          SECTIONS = [charts, fortune]   (step 13 adds spellcraft, herbs, … here; later dropped, see the note at the top)
     charts/index.ts      the chart arts, cultures and families, tabs: today, read, year, match, calendar, gooddays, export
     fortune/index.ts     the oracle arts, tab: fortune
   scripts/ (repo root)   calendar.ts imports core/ganzhi and arts/bazi/almanac
@@ -404,7 +411,7 @@ A fortune art uses a smaller `OracleModule`: `{ id, name: Tr, Page: Lazy<object>
 
 ```ts
 // sections/types.ts
-export type SectionId = 'charts' | 'fortune'          // step 13 adds 'spellcraft' | 'herbs' | 'witchcraft' | 'pagan' | 'folk' | 'fengshui'
+export type SectionId = 'charts' | 'fortune'          // step 13 adds 'spellcraft' | 'herbs' | 'witchcraft' | 'pagan' | 'folk' | 'fengshui' (later dropped, see the note at the top)
 export interface TabEntry {
   id: string                    // hash id, unchanged ('today', 'read', 'year', …)
   label: Tr
