@@ -2,7 +2,8 @@
 // has a tile on the home page and a page at its own address saying what it will
 // hold, but no header tab (header: false), so the header stays short on a phone.
 // When one is started it moves to a folder of its own, as HANDOVER "How to add a
-// section" says, and its tab id stays the same.
+// section" says, and its tab id stays the same. Dream meanings moved out on 17
+// December 2026 (J4).
 import { lazyPage } from '../../core/ui/lazyPage.ts'
 import { ATLAS_LOOK } from '../../systems/pageTheme.ts'
 import { PLANNED_WORDS as W } from '../../pages/planned/words.ts'
@@ -32,5 +33,5 @@ function planned(id: PlannedId, icon: string): SectionModule {
   }
 }
 
-/** In Po's order: dreams, signs, home. Festivals is a section of its own since J8, and lucky names and numbers since J6 (src/sections/names/). */
-export const PLANNED: readonly SectionModule[] = [planned('dreams', '💭'), planned('signs', '🦎'), planned('house', '🏠')]
+/** In Po's order: signs, home. Dream meanings (J4), festivals (J8) and lucky names and numbers (J6, src/sections/names/) are sections of their own. */
+export const PLANNED: readonly SectionModule[] = [planned('signs', '🦎'), planned('house', '🏠')]
