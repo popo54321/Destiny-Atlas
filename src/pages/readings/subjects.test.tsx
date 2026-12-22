@@ -105,6 +105,13 @@ describe('Readings by subject', () => {
     expect(answer()).toContain('see a doctor')
   })
 
+  it('says that the good-day search for love is for couples', () => {
+    show('en', { lens: 'art:thai', combine: false, chosen: true })
+    click('By subject')
+    click('For couples: find a good day to get engaged')
+    expect(peekGoodDaysAsk()!.purpose).toBe('engagement')
+  })
+
   it('sends Good days the subject’s purpose and leads to Year ahead', () => {
     show('en', { lens: 'art:thai', combine: false, chosen: true })
     click('By subject')

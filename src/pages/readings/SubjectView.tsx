@@ -84,7 +84,7 @@ export default function SubjectView({ chart, person, arts: given, name, personId
           {w.page.year}
         </a>
         <a className="btn secondary" href="#gooddays" onClick={() => askGoodDays({ purpose: purpose.id, from, days: 30 })}>
-          {w.page.days(pick(purpose, lang))}
+          {subject === 'love' ? w.page.loveDays : w.page.days(pick(purpose, lang))}
         </a>
       </p>
       {subject === 'health' && <p className="small subject-doctor">{w.page.doctor}</p>}

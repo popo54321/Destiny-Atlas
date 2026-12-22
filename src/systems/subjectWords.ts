@@ -12,10 +12,13 @@ const PART: Record<SubjectId, string> = { love: 'love and partnership', work: 'w
 const rate = (part: string, e: Ease) =>
   e === 'easy' ? `This chart gives good support to ${part}.` : e === 'care' ? `This chart asks for care and time with ${part}.` : `This chart is even on ${part}: what you put in is what you get back.`
 const pillar = (who: string, e: Ease, theme: string) =>
-  `The part of the chart for ${who} ${e === 'easy' ? 'backs you up' : e === 'care' ? 'asks a lot of you' : 'is neither easy nor hard'}. Its theme is ${theme}.`
+  e === 'mixed'
+    ? `The part of the chart for ${who} is neither easy nor hard. Its theme is ${theme}.`
+    : `The part of the chart for ${who} ${e === 'easy' ? 'backs you up' : 'asks a lot of you'} when it comes to ${theme}.`
 
 const EN: SubjectWords = {
   name: NAME,
+  sentence: (t) => `${t.charAt(0).toUpperCase()}${t.slice(1)}.`,
   head: {
     love: { easy: 'Love tends to come easily to you.', mixed: 'Love has easy sides and hard sides for you.', care: 'Love needs time and care from you.', split: 'The arts disagree about love. Some say it comes easily, others say it needs care.' },
     work: { easy: 'Work tends to go well for you.', mixed: 'Work has easy sides and hard sides for you.', care: 'Work goes well for you when you are patient.', split: 'The arts disagree about work. Some say it goes well, others say it needs patience.' },
@@ -33,7 +36,7 @@ const EN: SubjectWords = {
   ease: { easy: 'Goes well', mixed: 'Easy and hard sides', care: 'Needs care' },
   house: (s, e) => rate(PART[s], e),
   planet: (s, e) => rate(PART[s], e),
-  tied: (area) => `It is tied to ${area}, so the two rise and fall together.`,
+  tied: (area) => `It is tied to ${area}, so the two go hand in hand.`,
   sits: (label, gift) => `Your ${label} has a say in it too, and at its best brings ${gift}.`,
   lean: (gift) => `Lean on ${gift}.`,
   watch: (risk) => `Watch out for ${risk}.`,
@@ -110,6 +113,7 @@ const EN: SubjectWords = {
     working: 'Working out your months…',
     year: 'Open Year ahead',
     days: (p) => `Find a good day: ${p.toLowerCase()}`,
+    loveDays: 'For couples: find a good day to get engaged',
     doctor: 'This is tradition, and it cannot tell you if you are ill. If something feels wrong, see a doctor.',
   },
 }

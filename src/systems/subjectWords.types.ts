@@ -5,6 +5,8 @@ export type HeadKey = Ease | 'split'
 
 export interface SubjectWords {
   name: Record<SubjectId, string>
+  /** An art's phrase as a full sentence. */
+  sentence: (t: string) => string
   /** The combined answer for a subject. */
   head: Record<SubjectId, Record<HeadKey, string>>
   /** One thing to do, for the combined answer. */
@@ -74,6 +76,8 @@ export interface SubjectWords {
     working: string
     year: string
     days: (purpose: string) => string
+    /** Love's search suits couples only, so the link says so. */
+    loveDays: string
     doctor: string
   }
 }

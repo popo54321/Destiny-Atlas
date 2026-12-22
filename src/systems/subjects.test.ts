@@ -5,6 +5,7 @@ import { yearAhead } from '../yearahead/yearAhead.ts'
 import type { ArtId } from '../arts/ids.ts'
 import { purposeById } from '../calendar/purposes.ts'
 import { combineSubject, subjectHead, subjectMonths, subjectReader, SUBJECT_PURPOSE, SUBJECTS, type ArtSaid, type SubjectReading } from './subjects.ts'
+import { settle, together } from './subjectTone.ts'
 import { SUBJECT_WORDS } from './subjectWords.ts'
 
 const ALL: ArtId[] = ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju', 'thai', 'vedic', 'western', 'numerology']
@@ -57,6 +58,14 @@ describe('readings by subject', () => {
     expect(silent('noTime', 'love')).toEqual([{ art: 'ziwei', needsTime: true }])
     expect(silent('noTime', 'money')).toContainEqual({ art: 'western', needsTime: true })
     expect(silent('noTime', 'money')).toContainEqual({ art: 'ninestar', needsTime: false })
+  })
+
+  it('marks a subject with two sides as both, and says the mark when no sentence does', () => {
+    const lead = (e: string) => `lead ${e}`
+    expect(settle('easy', [{ t: 'a', tone: 'care' }], lead)).toEqual({ ease: 'mixed', say: ['a'] })
+    expect(settle('care', [{ t: 'a', tone: 'both' }], lead).ease).toBe('mixed')
+    expect(settle('easy', [{ t: 'a' }, { t: 'a' }, { t: 'b' }, { t: 'c' }], lead)).toEqual({ ease: 'easy', say: ['lead easy', 'a', 'b'] })
+    expect([together(['easy', 'care']), together(['easy', 'mixed']), together(['care'])]).toEqual(['mixed', 'easy', 'care'])
   })
 
   it('reads only the arts asked for', () => {
