@@ -28,8 +28,8 @@ export function dayAdvice(grade: Grade, purpose: Tr, today = true, goodTimes = t
       }
     case 'Avoid':
       return {
-        en: `Not a good day for “${en}”. Put it off if you can.`,
-        th: `${w.th}ไม่เหมาะกับ “${th}” ถ้าเลื่อนได้ควรเลื่อน`,
+        en: `Not a good day for “${en}”. Put it off if you can. Everyday things are still fine.`,
+        th: `${w.th}ไม่เหมาะกับ “${th}” ถ้าเลื่อนได้ควรเลื่อน ส่วนเรื่องทั่วไปยังทำได้ตามปกติ`,
       }
   }
 }

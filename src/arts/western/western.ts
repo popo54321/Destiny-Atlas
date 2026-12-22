@@ -220,6 +220,28 @@ export function solarReturn(natal: WesternChart, year: number): Date {
   return new Date(bisect(near - span, near + span, (x) => norm(pointLon('Sun', new Date(x)) - target + 180) >= 180))
 }
 
+/** The moments between two times when a transit is exact (up to three in a year, as the planet turns back and forth). */
+export function exactTransits(natal: WesternChart, hit: Pick<Aspect, 'a' | 'b' | 'name'>, from: number, to: number): Date[] {
+  const target = hit.b === 'Ascendant' ? natal.asc?.lon : hit.b === 'Midheaven' ? natal.mc?.lon : natal.planets.find((p) => p.key === hit.b)?.lon
+  if (target == null) return []
+  const angle = ASPECTS.find((x) => x.name === hit.name)!.angle
+  const body = hit.a as Point
+  const out: number[] = []
+  const step = 5 * 86400000
+  // How far past the exact spot the planet is; the angle is met on either side of the birth point.
+  for (const side of angle === 0 || angle === 180 ? [angle] : [angle, -angle]) {
+    const off = (t: number) => norm(pointLon(body, new Date(t)) - target - side + 180) - 180
+    let prev = off(from)
+    for (let t = from; t < to; t += step) {
+      const end = Math.min(t + step, to)
+      const cur = off(end)
+      if (Math.sign(cur) !== Math.sign(prev) && Math.abs(cur - prev) < 20) out.push(bisect(t, end, (x) => off(x) >= 0))
+      prev = cur
+    }
+  }
+  return out.sort((a, b) => a - b).map((t) => new Date(t))
+}
+
 /** The Moon's sign or, with no birth time on a day it changed sign, the two it may be. */
 export function moonSigns(c: WesternChart): Sign[] {
   if (!c.moonRange || c.moonRange.from.sign === c.moonRange.to.sign) return [c.planets[1].sign]

@@ -62,30 +62,40 @@ export function daeunOf(base: ChartResult, simple: SimplePillar[], yong: Yongsin
   }
 }
 
+/** What an outside pillar (a year's 세운 or a month's 월운) is to the person. */
+type OutsidePillar = Pick<SeunYear, 'stem' | 'branch' | 'stemGod' | 'branchGod' | 'verdict' | 'relations' | 'links'>
+
+/** One outside pillar against the chart: its 십성, its clashes and combinations, and the verdict by 용신 and 희신. */
+export function pillarMeets(c: SajuChart, stem: Stem, branch: Branch): OutsidePillar {
+  const simple: SimplePillar[] = c.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
+  const pseudo = { ...c.base.analysis.strength, favourable: [c.yongsin.yongsin, c.yongsin.huisin], unfavourable: [c.yongsin.gisin, c.yongsin.gusin] }
+  const a = assessPillar(stem, branch, simple, pseudo)
+  return {
+    stem,
+    branch,
+    stemGod: tenGod(c.dm, stem),
+    branchGod: tenGod(c.dm, mainQi(branch)),
+    verdict: sajuVerdict(a.score, stem, branch, c.yongsin),
+    relations: flowRelations(branch, a.relations, simple),
+    links: flowLinks(branch, a.relations, simple),
+  }
+}
+
 /** 세운 (歲運): how a calendar year's pillar meets the chart. Years turn at 입춘 in saju. */
 export function seun(c: SajuChart, from: number, count: number): SeunYear[] {
-  const simple: SimplePillar[] = c.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
   const y0 = c.base.input.date.year
   const yearB = c.pillars.find((p) => p.key === 'year')!.branch
   const dayB = c.pillars.find((p) => p.key === 'day')!.branch
-  const pseudo = { ...c.base.analysis.strength, favourable: [c.yongsin.yongsin, c.yongsin.huisin], unfavourable: [c.yongsin.gisin, c.yongsin.gusin] }
   const out: SeunYear[] = []
   for (let y = from; y < from + count; y++) {
     const { stem, branch } = yearGanZhi(y)
-    const a = assessPillar(stem, branch, simple, pseudo)
     out.push({
+      ...pillarMeets(c, stem, branch),
       year: y,
-      stem,
-      branch,
-      stemGod: tenGod(c.dm, stem),
-      branchGod: tenGod(c.dm, mainQi(branch)),
       stage: lifeStage(c.dm, branch),
       byYear: shinsal12(yearB, branch),
       byDay: shinsal12(dayB, branch),
       samjae: samjaeOf(yearB, branch),
-      verdict: sajuVerdict(a.score, stem, branch, c.yongsin),
-      relations: flowRelations(branch, a.relations, simple),
-      links: flowLinks(branch, a.relations, simple),
       ageKorean: y - y0 + 1,
     })
   }

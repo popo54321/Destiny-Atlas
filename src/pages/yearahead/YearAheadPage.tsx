@@ -208,9 +208,9 @@ function Silent({ arts, timeKnown, lang }: { arts: ArtId[]; timeKnown: boolean; 
       <ul>
         {arts.map((a) => (
           <li key={a}>
-            {needsTime(a) ? p.why.needsTime(name(a)) : a === 'flyingstars' ? p.why.fengshui : a === 'saju' ? p.why.saju : p.why.other(name(a))}{' '}
-            <a className="ya-link-in" href={needsTime(a) ? '#people' : a === 'flyingstars' ? '#house' : '#read'}>
-              {needsTime(a) ? p.enterBirthDetails : a === 'flyingstars' ? p.toLuckyHome : p.toReading}
+            {needsTime(a) ? p.why.needsTime(name(a)) : p.why.other(name(a))}{' '}
+            <a className="ya-link-in" href={needsTime(a) ? '#people' : '#read'}>
+              {needsTime(a) ? p.enterBirthDetails : p.toReading}
             </a>
           </li>
         ))}
@@ -225,7 +225,7 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
   const p = pick(W, lang)
   const [todayKey] = useState(todayInBangkok)
   const lens = useLens()
-  /** Some month has a mark. Thai astrology and numerology name each month's theme without rating it. */
+  /** Some month has a mark. Numerology and feng shui say what each month is about without rating it. */
   const rated = ya.months.some((m) => m.tone !== 'neutral')
   const next = ya.events.find((e) => Date.UTC(e.date.year, e.date.month - 1, e.date.day) >= todayKey)
   return (
@@ -353,7 +353,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   const allArts = everyArt.filter(lens.has)
   const outKey = [...hidden, ...everyArt.filter((a) => !lens.has(a))].join(',')
   const ya = useMemo(() => (full ? filterYear(full, outKey ? (outKey.split(',') as ArtId[]) : []) : null), [full, outKey])
-  /** Chosen arts with no months to show, and why (ROADMAP J22; J36 gives them months). */
+  /** Chosen arts with no months to show, and why (ROADMAP J22): with J36 every art has months, so this is a missing birth time. */
   const silent = lens.arts.filter((a) => !hidden.includes(a) && !full?.months.some((m) => m.arts.some((x) => x.art === a)))
   const hasMonths = !!ya?.months.some((m) => m.arts.length)
   const shownArts = allArts.filter((a) => !hidden.includes(a))
@@ -481,7 +481,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
           ))}
           {lens.has('flyingstars') && (
             <li>
-              <b>{pick(W).fengShui}</b> {pick(W).isLeftOutIts}
+              <b>{pick(W).fengShui}</b> {pick(W).fengShuiParts}
             </li>
           )}
           {lens.has('ziwei') && !person.timeKnown && (
@@ -489,7 +489,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
               <b>{pick(W).ziWei}</b> {pick(W).isLeftOutBecause}
             </li>
           )}
-          {(lens.has('numerology') || lens.has('thai')) && <li>{pick(W).numerologyAndThaiSay}</li>}
+          {(lens.has('numerology') || lens.has('flyingstars')) && <li>{pick(W).notRatedArts}</li>}
         </ul>
       </details>
     </div>

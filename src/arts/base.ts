@@ -24,7 +24,7 @@ export const ORDER = {
   /** Culture by culture: the groups, the themes, Compatibility and Export. */
   culture: ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju', 'thai', 'vedic', 'western', 'numerology'],
   /** Year ahead: the months' arts and the turning dates. */
-  yearAhead: ['bazi', 'vedic', 'western', 'ninestar', 'ziwei', 'numerology', 'saju', 'thai'],
+  yearAhead: ['bazi', 'vedic', 'western', 'ninestar', 'ziwei', 'numerology', 'saju', 'thai', 'flyingstars'],
   /** Lucky colours and numbers. */
   lucky: ['thai', 'bazi', 'vedic', 'western', 'ninestar', 'numerology'],
   /** About the arts. */
