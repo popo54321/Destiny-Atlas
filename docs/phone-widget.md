@@ -1,5 +1,7 @@
 # A Holy Moo widget: what it would take
 
+**Decided by Po, 22 December 2026:** no registration with Google or Apple, and no app store. The parts below on registering and on the stores are kept only as background.
+
 Written 22 December 2026 for J96. This is a finding, and nothing here has been built. A widget is a small card on the phone's home screen that shows today's luck without opening the app.
 
 **In short.** An Android widget can be built from what the app already has: no server, no account and nothing sent anywhere. Everyone would have to install a new APK once. An iPhone widget needs a real iPhone app in the App Store, so it can't be done with the web app Holy Moo has now.
