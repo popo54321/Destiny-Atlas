@@ -12,6 +12,10 @@ import { patternKey } from './pattern.ts'
 import { meetPillar, meetYear, nextGoodYear, yearGanZhi, type FlowAssessment } from './flow.ts'
 import { stretchNow } from './luckNow.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
+import { peopleOf } from './people.ts'
+import { PEOPLE_WORDS } from './peopleWords.ts'
+import { isAdult, whenAll } from './when.ts'
+import { WHEN_WORDS } from './whenWords.ts'
 import { BAZI_WORDS, type BaziWords, type FlowNoteFacts, type LoveStep, type PatternFacts, type RelFacts, type StrengthFacts, type WayPicked } from './words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 
@@ -282,26 +286,42 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
     ],
   })
 
-  // 8. Family and life stages
-  const supportive = chart.pillars.filter((p) => s.favourable.includes(p.stemElement)).map((p) => p.key)
-  const demanding = chart.pillars.filter((p) => s.unfavourable.includes(p.stemElement)).map((p) => p.key)
+  // 8. The people in the chart, and life's stages
+  const people = peopleOf(chart, today)
+  const pw = pick(PEOPLE_WORDS, lang)
+  const quiet = people.filter((p) => p.tone === 'none').map((p) => p.key)
+  // The day pillar is the person and the partner, who has a line of their own, so it is no stage of life here.
+  const stages = chart.pillars.filter((p) => p.key !== 'day')
+  const supportive = stages.filter((p) => s.favourable.includes(p.stemElement)).map((p) => p.key)
+  const demanding = stages.filter((p) => s.unfavourable.includes(p.stemElement)).map((p) => p.key)
   sections.push({
     id: 'family',
     title: w.family.title,
     native: '六親 · 宮位',
-    paragraphs: [w.family.intro],
-    bullets: chart.pillars.map((p) =>
-      w.family.bullet({
-        key: p.key,
-        stem: p.stem,
-        branch: p.branch,
-        god: p.stemTenGod ?? p.hidden[0].tenGod,
-        fromBranch: !p.stemTenGod,
-        tone: s.favourable.includes(p.stemElement) ? 'supportive' : s.unfavourable.includes(p.stemElement) ? 'demanding' : 'neutral',
-      }),
-    ),
+    paragraphs: [pw.how, w.family.intro],
+    bullets: [
+      ...people.map((p) => pw.line(p, { god: w.god, element: w.element, pillar: w.pillarCap })),
+      ...chart.pillars.map((p) =>
+        w.family.bullet({
+          key: p.key,
+          stem: p.stem,
+          branch: p.branch,
+          god: p.stemTenGod ?? p.hidden[0].tenGod,
+          fromBranch: !p.stemTenGod,
+          tone: s.favourable.includes(p.stemElement) ? 'supportive' : s.unfavourable.includes(p.stemElement) ? 'demanding' : 'neutral',
+        }),
+      ),
+    ],
     plainTitle: w.family.plainTitle,
-    plain: [w.family.plainSplit(chart.pillars.map((p) => p.key)), w.family.plainSupportive(supportive), w.family.plainDemanding(demanding)],
+    plain: [w.family.plainSupportive(supportive), w.family.plainDemanding(demanding)],
+    rows: [
+      ...people.flatMap((p) => {
+        const brings = pw.brings(p)
+        return brings ? [{ head: pw.head[p.key], text: `${brings} ${pw.tip(p)}` }] : []
+      }),
+      ...(quiet.length ? [{ head: pw.quietHead, text: pw.quiet(quiet) }] : []),
+    ],
+    note: pw.note,
   })
 
   // 9. Stars
@@ -407,6 +427,22 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
       const tip = i === 2 && nextGood ? w.years.nextGood(nextGood) : x.f.repeats ? w.years.repeats : x.f.turns ? w.years.turns : t.tip
       return w.years.plain({ y: x.y, turns: x.turns, verdict: x.f.verdict, themes: t.themes, tip })
     }),
+  })
+
+  // When love, money, work, study and a move come up
+  const ww = pick(WHEN_WORDS, lang)
+  const adult = isAdult(chart, today)
+  const windows = whenAll(chart, today)
+  sections.push({
+    id: 'when',
+    title: adult ? ww.title : ww.young,
+    native: '應期',
+    paragraphs: [ww.how],
+    bullets: windows.map((x) => ww.line(x, (y) => w.verdict[y.verdict])),
+    plainTitle: adult ? ww.plainTitle : ww.young,
+    plain: [adult ? ww.intro : ww.introYoung],
+    rows: windows.map((x) => ({ head: ww.head[x.subject], text: ww.row(x) })),
+    note: ww.note,
   })
 
   // 13. Practical advice

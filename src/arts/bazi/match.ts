@@ -2,6 +2,8 @@
 // each brings and the day and year branches. The branch relations Bazi and Korean Saju share are in
 // src/match/branches.ts.
 import { STEM_CLASH, STEM_COMBINE, pairKey, tenGod, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { charmed, coupleNow } from './couple.ts'
+import { COUPLE_WORDS } from './coupleWords.ts'
 import { weightedPoints } from './strength.ts'
 import { tr, pick, type Lang } from '../../i18n/lang.ts'
 import { baziMatchNames } from './matchNames.ts'
@@ -69,7 +71,7 @@ function elementSupply(me: MatchPerson, other: MatchPerson, need: { good: Elemen
   return null
 }
 
-export function baziMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang: Lang = 'en'): ArtMatch {
+export function baziMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang: Lang = 'en', today: Date = new Date()): ArtMatch {
   const w = pick(MATCH_WORDS, lang)
   const pw = pick(MATCH_PLAIN, lang)
   const pts: (MatchPoint | null)[] = []
@@ -89,7 +91,10 @@ export function baziMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang
   if (dk === 'none') pts.push(say(note(w.dayBranches(a.dayBranch, b.dayBranch, love, w.branch[dk])), pw.dayBranch(love, dk), pw.dayTerm(a.dayBranch, b.dayBranch, love, dk)))
   const yk = branchRelation(a.yearBranch, b.yearBranch)
   pts.push(tag(branchPoint(yk, w.yearAnimals(w.animal(a.yearBranch), w.animal(b.yearBranch), w.branch[yk]), 0.5, pw.yearAnimals(animalOf(a.yearBranch, lang), animalOf(b.yearBranch, lang), yk), pw.yearTerm(a.yearBranch, b.yearBranch, yk)), ['family']))
+  const cw = COUPLE_WORDS[lang]
+  if (love && (charmed(a, b) || charmed(b, a))) pts.push(say(note(cw.charmText), cw.charm, cw.charmTerm))
   const points = pts.filter((p): p is MatchPoint => !!p)
   if (!points.length) points.push(say(note(w.baziNone), w.baziNone))
-  return finish({ art: 'bazi', name: tr(baziMatchNames.name, lang), native: '合婚', method: tr(baziMatchNames.method, lang), points, purpose }, w)
+  const now = love ? coupleNow(a, b, today, lang) : undefined
+  return { ...finish({ art: 'bazi', name: tr(baziMatchNames.name, lang), native: '合婚', method: tr(baziMatchNames.method, lang), points, purpose }, w), ...(now ? { now } : {}) }
 }

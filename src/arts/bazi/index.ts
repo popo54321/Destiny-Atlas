@@ -10,6 +10,7 @@ import { bazi as articleEn } from './article.ts'
 import { bazi as articleTh } from './article.th.ts'
 import { baziBase } from './base.ts'
 import { wealthDirection } from './direction.ts'
+import { baziDaily } from './daily.ts'
 import { baziExport } from './export.ts'
 import { chineseDay } from './goodDays.ts'
 import { baziDay, baziPerson } from './lucky.ts'
@@ -21,8 +22,9 @@ export const bazi: ArtModule = {
   ...baziBase,
   info: { en: systemInfo('bazi'), th: SYSTEMS_TH.bazi },
   goodDays: chineseDay,
+  daily: baziDaily,
   goodDaysMethod: baziMethod,
-  match: { names: baziMatchNames, read: (a, b, purpose, { lang }) => baziMatch(a, b, purpose, lang), skip: 'unread' },
+  match: { names: baziMatchNames, read: (a, b, purpose, { today, lang }) => baziMatch(a, b, purpose, lang, today), skip: 'unread' },
   export: baziExport,
   exportSize: { perDay: 330, profile: 2400, msPerDay: 2.2 },
   lucky: { person: baziPerson, day: baziDay },

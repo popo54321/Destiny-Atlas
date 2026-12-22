@@ -251,18 +251,17 @@ export const EN: BaziWords = {
     plainNote: 'This is tradition, not medical advice. Steady habits and regular check-ups matter most.',
   },
   family: {
-    title: 'Family and the stages of life',
-    plainTitle: 'Family and the stages of life',
+    title: 'The people in your life, and its stages',
+    plainTitle: 'Your family and the stages of life',
     intro: 'Each pillar stands for a part of life. The Ten God on each pillar colours that area.',
     life: PILLAR_LIFE,
     bullet: (o) => {
       const short = TEN_GOD_THEME[o.god].short
       return `${o.key[0].toUpperCase() + o.key.slice(1)} pillar ${o.stem}${o.branch}, ${PILLAR_LIFE[o.key]}: ${god(o.god)}${o.fromBranch ? ' (from the branch)' : ''}, ${{ supportive: 'good', demanding: 'needs care', neutral: 'neutral' }[o.tone]}. ${short[0].toUpperCase() + short.slice(1)} mark this area.`
     },
-    plainSplit: (areas) => `Your reading splits life into ${areas.length} parts: ${list(areas.map((k) => AREA_PLAIN[k]))}.`,
-    plainSupportive: (areas) => (areas.length ? `The most supportive: ${list(areas.map((k) => AREA_PLAIN[k]))}.` : 'None of these parts is a free ride, but steady effort pays off in each.'),
+    plainSupportive: (areas) => (areas.length ? `The parts of life that help you most: ${list(areas.map((k) => AREA_PLAIN[k]))}.` : 'No part of life is a free ride, but steady effort pays off in each.'),
     plainDemanding: (areas) =>
-      areas.length ? `${cap(list(areas.map((k) => AREA_PLAIN[k])))} ${areas.length > 1 ? 'ask' : 'asks'} more of you, and that is where you grow most.` : 'None of them is especially hard going.',
+      areas.length ? `${cap(list(areas.map((k) => AREA_PLAIN[k])))} ${areas.length > 1 ? 'ask' : 'asks'} more of you, and that is where you grow most.` : 'No part of life is especially hard going.',
   },
   stars: {
     title: 'Symbolic stars',

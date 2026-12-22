@@ -238,6 +238,43 @@ export const SMALL_ARTS: readonly SmallArt[] = [
     needs: [],
     load: () => import('../../pages/small/VainakhWeek.tsx').then((m) => m.VainakhWeek),
   },
+  // Four old arts rebuilt from their books (J109, docs/world-2026/arts/), each with its own rules file.
+  {
+    id: 'egypt-days',
+    origin: 'ancient-egyptian',
+    name: { en: 'The ancient Egyptian book of days', th: 'ตำราวันดีของอียิปต์โบราณ' },
+    note: { en: 'Is today good in the morning, at midday and in the evening?', th: 'วันนี้ช่วงไหนดี เช้า กลางวัน หรือเย็น' },
+    answers: 'today',
+    needs: [],
+    load: () => import('../../pages/small/EgyptDays.tsx').then((m) => m.EgyptDays),
+  },
+  {
+    id: 'aztec-day',
+    origin: 'nahua',
+    name: { en: 'Your day in the Aztec day count', th: 'วันเกิดตามการนับวันของชาวแอซเท็ก' },
+    note: { en: 'Was it a lucky day, and which day did families wait for?', th: 'เกิดในวันดีไหม และพ่อแม่สมัยนั้นรอวันไหน' },
+    answers: 'birth',
+    needs: ['date'],
+    load: () => import('../../pages/small/AztecDay.tsx').then((m) => m.AztecDay),
+  },
+  {
+    id: 'babylon-days',
+    origin: 'ancient-mesopotamian',
+    name: { en: 'Babylonian lucky days', th: 'วันดีของชาวบาบิโลน' },
+    note: { en: 'Is today on the list, and what does the month suit?', th: 'วันนี้อยู่ในรายชื่อไหม และเดือนนี้เหมาะกับงานอะไร' },
+    answers: 'today',
+    needs: [],
+    load: () => import('../../pages/small/BabylonDays.tsx').then((m) => m.BabylonDays),
+  },
+  {
+    id: 'eight-stars',
+    origin: 'turkic',
+    name: { en: 'The Eight Stars', th: 'ดาวแปดดวงของชาวเติร์ก' },
+    note: { en: 'Which way not to set out today', th: 'วันนี้ไม่ควรออกเดินทางไปทิศไหน' },
+    answers: 'today',
+    needs: [],
+    load: () => import('../../pages/small/EightStars.tsx').then((m) => m.EightStars),
+  },
 ]
 
 /** The small arts that answer one question. */

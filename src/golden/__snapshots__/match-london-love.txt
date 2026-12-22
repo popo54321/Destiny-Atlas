@@ -9,6 +9,207 @@
       "method": "day masters, the useful elements each brings the other, and the day and year branches",
       "name": "Bazi",
       "native": "合婚",
+      "now": {
+        "basis": "A year runs from about 4 February to the next, and is read with the ten years each of you is in. Which years to call good is worked out by this app’s own points.",
+        "first": "Each year is read in both birth charts. Use the good ones for big plans. None of it is a promise, and the score above doesn’t change.",
+        "parts": [
+          {
+            "head": "Good for both",
+            "lines": [
+              "2035: a good year to marry, buy a home or start something together.",
+              "You needn’t wait: 2031 is easy enough for both, and a well chosen day helps too."
+            ]
+          },
+          {
+            "head": "Love comes up for both",
+            "lines": [
+              "2031 and 2034: make time for a trip or a big step together."
+            ]
+          },
+          {
+            "head": "Go easy together",
+            "lines": [
+              "2029 asks care of you both. Leave big loans until 2031, which is lighter."
+            ]
+          },
+          {
+            "head": "If you are choosing a wedding date",
+            "lines": [
+              "London 1987, born in the year of the Rabbit: month 1 (23 Jan 2031 to 20 Feb 2031), or month 7 (18 Aug 2031 to 16 Sep 2031).",
+              "These months are a Chinese family custom. The Qing court’s own scholars called it baseless, so don’t let it stop you.",
+              "The button “Find a wedding day for both of you” on this page checks each day and hour against both charts."
+            ]
+          }
+        ],
+        "table": {
+          "head": [
+            "Year",
+            "Po",
+            "London 1987"
+          ],
+          "rows": [
+            {
+              "marks": [
+                {
+                  "text": "needs care",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2027"
+            },
+            {
+              "marks": [
+                {
+                  "text": "needs care",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2028"
+            },
+            {
+              "marks": [
+                {
+                  "text": "needs care",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "needs care",
+                  "tone": "challenging"
+                }
+              ],
+              "year": "2029"
+            },
+            {
+              "marks": [
+                {
+                  "text": "needs care",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2030"
+            },
+            {
+              "marks": [
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                },
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2031"
+            },
+            {
+              "marks": [
+                {
+                  "text": "good",
+                  "tone": "favourable"
+                },
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2032"
+            },
+            {
+              "marks": [
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                },
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2033"
+            },
+            {
+              "marks": [
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                },
+                {
+                  "text": "good",
+                  "tone": "favourable"
+                }
+              ],
+              "year": "2034"
+            },
+            {
+              "marks": [
+                {
+                  "text": "good",
+                  "tone": "favourable"
+                },
+                {
+                  "text": "good",
+                  "tone": "favourable"
+                }
+              ],
+              "year": "2035"
+            },
+            {
+              "marks": [
+                {
+                  "text": "needs care",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2036"
+            },
+            {
+              "marks": [
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                },
+                {
+                  "text": "good",
+                  "tone": "favourable"
+                }
+              ],
+              "year": "2037"
+            },
+            {
+              "marks": [
+                {
+                  "text": "needs care",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "mixed",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2038"
+            }
+          ],
+          "title": "See all twelve years"
+        },
+        "term": "流年 · 大運",
+        "title": "The next twelve years for the two of you"
+      },
       "points": [
         {
           "about": [
@@ -78,6 +279,13 @@
           "text": "Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.",
           "tone": "good",
           "weight": 6
+        },
+        {
+          "plain": "You may have noticed each other quickly.",
+          "term": "One’s birth day or year is the other’s Peach Blossom (桃花).",
+          "text": "Peach Blossom 桃花 across the two charts: a quick attraction. It adds no points.",
+          "tone": "note",
+          "weight": 0
         }
       ],
       "score": 62,
@@ -867,6 +1075,14 @@ Bazi 合婚: A good match (good, 62 of 100). Compared: day masters, the useful e
 - − Po's chart is rich in Earth 土, which London 1987's chart already has too much of: London 1987 can feel crowded or drained.
 - · Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.
 - + Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.
+- · Peach Blossom 桃花 across the two charts: a quick attraction. It adds no points.
+- Each year is read in both birth charts. Use the good ones for big plans. None of it is a promise, and the score above doesn’t change.
+- Good for both: 2035: a good year to marry, buy a home or start something together. You needn’t wait: 2031 is easy enough for both, and a well chosen day helps too.
+- Love comes up for both: 2031 and 2034: make time for a trip or a big step together.
+- Go easy together: 2029 asks care of you both. Leave big loans until 2031, which is lighter.
+- If you are choosing a wedding date: London 1987, born in the year of the Rabbit: month 1 (23 Jan 2031 to 20 Feb 2031), or month 7 (18 Aug 2031 to 16 Sep 2031). These months are a Chinese family custom. The Qing court’s own scholars called it baseless, so don’t let it stop you. The button “Find a wedding day for both of you” on this page checks each day and hour against both charts.
+- Year by year (Po / London 1987): 2027 needs care / mixed; 2028 needs care / mixed; 2029 needs care / needs care; 2030 needs care / mixed; 2031 mixed / mixed; 2032 good / mixed; 2033 mixed / mixed; 2034 mixed / good; 2035 good / good; 2036 needs care / mixed; 2037 mixed / good; 2038 needs care / mixed.
+- A year runs from about 4 February to the next, and is read with the ten years each of you is in. Which years to call good is worked out by this app’s own points.
 
 Zi Wei 合盤: Some ease, some effort (mixed, 57 of 100). Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.
 - + London 1987's birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po's 交友 palace (friends).
@@ -951,6 +1167,207 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
       "method": "ธาตุประจำตัว ธาตุที่แต่ละคนเติมให้อีกฝ่าย และกิ่งวันกับกิ่งปี",
       "name": "ดวงจีน",
       "native": "合婚",
+      "now": {
+        "basis": "ปีเริ่มราววันที่ 4 กุมภาพันธ์ และดูพร้อมช่วงสิบปีที่แต่ละคนอยู่ ปีไหนนับว่าดี แอปคิดจากคะแนนที่กำหนดเอง",
+        "first": "ดูแต่ละปีจากดวงของทั้งสองคน ปีที่ดีเก็บไว้ทำเรื่องใหญ่ แต่ไม่ได้รับรองว่าจะเกิดขึ้น และคะแนนข้างบนยังเหมือนเดิม",
+        "parts": [
+          {
+            "head": "ปีที่ดีกับทั้งคู่",
+            "lines": [
+              "ปี 2578 เหมาะจะแต่งงาน ซื้อบ้าน หรือเริ่มอะไรด้วยกัน",
+              "ไม่จำเป็นต้องรอ ปี 2574 ก็ราบรื่นกับทั้งคู่ และเลือกวันดีช่วยได้อีกทาง"
+            ]
+          },
+          {
+            "head": "ปีที่ความรักเด่นทั้งคู่",
+            "lines": [
+              "ปี 2574 และ 2577 หาเวลาไปเที่ยวหรือทำเรื่องใหญ่ด้วยกัน"
+            ]
+          },
+          {
+            "head": "ปีที่ควรค่อยๆ ไปด้วยกัน",
+            "lines": [
+              "ปี 2572 ต้องระวังทั้งคู่ เรื่องกู้เงินก้อนใหญ่รอถึงปี 2574 ซึ่งเบากว่า"
+            ]
+          },
+          {
+            "head": "ถ้ากำลังเลือกวันแต่งงาน",
+            "lines": [
+              "London 1987 เกิดปีเถาะ: เดือน 1 (23 ม.ค. 2574 ถึง 20 ก.พ. 2574) หรือ เดือน 7 (18 ส.ค. 2574 ถึง 16 ก.ย. 2574)",
+              "เดือนเหล่านี้เป็นธรรมเนียมของครอบครัวจีน นักปราชญ์ในราชสำนักชิงเองก็บอกว่าไม่มีที่มา ถ้าไม่ตรงก็แต่งได้",
+              "ปุ่ม \"หาวันแต่งงานที่ดีกับทั้งคู่\" ในหน้านี้ช่วยเช็กวันและเวลาให้ตรงกับดวงของทั้งสองคน"
+            ]
+          }
+        ],
+        "table": {
+          "head": [
+            "ปี",
+            "Po",
+            "London 1987"
+          ],
+          "rows": [
+            {
+              "marks": [
+                {
+                  "text": "ต้องระวัง",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2570"
+            },
+            {
+              "marks": [
+                {
+                  "text": "ต้องระวัง",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2571"
+            },
+            {
+              "marks": [
+                {
+                  "text": "ต้องระวัง",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "ต้องระวัง",
+                  "tone": "challenging"
+                }
+              ],
+              "year": "2572"
+            },
+            {
+              "marks": [
+                {
+                  "text": "ต้องระวัง",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2573"
+            },
+            {
+              "marks": [
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                },
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2574"
+            },
+            {
+              "marks": [
+                {
+                  "text": "ดี",
+                  "tone": "favourable"
+                },
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2575"
+            },
+            {
+              "marks": [
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                },
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2576"
+            },
+            {
+              "marks": [
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                },
+                {
+                  "text": "ดี",
+                  "tone": "favourable"
+                }
+              ],
+              "year": "2577"
+            },
+            {
+              "marks": [
+                {
+                  "text": "ดี",
+                  "tone": "favourable"
+                },
+                {
+                  "text": "ดี",
+                  "tone": "favourable"
+                }
+              ],
+              "year": "2578"
+            },
+            {
+              "marks": [
+                {
+                  "text": "ต้องระวัง",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2579"
+            },
+            {
+              "marks": [
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                },
+                {
+                  "text": "ดี",
+                  "tone": "favourable"
+                }
+              ],
+              "year": "2580"
+            },
+            {
+              "marks": [
+                {
+                  "text": "ต้องระวัง",
+                  "tone": "challenging"
+                },
+                {
+                  "text": "กลางๆ",
+                  "tone": "mixed"
+                }
+              ],
+              "year": "2581"
+            }
+          ],
+          "title": "ดูครบทั้ง 12 ปี"
+        },
+        "term": "流年 · 大運",
+        "title": "12 ปีข้างหน้าของคุณทั้งสองคน"
+      },
       "points": [
         {
           "about": [
@@ -1020,6 +1437,13 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "text": "นักษัตรปีเกิด 戌 (จอ) กับ 卯 (เถาะ) ประสานกัน (六合) เป็นคู่กิ่งที่ผูกพันกันแน่นที่สุด",
           "tone": "good",
           "weight": 6
+        },
+        {
+          "plain": "คุณสองคนน่าจะสะดุดตากันเร็ว",
+          "term": "วันเกิดหรือปีเกิดของคนหนึ่งเป็นดาวเสน่ห์ (桃花) ของอีกคน",
+          "text": "ดาวเสน่ห์ 桃花 ข้ามดวงกัน: สะดุดตากันเร็ว ไม่นับคะแนน",
+          "tone": "note",
+          "weight": 0
         }
       ],
       "score": 62,

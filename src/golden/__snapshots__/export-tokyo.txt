@@ -157,10 +157,17 @@ Fire is very strong: look after the heart, small intestine, blood circulation an
 
 Water is weak: support the kidneys, bladder, ears, bones and hormones.
 
-#### Family and the stages of life 六親 · 宮位
+#### The people in your life, and its stages 六親 · 宮位
+
+Each person has a place, one of the pillars, and a star. The app looks at where the star is, whether its element helps your chart, and whether the place clashes with another pillar or joins it. The places and stars are those of 子平真詮, and for children 淵海子平.
 
 Each pillar stands for a part of life. The Ten God on each pillar colours that area.
 
+- Mother: Direct Resource (正印) 甲 (Wood), hidden in the month pillar, one to go easy on; place: month branch 寅, joins another pillar.
+- Father: star not in the chart; place: month branch 寅, joins another pillar.
+- Brothers and sisters: Rob Wealth (劫财) 丙 (Fire), on the hour pillar, one to go easy on; place: month branch 寅, joins another pillar.
+- Partner: Direct Wealth (正财) 庚 (Metal), on the year pillar, helps the chart; place: day branch 巳, no open clash or link.
+- Children: Seven Killings (七杀) 癸 (Water), hidden in the year pillar, helps the chart; place: hour branch 午, joins another pillar.
 - Year pillar 庚辰, ancestors, early childhood and how the wider world sees you: Direct Wealth (正财), good. Steady income and duty mark this area.
 - Month pillar 戊寅, parents, siblings, career setting and your twenties to thirties: Hurting Officer (伤官), good. Expression and change mark this area.
 - Day pillar 丁巳, yourself and your spouse: Rob Wealth (劫财) (from the branch), needs care. Competition and bold moves mark this area.
@@ -216,6 +223,16 @@ Next, 2031 to 2041, 壬午 (Water over Fire) adds to what your chart already has
 
 - Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.
 - After these three, your next good year is 2029.
+
+#### When: love, money, work, study and moving 應期
+
+Each of the next twelve years is read with the ten years it falls in, and then searched for signs of each subject. Two signs in a year that isn’t hard make a strong year, and one opens a door. The signs come from the old books (三命通會, 淵海子平, 子平真詮); that the year joins the day branch is common teaching, and counting the signs one by one is this app’s own setting.
+
+- Love: 2027 丁未, mixed: the year joins the day branch (六合 or a frame). 2028 戊申, good: the partner star comes (財 for a man, 官殺 for a woman); the year joins the day branch (六合 or a frame). 2029 己酉, good: the partner star comes (財 for a man, 官殺 for a woman); the year joins the day branch (六合 or a frame); the year and its ten years form the partner’s element. 2030 庚戌, mixed: the partner star comes (財 for a man, 官殺 for a woman). 2031 辛亥, good: the partner star comes (財 for a man, 官殺 for a woman); 紅鸞 or 天喜. 2037 丁巳, needs care: 紅鸞 or 天喜.
+- Money: 2027 丁未, mixed: 食傷 comes and feeds 財. 2028 戊申, good: 財 comes and helps the chart; 食傷 comes and feeds 財. 2029 己酉, good: 財 comes and helps the chart; 食傷 comes and feeds 財. 2030 庚戌, mixed: 財 comes and helps the chart; 食傷 comes and feeds 財. 2031 辛亥, good: 財 comes and helps the chart. 2033 癸丑, mixed: 食傷 comes and feeds 財. 2036 丙辰, mixed: 食傷 comes and feeds 財. 2038 戊午, mixed: 食傷 comes and feeds 財; 祿.
+- Work and position: 2029 己酉, good: 將星. 2031 辛亥, good: 官殺 comes and helps the chart. 2032 壬子, mixed: 官殺 comes and helps the chart; 將星. 2033 癸丑, mixed: 官殺 comes and helps the chart.
+- Study and exams: 2029 己酉, good: 文昌. 2031 辛亥, good: 文昌.
+- Moving and travel: 2028 戊申, good: the year clashes with the month or day branch. 2031 辛亥, good: 驛馬; the year clashes with the month or day branch. 2034 甲寅, needs care: 驛馬.
 
 #### Practical advice 開運
 
@@ -1735,10 +1752,17 @@ Fire is very strong: look after the heart, small intestine, blood circulation an
 
 Water is weak: support the kidneys, bladder, ears, bones and hormones.
 
-#### Family and the stages of life 六親 · 宮位
+#### The people in your life, and its stages 六親 · 宮位
+
+Each person has a place, one of the pillars, and a star. The app looks at where the star is, whether its element helps your chart, and whether the place clashes with another pillar or joins it. The places and stars are those of 子平真詮, and for children 淵海子平.
 
 Each pillar stands for a part of life. The Ten God on each pillar colours that area.
 
+- Mother: Direct Resource (正印) 甲 (Wood), hidden in the month pillar, one to go easy on; place: month branch 寅, joins another pillar.
+- Father: star not in the chart; place: month branch 寅, joins another pillar.
+- Brothers and sisters: Rob Wealth (劫财) 丙 (Fire), on the hour pillar, one to go easy on; place: month branch 寅, joins another pillar.
+- Partner: Direct Wealth (正财) 庚 (Metal), on the year pillar, helps the chart; place: day branch 巳, no open clash or link.
+- Children: Seven Killings (七杀) 癸 (Water), hidden in the year pillar, helps the chart; place: hour branch 午, joins another pillar.
 - Year pillar 庚辰, ancestors, early childhood and how the wider world sees you: Direct Wealth (正财), good. Steady income and duty mark this area.
 - Month pillar 戊寅, parents, siblings, career setting and your twenties to thirties: Hurting Officer (伤官), good. Expression and change mark this area.
 - Day pillar 丁巳, yourself and your spouse: Rob Wealth (劫财) (from the branch), needs care. Competition and bold moves mark this area.
@@ -1794,6 +1818,16 @@ Next, 2031 to 2041, 壬午 (Water over Fire) adds to what your chart already has
 
 - Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.
 - After these three, your next good year is 2029.
+
+#### When: love, money, work, study and moving 應期
+
+Each of the next twelve years is read with the ten years it falls in, and then searched for signs of each subject. Two signs in a year that isn’t hard make a strong year, and one opens a door. The signs come from the old books (三命通會, 淵海子平, 子平真詮); that the year joins the day branch is common teaching, and counting the signs one by one is this app’s own setting.
+
+- Love: 2027 丁未, mixed: the year joins the day branch (六合 or a frame). 2028 戊申, good: the partner star comes (財 for a man, 官殺 for a woman); the year joins the day branch (六合 or a frame). 2029 己酉, good: the partner star comes (財 for a man, 官殺 for a woman); the year joins the day branch (六合 or a frame); the year and its ten years form the partner’s element. 2030 庚戌, mixed: the partner star comes (財 for a man, 官殺 for a woman). 2031 辛亥, good: the partner star comes (財 for a man, 官殺 for a woman); 紅鸞 or 天喜. 2037 丁巳, needs care: 紅鸞 or 天喜.
+- Money: 2027 丁未, mixed: 食傷 comes and feeds 財. 2028 戊申, good: 財 comes and helps the chart; 食傷 comes and feeds 財. 2029 己酉, good: 財 comes and helps the chart; 食傷 comes and feeds 財. 2030 庚戌, mixed: 財 comes and helps the chart; 食傷 comes and feeds 財. 2031 辛亥, good: 財 comes and helps the chart. 2033 癸丑, mixed: 食傷 comes and feeds 財. 2036 丙辰, mixed: 食傷 comes and feeds 財. 2038 戊午, mixed: 食傷 comes and feeds 財; 祿.
+- Work and position: 2029 己酉, good: 將星. 2031 辛亥, good: 官殺 comes and helps the chart. 2032 壬子, mixed: 官殺 comes and helps the chart; 將星. 2033 癸丑, mixed: 官殺 comes and helps the chart.
+- Study and exams: 2029 己酉, good: 文昌. 2031 辛亥, good: 文昌.
+- Moving and travel: 2028 戊申, good: the year clashes with the month or day branch. 2031 辛亥, good: 驛馬; the year clashes with the month or day branch. 2034 甲寅, needs care: 驛馬.
 
 #### Practical advice 開運
 

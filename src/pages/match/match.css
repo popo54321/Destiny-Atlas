@@ -86,3 +86,5 @@
 .mt-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
 .mt-two > p { margin: 0; min-width: 0; overflow-wrap: anywhere; padding-left: 0.5rem; border-left: 3px solid var(--border); }
 .mt-two b { display: block; }
+/* Twelve years for the two of them in Bazi's card (J83). */
+.mt-years-two th, .mt-years-two td { min-width: 3.5rem; overflow-wrap: anywhere; }

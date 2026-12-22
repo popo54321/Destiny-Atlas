@@ -49,12 +49,15 @@ export function areaLevel(verdict: Verdict | null, distinct: boolean, signs?: Ar
   return isGood(verdict) ? 'ordinary' : 'care'
 }
 
+/** With several arts, the one that gives the day's sentence: Thai when it is there, as before, or else the first that can. */
+export const dailyArt = (ids: readonly ArtId[]): ArtId | null => (ids.includes('thai') && ARTS.thai.daily ? 'thai' : ids.find((id) => ARTS[id].daily)) ?? null
+
 export function dailyOf(a: DayAnswer): Daily | null {
   const { ag, grade, ctx } = a
   if (!ag || !grade) return null
   return memoBy(ag, 'daily', () => {
     const alone = a.arts.length === 1 ? a.arts[0].art : null
-    const art = a.arts.map((x) => x.art).find((id) => ARTS[id].daily) ?? null
+    const art = dailyArt(a.arts.map((x) => x.art))
     const own = (art && ARTS[art].daily!(ctx)) || null
     // One mood for the whole day says nothing about money, work or love.
     const mood = a.arts.every((x) => ARTS[x.art].topics?.day === 'mood')

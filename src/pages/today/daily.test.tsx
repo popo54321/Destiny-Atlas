@@ -86,7 +86,7 @@ describe('an area’s level', () => {
 
 describe('other arts', () => {
   it('have the three rows from their topics, with no reasons of a person', () => {
-    const d = dailyOf(answer(whoOf(1), '2026-12-22', 'art:bazi'))!
+    const d = dailyOf(answer(whoOf(1), '2026-12-22', 'art:vedic'))!
     expect(d.own).toBeNull()
     expect(d.rows.map((r) => r.area)).toEqual([...DAILY_AREAS])
     expect(d.rows.every((r) => !r.signs)).toBe(true)

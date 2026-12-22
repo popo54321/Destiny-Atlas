@@ -3,7 +3,7 @@ import type { GdPerson } from '../calendar/gooddays/person.ts'
 import type { NameEntry } from '../arts/numerology/names.ts'
 import { EN } from './words.ts'
 import type { MatchWords } from './words.types.ts'
-import type { MatchTone } from '../core/tone/index.ts'
+import type { MatchTone, ReadingTone } from '../core/tone/index.ts'
 import type { ArtId } from '../arts/ids.ts'
 import type { Bond, Purpose, Topic } from './kinds.ts'
 import type { MatchTopic } from '../core/agree/types.ts'
@@ -69,7 +69,7 @@ export interface ArtMatch {
   tie?: string
   /** Thai, for a couple only: what the old books say of the two birth years (ROADMAP J66). Words only: it is not a point, so no score, topic or advice ever sees it. */
   years?: { pair: string; line: string; others: string[]; chinese: 'clash' | 'harmony' | null }
-  /** What the year holds for the two of them (Nine Star Ki, ROADMAP J91). Words only, like `years`: nothing here moves the score. */
+  /** What the year, or the years ahead, hold for the two of them (Nine Star Ki, ROADMAP J91; Bazi, J83). Words only, like `years`: nothing here moves the score. */
   now?: MatchNow
 }
 
@@ -78,6 +78,8 @@ export interface MatchNow {
   /** A line that holds in any year. */
   first?: string
   parts: { head: string; lines: string[] }[]
+  /** Year by year for each of the two, behind a tap (Bazi, ROADMAP J83). */
+  table?: { title: string; head: [year: string, a: string, b: string]; rows: { year: string; marks: { tone: ReadingTone; text: string }[] }[] }
   /** How it was worked out, and the art's own words for it. */
   basis: string
   term: string

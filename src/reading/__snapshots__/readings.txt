@@ -69,16 +69,26 @@ Plain: Looking after yourself
   Your chart leans heavily on Earth (steadiness and routine). Tradition links this to your stomach and spleen, so give them some care.
   This is tradition, not medical advice. Steady habits and regular check-ups matter most.
 
-## Family and the stages of life (六親 · 宮位) [family]
+## The people in your life, and its stages (六親 · 宮位) [family]
+Each person has a place, one of the pillars, and a star. The app looks at where the star is, whether its element helps your chart, and whether the place clashes with another pillar or joins it. The places and stars are those of 子平真詮, and for children 淵海子平.
 Each pillar stands for a part of life. The Ten God on each pillar colours that area.
+- Mother: Direct Resource (正印) 戊 (Earth), on the month pillar, one to go easy on; place: month branch 辰, clashes with another pillar.
+- Father: Indirect Wealth (偏财) 乙 (Wood), hidden in the month pillar, helps the chart; place: month branch 辰, clashes with another pillar.
+- Brothers and sisters: Friend (比肩) 辛 (Metal), hidden in the year pillar, one to go easy on; place: month branch 辰, clashes with another pillar.
+- Partner: Direct Wealth (正财) 甲 (Wood), on the year pillar, helps the chart; place: day branch 未, no open clash or link.
+- Children: Direct Officer (正官) 丙 (Fire), hidden in the hour pillar, one to go easy on; place: hour branch 巳, no open clash or link.
 - Year pillar 甲戌, ancestors, early childhood and how the wider world sees you: Direct Wealth (正财), good. Steady income and duty mark this area.
 - Month pillar 戊辰, parents, siblings, career setting and your twenties to thirties: Direct Resource (正印), needs care. Support and learning mark this area.
 - Day pillar 辛未, yourself and your spouse: Indirect Resource (偏印) (from the branch), needs care. Insight and specialist knowledge mark this area.
 - Hour pillar 癸巳, children, students, your ideas and later life: Eating God (食神), good. Creativity and enjoyment mark this area.
-Plain: Family and the stages of life
-  Your reading splits life into 4 parts: childhood, young adulthood, your partnership and later life.
-  The most supportive: childhood and later life.
-  Young adulthood and your partnership ask more of you, and that is where you grow most.
+Plain: Your family and the stages of life
+  The parts of life that help you most: childhood and later life.
+  Young adulthood asks more of you, and that is where you grow most.
+  Mother: A mother’s care counts for a lot in your chart, sometimes more than you want. A little distance helps you both. Visit often and keep it short.
+  Father: Your father’s side brings you openings and practical help. You may see things differently, so take one subject at a time.
+  Brothers and sisters: With brothers and sisters, money and who does what can cause friction. Keep your money apart, and meet over a meal.
+  Partner: A partner lifts you and adds to what you have. Say what helps you, and ask the same in return.
+  Children: Children, your own or other people’s, take a lot of your energy. Share the looking after, and rest when you can.
 
 ## Symbolic stars (神煞) [stars]
 You have 7 helpful stars and 3 to handle with care. Stars add detail; they never outweigh the balance of elements.
@@ -129,6 +139,21 @@ Plain: The next three years
   2026 looks like a year that needs care. Expect recognition, promotion and commitments, as well as big tests and chances to take charge. Play by the rules and keep your word.
   2027 looks like a year that needs care. Expect big tests and chances to take charge, as well as study, research and quiet time alone. Prepare well and keep an eye on stress.
   2028 looks like a year that needs care. Expect help from mentors, learning and rest, as well as bold moves and rivalry. After these three, your next good year is 2032.
+
+## When: love, money, work, study and moving (應期) [when]
+Each of the next twelve years is read with the ten years it falls in, and then searched for signs of each subject. Two signs in a year that isn’t hard make a strong year, and one opens a door. The signs come from the old books (三命通會, 淵海子平, 子平真詮); that the year joins the day branch is common teaching, and counting the signs one by one is this app’s own setting.
+- Love: 2031 辛亥, mixed: 紅鸞 or 天喜. 2034 甲寅, mixed: the partner star comes (財 for a man, 官殺 for a woman). 2035 乙卯, good: the partner star comes (財 for a man, 官殺 for a woman); the year joins the day branch (六合 or a frame). 2037 丁巳, mixed: 紅鸞 or 天喜. 2038 戊午, needs care: the year joins the day branch (六合 or a frame).
+- Money: 2029 己酉, needs care: 祿. 2031 辛亥, mixed: 食傷 comes and feeds 財. 2032 壬子, good: 食傷 comes and feeds 財. 2033 癸丑, mixed: 食傷 comes and feeds 財. 2034 甲寅, mixed: 財 comes and helps the chart. 2035 乙卯, good: 財 comes and helps the chart.
+- Work and position: 2035 乙卯, good: 將星. 2038 戊午, needs care: 將星.
+- Study and exams: 2032 壬子, good: 文昌. 2037 丁巳, mixed: 文昌.
+- Moving and travel: 2028 戊申, needs care: 驛馬. 2033 癸丑, mixed: the year clashes with the month or day branch. 2037 丁巳, mixed: 驛馬.
+Plain: When love, money and work come up
+  These are the years in the next twelve when each subject tends to come up, and something to do in them. A year is a chance to use. None of it is a promise.
+  Love: 2035 is your strongest year: it brings the sign of a partner, and it gets on with the part of your chart about home and a partner. 2031 and 2034 each open a door. Meet people, or plan something big with the person you love.
+  Money: A door opens in 2032: your skills turn into income more easily. 2031 and 2035 open one too. Talk about your pay, sell something or start saving for a goal.
+  Work and position: A door opens in 2035: it carries the sign of leading others. Apply for a job, or ask for a bigger role.
+  Study and exams: A door opens in 2032: it carries the sign of study and exams. 2037 opens one too. Start a course, sit an exam or get your papers in order.
+  Moving and travel: A door opens in 2033: it stirs up the part of your chart about work or home. 2037 opens one too. Plan a move, a long trip or time abroad.
 
 ## Practical advice (開運) [advice]
 Bring more of your useful elements into daily life, and less of the others.
@@ -1417,16 +1442,26 @@ Plain: Looking after yourself
   Your chart leans heavily on Earth (steadiness and routine). Tradition links this to your stomach and spleen, so give them some care.
   This is tradition, not medical advice. Steady habits and regular check-ups matter most.
 
-## Family and the stages of life (六親 · 宮位) [family]
+## The people in your life, and its stages (六親 · 宮位) [family]
+Each person has a place, one of the pillars, and a star. The app looks at where the star is, whether its element helps your chart, and whether the place clashes with another pillar or joins it. The places and stars are those of 子平真詮, and for children 淵海子平.
 Each pillar stands for a part of life. The Ten God on each pillar colours that area.
+- Mother: Direct Resource (正印) 乙 (Wood), hidden in the year pillar, helps the chart; place: month branch 戌, no open clash or link.
+- Father: Indirect Wealth (偏财) 庚 (Metal), on the month pillar, one to go easy on; place: month branch 戌, no open clash or link.
+- Brothers and sisters: Rob Wealth (劫财) 丁 (Fire), on the year pillar, helps the chart; place: month branch 戌, no open clash or link.
+- Partner: Direct Officer (正官) 癸 (Water), hidden in the day pillar, one to go easy on; place: day branch 辰, clashes with another pillar.
+- Children: Hurting Officer (伤官) 己 (Earth), on the hour pillar, one to go easy on; place: hour branch 亥, joins another pillar.
 - Year pillar 丁卯, ancestors, early childhood and how the wider world sees you: Rob Wealth (劫财), good. Competition and bold moves mark this area.
 - Month pillar 庚戌, parents, siblings, career setting and your twenties to thirties: Indirect Wealth (偏财), needs care. Opportunity and windfall mark this area.
 - Day pillar 丙辰, yourself and your spouse: Eating God (食神) (from the branch), good. Creativity and enjoyment mark this area.
 - Hour pillar 己亥, children, students, your ideas and later life: Hurting Officer (伤官), needs care. Expression and change mark this area.
-Plain: Family and the stages of life
-  Your reading splits life into 4 parts: childhood, young adulthood, your partnership and later life.
-  The most supportive: childhood and your partnership.
+Plain: Your family and the stages of life
+  The parts of life that help you most: childhood.
   Young adulthood and later life ask more of you, and that is where you grow most.
+  Mother: What your mother gives you is a real support. Before a big decision, think of what your mother would say.
+  Father: Your father’s wishes can weigh on you. Listen first, then choose the way that suits you.
+  Brothers and sisters: Brothers, sisters and close friends stand by you. Share a plan or a job with one of them.
+  Partner: Love takes a lot of your energy. Settle one problem at a time, when you are both rested.
+  Children: Children, your own or other people’s, take a lot of your energy. All the same, it is easy to feel close. Share the looking after, and rest when you can.
 
 ## Symbolic stars (神煞) [stars]
 You have 6 helpful stars and 1 to handle with care. Stars add detail; they never outweigh the balance of elements.
@@ -1474,6 +1509,21 @@ Plain: The next three years
   2026 looks like a good year for you. Expect friends, partners and some healthy competition, as well as bold moves and rivalry. Keep shared money clear.
   2027 looks like a mixed year. Expect bold moves and rivalry, as well as fresh ideas and breaking out of old routines. Be careful with spending and lending.
   2028 looks like a mixed year. Expect creativity, enjoyment and better health, as well as opportunities, side income and a busy social life. After these three, your next good year is 2034.
+
+## When: love, money, work, study and moving (應期) [when]
+Each of the next twelve years is read with the ten years it falls in, and then searched for signs of each subject. Two signs in a year that isn’t hard make a strong year, and one opens a door. The signs come from the old books (三命通會, 淵海子平, 子平真詮); that the year joins the day branch is common teaching, and counting the signs one by one is this app’s own setting.
+- Love: 2029 己酉, needs care: the year joins the day branch (六合 or a frame). 2031 辛亥, mixed: the partner star comes (財 for a man, 官殺 for a woman). 2032 壬子, mixed: the partner star comes (財 for a man, 官殺 for a woman); the year joins the day branch (六合 or a frame); 紅鸞 or 天喜. 2033 癸丑, mixed: the partner star comes (財 for a man, 官殺 for a woman). 2034 甲寅, good: the year joins the day branch (六合 or a frame). 2038 戊午, mixed: 紅鸞 or 天喜.
+- Money: 2037 丁巳, good: 祿.
+- Work and position: 2032 壬子, mixed: 將星. 2035 乙卯, good: 將星.
+- Study and exams: 2028 戊申, mixed: 文昌. 2029 己酉, needs care: 文昌. 2034 甲寅, good: 印 comes and helps the chart. 2035 乙卯, good: 印 comes and helps the chart.
+- Moving and travel: 2030 庚戌, mixed: the year clashes with the month or day branch. 2034 甲寅, good: 驛馬. 2036 丙辰, mixed: the year clashes with the month or day branch. 2037 丁巳, good: 驛馬.
+Plain: When love, money and work come up
+  These are the years in the next twelve when each subject tends to come up, and something to do in them. A year is a chance to use. None of it is a promise.
+  Love: 2032 is your strongest year: it brings the sign of a partner, and it gets on with the part of your chart about home and a partner. 2031 and 2034 each open a door. Meet people, or plan something big with the person you love.
+  Money: A door opens in 2037: it carries your sign of regular income. Talk about your pay, sell something or start saving for a goal.
+  Work and position: A door opens in 2035: it carries the sign of leading others. 2032 opens one too. Apply for a job, or ask for a bigger role.
+  Study and exams: A door opens in 2034: it brings the sign of learning, which suits you. 2028 and 2035 open one too. Start a course, sit an exam or get your papers in order.
+  Moving and travel: A door opens in 2034: it carries the sign of travel. 2030 and 2037 open one too. Plan a move, a long trip or time abroad.
 
 ## Practical advice (開運) [advice]
 Bring more of your useful elements into daily life, and less of the others.
@@ -2769,16 +2819,26 @@ Plain: Looking after yourself
   Water (rest, reflection and flow) is thin in your chart, so tradition suggests extra care for your kidneys and bladder.
   This is tradition, not medical advice. Steady habits and regular check-ups matter most.
 
-## Family and the stages of life (六親 · 宮位) [family]
+## The people in your life, and its stages (六親 · 宮位) [family]
+Each person has a place, one of the pillars, and a star. The app looks at where the star is, whether its element helps your chart, and whether the place clashes with another pillar or joins it. The places and stars are those of 子平真詮, and for children 淵海子平.
 Each pillar stands for a part of life. The Ten God on each pillar colours that area.
+- Mother: Direct Resource (正印) 甲 (Wood), hidden in the month pillar, one to go easy on; place: month branch 寅, joins another pillar.
+- Father: star not in the chart; place: month branch 寅, joins another pillar.
+- Brothers and sisters: Rob Wealth (劫财) 丙 (Fire), on the hour pillar, one to go easy on; place: month branch 寅, joins another pillar.
+- Partner: Direct Wealth (正财) 庚 (Metal), on the year pillar, helps the chart; place: day branch 巳, no open clash or link.
+- Children: Seven Killings (七杀) 癸 (Water), hidden in the year pillar, helps the chart; place: hour branch 午, joins another pillar.
 - Year pillar 庚辰, ancestors, early childhood and how the wider world sees you: Direct Wealth (正财), good. Steady income and duty mark this area.
 - Month pillar 戊寅, parents, siblings, career setting and your twenties to thirties: Hurting Officer (伤官), good. Expression and change mark this area.
 - Day pillar 丁巳, yourself and your spouse: Rob Wealth (劫财) (from the branch), needs care. Competition and bold moves mark this area.
 - Hour pillar 丙午, children, students, your ideas and later life: Rob Wealth (劫财), needs care. Competition and bold moves mark this area.
-Plain: Family and the stages of life
-  Your reading splits life into 4 parts: childhood, young adulthood, your partnership and later life.
-  The most supportive: childhood and young adulthood.
-  Your partnership and later life ask more of you, and that is where you grow most.
+Plain: Your family and the stages of life
+  The parts of life that help you most: childhood and young adulthood.
+  Later life asks more of you, and that is where you grow most.
+  Mother: A mother’s care counts for a lot in your chart, sometimes more than you want. All the same, it is easy to feel close. Say kindly what you will decide for yourself.
+  Brothers and sisters: With brothers and sisters, money and who does what can cause friction. All the same, it is easy to feel close. Agree on the shares before you start, and write them down.
+  Partner: A partner lifts you and adds to what you have. Say what helps you, and ask the same in return.
+  Children: Children, your own or other people’s, bring out your best. It is easy to feel close. Make time for something you all enjoy.
+  Little said: Your chart says little about your father. That is common. It says nothing about them, or about what your life will hold.
 
 ## Symbolic stars (神煞) [stars]
 You have 10 helpful stars and 5 to handle with care. Stars add detail; they never outweigh the balance of elements.
@@ -2832,6 +2892,21 @@ Plain: The next three years
   2026 looks like a year that needs care. Expect bold moves and rivalry, as well as friends, partners and some healthy competition. Be careful with spending and lending.
   2027 looks like a mixed year. Expect friends, partners and some healthy competition, as well as creativity, enjoyment and better health. Keep shared money clear.
   2028 looks like a good year for you. Expect fresh ideas and breaking out of old routines, as well as steady earnings and responsibility, and perhaps romance. After these three, your next good year is 2029.
+
+## When: love, money, work, study and moving (應期) [when]
+Each of the next twelve years is read with the ten years it falls in, and then searched for signs of each subject. Two signs in a year that isn’t hard make a strong year, and one opens a door. The signs come from the old books (三命通會, 淵海子平, 子平真詮); that the year joins the day branch is common teaching, and counting the signs one by one is this app’s own setting.
+- Love: 2027 丁未, mixed: the year joins the day branch (六合 or a frame). 2028 戊申, good: the partner star comes (財 for a man, 官殺 for a woman); the year joins the day branch (六合 or a frame). 2029 己酉, good: the partner star comes (財 for a man, 官殺 for a woman); the year joins the day branch (六合 or a frame); the year and its ten years form the partner’s element. 2030 庚戌, mixed: the partner star comes (財 for a man, 官殺 for a woman). 2031 辛亥, good: the partner star comes (財 for a man, 官殺 for a woman); 紅鸞 or 天喜. 2037 丁巳, needs care: 紅鸞 or 天喜.
+- Money: 2027 丁未, mixed: 食傷 comes and feeds 財. 2028 戊申, good: 財 comes and helps the chart; 食傷 comes and feeds 財. 2029 己酉, good: 財 comes and helps the chart; 食傷 comes and feeds 財. 2030 庚戌, mixed: 財 comes and helps the chart; 食傷 comes and feeds 財. 2031 辛亥, good: 財 comes and helps the chart. 2033 癸丑, mixed: 食傷 comes and feeds 財. 2036 丙辰, mixed: 食傷 comes and feeds 財. 2038 戊午, mixed: 食傷 comes and feeds 財; 祿.
+- Work and position: 2029 己酉, good: 將星. 2031 辛亥, good: 官殺 comes and helps the chart. 2032 壬子, mixed: 官殺 comes and helps the chart; 將星. 2033 癸丑, mixed: 官殺 comes and helps the chart.
+- Study and exams: 2029 己酉, good: 文昌. 2031 辛亥, good: 文昌.
+- Moving and travel: 2028 戊申, good: the year clashes with the month or day branch. 2031 辛亥, good: 驛馬; the year clashes with the month or day branch. 2034 甲寅, needs care: 驛馬.
+Plain: When love, money and work come up
+  These are the years in the next twelve when each subject tends to come up, and something to do in them. A year is a chance to use. None of it is a promise.
+  Love: 2029 is your strongest year: it brings the sign of a partner, and it gets on with the part of your chart about home and a partner. 2028 and 2031 are strong too. Meet people, or plan something big with the person you love.
+  Money: 2028 is your strongest year: it brings the sign of money, which suits you, and your skills turn into income more easily. 2029 and 2030 are strong too. Talk about your pay, sell something or start saving for a goal.
+  Work and position: 2032 is your strongest year: it brings the sign of rank, which suits you, and it carries the sign of leading others. 2029 and 2031 each open a door. Apply for a job, or ask for a bigger role.
+  Study and exams: A door opens in 2029: it carries the sign of study and exams. 2031 opens one too. Start a course, sit an exam or get your papers in order.
+  Moving and travel: 2031 is your strongest year: it carries the sign of travel, and it stirs up the part of your chart about work or home. 2028 opens a door. Plan a move, a long trip or time abroad.
 
 ## Practical advice (開運) [advice]
 Bring more of your useful elements into daily life, and less of the others.

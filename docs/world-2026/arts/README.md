@@ -14,6 +14,7 @@ Each approved art has its own folder here. The files are written by a team of ex
 | `moonbook/` | Medieval moon book, Lithuanian and Latvian moon, Hesiod, unlucky dates | J62 |
 | `maya/` | The larger Maya day count | J63 |
 | `thaimore/` | More Thai rules the gap search found: ยามอุบากอง, couples by birth-year group, Isan วันจม and วันฟู, the elephant moon rhyme, นางสงกรานต์. Po said yes on 22 December 2026 | J66 |
+| `egypt/`, `aztec/`, `babylon/`, `eightstars/` | Ancient Egyptian days, the Aztec day count, Babylonian days, the Eight Stars. One `rules.md` each, with the source check in it | J109 |
 
 | File in the folder | Written by | What it holds |
 |---|---|---|

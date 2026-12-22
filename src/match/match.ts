@@ -134,7 +134,7 @@ export function matchText(m: Match, a: MatchPerson, b: MatchPerson, advice: stri
     lines.push('', `${art.name} ${art.native}: ${art.headline} (${toneText(art.tone)}, ${markOf(art)}). Compared: ${art.method}.`)
     for (const p of art.points) lines.push(`- ${p.tone === 'good' ? '+' : p.tone === 'hard' ? '−' : '·'} ${p.text}`)
     if (art.years) lines.push(`- Birth years: ${[`${art.years.pair}. ${art.years.line}`, ...art.years.others].join(' ')} Not counted in the score.`)
-    if (art.now) lines.push(...[art.now.first, ...art.now.parts.map((p) => `${p.head}: ${p.lines.join(' ')}`), art.now.basis].filter(Boolean).map((t) => `- ${t}`))
+    if (art.now) lines.push(...[art.now.first, ...art.now.parts.map((p) => `${p.head}: ${p.lines.join(' ')}`), art.now.table && `Year by year (${art.now.table.head[1]} / ${art.now.table.head[2]}): ${art.now.table.rows.map((r) => `${r.year} ${r.marks.map((x) => x.text).join(' / ')}`).join('; ')}.`, art.now.basis].filter(Boolean).map((t) => `- ${t}`))
     if (art.lives) {
       const { title, people, together, school } = art.lives
       lines.push(`- ${title}: ${people.map((p) => `${p.name}: ${p.text}`).join(' ')} ${together} Not counted in the score.`)
