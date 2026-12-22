@@ -1,17 +1,18 @@
 // Rule-based Bazi reading built from a computed chart. No network, no AI.
 // The rules live here; every word comes from a word set in words.ts.
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import { BRANCH_INFO, CONTROLS, ELEMENTS, ELEMENT_CN, GENERATES, STEM_INFO, tenGod, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { BRANCH_INFO, CONTROLS, ELEMENT_CN, GENERATES, STEM_INFO, tenGod, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import { johuStems } from './climate.ts'
-import { STRUCTURE_OF, type StrengthResult, type Structure } from './strength.ts'
+import type { HelpResult } from './helping.ts'
+import { STRUCTURE_OF, controllerOf, generatorOf, type StrengthResult, type Structure } from './strength.ts'
 import type { ChartAnalysis } from './analysis.ts'
 import type { PillarKey, SimplePillar } from './pillars.ts'
 import { patternKey } from './pattern.ts'
-import { assessPillar, yearGanZhi, type FlowAssessment } from './flow.ts'
+import { meetPillar, meetYear, nextGoodYear, yearGanZhi, type FlowAssessment } from './flow.ts'
 import { stretchNow } from './luckNow.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
-import { BAZI_WORDS, type BaziWords, type FlowNoteFacts, type LoveStep, type PatternFacts, type RelFacts, type StrengthFacts } from './words.ts'
+import { BAZI_WORDS, type BaziWords, type FlowNoteFacts, type LoveStep, type PatternFacts, type RelFacts, type StrengthFacts, type WayPicked } from './words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 
 // Natal interactions are named in Chinese; map them to the calendar's kinds.
@@ -35,9 +36,6 @@ export function relFacts(r: { type?: string; zh: string; detail: string; with?: 
   }
 }
 
-const generatorOf = (e: Element) => ELEMENTS.find((x) => GENERATES[x] === e)!
-const controllerOf = (e: Element) => ELEMENTS.find((x) => CONTROLS[x] === e)!
-
 /**
  * Which of the five sides of life the chart's own balance backs: false when the side's element is on the
  * list to go easy on. No advice in the reading may point at a side that is false here (J70).
@@ -57,31 +55,32 @@ function lichunDay(year: number): number {
 }
 
 /** The facts behind the strength call, read back from the analysis's result. */
-export function strengthFacts(s: StrengthResult, dm: Stem): StrengthFacts {
-  const dmEl = STEM_INFO[dm].element
-  const strongSide = s.label === 'Strong' || s.label === 'Very strong'
-  const resource = generatorOf(dmEl)
-  const output = GENERATES[dmEl]
-  const wealth = CONTROLS[dmEl]
-  const influence = controllerOf(dmEl)
-  const why: StrengthFacts['why'] = strongSide
-    ? s.favourable.length === 2
-      ? { kind: 'resource', resource, wealth, output, influence }
-      : { kind: 'companion', dmEl, influence, output, wealth }
-    : s.favourable[0] === dmEl
-      ? { kind: 'wealthDrain', wealth, dmEl, resource }
-      : { kind: 'drain', drain: s.unfavourable[0], resource, dmEl }
+export function strengthFacts(s: HelpResult, dm: Stem): StrengthFacts {
   return {
     supportPercent: s.supportPercent,
     branch: s.season.branch,
     seasonEl: s.season.element,
     state: s.season.state,
     supports: s.season.supports,
+    settledBy: s.settledBy,
+    strong: s.label === 'Strong' || s.label === 'Very strong',
+    roots: s.roots,
     climate: johuStems(dm, s.season.branch).map((stem) => ({ stem, element: STEM_INFO[stem].element })),
-    close: s.supportPercent > 45 && s.supportPercent < 55,
-    why,
-    extreme: s.label === 'Very strong' || s.label === 'Very weak',
+    season: s.climate,
+    why: s.why,
+    chart: s.chart,
+    favourable: s.favourable,
+    unfavourable: s.unfavourable,
+    other: s.other,
   }
+}
+
+/** The way the app picked, for a chart that can be read in two. */
+export function wayPicked(s: HelpResult): WayPicked | null {
+  if (!s.other) return null
+  if (s.other.kind === 'transform') return { turnsInto: s.other.element }
+  if (s.chart !== 'ordinary') return s.chart
+  return s.other.kind === 'self' ? 'strong' : 'weak'
 }
 
 /** The facts behind the chart pattern. */
@@ -133,7 +132,7 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   const a = chart.analysis
   const dm = chart.dayMaster
   const info = w.dayMaster[dm.stem]
-  const s = a.strength
+  const s = a.help
   const simple: SimplePillar[] = chart.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
   const female = chart.input.gender === 'female'
   const sections: ReadingSection[] = []
@@ -142,7 +141,8 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   const strongSide = s.label === 'Strong' || s.label === 'Very strong'
   const weakSide = s.label === 'Weak' || s.label === 'Very weak'
   const side = strongSide ? 'strong' : weakSide ? 'weak' : 'even'
-  const extreme = s.label === 'Very strong' || s.label === 'Very weak'
+  const picked = wayPicked(s)
+  const warm = s.climate?.state === 'first' ? s.climate : undefined
   const helps = sidesThatHelp(dm.element, s)
   const elCn = (e: Element) => `${w.element[e]} ${ELEMENT_CN[e]}`
 
@@ -181,11 +181,13 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
       w.balance.mix({ mix: a.elements.map((e) => ({ e: e.key, pct: e.percent })), excess, missing }),
     ],
     plainTitle: w.balance.plainTitle,
-    // Three paragraphs at most, so on a chart nearly all on one side the two-ways note comes in place of the last.
+    // Three paragraphs at most, so on a chart that can be read in two ways the note on that comes in place of the last.
     plain: [
-      w.balance.plain1(side, s.season.supports),
-      w.balance.plain2(s.favourable.slice(0, 2), s.unfavourable[0]),
-      extreme ? w.balance.plainTwoWays(s.label === 'Very strong' ? 'strong' : 'weak', s.unfavourable.slice(0, 2)) : w.balance.plain3(side, missing),
+      s.chart === 'ordinary' ? w.balance.plain1(side, s.season.supports) : w.balance.plainFollow[s.chart],
+      warm
+        ? w.balance.plainSeason({ season: warm.season, own: dm.element, help: warm.element, then: s.favourable[1], gentle: warm.gentle, unfav: s.unfavourable[0] })
+        : w.balance.plain2(s.favourable.slice(0, 2), s.unfavourable[0]),
+      picked && s.other ? w.balance.plainTwoWays(picked, s.other.favourable.slice(0, 2)) : w.balance.plain3(side, missing),
     ],
   })
 
@@ -351,29 +353,29 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   const cur = stretchNow(chart.luck, today)
   const next = cur ? chart.luck.pillars.find((l) => l.index === cur.index + 1) : chart.luck.pillars[0]
   const lines: string[] = [w.luck.run(chart.luck.forward, chart.luck.startDate.year)]
-  if (cur) lines.push(flowLine(w, w.luck.now(cur.startYear, cur.endYear + 1), assessPillar(cur.stem, cur.branch, simple, s), female))
-  if (next) lines.push(flowLine(w, w.luck.next(next.startYear, next.endYear + 1), assessPillar(next.stem, next.branch, simple, s), female))
-  const all = chart.luck.pillars.map((l) => ({ l, f: assessPillar(l.stem, l.branch, simple, s) }))
+  if (cur) lines.push(flowLine(w, w.luck.now(cur.startYear, cur.endYear + 1), meetPillar(cur.stem, cur.branch, simple, s), female))
+  if (next) lines.push(flowLine(w, w.luck.next(next.startYear, next.endYear + 1), meetPillar(next.stem, next.branch, simple, s), female))
+  const all = chart.luck.pillars.map((l) => ({ l, f: meetPillar(l.stem, l.branch, simple, s) }))
   const best = all.filter((x) => x.f.verdict === 'favourable').map((x) => w.luck.range(x.l.startYear, x.l.endYear + 1, `${x.l.stem}${x.l.branch}`))
   const bestPlain = all.filter((x) => x.f.verdict === 'favourable').slice(0, 4).map((x) => w.luck.range(x.l.startYear, x.l.endYear + 1))
   sections.push({
     id: 'luck',
     title: w.luck.title,
     native: '大運',
-    tone: cur ? assessPillar(cur.stem, cur.branch, simple, s).verdict : undefined,
+    tone: cur ? meetPillar(cur.stem, cur.branch, simple, s).verdict : undefined,
     paragraphs: lines,
     bullets: best.length ? [w.luck.best(best)] : undefined,
     plainTitle: w.luck.plainTitle,
     plain: [
       ...(cur
         ? (() => {
-            const f = assessPillar(cur.stem, cur.branch, simple, s)
+            const f = meetPillar(cur.stem, cur.branch, simple, s)
             return [w.luck.plainNow({ start: cur.startYear, end: cur.endYear + 1, verdict: f.verdict, themes: plainThemes(w, f, female).themes })]
           })()
         : []),
       ...(next
         ? (() => {
-            const f = assessPillar(next.stem, next.branch, simple, s)
+            const f = meetPillar(next.stem, next.branch, simple, s)
             return [w.luck.plainNext({ first: !cur, start: next.startYear, verdict: f.verdict, themes: plainThemes(w, f, female).themes })]
           })()
         : []),
@@ -390,16 +392,20 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
     turns: turnDay && i < 2 ? ({ kind: i ? 'from' : 'until', day: turnDay } as const) : undefined,
     ...yearGanZhi(y),
   }))
+  const met = yrs.map((x) => ({ ...x, f: meetYear(x.y, simple, s, chart.luck.pillars) }))
+  const nextGood = nextGoodYear(running + 3, simple, s, chart.luck.pillars)
   sections.push({
     id: 'years',
     title: w.years.title,
     native: '流年',
-    paragraphs: yrs.map((x) => flowLine(w, w.years.label(x.y, x.turns), assessPillar(x.stem, x.branch, simple, s), female)),
+    paragraphs: met.map((x) => flowLine(w, w.years.label(x.y, x.turns), x.f, female)),
+    bullets: [w.years.weighed, ...(nextGood ? [w.years.nextGood(nextGood)] : [])],
     plainTitle: w.years.plainTitle,
-    plain: yrs.map((x) => {
-      const f = assessPillar(x.stem, x.branch, simple, s)
-      const t = plainThemes(w, f, female)
-      return w.years.plain({ y: x.y, turns: x.turns, verdict: f.verdict, themes: t.themes, tip: t.tip })
+    plain: met.map((x, i) => {
+      const t = plainThemes(w, x.f, female)
+      // The last of the three ends with the next good year, however far off.
+      const tip = i === 2 && nextGood ? w.years.nextGood(nextGood) : x.f.repeats ? w.years.repeats : x.f.turns ? w.years.turns : t.tip
+      return w.years.plain({ y: x.y, turns: x.turns, verdict: x.f.verdict, themes: t.themes, tip })
     }),
   })
 

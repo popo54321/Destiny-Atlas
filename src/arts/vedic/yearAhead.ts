@@ -13,6 +13,7 @@ import type { YaWords } from '../../yearahead/words.types.ts'
 import type { JupiterSay } from './yearAheadWords.ts'
 import { strength as grahaStrength, vedicFromChart } from './reading.ts'
 import { currentDasha, siderealLon, type Graha, type VedicChart } from './vedic.ts'
+import { pointsOf, weightOf, type Weight } from './ashtakavarga.ts'
 import { saturnPhases } from './yogas.ts'
 import type { SaturnPhase } from './yogas.types.ts'
 import { bisect } from '../western/westernDays.ts'
@@ -53,10 +54,36 @@ const GOCHAR = {
   Saturn: { good: [3, 6, 11], hard: [12, 1, 2, 4, 5, 8] },
 } as const
 const signAt = (g: 'Jupiter' | 'Saturn', t: number) => Math.floor(siderealLon(g, t) / 30)
+const rahuAt = (t: number) => Math.floor(siderealLon('Rahu', t) / 30)
 const fromMoon = (c: VedicChart, sign: number) => ((sign - c.grahas[1].sign + 12) % 12) + 1
 
-/** Whether Jupiter in this house helps, tests, or does neither (the 1st, 4th and 10th). */
-const jupiterSay = (h: number): JupiterSay => ((GOCHAR.Jupiter.good as readonly number[]).includes(h) ? 'helps' : (GOCHAR.Jupiter.hard as readonly number[]).includes(h) ? 'tests' : 'even')
+const pointStore = new WeakMap<VedicChart, Record<'Jupiter' | 'Saturn', number[] | null>>()
+/** A planet's points (Ashtakavarga) in a sign counted from the Moon, worked out once per chart. */
+function pointsAt(c: VedicChart, p: 'Jupiter' | 'Saturn', house: number): number | null {
+  let v = pointStore.get(c)
+  if (!v) pointStore.set(c, (v = { Jupiter: pointsOf(c, 'Jupiter'), Saturn: pointsOf(c, 'Saturn') }))
+  return v[p]?.[(c.grahas[1].sign + house - 1) % 12] ?? null
+}
+const WEIGHT_LEVEL: Record<Weight, -1 | 0 | 1> = { heavy: -1, even: 0, light: 1 }
+
+/**
+ * What a planet does in a house from the Moon for this person: 1 helps, -1 tests, 0 neither. The
+ * house speaks first, then the person's own points move it by one step at most.
+ */
+function levelAt(c: VedicChart, p: 'Jupiter' | 'Saturn', house: number): -1 | 0 | 1 {
+  const own = (GOCHAR[p].good as readonly number[]).includes(house) ? 1 : (GOCHAR[p].hard as readonly number[]).includes(house) ? -1 : 0
+  const points = pointsAt(c, p, house)
+  return Math.max(-1, Math.min(1, own + (points === null ? 0 : WEIGHT_LEVEL[weightOf(points)]))) as -1 | 0 | 1
+}
+const SAY = { 1: 'helps', 0: 'even', [-1]: 'tests' } as const
+const jupiterSay = (c: VedicChart, h: number): JupiterSay => SAY[levelAt(c, 'Jupiter', h)]
+/** How heavy Saturn's stay in a sign counted from the Moon is for this person. */
+const saturnWeight = (c: VedicChart, house: number): Weight | null => {
+  const n = pointsAt(c, 'Saturn', house)
+  return n === null ? null : weightOf(n)
+}
+/** A stretch of Saturn's is marked hard only where the person's own points don't say otherwise. */
+const saturnTone = (w: Weight | null): Tone => (w === null || w === 'heavy' ? 'hard' : 'mixed')
 
 export interface Gochar {
   jupiter: number
@@ -67,8 +94,7 @@ export interface Gochar {
 export function gochar(c: VedicChart, t: number): Gochar {
   const jupiter = fromMoon(c, signAt('Jupiter', t))
   const saturn = fromMoon(c, signAt('Saturn', t))
-  const of = (g: 'Jupiter' | 'Saturn', h: number) => ((GOCHAR[g].good as readonly number[]).includes(h) ? 1 : (GOCHAR[g].hard as readonly number[]).includes(h) ? -1 : 0)
-  const sum = of('Jupiter', jupiter) + of('Saturn', saturn)
+  const sum = levelAt(c, 'Jupiter', jupiter) + levelAt(c, 'Saturn', saturn)
   return { jupiter, saturn, shift: sum >= 2 ? 1 : sum <= -2 ? -1 : 0 }
 }
 
@@ -94,9 +120,13 @@ function gocharEvents(c: VedicChart, from: number, to: number, w: YaWords): YaEv
   for (const ph of phasesFor(c, from)) {
     if (ph.kind === 'sade-sati')
       ph.parts.forEach((x, i) => {
-        if (inside(x.start)) out.push({ art: 'vedic', date: ymdOf(x.start), tone: 'hard', title: w.vedic.sadeTitle(x.house as 12 | 1 | 2), text: w.vedic.sadeText(x.house as 12 | 1 | 2, ymdOf(ph.parts[i + 1]?.start ?? ph.end)), term: w.vedic.sadeTerm(x.house, ymdOf(ph.end)) })
+        if (inside(x.start)) out.push({ art: 'vedic', date: ymdOf(x.start), tone: saturnTone(saturnWeight(c, x.house)), title: w.vedic.sadeTitle(x.house as 12 | 1 | 2), text: w.vedic.sadeText(x.house as 12 | 1 | 2, ymdOf(ph.parts[i + 1]?.start ?? ph.end), saturnWeight(c, x.house)), term: w.vedic.sadeTerm(x.house, ymdOf(ph.end)) })
       })
-    else if (inside(ph.start)) out.push({ art: 'vedic', date: ymdOf(ph.start), tone: 'hard', title: w.vedic.testTitle(ph.kind), text: w.vedic.testText(ph.kind, ymdOf(ph.end)), term: w.vedic.testTerm(ph.kind) })
+    else if (inside(ph.start)) out.push({ art: 'vedic', date: ymdOf(ph.start), tone: saturnTone(saturnWeight(c, ph.parts[0].house)), title: w.vedic.testTitle(ph.kind), text: w.vedic.testText(ph.kind, ymdOf(ph.end), saturnWeight(c, ph.parts[0].house)), term: w.vedic.testTerm(ph.kind) })
+    for (const b of ph.breaks) {
+      if (inside(b.start)) out.push({ art: 'vedic', date: ymdOf(b.start), tone: 'good', title: w.vedic.restTitle, text: w.vedic.restText(ymdOf(b.end)), term: w.vedic.restTerm(ph.kind) })
+      if (inside(b.end)) out.push({ art: 'vedic', date: ymdOf(b.end), tone: 'mixed', title: w.vedic.resumeTitle, text: w.vedic.resumeText, term: w.vedic.resumeTerm(ph.kind) })
+    }
     if (inside(ph.end)) out.push({ art: 'vedic', date: ymdOf(ph.end), tone: 'good', title: w.vedic.testEndTitle, text: w.vedic.testEndText, term: w.vedic.testEndTerm(ph.kind) })
   }
   const step = 5 * 86_400_000
@@ -105,8 +135,14 @@ function gocharEvents(c: VedicChart, from: number, to: number, w: YaWords): YaEv
     const at = bisect(t, t + step, (x) => signAt('Jupiter', x))
     if (!inside(at)) continue
     const house = fromMoon(c, signAt('Jupiter', at + 3_600_000))
-    const say = jupiterSay(house)
+    const say = jupiterSay(c, house)
     out.push({ art: 'vedic', date: ymdOf(at), tone: say === 'helps' ? 'good' : say === 'tests' ? 'mixed' : 'neutral', title: w.vedic.jupiterTitle(house, say), text: w.vedic.jupiterText(house, say), term: w.vedic.jupiterTerm(house) })
+  }
+  for (let t = from; t < to; t += step) {
+    if (rahuAt(t) === rahuAt(t + step)) continue
+    const at = bisect(t, t + step, rahuAt)
+    const rahu = rahuAt(at + 3_600_000)
+    if (inside(at)) out.push({ art: 'vedic', date: ymdOf(at), tone: 'neutral', title: w.vedic.nodesTitle, text: w.vedic.nodesText, term: w.vedic.nodesTerm(rahu, (rahu + 6) % 12) })
   }
   return out
 }
@@ -126,7 +162,7 @@ function vedicMonth(c: VedicChart, t: number, w: YaWords): ArtMonth | null {
     // The dasha leads; the planets in the sky move it one step, and only when both say the same.
     tone: g.shift ? LEVEL_TONE(TONE_LEVEL[base] + g.shift) : base,
     title: w.vedic.monthTitle(d.maha.lord, d.antar.lord),
-    text: [w.vedic.monthText({ antar: d.antar.lord, until: ymdOf(d.antar.end), as }), w.vedic.gocharText({ jupiter: g.jupiter, jupiterGood: jupiterSay(g.jupiter) === 'helps', saturnGood: (GOCHAR.Saturn.good as readonly number[]).includes(g.saturn), test: test?.kind ?? null })].filter(Boolean).join(' '),
+    text: [w.vedic.monthText({ antar: d.antar.lord, until: ymdOf(d.antar.end), as }), w.vedic.gocharText({ jupiter: g.jupiter, jupiterGood: jupiterSay(c, g.jupiter) === 'helps', saturnGood: levelAt(c, 'Saturn', g.saturn) > 0, test: test?.kind ?? null, weight: saturnWeight(c, g.saturn), rest: !!test?.breaks.some((b) => t >= b.start && t < b.end) })].filter(Boolean).join(' '),
     term: `${w.vedic.monthTerm(d.maha.lord, d.antar.lord)}${w.vedic.gocharTerm(g.jupiter, g.saturn)}`,
     topics: Object.fromEntries(Object.entries(vedicMonthTopics(d.maha.lord, ms, d.antar.lord, as)).map(([k, v]) => [k, clamp2(v! + g.shift)])),
   }

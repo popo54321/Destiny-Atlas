@@ -262,7 +262,7 @@ function Lucky({ chart, arts }: { chart: ChartResult; arts: readonly ArtId[] }) 
   return (
     <div className="lucky-page" data-ask data-ask-in={w.luckyTitle}>
       {list.length > 0 && <p className="small muted">{w.luckyNote(list.length)}</p>}
-      <LuckList list={list} ask />
+      <LuckList list={list} chart={chart} ask />
       {without.length > 0 && <p className="small muted">{w.noLuckyIn(lang === 'th' ? thaiList(without) : without.join(', '), without.length === 1)}</p>}
       {list.length > 1 && <AskAi whole="all" title={w.luckyTitle} />}
     </div>

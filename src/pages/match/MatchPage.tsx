@@ -35,6 +35,7 @@ import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { cardPerson } from '../../shared/picture/cardPerson.ts'
 import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import { BirthYearsPart, BirthYearsPicker } from './BirthYears.tsx'
+import { TwoLives } from './TwoLives.tsx'
 import { matchCard } from './shareCard.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
@@ -180,6 +181,7 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
       </section>
       {m.years && <BirthYearsPart y={m.years} />}
       {m.now && <NowPart now={m.now} />}
+      {m.lives && <TwoLives v={m.lives} />}
       {c.notes.length > 0 && (
         <section>
           <h4 className="mt-sub">{ui.goodToKnow}</h4>

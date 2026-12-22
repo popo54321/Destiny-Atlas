@@ -25,6 +25,12 @@ export interface PlainFacts {
   stemTone: Tone
   branchTone: Tone
   events: PlainEvent[]
+  /** A clash that a combination takes the edge off. */
+  settles: boolean
+  /** A year that clashes with the ten years around it, or has the same pillar. */
+  turns: boolean
+  repeats: boolean
+  behind?: FlowAssessment['behind']
 }
 
 const KIND_OF: Record<string, EventKind> = {
@@ -58,7 +64,7 @@ export function plainFacts(f: FlowAssessment, s: StrengthResult): PlainFacts {
     byKind.set(kind, set)
   }
   const events = ORDER.filter((k) => byKind.has(k)).map((kind) => ({ kind, areas: AREA_ORDER.filter((a) => byKind.get(kind)!.has(a)) }))
-  return { stemGod: f.stemTenGod, branchGod: f.branchTenGod, stemTone: tone(f.stemElement), branchTone: tone(f.branchElement), events }
+  return { stemGod: f.stemTenGod, branchGod: f.branchTenGod, stemTone: tone(f.stemElement), branchTone: tone(f.branchElement), events, settles: !!f.eased?.length, turns: !!f.turns, repeats: !!f.repeats, behind: f.behind }
 }
 
 export interface PlainLuckWords {
@@ -91,6 +97,12 @@ const EN_BAD: Record<Bad, string> = {
   repeat: 'old issues coming back',
 }
 
+/** Why a year or month is better or harder than its own two halves say: the ten years, or the year, behind it. */
+export const BEHIND: Record<'en' | 'th', (b: NonNullable<PlainFacts['behind']>) => string> = {
+  en: (b) => `${b.what === 'ten' ? 'The ten years around it' : 'The year as a whole'} ${b.good ? (b.what === 'ten' ? 'help' : 'helps') : `${b.what === 'ten' ? 'are' : 'is'} harder, so go step by step`}.`,
+  th: (b) => `${b.what === 'ten' ? 'ช่วงสิบปีนี้' : 'ทั้งปีนี้'}${b.good ? 'ช่วยหนุนอยู่ด้วย' : 'ไม่ค่อยเอื้อ ค่อยๆ ทำไปทีละขั้น'}`,
+}
+
 /** The year's troubles grouped by area of life, then where help comes from. */
 function byArea(f: PlainFacts): { bad: { area: PillarKey; kinds: Bad[] }[]; help: PillarKey[]; self: boolean } {
   const bad = AREA_ORDER.map((area) => ({ area, kinds: f.events.filter((e) => e.kind !== 'help' && e.kind !== 'self' && e.areas.includes(area)).map((e) => e.kind as Bad) })).filter((x) => x.kinds.length)
@@ -101,6 +113,10 @@ function enEvents(f: PlainFacts): string {
   const g = byArea(f)
   const out: string[] = []
   if (g.bad.length) out.push(`Take care with ${list(g.bad.map((b) => `${EN_AREA[b.area]} (${b.kinds.map((k) => EN_BAD[k]).join(', ')})`), 'and')}.`)
+  if (f.behind && !f.turns) out.push(BEHIND.en(f.behind))
+  if (f.settles) out.push('The change settles down in time.')
+  if (f.turns) out.push('Plans may change direction this year.')
+  if (f.repeats) out.push('This year repeats the theme of these ten years, so old matters may come up again.')
   if (g.self) out.push('Try not to be too hard on yourself.')
   if (g.help.length) out.push(`Help comes through ${list(g.help.map((k) => EN_AREA[k]), 'and')}.`)
   return out.join(' ')
@@ -160,6 +176,10 @@ function thEvents(f: PlainFacts): string {
   const g = byArea(f)
   const out: string[] = []
   if (g.bad.length) out.push(`ระวัง${thList(g.bad.map((b) => `เรื่อง${TH_AREA[b.area]} (${b.kinds.map((k) => TH_BAD[k]).join(' ')})`))}`)
+  if (f.behind && !f.turns) out.push(BEHIND.th(f.behind))
+  if (f.settles) out.push('เรื่องที่เปลี่ยนจะค่อยๆ ลงตัว')
+  if (f.turns) out.push('ปีนี้แผนอาจเปลี่ยนกลางทาง')
+  if (f.repeats) out.push('ปีนี้เด่นเรื่องเดียวกับช่วงสิบปีนี้ เรื่องเก่าจึงอาจกลับมาอีก')
   if (g.self) out.push('อย่ากดดันตัวเองมากไป')
   if (g.help.length) out.push(`มีคนช่วยเรื่อง${thList(g.help.map((k) => TH_AREA[k]))}`)
   return out.join(' ')

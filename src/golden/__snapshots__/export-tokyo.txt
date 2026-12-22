@@ -56,6 +56,7 @@ Ten Gods share: Rob Wealth 24.44%, Hurting Officer 21.11%, Friend 18.89%, Direct
 
 #### The app's own analysis (check it, do not just repeat it)
 Day Master strength: Strong (60% support; month 寅 Wood, 相)
+Settled by: support or restrain (扶抑); roots 6.5
 Favourable elements: Water, Earth, Metal. Unfavourable: Fire, Wood
 Pattern: 傷官格 Hurting Officer pattern
 Symbolic stars: 太極貴人 Tai Ji Nobleman in month; 祿神 Prosperity in hour; 驛馬 Travelling Horse in month; 劫煞 Robbing in day; 桃花 Peach Blossom in hour; 劫煞 Robbing in month; 國印貴人 National Seal in month; 國印貴人 National Seal in year; 福星貴人 Fortune Star in hour; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in hour; 天喜 Heavenly Happiness in day; 災煞 Disaster in hour; 孤鸞 Lonely Phoenix in day; 孤辰 Solitary in day
@@ -100,9 +101,11 @@ Supporting points (Companion and Resource) are 60% of the chart.
 
 The month branch 寅 is Wood, so the Day Master is 相 in its season (supported).
 
+The points are close, so roots (通根) come next: strong in the month, day and hour, 1 of its own kind in the stems, a weight of 6.5, and a birth month that feeds you. That makes the Day Master strong.
+
 Companions (Fire) are the main source of strength, so Water (Influence) to discipline them comes first, then Earth and Metal.
 
-The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 庚 (Metal), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 庚 (Metal), in that order, for this birth month. It leads only when it asks for warmth in winter or water in summer. Here strength decides, and the table is a second view.
 
 Useful elements: Water 水, Earth 土 and Metal 金. Elements to go easy on: Fire 火 and Wood 木.
 
@@ -209,7 +212,10 @@ Next, 2031 to 2041, 壬午 (Water over Fire) adds to what your chart already has
 
 2027, the year 丁未 (Fire over Earth) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 未–午 combine (Fire/Earth) (your hour pillar); Completes 巳午未 Fire frame (your day and hour pillar). Themes: Friend (比肩): Teamwork, partners and friends come forward, along with more competition for the same resources. Good for independence, less so for sharing money. Eating God (食神): Creative work, learning by doing, food, fun and health all pick up. Good for starting work you enjoy.
 
-2028, the year 戊申 (Earth over Metal) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 申–寅 clash (your month pillar); 申–寅 punishment (ungrateful) (your month pillar); 申–巳 combine (Water) (your day pillar); 申–巳 destruction (your day pillar); 申–巳 punishment (ungrateful) (your day pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Direct Wealth (正财): Stable earnings, careful saving and responsibility. For men, often relationship and marriage themes.
+2028, the year 戊申 (Earth over Metal) brings the elements your chart needs, so effort tends to pay off and doors open more easily. Interactions: 申–寅 clash (your month pillar); 申–寅 punishment (ungrateful) (your month pillar); 申–巳 combine (Water) (your day pillar); 申–巳 destruction (your day pillar); 申–巳 punishment (ungrateful) (your day pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Direct Wealth (正财): Stable earnings, careful saving and responsibility. For men, often relationship and marriage themes.
+
+- Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.
+- After these three, your next good year is 2029.
 
 #### Practical advice 開運
 
@@ -241,17 +247,17 @@ These secondary pillars add detail to the main chart.
 
 Fields: date weekday | day pillar (納音) | month pillar | lunar date | 建除 officer | 黃道/黑道 day and its god | 28 mansion (lucky + / unlucky -) | clash and 煞 direction | 宜 suitable | 忌 avoid | 黃道 hours | solar term | for you (verdict; day stem / branch Ten Gods; links to your pillars)
 
-- 2026-12-15 Tue | 癸亥 (大海水) | 庚子 | 冬月初七 | 闭 Close | 黑道 朱雀 | 尾+ | 冲(丁巳)蛇 煞西 | 宜 沐浴 冠笄 补垣 塞穴 裁衣 修造 作梁 开柱眼 安碓磑 筑堤 开厕 断蚁 | 忌 移徙 入宅 嫁娶 祈福 开光 掘井 | 丑辰午未戌亥 | - | challenging (七杀 Seven Killings / 正官 Direct Officer; 天干合 month, 六合 month, 六破 month, 天干冲 day, 六冲 day, 反吟/天克地冲 day)
+- 2026-12-15 Tue | 癸亥 (大海水) | 庚子 | 冬月初七 | 闭 Close | 黑道 朱雀 | 尾+ | 冲(丁巳)蛇 煞西 | 宜 沐浴 冠笄 补垣 塞穴 裁衣 修造 作梁 开柱眼 安碓磑 筑堤 开厕 断蚁 | 忌 移徙 入宅 嫁娶 祈福 开光 掘井 | 丑辰午未戌亥 | - | favourable (七杀 Seven Killings / 正官 Direct Officer; 天干合 month, 六合 month, 六破 month, 天干冲 day, 六冲 day, 反吟/天克地冲 day)
 - 2026-12-16 Wed | 甲子 (海中金) | 庚子 | 冬月初八 | 建 Establish | 黃道 金匮 | 箕+ | 冲(戊午)马 煞南 | 宜 交易 进人口 祭祀 沐浴 捕捉 入殓 除服 成服 安葬 谢土 启钻 修坟 | 忌 斋醮 入宅 修造 动土 破土 | 子丑卯午申酉 | - | mixed (正印 Direct Resource / 七杀 Seven Killings; 天干冲 year, 六冲 hour, 半合 year)
 - 2026-12-17 Thu | 乙丑 (海中金) | 庚子 | 冬月初九 | 除 Remove | 黃道 天德 | 斗+ | 冲(己未)羊 煞东 | 宜 嫁娶 纳采 订盟 造车器 祭祀 祈福 造庙 安香 出火 出行 归宁 入学 入宅 交易 立券 求医 治病 修造 动土 竖柱 上梁 盖屋 起基 安门 | 忌 斋醮 伐木 作梁 安葬 行丧 | 寅卯巳申戌亥 | - | mixed (偏印 Indirect Resource / 食神 Eating God; 天干合 year, 六破 year, 六害 hour)
 - 2026-12-18 Fri | 丙寅 (炉中火) | 庚子 | 冬月初十 | 满 Full | 黑道 白虎 | 牛- | 冲(庚申)猴 煞北 | 宜 纳采 订盟 开市 交易 立券 出行 会亲友 安机械 竖柱 上梁 平治道涂 伐木 拆卸 盖屋 起基 安床 安门 解除 安葬 启钻 除服 成服 修坟 立碑 移柩 入殓 | 忌 嫁娶 动土 破土 祈福 出火 入宅 | 子丑辰巳未戌 | - | challenging (劫财 Rob Wealth / 正印 Direct Resource; 六害 day, 刑 day, 半合 hour)
 - 2026-12-19 Sat | 丁卯 (炉中火) | 庚子 | 冬月十一 | 平 Balance | 黃道 玉堂 | 女- | 冲(辛酉)鸡 煞西 | 宜 祭祀 平治道涂 除服 成服 安葬 馀事勿取 | 忌 嫁娶 入宅 纳采 订盟 掘井 | 子寅卯午未酉 | - | challenging (比肩 Friend / 偏印 Indirect Resource; 六害 year, 六破 hour, 三会 month+year)
 - 2026-12-20 Sun | 戊辰 (大林木) | 庚子 | 冬月十二 | 定 Stable | 黑道 天牢 | 虚- | 冲(壬戌)狗 煞南 | 宜 纳采 订盟 祭祀 祈福 开光 安香 出火 出行 会亲友 安机械 修造 动土 竖柱 上梁 盖屋 起基 定磉 安床 安门 拆卸 移徙 造桥 造船 安葬 破土 入殓 | 忌 开市 造庙 置产 掘井 | 寅辰巳申酉亥 | - | favourable (伤官 Hurting Officer / 伤官 Hurting Officer; 自刑 year)
-- 2026-12-21 Mon | 己巳 (大林木) | 庚子 | 冬月十三 | 执 Initiate | 黑道 玄武 | 危- | 冲(癸亥)猪 煞东 | 宜 嫁娶 冠笄 祭祀 祈福 求嗣 斋醮 进人口 会亲友 伐木 作梁 开柱眼 安床 掘井 捕捉 畋猎 | 忌 开生坟 破土 行丧 安葬 | 丑辰午未戌亥 | - | challenging (食神 Eating God / 劫财 Rob Wealth; 六害 month, 刑 month)
+- 2026-12-21 Mon | 己巳 (大林木) | 庚子 | 冬月十三 | 执 Initiate | 黑道 玄武 | 危- | 冲(癸亥)猪 煞东 | 宜 嫁娶 冠笄 祭祀 祈福 求嗣 斋醮 进人口 会亲友 伐木 作梁 开柱眼 安床 掘井 捕捉 畋猎 | 忌 开生坟 破土 行丧 安葬 | 丑辰午未戌亥 | - | mixed (食神 Eating God / 劫财 Rob Wealth; 六害 month, 刑 month)
 
 - Almanac words used above: 上梁 Setting the main beam; 交易 Trading and deals; 伐木 Felling trees; 会亲友 Meeting friends and family; 作梁 Making beams; 修坟 Repairing a grave; 修造 Repairs and building work; 入学 Starting school; 入宅 Moving into a new home; 入殓 Placing in a coffin; 冠笄 Coming-of-age rite; 出火 Moving the altar out; 出行 Travel; 动土 Breaking ground; 启钻 Opening a grave; 塞穴 Blocking holes; 嫁娶 Wedding; 安床 Placing a bed; 安机械 Installing machinery; 安碓磑 Setting up a mill; 安葬 Burial; 安门 Fitting doors; 安香 Setting up an altar; 定磉 Setting foundation stones; 平治道涂 Road works; 开光 Consecrating statues; 开厕 Building a toilet; 开市 Opening a business; 开柱眼 Drilling pillar holes; 开生坟 Preparing a grave in life; 归宁 Visiting parents after marriage; 成服 Wearing mourning clothes; 拆卸 Dismantling; 捕捉 Catching pests; 掘井 Digging a well; 斋醮 Temple rites; 断蚁 Pest control; 求医 Seeing a doctor; 求嗣 Praying for children; 沐浴 Ritual bathing; 治病 Medical treatment; 畋猎 Hunting; 盖屋 Roofing; 破土 Breaking ground for a grave; 祈福 Praying for blessings; 祭祀 Ancestor offerings; 移徙 Moving house; 移柩 Moving a coffin; 立券 Signing contracts; 立碑 Setting up a headstone; 竖柱 Raising pillars; 筑堤 Building embankments; 纳采 Betrothal gifts; 置产 Buying property; 行丧 Funeral procession; 补垣 Repairing walls; 裁衣 Making clothes; 解除 Cleansing rites; 订盟 Engagement; 谢土 Thanking the earth; 起基 Laying foundations; 进人口 Hiring staff or adopting; 造庙 Building a temple; 造桥 Building a bridge; 造船 Building a boat; 造车器 Building vehicles; 除服 Ending mourning; 馀事勿取 Nothing else.
 - 建除 officers: 建 Establish, 除 Remove, 满 Full, 平 Balance, 定 Stable, 执 Initiate, 破 Destruction, 危 Danger, 成 Success, 收 Receive, 开 Open, 闭 Close.
-- Verdicts weigh the day pillar's elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app's luck and year tables).
+- Verdicts weigh the day pillar's elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app's luck table). A year is weighed together with the ten-year pillar it falls in, and a month with its year.
 
 ## Zi Wei Dou Shu 紫微斗數
 
@@ -969,9 +975,9 @@ Dasha balance at birth: Ketu 3.19 years
 Mahadashas: Ketu 10 May 1996 to 10 May 2003; Venus 10 May 2003 to 10 May 2023; Sun 10 May 2023 to 10 May 2029; Moon 10 May 2029 to 10 May 2039; Mars 10 May 2039 to 10 May 2046; Rahu 10 May 2046 to 10 May 2064; Jupiter 10 May 2064 to 10 May 2080; Saturn 10 May 2080 to 10 May 2099; Mercury 10 May 2099 to 11 May 2116
 Now: Sun mahadasha, Saturn antardasha (16 Mar 2026 to 26 Feb 2027), Rahu pratyantardasha
 Antardashas of Sun: Sun 10 May 2023 to 28 Aug 2023; Moon 28 Aug 2023 to 27 Feb 2024; Mars 27 Feb 2024 to 3 Jul 2024; Rahu 3 Jul 2024 to 28 May 2025; Jupiter 28 May 2025 to 16 Mar 2026; Saturn 16 Mar 2026 to 26 Feb 2027; Mercury 26 Feb 2027 to 3 Jan 2028; Ketu 3 Jan 2028 to 10 May 2028; Venus 10 May 2028 to 10 May 2029
-Yogas: Budhaditya yoga (the Sun and Mercury together in one sign); Neecha Bhanga (Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon)
-Doshas: Kuja (Mangal) dosha present; Kaal Sarp partial; Kemadruma absent
-Saturn now in Pisces, 4th from the Moon. Kantaka Shani (Saturn 4th from the Moon) from 30 Mar 2025 to 23 Feb 2028; Ashtama Shani (Saturn 8th from the Moon) from 13 Jul 2034 to 28 Aug 2036; Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043, peak from 8 Dec 2046, setting from 6 Mar 2049)
+Yogas: Budhaditya yoga (the Sun and Mercury together in one sign; weakened, about 51% of births have it); Neecha Bhanga (Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon; weakened, about 40% of births have it)
+Doshas: Kuja (Mangal) dosha present; Kaal Sarp absent; Kemadruma absent
+Saturn now in Pisces, 4th from the Moon. Kantaka Shani (Saturn 4th from the Moon) from 30 Mar 2025 to 23 Feb 2028; Saturn steps out from 3 Jun 2027 to 20 Oct 2027; Ashtama Shani (Saturn 8th from the Moon) from 13 Jul 2034 to 28 Aug 2036; Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043; middle from 8 Dec 2046; setting from 6 Mar 2049); Saturn steps out from 23 Jun 2044 to 30 Aug 2044
 
 ### Profile reading
 
@@ -1076,15 +1082,15 @@ A yoga is a combination of planets with a known result. Only those whose conditi
 
 Raja, Dhana and Mahapurusha yogas need the lagna, so they are not checked without a birth time.
 
-- Budhaditya yoga (Mercury with the Sun): the Sun and Mercury together in one sign. Mercury is 3° from the Sun, inside its combustion orb, so this common yoga works quietly; it is fullest when Mercury is further away.
-- Neecha Bhanga (cancellation of debilitation): Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon. The classics (Phaladeepika, Brihat Parashara Hora Shastra) say a rescued planet gives rise after early struggle, sometimes more than an ordinary one. One rule is met.
+- Budhaditya yoga (Mercury with the Sun): the Sun and Mercury together in one sign. Mercury is 3° from the Sun, inside its combustion orb, so this common yoga works quietly; it is fullest when Mercury is further away. About 51 in 100 births have it, 20 of them without a weakness. Periods of its planets before 80: Sun 2023 to 2029.
+- Neecha Bhanga (cancellation of debilitation): Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon. The classics (Phaladeepika, Brihat Parashara Hora Shastra) say a rescued planet gives rise after early struggle, sometimes more than an ordinary one. One rule is met. About 40 in 100 births have it, 27 of them without a weakness.
 
 #### Doshas: afflictions and their cancellations दोष · Dosha
 
 Doshas are patterns that astrologers check for, above all before marriage. Most are cancelled or softened by other factors, and none decides a life. They are shown with their status so you can read them calmly.
 
 - Kuja (Mangal) dosha (the Mars affliction checked before marriage): present. Mars is in the 4th house from the Moon. It is traditionally matched with a partner who has the same dosha, and many say it softens after age 28.
-- Kaal Sarp (the serpent of time: every planet on one side of the Rahu–Ketu axis): partial, so not counted. Six planets lie on one side of the nodes and only Moon is outside, so it is not formed; some astrologers call this a partial Kaal Sarp.
+- Kaal Sarp (the serpent of time: every planet on one side of the Rahu–Ketu axis): not present. Planets lie on both sides of the Rahu–Ketu axis (1 on one side, 6 on the other).
 - Kemadruma (the lonely Moon): not present. Not formed: Venus is next to the Moon (2nd or 12th sign from it).
 
 #### Life periods: Sun and Saturn विंशोत्तरी दशा · Vimshottari
@@ -1105,17 +1111,21 @@ Next major period: Moon from 10 May 2029: a period about home, mother, feelings 
 
 #### Saturn and Sade Sati साढ़े साती · Sade Sati
 
-Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and is a time of pressure that builds maturity.
+Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and asks for more patience than usual. How it goes depends on each person’s chart.
 
 Saturn is now in Meena (Pisces), the 4th sign from your Moon. This is Kantaka Shani (Saturn 4th from the Moon, until 23 Feb 2028): home and peace of mind need extra care.
 
+Saturn steps out from 3 Jun 2027 to 20 Oct 2027, which gives you a rest.
+
 Your next Sade Sati begins on 12 Dec 2043.
+
+Jupiter is now in Simha (Leo), the 9th sign from your Moon.
 
 Saturn rewards honest work, patience and service. The traditional help is the Hanuman Chalisa or Shani mantra on Saturdays, and charity to the elderly and to working people.
 
-- Sade Sati from 3 Nov 2014 to 17 Jan 2023 (rising from 3 Nov 2014, peak from 26 Jan 2017, setting from 24 Jan 2020)
-- Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043, peak from 8 Dec 2046, setting from 6 Mar 2049)
-- Sade Sati from 5 Feb 2073 to 7 Jan 2082 (rising from 5 Feb 2073, peak from 16 Jan 2076, setting from 15 Jan 2079)
+- Sade Sati from 3 Nov 2014 to 17 Jan 2023 (rising from 3 Nov 2014; middle from 26 Jan 2017; setting from 24 Jan 2020); Saturn steps out from 29 Apr 2022 to 12 Jul 2022
+- Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043; middle from 8 Dec 2046; setting from 6 Mar 2049); Saturn steps out from 23 Jun 2044 to 30 Aug 2044
+- Sade Sati from 5 Feb 2073 to 7 Jan 2082 (rising from 5 Feb 2073; middle from 16 Jan 2076; setting from 15 Jan 2079); Saturn steps out from 31 Mar 2073 to 23 Oct 2073 and 12 Apr 2081 to 3 Aug 2081
 
 #### Birth panchang: the five limbs of your birth day जन्म पञ्चाङ्ग · Panchang
 
@@ -1510,8 +1520,8 @@ From the app's Good days finder (擇日) with all ticked arts together: each art
 Fields: date weekday | overall grade (arts for / against) | each art's grade | best times
 
 - 2026-12-15 Tue | Avoid (2 for, 2 against) | Chinese Avoid, Thai Fair, Western Good, Japanese Good, Korean Avoid, Numerology Fair, Feng shui Fair, Indian Fair | Chinese 13:00–15:00 (己未 hour: Yellow Path hour (明堂), Earth hour helps you); 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮), Earth hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命), Earth hour helps you); Thai 07:30–09:00 (day watch 2, ruled by อาทิตย์ Sun: your มนตรี planet, เทวีฤกษ์); Western 17:40–18:51 (hour of Jupiter); Japanese any time of day (大安 is good all day); Indian 10:22–11:36, taking in Abhijit muhurta, clear of Rahu Kalam 14:02–15:15
-- 2026-12-16 Wed | Fair (5 for, 2 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Excellent, Korean Good, Numerology Good, Feng shui Avoid, Indian Good | Chinese 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), Metal hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), Metal hour helps you); Western 09:10–09:59 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Indian 15:16–16:29, clear of Rahu Kalam 11:36–12:49
-- 2026-12-17 Thu | Avoid (0 for, 1 against) | Chinese Fair, Thai Fair, Western Fair, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Indian Avoid | Chinese 15:00–17:00 (甲申 hour: Yellow Path hour (司命), Metal hour helps you); 19:00–21:00 (丙戌 hour: Yellow Path hour (青龙), Earth hour helps you); 09:00–11:00 (辛巳 hour: Yellow Path hour (玉堂)); Thai 09:00–10:30 (day watch 3, ruled by อาทิตย์ Sun: your มนตรี planet, ราชาฤกษ์); Western 12:25–13:14 (hour of Jupiter); Japanese the morning, before noon (先勝: “the early one wins”)
+- 2026-12-16 Wed | Fair (6 for, 2 against) | Chinese Good, Thai Avoid, Western Good, Japanese Excellent, Korean Good, Numerology Good, Feng shui Avoid, Indian Good | Chinese 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), Metal hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), Metal hour helps you); Western 09:10–09:59 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Indian 15:16–16:29, clear of Rahu Kalam 11:36–12:49
+- 2026-12-17 Thu | Fair (1 for, 1 against) | Chinese Good, Thai Fair, Western Fair, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Indian Avoid | Chinese 15:00–17:00 (甲申 hour: Yellow Path hour (司命), Metal hour helps you); 19:00–21:00 (丙戌 hour: Yellow Path hour (青龙), Earth hour helps you); 09:00–11:00 (辛巳 hour: Yellow Path hour (玉堂)); Thai 09:00–10:30 (day watch 3, ruled by อาทิตย์ Sun: your มนตรี planet, ราชาฤกษ์); Western 12:25–13:14 (hour of Jupiter); Japanese the morning, before noon (先勝: “the early one wins”)
 - 2026-12-18 Fri | Fair (2 for, 2 against) | Chinese Avoid, Thai Avoid, Western Good, Japanese Fair, Korean Fair, Numerology Excellent, Feng shui Fair, Indian Fair | Chinese 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮), Earth hour helps you); 19:00–21:00 (戊戌 hour: Yellow Path hour (司命), Earth hour helps you); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂), Earth hour helps you); Thai 10:30–12:00 (day watch 4, ruled by เสาร์ Saturn: your เดช planet); Western 10:00–10:48 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引)
 - 2026-12-19 Sat | Good (3 for, 1 against) | Chinese Avoid, Thai Good, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Indian Good | Chinese 13:00–15:00 (丁未 hour: Yellow Path hour (天德), Earth hour helps you); Thai 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your ศรี planet); Western 07:34–08:23 (hour of Jupiter); Japanese the afternoon, from 14:00 (先負: “haste loses”); Indian 11:18–11:57, taking in Abhijit muhurta, clear of Rahu Kalam 09:11–10:24
 - 2026-12-20 Sun | Fair (3 for, 2 against) | Chinese Fair, Thai Avoid, Western Excellent, Japanese Avoid, Korean Fair, Numerology Excellent, Feng shui Fair, Indian Good | Chinese 15:00–17:00 (庚申 hour: Yellow Path hour (金匮), Metal hour helps you); 17:00–19:00 (辛酉 hour: Yellow Path hour (天德), Metal hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (青龙), Earth hour helps you); Thai 12:00–13:30 (day watch 5, ruled by เสาร์ Saturn: your เดช planet, มหัทธโนฤกษ์); Western 10:49–11:38 (hour of Jupiter); Indian 09:12–11:38, taking in Abhijit muhurta, clear of Rahu Kalam 15:17–16:30 and Bhadra
@@ -1522,8 +1532,9 @@ Best days, best first:
 - 2026-12-18 Fri (Fair): Chinese: Day pillar 丙寅. (but Black Path day (白虎).) · Thai: In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose. (but The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).) · Western: The Moon is waxing (56% of the way to full): good for things that should grow.; Transiting Venus trine your natal Sun: a helpful link to you. · Japanese: The day star 三碧木星 supports your main star 九紫火星.; 友引 Pull a friend: good in the morning and evening. · Korean: - · Numerology: Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.; Your Personal Month 8 also suits this. · Feng shui: - (but Day star 三碧 Three Jade: the quarrel star; disputes and gossip come easily.) · Indian: Panchang at sunrise (06:45): Shukla Navami, Uttara Bhadrapada, Vyatipata yoga, Balava karana.; Shukla Dashami: a favourable tithi. (but The only good muhurta starts at 02:44 the next morning, so most people would pick another day.)
 - 2026-12-20 Sun (Fair): Chinese: Day pillar 戊辰.; Officer 定 Stable is a good officer. (but Black Path day (天牢).) · Thai: Lucky lunar day: ดิถีสิทธิโชค.; Sunday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose. (but An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.) · Western: The Moon is in Taurus at midday, a sign that suits this purpose.; The Moon is exalted in Taurus: steady and fruitful. · Japanese: - (but 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.) · Korean: 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals). · Numerology: Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.; Your Personal Month 8 also suits this. · Feng shui: 定 Stable day: a good officer. (but Day star 五黃 Five Yellow: the Five Yellow, the heaviest misfortune star.) · Indian: Panchang at sunrise (06:46): Shukla Ekadashi, Ashwini, Parigha yoga, Vanija karana.; Shukla Ekadashi: a favourable tithi. (but Parigha yoga at that time: counted inauspicious.)
 - 2026-12-16 Wed (Fair): Chinese: Day pillar 甲子.; Yellow Path day (金匮). · Thai: - (but The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).) · Western: The Moon is waxing (43% of the way to full): good for things that should grow.; Transiting Moon conjunct your natal Sun: a helpful link to you. · Japanese: 天赦日 Heaven’s pardon day: the luckiest day in the Japanese calendar, when heaven forgives everything; good for any start.; 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow). (but 赤口 Red mouth: unlucky except at noon (11:00–13:00).) · Korean: 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip. · Numerology: Personal Day 6: home, family, caring, beauty, fixing relationships, hosting.; The Personal Day equals your Life Path 6: a day that feels like your own. · Feng shui: Day star 一白 One White: one of the three white stars, auspicious for most matters. (but 歲破日 Year breaker day: the day branch 子 clashes the year's 午, the worst kind of day in the year.) · Indian: Panchang at sunrise (06:43): Shukla Saptami, Shatabhisha, Vajra yoga, Garaja karana.; Shukla Saptami: a favourable tithi. (but Sankranti (the Sun changes sign today): avoided for muhurta.)
+- 2026-12-17 Thu (Fair): Chinese: Day pillar 乙丑.; Yellow Path day (天德). · Thai: Thursday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose. (but Unlucky lunar-day names: ทรธึก, ทัคธทิน, กาลโชค, กาลสูร, กาลทัณฑ์, โลกาวินาศ, วินาศ, มฤตยู.) · Western: The Moon is waxing (49% of the way to full): good for things that should grow.; Transiting Venus trine your natal Sun: a helpful link to you. (but The Moon is void of course 14:42–23:35: do not start then.) · Japanese: 先勝 Win first: good in the morning, poor in the afternoon. · Korean: 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites). · Numerology: Your Personal Month 8 also suits this.; Universal Day 3: socialising, writing, presenting, creative work, celebrations. (but Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.) · Feng shui: - (but Day star 二黑 Two Black: the sickness star.) · Indian: Panchang at sunrise (06:44): Shukla Ashtami, Purva Bhadrapada, Siddhi yoga, Vishti karana.; It moves into Uttara Bhadrapada at 19:00. (but The Moon is in Purva Bhadrapada, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.)
 
-Days to avoid for this purpose: 2026-12-15, 2026-12-17, 2026-12-21.
+Days to avoid for this purpose: 2026-12-15, 2026-12-21.
 
 ## Suggested prompt (edit before sending)
 
@@ -1597,6 +1608,7 @@ Ten Gods share: Rob Wealth 24.44%, Hurting Officer 21.11%, Friend 18.89%, Direct
 
 #### The app's own analysis (check it, do not just repeat it)
 Day Master strength: Strong (60% support; month 寅 Wood, 相)
+Settled by: support or restrain (扶抑); roots 6.5
 Favourable elements: Water, Earth, Metal. Unfavourable: Fire, Wood
 Pattern: 傷官格 Hurting Officer pattern
 Symbolic stars: 太極貴人 Tai Ji Nobleman in month; 祿神 Prosperity in hour; 驛馬 Travelling Horse in month; 劫煞 Robbing in day; 桃花 Peach Blossom in hour; 劫煞 Robbing in month; 國印貴人 National Seal in month; 國印貴人 National Seal in year; 福星貴人 Fortune Star in hour; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in hour; 天喜 Heavenly Happiness in day; 災煞 Disaster in hour; 孤鸞 Lonely Phoenix in day; 孤辰 Solitary in day
@@ -1641,9 +1653,11 @@ Supporting points (Companion and Resource) are 60% of the chart.
 
 The month branch 寅 is Wood, so the Day Master is 相 in its season (supported).
 
+The points are close, so roots (通根) come next: strong in the month, day and hour, 1 of its own kind in the stems, a weight of 6.5, and a birth month that feeds you. That makes the Day Master strong.
+
 Companions (Fire) are the main source of strength, so Water (Influence) to discipline them comes first, then Earth and Metal.
 
-The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 庚 (Metal), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 庚 (Metal), in that order, for this birth month. It leads only when it asks for warmth in winter or water in summer. Here strength decides, and the table is a second view.
 
 Useful elements: Water 水, Earth 土 and Metal 金. Elements to go easy on: Fire 火 and Wood 木.
 
@@ -1750,7 +1764,10 @@ Next, 2031 to 2041, 壬午 (Water over Fire) adds to what your chart already has
 
 2027, the year 丁未 (Fire over Earth) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 未–午 combine (Fire/Earth) (your hour pillar); Completes 巳午未 Fire frame (your day and hour pillar). Themes: Friend (比肩): Teamwork, partners and friends come forward, along with more competition for the same resources. Good for independence, less so for sharing money. Eating God (食神): Creative work, learning by doing, food, fun and health all pick up. Good for starting work you enjoy.
 
-2028, the year 戊申 (Earth over Metal) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 申–寅 clash (your month pillar); 申–寅 punishment (ungrateful) (your month pillar); 申–巳 combine (Water) (your day pillar); 申–巳 destruction (your day pillar); 申–巳 punishment (ungrateful) (your day pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Direct Wealth (正财): Stable earnings, careful saving and responsibility. For men, often relationship and marriage themes.
+2028, the year 戊申 (Earth over Metal) brings the elements your chart needs, so effort tends to pay off and doors open more easily. Interactions: 申–寅 clash (your month pillar); 申–寅 punishment (ungrateful) (your month pillar); 申–巳 combine (Water) (your day pillar); 申–巳 destruction (your day pillar); 申–巳 punishment (ungrateful) (your day pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Direct Wealth (正财): Stable earnings, careful saving and responsibility. For men, often relationship and marriage themes.
+
+- Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.
+- After these three, your next good year is 2029.
 
 #### Practical advice 開運
 
@@ -1782,17 +1799,17 @@ These secondary pillars add detail to the main chart.
 
 Fields: date weekday | day pillar (納音) | month pillar | lunar date | 建除 officer | 黃道/黑道 day and its god | 28 mansion (lucky + / unlucky -) | clash and 煞 direction | 宜 suitable | 忌 avoid | 黃道 hours | solar term | for you (verdict; day stem / branch Ten Gods; links to your pillars)
 
-- 2026-12-15 Tue | 癸亥 (大海水) | 庚子 | 冬月初七 | 闭 Close | 黑道 朱雀 | 尾+ | 冲(丁巳)蛇 煞西 | 宜 沐浴 冠笄 补垣 塞穴 裁衣 修造 作梁 开柱眼 安碓磑 筑堤 开厕 断蚁 | 忌 移徙 入宅 嫁娶 祈福 开光 掘井 | 丑辰午未戌亥 | - | challenging (七杀 Seven Killings / 正官 Direct Officer; 天干合 month, 六合 month, 六破 month, 天干冲 day, 六冲 day, 反吟/天克地冲 day)
+- 2026-12-15 Tue | 癸亥 (大海水) | 庚子 | 冬月初七 | 闭 Close | 黑道 朱雀 | 尾+ | 冲(丁巳)蛇 煞西 | 宜 沐浴 冠笄 补垣 塞穴 裁衣 修造 作梁 开柱眼 安碓磑 筑堤 开厕 断蚁 | 忌 移徙 入宅 嫁娶 祈福 开光 掘井 | 丑辰午未戌亥 | - | favourable (七杀 Seven Killings / 正官 Direct Officer; 天干合 month, 六合 month, 六破 month, 天干冲 day, 六冲 day, 反吟/天克地冲 day)
 - 2026-12-16 Wed | 甲子 (海中金) | 庚子 | 冬月初八 | 建 Establish | 黃道 金匮 | 箕+ | 冲(戊午)马 煞南 | 宜 交易 进人口 祭祀 沐浴 捕捉 入殓 除服 成服 安葬 谢土 启钻 修坟 | 忌 斋醮 入宅 修造 动土 破土 | 子丑卯午申酉 | - | mixed (正印 Direct Resource / 七杀 Seven Killings; 天干冲 year, 六冲 hour, 半合 year)
 - 2026-12-17 Thu | 乙丑 (海中金) | 庚子 | 冬月初九 | 除 Remove | 黃道 天德 | 斗+ | 冲(己未)羊 煞东 | 宜 嫁娶 纳采 订盟 造车器 祭祀 祈福 造庙 安香 出火 出行 归宁 入学 入宅 交易 立券 求医 治病 修造 动土 竖柱 上梁 盖屋 起基 安门 | 忌 斋醮 伐木 作梁 安葬 行丧 | 寅卯巳申戌亥 | - | mixed (偏印 Indirect Resource / 食神 Eating God; 天干合 year, 六破 year, 六害 hour)
 - 2026-12-18 Fri | 丙寅 (炉中火) | 庚子 | 冬月初十 | 满 Full | 黑道 白虎 | 牛- | 冲(庚申)猴 煞北 | 宜 纳采 订盟 开市 交易 立券 出行 会亲友 安机械 竖柱 上梁 平治道涂 伐木 拆卸 盖屋 起基 安床 安门 解除 安葬 启钻 除服 成服 修坟 立碑 移柩 入殓 | 忌 嫁娶 动土 破土 祈福 出火 入宅 | 子丑辰巳未戌 | - | challenging (劫财 Rob Wealth / 正印 Direct Resource; 六害 day, 刑 day, 半合 hour)
 - 2026-12-19 Sat | 丁卯 (炉中火) | 庚子 | 冬月十一 | 平 Balance | 黃道 玉堂 | 女- | 冲(辛酉)鸡 煞西 | 宜 祭祀 平治道涂 除服 成服 安葬 馀事勿取 | 忌 嫁娶 入宅 纳采 订盟 掘井 | 子寅卯午未酉 | - | challenging (比肩 Friend / 偏印 Indirect Resource; 六害 year, 六破 hour, 三会 month+year)
 - 2026-12-20 Sun | 戊辰 (大林木) | 庚子 | 冬月十二 | 定 Stable | 黑道 天牢 | 虚- | 冲(壬戌)狗 煞南 | 宜 纳采 订盟 祭祀 祈福 开光 安香 出火 出行 会亲友 安机械 修造 动土 竖柱 上梁 盖屋 起基 定磉 安床 安门 拆卸 移徙 造桥 造船 安葬 破土 入殓 | 忌 开市 造庙 置产 掘井 | 寅辰巳申酉亥 | - | favourable (伤官 Hurting Officer / 伤官 Hurting Officer; 自刑 year)
-- 2026-12-21 Mon | 己巳 (大林木) | 庚子 | 冬月十三 | 执 Initiate | 黑道 玄武 | 危- | 冲(癸亥)猪 煞东 | 宜 嫁娶 冠笄 祭祀 祈福 求嗣 斋醮 进人口 会亲友 伐木 作梁 开柱眼 安床 掘井 捕捉 畋猎 | 忌 开生坟 破土 行丧 安葬 | 丑辰午未戌亥 | - | challenging (食神 Eating God / 劫财 Rob Wealth; 六害 month, 刑 month)
+- 2026-12-21 Mon | 己巳 (大林木) | 庚子 | 冬月十三 | 执 Initiate | 黑道 玄武 | 危- | 冲(癸亥)猪 煞东 | 宜 嫁娶 冠笄 祭祀 祈福 求嗣 斋醮 进人口 会亲友 伐木 作梁 开柱眼 安床 掘井 捕捉 畋猎 | 忌 开生坟 破土 行丧 安葬 | 丑辰午未戌亥 | - | mixed (食神 Eating God / 劫财 Rob Wealth; 六害 month, 刑 month)
 
 - Almanac words used above: 上梁 Setting the main beam; 交易 Trading and deals; 伐木 Felling trees; 会亲友 Meeting friends and family; 作梁 Making beams; 修坟 Repairing a grave; 修造 Repairs and building work; 入学 Starting school; 入宅 Moving into a new home; 入殓 Placing in a coffin; 冠笄 Coming-of-age rite; 出火 Moving the altar out; 出行 Travel; 动土 Breaking ground; 启钻 Opening a grave; 塞穴 Blocking holes; 嫁娶 Wedding; 安床 Placing a bed; 安机械 Installing machinery; 安碓磑 Setting up a mill; 安葬 Burial; 安门 Fitting doors; 安香 Setting up an altar; 定磉 Setting foundation stones; 平治道涂 Road works; 开光 Consecrating statues; 开厕 Building a toilet; 开市 Opening a business; 开柱眼 Drilling pillar holes; 开生坟 Preparing a grave in life; 归宁 Visiting parents after marriage; 成服 Wearing mourning clothes; 拆卸 Dismantling; 捕捉 Catching pests; 掘井 Digging a well; 斋醮 Temple rites; 断蚁 Pest control; 求医 Seeing a doctor; 求嗣 Praying for children; 沐浴 Ritual bathing; 治病 Medical treatment; 畋猎 Hunting; 盖屋 Roofing; 破土 Breaking ground for a grave; 祈福 Praying for blessings; 祭祀 Ancestor offerings; 移徙 Moving house; 移柩 Moving a coffin; 立券 Signing contracts; 立碑 Setting up a headstone; 竖柱 Raising pillars; 筑堤 Building embankments; 纳采 Betrothal gifts; 置产 Buying property; 行丧 Funeral procession; 补垣 Repairing walls; 裁衣 Making clothes; 解除 Cleansing rites; 订盟 Engagement; 谢土 Thanking the earth; 起基 Laying foundations; 进人口 Hiring staff or adopting; 造庙 Building a temple; 造桥 Building a bridge; 造船 Building a boat; 造车器 Building vehicles; 除服 Ending mourning; 馀事勿取 Nothing else.
 - 建除 officers: 建 Establish, 除 Remove, 满 Full, 平 Balance, 定 Stable, 执 Initiate, 破 Destruction, 危 Danger, 成 Success, 收 Receive, 开 Open, 闭 Close.
-- Verdicts weigh the day pillar's elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app's luck and year tables).
+- Verdicts weigh the day pillar's elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app's luck table). A year is weighed together with the ten-year pillar it falls in, and a month with its year.
 
 ## Zi Wei Dou Shu 紫微斗數
 
@@ -2510,9 +2527,9 @@ Dasha balance at birth: Ketu 3.19 years
 Mahadashas: Ketu 10 May 1996 to 10 May 2003; Venus 10 May 2003 to 10 May 2023; Sun 10 May 2023 to 10 May 2029; Moon 10 May 2029 to 10 May 2039; Mars 10 May 2039 to 10 May 2046; Rahu 10 May 2046 to 10 May 2064; Jupiter 10 May 2064 to 10 May 2080; Saturn 10 May 2080 to 10 May 2099; Mercury 10 May 2099 to 11 May 2116
 Now: Sun mahadasha, Saturn antardasha (16 Mar 2026 to 26 Feb 2027), Rahu pratyantardasha
 Antardashas of Sun: Sun 10 May 2023 to 28 Aug 2023; Moon 28 Aug 2023 to 27 Feb 2024; Mars 27 Feb 2024 to 3 Jul 2024; Rahu 3 Jul 2024 to 28 May 2025; Jupiter 28 May 2025 to 16 Mar 2026; Saturn 16 Mar 2026 to 26 Feb 2027; Mercury 26 Feb 2027 to 3 Jan 2028; Ketu 3 Jan 2028 to 10 May 2028; Venus 10 May 2028 to 10 May 2029
-Yogas: Budhaditya yoga (the Sun and Mercury together in one sign); Neecha Bhanga (Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon)
-Doshas: Kuja (Mangal) dosha present; Kaal Sarp partial; Kemadruma absent
-Saturn now in Pisces, 4th from the Moon. Kantaka Shani (Saturn 4th from the Moon) from 30 Mar 2025 to 23 Feb 2028; Ashtama Shani (Saturn 8th from the Moon) from 13 Jul 2034 to 28 Aug 2036; Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043, peak from 8 Dec 2046, setting from 6 Mar 2049)
+Yogas: Budhaditya yoga (the Sun and Mercury together in one sign; weakened, about 51% of births have it); Neecha Bhanga (Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon; weakened, about 40% of births have it)
+Doshas: Kuja (Mangal) dosha present; Kaal Sarp absent; Kemadruma absent
+Saturn now in Pisces, 4th from the Moon. Kantaka Shani (Saturn 4th from the Moon) from 30 Mar 2025 to 23 Feb 2028; Saturn steps out from 3 Jun 2027 to 20 Oct 2027; Ashtama Shani (Saturn 8th from the Moon) from 13 Jul 2034 to 28 Aug 2036; Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043; middle from 8 Dec 2046; setting from 6 Mar 2049); Saturn steps out from 23 Jun 2044 to 30 Aug 2044
 
 ### Profile reading
 
@@ -2617,15 +2634,15 @@ A yoga is a combination of planets with a known result. Only those whose conditi
 
 Raja, Dhana and Mahapurusha yogas need the lagna, so they are not checked without a birth time.
 
-- Budhaditya yoga (Mercury with the Sun): the Sun and Mercury together in one sign. Mercury is 3° from the Sun, inside its combustion orb, so this common yoga works quietly; it is fullest when Mercury is further away.
-- Neecha Bhanga (cancellation of debilitation): Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon. The classics (Phaladeepika, Brihat Parashara Hora Shastra) say a rescued planet gives rise after early struggle, sometimes more than an ordinary one. One rule is met.
+- Budhaditya yoga (Mercury with the Sun): the Sun and Mercury together in one sign. Mercury is 3° from the Sun, inside its combustion orb, so this common yoga works quietly; it is fullest when Mercury is further away. About 51 in 100 births have it, 20 of them without a weakness. Periods of its planets before 80: Sun 2023 to 2029.
+- Neecha Bhanga (cancellation of debilitation): Saturn, debilitated, is rescued because Mars, lord of the sign it falls in, is in a kendra from the Moon. The classics (Phaladeepika, Brihat Parashara Hora Shastra) say a rescued planet gives rise after early struggle, sometimes more than an ordinary one. One rule is met. About 40 in 100 births have it, 27 of them without a weakness.
 
 #### Doshas: afflictions and their cancellations दोष · Dosha
 
 Doshas are patterns that astrologers check for, above all before marriage. Most are cancelled or softened by other factors, and none decides a life. They are shown with their status so you can read them calmly.
 
 - Kuja (Mangal) dosha (the Mars affliction checked before marriage): present. Mars is in the 4th house from the Moon. It is traditionally matched with a partner who has the same dosha, and many say it softens after age 28.
-- Kaal Sarp (the serpent of time: every planet on one side of the Rahu–Ketu axis): partial, so not counted. Six planets lie on one side of the nodes and only Moon is outside, so it is not formed; some astrologers call this a partial Kaal Sarp.
+- Kaal Sarp (the serpent of time: every planet on one side of the Rahu–Ketu axis): not present. Planets lie on both sides of the Rahu–Ketu axis (1 on one side, 6 on the other).
 - Kemadruma (the lonely Moon): not present. Not formed: Venus is next to the Moon (2nd or 12th sign from it).
 
 #### Life periods: Sun and Saturn विंशोत्तरी दशा · Vimshottari
@@ -2646,17 +2663,21 @@ Next major period: Moon from 10 May 2029: a period about home, mother, feelings 
 
 #### Saturn and Sade Sati साढ़े साती · Sade Sati
 
-Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and is a time of pressure that builds maturity.
+Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and asks for more patience than usual. How it goes depends on each person’s chart.
 
 Saturn is now in Meena (Pisces), the 4th sign from your Moon. This is Kantaka Shani (Saturn 4th from the Moon, until 23 Feb 2028): home and peace of mind need extra care.
 
+Saturn steps out from 3 Jun 2027 to 20 Oct 2027, which gives you a rest.
+
 Your next Sade Sati begins on 12 Dec 2043.
+
+Jupiter is now in Simha (Leo), the 9th sign from your Moon.
 
 Saturn rewards honest work, patience and service. The traditional help is the Hanuman Chalisa or Shani mantra on Saturdays, and charity to the elderly and to working people.
 
-- Sade Sati from 3 Nov 2014 to 17 Jan 2023 (rising from 3 Nov 2014, peak from 26 Jan 2017, setting from 24 Jan 2020)
-- Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043, peak from 8 Dec 2046, setting from 6 Mar 2049)
-- Sade Sati from 5 Feb 2073 to 7 Jan 2082 (rising from 5 Feb 2073, peak from 16 Jan 2076, setting from 15 Jan 2079)
+- Sade Sati from 3 Nov 2014 to 17 Jan 2023 (rising from 3 Nov 2014; middle from 26 Jan 2017; setting from 24 Jan 2020); Saturn steps out from 29 Apr 2022 to 12 Jul 2022
+- Sade Sati from 12 Dec 2043 to 25 Feb 2052 (rising from 12 Dec 2043; middle from 8 Dec 2046; setting from 6 Mar 2049); Saturn steps out from 23 Jun 2044 to 30 Aug 2044
+- Sade Sati from 5 Feb 2073 to 7 Jan 2082 (rising from 5 Feb 2073; middle from 16 Jan 2076; setting from 15 Jan 2079); Saturn steps out from 31 Mar 2073 to 23 Oct 2073 and 12 Apr 2081 to 3 Aug 2081
 
 #### Birth panchang: the five limbs of your birth day जन्म पञ्चाङ्ग · Panchang
 
@@ -3051,8 +3072,8 @@ From the app's Good days finder (擇日) with all ticked arts together: each art
 Fields: date weekday | overall grade (arts for / against) | each art's grade | best times
 
 - 2026-12-15 Tue | Avoid (2 for, 2 against) | Chinese Avoid, Thai Fair, Western Good, Japanese Good, Korean Avoid, Numerology Fair, Feng shui Fair, Indian Fair | Chinese 13:00–15:00 (己未 hour: Yellow Path hour (明堂), Earth hour helps you); 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮), Earth hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命), Earth hour helps you); Thai 07:30–09:00 (day watch 2, ruled by อาทิตย์ Sun: your มนตรี planet, เทวีฤกษ์); Western 12:12–13:09 (hour of Jupiter); Japanese any time of day (大安 is good all day); Indian 10:48–12:12, taking in Abhijit muhurta, clear of Rahu Kalam 15:02–16:27
-- 2026-12-16 Wed | Fair (5 for, 2 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Excellent, Korean Good, Numerology Good, Feng shui Avoid, Indian Good | Chinese 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), Metal hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), Metal hour helps you); Western 09:23–10:20 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Indian 07:00–07:58, clear of Rahu Kalam 12:13–13:38
-- 2026-12-17 Thu | Avoid (0 for, 1 against) | Chinese Fair, Thai Fair, Western Fair, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Indian Avoid | Chinese 15:00–17:00 (甲申 hour: Yellow Path hour (司命), Metal hour helps you); 19:00–21:00 (丙戌 hour: Yellow Path hour (青龙), Earth hour helps you); 09:00–11:00 (辛巳 hour: Yellow Path hour (玉堂)); Thai 09:00–10:30 (day watch 3, ruled by อาทิตย์ Sun: your มนตรี planet, ราชาฤกษ์); Western 08:27–09:24 (hour of Sun); Japanese the morning, before noon (先勝: “the early one wins”)
+- 2026-12-16 Wed | Fair (6 for, 2 against) | Chinese Good, Thai Avoid, Western Good, Japanese Excellent, Korean Good, Numerology Good, Feng shui Avoid, Indian Good | Chinese 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), Metal hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), Metal hour helps you); Western 09:23–10:20 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Indian 07:00–07:58, clear of Rahu Kalam 12:13–13:38
+- 2026-12-17 Thu | Fair (1 for, 1 against) | Chinese Good, Thai Fair, Western Fair, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Indian Avoid | Chinese 15:00–17:00 (甲申 hour: Yellow Path hour (司命), Metal hour helps you); 19:00–21:00 (丙戌 hour: Yellow Path hour (青龙), Earth hour helps you); 09:00–11:00 (辛巳 hour: Yellow Path hour (玉堂)); Thai 09:00–10:30 (day watch 3, ruled by อาทิตย์ Sun: your มนตรี planet, ราชาฤกษ์); Western 08:27–09:24 (hour of Sun); Japanese the morning, before noon (先勝: “the early one wins”)
 - 2026-12-18 Fri | Fair (2 for, 2 against) | Chinese Avoid, Thai Avoid, Western Good, Japanese Fair, Korean Fair, Numerology Excellent, Feng shui Fair, Indian Fair | Chinese 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮), Earth hour helps you); 19:00–21:00 (戊戌 hour: Yellow Path hour (司命), Earth hour helps you); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂), Earth hour helps you); Thai 10:30–12:00 (day watch 4, ruled by เสาร์ Saturn: your เดช planet); Western 10:21–11:17 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引)
 - 2026-12-19 Sat | Good (3 for, 1 against) | Chinese Avoid, Thai Good, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Indian Good | Chinese 13:00–15:00 (丁未 hour: Yellow Path hour (天德), Earth hour helps you); Thai 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your ศรี planet); Western 07:31–08:28 (hour of Jupiter); Japanese the afternoon, from 14:00 (先負: “haste loses”); Indian 11:52–12:37, taking in Abhijit muhurta, clear of Rahu Kalam 09:25–10:50
 - 2026-12-20 Sun | Fair (3 for, 2 against) | Chinese Fair, Thai Avoid, Western Excellent, Japanese Avoid, Korean Fair, Numerology Excellent, Feng shui Fair, Indian Good | Chinese 15:00–17:00 (庚申 hour: Yellow Path hour (金匮), Metal hour helps you); 17:00–19:00 (辛酉 hour: Yellow Path hour (天德), Metal hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (青龙), Earth hour helps you); Thai 12:00–13:30 (day watch 5, ruled by เสาร์ Saturn: your เดช planet, มหัทธโนฤกษ์); Western 11:18–12:15 (hour of Jupiter); Indian 09:25–10:48, clear of Rahu Kalam 16:30–17:54 and Bhadra
@@ -3063,8 +3084,9 @@ Best days, best first:
 - 2026-12-18 Fri (Fair): Chinese: Day pillar 丙寅. (but Black Path day (白虎).) · Thai: In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose. (but The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).) · Western: The Moon is waxing (56% of the way to full): good for things that should grow.; Transiting Venus trine your natal Sun: a helpful link to you. · Japanese: The day star 三碧木星 supports your main star 九紫火星.; 友引 Pull a friend: good in the morning and evening. · Korean: - · Numerology: Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.; Your Personal Month 8 also suits this. · Feng shui: - (but Day star 三碧 Three Jade: the quarrel star; disputes and gossip come easily.) · Indian: Panchang at sunrise (06:34): Shukla Navami, Uttara Bhadrapada, Vyatipata yoga, Balava karana.; Shukla Dashami: a favourable tithi. (but The only good muhurta starts at 00:44 the next morning, so most people would pick another day.)
 - 2026-12-20 Sun (Fair): Chinese: Day pillar 戊辰.; Officer 定 Stable is a good officer. (but Black Path day (天牢).) · Thai: Lucky lunar day: ดิถีสิทธิโชค.; Sunday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose. (but An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.) · Western: The Moon is in Taurus at midday, a sign that suits this purpose.; The Moon is exalted in Taurus: steady and fruitful. · Japanese: - (but 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.) · Korean: 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals). · Numerology: Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.; Your Personal Month 8 also suits this. · Feng shui: 定 Stable day: a good officer. (but Day star 五黃 Five Yellow: the Five Yellow, the heaviest misfortune star.) · Indian: Panchang at sunrise (06:35): Shukla Ekadashi, Ashwini, Parigha yoga, Vanija karana.; Shukla Ekadashi: a favourable tithi. (but Vishti (Bhadra) karana 10:48–21:45: no auspicious work in that time.)
 - 2026-12-16 Wed (Fair): Chinese: Day pillar 甲子.; Yellow Path day (金匮). · Thai: - (but The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).) · Western: The Moon is waxing (43% of the way to full): good for things that should grow.; Transiting Moon conjunct your natal Sun: a helpful link to you. · Japanese: 天赦日 Heaven’s pardon day: the luckiest day in the Japanese calendar, when heaven forgives everything; good for any start.; 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow). (but 赤口 Red mouth: unlucky except at noon (11:00–13:00).) · Korean: 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip. · Numerology: Personal Day 6: home, family, caring, beauty, fixing relationships, hosting.; The Personal Day equals your Life Path 6: a day that feels like your own. · Feng shui: Day star 一白 One White: one of the three white stars, auspicious for most matters. (but 歲破日 Year breaker day: the day branch 子 clashes the year's 午, the worst kind of day in the year.) · Indian: Panchang at sunrise (06:33): Shukla Saptami, Shatabhisha, Vajra yoga, Garaja karana.; Shukla Saptami: a favourable tithi. (but Sankranti (the Sun changes sign today): avoided for muhurta.)
+- 2026-12-17 Thu (Fair): Chinese: Day pillar 乙丑.; Yellow Path day (天德). · Thai: Thursday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose. (but Unlucky lunar-day names: ทรธึก, ทัคธทิน, กาลโชค, กาลสูร, กาลทัณฑ์, โลกาวินาศ, วินาศ, มฤตยู.) · Western: The Moon is waxing (50% of the way to full): good for things that should grow.; Transiting Venus trine your natal Sun: a helpful link to you. (but The Moon is void of course 12:42–21:35: do not start then.) · Japanese: 先勝 Win first: good in the morning, poor in the afternoon. · Korean: 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites). · Numerology: Your Personal Month 8 also suits this.; Universal Day 3: socialising, writing, presenting, creative work, celebrations. (but Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.) · Feng shui: - (but Day star 二黑 Two Black: the sickness star.) · Indian: Panchang at sunrise (06:34): Shukla Ashtami, Purva Bhadrapada, Siddhi yoga, Vishti karana.; It moves into Uttara Bhadrapada at 17:01. (but The Moon is in Purva Bhadrapada, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.)
 
-Days to avoid for this purpose: 2026-12-15, 2026-12-17, 2026-12-21.
+Days to avoid for this purpose: 2026-12-15, 2026-12-21.
 
 ## Suggested prompt (edit before sending)
 

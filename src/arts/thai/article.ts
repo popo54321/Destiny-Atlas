@@ -72,7 +72,7 @@ export const thai: Article = {
       heading: 'Schools and disagreements',
       paras: [
         'The biggest split is over where the planets are. Traditional astrologers use the almanac method (สุริยยาตร). Others take true positions from modern astronomy and shift them by an Indian ayanamsa, usually Lahiri. The two can differ by about a degree, enough to move the rising sign or a planet into the next sign near a boundary.',
-        'There are also disagreements over when the birth day starts (06:00, sunrise or midnight), over some lunar-date tables (ดิถี), and over the rules of northern Lanna texts against the central Thai ones. For each lunar month the Isan books name two weekdays, one to keep free of celebrations (วันจม) and one that suits them (วันฟู). Other calendars give the same two names to other days, sometimes the exact opposite, because they follow other books. The app counts the Isan days only if you choose Isan in Settings. Alongside the main tradition, Thailand has popular systems of its own, such as seven-number astrology (เลข ๗ ตัว) and the fortune manual Phrommachat (พรหมชาติ), and some Thai astrologers use the German Uranian method.',
+        'There are also disagreements over when the birth day starts (06:00, sunrise or midnight), over some lunar-date tables (ดิถี), and over the rules of northern Lanna texts against the central Thai ones. For each lunar month the Isan books name two weekdays, one to keep free of celebrations (วันจม) and one that suits them (วันฟู). Other calendars give the same two names to other days, sometimes the exact opposite, because they follow other books. The north has its own way too: its month numbers run two ahead of the central ones, and each month has weekdays kept free of celebrations (วันเสีย). The app counts the days of either region only if you choose it in Settings. Alongside the main tradition, Thailand has popular systems of its own, such as seven-number astrology (เลข ๗ ตัว) and the fortune manual Phrommachat (พรหมชาติ), and some Thai astrologers use the German Uranian method.',
       ],
     },
     {
@@ -134,6 +134,7 @@ export const thai: Article = {
     'For ยามอุบากอง: Tri Petch Insurance, Thairath (26 January 2026), ENNXO and Kapook, which retell one Thai tradition, and the Khmer site Hora Khmer, whose table is the same',
     'For couples by birth year: I e-Paper (2010), and Chap Pin, Kbuon Tumrong Kar (1965), a Khmer book, as reprinted by Nokor Dragon News',
     'For Isan วันจม and วันฟู: ฮีตครรลองครองอีสาน (2 August 2022), which names ตำรามรดกอีสาน by สวิง บุญเจิม, and Mahamodo’s Isan page',
+    'For northern วันเสีย and วันหัวเรียงหมอน: the Lanna calendars of Chiang Mai University (2020 to 2022, 2025 and 2026) and Rajamangala University of Technology Lanna (2022, 2025 and 2026), and วันดี วันเสีย ฤกษ์ยาม ตามปฏิทินล้านนา, Wat That Kham (2014)',
     'For the elephant rhyme: the handbook of Chiang Khian, Chiang Rai (2012), and four other pages that count the same days as lucky',
   ],
 }

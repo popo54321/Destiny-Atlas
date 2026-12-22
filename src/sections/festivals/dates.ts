@@ -282,12 +282,15 @@ export const DATED_IDS: readonly string[] = Object.keys(RULES)
 const cache = new Map<string, FestivalDate[]>()
 
 /** Every time a festival falls in a Gregorian year, in date order: once for most, more for a monthly holy day. */
-export function festivalDates(id: string, year: number): FestivalDate[] {
+export const festivalDates = (id: string, year: number): FestivalDate[] => datesOf({ id }, year)
+
+/** The same for a festival itself: one from a world file brings its own rule (J100). */
+export function datesOf({ id, dates }: { id: string; dates?: (year: number) => FestivalDate[] }, year: number): FestivalDate[] {
   if (year < FESTIVAL_YEARS.from || year > FESTIVAL_YEARS.to) return []
   const key = `${id}@${year}`
   let v = cache.get(key)
   if (!v) {
-    const got = RULES[id]?.(year) ?? []
+    const got = (dates ?? RULES[id])?.(year) ?? []
     cache.set(key, (v = Array.isArray(got) ? got : [got]))
   }
   return v

@@ -1,5 +1,6 @@
 // The shape of the Charms section's data (data.ts) and of the bracelet maker's
 // choices. Types only.
+import type { Owned } from '../../systems/regions.ts'
 import type { Both, Entry } from '../content.types.ts'
 
 /** A stone's colours, for the colour filter. */
@@ -11,7 +12,7 @@ export const CHARM_WISHES = ['love', 'money', 'work', 'health', 'calm', 'protect
 export type CharmWish = (typeof CHARM_WISHES)[number]
 
 /** One stone or gem. */
-export interface Stone extends Entry {
+export interface Stone extends Entry, Partial<Owned> {
   colours: StoneColour[]
   /** What it is said to help with, by belief, not by proof. */
   wishes: CharmWish[]

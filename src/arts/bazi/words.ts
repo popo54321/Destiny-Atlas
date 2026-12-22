@@ -16,14 +16,20 @@ import {
 } from './plain.ts'
 import { andList as list } from '../../core/text/index.ts'
 import { TH } from './words.th.ts'
-import type { SeasonState, BaziWords, YearTurn } from './words.types.ts'
+import type { SeasonState, BaziWords, WayPicked, YearTurn } from './words.types.ts'
 
-export type { StrengthFacts, PatternFacts, RelFacts, FlowNoteFacts, LoveStep, BaziWords } from './words.types.ts'
+export type { StrengthFacts, PatternFacts, RelFacts, FlowNoteFacts, LoveStep, BaziWords, WayPicked } from './words.types.ts'
 
 const semi = (xs: string[]) => xs.join('; ')
 /** The solar year turns in early February, so January names the day the running year ends. */
 const turn = (t?: YearTurn) => (t ? ` (${t.kind} ${t.day} February)` : '')
 const firstItems = (s: string, n: number) => list(s.split(/, | and /).slice(0, n))
+/** Why each element needs warmth in winter, or water in summer. */
+const SEASON_NEED: Record<'cold' | 'hot', Record<Element, string>> = {
+  cold: { Wood: 'Wood needs sun to grow', Fire: 'A small fire goes out in the cold', Earth: 'Cold ground needs sun before anything grows', Metal: 'Cold metal needs a fire to shape it', Water: 'Frozen water needs warmth to flow' },
+  hot: { Wood: 'A tree in summer needs water', Fire: 'A summer fire needs water to keep it in check', Earth: 'Dry ground needs rain', Metal: 'Hot metal needs water to cool it', Water: 'Water dries up in the heat and needs more' },
+}
+const PICKED = { weak: 'builds you up', strong: 'gives your strong side somewhere to go', follow: 'goes along with the strongest part of your chart', self: 'goes along with your own strength' }
 const elx = (e: Element) => `${e} (${ELEMENT_PLAIN[e].means})`
 const god = (g: TenGod) => `${TEN_GOD_EN[g]} (${g})`
 const PILLAR_LIFE: Record<PillarKey, string> = {
@@ -70,14 +76,30 @@ export const EN: BaziWords = {
       `Supporting points (Companion and Resource) are ${f.supportPercent}% of the chart.`,
       `The month branch ${f.branch} is ${f.seasonEl}, so the Day Master is ${f.state} in its season${f.supports ? ' (supported)' : ' (not supported)'}.`,
     ]
-    if (f.close) out.push('The score is close to even, so the season decides the call.')
+    if (f.settledBy !== 'points') {
+      const at = [
+        f.roots.strong.length ? `strong in the ${list(f.roots.strong)}` : '',
+        f.roots.light.length ? `light in the ${list(f.roots.light)}` : '',
+        f.roots.friends ? `${f.roots.friends} of its own kind in the stems` : '',
+      ].filter(Boolean)
+      out.push(`The points are close, so roots (通根) come next: ${at.length ? at.join(', ') : 'none'}, a weight of ${f.roots.points}${f.state === '相' ? ', and a birth month that feeds you' : ''}. ${f.settledBy === 'season' ? `That is in between, so the season decides: ${f.strong ? 'strong' : 'weak'}.` : `That makes the Day Master ${f.strong ? 'strong' : 'weak'}.`}`)
+    }
     const c = f.why
-    if (c.kind === 'resource') out.push(`Resource (${c.resource}) is the main source of strength, so ${c.wealth} (Wealth) to control it comes first, then ${c.output} (Output) to release it. ${c.influence} would feed the ${c.resource}, so it counts against.`)
+    if (f.chart === 'follow') out.push(`Nothing in the chart supports the Day Master, so it follows its strongest side (從格): ${f.favourable[0]} first, then ${f.favourable[1]}.`)
+    else if (f.chart === 'self') out.push(`Nearly the whole chart supports the Day Master, so it goes with its own strength (從旺): ${list(f.favourable)}.`)
+    else if (c.kind === 'resource') out.push(`Resource (${c.resource}) is the main source of strength, so ${c.wealth} (Wealth) to control it comes first, then ${c.output} (Output) to release it. ${c.influence} would feed the ${c.resource}, so it counts against.`)
     else if (c.kind === 'companion') out.push(`Companions (${c.dmEl}) are the main source of strength, so ${c.influence} (Influence) to discipline them comes first, then ${c.output} and ${c.wealth}.`)
     else if (c.kind === 'wealthDrain') out.push(`Wealth (${c.wealth}) is the heaviest drain, so Companions (${c.dmEl}) to share the load come first, then ${c.resource}.`)
     else out.push(`${c.drain} is the heaviest drain, so Resource (${c.resource}) to support the Day Master comes first, then ${c.dmEl}.`)
-    out.push(`The old climate table 窮通寶鑑, which looks at heat and cold, names ${list(f.climate.map((x) => `${x.stem} (${x.element})`))}${f.climate.length > 1 ? ', in that order,' : ''} for this birth month. This app lets strength choose the order and gives the table as a second view.`)
-    if (f.extreme) out.push('At this extreme some schools read a Follow (從格) chart, which reverses the favourable elements. Treat the list as a first guide.')
+    const z = f.season
+    out.push(`The old climate table 窮通寶鑑, which looks at heat and cold, names ${list(f.climate.map((x) => `${x.stem} (${x.element})`))}${f.climate.length > 1 ? ', in that order,' : ''} for this birth month. ${
+      z?.state === 'first'
+        ? `You were born in ${z.season === 'cold' ? 'winter' : 'summer'} with little ${z.element} in the chart, so ${z.element} goes ahead of everything else (調候).`
+        : z
+          ? `Your chart already holds enough ${z.element}, so it helps you without going first.`
+          : 'It leads only when it asks for warmth in winter or water in summer. Here strength decides, and the table is a second view.'
+    }`)
+    if (f.other) out.push(`${{ follow: 'A second way: read it as a Follow chart (從格)', self: 'A second way: let it go with its own strength (從旺)', transform: `A second way: the Day Master pairs with its neighbour and turns into ${f.other.element} (化氣)`, support: 'A second way: support or restrain the Day Master as in an ordinary chart (扶抑)' }[f.other.kind]}, which makes ${list(f.other.favourable)} the useful elements.`)
     return out
   },
   flowNotes: (f) => [
@@ -128,8 +150,14 @@ export const EN: BaziWords = {
             : 'So keep a steady rhythm and avoid extremes.',
         missing.length ? `You have no ${list(missing.map(elx))} at all, so years that bring it can feel like big new chapters.` : '',
       ].filter(Boolean).join(' '),
-    plainTwoWays: (side, other) =>
-      `Almost everything in your chart leans one way, and old books read a chart like that in two ways. This app picks the one that ${side === 'weak' ? 'builds you up' : 'gives your strong side somewhere to go'}. If the colours and years here do not match your life, try the other way: ${list(other.map(elx))}.`,
+    plainSeason: (o) =>
+      `By the Chinese calendar you were born in the ${o.season === 'cold' ? 'cold of winter' : 'heat of summer'}. ${SEASON_NEED[o.season][o.own]}, so ${elx(o.help)} helps you most${o.gentle ? ', though too much of it tires you' : ''}. ${o.then ? `After that comes ${elx(o.then)}, and go lighter on ${elx(o.unfav)}.` : `Go lighter on ${elx(o.unfav)}.`}`,
+    plainFollow: {
+      follow: 'Almost nothing in your chart holds you in place, so you do best by joining what is already strong around you.',
+      self: 'Almost everything in your chart backs you, so you do best by going your own way.',
+    },
+    plainTwoWays: (picked: WayPicked, other) =>
+      `${typeof picked === 'string' ? 'Almost everything in your chart leans one way, and old books read a chart like that in two ways' : `Your own element forms a pair that can turn into ${elx(picked.turnsInto)}, so old books read your chart in two ways`}. This app picks the one that ${typeof picked === 'string' ? PICKED[picked] : 'keeps your own element'}. If the colours and years here do not match your life, try the other way: ${list(other.map(elx))}.`,
   },
   pattern: {
     title: 'Chart structure',
@@ -290,6 +318,10 @@ export const EN: BaziWords = {
     plainTitle: 'The next three years',
     label: (y, t) => `${y}${turn(t)}, the year`,
     plain: (o) => `${o.y}${turn(o.turns)} looks like ${VERDICT_PLAIN[o.verdict].year}. Expect ${o.themes}. ${o.tip}`,
+    turns: 'Plans may change direction, so leave some room in them.',
+    repeats: 'It repeats the theme of your present ten years, so old matters may come up again.',
+    nextGood: (y) => `After these three, your next good year is ${y}.`,
+    weighed: 'Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.',
   },
   advice: {
     title: 'Practical advice',

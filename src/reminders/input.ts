@@ -3,7 +3,7 @@
 import { getTradition } from '../shared/tradition.ts'
 import type { ArtId } from '../arts/ids.ts'
 import { chosenArts, loadArt, pageChoice } from '../pages/gooddays/choices.ts'
-import { getLensState, lensArts, lensCultures, lensView, type LensState } from '../shared/lens/lens.ts'
+import { getLensState, lensArts, lensView, shownOrigins, type LensState } from '../shared/lens/lens.ts'
 import { getLang } from '../i18n/lang.ts'
 import { activePerson, getPeople, type Person } from '../people/people.ts'
 import { personFor } from '../people/usePerson.ts'
@@ -34,7 +34,7 @@ export function planInput(): PlanInput {
     person: personFor(s, p).view?.views ?? null,
     arts: lensArts(lens),
     goodDayArts: goodDayArts(state),
-    cultures: lensCultures(lens),
+    cultures: shownOrigins(lens),
     own: getTradition(),
     lang: getLang(),
     vows: VOWS?.(p.id) ?? [],

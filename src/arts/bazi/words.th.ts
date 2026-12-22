@@ -10,7 +10,7 @@ import type { PillarKey } from './pillars.ts'
 import type { StrengthLabel, Structure } from './strength.ts'
 import type { Verdict } from './flow.ts'
 import { thaiList, thaiYear } from '../../i18n/thai.ts'
-import type { BaziWords, Nature, Polarity, RelFacts, SeasonState, YearTurn } from './words.types.ts'
+import type { BaziWords, Nature, Polarity, RelFacts, SeasonState, WayPicked, YearTurn } from './words.types.ts'
 
 const list = thaiList
 /** เดือนมกราคมยังเป็นปีเก่าอยู่ จึงบอกวันที่เปลี่ยนปีไว้ด้วย */
@@ -324,6 +324,12 @@ const LIFE: Record<Element, ElementLife> = {
     short: 'ความสงบ',
   },
 }
+/** ทำไมเกิดหน้าหนาวต้องการไฟ และเกิดหน้าร้อนต้องการน้ำ */
+const SEASON_NEED: Record<'cold' | 'hot', Record<Element, string>> = {
+  cold: { Wood: 'ต้นไม้ต้องได้แดดถึงจะโต', Fire: 'ไฟกองเล็กเจออากาศหนาวก็ดับง่าย', Earth: 'ดินเย็นๆ ต้องได้แดดก่อนถึงจะปลูกอะไรขึ้น', Metal: 'ทองที่เย็นอยู่ต้องใช้ไฟหลอมถึงจะขึ้นรูปได้', Water: 'น้ำที่แข็งตัวต้องได้ความอุ่นถึงจะไหล' },
+  hot: { Wood: 'ต้นไม้หน้าร้อนต้องการน้ำ', Fire: 'ไฟหน้าร้อนแรงมาก ต้องมีน้ำคอยคุม', Earth: 'ดินแห้งต้องการฝน', Metal: 'ทองที่ร้อนจัดต้องใช้น้ำให้เย็นลง', Water: 'หน้าร้อนน้ำแห้งง่าย จึงต้องเติมน้ำ' },
+}
+const PICKED = { weak: 'เสริมแรงให้คุณ', strong: 'ให้คุณได้ใช้แรงที่มีมาก', follow: 'ไปตามส่วนที่แรงที่สุดในดวง', self: 'ไปตามแรงของตัวคุณเอง' }
 const elx = (e: Element) => `${el(e)} (${LIFE[e].means})`
 const elShort = (e: Element) => `${el(e)} (${LIFE[e].short})`
 const firstItems = (xs: string[], n: number) => list(xs.slice(0, n))
@@ -555,15 +561,31 @@ export const TH: BaziWords = {
       `แต้มที่หนุน (ธาตุเพื่อนและธาตุอุปถัมภ์) คิดเป็น ${f.supportPercent}% ของดวง`,
       `กิ่งเดือน ${f.branch} เป็น${el(f.seasonEl)} ธาตุประจำตัวจึงอยู่ในภาวะ ${f.state} ตามฤดู${f.supports ? ' (ฤดูหนุน)' : ' (ฤดูไม่หนุน)'}`,
     ]
-    if (f.close) out.push('คะแนนสูสีกันมาก ฤดูเกิดจึงเป็นตัวตัดสิน')
+    if (f.settledBy !== 'points') {
+      const at = [
+        f.roots.strong.length ? `รากแข็งที่${pillars(f.roots.strong)}` : '',
+        f.roots.light.length ? `รากอ่อนที่${pillars(f.roots.light)}` : '',
+        f.roots.friends ? `ธาตุเดียวกันบนก้านฟ้า ${f.roots.friends} ตัว` : '',
+      ].filter(Boolean)
+      out.push(`คะแนนใกล้กันมาก จึงดูราก (通根) ต่อ ${at.length ? at.join(' ') : 'ไม่มีรากเลย'} คิดเป็นน้ำหนัก ${f.roots.points}${f.state === '相' ? ' และเดือนเกิดช่วยหนุนด้วย' : ''} ${f.settledBy === 'season' ? `ซึ่งยังก้ำกึ่ง ฤดูเกิดจึงเป็นตัวตัดสินว่าธาตุประจำตัว${f.strong ? 'แข็ง' : 'อ่อน'}` : `ธาตุประจำตัวจึงนับว่า${f.strong ? 'แข็ง' : 'อ่อน'}`}`)
+    }
     const c = f.why
-    if (c.kind === 'resource')
+    if (f.chart === 'follow') out.push(`ในดวงไม่มีอะไรหนุนธาตุประจำตัวเลย จึงเป็นดวงตาม (從格) คือไปตามฝ่ายที่แรงที่สุด ใช้${el(f.favourable[0])}ก่อน แล้วตามด้วย${el(f.favourable[1])}`)
+    else if (f.chart === 'self') out.push(`เกือบทั้งดวงหนุนธาตุประจำตัว จึงไปตามแรงของตัวเอง (從旺) ใช้ธาตุ${list(f.favourable.map((e) => E[e]))}`)
+    else if (c.kind === 'resource')
       out.push(`ธาตุอุปถัมภ์ (${E[c.resource]}) เป็นแหล่งกำลังหลัก จึงใช้${el(c.wealth)} (ธาตุทรัพย์) คุมไว้ก่อน ตามด้วย${el(c.output)} (ธาตุแสดงออก) ช่วยระบาย ส่วน${el(c.influence)}จะไปเพิ่ม${el(c.resource)}อีก จึงนับเป็นโทษ`)
     else if (c.kind === 'companion') out.push(`ธาตุเพื่อน (${E[c.dmEl]}) เป็นแหล่งกำลังหลัก จึงใช้${el(c.influence)} (ธาตุอำนาจ) คุมไว้ก่อน แล้วจึงตามด้วย${el(c.output)}และ${el(c.wealth)}`)
     else if (c.kind === 'wealthDrain') out.push(`ธาตุทรัพย์ (${E[c.wealth]}) ดึงกำลังไปมากที่สุด จึงใช้ธาตุเพื่อน (${E[c.dmEl]}) ช่วยแบกก่อน แล้วจึงตามด้วย${el(c.resource)}`)
     else out.push(`${el(c.drain)}ดึงกำลังไปมากที่สุด จึงใช้ธาตุอุปถัมภ์ (${E[c.resource]}) หนุนธาตุประจำตัวก่อน แล้วจึงตามด้วย${el(c.dmEl)}`)
-    out.push(`ตำราเก่า 窮通寶鑑 ซึ่งดูเรื่องร้อนเย็นของฤดู เรียงธาตุที่ควรใช้สำหรับเดือนเกิดนี้เป็น ${list(f.climate.map((x) => `${x.stem} (${E[x.element]})`))} ในแอปนี้เรียงตามกำลังของดวงก่อน แล้วใช้ตำรานี้ดูประกอบ`)
-    if (f.extreme) out.push('เมื่อสุดขั้วแบบนี้ บางสำนักถือเป็นดวงตาม (從格) ซึ่งธาตุที่เป็นคุณจะกลับด้านกัน ให้ใช้รายการนี้เป็นแนวทางเบื้องต้น')
+    const z = f.season
+    out.push(`ตำราเก่า 窮通寶鑑 ซึ่งดูเรื่องร้อนเย็นของฤดู เรียงธาตุที่ควรใช้สำหรับเดือนเกิดนี้เป็น ${list(f.climate.map((x) => `${x.stem} (${E[x.element]})`))} ${
+      z?.state === 'first'
+        ? `คุณเกิด${z.season === 'cold' ? 'หน้าหนาว' : 'หน้าร้อน'}และในดวงมี${el(z.element)}น้อย จึงให้${el(z.element)}มาก่อนธาตุอื่น (調候)`
+        : z
+          ? `ในดวงมี${el(z.element)}พอแล้ว ธาตุนี้จึงช่วยคุณได้ แต่ไม่ได้มาเป็นอันดับแรก`
+          : 'แอปให้ตำรานี้นำเฉพาะตอนที่เกิดหน้าหนาวแล้วต้องการไฟ หรือเกิดหน้าร้อนแล้วต้องการน้ำ ดวงนี้ดูกำลังของธาตุเป็นหลัก แล้วใช้ตำรานี้ดูประกอบ'
+    }`)
+    if (f.other) out.push(`${{ follow: 'ดูได้อีกทาง คือเป็นดวงตาม (從格)', self: 'ดูได้อีกทาง คือไปตามแรงของตัวเอง (從旺)', transform: `ดูได้อีกทาง คือธาตุประจำตัวรวมกับธาตุข้างๆ แล้วแปรเป็น${el(f.other.element)} (化氣)`, support: 'ดูได้อีกทาง คือเสริมหรือคุมธาตุประจำตัวแบบดวงทั่วไป (扶抑)' }[f.other.kind]} ธาตุที่เป็นคุณจะเป็น${list(f.other.favourable.map((e) => E[e]))}`)
     return out
   },
   flowNotes: (f) => [
@@ -621,8 +643,14 @@ export const TH: BaziWords = {
             : 'จึงควรทำอะไรให้สม่ำเสมอ และอย่าสุดโต่ง',
         missing.length ? `ในดวงไม่มี${list(missing.map(elx))} เลย ปีที่มีธาตุนี้เข้ามา ชีวิตจึงมักเปลี่ยนไปมาก` : '',
       ].filter(Boolean).join(' '),
-    plainTwoWays: (side, other) =>
-      `ดวงคุณหนักไปข้างเดียวเกือบหมด ตำราดูดวงแบบนี้ได้สองทาง แอปนี้เลือกทางที่ช่วย${side === 'weak' ? 'เสริมแรงให้คุณ' : 'ให้คุณได้ใช้แรงที่มีมาก'} ถ้าสีกับปีที่แอปบอกไม่ตรงกับชีวิตจริง ลองอีกทางดูได้ คือใช้${list(other.map(elx))}`,
+    plainSeason: (o) =>
+      `ตามปฏิทินจีน คุณเกิด${o.season === 'cold' ? 'หน้าหนาว' : 'หน้าร้อน'} ${SEASON_NEED[o.season][o.own]} ${elx(o.help)} จึงช่วยคุณได้มากที่สุด${o.gentle ? ' แต่ถ้ามากไปจะเหนื่อย' : ''} ${o.then ? `รองลงมาคือ${elx(o.then)} ` : ''}ส่วน${elx(o.unfav)} ควรใช้แต่น้อย`,
+    plainFollow: {
+      follow: 'ในดวงแทบไม่มีอะไรรั้งคุณไว้ ถ้าไปกับคนหรืองานที่กำลังไปได้ดีอยู่แล้ว คุณจะไปได้ดี',
+      self: 'เกือบทั้งดวงหนุนตัวคุณเอง ทำอะไรในแบบของตัวเองแล้วจะไปได้ดี',
+    },
+    plainTwoWays: (picked: WayPicked, other) =>
+      `${typeof picked === 'string' ? 'ดวงคุณหนักไปข้างเดียวเกือบหมด ตำราดูดวงแบบนี้ได้สองทาง' : `ธาตุประจำตัวของคุณจับคู่กับธาตุข้างๆ แล้วอาจกลายเป็น${elx(picked.turnsInto)} ตำราจึงดูดวงคุณได้สองทาง`} แอปนี้เลือกทางที่${typeof picked === 'string' ? (picked === 'weak' ? `ช่วย${PICKED.weak}` : PICKED[picked]) : 'ใช้ธาตุประจำตัวเดิม'} ถ้าสีกับปีที่แอปบอกไม่ตรงกับชีวิตจริง ลองอีกทางดูได้ คือใช้${list(other.map(elx))}`,
   },
   pattern: {
     title: 'โครงสร้างดวง',
@@ -788,6 +816,10 @@ export const TH: BaziWords = {
     plainTitle: 'สามปีข้างหน้า',
     label: (y, t) => `ปี ${thaiYear(y)}${turn(t)} คือ`,
     plain: (o) => `ปี ${thaiYear(o.y)}${turn(o.turns)} เป็น${VERDICT_PLAIN[o.verdict].year} เด่นเรื่อง${o.themes} ${o.tip}`,
+    turns: 'แผนอาจเปลี่ยนกลางทาง เผื่อเวลาไว้บ้าง',
+    repeats: 'ปีนี้เด่นเรื่องเดียวกับช่วงสิบปีนี้ เรื่องเก่าจึงอาจกลับมาให้จัดการอีก',
+    nextGood: (y) => `หลังจากสามปีนี้ ปีที่ดีปีต่อไปคือปี ${thaiYear(y)}`,
+    weighed: 'แต่ละปีดูคู่กับช่วงสิบปีที่ปีนั้นอยู่ คิดจากตัวปีเจ็ดส่วน และจากช่วงสิบปีสามส่วน',
   },
   advice: {
     title: 'คำแนะนำในชีวิตประจำวัน',
@@ -814,7 +846,7 @@ export const TH: BaziWords = {
     plainCare: (phrases) => `เรื่องที่ควรดูแล: ${list(phrases)}`,
   },
   strengthNote:
-    'กำลังของธาตุประจำตัวคิดแบบ 10 แต้ม นับกิ่งเดือนสองเท่า และให้ฤดูเกิดตัดสินเมื่อคะแนนสูสี ซินแสจะดูมากกว่านี้ (ราก การรวมธาตุที่แปรสภาพ และความร้อนเย็นของดวง) ผลนี้จึงเป็นแค่ผลเบื้องต้น',
+    'กำลังของธาตุประจำตัวคิดแบบ 10 แต้ม นับกิ่งเดือนสองเท่า ถ้าคะแนนใกล้กันจะดูรากและฤดูเกิดต่อ แล้วดูว่าดวงหนาวหรือร้อนเกินไปไหม ซินแสอาจชั่งน้ำหนักต่างจากนี้ ผลนี้จึงเป็นแค่ผลเบื้องต้น',
   engineNote: (n) => ENGINE_NOTE[n] ?? n,
   headline: (o) => `ธาตุประจำตัว ${o.stem} ธาตุ${E[o.element]} (${STRENGTH[o.label]}) ${o.pattern} ธาตุที่เป็นคุณ: ${list(o.fav.map((e) => E[e]))}`,
   plainHeadline: (n, fav) => `คุณเหมือน${n.image} ${n.trait} ถ้ามี${list(fav.map((e) => LIFE[e].short))}มากขึ้น ชีวิตจะไปได้ดี`,

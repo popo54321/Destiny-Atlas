@@ -7,6 +7,11 @@ import { useWords } from '../../core/text/t.ts'
 import { MOLES, MOLE_BOOKS, MOLE_DOCTOR, MOLE_SOURCES, moleById, nearestMole, type MolePlace, type MoleReading } from '../../sections/signs/moles.ts'
 import { inFilter } from '../../shared/lens/lens.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
+import { useFollowed } from '../../shared/lens/customs.ts'
+import { useWorld } from '../../shared/lens/useWorld.ts'
+import { SIGNS_WORLD } from '../../sections/world.ts'
+import { useFolds } from '../shelf/useFolds.ts'
+import { WorldFold } from '../shelf/WorldFold.tsx'
 import LensNote from '../../shared/lens/LensNote.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { Part, Sources } from '../shelf/Shelf.tsx'
@@ -67,6 +72,11 @@ export function Moles() {
   const [tradition, setTradition] = useCultureFilter(MOLE_BOOKS)
   const place = id ? moleById(id) : undefined
   const shown = MOLE_BOOKS.filter((t) => inFilter(tradition, t))
+  // The rest of the world's readings (J104): open for the peoples a person follows, folded for everybody else.
+  const world = useWorld(SIGNS_WORLD).moles
+  const followed = useFollowed()
+  const folds = useFolds()
+  const more = world.filter((m) => m.place === id)
 
   // The answer sits between the drawing and the buttons, so a tap on either brings it into view.
   const answer = useRef<HTMLDivElement>(null)
@@ -109,7 +119,13 @@ export function Moles() {
               {shown.map((t) => (
                 <Reading key={t} id={t} title={w[t]} r={place[t]} />
               ))}
+              {more.filter((m) => followed.includes(m.tradition)).map((m) => (
+                <Reading key={m.tradition} id={m.tradition} title={words.traditions[m.tradition]} r={m} />
+              ))}
             </ul>
+            <WorldFold entries={more.filter((m) => !followed.includes(m.tradition))} peopleOf={(m) => [m.tradition]} folds={folds}>
+              {(l) => <ul className="sign-readings">{l.map((m) => <Reading key={m.tradition} id={m.tradition} title={words.traditions[m.tradition]} r={m} />)}</ul>}
+            </WorldFold>
           </Part>
         )}
       </div>
@@ -125,7 +141,7 @@ export function Moles() {
       </Part>
       <p className="small muted">{w.apart}</p>
       <Fold title={sources}>
-        <Sources sources={MOLE_SOURCES} />
+        <Sources sources={[...MOLE_SOURCES, ...new Set(world.flatMap((m) => m.sources))]} />
       </Fold>
     </div>
   )

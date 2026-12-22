@@ -22,7 +22,7 @@ import {
 } from '../../core/almanac/index.ts'
 import { atDefaults, defaultSettings, resetCalendar, resetLoses, type Settings } from './calendarSettings.ts'
 import { analyseMyChart, myChartText, useMyChart } from './myChart.ts'
-import { assessPillar, type Verdict } from './flow.ts'
+import { meetPillar, type Verdict } from './flow.ts'
 import type { PillarKey, SimplePillar } from './pillars.ts'
 import type { StrengthResult } from './strength.ts'
 import { activityWord, almanacFor, directionWord, OFFICER_TH } from '../../core/almanac/almanac.ts'
@@ -78,7 +78,7 @@ const relTh = (r: Relation) =>
 const pillarsTh = (ks: string[]) => thaiList(ks.map((k) => `เสา${BAZI_TH.pillarCap[k as keyof typeof BAZI_TH.pillarCap]}`))
 
 /** Why a day suits the person or not, in Thai, from the same facts as the English notes in shared/flow. */
-function flowNotesTh(f: ReturnType<typeof assessPillar>, strength: StrengthResult): string[] {
+function flowNotesTh(f: ReturnType<typeof meetPillar>, strength: StrengthResult): string[] {
   const out: string[] = []
   const weigh = (el: typeof f.stemElement, what: string) => {
     if (strength.favourable.includes(el)) out.push(`${what}ธาตุ${BAZI_TH.element[el]}เป็นคุณ`)
@@ -96,7 +96,7 @@ type Personal = { pillars: SimplePillar[]; strength: StrengthResult }
 
 function DayCell({ d, chart, personal, selected, onSelect, lang, mark }: { d: CalendarDay; chart?: NatalChart; personal?: Personal; selected: boolean; onSelect: () => void; lang: Lang; mark?: string }) {
   const i = chart ? interact(d.day, chart) : undefined
-  const v: Verdict | undefined = personal ? assessPillar(d.day.stem, d.day.branch, personal.pillars, personal.strength).verdict : undefined
+  const v: Verdict | undefined = personal ? meetPillar(d.day.stem, d.day.branch, personal.pillars, personal.strength).verdict : undefined
   const tension = i?.relations.some((r) => r.tone === 'tension')
   const harmony = i?.relations.some((r) => r.tone === 'harmony')
   const tone = officerTone(d.officer)
@@ -132,7 +132,7 @@ export function DayDetail({ d, chart, personal, lang }: { d: CalendarDay; chart?
   const i = chart ? interact(d.day, chart) : undefined
   const [y, m, dd] = d.date.split('-').map(Number)
   const a = almanacFor(y, m, dd)
-  const f = personal ? assessPillar(d.day.stem, d.day.branch, personal.pillars, personal.strength) : undefined
+  const f = personal ? meetPillar(d.day.stem, d.day.branch, personal.pillars, personal.strength) : undefined
   const th = lang === 'th'
   const w = CN_DAY[lang]
   const join = (xs: string[]) => (th ? thaiList(xs) : xs.join(', '))
@@ -167,6 +167,7 @@ export function DayDetail({ d, chart, personal, lang }: { d: CalendarDay; chart?
           <b>{w.you[f.verdict]}</b> {w.theme(BAZI_WORDS[lang].rolePlain[f.stemTenGod].theme, pf.stemTone)} {PLAIN_LUCK[lang].events(pf)}
         </p>
       )}
+      {d.day.branch === d.month.branch && d.month.branch === d.year.branch && <p>{pick(W, lang).sameAnimal(BAZI_WORDS[lang].animal[d.day.branch])}</p>}
       {d.terms.map((t) => (
         <p key={t.zh}>
           {w.season(th ? (SOLAR_TERM_TH[t.zh] ?? t.en) : t.en, t.time, t.kind === 'jie')} <span className="cal-term">{t.zh}</span>
@@ -274,7 +275,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
   // An empty box means "use my chart" when one is saved.
   const chartText = s.chart.trim() || (my ? myChartText(my) : '')
   const usingMine = !!my && chartText === myChartText(my)
-  const personal: Personal | undefined = usingMine && mine ? { pillars: mine.pillars, strength: mine.analysis.strength } : undefined
+  const personal: Personal | undefined = usingMine && mine ? { pillars: mine.pillars, strength: mine.analysis.help } : undefined
   const { chart, error: chartError } = parseChartText(chartText, lang)
   const yearOk = Number.isInteger(s.year) && s.year >= MIN_YEAR && s.year <= MAX_YEAR
   const days = useMemo(() => (yearOk ? getCalendar(s.year, { utcOffset: s.utcOffset, month: s.month }) : []), [s.year, s.month, s.utcOffset, yearOk])

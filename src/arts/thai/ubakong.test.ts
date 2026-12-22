@@ -93,7 +93,7 @@ describe('on Good days', () => {
   const read = (id: string, days = 60, lang: 'en' | 'th' = 'en', who: typeof person | null = person) => findDays(['thai'], { purpose: purposeById(id)!, from: { year: 2027, month: 1, day: 1 }, days, person: who, place: BANGKOK, lang, plain: true })
   it('is told for its eleven purposes and no other', () => {
     expect(Object.keys(SET_OUT_FOR).sort()).toEqual([...ELEVEN].sort())
-    for (const p of PURPOSES) for (const d of read(p.id, 2)) expect(!!d.arts[0].notes, p.id).toBe(p.id in SET_OUT_FOR)
+    for (const p of PURPOSES) for (const d of read(p.id, 2)) expect(!!d.arts[0].notes?.some((n) => n.kind === 'setout'), p.id).toBe(p.id in SET_OUT_FOR)
   })
   it('stays out of the reasons, the warnings and the best time', () => {
     for (const id of ELEVEN)

@@ -7,9 +7,14 @@
 import { useEffect, useRef, useState } from 'react'
 import type { CultureFilter } from '../../shared/lens/lens.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
-import { filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
+import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
-import { PRAY_ORIGINS } from '../../sections/pray/traditions.ts'
+import { PRAY_WORLD } from '../../sections/world.ts'
+import { useFollowed } from '../../shared/lens/customs.ts'
+import { sortWorld, useWorld } from '../../shared/lens/useWorld.ts'
+import { useFolds } from '../shelf/useFolds.ts'
+import { WorldFold } from '../shelf/WorldFold.tsx'
+import { PRAY_ORIGINS, traditionsOfPlace } from '../../sections/pray/traditions.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -24,14 +29,14 @@ import { PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sect
 import type { Both } from '../../sections/content.types.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { PlaceChants } from '../chants/PlaceChants.tsx'
-import { Lines, Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources, Topics } from '../shelf/Shelf.tsx'
+import { Lines, OriginPicker, Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources, Topics } from '../shelf/Shelf.tsx'
 import { SHELF_WORDS } from '../shelf/words.ts'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from './filters.ts'
 import { clearPlaceAsk, peekPlaceAsk } from './handoff.ts'
 import { searchPlaces } from './search.ts'
 import { PRAY_WORDS } from './words.ts'
 import './pray.css'
-import { ORIGIN_NAMES, type OriginId } from '../../systems/regions.ts'
+import { ORIGIN_NAMES, originsIn, type OriginId } from '../../systems/regions.ts'
 
 /** An icon per topic, beside its name on the topic buttons. */
 const WISH_ICON: Record<PrayWish, string> = {
@@ -56,7 +61,7 @@ const BIRTH_YEAR = new Set(Object.values(BIRTH_CHEDIS).map((c) => c.place))
 /** Offered when a search finds nothing. */
 const COMMON: DeityId[] = ['ganesha', 'guanyin', 'wessuwan', 'brahma', 'lakshmi']
 
-function PlaceDetail({ p, onBack, onDeity, go }: { p: Place; onBack: () => void; onDeity: (id: DeityId) => void; go?: TabProps['go'] }) {
+function PlaceDetail({ p, all, onBack, onDeity, go }: { p: Place; /** Every place, the world's too. */ all: readonly Place[]; onBack: () => void; onDeity: (id: DeityId) => void; go?: TabProps['go'] }) {
   const [lang] = useLang()
   const w = useWords(PRAY_WORDS)
   const t = (b: Both) => pick(b, lang)
@@ -65,10 +70,10 @@ function PlaceDetail({ p, onBack, onDeity, go }: { p: Place; onBack: () => void;
   const visit = visitKindOf(p)
   const facts = ([['hours', p.hours], ['fee', p.fee], ['getThere', p.getThere]] as const).filter((x): x is readonly ['hours' | 'fee' | 'getThere', Both] => !!x[1])
   // The gods with other places to see as well.
-  const shared = deitiesOf(p.id).filter((id) => PLACES.some((x) => x.id !== p.id && deitiesOf(x.id).includes(id)))
+  const shared = deitiesOf(p.id).filter((id) => all.some((x) => x.id !== p.id && deitiesOf(x.id).includes(id)))
   const local = p.names.local?.map((n) => n.text) ?? []
   return (
-    <ShelfDetail title={t(p.names)} sub={`${w.kind[p.kind]} · ${t(p.region)}, ${w.countries[p.country]} · ${w.alsoCalled}: ${[other, ...local].join(' · ')}`} onBack={onBack}>
+    <ShelfDetail title={t(p.names)} sub={`${w.kind[p.kind]} · ${t(p.region)}, ${w.countries[p.country]} · ${w.alsoCalled}: ${[other, ...local].join(' · ')}`} onBack={onBack} origins={traditionsOfPlace(p)}>
       <Part title={w.why}>
         <p>{t(p.why)}</p>
         {BIRTH_YEAR.has(p.id) && (
@@ -176,7 +181,13 @@ export default function PrayPage({ go }: Partial<TabProps>) {
   const [query, setQuery] = useState('')
   const [deity, setDeity] = useState<DeityId | null>(null)
   // Starts on the tradition chosen in the header, in whatever country its places stand (ROADMAP J22).
-  const [tradition, setTradition] = useCultureFilter(PRAY_ORIGINS)
+  // The rest of the world's places come once the page has drawn (J100).
+  const { places: world } = useWorld(PRAY_WORLD)
+  const followed = useFollowed()
+  const folds = useFolds()
+  const every = world.length ? [...PLACES, ...world] : PLACES
+  const origins = originsIn([...PRAY_ORIGINS, ...world.flatMap((p) => p.origins)])
+  const [tradition, setTradition] = useCultureFilter(origins)
   const names = ORIGIN_NAMES[lang]
   const [country, setCountry] = useState<Country | null>(null)
   const [wish, setWish] = useState<PrayWish | null>(null)
@@ -210,25 +221,25 @@ export default function PrayPage({ go }: Partial<TabProps>) {
     setDeity(id)
     show(null)
   }
-  const place = open ? PLACES.find((p) => p.id === open) : undefined
+  const place = open ? every.find((p) => p.id === open) : undefined
   if (place)
     return (
       <div className="shelf-page pray-page">
-        <PlaceDetail p={place} go={go} onBack={() => show(null)} onDeity={showDeity} />
+        <PlaceDetail p={place} all={every} go={go} onBack={() => show(null)} onDeity={showDeity} />
       </div>
     )
 
   // Every country is offered. Picking one where the tradition or the god has no place drops that filter.
   const pickCountry = (c: Country | null) => {
-    if (c && !filterPlaces(PLACES, c, null, tradition, deity).length) {
-      if (!filterPlaces(PLACES, c, null, tradition).length) setTradition(null)
+    if (c && !filterPlaces(every, c, null, tradition, deity).length) {
+      if (!filterPlaces(every, c, null, tradition).length) setTradition(null)
       setDeity(null)
     }
     setCountry(c)
   }
   const pickTradition = (x: CultureFilter<OriginId>) => {
-    if (country && !filterPlaces(PLACES, country, null, x).length) setCountry(null)
-    if (deity && !filterPlaces(PLACES, null, null, x, deity).length) setDeity(null)
+    if (country && !filterPlaces(every, country, null, x).length) setCountry(null)
+    if (deity && !filterPlaces(every, null, null, x, deity).length) setDeity(null)
     setTradition(x)
   }
   const pickWish = (x: PrayWish | null) => {
@@ -236,20 +247,26 @@ export default function PrayPage({ go }: Partial<TabProps>) {
     setWish(x)
   }
   const pickDeity = (x: DeityId | null) => {
-    if (x && !filterPlaces(PLACES, country, null, tradition, x).length) {
+    if (x && !filterPlaces(every, country, null, tradition, x).length) {
       setCountry(null)
       setTradition(null)
     }
     setDeity(x)
   }
   const { found: all, meant, near } = searchPlaces(PLACES, query)
-  const matching = filterPlaces(all, country, wish, tradition, deity)
+  const elsewhere = searchPlaces(world, query).found
+  const keep = (l: readonly Place[], of: CultureFilter<OriginId>) => filterPlaces(l, country, wish, of, deity)
+  // A country picked by hand shows all it has, so nothing of it waits in the fold.
+  const { shown: matching, rest } = country && !tradition ? { shown: keep([...all, ...elsewhere], null), rest: [] } : sortWorld(all, elsewhere, tradition, keep, traditionsOfPlace)
   // A filter left on must not hide the one place someone typed the name of.
   const outside = !matching.length && all.length > 0 && !!query.trim()
   const places = outside ? all : matching
-  const counts = wishCounts(PLACES, country, tradition, deity)
-  const deityCounts = DEITY_IDS.map((id) => ({ id, n: PLACES.filter((p) => deitiesOf(p.id).includes(id)).length }))
+  const counts = wishCounts(tradition || country ? every : [...PLACES, ...world.filter((p) => p.origins.some((o) => followed.includes(o)))], country, tradition, deity)
+  const deityCounts = DEITY_IDS.map((id) => ({ id, n: every.filter((p) => deitiesOf(p.id).includes(id)).length }))
   const on = [filterLabel(tradition, names, lang), deity && t(DEITIES[deity].names), wish && `${WISH_ICON[wish]} ${w.wish[wish]}`, country && w.countries[country]].filter((x): x is string => !!x)
+  const card = (p: Place) => (
+    <ShelfCard key={p.id} title={t(p.names)} sub={[...(p.origins ? [p.origins.map((o) => names[o]).join(', ')] : []), w.kind[p.kind], `${t(p.region)}, ${w.countries[p.country]}`].join(' · ')} text={t(firstLine(p))} tags={p.askFor.map((x) => w.wish[x])} onOpen={() => show(p.id)} />
+  )
   return (
     <div className="shelf-page pray-page">
       <ShelfIntro pose="wai" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
@@ -266,14 +283,14 @@ export default function PrayPage({ go }: Partial<TabProps>) {
         onChange={pickWish}
       />
       {/* The god, the tradition and the country sit behind Adjust (ROADMAP J20). */}
-      <ShelfAdjust shown={places.length} total={PLACES.length} on={on} onClear={clear}>
+      <ShelfAdjust shown={places.length} total={Math.max(PLACES.length, places.length)} on={on} onClear={clear}>
         <div className="shelf-filters">
           <Picker label={w.deity} options={deityCounts.map(({ id, n }) => ({ id, label: `${t(DEITIES[id].names)} (${n})` }))} value={deity} onChange={pickDeity} />
-          <Picker label={w.tradition} options={[...mineOption(lang), ...PRAY_ORIGINS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={pickTradition} />
-          <Picker label={w.country} options={placeCountries(PLACES).map((id) => ({ id, label: w.countries[id] }))} value={country} onChange={pickCountry} />
+          <OriginPicker label={w.tradition} options={origins} names={names} value={tradition} onChange={pickTradition} />
+          <Picker label={w.country} options={placeCountries(every).map((id) => ({ id, label: w.countries[id] }))} value={country} onChange={pickCountry} />
         </div>
       </ShelfAdjust>
-      <LensNote options={PRAY_ORIGINS} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
+      <LensNote options={origins} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
       {wish && !outside && (
         <p className="pray-chosen" ref={chosen}>
           <strong>
@@ -287,14 +304,20 @@ export default function PrayPage({ go }: Partial<TabProps>) {
       {meant && <ShelfNote>{sw.didYouMean(meant.join(' '))}</ShelfNote>}
       {near && <ShelfNote>{w.near}</ShelfNote>}
       {outside && <ShelfNote>{sw.outsideFilter}</ShelfNote>}
-      {!all.length ? (
+      {!all.length && !matching.length && !rest.length ? (
         <ShelfNotFound query={query} near={false} tip={w.searchTip} offers={COMMON.map((id) => ({ id, label: t(DEITIES[id].names) }))} onOpen={(id) => showDeity(id as DeityId)} onReset={reset} />
       ) : (
-        <ShelfList pose="wai" total={PLACES.length} shown={places.length} onReset={reset}>
-          {places.map((p) => (
-            <ShelfCard key={p.id} title={t(p.names)} sub={`${w.kind[p.kind]} · ${t(p.region)}, ${w.countries[p.country]}`} text={t(firstLine(p))} tags={p.askFor.map((x) => w.wish[x])} onOpen={() => show(p.id)} />
-          ))}
-        </ShelfList>
+        <>
+          {/* A search that found something only in the rest of the world opens the fold and leaves out the empty list. */}
+          {(places.length > 0 || !rest.length || !query.trim()) && (
+            <ShelfList pose="wai" total={PLACES.length} shown={places.length} onReset={reset}>
+              {places.map(card)}
+            </ShelfList>
+          )}
+          <WorldFold entries={rest} peopleOf={traditionsOfPlace} folds={folds} startOpen={!!query.trim() && !places.length}>
+            {(l) => <div className="shelf-cards">{l.map(card)}</div>}
+          </WorldFold>
+        </>
       )}
     </div>
   )

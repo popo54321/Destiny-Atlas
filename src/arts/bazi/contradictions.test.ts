@@ -52,7 +52,7 @@ describe('one answer on money and work', () => {
     for (let i = 0; i < 2000; i++) {
       const t = new Date(Date.UTC(1950, 0, 1) + i * 10.957 * 86400000)
       const c = born(t.getUTCFullYear(), t.getUTCMonth() + 1, t.getUTCDate(), (i * 7) % 24, (i * 13) % 60, i % 2 ? 'male' : 'female')
-      const bad = c.analysis.strength.unfavourable
+      const bad = c.analysis.help.unfavourable
       const avoid = (k: Structure) => bad.includes(elementOf(c.dayMaster.element, k))
       const career = plain(c, 'career')
       const pattern = plain(c, 'pattern')

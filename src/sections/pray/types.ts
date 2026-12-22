@@ -28,6 +28,8 @@ export interface Place extends Entry {
    * works it out from the kind and the country. A place of any other people must say.
    */
   origins?: OriginId[]
+  /** Other things people call it, for the search: an entry in a world file says them here (the rest are in pages/pray/search.ts). */
+  search?: string[]
   /** The province, state or city, in both languages. */
   region: Both
   /**

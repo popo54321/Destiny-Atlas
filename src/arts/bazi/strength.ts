@@ -72,7 +72,7 @@ export function weightedPoints(pillars: SimplePillar[]) {
 // ---------- Day Master strength and favourable elements ----------
 
 export const STRENGTH_NOTE =
-  'Strength uses the 10-point scheme with the month branch doubled, and the season decides close calls. Masters weigh more factors (roots, combinations that transform, climate), so read this as a strong first opinion.'
+  'Strength uses the 10-point scheme with the month branch doubled. When the points are close, roots and the birth season decide, and then comes heat and cold. Masters may weigh these differently, so read this as a strong first opinion.'
 
 export type StrengthLabel = 'Very strong' | 'Strong' | 'Balanced' | 'Weak' | 'Very weak'
 
@@ -95,9 +95,42 @@ function seasonState(dmEl: Element, seasonEl: Element): StrengthResult['season']
   return '死'
 }
 
-const generatorOf = (e: Element) => ELEMENTS.find((x) => GENERATES[x] === e)!
-const controllerOf = (e: Element) => ELEMENTS.find((x) => CONTROLS[x] === e)!
+export const generatorOf = (e: Element) => ELEMENTS.find((x) => GENERATES[x] === e)!
+export const controllerOf = (e: Element) => ELEMENTS.find((x) => CONTROLS[x] === e)!
 
+/** Why the Day Master gets its useful elements: which case of the support-or-restrain rule applied. */
+export type StrengthCase =
+  | { kind: 'resource'; resource: Element; wealth: Element; output: Element; influence: Element }
+  | { kind: 'companion'; dmEl: Element; influence: Element; output: Element; wealth: Element }
+  | { kind: 'wealthDrain'; wealth: Element; dmEl: Element; resource: Element }
+  | { kind: 'drain'; drain: Element; resource: Element; dmEl: Element }
+
+/** Support the weak, restrain the strong (扶抑): what helps once it is settled which side the chart is on. */
+export function usefulBySide(dmEl: Element, s: Record<Structure, number>, strong: boolean): { favourable: Element[]; unfavourable: Element[]; why: StrengthCase } {
+  const resource = generatorOf(dmEl)
+  const output = GENERATES[dmEl]
+  const wealth = CONTROLS[dmEl]
+  const influence = controllerOf(dmEl)
+  if (strong) {
+    // Too much Resource: Wealth breaks it, Output drains the Day Master.
+    // Influence would feed the Resource, so it is unhelpful here.
+    if (s.Resource > s.Companion) return { favourable: [wealth, output], unfavourable: [resource, dmEl, influence], why: { kind: 'resource', resource, wealth, output, influence } }
+    return { favourable: [influence, output, wealth], unfavourable: [dmEl, resource], why: { kind: 'companion', dmEl, influence, output, wealth } }
+  }
+  const drains = [
+    { el: output, pts: s.Output },
+    { el: wealth, pts: s.Wealth },
+    { el: influence, pts: s.Influence },
+  ].sort((a, b) => b.pts - a.pts)
+  const unfavourable = drains.map((d) => d.el)
+  if (drains[0].el === wealth) return { favourable: [dmEl, resource], unfavourable, why: { kind: 'wealthDrain', wealth, dmEl, resource } }
+  return { favourable: [resource, dmEl], unfavourable, why: { kind: 'drain', drain: drains[0].el, resource, dmEl } }
+}
+
+/**
+ * Strength by points alone. Korean Saju starts from this (arts/saju/chart.ts). Bazi's own answer is
+ * helpingElement in helping.ts, which goes on to look at roots, follow charts and the season.
+ */
 export function dayMasterStrength(pillars: SimplePillar[]): StrengthResult {
   const day = pillars.find((p) => p.key === 'day')!
   const month = pillars.find((p) => p.key === 'month')!
@@ -123,40 +156,11 @@ export function dayMasterStrength(pillars: SimplePillar[]): StrengthResult {
   ]
   if (supportPercent > 45 && supportPercent < 55) reasoning.push('The score is close to even, so the season decides the call.')
 
-  const resource = generatorOf(dmEl)
-  const output = GENERATES[dmEl]
-  const wealth = CONTROLS[dmEl]
-  const influence = controllerOf(dmEl)
-  let favourable: Element[]
-  let unfavourable: Element[]
-  const strongSide = label === 'Strong' || label === 'Very strong'
-  if (strongSide) {
-    if (s.Resource > s.Companion) {
-      // Too much Resource: Wealth breaks it, Output drains the Day Master.
-      // Influence would feed the Resource, so it is unhelpful here.
-      favourable = [wealth, output]
-      unfavourable = [resource, dmEl, influence]
-      reasoning.push(`Resource (${resource}) is the main source of strength, so ${wealth} (Wealth) to control it comes first, then ${output} (Output) to release it. ${influence} would feed the ${resource}, so it counts against.`)
-    } else {
-      favourable = [influence, output, wealth]
-      unfavourable = [dmEl, resource]
-      reasoning.push(`Companions (${dmEl}) are the main source of strength, so ${influence} (Influence) to discipline them comes first, then ${output} and ${wealth}.`)
-    }
-  } else {
-    const drains = [
-      { el: output, pts: s.Output },
-      { el: wealth, pts: s.Wealth },
-      { el: influence, pts: s.Influence },
-    ].sort((a, b) => b.pts - a.pts)
-    if (drains[0].el === wealth) {
-      favourable = [dmEl, resource]
-      reasoning.push(`Wealth (${wealth}) is the heaviest drain, so Companions (${dmEl}) to share the load come first, then ${resource}.`)
-    } else {
-      favourable = [resource, dmEl]
-      reasoning.push(`${drains[0].el} is the heaviest drain, so Resource (${resource}) to support the Day Master comes first, then ${dmEl}.`)
-    }
-    unfavourable = drains.map((d) => d.el)
-  }
+  const { favourable, unfavourable, why } = usefulBySide(dmEl, s, label === 'Strong' || label === 'Very strong')
+  if (why.kind === 'resource') reasoning.push(`Resource (${why.resource}) is the main source of strength, so ${why.wealth} (Wealth) to control it comes first, then ${why.output} (Output) to release it. ${why.influence} would feed the ${why.resource}, so it counts against.`)
+  else if (why.kind === 'companion') reasoning.push(`Companions (${why.dmEl}) are the main source of strength, so ${why.influence} (Influence) to discipline them comes first, then ${why.output} and ${why.wealth}.`)
+  else if (why.kind === 'wealthDrain') reasoning.push(`Wealth (${why.wealth}) is the heaviest drain, so Companions (${why.dmEl}) to share the load come first, then ${why.resource}.`)
+  else reasoning.push(`${why.drain} is the heaviest drain, so Resource (${why.resource}) to support the Day Master comes first, then ${why.dmEl}.`)
   if (label === 'Very strong' || label === 'Very weak')
     reasoning.push('At this extreme some schools read a Follow (從格) chart, which reverses the favourable elements. Treat the list as a first guide.')
 

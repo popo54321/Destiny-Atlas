@@ -8,6 +8,8 @@ import { cultureName } from '../../shared/lens/lensLabel.ts'
 import { Lines, Part, ShelfDetail, Sources } from '../shelf/Shelf.tsx'
 import { BOOK_ORDER, flagged, sortBooks } from './books.tsx'
 import { Calls } from './Care.tsx'
+import { DREAMS_WORLD } from '../../sections/world.ts'
+import { useWorld } from '../../shared/lens/useWorld.ts'
 import { DREAMS_WORDS } from './words.ts'
 
 function Custom({ c }: { c: BadDreamCustom }) {
@@ -41,7 +43,8 @@ function Custom({ c }: { c: BadDreamCustom }) {
 export function AfterBadDream({ back, onBack, onDiary }: { back?: string; onBack: () => void; onDiary: () => void }) {
   const [lang] = useLang()
   const w = useWords(DREAMS_WORDS).after
-  const customs = BOOK_ORDER.flatMap((b) => BAD_DREAM_CUSTOMS.filter((c) => c.tradition === b))
+  const { customs: world } = useWorld(DREAMS_WORLD)
+  const customs = [...BOOK_ORDER.flatMap((b) => BAD_DREAM_CUSTOMS.filter((c) => c.tradition === b)), ...world]
   return (
     <ShelfDetail title={`🌤️ ${w.title}`} back={back} onBack={onBack}>
       <Part title={w.firstTitle}>

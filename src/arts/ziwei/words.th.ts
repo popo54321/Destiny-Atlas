@@ -7,6 +7,7 @@ import { PATTERN_TH, PLAIN_AREA_TH, PLAIN_BODY_TH, PLAIN_STAR_TH, plainCareTh, p
 import { AUX_TH, BRIGHT_TH, HUA_TH, MAIN_STAR_TH, MINOR_TH, PAIR_TH, PALACE_TH, STRENGTH_BRIEF_TH } from './texts.th.ts'
 import type { ZiweiWords } from './words.types.ts'
 import type { PalaceName } from './chart.ts'
+import { pad2 } from '../../core/time/index.ts'
 import { AREA_TH } from './areaWords.th.ts'
 import { LAYER_TH } from './layerWords.th.ts'
 
@@ -54,10 +55,12 @@ export const TH: ZiweiWords = {
     官祿: 'ตำหนักกายของคุณอยู่ในตำหนักการงาน งานจะสำคัญกับคุณมากขึ้นเรื่อยๆ',
     福德: 'ตำหนักกายของคุณอยู่ในตำหนักความสุข ยิ่งอายุมาก ความสงบในใจ ความสนใจส่วนตัว และความสุขยิ่งสำคัญ',
   },
-  note: (n) =>
-    n.kind === 'leap'
-      ? `เกิดในเดือนแทรก (閏${n.month}月) ${n.first ? 'วันที่ 1 ถึง 15 นับเป็นเดือนนั้น' : 'ตั้งแต่วันที่ 16 นับเป็นเดือนถัดไป'}`
-      : `เกิดหลัง 23:00 จึงนับเป็นยาม 子 ของวันจันทรคติ${n.nextDay ? 'ถัดไป' : 'เดียวกัน'}`,
+  note: (n) => {
+    if (n.kind === 'hour') return `นับเป็นช่วง ${pad2(n.from)}:00–${pad2(n.to)}:00 น. ตามที่คุณเลือก`
+    const chosen = n.chosen ? ' ตามที่คุณเลือก' : ''
+    if (n.kind === 'leap') return `เกิดในเดือนแทรก (閏${n.month}月) ${n.chosen ? `นับเป็นเดือน${n.first ? 'นั้น' : 'ถัดไป'}${chosen}` : n.first ? 'วันที่ 1 ถึง 15 นับเป็นเดือนนั้น' : 'ตั้งแต่วันที่ 16 นับเป็นเดือนถัดไป'}`
+    return `เกิดหลัง 23:00 จึงนับเป็นยาม 子 ของวันจันทรคติ${n.nextDay ? 'ถัดไป' : 'เดียวกัน'}${chosen}`
+  },
   dayReason: (r) => {
     switch (r.kind) {
       case 'lu-in':

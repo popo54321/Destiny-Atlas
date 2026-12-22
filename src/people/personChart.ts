@@ -45,6 +45,7 @@ export function birthCount(form: FormState, lang: Lang = 'en'): CountLine[] | nu
     const line = (arts: string, ...text: (string | false | null)[]) => out.push({ arts, text: text.filter(Boolean).join(' ') })
     const byClock = [w.noLongitude, summer, summer && w.clockWithoutSummer(clock, used)]
     line(w.artsBySun, ...(longitude === undefined ? byClock : [w.bySun(clock, used), summer]), u.hour === 23 && w.lateNight)
+    if (chart.input.borderPick) line(w.ziweiArt, w.ziweiChosen)
     const k = koreanTime(chart)!
     const korea = inKorea(timeZone)
     if (longitude === undefined && !korea) line(w.koreanArt, ...byClock, k.time.hour === 23 && w.koreanLateNight)

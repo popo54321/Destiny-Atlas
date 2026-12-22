@@ -5,7 +5,7 @@ import { getCalendar, type CalendarDay } from '../../core/almanac/days.ts'
 import { zoneOffsetMinutes } from '../../chart/engine/time.ts'
 import { toExportChart } from '../../chart/engine/toExport.ts'
 import { baziReading } from './reading.ts'
-import { assessPillar, type FlowAssessment } from './flow.ts'
+import { meetMonth, meetPillar, meetYear, yearGanZhi, type FlowAssessment } from './flow.ts'
 import { TEN_GOD_EN, pillarText } from '../../core/ganzhi/index.ts'
 import { formatChartForClaude } from './claude/formatForClaude.ts'
 import { byMonths, offsetLabel, type ExportCtx, type ExportPerson } from '../../export/calendar/context.ts'
@@ -15,7 +15,9 @@ import { isoOf } from '../../core/time/index.ts'
 import type { ArtExport } from '../../export/calendar/arts/types.ts'
 
 const pillarsOf = (p: ExportPerson) => p.chart.pillars.map((x) => ({ key: x.key, stem: x.stem, branch: x.branch }))
-const flow = (p: ExportPerson, stem: string, branch: string): FlowAssessment => assessPillar(stem as never, branch as never, pillarsOf(p), p.chart.analysis.strength)
+const flow = (p: ExportPerson, stem: string, branch: string): FlowAssessment => meetPillar(stem as never, branch as never, pillarsOf(p), p.chart.analysis.help)
+const flowYear = (p: ExportPerson, year: number) => meetYear(year, pillarsOf(p), p.chart.analysis.help, p.chart.luck.pillars)
+const flowMonth = (p: ExportPerson, stem: string, branch: string, year: number) => meetMonth(stem as never, branch as never, year, pillarsOf(p), p.chart.analysis.help, p.chart.luck.pillars)
 const flowShort = (a: FlowAssessment) => `${a.verdict} (${a.stemTenGod} ${TEN_GOD_EN[a.stemTenGod]} / ${a.branchTenGod} ${TEN_GOD_EN[a.branchTenGod]}${a.relations.length ? `; ${a.relations.map((r) => `${r.zh} ${r.with.join('+')}`).join(', ')}` : ''})`
 const wd = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
 const utcHours = (ctx: ExportCtx) => zoneOffsetMinutes(ctx.place.timeZone, Date.UTC(ctx.from.year, ctx.from.month - 1, ctx.from.day, 12)) / 60
@@ -58,18 +60,20 @@ export const baziExport: ArtExport = {
     const days = [...chineseDays(ctx).values()].filter((d) => d.date >= isoOf(ctx.from) && d.date <= isoOf(ctx.to))
     if (!days.length) return out
     const seenY = new Set<string>()
-    const addYear = (y: string, since: string) => {
+    // A year pillar's own number: until the Start of Spring it is the year before.
+    const numberOf = (gz: string, iso: string) => (pillarText(yearGanZhi(Number(iso.slice(0, 4)))) === gz ? 0 : -1) + Number(iso.slice(0, 4))
+    const addYear = (y: string, date: string, since: string) => {
       if (seenY.has(y)) return
       seenY.add(y)
-      out.push(`Year pillar 流年 ${y} ${since}: ${flowShort(flow(p, y[0], y[1]))}`)
+      out.push(`Year pillar 流年 ${y} ${since}: ${flowShort(flowYear(p, numberOf(y, date)))}`)
     }
     const first = days[0]
-    addYear(pillarText(first.year), 'in force at the start')
-    out.push(`Month pillar 流月 ${pillarText(first.month)} in force at the start: ${flowShort(flow(p, first.month.stem, first.month.branch))}`)
+    addYear(pillarText(first.year), first.date, 'in force at the start')
+    out.push(`Month pillar 流月 ${pillarText(first.month)} in force at the start: ${flowShort(flowMonth(p, first.month.stem, first.month.branch, numberOf(pillarText(first.year), first.date)))}`)
     for (const d of days) {
       if (!d.monthChange) continue
-      addYear(pillarText(d.monthChange.year), `from ${d.date} ${d.monthChange.at.slice(-5)}`)
-      out.push(`Month pillar 流月 ${pillarText(d.monthChange.month)} from ${d.date} ${d.monthChange.at.slice(-5)}: ${flowShort(flow(p, d.monthChange.month.stem, d.monthChange.month.branch))}`)
+      addYear(pillarText(d.monthChange.year), d.date, `from ${d.date} ${d.monthChange.at.slice(-5)}`)
+      out.push(`Month pillar 流月 ${pillarText(d.monthChange.month)} from ${d.date} ${d.monthChange.at.slice(-5)}: ${flowShort(flowMonth(p, d.monthChange.month.stem, d.monthChange.month.branch, numberOf(pillarText(d.monthChange.year), d.date)))}`)
     }
     return out
   },
@@ -108,7 +112,7 @@ export const baziExport: ArtExport = {
     return [
       `Almanac words used above: ${terms.map((t) => `${t} ${enActivity(t)}`).join('; ')}.`,
       `建除 officers: ${officers}.`,
-      'Verdicts weigh the day pillar\'s elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app\'s luck and year tables).',
+      'Verdicts weigh the day pillar\'s elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app\'s luck table). A year is weighed together with the ten-year pillar it falls in, and a month with its year.',
     ]
   },
 }

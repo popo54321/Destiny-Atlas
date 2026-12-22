@@ -2,6 +2,8 @@
 // need not import each other.
 
 export interface BaziCalendarWords {
+  /** The day, the month and the year have the same animal. */
+  sameAnimal: (animal: string) => string
   enterAtLeastYear: string
   forYou: (v: string | number, x: string | number) => string
   harmony: string

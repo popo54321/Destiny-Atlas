@@ -26,11 +26,17 @@ import {
   lordOfHouse,
   ordinal,
   vedicChart,
+  siderealLon,
+  subPeriods,
   type Graha,
   type Period,
   type VedicChart,
 } from './vedic.ts'
-import { findYogas, kaalSarp, kemadruma, kujaDosha, saturnNow, saturnPhases } from './yogas.ts'
+import { pointsByHouse, pointsOf, weightOf } from './ashtakavarga.ts'
+import { borders, clockTwice } from './border.ts'
+import { chaptersOf, hasTime, ranked, shareOf } from './rarity.ts'
+import { saturnFacts, saturnPoints } from './saturn.ts'
+import { findYogas, kaalSarp, kemadruma, kujaDosha, saturnNow, saturnPhases, yogakaraka } from './yogas.ts'
 import type { SaturnPhase } from './yogas.types.ts'
 import type { VedicExtras } from './reading.types.ts'
 import { vedicPlain } from './plainTexts.ts'
@@ -91,7 +97,13 @@ function periodMeaning(c: VedicChart, p: Graha, w: VedicWords): string {
   return w.periodMeaning({ p, known: c.lagnaKnown, ruled: housesRuled(c, p), sign: x.sign, house: x.house })
 }
 
-const phaseLine = (p: SaturnPhase, tz: string, w: VedicWords = EN) => w.phaseLine(p, tz)
+const phaseLine = (c: VedicChart, p: SaturnPhase, tz: string, w: VedicWords = EN) => w.phaseLine(p, tz, (h) => saturnPoints(c, h))
+
+/** The notes about a birth time close to a border, for these parts of the chart. */
+function borderNotes(c: VedicChart, parts: string[], w: VedicWords): string[] {
+  const notes = borders(c).filter((b) => parts.includes(b.part)).map(w.border.detail)
+  return notes.length ? [...notes, w.border.check] : []
+}
 
 export type { VedicExtras } from './reading.types.ts'
 
@@ -110,11 +122,11 @@ export function vedicExtras(c: VedicChart, today: Date = new Date(), lang: Lang 
 }
 
 /** The yogas and doshas, whose words depend on the language. */
-function extrasWords(c: VedicChart, lang: Lang): Pick<VedicExtras, 'yogas' | 'kuja' | 'sarp' | 'doshas'> {
+function extrasWords(c: VedicChart, lang: Lang): Pick<VedicExtras, 'yogas' | 'helper' | 'kuja' | 'sarp' | 'doshas'> {
   const w = pick(VEDIC_WORDS, lang)
   const kuja = kujaDosha(c, w)
   const sarp = kaalSarp(c, w)
-  return { yogas: findYogas(c, w), kuja, sarp, doshas: [kuja, sarp, kemadruma(c, w)] }
+  return { yogas: findYogas(c, w), helper: yogakaraka(c, w), kuja, sarp, doshas: [kuja, sarp, kemadruma(c, w)] }
 }
 
 /** The same extras with the yogas and doshas worded in another language (the slow Saturn scan is kept). */
@@ -135,6 +147,8 @@ export function vedicReading(c: VedicChart, opts: { gender?: 'male' | 'female'; 
   const sun = g(c, 'Sun')
   const now = ex.now
   const nowLords = now ? { maha: now.maha.lord, antar: now.antar.lord } : null
+  const twice = clockTwice(c)
+  const { helper } = ex
   const houseOrNull = (h: number) => (c.lagnaKnown ? h : null)
 
   // 1. Overview
@@ -148,7 +162,9 @@ export function vedicReading(c: VedicChart, opts: { gender?: 'male' | 'female'; 
         ? w.overview.lagna({ lagna: L, deg: c.lagna.deg, lagnaNak: c.lagna.nak, moonSign: moon.sign, moonNak: moon.nak, sunSign: sun.sign })
         : w.overview.noLagna({ timeKnown: c.timeKnown, moonSign: moon.sign, moonNak: moon.nak, sunSign: sun.sign }),
       w.overview.moonFirst(nowLords),
-    ],
+      borderNotes(c, ['rising', 'star'], w).join(' '),
+      twice ? w.border.twice(twice) : '',
+    ].filter(Boolean),
     tone: 'favourable',
   })
 
@@ -165,6 +181,7 @@ export function vedicReading(c: VedicChart, opts: { gender?: 'male' | 'female'; 
       c.lagnaKnown ? w.lagna.star({ nak: c.lagna.nak, pada: c.lagna.pada, lord: c.lagna.nakLord }) : '',
       w.lagna.lord({ lord: lagnaLord, house: ll.house, dignity: ll.dignity, flags: flags(c, lagnaLord, w), strength: strength(c, lagnaLord) }),
       inFirst.length ? w.lagna.inFirst(inFirst) : w.lagna.emptyFirst,
+      helper ? w.lagna.yogakaraka(helper.text) : '',
       onLagna.length ? w.lagna.aspected(onLagna, onLagna.includes('Jupiter')) : '',
     ].filter(Boolean),
   })
@@ -233,7 +250,7 @@ export function vedicReading(c: VedicChart, opts: { gender?: 'male' | 'female'; 
     native: w.work.native,
     paragraphs: [
       w.work.tenth({ sign: c.houses[9].sign, lordSentence: lordSentence(c, 10, w), occ: c.houses[9].occupants }),
-      c.lagnaKnown ? w.work.d10({ sign: d10Lagna, careers: careerPlanets }) : w.work.noD10(tenthLord),
+      c.lagnaKnown ? [w.work.d10({ sign: d10Lagna, careers: careerPlanets }), ...borderNotes(c, ['d10'], w)].join(' ') : w.work.noD10(tenthLord),
       w.work.money({ lords: [...new Set(moneyLords)], rows: moneyLords.map((p) => ({ p, house: g(c, p).house, dignity: g(c, p).dignity })) }),
       dhana.length ? w.work.dhana(dhana.length) : w.work.noDhana,
     ],
@@ -250,7 +267,7 @@ export function vedicReading(c: VedicChart, opts: { gender?: 'male' | 'female'; 
     paragraphs: [
       w.love.seventh({ sign: c.houses[6].sign, lordSentence: lordSentence(c, 7, w), occ: c.houses[6].occupants }),
       w.love.venus({ dignity: ven.dignity, sign: ven.sign, house: houseOrNull(ven.house), combust: ven.combust, jupiter: opts.gender === 'female' ? { dignity: jup.dignity, sign: jup.sign } : null }),
-      c.lagnaKnown ? w.love.d9({ d9: c.lagna.d9, same: seventhLord === SIGN_LORD[(c.lagna.d9 + 6) % 12] }) : '',
+      c.lagnaKnown ? [w.love.d9({ d9: c.lagna.d9, same: seventhLord === SIGN_LORD[(c.lagna.d9 + 6) % 12] }), ...borderNotes(c, ['d9'], w)].join(' ') : '',
       w.love.kuja(ex.kuja.status),
     ].filter(Boolean),
   })
@@ -271,13 +288,17 @@ export function vedicReading(c: VedicChart, opts: { gender?: 'male' | 'female'; 
   })
 
   // 10. Yogas
-  const ys = ex.yogas
+  const ys = ranked(ex.yogas, c.lagnaKnown)
   sections.push({
     id: 'yogas',
     title: w.yogas.title,
     native: w.yogas.native,
     paragraphs: [ys.length ? w.yogas.intro : w.yogas.none, c.lagnaKnown ? '' : w.yogas.noLagna].filter(Boolean),
-    bullets: ys.map((y) => w.yogas.bullet(y)),
+    bullets: ys.map((y) => {
+      const share = shareOf(y, c.lagnaKnown)
+      const chapters = chaptersOf(c, y.planets, at)
+      return [w.yogas.bullet(y), w.yogas.share(share.has, share.clear), chapters.length ? w.yogas.chapters(chapters, tz) : hasTime(c, y) ? '' : w.yogas.noChapter].filter(Boolean).join(' ')
+    }),
     tone: ys.some((y) => y.strong) ? 'favourable' : undefined,
   })
 
@@ -309,18 +330,23 @@ export function vedicReading(c: VedicChart, opts: { gender?: 'male' | 'female'; 
         w.dasha.praty(pratyantar.lord, pratyantar.end, tz),
         nextMaha ? w.dasha.next(nextMaha.lord, nextMaha.start, tz) : '',
       ].filter(Boolean),
-      bullets: nextAntars.map((a) =>
-        w.dasha.bullet({ maha: maha.lord, antar: a.lord, start: a.start, end: a.end, tz, known: c.lagnaKnown, ruled: housesRuled(c, a.lord), signLord: SIGN_LORD[g(c, a.lord).sign] }),
-      ),
+      bullets: [
+        ...nextAntars.map((a) =>
+          w.dasha.bullet({ maha: maha.lord, antar: a.lord, start: a.start, end: a.end, tz, known: c.lagnaKnown, ruled: housesRuled(c, a.lord), signLord: SIGN_LORD[g(c, a.lord).sign] }),
+        ),
+        // The third level moves by weeks with a few minutes of birth time, so without one it says nothing.
+        ...(c.timeKnown ? [w.dasha.pratyList(maha.lord, antar.lord, subPeriods(antar), tz)] : []),
+      ],
     })
   }
 
   // 13. Sade Sati
   const sat = ex.saturn
-  const curr = ex.phases.find((p) => p.start <= at && p.end > at)
-  const nextSS = ex.phases.find((p) => p.kind === 'sade-sati' && p.start > at)
+  const facts = saturnFacts(c, ex, at)
+  const { curr, next: nextSS } = facts
+  const jupiterSign = Math.floor(siderealLon('Jupiter', at) / 30)
+  const jupiterPoints = pointsOf(c, 'Jupiter')?.[jupiterSign] ?? null
   const lifeSS = ex.phases.filter((p) => p.kind === 'sade-sati' && p.end > c.utcMillis)
-  const currPart = curr?.parts.find((x) => x.start <= at && x.end > at)
   sections.push({
     id: 'sadesati',
     title: w.sadesati.title(curr?.kind === 'sade-sati'),
@@ -328,11 +354,14 @@ export function vedicReading(c: VedicChart, opts: { gender?: 'male' | 'female'; 
     tone: curr?.kind === 'sade-sati' ? 'challenging' : undefined,
     paragraphs: [
       w.sadesati.intro,
-      w.sadesati.now({ sign: sat.sign, house: sat.house, curr: curr ?? null, part: currPart ? currPart.house : null, tz }),
+      w.sadesati.now({ sign: sat.sign, house: sat.house, curr, part: facts.part, tz }),
+      facts.points !== null && facts.weight ? w.sadesati.points(facts.points, facts.weight) : '',
+      facts.rest ? w.sadesati.rest(facts.rest, tz) : '',
       nextSS ? w.sadesati.next(nextSS.start, tz) : '',
+      w.sadesati.jupiter({ sign: jupiterSign, house: houseFrom(moon.sign, jupiterSign), points: jupiterPoints, weight: jupiterPoints === null ? null : weightOf(jupiterPoints) }),
       w.sadesati.help,
     ].filter(Boolean),
-    bullets: lifeSS.map((p) => phaseLine(p, tz, w)),
+    bullets: lifeSS.map((p) => phaseLine(c, p, tz, w)),
   })
 
   // 14. Birth panchang
@@ -408,9 +437,18 @@ export function vedicText(c: VedicChart, name?: string, today: Date = new Date()
     lines.push(`Now: ${ex.now.maha.lord} mahadasha, ${ex.now.antar.lord} antardasha (${fmtDate(ex.now.antar.start, tz)} to ${fmtDate(ex.now.antar.end, tz)}), ${ex.now.pratyantar.lord} pratyantardasha`)
     lines.push(`Antardashas of ${ex.now.maha.lord}: ${ex.now.maha.antars.map((a) => dashaLine(a, tz)).join('; ')}`)
   }
-  lines.push(`Yogas: ${ex.yogas.length ? ex.yogas.map((y) => `${y.name} (${y.formedBy})`).join('; ') : 'none of the major ones'}`)
+  lines.push(`Yogas: ${ex.yogas.length ? ranked(ex.yogas, c.lagnaKnown).map((y) => `${y.name} (${y.formedBy}; ${y.strong ? 'clear' : 'weakened'}, about ${Math.round(shareOf(y, c.lagnaKnown).has)}% of births have it)`).join('; ') : 'none of the major ones'}`)
+  const { helper } = ex
+  if (helper) lines.push(`Yogakaraka: ${helper.planet}, lord of the ${helper.houses.map(ordinal).join(' and ')} houses${helper.strong ? '' : ' (weakened)'}`)
   lines.push(`Doshas: ${ex.doshas.map((d) => `${d.name} ${d.status}`).join('; ')}`)
-  lines.push(`Saturn now in ${SIGN_EN[ex.saturn.sign]}, ${ordinal(ex.saturn.house)} from the Moon. ${ex.phases.filter((p) => p.end > today.getTime()).slice(0, 3).map((p) => phaseLine(p, tz)).join('; ')}`)
+  lines.push(`Saturn now in ${SIGN_EN[ex.saturn.sign]}, ${ordinal(ex.saturn.house)} from the Moon. ${ex.phases.filter((p) => p.end > today.getTime()).slice(0, 3).map((p) => phaseLine(c, p, tz)).join('; ')}`)
+  const total = pointsByHouse(c)
+  if (total) {
+    lines.push(`Ashtakavarga (Parashara): all planets by house from the lagna ${total.join(' ')}`)
+    for (const p of ['Saturn', 'Jupiter'] as const) lines.push(`Ashtakavarga of ${p}, Aries to Pisces: ${pointsOf(c, p)!.join(' ')}`)
+  }
+  const near = [...borderNotes(c, ['rising', 'star', 'd9', 'd10'], EN), ...(clockTwice(c) ? [EN.border.twice(clockTwice(c)!)] : [])]
+  if (near.length) lines.push(`Birth time: ${near.join(' ')}`)
   return lines.join('\n')
 }
 

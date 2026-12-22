@@ -11,7 +11,7 @@ export function baziResult(x: Context): ArtResult {
   const b = w.bazi
   const facts: Fact[] = [
     { label: b.dm, value: b.dmValue(dm.stem, dm.polarity, dm.element) },
-    { label: b.strength, value: b.strengthValue(s.label, s.supportPercent) },
+    { label: b.strength, value: b.strengthValue(s.label, s.supportPercent, s.chart) },
     { label: b.useful, value: b.usefulValue(s.favourable) },
     { label: b.unhelpful, value: b.elements(s.unfavourable) },
   ]

@@ -111,6 +111,15 @@ export function confirmPerson(id: string): void {
   save({ ...s, people: s.people.map((p) => (p.id === id ? { ...p, confirmed: true, dateOnly: undefined } : p)) })
 }
 
+/**
+ * Which of two charts fits a birth on a border (J85); null takes the choice back. The birth details
+ * themselves stay as they are, so a locked person can choose too.
+ */
+export function chooseChart(id: string, pick: FormState['borderPick'] | null): void {
+  const s = load()
+  save({ ...s, people: s.people.map((p) => (p.id === id ? { ...p, form: { ...p.form, borderPick: pick ?? undefined }, updated: now() } : p)) })
+}
+
 export function updatePerson(id: string, form: FormState): void {
   const s = load()
   if (s.people.find((p) => p.id === id)?.locked) return

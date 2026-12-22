@@ -71,6 +71,9 @@
 /* The Settings page. */
 .settings-langs { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .settings-langs .person-chip { min-width: 7rem; min-height: 2.75rem; font-weight: 600; }
+/* Off and the regions: three of one width on one row, on the narrowest phone too. */
+.settings-langs.region-choice { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 26rem; }
+.settings-langs.region-choice .person-chip { min-width: 0; padding-inline: 0.4rem; }
 
 @media (max-width: 700px) {
   /* On a phone the person panel rises from the bottom, like the "What to see" panel. */

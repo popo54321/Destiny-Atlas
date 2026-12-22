@@ -21,7 +21,7 @@ describe('peoples and regions', () => {
     expect(originsIn(['maya', 'western', 'thai', 'western'])).toEqual(['thai', 'western', 'maya'])
     expect(originRank('maya')).toBeGreaterThan(originRank('western'))
     expect(originRank('martian' as OriginId)).toBe(IDS.length)
-    expect([ORIGIN_NAMES.en.maya, ORIGIN_NAMES.th.maya]).toEqual(['Maya', 'มายา'])
+    expect([ORIGIN_NAMES.en.maya, ORIGIN_NAMES.th.maya]).toEqual(['Maya', 'ชาวมายา'])
   })
   it('shows an entry with its peoples, the cultures they come under and any it names itself', () => {
     expect(shownWith({ origins: ['lithuanian'] })).toEqual(['lithuanian', 'western'])

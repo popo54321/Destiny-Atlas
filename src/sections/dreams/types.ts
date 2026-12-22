@@ -78,6 +78,33 @@ export interface DreamChoices {
 /** What another country's book or custom says of a dream, with its sources. */
 export interface CountryReading {
   tradition: OriginId
+  /** The book, the place and the time it comes from: "2nd century AD". An old book must not read as what a people says today. */
+  where?: Both
+  says: Both
+  sources: Source[]
+}
+
+/** A dream only the rest of the world reads (bread, a kite). It stands in the fold and in the search. */
+export interface WorldDream extends Dream {
+  readings: CountryReading[]
+}
+
+/** One line on what many peoples agree or disagree about in a dream the app has. */
+export interface SharedDream {
+  dream: string
+  /** The peoples beyond the first six it names. */
+  origins: OriginId[]
+  says: Both
+  sources: Source[]
+}
+
+/** A short note on how a people reads dreams, in the folded notes at the end of the page. */
+export interface DreamNote {
+  id: string
+  tradition: OriginId
+  /** `timing`: a line under "Does the time of night matter?". `own`: a fold with this title. */
+  place: 'timing' | 'own'
+  title: Both
   says: Both
   sources: Source[]
 }

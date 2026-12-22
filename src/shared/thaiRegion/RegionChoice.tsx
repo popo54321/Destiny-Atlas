@@ -9,7 +9,7 @@ export function RegionButtons({ lang }: { lang: Lang }) {
   const [region, set] = useThaiRegion()
   const w = pick(REGION_WORDS, lang)
   return (
-    <div className="settings-langs" role="group" aria-label={w.title} data-no-ask>
+    <div className="settings-langs region-choice" role="group" aria-label={w.title} data-no-ask>
       {[null, ...REGIONS].map((r) => (
         <button key={r ?? 'off'} type="button" className={`person-chip${region === r ? ' active' : ''}`} aria-pressed={region === r} onClick={() => set(r)}>
           {r ? w.regions[r] : w.off}
@@ -19,15 +19,20 @@ export function RegionButtons({ lang }: { lang: Lang }) {
   )
 }
 
-const About = ({ lang }: { lang: Lang }) => (
-  <>
-    {REGIONS.flatMap((r) => pick(REGION_WORDS, lang).about[r]).map((x) => (
-      <p key={x} className="small">
-        {x}
-      </p>
-    ))}
-  </>
-)
+/** The chosen region's days in full. With none chosen, the first lines of each, to choose by. */
+function About({ lang }: { lang: Lang }) {
+  const [region] = useThaiRegion()
+  const { about } = pick(REGION_WORDS, lang)
+  return (
+    <>
+      {(region ? about[region] : REGIONS.map((r) => about[r][0])).map((x) => (
+        <p key={x} className="small">
+          {x}
+        </p>
+      ))}
+    </>
+  )
+}
 
 /** The card in Settings. */
 export function RegionCard({ lang }: { lang: Lang }) {

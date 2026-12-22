@@ -81,3 +81,7 @@
 .mt-years-pair, .mt-art section > p.small, .mt-years p.small { margin: 0.2rem 0; }
 .mt-now { margin: 0.4rem 0 0.6rem; }
 .mt-now p.small { margin: 0.2rem 0; }
+/* Two lives side by side in Zi Wei's card (J85). */
+.mt-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+.mt-two > p { margin: 0; min-width: 0; overflow-wrap: anywhere; padding-left: 0.5rem; border-left: 3px solid var(--border); }
+.mt-two b { display: block; }

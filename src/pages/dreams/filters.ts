@@ -21,19 +21,19 @@ function indexOf(list: readonly Dream[]): SearchIndex {
   return index
 }
 
-export interface DreamSearch {
+export interface DreamSearch<D extends Dream = Dream> {
   /** The dreams found, best first. With nothing typed: all of them, in the list's order. */
-  found: Dream[]
+  found: D[]
   /** Nothing matched as typed; these are the words we think were meant. */
   meant?: string[]
   /** Nothing matched at all: dreams on a close subject, if we know one. */
-  near: Dream[]
+  near: D[]
   /** The query is about being hurt, or about wanting to die: show the care line, and no reading. */
   care: boolean
 }
 
 /** What the page shows for what was typed. */
-export function searchDreams(list: readonly Dream[], query: string, index = indexOf(list)): DreamSearch {
+export function searchDreams<D extends Dream>(list: readonly D[], query: string, index = indexOf(list)): DreamSearch<D> {
   if (!query.trim()) return { found: [...list], near: [], care: false }
   if (careWords(query)) return { found: [], near: [], care: true }
   const byId = (ids: readonly string[]) => ids.flatMap((id) => list.filter((d) => d.id === id))

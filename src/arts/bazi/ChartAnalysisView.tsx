@@ -8,7 +8,7 @@ import { andList } from '../../core/text/index.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { BAZI_WORDS } from './words.ts'
 import { patternKey } from './pattern.ts'
-import { patternFacts, relFacts, strengthFacts } from './reading.ts'
+import { patternFacts, relFacts, strengthFacts, wayPicked } from './reading.ts'
 import { PLAIN_CHART } from './plainChart.ts'
 import { PLAIN_LUCK } from './plainLuck.ts'
 import { PLAIN_ANALYSIS } from './plainAnalysis.ts'
@@ -49,7 +49,8 @@ function Bars({ rows }: { rows: { label: React.ReactNode; percent: number; cls?:
 
 export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
   const a: ChartAnalysis = chart.analysis
-  const s = a.strength
+  const s = a.help
+  const picked = wayPicked(s)
   const [lang] = useLang()
   const w = pick(BAZI_WORDS, lang)
   const ui = pick(W, lang)
@@ -72,7 +73,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
           {pa.strengthTitle} <Term>身強弱 · 喜用神</Term>
         </h2>
         <p className="verdict">
-          {pa.strength(s.label, s.supportPercent)} <Term>{w.strength[s.label]}</Term>
+          {pa.strength(s.label, s.supportPercent, s.chart)} <Term>{w.strength[s.label]}</Term>
         </p>
         <p>
           <b>{pa.patternLead}:</b> {patternGod ? w.patternPlain[patternGod][0] : w.patternName(patternGod, a.pattern.en)}{' '}
@@ -96,7 +97,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
             <ElChip key={e} e={e} name={w.element[e]} means={pa.elementMeans[e]} />
           ))}
         </div>
-        {(s.label === 'Very strong' || s.label === 'Very weak') && <p className="small">{w.balance.plainTwoWays(s.label === 'Very strong' ? 'strong' : 'weak', s.unfavourable.slice(0, 2))}</p>}
+        {picked && s.other && <p className="small">{w.balance.plainTwoWays(picked, s.other.favourable.slice(0, 2))}</p>}
         <details className="tech">
           <summary>{pa.details}</summary>
           <ul className="small">

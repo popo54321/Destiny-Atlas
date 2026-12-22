@@ -9,7 +9,7 @@ import { judgeHour, nextDayClash, rateDay, type FindOptions, type HourVerdict } 
 import type { Purpose, Role } from '../../calendar/purposes.ts'
 import { doubleHours } from '../../calendar/gooddays/doubleHours.ts'
 import { SIX_CLASH, pairKey, BRANCH_INFO, type Branch, type Stem } from '../../core/ganzhi/index.ts'
-import { assessPillar } from './flow.ts'
+import { meetPillar } from './flow.ts'
 import type { ArtDay, DayCtx, SlotRating, TimeSlot } from '../../calendar/gooddays/types.ts'
 import { gdWords } from '../../calendar/gooddays/wordSet.ts'
 import type { GoodDaysWords } from '../../calendar/gooddays/words.types.ts'
@@ -74,7 +74,7 @@ function dayFacts(a: Almanac, stem: Stem, branch: Branch, purpose: Purpose, char
   if (chart) {
     const day = chart.pillars.find((p) => p.key === 'day')!
     const year = chart.pillars.find((p) => p.key === 'year')!
-    const pf = assessPillar(stem, branch, chart.pillars, chart.strength)
+    const pf = meetPillar(stem, branch, chart.pillars, chart.strength)
     const notes: NonNullable<ChineseDayFacts['person']>['notes'] = []
     for (const [what, el] of [['stem', pf.stemElement], ['branch', pf.branchElement]] as const) {
       if (chart.strength.favourable.includes(el)) notes.push({ kind: 'el', what, el, good: true })

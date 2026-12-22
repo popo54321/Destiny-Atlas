@@ -1,9 +1,9 @@
 
 ==================== en, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
-  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
-  [bazi] Avoid -4 best 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
+2027-01-01 wd5: Fair score 9.7 (agree 1, against 1)
+  together: mixed -0.33, 3/5 agree [chinese 0.33×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
+  [bazi] Fair -1 best 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
     + Day pillar 庚辰.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Officer 定 Stable is a good officer.
@@ -59,7 +59,7 @@
     ! Krishna Dashami: late in the waning fortnight, weaker for weddings and house-warming.
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
-  [bazi] Fair 1.5 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Moving house); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
+  [bazi] Fair 2.3 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Moving house); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
     + Day pillar 辛巳.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Officer 执 Initiate is a good officer.
@@ -161,7 +161,7 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
   together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Fair -1.2 best 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Moving into a new home); 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙))
+  [bazi] Fair -0.7 best 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Moving into a new home); 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙))
     + Day pillar 癸未.
     + Officer 危 Danger is a good officer.
     + Lucky mansion 张.
@@ -207,12 +207,11 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
-  [bazi] Good 5.5 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
+  [bazi] Good 6 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
     + Day pillar 甲申.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Metal is unfavourable.
   [thai] Fair 2.5 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
@@ -252,9 +251,9 @@
     ! The Moon is in Jyeshtha, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Ganda yoga at that time: counted inauspicious.
-2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
-  together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
-  [bazi] Avoid -2.2 best 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Moving house); 11:00–13:00 (壬午 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
+2027-01-06 wd3: Fair score 10 (agree 1, against 3)
+  together: mixed (was split) -0.05, 2/5 agree [chinese 0×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
+  [bazi] Fair -1.2 best 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Moving house); 11:00–13:00 (壬午 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
     + Day pillar 乙酉.
     + Officer 成 Success is a good officer.
     + Lucky mansion 轸.
@@ -349,14 +348,14 @@
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
-2027-01-08 wd5: Good score 30.4 (agree 3, against 2)
-  together: good 0.39, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
-  [bazi] Good 5 best 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
+2027-01-08 wd5: Excellent score 40.5 (agree 3, against 2)
+  together: veryGood 0.5, 2/5 agree [chinese 1.33×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
+  [bazi] Excellent 8.3 best 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
     + Day pillar 丁亥.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
-    ! Weak for your chart: Stem Fire is unfavourable, Branch Water is favourable, clashes your hour branch (亥–巳 clash).
+    + Good for you: Branch Water is favourable.
   [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
@@ -598,7 +597,6 @@
     ! Almanac says avoid Moving into a new home, Moving house.
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
   [thai] Fair 0.5 best 16:30–18:00 (day watch 8, ruled by พุธ Mercury: your มูละ planet)
     + Lucky lunar day: ดิถีราชาโชค.
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
@@ -644,7 +642,7 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-14 wd4: Good score 30.3 (agree 3, against 2)
   together: good 0.33, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.33]
-  [bazi] Excellent 7.3 best 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Moving into a new home)
+  [bazi] Excellent 8 best 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Moving into a new home)
     + Day pillar 癸巳.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (玉堂).
@@ -689,7 +687,7 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-15 wd5: Fair score 9.8 (agree 3, against 4)
   together: mixed -0.25, 1/5 agree [chinese 0.33×2, japanese -1, korean -1×2, thaiIndian 0×2, western 0.33] firm: thai
-  [bazi] Fair 2.8 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
+  [bazi] Fair 3 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
     + Day pillar 甲午.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Officer 执 Initiate is a good officer.
@@ -744,7 +742,6 @@
     ! Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.
     ! The almanac allows only Ancestor offerings, Demolishing a house, Pulling down walls, Cleansing rites today and nothing else (餘事勿取).
     ! Black Path day (玄武).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.
   [thai] Avoid -99 best 19:30–21:00 (night watch 2, ruled by พุธ Mercury: your มูละ planet, มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
@@ -786,7 +783,7 @@
     ! Chandra Bala: weak Moon (12th from your Moon).
 2027-01-17 wd0: Excellent score 40.5 (agree 5, against 3)
   together: veryGood 0.5, 3/5 agree [chinese 1.33×2, japanese -1, korean 2×2, thaiIndian -1.5×2, western 1.33] firm: thai
-  [bazi] Good 4 best 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
+  [bazi] Good 4.8 best 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
     + Day pillar 丙申.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (司命).
@@ -1078,7 +1075,7 @@
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
 2027-01-23 wd6: Fair score 20 (agree 2, against 3)
   together: split -0.05, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
-  [bazi] Excellent 9.5 best 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
+  [bazi] Excellent 10 best 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
     + Day pillar 壬寅.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (金匮).
@@ -1168,14 +1165,13 @@
     ! Chandra Bala: weak Moon (4th from your Moon).
 2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
   together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
-  [bazi] Avoid -5.5 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
+  [bazi] Avoid -3.7 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
     + Day pillar 甲辰.
     + Lucky mansion 毕.
     + The day's Ten Gods bring Resource, which helps this purpose.
     ! The almanac allows only Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by อังคาร Mars: your ศรี planet, มหัทธโนฤกษ์)
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Monday is your เดช day (Power).
@@ -1216,14 +1212,13 @@
     ! The Moon is in Purva Phalguni, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–09:41: no auspicious work in that time.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-26 wd2: Excellent score 41.1 (agree 5, against 1)
-  together: veryGood 1.06, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
-  [bazi] Good 5.5 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
+2027-01-26 wd2: Excellent score 41.2 (agree 5, against 1)
+  together: veryGood 1.17, 2/5 agree [chinese 2×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
+  [bazi] Excellent 7 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
     + Day pillar 乙巳.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (玉堂).
     + Officer 定 Stable is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Fire is unfavourable.
   [thai] Avoid -99
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
@@ -1263,7 +1258,7 @@
     ! Atiganda yoga at that time: counted inauspicious.
 2027-01-27 wd3: Fair score 10 (agree 2, against 2)
   together: mixed 0, 2/5 agree [chinese -0.33×2, japanese -1, korean 0×2, thaiIndian 0.5×2, western 0.67]
-  [bazi] Avoid -2.7 best 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Moving house)
+  [bazi] Avoid -2.2 best 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Moving house)
     + Day pillar 丙午.
     + Officer 执 Initiate is a good officer.
     + Lucky mansion 参.
@@ -1471,9 +1466,9 @@
     ! Krishna Navami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Ganda yoga at that time: counted inauspicious.
-2027-01-31 wd0: Avoid score -0.7 (agree 0, against 2)
-  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Avoid -4.5 best 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving house); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
+2027-01-31 wd0: Avoid score -1 (agree 0, against 1)
+  together: avoid -1, 1/5 agree [chinese 0×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
+  [bazi] Fair -1 best 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving house); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚戌.
     + Yellow Path day (青龙).
     + The day's Ten Gods bring Resource, which helps this purpose.
@@ -1514,23 +1509,24 @@
 
 ==================== en, daytime only true: ranked ====================
 
-2027-01-26 Excellent 41.1
+2027-01-26 Excellent 41.2
+2027-01-08 Excellent 40.5
 2027-01-17 Excellent 40.5
-2027-01-08 Good 30.4
 2027-01-14 Good 30.3
 2027-01-20 Good 30.1
 2027-01-23 Fair 20
+2027-01-06 Fair 10
 2027-01-27 Fair 10
-2027-01-06 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
+2027-01-01 Fair 9.7
 2027-01-19 Fair 9.7
 
 ==================== en, daytime only false ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
-  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
-  [bazi] Avoid -4 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
+2027-01-01 wd5: Fair score 9.7 (agree 1, against 1)
+  together: mixed -0.33, 3/5 agree [chinese 0.33×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
+  [bazi] Fair -1 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
     + Day pillar 庚辰.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Officer 定 Stable is a good officer.
@@ -1586,7 +1582,7 @@
     ! Krishna Dashami: late in the waning fortnight, weaker for weddings and house-warming.
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
-  [bazi] Fair 1.5 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Moving house); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
+  [bazi] Fair 2.3 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Moving house); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
     + Day pillar 辛巳.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Officer 执 Initiate is a good officer.
@@ -1687,7 +1683,7 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
   together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Fair -1.2 best 05:00–07:00 (乙卯 hour: Yellow Path hour (天德), suits Moving house, Wood hour helps you); 03:00–05:00 (甲寅 hour: Yellow Path hour (金匮), Wood hour helps you); 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Moving into a new home)
+  [bazi] Fair -0.7 best 05:00–07:00 (乙卯 hour: Yellow Path hour (天德), suits Moving house, Wood hour helps you); 03:00–05:00 (甲寅 hour: Yellow Path hour (金匮), Wood hour helps you); 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Moving into a new home)
     + Day pillar 癸未.
     + Officer 危 Danger is a good officer.
     + Lucky mansion 张.
@@ -1733,12 +1729,11 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
-  [bazi] Good 5.5 best 23:00–24:00 (丙子 hour: Yellow Path hour (司命), suits Moving into a new home, Water hour helps you); 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
+  [bazi] Good 6 best 23:00–24:00 (丙子 hour: Yellow Path hour (司命), suits Moving into a new home, Water hour helps you); 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
     + Day pillar 甲申.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Metal is unfavourable.
   [thai] Fair 2.5 best 06:00–07:30 (day watch 1, ruled by อังคาร Mars: your ศรี planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
@@ -1778,9 +1773,9 @@
     ! The Moon is in Jyeshtha, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Ganda yoga at that time: counted inauspicious.
-2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
-  together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
-  [bazi] Avoid -2.2 best 00:00–01:00 (丙子 hour: Yellow Path hour (司命), suits Moving into a new home, Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (青龙), suits Moving into a new home, Wood hour helps you); 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Moving house)
+2027-01-06 wd3: Fair score 10 (agree 1, against 3)
+  together: mixed (was split) -0.05, 2/5 agree [chinese 0×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
+  [bazi] Fair -1.2 best 00:00–01:00 (丙子 hour: Yellow Path hour (司命), suits Moving into a new home, Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (青龙), suits Moving into a new home, Wood hour helps you); 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Moving house)
     + Day pillar 乙酉.
     + Officer 成 Success is a good officer.
     + Lucky mansion 轸.
@@ -1875,14 +1870,14 @@
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
-2027-01-08 wd5: Good score 30.4 (agree 3, against 2)
-  together: good 0.39, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
-  [bazi] Good 5 best 21:00–23:00 (辛亥 hour: Yellow Path hour (天德), suits Moving into a new home, Water hour helps you); 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
+2027-01-08 wd5: Excellent score 40.5 (agree 3, against 2)
+  together: veryGood 0.5, 2/5 agree [chinese 1.33×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
+  [bazi] Excellent 8.3 best 21:00–23:00 (辛亥 hour: Yellow Path hour (天德), suits Moving into a new home, Water hour helps you); 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
     + Day pillar 丁亥.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
-    ! Weak for your chart: Stem Fire is unfavourable, Branch Water is favourable, clashes your hour branch (亥–巳 clash).
+    + Good for you: Branch Water is favourable.
   [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
@@ -2124,7 +2119,6 @@
     ! Almanac says avoid Moving into a new home, Moving house.
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
   [thai] Fair 0.5 best 16:30–18:00 (day watch 8, ruled by พุธ Mercury: your มูละ planet)
     + Lucky lunar day: ดิถีราชาโชค.
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
@@ -2170,7 +2164,7 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-14 wd4: Good score 30.3 (agree 3, against 2)
   together: good 0.33, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.33]
-  [bazi] Excellent 7.3 best 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Moving into a new home)
+  [bazi] Excellent 8 best 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Moving into a new home)
     + Day pillar 癸巳.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (玉堂).
@@ -2215,7 +2209,7 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-15 wd5: Fair score 9.8 (agree 3, against 4)
   together: mixed -0.25, 1/5 agree [chinese 0.33×2, japanese -1, korean -1×2, thaiIndian 0×2, western 0.33] firm: thai
-  [bazi] Fair 2.8 best 05:00–07:00 (丁卯 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Wood hour helps you); 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
+  [bazi] Fair 3 best 05:00–07:00 (丁卯 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Wood hour helps you); 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
     + Day pillar 甲午.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Officer 执 Initiate is a good officer.
@@ -2270,7 +2264,6 @@
     ! Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.
     ! The almanac allows only Ancestor offerings, Demolishing a house, Pulling down walls, Cleansing rites today and nothing else (餘事勿取).
     ! Black Path day (玄武).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.
   [thai] Avoid -99 best 19:30–21:00 (night watch 2, ruled by พุธ Mercury: your มูละ planet, มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
@@ -2312,7 +2305,7 @@
     ! Chandra Bala: weak Moon (12th from your Moon).
 2027-01-17 wd0: Excellent score 40.5 (agree 5, against 3)
   together: veryGood 0.5, 3/5 agree [chinese 1.33×2, japanese -1, korean 2×2, thaiIndian -1.5×2, western 1.33] firm: thai
-  [bazi] Good 4 best 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 23:00–24:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
+  [bazi] Good 4.8 best 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 23:00–24:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
     + Day pillar 丙申.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (司命).
@@ -2604,7 +2597,7 @@
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
 2027-01-23 wd6: Fair score 20 (agree 2, against 3)
   together: split -0.05, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
-  [bazi] Excellent 9.5 best 23:00–24:00 (壬子 hour: Yellow Path hour (司命), Water hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (青龙), Water hour helps you); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
+  [bazi] Excellent 10 best 23:00–24:00 (壬子 hour: Yellow Path hour (司命), Water hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (青龙), Water hour helps you); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
     + Day pillar 壬寅.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (金匮).
@@ -2694,14 +2687,13 @@
     ! Chandra Bala: weak Moon (4th from your Moon).
 2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
   together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
-  [bazi] Avoid -5.5 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
+  [bazi] Avoid -3.7 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
     + Day pillar 甲辰.
     + Lucky mansion 毕.
     + The day's Ten Gods bring Resource, which helps this purpose.
     ! The almanac allows only Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by อังคาร Mars: your ศรี planet, มหัทธโนฤกษ์)
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Monday is your เดช day (Power).
@@ -2742,14 +2734,13 @@
     ! The Moon is in Purva Phalguni, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–09:41: no auspicious work in that time.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-26 wd2: Excellent score 41.1 (agree 5, against 1)
-  together: veryGood 1.06, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
-  [bazi] Good 5.5 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
+2027-01-26 wd2: Excellent score 41.2 (agree 5, against 1)
+  together: veryGood 1.17, 2/5 agree [chinese 2×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
+  [bazi] Excellent 7 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
     + Day pillar 乙巳.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (玉堂).
     + Officer 定 Stable is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Fire is unfavourable.
   [thai] Avoid -99
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
@@ -2789,7 +2780,7 @@
     ! Atiganda yoga at that time: counted inauspicious.
 2027-01-27 wd3: Fair score 10 (agree 2, against 2)
   together: mixed 0, 2/5 agree [chinese -0.33×2, japanese -1, korean 0×2, thaiIndian 0.5×2, western 0.67]
-  [bazi] Avoid -2.7 best 05:00–07:00 (辛卯 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Wood hour helps you); 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Moving house)
+  [bazi] Avoid -2.2 best 05:00–07:00 (辛卯 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Wood hour helps you); 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Moving house)
     + Day pillar 丙午.
     + Officer 执 Initiate is a good officer.
     + Lucky mansion 参.
@@ -2997,9 +2988,9 @@
     ! Krishna Navami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Ganda yoga at that time: counted inauspicious.
-2027-01-31 wd0: Avoid score -0.7 (agree 0, against 2)
-  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Avoid -4.5 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Water hour helps you); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving house); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
+2027-01-31 wd0: Avoid score -1 (agree 0, against 1)
+  together: avoid -1, 1/5 agree [chinese 0×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
+  [bazi] Fair -1 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Water hour helps you); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving house); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚戌.
     + Yellow Path day (青龙).
     + The day's Ten Gods bring Resource, which helps this purpose.
@@ -3040,23 +3031,24 @@
 
 ==================== en, daytime only false: ranked ====================
 
-2027-01-26 Excellent 41.1
+2027-01-26 Excellent 41.2
+2027-01-08 Excellent 40.5
 2027-01-17 Excellent 40.5
-2027-01-08 Good 30.4
 2027-01-14 Good 30.3
 2027-01-20 Good 30.1
 2027-01-23 Fair 20
+2027-01-06 Fair 10
 2027-01-27 Fair 10
-2027-01-06 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
+2027-01-01 Fair 9.7
 2027-01-19 Fair 9.7
 
 ==================== th, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
-  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
-  [bazi] Avoid -4 best 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)))
+2027-01-01 wd5: Fair score 9.7 (agree 1, against 1)
+  together: mixed -0.33, 3/5 agree [chinese 0.33×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
+  [bazi] Fair -1 best 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
@@ -3112,7 +3104,7 @@
     ! กฤษณปักษ์ ทศมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
-  [bazi] Fair 1.5 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
+  [bazi] Fair 2.3 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 辛巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -3214,7 +3206,7 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
   together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Fair -1.2 best 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่) · 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (青龙 (มังกรเขียว)))
+  [bazi] Fair -0.7 best 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่) · 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 癸未
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 张 เป็นดาวดี
@@ -3260,12 +3252,11 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
-  [bazi] Good 5.5 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+  [bazi] Good 6 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 甲申
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุทองให้โทษ
   [thai] Fair 2.5 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
     + ช่วงเช้าดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
@@ -3305,9 +3296,9 @@
     ! ดวงจันทร์อยู่นักษัตรเชษฐา กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
-2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
-  together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
-  [bazi] Avoid -2.2 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
+2027-01-06 wd3: Fair score 10 (agree 1, against 3)
+  together: mixed (was split) -0.05, 2/5 agree [chinese 0×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
+  [bazi] Fair -1.2 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 乙酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 轸 เป็นดาวดี
@@ -3402,14 +3393,14 @@
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
-2027-01-08 wd5: Good score 30.4 (agree 3, against 2)
-  together: good 0.39, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
-  [bazi] Good 5 best 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+2027-01-08 wd5: Excellent score 40.5 (agree 3, against 2)
+  together: veryGood 0.5, 2/5 agree [chinese 1.33×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
+  [bazi] Excellent 8.3 best 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 丁亥
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุน้ำให้คุณ และชงกับกิ่งยามของคุณ (六冲)
+    + ดีกับดวงคุณ: กิ่งดินธาตุน้ำให้คุณ
   [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
@@ -3651,7 +3642,6 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่และย้ายบ้าน
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
   [thai] Fair 0.5 best 16:30–18:00 (ยามกลางวันที่ 8 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + ดิถีดี: ดิถีราชาโชค
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
@@ -3697,7 +3687,7 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-14 wd4: Good score 30.3 (agree 3, against 2)
   together: good 0.33, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.33]
-  [bazi] Excellent 7.3 best 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
+  [bazi] Excellent 8 best 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 癸巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
@@ -3742,7 +3732,7 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-15 wd5: Fair score 9.8 (agree 3, against 4)
   together: mixed -0.25, 1/5 agree [chinese 0.33×2, japanese -1, korean -1×2, thaiIndian 0×2, western 0.33] firm: thai
-  [bazi] Fair 2.8 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
+  [bazi] Fair 3 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 甲午
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -3797,7 +3787,6 @@
     ! วันปะทะเดือน (月破) ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ รื้อบ้าน ทุบกำแพง และสะเดาะเคราะห์ นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุดินให้โทษ
   [thai] Avoid -99 best 19:30–21:00 (ยามกลางคืนที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณและมหัทธโนฤกษ์)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
     ! วันนี้ตำราให้เลี่ยงงานมงคล: อายกรรมพลาย (ตติยะ)
@@ -3839,7 +3828,7 @@
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-17 wd0: Excellent score 40.5 (agree 5, against 3)
   together: veryGood 0.5, 3/5 agree [chinese 1.33×2, japanese -1, korean 2×2, thaiIndian -1.5×2, western 1.33] firm: thai
-  [bazi] Good 4 best 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
+  [bazi] Good 4.8 best 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 丙申
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
@@ -4131,7 +4120,7 @@
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:08: อย่าจัดงานมงคลช่วงนั้น
 2027-01-23 wd6: Fair score 20 (agree 2, against 3)
   together: split -0.05, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
-  [bazi] Excellent 9.5 best 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
+  [bazi] Excellent 10 best 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
     + เสาวัน 壬寅
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
@@ -4221,14 +4210,13 @@
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
   together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
-  [bazi] Avoid -5.5 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
+  [bazi] Avoid -3.7 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
     ! วันนี้ปฏิทินให้ทำเฉพาะซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
   [thai] Avoid -99 best 10:30–12:00 (ยามกลางวันที่ 4 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและมหัทธโนฤกษ์)
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
@@ -4269,14 +4257,13 @@
     ! ดวงจันทร์อยู่นักษัตรปุรพผลคุนี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:41: อย่าจัดงานมงคลช่วงนั้น
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-26 wd2: Excellent score 41.1 (agree 5, against 1)
-  together: veryGood 1.06, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
-  [bazi] Good 5.5 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
+2027-01-26 wd2: Excellent score 41.2 (agree 5, against 1)
+  together: veryGood 1.17, 2/5 agree [chinese 2×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
+  [bazi] Excellent 7 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 乙巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุไฟให้โทษ
   [thai] Avoid -99
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันทรธึก
@@ -4316,7 +4303,7 @@
     ! โยคอติคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
 2027-01-27 wd3: Fair score 10 (agree 2, against 2)
   together: mixed 0, 2/5 agree [chinese -0.33×2, japanese -1, korean 0×2, thaiIndian 0.5×2, western 0.67]
-  [bazi] Avoid -2.7 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน)
+  [bazi] Avoid -2.2 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 丙午
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 参 เป็นดาวดี
@@ -4524,9 +4511,9 @@
     ! กฤษณปักษ์ นวมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
-2027-01-31 wd0: Avoid score -0.7 (agree 0, against 2)
-  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Avoid -4.5 best 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-31 wd0: Avoid score -1 (agree 0, against 1)
+  together: avoid -1, 1/5 agree [chinese 0×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
+  [bazi] Fair -1 best 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚戌
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
@@ -4567,23 +4554,24 @@
 
 ==================== th, daytime only true: ranked ====================
 
-2027-01-26 Excellent 41.1
+2027-01-26 Excellent 41.2
+2027-01-08 Excellent 40.5
 2027-01-17 Excellent 40.5
-2027-01-08 Good 30.4
 2027-01-14 Good 30.3
 2027-01-20 Good 30.1
 2027-01-23 Fair 20
+2027-01-06 Fair 10
 2027-01-27 Fair 10
-2027-01-06 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
+2027-01-01 Fair 9.7
 2027-01-19 Fair 9.7
 
 ==================== th, daytime only false ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
-  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
-  [bazi] Avoid -4 best 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
+2027-01-01 wd5: Fair score 9.7 (agree 1, against 1)
+  together: mixed -0.33, 3/5 agree [chinese 0.33×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
+  [bazi] Fair -1 best 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
@@ -4639,7 +4627,7 @@
     ! กฤษณปักษ์ ทศมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
-  [bazi] Fair 1.5 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
+  [bazi] Fair 2.3 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 辛巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -4740,7 +4728,7 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
   together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Fair -1.2 best 05:00–07:00 (ยาม 乙卯: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 03:00–05:00 (ยาม 甲寅: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุไม้ช่วยคุณ) · 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่)
+  [bazi] Fair -0.7 best 05:00–07:00 (ยาม 乙卯: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 03:00–05:00 (ยาม 甲寅: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุไม้ช่วยคุณ) · 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 癸未
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 张 เป็นดาวดี
@@ -4786,12 +4774,11 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
-  [bazi] Good 5.5 best 23:00–24:00 (ยาม 丙子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+  [bazi] Good 6 best 23:00–24:00 (ยาม 丙子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 甲申
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุทองให้โทษ
   [thai] Fair 2.5 best 06:00–07:30 (ยามกลางวันที่ 1 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
     + ช่วงเช้าดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
@@ -4831,9 +4818,9 @@
     ! ดวงจันทร์อยู่นักษัตรเชษฐา กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
-2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
-  together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
-  [bazi] Avoid -2.2 best 00:00–01:00 (ยาม 丙子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุไม้ช่วยคุณ) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน)
+2027-01-06 wd3: Fair score 10 (agree 1, against 3)
+  together: mixed (was split) -0.05, 2/5 agree [chinese 0×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
+  [bazi] Fair -1.2 best 00:00–01:00 (ยาม 丙子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุไม้ช่วยคุณ) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 乙酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 轸 เป็นดาวดี
@@ -4928,14 +4915,14 @@
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
-2027-01-08 wd5: Good score 30.4 (agree 3, against 2)
-  together: good 0.39, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
-  [bazi] Good 5 best 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+2027-01-08 wd5: Excellent score 40.5 (agree 3, against 2)
+  together: veryGood 0.5, 2/5 agree [chinese 1.33×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
+  [bazi] Excellent 8.3 best 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 丁亥
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุน้ำให้คุณ และชงกับกิ่งยามของคุณ (六冲)
+    + ดีกับดวงคุณ: กิ่งดินธาตุน้ำให้คุณ
   [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
@@ -5177,7 +5164,6 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่และย้ายบ้าน
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
   [thai] Fair 0.5 best 16:30–18:00 (ยามกลางวันที่ 8 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + ดิถีดี: ดิถีราชาโชค
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
@@ -5223,7 +5209,7 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-14 wd4: Good score 30.3 (agree 3, against 2)
   together: good 0.33, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.33]
-  [bazi] Excellent 7.3 best 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
+  [bazi] Excellent 8 best 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 癸巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
@@ -5268,7 +5254,7 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-15 wd5: Fair score 9.8 (agree 3, against 4)
   together: mixed -0.25, 1/5 agree [chinese 0.33×2, japanese -1, korean -1×2, thaiIndian 0×2, western 0.33] firm: thai
-  [bazi] Fair 2.8 best 05:00–07:00 (ยาม 丁卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
+  [bazi] Fair 3 best 05:00–07:00 (ยาม 丁卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 甲午
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -5323,7 +5309,6 @@
     ! วันปะทะเดือน (月破) ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ รื้อบ้าน ทุบกำแพง และสะเดาะเคราะห์ นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุดินให้โทษ
   [thai] Avoid -99 best 19:30–21:00 (ยามกลางคืนที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณและมหัทธโนฤกษ์)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
     ! วันนี้ตำราให้เลี่ยงงานมงคล: อายกรรมพลาย (ตติยะ)
@@ -5365,7 +5350,7 @@
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-17 wd0: Excellent score 40.5 (agree 5, against 3)
   together: veryGood 0.5, 3/5 agree [chinese 1.33×2, japanese -1, korean 2×2, thaiIndian -1.5×2, western 1.33] firm: thai
-  [bazi] Good 4 best 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 23:00–24:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
+  [bazi] Good 4.8 best 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 23:00–24:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 丙申
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
@@ -5657,7 +5642,7 @@
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:08: อย่าจัดงานมงคลช่วงนั้น
 2027-01-23 wd6: Fair score 20 (agree 2, against 3)
   together: split -0.05, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
-  [bazi] Excellent 9.5 best 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
+  [bazi] Excellent 10 best 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
     + เสาวัน 壬寅
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
@@ -5747,14 +5732,13 @@
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
   together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
-  [bazi] Avoid -5.5 best 21:00–23:00 (ยาม 乙亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
+  [bazi] Avoid -3.7 best 21:00–23:00 (ยาม 乙亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
     ! วันนี้ปฏิทินให้ทำเฉพาะซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
   [thai] Avoid -99 best 10:30–12:00 (ยามกลางวันที่ 4 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและมหัทธโนฤกษ์)
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
@@ -5795,14 +5779,13 @@
     ! ดวงจันทร์อยู่นักษัตรปุรพผลคุนี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:41: อย่าจัดงานมงคลช่วงนั้น
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-26 wd2: Excellent score 41.1 (agree 5, against 1)
-  together: veryGood 1.06, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
-  [bazi] Good 5.5 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
+2027-01-26 wd2: Excellent score 41.2 (agree 5, against 1)
+  together: veryGood 1.17, 2/5 agree [chinese 2×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
+  [bazi] Excellent 7 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 乙巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุไฟให้โทษ
   [thai] Avoid -99
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันทรธึก
@@ -5842,7 +5825,7 @@
     ! โยคอติคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
 2027-01-27 wd3: Fair score 10 (agree 2, against 2)
   together: mixed 0, 2/5 agree [chinese -0.33×2, japanese -1, korean 0×2, thaiIndian 0.5×2, western 0.67]
-  [bazi] Avoid -2.7 best 05:00–07:00 (ยาม 辛卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน)
+  [bazi] Avoid -2.2 best 05:00–07:00 (ยาม 辛卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 丙午
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 参 เป็นดาวดี
@@ -6050,9 +6033,9 @@
     ! กฤษณปักษ์ นวมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
-2027-01-31 wd0: Avoid score -0.7 (agree 0, against 2)
-  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Avoid -4.5 best 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-31 wd0: Avoid score -1 (agree 0, against 1)
+  together: avoid -1, 1/5 agree [chinese 0×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
+  [bazi] Fair -1 best 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚戌
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
@@ -6093,14 +6076,15 @@
 
 ==================== th, daytime only false: ranked ====================
 
-2027-01-26 Excellent 41.1
+2027-01-26 Excellent 41.2
+2027-01-08 Excellent 40.5
 2027-01-17 Excellent 40.5
-2027-01-08 Good 30.4
 2027-01-14 Good 30.3
 2027-01-20 Good 30.1
 2027-01-23 Fair 20
+2027-01-06 Fair 10
 2027-01-27 Fair 10
-2027-01-06 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
+2027-01-01 Fair 9.7
 2027-01-19 Fair 9.7

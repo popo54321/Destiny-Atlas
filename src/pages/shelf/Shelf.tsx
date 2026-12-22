@@ -7,8 +7,13 @@ import { useWords } from '../../core/text/t.ts'
 import type { Source } from '../../sections/content.types.ts'
 import { SHELF_WORDS } from './words.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
+import { useLang, tr } from '../../i18n/lang.ts'
+import { mineOption } from '../../shared/lens/lensLabel.ts'
+import type { CultureFilter } from '../../shared/lens/lens.ts'
+import { FIRST_SIX, regionsWith, type OriginId } from '../../systems/regions.ts'
 import type { Person } from '../../people/people.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
+import { FollowPeople } from '../../shared/lens/FollowPeople.tsx'
 import { ANSWER_WORDS } from '../../shared/answer/words.ts'
 import './shelf.css'
 
@@ -98,6 +103,37 @@ export function Picker<T extends string>({ label, options, value, onChange }: { 
           <option key={o.id} value={o.id}>
             {o.label}
           </option>
+        ))}
+      </select>
+    </label>
+  )
+}
+
+/**
+ * Whose belief to show: a row of pills while there are few peoples, else a drop-down, with every people beyond
+ * the first six under its region (J100). A page gives the peoples its entries have, never a list of its own.
+ */
+export function OriginPicker({ label, options, names, value, onChange, pills, icon }: { label: string; options: readonly OriginId[]; names: Record<OriginId, string>; value: CultureFilter<OriginId>; onChange: (v: CultureFilter<OriginId>) => void; /** Pills while there are at most seven. */ pills?: boolean; /** A picture before each name on a pill. */ icon?: (id: OriginId) => string }) {
+  const w = useWords(SHELF_WORDS)
+  const [lang] = useLang()
+  const mine = mineOption(lang)
+  if (pills && options.length <= 7) return <Pills<OriginId | 'mine'> label={label} options={[...mine, ...options.map((id) => ({ id, label: icon ? `${icon(id)} ${names[id]}` : names[id] }))]} value={value} onChange={onChange} />
+  const option = (id: OriginId | 'mine', name: string) => (
+    <option key={id} value={id}>
+      {name}
+    </option>
+  )
+  return (
+    <label className="shelf-filter shelf-picker">
+      <span className="small muted">{label}</span>
+      <select value={value ?? ''} onChange={(e) => onChange(e.target.value === '' ? null : (e.target.value as OriginId | 'mine'))}>
+        <option value="">{w.all}</option>
+        {mine.map((o) => option(o.id, o.label))}
+        {options.filter((id) => FIRST_SIX.includes(id)).map((id) => option(id, names[id]))}
+        {regionsWith(options.filter((id) => !FIRST_SIX.includes(id))).map(({ region, origins }) => (
+          <optgroup key={region.id} label={tr(region.name, lang)}>
+            {origins.map((id) => option(id, names[id]))}
+          </optgroup>
         ))}
       </select>
     </label>
@@ -216,8 +252,8 @@ export function ShelfCard({ title, sub, text, tags, onOpen }: { title: string; s
   )
 }
 
-/** The frame of one entry's page: back, the title and the parts. With `ask`, "Ask AI" about the entry, which is about nobody in particular. */
-export function ShelfDetail({ title, sub, back, onBack, ask, children }: { title: string; sub?: string; /** What the back button says, when it does not go to the list. */ back?: string; onBack: () => void; ask?: boolean; children: ReactNode }) {
+/** The frame of one entry's page: back, the title and the parts. With `origins`, the end of the page has "Always show … customs" for its peoples (J100). With `ask`, "Ask AI" about the entry, which is about nobody in particular. */
+export function ShelfDetail({ title, sub, back, onBack, ask, origins, children }: { title: string; sub?: string; origins?: readonly OriginId[]; /** What the back button says, when it does not go to the list. */ back?: string; onBack: () => void; ask?: boolean; children: ReactNode }) {
   const w = useWords(SHELF_WORDS)
   return (
     <article className="shelf-detail" data-ask={ask ? '' : undefined}>
@@ -230,6 +266,7 @@ export function ShelfDetail({ title, sub, back, onBack, ask, children }: { title
         {ask && <AskAi title={title} people={[]} />}
       </header>
       {children}
+      {origins && <FollowPeople origins={origins} />}
     </article>
   )
 }

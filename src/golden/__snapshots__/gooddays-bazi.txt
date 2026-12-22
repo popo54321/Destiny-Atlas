@@ -1,8 +1,8 @@
 
 ==================== any, en, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -8.5 (agree 0, against 1)
-  [bazi] Avoid -8.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
+2027-01-01 wd5: Avoid score -5.5 (agree 0, against 1)
+  [bazi] Avoid -5.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚辰.
     + Officer 定 Stable is a good officer.
     ! Black Path day (天牢).
@@ -22,8 +22,8 @@
     19:00-21:00 poor 丙戌 Dog hour | Black Path hour, 白虎 White Tiger; clashes the day (日破); Earth is weak for you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:00-23:00 good 丁亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 戊子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-02 wd6: Avoid score -2.5 (agree 0, against 1)
-  [bazi] Avoid -2.5 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命)); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
+2027-01-02 wd6: Fair score -1.7 (agree 0, against 0)
+  [bazi] Fair -1.7 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命)); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
     + Day pillar 辛巳.
     + Officer 执 Initiate is a good officer.
     ! Black Path day (玄武).
@@ -64,8 +64,8 @@
     19:00-21:00 poor 庚戌 Dog hour | Black Path hour, 天刑 Heavenly Punishment; almanac: nothing suitable; Earth is weak for you | An unlucky hour: keep to routine work; avoid legal matters and signing.
     21:00-23:00 fair 辛亥 Pig hour | Black Path hour, 朱雀 Red Bird; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 壬子 Rat hour (late 子, counted with the next day) | Black Path hour, 天刑 Heavenly Punishment; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-04 wd1: Fair score -0.7 (agree 0, against 0)
-  [bazi] Fair -0.7 best 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙))
+2027-01-04 wd1: Fair score -0.2 (agree 0, against 0)
+  [bazi] Fair -0.2 best 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙))
     + Day pillar 癸未.
     + Officer 危 Danger is a good officer.
     + Lucky mansion 张.
@@ -85,12 +85,11 @@
     19:00-21:00 good 壬戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | A lucky hour: good for starting things, business and travel.
     21:00-23:00 fair 癸亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
     23:00-00:00 fair 甲子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
-2027-01-05 wd2: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
+2027-01-05 wd2: Fair score 2 (agree 0, against 0)
+  [bazi] Fair 2 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
     + Day pillar 甲申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Metal is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 甲子 Rat hour (early 子) | Yellow Path hour, 青龙 Green Dragon; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
     01:00-03:00 poor 乙丑 Ox hour | Yellow Path hour, 明堂 Bright Hall; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -105,8 +104,8 @@
     19:00-21:00 good 甲戌 Dog hour | Yellow Path hour, 司命 Life Keeper; Earth is weak for you | A lucky hour: good for everyday business, better by day than at night.
     21:00-23:00 fair 乙亥 Pig hour | Black Path hour, 勾陈 Hooked Array; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 good 丙子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 司命 Life Keeper; Water hour helps you | A lucky hour: good for everyday business, better by day than at night.
-2027-01-06 wd3: Fair score -1.2 (agree 0, against 0)
-  [bazi] Fair -1.2 best 11:00–13:00 (壬午 hour: Yellow Path hour (金匮)); 13:00–15:00 (癸未 hour: Yellow Path hour (天德)); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
+2027-01-06 wd3: Fair score -0.2 (agree 0, against 0)
+  [bazi] Fair -0.2 best 11:00–13:00 (壬午 hour: Yellow Path hour (金匮)); 13:00–15:00 (癸未 hour: Yellow Path hour (天德)); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
     + Day pillar 乙酉.
     + Officer 成 Success is a good officer.
     + Lucky mansion 轸.
@@ -150,12 +149,12 @@
     19:00-21:00 poor 戊戌 Dog hour | Black Path hour, 白虎 White Tiger; Earth is weak for you | An unlucky hour: avoid travel, operations and risky moves.
     21:00-23:00 good 己亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 庚子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-08 wd5: Fair score 1 (agree 0, against 0)
-  [bazi] Fair 1 best 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
+2027-01-08 wd5: Good score 4.3 (agree 1, against 0)
+  [bazi] Good 4.3 best 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
     + Day pillar 丁亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
-    ! Weak for your chart: Stem Fire is unfavourable, Branch Water is favourable, clashes your hour branch (亥–巳 clash).
+    + Good for you: Branch Water is favourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 庚子 Rat hour (early 子) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 辛丑 Ox hour | Yellow Path hour, 玉堂 Jade Hall; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -170,8 +169,8 @@
     19:00-21:00 fair 庚戌 Dog hour | Yellow Path hour, 金匮 Golden Coffer; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 good 辛亥 Pig hour | Yellow Path hour, 天德 Heavenly Virtue; Water hour helps you | A lucky hour: good for most things, asking favours and ceremonies.
     23:00-00:00 good 壬子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 金匮 Golden Coffer; Water hour helps you | A lucky hour: good for money matters, buying and weddings.
-2027-01-09 wd6: Avoid score -3.5 (agree 0, against 1)
-  [bazi] Avoid -3.5
+2027-01-09 wd6: Avoid score -2.7 (agree 0, against 1)
+  [bazi] Avoid -2.7
     + Day pillar 戊子.
     ! Black Path day (天刑).
     ! Officer 闭 Close is unfavourable for new starts.
@@ -211,8 +210,8 @@
     19:00-21:00 good 甲戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | A lucky hour: good for starting things, business and travel.
     21:00-23:00 good 乙亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; Water hour helps you | A lucky hour: good for meetings, seeing important people and signing.
     23:00-00:00 good 丙子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; Water hour helps you | A lucky hour: good for starting things, business and travel.
-2027-01-11 wd1: Fair score 2 (agree 0, against 0)
-  [bazi] Fair 2 best 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂))
+2027-01-11 wd1: Fair score 3 (agree 0, against 0)
+  [bazi] Fair 3 best 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂))
     + Day pillar 庚寅.
     + Yellow Path day (金匮).
     + Officer 除 Remove is a good officer.
@@ -250,14 +249,13 @@
     19:00-21:00 poor 戊戌 Dog hour | Black Path hour, 天牢 Heavenly Prison; Earth is weak for you | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:00-23:00 fair 己亥 Pig hour | Black Path hour, 玄武 Black Tortoise; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 庚子 Rat hour (late 子, counted with the next day) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-13 wd3: Avoid score -5 (agree 0, against 1)
-  [bazi] Avoid -5 best 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙)); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂))
+2027-01-13 wd3: Avoid score -3.2 (agree 0, against 1)
+  [bazi] Avoid -3.2 best 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙)); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂))
     + Day pillar 壬辰.
     + Lucky mansion 箕.
     ! The almanac allows only Cleansing rites, Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 庚子 Rat hour (early 子) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 辛丑 Ox hour | Black Path hour, 玄武 Black Tortoise; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -272,8 +270,8 @@
     19:00-21:00 poor 庚戌 Dog hour | Black Path hour, 白虎 White Tiger; clashes the day (日破); Earth is weak for you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:00-23:00 good 辛亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 壬子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-14 wd4: Fair score 3.3 (agree 0, against 0)
-  [bazi] Fair 3.3 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮))
+2027-01-14 wd4: Good score 4 (agree 1, against 0)
+  [bazi] Good 4 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮))
     + Day pillar 癸巳.
     + Yellow Path day (玉堂).
     + Officer 定 Stable is a good officer.
@@ -292,8 +290,8 @@
     19:00-21:00 good 壬戌 Dog hour | Yellow Path hour, 金匮 Golden Coffer; Earth is weak for you | A lucky hour: good for money matters, buying and weddings.
     21:00-23:00 poor 癸亥 Pig hour | Yellow Path hour, 天德 Heavenly Virtue; clashes the day (日破); Water hour helps you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     23:00-00:00 poor 甲子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 金匮 Golden Coffer; clashes the day (日破); Water hour helps you | The worst hour of the day: it clashes with the day itself, so put off anything important.
-2027-01-15 wd5: Fair score -1.2 (agree 0, against 0)
-  [bazi] Fair -1.2 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
+2027-01-15 wd5: Fair score -1 (agree 0, against 0)
+  [bazi] Fair -1 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
     + Day pillar 甲午.
     + Officer 执 Initiate is a good officer.
     + 六合 with your day pillar (午–未 combine (Fire/Earth)).
@@ -319,7 +317,6 @@
     ! Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.
     ! The almanac allows only Ancestor offerings, Demolishing a house, Pulling down walls, Cleansing rites today and nothing else (餘事勿取).
     ! Black Path day (玄武).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 丙子 Rat hour (early 子) | Black Path hour, 天刑 Heavenly Punishment; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 丁丑 Ox hour | Black Path hour, 朱雀 Red Bird; clashes the day (日破); clashes your day branch 未 | The worst hour of the day: it clashes with the day itself, so put off anything important.
@@ -334,8 +331,8 @@
     19:00-21:00 fair 丙戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 fair 丁亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
     23:00-00:00 fair 戊子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
-2027-01-17 wd0: Fair score 0 (agree 0, against 0)
-  [bazi] Fair 0 best 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
+2027-01-17 wd0: Fair score 0.8 (agree 0, against 0)
+  [bazi] Fair 0.8 best 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
     + Day pillar 丙申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
@@ -355,8 +352,8 @@
     19:00-21:00 fair 戊戌 Dog hour | Yellow Path hour, 司命 Life Keeper; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 fair 己亥 Pig hour | Black Path hour, 勾陈 Hooked Array; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 good 庚子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 司命 Life Keeper; Water hour helps you | A lucky hour: good for everyday business, better by day than at night.
-2027-01-18 wd1: Avoid score -3.7 (agree 0, against 1)
-  [bazi] Avoid -3.7
+2027-01-18 wd1: Avoid score -2.7 (agree 0, against 1)
+  [bazi] Avoid -2.7
     + Day pillar 丁酉.
     + Officer 成 Success is a good officer.
     ! Black Path day (勾陈).
@@ -375,8 +372,8 @@
     19:00-21:00 poor 庚戌 Dog hour | Black Path hour, 天牢 Heavenly Prison; Earth is weak for you | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:00-23:00 fair 辛亥 Pig hour | Black Path hour, 玄武 Black Tortoise; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 壬子 Rat hour (late 子, counted with the next day) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-19 wd2: Avoid score -2.7 (agree 0, against 1)
-  [bazi] Avoid -2.7
+2027-01-19 wd2: Fair score 0.3 (agree 0, against 0)
+  [bazi] Fair 0.3
     + Day pillar 戊戌.
     + Yellow Path day (青龙).
     + Lucky mansion 室.
@@ -395,8 +392,8 @@
     19:00-21:00 poor 壬戌 Dog hour | Black Path hour, 白虎 White Tiger; Earth is weak for you | An unlucky hour: avoid travel, operations and risky moves.
     21:00-23:00 good 癸亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 甲子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-20 wd3: Fair score 3.3 (agree 0, against 0)
-  [bazi] Fair 3.3 best 19:00–21:00 (甲戌 hour: Yellow Path hour (金匮))
+2027-01-20 wd3: Good score 4.8 (agree 1, against 0)
+  [bazi] Good 4.8 best 19:00–21:00 (甲戌 hour: Yellow Path hour (金匮))
     + Day pillar 己亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
@@ -415,8 +412,8 @@
     19:00-21:00 good 甲戌 Dog hour | Yellow Path hour, 金匮 Golden Coffer; Earth is weak for you | A lucky hour: good for money matters, buying and weddings.
     21:00-23:00 good 乙亥 Pig hour | Yellow Path hour, 天德 Heavenly Virtue; Water hour helps you | A lucky hour: good for most things, asking favours and ceremonies.
     23:00-00:00 good 丙子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 金匮 Golden Coffer; Water hour helps you | A lucky hour: good for money matters, buying and weddings.
-2027-01-21 wd4: Avoid score -3.7 (agree 0, against 1)
-  [bazi] Avoid -3.7 best 15:00–17:00 (甲申 hour: Yellow Path hour (青龙)); 17:00–19:00 (乙酉 hour: Yellow Path hour (明堂))
+2027-01-21 wd4: Avoid score -2.7 (agree 0, against 1)
+  [bazi] Avoid -2.7 best 15:00–17:00 (甲申 hour: Yellow Path hour (青龙)); 17:00–19:00 (乙酉 hour: Yellow Path hour (明堂))
     + Day pillar 庚子.
     ! Black Path day (天刑).
     ! Officer 闭 Close is unfavourable for new starts.
@@ -456,8 +453,8 @@
     19:00-21:00 fair 戊戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 good 己亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; Water hour helps you | A lucky hour: good for meetings, seeing important people and signing.
     23:00-00:00 good 庚子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; Water hour helps you | A lucky hour: good for starting things, business and travel.
-2027-01-23 wd6: Good score 5.5 (agree 1, against 0)
-  [bazi] Good 5.5 best 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德))
+2027-01-23 wd6: Good score 6 (agree 1, against 0)
+  [bazi] Good 6 best 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德))
     + Day pillar 壬寅.
     + Yellow Path day (金匮).
     + Officer 除 Remove is a good officer.
@@ -497,14 +494,13 @@
     19:00-21:00 poor 壬戌 Dog hour | Black Path hour, 天牢 Heavenly Prison; Earth is weak for you | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:00-23:00 fair 癸亥 Pig hour | Black Path hour, 玄武 Black Tortoise; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 甲子 Rat hour (late 子, counted with the next day) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-25 wd1: Avoid score -5 (agree 0, against 1)
-  [bazi] Avoid -5 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
+2027-01-25 wd1: Avoid score -3.2 (agree 0, against 1)
+  [bazi] Avoid -3.2 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
     + Day pillar 甲辰.
     + Lucky mansion 毕.
     ! The almanac allows only Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 甲子 Rat hour (early 子) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 乙丑 Ox hour | Black Path hour, 玄武 Black Tortoise; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -519,12 +515,11 @@
     19:00-21:00 poor 甲戌 Dog hour | Black Path hour, 白虎 White Tiger; clashes the day (日破); Earth is weak for you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:00-23:00 good 乙亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 丙子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-26 wd2: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
+2027-01-26 wd2: Fair score 3 (agree 0, against 0)
+  [bazi] Fair 3 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
     + Day pillar 乙巳.
     + Yellow Path day (玉堂).
     + Officer 定 Stable is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Fire is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 丙子 Rat hour (early 子) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 丁丑 Ox hour | Yellow Path hour, 玉堂 Jade Hall; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -539,8 +534,8 @@
     19:00-21:00 fair 丙戌 Dog hour | Yellow Path hour, 金匮 Golden Coffer; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 poor 丁亥 Pig hour | Yellow Path hour, 天德 Heavenly Virtue; clashes the day (日破); Water hour helps you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     23:00-00:00 poor 戊子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 金匮 Golden Coffer; clashes the day (日破); Water hour helps you | The worst hour of the day: it clashes with the day itself, so put off anything important.
-2027-01-27 wd3: Fair score -1.7 (agree 0, against 0)
-  [bazi] Fair -1.7 best 11:00–13:00 (甲午 hour: Yellow Path hour (司命))
+2027-01-27 wd3: Fair score -1.2 (agree 0, against 0)
+  [bazi] Fair -1.2 best 11:00–13:00 (甲午 hour: Yellow Path hour (司命))
     + Day pillar 丙午.
     + Officer 执 Initiate is a good officer.
     + Lucky mansion 参.
@@ -585,8 +580,8 @@
     19:00-21:00 fair 庚戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 fair 辛亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
     23:00-00:00 fair 壬子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
-2027-01-29 wd5: Fair score -0.7 (agree 0, against 0)
-  [bazi] Fair -0.7 best 19:00–21:00 (壬戌 hour: Yellow Path hour (司命))
+2027-01-29 wd5: Fair score -0.2 (agree 0, against 0)
+  [bazi] Fair -0.2 best 19:00–21:00 (壬戌 hour: Yellow Path hour (司命))
     + Day pillar 戊申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
@@ -605,8 +600,8 @@
     19:00-21:00 good 壬戌 Dog hour | Yellow Path hour, 司命 Life Keeper; Earth is weak for you | A lucky hour: good for everyday business, better by day than at night.
     21:00-23:00 fair 癸亥 Pig hour | Black Path hour, 勾陈 Hooked Array; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 good 甲子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 司命 Life Keeper; Water hour helps you | A lucky hour: good for everyday business, better by day than at night.
-2027-01-30 wd6: Avoid score -3.5 (agree 0, against 1)
-  [bazi] Avoid -3.5 best 17:00–19:00 (癸酉 hour: Yellow Path hour (玉堂))
+2027-01-30 wd6: Avoid score -3.2 (agree 0, against 1)
+  [bazi] Avoid -3.2 best 17:00–19:00 (癸酉 hour: Yellow Path hour (玉堂))
     + Day pillar 己酉.
     + Officer 成 Success is a good officer.
     ! The almanac allows only Ancestor offerings, Ritual bathing, Repairing walls, Blocking holes, Pest control, Cleansing rites today and nothing else (餘事勿取).
@@ -626,8 +621,8 @@
     19:00-21:00 poor 甲戌 Dog hour | Black Path hour, 天牢 Heavenly Prison; Earth is weak for you | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:00-23:00 fair 乙亥 Pig hour | Black Path hour, 玄武 Black Tortoise; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 丙子 Rat hour (late 子, counted with the next day) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-31 wd0: Avoid score -4 (agree 0, against 1)
-  [bazi] Avoid -4 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
+2027-01-31 wd0: Fair score -0.5 (agree 0, against 0)
+  [bazi] Fair -0.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚戌.
     + Yellow Path day (青龙).
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
@@ -648,26 +643,29 @@
 
 ==================== any, en, daytime only true: ranked ====================
 
-2027-01-23 Good 5.5
+2027-01-23 Good 6
+2027-01-20 Good 4.8
+2027-01-08 Good 4.3
 2027-01-24 Good 4.3
+2027-01-14 Good 4
 2027-01-12 Fair 3.5
-2027-01-14 Fair 3.3
-2027-01-20 Fair 3.3
-2027-01-11 Fair 2
-2027-01-05 Fair 1.5
-2027-01-26 Fair 1.5
-2027-01-08 Fair 1
-2027-01-17 Fair 0
-2027-01-04 Fair -0.7
-2027-01-29 Fair -0.7
-2027-01-06 Fair -1.2
-2027-01-15 Fair -1.2
-2027-01-27 Fair -1.7
+2027-01-11 Fair 3
+2027-01-26 Fair 3
+2027-01-05 Fair 2
+2027-01-17 Fair 0.8
+2027-01-19 Fair 0.3
+2027-01-04 Fair -0.2
+2027-01-06 Fair -0.2
+2027-01-29 Fair -0.2
+2027-01-31 Fair -0.5
+2027-01-15 Fair -1
+2027-01-27 Fair -1.2
+2027-01-02 Fair -1.7
 
 ==================== any, en, daytime only false ====================
 
-2027-01-01 wd5: Avoid score -8.5 (agree 0, against 1)
-  [bazi] Avoid -8.5 best 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
+2027-01-01 wd5: Avoid score -5.5 (agree 0, against 1)
+  [bazi] Avoid -5.5 best 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
     + Day pillar 庚辰.
     + Officer 定 Stable is a good officer.
     ! Black Path day (天牢).
@@ -687,8 +685,8 @@
     19:00-21:00 poor 丙戌 Dog hour | Black Path hour, 白虎 White Tiger; clashes the day (日破); Earth is weak for you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:00-23:00 good 丁亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 戊子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-02 wd6: Avoid score -2.5 (agree 0, against 1)
-  [bazi] Avoid -2.5 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命)); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
+2027-01-02 wd6: Fair score -1.7 (agree 0, against 0)
+  [bazi] Fair -1.7 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命)); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
     + Day pillar 辛巳.
     + Officer 执 Initiate is a good officer.
     ! Black Path day (玄武).
@@ -729,8 +727,8 @@
     19:00-21:00 poor 庚戌 Dog hour | Black Path hour, 天刑 Heavenly Punishment; almanac: nothing suitable; Earth is weak for you | An unlucky hour: keep to routine work; avoid legal matters and signing.
     21:00-23:00 fair 辛亥 Pig hour | Black Path hour, 朱雀 Red Bird; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 壬子 Rat hour (late 子, counted with the next day) | Black Path hour, 天刑 Heavenly Punishment; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-04 wd1: Fair score -0.7 (agree 0, against 0)
-  [bazi] Fair -0.7 best 03:00–05:00 (甲寅 hour: Yellow Path hour (金匮), Wood hour helps you); 05:00–07:00 (乙卯 hour: Yellow Path hour (天德), Wood hour helps you); 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙))
+2027-01-04 wd1: Fair score -0.2 (agree 0, against 0)
+  [bazi] Fair -0.2 best 03:00–05:00 (甲寅 hour: Yellow Path hour (金匮), Wood hour helps you); 05:00–07:00 (乙卯 hour: Yellow Path hour (天德), Wood hour helps you); 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙))
     + Day pillar 癸未.
     + Officer 危 Danger is a good officer.
     + Lucky mansion 张.
@@ -750,12 +748,11 @@
     19:00-21:00 good 壬戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | A lucky hour: good for starting things, business and travel.
     21:00-23:00 fair 癸亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
     23:00-00:00 fair 甲子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
-2027-01-05 wd2: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 23:00–24:00 (丙子 hour: Yellow Path hour (司命), Water hour helps you); 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
+2027-01-05 wd2: Fair score 2 (agree 0, against 0)
+  [bazi] Fair 2 best 23:00–24:00 (丙子 hour: Yellow Path hour (司命), Water hour helps you); 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
     + Day pillar 甲申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Metal is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 甲子 Rat hour (early 子) | Yellow Path hour, 青龙 Green Dragon; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
     01:00-03:00 poor 乙丑 Ox hour | Yellow Path hour, 明堂 Bright Hall; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -770,8 +767,8 @@
     19:00-21:00 good 甲戌 Dog hour | Yellow Path hour, 司命 Life Keeper; Earth is weak for you | A lucky hour: good for everyday business, better by day than at night.
     21:00-23:00 fair 乙亥 Pig hour | Black Path hour, 勾陈 Hooked Array; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 good 丙子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 司命 Life Keeper; Water hour helps you | A lucky hour: good for everyday business, better by day than at night.
-2027-01-06 wd3: Fair score -1.2 (agree 0, against 0)
-  [bazi] Fair -1.2 best 00:00–01:00 (丙子 hour: Yellow Path hour (司命), Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (青龙), Wood hour helps you); 11:00–13:00 (壬午 hour: Yellow Path hour (金匮))
+2027-01-06 wd3: Fair score -0.2 (agree 0, against 0)
+  [bazi] Fair -0.2 best 00:00–01:00 (丙子 hour: Yellow Path hour (司命), Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (青龙), Wood hour helps you); 11:00–13:00 (壬午 hour: Yellow Path hour (金匮))
     + Day pillar 乙酉.
     + Officer 成 Success is a good officer.
     + Lucky mansion 轸.
@@ -815,12 +812,12 @@
     19:00-21:00 poor 戊戌 Dog hour | Black Path hour, 白虎 White Tiger; Earth is weak for you | An unlucky hour: avoid travel, operations and risky moves.
     21:00-23:00 good 己亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 庚子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-08 wd5: Fair score 1 (agree 0, against 0)
-  [bazi] Fair 1 best 23:00–24:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (天德), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
+2027-01-08 wd5: Good score 4.3 (agree 1, against 0)
+  [bazi] Good 4.3 best 23:00–24:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (天德), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
     + Day pillar 丁亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
-    ! Weak for your chart: Stem Fire is unfavourable, Branch Water is favourable, clashes your hour branch (亥–巳 clash).
+    + Good for you: Branch Water is favourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 庚子 Rat hour (early 子) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 辛丑 Ox hour | Yellow Path hour, 玉堂 Jade Hall; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -835,8 +832,8 @@
     19:00-21:00 fair 庚戌 Dog hour | Yellow Path hour, 金匮 Golden Coffer; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 good 辛亥 Pig hour | Yellow Path hour, 天德 Heavenly Virtue; Water hour helps you | A lucky hour: good for most things, asking favours and ceremonies.
     23:00-00:00 good 壬子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 金匮 Golden Coffer; Water hour helps you | A lucky hour: good for money matters, buying and weddings.
-2027-01-09 wd6: Avoid score -3.5 (agree 0, against 1)
-  [bazi] Avoid -3.5 best 00:00–01:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 05:00–07:00 (乙卯 hour: Yellow Path hour (玉堂), Wood hour helps you)
+2027-01-09 wd6: Avoid score -2.7 (agree 0, against 1)
+  [bazi] Avoid -2.7 best 00:00–01:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 05:00–07:00 (乙卯 hour: Yellow Path hour (玉堂), Wood hour helps you)
     + Day pillar 戊子.
     ! Black Path day (天刑).
     ! Officer 闭 Close is unfavourable for new starts.
@@ -876,8 +873,8 @@
     19:00-21:00 good 甲戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | A lucky hour: good for starting things, business and travel.
     21:00-23:00 good 乙亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; Water hour helps you | A lucky hour: good for meetings, seeing important people and signing.
     23:00-00:00 good 丙子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; Water hour helps you | A lucky hour: good for starting things, business and travel.
-2027-01-11 wd1: Fair score 2 (agree 0, against 0)
-  [bazi] Fair 2 best 00:00–01:00 (丙子 hour: Yellow Path hour (青龙), Water hour helps you); 23:00–24:00 (戊子 hour: Yellow Path hour (司命), Water hour helps you); 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂))
+2027-01-11 wd1: Fair score 3 (agree 0, against 0)
+  [bazi] Fair 3 best 00:00–01:00 (丙子 hour: Yellow Path hour (青龙), Water hour helps you); 23:00–24:00 (戊子 hour: Yellow Path hour (司命), Water hour helps you); 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂))
     + Day pillar 庚寅.
     + Yellow Path day (金匮).
     + Officer 除 Remove is a good officer.
@@ -915,14 +912,13 @@
     19:00-21:00 poor 戊戌 Dog hour | Black Path hour, 天牢 Heavenly Prison; Earth is weak for you | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:00-23:00 fair 己亥 Pig hour | Black Path hour, 玄武 Black Tortoise; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 庚子 Rat hour (late 子, counted with the next day) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-13 wd3: Avoid score -5 (agree 0, against 1)
-  [bazi] Avoid -5 best 03:00–05:00 (壬寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (玉堂), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙))
+2027-01-13 wd3: Avoid score -3.2 (agree 0, against 1)
+  [bazi] Avoid -3.2 best 03:00–05:00 (壬寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (玉堂), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙))
     + Day pillar 壬辰.
     + Lucky mansion 箕.
     ! The almanac allows only Cleansing rites, Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 庚子 Rat hour (early 子) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 辛丑 Ox hour | Black Path hour, 玄武 Black Tortoise; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -937,8 +933,8 @@
     19:00-21:00 poor 庚戌 Dog hour | Black Path hour, 白虎 White Tiger; clashes the day (日破); Earth is weak for you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:00-23:00 good 辛亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 壬子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-14 wd4: Fair score 3.3 (agree 0, against 0)
-  [bazi] Fair 3.3 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮))
+2027-01-14 wd4: Good score 4 (agree 1, against 0)
+  [bazi] Good 4 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮))
     + Day pillar 癸巳.
     + Yellow Path day (玉堂).
     + Officer 定 Stable is a good officer.
@@ -957,8 +953,8 @@
     19:00-21:00 good 壬戌 Dog hour | Yellow Path hour, 金匮 Golden Coffer; Earth is weak for you | A lucky hour: good for money matters, buying and weddings.
     21:00-23:00 poor 癸亥 Pig hour | Yellow Path hour, 天德 Heavenly Virtue; clashes the day (日破); Water hour helps you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     23:00-00:00 poor 甲子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 金匮 Golden Coffer; clashes the day (日破); Water hour helps you | The worst hour of the day: it clashes with the day itself, so put off anything important.
-2027-01-15 wd5: Fair score -1.2 (agree 0, against 0)
-  [bazi] Fair -1.2 best 05:00–07:00 (丁卯 hour: Yellow Path hour (玉堂), Wood hour helps you); 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
+2027-01-15 wd5: Fair score -1 (agree 0, against 0)
+  [bazi] Fair -1 best 05:00–07:00 (丁卯 hour: Yellow Path hour (玉堂), Wood hour helps you); 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
     + Day pillar 甲午.
     + Officer 执 Initiate is a good officer.
     + 六合 with your day pillar (午–未 combine (Fire/Earth)).
@@ -984,7 +980,6 @@
     ! Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.
     ! The almanac allows only Ancestor offerings, Demolishing a house, Pulling down walls, Cleansing rites today and nothing else (餘事勿取).
     ! Black Path day (玄武).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 丙子 Rat hour (early 子) | Black Path hour, 天刑 Heavenly Punishment; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 丁丑 Ox hour | Black Path hour, 朱雀 Red Bird; clashes the day (日破); clashes your day branch 未 | The worst hour of the day: it clashes with the day itself, so put off anything important.
@@ -999,8 +994,8 @@
     19:00-21:00 fair 丙戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 fair 丁亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
     23:00-00:00 fair 戊子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
-2027-01-17 wd0: Fair score 0 (agree 0, against 0)
-  [bazi] Fair 0 best 23:00–24:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you); 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德))
+2027-01-17 wd0: Fair score 0.8 (agree 0, against 0)
+  [bazi] Fair 0.8 best 23:00–24:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you); 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德))
     + Day pillar 丙申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
@@ -1020,8 +1015,8 @@
     19:00-21:00 fair 戊戌 Dog hour | Yellow Path hour, 司命 Life Keeper; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 fair 己亥 Pig hour | Black Path hour, 勾陈 Hooked Array; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 good 庚子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 司命 Life Keeper; Water hour helps you | A lucky hour: good for everyday business, better by day than at night.
-2027-01-18 wd1: Avoid score -3.7 (agree 0, against 1)
-  [bazi] Avoid -3.7 best 03:00–05:00 (壬寅 hour: Yellow Path hour (青龙), Wood hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you)
+2027-01-18 wd1: Avoid score -2.7 (agree 0, against 1)
+  [bazi] Avoid -2.7 best 03:00–05:00 (壬寅 hour: Yellow Path hour (青龙), Wood hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you)
     + Day pillar 丁酉.
     + Officer 成 Success is a good officer.
     ! Black Path day (勾陈).
@@ -1040,8 +1035,8 @@
     19:00-21:00 poor 庚戌 Dog hour | Black Path hour, 天牢 Heavenly Prison; Earth is weak for you | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:00-23:00 fair 辛亥 Pig hour | Black Path hour, 玄武 Black Tortoise; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 壬子 Rat hour (late 子, counted with the next day) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-19 wd2: Avoid score -2.7 (agree 0, against 1)
-  [bazi] Avoid -2.7 best 21:00–23:00 (癸亥 hour: Yellow Path hour (玉堂), Water hour helps you)
+2027-01-19 wd2: Fair score 0.3 (agree 0, against 0)
+  [bazi] Fair 0.3 best 21:00–23:00 (癸亥 hour: Yellow Path hour (玉堂), Water hour helps you)
     + Day pillar 戊戌.
     + Yellow Path day (青龙).
     + Lucky mansion 室.
@@ -1060,8 +1055,8 @@
     19:00-21:00 poor 壬戌 Dog hour | Black Path hour, 白虎 White Tiger; Earth is weak for you | An unlucky hour: avoid travel, operations and risky moves.
     21:00-23:00 good 癸亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 甲子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-20 wd3: Fair score 3.3 (agree 0, against 0)
-  [bazi] Fair 3.3 best 21:00–23:00 (乙亥 hour: Yellow Path hour (天德), Water hour helps you); 23:00–24:00 (丙子 hour: Yellow Path hour (金匮), Water hour helps you); 19:00–21:00 (甲戌 hour: Yellow Path hour (金匮))
+2027-01-20 wd3: Good score 4.8 (agree 1, against 0)
+  [bazi] Good 4.8 best 21:00–23:00 (乙亥 hour: Yellow Path hour (天德), Water hour helps you); 23:00–24:00 (丙子 hour: Yellow Path hour (金匮), Water hour helps you); 19:00–21:00 (甲戌 hour: Yellow Path hour (金匮))
     + Day pillar 己亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
@@ -1080,8 +1075,8 @@
     19:00-21:00 good 甲戌 Dog hour | Yellow Path hour, 金匮 Golden Coffer; Earth is weak for you | A lucky hour: good for money matters, buying and weddings.
     21:00-23:00 good 乙亥 Pig hour | Yellow Path hour, 天德 Heavenly Virtue; Water hour helps you | A lucky hour: good for most things, asking favours and ceremonies.
     23:00-00:00 good 丙子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 金匮 Golden Coffer; Water hour helps you | A lucky hour: good for money matters, buying and weddings.
-2027-01-21 wd4: Avoid score -3.7 (agree 0, against 1)
-  [bazi] Avoid -3.7 best 00:00–01:00 (丙子 hour: Yellow Path hour (金匮), Water hour helps you); 05:00–07:00 (己卯 hour: Yellow Path hour (玉堂), Wood hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (青龙))
+2027-01-21 wd4: Avoid score -2.7 (agree 0, against 1)
+  [bazi] Avoid -2.7 best 00:00–01:00 (丙子 hour: Yellow Path hour (金匮), Water hour helps you); 05:00–07:00 (己卯 hour: Yellow Path hour (玉堂), Wood hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (青龙))
     + Day pillar 庚子.
     ! Black Path day (天刑).
     ! Officer 闭 Close is unfavourable for new starts.
@@ -1121,8 +1116,8 @@
     19:00-21:00 fair 戊戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 good 己亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; Water hour helps you | A lucky hour: good for meetings, seeing important people and signing.
     23:00-00:00 good 庚子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; Water hour helps you | A lucky hour: good for starting things, business and travel.
-2027-01-23 wd6: Good score 5.5 (agree 1, against 0)
-  [bazi] Good 5.5 best 23:00–24:00 (壬子 hour: Yellow Path hour (司命), Water hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (青龙), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮))
+2027-01-23 wd6: Good score 6 (agree 1, against 0)
+  [bazi] Good 6 best 23:00–24:00 (壬子 hour: Yellow Path hour (司命), Water hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (青龙), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮))
     + Day pillar 壬寅.
     + Yellow Path day (金匮).
     + Officer 除 Remove is a good officer.
@@ -1162,14 +1157,13 @@
     19:00-21:00 poor 壬戌 Dog hour | Black Path hour, 天牢 Heavenly Prison; Earth is weak for you | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:00-23:00 fair 癸亥 Pig hour | Black Path hour, 玄武 Black Tortoise; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 甲子 Rat hour (late 子, counted with the next day) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-25 wd1: Avoid score -5 (agree 0, against 1)
-  [bazi] Avoid -5 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
+2027-01-25 wd1: Avoid score -3.2 (agree 0, against 1)
+  [bazi] Avoid -3.2 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
     + Day pillar 甲辰.
     + Lucky mansion 毕.
     ! The almanac allows only Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 甲子 Rat hour (early 子) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 乙丑 Ox hour | Black Path hour, 玄武 Black Tortoise; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -1184,12 +1178,11 @@
     19:00-21:00 poor 甲戌 Dog hour | Black Path hour, 白虎 White Tiger; clashes the day (日破); Earth is weak for you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:00-23:00 good 乙亥 Pig hour | Yellow Path hour, 玉堂 Jade Hall; Water hour helps you | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair 丙子 Rat hour (late 子, counted with the next day) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-26 wd2: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
+2027-01-26 wd2: Fair score 3 (agree 0, against 0)
+  [bazi] Fair 3 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
     + Day pillar 乙巳.
     + Yellow Path day (玉堂).
     + Officer 定 Stable is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Fire is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     00:00-01:00 fair 丙子 Rat hour (early 子) | Black Path hour, 白虎 White Tiger; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:00-03:00 poor 丁丑 Ox hour | Yellow Path hour, 玉堂 Jade Hall; clashes your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -1204,8 +1197,8 @@
     19:00-21:00 fair 丙戌 Dog hour | Yellow Path hour, 金匮 Golden Coffer; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 poor 丁亥 Pig hour | Yellow Path hour, 天德 Heavenly Virtue; clashes the day (日破); Water hour helps you | The worst hour of the day: it clashes with the day itself, so put off anything important.
     23:00-00:00 poor 戊子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 金匮 Golden Coffer; clashes the day (日破); Water hour helps you | The worst hour of the day: it clashes with the day itself, so put off anything important.
-2027-01-27 wd3: Fair score -1.7 (agree 0, against 0)
-  [bazi] Fair -1.7 best 05:00–07:00 (辛卯 hour: Yellow Path hour (玉堂), Wood hour helps you); 11:00–13:00 (甲午 hour: Yellow Path hour (司命))
+2027-01-27 wd3: Fair score -1.2 (agree 0, against 0)
+  [bazi] Fair -1.2 best 05:00–07:00 (辛卯 hour: Yellow Path hour (玉堂), Wood hour helps you); 11:00–13:00 (甲午 hour: Yellow Path hour (司命))
     + Day pillar 丙午.
     + Officer 执 Initiate is a good officer.
     + Lucky mansion 参.
@@ -1250,8 +1243,8 @@
     19:00-21:00 fair 庚戌 Dog hour | Yellow Path hour, 青龙 Green Dragon; Earth is weak for you | Lucky for most people but weaker for you: fine for everyday things.
     21:00-23:00 fair 辛亥 Pig hour | Yellow Path hour, 明堂 Bright Hall; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
     23:00-00:00 fair 壬子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 青龙 Green Dragon; almanac: nothing suitable; Water hour helps you | The almanac calls this hour bad for everything: keep to routine.
-2027-01-29 wd5: Fair score -0.7 (agree 0, against 0)
-  [bazi] Fair -0.7 best 23:00–24:00 (甲子 hour: Yellow Path hour (司命), Water hour helps you); 19:00–21:00 (壬戌 hour: Yellow Path hour (司命))
+2027-01-29 wd5: Fair score -0.2 (agree 0, against 0)
+  [bazi] Fair -0.2 best 23:00–24:00 (甲子 hour: Yellow Path hour (司命), Water hour helps you); 19:00–21:00 (壬戌 hour: Yellow Path hour (司命))
     + Day pillar 戊申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
@@ -1270,8 +1263,8 @@
     19:00-21:00 good 壬戌 Dog hour | Yellow Path hour, 司命 Life Keeper; Earth is weak for you | A lucky hour: good for everyday business, better by day than at night.
     21:00-23:00 fair 癸亥 Pig hour | Black Path hour, 勾陈 Hooked Array; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 good 甲子 Rat hour (late 子, counted with the next day) | Yellow Path hour, 司命 Life Keeper; Water hour helps you | A lucky hour: good for everyday business, better by day than at night.
-2027-01-30 wd6: Avoid score -3.5 (agree 0, against 1)
-  [bazi] Avoid -3.5 best 00:00–01:00 (甲子 hour: Yellow Path hour (司命), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (青龙), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (玉堂))
+2027-01-30 wd6: Avoid score -3.2 (agree 0, against 1)
+  [bazi] Avoid -3.2 best 00:00–01:00 (甲子 hour: Yellow Path hour (司命), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (青龙), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (玉堂))
     + Day pillar 己酉.
     + Officer 成 Success is a good officer.
     ! The almanac allows only Ancestor offerings, Ritual bathing, Repairing walls, Blocking holes, Pest control, Cleansing rites today and nothing else (餘事勿取).
@@ -1291,8 +1284,8 @@
     19:00-21:00 poor 甲戌 Dog hour | Black Path hour, 天牢 Heavenly Prison; Earth is weak for you | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:00-23:00 fair 乙亥 Pig hour | Black Path hour, 玄武 Black Tortoise; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:00-00:00 fair 丙子 Rat hour (late 子, counted with the next day) | Black Path hour, 天牢 Heavenly Prison; Water hour helps you | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-31 wd0: Avoid score -4 (agree 0, against 1)
-  [bazi] Avoid -4 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
+2027-01-31 wd0: Fair score -0.5 (agree 0, against 0)
+  [bazi] Fair -0.5 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚戌.
     + Yellow Path day (青龙).
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
@@ -1313,26 +1306,29 @@
 
 ==================== any, en, daytime only false: ranked ====================
 
-2027-01-23 Good 5.5
+2027-01-23 Good 6
+2027-01-20 Good 4.8
+2027-01-08 Good 4.3
 2027-01-24 Good 4.3
+2027-01-14 Good 4
 2027-01-12 Fair 3.5
-2027-01-14 Fair 3.3
-2027-01-20 Fair 3.3
-2027-01-11 Fair 2
-2027-01-05 Fair 1.5
-2027-01-26 Fair 1.5
-2027-01-08 Fair 1
-2027-01-17 Fair 0
-2027-01-04 Fair -0.7
-2027-01-29 Fair -0.7
-2027-01-06 Fair -1.2
-2027-01-15 Fair -1.2
-2027-01-27 Fair -1.7
+2027-01-11 Fair 3
+2027-01-26 Fair 3
+2027-01-05 Fair 2
+2027-01-17 Fair 0.8
+2027-01-19 Fair 0.3
+2027-01-04 Fair -0.2
+2027-01-06 Fair -0.2
+2027-01-29 Fair -0.2
+2027-01-31 Fair -0.5
+2027-01-15 Fair -1
+2027-01-27 Fair -1.2
+2027-01-02 Fair -1.7
 
 ==================== any, th, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -8.5 (agree 0, against 1)
-  [bazi] Avoid -8.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-01 wd5: Avoid score -5.5 (agree 0, against 1)
+  [bazi] Avoid -5.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚辰
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
@@ -1352,8 +1348,8 @@
     19:00-21:00 poor ยาม 丙戌 (จอ) | ยามทางดำ (黑道) 白虎 (เสือขาว) · ชงกับวัน (日破) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     21:00-23:00 good ยาม 丁亥 (กุน) | ยามทางเหลือง (黃道) 玉堂 (หอหยก) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
     23:00-00:00 fair ยาม 戊子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 白虎 (เสือขาว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-02 wd6: Avoid score -2.5 (agree 0, against 1)
-  [bazi] Avoid -2.5 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา))) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)))
+2027-01-02 wd6: Fair score -1.7 (agree 0, against 0)
+  [bazi] Fair -1.7 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา))) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 辛巳
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
@@ -1394,8 +1390,8 @@
     19:00-21:00 poor ยาม 庚戌 (จอ) | ยามทางดำ (黑道) 天刑 (โทษสวรรค์) · ปฏิทินว่าไม่เหมาะกับอะไรเลย · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามไม่ดี: ทำงานประจำไป เลี่ยงเรื่องกฎหมายและการเซ็นสัญญา
     21:00-23:00 fair ยาม 辛亥 (กุน) | ยามทางดำ (黑道) 朱雀 (หงส์แดง) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     23:00-00:00 fair ยาม 壬子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 天刑 (โทษสวรรค์) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-04 wd1: Fair score -0.7 (agree 0, against 0)
-  [bazi] Fair -0.7 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (青龙 (มังกรเขียว)))
+2027-01-04 wd1: Fair score -0.2 (agree 0, against 0)
+  [bazi] Fair -0.2 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 癸未
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 张 เป็นดาวดี
@@ -1415,12 +1411,11 @@
     19:00-21:00 good ยาม 壬戌 (จอ) | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
     21:00-23:00 fair ยาม 癸亥 (กุน) | ยามทางเหลือง (黃道) 明堂 (หอสว่าง) · ปฏิทินว่าไม่เหมาะกับอะไรเลย · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ
     23:00-00:00 fair ยาม 甲子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ปฏิทินว่าไม่เหมาะกับอะไรเลย · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ
-2027-01-05 wd2: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+2027-01-05 wd2: Fair score 2 (agree 0, against 0)
+  [bazi] Fair 2 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 甲申
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุทองให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     00:00-01:00 fair ยาม 甲子 (ชวด) ยาม 子 ช่วงต้น | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ปฏิทินว่าไม่เหมาะกับอะไรเลย · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ
     01:00-03:00 poor ยาม 乙丑 (ฉลู) | ยามทางเหลือง (黃道) 明堂 (หอสว่าง) · ชงกับกิ่งวันของคุณ (未) | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1435,8 +1430,8 @@
     19:00-21:00 good ยาม 甲戌 (จอ) | ยามทางเหลือง (黃道) 司命 (ผู้คุมชะตา) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     21:00-23:00 fair ยาม 乙亥 (กุน) | ยามทางดำ (黑道) 勾陈 (ตะขอเกี่ยว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     23:00-00:00 good ยาม 丙子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 司命 (ผู้คุมชะตา) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
-2027-01-06 wd3: Fair score -1.2 (agree 0, against 0)
-  [bazi] Fair -1.2 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
+2027-01-06 wd3: Fair score -0.2 (agree 0, against 0)
+  [bazi] Fair -0.2 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 乙酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 轸 เป็นดาวดี
@@ -1480,12 +1475,12 @@
     19:00-21:00 poor ยาม 戊戌 (จอ) | ยามทางดำ (黑道) 白虎 (เสือขาว) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง
     21:00-23:00 good ยาม 己亥 (กุน) | ยามทางเหลือง (黃道) 玉堂 (หอหยก) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
     23:00-00:00 fair ยาม 庚子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 白虎 (เสือขาว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-08 wd5: Fair score 1 (agree 0, against 0)
-  [bazi] Fair 1 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+2027-01-08 wd5: Good score 4.3 (agree 1, against 0)
+  [bazi] Good 4.3 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 丁亥
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุน้ำให้คุณ และชงกับกิ่งยามของคุณ (六冲)
+    + ดีกับดวงคุณ: กิ่งดินธาตุน้ำให้คุณ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     00:00-01:00 fair ยาม 庚子 (ชวด) ยาม 子 ช่วงต้น | ยามทางดำ (黑道) 白虎 (เสือขาว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     01:00-03:00 poor ยาม 辛丑 (ฉลู) | ยามทางเหลือง (黃道) 玉堂 (หอหยก) · ชงกับกิ่งวันของคุณ (未) | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1500,8 +1495,8 @@
     19:00-21:00 fair ยาม 庚戌 (จอ) | ยามทางเหลือง (黃道) 金匮 (หีบทอง) · ยามธาตุดินไม่ค่อยดีกับคุณ | ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้
     21:00-23:00 good ยาม 辛亥 (กุน) | ยามทางเหลือง (黃道) 天德 (คุณธรรมสวรรค์) · ยามธาตุน้ำช่วยคุณ | ยามดี: ทำได้แทบทุกเรื่อง เหมาะกับการขอความช่วยเหลือและงานพิธี
     23:00-00:00 good ยาม 壬子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 金匮 (หีบทอง) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง
-2027-01-09 wd6: Avoid score -3.5 (agree 0, against 1)
-  [bazi] Avoid -3.5
+2027-01-09 wd6: Avoid score -2.7 (agree 0, against 1)
+  [bazi] Avoid -2.7
     + เสาวัน 戊子
     ! วันทางดำ (黑道) 天刑 (โทษสวรรค์)
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
@@ -1541,8 +1536,8 @@
     19:00-21:00 good ยาม 甲戌 (จอ) | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
     21:00-23:00 good ยาม 乙亥 (กุน) | ยามทางเหลือง (黃道) 明堂 (หอสว่าง) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา
     23:00-00:00 good ยาม 丙子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
-2027-01-11 wd1: Fair score 2 (agree 0, against 0)
-  [bazi] Fair 2 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)))
+2027-01-11 wd1: Fair score 3 (agree 0, against 0)
+  [bazi] Fair 3 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 庚寅
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
     + เทพประจำวัน 除 (ขจัด) เป็นฝ่ายดี
@@ -1580,14 +1575,13 @@
     19:00-21:00 poor ยาม 戊戌 (จอ) | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
     21:00-23:00 fair ยาม 己亥 (กุน) | ยามทางดำ (黑道) 玄武 (เต่าดำ) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     23:00-00:00 fair ยาม 庚子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-13 wd3: Avoid score -5 (agree 0, against 1)
-  [bazi] Avoid -5 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว))) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)))
+2027-01-13 wd3: Avoid score -3.2 (agree 0, against 1)
+  [bazi] Avoid -3.2 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว))) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
     ! วันนี้ปฏิทินให้ทำเฉพาะสะเดาะเคราะห์และซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     00:00-01:00 fair ยาม 庚子 (ชวด) ยาม 子 ช่วงต้น | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     01:00-03:00 poor ยาม 辛丑 (ฉลู) | ยามทางดำ (黑道) 玄武 (เต่าดำ) · ชงกับกิ่งวันของคุณ (未) | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1602,8 +1596,8 @@
     19:00-21:00 poor ยาม 庚戌 (จอ) | ยามทางดำ (黑道) 白虎 (เสือขาว) · ชงกับวัน (日破) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     21:00-23:00 good ยาม 辛亥 (กุน) | ยามทางเหลือง (黃道) 玉堂 (หอหยก) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
     23:00-00:00 fair ยาม 壬子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 白虎 (เสือขาว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-14 wd4: Fair score 3.3 (agree 0, against 0)
-  [bazi] Fair 3.3 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)))
+2027-01-14 wd4: Good score 4 (agree 1, against 0)
+  [bazi] Good 4 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 癸巳
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
@@ -1622,8 +1616,8 @@
     19:00-21:00 good ยาม 壬戌 (จอ) | ยามทางเหลือง (黃道) 金匮 (หีบทอง) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง
     21:00-23:00 poor ยาม 癸亥 (กุน) | ยามทางเหลือง (黃道) 天德 (คุณธรรมสวรรค์) · ชงกับวัน (日破) · ยามธาตุน้ำช่วยคุณ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     23:00-00:00 poor ยาม 甲子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 金匮 (หีบทอง) · ชงกับวัน (日破) · ยามธาตุน้ำช่วยคุณ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
-2027-01-15 wd5: Fair score -1.2 (agree 0, against 0)
-  [bazi] Fair -1.2 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
+2027-01-15 wd5: Fair score -1 (agree 0, against 0)
+  [bazi] Fair -1 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 甲午
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     + 六合 กับเสาวันของคุณ
@@ -1649,7 +1643,6 @@
     ! วันปะทะเดือน (月破) ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ รื้อบ้าน ทุบกำแพง และสะเดาะเคราะห์ นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุดินให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     00:00-01:00 fair ยาม 丙子 (ชวด) ยาม 子 ช่วงต้น | ยามทางดำ (黑道) 天刑 (โทษสวรรค์) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     01:00-03:00 poor ยาม 丁丑 (ฉลู) | ยามทางดำ (黑道) 朱雀 (หงส์แดง) · ชงกับวัน (日破) · ชงกับกิ่งวันของคุณ (未) | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
@@ -1664,8 +1657,8 @@
     19:00-21:00 fair ยาม 丙戌 (จอ) | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ยามธาตุดินไม่ค่อยดีกับคุณ | ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้
     21:00-23:00 fair ยาม 丁亥 (กุน) | ยามทางเหลือง (黃道) 明堂 (หอสว่าง) · ปฏิทินว่าไม่เหมาะกับอะไรเลย · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ
     23:00-00:00 fair ยาม 戊子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ปฏิทินว่าไม่เหมาะกับอะไรเลย · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ
-2027-01-17 wd0: Fair score 0 (agree 0, against 0)
-  [bazi] Fair 0 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
+2027-01-17 wd0: Fair score 0.8 (agree 0, against 0)
+  [bazi] Fair 0.8 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 丙申
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
@@ -1685,8 +1678,8 @@
     19:00-21:00 fair ยาม 戊戌 (จอ) | ยามทางเหลือง (黃道) 司命 (ผู้คุมชะตา) · ยามธาตุดินไม่ค่อยดีกับคุณ | ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้
     21:00-23:00 fair ยาม 己亥 (กุน) | ยามทางดำ (黑道) 勾陈 (ตะขอเกี่ยว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     23:00-00:00 good ยาม 庚子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 司命 (ผู้คุมชะตา) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
-2027-01-18 wd1: Avoid score -3.7 (agree 0, against 1)
-  [bazi] Avoid -3.7
+2027-01-18 wd1: Avoid score -2.7 (agree 0, against 1)
+  [bazi] Avoid -2.7
     + เสาวัน 丁酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
     ! วันทางดำ (黑道) 勾陈 (ตะขอเกี่ยว)
@@ -1705,8 +1698,8 @@
     19:00-21:00 poor ยาม 庚戌 (จอ) | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
     21:00-23:00 fair ยาม 辛亥 (กุน) | ยามทางดำ (黑道) 玄武 (เต่าดำ) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     23:00-00:00 fair ยาม 壬子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-19 wd2: Avoid score -2.7 (agree 0, against 1)
-  [bazi] Avoid -2.7
+2027-01-19 wd2: Fair score 0.3 (agree 0, against 0)
+  [bazi] Fair 0.3
     + เสาวัน 戊戌
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
     + ดาวฤกษ์ประจำวัน 室 เป็นดาวดี
@@ -1725,8 +1718,8 @@
     19:00-21:00 poor ยาม 壬戌 (จอ) | ยามทางดำ (黑道) 白虎 (เสือขาว) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง
     21:00-23:00 good ยาม 癸亥 (กุน) | ยามทางเหลือง (黃道) 玉堂 (หอหยก) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
     23:00-00:00 fair ยาม 甲子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 白虎 (เสือขาว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-20 wd3: Fair score 3.3 (agree 0, against 0)
-  [bazi] Fair 3.3 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (金匮 (หีบทอง)))
+2027-01-20 wd3: Good score 4.8 (agree 1, against 0)
+  [bazi] Good 4.8 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 己亥
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
@@ -1745,8 +1738,8 @@
     19:00-21:00 good ยาม 甲戌 (จอ) | ยามทางเหลือง (黃道) 金匮 (หีบทอง) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง
     21:00-23:00 good ยาม 乙亥 (กุน) | ยามทางเหลือง (黃道) 天德 (คุณธรรมสวรรค์) · ยามธาตุน้ำช่วยคุณ | ยามดี: ทำได้แทบทุกเรื่อง เหมาะกับการขอความช่วยเหลือและงานพิธี
     23:00-00:00 good ยาม 丙子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 金匮 (หีบทอง) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง
-2027-01-21 wd4: Avoid score -3.7 (agree 0, against 1)
-  [bazi] Avoid -3.7 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (明堂 (หอสว่าง)))
+2027-01-21 wd4: Avoid score -2.7 (agree 0, against 1)
+  [bazi] Avoid -2.7 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 庚子
     ! วันทางดำ (黑道) 天刑 (โทษสวรรค์)
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
@@ -1786,8 +1779,8 @@
     19:00-21:00 fair ยาม 戊戌 (จอ) | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ยามธาตุดินไม่ค่อยดีกับคุณ | ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้
     21:00-23:00 good ยาม 己亥 (กุน) | ยามทางเหลือง (黃道) 明堂 (หอสว่าง) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา
     23:00-00:00 good ยาม 庚子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
-2027-01-23 wd6: Good score 5.5 (agree 1, against 0)
-  [bazi] Good 5.5 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-23 wd6: Good score 6 (agree 1, against 0)
+  [bazi] Good 6 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 壬寅
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
     + เทพประจำวัน 除 (ขจัด) เป็นฝ่ายดี
@@ -1827,14 +1820,13 @@
     19:00-21:00 poor ยาม 壬戌 (จอ) | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
     21:00-23:00 fair ยาม 癸亥 (กุน) | ยามทางดำ (黑道) 玄武 (เต่าดำ) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     23:00-00:00 fair ยาม 甲子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-25 wd1: Avoid score -5 (agree 0, against 1)
-  [bazi] Avoid -5 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-25 wd1: Avoid score -3.2 (agree 0, against 1)
+  [bazi] Avoid -3.2 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
     ! วันนี้ปฏิทินให้ทำเฉพาะซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     00:00-01:00 fair ยาม 甲子 (ชวด) ยาม 子 ช่วงต้น | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     01:00-03:00 poor ยาม 乙丑 (ฉลู) | ยามทางดำ (黑道) 玄武 (เต่าดำ) · ชงกับกิ่งวันของคุณ (未) | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1849,12 +1841,11 @@
     19:00-21:00 poor ยาม 甲戌 (จอ) | ยามทางดำ (黑道) 白虎 (เสือขาว) · ชงกับวัน (日破) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     21:00-23:00 good ยาม 乙亥 (กุน) | ยามทางเหลือง (黃道) 玉堂 (หอหยก) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
     23:00-00:00 fair ยาม 丙子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 白虎 (เสือขาว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-26 wd2: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
+2027-01-26 wd2: Fair score 3 (agree 0, against 0)
+  [bazi] Fair 3 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 乙巳
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุไฟให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     00:00-01:00 fair ยาม 丙子 (ชวด) ยาม 子 ช่วงต้น | ยามทางดำ (黑道) 白虎 (เสือขาว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     01:00-03:00 poor ยาม 丁丑 (ฉลู) | ยามทางเหลือง (黃道) 玉堂 (หอหยก) · ชงกับกิ่งวันของคุณ (未) | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1869,8 +1860,8 @@
     19:00-21:00 fair ยาม 丙戌 (จอ) | ยามทางเหลือง (黃道) 金匮 (หีบทอง) · ยามธาตุดินไม่ค่อยดีกับคุณ | ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้
     21:00-23:00 poor ยาม 丁亥 (กุน) | ยามทางเหลือง (黃道) 天德 (คุณธรรมสวรรค์) · ชงกับวัน (日破) · ยามธาตุน้ำช่วยคุณ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     23:00-00:00 poor ยาม 戊子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 金匮 (หีบทอง) · ชงกับวัน (日破) · ยามธาตุน้ำช่วยคุณ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
-2027-01-27 wd3: Fair score -1.7 (agree 0, against 0)
-  [bazi] Fair -1.7 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+2027-01-27 wd3: Fair score -1.2 (agree 0, against 0)
+  [bazi] Fair -1.2 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 丙午
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 参 เป็นดาวดี
@@ -1915,8 +1906,8 @@
     19:00-21:00 fair ยาม 庚戌 (จอ) | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ยามธาตุดินไม่ค่อยดีกับคุณ | ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้
     21:00-23:00 fair ยาม 辛亥 (กุน) | ยามทางเหลือง (黃道) 明堂 (หอสว่าง) · ปฏิทินว่าไม่เหมาะกับอะไรเลย · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ
     23:00-00:00 fair ยาม 壬子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 青龙 (มังกรเขียว) · ปฏิทินว่าไม่เหมาะกับอะไรเลย · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ
-2027-01-29 wd5: Fair score -0.7 (agree 0, against 0)
-  [bazi] Fair -0.7 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+2027-01-29 wd5: Fair score -0.2 (agree 0, against 0)
+  [bazi] Fair -0.2 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 戊申
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
@@ -1935,8 +1926,8 @@
     19:00-21:00 good ยาม 壬戌 (จอ) | ยามทางเหลือง (黃道) 司命 (ผู้คุมชะตา) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     21:00-23:00 fair ยาม 癸亥 (กุน) | ยามทางดำ (黑道) 勾陈 (ตะขอเกี่ยว) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     23:00-00:00 good ยาม 甲子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางเหลือง (黃道) 司命 (ผู้คุมชะตา) · ยามธาตุน้ำช่วยคุณ | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
-2027-01-30 wd6: Avoid score -3.5 (agree 0, against 1)
-  [bazi] Avoid -3.5 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (玉堂 (หอหยก)))
+2027-01-30 wd6: Avoid score -3.2 (agree 0, against 1)
+  [bazi] Avoid -3.2 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 己酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ อาบน้ำชำระกาย ซ่อมกำแพง อุดรู กำจัดปลวก และสะเดาะเคราะห์ นอกนั้นไม่ควรทำ (餘事勿取)
@@ -1956,8 +1947,8 @@
     19:00-21:00 poor ยาม 甲戌 (จอ) | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุดินไม่ค่อยดีกับคุณ | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
     21:00-23:00 fair ยาม 乙亥 (กุน) | ยามทางดำ (黑道) 玄武 (เต่าดำ) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     23:00-00:00 fair ยาม 丙子 (ชวด) ยาม 子 ช่วงดึก นับรวมกับวันถัดไป | ยามทางดำ (黑道) 天牢 (คุกสวรรค์) · ยามธาตุน้ำช่วยคุณ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-31 wd0: Avoid score -4 (agree 0, against 1)
-  [bazi] Avoid -4 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-31 wd0: Fair score -0.5 (agree 0, against 0)
+  [bazi] Fair -0.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚戌
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
@@ -1978,26 +1969,29 @@
 
 ==================== any, th, daytime only true: ranked ====================
 
-2027-01-23 Good 5.5
+2027-01-23 Good 6
+2027-01-20 Good 4.8
+2027-01-08 Good 4.3
 2027-01-24 Good 4.3
+2027-01-14 Good 4
 2027-01-12 Fair 3.5
-2027-01-14 Fair 3.3
-2027-01-20 Fair 3.3
-2027-01-11 Fair 2
-2027-01-05 Fair 1.5
-2027-01-26 Fair 1.5
-2027-01-08 Fair 1
-2027-01-17 Fair 0
-2027-01-04 Fair -0.7
-2027-01-29 Fair -0.7
-2027-01-06 Fair -1.2
-2027-01-15 Fair -1.2
-2027-01-27 Fair -1.7
+2027-01-11 Fair 3
+2027-01-26 Fair 3
+2027-01-05 Fair 2
+2027-01-17 Fair 0.8
+2027-01-19 Fair 0.3
+2027-01-04 Fair -0.2
+2027-01-06 Fair -0.2
+2027-01-29 Fair -0.2
+2027-01-31 Fair -0.5
+2027-01-15 Fair -1
+2027-01-27 Fair -1.2
+2027-01-02 Fair -1.7
 
 ==================== wedding, en, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -4.5 (agree 0, against 1)
-  [bazi] Avoid -4.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding)
+2027-01-01 wd5: Fair score -1.5 (agree 0, against 0)
+  [bazi] Fair -1.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 庚辰.
     + Almanac says suitable for Wedding.
     + Officer 定 Stable is a good officer.
@@ -2006,8 +2000,8 @@
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-02 wd6: Fair score 2 (agree 0, against 0)
-  [bazi] Fair 2 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Wedding); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Wedding); 19:00–21:00 (戊戌 hour: Yellow Path hour (金匮), suits Wedding)
+2027-01-02 wd6: Fair score 2.8 (agree 0, against 0)
+  [bazi] Fair 2.8 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Wedding); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Wedding); 19:00–21:00 (戊戌 hour: Yellow Path hour (金匮), suits Wedding)
     + Day pillar 辛巳.
     + Almanac says suitable for Wedding.
     + Officer 执 Initiate is a good officer.
@@ -2028,8 +2022,8 @@
     ! Almanac says avoid Wedding.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 good, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-04 wd1: Avoid score -2.7 (agree 0, against 1)
-  [bazi] Avoid -2.7 best 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙), suits Wedding); 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Wedding); 15:00–17:00 (庚申 hour: Yellow Path hour (司命), suits Wedding)
+2027-01-04 wd1: Avoid score -2.2 (agree 0, against 1)
+  [bazi] Avoid -2.2 best 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙), suits Wedding); 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Wedding); 15:00–17:00 (庚申 hour: Yellow Path hour (司命), suits Wedding)
     + Day pillar 癸未.
     + Officer 危 Danger is a good officer.
     + Lucky mansion 张.
@@ -2038,18 +2032,17 @@
     ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-05 wd2: Good score 6 (agree 1, against 0)
-  [bazi] Good 6 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命), suits Wedding); 07:00–09:00 (戊辰 hour: Yellow Path hour (金匮), suits Wedding); 13:00–15:00 (辛未 hour: Yellow Path hour (玉堂), suits Wedding)
+2027-01-05 wd2: Good score 6.5 (agree 1, against 0)
+  [bazi] Good 6.5 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命), suits Wedding); 07:00–09:00 (戊辰 hour: Yellow Path hour (金匮), suits Wedding); 13:00–15:00 (辛未 hour: Yellow Path hour (玉堂), suits Wedding)
     + Day pillar 甲申.
     + Almanac says suitable for Wedding.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
     + The day's Ten Gods bring Wealth, which helps this purpose.
-    ! Weak for your chart: Stem Wood is favourable, Branch Metal is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 good
-2027-01-06 wd3: Fair score -1.7 (agree 0, against 0)
-  [bazi] Fair -1.7 best 11:00–13:00 (壬午 hour: Yellow Path hour (金匮), suits Wedding); 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
+2027-01-06 wd3: Fair score -0.7 (agree 0, against 0)
+  [bazi] Fair -0.7 best 11:00–13:00 (壬午 hour: Yellow Path hour (金匮), suits Wedding); 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
     + Day pillar 乙酉.
     + Officer 成 Success is a good officer.
     + Lucky mansion 轸.
@@ -2076,9 +2069,9 @@
     + Day pillar 丁亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
+    + Good for you: Branch Water is favourable.
     + The day's Ten Gods bring Influence, which helps this purpose.
     ! Almanac says avoid Wedding.
-    ! Weak for your chart: Stem Fire is unfavourable, Branch Water is favourable, clashes your hour branch (亥–巳 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 poor, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-09 wd6: Avoid score -99 (agree 0, against 1)
@@ -2102,8 +2095,8 @@
     ! Weak for your chart: Stem Earth is unfavourable, Branch Earth is unfavourable, clashes your day branch (丑–未 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-11 wd1: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂), suits Wedding); 07:00–09:00 (庚辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (天德), suits Wedding)
+2027-01-11 wd1: Fair score 2.5 (agree 0, against 0)
+  [bazi] Fair 2.5 best 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂), suits Wedding); 07:00–09:00 (庚辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (天德), suits Wedding)
     + Day pillar 庚寅.
     + Yellow Path day (金匮).
     + Officer 除 Remove is a good officer.
@@ -2120,18 +2113,17 @@
     + The day's Ten Gods bring Wealth, which helps this purpose.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-13 wd3: Avoid score -6 (agree 0, against 1)
-  [bazi] Avoid -6 best 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙), suits Wedding); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂), suits Wedding); 17:00–19:00 (己酉 hour: Yellow Path hour (天德), suits Wedding)
+2027-01-13 wd3: Avoid score -4.2 (agree 0, against 1)
+  [bazi] Avoid -4.2 best 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙), suits Wedding); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂), suits Wedding); 17:00–19:00 (己酉 hour: Yellow Path hour (天德), suits Wedding)
     + Day pillar 壬辰.
     + Lucky mansion 箕.
     ! The almanac allows only Cleansing rites, Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-14 wd4: Good score 6.8 (agree 1, against 0)
-  [bazi] Good 6.8 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮), suits Wedding); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命), suits Wedding); 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), suits Wedding)
+2027-01-14 wd4: Good score 7.5 (agree 1, against 0)
+  [bazi] Good 7.5 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮), suits Wedding); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命), suits Wedding); 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), suits Wedding)
     + Day pillar 癸巳.
     + Almanac says suitable for Wedding.
     + Yellow Path day (玉堂).
@@ -2141,8 +2133,8 @@
     ! Lunar day 7, a San Niang day (三娘煞): some families avoid it for weddings.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-15 wd5: Fair score 3.8 (agree 0, against 0)
-  [bazi] Fair 3.8 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), suits Wedding); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), suits Wedding); 11:00–13:00 (庚午 hour: Yellow Path hour (司命), suits Wedding)
+2027-01-15 wd5: Good score 4 (agree 1, against 0)
+  [bazi] Good 4 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), suits Wedding); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), suits Wedding); 11:00–13:00 (庚午 hour: Yellow Path hour (司命), suits Wedding)
     + Day pillar 甲午.
     + Almanac says suitable for Wedding.
     + Officer 执 Initiate is a good officer.
@@ -2159,11 +2151,10 @@
     ! Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.
     ! The almanac allows only Ancestor offerings, Demolishing a house, Pulling down walls, Cleansing rites today and nothing else (餘事勿取).
     ! Black Path day (玄武).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-17 wd0: Good score 4.5 (agree 1, against 0)
-  [bazi] Good 4.5 best 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂), suits Wedding)
+2027-01-17 wd0: Good score 5.3 (agree 1, against 0)
+  [bazi] Good 5.3 best 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂), suits Wedding)
     + Day pillar 丙申.
     + Almanac says suitable for Wedding.
     + Yellow Path day (司命).
@@ -2222,8 +2213,8 @@
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your day branch (丑–未 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-23 wd6: Excellent score 10 (agree 1, against 0)
-  [bazi] Excellent 10 best 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (丁未 hour: Yellow Path hour (玉堂), suits Wedding)
+2027-01-23 wd6: Excellent score 10.5 (agree 1, against 0)
+  [bazi] Excellent 10.5 best 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (丁未 hour: Yellow Path hour (玉堂), suits Wedding)
     + Day pillar 壬寅.
     + Almanac says suitable for Wedding.
     + Yellow Path day (金匮).
@@ -2253,17 +2244,15 @@
     ! Almanac says avoid Wedding.
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-26 wd2: Good score 6.5 (agree 1, against 0)
-  [bazi] Good 6.5 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙), suits Wedding); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂), suits Wedding); 07:00–09:00 (庚辰 hour: Yellow Path hour (司命), suits Wedding)
+2027-01-26 wd2: Excellent score 8 (agree 1, against 0)
+  [bazi] Excellent 8 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙), suits Wedding); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂), suits Wedding); 07:00–09:00 (庚辰 hour: Yellow Path hour (司命), suits Wedding)
     + Day pillar 乙巳.
     + Almanac says suitable for Wedding.
     + Yellow Path day (玉堂).
     + Officer 定 Stable is a good officer.
     + The day's Ten Gods bring Wealth and Influence, which helps this purpose.
-    ! Weak for your chart: Stem Wood is favourable, Branch Fire is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-27 wd3: Avoid score -99 (agree 0, against 1)
@@ -2312,8 +2301,8 @@
     ! Weak for your chart: Stem Earth is unfavourable, Branch Metal is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-31 wd0: Fair score 0 (agree 0, against 0)
-  [bazi] Fair 0 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
+2027-01-31 wd0: Fair score 3.5 (agree 0, against 0)
+  [bazi] Fair 3.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚戌.
     + Almanac says suitable for Wedding.
     + Yellow Path day (青龙).
@@ -2323,23 +2312,24 @@
 
 ==================== wedding, en, daytime only true: ranked ====================
 
-2027-01-23 Excellent 10
+2027-01-23 Excellent 10.5
 2027-01-24 Excellent 8.8
 2027-01-12 Excellent 8
-2027-01-14 Good 6.8
-2027-01-26 Good 6.5
-2027-01-05 Good 6
-2027-01-17 Good 4.5
-2027-01-15 Fair 3.8
-2027-01-02 Fair 2
-2027-01-11 Fair 1.5
-2027-01-31 Fair 0
-2027-01-06 Fair -1.7
+2027-01-26 Excellent 8
+2027-01-14 Good 7.5
+2027-01-05 Good 6.5
+2027-01-17 Good 5.3
+2027-01-15 Good 4
+2027-01-31 Fair 3.5
+2027-01-02 Fair 2.8
+2027-01-11 Fair 2.5
+2027-01-06 Fair -0.7
+2027-01-01 Fair -1.5
 
 ==================== wedding, th, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -4.5 (agree 0, against 1)
-  [bazi] Avoid -4.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
+2027-01-01 wd5: Fair score -1.5 (agree 0, against 0)
+  [bazi] Fair -1.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
@@ -2348,8 +2338,8 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-02 wd6: Fair score 2 (agree 0, against 0)
-  [bazi] Fair 2 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 戊戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
+2027-01-02 wd6: Fair score 2.8 (agree 0, against 0)
+  [bazi] Fair 2.8 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 戊戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
     + เสาวัน 辛巳
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -2370,8 +2360,8 @@
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 good, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-04 wd1: Avoid score -2.7 (agree 0, against 1)
-  [bazi] Avoid -2.7 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน) · 15:00–17:00 (ยาม 庚申: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
+2027-01-04 wd1: Avoid score -2.2 (agree 0, against 1)
+  [bazi] Avoid -2.2 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน) · 15:00–17:00 (ยาม 庚申: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
     + เสาวัน 癸未
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 张 เป็นดาวดี
@@ -2380,18 +2370,17 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณและกิ่งดินธาตุดินให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-05 wd2: Good score 6 (agree 1, against 0)
-  [bazi] Good 6 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 戊辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 辛未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
+2027-01-05 wd2: Good score 6.5 (agree 1, against 0)
+  [bazi] Good 6.5 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 戊辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 辛未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
     + เสาวัน 甲申
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุทองให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 good
-2027-01-06 wd3: Fair score -1.7 (agree 0, against 0)
-  [bazi] Fair -1.7 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
+2027-01-06 wd3: Fair score -0.7 (agree 0, against 0)
+  [bazi] Fair -0.7 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 乙酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 轸 เป็นดาวดี
@@ -2418,9 +2407,9 @@
     + เสาวัน 丁亥
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
+    + ดีกับดวงคุณ: กิ่งดินธาตุน้ำให้คุณ
     + สิบเทพของวันมีธาตุอำนาจ ซึ่งช่วยเรื่องนี้
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุน้ำให้คุณ และชงกับกิ่งยามของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 poor, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-09 wd6: Avoid score -99 (agree 0, against 1)
@@ -2444,8 +2433,8 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งวันของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-11 wd1: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 庚辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
+2027-01-11 wd1: Fair score 2.5 (agree 0, against 0)
+  [bazi] Fair 2.5 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 庚辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
     + เสาวัน 庚寅
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
     + เทพประจำวัน 除 (ขจัด) เป็นฝ่ายดี
@@ -2462,18 +2451,17 @@
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-13 wd3: Avoid score -6 (agree 0, against 1)
-  [bazi] Avoid -6 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 己酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
+2027-01-13 wd3: Avoid score -4.2 (agree 0, against 1)
+  [bazi] Avoid -4.2 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 己酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
     ! วันนี้ปฏิทินให้ทำเฉพาะสะเดาะเคราะห์และซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-14 wd4: Good score 6.8 (agree 1, against 0)
-  [bazi] Good 6.8 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 丙辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 戊午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
+2027-01-14 wd4: Good score 7.5 (agree 1, against 0)
+  [bazi] Good 7.5 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 丙辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 戊午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
     + เสาวัน 癸巳
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
@@ -2483,8 +2471,8 @@
     ! วันที่ 7 ตามจันทรคติจีน (三娘煞) บางบ้านไม่จัดงานแต่งวันนี้
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-15 wd5: Fair score 3.8 (agree 0, against 0)
-  [bazi] Fair 3.8 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 庚午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
+2027-01-15 wd5: Good score 4 (agree 1, against 0)
+  [bazi] Good 4 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 庚午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
     + เสาวัน 甲午
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -2501,11 +2489,10 @@
     ! วันปะทะเดือน (月破) ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ รื้อบ้าน ทุบกำแพง และสะเดาะเคราะห์ นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุดินให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-17 wd0: Good score 4.5 (agree 1, against 0)
-  [bazi] Good 4.5 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
+2027-01-17 wd0: Good score 5.3 (agree 1, against 0)
+  [bazi] Good 5.3 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
     + เสาวัน 丙申
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
@@ -2564,8 +2551,8 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งวันของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-23 wd6: Excellent score 10 (agree 1, against 0)
-  [bazi] Excellent 10 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 丁未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
+2027-01-23 wd6: Excellent score 10.5 (agree 1, against 0)
+  [bazi] Excellent 10.5 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 丁未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
     + เสาวัน 壬寅
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
@@ -2595,17 +2582,15 @@
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-26 wd2: Good score 6.5 (agree 1, against 0)
-  [bazi] Good 6.5 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 庚辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
+2027-01-26 wd2: Excellent score 8 (agree 1, against 0)
+  [bazi] Excellent 8 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 庚辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
     + เสาวัน 乙巳
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
     + สิบเทพของวันมีธาตุทรัพย์และธาตุอำนาจ ซึ่งช่วยเรื่องนี้
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุไฟให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-27 wd3: Avoid score -99 (agree 0, against 1)
@@ -2654,8 +2639,8 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษและกิ่งดินธาตุทองให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-31 wd0: Fair score 0 (agree 0, against 0)
-  [bazi] Fair 0 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-31 wd0: Fair score 3.5 (agree 0, against 0)
+  [bazi] Fair 3.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚戌
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
@@ -2665,23 +2650,24 @@
 
 ==================== wedding, th, daytime only true: ranked ====================
 
-2027-01-23 Excellent 10
+2027-01-23 Excellent 10.5
 2027-01-24 Excellent 8.8
 2027-01-12 Excellent 8
-2027-01-14 Good 6.8
-2027-01-26 Good 6.5
-2027-01-05 Good 6
-2027-01-17 Good 4.5
-2027-01-15 Fair 3.8
-2027-01-02 Fair 2
-2027-01-11 Fair 1.5
-2027-01-31 Fair 0
-2027-01-06 Fair -1.7
+2027-01-26 Excellent 8
+2027-01-14 Good 7.5
+2027-01-05 Good 6.5
+2027-01-17 Good 5.3
+2027-01-15 Good 4
+2027-01-31 Fair 3.5
+2027-01-02 Fair 2.8
+2027-01-11 Fair 2.5
+2027-01-06 Fair -0.7
+2027-01-01 Fair -1.5
 
 ==================== move, en, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -4 (agree 0, against 1)
-  [bazi] Avoid -4 best 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
+2027-01-01 wd5: Fair score -1 (agree 0, against 0)
+  [bazi] Fair -1 best 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
     + Day pillar 庚辰.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Officer 定 Stable is a good officer.
@@ -2691,8 +2677,8 @@
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-02 wd6: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Moving house); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
+2027-01-02 wd6: Fair score 2.3 (agree 0, against 0)
+  [bazi] Fair 2.3 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Moving house); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
     + Day pillar 辛巳.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Officer 执 Initiate is a good officer.
@@ -2711,8 +2697,8 @@
     ! Almanac says avoid Moving into a new home, Moving house.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 good, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-04 wd1: Fair score -1.2 (agree 0, against 0)
-  [bazi] Fair -1.2 best 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Moving into a new home); 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙))
+2027-01-04 wd1: Fair score -0.7 (agree 0, against 0)
+  [bazi] Fair -0.7 best 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Moving into a new home); 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙))
     + Day pillar 癸未.
     + Officer 危 Danger is a good officer.
     + Lucky mansion 张.
@@ -2721,17 +2707,16 @@
     ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-05 wd2: Good score 5.5 (agree 1, against 0)
-  [bazi] Good 5.5 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
+2027-01-05 wd2: Good score 6 (agree 1, against 0)
+  [bazi] Good 6 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
     + Day pillar 甲申.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Metal is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 good
-2027-01-06 wd3: Avoid score -2.2 (agree 0, against 1)
-  [bazi] Avoid -2.2 best 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Moving house); 11:00–13:00 (壬午 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
+2027-01-06 wd3: Fair score -1.2 (agree 0, against 0)
+  [bazi] Fair -1.2 best 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Moving house); 11:00–13:00 (壬午 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
     + Day pillar 乙酉.
     + Officer 成 Success is a good officer.
     + Lucky mansion 轸.
@@ -2752,13 +2737,13 @@
     ! Weak for your chart: Stem Fire is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 fair, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-08 wd5: Good score 5 (agree 1, against 0)
-  [bazi] Good 5 best 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
+2027-01-08 wd5: Excellent score 8.3 (agree 1, against 0)
+  [bazi] Excellent 8.3 best 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
     + Day pillar 丁亥.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
-    ! Weak for your chart: Stem Fire is unfavourable, Branch Water is favourable, clashes your hour branch (亥–巳 clash).
+    + Good for you: Branch Water is favourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 poor, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 good, 23:00-00:00 poor
 2027-01-09 wd6: Avoid score -99 (agree 0, against 1)
@@ -2807,11 +2792,10 @@
     ! Almanac says avoid Moving into a new home, Moving house.
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-14 wd4: Excellent score 7.3 (agree 1, against 0)
-  [bazi] Excellent 7.3 best 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Moving into a new home)
+2027-01-14 wd4: Excellent score 8 (agree 1, against 0)
+  [bazi] Excellent 8 best 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Moving into a new home)
     + Day pillar 癸巳.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (玉堂).
@@ -2819,8 +2803,8 @@
     + Lucky mansion 斗.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 good, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-15 wd5: Fair score 2.8 (agree 0, against 0)
-  [bazi] Fair 2.8 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
+2027-01-15 wd5: Fair score 3 (agree 0, against 0)
+  [bazi] Fair 3 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
     + Day pillar 甲午.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Officer 执 Initiate is a good officer.
@@ -2836,11 +2820,10 @@
     ! Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.
     ! The almanac allows only Ancestor offerings, Demolishing a house, Pulling down walls, Cleansing rites today and nothing else (餘事勿取).
     ! Black Path day (玄武).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-17 wd0: Good score 4 (agree 1, against 0)
-  [bazi] Good 4 best 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
+2027-01-17 wd0: Good score 4.8 (agree 1, against 0)
+  [bazi] Good 4.8 best 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
     + Day pillar 丙申.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (司命).
@@ -2898,8 +2881,8 @@
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your day branch (丑–未 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 good, 23:00-00:00 good
-2027-01-23 wd6: Excellent score 9.5 (agree 1, against 0)
-  [bazi] Excellent 9.5 best 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
+2027-01-23 wd6: Excellent score 10 (agree 1, against 0)
+  [bazi] Excellent 10 best 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
     + Day pillar 壬寅.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (金匮).
@@ -2917,28 +2900,26 @@
     ! Almanac says avoid Moving into a new home.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-25 wd1: Avoid score -5.5 (agree 0, against 1)
-  [bazi] Avoid -5.5 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
+2027-01-25 wd1: Avoid score -3.7 (agree 0, against 1)
+  [bazi] Avoid -3.7 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
     + Day pillar 甲辰.
     + Lucky mansion 毕.
     + The day's Ten Gods bring Resource, which helps this purpose.
     ! The almanac allows only Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-    ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-26 wd2: Good score 5.5 (agree 1, against 0)
-  [bazi] Good 5.5 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
+2027-01-26 wd2: Excellent score 7 (agree 1, against 0)
+  [bazi] Excellent 7 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
     + Day pillar 乙巳.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (玉堂).
     + Officer 定 Stable is a good officer.
-    ! Weak for your chart: Stem Wood is favourable, Branch Fire is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-27 wd3: Avoid score -2.7 (agree 0, against 1)
-  [bazi] Avoid -2.7 best 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Moving house)
+2027-01-27 wd3: Avoid score -2.2 (agree 0, against 1)
+  [bazi] Avoid -2.2 best 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Moving house)
     + Day pillar 丙午.
     + Officer 执 Initiate is a good officer.
     + Lucky mansion 参.
@@ -2981,8 +2962,8 @@
     ! Weak for your chart: Stem Earth is unfavourable, Branch Metal is unfavourable.
     slots note: The day's twelve Chinese double hours (clock time), rated by the hour god (Yellow or Black Path), the almanac's lists for each hour and your Bazi chart.
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-31 wd0: Avoid score -4.5 (agree 0, against 1)
-  [bazi] Avoid -4.5 best 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving house); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
+2027-01-31 wd0: Fair score -1 (agree 0, against 0)
+  [bazi] Fair -1 best 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving house); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚戌.
     + Yellow Path day (青龙).
     + The day's Ten Gods bring Resource, which helps this purpose.
@@ -2992,20 +2973,23 @@
 
 ==================== move, en, daytime only true: ranked ====================
 
-2027-01-23 Excellent 9.5
-2027-01-14 Excellent 7.3
-2027-01-05 Good 5.5
-2027-01-26 Good 5.5
-2027-01-08 Good 5
-2027-01-17 Good 4
-2027-01-15 Fair 2.8
-2027-01-02 Fair 1.5
-2027-01-04 Fair -1.2
+2027-01-23 Excellent 10
+2027-01-08 Excellent 8.3
+2027-01-14 Excellent 8
+2027-01-26 Excellent 7
+2027-01-05 Good 6
+2027-01-17 Good 4.8
+2027-01-15 Fair 3
+2027-01-02 Fair 2.3
+2027-01-04 Fair -0.7
+2027-01-01 Fair -1
+2027-01-31 Fair -1
+2027-01-06 Fair -1.2
 
 ==================== move, th, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -4 (agree 0, against 1)
-  [bazi] Avoid -4 best 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)))
+2027-01-01 wd5: Fair score -1 (agree 0, against 0)
+  [bazi] Fair -1 best 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
@@ -3015,8 +2999,8 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-02 wd6: Fair score 1.5 (agree 0, against 0)
-  [bazi] Fair 1.5 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
+2027-01-02 wd6: Fair score 2.3 (agree 0, against 0)
+  [bazi] Fair 2.3 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 辛巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -3035,8 +3019,8 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่และย้ายบ้าน
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 good, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-04 wd1: Fair score -1.2 (agree 0, against 0)
-  [bazi] Fair -1.2 best 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่) · 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (青龙 (มังกรเขียว)))
+2027-01-04 wd1: Fair score -0.7 (agree 0, against 0)
+  [bazi] Fair -0.7 best 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่) · 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 癸未
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 张 เป็นดาวดี
@@ -3045,17 +3029,16 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณและกิ่งดินธาตุดินให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-05 wd2: Good score 5.5 (agree 1, against 0)
-  [bazi] Good 5.5 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+2027-01-05 wd2: Good score 6 (agree 1, against 0)
+  [bazi] Good 6 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 甲申
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุทองให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 good
-2027-01-06 wd3: Avoid score -2.2 (agree 0, against 1)
-  [bazi] Avoid -2.2 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
+2027-01-06 wd3: Fair score -1.2 (agree 0, against 0)
+  [bazi] Fair -1.2 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 乙酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 轸 เป็นดาวดี
@@ -3076,13 +3059,13 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 fair, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-08 wd5: Good score 5 (agree 1, against 0)
-  [bazi] Good 5 best 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+2027-01-08 wd5: Excellent score 8.3 (agree 1, against 0)
+  [bazi] Excellent 8.3 best 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 丁亥
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุน้ำให้คุณ และชงกับกิ่งยามของคุณ (六冲)
+    + ดีกับดวงคุณ: กิ่งดินธาตุน้ำให้คุณ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 poor, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 good, 23:00-00:00 poor
 2027-01-09 wd6: Avoid score -99 (agree 0, against 1)
@@ -3131,11 +3114,10 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่และย้ายบ้าน
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-14 wd4: Excellent score 7.3 (agree 1, against 0)
-  [bazi] Excellent 7.3 best 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
+2027-01-14 wd4: Excellent score 8 (agree 1, against 0)
+  [bazi] Excellent 8 best 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 癸巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
@@ -3143,8 +3125,8 @@
     + ดาวฤกษ์ประจำวัน 斗 เป็นดาวดี
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 good, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-15 wd5: Fair score 2.8 (agree 0, against 0)
-  [bazi] Fair 2.8 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
+2027-01-15 wd5: Fair score 3 (agree 0, against 0)
+  [bazi] Fair 3 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 甲午
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -3160,11 +3142,10 @@
     ! วันปะทะเดือน (月破) ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ รื้อบ้าน ทุบกำแพง และสะเดาะเคราะห์ นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุดินให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-17 wd0: Good score 4 (agree 1, against 0)
-  [bazi] Good 4 best 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
+2027-01-17 wd0: Good score 4.8 (agree 1, against 0)
+  [bazi] Good 4.8 best 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 丙申
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
@@ -3222,8 +3203,8 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งวันของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 good, 23:00-00:00 good
-2027-01-23 wd6: Excellent score 9.5 (agree 1, against 0)
-  [bazi] Excellent 9.5 best 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
+2027-01-23 wd6: Excellent score 10 (agree 1, against 0)
+  [bazi] Excellent 10 best 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
     + เสาวัน 壬寅
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
@@ -3241,28 +3222,26 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-25 wd1: Avoid score -5.5 (agree 0, against 1)
-  [bazi] Avoid -5.5 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
+2027-01-25 wd1: Avoid score -3.7 (agree 0, against 1)
+  [bazi] Avoid -3.7 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
     ! วันนี้ปฏิทินให้ทำเฉพาะซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
-2027-01-26 wd2: Good score 5.5 (agree 1, against 0)
-  [bazi] Good 5.5 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
+2027-01-26 wd2: Excellent score 7 (agree 1, against 0)
+  [bazi] Excellent 7 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 乙巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
-    ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไม้ให้คุณและกิ่งดินธาตุไฟให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-27 wd3: Avoid score -2.7 (agree 0, against 1)
-  [bazi] Avoid -2.7 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน)
+2027-01-27 wd3: Avoid score -2.2 (agree 0, against 1)
+  [bazi] Avoid -2.2 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 丙午
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     + ดาวฤกษ์ประจำวัน 参 เป็นดาวดี
@@ -3305,8 +3284,8 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษและกิ่งดินธาตุทองให้โทษ
     slots note: แบ่งวันเป็นสิบสองยาม ยามละสองชั่วโมงตามเวลานาฬิกา ยามไหนเป็นทางเหลืองและปฏิทินว่าดี และเข้ากับดวงปาจื้อของคุณ จะได้คะแนนมาก
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-31 wd0: Avoid score -4.5 (agree 0, against 1)
-  [bazi] Avoid -4.5 best 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-31 wd0: Fair score -1 (agree 0, against 0)
+  [bazi] Fair -1 best 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚戌
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
@@ -3316,15 +3295,18 @@
 
 ==================== move, th, daytime only true: ranked ====================
 
-2027-01-23 Excellent 9.5
-2027-01-14 Excellent 7.3
-2027-01-05 Good 5.5
-2027-01-26 Good 5.5
-2027-01-08 Good 5
-2027-01-17 Good 4
-2027-01-15 Fair 2.8
-2027-01-02 Fair 1.5
-2027-01-04 Fair -1.2
+2027-01-23 Excellent 10
+2027-01-08 Excellent 8.3
+2027-01-14 Excellent 8
+2027-01-26 Excellent 7
+2027-01-05 Good 6
+2027-01-17 Good 4.8
+2027-01-15 Fair 3
+2027-01-02 Fair 2.3
+2027-01-04 Fair -0.7
+2027-01-01 Fair -1
+2027-01-31 Fair -1
+2027-01-06 Fair -1.2
 
 ==================== almanac data ====================
 

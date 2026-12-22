@@ -1,5 +1,7 @@
 // The worker's side of the protocol (protocol.ts), kept apart from the worker file so the
 // tests can drive it without a real worker.
+import { loadToldFestivals, needsWorld } from '../../sections/world.ts'
+import type { OriginId } from '../../systems/regions.ts'
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
 import type { ArtId } from '../../arts/ids.ts'
 import { loadArts } from '../../arts/load.ts'
@@ -89,7 +91,11 @@ export function createRunner(post: (m: FromWorker) => void, install: (copy: Stor
         run(m.job, m.steps).catch(fail)
       } else if (m.type === 'notices') {
         install(m.storage)
-        withArts([...m.input.arts, ...m.input.goodDayArts], () => post({ type: 'notices', notices: planNotices(m.input, m.from, m.days) }))
+        const plan = () => withArts([...m.input.arts, ...m.input.goodDayArts], () => post({ type: 'notices', notices: planNotices(m.input, m.from, m.days) }))
+        // The festivals of a followed people come from a file of their own (J100).
+        const shown = m.input.cultures as OriginId[]
+        if (needsWorld(shown)) loadToldFestivals(shown).then(plan).catch(fail)
+        else plan()
       } else if (m.type === 'cancel') {
         cancelled = true
       }

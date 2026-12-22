@@ -130,8 +130,8 @@ export const KARANA_GLOSS: Record<string, string> = {
 
 export const SADE_SATI_TEXT: Record<number, string> = {
   12: 'the rising phase, when Saturn is in the 12th from your Moon: expenses, sleep and a sense of pressure building; a time to clear and prepare',
-  1: 'the peak phase, when Saturn passes over your Moon sign: the mind feels heavy and life asks for maturity; health and patience need care, and real character is built',
-  2: 'the setting phase, when Saturn is in the 2nd from your Moon: family, money and speech are tested, and the rewards of the earlier effort begin to show',
+  1: 'the middle phase, when Saturn passes over your Moon sign: there is more to carry and the mind can feel heavy; rest and patience help',
+  2: 'the setting phase, when Saturn is in the 2nd from your Moon: family, money and how you speak ask for care, and the rewards of the earlier effort begin to show',
 }
 
 export const SPECIAL_TEXT: Record<string, string> = {

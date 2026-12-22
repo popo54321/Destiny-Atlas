@@ -20,4 +20,5 @@ export const TH: ThaiCalendarWords = {
   planetsChangingSign: 'ดาวย้ายราศี',
   rhyme: 'คำกลอนช้างแก้วของค่ำนี้',
   isanCell: 'อีสานเว้นงาน',
+  northCell: 'เหนือเว้นงาน',
 }

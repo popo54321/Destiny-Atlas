@@ -1,10 +1,12 @@
 // The shapes of the words in words.ts, as types only. The Thai words import them
 // from here, so the English and Thai files no longer import each other.
 import type { Dignity, Graha } from './vedic.ts'
+import type { Weight } from './ashtakavarga.ts'
+import type { Border } from './border.ts'
 
 export type Strength = 'strong' | 'weak' | 'mixed'
 
-export type DoshaStatus = 'present' | 'cancelled' | 'absent' | 'partial'
+export type DoshaStatus = 'present' | 'cancelled' | 'absent'
 
 type SaturnKind = 'sade-sati' | 'ashtama' | 'kantaka'
 
@@ -88,6 +90,19 @@ interface PhaseFacts {
   start: number
   end: number
   parts: { house: number; start: number }[]
+  breaks: { start: number; end: number }[]
+}
+interface Span {
+  start: number
+  end: number
+}
+
+/** A special pattern as the plain text tells it. `chapter` is null when its planets have none before 80. */
+export interface PatternSay {
+  id: string
+  oneIn: number
+  chapter: { lord: Graha; start: number; end: number; when: 'past' | 'now' | 'ahead' } | null
+  tz: string
 }
 
 export interface VedicWords {
@@ -159,7 +174,19 @@ export interface VedicWords {
 
   lordSentence: (o: { lord: Graha; house: number; dignity: Dignity; flags: string[] }) => string
   periodMeaning: (o: { p: Graha; known: boolean; ruled: number[]; sign: number; house: number }) => string
-  phaseLine: (p: PhaseFacts, tz: string) => string
+  /** `points` gives Saturn's points (0 to 8) in a sign counted from the Moon, when they can be worked out. */
+  phaseLine: (p: PhaseFacts, tz: string, points?: (fromMoon: number) => number | null) => string
+
+  /** The notes about a birth time close to a border (border.ts). */
+  border: {
+    /** For the rising sign and the Moon's star: what five minutes would change, in everyday words. */
+    plain: (b: Border) => string
+    /** The same for any of the four, naming the art's terms. */
+    detail: (b: Border) => string
+    check: string
+    /** The clock showed this time twice, because clocks went back. */
+    twice: (which: 'first' | 'second') => string
+  }
 
   overview: {
     title: string
@@ -177,6 +204,7 @@ export interface VedicWords {
     lord: (o: { lord: Graha; house: number; dignity: Dignity; flags: string[]; strength: Strength }) => string
     inFirst: (ps: Graha[]) => string
     emptyFirst: string
+    yogakaraka: (text: string) => string
     aspected: (ps: Graha[], jupiter: boolean) => string
   }
   moon: {
@@ -239,6 +267,10 @@ export interface VedicWords {
     none: string
     noLagna: string
     bullet: (y: { name: string; gloss: string; formedBy: string; notes: string[] }) => string
+    /** Out of 100 births: how many have it, and how many without a weakness. */
+    share: (has: number, clear: number) => string
+    chapters: (list: (Span & { lord: Graha })[], tz: string) => string
+    noChapter: string
   }
   doshas: {
     title: string
@@ -253,6 +285,8 @@ export interface VedicWords {
     maha: (o: { lord: Graha; start: number; end: number; tz: string; meaning: string; strength: Strength }) => string
     antar: (o: { maha: Graha; antar: Graha; start: number; end: number; tz: string; meaning: string; angle: number | null; tense: boolean | null }) => string
     praty: (lord: Graha, end: number, tz: string) => string
+    /** The nine third-level periods of the sub-period running now. */
+    pratyList: (maha: Graha, antar: Graha, list: { lord: Graha; start: number }[], tz: string) => string
     next: (lord: Graha, start: number, tz: string) => string
     bullet: (o: { maha: Graha; antar: Graha; start: number; end: number; tz: string; known: boolean; ruled: number[]; signLord: Graha }) => string
   }
@@ -261,6 +295,9 @@ export interface VedicWords {
     native: string
     intro: string
     now: (o: { sign: number; house: number; curr: PhaseFacts | null; part: number | null; tz: string }) => string
+    points: (n: number, weight: Weight) => string
+    rest: (r: Span, tz: string) => string
+    jupiter: (o: { sign: number; house: number; points: number | null; weight: Weight | null }) => string
     next: (start: number, tz: string) => string
     help: string
   }
@@ -284,10 +321,10 @@ export interface VedicWords {
   headline: (o: { lagna: number; known: boolean; moonSign: number; moonNak: number; now: { maha: Graha; antar: Graha } | null; sadeSati: boolean }) => string
 
   plain: {
-    headline: (o: { known: boolean; lagna: number; moonSign: number; now: Graha | null }) => string
+    /** `area` is the part of life the sub-period's planet stands in. */
+    headline: (o: { known: boolean; lagna: number; moonSign: number; now: { maha: Graha; antar: Graha; end: number; area: number | null } | null; tz: string }) => string
     overview: {
       title: string
-      intro: string
       known: (o: { lagna: number; moonSign: number }) => string
       unknown: (o: { timeKnown: boolean; moonSign: number }) => string
       chapter: (lord: Graha, end: number, tz: string) => string
@@ -296,6 +333,8 @@ export interface VedicWords {
       title: (known: boolean) => string
       unknown: (sign: number) => string
       lord: (s: Strength, house: number) => string
+      /** The one planet that rules both a work or home house and a lucky one. */
+      helper: (o: { p: Graha; houses: number[]; strong: boolean }) => string
       touch: (ps: Graha[], jupiter: boolean) => string
       protection: string
     }
@@ -321,7 +360,7 @@ export interface VedicWords {
     }
     houses: {
       title: string
-      intro: (known: boolean) => string
+      fromMoon: string
       best: (hs: number[]) => string
       noBest: string
       hard: (hs: number[]) => string
@@ -330,14 +369,16 @@ export interface VedicWords {
     work: {
       title: string
       fields: (fields: string[], s: Strength) => string
-      dhana: (n: number) => string
+      dhana: (o: { clear: boolean; chapter: PatternSay['chapter']; tz: string }) => string
       noDhana: string
       income: (s: Strength) => string
     }
     love: {
       title: string
-      partner: (sign: number, s: Strength) => string
-      venus: (o: { venus: Strength; combust: boolean; jupiter: Strength | null }) => string
+      /** `area` is the part of life where the planet of partnership stands. */
+      partner: (sign: number, s: Strength, area: number | null) => string
+      /** `area` is where Venus stands (`again`: the partnership line has just named it); `d9` says if it is stronger or weaker in the marriage chart. */
+      venus: (o: { venus: Strength; combust: boolean; jupiter: Strength | null; area: number | null; again: boolean; d9: 'better' | 'worse' | null }) => string
       kuja: (status: DoshaStatus) => string
     }
     health: {
@@ -345,38 +386,41 @@ export interface VedicWords {
       energy: (o: { nWeak: number; nStrong: number; sign: number }) => string
       rest: (ps: Graha[]) => string
       calm: string
-      doctor: string
     }
     yogas: {
       title: string
-      count: (n: number, meanings: string[]) => string
-      allWeak: string
-      someWeak: string
-      full: string
-      when: (known: boolean) => string
+      first: (p: PatternSay) => string
+      second: (p: PatternSay) => string
+      /** Said when every pattern is softened by something else. */
+      allSoft: string
+      moreInDetail: string
+      noTime: string
       none: string
-      rest: (known: boolean) => string
       meaning: (id: string) => string
     }
     doshas: {
       title: string
       present: (ids: string[]) => string
-      none: string
+      /** `saturn`: a slower Saturn stretch is running, which is told in its own part. */
+      none: (saturn: boolean) => string
       cancelled: (ids: string[]) => string
-      calm: string
     }
     dasha: {
       title: string
-      chapter: (o: { lord: Graha; start: number; end: number; tz: string; strength: Strength }) => string
+      /** `rules` and `stands`: the parts of life the planet rules, and the one it stands in. */
+      chapter: (o: { lord: Graha; start: number; end: number; tz: string; strength: Strength; rules: number[]; stands: number | null }) => string
       opening: (lord: Graha, end: number, tz: string) => string
       within: (o: { lord: Graha; end: number; tz: string; tense: boolean | null }) => string
-      next: (lord: Graha, start: number, tz: string) => string
+      next: (rows: { lord: Graha; start: number; opensChapter: boolean }[], tz: string) => string
     }
     sadesati: {
       title: (running: boolean) => string
       now: (o: { kind: SaturnKind | null; end: number; part: number | null; tz: string }) => string
-      next: (start: number, tz: string) => string
-      help: string
+      /** How heavy it is by the person's own chart, with one thing to do, and any pause in it. */
+      weight: (o: { weight: Weight | null; rest: Span | null; at: number; tz: string }) => string
+      next: (o: { start: number; end: number; easiest: number | null; rest: Span | null; tz: string }) => string
+      /** A new stretch of life starts close to it. */
+      meets: (o: { lord: Graha; start: number; strength: Strength; tz: string }) => string
     }
     panchang: {
       title: string
@@ -387,7 +431,8 @@ export interface VedicWords {
       title: string
       intro: (ps: Graha[]) => string
       example: (p: Graha) => string
-      gems: string
+      /** The last line of the reading: gems, and what a reading is. */
+      end: string
     }
   }
 
@@ -397,7 +442,7 @@ export interface VedicWords {
     gajakesari: { name: string; gloss: string; formedBy: string; from: (h: number) => string; weak: string }
     budhaditya: { name: string; gloss: string; formedBy: (house: number | null) => string; combust: (deg: number) => string; clear: (deg: number) => string }
     mahapurusha: { name: (nm: string) => string; gloss: (gift: string) => string; formedBy: (p: Graha) => string; at: (p: Graha, dignity: Dignity, house: number) => string; combust: (p: Graha) => string; names: Partial<Record<Graha, [string, string]>> }
-    yogakaraka: { name: string; gloss: string; formedBy: (p: Graha, houses: number[]) => string; reduced: (notes: string[]) => string; good: (p: Graha, house: number) => string }
+    yogakaraka: { line: (formedBy: string, note: string) => string; name: string; gloss: string; formedBy: (p: Graha, houses: number[]) => string; reduced: (notes: string[]) => string; good: (p: Graha, house: number) => string }
     raja: { name: string; gloss: string; formedBy: (o: { a: Graha; ar: number[]; b: Graha; br: number[]; link: string }) => string; mixed: (notes: string[]) => string; good: string }
     dhana: { name: string; gloss: string; weaker: (notes: string[]) => string; good: string }
     neecha: { name: string; gloss: string; rule: (r: RescueRule) => string; formedBy: (p: Graha, rules: string[]) => string; note: (n: number) => string }
@@ -405,7 +450,7 @@ export interface VedicWords {
   dosha: {
     kemadruma: { name: string; gloss: string; absent: (ps: Graha[]) => string; detail: string }
     kuja: { name: string; gloss: string; absent: (o: { known: boolean; where: FromPoint[] }) => string; detail: (o: { house: number; known: boolean; also: FromPoint[] }) => string }
-    kaalSarp: { name: string; gloss: string; type: (house: number, known: boolean) => string; present: (o: { rahuFirst: boolean; type: string }) => string; partial: (out: Graha) => string; absent: (ahead: number, behind: number) => string }
+    kaalSarp: { name: string; gloss: string; type: (house: number, known: boolean) => string; present: (o: { rahuFirst: boolean; type: string }) => string; absent: (ahead: number, behind: number) => string }
     cancel: (c: Cancel) => string
   }
 }

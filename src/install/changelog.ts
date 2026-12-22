@@ -12,6 +12,181 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Dreams and signs from around the world',
+      notes: [
+        'Open the closed line on a dream, a sign or a mole to read what ancient Greeks, Hawaiians, Vietnamese, Russians and many other peoples say, and where it was written down.',
+        'There are 30 new signs, three new dreams (bread, a kite and a window) and three more ways to undo bad luck.',
+        'What you saw before is still in the same place.',
+      ],
+    },
+    th: {
+      title: 'ทำนายฝันและลางจากทั่วโลก',
+      notes: [
+        'กดบรรทัดที่พับไว้ในฝัน ลาง หรือไฝแต่ละข้อ จะเห็นว่าชาวกรีกโบราณ ฮาวาย เวียดนาม รัสเซีย และอีกหลายชาติเชื่อว่าอย่างไร พร้อมบอกที่มา',
+        'มีลางใหม่ 30 ข้อ ฝันใหม่ 3 เรื่อง คือ ขนมปัง ว่าว และหน้าต่าง และวิธีแก้โชคร้ายเพิ่มอีก 3 วิธี',
+        'เรื่องที่เคยอ่านยังอยู่ที่เดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Bazi: a better helping element and fairer years',
+      notes: [
+        'Your Chinese lucky colours may change. The app now looks at the season you were born in and at how firmly your own element stands in the chart. For example, many people born in winter now get Fire, so red and pink. If yours changed, the app tells you why, once.',
+        'Some charts can be read in two ways. For those the app now shows both, with the colours of each.',
+        'Each year is now read together with the ten years around it, and far fewer years are marked “needs care”. The three years ahead end with your next good year.',
+        'Good days and Year ahead follow the new answer, so some days and months change too. Korean Saju stays as it was.',
+      ],
+    },
+    th: {
+      title: 'ดวงจีนดูธาตุที่ช่วยคุณละเอียดขึ้น และบอกปีดีปีที่ต้องระวังได้พอดีขึ้น',
+      notes: [
+        'สีมงคลจีนของคุณอาจเปลี่ยน เพราะแอปดูฤดูเกิดและดูด้วยว่าธาตุประจำตัวแข็งแค่ไหน เช่น หลายคนที่เกิดหน้าหนาวจะได้ธาตุไฟ คือสีแดงและชมพู ถ้าของคุณเปลี่ยน แอปจะบอกเหตุผลให้หนึ่งครั้ง',
+        'บางดวงดูได้สองทาง ตอนนี้แอปบอกทั้งสองทาง พร้อมสีของแต่ละทาง',
+        'แต่ละปีดูคู่กับช่วงสิบปีที่อยู่แล้ว ปีที่ขึ้นว่าต้องระวังจึงน้อยลงมาก และท้ายเรื่องสามปีข้างหน้ามีบอกว่าปีที่ดีปีต่อไปคือปีไหน',
+        'หาฤกษ์และดวง 12 เดือนใช้ธาตุใหม่นี้ด้วย บางวันและบางเดือนจึงเปลี่ยน ส่วนดวงเกาหลียังเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'When Rahu, Saturn and Jupiter move',
+      notes: [
+        'A new page under More gives the dates these planets change sign, which part of your life each one turns to and what to do.',
+        'It also says why another site may give a different date, and shows both sets side by side.',
+        'Home tells you when a move is near.',
+      ],
+    },
+    th: {
+      title: 'ราหูย้าย เสาร์ย้าย พฤหัสย้าย วันไหน',
+      notes: [
+        'มีหน้าใหม่ในเมนูเพิ่มเติม บอกวันที่ดาวย้ายราศี มีผลกับเรื่องไหนของคุณ และควรทำอะไร',
+        'บอกด้วยว่าทำไมบางเว็บบอกวันไม่ตรงกัน และเทียบให้ดูทั้งสองแบบ',
+        'ใกล้วันดาวย้าย หน้าแรกจะมีการ์ดบอก',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'More of the Maya day count',
+      notes: [
+        'Short readings has more on your day in the Maya count: what its number adds, what other daykeepers say, and love, work, money and family where they say something.',
+        'New cards show what people do on today’s Maya day, the next days they use for a journey, an apology or a proposal, and what kind of year it is.',
+        'Four Maya day names are spelled differently in Thai. Nobody’s day has changed.',
+      ],
+    },
+    th: {
+      title: 'ปฏิทินของชาวมายามีให้อ่านมากขึ้น',
+      notes: [
+        'หน้าคำทำนายสั้นๆ มีเรื่องวันเกิดในปฏิทินของชาวมายาให้อ่านเพิ่ม ทั้งเลขของวัน คำบอกเล่าของผู้ดูแลปฏิทินคนอื่น และเรื่องความรัก การงาน การเงิน ครอบครัวในวันที่มีคนเล่าไว้',
+        'มีการ์ดใหม่บอกว่าวันนี้ในปฏิทินของชาวมายาผู้คนทำอะไร วันไหนเหมาะกับเดินทาง ขอโทษ หรือสู่ขอ และปีนี้เป็นปีแบบไหน',
+        'ชื่อวันของชาวมายา 4 ชื่อสะกดใหม่ คือ คาเม อัฆ อัฆมัก และอัฆปู ส่วนวันของแต่ละคนยังเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Zi Wei: compare two charts, and more for couples',
+      notes: [
+        'If you were born close to a change of hour, just before midnight or in an extra Chinese month, Zi Wei shows your two possible charts side by side. Choose the one that sounds like you and the rest of Zi Wei follows it.',
+        'Compatibility now counts the main Zi Wei stars you both have, so some scores go up a little.',
+        'It also shows the ten years each of you is in, with something the two of you can do.',
+      ],
+    },
+    th: {
+      title: 'จื่อเวยเทียบดวงได้สองแบบ และดูดวงคู่ได้ละเอียดขึ้น',
+      notes: [
+        'ถ้าเวลาเกิดคาบเกี่ยวสองช่วง เกิดก่อนเที่ยงคืนไม่นาน หรือเกิดในเดือนที่ปฏิทินจีนเพิ่มเข้ามา จื่อเวยจะเทียบดวงทั้งสองแบบให้ดู เลือกแบบที่เหมือนคุณ แล้วจื่อเวยทุกหน้าจะใช้แบบนั้น',
+        'ดวงคู่ดูดาวหลักของจื่อเวยที่ทั้งสองคนมีเหมือนกันด้วย คะแนนของบางคู่จึงเพิ่มขึ้นเล็กน้อย',
+        'มีช่วงสิบปีของแต่ละคนให้ดูคู่กัน พร้อมคำแนะนำที่ทำได้ทั้งสองคน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Northern Thai customs in Good days',
+      notes: [
+        'If your family follows northern customs, choose Northern in Settings. Good days then rules out the days the north keeps free of celebrations, and gives Chiang Mai’s wedding days a little extra. Many of your results will change. Leave it off and they stay as they are.',
+        'The calendars mark those days too, once you’ve chosen the north.',
+        'When you choose a day for a cremation, the app says if northern calendars leave that day free of cremations. It doesn’t change any rating.',
+      ],
+    },
+    th: {
+      title: 'หาฤกษ์ตามธรรมเนียมเหนือได้แล้ว',
+      notes: [
+        'ถ้าที่บ้านถือธรรมเนียมเหนือ เลือกภาคเหนือในหน้าตั้งค่า หน้าหาฤกษ์จะตัดวันที่ทางเหนือเว้นงานมงคลออก และเพิ่มคะแนนให้วันแต่งงานตามปฏิทินเชียงใหม่เล็กน้อย ผลจะเปลี่ยนหลายวัน ถ้าไม่เลือก ผลเหมือนเดิม',
+        'พอเลือกภาคเหนือแล้ว ปฏิทินจะบอกวันที่เว้นงานมงคลด้วย',
+        'เวลาหาวันฌาปนกิจ แอปจะบอกถ้าปฏิทินเหนือเว้นพิธีฌาปนกิจวันนั้น ไม่คิดเป็นคะแนน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Old European moon days in Short readings',
+      notes: [
+        'See what the medieval moon book says about your birth day, and what people in Lithuania and Latvia said about the Moon you were born under.',
+        'Three new cards for today need no birth details: the moon book with last night’s dream, good days from an old Greek poem, and the dates medieval calendars called unlucky.',
+        'They stand alone. Your Today answer and good days stay the same.',
+      ],
+    },
+    th: {
+      title: 'ดูวันจากดวงจันทร์แบบยุโรปโบราณ ในคำทำนายสั้นๆ',
+      notes: [
+        'ดูว่าตำราดวงจันทร์ของยุโรปยุคกลางพูดถึงวันเกิดของคุณว่าอย่างไร และคนลิทัวเนียกับลัตเวียพูดถึงคนที่เกิดข้างขึ้นข้างแรมไว้แบบไหน',
+        'มีของวันนี้อีก 3 เรื่อง ไม่ต้องใส่วันเกิด คือตำราดวงจันทร์พร้อมเรื่องฝันเมื่อคืน วันดีจากบทกวีกรีกโบราณ และวันที่ปฏิทินยุโรปยุคกลางถือว่าไม่ค่อยดี',
+        'ดูแยกเป็นเรื่องๆ คำตอบหน้าวันนี้และการหาฤกษ์ยังเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Indian readings that are more about you',
+      notes: [
+        'The first line now says what this stretch of your life is about and until when, and the reading lists the next three stretches with their months.',
+        'Saturn’s seven and a half slower years now say how heavy they are by your own chart, and when you get a rest from them.',
+        'Your special strengths say how rare they are and which years they show most.',
+        'If being born five minutes earlier or later would change your chart, the reading tells you.',
+        'Some Indian months in Year ahead may be marked better or worse than before, because your own chart now counts.',
+      ],
+    },
+    th: {
+      title: 'คำทำนายดวงอินเดียที่เป็นเรื่องของคุณมากขึ้น',
+      notes: [
+        'บรรทัดแรกบอกว่าช่วงนี้เป็นเรื่องอะไรและถึงเมื่อไร และมีสามช่วงถัดไปพร้อมเดือนที่เริ่ม',
+        'ช่วงเจ็ดปีครึ่งของดาวเสาร์บอกว่าหนักหรือเบาในดวงคุณ และได้พักช่วงไหน',
+        'จุดเด่นในดวงบอกว่ามีคนเหมือนคุณมากแค่ไหน และเห็นผลชัดที่สุดปีไหน',
+        'ถ้าเวลาเกิดเร็วหรือช้าไป 5 นาทีแล้วดวงเปลี่ยน แอปจะบอกให้รู้',
+        'ดวง 12 เดือนแบบอินเดียบางเดือนอาจดีขึ้นหรือต้องระวังกว่าเดิม เพราะตอนนี้ดูจากดวงของคุณเองด้วย',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Follow a people’s customs without its fortune telling',
+      notes: [
+        'Under “What to see”, open “Customs only” and tick a people, such as Japanese. Its festivals, charms and signs join your pages, and its festivals come to your reminders too. Your readings stay the same.',
+        'What comes from other parts of the world now waits in one closed line at the end of a list. Tap it to look.',
+      ],
+    },
+    th: {
+      title: 'ดูความเชื่อของชาติอื่นได้ โดยไม่ต้องดูดวงแบบนั้น',
+      notes: [
+        'เปิด “เฉพาะความเชื่อและเทศกาล” ใน “ดูดวงแบบไหน” แล้วเลือกชาติที่สนใจ เช่น ญี่ปุ่น จะเห็นเทศกาล เครื่องราง และลางบอกเหตุของชาตินั้นเพิ่ม เทศกาลจะขึ้นในการเตือนด้วย ส่วนคำทำนายเหมือนเดิม',
+        'ความเชื่อจากที่อื่นในโลกพับไว้ท้ายรายการ กดเปิดดูได้',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'More from Japan: lucky days, a lucky direction and couples',
       notes: [
         'The Calendar lists the next lucky days in Japan for a new wallet, a lottery ticket or opening a shop. Choose Japan’s dates to see it.',

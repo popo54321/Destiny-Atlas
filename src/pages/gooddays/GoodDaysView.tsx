@@ -21,7 +21,7 @@ import { findDays, rankDays, type DayResult } from '../../calendar/gooddays/find
 import { ART_ORDER, type DayCtx } from '../../calendar/gooddays/types.ts'
 import { useThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { RegionFold } from '../../shared/thaiRegion/RegionChoice.tsx'
-import { ISAN_PURPOSES } from '../../arts/thaiRules.ts'
+import { REGION_PURPOSES } from '../../arts/thaiRules.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { TraditionPicker } from '../../shared/agree/AgreeBlock.tsx'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
@@ -316,8 +316,8 @@ function GoodDays() {
           {shareCard && <SharePicture name="holy-moo-good-days" card={() => shareCard} people={useChart && who ? [cardPerson(who.person, who.index, lang)] : []} />}
         </>
       )}
-      {arts.includes('thai') && ISAN_PURPOSES.includes(purpose.id) && <RegionFold lang={lang} />}
-      {WEDDING.has(purpose.id) && <WeddingCustoms arts={arts} lang={lang} />}
+      {arts.includes('thai') && REGION_PURPOSES.includes(purpose.id) && <RegionFold lang={lang} />}
+      {WEDDING.has(purpose.id) && <WeddingCustoms arts={arts} north={region === 'chiangmai'} lang={lang} />}
       <Fold main className="gd-every" title={w.everyDay} note={w.everyDayNote} openTitle={w.hideEveryDay}>
         {!wide && <ArtMethods arts={arts} lang={lang} />}
         <PurposeNote purpose={purpose} lang={lang} arts={arts} />

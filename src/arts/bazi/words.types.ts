@@ -2,7 +2,8 @@
 // from here, so the English and Thai files no longer import each other.
 import type { Branch, Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
 import type { OwnPattern, PatternKey } from './pattern.ts'
-import type { StrengthLabel, Structure } from './strength.ts'
+import type { HelpResult, OtherWay } from './helping.ts'
+import type { StrengthCase, StrengthLabel, Structure } from './strength.ts'
 import type { PillarKey } from './pillars.ts'
 import type { Verdict } from './flow.ts'
 
@@ -18,12 +19,8 @@ export interface MoneyRank {
 /** How much of the partner star a chart has: none, a trace, a fair share (which can cost the person) or a lot. */
 export type LoveStep = 'none' | 'faint' | 'costs' | 'steady' | 'strong'
 
-/** Why the Day Master gets its useful elements: which case of the rule applied. */
-type StrengthCase =
-  | { kind: 'resource'; resource: Element; wealth: Element; output: Element; influence: Element }
-  | { kind: 'companion'; dmEl: Element; influence: Element; output: Element; wealth: Element }
-  | { kind: 'wealthDrain'; wealth: Element; dmEl: Element; resource: Element }
-  | { kind: 'drain'; drain: Element; resource: Element; dmEl: Element }
+/** Which of two ways to read a chart the app picked; a pair of stems may also turn into an element (化). */
+export type WayPicked = 'weak' | 'strong' | 'follow' | 'self' | { turnsInto: Element }
 
 /** Where a year stands against the 立春 now coming: running until it, or starting on it (a day in February). */
 export interface YearTurn {
@@ -37,13 +34,21 @@ export interface StrengthFacts {
   seasonEl: Element
   state: SeasonState
   supports: boolean
-  /** The score is near even, so the season decided. */
-  close: boolean
+  /** What settled strong or weak. */
+  settledBy: HelpResult['settledBy']
+  strong: boolean
+  /** The Day Master's roots: where they are and what they weigh. */
+  roots: HelpResult['roots']
   /** The stems the climate table 窮通寶鑑 names for the day stem and birth month, in order. */
   climate: { stem: Stem; element: Element }[]
+  /** What the cold of winter or the heat of summer did to the answer. */
+  season?: HelpResult['climate']
   why: StrengthCase
-  /** Very strong or very weak: some schools read a Follow chart. */
-  extreme: boolean
+  /** Whether the chart follows its strongest side, and the second way to read it, if there is one. */
+  chart: HelpResult['chart']
+  favourable: Element[]
+  unfavourable: Element[]
+  other?: OtherWay
 }
 
 export type PatternFacts =
@@ -145,8 +150,12 @@ export interface BaziWords {
     plain1: (side: 'strong' | 'weak' | 'even', seasonSupports: boolean) => string
     plain2: (fav: Element[], unfav: Element) => string
     plain3: (side: 'strong' | 'weak' | 'even', missing: Element[]) => string
+    /** In place of plain2 when the cold of winter or the heat of summer decided. */
+    plainSeason: (o: { season: 'cold' | 'hot'; own: Element; help: Element; then?: Element; gentle: boolean; unfav: Element }) => string
+    /** In place of plain1 for a chart that follows its strongest side, or its own strength. */
+    plainFollow: Record<'follow' | 'self', string>
     /** A chart almost all on one side can be read the opposite way (從格): say so, with the other way's elements. */
-    plainTwoWays: (side: 'strong' | 'weak', other: Element[]) => string
+    plainTwoWays: (picked: WayPicked, other: Element[]) => string
   }
   pattern: {
     title: string
@@ -256,6 +265,12 @@ export interface BaziWords {
     /** `turns` is given in January, before the solar year turns: the day the running year ends and the next begins. */
     label: (y: number, turns?: YearTurn) => string
     plain: (o: { y: number; turns?: YearTurn; verdict: Verdict; themes: string; tip: string }) => string
+    /** In place of the tip: the year clashes with its ten years, or repeats them. */
+    turns: string
+    repeats: string
+    /** The first good year after the three, however far off. */
+    nextGood: (y: number) => string
+    weighed: string
   }
   advice: {
     title: string

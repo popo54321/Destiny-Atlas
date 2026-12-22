@@ -22,6 +22,9 @@ export interface VedicViewWords {
   southNote: string
   legend: string
   details: string
+  /** The marriage and career charts five minutes earlier or later. */
+  nearChart: (chart: string, earlier: string, later: string) => string
+  nearCheck: string
   method: (ayanamsa: string) => string
   d9Line: string
   col: { planet: Labelled; house: Labelled; strength: Labelled; star: Labelled }
@@ -41,7 +44,8 @@ export interface VedicViewWords {
   yearsLeft: (years: number) => string
   extrasTitle: Labelled
   noYoga: string
-  yogaLead: string
+  /** The fold that holds the patterns something else softens. */
+  softer: string
   doshaStatus: Record<DoshaStatus, string>
   saturnTitle: Labelled
   saturnNow: string
@@ -68,6 +72,9 @@ const EN: VedicViewWords = {
   legend:
     'Su Sun, Mo Moon, Ma Mars, Me Mercury, Ju Jupiter, Ve Venus, Sa Saturn, Ra Rahu, Ke Ketu. ᴿ means the planet seems to move backwards (retrograde), ᶜ that it is hidden by the Sun (combust). Green is strong, red at its weakest. The marriage chart shows marriage and inner strength; the career chart shows your work.',
   details: 'Details for Indian astrology readers',
+  nearChart: (chart, earlier, later) =>
+    `${chart}: it would start from ${[earlier && `${earlier} if you were born five minutes earlier`, later && `${later} if ${earlier ? '' : 'you were born '}five minutes later`].filter(Boolean).join(', or from ')}.`,
+  nearCheck: 'Check the time on your birth certificate before you rely on this part.',
   method: (a) =>
     `Worked out the way most Indian astrologers and apps do by default: signs measured against the fixed stars (sidereal zodiac, Lahiri or Chitrapaksha ayanamsa ${a}), one whole sign for each part of life (whole-sign houses), and the average path of Rahu and Ketu (mean nodes).`,
   d9Line: 'Signs in the marriage chart (navamsa D9):',
@@ -108,12 +115,12 @@ const EN: VedicViewWords = {
   },
   chaptersNote: (lord, years) =>
     `Each chapter of life is ruled by a planet. You were born partway through the ${lord} chapter, with about ${years} left of it. Tap a chapter to see the shorter ones inside it (antardashas).`,
-  extrasTitle: ['Special strengths and warning signs', 'योग yogas and दोष doshas'],
-  noYoga: 'No special strength is fully formed in your chart.',
-  yogaLead: 'brings',
-  doshaStatus: { present: 'present', cancelled: 'there, but cancelled by other parts of your chart', partial: 'only partly there, so not counted', absent: 'not present' },
-  saturnTitle: ['Saturn’s testing years', 'साढ़े साती, Sade Sati'],
-  saturnNow: 'You are in Saturn’s testing years now.',
+  extrasTitle: ['Special strengths and patterns to check', 'योग yogas and दोष doshas'],
+  noYoga: 'No special strength stands out on its own in your chart.',
+  softer: 'Softened by something else in your chart',
+  doshaStatus: { present: 'present', cancelled: 'there, but cancelled by other parts of your chart', absent: 'not present' },
+  saturnTitle: ['Saturn’s slower years', 'साढ़े साती, Sade Sati'],
+  saturnNow: 'You are in Saturn’s slower years now.',
   saturnNot: (sign, nth) => `Not now. Saturn is in ${sign}, the ${nth} sign from your Moon.`,
   saturnIn: (sign) => `Saturn is in ${sign}.`,
 }
@@ -136,6 +143,8 @@ const TH: VedicViewWords = {
   legend:
     'ชื่อดาวใช้ตัวย่อ อา อาทิตย์ จ จันทร์ อ อังคาร พ พุธ พฤ พฤหัสบดี ศ ศุกร์ ส เสาร์ รา ราหู เก เกตุ สีเขียวคือดวงดีในเรื่องนั้น สีแดงคือต้องระวัง ᴿ คือดาวที่ดูเหมือนเดินถอยหลัง (พักร์) ᶜ คือดาวที่อยู่ใกล้ดวงอาทิตย์จนมองไม่เห็น (อัสตังคต) ผังเรื่องคู่ดูเรื่องแต่งงาน ผังการงานดูเรื่องอาชีพ',
   details: 'รายละเอียดสำหรับคนที่ดูดวงอินเดียเป็น',
+  nearChart: (chart, earlier, later) => `${chart}จะเริ่มที่${[earlier && `${earlier} ถ้าเกิดเร็วขึ้น 5 นาที`, later && `${later} ถ้าเกิดช้าลง 5 นาที`].filter(Boolean).join(' หรือที่')}`,
+  nearCheck: 'ถ้ามีใบเกิด ลองเช็กเวลาก่อนอ่านส่วนนี้',
   method: (a) =>
     `คำนวณแบบที่โหรและโปรแกรมของอินเดียส่วนใหญ่ใช้กัน คือวัดราศีเทียบกับดาวฤกษ์ (จักรราศีนิรายนะ อยนางศ์ลาหิรีหรือจิตรปักษ์ ${a}) นับหนึ่งราศีเป็นหนึ่งภพ และใช้ราหูเกตุแบบเฉลี่ย`,
   d9Line: 'ราศีในผังเรื่องคู่ (นวางศ์ D9):',
@@ -172,10 +181,10 @@ const TH: VedicViewWords = {
   chaptersTitle: ['ช่วงต่างๆ ของชีวิต', 'विंशोत्तरी दशा วิมโศตตรีทศา'],
   yearsLeft: (y) => (y < 1 ? `${Math.max(1, Math.round(y * 12))} เดือน` : `${Math.round(y)} ปี`),
   chaptersNote: (lord, years) => `แต่ละช่วงของชีวิตมีดาวประจำ คุณเกิดระหว่างช่วงของ${lord} ซึ่งเหลืออีกราว ${years} กดที่แต่ละช่วงเพื่อดูช่วงย่อยข้างใน (อันตรทศา)`,
-  extrasTitle: ['จุดเด่นพิเศษและข้อที่ต้องระวัง', 'योग โยค และ दोष โทษ'],
-  noYoga: 'ในดวงไม่มีจุดเด่นพิเศษที่ครบเงื่อนไข',
-  yogaLead: 'ช่วยเรื่อง',
-  doshaStatus: { present: 'มี', cancelled: 'มี แต่อย่างอื่นในดวงหักล้างไปแล้ว', partial: 'มีแค่บางส่วน จึงไม่นับ', absent: 'ไม่มี' },
+  extrasTitle: ['จุดเด่นพิเศษและเรื่องที่หมอดูมักเช็ก', 'योग โยค และ दोष โทษ'],
+  noYoga: 'ในดวงไม่มีจุดเด่นข้อไหนที่เด่นชัดด้วยตัวเอง',
+  softer: 'ข้อที่มีเรื่องอื่นในดวงทำให้เบาลง',
+  doshaStatus: { present: 'มี', cancelled: 'มี แต่อย่างอื่นในดวงหักล้างไปแล้ว', absent: 'ไม่มี' },
   saturnTitle: ['ช่วงเจ็ดปีครึ่งของดาวเสาร์', 'साढ़े साती สาเฑสาตี'],
   saturnNow: 'ตอนนี้คุณอยู่ในช่วงเจ็ดปีครึ่งของดาวเสาร์',
   saturnNot: (sign, nth) => `ตอนนี้ไม่ได้อยู่ในช่วงนี้ ดาวเสาร์อยู่${sign} ราศีที่ ${nth} นับจากดาวจันทร์ของคุณ`,

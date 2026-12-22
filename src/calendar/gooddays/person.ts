@@ -1,7 +1,7 @@
 // The person the Good days finder reads for: every art's own view of one birth chart.
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { SimplePillar } from '../../arts/bazi/pillars.ts'
-import type { StrengthResult } from '../../arts/bazi/strength.ts'
+import type { HelpResult } from '../../arts/bazi/helping.ts'
 import type { Branch } from '../../core/ganzhi/index.ts'
 import { thaiChart, type DayPlanet } from '../../arts/thai/thai.ts'
 import { westernFromChart, type WesternChart } from '../../arts/western/western.ts'
@@ -20,7 +20,7 @@ export interface GdPerson {
   timeKnown: boolean
   birth: YMD
   pillars: SimplePillar[]
-  strength: StrengthResult
+  strength: HelpResult
   dayBranch: Branch
   /** Day branch as Korean Saju counts it, which can differ when its time choices differ from Bazi's. */
   sajuDayBranch: Branch
@@ -47,7 +47,7 @@ export function gdPerson(chart: ChartResult, name = 'you'): GdPerson {
     timeKnown: !!input.time,
     birth: input.date,
     pillars,
-    strength: chart.analysis.strength,
+    strength: chart.analysis.help,
     dayBranch: pillars.find((p) => p.key === 'day')!.branch,
     sajuDayBranch: chartForArt(chart, 'saju').pillars.find((p) => p.key === 'day')!.branch,
     yearBranch: pillars.find((p) => p.key === 'year')!.branch,

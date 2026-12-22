@@ -103,7 +103,7 @@ describe('the Maya day', () => {
     vi.setSystemTime(new Date('2027-03-09T05:00:00Z'))
     show('all')
     await open('read-maya')
-    const text = await open('read-maya details')
+    const text = await open('read-maya .maya-details')
     expect(text).toContain('Today is 8 B’atz’, when a new round of 260 days begins. The one after it begins on Wednesday 24 November 2027.')
     expect(text).toContain('18 January 2025 is 8 B’atz’')
     expect(text).not.toContain('2012')

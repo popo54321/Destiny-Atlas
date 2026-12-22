@@ -18,11 +18,11 @@
           "value": "Growth and learning (Jupiter). Its opening part runs until 19 Apr 2027"
         },
         {
-          "label": "Slow, testing years to pace yourself (Sade Sati)",
+          "label": "Slower years to pace yourself (Sade Sati)",
           "value": "Not now; next from June 2027 to July 2034"
         }
       ],
-      "headline": "You come across as steady and patient, with a calm, loyal heart, and right now life is about growth and learning.",
+      "headline": "Until April 2027 your focus is growth and learning, around daily work, as a long chapter about the same thing opens. You come across as steady and patient, with a calm, loyal heart.",
       "id": "vedic",
       "name": "Indian astrology",
       "native": "ज्योतिष"
@@ -65,7 +65,7 @@
           "value": "ตอนนี้ไม่ใช่ รอบหน้า มิ.ย. 2570 ถึง ก.ค. 2577"
         }
       ],
-      "headline": "คนอื่นมองว่าคุณหนักแน่นและอดทน แต่จริงๆ แล้วคุณใจเย็นและซื่อสัตย์ ช่วงนี้เรื่องสำคัญคือความเจริญและการเรียนรู้",
+      "headline": "ช่วงนี้ถึงเมษายน 2570 เรื่องสำคัญคือความเจริญและการเรียนรู้ โดยเฉพาะเรื่องงานประจำวัน และเพิ่งเริ่มช่วงยาวของเรื่องนี้ คนอื่นมองว่าคุณหนักแน่นและอดทน แต่จริงๆ แล้วคุณใจเย็นและซื่อสัตย์",
       "id": "vedic",
       "name": "โหราศาสตร์อินเดีย",
       "native": "ज्योतिष"
@@ -104,11 +104,11 @@
           "value": "Stepping up and being seen (Sun); until 6 Mar 2027, also love and enjoying life (Venus)"
         },
         {
-          "label": "Slow, testing years to pace yourself (Sade Sati)",
+          "label": "Slower years to pace yourself (Sade Sati)",
           "value": "Now, until 17 Apr 2030"
         }
       ],
-      "headline": "You come across as caring and protective, with a dreamy, sensitive heart, and right now life is about stepping up and being seen.",
+      "headline": "Until March 2027 your focus is love and enjoying life, around creative projects, inside a longer chapter of stepping up and being seen. You come across as caring and protective, with a dreamy, sensitive heart.",
       "id": "vedic",
       "name": "Indian astrology",
       "native": "ज्योतिष"
@@ -151,7 +151,7 @@
           "value": "ตอนนี้อยู่ในช่วงนี้ ถึง 17 เม.ย. 2573"
         }
       ],
-      "headline": "คนอื่นมองว่าคุณห่วงใยและคอยปกป้อง แต่จริงๆ แล้วคุณช่างฝันและอ่อนไหว ช่วงนี้เรื่องสำคัญคือตำแหน่งและชื่อเสียง",
+      "headline": "ช่วงนี้ถึงมีนาคม 2570 เรื่องสำคัญคือความรักและความสุขในชีวิต โดยเฉพาะเรื่องงานสร้างสรรค์ ส่วนเรื่องหลักของช่วงยาวคือตำแหน่งและชื่อเสียง คนอื่นมองว่าคุณห่วงใยและคอยปกป้อง แต่จริงๆ แล้วคุณช่างฝันและอ่อนไหว",
       "id": "vedic",
       "name": "โหราศาสตร์อินเดีย",
       "native": "ज्योतिष"
@@ -190,11 +190,11 @@
           "value": "Stepping up and being seen (Sun); until 26 Feb 2027, also hard work that lasts (Saturn)"
         },
         {
-          "label": "Slow, testing years to pace yourself (Sade Sati)",
+          "label": "Slower years to pace yourself (Sade Sati)",
           "value": "Not now; next from December 2043 to February 2052"
         }
       ],
-      "headline": "At heart you’re hopeful and frank, and right now life is about stepping up and being seen.",
+      "headline": "Until February 2027 your focus is hard work that lasts, inside a longer chapter of stepping up and being seen. At heart you’re hopeful and frank.",
       "id": "vedic",
       "name": "Indian astrology",
       "native": "ज्योतिष"
@@ -232,7 +232,7 @@
           "value": "ตอนนี้ไม่ใช่ รอบหน้า ธ.ค. 2586 ถึง ก.พ. 2595"
         }
       ],
-      "headline": "คุณเป็นคนมีความหวังและพูดตรง ช่วงนี้เรื่องสำคัญคือตำแหน่งและชื่อเสียง",
+      "headline": "ช่วงนี้ถึงกุมภาพันธ์ 2570 เรื่องสำคัญคืองานหนักและความอดทน ส่วนเรื่องหลักของช่วงยาวคือตำแหน่งและชื่อเสียง คุณเป็นคนมีความหวังและพูดตรง",
       "id": "vedic",
       "name": "โหราศาสตร์อินเดีย",
       "native": "ज्योतिष"

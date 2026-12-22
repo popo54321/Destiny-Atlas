@@ -62,22 +62,28 @@ describe('the Short readings page', () => {
     nid()
     setLens(lens)
     show()
-    expect(folds().map((f) => f.querySelector('.fold-title')?.textContent)).toEqual(['Thai seven numbers', 'Your Maya day', 'Korea’s New Year fortune book'])
-    expect(headings()).toEqual(['Your birth', 'Your year'])
+    // Every small art, in the order of the page: birth, today, then the year.
+    expect(folds().map((f) => f.querySelector('.fold-title')?.textContent)).toEqual([
+      'Thai seven numbers', 'Maya day count (Cholq’ij)', 'The medieval moon book', 'The Moon when you were born',
+      'Today in the medieval moon book', 'Good days in an old Greek poem', 'Medieval Europe’s unlucky dates', 'Today in the Maya day count',
+      'Korea’s New Year fortune book', 'The Maya year, the same for everyone',
+    ])
+    expect(folds()).toHaveLength(SMALL_ARTS.length)
+    expect(headings()).toEqual(['Your birth', 'Today', 'Your year'])
   })
   it('says whose art each is before the reading', async () => {
     nid()
     show()
     expect(await open(0)).toMatch(/Thai tradition\. Uses your birth date\..*What helps you/)
     expect(await open(1)).toMatch(/Maya tradition\. Uses your birth date\..*Your day: the bird/)
-    expect(await open(2)).toMatch(/Korean tradition\. Uses your birth date\..*Your verse for 2027/)
+    expect(await open(folds().findIndex((f) => f.textContent!.includes('Korea’s New Year fortune book')))).toMatch(/Korean tradition\. Uses your birth date\..*Your verse for 2027/)
   })
   it('reads in Thai', async () => {
     nid()
     setLang('th')
     show()
-    expect(headings()).toEqual(['ดูจากวันเกิด', 'ดูทั้งปี'])
-    expect(await open(1)).toMatch(/ที่มา: มายา · ดูจากวันเกิด.*วันของคุณ/)
+    expect(headings()).toEqual(['ดูจากวันเกิด', 'ดูของวันนี้', 'ดูทั้งปี'])
+    expect(await open(1)).toMatch(/ที่มา: ชาวมายา · ดูจากวันเกิด.*วันของคุณ/)
   })
   it('asks a newcomer for the birth date, and still names every reading', async () => {
     show()

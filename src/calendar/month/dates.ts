@@ -25,6 +25,7 @@ import { A } from '../../astro/ephemeris.ts'
 import { festivalDates } from '../../sections/festivals/dates.ts'
 import { SOLAR_TERM_TH } from '../words.th.ts'
 import { isanDay, ISAN_WORDS } from '../../arts/thai/isanDays.ts'
+import { northSaid } from '../../arts/thai/northernDays.ts'
 import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import { daysInMonth, isoOf, type YMD } from '../../core/time/index.ts'
 import { tr, type Lang } from '../../i18n/lang.ts'
@@ -61,9 +62,14 @@ export const DATE_CULTURES: readonly CultureId[] = ['chinese', 'japanese', 'kore
 
 /** The Chinese month names lunar-typescript gives, by number. */
 
-/** The Isan day under the Thai date, for people who chose Isan (ROADMAP J66). */
-function isanSaid(date: YMD, lang: Lang): Said[] {
-  const day = getThaiRegion() === 'isan' ? isanDay(date) : null
+/** The region's own day under the Thai date, for people who chose one (ROADMAP J66 and J57). */
+function regionSaid(date: YMD, lang: Lang): Said[] {
+  const region = getThaiRegion()
+  if (region === 'chiangmai') {
+    const said = northSaid(date, lang)
+    return said ? [said] : []
+  }
+  const day = region === 'isan' ? isanDay(date) : null
   return day ? [{ text: ISAN_WORDS[lang].day[day], term: ISAN_WORDS[lang].term[day] }] : []
 }
 
@@ -80,7 +86,7 @@ function thai(year: number, month: number, lang: Lang): TradDay[] {
       full: { text: w.thaiFull(waxing, l.day, l.month, l.secondEighth, l.label), term: lang === 'th' ? undefined : l.label },
       mark: l.holyDay ? 'key' : undefined,
       label: l.holyDay ? w.holyDay : undefined,
-      notes: [...(l.holyDay ? [{ text: w.holyNote, term: lang === 'th' ? undefined : 'วันพระ' }] : []), ...isanSaid(d.date, lang)],
+      notes: [...(l.holyDay ? [{ text: w.holyNote, term: lang === 'th' ? undefined : 'วันพระ' }] : []), ...regionSaid(d.date, lang)],
     }
   })
 }

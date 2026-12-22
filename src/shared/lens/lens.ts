@@ -13,8 +13,9 @@ import { KEYS } from '../../core/store/keys.ts'
 import { readJson, writeJson } from '../../core/store/storage.ts'
 import { getLang, type Lang } from '../../i18n/lang.ts'
 import { FAMILIES, GROUPS, familyInfo, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
+import { getFollowed } from './customs.ts'
 import { answerNewArts } from './newArts.ts'
-import { OLD_FAMILIES, ORIGINS, type RegionId } from '../../systems/regions.ts'
+import { OLD_FAMILIES, ORIGINS, type OriginId, type RegionId } from '../../systems/regions.ts'
 
 /**
  * One part of a mix: a whole culture, or one art of a culture that has several. The arts carry
@@ -127,6 +128,15 @@ export function lensCultures(lens: Lens): CultureId[] {
   if (kind === 'mix') return [...new Set(mixParts(lens).map(partCulture))]
   if (kind === 'culture') return [id as CultureId]
   return [groupOfArt(id as ArtId)]
+}
+
+/**
+ * Whose festivals, charms, signs and places a person sees: the cultures of the choice, then the peoples
+ * whose customs they follow without the fortune art (J100). Only the look-things-up topics, the
+ * festival lines and the reminders ask this; a reading asks lensCultures or lensArts.
+ */
+export function shownOrigins(lens: Lens = getLensState().lens): OriginId[] {
+  return [...new Set<OriginId>([...lensCultures(lens), ...getFollowed()])]
 }
 
 /** The arts a choice holds, in the culture-by-culture order. */
@@ -298,26 +308,32 @@ export function useLens(): LensView {
 }
 
 /**
- * A page's own culture filter: one culture, "mine" (every culture in the choice of what to see,
- * when it holds several), or null for everything.
+ * A page's own culture filter: one culture, "mine" (every culture in the choice of what to see
+ * and every people followed for their customs, when there are several), or null for everything.
  */
 export type CultureFilter<T extends string> = T | 'mine' | null
 
 /**
- * Where a page's own culture filter starts: the cultures of the choice that the page has. One is
- * chosen outright; several start as "mine"; none, or all of them, is no filter. The page's "Show
- * all" still clears it.
+ * Where a page's own culture filter starts: the cultures of the choice that the page has, and the
+ * peoples followed for their customs. One is chosen outright; several start as "mine"; none of the choice's
+ * own, or all of them, is no filter. The page's "Show all" still clears it.
  */
 export function startFilter<T extends string>(options: readonly T[], lens: Lens = getLensState().lens): CultureFilter<T> {
-  const mine = isWide(lens) ? [] : options.filter((o) => (lensCultures(lens) as readonly string[]).includes(o))
+  if (isWide(lens)) return null
+  const cultures: readonly string[] = lensCultures(lens)
+  const direct = options.filter((o) => cultures.includes(o))
+  // A page with nothing Western itself can still have something Latvian, which Western shows too.
+  const own = direct.length ? direct : options.filter((o) => ORIGINS[o as string as OriginId]?.withCultures.some((c) => cultures.includes(c)))
+  if (!own.length) return null
+  const mine = options.filter((o) => own.includes(o) || (getFollowed() as readonly string[]).includes(o))
   if (mine.length === 1) return mine[0]
-  // Only a culture can be chosen, so with all of those in the choice there is nothing to narrow.
-  return mine.length && mine.length < options.filter(isCulture).length ? 'mine' : null
+  // With every culture of the page in the choice there is nothing to narrow.
+  return direct.length && mine.filter(isCulture).length === options.filter(isCulture).length ? null : 'mine'
 }
 
-/** Whether something held by these cultures passes a page's culture filter. */
+/** Whether something held by these peoples passes a page's culture filter. */
 export function inFilter(filter: CultureFilter<string>, of: string | readonly string[], lens: Lens = getLensState().lens): boolean {
   if (!filter) return true
   const held = typeof of === 'string' ? [of] : of
-  return filter === 'mine' ? held.some((c) => (lensCultures(lens) as readonly string[]).includes(c)) : held.includes(filter)
+  return filter === 'mine' ? held.some((c) => (shownOrigins(lens) as readonly string[]).includes(c)) : held.includes(filter)
 }

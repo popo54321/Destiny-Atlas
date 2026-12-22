@@ -33,7 +33,8 @@ export interface TimeSlot {
  * it (ROADMAP J66). The pages draw it as a plain line. Any art may add a kind of its own.
  */
 export interface DayNote {
-  kind: 'setout' | 'isan'
+  /** 'cremation' belongs to the Good days page alone: Today and calendar files leave it out (ROADMAP J57). */
+  kind: 'setout' | 'isan' | 'north' | 'cremation'
   /** The line itself, the same for everyone. */
   text: string
   /** One more sentence that depends on the person. */

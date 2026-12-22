@@ -1,4 +1,6 @@
 import { tr, pick } from '../i18n/lang.ts'
+import type { ChartResult } from '../chart/engine/chart.ts'
+import HelpChangeNote from '../arts/bazi/HelpChangeNote.tsx'
 import type { ArtLuck } from './lucky.ts'
 import './lucky.css'
 import { LUCK_VIEW_WORDS as W } from './viewWords.ts'
@@ -48,10 +50,11 @@ function LuckCard({ luck, ask }: { luck: ArtLuck; ask?: boolean }) {
   )
 }
 
-/** `ask` puts an "Ask AI" on each art’s card. */
-export function LuckList({ list, ask }: { list: ArtLuck[]; ask?: boolean }) {
+/** `ask` puts an "Ask AI" on each art’s card. With `chart`, anyone whose Chinese colours changed is told why, once. */
+export function LuckList({ list, ask, chart }: { list: ArtLuck[]; ask?: boolean; chart?: ChartResult }) {
   return (
     <>
+      {chart && list.some((l) => l.art === 'bazi') && <HelpChangeNote chart={chart} />}
       {list.map((l) => (
         <LuckCard key={l.art + l.title.en} luck={l} ask={ask} />
       ))}

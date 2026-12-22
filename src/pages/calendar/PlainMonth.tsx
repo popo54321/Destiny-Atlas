@@ -11,6 +11,8 @@ import { ART_BASE } from '../../arts/base.ts'
 import { LuckyDays } from '../../arts/japaneseDays.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
+import { useFollowed } from '../../shared/lens/customs.ts'
+import { useTold } from '../../sections/festivals/useTold.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { officerTone } from '../../calendar/plainDay.ts'
 import { bestDays, monthPlan, type PlanDay } from '../../planner/month.ts'
@@ -71,10 +73,13 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const views = who?.views ?? null
   // The Chinese almanac's day words and clashes, only when Bazi is in the choice (J16).
   const chinese = lens.has('bazi')
+  // The peoples followed for their customs bring their festivals, once their file is here (J100).
+  const followed = useFollowed()
+  const { festivals } = useTold()
   const plan = useMemo(() => (views && chinese ? monthPlan(ym.year, ym.month, views) : []), [views, chinese, ym.year, ym.month])
   const best = useMemo(() => bestDays(plan, (o) => officerTone(o) !== 'bad'), [plan])
   const trad = useMemo(() => tradMonth(culture, ym.year, ym.month, lang), [culture, ym.year, ym.month, lang])
-  const fests = useMemo(() => monthFestivals(ym.year, ym.month, festivalCultures(culture, cultures)), [culture, cultures, ym.year, ym.month])
+  const fests = useMemo(() => monthFestivals(ym.year, ym.month, festivalCultures(culture, [...cultures, ...followed]), festivals), [culture, cultures, followed, festivals, ym.year, ym.month])
   const key = gridKey(culture, trad, lang)
   const now = thisMonth()
   const years = Array.from({ length: 11 }, (_, k) => now.year - 1 + k)

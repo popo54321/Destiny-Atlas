@@ -1,9 +1,13 @@
 // Plain-English mode for the Vedic reading: everyday words for someone who has
 // never heard of Indian astrology. Built from the same chart values as the
 // detailed text, so the verdicts agree. No Sanskrit terms, no art jargon.
-import { GRAHAS, aspects, SIGN_LORD, WEEKDAY_EN, g, houseFrom, karanaName, lordOfHouse, type Graha, type VedicChart } from './vedic.ts'
+import { EXALT, GRAHAS, aspects, SIGN_LORD, WEEKDAY_EN, g, houseFrom, housesRuled, karanaName, lordOfHouse, type Graha, type VedicChart } from './vedic.ts'
+import { borders, clockTwice } from './border.ts'
+import { chapterFor, familyOf, hasTime, headlineYogas, oneIn, shareOf } from './rarity.ts'
+import { easiestPart, meetsSadeSati, nextStretches, saturnFacts } from './saturn.ts'
 import type { VedicExtras } from './reading.types.ts'
-import type { VedicWords } from './words.types.ts'
+import type { PatternSay, VedicWords } from './words.types.ts'
+import type { Yoga } from './yogas.types.ts'
 
 type Strength = 'strong' | 'weak' | 'mixed'
 type StrengthFn = (c: VedicChart, p: Graha) => Strength
@@ -118,6 +122,15 @@ export function monthYear(ms: number, timeZone: string): string {
   return new Intl.DateTimeFormat('en-GB', { timeZone, month: 'long', year: 'numeric' }).format(new Date(ms))
 }
 
+/** How a planet does in a sign on its own: exalted, in its own sign, plain, or at its weakest. */
+const rankIn = (p: Graha, sign: number) => (EXALT[p]?.sign === sign ? 2 : SIGN_LORD[sign] === p ? 1 : EXALT[p]!.sign === (sign + 6) % 12 ? -1 : 0)
+/** Whether Venus is stronger or clearly weaker in the marriage chart than in the main one. */
+function venusInD9(c: VedicChart): 'better' | 'worse' | null {
+  const v = g(c, 'Venus')
+  const [main, d9] = [rankIn('Venus', v.sign), rankIn('Venus', v.d9)]
+  return d9 > main ? 'better' : d9 === -1 && main > -1 ? 'worse' : null
+}
+
 const civilWeekday = (ms: number, timeZone: string) => WEEKDAY_EN.indexOf(new Intl.DateTimeFormat('en-GB', { timeZone, weekday: 'long' }).format(new Date(ms)))
 
 /** Everyday text for every section the Vedic reading can produce, keyed by section id, in the language of the word set. */
@@ -132,18 +145,25 @@ export function vedicPlain(c: VedicChart, ex: VedicExtras, opts: { gender?: 'mal
   const sun = g(c, 'Sun')
   const now = ex.now
   const S: Record<string, PlainPart> = {}
-  const curr = ex.phases.find((p) => p.start <= at && p.end > at)
+  const sat = saturnFacts(c, ex, at)
+  const { curr } = sat
+  const area = (h: number) => (c.lagnaKnown ? h : null)
+  const pattern = (y: Yoga): PatternSay => ({ id: y.id, oneIn: oneIn(shareOf(y, c.lagnaKnown).clear), chapter: chapterFor(c, y.planets, at), tz })
 
   // Headline
-  const headline = P.headline({ known: c.lagnaKnown, lagna: L, moonSign: moon.sign, now: now ? now.maha.lord : null })
+  const headline = P.headline({ known: c.lagnaKnown, lagna: L, moonSign: moon.sign, now: now ? { maha: now.maha.lord, antar: now.antar.lord, end: now.antar.end, area: area(g(c, now.antar.lord).house) } : null, tz })
 
   // 1. Overview
+  // A birth time close to a border is said here only for what the whole reading rests on; the
+  // marriage and career charts change every few minutes for nearly everyone, and say so themselves.
+  const near = borders(c).find((b) => b.part === 'rising' || b.part === 'star')
+  const twice = clockTwice(c)
   S.overview = {
     title: P.overview.title,
     plain: [
-      P.overview.intro,
       c.lagnaKnown ? P.overview.known({ lagna: L, moonSign: moon.sign }) : P.overview.unknown({ timeKnown: c.timeKnown, moonSign: moon.sign }),
       now ? P.overview.chapter(now.maha.lord, now.maha.end, tz) : '',
+      [near ? w.border.plain(near) : '', twice ? w.border.twice(twice) : '', near || twice ? w.border.check : ''].filter(Boolean).join(' '),
     ].filter(Boolean),
   }
 
@@ -152,11 +172,12 @@ export function vedicPlain(c: VedicChart, ex: VedicExtras, opts: { gender?: 'mal
   const inFirst = c.houses[0].occupants
   const jupSign = g(c, 'Jupiter').sign
   const jupiterGlance = jupSign !== L && aspects('Jupiter', jupSign, L)
+  const { helper } = ex
   S.lagna = {
     title: P.lagna.title(c.lagnaKnown),
     plain: [
       c.lagnaKnown ? w.signPlain[L].like : P.lagna.unknown(L),
-      P.lagna.lord(strength(c, lagnaLord), ll.house),
+      [P.lagna.lord(strength(c, lagnaLord), ll.house), helper ? P.lagna.helper({ p: helper.planet, houses: helper.houses, strong: helper.strong }) : ''].filter(Boolean).join(' '),
       inFirst.length ? P.lagna.touch(inFirst, jupiterGlance) : jupiterGlance ? P.lagna.protection : '',
     ].filter(Boolean),
   }
@@ -193,7 +214,7 @@ export function vedicPlain(c: VedicChart, ex: VedicExtras, opts: { gender?: 'mal
   const hard = scored.filter((x) => x.s <= -1).sort((a, b) => a.s - b.s || a.h - b.h).slice(0, 2)
   S.houses = {
     title: P.houses.title,
-    plain: [P.houses.intro(c.lagnaKnown), best.length ? P.houses.best(best.map((x) => x.h)) : P.houses.noBest, hard.length ? P.houses.hard(hard.map((x) => x.h)) : P.houses.noHard],
+    plain: [c.lagnaKnown ? '' : P.houses.fromMoon, best.length ? P.houses.best(best.map((x) => x.h)) : P.houses.noBest, hard.length ? P.houses.hard(hard.map((x) => x.h)) : P.houses.noHard].filter(Boolean),
   }
 
   // 7. Work and money
@@ -201,11 +222,12 @@ export function vedicPlain(c: VedicChart, ex: VedicExtras, opts: { gender?: 'mal
   const d10Lord = SIGN_LORD[c.lagna.d10]
   const careerPlanets = c.lagnaKnown ? [...new Set<Graha>([...c.houses[9].occupants, tenthLord, d10Lord])] : [tenthLord]
   const fields = [...new Set(careerPlanets.flatMap((p) => w.careerFields[p]))].slice(0, 6)
-  const dhana = ex.yogas.filter((y) => y.kind === 'dhana')
+  const wealth = ex.yogas.filter((y) => y.kind === 'dhana')
+  const dhana = wealth.find((y) => y.strong && hasTime(c, y)) ?? wealth.find((y) => hasTime(c, y)) ?? wealth[0]
   const eleventh = lordOfHouse(c, 11)
   S.work = {
     title: P.work.title,
-    plain: [P.work.fields(fields, strength(c, tenthLord)), dhana.length ? P.work.dhana(dhana.length) : P.work.noDhana, P.work.income(strength(c, eleventh))],
+    plain: [P.work.fields(fields, strength(c, tenthLord)), dhana ? P.work.dhana({ clear: dhana.strong && hasTime(c, dhana), chapter: chapterFor(c, dhana.planets, at), tz }) : P.work.noDhana, P.work.income(strength(c, eleventh))],
   }
 
   // 8. Love
@@ -214,8 +236,8 @@ export function vedicPlain(c: VedicChart, ex: VedicExtras, opts: { gender?: 'mal
   S.love = {
     title: P.love.title,
     plain: [
-      P.love.partner(c.houses[6].sign, strength(c, seventhLord)),
-      P.love.venus({ venus: strength(c, 'Venus'), combust: ven.combust, jupiter: opts.gender === 'female' ? strength(c, 'Jupiter') : null }),
+      P.love.partner(c.houses[6].sign, strength(c, seventhLord), area(g(c, seventhLord).house)),
+      P.love.venus({ venus: strength(c, 'Venus'), combust: ven.combust, jupiter: opts.gender === 'female' ? strength(c, 'Jupiter') : null, area: area(ven.house), again: g(c, seventhLord).house === ven.house, d9: venusInD9(c) }),
       P.love.kuja(ex.kuja.status),
     ],
   }
@@ -227,51 +249,49 @@ export function vedicPlain(c: VedicChart, ex: VedicExtras, opts: { gender?: 'mal
   const in68 = [...c.houses[5].occupants, ...c.houses[7].occupants]
   S.health = {
     title: P.health.title,
-    plain: [P.health.energy({ nWeak, nStrong, sign: L }), in68.length ? P.health.rest([...new Set(in68)]) : P.health.calm, P.health.doctor],
+    plain: [P.health.energy({ nWeak, nStrong, sign: L }), in68.length ? P.health.rest([...new Set(in68)]) : P.health.calm],
   }
 
   // 10. Special strengths
   const ys = ex.yogas
-  const meanings = [...new Set(ys.map((y) => P.yogas.meaning(y.id)))]
-  const weakYs = ys.filter((y) => !y.strong).length
+  const [top, second] = headlineYogas(c, ys)
+  const told = [top, second].filter(Boolean).map((y) => familyOf(y.id))
+  const rest = [top && ys.some((y) => !told.includes(familyOf(y.id))) ? P.yogas.moreInDetail : '', c.lagnaKnown ? '' : P.yogas.noTime].filter(Boolean).join(' ')
   S.yogas = {
     title: P.yogas.title,
-    plain: ys.length
-      ? [P.yogas.count(ys.length, meanings), weakYs === ys.length ? P.yogas.allWeak : weakYs ? P.yogas.someWeak : P.yogas.full, P.yogas.when(c.lagnaKnown)]
-      : [P.yogas.none, P.yogas.rest(c.lagnaKnown)],
+    plain: [top ? P.yogas.first(pattern(top)) : ys.length ? P.yogas.allSoft : P.yogas.none, second ? P.yogas.second(pattern(second)) : '', rest].filter(Boolean),
   }
 
   // 11. Warning signs
   const present = ex.doshas.filter((d) => d.status === 'present')
-  const cancelled = ex.doshas.filter((d) => d.status === 'cancelled' || d.status === 'partial')
+  const cancelled = ex.doshas.filter((d) => d.status === 'cancelled')
   S.doshas = {
     title: P.doshas.title,
-    plain: [present.length ? P.doshas.present(present.map((d) => d.id)) : P.doshas.none, cancelled.length ? P.doshas.cancelled(cancelled.map((d) => d.id)) : '', P.doshas.calm].filter(Boolean),
+    plain: [present.length ? P.doshas.present(present.map((d) => d.id)) : P.doshas.none(curr?.kind === 'sade-sati'), cancelled.length ? P.doshas.cancelled(cancelled.map((d) => d.id)) : ''].filter(Boolean),
   }
 
   // 12. Life chapters
   if (now) {
     const { maha, antar } = now
-    const mi = c.dasha.mahas.indexOf(maha)
-    const nextMaha = c.dasha.mahas[mi + 1]
+    const next = nextStretches(c, at, 3)
     const h = houseFrom(g(c, maha.lord).sign, g(c, antar.lord).sign)
     const tense = maha.lord === antar.lord ? null : [6, 8, 12].includes(h) ? true : [1, 5, 9, 4, 7, 10, 11].includes(h) ? false : null
     S.dasha = {
       title: P.dasha.title,
       plain: [
-        P.dasha.chapter({ lord: maha.lord, start: maha.start, end: maha.end, tz, strength: strength(c, maha.lord) }),
+        P.dasha.chapter({ lord: maha.lord, start: maha.start, end: maha.end, tz, strength: strength(c, maha.lord), rules: c.lagnaKnown ? housesRuled(c, maha.lord) : [], stands: area(g(c, maha.lord).house) }),
         maha.lord === antar.lord ? P.dasha.opening(maha.lord, antar.end, tz) : P.dasha.within({ lord: antar.lord, end: antar.end, tz, tense }),
-        nextMaha ? P.dasha.next(nextMaha.lord, nextMaha.start, tz) : '',
+        next.length ? P.dasha.next(next, tz) : '',
       ].filter(Boolean),
     }
   }
 
   // 13. Saturn's testing years
-  const nextSS = ex.phases.find((p) => p.kind === 'sade-sati' && p.start > at)
-  const part = curr?.parts.find((x) => x.start <= at && x.end > at)
+  const nextSS = curr?.kind === 'sade-sati' ? null : sat.next
+  const meets = meetsSadeSati(c, nextSS, at)
   S.sadesati = {
     title: P.sadesati.title(curr?.kind === 'sade-sati'),
-    plain: [P.sadesati.now({ kind: curr?.kind ?? null, end: curr?.end ?? 0, part: part?.house ?? null, tz }), nextSS ? P.sadesati.next(nextSS.start, tz) : '', P.sadesati.help].filter(Boolean),
+    plain: [P.sadesati.now({ kind: curr?.kind ?? null, end: curr?.end ?? 0, part: sat.part, tz }), curr ? P.sadesati.weight({ weight: sat.weight, rest: sat.rest, at, tz }) : '', nextSS ? [P.sadesati.next({ start: nextSS.start, end: nextSS.end, easiest: easiestPart(c), rest: sat.nextRest, tz }), meets ? P.sadesati.meets({ lord: meets.lord, start: meets.start, strength: strength(c, meets.lord), tz }) : ''].filter(Boolean).join(' ') : ''].filter(Boolean),
   }
 
   // 14. The day you were born
@@ -296,7 +316,7 @@ export function vedicPlain(c: VedicChart, ex: VedicExtras, opts: { gender?: 'mal
   for (const p of GRAHAS) if (strength(c, p) === 'weak') add(p)
   S.remedies = {
     title: P.remedies.title,
-    plain: [P.remedies.intro(picks), P.remedies.example(picks[0]), P.remedies.gems],
+    plain: [P.remedies.intro(picks), P.remedies.example(picks[0]), P.remedies.end],
   }
 
   return { headline, sections: S }

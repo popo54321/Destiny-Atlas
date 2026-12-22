@@ -41,6 +41,9 @@ export interface FormWords {
   /** Added when summer time was in force: how many minutes ahead the clocks were. */
   summerOff: (minutes: number) => string
   clockWithoutSummer: (clock: string, used: string) => string
+  /** Two charts for a birth on a border: the person has chosen one (arts/ziwei/Borders.tsx). */
+  ziweiArt: string
+  ziweiChosen: string
   koreanArt: string
   koreanTime: (clock: string, used: string) => string
   koreanHalfHour: string

@@ -5,13 +5,14 @@ import type { Element, Stem } from '../../core/ganzhi/index.ts'
 import { andList as list } from '../../core/text/index.ts'
 import { ELEMENT_PLAIN } from './plain.ts'
 import type { Verdict } from './flow.ts'
+import type { HelpResult } from './helping.ts'
 import type { StrengthLabel } from './strength.ts'
 
 export interface BaziTogetherWords {
   dm: string
   dmValue: (stem: Stem, polarity: 'Yang' | 'Yin', el: Element) => string
   strength: string
-  strengthValue: (label: StrengthLabel, percent: number) => string
+  strengthValue: (label: StrengthLabel, percent: number, chart?: HelpResult['chart']) => string
   useful: string
   unhelpful: string
   usefulValue: (els: Element[]) => string
@@ -35,7 +36,7 @@ export const BAZI_TOGETHER_EN: BaziTogetherWords = {
   dm: 'Your own element (日主)',
   dmValue: (stem, polarity, el) => `${el} (${polarity.toLowerCase()}, ${stem})`,
   strength: 'How strong that element is (旺衰)',
-  strengthValue: (label, percent) => `${label}, ${STRENGTH_PLAIN[label]}. ${Math.round(percent)}% of your chart backs it`,
+  strengthValue: (label, percent, chart) => `${label}, ${chart === 'follow' ? 'so you do best by joining what is already strong around you' : chart === 'self' ? 'so you do best by going your own way' : STRENGTH_PLAIN[label]}. ${Math.round(percent)}% of your chart backs it`,
   useful: 'Elements that help you (喜用)',
   usefulValue: (els) => list(els.map((e) => `${e} (${ELEMENT_PLAIN[e].means})`)),
   unhelpful: 'Elements to go easy on (忌)',

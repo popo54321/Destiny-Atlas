@@ -91,7 +91,43 @@
     {
       "art": "ziwei",
       "headline": "Some ease, some effort",
-      "method": "each person’s birth-year 四化 flying into the other’s palaces",
+      "lives": {
+        "note": "This part is not counted in the score.",
+        "people": [
+          {
+            "name": "Po",
+            "text": "2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy."
+          },
+          {
+            "name": "London 1987",
+            "text": "2020 to 2029, mostly about home and property. These years look fairly easy."
+          }
+        ],
+        "school": {
+          "lines": [
+            {
+              "term": "夫妻 → 武曲化祿 → 夫妻",
+              "text": "London 1987 tends to look after Po and give freely."
+            },
+            {
+              "term": "命宮 → 文曲化科 → 夫妻",
+              "text": "London 1987 tends to admire Po and speak well of them."
+            },
+            {
+              "term": "夫妻 → 文曲化忌 → 夫妻",
+              "text": "London 1987 tends to hold on to Po tightly."
+            },
+            {
+              "text": "In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask."
+            }
+          ],
+          "note": "Teachers of this school follow the changes each box of a chart sends out. The app’s own reading does not, so this is not counted in the score. Whatever it says, either of you can always say when you need time alone or want to decide something yourself.",
+          "title": "How another school reads the two of you"
+        },
+        "title": "The ten years each of you is in",
+        "together": "These are good years for plans you share. Agree who does what before you start."
+      },
+      "method": "each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share",
       "name": "Zi Wei",
       "native": "合盤",
       "points": [
@@ -804,12 +840,14 @@ Bazi 合婚: A good match (good, 62 of 100). Compared: day masters, the useful e
 - · Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.
 - + Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.
 
-Zi Wei 合盤: Some ease, some effort (mixed, 57 of 100). Compared: each person’s birth-year 四化 flying into the other’s palaces.
+Zi Wei 合盤: Some ease, some effort (mixed, 57 of 100). Compared: each person’s birth-year 四化 flying into the other’s palaces, and the main stars both share.
 - + London 1987's birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po's 交友 palace (friends).
 - + London 1987's birth-year stem 丁 turns 天同 into 化權 (power) in Po's 子女 palace (children).
 - − London 1987's birth-year stem 丁 turns 巨門 into 化忌 (trouble and worry) in Po's 疾厄 palace (health).
 - + Po's birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987's 子女 palace (children). Po brings London 1987 luck where it counts.
 - − Po's birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987's 福德 palace (wellbeing).
+- The ten years each of you is in: Po: 2019 to 2028, mostly about happiness and peace of mind. These years look fairly easy. London 1987: 2020 to 2029, mostly about home and property. These years look fairly easy. These are good years for plans you share. Agree who does what before you start. Not counted in the score.
+- How another school reads the two of you: London 1987 tends to look after Po and give freely. (夫妻 → 武曲化祿 → 夫妻) London 1987 tends to admire Po and speak well of them. (命宮 → 文曲化科 → 夫妻) London 1987 tends to hold on to Po tightly. (夫妻 → 文曲化忌 → 夫妻) In this reading London 1987 is the one who puts more of themselves in. London 1987 can say what they would like in return, and Po can ask. Not counted in the score.
 
 Feng shui 八宅: A good match (good, 74 of 100). Compared: the two Ming Gua numbers in the Eight Mansions.
 - + Po is Gua 6 and London 1987 is Gua 2: they meet as 延年 (Long Life), the star of relationships, harmony at home and long life.
@@ -963,7 +1001,43 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
     {
       "art": "ziwei",
       "headline": "มีทั้งเรื่องที่เข้ากันง่ายและเรื่องที่ต้องปรับเข้าหากัน",
-      "method": "四化 จากปีเกิดของแต่ละคนที่บินเข้าตำหนักของอีกฝ่าย",
+      "lives": {
+        "note": "ส่วนนี้ไม่ได้คิดเป็นคะแนน",
+        "people": [
+          {
+            "name": "Po",
+            "text": "ปี 2562–2571 เรื่องหลักคือความสุขและความสงบในใจ ช่วงนี้ค่อนข้างราบรื่น"
+          },
+          {
+            "name": "London 1987",
+            "text": "ปี 2563–2572 เรื่องหลักคือบ้านและที่ดิน ช่วงนี้ค่อนข้างราบรื่น"
+          }
+        ],
+        "school": {
+          "lines": [
+            {
+              "term": "夫妻 → 武曲化祿 → 夫妻",
+              "text": "London 1987 มักคอยดูแล Po และให้โดยไม่คิดมาก"
+            },
+            {
+              "term": "命宮 → 文曲化科 → 夫妻",
+              "text": "London 1987 มักชื่นชม Po และพูดถึงในทางที่ดี"
+            },
+            {
+              "term": "夫妻 → 文曲化忌 → 夫妻",
+              "text": "London 1987 มักเป็นห่วงและอยากให้ Po อยู่ใกล้ตลอด"
+            },
+            {
+              "text": "ตามแนวนี้ London 1987 เป็นฝ่ายทุ่มเทมากกว่า อยากได้อะไรกลับมาบ้างก็บอกได้เลย ส่วน Po ลองถามดูก่อนก็ได้"
+            }
+          ],
+          "note": "อาจารย์แนวนี้ดูว่าแต่ละช่องในดวงส่งผลไปที่ช่องไหน คำทำนายหลักของแอปไม่ได้ใช้วิธีนี้ จึงไม่คิดเป็นคะแนน และไม่ว่าดวงจะว่าอย่างไร ใครอยากมีเวลาส่วนตัวหรืออยากตัดสินใจเองก็บอกกันได้เสมอ",
+          "title": "อาจารย์อีกแนวดูทั้งสองคนอย่างไร"
+        },
+        "title": "ช่วงสิบปีของแต่ละคนตอนนี้",
+        "together": "ช่วงนี้เหมาะจะทำแผนร่วมกัน ตกลงกันก่อนเริ่มว่าใครทำอะไร"
+      },
+      "method": "四化 จากปีเกิดของแต่ละคนที่บินเข้าตำหนักของอีกฝ่าย และดาวหลักที่เหมือนกัน",
       "name": "จื่อเวย",
       "native": "合盤",
       "points": [

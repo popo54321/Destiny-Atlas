@@ -1,5 +1,5 @@
 // Bazi in the Life periods view (src/lifeperiods/): its long stretches of life.
-import { assessPillar } from './flow.ts'
+import { meetPillar } from './flow.ts'
 import { PLAIN_LUCK } from './plainLuck.ts'
 import { decYmd, VERDICT_TONE } from '../../lifeperiods/scale.ts'
 import type { SimplePillar } from './pillars.ts'
@@ -12,7 +12,7 @@ function read(c: ChartResult, { w, lang }: LpContext): LpStretch[] {
   const first = decYmd(c.luck.startDate)
   return c.luck.pillars.map((lp) => {
     const from = first + 10 * (lp.index - 1)
-    const a = assessPillar(lp.stem, lp.branch, pillars, c.analysis.strength)
+    const a = meetPillar(lp.stem, lp.branch, pillars, c.analysis.help)
     return { from, to: from + 10, plain: w.halves(god[lp.stemTenGod], god[lp.branchTenGod]), term: w.terms.bazi(lp.stem + lp.branch), tone: VERDICT_TONE[a.verdict] }
   })
 }

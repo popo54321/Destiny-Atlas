@@ -5,7 +5,7 @@ import type { Branch, Stem } from '../../core/ganzhi/index.ts'
 import { andList as list } from '../../core/text/index.ts'
 import { areasOf } from './areas.ts'
 import type { Verdict } from './flow.ts'
-import { PLAIN_LUCK, type PlainFacts } from './plainLuck.ts'
+import { BEHIND, PLAIN_LUCK, type PlainFacts } from './plainLuck.ts'
 import { BAZI_WORDS } from './words.ts'
 
 export interface BaziYaWords {
@@ -44,7 +44,7 @@ function baziMonth(f: PlainFacts): string {
   // An area that gets both friction and help is said once, not as a warning and a promise side by side.
   const { care, help, both: mixed } = splitAreas(areasOf(f))
   const area = PLAIN_LUCK.en.area
-  return [head, care.length ? `Take care with ${list(care.map((k) => area[k]))}.` : '', help.length ? `Help comes through ${list(help.map((k) => area[k]))}.` : '', mixed.length ? `Expect some friction and some help with ${list(mixed.map((k) => area[k]))}.` : ''].filter(Boolean).join(' ')
+  return [head, f.behind ? BEHIND.en(f.behind) : '', care.length ? `Take care with ${list(care.map((k) => area[k]))}.` : '', help.length ? `Help comes through ${list(help.map((k) => area[k]))}.` : '', mixed.length ? `Expect some friction and some help with ${list(mixed.map((k) => area[k]))}.` : ''].filter(Boolean).join(' ')
 }
 
 export const BAZI_YA_EN: BaziYaWords = {

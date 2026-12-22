@@ -63,6 +63,7 @@ Ten Gods share: Direct Resource 32.22%, Friend 14.44%, Eating God 13.33%, Direct
 
 #### The app's own analysis (check it, do not just repeat it)
 Day Master strength: Strong (56.67% support; month 辰 Earth, 相)
+Settled by: support or restrain (扶抑); roots 3
 Favourable elements: Wood, Water. Unfavourable: Earth, Metal, Fire
 Pattern: 正印格 Direct Resource pattern
 Symbolic stars: 天乙貴人 Nobleman in day; 文昌 Intelligence in hour; 羊刃 Sword (Goat Blade) in year; 亡神 Death God in hour; 驛馬 Travelling Horse in hour; 國印貴人 National Seal in hour; 福星貴人 Fortune Star in hour; 國印貴人 National Seal in year; 紅鸞 Red Phoenix in hour; 寡宿 Lonesome in day
@@ -115,6 +116,7 @@ Ten Gods share: Eating God 20%, Direct Resource 14.44%, Rob Wealth 13.33%, Frien
 
 #### The app's own analysis (check it, do not just repeat it)
 Day Master strength: Weak (42.22% support; month 戌 Earth, 休)
+Settled by: support or restrain (扶抑); roots 1.5
 Favourable elements: Wood, Fire. Unfavourable: Earth, Metal, Water
 Pattern: 食神格 Eating God pattern
 Symbolic stars: 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 亡神 Death God in hour; 福星貴人 Fortune Star in month; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in day; 日德 Day Virtue in day
@@ -144,7 +146,7 @@ Calculation notes:
 
 - Luck pillar 大運 甲寅 from 2019-03-14 to 2029-03-14 (age 32): favourable (偏印 Indirect Resource / 偏印 Indirect Resource; 天干冲 month, 天干合 hour, 六合 hour, 六破 hour, 三会 year+day)
 - Year pillar 流年 丙午 in force at the start: favourable (比肩 Friend / 劫财 Rob Wealth; 六破 year, 半合 month)
-- Month pillar 流月 庚子 in force at the start: challenging (偏财 Indirect Wealth / 正官 Direct Officer; 刑 year, 半合 day)
+- Month pillar 流月 庚子 in force at the start: mixed (偏财 Indirect Wealth / 正官 Direct Officer; 刑 year, 半合 day)
 
 ## Zi Wei Dou Shu 紫微斗數
 
@@ -483,9 +485,14 @@ Dasha balance at birth: Moon 5.88 years
 Mahadashas: Moon 1 Mar 1990 to 29 Feb 2000; Mars 29 Feb 2000 to 1 Mar 2007; Rahu 1 Mar 2007 to 1 Mar 2025; Jupiter 1 Mar 2025 to 1 Mar 2041; Saturn 1 Mar 2041 to 29 Feb 2060; Mercury 29 Feb 2060 to 1 Mar 2077; Ketu 1 Mar 2077 to 29 Feb 2084; Venus 29 Feb 2084 to 1 Mar 2104; Sun 1 Mar 2104 to 2 Mar 2110
 Now: Jupiter mahadasha, Jupiter antardasha (1 Mar 2025 to 19 Apr 2027), Mars pratyantardasha
 Antardashas of Jupiter: Jupiter 1 Mar 2025 to 19 Apr 2027; Saturn 19 Apr 2027 to 30 Oct 2029; Mercury 30 Oct 2029 to 5 Feb 2032; Ketu 5 Feb 2032 to 11 Jan 2033; Venus 11 Jan 2033 to 12 Sep 2035; Sun 12 Sep 2035 to 30 Jun 2036; Moon 30 Jun 2036 to 30 Oct 2037; Mars 30 Oct 2037 to 6 Oct 2038; Rahu 6 Oct 2038 to 1 Mar 2041
-Yogas: Sasa yoga (Saturn in its own or exaltation sign in a kendra); Yogakaraka (Saturn, lord of the 9th and 10th houses); Raja yoga (Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign); Raja yoga (Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign); Dhana yoga (Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect)
+Yogas: Sasa yoga (Saturn in its own or exaltation sign in a kendra; clear, about 9% of births have it); Raja yoga (Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign; weakened, about 86% of births have it); Raja yoga (Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign; weakened, about 86% of births have it); Dhana yoga (Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect; weakened, about 74% of births have it)
+Yogakaraka: Saturn, lord of the 9th and 10th houses
 Doshas: Kuja (Mangal) dosha absent; Kaal Sarp absent; Kemadruma absent
-Saturn now in Pisces, 11th from the Moon. Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, peak from 8 Aug 2029, setting from 31 May 2032); Kantaka Shani (Saturn 4th from the Moon) from 27 Aug 2036 to 13 Jul 2039; Ashtama Shani (Saturn 8th from the Moon) from 8 Dec 2046 to 4 Dec 2049
+Saturn now in Pisces, 11th from the Moon. Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, 2 of 8 points; middle from 8 Aug 2029, 3 of 8 points; setting from 31 May 2032, 1 of 8 points); Saturn steps out from 20 Oct 2027 to 23 Feb 2028; Kantaka Shani (Saturn 4th from the Moon, 4 of 8 points) from 27 Aug 2036 to 13 Jul 2039; Saturn steps out from 22 Oct 2038 to 5 Apr 2039; Ashtama Shani (Saturn 8th from the Moon, 3 of 8 points) from 8 Dec 2046 to 4 Dec 2049; Saturn steps out from 6 Mar 2049 to 10 Jul 2049
+Ashtakavarga (Parashara): all planets by house from the lagna 29 25 31 32 23 29 25 29 30 33 32 19
+Ashtakavarga of Saturn, Aries to Pisces: 2 3 1 5 4 2 4 2 3 3 6 4
+Ashtakavarga of Jupiter, Aries to Pisces: 5 4 6 4 4 4 4 5 5 8 3 4
+Birth time: Close to a border: the rising sign of the marriage chart (navamsa, D9) would be Cancer five minutes earlier. Close to a border: the rising sign of the career chart (dasamsa, D10) would be Leo five minutes earlier. If you can, check the time on your birth certificate.
 
 ### Periods in this range (Po)
 
@@ -514,9 +521,14 @@ Dasha balance at birth: Mercury 6.34 years
 Mahadashas: Mercury 6 Mar 1977 to 6 Mar 1994; Ketu 6 Mar 1994 to 6 Mar 2001; Venus 6 Mar 2001 to 6 Mar 2021; Sun 6 Mar 2021 to 6 Mar 2027; Moon 6 Mar 2027 to 6 Mar 2037; Mars 6 Mar 2037 to 5 Mar 2044; Rahu 5 Mar 2044 to 6 Mar 2062; Jupiter 6 Mar 2062 to 6 Mar 2078; Saturn 6 Mar 2078 to 6 Mar 2097
 Now: Sun mahadasha, Venus antardasha (6 Mar 2026 to 6 Mar 2027), Saturn pratyantardasha
 Antardashas of Sun: Sun 6 Mar 2021 to 23 Jun 2021; Moon 23 Jun 2021 to 23 Dec 2021; Mars 23 Dec 2021 to 30 Apr 2022; Rahu 30 Apr 2022 to 24 Mar 2023; Jupiter 24 Mar 2023 to 11 Jan 2024; Saturn 11 Jan 2024 to 23 Dec 2024; Mercury 23 Dec 2024 to 29 Oct 2025; Ketu 29 Oct 2025 to 6 Mar 2026; Venus 6 Mar 2026 to 6 Mar 2027
-Yogas: Gajakesari yoga (Jupiter in a kendra (1st, 4th, 7th or 10th) from the Moon); Budhaditya yoga (the Sun and Mercury together in the 4th house); Yogakaraka (Mars, lord of the 5th and 10th houses); Raja yoga (Moon (lord of the 1st) and Mars (lord of the 5th and 10th), in mutual aspect); Raja yoga (Moon (lord of the 1st) and Jupiter (lord of the 9th), together in one sign); Raja yoga (Mars (lord of the 5th and 10th) and Jupiter (lord of the 9th), in mutual aspect); Neecha Bhanga (Sun, debilitated, is rescued because Mars, lord of Sun's exaltation sign, is in a kendra from the Moon)
+Yogas: Budhaditya yoga (the Sun and Mercury together in the 4th house; clear, about 51% of births have it); Gajakesari yoga (Jupiter in a kendra (1st, 4th, 7th or 10th) from the Moon; clear, about 33% of births have it); Raja yoga (Moon (lord of the 1st) and Mars (lord of the 5th and 10th), in mutual aspect; clear, about 86% of births have it); Raja yoga (Moon (lord of the 1st) and Jupiter (lord of the 9th), together in one sign; weakened, about 86% of births have it); Raja yoga (Mars (lord of the 5th and 10th) and Jupiter (lord of the 9th), in mutual aspect; weakened, about 86% of births have it); Neecha Bhanga (Sun, debilitated, is rescued because Mars, lord of Sun's exaltation sign, is in a kendra from the Moon; weakened, about 43% of births have it)
+Yogakaraka: Mars, lord of the 5th and 10th houses
 Doshas: Kuja (Mangal) dosha absent; Kaal Sarp absent; Kemadruma cancelled
-Saturn now in Pisces, 1st from the Moon. Sade Sati from 29 Apr 2022 to 17 Apr 2030 (rising from 29 Apr 2022, peak from 29 Mar 2025, setting from 3 Jun 2027); Kantaka Shani (Saturn 4th from the Moon) from 30 May 2032 to 13 Jul 2034; Ashtama Shani (Saturn 8th from the Moon) from 27 Jan 2041 to 30 Aug 2044
+Saturn now in Pisces, 1st from the Moon. Sade Sati from 29 Apr 2022 to 17 Apr 2030 (rising from 29 Apr 2022, 2 of 8 points; middle from 29 Mar 2025, 2 of 8 points; setting from 3 Jun 2027, 4 of 8 points); Saturn steps out from 12 Jul 2022 to 17 Jan 2023 and 8 Aug 2029 to 5 Oct 2029; Kantaka Shani (Saturn 4th from the Moon, 2 of 8 points) from 30 May 2032 to 13 Jul 2034; Ashtama Shani (Saturn 8th from the Moon, 3 of 8 points) from 27 Jan 2041 to 30 Aug 2044; Saturn steps out from 6 Feb 2041 to 26 Sep 2041 and 11 Dec 2043 to 23 Jun 2044
+Ashtakavarga (Parashara): all planets by house from the lagna 35 35 30 26 19 31 29 24 27 27 28 26
+Ashtakavarga of Saturn, Aries to Pisces: 4 4 2 5 5 4 3 2 1 5 2 2
+Ashtakavarga of Jupiter, Aries to Pisces: 7 3 4 6 4 4 6 4 5 6 1 6
+Birth time: Close to a border: the rising sign of the marriage chart (navamsa, D9) would be Libra five minutes earlier. If you can, check the time on your birth certificate.
 
 ### Periods in this range (London 1987)
 

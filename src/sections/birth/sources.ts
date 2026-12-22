@@ -37,3 +37,16 @@ export const CHEDI_SOURCES: Source[] = [
   s('เกณฑ์การเปลี่ยนปีนักษัตร', 'บอกกล่าวเล่าขาน', 'https://khunatham.wordpress.com/2015/02/04/204/'),
   s('ปฏิทิน 100 ปี', 'hora.in.th', 'https://www.hora.in.th/roi-year'),
 ]
+
+/** ราหูย้าย เสาร์ย้าย พฤหัสย้าย (J77): the dates, the two calendars, and what each part of the chart brings. */
+export const MOVE_SOURCES: Source[] = [
+  s('ดาวพฤหัสบดีย้ายราศี', 'hora.in.th', 'https://www.hora.in.th/dao-jon/พฤหัสบดี'),
+  s('ดาวเสาร์ย้ายราศี', 'hora.in.th', 'https://www.hora.in.th/dao-jon/เสาร์'),
+  s('ราหูย้ายราศี', 'hora.in.th', 'https://www.hora.in.th/dao-jon/ราหู'),
+  s('ราหูย้าย 22 พฤศจิกายน 2569', 'ฐานเศรษฐกิจ', 'https://www.thansettakij.com/blogs/lifestyle/672177'),
+  s('ดาวพฤหัสย้าย 31 พฤษภาคม 2569', 'ไทยรัฐออนไลน์', 'https://www.thairath.co.th/horoscope/belief/2935881'),
+  s('ปฏิทินดาวย้ายแบบลาหิรี', 'farmkaset.one', 'https://farmkaset.one/horoscope/sky-calendar/'),
+  s('วันดาวย้ายสองแบบเทียบกัน', '7horasad.com', 'https://7horasad.com/?p=356'),
+  s('ดาวจรเข้าภพทั้ง 12', 'fortunestars.com', 'https://fortunestars.com/mordo/planetary-transits-12-houses'),
+  s('ราหูย้ายเข้าราศีมังกร', 'ฟองสนาน จามรจันทร์, ไทยโพสต์', 'https://www.thaipost.net/columnist-people/1108186/'),
+]

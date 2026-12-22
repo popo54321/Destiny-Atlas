@@ -20,6 +20,7 @@ const EN: ThaiCalendarWords = {
   planetsChangingSign: 'Planets changing sign',
   rhyme: 'The old elephant rhyme for this day of the moon',
   isanCell: 'Isan: no events',
+  northCell: 'North: no events',
 }
 
 export const THAI_CALENDAR_WORDS = { en: EN, th: TH }

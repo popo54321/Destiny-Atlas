@@ -4,7 +4,7 @@ import { STEM_INFO, BRANCH_INFO, splitGanZhi, tenGod as sharedTenGod, type TenGo
 import { LunarUtil, Solar } from 'lunar-typescript'
 import { analyseChart } from '../analysis.ts'
 import { palaces } from '../palaces.ts'
-import { assessPillar } from '../flow.ts'
+import { meetPillar, meetYear } from '../flow.ts'
 import { dateAtOffset, todayIso } from '../../../core/time/index.ts'
 
 // Tables are shared with the chart generator so both use the same hidden stems.
@@ -161,11 +161,11 @@ export function deriveChart(chart: BaziChartInput, asOf: Date) {
     currentLuckPillar: luck ? { startAge: luck.startAge, startYear: luck.startYear, ...derivePillar(luck, dm) } : null,
     currentYear: { gregorianYear: baziYearFor(asOf), ...derivePillar(thisYear, dm) },
     /** Added in v1 as an optional extra: strength, useful elements, pattern, stars, interactions. */
-    analysis,
+    analysis: { ...analysis, strength: analysis.help },
     palaces: palaces(simple, naYin),
     outlook: {
-      currentLuck: luck ? assessPillar(luck.stem, luck.branch, simple, analysis.strength) : null,
-      currentYear: assessPillar(thisYear.stem, thisYear.branch, simple, analysis.strength),
+      currentLuck: luck ? meetPillar(luck.stem, luck.branch, simple, analysis.help) : null,
+      currentYear: meetYear(baziYearFor(asOf), simple, analysis.help, chart.luckPillars?.map((l) => ({ ...l, endYear: l.startYear + 9 }))),
     },
   }
 }

@@ -359,7 +359,7 @@ async function main() {
             }
           }
           // The clash year (J28) and Your birthday (J29), with their folds open.
-          for (const tab of ['chong', 'birthday']) {
+          for (const tab of ['chong', 'birthday', 'moves']) {
             await go(tab)
             await audit(tab)
           }

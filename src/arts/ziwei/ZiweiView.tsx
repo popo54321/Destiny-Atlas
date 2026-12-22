@@ -6,6 +6,7 @@ import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import Board from './Board.tsx'
+import Borders from './Borders.tsx'
 import { palaceParagraph, ziweiReading, ziweiText } from './reading.ts'
 import { reachText, readArea } from './areas.ts'
 import { YearList, YearSteps, type YearMonth } from './YearSteps.tsx'
@@ -19,7 +20,7 @@ import './ziwei.css'
 import { ZIWEI_VIEW_WORDS as W } from './viewWords.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 
-export default function ZiweiView({ chart: base, name }: { chart: ChartResult; name?: string }) {
+export default function ZiweiView({ chart: base, name, personId }: { chart: ChartResult; name?: string; personId?: string }) {
   const chart = useMemo(() => ziweiChart(base), [base])
   const [lang] = useLang()
   const w = pick(ZIWEI_WORDS, lang)
@@ -95,6 +96,7 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
   )
   return (
     <>
+      {personId && <Borders key={personId} base={base} personId={personId} today={today} />}
       <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
       <ChartPart system="ziwei">
         <section className="card zw-chart">

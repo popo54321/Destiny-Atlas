@@ -2,7 +2,7 @@
 // each day that has its own name, with what to do in the notes. No alarms: phone
 // reminders are the app's own (J40). `download` hands the file to the browser or,
 // in the Android app, to Android's share sheet.
-import { FIRST_TIME } from '../../sections/festivals/firstTime.ts'
+import { firstTimeOf } from '../../sections/festivals/firstTime.ts'
 import type { FestivalDate } from '../../sections/festivals/dates.ts'
 import type { Festival } from '../../sections/festivals/types.ts'
 import { daysBetween, lastDay, nameOn } from '../../sections/festivals/upcoming.ts'
@@ -43,7 +43,7 @@ export function festivalEvents(list: readonly { f: Festival; dates: readonly Fes
           date: day,
           timeZone: 'Asia/Bangkok',
           title,
-          description: [pick(FIRST_TIME[f.id], lang), `${w.offerings}: ${f.offerings.map((o) => pick(o, lang)).join(' ')}`, ...(lady ? [pick(LADY_WORDS, lang).file(ladyName(lady, lang))] : []), ...(face ? [face] : []), w.notice].join('\n\n'),
+          description: [pick(firstTimeOf(f), lang), `${w.offerings}: ${f.offerings.map((o) => pick(o, lang)).join(' ')}`, ...(lady ? [pick(LADY_WORDS, lang).file(ladyName(lady, lang))] : []), ...(face ? [face] : []), w.notice].join('\n\n'),
         })
       }
     }

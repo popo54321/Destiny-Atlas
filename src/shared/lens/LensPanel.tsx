@@ -11,6 +11,7 @@ import { systemText } from '../../systems/systems.ts'
 import { groupThemeStyle } from '../../systems/themes.ts'
 import { useBackCloses } from '../../app/back.ts'
 import { EVERYTHING, HAS_LATER_ARTS, isWide, laterArtsIn, lensArts, lensCultures, regionCultures, setCombine, setLens, toggled, useLens, wholeCultures } from './lens.ts'
+import { CustomsOnly } from './CustomsOnly.tsx'
 import { cultureName, lensLabel } from './lensLabel.ts'
 import { LENS_WORDS } from './words.ts'
 import './lens.css'
@@ -133,6 +134,7 @@ export function LensChoices({ lang, onLeave }: { lang: Lang; /** A row that open
         .map(({ r, cultures }) => (
           <Region key={r.id} id={r.id} name={tr(r.name, lang)} cultures={cultures} lang={lang} />
         ))}
+      <CustomsOnly lang={lang} />
       {SHORT && (
         <a className="lens-row lens-short" href={`#${SHORT.id}`} onClick={onLeave}>
           <span aria-hidden="true">{SHORT.icon}</span>

@@ -10,15 +10,15 @@
           "term": "Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.",
           "text": "Early in the month: big tests and chances to take charge, and it needs care. Later: study, research and quiet time alone, and it goes your way. Help comes through family. Expect some friction and some help with home life and future plans.",
           "title": "Pressure first, then special skills",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 2,
+            "home": 2,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 2
           }
         },
         {
@@ -123,7 +123,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 4,
       "hard": 1,
       "label": "February 2027",
       "month": 2,
@@ -141,17 +141,17 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 0.8, 3/5 agree [chinese 0, japanese 1.5, korean 1.57, thaiIndian 1.14, western -1]",
+          "result": "veryGood 0.8, 4/5 agree [chinese 0.79, japanese 1.5, korean 1.57, thaiIndian 1.14, western -1]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 0.5, 2/4 agree [chinese 0, korean 2, thaiIndian 0.5, western -1]",
-          "home": "veryGood 1.75, 2/3 agree [chinese 0, korean 2, thaiIndian 1.5]",
-          "love": "veryGood 0.88, 3/5 agree [chinese 0, japanese 2, korean 1, thaiIndian 1.5, western -1]",
-          "money": "veryGood 0.63, 3/5 agree [chinese 0, japanese 1, korean 1, thaiIndian 1.5, western -1]",
-          "study": "veryGood 2, 2/3 agree [chinese 0, korean 2, thaiIndian 2]",
-          "travel": "veryGood 1.33, 3/4 agree [chinese 0, japanese 2, korean 1, thaiIndian 1]",
-          "work": "veryGood 1, 2/4 agree [chinese 0, japanese 1, korean 2, thaiIndian 0]"
+          "health": "veryGood 0.63, 3/4 agree [chinese 1, korean 2, thaiIndian 0.5, western -1]",
+          "home": "veryGood 1.5, 3/3 agree [chinese 1, korean 2, thaiIndian 1.5]",
+          "love": "veryGood 0.8, 4/5 agree [chinese 0.5, japanese 2, korean 1, thaiIndian 1.5, western -1]",
+          "money": "veryGood 0.6, 4/5 agree [chinese 0.5, japanese 1, korean 1, thaiIndian 1.5, western -1]",
+          "study": "veryGood 1.67, 3/3 agree [chinese 1, korean 2, thaiIndian 2]",
+          "travel": "veryGood 1.13, 4/4 agree [chinese 0.5, japanese 2, korean 1, thaiIndian 1]",
+          "work": "veryGood 1, 3/4 agree [chinese 1, japanese 1, korean 2, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -164,15 +164,15 @@
           "term": "Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.",
           "text": "Early in the month: help from mentors, learning and rest. Later: friends, partners and some healthy competition. Both go your way. Take care with future plans.",
           "title": "Support first, then friends",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 2,
+            "home": 2,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 1
           }
         },
         {
@@ -271,37 +271,36 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 3,
       "hard": 1,
       "label": "May 2027",
       "month": 5,
       "together": {
         "overall": {
-          "avoid": [
-            "work",
-            "travel",
-            "study"
-          ],
+          "avoid": [],
           "good": [
             "money",
             "love",
+            "health",
+            "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "work",
+            "travel"
+          ],
           "none": [],
-          "result": "veryGood 0.81, 2/5 agree [chinese -0.57, japanese 2, korean 0, thaiIndian 0, western 1]",
-          "split": [
-            "health"
-          ]
+          "result": "veryGood 1.05, 3/5 agree [chinese 0.14, japanese 2, korean 0, thaiIndian 0, western 1]",
+          "split": []
         },
         "topics": {
-          "health": "split 0, 1/4 agree [chinese -1, korean 0, thaiIndian 0, western 1]",
-          "home": "good 0.25, 1/4 agree [chinese -0.5, korean 0, thaiIndian 0, western 1]",
-          "love": "veryGood 0.75, 1/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 0]",
-          "money": "veryGood 0.75, 1/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 0]",
-          "study": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
-          "travel": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
-          "work": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]"
+          "health": "veryGood 0.5, 1/4 agree [chinese 0, korean 0, thaiIndian 0, western 1]",
+          "home": "veryGood 0.75, 2/4 agree [chinese 0.5, korean 0, thaiIndian 0, western 1]",
+          "love": "veryGood 1, 1/4 agree [chinese 0, japanese 2, korean 0, thaiIndian 0]",
+          "money": "veryGood 1, 1/4 agree [chinese 0, japanese 2, korean 0, thaiIndian 0]",
+          "study": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "work": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -312,17 +311,17 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both need care. Help comes through family.",
+          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both need care. The year as a whole helps. Help comes through family.",
           "title": "Steady money first, then pressure",
-          "tone": "hard",
+          "tone": "mixed",
           "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -2,
-            "study": -1,
-            "travel": -1,
-            "work": -2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -423,36 +422,35 @@
         }
       ],
       "good": 2,
-      "hard": 3,
+      "hard": 2,
       "label": "November 2027",
       "month": 11,
       "together": {
         "overall": {
-          "avoid": [
-            "home"
-          ],
+          "avoid": [],
           "good": [
             "work",
+            "money",
             "love",
             "health",
             "travel",
             "study"
           ],
-          "mixed": [],
+          "mixed": [
+            "home"
+          ],
           "none": [],
-          "result": "veryGood 0.56, 3/5 agree [chinese -1.21, japanese 1.5, korean 0, thaiIndian 0.93, western 1]",
-          "split": [
-            "money"
-          ]
+          "result": "veryGood 0.72, 3/5 agree [chinese -0.57, japanese 1.5, korean 0, thaiIndian 0.93, western 1]",
+          "split": []
         },
         "topics": {
-          "health": "good 0.17, 2/4 agree [chinese -1, korean 0, thaiIndian 0.5, western 1]",
-          "home": "avoid -0.5, 1/3 agree [chinese -1, korean 0, thaiIndian 0]",
-          "love": "veryGood 0.67, 2/4 agree [chinese -1, japanese 2, korean 0, thaiIndian 1]",
-          "money": "split 0, 2/4 agree [chinese -2, japanese 1, korean 0, thaiIndian 1]",
-          "study": "veryGood 0.5, 1/3 agree [chinese -1, korean 0, thaiIndian 2]",
-          "travel": "veryGood 0.67, 2/4 agree [chinese -1, japanese 2, korean 0, thaiIndian 1]",
-          "work": "good 0.17, 2/4 agree [chinese -1.5, japanese 1, korean 0, thaiIndian 1]"
+          "health": "good 0.33, 2/4 agree [chinese -0.5, korean 0, thaiIndian 0.5, western 1]",
+          "home": "mixed -0.25, 2/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
+          "love": "veryGood 0.83, 2/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 1]",
+          "money": "good 0.33, 2/4 agree [chinese -1, japanese 1, korean 0, thaiIndian 1]",
+          "study": "veryGood 0.75, 1/3 agree [chinese -0.5, korean 0, thaiIndian 2]",
+          "travel": "veryGood 0.83, 2/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 1]",
+          "work": "veryGood 0.5, 2/4 agree [chinese -0.5, japanese 1, korean 0, thaiIndian 1]"
         }
       },
       "tone": "good",
@@ -588,9 +586,9 @@
         "year": 2027
       },
       "term": "Sade Sati: Saturn enters the 2nd sign from your Moon. The whole stretch ends on 17 Apr 2030",
-      "text": "Money and family ask for care. Speak gently and keep a budget; earlier effort starts to pay. This part lasts until 17 Apr 2030. Many people come out of these years steadier, so there is nothing to fear.",
+      "text": "Money and family ask for care. Speak gently and keep a budget; earlier effort starts to pay. This part lasts until 17 Apr 2030. By your own chart it’s neither heavy nor light.",
       "title": "The last part of the seven slower years begins",
-      "tone": "hard"
+      "tone": "mixed"
     },
     {
       "art": "western",
@@ -1135,15 +1133,15 @@
           "term": "Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.",
           "text": "Early in the month: big tests and chances to take charge, and it needs care. Later: study, research and quiet time alone, and it goes your way. Help comes through family. Expect some friction and some help with home life and future plans.",
           "title": "Pressure first, then special skills",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 2,
+            "home": 2,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 2
           }
         },
         {
@@ -1248,7 +1246,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 4,
       "hard": 1,
       "label": "February 2027",
       "month": 2,
@@ -1266,17 +1264,17 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 0.8, 3/5 agree [chinese 0, japanese 1.5, korean 1.57, thaiIndian 1.14, western -1]",
+          "result": "veryGood 0.8, 4/5 agree [chinese 0.79, japanese 1.5, korean 1.57, thaiIndian 1.14, western -1]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 0.5, 2/4 agree [chinese 0, korean 2, thaiIndian 0.5, western -1]",
-          "home": "veryGood 1.75, 2/3 agree [chinese 0, korean 2, thaiIndian 1.5]",
-          "love": "veryGood 0.88, 3/5 agree [chinese 0, japanese 2, korean 1, thaiIndian 1.5, western -1]",
-          "money": "veryGood 0.63, 3/5 agree [chinese 0, japanese 1, korean 1, thaiIndian 1.5, western -1]",
-          "study": "veryGood 2, 2/3 agree [chinese 0, korean 2, thaiIndian 2]",
-          "travel": "veryGood 1.33, 3/4 agree [chinese 0, japanese 2, korean 1, thaiIndian 1]",
-          "work": "veryGood 1, 2/4 agree [chinese 0, japanese 1, korean 2, thaiIndian 0]"
+          "health": "veryGood 0.63, 3/4 agree [chinese 1, korean 2, thaiIndian 0.5, western -1]",
+          "home": "veryGood 1.5, 3/3 agree [chinese 1, korean 2, thaiIndian 1.5]",
+          "love": "veryGood 0.8, 4/5 agree [chinese 0.5, japanese 2, korean 1, thaiIndian 1.5, western -1]",
+          "money": "veryGood 0.6, 4/5 agree [chinese 0.5, japanese 1, korean 1, thaiIndian 1.5, western -1]",
+          "study": "veryGood 1.67, 3/3 agree [chinese 1, korean 2, thaiIndian 2]",
+          "travel": "veryGood 1.13, 4/4 agree [chinese 0.5, japanese 2, korean 1, thaiIndian 1]",
+          "work": "veryGood 1, 3/4 agree [chinese 1, japanese 1, korean 2, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -1439,15 +1437,15 @@
           "term": "Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.",
           "text": "Early in the month: study, research and quiet time alone, and it goes your way. Later: creativity, enjoyment and better health, and it needs care. Take care with work and family.",
           "title": "Special skills first, then talent",
-          "tone": "hard",
+          "tone": "mixed",
           "topics": {
-            "health": -2,
-            "home": -2,
-            "love": -1,
-            "money": -1,
-            "study": -2,
-            "travel": -1,
-            "work": -1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -1548,36 +1546,35 @@
         }
       ],
       "good": 1,
-      "hard": 1,
+      "hard": 0,
       "label": "April 2027",
       "month": 4,
       "together": {
         "overall": {
           "avoid": [
-            "health",
-            "home"
+            "health"
           ],
           "good": [
-            "work"
-          ],
-          "mixed": [
+            "work",
             "money",
             "love",
             "travel",
-            "study"
+            "study",
+            "home"
           ],
+          "mixed": [],
           "none": [],
-          "result": "good 0.12, 1/5 agree [chinese -0.14, japanese 0.5, korean 0, thaiIndian 0, western 0]",
+          "result": "good 0.36, 2/5 agree [chinese 0.57, japanese 0.5, korean 0, thaiIndian 0, western 0]",
           "split": []
         },
         "topics": {
-          "health": "avoid -0.83, 3/5 agree [chinese -0.5, japanese -1, korean 0, thaiIndian 0, western -1]",
-          "home": "avoid -0.5, 1/4 agree [chinese -0.5, korean 0, thaiIndian 0, western 0]",
-          "love": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
-          "money": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
-          "study": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
-          "travel": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
-          "work": "veryGood 1, 2/5 agree [chinese 0, japanese 2, korean 0, thaiIndian 0, western 1]"
+          "health": "avoid -0.5, 2/5 agree [chinese 0.5, japanese -1, korean 0, thaiIndian 0, western -1]",
+          "home": "veryGood 0.5, 1/4 agree [chinese 0.5, korean 0, thaiIndian 0, western 0]",
+          "love": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "money": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "study": "veryGood 1, 1/3 agree [chinese 1, korean 0, thaiIndian 0]",
+          "travel": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "work": "veryGood 1.17, 3/5 agree [chinese 0.5, japanese 2, korean 0, thaiIndian 0, western 1]"
         }
       },
       "tone": "good",
@@ -1590,15 +1587,15 @@
           "term": "Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.",
           "text": "Early in the month: help from mentors, learning and rest. Later: friends, partners and some healthy competition. Both go your way. Take care with future plans.",
           "title": "Support first, then friends",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 2,
+            "home": 2,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 1
           }
         },
         {
@@ -1697,37 +1694,36 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 3,
       "hard": 1,
       "label": "May 2027",
       "month": 5,
       "together": {
         "overall": {
-          "avoid": [
-            "work",
-            "travel",
-            "study"
-          ],
+          "avoid": [],
           "good": [
             "money",
             "love",
+            "health",
+            "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "work",
+            "travel"
+          ],
           "none": [],
-          "result": "veryGood 0.81, 2/5 agree [chinese -0.57, japanese 2, korean 0, thaiIndian 0, western 1]",
-          "split": [
-            "health"
-          ]
+          "result": "veryGood 1.05, 3/5 agree [chinese 0.14, japanese 2, korean 0, thaiIndian 0, western 1]",
+          "split": []
         },
         "topics": {
-          "health": "split 0, 1/4 agree [chinese -1, korean 0, thaiIndian 0, western 1]",
-          "home": "good 0.25, 1/4 agree [chinese -0.5, korean 0, thaiIndian 0, western 1]",
-          "love": "veryGood 0.75, 1/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 0]",
-          "money": "veryGood 0.75, 1/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 0]",
-          "study": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
-          "travel": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
-          "work": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]"
+          "health": "veryGood 0.5, 1/4 agree [chinese 0, korean 0, thaiIndian 0, western 1]",
+          "home": "veryGood 0.75, 2/4 agree [chinese 0.5, korean 0, thaiIndian 0, western 1]",
+          "love": "veryGood 1, 1/4 agree [chinese 0, japanese 2, korean 0, thaiIndian 0]",
+          "money": "veryGood 1, 1/4 agree [chinese 0, japanese 2, korean 0, thaiIndian 0]",
+          "study": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "work": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -2490,17 +2486,17 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both need care. Help comes through family.",
+          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both need care. The year as a whole helps. Help comes through family.",
           "title": "Steady money first, then pressure",
-          "tone": "hard",
+          "tone": "mixed",
           "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -2,
-            "study": -1,
-            "travel": -1,
-            "work": -2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -2601,36 +2597,35 @@
         }
       ],
       "good": 2,
-      "hard": 3,
+      "hard": 2,
       "label": "November 2027",
       "month": 11,
       "together": {
         "overall": {
-          "avoid": [
-            "home"
-          ],
+          "avoid": [],
           "good": [
             "work",
+            "money",
             "love",
             "health",
             "travel",
             "study"
           ],
-          "mixed": [],
+          "mixed": [
+            "home"
+          ],
           "none": [],
-          "result": "veryGood 0.56, 3/5 agree [chinese -1.21, japanese 1.5, korean 0, thaiIndian 0.93, western 1]",
-          "split": [
-            "money"
-          ]
+          "result": "veryGood 0.72, 3/5 agree [chinese -0.57, japanese 1.5, korean 0, thaiIndian 0.93, western 1]",
+          "split": []
         },
         "topics": {
-          "health": "good 0.17, 2/4 agree [chinese -1, korean 0, thaiIndian 0.5, western 1]",
-          "home": "avoid -0.5, 1/3 agree [chinese -1, korean 0, thaiIndian 0]",
-          "love": "veryGood 0.67, 2/4 agree [chinese -1, japanese 2, korean 0, thaiIndian 1]",
-          "money": "split 0, 2/4 agree [chinese -2, japanese 1, korean 0, thaiIndian 1]",
-          "study": "veryGood 0.5, 1/3 agree [chinese -1, korean 0, thaiIndian 2]",
-          "travel": "veryGood 0.67, 2/4 agree [chinese -1, japanese 2, korean 0, thaiIndian 1]",
-          "work": "good 0.17, 2/4 agree [chinese -1.5, japanese 1, korean 0, thaiIndian 1]"
+          "health": "good 0.33, 2/4 agree [chinese -0.5, korean 0, thaiIndian 0.5, western 1]",
+          "home": "mixed -0.25, 2/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
+          "love": "veryGood 0.83, 2/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 1]",
+          "money": "good 0.33, 2/4 agree [chinese -1, japanese 1, korean 0, thaiIndian 1]",
+          "study": "veryGood 0.75, 1/3 agree [chinese -0.5, korean 0, thaiIndian 2]",
+          "travel": "veryGood 0.83, 2/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 1]",
+          "work": "veryGood 0.5, 2/4 agree [chinese -0.5, japanese 1, korean 0, thaiIndian 1]"
         }
       },
       "tone": "good",
@@ -2641,17 +2636,17 @@
         {
           "art": "bazi",
           "term": "Month pillar 壬子 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both need care. Take care with home life. Expect some friction and some help with family.",
+          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both need care. The year as a whole helps. Take care with home life. Expect some friction and some help with family.",
           "title": "Pressure first, then position",
-          "tone": "hard",
+          "tone": "mixed",
           "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -1,
-            "study": -1,
-            "travel": -1,
-            "work": -2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -2752,7 +2747,7 @@
         }
       ],
       "good": 2,
-      "hard": 2,
+      "hard": 1,
       "label": "December 2027",
       "month": 12,
       "together": {
@@ -2764,23 +2759,22 @@
             "love",
             "health",
             "travel",
-            "study"
+            "study",
+            "home"
           ],
           "mixed": [],
           "none": [],
-          "result": "split -0.07, 3/5 agree [chinese -0.57, japanese -1, korean 1.14, thaiIndian 1.07, western -1]",
-          "split": [
-            "home"
-          ]
+          "result": "split 0.05, 2/5 agree [chinese 0, japanese -1, korean 1.14, thaiIndian 1.07, western -1]",
+          "split": []
         },
         "topics": {
-          "health": "good 0.13, 2/4 agree [chinese -0.5, korean 1, thaiIndian 1, western -1]",
-          "home": "split 0, 2/4 agree [chinese -0.5, korean 1, thaiIndian 0.5, western -1]",
-          "love": "veryGood 0.5, 2/3 agree [chinese -0.5, korean 1, thaiIndian 1]",
-          "money": "good 0.13, 2/4 agree [chinese -0.5, japanese -1, korean 1, thaiIndian 1]",
-          "study": "veryGood 0.83, 2/3 agree [chinese -0.5, korean 1, thaiIndian 2]",
-          "travel": "good 0.13, 2/4 agree [chinese -0.5, japanese -1, korean 1, thaiIndian 1]",
-          "work": "good 0.25, 2/4 agree [chinese -1, japanese -1, korean 2, thaiIndian 1]"
+          "health": "good 0.33, 2/4 agree [chinese 0, korean 1, thaiIndian 1, western -1]",
+          "home": "good 0.17, 2/4 agree [chinese 0, korean 1, thaiIndian 0.5, western -1]",
+          "love": "veryGood 1, 2/3 agree [chinese 0, korean 1, thaiIndian 1]",
+          "money": "good 0.33, 2/4 agree [chinese 0, japanese -1, korean 1, thaiIndian 1]",
+          "study": "veryGood 1.5, 2/3 agree [chinese 0, korean 1, thaiIndian 2]",
+          "travel": "good 0.33, 2/4 agree [chinese 0, japanese -1, korean 1, thaiIndian 1]",
+          "work": "veryGood 0.67, 2/4 agree [chinese 0, japanese -1, korean 2, thaiIndian 1]"
         }
       },
       "tone": "mixed",
@@ -2882,15 +2876,15 @@
           "term": "เสาเดือน 壬寅 (月柱) เดือนจีนเริ่มราววันที่ 6",
           "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องระวัง ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ เรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้ามีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องแรงกดดัน ปลายเดือนเรื่องความรู้เฉพาะ",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 2,
+            "home": 2,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 2
           }
         },
         {
@@ -2995,7 +2989,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 4,
       "hard": 1,
       "label": "กุมภาพันธ์ 2570",
       "month": 2,
@@ -3013,17 +3007,17 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 0.8, 3/5 agree [chinese 0, japanese 1.5, korean 1.57, thaiIndian 1.14, western -1]",
+          "result": "veryGood 0.8, 4/5 agree [chinese 0.79, japanese 1.5, korean 1.57, thaiIndian 1.14, western -1]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 0.5, 2/4 agree [chinese 0, korean 2, thaiIndian 0.5, western -1]",
-          "home": "veryGood 1.75, 2/3 agree [chinese 0, korean 2, thaiIndian 1.5]",
-          "love": "veryGood 0.88, 3/5 agree [chinese 0, japanese 2, korean 1, thaiIndian 1.5, western -1]",
-          "money": "veryGood 0.63, 3/5 agree [chinese 0, japanese 1, korean 1, thaiIndian 1.5, western -1]",
-          "study": "veryGood 2, 2/3 agree [chinese 0, korean 2, thaiIndian 2]",
-          "travel": "veryGood 1.33, 3/4 agree [chinese 0, japanese 2, korean 1, thaiIndian 1]",
-          "work": "veryGood 1, 2/4 agree [chinese 0, japanese 1, korean 2, thaiIndian 0]"
+          "health": "veryGood 0.63, 3/4 agree [chinese 1, korean 2, thaiIndian 0.5, western -1]",
+          "home": "veryGood 1.5, 3/3 agree [chinese 1, korean 2, thaiIndian 1.5]",
+          "love": "veryGood 0.8, 4/5 agree [chinese 0.5, japanese 2, korean 1, thaiIndian 1.5, western -1]",
+          "money": "veryGood 0.6, 4/5 agree [chinese 0.5, japanese 1, korean 1, thaiIndian 1.5, western -1]",
+          "study": "veryGood 1.67, 3/3 agree [chinese 1, korean 2, thaiIndian 2]",
+          "travel": "veryGood 1.13, 4/4 agree [chinese 0.5, japanese 2, korean 1, thaiIndian 1]",
+          "work": "veryGood 1, 3/4 agree [chinese 1, japanese 1, korean 2, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -3036,15 +3030,15 @@
           "term": "เสาเดือน 乙巳 (月柱) เดือนจีนเริ่มราววันที่ 6",
           "text": "ต้นเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน ปลายเดือนเด่นเรื่องเพื่อน หุ้นส่วน และการแข่งขันพอดีๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องลูกและแผนข้างหน้า",
           "title": "ต้นเดือนเรื่องคนช่วย ปลายเดือนเรื่องเพื่อน",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 2,
+            "home": 2,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 1
           }
         },
         {
@@ -3143,37 +3137,36 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 3,
       "hard": 1,
       "label": "พฤษภาคม 2570",
       "month": 5,
       "together": {
         "overall": {
-          "avoid": [
-            "work",
-            "travel",
-            "study"
-          ],
+          "avoid": [],
           "good": [
             "money",
             "love",
+            "health",
+            "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "work",
+            "travel"
+          ],
           "none": [],
-          "result": "veryGood 0.81, 2/5 agree [chinese -0.57, japanese 2, korean 0, thaiIndian 0, western 1]",
-          "split": [
-            "health"
-          ]
+          "result": "veryGood 1.05, 3/5 agree [chinese 0.14, japanese 2, korean 0, thaiIndian 0, western 1]",
+          "split": []
         },
         "topics": {
-          "health": "split 0, 1/4 agree [chinese -1, korean 0, thaiIndian 0, western 1]",
-          "home": "good 0.25, 1/4 agree [chinese -0.5, korean 0, thaiIndian 0, western 1]",
-          "love": "veryGood 0.75, 1/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 0]",
-          "money": "veryGood 0.75, 1/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 0]",
-          "study": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
-          "travel": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
-          "work": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]"
+          "health": "veryGood 0.5, 1/4 agree [chinese 0, korean 0, thaiIndian 0, western 1]",
+          "home": "veryGood 0.75, 2/4 agree [chinese 0.5, korean 0, thaiIndian 0, western 1]",
+          "love": "veryGood 1, 1/4 agree [chinese 0, japanese 2, korean 0, thaiIndian 0]",
+          "money": "veryGood 1, 1/4 agree [chinese 0, japanese 2, korean 0, thaiIndian 0]",
+          "study": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "work": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -3184,17 +3177,17 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛亥 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ต้องระวังทั้งสองช่วง มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ต้องระวังทั้งสองช่วง ทั้งปีนี้ช่วยหนุนอยู่ด้วย มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
           "title": "ต้นเดือนเรื่องเงินประจำ ปลายเดือนเรื่องแรงกดดัน",
-          "tone": "hard",
+          "tone": "mixed",
           "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -2,
-            "study": -1,
-            "travel": -1,
-            "work": -2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -3295,36 +3288,35 @@
         }
       ],
       "good": 2,
-      "hard": 3,
+      "hard": 2,
       "label": "พฤศจิกายน 2570",
       "month": 11,
       "together": {
         "overall": {
-          "avoid": [
-            "home"
-          ],
+          "avoid": [],
           "good": [
             "work",
+            "money",
             "love",
             "health",
             "travel",
             "study"
           ],
-          "mixed": [],
+          "mixed": [
+            "home"
+          ],
           "none": [],
-          "result": "veryGood 0.56, 3/5 agree [chinese -1.21, japanese 1.5, korean 0, thaiIndian 0.93, western 1]",
-          "split": [
-            "money"
-          ]
+          "result": "veryGood 0.72, 3/5 agree [chinese -0.57, japanese 1.5, korean 0, thaiIndian 0.93, western 1]",
+          "split": []
         },
         "topics": {
-          "health": "good 0.17, 2/4 agree [chinese -1, korean 0, thaiIndian 0.5, western 1]",
-          "home": "avoid -0.5, 1/3 agree [chinese -1, korean 0, thaiIndian 0]",
-          "love": "veryGood 0.67, 2/4 agree [chinese -1, japanese 2, korean 0, thaiIndian 1]",
-          "money": "split 0, 2/4 agree [chinese -2, japanese 1, korean 0, thaiIndian 1]",
-          "study": "veryGood 0.5, 1/3 agree [chinese -1, korean 0, thaiIndian 2]",
-          "travel": "veryGood 0.67, 2/4 agree [chinese -1, japanese 2, korean 0, thaiIndian 1]",
-          "work": "good 0.17, 2/4 agree [chinese -1.5, japanese 1, korean 0, thaiIndian 1]"
+          "health": "good 0.33, 2/4 agree [chinese -0.5, korean 0, thaiIndian 0.5, western 1]",
+          "home": "mixed -0.25, 2/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
+          "love": "veryGood 0.83, 2/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 1]",
+          "money": "good 0.33, 2/4 agree [chinese -1, japanese 1, korean 0, thaiIndian 1]",
+          "study": "veryGood 0.75, 1/3 agree [chinese -0.5, korean 0, thaiIndian 2]",
+          "travel": "veryGood 0.83, 2/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 1]",
+          "work": "veryGood 0.5, 2/4 agree [chinese -0.5, japanese 1, korean 0, thaiIndian 1]"
         }
       },
       "tone": "good",
@@ -3460,9 +3452,9 @@
         "year": 2027
       },
       "term": "สาเฑสาตี: ดาวเสาร์จรเข้าราศีที่ 2 จากดวงจันทร์ของคุณ ทั้งช่วงจบวันที่ 17 เม.ย. 2573",
-      "text": "เรื่องเงินและครอบครัวต้องดูแลเป็นพิเศษ พูดกันดีๆ และตั้งงบใช้จ่ายไว้ สิ่งที่พยายามไว้ก่อนหน้านี้เริ่มเห็นผล ช่วงนี้ไปจนถึง 17 เม.ย. 2573 หลายคนผ่านช่วงนี้แล้วชีวิตมั่นคงขึ้น ไม่ต้องกลัว",
+      "text": "เรื่องเงินและครอบครัวต้องดูแลเป็นพิเศษ พูดกันดีๆ และตั้งงบใช้จ่ายไว้ สิ่งที่พยายามไว้ก่อนหน้านี้เริ่มเห็นผล ช่วงนี้ไปจนถึง 17 เม.ย. 2573 ดูจากดวงคุณเอง ช่วงนี้กลางๆ ไม่หนักไม่เบา",
       "title": "ถึงช่วงท้ายของเจ็ดปีครึ่งที่ต้องค่อยเป็นค่อยไป",
-      "tone": "hard"
+      "tone": "mixed"
     },
     {
       "art": "western",
@@ -4007,15 +3999,15 @@
           "term": "เสาเดือน 壬寅 (月柱) เดือนจีนเริ่มราววันที่ 6",
           "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องระวัง ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ เรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้ามีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องแรงกดดัน ปลายเดือนเรื่องความรู้เฉพาะ",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 2,
+            "home": 2,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 2
           }
         },
         {
@@ -4120,7 +4112,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 4,
       "hard": 1,
       "label": "กุมภาพันธ์ 2570",
       "month": 2,
@@ -4138,17 +4130,17 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 0.8, 3/5 agree [chinese 0, japanese 1.5, korean 1.57, thaiIndian 1.14, western -1]",
+          "result": "veryGood 0.8, 4/5 agree [chinese 0.79, japanese 1.5, korean 1.57, thaiIndian 1.14, western -1]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 0.5, 2/4 agree [chinese 0, korean 2, thaiIndian 0.5, western -1]",
-          "home": "veryGood 1.75, 2/3 agree [chinese 0, korean 2, thaiIndian 1.5]",
-          "love": "veryGood 0.88, 3/5 agree [chinese 0, japanese 2, korean 1, thaiIndian 1.5, western -1]",
-          "money": "veryGood 0.63, 3/5 agree [chinese 0, japanese 1, korean 1, thaiIndian 1.5, western -1]",
-          "study": "veryGood 2, 2/3 agree [chinese 0, korean 2, thaiIndian 2]",
-          "travel": "veryGood 1.33, 3/4 agree [chinese 0, japanese 2, korean 1, thaiIndian 1]",
-          "work": "veryGood 1, 2/4 agree [chinese 0, japanese 1, korean 2, thaiIndian 0]"
+          "health": "veryGood 0.63, 3/4 agree [chinese 1, korean 2, thaiIndian 0.5, western -1]",
+          "home": "veryGood 1.5, 3/3 agree [chinese 1, korean 2, thaiIndian 1.5]",
+          "love": "veryGood 0.8, 4/5 agree [chinese 0.5, japanese 2, korean 1, thaiIndian 1.5, western -1]",
+          "money": "veryGood 0.6, 4/5 agree [chinese 0.5, japanese 1, korean 1, thaiIndian 1.5, western -1]",
+          "study": "veryGood 1.67, 3/3 agree [chinese 1, korean 2, thaiIndian 2]",
+          "travel": "veryGood 1.13, 4/4 agree [chinese 0.5, japanese 2, korean 1, thaiIndian 1]",
+          "work": "veryGood 1, 3/4 agree [chinese 1, japanese 1, korean 2, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -4311,15 +4303,15 @@
           "term": "เสาเดือน 甲辰 (月柱) เดือนจีนเริ่มราววันที่ 6",
           "text": "ต้นเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี ปลายเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น แต่ต้องระวัง ระวังเรื่องงาน และเรื่องครอบครัวและผู้ใหญ่",
           "title": "ต้นเดือนเรื่องความรู้เฉพาะ ปลายเดือนเรื่องฝีมือ",
-          "tone": "hard",
+          "tone": "mixed",
           "topics": {
-            "health": -2,
-            "home": -2,
-            "love": -1,
-            "money": -1,
-            "study": -2,
-            "travel": -1,
-            "work": -1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -4420,36 +4412,35 @@
         }
       ],
       "good": 1,
-      "hard": 1,
+      "hard": 0,
       "label": "เมษายน 2570",
       "month": 4,
       "together": {
         "overall": {
           "avoid": [
-            "health",
-            "home"
+            "health"
           ],
           "good": [
-            "work"
-          ],
-          "mixed": [
+            "work",
             "money",
             "love",
             "travel",
-            "study"
+            "study",
+            "home"
           ],
+          "mixed": [],
           "none": [],
-          "result": "good 0.12, 1/5 agree [chinese -0.14, japanese 0.5, korean 0, thaiIndian 0, western 0]",
+          "result": "good 0.36, 2/5 agree [chinese 0.57, japanese 0.5, korean 0, thaiIndian 0, western 0]",
           "split": []
         },
         "topics": {
-          "health": "avoid -0.83, 3/5 agree [chinese -0.5, japanese -1, korean 0, thaiIndian 0, western -1]",
-          "home": "avoid -0.5, 1/4 agree [chinese -0.5, korean 0, thaiIndian 0, western 0]",
-          "love": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
-          "money": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
-          "study": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
-          "travel": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
-          "work": "veryGood 1, 2/5 agree [chinese 0, japanese 2, korean 0, thaiIndian 0, western 1]"
+          "health": "avoid -0.5, 2/5 agree [chinese 0.5, japanese -1, korean 0, thaiIndian 0, western -1]",
+          "home": "veryGood 0.5, 1/4 agree [chinese 0.5, korean 0, thaiIndian 0, western 0]",
+          "love": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "money": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "study": "veryGood 1, 1/3 agree [chinese 1, korean 0, thaiIndian 0]",
+          "travel": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "work": "veryGood 1.17, 3/5 agree [chinese 0.5, japanese 2, korean 0, thaiIndian 0, western 1]"
         }
       },
       "tone": "good",
@@ -4462,15 +4453,15 @@
           "term": "เสาเดือน 乙巳 (月柱) เดือนจีนเริ่มราววันที่ 6",
           "text": "ต้นเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน ปลายเดือนเด่นเรื่องเพื่อน หุ้นส่วน และการแข่งขันพอดีๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องลูกและแผนข้างหน้า",
           "title": "ต้นเดือนเรื่องคนช่วย ปลายเดือนเรื่องเพื่อน",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 2,
+            "home": 2,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 1
           }
         },
         {
@@ -4569,37 +4560,36 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 3,
       "hard": 1,
       "label": "พฤษภาคม 2570",
       "month": 5,
       "together": {
         "overall": {
-          "avoid": [
-            "work",
-            "travel",
-            "study"
-          ],
+          "avoid": [],
           "good": [
             "money",
             "love",
+            "health",
+            "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "work",
+            "travel"
+          ],
           "none": [],
-          "result": "veryGood 0.81, 2/5 agree [chinese -0.57, japanese 2, korean 0, thaiIndian 0, western 1]",
-          "split": [
-            "health"
-          ]
+          "result": "veryGood 1.05, 3/5 agree [chinese 0.14, japanese 2, korean 0, thaiIndian 0, western 1]",
+          "split": []
         },
         "topics": {
-          "health": "split 0, 1/4 agree [chinese -1, korean 0, thaiIndian 0, western 1]",
-          "home": "good 0.25, 1/4 agree [chinese -0.5, korean 0, thaiIndian 0, western 1]",
-          "love": "veryGood 0.75, 1/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 0]",
-          "money": "veryGood 0.75, 1/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 0]",
-          "study": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
-          "travel": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
-          "work": "avoid -0.5, 1/3 agree [chinese -0.5, korean 0, thaiIndian 0]"
+          "health": "veryGood 0.5, 1/4 agree [chinese 0, korean 0, thaiIndian 0, western 1]",
+          "home": "veryGood 0.75, 2/4 agree [chinese 0.5, korean 0, thaiIndian 0, western 1]",
+          "love": "veryGood 1, 1/4 agree [chinese 0, japanese 2, korean 0, thaiIndian 0]",
+          "money": "veryGood 1, 1/4 agree [chinese 0, japanese 2, korean 0, thaiIndian 0]",
+          "study": "veryGood 0.5, 1/3 agree [chinese 0.5, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "work": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -5362,17 +5352,17 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛亥 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ต้องระวังทั้งสองช่วง มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ต้องระวังทั้งสองช่วง ทั้งปีนี้ช่วยหนุนอยู่ด้วย มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
           "title": "ต้นเดือนเรื่องเงินประจำ ปลายเดือนเรื่องแรงกดดัน",
-          "tone": "hard",
+          "tone": "mixed",
           "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -2,
-            "study": -1,
-            "travel": -1,
-            "work": -2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -5473,36 +5463,35 @@
         }
       ],
       "good": 2,
-      "hard": 3,
+      "hard": 2,
       "label": "พฤศจิกายน 2570",
       "month": 11,
       "together": {
         "overall": {
-          "avoid": [
-            "home"
-          ],
+          "avoid": [],
           "good": [
             "work",
+            "money",
             "love",
             "health",
             "travel",
             "study"
           ],
-          "mixed": [],
+          "mixed": [
+            "home"
+          ],
           "none": [],
-          "result": "veryGood 0.56, 3/5 agree [chinese -1.21, japanese 1.5, korean 0, thaiIndian 0.93, western 1]",
-          "split": [
-            "money"
-          ]
+          "result": "veryGood 0.72, 3/5 agree [chinese -0.57, japanese 1.5, korean 0, thaiIndian 0.93, western 1]",
+          "split": []
         },
         "topics": {
-          "health": "good 0.17, 2/4 agree [chinese -1, korean 0, thaiIndian 0.5, western 1]",
-          "home": "avoid -0.5, 1/3 agree [chinese -1, korean 0, thaiIndian 0]",
-          "love": "veryGood 0.67, 2/4 agree [chinese -1, japanese 2, korean 0, thaiIndian 1]",
-          "money": "split 0, 2/4 agree [chinese -2, japanese 1, korean 0, thaiIndian 1]",
-          "study": "veryGood 0.5, 1/3 agree [chinese -1, korean 0, thaiIndian 2]",
-          "travel": "veryGood 0.67, 2/4 agree [chinese -1, japanese 2, korean 0, thaiIndian 1]",
-          "work": "good 0.17, 2/4 agree [chinese -1.5, japanese 1, korean 0, thaiIndian 1]"
+          "health": "good 0.33, 2/4 agree [chinese -0.5, korean 0, thaiIndian 0.5, western 1]",
+          "home": "mixed -0.25, 2/3 agree [chinese -0.5, korean 0, thaiIndian 0]",
+          "love": "veryGood 0.83, 2/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 1]",
+          "money": "good 0.33, 2/4 agree [chinese -1, japanese 1, korean 0, thaiIndian 1]",
+          "study": "veryGood 0.75, 1/3 agree [chinese -0.5, korean 0, thaiIndian 2]",
+          "travel": "veryGood 0.83, 2/4 agree [chinese -0.5, japanese 2, korean 0, thaiIndian 1]",
+          "work": "veryGood 0.5, 2/4 agree [chinese -0.5, japanese 1, korean 0, thaiIndian 1]"
         }
       },
       "tone": "good",
@@ -5513,17 +5502,17 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 壬子 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ต้องระวังทั้งสองช่วง ระวังเรื่องบ้านและชีวิตคู่ เรื่องครอบครัวและผู้ใหญ่มีทั้งคนช่วยและเรื่องขัดใจ",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ต้องระวังทั้งสองช่วง ทั้งปีนี้ช่วยหนุนอยู่ด้วย ระวังเรื่องบ้านและชีวิตคู่ เรื่องครอบครัวและผู้ใหญ่มีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องแรงกดดัน ปลายเดือนเรื่องตำแหน่ง",
-          "tone": "hard",
+          "tone": "mixed",
           "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -1,
-            "study": -1,
-            "travel": -1,
-            "work": -2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -5624,7 +5613,7 @@
         }
       ],
       "good": 2,
-      "hard": 2,
+      "hard": 1,
       "label": "ธันวาคม 2570",
       "month": 12,
       "together": {
@@ -5636,23 +5625,22 @@
             "love",
             "health",
             "travel",
-            "study"
+            "study",
+            "home"
           ],
           "mixed": [],
           "none": [],
-          "result": "split -0.07, 3/5 agree [chinese -0.57, japanese -1, korean 1.14, thaiIndian 1.07, western -1]",
-          "split": [
-            "home"
-          ]
+          "result": "split 0.05, 2/5 agree [chinese 0, japanese -1, korean 1.14, thaiIndian 1.07, western -1]",
+          "split": []
         },
         "topics": {
-          "health": "good 0.13, 2/4 agree [chinese -0.5, korean 1, thaiIndian 1, western -1]",
-          "home": "split 0, 2/4 agree [chinese -0.5, korean 1, thaiIndian 0.5, western -1]",
-          "love": "veryGood 0.5, 2/3 agree [chinese -0.5, korean 1, thaiIndian 1]",
-          "money": "good 0.13, 2/4 agree [chinese -0.5, japanese -1, korean 1, thaiIndian 1]",
-          "study": "veryGood 0.83, 2/3 agree [chinese -0.5, korean 1, thaiIndian 2]",
-          "travel": "good 0.13, 2/4 agree [chinese -0.5, japanese -1, korean 1, thaiIndian 1]",
-          "work": "good 0.25, 2/4 agree [chinese -1, japanese -1, korean 2, thaiIndian 1]"
+          "health": "good 0.33, 2/4 agree [chinese 0, korean 1, thaiIndian 1, western -1]",
+          "home": "good 0.17, 2/4 agree [chinese 0, korean 1, thaiIndian 0.5, western -1]",
+          "love": "veryGood 1, 2/3 agree [chinese 0, korean 1, thaiIndian 1]",
+          "money": "good 0.33, 2/4 agree [chinese 0, japanese -1, korean 1, thaiIndian 1]",
+          "study": "veryGood 1.5, 2/3 agree [chinese 0, korean 1, thaiIndian 2]",
+          "travel": "good 0.33, 2/4 agree [chinese 0, japanese -1, korean 1, thaiIndian 1]",
+          "work": "veryGood 0.67, 2/4 agree [chinese 0, japanese -1, korean 2, thaiIndian 1]"
         }
       },
       "tone": "mixed",

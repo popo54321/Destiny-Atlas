@@ -3,12 +3,13 @@
 // words. The Chinese terms stay as small grey notes or under "Details".
 import type { Element } from '../../core/ganzhi/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
+import type { HelpResult } from './helping.ts'
 import type { StrengthLabel, Structure } from './strength.ts'
 import { ELEMENT_PLAIN } from './plain.ts'
 
 export interface PlainAnalysisWords {
   strengthTitle: string
-  strength: (label: StrengthLabel, percent: number) => string
+  strength: (label: StrengthLabel, percent: number, chart?: HelpResult['chart']) => string
   patternLead: string
   helps: string
   goEasy: string
@@ -33,8 +34,8 @@ export interface PlainAnalysisWords {
 
 const EN: PlainAnalysisWords = {
   strengthTitle: 'How strong you are and what helps you',
-  strength: (label, p) =>
-    ({
+  strength: (label, p, chart) =>
+    chart === 'follow' ? `You do best by joining what is already strong around you: only ${p}% of your chart is on your own side.` : ({
       'Very strong': `You have a lot of energy of your own: ${p}% of your chart backs you. Give it somewhere to go.`,
       Strong: `You have plenty of energy of your own: ${p}% of your chart backs you.`,
       Balanced: `Your energy is fairly even: ${p}% of your chart backs you.`,
@@ -63,8 +64,8 @@ const EN: PlainAnalysisWords = {
 
 const TH: PlainAnalysisWords = {
   strengthTitle: 'ดวงคุณแข็งแค่ไหน และอะไรช่วยคุณได้',
-  strength: (label, p) =>
-    ({
+  strength: (label, p, chart) =>
+    chart === 'follow' ? `คุณจะไปได้ดีถ้าไปกับคนหรืองานที่กำลังไปได้ดีอยู่แล้ว (ดวงหนุนตัวคุณเองแค่ ${p}%)` : ({
       'Very strong': `คุณเป็นคนเข้มแข็งมาก (ดวงหนุน ${p}%) ควรหางานหรือเป้าหมายให้ได้ใช้ความสามารถเต็มที่`,
       Strong: `คุณเป็นคนเข้มแข็ง พึ่งตัวเองได้ (ดวงหนุน ${p}%)`,
       Balanced: `ดวงคุณค่อนข้างสมดุล (ดวงหนุน ${p}%)`,

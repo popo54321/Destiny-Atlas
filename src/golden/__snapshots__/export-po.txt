@@ -56,6 +56,7 @@ Ten Gods share: Direct Resource 32.22%, Friend 14.44%, Eating God 13.33%, Direct
 
 #### The app's own analysis (check it, do not just repeat it)
 Day Master strength: Strong (56.67% support; month 辰 Earth, 相)
+Settled by: support or restrain (扶抑); roots 3
 Favourable elements: Wood, Water. Unfavourable: Earth, Metal, Fire
 Pattern: 正印格 Direct Resource pattern
 Symbolic stars: 天乙貴人 Nobleman in day; 文昌 Intelligence in hour; 羊刃 Sword (Goat Blade) in year; 亡神 Death God in hour; 驛馬 Travelling Horse in hour; 國印貴人 National Seal in hour; 福星貴人 Fortune Star in hour; 國印貴人 National Seal in year; 紅鸞 Red Phoenix in hour; 寡宿 Lonesome in day
@@ -101,9 +102,11 @@ Supporting points (Companion and Resource) are 56.67% of the chart.
 
 The month branch 辰 is Earth, so the Day Master is 相 in its season (supported).
 
+The points are close, so roots (通根) come next: strong in the hour, light in the year, a weight of 3, and a birth month that feeds you. That makes the Day Master strong.
+
 Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against.
 
-The old climate table 窮通寶鑑, which looks at heat and cold, names 壬 (Water) and 甲 (Wood), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 壬 (Water) and 甲 (Wood), in that order, for this birth month. It leads only when it asks for warmth in winter or water in summer. Here strength decides, and the table is a second view.
 
 Useful elements: Wood 木 and Water 水. Elements to go easy on: Earth 土, Metal 金 and Fire 火.
 
@@ -190,7 +193,9 @@ Your luck pillars run forwards in ten-year steps from 2001.
 
 Now, 2021 to 2031, the luck pillar 辛未 (Metal over Earth) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 未–戌 destruction (your year pillar); 未–戌 punishment (bullying) (your year pillar); Same pillar as your day pillar (辛未) (your day pillar). Themes: Friend (比肩): Teamwork, partners and friends come forward, along with more competition for the same resources. Good for independence, less so for sharing money. Indirect Resource (偏印): Study, research, spiritual interests and solitude. Good for specialist skills; can feel isolated.
 
-Next, 2031 to 2041, 壬申 (Water over Metal) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 申–巳 combine (Water) (your hour pillar); 申–巳 destruction (your hour pillar); 申–巳 punishment (ungrateful) (your hour pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
+Next, 2031 to 2041, 壬申 (Water over Metal) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 申–巳 combine (Water) (your hour pillar); 申–巳 destruction (your hour pillar); 申–巳 punishment (ungrateful) (your hour pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
+
+- Your strongest decades: 2061 to 2071 (乙亥) and 2071 to 2081 (丙子).
 
 #### The years ahead 流年
 
@@ -199,6 +204,9 @@ Next, 2031 to 2041, 壬申 (Water over Metal) adds to what your chart already ha
 2027, the year 丁未 (Fire over Earth) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 未–戌 destruction (your year pillar); 未–戌 punishment (bullying) (your year pillar); 丁–癸 clash (your hour pillar). Themes: Seven Killings (七杀): Big tests, competition and chances to take charge. Good for bold moves if prepared; mind health and stress. Indirect Resource (偏印): Study, research, spiritual interests and solitude. Good for specialist skills; can feel isolated.
 
 2028, the year 戊申 (Earth over Metal) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 戊–癸 combine (Fire) (your hour pillar); 申–巳 combine (Water) (your hour pillar); 申–巳 destruction (your hour pillar); 申–巳 punishment (ungrateful) (your hour pillar). Themes: Direct Resource (正印): Help from mentors, study, credentials, property and rest. Good for learning; avoid becoming passive. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
+
+- Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.
+- After these three, your next good year is 2032.
 
 #### Practical advice 開運
 
@@ -230,9 +238,9 @@ These secondary pillars add detail to the main chart.
 
 Fields: date weekday | day pillar (納音) | month pillar | lunar date | 建除 officer | 黃道/黑道 day and its god | 28 mansion (lucky + / unlucky -) | clash and 煞 direction | 宜 suitable | 忌 avoid | 黃道 hours | solar term | for you (verdict; day stem / branch Ten Gods; links to your pillars)
 
-- 2026-12-15 Tue | 癸亥 (大海水) | 庚子 | 冬月初七 | 闭 Close | 黑道 朱雀 | 尾+ | 冲(丁巳)蛇 煞西 | 宜 沐浴 冠笄 补垣 塞穴 裁衣 修造 作梁 开柱眼 安碓磑 筑堤 开厕 断蚁 | 忌 移徙 入宅 嫁娶 祈福 开光 掘井 | 丑辰午未戌亥 | - | mixed (食神 Eating God / 伤官 Hurting Officer; 天干合 month, 六冲 hour)
+- 2026-12-15 Tue | 癸亥 (大海水) | 庚子 | 冬月初七 | 闭 Close | 黑道 朱雀 | 尾+ | 冲(丁巳)蛇 煞西 | 宜 沐浴 冠笄 补垣 塞穴 裁衣 修造 作梁 开柱眼 安碓磑 筑堤 开厕 断蚁 | 忌 移徙 入宅 嫁娶 祈福 开光 掘井 | 丑辰午未戌亥 | - | favourable (食神 Eating God / 伤官 Hurting Officer; 天干合 month, 六冲 hour)
 - 2026-12-16 Wed | 甲子 (海中金) | 庚子 | 冬月初八 | 建 Establish | 黃道 金匮 | 箕+ | 冲(戊午)马 煞南 | 宜 交易 进人口 祭祀 沐浴 捕捉 入殓 除服 成服 安葬 谢土 启钻 修坟 | 忌 斋醮 入宅 修造 动土 破土 | 子丑卯午申酉 | - | favourable (正财 Direct Wealth / 食神 Eating God; 六害 day, 半合 month)
-- 2026-12-17 Thu | 乙丑 (海中金) | 庚子 | 冬月初九 | 除 Remove | 黃道 天德 | 斗+ | 冲(己未)羊 煞东 | 宜 嫁娶 纳采 订盟 造车器 祭祀 祈福 造庙 安香 出火 出行 归宁 入学 入宅 交易 立券 求医 治病 修造 动土 竖柱 上梁 盖屋 起基 安门 | 忌 斋醮 伐木 作梁 安葬 行丧 | 寅卯巳申戌亥 | - | challenging (偏财 Indirect Wealth / 偏印 Indirect Resource; 刑 year, 六破 month, 天干冲 day, 六冲 day, 刑 day, 反吟/天克地冲 day)
+- 2026-12-17 Thu | 乙丑 (海中金) | 庚子 | 冬月初九 | 除 Remove | 黃道 天德 | 斗+ | 冲(己未)羊 煞东 | 宜 嫁娶 纳采 订盟 造车器 祭祀 祈福 造庙 安香 出火 出行 归宁 入学 入宅 交易 立券 求医 治病 修造 动土 竖柱 上梁 盖屋 起基 安门 | 忌 斋醮 伐木 作梁 安葬 行丧 | 寅卯巳申戌亥 | - | mixed (偏财 Indirect Wealth / 偏印 Indirect Resource; 刑 year, 六破 month, 天干冲 day, 六冲 day, 刑 day, 反吟/天克地冲 day)
 - 2026-12-18 Fri | 丙寅 (炉中火) | 庚子 | 冬月初十 | 满 Full | 黑道 白虎 | 牛- | 冲(庚申)猴 煞北 | 宜 纳采 订盟 开市 交易 立券 出行 会亲友 安机械 竖柱 上梁 平治道涂 伐木 拆卸 盖屋 起基 安床 安门 解除 安葬 启钻 除服 成服 修坟 立碑 移柩 入殓 | 忌 嫁娶 动土 破土 祈福 出火 入宅 | 子丑辰巳未戌 | - | mixed (正官 Direct Officer / 正财 Direct Wealth; 天干合 day, 六害 hour, 刑 hour)
 - 2026-12-19 Sat | 丁卯 (炉中火) | 庚子 | 冬月十一 | 平 Balance | 黃道 玉堂 | 女- | 冲(辛酉)鸡 煞西 | 宜 祭祀 平治道涂 除服 成服 安葬 馀事勿取 | 忌 嫁娶 入宅 纳采 订盟 掘井 | 子寅卯午未酉 | - | mixed (七杀 Seven Killings / 偏财 Indirect Wealth; 六合 year, 六害 month, 天干冲 hour, 半合 day)
 - 2026-12-20 Sun | 戊辰 (大林木) | 庚子 | 冬月十二 | 定 Stable | 黑道 天牢 | 虚- | 冲(壬戌)狗 煞南 | 宜 纳采 订盟 祭祀 祈福 开光 安香 出火 出行 会亲友 安机械 修造 动土 竖柱 上梁 盖屋 起基 定磉 安床 安门 拆卸 移徙 造桥 造船 安葬 破土 入殓 | 忌 开市 造庙 置产 掘井 | 寅辰巳申酉亥 | - | challenging (正印 Direct Resource / 正印 Direct Resource; 六冲 year, 自刑 month, 伏吟 month, 天干合 hour)
@@ -240,7 +248,7 @@ Fields: date weekday | day pillar (納音) | month pillar | lunar date | 建除 
 
 - Almanac words used above: 上梁 Setting the main beam; 交易 Trading and deals; 伐木 Felling trees; 会亲友 Meeting friends and family; 作梁 Making beams; 修坟 Repairing a grave; 修造 Repairs and building work; 入学 Starting school; 入宅 Moving into a new home; 入殓 Placing in a coffin; 冠笄 Coming-of-age rite; 出火 Moving the altar out; 出行 Travel; 动土 Breaking ground; 启钻 Opening a grave; 塞穴 Blocking holes; 嫁娶 Wedding; 安床 Placing a bed; 安机械 Installing machinery; 安碓磑 Setting up a mill; 安葬 Burial; 安门 Fitting doors; 安香 Setting up an altar; 定磉 Setting foundation stones; 平治道涂 Road works; 开光 Consecrating statues; 开厕 Building a toilet; 开市 Opening a business; 开柱眼 Drilling pillar holes; 开生坟 Preparing a grave in life; 归宁 Visiting parents after marriage; 成服 Wearing mourning clothes; 拆卸 Dismantling; 捕捉 Catching pests; 掘井 Digging a well; 斋醮 Temple rites; 断蚁 Pest control; 求医 Seeing a doctor; 求嗣 Praying for children; 沐浴 Ritual bathing; 治病 Medical treatment; 畋猎 Hunting; 盖屋 Roofing; 破土 Breaking ground for a grave; 祈福 Praying for blessings; 祭祀 Ancestor offerings; 移徙 Moving house; 移柩 Moving a coffin; 立券 Signing contracts; 立碑 Setting up a headstone; 竖柱 Raising pillars; 筑堤 Building embankments; 纳采 Betrothal gifts; 置产 Buying property; 行丧 Funeral procession; 补垣 Repairing walls; 裁衣 Making clothes; 解除 Cleansing rites; 订盟 Engagement; 谢土 Thanking the earth; 起基 Laying foundations; 进人口 Hiring staff or adopting; 造庙 Building a temple; 造桥 Building a bridge; 造船 Building a boat; 造车器 Building vehicles; 除服 Ending mourning; 馀事勿取 Nothing else.
 - 建除 officers: 建 Establish, 除 Remove, 满 Full, 平 Balance, 定 Stable, 执 Initiate, 破 Destruction, 危 Danger, 成 Success, 收 Receive, 开 Open, 闭 Close.
-- Verdicts weigh the day pillar's elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app's luck and year tables).
+- Verdicts weigh the day pillar's elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app's luck table). A year is weighed together with the ten-year pillar it falls in, and a month with its year.
 
 ## Zi Wei Dou Shu 紫微斗數
 
@@ -1229,9 +1237,14 @@ Dasha balance at birth: Moon 5.88 years
 Mahadashas: Moon 1 Mar 1990 to 29 Feb 2000; Mars 29 Feb 2000 to 1 Mar 2007; Rahu 1 Mar 2007 to 1 Mar 2025; Jupiter 1 Mar 2025 to 1 Mar 2041; Saturn 1 Mar 2041 to 29 Feb 2060; Mercury 29 Feb 2060 to 1 Mar 2077; Ketu 1 Mar 2077 to 29 Feb 2084; Venus 29 Feb 2084 to 1 Mar 2104; Sun 1 Mar 2104 to 2 Mar 2110
 Now: Jupiter mahadasha, Jupiter antardasha (1 Mar 2025 to 19 Apr 2027), Mars pratyantardasha
 Antardashas of Jupiter: Jupiter 1 Mar 2025 to 19 Apr 2027; Saturn 19 Apr 2027 to 30 Oct 2029; Mercury 30 Oct 2029 to 5 Feb 2032; Ketu 5 Feb 2032 to 11 Jan 2033; Venus 11 Jan 2033 to 12 Sep 2035; Sun 12 Sep 2035 to 30 Jun 2036; Moon 30 Jun 2036 to 30 Oct 2037; Mars 30 Oct 2037 to 6 Oct 2038; Rahu 6 Oct 2038 to 1 Mar 2041
-Yogas: Sasa yoga (Saturn in its own or exaltation sign in a kendra); Yogakaraka (Saturn, lord of the 9th and 10th houses); Raja yoga (Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign); Raja yoga (Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign); Dhana yoga (Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect)
+Yogas: Sasa yoga (Saturn in its own or exaltation sign in a kendra; clear, about 9% of births have it); Raja yoga (Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign; weakened, about 86% of births have it); Raja yoga (Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign; weakened, about 86% of births have it); Dhana yoga (Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect; weakened, about 74% of births have it)
+Yogakaraka: Saturn, lord of the 9th and 10th houses
 Doshas: Kuja (Mangal) dosha absent; Kaal Sarp absent; Kemadruma absent
-Saturn now in Pisces, 11th from the Moon. Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, peak from 8 Aug 2029, setting from 31 May 2032); Kantaka Shani (Saturn 4th from the Moon) from 27 Aug 2036 to 13 Jul 2039; Ashtama Shani (Saturn 8th from the Moon) from 8 Dec 2046 to 4 Dec 2049
+Saturn now in Pisces, 11th from the Moon. Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, 2 of 8 points; middle from 8 Aug 2029, 3 of 8 points; setting from 31 May 2032, 1 of 8 points); Saturn steps out from 20 Oct 2027 to 23 Feb 2028; Kantaka Shani (Saturn 4th from the Moon, 4 of 8 points) from 27 Aug 2036 to 13 Jul 2039; Saturn steps out from 22 Oct 2038 to 5 Apr 2039; Ashtama Shani (Saturn 8th from the Moon, 3 of 8 points) from 8 Dec 2046 to 4 Dec 2049; Saturn steps out from 6 Mar 2049 to 10 Jul 2049
+Ashtakavarga (Parashara): all planets by house from the lagna 29 25 31 32 23 29 25 29 30 33 32 19
+Ashtakavarga of Saturn, Aries to Pisces: 2 3 1 5 4 2 4 2 3 3 6 4
+Ashtakavarga of Jupiter, Aries to Pisces: 5 4 6 4 4 4 4 5 5 8 3 4
+Birth time: Close to a border: the rising sign of the marriage chart (navamsa, D9) would be Cancer five minutes earlier. Close to a border: the rising sign of the career chart (dasamsa, D10) would be Leo five minutes earlier. If you can, check the time on your birth certificate.
 
 ### Profile reading
 
@@ -1254,6 +1267,8 @@ The rising degree falls in Mrigashira (pada 1), ruled by Mars, which adds its ow
 Your lagna lord (lagnesha), Venus, is the planet that steers your life. It sits in the 12th, the house of loss and release, so these matters involve expense, distance, foreign places or spiritual life, and is in a friend's sign. It is of middling strength: steady effort brings results.
 
 Moon and Ketu sit in your first house, colouring your looks and manner with mind and detachment.
+
+Your yogakaraka, the planet that helps this lagna most, is Saturn, lord of the 9th and 10th houses. Saturn is well placed in the 10th house, so it can deliver, above all in its dasha. Six of the twelve rising signs have such a planet, so it belongs to your lagna and is not counted among the special patterns below.
 
 Rahu aspects (cast a glance, drishti, on) your first house.
 
@@ -1308,7 +1323,7 @@ Houses are counted whole sign by whole sign from your lagna, as in classical Par
 
 The 10th house (Karma bhava) shows your work. Yours is Kumbha (Aquarius). Its lord Saturn sits in the 10th, the strongest kendra, so these matters show in your career and public life. Saturn is in moolatrikona (its office sign, very strong), vargottama (same sign in the navamsa, which strengthens it). Saturn in the 10th shapes your public role directly.
 
-The Dasamsa (D10), the divisional chart for career, rises in Kanya (Virgo), ruled by Mercury. Together these point to fields such as administration, manufacturing, mining (Saturn); writing, media, IT (Mercury).
+The Dasamsa (D10), the divisional chart for career, rises in Kanya (Virgo), ruled by Mercury. Together these point to fields such as administration, manufacturing, mining (Saturn); writing, media, IT (Mercury). Close to a border: the rising sign of the career chart (dasamsa, D10) would be Leo five minutes earlier. If you can, check the time on your birth certificate.
 
 Money is read from the 2nd house (savings, Dhana bhava) and the 11th (income, Labha bhava), ruled by Mercury and Jupiter. The 2nd lord Mercury is in the 11th, debilitated (neecha, at its weakest). The 11th lord Jupiter is in the 6th, in a great enemy's sign.
 
@@ -1320,7 +1335,7 @@ The 7th house (Kalatra bhava) shows your partner and marriage. Yours is Vrishchi
 
 Venus (Shukra), the planet of love, is in a friend's sign in Aries, in your 12th house.
 
-The Navamsa (D9), the chart of marriage and of your inner strength, rises in Simha (Leo); its 7th sign, Aquarius, ruled by Saturn, is a second view of the spouse.
+The Navamsa (D9), the chart of marriage and of your inner strength, rises in Simha (Leo); its 7th sign, Aquarius, ruled by Saturn, is a second view of the spouse. Close to a border: the rising sign of the marriage chart (navamsa, D9) would be Cancer five minutes earlier. If you can, check the time on your birth certificate.
 
 Kuja dosha (the Mars check made before marriage): not present.
 
@@ -1338,11 +1353,10 @@ For any health concern, see a doctor; astrology is for reflection only.
 
 A yoga is a combination of planets with a known result. Only those whose conditions are fully met in your chart are listed. A yoga gives most in the dasha of the planets that form it.
 
-- Sasa yoga (one of the five great-person yogas (Pancha Mahapurusha), for authority, endurance and leadership of many): Saturn in its own or exaltation sign in a kendra. Saturn is moolatrikona in the 10th house.
-- Yogakaraka (a single planet that rules both a kendra and a trikona, the best planet for this lagna): Saturn, lord of the 9th and 10th houses. Saturn is well placed in the 10th house, so it can deliver, above all in its dasha.
-- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign. Its strength is mixed because Sun sits in the 12th house, a house of struggle and Venus sits in the 12th house, a house of struggle.
-- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign. Its strength is mixed because Mars also rules the 12th and Mercury is debilitated.
-- Dhana yoga (a wealth combination: the lords of income and savings joined to lords of fortune): Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect. Weaker because Jupiter sits in the 6th house, a house of struggle and Venus sits in the 12th house, a house of struggle.
+- Sasa yoga (one of the five great-person yogas (Pancha Mahapurusha), for authority, endurance and leadership of many): Saturn in its own or exaltation sign in a kendra. Saturn is moolatrikona in the 10th house. About 9 in 100 births have it, 8 of them without a weakness. Periods of its planets before 80: Saturn 2041 to 2060.
+- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign. Its strength is mixed because Sun sits in the 12th house, a house of struggle and Venus sits in the 12th house, a house of struggle. About 86 in 100 births have it, 30 of them without a weakness. Its planets have no major period before 80, so it is not counted in the short reading.
+- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign. Its strength is mixed because Mars also rules the 12th and Mercury is debilitated. About 86 in 100 births have it, 30 of them without a weakness. Periods of its planets before 80: Mars 2000 to 2007 and Mercury 2060 to 2077.
+- Dhana yoga (a wealth combination: the lords of income and savings joined to lords of fortune): Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect. Weaker because Jupiter sits in the 6th house, a house of struggle and Venus sits in the 12th house, a house of struggle. About 74 in 100 births have it, 34 of them without a weakness. Periods of its planets before 80: Jupiter 2025 to 2041.
 
 #### Doshas: afflictions and their cancellations दोष · Dosha
 
@@ -1368,21 +1382,24 @@ Next major period: Saturn from 1 Mar 2041: a long period of hard work and slow, 
 - Jupiter–Mercury from 30 Oct 2029 to 5 Feb 2032: a period of study, communication, trade and networking; Mercury rules your 2nd and 5th houses.
 - Jupiter–Ketu from 5 Feb 2032 to 11 Jan 2033: a period of letting go and turning inward; Ketu acts for Venus, the lord of its sign.
 - Jupiter–Venus from 11 Jan 2033 to 12 Sep 2035: a period of relationships, art, comfort and wealth; Venus rules your 1st and 6th houses.
+- The nine pratyantardashas inside Jupiter–Jupiter, around these dates: Jupiter 1 Mar 2025, Saturn 13 Jun 2025, Mercury 14 Oct 2025, Ketu 1 Feb 2026, Venus 19 Mar 2026, Sun 27 Jul 2026, Moon 4 Sep 2026, Mars 8 Nov 2026, Rahu 23 Dec 2026. A few minutes of birth time can move them by weeks.
 
 #### Saturn and Sade Sati साढ़े साती · Sade Sati
 
-Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and is a time of pressure that builds maturity.
+Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and asks for more patience than usual. How it goes depends on each person’s chart.
 
 Saturn is now in Meena (Pisces), the 11th sign from your Moon. You are not in Sade Sati now.
 
 Your next Sade Sati begins on 3 Jun 2027.
 
+Jupiter is now in Simha (Leo), the 4th sign from your Moon, where it has 4 of 8 points for you (even).
+
 Saturn rewards honest work, patience and service. The traditional help is the Hanuman Chalisa or Shani mantra on Saturdays, and charity to the elderly and to working people.
 
-- Sade Sati from 17 Apr 1998 to 26 May 2005 (rising from 17 Apr 1998, peak from 7 Jun 2000, setting from 23 Jul 2002)
-- Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, peak from 8 Aug 2029, setting from 31 May 2032)
-- Sade Sati from 7 Apr 2057 to 9 May 2064 (rising from 7 Apr 2057, peak from 28 May 2059, setting from 11 Jul 2061)
-- Sade Sati from 21 May 2086 to 2 Jul 2093 (rising from 21 May 2086, peak from 18 Jul 2088, setting from 19 Sep 2090)
+- Sade Sati from 17 Apr 1998 to 26 May 2005 (rising from 17 Apr 1998, 2 of 8 points; middle from 7 Jun 2000, 3 of 8 points; setting from 23 Jul 2002, 1 of 8 points); Saturn steps out from 6 Sep 2004 to 13 Jan 2005
+- Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, 2 of 8 points; middle from 8 Aug 2029, 3 of 8 points; setting from 31 May 2032, 1 of 8 points); Saturn steps out from 20 Oct 2027 to 23 Feb 2028
+- Sade Sati from 7 Apr 2057 to 9 May 2064 (rising from 7 Apr 2057, 2 of 8 points; middle from 28 May 2059, 3 of 8 points; setting from 11 Jul 2061, 1 of 8 points); Saturn steps out from 24 Aug 2063 to 6 Feb 2064
+- Sade Sati from 21 May 2086 to 2 Jul 2093 (rising from 21 May 2086, 2 of 8 points; middle from 18 Jul 2088, 3 of 8 points; setting from 19 Sep 2090, 1 of 8 points); Saturn steps out from 10 Nov 2086 to 8 Feb 2087
 
 #### Birth panchang: the five limbs of your birth day जन्म पञ्चाङ्ग · Panchang
 
@@ -1886,6 +1903,7 @@ Ten Gods share: Direct Resource 32.22%, Friend 14.44%, Eating God 13.33%, Direct
 
 #### The app's own analysis (check it, do not just repeat it)
 Day Master strength: Strong (56.67% support; month 辰 Earth, 相)
+Settled by: support or restrain (扶抑); roots 3
 Favourable elements: Wood, Water. Unfavourable: Earth, Metal, Fire
 Pattern: 正印格 Direct Resource pattern
 Symbolic stars: 天乙貴人 Nobleman in day; 文昌 Intelligence in hour; 羊刃 Sword (Goat Blade) in year; 亡神 Death God in hour; 驛馬 Travelling Horse in hour; 國印貴人 National Seal in hour; 福星貴人 Fortune Star in hour; 國印貴人 National Seal in year; 紅鸞 Red Phoenix in hour; 寡宿 Lonesome in day
@@ -1931,9 +1949,11 @@ Supporting points (Companion and Resource) are 56.67% of the chart.
 
 The month branch 辰 is Earth, so the Day Master is 相 in its season (supported).
 
+The points are close, so roots (通根) come next: strong in the hour, light in the year, a weight of 3, and a birth month that feeds you. That makes the Day Master strong.
+
 Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against.
 
-The old climate table 窮通寶鑑, which looks at heat and cold, names 壬 (Water) and 甲 (Wood), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 壬 (Water) and 甲 (Wood), in that order, for this birth month. It leads only when it asks for warmth in winter or water in summer. Here strength decides, and the table is a second view.
 
 Useful elements: Wood 木 and Water 水. Elements to go easy on: Earth 土, Metal 金 and Fire 火.
 
@@ -2020,7 +2040,9 @@ Your luck pillars run forwards in ten-year steps from 2001.
 
 Now, 2021 to 2031, the luck pillar 辛未 (Metal over Earth) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 未–戌 destruction (your year pillar); 未–戌 punishment (bullying) (your year pillar); Same pillar as your day pillar (辛未) (your day pillar). Themes: Friend (比肩): Teamwork, partners and friends come forward, along with more competition for the same resources. Good for independence, less so for sharing money. Indirect Resource (偏印): Study, research, spiritual interests and solitude. Good for specialist skills; can feel isolated.
 
-Next, 2031 to 2041, 壬申 (Water over Metal) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 申–巳 combine (Water) (your hour pillar); 申–巳 destruction (your hour pillar); 申–巳 punishment (ungrateful) (your hour pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
+Next, 2031 to 2041, 壬申 (Water over Metal) brings a mix of helpful and unhelpful energies, so results depend on timing and choices. Interactions: 申–巳 combine (Water) (your hour pillar); 申–巳 destruction (your hour pillar); 申–巳 punishment (ungrateful) (your hour pillar). Themes: Hurting Officer (伤官): Ideas, performance and breaking out of old structures. Mind conflicts with bosses, rules or contracts. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
+
+- Your strongest decades: 2061 to 2071 (乙亥) and 2071 to 2081 (丙子).
 
 #### The years ahead 流年
 
@@ -2029,6 +2051,9 @@ Next, 2031 to 2041, 壬申 (Water over Metal) adds to what your chart already ha
 2027, the year 丁未 (Fire over Earth) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 未–戌 destruction (your year pillar); 未–戌 punishment (bullying) (your year pillar); 丁–癸 clash (your hour pillar). Themes: Seven Killings (七杀): Big tests, competition and chances to take charge. Good for bold moves if prepared; mind health and stress. Indirect Resource (偏印): Study, research, spiritual interests and solitude. Good for specialist skills; can feel isolated.
 
 2028, the year 戊申 (Earth over Metal) adds to what your chart already has too much of, or clashes with it. Move carefully, look after your health and money, and use it to build skills instead of taking big risks. Interactions: 戊–癸 combine (Fire) (your hour pillar); 申–巳 combine (Water) (your hour pillar); 申–巳 destruction (your hour pillar); 申–巳 punishment (ungrateful) (your hour pillar). Themes: Direct Resource (正印): Help from mentors, study, credentials, property and rest. Good for learning; avoid becoming passive. Rob Wealth (劫财): Rivalry and quick decisions. Watch spending, lending and joint ventures; good for pushing hard toward a goal.
+
+- Each year is read together with the ten-year stretch it falls in: seven parts the year, three parts the stretch.
+- After these three, your next good year is 2032.
 
 #### Practical advice 開運
 
@@ -2060,9 +2085,9 @@ These secondary pillars add detail to the main chart.
 
 Fields: date weekday | day pillar (納音) | month pillar | lunar date | 建除 officer | 黃道/黑道 day and its god | 28 mansion (lucky + / unlucky -) | clash and 煞 direction | 宜 suitable | 忌 avoid | 黃道 hours | solar term | for you (verdict; day stem / branch Ten Gods; links to your pillars)
 
-- 2026-12-15 Tue | 癸亥 (大海水) | 庚子 | 冬月初七 | 闭 Close | 黑道 朱雀 | 尾+ | 冲(丁巳)蛇 煞西 | 宜 沐浴 冠笄 补垣 塞穴 裁衣 修造 作梁 开柱眼 安碓磑 筑堤 开厕 断蚁 | 忌 移徙 入宅 嫁娶 祈福 开光 掘井 | 丑辰午未戌亥 | - | mixed (食神 Eating God / 伤官 Hurting Officer; 天干合 month, 六冲 hour)
+- 2026-12-15 Tue | 癸亥 (大海水) | 庚子 | 冬月初七 | 闭 Close | 黑道 朱雀 | 尾+ | 冲(丁巳)蛇 煞西 | 宜 沐浴 冠笄 补垣 塞穴 裁衣 修造 作梁 开柱眼 安碓磑 筑堤 开厕 断蚁 | 忌 移徙 入宅 嫁娶 祈福 开光 掘井 | 丑辰午未戌亥 | - | favourable (食神 Eating God / 伤官 Hurting Officer; 天干合 month, 六冲 hour)
 - 2026-12-16 Wed | 甲子 (海中金) | 庚子 | 冬月初八 | 建 Establish | 黃道 金匮 | 箕+ | 冲(戊午)马 煞南 | 宜 交易 进人口 祭祀 沐浴 捕捉 入殓 除服 成服 安葬 谢土 启钻 修坟 | 忌 斋醮 入宅 修造 动土 破土 | 子丑卯午申酉 | - | favourable (正财 Direct Wealth / 食神 Eating God; 六害 day, 半合 month)
-- 2026-12-17 Thu | 乙丑 (海中金) | 庚子 | 冬月初九 | 除 Remove | 黃道 天德 | 斗+ | 冲(己未)羊 煞东 | 宜 嫁娶 纳采 订盟 造车器 祭祀 祈福 造庙 安香 出火 出行 归宁 入学 入宅 交易 立券 求医 治病 修造 动土 竖柱 上梁 盖屋 起基 安门 | 忌 斋醮 伐木 作梁 安葬 行丧 | 寅卯巳申戌亥 | - | challenging (偏财 Indirect Wealth / 偏印 Indirect Resource; 刑 year, 六破 month, 天干冲 day, 六冲 day, 刑 day, 反吟/天克地冲 day)
+- 2026-12-17 Thu | 乙丑 (海中金) | 庚子 | 冬月初九 | 除 Remove | 黃道 天德 | 斗+ | 冲(己未)羊 煞东 | 宜 嫁娶 纳采 订盟 造车器 祭祀 祈福 造庙 安香 出火 出行 归宁 入学 入宅 交易 立券 求医 治病 修造 动土 竖柱 上梁 盖屋 起基 安门 | 忌 斋醮 伐木 作梁 安葬 行丧 | 寅卯巳申戌亥 | - | mixed (偏财 Indirect Wealth / 偏印 Indirect Resource; 刑 year, 六破 month, 天干冲 day, 六冲 day, 刑 day, 反吟/天克地冲 day)
 - 2026-12-18 Fri | 丙寅 (炉中火) | 庚子 | 冬月初十 | 满 Full | 黑道 白虎 | 牛- | 冲(庚申)猴 煞北 | 宜 纳采 订盟 开市 交易 立券 出行 会亲友 安机械 竖柱 上梁 平治道涂 伐木 拆卸 盖屋 起基 安床 安门 解除 安葬 启钻 除服 成服 修坟 立碑 移柩 入殓 | 忌 嫁娶 动土 破土 祈福 出火 入宅 | 子丑辰巳未戌 | - | mixed (正官 Direct Officer / 正财 Direct Wealth; 天干合 day, 六害 hour, 刑 hour)
 - 2026-12-19 Sat | 丁卯 (炉中火) | 庚子 | 冬月十一 | 平 Balance | 黃道 玉堂 | 女- | 冲(辛酉)鸡 煞西 | 宜 祭祀 平治道涂 除服 成服 安葬 馀事勿取 | 忌 嫁娶 入宅 纳采 订盟 掘井 | 子寅卯午未酉 | - | mixed (七杀 Seven Killings / 偏财 Indirect Wealth; 六合 year, 六害 month, 天干冲 hour, 半合 day)
 - 2026-12-20 Sun | 戊辰 (大林木) | 庚子 | 冬月十二 | 定 Stable | 黑道 天牢 | 虚- | 冲(壬戌)狗 煞南 | 宜 纳采 订盟 祭祀 祈福 开光 安香 出火 出行 会亲友 安机械 修造 动土 竖柱 上梁 盖屋 起基 定磉 安床 安门 拆卸 移徙 造桥 造船 安葬 破土 入殓 | 忌 开市 造庙 置产 掘井 | 寅辰巳申酉亥 | - | challenging (正印 Direct Resource / 正印 Direct Resource; 六冲 year, 自刑 month, 伏吟 month, 天干合 hour)
@@ -2070,7 +2095,7 @@ Fields: date weekday | day pillar (納音) | month pillar | lunar date | 建除 
 
 - Almanac words used above: 上梁 Setting the main beam; 交易 Trading and deals; 伐木 Felling trees; 会亲友 Meeting friends and family; 作梁 Making beams; 修坟 Repairing a grave; 修造 Repairs and building work; 入学 Starting school; 入宅 Moving into a new home; 入殓 Placing in a coffin; 冠笄 Coming-of-age rite; 出火 Moving the altar out; 出行 Travel; 动土 Breaking ground; 启钻 Opening a grave; 塞穴 Blocking holes; 嫁娶 Wedding; 安床 Placing a bed; 安机械 Installing machinery; 安碓磑 Setting up a mill; 安葬 Burial; 安门 Fitting doors; 安香 Setting up an altar; 定磉 Setting foundation stones; 平治道涂 Road works; 开光 Consecrating statues; 开厕 Building a toilet; 开市 Opening a business; 开柱眼 Drilling pillar holes; 开生坟 Preparing a grave in life; 归宁 Visiting parents after marriage; 成服 Wearing mourning clothes; 拆卸 Dismantling; 捕捉 Catching pests; 掘井 Digging a well; 斋醮 Temple rites; 断蚁 Pest control; 求医 Seeing a doctor; 求嗣 Praying for children; 沐浴 Ritual bathing; 治病 Medical treatment; 畋猎 Hunting; 盖屋 Roofing; 破土 Breaking ground for a grave; 祈福 Praying for blessings; 祭祀 Ancestor offerings; 移徙 Moving house; 移柩 Moving a coffin; 立券 Signing contracts; 立碑 Setting up a headstone; 竖柱 Raising pillars; 筑堤 Building embankments; 纳采 Betrothal gifts; 置产 Buying property; 行丧 Funeral procession; 补垣 Repairing walls; 裁衣 Making clothes; 解除 Cleansing rites; 订盟 Engagement; 谢土 Thanking the earth; 起基 Laying foundations; 进人口 Hiring staff or adopting; 造庙 Building a temple; 造桥 Building a bridge; 造船 Building a boat; 造车器 Building vehicles; 除服 Ending mourning; 馀事勿取 Nothing else.
 - 建除 officers: 建 Establish, 除 Remove, 满 Full, 平 Balance, 定 Stable, 执 Initiate, 破 Destruction, 危 Danger, 成 Success, 收 Receive, 开 Open, 闭 Close.
-- Verdicts weigh the day pillar's elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app's luck and year tables).
+- Verdicts weigh the day pillar's elements against your useful elements and its clashes and combinations with your pillars (the same rule as the app's luck table). A year is weighed together with the ten-year pillar it falls in, and a month with its year.
 
 ## Zi Wei Dou Shu 紫微斗數
 
@@ -3059,9 +3084,14 @@ Dasha balance at birth: Moon 5.88 years
 Mahadashas: Moon 1 Mar 1990 to 29 Feb 2000; Mars 29 Feb 2000 to 1 Mar 2007; Rahu 1 Mar 2007 to 1 Mar 2025; Jupiter 1 Mar 2025 to 1 Mar 2041; Saturn 1 Mar 2041 to 29 Feb 2060; Mercury 29 Feb 2060 to 1 Mar 2077; Ketu 1 Mar 2077 to 29 Feb 2084; Venus 29 Feb 2084 to 1 Mar 2104; Sun 1 Mar 2104 to 2 Mar 2110
 Now: Jupiter mahadasha, Jupiter antardasha (1 Mar 2025 to 19 Apr 2027), Mars pratyantardasha
 Antardashas of Jupiter: Jupiter 1 Mar 2025 to 19 Apr 2027; Saturn 19 Apr 2027 to 30 Oct 2029; Mercury 30 Oct 2029 to 5 Feb 2032; Ketu 5 Feb 2032 to 11 Jan 2033; Venus 11 Jan 2033 to 12 Sep 2035; Sun 12 Sep 2035 to 30 Jun 2036; Moon 30 Jun 2036 to 30 Oct 2037; Mars 30 Oct 2037 to 6 Oct 2038; Rahu 6 Oct 2038 to 1 Mar 2041
-Yogas: Sasa yoga (Saturn in its own or exaltation sign in a kendra); Yogakaraka (Saturn, lord of the 9th and 10th houses); Raja yoga (Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign); Raja yoga (Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign); Dhana yoga (Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect)
+Yogas: Sasa yoga (Saturn in its own or exaltation sign in a kendra; clear, about 9% of births have it); Raja yoga (Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign; weakened, about 86% of births have it); Raja yoga (Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign; weakened, about 86% of births have it); Dhana yoga (Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect; weakened, about 74% of births have it)
+Yogakaraka: Saturn, lord of the 9th and 10th houses
 Doshas: Kuja (Mangal) dosha absent; Kaal Sarp absent; Kemadruma absent
-Saturn now in Pisces, 11th from the Moon. Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, peak from 8 Aug 2029, setting from 31 May 2032); Kantaka Shani (Saturn 4th from the Moon) from 27 Aug 2036 to 13 Jul 2039; Ashtama Shani (Saturn 8th from the Moon) from 8 Dec 2046 to 4 Dec 2049
+Saturn now in Pisces, 11th from the Moon. Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, 2 of 8 points; middle from 8 Aug 2029, 3 of 8 points; setting from 31 May 2032, 1 of 8 points); Saturn steps out from 20 Oct 2027 to 23 Feb 2028; Kantaka Shani (Saturn 4th from the Moon, 4 of 8 points) from 27 Aug 2036 to 13 Jul 2039; Saturn steps out from 22 Oct 2038 to 5 Apr 2039; Ashtama Shani (Saturn 8th from the Moon, 3 of 8 points) from 8 Dec 2046 to 4 Dec 2049; Saturn steps out from 6 Mar 2049 to 10 Jul 2049
+Ashtakavarga (Parashara): all planets by house from the lagna 29 25 31 32 23 29 25 29 30 33 32 19
+Ashtakavarga of Saturn, Aries to Pisces: 2 3 1 5 4 2 4 2 3 3 6 4
+Ashtakavarga of Jupiter, Aries to Pisces: 5 4 6 4 4 4 4 5 5 8 3 4
+Birth time: Close to a border: the rising sign of the marriage chart (navamsa, D9) would be Cancer five minutes earlier. Close to a border: the rising sign of the career chart (dasamsa, D10) would be Leo five minutes earlier. If you can, check the time on your birth certificate.
 
 ### Profile reading
 
@@ -3084,6 +3114,8 @@ The rising degree falls in Mrigashira (pada 1), ruled by Mars, which adds its ow
 Your lagna lord (lagnesha), Venus, is the planet that steers your life. It sits in the 12th, the house of loss and release, so these matters involve expense, distance, foreign places or spiritual life, and is in a friend's sign. It is of middling strength: steady effort brings results.
 
 Moon and Ketu sit in your first house, colouring your looks and manner with mind and detachment.
+
+Your yogakaraka, the planet that helps this lagna most, is Saturn, lord of the 9th and 10th houses. Saturn is well placed in the 10th house, so it can deliver, above all in its dasha. Six of the twelve rising signs have such a planet, so it belongs to your lagna and is not counted among the special patterns below.
 
 Rahu aspects (cast a glance, drishti, on) your first house.
 
@@ -3138,7 +3170,7 @@ Houses are counted whole sign by whole sign from your lagna, as in classical Par
 
 The 10th house (Karma bhava) shows your work. Yours is Kumbha (Aquarius). Its lord Saturn sits in the 10th, the strongest kendra, so these matters show in your career and public life. Saturn is in moolatrikona (its office sign, very strong), vargottama (same sign in the navamsa, which strengthens it). Saturn in the 10th shapes your public role directly.
 
-The Dasamsa (D10), the divisional chart for career, rises in Kanya (Virgo), ruled by Mercury. Together these point to fields such as administration, manufacturing, mining (Saturn); writing, media, IT (Mercury).
+The Dasamsa (D10), the divisional chart for career, rises in Kanya (Virgo), ruled by Mercury. Together these point to fields such as administration, manufacturing, mining (Saturn); writing, media, IT (Mercury). Close to a border: the rising sign of the career chart (dasamsa, D10) would be Leo five minutes earlier. If you can, check the time on your birth certificate.
 
 Money is read from the 2nd house (savings, Dhana bhava) and the 11th (income, Labha bhava), ruled by Mercury and Jupiter. The 2nd lord Mercury is in the 11th, debilitated (neecha, at its weakest). The 11th lord Jupiter is in the 6th, in a great enemy's sign.
 
@@ -3150,7 +3182,7 @@ The 7th house (Kalatra bhava) shows your partner and marriage. Yours is Vrishchi
 
 Venus (Shukra), the planet of love, is in a friend's sign in Aries, in your 12th house.
 
-The Navamsa (D9), the chart of marriage and of your inner strength, rises in Simha (Leo); its 7th sign, Aquarius, ruled by Saturn, is a second view of the spouse.
+The Navamsa (D9), the chart of marriage and of your inner strength, rises in Simha (Leo); its 7th sign, Aquarius, ruled by Saturn, is a second view of the spouse. Close to a border: the rising sign of the marriage chart (navamsa, D9) would be Cancer five minutes earlier. If you can, check the time on your birth certificate.
 
 Kuja dosha (the Mars check made before marriage): not present.
 
@@ -3168,11 +3200,10 @@ For any health concern, see a doctor; astrology is for reflection only.
 
 A yoga is a combination of planets with a known result. Only those whose conditions are fully met in your chart are listed. A yoga gives most in the dasha of the planets that form it.
 
-- Sasa yoga (one of the five great-person yogas (Pancha Mahapurusha), for authority, endurance and leadership of many): Saturn in its own or exaltation sign in a kendra. Saturn is moolatrikona in the 10th house.
-- Yogakaraka (a single planet that rules both a kendra and a trikona, the best planet for this lagna): Saturn, lord of the 9th and 10th houses. Saturn is well placed in the 10th house, so it can deliver, above all in its dasha.
-- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign. Its strength is mixed because Sun sits in the 12th house, a house of struggle and Venus sits in the 12th house, a house of struggle.
-- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign. Its strength is mixed because Mars also rules the 12th and Mercury is debilitated.
-- Dhana yoga (a wealth combination: the lords of income and savings joined to lords of fortune): Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect. Weaker because Jupiter sits in the 6th house, a house of struggle and Venus sits in the 12th house, a house of struggle.
+- Sasa yoga (one of the five great-person yogas (Pancha Mahapurusha), for authority, endurance and leadership of many): Saturn in its own or exaltation sign in a kendra. Saturn is moolatrikona in the 10th house. About 9 in 100 births have it, 8 of them without a weakness. Periods of its planets before 80: Saturn 2041 to 2060.
+- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Sun (lord of the 4th) and Venus (lord of the 1st), together in one sign. Its strength is mixed because Sun sits in the 12th house, a house of struggle and Venus sits in the 12th house, a house of struggle. About 86 in 100 births have it, 30 of them without a weakness. Its planets have no major period before 80, so it is not counted in the short reading.
+- Raja yoga (a royal combination: a lord of action (kendra) joined to a lord of fortune (trikona)): Mars (lord of the 7th) and Mercury (lord of the 5th), together in one sign. Its strength is mixed because Mars also rules the 12th and Mercury is debilitated. About 86 in 100 births have it, 30 of them without a weakness. Periods of its planets before 80: Mars 2000 to 2007 and Mercury 2060 to 2077.
+- Dhana yoga (a wealth combination: the lords of income and savings joined to lords of fortune): Jupiter (lord of the 11th) and Venus (lord of the 1st), in mutual aspect. Weaker because Jupiter sits in the 6th house, a house of struggle and Venus sits in the 12th house, a house of struggle. About 74 in 100 births have it, 34 of them without a weakness. Periods of its planets before 80: Jupiter 2025 to 2041.
 
 #### Doshas: afflictions and their cancellations दोष · Dosha
 
@@ -3198,21 +3229,24 @@ Next major period: Saturn from 1 Mar 2041: a long period of hard work and slow, 
 - Jupiter–Mercury from 30 Oct 2029 to 5 Feb 2032: a period of study, communication, trade and networking; Mercury rules your 2nd and 5th houses.
 - Jupiter–Ketu from 5 Feb 2032 to 11 Jan 2033: a period of letting go and turning inward; Ketu acts for Venus, the lord of its sign.
 - Jupiter–Venus from 11 Jan 2033 to 12 Sep 2035: a period of relationships, art, comfort and wealth; Venus rules your 1st and 6th houses.
+- The nine pratyantardashas inside Jupiter–Jupiter, around these dates: Jupiter 1 Mar 2025, Saturn 13 Jun 2025, Mercury 14 Oct 2025, Ketu 1 Feb 2026, Venus 19 Mar 2026, Sun 27 Jul 2026, Moon 4 Sep 2026, Mars 8 Nov 2026, Rahu 23 Dec 2026. A few minutes of birth time can move them by weeks.
 
 #### Saturn and Sade Sati साढ़े साती · Sade Sati
 
-Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and is a time of pressure that builds maturity.
+Sade Sati ("seven and a half") is Saturn's passage through the sign before your Moon, your Moon sign and the sign after it, about seven and a half years in all. It comes roughly every thirty years and asks for more patience than usual. How it goes depends on each person’s chart.
 
 Saturn is now in Meena (Pisces), the 11th sign from your Moon. You are not in Sade Sati now.
 
 Your next Sade Sati begins on 3 Jun 2027.
 
+Jupiter is now in Simha (Leo), the 4th sign from your Moon, where it has 4 of 8 points for you (even).
+
 Saturn rewards honest work, patience and service. The traditional help is the Hanuman Chalisa or Shani mantra on Saturdays, and charity to the elderly and to working people.
 
-- Sade Sati from 17 Apr 1998 to 26 May 2005 (rising from 17 Apr 1998, peak from 7 Jun 2000, setting from 23 Jul 2002)
-- Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, peak from 8 Aug 2029, setting from 31 May 2032)
-- Sade Sati from 7 Apr 2057 to 9 May 2064 (rising from 7 Apr 2057, peak from 28 May 2059, setting from 11 Jul 2061)
-- Sade Sati from 21 May 2086 to 2 Jul 2093 (rising from 21 May 2086, peak from 18 Jul 2088, setting from 19 Sep 2090)
+- Sade Sati from 17 Apr 1998 to 26 May 2005 (rising from 17 Apr 1998, 2 of 8 points; middle from 7 Jun 2000, 3 of 8 points; setting from 23 Jul 2002, 1 of 8 points); Saturn steps out from 6 Sep 2004 to 13 Jan 2005
+- Sade Sati from 3 Jun 2027 to 13 Jul 2034 (rising from 3 Jun 2027, 2 of 8 points; middle from 8 Aug 2029, 3 of 8 points; setting from 31 May 2032, 1 of 8 points); Saturn steps out from 20 Oct 2027 to 23 Feb 2028
+- Sade Sati from 7 Apr 2057 to 9 May 2064 (rising from 7 Apr 2057, 2 of 8 points; middle from 28 May 2059, 3 of 8 points; setting from 11 Jul 2061, 1 of 8 points); Saturn steps out from 24 Aug 2063 to 6 Feb 2064
+- Sade Sati from 21 May 2086 to 2 Jul 2093 (rising from 21 May 2086, 2 of 8 points; middle from 18 Jul 2088, 3 of 8 points; setting from 19 Sep 2090, 1 of 8 points); Saturn steps out from 10 Nov 2086 to 8 Feb 2087
 
 #### Birth panchang: the five limbs of your birth day जन्म पञ्चाङ्ग · Panchang
 
