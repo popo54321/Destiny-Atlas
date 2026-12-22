@@ -34,6 +34,12 @@
 <span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
 </div>
 </div>
+<details class="fold ya-korean">
+<summary class="fold-summary">
+<span class="fold-title">Korea’s New Year fortune book</span>
+<span class="fold-note">Your verse for the year, from your birthday</span>
+</summary>
+</details>
 <h3>Month by month</h3>
 <p class="small muted ya-tap">Tap a month to see what each art says.</p>
 <div class="ya-months">
@@ -2313,6 +2319,12 @@
 <span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
 </div>
 </div>
+<details class="fold ya-korean">
+<summary class="fold-summary">
+<span class="fold-title">หนังสือดวงปีใหม่ของเกาหลี</span>
+<span class="fold-note">คำทำนายทั้งปีจากวันเกิด</span>
+</summary>
+</details>
 <h3>ทีละเดือน</h3>
 <p class="small muted ya-tap">แตะเดือนเพื่อดูว่าแต่ละศาสตร์ว่าอย่างไร</p>
 <div class="ya-months">
