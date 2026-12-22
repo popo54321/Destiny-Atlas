@@ -36,8 +36,8 @@
         {
           "art": "western",
           "term": "Uranus square your Sun, Jupiter opposition your Sun and Jupiter opposition your Mercury (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. A season of growth and luck is testing, often through other people, your core self, though it is fading. A season of growth and luck is testing, often through other people, your thinking, and it is building. You may feel it most around 10 and 24 Sep.",
-          "title": "Focus on your core self and thinking",
+          "text": "A wave of sudden change is putting pressure on your core self, but it is already easing off. A time of growth and luck is testing, often through other people, your core self, but it is already easing off. A time of growth and luck is testing, often through other people, your thinking, and you may notice it more as the weeks go by. You may feel it most around 10 and 24 Sep.",
+          "title": "Mostly about your core self and thinking",
           "tone": "hard",
           "topics": {
             "study": 0,
@@ -127,7 +127,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: opportunities, side income and a busy social life. Later: recognition, promotion and commitments. Both go your way. Take care with home life and work. Help comes through work and future plans.",
+          "text": "Early in the month: opportunities, side income and a busy social life. Later: recognition, promotion and commitments. Both go your way. Take care with home life. Help comes through future plans. Expect some friction and some help with work.",
           "title": "Opportunity first, then position",
           "tone": "mixed",
           "topics": {
@@ -155,8 +155,8 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading.",
-          "title": "Focus on your core self",
+          "text": "A wave of sudden change is putting pressure on your core self, but it is already easing off.",
+          "title": "Mostly about your core self",
           "tone": "hard",
           "topics": {
             "work": -1
@@ -270,7 +270,7 @@
         {
           "art": "western",
           "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
+          "text": "Nothing big pushes on you from outside, so the month is what you make of it.",
           "title": "A quiet month",
           "tone": "neutral",
           "topics": {}
@@ -366,7 +366,7 @@
       },
       "term": "Personal Year 6",
       "text": "Family, home and relationships take centre stage. Commitments deepen, which can mean marriage, a new home, children or caring duties. Others will lean on you. It is a warm, settling year if you accept responsibility without martyrdom.",
-      "title": "From today: a year of home, love and responsibility",
+      "title": "A new year begins: a year of home, love and responsibility",
       "tone": "neutral"
     },
     {
@@ -390,7 +390,7 @@
       },
       "term": "丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar",
       "text": "First half: friends, partners and some healthy competition, and it takes extra effort. Second half: creativity, enjoyment and better health, and it goes your way. Help comes through future plans.",
-      "title": "The Chinese year turns: on balance a mixed year for you",
+      "title": "A new Bazi year begins: on the whole, a mixed year for you",
       "tone": "mixed"
     },
     {
@@ -414,7 +414,7 @@
       },
       "term": "세운 (歲運) 丁未, from 입춘",
       "text": "This year is about independence and standing on your own feet. It also brings talent, enjoyment and steady creative work. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
-      "title": "The Korean year turns: a year to go carefully",
+      "title": "A new Korean year begins: a year to go carefully",
       "tone": "hard"
     },
     {
@@ -426,7 +426,7 @@
       },
       "term": "Year stars (流年) 2027, from 立春: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west",
       "text": "Until early February 2028, no drilling or building work on the north side, nor on the south-west, north-east or west sides. If something there must be mended, mend it, and keep the work short. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck all year, best for career moves, learning and meeting people, so spend more time there.",
-      "title": "The feng shui year turns: keep the north side quiet",
+      "title": "A new feng shui year begins: keep the north side quiet",
       "tone": "neutral"
     },
     {
@@ -547,8 +547,8 @@
         {
           "art": "western",
           "term": "Saturn conjunction your Mars (transits)",
-          "text": "A season of hard work and responsibility is landing right on your drive, and it is building. You may feel it most around 28 Feb.",
-          "title": "Focus on your drive",
+          "text": "A time of hard work and responsibility is touching your drive, and you may notice it more as the weeks go by. You may feel it most around 28 Feb.",
+          "title": "Mostly about your drive",
           "tone": "hard",
           "topics": {
             "health": -1,
@@ -663,8 +663,8 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, and it is building.",
-          "title": "Focus on your core self",
+          "text": "A wave of sudden change is putting pressure on your core self, and you may notice it more as the weeks go by.",
+          "title": "Mostly about your core self",
           "tone": "hard",
           "topics": {
             "work": -1
@@ -780,8 +780,8 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. You may feel it most around 2 Oct.",
-          "title": "Focus on your core self",
+          "text": "A wave of sudden change is putting pressure on your core self, but it is already easing off. You may feel it most around 2 Oct.",
+          "title": "Mostly about your core self",
           "tone": "hard",
           "topics": {
             "work": -1
@@ -871,7 +871,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛丑 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: opportunities, side income and a busy social life. Later: creativity, enjoyment and better health. Both go your way. Take care with family and future plans. Help comes through future plans.",
+          "text": "Early in the month: opportunities, side income and a busy social life. Later: creativity, enjoyment and better health. Both go your way. Take care with family. Expect some friction and some help with future plans.",
           "title": "Opportunity first, then talent",
           "tone": "good",
           "topics": {
@@ -898,7 +898,7 @@
         {
           "art": "western",
           "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
+          "text": "Nothing big pushes on you from outside, so the month is what you make of it.",
           "title": "A quiet month",
           "tone": "neutral",
           "topics": {}
@@ -1012,8 +1012,8 @@
         {
           "art": "western",
           "term": "Saturn conjunction your Mars (transits)",
-          "text": "A season of hard work and responsibility is landing right on your drive, and it is building. You may feel it most around 28 Feb.",
-          "title": "Focus on your drive",
+          "text": "A time of hard work and responsibility is touching your drive, and you may notice it more as the weeks go by. You may feel it most around 28 Feb.",
+          "title": "Mostly about your drive",
           "tone": "hard",
           "topics": {
             "health": -1,
@@ -1128,8 +1128,8 @@
         {
           "art": "western",
           "term": "Saturn sextile your Venus and Saturn conjunction your Mars (transits)",
-          "text": "A season of hard work and responsibility is opening chances for your love life, though it is fading. A season of hard work and responsibility is landing right on your drive, though it is fading. You may feel it most around 4 Mar.",
-          "title": "Focus on your love life and drive",
+          "text": "A time of hard work and responsibility is gently helping your love life, but it is already easing off. A time of hard work and responsibility is touching your drive, but it is already easing off. You may feel it most around 4 Mar.",
+          "title": "Mostly about your love life and drive",
           "tone": "mixed",
           "topics": {
             "health": -1,
@@ -1252,7 +1252,7 @@
         {
           "art": "western",
           "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
+          "text": "Nothing big pushes on you from outside, so the month is what you make of it.",
           "title": "A quiet month",
           "tone": "neutral",
           "topics": {}
@@ -1369,7 +1369,7 @@
         {
           "art": "western",
           "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
+          "text": "Nothing big pushes on you from outside, so the month is what you make of it.",
           "title": "A quiet month",
           "tone": "neutral",
           "topics": {}
@@ -1485,7 +1485,7 @@
         {
           "art": "western",
           "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
+          "text": "Nothing big pushes on you from outside, so the month is what you make of it.",
           "title": "A quiet month",
           "tone": "neutral",
           "topics": {}
@@ -1602,8 +1602,8 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, and it is building.",
-          "title": "Focus on your core self",
+          "text": "A wave of sudden change is putting pressure on your core self, and you may notice it more as the weeks go by.",
+          "title": "Mostly about your core self",
           "tone": "hard",
           "topics": {
             "work": -1
@@ -1691,7 +1691,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 戊申 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both go your way. Take care with home life and work. Help comes through home life.",
+          "text": "Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both go your way. Take care with work. Expect some friction and some help with home life.",
           "title": "New ideas first, then steady money",
           "tone": "mixed",
           "topics": {
@@ -1719,8 +1719,8 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, and it is building. You may feel it most around 29 Aug.",
-          "title": "Focus on your core self",
+          "text": "A wave of sudden change is putting pressure on your core self, and you may notice it more as the weeks go by. You may feel it most around 29 Aug.",
+          "title": "Mostly about your core self",
           "tone": "hard",
           "topics": {
             "work": -1
@@ -1837,8 +1837,8 @@
         {
           "art": "western",
           "term": "Uranus square your Sun, Jupiter opposition your Sun and Jupiter opposition your Mercury (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. A season of growth and luck is testing, often through other people, your core self, though it is fading. A season of growth and luck is testing, often through other people, your thinking, and it is building. You may feel it most around 10 and 24 Sep.",
-          "title": "Focus on your core self and thinking",
+          "text": "A wave of sudden change is putting pressure on your core self, but it is already easing off. A time of growth and luck is testing, often through other people, your core self, but it is already easing off. A time of growth and luck is testing, often through other people, your thinking, and you may notice it more as the weeks go by. You may feel it most around 10 and 24 Sep.",
+          "title": "Mostly about your core self and thinking",
           "tone": "hard",
           "topics": {
             "study": 0,
@@ -1956,8 +1956,8 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. You may feel it most around 2 Oct.",
-          "title": "Focus on your core self",
+          "text": "A wave of sudden change is putting pressure on your core self, but it is already easing off. You may feel it most around 2 Oct.",
+          "title": "Mostly about your core self",
           "tone": "hard",
           "topics": {
             "work": -1
@@ -2045,7 +2045,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: opportunities, side income and a busy social life. Later: recognition, promotion and commitments. Both go your way. Take care with home life and work. Help comes through work and future plans.",
+          "text": "Early in the month: opportunities, side income and a busy social life. Later: recognition, promotion and commitments. Both go your way. Take care with home life. Help comes through future plans. Expect some friction and some help with work.",
           "title": "Opportunity first, then position",
           "tone": "mixed",
           "topics": {
@@ -2073,8 +2073,8 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading.",
-          "title": "Focus on your core self",
+          "text": "A wave of sudden change is putting pressure on your core self, but it is already easing off.",
+          "title": "Mostly about your core self",
           "tone": "hard",
           "topics": {
             "work": -1
@@ -2188,7 +2188,7 @@
         {
           "art": "western",
           "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
+          "text": "Nothing big pushes on you from outside, so the month is what you make of it.",
           "title": "A quiet month",
           "tone": "neutral",
           "topics": {}
@@ -2408,7 +2408,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛亥 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องบ้านและชีวิตคู่ และเรื่องงาน มีคนช่วยเรื่องงาน และเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องบ้านและชีวิตคู่ มีคนช่วยเรื่องลูกและแผนข้างหน้า เรื่องงานมีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องโอกาส ปลายเดือนเรื่องตำแหน่ง",
           "tone": "mixed",
           "topics": {
@@ -2647,7 +2647,7 @@
       },
       "term": "เลขปีส่วนตัว 6",
       "text": "เรื่องบ้าน ครอบครัว และคนรักเด่นที่สุด อาจได้แต่งงาน ย้ายบ้าน มีลูก หรือดูแลใครสักคน จะมีคนพึ่งคุณมากขึ้น ช่วยได้ แต่อย่าแบกไว้จนตัวเองทุกข์",
-      "title": "ตั้งแต่วันนี้: ปีบ้านและครอบครัว",
+      "title": "เริ่มปีใหม่: ปีบ้านและครอบครัว",
       "tone": "neutral"
     },
     {
@@ -3152,7 +3152,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛丑 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ปลายเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น ทั้งสองช่วงไปได้ดี ระวังเรื่องครอบครัวและผู้ใหญ่ และเรื่องลูกและแผนข้างหน้า มีคนช่วยเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ปลายเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น ทั้งสองช่วงไปได้ดี ระวังเรื่องครอบครัวและผู้ใหญ่ เรื่องลูกและแผนข้างหน้ามีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องโอกาส ปลายเดือนเรื่องฝีมือ",
           "tone": "good",
           "topics": {
@@ -3972,7 +3972,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 戊申 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ ปลายเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ทั้งสองช่วงไปได้ดี ระวังเรื่องบ้านและชีวิตคู่ และเรื่องงาน มีคนช่วยเรื่องบ้านและชีวิตคู่",
+          "text": "ต้นเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ ปลายเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ทั้งสองช่วงไปได้ดี ระวังเรื่องงาน เรื่องบ้านและชีวิตคู่มีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องไอเดียใหม่ ปลายเดือนเรื่องเงินประจำ",
           "tone": "mixed",
           "topics": {
@@ -4326,7 +4326,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛亥 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องบ้านและชีวิตคู่ และเรื่องงาน มีคนช่วยเรื่องงาน และเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องบ้านและชีวิตคู่ มีคนช่วยเรื่องลูกและแผนข้างหน้า เรื่องงานมีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องโอกาส ปลายเดือนเรื่องตำแหน่ง",
           "tone": "mixed",
           "topics": {

@@ -23,7 +23,7 @@ export const birth: SectionModule = {
       id: 'birthday',
       label: { en: 'Your birthday', th: 'พระประจำวันเกิด' },
       icon: '🪷',
-      note: { en: 'The Buddha image, prayer, colour and chedi of your birth day and year', th: 'พระพุทธรูป บทสวด สี และพระธาตุประจำปีเกิด' },
+      note: { en: 'The Buddha image, prayer, colour and temple of your birth day and year', th: 'พระพุทธรูป บทสวด สี และพระธาตุประจำปีเกิด' },
       Page: lazyPage(() => import('../../pages/birth/BirthdayPage.tsx')),
     },
   ],

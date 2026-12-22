@@ -111,7 +111,7 @@ export const SRC = {
 export const LINE = {
   // The nine gems.
   askAstrologer: b('Old Thai belief says a gem can bring bad luck as well as good, so people ask an astrologer before wearing one.', 'ตำราโบราณว่าพลอยให้ได้ทั้งคุณและโทษ จึงนิยมถามโหรก่อนใส่'),
-  wearNine: b('In a ring or pendant on its own, or with the other eight gems in a นพรัตน์ ring.', 'ใส่เป็นแหวนหรือจี้เม็ดเดียว หรือรวมกับพลอยอีกแปดชนิดเป็นแหวนนพรัตน์'),
+  wearNine: b('In a ring or pendant on its own, or with the other eight gems in a nine-gem ring (นพรัตน์).', 'ใส่เป็นแหวนหรือจี้เม็ดเดียว หรือรวมกับพลอยอีกแปดชนิดเป็นแหวนนพรัตน์'),
   carryOnDay: b('Thai birthday-gem guides say to wear or carry the gem of your birth weekday.', 'ตำราพลอยประจำวันเกิดแนะนำให้ใส่หรือพกพลอยของวันที่ตัวเองเกิด'),
   beads: b('As round beads on a bracelet, or as a pendant.', 'ร้อยเป็นกำไลลูกปัดหรือทำเป็นจี้'),
   // Care.

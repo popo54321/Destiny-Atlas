@@ -181,7 +181,7 @@ export const EN: WesternWords = {
       `${name(a.a)} ${a.glyph} your ${name(a.b)} (${a.name.toLowerCase()}, ${a.applying ? 'building' : 'fading'}): ${name(a.a)}, ${POINT_TEXT[a.a as Key].role}, ${TRANSIT_VERB[a.name]} ${POINT_TEXT[a.b as Key].role}.`,
     noTransit: 'No slow planet is in an exact aspect to your chart right now, so this is a steady period.',
     plainProg: (s) => `Right now your inner focus is on being ${kw(s)}. This mood shifts every two to three years.`,
-    plainTransit: (a) => `${PLAIN_FORCE[a.a] ?? capFirst(PLAIN_POINT[a.a as Key])} ${PLAIN_TRANSIT_VERB[a.name]} ${your(a.b)}, ${a.applying ? 'and it is building' : 'though it is fading'}.`,
+    plainTransit: (a) => `${PLAIN_FORCE[a.a] ?? capFirst(PLAIN_POINT[a.a as Key])} ${PLAIN_TRANSIT_VERB[a.name]} ${your(a.b)}, ${a.applying ? 'and you may notice it more as the weeks go by' : 'but it is already easing off'}.`,
     plainNoTransit: 'No big outside pressures are at work right now, so this is a steady time to build.',
     plainAges: (ages, past) => {
       const at = (xs: number[]) => `age${xs.length > 1 ? 's' : ''} ${list(xs.map(String))}`

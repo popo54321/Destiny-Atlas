@@ -133,7 +133,7 @@ export const WRIST_WAYS: readonly WristWay[] = [
       ),
     ],
     when: [
-      b('The thread is tied after prayers at a temple, or before a puja begins.', 'ด้ายจะผูกหลังสวดที่วัด หรือก่อนเริ่มพิธีบูชา'),
+      b('The thread is tied after prayers at a temple, or before a prayer ceremony (puja) begins.', 'ด้ายจะผูกหลังสวดที่วัด หรือก่อนเริ่มพิธีบูชา'),
       b(
         'For a gem worn for a planet, Drik Panchang gives the day to put it on first: the planet\'s own weekday, mostly in the waxing half of the month (Shukla Paksha). Ruby on a Sunday, pearl on a Monday, red coral on a Tuesday, emerald on a Wednesday, yellow sapphire on a Thursday, diamond on a Friday, blue sapphire on a Saturday. It writes about rings and says nothing about bracelets.',
         'สำหรับพลอยที่ใส่ตามดาว Drik Panchang บอกวันที่ควรใส่ครั้งแรกไว้ว่าเป็นวันของดาวนั้น ส่วนใหญ่ในช่วงข้างขึ้น (ศุกลปักษ์) ทับทิมวันอาทิตย์ มุกวันจันทร์ ปะการังแดงวันอังคาร มรกตวันพุธ บุษราคัมวันพฤหัสบดี เพชรวันศุกร์ ไพลินวันเสาร์ ทั้งหมดนี้พูดถึงแหวน ไม่ได้พูดถึงกำไล',

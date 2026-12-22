@@ -59,7 +59,7 @@ export const NINE_GEMS: Stone[] = [
     colours: ['red', 'orange'],
     wishes: ['work', 'protection', 'love'],
     saidToHelp: b(
-      'The gem of Rahu in the nine gems. Thai lucky-stone lists call it a stone of winning and power that keeps travellers safe and gives the courage to face change. Western crystal sellers say strength, staying power and passion.',
+      'The gem of Rahu, the god of eclipses, who counts as a planet in Indian and Thai astrology. Thai lucky-stone lists call it a stone of winning and power that keeps travellers safe and gives the courage to face change. Western crystal sellers say strength, staying power and passion.',
       'พลอยของราหูในนพรัตน์ บทความหินมงคลของไทยว่าเป็นหินแห่งชัยชนะและอำนาจ คุ้มครองคนเดินทาง และให้กล้าเผชิญความเปลี่ยนแปลง คนขายคริสตัลฝั่งตะวันตกว่าช่วยเรื่องความแข็งแกร่ง ความอดทน และความรักที่ร้อนแรง',
     ),
     whatItIs: b(
@@ -189,7 +189,7 @@ export const NINE_GEMS: Stone[] = [
     colours: ['blue', 'yellow', 'brown', 'clear'],
     wishes: ['luck', 'money', 'study'],
     saidToHelp: b(
-      'The Thai nine-gem verse names it "แดงสลัวเพทาย" and puts it where the Indian list has red coral, the gem of Mars. Thai birthday-gem guides say yellow zircon brings wisdom and wealth, and blue zircon luck and honour.',
+      'The old Thai verse of the nine gems (แดงสลัวเพทาย) puts it where the Indian list has red coral, the gem of Mars. Thai birthday-gem guides say yellow zircon brings wisdom and wealth, and blue zircon luck and honour.',
       'กลอนนพรัตน์เรียกว่า "แดงสลัวเพทาย" และวางไว้ตรงที่นพรัตน์แบบอินเดียใช้ปะการังแดง พลอยของดาวอังคาร ตำราพลอยประจำวันเกิดว่าเพทายสีเหลืองเสริมปัญญาและความมั่งคั่ง เพทายสีฟ้าเสริมโชคและเกียรติ',
     ),
     whatItIs: b(
@@ -215,7 +215,7 @@ export const NINE_GEMS: Stone[] = [
     colours: ['yellow', 'green'],
     wishes: ['luck'],
     saidToHelp: b(
-      'The gem of Ketu, the last of the nine gems, which the Thai verse calls "สังวาลย์สายไพฑูรย์". Thai and Indian belief wears it with the other eight to balance the planets and bring good fortune.',
+      'The gem of Ketu, which Indian and Thai astrology count as a ninth planet, and the last of the nine gems (สังวาลย์สายไพฑูรย์). Thai and Indian belief wears it with the other eight to balance the planets and bring good fortune.',
       'พลอยของเกตุ เม็ดสุดท้ายในนพรัตน์ กลอนเรียกว่า "สังวาลย์สายไพฑูรย์" ความเชื่อไทยและอินเดียใส่คู่กับอีกแปดเม็ด ให้ดาวสมดุลและเป็นสิริมงคล',
     ),
     whatItIs: b(

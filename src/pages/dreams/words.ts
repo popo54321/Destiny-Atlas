@@ -4,7 +4,7 @@ import { TH } from './words.th.ts'
 
 const EN: DreamsWords = {
   title: 'Dream meanings',
-  intro: 'Type what you dreamt about, or pick a group, and see what three kinds of dream book say it means: the Thai books, the Chinese Duke of Zhou’s dream book and an American dream book from 1901. The Thai books also give lucky numbers for each dream.',
+  intro: 'Type what you dreamt about, or press Adjust to pick a group, and see what three kinds of dream book say it means: the Thai books, the Chinese Duke of Zhou’s dream book and Gustavus Miller’s American dream book from 1901. Most Thai meanings come with lucky numbers, which people use for the lottery.',
   notice: 'Dream books are beliefs, not facts. A dream cannot tell what will happen, so treat these readings as fun and as food for thought, never as a warning.',
   cowAlt: 'The cow, dreaming of the moon and stars',
   search: 'What did you dream about?',

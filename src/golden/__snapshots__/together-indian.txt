@@ -6,20 +6,20 @@
     {
       "facts": [
         {
-          "label": "Lagna (rising sign)",
-          "value": "Vrishabha (Taurus)"
+          "label": "How you come across (rising sign, lagna)",
+          "value": "Taurus (Vrishabha)"
         },
         {
-          "label": "Moon nakshatra",
-          "value": "Rohini, in Vrishabha"
+          "label": "Your birth star, where the Moon was (nakshatra)",
+          "value": "Rohini: attractive, artistic and fond of comfort"
         },
         {
-          "label": "Dasha now",
-          "value": "Jupiter–Jupiter, until 2027-04-19"
+          "label": "Your life chapter now (dasha)",
+          "value": "Growth and learning (Jupiter). Its opening part runs until 19 Apr 2027"
         },
         {
-          "label": "Sade Sati",
-          "value": "next from 2027-06 to 2034-07"
+          "label": "Slow, testing years to pace yourself (Sade Sati)",
+          "value": "Not now; next from June 2027 to July 2034"
         }
       ],
       "headline": "You come across as steady and patient, with a calm, loyal heart, and right now life is about growth and learning.",
@@ -31,13 +31,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Thai astrology puts your ลัคนา in Taurus; Vedic astrology puts your lagna in Taurus. The Thai chart agrees.",
-      "title": "Across traditions: rising sign"
+      "text": "Your rising sign, which shows how you come across, is Taurus in both Thai astrology (ลัคนา) and Vedic astrology (lagna).",
+      "title": "Your rising sign in two arts"
     },
     {
       "kind": "agree",
-      "text": "Your Moon is in Taurus in the Thai chart and Taurus in the Vedic chart, so both read your feelings the same way.",
-      "title": "Across traditions: Moon sign"
+      "text": "Your Moon sign, which shows your feelings, is Taurus in both Thai and Vedic astrology, so both read your feelings the same way.",
+      "title": "Your Moon sign in two arts"
     }
   ]
 }
@@ -49,20 +49,20 @@
     {
       "facts": [
         {
-          "label": "ลัคนา",
+          "label": "คนอื่นมองคุณแบบไหน (ลัคนา)",
           "value": "ราศีพฤษภ"
         },
         {
-          "label": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนเกิด",
-          "value": "นักษัตรโรหิณี ในราศีพฤษภ"
+          "label": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนคุณเกิด (นักษัตร)",
+          "value": "โรหิณี มีเสน่ห์ มีหัวศิลปะ และรักความสบาย มักมีคนและเรื่องดีๆ เข้ามาหา แค่ระวังเรื่องขี้หวง"
         },
         {
-          "label": "ทศาตอนนี้",
-          "value": "พฤหัสบดี–พฤหัสบดี ถึง 19 เม.ย. 2570"
+          "label": "ช่วงชีวิตตอนนี้ (ทศา)",
+          "value": "เด่นเรื่องความเจริญและการเรียนรู้ (พฤหัสบดี) ช่วงเริ่มต้นยาวถึง 19 เม.ย. 2570"
         },
         {
-          "label": "ช่วงเจ็ดปีครึ่งของดาวเสาร์ (สาเฑสาตี)",
-          "value": "รอบหน้า มิ.ย. 2570 ถึง ก.ค. 2577"
+          "label": "ช่วงเจ็ดปีครึ่งที่ต้องอดทนกว่าปกติ (สาเฑสาตี)",
+          "value": "ตอนนี้ไม่ใช่ รอบหน้า มิ.ย. 2570 ถึง ก.ค. 2577"
         }
       ],
       "headline": "คนอื่นมองว่าคุณหนักแน่นและอดทน แต่จริงๆ แล้วคุณใจเย็นและซื่อสัตย์ ช่วงนี้เรื่องสำคัญคือความเจริญและการเรียนรู้",
@@ -74,13 +74,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "โหราศาสตร์ไทยให้ลัคนาของคุณอยู่ราศีพฤษภ โหราศาสตร์อินเดียให้ลัคนาอยู่ราศีพฤษภ ดวงแบบไทยก็ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: ลัคนา"
+      "text": "ลัคนาบอกว่าคนอื่นมองคุณแบบไหน ของคุณอยู่ราศีพฤษภทั้งในดวงไทยและดวงอินเดีย",
+      "title": "ลัคนาของคุณ ตามตำราไทยและอินเดีย"
     },
     {
       "kind": "agree",
-      "text": "ดาวจันทร์ของคุณอยู่ราศีพฤษภในดวงแบบไทย และอยู่ราศีพฤษภในดวงแบบอินเดีย ทั้งสองแบบจึงอ่านเรื่องจิตใจของคุณเหมือนกัน",
-      "title": "เทียบกับศาสตร์อื่น: ราศีของดาวจันทร์"
+      "text": "ดาวจันทร์บอกเรื่องความรู้สึก ของคุณอยู่ราศีพฤษภทั้งในดวงไทยและดวงอินเดีย ทั้งสองตำราจึงดูเรื่องจิตใจของคุณเหมือนกัน",
+      "title": "ดาวจันทร์ของคุณ ตามตำราไทยและอินเดีย"
     }
   ]
 }
@@ -92,20 +92,20 @@
     {
       "facts": [
         {
-          "label": "Lagna (rising sign)",
-          "value": "Karka (Cancer)"
+          "label": "How you come across (rising sign, lagna)",
+          "value": "Cancer (Karka)"
         },
         {
-          "label": "Moon nakshatra",
-          "value": "Revati, in Meena"
+          "label": "Your birth star, where the Moon was (nakshatra)",
+          "value": "Revati: kind, protective and imaginative, a guide for people who feel lost"
         },
         {
-          "label": "Dasha now",
-          "value": "Sun–Venus, until 2027-03-06"
+          "label": "Your life chapter now (dasha)",
+          "value": "Stepping up and being seen (Sun); until 6 Mar 2027, also love and enjoying life (Venus)"
         },
         {
-          "label": "Sade Sati",
-          "value": "running until 2030-04-17"
+          "label": "Slow, testing years to pace yourself (Sade Sati)",
+          "value": "Now, until 17 Apr 2030"
         }
       ],
       "headline": "You come across as caring and protective, with a dreamy, sensitive heart, and right now life is about stepping up and being seen.",
@@ -117,13 +117,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Thai astrology puts your ลัคนา in Cancer; Vedic astrology puts your lagna in Cancer. The Thai chart agrees.",
-      "title": "Across traditions: rising sign"
+      "text": "Your rising sign, which shows how you come across, is Cancer in both Thai astrology (ลัคนา) and Vedic astrology (lagna).",
+      "title": "Your rising sign in two arts"
     },
     {
       "kind": "agree",
-      "text": "Your Moon is in Pisces in the Thai chart and Pisces in the Vedic chart, so both read your feelings the same way.",
-      "title": "Across traditions: Moon sign"
+      "text": "Your Moon sign, which shows your feelings, is Pisces in both Thai and Vedic astrology, so both read your feelings the same way.",
+      "title": "Your Moon sign in two arts"
     }
   ]
 }
@@ -135,20 +135,20 @@
     {
       "facts": [
         {
-          "label": "ลัคนา",
+          "label": "คนอื่นมองคุณแบบไหน (ลัคนา)",
           "value": "ราศีกรกฎ"
         },
         {
-          "label": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนเกิด",
-          "value": "นักษัตรเรวตี ในราศีมีน"
+          "label": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนคุณเกิด (นักษัตร)",
+          "value": "เรวตี ใจดี คอยปกป้อง และช่างจินตนาการ เป็นที่พึ่งให้คนที่กำลังหาทางไป แต่ควรรู้จักปฏิเสธบ้าง"
         },
         {
-          "label": "ทศาตอนนี้",
-          "value": "อาทิตย์–ศุกร์ ถึง 6 มี.ค. 2570"
+          "label": "ช่วงชีวิตตอนนี้ (ทศา)",
+          "value": "เด่นเรื่องตำแหน่งและชื่อเสียง (อาทิตย์) และจนถึง 6 มี.ค. 2570 มีเรื่องความรักและความสุขในชีวิตด้วย (ศุกร์)"
         },
         {
-          "label": "ช่วงเจ็ดปีครึ่งของดาวเสาร์ (สาเฑสาตี)",
-          "value": "อยู่ในช่วงนี้ ถึง 17 เม.ย. 2573"
+          "label": "ช่วงเจ็ดปีครึ่งที่ต้องอดทนกว่าปกติ (สาเฑสาตี)",
+          "value": "ตอนนี้อยู่ในช่วงนี้ ถึง 17 เม.ย. 2573"
         }
       ],
       "headline": "คนอื่นมองว่าคุณห่วงใยและคอยปกป้อง แต่จริงๆ แล้วคุณช่างฝันและอ่อนไหว ช่วงนี้เรื่องสำคัญคือตำแหน่งและชื่อเสียง",
@@ -160,13 +160,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "โหราศาสตร์ไทยให้ลัคนาของคุณอยู่ราศีกรกฎ โหราศาสตร์อินเดียให้ลัคนาอยู่ราศีกรกฎ ดวงแบบไทยก็ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: ลัคนา"
+      "text": "ลัคนาบอกว่าคนอื่นมองคุณแบบไหน ของคุณอยู่ราศีกรกฎทั้งในดวงไทยและดวงอินเดีย",
+      "title": "ลัคนาของคุณ ตามตำราไทยและอินเดีย"
     },
     {
       "kind": "agree",
-      "text": "ดาวจันทร์ของคุณอยู่ราศีมีนในดวงแบบไทย และอยู่ราศีมีนในดวงแบบอินเดีย ทั้งสองแบบจึงอ่านเรื่องจิตใจของคุณเหมือนกัน",
-      "title": "เทียบกับศาสตร์อื่น: ราศีของดาวจันทร์"
+      "text": "ดาวจันทร์บอกเรื่องความรู้สึก ของคุณอยู่ราศีมีนทั้งในดวงไทยและดวงอินเดีย ทั้งสองตำราจึงดูเรื่องจิตใจของคุณเหมือนกัน",
+      "title": "ดาวจันทร์ของคุณ ตามตำราไทยและอินเดีย"
     }
   ]
 }
@@ -178,20 +178,20 @@
     {
       "facts": [
         {
-          "label": "Chandra lagna (Moon as first house)",
-          "value": "Dhanu (Sagittarius)"
+          "label": "Your Moon sign, used because there is no birth time (Chandra lagna)",
+          "value": "Sagittarius (Dhanu)"
         },
         {
-          "label": "Moon nakshatra",
-          "value": "Mula, in Dhanu"
+          "label": "Your birth star, where the Moon was (nakshatra)",
+          "value": "Mula: someone who digs for root causes and can start over from nothing"
         },
         {
-          "label": "Dasha now",
-          "value": "Sun–Saturn, until 2027-02-26"
+          "label": "Your life chapter now (dasha)",
+          "value": "Stepping up and being seen (Sun); until 26 Feb 2027, also hard work that lasts (Saturn)"
         },
         {
-          "label": "Sade Sati",
-          "value": "next from 2043-12 to 2052-02"
+          "label": "Slow, testing years to pace yourself (Sade Sati)",
+          "value": "Not now; next from December 2043 to February 2052"
         }
       ],
       "headline": "At heart you’re hopeful and frank, and right now life is about stepping up and being seen.",
@@ -203,8 +203,8 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Your Moon is in Sagittarius in the Thai chart and Sagittarius in the Vedic chart, so both read your feelings the same way.",
-      "title": "Across traditions: Moon sign"
+      "text": "Your Moon sign, which shows your feelings, is Sagittarius in both Thai and Vedic astrology, so both read your feelings the same way.",
+      "title": "Your Moon sign in two arts"
     }
   ]
 }
@@ -216,20 +216,20 @@
     {
       "facts": [
         {
-          "label": "จันทรลัคนา (ใช้ดาวจันทร์เป็นภพแรก)",
+          "label": "ราศีของดาวจันทร์ ใช้แทนลัคนาเพราะไม่มีเวลาเกิด (จันทรลัคนา)",
           "value": "ราศีธนู"
         },
         {
-          "label": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนเกิด",
-          "value": "นักษัตรมูละ ในราศีธนู"
+          "label": "กลุ่มดาวที่ดวงจันทร์อยู่ตอนคุณเกิด (นักษัตร)",
+          "value": "มูละ ชอบหาต้นเหตุ และเริ่มใหม่จากศูนย์ได้ เรื่องหนึ่งจบไป มักมีเรื่องใหม่ที่ดีกว่า"
         },
         {
-          "label": "ทศาตอนนี้",
-          "value": "อาทิตย์–เสาร์ ถึง 26 ก.พ. 2570"
+          "label": "ช่วงชีวิตตอนนี้ (ทศา)",
+          "value": "เด่นเรื่องตำแหน่งและชื่อเสียง (อาทิตย์) และจนถึง 26 ก.พ. 2570 มีเรื่องงานหนักและความอดทนด้วย (เสาร์)"
         },
         {
-          "label": "ช่วงเจ็ดปีครึ่งของดาวเสาร์ (สาเฑสาตี)",
-          "value": "รอบหน้า ธ.ค. 2586 ถึง ก.พ. 2595"
+          "label": "ช่วงเจ็ดปีครึ่งที่ต้องอดทนกว่าปกติ (สาเฑสาตี)",
+          "value": "ตอนนี้ไม่ใช่ รอบหน้า ธ.ค. 2586 ถึง ก.พ. 2595"
         }
       ],
       "headline": "คุณเป็นคนมีความหวังและพูดตรง ช่วงนี้เรื่องสำคัญคือตำแหน่งและชื่อเสียง",
@@ -241,8 +241,8 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "ดาวจันทร์ของคุณอยู่ราศีธนูในดวงแบบไทย และอยู่ราศีธนูในดวงแบบอินเดีย ทั้งสองแบบจึงอ่านเรื่องจิตใจของคุณเหมือนกัน",
-      "title": "เทียบกับศาสตร์อื่น: ราศีของดาวจันทร์"
+      "text": "ดาวจันทร์บอกเรื่องความรู้สึก ของคุณอยู่ราศีธนูทั้งในดวงไทยและดวงอินเดีย ทั้งสองตำราจึงดูเรื่องจิตใจของคุณเหมือนกัน",
+      "title": "ดาวจันทร์ของคุณ ตามตำราไทยและอินเดีย"
     }
   ]
 }

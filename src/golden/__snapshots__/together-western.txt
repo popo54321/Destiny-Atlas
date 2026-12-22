@@ -6,52 +6,52 @@
     {
       "facts": [
         {
-          "label": "Sun",
+          "label": "Who you are at heart (star sign, the Sun)",
           "value": "Aries"
         },
         {
-          "label": "Moon",
+          "label": "What you feel and need (Moon sign)",
           "value": "Gemini"
         },
         {
-          "label": "Rising sign",
-          "value": "Gemini"
+          "label": "How you come across at first (rising sign)",
+          "value": "Gemini: curious, quick and talkative"
         },
         {
-          "label": "Chart ruler",
-          "value": "Mercury"
+          "label": "The planet that leads your chart (chart ruler)",
+          "value": "Mercury, which stands for your thinking"
         },
         {
-          "label": "Strongest element",
+          "label": "Your strongest element",
           "value": "Fire"
         }
       ],
       "headline": "You are bold, direct and pioneering at heart (your star sign is Aries), and to feel at ease you need conversation and variety. You have a strong streak of get-up-and-go.",
       "id": "western",
       "name": "Western astrology",
-      "native": "Tropical natal chart"
+      "native": "Your birth chart"
     },
     {
       "facts": [
         {
-          "label": "Life Path",
-          "value": "15/6"
+          "label": "Your main number, from your birth date (Life Path)",
+          "value": "6 (added up from 15): family life"
         },
         {
-          "label": "Expression",
-          "value": "12/3"
+          "label": "Your talents, from your name (Expression)",
+          "value": "3 (added up from 12): creativity"
         },
         {
-          "label": "Birthday number",
-          "value": "15/6"
+          "label": "A natural gift, from the day of the month (Birthday number)",
+          "value": "6 (added up from 15): family life"
         },
         {
-          "label": "Personal Year 2026",
-          "value": "11/2"
+          "label": "What 2026 is like for you (Personal Year)",
+          "value": "11 (a special double number, also read as 2): a slower year for patience and teamwork"
         },
         {
-          "label": "Cheiro birth number",
-          "value": "6, Venus"
+          "label": "Your planet in an older number system (Cheiro)",
+          "value": "Venus, number 6: warm and charming, drawn to love, beauty and home"
         }
       ],
       "headline": "You are a natural carer: warm and responsible, with a talent for self-expression, creativity and social life. For you, 2026 is a slower year for patience and teamwork.",
@@ -63,8 +63,8 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Cheiro links 6 to Venus. In your birth chart Venus is in Taurus, house 11. Astrology backs the number up: it is strong in Taurus (its own sign).",
-      "title": "Your Life Path 6 and Venus"
+      "text": "Numerology links the number 6 to Venus. Your birth chart backs this up: it is strong where it stands, in Taurus. In your chart Venus sits in the part about friends, groups, hopes and networks, so expect the number to show most there.",
+      "title": "Your main number 6 and Venus"
     }
   ]
 }
@@ -76,52 +76,52 @@
     {
       "facts": [
         {
-          "label": "ดาวอาทิตย์",
+          "label": "ตัวตนของคุณ (ราศีเกิด ดาวอาทิตย์)",
           "value": "ราศีเมษ"
         },
         {
-          "label": "ดาวจันทร์",
+          "label": "ความรู้สึกและสิ่งที่ใจต้องการ (ดาวจันทร์)",
           "value": "ราศีเมถุน"
         },
         {
-          "label": "ลัคนา",
-          "value": "ราศีเมถุน"
+          "label": "คนที่เพิ่งเจอมองคุณแบบไหน (ลัคนา)",
+          "value": "ราศีเมถุน ช่างสงสัย คิดไว และช่างพูด"
         },
         {
-          "label": "เจ้าเรือนลัคนา",
-          "value": "ดาวพุธ"
+          "label": "ดาวที่มีผลกับทั้งดวง (เจ้าเรือนลัคนา)",
+          "value": "ดาวพุธ จึงเด่นเรื่องความคิด"
         },
         {
-          "label": "ธาตุที่เด่นที่สุด",
+          "label": "ธาตุที่เด่นที่สุดของคุณ",
           "value": "ไฟ"
         }
       ],
       "headline": "คุณเป็นคนกล้า ตรงไปตรงมา และชอบเริ่มก่อน (ราศีเมษ) สิ่งที่ทำให้สบายใจคือการได้คุยและได้เจอเรื่องหลากหลาย และคุณมีความใจสู้และความกระตือรือร้นมาก",
       "id": "western",
       "name": "โหราศาสตร์ตะวันตก",
-      "native": "ดวงกำเนิดแบบทรอปิคอล"
+      "native": "ดวงเกิดแบบตะวันตก"
     },
     {
       "facts": [
         {
-          "label": "เลขเส้นทางชีวิต",
-          "value": "15/6"
+          "label": "เลขหลักของคุณ ดูจากวันเกิด (เลขเส้นทางชีวิต)",
+          "value": "6 (บวกมาจาก 15) คือครอบครัว"
         },
         {
-          "label": "เลขแสดงออก",
-          "value": "12/3"
+          "label": "เรื่องที่ถนัด ดูจากชื่อ (เลขแสดงออก)",
+          "value": "3 (บวกมาจาก 12) คือความคิดสร้างสรรค์"
         },
         {
-          "label": "เลขวันเกิด",
-          "value": "15/6"
+          "label": "พรสวรรค์ ดูจากวันที่เกิด (เลขวันเกิด)",
+          "value": "6 (บวกมาจาก 15) คือครอบครัว"
         },
         {
-          "label": "เลขปีส่วนตัว 2026",
-          "value": "11/2"
+          "label": "ปี 2026 ของคุณเป็นอย่างไร (เลขปีส่วนตัว)",
+          "value": "11 (เลขคู่พิเศษ นับเป็น 2 ด้วย) ปีค่อยเป็นค่อยไปและต้องทำงานเป็นทีม"
         },
         {
-          "label": "เลขวันเกิดแบบไคโร",
-          "value": "6 ดาวศุกร์"
+          "label": "ดาวของคุณตามตำราเลขแบบเก่า (ไคโร)",
+          "value": "ดาวศุกร์ เลข 6 คนอบอุ่นมีเสน่ห์ ชอบความรัก ความงาม และบ้าน"
         }
       ],
       "headline": "คุณเป็นคนชอบดูแลคนอื่น อบอุ่นและรับผิดชอบ และถนัดเรื่องการแสดงออก ความคิดสร้างสรรค์ และการเข้าสังคม ปี 2569 ของคุณเป็นปีค่อยเป็นค่อยไปและต้องทำงานเป็นทีม",
@@ -133,8 +133,8 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "ไคโรผูกเลข 6 กับดาวศุกร์ ในดวงกำเนิดของคุณ ดาวศุกร์อยู่ราศีพฤษภ เรือนที่ 11 โหราศาสตร์หนุนเลขนี้ เพราะดาวนี้มีกำลังในราศีพฤษภ (เป็นเกษตร อยู่ราศีของตัวเอง)",
-      "title": "เลขเส้นทางชีวิต 6 กับดาวศุกร์"
+      "text": "เลขศาสตร์ให้เลข 6 คู่กับดาวศุกร์ ดวงเกิดของคุณก็ไปทางเดียวกัน เพราะดาวศุกร์อยู่ราศีพฤษภซึ่งส่งผลได้เต็มที่ ในดวงของคุณ ดาวศุกร์อยู่ตรงเรื่องเพื่อน กลุ่ม ความหวัง และคนรู้จัก ความหมายของเลขนี้จึงน่าจะเห็นชัดในเรื่องนั้น",
+      "title": "เลขหลัก 6 กับดาวศุกร์"
     }
   ]
 }
@@ -146,52 +146,52 @@
     {
       "facts": [
         {
-          "label": "Sun",
+          "label": "Who you are at heart (star sign, the Sun)",
           "value": "Scorpio"
         },
         {
-          "label": "Moon",
+          "label": "What you feel and need (Moon sign)",
           "value": "Aries"
         },
         {
-          "label": "Rising sign",
-          "value": "Leo"
+          "label": "How you come across at first (rising sign)",
+          "value": "Leo: warm, proud and creative"
         },
         {
-          "label": "Chart ruler",
-          "value": "Sun"
+          "label": "The planet that leads your chart (chart ruler)",
+          "value": "The Sun, which stands for your core self"
         },
         {
-          "label": "Strongest element",
+          "label": "Your strongest element",
           "value": "Fire"
         }
       ],
       "headline": "You are intense, deep and private at heart (your star sign is Scorpio), and to feel at ease you need action and room to move. You have a strong streak of get-up-and-go.",
       "id": "western",
       "name": "Western astrology",
-      "native": "Tropical natal chart"
+      "native": "Your birth chart"
     },
     {
       "facts": [
         {
-          "label": "Life Path",
-          "value": "21/3"
+          "label": "Your main number, from your birth date (Life Path)",
+          "value": "3 (added up from 21): creativity"
         },
         {
-          "label": "Expression",
-          "value": "16/7"
+          "label": "Your talents, from your name (Expression)",
+          "value": "7 (added up from 16): reflection"
         },
         {
-          "label": "Birthday number",
-          "value": "3"
+          "label": "A natural gift, from the day of the month (Birthday number)",
+          "value": "3: creativity"
         },
         {
-          "label": "Personal Year 2026",
-          "value": "6"
+          "label": "What 2026 is like for you (Personal Year)",
+          "value": "6: a year centred on home, family and love"
         },
         {
-          "label": "Cheiro birth number",
-          "value": "3, Jupiter"
+          "label": "Your planet in an older number system (Cheiro)",
+          "value": "Jupiter, number 3: keen to rise, with a strong sense of duty"
         }
       ],
       "headline": "You are a natural communicator: lively and creative, with a talent for study, reflection and inner growth. For you, 2026 is a year centred on home, family and love.",
@@ -203,8 +203,8 @@
   "notes": [
     {
       "kind": "note",
-      "text": "Cheiro links 3 to Jupiter. In your birth chart Jupiter is in Aries, house 10. Read the number’s themes through that placement.",
-      "title": "Your Life Path 3 and Jupiter"
+      "text": "Numerology links the number 3 to Jupiter. In your chart Jupiter sits in the part about career, reputation and ambition, so expect the number to show most there.",
+      "title": "Your main number 3 and Jupiter"
     }
   ]
 }
@@ -216,52 +216,52 @@
     {
       "facts": [
         {
-          "label": "ดาวอาทิตย์",
+          "label": "ตัวตนของคุณ (ราศีเกิด ดาวอาทิตย์)",
           "value": "ราศีพิจิก"
         },
         {
-          "label": "ดาวจันทร์",
+          "label": "ความรู้สึกและสิ่งที่ใจต้องการ (ดาวจันทร์)",
           "value": "ราศีเมษ"
         },
         {
-          "label": "ลัคนา",
-          "value": "ราศีสิงห์"
+          "label": "คนที่เพิ่งเจอมองคุณแบบไหน (ลัคนา)",
+          "value": "ราศีสิงห์ อบอุ่น มีศักดิ์ศรี และสร้างสรรค์"
         },
         {
-          "label": "เจ้าเรือนลัคนา",
-          "value": "ดาวอาทิตย์"
+          "label": "ดาวที่มีผลกับทั้งดวง (เจ้าเรือนลัคนา)",
+          "value": "ดาวอาทิตย์ จึงเด่นเรื่องตัวตน"
         },
         {
-          "label": "ธาตุที่เด่นที่สุด",
+          "label": "ธาตุที่เด่นที่สุดของคุณ",
           "value": "ไฟ"
         }
       ],
       "headline": "คุณเป็นคนจริงจัง คิดลึก และเก็บตัว (ราศีพิจิก) สิ่งที่ทำให้สบายใจคือการได้ลงมือทำและมีอิสระ และคุณมีความใจสู้และความกระตือรือร้นมาก",
       "id": "western",
       "name": "โหราศาสตร์ตะวันตก",
-      "native": "ดวงกำเนิดแบบทรอปิคอล"
+      "native": "ดวงเกิดแบบตะวันตก"
     },
     {
       "facts": [
         {
-          "label": "เลขเส้นทางชีวิต",
-          "value": "21/3"
+          "label": "เลขหลักของคุณ ดูจากวันเกิด (เลขเส้นทางชีวิต)",
+          "value": "3 (บวกมาจาก 21) คือความคิดสร้างสรรค์"
         },
         {
-          "label": "เลขแสดงออก",
-          "value": "16/7"
+          "label": "เรื่องที่ถนัด ดูจากชื่อ (เลขแสดงออก)",
+          "value": "7 (บวกมาจาก 16) คือการคิดทบทวน"
         },
         {
-          "label": "เลขวันเกิด",
-          "value": "3"
+          "label": "พรสวรรค์ ดูจากวันที่เกิด (เลขวันเกิด)",
+          "value": "3 คือความคิดสร้างสรรค์"
         },
         {
-          "label": "เลขปีส่วนตัว 2026",
-          "value": "6"
+          "label": "ปี 2026 ของคุณเป็นอย่างไร (เลขปีส่วนตัว)",
+          "value": "6 ปีบ้านและครอบครัว"
         },
         {
-          "label": "เลขวันเกิดแบบไคโร",
-          "value": "3 ดาวพฤหัสบดี"
+          "label": "ดาวของคุณตามตำราเลขแบบเก่า (ไคโร)",
+          "value": "ดาวพฤหัสบดี เลข 3 คนอยากก้าวหน้า และรู้หน้าที่ของตัวเองดี"
         }
       ],
       "headline": "คุณเป็นคนพูดเก่งมาแต่เกิด ร่าเริงและสร้างสรรค์ และถนัดเรื่องการเรียนรู้ การทบทวนตัวเอง และการเติบโตข้างใน ปี 2569 ของคุณเป็นปีบ้านและครอบครัว",
@@ -273,8 +273,8 @@
   "notes": [
     {
       "kind": "note",
-      "text": "ไคโรผูกเลข 3 กับดาวพฤหัสบดี ในดวงกำเนิดของคุณ ดาวพฤหัสบดีอยู่ราศีเมษ เรือนที่ 10 ให้อ่านความหมายของเลขผ่านตำแหน่งดาวนี้",
-      "title": "เลขเส้นทางชีวิต 3 กับดาวพฤหัสบดี"
+      "text": "เลขศาสตร์ให้เลข 3 คู่กับดาวพฤหัสบดี ในดวงของคุณ ดาวพฤหัสบดีอยู่ตรงเรื่องการงาน ชื่อเสียง และเป้าหมายใหญ่ๆ ความหมายของเลขนี้จึงน่าจะเห็นชัดในเรื่องนั้น",
+      "title": "เลขหลัก 3 กับดาวพฤหัสบดี"
     }
   ]
 }
@@ -286,44 +286,44 @@
     {
       "facts": [
         {
-          "label": "Sun",
+          "label": "Who you are at heart (star sign, the Sun)",
           "value": "Pisces"
         },
         {
-          "label": "Moon",
-          "value": "Sagittarius / Capricorn"
+          "label": "What you feel and need (Moon sign)",
+          "value": "Sagittarius or Capricorn"
         },
         {
-          "label": "Strongest element",
+          "label": "Your strongest element",
           "value": "Water"
         }
       ],
       "headline": "You are imaginative, compassionate and spiritual at heart (your star sign is Pisces), and your birth time would show what helps you feel at ease. You have a strong streak of deep feeling.",
       "id": "western",
       "name": "Western astrology",
-      "native": "Tropical natal chart"
+      "native": "Your birth chart"
     },
     {
       "facts": [
         {
-          "label": "Life Path",
-          "value": "15/6"
+          "label": "Your main number, from your birth date (Life Path)",
+          "value": "6 (added up from 15): family life"
         },
         {
-          "label": "Expression",
-          "value": "26/8"
+          "label": "Your talents, from your name (Expression)",
+          "value": "8 (added up from 26): achievement"
         },
         {
-          "label": "Birthday number",
-          "value": "11/2"
+          "label": "A natural gift, from the day of the month (Birthday number)",
+          "value": "11 (a special double number, also read as 2): partnership"
         },
         {
-          "label": "Personal Year 2026",
-          "value": "5"
+          "label": "What 2026 is like for you (Personal Year)",
+          "value": "5: a year of change, travel and surprises"
         },
         {
-          "label": "Cheiro birth number",
-          "value": "2, Moon"
+          "label": "Your planet in an older number system (Cheiro)",
+          "value": "Moon, number 2: imaginative and gentle, with changeable moods"
         }
       ],
       "headline": "You are a natural carer: warm and responsible, with a talent for achievement, money and authority. For you, 2026 is a year of change, travel and surprises.",
@@ -335,13 +335,13 @@
   "notes": [
     {
       "kind": "note",
-      "text": "Cheiro links 6 to Venus. In your birth chart Venus is in Aquarius. Read the number’s themes through that placement.",
-      "title": "Your Life Path 6 and Venus"
+      "text": "Numerology links the number 6 to Venus. In your chart Venus is in Aquarius.",
+      "title": "Your main number 6 and Venus"
     },
     {
       "kind": "note",
-      "text": "Cheiro links 2 to Moon. In your birth chart Moon is in Capricorn. Read the number’s themes through that placement.",
-      "title": "Your Cheiro birth number 2 and Moon"
+      "text": "Numerology links the number 2 to the Moon. In your chart the Moon is in Capricorn.",
+      "title": "Your birth number 2 and the Moon"
     }
   ]
 }
@@ -353,44 +353,44 @@
     {
       "facts": [
         {
-          "label": "ดาวอาทิตย์",
+          "label": "ตัวตนของคุณ (ราศีเกิด ดาวอาทิตย์)",
           "value": "ราศีมีน"
         },
         {
-          "label": "ดาวจันทร์",
-          "value": "ราศีธนู / ราศีมังกร"
+          "label": "ความรู้สึกและสิ่งที่ใจต้องการ (ดาวจันทร์)",
+          "value": "ราศีธนู หรือราศีมังกร"
         },
         {
-          "label": "ธาตุที่เด่นที่สุด",
+          "label": "ธาตุที่เด่นที่สุดของคุณ",
           "value": "น้ำ"
         }
       ],
       "headline": "คุณเป็นคนช่างจินตนาการ มีเมตตา และสนใจเรื่องจิตใจ (ราศีมีน) และคุณมีความอ่อนไหวและความเห็นใจคนอื่นมาก",
       "id": "western",
       "name": "โหราศาสตร์ตะวันตก",
-      "native": "ดวงกำเนิดแบบทรอปิคอล"
+      "native": "ดวงเกิดแบบตะวันตก"
     },
     {
       "facts": [
         {
-          "label": "เลขเส้นทางชีวิต",
-          "value": "15/6"
+          "label": "เลขหลักของคุณ ดูจากวันเกิด (เลขเส้นทางชีวิต)",
+          "value": "6 (บวกมาจาก 15) คือครอบครัว"
         },
         {
-          "label": "เลขแสดงออก",
-          "value": "26/8"
+          "label": "เรื่องที่ถนัด ดูจากชื่อ (เลขแสดงออก)",
+          "value": "8 (บวกมาจาก 26) คือความสำเร็จ"
         },
         {
-          "label": "เลขวันเกิด",
-          "value": "11/2"
+          "label": "พรสวรรค์ ดูจากวันที่เกิด (เลขวันเกิด)",
+          "value": "11 (เลขคู่พิเศษ นับเป็น 2 ด้วย) คือการมีคู่"
         },
         {
-          "label": "เลขปีส่วนตัว 2026",
-          "value": "5"
+          "label": "ปี 2026 ของคุณเป็นอย่างไร (เลขปีส่วนตัว)",
+          "value": "5 ปีเปลี่ยนแปลง ได้เดินทางและเจอเรื่องไม่คาดคิด"
         },
         {
-          "label": "เลขวันเกิดแบบไคโร",
-          "value": "2 ดาวจันทร์"
+          "label": "ดาวของคุณตามตำราเลขแบบเก่า (ไคโร)",
+          "value": "ดาวจันทร์ เลข 2 คนช่างจินตนาการและอ่อนโยน อารมณ์เปลี่ยนง่าย"
         }
       ],
       "headline": "คุณเป็นคนชอบดูแลคนอื่น อบอุ่นและรับผิดชอบ และถนัดเรื่องความสำเร็จ เงิน และอำนาจ ปี 2569 ของคุณเป็นปีเปลี่ยนแปลง ได้เดินทางและเจอเรื่องไม่คาดคิด",
@@ -402,13 +402,13 @@
   "notes": [
     {
       "kind": "note",
-      "text": "ไคโรผูกเลข 6 กับดาวศุกร์ ในดวงกำเนิดของคุณ ดาวศุกร์อยู่ราศีกุมภ์ ให้อ่านความหมายของเลขผ่านตำแหน่งดาวนี้",
-      "title": "เลขเส้นทางชีวิต 6 กับดาวศุกร์"
+      "text": "เลขศาสตร์ให้เลข 6 คู่กับดาวศุกร์ ในดวงของคุณ ดาวศุกร์อยู่ราศีกุมภ์",
+      "title": "เลขหลัก 6 กับดาวศุกร์"
     },
     {
       "kind": "note",
-      "text": "ไคโรผูกเลข 2 กับดาวจันทร์ ในดวงกำเนิดของคุณ ดาวจันทร์อยู่ราศีมังกร ให้อ่านความหมายของเลขผ่านตำแหน่งดาวนี้",
-      "title": "เลขวันเกิดแบบไคโร 2 กับดาวจันทร์"
+      "text": "เลขศาสตร์ให้เลข 2 คู่กับดาวจันทร์ ในดวงของคุณ ดาวจันทร์อยู่ราศีมังกร",
+      "title": "เลขวันเกิด 2 กับดาวจันทร์"
     }
   ]
 }

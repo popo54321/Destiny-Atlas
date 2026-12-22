@@ -6,23 +6,23 @@
     {
       "facts": [
         {
-          "label": "Your birth-year star (本命星)",
-          "value": "Six White Metal (六白金星)"
+          "label": "How others see you (birth-year star, 本命星)",
+          "value": "Principled, proud and hard-working (Six White Metal, 六白金星)"
         },
         {
-          "label": "Your birth-month star (月命星)",
-          "value": "Three Jade Wood (三碧木星)"
+          "label": "Your inner side (birth-month star, 月命星)",
+          "value": "Lively, quick and outspoken (Three Jade Wood, 三碧木星)"
         },
         {
-          "label": "Your hidden side points (傾斜)",
-          "value": "north-east (艮宮)"
+          "label": "What drives you underneath (傾斜)",
+          "value": "Steady and careful, with strong views (艮宮)"
         },
         {
           "label": "Good directions for moves and travel in 2026",
-          "value": "north-west, south-west and east"
+          "value": "North-west, south-west and east"
         }
       ],
-      "headline": "At heart you are principled, proud and hard-working, and this year is a quiet, low-energy time for you.",
+      "headline": "You are principled, proud and hard-working, and this year is a quiet, low-energy time for you.",
       "id": "ninestar",
       "name": "Nine Star Ki",
       "native": "九星気学"
@@ -31,13 +31,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Your main star 六白金星 is Metal, from your birth year. Your Chinese Bazi Day Master 辛, from your birth day, is Metal. Both arts give you the same element, so its qualities are strong in you.",
-      "title": "Across traditions: your element"
+      "text": "Nine Star Ki gives you Metal, from your birth year (六白金星). Chinese Bazi gives you Metal, from your birth day (辛). Both arts give you the same element, so its qualities are strong in you.",
+      "title": "Your element in Nine Star Ki and in Bazi"
     },
     {
       "kind": "agree",
-      "text": "This year's good Nine Star Ki directions for travel and moves include the north-west and south-west, which are also good for your Chinese Feng shui Gua 6. A move or trip that way has both on its side.",
-      "title": "Across traditions: directions in 2026"
+      "text": "Nine Star Ki’s good directions for travel and moves this year include the north-west and south-west. Chinese feng shui counts these as good for you too, so a trip or a move that way has both arts on its side.",
+      "title": "Good directions in 2026"
     }
   ]
 }
@@ -49,16 +49,16 @@
     {
       "facts": [
         {
-          "label": "ดาวประจำปีเกิด (本命星)",
-          "value": "หกขาว ธาตุทอง (六白金星)"
+          "label": "คนอื่นเห็นคุณแบบไหน (ดาวปีเกิด 本命星)",
+          "value": "มีหลักการ ภูมิใจในตัวเอง และทำงานหนัก (หกขาว ธาตุทอง 六白金星)"
         },
         {
-          "label": "ดาวประจำเดือนเกิด (月命星)",
-          "value": "สามเขียวหยก ธาตุไม้ (三碧木星)"
+          "label": "นิสัยข้างใน (ดาวเดือนเกิด 月命星)",
+          "value": "ร่าเริง คิดเร็ว และพูดตรง (สามเขียวหยก ธาตุไม้ 三碧木星)"
         },
         {
           "label": "นิสัยข้างในที่คนไม่ค่อยเห็น (傾斜)",
-          "value": "ทิศตะวันออกเฉียงเหนือ (艮宮)"
+          "value": "มั่นคงและรอบคอบ มีความเห็นหนักแน่น ไม่ค่อยเปลี่ยนใจ แต่ถ้าเปลี่ยนก็เปลี่ยนทั้งหมด (艮宮)"
         },
         {
           "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2569",
@@ -74,13 +74,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "ดาวประจำปีเกิด 六白金星 ของคุณเป็นธาตุทอง ได้จากปีเกิด ส่วนธาตุประจำตัวในดวงจีน 辛 ได้จากวันเกิด เป็นธาตุทอง ทั้งสองศาสตร์ให้ธาตุเดียวกัน ลักษณะของธาตุนี้จึงเด่นในตัวคุณ",
-      "title": "เทียบกับศาสตร์อื่น: ธาตุของคุณ"
+      "text": "เก้าดาวดูจากปีเกิด คุณเป็นธาตุทอง (六白金星) ดวงจีนดูจากวันเกิด คุณเป็นธาตุทอง (辛) ทั้งสองศาสตร์ให้ธาตุเดียวกัน นิสัยของธาตุนี้จึงเด่นในตัวคุณ",
+      "title": "ธาตุของคุณในเก้าดาวและในดวงจีน"
     },
     {
       "kind": "agree",
-      "text": "ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมีทิศตะวันตกเฉียงเหนือและทิศตะวันตกเฉียงใต้ ซึ่งเป็นทิศดีของเลขกัว 6 ในฮวงจุ้ยจีนด้วย ย้ายหรือเดินทางไปทางนั้นจึงดีทั้งสองศาสตร์",
-      "title": "เทียบกับศาสตร์อื่น: ทิศในปี 2026"
+      "text": "ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมีทิศตะวันตกเฉียงเหนือและทิศตะวันตกเฉียงใต้ ฮวงจุ้ยจีนก็นับว่าเป็นทิศดีของคุณ เดินทางหรือย้ายไปทางนั้นจึงดีทั้งสองศาสตร์",
+      "title": "ทิศดีของปีนี้"
     }
   ]
 }
@@ -92,23 +92,23 @@
     {
       "facts": [
         {
-          "label": "Your birth-year star (本命星)",
-          "value": "Four Green Wood (四緑木星)"
+          "label": "How others see you (birth-year star, 本命星)",
+          "value": "Gentle, sociable and easy to like (Four Green Wood, 四緑木星)"
         },
         {
-          "label": "Your birth-month star (月命星)",
-          "value": "Nine Purple Fire (九紫火星)"
+          "label": "Your inner side (birth-month star, 月命星)",
+          "value": "Bright, passionate and artistic (Nine Purple Fire, 九紫火星)"
         },
         {
-          "label": "Your hidden side points (傾斜)",
-          "value": "south (離宮)"
+          "label": "What drives you underneath (傾斜)",
+          "value": "Bright, sensitive and quick to feel (離宮)"
         },
         {
           "label": "Good directions for moves and travel in 2026",
-          "value": "west and south-east"
+          "value": "West and south-east"
         }
       ],
-      "headline": "At heart you are gentle, sociable and easy to like, and this year is a time of change for you.",
+      "headline": "You are gentle, sociable and easy to like, and this year is a time of change for you.",
       "id": "ninestar",
       "name": "Nine Star Ki",
       "native": "九星気学"
@@ -117,13 +117,13 @@
   "notes": [
     {
       "kind": "note",
-      "text": "Your main star 四緑木星 is Wood, from your birth year. Your Chinese Bazi Day Master 丙, from your birth day, is Fire. Nine Star Ki speaks of your outer, year-born nature and Bazi of your inner self, so both elements show in you.",
-      "title": "Across traditions: your element"
+      "text": "Nine Star Ki gives you Wood, from your birth year (四緑木星). Chinese Bazi gives you Fire, from your birth day (丙). Nine Star Ki speaks of the side others see and Bazi of your inner self, so both elements show in you.",
+      "title": "Your element in Nine Star Ki and in Bazi"
     },
     {
       "kind": "agree",
-      "text": "This year's good Nine Star Ki directions for travel and moves include the west, which are also good for your Chinese Feng shui Gua 2. A move or trip that way has both on its side.",
-      "title": "Across traditions: directions in 2026"
+      "text": "Nine Star Ki’s good directions for travel and moves this year include the west. Chinese feng shui counts this as good for you too, so a trip or a move that way has both arts on its side.",
+      "title": "Good directions in 2026"
     }
   ]
 }
@@ -135,16 +135,16 @@
     {
       "facts": [
         {
-          "label": "ดาวประจำปีเกิด (本命星)",
-          "value": "สี่เขียว ธาตุไม้ (四緑木星)"
+          "label": "คนอื่นเห็นคุณแบบไหน (ดาวปีเกิด 本命星)",
+          "value": "อ่อนโยน เข้าสังคมเก่ง และคนชอบได้ง่าย (สี่เขียว ธาตุไม้ 四緑木星)"
         },
         {
-          "label": "ดาวประจำเดือนเกิด (月命星)",
-          "value": "เก้าม่วง ธาตุไฟ (九紫火星)"
+          "label": "นิสัยข้างใน (ดาวเดือนเกิด 月命星)",
+          "value": "สดใส มีไฟ และมีหัวศิลปะ (เก้าม่วง ธาตุไฟ 九紫火星)"
         },
         {
           "label": "นิสัยข้างในที่คนไม่ค่อยเห็น (傾斜)",
-          "value": "ทิศใต้ (離宮)"
+          "value": "สดใสและใจไว ชอบของสวยงาม ชอบคิด และอยากให้คนยอมรับ (離宮)"
         },
         {
           "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2569",
@@ -160,13 +160,13 @@
   "notes": [
     {
       "kind": "note",
-      "text": "ดาวประจำปีเกิด 四緑木星 ของคุณเป็นธาตุไม้ ได้จากปีเกิด ส่วนธาตุประจำตัวในดวงจีน 丙 ได้จากวันเกิด เป็นธาตุไฟ เก้าดาวพูดถึงตัวตนด้านนอกที่มากับปีเกิด ส่วนดวงจีนพูดถึงตัวตนข้างใน ธาตุทั้งสองจึงมีให้เห็นในตัวคุณ",
-      "title": "เทียบกับศาสตร์อื่น: ธาตุของคุณ"
+      "text": "เก้าดาวดูจากปีเกิด คุณเป็นธาตุไม้ (四緑木星) ดวงจีนดูจากวันเกิด คุณเป็นธาตุไฟ (丙) เก้าดาวพูดถึงด้านที่คนอื่นเห็น ดวงจีนพูดถึงตัวตนข้างใน คุณจึงมีนิสัยของทั้งสองธาตุ",
+      "title": "ธาตุของคุณในเก้าดาวและในดวงจีน"
     },
     {
       "kind": "agree",
-      "text": "ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมีทิศตะวันตก ซึ่งเป็นทิศดีของเลขกัว 2 ในฮวงจุ้ยจีนด้วย ย้ายหรือเดินทางไปทางนั้นจึงดีทั้งสองศาสตร์",
-      "title": "เทียบกับศาสตร์อื่น: ทิศในปี 2026"
+      "text": "ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมีทิศตะวันตก ฮวงจุ้ยจีนก็นับว่าเป็นทิศดีของคุณ เดินทางหรือย้ายไปทางนั้นจึงดีทั้งสองศาสตร์",
+      "title": "ทิศดีของปีนี้"
     }
   ]
 }
@@ -178,23 +178,23 @@
     {
       "facts": [
         {
-          "label": "Your birth-year star (本命星)",
-          "value": "Nine Purple Fire (九紫火星)"
+          "label": "How others see you (birth-year star, 本命星)",
+          "value": "Bright, passionate and artistic (Nine Purple Fire, 九紫火星)"
         },
         {
-          "label": "Your birth-month star (月命星)",
-          "value": "Five Yellow Earth (五黄土星)"
+          "label": "Your inner side (birth-month star, 月命星)",
+          "value": "Strong-willed, proud and all-or-nothing (Five Yellow Earth, 五黄土星)"
         },
         {
-          "label": "Your hidden side points (傾斜)",
-          "value": "south (離宮)"
+          "label": "What drives you underneath (傾斜)",
+          "value": "Bright, sensitive and quick to feel (離宮)"
         },
         {
           "label": "Good directions for moves and travel in 2026",
-          "value": "west, north-east and east"
+          "value": "West, north-east and east"
         }
       ],
-      "headline": "At heart you are bright, passionate and artistic, and this year is a time of growth and connection for you.",
+      "headline": "You are bright, passionate and artistic, and this year is a time of growth and connection for you.",
       "id": "ninestar",
       "name": "Nine Star Ki",
       "native": "九星気学"
@@ -203,13 +203,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Your main star 九紫火星 is Fire, from your birth year. Your Chinese Bazi Day Master 丁, from your birth day, is Fire. Both arts give you the same element, so its qualities are strong in you.",
-      "title": "Across traditions: your element"
+      "text": "Nine Star Ki gives you Fire, from your birth year (九紫火星). Chinese Bazi gives you Fire, from your birth day (丁). Both arts give you the same element, so its qualities are strong in you.",
+      "title": "Your element in Nine Star Ki and in Bazi"
     },
     {
       "kind": "agree",
-      "text": "This year's good Nine Star Ki directions for travel and moves include the east, which are also good for your Chinese Feng shui Gua 9. A move or trip that way has both on its side.",
-      "title": "Across traditions: directions in 2026"
+      "text": "Nine Star Ki’s good directions for travel and moves this year include the east. Chinese feng shui counts this as good for you too, so a trip or a move that way has both arts on its side.",
+      "title": "Good directions in 2026"
     }
   ]
 }
@@ -221,16 +221,16 @@
     {
       "facts": [
         {
-          "label": "ดาวประจำปีเกิด (本命星)",
-          "value": "เก้าม่วง ธาตุไฟ (九紫火星)"
+          "label": "คนอื่นเห็นคุณแบบไหน (ดาวปีเกิด 本命星)",
+          "value": "สดใส มีไฟ และมีหัวศิลปะ (เก้าม่วง ธาตุไฟ 九紫火星)"
         },
         {
-          "label": "ดาวประจำเดือนเกิด (月命星)",
-          "value": "ห้าเหลือง ธาตุดิน (五黄土星)"
+          "label": "นิสัยข้างใน (ดาวเดือนเกิด 月命星)",
+          "value": "มุ่งมั่น ภูมิใจในตัวเอง และทำอะไรทำสุดทาง (ห้าเหลือง ธาตุดิน 五黄土星)"
         },
         {
           "label": "นิสัยข้างในที่คนไม่ค่อยเห็น (傾斜)",
-          "value": "ทิศใต้ (離宮)"
+          "value": "สดใสและใจไว ชอบของสวยงาม ชอบคิด และอยากให้คนยอมรับ (離宮)"
         },
         {
           "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2569",
@@ -246,13 +246,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "ดาวประจำปีเกิด 九紫火星 ของคุณเป็นธาตุไฟ ได้จากปีเกิด ส่วนธาตุประจำตัวในดวงจีน 丁 ได้จากวันเกิด เป็นธาตุไฟ ทั้งสองศาสตร์ให้ธาตุเดียวกัน ลักษณะของธาตุนี้จึงเด่นในตัวคุณ",
-      "title": "เทียบกับศาสตร์อื่น: ธาตุของคุณ"
+      "text": "เก้าดาวดูจากปีเกิด คุณเป็นธาตุไฟ (九紫火星) ดวงจีนดูจากวันเกิด คุณเป็นธาตุไฟ (丁) ทั้งสองศาสตร์ให้ธาตุเดียวกัน นิสัยของธาตุนี้จึงเด่นในตัวคุณ",
+      "title": "ธาตุของคุณในเก้าดาวและในดวงจีน"
     },
     {
       "kind": "agree",
-      "text": "ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมีทิศตะวันออก ซึ่งเป็นทิศดีของเลขกัว 9 ในฮวงจุ้ยจีนด้วย ย้ายหรือเดินทางไปทางนั้นจึงดีทั้งสองศาสตร์",
-      "title": "เทียบกับศาสตร์อื่น: ทิศในปี 2026"
+      "text": "ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมีทิศตะวันออก ฮวงจุ้ยจีนก็นับว่าเป็นทิศดีของคุณ เดินทางหรือย้ายไปทางนั้นจึงดีทั้งสองศาสตร์",
+      "title": "ทิศดีของปีนี้"
     }
   ]
 }

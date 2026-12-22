@@ -4,21 +4,21 @@ import { TH } from './words.th.ts'
 
 const EN: ChartsSectionWords = {
   destiny: 'Destiny',
-  destinyNote: 'Your birth chart in nine arts, your luck today and the good days ahead',
+  destinyNote: 'What your birth date says about you, how today looks, and good days ahead',
   today: 'Today',
-  goodAndPoorTimes: 'Good and poor times right now, across every art',
+  goodAndPoorTimes: 'Is today good, which hours are best, and what colour to wear',
   readings: 'Readings',
-  readingsNote: 'Your chart in each tradition, in plain English',
+  readingsNote: 'What each tradition says about you, in plain English',
   yearAhead: 'Year ahead',
-  theNextTwelveMonths: 'The next twelve months, art by art',
+  theNextTwelveMonths: 'Which months look good and which need care',
   compatibility: 'Compatibility',
-  compareTwoSavedPeople: 'Compare two saved people in each art',
+  compareTwoSavedPeople: 'How two people get on: partners, friends or people you work with',
   goodDays: 'Good days',
-  findTheBestDays: 'Find the best days and times for a plan',
+  findTheBestDays: 'Find a good day and time to move house, start a job or get married',
   calendar: 'Calendar',
-  calendarNote: 'Each tradition’s almanac, day by day',
+  calendarNote: 'Good days and days to be careful, in each tradition’s own calendar',
   export: 'Export',
-  exportNote: 'One document of your charts for an AI chat',
+  exportNote: 'Save your charts as one file, then ask an AI such as Claude about them',
 }
 
 export const CHARTS_SECTION_WORDS = { en: EN, th: TH }

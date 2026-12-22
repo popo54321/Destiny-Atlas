@@ -88,8 +88,9 @@
 <span class="small mt-num">69</span>
 </div>
 </div>
+<p class="small muted">Scores are out of 100: 60 or more is good, 40 or less is hard.</p>
 <p class="small mt-first">
-<b>Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
+<b>What to watch<!-- -->: <!-- -->Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </p>
@@ -309,7 +310,7 @@
 <ul class="mt-points">
 <li class="good">
 <span class="mt-mark" aria-label="helps">+</span>
-<span class="small">Po brings London 1987 luck and money when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>
+<span class="small">Po brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>
 </span>
 </li>
 <li class="good">
@@ -319,7 +320,7 @@
 </li>
 <li class="good">
 <span class="mt-mark" aria-label="helps">+</span>
-<span class="small">London 1987 brings Po luck and money when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>
+<span class="small">London 1987 brings Po luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>
 </span>
 </li>
 </ul>
@@ -936,8 +937,9 @@
 <span class="small mt-num">69</span>
 </div>
 </div>
+<p class="small muted">Scores are out of 100: 60 or more is good, 40 or less is hard.</p>
 <p class="small mt-first">
-<b>Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
+<b>What to watch<!-- -->: <!-- -->Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </p>
@@ -1157,7 +1159,7 @@
 <ul class="mt-points">
 <li class="good">
 <span class="mt-mark" aria-label="helps">+</span>
-<span class="small">Po brings London 1987 luck and money when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>
+<span class="small">Po brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>
 </span>
 </li>
 <li class="good">
@@ -1167,7 +1169,7 @@
 </li>
 <li class="good">
 <span class="mt-mark" aria-label="helps">+</span>
-<span class="small">London 1987 brings Po luck and money when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>
+<span class="small">London 1987 brings Po luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>
 </span>
 </li>
 </ul>

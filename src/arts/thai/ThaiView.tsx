@@ -3,7 +3,7 @@ import { useMemo } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
-import { DAY_PLANET_EN, DAY_PLANET_TH, S, THAI_DIGIT, mahaNowNext, rasiSvg, thaiChart, SIGN_EN, lunarEn, type ThaiChart } from './thai.ts'
+import { DAY_PLANET_BODY, DAY_PLANET_EN, DAY_PLANET_TH, S, THAI_DIGIT, mahaNowNext, rasiSvg, thaiChart, SIGN_EN, lunarEn, type ThaiChart } from './thai.ts'
 import { THAI_VIEW } from './plainView.ts'
 import { plainLed } from '../../systems/plainLed.ts'
 import { Head, Note } from '../../systems/PlainTerm.tsx'
@@ -59,7 +59,9 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
             )}
             {chart.tanusesh ? (
               <p>
-                {v.wellPlanet[0]}: <b>{th ? `ดาว${DAY_PLANET_TH[chart.tanusesh]}` : DAY_PLANET_EN[chart.tanusesh]}</b>{' '}
+                {v.wellPlanet[0]}: <b>{th ? `ดาว${DAY_PLANET_TH[chart.tanusesh]}` : DAY_PLANET_EN[chart.tanusesh]}</b>
+                {v.wellMeans}
+                {w.plainBody[DAY_PLANET_BODY[chart.tanusesh]].label}{' '}
                 <Note>
                   {v.wellPlanet[1]} {THAI_DIGIT[chart.tanusesh]} {th ? '' : DAY_PLANET_TH[chart.tanusesh]}
                 </Note>
@@ -132,7 +134,7 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
             const bad = k === 'กาลกิณี'
             return (
               <div key={k} className={`taksa-cell${bad ? ' bad' : ''}`} style={{ borderColor: WEEKDAY_TEXT[p].hex }}>
-                <div className="taksa-place">{w.taksa[k].en}</div>
+                <div className="taksa-place">{v.taksaPlace[k]}</div>
                 <div className="small muted">{k}</div>
                 <div className="small"><span className="swatch" style={{ background: WEEKDAY_TEXT[p].hex }} /> <b>{th ? `สี${w.weekday[p].colour}` : w.weekday[p].colour}</b>{bad ? <span className="bad-text"> · {v.avoid}</span> : null}</div>
                 <div className="small muted">{th ? `ดาว${DAY_PLANET_TH[p]}` : DAY_PLANET_EN[p]} {THAI_DIGIT[p]}</div>

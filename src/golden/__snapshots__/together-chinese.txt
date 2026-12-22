@@ -6,24 +6,24 @@
     {
       "facts": [
         {
-          "label": "Day Master 日主",
-          "value": "辛, yin Metal"
+          "label": "Your own element (日主)",
+          "value": "Metal (yin, 辛)"
         },
         {
-          "label": "Strength 旺衰",
-          "value": "Strong (57% support)"
+          "label": "How strong that element is (旺衰)",
+          "value": "Strong, so give that energy something to do. 57% of your chart backs it"
         },
         {
-          "label": "Useful elements 喜用",
-          "value": "Wood and Water"
+          "label": "Elements that help you (喜用)",
+          "value": "Wood (growth and learning) and Water (rest, reflection and flow)"
         },
         {
-          "label": "Unhelpful elements 忌",
+          "label": "Elements to go easy on (忌)",
           "value": "Earth, Metal and Fire"
         },
         {
-          "label": "Luck pillar now 大運",
-          "value": "辛未, 2021 to 2031: challenging"
+          "label": "These ten years (大運)",
+          "value": "2021 to 2031: takes extra effort (辛未)"
         }
       ],
       "headline": "Like jewellery and fine metal, you are refined, sensitive and self-respecting, and life goes best with more growth and calm in it.",
@@ -34,16 +34,16 @@
     {
       "facts": [
         {
-          "label": "Who you are (命宮)",
-          "value": "Integrity star and Desire star, borrowed from the box opposite (廉貞 貪狼, 乙亥)"
+          "label": "The star that stands for you (命宮)",
+          "value": "Integrity star, a person of deep principle; Desire star, a charming all-rounder (廉貞 貪狼, borrowed from the box opposite)"
         },
         {
           "label": "Later life leans towards (身宮)",
           "value": "Love (夫妻)"
         },
         {
-          "label": "Element group (五行局)",
-          "value": "Fire 6 (火六局)"
+          "label": "Your ten-year periods begin at (五行局)",
+          "value": "Age 6 (your group is Fire 6, 火六局)"
         },
         {
           "label": "These ten years are about (大限)",
@@ -51,7 +51,7 @@
         },
         {
           "label": "This year is about (流年)",
-          "value": "Health and energy (疾厄, 丙午)"
+          "value": "Health and energy (疾厄)"
         }
       ],
       "headline": "You are adaptable, and at heart a mix of a person of deep principle and a charming all-rounder, drawn more to love with age.",
@@ -62,20 +62,20 @@
     {
       "facts": [
         {
-          "label": "命卦 Gua number",
-          "value": "6, 乾 Qian, Heaven, West group"
+          "label": "Your direction number (Gua, 命卦)",
+          "value": "6 (乾 Qian, Heaven, West group)"
         },
         {
-          "label": "Good directions",
-          "value": "west (生氣 Life Breath), north-east (天醫 Heavenly Doctor), south-west (延年 Long Life), north-west (伏位 Stability)"
+          "label": "Good ways to face at your desk, or to point the head of your bed",
+          "value": "West for money and getting ahead (生氣); north-east for health (天醫); south-west for love and getting on with people (延年); north-west for calm, study and sleep (伏位)"
         },
         {
-          "label": "Directions to avoid",
-          "value": "south-east (禍害 Mishaps), north (六煞 Six Killings), east (五鬼 Five Ghosts), south (絕命 Total Loss)"
+          "label": "Ways to avoid facing or sleeping",
+          "value": "South-east, north, east and south; south most of all (絕命)"
         },
         {
-          "label": "Home",
-          "value": "No home added yet. Add one in the Feng shui section for its Flying Star chart."
+          "label": "Your home",
+          "value": "Not added yet. Open the full feng shui reading and add it to see which rooms suit what."
         }
       ],
       "headline": "You are strong and principled, like the open sky, and your luckiest direction is west.",
@@ -87,23 +87,23 @@
   "notes": [
     {
       "kind": "differ",
-      "text": "Your Bazi useful elements (Wood and Water) belong to the east (Wood), south-east (Wood) and north (Water), but these are weak directions for Gua 6, whose good directions are west, north-east, south-west and north-west. Many teachers settle this by using the Gua directions for where you face and sleep, and bringing in the useful elements through colour, materials, work and surroundings instead.",
-      "title": "Directions: Bazi and Feng shui differ"
+      "text": "The elements that help you in Bazi belong to the east (Wood), south-east (Wood) and north (Water), but feng shui tells you not to face or sleep that way. Its good directions for you are west, north-east, south-west and north-west. Many teachers use the feng shui directions for facing and sleeping, and bring in the helpful elements through colours, materials, work and surroundings.",
+      "title": "Bazi and feng shui differ on your directions"
     },
     {
       "kind": "differ",
-      "text": "Gua 6 is the 乾 Qian trigram, of Metal. In Bazi Metal is an element you already have too much of, so lean on the other good directions more than your own trigram's.",
-      "title": "Your trigram and your useful elements"
+      "text": "In feng shui your direction number, 6 (Gua), belongs to Metal. In Bazi, Metal is an element you already have enough of, so choose your other good directions before the one for calm and sleep (伏位).",
+      "title": "Your direction number and your elements"
     },
     {
       "kind": "note",
-      "text": "Your Zi Wei Life palace borrows 廉貞 (Fire) and 貪狼 (Wood and Water). 貪狼 (Wood and Water) carries a Bazi useful element, so this side of your nature works for you. 廉貞 (Fire) carries an element Bazi says you have enough of, so that side needs a lighter touch.",
-      "title": "Life palace stars and Bazi elements"
+      "text": "In Zi Wei, the Integrity star (廉貞, Fire) and the Desire star (貪狼, Wood and Water) describe who you are. Bazi says the element of the Desire star helps you, so this side of you works in your favour. Bazi says you have enough of the element of the Integrity star, so go easy on that side of you.",
+      "title": "Your Zi Wei stars and your elements"
     },
     {
       "kind": "note",
-      "text": "Bazi: the 辛未 luck pillar (2021 to 2031) reads as challenging for you. Zi Wei: your decade runs through the 福德 Wellbeing palace (inner life, happiness, tastes and peace of mind), with 紫微 破軍. This year's 化忌 (the year's trouble spot) falls in your 遷移 Travel palace. Bazi says how favourable the stage is; Zi Wei says which part of life it centres on.",
-      "title": "This stage of life, two ways"
+      "text": "Bazi says how easy the years are: 2021 to 2031 take extra effort (辛未). Zi Wei says what they are about: happiness and peace of mind (福德, 紫微 破軍). This year, take a little more care with life away from home (化忌 in 遷移).",
+      "title": "These ten years, seen two ways"
     }
   ]
 }
@@ -115,24 +115,24 @@
     {
       "facts": [
         {
-          "label": "ธาตุประจำตัว 日主",
-          "value": "辛 ทองหยิน"
+          "label": "ธาตุประจำตัวของคุณ (日主)",
+          "value": "ธาตุทอง (หยิน 辛)"
         },
         {
-          "label": "กำลังของดวง 旺衰",
-          "value": "แข็ง (แรงหนุน 57%)"
+          "label": "ธาตุประจำตัวแข็งแค่ไหน (旺衰)",
+          "value": "แข็ง ควรมีเรื่องให้ลงแรง (มีแรงหนุน 57% ของดวง)"
         },
         {
-          "label": "ธาตุที่เป็นคุณ 喜用",
-          "value": "ไม้และน้ำ"
+          "label": "ธาตุที่ช่วยคุณ (喜用)",
+          "value": "ธาตุไม้ (การเติบโตและการเรียนรู้) และธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการปรับตัว)"
         },
         {
-          "label": "ธาตุที่ควรเลี่ยง 忌",
+          "label": "ธาตุที่ควรใช้แต่น้อย (忌)",
           "value": "ดิน ทอง และไฟ"
         },
         {
-          "label": "วัยจรตอนนี้ 大運",
-          "value": "辛未 ปี 2564 ถึง 2574: ต้องระวัง"
+          "label": "ช่วงสิบปีนี้ (大運)",
+          "value": "ปี 2564 ถึง 2574 ต้องเหนื่อยกว่าปกติ (辛未)"
         }
       ],
       "headline": "คุณเหมือนเครื่องประดับและโลหะมีค่า ประณีต อ่อนไหว และนับถือตัวเอง ถ้ามีการเติบโตและความสงบมากขึ้น ชีวิตจะไปได้ดี",
@@ -143,16 +143,16 @@
     {
       "facts": [
         {
-          "label": "ตัวคุณ (命宮)",
-          "value": "ดาวซื่อตรงและดาวปรารถนา ยืมจากช่องตรงข้าม (廉貞 貪狼 · 乙亥)"
+          "label": "ดาวที่แทนตัวคุณ (命宮)",
+          "value": "ดาวซื่อตรง ดาวของคนมีหลักการหนักแน่น และดาวปรารถนา ดาวของคนมีเสน่ห์ที่เก่งรอบด้าน (廉貞 貪狼 ยืมจากช่องตรงข้าม)"
         },
         {
           "label": "ช่วงหลังของชีวิตเน้นเรื่อง (身宮)",
           "value": "ความรัก (夫妻)"
         },
         {
-          "label": "กลุ่มธาตุ (五行局)",
-          "value": "ธาตุไฟ 6 (火六局)"
+          "label": "รอบสิบปีของคุณเริ่มนับตอน (五行局)",
+          "value": "อายุ 6 ปี (กลุ่มธาตุไฟ 6 火六局)"
         },
         {
           "label": "สิบปีนี้เด่นเรื่อง (大限)",
@@ -160,7 +160,7 @@
         },
         {
           "label": "ปีนี้เด่นเรื่อง (流年)",
-          "value": "สุขภาพ (疾厄 · 丙午)"
+          "value": "สุขภาพ (疾厄)"
         }
       ],
       "headline": "คุณปรับตัวเก่ง และเป็นทั้งคนมีหลักการหนักแน่นและคนมีเสน่ห์ที่เก่งรอบด้าน ยิ่งอายุมากยิ่งให้ความสำคัญกับความรัก",
@@ -171,20 +171,20 @@
     {
       "facts": [
         {
-          "label": "命卦 เลขกัว",
-          "value": "6 ลักษณ์ 乾 ฟ้า กลุ่มตะวันตก"
+          "label": "เลขทิศประจำตัว (เลขกัว 命卦)",
+          "value": "6 (ลักษณ์ 乾 ฟ้า กลุ่มตะวันตก)"
         },
         {
-          "label": "ทิศดี",
-          "value": "ทิศตะวันตก (生氣 ชีวิตรุ่งเรือง), ทิศตะวันออกเฉียงเหนือ (天醫 หมอสวรรค์), ทิศตะวันตกเฉียงใต้ (延年 อายุยืน) และทิศตะวันตกเฉียงเหนือ (伏位 มั่นคง)"
+          "label": "ทิศที่ควรหันหน้าเวลานั่งทำงาน หรือหันหัวเตียงไป",
+          "value": "ทิศตะวันตก เรื่องเงินและความก้าวหน้า (生氣), ทิศตะวันออกเฉียงเหนือ เรื่องสุขภาพ (天醫), ทิศตะวันตกเฉียงใต้ เรื่องความรักและคนรอบตัว (延年) และทิศตะวันตกเฉียงเหนือ เรื่องความสงบ การเรียน และการนอน (伏位)"
         },
         {
-          "label": "ทิศที่ควรเลี่ยง",
-          "value": "ทิศตะวันออกเฉียงใต้ (禍害 เคราะห์ภัย), ทิศเหนือ (六煞 หกสังหาร), ทิศตะวันออก (五鬼 ห้าผี) และทิศใต้ (絕命 สูญเสีย)"
+          "label": "ทิศที่ไม่ควรหันหน้าหรือหันหัวเตียงไป",
+          "value": "ทิศตะวันออกเฉียงใต้ ทิศเหนือ ทิศตะวันออก และทิศใต้ โดยเฉพาะทิศใต้ (絕命)"
         },
         {
-          "label": "บ้าน",
-          "value": "ยังไม่ได้เพิ่มบ้าน เพิ่มได้ในหน้าฮวงจุ้ย แล้วจะเห็นผังดาวเหินของบ้าน"
+          "label": "บ้านของคุณ",
+          "value": "ยังไม่ได้เพิ่มบ้าน กดดูดวงแบบเต็มของฮวงจุ้ยแล้วเพิ่มบ้าน จะเห็นว่าห้องไหนเหมาะกับอะไร"
         }
       ],
       "headline": "คุณเข้มแข็งและมีหลักการเหมือนท้องฟ้า ทิศที่ดีที่สุดของคุณคือทิศตะวันตก",
@@ -196,23 +196,23 @@
   "notes": [
     {
       "kind": "differ",
-      "text": "ธาตุที่เป็นคุณในดวงจีนของคุณ (ไม้และน้ำ) อยู่ที่ทิศตะวันออก (ธาตุไม้), ทิศตะวันออกเฉียงใต้ (ธาตุไม้) และทิศเหนือ (ธาตุน้ำ) แต่ทิศเหล่านี้เป็นทิศที่ไม่ค่อยดีของเลขกัว 6 ซึ่งมีทิศดีคือทิศตะวันตก ทิศตะวันออกเฉียงเหนือ ทิศตะวันตกเฉียงใต้ และทิศตะวันตกเฉียงเหนือ ครูหลายคนแก้เรื่องนี้โดยใช้ทิศของเลขกัวกับทางที่หันหน้าและที่นอน ส่วนธาตุที่เป็นคุณให้เติมผ่านสี วัสดุ งาน และสิ่งรอบตัวแทน",
-      "title": "ทิศ: ดวงจีนกับฮวงจุ้ยต่างกัน"
+      "text": "ธาตุที่ช่วยคุณในดวงจีนอยู่ที่ทิศตะวันออก (ธาตุไม้), ทิศตะวันออกเฉียงใต้ (ธาตุไม้) และทิศเหนือ (ธาตุน้ำ) แต่ฮวงจุ้ยไม่ให้หันหน้าหรือหันหัวเตียงไปทางนั้น ทิศดีของคุณในฮวงจุ้ยคือทิศตะวันตก ทิศตะวันออกเฉียงเหนือ ทิศตะวันตกเฉียงใต้ และทิศตะวันตกเฉียงเหนือ ครูหลายคนให้ใช้ทิศของฮวงจุ้ยตอนนั่งและนอน ส่วนธาตุที่ช่วยคุณให้เติมด้วยสี วัสดุ งาน และของรอบตัว",
+      "title": "ทิศ: ดวงจีนกับฮวงจุ้ยเห็นไม่ตรงกัน"
     },
     {
       "kind": "differ",
-      "text": "เลขกัว 6 คือลักษณ์ 乾 ฟ้า เป็นธาตุทอง ในดวงจีน ธาตุทองเป็นธาตุที่คุณมีมากเกินอยู่แล้ว ให้พึ่งทิศดีทิศอื่นมากกว่าทิศของลักษณ์ตัวเอง",
-      "title": "ลักษณ์ของคุณกับธาตุที่เป็นคุณ"
+      "text": "ในฮวงจุ้ย เลขทิศประจำตัวของคุณคือ 6 (เลขกัว) เป็นธาตุทอง ในดวงจีน ธาตุทองเป็นธาตุที่คุณมีพออยู่แล้ว ให้เลือกทิศดีทิศอื่นก่อนทิศที่ให้ความสงบและการนอน (伏位)",
+      "title": "เลขทิศประจำตัวกับธาตุของคุณ"
     },
     {
       "kind": "note",
-      "text": "ตำหนักชีวิตในจื่อเวยของคุณยืมดาว 廉貞 (ไฟ) และ 貪狼 (ไม้และน้ำ) 貪狼 (ไม้และน้ำ) มีธาตุที่เป็นคุณในดวงจีน นิสัยข้อนี้จึงช่วยคุณ 廉貞 (ไฟ) มีธาตุที่ดวงจีนบอกว่าคุณมีพอแล้ว นิสัยข้อนี้จึงควรใช้แต่พอดี",
-      "title": "ดาวในตำหนักชีวิตกับธาตุในดวงจีน"
+      "text": "ในจื่อเวย ดาวที่บอกว่าคุณเป็นคนแบบไหนคือดาวซื่อตรง (廉貞 ธาตุไฟ) และดาวปรารถนา (貪狼 ธาตุไม้และน้ำ) ดวงจีนบอกว่าธาตุของดาวปรารถนาช่วยคุณ นิสัยด้านนี้จึงส่งผลดี ดวงจีนบอกว่าคุณมีธาตุของดาวซื่อตรงพอแล้ว นิสัยด้านนี้จึงควรใช้แต่พอดี",
+      "title": "ดาวในจื่อเวยกับธาตุของคุณ"
     },
     {
       "kind": "note",
-      "text": "ดวงจีน: วัยจร 辛未 (ปี 2021 ถึง 2031) ต้องระวังสำหรับคุณ จื่อเวย: รอบสิบปีนี้อยู่ที่福德 ตำหนักความสุข (ความสุข รสนิยม และความสงบในใจ) มี紫微 破軍 ส่วน 化忌 ของปีนี้ (จุดที่มีเรื่องให้ระวัง) ตกที่遷移 ตำหนักเดินทาง ดวงจีนบอกว่าช่วงนี้ดีแค่ไหน ส่วนจื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร",
-      "title": "ช่วงชีวิตนี้ มองได้สองแบบ"
+      "text": "ดวงจีนบอกว่าช่วงนี้ง่ายหรือยาก ปี 2021 ถึง 2031 ของคุณต้องเหนื่อยกว่าปกติ (辛未) จื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร ของคุณคือความสุขและความสงบในใจ (福德 紫微 破軍) ปีนี้ให้ใส่ใจเรื่องชีวิตนอกบ้านเป็นพิเศษ (化忌 ที่ 遷移)",
+      "title": "ช่วงสิบปีนี้ มองได้สองแบบ"
     }
   ]
 }
@@ -224,24 +224,24 @@
     {
       "facts": [
         {
-          "label": "Day Master 日主",
-          "value": "丙, yang Fire"
+          "label": "Your own element (日主)",
+          "value": "Fire (yang, 丙)"
         },
         {
-          "label": "Strength 旺衰",
-          "value": "Weak (42% support)"
+          "label": "How strong that element is (旺衰)",
+          "value": "Weak, so you do best with support. 42% of your chart backs it"
         },
         {
-          "label": "Useful elements 喜用",
-          "value": "Wood and Fire"
+          "label": "Elements that help you (喜用)",
+          "value": "Wood (growth and learning) and Fire (warmth and being seen)"
         },
         {
-          "label": "Unhelpful elements 忌",
+          "label": "Elements to go easy on (忌)",
           "value": "Earth, Metal and Water"
         },
         {
-          "label": "Luck pillar now 大運",
-          "value": "甲寅, 2019 to 2029: favourable"
+          "label": "These ten years (大運)",
+          "value": "2019 to 2029: goes your way (甲寅)"
         }
       ],
       "headline": "Like the sun, you are warm, open and generous, and life goes best with more growth and warmth in it.",
@@ -252,16 +252,16 @@
     {
       "facts": [
         {
-          "label": "Who you are (命宮)",
-          "value": "Harmony star (天同, 辛亥)"
+          "label": "The star that stands for you (命宮)",
+          "value": "Harmony star, an easy-going, kind soul (天同)"
         },
         {
           "label": "Later life leans towards (身宮)",
           "value": "Love (夫妻)"
         },
         {
-          "label": "Element group (五行局)",
-          "value": "Metal 4 (金四局)"
+          "label": "Your ten-year periods begin at (五行局)",
+          "value": "Age 4 (your group is Metal 4, 金四局)"
         },
         {
           "label": "These ten years are about (大限)",
@@ -269,7 +269,7 @@
         },
         {
           "label": "This year is about (流年)",
-          "value": "Health and energy (疾厄, 丙午)"
+          "value": "Health and energy (疾厄)"
         }
       ],
       "headline": "You are at heart an easy-going, kind soul, drawn more to love with age.",
@@ -280,20 +280,20 @@
     {
       "facts": [
         {
-          "label": "命卦 Gua number",
-          "value": "2, 坤 Kun, Earth, West group"
+          "label": "Your direction number (Gua, 命卦)",
+          "value": "2 (坤 Kun, Earth, West group)"
         },
         {
-          "label": "Good directions",
-          "value": "north-east (生氣 Life Breath), west (天醫 Heavenly Doctor), north-west (延年 Long Life), south-west (伏位 Stability)"
+          "label": "Good ways to face at your desk, or to point the head of your bed",
+          "value": "North-east for money and getting ahead (生氣); west for health (天醫); north-west for love and getting on with people (延年); south-west for calm, study and sleep (伏位)"
         },
         {
-          "label": "Directions to avoid",
-          "value": "east (禍害 Mishaps), south (六煞 Six Killings), south-east (五鬼 Five Ghosts), north (絕命 Total Loss)"
+          "label": "Ways to avoid facing or sleeping",
+          "value": "East, south, south-east and north; north most of all (絕命)"
         },
         {
-          "label": "Home",
-          "value": "No home added yet. Add one in the Feng shui section for its Flying Star chart."
+          "label": "Your home",
+          "value": "Not added yet. Open the full feng shui reading and add it to see which rooms suit what."
         }
       ],
       "headline": "You are patient and steady, like the earth, and your luckiest direction is north-east.",
@@ -305,23 +305,23 @@
   "notes": [
     {
       "kind": "differ",
-      "text": "Your Bazi useful elements (Wood and Fire) belong to the east (Wood), south-east (Wood) and south (Fire), but these are weak directions for Gua 2, whose good directions are north-east, west, north-west and south-west. Many teachers settle this by using the Gua directions for where you face and sleep, and bringing in the useful elements through colour, materials, work and surroundings instead.",
-      "title": "Directions: Bazi and Feng shui differ"
+      "text": "The elements that help you in Bazi belong to the east (Wood), south-east (Wood) and south (Fire), but feng shui tells you not to face or sleep that way. Its good directions for you are north-east, west, north-west and south-west. Many teachers use the feng shui directions for facing and sleeping, and bring in the helpful elements through colours, materials, work and surroundings.",
+      "title": "Bazi and feng shui differ on your directions"
     },
     {
       "kind": "differ",
-      "text": "Gua 2 is the 坤 Kun trigram, of Earth. In Bazi Earth is an element you already have too much of, so lean on the other good directions more than your own trigram's.",
-      "title": "Your trigram and your useful elements"
+      "text": "In feng shui your direction number, 2 (Gua), belongs to Earth. In Bazi, Earth is an element you already have enough of, so choose your other good directions before the one for calm and sleep (伏位).",
+      "title": "Your direction number and your elements"
     },
     {
       "kind": "differ",
-      "text": "Your Zi Wei Life palace holds 天同 (Water). 天同 (Water) carries an element Bazi says you have enough of, so that side needs a lighter touch.",
-      "title": "Life palace stars and Bazi elements"
+      "text": "In Zi Wei, the Harmony star (天同, Water) describes who you are. Bazi says you have enough of the element of the Harmony star, so go easy on that side of you.",
+      "title": "Your Zi Wei stars and your elements"
     },
     {
       "kind": "note",
-      "text": "Bazi: the 甲寅 luck pillar (2019 to 2029) reads as favourable for you. Zi Wei: your decade runs through the 田宅 Property palace (home, family property and your living space), with 貪狼. This year's 化忌 (the year's trouble spot) falls in your 子女 Children palace. Bazi says how favourable the stage is; Zi Wei says which part of life it centres on.",
-      "title": "This stage of life, two ways"
+      "text": "Bazi says how easy the years are: 2019 to 2029 should go your way (甲寅). Zi Wei says what they are about: home and property (田宅, 貪狼). This year, take a little more care with children and the things you create (化忌 in 子女).",
+      "title": "These ten years, seen two ways"
     }
   ]
 }
@@ -333,24 +333,24 @@
     {
       "facts": [
         {
-          "label": "ธาตุประจำตัว 日主",
-          "value": "丙 ไฟหยาง"
+          "label": "ธาตุประจำตัวของคุณ (日主)",
+          "value": "ธาตุไฟ (หยาง 丙)"
         },
         {
-          "label": "กำลังของดวง 旺衰",
-          "value": "อ่อน (แรงหนุน 42%)"
+          "label": "ธาตุประจำตัวแข็งแค่ไหน (旺衰)",
+          "value": "อ่อน จะไปได้ดีเมื่อมีคนช่วย (มีแรงหนุน 42% ของดวง)"
         },
         {
-          "label": "ธาตุที่เป็นคุณ 喜用",
-          "value": "ไม้และไฟ"
+          "label": "ธาตุที่ช่วยคุณ (喜用)",
+          "value": "ธาตุไม้ (การเติบโตและการเรียนรู้) และธาตุไฟ (ความอบอุ่นและการได้แสดงตัว)"
         },
         {
-          "label": "ธาตุที่ควรเลี่ยง 忌",
+          "label": "ธาตุที่ควรใช้แต่น้อย (忌)",
           "value": "ดิน ทอง และน้ำ"
         },
         {
-          "label": "วัยจรตอนนี้ 大運",
-          "value": "甲寅 ปี 2562 ถึง 2572: เป็นคุณ"
+          "label": "ช่วงสิบปีนี้ (大運)",
+          "value": "ปี 2562 ถึง 2572 ไปได้ดี (甲寅)"
         }
       ],
       "headline": "คุณเหมือนดวงอาทิตย์ อบอุ่น เปิดเผย และใจกว้าง ถ้ามีการเติบโตและความอบอุ่นมากขึ้น ชีวิตจะไปได้ดี",
@@ -361,16 +361,16 @@
     {
       "facts": [
         {
-          "label": "ตัวคุณ (命宮)",
-          "value": "ดาวสุขสงบ (天同 · 辛亥)"
+          "label": "ดาวที่แทนตัวคุณ (命宮)",
+          "value": "ดาวสุขสงบ ดาวของคนใจดีสบายๆ (天同)"
         },
         {
           "label": "ช่วงหลังของชีวิตเน้นเรื่อง (身宮)",
           "value": "ความรัก (夫妻)"
         },
         {
-          "label": "กลุ่มธาตุ (五行局)",
-          "value": "ธาตุทอง 4 (金四局)"
+          "label": "รอบสิบปีของคุณเริ่มนับตอน (五行局)",
+          "value": "อายุ 4 ปี (กลุ่มธาตุทอง 4 金四局)"
         },
         {
           "label": "สิบปีนี้เด่นเรื่อง (大限)",
@@ -378,7 +378,7 @@
         },
         {
           "label": "ปีนี้เด่นเรื่อง (流年)",
-          "value": "สุขภาพ (疾厄 · 丙午)"
+          "value": "สุขภาพ (疾厄)"
         }
       ],
       "headline": "คุณเป็นคนใจดีสบายๆ ยิ่งอายุมากยิ่งให้ความสำคัญกับความรัก",
@@ -389,20 +389,20 @@
     {
       "facts": [
         {
-          "label": "命卦 เลขกัว",
-          "value": "2 ลักษณ์ 坤 ดิน กลุ่มตะวันตก"
+          "label": "เลขทิศประจำตัว (เลขกัว 命卦)",
+          "value": "2 (ลักษณ์ 坤 ดิน กลุ่มตะวันตก)"
         },
         {
-          "label": "ทิศดี",
-          "value": "ทิศตะวันออกเฉียงเหนือ (生氣 ชีวิตรุ่งเรือง), ทิศตะวันตก (天醫 หมอสวรรค์), ทิศตะวันตกเฉียงเหนือ (延年 อายุยืน) และทิศตะวันตกเฉียงใต้ (伏位 มั่นคง)"
+          "label": "ทิศที่ควรหันหน้าเวลานั่งทำงาน หรือหันหัวเตียงไป",
+          "value": "ทิศตะวันออกเฉียงเหนือ เรื่องเงินและความก้าวหน้า (生氣), ทิศตะวันตก เรื่องสุขภาพ (天醫), ทิศตะวันตกเฉียงเหนือ เรื่องความรักและคนรอบตัว (延年) และทิศตะวันตกเฉียงใต้ เรื่องความสงบ การเรียน และการนอน (伏位)"
         },
         {
-          "label": "ทิศที่ควรเลี่ยง",
-          "value": "ทิศตะวันออก (禍害 เคราะห์ภัย), ทิศใต้ (六煞 หกสังหาร), ทิศตะวันออกเฉียงใต้ (五鬼 ห้าผี) และทิศเหนือ (絕命 สูญเสีย)"
+          "label": "ทิศที่ไม่ควรหันหน้าหรือหันหัวเตียงไป",
+          "value": "ทิศตะวันออก ทิศใต้ ทิศตะวันออกเฉียงใต้ และทิศเหนือ โดยเฉพาะทิศเหนือ (絕命)"
         },
         {
-          "label": "บ้าน",
-          "value": "ยังไม่ได้เพิ่มบ้าน เพิ่มได้ในหน้าฮวงจุ้ย แล้วจะเห็นผังดาวเหินของบ้าน"
+          "label": "บ้านของคุณ",
+          "value": "ยังไม่ได้เพิ่มบ้าน กดดูดวงแบบเต็มของฮวงจุ้ยแล้วเพิ่มบ้าน จะเห็นว่าห้องไหนเหมาะกับอะไร"
         }
       ],
       "headline": "คุณอดทนและมั่นคงเหมือนผืนดิน ทิศที่ดีที่สุดของคุณคือทิศตะวันออกเฉียงเหนือ",
@@ -414,23 +414,23 @@
   "notes": [
     {
       "kind": "differ",
-      "text": "ธาตุที่เป็นคุณในดวงจีนของคุณ (ไม้และไฟ) อยู่ที่ทิศตะวันออก (ธาตุไม้), ทิศตะวันออกเฉียงใต้ (ธาตุไม้) และทิศใต้ (ธาตุไฟ) แต่ทิศเหล่านี้เป็นทิศที่ไม่ค่อยดีของเลขกัว 2 ซึ่งมีทิศดีคือทิศตะวันออกเฉียงเหนือ ทิศตะวันตก ทิศตะวันตกเฉียงเหนือ และทิศตะวันตกเฉียงใต้ ครูหลายคนแก้เรื่องนี้โดยใช้ทิศของเลขกัวกับทางที่หันหน้าและที่นอน ส่วนธาตุที่เป็นคุณให้เติมผ่านสี วัสดุ งาน และสิ่งรอบตัวแทน",
-      "title": "ทิศ: ดวงจีนกับฮวงจุ้ยต่างกัน"
+      "text": "ธาตุที่ช่วยคุณในดวงจีนอยู่ที่ทิศตะวันออก (ธาตุไม้), ทิศตะวันออกเฉียงใต้ (ธาตุไม้) และทิศใต้ (ธาตุไฟ) แต่ฮวงจุ้ยไม่ให้หันหน้าหรือหันหัวเตียงไปทางนั้น ทิศดีของคุณในฮวงจุ้ยคือทิศตะวันออกเฉียงเหนือ ทิศตะวันตก ทิศตะวันตกเฉียงเหนือ และทิศตะวันตกเฉียงใต้ ครูหลายคนให้ใช้ทิศของฮวงจุ้ยตอนนั่งและนอน ส่วนธาตุที่ช่วยคุณให้เติมด้วยสี วัสดุ งาน และของรอบตัว",
+      "title": "ทิศ: ดวงจีนกับฮวงจุ้ยเห็นไม่ตรงกัน"
     },
     {
       "kind": "differ",
-      "text": "เลขกัว 2 คือลักษณ์ 坤 ดิน เป็นธาตุดิน ในดวงจีน ธาตุดินเป็นธาตุที่คุณมีมากเกินอยู่แล้ว ให้พึ่งทิศดีทิศอื่นมากกว่าทิศของลักษณ์ตัวเอง",
-      "title": "ลักษณ์ของคุณกับธาตุที่เป็นคุณ"
+      "text": "ในฮวงจุ้ย เลขทิศประจำตัวของคุณคือ 2 (เลขกัว) เป็นธาตุดิน ในดวงจีน ธาตุดินเป็นธาตุที่คุณมีพออยู่แล้ว ให้เลือกทิศดีทิศอื่นก่อนทิศที่ให้ความสงบและการนอน (伏位)",
+      "title": "เลขทิศประจำตัวกับธาตุของคุณ"
     },
     {
       "kind": "differ",
-      "text": "ตำหนักชีวิตในจื่อเวยของคุณมีดาว 天同 (น้ำ) 天同 (น้ำ) มีธาตุที่ดวงจีนบอกว่าคุณมีพอแล้ว นิสัยข้อนี้จึงควรใช้แต่พอดี",
-      "title": "ดาวในตำหนักชีวิตกับธาตุในดวงจีน"
+      "text": "ในจื่อเวย ดาวที่บอกว่าคุณเป็นคนแบบไหนคือดาวสุขสงบ (天同 ธาตุน้ำ) ดวงจีนบอกว่าคุณมีธาตุของดาวสุขสงบพอแล้ว นิสัยด้านนี้จึงควรใช้แต่พอดี",
+      "title": "ดาวในจื่อเวยกับธาตุของคุณ"
     },
     {
       "kind": "note",
-      "text": "ดวงจีน: วัยจร 甲寅 (ปี 2019 ถึง 2029) เป็นคุณสำหรับคุณ จื่อเวย: รอบสิบปีนี้อยู่ที่田宅 ตำหนักบ้านที่ดิน (บ้าน ทรัพย์สินของครอบครัว และที่อยู่อาศัย) มี貪狼 ส่วน 化忌 ของปีนี้ (จุดที่มีเรื่องให้ระวัง) ตกที่子女 ตำหนักลูก ดวงจีนบอกว่าช่วงนี้ดีแค่ไหน ส่วนจื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร",
-      "title": "ช่วงชีวิตนี้ มองได้สองแบบ"
+      "text": "ดวงจีนบอกว่าช่วงนี้ง่ายหรือยาก ปี 2019 ถึง 2029 ของคุณไปได้ดี (甲寅) จื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร ของคุณคือบ้านและที่ดิน (田宅 貪狼) ปีนี้ให้ใส่ใจเรื่องลูกและสิ่งที่คุณสร้างขึ้นเป็นพิเศษ (化忌 ที่ 子女)",
+      "title": "ช่วงสิบปีนี้ มองได้สองแบบ"
     }
   ]
 }
@@ -442,24 +442,24 @@
     {
       "facts": [
         {
-          "label": "Day Master 日主",
-          "value": "丁, yin Fire"
+          "label": "Your own element (日主)",
+          "value": "Fire (yin, 丁)"
         },
         {
-          "label": "Strength 旺衰",
-          "value": "Strong (60% support)"
+          "label": "How strong that element is (旺衰)",
+          "value": "Strong, so give that energy something to do. 60% of your chart backs it"
         },
         {
-          "label": "Useful elements 喜用",
-          "value": "Water, Earth and Metal"
+          "label": "Elements that help you (喜用)",
+          "value": "Water (rest, reflection and flow), Earth (steadiness and routine) and Metal (order and clear rules)"
         },
         {
-          "label": "Unhelpful elements 忌",
+          "label": "Elements to go easy on (忌)",
           "value": "Fire and Wood"
         },
         {
-          "label": "Luck pillar now 大運",
-          "value": "辛巳, 2021 to 2031: mixed"
+          "label": "These ten years (大運)",
+          "value": "2021 to 2031: mixed (辛巳)"
         }
       ],
       "headline": "Like a candle or lamp, you are thoughtful, perceptive and caring, and life goes best with more calm and routine in it.",
@@ -477,20 +477,20 @@
     {
       "facts": [
         {
-          "label": "命卦 Gua number",
-          "value": "9, 離 Li, Fire, East group"
+          "label": "Your direction number (Gua, 命卦)",
+          "value": "9 (離 Li, Fire, East group)"
         },
         {
-          "label": "Good directions",
-          "value": "east (生氣 Life Breath), south-east (天醫 Heavenly Doctor), north (延年 Long Life), south (伏位 Stability)"
+          "label": "Good ways to face at your desk, or to point the head of your bed",
+          "value": "East for money and getting ahead (生氣); south-east for health (天醫); north for love and getting on with people (延年); south for calm, study and sleep (伏位)"
         },
         {
-          "label": "Directions to avoid",
-          "value": "north-east (禍害 Mishaps), south-west (六煞 Six Killings), west (五鬼 Five Ghosts), north-west (絕命 Total Loss)"
+          "label": "Ways to avoid facing or sleeping",
+          "value": "North-east, south-west, west and north-west; north-west most of all (絕命)"
         },
         {
-          "label": "Home",
-          "value": "No home added yet. Add one in the Feng shui section for its Flying Star chart."
+          "label": "Your home",
+          "value": "Not added yet. Open the full feng shui reading and add it to see which rooms suit what."
         }
       ],
       "headline": "You are warm and clear-sighted, like a bright fire, and your luckiest direction is east.",
@@ -502,13 +502,13 @@
   "notes": [
     {
       "kind": "note",
-      "text": "Bazi and Feng shui agree on the north (Water). They part on the south-west (Earth), north-east (Earth), west (Metal) and north-west (Metal): your useful element lives there, but it is a weak direction for Gua 9. Use the shared direction first.",
-      "title": "Directions: partly the same"
+      "text": "Both arts like the north (Water) for you. They differ on the south-west (Earth), north-east (Earth), west (Metal) and north-west (Metal): a helpful element lives there, but feng shui tells you not to face or sleep that way. Use the ones they share first.",
+      "title": "Bazi and feng shui agree on some directions"
     },
     {
       "kind": "differ",
-      "text": "Gua 9 is the 離 Li trigram, of Fire. In Bazi Fire is an element you already have too much of, so lean on the other good directions more than your own trigram's.",
-      "title": "Your trigram and your useful elements"
+      "text": "In feng shui your direction number, 9 (Gua), belongs to Fire. In Bazi, Fire is an element you already have enough of, so choose your other good directions before the one for calm and sleep (伏位).",
+      "title": "Your direction number and your elements"
     }
   ]
 }
@@ -520,24 +520,24 @@
     {
       "facts": [
         {
-          "label": "ธาตุประจำตัว 日主",
-          "value": "丁 ไฟหยิน"
+          "label": "ธาตุประจำตัวของคุณ (日主)",
+          "value": "ธาตุไฟ (หยิน 丁)"
         },
         {
-          "label": "กำลังของดวง 旺衰",
-          "value": "แข็ง (แรงหนุน 60%)"
+          "label": "ธาตุประจำตัวแข็งแค่ไหน (旺衰)",
+          "value": "แข็ง ควรมีเรื่องให้ลงแรง (มีแรงหนุน 60% ของดวง)"
         },
         {
-          "label": "ธาตุที่เป็นคุณ 喜用",
-          "value": "น้ำ ดิน และทอง"
+          "label": "ธาตุที่ช่วยคุณ (喜用)",
+          "value": "ธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการปรับตัว) และธาตุดิน (ความมั่นคงและความสม่ำเสมอ) และธาตุทอง (ระเบียบและกติกาที่ชัดเจน)"
         },
         {
-          "label": "ธาตุที่ควรเลี่ยง 忌",
+          "label": "ธาตุที่ควรใช้แต่น้อย (忌)",
           "value": "ไฟและไม้"
         },
         {
-          "label": "วัยจรตอนนี้ 大運",
-          "value": "辛巳 ปี 2564 ถึง 2574: กลางๆ"
+          "label": "ช่วงสิบปีนี้ (大運)",
+          "value": "ปี 2564 ถึง 2574 มีทั้งดีและยาก (辛巳)"
         }
       ],
       "headline": "คุณเหมือนเทียนหรือตะเกียง ช่างคิด ช่างสังเกต และใส่ใจคน ถ้ามีความสงบและความสม่ำเสมอมากขึ้น ชีวิตจะไปได้ดี",
@@ -555,20 +555,20 @@
     {
       "facts": [
         {
-          "label": "命卦 เลขกัว",
-          "value": "9 ลักษณ์ 離 ไฟ กลุ่มตะวันออก"
+          "label": "เลขทิศประจำตัว (เลขกัว 命卦)",
+          "value": "9 (ลักษณ์ 離 ไฟ กลุ่มตะวันออก)"
         },
         {
-          "label": "ทิศดี",
-          "value": "ทิศตะวันออก (生氣 ชีวิตรุ่งเรือง), ทิศตะวันออกเฉียงใต้ (天醫 หมอสวรรค์), ทิศเหนือ (延年 อายุยืน) และทิศใต้ (伏位 มั่นคง)"
+          "label": "ทิศที่ควรหันหน้าเวลานั่งทำงาน หรือหันหัวเตียงไป",
+          "value": "ทิศตะวันออก เรื่องเงินและความก้าวหน้า (生氣), ทิศตะวันออกเฉียงใต้ เรื่องสุขภาพ (天醫), ทิศเหนือ เรื่องความรักและคนรอบตัว (延年) และทิศใต้ เรื่องความสงบ การเรียน และการนอน (伏位)"
         },
         {
-          "label": "ทิศที่ควรเลี่ยง",
-          "value": "ทิศตะวันออกเฉียงเหนือ (禍害 เคราะห์ภัย), ทิศตะวันตกเฉียงใต้ (六煞 หกสังหาร), ทิศตะวันตก (五鬼 ห้าผี) และทิศตะวันตกเฉียงเหนือ (絕命 สูญเสีย)"
+          "label": "ทิศที่ไม่ควรหันหน้าหรือหันหัวเตียงไป",
+          "value": "ทิศตะวันออกเฉียงเหนือ ทิศตะวันตกเฉียงใต้ ทิศตะวันตก และทิศตะวันตกเฉียงเหนือ โดยเฉพาะทิศตะวันตกเฉียงเหนือ (絕命)"
         },
         {
-          "label": "บ้าน",
-          "value": "ยังไม่ได้เพิ่มบ้าน เพิ่มได้ในหน้าฮวงจุ้ย แล้วจะเห็นผังดาวเหินของบ้าน"
+          "label": "บ้านของคุณ",
+          "value": "ยังไม่ได้เพิ่มบ้าน กดดูดวงแบบเต็มของฮวงจุ้ยแล้วเพิ่มบ้าน จะเห็นว่าห้องไหนเหมาะกับอะไร"
         }
       ],
       "headline": "คุณอบอุ่นและมองอะไรได้ชัดเหมือนไฟ ทิศที่ดีที่สุดของคุณคือทิศตะวันออก",
@@ -580,13 +580,13 @@
   "notes": [
     {
       "kind": "note",
-      "text": "ดวงจีนกับฮวงจุ้ยเห็นตรงกันที่ทิศเหนือ (ธาตุน้ำ) แต่เห็นไม่ตรงกันที่ทิศตะวันตกเฉียงใต้ (ธาตุดิน), ทิศตะวันออกเฉียงเหนือ (ธาตุดิน), ทิศตะวันตก (ธาตุทอง) และทิศตะวันตกเฉียงเหนือ (ธาตุทอง) ธาตุที่เป็นคุณของคุณอยู่ทางนั้นก็จริง แต่เป็นทิศที่ไม่ค่อยดีของเลขกัว 9 ใช้ทิศที่ตรงกันก่อน",
-      "title": "ทิศ: ตรงกันบางส่วน"
+      "text": "ทั้งสองศาสตร์เห็นตรงกันว่าทิศเหนือ (ธาตุน้ำ)ดีกับคุณ แต่เห็นไม่ตรงกันที่ทิศตะวันตกเฉียงใต้ (ธาตุดิน), ทิศตะวันออกเฉียงเหนือ (ธาตุดิน), ทิศตะวันตก (ธาตุทอง) และทิศตะวันตกเฉียงเหนือ (ธาตุทอง) ธาตุที่ช่วยคุณอยู่ทางนั้น แต่ฮวงจุ้ยไม่ให้หันหน้าหรือหันหัวเตียงไป เลือกทิศที่ตรงกันก่อน",
+      "title": "ทิศ: ดวงจีนกับฮวงจุ้ยตรงกันบางทิศ"
     },
     {
       "kind": "differ",
-      "text": "เลขกัว 9 คือลักษณ์ 離 ไฟ เป็นธาตุไฟ ในดวงจีน ธาตุไฟเป็นธาตุที่คุณมีมากเกินอยู่แล้ว ให้พึ่งทิศดีทิศอื่นมากกว่าทิศของลักษณ์ตัวเอง",
-      "title": "ลักษณ์ของคุณกับธาตุที่เป็นคุณ"
+      "text": "ในฮวงจุ้ย เลขทิศประจำตัวของคุณคือ 9 (เลขกัว) เป็นธาตุไฟ ในดวงจีน ธาตุไฟเป็นธาตุที่คุณมีพออยู่แล้ว ให้เลือกทิศดีทิศอื่นก่อนทิศที่ให้ความสงบและการนอน (伏位)",
+      "title": "เลขทิศประจำตัวกับธาตุของคุณ"
     }
   ]
 }

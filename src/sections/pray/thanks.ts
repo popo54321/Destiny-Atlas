@@ -12,7 +12,7 @@ const VOW = b(
   'If you promised something when you asked, come back and give exactly that. If you forgot, people say it is not too late: bring it, say sorry and do it now.',
   'ถ้าบนอะไรไว้ ให้กลับมาแก้บนตามที่บอกไว้ ถ้าลืมไปก็ยังไม่สาย นำของที่บนไว้มา กล่าวขอขมา แล้วแก้บนได้เลย',
 )
-const NO_VOW = b('If you promised nothing, you owe nothing. Many people come back to pay their respects or make merit.', 'ถ้าไม่ได้บนไว้ก็ไม่มีอะไรต้องแก้ หลายคนกลับมาไหว้หรือทำบุญตามศรัทธา')
+const NO_VOW = b('If you promised nothing, you owe nothing. Many people come back to pay their respects or give to the temple.', 'ถ้าไม่ได้บนไว้ก็ไม่มีอะไรต้องแก้ หลายคนกลับมาไหว้หรือทำบุญตามศรัทธา')
 
 const CHINESE = b('Go back with flowers, fruit and sweets, tell the god that the wish came true and say thank you. If you promised something, bring that too.', 'กลับไปไหว้พร้อมดอกไม้ ผลไม้ และขนมหวาน บอกว่าได้ตามที่ขอแล้วและขอบคุณเทพ ถ้าเคยสัญญาอะไรไว้ก็ทำตามนั้นด้วย')
 const SHINTO = b('Go back and thank the god at the shrine. Some people hang a second wooden wish plaque (ema) to say thank you.', 'กลับไปไหว้ขอบคุณเทพที่ศาลเจ้าเดิม บางคนแขวนแผ่นไม้ขอพร (เอมะ) อีกแผ่นเพื่อขอบคุณ')

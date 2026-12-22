@@ -32,7 +32,7 @@ const EN: WesternViewWords = {
   noPlace: 'Add your birth place to see the parts of life (houses) and how you come across (the rising sign).',
   rising: ['How you come across', 'rising sign, Ascendant'],
   career: ['Where your career points', 'Midheaven, MC'],
-  houses: ['How the parts of life are drawn', 'house system'],
+  houses: ['How to draw the parts of life (if unsure, leave it as it is)', 'house system'],
   options: { placidus: 'Placidus (most common today)', whole: 'Whole sign (the oldest way)', equal: 'Equal' },
   lines:
     'The lines in the wheel join planets that affect each other: blue for an easy link, red for a tense one (aspects). The small numbers are the twelve parts of life (houses).',
@@ -58,7 +58,7 @@ const TH: WesternViewWords = {
   noPlace: 'ถ้าใส่สถานที่เกิด จะเห็นเพิ่มว่าคนอื่นมองคุณแบบไหน (ลัคนา) และดวงแต่ละเรื่องในชีวิต (เรือน)',
   rising: ['คนอื่นมองคุณแบบไหน', 'ลัคนา'],
   career: ['การงานไปทางไหน', 'จุดกลางฟ้า'],
-  houses: ['วิธีแบ่งเรื่องในชีวิต', 'ระบบเรือน'],
+  houses: ['วิธีแบ่งเรื่องในชีวิต (ไม่แน่ใจก็ใช้แบบที่เลือกไว้)', 'ระบบเรือน'],
   options: { placidus: 'พลาซิดัส (ใช้มากที่สุดในปัจจุบัน)', whole: 'เรือนเต็มราศี (แบบเก่าแก่ที่สุด)', equal: 'เรือนเท่ากัน' },
   lines: 'เส้นในวงดวงโยงดาวที่ส่งผลถึงกัน สีน้ำเงินคือเข้ากันดี สีแดงคือขัดกัน (มุมดาว) ตัวเลขเล็กๆ คือเรื่องในชีวิต 12 เรื่อง (เรือน)',
   details: 'รายละเอียดสำหรับคนที่ดูดวงตะวันตกเป็น',

@@ -14,7 +14,7 @@ export const PEOPLE_DREAMS: Dream[] = [
       says: { en: 'Good. Bad luck from the past is ending and wishes come true. Single people may meet someone new, and work and money get easier.', th: 'ดี เรื่องร้ายที่ผ่านมาจะหมดไปและจะสมหวัง คนโสดมีโอกาสเจอรักใหม่ งานและเงินคล่องขึ้น' },
       numbers: [nums('sanook', '32 86 569 661 983')],
     },
-    calm: { en: 'The Thai page reads an ex as the past letting go. It is about you, and says nothing about what your ex feels.', th: 'หน้าเว็บไทยว่าเรื่องเก่ากำลังผ่านไป เป็นเรื่องของเราเอง ไม่ได้บอกว่าแฟนเก่าคิดอะไรอยู่' },
+    calm: { en: 'Thai belief takes an ex as the past letting go. It is about you, and says nothing about what your ex feels.', th: 'ฝั่งไทยว่าเรื่องเก่ากำลังผ่านไป เป็นเรื่องของเราเอง ไม่ได้บอกว่าแฟนเก่าคิดอะไรอยู่' },
     sources: [sanook(168217, 'ฝันเห็นแฟนเก่า ฝันถึงแฟนเก่า มีคำทำนายว่าอย่างไร พร้อมเลขเด็ดให้โชค')],
   },
   {
@@ -24,7 +24,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     names: { en: 'A partner cheating', th: 'แฟนนอกใจ' },
     keywords: ['cheat', 'cheating', 'cheated on me', 'affair', 'unfaithful', 'infidelity', 'mistress', 'betrayed', 'other woman', 'another man', 'มีชู้', 'ชู้', 'นอกใจ', 'มีกิ๊ก', 'กิ๊ก', 'เมียน้อย', 'มือที่สาม', 'มีคนอื่น', 'มีเมียน้อย', 'หักหลัง', 'แฟนนอกใจ', 'แฟนมีชู้', 'เจ้าชู้'],
     thai: {
-      says: { en: 'Mixed. Thairath says problems with family or strangers may come up, while work goes well if you keep at it. An older-style list on Wongnai is blunter: a partner’s heart may wander.', th: 'มีทั้งดีและร้าย ไทยรัฐว่าอาจมีปัญหากับครอบครัวหรือคนแปลกหน้า แต่งานจะผ่านไปได้ถ้าอดทน ส่วนวงในว่าตรงๆ ว่าคนรักจะปันใจให้คนอื่น' },
+      says: { en: 'Mixed. The newspaper Thairath says problems with family or strangers may come up, while work goes well if you keep at it. An older-style list on the website Wongnai is blunter: a partner’s heart may wander.', th: 'มีทั้งดีและร้าย ไทยรัฐว่าอาจมีปัญหากับครอบครัวหรือคนแปลกหน้า แต่งานจะผ่านไปได้ถ้าอดทน ส่วนวงในว่าตรงๆ ว่าคนรักจะปันใจให้คนอื่น' },
       numbers: [nums('thairath', '14 37 460 660 732 922'), nums('wongnai', '22 24 28')],
     },
     western: { says: { en: 'The opposite of the dream: Miller says a lover who dreams their sweetheart is faithless will have a happy marriage.', th: 'กลับกันกับที่ฝัน มิลเลอร์ว่าใครฝันว่าคนรักนอกใจ จะได้แต่งงานอย่างมีความสุข' } },
@@ -46,7 +46,7 @@ export const PEOPLE_DREAMS: Dream[] = [
       lines: ['夫妻分釵主離別', '鏡破主夫妻離別'],
     },
     western: { says: { en: 'A nudge to look after things at home: you may not be happy with your partner, and could make home life kinder.', th: 'เตือนให้ใส่ใจชีวิตคู่ อาจมีเรื่องที่ไม่พอใจกันอยู่ ให้ช่วยกันทำให้บ้านน่าอยู่ขึ้น' } },
-    calm: { en: 'Thai pages take this dream as support coming; the old Chinese and American books take it as a word of care for the two of you. None of them can say you will part.', th: 'ฝั่งไทยว่าจะมีคนหนุน ส่วนตำราจีนและตะวันตกเตือนให้ดูแลกันให้ดี ไม่มีเล่มไหนบอกได้ว่าจะเลิกกันจริง' },
+    calm: { en: 'Thai books take this dream as support coming; the old Chinese and American books take it as a word of care for the two of you. None of them can say you will part.', th: 'ฝั่งไทยว่าจะมีคนหนุน ส่วนตำราจีนและตะวันตกเตือนให้ดูแลกันให้ดี ไม่มีเล่มไหนบอกได้ว่าจะเลิกกันจริง' },
     sources: [sanook(248225, 'ฝันว่าเลิกกับแฟน หรือสามี มีคำทำนายฝันว่าอย่างไร พร้อมเลขให้โชค'), ZHOU, MILLER],
   },
   {
@@ -74,7 +74,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     names: { en: 'Kissing', th: 'จูบ' },
     keywords: ['kiss', 'kissing', 'kissed', 'hug', 'hugging', 'cuddle', 'จูบ', 'หอมแก้ม', 'กอด', 'กอดกัน', 'โดนจูบ'],
     thai: {
-      says: { en: 'Kissing a child brings luck or a gift. The page has nothing on kissing a partner.', th: 'จูบเด็กว่าจะได้ลาภหรือได้ของกำนัล ในหน้านี้ไม่มีคำทำนายเรื่องจูบคนรัก' },
+      says: { en: 'Kissing a child brings luck or a gift. We found no Thai meaning for kissing a partner.', th: 'จูบเด็กว่าจะได้ลาภหรือได้ของกำนัล ยังไม่เจอคำทำนายของไทยเรื่องจูบคนรัก' },
       numbers: [nums('wongnai', '55 036 034')],
     },
     western: { says: { en: 'Mostly warm. Kissing your mother means success, children kissing means happy family reunions, and a husband and wife kissing means peace at home. Kissing an enemy means making up with a friend.', th: 'ส่วนใหญ่อบอุ่น จูบแม่ ทายว่าจะสำเร็จ เด็กๆ จูบกันแปลว่าครอบครัวจะได้กลับมาเจอกัน สามีภรรยาจูบกัน ทายว่าบ้านสงบสุข จูบศัตรูแปลว่าจะคืนดีกับเพื่อน' } },
@@ -87,7 +87,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     icon: '🛏️',
     names: { en: 'Having sex', th: 'มีเพศสัมพันธ์' },
     keywords: ['sex', 'sexual', 'make love', 'making love', 'sleeping together', 'slept together', 'slept with', 'erotic', 'มีเพศสัมพันธ์', 'เพศสัมพันธ์', 'มีเซ็กส์', 'เซ็กส์', 'เซ็กซ์', 'ร่วมเพศ', 'มีอะไรกัน', 'มีอะไรกับ', 'นอนกับ', 'ฝันเปียก', 'ได้กัน'],
-    thai: { says: { en: 'The page gives numbers for this dream but no meaning.', th: 'หน้านี้ให้แต่เลข ไม่ได้บอกความหมาย' }, numbers: [nums('thairath', '25 52 55 22')] },
+    thai: { says: { en: 'Thai sources give numbers for this dream but no meaning.', th: 'แหล่งที่เจอให้แต่เลข ไม่ได้บอกความหมาย' }, numbers: [nums('thairath', '25 52 55 22')] },
     chinese: {
       says: { en: 'Holding your husband means money and happy news. For a man, sleeping with a woman in a dream is blamed on a mischievous spirit.', th: 'กอดสามี ทายว่าจะได้เงินและมีเรื่องน่ายินดี ส่วนผู้ชายที่ฝันว่ามีอะไรกับผู้หญิง ตำราโทษว่าผีมากวน' },
       lines: ['抱夫主大得財喜', '與婦人交有邪祟'],
@@ -102,11 +102,11 @@ export const PEOPLE_DREAMS: Dream[] = [
     names: { en: 'Your mother or father', th: 'พ่อหรือแม่' },
     keywords: ['mother', 'father', 'mum', 'mom', 'mommy', 'mummy', 'dad', 'daddy', 'parents', 'my mum', 'grandmother', 'grandfather', 'grandma', 'grandpa', 'family', 'sister', 'brother', 'relative', 'แม่', 'พ่อ', 'พ่อแม่', 'คุณแม่', 'คุณพ่อ', 'มารดา', 'บิดา', 'ปู่', 'ย่า', 'ตา', 'ยาย', 'คุณยาย', 'คุณตา', 'คุณปู่', 'คุณย่า', 'ญาติ', 'พี่สาว', 'พี่ชาย', 'น้องสาว', 'น้องชาย', 'ครอบครัว', 'เตี่ย', 'อาม่า', 'อากง'],
     thai: {
-      says: { en: 'Good. A living mother means calm days and help from people older than you, and perhaps it is time to visit her. A mother who has passed away has come out of love, and people make merit for her. A hug or a smile from her means a wish comes true.', th: 'ดี แม่ที่ยังอยู่ ทายว่าชีวิตจะสงบและมีผู้ใหญ่ช่วย อาจถึงเวลาไปเยี่ยมท่าน แม่ที่จากไปแล้วแปลว่ามาหาด้วยความห่วงใย คนนิยมทำบุญไปให้ ถ้าแม่กอดหรือยิ้มให้ ทายว่าจะสมหวัง' },
+      says: { en: 'Good. A living mother means calm days and help from people older than you, and perhaps it is time to visit her. A mother who has passed away has come out of love, and people do good deeds in her name (make merit). A hug or a smile from her means a wish comes true.', th: 'ดี แม่ที่ยังอยู่ ทายว่าชีวิตจะสงบและมีผู้ใหญ่ช่วย อาจถึงเวลาไปเยี่ยมท่าน แม่ที่จากไปแล้วแปลว่ามาหาด้วยความห่วงใย คนนิยมทำบุญไปให้ ถ้าแม่กอดหรือยิ้มให้ ทายว่าจะสมหวัง' },
       numbers: [nums('thairath', '2 5 8 9 58 59 89 92 259 589 598 892'), nums('wongnai', '48 89 499')],
     },
     western: { says: { en: 'Cheerful parents, or your mother at home, mean good company and plans that turn out well. Seeing your father is a nudge to ask for wise advice.', th: 'พ่อแม่หน้าตาสดใสหรือแม่อยู่ที่บ้าน ทายว่าจะมีคนดีๆ รอบตัวและแผนจะสำเร็จ ฝันเห็นพ่อเตือนให้หาคนที่ปรึกษาได้' } },
-    calm: { en: 'A kind dream in the Thai pages and mostly in Miller too. A phone call or a visit is the best use for it.', th: 'ตำราไทยว่าดี มิลเลอร์ก็ว่าดีเป็นส่วนใหญ่ ตื่นมาแล้วโทรหาหรือแวะไปหาท่านก็ดี' },
+    calm: { en: 'A kind dream in the Thai books, and mostly in Miller’s American book too. A phone call or a visit is the best use for it.', th: 'ตำราไทยว่าดี มิลเลอร์ก็ว่าดีเป็นส่วนใหญ่ ตื่นมาแล้วโทรหาหรือแวะไปหาท่านก็ดี' },
     sources: [thairath('dream/2932105', 'ฝันเห็นแม่ที่ยังมีชีวิต หรือเสียชีวิตไปแล้ว ฝันเห็นแม่บอกลางอะไร?'), WONGNAI, MILLER],
   },
   {
@@ -116,7 +116,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     names: { en: 'Someone you love dying', th: 'ฝันว่าแม่ พ่อ หรือคนที่รักตาย' },
     keywords: ['mother died', 'mum died', 'mom died', 'father died', 'dad died', 'parent died', 'husband died', 'wife died', 'son died', 'daughter died', 'child died', 'friend died', 'boyfriend died', 'someone dying', 'someone died', 'family member died', 'my mum is dying', 'แม่ตาย', 'พ่อตาย', 'แม่เสียชีวิต', 'พ่อเสียชีวิต', 'แฟนตาย', 'ลูกตาย', 'สามีตาย', 'ผัวตาย', 'ภรรยาตาย', 'เมียตาย', 'เพื่อนตาย', 'พี่ตาย', 'น้องตาย', 'ยายตาย', 'ตาตาย', 'ปู่ตาย', 'ย่าตาย', 'ญาติตาย', 'ญาติเสีย', 'คนอื่นตาย', 'แม่เสีย', 'พ่อเสีย', 'คนในครอบครัวตาย', 'คนรักตาย'],
     thai: {
-      says: { en: 'Good for the dreamer: seeing someone else die means your own bad luck is over. A page on a mother’s death gives a meaning for each weekday, some lucky and some telling you to go carefully.', th: 'ตำราว่าฝันเห็นคนอื่นตาย คนฝันจะหมดเคราะห์ ส่วนหน้าที่ว่าด้วยฝันว่าแม่เสียชีวิตแยกความหมายตามวันที่ฝัน บางวันว่ามีโชค บางวันเตือนให้ระวัง' },
+      says: { en: 'Good for the dreamer: seeing someone else die means your own bad luck is over. A Thai reading for dreaming of your mother’s death gives a meaning for each weekday, some lucky and some telling you to go carefully.', th: 'ตำราว่าฝันเห็นคนอื่นตาย คนฝันจะหมดเคราะห์ ส่วนฝันว่าแม่เสียชีวิต บางแหล่งแยกความหมายตามวันที่ฝัน บางวันว่ามีโชค บางวันเตือนให้ระวัง' },
       numbers: [nums('thairath', '07 04 407')],
     },
     chinese: {
@@ -133,7 +133,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     icon: '🧑‍🤝‍🧑',
     names: { en: 'A friend', th: 'เพื่อน' },
     keywords: ['friend', 'friends', 'best friend', 'old friend', 'classmate', 'เพื่อน', 'เพื่อนเก่า', 'เพื่อนสนิท'],
-    thai: { says: { en: 'A gloomy line: the page says you may fall ill.', th: 'ออกไปทางร้าย หน้านี้ว่าจะเจ็บไข้ได้ป่วย' }, numbers: [nums('wongnai', '61 64 346')] },
+    thai: { says: { en: 'A gloomy line: you may fall ill.', th: 'ออกไปทางร้าย ว่าจะเจ็บไข้ได้ป่วย' }, numbers: [nums('wongnai', '61 64 346')] },
     western: { says: { en: 'Friends who look happy and well mean good news of them, or that you will see them soon. A friend who looks troubled may be having a hard time.', th: 'เพื่อนหน้าตามีความสุข ทายว่าจะได้ข่าวดีหรือได้เจอกันเร็วๆ นี้ ถ้าเพื่อนดูทุกข์ใจแปลว่าเขาอาจกำลังลำบาก' } },
     calm: { en: 'Not a sign of illness for anyone. Take it as a good reason to send your friend a message.', th: 'ไม่ได้แปลว่าใครจะป่วยจริง ถือเป็นข้ออ้างดีๆ ให้ทักไปหาเพื่อน' },
     sources: [WONGNAI, MILLER],
@@ -207,7 +207,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     names: { en: 'An exam or being back at school', th: 'สอบหรือกลับไปเรียน' },
     keywords: ['exam', 'exams', 'test', 'failed a test', 'fail exam', 'school', 'university', 'college', 'classroom', 'studying', 'homework', 'graduation', 'book', 'books', 'library', 'สอบ', 'สอบตก', 'สอบไม่ผ่าน', 'สอบได้', 'สอบติด', 'ข้อสอบ', 'ทำข้อสอบ', 'โรงเรียน', 'ไปโรงเรียน', 'มหาวิทยาลัย', 'มหาลัย', 'ห้องเรียน', 'เรียน', 'เรียนหนังสือ', 'หนังสือ', 'ห้องสมุด', 'การบ้าน', 'รับปริญญา'],
     thai: {
-      says: { en: 'No page we opened reads the exam itself. A library or a bookshelf means your study plans come true and students pass.', th: 'หน้าเว็บที่แอปใช้อ้างอิงไม่มีหน้าไหนพูดถึงการสอบตรงๆ มีแต่ห้องสมุดหรือชั้นหนังสือ ทายว่าจะสมหวังเรื่องเรียนและสอบผ่าน' },
+      says: { en: 'We found no Thai meaning for the exam itself. A library or a bookshelf means your study plans come true and students pass.', th: 'ยังไม่เจอคำทำนายของไทยเรื่องการสอบตรงๆ มีแต่ห้องสมุดหรือชั้นหนังสือ ทายว่าจะสมหวังเรื่องเรียนและสอบผ่าน' },
       numbers: [nums('thairath', '112 134 342')],
     },
     chinese: {

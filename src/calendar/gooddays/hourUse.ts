@@ -106,8 +106,8 @@ export const MALEFIC_HOUR_USE: Record<string, Tr> = {
 
 /** The Moon void of course: what starts now tends to come to nothing. */
 export const VOC_USE: Tr = {
-  en: 'The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.',
-  th: 'ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้',
+  en: 'The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.',
+  th: 'ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้',
 }
 
 /** Hindu choghadiya, by name. */

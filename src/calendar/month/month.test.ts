@@ -44,12 +44,12 @@ describe('traditional dates, December 2026', () => {
     expect(['初一', '初十', '十一', '十五', '二十', '廿三', '三十'].map(chineseDay)).toEqual([1, 10, 11, 15, 20, 23, 30])
   })
 
-  it('Korean: the lunar month and day, with Korean names for the holidays', () => {
+  it('Korean: the lunar month and day, with the holidays named in the reader’s language', () => {
     expect(day('korean', 'en', 2026, 12, 13).short).toBe('11.5')
     expect(day('korean', 'en', 2026, 12, 13).full).toEqual({ text: 'Day 5 of the 11th month, Korean lunar calendar', term: '음력 11월 5일' })
-    expect(day('korean', 'th', 2026, 12, 22).label).toBe('동지')
+    expect(day('korean', 'th', 2026, 12, 22).label).toBe('เหมายัน')
     // Chuseok 2026 is 25 September (음력 8월 15일).
-    expect(day('korean', 'en', 2026, 9, 25)).toMatchObject({ short: '8.15', label: '추석', mark: 'key' })
+    expect(day('korean', 'en', 2026, 9, 25)).toMatchObject({ short: '8.15', label: 'Chuseok', mark: 'key' })
     expect(day('korean', 'th', 2026, 9, 25).notes[0].text).toBe('ชูซอก (เทศกาลเก็บเกี่ยว) วันหยุดราชการเกาหลี')
   })
 
@@ -76,11 +76,11 @@ describe('traditional dates, December 2026', () => {
   })
 
   it('Hindu: the lunar day at sunrise, with Ekadashi, full moon and new moon marked', () => {
-    expect(day('indian', 'en', 2026, 12, 14).short).toBe('Shukla 5')
+    expect(day('indian', 'en', 2026, 12, 14).short).toBe('waxing 5')
     expect(day('indian', 'th', 2026, 12, 14).short).toBe('ขึ้น 5')
     expect(day('indian', 'en', 2026, 12, 14).full).toEqual({ text: 'Day 5 of the waxing moon, in the Hindu month of Margashirsha', term: 'Shukla Panchami' })
     expect(day('indian', 'en', 2026, 12, 20)).toMatchObject({ label: 'Ekadashi', mark: 'key' })
-    expect(day('indian', 'en', 2026, 12, 24)).toMatchObject({ short: 'Shukla 15', label: 'Full moon' })
+    expect(day('indian', 'en', 2026, 12, 24)).toMatchObject({ short: 'waxing 15', label: 'Full moon' })
     expect(day('indian', 'th', 2026, 12, 8).label).toBe('เดือนดับ')
   })
 

@@ -568,7 +568,7 @@ Plain: How this was worked out
 
 # ninestar
 Headline: 六白金星 Six White Metal, month star 三碧木星, 艮宮傾斜; this year north palace
-Plain headline: At heart you are principled, proud and hard-working, and this year is a quiet, low-energy time for you.
+Plain headline: You are principled, proud and hard-working, and this year is a quiet, low-energy time for you.
 
 ## Your stars (本命星 · 月命星) [core, favourable]
 Your main star (本命星, from your birth year 1994) is 六白金星 (Six White Metal), a Metal star linked to the trigram 乾 and the north-west. Its image is the clear sky of heaven, strong and moving without rest.
@@ -611,7 +611,7 @@ Stars you feed (一白水星) are good too, though you give more. Stars in a con
 - 八白土星 (Eight White Earth): their element feeds yours: they help and support you.
 - 九紫火星 (Nine Purple Fire): their element controls yours: they can press on you, so expect friction or lessons.
 Plain: Who you get on with
-  Compare your birth-year sign with another person's. People born under Two Black Earth, Five Yellow Earth and Eight White Earth tend to support you best, and those under Six White Metal and Seven Red Metal feel easy and familiar.
+  Compare your birth-year sign with another person’s. If you add them to the app, their sign shows in their own reading. People born under Two Black Earth, Five Yellow Earth and Eight White Earth tend to support you best, and those under Six White Metal and Seven Red Metal feel easy and familiar.
   You give more to people under One White Water, which is good but can tire you. With people under Three Jade Wood, Four Green Wood and Nine Purple Fire, expect more friction, though it can still work with care.
 
 ## This year: 2026 to 2027 (2026年 · 一白水星年) [year, challenging]
@@ -667,9 +667,9 @@ Your rising sign (ลัคนา) is Taurus (พฤษภ), an earth sign of th
 The rising degree sits in the lunar mansion มฤคศิระ, the traveller's star: distant places, trade abroad and moving about.
 Your birth time is close to a border. Born 7 minutes later, your rising sign would be Gemini (มิถุน) and every house would move by one. Check the time on your birth certificate, and read the Gemini description too.
 Plain: Your birth day and nature
-  You were born on a Friday. Thai tradition sees Friday people as charming, artistic and kind, with good taste and a love of pleasure.
-  Your strengths are charm, taste and warmth. Watch out for laziness, overspending and being led by love.
-  How you come across to others: steady, patient and fond of comfort and good things. You build slowly and keep what you build. You are reliable, and the cost is some stubbornness. Check your exact birth time. Only 7 minutes later, this part would read like this: quick, curious and talkative, with many interests and many friends. You learn fast and adapt easily, but can scatter your energy. The areas of your life below would change too.
+  You were born on a Friday. Thai tradition sees Friday people as charming, artistic and kind, with good taste and a love of pleasure. Your strengths are charm, taste and warmth. Watch out for laziness, overspending and being led by love.
+  How you come across to others: steady, patient and fond of comfort and good things. You build slowly and keep what you build. You are reliable, and the cost is some stubbornness.
+  Check your exact birth time. Only 7 minutes later, this part would read like this: quick, curious and talkative, with many interests and many friends. You learn fast and adapt easily, but can scatter your energy. The areas of your life below would change too.
 
 ## Lord of the rising sign (เจ้าเรือนลัคนา) [lord, challenging]
 Venus (๖ ศุกร์) rules your rising sign, so it looks after your life as a whole. It sits in Aries in the 12th house, Loss (วินาศ): your energy flows towards spending, hidden trouble, distant places and letting go.
@@ -691,8 +691,8 @@ Thai astrology uses the star-fixed zodiac, so signs here sit about 24° behind W
 - Ketu (๙ เกตุ) in Aries (เมษ), 23°: it rules sudden change, fate, the spiritual, detachment and the unexpected. In the 12th house, Loss (วินาศ), it works through spending, hidden trouble, distant places and letting go. It can give intuition, spiritual depth and the ability to let go, or sudden upsets and plans that change without warning, depending on the planets around it.
 - Uranus (๐ มฤตยู) in Sagittarius (ธนู), 26°: it rules upheaval, invention, rebellion and change that sweeps up many people at once. In the 8th house, Crisis (มรณะ), it works through loss, danger, illness, inheritance and hidden matters. It can give original ideas and the courage to break with the past, or sudden breaks, accidents and stubborn contrariness, depending on the planets around it.
 Plain: Your different sides
-  Thai astrology reads ten forces in your chart, each one a side of you. Many of them gather around spending and income, so these take up much of your life.
-  Your wisdom was moving backwards in the sky at your birth. Thai astrologers read this as gifts that arrive late or in unusual ways, so be patient with them.
+  Thai astrology looks at ten sides of you. Many of them gather around spending and income, so these take up much of your life.
+  The part of the sky that stands for your wisdom seemed to run backwards when you were born. Thai astrologers say good results then come late or in unusual ways, so be patient with this side of yourself.
 
 ## Strengths and weak points (กำลังดาว) [strength]
 Your strongest planets are Sun (exalted), Moon (exalted), Rahu (exalted), Saturn (at home), Jupiter (queen's luck) and Mars (lesser wheel). Lean on what they rule: dignity, self-respect and the courage to stand in front; gentleness, imagination and a way of winning people over; boldness, cleverness and the nerve to go where others will not.
@@ -701,7 +701,7 @@ In the four pillar houses (1st, 4th, 7th and 10th, called เกณฑ์) you h
 Plain: What comes easily and what needs care
   Your strongest sides are your pride, feelings and ambition. Lean on them: they bring self-respect and the courage to stand in front.
   Go gently with your love life and thinking. Watch for restlessness and changing your mind too often.
-  Gentle forces sit in the four main corners of your chart, which Thai tradition reads as a protected life.
+  Kind influences sit in the main corners of your chart. Thai tradition says help tends to come when life gets hard.
 
 ## How the planets meet (กุม เล็ง และกระแสพิเศษ) [relations]
 Thai astrology reads planets that share a sign (กุม) or face each other (เล็ง) as the strongest links in a chart.
@@ -850,7 +850,7 @@ Your Sun is in Mesha (Aries), exalted (uchcha, at its strongest), in your 12th h
 It sits in Ashwini pada 1. The Sun in the 12th puts your sense of purpose into expenses, sleep, foreign lands, retreat and spiritual release. In a Western chart your Sun is also in Aries, late in the sign.
 Plain: Your sense of purpose
   You’re driven to start things and to be first. Your Sun is at its strongest, so confidence and willpower come easily.
-  You’ll feel most on purpose through spending, sleep, travel abroad and quiet time.
+  It shows most in this part of life: spending, sleep, travel abroad and quiet time.
   Your Sun is in Aries in both Indian astrology and everyday star-sign columns.
 
 ## The nine planets (नवग्रह · Navagraha) [planets]
@@ -906,7 +906,7 @@ Kuja dosha (the Mars check made before marriage): not present.
 Plain: Love and partnership
   You’re drawn to someone intense and private. Partnership grows with care and honest talk.
   Love and affection are steady, with ups and downs like anyone’s.
-  The fiery streak that traditional matchmakers check for is not in your chart.
+  Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours is clear.
 
 ## Wellbeing (आरोग्य · Arogya) [health]
 Jyotish reads vitality from the lagna, its lord and the Sun, and the mind from the Moon. Your lagna lord is mixed, the Sun strong and the Moon strong.
@@ -1083,7 +1083,7 @@ Saturn returns to its birth place around 2024-02, 2053-03, 2053-10 and 2053-12. 
 - Jupiter △ your Sun (trine, building): Jupiter, growth, luck and belief, eases and supports your core self and purpose.
 Plain: This year for you
   Right now your inner focus is on being warm, proud and creative. This mood shifts every two to three years.
-  A season of growth and luck is putting pressure on your inner strength, though it is fading. A season of hard work and responsibility is opening chances for your feelings, and it is building.
+  A time of growth and luck is putting pressure on your inner strength, but it is already easing off. A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by.
   Your first big turning point of growing up and taking on responsibility, around age 30, is behind you. The next comes around age 59.
 
 # numerology
@@ -1812,7 +1812,7 @@ Plain: How this was worked out
 
 # ninestar
 Headline: 四緑木星 Four Green Wood, month star 九紫火星, 離宮傾斜; this year north-east palace
-Plain headline: At heart you are gentle, sociable and easy to like, and this year is a time of change for you.
+Plain headline: You are gentle, sociable and easy to like, and this year is a time of change for you.
 
 ## Your stars (本命星 · 月命星) [core, favourable]
 Your main star (本命星, from your birth year 1987) is 四緑木星 (Four Green Wood), a Wood star linked to the trigram 巽 and the south-east. Its image is the wind that carries scent and seeds far and wide.
@@ -1855,7 +1855,7 @@ Stars you feed (九紫火星) are good too, though you give more. Stars in a con
 - 八白土星 (Eight White Earth): your element controls theirs: you lead, and need to be careful not to dominate.
 - 九紫火星 (Nine Purple Fire): your element feeds theirs: you give to them, which feels good but can tire you.
 Plain: Who you get on with
-  Compare your birth-year sign with another person's. People born under One White Water tend to support you best, and those under Three Jade Wood and Four Green Wood feel easy and familiar.
+  Compare your birth-year sign with another person’s. If you add them to the app, their sign shows in their own reading. People born under One White Water tend to support you best, and those under Three Jade Wood and Four Green Wood feel easy and familiar.
   You give more to people under Nine Purple Fire, which is good but can tire you. With people under Two Black Earth, Five Yellow Earth, Eight White Earth, Six White Metal and Seven Red Metal, expect more friction, though it can still work with care.
 
 ## This year: 2026 to 2027 (2026年 · 一白水星年) [year, mixed]
@@ -1935,8 +1935,8 @@ Thai astrology uses the star-fixed zodiac, so signs here sit about 24° behind W
 - Ketu (๙ เกตุ) in Libra (ตุลย์), 11°: it rules sudden change, fate, the spiritual, detachment and the unexpected. In the 4th house, Home (พันธุ), it works through the mother, family, home, land and vehicles. It can give intuition, spiritual depth and the ability to let go, or sudden upsets and plans that change without warning, depending on the planets around it.
 - Uranus (๐ มฤตยู) in Scorpio (พิจิก), 25°: it rules upheaval, invention, rebellion and change that sweeps up many people at once. In the 5th house, Children (ปุตตะ), it works through children, pleasure, romance and creative work. It can give original ideas and the courage to break with the past, or sudden breaks, accidents and stubborn contrariness, depending on the planets around it.
 Plain: Your different sides
-  Thai astrology reads ten forces in your chart, each one a side of you. Many of them gather around romance and luck, so these take up much of your life.
-  Your wisdom was moving backwards in the sky at your birth. Thai astrologers read this as gifts that arrive late or in unusual ways, so be patient with them.
+  Thai astrology looks at ten sides of you. Many of them gather around romance and luck, so these take up much of your life.
+  The part of the sky that stands for your wisdom seemed to run backwards when you were born. Thai astrologers say good results then come late or in unusual ways, so be patient with this side of yourself.
 
 ## Strengths and weak points (กำลังดาว) [strength]
 Your strongest planets are Mercury (at home, exalted), Saturn (lesser wheel, royal luck, rising), Mars (great wheel), Jupiter (at home) and Moon (queen's luck). Lean on what they rule: a quick mind, a way with words and skill in business; endurance, discipline and results that last; bravery, energy and the push to get things started.
@@ -2096,7 +2096,7 @@ Your Sun is in Tula (Libra), debilitated (neecha, at its weakest), in your 4th h
 It sits in Swati pada 4. The Sun in the 4th puts your sense of purpose into mother, home, property, vehicles and inner peace. In a Western chart your Sun would be in Scorpio; the difference is the ayanamsa.
 Plain: Your sense of purpose
   Your confidence grows through partnership rather than going it alone. Your Sun is at its weakest here, so confidence is something you build, often with others beside you.
-  You’ll feel most on purpose through home, family roots and peace of mind.
+  It shows most in this part of life: home, family roots and peace of mind.
   Star-sign columns would call you Scorpio. Indian astrology measures against the stars themselves, which puts your Sun in Libra.
 
 ## The nine planets (नवग्रह · Navagraha) [planets]
@@ -2152,7 +2152,7 @@ Kuja dosha (the Mars check made before marriage): not present.
 Plain: Love and partnership
   You’re drawn to someone ambitious and dutiful. Partnership grows with care and honest talk.
   Love and affection are a strong point for you. Traditional texts also read a woman’s partner from Jupiter, which is well placed in your chart.
-  The fiery streak that traditional matchmakers check for is not in your chart.
+  Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours is clear.
 
 ## Wellbeing (आरोग्य · Arogya) [health]
 Jyotish reads vitality from the lagna, its lord and the Sun, and the mind from the Moon. Your lagna lord is mixed, the Sun weak and the Moon mixed.
@@ -2326,7 +2326,7 @@ Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. 
 - Neptune △ your Venus (trine, fading): Neptune, dreams, ideals and spirituality, eases and supports love, beauty and values.
 Plain: This year for you
   Right now your inner focus is on being precise, helpful and analytical. This mood shifts every two to three years.
-  A season of hard work and responsibility is easing and supporting your first impression, though it is fading. A pull towards your life direction is opening chances for your independent streak, though it is fading.
+  A time of hard work and responsibility is easing and supporting your first impression, but it is already easing off. A pull towards your life direction is gently helping your independent streak, but it is already easing off.
   Your first big turning point of growing up and taking on responsibility, around age 29, is behind you. The next comes around age 59.
 
 # numerology
@@ -2953,11 +2953,11 @@ Plain: How this was worked out
 
 # ninestar
 Headline: 九紫火星 Nine Purple Fire, month star 五黄土星, 離宮傾斜; this year south-east palace
-Plain headline: At heart you are bright, passionate and artistic, and this year is a time of growth and connection for you.
+Plain headline: You are bright, passionate and artistic, and this year is a time of growth and connection for you.
 
 ## Your stars (本命星 · 月命星) [core, favourable]
 Your main star (本命星, from your birth year 2000) is 九紫火星 (Nine Purple Fire), a Fire star linked to the trigram 離 and the south. Its image is the sun at midsummer, bright, warm and seen by everyone.
-Your month star (月命星) is 五黄土星 (Five Yellow Earth), a Earth star. The main star shows how you meet the world as an adult; the month star shows your inner temperament and how you were as a child.
+Your month star (月命星) is 五黄土星 (Five Yellow Earth), an Earth star. The main star shows how you meet the world as an adult; the month star shows your inner temperament and how you were as a child.
 Your day star (日命星) is 九紫火星 (Nine Purple Fire). Some Japanese schools use it for finer detail about daily habits.
 Plain: Your signs
   In this Japanese tradition everyone has a number from one to nine. Your birth-year number is nine, called Nine Purple Fire, and its image is the sun at midsummer, bright, warm and seen by everyone.
@@ -2996,7 +2996,7 @@ Stars you feed (二黒土星, 五黄土星 and 八白土星) are good too, thoug
 - 八白土星 (Eight White Earth): your element feeds theirs: you give to them, which feels good but can tire you.
 - 九紫火星 (Nine Purple Fire): the same element: you understand each other easily, but can share the same blind spots.
 Plain: Who you get on with
-  Compare your birth-year sign with another person's. People born under Three Jade Wood and Four Green Wood tend to support you best, and those under Nine Purple Fire feel easy and familiar.
+  Compare your birth-year sign with another person’s. If you add them to the app, their sign shows in their own reading. People born under Three Jade Wood and Four Green Wood tend to support you best, and those under Nine Purple Fire feel easy and familiar.
   You give more to people under Two Black Earth, Five Yellow Earth and Eight White Earth, which is good but can tire you. With people under Six White Metal, Seven Red Metal and One White Water, expect more friction, though it can still work with care.
 
 ## This year: 2026 to 2027 (2026年 · 一白水星年) [year, favourable]
@@ -3067,8 +3067,8 @@ Thai astrology uses the star-fixed zodiac, so signs here sit about 24° behind W
 - Ketu (๙ เกตุ) in Aquarius (กุมภ์), 25°: it rules sudden change, fate, the spiritual, detachment and the unexpected. It can give intuition, spiritual depth and the ability to let go, or sudden upsets and plans that change without warning, depending on the planets around it.
 - Uranus (๐ มฤตยู) in Capricorn (มังกร), 21°: it rules upheaval, invention, rebellion and change that sweeps up many people at once. It can give original ideas and the courage to break with the past, or sudden breaks, accidents and stubborn contrariness, depending on the planets around it.
 Plain: Your different sides
-  Thai astrology reads ten forces in your chart, each one a side of you. Add your birth time to see which parts of life each one works through.
-  Your thinking was moving backwards in the sky at your birth. Thai astrologers read this as gifts that arrive late or in unusual ways, so be patient with them.
+  Thai astrology looks at ten sides of you. Add your birth time to see which part of life each one shows in.
+  The part of the sky that stands for your thinking seemed to run backwards when you were born. Thai astrologers say good results then come late or in unusual ways, so be patient with this side of yourself.
 
 ## Strengths and weak points (กำลังดาว) [strength]
 Your strongest planets are Mercury (lesser wheel, queen's luck), Jupiter (royal luck), Venus (queen's luck), Mars (lesser wheel) and Rahu (lesser wheel). Lean on what they rule: a quick mind, a way with words and skill in business; good judgement, generosity and the help of wise people; charm, taste and a talent for making life pleasant.
@@ -3212,7 +3212,7 @@ Kuja dosha (the Mars check made before marriage): present, see Doshas below.
 Plain: Love and partnership
   You’re drawn to someone witty and curious. Partnership grows with care and honest talk.
   Love and affection are steady, with ups and downs like anyone’s.
-  Traditional matchmakers would flag a fiery streak for marriage. It’s usually matched with a partner who has the same streak, and many say it softens after your late twenties.
+  Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours has that fiery streak. It’s usually matched with a partner who has the same streak, and many say it softens after your late twenties.
 
 ## Wellbeing (आरोग्य · Arogya) [health]
 Jyotish reads vitality from the lagna, its lord and the Sun, and the mind from the Moon. Your lagna lord is mixed, the Sun mixed and the Moon weak.
@@ -3380,7 +3380,7 @@ Saturn returns to its birth place around 2029-04 and 2058-05. Each one is a turn
 - Pluto ☌ your Neptune (conjunction, building): Pluto, power and transformation, brings its theme straight into dreams, ideals and spirituality.
 Plain: This year for you
   Right now your inner focus is on being free, optimistic and philosophical. This mood shifts every two to three years.
-  A dreamy, uncertain spell is easing and supporting your life direction, and it is building. A time of deep change is putting pressure on your optimism, though it is fading.
+  A dreamy, uncertain spell is easing and supporting your life direction, and you may notice it more as the weeks go by. A time of deep change is putting pressure on your optimism, but it is already easing off.
   Big turning points of growing up and taking on responsibility fall around ages 29 and 58.
 
 # numerology

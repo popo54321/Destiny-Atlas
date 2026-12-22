@@ -70,6 +70,7 @@ export default function ChartForm({ value: f, onChange, timeNotes, locked = fals
           <span className="check small">
             <input type="checkbox" checked={f.timeUnknown} onChange={(e) => set('timeUnknown', e.target.checked)} /> {w.timeUnknown}
           </span>
+          {f.timeUnknown && <span className="small muted">{w.timeUnknownHelp}</span>}
         </label>
         <fieldset className="gender">
           <legend>{w.gender}</legend>

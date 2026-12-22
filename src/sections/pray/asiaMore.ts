@@ -140,7 +140,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     ),
     howToPray: [
       b('Write your name on the paper, then wrap the silver and gold paper round the incense, with the incense inside.', 'เขียนชื่อนามสกุลลงบนกระดาษ แล้ววางกระดาษเงินกระดาษทองซ้อนกับธูป ให้ธูปอยู่ข้างใน'),
-      b('Face out of the temple, say your name and why you have come, and bow three times. Turn to face the temple and bow three times more, say “heng heng, ruay ruay” and put the incense in the pot.', 'หันหน้าออกนอกวัด บอกชื่อนามสกุลและเหตุผลที่มา แล้วไหว้ 3 ครั้ง หมุนตัวกลับเข้าหาวัด ไหว้อีก 3 ครั้ง พูดว่า "เฮง เฮง รวย รวย" แล้วปักธูป'),
+      b('Face out of the temple, say your name and why you have come, and bow three times. Turn to face the temple and bow three times more, say “heng heng, ruay ruay” (good luck, get rich) and put the incense in the pot.', 'หันหน้าออกนอกวัด บอกชื่อนามสกุลและเหตุผลที่มา แล้วไหว้ 3 ครั้ง หมุนตัวกลับเข้าหาวัด ไหว้อีก 3 ครั้ง พูดว่า "เฮง เฮง รวย รวย" แล้วปักธูป'),
       b('Go inside and make your wish to Che Kung. Promise to come back and thank him if it comes true.', 'เข้าไปข้างในขอพรเทพเจ้าแชกง แล้วบอกด้วยว่าถ้าสมหวังจะกลับมาขอบคุณท่าน'),
       b('Turn each of the four windmills three times, then beat the drum three times.', 'หมุนกังหันทั้ง 4 อัน อันละ 3 รอบ แล้วตีกลอง 3 ครั้ง'),
     ],

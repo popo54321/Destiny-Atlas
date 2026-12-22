@@ -46,7 +46,7 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
       if (el === plenty || GENERATES[el] !== plenty) return { en: `You already have plenty of ${n.en}`, th: `ในดวงมีธาตุ${n.th}มากอยู่แล้ว` }
       return { en: `${n.en} feeds the ${ELEMENT_NAME[plenty].en} you already have plenty of`, th: `ธาตุ${n.th}ไปเพิ่มธาตุ${ELEMENT_NAME[plenty].th}ที่มีมากอยู่แล้ว` }
     }
-    const light = { en: `your own element, ${own.en}, which is light in your chart`, th: `ธาตุ${own.th}ซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย` }
+    const light = { en: `your own element, ${own.en}, which is already weak in your chart`, th: `ธาตุ${own.th}ซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย` }
     if (el === output) return { en: `${n.en} draws strength out of ${light.en}`, th: `ธาตุ${n.th}ดึงแรงไปจาก${light.th}` }
     if (el === wealth) return { en: `Handling ${n.en} takes strength from ${light.en}`, th: `การคุมธาตุ${n.th}ต้องดึงแรงจาก${light.th}` }
     return { en: `${n.en} presses on ${light.en}`, th: `ธาตุ${n.th}กด${light.th}` }
@@ -54,42 +54,43 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
   /** An occasion's own element if it helps the chart; otherwise the chart's best element, which has to come first. */
   const occ = (occasion: Tr, el: Element, god: Tr) =>
     fav.includes(el)
-      ? elRow(occasion, el, { en: `${ELEMENT_NAME[el].en} is your ${god.en}, and it helps your chart`, th: `ธาตุ${ELEMENT_NAME[el].th}คือ${god.th}ของคุณ และเป็นคุณกับดวง` })
+      ? elRow(occasion, el, { en: `${ELEMENT_NAME[el].en} is your ${god.en}, and it suits you`, th: `ธาตุ${ELEMENT_NAME[el].th}คือ${god.th} ของคุณ และเข้ากับคุณ` })
       : elRow(occasion, best, {
           en: `your ${god.en} is ${ELEMENT_NAME[el].en}. ${against(el).en}, so use ${ELEMENT_NAME[best].en} instead`,
           th: `${god.th} ของคุณเป็นธาตุ${ELEMENT_NAME[el].th} ${against(el).th} จึงใช้ธาตุ${ELEMENT_NAME[best].th}แทน`,
         })
   const rows: LuckRow[] = [
     ...fav.slice(0, 2).map((el, i) =>
-      elRow(i === 0 ? { en: 'Every day, all-round luck (用神)', th: 'ทุกวัน เสริมดวงโดยรวม (用神)' } : { en: 'Every day, second choice', th: 'ทุกวัน ตัวเลือกรอง' }, el, {
-        en: `${ELEMENT_NAME[el].en} balances your ${strength.label.toLowerCase()} Day Master`,
-        th: `ธาตุ${ELEMENT_NAME[el].th}ช่วยปรับสมดุลธาตุประจำตัวของคุณ`,
+      elRow(i === 0 ? { en: 'Every day, all-round luck', th: 'ทุกวัน เสริมดวงโดยรวม' } : { en: 'Every day, second choice', th: 'ทุกวัน ตัวเลือกรอง' }, el, {
+        en: i === 0 ? `${ELEMENT_NAME[el].en} is the element that helps you most` : `${ELEMENT_NAME[el].en} also helps you`,
+        th: i === 0 ? `ธาตุ${ELEMENT_NAME[el].th}ช่วยคุณมากที่สุด` : `ธาตุ${ELEMENT_NAME[el].th}ก็ช่วยคุณได้`,
       }),
     ),
-    occ({ en: 'Money and deals', th: 'การเงินและค้าขาย' }, wealth, { en: 'Wealth element (財)', th: 'ธาตุทรัพย์ (財)' }),
-    occ({ en: 'Career, rank and exams of authority', th: 'การงาน ตำแหน่ง และการสอบ' }, influence, { en: 'Influence element (官)', th: 'ธาตุอำนาจ (官)' }),
-    occ({ en: 'Study, support and health', th: 'การเรียน คนคอยช่วย และสุขภาพ' }, resource, { en: 'Resource element (印)', th: 'ธาตุอุปถัมภ์ (印)' }),
-    occ({ en: 'Speaking, selling and creative work', th: 'การพูด การขาย และงานสร้างสรรค์' }, output, { en: 'Output element (食傷)', th: 'ธาตุแสดงออก (食傷)' }),
+    occ({ en: 'Money and deals', th: 'การเงินและค้าขาย' }, wealth, { en: 'element for money (財)', th: 'ธาตุการเงิน (財)' }),
+    occ({ en: 'Work, promotion and exams', th: 'การงาน ตำแหน่ง และการสอบ' }, influence, { en: 'element for work and rank (官)', th: 'ธาตุการงาน (官)' }),
+    occ({ en: 'Study, support and health', th: 'การเรียน คนคอยช่วย และสุขภาพ' }, resource, { en: 'element for support (印)', th: 'ธาตุคนคอยช่วย (印)' }),
+    occ({ en: 'Speaking, selling and creative work', th: 'การพูด การขาย และงานสร้างสรรค์' }, output, { en: 'element for speaking and making things (食傷)', th: 'ธาตุการพูดและผลงาน (食傷)' }),
     occ(
       { en: 'Love and marriage', th: 'ความรักและการแต่งงาน' },
       gender === 'male' ? wealth : influence,
-      gender === 'male' ? { en: 'spouse star, Wealth (財)', th: 'ดาวคู่ครอง คือธาตุทรัพย์ (財)' } : { en: 'spouse star, Influence (官)', th: 'ดาวคู่ครอง คือธาตุอำนาจ (官)' },
+      gender === 'male' ? { en: 'element for love (財)', th: 'ธาตุความรัก (財)' } : { en: 'element for love (官)', th: 'ธาตุความรัก (官)' },
     ),
     ...unfav.slice(0, 1).map((el) =>
-      elRow({ en: 'Avoid in large amounts', th: 'ไม่ควรใช้มาก' }, el, { en: `${ELEMENT_NAME[el].en} tips your chart further out of balance`, th: `ธาตุ${ELEMENT_NAME[el].th}ทำให้ดวงเสียสมดุลยิ่งขึ้น` }, true),
+      elRow({ en: 'Go easy on', th: 'ไม่ควรใช้มาก' }, el, { en: `${ELEMENT_NAME[el].en} is the element that suits you least`, th: `ธาตุ${ELEMENT_NAME[el].th}เข้ากับคุณน้อยที่สุด` }, true),
     ),
   ]
   return {
     art: 'bazi',
-    title: { en: 'Chinese 五行 colours', th: 'สีตามธาตุจีน 五行' },
+    title: { en: 'Chinese lucky colours', th: 'สีมงคลตามธาตุจีน' },
+    term: '五行',
     basis: {
-      en: `Your Day Master is ${ELEMENT_NAME[dayMaster].en}. Colours follow the five elements, and numbers the 河圖 pairs (Water 1 and 6, Fire 2 and 7, Wood 3 and 8, Metal 4 and 9, Earth 5 and 0).`,
-      th: `ธาตุประจำตัวของคุณคือธาตุ${ELEMENT_NAME[dayMaster].th} สีเป็นไปตามห้าธาตุ ส่วนเลขเป็นไปตามคู่เลขในแผนภูมิ 河圖 (น้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 ดิน 5 กับ 0)`,
+      en: `Your own element is ${ELEMENT_NAME[dayMaster].en}. Each of the five elements has its colours and two numbers: Water 1 and 6, Fire 2 and 7, Wood 3 and 8, Metal 4 and 9, Earth 5 and 0. Your lucky ones belong to the elements that help you.`,
+      th: `ธาตุประจำตัวของคุณคือธาตุ${ELEMENT_NAME[dayMaster].th} ห้าธาตุมีสีและเลขของตัวเอง คือน้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 และดิน 5 กับ 0 สีและเลขมงคลของคุณมาจากธาตุที่ช่วยคุณ`,
     },
     rows,
     note: {
-      en: 'The favourable elements come from a first reading of chart strength; a full Bazi reading may refine them. Korean Saju uses the same five elements.',
-      th: 'ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น ถ้าดูดวงจีนแบบเต็มอาจเปลี่ยนได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน',
+      en: 'The app uses a quick check of your chart to find the elements that help you. A full Bazi reading may choose differently. Korean astrology uses the same five elements.',
+      th: 'แอปหาธาตุที่ช่วยคุณจากการดูดวงแบบคร่าวๆ ถ้าดูดวงจีนแบบเต็มอาจได้ธาตุอื่น ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน',
     },
   }
 }
@@ -113,12 +114,12 @@ function chineseDayLuck(dayStemElement: Element, dayGanZhi: string, strength: St
           }
         : { en: `Today's element is ${el.en}, neither good nor bad for you. Wear your own lucky colours.`, th: `ธาตุของวันนี้คือธาตุ${el.th} ไม่ดีไม่ร้ายกับคุณ ใส่สีมงคลของคุณเองได้เลย` },
     basis: {
-      en: `Today in the Chinese calendar is ${dayGanZhi} (the day pillar, 日柱). Its first character, ${dayGanZhi.charAt(0)}, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.`,
-      th: `วันนี้ในปฏิทินจีนคือวัน ${dayGanZhi} (เสาวัน 日柱) อักษรตัวแรก ${dayGanZhi.charAt(0)} บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ`,
+      en: `The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today's is one that helps you in your Bazi chart. (Today is ${dayGanZhi}.)`,
+      th: `ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน ${dayGanZhi})`,
     },
     rows: [
-      elRow({ en: 'Wear today', th: 'ควรใส่วันนี้' }, good ? dayStemElement : best, good ? { en: 'goes with the day and with you', th: 'เข้ากับวันและเข้ากับคุณ' } : { en: 'your most helpful element', th: 'ธาตุที่เป็นคุณที่สุดของคุณ' }),
-      ...(bad ? [elRow({ en: 'Go easy on today', th: 'วันนี้ไม่ควรใช้มาก' }, dayStemElement, { en: 'the day’s element, already strong today', th: 'เป็นธาตุของวันนี้ ซึ่งแรงอยู่แล้ว' }, true)] : []),
+      elRow({ en: 'Wear today', th: 'ควรใส่วันนี้' }, good ? dayStemElement : best, good ? { en: 'they suit both the day and you', th: 'เข้ากับวันและเข้ากับคุณ' } : { en: `the colours of ${ELEMENT_NAME[best].en}, the element that helps you most`, th: `สีของธาตุ${ELEMENT_NAME[best].th} ซึ่งช่วยคุณมากที่สุด` }),
+      ...(bad ? [elRow({ en: 'Go easy on today', th: 'วันนี้ไม่ควรใช้มาก' }, dayStemElement, { en: `the colours of ${el.en}, which is already strong today and works against you`, th: `สีของธาตุ${el.th} ซึ่งวันนี้แรงอยู่แล้วและไม่เข้ากับคุณ` }, true)] : []),
     ],
   }
 }

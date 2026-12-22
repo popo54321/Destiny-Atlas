@@ -1,4 +1,6 @@
 // Hindu astrology's words on the Read together card (systems/togetherWords.ts puts them under `vedic`).
+import { shortDate, monthYear } from '../../i18n/dates.ts'
+import { NAK_PLAIN, PLANET_PLAIN } from './plainTexts.ts'
 import { NAKSHATRAS, RASHI, SIGN_EN as VEDIC_SIGN_EN, type Graha } from './vedic.ts'
 
 export interface VedicTogetherWords {
@@ -13,16 +15,17 @@ export interface VedicTogetherWords {
   sadeSatiNext: (start: number, end: number) => string
 }
 
-const fmtDate = (ms: number) => new Date(ms).toISOString().slice(0, 10)
+const fmtDate = (ms: number) => shortDate(new Date(ms).toISOString().slice(0, 10), 'en')
+const fmtMonth = (ms: number) => monthYear(new Date(ms).getUTCFullYear(), new Date(ms).getUTCMonth() + 1, 'en')
 
 export const VEDIC_TOGETHER_EN: VedicTogetherWords = {
-  lagna: (known) => (known ? 'Lagna (rising sign)' : 'Chandra lagna (Moon as first house)'),
-  sign: (s) => `${RASHI[s]} (${VEDIC_SIGN_EN[s]})`,
-  nak: 'Moon nakshatra',
-  nakValue: (n, s) => `${NAKSHATRAS[n]}, in ${RASHI[s]}`,
-  dasha: 'Dasha now',
-  dashaValue: (maha, antar, end) => `${maha}–${antar}, until ${fmtDate(end)}`,
-  sadeSati: 'Sade Sati',
-  sadeSatiNow: (end) => `running until ${fmtDate(end)}`,
-  sadeSatiNext: (start, end) => `next from ${fmtDate(start).slice(0, 7)} to ${fmtDate(end).slice(0, 7)}`,
+  lagna: (known) => (known ? 'How you come across (rising sign, lagna)' : 'Your Moon sign, used because there is no birth time (Chandra lagna)'),
+  sign: (s) => `${VEDIC_SIGN_EN[s]} (${RASHI[s]})`,
+  nak: 'Your birth star, where the Moon was (nakshatra)',
+  nakValue: (n) => `${NAKSHATRAS[n]}: ${NAK_PLAIN[n].split('.')[0]}`,
+  dasha: 'Your life chapter now (dasha)',
+  dashaValue: (maha, antar, end) => maha === antar ? `${PLANET_PLAIN[maha].short} (${maha}). Its opening part runs until ${fmtDate(end)}` : `${PLANET_PLAIN[maha].short} (${maha}); until ${fmtDate(end)}, also ${PLANET_PLAIN[antar].short} (${antar})`,
+  sadeSati: 'Slow, testing years to pace yourself (Sade Sati)',
+  sadeSatiNow: (end) => `now, until ${fmtDate(end)}`,
+  sadeSatiNext: (start, end) => `not now; next from ${fmtMonth(start)} to ${fmtMonth(end)}`,
 }

@@ -60,7 +60,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
     id: 'qingming',
     names: { en: 'Qingming, tomb-sweeping day', th: 'เช็งเม้ง', local: [zh('清明節')] },
     culture: 'chinese',
-    when: b('The day of the Qingming solar term, 4 or 5 April. Families in Thailand go on a day near it, often in the ten days before.', 'วันเริ่มช่วงชิงหมิง (清明) หนึ่งใน 24 ช่วงฤดูของปฏิทินจีน คือ 4 หรือ 5 เมษายน ครอบครัวในไทยมักไปวันใกล้ๆ กัน ส่วนใหญ่ในช่วง 10 วันก่อน'),
+    when: b('The day called Qingming in the Chinese calendar, 4 or 5 April. Families in Thailand go on a day near it, often in the ten days before.', 'วันเริ่มช่วงชิงหมิง (清明) หนึ่งใน 24 ช่วงฤดูของปฏิทินจีน คือ 4 หรือ 5 เมษายน ครอบครัวในไทยมักไปวันใกล้ๆ กัน ส่วนใหญ่ในช่วง 10 วันก่อน'),
     whatFor: b(
       'The day to visit the graves of parents and ancestors. Families clean the grave, repaint the writing, make offerings and eat together there, as a way of looking after the dead.',
       'วันไปไหว้ฮวงซุ้ยพ่อแม่และบรรพบุรุษ ครอบครัวช่วยกันทำความสะอาด ทาสีตัวหนังสือใหม่ เซ่นไหว้ และกินข้าวด้วยกันที่นั่น เป็นการดูแลผู้ล่วงลับ',

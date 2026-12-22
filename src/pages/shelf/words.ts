@@ -11,7 +11,6 @@ const EN: ShelfWords = {
   showAll: 'Show everything',
   back: 'Back to the list',
   sources: 'Where this comes from',
-  count: (n) => (n === 1 ? '1 entry so far' : `${n} entries so far`),
   cowAlt: 'The cow, waiting for this page to be filled in',
   filterTitle: 'Choose what to show',
   didYouMean: (words) => `Did you mean “${words}”?`,

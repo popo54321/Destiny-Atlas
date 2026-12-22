@@ -129,8 +129,8 @@ describe('patterns, stars and stretches checked against the books', () => {
 
   it('gives a true reason for a colour that is not for its occasion', () => {
     const s = analyseChart(po).strength
-    const career = chineseLuck('Metal', s, 'male').rows.find((r) => r.occasion.en.startsWith('Career'))!
-    expect(career.why!.en).toBe('your Influence element (官) is Fire. Fire feeds the Earth you already have plenty of, so use Wood instead')
+    const career = chineseLuck('Metal', s, 'male').rows.find((r) => r.occasion.en.startsWith('Work'))!
+    expect(career.why!.en).toBe('your element for work and rank (官) is Fire. Fire feeds the Earth you already have plenty of, so use Wood instead')
     for (const st of ['甲子 丙寅 乙丑 丁亥', '丁卯 丙午 癸卯 甲寅', '壬申 壬子 丙子 癸巳']) {
       const a = analyseChart(four(st))
       for (const r of chineseLuck('Wood', a.strength, 'female').rows) expect(r.why!.en).not.toContain('too much for your chart')

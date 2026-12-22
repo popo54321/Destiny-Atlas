@@ -99,7 +99,7 @@
           "about": [
             "talking"
           ],
-          "plain": "London 1987 brings Po luck and money when it comes to friendships.",
+          "plain": "London 1987 brings Po luck when it comes to friendships.",
           "term": "丁 turns 太陰 into 化祿, in Po's 交友 palace",
           "text": "London 1987's birth-year stem 丁 turns 太陰 into 化祿 (blessing and money) in Po's 交友 palace (friends).",
           "tone": "good",
@@ -130,7 +130,7 @@
           "about": [
             "family"
           ],
-          "plain": "Po brings London 1987 luck and money when it comes to children. This is where it counts for this bond.",
+          "plain": "Po brings London 1987 luck when it comes to children. This is where it counts for this bond.",
           "term": "甲 turns 廉貞 into 化祿, in London 1987's 子女 palace",
           "text": "Po's birth-year stem 甲 turns 廉貞 into 化祿 (blessing and money) in London 1987's 子女 palace (children). Po brings London 1987 luck where it counts.",
           "tone": "good",

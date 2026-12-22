@@ -845,8 +845,8 @@ arts:
         "rating": "poor",
         "to": 393,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -856,8 +856,8 @@ arts:
         "rating": "poor",
         "to": 449,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -867,8 +867,8 @@ arts:
         "rating": "poor",
         "to": 506,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -878,8 +878,8 @@ arts:
         "rating": "poor",
         "to": 563,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -889,8 +889,8 @@ arts:
         "rating": "poor",
         "to": 619,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -900,8 +900,8 @@ arts:
         "rating": "poor",
         "to": 676,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -911,8 +911,8 @@ arts:
         "rating": "poor",
         "to": 696,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -1922,8 +1922,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "You were born on a Venus day. Today's planet, Mars, sits in your ศรี. The colours below are your own ทักษา, with today's กาลกิณี taken out.",
-      "th": "คุณเกิดวันศุกร์ ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งศรีในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว"
+      "en": "You were born on a Friday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.",
+      "th": "คุณเกิดวันศุกร์ ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้"
     },
     "lead": {
       "en": "A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
@@ -1950,8 +1950,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "skip it today: Moon is the day's unlucky planet (กาลกิณี)",
-          "th": "วันนี้งดไว้ก่อน ดาวจันทร์ไม่ถูกโฉลกกับวันนี้ (กาลกิณี)"
+          "en": "skip yellow today: it is usually yours for this, but it is unlucky today",
+          "th": "วันนี้งดสีเหลืองไว้ก่อน ปกติใช้กับเรื่องนี้ได้ แต่สีนี้ไม่ถูกโฉลกกับวันนี้"
         }
       },
       {
@@ -1974,8 +1974,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Mars sits in ศรี",
-          "th": "ดาวอังคารอยู่ตำแหน่งศรี"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1998,8 +1998,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Jupiter sits in มนตรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งมนตรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -2022,8 +2022,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Sun sits in อายุ",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งอายุ"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -2046,8 +2046,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Venus sits in บริวาร",
-          "th": "ดาวศุกร์อยู่ตำแหน่งบริวาร"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -2070,8 +2070,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Mercury sits in มูละ",
-          "th": "ดาวพุธอยู่ตำแหน่งมูละ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -2094,8 +2094,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Saturn sits in อุตสาหะ",
-          "th": "ดาวเสาร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -2126,8 +2126,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Rahu is your own unlucky planet (กาลกิณี); Moon is today's",
-          "th": "ดาวราหูไม่ถูกโฉลกกับคุณ (กาลกิณี) ส่วนดาวจันทร์ไม่ถูกโฉลกกับวันนี้"
+          "en": "grey is unlucky for you every day; yellow is unlucky for everyone today",
+          "th": "สีเทาไม่ถูกโฉลกกับคุณทุกวัน ส่วนสีเหลืองไม่ถูกโฉลกเฉพาะวันนี้"
         }
       }
     ],
@@ -2140,8 +2140,8 @@ colours:
   {
     "art": "bazi",
     "basis": {
-      "en": "Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.",
-      "th": "วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ"
+      "en": "The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today's is one that helps you in your Bazi chart. (Today is 癸亥.)",
+      "th": "ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)"
     },
     "lead": {
       "en": "Today's element is Water, and it suits you, so the day is on your side. Wear its colours.",
@@ -2175,7 +2175,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "goes with the day and with you",
+          "en": "they suit both the day and you",
           "th": "เข้ากับวันและเข้ากับคุณ"
         }
       }
@@ -2189,8 +2189,8 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is Mars (Mangala)'s day. Counted from your lagna, it rules your 7th and 12th houses, so its colour is for love only.",
-      "th": "วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 7 และ 12 ของคุณ สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
+      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
+      "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้คุมเรื่องคู่ชีวิตและหุ้นส่วน และเรื่องรายจ่าย (ภพที่ 7 และ 12 ของคุณ) สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
     },
     "lead": {
       "en": "Today's planet, Mars, helps you with love and nothing else. Wear its colour for that, and the colour of Venus for everything else.",
@@ -2223,8 +2223,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "Venus (Shukra), the lord of your lagna",
-          "th": "ดาวศุกร์ เจ้าของลัคนาของคุณ"
+          "en": "the colour of Venus (Shukra), your own planet",
+          "th": "สีของดาวศุกร์ ซึ่งเป็นดาวประจำตัวคุณ"
         }
       },
       {
@@ -2246,8 +2246,8 @@ colours:
           "th": "วันนี้ใช้เฉพาะเรื่องความรัก"
         },
         "why": {
-          "en": "Mars (Mangala), today's planet, rules your 7th and 12th houses; the 12th is why it is not an everyday colour",
-          "th": "ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 7 และ 12 ของคุณ ภพที่ 12 ทำให้ไม่เหมาะจะใช้ทุกเรื่อง"
+          "en": "the colour of Mars (Mangala), today's planet. It also stands for spending (your 12th house), so keep it for this only",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้ แต่ดาวนี้คุมเรื่องรายจ่าย (ภพที่ 12 ของคุณ) ด้วย จึงควรใช้เฉพาะเรื่องนี้"
         }
       }
     ],
@@ -2263,7 +2263,7 @@ colours:
       "th": "เลขวันส่วนตัวของคุณวันนี้คือ 2 คิดจากวันเกิดของคุณกับวันที่วันนี้"
     },
     "lead": {
-      "en": "Today suits teamwork, negotiation, listening, detail work, quiet talks with a partner. It is less good for confrontation and rushing decisions.",
+      "en": "Today suits teamwork, negotiation, listening, detail work and quiet talks with a partner. It is less good for confrontation and rushing decisions.",
       "th": "วันนี้เหมาะจะทำงานเป็นทีม เจรจา รับฟัง ทำงานละเอียด หรือนั่งคุยกับคู่ ไม่ค่อยเหมาะกับการปะทะและการรีบตัดสินใจ"
     },
     "note": {
@@ -2289,7 +2289,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "the colour of 2",
+          "en": "the colour of the number 2",
           "th": "สีของเลข 2"
         }
       }
@@ -2300,7 +2300,7 @@ colours:
         "th": "การปะทะและการรีบตัดสินใจ"
       },
       "yes": {
-        "en": "teamwork, negotiation, listening, detail work, quiet talks with a partner",
+        "en": "teamwork, negotiation, listening, detail work and quiet talks with a partner",
         "th": "การทำงานเป็นทีม เจรจา รับฟัง ทำงานละเอียด หรือนั่งคุยกับคู่"
       }
     },
@@ -3244,8 +3244,8 @@ arts:
         "rating": "poor",
         "to": 393,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -3255,8 +3255,8 @@ arts:
         "rating": "poor",
         "to": 449,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -3266,8 +3266,8 @@ arts:
         "rating": "poor",
         "to": 506,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -3277,8 +3277,8 @@ arts:
         "rating": "poor",
         "to": 563,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -3288,8 +3288,8 @@ arts:
         "rating": "poor",
         "to": 619,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -3299,8 +3299,8 @@ arts:
         "rating": "poor",
         "to": 676,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -3310,8 +3310,8 @@ arts:
         "rating": "poor",
         "to": 696,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -4321,8 +4321,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "You were born on a Venus day. Today's planet, Mars, sits in your ศรี. The colours below are your own ทักษา, with today's กาลกิณี taken out.",
-      "th": "คุณเกิดวันศุกร์ ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งศรีในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว"
+      "en": "You were born on a Friday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.",
+      "th": "คุณเกิดวันศุกร์ ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้"
     },
     "lead": {
       "en": "A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
@@ -4349,8 +4349,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "skip it today: Moon is the day's unlucky planet (กาลกิณี)",
-          "th": "วันนี้งดไว้ก่อน ดาวจันทร์ไม่ถูกโฉลกกับวันนี้ (กาลกิณี)"
+          "en": "skip yellow today: it is usually yours for this, but it is unlucky today",
+          "th": "วันนี้งดสีเหลืองไว้ก่อน ปกติใช้กับเรื่องนี้ได้ แต่สีนี้ไม่ถูกโฉลกกับวันนี้"
         }
       },
       {
@@ -4373,8 +4373,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Mars sits in ศรี",
-          "th": "ดาวอังคารอยู่ตำแหน่งศรี"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -4397,8 +4397,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Jupiter sits in มนตรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งมนตรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -4421,8 +4421,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Sun sits in อายุ",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งอายุ"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -4445,8 +4445,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Venus sits in บริวาร",
-          "th": "ดาวศุกร์อยู่ตำแหน่งบริวาร"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -4469,8 +4469,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Mercury sits in มูละ",
-          "th": "ดาวพุธอยู่ตำแหน่งมูละ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -4493,8 +4493,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Saturn sits in อุตสาหะ",
-          "th": "ดาวเสาร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -4525,8 +4525,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Rahu is your own unlucky planet (กาลกิณี); Moon is today's",
-          "th": "ดาวราหูไม่ถูกโฉลกกับคุณ (กาลกิณี) ส่วนดาวจันทร์ไม่ถูกโฉลกกับวันนี้"
+          "en": "grey is unlucky for you every day; yellow is unlucky for everyone today",
+          "th": "สีเทาไม่ถูกโฉลกกับคุณทุกวัน ส่วนสีเหลืองไม่ถูกโฉลกเฉพาะวันนี้"
         }
       }
     ],
@@ -4539,8 +4539,8 @@ colours:
   {
     "art": "bazi",
     "basis": {
-      "en": "Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.",
-      "th": "วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ"
+      "en": "The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today's is one that helps you in your Bazi chart. (Today is 癸亥.)",
+      "th": "ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)"
     },
     "lead": {
       "en": "Today's element is Water, and it suits you, so the day is on your side. Wear its colours.",
@@ -4574,7 +4574,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "goes with the day and with you",
+          "en": "they suit both the day and you",
           "th": "เข้ากับวันและเข้ากับคุณ"
         }
       }
@@ -4588,8 +4588,8 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is Mars (Mangala)'s day. Counted from your lagna, it rules your 7th and 12th houses, so its colour is for love only.",
-      "th": "วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 7 และ 12 ของคุณ สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
+      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
+      "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้คุมเรื่องคู่ชีวิตและหุ้นส่วน และเรื่องรายจ่าย (ภพที่ 7 และ 12 ของคุณ) สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
     },
     "lead": {
       "en": "Today's planet, Mars, helps you with love and nothing else. Wear its colour for that, and the colour of Venus for everything else.",
@@ -4622,8 +4622,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "Venus (Shukra), the lord of your lagna",
-          "th": "ดาวศุกร์ เจ้าของลัคนาของคุณ"
+          "en": "the colour of Venus (Shukra), your own planet",
+          "th": "สีของดาวศุกร์ ซึ่งเป็นดาวประจำตัวคุณ"
         }
       },
       {
@@ -4645,8 +4645,8 @@ colours:
           "th": "วันนี้ใช้เฉพาะเรื่องความรัก"
         },
         "why": {
-          "en": "Mars (Mangala), today's planet, rules your 7th and 12th houses; the 12th is why it is not an everyday colour",
-          "th": "ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 7 และ 12 ของคุณ ภพที่ 12 ทำให้ไม่เหมาะจะใช้ทุกเรื่อง"
+          "en": "the colour of Mars (Mangala), today's planet. It also stands for spending (your 12th house), so keep it for this only",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้ แต่ดาวนี้คุมเรื่องรายจ่าย (ภพที่ 12 ของคุณ) ด้วย จึงควรใช้เฉพาะเรื่องนี้"
         }
       }
     ],
@@ -4662,7 +4662,7 @@ colours:
       "th": "เลขวันส่วนตัวของคุณวันนี้คือ 2 คิดจากวันเกิดของคุณกับวันที่วันนี้"
     },
     "lead": {
-      "en": "Today suits teamwork, negotiation, listening, detail work, quiet talks with a partner. It is less good for confrontation and rushing decisions.",
+      "en": "Today suits teamwork, negotiation, listening, detail work and quiet talks with a partner. It is less good for confrontation and rushing decisions.",
       "th": "วันนี้เหมาะจะทำงานเป็นทีม เจรจา รับฟัง ทำงานละเอียด หรือนั่งคุยกับคู่ ไม่ค่อยเหมาะกับการปะทะและการรีบตัดสินใจ"
     },
     "note": {
@@ -4688,7 +4688,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "the colour of 2",
+          "en": "the colour of the number 2",
           "th": "สีของเลข 2"
         }
       }
@@ -4699,7 +4699,7 @@ colours:
         "th": "การปะทะและการรีบตัดสินใจ"
       },
       "yes": {
-        "en": "teamwork, negotiation, listening, detail work, quiet talks with a partner",
+        "en": "teamwork, negotiation, listening, detail work and quiet talks with a partner",
         "th": "การทำงานเป็นทีม เจรจา รับฟัง ทำงานละเอียด หรือนั่งคุยกับคู่"
       }
     },
@@ -5561,8 +5561,8 @@ arts:
         "rating": "poor",
         "to": 393,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -5572,8 +5572,8 @@ arts:
         "rating": "poor",
         "to": 449,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -5583,8 +5583,8 @@ arts:
         "rating": "poor",
         "to": 506,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -5594,8 +5594,8 @@ arts:
         "rating": "poor",
         "to": 563,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -5605,8 +5605,8 @@ arts:
         "rating": "poor",
         "to": 619,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -5616,8 +5616,8 @@ arts:
         "rating": "poor",
         "to": 676,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -5627,8 +5627,8 @@ arts:
         "rating": "poor",
         "to": 696,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -6642,8 +6642,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "You were born on a Venus day. Today's planet, Mars, sits in your ศรี. The colours below are your own ทักษา, with today's กาลกิณี taken out.",
-      "th": "คุณเกิดวันศุกร์ ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งศรีในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว"
+      "en": "You were born on a Friday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.",
+      "th": "คุณเกิดวันศุกร์ ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้"
     },
     "lead": {
       "en": "A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
@@ -6670,8 +6670,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "skip it today: Moon is the day's unlucky planet (กาลกิณี)",
-          "th": "วันนี้งดไว้ก่อน ดาวจันทร์ไม่ถูกโฉลกกับวันนี้ (กาลกิณี)"
+          "en": "skip yellow today: it is usually yours for this, but it is unlucky today",
+          "th": "วันนี้งดสีเหลืองไว้ก่อน ปกติใช้กับเรื่องนี้ได้ แต่สีนี้ไม่ถูกโฉลกกับวันนี้"
         }
       },
       {
@@ -6694,8 +6694,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Mars sits in ศรี",
-          "th": "ดาวอังคารอยู่ตำแหน่งศรี"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -6718,8 +6718,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Jupiter sits in มนตรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งมนตรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -6742,8 +6742,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Sun sits in อายุ",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งอายุ"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -6766,8 +6766,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Venus sits in บริวาร",
-          "th": "ดาวศุกร์อยู่ตำแหน่งบริวาร"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -6790,8 +6790,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Mercury sits in มูละ",
-          "th": "ดาวพุธอยู่ตำแหน่งมูละ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -6814,8 +6814,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Saturn sits in อุตสาหะ",
-          "th": "ดาวเสาร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -6846,8 +6846,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Rahu is your own unlucky planet (กาลกิณี); Moon is today's",
-          "th": "ดาวราหูไม่ถูกโฉลกกับคุณ (กาลกิณี) ส่วนดาวจันทร์ไม่ถูกโฉลกกับวันนี้"
+          "en": "grey is unlucky for you every day; yellow is unlucky for everyone today",
+          "th": "สีเทาไม่ถูกโฉลกกับคุณทุกวัน ส่วนสีเหลืองไม่ถูกโฉลกเฉพาะวันนี้"
         }
       }
     ],
@@ -6860,8 +6860,8 @@ colours:
   {
     "art": "bazi",
     "basis": {
-      "en": "Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.",
-      "th": "วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ"
+      "en": "The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today's is one that helps you in your Bazi chart. (Today is 癸亥.)",
+      "th": "ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)"
     },
     "lead": {
       "en": "Today's element is Water, and it suits you, so the day is on your side. Wear its colours.",
@@ -6895,7 +6895,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "goes with the day and with you",
+          "en": "they suit both the day and you",
           "th": "เข้ากับวันและเข้ากับคุณ"
         }
       }
@@ -6909,8 +6909,8 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is Mars (Mangala)'s day. Counted from your lagna, it rules your 7th and 12th houses, so its colour is for love only.",
-      "th": "วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 7 และ 12 ของคุณ สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
+      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
+      "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้คุมเรื่องคู่ชีวิตและหุ้นส่วน และเรื่องรายจ่าย (ภพที่ 7 และ 12 ของคุณ) สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
     },
     "lead": {
       "en": "Today's planet, Mars, helps you with love and nothing else. Wear its colour for that, and the colour of Venus for everything else.",
@@ -6943,8 +6943,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "Venus (Shukra), the lord of your lagna",
-          "th": "ดาวศุกร์ เจ้าของลัคนาของคุณ"
+          "en": "the colour of Venus (Shukra), your own planet",
+          "th": "สีของดาวศุกร์ ซึ่งเป็นดาวประจำตัวคุณ"
         }
       },
       {
@@ -6966,8 +6966,8 @@ colours:
           "th": "วันนี้ใช้เฉพาะเรื่องความรัก"
         },
         "why": {
-          "en": "Mars (Mangala), today's planet, rules your 7th and 12th houses; the 12th is why it is not an everyday colour",
-          "th": "ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 7 และ 12 ของคุณ ภพที่ 12 ทำให้ไม่เหมาะจะใช้ทุกเรื่อง"
+          "en": "the colour of Mars (Mangala), today's planet. It also stands for spending (your 12th house), so keep it for this only",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้ แต่ดาวนี้คุมเรื่องรายจ่าย (ภพที่ 12 ของคุณ) ด้วย จึงควรใช้เฉพาะเรื่องนี้"
         }
       }
     ],
@@ -6983,7 +6983,7 @@ colours:
       "th": "เลขวันส่วนตัวของคุณวันนี้คือ 2 คิดจากวันเกิดของคุณกับวันที่วันนี้"
     },
     "lead": {
-      "en": "Today suits teamwork, negotiation, listening, detail work, quiet talks with a partner. It is less good for confrontation and rushing decisions.",
+      "en": "Today suits teamwork, negotiation, listening, detail work and quiet talks with a partner. It is less good for confrontation and rushing decisions.",
       "th": "วันนี้เหมาะจะทำงานเป็นทีม เจรจา รับฟัง ทำงานละเอียด หรือนั่งคุยกับคู่ ไม่ค่อยเหมาะกับการปะทะและการรีบตัดสินใจ"
     },
     "note": {
@@ -7009,7 +7009,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "the colour of 2",
+          "en": "the colour of the number 2",
           "th": "สีของเลข 2"
         }
       }
@@ -7020,7 +7020,7 @@ colours:
         "th": "การปะทะและการรีบตัดสินใจ"
       },
       "yes": {
-        "en": "teamwork, negotiation, listening, detail work, quiet talks with a partner",
+        "en": "teamwork, negotiation, listening, detail work and quiet talks with a partner",
         "th": "การทำงานเป็นทีม เจรจา รับฟัง ทำงานละเอียด หรือนั่งคุยกับคู่"
       }
     },
@@ -7985,8 +7985,8 @@ arts:
         "rating": "poor",
         "to": 393,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -7996,8 +7996,8 @@ arts:
         "rating": "poor",
         "to": 449,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -8007,8 +8007,8 @@ arts:
         "rating": "poor",
         "to": 506,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -8018,8 +8018,8 @@ arts:
         "rating": "poor",
         "to": 563,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -8029,8 +8029,8 @@ arts:
         "rating": "poor",
         "to": 619,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -8040,8 +8040,8 @@ arts:
         "rating": "poor",
         "to": 676,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -8051,8 +8051,8 @@ arts:
         "rating": "poor",
         "to": 696,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -9066,8 +9066,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "You were born on a Venus day. Today's planet, Mars, sits in your ศรี. The colours below are your own ทักษา, with today's กาลกิณี taken out.",
-      "th": "คุณเกิดวันศุกร์ ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งศรีในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว"
+      "en": "You were born on a Friday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.",
+      "th": "คุณเกิดวันศุกร์ ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้"
     },
     "lead": {
       "en": "A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
@@ -9094,8 +9094,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "skip it today: Moon is the day's unlucky planet (กาลกิณี)",
-          "th": "วันนี้งดไว้ก่อน ดาวจันทร์ไม่ถูกโฉลกกับวันนี้ (กาลกิณี)"
+          "en": "skip yellow today: it is usually yours for this, but it is unlucky today",
+          "th": "วันนี้งดสีเหลืองไว้ก่อน ปกติใช้กับเรื่องนี้ได้ แต่สีนี้ไม่ถูกโฉลกกับวันนี้"
         }
       },
       {
@@ -9118,8 +9118,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Mars sits in ศรี",
-          "th": "ดาวอังคารอยู่ตำแหน่งศรี"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -9142,8 +9142,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Jupiter sits in มนตรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งมนตรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -9166,8 +9166,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Sun sits in อายุ",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งอายุ"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -9190,8 +9190,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Venus sits in บริวาร",
-          "th": "ดาวศุกร์อยู่ตำแหน่งบริวาร"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -9214,8 +9214,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Mercury sits in มูละ",
-          "th": "ดาวพุธอยู่ตำแหน่งมูละ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -9238,8 +9238,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Saturn sits in อุตสาหะ",
-          "th": "ดาวเสาร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -9270,8 +9270,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Rahu is your own unlucky planet (กาลกิณี); Moon is today's",
-          "th": "ดาวราหูไม่ถูกโฉลกกับคุณ (กาลกิณี) ส่วนดาวจันทร์ไม่ถูกโฉลกกับวันนี้"
+          "en": "grey is unlucky for you every day; yellow is unlucky for everyone today",
+          "th": "สีเทาไม่ถูกโฉลกกับคุณทุกวัน ส่วนสีเหลืองไม่ถูกโฉลกเฉพาะวันนี้"
         }
       }
     ],
@@ -9284,8 +9284,8 @@ colours:
   {
     "art": "bazi",
     "basis": {
-      "en": "Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.",
-      "th": "วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ"
+      "en": "The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today's is one that helps you in your Bazi chart. (Today is 癸亥.)",
+      "th": "ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)"
     },
     "lead": {
       "en": "Today's element is Water, and it suits you, so the day is on your side. Wear its colours.",
@@ -9319,7 +9319,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "goes with the day and with you",
+          "en": "they suit both the day and you",
           "th": "เข้ากับวันและเข้ากับคุณ"
         }
       }
@@ -9333,8 +9333,8 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is Mars (Mangala)'s day. Counted from your lagna, it rules your 7th and 12th houses, so its colour is for love only.",
-      "th": "วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 7 และ 12 ของคุณ สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
+      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
+      "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้คุมเรื่องคู่ชีวิตและหุ้นส่วน และเรื่องรายจ่าย (ภพที่ 7 และ 12 ของคุณ) สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
     },
     "lead": {
       "en": "Today's planet, Mars, helps you with love and nothing else. Wear its colour for that, and the colour of Venus for everything else.",
@@ -9367,8 +9367,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "Venus (Shukra), the lord of your lagna",
-          "th": "ดาวศุกร์ เจ้าของลัคนาของคุณ"
+          "en": "the colour of Venus (Shukra), your own planet",
+          "th": "สีของดาวศุกร์ ซึ่งเป็นดาวประจำตัวคุณ"
         }
       },
       {
@@ -9390,8 +9390,8 @@ colours:
           "th": "วันนี้ใช้เฉพาะเรื่องความรัก"
         },
         "why": {
-          "en": "Mars (Mangala), today's planet, rules your 7th and 12th houses; the 12th is why it is not an everyday colour",
-          "th": "ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 7 และ 12 ของคุณ ภพที่ 12 ทำให้ไม่เหมาะจะใช้ทุกเรื่อง"
+          "en": "the colour of Mars (Mangala), today's planet. It also stands for spending (your 12th house), so keep it for this only",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้ แต่ดาวนี้คุมเรื่องรายจ่าย (ภพที่ 12 ของคุณ) ด้วย จึงควรใช้เฉพาะเรื่องนี้"
         }
       }
     ],
@@ -9407,7 +9407,7 @@ colours:
       "th": "เลขวันส่วนตัวของคุณวันนี้คือ 2 คิดจากวันเกิดของคุณกับวันที่วันนี้"
     },
     "lead": {
-      "en": "Today suits teamwork, negotiation, listening, detail work, quiet talks with a partner. It is less good for confrontation and rushing decisions.",
+      "en": "Today suits teamwork, negotiation, listening, detail work and quiet talks with a partner. It is less good for confrontation and rushing decisions.",
       "th": "วันนี้เหมาะจะทำงานเป็นทีม เจรจา รับฟัง ทำงานละเอียด หรือนั่งคุยกับคู่ ไม่ค่อยเหมาะกับการปะทะและการรีบตัดสินใจ"
     },
     "note": {
@@ -9433,7 +9433,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "the colour of 2",
+          "en": "the colour of the number 2",
           "th": "สีของเลข 2"
         }
       }
@@ -9444,7 +9444,7 @@ colours:
         "th": "การปะทะและการรีบตัดสินใจ"
       },
       "yes": {
-        "en": "teamwork, negotiation, listening, detail work, quiet talks with a partner",
+        "en": "teamwork, negotiation, listening, detail work and quiet talks with a partner",
         "th": "การทำงานเป็นทีม เจรจา รับฟัง ทำงานละเอียด หรือนั่งคุยกับคู่"
       }
     },
@@ -10232,8 +10232,8 @@ arts:
         "rating": "poor",
         "to": 76,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -10243,8 +10243,8 @@ arts:
         "rating": "poor",
         "to": 156,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -10254,8 +10254,8 @@ arts:
         "rating": "poor",
         "to": 237,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -10265,8 +10265,8 @@ arts:
         "rating": "poor",
         "to": 276,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -11393,8 +11393,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "You were born on a Mars day. Today's planet, Mars, sits in your บริวาร. The colours below are your own ทักษา, with today's กาลกิณี taken out.",
-      "th": "คุณเกิดวันอังคาร ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งบริวารในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว"
+      "en": "You were born on a Tuesday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.",
+      "th": "คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้"
     },
     "lead": {
       "en": "A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
@@ -11421,8 +11421,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "Saturn sits in เดช",
-          "th": "ดาวเสาร์อยู่ตำแหน่งเดช"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -11445,8 +11445,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Jupiter sits in ศรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งศรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -11469,8 +11469,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Sun sits in มนตรี",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งมนตรี"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -11493,8 +11493,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Mercury sits in อายุ",
-          "th": "ดาวพุธอยู่ตำแหน่งอายุ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -11517,8 +11517,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Mars sits in บริวาร",
-          "th": "ดาวอังคารอยู่ตำแหน่งบริวาร"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -11541,8 +11541,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Rahu sits in มูละ",
-          "th": "ดาวราหูอยู่ตำแหน่งมูละ"
+          "en": "the colour of Rahu, your planet for this",
+          "th": "สีของดาวราหู ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -11565,8 +11565,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Venus sits in อุตสาหะ",
-          "th": "ดาวศุกร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -11589,8 +11589,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Moon is the unlucky planet (กาลกิณี) both for you and for today",
-          "th": "ดาวจันทร์ไม่ถูกโฉลกทั้งกับคุณและกับวันนี้ (กาลกิณี)"
+          "en": "yellow is unlucky for you every day, and for everyone today",
+          "th": "สีเหลืองไม่ถูกโฉลกทั้งกับคุณและกับวันนี้"
         }
       }
     ],
@@ -11603,8 +11603,8 @@ colours:
   {
     "art": "bazi",
     "basis": {
-      "en": "Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.",
-      "th": "วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ"
+      "en": "The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today's is one that helps you in your Bazi chart. (Today is 癸亥.)",
+      "th": "ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)"
     },
     "lead": {
       "en": "Today's element is Water, and it works against you. Wear your own lucky colours to balance it, and go easy on the day's colours.",
@@ -11638,8 +11638,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "your most helpful element",
-          "th": "ธาตุที่เป็นคุณที่สุดของคุณ"
+          "en": "the colours of Wood, the element that helps you most",
+          "th": "สีของธาตุไม้ ซึ่งช่วยคุณมากที่สุด"
         }
       },
       {
@@ -11669,8 +11669,8 @@ colours:
           "th": "วันนี้ไม่ควรใช้มาก"
         },
         "why": {
-          "en": "the day’s element, already strong today",
-          "th": "เป็นธาตุของวันนี้ ซึ่งแรงอยู่แล้ว"
+          "en": "the colours of Water, which is already strong today and works against you",
+          "th": "สีของธาตุน้ำ ซึ่งวันนี้แรงอยู่แล้วและไม่เข้ากับคุณ"
         }
       }
     ],
@@ -11683,8 +11683,8 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is Mars (Mangala)'s day. Counted from your lagna, it rules your 5th and 10th houses, so the day is on your side.",
-      "th": "วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 5 และ 10 ของคุณ วันนี้ดาวจึงช่วยคุณ"
+      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side.",
+      "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้เป็นดาวดีของคุณ คุมเรื่องลูกและการเรียน (ภพที่ 5 ของคุณ) วันนี้ดาวจึงช่วยคุณ"
     },
     "lead": {
       "en": "Today's planet, Mars, is on your side. Wear its colour.",
@@ -11710,8 +11710,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "Mars (Mangala), today's planet, rules your 5th and 10th houses",
-          "th": "ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 5 และ 10 ของคุณ"
+          "en": "the colour of Mars (Mangala), today's planet",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้"
         }
       }
     ],
@@ -11727,7 +11727,7 @@ colours:
       "th": "เลขวันส่วนตัวของคุณวันนี้คือ 6 คิดจากวันเกิดของคุณกับวันที่วันนี้"
     },
     "lead": {
-      "en": "Today suits home, family, caring, beauty, fixing relationships, hosting. It is less good for interfering in other people’s business.",
+      "en": "Today suits home, family, caring, beauty, fixing relationships and hosting. It is less good for interfering in other people’s business.",
       "th": "วันนี้เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว ไม่ค่อยเหมาะกับการยุ่งเรื่องของคนอื่น"
     },
     "note": {
@@ -11753,7 +11753,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "the colour of 6",
+          "en": "the colour of the number 6",
           "th": "สีของเลข 6"
         }
       }
@@ -11764,7 +11764,7 @@ colours:
         "th": "การยุ่งเรื่องของคนอื่น"
       },
       "yes": {
-        "en": "home, family, caring, beauty, fixing relationships, hosting",
+        "en": "home, family, caring, beauty, fixing relationships and hosting",
         "th": "การอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว"
       }
     },
@@ -12748,8 +12748,8 @@ arts:
         "rating": "poor",
         "to": 76,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -12759,8 +12759,8 @@ arts:
         "rating": "poor",
         "to": 156,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -12770,8 +12770,8 @@ arts:
         "rating": "poor",
         "to": 237,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -12781,8 +12781,8 @@ arts:
         "rating": "poor",
         "to": 276,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -13909,8 +13909,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "You were born on a Mars day. Today's planet, Mars, sits in your บริวาร. The colours below are your own ทักษา, with today's กาลกิณี taken out.",
-      "th": "คุณเกิดวันอังคาร ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งบริวารในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว"
+      "en": "You were born on a Tuesday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.",
+      "th": "คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้"
     },
     "lead": {
       "en": "A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
@@ -13937,8 +13937,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "Saturn sits in เดช",
-          "th": "ดาวเสาร์อยู่ตำแหน่งเดช"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -13961,8 +13961,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Jupiter sits in ศรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งศรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -13985,8 +13985,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Sun sits in มนตรี",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งมนตรี"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -14009,8 +14009,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Mercury sits in อายุ",
-          "th": "ดาวพุธอยู่ตำแหน่งอายุ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -14033,8 +14033,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Mars sits in บริวาร",
-          "th": "ดาวอังคารอยู่ตำแหน่งบริวาร"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -14057,8 +14057,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Rahu sits in มูละ",
-          "th": "ดาวราหูอยู่ตำแหน่งมูละ"
+          "en": "the colour of Rahu, your planet for this",
+          "th": "สีของดาวราหู ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -14081,8 +14081,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Venus sits in อุตสาหะ",
-          "th": "ดาวศุกร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -14105,8 +14105,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Moon is the unlucky planet (กาลกิณี) both for you and for today",
-          "th": "ดาวจันทร์ไม่ถูกโฉลกทั้งกับคุณและกับวันนี้ (กาลกิณี)"
+          "en": "yellow is unlucky for you every day, and for everyone today",
+          "th": "สีเหลืองไม่ถูกโฉลกทั้งกับคุณและกับวันนี้"
         }
       }
     ],
@@ -14119,8 +14119,8 @@ colours:
   {
     "art": "bazi",
     "basis": {
-      "en": "Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.",
-      "th": "วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ"
+      "en": "The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today's is one that helps you in your Bazi chart. (Today is 癸亥.)",
+      "th": "ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)"
     },
     "lead": {
       "en": "Today's element is Water, and it works against you. Wear your own lucky colours to balance it, and go easy on the day's colours.",
@@ -14154,8 +14154,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "your most helpful element",
-          "th": "ธาตุที่เป็นคุณที่สุดของคุณ"
+          "en": "the colours of Wood, the element that helps you most",
+          "th": "สีของธาตุไม้ ซึ่งช่วยคุณมากที่สุด"
         }
       },
       {
@@ -14185,8 +14185,8 @@ colours:
           "th": "วันนี้ไม่ควรใช้มาก"
         },
         "why": {
-          "en": "the day’s element, already strong today",
-          "th": "เป็นธาตุของวันนี้ ซึ่งแรงอยู่แล้ว"
+          "en": "the colours of Water, which is already strong today and works against you",
+          "th": "สีของธาตุน้ำ ซึ่งวันนี้แรงอยู่แล้วและไม่เข้ากับคุณ"
         }
       }
     ],
@@ -14199,8 +14199,8 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is Mars (Mangala)'s day. Counted from your lagna, it rules your 5th and 10th houses, so the day is on your side.",
-      "th": "วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 5 และ 10 ของคุณ วันนี้ดาวจึงช่วยคุณ"
+      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side.",
+      "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้เป็นดาวดีของคุณ คุมเรื่องลูกและการเรียน (ภพที่ 5 ของคุณ) วันนี้ดาวจึงช่วยคุณ"
     },
     "lead": {
       "en": "Today's planet, Mars, is on your side. Wear its colour.",
@@ -14226,8 +14226,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "Mars (Mangala), today's planet, rules your 5th and 10th houses",
-          "th": "ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 5 และ 10 ของคุณ"
+          "en": "the colour of Mars (Mangala), today's planet",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้"
         }
       }
     ],
@@ -14243,7 +14243,7 @@ colours:
       "th": "เลขวันส่วนตัวของคุณวันนี้คือ 6 คิดจากวันเกิดของคุณกับวันที่วันนี้"
     },
     "lead": {
-      "en": "Today suits home, family, caring, beauty, fixing relationships, hosting. It is less good for interfering in other people’s business.",
+      "en": "Today suits home, family, caring, beauty, fixing relationships and hosting. It is less good for interfering in other people’s business.",
       "th": "วันนี้เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว ไม่ค่อยเหมาะกับการยุ่งเรื่องของคนอื่น"
     },
     "note": {
@@ -14269,7 +14269,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "the colour of 6",
+          "en": "the colour of the number 6",
           "th": "สีของเลข 6"
         }
       }
@@ -14280,7 +14280,7 @@ colours:
         "th": "การยุ่งเรื่องของคนอื่น"
       },
       "yes": {
-        "en": "home, family, caring, beauty, fixing relationships, hosting",
+        "en": "home, family, caring, beauty, fixing relationships and hosting",
         "th": "การอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว"
       }
     },
@@ -15145,8 +15145,8 @@ arts:
         "rating": "poor",
         "to": 393,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -15156,8 +15156,8 @@ arts:
         "rating": "poor",
         "to": 449,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -15167,8 +15167,8 @@ arts:
         "rating": "poor",
         "to": 506,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -15178,8 +15178,8 @@ arts:
         "rating": "poor",
         "to": 563,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -15189,8 +15189,8 @@ arts:
         "rating": "poor",
         "to": 619,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -15200,8 +15200,8 @@ arts:
         "rating": "poor",
         "to": 676,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -15211,8 +15211,8 @@ arts:
         "rating": "poor",
         "to": 696,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -16073,8 +16073,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "You were born on a Mars day. Today's planet, Mars, sits in your บริวาร. The colours below are your own ทักษา, with today's กาลกิณี taken out.",
-      "th": "คุณเกิดวันอังคาร ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งบริวารในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว"
+      "en": "You were born on a Tuesday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.",
+      "th": "คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้"
     },
     "lead": {
       "en": "A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
@@ -16101,8 +16101,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "Saturn sits in เดช",
-          "th": "ดาวเสาร์อยู่ตำแหน่งเดช"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -16125,8 +16125,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Jupiter sits in ศรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งศรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -16149,8 +16149,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Sun sits in มนตรี",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งมนตรี"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -16173,8 +16173,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Mercury sits in อายุ",
-          "th": "ดาวพุธอยู่ตำแหน่งอายุ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -16197,8 +16197,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Mars sits in บริวาร",
-          "th": "ดาวอังคารอยู่ตำแหน่งบริวาร"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -16221,8 +16221,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Rahu sits in มูละ",
-          "th": "ดาวราหูอยู่ตำแหน่งมูละ"
+          "en": "the colour of Rahu, your planet for this",
+          "th": "สีของดาวราหู ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -16245,8 +16245,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Venus sits in อุตสาหะ",
-          "th": "ดาวศุกร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -16269,8 +16269,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Moon is the unlucky planet (กาลกิณี) both for you and for today",
-          "th": "ดาวจันทร์ไม่ถูกโฉลกทั้งกับคุณและกับวันนี้ (กาลกิณี)"
+          "en": "yellow is unlucky for you every day, and for everyone today",
+          "th": "สีเหลืองไม่ถูกโฉลกทั้งกับคุณและกับวันนี้"
         }
       }
     ],
@@ -16283,8 +16283,8 @@ colours:
   {
     "art": "bazi",
     "basis": {
-      "en": "Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.",
-      "th": "วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ"
+      "en": "The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today's is one that helps you in your Bazi chart. (Today is 癸亥.)",
+      "th": "ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)"
     },
     "lead": {
       "en": "Today's element is Water, and it suits you, so the day is on your side. Wear its colours.",
@@ -16318,7 +16318,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "goes with the day and with you",
+          "en": "they suit both the day and you",
           "th": "เข้ากับวันและเข้ากับคุณ"
         }
       }
@@ -16332,8 +16332,8 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is Mars (Mangala)'s day. Counted from your Moon sign (birth time unknown), it rules your 5th and 12th houses, so the day is on your side.",
-      "th": "วันนี้เป็นวันของดาวอังคาร นับจากราศีจันทร์ของคุณ (ไม่รู้เวลาเกิด) ดาวนี้เป็นเจ้าของภพที่ 5 และ 12 ของคุณ วันนี้ดาวจึงช่วยคุณ"
+      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side. Your birth time isn’t known, so this is worked out from your Moon sign.",
+      "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้เป็นดาวดีของคุณ คุมเรื่องลูกและการเรียน (ภพที่ 5 ของคุณ) วันนี้ดาวจึงช่วยคุณ (ไม่รู้เวลาเกิด จึงคิดจากราศีจันทร์ของคุณ)"
     },
     "lead": {
       "en": "Today's planet, Mars, is on your side. Wear its colour.",
@@ -16359,8 +16359,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "Mars (Mangala), today's planet, rules your 5th and 12th houses",
-          "th": "ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 5 และ 12 ของคุณ"
+          "en": "the colour of Mars (Mangala), today's planet",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้"
         }
       }
     ],
@@ -16376,7 +16376,7 @@ colours:
       "th": "เลขวันส่วนตัวของคุณวันนี้คือ 5 คิดจากวันเกิดของคุณกับวันที่วันนี้"
     },
     "lead": {
-      "en": "Today suits travel, change, marketing, meeting new people, trying something new. It is less good for signing long-term commitments on impulse.",
+      "en": "Today suits travel, change, marketing, meeting new people and trying something new. It is less good for signing long-term commitments on impulse.",
       "th": "วันนี้เหมาะจะเดินทาง เปลี่ยนแปลงอะไร ทำการตลาด เจอคนใหม่ หรือลองของใหม่ ไม่ค่อยเหมาะกับการเซ็นสัญญาระยะยาวตามอารมณ์"
     },
     "note": {
@@ -16402,7 +16402,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "the colour of 5",
+          "en": "the colour of the number 5",
           "th": "สีของเลข 5"
         }
       }
@@ -16413,7 +16413,7 @@ colours:
         "th": "การเซ็นสัญญาระยะยาวตามอารมณ์"
       },
       "yes": {
-        "en": "travel, change, marketing, meeting new people, trying something new",
+        "en": "travel, change, marketing, meeting new people and trying something new",
         "th": "การเดินทาง เปลี่ยนแปลงอะไร ทำการตลาด เจอคนใหม่ หรือลองของใหม่"
       }
     },
@@ -17407,8 +17407,8 @@ arts:
         "rating": "poor",
         "to": 393,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -17418,8 +17418,8 @@ arts:
         "rating": "poor",
         "to": 449,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -17429,8 +17429,8 @@ arts:
         "rating": "poor",
         "to": 506,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -17440,8 +17440,8 @@ arts:
         "rating": "poor",
         "to": 563,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -17451,8 +17451,8 @@ arts:
         "rating": "poor",
         "to": 619,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -17462,8 +17462,8 @@ arts:
         "rating": "poor",
         "to": 676,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -17473,8 +17473,8 @@ arts:
         "rating": "poor",
         "to": 696,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -18335,8 +18335,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "You were born on a Mars day. Today's planet, Mars, sits in your บริวาร. The colours below are your own ทักษา, with today's กาลกิณี taken out.",
-      "th": "คุณเกิดวันอังคาร ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งบริวารในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว"
+      "en": "You were born on a Tuesday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.",
+      "th": "คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้"
     },
     "lead": {
       "en": "A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
@@ -18363,8 +18363,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "Saturn sits in เดช",
-          "th": "ดาวเสาร์อยู่ตำแหน่งเดช"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -18387,8 +18387,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Jupiter sits in ศรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งศรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -18411,8 +18411,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Sun sits in มนตรี",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งมนตรี"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -18435,8 +18435,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Mercury sits in อายุ",
-          "th": "ดาวพุธอยู่ตำแหน่งอายุ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -18459,8 +18459,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Mars sits in บริวาร",
-          "th": "ดาวอังคารอยู่ตำแหน่งบริวาร"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -18483,8 +18483,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Rahu sits in มูละ",
-          "th": "ดาวราหูอยู่ตำแหน่งมูละ"
+          "en": "the colour of Rahu, your planet for this",
+          "th": "สีของดาวราหู ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -18507,8 +18507,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Venus sits in อุตสาหะ",
-          "th": "ดาวศุกร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -18531,8 +18531,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Moon is the unlucky planet (กาลกิณี) both for you and for today",
-          "th": "ดาวจันทร์ไม่ถูกโฉลกทั้งกับคุณและกับวันนี้ (กาลกิณี)"
+          "en": "yellow is unlucky for you every day, and for everyone today",
+          "th": "สีเหลืองไม่ถูกโฉลกทั้งกับคุณและกับวันนี้"
         }
       }
     ],
@@ -18545,8 +18545,8 @@ colours:
   {
     "art": "bazi",
     "basis": {
-      "en": "Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.",
-      "th": "วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ"
+      "en": "The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today's is one that helps you in your Bazi chart. (Today is 癸亥.)",
+      "th": "ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)"
     },
     "lead": {
       "en": "Today's element is Water, and it suits you, so the day is on your side. Wear its colours.",
@@ -18580,7 +18580,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "goes with the day and with you",
+          "en": "they suit both the day and you",
           "th": "เข้ากับวันและเข้ากับคุณ"
         }
       }
@@ -18594,8 +18594,8 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is Mars (Mangala)'s day. Counted from your Moon sign (birth time unknown), it rules your 5th and 12th houses, so the day is on your side.",
-      "th": "วันนี้เป็นวันของดาวอังคาร นับจากราศีจันทร์ของคุณ (ไม่รู้เวลาเกิด) ดาวนี้เป็นเจ้าของภพที่ 5 และ 12 ของคุณ วันนี้ดาวจึงช่วยคุณ"
+      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side. Your birth time isn’t known, so this is worked out from your Moon sign.",
+      "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้เป็นดาวดีของคุณ คุมเรื่องลูกและการเรียน (ภพที่ 5 ของคุณ) วันนี้ดาวจึงช่วยคุณ (ไม่รู้เวลาเกิด จึงคิดจากราศีจันทร์ของคุณ)"
     },
     "lead": {
       "en": "Today's planet, Mars, is on your side. Wear its colour.",
@@ -18621,8 +18621,8 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "Mars (Mangala), today's planet, rules your 5th and 12th houses",
-          "th": "ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 5 และ 12 ของคุณ"
+          "en": "the colour of Mars (Mangala), today's planet",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้"
         }
       }
     ],
@@ -18638,7 +18638,7 @@ colours:
       "th": "เลขวันส่วนตัวของคุณวันนี้คือ 5 คิดจากวันเกิดของคุณกับวันที่วันนี้"
     },
     "lead": {
-      "en": "Today suits travel, change, marketing, meeting new people, trying something new. It is less good for signing long-term commitments on impulse.",
+      "en": "Today suits travel, change, marketing, meeting new people and trying something new. It is less good for signing long-term commitments on impulse.",
       "th": "วันนี้เหมาะจะเดินทาง เปลี่ยนแปลงอะไร ทำการตลาด เจอคนใหม่ หรือลองของใหม่ ไม่ค่อยเหมาะกับการเซ็นสัญญาระยะยาวตามอารมณ์"
     },
     "note": {
@@ -18664,7 +18664,7 @@ colours:
           "th": "ควรใส่วันนี้"
         },
         "why": {
-          "en": "the colour of 5",
+          "en": "the colour of the number 5",
           "th": "สีของเลข 5"
         }
       }
@@ -18675,7 +18675,7 @@ colours:
         "th": "การเซ็นสัญญาระยะยาวตามอารมณ์"
       },
       "yes": {
-        "en": "travel, change, marketing, meeting new people, trying something new",
+        "en": "travel, change, marketing, meeting new people and trying something new",
         "th": "การเดินทาง เปลี่ยนแปลงอะไร ทำการตลาด เจอคนใหม่ หรือลองของใหม่"
       }
     },
@@ -19532,8 +19532,8 @@ arts:
         "rating": "poor",
         "to": 393,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -19543,8 +19543,8 @@ arts:
         "rating": "poor",
         "to": 449,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -19554,8 +19554,8 @@ arts:
         "rating": "poor",
         "to": 506,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -19565,8 +19565,8 @@ arts:
         "rating": "poor",
         "to": 563,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -19576,8 +19576,8 @@ arts:
         "rating": "poor",
         "to": 619,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -19587,8 +19587,8 @@ arts:
         "rating": "poor",
         "to": 676,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -19598,8 +19598,8 @@ arts:
         "rating": "poor",
         "to": 696,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -20451,8 +20451,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "Today is ruled by Mars. Counting the ทักษา from it gives the colour for each occasion; this is the chart printed in Thai newspapers.",
-      "th": "วันนี้ดาวอังคารเป็นเจ้าวัน นับทักษาจากดาวนี้ได้สีสำหรับแต่ละเรื่อง แบบเดียวกับตารางสีเสื้อมงคลที่ลงในหนังสือพิมพ์"
+      "en": "Every day of the week has its own planet. Today’s is Mars, and it decides the colour for each matter below. Thai newspapers print the same table.",
+      "th": "แต่ละวันมีดาวประจำวัน วันนี้คือดาวอังคาร สีของแต่ละเรื่องจึงเริ่มนับจากดาวนี้ แบบเดียวกับตารางสีเสื้อมงคลที่ลงในหนังสือพิมพ์"
     },
     "lead": {
       "en": "The colour to wear today for each kind of matter. Pick the row for what matters most to you today, and skip the colour to avoid.",
@@ -20479,8 +20479,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "Saturn sits in เดช",
-          "th": "ดาวเสาร์อยู่ตำแหน่งเดช"
+          "en": "the colour of Saturn, the planet for this today",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -20503,8 +20503,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Jupiter sits in ศรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งศรี"
+          "en": "the colour of Jupiter, the planet for this today",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -20527,8 +20527,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Sun sits in มนตรี",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งมนตรี"
+          "en": "the colour of the Sun, the planet for this today",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -20551,8 +20551,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Mercury sits in อายุ",
-          "th": "ดาวพุธอยู่ตำแหน่งอายุ"
+          "en": "the colour of Mercury, the planet for this today",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -20575,8 +20575,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Mars sits in บริวาร",
-          "th": "ดาวอังคารอยู่ตำแหน่งบริวาร"
+          "en": "the colour of Mars, the planet for this today",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -20599,8 +20599,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Rahu sits in มูละ",
-          "th": "ดาวราหูอยู่ตำแหน่งมูละ"
+          "en": "the colour of Rahu, the planet for this today",
+          "th": "สีของดาวราหู ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -20623,8 +20623,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Venus sits in อุตสาหะ",
-          "th": "ดาวศุกร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Venus, the planet for this today",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -20647,8 +20647,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Moon sits in กาลกิณี",
-          "th": "ดาวจันทร์อยู่ตำแหน่งกาลกิณี"
+          "en": "the colour of the Moon, the unlucky planet today",
+          "th": "สีของดาวจันทร์ ซึ่งไม่ถูกโฉลกกับวันนี้"
         }
       }
     ],
@@ -20661,7 +20661,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Each weekday belongs to a planet; today is Mars (Mangala)’s day.",
+      "en": "Each day of the week belongs to a planet. Today is the day of Mars (Mangala).",
       "th": "แต่ละวันมีดาวประจำวัน วันนี้เป็นวันของดาวอังคาร"
     },
     "rows": [
@@ -20684,8 +20684,8 @@ colours:
           "th": "ควรใส่วันนี้ ใช้ได้ทุกเรื่อง"
         },
         "why": {
-          "en": "Mars (Mangala) rules the day",
-          "th": "ดาวอังคารเป็นเจ้าวัน"
+          "en": "the colour of Mars (Mangala), today's planet",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้"
         }
       }
     ],
@@ -21619,8 +21619,8 @@ arts:
         "rating": "poor",
         "to": 393,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -21630,8 +21630,8 @@ arts:
         "rating": "poor",
         "to": 449,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -21641,8 +21641,8 @@ arts:
         "rating": "poor",
         "to": 506,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -21652,8 +21652,8 @@ arts:
         "rating": "poor",
         "to": 563,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -21663,8 +21663,8 @@ arts:
         "rating": "poor",
         "to": 619,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -21674,8 +21674,8 @@ arts:
         "rating": "poor",
         "to": 676,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -21685,8 +21685,8 @@ arts:
         "rating": "poor",
         "to": 696,
         "use": {
-          "en": "The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.",
-          "th": "ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
+          "en": "The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.",
+          "th": "ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้"
         }
       },
       {
@@ -22538,8 +22538,8 @@ colours:
   {
     "art": "thai",
     "basis": {
-      "en": "Today is ruled by Mars. Counting the ทักษา from it gives the colour for each occasion; this is the chart printed in Thai newspapers.",
-      "th": "วันนี้ดาวอังคารเป็นเจ้าวัน นับทักษาจากดาวนี้ได้สีสำหรับแต่ละเรื่อง แบบเดียวกับตารางสีเสื้อมงคลที่ลงในหนังสือพิมพ์"
+      "en": "Every day of the week has its own planet. Today’s is Mars, and it decides the colour for each matter below. Thai newspapers print the same table.",
+      "th": "แต่ละวันมีดาวประจำวัน วันนี้คือดาวอังคาร สีของแต่ละเรื่องจึงเริ่มนับจากดาวนี้ แบบเดียวกับตารางสีเสื้อมงคลที่ลงในหนังสือพิมพ์"
     },
     "lead": {
       "en": "The colour to wear today for each kind of matter. Pick the row for what matters most to you today, and skip the colour to avoid.",
@@ -22566,8 +22566,8 @@ colours:
         },
         "term": "เดช",
         "why": {
-          "en": "Saturn sits in เดช",
-          "th": "ดาวเสาร์อยู่ตำแหน่งเดช"
+          "en": "the colour of Saturn, the planet for this today",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -22590,8 +22590,8 @@ colours:
         },
         "term": "ศรี",
         "why": {
-          "en": "Jupiter sits in ศรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งศรี"
+          "en": "the colour of Jupiter, the planet for this today",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -22614,8 +22614,8 @@ colours:
         },
         "term": "มนตรี",
         "why": {
-          "en": "Sun sits in มนตรี",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งมนตรี"
+          "en": "the colour of the Sun, the planet for this today",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -22638,8 +22638,8 @@ colours:
         },
         "term": "อายุ",
         "why": {
-          "en": "Mercury sits in อายุ",
-          "th": "ดาวพุธอยู่ตำแหน่งอายุ"
+          "en": "the colour of Mercury, the planet for this today",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -22662,8 +22662,8 @@ colours:
         },
         "term": "บริวาร",
         "why": {
-          "en": "Mars sits in บริวาร",
-          "th": "ดาวอังคารอยู่ตำแหน่งบริวาร"
+          "en": "the colour of Mars, the planet for this today",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -22686,8 +22686,8 @@ colours:
         },
         "term": "มูละ",
         "why": {
-          "en": "Rahu sits in มูละ",
-          "th": "ดาวราหูอยู่ตำแหน่งมูละ"
+          "en": "the colour of Rahu, the planet for this today",
+          "th": "สีของดาวราหู ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -22710,8 +22710,8 @@ colours:
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Venus sits in อุตสาหะ",
-          "th": "ดาวศุกร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Venus, the planet for this today",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้วันนี้"
         }
       },
       {
@@ -22734,8 +22734,8 @@ colours:
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Moon sits in กาลกิณี",
-          "th": "ดาวจันทร์อยู่ตำแหน่งกาลกิณี"
+          "en": "the colour of the Moon, the unlucky planet today",
+          "th": "สีของดาวจันทร์ ซึ่งไม่ถูกโฉลกกับวันนี้"
         }
       }
     ],
@@ -22748,7 +22748,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Each weekday belongs to a planet; today is Mars (Mangala)’s day.",
+      "en": "Each day of the week belongs to a planet. Today is the day of Mars (Mangala).",
       "th": "แต่ละวันมีดาวประจำวัน วันนี้เป็นวันของดาวอังคาร"
     },
     "rows": [
@@ -22771,8 +22771,8 @@ colours:
           "th": "ควรใส่วันนี้ ใช้ได้ทุกเรื่อง"
         },
         "why": {
-          "en": "Mars (Mangala) rules the day",
-          "th": "ดาวอังคารเป็นเจ้าวัน"
+          "en": "the colour of Mars (Mangala), today's planet",
+          "th": "สีของดาวอังคาร ดาวประจำวันนี้"
         }
       }
     ],

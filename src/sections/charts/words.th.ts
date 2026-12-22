@@ -15,7 +15,7 @@ export const TH: ChartsSectionWords = {
   goodDays: 'หาฤกษ์',
   findTheBestDays: 'หาวันและเวลาดี จะย้ายบ้าน เริ่มงาน หรือออกรถ',
   calendar: 'ปฏิทิน',
-  calendarNote: 'ปฏิทินของแต่ละศาสตร์ ดูทีละวัน',
+  calendarNote: 'วันดีและวันที่ต้องระวัง ตามปฏิทินของแต่ละศาสตร์',
   export: 'เอาดวงไปถาม AI',
   exportNote: 'รวมดวงเป็นไฟล์เดียว เอาไปถาม AI ต่อได้',
 }
