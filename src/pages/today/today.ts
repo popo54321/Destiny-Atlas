@@ -82,7 +82,8 @@ export function combinedSlots(arts: ArtDay[], lang: Lang = 'en', opts: HourOptio
     out.push({ from, to, rating, good: [good, good], poor: [poor, poor], label: '', ...(split ? { split } : {}) })
   }
   for (const s of out) {
-    s.label = tallyLabel(s, n, lang)
+    // One art's hours need no count of arts: the art's own words for each hour are in its own list.
+    s.label = n > 1 ? tallyLabel(s, n, lang) : ''
   }
   return out
 }

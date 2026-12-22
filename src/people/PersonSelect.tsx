@@ -1,6 +1,7 @@
 // One picker for saved people: the header's "Reading for", the second person on Compatibility and
 // Export (drop-downs) and the row of people on Birth details (buttons).
 import { type Lang, pick } from '../i18n/lang.ts'
+import { shortDate } from '../i18n/dates.ts'
 import { personLabel, usePeople } from './people.ts'
 import { PEOPLE_WORDS as W } from './words.ts'
 
@@ -45,7 +46,7 @@ export default function PersonSelect({ value, onChange, lang, exclude, showDate,
       {s.people.map((p, i) =>
         p.id === exclude ? null : showDate ? (
           <option key={p.id} value={p.id}>
-            {personLabel(p, i, lang)} · {p.form.date}
+            {personLabel(p, i, lang)} · {shortDate(p.form.date, lang)}
           </option>
         ) : (
           <option key={p.id} value={p.id}>

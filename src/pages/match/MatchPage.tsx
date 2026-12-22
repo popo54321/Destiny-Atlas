@@ -190,14 +190,16 @@ function AnswerCard({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string;
   const ui = pick(W, lang)
   const aw = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
   const first = v.watch[0]
+  /** One art chosen: its own words and score, with no count of arts (ROADMAP J22). */
+  const solo = m.arts.length === 1 ? m.arts[0] : null
   return (
     <div className={`card mt-summary mt-${m.tone}`}>
       <h3>
         {ui.and(a, b)} {one && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
       </h3>
       {one && <p>
-        {tr(OVERALL[m.tone][m.purpose], lang)}{' '}
-        {ui.ofArtsSayGood(m.good, m.arts.length, m.hard ? `, ${m.hard} hard` : '', m.score, m.hard ? ` บอกว่ายาก ${m.hard} ศาสตร์` : '')}
+        {solo ? `${MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[solo.tone][m.purpose]}${lang === 'th' ? '' : '.'} ${ui.oneArtGives(solo.name, solo.score)}` : <>{tr(OVERALL[m.tone][m.purpose], lang)}{' '}
+        {ui.ofArtsSayGood(m.good, m.arts.length, m.hard ? `, ${m.hard} hard` : '', m.score, m.hard ? ` บอกว่ายาก ${m.hard} ศาสตร์` : '')}</>}
       </p>}
       <div className="mt-bars" aria-label={ui.scoreInEachArt}>
         {m.arts.map((x) => (
@@ -234,6 +236,18 @@ function WhyBlock({ m, v, lang, one }: { m: Match; v: Advice; lang: Lang; one: b
           {lang === 'th' ? `ไม่ได้นำมาคิด: ${thaiList(m.skipped.map((s) => `${s.name} (${s.why})`))}` : `Left out: ${m.skipped.map((s) => `${s.name} (${s.why})`).join('; ')}.`}
         </p>
       )}
+    </div>
+  )
+}
+
+/** What is missing, and a button to the birth details. */
+function NeedsDetails({ text, button }: { text: string; button: string }) {
+  return (
+    <div className="card">
+      <p>{text}</p>
+      <a className="btn mt-link" href="#people">
+        {button}
+      </a>
     </div>
   )
 }
@@ -283,7 +297,7 @@ export default function MatchPage() {
         {ui.twoSavedPeopleCompared}
       </p>
       {people.length < 2 || !pa || !pb ? (
-        <p className="card">{ui.compatibilityNeedsTwoPeople}</p>
+        <NeedsDetails text={ui.compatibilityNeedsTwoPeople} button={ui.addAPerson} />
       ) : (
         <>
           <AdjustRow
@@ -313,7 +327,7 @@ export default function MatchPage() {
             </label>
           </AdjustRow>
           {!result ? (
-            <p className="card">{ui.oneOfThesePeople}</p>
+            <NeedsDetails text={ui.oneOfThesePeople} button={ui.toBirthDetails} />
           ) : (
             <>
               {result.m.arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}

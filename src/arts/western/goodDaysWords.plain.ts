@@ -10,6 +10,7 @@ const MOD_WORD = { cardinal: 'good for a quick start', fixed: 'good for what sho
 export const WESTERN_GD_PLAIN_EN: WesternGdWords = {
   ...WESTERN_GD_EN,
   moonMod: (s, mod) => withTerm(`The Moon is in ${s}: ${MOD_WORD[mod]}.`, `${mod} sign`),
+  bodyPart: (signs) => withTerm(WESTERN_GD_EN.bodyPart(signs), 'the Zodiac Man'),
   exaltTaurus: withTerm('The Moon is at its strongest in Taurus: steady and fruitful.', 'exalted'),
   homeCancer: withTerm('The Moon is strong in Cancer, its own sign.', 'domicile'),
   fallScorpio: withTerm('The Moon is weak in Scorpio: feelings run deep and things can turn sour.', 'fall'),

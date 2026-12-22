@@ -81,3 +81,9 @@ details.fs-tech summary { cursor: pointer; color: var(--accent); font-size: 0.85
   .fs-top { gap: 0.8rem; }
   .fs-mansions { columns: 1; }
 }
+.fs-form-tag.past { background: #ece7de; color: #4f4334; }
+.fs-three { margin: 0.6rem 0; padding: 0.6rem 0.8rem 0.6rem 1.8rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card); }
+.fs-three li { margin: 0.25rem 0; }
+.fs-visits { margin: 0.3rem 0 0.8rem; padding-left: 1.1rem; }
+.fs-visits li { margin: 0.35rem 0; overflow-wrap: anywhere; }
+.fs-brings summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; color: var(--accent); }

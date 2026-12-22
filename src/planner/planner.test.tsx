@@ -70,6 +70,13 @@ describe('month plan', () => {
 })
 
 describe('element guide', () => {
+  it('calls an element’s direction one to face only when it is a good direction for the person', () => {
+    const g = elementGuide(po)
+    // Wood is east and south-east, Water north: none is good for Gua 6, so none is one to face.
+    expect(g.helps.map((h) => g.faceToo(h))).toEqual([null, null])
+    // Earth's sides are to be used less, but both are good for this person to face.
+    expect(g.faceToo(g.less[0])!.en).toBe('north-east and south-west')
+  })
   it('gives Po Wood and Water to use, Earth to use less, and the Gua 6 directions', () => {
     const g = elementGuide(po)
     expect(g.dayMaster.element).toBe('Metal')
@@ -150,7 +157,7 @@ describe('Calendar: For you, in plain words', () => {
     localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'x', form: { ...FORM, date: '' }, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'x', meId: 'x' }))
     _resetPeopleCache()
     show(<CalendarPage />, 'en', false)
-    expect(box.textContent).toContain('Enter your birth details on the Birth details tab to see your own month.')
+    expect(box.textContent).toContain('needs your birth details first')
   })
 
   it('fills in every day’s dot once worked out (all traditions together)', async () => {

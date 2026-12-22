@@ -1,9 +1,10 @@
 // The Year ahead page's month and date texts in Thai, the same shape as EN in
-// words.ts. Years stay in the Western count. Each art's terms come from that
+// words.ts. Years are in พ.ศ., as everywhere in the Thai app (src/i18n/dates.ts). Each art's terms come from that
 // art's own Thai word set, so the page reads the same as the art's reading.
 // Each row leads with everyday Thai; the art's terms go in the small grey note.
 import type { YMD } from '../calendar/gooddays/types.ts'
 import type { Aspect } from '../arts/western/western.ts'
+import { MONTHS_TH, monthYear, shortDate } from '../i18n/dates.ts'
 import { thaiList } from '../i18n/thai.ts'
 import { NINESTAR_YA_TH } from '../arts/ninestar/yearAheadWords.th.ts'
 import { NUMEROLOGY_YA_TH } from '../arts/numerology/yearAheadWords.th.ts'
@@ -15,9 +16,7 @@ import { TH as WESTERN_TH } from '../arts/western/words.th.ts'
 import type { YaWords } from './words.types.ts'
 import { BAZI_YA_TH } from '../arts/bazi/yearAheadWords.th.ts'
 
-const MONTHS = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
-const SHORT = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
-const date = (d: YMD) => `${d.day} ${SHORT[d.month - 1]} ${d.year}`
+const date = (d: YMD) => shortDate(d, 'th')
 const list = thaiList
 
 /** A planet or point in the Western chart, with the career point spelt out. */
@@ -28,9 +27,9 @@ const westernHit = (a: Aspect) => {
 }
 
 export const TH: YaWords = {
-  months: MONTHS,
+  months: [...MONTHS_TH],
   date,
-  monthLabel: (y, m) => `${MONTHS[m - 1]} ${y}`,
+  monthLabel: (y, m) => monthYear(y, m, 'th'),
   art: {
     bazi: { name: 'ดวงจีน', how: 'เทียบเดือนจีนแต่ละเดือนกับดวงกำเนิดของคุณ (เสาเดือน 月柱)' },
     vedic: { name: 'ฮินดู', how: 'ดูว่าตอนนี้คุณอยู่ช่วงชีวิตไหนและช่วงย่อยไหน แต่ละช่วงมีดาวดวงหนึ่งคุม (วิมโศตรีทศา)' },
@@ -58,8 +57,8 @@ export const TH: YaWords = {
         : 'มาราวทุก 29 ปี ชีวิตจะขอให้คุณรับผิดชอบแบบผู้ใหญ่ในอีกขั้น อะไรที่ไม่ได้ผลแล้วก็ปล่อยไป',
     returnTerm: (body) => (body === 'Jupiter' ? 'ดาวพฤหัสบดีกลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิด' : 'ดาวเสาร์กลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิด'),
     birthdayTitle: 'วันเกิดของคุณ',
-    birthdayText: 'ปีใหม่ของชีวิตคุณเริ่มขึ้น เป็นวันที่ดีสำหรับตั้งเป้าของปีข้างหน้า',
-    birthdayTerm: 'ดาวอาทิตย์กลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิด',
+    birthdayText: (sun) => `ปีใหม่ของชีวิตคุณเริ่มขึ้น เป็นวันที่ดีสำหรับตั้งเป้าของปีข้างหน้า${sun && !sun.sameDay ? ` ถ้านับตามดวงอาทิตย์ ปีใหม่ของคุณเริ่มวันที่ ${date(sun.on)}` : ''}`,
+    birthdayTerm: (sun) => (sun ? `ดาวอาทิตย์กลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิด วันที่ ${date(sun.on)} เวลา ${sun.time} น. ตามเวลาไทย` : 'ดาวอาทิตย์กลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิดราววันนี้'),
     retroTitle: 'ตรวจข้อความ แผนเดินทาง และสัญญาให้ดีอีกรอบ',
     retroText: (until) => `ไปจนถึง ${date(until)} เรื่องคลาดเคลื่อนและล่าช้าเกิดง่ายกว่าปกติ เหมาะกับการทบทวนและเก็บงานให้จบ`,
     retroTerm: 'ดาวพุธพักร์ (ดูเหมือนเดินถอยหลัง)',

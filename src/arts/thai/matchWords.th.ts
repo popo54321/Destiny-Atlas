@@ -1,4 +1,5 @@
 // Thai astrology's Compatibility words in Thai, normal and plain (see matchWords.ts).
+import { SIGN_TH } from '../../core/text/index.ts'
 import { DAY_PLANET_TH, S } from './thai.ts'
 import type { SignKind, ThaiMatchPlainWords, ThaiMatchWords } from './matchWords.ts'
 
@@ -21,7 +22,7 @@ export const THAI_MATCH_TH: ThaiMatchWords = {
   sameDay: (h) => `${h} เกิดวันเดียวกัน จึงคิดคล้ายกัน`,
   pairLine: (h, th, pair) => `${h} ดาวประจำวันเกิดเป็น${th} ${pair}`,
   taksa: (me, o, place) => `ในทักษาของ ${me} วันเกิดของ ${o} ตกที่${place} (${THAI_MATCH_TH.place[place].en}) ${o} ${THAI_MATCH_TH.place[place].text}`,
-  signHead: (label, a, sa, b, sb) => `${label} ${a} ราศี${S.SIGN_TH[sa]} ${b} ราศี${S.SIGN_TH[sb]}`,
+  signHead: (label, a, sa, b, sb) => `${label} ${a} ราศี${SIGN_TH[sa]} ${b} ราศี${SIGN_TH[sb]}`,
   sign: {
     kum: (h) => `${h} อยู่ราศีเดียวกัน (กุม) มองโลกคล้ายกัน`,
     trikon: (h) => `${h} เป็นตรีโกณกัน (ห่างกันห้าราศี) เข้ากันง่ายที่สุด`,
@@ -65,5 +66,5 @@ export const THAI_MATCH_PLAIN_TH: ThaiMatchPlainWords = {
     next: 'มีอะไรเหมือนกันน้อย',
   },
   signLine: (where, kind) => `${where} ${kind}`,
-  signTerm: (rising, sa, sb, k) => `${rising ? 'ลัคนา' : 'ราศีของดาวจันทร์ (ต้องรู้เวลาเกิดทั้งคู่จึงจะดูลัคนาได้)'} ราศี${S.SIGN_TH[sa]}กับราศี${S.SIGN_TH[sb]} ${SIGN_TERM[k]}`,
+  signTerm: (rising, sa, sb, k) => `${rising ? 'ลัคนา' : 'ราศีของดาวจันทร์ (ต้องรู้เวลาเกิดทั้งคู่จึงจะดูลัคนาได้)'} ราศี${SIGN_TH[sa]}กับราศี${SIGN_TH[sb]} ${SIGN_TERM[k]}`,
 }

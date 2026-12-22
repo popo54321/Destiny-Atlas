@@ -3,7 +3,8 @@
 // is for, what to offer and what people do, and links to Good days. The data is in
 // src/sections/festivals/.
 import { useState } from 'react'
-import { startFilter } from '../../shared/lens/lens.ts'
+import { filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
+import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -123,7 +124,7 @@ export default function FestivalsPage({ go }: TabProps) {
   const today = todayYmd()
   const [year, setYear] = useState(today.year)
   // Starts on the culture chosen in the header (ROADMAP J16).
-  const [culture, setCulture] = useState<Culture | null>(() => startFilter(CULTURES))
+  const [culture, setCulture] = useCultureFilter<Culture>(CULTURES)
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {
     setOpen(id)
@@ -150,10 +151,10 @@ export default function FestivalsPage({ go }: TabProps) {
         </button>
       )}
       {/* The year and the culture sit behind Adjust (ROADMAP J20). */}
-      <AdjustRow className="shelf-adjust" title={w.adjustTitle} summary={[w.shownShort(list.length, year), culture && `${CULTURE_ICON[culture]} ${w.cultures[culture]}`].filter(Boolean).join(' · ')}>
+      <AdjustRow className="shelf-adjust" title={w.adjustTitle} summary={[w.shownShort(list.length, year), filterLabel(culture, w.cultures, lang)].filter(Boolean).join(' · ')}>
         <div className="shelf-filters">
           <YearSwitch year={year} onChange={setYear} />
-          <Pills label={w.culture} options={CULTURES.map((id) => ({ id, label: `${CULTURE_ICON[id]} ${w.cultures[id]}` }))} value={culture} onChange={setCulture} />
+          <Pills label={w.culture} options={[...mineOption(lang), ...CULTURES.map((id) => ({ id, label: `${CULTURE_ICON[id]} ${w.cultures[id]}` }))]} value={culture} onChange={setCulture} />
         </div>
       </AdjustRow>
       <ShelfList pose="greet" total={FESTIVALS.length} shown={list.length} onReset={() => setCulture(null)}>

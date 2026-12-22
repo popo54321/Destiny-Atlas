@@ -1,3 +1,4 @@
+.mg-main p a, .mg-month > p a { color: var(--accent); }
 /* The Calendar's month grid (ROADMAP J19): seven columns on every screen, weeks from Sunday.
    Each day: the date, the traditional date in small type, a dot, a festival label. Fits a
    360 px phone in English and Thai with no sideways scrolling; each day is at least 44 px tall.

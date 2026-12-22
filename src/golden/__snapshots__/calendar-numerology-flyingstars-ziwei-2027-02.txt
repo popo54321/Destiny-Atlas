@@ -4773,7 +4773,7 @@
     "dayBranch": "寅",
     "dayPos": 11,
     "dayStem": "甲",
-    "feel": "neutral",
+    "feel": "good",
     "hua": [
       {
         "hua": "祿",
@@ -4806,12 +4806,12 @@
     },
     "monthPos": 8,
     "reasons": [
-      "the day's 化祿 (gain) on 廉貞 supports the day's palace"
+      "the day's 化祿 (gain) lands on 廉貞 in the day's own palace"
     ],
-    "score": 1,
+    "score": 2,
     "why": [
       {
-        "kind": "lu-near",
+        "kind": "lu-in",
         "star": "廉貞"
       }
     ],
@@ -5128,17 +5128,17 @@
     "monthPos": 10,
     "reasons": [
       "the day's 化祿 (gain) on 太陽 supports the day's palace",
-      "the day's 化忌 (obstacle) on 天同 presses on the day's palace",
+      "the day's 化忌 (obstacle) lands on 天同 in the day's own palace",
       "helpful stars (祿存) sit in the day's palace"
     ],
-    "score": 1,
+    "score": 0,
     "why": [
       {
         "kind": "lu-near",
         "star": "太陽"
       },
       {
-        "kind": "ji-near",
+        "kind": "ji-in",
         "star": "天同"
       },
       {
@@ -5639,9 +5639,17 @@
       "yearStem": "丁"
     },
     "monthPos": 10,
-    "reasons": [],
-    "score": 0,
-    "why": [],
+    "reasons": [
+      "化權 (authority) on 貪狼 sits in the day's palace"
+    ],
+    "score": 1,
+    "why": [
+      {
+        "hua": "權",
+        "kind": "hua-in",
+        "star": "貪狼"
+      }
+    ],
     "yearPos": 7
   },
   {
@@ -5799,13 +5807,13 @@
     },
     "monthPos": 10,
     "reasons": [
-      "the day's 化祿 (gain) on 天梁 supports the day's palace",
+      "the day's 化祿 (gain) lands on 天梁 in the day's own palace",
       "helpful stars (祿存) sit in the day's palace"
     ],
-    "score": 2,
+    "score": 3,
     "why": [
       {
-        "kind": "lu-near",
+        "kind": "lu-in",
         "star": "天梁"
       },
       {
@@ -6160,13 +6168,13 @@
 1: neutral 1: helpful stars (右弼) sit in the day's palace
 2: neutral -1: the day's 化忌 (obstacle) lands on 武曲 in the day's own palace; helpful stars (文曲) sit in the day's palace
 3: neutral 0: 
-4: neutral 1: the day's 化祿 (gain) on 廉貞 supports the day's palace
+4: good 2: the day's 化祿 (gain) lands on 廉貞 in the day's own palace
 5: neutral 1: the day's 化祿 (gain) lands on 天機 in the day's own palace; the day's 化忌 (obstacle) on 太陰 presses on the day's palace
 6: neutral 0: 
 7: neutral 0: 
 8: caution -2: the day's 化忌 (obstacle) lands on 天機 in the day's own palace
 9: neutral 1: the day's 化祿 (gain) on 武曲 supports the day's palace; the day's 化忌 (obstacle) on 文曲 presses on the day's palace; helpful stars (天魁) sit in the day's palace
-10: neutral 1: the day's 化祿 (gain) on 太陽 supports the day's palace; the day's 化忌 (obstacle) on 天同 presses on the day's palace; helpful stars (祿存) sit in the day's palace
+10: neutral 0: the day's 化祿 (gain) on 太陽 supports the day's palace; the day's 化忌 (obstacle) lands on 天同 in the day's own palace; helpful stars (祿存) sit in the day's palace
 11: neutral 0: 
 12: neutral 1: the day's 化祿 (gain) on 天梁 supports the day's palace
 13: neutral 0: the day's 化祿 (gain) on 破軍 supports the day's palace; the day's 化忌 (obstacle) lands on 貪狼 in the day's own palace; helpful stars (文昌) sit in the day's palace
@@ -6175,10 +6183,10 @@
 16: good 3: the day's 化祿 (gain) lands on 天同 in the day's own palace; helpful stars (右弼) sit in the day's palace
 17: neutral 1: helpful stars (文曲) sit in the day's palace
 18: neutral 0: 
-19: neutral 0: 
+19: neutral 1: 化權 (authority) on 貪狼 sits in the day's palace
 20: neutral -1: the day's 化忌 (obstacle) on 天同 presses on the day's palace
 21: neutral 0: the day's 化忌 (obstacle) on 文昌 presses on the day's palace; helpful stars (天魁) sit in the day's palace
-22: good 2: the day's 化祿 (gain) on 天梁 supports the day's palace; helpful stars (祿存) sit in the day's palace
+22: good 3: the day's 化祿 (gain) lands on 天梁 in the day's own palace; helpful stars (祿存) sit in the day's palace
 23: neutral 0: 
 24: neutral -1: the day's 化忌 (obstacle) on 太陽 presses on the day's palace
 25: neutral 1: helpful stars (文昌) sit in the day's palace
@@ -6198,7 +6206,7 @@
     "dayBranch": "亥",
     "dayPos": 8,
     "dayStem": "辛",
-    "feel": "neutral",
+    "feel": "caution",
     "hua": [
       {
         "hua": "祿",
@@ -6233,7 +6241,7 @@
     "reasons": [
       "化忌 also touches your natal 命宮 (Life palace)"
     ],
-    "score": -1,
+    "score": -2,
     "why": [
       {
         "kind": "ji-ming"
@@ -6736,7 +6744,7 @@
       "化忌 also touches your natal 命宮 (Life palace)",
       "helpful stars (右弼) sit in the day's palace"
     ],
-    "score": 0,
+    "score": -1,
     "why": [
       {
         "kind": "ji-ming"
@@ -6759,7 +6767,7 @@
     "dayBranch": "酉",
     "dayPos": 3,
     "dayStem": "辛",
-    "feel": "good",
+    "feel": "neutral",
     "hua": [
       {
         "hua": "祿",
@@ -6798,7 +6806,7 @@
       "化忌 also touches your natal 命宮 (Life palace)",
       "helpful stars (文曲) sit in the day's palace"
     ],
-    "score": 2,
+    "score": 1,
     "why": [
       {
         "kind": "lu-in",
@@ -6994,7 +7002,7 @@
     "dayBranch": "丑",
     "dayPos": 7,
     "dayStem": "乙",
-    "feel": "neutral",
+    "feel": "caution",
     "hua": [
       {
         "hua": "祿",
@@ -7028,17 +7036,17 @@
     "monthPos": 10,
     "reasons": [
       "the day's 化祿 (gain) on 天機 supports the day's palace",
-      "the day's 化忌 (obstacle) on 太陰 presses on the day's palace",
+      "the day's 化忌 (obstacle) lands on 太陰 in the day's own palace",
       "harsh stars (擎羊) sit in the day's palace"
     ],
-    "score": -1,
+    "score": -2,
     "why": [
       {
         "kind": "lu-near",
         "star": "天機"
       },
       {
-        "kind": "ji-near",
+        "kind": "ji-in",
         "star": "太陰"
       },
       {
@@ -7146,7 +7154,8 @@
     "monthPos": 10,
     "reasons": [
       "the day's 化祿 (gain) on 太陰 supports the day's palace",
-      "the day's 化忌 (obstacle) on 巨門 presses on the day's palace",
+      "化科 (recognition) on 天機 sits in the day's palace",
+      "the day's 化忌 (obstacle) lands on 巨門 in the day's own palace",
       "helpful stars (天鉞) sit in the day's palace",
       "harsh stars (鈴星) sit in the day's palace"
     ],
@@ -7157,7 +7166,12 @@
         "star": "太陰"
       },
       {
-        "kind": "ji-near",
+        "hua": "科",
+        "kind": "hua-in",
+        "star": "天機"
+      },
+      {
+        "kind": "ji-in",
         "star": "巨門"
       },
       {
@@ -7335,7 +7349,7 @@
       "化忌 also touches your natal 命宮 (Life palace)",
       "helpful stars (左輔) sit in the day's palace"
     ],
-    "score": 1,
+    "score": 0,
     "why": [
       {
         "hua": "權",
@@ -7399,7 +7413,7 @@
       "化權 (authority) on 太陽 sits in the day's palace",
       "化忌 also touches your natal 命宮 (Life palace)"
     ],
-    "score": 0,
+    "score": -1,
     "why": [
       {
         "hua": "權",
@@ -7737,14 +7751,14 @@
     },
     "monthPos": 10,
     "reasons": [
-      "the day's 化祿 (gain) on 太陰 supports the day's palace",
+      "the day's 化祿 (gain) lands on 太陰 in the day's own palace",
       "the day's 化忌 (obstacle) on 巨門 presses on the day's palace",
       "harsh stars (擎羊) sit in the day's palace"
     ],
-    "score": -1,
+    "score": 0,
     "why": [
       {
-        "kind": "lu-near",
+        "kind": "lu-in",
         "star": "太陰"
       },
       {
@@ -7815,7 +7829,7 @@
   }
 ]
 
-1: neutral -1: 化忌 also touches your natal 命宮 (Life palace)
+1: caution -2: 化忌 also touches your natal 命宮 (Life palace)
 2: neutral 1: the day's 化祿 (gain) on 天梁 supports the day's palace; helpful stars (天鉞) sit in the day's palace; harsh stars (鈴星) sit in the day's palace
 3: neutral 1: the day's 化祿 (gain) lands on 破軍 in the day's own palace; the day's 化忌 (obstacle) on 貪狼 presses on the day's palace
 4: neutral 1: helpful stars (文昌 天魁) sit in the day's palace
@@ -7824,24 +7838,24 @@
 7: neutral 1: 化權 (authority) on 天同 sits in the day's palace; the day's 化忌 (obstacle) on 巨門 presses on the day's palace; helpful stars (文昌 天魁) sit in the day's palace
 8: neutral 1: helpful stars (左輔) sit in the day's palace
 9: neutral 0: 
-10: neutral 0: 化忌 also touches your natal 命宮 (Life palace); helpful stars (右弼) sit in the day's palace
-11: good 2: the day's 化祿 (gain) lands on 巨門 in the day's own palace; 化科 (recognition) on 文曲 sits in the day's palace; the day's 化忌 (obstacle) on 文昌 presses on the day's palace; 化忌 also touches your natal 命宮 (Life palace); helpful stars (文曲) sit in the day's palace
+10: neutral -1: 化忌 also touches your natal 命宮 (Life palace); helpful stars (右弼) sit in the day's palace
+11: neutral 1: the day's 化祿 (gain) lands on 巨門 in the day's own palace; 化科 (recognition) on 文曲 sits in the day's palace; the day's 化忌 (obstacle) on 文昌 presses on the day's palace; 化忌 also touches your natal 命宮 (Life palace); helpful stars (文曲) sit in the day's palace
 12: neutral 0: 化權 (authority) on 紫微 sits in the day's palace; the day's 化忌 (obstacle) on 武曲 presses on the day's palace
 13: neutral 0: 
 14: neutral 1: helpful stars (祿存) sit in the day's palace
-15: neutral -1: the day's 化祿 (gain) on 天機 supports the day's palace; the day's 化忌 (obstacle) on 太陰 presses on the day's palace; harsh stars (擎羊) sit in the day's palace
+15: caution -2: the day's 化祿 (gain) on 天機 supports the day's palace; the day's 化忌 (obstacle) lands on 太陰 in the day's own palace; harsh stars (擎羊) sit in the day's palace
 16: caution -2: the day's 化忌 (obstacle) lands on 廉貞 in the day's own palace
-17: neutral 0: the day's 化祿 (gain) on 太陰 supports the day's palace; the day's 化忌 (obstacle) on 巨門 presses on the day's palace; helpful stars (天鉞) sit in the day's palace; harsh stars (鈴星) sit in the day's palace
+17: neutral 0: the day's 化祿 (gain) on 太陰 supports the day's palace; 化科 (recognition) on 天機 sits in the day's palace; the day's 化忌 (obstacle) lands on 巨門 in the day's own palace; helpful stars (天鉞) sit in the day's palace; harsh stars (鈴星) sit in the day's palace
 18: neutral 1: the day's 化祿 (gain) on 貪狼 supports the day's palace
 19: neutral 0: the day's 化忌 (obstacle) on 文曲 presses on the day's palace; helpful stars (文昌 天魁) sit in the day's palace
-20: neutral 1: 化權 (authority) on 武曲 sits in the day's palace; 化忌 also touches your natal 命宮 (Life palace); helpful stars (左輔) sit in the day's palace
-21: neutral 0: 化權 (authority) on 太陽 sits in the day's palace; 化忌 also touches your natal 命宮 (Life palace)
+20: neutral 0: 化權 (authority) on 武曲 sits in the day's palace; 化忌 also touches your natal 命宮 (Life palace); helpful stars (左輔) sit in the day's palace
+21: neutral -1: 化權 (authority) on 太陽 sits in the day's palace; 化忌 also touches your natal 命宮 (Life palace)
 22: neutral 1: helpful stars (右弼) sit in the day's palace
 23: good 2: 化權 (authority) on 巨門 sits in the day's palace; helpful stars (文曲) sit in the day's palace
 24: neutral 1: the day's 化祿 (gain) on 廉貞 supports the day's palace
 25: neutral 0: 化權 (authority) on 天梁 sits in the day's palace; the day's 化忌 (obstacle) on 太陰 presses on the day's palace
 26: neutral 1: helpful stars (祿存) sit in the day's palace
-27: neutral -1: the day's 化祿 (gain) on 太陰 supports the day's palace; the day's 化忌 (obstacle) on 巨門 presses on the day's palace; harsh stars (擎羊) sit in the day's palace
+27: neutral 0: the day's 化祿 (gain) lands on 太陰 in the day's own palace; the day's 化忌 (obstacle) on 巨門 presses on the day's palace; harsh stars (擎羊) sit in the day's palace
 28: neutral 1: the day's 化祿 (gain) on 貪狼 supports the day's palace
 
 ==================== Zi Wei: Tokyo 2000, no time ====================

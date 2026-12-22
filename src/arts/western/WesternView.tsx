@@ -1,10 +1,10 @@
 import { useMemo, useState } from 'react'
 import { KEYS, read, write } from '../../core/store/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import { POINT_GLYPH, SIGN_GLYPH, type HouseSystem } from '../../astro/ephemeris.ts'
+import { POINT_GLYPH, SIGN_GLYPH, type HouseSystem, type Sign } from '../../astro/ephemeris.ts'
 import { westernText } from './text.ts'
 import ReadingView from '../../reading/ReadingView.tsx'
-import { westernChart } from './western.ts'
+import { westernChart, type WesternChart } from './western.ts'
 import { westernReading } from './reading.ts'
 import Wheel from './Wheel.tsx'
 import CopyText from '../../systems/CopyText.tsx'
@@ -96,7 +96,13 @@ export default function WesternView({ chart: base, name }: { chart: ChartResult;
                   ) : null}
                 </td>
                 <td data-label={v.col.sign[0]}>
-                  {SIGN_GLYPH[p.sign]} {w.sign[p.sign]} <Note>{p.degree}°{pad2(p.minute)}′</Note>
+                  {p.key === 'Moon' && chart.moonRange ? (
+                    <MoonSpan range={chart.moonRange} names={w.sign} />
+                  ) : (
+                    <>
+                      {SIGN_GLYPH[p.sign]} {w.sign[p.sign]} <Note>{p.degree}°{pad2(p.minute)}′</Note>
+                    </>
+                  )}
                 </td>
                 <td data-label={v.col.house[0]}>{p.house ? <>{v.area[p.house - 1]} <Note>{v.houseTerm(p.house)}</Note></> : '–'}</td>
                 <td className="small" data-label={v.col.strength[0]}>
@@ -115,6 +121,20 @@ export default function WesternView({ chart: base, name }: { chart: ChartResult;
       </section>
       <ReadingView reading={shown} title={pickWords(W).yourReading} />
       <CopyText text={westernText(chart, name)} />
+    </>
+  )
+}
+
+/** Where the Moon stood through a birth day with no known time: one sign or two, and the degrees it covered. */
+function MoonSpan({ range: { from, to }, names }: { range: NonNullable<WesternChart['moonRange']>; names: Record<Sign, string> }) {
+  const one = from.sign === to.sign
+  return (
+    <>
+      {SIGN_GLYPH[from.sign]} {names[from.sign]}
+      {one ? null : ` → ${SIGN_GLYPH[to.sign]} ${names[to.sign]}`}{' '}
+      <Note>
+        {from.degree}°–{to.degree}°
+      </Note>
     </>
   )
 }

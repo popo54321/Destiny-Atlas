@@ -3,18 +3,24 @@
 import type { ChartResult } from '../chart/engine/chart.ts'
 import { gdPerson, type GdPerson } from '../calendar/gooddays/person.ts'
 import { ARTS, ORDER } from '../arts/registry.ts'
+import type { ArtId } from '../arts/ids.ts'
 import type { ArtLuck } from './lucky.ts'
 
-export function personLuck(chart: ChartResult): ArtLuck[] {
+/** The arts that give lucky colours or numbers, out of a list (the choice of what to see, ROADMAP J22). */
+export const luckyArts = (arts: readonly ArtId[]): ArtId[] => ORDER.lucky.filter((id) => arts.includes(id))
+
+/** The person's lifelong colours and numbers, from the arts given (all of them by default). */
+export function personLuck(chart: ChartResult, arts: readonly ArtId[] = ORDER.lucky): ArtLuck[] {
   const p = gdPerson(chart)
-  return ORDER.lucky.map((id) => ARTS[id].lucky?.person?.(p) ?? null).filter((x): x is ArtLuck => !!x)
+  return luckyArts(arts).map((id) => ARTS[id].lucky?.person?.(p) ?? null).filter((x): x is ArtLuck => !!x)
 }
 
 /**
  * Today’s colours. With a person, every art is counted for them: their own ทักษา against today’s
  * planet, today’s Chinese element against their chart, today’s Hindu planet against their houses,
  * and their personal day number. With no one chosen, the general colours of the day are shown.
+ * Only the arts given are read (all of them by default).
  */
-export function dayLuck(date: { year: number; month: number; day: number }, weekday: number, person: GdPerson | null): ArtLuck[] {
-  return ORDER.lucky.map((id) => ARTS[id].lucky?.day?.(date, weekday, person) ?? null).filter((x): x is ArtLuck => !!x)
+export function dayLuck(date: { year: number; month: number; day: number }, weekday: number, person: GdPerson | null, arts: readonly ArtId[] = ORDER.lucky): ArtLuck[] {
+  return luckyArts(arts).map((id) => ARTS[id].lucky?.day?.(date, weekday, person) ?? null).filter((x): x is ArtLuck => !!x)
 }

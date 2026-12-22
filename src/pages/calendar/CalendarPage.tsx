@@ -132,7 +132,7 @@ export default function CalendarPage() {
 /**
  * Every tradition's combined result for each day the page shows: the two-colour corner on the art
  * calendars (days the traditions disagree on) and the dots on the month grid (ROADMAP J19). Each day
- * is read as the "Your day" panel reads it (the Today tab's purpose, place and hours), for the person
+ * is read as the "Your day" panel reads it (the Today page's purpose, place and hours), for the person
  * in the header, with the arts given, a few days at a time after the calendar is drawn, so the month
  * shows at once and the results follow. A split the user's own tradition settles gets no corner.
  */
@@ -186,7 +186,7 @@ function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
   return { head, mark }
 }
 
-/** The tapped day's reading, the same one the Today tab gives for today, with a way to close it. */
+/** The tapped day's reading, the same one the Today page gives for today, with a way to close it. */
 function DayPanel({ iso, open, setOpen, lang }: { iso: string; open: boolean; setOpen: (open: boolean) => void; lang: Lang }) {
   const when = longDate(iso, lang)
   if (!open)
@@ -210,8 +210,8 @@ function DayPanel({ iso, open, setOpen, lang }: { iso: string; open: boolean; se
       <p className="small muted">
         {tr(
           {
-            en: 'The same reading the Today tab gives, worked out for this day: how good the day is, the good and poor hours in every art, and the lucky colours and numbers.',
-            th: 'อ่านแบบเดียวกับแท็บวันนี้ แต่คิดให้วันที่เลือก ว่าวันนั้นดีแค่ไหน ช่วงเวลาไหนดีหรือไม่ดีในแต่ละศาสตร์ และสีกับเลขมงคลของวันนั้น',
+            en: 'The same reading the Today page gives, worked out for this day: how good the day is, the good and poor hours in every art, and the lucky colours and numbers.',
+            th: 'อ่านแบบเดียวกับหน้าวันนี้ แต่คิดให้วันที่เลือก ว่าวันนั้นดีแค่ไหน ช่วงเวลาไหนดีหรือไม่ดีในแต่ละศาสตร์ และสีกับเลขมงคลของวันนั้น',
           },
           lang,
         )}

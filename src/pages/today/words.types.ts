@@ -17,7 +17,8 @@ export interface TodayPageWords {
   in: (hm: string | number, name: string | number, placeName: string | number) => string
   timesAreFor: (name: string | number, placeName: string | number) => string
   for: (name: string | number) => string
-  aGeneralReadingEnter: string
+  aGeneralReading: string
+  addBirthDetails: string
   noArtIsChosen: string
   theWholeDayOnly: (x: string | number, x2: string | number, x3: string | number, thaiList: string | number) => string
   eachArtThroughDay: string
@@ -41,6 +42,8 @@ export interface TodayPageWords {
   noOneChosenToday: string
   noOneChosenDay: string
   yourLifelongLuckyColours: string
+  /** The chosen arts give no lucky colours: their names, and whether it is one art. */
+  noLuckyColours: (arts: string, one: boolean) => string
   good: string
   fair: string
   poor: string
@@ -67,4 +70,10 @@ export interface TodayPageWords {
   /** The answer card's title when several arts each answer on their own. */
   eachArtSaysToday: string
   eachArtSaysDay: string
+  /** Home: several arts, each with its own answer. */
+  artsDiffer: string
+  /** "Each art through the day" when only one art is read. */
+  theDayHourByHour: string
+  /** The button to Good days, for the same purpose. */
+  findABetterDay: string
 }

@@ -12,6 +12,27 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'One answer everywhere, and good days you can rely on',
+      notes: [
+        'Home, Today, Year ahead and Compatibility now give the same answer when you choose one tradition. What to see has a new choice: Thai and Chinese together.',
+        'Good days: the best time, the table of hours and the advice beside each hour always agree. Some days that looked good but break an old rule are now marked to avoid.',
+        'Feng shui reads an older home by the 20 years we are in now, and starts with where to sleep, where to work and which part to leave alone this year.',
+        'Many smaller fixes: the Thai rising sign for people born abroad, Korean and Chinese lucky elements, Hindu colours, and more.',
+      ],
+    },
+    th: {
+      title: 'ดูหน้าไหนก็ได้คำตอบเดียวกัน และหาฤกษ์แล้วข้อมูลไม่ขัดกัน',
+      notes: [
+        'เลือกดูศาสตร์เดียว แล้วหน้าแรก วันนี้ ปีข้างหน้า และสมพงษ์จะให้คำตอบตรงกัน และเลือกดูแบบไทยรวมกับจีนได้แล้ว',
+        'หาฤกษ์: เวลาที่ดีที่สุด ตารางเวลา และคำแนะนำของแต่ละช่วงตรงกันเสมอ บางวันที่เคยขึ้นว่าดีแต่ผิดหลักของตำรา ตอนนี้ขึ้นว่าควรเลี่ยง',
+        'ฮวงจุ้ย: บ้านเก่าอ่านตามยุค 20 ปีที่เราอยู่ตอนนี้ และบอกก่อนเลยว่าควรนอนตรงไหน ทำงานตรงไหน และปีนี้ไม่ควรยุ่งกับมุมไหน',
+        'แก้จุดเล็กๆ อีกหลายจุด เช่น ลัคนาของคนที่เกิดต่างประเทศ ธาตุที่ถูกกับดวงแบบเกาหลีและจีน และสีมงคลแบบอินเดีย',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Clash year, your birthday, and 72 more dreams',
       notes: [
         'New: Clash year (ปีชง) tells you if your animal clashes with 2027 or any other year, on the Thai and the Chinese list, and what people do about it.',

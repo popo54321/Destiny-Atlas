@@ -6,9 +6,10 @@ import {
   BRANCHES,
   FLIGHT,
   GOOD_MANSIONS,
+  isPastFormation,
   monthOverlay,
   timely,
-  periodStart,
+  periodAt,
   ROWS,
   yearOverlay,
   type KuaProfile,
@@ -17,8 +18,9 @@ import {
   type Palace,
   type Star,
 } from './flyingstars.ts'
-import { homeChart, houseFit, readSectors, visitNote, type Home, type Sector } from './home.ts'
+import { chartYears, homeAdvice, homeChart, houseFit, layoutMood, mainFormations, readSectors, touchyMoney, visitNote, yearNoBuilding, type Home, type Sector } from './home.ts'
 import { KUA_TEXT, MANSION_TEXT, FORMATION_TEXT, PALACE_EN, STAR_FS } from './texts.ts'
+import type { VisitSummary } from './words.types.ts'
 import { FLYINGSTARS_WORDS, deg, type FlyingStarsWords, type GoodFor } from './words.ts'
 
 const starName = (s: Star) => `${s} ${STAR_FS[s].zh.slice(0, 2)}`
@@ -71,10 +73,10 @@ function sectorLine(s: Sector, w: FlyingStarsWords): string {
   })
 }
 
-function overlayLines(c: NatalChart, o: Overlay, w: FlyingStarsWords, lang: Lang): string[] {
+function overlayLines(c: NatalChart, o: Overlay, now: Star, w: FlyingStarsWords, lang: Lang): string[] {
   return FLIGHT.filter((p) => p !== 'C').map((p) => {
     const v = o.board[p]
-    return w.overlayLine(p, starName(v), visitNote(c, p, v, o.afflictions, o.solarMonth ? 'month' : 'year', lang))
+    return w.overlayLine(p, starName(v), visitNote(c, p, v, now, o.afflictions, o.solarMonth ? 'month' : 'year', lang))
   })
 }
 
@@ -95,37 +97,57 @@ function sectorsPlain(sectors: Sector[], w: FlyingStarsWords): string[] {
   return w.sectorsPlain({ b1: b1.palace, b2: b2.palace, use: goodFor(b1), weakest: x.palace, weak: x.tone === 'challenging', heavy })
 }
 
-function yearPlain(c: NatalChart, o: Overlay, year: number, w: FlyingStarsWords): string[] {
-  const a = o.afflictions
-  const avoid = uniq([a.sanSha.palace, a.breaker.palace]).filter((p) => p !== a.five)
-  const lift = FLIGHT.filter((p) => p !== 'C' && o.board[p] === c.period)
-  return w.yearPlain({ year, five: a.five, two: a.two, avoid, taiSui: a.taiSui.palace, sanSha: a.sanSha.palace, lift })
+/** Where a year's or month's star sits, unless it is in the middle. */
+const outerAt = (o: Overlay, s: Star) => FLIGHT.find((p) => p !== 'C' && o.board[p] === s)
+const liftOf = (o: Overlay, now: Star) => FLIGHT.filter((p) => p !== 'C' && now !== 2 && now !== 5 && o.board[p] === now)
+
+/** The visitors the plain lines about 5, 2 and the ruling star leave out, so all nine are said. */
+function visitSummary(o: Overlay, now: Star): VisitSummary {
+  const uses = { 1: 'one', 4: 'four', 6: 'six', 8: 'eight', 9: 'nine' } as const
+  const good = ([1, 4, 6, 8, 9] as const).filter((s) => s !== now).flatMap((s) => {
+    const p = outerAt(o, s)
+    return p ? [{ p, use: uses[s] }] : []
+  })
+  return { good, quarrel: now === 3 ? undefined : outerAt(o, 3), loss: now === 7 ? undefined : outerAt(o, 7) }
 }
 
-function monthPlain(mo: Overlay, yo: Overlay, start: number, w: FlyingStarsWords): string[] {
+function yearPlain(o: Overlay, now: Star, year: number, w: FlyingStarsWords): string[] {
+  const a = o.afflictions
+  return w.yearPlain({ year, five: a.five, two: a.two, avoid: yearNoBuilding(a), taiSui: a.taiSui.palace, sanSha: a.sanSha.palace, lift: liftOf(o, now), visits: visitSummary(o, now) })
+}
+
+function monthPlain(mo: Overlay, yo: Overlay, now: Star, start: number, w: FlyingStarsWords): string[] {
   const touchy = [yo.afflictions.five, yo.afflictions.two]
   const overlap = uniq([mo.afflictions.five, mo.afflictions.two]).filter((p) => touchy.includes(p))
-  return w.monthPlain({ start, five: mo.afflictions.five, two: mo.afflictions.two, overlap })
+  return w.monthPlain({ start, five: mo.afflictions.five, two: mo.afflictions.two, overlap, lift: liftOf(mo, now), visits: visitSummary(mo, now) })
 }
 
 function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): ReadingSection[] {
   const w = pick(FLYINGSTARS_WORDS, lang)
   const c = homeChart(h)
-  const sectors = readSectors(c, lang)
+  const running = periodAt(today)
+  const sectors = readSectors(c, running, lang)
   const id = `home-${h.id}`
   const out: ReadingSection[] = []
-  const forms = c.formations.map((f) => w.formation[f])
-  const start = periodStart(c.period, h.year ?? today.getFullYear())
+  const years = chartYears(c, running, h.year ?? today.getFullYear())
+  const start = years.from
+  const pastOf = (f: (typeof c.formations)[number]) => (isPastFormation(f, c.period, running) ? { period: c.period, from: years.from, to: years.to } : null)
+  const now = solarYearMonth(today.getTime())
+  const yo = yearOverlay(now.year)
+  const advice = homeAdvice(sectors, k, yo.afflictions, running)
+  const three = [w.now.sleep(advice), w.now.work(advice), w.now.leave(advice, now.year)]
+  out.push({ id: `${id}-now`, title: w.now.title(h.name), native: `${running}運`, paragraphs: [...three, w.now.note], plainTitle: w.now.title(h.name), plain: three })
   const overview: string[] = [w.natal.facing({ name: h.name, c, start }), w.natal.method(c), ...(c.voidLine ? [w.natal.voidLine(c)] : []), w.natal.forms(c.formations)]
-  const natalTone: ReadingSection['tone'] = forms.some((f) => f.good === false) ? 'challenging' : forms.some((f) => f.good) ? 'favourable' : 'mixed'
+  const mood = layoutMood(c, running)
+  const natalTone: ReadingSection['tone'] = mood === 'challenging' || mood === 'favourable' ? mood : 'mixed'
   out.push({
     id,
     title: w.natal.title(h.name),
     native: `${c.sitting.zh}山${c.facing.zh}向 · ${c.period}運`,
-    paragraphs: [...overview, ...c.formations.map((f) => w.natal.formLine(f))],
+    paragraphs: [...overview, ...c.formations.map((f) => w.natal.formLine(f, pastOf(f)))],
     tone: natalTone,
     plainTitle: w.natal.plainTitle(h.name),
-    plain: [w.natal.plain({ name: h.name, facing: c.facing.palace, voidLine: !!c.voidLine, tone: natalTone }), ...c.formations.slice(0, 2).map((f) => w.plainFormation[f])],
+    plain: [w.natal.plain({ name: h.name, facing: c.facing.palace, voidLine: !!c.voidLine, mood }), ...mainFormations(c, running).map((f) => (pastOf(f) ? w.pastFormation(f, years.from, years.to) : w.plainFormation[f]))],
   })
 
   out.push({
@@ -142,29 +164,31 @@ function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): R
   const best = [...outer].sort((a, b) => b.score - a.score)
   const money = outer.filter((s) => s.facingState === 'prosperous').map((s) => s.palace)
   const people = outer.filter((s) => s.mountainState === 'prosperous').map((s) => s.palace)
-  const worst = outer.filter((s) => s.mountain === 5 || s.facing === 5).map((s) => s.palace)
   const fit = houseFit(k, c)
   const mine = (s: Sector) => GOOD_MANSIONS.some((m) => k.dirs[m] === s.palace)
   const bed = outer.filter((s) => (s.mountainState === 'prosperous' || s.mountainState === 'growing') && mine(s)).map((s) => s.palace)
   const desk = outer.filter((s) => (s.facingState === 'prosperous' || s.facingState === 'growing') && mine(s)).map((s) => s.palace)
+  // One sentence for a part that is both good for money and touchy, never "busy" and "quiet" both.
+  const touchy = outer.filter((s) => touchyMoney(s) && (money.includes(s.palace) || desk.includes(s.palace))).map((s) => s.palace)
+  const quiet = outer.filter((s) => (s.mountain === 5 || s.facing === 5) && !touchy.includes(s.palace)).map((s) => s.palace)
+  const busy = money.filter((p) => !touchy.includes(p))
   out.push({
     id: `${id}-layout`,
     title: w.layout.title(h.name),
     native: '佈局',
     paragraphs: [
-      w.layout.money(c.period, money),
-      w.layout.people(c.period, people),
-      w.layout.quiet(worst),
+      w.layout.money(running, money),
+      w.layout.people(running, people),
+      ...(touchy.length ? [w.layout.touchy(touchy)] : []),
+      ...(quiet.length || !touchy.length ? [w.layout.quiet(quiet)] : []),
       w.layout.overall(best.slice(0, 3).map((s) => s.palace), best.slice(-2).map((s) => s.palace)),
       w.layout.house({ sitting: c.sitting.palace, houseGroup: fit.houseGroup, houseGua: fit.houseGua, group: k.group, fits: fit.fits, back: fit.sittingMansion, front: fit.facingMansion }),
       w.layout.both(bed, desk),
     ],
     plainTitle: w.layout.plainTitle(h.name),
-    plain: w.layout.plain({ money, desk, people, bed, quiet: worst, fits: fit.fits }),
+    plain: w.layout.plain({ money: busy, desk, people, bed, quiet, touchy, fits: fit.fits }),
   })
 
-  const now = solarYearMonth(today.getTime())
-  const yo = yearOverlay(now.year)
   const mo = monthOverlay(now.year, now.month)
   const ny = yearOverlay(now.year + 1)
   out.push({
@@ -173,30 +197,31 @@ function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): R
     native: `${now.year} 流年`,
     tone: 'mixed',
     paragraphs: [afflictionLine(yo, 'year', w), w.year.intro],
-    bullets: overlayLines(c, yo, w, lang),
+    bullets: overlayLines(c, yo, running, w, lang),
     plainTitle: w.year.plainTitle(h.name),
-    plain: yearPlain(c, yo, now.year, w),
+    plain: yearPlain(yo, running, now.year, w),
   })
   out.push({
     id: `${id}-month`,
     title: w.month.title(h.name, now.month - 1),
     native: w.month.native(mo.afflictions.branch),
     paragraphs: [afflictionLine(mo, 'month', w), w.month.intro],
-    bullets: overlayLines(c, mo, w, lang),
+    bullets: overlayLines(c, mo, running, w, lang),
     plainTitle: w.month.plainTitle(h.name),
-    plain: monthPlain(mo, yo, now.month - 1, w),
+    plain: monthPlain(mo, yo, running, now.month - 1, w),
   })
   const n = ny.afflictions
+  const nextAvoid = yearNoBuilding(n).filter((p) => p !== n.two)
   out.push({
     id: `${id}-next`,
     title: w.next.title(h.name, now.year + 1),
     native: `${now.year + 1} 流年`,
     paragraphs: [
       afflictionLine(ny, 'year', w),
-      w.next.p({ five: n.five, two: n.two, m5: c.mountainStars[n.five], f5: c.facingStars[n.five], m2: c.mountainStars[n.two], f2: c.facingStars[n.two], sanSha: n.sanSha.palace }),
+      w.next.p({ five: n.five, two: n.two, m5: c.mountainStars[n.five], f5: c.facingStars[n.five], m2: c.mountainStars[n.two], f2: c.facingStars[n.two], avoid: nextAvoid }),
     ],
     plainTitle: w.next.plainTitle(h.name),
-    plain: w.next.plain({ year: now.year + 1, five: n.five, two: n.two, sanSha: n.sanSha.palace, sanShaCovered: [n.five, n.two].includes(n.sanSha.palace) }),
+    plain: w.next.plain({ year: now.year + 1, five: n.five, two: n.two, avoid: nextAvoid }),
   })
   return out
 }
@@ -227,7 +252,7 @@ export function flyingStarsReading({ kua, homes, today = new Date() }: FlyingSta
   })
   const head = [w.headKua({ kua: kua.kua, group: kua.group, best: kua.dirs.shengQi }), ...homes.map((h) => w.headHome({ name: h.name, c: homeChart(h) }))]
   const firstHome = homes[0]
-  const bestSpot = firstHome ? readSectors(homeChart(firstHome)).filter((s) => s.palace !== 'C').sort((a, b) => b.score - a.score)[0] : undefined
+  const bestSpot = firstHome ? readSectors(homeChart(firstHome), periodAt(today)).filter((s) => s.palace !== 'C').sort((a, b) => b.score - a.score)[0] : undefined
   const plainHeadline = w.plainHeadline({ kua: kua.kua, best: kua.dirs.shengQi, home: firstHome && bestSpot ? { name: firstHome.name, spot: bestSpot.palace } : undefined })
   return { system: 'flyingstars', headline: w.headJoin(head), plainHeadline, sections }
 }
@@ -242,12 +267,14 @@ export function flyingStarsText({ kua, homes, today = new Date() }: FlyingStarsR
   const now = solarYearMonth(today.getTime())
   const yo = yearOverlay(now.year)
   const mo = monthOverlay(now.year, now.month)
+  const running = periodAt(today)
+  if (homes.length) lines.push(`Period running now: ${running}; star strength (當旺, 生氣, 退氣) is judged by it, the chart by the building's own period`)
   for (const h of homes) {
     const c = homeChart(h)
     lines.push('')
     lines.push(`Home "${h.name}": facing ${deg(c.facingDeg)}, ${chartSummary(c)}`)
     if (c.voidLine) lines.push(`On a void line (${c.voidLine === 'major' ? '大空亡' : '小空亡'})`)
-    lines.push(`Formations: ${c.formations.map((f) => `${FORMATION_TEXT[f].zh} ${FORMATION_TEXT[f].en}`).join(', ') || 'none'}`)
+    lines.push(`Formations: ${c.formations.map((f) => `${FORMATION_TEXT[f].zh} ${FORMATION_TEXT[f].en}${isPastFormation(f, c.period, running) ? ` (of Period ${c.period}, over)` : ''}`).join(', ') || 'none'}`)
     lines.push('Grid rows (south at top: SE S SW / E C W / NE N NW):')
     lines.push(`  Base 運星: ${grid(c.base)}`)
     lines.push(`  Mountain 山星: ${grid(c.mountainStars)}`)

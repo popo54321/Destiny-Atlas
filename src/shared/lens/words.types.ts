@@ -8,6 +8,8 @@ export interface LensWords {
   panelHelp: string
   everything: string
   everythingNote: string
+  /** Beside a mix such as Thai + Chinese. */
+  mixNote: string
   /** The heading over one family's cultures. */
   family: (name: string) => string
   /** The button that picks a whole family. */
@@ -29,4 +31,10 @@ export interface LensWords {
   allTogether: string
   /** The fold that holds what traditions outside the choice say. */
   otherTraditions: string
+  /** On a page whose list follows the choice: only this tradition's entries show. */
+  onlyFrom: (name: string) => string
+  /** The button that lifts it. */
+  showAll: string
+  /** The page has nothing for the choice, so everything shows. */
+  noneYet: (name: string) => string
 }

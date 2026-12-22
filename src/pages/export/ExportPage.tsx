@@ -198,7 +198,7 @@ export default function ExportPage() {
             </>
           ) : (
             <>
-              Only need the Bazi chart, with its machine-readable data block (bazi-chart/v1)? Use <b>Copy for Claude</b> in the Bazi section of the <a href="#read">Readings tab</a>.
+              Only need the Bazi chart, with its machine-readable data block (bazi-chart/v1)? Use <b>Copy for Claude</b> in the Bazi section of the <a href="#read">Readings page</a>.
             </>
           )}
         </p>

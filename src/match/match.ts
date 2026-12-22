@@ -35,6 +35,9 @@ export const MATCH_ROWS: readonly (MatchTopic | 'overall')[] = ['overall', ...MA
 
 const TONE_OF: Record<Verdict, MatchTone> = { veryGood: 'good', good: 'good', split: 'mixed', mixed: 'mixed', avoid: 'hard' }
 
+/** One art's own mark as a result. */
+const VERDICT_OF: Record<MatchTone, Verdict> = { good: 'good', mixed: 'mixed', hard: 'avoid' }
+
 /**
  * Overall and each topic combined by tradition. Overall reads each art's score (50 is 0, every 10
  * points one step); a topic reads the art's topic score, or its overall score at half weight for a
@@ -50,7 +53,12 @@ export function matchTogether(arts: ArtMatch[], timesKnown = true, own: Traditio
       const score = row === 'overall' || m.mood ? overallScore(m.score) : (m.topics?.[row] ?? null)
       return { art: m.art, tradition: ART_BASE[m.art].tradition, score, weight: mood || hour ? 0.5 : 1, ...(mood ? { half: 'mood' as const } : hour ? { half: 'hour' as const } : {}), why: m.headline }
     })
-    out[row] = combineRow(scores, { own, settle: false })
+    out[row] = combineRow(scores, { own, settle: false, solo: arts.length === 1 })
+  }
+  // One art on its own: the overall result is that art's own mark, so the headline and its card agree (ROADMAP J22).
+  if (arts.length === 1) {
+    const verdict = VERDICT_OF[arts[0].tone]
+    out.overall = { ...out.overall, verdict, raw: verdict }
   }
   return out
 }
@@ -105,7 +113,7 @@ export function matchText(m: Match, a: MatchPerson, b: MatchPerson, advice: stri
     `Compatibility (${PURPOSE_EN[m.purpose]}): ${a.name} and ${b.name}`,
     `${a.name}: born ${born(a)}`,
     `${b.name}: born ${born(b)}`,
-    `Overall: ${toneText(m.tone)} (${m.good} of ${m.arts.length} arts say good, ${m.hard} hard; average score ${m.score} of 100)`,
+    m.arts.length === 1 ? `Overall: ${toneText(m.tone)} (${m.arts[0].name} only, ${m.score} of 100)` : `Overall: ${toneText(m.tone)} (${m.good} of ${m.arts.length} arts say good, ${m.hard} hard; average score ${m.score} of 100)`,
     ...advice,
   ]
   for (const art of m.arts) {

@@ -13,7 +13,7 @@
 <div class="card mt-summary mt-good">
 <h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
 </h3>
-<p>On the whole, the arts favour this match.<!-- --> <!-- -->6 of 9 arts say good; the average score is 67 of 100.</p>
+<p>On the whole, the arts favour this match.<!-- --> <!-- -->6 of 9 arts say good; the average score is 68 of 100.</p>
 <div class="mt-bars" aria-label="Score in each art">
 <div class="mt-bar-row">
 <span class="small">Bazi</span>
@@ -58,10 +58,10 @@
 <div class="mt-bar-row">
 <span class="small">Thai</span>
 <span class="mt-bar">
-<span class="mt-fill good" style="width:75%">
+<span class="mt-fill good" style="width:83%">
 </span>
 </span>
-<span class="small mt-num">75</span>
+<span class="small mt-num">83</span>
 </div>
 <div class="mt-bar-row">
 <span class="small">Hindu</span>
@@ -206,12 +206,6 @@
 </ul>
 <p class="mt-sub">Who does what</p>
 <ul class="small">
-<li>
-<b>Po</b> <!-- -->takes the lead on big decisions and plans<!-- --> <span class="muted">(<!-- -->Nine Star Ki<!-- -->)</span>
-</li>
-<li>
-<b>London 1987</b> <!-- -->takes the lead on big decisions and plans<!-- --> <span class="muted">(<!-- -->Bazi<!-- -->)</span>
-</li>
 <li>
 <b>London 1987</b> <!-- -->handles money and practical matters<!-- --> <span class="muted">(<!-- -->Bazi<!-- -->)</span>
 </li>
@@ -427,7 +421,7 @@
 </div>
 <div class="card mt-art mt-good">
 <h3>Thai<!-- --> <span class="muted">ดวงคู่</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->75 of 100</span>
+<span class="mt-score small muted"> <!-- -->83 of 100</span>
 </h3>
 <p class="mt-headline">
 <b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at the weekdays you were born on and how you come across.</span>
@@ -448,11 +442,9 @@
 <span class="small">Po and London 1987 work hard together.<span class="muted mt-term">ทักษา: Po&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>
 </span>
 </li>
-<li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
-<span class="small">In how you come across, you have little in common.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Gemini มิถุน, 2/12</span>
-<span class="mt-tip">
-<b>What to do:</b> <!-- -->You move through life at different speeds. Name the difference out loud and take turns setting the pace.</span>
+<li class="good">
+<span class="mt-mark" aria-label="helps">+</span>
+<span class="small">In how you come across, you are friendly and helpful to each other.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค</span>
 </span>
 </li>
 </ul>
@@ -463,7 +455,7 @@
 <li>Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.</li>
 <li>In Po&#x27;s ทักษา, London 1987&#x27;s birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.</li>
 <li>In London 1987&#x27;s ทักษา, Po&#x27;s birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.</li>
-<li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Gemini (มิถุน), next to each other (two and twelve): little in common.</li>
+<li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.</li>
 </ul>
 </details>
 </div>
@@ -699,7 +691,7 @@
 <div class="card mt-summary mt-good">
 <h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
 </h3>
-<p>On the whole, the arts favour this match.<!-- --> <!-- -->6 of 9 arts say good; the average score is 67 of 100.</p>
+<p>On the whole, the arts favour this match.<!-- --> <!-- -->6 of 9 arts say good; the average score is 68 of 100.</p>
 <div class="mt-bars" aria-label="Score in each art">
 <div class="mt-bar-row">
 <span class="small">Bazi</span>
@@ -744,10 +736,10 @@
 <div class="mt-bar-row">
 <span class="small">Thai</span>
 <span class="mt-bar">
-<span class="mt-fill good" style="width:75%">
+<span class="mt-fill good" style="width:83%">
 </span>
 </span>
-<span class="small mt-num">75</span>
+<span class="small mt-num">83</span>
 </div>
 <div class="mt-bar-row">
 <span class="small">Hindu</span>
@@ -892,12 +884,6 @@
 </ul>
 <p class="mt-sub">Who does what</p>
 <ul class="small">
-<li>
-<b>Po</b> <!-- -->takes the lead on big decisions and plans<!-- --> <span class="muted">(<!-- -->Nine Star Ki<!-- -->)</span>
-</li>
-<li>
-<b>London 1987</b> <!-- -->takes the lead on big decisions and plans<!-- --> <span class="muted">(<!-- -->Bazi<!-- -->)</span>
-</li>
 <li>
 <b>London 1987</b> <!-- -->handles money and practical matters<!-- --> <span class="muted">(<!-- -->Bazi<!-- -->)</span>
 </li>
@@ -1113,7 +1099,7 @@
 </div>
 <div class="card mt-art mt-good">
 <h3>Thai<!-- --> <span class="muted">ดวงคู่</span> <span class="mt-tone good">Good</span>
-<span class="mt-score small muted"> <!-- -->75 of 100</span>
+<span class="mt-score small muted"> <!-- -->83 of 100</span>
 </h3>
 <p class="mt-headline">
 <b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at the weekdays you were born on and how you come across.</span>
@@ -1134,11 +1120,9 @@
 <span class="small">Po and London 1987 work hard together.<span class="muted mt-term">ทักษา: Po&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>
 </span>
 </li>
-<li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
-<span class="small">In how you come across, you have little in common.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Gemini มิถุน, 2/12</span>
-<span class="mt-tip">
-<b>What to do:</b> <!-- -->You move through life at different speeds. Name the difference out loud and take turns setting the pace.</span>
+<li class="good">
+<span class="mt-mark" aria-label="helps">+</span>
+<span class="small">In how you come across, you are friendly and helpful to each other.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค</span>
 </span>
 </li>
 </ul>
@@ -1149,7 +1133,7 @@
 <li>Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.</li>
 <li>In Po&#x27;s ทักษา, London 1987&#x27;s birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.</li>
 <li>In London 1987&#x27;s ทักษา, Po&#x27;s birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.</li>
-<li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Gemini (มิถุน), next to each other (two and twelve): little in common.</li>
+<li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.</li>
 </ul>
 </details>
 </div>

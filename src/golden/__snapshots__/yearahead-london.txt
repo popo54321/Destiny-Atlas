@@ -7,18 +7,143 @@
       "arts": [
         {
           "art": "bazi",
-          "term": "Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: help from mentors, learning and rest. Later: friends, partners and some healthy competition. Both go your way. Take care with future plans. Help comes through work.",
-          "title": "Support first, then friends",
+          "term": "Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.",
+          "text": "Early in the month: big tests and chances to take charge, and it takes extra effort. Later: study, research and quiet time alone, and it goes your way. Take care with home life and future plans. Help comes through home life, family and future plans.",
+          "title": "Pressure first, then special skills",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "vedic",
+          "term": "Sun mahadasha, Venus antardasha (Vimshottari)",
+          "text": "Until 6 Mar 2027, expect charm, love and a good life. Enjoy it, but keep an eye on spending.",
+          "title": "Stepping up and being seen, with a turn of love and enjoying life",
+          "tone": "mixed",
+          "topics": {
+            "health": -1,
+            "home": 2,
+            "love": 2,
+            "money": 2,
+            "work": -1
+          }
+        },
+        {
+          "art": "western",
+          "term": "Pluto opposition your rising sign and Uranus opposition your Venus (transits)",
+          "text": "A time of deep change is testing, often through other people, your first impression, and it is building. A wave of sudden change is testing, often through other people, your love life, though it is fading.",
+          "title": "Focus on your first impression and love life",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "love": -1,
+            "money": -1
+          }
+        },
+        {
+          "art": "ninestar",
+          "term": "Your star sits in the south-east square of the month’s board",
+          "text": "Deals, travel and partnerships are favoured, and your good name spreads. Say yes to the right invitations.",
+          "title": "A time of growth and connection",
           "tone": "good",
           "topics": {
-            "health": 2,
-            "home": 2,
-            "love": 1,
+            "love": 2,
             "money": 1,
-            "study": 2,
-            "travel": 1,
+            "travel": 2,
             "work": 1
+          }
+        },
+        {
+          "art": "ziwei",
+          "term": "Month palace (流月) 兄弟, Siblings, by the lunar month",
+          "text": "1 good day and 3 days to take care.",
+          "title": "The month brings siblings, partners and cash flow to the fore",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "numerology",
+          "term": "Personal Month 9",
+          "text": "",
+          "title": "A month to finish things and clear the decks",
+          "tone": "neutral"
+        },
+        {
+          "art": "thai",
+          "term": "Jupiter in Cancer joins (กุม) your rising sign (ดาวจร)",
+          "text": "5 to 13 Feb 2027: news or changes around self.",
+          "title": "Changes around self",
+          "tone": "neutral"
+        }
+      ],
+      "good": 1,
+      "hard": 1,
+      "label": "February 2027",
+      "month": 2,
+      "together": {
+        "overall": {
+          "avoid": [
+            "health"
+          ],
+          "good": [
+            "money",
+            "love",
+            "travel",
+            "home"
+          ],
+          "mixed": [
+            "study"
+          ],
+          "none": [],
+          "result": "good 0.43, 2/4 agree [chinese 0, japanese 1.5, thaiIndian 0.8, western -1]",
+          "split": [
+            "work"
+          ]
+        },
+        "topics": {
+          "health": "avoid -1, 2/3 agree [chinese 0, thaiIndian -1, western -1]",
+          "home": "veryGood 2, 1/2 agree [chinese 0, thaiIndian 2]",
+          "love": "veryGood 1, 2/4 agree [chinese 0, japanese 2, thaiIndian 2, western -1]",
+          "money": "veryGood 0.67, 2/4 agree [chinese 0, japanese 1, thaiIndian 2, western -1]",
+          "study": "mixed 0, 1/1 agree [chinese 0]",
+          "travel": "veryGood 2, 1/2 agree [chinese 0, japanese 2]",
+          "work": "split 0, 1/3 agree [chinese 0, japanese 1, thaiIndian -1]"
+        }
+      },
+      "tone": "good",
+      "year": 2027
+    },
+    {
+      "arts": [
+        {
+          "art": "bazi",
+          "term": "Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.",
+          "text": "Early in the month: help from mentors, learning and rest. Later: friends, partners and some healthy competition. Both go your way. Take care with future plans.",
+          "title": "Support first, then friends",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -56,18 +181,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 福德, Wellbeing, by the lunar month",
-          "text": "5 good days and 3 days to take care.",
+          "term": "Month palace (流月) 福德, Wellbeing, by the lunar month: 太陰 化忌",
+          "text": "A snag lands right on it. 5 good days and 4 days to take care.",
           "title": "The month brings inner life, peace of mind and personal interests to the fore",
-          "tone": "good",
+          "tone": "hard",
           "topics": {
-            "health": 2,
-            "home": 1,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": -2,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -79,41 +204,43 @@
         },
         {
           "art": "thai",
-          "term": "Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร)",
-          "text": "11 to 19 May 2027: news or changes around wealth, enemies, gains, self, home, partner, work and fortune.",
-          "title": "Changes around wealth, enemies and gains",
+          "term": "Jupiter in Cancer joins (กุม) your rising sign. Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Rahu in Capricorn faces (เล็ง) your rising sign. Ketu in Cancer joins (กุม) your rising sign (ดาวจร)",
+          "text": "11 to 19 May 2027: news or changes around self. 11 to 19 May 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis.",
+          "title": "Changes around self, children and work",
           "tone": "neutral"
         }
       ],
-      "good": 4,
-      "hard": 0,
+      "good": 2,
+      "hard": 1,
       "label": "May 2027",
       "month": 5,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
+          "avoid": [
             "work",
+            "travel",
+            "study"
+          ],
+          "good": [
             "money",
             "love",
-            "health",
-            "travel",
-            "study",
             "home"
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 1.43, 3/4 agree [chinese 1.29, japanese 2, thaiIndian 0, western 1]",
-          "split": []
+          "result": "veryGood 0.81, 2/4 agree [chinese -0.57, japanese 2, thaiIndian 0, western 1]",
+          "split": [
+            "health"
+          ]
         },
         "topics": {
-          "health": "veryGood 1.5, 2/3 agree [chinese 2, thaiIndian 0, western 1]",
-          "home": "veryGood 1.25, 2/3 agree [chinese 1.5, thaiIndian 0, western 1]",
-          "love": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "money": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "study": "veryGood 1.5, 1/1 agree [chinese 1.5]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "veryGood 1, 1/1 agree [chinese 1]"
+          "health": "split 0, 1/3 agree [chinese -1, thaiIndian 0, western 1]",
+          "home": "good 0.25, 1/3 agree [chinese -0.5, thaiIndian 0, western 1]",
+          "love": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]",
+          "money": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]",
+          "study": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "travel": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "work": "avoid -0.5, 1/1 agree [chinese -0.5]"
         }
       },
       "tone": "good",
@@ -171,18 +298,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 田宅, Property, by the lunar month",
-          "text": "5 good days and 1 day to take care.",
+          "term": "Month palace (流月) 田宅, Property, by the lunar month: 廉貞 化忌, 右弼",
+          "text": "A snag nearby weighs on it and helpful stars sit there. 4 good days and 3 days to take care.",
           "title": "The month brings home, family and property to the fore",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -191,16 +318,9 @@
           "text": "",
           "title": "A month to work steadily and get organised",
           "tone": "neutral"
-        },
-        {
-          "art": "thai",
-          "term": "Ketu in Gemini joins (กุม) your rising sign (ดาวจร)",
-          "text": "11 to 19 Jun 2027: news or changes around self.",
-          "title": "Changes around self",
-          "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 2,
       "hard": 0,
       "label": "June 2027",
       "month": 6,
@@ -209,26 +329,27 @@
           "avoid": [],
           "good": [
             "work",
-            "money",
             "love",
             "health",
             "travel",
             "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "money"
+          ],
           "none": [],
-          "result": "veryGood 1, 2/4 agree [chinese 1, japanese 0, thaiIndian 0, western 1]",
+          "result": "veryGood 0.72, 2/4 agree [chinese 0.43, japanese 0, thaiIndian 0, western 1]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 1, 2/3 agree [chinese 1, thaiIndian 0, western 1]",
-          "home": "veryGood 1.5, 1/3 agree [chinese 1.5, japanese 0, thaiIndian 0]",
-          "love": "veryGood 1, 1/1 agree [chinese 1]",
-          "money": "veryGood 0.5, 1/1 agree [chinese 0.5]",
-          "study": "veryGood 1, 1/1 agree [chinese 1]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "veryGood 1, 1/2 agree [chinese 1, japanese 0]"
+          "health": "veryGood 0.75, 2/3 agree [chinese 0.5, thaiIndian 0, western 1]",
+          "home": "veryGood 0.5, 1/3 agree [chinese 0.5, japanese 0, thaiIndian 0]",
+          "love": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "money": "mixed 0, 1/1 agree [chinese 0]",
+          "study": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "travel": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "work": "veryGood 0.5, 1/2 agree [chinese 0.5, japanese 0]"
         }
       },
       "tone": "good",
@@ -239,7 +360,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both take extra effort. Help comes through home life and family.",
+          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both take extra effort. Help comes through family.",
           "title": "Steady money first, then pressure",
           "tone": "hard",
           "topics": {
@@ -288,18 +409,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 財帛, Wealth, by the lunar month",
-          "text": "5 good days and 2 days to take care.",
+          "term": "Month palace (流月) 財帛, Wealth, by the lunar month: 巨門 化祿, 太陽 化權, 文昌 化忌, 化忌 命宮, 擎羊",
+          "text": "Some gain reaches it from nearby, it brings a chance to lead or be noticed, a snag nearby weighs on it, a snag touches you personally and harsh stars sit there. 4 good days and 5 days to take care.",
           "title": "The month brings money and earning to the fore",
-          "tone": "good",
+          "tone": "hard",
           "topics": {
-            "health": 1,
-            "home": 1,
-            "love": 1,
-            "money": 2,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -2,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -311,42 +432,43 @@
         },
         {
           "art": "thai",
-          "term": "Mars in Sagittarius faces (เล็ง) your rising sign. Jupiter in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu. Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Ketu in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร)",
-          "text": "12 to 20 Nov 2027: news or changes around self. 13 to 21 Nov 2027: news or changes around wealth, enemies, gains, self, home, partner, work and fortune.",
-          "title": "Changes around self, wealth and enemies",
+          "term": "Jupiter in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu. Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Rahu in Capricorn faces (เล็ง) your rising sign. Ketu in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร)",
+          "text": "13 to 21 Nov 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 13 to 21 Nov 2027: news or changes around self.",
+          "title": "Changes around self, children and work",
           "tone": "neutral"
         }
       ],
-      "good": 3,
-      "hard": 1,
+      "good": 2,
+      "hard": 2,
       "label": "November 2027",
       "month": 11,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
-            "work",
+          "avoid": [
             "money",
-            "love",
-            "health",
-            "travel"
-          ],
-          "mixed": [
             "study",
             "home"
           ],
+          "good": [
+            "love",
+            "travel"
+          ],
+          "mixed": [],
           "none": [],
-          "result": "veryGood 0.81, 2/4 agree [chinese -0.07, japanese 1.5, thaiIndian 0, western 1]",
-          "split": []
+          "result": "good 0.43, 2/4 agree [chinese -1.21, japanese 1.5, thaiIndian 0, western 1]",
+          "split": [
+            "work",
+            "health"
+          ]
         },
         "topics": {
-          "health": "veryGood 0.5, 1/3 agree [chinese 0, thaiIndian 0, western 1]",
-          "home": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "love": "veryGood 1, 1/2 agree [chinese 0, japanese 2]",
-          "money": "veryGood 0.5, 1/2 agree [chinese 0, japanese 1]",
-          "study": "mixed 0, 1/1 agree [chinese 0]",
-          "travel": "veryGood 1, 1/2 agree [chinese 0, japanese 2]",
-          "work": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]"
+          "health": "split 0, 1/3 agree [chinese -1, thaiIndian 0, western 1]",
+          "home": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
+          "love": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
+          "money": "avoid -0.5, 1/2 agree [chinese -2, japanese 1]",
+          "study": "avoid -1, 1/1 agree [chinese -1]",
+          "travel": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
+          "work": "split -0.25, 1/2 agree [chinese -1.5, japanese 1]"
         }
       },
       "tone": "good",
@@ -469,7 +591,7 @@
         "month": 11,
         "year": 2027
       },
-      "term": "Solar return: the Sun is back where it was when you were born",
+      "term": "Solar return: the Sun is back where it was when you were born on 3 Nov 2027 at 21:43, Bangkok time",
       "text": "A new year of your life starts. A good day to set your aims for the months ahead.",
       "title": "Your birthday",
       "tone": "neutral"
@@ -480,18 +602,18 @@
       "arts": [
         {
           "art": "bazi",
-          "term": "Month pillar 壬子 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both take extra effort. Take care with home life and family. Help comes through home life and family.",
-          "title": "Pressure first, then position",
-          "tone": "hard",
+          "term": "Month pillar 癸卯 (月柱). The Chinese month starts about the 6th.",
+          "text": "Early in the month: recognition, promotion and commitments, and it takes extra effort. Later: help from mentors, learning and rest, and it goes your way. Take care with home life and family. Help comes through work and future plans.",
+          "title": "Position first, then support",
+          "tone": "mixed",
           "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -1,
-            "study": -1,
-            "travel": -1,
-            "work": -2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -507,13 +629,14 @@
         },
         {
           "art": "western",
-          "term": "Uranus sextile your rising sign, Pluto opposition your rising sign and Saturn conjunction your Moon (transits)",
-          "text": "A wave of sudden change is opening chances for your first impression, though it is fading. A time of deep change is testing, often through other people, your first impression, and it is building. A season of hard work and responsibility is landing right on your feelings, and it is building.",
-          "title": "Focus on your first impression and feelings",
+          "term": "Jupiter trine your Moon, Pluto opposition your rising sign and Saturn conjunction your Midheaven (career point) (transits)",
+          "text": "A season of growth and luck is easing and supporting your feelings, though it is fading. A time of deep change is testing, often through other people, your first impression, and it is building. A season of hard work and responsibility is landing right on your public image, and it is building.",
+          "title": "Focus on your feelings, first impression and public image",
           "tone": "hard",
           "topics": {
-            "health": -1,
-            "home": -1
+            "health": 0,
+            "home": 1,
+            "work": -1
           }
         },
         {
@@ -530,18 +653,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 子女, Children, by the lunar month",
-          "text": "6 good days and 1 day to take care.",
-          "title": "The month brings children, students, creativity and pleasure to the fore",
-          "tone": "good",
+          "term": "Month palace (流月) 命宮, Life, by the lunar month: 文昌 天魁",
+          "text": "Helpful stars sit there. 6 good days and 5 days to take care.",
+          "title": "The month puts you yourself at the centre: a time of personal direction and new starts",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -553,42 +676,43 @@
         },
         {
           "art": "thai",
-          "term": "Mars in Sagittarius faces (เล็ง) your rising sign (ดาวจร)",
-          "text": "13 to 21 Dec 2027: news or changes around self.",
-          "title": "Changes around self",
+          "term": "Jupiter in Cancer joins (กุม) your rising sign. Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Rahu in Capricorn faces (เล็ง) your rising sign. Mars in Cancer joins (กุม) your rising sign. Ketu in Cancer joins (กุม) your rising sign (ดาวจร)",
+          "text": "11 to 19 Mar 2027: news or changes around self. 11 to 19 Mar 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 15 to 23 Mar 2027: news or changes around self. 29 Mar 2027 to 6 Apr 2027: news or changes around self.",
+          "title": "Changes around self, children and work",
           "tone": "neutral"
         }
       ],
-      "good": 1,
-      "hard": 2,
-      "label": "December 2027",
-      "month": 12,
+      "good": 0,
+      "hard": 1,
+      "label": "March 2027",
+      "month": 3,
       "together": {
         "overall": {
           "avoid": [
             "work",
             "money",
-            "health",
             "travel"
           ],
-          "good": [],
-          "mixed": [
-            "love",
-            "study",
+          "good": [
             "home"
           ],
+          "mixed": [
+            "love",
+            "health",
+            "study"
+          ],
           "none": [],
-          "result": "avoid -0.67, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]",
+          "result": "avoid -0.5, 1/4 agree [chinese 0, japanese -1, thaiIndian 0, western 0]",
           "split": []
         },
         "topics": {
-          "health": "avoid -0.5, 1/3 agree [chinese 0, thaiIndian 0, western -1]",
-          "home": "mixed -0.25, 1/3 agree [chinese 0.5, thaiIndian 0, western -1]",
+          "health": "mixed 0, 3/3 agree [chinese 0, thaiIndian 0, western 0]",
+          "home": "veryGood 1, 1/3 agree [chinese 0, thaiIndian 0, western 1]",
           "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -0.5, 1/2 agree [chinese 0, japanese -1]",
+          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
           "study": "mixed 0, 1/1 agree [chinese 0]",
-          "travel": "avoid -0.5, 1/2 agree [chinese 0, japanese -1]",
-          "work": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]"
+          "travel": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
+          "work": "avoid -1, 2/3 agree [chinese 0, japanese -1, western -1]"
         }
       },
       "tone": "hard",
@@ -675,8 +799,8 @@
         {
           "art": "thai",
           "term": "Mars in Libra joins (กุม) your Sun (ดาวจร)",
-          "text": "18 to 26 Aug 2027: news or changes around siblings.",
-          "title": "Changes around siblings",
+          "text": "18 to 26 Aug 2027: news or changes around wealth.",
+          "title": "Changes around wealth",
           "tone": "neutral"
         }
       ],
@@ -715,6 +839,116 @@
       },
       "tone": "hard",
       "year": 2027
+    },
+    {
+      "arts": [
+        {
+          "art": "bazi",
+          "term": "Month pillar 壬子 (月柱). The Chinese month starts about the 6th.",
+          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both take extra effort. Take care with home life and family. Help comes through family.",
+          "title": "Pressure first, then position",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -1,
+            "travel": -1,
+            "work": -2
+          }
+        },
+        {
+          "art": "vedic",
+          "term": "Moon mahadasha, opening Moon antardasha (Vimshottari)",
+          "text": "Until 5 Jan 2028, the focus is home, family, feelings and dealing with the public. Make your home a calm base, and look after your mood.",
+          "title": "Home and feelings",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0
+          }
+        },
+        {
+          "art": "western",
+          "term": "Uranus sextile your rising sign, Pluto opposition your rising sign and Saturn conjunction your Moon (transits)",
+          "text": "A wave of sudden change is opening chances for your first impression, though it is fading. A time of deep change is testing, often through other people, your first impression, and it is building. A season of hard work and responsibility is landing right on your feelings, and it is building.",
+          "title": "Focus on your first impression and feelings",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1
+          }
+        },
+        {
+          "art": "ninestar",
+          "term": "Your star sits in the centre square of the month’s board",
+          "text": "Big new ventures are risky now, so finish what you have started and look inward.",
+          "title": "A turning point",
+          "tone": "mixed",
+          "topics": {
+            "money": -1,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "ziwei",
+          "term": "Month palace (流月) 子女, Children, by the lunar month: 武曲 化忌",
+          "text": "A snag nearby weighs on it. 5 good days and 4 days to take care.",
+          "title": "The month brings children, students, creativity and pleasure to the fore",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "numerology",
+          "term": "Personal Month 1",
+          "text": "",
+          "title": "A month to start something; act on your own initiative",
+          "tone": "neutral"
+        }
+      ],
+      "good": 0,
+      "hard": 2,
+      "label": "December 2027",
+      "month": 12,
+      "together": {
+        "overall": {
+          "avoid": [
+            "work",
+            "money",
+            "love",
+            "health",
+            "travel",
+            "study",
+            "home"
+          ],
+          "good": [],
+          "mixed": [],
+          "none": [],
+          "result": "avoid -0.86, 3/4 agree [chinese -0.57, japanese -1, thaiIndian 0, western -1]",
+          "split": []
+        },
+        "topics": {
+          "health": "avoid -0.75, 2/3 agree [chinese -0.5, thaiIndian 0, western -1]",
+          "home": "avoid -0.75, 2/3 agree [chinese -0.5, thaiIndian 0, western -1]",
+          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "money": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
+          "study": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "travel": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
+          "work": "avoid -1, 2/2 agree [chinese -1, japanese -1]"
+        }
+      },
+      "tone": "hard",
+      "year": 2027
     }
   ],
   "months": [
@@ -723,7 +957,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛丑 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: steady earnings and responsibility. Later: fresh ideas and breaking out of old routines. Both take extra effort. Take care with home life and work. Help comes through home life.",
+          "text": "Early in the month: steady earnings and responsibility. Later: fresh ideas and breaking out of old routines. Both take extra effort. Take care with home life and work.",
           "title": "Steady money first, then new ideas",
           "tone": "hard",
           "topics": {
@@ -776,18 +1010,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 子女, Children, by the lunar month",
-          "text": "4 good days and 5 days to take care.",
+          "term": "Month palace (流月) 子女, Children, by the lunar month: 化忌 命宮",
+          "text": "A snag touches you personally. 4 good days and 4 days to take care.",
           "title": "The month brings children, students, creativity and pleasure to the fore",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": -1,
+            "home": -2,
+            "love": -1,
+            "money": -1,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -799,45 +1033,45 @@
         },
         {
           "art": "thai",
-          "term": "Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Ketu in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu (ดาวจร)",
-          "text": "11 to 19 Jan 2027: news or changes around wealth, enemies, gains, self, home, partner, work and fortune.",
-          "title": "Changes around wealth, enemies and gains",
+          "term": "Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Rahu in Capricorn faces (เล็ง) your rising sign. Ketu in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu (ดาวจร)",
+          "text": "11 to 19 Jan 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 11 to 19 Jan 2027: news or changes around self.",
+          "title": "Changes around self, children and work",
           "tone": "neutral"
         }
       ],
       "good": 1,
-      "hard": 1,
+      "hard": 2,
       "label": "January 2027",
       "month": 1,
       "together": {
         "overall": {
           "avoid": [],
           "good": [
-            "work",
-            "love",
-            "travel",
             "home"
           ],
           "mixed": [],
           "none": [],
-          "result": "good 0.29, 2/4 agree [chinese -0.64, japanese 1.33, thaiIndian 0.8, western -0.33]",
+          "result": "split 0.15, 2/4 agree [chinese -1.21, japanese 1.33, thaiIndian 0.8, western -0.33]",
           "split": [
+            "work",
             "money",
+            "love",
             "health",
+            "travel",
             "study"
           ]
         },
         "topics": {
-          "health": "split -0.17, 2/3 agree [chinese -0.5, thaiIndian -1, western 1]",
-          "home": "veryGood 0.75, 1/2 agree [chinese -0.5, thaiIndian 2]",
-          "love": "good 0.17, 1/3 agree [chinese -0.5, thaiIndian 2, western -1]",
-          "money": "split 0, 2/3 agree [chinese -1, thaiIndian 2, western -1]",
-          "study": "split 0, 1/2 agree [chinese -1, japanese 1]",
-          "travel": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]",
-          "work": "good 0.17, 1/3 agree [chinese -0.5, japanese 2, thaiIndian -1]"
+          "health": "split -0.33, 2/3 agree [chinese -1, thaiIndian -1, western 1]",
+          "home": "good 0.25, 1/2 agree [chinese -1.5, thaiIndian 2]",
+          "love": "split 0, 2/3 agree [chinese -1, thaiIndian 2, western -1]",
+          "money": "split -0.17, 2/3 agree [chinese -1.5, thaiIndian 2, western -1]",
+          "study": "split -0.25, 1/2 agree [chinese -1.5, japanese 1]",
+          "travel": "split 0, 1/2 agree [chinese -1, japanese 1]",
+          "work": "split 0, 2/3 agree [chinese -1, japanese 2, thaiIndian -1]"
         }
       },
-      "tone": "good",
+      "tone": "mixed",
       "year": 2027
     },
     {
@@ -900,17 +1134,17 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 兄弟, Siblings, by the lunar month",
-          "text": "2 good days and 1 day to take care.",
+          "text": "1 good day and 3 days to take care.",
           "title": "The month brings siblings, partners and cash flow to the fore",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -919,9 +1153,16 @@
           "text": "",
           "title": "A month to finish things and clear the decks",
           "tone": "neutral"
+        },
+        {
+          "art": "thai",
+          "term": "Jupiter in Cancer joins (กุม) your rising sign (ดาวจร)",
+          "text": "5 to 13 Feb 2027: news or changes around self.",
+          "title": "Changes around self",
+          "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
       "label": "February 2027",
       "month": 2,
@@ -931,26 +1172,28 @@
             "health"
           ],
           "good": [
-            "work",
             "money",
             "love",
             "travel",
-            "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "study"
+          ],
           "none": [],
-          "result": "good 0.47, 3/4 agree [chinese 0.57, japanese 1.5, thaiIndian 0.8, western -1]",
-          "split": []
+          "result": "good 0.43, 2/4 agree [chinese 0, japanese 1.5, thaiIndian 0.8, western -1]",
+          "split": [
+            "work"
+          ]
         },
         "topics": {
-          "health": "avoid -0.5, 2/3 agree [chinese 0.5, thaiIndian -1, western -1]",
-          "home": "veryGood 1.5, 2/2 agree [chinese 1, thaiIndian 2]",
-          "love": "veryGood 0.88, 3/4 agree [chinese 0.5, japanese 2, thaiIndian 2, western -1]",
-          "money": "veryGood 0.63, 3/4 agree [chinese 0.5, japanese 1, thaiIndian 2, western -1]",
-          "study": "veryGood 0.5, 1/1 agree [chinese 0.5]",
-          "travel": "veryGood 1.25, 2/2 agree [chinese 0.5, japanese 2]",
-          "work": "good 0.17, 2/3 agree [chinese 0.5, japanese 1, thaiIndian -1]"
+          "health": "avoid -1, 2/3 agree [chinese 0, thaiIndian -1, western -1]",
+          "home": "veryGood 2, 1/2 agree [chinese 0, thaiIndian 2]",
+          "love": "veryGood 1, 2/4 agree [chinese 0, japanese 2, thaiIndian 2, western -1]",
+          "money": "veryGood 0.67, 2/4 agree [chinese 0, japanese 1, thaiIndian 2, western -1]",
+          "study": "mixed 0, 1/1 agree [chinese 0]",
+          "travel": "veryGood 2, 1/2 agree [chinese 0, japanese 2]",
+          "work": "split 0, 1/3 agree [chinese 0, japanese 1, thaiIndian -1]"
         }
       },
       "tone": "good",
@@ -1011,18 +1254,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 命宮, Life, by the lunar month",
-          "text": "7 good days and 1 day to take care.",
+          "term": "Month palace (流月) 命宮, Life, by the lunar month: 文昌 天魁",
+          "text": "Helpful stars sit there. 6 good days and 5 days to take care.",
           "title": "The month puts you yourself at the centre: a time of personal direction and new starts",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 2,
-            "home": 2,
-            "love": 2,
-            "money": 2,
-            "study": 2,
-            "travel": 2,
-            "work": 2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -1034,45 +1277,46 @@
         },
         {
           "art": "thai",
-          "term": "Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร)",
-          "text": "11 to 19 Mar 2027: news or changes around wealth, enemies, gains, self, home, partner, work and fortune.",
-          "title": "Changes around wealth, enemies and gains",
+          "term": "Jupiter in Cancer joins (กุม) your rising sign. Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Rahu in Capricorn faces (เล็ง) your rising sign. Mars in Cancer joins (กุม) your rising sign. Ketu in Cancer joins (กุม) your rising sign (ดาวจร)",
+          "text": "11 to 19 Mar 2027: news or changes around self. 11 to 19 Mar 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 15 to 23 Mar 2027: news or changes around self. 29 Mar 2027 to 6 Apr 2027: news or changes around self.",
+          "title": "Changes around self, children and work",
           "tone": "neutral"
         }
       ],
-      "good": 1,
+      "good": 0,
       "hard": 1,
       "label": "March 2027",
       "month": 3,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
-            "love",
-            "health",
-            "study",
-            "home"
-          ],
-          "mixed": [],
-          "none": [],
-          "result": "split 0, 1/4 agree [chinese 1, japanese -1, thaiIndian 0, western 0]",
-          "split": [
+          "avoid": [
             "work",
             "money",
             "travel"
-          ]
+          ],
+          "good": [
+            "home"
+          ],
+          "mixed": [
+            "love",
+            "health",
+            "study"
+          ],
+          "none": [],
+          "result": "avoid -0.5, 1/4 agree [chinese 0, japanese -1, thaiIndian 0, western 0]",
+          "split": []
         },
         "topics": {
-          "health": "veryGood 1, 1/3 agree [chinese 1, thaiIndian 0, western 0]",
-          "home": "veryGood 1, 2/3 agree [chinese 1, thaiIndian 0, western 1]",
-          "love": "veryGood 1, 1/1 agree [chinese 1]",
-          "money": "split 0, 1/2 agree [chinese 1, japanese -1]",
-          "study": "veryGood 1, 1/1 agree [chinese 1]",
-          "travel": "split 0, 1/2 agree [chinese 1, japanese -1]",
-          "work": "split -0.33, 2/3 agree [chinese 1, japanese -1, western -1]"
+          "health": "mixed 0, 3/3 agree [chinese 0, thaiIndian 0, western 0]",
+          "home": "veryGood 1, 1/3 agree [chinese 0, thaiIndian 0, western 1]",
+          "love": "mixed 0, 1/1 agree [chinese 0]",
+          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
+          "study": "mixed 0, 1/1 agree [chinese 0]",
+          "travel": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
+          "work": "avoid -1, 2/3 agree [chinese 0, japanese -1, western -1]"
         }
       },
-      "tone": "mixed",
+      "tone": "hard",
       "year": 2027
     },
     {
@@ -1080,7 +1324,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: study, research and quiet time alone, and it goes your way. Later: creativity, enjoyment and better health, and it takes extra effort. Take care with work and family. Help comes through future plans.",
+          "text": "Early in the month: study, research and quiet time alone, and it goes your way. Later: creativity, enjoyment and better health, and it takes extra effort. Take care with work and family.",
           "title": "Special skills first, then talent",
           "tone": "hard",
           "topics": {
@@ -1129,18 +1373,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 父母, Parents, by the lunar month",
-          "text": "4 good days and 3 days to take care.",
+          "term": "Month palace (流月) 父母, Parents, by the lunar month: 廉貞 化祿, 武曲 化科, 左輔",
+          "text": "Some gain reaches it from nearby, it brings a chance to lead or be noticed and helpful stars sit there. 3 good days and 4 days to take care.",
           "title": "The month brings parents, seniors, bosses and paperwork to the fore",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 1
           }
         },
         {
@@ -1151,39 +1395,40 @@
           "tone": "neutral"
         }
       ],
-      "good": 1,
+      "good": 2,
       "hard": 1,
       "label": "April 2027",
       "month": 4,
       "together": {
         "overall": {
           "avoid": [
-            "money",
-            "love",
             "health",
-            "travel",
-            "study",
             "home"
           ],
           "good": [
             "work"
           ],
-          "mixed": [],
+          "mixed": [
+            "money",
+            "love",
+            "travel",
+            "study"
+          ],
           "none": [],
-          "result": "mixed -0.07, 2/4 agree [chinese -0.71, japanese 0.5, thaiIndian 0, western 0]",
+          "result": "good 0.12, 1/4 agree [chinese -0.14, japanese 0.5, thaiIndian 0, western 0]",
           "split": []
         },
         "topics": {
-          "health": "avoid -1, 3/4 agree [chinese -1, japanese -1, thaiIndian 0, western -1]",
-          "home": "avoid -1, 1/3 agree [chinese -1, thaiIndian 0, western 0]",
-          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
-          "money": "avoid -0.5, 1/1 agree [chinese -0.5]",
-          "study": "avoid -1, 1/1 agree [chinese -1]",
-          "travel": "avoid -0.5, 1/1 agree [chinese -0.5]",
-          "work": "veryGood 0.83, 2/3 agree [chinese -0.5, japanese 2, western 1]"
+          "health": "avoid -0.83, 3/4 agree [chinese -0.5, japanese -1, thaiIndian 0, western -1]",
+          "home": "avoid -0.5, 1/3 agree [chinese -0.5, thaiIndian 0, western 0]",
+          "love": "mixed 0, 1/1 agree [chinese 0]",
+          "money": "mixed 0, 1/1 agree [chinese 0]",
+          "study": "mixed 0, 1/1 agree [chinese 0]",
+          "travel": "mixed 0, 1/1 agree [chinese 0]",
+          "work": "veryGood 1, 2/3 agree [chinese 0, japanese 2, western 1]"
         }
       },
-      "tone": "mixed",
+      "tone": "good",
       "year": 2027
     },
     {
@@ -1191,17 +1436,17 @@
         {
           "art": "bazi",
           "term": "Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: help from mentors, learning and rest. Later: friends, partners and some healthy competition. Both go your way. Take care with future plans. Help comes through work.",
+          "text": "Early in the month: help from mentors, learning and rest. Later: friends, partners and some healthy competition. Both go your way. Take care with future plans.",
           "title": "Support first, then friends",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 2,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 2,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -1239,18 +1484,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 福德, Wellbeing, by the lunar month",
-          "text": "5 good days and 3 days to take care.",
+          "term": "Month palace (流月) 福德, Wellbeing, by the lunar month: 太陰 化忌",
+          "text": "A snag lands right on it. 5 good days and 4 days to take care.",
           "title": "The month brings inner life, peace of mind and personal interests to the fore",
-          "tone": "good",
+          "tone": "hard",
           "topics": {
-            "health": 2,
-            "home": 1,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": -2,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -1262,41 +1507,43 @@
         },
         {
           "art": "thai",
-          "term": "Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร)",
-          "text": "11 to 19 May 2027: news or changes around wealth, enemies, gains, self, home, partner, work and fortune.",
-          "title": "Changes around wealth, enemies and gains",
+          "term": "Jupiter in Cancer joins (กุม) your rising sign. Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Rahu in Capricorn faces (เล็ง) your rising sign. Ketu in Cancer joins (กุม) your rising sign (ดาวจร)",
+          "text": "11 to 19 May 2027: news or changes around self. 11 to 19 May 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis.",
+          "title": "Changes around self, children and work",
           "tone": "neutral"
         }
       ],
-      "good": 4,
-      "hard": 0,
+      "good": 2,
+      "hard": 1,
       "label": "May 2027",
       "month": 5,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
+          "avoid": [
             "work",
+            "travel",
+            "study"
+          ],
+          "good": [
             "money",
             "love",
-            "health",
-            "travel",
-            "study",
             "home"
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 1.43, 3/4 agree [chinese 1.29, japanese 2, thaiIndian 0, western 1]",
-          "split": []
+          "result": "veryGood 0.81, 2/4 agree [chinese -0.57, japanese 2, thaiIndian 0, western 1]",
+          "split": [
+            "health"
+          ]
         },
         "topics": {
-          "health": "veryGood 1.5, 2/3 agree [chinese 2, thaiIndian 0, western 1]",
-          "home": "veryGood 1.25, 2/3 agree [chinese 1.5, thaiIndian 0, western 1]",
-          "love": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "money": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "study": "veryGood 1.5, 1/1 agree [chinese 1.5]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "veryGood 1, 1/1 agree [chinese 1]"
+          "health": "split 0, 1/3 agree [chinese -1, thaiIndian 0, western 1]",
+          "home": "good 0.25, 1/3 agree [chinese -0.5, thaiIndian 0, western 1]",
+          "love": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]",
+          "money": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]",
+          "study": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "travel": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "work": "avoid -0.5, 1/1 agree [chinese -0.5]"
         }
       },
       "tone": "good",
@@ -1354,18 +1601,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 田宅, Property, by the lunar month",
-          "text": "5 good days and 1 day to take care.",
+          "term": "Month palace (流月) 田宅, Property, by the lunar month: 廉貞 化忌, 右弼",
+          "text": "A snag nearby weighs on it and helpful stars sit there. 4 good days and 3 days to take care.",
           "title": "The month brings home, family and property to the fore",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -1374,16 +1621,9 @@
           "text": "",
           "title": "A month to work steadily and get organised",
           "tone": "neutral"
-        },
-        {
-          "art": "thai",
-          "term": "Ketu in Gemini joins (กุม) your rising sign (ดาวจร)",
-          "text": "11 to 19 Jun 2027: news or changes around self.",
-          "title": "Changes around self",
-          "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 2,
       "hard": 0,
       "label": "June 2027",
       "month": 6,
@@ -1392,26 +1632,27 @@
           "avoid": [],
           "good": [
             "work",
-            "money",
             "love",
             "health",
             "travel",
             "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "money"
+          ],
           "none": [],
-          "result": "veryGood 1, 2/4 agree [chinese 1, japanese 0, thaiIndian 0, western 1]",
+          "result": "veryGood 0.72, 2/4 agree [chinese 0.43, japanese 0, thaiIndian 0, western 1]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 1, 2/3 agree [chinese 1, thaiIndian 0, western 1]",
-          "home": "veryGood 1.5, 1/3 agree [chinese 1.5, japanese 0, thaiIndian 0]",
-          "love": "veryGood 1, 1/1 agree [chinese 1]",
-          "money": "veryGood 0.5, 1/1 agree [chinese 0.5]",
-          "study": "veryGood 1, 1/1 agree [chinese 1]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "veryGood 1, 1/2 agree [chinese 1, japanese 0]"
+          "health": "veryGood 0.75, 2/3 agree [chinese 0.5, thaiIndian 0, western 1]",
+          "home": "veryGood 0.5, 1/3 agree [chinese 0.5, japanese 0, thaiIndian 0]",
+          "love": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "money": "mixed 0, 1/1 agree [chinese 0]",
+          "study": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "travel": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "work": "veryGood 0.5, 1/2 agree [chinese 0.5, japanese 0]"
         }
       },
       "tone": "good",
@@ -1470,8 +1711,8 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 官祿, Career, by the lunar month",
-          "text": "4 good days and 3 days to take care.",
+          "term": "Month palace (流月) 官祿, Career, by the lunar month: 天機 化科, 巨門 化忌, 文曲",
+          "text": "It brings a chance to lead or be noticed, a snag lands right on it and helpful stars sit there. 4 good days and 5 days to take care.",
           "title": "The month brings career and achievement to the fore",
           "tone": "mixed",
           "topics": {
@@ -1493,9 +1734,9 @@
         },
         {
           "art": "thai",
-          "term": "Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Mars in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu. Ketu in Taurus faces (เล็ง) your Venus and Saturn (ดาวจร)",
-          "text": "13 to 21 Jul 2027: news or changes around wealth, enemies, gains, self, home, partner, work and fortune. 20 to 28 Jul 2027: news or changes around children, loss, crisis and fortune.",
-          "title": "Changes around fortune, wealth and enemies",
+          "term": "Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Rahu in Capricorn faces (เล็ง) your rising sign. Mars in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu. Ketu in Taurus faces (เล็ง) your Venus and Saturn (ดาวจร)",
+          "text": "13 to 21 Jul 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 13 to 21 Jul 2027: news or changes around self. 20 to 28 Jul 2027: news or changes around home, gains, partner and crisis.",
+          "title": "Changes around self, crisis and children",
           "tone": "neutral"
         }
       ],
@@ -1616,8 +1857,8 @@
         {
           "art": "thai",
           "term": "Mars in Libra joins (กุม) your Sun (ดาวจร)",
-          "text": "18 to 26 Aug 2027: news or changes around siblings.",
-          "title": "Changes around siblings",
+          "text": "18 to 26 Aug 2027: news or changes around wealth.",
+          "title": "Changes around wealth",
           "tone": "neutral"
         }
       ],
@@ -1713,18 +1954,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 遷移, Travel, by the lunar month",
-          "text": "4 good days and 2 days to take care.",
+          "term": "Month palace (流月) 遷移, Travel, by the lunar month: 天梁 化科",
+          "text": "It brings a chance to lead or be noticed. 4 good days and 5 days to take care.",
           "title": "The month brings travel, moves and outside chances to the fore",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 1,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 2,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -1736,13 +1977,13 @@
         },
         {
           "art": "thai",
-          "term": "Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Ketu in Taurus faces (เล็ง) your Venus and Saturn (ดาวจร)",
-          "text": "14 to 22 Sep 2027: news or changes around wealth, enemies, gains, self, home, partner, work and fortune. 14 to 22 Sep 2027: news or changes around children, loss, crisis and fortune.",
-          "title": "Changes around fortune, wealth and enemies",
+          "term": "Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Rahu in Capricorn faces (เล็ง) your rising sign. Ketu in Taurus faces (เล็ง) your Venus and Saturn (ดาวจร)",
+          "text": "14 to 22 Sep 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 14 to 22 Sep 2027: news or changes around self. 14 to 22 Sep 2027: news or changes around home, gains, partner and crisis.",
+          "title": "Changes around self, crisis and children",
           "tone": "neutral"
         }
       ],
-      "good": 1,
+      "good": 0,
       "hard": 1,
       "label": "September 2027",
       "month": 9,
@@ -1750,6 +1991,8 @@
         "overall": {
           "avoid": [
             "money",
+            "love",
+            "travel",
             "study"
           ],
           "good": [
@@ -1757,22 +2000,19 @@
             "health",
             "home"
           ],
-          "mixed": [
-            "love",
-            "travel"
-          ],
+          "mixed": [],
           "none": [],
-          "result": "mixed 0.03, 3/4 agree [chinese -0.07, japanese 0.5, thaiIndian 0, western -0.33]",
+          "result": "mixed -0.16, 2/4 agree [chinese -0.64, japanese 0.5, thaiIndian 0, western -0.33]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 0.5, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "home": "veryGood 0.5, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
-          "study": "avoid -0.75, 2/2 agree [chinese -0.5, western -1]",
-          "travel": "mixed -0.25, 0/2 agree [chinese 0.5, western -1]",
-          "work": "veryGood 0.67, 2/3 agree [chinese 0, japanese 1, western 1]"
+          "health": "good 0.25, 1/3 agree [chinese -0.5, japanese 1, thaiIndian 0]",
+          "home": "good 0.25, 1/3 agree [chinese -0.5, japanese 1, thaiIndian 0]",
+          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "money": "avoid -1, 2/2 agree [chinese -1, japanese -1]",
+          "study": "avoid -1, 2/2 agree [chinese -1, western -1]",
+          "travel": "avoid -0.75, 2/2 agree [chinese -0.5, western -1]",
+          "work": "veryGood 0.5, 2/3 agree [chinese -0.5, japanese 1, western 1]"
         }
       },
       "tone": "mixed",
@@ -1829,18 +2069,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 疾厄, Health, by the lunar month",
-          "text": "3 good days and 2 days to take care.",
+          "term": "Month palace (流月) 疾厄, Health, by the lunar month: 化忌 命宮, 祿存",
+          "text": "A snag touches you personally and helpful stars sit there. 2 good days and 4 days to take care.",
           "title": "The month puts body and energy in focus: a time to look after yourself",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 2,
-            "home": 1,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -1853,42 +2093,42 @@
         {
           "art": "thai",
           "term": "Mars in Scorpio joins (กุม) your Venus and Saturn. Ketu in Aries faces (เล็ง) your Sun (ดาวจร)",
-          "text": "2 to 10 Oct 2027: news or changes around children, loss, crisis and fortune. 14 to 22 Oct 2027: news or changes around siblings.",
-          "title": "Changes around children, loss and crisis",
+          "text": "2 to 10 Oct 2027: news or changes around home, gains, partner and crisis. 14 to 22 Oct 2027: news or changes around wealth.",
+          "title": "Changes around home, gains and partner",
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
       "label": "October 2027",
       "month": 10,
       "together": {
         "overall": {
           "avoid": [
-            "money"
+            "money",
+            "love",
+            "health",
+            "home"
           ],
           "good": [
             "work",
-            "health",
-            "travel",
-            "study"
+            "travel"
           ],
-          "mixed": [
-            "love",
-            "home"
-          ],
+          "mixed": [],
           "none": [],
-          "result": "veryGood 0.63, 1/3 agree [chinese -0.07, japanese 1.33, thaiIndian 0]",
-          "split": []
+          "result": "good 0.35, 1/3 agree [chinese -0.64, japanese 1.33, thaiIndian 0]",
+          "split": [
+            "study"
+          ]
         },
         "topics": {
-          "health": "veryGood 0.5, 1/2 agree [chinese 0.5, thaiIndian 0]",
-          "home": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -0.5, 1/1 agree [chinese -0.5]",
-          "study": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]",
-          "travel": "veryGood 0.5, 1/2 agree [chinese 0, japanese 1]",
-          "work": "veryGood 1, 1/2 agree [chinese 0, japanese 2]"
+          "health": "avoid -0.5, 1/2 agree [chinese -0.5, thaiIndian 0]",
+          "home": "avoid -0.5, 1/2 agree [chinese -0.5, thaiIndian 0]",
+          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "money": "avoid -1, 1/1 agree [chinese -1]",
+          "study": "split 0, 1/2 agree [chinese -1, japanese 1]",
+          "travel": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]",
+          "work": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]"
         }
       },
       "tone": "good",
@@ -1899,7 +2139,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both take extra effort. Help comes through home life and family.",
+          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both take extra effort. Help comes through family.",
           "title": "Steady money first, then pressure",
           "tone": "hard",
           "topics": {
@@ -1948,18 +2188,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 財帛, Wealth, by the lunar month",
-          "text": "5 good days and 2 days to take care.",
+          "term": "Month palace (流月) 財帛, Wealth, by the lunar month: 巨門 化祿, 太陽 化權, 文昌 化忌, 化忌 命宮, 擎羊",
+          "text": "Some gain reaches it from nearby, it brings a chance to lead or be noticed, a snag nearby weighs on it, a snag touches you personally and harsh stars sit there. 4 good days and 5 days to take care.",
           "title": "The month brings money and earning to the fore",
-          "tone": "good",
+          "tone": "hard",
           "topics": {
-            "health": 1,
-            "home": 1,
-            "love": 1,
-            "money": 2,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -2,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -1971,42 +2211,43 @@
         },
         {
           "art": "thai",
-          "term": "Mars in Sagittarius faces (เล็ง) your rising sign. Jupiter in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu. Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Ketu in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร)",
-          "text": "12 to 20 Nov 2027: news or changes around self. 13 to 21 Nov 2027: news or changes around wealth, enemies, gains, self, home, partner, work and fortune.",
-          "title": "Changes around self, wealth and enemies",
+          "term": "Jupiter in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu. Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury. Rahu in Capricorn faces (เล็ง) your rising sign. Ketu in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร)",
+          "text": "13 to 21 Nov 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 13 to 21 Nov 2027: news or changes around self.",
+          "title": "Changes around self, children and work",
           "tone": "neutral"
         }
       ],
-      "good": 3,
-      "hard": 1,
+      "good": 2,
+      "hard": 2,
       "label": "November 2027",
       "month": 11,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
-            "work",
+          "avoid": [
             "money",
-            "love",
-            "health",
-            "travel"
-          ],
-          "mixed": [
             "study",
             "home"
           ],
+          "good": [
+            "love",
+            "travel"
+          ],
+          "mixed": [],
           "none": [],
-          "result": "veryGood 0.81, 2/4 agree [chinese -0.07, japanese 1.5, thaiIndian 0, western 1]",
-          "split": []
+          "result": "good 0.43, 2/4 agree [chinese -1.21, japanese 1.5, thaiIndian 0, western 1]",
+          "split": [
+            "work",
+            "health"
+          ]
         },
         "topics": {
-          "health": "veryGood 0.5, 1/3 agree [chinese 0, thaiIndian 0, western 1]",
-          "home": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "love": "veryGood 1, 1/2 agree [chinese 0, japanese 2]",
-          "money": "veryGood 0.5, 1/2 agree [chinese 0, japanese 1]",
-          "study": "mixed 0, 1/1 agree [chinese 0]",
-          "travel": "veryGood 1, 1/2 agree [chinese 0, japanese 2]",
-          "work": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]"
+          "health": "split 0, 1/3 agree [chinese -1, thaiIndian 0, western 1]",
+          "home": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
+          "love": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
+          "money": "avoid -0.5, 1/2 agree [chinese -2, japanese 1]",
+          "study": "avoid -1, 1/1 agree [chinese -1]",
+          "travel": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
+          "work": "split -0.25, 1/2 agree [chinese -1.5, japanese 1]"
         }
       },
       "tone": "good",
@@ -2017,7 +2258,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 壬子 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both take extra effort. Take care with home life and family. Help comes through home life and family.",
+          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both take extra effort. Take care with home life and family. Help comes through family.",
           "title": "Pressure first, then position",
           "tone": "hard",
           "topics": {
@@ -2066,18 +2307,18 @@
         },
         {
           "art": "ziwei",
-          "term": "Month palace (流月) 子女, Children, by the lunar month",
-          "text": "6 good days and 1 day to take care.",
+          "term": "Month palace (流月) 子女, Children, by the lunar month: 武曲 化忌",
+          "text": "A snag nearby weighs on it. 5 good days and 4 days to take care.",
           "title": "The month brings children, students, creativity and pleasure to the fore",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -2086,16 +2327,9 @@
           "text": "",
           "title": "A month to start something; act on your own initiative",
           "tone": "neutral"
-        },
-        {
-          "art": "thai",
-          "term": "Mars in Sagittarius faces (เล็ง) your rising sign (ดาวจร)",
-          "text": "13 to 21 Dec 2027: news or changes around self.",
-          "title": "Changes around self",
-          "tone": "neutral"
         }
       ],
-      "good": 1,
+      "good": 0,
       "hard": 2,
       "label": "December 2027",
       "month": 12,
@@ -2104,27 +2338,26 @@
           "avoid": [
             "work",
             "money",
-            "health",
-            "travel"
-          ],
-          "good": [],
-          "mixed": [
             "love",
+            "health",
+            "travel",
             "study",
             "home"
           ],
+          "good": [],
+          "mixed": [],
           "none": [],
-          "result": "avoid -0.67, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]",
+          "result": "avoid -0.86, 3/4 agree [chinese -0.57, japanese -1, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "avoid -0.5, 1/3 agree [chinese 0, thaiIndian 0, western -1]",
-          "home": "mixed -0.25, 1/3 agree [chinese 0.5, thaiIndian 0, western -1]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -0.5, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 1/1 agree [chinese 0]",
-          "travel": "avoid -0.5, 1/2 agree [chinese 0, japanese -1]",
-          "work": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]"
+          "health": "avoid -0.75, 2/3 agree [chinese -0.5, thaiIndian 0, western -1]",
+          "home": "avoid -0.75, 2/3 agree [chinese -0.5, thaiIndian 0, western -1]",
+          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "money": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
+          "study": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "travel": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
+          "work": "avoid -1, 2/2 agree [chinese -1, japanese -1]"
         }
       },
       "tone": "hard",
@@ -2145,18 +2378,143 @@
       "arts": [
         {
           "art": "bazi",
-          "term": "เสาเดือน 乙巳 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน ปลายเดือนเด่นเรื่องเพื่อน หุ้นส่วน และการแข่งขันพอดีๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องลูกและแผนข้างหน้า มีคนช่วยในเรื่องงาน",
-          "title": "เรื่องคนช่วยมาก่อน แล้วตามด้วยเรื่องเพื่อน",
+          "term": "เสาเดือน 壬寅 (月柱) เดือนจีนเริ่มราววันที่ 6",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ช่วงนี้ต้องออกแรงมากกว่าปกติ ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง ช่วงนี้ไปได้ดี ระวังเรื่องบ้านและคู่ครอง และเรื่องลูกและแผนข้างหน้า มีคนช่วยในเรื่องบ้านและคู่ครอง เรื่องครอบครัวและผู้ใหญ่ และเรื่องลูกและแผนข้างหน้า",
+          "title": "เรื่องแรงกดดันมาก่อน แล้วตามด้วยเรื่องความรู้เฉพาะ",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "vedic",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวศุกร์ (วิมโศตรี)",
+          "text": "ไปจนถึง 6 มี.ค. 2027 จะได้เสน่ห์ ความรัก และชีวิตที่สุขสบาย สนุกกับมันได้ แต่คอยดูเรื่องใช้เงินด้วย",
+          "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องความรักและความสุขในชีวิตแทรกเข้ามา",
+          "tone": "mixed",
+          "topics": {
+            "health": -1,
+            "home": 2,
+            "love": 2,
+            "money": 2,
+            "work": -1
+          }
+        },
+        {
+          "art": "western",
+          "term": "ดาวพลูโตจรเล็งลัคนาของคุณและดาวยูเรนัสจรเล็งดาวศุกร์ของคุณ (ดาวจร)",
+          "text": "ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น คลื่นความเปลี่ยนแปลงกะทันหัน มาทดสอบชีวิตรักของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว",
+          "title": "เรื่องที่เด่น: ภาพแรกที่คนเห็นและชีวิตรัก",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "love": -1,
+            "money": -1
+          }
+        },
+        {
+          "art": "ninestar",
+          "term": "ดาวของคุณอยู่ช่องตะวันออกเฉียงใต้ในผังของเดือน",
+          "text": "การเจรจา การเดินทาง และหุ้นส่วนเป็นไปด้วยดี และชื่อเสียงของคุณกระจายออกไป ตอบรับคำชวนที่ใช่",
+          "title": "ช่วงเติบโตและได้เครือข่าย",
           "tone": "good",
           "topics": {
-            "health": 2,
-            "home": 2,
-            "love": 1,
+            "love": 2,
             "money": 1,
-            "study": 2,
-            "travel": 1,
+            "travel": 2,
             "work": 1
+          }
+        },
+        {
+          "art": "ziwei",
+          "term": "ตำหนักประจำเดือน (流月) 兄弟 ตำหนักพี่น้อง นับตามเดือนจันทรคติ",
+          "text": "มีวันดี 1 วัน และมีวันที่ต้องระวัง 3 วัน",
+          "title": "เดือนนี้เรื่องพี่น้อง หุ้นส่วน และเงินหมุนเวียนเด่นขึ้นมา",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "numerology",
+          "term": "เลขเดือนส่วนตัว 9",
+          "text": "",
+          "title": "เดือนนี้เหมาะจะปิดงานที่ค้างและเก็บกวาดให้โล่ง",
+          "tone": "neutral"
+        },
+        {
+          "art": "thai",
+          "term": "ดาวจร: ดาวพฤหัสบดีในราศีกรกฎ กุมลัคนาของคุณ",
+          "text": "5 ถึง 13 ก.พ. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
+          "title": "เรื่องตัวเองมีความเคลื่อนไหว",
+          "tone": "neutral"
+        }
+      ],
+      "good": 1,
+      "hard": 1,
+      "label": "กุมภาพันธ์ 2570",
+      "month": 2,
+      "together": {
+        "overall": {
+          "avoid": [
+            "health"
+          ],
+          "good": [
+            "money",
+            "love",
+            "travel",
+            "home"
+          ],
+          "mixed": [
+            "study"
+          ],
+          "none": [],
+          "result": "good 0.43, 2/4 agree [chinese 0, japanese 1.5, thaiIndian 0.8, western -1]",
+          "split": [
+            "work"
+          ]
+        },
+        "topics": {
+          "health": "avoid -1, 2/3 agree [chinese 0, thaiIndian -1, western -1]",
+          "home": "veryGood 2, 1/2 agree [chinese 0, thaiIndian 2]",
+          "love": "veryGood 1, 2/4 agree [chinese 0, japanese 2, thaiIndian 2, western -1]",
+          "money": "veryGood 0.67, 2/4 agree [chinese 0, japanese 1, thaiIndian 2, western -1]",
+          "study": "mixed 0, 1/1 agree [chinese 0]",
+          "travel": "veryGood 2, 1/2 agree [chinese 0, japanese 2]",
+          "work": "split 0, 1/3 agree [chinese 0, japanese 1, thaiIndian -1]"
+        }
+      },
+      "tone": "good",
+      "year": 2027
+    },
+    {
+      "arts": [
+        {
+          "art": "bazi",
+          "term": "เสาเดือน 乙巳 (月柱) เดือนจีนเริ่มราววันที่ 6",
+          "text": "ต้นเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน ปลายเดือนเด่นเรื่องเพื่อน หุ้นส่วน และการแข่งขันพอดีๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องลูกและแผนข้างหน้า",
+          "title": "เรื่องคนช่วยมาก่อน แล้วตามด้วยเรื่องเพื่อน",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -2174,7 +2532,7 @@
           "art": "western",
           "term": "ดาวพฤหัสบดีจรทำมุมตรีโกณกับดาวจันทร์ของคุณ ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ (ดาวจร)",
           "text": "ช่วงเติบโตและมีโชค ช่วยหนุนความรู้สึกของคุณให้ราบรื่น และกำลังแรงขึ้น ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว ช่วงเพ้อฝันและไม่แน่นอน ช่วยหนุนภาพแรกที่คนเห็นของคุณให้ราบรื่น และกำลังแรงขึ้น",
-          "title": "เรื่องที่เด่น: ความรู้สึก และภาพแรกที่คนเห็น",
+          "title": "เรื่องที่เด่น: ความรู้สึกและภาพแรกที่คนเห็น",
           "tone": "good",
           "topics": {
             "health": 1,
@@ -2194,18 +2552,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 福德 ตำหนักความสุข นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 5 วัน และมีวันที่ต้องระวัง 3 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 福德 ตำหนักความสุข นับตามเดือนจันทรคติ: 太陰 化忌",
+          "text": "มีอุปสรรคตกตรงเรื่องนี้ · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน",
           "title": "เดือนนี้เรื่องโลกภายใน ความสงบใจ และความสนใจส่วนตัวเด่นขึ้นมา",
-          "tone": "good",
+          "tone": "hard",
           "topics": {
-            "health": 2,
-            "home": 1,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": -2,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -2217,41 +2575,43 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ",
-          "text": "11 ถึง 19 พ.ค. 2027 มีความเคลื่อนไหวเรื่องการเงิน ศัตรู ลาภผล ตัวเอง บ้าน คู่ครอง การงาน และโชคลาภ",
-          "title": "เรื่องการเงิน ศัตรู และลาภผลมีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวพฤหัสบดีในราศีกรกฎ กุมลัคนาของคุณ ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวเกตุในราศีกรกฎ กุมลัคนาของคุณ",
+          "text": "11 ถึง 19 พ.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 11 ถึง 19 พ.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง บุตร การงาน พี่น้อง ความสูญเสีย ศัตรู โชคลาภ และเคราะห์",
+          "title": "เรื่องตัวเอง บุตร และการงานมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
-      "good": 4,
-      "hard": 0,
-      "label": "พฤษภาคม 2027",
+      "good": 2,
+      "hard": 1,
+      "label": "พฤษภาคม 2570",
       "month": 5,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
+          "avoid": [
             "work",
+            "travel",
+            "study"
+          ],
+          "good": [
             "money",
             "love",
-            "health",
-            "travel",
-            "study",
             "home"
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 1.43, 3/4 agree [chinese 1.29, japanese 2, thaiIndian 0, western 1]",
-          "split": []
+          "result": "veryGood 0.81, 2/4 agree [chinese -0.57, japanese 2, thaiIndian 0, western 1]",
+          "split": [
+            "health"
+          ]
         },
         "topics": {
-          "health": "veryGood 1.5, 2/3 agree [chinese 2, thaiIndian 0, western 1]",
-          "home": "veryGood 1.25, 2/3 agree [chinese 1.5, thaiIndian 0, western 1]",
-          "love": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "money": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "study": "veryGood 1.5, 1/1 agree [chinese 1.5]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "veryGood 1, 1/1 agree [chinese 1]"
+          "health": "split 0, 1/3 agree [chinese -1, thaiIndian 0, western 1]",
+          "home": "good 0.25, 1/3 agree [chinese -0.5, thaiIndian 0, western 1]",
+          "love": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]",
+          "money": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]",
+          "study": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "travel": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "work": "avoid -0.5, 1/1 agree [chinese -0.5]"
         }
       },
       "tone": "good",
@@ -2309,18 +2669,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 田宅 ตำหนักบ้านที่ดิน นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 5 วัน และมีวันที่ต้องระวัง 1 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 田宅 ตำหนักบ้านที่ดิน นับตามเดือนจันทรคติ: 廉貞 化忌 · 右弼",
+          "text": "มีอุปสรรคจากเรื่องใกล้กันมากดดัน มีดาวช่วยอยู่ตรงนี้ · มีวันดี 4 วัน และมีวันที่ต้องระวัง 3 วัน",
           "title": "เดือนนี้เรื่องบ้าน ครอบครัว และที่ดินเด่นขึ้นมา",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -2329,44 +2689,38 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะทำงานสม่ำเสมอและจัดระเบียบ",
           "tone": "neutral"
-        },
-        {
-          "art": "thai",
-          "term": "ดาวจร: ดาวเกตุในราศีมิถุน กุมลัคนาของคุณ",
-          "text": "11 ถึง 19 มิ.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
-          "title": "เรื่องตัวเองมีความเคลื่อนไหว",
-          "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 2,
       "hard": 0,
-      "label": "มิถุนายน 2027",
+      "label": "มิถุนายน 2570",
       "month": 6,
       "together": {
         "overall": {
           "avoid": [],
           "good": [
             "work",
-            "money",
             "love",
             "health",
             "travel",
             "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "money"
+          ],
           "none": [],
-          "result": "veryGood 1, 2/4 agree [chinese 1, japanese 0, thaiIndian 0, western 1]",
+          "result": "veryGood 0.72, 2/4 agree [chinese 0.43, japanese 0, thaiIndian 0, western 1]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 1, 2/3 agree [chinese 1, thaiIndian 0, western 1]",
-          "home": "veryGood 1.5, 1/3 agree [chinese 1.5, japanese 0, thaiIndian 0]",
-          "love": "veryGood 1, 1/1 agree [chinese 1]",
-          "money": "veryGood 0.5, 1/1 agree [chinese 0.5]",
-          "study": "veryGood 1, 1/1 agree [chinese 1]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "veryGood 1, 1/2 agree [chinese 1, japanese 0]"
+          "health": "veryGood 0.75, 2/3 agree [chinese 0.5, thaiIndian 0, western 1]",
+          "home": "veryGood 0.5, 1/3 agree [chinese 0.5, japanese 0, thaiIndian 0]",
+          "love": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "money": "mixed 0, 1/1 agree [chinese 0]",
+          "study": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "travel": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "work": "veryGood 0.5, 1/2 agree [chinese 0.5, japanese 0]"
         }
       },
       "tone": "good",
@@ -2377,7 +2731,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛亥 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ทั้งสองช่วงต้องออกแรงมากกว่าปกติ มีคนช่วยในเรื่องบ้านและคู่ครอง และเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ทั้งสองช่วงต้องออกแรงมากกว่าปกติ มีคนช่วยในเรื่องครอบครัวและผู้ใหญ่",
           "title": "เรื่องเงินประจำมาก่อน แล้วตามด้วยเรื่องแรงกดดัน",
           "tone": "hard",
           "topics": {
@@ -2426,18 +2780,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 財帛 ตำหนักทรัพย์ นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 5 วัน และมีวันที่ต้องระวัง 2 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 財帛 ตำหนักทรัพย์ นับตามเดือนจันทรคติ: 巨門 化祿 · 太陽 化權 · 文昌 化忌 · 化忌 命宮 · 擎羊",
+          "text": "มีโชคลาภจากเรื่องใกล้กันมาช่วย มีโอกาสได้นำหรือมีคนเห็นผลงาน มีอุปสรรคจากเรื่องใกล้กันมากดดัน มีอุปสรรคที่กระทบตัวคุณเอง มีดาวร้ายอยู่ตรงนี้ · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
           "title": "เดือนนี้เรื่องเงินและการหารายได้เด่นขึ้นมา",
-          "tone": "good",
+          "tone": "hard",
           "topics": {
-            "health": 1,
-            "home": 1,
-            "love": 1,
-            "money": 2,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -2,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -2449,42 +2803,43 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวอังคารในราศีธนู เล็งลัคนาของคุณ ดาวพฤหัสบดีในราศีกันย์ กุมดาวอังคาร และดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ ดาวเกตุในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ",
-          "text": "12 ถึง 20 พ.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 13 ถึง 21 พ.ย. 2027 มีความเคลื่อนไหวเรื่องการเงิน ศัตรู ลาภผล ตัวเอง บ้าน คู่ครอง การงาน และโชคลาภ",
-          "title": "เรื่องตัวเอง การเงิน และศัตรูมีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวพฤหัสบดีในราศีกันย์ กุมดาวอังคารและดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวเกตุในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ",
+          "text": "13 ถึง 21 พ.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง บุตร การงาน พี่น้อง ความสูญเสีย ศัตรู โชคลาภ และเคราะห์ 13 ถึง 21 พ.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
+          "title": "เรื่องตัวเอง บุตร และการงานมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
-      "good": 3,
-      "hard": 1,
-      "label": "พฤศจิกายน 2027",
+      "good": 2,
+      "hard": 2,
+      "label": "พฤศจิกายน 2570",
       "month": 11,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
-            "work",
+          "avoid": [
             "money",
-            "love",
-            "health",
-            "travel"
-          ],
-          "mixed": [
             "study",
             "home"
           ],
+          "good": [
+            "love",
+            "travel"
+          ],
+          "mixed": [],
           "none": [],
-          "result": "veryGood 0.81, 2/4 agree [chinese -0.07, japanese 1.5, thaiIndian 0, western 1]",
-          "split": []
+          "result": "good 0.43, 2/4 agree [chinese -1.21, japanese 1.5, thaiIndian 0, western 1]",
+          "split": [
+            "work",
+            "health"
+          ]
         },
         "topics": {
-          "health": "veryGood 0.5, 1/3 agree [chinese 0, thaiIndian 0, western 1]",
-          "home": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "love": "veryGood 1, 1/2 agree [chinese 0, japanese 2]",
-          "money": "veryGood 0.5, 1/2 agree [chinese 0, japanese 1]",
-          "study": "mixed 0, 1/1 agree [chinese 0]",
-          "travel": "veryGood 1, 1/2 agree [chinese 0, japanese 2]",
-          "work": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]"
+          "health": "split 0, 1/3 agree [chinese -1, thaiIndian 0, western 1]",
+          "home": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
+          "love": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
+          "money": "avoid -0.5, 1/2 agree [chinese -2, japanese 1]",
+          "study": "avoid -1, 1/1 agree [chinese -1]",
+          "travel": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
+          "work": "split -0.25, 1/2 agree [chinese -1.5, japanese 1]"
         }
       },
       "tone": "good",
@@ -2560,7 +2915,7 @@
         "year": 2027
       },
       "term": "ดาวพุธพักร์ (ดูเหมือนเดินถอยหลัง)",
-      "text": "ไปจนถึง 3 มี.ค. 2027 เรื่องคลาดเคลื่อนและล่าช้าเกิดง่ายกว่าปกติ เหมาะกับการทบทวนและเก็บงานให้จบ",
+      "text": "ไปจนถึง 3 มี.ค. 2570 เรื่องคลาดเคลื่อนและล่าช้าเกิดง่ายกว่าปกติ เหมาะกับการทบทวนและเก็บงานให้จบ",
       "title": "ตรวจข้อความ แผนเดินทาง และสัญญาให้ดีอีกรอบ",
       "tone": "mixed"
     },
@@ -2584,7 +2939,7 @@
         "year": 2027
       },
       "term": "ดาวพุธพักร์ (ดูเหมือนเดินถอยหลัง)",
-      "text": "ไปจนถึง 5 ก.ค. 2027 เรื่องคลาดเคลื่อนและล่าช้าเกิดง่ายกว่าปกติ เหมาะกับการทบทวนและเก็บงานให้จบ",
+      "text": "ไปจนถึง 5 ก.ค. 2570 เรื่องคลาดเคลื่อนและล่าช้าเกิดง่ายกว่าปกติ เหมาะกับการทบทวนและเก็บงานให้จบ",
       "title": "ตรวจข้อความ แผนเดินทาง และสัญญาให้ดีอีกรอบ",
       "tone": "mixed"
     },
@@ -2596,7 +2951,7 @@
         "year": 2027
       },
       "term": "ดาวพุธพักร์ (ดูเหมือนเดินถอยหลัง)",
-      "text": "ไปจนถึง 28 ต.ค. 2027 เรื่องคลาดเคลื่อนและล่าช้าเกิดง่ายกว่าปกติ เหมาะกับการทบทวนและเก็บงานให้จบ",
+      "text": "ไปจนถึง 28 ต.ค. 2570 เรื่องคลาดเคลื่อนและล่าช้าเกิดง่ายกว่าปกติ เหมาะกับการทบทวนและเก็บงานให้จบ",
       "title": "ตรวจข้อความ แผนเดินทาง และสัญญาให้ดีอีกรอบ",
       "tone": "mixed"
     },
@@ -2607,7 +2962,7 @@
         "month": 11,
         "year": 2027
       },
-      "term": "ดาวอาทิตย์กลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิด",
+      "term": "ดาวอาทิตย์กลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิด วันที่ 3 พ.ย. 2570 เวลา 21:43 น. ตามเวลาไทย",
       "text": "ปีใหม่ของชีวิตคุณเริ่มขึ้น เป็นวันที่ดีสำหรับตั้งเป้าของปีข้างหน้า",
       "title": "วันเกิดของคุณ",
       "tone": "neutral"
@@ -2618,18 +2973,18 @@
       "arts": [
         {
           "art": "bazi",
-          "term": "เสาเดือน 壬子 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงต้องออกแรงมากกว่าปกติ ระวังเรื่องบ้านและคู่ครอง และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยในเรื่องบ้านและคู่ครอง และเรื่องครอบครัวและผู้ใหญ่",
-          "title": "เรื่องแรงกดดันมาก่อน แล้วตามด้วยเรื่องตำแหน่ง",
-          "tone": "hard",
+          "term": "เสาเดือน 癸卯 (月柱) เดือนจีนเริ่มราววันที่ 6",
+          "text": "ต้นเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ช่วงนี้ต้องออกแรงมากกว่าปกติ ปลายเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน ช่วงนี้ไปได้ดี ระวังเรื่องบ้านและคู่ครอง และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยในเรื่องงาน และเรื่องลูกและแผนข้างหน้า",
+          "title": "เรื่องตำแหน่งมาก่อน แล้วตามด้วยเรื่องคนช่วย",
+          "tone": "mixed",
           "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -1,
-            "study": -1,
-            "travel": -1,
-            "work": -2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -2645,13 +3000,14 @@
         },
         {
           "art": "western",
-          "term": "ดาวยูเรนัสจรทำมุมโยคกับลัคนาของคุณ ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเสาร์จรกุมดาวจันทร์ของคุณ (ดาวจร)",
-          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน เปิดโอกาสให้ภาพแรกที่คนเห็นของคุณ แต่เริ่มจางลงแล้ว ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่ความรู้สึกของคุณ และกำลังแรงขึ้น",
-          "title": "เรื่องที่เด่น: ภาพแรกที่คนเห็น และความรู้สึก",
+          "term": "ดาวพฤหัสบดีจรทำมุมตรีโกณกับดาวจันทร์ของคุณ, ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเสาร์จรกุมจุดกลางฟ้า (จุดการงาน)ของคุณ (ดาวจร)",
+          "text": "ช่วงเติบโตและมีโชค ช่วยหนุนความรู้สึกของคุณให้ราบรื่น แต่เริ่มจางลงแล้ว ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่ภาพลักษณ์ในสายตาคนอื่นของคุณ และกำลังแรงขึ้น",
+          "title": "เรื่องที่เด่น: ความรู้สึก ภาพแรกที่คนเห็น และภาพลักษณ์ในสายตาคนอื่น",
           "tone": "hard",
           "topics": {
-            "health": -1,
-            "home": -1
+            "health": 0,
+            "home": 1,
+            "work": -1
           }
         },
         {
@@ -2668,18 +3024,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 子女 ตำหนักบุตร นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 6 วัน และมีวันที่ต้องระวัง 1 วัน",
-          "title": "เดือนนี้เรื่องลูก ลูกศิษย์ งานสร้างสรรค์ และความสนุกเด่นขึ้นมา",
-          "tone": "good",
+          "term": "ตำหนักประจำเดือน (流月) 命宮 ตำหนักชีวิต นับตามเดือนจันทรคติ: 文昌 天魁",
+          "text": "มีดาวช่วยอยู่ตรงนี้ · มีวันดี 6 วัน และมีวันที่ต้องระวัง 5 วัน",
+          "title": "เดือนนี้ตัวคุณเองคือศูนย์กลาง เป็นช่วงตั้งทิศทางของตัวเองและเริ่มต้นใหม่",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -2691,42 +3047,43 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวอังคารในราศีธนู เล็งลัคนาของคุณ",
-          "text": "13 ถึง 21 ธ.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
-          "title": "เรื่องตัวเองมีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวพฤหัสบดีในราศีกรกฎ กุมลัคนาของคุณ ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวอังคารในราศีกรกฎ กุมลัคนาของคุณ ดาวเกตุในราศีกรกฎ กุมลัคนาของคุณ",
+          "text": "11 ถึง 19 มี.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 11 ถึง 19 มี.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง บุตร การงาน พี่น้อง ความสูญเสีย ศัตรู โชคลาภ และเคราะห์ 15 ถึง 23 มี.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 29 มี.ค. 2027 ถึง 6 เม.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
+          "title": "เรื่องตัวเอง บุตร และการงานมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
-      "good": 1,
-      "hard": 2,
-      "label": "ธันวาคม 2027",
-      "month": 12,
+      "good": 0,
+      "hard": 1,
+      "label": "มีนาคม 2570",
+      "month": 3,
       "together": {
         "overall": {
           "avoid": [
             "work",
             "money",
-            "health",
             "travel"
           ],
-          "good": [],
-          "mixed": [
-            "love",
-            "study",
+          "good": [
             "home"
           ],
+          "mixed": [
+            "love",
+            "health",
+            "study"
+          ],
           "none": [],
-          "result": "avoid -0.67, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]",
+          "result": "avoid -0.5, 1/4 agree [chinese 0, japanese -1, thaiIndian 0, western 0]",
           "split": []
         },
         "topics": {
-          "health": "avoid -0.5, 1/3 agree [chinese 0, thaiIndian 0, western -1]",
-          "home": "mixed -0.25, 1/3 agree [chinese 0.5, thaiIndian 0, western -1]",
+          "health": "mixed 0, 3/3 agree [chinese 0, thaiIndian 0, western 0]",
+          "home": "veryGood 1, 1/3 agree [chinese 0, thaiIndian 0, western 1]",
           "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -0.5, 1/2 agree [chinese 0, japanese -1]",
+          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
           "study": "mixed 0, 1/1 agree [chinese 0]",
-          "travel": "avoid -0.5, 1/2 agree [chinese 0, japanese -1]",
-          "work": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]"
+          "travel": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
+          "work": "avoid -1, 2/3 agree [chinese 0, japanese -1, western -1]"
         }
       },
       "tone": "hard",
@@ -2765,7 +3122,7 @@
           "art": "western",
           "term": "ดาวเสาร์จรเล็งดาวพุธของคุณ ดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ และดาวพลูโตจรเล็งลัคนาของคุณ (ดาวจร)",
           "text": "ช่วงงานหนักและความรับผิดชอบ มาทดสอบความคิดของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว ช่วงเพ้อฝันและไม่แน่นอน ช่วยหนุนภาพแรกที่คนเห็นของคุณให้ราบรื่น แต่เริ่มจางลงแล้ว ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว",
-          "title": "เรื่องที่เด่น: ความคิด และภาพแรกที่คนเห็น",
+          "title": "เรื่องที่เด่น: ความคิดและภาพแรกที่คนเห็น",
           "tone": "hard",
           "topics": {
             "health": 0,
@@ -2813,14 +3170,14 @@
         {
           "art": "thai",
           "term": "ดาวจร: ดาวอังคารในราศีตุลย์ กุมดาวอาทิตย์ของคุณ",
-          "text": "18 ถึง 26 ส.ค. 2027 มีความเคลื่อนไหวเรื่องพี่น้อง",
-          "title": "เรื่องพี่น้องมีความเคลื่อนไหว",
+          "text": "18 ถึง 26 ส.ค. 2027 มีความเคลื่อนไหวเรื่องการเงิน",
+          "title": "เรื่องการเงินมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
       "good": 0,
       "hard": 3,
-      "label": "สิงหาคม 2027",
+      "label": "สิงหาคม 2570",
       "month": 8,
       "together": {
         "overall": {
@@ -2853,6 +3210,116 @@
       },
       "tone": "hard",
       "year": 2027
+    },
+    {
+      "arts": [
+        {
+          "art": "bazi",
+          "term": "เสาเดือน 壬子 (月柱) เดือนจีนเริ่มราววันที่ 6",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงต้องออกแรงมากกว่าปกติ ระวังเรื่องบ้านและคู่ครอง และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยในเรื่องครอบครัวและผู้ใหญ่",
+          "title": "เรื่องแรงกดดันมาก่อน แล้วตามด้วยเรื่องตำแหน่ง",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -1,
+            "travel": -1,
+            "work": -2
+          }
+        },
+        {
+          "art": "vedic",
+          "term": "มหาทศาดาวจันทร์ อันตรทศาแรก (ดาวจันทร์) (วิมโศตรี)",
+          "text": "ไปจนถึง 5 ม.ค. 2028 เรื่องเด่นคือบ้าน ครอบครัว ความรู้สึก และการทำงานกับผู้คน ทำบ้านให้เป็นที่พักใจ และดูแลอารมณ์ของตัวเอง",
+          "title": "ช่วงบ้านและความรู้สึก",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0
+          }
+        },
+        {
+          "art": "western",
+          "term": "ดาวยูเรนัสจรทำมุมโยคกับลัคนาของคุณ ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเสาร์จรกุมดาวจันทร์ของคุณ (ดาวจร)",
+          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน เปิดโอกาสให้ภาพแรกที่คนเห็นของคุณ แต่เริ่มจางลงแล้ว ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่ความรู้สึกของคุณ และกำลังแรงขึ้น",
+          "title": "เรื่องที่เด่น: ภาพแรกที่คนเห็นและความรู้สึก",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1
+          }
+        },
+        {
+          "art": "ninestar",
+          "term": "ดาวของคุณอยู่ช่องตรงกลางในผังของเดือน",
+          "text": "เรื่องใหญ่ที่เริ่มใหม่ตอนนี้มีความเสี่ยง ควรทำเรื่องที่เริ่มไว้ให้เสร็จและมองเข้าข้างใน",
+          "title": "ช่วงจุดเปลี่ยน",
+          "tone": "mixed",
+          "topics": {
+            "money": -1,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "ziwei",
+          "term": "ตำหนักประจำเดือน (流月) 子女 ตำหนักบุตร นับตามเดือนจันทรคติ: 武曲 化忌",
+          "text": "มีอุปสรรคจากเรื่องใกล้กันมากดดัน · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน",
+          "title": "เดือนนี้เรื่องลูก ลูกศิษย์ งานสร้างสรรค์ และความสนุกเด่นขึ้นมา",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "numerology",
+          "term": "เลขเดือนส่วนตัว 1",
+          "text": "",
+          "title": "เดือนนี้เหมาะจะเริ่มอะไรใหม่ และลงมือตามความคิดของตัวเอง",
+          "tone": "neutral"
+        }
+      ],
+      "good": 0,
+      "hard": 2,
+      "label": "ธันวาคม 2570",
+      "month": 12,
+      "together": {
+        "overall": {
+          "avoid": [
+            "work",
+            "money",
+            "love",
+            "health",
+            "travel",
+            "study",
+            "home"
+          ],
+          "good": [],
+          "mixed": [],
+          "none": [],
+          "result": "avoid -0.86, 3/4 agree [chinese -0.57, japanese -1, thaiIndian 0, western -1]",
+          "split": []
+        },
+        "topics": {
+          "health": "avoid -0.75, 2/3 agree [chinese -0.5, thaiIndian 0, western -1]",
+          "home": "avoid -0.75, 2/3 agree [chinese -0.5, thaiIndian 0, western -1]",
+          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "money": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
+          "study": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "travel": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
+          "work": "avoid -1, 2/2 agree [chinese -1, japanese -1]"
+        }
+      },
+      "tone": "hard",
+      "year": 2027
     }
   ],
   "months": [
@@ -2861,7 +3328,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛丑 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องไอเดียใหม่และการหลุดจากกิจวัตรเดิม ทั้งสองช่วงต้องออกแรงมากกว่าปกติ ระวังเรื่องบ้านและคู่ครอง และเรื่องงาน มีคนช่วยในเรื่องบ้านและคู่ครอง",
+          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องไอเดียใหม่และการหลุดจากกิจวัตรเดิม ทั้งสองช่วงต้องออกแรงมากกว่าปกติ ระวังเรื่องบ้านและคู่ครอง และเรื่องงาน",
           "title": "เรื่องเงินประจำมาก่อน แล้วตามด้วยเรื่องไอเดียใหม่",
           "tone": "hard",
           "topics": {
@@ -2890,9 +3357,9 @@
         },
         {
           "art": "western",
-          "term": "ดาวเสาร์จรทำมุมตรีโกณกับลัคนาของคุณ และดาวยูเรนัสจรเล็งดาวศุกร์ของคุณ (ดาวจร)",
+          "term": "ดาวเสาร์จรทำมุมตรีโกณกับลัคนาของคุณและดาวยูเรนัสจรเล็งดาวศุกร์ของคุณ (ดาวจร)",
           "text": "ช่วงงานหนักและความรับผิดชอบ ช่วยหนุนภาพแรกที่คนเห็นของคุณให้ราบรื่น แต่เริ่มจางลงแล้ว คลื่นความเปลี่ยนแปลงกะทันหัน มาทดสอบชีวิตรักของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น",
-          "title": "เรื่องที่เด่น: ภาพแรกที่คนเห็น และชีวิตรัก",
+          "title": "เรื่องที่เด่น: ภาพแรกที่คนเห็นและชีวิตรัก",
           "tone": "mixed",
           "topics": {
             "health": 1,
@@ -2914,18 +3381,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 子女 ตำหนักบุตร นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 子女 ตำหนักบุตร นับตามเดือนจันทรคติ: 化忌 命宮",
+          "text": "มีอุปสรรคที่กระทบตัวคุณเอง · มีวันดี 4 วัน และมีวันที่ต้องระวัง 4 วัน",
           "title": "เดือนนี้เรื่องลูก ลูกศิษย์ งานสร้างสรรค์ และความสนุกเด่นขึ้นมา",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": -1,
+            "home": -2,
+            "love": -1,
+            "money": -1,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -2937,45 +3404,45 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ ดาวเกตุในราศีกันย์ กุมดาวอังคาร และดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ",
-          "text": "11 ถึง 19 ม.ค. 2027 มีความเคลื่อนไหวเรื่องการเงิน ศัตรู ลาภผล ตัวเอง บ้าน คู่ครอง การงาน และโชคลาภ",
-          "title": "เรื่องการเงิน ศัตรู และลาภผลมีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวเกตุในราศีกันย์ กุมดาวอังคารและดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ",
+          "text": "11 ถึง 19 ม.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง บุตร การงาน พี่น้อง ความสูญเสีย ศัตรู โชคลาภ และเคราะห์ 11 ถึง 19 ม.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
+          "title": "เรื่องตัวเอง บุตร และการงานมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
       "good": 1,
-      "hard": 1,
-      "label": "มกราคม 2027",
+      "hard": 2,
+      "label": "มกราคม 2570",
       "month": 1,
       "together": {
         "overall": {
           "avoid": [],
           "good": [
-            "work",
-            "love",
-            "travel",
             "home"
           ],
           "mixed": [],
           "none": [],
-          "result": "good 0.29, 2/4 agree [chinese -0.64, japanese 1.33, thaiIndian 0.8, western -0.33]",
+          "result": "split 0.15, 2/4 agree [chinese -1.21, japanese 1.33, thaiIndian 0.8, western -0.33]",
           "split": [
+            "work",
             "money",
+            "love",
             "health",
+            "travel",
             "study"
           ]
         },
         "topics": {
-          "health": "split -0.17, 2/3 agree [chinese -0.5, thaiIndian -1, western 1]",
-          "home": "veryGood 0.75, 1/2 agree [chinese -0.5, thaiIndian 2]",
-          "love": "good 0.17, 1/3 agree [chinese -0.5, thaiIndian 2, western -1]",
-          "money": "split 0, 2/3 agree [chinese -1, thaiIndian 2, western -1]",
-          "study": "split 0, 1/2 agree [chinese -1, japanese 1]",
-          "travel": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]",
-          "work": "good 0.17, 1/3 agree [chinese -0.5, japanese 2, thaiIndian -1]"
+          "health": "split -0.33, 2/3 agree [chinese -1, thaiIndian -1, western 1]",
+          "home": "good 0.25, 1/2 agree [chinese -1.5, thaiIndian 2]",
+          "love": "split 0, 2/3 agree [chinese -1, thaiIndian 2, western -1]",
+          "money": "split -0.17, 2/3 agree [chinese -1.5, thaiIndian 2, western -1]",
+          "study": "split -0.25, 1/2 agree [chinese -1.5, japanese 1]",
+          "travel": "split 0, 1/2 agree [chinese -1, japanese 1]",
+          "work": "split 0, 2/3 agree [chinese -1, japanese 2, thaiIndian -1]"
         }
       },
-      "tone": "good",
+      "tone": "mixed",
       "year": 2027
     },
     {
@@ -3012,9 +3479,9 @@
         },
         {
           "art": "western",
-          "term": "ดาวพลูโตจรเล็งลัคนาของคุณ และดาวยูเรนัสจรเล็งดาวศุกร์ของคุณ (ดาวจร)",
+          "term": "ดาวพลูโตจรเล็งลัคนาของคุณและดาวยูเรนัสจรเล็งดาวศุกร์ของคุณ (ดาวจร)",
           "text": "ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น คลื่นความเปลี่ยนแปลงกะทันหัน มาทดสอบชีวิตรักของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว",
-          "title": "เรื่องที่เด่น: ภาพแรกที่คนเห็น และชีวิตรัก",
+          "title": "เรื่องที่เด่น: ภาพแรกที่คนเห็นและชีวิตรัก",
           "tone": "hard",
           "topics": {
             "health": -1,
@@ -3038,17 +3505,17 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 兄弟 ตำหนักพี่น้อง นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 2 วัน และมีวันที่ต้องระวัง 1 วัน",
+          "text": "มีวันดี 1 วัน และมีวันที่ต้องระวัง 3 วัน",
           "title": "เดือนนี้เรื่องพี่น้อง หุ้นส่วน และเงินหมุนเวียนเด่นขึ้นมา",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -3057,11 +3524,18 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะปิดงานที่ค้างและเก็บกวาดให้โล่ง",
           "tone": "neutral"
+        },
+        {
+          "art": "thai",
+          "term": "ดาวจร: ดาวพฤหัสบดีในราศีกรกฎ กุมลัคนาของคุณ",
+          "text": "5 ถึง 13 ก.พ. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
+          "title": "เรื่องตัวเองมีความเคลื่อนไหว",
+          "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
-      "label": "กุมภาพันธ์ 2027",
+      "label": "กุมภาพันธ์ 2570",
       "month": 2,
       "together": {
         "overall": {
@@ -3069,26 +3543,28 @@
             "health"
           ],
           "good": [
-            "work",
             "money",
             "love",
             "travel",
-            "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "study"
+          ],
           "none": [],
-          "result": "good 0.47, 3/4 agree [chinese 0.57, japanese 1.5, thaiIndian 0.8, western -1]",
-          "split": []
+          "result": "good 0.43, 2/4 agree [chinese 0, japanese 1.5, thaiIndian 0.8, western -1]",
+          "split": [
+            "work"
+          ]
         },
         "topics": {
-          "health": "avoid -0.5, 2/3 agree [chinese 0.5, thaiIndian -1, western -1]",
-          "home": "veryGood 1.5, 2/2 agree [chinese 1, thaiIndian 2]",
-          "love": "veryGood 0.88, 3/4 agree [chinese 0.5, japanese 2, thaiIndian 2, western -1]",
-          "money": "veryGood 0.63, 3/4 agree [chinese 0.5, japanese 1, thaiIndian 2, western -1]",
-          "study": "veryGood 0.5, 1/1 agree [chinese 0.5]",
-          "travel": "veryGood 1.25, 2/2 agree [chinese 0.5, japanese 2]",
-          "work": "good 0.17, 2/3 agree [chinese 0.5, japanese 1, thaiIndian -1]"
+          "health": "avoid -1, 2/3 agree [chinese 0, thaiIndian -1, western -1]",
+          "home": "veryGood 2, 1/2 agree [chinese 0, thaiIndian 2]",
+          "love": "veryGood 1, 2/4 agree [chinese 0, japanese 2, thaiIndian 2, western -1]",
+          "money": "veryGood 0.67, 2/4 agree [chinese 0, japanese 1, thaiIndian 2, western -1]",
+          "study": "mixed 0, 1/1 agree [chinese 0]",
+          "travel": "veryGood 2, 1/2 agree [chinese 0, japanese 2]",
+          "work": "split 0, 1/3 agree [chinese 0, japanese 1, thaiIndian -1]"
         }
       },
       "tone": "good",
@@ -3149,18 +3625,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 命宮 ตำหนักชีวิต นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 7 วัน และมีวันที่ต้องระวัง 1 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 命宮 ตำหนักชีวิต นับตามเดือนจันทรคติ: 文昌 天魁",
+          "text": "มีดาวช่วยอยู่ตรงนี้ · มีวันดี 6 วัน และมีวันที่ต้องระวัง 5 วัน",
           "title": "เดือนนี้ตัวคุณเองคือศูนย์กลาง เป็นช่วงตั้งทิศทางของตัวเองและเริ่มต้นใหม่",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 2,
-            "home": 2,
-            "love": 2,
-            "money": 2,
-            "study": 2,
-            "travel": 2,
-            "work": 2
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -3172,45 +3648,46 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ",
-          "text": "11 ถึง 19 มี.ค. 2027 มีความเคลื่อนไหวเรื่องการเงิน ศัตรู ลาภผล ตัวเอง บ้าน คู่ครอง การงาน และโชคลาภ",
-          "title": "เรื่องการเงิน ศัตรู และลาภผลมีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวพฤหัสบดีในราศีกรกฎ กุมลัคนาของคุณ ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวอังคารในราศีกรกฎ กุมลัคนาของคุณ ดาวเกตุในราศีกรกฎ กุมลัคนาของคุณ",
+          "text": "11 ถึง 19 มี.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 11 ถึง 19 มี.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง บุตร การงาน พี่น้อง ความสูญเสีย ศัตรู โชคลาภ และเคราะห์ 15 ถึง 23 มี.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 29 มี.ค. 2027 ถึง 6 เม.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
+          "title": "เรื่องตัวเอง บุตร และการงานมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
-      "good": 1,
+      "good": 0,
       "hard": 1,
-      "label": "มีนาคม 2027",
+      "label": "มีนาคม 2570",
       "month": 3,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
-            "love",
-            "health",
-            "study",
-            "home"
-          ],
-          "mixed": [],
-          "none": [],
-          "result": "split 0, 1/4 agree [chinese 1, japanese -1, thaiIndian 0, western 0]",
-          "split": [
+          "avoid": [
             "work",
             "money",
             "travel"
-          ]
+          ],
+          "good": [
+            "home"
+          ],
+          "mixed": [
+            "love",
+            "health",
+            "study"
+          ],
+          "none": [],
+          "result": "avoid -0.5, 1/4 agree [chinese 0, japanese -1, thaiIndian 0, western 0]",
+          "split": []
         },
         "topics": {
-          "health": "veryGood 1, 1/3 agree [chinese 1, thaiIndian 0, western 0]",
-          "home": "veryGood 1, 2/3 agree [chinese 1, thaiIndian 0, western 1]",
-          "love": "veryGood 1, 1/1 agree [chinese 1]",
-          "money": "split 0, 1/2 agree [chinese 1, japanese -1]",
-          "study": "veryGood 1, 1/1 agree [chinese 1]",
-          "travel": "split 0, 1/2 agree [chinese 1, japanese -1]",
-          "work": "split -0.33, 2/3 agree [chinese 1, japanese -1, western -1]"
+          "health": "mixed 0, 3/3 agree [chinese 0, thaiIndian 0, western 0]",
+          "home": "veryGood 1, 1/3 agree [chinese 0, thaiIndian 0, western 1]",
+          "love": "mixed 0, 1/1 agree [chinese 0]",
+          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
+          "study": "mixed 0, 1/1 agree [chinese 0]",
+          "travel": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
+          "work": "avoid -1, 2/3 agree [chinese 0, japanese -1, western -1]"
         }
       },
-      "tone": "mixed",
+      "tone": "hard",
       "year": 2027
     },
     {
@@ -3218,7 +3695,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 甲辰 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง ช่วงนี้ไปได้ดี ปลายเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุขใจ และสุขภาพที่ดีขึ้น ช่วงนี้ต้องออกแรงมากกว่าปกติ ระวังเรื่องงาน และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยในเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง ช่วงนี้ไปได้ดี ปลายเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุขใจ และสุขภาพที่ดีขึ้น ช่วงนี้ต้องออกแรงมากกว่าปกติ ระวังเรื่องงาน และเรื่องครอบครัวและผู้ใหญ่",
           "title": "เรื่องความรู้เฉพาะมาก่อน แล้วตามด้วยเรื่องฝีมือ",
           "tone": "hard",
           "topics": {
@@ -3267,18 +3744,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 父母 ตำหนักบิดามารดา นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 4 วัน และมีวันที่ต้องระวัง 3 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 父母 ตำหนักบิดามารดา นับตามเดือนจันทรคติ: 廉貞 化祿 · 武曲 化科 · 左輔",
+          "text": "มีโชคลาภจากเรื่องใกล้กันมาช่วย มีโอกาสได้นำหรือมีคนเห็นผลงาน มีดาวช่วยอยู่ตรงนี้ · มีวันดี 3 วัน และมีวันที่ต้องระวัง 4 วัน",
           "title": "เดือนนี้เรื่องพ่อแม่ ผู้ใหญ่ เจ้านาย และงานเอกสารเด่นขึ้นมา",
-          "tone": "mixed",
+          "tone": "good",
           "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 1,
+            "study": 2,
+            "travel": 1,
+            "work": 1
           }
         },
         {
@@ -3289,39 +3766,40 @@
           "tone": "neutral"
         }
       ],
-      "good": 1,
+      "good": 2,
       "hard": 1,
-      "label": "เมษายน 2027",
+      "label": "เมษายน 2570",
       "month": 4,
       "together": {
         "overall": {
           "avoid": [
-            "money",
-            "love",
             "health",
-            "travel",
-            "study",
             "home"
           ],
           "good": [
             "work"
           ],
-          "mixed": [],
+          "mixed": [
+            "money",
+            "love",
+            "travel",
+            "study"
+          ],
           "none": [],
-          "result": "mixed -0.07, 2/4 agree [chinese -0.71, japanese 0.5, thaiIndian 0, western 0]",
+          "result": "good 0.12, 1/4 agree [chinese -0.14, japanese 0.5, thaiIndian 0, western 0]",
           "split": []
         },
         "topics": {
-          "health": "avoid -1, 3/4 agree [chinese -1, japanese -1, thaiIndian 0, western -1]",
-          "home": "avoid -1, 1/3 agree [chinese -1, thaiIndian 0, western 0]",
-          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
-          "money": "avoid -0.5, 1/1 agree [chinese -0.5]",
-          "study": "avoid -1, 1/1 agree [chinese -1]",
-          "travel": "avoid -0.5, 1/1 agree [chinese -0.5]",
-          "work": "veryGood 0.83, 2/3 agree [chinese -0.5, japanese 2, western 1]"
+          "health": "avoid -0.83, 3/4 agree [chinese -0.5, japanese -1, thaiIndian 0, western -1]",
+          "home": "avoid -0.5, 1/3 agree [chinese -0.5, thaiIndian 0, western 0]",
+          "love": "mixed 0, 1/1 agree [chinese 0]",
+          "money": "mixed 0, 1/1 agree [chinese 0]",
+          "study": "mixed 0, 1/1 agree [chinese 0]",
+          "travel": "mixed 0, 1/1 agree [chinese 0]",
+          "work": "veryGood 1, 2/3 agree [chinese 0, japanese 2, western 1]"
         }
       },
-      "tone": "mixed",
+      "tone": "good",
       "year": 2027
     },
     {
@@ -3329,17 +3807,17 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 乙巳 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน ปลายเดือนเด่นเรื่องเพื่อน หุ้นส่วน และการแข่งขันพอดีๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องลูกและแผนข้างหน้า มีคนช่วยในเรื่องงาน",
+          "text": "ต้นเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน ปลายเดือนเด่นเรื่องเพื่อน หุ้นส่วน และการแข่งขันพอดีๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องลูกและแผนข้างหน้า",
           "title": "เรื่องคนช่วยมาก่อน แล้วตามด้วยเรื่องเพื่อน",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 2,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 2,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -3357,7 +3835,7 @@
           "art": "western",
           "term": "ดาวพฤหัสบดีจรทำมุมตรีโกณกับดาวจันทร์ของคุณ ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ (ดาวจร)",
           "text": "ช่วงเติบโตและมีโชค ช่วยหนุนความรู้สึกของคุณให้ราบรื่น และกำลังแรงขึ้น ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว ช่วงเพ้อฝันและไม่แน่นอน ช่วยหนุนภาพแรกที่คนเห็นของคุณให้ราบรื่น และกำลังแรงขึ้น",
-          "title": "เรื่องที่เด่น: ความรู้สึก และภาพแรกที่คนเห็น",
+          "title": "เรื่องที่เด่น: ความรู้สึกและภาพแรกที่คนเห็น",
           "tone": "good",
           "topics": {
             "health": 1,
@@ -3377,18 +3855,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 福德 ตำหนักความสุข นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 5 วัน และมีวันที่ต้องระวัง 3 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 福德 ตำหนักความสุข นับตามเดือนจันทรคติ: 太陰 化忌",
+          "text": "มีอุปสรรคตกตรงเรื่องนี้ · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน",
           "title": "เดือนนี้เรื่องโลกภายใน ความสงบใจ และความสนใจส่วนตัวเด่นขึ้นมา",
-          "tone": "good",
+          "tone": "hard",
           "topics": {
-            "health": 2,
-            "home": 1,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": -2,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -3400,41 +3878,43 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ",
-          "text": "11 ถึง 19 พ.ค. 2027 มีความเคลื่อนไหวเรื่องการเงิน ศัตรู ลาภผล ตัวเอง บ้าน คู่ครอง การงาน และโชคลาภ",
-          "title": "เรื่องการเงิน ศัตรู และลาภผลมีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวพฤหัสบดีในราศีกรกฎ กุมลัคนาของคุณ ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวเกตุในราศีกรกฎ กุมลัคนาของคุณ",
+          "text": "11 ถึง 19 พ.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 11 ถึง 19 พ.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง บุตร การงาน พี่น้อง ความสูญเสีย ศัตรู โชคลาภ และเคราะห์",
+          "title": "เรื่องตัวเอง บุตร และการงานมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
-      "good": 4,
-      "hard": 0,
-      "label": "พฤษภาคม 2027",
+      "good": 2,
+      "hard": 1,
+      "label": "พฤษภาคม 2570",
       "month": 5,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
+          "avoid": [
             "work",
+            "travel",
+            "study"
+          ],
+          "good": [
             "money",
             "love",
-            "health",
-            "travel",
-            "study",
             "home"
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 1.43, 3/4 agree [chinese 1.29, japanese 2, thaiIndian 0, western 1]",
-          "split": []
+          "result": "veryGood 0.81, 2/4 agree [chinese -0.57, japanese 2, thaiIndian 0, western 1]",
+          "split": [
+            "health"
+          ]
         },
         "topics": {
-          "health": "veryGood 1.5, 2/3 agree [chinese 2, thaiIndian 0, western 1]",
-          "home": "veryGood 1.25, 2/3 agree [chinese 1.5, thaiIndian 0, western 1]",
-          "love": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "money": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "study": "veryGood 1.5, 1/1 agree [chinese 1.5]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "veryGood 1, 1/1 agree [chinese 1]"
+          "health": "split 0, 1/3 agree [chinese -1, thaiIndian 0, western 1]",
+          "home": "good 0.25, 1/3 agree [chinese -0.5, thaiIndian 0, western 1]",
+          "love": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]",
+          "money": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]",
+          "study": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "travel": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "work": "avoid -0.5, 1/1 agree [chinese -0.5]"
         }
       },
       "tone": "good",
@@ -3492,18 +3972,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 田宅 ตำหนักบ้านที่ดิน นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 5 วัน และมีวันที่ต้องระวัง 1 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 田宅 ตำหนักบ้านที่ดิน นับตามเดือนจันทรคติ: 廉貞 化忌 · 右弼",
+          "text": "มีอุปสรรคจากเรื่องใกล้กันมากดดัน มีดาวช่วยอยู่ตรงนี้ · มีวันดี 4 วัน และมีวันที่ต้องระวัง 3 วัน",
           "title": "เดือนนี้เรื่องบ้าน ครอบครัว และที่ดินเด่นขึ้นมา",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -3512,44 +3992,38 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะทำงานสม่ำเสมอและจัดระเบียบ",
           "tone": "neutral"
-        },
-        {
-          "art": "thai",
-          "term": "ดาวจร: ดาวเกตุในราศีมิถุน กุมลัคนาของคุณ",
-          "text": "11 ถึง 19 มิ.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
-          "title": "เรื่องตัวเองมีความเคลื่อนไหว",
-          "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 2,
       "hard": 0,
-      "label": "มิถุนายน 2027",
+      "label": "มิถุนายน 2570",
       "month": 6,
       "together": {
         "overall": {
           "avoid": [],
           "good": [
             "work",
-            "money",
             "love",
             "health",
             "travel",
             "study",
             "home"
           ],
-          "mixed": [],
+          "mixed": [
+            "money"
+          ],
           "none": [],
-          "result": "veryGood 1, 2/4 agree [chinese 1, japanese 0, thaiIndian 0, western 1]",
+          "result": "veryGood 0.72, 2/4 agree [chinese 0.43, japanese 0, thaiIndian 0, western 1]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 1, 2/3 agree [chinese 1, thaiIndian 0, western 1]",
-          "home": "veryGood 1.5, 1/3 agree [chinese 1.5, japanese 0, thaiIndian 0]",
-          "love": "veryGood 1, 1/1 agree [chinese 1]",
-          "money": "veryGood 0.5, 1/1 agree [chinese 0.5]",
-          "study": "veryGood 1, 1/1 agree [chinese 1]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "veryGood 1, 1/2 agree [chinese 1, japanese 0]"
+          "health": "veryGood 0.75, 2/3 agree [chinese 0.5, thaiIndian 0, western 1]",
+          "home": "veryGood 0.5, 1/3 agree [chinese 0.5, japanese 0, thaiIndian 0]",
+          "love": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "money": "mixed 0, 1/1 agree [chinese 0]",
+          "study": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "travel": "veryGood 0.5, 1/1 agree [chinese 0.5]",
+          "work": "veryGood 0.5, 1/2 agree [chinese 0.5, japanese 0]"
         }
       },
       "tone": "good",
@@ -3588,7 +4062,7 @@
           "art": "western",
           "term": "ดาวพฤหัสบดีจรทำมุมโยคกับดาวพุธของคุณ ดาวเสาร์จรเล็งดาวพุธของคุณ และดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ และมุมที่เบากว่านี้อีก 2 มุม (ดาวจร)",
           "text": "ช่วงเติบโตและมีโชค เปิดโอกาสให้ความคิดของคุณ และกำลังแรงขึ้น ช่วงงานหนักและความรับผิดชอบ มาทดสอบความคิดของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น ช่วงเพ้อฝันและไม่แน่นอน ช่วยหนุนภาพแรกที่คนเห็นของคุณให้ราบรื่น แต่เริ่มจางลงแล้ว และยังมีเรื่องเล็กกว่านี้อีก 2 เรื่อง",
-          "title": "เรื่องที่เด่น: ความคิด และภาพแรกที่คนเห็น",
+          "title": "เรื่องที่เด่น: ความคิดและภาพแรกที่คนเห็น",
           "tone": "good",
           "topics": {
             "health": 1,
@@ -3608,8 +4082,8 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 官祿 ตำหนักการงาน นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 4 วัน และมีวันที่ต้องระวัง 3 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 官祿 ตำหนักการงาน นับตามเดือนจันทรคติ: 天機 化科 · 巨門 化忌 · 文曲",
+          "text": "มีโอกาสได้นำหรือมีคนเห็นผลงาน มีอุปสรรคตกตรงเรื่องนี้ มีดาวช่วยอยู่ตรงนี้ · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
           "title": "เดือนนี้เรื่องอาชีพและความสำเร็จเด่นขึ้นมา",
           "tone": "mixed",
           "topics": {
@@ -3631,15 +4105,15 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ ดาวอังคารในราศีกันย์ กุมดาวอังคาร และดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ ดาวเกตุในราศีพฤษภ เล็งดาวศุกร์ และดาวเสาร์ของคุณ",
-          "text": "13 ถึง 21 ก.ค. 2027 มีความเคลื่อนไหวเรื่องการเงิน ศัตรู ลาภผล ตัวเอง บ้าน คู่ครอง การงาน และโชคลาภ 20 ถึง 28 ก.ค. 2027 มีความเคลื่อนไหวเรื่องบุตร ความสูญเสีย เคราะห์ และโชคลาภ",
-          "title": "เรื่องโชคลาภ การเงิน และศัตรูมีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวอังคารในราศีกันย์ กุมดาวอังคารและดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ ดาวเกตุในราศีพฤษภ เล็งดาวศุกร์และดาวเสาร์ของคุณ",
+          "text": "13 ถึง 21 ก.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง บุตร การงาน พี่น้อง ความสูญเสีย ศัตรู โชคลาภ และเคราะห์ 13 ถึง 21 ก.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 20 ถึง 28 ก.ค. 2027 มีความเคลื่อนไหวเรื่องบ้าน ลาภผล คู่ครอง และเคราะห์",
+          "title": "เรื่องตัวเอง เคราะห์ และบุตรมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
       "good": 1,
       "hard": 0,
-      "label": "กรกฎาคม 2027",
+      "label": "กรกฎาคม 2570",
       "month": 7,
       "together": {
         "overall": {
@@ -3706,7 +4180,7 @@
           "art": "western",
           "term": "ดาวเสาร์จรเล็งดาวพุธของคุณ ดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ และดาวพลูโตจรเล็งลัคนาของคุณ (ดาวจร)",
           "text": "ช่วงงานหนักและความรับผิดชอบ มาทดสอบความคิดของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว ช่วงเพ้อฝันและไม่แน่นอน ช่วยหนุนภาพแรกที่คนเห็นของคุณให้ราบรื่น แต่เริ่มจางลงแล้ว ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว",
-          "title": "เรื่องที่เด่น: ความคิด และภาพแรกที่คนเห็น",
+          "title": "เรื่องที่เด่น: ความคิดและภาพแรกที่คนเห็น",
           "tone": "hard",
           "topics": {
             "health": 0,
@@ -3754,14 +4228,14 @@
         {
           "art": "thai",
           "term": "ดาวจร: ดาวอังคารในราศีตุลย์ กุมดาวอาทิตย์ของคุณ",
-          "text": "18 ถึง 26 ส.ค. 2027 มีความเคลื่อนไหวเรื่องพี่น้อง",
-          "title": "เรื่องพี่น้องมีความเคลื่อนไหว",
+          "text": "18 ถึง 26 ส.ค. 2027 มีความเคลื่อนไหวเรื่องการเงิน",
+          "title": "เรื่องการเงินมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
       "good": 0,
       "hard": 3,
-      "label": "สิงหาคม 2027",
+      "label": "สิงหาคม 2570",
       "month": 8,
       "together": {
         "overall": {
@@ -3826,9 +4300,9 @@
         },
         {
           "art": "western",
-          "term": "ดาวพฤหัสบดีจรทำมุมโยคกับดาวอาทิตย์ของคุณ และดาวเสาร์จรเล็งดาวพุธของคุณ (ดาวจร)",
+          "term": "ดาวพฤหัสบดีจรทำมุมโยคกับดาวอาทิตย์ของคุณและดาวเสาร์จรเล็งดาวพุธของคุณ (ดาวจร)",
           "text": "ช่วงเติบโตและมีโชค เปิดโอกาสให้ตัวตนข้างในของคุณ และกำลังแรงขึ้น ช่วงงานหนักและความรับผิดชอบ มาทดสอบความคิดของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว",
-          "title": "เรื่องที่เด่น: ตัวตนข้างใน และความคิด",
+          "title": "เรื่องที่เด่น: ตัวตนข้างในและความคิด",
           "tone": "mixed",
           "topics": {
             "study": -1,
@@ -3851,18 +4325,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 遷移 ตำหนักเดินทาง นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 4 วัน และมีวันที่ต้องระวัง 2 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 遷移 ตำหนักเดินทาง นับตามเดือนจันทรคติ: 天梁 化科",
+          "text": "มีโอกาสได้นำหรือมีคนเห็นผลงาน · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
           "title": "เดือนนี้เรื่องการเดินทาง การย้ายที่ และโอกาสจากข้างนอกเด่นขึ้นมา",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 1,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 2,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -3874,20 +4348,22 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ ดาวเกตุในราศีพฤษภ เล็งดาวศุกร์ และดาวเสาร์ของคุณ",
-          "text": "14 ถึง 22 ก.ย. 2027 มีความเคลื่อนไหวเรื่องการเงิน ศัตรู ลาภผล ตัวเอง บ้าน คู่ครอง การงาน และโชคลาภ 14 ถึง 22 ก.ย. 2027 มีความเคลื่อนไหวเรื่องบุตร ความสูญเสีย เคราะห์ และโชคลาภ",
-          "title": "เรื่องโชคลาภ การเงิน และศัตรูมีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวเกตุในราศีพฤษภ เล็งดาวศุกร์และดาวเสาร์ของคุณ",
+          "text": "14 ถึง 22 ก.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง บุตร การงาน พี่น้อง ความสูญเสีย ศัตรู โชคลาภ และเคราะห์ 14 ถึง 22 ก.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 14 ถึง 22 ก.ย. 2027 มีความเคลื่อนไหวเรื่องบ้าน ลาภผล คู่ครอง และเคราะห์",
+          "title": "เรื่องตัวเอง เคราะห์ และบุตรมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
-      "good": 1,
+      "good": 0,
       "hard": 1,
-      "label": "กันยายน 2027",
+      "label": "กันยายน 2570",
       "month": 9,
       "together": {
         "overall": {
           "avoid": [
             "money",
+            "love",
+            "travel",
             "study"
           ],
           "good": [
@@ -3895,22 +4371,19 @@
             "health",
             "home"
           ],
-          "mixed": [
-            "love",
-            "travel"
-          ],
+          "mixed": [],
           "none": [],
-          "result": "mixed 0.03, 3/4 agree [chinese -0.07, japanese 0.5, thaiIndian 0, western -0.33]",
+          "result": "mixed -0.16, 2/4 agree [chinese -0.64, japanese 0.5, thaiIndian 0, western -0.33]",
           "split": []
         },
         "topics": {
-          "health": "veryGood 0.5, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "home": "veryGood 0.5, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
-          "study": "avoid -0.75, 2/2 agree [chinese -0.5, western -1]",
-          "travel": "mixed -0.25, 0/2 agree [chinese 0.5, western -1]",
-          "work": "veryGood 0.67, 2/3 agree [chinese 0, japanese 1, western 1]"
+          "health": "good 0.25, 1/3 agree [chinese -0.5, japanese 1, thaiIndian 0]",
+          "home": "good 0.25, 1/3 agree [chinese -0.5, japanese 1, thaiIndian 0]",
+          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "money": "avoid -1, 2/2 agree [chinese -1, japanese -1]",
+          "study": "avoid -1, 2/2 agree [chinese -1, western -1]",
+          "travel": "avoid -0.75, 2/2 agree [chinese -0.5, western -1]",
+          "work": "veryGood 0.5, 2/3 agree [chinese -0.5, japanese 1, western 1]"
         }
       },
       "tone": "mixed",
@@ -3967,18 +4440,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 疾厄 ตำหนักสุขภาพ นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 3 วัน และมีวันที่ต้องระวัง 2 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 疾厄 ตำหนักสุขภาพ นับตามเดือนจันทรคติ: 化忌 命宮 · 祿存",
+          "text": "มีอุปสรรคที่กระทบตัวคุณเอง มีดาวช่วยอยู่ตรงนี้ · มีวันดี 2 วัน และมีวันที่ต้องระวัง 4 วัน",
           "title": "เดือนนี้ร่างกายและพลังกายเป็นเรื่องหลัก เป็นช่วงที่ต้องดูแลตัวเอง",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 2,
-            "home": 1,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -3990,43 +4463,43 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวอังคารในราศีพิจิก กุมดาวศุกร์ และดาวเสาร์ของคุณ ดาวเกตุในราศีเมษ เล็งดาวอาทิตย์ของคุณ",
-          "text": "2 ถึง 10 ต.ค. 2027 มีความเคลื่อนไหวเรื่องบุตร ความสูญเสีย เคราะห์ และโชคลาภ 14 ถึง 22 ต.ค. 2027 มีความเคลื่อนไหวเรื่องพี่น้อง",
-          "title": "เรื่องบุตร ความสูญเสีย และเคราะห์มีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวอังคารในราศีพิจิก กุมดาวศุกร์และดาวเสาร์ของคุณ ดาวเกตุในราศีเมษ เล็งดาวอาทิตย์ของคุณ",
+          "text": "2 ถึง 10 ต.ค. 2027 มีความเคลื่อนไหวเรื่องบ้าน ลาภผล คู่ครอง และเคราะห์ 14 ถึง 22 ต.ค. 2027 มีความเคลื่อนไหวเรื่องการเงิน",
+          "title": "เรื่องบ้าน ลาภผล และคู่ครองมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
-      "label": "ตุลาคม 2027",
+      "label": "ตุลาคม 2570",
       "month": 10,
       "together": {
         "overall": {
           "avoid": [
-            "money"
+            "money",
+            "love",
+            "health",
+            "home"
           ],
           "good": [
             "work",
-            "health",
-            "travel",
-            "study"
+            "travel"
           ],
-          "mixed": [
-            "love",
-            "home"
-          ],
+          "mixed": [],
           "none": [],
-          "result": "veryGood 0.63, 1/3 agree [chinese -0.07, japanese 1.33, thaiIndian 0]",
-          "split": []
+          "result": "good 0.35, 1/3 agree [chinese -0.64, japanese 1.33, thaiIndian 0]",
+          "split": [
+            "study"
+          ]
         },
         "topics": {
-          "health": "veryGood 0.5, 1/2 agree [chinese 0.5, thaiIndian 0]",
-          "home": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -0.5, 1/1 agree [chinese -0.5]",
-          "study": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]",
-          "travel": "veryGood 0.5, 1/2 agree [chinese 0, japanese 1]",
-          "work": "veryGood 1, 1/2 agree [chinese 0, japanese 2]"
+          "health": "avoid -0.5, 1/2 agree [chinese -0.5, thaiIndian 0]",
+          "home": "avoid -0.5, 1/2 agree [chinese -0.5, thaiIndian 0]",
+          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "money": "avoid -1, 1/1 agree [chinese -1]",
+          "study": "split 0, 1/2 agree [chinese -1, japanese 1]",
+          "travel": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]",
+          "work": "veryGood 0.75, 1/2 agree [chinese -0.5, japanese 2]"
         }
       },
       "tone": "good",
@@ -4037,7 +4510,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛亥 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ทั้งสองช่วงต้องออกแรงมากกว่าปกติ มีคนช่วยในเรื่องบ้านและคู่ครอง และเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ทั้งสองช่วงต้องออกแรงมากกว่าปกติ มีคนช่วยในเรื่องครอบครัวและผู้ใหญ่",
           "title": "เรื่องเงินประจำมาก่อน แล้วตามด้วยเรื่องแรงกดดัน",
           "tone": "hard",
           "topics": {
@@ -4086,18 +4559,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 財帛 ตำหนักทรัพย์ นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 5 วัน และมีวันที่ต้องระวัง 2 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 財帛 ตำหนักทรัพย์ นับตามเดือนจันทรคติ: 巨門 化祿 · 太陽 化權 · 文昌 化忌 · 化忌 命宮 · 擎羊",
+          "text": "มีโชคลาภจากเรื่องใกล้กันมาช่วย มีโอกาสได้นำหรือมีคนเห็นผลงาน มีอุปสรรคจากเรื่องใกล้กันมากดดัน มีอุปสรรคที่กระทบตัวคุณเอง มีดาวร้ายอยู่ตรงนี้ · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
           "title": "เดือนนี้เรื่องเงินและการหารายได้เด่นขึ้นมา",
-          "tone": "good",
+          "tone": "hard",
           "topics": {
-            "health": 1,
-            "home": 1,
-            "love": 1,
-            "money": 2,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -2,
+            "study": -1,
+            "travel": -1,
+            "work": -1
           }
         },
         {
@@ -4109,42 +4582,43 @@
         },
         {
           "art": "thai",
-          "term": "ดาวจร: ดาวอังคารในราศีธนู เล็งลัคนาของคุณ ดาวพฤหัสบดีในราศีกันย์ กุมดาวอังคาร และดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ ดาวเกตุในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคาร และดาวพุธของคุณ",
-          "text": "12 ถึง 20 พ.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง 13 ถึง 21 พ.ย. 2027 มีความเคลื่อนไหวเรื่องการเงิน ศัตรู ลาภผล ตัวเอง บ้าน คู่ครอง การงาน และโชคลาภ",
-          "title": "เรื่องตัวเอง การเงิน และศัตรูมีความเคลื่อนไหว",
+          "term": "ดาวจร: ดาวพฤหัสบดีในราศีกันย์ กุมดาวอังคารและดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวเกตุในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ",
+          "text": "13 ถึง 21 พ.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง บุตร การงาน พี่น้อง ความสูญเสีย ศัตรู โชคลาภ และเคราะห์ 13 ถึง 21 พ.ย. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
+          "title": "เรื่องตัวเอง บุตร และการงานมีความเคลื่อนไหว",
           "tone": "neutral"
         }
       ],
-      "good": 3,
-      "hard": 1,
-      "label": "พฤศจิกายน 2027",
+      "good": 2,
+      "hard": 2,
+      "label": "พฤศจิกายน 2570",
       "month": 11,
       "together": {
         "overall": {
-          "avoid": [],
-          "good": [
-            "work",
+          "avoid": [
             "money",
-            "love",
-            "health",
-            "travel"
-          ],
-          "mixed": [
             "study",
             "home"
           ],
+          "good": [
+            "love",
+            "travel"
+          ],
+          "mixed": [],
           "none": [],
-          "result": "veryGood 0.81, 2/4 agree [chinese -0.07, japanese 1.5, thaiIndian 0, western 1]",
-          "split": []
+          "result": "good 0.43, 2/4 agree [chinese -1.21, japanese 1.5, thaiIndian 0, western 1]",
+          "split": [
+            "work",
+            "health"
+          ]
         },
         "topics": {
-          "health": "veryGood 0.5, 1/3 agree [chinese 0, thaiIndian 0, western 1]",
-          "home": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "love": "veryGood 1, 1/2 agree [chinese 0, japanese 2]",
-          "money": "veryGood 0.5, 1/2 agree [chinese 0, japanese 1]",
-          "study": "mixed 0, 1/1 agree [chinese 0]",
-          "travel": "veryGood 1, 1/2 agree [chinese 0, japanese 2]",
-          "work": "good 0.25, 1/2 agree [chinese -0.5, japanese 1]"
+          "health": "split 0, 1/3 agree [chinese -1, thaiIndian 0, western 1]",
+          "home": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
+          "love": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
+          "money": "avoid -0.5, 1/2 agree [chinese -2, japanese 1]",
+          "study": "avoid -1, 1/1 agree [chinese -1]",
+          "travel": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
+          "work": "split -0.25, 1/2 agree [chinese -1.5, japanese 1]"
         }
       },
       "tone": "good",
@@ -4155,7 +4629,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 壬子 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงต้องออกแรงมากกว่าปกติ ระวังเรื่องบ้านและคู่ครอง และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยในเรื่องบ้านและคู่ครอง และเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงต้องออกแรงมากกว่าปกติ ระวังเรื่องบ้านและคู่ครอง และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยในเรื่องครอบครัวและผู้ใหญ่",
           "title": "เรื่องแรงกดดันมาก่อน แล้วตามด้วยเรื่องตำแหน่ง",
           "tone": "hard",
           "topics": {
@@ -4183,7 +4657,7 @@
           "art": "western",
           "term": "ดาวยูเรนัสจรทำมุมโยคกับลัคนาของคุณ ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเสาร์จรกุมดาวจันทร์ของคุณ (ดาวจร)",
           "text": "คลื่นความเปลี่ยนแปลงกะทันหัน เปิดโอกาสให้ภาพแรกที่คนเห็นของคุณ แต่เริ่มจางลงแล้ว ช่วงเปลี่ยนแปลงลึก ๆ มาทดสอบภาพแรกที่คนเห็นของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่ความรู้สึกของคุณ และกำลังแรงขึ้น",
-          "title": "เรื่องที่เด่น: ภาพแรกที่คนเห็น และความรู้สึก",
+          "title": "เรื่องที่เด่น: ภาพแรกที่คนเห็นและความรู้สึก",
           "tone": "hard",
           "topics": {
             "health": -1,
@@ -4204,18 +4678,18 @@
         },
         {
           "art": "ziwei",
-          "term": "ตำหนักประจำเดือน (流月) 子女 ตำหนักบุตร นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 6 วัน และมีวันที่ต้องระวัง 1 วัน",
+          "term": "ตำหนักประจำเดือน (流月) 子女 ตำหนักบุตร นับตามเดือนจันทรคติ: 武曲 化忌",
+          "text": "มีอุปสรรคจากเรื่องใกล้กันมากดดัน · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน",
           "title": "เดือนนี้เรื่องลูก ลูกศิษย์ งานสร้างสรรค์ และความสนุกเด่นขึ้นมา",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
-            "health": 1,
-            "home": 2,
-            "love": 1,
-            "money": 1,
-            "study": 1,
-            "travel": 1,
-            "work": 1
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
           }
         },
         {
@@ -4224,45 +4698,37 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะเริ่มอะไรใหม่ และลงมือตามความคิดของตัวเอง",
           "tone": "neutral"
-        },
-        {
-          "art": "thai",
-          "term": "ดาวจร: ดาวอังคารในราศีธนู เล็งลัคนาของคุณ",
-          "text": "13 ถึง 21 ธ.ค. 2027 มีความเคลื่อนไหวเรื่องตัวเอง",
-          "title": "เรื่องตัวเองมีความเคลื่อนไหว",
-          "tone": "neutral"
         }
       ],
-      "good": 1,
+      "good": 0,
       "hard": 2,
-      "label": "ธันวาคม 2027",
+      "label": "ธันวาคม 2570",
       "month": 12,
       "together": {
         "overall": {
           "avoid": [
             "work",
             "money",
-            "health",
-            "travel"
-          ],
-          "good": [],
-          "mixed": [
             "love",
+            "health",
+            "travel",
             "study",
             "home"
           ],
+          "good": [],
+          "mixed": [],
           "none": [],
-          "result": "avoid -0.67, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]",
+          "result": "avoid -0.86, 3/4 agree [chinese -0.57, japanese -1, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "avoid -0.5, 1/3 agree [chinese 0, thaiIndian 0, western -1]",
-          "home": "mixed -0.25, 1/3 agree [chinese 0.5, thaiIndian 0, western -1]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -0.5, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 1/1 agree [chinese 0]",
-          "travel": "avoid -0.5, 1/2 agree [chinese 0, japanese -1]",
-          "work": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]"
+          "health": "avoid -0.75, 2/3 agree [chinese -0.5, thaiIndian 0, western -1]",
+          "home": "avoid -0.75, 2/3 agree [chinese -0.5, thaiIndian 0, western -1]",
+          "love": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "money": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
+          "study": "avoid -0.5, 1/1 agree [chinese -0.5]",
+          "travel": "avoid -0.75, 2/2 agree [chinese -0.5, japanese -1]",
+          "work": "avoid -1, 2/2 agree [chinese -1, japanese -1]"
         }
       },
       "tone": "hard",

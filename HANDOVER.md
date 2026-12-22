@@ -963,3 +963,102 @@ A 10-year export with every art and Good days used to run in the page, one step 
 **Limits.** No source found for cockroach, for a storm, an exam or being stabbed in Thai, or for scorpion in the Thai pages, so these are missing or have other books only. Miller's lines on women's virtue and the Chinese line on death in a storm are left out. A misspelt Thai word is only caught when it is the whole subject of the query.
 
 **Tests.** `src/pages/dreams/search.test.ts` keeps the 180 audit queries at 95% or more and the 40 later ones at 90% or more (`queries.fixture.ts`). Also `src/core/text/search.test.ts`, `src/pages/signs/search.test.ts` and the search box in `src/pages/shelf/shelf.test.tsx`.
+
+## One choice, one answer (J22, added 22 December 2026)
+
+**The day.** `src/pages/today/dayAnswer.ts` works out the day once for both Home's line (`TodayLine.tsx`) and Today (`DayReading.tsx`): the choice of what to see, the arts switched off on the page, the saved purpose and place, and "Combine the arts". Use it for anything else that states today's luck. When several arts are not combined, Home groups them by grade and gives no single verdict.
+
+**One art.** `combineRow` in `src/core/agree` takes `solo: true`. The verdict is then the art's own grade (`soloVerdict`), never lifted to "Very good", and the result carries `solo` so `AgreeBlock` leaves out every count of arts and uses the art's own word (`soloWord.ts`). Good days, Year ahead and Compatibility pass it when one art is read. In Year ahead and Compatibility the art's own tone is the overall tone.
+
+**Year ahead.** A chosen art with no months gets a card with the true reason (`Silent` in `YearAheadPage.tsx`): birth time missing, feng shui, Saju, or nothing to mark. J36 fills the months in; the card then goes away by itself. Best and hardest months are in calendar order, and months that tie for third place are all listed. The printed year has the Chinese day-by-day months and the element guide only when Bazi is in the choice.
+
+**Lists that follow the choice.** `useCultureFilter(options)` (`src/shared/lens/useCultureFilter.ts`) starts a page's filter on the choice and starts it again when the choice changes. Its value is one culture, `'mine'` (several cultures: a family or a mix) or null. Test entries with `inFilter`. `LensNote` is the line with "Show all", or "nothing here from this tradition yet". Used by Charms, Places to pray, Signs, Home and Festivals.
+- Stones: `src/sections/charms/traditions.ts`. A stone has a tradition only when its own entry or sources say so. There are no Japanese or Korean stones, so those choices show all.
+- Places: `src/sections/pray/traditions.ts`, from the kind of place and the country, plus seven named exceptions. Everything in Thailand is Thai except the Shinto shrine. A place that fits none of the six traditions shows only under "All". A new temple that holds another tradition's god needs a line in `ALSO`.
+
+**Thai + Chinese.** `MIXES` in `lens.ts`, saved as `mix:thai-chinese`. `lensFamily` is null for a mix; use `lensCultures`.
+
+**Birth details not filled in.** `isUnfilled(person)` in `people.ts`: the form still equals `DEFAULT_FORM`. Such a person has no chart, so `usePerson()` is null and pages show their general or "enter birth details" state. Someone really born then presses "They are right as they are", saved as `confirmed` on the person.
+
+**Dates.** `src/i18n/dates.ts`: `longDate`, `shortDate`, `monthYear`, `yearIn`. Thai years are พ.ศ. with no label. Exports, calendar files and saved dates stay ISO. `thaiOf(name)` in `src/i18n/thai.ts` puts the space in "ของ Tester".
+
+**Limits.** Years inside each art's own Readings card are not converted yet. The month grid's "best days" still lists days already past.
+
+**Tests.** `src/shared/lens/oneAnswer.test.tsx` checks all nine arts on Today, Year ahead and Compatibility; `lens.test.ts` has the mix and the filters.
+
+## Feng shui: homes read by the period running now (J24, added 22 December 2026)
+
+**Two periods.** A home's chart (`natalChart`) keeps the period it was built in. How strong each star is follows `periodAt(date)` in `src/arts/flyingstars/flyingstars.ts`: 8 until early February 2024, then 9, then 1 from February 2044. `readSector` and `readSectors` take that period as a required argument (`now`), so a caller cannot forget it. The reading, the home view, the calendar, the compass page (`houseAnswer(..., today)`) and the Good days stars all use the date being read.
+
+**Rules**
+- Four patterns are about the building's own period star (旺山旺向, 上山下水, 雙星到向, 雙星到坐). They fade when that period ends: `isPastFormation`. The text then says "From 2004 to 2023 …" and sends the reader to the room notes. The other patterns stay.
+- `layoutMood` gives the opening sentence. A layout with a good and a bad pattern is "mostly strong, with one thing to watch", and `mainFormations` always names that thing.
+- The Sickness Star 2 is out of season in Period 9, though it is two steps ahead (`timeliness`). Counted as rising, it offered rooms with a 2 and a 5 as bedrooms.
+- `touchyMoney`: a part with a money star in season and a 5 beside it gets one sentence (use it, no drilling, something metal). It is left out of the "busy" and "quiet" lists.
+- `homeAdvice` picks the three answers: the star of the period now first, then the next period's, less for a 5 in the square, then the person's own good directions. If the best bedroom is also the part to leave alone this year, or the workroom, it offers another.
+- `visitKinds` always says something, for every star, with or without a home (`VisitList.tsx`). "Good luck arrives" is for the star of the period now.
+- 太歲 joins 五黃, 二黑, 歲破 and 三煞 in the warnings for building, moving and the bed, not for trips. The month's 三煞 counts for renovation only.
+- Bed and door (`agree` in `src/sections/house/directions.ts`): one of the person's four good directions that Thai custom favours, else one it does not avoid. West, when it is good in feng shui, is shown with both views. This part shows only when "What to see" includes Thai. `disturbedNow` adds the coming year from December.
+- An element's direction (`src/planner/elements.ts`) is a side of town or of a room. Which way to face is decided by the Eight Mansions directions only.
+
+**Thai years.** `thaiYear` and `typedYear` in `src/i18n/thai.ts`. The feng shui reading, Lucky home and the compass print พ.ศ. in Thai, and the year-built boxes take 2558 or 2015. Homes are still saved in ค.ศ.
+
+**Sources.** masterseanchan.com (2027 stars; Period 9), hk01.com 60415180 (2026 stars), masteryapfengshui.pages.dev (the chart is fixed, the strength changes), hao.cnyes.com 273365 (太歲, 歲破, 三煞), wofs.com 18017 (Period 8 homes weaken), lovetoknow.com (the bed follows your own number), sleepfoundation.org (north for everyone).
+
+**Limits.** Teachers disagree on whether an old home keeps its period. The app keeps it, as the Shen school does, and changes only the strength. No source gives a fixed rule for an old 旺山旺向, so the text says only that its time has passed. A big renovation is not treated as a new period. The Year ahead page is J36; condos, the room plan and Vastu are J42. The article's Thai text keeps ค.ศ. years, as the test for every article asks.
+
+**Tests.** `src/arts/flyingstars/period.test.ts`, `src/sections/house/directions.test.ts`, and the element guide test in `src/planner/planner.test.tsx`.
+
+## Good days you can rely on (J25, added 22 December 2026)
+
+**The rule for all arts.** `best` is only picked from hours the slot table rates good, and an hour's `use` line (`src/calendar/gooddays/hourUse.ts`) follows its rating: a poor hour never says "good for". `reliable.test.ts` checks this for Bazi, Thai, Korean, Western, Hindu and Zi Wei. A warning that shouldn't move the score is `t.bad(0, …)`.
+
+- **Chinese** (`src/arts/bazi/dayTaboos.ts`, `rateDay.ts`). 月破 is a ban unless the purpose is on the short list the 協紀辨方書 allows (`BREAK_ALLOWS`). 餘事勿取 caps everything not listed at Fair. Weddings: 歲破, 四離, 四絕 (the day before the solstice, equinox or season) and 三娘煞 take points and stop "Excellent", never ban. `judgeHour()` rates an hour for both the table and the best time. The 23:00 half of the Rat hour is `lateHour` in `core/almanac`, counted with the next day.
+- **Zi Wei** (`flow.ts` `judgeFlow`, `judgeMonth`; `goodDays.ts`; `yearAhead.ts`). One verdict for Good days, both calendars and Year ahead. An empty palace borrows the opposite palace's stars, as the reading does. Months use the month's own stem (五虎遁). An hour also counts what reaches the palace from its three partner palaces.
+- **Numerology.** The best Personal Day for a matter stands as Good even under a test number, so nobody goes months without a good day.
+- **Hindu** (`limbFaults` in `src/arts/vedic/goodDays.ts`). For new starts: new moon, Mahapata yogas and the Moon in the 8th sign make a stretch poor; a Rikta tithi or a fierce or sharp star makes it fair at best. The stretch is cut at the minute it begins or ends. A day with no good stretch can't be Good.
+- **Thai** (`thaiDays.ts` `kalaClash`, `rahuNight`; `goodDays.ts` `HARSH_FOR`). ธงชัย or อธิบดี on the same weekday as อุบาทว์ or โลกาวินาศ counts as bad (every Monday to 15 April 2027). ทลิทโท suits asking for things, โจโร contests, เพชฌฆาต rulings and amulets. Wednesday 18:00 to Thursday 06:00 is Rahu's: กาลกิณี for Friday births, ศรี for Wednesday-daytime births. The calendar prints both sets of กาลโยค weekdays in the month the Thai year turns (16 April, วันเถลิงศก).
+- **Korean** (`daeun.ts` `sajuVerdict`). A year's stem (1) and branch (1.5) count for 용신/희신 or against 기신/구신; clashes and combinations add or take half a point at most; 2 points make it easy or hard. A 12직 officer that names the matter makes the day Good. 삼재 is a reminder with no points, since it covers three whole years.
+- **Western** (`goodDays.ts`). Surgery, treatment, dental and cosmetic dates name the body part of the Moon's sign. The app doesn't know which part is treated, so this takes no points, except teeth when the Moon is in Aries (the head).
+
+**Sources.** 協紀辨方書 卷三, 卷六, 卷十 (zh.wikisource.org); 歲破 today.line.me/tw/v3/article/jMNGaL; 三娘煞 skillon.com topic 2702; ฤกษ์ komchadluek.net/amulet/518448 and atime.live/chillon/templeandmutelu/2565; กาลโยค clash horoverse.org/auspicious/2026-09/business; body parts en.wikipedia.org/wiki/Zodiac_Man; New Moon cafeastrology.com/timingwiththemoon2.html. pro360.com.tw puts 四離 and 四絕 on the day itself; we follow the classic, which puts them the day before.
+
+**Limits.** Judgements, not textbook rules: the Korean half-point limit and 2-point line, the Zi Wei month and hour weights, the numerology rule, and the size of the wedding costs. That Rahu's night is unlucky for Friday births comes from the app's own ทักษา table; no outside page was opened for it. Korean days never reach Excellent for most matters, because one rule decides them.
+
+**Shares.** 200 births, 24 days of 2027 (Hindu and Western 60 births), before → after:
+
+| | Before | After |
+|---|---|---|
+| Bazi, any matter: Excellent/Good/Fair/Avoid | 0.4/8.3/54.8/36.5 | 0.3/6.9/51.7/41.1 |
+| Zi Wei births with no good hour in the 24 days | 58 of 200 | 0 |
+| Zi Wei months good/mixed/hard | 88/11/1 | 19/73/8 |
+| Numerology births with no good wedding day in the sample | 32 of 200 | 12 |
+| Hindu hours good/fair/poor | 33/10/57 | 16/22/62 |
+| Thai, any matter | 3.4/14.8/27.7/54.1 | 3.4/14.8/27.7/54.1 |
+| Korean years easy/mixed/hard | 16/38/46 | 26/43/31 |
+| Korean ten-year stretches easy/mixed/hard | 14/44/42 | 17/65/19 |
+| Korean, any matter: Good/Fair/Avoid | 9/72/19 | 21/60/19 |
+| Korean money days that are Good | 0% | 20% |
+| Western, any matter | 4.4/17.4/57.4/20.9 | the same |
+
+**Tests.** `src/calendar/gooddays/reliable.test.ts`. Changed: the 2 March 2026 Bhadra case in `gooddays.test.ts` (no best time that day, as it is Rikta and then Bhadra) and `slots-thaivedic.test.ts` (a long bad stretch is one slot; choghadiya cases use prayer, which the new cuts don't touch).
+
+## Smaller wrong answers in the arts (J26, added 22 December 2026)
+
+**Thai.** Between latitudes 5.5 and 20.5 N the rising sign comes from the book table, as before. Elsewhere the count still starts at sunrise, but the time each sign takes to rise is worked out for the birth latitude, and the reading says so. Near the poles, where some signs never rise, no rising sign is given. A birth close to a border gets the other sign's description too. The yearly ทักษา centre for Jupiter and the ฤกษ์ number are corrected, and ตนุเศษ means the inner self (sources: maau.app/learn/tanuset, sana-anong5.blogspot.com 2015/11). `thaiList` joins a pair with no space ("งานและเงิน"), and keeps the space when an item already holds และ.
+
+**Saju.** `src/arts/saju/chart.ts`: 억부 (strength) decides. 조후 (climate) leads only in the winter months (Fire) or summer months (Water), when 궁통보감 lists that element and the chart holds under 10% of it (`CLIMATE_LACK`). If the element that feeds the useful one is already 30% or more, it counts as harmful and the second strength element helps instead. Year texts name the element that makes a year hard. Holidays: 노동절 from 2026, 제헌절 public before 2008 and from 2026 (weekly.khan.co.kr 202604281408001). Substitute holidays are still not shown.
+
+**Bazi.** `luckNow.ts` finds the ten-year stretch by its start date; use it, never the year alone. Labels run "2021 to 2031". `pattern.ts` has the blade pattern for yang stems only (戊 己 in 巳 午 stay Resource, a school choice). Kui Gang is 庚辰 庚戌 壬辰 戊戌, without 壬戌. Golden God is a 甲 day with the hours 乙丑 己巳 癸酉. Combinations count by the element they build, so one that builds a harmful element lowers the score. `lucky.ts` `against()` gives the true reason for each replaced element. Very strong and very weak charts say in plain mode that another school reads them the other way (follow charts).
+
+**Western.** Lilith was 180° off. Return dates are found by bisection, and the solar return on its exact day. A 5-5 tie says so. Day or night follows the horizon. The Moon with no birth time shows both signs if it changed sign that day, has no aspects and stays out of the match score. Good days (`src/arts/western/goodDays.ts`) still uses the noon Moon there: that is J25's file.
+
+**Vedic.** `vedicRole` in `src/arts/vedic/lucky.ts` gives good, avoid, only or plain. "Only" means a colour for money or love and not every day. Today uses the same function, so the two pages cannot disagree.
+
+**Zi Wei.** The six harsh stars show ✓ (behaves) or ! (harsh) on the board; ▲ ▼ is for the other stars. 七殺朝斗 names 紫微 天府 in 寅 申 and 武曲 天府 in 子 午.
+
+**At a glance.** `src/systems/together.ts` uses `plainHeadline` first. Row names are everyday words with the term in brackets, and a test in `groups.test.ts` keeps it so for the three arts, in both languages.
+
+**Limits.** Climate and helper thresholds (10%, 30%) are the app's own choice; schools differ. Thai Bazi and Saju readings still print Western years in ranges (J48).
+
+**Golden files.** 30 files under `src/golden/__snapshots__` and `src/reading/__snapshots__` need `-u` after merging.

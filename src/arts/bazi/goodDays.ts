@@ -1,86 +1,67 @@
 // Bazi's Good days scorer, Chinese 擇日: the almanac finder (rateDay.ts) plus the Bazi chart, shaped as an ArtDay,
 // with the day broken into its twelve double hours (時辰), each rated by its hour god
 // (黃道 / 黑道), the almanac's hour lists and, with a chart, clashes and useful elements.
-import { CLASH_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
+import { CLASH_USE, CLASH_YOU_USE, LUCKY_WEAK_USE, NOTHING_USE, UNLUCKY_EASED_USE, WARNED_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
 import type { Tr } from '../../i18n/lang.ts'
-import { Solar, type Lunar } from 'lunar-typescript'
+import { Solar } from 'lunar-typescript'
 import { almanacFor, type Almanac, type AlmanacHour } from '../../core/almanac/almanac.ts'
-import { rateDay, type FindOptions } from './rateDay.ts'
+import { judgeHour, nextDayClash, rateDay, type FindOptions, type HourVerdict } from './rateDay.ts'
 import type { Purpose, Role } from '../../calendar/purposes.ts'
 import { doubleHours } from '../../calendar/gooddays/doubleHours.ts'
-import { SIX_CLASH, pairKey, BRANCHES, BRANCH_INFO, STEM_INFO, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { SIX_CLASH, pairKey, BRANCH_INFO, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { assessPillar } from './flow.ts'
 import type { ArtDay, DayCtx, SlotRating, TimeSlot } from '../../calendar/gooddays/types.ts'
 import { gdWords } from '../../calendar/gooddays/wordSet.ts'
 import type { GoodDaysWords } from '../../calendar/gooddays/words.types.ts'
 import type { ChineseDayFacts } from './goodDaysWords.ts'
+import type { DayRules } from './dayTaboos.ts'
 
 const clashes = (a: Branch, b: Branch) => SIX_CLASH.has(pairKey(a, b))
 
-/**
- * One hour rated by exactly the points bestHours (rateDay.ts) gives it, so the hours the
- * day's best time names always come out good; the rest are fair or poor.
- */
-function rateHour(h: AlmanacHour, dayClash: Branch, purpose: Purpose, chart: FindOptions['chart'], w: GoodDaysWords['chinese'], semi: (xs: string[]) => string): { rating: SlotRating; note: string; use?: Tr } {
-  const use = h.branch === dayClash ? CLASH_USE : godUse(h.god)
-  const notes: string[] = [w.pathHour(h.lucky, h.god)]
-  let score = h.lucky ? 2 : -1
-  let poor = false
-  if (h.branch === dayClash) {
-    score -= 2
-    notes.push(w.clashDay)
-  }
-  const fits = purpose.terms.filter((t) => h.yi.includes(t))
-  if (fits.length) {
-    score += 1
-    notes.push(w.suits(fits))
-  }
-  const against = purpose.terms.filter((t) => h.ji.includes(t))
-  if (against.length) {
-    score -= 2
-    poor = true
-    notes.push(w.avoid(against))
-  } else if (h.ji.includes('诸事不宜')) {
-    poor = true
-    notes.push(w.nothing)
-  }
-  if (chart) {
-    const day = chart.pillars.find((p) => p.key === 'day')!
-    const year = chart.pillars.find((p) => p.key === 'year')!
-    if (clashes(h.branch, day.branch)) return { rating: 'poor', note: semi([...notes, w.clashMyDay(day.branch)]), use }
-    const el = BRANCH_INFO[h.branch].element
-    if (chart.strength.favourable.includes(el)) {
-      score += 1
-      notes.push(w.elHelps(el))
-    }
-    if (chart.strength.favourable.includes(STEM_INFO[h.stem].element)) score += 0.5
-    if (chart.strength.unfavourable.includes(el)) {
-      score -= 0.5
-      notes.push(w.elWeak(el))
-    }
-    if (clashes(h.branch, year.branch)) notes.push(w.clashMyYear(year.branch))
-  }
-  const rating: SlotRating = score >= 2 ? 'good' : poor || score < 0 ? 'poor' : 'fair'
-  return { rating, note: semi(notes), use }
+/** What the hour is good for, agreeing with its rating: a lucky hour god never speaks for an hour the day or the chart rules out. */
+function hourUse(h: AlmanacHour, v: HourVerdict): Tr | undefined {
+  if (v.clashDay) return CLASH_USE
+  if (v.clashMyDay) return CLASH_YOU_USE
+  if (v.rating === 'poor' && h.lucky) return v.against.length ? WARNED_USE : NOTHING_USE
+  if (v.rating === 'fair' && v.nothing) return NOTHING_USE
+  if (v.rating === 'fair') return h.lucky ? LUCKY_WEAK_USE : UNLUCKY_EASED_USE
+  return godUse(h.god)
 }
 
-function chineseSlots(a: Almanac, l: Lunar, ctx: DayCtx, chart: FindOptions['chart'], words: GoodDaysWords): TimeSlot[] {
-  // The late 子 hour (23:00–24:00) as the almanac counts it: the first hour of the next day,
-  // with the next day's hour stem and hour god.
-  const t = l.getTimes()[12]
-  const late: AlmanacHour = { stem: t.getGan() as Stem, branch: '子', range: '23:00–24:00', lucky: t.getTianShenLuck() === '吉', god: t.getTianShen(), clashes: t.getChong() as Branch, yi: t.getYi(), ji: t.getJi() }
-  const nextClash = BRANCHES[(BRANCHES.indexOf(l.getDayZhi() as Branch) + 7) % 12]
+/** One hour rated by judgeHour (rateDay.ts), the same rating the day's best time is picked from. */
+function rateHour(h: AlmanacHour, dayClash: Branch, purpose: Purpose, chart: FindOptions['chart'], w: GoodDaysWords['chinese'], semi: (xs: string[]) => string): { rating: SlotRating; note: string; use?: Tr } {
+  const v = judgeHour(h, dayClash, purpose, chart)
+  const el = BRANCH_INFO[h.branch].element
+  const mine = (key: string) => chart!.pillars.find((p) => p.key === key)!.branch
+  const notes: string[] = [w.pathHour(h.lucky, h.god)]
+  if (v.clashDay) notes.push(w.clashDay)
+  if (v.fits.length) notes.push(w.suits(v.fits))
+  if (v.against.length) notes.push(w.avoid(v.against))
+  else if (v.nothing) notes.push(w.nothing)
+  if (v.clashMyDay) notes.push(w.clashMyDay(mine('day')))
+  else {
+    if (v.element !== null) notes.push(v.element ? w.elHelps(el) : w.elWeak(el))
+    if (v.clashMyYear) notes.push(w.clashMyYear(mine('year')))
+  }
+  return { rating: v.rating, note: semi(notes), use: hourUse(h, v) }
+}
+
+function chineseSlots(a: Almanac, ctx: DayCtx, chart: FindOptions['chart'], words: GoodDaysWords): TimeSlot[] {
   return doubleHours(0).map((p) => {
-    const h = p.part === 1 ? late : a.hours.find((x) => x.branch === p.branch)!
-    const r = rateHour(h, p.part === 1 ? nextClash : a.clashBranch, ctx.purpose, chart, words.chinese, words.semi)
+    const late = p.part === 1
+    const h = late ? a.lateHour : a.hours.find((x) => x.branch === p.branch)!
+    const r = rateHour(h, late ? nextDayClash(a) : a.clashBranch, ctx.purpose, chart, words.chinese, words.semi)
     return { from: p.from, to: p.to, rating: r.rating, label: words.chinese.hourLabel(h.stem, h.branch, p.part), note: r.note, use: r.use }
   })
 }
 
 /** The almanac's verdict on the day as facts (the same checks rateDay in rateDay.ts makes), for languages that word it themselves. */
-function dayFacts(a: Almanac, stem: Stem, branch: Branch, purpose: Purpose, chart: FindOptions['chart']): ChineseDayFacts {
+function dayFacts(a: Almanac, stem: Stem, branch: Branch, purpose: Purpose, chart: FindOptions['chart'], rules: DayRules): ChineseDayFacts {
   const f: ChineseDayFacts = {
-    nothing: a.yi.includes('诸事不宜'),
+    nothing: rules.nothing,
+    onlyListed: rules.onlyListed,
+    monthBreak: rules.monthBreak,
+    wedding: rules.wedding,
     suits: purpose.terms.length ? purpose.terms.filter((t) => a.yi.includes(t)) : [],
     avoid: purpose.terms.length ? purpose.terms.filter((t) => a.ji.includes(t)) : [],
     yellow: a.yellowPath,
@@ -138,12 +119,12 @@ export function chineseDay(ctx: DayCtx): ArtDay {
     return w.bestWhy({ lucky: h.lucky, god: h.god, fits: ctx.purpose.terms.filter((t) => h.yi.includes(t)), el: chart?.strength.favourable.includes(el) ? el : undefined })
   }
   const best = r.hours.length ? words.semi(r.hours.map((h) => w.best(h.hour.range, `${h.hour.stem}${h.hour.branch}`, why(h.hour)))) : undefined
-  const facts = dayFacts(a, stem, branch, ctx.purpose, chart)
+  const facts = dayFacts(a, stem, branch, ctx.purpose, chart, r.rules)
   const own = w.day(facts)
-  // The bans among the warnings (the day is then Avoid): "nothing is suitable", the almanac's 忌 for
-  // this purpose, and the person's own 破日. Worded by the same words, from those facts alone.
-  const banFacts: ChineseDayFacts = { ...facts, suits: [], yellow: true, officerGood: null, mansion: null, person: facts.person ? { ...facts.person, clashYear: false, verdict: 'mixed', harmony: [], helps: [] } : undefined }
-  const bans = r.score > -99 ? [] : (w.day(banFacts)?.warnings ?? r.warnings.filter((x) => /nothing is suitable|Almanac says avoid|your own 破日/.test(x)))
+  // The bans among the warnings (the day is then Avoid): "nothing is suitable", a 破 day, the almanac's
+  // 忌 for this purpose, and the person's own 破日. Worded by the same words, from those facts alone.
+  const banFacts: ChineseDayFacts = { ...facts, suits: [], onlyListed: null, wedding: null, yellow: true, officerGood: null, mansion: null, person: facts.person ? { ...facts.person, clashYear: false, verdict: 'mixed', harmony: [], helps: [] } : undefined }
+  const bans = r.score > -99 ? [] : (w.day(banFacts)?.warnings ?? r.warnings.filter((x) => /nothing is suitable|Month-breaking day|Almanac says avoid|your own 破日/.test(x)))
   // The finder leaves out days scoring under 1; here only a day it rules out, or a clearly poor one, is Avoid.
   const grade = r.grade === 'Avoid' && r.score > -2 ? 'Fair' : r.grade
   return {
@@ -155,7 +136,7 @@ export function chineseDay(ctx: DayCtx): ArtDay {
     warnings: own ? own.warnings : r.warnings,
     ...(bans.length ? { bans } : {}),
     best,
-    slots: chineseSlots(a, l, ctx, chart, words),
+    slots: chineseSlots(a, ctx, chart, words),
     slotsNote: w.slotsNote(!!chart),
     almanac: a,
   }

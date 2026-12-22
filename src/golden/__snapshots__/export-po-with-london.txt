@@ -31,7 +31,7 @@ Included for compatibility questions: birth details, profiles and periods below.
 - Zi Wei Dou Shu 紫微斗數: This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead). Ages are nominal (虛歲); 流月 by the 斗君 rule; 流日 counted from the month palace.
 - Feng shui Flying Stars 玄空飛星: Shen school (沈氏玄空) for the stars, with replacement charts (替卦) past 4.5° from a mountain's middle; Eight Mansions (八宅) for the Gua number (Gua 5 counts as 2 for men, 8 for women); years from 立春, months from the 節 solar terms; the daily star (日家紫白) switches at the 甲子 day nearest each solstice.
 - Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice (no special rule for the rare 240-day gap); 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
-- Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부 with 조후 (궁통보감) deciding in 巳午未 and 亥子丑 months; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
+- Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
 - Western astrology: Tropical zodiac; Placidus houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points.
@@ -82,7 +82,7 @@ Ming Gua: 6 乾 Qian, West group, best direction West
 - Age 77 (2071): 丙子 Bing Zi, stem Direct Officer 正官
 
 Current year 2026 (Bazi year from 立春 Start of Spring): 丙午 Bing Wu, stem Direct Officer 正官
-App's outlook: current luck pillar challenging, current year mixed
+App's outlook: current luck pillar challenging, current year challenging
 
 Calculation notes:
 - Day pillar changes at 23:00 (early/late Zi hour not split).
@@ -90,7 +90,7 @@ Calculation notes:
 ### Periods in this range (Po)
 
 - Luck pillar 大運 辛未 from 2021-03-07 to 2031-03-07 (age 27): challenging (比肩 Friend / 偏印 Indirect Resource; 六破 year, 刑 year, 伏吟 day)
-- Year pillar 流年 丙午 in force at the start: mixed (正官 Direct Officer / 七杀 Seven Killings; 天干合 day, 六合 day, 半合 year, 三会 hour+day)
+- Year pillar 流年 丙午 in force at the start: challenging (正官 Direct Officer / 七杀 Seven Killings; 天干合 day, 六合 day, 半合 year, 三会 hour+day)
 - Month pillar 流月 庚子 in force at the start: mixed (劫财 Rob Wealth / 食神 Eating God; 天干冲 year, 六害 day, 半合 month)
 
 ### Profile chart data (London 1987)
@@ -212,6 +212,7 @@ Feng shui Flying Stars (玄空飛星) and Eight Mansions (八宅) for Po
 Ming Gua 命卦: 6 乾 Qian, Heaven, West group (solar year 1994, male)
 Good: 生氣 west, 天醫 north-east, 延年 south-west, 伏位 north-west
 Bad: 禍害 south-east, 六煞 north, 五鬼 east, 絕命 south
+Period running now: 9; star strength (當旺, 生氣, 退氣) is judged by it, the chart by the building's own period
 
 Home "Family house": facing 52°, 坤山艮向 (sitting SW2 Kun, facing NE2 Gen), Period 7, 替卦 replacement chart
 On a void line (小空亡)
@@ -239,6 +240,7 @@ Feng shui Flying Stars (玄空飛星) and Eight Mansions (八宅) for London 198
 Ming Gua 命卦: 2 坤 Kun, Earth, West group (solar year 1987, female)
 Good: 生氣 north-east, 天醫 west, 延年 north-west, 伏位 south-west
 Bad: 禍害 east, 六煞 south, 五鬼 south-east, 絕命 north
+Period running now: 9; star strength (當旺, 生氣, 退氣) is judged by it, the chart by the building's own period
 
 Home "Family house": facing 52°, 坤山艮向 (sitting SW2 Kun, facing NE2 Gen), Period 7, 替卦 replacement chart
 On a void line (小空亡)
@@ -333,8 +335,8 @@ Birth: 1994-04-15 09:31 Asia/Bangkok, male, clock time
   2021-2030 만27/세는28 신미(辛未) 비견/편인 쇠 주의 (take care)
   2031-2040 만37/세는38 임신(壬申) 상관/겁재 제왕 보통 (mixed)
   2041-2050 만47/세는48 계유(癸酉) 식신/비견 건록 보통 (mixed)
-  2051-2060 만57/세는58 갑술(甲戌) 정재/정인 관대 주의 (take care)
-  2061-2070 만67/세는68 을해(乙亥) 편재/상관 목욕 보통 (mixed)
+  2051-2060 만57/세는58 갑술(甲戌) 정재/정인 관대 보통 (mixed)
+  2061-2070 만67/세는68 을해(乙亥) 편재/상관 목욕 좋음 (helpful)
   2071-2080 만77/세는78 병자(丙子) 정관/식신 장생 보통 (mixed)
 세운:
   2026 병오(丙午) 정관/편관 병 장성살 보통 (mixed)
@@ -366,7 +368,7 @@ Birth: 1987-11-03 22:10 Europe/London, female, clock time
 대운 순행, 대운수 1:
   1989-1998 만1/세는3 신해(辛亥) 정재/편관 절 보통 (mixed)
   1999-2008 만11/세는13 임자(壬子) 편관/정관 태 좋음 (helpful)
-  2009-2018 만21/세는23 계축(癸丑) 정관/상관 양 주의 (take care)
+  2009-2018 만21/세는23 계축(癸丑) 정관/상관 양 보통 (mixed)
   2019-2028 만31/세는33 갑인(甲寅) 편인/편인 장생 좋음 (helpful)
   2029-2038 만41/세는43 을묘(乙卯) 정인/정인 목욕 좋음 (helpful)
   2039-2048 만51/세는53 병진(丙辰) 비견/식신 관대 주의 (take care)
@@ -374,7 +376,7 @@ Birth: 1987-11-03 22:10 Europe/London, female, clock time
   2059-2068 만71/세는73 무오(戊午) 식신/겁재 제왕 보통 (mixed)
 세운:
   2026 병오(丙午) 비견/겁재 제왕 육해살 눌삼재 보통 (mixed)
-  2027 정미(丁未) 겁재/상관 쇠 화개살 날삼재 주의 (take care)
+  2027 정미(丁未) 겁재/상관 쇠 화개살 날삼재 보통 (mixed)
   2028 무신(戊申) 식신/편재 병 겁살 주의 (take care)
   2029 기유(己酉) 상관/정재 사 재살 주의 (take care)
   2030 경술(庚戌) 편재/식신 묘 천살 주의 (take care)
@@ -392,7 +394,7 @@ Timing: The Thai calendar always runs on Thai time (UTC+07:00), whatever place i
 
 Thai astrology chart (สุริยยาตร์, sidereal) for Po
 Born 15 Apr 1994, ศุกร์ (Friday), ขึ้น 5 ค่ำ เดือน 5, ปีจอ, BE 2537, CS 1356
-ลัคนา (rising): 28°06′ Taurus (พฤษภ), มฤคศิระ
+ลัคนา (rising): 28°06′ Taurus (พฤษภ), มฤคศิระ; a birth 7 min later would give Gemini
 1 อาทิตย์ (Sun): 1°12′ Aries (เมษ), house 12 วินาศ, อุจ, อัศวินี
 2 จันทร์ (Moon): 18°58′ Taurus (พฤษภ), house 1 ตนุ, อุจ, โรหิณี
 3 อังคาร (Mars): 6°10′ Pisces (มีน), house 11 ลาภะ, จุลจักร, อุตตรภัททะ
@@ -417,18 +419,18 @@ Born 15 Apr 1994, ศุกร์ (Friday), ขึ้น 5 ค่ำ เดื�
 
 Thai astrology chart (สุริยยาตร์, sidereal) for London 1987
 Born 3 Nov 1987, อังคาร (Tuesday), ขึ้น 13 ค่ำ เดือน 12, ปีเถาะ, BE 2530, CS 1349
-ลัคนา (rising): 27°37′ Gemini (มิถุน), ปุนัพสุ
-1 อาทิตย์ (Sun): 16°46′ Libra (ตุลย์), house 5 ปุตตะ, นิจ, สวาตี
-2 จันทร์ (Moon): 26°02′ Pisces (มีน), house 10 กัมมะ, เทวีโชค, เรวตี
-3 อังคาร (Mars): 23°23′ Virgo (กันย์), house 4 พันธุ, มหาจักร, จิตรา
-4 พุธ (Mercury): 28°13′ Virgo (กันย์), house 4 พันธุ, เกษตร/อุจ, จิตรา
-5 พฤหัสบดี (Jupiter): 29°54′ Pisces (มีน), house 10 กัมมะ, เกษตร, พักร์, เรวตี
-6 ศุกร์ (Venus): 3°05′ Scorpio (พิจิก), house 6 อริ, ประ, วิสาขะ
-7 เสาร์ (Saturn): 21°45′ Scorpio (พิจิก), house 6 อริ, จุลจักร/ราชาโชค/อุจจาภิมุข, เชษฐะ
-8 ราหู (Rahu): 5°55′ Pisces (มีน), house 10 กัมมะ, อุตตรภัททะ
-9 เกตุ (Ketu): 11°50′ Libra (ตุลย์), house 5 ปุตตะ, สวาตี
-0 มฤตยู (Uranus): 25°55′ Scorpio (พิจิก), house 6 อริ, เชษฐะ
-ตนุเศษ: 4 พุธ
+ลัคนา (rising): 12°47′ Cancer (กรกฎ), ปุษยะ, rising times worked out for the birth latitude
+1 อาทิตย์ (Sun): 16°46′ Libra (ตุลย์), house 4 พันธุ, นิจ, สวาตี
+2 จันทร์ (Moon): 26°02′ Pisces (มีน), house 9 ศุภะ, เทวีโชค, เรวตี
+3 อังคาร (Mars): 23°23′ Virgo (กันย์), house 3 สหัชชะ, มหาจักร, จิตรา
+4 พุธ (Mercury): 28°13′ Virgo (กันย์), house 3 สหัชชะ, เกษตร/อุจ, จิตรา
+5 พฤหัสบดี (Jupiter): 29°54′ Pisces (มีน), house 9 ศุภะ, เกษตร, พักร์, เรวตี
+6 ศุกร์ (Venus): 3°05′ Scorpio (พิจิก), house 5 ปุตตะ, ประ, วิสาขะ
+7 เสาร์ (Saturn): 21°45′ Scorpio (พิจิก), house 5 ปุตตะ, จุลจักร/ราชาโชค/อุจจาภิมุข, เชษฐะ
+8 ราหู (Rahu): 5°55′ Pisces (มีน), house 9 ศุภะ, อุตตรภัททะ
+9 เกตุ (Ketu): 11°50′ Libra (ตุลย์), house 4 พันธุ, สวาตี
+0 มฤตยู (Uranus): 25°55′ Scorpio (พิจิก), house 5 ปุตตะ, เชษฐะ
+ตนุเศษ: 2 จันทร์
 ทักษา: บริวาร อังคาร, อายุ พุธ, เดช เสาร์, ศรี พฤหัสบดี, มูละ ราหู, อุตสาหะ ศุกร์, มนตรี อาทิตย์, กาลกิณี จันทร์
 มหาทักษา now: พฤหัสบดี (3 Nov 2022 to 3 Nov 2041), sub ราหู (6 Mar 2026 to 16 Apr 2028)
 
@@ -525,9 +527,9 @@ Uranus: 26°14′ Capricorn, house 8
 Neptune: 23°19′ Capricorn, house 8
 Pluto: 27°32′ Scorpio R, house 6, domicile
 North Node: 25°35′ Scorpio, house 6
-Lilith: 0°49′ Scorpio, house 5
+Lilith: 0°49′ Taurus, house 11
 House cusps: 1 18° Gem, 2 13° Can, 3 10° Leo, 4 9° Vir, 5 12° Lib, 6 16° Sco, 7 18° Sag, 8 13° Cap, 9 10° Aqu, 10 9° Pis, 11 12° Ari, 12 16° Tau
-Aspects: Moon Sextile Mercury (0.08°); Moon Square Midheaven (0.45°); Moon Square Saturn (0.51°); Mars Quincunx Lilith (0.54°); Uranus Sextile North Node (0.66°); Sun Quincunx North Node (0.68°); Saturn Conjunction Midheaven (0.95°); Uranus Sextile Pluto (1.3°); Sun Square Uranus (1.33°); Sun Square Neptune (1.58°); Jupiter Trine Midheaven (1.95°); Pluto Conjunction North Node (1.96°); Neptune Sextile North Node (2.26°); Mercury Quincunx Jupiter (2.32°); Moon Quincunx Jupiter (2.4°); Sun Quincunx Pluto (2.64°); Mars Trine Pluto (2.74°); Jupiter Trine Saturn (2.91°); Uranus Conjunction Neptune (2.92°); Mars Sextile Uranus (4.04°); Neptune Sextile Pluto (4.22°); Venus Opposition Jupiter (4.68°); Sun Sextile Ascendant (6.66°); Venus Trine Neptune (6.96°); Moon Conjunction Ascendant (8.96°)
+Aspects: Moon Sextile Mercury (0.08°); Moon Square Midheaven (0.45°); Moon Square Saturn (0.51°); Uranus Sextile North Node (0.66°); Sun Quincunx North Node (0.68°); Saturn Conjunction Midheaven (0.95°); Uranus Sextile Pluto (1.3°); Sun Square Uranus (1.33°); Sun Square Neptune (1.58°); Jupiter Trine Midheaven (1.95°); Pluto Conjunction North Node (1.96°); Neptune Sextile North Node (2.26°); Mercury Quincunx Jupiter (2.32°); Moon Quincunx Jupiter (2.4°); Sun Quincunx Pluto (2.64°); Mars Trine Pluto (2.74°); Jupiter Trine Saturn (2.91°); Uranus Conjunction Neptune (2.92°); Mars Sextile Uranus (4.04°); Neptune Sextile Pluto (4.22°); Venus Opposition Jupiter (4.68°); Sun Sextile Ascendant (6.66°); Venus Trine Neptune (6.96°); Moon Conjunction Ascendant (8.96°)
 
 ### Periods in this range (Po)
 
@@ -549,9 +551,9 @@ Uranus: 24°20′ Sagittarius, house 5
 Neptune: 5°50′ Capricorn, house 5
 Pluto: 9°57′ Scorpio, house 4, domicile
 North Node: 0°15′ Aries, house 9
-Lilith: 8°33′ Aquarius, house 7
+Lilith: 8°33′ Leo, house 1
 House cusps: 1 7° Leo, 2 24° Leo, 3 16° Vir, 4 16° Lib, 5 26° Sco, 6 6° Cap, 7 7° Aqu, 8 24° Aqu, 9 16° Pis, 10 16° Ari, 11 26° Tau, 12 6° Can
-Aspects: Moon Trine Saturn (0.13°); Venus Trine North Node (0.29°); Mars Opposition Midheaven (0.56°); Sun Conjunction Pluto (1.01°); Lilith Opposition Ascendant (1.18°); Pluto Square Lilith (1.4°); Neptune Quincunx Ascendant (1.53°); Jupiter Trine Uranus (1.79°); Moon Opposition Mars (1.87°); Mars Sextile Saturn (2°); Mercury Quincunx North Node (2.29°); Sun Square Lilith (2.41°); Moon Conjunction Midheaven (2.43°); Saturn Trine Midheaven (2.56°); Pluto Square Ascendant (2.58°); Sun Square Ascendant (3.59°); Mercury Sextile Uranus (3.61°); Jupiter Trine Saturn (3.7°); Moon Conjunction Jupiter (3.83°); Neptune Sextile Pluto (4.11°); Sun Sextile Neptune (5.11°); Mercury Opposition Jupiter (5.41°); Saturn Conjunction Uranus (5.49°); Moon Trine Uranus (5.62°); Mars Opposition Jupiter (5.7°); Jupiter Conjunction Midheaven (6.26°); Moon Opposition Mercury (9.23°)
+Aspects: Moon Trine Saturn (0.13°); Venus Trine North Node (0.29°); Mars Opposition Midheaven (0.56°); Sun Conjunction Pluto (1.01°); Lilith Conjunction Ascendant (1.18°); Pluto Square Lilith (1.4°); Neptune Quincunx Ascendant (1.53°); Jupiter Trine Uranus (1.79°); Moon Opposition Mars (1.87°); Mars Sextile Saturn (2°); Mercury Quincunx North Node (2.29°); Sun Square Lilith (2.41°); Moon Conjunction Midheaven (2.43°); Saturn Trine Midheaven (2.56°); Pluto Square Ascendant (2.58°); Neptune Quincunx Lilith (2.71°); Sun Square Ascendant (3.59°); Mercury Sextile Uranus (3.61°); Jupiter Trine Saturn (3.7°); Moon Conjunction Jupiter (3.83°); Neptune Sextile Pluto (4.11°); Sun Sextile Neptune (5.11°); Mercury Opposition Jupiter (5.41°); Saturn Conjunction Uranus (5.49°); Moon Trine Uranus (5.62°); Mars Opposition Jupiter (5.7°); Jupiter Conjunction Midheaven (6.26°); Moon Opposition Mercury (9.23°)
 
 ### Periods in this range (London 1987)
 

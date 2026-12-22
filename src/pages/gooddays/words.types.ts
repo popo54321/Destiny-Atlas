@@ -39,6 +39,7 @@ export interface GooddaysPageWords {
   allArtsTogetherSearches: (MAX_ALL: string | number) => string
   searchesUpToDays: (MAX_ONE: string | number) => string
   needBirthDetails: string
+  addBirthDetails: string
   noOneIsMarked: string
   noChartNote: string
   ziweiNeedsTime: string

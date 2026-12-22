@@ -1,6 +1,6 @@
 // Korean 택일: 손 없는 날 for moving, the 12직 (建除十二神) good-for and avoid lists, the day's clash
 // (충) with the person's day and year branches, 윤달 (leap month) customs, 삼재 years and holidays.
-import { CLASH_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
+import { CLASH_USE, CLASH_YOU_USE, LUCKY_WEAK_USE, UNLUCKY_EASED_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
 import { SIX_CLASH, pairKey, BRANCHES, STEMS, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { koreanMonth, type KoreanDay } from './almanac.ts'
 import { samjaeOf } from './sinsal.ts'
@@ -71,7 +71,7 @@ export function koreanDay(ctx: DayCtx): ArtDay {
     else if (pid === 'funeral') t.bad(1, w.breakFuneral(o))
     else t.block(w.breakBlock(o))
   } else if (fit.avoid.includes(ctx.purpose.id) || fit.avoid.includes(pid)) t.bad(3, w.officerAvoid(o))
-  else if (fit.good.includes(ctx.purpose.id) || fit.good.includes(pid)) t.good(o.tone === 'good' ? 3 : 2, w.officerGood(o))
+  else if (fit.good.includes(ctx.purpose.id) || fit.good.includes(pid)) t.good(3, w.officerGood(o)) // the officer names this very matter, so the day is good for it whatever its own tone
   else if (o.tone === 'good') t.good(1, w.goodOfficer(o))
   else if (o.tone === 'bad') t.bad(1, w.closingOfficer(o))
 
@@ -85,7 +85,8 @@ export function koreanDay(ctx: DayCtx): ArtDay {
     if (clash(d.ilJin.branch, p.yearBranch)) t.bad(2, w.clashYear(d.ilJin.branch, p.yearBranch))
     const sy = solarYearMonth(Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day, 3))
     const sam = samjaeOf(p.yearBranch, sy.yearBranch as Branch)
-    if (sam && pid !== 'prayer' && pid !== 'funeral') t.bad(0.5, w.samjae(sam))
+    // 삼재 is three whole years, so it says nothing about one day against the next: a reminder, with no points.
+    if (sam && pid !== 'prayer' && pid !== 'funeral') t.bad(0, w.samjae(sam))
   }
 
   // 윤달: the "spare" month when spirits do not watch.
@@ -162,8 +163,9 @@ function koreanSlots(ctx: DayCtx, stem: Stem, branch: Branch, shift: number, wor
       score += 1
       notes.push(w.gwiin)
     }
-    if (clash(h.branch, branch)) {
-      score -= 2
+    const clashDay = clash(h.branch, branch)
+    if (clashDay) {
+      poor = true
       notes.push(w.clashDay(branch))
     }
     if (p) {
@@ -178,7 +180,9 @@ function koreanSlots(ctx: DayCtx, stem: Stem, branch: Branch, shift: number, wor
       }
     }
     const rating: SlotRating = poor || score < 0 ? 'poor' : score >= 2 ? 'good' : 'fair'
+    // The advice agrees with the rating: a lucky hour god never speaks for an hour that clashes.
+    const use = clashDay ? CLASH_USE : rating === 'poor' && god.yellow ? CLASH_YOU_USE : rating === 'fair' ? (god.yellow ? LUCKY_WEAK_USE : UNLUCKY_EASED_USE) : godUse(god.hanja)
     const label = w.hourLabel(i, `${hs}${h.branch}`, h.branch, h.part)
-    return { from: h.from, to: h.to, rating, label, note: words.semi(notes), use: clash(h.branch, branch) ? CLASH_USE : godUse(god.hanja) }
+    return { from: h.from, to: h.to, rating, label, note: words.semi(notes), use }
   })
 }

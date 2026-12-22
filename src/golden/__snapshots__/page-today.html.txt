@@ -5,7 +5,7 @@
 <h2>Today<!-- --> <span class="today-term">今日</span>
 </h2>
 <p class="today-when">
-<b>Tuesday<!-- --> <!-- -->2026-12-15</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for Po</span>
+<b>Tuesday 15 December 2026</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for Po</span>
 </p>
 <div class="today-adjust-row">
 <span class="small">What for: Any important matter</span>
@@ -14,13 +14,13 @@
 <div class="today-now card grade-excellent">
 <div class="today-day">
 <div class="agree-head">
-<p class="agree-head-line">Today overall:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not a day for home and family.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<p class="agree-head-line">Today overall:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not a day for home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 </div>
 <p class="today-advice">A very good day for “Any important matter”. If you have something important to do, do it today.</p>
 <div class="today-right-now">
-<span class="today-label">Right now</span> <span class="gd-slot-rate good">Good</span> <span class="small">11:00<!-- -->–<!-- -->15:59<!-- -->: <!-- -->3 to 5 of 8 arts good, 1 to 3 poor</span>
+<span class="today-label">Right now</span> <span class="gd-slot-rate good">Good</span> <span class="small">11:00<!-- -->–<!-- -->15:59<!-- -->: 3 to 6 of 8 arts good, 1 to 3 poor</span>
 <span class="small today-use">A good time to get on with it.</span>
 </div>
 <div class="today-best">This is a good stretch, until 15:59.</div>
@@ -70,7 +70,7 @@
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: yes">Western<!-- --> <!-- -->👍</span>
 </span>
@@ -153,31 +153,31 @@
 </span>
 <span class="gd-seg good" style="left:0.8333333333333334%;width:3.3333333333333335%" title="00:12–01:00 Good: 2 of 8 arts good, 2 poor">
 </span>
-<span class="gd-seg fair split" style="left:4.166666666666666%;width:3.2638888888888893%" title="01:00–01:47 Fair: 2 of 8 arts good, 3 poor">
+<span class="gd-seg fair split" style="left:4.166666666666666%;width:3.2638888888888893%" title="01:00–01:47 Fair: 2 of 8 arts good, 4 poor">
 </span>
-<span class="gd-seg good" style="left:7.430555555555555%;width:2.2222222222222223%" title="01:47–02:19 Good: 3 of 8 arts good, 2 poor">
+<span class="gd-seg good" style="left:7.430555555555555%;width:2.2222222222222223%" title="01:47–02:19 Good: 3 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg fair split" style="left:9.652777777777779%;width:2.8472222222222223%" title="02:19–03:00 Fair: 2 of 8 arts good, 2 poor">
+<span class="gd-seg fair split" style="left:9.652777777777779%;width:2.8472222222222223%" title="02:19–03:00 Fair: 2 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg good" style="left:12.5%;width:8.194444444444445%" title="03:00–04:58 Good: 4 of 8 arts good, 1 to 2 poor">
+<span class="gd-seg good" style="left:12.5%;width:8.194444444444445%" title="03:00–04:58 Good: 5 of 8 arts good, 1 to 2 poor">
 </span>
-<span class="gd-seg fair split" style="left:20.694444444444443%;width:1.5277777777777777%" title="04:58–05:20 Fair: 3 of 8 arts good, 2 poor">
+<span class="gd-seg fair split" style="left:20.694444444444443%;width:1.5277777777777777%" title="04:58–05:20 Fair: 3 to 4 of 8 arts good, 2 poor">
 </span>
 <span class="gd-seg good" style="left:22.22222222222222%;width:6.944444444444445%" title="05:20–07:00 Good: 3 to 4 of 8 arts good, 0 to 2 poor">
 </span>
-<span class="gd-seg fair split" style="left:29.166666666666668%;width:9.722222222222223%" title="07:00–09:20 Fair: 2 of 8 arts good, 2 to 4 poor">
+<span class="gd-seg fair split" style="left:29.166666666666668%;width:9.722222222222223%" title="07:00–09:20 Fair: 2 of 8 arts good, 3 to 4 poor">
 </span>
 <span class="gd-seg poor" style="left:38.88888888888889%;width:6.111111111111111%" title="09:20–10:48 Poor: 2 of 8 arts good, 5 poor">
 </span>
 <span class="gd-seg fair split" style="left:45%;width:0.8333333333333334%" title="10:48–11:00 Fair: 3 of 8 arts good, 4 poor">
 </span>
-<span class="gd-seg good" style="left:45.83333333333333%;width:20.76388888888889%" title="11:00–15:59 Good: 3 to 5 of 8 arts good, 1 to 3 poor">
+<span class="gd-seg good" style="left:45.83333333333333%;width:20.76388888888889%" title="11:00–15:59 Good: 3 to 6 of 8 arts good, 1 to 3 poor">
 </span>
-<span class="gd-seg fair split" style="left:66.59722222222221%;width:7.847222222222222%" title="15:59–17:52 Fair: 2 of 8 arts good, 3 poor">
+<span class="gd-seg fair split" style="left:66.59722222222221%;width:7.847222222222222%" title="15:59–17:52 Fair: 2 of 8 arts good, 3 to 4 poor">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 Poor: 2 of 8 arts good, 4 poor">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 Poor: 2 of 8 arts good, 5 poor">
 </span>
-<span class="gd-seg good" style="left:78.88888888888889%;width:21.11111111111111%" title="18:56–24:00 Good: 3 to 7 of 8 arts good, 0 to 3 poor">
+<span class="gd-seg good" style="left:78.88888888888889%;width:21.11111111111111%" title="18:56–24:00 Good: 3 to 8 of 8 arts good, 0 to 4 poor">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -202,29 +202,29 @@
 <li class="fair split">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->01:47</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">2 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 4 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="good">
 <span class="gd-slot-time">01:47<!-- -->–<!-- -->02:19</span>
 <span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">3 of 8 arts good, 2 poor</span>
+<span class="gd-slot-label">3 of 8 arts good, 3 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">02:19<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">2 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->04:58</span>
 <span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">4 of 8 arts good, 1 to 2 poor</span>
+<span class="gd-slot-label">5 of 8 arts good, 1 to 2 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">04:58<!-- -->–<!-- -->05:20</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">3 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">3 to 4 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="good">
@@ -235,7 +235,7 @@
 <li class="fair split">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:20</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">2 of 8 arts good, 2 to 4 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 3 to 4 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="poor">
@@ -253,23 +253,23 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->15:59</span>
 <span class="gd-slot-rate good">Good</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">Now<!-- --> </b>3 to 5 of 8 arts good, 1 to 3 poor</span>
+<b class="gd-now-tag">Now<!-- --> </b>3 to 6 of 8 arts good, 1 to 3 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">15:59<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">2 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 3 to 4 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->18:56</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">2 of 8 arts good, 4 poor</span>
+<span class="gd-slot-label">2 of 8 arts good, 5 poor</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">18:56<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">3 to 7 of 8 arts good, 0 to 3 poor</span>
+<span class="gd-slot-label">3 to 8 of 8 arts good, 0 to 4 poor</span>
 </li>
 </ul>
 </div>
@@ -279,7 +279,7 @@
 <span class="today-art-name">Almanac and Bazi</span>
 <span class="gd-slot-rate fair">Fair</span>
 <span class="small">
-<b>A lucky hour: good for starting things, business and travel.</b>
+<b>Lucky for most people but weaker for you: fine for everyday things.</b>
 <span class="today-term">戊午 Horse hour</span>
 </span>
 </li>
@@ -295,7 +295,7 @@
 <span class="today-art-name">Western</span>
 <span class="gd-slot-rate poor">Poor</span>
 <span class="small">
-<b>Saturn hour: good for discipline, property, long projects and endings; poor for new starts.</b>
+<b>Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.</b>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 </span>
 </li>
@@ -330,9 +330,9 @@
 </li>
 <li>
 <span class="today-art-name">Zi Wei</span>
-<span class="gd-slot-rate fair">Fair</span>
+<span class="gd-slot-rate good">Good</span>
 <span class="small">
-<b>The hour’s stars leave this matter alone: fine for everyday things.</b>
+<b>The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</b>
 <span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
 </span>
 </li>
@@ -356,25 +356,25 @@
 <b>Almanac and Bazi</b> <span class="today-term">擇日</span> <span class="grade fair">Fair</span>
 </div>
 <div class="small">An ordinary day for “Any important matter”: fine for everyday things.</div>
-<div class="small">Best time:<!-- --> <!-- -->21:00–23:00, 19:00–21:00<span class="today-term">癸亥 hour: Yellow Path hour (天德), Water hour helps you · 壬戌 hour: Yellow Path hour (金匮)</span>
+<div class="small">Best time:<!-- --> <!-- -->21:00–23:00, 23:00–24:00, 19:00–21:00<span class="today-term">癸亥 hour: Yellow Path hour (天德), Water hour helps you · 甲子 hour: Yellow Path hour (金匮), Water hour helps you · 壬戌 hour: Yellow Path hour (金匮)</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 Fair: An unlucky hour: avoid travel, operations and risky moves.">
+<span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 Fair: Unlucky in the almanac, but something else in the hour helps: small things are fine.">
 </span>
-<span class="gd-seg poor" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 Poor: A lucky hour: good for study, office work and requests.">
+<span class="gd-seg poor" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 Poor: This hour clashes with your birth day. It may suit other people, but put off anything important of your own.">
 </span>
-<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 Fair: An unlucky hour: things get stuck; keep quiet and don’t start anything new.">
+<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 Fair: Unlucky in the almanac, but something else in the hour helps: small things are fine.">
 </span>
-<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 Fair: An unlucky hour: watch for theft and lies; avoid money deals.">
+<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 Fair: Unlucky in the almanac, but something else in the hour helps: small things are fine.">
 </span>
-<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 Fair: A lucky hour: good for everyday business, better by day than at night.">
+<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 Fair: Lucky for most people but weaker for you: fine for everyday things.">
 </span>
 <span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 Poor: The worst hour of the day: it clashes with the day itself, so put off anything important.">
 </span>
-<span class="gd-seg fair" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 Fair: A lucky hour: good for starting things, business and travel.">
+<span class="gd-seg fair" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 Fair: Lucky for most people but weaker for you: fine for everyday things.">
 </span>
-<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 Fair: A lucky hour: good for meetings, seeing important people and signing.">
+<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 Fair: Lucky for most people but weaker for you: fine for everyday things.">
 </span>
 <span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 Poor: An unlucky hour: keep to routine work; avoid legal matters and signing.">
 </span>
@@ -398,35 +398,35 @@
 <li class="fair">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">An unlucky hour: avoid travel, operations and risky moves.</span>
+<span class="gd-slot-label">Unlucky in the almanac, but something else in the hour helps: small things are fine.</span>
 <span class="today-term">壬子 Rat hour (early 子)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Black Path hour, 白虎 White Tiger; Water hour helps you</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">A lucky hour: good for study, office work and requests.</span>
+<span class="gd-slot-label">This hour clashes with your birth day. It may suit other people, but put off anything important of your own.</span>
 <span class="today-term">癸丑 Ox hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Yellow Path hour, 玉堂 Jade Hall; clashes your day branch 未</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">An unlucky hour: things get stuck; keep quiet and don’t start anything new.</span>
+<span class="gd-slot-label">Unlucky in the almanac, but something else in the hour helps: small things are fine.</span>
 <span class="today-term">甲寅 Tiger hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Black Path hour, 天牢 Heavenly Prison; Wood hour helps you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">An unlucky hour: watch for theft and lies; avoid money deals.</span>
+<span class="gd-slot-label">Unlucky in the almanac, but something else in the hour helps: small things are fine.</span>
 <span class="today-term">乙卯 Rabbit hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Black Path hour, 玄武 Black Tortoise; Wood hour helps you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">A lucky hour: good for everyday business, better by day than at night.</span>
+<span class="gd-slot-label">Lucky for most people but weaker for you: fine for everyday things.</span>
 <span class="today-term">丙辰 Dragon hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Yellow Path hour, 司命 Life Keeper; Earth is weak for you; clashes your year branch 戌</span>
 </li>
@@ -441,14 +441,14 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
 <span class="gd-slot-rate fair">Fair</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">Now<!-- --> </b>A lucky hour: good for starting things, business and travel.</span>
+<b class="gd-now-tag">Now<!-- --> </b>Lucky for most people but weaker for you: fine for everyday things.</span>
 <span class="today-term">戊午 Horse hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Yellow Path hour, 青龙 Green Dragon; Fire is weak for you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">A lucky hour: good for meetings, seeing important people and signing.</span>
+<span class="gd-slot-label">Lucky for most people but weaker for you: fine for everyday things.</span>
 <span class="today-term">己未 Goat hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Yellow Path hour, 明堂 Bright Hall; Earth is weak for you</span>
 </li>
@@ -640,13 +640,13 @@
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg poor" style="left:0%;width:5.555555555555555%" title="00:00–01:20 Poor: An unlucky hour: avoid travel, operations and risky moves.">
 </span>
-<span class="gd-seg poor" style="left:5.555555555555555%;width:8.333333333333332%" title="01:20–03:20 Poor: A lucky hour: good for study, office work and requests.">
+<span class="gd-seg poor" style="left:5.555555555555555%;width:8.333333333333332%" title="01:20–03:20 Poor: This hour clashes with your birth day. It may suit other people, but put off anything important of your own.">
 </span>
 <span class="gd-seg poor" style="left:13.88888888888889%;width:8.333333333333332%" title="03:20–05:20 Poor: An unlucky hour: things get stuck; keep quiet and don’t start anything new.">
 </span>
-<span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 Fair: An unlucky hour: watch for theft and lies; avoid money deals.">
+<span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 Fair: Unlucky in the almanac, but something else in the hour helps: small things are fine.">
 </span>
-<span class="gd-seg fair" style="left:30.555555555555557%;width:8.333333333333332%" title="07:20–09:20 Fair: A lucky hour: good for everyday business, better by day than at night.">
+<span class="gd-seg fair" style="left:30.555555555555557%;width:8.333333333333332%" title="07:20–09:20 Fair: Lucky for most people but weaker for you: fine for everyday things.">
 </span>
 <span class="gd-seg poor" style="left:38.88888888888889%;width:8.333333333333332%" title="09:20–11:20 Poor: The worst hour of the day: it clashes with the day itself, so put off anything important.">
 </span>
@@ -683,7 +683,7 @@
 <li class="poor">
 <span class="gd-slot-time">01:20<!-- -->–<!-- -->03:20</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">A lucky hour: good for study, office work and requests.</span>
+<span class="gd-slot-label">This hour clashes with your birth day. It may suit other people, but put off anything important of your own.</span>
 <span class="today-term">축시 癸丑時 (Ox hour)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->황도시 옥당 玉堂 (Jade Hall); clashes (충) your day branch 未</span>
 </li>
@@ -697,14 +697,14 @@
 <li class="fair">
 <span class="gd-slot-time">05:20<!-- -->–<!-- -->07:20</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">An unlucky hour: watch for theft and lies; avoid money deals.</span>
+<span class="gd-slot-label">Unlucky in the almanac, but something else in the hour helps: small things are fine.</span>
 <span class="today-term">묘시 乙卯時 (Rabbit hour)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->흑도시 현무 玄武 (Black Tortoise); 귀인시 (nobleman hour of the day stem)</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">07:20<!-- -->–<!-- -->09:20</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">A lucky hour: good for everyday business, better by day than at night.</span>
+<span class="gd-slot-label">Lucky for most people but weaker for you: fine for everyday things.</span>
 <span class="today-term">진시 丙辰時 (Dragon hour)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->황도시 사명 司命 (Life Keeper); clashes (충) your year branch 戌</span>
 </li>
@@ -822,8 +822,8 @@
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">Fair</span>
 <span class="gd-slot-label">Star 2, the sickness star: avoid medical matters and new starts.</span>
-<span class="today-term">丑 Ox hour, star 2 二黒</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->二黒 sickness star</span>
+<span class="today-term">丑 Ox hour, star 2 二黑</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->二黑 sickness star</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
@@ -837,7 +837,7 @@
 <span class="gd-slot-rate good">Good</span>
 <span class="gd-slot-label">Star 9, the luckiest star of this period: good for celebrations and being seen.</span>
 <span class="today-term">卯 Rabbit hour, star 9 九紫</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->九紫 ruling star of Period 9</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
@@ -865,15 +865,15 @@
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate poor">Poor</span>
 <span class="gd-slot-label">Star 5, the Five Yellow, the worst star: avoid starting anything.</span>
-<span class="today-term">未 Goat hour, star 5 五黄</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->五黄 the Five Yellow</span>
+<span class="today-term">未 Goat hour, star 5 五黃</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->五黃 the Five Yellow</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate fair">Fair</span>
 <span class="gd-slot-label">Star 4, the scholar star: good for study, exams, writing and gentle romance.</span>
-<span class="today-term">申 Monkey hour, star 4 四緑</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->四緑 gentle scholar star</span>
+<span class="today-term">申 Monkey hour, star 4 四綠</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->四綠 gentle scholar star</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
@@ -886,8 +886,8 @@
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate fair">Fair</span>
 <span class="gd-slot-label">Star 2, the sickness star: avoid medical matters and new starts.</span>
-<span class="today-term">戌 Dog hour, star 2 二黒</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->二黒 sickness star</span>
+<span class="today-term">戌 Dog hour, star 2 二黑</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->二黑 sickness star</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
@@ -901,7 +901,7 @@
 <span class="gd-slot-rate good">Good</span>
 <span class="gd-slot-label">Star 9, the luckiest star of this period: good for celebrations and being seen.</span>
 <span class="today-term">子 Rat hour, star 9 九紫 (late 子, the next day&#x27;s)</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->九紫 ruling star of Period 9</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
 </ul>
 </div>
@@ -909,36 +909,38 @@
 </div>
 <div class="gd-art">
 <div class="gd-art-head">
-<b>Zi Wei</b> <span class="today-term">紫微</span> <span class="grade fair">Fair</span>
+<b>Zi Wei</b> <span class="today-term">紫微</span> <span class="grade good">Good</span>
 </div>
-<div class="small">An ordinary day for “Any important matter”: fine for everyday things.</div>
+<div class="small">A good day for “Any important matter”.</div>
+<div class="small">Best time:<!-- --> <!-- -->03:00–05:00<span class="today-term">甲寅 hour: 廉貞 化祿</span>
+</div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
 </span>
-<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg poor" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 Poor: The hour brings trouble and delay to this matter: don’t start it now.">
 </span>
-<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 Good: The hour’s stars help the part of your chart that rules this matter: a good time to act on it.">
 </span>
 <span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
 </span>
-<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg poor" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 Poor: The hour brings trouble and delay to this matter: don’t start it now.">
 </span>
 <span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
 </span>
-<span class="gd-seg fair" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 Good: The hour’s stars help the part of your chart that rules this matter: a good time to act on it.">
 </span>
-<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 Fair: The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.">
 </span>
 <span class="gd-seg fair" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
 </span>
-<span class="gd-seg fair" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 Poor: The hour brings trouble and delay to this matter: don’t start it now.">
 </span>
-<span class="gd-seg fair" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 Good: The hour’s stars help the part of your chart that rules this matter: a good time to act on it.">
 </span>
-<span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg poor" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 Poor: The hour brings trouble and delay to this matter: don’t start it now.">
 </span>
-<span class="gd-seg fair" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 Good: The hour’s stars help the part of your chart that rules this matter: a good time to act on it.">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -956,19 +958,19 @@
 <span class="today-term">壬子 Rat hour in your 福德 Wellbeing (early 子)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
-<span class="today-term">癸丑 Ox hour in your 田宅 Property</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">Poor</span>
+<span class="gd-slot-label">The hour brings trouble and delay to this matter: don’t start it now.</span>
+<span class="today-term">癸丑 Ox hour in your 田宅 Property · 化忌</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->貪狼 化忌 on your 遷移</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
+<span class="gd-slot-rate good">Good</span>
+<span class="gd-slot-label">The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</span>
 <span class="today-term">甲寅 Tiger hour in your 官祿 Career</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->廉貞 化祿</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
@@ -977,12 +979,12 @@
 <span class="today-term">乙卯 Rabbit hour in your 交友 Friends</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
-<span class="today-term">丙辰 Dragon hour in your 遷移 Travel</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">Poor</span>
+<span class="gd-slot-label">The hour brings trouble and delay to this matter: don’t start it now.</span>
+<span class="today-term">丙辰 Dragon hour in your 遷移 Travel · 化忌</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->廉貞 化忌 on your 遷移</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
@@ -991,20 +993,20 @@
 <span class="today-term">丁巳 Snake hour in your 疾厄 Health</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair now">
+<li class="good now">
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
-<span class="gd-slot-rate fair">Fair</span>
+<span class="gd-slot-rate good">Good</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">Now<!-- --> </b>The hour’s stars leave this matter alone: fine for everyday things.</span>
+<b class="gd-now-tag">Now<!-- --> </b>The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</span>
 <span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->貪狼 化祿</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
+<span class="gd-slot-label">The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.</span>
 <span class="today-term">己未 Goat hour in your 子女 Children</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->貪狼 化權</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
@@ -1013,33 +1015,33 @@
 <span class="today-term">庚申 Monkey hour in your 夫妻 Spouse</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
-<span class="today-term">辛酉 Rooster hour in your 兄弟 Siblings</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">Poor</span>
+<span class="gd-slot-label">The hour brings trouble and delay to this matter: don’t start it now.</span>
+<span class="today-term">辛酉 Rooster hour in your 兄弟 Siblings · 化忌</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->文昌 化忌 presses from 遷移</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
+<span class="gd-slot-rate good">Good</span>
+<span class="gd-slot-label">The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</span>
 <span class="today-term">壬戌 Dog hour in your 命宮 Life</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->hour palace 命宮</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
-<span class="today-term">癸亥 Pig hour in your 父母 Parents</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">Poor</span>
+<span class="gd-slot-label">The hour brings trouble and delay to this matter: don’t start it now.</span>
+<span class="today-term">癸亥 Pig hour in your 父母 Parents · 化忌</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->貪狼 化忌 on your 遷移</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">23:00<!-- -->–<!-- -->24:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
+<span class="gd-slot-rate good">Good</span>
+<span class="gd-slot-label">The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</span>
 <span class="today-term">甲子 Rat hour in your 田宅 Property (late 子, the next day&#x27;s first hour)</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->廉貞 化祿</span>
 </li>
 </ul>
 </div>
@@ -1414,7 +1416,7 @@
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 Poor: Mars hour: good for sport and bold or physical work; poor for talks and making peace.">
+<span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 Poor: Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.">
 </span>
 <span class="gd-seg good" style="left:0.8333333333333334%;width:4.444444444444445%" title="00:12–01:16 Good: Sun hour: good for job interviews, asking a boss, and matters of standing and health.">
 </span>
@@ -1424,7 +1426,7 @@
 </span>
 <span class="gd-seg fair" style="left:14.097222222222221%;width:4.375%" title="03:23–04:26 Fair: Moon hour: good for home, family, short trips and dealing with the public.">
 </span>
-<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 Poor: Saturn hour: good for discipline, property, long projects and endings; poor for new starts.">
+<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 Poor: Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.">
 </span>
 <span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 Good: Jupiter hour: good for money, law, growth, asking favours and ceremonies.">
 </span>
@@ -1442,11 +1444,11 @@
 </span>
 <span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 Poor: Saturn hour: good for discipline, property, long projects and endings; poor for new starts.">
+<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 Poor: Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.">
 </span>
 <span class="gd-seg good" style="left:50.83333333333333%;width:3.958333333333333%" title="12:12–13:09 Good: Jupiter hour: good for money, law, growth, asking favours and ceremonies.">
 </span>
-<span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 Poor: Mars hour: good for sport and bold or physical work; poor for talks and making peace.">
+<span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 Poor: Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.">
 </span>
 <span class="gd-seg good" style="left:58.75%;width:3.888888888888889%" title="14:06–15:02 Good: Sun hour: good for job interviews, asking a boss, and matters of standing and health.">
 </span>
@@ -1456,11 +1458,11 @@
 </span>
 <span class="gd-seg fair" style="left:70.55555555555556%;width:3.888888888888889%" title="16:56–17:52 Fair: Moon hour: good for home, family, short trips and dealing with the public.">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 Poor: Saturn hour: good for discipline, property, long projects and endings; poor for new starts.">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 Poor: Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.">
 </span>
 <span class="gd-seg good" style="left:78.88888888888889%;width:4.375%" title="18:56–19:59 Good: Jupiter hour: good for money, law, growth, asking favours and ceremonies.">
 </span>
-<span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 Poor: Mars hour: good for sport and bold or physical work; poor for talks and making peace.">
+<span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 Poor: Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.">
 </span>
 <span class="gd-seg good" style="left:87.63888888888889%;width:4.444444444444445%" title="21:02–22:06 Good: Sun hour: good for job interviews, asking a boss, and matters of standing and health.">
 </span>
@@ -1480,7 +1482,7 @@
 <li class="poor">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->00:12</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Mars hour: good for sport and bold or physical work; poor for talks and making peace.</span>
+<span class="gd-slot-label">Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.</span>
 <span class="today-term">Hour of Mars (night hour 6 of Monday, from before midnight)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -1515,7 +1517,7 @@
 <li class="poor">
 <span class="gd-slot-time">04:26<!-- -->–<!-- -->05:29</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Saturn hour: good for discipline, property, long projects and endings; poor for new starts.</span>
+<span class="gd-slot-label">Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.</span>
 <span class="today-term">Hour of Saturn (night hour 11 of Monday)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -1579,7 +1581,7 @@
 <span class="gd-slot-time">11:36<!-- -->–<!-- -->12:12</span>
 <span class="gd-slot-rate poor">Poor</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">Now<!-- --> </b>Saturn hour: good for discipline, property, long projects and endings; poor for new starts.</span>
+<b class="gd-now-tag">Now<!-- --> </b>Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -1593,7 +1595,7 @@
 <li class="poor">
 <span class="gd-slot-time">13:09<!-- -->–<!-- -->14:06</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Mars hour: good for sport and bold or physical work; poor for talks and making peace.</span>
+<span class="gd-slot-label">Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.</span>
 <span class="today-term">Hour of Mars (day hour 8)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -1628,7 +1630,7 @@
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->18:56</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Saturn hour: good for discipline, property, long projects and endings; poor for new starts.</span>
+<span class="gd-slot-label">Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.</span>
 <span class="today-term">Hour of Saturn (night hour 1)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -1642,7 +1644,7 @@
 <li class="poor">
 <span class="gd-slot-time">19:59<!-- -->–<!-- -->21:02</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Mars hour: good for sport and bold or physical work; poor for talks and making peace.</span>
+<span class="gd-slot-label">Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.</span>
 <span class="today-term">Hour of Mars (night hour 3)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -1835,8 +1837,8 @@
 </section>
 <section class="card luck-card">
 <h3>Hindu colour for you today</h3>
-<p class="luck-lead">Today&#x27;s planet, Mars, is neither good nor bad for you, so wear the colour of your own planet, Venus.</p>
-<p class="small muted">Today is Mars (Mangala)&#x27;s day. Counted from your lagna, it rules your 7th and 12th houses, so it is neutral for you.</p>
+<p class="luck-lead">Today&#x27;s planet, Mars, helps you with love and nothing else. Wear its colour for that, and the colour of Venus for everything else.</p>
+<p class="small muted">Today is Mars (Mangala)&#x27;s day. Counted from your lagna, it rules your 7th and 12th houses, so its colour is for love only.</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -1852,6 +1854,18 @@
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->6</span>
 <span class="small muted luck-why">Venus (Shukra), the lord of your lagna</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Only for love today</th>
+<td>
+<span class="luck-swatches">
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>red</span>
+</span>
+<span class="luck-numbers">Number<!-- --> <!-- -->9</span>
+<span class="small muted luck-why">Mars (Mangala), today&#x27;s planet, rules your 7th and 12th houses; the 12th is why it is not an everyday colour</span>
 </td>
 </tr>
 </tbody>
@@ -1879,7 +1893,9 @@
 </table>
 <p class="small muted">Number colours are a modern custom and vary between books.</p>
 </section>
-<p class="small muted">Your lifelong lucky colours, art by art, are in the Readings tab under “Lucky colours and numbers”.</p>
+<p class="small">
+<a href="#read">See your lifelong lucky colours under Me</a>
+</p>
 </details>
 </div>
 
@@ -1889,7 +1905,7 @@
 <h2>วันนี้<!-- --> <span class="today-term">今日</span>
 </h2>
 <p class="today-when">
-<b>วันอังคาร<!-- --> <!-- -->2026-12-15</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของPo</span>
+<b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ Po</span>
 </p>
 <div class="today-adjust-row">
 <span class="small">ทำอะไร: เรื่องสำคัญทั่วไป</span>
@@ -1898,13 +1914,13 @@
 <div class="today-now card grade-excellent">
 <div class="today-day">
 <div class="agree-head">
-<p class="agree-head-line">ภาพรวมวันนี้:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not a day for home and family.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<p class="agree-head-line">ภาพรวมวันนี้:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not a day for home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 </div>
 <p class="today-advice">วันนี้ดีมากสำหรับ “เรื่องสำคัญทั่วไป” ถ้ามีเรื่องสำคัญ ทำวันนี้ได้เลย</p>
 <div class="today-right-now">
-<span class="today-label">ตอนนี้</span> <span class="gd-slot-rate good">ดี</span> <span class="small">11:00<!-- -->–<!-- -->15:59<!-- -->: <!-- -->3 to 5 of 8 arts good, 1 to 3 poor</span>
+<span class="today-label">ตอนนี้</span> <span class="gd-slot-rate good">ดี</span> <span class="small">11:00<!-- -->–<!-- -->15:59<!-- -->: 3 to 6 of 8 arts good, 1 to 3 poor</span>
 <span class="small today-use">ช่วงนี้เหมาะจะลงมือ</span>
 </div>
 <div class="today-best">ตอนนี้อยู่ในช่วงดี ไปจนถึง 15:59 น.</div>
@@ -1954,7 +1970,7 @@
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: yes">Chinese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: yes">Thai and Indian<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Western: yes">Western<!-- --> <!-- -->👍</span>
 </span>
@@ -2037,31 +2053,31 @@
 </span>
 <span class="gd-seg good" style="left:0.8333333333333334%;width:3.3333333333333335%" title="00:12–01:00 ดี: 2 of 8 arts good, 2 poor">
 </span>
-<span class="gd-seg fair split" style="left:4.166666666666666%;width:3.2638888888888893%" title="01:00–01:47 พอใช้: 2 of 8 arts good, 3 poor">
+<span class="gd-seg fair split" style="left:4.166666666666666%;width:3.2638888888888893%" title="01:00–01:47 พอใช้: 2 of 8 arts good, 4 poor">
 </span>
-<span class="gd-seg good" style="left:7.430555555555555%;width:2.2222222222222223%" title="01:47–02:19 ดี: 3 of 8 arts good, 2 poor">
+<span class="gd-seg good" style="left:7.430555555555555%;width:2.2222222222222223%" title="01:47–02:19 ดี: 3 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg fair split" style="left:9.652777777777779%;width:2.8472222222222223%" title="02:19–03:00 พอใช้: 2 of 8 arts good, 2 poor">
+<span class="gd-seg fair split" style="left:9.652777777777779%;width:2.8472222222222223%" title="02:19–03:00 พอใช้: 2 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg good" style="left:12.5%;width:8.194444444444445%" title="03:00–04:58 ดี: 4 of 8 arts good, 1 to 2 poor">
+<span class="gd-seg good" style="left:12.5%;width:8.194444444444445%" title="03:00–04:58 ดี: 5 of 8 arts good, 1 to 2 poor">
 </span>
-<span class="gd-seg fair split" style="left:20.694444444444443%;width:1.5277777777777777%" title="04:58–05:20 พอใช้: 3 of 8 arts good, 2 poor">
+<span class="gd-seg fair split" style="left:20.694444444444443%;width:1.5277777777777777%" title="04:58–05:20 พอใช้: 3 to 4 of 8 arts good, 2 poor">
 </span>
 <span class="gd-seg good" style="left:22.22222222222222%;width:6.944444444444445%" title="05:20–07:00 ดี: 3 to 4 of 8 arts good, 0 to 2 poor">
 </span>
-<span class="gd-seg fair split" style="left:29.166666666666668%;width:9.722222222222223%" title="07:00–09:20 พอใช้: 2 of 8 arts good, 2 to 4 poor">
+<span class="gd-seg fair split" style="left:29.166666666666668%;width:9.722222222222223%" title="07:00–09:20 พอใช้: 2 of 8 arts good, 3 to 4 poor">
 </span>
 <span class="gd-seg poor" style="left:38.88888888888889%;width:6.111111111111111%" title="09:20–10:48 ไม่ดี: 2 of 8 arts good, 5 poor">
 </span>
 <span class="gd-seg fair split" style="left:45%;width:0.8333333333333334%" title="10:48–11:00 พอใช้: 3 of 8 arts good, 4 poor">
 </span>
-<span class="gd-seg good" style="left:45.83333333333333%;width:20.76388888888889%" title="11:00–15:59 ดี: 3 to 5 of 8 arts good, 1 to 3 poor">
+<span class="gd-seg good" style="left:45.83333333333333%;width:20.76388888888889%" title="11:00–15:59 ดี: 3 to 6 of 8 arts good, 1 to 3 poor">
 </span>
-<span class="gd-seg fair split" style="left:66.59722222222221%;width:7.847222222222222%" title="15:59–17:52 พอใช้: 2 of 8 arts good, 3 poor">
+<span class="gd-seg fair split" style="left:66.59722222222221%;width:7.847222222222222%" title="15:59–17:52 พอใช้: 2 of 8 arts good, 3 to 4 poor">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: 2 of 8 arts good, 4 poor">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: 2 of 8 arts good, 5 poor">
 </span>
-<span class="gd-seg good" style="left:78.88888888888889%;width:21.11111111111111%" title="18:56–24:00 ดี: 3 to 7 of 8 arts good, 0 to 3 poor">
+<span class="gd-seg good" style="left:78.88888888888889%;width:21.11111111111111%" title="18:56–24:00 ดี: 3 to 8 of 8 arts good, 0 to 4 poor">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -2086,29 +2102,29 @@
 <li class="fair split">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->01:47</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">2 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 4 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="good">
 <span class="gd-slot-time">01:47<!-- -->–<!-- -->02:19</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">3 of 8 arts good, 2 poor</span>
+<span class="gd-slot-label">3 of 8 arts good, 3 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">02:19<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">2 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->04:58</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">4 of 8 arts good, 1 to 2 poor</span>
+<span class="gd-slot-label">5 of 8 arts good, 1 to 2 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">04:58<!-- -->–<!-- -->05:20</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">3 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">3 to 4 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="good">
@@ -2119,7 +2135,7 @@
 <li class="fair split">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:20</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">2 of 8 arts good, 2 to 4 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 3 to 4 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="poor">
@@ -2137,23 +2153,23 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->15:59</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>3 to 5 of 8 arts good, 1 to 3 poor</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>3 to 6 of 8 arts good, 1 to 3 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">15:59<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">2 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 3 to 4 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->18:56</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">2 of 8 arts good, 4 poor</span>
+<span class="gd-slot-label">2 of 8 arts good, 5 poor</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">18:56<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">3 to 7 of 8 arts good, 0 to 3 poor</span>
+<span class="gd-slot-label">3 to 8 of 8 arts good, 0 to 4 poor</span>
 </li>
 </ul>
 </div>
@@ -2163,7 +2179,7 @@
 <span class="today-art-name">ปฏิทินและดวงจีน</span>
 <span class="gd-slot-rate fair">พอใช้</span>
 <span class="small">
-<b>ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง</b>
+<b>ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</b>
 <span class="today-term">戊午 Horse hour</span>
 </span>
 </li>
@@ -2179,7 +2195,7 @@
 <span class="today-art-name">ตะวันตก</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="small">
-<b>ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่</b>
+<b>ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</b>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 </span>
 </li>
@@ -2214,9 +2230,9 @@
 </li>
 <li>
 <span class="today-art-name">จื่อเวย</span>
-<span class="gd-slot-rate fair">พอใช้</span>
+<span class="gd-slot-rate good">ดี</span>
 <span class="small">
-<b>ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</b>
+<b>ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</b>
 <span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
 </span>
 </li>
@@ -2240,25 +2256,25 @@
 <b>ปฏิทินและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade fair">พอใช้</span>
 </div>
 <div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
-<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->21:00–23:00, 19:00–21:00<span class="today-term">癸亥 hour: Yellow Path hour (天德), Water hour helps you · 壬戌 hour: Yellow Path hour (金匮)</span>
+<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->21:00–23:00, 23:00–24:00, 19:00–21:00<span class="today-term">癸亥 hour: Yellow Path hour (天德), Water hour helps you · 甲子 hour: Yellow Path hour (金匮), Water hour helps you · 壬戌 hour: Yellow Path hour (金匮)</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 พอใช้: ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง">
+<span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 พอใช้: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
-<span class="gd-seg poor" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 ไม่ดี: ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง">
+<span class="gd-seg poor" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 ไม่ดี: ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน">
 </span>
-<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 พอใช้: ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่">
+<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 พอใช้: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
-<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 พอใช้: ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน">
+<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 พอใช้: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
-<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 พอใช้: ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน">
+<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
 <span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ไม่ดี: ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน">
 </span>
-<span class="gd-seg fair" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 พอใช้: ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง">
+<span class="gd-seg fair" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 พอใช้: ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา">
+<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
 <span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ไม่ดี: ยามไม่ดี: ทำงานประจำไป เลี่ยงเรื่องกฎหมายและการเซ็นสัญญา">
 </span>
@@ -2282,35 +2298,35 @@
 <li class="fair">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง</span>
+<span class="gd-slot-label">ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้</span>
 <span class="today-term">壬子 Rat hour (early 子)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Black Path hour, 白虎 White Tiger; Water hour helps you</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง</span>
+<span class="gd-slot-label">ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน</span>
 <span class="today-term">癸丑 Ox hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yellow Path hour, 玉堂 Jade Hall; clashes your day branch 未</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่</span>
+<span class="gd-slot-label">ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้</span>
 <span class="today-term">甲寅 Tiger hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Black Path hour, 天牢 Heavenly Prison; Wood hour helps you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน</span>
+<span class="gd-slot-label">ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้</span>
 <span class="today-term">乙卯 Rabbit hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Black Path hour, 玄武 Black Tortoise; Wood hour helps you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน</span>
+<span class="gd-slot-label">ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</span>
 <span class="today-term">丙辰 Dragon hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yellow Path hour, 司命 Life Keeper; Earth is weak for you; clashes your year branch 戌</span>
 </li>
@@ -2325,14 +2341,14 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</span>
 <span class="today-term">戊午 Horse hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yellow Path hour, 青龙 Green Dragon; Fire is weak for you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา</span>
+<span class="gd-slot-label">ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</span>
 <span class="today-term">己未 Goat hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yellow Path hour, 明堂 Bright Hall; Earth is weak for you</span>
 </li>
@@ -2524,13 +2540,13 @@
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg poor" style="left:0%;width:5.555555555555555%" title="00:00–01:20 ไม่ดี: ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง">
 </span>
-<span class="gd-seg poor" style="left:5.555555555555555%;width:8.333333333333332%" title="01:20–03:20 ไม่ดี: ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง">
+<span class="gd-seg poor" style="left:5.555555555555555%;width:8.333333333333332%" title="01:20–03:20 ไม่ดี: ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน">
 </span>
 <span class="gd-seg poor" style="left:13.88888888888889%;width:8.333333333333332%" title="03:20–05:20 ไม่ดี: ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่">
 </span>
-<span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 พอใช้: ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน">
+<span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 พอใช้: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
-<span class="gd-seg fair" style="left:30.555555555555557%;width:8.333333333333332%" title="07:20–09:20 พอใช้: ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน">
+<span class="gd-seg fair" style="left:30.555555555555557%;width:8.333333333333332%" title="07:20–09:20 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
 <span class="gd-seg poor" style="left:38.88888888888889%;width:8.333333333333332%" title="09:20–11:20 ไม่ดี: ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน">
 </span>
@@ -2567,7 +2583,7 @@
 <li class="poor">
 <span class="gd-slot-time">01:20<!-- -->–<!-- -->03:20</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง</span>
+<span class="gd-slot-label">ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน</span>
 <span class="today-term">축시 癸丑時 (Ox hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->황도시 옥당 玉堂 (Jade Hall); clashes (충) your day branch 未</span>
 </li>
@@ -2581,14 +2597,14 @@
 <li class="fair">
 <span class="gd-slot-time">05:20<!-- -->–<!-- -->07:20</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน</span>
+<span class="gd-slot-label">ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้</span>
 <span class="today-term">묘시 乙卯時 (Rabbit hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->흑도시 현무 玄武 (Black Tortoise); 귀인시 (nobleman hour of the day stem)</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">07:20<!-- -->–<!-- -->09:20</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน</span>
+<span class="gd-slot-label">ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</span>
 <span class="today-term">진시 丙辰時 (Dragon hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->황도시 사명 司命 (Life Keeper); clashes (충) your year branch 戌</span>
 </li>
@@ -2706,8 +2722,8 @@
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
 <span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่</span>
-<span class="today-term">丑 Ox hour, star 2 二黒</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->二黒 sickness star</span>
+<span class="today-term">丑 Ox hour, star 2 二黑</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->二黑 sickness star</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
@@ -2721,7 +2737,7 @@
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า</span>
 <span class="today-term">卯 Rabbit hour, star 9 九紫</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of Period 9</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
@@ -2749,15 +2765,15 @@
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">ดาว 5 ห้าเหลือง ดาวร้ายที่สุด: อย่าเริ่มอะไรเลย</span>
-<span class="today-term">未 Goat hour, star 5 五黄</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->五黄 the Five Yellow</span>
+<span class="today-term">未 Goat hour, star 5 五黃</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->五黃 the Five Yellow</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
 <span class="gd-slot-label">ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักแบบนุ่มนวล</span>
-<span class="today-term">申 Monkey hour, star 4 四緑</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->四緑 gentle scholar star</span>
+<span class="today-term">申 Monkey hour, star 4 四綠</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->四綠 gentle scholar star</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
@@ -2770,8 +2786,8 @@
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
 <span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่</span>
-<span class="today-term">戌 Dog hour, star 2 二黒</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->二黒 sickness star</span>
+<span class="today-term">戌 Dog hour, star 2 二黑</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->二黑 sickness star</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
@@ -2785,7 +2801,7 @@
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า</span>
 <span class="today-term">子 Rat hour, star 9 九紫 (late 子, the next day&#x27;s)</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of Period 9</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
 </ul>
 </div>
@@ -2793,36 +2809,38 @@
 </div>
 <div class="gd-art">
 <div class="gd-art-head">
-<b>จื่อเวย</b> <span class="today-term">紫微</span> <span class="grade fair">พอใช้</span>
+<b>จื่อเวย</b> <span class="today-term">紫微</span> <span class="grade good">ดี</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้ดีสำหรับ “เรื่องสำคัญทั่วไป”</div>
+<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->03:00–05:00<span class="today-term">甲寅 hour: 廉貞 化祿</span>
+</div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg poor" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
 </span>
-<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
 </span>
 <span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg poor" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
 </span>
 <span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
 </span>
-<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 พอใช้: ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้">
 </span>
 <span class="gd-seg fair" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
 </span>
-<span class="gd-seg fair" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
 </span>
-<span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg poor" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
 </span>
-<span class="gd-seg fair" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -2840,19 +2858,19 @@
 <span class="today-term">壬子 Rat hour in your 福德 Wellbeing (early 子)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
-<span class="today-term">癸丑 Ox hour in your 田宅 Property</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">ไม่ดี</span>
+<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="today-term">癸丑 Ox hour in your 田宅 Property · 化忌</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->貪狼 化忌 on your 遷移</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-rate good">ดี</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
 <span class="today-term">甲寅 Tiger hour in your 官祿 Career</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->廉貞 化祿</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
@@ -2861,12 +2879,12 @@
 <span class="today-term">乙卯 Rabbit hour in your 交友 Friends</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
-<span class="today-term">丙辰 Dragon hour in your 遷移 Travel</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">ไม่ดี</span>
+<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="today-term">丙辰 Dragon hour in your 遷移 Travel · 化忌</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->廉貞 化忌 on your 遷移</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
@@ -2875,20 +2893,20 @@
 <span class="today-term">丁巳 Snake hour in your 疾厄 Health</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair now">
+<li class="good now">
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
+<span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
 <span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->貪狼 化祿</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้</span>
 <span class="today-term">己未 Goat hour in your 子女 Children</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->貪狼 化權</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
@@ -2897,33 +2915,33 @@
 <span class="today-term">庚申 Monkey hour in your 夫妻 Spouse</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
-<span class="today-term">辛酉 Rooster hour in your 兄弟 Siblings</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">ไม่ดี</span>
+<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="today-term">辛酉 Rooster hour in your 兄弟 Siblings · 化忌</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->文昌 化忌 presses from 遷移</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-rate good">ดี</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
 <span class="today-term">壬戌 Dog hour in your 命宮 Life</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->hour palace 命宮</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
-<span class="today-term">癸亥 Pig hour in your 父母 Parents</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">ไม่ดี</span>
+<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="today-term">癸亥 Pig hour in your 父母 Parents · 化忌</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->貪狼 化忌 on your 遷移</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">23:00<!-- -->–<!-- -->24:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-rate good">ดี</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
 <span class="today-term">甲子 Rat hour in your 田宅 Property (late 子, the next day&#x27;s first hour)</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->廉貞 化祿</span>
 </li>
 </ul>
 </div>
@@ -3298,7 +3316,7 @@
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ไม่ดี: ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา">
+<span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
 <span class="gd-seg good" style="left:0.8333333333333334%;width:4.444444444444445%" title="00:12–01:16 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
 </span>
@@ -3308,7 +3326,7 @@
 </span>
 <span class="gd-seg fair" style="left:14.097222222222221%;width:4.375%" title="03:23–04:26 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก">
 </span>
-<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 ไม่ดี: ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่">
+<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
 <span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
 </span>
@@ -3326,11 +3344,11 @@
 </span>
 <span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่">
+<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
 <span class="gd-seg good" style="left:50.83333333333333%;width:3.958333333333333%" title="12:12–13:09 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
 </span>
-<span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 ไม่ดี: ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา">
+<span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
 <span class="gd-seg good" style="left:58.75%;width:3.888888888888889%" title="14:06–15:02 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
 </span>
@@ -3340,11 +3358,11 @@
 </span>
 <span class="gd-seg fair" style="left:70.55555555555556%;width:3.888888888888889%" title="16:56–17:52 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
 <span class="gd-seg good" style="left:78.88888888888889%;width:4.375%" title="18:56–19:59 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
 </span>
-<span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 ไม่ดี: ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา">
+<span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
 <span class="gd-seg good" style="left:87.63888888888889%;width:4.444444444444445%" title="21:02–22:06 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
 </span>
@@ -3364,7 +3382,7 @@
 <li class="poor">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->00:12</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา</span>
+<span class="gd-slot-label">ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้</span>
 <span class="today-term">Hour of Mars (night hour 6 of Monday, from before midnight)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -3399,7 +3417,7 @@
 <li class="poor">
 <span class="gd-slot-time">04:26<!-- -->–<!-- -->05:29</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่</span>
+<span class="gd-slot-label">ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (night hour 11 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -3463,7 +3481,7 @@
 <span class="gd-slot-time">11:36<!-- -->–<!-- -->12:12</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -3477,7 +3495,7 @@
 <li class="poor">
 <span class="gd-slot-time">13:09<!-- -->–<!-- -->14:06</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา</span>
+<span class="gd-slot-label">ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้</span>
 <span class="today-term">Hour of Mars (day hour 8)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -3512,7 +3530,7 @@
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->18:56</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่</span>
+<span class="gd-slot-label">ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (night hour 1)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -3526,7 +3544,7 @@
 <li class="poor">
 <span class="gd-slot-time">19:59<!-- -->–<!-- -->21:02</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา</span>
+<span class="gd-slot-label">ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้</span>
 <span class="today-term">Hour of Mars (night hour 3)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -3719,8 +3737,8 @@
 </section>
 <section class="card luck-card">
 <h3>สีตามดาวแบบฮินดูของคุณวันนี้</h3>
-<p class="luck-lead">ดาวประจำวันนี้คือดาวอังคาร ไม่ดีไม่ร้ายกับคุณ จึงใส่สีของดาวประจำตัวคุณ คือดาวศุกร์</p>
-<p class="small muted">วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าเรือนที่ 7 และ 12 ของคุณ จึงเป็นกลางกับคุณ</p>
+<p class="luck-lead">ดาวประจำวันนี้คือดาวอังคาร ช่วยคุณเฉพาะเรื่องความรัก จะทำเรื่องนั้นก็ใส่สีของดาวนี้ เรื่องอื่นใส่สีของดาวศุกร์</p>
+<p class="small muted">วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าเรือนที่ 7 และ 12 ของคุณ สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -3736,6 +3754,18 @@
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->6</span>
 <span class="small muted luck-why">ดาวศุกร์ เจ้าเรือนของลัคนาของคุณ</span>
+</td>
+</tr>
+<tr>
+<th scope="row">วันนี้ใช้เฉพาะเรื่องความรัก</th>
+<td>
+<span class="luck-swatches">
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>แดง</span>
+</span>
+<span class="luck-numbers">เลข<!-- --> <!-- -->9</span>
+<span class="small muted luck-why">ดาวอังคาร เจ้าวันนี้ เป็นเจ้าเรือนที่ 7 และ 12 ของคุณ เรือนที่ 12 ทำให้ไม่เหมาะจะใช้ทุกเรื่อง</span>
 </td>
 </tr>
 </tbody>
@@ -3763,7 +3793,9 @@
 </table>
 <p class="small muted">สีของเลขเป็นธรรมเนียมสมัยใหม่ และแต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
-<p class="small muted">สีมงคลประจำตัวตลอดชีวิตของคุณ แยกตามศาสตร์ อยู่ในแท็บอ่านดวง หัวข้อ “สีมงคลและเลขมงคล”</p>
+<p class="small">
+<a href="#read">ดูสีมงคลประจำตัวตลอดชีวิตในหน้าดวงฉัน</a>
+</p>
 </details>
 </div>
 
@@ -3773,7 +3805,7 @@
 <h2>Today<!-- --> <span class="today-term">今日</span>
 </h2>
 <p class="today-when">
-<b>Tuesday<!-- --> <!-- -->2026-12-15</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for London 1987</span>
+<b>Tuesday 15 December 2026</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for London 1987</span>
 </p>
 <div class="today-adjust-row">
 <span class="small">What for: Any important matter</span>
@@ -3788,7 +3820,7 @@
 </div>
 <p class="today-advice">A very good day for “Any important matter”. If you have something important to do, do it today.</p>
 <div class="today-right-now">
-<span class="today-label">Right now</span> <span class="gd-slot-rate good">Good</span> <span class="small">11:00<!-- -->–<!-- -->13:09<!-- -->: <!-- -->3 to 6 of 8 arts good, 1 to 3 poor</span>
+<span class="today-label">Right now</span> <span class="gd-slot-rate good">Good</span> <span class="small">11:00<!-- -->–<!-- -->13:09<!-- -->: 3 to 6 of 8 arts good, 2 to 4 poor</span>
 <span class="small today-use">A good time to get on with it.</span>
 </div>
 <div class="today-best">This is a good stretch, until 13:09.</div>
@@ -3838,7 +3870,7 @@
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
 </span>
@@ -3916,19 +3948,19 @@
 <div class="gd-slots">
 <p class="small muted">Each stretch counts the arts that rate it good, less those that rate it poor.</p>
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg fair split" style="left:0%;width:4.166666666666666%" title="00:00–01:00 Fair: 2 of 8 arts good, 3 poor">
+<span class="gd-seg fair split" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 Fair: 3 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg good" style="left:4.166666666666666%;width:14.583333333333334%" title="01:00–04:30 Good: 2 to 5 of 8 arts good, 0 to 2 poor">
+<span class="gd-seg good" style="left:0.8333333333333334%;width:17.916666666666668%" title="00:12–04:30 Good: 2 to 5 of 8 arts good, 0 to 3 poor">
 </span>
 <span class="gd-seg fair split" style="left:18.75%;width:1.9444444444444444%" title="04:30–04:58 Fair: 3 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg poor" style="left:20.694444444444443%;width:1.5277777777777777%" title="04:58–05:20 Poor: 2 of 8 arts good, 3 poor">
+<span class="gd-seg poor" style="left:20.694444444444443%;width:0.1388888888888889%" title="04:58–05:00 Poor: 2 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg fair split" style="left:22.22222222222222%;width:0.625%" title="05:20–05:29 Fair: 2 of 8 arts good, 2 poor">
+<span class="gd-seg fair split" style="left:20.833333333333336%;width:2.013888888888889%" title="05:00–05:29 Fair: 3 of 8 arts good, 2 to 3 poor">
 </span>
-<span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 Good: 3 of 8 arts good, 1 poor">
+<span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 Good: 4 of 8 arts good, 1 poor">
 </span>
-<span class="gd-seg fair split" style="left:23.541666666666668%;width:1.4583333333333333%" title="05:39–06:00 Fair: 2 of 8 arts good, 2 poor">
+<span class="gd-seg fair split" style="left:23.541666666666668%;width:1.4583333333333333%" title="05:39–06:00 Fair: 3 of 8 arts good, 2 poor">
 </span>
 <span class="gd-seg good" style="left:25%;width:13.88888888888889%" title="06:00–09:20 Good: 3 to 6 of 8 arts good, 1 to 4 poor">
 </span>
@@ -3936,11 +3968,11 @@
 </span>
 <span class="gd-seg fair split" style="left:45%;width:0.8333333333333334%" title="10:48–11:00 Fair: 3 of 8 arts good, 4 poor">
 </span>
-<span class="gd-seg good" style="left:45.83333333333333%;width:8.958333333333334%" title="11:00–13:09 Good: 3 to 6 of 8 arts good, 1 to 3 poor">
+<span class="gd-seg good" style="left:45.83333333333333%;width:8.958333333333334%" title="11:00–13:09 Good: 3 to 6 of 8 arts good, 2 to 4 poor">
 </span>
-<span class="gd-seg fair split" style="left:54.79166666666667%;width:1.4583333333333333%" title="13:09–13:30 Fair: 2 of 8 arts good, 4 poor">
+<span class="gd-seg fair split" style="left:54.79166666666667%;width:1.4583333333333333%" title="13:09–13:30 Fair: 2 of 8 arts good, 5 poor">
 </span>
-<span class="gd-seg good" style="left:56.25%;width:10.347222222222221%" title="13:30–15:59 Good: 3 to 4 of 8 arts good, 2 to 4 poor">
+<span class="gd-seg good" style="left:56.25%;width:10.347222222222221%" title="13:30–15:59 Good: 3 to 4 of 8 arts good, 3 to 4 poor">
 </span>
 <span class="gd-seg fair split" style="left:66.59722222222221%;width:4.236111111111112%" title="15:59–17:00 Fair: 2 of 8 arts good, 4 poor">
 </span>
@@ -3948,9 +3980,9 @@
 </span>
 <span class="gd-seg fair split" style="left:78.88888888888889%;width:0.2777777777777778%" title="18:56–19:00 Fair: 3 of 8 arts good, 5 poor">
 </span>
-<span class="gd-seg good" style="left:79.16666666666666%;width:4.097222222222222%" title="19:00–19:59 Good: 3 to 4 of 8 arts good, 2 to 3 poor">
+<span class="gd-seg good" style="left:79.16666666666666%;width:4.097222222222222%" title="19:00–19:59 Good: 4 to 5 of 8 arts good, 2 to 3 poor">
 </span>
-<span class="gd-seg fair split" style="left:83.26388888888889%;width:4.236111111111112%" title="19:59–21:00 Fair: 3 of 8 arts good, 3 poor">
+<span class="gd-seg fair split" style="left:83.26388888888889%;width:4.236111111111112%" title="19:59–21:00 Fair: 4 of 8 arts good, 3 poor">
 </span>
 <span class="gd-seg good" style="left:87.5%;width:12.5%" title="21:00–24:00 Good: 4 to 7 of 8 arts good, 0 to 2 poor">
 </span>
@@ -3964,15 +3996,15 @@
 </div>
 <ul class="gd-slot-list small">
 <li class="fair split">
-<span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
+<span class="gd-slot-time">00:00<!-- -->–<!-- -->00:12</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">2 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">3 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="good">
-<span class="gd-slot-time">01:00<!-- -->–<!-- -->04:30</span>
+<span class="gd-slot-time">00:12<!-- -->–<!-- -->04:30</span>
 <span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">2 to 5 of 8 arts good, 0 to 2 poor</span>
+<span class="gd-slot-label">2 to 5 of 8 arts good, 0 to 3 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">04:30<!-- -->–<!-- -->04:58</span>
@@ -3981,25 +4013,25 @@
 </span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">04:58<!-- -->–<!-- -->05:20</span>
+<span class="gd-slot-time">04:58<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate poor">Poor</span>
 <span class="gd-slot-label">2 of 8 arts good, 3 poor</span>
 </li>
 <li class="fair split">
-<span class="gd-slot-time">05:20<!-- -->–<!-- -->05:29</span>
+<span class="gd-slot-time">05:00<!-- -->–<!-- -->05:29</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">2 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">3 of 8 arts good, 2 to 3 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="good">
 <span class="gd-slot-time">05:29<!-- -->–<!-- -->05:39</span>
 <span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">3 of 8 arts good, 1 poor</span>
+<span class="gd-slot-label">4 of 8 arts good, 1 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">05:39<!-- -->–<!-- -->06:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">2 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">3 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="good">
@@ -4022,18 +4054,18 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:09</span>
 <span class="gd-slot-rate good">Good</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">Now<!-- --> </b>3 to 6 of 8 arts good, 1 to 3 poor</span>
+<b class="gd-now-tag">Now<!-- --> </b>3 to 6 of 8 arts good, 2 to 4 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">13:09<!-- -->–<!-- -->13:30</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">2 of 8 arts good, 4 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 5 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="good">
 <span class="gd-slot-time">13:30<!-- -->–<!-- -->15:59</span>
 <span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">3 to 4 of 8 arts good, 2 to 4 poor</span>
+<span class="gd-slot-label">3 to 4 of 8 arts good, 3 to 4 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">15:59<!-- -->–<!-- -->17:00</span>
@@ -4055,12 +4087,12 @@
 <li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->19:59</span>
 <span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">3 to 4 of 8 arts good, 2 to 3 poor</span>
+<span class="gd-slot-label">4 to 5 of 8 arts good, 2 to 3 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">19:59<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">3 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">4 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="good">
@@ -4092,7 +4124,7 @@
 <span class="today-art-name">Western</span>
 <span class="gd-slot-rate poor">Poor</span>
 <span class="small">
-<b>Saturn hour: good for discipline, property, long projects and endings; poor for new starts.</b>
+<b>Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.</b>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 </span>
 </li>
@@ -4127,10 +4159,10 @@
 </li>
 <li>
 <span class="today-art-name">Zi Wei</span>
-<span class="gd-slot-rate fair">Fair</span>
+<span class="gd-slot-rate poor">Poor</span>
 <span class="small">
-<b>The hour’s stars leave this matter alone: fine for everyday things.</b>
-<span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
+<b>The hour brings trouble and delay to this matter: don’t start it now.</b>
+<span class="today-term">戊午 Horse hour in your 財帛 Wealth · 化忌</span>
 </span>
 </li>
 <li>
@@ -4153,17 +4185,17 @@
 <b>Almanac and Bazi</b> <span class="today-term">擇日</span> <span class="grade avoid">Avoid</span>
 </div>
 <div class="small">Not a day for “Any important matter”. Put it off if you can.</div>
-<div class="small">Best time:<!-- --> <!-- -->11:00–13:00, 07:00–09:00<span class="today-term">戊午 hour: Yellow Path hour (青龙), Fire hour helps you · 丙辰 hour: Yellow Path hour (司命)</span>
+<div class="small">Best time:<!-- --> <!-- -->11:00–13:00, 07:00–09:00, 23:00–24:00<span class="today-term">戊午 hour: Yellow Path hour (青龙), Fire hour helps you · 丙辰 hour: Yellow Path hour (司命) · 甲子 hour: Yellow Path hour (金匮)</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg poor" style="left:0%;width:4.166666666666666%" title="00:00–01:00 Poor: An unlucky hour: avoid travel, operations and risky moves.">
 </span>
-<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 Fair: A lucky hour: good for study, office work and requests.">
+<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 Fair: Lucky for most people but weaker for you: fine for everyday things.">
 </span>
-<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 Fair: An unlucky hour: things get stuck; keep quiet and don’t start anything new.">
+<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 Fair: Unlucky in the almanac, but something else in the hour helps: small things are fine.">
 </span>
-<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 Fair: An unlucky hour: watch for theft and lies; avoid money deals.">
+<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 Fair: Unlucky in the almanac, but something else in the hour helps: small things are fine.">
 </span>
 <span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 Good: A lucky hour: good for everyday business, better by day than at night.">
 </span>
@@ -4171,15 +4203,15 @@
 </span>
 <span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 Good: A lucky hour: good for starting things, business and travel.">
 </span>
-<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 Fair: A lucky hour: good for meetings, seeing important people and signing.">
+<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 Fair: Lucky for most people but weaker for you: fine for everyday things.">
 </span>
 <span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 Poor: An unlucky hour: keep to routine work; avoid legal matters and signing.">
 </span>
 <span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 Poor: An unlucky hour: quarrels and gossip come easily; avoid arguments and signing papers.">
 </span>
-<span class="gd-seg poor" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 Poor: A lucky hour: good for money matters, buying and weddings.">
+<span class="gd-seg poor" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 Poor: This hour clashes with your birth day. It may suit other people, but put off anything important of your own.">
 </span>
-<span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 Fair: A lucky hour: good for most things, asking favours and ceremonies.">
+<span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 Fair: Lucky for most people but weaker for you: fine for everyday things.">
 </span>
 <span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 Good: A lucky hour: good for money matters, buying and weddings.">
 </span>
@@ -4202,21 +4234,21 @@
 <li class="fair">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">A lucky hour: good for study, office work and requests.</span>
+<span class="gd-slot-label">Lucky for most people but weaker for you: fine for everyday things.</span>
 <span class="today-term">癸丑 Ox hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Yellow Path hour, 玉堂 Jade Hall; Earth is weak for you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">An unlucky hour: things get stuck; keep quiet and don’t start anything new.</span>
+<span class="gd-slot-label">Unlucky in the almanac, but something else in the hour helps: small things are fine.</span>
 <span class="today-term">甲寅 Tiger hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Black Path hour, 天牢 Heavenly Prison; Wood hour helps you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">An unlucky hour: watch for theft and lies; avoid money deals.</span>
+<span class="gd-slot-label">Unlucky in the almanac, but something else in the hour helps: small things are fine.</span>
 <span class="today-term">乙卯 Rabbit hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Black Path hour, 玄武 Black Tortoise; Wood hour helps you</span>
 </li>
@@ -4245,7 +4277,7 @@
 <li class="fair">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">A lucky hour: good for meetings, seeing important people and signing.</span>
+<span class="gd-slot-label">Lucky for most people but weaker for you: fine for everyday things.</span>
 <span class="today-term">己未 Goat hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Yellow Path hour, 明堂 Bright Hall; Earth is weak for you</span>
 </li>
@@ -4266,14 +4298,14 @@
 <li class="poor">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">A lucky hour: good for money matters, buying and weddings.</span>
+<span class="gd-slot-label">This hour clashes with your birth day. It may suit other people, but put off anything important of your own.</span>
 <span class="today-term">壬戌 Dog hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Yellow Path hour, 金匮 Golden Coffer; clashes your day branch 辰</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">A lucky hour: good for most things, asking favours and ceremonies.</span>
+<span class="gd-slot-label">Lucky for most people but weaker for you: fine for everyday things.</span>
 <span class="today-term">癸亥 Pig hour</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Yellow Path hour, 天德 Heavenly Virtue; Water is weak for you</span>
 </li>
@@ -4441,7 +4473,7 @@
 </span>
 <span class="gd-seg poor" style="left:13.88888888888889%;width:8.333333333333332%" title="03:20–05:20 Poor: An unlucky hour: things get stuck; keep quiet and don’t start anything new.">
 </span>
-<span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 Fair: An unlucky hour: watch for theft and lies; avoid money deals.">
+<span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 Fair: Unlucky in the almanac, but something else in the hour helps: small things are fine.">
 </span>
 <span class="gd-seg good" style="left:30.555555555555557%;width:8.333333333333332%" title="07:20–09:20 Good: A lucky hour: good for everyday business, better by day than at night.">
 </span>
@@ -4455,7 +4487,7 @@
 </span>
 <span class="gd-seg poor" style="left:72.22222222222221%;width:8.333333333333332%" title="17:20–19:20 Poor: An unlucky hour: quarrels and gossip come easily; avoid arguments and signing papers.">
 </span>
-<span class="gd-seg poor" style="left:80.55555555555556%;width:8.333333333333332%" title="19:20–21:20 Poor: A lucky hour: good for money matters, buying and weddings.">
+<span class="gd-seg poor" style="left:80.55555555555556%;width:8.333333333333332%" title="19:20–21:20 Poor: This hour clashes with your birth day. It may suit other people, but put off anything important of your own.">
 </span>
 <span class="gd-seg good" style="left:88.88888888888889%;width:8.333333333333332%" title="21:20–23:20 Good: A lucky hour: good for most things, asking favours and ceremonies.">
 </span>
@@ -4494,7 +4526,7 @@
 <li class="fair">
 <span class="gd-slot-time">05:20<!-- -->–<!-- -->07:20</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">An unlucky hour: watch for theft and lies; avoid money deals.</span>
+<span class="gd-slot-label">Unlucky in the almanac, but something else in the hour helps: small things are fine.</span>
 <span class="today-term">묘시 乙卯時 (Rabbit hour)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->흑도시 현무 玄武 (Black Tortoise); 귀인시 (nobleman hour of the day stem)</span>
 </li>
@@ -4544,7 +4576,7 @@
 <li class="poor">
 <span class="gd-slot-time">19:20<!-- -->–<!-- -->21:20</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">A lucky hour: good for money matters, buying and weddings.</span>
+<span class="gd-slot-label">This hour clashes with your birth day. It may suit other people, but put off anything important of your own.</span>
 <span class="today-term">술시 壬戌時 (Dog hour)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->황도시 금궤 金匱 (Golden Coffer); clashes (충) your day branch 辰</span>
 </li>
@@ -4619,8 +4651,8 @@
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">Fair</span>
 <span class="gd-slot-label">Star 2, the sickness star: avoid medical matters and new starts.</span>
-<span class="today-term">丑 Ox hour, star 2 二黒</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->二黒 sickness star</span>
+<span class="today-term">丑 Ox hour, star 2 二黑</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->二黑 sickness star</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
@@ -4634,7 +4666,7 @@
 <span class="gd-slot-rate good">Good</span>
 <span class="gd-slot-label">Star 9, the luckiest star of this period: good for celebrations and being seen.</span>
 <span class="today-term">卯 Rabbit hour, star 9 九紫</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->九紫 ruling star of Period 9</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
@@ -4662,15 +4694,15 @@
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate poor">Poor</span>
 <span class="gd-slot-label">Star 5, the Five Yellow, the worst star: avoid starting anything.</span>
-<span class="today-term">未 Goat hour, star 5 五黄</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->五黄 the Five Yellow</span>
+<span class="today-term">未 Goat hour, star 5 五黃</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->五黃 the Five Yellow</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate fair">Fair</span>
 <span class="gd-slot-label">Star 4, the scholar star: good for study, exams, writing and gentle romance.</span>
-<span class="today-term">申 Monkey hour, star 4 四緑</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->四緑 gentle scholar star</span>
+<span class="today-term">申 Monkey hour, star 4 四綠</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->四綠 gentle scholar star</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
@@ -4683,8 +4715,8 @@
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate fair">Fair</span>
 <span class="gd-slot-label">Star 2, the sickness star: avoid medical matters and new starts.</span>
-<span class="today-term">戌 Dog hour, star 2 二黒</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->二黒 sickness star</span>
+<span class="today-term">戌 Dog hour, star 2 二黑</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->二黑 sickness star</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
@@ -4698,7 +4730,7 @@
 <span class="gd-slot-rate good">Good</span>
 <span class="gd-slot-label">Star 9, the luckiest star of this period: good for celebrations and being seen.</span>
 <span class="today-term">子 Rat hour, star 9 九紫 (late 子, the next day&#x27;s)</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->九紫 ruling star of Period 9</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
 </ul>
 </div>
@@ -4713,27 +4745,27 @@
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg good" style="left:0%;width:4.166666666666666%" title="00:00–01:00 Good: The hour’s stars help the part of your chart that rules this matter: a good time to act on it.">
 </span>
 <span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
 </span>
 <span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
 </span>
-<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 Good: The hour’s stars help the part of your chart that rules this matter: a good time to act on it.">
 </span>
 <span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 Good: The hour’s stars help the part of your chart that rules this matter: a good time to act on it.">
 </span>
-<span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 Fair: The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.">
 </span>
-<span class="gd-seg fair" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg poor" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 Poor: The hour brings trouble and delay to this matter: don’t start it now.">
 </span>
-<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg poor" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 Poor: The hour brings trouble and delay to this matter: don’t start it now.">
 </span>
 <span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 Poor: The hour brings trouble and delay to this matter: don’t start it now.">
 </span>
 <span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 Poor: The hour brings trouble and delay to this matter: don’t start it now.">
 </span>
-<span class="gd-seg fair" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
+<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 Good: The hour’s stars help the part of your chart that rules this matter: a good time to act on it.">
 </span>
 <span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 Fair: The hour’s stars leave this matter alone: fine for everyday things.">
 </span>
@@ -4748,12 +4780,12 @@
 <span>24:00</span>
 </div>
 <ul class="gd-slot-list small">
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
+<span class="gd-slot-rate good">Good</span>
+<span class="gd-slot-label">The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</span>
 <span class="today-term">壬子 Rat hour in your 福德 Wellbeing (early 子)</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->天梁 化祿 supports from 遷移</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
@@ -4769,12 +4801,12 @@
 <span class="today-term">甲寅 Tiger hour in your 官祿 Career</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
+<span class="gd-slot-rate good">Good</span>
+<span class="gd-slot-label">The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</span>
 <span class="today-term">乙卯 Rabbit hour in your 交友 Friends</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->天機 化祿 supports from 官祿</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
@@ -4786,24 +4818,24 @@
 <li class="fair">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
+<span class="gd-slot-label">The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.</span>
 <span class="today-term">丁巳 Snake hour in your 疾厄 Health</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->天同 化權</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->天同 化權; 巨門 化忌 presses from 官祿</span>
 </li>
-<li class="fair now">
+<li class="poor now">
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
-<span class="gd-slot-rate fair">Fair</span>
+<span class="gd-slot-rate poor">Poor</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">Now<!-- --> </b>The hour’s stars leave this matter alone: fine for everyday things.</span>
-<span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<b class="gd-now-tag">Now<!-- --> </b>The hour brings trouble and delay to this matter: don’t start it now.</span>
+<span class="today-term">戊午 Horse hour in your 財帛 Wealth · 化忌</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->天機 化忌 presses from 官祿</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
-<span class="today-term">己未 Goat hour in your 子女 Children</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">Poor</span>
+<span class="gd-slot-label">The hour brings trouble and delay to this matter: don’t start it now.</span>
+<span class="today-term">己未 Goat hour in your 子女 Children · 化忌</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->文曲 化忌 presses from 官祿</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
@@ -4817,14 +4849,14 @@
 <span class="gd-slot-rate poor">Poor</span>
 <span class="gd-slot-label">The hour brings trouble and delay to this matter: don’t start it now.</span>
 <span class="today-term">辛酉 Rooster hour in your 兄弟 Siblings · 化忌</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->文昌 化忌 on your 命宮</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->巨門 化祿 supports from 官祿; 文昌 化忌 on your 命宮</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
-<span class="gd-slot-rate fair">Fair</span>
-<span class="gd-slot-label">The hour’s stars leave this matter alone: fine for everyday things.</span>
+<span class="gd-slot-rate good">Good</span>
+<span class="gd-slot-label">The hour’s stars help the part of your chart that rules this matter: a good time to act on it.</span>
 <span class="today-term">壬戌 Dog hour in your 命宮 Life</span>
-<span class="gd-slot-why today-term">Why this rating: <!-- -->hour palace 命宮</span>
+<span class="gd-slot-why today-term">Why this rating: <!-- -->天梁 化祿 supports from 遷移; hour palace 命宮</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
@@ -5213,7 +5245,7 @@
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 Poor: Mars hour: good for sport and bold or physical work; poor for talks and making peace.">
+<span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 Poor: Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.">
 </span>
 <span class="gd-seg good" style="left:0.8333333333333334%;width:4.444444444444445%" title="00:12–01:16 Good: Sun hour: good for job interviews, asking a boss, and matters of standing and health.">
 </span>
@@ -5223,7 +5255,7 @@
 </span>
 <span class="gd-seg fair" style="left:14.097222222222221%;width:4.375%" title="03:23–04:26 Fair: Moon hour: good for home, family, short trips and dealing with the public.">
 </span>
-<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 Poor: Saturn hour: good for discipline, property, long projects and endings; poor for new starts.">
+<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 Poor: Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.">
 </span>
 <span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 Good: Jupiter hour: good for money, law, growth, asking favours and ceremonies.">
 </span>
@@ -5241,11 +5273,11 @@
 </span>
 <span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 Poor: Saturn hour: good for discipline, property, long projects and endings; poor for new starts.">
+<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 Poor: Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.">
 </span>
 <span class="gd-seg good" style="left:50.83333333333333%;width:3.958333333333333%" title="12:12–13:09 Good: Jupiter hour: good for money, law, growth, asking favours and ceremonies.">
 </span>
-<span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 Poor: Mars hour: good for sport and bold or physical work; poor for talks and making peace.">
+<span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 Poor: Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.">
 </span>
 <span class="gd-seg good" style="left:58.75%;width:3.888888888888889%" title="14:06–15:02 Good: Sun hour: good for job interviews, asking a boss, and matters of standing and health.">
 </span>
@@ -5255,11 +5287,11 @@
 </span>
 <span class="gd-seg fair" style="left:70.55555555555556%;width:3.888888888888889%" title="16:56–17:52 Fair: Moon hour: good for home, family, short trips and dealing with the public.">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 Poor: Saturn hour: good for discipline, property, long projects and endings; poor for new starts.">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 Poor: Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.">
 </span>
 <span class="gd-seg good" style="left:78.88888888888889%;width:4.375%" title="18:56–19:59 Good: Jupiter hour: good for money, law, growth, asking favours and ceremonies.">
 </span>
-<span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 Poor: Mars hour: good for sport and bold or physical work; poor for talks and making peace.">
+<span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 Poor: Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.">
 </span>
 <span class="gd-seg good" style="left:87.63888888888889%;width:4.444444444444445%" title="21:02–22:06 Good: Sun hour: good for job interviews, asking a boss, and matters of standing and health.">
 </span>
@@ -5279,7 +5311,7 @@
 <li class="poor">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->00:12</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Mars hour: good for sport and bold or physical work; poor for talks and making peace.</span>
+<span class="gd-slot-label">Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.</span>
 <span class="today-term">Hour of Mars (night hour 6 of Monday, from before midnight)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -5314,7 +5346,7 @@
 <li class="poor">
 <span class="gd-slot-time">04:26<!-- -->–<!-- -->05:29</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Saturn hour: good for discipline, property, long projects and endings; poor for new starts.</span>
+<span class="gd-slot-label">Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.</span>
 <span class="today-term">Hour of Saturn (night hour 11 of Monday)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -5378,7 +5410,7 @@
 <span class="gd-slot-time">11:36<!-- -->–<!-- -->12:12</span>
 <span class="gd-slot-rate poor">Poor</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">Now<!-- --> </b>Saturn hour: good for discipline, property, long projects and endings; poor for new starts.</span>
+<b class="gd-now-tag">Now<!-- --> </b>Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -5392,7 +5424,7 @@
 <li class="poor">
 <span class="gd-slot-time">13:09<!-- -->–<!-- -->14:06</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Mars hour: good for sport and bold or physical work; poor for talks and making peace.</span>
+<span class="gd-slot-label">Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.</span>
 <span class="today-term">Hour of Mars (day hour 8)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -5427,7 +5459,7 @@
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->18:56</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Saturn hour: good for discipline, property, long projects and endings; poor for new starts.</span>
+<span class="gd-slot-label">Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.</span>
 <span class="today-term">Hour of Saturn (night hour 1)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -5441,7 +5473,7 @@
 <li class="poor">
 <span class="gd-slot-time">19:59<!-- -->–<!-- -->21:02</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">Mars hour: good for sport and bold or physical work; poor for talks and making peace.</span>
+<span class="gd-slot-label">Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.</span>
 <span class="today-term">Hour of Mars (night hour 3)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -5687,7 +5719,9 @@
 </table>
 <p class="small muted">Number colours are a modern custom and vary between books.</p>
 </section>
-<p class="small muted">Your lifelong lucky colours, art by art, are in the Readings tab under “Lucky colours and numbers”.</p>
+<p class="small">
+<a href="#read">See your lifelong lucky colours under Me</a>
+</p>
 </details>
 </div>
 
@@ -5697,7 +5731,7 @@
 <h2>วันนี้<!-- --> <span class="today-term">今日</span>
 </h2>
 <p class="today-when">
-<b>วันอังคาร<!-- --> <!-- -->2026-12-15</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของLondon 1987</span>
+<b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ London 1987</span>
 </p>
 <div class="today-adjust-row">
 <span class="small">ทำอะไร: เรื่องสำคัญทั่วไป</span>
@@ -5712,7 +5746,7 @@
 </div>
 <p class="today-advice">วันนี้ดีมากสำหรับ “เรื่องสำคัญทั่วไป” ถ้ามีเรื่องสำคัญ ทำวันนี้ได้เลย</p>
 <div class="today-right-now">
-<span class="today-label">ตอนนี้</span> <span class="gd-slot-rate good">ดี</span> <span class="small">11:00<!-- -->–<!-- -->13:09<!-- -->: <!-- -->3 to 6 of 8 arts good, 1 to 3 poor</span>
+<span class="today-label">ตอนนี้</span> <span class="gd-slot-rate good">ดี</span> <span class="small">11:00<!-- -->–<!-- -->13:09<!-- -->: 3 to 6 of 8 arts good, 2 to 4 poor</span>
 <span class="small today-use">ช่วงนี้เหมาะจะลงมือ</span>
 </div>
 <div class="today-best">ตอนนี้อยู่ในช่วงดี ไปจนถึง 13:09 น.</div>
@@ -5762,7 +5796,7 @@
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
-<span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Korean: strongly yes">Korean<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
 </span>
@@ -5840,19 +5874,19 @@
 <div class="gd-slots">
 <p class="small muted">แต่ละช่วงนับศาสตร์ที่ให้ดี แล้วหักศาสตร์ที่ให้ไม่ดีออก</p>
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg fair split" style="left:0%;width:4.166666666666666%" title="00:00–01:00 พอใช้: 2 of 8 arts good, 3 poor">
+<span class="gd-seg fair split" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 พอใช้: 3 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg good" style="left:4.166666666666666%;width:14.583333333333334%" title="01:00–04:30 ดี: 2 to 5 of 8 arts good, 0 to 2 poor">
+<span class="gd-seg good" style="left:0.8333333333333334%;width:17.916666666666668%" title="00:12–04:30 ดี: 2 to 5 of 8 arts good, 0 to 3 poor">
 </span>
 <span class="gd-seg fair split" style="left:18.75%;width:1.9444444444444444%" title="04:30–04:58 พอใช้: 3 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg poor" style="left:20.694444444444443%;width:1.5277777777777777%" title="04:58–05:20 ไม่ดี: 2 of 8 arts good, 3 poor">
+<span class="gd-seg poor" style="left:20.694444444444443%;width:0.1388888888888889%" title="04:58–05:00 ไม่ดี: 2 of 8 arts good, 3 poor">
 </span>
-<span class="gd-seg fair split" style="left:22.22222222222222%;width:0.625%" title="05:20–05:29 พอใช้: 2 of 8 arts good, 2 poor">
+<span class="gd-seg fair split" style="left:20.833333333333336%;width:2.013888888888889%" title="05:00–05:29 พอใช้: 3 of 8 arts good, 2 to 3 poor">
 </span>
-<span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: 3 of 8 arts good, 1 poor">
+<span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: 4 of 8 arts good, 1 poor">
 </span>
-<span class="gd-seg fair split" style="left:23.541666666666668%;width:1.4583333333333333%" title="05:39–06:00 พอใช้: 2 of 8 arts good, 2 poor">
+<span class="gd-seg fair split" style="left:23.541666666666668%;width:1.4583333333333333%" title="05:39–06:00 พอใช้: 3 of 8 arts good, 2 poor">
 </span>
 <span class="gd-seg good" style="left:25%;width:13.88888888888889%" title="06:00–09:20 ดี: 3 to 6 of 8 arts good, 1 to 4 poor">
 </span>
@@ -5860,11 +5894,11 @@
 </span>
 <span class="gd-seg fair split" style="left:45%;width:0.8333333333333334%" title="10:48–11:00 พอใช้: 3 of 8 arts good, 4 poor">
 </span>
-<span class="gd-seg good" style="left:45.83333333333333%;width:8.958333333333334%" title="11:00–13:09 ดี: 3 to 6 of 8 arts good, 1 to 3 poor">
+<span class="gd-seg good" style="left:45.83333333333333%;width:8.958333333333334%" title="11:00–13:09 ดี: 3 to 6 of 8 arts good, 2 to 4 poor">
 </span>
-<span class="gd-seg fair split" style="left:54.79166666666667%;width:1.4583333333333333%" title="13:09–13:30 พอใช้: 2 of 8 arts good, 4 poor">
+<span class="gd-seg fair split" style="left:54.79166666666667%;width:1.4583333333333333%" title="13:09–13:30 พอใช้: 2 of 8 arts good, 5 poor">
 </span>
-<span class="gd-seg good" style="left:56.25%;width:10.347222222222221%" title="13:30–15:59 ดี: 3 to 4 of 8 arts good, 2 to 4 poor">
+<span class="gd-seg good" style="left:56.25%;width:10.347222222222221%" title="13:30–15:59 ดี: 3 to 4 of 8 arts good, 3 to 4 poor">
 </span>
 <span class="gd-seg fair split" style="left:66.59722222222221%;width:4.236111111111112%" title="15:59–17:00 พอใช้: 2 of 8 arts good, 4 poor">
 </span>
@@ -5872,9 +5906,9 @@
 </span>
 <span class="gd-seg fair split" style="left:78.88888888888889%;width:0.2777777777777778%" title="18:56–19:00 พอใช้: 3 of 8 arts good, 5 poor">
 </span>
-<span class="gd-seg good" style="left:79.16666666666666%;width:4.097222222222222%" title="19:00–19:59 ดี: 3 to 4 of 8 arts good, 2 to 3 poor">
+<span class="gd-seg good" style="left:79.16666666666666%;width:4.097222222222222%" title="19:00–19:59 ดี: 4 to 5 of 8 arts good, 2 to 3 poor">
 </span>
-<span class="gd-seg fair split" style="left:83.26388888888889%;width:4.236111111111112%" title="19:59–21:00 พอใช้: 3 of 8 arts good, 3 poor">
+<span class="gd-seg fair split" style="left:83.26388888888889%;width:4.236111111111112%" title="19:59–21:00 พอใช้: 4 of 8 arts good, 3 poor">
 </span>
 <span class="gd-seg good" style="left:87.5%;width:12.5%" title="21:00–24:00 ดี: 4 to 7 of 8 arts good, 0 to 2 poor">
 </span>
@@ -5888,15 +5922,15 @@
 </div>
 <ul class="gd-slot-list small">
 <li class="fair split">
-<span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
+<span class="gd-slot-time">00:00<!-- -->–<!-- -->00:12</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">2 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">3 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="good">
-<span class="gd-slot-time">01:00<!-- -->–<!-- -->04:30</span>
+<span class="gd-slot-time">00:12<!-- -->–<!-- -->04:30</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">2 to 5 of 8 arts good, 0 to 2 poor</span>
+<span class="gd-slot-label">2 to 5 of 8 arts good, 0 to 3 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">04:30<!-- -->–<!-- -->04:58</span>
@@ -5905,25 +5939,25 @@
 </span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">04:58<!-- -->–<!-- -->05:20</span>
+<span class="gd-slot-time">04:58<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">2 of 8 arts good, 3 poor</span>
 </li>
 <li class="fair split">
-<span class="gd-slot-time">05:20<!-- -->–<!-- -->05:29</span>
+<span class="gd-slot-time">05:00<!-- -->–<!-- -->05:29</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">2 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">3 of 8 arts good, 2 to 3 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="good">
 <span class="gd-slot-time">05:29<!-- -->–<!-- -->05:39</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">3 of 8 arts good, 1 poor</span>
+<span class="gd-slot-label">4 of 8 arts good, 1 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">05:39<!-- -->–<!-- -->06:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">2 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">3 of 8 arts good, 2 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="good">
@@ -5946,18 +5980,18 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:09</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>3 to 6 of 8 arts good, 1 to 3 poor</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>3 to 6 of 8 arts good, 2 to 4 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">13:09<!-- -->–<!-- -->13:30</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">2 of 8 arts good, 4 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">2 of 8 arts good, 5 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="good">
 <span class="gd-slot-time">13:30<!-- -->–<!-- -->15:59</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">3 to 4 of 8 arts good, 2 to 4 poor</span>
+<span class="gd-slot-label">3 to 4 of 8 arts good, 3 to 4 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">15:59<!-- -->–<!-- -->17:00</span>
@@ -5979,12 +6013,12 @@
 <li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->19:59</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">3 to 4 of 8 arts good, 2 to 3 poor</span>
+<span class="gd-slot-label">4 to 5 of 8 arts good, 2 to 3 poor</span>
 </li>
 <li class="fair split">
 <span class="gd-slot-time">19:59<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">3 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">4 of 8 arts good, 3 poor<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="good">
@@ -6016,7 +6050,7 @@
 <span class="today-art-name">ตะวันตก</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="small">
-<b>ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่</b>
+<b>ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</b>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 </span>
 </li>
@@ -6051,10 +6085,10 @@
 </li>
 <li>
 <span class="today-art-name">จื่อเวย</span>
-<span class="gd-slot-rate fair">พอใช้</span>
+<span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="small">
-<b>ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</b>
-<span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
+<b>ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</b>
+<span class="today-term">戊午 Horse hour in your 財帛 Wealth · 化忌</span>
 </span>
 </li>
 <li>
@@ -6077,17 +6111,17 @@
 <b>ปฏิทินและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade avoid">ควรเลี่ยง</span>
 </div>
 <div class="small">วันนี้ไม่เหมาะกับ “เรื่องสำคัญทั่วไป” ถ้าเลื่อนได้ควรเลื่อน</div>
-<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->11:00–13:00, 07:00–09:00<span class="today-term">戊午 hour: Yellow Path hour (青龙), Fire hour helps you · 丙辰 hour: Yellow Path hour (司命)</span>
+<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->11:00–13:00, 07:00–09:00, 23:00–24:00<span class="today-term">戊午 hour: Yellow Path hour (青龙), Fire hour helps you · 丙辰 hour: Yellow Path hour (司命) · 甲子 hour: Yellow Path hour (金匮)</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg poor" style="left:0%;width:4.166666666666666%" title="00:00–01:00 ไม่ดี: ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง">
 </span>
-<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง">
+<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 พอใช้: ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่">
+<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 พอใช้: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
-<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 พอใช้: ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน">
+<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 พอใช้: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
 <span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน">
 </span>
@@ -6095,15 +6129,15 @@
 </span>
 <span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง">
 </span>
-<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 พอใช้: ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา">
+<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
 <span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ไม่ดี: ยามไม่ดี: ทำงานประจำไป เลี่ยงเรื่องกฎหมายและการเซ็นสัญญา">
 </span>
 <span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ไม่ดี: ยามไม่ดี: ทะเลาะกันง่าย มีเรื่องซุบซิบ เลี่ยงการโต้เถียงและการเซ็นเอกสาร">
 </span>
-<span class="gd-seg poor" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ไม่ดี: ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง">
+<span class="gd-seg poor" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ไม่ดี: ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน">
 </span>
-<span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 พอใช้: ยามดี: ทำได้แทบทุกเรื่อง เหมาะกับการขอความช่วยเหลือและงานพิธี">
+<span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
 <span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง">
 </span>
@@ -6126,21 +6160,21 @@
 <li class="fair">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง</span>
+<span class="gd-slot-label">ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</span>
 <span class="today-term">癸丑 Ox hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yellow Path hour, 玉堂 Jade Hall; Earth is weak for you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่</span>
+<span class="gd-slot-label">ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้</span>
 <span class="today-term">甲寅 Tiger hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Black Path hour, 天牢 Heavenly Prison; Wood hour helps you</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน</span>
+<span class="gd-slot-label">ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้</span>
 <span class="today-term">乙卯 Rabbit hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Black Path hour, 玄武 Black Tortoise; Wood hour helps you</span>
 </li>
@@ -6169,7 +6203,7 @@
 <li class="fair">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา</span>
+<span class="gd-slot-label">ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</span>
 <span class="today-term">己未 Goat hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yellow Path hour, 明堂 Bright Hall; Earth is weak for you</span>
 </li>
@@ -6190,14 +6224,14 @@
 <li class="poor">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง</span>
+<span class="gd-slot-label">ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน</span>
 <span class="today-term">壬戌 Dog hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yellow Path hour, 金匮 Golden Coffer; clashes your day branch 辰</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามดี: ทำได้แทบทุกเรื่อง เหมาะกับการขอความช่วยเหลือและงานพิธี</span>
+<span class="gd-slot-label">ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</span>
 <span class="today-term">癸亥 Pig hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yellow Path hour, 天德 Heavenly Virtue; Water is weak for you</span>
 </li>
@@ -6365,7 +6399,7 @@
 </span>
 <span class="gd-seg poor" style="left:13.88888888888889%;width:8.333333333333332%" title="03:20–05:20 ไม่ดี: ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่">
 </span>
-<span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 พอใช้: ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน">
+<span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 พอใช้: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
 <span class="gd-seg good" style="left:30.555555555555557%;width:8.333333333333332%" title="07:20–09:20 ดี: ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน">
 </span>
@@ -6379,7 +6413,7 @@
 </span>
 <span class="gd-seg poor" style="left:72.22222222222221%;width:8.333333333333332%" title="17:20–19:20 ไม่ดี: ยามไม่ดี: ทะเลาะกันง่าย มีเรื่องซุบซิบ เลี่ยงการโต้เถียงและการเซ็นเอกสาร">
 </span>
-<span class="gd-seg poor" style="left:80.55555555555556%;width:8.333333333333332%" title="19:20–21:20 ไม่ดี: ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง">
+<span class="gd-seg poor" style="left:80.55555555555556%;width:8.333333333333332%" title="19:20–21:20 ไม่ดี: ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน">
 </span>
 <span class="gd-seg good" style="left:88.88888888888889%;width:8.333333333333332%" title="21:20–23:20 ดี: ยามดี: ทำได้แทบทุกเรื่อง เหมาะกับการขอความช่วยเหลือและงานพิธี">
 </span>
@@ -6418,7 +6452,7 @@
 <li class="fair">
 <span class="gd-slot-time">05:20<!-- -->–<!-- -->07:20</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน</span>
+<span class="gd-slot-label">ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้</span>
 <span class="today-term">묘시 乙卯時 (Rabbit hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->흑도시 현무 玄武 (Black Tortoise); 귀인시 (nobleman hour of the day stem)</span>
 </li>
@@ -6468,7 +6502,7 @@
 <li class="poor">
 <span class="gd-slot-time">19:20<!-- -->–<!-- -->21:20</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง</span>
+<span class="gd-slot-label">ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน</span>
 <span class="today-term">술시 壬戌時 (Dog hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->황도시 금궤 金匱 (Golden Coffer); clashes (충) your day branch 辰</span>
 </li>
@@ -6543,8 +6577,8 @@
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
 <span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่</span>
-<span class="today-term">丑 Ox hour, star 2 二黒</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->二黒 sickness star</span>
+<span class="today-term">丑 Ox hour, star 2 二黑</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->二黑 sickness star</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
@@ -6558,7 +6592,7 @@
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า</span>
 <span class="today-term">卯 Rabbit hour, star 9 九紫</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of Period 9</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
@@ -6586,15 +6620,15 @@
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">ดาว 5 ห้าเหลือง ดาวร้ายที่สุด: อย่าเริ่มอะไรเลย</span>
-<span class="today-term">未 Goat hour, star 5 五黄</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->五黄 the Five Yellow</span>
+<span class="today-term">未 Goat hour, star 5 五黃</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->五黃 the Five Yellow</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
 <span class="gd-slot-label">ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักแบบนุ่มนวล</span>
-<span class="today-term">申 Monkey hour, star 4 四緑</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->四緑 gentle scholar star</span>
+<span class="today-term">申 Monkey hour, star 4 四綠</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->四綠 gentle scholar star</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
@@ -6607,8 +6641,8 @@
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
 <span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่</span>
-<span class="today-term">戌 Dog hour, star 2 二黒</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->二黒 sickness star</span>
+<span class="today-term">戌 Dog hour, star 2 二黑</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->二黑 sickness star</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
@@ -6622,7 +6656,7 @@
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า</span>
 <span class="today-term">子 Rat hour, star 9 九紫 (late 子, the next day&#x27;s)</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of Period 9</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
 </ul>
 </div>
@@ -6637,27 +6671,27 @@
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg good" style="left:0%;width:4.166666666666666%" title="00:00–01:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
 </span>
 <span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
 </span>
 <span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
 </span>
 <span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
 </span>
-<span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 พอใช้: ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg poor" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
 </span>
-<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg poor" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
 </span>
 <span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
 </span>
 <span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
 </span>
-<span class="gd-seg fair" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
 </span>
 <span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
 </span>
@@ -6672,12 +6706,12 @@
 <span>24:00</span>
 </div>
 <ul class="gd-slot-list small">
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-rate good">ดี</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
 <span class="today-term">壬子 Rat hour in your 福德 Wellbeing (early 子)</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->天梁 化祿 supports from 遷移</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
@@ -6693,12 +6727,12 @@
 <span class="today-term">甲寅 Tiger hour in your 官祿 Career</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-rate good">ดี</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
 <span class="today-term">乙卯 Rabbit hour in your 交友 Friends</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->天機 化祿 supports from 官祿</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
@@ -6710,24 +6744,24 @@
 <li class="fair">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้</span>
 <span class="today-term">丁巳 Snake hour in your 疾厄 Health</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->天同 化權</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->天同 化權; 巨門 化忌 presses from 官祿</span>
 </li>
-<li class="fair now">
+<li class="poor now">
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
+<span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
-<span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="today-term">戊午 Horse hour in your 財帛 Wealth · 化忌</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->天機 化忌 presses from 官祿</span>
 </li>
-<li class="fair">
+<li class="poor">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
-<span class="today-term">己未 Goat hour in your 子女 Children</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
+<span class="gd-slot-rate poor">ไม่ดี</span>
+<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="today-term">己未 Goat hour in your 子女 Children · 化忌</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->文曲 化忌 presses from 官祿</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
@@ -6741,14 +6775,14 @@
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
 <span class="today-term">辛酉 Rooster hour in your 兄弟 Siblings · 化忌</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->文昌 化忌 on your 命宮</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->巨門 化祿 supports from 官祿; 文昌 化忌 on your 命宮</span>
 </li>
-<li class="fair">
+<li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
-<span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-rate good">ดี</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
 <span class="today-term">壬戌 Dog hour in your 命宮 Life</span>
-<span class="gd-slot-why today-term">เหตุผล: <!-- -->hour palace 命宮</span>
+<span class="gd-slot-why today-term">เหตุผล: <!-- -->天梁 化祿 supports from 遷移; hour palace 命宮</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
@@ -7137,7 +7171,7 @@
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ไม่ดี: ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา">
+<span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
 <span class="gd-seg good" style="left:0.8333333333333334%;width:4.444444444444445%" title="00:12–01:16 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
 </span>
@@ -7147,7 +7181,7 @@
 </span>
 <span class="gd-seg fair" style="left:14.097222222222221%;width:4.375%" title="03:23–04:26 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก">
 </span>
-<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 ไม่ดี: ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่">
+<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
 <span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
 </span>
@@ -7165,11 +7199,11 @@
 </span>
 <span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่">
+<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
 <span class="gd-seg good" style="left:50.83333333333333%;width:3.958333333333333%" title="12:12–13:09 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
 </span>
-<span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 ไม่ดี: ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา">
+<span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
 <span class="gd-seg good" style="left:58.75%;width:3.888888888888889%" title="14:06–15:02 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
 </span>
@@ -7179,11 +7213,11 @@
 </span>
 <span class="gd-seg fair" style="left:70.55555555555556%;width:3.888888888888889%" title="16:56–17:52 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
 <span class="gd-seg good" style="left:78.88888888888889%;width:4.375%" title="18:56–19:59 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
 </span>
-<span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 ไม่ดี: ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา">
+<span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
 <span class="gd-seg good" style="left:87.63888888888889%;width:4.444444444444445%" title="21:02–22:06 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
 </span>
@@ -7203,7 +7237,7 @@
 <li class="poor">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->00:12</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา</span>
+<span class="gd-slot-label">ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้</span>
 <span class="today-term">Hour of Mars (night hour 6 of Monday, from before midnight)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -7238,7 +7272,7 @@
 <li class="poor">
 <span class="gd-slot-time">04:26<!-- -->–<!-- -->05:29</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่</span>
+<span class="gd-slot-label">ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (night hour 11 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -7302,7 +7336,7 @@
 <span class="gd-slot-time">11:36<!-- -->–<!-- -->12:12</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -7316,7 +7350,7 @@
 <li class="poor">
 <span class="gd-slot-time">13:09<!-- -->–<!-- -->14:06</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา</span>
+<span class="gd-slot-label">ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้</span>
 <span class="today-term">Hour of Mars (day hour 8)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -7351,7 +7385,7 @@
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->18:56</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่</span>
+<span class="gd-slot-label">ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (night hour 1)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
@@ -7365,7 +7399,7 @@
 <li class="poor">
 <span class="gd-slot-time">19:59<!-- -->–<!-- -->21:02</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา</span>
+<span class="gd-slot-label">ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้</span>
 <span class="today-term">Hour of Mars (night hour 3)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Mars is a malefic: quarrels, cutting, haste</span>
 </li>
@@ -7611,6 +7645,8 @@
 </table>
 <p class="small muted">สีของเลขเป็นธรรมเนียมสมัยใหม่ และแต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
-<p class="small muted">สีมงคลประจำตัวตลอดชีวิตของคุณ แยกตามศาสตร์ อยู่ในแท็บอ่านดวง หัวข้อ “สีมงคลและเลขมงคล”</p>
+<p class="small">
+<a href="#read">ดูสีมงคลประจำตัวตลอดชีวิตในหน้าดวงฉัน</a>
+</p>
 </details>
 </div>

@@ -86,7 +86,7 @@ const EN: TogetherWords = {
         : `This year's Nine Star Ki directions and your Chinese Feng shui Gua ${o.kua} directions do not overlap. Nine Star Ki is for travel and moves in this year; the Gua directions are for the way you face and sleep, all your life.`,
     sajuTitle: 'Across traditions: Saju and Chinese Bazi',
     saju: (o) =>
-      `Saju reads the same eight characters as Bazi. Its 용신 (useful element) is ${elKo(o.yongsin)}, found by ${o.method === '조후' ? '조후 (climate balance)' : '억부 (strengthen or weaken)'}. Bazi's useful elements are ${list(o.fav)}. ${o.agree ? 'The two agree.' : 'They differ because Saju lets the season decide in summer and winter months; both views are classical.'}`,
+      `Saju reads the same eight characters as Bazi. Its 용신 (useful element) is ${elKo(o.yongsin)}, found by ${o.method === '조후' ? '조후 (climate balance)' : '억부 (strengthen or weaken)'}. Bazi's useful elements are ${list(o.fav)}. ${o.agree ? 'The two agree.' : 'They differ because Saju puts heat and cold first when a winter chart has almost no fire, or a summer chart almost no water; both views are classical.'}`,
     sajuLuckTitle: 'Across traditions: luck now',
     sajuLuck: (o) =>
       `The Korean 대운 ${o.gzKo} reads as ${VERDICT_KO[o.verdictKo]}; the Chinese luck pillar ${o.gz} reads as ${o.verdict}. ${o.verdictKo === o.verdict ? 'They agree.' : 'They weigh it differently because Saju measures it against its 용신.'}`,

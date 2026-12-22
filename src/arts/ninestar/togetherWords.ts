@@ -1,7 +1,6 @@
 // Nine Star Ki's words on the Read together card (systems/togetherWords.ts puts them under `ninestar`).
 import { andList as list } from '../../core/text/index.ts'
-import { PALACE_EN, PALACE_JA, type Palace, type Star } from './ninestar.ts'
-import { starName } from './reading.ts'
+import { PALACE_EN, PALACE_JA, STARS, type Palace, type Star } from './ninestar.ts'
 
 export interface NineStarTogetherWords {
   main: string
@@ -14,11 +13,11 @@ export interface NineStarTogetherWords {
 }
 
 export const NINESTAR_TOGETHER_EN: NineStarTogetherWords = {
-  main: '本命星 Main star',
-  month: '月命星 Month star',
-  star: (s) => starName(s),
-  tilt: '傾斜 Tilt palace',
-  tiltValue: (p) => (p ? `${PALACE_JA[p]} (${PALACE_EN[p]})` : 'none (both stars are 五黄)'),
+  main: 'Your birth-year star (本命星)',
+  month: 'Your birth-month star (月命星)',
+  star: (s) => `${STARS[s].en} (${STARS[s].ja})`,
+  tilt: 'Your hidden side points (傾斜)',
+  tiltValue: (p) => (p ? `${PALACE_EN[p]} (${PALACE_JA[p]})` : 'none, because both stars are 5 Yellow (五黄)'),
   dirs: (y) => `Good directions for moves and travel in ${y}`,
   dirsValue: (ps) => (ps.length ? list(ps.map((p) => PALACE_EN[p])) : 'none this year; stay close to home for big moves'),
 }

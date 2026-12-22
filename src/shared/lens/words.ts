@@ -7,6 +7,7 @@ const EN: LensWords = {
   panelHelp: 'Every page shows only what you pick here. Pick one tradition, a group of them, one art, or everything.',
   everything: 'Everything',
   everythingNote: 'All six traditions and all nine arts',
+  mixNote: 'Both together',
   family: (name) => name,
   allOfFamily: (name) => `All of ${name}`,
   orOneArt: 'Or just one art:',
@@ -20,6 +21,9 @@ const EN: LensWords = {
   turnOnCombine: 'Combine them into one answer',
   allTogether: 'All of them together',
   otherTraditions: 'What other traditions say',
+  onlyFrom: (name) => `Showing ${name} only, as you chose under “What to see”.`,
+  showAll: 'Show all',
+  noneYet: (name) => `There is nothing here from the ${name} tradition yet, so everything is shown.`,
 }
 
 export const LENS_WORDS = { en: EN, th: TH }

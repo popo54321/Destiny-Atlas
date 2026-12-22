@@ -11,6 +11,8 @@ export interface CharmsWords {
   cowAlt: string
   stones: string
   maker: string
+  /** The filter: whose belief. */
+  tradition: string
   forWhat: string
   colour: string
   wish: Record<CharmWish, string>
