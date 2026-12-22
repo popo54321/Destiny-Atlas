@@ -25,7 +25,7 @@ Update this table in every pull request that belongs to the expansion.
 
 | Stage | What | Status |
 |---|---|---|
-| 1 | Research team: which arts, region by region (J50) | Not started. Waiting for the open Holy Moo work |
+| 1 | Research team: which arts, region by region (J50) | Not started. Waiting for J53, J46, J47 and J54 (see "Start here" in `ROADMAP.md`) |
 | 2 | Po picks the arts and the order from the list (J51) | Waiting for stage 1 |
 | 3 | For each art: expert team, build, test, publish (J52, then one new job per art) | Waiting for stage 2 |
 

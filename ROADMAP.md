@@ -2,6 +2,37 @@
 
 Updated 22 December 2026, Bangkok time. This is the to-do list. Work from the top down: the first step that is not ticked is the next job. `HANDOVER.md` explains how the app is built; this file says what to do next.
 
+## Start here (handover of 22 December 2026, 15:00 Bangkok time)
+
+Po moved the work from Claude Duet to Claude Code. This part is the one place to start; everything else is linked from it.
+
+**Paste this into a new Claude Code chat with `popo54321/Destiny-Atlas` attached:**
+
+> Read "Start here" at the top of ROADMAP.md, then HANDOVER.md, and carry on with the first open job.
+
+**Live now** at https://popo54321.github.io/Destiny-Atlas/: everything up to J45, J48 (all the Thai rewritten, #183) and J49. Today's additions: any mix of traditions (#174), the jobs from the masters' audit (J22 to J45, #171 to #177), reminders, pictures to share and the lucky wallpaper (#177), lucky names taken out (#177), and the bug hunt's fixes (#178, #179, #181). Android version 2.1.0 is out; a phone with an older version has to install it by hand once.
+
+**What is left, in this order.** One at a time, each merged before the next:
+
+| Order | Job | State | Branch | Read first |
+|---|---|---|---|---|
+| 1 | J53: the year setting, พ.ศ. or ค.ศ. apart from the language | Half built, not live | `claude/year-setting` | `docs/year-setting.md` |
+| 2 | J46: the newcomer read of every page | Rewritten; saved texts still to check | `claude/clarity` | `docs/clarity-check.md` |
+| 3 | J47: the design problems that read found | Listed, not started | none yet | `docs/clarity-check.md` |
+| 4 | J54: the last check of the live app | Not started | none | the end of `docs/year-setting.md` |
+| 5 | J50 to J52: the rest of the world's arts, going west | Not started | none | `docs/world-expansion.md` |
+
+**Po's decisions on 22 December 2026, in Po's words:**
+
+- Years: "Thai years: พ.ศ. make it a choice in setting, not use with Thai language, some people prefer international year even when they prefer thai and vice versa." and "for international year we use AD for English okay? Since we all about spiritual and believe I don't think using CE is appropriate it is too academic."
+- Names: "remove ชื่อมงคล, We will keep only number. I think name is too subjective and personal." Name numbers inside the numerology reading, and the "Naming a baby" and "Changing your name" choices in Good days, were left in. Po has not been asked about those.
+- Thai: English words are written in Thai letters, and no slang at all, not even old slang. The rules are in `docs/thai-style.md`.
+- Expansion: "after all current work of Holy moo is done, it is time to expand to the rest of the world". Arts where something is drawn or cast stay out: "Keep them out".
+
+**Never checked:** nobody has opened the app on a real phone since these changes. That goes for the reminders, the pictures to share, the wallpaper, installing the Android update, the compass, and how the new Thai fits. The list to go through is at the end of `docs/year-setting.md`.
+
+**To test and publish:** see "How to run and work" in `HANDOVER.md`. In short: branch from `main`, `npm ci`, `npm test`, `npm run lint`, `npm run build`, open a pull request, wait for the `build` check, squash-merge. The merge publishes the app.
+
 ## How to pick this up in a new chat
 
 1. Open a new Claude Code session (or Claude Duet task) with the repository `popo54321/Destiny-Atlas` attached.
@@ -61,11 +92,11 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J43 | Places to pray: fuller entries, deity search, more countries | `main` | J22 | Done (#176) |
 | J44 | Small arts to add: moles, เลข ๗ ตัว, unlucky ages (เบญจเพส, 厄年), Mayan day sign | `main` | Po’s yes on moles | Done (#175) |
 | J45 | Korea’s New Year fortune book (토정비결), worked out from the birth date | `main` | Nothing | Done (#175) |
-| J46 | A communication expert checks that everyone can understand every page | `main` | J22 to J45 (done) and the year setting | Waiting for the year setting |
-| J47 | A user experience (UX) expert and a separate visual design (UI) expert work with the communication expert | `main` | J46, if its expert finds the design in the way | Waiting for J46 |
+| J46 | A communication expert checks that everyone can understand every page | `main` | J53 | Rewritten on `claude/clarity`, saved texts to check ([docs/clarity-check.md](docs/clarity-check.md)) |
+| J47 | A user experience (UX) expert and a separate visual design (UI) expert work with the communication expert | `main` | J46 | Its list is ready ([docs/clarity-check.md](docs/clarity-check.md)); waiting for J46 |
 | J48 | A Thai cultural expert, a modern Thai language expert, and Gen Z and late Gen Y readers go through all the Thai together, and it is all fixed | `main` | Review now; fixes after J22 to J45 | Done (#183) |
 | J49 | What to see: mix any traditions and single arts | `main` | Nothing | Done (#174) |
-| J50 | World expansion, stage 1: a research team finds which arts to add, going west round the globe | `main` | The open Holy Moo work: J40, J46 to J48 and the phone bug hunt | Waiting for J40, J46 to J48 and the bug hunt |
+| J50 | World expansion, stage 1: a research team finds which arts to add, going west round the globe | `main` | J46, J47, J53 and J54 | Waiting for those |
 | J51 | World expansion, stage 2: Po picks the arts and the order | Po | J50 | Waiting for J50 |
 | J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 | Waiting for J51 |
 | J53 | The year setting: พ.ศ. or ค.ศ., apart from the language, with AD and BE in English ([docs/year-setting.md](docs/year-setting.md)) | `claude/year-setting` | J48 merged (#183) | Half built, handed over 22 December 2026 |
@@ -283,7 +314,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
   - **J39 Festivals and holy days:** 88 festivals and holy days, up from 37. Korean and Western ones are new, and so are the Chinese gods' days, the 1st and 15th of the Chinese month, more Hindu festivals with Ekadashi and the other monthly days, and Thai days such as ไหว้ครู and วันพระ. Each has one easy thing to do for someone new to it. Today names today's and tomorrow's, and any of them can be saved as a calendar file.
   - **J43 Places to pray:** 172 places in 19 countries, with India, Nepal, Sri Lanka and Bhutan new. Search by typing what you want in everyday words, or choose one of 24 gods. The places people ask about most now give opening hours, cost, how to get there and what not to do, and every place says what to do when a wish comes true.
 - 22 December 2026, at Po's request: the plan for the world expansion is written down (`docs/world-expansion.md`) and is on the board as J50 to J52, so any chat can carry it on. Notes only; nothing has been researched or built yet (#180).
-- Left: J46 and J47 (the clarity check), then the world expansion (J50 to J52).
+- 22 December 2026, Po stopped the work in Claude Duet and moved it to Claude Code: "just finish the most current task, merge it and send hand out. Then we done here." The newcomer read (J46) was written by then and is parked on `claude/clarity`; the year setting (J53) is half built on `claude/year-setting`. See "Start here" at the top.
+- Left: J53, J46, J47, J54, then the world expansion (J50 to J52).
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.
