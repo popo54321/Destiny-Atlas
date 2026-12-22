@@ -12,6 +12,7 @@ vi.hoisted(() => {
 import { dayEvents } from '../pages/gooddays/calendarFile.ts'
 import { rankDays } from '../calendar/gooddays/finder.ts'
 import { TERM } from '../calendar/gooddays/term.ts'
+import { firstNine } from '../arts/base.ts'
 import { ART_ORDER } from '../calendar/gooddays/types.ts'
 import { toIcs } from '../pages/gooddays/ics.ts'
 import { purposeById } from '../calendar/purposes.ts'
@@ -28,7 +29,7 @@ describe('golden: good days, every art together', () => {
       const out: string[] = []
       for (const lang of LANGS)
         for (const daytimeOnly of [true, false]) {
-          const days = run(ART_ORDER, purposeId, daytimeOnly, lang)
+          const days = run(firstNine(ART_ORDER), purposeId, daytimeOnly, lang)
           out.push(head(`${lang}, daytime only ${daytimeOnly}`), ...days.map((d) => dayText(d)))
           out.push(head(`${lang}, daytime only ${daytimeOnly}: ranked`), rankedText(days))
         }
@@ -42,7 +43,7 @@ describe('golden: good days, every art together', () => {
     const out: string[] = []
     for (const purposeId of PURPOSE_IDS)
       for (const lang of LANGS) {
-        const days = run(ART_ORDER, purposeId, true, lang, true).slice(0, 7)
+        const days = run(firstNine(ART_ORDER), purposeId, true, lang, true).slice(0, 7)
         out.push(head(`${purposeId}, ${lang}`), ...days.map((d) => dayText(d, lang, purposeId === 'any').replace(TERM_RE, ' ⟨$1⟩')))
       }
     await expect(out.join('\n')).toMatchFileSnapshot('__snapshots__/gooddays-plain.txt')
@@ -53,7 +54,7 @@ describe('golden: good days, every art together', () => {
     for (const purposeId of PURPOSE_IDS) {
       // The calendar file is English whatever the page language, as the page builds it.
       const purpose = purposeById(purposeId)!
-      const days = rankDays(run(ART_ORDER, purposeId, true, 'en')).slice(0, 5).sort((a, b) => a.iso.localeCompare(b.iso))
+      const days = rankDays(run(firstNine(ART_ORDER), purposeId, true, 'en')).slice(0, 5).sort((a, b) => a.iso.localeCompare(b.iso))
       for (const shape of ['best', 'day'] as const) {
         const events = dayEvents(days, { purpose, place: BANGKOK, name: 'Po', waking: true, shape, key: 'all' })
         out.push(head(`${purposeId}, ${shape}`), toIcs(events, `Good days: ${purpose.en}`, TODAY))

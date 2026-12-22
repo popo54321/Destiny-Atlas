@@ -18,28 +18,12 @@ export type { MatchWords } from './words.types.ts'
 
 export const EN: MatchWords = {
   list,
-  artName: { bazi: 'Bazi', ziwei: 'Zi Wei', flyingstars: 'Feng shui', ninestar: 'Nine Star Ki', saju: 'Korean', thai: 'Thai', vedic: 'Indian', western: 'Western', numerology: 'Numerology' },
-  method: {
-    bazi: 'day masters, the useful elements each brings the other, and the day and year branches',
-    ziwei: 'each person’s birth-year 四化 flying into the other’s palaces',
-    flyingstars: 'the two Ming Gua numbers in the Eight Mansions',
-    ninestar: 'the elements of the two main stars and the two month stars',
-    saju: '겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신',
-    thai: 'the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs',
-    vedic: 'Ashtakoota, the 36-point match of the two Moons, and Mangal dosha',
-    vedicWork: 'the working kootas of the two Moons',
-    western: 'synastry: Sun, Moon, Venus, Mars and the rising sign across the two charts',
-    westernWork: 'synastry: Sun, Mercury, Jupiter, Saturn and the career point across the two charts',
-    vedicKin: 'the kootas that describe temperament and goodwill between the two Moons',
-    westernKin: 'synastry: Sun, Moon, Mercury, Jupiter and Saturn across the two charts',
-    numerology: 'Life Path and birthday numbers, name numbers where saved, and this year’s Personal Years',
-  },
   headline: {
     good: { love: 'A good match', business: 'A good working match', coworker: 'Easy to work with', friend: 'Natural friends', parent: 'A warm parent and child bond', siblings: 'Close as siblings' },
     mixed: { love: 'Some ease, some effort', business: 'Workable with clear roles', coworker: 'Fine with clear roles', friend: 'Good friends with some give and take', parent: 'Loving, with some friction', siblings: 'Close, with the usual rivalry' },
     hard: { love: 'A match that needs care', business: 'A working match that needs care', coworker: 'Working side by side needs care', friend: 'A friendship that needs care', parent: 'A bond that needs care', siblings: 'Siblings whose bond needs care' },
   },
-  skip: { unread: 'could not be read', needsTime: 'needs at least one birth time' },
+  skip: { unread: 'could not be read', needsTime: 'needs at least one birth time', never: 'doesn’t compare people' },
 
   ...BAZI_MATCH_EN,
 

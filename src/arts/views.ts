@@ -11,9 +11,11 @@ import ThaiView from './thai/ThaiView.tsx'
 import VedicView from './vedic/VedicView.tsx'
 import WesternView from './western/WesternView.tsx'
 import ZiweiView from './ziwei/ZiweiView.tsx'
+import type { FirstArt } from './lateArts.ts'
+import { withLateParts } from './loadParts.ts'
 import type { ArtId, ArtView } from './types.ts'
 
-export const ART_VIEWS: Record<ArtId, ArtView> = {
+const FIRST: Record<FirstArt, ArtView> = {
   bazi: BaziView,
   ziwei: ZiweiView,
   flyingstars: FlyingStarsView,
@@ -24,3 +26,6 @@ export const ART_VIEWS: Record<ArtId, ArtView> = {
   western: WesternView,
   numerology: NumerologyView,
 }
+
+/** Every art's reading. A late art's own (lateParts.ts) has loaded by the time a page draws. */
+export const ART_VIEWS = withLateParts(FIRST, (p) => p.View) as Record<ArtId, ArtView>

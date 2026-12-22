@@ -4,6 +4,8 @@
 import { systemInfo } from '../../systems/systems.ts'
 import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
+import { numerologyMethod } from './goodDaysMethod.ts'
+import { numerologyMatchNames } from './matchNames.ts'
 import { numerology as articleEn } from './article.ts'
 import { numerology as articleTh } from './article.th.ts'
 import { numerologyBase } from './base.ts'
@@ -18,9 +20,10 @@ export const numerology: ArtModule = {
   ...numerologyBase,
   info: { en: systemInfo('numerology'), th: SYSTEMS_TH.numerology },
   goodDays: numerologyDay,
-  match: { read: (a, b, purpose, { today, lang }) => numerologyMatch(a, b, purpose, today, lang), skip: 'unread' },
+  goodDaysMethod: numerologyMethod,
+  match: { names: numerologyMatchNames, read: (a, b, purpose, { today, lang }) => numerologyMatch(a, b, purpose, today, lang), skip: 'unread' },
   export: numerologyExport,
-  exportSize: { perDay: 170, profile: 1500 },
+  exportSize: { perDay: 170, profile: 1500, msPerDay: 0.01 },
   lucky: numerologyLucky,
   yearAhead: { month: numerologyMonth, keyDates: numerologyEvents },
   topics: numerologyTopics,

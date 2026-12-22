@@ -1,5 +1,8 @@
 // The Compatibility page: two saved people compared in every art, for a couple, work, friends or family.
 import { useLens } from '../../shared/lens/lens.ts'
+import NoSlot from '../../shared/lens/NoSlot.tsx'
+import { ARTS, noneHas } from '../../arts/registry.ts'
+import { comparedFor } from '../../match/names.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { useMemo, useState } from 'react'
 import '../../calendar/calendar.css'
@@ -136,7 +139,7 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
   // headline (the Hindu "15 of 36 gunas") and method follow in small grey type and under Details.
   const head = MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[m.tone][purpose]
   const bond = bondOf(purpose)
-  const methodKey = m.art === 'vedic' || m.art === 'western' ? (purpose === 'love' ? m.art : bond === 'work' ? (`${m.art}Work` as const) : (`${m.art}Kin` as const)) : (m.art as keyof typeof pw.method)
+  const names = ARTS[m.art].match!.names
   return (
     <div className={`card mt-art mt-${m.tone}`} data-ask>
       <h3>
@@ -148,7 +151,7 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
           {head}
           {lang === 'th' ? '' : '.'}
         </b>
-        {head !== m.headline && <span className="small muted"> {lang === 'th' ? m.headline : `${m.headline}.`}</span>} <span className="small muted mt-looks">{pw.looksAt(pw.method[methodKey])}</span>
+        {head !== m.headline && <span className="small muted"> {lang === 'th' ? m.headline : `${m.headline}.`}</span>} <span className="small muted mt-looks">{pw.looksAt(tr(comparedFor(names, bond).looksAt, lang))}</span>
       </p>
       <section>
         <h4 className="mt-sub">{ui.goesWell}</h4>
@@ -391,6 +394,8 @@ export default function MatchPage() {
           <NeedsDetails text={ui.compatibilityNeedsTwoPeople} button={ui.addAPerson} />
           {lens.has('thai') && <BirthYearsPicker lang={lang} />}
         </>
+      ) : noneHas(lens.arts, 'match') ? (
+        <NoSlot arts={lens.arts} slot="match" lang={lang} />
       ) : (
         <>
           <AdjustRow

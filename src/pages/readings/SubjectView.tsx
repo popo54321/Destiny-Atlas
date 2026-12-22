@@ -20,7 +20,7 @@ import { combineSubject, subjectHead, subjectMonths, subjectReader, SUBJECT_PURP
 import { SUBJECT_WORDS, type SubjectWords } from '../../systems/subjectWords.ts'
 import { systemText } from '../../systems/systems.ts'
 import { themeStyle } from '../../systems/themes.ts'
-import { filterYear, yearAhead, type YearAhead } from '../../yearahead/yearAhead.ts'
+import { yearAhead, type YearAhead } from '../../yearahead/yearAhead.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './subjects.css'
@@ -144,20 +144,17 @@ export default function SubjectView({ chart, person, arts: given, name, personId
 /** The next twelve months, worked out just after the answer is on screen (about half a second of sums). */
 function useMonths(person: GdPerson | null, arts: readonly ArtId[], lang: 'en' | 'th', own: Parameters<typeof yearAhead>[4]): YearAhead | null {
   const [full, setFull] = useState<{ key: unknown[]; ya: YearAhead } | null>(null)
+  const ids = arts.join(',')
   useEffect(() => {
     if (!person) return
     const id = setTimeout(() => {
       const now = new Date()
-      setFull({ key: [person, lang, own], ya: yearsFor(yearAhead(person, { year: now.getFullYear(), month: now.getMonth() + 1 }, 12, lang, own), lang) })
+      setFull({ key: [person, lang, own, ids], ya: yearsFor(yearAhead(person, { year: now.getFullYear(), month: now.getMonth() + 1 }, 12, lang, own, ids.split(',') as ArtId[]), lang) })
     }, 30)
     return () => clearTimeout(id)
-  }, [person, lang, own])
-  const ya = full && full.key[0] === person && full.key[1] === lang && full.key[2] === own ? full.ya : null
-  return useMemo(() => {
-    if (!ya) return null
-    const out = [...new Set(ya.months.flatMap((m) => m.arts.map((a) => a.art)))].filter((a) => !arts.includes(a))
-    return filterYear(ya, out)
-  }, [ya, arts])
+  }, [person, lang, own, ids])
+  const ya = full && full.key[0] === person && full.key[1] === lang && full.key[2] === own && full.key[3] === ids ? full.ya : null
+  return ya
 }
 
 function Months({ months, w, empty }: { months: SubjectMonths; w: SubjectWords; empty?: boolean }) {

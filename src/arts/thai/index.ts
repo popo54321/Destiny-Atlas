@@ -4,6 +4,8 @@
 import { systemInfo } from '../../systems/systems.ts'
 import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
+import { thaiMethod } from './goodDaysMethod.ts'
+import { thaiMatchNames } from './matchNames.ts'
 import { thai as articleEn } from './article.ts'
 import { thai as articleTh } from './article.th.ts'
 import { thaiBase } from './base.ts'
@@ -18,9 +20,10 @@ export const thai: ArtModule = {
   ...thaiBase,
   info: { en: systemInfo('thai'), th: SYSTEMS_TH.thai },
   goodDays: thaiDay,
-  match: { read: (a, b, purpose, { lang }) => thaiMatch(a, b, purpose, lang), skip: 'unread' },
+  goodDaysMethod: thaiMethod,
+  match: { names: thaiMatchNames, read: (a, b, purpose, { lang }) => thaiMatch(a, b, purpose, lang), skip: 'unread' },
   export: thaiExport,
-  exportSize: { perDay: 420, profile: 1300 },
+  exportSize: { perDay: 420, profile: 1300, msPerDay: 0.08 },
   lucky: thaiLucky,
   // The months are read in yearahead/yearAhead.ts, which works the window out once.
   yearAhead: { keyDates: yearEvents },

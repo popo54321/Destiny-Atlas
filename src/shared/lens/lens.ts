@@ -1,17 +1,19 @@
 // What to see: one choice for the whole app (ROADMAP J16, Po 21 December 2026).
-// It can be everything, a family of cultures, one culture, a single art or any mix of
+// It can be everything, one culture, a single art or any mix of
 // cultures and arts the person ticks, and every page shows only the arts in it. "Combine the arts" turns on the combined verdict
 // ("4 of 6 traditions agree"); it is off by default and only counts when the choice
 // holds more than one art. Kept under `bazi.lens.v1`. Every page re-renders together
 // when it changes.
 import type { ArtId, CultureId } from '../../arts/ids.ts'
-import { ORDER } from '../../arts/base.ts'
+import { FIRST_NINE, ORDER, firstNine } from '../../arts/base.ts'
+import { isMissing, onMissing } from '../../arts/loadParts.ts'
 import { createStore } from '../../core/store/createStore.ts'
 import { useStore } from '../../core/store/hooks.ts'
 import { KEYS } from '../../core/store/keys.ts'
 import { readJson, writeJson } from '../../core/store/storage.ts'
 import { getLang, type Lang } from '../../i18n/lang.ts'
-import { FAMILIES, GROUPS, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
+import { FAMILIES, GROUPS, familyInfo, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
+import { OLD_FAMILIES } from '../../systems/regions.ts'
 
 /**
  * One part of a mix: a whole culture, or one art of a culture that has several. The arts carry
@@ -19,8 +21,19 @@ import { FAMILIES, GROUPS, familyOf, groupOfArt, type FamilyId } from '../../sys
  */
 type MixPart = CultureId | `art.${ArtId}`
 
-/** The choice: 'all', a family, a culture, one art, or a mix of parts in the order they were ticked ("mix:thai+chinese+art.numerology"). */
-export type Lens = 'all' | `family:${FamilyId}` | `mix:${string}` | `culture:${CultureId}` | `art:${ArtId}`
+/**
+ * The choice: 'all' (the first nine arts, whatever comes later), 'world' (every art the app has,
+ * later ones too), a culture, one art, or a mix of parts in the order they were ticked
+ * ("mix:thai+chinese+art.numerology").
+ */
+export type Lens = 'all' | 'world' | `mix:${string}` | `culture:${CultureId}` | `art:${ArtId}`
+
+/** Whether the app has an art beyond the first nine, so that 'all' and 'world' differ. */
+export const HAS_LATER_ARTS = ORDER.culture.length > FIRST_NINE.length
+/** What the "Everything" buttons save. Until a tenth art is out it stays 'all', so nobody is signed up for arts they haven't heard of. */
+export const EVERYTHING: Lens = HAS_LATER_ARTS ? 'world' : 'all'
+/** Everything is chosen, with or without the later arts: the pages then show all they have and offer their own filters. */
+export const isWide = (lens: Lens): boolean => lens === 'all' || lens === 'world'
 
 /**
  * Offered as one button on first launch: Thai and Chinese together is how many families in
@@ -48,7 +61,6 @@ export const CULTURE_EXTRA: Partial<Record<CultureId, ArtId[]>> = { thai: ['nume
 
 const isArt = (v: string): v is ArtId => (ORDER.culture as readonly string[]).includes(v)
 const isCulture = (v: string): v is CultureId => GROUPS.some((g) => g.id === v)
-const isFamily = (v: string): v is FamilyId => FAMILIES.some((f) => f.id === v)
 const artsIn = (c: CultureId): ArtId[] => GROUPS.find((g) => g.id === c)!.arts
 const isPart = (v: string): v is MixPart => (v.startsWith('art.') ? isArt(v.slice(4)) : isCulture(v))
 
@@ -58,10 +70,9 @@ const partCulture = (p: MixPart): CultureId => (p.startsWith('art.') ? groupOfAr
 const partArts = (p: MixPart): ArtId[] => (p.startsWith('art.') ? [p.slice(4) as ArtId] : artsIn(p as CultureId))
 
 export function isLens(v: unknown): v is Lens {
-  if (v === 'all') return true
+  if (v === 'all' || v === 'world') return true
   if (typeof v !== 'string') return false
   const [kind, id] = v.split(':')
-  if (kind === 'family') return isFamily(id)
   if (kind === 'mix') {
     const parts = id.split('+')
     return parts.length > 1 && new Set(parts).size === parts.length && parts.every(isPart)
@@ -71,11 +82,34 @@ export function isLens(v: unknown): v is Lens {
   return false
 }
 
+/** Several cultures as a choice: the culture itself when there is one. */
+const mixOf = (cultures: readonly CultureId[]): Lens => (cultures.length === 1 ? `culture:${cultures[0]}` : `mix:${cultures.join('+')}`)
+
+/**
+ * A saved choice as it is read today, or null when it is not one. Families are no longer saved
+ * (J97): an old `family:south` stands for the cultures it held then, and so does the first Thai + Chinese.
+ */
+export function readLens(v: unknown): Lens | null {
+  if (v === OLD_THAI_CHINESE) return THAI_CHINESE
+  const old = typeof v === 'string' && v.startsWith('family:') ? OLD_FAMILIES[v.slice(7)] : undefined
+  if (old) return mixOf(old)
+  return isLens(v) ? v : null
+}
+
+/** A whole family of cultures as a choice. */
+export const familyLens = (id: FamilyId): Lens => mixOf(familyInfo(id).groups)
+
+/** The family of several cultures a choice holds exactly, no more and no less, else null: its pages then go by the family's name. */
+export function wholeFamily(lens: Lens): FamilyId | null {
+  const parts = mixParts(lens)
+  return FAMILIES.find((f) => f.groups.length > 1 && f.groups.length === parts.length && f.groups.every((g) => parts.includes(g)))?.id ?? null
+}
+
 /** The cultures a choice covers, in reading order. */
 export function lensCultures(lens: Lens): CultureId[] {
-  if (lens === 'all') return GROUPS.map((g) => g.id)
+  if (lens === 'world') return GROUPS.map((g) => g.id)
+  if (lens === 'all') return GROUPS.filter((g) => firstNine(g.arts).length).map((g) => g.id)
   const [kind, id] = lens.split(':')
-  if (kind === 'family') return FAMILIES.find((f) => f.id === id)!.groups
   if (kind === 'mix') return [...new Set(mixParts(lens).map(partCulture))]
   if (kind === 'culture') return [id as CultureId]
   return [groupOfArt(id as ArtId)]
@@ -84,6 +118,7 @@ export function lensCultures(lens: Lens): CultureId[] {
 /** The arts a choice holds, in the culture-by-culture order. */
 export function lensArts(lens: Lens): ArtId[] {
   if (lens.startsWith('art:')) return [lens.slice(4) as ArtId]
+  if (lens === 'all') return firstNine(ORDER.culture)
   const wanted = new Set<ArtId>(lens.startsWith('mix:') ? mixParts(lens).flatMap(partArts) : lensCultures(lens).flatMap(artsIn))
   return ORDER.culture.filter((a) => wanted.has(a))
 }
@@ -95,19 +130,21 @@ export function wholeCultures(lens: Lens): CultureId[] {
 }
 
 /**
- * The choice that holds exactly these arts, under its simplest name: everything, a family, a
- * culture or one art where it is one of those, else a mix. The order the cultures were ticked in
- * is kept, so the first one ticked comes first on the pages.
+ * The choice that holds exactly these arts, under its simplest name: everything, a culture or one
+ * art where it is one of those, else a mix. The order the cultures were ticked in is kept, so the
+ * first one ticked comes first on the pages; a whole family keeps the family's own order.
  */
 export function lensOf(arts: readonly ArtId[]): Lens | null {
   const has = new Set(arts)
   if (!has.size) return null
-  if (ORDER.culture.every((a) => has.has(a))) return 'all'
+  if (has.size === FIRST_NINE.length && FIRST_NINE.every((a) => has.has(a))) return 'all'
+  if (ORDER.culture.every((a) => has.has(a))) return 'world'
   const cultures = [...new Set([...has].map(groupOfArt))]
   const parts = cultures.flatMap((c): MixPart[] => (artsIn(c).every((a) => has.has(a)) ? [c] : artsIn(c).filter((a) => has.has(a)).map((a) => `art.${a}` as const)))
   if (parts.length === 1) return parts[0].startsWith('art.') ? `art:${parts[0].slice(4) as ArtId}` : `culture:${parts[0] as CultureId}`
-  const family = FAMILIES.find((f) => f.groups.length === parts.length && f.groups.every((g) => parts.includes(g)))
-  return family ? `family:${family.id}` : `mix:${parts.join('+')}`
+  const mix: Lens = `mix:${parts.join('+')}`
+  const family = wholeFamily(mix)
+  return family ? familyLens(family) : mix
 }
 
 /** The chosen arts in the order they were ticked, culture by culture. */
@@ -123,8 +160,8 @@ const tickedArts = (lens: Lens): ArtId[] => {
  * keeps only that art of it. The last thing ticked stays, so the choice is never empty.
  */
 export function toggled(lens: Lens, tap: `family:${FamilyId}` | `culture:${CultureId}` | `art:${ArtId}`): Lens {
-  const arts = lensArts(tap)
-  if (lens === 'all') return lensOf(arts)!
+  const arts = lensArts(tap.startsWith('family:') ? familyLens(tap.slice(7) as FamilyId) : (tap as Lens))
+  if (isWide(lens)) return lensOf(arts)!
   const now = tickedArts(lens)
   if (tap.startsWith('art:')) {
     const c = groupOfArt(arts[0])
@@ -142,7 +179,7 @@ export function lensCulture(lens: Lens): CultureId | null {
 
 /** The family a choice sits in, when it sits in one. */
 export function lensFamily(lens: Lens): FamilyId | null {
-  if (lens === 'all') return null
+  if (isWide(lens)) return null
   const fams = new Set(lensCultures(lens).map((c) => familyOf(c).id))
   return fams.size === 1 ? [...fams][0] : null
 }
@@ -155,8 +192,8 @@ let cache: LensState | null = null
 export function getLensState(): LensState {
   if (!cache) {
     const v = readJson<Partial<LensState> | null>(KEYS.lens, null)
-    const saved = (v?.lens as unknown) === OLD_THAI_CHINESE ? THAI_CHINESE : v?.lens
-    cache = v && isLens(saved)
+    const saved = readLens(v?.lens)
+    cache = v && saved
       ? { lens: saved, combine: v.combine === true, chosen: v.chosen !== false }
       : { lens: startLens(getLang()), combine: false, chosen: false }
   }
@@ -164,6 +201,12 @@ export function getLensState(): LensState {
 }
 
 const store = createStore(getLensState)
+// An art whose files couldn't be fetched is left out until they come (arts/loadParts.ts): a fresh copy
+// of the same choice makes every page read it again.
+onMissing(() => {
+  if (cache) cache = { ...cache }
+  store.notify()
+})
 
 function save(next: LensState): void {
   cache = next
@@ -173,8 +216,6 @@ function save(next: LensState): void {
 
 export const setLens = (lens: Lens): void => save({ ...getLensState(), lens, chosen: true })
 export const setCombine = (combine: boolean): void => save({ ...getLensState(), combine })
-/** The first-launch question was answered by keeping where the person started. */
-export const keepLens = (): void => save({ ...getLensState(), chosen: true })
 
 /** Forgets the cached choice, so the next read comes from storage (tests). */
 export function _resetLensCache(): void {
@@ -182,7 +223,7 @@ export function _resetLensCache(): void {
 }
 
 export interface LensView extends LensState {
-  /** The arts the choice holds. */
+  /** The arts the choice holds, but for one whose files couldn't be fetched on this visit. */
   arts: ArtId[]
   /** The combined verdict is shown: "Combine the arts" is on and there is more than one art. */
   combined: boolean
@@ -191,11 +232,11 @@ export interface LensView extends LensState {
 }
 
 export function lensView(s: LensState): LensView {
-  const arts = lensArts(s.lens)
+  const arts = lensArts(s.lens).filter((a) => !isMissing(a))
   return { ...s, arts, combined: s.combine && arts.length > 1, has: (a) => arts.includes(a) }
 }
 
-/** With no browser (a page drawn to a string, as the tests do), everything shows, combined, as it did before the choice existed. */
+/** With no browser (a page drawn to a string, as the tests do), the first nine arts show, combined, as they did before the choice existed. */
 const SERVER: LensState = { lens: 'all', combine: true, chosen: true }
 /** One view per saved state, so a component sees the same object until the choice changes. */
 const views = new WeakMap<LensState, LensView>()
@@ -222,7 +263,7 @@ export type CultureFilter<T extends string> = T | 'mine' | null
  * all" still clears it.
  */
 export function startFilter<T extends string>(options: readonly T[], lens: Lens = getLensState().lens): CultureFilter<T> {
-  const mine = lens === 'all' ? [] : options.filter((o) => (lensCultures(lens) as readonly string[]).includes(o))
+  const mine = isWide(lens) ? [] : options.filter((o) => (lensCultures(lens) as readonly string[]).includes(o))
   if (mine.length === 1) return mine[0]
   return mine.length && mine.length < options.length ? 'mine' : null
 }

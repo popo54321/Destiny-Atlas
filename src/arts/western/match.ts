@@ -1,7 +1,9 @@
 // Compatibility in Western astrology: synastry, the planets of one chart against the other.
 import { houseOf } from '../../astro/ephemeris.ts'
 import { findAspects, moonSigns, SIGN_ELEMENT, type Aspect, type WesternChart } from './western.ts'
-import { pick, type Lang } from '../../i18n/lang.ts'
+import { tr, pick, type Lang } from '../../i18n/lang.ts'
+import { westernMatchNames } from './matchNames.ts'
+import { comparedFor } from '../../match/names.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
 import type { MatchTopic } from '../../core/agree/types.ts'
@@ -139,5 +141,5 @@ export function westernMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, l
   }
   if (!contacts.length) points.push(say(note(w.fewContacts), w.fewContacts))
   if (!a.timeKnown || !b.timeKnown) points.push(say(note(w.noTimes), pw.noTimes))
-  return finish({ art: 'western', name: w.artName.western, native: '☉ ☽', method: purpose === 'love' ? w.method.western : bondOf(purpose) === 'work' ? w.method.westernWork : w.method.westernKin, points: points.map((p) => level(p, purpose)), purpose }, w)
+  return finish({ art: 'western', name: tr(westernMatchNames.name, lang), native: '☉ ☽', method: tr(comparedFor(westernMatchNames, bondOf(purpose)).method, lang), points: points.map((p) => level(p, purpose)), purpose }, w)
 }

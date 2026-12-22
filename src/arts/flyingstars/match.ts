@@ -2,7 +2,8 @@
 // number lands among the other's eight directions, their East or West group and the good
 // directions they share.
 import { STARS } from '../../core/luoshu/index.ts'
-import { pick, type Lang } from '../../i18n/lang.ts'
+import { tr, pick, type Lang } from '../../i18n/lang.ts'
+import { flyingstarsMatchNames } from './matchNames.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
 import type { MatchTopic } from '../../core/agree/types.ts'
@@ -50,5 +51,5 @@ export function fengShuiMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, 
   const shared = GOOD_MANSIONS.map((k) => a.kua!.dirs[k]).filter((d) => GOOD_MANSIONS.some((k) => b.kua!.dirs[k] === d))
   const dirs = shared.length ? words.sharedDirs(bondOf(purpose), shared) : words.noShared
   points.push(say(note(dirs), dirs))
-  return finish({ art: 'flyingstars', name: words.artName.flyingstars, native: '八宅', method: words.method.flyingstars, points, purpose }, words)
+  return finish({ art: 'flyingstars', name: tr(flyingstarsMatchNames.name, lang), native: '八宅', method: tr(flyingstarsMatchNames.method, lang), points, purpose }, words)
 }

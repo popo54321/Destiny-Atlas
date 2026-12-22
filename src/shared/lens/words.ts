@@ -7,6 +7,7 @@ const EN: LensWords = {
   panelHelp: 'Every page shows only what you pick here. A tradition is a whole culture, such as Chinese. An art is one way of reading luck, such as feng shui. Tick as many as you like, and tap one again to take it off.',
   everything: 'Everything',
   everythingNote: 'All six traditions and all nine arts',
+  firstNine: 'The first nine arts',
   andMore: (first, more) => `${first} + ${more} more`,
   family: (name) => name,
   allOfFamily: (name) => `All of ${name}`,

@@ -1,7 +1,7 @@
 // Which calendar's dates the month grid shows, and which art colours its dots (ROADMAP J19).
 // Both follow the app-wide choice of what to see (J16). No React.
 import type { ArtId, CultureId } from '../../arts/ids.ts'
-import { ART_BASE } from '../../arts/base.ts'
+import { ART_BASE, hasSlot } from '../../arts/base.ts'
 import { lensCultures, lensArts, type Lens } from '../../shared/lens/lens.ts'
 import type { RowResult, TraditionId } from '../../core/agree/types.ts'
 import type { Lang } from '../../i18n/lang.ts'
@@ -16,12 +16,13 @@ export function dateCultures(lens: Lens): CultureId[] {
 /**
  * Whose dates the grid starts on: the one culture of the choice; else the culture the person
  * follows most (Birth details), when it is in the choice; else Thai for a Thai reader; else the
- * first culture in the choice.
+ * first culture in the choice. A choice with no dates of its own gets the ordinary calendar with the
+ * Moon's shape, which is what 'western' draws.
  */
 export function startCulture(lens: Lens, own: TraditionId | null, lang: Lang): CultureId {
   const list = dateCultures(lens)
   const mine: CultureId[] = own === 'thaiIndian' ? ['thai', 'indian'] : own ? [own] : []
-  return list.find((c) => mine.includes(c)) ?? (lang === 'th' && list.includes('thai') ? 'thai' : list[0])
+  return list.find((c) => mine.includes(c)) ?? (lang === 'th' && list.includes('thai') ? 'thai' : (list[0] ?? 'western'))
 }
 
 /**
@@ -31,7 +32,7 @@ export function startCulture(lens: Lens, own: TraditionId | null, lang: Lang): C
  * same tradition. Arts the person switched off on Today are left out.
  */
 export function dotArts(lens: Lens, combined: boolean, culture: CultureId, hidden: readonly ArtId[] = []): ArtId[] {
-  const arts = lensArts(lens).filter((a) => !hidden.includes(a))
+  const arts = lensArts(lens).filter((a) => hasSlot(a, 'goodDays') && !hidden.includes(a))
   if (combined) return arts
   const main = arts.find((a) => ART_BASE[a].culture === culture)
   return main ? [main] : arts.slice(0, 1)

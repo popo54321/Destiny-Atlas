@@ -1,10 +1,13 @@
 // The app-wide choice of what to see (ROADMAP J16): which arts each choice holds, how it is
 // saved, and where the pages' own filters start.
 import { afterEach, describe, expect, it } from 'vitest'
-import { ORDER } from '../../arts/base.ts'
-import { pageChoice } from '../../pages/gooddays/choices.ts'
-import { _resetLensCache, getLensState, inFilter, isLens, lensArts, lensCulture, lensCultures, lensFamily, lensOf, lensView, setCombine, setLens, startFilter, startLens, toggled, wholeCultures, THAI_CHINESE, type Lens } from './lens.ts'
+import { FIRST_NINE, ORDER } from '../../arts/base.ts'
+import { chosenArts, loadArt, pageChoice } from '../../pages/gooddays/choices.ts'
+import { _resetLensCache, getLensState, inFilter, isLens, isWide, lensArts, lensCulture, lensCultures, lensFamily, lensOf, lensView, readLens, setCombine, setLens, startFilter, startLens, toggled, wholeCultures, wholeFamily, THAI_CHINESE, type Lens } from './lens.ts'
 import { lensLabel, shortLensLabel } from './lensLabel.ts'
+
+/** The three East Asian cultures: the family button's choice. */
+const EAST: Lens = 'mix:chinese+korean+japanese'
 
 const mem = new Map<string, string>()
 globalThis.localStorage = {
@@ -27,9 +30,25 @@ describe('what each choice holds', () => {
   it('everything holds all nine arts', () => {
     expect(lensArts('all')).toEqual([...ORDER.culture])
   })
-  it('a family holds its cultures’ arts', () => {
-    expect(lensArts('family:east')).toEqual(['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju'])
-    expect(lensArts('family:west')).toEqual(['western', 'numerology'])
+  it('everything saved before a tenth art means the first nine; `world` means every art', () => {
+    expect(FIRST_NINE).toEqual(['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju', 'thai', 'vedic', 'western', 'numerology'])
+    expect(lensArts('all')).toEqual([...FIRST_NINE])
+    expect(lensArts('world')).toEqual([...ORDER.culture])
+    expect(isLens('world')).toBe(true)
+    expect(isWide('all') && isWide('world')).toBe(true)
+    expect(isWide('mix:thai+chinese')).toBe(false)
+    expect(lensLabel('world', 'en')).toBe('Everything')
+    expect(startFilter(['thai', 'chinese'] as const, 'world')).toBeNull()
+    expect(toggled('world', 'culture:thai')).toBe('culture:thai')
+    expect(pageChoice('vedic', 'world', true)).toBe('vedic')
+  })
+  it('a whole family of cultures holds their arts, under the family’s name', () => {
+    expect(lensLabel(EAST, 'en')).toBe('East Asian')
+    expect(shortLensLabel(EAST, 'th')).toBe('เอเชียตะวันออก')
+    expect(wholeFamily(EAST)).toBe('east')
+    expect(wholeFamily('mix:chinese+korean')).toBeNull()
+    expect(lensArts(EAST)).toEqual(['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju'])
+    expect(lensArts('culture:western')).toEqual(['western', 'numerology'])
   })
   it('a culture holds its own arts', () => {
     expect(lensArts('culture:thai')).toEqual(['thai'])
@@ -82,12 +101,12 @@ describe('ticking and unticking', () => {
   it('starts again from one thing when everything was chosen', () => {
     expect(tap('all', 'culture:indian')).toBe('culture:indian')
     expect(tap('all', 'art:ziwei')).toBe('art:ziwei')
-    expect(tap('all', 'family:east')).toBe('family:east')
+    expect(tap('all', 'family:east')).toBe(EAST)
   })
   it('never leaves nothing chosen', () => {
     expect(tap('culture:thai', 'culture:thai')).toBe('culture:thai')
     expect(tap('art:bazi', 'art:bazi')).toBe('art:bazi')
-    expect(tap('family:east', 'family:east')).toBe('family:east')
+    expect(tap(EAST, 'family:east')).toBe(EAST)
   })
   it('mixes single arts with cultures, and narrows a whole culture to one art', () => {
     expect(tap('culture:thai', 'art:bazi')).toBe('mix:thai+art.bazi')
@@ -98,9 +117,9 @@ describe('ticking and unticking', () => {
     expect(tap('mix:thai+art.bazi', 'culture:chinese')).toBe('mix:thai+chinese')
   })
   it('takes the simplest name for a family or for everything', () => {
-    expect(tap('culture:chinese', 'culture:japanese', 'culture:korean')).toBe('family:east')
-    expect(tap('family:east', 'culture:korean')).toBe('mix:chinese+japanese')
-    expect(tap('family:east', 'family:south', 'culture:western')).toBe('all')
+    expect(tap('culture:chinese', 'culture:japanese', 'culture:korean')).toBe(EAST)
+    expect(tap(EAST, 'culture:korean')).toBe('mix:chinese+japanese')
+    expect(tap(EAST, 'family:south', 'culture:western')).toBe('all')
   })
   it('gives every set of arts a choice that holds exactly those arts', () => {
     const arts = [...ORDER.culture]
@@ -139,6 +158,31 @@ describe('saving the choice', () => {
   })
 })
 
+describe('a family saved before J97', () => {
+  it.each([
+    ['family:east', EAST, ['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju']],
+    ['family:south', 'mix:indian+thai', ['thai', 'vedic']],
+    ['family:west', 'culture:western', ['western', 'numerology']],
+  ])('%s is read as the cultures it held, and holds the same arts', (old, now, arts) => {
+    mem.set('bazi.lens.v1', JSON.stringify({ lens: old, combine: true, chosen: true }))
+    _resetLensCache()
+    expect(getLensState()).toEqual({ lens: now, combine: true, chosen: true })
+    expect(lensArts(getLensState().lens)).toEqual(arts)
+    mem.set('bazi.goodDaysArt', old.replace('family', 'group'))
+    expect(loadArt()).toBe(now)
+    expect([...chosenArts(loadArt(), true, 'all')].sort()).toEqual([...arts].sort())
+  })
+  it('is never written again', () => {
+    const arts = [...ORDER.culture]
+    for (let bits = 1; bits < 1 << arts.length; bits++) expect(lensOf(arts.filter((_, i) => bits & (1 << i)))).not.toMatch(/^family/)
+  })
+  it('an unknown family is not a choice', () => {
+    expect(readLens('family:north')).toBeNull()
+    mem.set('bazi.goodDaysArt', 'group:north')
+    expect(loadArt()).toBe('all')
+  })
+})
+
 describe('a Thai + Chinese choice saved before any mix could be ticked', () => {
   it('still opens as Thai + Chinese', () => {
     mem.set('bazi.lens.v1', JSON.stringify({ lens: 'mix:thai-chinese', combine: true, chosen: true }))
@@ -161,14 +205,14 @@ describe('where a page’s own filter starts', () => {
   })
   it('keeps to the cultures of a family or a mix too (J22; a family used to show everything)', () => {
     const six = ['thai', 'indian', 'chinese', 'japanese', 'korean', 'western'] as const
-    expect(startFilter(['thai', 'chinese'] as const, 'family:east')).toBe('chinese')
-    expect(startFilter(six, 'family:east')).toBe('mine')
+    expect(startFilter(['thai', 'chinese'] as const, EAST)).toBe('chinese')
+    expect(startFilter(six, EAST)).toBe('mine')
     expect(startFilter(six, 'mix:thai+chinese')).toBe('mine')
     expect(startFilter(['thai', 'chinese'] as const, 'mix:thai+chinese')).toBeNull()
-    expect(inFilter('mine', 'japanese', 'family:east')).toBe(true)
-    expect(inFilter('mine', 'thai', 'family:east')).toBe(false)
+    expect(inFilter('mine', 'japanese', EAST)).toBe(true)
+    expect(inFilter('mine', 'thai', EAST)).toBe(false)
     expect(inFilter('mine', ['western', 'chinese'], 'mix:thai+chinese')).toBe(true)
-    expect(inFilter(null, 'thai', 'family:east')).toBe(true)
+    expect(inFilter(null, 'thai', EAST)).toBe(true)
   })
 })
 
@@ -179,7 +223,7 @@ describe('Good days inside the choice', () => {
     expect(pageChoice('vedic', 'culture:western', true)).toBe('all')
     expect(pageChoice('numerology', 'culture:western', false)).toBe('numerology')
     expect(pageChoice('all', 'culture:thai', true)).toBe('thai')
-    expect(pageChoice('group:east', 'all', true)).toBe('group:east')
-    expect(pageChoice('group:east', 'all', false)).toBe('bazi')
+    expect(pageChoice(EAST, 'all', true)).toBe(EAST)
+    expect(pageChoice(EAST, 'all', false)).toBe('bazi')
   })
 })

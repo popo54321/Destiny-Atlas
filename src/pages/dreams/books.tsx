@@ -1,7 +1,7 @@
 // The traditions a dream can be read by: their flags, their culture in the header's "What to see",
 // and the order they show in.
 import { Fragment, type ReactNode } from 'react'
-import { getLensState, lensCultures } from '../../shared/lens/lens.ts'
+import { getLensState, isWide, lensCultures } from '../../shared/lens/lens.ts'
 import { LENS_WORDS } from '../../shared/lens/words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import type { Source } from '../../sections/content.types.ts'
@@ -25,7 +25,7 @@ export function sortBooks(books: { id: BookId; key: string; node: ReactNode }[],
   const mine = books.filter((b) => {
     return cultures.includes(b.id)
   })
-  if (getLensState().lens === 'all' || !mine.length || mine.length === books.length) return show(books)
+  if (isWide(getLensState().lens) || !mine.length || mine.length === books.length) return show(books)
   return (
     <>
       {show(mine)}

@@ -97,7 +97,8 @@ export const ART_NAMES_TH = Object.fromEntries(ORDER.info.map((id) => [id, ART_B
 /** An art's short name in the language shown. */
 export const artNameIn = (a: ArtId, lang: Lang = getLang()): string => (lang === 'th' ? ART_NAMES_TH[a] : ART_NAMES[a].name)
 
-export const ART_ORDER: ArtId[] = [...ORDER.info]
+/** The arts that choose days, in the page's order. */
+export const ART_ORDER: ArtId[] = [...ORDER.goodDays]
 
 export const GRADE_POINTS: Record<Grade, number> = { Excellent: 3, Good: 2, Fair: 1, Avoid: -2 }
 

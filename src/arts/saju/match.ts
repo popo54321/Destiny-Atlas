@@ -2,7 +2,8 @@
 // whether each chart's strongest element is the 용신 the other needs. The branch relations and
 // their weights are shared with Bazi (match/branches.ts).
 import { STEM_COMBINE, pairKey, type Branch } from '../../core/ganzhi/index.ts'
-import { pick, type Lang } from '../../i18n/lang.ts'
+import { tr, pick, type Lang } from '../../i18n/lang.ts'
+import { sajuMatchNames } from './matchNames.ts'
 import { animalOf, branchRelation, BRANCH_TOPIC } from '../../match/branches.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import type { BranchKind } from '../../match/kinds.ts'
@@ -70,5 +71,5 @@ export function sajuMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang
   }
   pts.push(yongsinPoint(a, sa, b, sb, w, pw), yongsinPoint(b, sb, a, sa, w, pw))
   const points = pts.filter((p): p is MatchPoint => !!p)
-  return finish({ art: 'saju', name: w.artName.saju, native: '궁합', method: w.method.saju, points, purpose }, w)
+  return finish({ art: 'saju', name: tr(sajuMatchNames.name, lang), native: '궁합', method: tr(sajuMatchNames.method, lang), points, purpose }, w)
 }

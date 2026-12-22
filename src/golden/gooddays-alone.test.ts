@@ -7,12 +7,13 @@ vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-15T05:00:00Z'))
 })
+import { firstNine } from '../arts/base.ts'
 import { ART_ORDER } from '../calendar/gooddays/types.ts'
 import { LANGS, head, stable } from './fixtures.ts'
 import { PURPOSE_IDS, dayText, rankedText, run } from './gooddaysText.ts'
 
 describe('golden: good days, each art alone', () => {
-  for (const art of ART_ORDER) {
+  for (const art of firstNine(ART_ORDER)) {
     it(`${art} alone`, async () => {
       const out: string[] = []
       for (const purposeId of PURPOSE_IDS)

@@ -12,7 +12,7 @@ import SystemsPage from './SystemsPage.tsx'
 import FamilyPage from './FamilyPage.tsx'
 import GroupPage from './GroupPage.tsx'
 import { groupHeadId } from '../../reading/headIds.ts'
-import { CULTURE_EXTRA, lensArts, lensCultures, lensFamily, useLens, wholeCultures } from '../../shared/lens/lens.ts'
+import { CULTURE_EXTRA, isWide, lensArts, lensCultures, lensFamily, useLens, wholeCultures, wholeFamily } from '../../shared/lens/lens.ts'
 import { FAMILIES, familyArts, familyInfo, familyOf, groupInfo, groupOfArt, groupText, useGroupChoice, type FamilyId, type FamilyInfo, type GroupId } from '../../systems/groups.ts'
 import { GROUP_THEME } from '../../systems/themes.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -60,9 +60,12 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   // choice of family and culture, in the Adjust panel; otherwise it shows just the chosen family,
   // culture or art.
   const lens = useLens()
-  const wide = lens.lens === 'all'
+  const wide = isWide(lens.lens)
   const lensFam = lensFamily(lens.lens)
-  const family: FamilyInfo | null = wide ? (choice.group ? familyOf(choice.group) : null) : lens.lens.startsWith('family:') && lensFam ? familyInfo(lensFam) : null
+  const whole = wholeFamily(lens.lens)
+  // The families with an art in the choice: with the first nine chosen, a later art's family stays out.
+  const families = FAMILIES.filter((f) => familyArts(f).some(lens.has))
+  const family: FamilyInfo | null = wide ? (choice.group ? familyOf(choice.group) : null) : whole ? familyInfo(whole) : null
   const [culture, setCulture] = useState<GroupId | 'all'>(() =>
     wide && choice.group && family && choice.group !== family.groups[0] && !choice.focus ? choice.group : 'all',
   )
@@ -138,7 +141,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
           {wide && (
             <ChoiceList
               label={w.familyLabel}
-              options={[{ id: 'all' as const, label: w.everything }, ...FAMILIES.map((f) => ({ id: f.id, label: tr(f.name, lang) }))]}
+              options={[{ id: 'all' as const, label: w.everything }, ...families.map((f) => ({ id: f.id, label: tr(f.name, lang) }))]}
               value={family?.id ?? 'all'}
               onChange={pickFamily}
             />
@@ -200,8 +203,8 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
 
       {result.chart && !bySubject && wide && family === null && (
         <>
-          {FAMILIES.map((f) => (
-            <FamilyPage key={f.id} family={f} group={f.groups[0]} only="all" chart={result.chart!} name={name} personId={person.id} elements={elements} />
+          {families.map((f) => (
+            <FamilyPage key={f.id} family={f} group={f.groups[0]} only="all" arts={lens.arts} chart={result.chart!} name={name} personId={person.id} elements={elements} />
           ))}
           <Fold title={w.howEachArtWorks} note={w.howEachArtWorksNote} className="read-systems">
             <SystemsPage
@@ -219,7 +222,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
         </>
       )}
       {result.chart && !bySubject && wide && family && choice.group && (
-        <FamilyPage key={family.id} family={family} group={choice.group} only={shownCulture} chart={result.chart} name={name} personId={person.id} focus={choice.focus} onFocused={clearFocus} elements={elements} />
+        <FamilyPage key={family.id} family={family} group={choice.group} only={shownCulture} arts={lens.arts} chart={result.chart} name={name} personId={person.id} focus={choice.focus} onFocused={clearFocus} elements={elements} />
       )}
       {result.chart && !bySubject && !wide && <LensReadings lens={lens.lens} arts={lens.arts} culture={shownCulture} chart={result.chart} name={name} personId={person.id} elements={elements} />}
 
@@ -255,7 +258,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
 
 /** The arts the page reads: the page's own family and culture, else the choice of what to see with its extra readings. */
 function pageArts(lens: LensView, family: FamilyInfo | null, culture: GroupId | 'all'): ArtId[] {
-  if (family) return familyArts(family).filter((a) => culture === 'all' || groupOfArt(a) === culture)
+  if (family) return familyArts(family).filter((a) => lens.has(a)).filter((a) => culture === 'all' || groupOfArt(a) === culture)
   const extra = lens.lens.startsWith('culture:') || lens.lens.startsWith('mix:') ? wholeCultures(lens.lens).flatMap((c) => CULTURE_EXTRA[c] ?? []) : []
   return [...new Set([...lens.arts, ...extra])]
 }
@@ -280,8 +283,8 @@ function Lucky({ chart, arts }: { chart: ChartResult; arts: readonly ArtId[] }) 
 
 /** The readings for a chosen family, culture or single art. */
 function LensReadings({ lens, arts, culture, chart, name, personId, elements }: { elements: ReactNode; lens: Lens; arts: ArtId[]; culture: GroupId | 'all'; chart: ChartResult; name?: string; personId: string }) {
-  const fam = lensFamily(lens)
-  if (lens.startsWith('family:') && fam) {
+  const fam = wholeFamily(lens)
+  if (fam) {
     const f = familyInfo(fam)
     return <FamilyPage key={f.id} family={f} group={f.groups[0]} only={culture} chart={chart} name={name} personId={personId} elements={elements} />
   }

@@ -1,10 +1,11 @@
-import { Suspense, useEffect, useRef, useState } from 'react'
+import { Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { PageArtContext, applyLook } from './systems/pageTheme.ts'
 import PageGuard from './shared/PageGuard.tsx'
 import BackToTop from './shared/BackToTop.tsx'
 import { useSyncMe } from './people/useSyncMe.ts'
 import LensSwitch, { LensWelcome } from './shared/lens/LensSwitch.tsx'
-import { useLens } from './shared/lens/lens.ts'
+import { lensArts, useLens } from './shared/lens/lens.ts'
+import ArtsReady from './shared/arts/ArtsReady.tsx'
 import { useLang, pick } from './i18n/lang.ts'
 import { useYears } from './i18n/years.ts'
 import { HOME, TABS, tabOf } from './app/tabs.tsx'
@@ -40,6 +41,8 @@ export default function App() {
   // the person ticks one tradition after another.
   // The same goes for the years, พ.ศ. or ค.ศ.
   const [years] = useYears()
+  // The page waits for a chosen art that loads on its own (src/shared/arts/ArtsReady.tsx).
+  const chosen = useMemo(() => lensArts(lens), [lens])
   const mainKey = tab === 'settings' ? lang : `${lang}|${lens}|${years}`
   // Each tab wears its section's look (today the Holy Moo look everywhere); only the
   // arts' own sections inside a page are themed.
@@ -130,7 +133,9 @@ export default function App() {
           </p>
         }
       >
-        <current.Page go={choose} tabs={TABS} />
+        <ArtsReady arts={chosen}>
+          <current.Page go={choose} tabs={TABS} />
+        </ArtsReady>
       </Suspense>
     </PageGuard>
   )

@@ -1,6 +1,6 @@
 import type { ArtId } from '../../arts/types.ts'
-import { tr, type Lang, pick } from '../../i18n/lang.ts'
-import { ART_PLAIN, artMethod } from './artWords.ts'
+import { type Lang, pick } from '../../i18n/lang.ts'
+import { artMethod, artPlain } from './artWords.ts'
 import { artInGroup } from './choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 
@@ -12,7 +12,7 @@ export default function ArtMethods({ arts, lang }: { arts: ArtId[]; lang: Lang }
       {arts.map((a) => (
         <p key={a}>
           {named && <b>{artInGroup(a, lang)}: </b>}
-          {tr(ART_PLAIN[a], lang)}
+          {artPlain(a, lang)}
         </p>
       ))}
       <details className="tech">

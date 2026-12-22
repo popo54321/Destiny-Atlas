@@ -15,6 +15,8 @@ import { runExport, type ExportRun, type Progress } from '../../export/worker/cl
 import { MAX_YEARS, parseIso, presetRange, spanDays } from '../../export/calendar/range.ts'
 import { isoOf } from '../../core/time/index.ts'
 import type { ArtId } from '../../arts/types.ts'
+import NoSlot from '../../shared/lens/NoSlot.tsx'
+import { noneHas } from '../../arts/registry.ts'
 import { ALL_ARTS, BIG, exportPerson, fileSafe, loadOptions, saveOptions, todayYmd, type Options, type Part } from './options.ts'
 import PersonFieldset from './PersonFieldset.tsx'
 import ArtsFieldset from './ArtsFieldset.tsx'
@@ -163,6 +165,7 @@ export default function ExportPage() {
 
         <PersonFieldset mainP={mainP} mainIndex={index(mainP.id)} secondP={secondP} setSecondId={setSecondId} lang={lang} />
 
+        {noneHas(lens.arts, 'export') && <NoSlot arts={lens.arts} slot="export" lang={lang} />}
         <ArtsFieldset arts={opts.arts} allowed={ALL_ARTS.filter(lens.has)} pickOnly={pickOnly} toggleArt={toggleArt} lang={lang} />
 
         <TimeFrameFieldset opts={opts} update={update} range={range} days={days} noBirthPlace={noBirthPlace} lang={lang} />

@@ -13,7 +13,7 @@ import { safeOr } from '../core/text/index.ts'
 import { msOf } from './dates.ts'
 import type { Tone } from '../core/tone/index.ts'
 import { combineRow, DAY_TOPICS, overall, VERDICT_RANK, type ArtScore, type DayTopic, type RowResult, type TraditionId, type Verdict } from '../core/agree/index.ts'
-import { ARTS, ART_BASE, ORDER } from '../arts/registry.ts'
+import { ARTS, ART_BASE, ORDER, firstNine } from '../arts/registry.ts'
 import type { ArtId } from '../arts/ids.ts'
 
 import type { ArtMonth, ArtYear, MonthTogether, YaEvent, YaMonth, YearAhead } from './types.ts'
@@ -45,7 +45,7 @@ export function monthTogether(arts: ArtMonth[], opts: YaOptions = {}): MonthToge
     for (const a of arts) {
       const v = a.topics?.[t]
       if (v == null) continue
-      const half = ARTS[a.art].topics.hour && opts.timeKnown === false
+      const half = ARTS[a.art].topics?.hour && opts.timeKnown === false
       scores.push({ art: a.art, tradition: ART_BASE[a.art].tradition, score: v, weight: half ? 0.5 : 1, ...(half ? { half: 'hour' as const } : {}), why: a.title })
     }
     topics[t] = combineRow(scores, { own: opts.own, solo: arts.length === 1 })
@@ -101,7 +101,9 @@ function yearsOf(id: ArtId, c: YaCtx): ArtYear[] {
   return read ? safeOr(() => read(c.p, c.from, c.to, c.w), []) : []
 }
 
-export function yearAhead(p: GdPerson, start: { year: number; month: number }, count = 12, lang: Lang = 'en', own: TraditionId | null = null): YearAhead {
+/** The twelve months read by the arts given (the choice of what to see), or by the first nine. */
+export function yearAhead(p: GdPerson, start: { year: number; month: number }, count = 12, lang: Lang = 'en', own: TraditionId | null = null, only: readonly ArtId[] = firstNine(ORDER.yearAhead)): YearAhead {
+  const order = ORDER.yearAhead.filter((id) => only.includes(id))
   const w = pick(YA_WORDS, lang)
   const from = msOf({ ...start, day: 1 }, 0)
   const endYm = addMonths(start.year, start.month, count)
@@ -112,11 +114,11 @@ export function yearAhead(p: GdPerson, start: { year: number; month: number }, c
   for (let k = 0; k < count; k++) {
     const { year, month } = addMonths(start.year, start.month, k)
     const mid = msOf({ year, month, day: 15 })
-    const arts = ORDER.yearAhead.map((id) => monthOf(id, c, year, month, mid)).filter((x): x is ArtMonth => !!x)
+    const arts = order.map((id) => monthOf(id, c, year, month, mid)).filter((x): x is ArtMonth => !!x)
     months.push({ year, month, label: w.monthLabel(year, month), arts, ...monthTone(arts, c.opts) })
   }
-  const events = ORDER.yearAhead.flatMap((id) => eventsOf(id, c)).sort((a, b) => msOf(a.date) - msOf(b.date))
-  return withRanks(months, events, c.opts, ORDER.yearAhead.flatMap((id) => yearsOf(id, c)))
+  const events = order.flatMap((id) => eventsOf(id, c)).sort((a, b) => msOf(a.date) - msOf(b.date))
+  return withRanks(months, events, c.opts, order.flatMap((id) => yearsOf(id, c)))
 }
 
 /** A month's place in the ranking: its result first (Split below Good, above Mixed), then its score. */

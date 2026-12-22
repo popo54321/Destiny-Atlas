@@ -4,6 +4,8 @@
 import { systemInfo } from '../../systems/systems.ts'
 import { SYSTEMS_TH } from '../../systems/systems.th.ts'
 import type { ArtModule } from '../types.ts'
+import { westernMethod } from './goodDaysMethod.ts'
+import { westernMatchNames } from './matchNames.ts'
 import { western as articleEn } from './article.ts'
 import { western as articleTh } from './article.th.ts'
 import { westernBase } from './base.ts'
@@ -18,9 +20,10 @@ export const western: ArtModule = {
   ...westernBase,
   info: { en: systemInfo('western'), th: SYSTEMS_TH.western },
   goodDays: westernDay,
-  match: { read: (a, b, purpose, { lang }) => westernMatch(a, b, purpose, lang), skip: 'unread' },
+  goodDaysMethod: westernMethod,
+  match: { names: westernMatchNames, read: (a, b, purpose, { lang }) => westernMatch(a, b, purpose, lang), skip: 'unread' },
   export: westernExport,
-  exportSize: { perDay: 230, profile: 1950 },
+  exportSize: { perDay: 230, profile: 1950, msPerDay: 6 },
   lucky: { person: westernPerson },
   yearAhead: { month: yearMonth, keyDates: yearEvents, year: yearThemes },
   topics: westernTopics,

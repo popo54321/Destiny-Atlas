@@ -76,7 +76,11 @@ export const GROUPS: GroupInfo[] = [
 
 export type FamilyId = 'east' | 'south' | 'west'
 
-/** The three families the cultures belong to: the Chinese family, the Indian family and the West. */
+/**
+ * The three families the cultures belong to: the Chinese family, the Indian family and the West. A
+ * later culture gets a family of its own, never a place in one of these: someone who chose "Indian and
+ * Thai" would otherwise find their Readings page changed. (J99 lists the cultures by region instead.)
+ */
 export interface FamilyInfo {
   id: FamilyId
   name: Tr

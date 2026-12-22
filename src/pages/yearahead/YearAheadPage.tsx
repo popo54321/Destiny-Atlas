@@ -4,6 +4,8 @@
 // behind "Adjust".
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
+import NoSlot from '../../shared/lens/NoSlot.tsx'
+import { hasSlot, noneHas } from '../../arts/registry.ts'
 import { lazy, Suspense, useMemo, useState } from 'react'
 import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
@@ -381,21 +383,22 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   const start = choices.find((c) => c.key === startKey) ?? choices[0]
   const person = who?.views ?? null
   const [own] = useTradition()
-  // About half a second of sums, so only when the person, the start month or the tradition changes.
-  const full = useMemo(() => (person ? yearsFor(yearAhead(person, { year: start.year, month: start.month }, 12, lang, own), lang) : null), [person, start.year, start.month, lang, own])
+  const lens = useLens()
+  const chosen = lens.arts
+  // About half a second of sums, so only when the person, the start month, the arts or the tradition changes.
+  const full = useMemo(() => (person ? yearsFor(yearAhead(person, { year: start.year, month: start.month }, 12, lang, own, chosen), lang) : null), [person, start.year, start.month, lang, own, chosen])
   const [hidden, setHidden] = useState<ArtId[]>(loadHidden)
   const setHide = (next: ArtId[]) => {
     setHidden(next)
     saveHidden(next)
   }
   // Only the arts in the app-wide choice of what to see (ROADMAP J16), then the page's own filter.
-  const lens = useLens()
   const everyArt = useMemo(() => (full ? yearArts(full) : []), [full])
   const allArts = everyArt.filter(lens.has)
   const outKey = [...hidden, ...everyArt.filter((a) => !lens.has(a))].join(',')
   const ya = useMemo(() => (full ? filterYear(full, outKey ? (outKey.split(',') as ArtId[]) : []) : null), [full, outKey])
   /** Chosen arts with no months to show, and why (ROADMAP J22): with J36 every art has months, so this is a missing birth time. */
-  const silent = lens.arts.filter((a) => !hidden.includes(a) && !full?.months.some((m) => m.arts.some((x) => x.art === a)))
+  const silent = lens.arts.filter((a) => hasSlot(a, 'yearAhead') && !hidden.includes(a) && !full?.months.some((m) => m.arts.some((x) => x.art === a)))
   const runs = useMemo(() => repeats(ya?.months ?? []), [ya])
   const hasMonths = !!ya?.months.some((m) => m.arts.length)
   const shownArts = allArts.filter((a) => !hidden.includes(a))
@@ -474,7 +477,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
           </div>
         )}
       </Sheet>
-      {shownCount === 0 && silent.length === 0 && <p className="card small">{pick(W).noArtIsChosen}</p>}
+      {noneHas(lens.arts, 'yearAhead') ? <NoSlot arts={lens.arts} slot="yearAhead" lang={lang} /> : shownCount === 0 && silent.length === 0 && <p className="card small">{pick(W).noArtIsChosen}</p>}
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
       {shownCount > 0 && <YearCard ya={ya} one={one} arts={shownArts} lang={lang} onPrint={() => setPrinting(true)} />}

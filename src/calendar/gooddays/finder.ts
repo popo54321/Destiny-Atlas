@@ -11,7 +11,7 @@ import { dayAgree, scoreOf, type DayAgree } from './agree.ts'
 
 export function artDay(art: ArtId, ctx: DayCtx): ArtDay | null {
   try {
-    return ARTS[art].goodDays(ctx)
+    return ARTS[art].goodDays?.(ctx) ?? null
   } catch {
     return null // an art outside its date range
   }

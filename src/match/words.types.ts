@@ -11,15 +11,12 @@ import type { SajuMatchWords } from '../arts/saju/matchWords.ts'
 import type { BaziMatchWords } from '../arts/bazi/matchWords.ts'
 import type { MatchTone } from '../core/tone/index.ts'
 import type { Purpose } from './kinds.ts'
-import type { ArtId } from '../arts/ids.ts'
 
 export interface MatchWords extends BaziMatchWords, NumerologyMatchWords, ThaiMatchWords, VedicMatchWords, NineStarMatchWords, ZiweiMatchWords, FlyingStarsMatchWords, SajuMatchWords {
   list: (xs: string[]) => string
-  /** The art's name on the page and in "left out". */
-  artName: Record<ArtId, string>
-  method: Record<ArtId, string> & { vedicWork: string; westernWork: string; vedicKin: string; westernKin: string }
   headline: Record<MatchTone, Record<Purpose, string>>
-  skip: { unread: string; needsTime: string }
+  /** Why an art is left out; `never` for an art that has no way to compare people. */
+  skip: { unread: string; needsTime: string; never: string }
 
   // Western
   point: (k: Aspect['a']) => string

@@ -6,6 +6,7 @@ export const TH: LensWords = {
   panelHelp: 'ทุกหน้าจะแสดงแค่ที่เลือกตรงนี้ ตำราคือของแต่ละชาติ เช่น จีน ส่วนศาสตร์คือวิธีดูแต่ละแบบ เช่น ฮวงจุ้ย เลือกได้หลายอย่าง กดซ้ำเพื่อเอาออก',
   everything: 'ทั้งหมด',
   everythingNote: 'ครบทั้ง 6 ตำรา 9 ศาสตร์',
+  firstNine: '9 ศาสตร์แรก',
   andMore: (first, more) => `${first} + อีก ${more}`,
   family: (name) => name,
   allOfFamily: (name) => `${name} ทั้งหมด`,

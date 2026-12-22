@@ -7,7 +7,7 @@ import { cultureName, lensLabel, shortLensLabel } from './lensLabel.ts'
 import { FAMILIES, familyArts, groupInfo, groupOfArt, readyArts } from '../../systems/groups.ts'
 import { systemText } from '../../systems/systems.ts'
 import { groupThemeStyle } from '../../systems/themes.ts'
-import { keepLens, lensArts, setCombine, setLens, toggled, useLens, wholeCultures, THAI_CHINESE } from './lens.ts'
+import { EVERYTHING, isWide, lensArts, setCombine, setLens, toggled, useLens, wholeCultures, THAI_CHINESE } from './lens.ts'
 import { LENS_WORDS } from './words.ts'
 import { useBackCloses } from '../../app/back.ts'
 import './lens.css'
@@ -41,14 +41,14 @@ function cultureNote(c: CultureId, lang: Lang, withArt: boolean): string | undef
 export function LensChoices({ lang }: { lang: Lang }) {
   const w = pick(LENS_WORDS, lang)
   const { lens, combine, arts } = useLens()
-  const all = lens === 'all'
+  const all = isWide(lens)
   const whole = all ? [] : wholeCultures(lens)
   // A single art is ticked only when its culture is not chosen whole.
   const artOn = (a: ArtId) => !all && arts.includes(a) && !whole.includes(groupOfArt(a))
   return (
     <div className="lens-choices">
       <div className="lens-row">
-        <Choice on={all} onTap={() => setLens('all')} label={w.everything} note={w.everythingNote} />
+        <Choice on={all} onTap={() => setLens(EVERYTHING)} label={w.everything} note={w.everythingNote} />
       </div>
       {FAMILIES.map((f) => {
         const severalArts = f.groups.filter((c) => lensArts(`culture:${c}`).length > 1)
@@ -157,7 +157,7 @@ export function LensWelcome() {
           {lensLabel(THAI_CHINESE, lang)}
         </button>
       </div>
-      <button type="button" className="link" onClick={() => (lens === 'all' ? keepLens() : setLens('all'))}>
+      <button type="button" className="link" onClick={() => setLens(EVERYTHING)}>
         {w.later}
       </button>
     </section>

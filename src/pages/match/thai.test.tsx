@@ -1,3 +1,4 @@
+import { ARTS } from '../../arts/registry.ts'
 import { beforeAll, describe, expect, it, vi } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../../chart/engine/chart.ts'
@@ -51,9 +52,9 @@ describe('Compatibility in Thai', () => {
       expect(TH.godWork[k]('a', 'b')).toBeTruthy()
     }
     for (const k of Object.keys(EN.place) as (keyof typeof EN.place)[]) expect(TH.place[k].text).toBeTruthy()
-    for (const k of Object.keys(EN.artName) as (keyof typeof EN.artName)[]) {
-      expect(TH.artName[k]).toBeTruthy()
-      expect(TH.method[k]).toBeTruthy()
+    for (const a of Object.values(ARTS)) {
+      const n = a.match!.names
+      for (const t of [n.name, n.method, n.looksAt, ...[n.work, n.kin].flatMap((b) => (b ? [b.method, b.looksAt] : []))]) expect(t.th, a.id).toBeTruthy()
     }
     for (const k of Object.keys(EN.aspectVerb) as (keyof typeof EN.aspectVerb)[]) expect(TH.aspectName(k)).toBeTruthy()
     for (let n = 1; n <= 9; n++) expect(TH.yearNote(2026, 'a', n, 'b', n)).not.toMatch(/undefined/)

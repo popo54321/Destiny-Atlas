@@ -88,7 +88,7 @@ describe('the filters', () => {
     expect(startFilter(FINDER_TRADITIONS, 'mix:thai+chinese')).toBe('mine')
   })
   it('matches the wish, the tradition and where it is kept', () => {
-    setLens('family:east')
+    setLens('mix:chinese+korean+japanese')
     const ids = (f: Partial<FinderFilters>, t: CultureFilter<FinderTradition> = null) => filterCharms(CHARMS, { ...FINDER_START, ...f }, t).map((c) => c.id)
     expect(ids({ use: 'love' }, 'chinese')).toEqual(['yue-lao-thread'])
     expect(ids({}, 'mine')).toEqual(expect.arrayContaining(['omamori', 'bujeok']))

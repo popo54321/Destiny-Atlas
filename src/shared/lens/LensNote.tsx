@@ -1,7 +1,7 @@
 // The line above a list that follows the choice of what to see: whose entries show, with a "Show
 // all" button; or, when the page has nothing for the choice, that everything is shown (ROADMAP J22).
 import { pick, type Lang } from '../../i18n/lang.ts'
-import { lensCulture, startFilter, useLens, type CultureFilter } from './lens.ts'
+import { isWide, lensCulture, startFilter, useLens, type CultureFilter } from './lens.ts'
 import { cultureName, lensLabel } from './lensLabel.ts'
 import { LENS_WORDS } from './words.ts'
 
@@ -18,6 +18,6 @@ export default function LensNote<T extends string>({ options, filter, names, onA
       </p>
     )
   const one = lensCulture(lens)
-  if (!filter && one && lens !== 'all' && !(options as readonly string[]).includes(one)) return <p className="small muted lens-only">{w.noneYet(cultureName(one, lang))}</p>
+  if (!filter && one && !isWide(lens) && !(options as readonly string[]).includes(one)) return <p className="small muted lens-only">{w.noneYet(cultureName(one, lang))}</p>
   return null
 }

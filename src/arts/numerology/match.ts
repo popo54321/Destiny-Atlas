@@ -1,5 +1,6 @@
 // Compatibility in numerology: Life Path, Birthday and name numbers, and this year's Personal Years.
-import { pick, type Lang } from '../../i18n/lang.ts'
+import { tr, pick, type Lang } from '../../i18n/lang.ts'
+import { numerologyMatchNames } from './matchNames.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import type { MatchWords } from '../../match/words.types.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
@@ -46,5 +47,5 @@ export function numerologyMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose
   if (pa.value === pb.value) points.push(say(good(w.sameYear(pa.value, y), bondOf(purpose) === 'work' ? 5 : 3), pw.sameYear(pa.value), pw.phaseTerm(y, pa.value)))
   else points.push(say(note(w.yearNote(y, a.name, pa.value, b.name, pb.value)), pw.yearNote(a.name, pa.value, b.name, pb.value), pw.phaseTerm(y, pa.value, pb.value)))
   // Number families colour everything alike: one mood, counted half in every topic.
-  return finish({ art: 'numerology', name: w.artName.numerology, native: '1–9', method: w.method.numerology, points, purpose, mood: true }, w)
+  return finish({ art: 'numerology', name: tr(numerologyMatchNames.name, lang), native: '1–9', method: tr(numerologyMatchNames.method, lang), points, purpose, mood: true }, w)
 }

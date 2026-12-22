@@ -5,7 +5,7 @@ import { useState, type ReactNode } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { tr, pick } from '../../i18n/lang.ts'
 import GroupPage from './GroupPage.tsx'
-import { groupInfo, type FamilyInfo, type GroupId } from '../../systems/groups.ts'
+import { groupInfo, type FamilyInfo, type GroupId, type GroupInfo } from '../../systems/groups.ts'
 import type { ArtId } from '../../arts/types.ts'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
 
@@ -18,6 +18,7 @@ export default function FamilyPage({
   focus,
   onFocused,
   only: shownCulture,
+  arts,
   elements,
 }: {
   family: FamilyInfo
@@ -30,13 +31,17 @@ export default function FamilyPage({
   onFocused?: () => void
   /** The culture to show, or every culture of the family, when the page above chooses. */
   only?: GroupId | 'all'
+  /** The arts in the choice of what to see: a later art is left out for someone on the first nine. Missing: every art. */
+  arts?: readonly ArtId[]
   /** What to do with your elements, shown under the Chinese card. */
   elements?: ReactNode
 }) {
   const [own] = useState<GroupId | 'all'>(() => (group !== family.groups[0] && !focus ? group : 'all'))
   const only = shownCulture ?? own
   const cultures = family.groups.map(groupInfo)
-  const shown = only === 'all' ? cultures : cultures.filter((g) => g.id === only)
+  const shown = (only === 'all' ? cultures : cultures.filter((g) => g.id === only)).filter((g) => !arts || g.arts.some((a) => arts.includes(a)))
+  /** Only some of the culture's arts are chosen; undefined when all of them are. */
+  const some = (g: GroupInfo) => (arts && g.arts.some((a) => !arts.includes(a)) ? g.arts.filter((a) => arts.includes(a)) : undefined)
   return (
     <div className="family-page">
       <header className="card family-head">
@@ -50,7 +55,7 @@ export default function FamilyPage({
       </header>
       {shown.map((g) => (
         <div key={g.id} className="family-culture">
-          <GroupPage group={g} chart={chart} name={name} personId={personId} focus={focus} onFocused={onFocused} elements={elements} />
+          <GroupPage group={g} only={some(g)} chart={chart} name={name} personId={personId} focus={focus} onFocused={onFocused} elements={elements} />
         </div>
       ))}
     </div>

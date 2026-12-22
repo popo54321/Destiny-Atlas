@@ -19,7 +19,7 @@ export default function ArtPicker({ art, setArt, chosenGroup, arts, all, lang }:
       <div className="gd-cultures">
         {GD_GROUPS.filter((g) => g.gdArts.length > 1).map((g) => (
           <div key={g.id} className={`gd-culture-row${chosenGroup === g.id || g.gdArts.includes(art as ArtId) ? ' active' : ''}`}>
-            <button className={`person-chip${art === `group:${g.id}` ? ' active' : ''}`} onClick={() => setArt(`group:${g.id}`)}>
+            <button className={`person-chip${art === g.choice ? ' active' : ''}`} onClick={() => setArt(g.choice)}>
               {tr(g.name, lang)}
               {g.native !== g.name.en && <span className="small"> {g.native}</span>} · {w.all(g.gdArts.length)}
             </button>

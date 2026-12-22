@@ -171,7 +171,7 @@ describe('the chart a page makes', () => {
     const files = readdirSync('src', { recursive: true, encoding: 'utf8' }).filter((f) => /\.tsx?$/.test(f) && !/\.test\.|arts\/western\/western\.ts$/.test(f))
     expect(files.filter((f) => /\bwesternChart\(/.test(readFileSync(`src/${f}`, 'utf8')))).toEqual([])
     expect(files.filter((f) => /\bwesternFromChart\(/.test(readFileSync(`src/${f}`, 'utf8'))).sort()).toEqual(
-      ['arts/western/WesternCalendar.tsx', 'arts/western/WesternView.tsx', 'arts/western/export.ts', 'calendar/gooddays/person.ts', 'lifeperiods/lifePeriods.ts', 'systems/together.ts'].sort(),
+      ['arts/western/WesternCalendar.tsx', 'arts/western/WesternView.tsx', 'arts/western/export.ts', 'arts/western/lifePeriods.ts', 'calendar/gooddays/person.ts', 'systems/context.ts'].sort(),
     )
   })
 })

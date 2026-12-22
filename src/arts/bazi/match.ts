@@ -3,7 +3,8 @@
 // src/match/branches.ts.
 import { STEM_CLASH, STEM_COMBINE, pairKey, tenGod, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import { weightedPoints } from './strength.ts'
-import { pick, type Lang } from '../../i18n/lang.ts'
+import { tr, pick, type Lang } from '../../i18n/lang.ts'
+import { baziMatchNames } from './matchNames.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import type { BranchKind } from '../../match/kinds.ts'
 import type { MatchWords } from '../../match/words.types.ts'
@@ -90,5 +91,5 @@ export function baziMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang
   pts.push(tag(branchPoint(yk, w.yearAnimals(w.animal(a.yearBranch), w.animal(b.yearBranch), w.branch[yk]), 0.5, pw.yearAnimals(animalOf(a.yearBranch, lang), animalOf(b.yearBranch, lang), yk), pw.yearTerm(a.yearBranch, b.yearBranch, yk)), ['family']))
   const points = pts.filter((p): p is MatchPoint => !!p)
   if (!points.length) points.push(say(note(w.baziNone), w.baziNone))
-  return finish({ art: 'bazi', name: w.artName.bazi, native: '合婚', method: w.method.bazi, points, purpose }, w)
+  return finish({ art: 'bazi', name: tr(baziMatchNames.name, lang), native: '合婚', method: tr(baziMatchNames.method, lang), points, purpose }, w)
 }

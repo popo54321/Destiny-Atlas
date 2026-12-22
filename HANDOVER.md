@@ -99,7 +99,7 @@ Po asked to read the arts of one tradition together, since many overlap, and for
 ```bash
 npm install
 npm run dev        # local dev server
-npm test           # Vitest, all tests (1,980 at the last count, 22 December 2026)
+npm test           # Vitest, all tests (2,373 at the last count, 22 December 2026)
 npm run lint       # oxlint, must show 0 warnings
 npm run build      # type check and production build
 npm run contrast   # opens every page in Chromium and lists any text too faint to read
@@ -1446,3 +1446,33 @@ The research is in `docs/world-2026/arts/thaimore/`; where the files differ, `cu
 - **Elephant rhyme** (`src/arts/thai/moonRhyme.ts`). On a lucky day that another Thai rule speaks against, only the picture shows. The old words of days 2, 5, 7, 12, 14 and 15 are about ghosts and enemies and are left out.
 - **Isan days and the region setting** (`src/arts/thai/isanDays.ts`, `src/shared/thaiRegion/`, key `bazi.thaiRegion.v1`). One region at a time; no key, or an unknown value, means off. Off shows nothing about วันจม on a day, because most big calendars call many of those days วันฟู. Always print the book's name beside the two words.
 - **For J57:** add `chiangmai` to `REGIONS`, its words to `thaiRegion/words.ts` (the help line names Isan only) and its rules to `thaiDay`. `RegionChoice` then draws the button. The fold on Good days shows for `ISAN_PURPOSES`; widen that. Every kept result already has the region in its key: `memoBy`, `run`, `tradMonth`, the reminders' `plan` and `read` in `GoodDaysView`. A new cache of day results needs it too.
+
+## Groundwork for new arts (J97, added 22 December 2026)
+
+**What an art may leave out.** `goodDays`, `match`, `export`, `yearAhead` and the calendar are optional. An art without one is left out of that list in `ORDER` (`src/arts/base.ts`: `goodDays`, `calendar`, `match`, `export`, `yearAhead`). `hasSlot` and `noneHas` read those lists without loading an art's code, and `registry.test.ts` checks them against the code. When no chosen art does what a page is for, the page shows `src/shared/lens/NoSlot.tsx` ("… doesn't compare two people").
+
+**Lists that moved into the arts' folders.** From, then to:
+- `READ` and `NEEDS_TIME` in `systems/subjects.ts`, and J58's `subjectLines` call: `arts/<id>/subjects.ts` (`read`, `needsTime`, `also`). Helpers: `systems/subjectRead.ts`. The patterns for points the arts share (`THEMES`) stay in `subjects.ts`.
+- `summaryOf` in `systems/together.ts`, and J58's year theme line: `arts/<id>/together.ts`. `Context` and `TogetherOptions`: `systems/context.ts`. The notes on where a culture's arts meet stay in `together.ts` (`NOTES`); a new culture's come from `togetherNotes`.
+- The eight functions and `PERIOD_ARTS` in `lifeperiods/lifePeriods.ts`, and `art` in its words files: `arts/<id>/lifePeriods.ts` and `ORDER.lifePeriods`. Shared sums and types: `lifeperiods/scale.ts` and `types.ts`.
+- `artName` and `method` in `match/words*.ts`, and `method` in `match/plainView*.ts`: `arts/<id>/matchNames.ts`, reached as `match.names`. Vedic and Western have separate `work` and `kin` texts (`comparedFor` in `match/names.ts`).
+- `ART_PLAIN`, `ART_METHOD` and `ART_METHOD_TH` in `pages/gooddays/artWords.ts`: `arts/<id>/goodDaysMethod.ts`.
+- `MS_PER_DAY` in `export/worker/client.ts`: `exportSize.msPerDay` in each art's `index.ts`.
+
+The first three groups are read through `src/arts/answers.ts` (`ART_ANSWERS`), so Home and the export worker don't download them. The rest are in the registry.
+
+**Peoples and regions.** `src/systems/regions.ts` lists every people (`OriginId`), its region, its names and `withCultures`. A new people is one line. No page shows the region names yet.
+
+**Saved choices.** `family:…` and `group:…` are no longer written. `readLens` turns an old one into its cultures by the fixed table `OLD_FAMILIES`. `wholeFamily` tells when a mix is exactly a family, so its pages keep the family's name. A new culture gets a family of its own and never joins one of the three; a test holds this. An art added to a culture the app already has would join everyone who chose that whole culture, so decide what to do about that before adding one.
+
+**`all` and `world`.** `all` means `FIRST_NINE`, for good. `world` means every art. Use `isWide(lens)`, never `lens === 'all'`. The Everything button saves `EVERYTHING`, which stays `all` until a tenth art exists and is `world` after that. The golden tests read `firstNine(…)`, so their files must not change when an art joins. Functions that take arts fall back to the first nine when none are given.
+
+**Arts that load on their own.** The first nine load as before. For a later art, add one line in `src/arts/lateArts.ts` (its code) and one in `lateParts.ts` (its view, its calendar and its `answers`). `ArtsReady` (`src/shared/arts/`) wraps the page inside the Suspense in `App.tsx`, so the usual loading cow shows until the files are here. About the arts waits for every art. `ARTS[id]` throws for an art read too early. If the files can't be fetched, a card says so, the art is left out of `useLens()` for that visit, and "Try again" fetches them again. Cache by `lens.arts`, not `lens.lens`, because the arts can change while the choice doesn't.
+
+**Export worker and reminders.** The worker is now built as modules (`worker.format: 'es'`), so a later art is a file of its own there. It loads the ticked arts before it answers `ready`. If it can't, it answers `unable` and the page does the work. Reminders load `arts` and `goodDayArts` the same way.
+
+**Android and offline.** `version.json` lists every built file, so the Android app downloads later arts by itself: the code twice (page and worker) and the parts once. On the web, `sw.js` keeps a late art's files once they have been fetched. `sw.js` did not change. An offline first visit still can't open a page never opened before.
+
+**Changes to earlier HANDOVER text:** "What to see" lists `family:east` as a saved choice, which is no longer written. "Readings by subject" and "Read together" name `subjects.ts` and `together.ts` for what each art says, which is now in the art's folder.
+
+**Tests.** `src/arts/pretend.test.tsx` has a tenth art with only a reading, and checks that people on Everything never see it. `src/arts/late.test.tsx` covers loading.

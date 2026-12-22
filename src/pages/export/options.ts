@@ -3,7 +3,8 @@
 import type { PersonResult } from '../../people/usePerson.ts'
 import type { NameEntry } from '../../arts/personData.ts'
 import type { ExportPerson, PlaceChoice } from '../../export/calendar/context.ts'
-import { DEFAULT_INCLUDE, EXPORT_ARTS, type Include } from '../../export/calendar/document.ts'
+import { ORDER } from '../../arts/base.ts'
+import { DEFAULT_INCLUDE, type Include } from '../../export/calendar/document.ts'
 import { PRESETS, presetRange, type PresetId } from '../../export/calendar/range.ts'
 import { isoOf, todayYmd } from '../../core/time/index.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
@@ -20,7 +21,7 @@ export const PRESET_TH: Record<PresetId, string> = {
   next12m: '12 เดือนข้างหน้า',
 }
 
-export const ALL_ARTS = EXPORT_ARTS.map((a) => a.id)
+export const ALL_ARTS = [...ORDER.export] as ArtId[]
 /** Above this an export may be too long to paste into one chat. */
 export const BIG = 300_000
 

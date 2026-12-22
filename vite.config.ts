@@ -113,6 +113,8 @@ export default defineConfig(({ mode }) => {
     base: './',
     define: { __BUILD__: JSON.stringify(stamp) },
     plugins: [react(), versionFile(stamp), ...(next ? [testVersionNames()] : [])],
+    // Workers are modules (they are started as such), so an art that loads on its own is a file of its own there too.
+    worker: { format: 'es' },
     css: { postcss: { plugins: [phoneFixRules()] } },
     // Several Thai and golden tests read hundreds of charts. On the 4-core CI runner they take
     // about 5 s, right at Vitest's default limit, so they failed by chance. 30 s gives room.

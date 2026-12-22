@@ -10,16 +10,16 @@ Po moved the work from Claude Duet to Claude Code. This part is the one place to
 
 > Read "Start here" at the top of ROADMAP.md, then HANDOVER.md, and carry on with the first open job.
 
-**Live now** at https://popo54321.github.io/Destiny-Atlas/: everything up to J46 (the newcomer read, #190), J47 (its design fixes, #192), J48 (all the Thai rewritten, #183), J49 and J53 (the year setting, #186). Today's additions: any mix of traditions (#174), the jobs from the masters' audit (J22 to J45, #171 to #177), reminders, pictures to share and the lucky wallpaper (#177), lucky names taken out (#177), and the bug hunt's fixes (#178, #179, #181). Android version 2.1.0 is out; a phone with an older version has to install it by hand once.
+**Live now** at https://popo54321.github.io/Destiny-Atlas/: everything up to J46 (the newcomer read, #190), J47 (its design fixes, #192), J48 (all the Thai rewritten, #183), J49 and J53 (the year setting, #186). Today's additions: any mix of traditions (#174), the jobs from the masters' audit (J22 to J45, #171 to #177), reminders, pictures to share and the lucky wallpaper (#177), lucky names taken out (#177), and the bug hunt's fixes (#178, #179, #181). The first batch of the research jobs is in too: J67, J68, J71, J72, J74, J76 and J96 (#199), J58 and J66 (#200), and J97 (#201). Android version 2.1.0 is out; a phone with an older version has to install it by hand once.
 
-**What is left, in this order.** One at a time, each merged before the next:
+**What is left, in this order.** Jobs that don't touch the same art can run side by side, one agent each:
 
 | Order | Job | State | Branch | Read first |
 |---|---|---|---|---|
-| 1 | Put right what is wrong today: J67, J68 to J74 | J67, J68, J71, J72 and J74 can start now | none | the job's links on the board |
-| 2 | What people see every day: J75, J76, J66, J57, J77 | J76 and J66 can start now | none | `docs/world-2026/core/thai-users.md` |
-| 3 | The five arts Thai people use most, made deeper: J78 to J95, and J96 | J96 can start now | none | `docs/world-2026/core/README.md` |
-| 4 | The rest of the world: J58, J97 to J99, J63, J62, J59 to J61, then J100 to J109 | J58 and J97 can start now | none | `docs/world-expansion.md`, `docs/world-2026/arts/app-fit.md` |
+| 1 | Put right what is wrong today: J69, J70, J73 | All three can start now | none | the job's links on the board |
+| 2 | What people see every day: J75, J57, J77 | J57 can start now | none | `docs/world-2026/core/thai-users.md` |
+| 3 | The five arts Thai people use most, made deeper: J78 to J95 | J90 to J94 can start now, but only one job at a time in each art | none | `docs/world-2026/core/README.md` |
+| 4 | The rest of the world: J98, J99, J63, J62, J59 to J61, then J100 to J109 | J98 and J99 can start now | none | `docs/world-expansion.md`, `docs/world-2026/arts/app-fit.md` |
 
 **Po's decisions on 22 December 2026, in Po's words:**
 
@@ -27,6 +27,11 @@ Po moved the work from Claude Duet to Claude Code. This part is the one place to
 - Names: "remove ชื่อมงคล, We will keep only number. I think name is too subjective and personal." Name numbers inside the numerology reading, and the "Naming a baby" and "Changing your name" choices in Good days, were left in. Po has not been asked about those.
 - Thai: English words are written in Thai letters, and no slang at all, not even old slang. The rules are in `docs/thai-style.md`.
 - Expansion: "after all current work of Holy moo is done, it is time to expand to the rest of the world". Arts where something is drawn or cast stay out: "Keep them out".
+
+**For Po to decide, from the first batch:**
+
+- Google plans to check the maker of every Android app in 2027, also those installed from a website. Holy Moo's APK then needs a registered developer (US$25 once, with ID), or people can't install or update it the normal way. No date was found. See `docs/phone-widget.md` (J96).
+- Births in mainland China from 1940 to 1949: the app takes summer time off as Shanghai kept it, but other towns may not have moved their clocks. Should Birth details ask? It would be one more question on the form (J68).
 
 **Never checked:** nobody has opened the app on a real phone since these changes. That goes for the reminders, the pictures to share, the wallpaper, installing the Android update, the compass, and how the new Thai fits. The list to go through is at the end of `docs/last-check.md`.
 
@@ -137,9 +142,9 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J95 | Indian extras: special days, charts for home, children, parents and study, and how it differs from ดวงไทย ([core/vedic.md](docs/world-2026/core/vedic.md)) | `main` | J94 | Waiting for J94 |
 | J96 | Being found and coming back: a Thai description for search, a one-question text for AI, and what a phone widget would take. Joining an app store is Po's decision ([core/thai-users.md](docs/world-2026/core/thai-users.md)) | `main` | Nothing | Done (#199) |
 | J58 | The year lord, day and night births and the Lot of Spirit, in Western astrology ([yearlord/fit.md](docs/world-2026/arts/yearlord/fit.md)) | `main` | Nothing | Done (#200) |
-| J97 | Groundwork for new arts, with no change to anyone's answers: optional functions, lists moved into each art, regions, today's nine kept apart, each new art loading on its own (A1 to A5) ([arts/app-fit.md](docs/world-2026/arts/app-fit.md)) | `main` | Nothing | Taken, 22 December 2026 |
-| J98 | The Short readings page (คำทำนายสั้น ๆ), with the three small arts the app has (A6) ([arts/app-fit.md](docs/world-2026/arts/app-fit.md)) | `main` | J97 | Waiting for J97 |
-| J99 | "What to see" by region, the card that offers a new art, and the sections reading one list of peoples (A7, A8, W1 to W3) ([arts/app-fit.md](docs/world-2026/arts/app-fit.md), [sections/fit.md](docs/world-2026/sections/fit.md)) | `main` | J97, J67 | Waiting for J97 |
+| J97 | Groundwork for new arts, with no change to anyone's answers: optional functions, lists moved into each art, regions, today's nine kept apart, each new art loading on its own (A1 to A5) ([arts/app-fit.md](docs/world-2026/arts/app-fit.md)) | `main` | Nothing | Done (#201) |
+| J98 | The Short readings page (คำทำนายสั้น ๆ), with the three small arts the app has (A6) ([arts/app-fit.md](docs/world-2026/arts/app-fit.md)) | `main` | J97 | Open |
+| J99 | "What to see" by region, the card that offers a new art, and the sections reading one list of peoples (A7, A8, W1 to W3) ([arts/app-fit.md](docs/world-2026/arts/app-fit.md), [sections/fit.md](docs/world-2026/sections/fit.md)) | `main` | J97, J67 | Open |
 | J63 | The larger Maya day count ([maya/fit.md](docs/world-2026/arts/maya/fit.md)) | `main` | J98 | Waiting for J98 |
 | J62 | The medieval European moon book, with the Lithuanian moon, Hesiod and the unlucky dates. No mention of the church ([moonbook/fit.md](docs/world-2026/arts/moonbook/fit.md)) | `main` | J98 | Waiting for J98 |
 | J59 | Burmese Mahabote, a full art ([mahabote/fit.md](docs/world-2026/arts/mahabote/fit.md)) | `main` | J99 | Waiting for J99 |
@@ -176,7 +181,7 @@ Status is one of: **Open** (anyone can take it), **Taken, <date>** (a chat is wo
    > **Done:** J<n>, <what it did in one line> (#<pull request>).
    > **Can start now:** the Open jobs, by number and name.
    > **Still waiting:** each Waiting job and what it waits for.
-   > **Left:** <how many> of 56 jobs not done.
+   > **Left:** <how many> jobs not done.
 
 Several chats can work at once. Two section jobs can both touch `src/sections/registry.ts`, `src/sections/planned/index.tsx` and the home page, so merge `main` into your branch just before you merge.
 
@@ -398,7 +403,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 22 December 2026, J68 (#199): the birth-time version of J56 was checked against the research. Korean Saju now counts the birth hour the Korean way (a flat half hour off the clock in Korea, the longitude elsewhere), as Po agreed. Summer time is also taken off when only a time zone is known. A birth before 06:00 gets the lunar day, year animal and จ.ศ. of the day before on the Thai chart. Birth details asks whether a พ.ศ. year before 2484 with a month from January to March comes from an old certificate. Some people's Korean or Thai results change; saved birth details do not.
 - 22 December 2026, J58 (#200): **The year lord, day and night births and the Lot of Spirit** (J58): with a birth time and place, Western astrology now says what each birthday year is about, what helps a person most easily and where an easy pace pays off, on Year ahead, Print my year, Readings, by subject, the main results card and Export. Nothing is counted in any mark or score, and without a birth time or place nothing is shown.
 - 22 December 2026, J66 (#200): five more Thai rules. Home, Today and Good days say when to leave the house (ยามอุบากอง). Compatibility tells a couple what the old books say of their two birth years, in words only. The Songkran page and Your birthday name the Songkran lady, ready for April 2027. Today has the elephant rhyme for the day of the moon. People who choose Isan in Settings have its two weekdays counted (วันจม, วันฟู). J57 can now add the north to the same setting. Nobody's grades, scores or good hours change unless they choose Isan.
-- Left: J57 to J109, in the order of the board.
+- 22 December 2026, J97 (#201): Groundwork for the new arts (J97), with no change to anyone's answers. An art can now leave out Good days, Compatibility, Export, a calendar or the year, and the page says so. What each art says on the shared pages sits in its own folder, saved families are read as their cultures, "Everything" keeps meaning today's nine, and a later art loads only for people who choose it. J98 can start now, and J99 too (it also waited for J67).
+- Left after the first batch: 41 jobs, in the order of the board.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.
