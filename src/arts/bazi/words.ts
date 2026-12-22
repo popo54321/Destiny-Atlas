@@ -16,11 +16,13 @@ import {
 } from './plain.ts'
 import { andList as list } from '../../core/text/index.ts'
 import { TH } from './words.th.ts'
-import type { SeasonState, BaziWords } from './words.types.ts'
+import type { SeasonState, BaziWords, YearTurn } from './words.types.ts'
 
 export type { StrengthFacts, PatternFacts, RelFacts, FlowNoteFacts, BaziWords } from './words.types.ts'
 
 const semi = (xs: string[]) => xs.join('; ')
+/** The solar year turns in early February, so January names the day the running year ends. */
+const turn = (t?: YearTurn) => (t ? ` (${t.kind} ${t.day} February)` : '')
 const firstItems = (s: string, n: number) => list(s.split(/, | and /).slice(0, n))
 const elx = (e: Element) => `${e} (${ELEMENT_PLAIN[e].means})`
 const god = (g: TenGod) => `${TEN_GOD_EN[g]} (${g})`
@@ -74,6 +76,7 @@ export const EN: BaziWords = {
     else if (c.kind === 'companion') out.push(`Companions (${c.dmEl}) are the main source of strength, so ${c.influence} (Influence) to discipline them comes first, then ${c.output} and ${c.wealth}.`)
     else if (c.kind === 'wealthDrain') out.push(`Wealth (${c.wealth}) is the heaviest drain, so Companions (${c.dmEl}) to share the load come first, then ${c.resource}.`)
     else out.push(`${c.drain} is the heaviest drain, so Resource (${c.resource}) to support the Day Master comes first, then ${c.dmEl}.`)
+    out.push(`The old climate table 窮通寶鑑, which looks at heat and cold, names ${list(f.climate.map((x) => `${x.stem} (${x.element})`))}${f.climate.length > 1 ? ', in that order,' : ''} for this birth month. This app lets strength choose the order and gives the table as a second view.`)
     if (f.extreme) out.push('At this extreme some schools read a Follow (從格) chart, which reverses the favourable elements. Treat the list as a first guide.')
     return out
   },
@@ -263,8 +266,8 @@ export const EN: BaziWords = {
   years: {
     title: 'The years ahead',
     plainTitle: 'The next three years',
-    label: (y) => `${y}, the year`,
-    plain: (o) => `${o.y} looks like ${VERDICT_PLAIN[o.verdict].year}. Expect ${o.themes}. ${o.tip}`,
+    label: (y, t) => `${y}${turn(t)}, the year`,
+    plain: (o) => `${o.y}${turn(o.turns)} looks like ${VERDICT_PLAIN[o.verdict].year}. Expect ${o.themes}. ${o.tip}`,
   },
   advice: {
     title: 'Practical advice',

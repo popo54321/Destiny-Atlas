@@ -183,7 +183,14 @@ export const EN: WesternWords = {
     plainProg: (s) => `Right now your inner focus is on being ${kw(s)}. This mood shifts every two to three years.`,
     plainTransit: (a) => `${PLAIN_FORCE[a.a] ?? capFirst(PLAIN_POINT[a.a as Key])} ${PLAIN_TRANSIT_VERB[a.name]} ${your(a.b)}, ${a.applying ? 'and it is building' : 'though it is fading'}.`,
     plainNoTransit: 'No big outside pressures are at work right now, so this is a steady time to build.',
-    plainAges: (ages) => `Big turning points of growing up and taking on responsibility fall around age${ages.length > 1 ? 's' : ''} ${list(ages.map(String))}.`,
+    plainAges: (ages, past) => {
+      const at = (xs: number[]) => `age${xs.length > 1 ? 's' : ''} ${list(xs.map(String))}`
+      const what = 'turning point of growing up and taking on responsibility'
+      if (!past) return `Big ${what.replace('point', 'points')} fall around ${at(ages)}.`
+      if (past === ages.length) return `Your big ${what.replace('point', 'points')}, around ${at(ages)}, are behind you.`
+      return `Your first big ${what}, around ${at(ages.slice(0, past))}, is behind you. The next comes around ${at(ages.slice(past))}.`
+    },
+    saturnPasses: 'Months close together belong to one return: Saturn passes the place, turns back over it, then passes it again.',
   },
 
   months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],

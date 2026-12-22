@@ -1,7 +1,9 @@
 // Rule-based Bazi reading built from a computed chart. No network, no AI.
 // The rules live here; every word comes from a word set in words.ts.
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import { BRANCH_INFO, CONTROLS, ELEMENTS, ELEMENT_CN, GENERATES, STEM_INFO, tenGod, type Element, type TenGod } from '../../core/ganzhi/index.ts'
+import { BRANCH_INFO, CONTROLS, ELEMENTS, ELEMENT_CN, GENERATES, STEM_INFO, tenGod, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { solarYearMonth } from '../../core/luoshu/index.ts'
+import { johuStems } from './climate.ts'
 import { type StrengthResult } from './strength.ts'
 import type { ChartAnalysis } from './analysis.ts'
 import type { PillarKey, SimplePillar } from './pillars.ts'
@@ -36,8 +38,16 @@ export function relFacts(r: { type?: string; zh: string; detail: string; with?: 
 const generatorOf = (e: Element) => ELEMENTS.find((x) => GENERATES[x] === e)!
 const controllerOf = (e: Element) => ELEMENTS.find((x) => CONTROLS[x] === e)!
 
+/** The day in February when 立春 falls (China time), which starts the solar year. */
+function lichunDay(year: number): number {
+  let day = 3
+  while (day < 6 && solarYearMonth(Date.UTC(year, 1, day, 15, 59)).year < year) day++
+  return day
+}
+
 /** The facts behind the strength call, read back from the analysis's result. */
-export function strengthFacts(s: StrengthResult, dmEl: Element): StrengthFacts {
+export function strengthFacts(s: StrengthResult, dm: Stem): StrengthFacts {
+  const dmEl = STEM_INFO[dm].element
   const strongSide = s.label === 'Strong' || s.label === 'Very strong'
   const resource = generatorOf(dmEl)
   const output = GENERATES[dmEl]
@@ -56,6 +66,7 @@ export function strengthFacts(s: StrengthResult, dmEl: Element): StrengthFacts {
     seasonEl: s.season.element,
     state: s.season.state,
     supports: s.season.supports,
+    climate: johuStems(dm, s.season.branch).map((stem) => ({ stem, element: STEM_INFO[stem].element })),
     close: s.supportPercent > 45 && s.supportPercent < 55,
     why,
     extreme: s.label === 'Very strong' || s.label === 'Very weak',
@@ -153,7 +164,7 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
     native: '旺衰 · 用神',
     paragraphs: [
       w.balance.p1({ label: s.label, pct: s.supportPercent, branch: s.season.branch, element: w.element[dm.element], state: s.season.state }),
-      ...w.reasoning(strengthFacts(s, dm.element)),
+      ...w.reasoning(strengthFacts(s, dm.stem)),
       w.balance.useful(s.favourable.map(elCn), s.unfavourable.map(elCn)),
       w.balance.mix({ mix: a.elements.map((e) => ({ e: e.key, pct: e.percent })), excess, missing }),
     ],
@@ -355,17 +366,24 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   })
 
   // 12. Years ahead
-  const yrs = [year, year + 1, year + 2].map((y) => ({ y, ...yearGanZhi(y) }))
+  // The year turns at 立春, so in January the year still running comes first, with the day it ends.
+  const running = solarYearMonth(today.getTime()).year
+  const turnDay = running < year ? lichunDay(year) : 0
+  const yrs = [running, running + 1, running + 2].map((y, i) => ({
+    y,
+    turns: turnDay && i < 2 ? ({ kind: i ? 'from' : 'until', day: turnDay } as const) : undefined,
+    ...yearGanZhi(y),
+  }))
   sections.push({
     id: 'years',
     title: w.years.title,
     native: '流年',
-    paragraphs: yrs.map((x) => flowLine(w, w.years.label(x.y), assessPillar(x.stem, x.branch, simple, s), female)),
+    paragraphs: yrs.map((x) => flowLine(w, w.years.label(x.y, x.turns), assessPillar(x.stem, x.branch, simple, s), female)),
     plainTitle: w.years.plainTitle,
     plain: yrs.map((x) => {
       const f = assessPillar(x.stem, x.branch, simple, s)
       const t = plainThemes(w, f, female)
-      return w.years.plain({ y: x.y, verdict: f.verdict, themes: t.themes, tip: t.tip })
+      return w.years.plain({ y: x.y, turns: x.turns, verdict: f.verdict, themes: t.themes, tip: t.tip })
     }),
   })
 

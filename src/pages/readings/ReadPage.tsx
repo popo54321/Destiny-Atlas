@@ -5,6 +5,7 @@
 import { useMemo, useState } from 'react'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
+import SubjectView from './SubjectView.tsx'
 import SystemsPage from './SystemsPage.tsx'
 import FamilyPage from './FamilyPage.tsx'
 import GroupPage from './GroupPage.tsx'
@@ -30,6 +31,7 @@ import '../../chart/chart.css'
 import '../../people/people.css'
 import './readings.css'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
+import { SUBJECT_WORDS } from '../../systems/subjectWords.ts'
 
 export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   const result = usePersonChart()
@@ -66,6 +68,9 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
 
   // The arts on the page: lucky colours, the element guide and life periods follow them too (ROADMAP J22).
   const arts = pageArts(lens, family, shownCulture)
+  // The same arts read one by one, or subject by subject: love, work, money, health, family (ROADMAP J37).
+  const [bySubject, setBySubject] = useState(false)
+  const how = pick(SUBJECT_WORDS, lang).page
 
   const who = (
     <>
@@ -131,7 +136,30 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
         </div>
       )}
 
-      {result.chart && wide && family === null && (
+      {result.chart && (
+        <div className="read-how" role="group" aria-label={how.how}>
+          {[false, true].map((v) => (
+            <button key={String(v)} type="button" className={`person-chip${v === bySubject ? ' active' : ''}`} aria-pressed={v === bySubject} onClick={() => setBySubject(v)}>
+              {v ? how.bySubject : how.byArt}
+            </button>
+          ))}
+        </div>
+      )}
+      {result.chart && bySubject && (
+        <SubjectView
+          chart={result.chart}
+          person={result.view?.views ?? null}
+          arts={arts}
+          name={name}
+          personId={person.id}
+          onArts={() => {
+            setBySubject(false)
+            window.scrollTo?.({ top: 0 })
+          }}
+        />
+      )}
+
+      {result.chart && !bySubject && wide && family === null && (
         <>
           {FAMILIES.map((f) => (
             <FamilyPage key={f.id} family={f} group={f.groups[0]} only="all" chart={result.chart!} name={name} personId={person.id} />
@@ -151,12 +179,12 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
           </Fold>
         </>
       )}
-      {result.chart && wide && family && choice.group && (
+      {result.chart && !bySubject && wide && family && choice.group && (
         <FamilyPage key={family.id} family={family} group={choice.group} only={shownCulture} chart={result.chart} name={name} personId={person.id} focus={choice.focus} onFocused={clearFocus} />
       )}
-      {result.chart && !wide && <LensReadings lens={lens.lens} arts={lens.arts} culture={shownCulture} chart={result.chart} name={name} personId={person.id} />}
+      {result.chart && !bySubject && !wide && <LensReadings lens={lens.lens} arts={lens.arts} culture={shownCulture} chart={result.chart} name={name} personId={person.id} />}
 
-      {result.chart && (
+      {result.chart && !bySubject && (
         <section className="read-more" aria-label={w.moreAboutYou}>
           <h3>{w.moreAboutYou}</h3>
           <Fold title={w.luckyTitle} className="read-lucky">

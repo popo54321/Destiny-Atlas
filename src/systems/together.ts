@@ -83,7 +83,7 @@ export const ELEMENT_PALACES: Record<Element, Palace[]> = {
 }
 
 /** Everything an art's summary might need, built once and only when asked for. */
-class Context {
+export class Context {
   private cache = new Map<string, unknown>()
   readonly base: ChartResult
   readonly today: Date

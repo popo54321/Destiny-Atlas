@@ -17,6 +17,12 @@ type StrengthCase =
   | { kind: 'wealthDrain'; wealth: Element; dmEl: Element; resource: Element }
   | { kind: 'drain'; drain: Element; resource: Element; dmEl: Element }
 
+/** Where a year stands against the 立春 now coming: running until it, or starting on it (a day in February). */
+export interface YearTurn {
+  kind: 'until' | 'from'
+  day: number
+}
+
 export interface StrengthFacts {
   supportPercent: number
   branch: Branch
@@ -25,6 +31,8 @@ export interface StrengthFacts {
   supports: boolean
   /** The score is near even, so the season decided. */
   close: boolean
+  /** The stems the climate table 窮通寶鑑 names for the day stem and birth month, in order. */
+  climate: { stem: Stem; element: Element }[]
   why: StrengthCase
   /** Very strong or very weak: some schools read a Follow chart. */
   extreme: boolean
@@ -229,8 +237,9 @@ export interface BaziWords {
   years: {
     title: string
     plainTitle: string
-    label: (y: number) => string
-    plain: (o: { y: number; verdict: Verdict; themes: string; tip: string }) => string
+    /** `turns` is given in January, before the solar year turns: the day the running year ends and the next begins. */
+    label: (y: number, turns?: YearTurn) => string
+    plain: (o: { y: number; turns?: YearTurn; verdict: Verdict; themes: string; tip: string }) => string
   }
   advice: {
     title: string

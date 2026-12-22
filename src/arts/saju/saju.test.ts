@@ -4,7 +4,8 @@ import { computeChart, lifeStage } from '../../chart/engine/chart.ts'
 import { STEMS } from '../../core/ganzhi/index.ts'
 import { dayPillar, koreanMonth, lunarDate, solarOfLunar } from './almanac.ts'
 import { JIJANGGAN } from './korean.ts'
-import { johuStems, sajuChart } from './chart.ts'
+import { johuStems } from '../bazi/climate.ts'
+import { sajuChart } from './chart.ts'
 import { seun } from './daeun.ts'
 import { samjaeBranches, shinsal12, SHINSAL12 } from './sinsal.ts'
 import { nextSamjae, sajuReading, sajuText, yearWhy } from './reading.ts'
@@ -201,5 +202,29 @@ describe('what the year text and the calendar say', () => {
     expect(h(2026, 7, 17)).toContain('제헌절:true')
     expect(h(2025, 7, 17)).toContain('제헌절:false')
     expect(h(2007, 7, 17)).toContain('제헌절:true')
+  })
+})
+
+describe('the balance of good and hard years (audit E2)', () => {
+  it('calls about as many years easy as demanding', () => {
+    const years: Record<string, number> = { favourable: 0, mixed: 0, challenging: 0 }
+    const stretches: Record<string, number> = { favourable: 0, mixed: 0, challenging: 0 }
+    for (let k = 0; k < 120; k++) {
+      const t = new Date(Date.UTC(1960, 0, 1) + k * 148.7 * 86400000)
+      const c = sajuChart(computeChart({ ...po.input, date: { year: t.getUTCFullYear(), month: t.getUTCMonth() + 1, day: t.getUTCDate() }, time: { hour: (k * 7) % 24, minute: 10 }, gender: k % 2 ? 'male' : 'female' }))
+      for (const y of seun(c, 2026, 12)) years[y.verdict]++
+      for (const d of c.daeun.pillars) stretches[d.verdict]++
+    }
+    for (const n of [years, stretches]) {
+      const all = n.favourable + n.mixed + n.challenging
+      expect(Math.abs(n.favourable - n.challenging) / all).toBeLessThan(0.12)
+    }
+  })
+
+  it('gives the money advice once', () => {
+    // Companions are this chart's largest group, whose money line was also the second sentence.
+    const c = sajuChart(computeChart({ ...po.input, date: { year: 2000, month: 2, day: 29 }, time: null, timeZone: 'Asia/Tokyo', longitude: 139.7, latitude: 35.7, gender: 'female' }))
+    const m = sajuReading(c, new Date('2026-12-22T05:00:00Z')).sections.find((s) => s.id === 'money')!
+    expect(new Set(m.plain).size).toBe(m.plain!.length)
   })
 })
