@@ -16,10 +16,10 @@ export function WhatHappened({ choices }: { choices: readonly DreamChoice[] }) {
   const on = choices.find((c) => c.id === id)
   return (
     <Part title={w.happened}>
-      <p className="small muted">{w.happenedHint}</p>
+      <p className="small muted" data-no-ask>{w.happenedHint}</p>
       <div className="dream-choices" role="group" aria-label={w.happened}>
         {choices.map((c) => (
-          <button key={c.id} type="button" className={`person-chip${c.id === id ? ' active' : ''}`} aria-pressed={c.id === id} onClick={() => setId(c.id === id ? null : c.id)}>
+          <button key={c.id} type="button" className={`person-chip${c.id === id ? ' active' : ''}`} aria-pressed={c.id === id} data-ask-keep={c.id === id ? '' : undefined} onClick={() => setId(c.id === id ? null : c.id)}>
             {pick(c.label, lang)}
           </button>
         ))}

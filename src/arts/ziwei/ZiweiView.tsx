@@ -2,7 +2,7 @@ import { shortDate } from '../../i18n/dates.ts'
 import { useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { BRANCHES } from '../../core/ganzhi/index.ts'
-import ChartHead from '../../reading/ChartHead.tsx'
+import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import Board from './Board.tsx'
@@ -15,6 +15,7 @@ import { ZIWEI_WORDS } from './words.ts'
 import { brightWord, starFull, starPlain, stagePlain, ZIWEI_VIEW } from './plainView.ts'
 import './ziwei.css'
 import { ZIWEI_VIEW_WORDS as W } from './viewWords.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 export default function ZiweiView({ chart: base, name }: { chart: ChartResult; name?: string }) {
   const chart = useMemo(() => ziweiChart(base), [base])
@@ -88,65 +89,67 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
   return (
     <>
       <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
-      <ChartHead system="ziwei" />
-      <section className="card zw-chart">
-        <h2>
-          {v.title} <span className="small muted">紫微斗數</span>
-        </h2>
-        <p className="small muted">
-          {v.intro} {!v.key && <span className="zw-cn">{v.introTerms}</span>}
-        </p>
-        {v.key && (
+      <ChartPart system="ziwei">
+        <section className="card zw-chart">
+          <h2>
+            {v.title} <span className="small muted">紫微斗數</span>
+          </h2>
+          <p className="small muted">
+            {v.intro} {!v.key && <span className="zw-cn">{v.introTerms}</span>}
+          </p>
+          {v.key && (
+            <details className="tech">
+              <summary>วิธีอ่านสีและเครื่องหมาย</summary>
+              <p className="small muted">
+                {v.key} <span className="zw-cn">{v.introTerms}</span>
+              </p>
+            </details>
+          )}
+          <Board chart={chart} marks={{ decade: per.decade?.pos, year: per.year, minor: per.minor }} selected={sel} onSelect={(p) => setSel(p === sel ? undefined : p)} centre={centre} />
+          {selP && (
+            <div className="zw-detail" data-ask>
+              <h3>
+                {w.plainArea[selP.name].short} <span className="zw-cn">{selP.name}</span>
+              </h3>
+              <p>{palaceParagraph(chart, selP, w)}</p>
+              <ul className="small">
+                {selP.stars.map((s) => (
+                  <li key={s.name}>
+                    <b>{starPlain(s.name, w, v, lang)}</b> <span className="zw-cn">{s.name}</span>
+                    {': '}
+                    {s.kind === 'main' ? w.mainStar[s.name as MainStar].gloss : s.kind === 'minor' ? w.minor[s.name] : w.aux[s.name].text}
+                    {s.brightness && (
+                      <>
+                        {' · '}
+                        {brightWord(s, v)} <span className="zw-cn">{s.brightness}</span>
+                      </>
+                    )}
+                    {s.hua && (
+                      <>
+                        {' · '}
+                        {v.hua[s.hua]} <span className="zw-cn">化{s.hua}</span>
+                      </>
+                    )}
+                  </li>
+                ))}
+                {selP.changsheng && (
+                  <li>
+                    {v.cycle}: {stagePlain(selP.changsheng, lang)}{' '}
+                    <span className="zw-cn">
+                      長生 {selP.changsheng} · 博士 {selP.boshi}
+                    </span>
+                  </li>
+                )}
+              </ul>
+              <AskAi title={w.plainArea[selP.name].short} />
+            </div>
+          )}
           <details className="tech">
-            <summary>วิธีอ่านสีและเครื่องหมาย</summary>
-            <p className="small muted">
-              {v.key} <span className="zw-cn">{v.introTerms}</span>
-            </p>
+            <summary>{v.details}</summary>
+            <p className="small muted">{w.schoolNote}</p>
           </details>
-        )}
-        <Board chart={chart} marks={{ decade: per.decade?.pos, year: per.year, minor: per.minor }} selected={sel} onSelect={(p) => setSel(p === sel ? undefined : p)} centre={centre} />
-        {selP && (
-          <div className="zw-detail">
-            <h3>
-              {w.plainArea[selP.name].short} <span className="zw-cn">{selP.name}</span>
-            </h3>
-            <p>{palaceParagraph(chart, selP, w)}</p>
-            <ul className="small">
-              {selP.stars.map((s) => (
-                <li key={s.name}>
-                  <b>{starPlain(s.name, w, v, lang)}</b> <span className="zw-cn">{s.name}</span>
-                  {': '}
-                  {s.kind === 'main' ? w.mainStar[s.name as MainStar].gloss : s.kind === 'minor' ? w.minor[s.name] : w.aux[s.name].text}
-                  {s.brightness && (
-                    <>
-                      {' · '}
-                      {brightWord(s, v)} <span className="zw-cn">{s.brightness}</span>
-                    </>
-                  )}
-                  {s.hua && (
-                    <>
-                      {' · '}
-                      {v.hua[s.hua]} <span className="zw-cn">化{s.hua}</span>
-                    </>
-                  )}
-                </li>
-              ))}
-              {selP.changsheng && (
-                <li>
-                  {v.cycle}: {stagePlain(selP.changsheng, lang)}{' '}
-                  <span className="zw-cn">
-                    長生 {selP.changsheng} · 博士 {selP.boshi}
-                  </span>
-                </li>
-              )}
-            </ul>
-          </div>
-        )}
-        <details className="tech">
-          <summary>{v.details}</summary>
-          <p className="small muted">{w.schoolNote}</p>
-        </details>
-      </section>
+        </section>
+      </ChartPart>
       <CopyText text={ziweiText(chart, name, today)} />
     </>
   )

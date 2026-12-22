@@ -5,7 +5,7 @@ import type { PlainNumerologyView, TileKey } from './plainView.ts'
 /** A number tile: the plain title first, the number and what it is about, then the numerologists' name in small grey type. */
 export default function Tile({ k, r, sub, w, pv }: { k: TileKey; r: Reduced; sub: string; w: NumerologyWords; pv: PlainNumerologyView }) {
   return (
-    <div className={`nu-tile${r.master ? ' master' : ''}`}>
+    <div className={`nu-tile${r.master ? ' master' : ''}`} data-ask-as="line">
       <span className="nu-tile-title">{pv.tile[k][0]}</span>
       <span className="nu-tile-num">{label(r)}</span>
       <span className="nu-tile-name">{w.bare(r.value)}</span>

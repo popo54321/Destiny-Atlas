@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import NumberInput from '../../shared/NumberInput.tsx'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { activePerson, usePeople } from '../../people/people.ts'
-import ChartHead from '../../reading/ChartHead.tsx'
+import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import { typedYear, yearIn } from '../../i18n/years.ts'
@@ -42,6 +42,7 @@ import { PLAIN_FS_VIEW, cellKind } from './plainView.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import './flyingstars.css'
 import { FLYINGSTARS_VIEW_WORDS as W } from './viewWords.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 const PERIODS = [1, 2, 3, 4, 5, 6, 7, 8, 9] as Star[]
 
@@ -71,60 +72,61 @@ export default function FlyingStarsView({ chart: base, name }: { chart: ChartRes
   return (
     <>
       <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
-      <ChartHead system="flyingstars" />
-      <section className="card fs-chart">
-        <h2>
-          {pick(W).fengShuiFlyingStars} <span className="cn small muted">玄空飛星</span>
-        </h2>
-        <p className="small">{PLAIN_FS_VIEW[lang].intro}</p>
-        <div className="fs-kua">
-          <KuaBody kua={kua} />
-        </div>
-      </section>
+      <ChartPart system="flyingstars">
+        <section className="card fs-chart" data-ask>
+          <h2>
+            {pick(W).fengShuiFlyingStars} <span className="cn small muted">玄空飛星</span>
+          </h2>
+          <p className="small">{PLAIN_FS_VIEW[lang].intro}</p>
+          <div className="fs-kua">
+            <KuaBody kua={kua} />
+          </div>
+          <AskAi title={pick(W).fengShuiFlyingStars} />
+        </section>
 
-      <section className="card fs-homes">
-        <h3>{pick(W).yourHomes}</h3>
-        <p className="small muted">{pick(W).saveThePlacesYou}</p>
-        <div className="fs-home-tabs">
-          {homes.map((h) => (
-            <button key={h.id} className={`person-chip${open?.id === h.id ? ' active' : ''}`} onClick={() => setOpenId(h.id)}>
-              {h.name}
+        <section className="card fs-homes">
+          <h3>{pick(W).yourHomes}</h3>
+          <p className="small muted">{pick(W).saveThePlacesYou}</p>
+          <div className="fs-home-tabs">
+            {homes.map((h) => (
+              <button key={h.id} className={`person-chip${open?.id === h.id ? ' active' : ''}`} onClick={() => setOpenId(h.id)}>
+                {h.name}
+              </button>
+            ))}
+            <button className="person-chip" onClick={() => setEditing({ id: newHomeId(), name: homes.length ? pick(W).office : pick(W).home, facing: 180, period: periodOfYear(solarYearMonth(today.getTime()).year) })}>
+              + {pick(W).addAHome}
             </button>
-          ))}
-          <button className="person-chip" onClick={() => setEditing({ id: newHomeId(), name: homes.length ? pick(W).office : pick(W).home, facing: 180, period: periodOfYear(solarYearMonth(today.getTime()).year) })}>
-            + {pick(W).addAHome}
-          </button>
-        </div>
-        {editing && (
-          <HomeForm
-            key={editing.id}
-            home={editing}
-            onCancel={() => setEditing(null)}
-            onSave={(h) => {
-              const exists = homes.some((x) => x.id === h.id)
-              setHomes(exists ? homes.map((x) => (x.id === h.id ? h : x)) : [...homes, h])
-              setOpenId(h.id)
-              setEditing(null)
-            }}
-          />
-        )}
-        {open && !editing && (
-          <HomeChart
-            key={open.id}
-            home={open}
-            kua={kua}
-            today={today}
-            onEdit={() => setEditing(open)}
-            onRooms={(rooms) => setHomes(homes.map((x) => (x.id === open.id ? { ...x, rooms } : x)))}
-            onDelete={() => {
-              if (!confirm(pick(W).removeConfirm(open.name))) return
-              setHomes(homes.filter((h) => h.id !== open.id))
-              setOpenId(null)
-            }}
-          />
-        )}
-      </section>
-
+          </div>
+          {editing && (
+            <HomeForm
+              key={editing.id}
+              home={editing}
+              onCancel={() => setEditing(null)}
+              onSave={(h) => {
+                const exists = homes.some((x) => x.id === h.id)
+                setHomes(exists ? homes.map((x) => (x.id === h.id ? h : x)) : [...homes, h])
+                setOpenId(h.id)
+                setEditing(null)
+              }}
+            />
+          )}
+          {open && !editing && (
+            <HomeChart
+              key={open.id}
+              home={open}
+              kua={kua}
+              today={today}
+              onEdit={() => setEditing(open)}
+              onRooms={(rooms) => setHomes(homes.map((x) => (x.id === open.id ? { ...x, rooms } : x)))}
+              onDelete={() => {
+                if (!confirm(pick(W).removeConfirm(open.name))) return
+                setHomes(homes.filter((h) => h.id !== open.id))
+                setOpenId(null)
+              }}
+            />
+          )}
+        </section>
+      </ChartPart>
       <CopyText text={text} />
     </>
   )
@@ -161,7 +163,7 @@ function KuaBody({ kua }: { kua: KuaProfile }) {
           {BAD_MANSIONS.map((m) => item(m, 'bad-text'))}
         </ul>
       </div>
-      <div className="fs-sgrid fs-kgrid" aria-label={pick(W).yourDirections}>
+      <div className="fs-sgrid fs-kgrid" data-no-ask aria-label={pick(W).yourDirections}>
         {ROWS.flat().map((p) => {
           const m = at(p)
           const good = m && GOOD_MANSIONS.includes(m)
@@ -208,7 +210,7 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
   const off = Math.abs(Math.round(c.offset * 10) / 10)
   const label = (m: typeof fm) => (th ? `${w.palace[m.palace]} ${(m.index % 3) + 1}` : `${m.pinyin}, ${mountainLabel(m)}`)
   return (
-    <div className="fs-form">
+    <div className="fs-form" data-no-ask>
       <ChoiceList label={rw.homeType} options={[{ id: 'house', label: rw.house }, { id: 'condo', label: rw.condo }]} value={h.kind ?? 'house'} onChange={(v) => setH({ ...h, kind: v === 'condo' ? 'condo' : undefined })} />
       <div className="controls">
         <label>
@@ -320,10 +322,12 @@ function HomeChart({ home, kua, today, onEdit, onDelete, onRooms }: { home: Home
   const nowFrom = periodStart(running, now.year)
   const advice = homeAdvice(sectors, kua, yo.afflictions, running)
   return (
-    <div className="fs-home">
+    <div className="fs-home" data-ask data-ask-in={home.name}>
       <p>
         <b>{pv.summary({ back: w.palace[c.sitting.palace], front: w.palace[c.facing.palace], from: years.from, to: years.to })}</b>{' '}
-        <button className="link" onClick={onEdit}>{pick(W).edit}</button> · <button className="link" onClick={onDelete}>{pick(W).remove}</button>
+        <span data-no-ask>
+          <button className="link" onClick={onEdit}>{pick(W).edit}</button> · <button className="link" onClick={onDelete}>{pick(W).remove}</button>
+        </span>
         <span className="fs-term">{chartSummary(c, lang)}</span>
       </p>
       <ul className="fs-three">
@@ -334,6 +338,7 @@ function HomeChart({ home, kua, today, onEdit, onDelete, onRooms }: { home: Home
       <p className="small muted">
         {w.now.note} {pv.readNow(nowFrom, nowFrom + 19)}
       </p>
+      <AskAi title={home.name} />
       {home.kind === 'condo' && <CondoFronts home={home} kua={kua} today={today} />}
       <RoomPlan home={home} chart={c} kua={kua} today={today} onChange={onRooms} />
       {home.kind === 'condo' && <RenterList />}
@@ -352,12 +357,12 @@ function HomeChart({ home, kua, today, onEdit, onDelete, onRooms }: { home: Home
       <div className="fs-home-body">
         <div>
           <NatalGrid chart={c} sectors={sectors} year={showYear ? yo.board : undefined} month={showMonth ? mo.board : undefined} selected={sel} onPick={setSel} />
-          <p className="small">
+          <p className="small" data-no-ask>
             <label><input type="checkbox" checked={showYear} onChange={(e) => setShowYear(e.target.checked)} /> {pv.showYear(now.year)}</label>{' '}
             <label><input type="checkbox" checked={showMonth} onChange={(e) => setShowMonth(e.target.checked)} /> {pv.showMonth}</label>
           </p>
         </div>
-        <div className="fs-sector small">
+        <div className="fs-sector small" data-ask>
           <h4>
             {sel === 'C' ? pv.centre : w.palace[sel]}
             {sel === c.facing.palace ? ` · ${pv.front}` : sel === c.sitting.palace ? ` · ${pv.back}` : ''} <span className="cn muted">{PALACE_ZH[sel]}</span>
@@ -394,16 +399,19 @@ function HomeChart({ home, kua, today, onEdit, onDelete, onRooms }: { home: Home
             </p>
             <p>{s.pair}{dot}</p>
           </details>
+          <AskAi title={sel === 'C' ? pv.centre : w.palace[sel]} />
         </div>
       </div>
       <p className="small muted">{pv.gridNote}</p>
-      <details className="fs-brings">
+      <details className="fs-brings" data-ask>
         <summary>{pv.bringsYear(now.year)}</summary>
         <VisitList overlay={yo} now={running} chart={c} />
+        <AskAi title={pv.bringsYear(now.year)} />
       </details>
-      <details className="fs-brings">
+      <details className="fs-brings" data-ask>
         <summary>{pv.bringsMonth}</summary>
         <VisitList overlay={mo} now={running} chart={c} />
+        <AskAi title={pv.bringsMonth} />
       </details>
     </div>
   )

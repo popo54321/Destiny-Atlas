@@ -4,13 +4,14 @@ import type { numerologyChart } from './reading.ts'
 import { birthPlanet, THAI_TABLE } from './thaiNumbers.ts'
 import type { NumerologyWords } from './words.ts'
 import { NUMEROLOGY_VIEW_WORDS as W } from './viewWords.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 /** Thai name numbers: each letter's value, the whole name, the กาลกิณี letters, the letter table and the number check. */
 export default function ThaiCard({ c, w }: { c: ReturnType<typeof numerologyChart>; w: NumerologyWords }) {
   const THAI_TOTAL = w.thaiTotal
   const [lang] = useLang()
   return (
-    <section className="card nu-chart">
+    <section className="card nu-chart" data-ask>
       <h3>{pick(W).thaiNameNumbers} {lang === 'en' && <span className="nu-term" lang="th">เลขศาสตร์</span>}</h3>
       <p className="small muted">
         {pick(W).thaiPopularPracticeSeparate}
@@ -20,7 +21,7 @@ export default function ThaiCard({ c, w }: { c: ReturnType<typeof numerologyChar
           <div className="nu-letters">
             {c.thai.name.words.map((w, wi) => (
               <div key={wi} className="nu-word">
-                <div className="nu-word-row">
+                <div className="nu-word-row" data-ask-say={w.letters.map((l) => `${l.ch} ${l.value}`).join(' · ')}>
                   {w.letters.map((l, i) => (
                     <span key={i} className="nu-letter thai">
                       <b>{l.ch}</b>
@@ -71,6 +72,7 @@ export default function ThaiCard({ c, w }: { c: ReturnType<typeof numerologyChar
           {pick(W).fromSinsaeComS}
         </p>
       </details>
+      {c.thai && <AskAi title={pick(W).thaiNameNumbers} />}
       <NumberCheck birth={birthPlanet(c.birth, c.time)} />
     </section>
   )

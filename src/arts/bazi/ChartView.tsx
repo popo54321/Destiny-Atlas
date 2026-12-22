@@ -14,6 +14,7 @@ import { pad2 } from '../../core/time/index.ts'
 import { PLAIN_LUCK, plainFacts } from './plainLuck.ts'
 import { PLAIN_CHART } from './plainChart.ts'
 import { BAZI_VIEW_WORDS as W } from './viewWords.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 
 function God({ g, w, plain }: { g: TenGod; w: BaziWords; plain: string }) {
@@ -60,7 +61,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
 
   return (
     <>
-      <section className="card">
+      <section className="card" data-ask>
         <h2>{ui.fourPillars}</h2>
         <p className="small muted">
           {ui.dayMaster}{' '}
@@ -80,7 +81,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
         <p className="small">
           <b>{w.polEl(dm.polarity, dm.element)}</b>: {w.dayMaster[dm.stem].image}
         </p>
-        <div className="pillars" style={{ gridTemplateColumns: `8rem repeat(${cols.length}, minmax(0, 1fr))` }}>
+        <div className="pillars" data-ask-cols={cols.length + 1} style={{ gridTemplateColumns: `8rem repeat(${cols.length}, minmax(0, 1fr))` }}>
           <div className="rowhead" />
           {cols.map((p) => (
             <div key={p.key} className="colhead">
@@ -184,15 +185,16 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
             )
           })}
         </div>
+        <AskAi title={ui.fourPillars} />
       </section>
 
       <ChartAnalysisView chart={chart} />
 
-      <section className="card">
+      <section className="card" data-ask>
         <h2>{ui.fiveElementBalance}</h2>
         <div className="elements">
           {chart.elements.map((e) => (
-            <div key={e.element} className="el-row">
+            <div key={e.element} className="el-row" data-ask-as="line">
               <span className={`el-name el-${e.element}`}>
                 {w.element[e.element]} <span className="cn muted">{ELEMENT_CN[e.element]}</span>
               </span>
@@ -213,10 +215,11 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
         ) : (
           <p className="small muted">{ui.visibleStemsAndBranches}</p>
         )}
+        <AskAi title={ui.fiveElementBalance} />
       </section>
 
       {(
-        <section className="card">
+        <section className="card" data-ask>
           <h2>{ui.yourLifeInTen}</h2>
           {lang === 'th' ? (
             <p className="small muted">
@@ -253,7 +256,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
                     {ui.age} {l.startAge}
                   </span>
                   <span title={w.tenGod[l.stemTenGod]}>{pl.godShort[l.stemTenGod]}</span>
-                  <span className="gz">
+                  <span className="gz" data-ask-say={l.stem + l.branch}>
                     <span className={`el-${STEM_INFO[l.stem].element}`}>{l.stem}</span>
                     <span className={`el-${BRANCH_INFO[l.branch].element}`}>{l.branch}</span>
                   </span>
@@ -264,7 +267,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
               )
             }}
           </PeriodCards>
-          <p className="small muted">
+          <p className="small muted" data-no-ask>
             {ui.periodTapHelp}
           </p>
           {(() => {
@@ -307,7 +310,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
                           {pl.year(plainFacts(y, a.strength))}
                           <details className="tech">
                             <summary>{ui.detailsForBaziReaders}</summary>
-                            <span className="cn">
+                            <span className="cn" data-ask-say={y.stem + y.branch}>
                               <span className={`el-${y.stemElement}`}>{y.stem}</span>
                               <span className={`el-${y.branchElement}`}>{y.branch}</span>
                             </span>{' '}
@@ -324,6 +327,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
               </>
             )
           })()}
+          <AskAi title={ui.yourLifeInTen} />
         </section>
       )}
 

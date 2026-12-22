@@ -111,7 +111,7 @@ describe('the clash year', () => {
     chong()
     expect(box.querySelector('.birth-answer h3')!.textContent).toBe('ปี 2570 คนปีจอชงร่วม')
     expect(box.textContent).toContain('วันเสาร์ที่ 6 ก.พ. 2570')
-    expect(box.textContent!.replace('Nid', '')).not.toMatch(/[A-Za-z]{2,}|\b20[2-4]\d\b/)
+    expect(box.textContent!.replace('Nid', '').replaceAll('ถาม AI', '')).not.toMatch(/[A-Za-z]{2,}|\b20[2-4]\d\b/)
   })
   it('opens a temple in Places to pray, once', () => {
     born('1994-04-15')
@@ -174,7 +174,7 @@ describe('the birthday', () => {
     setLang('th')
     birthday()
     for (const x of ['คนเกิดวันศุกร์', 'ปางรำพึง', 'สวด 21 จบ', 'พระธาตุประจำปีจอ']) expect(box.textContent).toContain(x)
-    expect(box.textContent!.replace('Nid', '')).not.toMatch(/[A-Za-z]{2,}/)
+    expect(box.textContent!.replace('Nid', '').replaceAll('ถาม AI', '')).not.toMatch(/[A-Za-z]{2,}/)
   })
 })
 

@@ -23,7 +23,7 @@ export default function NextGoodDay({ ctx, purpose, arts, own, lang, className =
       <span className="next-good-day" aria-live="polite">
         {found === undefined ? w.looking : found ? w.nextDay(longDate(found, lang)) : w.noNextDay(NEXT_DAYS)}
       </span>{' '}
-      <a className="btn secondary next-good-btn" href="#gooddays" onClick={() => askGoodDays({ purpose: purpose.id, from: ctx.iso < today.iso ? today.iso : ctx.iso, days: NEXT_DAYS + 1 })}>
+      <a className="btn secondary next-good-btn" data-no-ask href="#gooddays" onClick={() => askGoodDays({ purpose: purpose.id, from: ctx.iso < today.iso ? today.iso : ctx.iso, days: NEXT_DAYS + 1 })}>
         {w.otherDays}
       </a>
     </span>

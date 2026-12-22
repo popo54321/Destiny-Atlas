@@ -2,11 +2,12 @@ import { tr, pick } from '../i18n/lang.ts'
 import type { ArtLuck } from './lucky.ts'
 import './lucky.css'
 import { LUCK_VIEW_WORDS as W } from './viewWords.ts'
+import { AskAi } from '../shared/askai/AskAi.tsx'
 
 /** One art’s lucky colours and numbers, occasion by occasion. */
-function LuckCard({ luck }: { luck: ArtLuck }) {
+function LuckCard({ luck, ask }: { luck: ArtLuck; ask?: boolean }) {
   return (
-    <section className="card luck-card">
+    <section className="card luck-card" data-ask={ask || undefined}>
       <h3>
         {tr(luck.title)}
         {luck.term && <span className="luck-term"> {luck.term}</span>}
@@ -42,15 +43,17 @@ function LuckCard({ luck }: { luck: ArtLuck }) {
         </tbody>
       </table>
       {luck.note && <p className="small muted">{tr(luck.note)}</p>}
+      {ask && <AskAi title={tr(luck.title)} />}
     </section>
   )
 }
 
-export function LuckList({ list }: { list: ArtLuck[] }) {
+/** `ask` puts an "Ask AI" on each art’s card. */
+export function LuckList({ list, ask }: { list: ArtLuck[]; ask?: boolean }) {
   return (
     <>
       {list.map((l) => (
-        <LuckCard key={l.art + l.title.en} luck={l} />
+        <LuckCard key={l.art + l.title.en} luck={l} ask={ask} />
       ))}
     </>
   )

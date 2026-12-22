@@ -6,6 +6,8 @@ import { Cow, type CowPose } from '../../mascot/Cow.tsx'
 import { useWords } from '../../core/text/t.ts'
 import type { Source } from '../../sections/content.types.ts'
 import { SHELF_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
+import type { Person } from '../../people/people.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { ANSWER_WORDS } from '../../shared/answer/words.ts'
 import './shelf.css'
@@ -23,6 +25,8 @@ export function ShelfIntro({ pose, cowAlt, title, children, notice }: { pose: Co
     </section>
   )
 }
+
+const NOBODY: readonly Person[] = []
 
 export interface PillOption<T extends string> {
   id: T
@@ -212,29 +216,34 @@ export function ShelfCard({ title, sub, text, tags, onOpen }: { title: string; s
   )
 }
 
-/** The frame of one entry's page: back, the title and the parts. */
-export function ShelfDetail({ title, sub, back, onBack, children }: { title: string; sub?: string; /** What the back button says, when it does not go to the list. */ back?: string; onBack: () => void; children: ReactNode }) {
+/** The frame of one entry's page: back, the title and the parts. With `ask`, "Ask AI" about the entry, which is about nobody in particular. */
+export function ShelfDetail({ title, sub, back, onBack, ask, children }: { title: string; sub?: string; /** What the back button says, when it does not go to the list. */ back?: string; onBack: () => void; ask?: boolean; children: ReactNode }) {
   const w = useWords(SHELF_WORDS)
   return (
-    <article className="shelf-detail">
+    <article className="shelf-detail" data-ask={ask ? '' : undefined}>
       <button className="btn secondary" onClick={onBack}>
         ← {back ?? w.back}
       </button>
       <header className="card">
         <h2>{title}</h2>
         {sub && <p className="small muted">{sub}</p>}
+        {ask && <AskAi title={title} people={[]} />}
       </header>
       {children}
     </article>
   )
 }
 
-/** One part of an entry's page, with a heading. A part with nothing in it is left out. */
-export function Part({ title, tone, children }: { title: string; tone?: 'care'; children: ReactNode }) {
+/**
+ * One part of an entry's page, with a heading. A part with nothing in it is left out. With `ask`,
+ * "Ask AI" about this part: 'person' when it is about the person in the header, 'nobody' when not.
+ */
+export function Part({ title, tone, ask, askIn, children }: { title: string; tone?: 'care'; ask?: 'person' | 'nobody'; /** A choice the text itself does not say, for the copied text. */ askIn?: string; children: ReactNode }) {
   return (
-    <section className={`shelf-part card${tone === 'care' ? ' shelf-care' : ''}`}>
+    <section className={`shelf-part card${tone === 'care' ? ' shelf-care' : ''}`} data-ask={ask && ''} data-ask-in={askIn}>
       <h3>{title}</h3>
       {children}
+      {ask && <AskAi title={title} people={ask === 'nobody' ? NOBODY : undefined} />}
     </section>
   )
 }

@@ -134,7 +134,7 @@ describe('Compatibility, answer first', () => {
     show(<MatchPage />, 'en', { lens: 'all', combine: true, chosen: true })
     expect(box.querySelector('.mt-adjust')!.textContent).toContain('Po and Qi · Partner or marriage')
     expect([...box.querySelectorAll('select')]).toEqual([])
-    const cards = [...box.querySelectorAll('.match-page > .card')]
+    const cards = [...box.querySelectorAll('.match-page > .card, .match-page > [data-ask] > .card')]
     expect(cards).toHaveLength(1)
     expect(cards[0].querySelector('.mt-bars')).not.toBeNull()
     const why = box.querySelector<HTMLDetailsElement>('details.mt-why')!

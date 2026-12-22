@@ -37,7 +37,7 @@ export function ChantSizeButtons() {
   const w = useWords(CHANT_WORDS)
   const size = useChantSize()
   return (
-    <div className="chant-sizes" role="group" aria-label={w.size}>
+    <div className="chant-sizes" role="group" data-no-ask aria-label={w.size}>
       <span className="small muted">{w.size}</span>
       <div>
         {CHANT_SIZES.map((s) => (

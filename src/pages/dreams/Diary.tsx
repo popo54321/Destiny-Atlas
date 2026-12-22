@@ -15,6 +15,7 @@ import { diaryDate } from './diaryDate.ts'
 import { careInDiary } from './near.ts'
 import { suggestDreams } from './suggest.ts'
 import { DREAMS_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import DateField from '../../core/ui/DateField.tsx'
 
 const byIds = (ids: readonly string[]): Dream[] => ids.flatMap((id) => DREAMS.filter((d) => d.id === id))
@@ -128,14 +129,14 @@ function DiaryOfPerson({ start, back, onBack, onDream }: DiaryProps) {
       {entries.filter((e) => e.id !== editing?.id).map((e) => {
         const care = careInDiary(e.text)
         return (
-          <article key={e.id} className="dream-entry card">
+          <article key={e.id} className="dream-entry card" data-ask>
             <h3>{diaryDate(e.date, lang)}</h3>
             <p className="dream-entry-text">{e.text}</p>
             {care && <Care />}
             {!care && e.dreams.length > 0 && (
               <div className="dream-choices">
                 {byIds(e.dreams).map((d) => (
-                  <button key={d.id} type="button" className="person-chip" onClick={() => onDream(d.id)}>{d.icon} {pick(d.names, lang)}</button>
+                  <button key={d.id} type="button" className="person-chip" data-ask-keep onClick={() => onDream(d.id)}>{d.icon} {pick(d.names, lang)}</button>
                 ))}
               </div>
             )}
@@ -145,6 +146,8 @@ function DiaryOfPerson({ start, back, onBack, onDream }: DiaryProps) {
                 <button type="button" className="btn secondary dream-tall" onClick={() => confirm(w.deleteAsk(diaryDate(e.date, lang))) && deleteEntry(e.id)}>{w.remove}</button>
               </div>
             )}
+            {/* A dream that may be about being hurt gets the people to call, not a chat. */}
+            {!care && <AskAi title={`${w.title}: ${diaryDate(e.date, lang)}`} />}
           </article>
         )
       })}

@@ -34,6 +34,7 @@ import { cardPerson } from '../../shared/picture/cardPerson.ts'
 import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import { matchCard } from './shareCard.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 const PURPOSE_LABEL: Record<Purpose, { en: string; th: string }> = {
   love: { en: W.en.partnerOrMarriage, th: W.th.partnerOrMarriage },
@@ -104,11 +105,12 @@ function toMatchPerson(v: PersonView | null | undefined, names: MatchPerson['nam
 /** Points of one kind, in everyday words, with the art's own term small under each. */
 function Points({ points, lang }: { points: MatchPoint[]; lang: Lang }) {
   const ui = pick(W, lang)
+  const mark = (p: MatchPoint) => (p.tone === 'good' ? ui.helps : p.tone === 'hard' ? ui.strains : ui.note)
   return (
     <ul className="mt-points">
       {points.map((p, k) => (
         <li key={k} className={p.tone}>
-          <span className="mt-mark" aria-label={p.tone === 'good' ? ui.helps : p.tone === 'hard' ? ui.strains : ui.note}>
+          <span className="mt-mark" aria-label={mark(p)} data-ask-say={`${mark(p)}:`}>
             {p.tone === 'good' ? '+' : p.tone === 'hard' ? '−' : '·'}
           </span>
           <span className="small">
@@ -125,7 +127,7 @@ function Points({ points, lang }: { points: MatchPoint[]; lang: Lang }) {
  * One art: what goes well and how to use it, where the two will rub and what to do, then what is
  * good to know (ROADMAP J38). `tipAbove` holds the topics whose advice an earlier card already gave.
  */
-function ArtCard({ m, purpose, lang, tipAbove }: { m: ArtMatch; purpose: Purpose; lang: Lang; tipAbove: ReadonlySet<Topic> }) {
+function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose: Purpose; lang: Lang; tipAbove: ReadonlySet<Topic>; people: readonly Person[] }) {
   const c = artCard(m)
   const aw = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
   const pw = MATCH_PLAIN[lang === 'th' ? 'th' : 'en']
@@ -136,7 +138,7 @@ function ArtCard({ m, purpose, lang, tipAbove }: { m: ArtMatch; purpose: Purpose
   const bond = bondOf(purpose)
   const methodKey = m.art === 'vedic' || m.art === 'western' ? (purpose === 'love' ? m.art : bond === 'work' ? (`${m.art}Work` as const) : (`${m.art}Kin` as const)) : (m.art as keyof typeof pw.method)
   return (
-    <div className={`card mt-art mt-${m.tone}`}>
+    <div className={`card mt-art mt-${m.tone}`} data-ask>
       <h3>
         {m.name} <span className="muted">{m.native}</span> <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>
         <span className="mt-score small muted"> {ui.of100(m.score)}</span>
@@ -166,7 +168,8 @@ function ArtCard({ m, purpose, lang, tipAbove }: { m: ArtMatch; purpose: Purpose
             <Points points={r.points} lang={lang} />
             {r.topic && (
               <p className="small mt-tip">
-                <b>{aw.whatToDo}</b> {tipAbove.has(r.topic) ? ui.tipAbove(aw.topic[r.topic]) : aw.tip[r.topic][bond]}
+                <b>{aw.whatToDo}</b> {/* Copied on its own, the card has no "above" to point to. */}
+                <span data-ask-say={aw.tip[r.topic][bond]}>{tipAbove.has(r.topic) ? ui.tipAbove(aw.topic[r.topic]) : aw.tip[r.topic][bond]}</span>
               </p>
             )}
           </div>
@@ -187,6 +190,7 @@ function ArtCard({ m, purpose, lang, tipAbove }: { m: ArtMatch; purpose: Purpose
           ))}
         </ul>
       </details>
+      <AskAi title={m.name} people={people} />
     </div>
   )
 }
@@ -252,7 +256,7 @@ function summaryOf(m: Match, lang: Lang): string {
 }
 
 /** The answer card: the overall verdict (when there is one answer), each art's score and the first thing to do. */
-function AnswerCard({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string; b: string; lang: Lang; one: boolean }) {
+function AnswerCard({ m, v, a, b, lang, one, people }: { m: Match; v: Advice; a: string; b: string; lang: Lang; one: boolean; people: readonly Person[] }) {
   const ui = pick(W, lang)
   const aw = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
   const first = v.watch[0]
@@ -264,7 +268,7 @@ function AnswerCard({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string;
       {one && <p>{summaryOf(m, lang)}</p>}
       <div className="mt-bars" aria-label={ui.scoreInEachArt}>
         {m.arts.map((x) => (
-          <div key={x.art} className="mt-bar-row">
+          <div key={x.art} className="mt-bar-row" data-ask-as="line">
             <span className="small">{x.name}</span>
             <span className="mt-bar">
               <span className={`mt-fill ${x.tone}`} style={{ width: `${x.score}%` }} />
@@ -284,6 +288,8 @@ function AnswerCard({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string;
           </span>
         </p>
       )}
+      {/* The whole comparison, with each art's card. */}
+      <AskAi title={ui.compatibility} people={people} />
     </div>
   )
 }
@@ -312,7 +318,7 @@ function FindDays({ purpose, withId, lang }: { purpose: Purpose; withId: string;
   const ui = pick(W, lang)
   const from = today()
   return (
-    <div className="mt-days">
+    <div className="mt-days" data-no-ask>
       {DAYS_FOR[purpose].map((d) => (
         <a key={d.purpose} className="btn secondary mt-link" href="#gooddays" onClick={() => askGoodDays({ purpose: d.purpose, from, days: d.days, with: withId })}>
           {ui[d.label]}
@@ -415,21 +421,23 @@ export default function MatchPage() {
           ) : (
             <>
               {result.m.arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}
-              <AnswerCard m={result.m} v={result.v} a={result.a.name} b={result.b.name} lang={lang} one={one} />
-              <SharePicture
-                name="holy-moo-match"
-                card={() => matchCard(result.m, PURPOSE_LABEL[purpose], one ? summaryOf(result.m, lang) : null, lang)}
-                people={[pa, pb].map((p) => cardPerson(p, people.indexOf(p), lang))}
-                titled={([a, b]) => ui.pair(a, b)}
-              />
-              <FindDays purpose={purpose} withId={pb.id} lang={lang} />
-              <Fold main eager className="mt-why" title={ui.why} note={ui.whyMore} openTitle={ui.hideWhy}>
-                <WhyBlock m={result.m} v={result.v} lang={lang} one={one} />
-                {result.m.arts.map((x, k) => (
-                  <ArtCard key={x.art} m={x} purpose={purpose} lang={lang} tipAbove={told[k]} />
-                ))}
-                <CopyText text={matchText(result.en, result.a, result.b, adviceText(result.vEn))} label={ui.copyTheComparison} />
-              </Fold>
+              <div data-ask data-ask-in={`${ui.pair(result.a.name, result.b.name)} · ${tr(PURPOSE_LABEL[purpose], lang)}`}>
+                <AnswerCard m={result.m} v={result.v} a={result.a.name} b={result.b.name} lang={lang} one={one} people={[pa, pb]} />
+                <SharePicture
+                  name="holy-moo-match"
+                  card={() => matchCard(result.m, PURPOSE_LABEL[purpose], one ? summaryOf(result.m, lang) : null, lang)}
+                  people={[pa, pb].map((p) => cardPerson(p, people.indexOf(p), lang))}
+                  titled={([a, b]) => ui.pair(a, b)}
+                />
+                <FindDays purpose={purpose} withId={pb.id} lang={lang} />
+                <Fold main eager className="mt-why" title={ui.why} note={ui.whyMore} openTitle={ui.hideWhy}>
+                  <WhyBlock m={result.m} v={result.v} lang={lang} one={one} />
+                  {result.m.arts.map((x, k) => (
+                    <ArtCard key={x.art} m={x} purpose={purpose} lang={lang} tipAbove={told[k]} people={[pa, pb]} />
+                  ))}
+                  <CopyText text={matchText(result.en, result.a, result.b, adviceText(result.vEn))} label={ui.copyTheComparison} />
+                </Fold>
+              </div>
               <details className="small muted mt-how">
                 <summary>{ui.howTheScoresWork}</summary>
                 <ul>

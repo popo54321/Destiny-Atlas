@@ -17,7 +17,7 @@ export default function PersonalYears({ c, w, pv }: { c: NumerologyChart; w: Num
         {Array.from({ length: 9 }, (_, k) => c.today.year - 1 + k).map((y) => {
           const py = personalYear(c.birth, y)
           return (
-            <div key={y} className={`nu-year${y === c.today.year ? ' now' : ''}`} title={w.personalYear[py.value]?.theme}>
+            <div key={y} className={`nu-year${y === c.today.year ? ' now' : ''}`} data-ask-as="line" title={w.personalYear[py.value]?.theme}>
               <span className="small">{yearIn(y)}</span>
               <b>{cycleLabel(py)}</b>
               <span className="nu-year-theme">{w.personalYear[py.value]?.theme}</span>

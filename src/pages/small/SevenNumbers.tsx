@@ -8,6 +8,7 @@ import { PLACES, SEVEN_SOURCES } from '../../sections/small/sevenText.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { Sources } from '../shelf/Shelf.tsx'
 import { SMALL_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './small.css'
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
@@ -20,7 +21,7 @@ function Line({ line }: { line: SevenLine }) {
   // With nothing to watch, the advice is for the first place that says something of its own.
   const tips = watch.length ? watch : [line.places.find((p) => p.term !== 'มัชฌิมา')!]
   return (
-    <li className={`seven-line ${line.tone}`}>
+    <li className={`seven-line ${line.tone}`} data-ask-as="line">
       <strong>{cap(w.join(areas))}</strong>
       <p>
         {line.tone === 'care' && `${w.slowly} `}
@@ -38,7 +39,7 @@ export function SevenNumbers({ chart }: { chart: ChartResult }) {
   // The ones with most to watch first.
   const care = [...me.lines.filter((l) => l.tone === 'care'), ...me.lines.filter((l) => l.tone === 'mostly')]
   return (
-    <div className="small-art seven">
+    <div className="small-art seven" data-ask>
       <p>{w.intro}</p>
       <h4>{w.goodTitle}</h4>
       <p>{good.length ? w.goodNote : w.noGood}</p>
@@ -79,6 +80,7 @@ export function SevenNumbers({ chart }: { chart: ChartResult }) {
       <Fold title={words.sources}>
         <Sources sources={SEVEN_SOURCES} />
       </Fold>
+      <AskAi title={w.title} />
     </div>
   )
 }

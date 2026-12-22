@@ -6,6 +6,8 @@ import { useWords } from '../../core/text/t.ts'
 import { CAR_TOTALS, goodDigits, goodEndings, goodTotals, pairKey, readBank, readHouse, readPhone, readPlate, type DayPlanet, type DigitCheck, type PhoneRead, type PlateRead, type ThaiMeaning, type Verdict } from '../../sections/names/check.ts'
 import { NUMBER_WORDS } from './words.ts'
 import type { NumberKind, NumberWords } from './words.types.ts'
+import { AskAi } from '../askai/AskAi.tsx'
+import type { Person } from '../../people/people.ts'
 import './numbers.css'
 
 /** A small grade tag: good, mixed or weak. */
@@ -206,7 +208,7 @@ function Plate({ value, birth, day }: { value: string; birth: DayPlanet | null; 
 function OneDigit({ kind, value, birth, day }: { kind: 'house' | 'bank'; value: string; birth: DayPlanet | null; day: string }) {
   const w = useWords(NUMBER_WORDS)
   const r = kind === 'house' ? readHouse(value, birth) : readBank(value)
-  const priv = kind === 'bank' && <p className="small muted">{w.bankPrivate}</p>
+  const priv = kind === 'bank' && <p className="small muted" data-no-ask>{w.bankPrivate}</p>
   if (!r)
     return (
       <>
@@ -221,7 +223,8 @@ function OneDigit({ kind, value, birth, day }: { kind: 'house' | 'bank'; value: 
         <p>{m.v !== 'bad' ? w.changeNothing : kind === 'house' ? w.houseFix : w.bankFix}</p>
       </VerdictCard>
       <NumPart title={w.oneTitle}>
-        <p>{w.oneIs([...r.digits].join(' + '), r.total, r.digit)}</p>
+        {/* The sum spells out the whole number, so a bank account's stays out of what "Ask AI" copies. */}
+        <p data-no-ask={kind === 'bank' ? '' : undefined}>{w.oneIs([...r.digits].join(' + '), r.total, r.digit)}</p>
         <p className="small muted">{kind === 'house' ? w.houseMethod : w.bankMethod}</p>
       </NumPart>
       {kind === 'house' && <DigitPart k={r.kalakini} birth={birth} day={day} kind="house" />}
@@ -231,12 +234,14 @@ function OneDigit({ kind, value, birth, day }: { kind: 'house' | 'bank'; value: 
 }
 
 /** The box for one kind of number and its reading. `birth` is the owner's birth day, when known. */
-export default function NumberChecker({ kind, value, onChange, birth }: { kind: NumberKind; value: string; onChange: (v: string) => void; birth: DayPlanet | null }) {
+export default function NumberChecker({ kind, value, onChange, birth, people }: { kind: NumberKind; value: string; onChange: (v: string) => void; birth: DayPlanet | null; /** For "Ask AI": none when the birth day was picked by hand. */ people?: readonly Person[] }) {
   const w: NumberWords = useWords(NUMBER_WORDS)
   const day = birth ? w.day[birth] : ''
+  const readable = kind === 'phone' ? readPhone(value, birth) : kind === 'plate' ? readPlate(value, birth) : kind === 'house' ? readHouse(value, birth) : readBank(value)
+  const title = kind === 'bank' ? w.kinds.bank : `${w.kinds[kind]} ${value.trim()}`
   return (
-    <>
-      <label className="names-field">
+    <div className="num-check" data-ask>
+      <label className="names-field" data-no-ask>
         <span className="small muted">{w.label[kind]}</span>
         <input
           lang={kind === 'plate' ? 'th' : undefined}
@@ -248,6 +253,7 @@ export default function NumberChecker({ kind, value, onChange, birth }: { kind: 
         />
       </label>
       {kind === 'phone' ? <Phone value={value} birth={birth} day={day} /> : kind === 'plate' ? <Plate value={value} birth={birth} day={day} /> : <OneDigit kind={kind} value={value} birth={birth} day={day} />}
-    </>
+      {readable && <AskAi title={title} people={birth && kind !== 'bank' ? people : []} />}
+    </div>
   )
 }

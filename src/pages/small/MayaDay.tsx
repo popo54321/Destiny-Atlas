@@ -11,6 +11,7 @@ import { Fold } from '../../shared/answer/Fold.tsx'
 import { Lines, Sources } from '../shelf/Shelf.tsx'
 import { todayYmd } from '../birth/helpers.ts'
 import { SMALL_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './small.css'
 
 export function MayaDay({ birth }: { birth: YMD }) {
@@ -23,7 +24,7 @@ export function MayaDay({ birth }: { birth: YMD }) {
   const sign = DAY_SIGNS[me.sign]
   const name = (i: number) => (lang === 'th' ? DAY_SIGNS[i].thai : DAY_SIGNS[i].kiche)
   return (
-    <div className="small-art">
+    <div className="small-art" data-ask>
       <p className="small-head">{w.head(me.number, name(me.sign))}</p>
       <p>{w.means(pick(sign.sign, lang))}</p>
       <h4>{w.day}</h4>
@@ -41,6 +42,7 @@ export function MayaDay({ birth }: { birth: YMD }) {
         </p>
         <Sources sources={TZOLKIN_SOURCES} />
       </Fold>
+      <AskAi title={w.title} />
     </div>
   )
 }

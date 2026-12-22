@@ -3,7 +3,7 @@ import { KEYS, read, write } from '../../core/store/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { POINT_GLYPH, SIGN_GLYPH, type HouseSystem, type Sign } from '../../astro/ephemeris.ts'
 import { westernText } from './text.ts'
-import ChartHead from '../../reading/ChartHead.tsx'
+import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import { westernChart, type WesternChart } from './western.ts'
 import { westernReading } from './reading.ts'
@@ -40,88 +40,89 @@ export default function WesternView({ chart: base, name }: { chart: ChartResult;
   return (
     <>
       <ReadingView reading={shown} title={pickWords(W).yourReading} chartBelow />
-      <ChartHead system="western" />
-      <section className="card western-chart">
-        <div className="western-top">
-          <Wheel chart={chart} />
-          <div className="western-side">
-            <h2>
-              {v.title[0]} <Note>{v.title[1]}</Note>
-            </h2>
-            {!chart.timeKnown && <p className="small muted">{v.noTime}</p>}
-            {chart.timeKnown && !chart.placeKnown && <p className="small muted">{v.noPlace}</p>}
-            {angles && (
-              <>
-                <p>
-                  {v.rising[0]}: <b>{angles.asc}</b> <Note>{angles.ascNote}</Note>
-                </p>
-                <p>
-                  {v.career[0]}: <b>{angles.mc}</b> <Note>{angles.mcNote}</Note>
-                </p>
-              </>
-            )}
-            {chart.cusps && (
-              <label className="small">
-                {v.houses[0]} <Note>({v.houses[1]})</Note>{' '}
-                <select value={hs} onChange={(e) => pick(e.target.value as HouseSystem)}>
-                  <option value="placidus">{v.options.placidus}</option>
-                  <option value="whole">{v.options.whole}</option>
-                  <option value="equal">{v.options.equal}</option>
-                </select>
-              </label>
-            )}
-            <p className="small muted">{v.lines}</p>
-            <details className="tech small">
-              <summary>{v.details}</summary>
-              {v.method}
-            </details>
+      <ChartPart system="western">
+        <section className="card western-chart">
+          <div className="western-top">
+            <Wheel chart={chart} />
+            <div className="western-side">
+              <h2>
+                {v.title[0]} <Note>{v.title[1]}</Note>
+              </h2>
+              {!chart.timeKnown && <p className="small muted">{v.noTime}</p>}
+              {chart.timeKnown && !chart.placeKnown && <p className="small muted">{v.noPlace}</p>}
+              {angles && (
+                <>
+                  <p>
+                    {v.rising[0]}: <b>{angles.asc}</b> <Note>{angles.ascNote}</Note>
+                  </p>
+                  <p>
+                    {v.career[0]}: <b>{angles.mc}</b> <Note>{angles.mcNote}</Note>
+                  </p>
+                </>
+              )}
+              {chart.cusps && (
+                <label className="small" data-ask-say={`${v.houses[0]}: ${v.options[hs]}`}>
+                  {v.houses[0]} <Note>({v.houses[1]})</Note>{' '}
+                  <select value={hs} onChange={(e) => pick(e.target.value as HouseSystem)}>
+                    <option value="placidus">{v.options.placidus}</option>
+                    <option value="whole">{v.options.whole}</option>
+                    <option value="equal">{v.options.equal}</option>
+                  </select>
+                </label>
+              )}
+              <p className="small muted">{v.lines}</p>
+              <details className="tech small">
+                <summary>{v.details}</summary>
+                {v.method}
+              </details>
+            </div>
           </div>
-        </div>
-        <table className="planet-table stack">
-          <thead>
-            <tr>
-              <th><Head l={v.col.planet} /></th>
-              <th><Head l={v.col.sign} /></th>
-              <th><Head l={v.col.house} /></th>
-              <th><Head l={v.col.strength} /></th>
-            </tr>
-          </thead>
-          <tbody>
-            {chart.planets.map((p) => (
-              <tr key={p.key}>
-                <td>
-                  {POINT_GLYPH[p.key]} <b>{w.label[p.key]}</b>
-                  <div className="small">{w.plainPoint[p.key]}</div>
-                  {p.retrograde && p.key !== 'Node' ? (
-                    <div className="small muted">
-                      {v.retro[0]} <Note>{v.retro[1]}</Note>
-                    </div>
-                  ) : null}
-                </td>
-                <td data-label={v.col.sign[0]}>
-                  {p.key === 'Moon' && chart.moonRange ? (
-                    <MoonSpan range={chart.moonRange} names={w.sign} />
-                  ) : (
-                    <>
-                      {SIGN_GLYPH[p.sign]} {w.sign[p.sign]} <Note>{p.degree}°{pad2(p.minute)}′</Note>
-                    </>
-                  )}
-                </td>
-                <td data-label={v.col.house[0]}>{p.house ? <>{v.area[p.house - 1]} <Note>{v.houseTerm(p.house)}</Note></> : '–'}</td>
-                <td className="small" data-label={v.col.strength[0]}>
-                  {p.dignity ? (
-                    <>
-                      {v.dignity[p.dignity]} <Note>{w.dignityName[p.dignity]}</Note>
-                    </>
-                  ) : (
-                    <span className="muted">{v.ordinary}</span>
-                  )}
-                </td>
+          <table className="planet-table stack">
+            <thead>
+              <tr>
+                <th><Head l={v.col.planet} /></th>
+                <th><Head l={v.col.sign} /></th>
+                <th><Head l={v.col.house} /></th>
+                <th><Head l={v.col.strength} /></th>
               </tr>
-            ))}
-          </tbody>
-        </table>
-      </section>
+            </thead>
+            <tbody>
+              {chart.planets.map((p) => (
+                <tr key={p.key}>
+                  <td>
+                    {POINT_GLYPH[p.key]} <b>{w.label[p.key]}</b>
+                    <div className="small">{w.plainPoint[p.key]}</div>
+                    {p.retrograde && p.key !== 'Node' ? (
+                      <div className="small muted">
+                        {v.retro[0]} <Note>{v.retro[1]}</Note>
+                      </div>
+                    ) : null}
+                  </td>
+                  <td data-label={v.col.sign[0]}>
+                    {p.key === 'Moon' && chart.moonRange ? (
+                      <MoonSpan range={chart.moonRange} names={w.sign} />
+                    ) : (
+                      <>
+                        {SIGN_GLYPH[p.sign]} {w.sign[p.sign]} <Note>{p.degree}°{pad2(p.minute)}′</Note>
+                      </>
+                    )}
+                  </td>
+                  <td data-label={v.col.house[0]}>{p.house ? <>{v.area[p.house - 1]} <Note>{v.houseTerm(p.house)}</Note></> : '–'}</td>
+                  <td className="small" data-label={v.col.strength[0]}>
+                    {p.dignity ? (
+                      <>
+                        {v.dignity[p.dignity]} <Note>{w.dignityName[p.dignity]}</Note>
+                      </>
+                    ) : (
+                      <span className="muted">{v.ordinary}</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      </ChartPart>
       <CopyText text={westernText(chart, name)} />
     </>
   )

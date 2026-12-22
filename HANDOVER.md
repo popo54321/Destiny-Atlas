@@ -1324,7 +1324,7 @@ Po: "Thai years: พ.ศ. make it a choice in setting, not use with Thai languag
 
 Three roles worked on this: UX and communication together, page by page, then a separate visual design review. What a later change has to know:
 
-- **Readings.** The plain reading comes first and the chart after it. An art's view draws `<ReadingView chartBelow>`, then `<ChartHead system>` (`src/reading/ChartHead.tsx`), then its chart; the jump ids are in `src/reading/headIds.ts`. A page with more than one culture has a "Jump to" row. "Using your elements" is a fold under the Chinese card that names the elements.
+- **Readings.** The plain reading comes first and the chart after it. An art's view draws `<ReadingView chartBelow>`, then its chart inside `<ChartPart>` (`src/reading/ChartPart.tsx`); the jump ids are in `src/reading/headIds.ts`. A page with more than one culture has a "Jump to" row. "Using your elements" is a fold under the Chinese card that names the elements.
 - **Rating names.** One set: Very good, Good, Mixed, Needs care (ดีมาก, ดี, กลางๆ, ต้องระวัง), plus Split and Not rated. They live in `src/core/tone/words.ts` (`GRADE_WORD`, `SLOT_WORD`, `YEAR_TONE_WORD`, `MATCH_TONE_WORD`) and `src/core/agree/words*.ts`, and `tone.test.ts` keeps them the same. The keys in code are still `Excellent`, `Fair`, `Avoid` and so on. Don't invent new names for good or bad. The AI export's Good days list keeps its own, which it explains.
 - **Indian, Vedic, Hindu.** The art and its tradition are "Indian" in the interface. "Vedic" stays in articles, sources, technical notes and AI export headings; "Hindu" is for the religion, gods, temples and festivals.
 - **Year ahead.** `src/yearahead/repeats.ts` finds texts that run on for months: the first month says it in full, later ones fold it.
@@ -1342,3 +1342,15 @@ Three roles worked on this: UX and communication together, page by page, then a 
 - **"Today" on another day.** On a day that isn't today, pass the arts' text through `thatDay` wherever it is shown, the agree rows and firm rules included.
 - **Signs.** A sign with several differing readings in one tradition needs `where` on each, saying what the reading goes by; a test checks it.
 - **Copying.** Use `copyText` (`src/core/text/copy.ts`), never `navigator.clipboard` directly: a phone can refuse, and then the old way is tried and the reader is told.
+
+## Ask AI on every reading (J55, added 22 December 2026)
+
+Po: "I want every page every section about reading have it own export to AI button... just what it is on that section." The code is in `src/shared/askai/`.
+
+- **To add one:** put `data-ask` on the element that is the section and `<AskAi title="…" />` inside it. The button turns that element into text as it stands on the screen (`sectionText.ts`), folded parts included, so the copy and the page never differ. It is in the reader's language. In lists and detail pages, `Part` and `ShelfDetail` (`src/pages/shelf/Shelf.tsx`) take `ask`.
+- **What the text doesn't say itself** (the art, date, purpose, animal, year) goes in `data-ask-in` on an element around it.
+- **Inside a card,** `AskPart` marks a part. A new art view puts its chart cards inside `ChartPart` (`src/reading/ChartPart.tsx`).
+- **To adjust a copy** (the full list is at the top of `sectionText.ts`): `data-no-ask` leaves something out, `data-ask-cols` turns a grid into a table, `data-ask-as="line"` puts a card on one line, `data-ask-keep` keeps a button or hidden part that holds reading text, and `data-ask-say="…"` puts given words in place of an element. Anything told only by a colour or a shape needs words this way.
+- **Who it is about:** the person in the header, or `people={[a, b]}` for a couple, or `people={[]}` for nobody. The reader can leave out the name and birth details. A bank account's digits are never copied, and diary dreams that show the "whom to call" card have no button.
+- **The panel** is drawn at the end of the page (a portal), so no column can cover it. In the Android app "Send to another app" uses the share sheet (`shareText` in `native.ts`).
+- **The other ways stay:** the Export page for a full file, and "Copy chart data" and Bazi's "Copy for Claude" for the raw chart.

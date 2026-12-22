@@ -20,6 +20,7 @@ import { Ages } from './Ages.tsx'
 import { AnimalButtons, PlaceButton } from './Buttons.tsx'
 import { animalName, longDate, todayYmd, useBirthPerson } from './helpers.ts'
 import { BIRTH_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './birth.css'
 
 export default function ChongPage({ go }: TabProps) {
@@ -67,7 +68,7 @@ export default function ChongPage({ go }: TabProps) {
       </div>
     )
   const yearSwitch = (
-    <div className="birth-year" role="group">
+    <div className="birth-year" role="group" data-no-ask>
       <button type="button" className="btn secondary" onClick={() => setYear(year - 1)} disabled={year <= CHONG_YEARS.from} aria-label={`${w.prev}: ${words.year(year - 1)}`}>
         ‹ {words.year(year - 1)}
       </button>
@@ -99,6 +100,8 @@ export default function ChongPage({ go }: TabProps) {
   const thai = thaiClash(animal, yearAnimal)
   const chinese = chineseClash(animal, yearAnimal)
   const mine = !!person && !picked
+  const ask = mine ? 'person' : 'nobody'
+  const head = w.head(thai ?? (chinese.length ? 'chinese' : null), words.year(year), name(animal))
   const onThai = thaiList(yearAnimal)
   const onChinese = chineseList(yearAnimal)
   const onlyThai = onThai.filter((x) => !onChinese.some((y) => y.animal === x.animal))
@@ -154,14 +157,14 @@ export default function ChongPage({ go }: TabProps) {
   const whatPeopleDo = (
     <>
       <p>{w.when(longDate(starts, lang), longDate(addDays(starts, 14), lang))}</p>
-      <Fold title={w.steps}>
+      <Fold title={w.steps} eager>
         <ol>
           {TEMPLE_STEPS.map((s) => (
             <li key={s.en}>{t(s)}</li>
           ))}
         </ol>
       </Fold>
-      <Fold title={w.merit}>
+      <Fold title={w.merit} eager>
         <Lines items={MERIT.map(t)} />
       </Fold>
       <h4>{w.temples}</h4>
@@ -175,7 +178,7 @@ export default function ChongPage({ go }: TabProps) {
   )
 
   return (
-    <div className="shelf-page birth-page">
+    <div className="shelf-page birth-page" data-ask data-ask-in={`${w.title} · ${w.summary(name(animal), words.year(year))}`}>
       {intro}
       {shelfSwitch}
       <AdjustRow className="shelf-adjust" title={words.adjust} summary={w.summary(name(animal), words.year(year))}>
@@ -191,8 +194,8 @@ export default function ChongPage({ go }: TabProps) {
       </AdjustRow>
       {yearSwitch}
 
-      <section className={`card birth-answer ${thai ?? 'clear'}`}>
-        <h3>{w.head(thai ?? (chinese.length ? 'chinese' : null), words.year(year), name(animal))}</h3>
+      <section className={`card birth-answer ${thai ?? 'clear'}`} data-ask>
+        <h3>{head}</h3>
         <p>{thai ? t(THAI_CLASH[thai].means) : chinese.length ? w.chineseOnly : w.none}</p>
         {chinese.length > 0 && (
           <>
@@ -218,15 +221,16 @@ export default function ChongPage({ go }: TabProps) {
             )}
           </p>
         ))}
+        <AskAi title={head} people={mine ? undefined : []} />
       </section>
 
       {thai && (
-        <Part title={w.careTitle} tone="care">
+        <Part title={w.careTitle} tone="care" ask={ask}>
           <Lines items={CARE.map(t)} />
         </Part>
       )}
 
-      <Part title={w.listsTitle}>
+      <Part title={w.listsTitle} ask={ask}>
         <p>{w.listsIntro}</p>
         <div className="birth-lists">{lists}</div>
         {onlyThai.length > 0 && <p>{w.onlyThai(names(onlyThai))}</p>}
@@ -236,14 +240,17 @@ export default function ChongPage({ go }: TabProps) {
 
       {/* Advice for a clash year only for someone who has one (ROADMAP J47); for anyone else it is folded, for going with family. */}
       {thai ? (
-        <Part title={w.doTitle}>{whatPeopleDo}</Part>
+        <Part title={w.doTitle} ask={ask}>{whatPeopleDo}</Part>
       ) : (
         <Fold title={w.doForOthers}>
-          <div className="shelf-part card">{whatPeopleDo}</div>
+          <div className="shelf-part card" data-ask>
+            {whatPeopleDo}
+            <AskAi title={w.doForOthers} people={[]} />
+          </div>
         </Fold>
       )}
 
-      <Part title={w.friendsTitle(name(animal))}>
+      <Part title={w.friendsTitle(name(animal))} ask={ask}>
         <dl className="birth-friends">
           <div>
             <dt>{w.partner}</dt>
@@ -265,7 +272,7 @@ export default function ChongPage({ go }: TabProps) {
         <p className="small muted">{w.frictionNote}</p>
       </Part>
 
-      <Part title={w.laterTitle}>
+      <Part title={w.laterTitle} ask={ask}>
         <ul>
           {nextThaiClashes(animal, year).map((x) => (
             <li key={x.year}>
@@ -275,9 +282,10 @@ export default function ChongPage({ go }: TabProps) {
         </ul>
       </Part>
 
-      <Fold title={w.whichTitle}>
+      <Fold title={w.whichTitle} eager>
         <Lines items={[...w.which]} />
       </Fold>
+      <AskAi title={w.title} people={mine ? undefined : []} />
       <Fold title={words.sources}>
         <Sources sources={CHONG_SOURCES} />
       </Fold>

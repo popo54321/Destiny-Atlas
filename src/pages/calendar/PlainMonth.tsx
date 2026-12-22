@@ -24,6 +24,7 @@ import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { daysInMonth, isoOf } from '../../core/time/index.ts'
 import { CALENDAR_PAGE_WORDS } from './words.ts'
 import DaySheet from './DaySheet.tsx'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { dayMonth } from './longDate.ts'
 import { stepDay } from './dayKeys.ts'
 import { currentLayout, useLayout } from '../../app/layout.ts'
@@ -85,6 +86,8 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const goodDays = isos.filter((_, k) => dotOf(heads[k]) === 'good').slice(0, 5)
   const allIn = heads.every((h) => h !== undefined)
   const dotSource = dotArts.length > 1 ? dw.dotsAll : dotArts.length ? dw.dotsFrom(tr(ART_BASE[dotArts[0]].names.short, lang)) : ''
+  /** Each day in words: for its button's name, and for "Ask AI" in place of the grid. */
+  const said = isos.map((iso, k) => saidOf({ iso, trad: trad[k], fests: fests.get(iso) ?? [], dot: dotOf(heads[k]), plan: plan[k], today: iso === today, lang }))
   const shown = open && open.startsWith(isos[0].slice(0, 8)) ? open : null
   /** An arrow key on a day: move to the next day, week, or into the month before or after. */
   const onArrow = (e: KeyboardEvent<HTMLDivElement>) => {
@@ -117,7 +120,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const month = (
     <>
       <h3>{w.title(w.months[ym.month - 1], ym.year)}</h3>
-      <p className="small muted">{beside ? dw.monthIntroWide(forWhom, mw.smallDate[culture]) : dw.monthIntro(forWhom, mw.smallDate[culture])}</p>
+      <p className="small muted" data-no-ask>{beside ? dw.monthIntroWide(forWhom, mw.smallDate[culture]) : dw.monthIntro(forWhom, mw.smallDate[culture])}</p>
       {/* With no birth details the dates, festivals and general day dots still show (ROADMAP J22). */}
       {!who && (
         <p className="small">
@@ -148,7 +151,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
         )}
       </div>
       {cultures.length > 1 && (
-        <div className="mg-from" role="group" aria-label={dw.datesFrom}>
+        <div className="mg-from" data-no-ask role="group" aria-label={dw.datesFrom}>
           <span className="small muted">{dw.datesFrom}</span>
           {cultures.map((c) => (
             <button key={c} className={`person-chip${c === culture ? ' active' : ''}`} aria-pressed={c === culture} onClick={() => setCulture(c)}>
@@ -157,7 +160,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
           ))}
         </div>
       )}
-      <div className="mg-grid" onKeyDown={onArrow}>
+      <div className="mg-grid" onKeyDown={onArrow} data-ask-say={isos.map((_, k) => `- ${w.weekdays[(lead + k) % 7]} ${said[k].join(', ')}`).join('\n')}>
         {w.weekdays.map((d, k) => (
           <div key={d} className={`mg-wdh${k === 0 ? ' sun' : ''}`} aria-hidden="true">{d}</div>
         ))}
@@ -173,14 +176,15 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
             plan={plan[k]}
             today={iso === today}
             selected={iso === shown}
+            said={said[k]}
             lang={lang}
             onOpen={() => setOpen(iso)}
           />
         ))}
       </div>
       <p className="small muted mg-legend">
-        {dw.legend} {dotArts.length > 1 && `${dw.legendSplit} `}{dotSource}
-        {chinese && views && ` ${dw.legendClash}`}
+        <span data-no-ask>{dw.legend} {dotArts.length > 1 && `${dw.legendSplit} `}</span>{dotSource}
+        {chinese && views && <span data-no-ask> {dw.legendClash}</span>}
       </p>
       {key && (
         <section className="mg-key small">
@@ -204,7 +208,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
               <ul>
                 {goodDays.map((iso) => (
                   <li key={iso}>
-                    <button className="mg-link" onClick={() => setOpen(iso)}>
+                    <button className="mg-link" data-ask-keep onClick={() => setOpen(iso)}>
                       {w.weekdays[new Date(`${iso}T00:00:00Z`).getUTCDay()]} {dayMonth(iso, lang)}
                     </button>
                   </li>
@@ -217,12 +221,13 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
         )
       )}
       {chinese && views && <HowItWorks lang={lang} />}
+      <AskAi title={w.title(w.months[ym.month - 1], ym.year)} />
     </>
   )
   if (beside)
     return (
       <section className="plan-month mg-month mg-beside" ref={box} onKeyDown={onEsc}>
-        <div className="mg-main">{month}</div>
+        <div className="mg-main" data-ask data-ask-in={`${dw.datesTitle}: ${mw.culture[culture]}`}>{month}</div>
         <div className="mg-side">
           {shown ? (
             <DaySheet
@@ -241,7 +246,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
       </section>
     )
   return (
-    <section className="plan-month mg-month" ref={box}>
+    <section className="plan-month mg-month" ref={box} data-ask data-ask-in={shown ? undefined : `${dw.datesTitle}: ${mw.culture[culture]}`}>
       {month}
       {shown && (
         <DaySheet
@@ -257,33 +262,43 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   )
 }
 
-function Cell({ iso, weekday, trad, fests, dot, plan, today, selected, lang, onOpen }: {
+interface DayFacts {
   iso: string
-  weekday: number
   trad?: TradDay
   fests: DayFestival[]
   dot?: Dot
   plan?: PlanDay
   today: boolean
-  selected: boolean
   lang: Lang
-  onOpen: () => void
-}) {
+}
+
+const clashes = (plan?: PlanDay) => !!plan?.links.some((l) => l.kind === 'clash')
+
+/** All the small marks of a day's cell in words, the date first. */
+function saidOf({ iso, trad, fests, dot, plan, today, lang }: DayFacts): string[] {
   const dw = pick(CALENDAR_PAGE_WORDS, lang)
   const verdict = pick(AGREE_WORDS, lang).verdict
-  const day = Number(iso.slice(8))
-  const starting = fests.filter((f) => f.starts)
-  const label = starting.length ? shortName(starting[0], lang) : trad?.label
-  const clash = !!plan?.links.some((l) => l.kind === 'clash')
-  const said = [
+  return [
     dayMonth(iso, lang),
     today ? dw.today : '',
     trad?.full.text ?? '',
     trad?.labelSaid ?? '',
     ...fests.map((f) => (f.name ?? f.festival.names)[lang]),
     dot ? verdict[dot === 'bad' ? 'avoid' : dot] : '',
-    clash ? dw.clashMark : '',
+    clashes(plan) ? dw.clashMark : '',
   ].filter(Boolean)
+}
+
+function Cell({ iso, weekday, trad, fests, dot, plan, today, selected, said, lang, onOpen }: DayFacts & {
+  weekday: number
+  selected: boolean
+  said: string[]
+  onOpen: () => void
+}) {
+  const day = Number(iso.slice(8))
+  const starting = fests.filter((f) => f.starts)
+  const label = starting.length ? shortName(starting[0], lang) : trad?.label
+  const clash = clashes(plan)
   const cls = ['mg-day', weekday === 0 ? 'sun' : '', today ? 'today' : '', selected ? 'selected' : '', trad?.mark ? `mark-${trad.mark}` : ''].filter(Boolean).join(' ')
   return (
     <button className={cls} data-iso={iso} onClick={onOpen} aria-label={said.join(', ')} title={said.slice(1).join(' · ')}>

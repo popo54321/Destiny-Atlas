@@ -1,0 +1,22 @@
+/* "Ask AI", the quiet button at the end of a part of a page, and its panel. */
+.ask-ai { display: flex; justify-content: flex-end; margin-top: 0.6rem; }
+.ask-part { margin-top: 1.2rem; }
+.ask-part > h3:first-child { margin-top: 0; }
+.ask-ai-btn { min-height: 2.75rem; padding: 0.3rem 0.9rem; border: 1.5px solid var(--moo-pink-mid); border-radius: 999px; background: var(--card); color: var(--accent); font: inherit; font-size: 0.92rem; font-weight: 600; cursor: pointer; }
+.ask-ai-btn:hover { border-color: var(--accent); background: #fff5f8; }
+.ask-ai-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.ask-ai-panel { display: grid; gap: 0.6rem; }
+.ask-ai-panel p { margin: 0; }
+.ask-ai-panel > label { font-weight: 600; }
+.ask-ai-panel textarea { width: 100%; box-sizing: border-box; padding: 0.6rem 0.8rem; border: 1.5px solid var(--border); border-radius: 12px; background: var(--card); color: var(--text); font: inherit; font-size: 1rem; }
+.ask-ai-who { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
+.ask-ai-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.ask-ai-buttons .btn { min-height: 2.75rem; flex: 1 1 auto; }
+.ask-ai-said { min-height: 1.5rem; color: #1f6b3d; font-weight: 600; }
+.ask-ai-text { max-height: 40vh; overflow: auto; margin: 0.4rem 0 0; padding: 0.8rem; border: 1px solid var(--border); border-radius: 12px; font-family: var(--sans); font-size: 0.85rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media print { .ask-ai { display: none; } }
+/* Two small controls on one line: a link to open more, and "Ask AI". */
+.ask-row { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
+.ask-row .ask-ai { margin-top: 0; }
+/* Words for screen readers and for the copied text, where the page itself uses a colour. */
+.ask-lead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

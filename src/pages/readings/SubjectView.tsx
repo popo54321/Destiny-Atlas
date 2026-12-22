@@ -22,6 +22,7 @@ import { systemText } from '../../systems/systems.ts'
 import { themeStyle } from '../../systems/themes.ts'
 import { filterYear, yearAhead, type YearAhead } from '../../yearahead/yearAhead.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './subjects.css'
 
 export interface SubjectViewProps {
@@ -61,7 +62,7 @@ export default function SubjectView({ chart, person, arts: given, name, personId
   const from = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`
 
   const answer = (
-    <section className="card subject-answer" aria-live="polite">
+    <section className="card subject-answer" aria-live="polite" data-ask>
       <h2>{one || !said.arts.length ? w.name[subject] : w.page.when}</h2>
       {one && said.arts.length > 0 && (
         <>
@@ -80,7 +81,7 @@ export default function SubjectView({ chart, person, arts: given, name, personId
           {ya ? <Months months={subjectMonths(ya, subject)} w={w} empty /> : <p className="muted">{w.page.working}</p>}
         </>
       )}
-      <p className="subject-links">
+      <p className="subject-links" data-no-ask>
         <a className="btn secondary" href="#year">
           {w.page.year}
         </a>
@@ -89,11 +90,12 @@ export default function SubjectView({ chart, person, arts: given, name, personId
         </a>
       </p>
       {subject === 'health' && <p className="small subject-doctor">{w.page.doctor}</p>}
+      {one && said.arts.length > 0 && <AskAi title={w.name[subject]} />}
     </section>
   )
 
   return (
-    <div className="subject-view">
+    <div className="subject-view" data-ask data-ask-in={w.name[subject]}>
       <div className="adjust-options subject-chips" role="group" aria-label={w.page.pick}>
         {SUBJECTS.map((s) => (
           <button key={s} type="button" className={`person-chip${s === subject ? ' active' : ''}`} aria-pressed={s === subject} onClick={() => setSubject(s)}>
@@ -125,6 +127,7 @@ export default function SubjectView({ chart, person, arts: given, name, personId
       {!one && answer}
       {needTime.length > 0 && <p className="small muted">{w.page.needsTime(names(needTime), needTime.length === 1)}</p>}
       {none.length > 0 && <p className="small muted">{w.page.silent(names(none), none.length === 1)}</p>}
+      {said.arts.length > 1 && <AskAi title={`${w.name[subject]}: ${w.page.each}`} />}
       <button type="button" className="btn secondary subject-full" onClick={onArts}>
         {w.page.fullReadings}
       </button>
@@ -175,7 +178,7 @@ function ArtCard({ said: words, w, months }: { said: ArtSaid; w: SubjectWords; m
   const [lang] = useLang()
   const said = yearsFor(words, lang)
   return (
-    <article className="card art-theme subject-art" data-art={said.art} style={themeStyle(said.art)}>
+    <article className="card art-theme subject-art" data-art={said.art} style={themeStyle(said.art)} data-ask>
       <h4>
         {said.name}
         {said.ease && <span className={`subject-ease ease-${said.ease}`}>{w.ease[said.ease]}</span>}
@@ -187,7 +190,7 @@ function ArtCard({ said: words, w, months }: { said: ArtSaid; w: SubjectWords; m
         </p>
       )}
       {months && <Months months={months} w={w} />}
-      <Fold title={w.page.why(said.name)} className="subject-why">
+      <Fold title={w.page.why(said.name)} className="subject-why" eager>
         <p className="native">{said.term}</p>
         <ul>
           {said.why.map((t) => (
@@ -195,6 +198,7 @@ function ArtCard({ said: words, w, months }: { said: ArtSaid; w: SubjectWords; m
           ))}
         </ul>
       </Fold>
+      <AskAi title={said.name} />
     </article>
   )
 }

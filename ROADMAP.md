@@ -97,6 +97,7 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 | Waiting for J51 |
 | J53 | The year setting: พ.ศ. or ค.ศ., apart from the language, with AD and BE in English | `main` | J48 (done) | Done (#186) |
 | J54 | The last check of the live app, on every page, phone and computer (steps in [docs/last-check.md](docs/last-check.md)) | `main` | J46 and J47 (done) | Done (#193) |
+| J55 | "Ask AI" on every reading: a button that takes only its own section (Po, 22 December 2026) | `main` | J54 (done) | Done (#194) |
 
 **World expansion (J50–J52).** Po asked on 22 December 2026 to take Holy Moo west from Asia until it covers the whole globe, once the work open that day is done, with a research team first and then a team of experts for each art. The full plan, with Po's words, the briefs to paste and the list of what a finished art needs, is in `docs/world-expansion.md`. Read that file before taking any of these three jobs. Po has since decided that arts where something is drawn or cast (tarot, runes) stay out, as do arts that judge a person's name, and that English years are AD, never CE (22 December 2026, #182).
 
@@ -116,7 +117,7 @@ Status is one of: **Open** (anyone can take it), **Taken, <date>** (a chat is wo
    > **Done:** J<n>, <what it did in one line> (#<pull request>).
    > **Can start now:** the Open jobs, by number and name.
    > **Still waiting:** each Waiting job and what it waits for.
-   > **Left:** <how many> of 54 jobs not done.
+   > **Left:** <how many> of 55 jobs not done.
 
 Several chats can work at once. Two section jobs can both touch `src/sections/registry.ts`, `src/sections/planned/index.tsx` and the home page, so merge `main` into your branch just before you merge.
 
@@ -318,6 +319,7 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 22 December 2026 (#191): a fault a user reported. On a computer, Today's left column covered the list of people opened from the menu, and a greyed-out box on the export page showed through the "What to see" panel (Po found that one). Whichever column has a panel open now goes on top (`src/app/wide.css`).
 - 22 December 2026 (#192): J47 is done, all twelve design problems and all five bugs on its list. Full readings open on the plain reading, with the chart below. Places to pray shows its topics straight away, one line per place, and a "First time at a temple?" box. Good days folds the hours, Year ahead says a repeated text once, the birth-time choices are folded, and the 👁️ button says What to see. Good and bad have the same four names on every page. The same art is now called Indian everywhere.
 - 22 December 2026 (#193): J54 is done, the last check: every page, both languages, three widths, with and without a person. Fixed: words beside the tick boxes in Birth details that could not be tapped, copy buttons that failed without saying so, Thai direction names printed over other words in feng shui, the compass page wider than the phone, small lines that were hard to tap, and "today" on days that are not today. A real phone still has to show the rest: `docs/last-check.md`.
+- 22 December 2026 (#194): J55, asked for by Po: "every page every section about reading have it own export to AI button". Each part of a reading has an Ask AI button that takes only that part, folded text included, with a place for a question and a choice to leave out the name and birth details. It is on full readings and their sections, chart cards, Today, Good days, Calendar, Year ahead, Compatibility, lucky colours, life periods, lucky numbers, dreams, signs, the compass and house, clash year and birthday. Charms, Places to pray, Chants and Festivals are guides and have none. The Export page still makes the full file.
 - Left: J50 (research, under way), then J51 and J52.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.

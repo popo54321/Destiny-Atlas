@@ -12,6 +12,25 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Ask AI about any part of a reading',
+      notes: [
+        'Look for “Ask AI” under each part of a reading. It copies only that part, ready to paste into Claude, ChatGPT or Gemini.',
+        'You can type your own question first, and leave out the name and birth details. Nothing leaves your device until you paste or send it yourself.',
+        'Want everything in one file? The Export page still makes it.',
+      ],
+    },
+    th: {
+      title: 'ถาม AI ได้ทีละเรื่อง',
+      notes: [
+        'ใต้คำทำนายแต่ละส่วนมีปุ่ม “ถาม AI” กดแล้วคัดลอกเฉพาะส่วนนั้น เอาไปวางใน Claude, ChatGPT หรือ Gemini ได้เลย',
+        'พิมพ์คำถามของตัวเองก่อนได้ และเลือกไม่ใส่ชื่อกับวันเกิดก็ได้ ข้อมูลอยู่ในเครื่องจนกว่าจะเอาไปวางหรือส่งเอง',
+        'ถ้าอยากได้ทั้งหมดในไฟล์เดียว ใช้หน้า “เอาดวงไปถาม AI” ได้เหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Small faults fixed on many pages',
       notes: [
         'On Birth details, tapping the words beside a tick box now ticks it.',

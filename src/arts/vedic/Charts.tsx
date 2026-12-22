@@ -17,6 +17,8 @@ export interface ChartProps {
   /** The art's own name for the chart, shown small and grey under the title. */
   term?: string
   lagnaSign: number
+  /** What the drawing shows, in words, for "Ask AI". */
+  say?: string
   /** Marks per sign (0 Aries to 11 Pisces). */
   marks: ChartMark[][]
   lagnaKnown: boolean
@@ -64,12 +66,12 @@ function Labels({ x, y, marks, width }: { x: number; y: number; marks: ChartMark
   )
 }
 
-export function NorthChart({ title, term, lagnaSign, marks }: ChartProps) {
+export function NorthChart({ title, term, say, lagnaSign, marks }: ChartProps) {
   const [lang] = useLang()
   const th = lang === 'th'
   return (
     <figure className="vd-chart">
-      <svg viewBox={`-2 -2 ${S + 4} ${S + 4}`} role="img" aria-label={th ? `${title} แบบอินเดียเหนือ` : `${title}, North Indian style`}>
+      <svg viewBox={`-2 -2 ${S + 4} ${S + 4}`} role="img" data-ask-say={say} aria-label={th ? `${title} แบบอินเดียเหนือ` : `${title}, North Indian style`}>
         <rect x={0} y={0} width={S} height={S} className="vd-frame" />
         <line x1={0} y1={0} x2={S} y2={S} className="vd-line" />
         <line x1={S} y1={0} x2={0} y2={S} className="vd-line" />
@@ -101,13 +103,13 @@ const SOUTH: [number, number][] = [
   [1, 0], [2, 0], [3, 0], [3, 1], [3, 2], [3, 3], [2, 3], [1, 3], [0, 3], [0, 2], [0, 1], [0, 0],
 ]
 
-export function SouthChart({ title, term, lagnaSign, marks, lagnaKnown }: ChartProps) {
+export function SouthChart({ title, term, say, lagnaSign, marks, lagnaKnown }: ChartProps) {
   const c = S / 4
   const [lang] = useLang()
   const th = lang === 'th'
   return (
     <figure className="vd-chart">
-      <svg viewBox={`-2 -2 ${S + 4} ${S + 4}`} role="img" aria-label={th ? `${title} แบบอินเดียใต้` : `${title}, South Indian style`}>
+      <svg viewBox={`-2 -2 ${S + 4} ${S + 4}`} role="img" data-ask-say={say} aria-label={th ? `${title} แบบอินเดียใต้` : `${title}, South Indian style`}>
         {SOUTH.map(([col, row], sign) => (
           <g key={sign}>
             <rect x={col * c} y={row * c} width={c} height={c} className={sign === lagnaSign ? 'vd-cell vd-asc' : 'vd-cell'} />

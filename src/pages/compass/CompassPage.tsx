@@ -27,6 +27,7 @@ import { useCompass } from './useCompass.ts'
 import { COMPASS_WORDS } from './words.ts'
 import type { CompassWords } from './words.types.ts'
 import './compass.css'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 /** A bearing as people read it: "180°", "172.5°". */
 const deg = (n: number) => `${Math.round(n * 10) / 10}°`
@@ -152,10 +153,11 @@ function FindCard({ stance, setStance, onUse, win, condo }: { condo: boolean; st
 function AnswerCard({ a, condo, w, lang, name, onAgain, onSave, saved, go }: { a: HouseAnswer; condo: boolean; w: CompassWords; lang: Lang; name: string; onAgain: () => void; onSave: () => void; saved: string | null; go: (tab: string) => void }) {
   const titleId = useId()
   const places = (ps: Palace[]) => w.places(ps.map((p) => palaceName(p, lang)))
+  const title = (condo ? w.answerTitleCondo : w.answerTitle)(a.facing.dir, deg(a.facingDeg))
   const busy = a.money.filter((p) => !a.touchy.includes(p))
   return (
-    <section className="card compass-answer" aria-labelledby={titleId}>
-      <h3 id={titleId}>🧭 {(condo ? w.answerTitleCondo : w.answerTitle)(a.facing.dir, deg(a.facingDeg))}</h3>
+    <section className="card compass-answer" aria-labelledby={titleId} data-ask>
+      <h3 id={titleId}>🧭 {title}</h3>
       <p>
         {w.answerBack(a.sitting.dir)}{' '}
         <span className="compass-term">
@@ -186,7 +188,7 @@ function AnswerCard({ a, condo, w, lang, name, onAgain, onSave, saved, go }: { a
           {w.fit({ name, fits: a.fit.fits, group: a.fit.personGroup })} {w.fitFront(mansionWords(a.fit.front, lang))}
         </p>
       ) : (
-        <p className="small">
+        <p className="small" data-no-ask>
           {w.noPerson}{' '}
           <button type="button" className="btn secondary" onClick={() => go('people')}>
             {w.addDetails}
@@ -214,6 +216,7 @@ function AnswerCard({ a, condo, w, lang, name, onAgain, onSave, saved, go }: { a
           </button>
         )}
       </p>
+      <AskAi title={title} people={a.fit ? undefined : []} />
     </section>
   )
 }
@@ -226,7 +229,7 @@ function Why({ a, w, lang, sections }: { a: HouseAnswer; w: CompassWords; lang: 
       <p className="small">{w.gridHelp}</p>
       <div className="compass-why">
         <NatalGrid chart={a.chart} sectors={a.sectors} selected={sel} onPick={setSel} />
-        <div className="compass-sector small" aria-live="polite">
+        <div className="compass-sector small" aria-live="polite" data-ask>
           <h4>{cap(palaceName(sel, lang))}</h4>
           <p>
             <b>{s.sentence}</b>
@@ -241,6 +244,7 @@ function Why({ a, w, lang, sections }: { a: HouseAnswer; w: CompassWords; lang: 
               <b>{w.balance}:</b> {x}
             </p>
           ))}
+          <AskAi title={cap(palaceName(sel, lang))} people={[]} />
         </div>
       </div>
       <p className="small">
@@ -266,15 +270,16 @@ export default function CompassPage({ go, win }: TabProps & { win?: CompassWindo
   const [saved, setSaved] = useState<string | null>(null)
   const year = typedYear(yearText)
   const per = periodFor(year)
+  const summary = w.summary({ condo, stance, year, from: per.from, to: per.to })
   const answer = useMemo(() => (facing === null ? null : houseAnswer(facing, per.period, lang, chart ?? null, year)), [facing, per.period, lang, chart, year])
   const sections = useMemo(() => (answer ? houseSections(answer, w.homeName, lang, chart ?? null) : []), [answer, w.homeName, lang, chart])
   return (
-    <div className="shelf-page compass-page">
+    <div className="shelf-page compass-page" data-ask-in={answer ? `${(condo ? w.answerTitleCondo : w.answerTitle)(answer.facing.dir, deg(answer.facingDeg))} · ${summary}` : undefined}>
       <ShelfIntro pose="compass" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
         {!lens.has('flyingstars') && <p className="small">{w.lensNote(lensLabel(lens.lens, lang))}</p>}
       </ShelfIntro>
-      <AdjustRow summary={w.summary({ condo, stance, year, from: per.from, to: per.to })} title={w.adjustTitle}>
+      <AdjustRow summary={summary} title={w.adjustTitle}>
         <ChoiceList label={w.homeType} options={[{ id: 'house', label: w.house }, { id: 'condo', label: w.condo }]} value={condo ? 'condo' : 'house'} onChange={(v) => { setCondo(v === 'condo'); setSaved(null) }} />
         <ChoiceList label={w.stanceLabel} options={STANCES.map((id) => ({ id, label: (condo ? w.stanceCondo : w.stance)[id] }))} value={stance} onChange={setStance} />
         <label>
