@@ -11,6 +11,7 @@ export { MOVERS, MOVE_AFTER, MOVE_LEAD, houseFrom, isStrong, movesBetween, moves
 export type { Move, Mover } from './thai/moves.ts'
 export { MOVE_TEXT, type MoveMark } from './thai/movesText.ts'
 export { HOUSE_PART } from './thai/dailyTexts.ts'
+export { TWO_WAYS } from './thai/twoWays.ts'
 export { SIGN_EN }
 export type { ThaiChart }
 

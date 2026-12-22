@@ -27,6 +27,7 @@ export function artWeight(art: ArtId, person: GdPerson | null): { weight: number
 
 /** One art's verdict as a topic score. */
 export function scoreOf(a: ArtDay, person: GdPerson | null): ArtScore {
+  if (a.noView) return { art: a.art, tradition: ART_BASE[a.art].tradition, score: null, ...artWeight(a.art, person) }
   const banned = isBanned(a)
   const score = banned ? -2 : GRADE_SCORE[a.grade]
   const why = score > 0 ? a.reasons[0] : score < 0 ? (a.bans?.[0] ?? a.warnings[0]) : undefined

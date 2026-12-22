@@ -4,6 +4,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { ART_VIEWS } from '../../arts/views.ts'
+import { isLate } from '../../arts/load.ts'
 import { groupText, readyArts, type GroupInfo } from '../../systems/groups.ts'
 import { useLang, pick } from '../../i18n/lang.ts'
 import { useNameEntry } from '../../arts/personData.ts'
@@ -108,7 +109,11 @@ export default function GroupPage({
           </h2>
           <details className="read-origin small">
             <summary>{pick(W).whereFrom}</summary>
-            <p>{g.origin}</p>
+            {/* The culture's text is about its first arts; an art that came later brings its own. */}
+            {!arts.every(isLate) && <p>{g.origin}</p>}
+            {arts.filter(isLate).map((id) => (
+              <p key={id}>{systemText(id, lang).origin}</p>
+            ))}
           </details>
         </header>
       )}

@@ -33,6 +33,7 @@ export const charts: SectionModule = {
     { id: 'match', label: { en: W.en.compatibility, th: W.th.compatibility }, icon: '🤝', note: { en: W.en.compareTwoSavedPeople, th: W.th.compareTwoSavedPeople }, Page: lazyPage(() => import('../../pages/match/MatchPage.tsx')) },
     { id: 'gooddays', label: { en: W.en.goodDays, th: W.th.goodDays }, icon: '⭐', note: { en: W.en.findTheBestDays, th: W.th.findTheBestDays }, Page: lazyPage(() => import('../../pages/gooddays/GoodDaysView.tsx')) },
     { id: 'calendar', label: { en: W.en.calendar, th: W.th.calendar }, icon: '📅', note: { en: W.en.calendarNote, th: W.th.calendarNote }, Page: lazyPage(() => import('../../pages/calendar/CalendarPage.tsx')) },
+    { id: 'monthdays', label: { en: W.en.monthDays, th: W.th.monthDays }, icon: '🌙', note: { en: W.en.monthDaysNote, th: W.th.monthDaysNote }, Page: lazyPage<TabProps>(() => import('../../pages/monthdays/MonthDaysPage.tsx')) },
     { id: 'export', label: { en: W.en.export, th: W.th.export }, icon: '📤', note: { en: W.en.exportNote, th: W.th.exportNote }, Page: lazyPage(() => import('../../pages/export/ExportPage.tsx')) },
   ],
 }

@@ -25,9 +25,9 @@ export default function LensNote<T extends string>({ options, filter, names, onA
 }
 
 /** On a page that is all done the Thai way: a line saying so for someone who didn't choose Thai (J99). */
-export function ThaiWay() {
+export function ThaiWay({ text }: { /** The page's own words for it, when it also has other peoples' entries. */ text?: string }) {
   const [lang] = useLang()
   const { lens } = useLens()
   useFollowed()
-  return shownOrigins(lens).includes('thai') ? null : <p className="small muted lens-only">{pick(LENS_WORDS, lang).thaiWay}</p>
+  return shownOrigins(lens).includes('thai') ? null : <p className="small muted lens-only">{text ?? pick(LENS_WORDS, lang).thaiWay}</p>
 }

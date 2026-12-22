@@ -64,8 +64,8 @@ describe('the Short readings page', () => {
     show()
     // Every small art, in the order of the page: birth, today, then the year.
     expect(folds().map((f) => f.querySelector('.fold-title')?.textContent)).toEqual([
-      'Thai seven numbers', 'Maya day count (Cholq’ij)', 'The medieval moon book', 'The Moon when you were born',
-      'Today in the medieval moon book', 'Good days in an old Greek poem', 'Medieval Europe’s unlucky dates', 'Today in the Maya day count',
+      'Thai seven numbers', 'Maya day count (Cholq’ij)', 'The medieval moon book', 'The Moon when you were born', 'The Turkic animal year', 'The Akan birth weekday',
+      'Today in the medieval moon book', 'Good days in an old Greek poem', 'Medieval Europe’s unlucky dates', 'Today in the Maya day count', 'Today’s name in the Zoroastrian calendar', 'First sight of the new moon', 'The nine-day count of Bénin', 'The nights of the moon in Hawaiʻi', 'The old Chechen and Ingush week',
       'Korea’s New Year fortune book', 'The Maya year, the same for everyone', 'Korea’s three careful years',
     ])
     expect(folds()).toHaveLength(SMALL_ARTS.length)

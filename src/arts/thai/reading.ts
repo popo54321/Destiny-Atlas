@@ -1,18 +1,17 @@
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { DAY_PLANET_BODY, DAY_PLANET_TH, S, SIGN_EN, fmtThaiDeg, upcomingTransits, type Body, type DayPlanet, type ThaiChart, type ThaiPlanet, type YMD } from './thai.ts'
-import { DIGNITY_TEXT, WEEKDAY_TEXT } from './texts.ts'
+import { WEEKDAY_TEXT } from './texts.ts'
+import { changeSoon, stretches } from './chapter.ts'
+import { DEEPER_WORDS, type DeeperWords } from './deeperWords.ts'
+import { dignityScore, partsOfLife, verdictOf, weigh } from './weigh.ts'
 import { EN, THAI_WORDS, type PlainLink, type Point, type ThaiWords } from './words.ts'
 
 export const fmtDate = (d: YMD) => EN.date(d)
 
 const bodyOf = (p: DayPlanet): Body => DAY_PLANET_BODY[p]
 
-export function dignityScore(p: ThaiPlanet): number {
-  return p.dignities.reduce((s, d) => s + DIGNITY_TEXT[d].strength, 0)
-}
-
-function planetPara(c: ThaiChart, p: ThaiPlanet, w: ThaiWords): string {
+function planetPara(c: ThaiChart, p: ThaiPlanet, w: ThaiWords, deeper: DeeperWords): string {
   const t = w.planetText[p.key]
   const parts = [w.planet.head(p)]
   if (p.house) parts.push(w.planet.inHouse(p.house))
@@ -26,11 +25,15 @@ function planetPara(c: ThaiChart, p: ThaiPlanet, w: ThaiWords): string {
     const ruled = c.houses.filter((h) => bodyOf(h.lord) === p.key).map((h) => h.house)
     if (ruled.length) parts.push(w.planet.lordOf(ruled))
   }
+  // Standing and house together come last, as the planet's one conclusion.
+  const verdict = weigh(p)
+  if (verdict) parts.push(deeper.weigh.sum(p.house!, verdict))
   return parts.join(' ')
 }
 
 export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
   const w = pick(THAI_WORDS, lang)
+  const deeper = DEEPER_WORDS[lang]
   const sections: ReadingSection[] = []
   const lagnaSign = c.lagna?.sign
   const moon = c.planets.find((p) => p.key === 'moon')!
@@ -60,15 +63,17 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
     const lord = c.houses[0].lord
     const lp = c.planets.find((p) => p.key === bodyOf(lord))!
     const score = dignityScore(lp)
+    const verdict = verdictOf(lp, lp.house!)
     const L = w.lord
     sections.push({
       id: 'lord',
       title: L.title,
       native: L.native,
-      paragraphs: [L.p1({ lord, sign: lp.sign, house: lp.house! }), score > 0 ? L.strong(lp.dignities) : score < 0 ? L.weak(lp.dignities) : L.even],
-      tone: score > 0 ? 'favourable' : score < 0 ? 'challenging' : 'mixed',
+      paragraphs: [L.p1({ lord, sign: lp.sign, house: lp.house! }), score > 0 ? L.strong(lp.dignities) : score < 0 ? L.weak(lp.dignities) : L.even, deeper.weigh.sum(lp.house!, verdict)],
+      // Strong in a house of effort, or weak in one that helps, is neither easy nor hard.
+      tone: verdict === 'point' ? 'favourable' : verdict === 'practice' || verdict === 'unhurried' ? 'challenging' : 'mixed',
       plainTitle: L.plainTitle,
-      plain: [L.plain1(lp.house!), score > 0 ? L.plainStrong : score < 0 ? L.plainWeak : L.plainEven],
+      plain: [L.plain1(lp.house!), deeper.weigh.life(verdict, lp.house!)],
     })
   }
 
@@ -78,7 +83,7 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
     title: w.planets.title,
     native: w.planets.native,
     paragraphs: [w.planets.intro],
-    bullets: c.planets.map((p) => planetPara(c, p, w)),
+    bullets: c.planets.map((p) => planetPara(c, p, w, deeper)),
     plainTitle: w.planets.plainTitle,
     plain: planetsPlain(c, w),
   })
@@ -144,7 +149,7 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
       native: w.houses.native,
       paragraphs: [w.houses.intro],
       plainTitle: w.houses.plainTitle,
-      plain: housesPlain(c, w),
+      plain: housesPlain(c, w, deeper),
       bullets: c.houses.map((h) => {
         const lp = c.planets.find((p) => p.key === bodyOf(h.lord))!
         return w.houses.bullet({ house: h.house, sign: h.sign, lord: h.lord, lordHouse: h.lordHouse, score: dignityScore(lp), bodies: h.bodies })
@@ -195,17 +200,25 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
   const m = c.maha
   const yearLord = c.taksaYear.planet
   const P = w.periods
+  const D = deeper.chapter
+  const { main, sub } = stretches(c)
+  const soon = changeSoon(c)
+  const theme = (p: DayPlanet) => w.plainMaha[p].theme
   sections.push({
     id: 'periods',
     title: P.title,
     native: P.native,
     paragraphs: [
-      P.p1({ planet: m.lord.planet, start: m.lord.start, end: m.lord.end }),
-      P.p2({ planet: m.sub.planet, start: m.sub.start, end: m.sub.end }),
+      `${P.p1({ planet: m.lord.planet, start: m.lord.start, end: m.lord.end })} ${D.placeNote(main.place, main.tone)}`,
+      `${P.p2({ planet: m.sub.planet, start: m.sub.start, end: m.sub.end })} ${D.placeNote(sub.place, sub.tone)}`,
       P.p3(c.age, yearLord),
     ],
     plainTitle: P.plainTitle,
-    plain: [P.plain1(m.lord.planet, m.lord.end), P.plain2(m.sub.planet, m.sub.end), P.plain3(yearLord)],
+    plain: [
+      [P.plain1(main.planet, main.end), ...(soon ? [D.soon(soon, theme(soon.planet))] : [])].join(' '),
+      `${sub.planet === main.planet ? D.same(w.date(sub.end)) : D.sub(theme(sub.planet), w.date(sub.end))} ${D.subTone[sub.tone]}`,
+      P.plain3(yearLord),
+    ],
     bullets: c.mahaRound.map((r) => P.bullet(r)),
   })
 
@@ -278,14 +291,17 @@ function relationsPlain(links: PlainLink[], w: ThaiWords): string[] {
   return out
 }
 
-function housesPlain(c: ThaiChart, w: ThaiWords): string[] {
-  const scoreOf = (lord: DayPlanet) => dignityScore(c.planets.find((p) => p.key === bodyOf(lord))!)
-  const easy = c.houses!.filter((h) => scoreOf(h.lord) > 0).map((h) => w.plainArea[h.house - 1]).slice(0, 4)
-  const hard = c.houses!.filter((h) => scoreOf(h.lord) < 0).map((h) => w.plainArea[h.house - 1]).slice(0, 4)
+function housesPlain(c: ThaiChart, w: ThaiWords, deeper: DeeperWords): string[] {
+  const D = deeper.weigh
+  const p = partsOfLife(c, (h) => c.planets.find((x) => x.key === bodyOf(c.houses![h - 1].lord))!)
+  const names = (hs: number[]) => hs.map((h) => w.plainArea[h - 1]).slice(0, 4)
+  // Three short paragraphs at most: what goes well, then what to take slowly.
+  const well = [p.easy.length && w.houses.plainEasy(names(p.easy)), p.earned.length && D.earned(names(p.earned)), p.handles.length && D.handles(p.handles)].filter(Boolean)
+  const slow = [p.hard.length && w.houses.plainHard(names(p.hard)), p.ready.length && D.ready(p.ready)].filter(Boolean)
   const out = [w.houses.plainIntro]
-  if (easy.length) out.push(w.houses.plainEasy(easy))
-  if (hard.length) out.push(w.houses.plainHard(hard))
-  if (!easy.length && !hard.length) out.push(w.houses.plainNone)
+  if (well.length) out.push(well.join(' '))
+  if (slow.length) out.push(slow.join(' '))
+  if (out.length === 1) out.push(w.houses.plainNone)
   return out
 }
 

@@ -2,6 +2,7 @@
 // every purpose has topics, the traditions group the arts as planned, and a day's rows and the
 // nearest agreed day come out whole. Also the saved tradition (bazi.tradition.v1).
 import { describe, expect, it } from 'vitest'
+import '../../arts/everyArt.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { ART_BASE } from '../../arts/base.ts'
 import { ARTS } from '../../arts/registry.ts'
@@ -31,10 +32,10 @@ describe('the arts together, by tradition', () => {
     }
   })
 
-  it('groups the nine arts into five traditions', () => {
+  it('groups the arts into five traditions', () => {
     const by = (t: string) => Object.values(ART_BASE).filter((b) => b.tradition === t).map((b) => b.id).sort()
     expect(by('chinese')).toEqual(['bazi', 'flyingstars', 'ziwei'])
-    expect(by('japanese')).toEqual(['ninestar'])
+    expect(by('japanese')).toEqual(['ninestar', 'sukuyo'])
     expect(by('korean')).toEqual(['saju'])
     expect(by('thaiIndian')).toEqual(['thai', 'vedic'])
     expect(by('western')).toEqual(['numerology', 'western'])

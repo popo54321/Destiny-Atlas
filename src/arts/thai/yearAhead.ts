@@ -11,6 +11,7 @@ import type { Tone } from '../../core/tone/index.ts'
 import { msOf, ymdOf } from '../../yearahead/dates.ts'
 import type { ArtMonth, YaEvent } from '../../yearahead/types.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
+import { periodTone, placeOf } from './chapter.ts'
 import { thaiChart, upcomingTransits, type Body, type DayPlanet, type ThaiChart } from './thai.ts'
 import type { ThaiPeriod, ThaiPoint, ThaiTrigger } from './yearAheadWords.ts'
 
@@ -20,11 +21,6 @@ export interface ThaiWindow {
   highlights: Highlight[]
   periods: ThaiPeriod[]
 }
-
-/** The planet's own places in the birth ทักษา that help (ศรี เดช มนตรี), as the reading names them, and the one that hurts. */
-const HELPS = ['ศรี', 'เดช', 'มนตรี']
-const placeOf = (c: ThaiChart, planet: DayPlanet) => (Object.keys(c.taksa) as S.TaksaPlace[]).find((k) => c.taksa[k] === planet)!
-export const periodTone = (place: S.TaksaPlace): Tone => (place === 'กาลกิณี' ? 'hard' : HELPS.includes(place) ? 'good' : 'mixed')
 
 /** A library moment (Bangkok mean time, UTC+06:42) as a time. */
 const timeOf = (m: S.Moment) => (m.jdn - 2_440_588) * 86_400_000 + (m.minute - 402) * 60_000

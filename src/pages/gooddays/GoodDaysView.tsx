@@ -81,7 +81,9 @@ function GoodDays() {
   const who = chart.view
   const [lang] = useLang()
   const w = pickWords(W, lang)
-  const [savedArt, setArtState] = useState<Choice>(loadArt)
+  // A festival's "find a good day" link sets the first search (handoff.ts).
+  const [ask] = useState(peekGoodDaysAsk)
+  const [savedArt, setArtState] = useState<Choice>(() => ask?.art ?? loadArt())
   // The app-wide choice of what to see (ROADMAP J16) limits the arts. Several arts are read
   // together only when the person combines them; otherwise the page reads one art at a time.
   const lens = useLens()
@@ -97,8 +99,6 @@ function GoodDays() {
     setArtState(a)
     write(KEYS.goodDaysArt, a) // storage full or blocked: the choice still holds for this visit
   }
-  // A festival's "find a good day" link sets the first search (handoff.ts).
-  const [ask] = useState(peekGoodDaysAsk)
   useEffect(clearGoodDaysAsk, [])
   const [purposeId, setPurposeId] = useState(ask && purposeById(ask.purpose) ? ask.purpose : 'contract')
   const [from, setFrom] = useState(ask?.from ?? today())

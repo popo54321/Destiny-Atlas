@@ -18,3 +18,11 @@
 .names-ranked .small { grid-column: 1 / -1; }
 
 .names-field select { min-height: 2.75rem; }
+
+/* What numbers and weekday colours mean elsewhere. */
+.names-else + .names-else, .names-else + p + .names-else, p + .names-else { margin-top: 0.9rem; }
+.names-else h4, .names-else p { margin: 0 0 0.2rem; overflow-wrap: anywhere; }
+.names-week { display: grid; gap: 0.25rem; margin: 0.4rem 0 0; }
+.names-week > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.6rem; }
+.names-week dd { margin: 0; }
+.names-dot { display: inline-block; width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 1px solid #8a7b7b; vertical-align: -0.2rem; }

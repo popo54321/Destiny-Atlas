@@ -32,6 +32,13 @@ const EN: NamesWords = {
   rowCarPair: (pair) => `pair ${pair}, not for a car`,
   rowHouse: (n) => `digits add down to ${n}`,
   goodDay: { phone: 'Find a good day to start a new number', plate: 'Find a good day for a new plate' },
+  thaiResult: 'The checks on this page are done the Thai way, whatever you chose under “What to see”. What numbers mean elsewhere is at the end.',
+  elsewhereTitle: 'What numbers mean elsewhere',
+  yourNumber: (typed) => `About your number, ${typed}`,
+  elsewhereSame: 'This doesn’t change the Thai result above.',
+  weekTitle: 'Colours of the week elsewhere',
+  weekIntro: 'How two other peoples colour the days. These aren’t your lucky colours; those come from your birth details.',
+  weekdays: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
 }
 
 export const NAMES_WORDS = { en: EN, th: TH }

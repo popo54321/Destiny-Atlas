@@ -24,6 +24,7 @@ const EN: AppWords = {
   placeMore: 'More',
   subCalendar: 'Calendar',
   subGoodDays: 'Find a good day for…',
+  subMonthDays: 'Best days by month',
   reminders: 'Reminders',
   remindersNote: 'Holy days, festivals, good days and the day’s colour',
   wallpaper: 'Lucky wallpaper',

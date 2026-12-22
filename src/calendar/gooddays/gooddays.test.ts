@@ -1,5 +1,6 @@
 // Good days finder: one checked case per art, each against a published source, plus the combiner.
 import { describe, expect, it } from 'vitest'
+import '../../arts/everyArt.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { PURPOSES } from '../purposes.ts'
 import { gdPerson, type GdPerson } from './person.ts'
@@ -232,7 +233,7 @@ describe('combining the arts', () => {
   it('combines the arts by tradition: five traditions, each an average of its arts', () => {
     const by = (g: Partial<Record<ArtId, ArtDay['grade']>>, rest: ArtDay['grade'] = 'Fair') => combine(ART_ORDER.map((id) => a(id, g[id] ?? rest)))
     // Every art Good: 1 on average, Very good (0.5 or more).
-    expect(by({}, 'Good')).toMatchObject({ grade: 'Excellent', agree: 9, against: 0 })
+    expect(by({}, 'Good')).toMatchObject({ grade: 'Excellent', agree: 10, against: 0 })
     // One Chinese art Good, the rest Fair: Chinese 0.25; the other traditions say "neither" and are left out.
     expect(by({ bazi: 'Good' }).grade).toBe('Good')
     // Every art Fair: no tradition has a view either way, Mixed.
@@ -255,7 +256,7 @@ describe('combining the arts', () => {
     const purpose = PURPOSES.find((p) => p.id === 'move')!
     const days = findDays(ART_ORDER, { purpose, from: { year: 2026, month: 12, day: 15 }, days: 30, person: po, place: BANGKOK })
     expect(days).toHaveLength(30)
-    expect(days.every((d) => d.arts.length === 9)).toBe(true)
+    expect(days.every((d) => d.arts.length === 10)).toBe(true)
     const ranked = rankDays(days)
     expect(ranked.every((d) => d.grade !== 'Avoid')).toBe(true)
     for (let i = 1; i < ranked.length; i++) expect(ranked[i - 1].score).toBeGreaterThanOrEqual(ranked[i].score)

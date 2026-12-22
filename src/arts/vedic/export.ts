@@ -3,6 +3,8 @@
 import { LUNAR_MONTHS, TARAS, bestMidday, panchangMonth, personalParts, type PanchangDay } from './panchang.ts'
 import { vedicExtras, vedicFromChart, vedicReading, vedicText } from './reading.ts'
 import { NAKSHATRAS, RASHI, SIGN_EN, VARA, YOGAS, karanaName, subPeriods, tithiName, type VedicChart } from './vedic.ts'
+import { specialRuns } from './specialDays.ts'
+import { SPECIAL_DAYS } from './specialDaysWords.ts'
 import { byMonths, cached, dateTimeIn, isoIn, offsetLabel, timeOn, type ExportCtx, type ExportPerson } from '../../export/calendar/context.ts'
 import { dashList as list } from '../../core/text/index.ts'
 import { WEEKDAY, type DayRef } from '../../export/calendar/range.ts'
@@ -84,7 +86,7 @@ export const vedicExport: ArtExport = {
         `${t(x.yamaganda[0])}–${t(x.yamaganda[1])}`,
         `${t(x.gulika[0])}–${t(x.gulika[1])}`,
         mid ? `${t(mid[0])}–${t(mid[1])}` : 'not used on Wednesday',
-        list([...x.special, x.sankranti && `Sun enters ${RASHI[x.sankranti.sign]} ${t(x.sankranti.at)}`]),
+        list([...x.special, ...specialRuns(x).map((r) => `${[r.kind, ...r.also].map((k) => SPECIAL_DAYS.en.term[k]).join(' + ')} ${t(r.from)}–${t(r.to)}`), x.sankranti && `Sun enters ${RASHI[x.sankranti.sign]} ${t(x.sankranti.at)}`]),
         `${x.general}${x.cautions.length ? ` (${x.cautions.join(', ')})` : ''}`,
         personalParts(moon.nak, moon.sign, x)
           .map((p, i) => `${i ? `from ${t(p.from)} ` : ''}${TARAS[p.tara].name} tara ${TARAS[p.tara].en}; Moon ${p.houses.join(' then ')} from your Moon, ${p.cb.label}`)

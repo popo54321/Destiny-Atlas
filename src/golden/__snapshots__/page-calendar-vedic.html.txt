@@ -71,6 +71,8 @@
 </i> <!-- -->difficult for Po (bad star or Moon 8th)</span>
 <span>
 <b class="vd-mark holy">Ekadashi</b> <!-- -->fasting day and other holy days</span>
+<span>
+<b class="vd-mark gold">Gold</b> <!-- -->a day people buy gold or start saving</span>
 </div>
 <div class="grid">
 <div class="wd">Sun</div>
@@ -250,6 +252,46 @@
 <span class="vd-tithi" title="Ashtami · Hasta">waning 8</span>
 </button>
 </div>
+<details class="vd-month-special">
+<summary>Special days this month</summary>
+<dl class="small">
+<div>
+<dt>
+<b>A very good time to begin</b> <span class="cal-term">Amrita Siddhi</span>
+</dt>
+<dd>Fri 18:<!-- --> <!-- -->17:40–06:35 (next day)</dd>
+</div>
+<div>
+<dt>
+<b>What you do now is said to happen twice</b> <span class="cal-term">Dwipushkar</span>
+</dt>
+<dd>Sat 5:<!-- --> <!-- -->06:27–13:19</dd>
+</div>
+<div>
+<dt>
+<b>What you do now is said to happen three times</b> <span class="cal-term">Tripushkar</span>
+</dt>
+<dd>Tue 29:<!-- --> <!-- -->17:13–06:40 (next day)</dd>
+</div>
+<div>
+<dt>
+<b>Good for most things</b> <span class="cal-term">Sarvartha Siddhi</span>
+</dt>
+<dd>Sat 5:<!-- --> <!-- -->13:19–06:28 (next day)</dd>
+<dd>Mon 7:<!-- --> <!-- -->17:18–06:29 (next day)</dd>
+<dd>Sun 13:<!-- --> <!-- -->06:32–07:42</dd>
+<dd>Mon 14:<!-- --> <!-- -->06:32–10:42</dd>
+<dd>Sun 20:<!-- --> <!-- -->06:35–16:26</dd>
+<dd>Tue 22:<!-- --> <!-- -->06:36–12:15</dd>
+<dd>Wed 23:<!-- --> <!-- -->06:37–09:27</dd>
+<dd>Wed 23:<!-- --> <!-- -->09:27–06:23 (next day)</dd>
+<dd>Thu 24:<!-- --> <!-- -->03:17–06:38 (next day)</dd>
+<dd>Fri 25:<!-- --> <!-- -->06:38–00:20 (next day)</dd>
+<dd>Wed 30:<!-- --> <!-- -->17:07–06:40 (next day)</dd>
+</div>
+</dl>
+<p class="small muted">Open a day to see what to do with it.</p>
+</details>
 <section>
 <h3>How to read this calendar</h3>
 <ul class="small">
@@ -336,6 +378,8 @@
 </i> <!-- -->difficult for Po (bad star or Moon 8th)</span>
 <span>
 <b class="vd-mark holy">เอกาทศี</b> <!-- -->วันถือศีลอดและวันศักดิ์สิทธิ์อื่นๆ</span>
+<span>
+<b class="vd-mark gold">Gold</b> <!-- -->a day people buy gold or start saving</span>
 </div>
 <div class="grid">
 <div class="wd">Sun</div>
@@ -515,6 +559,46 @@
 <span class="vd-tithi" title="Ashtami · Hasta">waning 8</span>
 </button>
 </div>
+<details class="vd-month-special">
+<summary>Special days this month</summary>
+<dl class="small">
+<div>
+<dt>
+<b>A very good time to begin</b> <span class="cal-term">Amrita Siddhi</span>
+</dt>
+<dd>Fri 18:<!-- --> <!-- -->17:40–06:35 (next day)</dd>
+</div>
+<div>
+<dt>
+<b>What you do now is said to happen twice</b> <span class="cal-term">Dwipushkar</span>
+</dt>
+<dd>Sat 5:<!-- --> <!-- -->06:27–13:19</dd>
+</div>
+<div>
+<dt>
+<b>What you do now is said to happen three times</b> <span class="cal-term">Tripushkar</span>
+</dt>
+<dd>Tue 29:<!-- --> <!-- -->17:13–06:40 (next day)</dd>
+</div>
+<div>
+<dt>
+<b>Good for most things</b> <span class="cal-term">Sarvartha Siddhi</span>
+</dt>
+<dd>Sat 5:<!-- --> <!-- -->13:19–06:28 (next day)</dd>
+<dd>Mon 7:<!-- --> <!-- -->17:18–06:29 (next day)</dd>
+<dd>Sun 13:<!-- --> <!-- -->06:32–07:42</dd>
+<dd>Mon 14:<!-- --> <!-- -->06:32–10:42</dd>
+<dd>Sun 20:<!-- --> <!-- -->06:35–16:26</dd>
+<dd>Tue 22:<!-- --> <!-- -->06:36–12:15</dd>
+<dd>Wed 23:<!-- --> <!-- -->06:37–09:27</dd>
+<dd>Wed 23:<!-- --> <!-- -->09:27–06:23 (next day)</dd>
+<dd>Thu 24:<!-- --> <!-- -->03:17–06:38 (next day)</dd>
+<dd>Fri 25:<!-- --> <!-- -->06:38–00:20 (next day)</dd>
+<dd>Wed 30:<!-- --> <!-- -->17:07–06:40 (next day)</dd>
+</div>
+</dl>
+<p class="small muted">Open a day to see what to do with it.</p>
+</details>
 <section>
 <h3>How to read this calendar</h3>
 <ul class="small">

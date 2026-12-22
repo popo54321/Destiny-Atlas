@@ -11,4 +11,6 @@ export interface ArtParts {
   answers?: ArtAnswers
 }
 
-export const LATE_PARTS: Record<LateArt, () => Promise<ArtParts>> = {}
+export const LATE_PARTS: Record<LateArt, () => Promise<ArtParts>> = {
+  sukuyo: () => import('./sukuyo/parts.ts'),
+}

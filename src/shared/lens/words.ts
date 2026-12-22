@@ -25,7 +25,7 @@ const EN: LensWords = {
   },
   showArts: (name) => `Single arts: ${name}`,
   orOneArt: 'Or tick single arts:',
-  artNote: { bazi: 'From your birth date and time', ziwei: 'A chart of the stars at your birth', flyingstars: 'Your home and its directions', western: 'Star signs and planets', numerology: 'The numbers in your birth date and name' },
+  artNote: { bazi: 'From your birth date and time', ziwei: 'A chart of the stars at your birth', flyingstars: 'Your home and its directions', western: 'Star signs and planets', sukuyo: 'Couples and days, by 27 moon stations', numerology: 'The numbers in your birth date and name' },
   combine: 'Combine the arts into one answer',
   combineHelp: 'Adds one overall answer that weighs every art you picked, such as “4 of 5 traditions agree”. Leave it off to see each art on its own.',
   done: 'Done',

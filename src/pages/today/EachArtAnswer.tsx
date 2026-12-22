@@ -6,10 +6,12 @@ import { pick, tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { artDayLine, splitBest } from './plainToday.ts'
 import { artName } from './dayParts.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
+import { thaiIndianSplit } from '../../calendar/gooddays/thaiIndian.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 
 export default function EachArtAnswer({ arts, aim, live, lang }: { arts: ArtDay[]; aim: Tr; live: boolean; lang: Lang }) {
   const w = pick(W, lang)
+  const split = thaiIndianSplit(arts, lang)
   return (
     <div className="card today-each" data-ask>
       <h3>{live ? w.eachArtSaysToday : w.eachArtSaysDay}</h3>
@@ -31,6 +33,7 @@ export default function EachArtAnswer({ arts, aim, live, lang }: { arts: ArtDay[
           )
         })}
       </ul>
+      {split && <p className="small muted">{split}</p>}
       <AskAi title={live ? w.eachArtSaysToday : w.eachArtSaysDay} />
     </div>
   )

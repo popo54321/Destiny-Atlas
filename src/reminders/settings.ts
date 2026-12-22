@@ -3,7 +3,7 @@
 import { KEYS, createStore, readJson, useStore, writeJson } from '../core/store/index.ts'
 
 /** In the order their lines stand in a notice. */
-export const KINDS = ['vow', 'festival', 'holyDay', 'goodDay', 'colour'] as const
+export const KINDS = ['vow', 'festival', 'birthYear', 'holyDay', 'goodDay', 'colour'] as const
 export type ReminderKind = (typeof KINDS)[number]
 
 export interface ReminderSettings {
@@ -12,6 +12,8 @@ export interface ReminderSettings {
   time: string
   /** What the good days are for (calendar/purposes.ts). */
   purpose: string
+  /** Festivals of the peoples followed for their customs only (shared/lens/customs.ts) too. Following them never turns this on (J107). */
+  followed?: boolean
 }
 
 export const DEFAULTS: ReminderSettings = { on: [], time: '07:00', purpose: 'any' }
@@ -22,6 +24,7 @@ function clean(v: unknown): ReminderSettings {
     on: Array.isArray(o.on) ? KINDS.filter((k) => (o.on as unknown[]).includes(k)) : [],
     time: typeof o.time === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(o.time) ? o.time : DEFAULTS.time,
     purpose: typeof o.purpose === 'string' ? o.purpose : DEFAULTS.purpose,
+    ...(o.followed === true && { followed: true }),
   }
 }
 

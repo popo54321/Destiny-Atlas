@@ -16,6 +16,7 @@ import { openGoodDay } from '../house/links.ts'
 import { ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { BIRTH_DAYS, type DayPlanet } from '../../sections/names/check.ts'
 import { CompareList } from './CompareList.tsx'
+import { Elsewhere } from './Elsewhere.tsx'
 import { clearNamesPart, peekNamesPart, type PartId } from './handoff.ts'
 import { NAMES_WORDS } from './words.ts'
 import './names.css'
@@ -49,7 +50,7 @@ export default function NamesPage({ go }: TabProps) {
     <div className="shelf-page names-page">
       <ShelfIntro pose="number" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
-        <ThaiWay />
+        <ThaiWay text={w.thaiResult} />
       </ShelfIntro>
       <div className="shelf-switch" role="group" aria-label={w.title}>
         {PARTS.map((p) => (
@@ -96,6 +97,7 @@ export default function NamesPage({ go }: TabProps) {
           </button>
         </p>
       )}
+      <Elsewhere part={part} typed={value} />
       <Sources sources={SOURCES[part]} />
     </div>
   )

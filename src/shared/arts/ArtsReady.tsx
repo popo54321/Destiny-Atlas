@@ -11,9 +11,18 @@ import { thaiList } from '../../i18n/thai.ts'
 import { systemText } from '../../systems/systems.ts'
 import { ARTS_READY_WORDS } from './words.ts'
 
+/**
+ * The last wait for each set of arts, kept after it is over: React draws a page again when its wait
+ * ends, and then wants the same promise asked for. Asked for a promise that is over, it goes straight on.
+ */
+const waited = new Map<string, Promise<void>>()
+
 export default function ArtsReady({ arts, children }: { arts: readonly ArtId[]; children: ReactNode }) {
   const wait = artsToWaitFor(arts)
-  if (wait) use(wait)
+  const key = arts.join()
+  if (wait) waited.set(key, wait)
+  const last = waited.get(key)
+  if (last) use(last)
   const missing = arts.filter(isMissing)
   return (
     <>

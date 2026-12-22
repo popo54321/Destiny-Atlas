@@ -5,18 +5,9 @@ import { splitTerm } from '../../calendar/gooddays/term.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { beforeDawn, horas, varjyam, type DayHours as Hours } from './dayHours.ts'
 import { durMuhurta } from './goodDays.ts'
+import { first, span, type Clock } from './clock.ts'
 import { DAY_HOURS } from './dayHoursWords.ts'
 import type { PanchangDay } from './panchang.ts'
-
-/** A moment as the day panel writes it, "(next day)" included. */
-type Clock = (ms: number) => string
-/** The first of two times: Thai writes "น." once, after the second. */
-const first = (t: Clock, ms: number) => t(ms).replace(' น.', '')
-/** Two times, the "(next day)" said once. */
-const span = (t: Clock, [a, b]: [number, number], next: string) => {
-  const [x, y] = [first(t, a), t(b)]
-  return y.endsWith(next) && x.endsWith(next) ? `${x.slice(0, -next.length)}–${y}` : `${x}–${y}`
-}
 
 export function DayHours({ d, hours, t, lang }: { d: PanchangDay; hours: Hours; t: Clock; lang: Lang }) {
   const w = DAY_HOURS[lang]

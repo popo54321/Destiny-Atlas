@@ -32,11 +32,12 @@
     19:36-21:11 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     21:11-22:46 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
     22:46-00:00 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-2027-01-02 wd6: Fair score 1 (agree 0, against 0)
-  [vedic] Fair 1 best 15:54–16:36, clear of Rahu Kalam 09:31–10:56 and Bhadra
+2027-01-02 wd6: Good score 4 (agree 1, against 0)
+  [vedic] Good 4 best 15:54–16:36, clear of Rahu Kalam 09:31–10:56 and Bhadra
     + Panchang at sunrise (06:41): Krishna Dashami, Swati, Sukarma yoga, Vishti karana.
     + The Moon is in Swati, a movable (Chara) nakshatra, classically suited to this.
     + It moves into Vishakha at 20:50.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Vishti (Bhadra) karana 00:00–15:54: no auspicious work in that time.
@@ -90,11 +91,12 @@
     19:37-21:12 fair Amrit choghadiya (nectar), night | a good period, but the Moon's nakshatra is not one for this | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:12-22:47 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     22:47-00:00 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-2027-01-04 wd1: Fair score 1.5 (agree 0, against 0)
-  [vedic] Fair 1.5 best 15:46–18:03, clear of Rahu Kalam 08:07–09:32
+2027-01-04 wd1: Good score 4.5 (agree 1, against 0)
+  [vedic] Good 4.5 best 15:46–18:03, clear of Rahu Kalam 08:07–09:32
     + Panchang at sunrise (06:42): Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana.
     + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Jyeshtha at 01:45.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Monday (Moon): a benefic weekday.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
     ! Ganda yoga at that time: counted inauspicious.
@@ -400,12 +402,13 @@
     19:43-21:17 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     21:17-22:52 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     22:52-00:00 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
-2027-01-15 wd5: Excellent score 8.5 (agree 1, against 0)
-  [vedic] Excellent 8.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
+2027-01-15 wd5: Excellent score 11.5 (agree 1, against 0)
+  [vedic] Excellent 11.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
     + Panchang at sunrise (06:45): Shukla Saptami, Revati, Shiva yoga, Vanija karana.
     + Shukla Saptami: a favourable tithi.
     + The Moon is in Revati, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ashwini at 01:21.
+    + Amrita Siddhi, Sarvartha Siddhi: The weekday and the Moon’s star make this a very good time to begin.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Sadhana (achievement) from your birth star Rohini, efforts succeed.
     + Chandra Bala: the Moon is 11th from your Moon, a strong Moon for you.
@@ -541,12 +544,13 @@
     19:45-21:20 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
     21:20-22:54 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     22:54-00:00 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-2027-01-20 wd3: Excellent score 7.5 (agree 1, against 0)
-  [vedic] Excellent 7.5 best 07:00–08:11, clear of Rahu Kalam 12:28–13:54
+2027-01-20 wd3: Excellent score 10.5 (agree 1, against 0)
+  [vedic] Excellent 10.5 best 07:00–08:11, clear of Rahu Kalam 12:28–13:54
     + Panchang at sunrise (06:45): Shukla Trayodashi, Mrigashira, Indra yoga, Kaulava karana.
     + Shukla Trayodashi: a favourable tithi.
     + The Moon is in Mrigashira, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ardra at 17:47.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Wednesday (Mercury): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
@@ -597,12 +601,13 @@
     21:20-22:55 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     22:55-23:00 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
-2027-01-22 wd5: Excellent score 7 (agree 1, against 0)
-  [vedic] Excellent 7 best 09:49–11:03, clear of Rahu Kalam 11:03–12:29 and Bhadra
+2027-01-22 wd5: Excellent score 10 (agree 1, against 0)
+  [vedic] Excellent 10 best 09:49–11:03, clear of Rahu Kalam 11:03–12:29 and Bhadra
     + Panchang at sunrise (06:45): Shukla Purnima, Punarvasu, Vishkambha yoga, Vishti karana.
     + Shukla Purnima: a favourable tithi.
     + The Moon is in Punarvasu, a movable (Chara) nakshatra, classically suited to this.
     + It moves into Pushya at 11:55.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
@@ -739,11 +744,12 @@
     19:48-21:22 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
     21:22-22:56 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     22:56-00:00 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-2027-01-27 wd3: Good score 4 (agree 1, against 0)
-  [vedic] Good 4 best 16:49–18:15, clear of Rahu Kalam 12:30–13:56
+2027-01-27 wd3: Excellent score 7 (agree 1, against 0)
+  [vedic] Excellent 7 best 16:49–18:15, clear of Rahu Kalam 12:30–13:56
     + Panchang at sunrise (06:45): Krishna Shashthi, Hasta, Sukarma yoga, Garaja karana.
     + The Moon is in Hasta, a swift (Kshipra) nakshatra, classically suited to this.
     + It moves into Chitra at 01:26.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Wednesday (Mercury): a benefic weekday.
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
@@ -891,21 +897,21 @@
 
 ==================== any, en, daytime only true: ranked ====================
 
+2027-01-15 Excellent 11.5
+2027-01-20 Excellent 10.5
+2027-01-22 Excellent 10
 2027-01-11 Excellent 9.5
-2027-01-15 Excellent 8.5
 2027-01-28 Excellent 8.5
-2027-01-20 Excellent 7.5
-2027-01-22 Excellent 7
+2027-01-27 Excellent 7
 2027-01-19 Excellent 6
 2027-01-09 Good 5.5
+2027-01-04 Good 4.5
+2027-01-02 Good 4
 2027-01-26 Good 4
-2027-01-27 Good 4
 2027-01-10 Good 3.5
 2027-01-12 Good 3
 2027-01-31 Fair 2
-2027-01-04 Fair 1.5
 2027-01-29 Fair 1.5
-2027-01-02 Fair 1
 2027-01-01 Fair 0
 2027-01-03 Fair 0
 2027-01-08 Fair 0
@@ -948,11 +954,12 @@
     19:36-21:11 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     21:11-22:46 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
     22:46-00:00 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-2027-01-02 wd6: Fair score 1 (agree 0, against 0)
-  [vedic] Fair 1 best 15:54–16:36, clear of Rahu Kalam 09:31–10:56 and Bhadra
+2027-01-02 wd6: Good score 4 (agree 1, against 0)
+  [vedic] Good 4 best 15:54–16:36, clear of Rahu Kalam 09:31–10:56 and Bhadra
     + Panchang at sunrise (06:41): Krishna Dashami, Swati, Sukarma yoga, Vishti karana.
     + The Moon is in Swati, a movable (Chara) nakshatra, classically suited to this.
     + It moves into Vishakha at 20:50.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Vishti (Bhadra) karana 00:00–15:54: no auspicious work in that time.
@@ -1006,11 +1013,12 @@
     19:37-21:12 fair Amrit choghadiya (nectar), night | a good period, but the Moon's nakshatra is not one for this | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:12-22:47 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     22:47-00:00 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-2027-01-04 wd1: Fair score 1.5 (agree 0, against 0)
-  [vedic] Fair 1.5 best 15:46–18:03, clear of Rahu Kalam 08:07–09:32
+2027-01-04 wd1: Good score 4.5 (agree 1, against 0)
+  [vedic] Good 4.5 best 15:46–18:03, clear of Rahu Kalam 08:07–09:32
     + Panchang at sunrise (06:42): Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana.
     + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Jyeshtha at 01:45.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Monday (Moon): a benefic weekday.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
     ! Ganda yoga at that time: counted inauspicious.
@@ -1316,12 +1324,13 @@
     19:43-21:17 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     21:17-22:52 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     22:52-00:00 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
-2027-01-15 wd5: Excellent score 8.5 (agree 1, against 0)
-  [vedic] Excellent 8.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
+2027-01-15 wd5: Excellent score 11.5 (agree 1, against 0)
+  [vedic] Excellent 11.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
     + Panchang at sunrise (06:45): Shukla Saptami, Revati, Shiva yoga, Vanija karana.
     + Shukla Saptami: a favourable tithi.
     + The Moon is in Revati, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ashwini at 01:21.
+    + Amrita Siddhi, Sarvartha Siddhi: The weekday and the Moon’s star make this a very good time to begin.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Sadhana (achievement) from your birth star Rohini, efforts succeed.
     + Chandra Bala: the Moon is 11th from your Moon, a strong Moon for you.
@@ -1457,12 +1466,13 @@
     19:45-21:20 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
     21:20-22:54 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     22:54-00:00 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-2027-01-20 wd3: Excellent score 7.5 (agree 1, against 0)
-  [vedic] Excellent 7.5 best 06:45–08:11, clear of Rahu Kalam 12:28–13:54
+2027-01-20 wd3: Excellent score 10.5 (agree 1, against 0)
+  [vedic] Excellent 10.5 best 06:45–08:11, clear of Rahu Kalam 12:28–13:54
     + Panchang at sunrise (06:45): Shukla Trayodashi, Mrigashira, Indra yoga, Kaulava karana.
     + Shukla Trayodashi: a favourable tithi.
     + The Moon is in Mrigashira, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ardra at 17:47.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Wednesday (Mercury): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
@@ -1513,12 +1523,13 @@
     21:20-22:55 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     22:55-23:00 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
-2027-01-22 wd5: Excellent score 7 (agree 1, against 0)
-  [vedic] Excellent 7 best 09:49–11:03, clear of Rahu Kalam 11:03–12:29 and Bhadra
+2027-01-22 wd5: Excellent score 10 (agree 1, against 0)
+  [vedic] Excellent 10 best 09:49–11:03, clear of Rahu Kalam 11:03–12:29 and Bhadra
     + Panchang at sunrise (06:45): Shukla Purnima, Punarvasu, Vishkambha yoga, Vishti karana.
     + Shukla Purnima: a favourable tithi.
     + The Moon is in Punarvasu, a movable (Chara) nakshatra, classically suited to this.
     + It moves into Pushya at 11:55.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
@@ -1655,11 +1666,12 @@
     19:48-21:22 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
     21:22-22:56 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     22:56-00:00 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-2027-01-27 wd3: Good score 4 (agree 1, against 0)
-  [vedic] Good 4 best 06:45–08:12, clear of Rahu Kalam 12:30–13:56
+2027-01-27 wd3: Excellent score 7 (agree 1, against 0)
+  [vedic] Excellent 7 best 06:45–08:12, clear of Rahu Kalam 12:30–13:56
     + Panchang at sunrise (06:45): Krishna Shashthi, Hasta, Sukarma yoga, Garaja karana.
     + The Moon is in Hasta, a swift (Kshipra) nakshatra, classically suited to this.
     + It moves into Chitra at 01:26.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Wednesday (Mercury): a benefic weekday.
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
@@ -1807,23 +1819,23 @@
 
 ==================== any, en, daytime only false: ranked ====================
 
+2027-01-15 Excellent 11.5
+2027-01-20 Excellent 10.5
+2027-01-22 Excellent 10
 2027-01-11 Excellent 9.5
-2027-01-15 Excellent 8.5
 2027-01-28 Excellent 8.5
-2027-01-20 Excellent 7.5
-2027-01-22 Excellent 7
+2027-01-27 Excellent 7
 2027-01-19 Excellent 6
 2027-01-08 Good 5.5
 2027-01-09 Good 5.5
+2027-01-04 Good 4.5
+2027-01-02 Good 4
 2027-01-26 Good 4
-2027-01-27 Good 4
 2027-01-10 Good 3.5
 2027-01-01 Good 3
 2027-01-12 Good 3
 2027-01-31 Fair 2
-2027-01-04 Fair 1.5
 2027-01-29 Fair 1.5
-2027-01-02 Fair 1
 2027-01-03 Fair 0
 2027-01-13 Fair 0
 2027-01-18 Fair 0
@@ -1864,11 +1876,12 @@
     19:36-21:11 poor โจฆฑิยะกาล (สูญเสีย) กลางคืน | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน
     21:11-22:46 good โจฆฑิยะลาภ (ได้ลาภ) กลางคืน | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
     22:46-00:00 poor โจฆฑิยะอุทเวค (ความกังวล) กลางคืน | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
-2027-01-02 wd6: Fair score 1 (agree 0, against 0)
-  [vedic] Fair 1 best 15:54–16:36 ไม่ตรงกับราหูกาล 09:31–10:56 และภัทรา
+2027-01-02 wd6: Good score 4 (agree 1, against 0)
+  [vedic] Good 4 best 15:54–16:36 ไม่ตรงกับราหูกาล 09:31–10:56 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:41): กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ
     + ดวงจันทร์อยู่นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรวิสาขา เวลา 20:50
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–15:54: อย่าจัดงานมงคลช่วงนั้น
@@ -1922,11 +1935,12 @@
     19:37-21:12 fair โจฆฑิยะอมฤต (น้ำอมฤต) กลางคืน | ช่วงเวลาดี แต่นักษัตรไม่ใช่กลุ่มที่ใช้กับเรื่องนี้ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     21:12-22:47 fair โจฆฑิยะจร (เคลื่อนไหว) กลางคืน | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
     22:47-00:00 poor โจฆฑิยะโรค (เจ็บป่วย) กลางคืน | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
-2027-01-04 wd1: Fair score 1.5 (agree 0, against 0)
-  [vedic] Fair 1.5 best 15:46–18:03 ไม่ตรงกับราหูกาล 08:07–09:32
+2027-01-04 wd1: Good score 4.5 (agree 1, against 0)
+  [vedic] Good 4.5 best 15:46–18:03 ไม่ตรงกับราหูกาล 08:07–09:32
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรเชษฐา เวลา 01:45
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันจันทร์ (โสมวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
@@ -2232,12 +2246,13 @@
     19:43-21:17 fair โจฆฑิยะจร (เคลื่อนไหว) กลางคืน | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
     21:17-22:52 poor โจฆฑิยะโรค (เจ็บป่วย) กลางคืน | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
     22:52-00:00 poor โจฆฑิยะกาล (สูญเสีย) กลางคืน | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน
-2027-01-15 wd5: Excellent score 8.5 (agree 1, against 0)
-  [vedic] Excellent 8.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
+2027-01-15 wd5: Excellent score 11.5 (agree 1, against 0)
+  [vedic] Excellent 11.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ สัปตมี นักษัตรเรวดี โยคศิวะ กรณะวณิชะ
     + ศุกลปักษ์ สัปตมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรเรวดี กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอัศวินี เวลา 01:21
+    + อมฤตสิทธิโยค, สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่พอดี เริ่มเรื่องใหม่ได้ดีมาก
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สาธนะ (ความสำเร็จ) นับจากนักษัตรเกิดโรหิณีของคุณ ทำอะไรก็ได้ผล
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 11 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
@@ -2373,12 +2388,13 @@
     19:45-21:20 good โจฆฑิยะลาภ (ได้ลาภ) กลางคืน | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
     21:20-22:54 poor โจฆฑิยะอุทเวค (ความกังวล) กลางคืน | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
     22:54-00:00 good โจฆฑิยะศุภ (มงคล) กลางคืน | เหมาะกับงานพิธีและการเริ่มเรื่องใหม่ | ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ
-2027-01-20 wd3: Excellent score 7.5 (agree 1, against 0)
-  [vedic] Excellent 7.5 best 07:00–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
+2027-01-20 wd3: Excellent score 10.5 (agree 1, against 0)
+  [vedic] Excellent 10.5 best 07:00–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ตรโยทศี นักษัตรมฤคศิรา โยคอินทระ กรณะเกาลวะ
     + ศุกลปักษ์ ตรโยทศี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรมฤคศิรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอารทรา เวลา 17:47
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
@@ -2429,12 +2445,13 @@
     21:20-22:55 poor โจฆฑิยะโรค (เจ็บป่วย) กลางคืน | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
     22:55-23:00 poor โจฆฑิยะกาล (สูญเสีย) กลางคืน | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน
     23:00-00:00 poor วิษฏิ (ภัทรา) | กรณะวิษฏิ ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-2027-01-22 wd5: Excellent score 7 (agree 1, against 0)
-  [vedic] Excellent 7 best 09:49–11:03 ไม่ตรงกับราหูกาล 11:03–12:29 และภัทรา
+2027-01-22 wd5: Excellent score 10 (agree 1, against 0)
+  [vedic] Excellent 10 best 09:49–11:03 ไม่ตรงกับราหูกาล 11:03–12:29 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ปูรณิมา นักษัตรปุนัพสุ โยควิษกัมภะ กรณะวิษฏิ
     + ศุกลปักษ์ ปูรณิมา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรปุนัพสุ กลุ่มเคลื่อนไหว (จร) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรปุษยะ เวลา 11:55
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
@@ -2571,11 +2588,12 @@
     19:48-21:22 good โจฆฑิยะลาภ (ได้ลาภ) กลางคืน | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
     21:22-22:56 poor โจฆฑิยะอุทเวค (ความกังวล) กลางคืน | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
     22:56-00:00 good โจฆฑิยะศุภ (มงคล) กลางคืน | เหมาะกับงานพิธีและการเริ่มเรื่องใหม่ | ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ
-2027-01-27 wd3: Good score 4 (agree 1, against 0)
-  [vedic] Good 4 best 16:49–18:15 ไม่ตรงกับราหูกาล 12:30–13:56
+2027-01-27 wd3: Excellent score 7 (agree 1, against 0)
+  [vedic] Excellent 7 best 16:49–18:15 ไม่ตรงกับราหูกาล 12:30–13:56
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ ษัษฐี นักษัตรหัสตะ โยคสุกรรมา กรณะครชะ
     + ดวงจันทร์อยู่นักษัตรหัสตะ กลุ่มว่องไว (กษิประ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรจิตรา เวลา 01:26
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
     ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
@@ -2723,21 +2741,21 @@
 
 ==================== any, th, daytime only true: ranked ====================
 
+2027-01-15 Excellent 11.5
+2027-01-20 Excellent 10.5
+2027-01-22 Excellent 10
 2027-01-11 Excellent 9.5
-2027-01-15 Excellent 8.5
 2027-01-28 Excellent 8.5
-2027-01-20 Excellent 7.5
-2027-01-22 Excellent 7
+2027-01-27 Excellent 7
 2027-01-19 Excellent 6
 2027-01-09 Good 5.5
+2027-01-04 Good 4.5
+2027-01-02 Good 4
 2027-01-26 Good 4
-2027-01-27 Good 4
 2027-01-10 Good 3.5
 2027-01-12 Good 3
 2027-01-31 Fair 2
-2027-01-04 Fair 1.5
 2027-01-29 Fair 1.5
-2027-01-02 Fair 1
 2027-01-01 Fair 0
 2027-01-03 Fair 0
 2027-01-08 Fair 0
@@ -3544,11 +3562,12 @@
     ! Krishna Dashami: late in the waning fortnight, weaker for weddings and house-warming.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-08:57 poor, 08:57-09:31 poor, 09:31-09:42 poor, 09:42-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:29 poor, 13:29-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 fair, 22:46-00:00 poor
-2027-01-02 wd6: Avoid score -8 (agree 0, against 1)
-  [vedic] Avoid -8
+2027-01-02 wd6: Avoid score -5 (agree 0, against 1)
+  [vedic] Avoid -5
     + Panchang at sunrise (06:41): Krishna Dashami, Swati, Sukarma yoga, Vishti karana.
     + The Moon is in Swati, a movable (Chara) nakshatra.
     + It moves into Vishakha at 20:50.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
@@ -3576,6 +3595,7 @@
     + Panchang at sunrise (06:42): Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana.
     + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Jyeshtha at 01:45.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Monday (Moon): a benefic weekday.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
@@ -3712,12 +3732,13 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     slots: 00:00-00:26 fair, 00:26-02:01 poor, 02:01-03:35 poor, 03:35-05:10 good, 05:10-06:45 poor, 06:45-08:10 poor, 08:10-09:35 poor, 09:35-10:32 poor, 10:32-11:01 poor, 11:01-11:18 poor, 11:18-12:04 fair, 12:04-12:49 good, 12:49-13:52 good, 13:52-15:06 poor, 15:06-15:17 poor, 15:17-15:52 poor, 15:52-16:43 poor, 16:43-18:08 good, 18:08-19:43 good, 19:43-21:17 fair, 21:17-22:52 poor, 22:52-00:00 poor
-2027-01-15 wd5: Excellent score 8.5 (agree 1, against 0)
-  [vedic] Excellent 8.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
+2027-01-15 wd5: Excellent score 11.5 (agree 1, against 0)
+  [vedic] Excellent 11.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
     + Panchang at sunrise (06:45): Shukla Saptami, Revati, Shiva yoga, Vanija karana.
     + Shukla Saptami: a favourable tithi.
     + The Moon is in Revati, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ashwini at 01:21.
+    + Amrita Siddhi, Sarvartha Siddhi: The weekday and the Moon’s star make this a very good time to begin.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Sadhana (achievement) from your birth star Rohini, efforts succeed.
     + Chandra Bala: the Moon is 11th from your Moon, a strong Moon for you.
@@ -3772,12 +3793,13 @@
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     slots: 00:00-09:02 poor, 09:02-09:19 poor, 09:19-09:37 poor, 09:37-09:48 poor, 09:48-11:02 poor, 11:02-12:05 good, 12:05-12:28 good, 12:28-13:54 poor, 13:54-15:20 poor, 15:20-16:45 poor, 16:45-18:11 poor, 18:11-19:45 poor, 19:45-21:20 good, 21:20-22:54 poor, 22:54-00:00 good
-2027-01-20 wd3: Excellent score 7.5 (agree 1, against 0)
-  [vedic] Excellent 7.5 best 07:00–08:11, clear of Rahu Kalam 12:28–13:54
+2027-01-20 wd3: Excellent score 10.5 (agree 1, against 0)
+  [vedic] Excellent 10.5 best 07:00–08:11, clear of Rahu Kalam 12:28–13:54
     + Panchang at sunrise (06:45): Shukla Trayodashi, Mrigashira, Indra yoga, Kaulava karana.
     + Shukla Trayodashi: a favourable tithi.
     + The Moon is in Mrigashira, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ardra at 17:47.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Wednesday (Mercury): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
@@ -3799,6 +3821,7 @@
     + Shukla Purnima: a favourable tithi.
     + The Moon is in Punarvasu, a movable (Chara) nakshatra.
     + It moves into Pushya at 11:55.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
@@ -3915,8 +3938,8 @@
 
 ==================== move, en, daytime only true: ranked ====================
 
-2027-01-15 Excellent 8.5
-2027-01-20 Excellent 7.5
+2027-01-15 Excellent 11.5
+2027-01-20 Excellent 10.5
 2027-01-28 Excellent 7.5
 2027-01-19 Excellent 6
 2027-01-26 Good 4
@@ -3945,11 +3968,12 @@
     ! กฤษณปักษ์ ทศมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-08:57 poor, 08:57-09:31 poor, 09:31-09:42 poor, 09:42-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:29 poor, 13:29-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 fair, 22:46-00:00 poor
-2027-01-02 wd6: Avoid score -8 (agree 0, against 1)
-  [vedic] Avoid -8
+2027-01-02 wd6: Avoid score -5 (agree 0, against 1)
+  [vedic] Avoid -5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:41): กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ
     + ดวงจันทร์อยู่นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรวิสาขา เวลา 20:50
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
@@ -3977,6 +4001,7 @@
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรเชษฐา เวลา 01:45
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันจันทร์ (โสมวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
@@ -4113,12 +4138,13 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     slots: 00:00-00:26 fair, 00:26-02:01 poor, 02:01-03:35 poor, 03:35-05:10 good, 05:10-06:45 poor, 06:45-08:10 poor, 08:10-09:35 poor, 09:35-10:32 poor, 10:32-11:01 poor, 11:01-11:18 poor, 11:18-12:04 fair, 12:04-12:49 good, 12:49-13:52 good, 13:52-15:06 poor, 15:06-15:17 poor, 15:17-15:52 poor, 15:52-16:43 poor, 16:43-18:08 good, 18:08-19:43 good, 19:43-21:17 fair, 21:17-22:52 poor, 22:52-00:00 poor
-2027-01-15 wd5: Excellent score 8.5 (agree 1, against 0)
-  [vedic] Excellent 8.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
+2027-01-15 wd5: Excellent score 11.5 (agree 1, against 0)
+  [vedic] Excellent 11.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ สัปตมี นักษัตรเรวดี โยคศิวะ กรณะวณิชะ
     + ศุกลปักษ์ สัปตมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรเรวดี กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอัศวินี เวลา 01:21
+    + อมฤตสิทธิโยค, สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่พอดี เริ่มเรื่องใหม่ได้ดีมาก
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สาธนะ (ความสำเร็จ) นับจากนักษัตรเกิดโรหิณีของคุณ ทำอะไรก็ได้ผล
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 11 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
@@ -4173,12 +4199,13 @@
     ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     slots: 00:00-09:02 poor, 09:02-09:19 poor, 09:19-09:37 poor, 09:37-09:48 poor, 09:48-11:02 poor, 11:02-12:05 good, 12:05-12:28 good, 12:28-13:54 poor, 13:54-15:20 poor, 15:20-16:45 poor, 16:45-18:11 poor, 18:11-19:45 poor, 19:45-21:20 good, 21:20-22:54 poor, 22:54-00:00 good
-2027-01-20 wd3: Excellent score 7.5 (agree 1, against 0)
-  [vedic] Excellent 7.5 best 07:00–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
+2027-01-20 wd3: Excellent score 10.5 (agree 1, against 0)
+  [vedic] Excellent 10.5 best 07:00–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ตรโยทศี นักษัตรมฤคศิรา โยคอินทระ กรณะเกาลวะ
     + ศุกลปักษ์ ตรโยทศี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรมฤคศิรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอารทรา เวลา 17:47
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
@@ -4200,6 +4227,7 @@
     + ศุกลปักษ์ ปูรณิมา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรปุนัพสุ กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรปุษยะ เวลา 11:55
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
@@ -4316,8 +4344,8 @@
 
 ==================== move, th, daytime only true: ranked ====================
 
-2027-01-15 Excellent 8.5
-2027-01-20 Excellent 7.5
+2027-01-15 Excellent 11.5
+2027-01-20 Excellent 10.5
 2027-01-28 Excellent 7.5
 2027-01-19 Excellent 6
 2027-01-26 Good 4

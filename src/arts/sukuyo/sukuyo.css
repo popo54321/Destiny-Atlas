@@ -1,0 +1,8 @@
+.sk-facts { list-style: none; padding: 0; margin: 0.5rem 0; }
+.sk-facts li { margin: 0.3rem 0; }
+.sk-next { list-style: none; padding: 0; margin: 0.4rem 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); gap: 0.4rem; }
+.sk-next li { border: 1px solid var(--border); border-radius: 6px; padding: 0.35rem 0.55rem; background: var(--card); }
+.sk-next b { display: block; }
+.sk-cal .day.sk-spell { border-style: dashed; }
+.sk-cal .day.sk-good { border-left: 3px solid var(--wood); }
+.sk-cal .day.sk-care { border-left: 3px solid var(--fire); }

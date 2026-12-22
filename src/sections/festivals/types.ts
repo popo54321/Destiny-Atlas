@@ -57,6 +57,8 @@ export interface Festival extends Entry, Owned {
   dates?: (year: number) => FestivalDate[]
   /** "About this time of year", shown in the list and on its page for a year that `dates` has no day for. Never in a notice, the Calendar or a calendar file. */
   about?: AboutThen
+  /** Its reminder (src/reminders/plan.ts): `plain` leaves out “time to get things ready”, for a quiet day; `none` sends nothing, for a day that is not kept at home. */
+  notice?: 'plain' | 'none'
   /** Good days searches that fit the festival. */
   goodDays?: GoodDaysLink[]
 }

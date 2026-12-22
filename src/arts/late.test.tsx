@@ -11,9 +11,11 @@ const net = vi.hoisted(() => {
 })
 vi.mock('./base.ts', async (load) => {
   const real = await load<typeof import('./base.ts')>()
-  const add = <T,>(xs: readonly T[]) => [...xs, 'pretend' as T]
+  // The app's own later arts are left out, so the pretend one is the only art that came after the first nine.
+  const own = (xs: readonly ArtId[]) => real.firstNine(xs)
+  const add = (xs: readonly ArtId[]) => [...own(xs), 'pretend' as ArtId]
   const base = { ...real.ART_BASE.ninestar, id: 'pretend', names: { ...real.ART_BASE.ninestar.names, short: { en: 'Pretend', th: 'สมมติ' } } }
-  const ORDER = { ...real.ORDER, info: add(real.ORDER.info), culture: add(real.ORDER.culture), articles: add(real.ORDER.articles), goodDays: add(real.ORDER.goodDays), export: add(real.ORDER.export) }
+  const ORDER = { ...Object.fromEntries(Object.entries(real.ORDER).map(([k, xs]) => [k, own(xs)])), info: add(real.ORDER.info), culture: add(real.ORDER.culture), articles: add(real.ORDER.articles), goodDays: add(real.ORDER.goodDays), export: add(real.ORDER.export) }
   return { ...real, ORDER, ART_IDS: ORDER.info, ART_BASE: { ...real.ART_BASE, pretend: base } }
 })
 const fetched = async (what: string) => {

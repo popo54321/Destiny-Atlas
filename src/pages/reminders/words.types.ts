@@ -9,6 +9,8 @@ export interface RemindersWords {
   choose: string
   chooseHelp: string
   kinds: Record<ReminderKind, { label: string; note: string }>
+  /** Under Festivals, when the reader follows peoples for their customs only. */
+  followed: (names: string) => string
   on: string
   off: string
   goodDayFor: string
@@ -18,6 +20,8 @@ export interface RemindersWords {
   noPerson: string
   nextOne: string
   noneSoon: string
+  /** How many notices the next 30 days bring, when none comes every day. */
+  count: (n: number) => string
   noneOn: string
   /** Android said no, or its settings block the app's notices. */
   blocked: string

@@ -12,6 +12,149 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Seven more short readings from around the world',
+      notes: [
+        'Short readings has your animal in the Turkic year, which begins in spring, and your nature by the day of the week you were born, as the Akan of Ghana tell it.',
+        'For today there is the Zoroastrian name of the day, Bénin’s nine-day count, tonight’s moon in Hawaiʻi, the old Chechen and Ingush week, and an Iranian way to make a wish on the new moon.',
+        'You can now pick one part of the world on that page, and your own cultures come first.',
+      ],
+    },
+    th: {
+      title: 'คำทำนายสั้นๆ จากทั่วโลกเพิ่มอีก 7 เรื่อง',
+      notes: [
+        'หน้าคำทำนายสั้นๆ มีปีนักษัตรของชาวเติร์กที่ขึ้นปีใหม่ในฤดูใบไม้ผลิ และนิสัยตามวันเกิดในสัปดาห์แบบชาวอาคันในกานา',
+        'ส่วนของวันนี้มีชื่อวันในปฏิทินโซโรอัสเตอร์ การนับ 9 วันของเบนิน คืนของดวงจันทร์ในฮาวาย วันในสัปดาห์แบบเก่าของชาวเชเชนและอินกุช และวิธีขอพรกับจันทร์เสี้ยวแรกของอิหร่าน',
+        'เลือกดูทีละแถบของโลกได้แล้ว และเรื่องจากตำราที่คุณเลือกจะขึ้นก่อน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'A new Japanese art: Sukuyō moon stations',
+      notes: [
+        'See what kind of tie you have with a partner, friend or workmate, and one thing to do about it.',
+        'See what each day is for you: travel, study, friends, big plans or rest.',
+        'It’s switched off until you add it, from the card on Home or under “What to see”. Nothing else you see changes.',
+      ],
+    },
+    th: {
+      title: 'ศาสตร์ใหม่จากญี่ปุ่น ซูกูโย ดาว 27 กลุ่ม',
+      notes: [
+        'ดูว่าคุณกับแฟน เพื่อน หรือเพื่อนร่วมงานเป็นคู่แบบไหน และมีอะไรที่ลองทำได้',
+        'ดูว่าแต่ละวันเหมาะกับอะไรสำหรับคุณ เดินทาง เรียน เจอเพื่อน ทำเรื่องใหญ่ หรือพัก',
+        'ตอนนี้ยังปิดอยู่จนกว่าจะกดเพิ่ม ที่การ์ดในหน้าแรกหรือที่ “ดูดวงแบบไหน” อย่างอื่นที่เห็นเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Festival colours for your wallpaper, and a birthday reminder',
+      notes: [
+        'Lucky wallpaper can use the colours of a festival, or of a day of the week in Cambodia, England or Persia. No birth date needed.',
+        'Three new wallpaper patterns: dots, four-leaf clovers and swallows.',
+        'Reminders can tell you a week before your birthday that a new year of your own is about to start. It is off until you turn it on.',
+        'If you follow a people for its customs only, its festivals no longer come to your reminders by themselves. Tick the box under Festivals on the Reminders page to get them.',
+      ],
+    },
+    th: {
+      title: 'วอลเปเปอร์สีเทศกาล และเตือนก่อนวันเกิด',
+      notes: [
+        'วอลเปเปอร์สีมงคลเลือกสีของเทศกาล หรือสีประจำวันแบบกัมพูชา อังกฤษ และเปอร์เซียได้แล้ว ไม่ต้องใส่วันเกิด',
+        'มีลายใหม่ 3 ลาย คือ จุด ใบโคลเวอร์สี่แฉก และนกนางแอ่น',
+        'แจ้งเตือนมีข้อใหม่ เตือนก่อนวันเกิด 1 สัปดาห์ว่าดวงปีใหม่ของคุณกำลังจะเริ่ม ถ้าอยากใช้ต้องเปิดเอง',
+        'ถ้าติดตามชาติไหนไว้เฉพาะความเชื่อ เทศกาลของชาตินั้นจะไม่ขึ้นในแจ้งเตือนเองแล้ว อยากให้เตือน ให้ติ๊กใต้ข้อเทศกาลในหน้าแจ้งเตือน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Your Thai chart says more about you',
+      notes: [
+        'Each planet now has one clear conclusion: how strong it is and which part of your life it stands in, read together. Some results you have seen before may read differently.',
+        'Your life chapter also shows the shorter stretch you are in now, whether it is an easy one for you, and how long until the chapter changes.',
+        'If another site shows you a different rising sign or planet, the chart says why and puts both side by side.',
+      ],
+    },
+    th: {
+      title: 'ดวงไทยบอกเรื่องของคุณได้มากขึ้น',
+      notes: [
+        'ดาวแต่ละดวงมีข้อสรุปเดียว โดยดูทั้งกำลังของดาวและเรื่องในชีวิตที่ดาวอยู่ คำทำนายบางข้อที่เคยเห็นอาจเปลี่ยนไป',
+        'ช่วงชีวิตบอกช่วงสั้นๆ ที่อยู่ตอนนี้ด้วย ว่าเป็นช่วงที่ง่ายสำหรับคุณไหม และอีกนานแค่ไหนช่วงชีวิตจะเปลี่ยน',
+        'ถ้าเว็บอื่นบอกลัคนาหรือดาวไม่ตรงกับแอป มีคำอธิบายให้ พร้อมเทียบทั้งสองแบบ',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Prayers, vows, numbers and directions from around the world',
+      notes: [
+        'Chants has seven prayers from Tibet, Sri Lanka, Burma, Japan, India and Ireland. Each says what it means and whether anyone may say it. They wait in a closed line below the Thai chants, unless you chose or follow those peoples.',
+        'My vows tells how people in ten places say thank you when a wish comes true.',
+        'Lucky numbers can tell you what a number means elsewhere, such as 13 in Britain and 17 in Italy, and shows the weekday colours of Cambodia and of an old Persian poem. Your Thai result stays the same.',
+        'After the compass reads your home, open “This direction in other traditions” to see what eight other peoples say of that side.',
+      ],
+    },
+    th: {
+      title: 'บทสวด การขอบคุณ ตัวเลข และทิศ จากหลายที่ในโลก',
+      notes: [
+        'หน้าบทสวดมนต์มีบทจากทิเบต ศรีลังกา พม่า ญี่ปุ่น อินเดีย และไอร์แลนด์เพิ่ม 7 บท บอกความหมายและบอกว่าใครสวดได้บ้าง อยู่ในหัวข้อพับใต้บทสวดไทย ถ้าเลือกหรือติดตามชาตินั้นไว้ บทจะขึ้นมาอยู่ก่อน',
+        'หน้าบนไว้ แก้บน เล่าว่าคนอีก 10 ที่ขอบคุณอย่างไรเวลาสมหวัง',
+        'หน้าเบอร์มงคลบอกได้ว่าเลขนั้นที่อื่นเชื่อกันอย่างไร เช่น 13 ที่อังกฤษ และ 17 ที่อิตาลี มีสีประจำวันของกัมพูชาและของบทกวีเปอร์เซียเก่าด้วย ผลแบบไทยยังเหมือนเดิม',
+        'หลังวัดทิศบ้านด้วยเข็มทิศแล้ว เปิด “ทิศนี้ในความเชื่ออื่น” ดูได้ว่าอีก 8 ที่พูดถึงทิศนั้นไว้อย่างไร',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Thai good days for each month',
+      notes: [
+        'A new tab beside Good days lists the best days of each month for a new car, a wedding, a new home, opening a shop or a haircut, with the time to do it.',
+        'In Thai astrology, the grade, the reason and the best time of a day now always agree. Some days have a different grade than before, and a few more are good.',
+        'The best time is always between 07:00 and 21:00.',
+        'If some websites call a day good and many books say to avoid it, the app tells you.',
+      ],
+    },
+    th: {
+      title: 'ฤกษ์ดีของแต่ละเดือน',
+      notes: [
+        'มีแท็บใหม่ข้างหน้าหาฤกษ์ รวมวันดีของแต่ละเดือนสำหรับออกรถ แต่งงาน ขึ้นบ้านใหม่ เปิดร้าน และตัดผม พร้อมเวลา',
+        'ฤกษ์แบบไทย ผลของวัน เหตุผล และเวลาดีที่สุดตรงกันเสมอแล้ว บางวันผลจึงไม่เหมือนเดิม และมีวันดีเพิ่มขึ้นเล็กน้อย',
+        'เวลาดีที่สุดอยู่ระหว่าง 07:00–21:00 น. เสมอ',
+        'วันไหนที่บางเว็บว่าดี แต่ตำราหลายเล่มให้เลี่ยง แอปจะบอกให้รู้',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Indian special days, more charts, and how it differs from Thai astrology',
+      notes: [
+        'The Indian calendar lists the month’s special days, such as the days people buy gold or start saving, with their hours.',
+        'Good days counts these days too, so some Indian days may now be marked better than before, or worse for loans and lawsuits.',
+        'Your Indian reading has four more charts, for home, children, parents and study.',
+        'A short box says how Indian astrology differs from Thai astrology, and what each is good for.',
+        'Some couples who scored 0 on “Health and children” in the Indian match are now told an old rule sets it aside. The points stay the same.',
+      ],
+    },
+    th: {
+      title: 'วันพิเศษแบบอินเดีย ผังดวงเพิ่ม และดวงอินเดียต่างจากดวงไทยยังไง',
+      notes: [
+        'ปฏิทินอินเดียบอกวันพิเศษของเดือนพร้อมเวลา เช่น วันที่นิยมซื้อทองหรือเริ่มเก็บเงิน',
+        'หน้าหาฤกษ์นับวันพิเศษพวกนี้ด้วย วันแบบอินเดียบางวันจึงอาจดีขึ้นกว่าเดิม หรือต้องระวังขึ้นถ้าเป็นเรื่องกู้เงินและฟ้องร้อง',
+        'ดวงอินเดียมีผังเพิ่มอีก 4 ผัง คือบ้าน เด็กๆ พ่อแม่ และการเรียน',
+        'มีกล่องสั้นๆ บอกว่าดวงอินเดียต่างจากดวงไทยยังไง และแต่ละดวงเหมาะจะใช้ดูอะไร',
+        'บางคู่ที่เคยได้ 0 คะแนนเรื่องสุขภาพและลูกในดวงคู่แบบอินเดีย ตอนนี้แอปบอกว่าตำราเก่ายกเว้นให้ คะแนนยังเท่าเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Your birthday and your age around the world',
       notes: [
         'Your birthday now shows what goes with your day or month elsewhere: your animal in Burma, your birthstone, your birth flower and the flower of your month in China.',

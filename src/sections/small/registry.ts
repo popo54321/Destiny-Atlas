@@ -10,7 +10,7 @@ import type { CultureId } from '../../arts/ids.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { YMD } from '../../core/time/date.ts'
 import { SMALL_WORDS } from '../../pages/small/words.ts'
-import { ORIGINS, type OriginId } from '../../systems/regions.ts'
+import { ORIGINS, REGIONS, shownWith, type OriginId, type Region } from '../../systems/regions.ts'
 import { CAREFUL_YEARS_WORDS } from './carefulYearsWords.ts'
 import type { Both } from '../content.types.ts'
 
@@ -154,10 +154,84 @@ export const SMALL_ARTS: readonly SmallArt[] = [
     needs: ['date'],
     load: () => import('../../pages/small/CarefulYears.tsx').then((m) => m.default),
   },
+  // More small arts from around the world (J108). Each rests on its own file in this folder.
+  {
+    id: 'turkic-year',
+    origin: 'turkic',
+    name: { en: 'The Turkic animal year', th: 'ปีนักษัตรของชาวเติร์ก' },
+    note: { en: 'The same twelve animals, with a new year in spring', th: 'สัตว์ 12 ตัวเหมือนกัน แต่ปีใหม่อยู่ในฤดูใบไม้ผลิ' },
+    answers: 'birth',
+    needs: ['date'],
+    load: () => import('../../pages/small/TurkicYear.tsx').then((m) => m.TurkicYear),
+  },
+  {
+    id: 'akan-weekday',
+    origin: 'akan',
+    name: { en: 'The Akan birth weekday', th: 'วันเกิดแบบชาวอาคัน' },
+    note: { en: 'Your nature by the day of the week you were born', th: 'นิสัยตามวันในสัปดาห์ที่คุณเกิด' },
+    answers: 'birth',
+    needs: ['date'],
+    load: () => import('../../pages/small/AkanWeekday.tsx').then((m) => m.AkanWeekday),
+  },
+  {
+    id: 'zoroastrian-day',
+    origin: 'zoroastrian',
+    name: { en: 'Today’s name in the Zoroastrian calendar', th: 'ชื่อของวันนี้ในปฏิทินโซโรอัสเตอร์' },
+    note: { en: 'Each day of the month has a name of its own', th: 'ทุกวันของเดือนมีชื่อเป็นของตัวเอง' },
+    answers: 'today',
+    needs: [],
+    load: () => import('../../pages/small/ZoroastrianDay.tsx').then((m) => m.ZoroastrianDay),
+  },
+  {
+    id: 'new-moon-sight',
+    origin: 'iranian',
+    name: { en: 'First sight of the new moon', th: 'เห็นจันทร์เสี้ยวแรก ควรมองอะไร' },
+    note: { en: 'An old Iranian way to make a wish', th: 'วิธีขอพรแบบเก่าของอิหร่าน' },
+    answers: 'today',
+    needs: [],
+    load: () => import('../../pages/small/NewMoonSight.tsx').then((m) => m.NewMoonSight),
+  },
+  {
+    id: 'benin-days',
+    origin: 'fon',
+    name: { en: 'The nine-day count of Bénin', th: 'การนับ 9 วันของเบนิน' },
+    note: { en: 'Is today a good day to start something?', th: 'วันนี้เหมาะจะเริ่มเรื่องใหม่ไหม' },
+    answers: 'today',
+    needs: [],
+    load: () => import('../../pages/small/BeninDays.tsx').then((m) => m.BeninDays),
+  },
+  {
+    id: 'hawaiian-night',
+    origin: 'native-hawaiian',
+    name: { en: 'The nights of the moon in Hawaiʻi', th: 'คืนของดวงจันทร์ในฮาวาย' },
+    note: { en: 'What growers and fishers said of tonight', th: 'ชาวสวนและคนหาปลาพูดถึงคืนนี้ว่าอย่างไร' },
+    answers: 'today',
+    needs: [],
+    load: () => import('../../pages/small/HawaiianNight.tsx').then((m) => m.HawaiianNight),
+  },
+  {
+    id: 'vainakh-week',
+    origin: 'vainakh',
+    name: { en: 'The old Chechen and Ingush week', th: 'วันในสัปดาห์แบบเก่าของชาวเชเชนและอินกุช' },
+    note: { en: 'Whose day is today?', th: 'วันนี้เป็นวันของใคร' },
+    answers: 'today',
+    needs: [],
+    load: () => import('../../pages/small/VainakhWeek.tsx').then((m) => m.VainakhWeek),
+  },
 ]
 
 /** The small arts that answer one question. */
 export const smallArtsOn = (question: SmallQuestion, list: readonly SmallArt[] = SMALL_ARTS): SmallArt[] => list.filter((a) => a.answers === question)
+
+/** The same arts with those of the person's own peoples first, each group in the list's order. */
+export function yoursFirst(list: readonly SmallArt[], own: readonly OriginId[]): SmallArt[] {
+  const yours = (a: SmallArt) => shownWith({ origins: [a.origin] }).some((o) => own.includes(o))
+  return [...list.filter(yours), ...list.filter((a) => !yours(a))]
+}
+
+/** The parts of the world the arts come from, each with its own of them. */
+export const smallRegions = (list: readonly SmallArt[]): { region: Region; arts: SmallArt[] }[] =>
+  REGIONS.map((region) => ({ region, arts: list.filter((a) => ORIGINS[a.origin].region === region.id) })).filter((r) => r.arts.length)
 
 /** How many small arts a page other than Short readings shows. */
 export const SMALL_MOST = 2

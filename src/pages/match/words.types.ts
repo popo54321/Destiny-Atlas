@@ -61,6 +61,8 @@ export interface MatchPageWords {
   whyMore: string
   /** One art chosen: its name and score. */
   oneArtGives: (art: string, score: number) => string
+  /** An art that names a kind of tie and gives no score. */
+  oneArtTie: (art: string) => string
   addAPerson: string
   toBirthDetails: string
   hideWhy: string

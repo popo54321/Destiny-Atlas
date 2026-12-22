@@ -16,6 +16,9 @@ import { yearIn } from '../../i18n/dates.ts'
 import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import { VD_CAL } from './plainCalendar.ts'
 import { DayHours, HourDetails } from './DayHours.tsx'
+import { DaySpecials, MonthSpecials } from './SpecialDays.tsx'
+import { usableRuns } from './specialDays.ts'
+import { SPECIAL_DAYS } from './specialDaysWords.ts'
 import { dayHours, monthGrades } from './dayHours.ts'
 import { useHomeTown } from '../../shared/homeTown/homeTown.ts'
 import { PlaceChoice } from '../../shared/homeTown/PlaceChoice.tsx'
@@ -132,6 +135,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
           </>
         )}
         <span><b className="vd-mark holy">{pick(W).ekadashi}</b> {pick(W).fastingDayAndOther}</span>
+        <span><b className="vd-mark gold">{SPECIAL_DAYS[lang].cell}</b> {SPECIAL_DAYS[lang].legend}</span>
       </div>
       <div className="grid">
         {(th ? WEEK_TH : WEEK).map((w) => (
@@ -154,6 +158,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
               {d.special.map((s) => (
                 <span key={s} className="vd-mark holy">{th ? SPECIAL_NAME_TH[s] : s}</span>
               ))}
+              {goldDay(d) && <span className="vd-mark gold">{SPECIAL_DAYS[lang].cell}</span>}
               {pd?.eighth && <span className="vd-mark bad" title={pick(W).moon8thChandrashtama}>{vc.cell.moon8}</span>}
               <span className="vd-tithi" title={th ? `${tithiNameTh(t)} · ${NAKSHATRA_TH[d.nakshatras[0].index]}` : `${tithiName(t)} · ${NAKSHATRAS[d.nakshatras[0].index]}`}>{vc.lunarShort(t <= 15, ((t - 1) % 15) + 1)}</span>
             </button>
@@ -162,6 +167,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
       </div>
       {sel && (th ? <DayDetailTh d={sel} place={place} me={me} grade={grades.get(sel.iso)} /> : <DayDetail d={sel} place={place} me={me} grade={grades.get(sel.iso)} />)}
       {sel && hook?.panel(sel.iso)}
+      {ok && <MonthSpecials days={days} tz={place.timeZone} lang={lang} />}
       {th ? (
         <section>
           <h3>วิธีอ่านปฏิทินนี้</h3>
@@ -188,6 +194,9 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
     </div>
   )
 }
+
+/** A day whose hours for gold and savings (Pushya) reach into daylight: the only special days marked in the squares. */
+const goldDay = (d: PanchangDay) => usableRuns(d).some((r) => (r.kind === 'guruPushya' || r.kind === 'raviPushya') && r.from < d.sunset)
 
 /** The day for anyone's new start, as Good days grades it. */
 const generalOf = (g?: Grade) => (g === 'Good' || g === 'Excellent' ? 'good' : g === 'Avoid' ? 'avoid' : 'neutral')
@@ -222,6 +231,7 @@ export function DayDetail({ d, place, me, grade }: { d: PanchangDay; place: Plac
       {d.special.map((s) => (
         <p key={s} className="good-text"><b>{s}</b>: {SPECIAL_TEXT[s]}.</p>
       ))}
+      <DaySpecials d={d} t={t} lang="en" />
       <DayHours d={d} hours={hours} t={t} lang="en" />
       {me && parts.map((pd, i) => localIso(pd.from, tz) === d.iso && (
         <p key={pd.from} className={`personal v-${pd.feel === 'good' ? 'favourable' : pd.feel === 'bad' ? 'challenging' : 'mixed'}`}>
@@ -301,6 +311,7 @@ export function DayDetailTh({ d, place, me, grade }: { d: PanchangDay; place: Pl
       {d.special.map((s) => (
         <p key={s} className="good-text"><b>{SPECIAL_NAME_TH[s]}</b>: {SPECIAL_TH[s]}</p>
       ))}
+      <DaySpecials d={d} t={t} lang="th" />
       <DayHours d={d} hours={hours} t={t} lang="th" />
       {me && parts.map((pd, i) => localIso(pd.from, tz) === d.iso && (
         <p key={pd.from} className={`personal v-${pd.feel === 'good' ? 'favourable' : pd.feel === 'bad' ? 'challenging' : 'mixed'}`}>

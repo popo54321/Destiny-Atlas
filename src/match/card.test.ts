@@ -64,6 +64,11 @@ describe('Hindu matching: what sets a dosha aside', () => {
     expect(ashtakoota(moon(2, 5), moon(2, 6)).nadiAside).toBe('same-sign')
     expect(ashtakoota(moon(0, 0), moon(0, 0)).nadiAside).toBeNull()
     expect(ashtakoota(moon(0, 0), moon(2, 5)).nadiAside).toBeNull()
+    // Muhurta Ganapati: Leo and Sagittarius, Sun and Jupiter, friends; both Moons in the last nadi or the first.
+    expect(ashtakoota(moon(4, 11), moon(8, 18)).nadiAside).toBe('friends')
+    // Both in Rohini and Taurus: a star on both lists of exceptions (J95). The points stay.
+    const rohini = ashtakoota(moon(1, 3), moon(1, 3))
+    expect([rohini.nadiAside, rohini.total]).toEqual(['star', 28])
   })
 
   it('Bhakoot: one lord for both signs, or lords who are friends, and the points stay', () => {

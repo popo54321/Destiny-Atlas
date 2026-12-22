@@ -187,6 +187,25 @@ export const SYSTEMS: SystemInfo[] = [
     ],
     needs: 'Date, time and place of birth.',
   },
+  {
+    id: 'sukuyo',
+    name: 'Sukuyō moon stations',
+    native: '宿曜占星術 · Sukuyō Senseijutsu',
+    ready: true,
+    origin: 'Japan, from India by way of China. The text it rests on (宿曜経) was put into Chinese in 759 by the monk Amoghavajra, and Kūkai is said to have brought it to Japan in 806. Buddhist monks practised it, and it had a strong place at the Japanese court from the 10th to the 14th century.',
+    how: 'Every date has one of 27 moon stations, counted from the old Japanese calendar and not from the sky. Your birthday gives your own station. Counting from it to another person’s station, or to the station of a day, says what the two are to each other.',
+    goodAt: [
+      'Couples, friends and workmates: what kind of tie the two of you have, and one thing to do about it',
+      'What each day is for you: travel, study, friends, big plans or rest',
+      'A short portrait of your character, from your birth date alone',
+    ],
+    limits: [
+      'It uses the same 27 star names as Indian astrology but counts them another way, so your star here is seldom your Indian one',
+      'It says nothing about hours of the day or about years in your life',
+      'Its picture of character is short, and was written for nobles 1,200 years ago',
+    ],
+    needs: 'Date of birth. Time and place are not needed.',
+  },
 ]
 
 export const systemInfo = (id: ArtId) => SYSTEMS.find((s) => s.id === id)!

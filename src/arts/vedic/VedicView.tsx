@@ -35,6 +35,9 @@ import './vedic.css'
 import { VEDIC_VIEW_WORDS as W } from './viewWords.ts'
 import { borders, clockTwice } from './border.ts'
 import { ranked } from './rarity.ts'
+import { MoreCharts } from './MoreCharts.tsx'
+import { ThaiDiffersBox, ThaiDiffersFold } from './ThaiDiffers.tsx'
+import { useThaiDiffers } from './useThaiDiffers.ts'
 import { AskPart } from '../../shared/askai/AskPart.tsx'
 
 type Style = 'north' | 'south'
@@ -96,6 +99,7 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
       <div className="muted">{y.formedBy}</div>
     </li>
   )
+  const differs = useThaiDiffers()
   const softer = yogas.filter((y) => !y.strong)
 
   const v = VEDIC_VIEW[lang]
@@ -110,6 +114,7 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
 
   return (
     <>
+      {!differs.seen && <ThaiDiffersBox lang={lang} onClose={differs.close} />}
       <ReadingView reading={shown} title={pick(W).yourReading} chartBelow />
       <ChartPart system="vedic">
         <section className="card vd-card">
@@ -164,6 +169,14 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
           <p className="small muted">
             <span data-no-ask>{style === 'north' ? v.northNote : v.southNote}</span> {v.legend}
           </p>
+          <MoreCharts
+            chart={chart}
+            lang={lang}
+            nearChart={(title, earlier, later) => v.nearChart(title, earlier === null ? '' : signOf(earlier), later === null ? '' : signOf(later))}
+            draw={(title, sign) => (
+              <Chart title={title[0]} term={title[1]} say={inWords(sign(chart.lagna.lon), (x) => sign(x.lon))} lagnaSign={sign(chart.lagna.lon)} marks={marksFor(chart, (p) => sign(chart.grahas.find((x) => x.key === p)!.lon), false, lang)} lagnaKnown={chart.lagnaKnown} />
+            )}
+          />
           <details className="tech small">
             <summary>{v.details}</summary>
             <p>{v.method(fmtDms(chart.ayanamsa))}</p>
@@ -321,6 +334,7 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
           </AskPart>
         </section>
       </ChartPart>
+      {differs.seen && <ThaiDiffersFold lang={lang} />}
       <CopyText text={vedicText(chart, name, today, exEn)} />
     </>
   )

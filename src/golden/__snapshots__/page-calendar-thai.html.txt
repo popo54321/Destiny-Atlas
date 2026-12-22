@@ -108,7 +108,7 @@
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="13th day of the waning moon, 12th month">waning 13</span>
 </button>
-<button class="day thai-day feel-good  ">
+<button class="day thai-day feel-good v-favourable ">
 <span class="date">8</span>
 <span class="plain-word good">Good day</span>
 <span class="plain-word good">Good for you</span>
@@ -189,7 +189,7 @@
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="12th day of the waxing moon, 1st month">waxing 12</span>
 </button>
-<button class="day thai-day feel-good  ">
+<button class="day thai-day feel-good v-favourable ">
 <span class="date">22</span>
 <span class="plain-word good">Good day</span>
 <span class="plain-word good">Good for you</span>
@@ -371,7 +371,7 @@
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="13th day of the waning moon, 12th month">waning 13</span>
 </button>
-<button class="day thai-day feel-good  ">
+<button class="day thai-day feel-good v-favourable ">
 <span class="date">8</span>
 <span class="plain-word good">Good day</span>
 <span class="plain-word good">Good for you</span>
@@ -452,7 +452,7 @@
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="12th day of the waxing moon, 1st month">waxing 12</span>
 </button>
-<button class="day thai-day feel-good  ">
+<button class="day thai-day feel-good v-favourable ">
 <span class="date">22</span>
 <span class="plain-word good">Good day</span>
 <span class="plain-word good">Good for you</span>

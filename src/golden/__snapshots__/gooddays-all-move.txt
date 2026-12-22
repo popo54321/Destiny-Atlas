@@ -13,7 +13,7 @@
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
   [thai] Fair -0.5 best 07:30–09:00 (day watch 2, ruled by พุธ Mercury: your มูละ planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
-    + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
+    + Until 20:19 the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
   [western] Fair 0.5 best 08:34–09:31 (hour of Moon)
@@ -68,7 +68,7 @@
     ! Weak for your chart: Stem Metal is unfavourable, Branch Fire is unfavourable.
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    + Until 20:52 the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
     ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม).
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
@@ -99,10 +99,11 @@
   [ziwei] Fair -1 best 19:00–21:00 (戊戌 hour: 貪狼 化祿, hour palace 遷移)
     + the day stem 辛 turns 巨門 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 辛 turns 文昌 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -8
+  [vedic] Avoid -5
     + Panchang at sunrise (06:41): Krishna Dashami, Swati, Sukarma yoga, Vishti karana.
     + The Moon is in Swati, a movable (Chara) nakshatra.
     + It moves into Vishakha at 20:50.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
@@ -123,7 +124,7 @@
   [thai] Avoid -99
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: อายกรรมพลาย (ทุติยะ).
-    ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
+    ! Today the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair -1 best 09:32–10:28 (hour of Moon)
     + The Moon is in Scorpio, a fixed sign (for what should last).
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -172,8 +173,8 @@
     ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable.
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by อังคาร Mars: your ศรี planet)
     + Monday is your เดช day (Power).
-    + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
-    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
+    + Today the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
+    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait. Some websites call it a good day because of the lucky side (วันธงชัย), but many books say to avoid it.
     ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
   [western] Fair 0 best 13:19–14:16 (hour of Moon)
@@ -201,6 +202,7 @@
     + Panchang at sunrise (06:42): Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana.
     + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Jyeshtha at 01:45.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Monday (Moon): a benefic weekday.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
@@ -216,7 +218,7 @@
     + Officer 危 Danger is a good officer.
   [thai] Fair 2.5 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
-    + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
+    + Today the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
   [western] Fair -0.5 best 10:29–11:26 (hour of Moon)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
@@ -265,7 +267,7 @@
   [thai] Fair 2
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
     ! From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.
-    ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
+    ! Today the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Fair 0 best 19:07–20:10 (hour of Venus)
     + Transiting Moon trine your natal Sun: a helpful link to you.
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -315,7 +317,7 @@
     ! Weak for your chart: Stem Fire is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet, มหัทธโนฤกษ์)
     + Thursday is your มนตรี day (Support).
-    + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
+    + Today the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (วันดับ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
   [western] Fair -1 best 11:27–12:24 (hour of Moon)
@@ -362,7 +364,7 @@
   [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
-    ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
+    ! Today the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Avoid -3.5 best 08:37–09:34 (hour of Moon)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
@@ -408,10 +410,11 @@
     ! Officer 闭 Close is unfavourable for new starts.
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet, ภูมิปาโลฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    + From 08:46 the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! Unlucky lunar-day names: กระทิงวัน.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
+    ! Until 08:46 the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Good 4 best 12:24–13:21 (hour of Moon)
     + The Moon is in Aquarius, a fixed sign (for what should last).
     + The Moon is waxing (8% of the way to full): good for things that should grow.
@@ -457,7 +460,7 @@
     ! The day branch 丑 clashes your day branch 未 (your own 破日).
     ! Weak for your chart: Stem Earth is unfavourable, Branch Earth is unfavourable, clashes your day branch (丑–未 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, ภูมิปาโลฤกษ์)
-    + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    + Until 11:12 the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
   [western] Good 5 best 09:34–10:31 (hour of Moon)
     + The Moon is in Aquarius, a fixed sign (for what should last).
@@ -503,8 +506,8 @@
     ! Almanac says avoid Moving into a new home.
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by อังคาร Mars: your ศรี planet)
     + Monday is your เดช day (Power).
-    + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
-    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
+    + Until 13:17 the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
+    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait. Some websites call it a good day because of the lucky side (วันธงชัย), but many books say to avoid it.
     ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ทักทิน.
   [western] Good 4 best 18:07–19:10 (hour of Venus)
@@ -556,8 +559,9 @@
     ! Almanac says avoid Moving into a new home.
   [thai] Fair 2 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
-    + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    + Until 15:07 the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
     ! Unlucky lunar-day names: ทักทิน.
+    ! From 15:07 the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair 2.5 best 10:32–11:29 (hour of Moon)
     + The Moon is waxing (27% of the way to full): good for things that should grow.
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -604,13 +608,14 @@
     ! Almanac says avoid Moving into a new home, Moving house.
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-  [thai] Fair 0.5 best 16:30–18:00 (day watch 8, ruled by พุธ Mercury: your มูละ planet)
+  [thai] Fair 2 best 16:31–18:00 (day watch 8, ruled by พุธ Mercury: your มูละ planet)
     + Lucky lunar day: ดิถีราชาโชค.
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
+    + From 16:31 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! Unlucky lunar-day names: วินาศ.
     ! ดิถีอัคนิโรธ: today the textbook says avoid ปลูกบ้าน ขึ้นบ้านใหม่ (building a house or moving into a new one).
     ! From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.
-    ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
+    ! Until 16:31 the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair 1.5 best 07:41–08:38 (hour of Moon)
     + The Moon is waxing (33% of the way to full): good for things that should grow.
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -658,7 +663,7 @@
     + Lucky mansion 斗.
   [thai] Fair 1 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet)
     + Thursday is your มนตรี day (Support).
-    + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
+    + Until 17:27 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! Unlucky lunar-day names: อายกรรมพลาย (ปฐม).
   [western] Good 4 best 11:29–12:26 (hour of Moon)
     + The Moon is waxing (39% of the way to full): good for things that should grow.
@@ -705,10 +710,11 @@
     ! Black Path day (天牢).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by พุธ Mercury: your มูละ planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
-    + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
+    + Until 17:55 the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
     ! The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ทุติยะ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
+    ! From 17:55 the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Good 3.5 best 08:39–09:36 (hour of Moon)
     + The Moon is waxing (46% of the way to full): good for things that should grow.
     + Transiting Moon sextile your natal Ascendant: a helpful link to you.
@@ -734,11 +740,12 @@
   [ziwei] Fair 2 best 07:00–09:00 (戊辰 hour: 貪狼 化祿)
     + the day stem 甲 turns 廉貞 化祿 (gain) in your 遷移 Travel palace.
     ! the day stem 甲 turns 太陽 化忌 (obstacle), pressing on the 田宅 Property palace from 兄弟 Siblings.
-  [vedic] Excellent 8.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
+  [vedic] Excellent 11.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
     + Panchang at sunrise (06:45): Shukla Saptami, Revati, Shiva yoga, Vanija karana.
     + Shukla Saptami: a favourable tithi.
     + The Moon is in Revati, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ashwini at 01:21.
+    + Amrita Siddhi, Sarvartha Siddhi: The weekday and the Moon’s star make this a very good time to begin.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Sadhana (achievement) from your birth star Rohini, efforts succeed.
     + Chandra Bala: the Moon is 11th from your Moon, a strong Moon for you.
@@ -753,10 +760,11 @@
     ! Black Path day (玄武).
   [thai] Avoid -99 best 19:30–21:00 (night watch 2, ruled by พุธ Mercury: your มูละ planet, มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
+    + From 17:53 the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
-    ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
+    ! Until 17:53 the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Good 5.5 best 12:27–13:24 (hour of Moon)
     + The Moon is in Taurus at midday, a sign that suits this purpose.
     + The Moon is exalted in Taurus: steady and fruitful.
@@ -800,8 +808,9 @@
     + 天干合 with your day pillar (丙–辛 combine (Water)).
     ! Weak for your chart: Stem Fire is unfavourable, Branch Metal is unfavourable.
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, มหัทธโนฤกษ์)
-    + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
+    + Until 17:25 the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
+    ! From 17:25 the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Excellent 6.5 best 09:36–10:33 (hour of Moon)
     + The Moon is in Taurus at midday, a sign that suits this purpose.
     + The Moon is exalted in Taurus: steady and fruitful.
@@ -847,9 +856,10 @@
     ! Weak for your chart: Stem Fire is unfavourable, Branch Metal is unfavourable.
   [thai] Avoid -99 best 19:30–21:00 (night watch 2, ruled by ศุกร์ Venus: your บริวาร planet, ภูมิปาโลฤกษ์)
     + Monday is your เดช day (Power).
-    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
+    + From 16:31 the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait. Some websites call it a good day because of the lucky side (วันธงชัย), but many books say to avoid it.
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
-    ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
+    ! Until 16:31 the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Good 5 best 18:10–19:13 (hour of Venus)
     + The Moon is in Taurus at midday, a sign that suits this purpose.
     + The Moon is exalted in Taurus: steady and fruitful.
@@ -900,7 +910,7 @@
     ! Weak for your chart: Stem Earth is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet, ภูมิปาโลฤกษ์)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
-    + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    + Until 15:20 the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
   [western] Good 3 best 10:34–11:31 (hour of Moon)
     + The Moon is waxing (74% of the way to full): good for things that should grow.
@@ -945,7 +955,7 @@
     ! Almanac says avoid Moving into a new home.
   [thai] Good 3.5 best 12:00–13:30 (day watch 5, ruled by อังคาร Mars: your ศรี planet)
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
-    + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
+    + Until 14:02 the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.
   [western] Fair 2 best 19:14–20:17 (hour of Venus)
     + The Moon is waxing (82% of the way to full): good for things that should grow.
@@ -975,11 +985,12 @@
     + the day stem 己 turns 貪狼 化權 (authority) in your 遷移 Travel palace.
     + the day stem 己 turns 天梁 化科 (recognition) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: 化科 (recognition) on 天梁 sits in the day's palace; helpful stars (右弼) sit in the day's palace.
-  [vedic] Excellent 7.5 best 07:00–08:11, clear of Rahu Kalam 12:28–13:54
+  [vedic] Excellent 10.5 best 07:00–08:11, clear of Rahu Kalam 12:28–13:54
     + Panchang at sunrise (06:45): Shukla Trayodashi, Mrigashira, Indra yoga, Kaulava karana.
     + Shukla Trayodashi: a favourable tithi.
     + The Moon is in Mrigashira, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ardra at 17:47.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Wednesday (Mercury): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
 2027-01-21 wd4: Avoid score -1 (agree 1, against 5)
@@ -991,7 +1002,8 @@
     ! Officer 闭 Close is unfavourable for new starts.
   [thai] Fair 1.5 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet)
     + Thursday is your มนตรี day (Support).
-    + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    + Until 12:33 the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    ! From 12:33 the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Good 3.5
     + The Moon is in Cancer at midday, a sign that suits this purpose.
     + The Moon is at home in Cancer.
@@ -1041,10 +1053,11 @@
     ! Black Path day (朱雀).
     ! The day branch 丑 clashes your day branch 未 (your own 破日).
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your day branch (丑–未 clash).
-  [thai] Fair -1 best 13:30–15:00 (day watch 6, ruled by อังคาร Mars: your ศรี planet)
+  [thai] Fair 0.5 best 13:30–15:00 (day watch 6, ruled by อังคาร Mars: your ศรี planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
+    + From 10:56 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
-    ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
+    ! Until 10:56 the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Good 3 best 17:15–18:13 (hour of Jupiter)
     + The Moon is in Cancer at midday, a sign that suits this purpose.
     + The Moon is at home in Cancer.
@@ -1079,6 +1092,7 @@
     + Shukla Purnima: a favourable tithi.
     + The Moon is in Punarvasu, a movable (Chara) nakshatra.
     + It moves into Pushya at 11:55.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
@@ -1096,7 +1110,7 @@
     + Good for you: Stem Water is favourable, Branch Wood is favourable.
   [thai] Fair -1.5 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
+    + From 09:21 the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
     ! Unlucky lunar-day names: ทรธึก, อัคนิโรธ, โลกาวินาศ.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
   [western] Fair 2.5 best 12:29–13:27 (hour of Moon)
@@ -1142,7 +1156,7 @@
   [thai] Avoid -99
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
-    ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
+    ! From 07:49 the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Fair 1.5 best 16:19–17:16 (hour of Moon)
     + The Moon is in Leo at midday, a sign that suits this purpose.
     + Transiting Moon trine your natal Sun: a helpful link to you.
@@ -1189,8 +1203,8 @@
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by อังคาร Mars: your ศรี planet, มหัทธโนฤกษ์)
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Monday is your เดช day (Power).
-    + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
+    + Today the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
+    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait. Some websites call it a good day because of the lucky side (วันธงชัย), but many books say to avoid it.
   [western] Fair -1 best 13:27–14:25 (hour of Moon)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
@@ -1238,7 +1252,7 @@
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: บอด.
-    ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
+    ! Today the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Fair -1 best 19:17–20:20 (hour of Jupiter)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
@@ -1285,7 +1299,7 @@
     ! Weak for your chart: Stem Fire is unfavourable, Branch Fire is unfavourable.
   [thai] Good 4.5 best 12:00–13:30 (day watch 5, ruled by อังคาร Mars: your ศรี planet, ภูมิปาโลฤกษ์)
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
-    + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    + Today the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
     ! Unlucky lunar-day names: กาลสูร.
     ! From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.
   [western] Good 3 best 07:43–08:40 (hour of Moon)
@@ -1333,7 +1347,7 @@
     ! Weak for your chart: Stem Fire is unfavourable, Branch Earth is unfavourable.
   [thai] Fair -1.5 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet)
     + Thursday is your มนตรี day (Support).
-    + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
+    + Today the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! Unlucky lunar-day names: ยมขันธ์, พิฆาต.
     ! ดิถีอัคนิโรธ: today the textbook says avoid ปลูกบ้าน ขึ้นบ้านใหม่ (building a house or moving into a new one).
   [western] Fair 0.5 best 11:33–12:30 (hour of Moon)
@@ -1385,7 +1399,7 @@
     ! Weak for your chart: Stem Earth is unfavourable, Branch Metal is unfavourable.
   [thai] Fair 1.5 best 07:30–09:00 (day watch 2, ruled by พุธ Mercury: your มูละ planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
-    + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    + Today the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
     ! Unlucky lunar-day names: กาลทัณฑ์, มฤตยู, อายกรรมพลาย (ปฐม).
   [western] Fair 1.5 best 08:40–09:38 (hour of Moon)
     + The Moon is in Scorpio, a fixed sign (for what should last).
@@ -1443,7 +1457,7 @@
     ! Unlucky lunar-day names: ทินศูร, ทินสูรย์, อายกรรมพลาย (ทุติยะ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
-    ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
+    ! Today the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair 1.5 best 12:31–13:28 (hour of Moon)
     + The Moon is in Scorpio, a fixed sign (for what should last).
     + Transiting Venus trine your natal Sun: a helpful link to you.
@@ -1491,7 +1505,7 @@
     + The day's Ten Gods bring Resource, which helps this purpose.
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
-    + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
+    + Today the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: มฤตยู.
@@ -1551,9 +1565,9 @@
     ! Black Path day (天牢).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
-  [thai] Fair -0.5 best 06:00–07:30 (day watch 1, ruled by ศุกร์ Venus: your บริวาร planet)
+  [thai] Fair -0.5 best 07:30–09:00 (day watch 2, ruled by พุธ Mercury: your มูละ planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
-    + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
+    + Until 20:19 the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
   [western] Fair 0.5 best 08:34–09:31 (hour of Moon)
@@ -1608,7 +1622,7 @@
     ! Weak for your chart: Stem Metal is unfavourable, Branch Fire is unfavourable.
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    + Until 20:52 the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
     ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม).
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
@@ -1639,10 +1653,11 @@
   [ziwei] Fair -1 best 19:00–21:00 (戊戌 hour: 貪狼 化祿, hour palace 遷移)
     + the day stem 辛 turns 巨門 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 辛 turns 文昌 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -8
+  [vedic] Avoid -5
     + Panchang at sunrise (06:41): Krishna Dashami, Swati, Sukarma yoga, Vishti karana.
     + The Moon is in Swati, a movable (Chara) nakshatra.
     + It moves into Vishakha at 20:50.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
@@ -1660,10 +1675,10 @@
     ! Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.
     ! The almanac allows only Ancestor offerings, Ritual bathing, Demolishing a house, Pulling down walls today and nothing else (餘事勿取).
     ! Almanac says avoid Moving into a new home, Moving house.
-  [thai] Avoid -99 best 22:30–00:00 (night watch 4, ruled by ศุกร์ Venus: your บริวาร planet)
+  [thai] Avoid -99
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: อายกรรมพลาย (ทุติยะ).
-    ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
+    ! Today the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair 0 best 09:32–10:28 (hour of Moon)
     + The Moon is in Scorpio, a fixed sign (for what should last).
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -1711,8 +1726,8 @@
     ! Weak for your chart: Stem Water is favourable, Branch Earth is unfavourable.
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by อังคาร Mars: your ศรี planet)
     + Monday is your เดช day (Power).
-    + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
-    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
+    + Today the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
+    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait. Some websites call it a good day because of the lucky side (วันธงชัย), but many books say to avoid it.
     ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
   [western] Fair 0 best 06:42–07:39 (hour of Moon)
@@ -1740,6 +1755,7 @@
     + Panchang at sunrise (06:42): Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana.
     + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Jyeshtha at 01:45.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Monday (Moon): a benefic weekday.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
@@ -1753,9 +1769,9 @@
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
-  [thai] Fair 2.5 best 06:00–07:30 (day watch 1, ruled by อังคาร Mars: your ศรี planet)
+  [thai] Fair 2.5 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
-    + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
+    + Today the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
   [western] Fair -0.5 best 10:29–11:26 (hour of Moon)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
@@ -1804,7 +1820,7 @@
   [thai] Fair 2
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
     ! From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.
-    ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
+    ! Today the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Fair 0
     + Transiting Moon trine your natal Sun: a helpful link to you.
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -1854,7 +1870,7 @@
     ! Weak for your chart: Stem Fire is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet, มหัทธโนฤกษ์)
     + Thursday is your มนตรี day (Support).
-    + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
+    + Today the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (วันดับ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
   [western] Fair -1 best 11:27–12:24 (hour of Moon)
@@ -1901,7 +1917,7 @@
   [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
-    ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
+    ! Today the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Avoid -3.5 best 08:37–09:34 (hour of Moon)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
@@ -1947,10 +1963,11 @@
     ! Officer 闭 Close is unfavourable for new starts.
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet, ภูมิปาโลฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    + From 08:46 the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! Unlucky lunar-day names: กระทิงวัน.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
+    ! Until 08:46 the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Good 4 best 12:24–13:21 (hour of Moon)
     + The Moon is in Aquarius, a fixed sign (for what should last).
     + The Moon is waxing (8% of the way to full): good for things that should grow.
@@ -1996,7 +2013,7 @@
     ! The day branch 丑 clashes your day branch 未 (your own 破日).
     ! Weak for your chart: Stem Earth is unfavourable, Branch Earth is unfavourable, clashes your day branch (丑–未 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, ภูมิปาโลฤกษ์)
-    + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    + Until 11:12 the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
   [western] Good 5 best 09:34–10:31 (hour of Moon)
     + The Moon is in Aquarius, a fixed sign (for what should last).
@@ -2042,8 +2059,8 @@
     ! Almanac says avoid Moving into a new home.
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by อังคาร Mars: your ศรี planet)
     + Monday is your เดช day (Power).
-    + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
-    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
+    + Until 13:17 the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
+    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait. Some websites call it a good day because of the lucky side (วันธงชัย), but many books say to avoid it.
     ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ทักทิน.
   [western] Good 4 best 06:44–07:41 (hour of Moon)
@@ -2093,10 +2110,11 @@
     + Lucky mansion 尾.
     + 半合 with your day pillar (卯未 half Wood frame).
     ! Almanac says avoid Moving into a new home.
-  [thai] Fair 2 best 06:00–07:30 (day watch 1, ruled by อังคาร Mars: your ศรี planet)
+  [thai] Fair 2 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
-    + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    + Until 15:07 the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
     ! Unlucky lunar-day names: ทักทิน.
+    ! From 15:07 the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair 2.5 best 10:32–11:29 (hour of Moon)
     + The Moon is waxing (27% of the way to full): good for things that should grow.
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -2143,13 +2161,14 @@
     ! Almanac says avoid Moving into a new home, Moving house.
     ! Black Path day (白虎).
     ! The day branch 辰 clashes your year branch 戌 (your animal).
-  [thai] Fair 0.5 best 16:30–18:00 (day watch 8, ruled by พุธ Mercury: your มูละ planet)
+  [thai] Fair 2 best 16:31–18:00 (day watch 8, ruled by พุธ Mercury: your มูละ planet)
     + Lucky lunar day: ดิถีราชาโชค.
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
+    + From 16:31 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! Unlucky lunar-day names: วินาศ.
     ! ดิถีอัคนิโรธ: today the textbook says avoid ปลูกบ้าน ขึ้นบ้านใหม่ (building a house or moving into a new one).
     ! From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.
-    ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
+    ! Until 16:31 the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair 1.5 best 07:41–08:38 (hour of Moon)
     + The Moon is waxing (33% of the way to full): good for things that should grow.
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -2197,7 +2216,7 @@
     + Lucky mansion 斗.
   [thai] Fair 1 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet)
     + Thursday is your มนตรี day (Support).
-    + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
+    + Until 17:27 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! Unlucky lunar-day names: อายกรรมพลาย (ปฐม).
   [western] Good 4 best 11:29–12:26 (hour of Moon)
     + The Moon is waxing (39% of the way to full): good for things that should grow.
@@ -2242,12 +2261,13 @@
     + 六合 with your day pillar (午–未 combine (Fire/Earth)).
     + 三会 with your day pillar (Completes 巳午未 Fire frame).
     ! Black Path day (天牢).
-  [thai] Avoid -99 best 06:00–07:30 (day watch 1, ruled by ศุกร์ Venus: your บริวาร planet)
+  [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by พุธ Mercury: your มูละ planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
-    + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
+    + Until 17:55 the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
     ! The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ทุติยะ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
+    ! From 17:55 the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Good 3.5 best 08:39–09:36 (hour of Moon)
     + The Moon is waxing (46% of the way to full): good for things that should grow.
     + Transiting Moon sextile your natal Ascendant: a helpful link to you.
@@ -2273,11 +2293,12 @@
   [ziwei] Fair 2 best 21:00–23:00 (乙亥 hour: 天梁 化權, hour palace 田宅)
     + the day stem 甲 turns 廉貞 化祿 (gain) in your 遷移 Travel palace.
     ! the day stem 甲 turns 太陽 化忌 (obstacle), pressing on the 田宅 Property palace from 兄弟 Siblings.
-  [vedic] Excellent 8.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
+  [vedic] Excellent 11.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
     + Panchang at sunrise (06:45): Shukla Saptami, Revati, Shiva yoga, Vanija karana.
     + Shukla Saptami: a favourable tithi.
     + The Moon is in Revati, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ashwini at 01:21.
+    + Amrita Siddhi, Sarvartha Siddhi: The weekday and the Moon’s star make this a very good time to begin.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Sadhana (achievement) from your birth star Rohini, efforts succeed.
     + Chandra Bala: the Moon is 11th from your Moon, a strong Moon for you.
@@ -2292,10 +2313,11 @@
     ! Black Path day (玄武).
   [thai] Avoid -99 best 19:30–21:00 (night watch 2, ruled by พุธ Mercury: your มูละ planet, มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
+    + From 17:53 the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
-    ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
+    ! Until 17:53 the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Good 5.5 best 12:27–13:24 (hour of Moon)
     + The Moon is in Taurus at midday, a sign that suits this purpose.
     + The Moon is exalted in Taurus: steady and fruitful.
@@ -2339,8 +2361,9 @@
     + 天干合 with your day pillar (丙–辛 combine (Water)).
     ! Weak for your chart: Stem Fire is unfavourable, Branch Metal is unfavourable.
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, มหัทธโนฤกษ์)
-    + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
+    + Until 17:25 the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
+    ! From 17:25 the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Excellent 6.5 best 09:36–10:33 (hour of Moon)
     + The Moon is in Taurus at midday, a sign that suits this purpose.
     + The Moon is exalted in Taurus: steady and fruitful.
@@ -2386,9 +2409,10 @@
     ! Weak for your chart: Stem Fire is unfavourable, Branch Metal is unfavourable.
   [thai] Avoid -99 best 19:30–21:00 (night watch 2, ruled by ศุกร์ Venus: your บริวาร planet, ภูมิปาโลฤกษ์)
     + Monday is your เดช day (Power).
-    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
+    + From 16:31 the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait. Some websites call it a good day because of the lucky side (วันธงชัย), but many books say to avoid it.
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
-    ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
+    ! Until 16:31 the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Good 5 best 06:45–07:42 (hour of Moon)
     + The Moon is in Taurus at midday, a sign that suits this purpose.
     + The Moon is exalted in Taurus: steady and fruitful.
@@ -2437,9 +2461,9 @@
     + The day's Ten Gods bring Resource, which helps this purpose.
     ! Almanac says avoid Moving into a new home.
     ! Weak for your chart: Stem Earth is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
-  [thai] Avoid -99 best 06:00–07:30 (day watch 1, ruled by อังคาร Mars: your ศรี planet, ภูมิปาโลฤกษ์)
+  [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet, ภูมิปาโลฤกษ์)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
-    + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    + Until 15:20 the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
   [western] Good 3 best 10:34–11:31 (hour of Moon)
     + The Moon is waxing (74% of the way to full): good for things that should grow.
@@ -2482,9 +2506,9 @@
     + Lucky mansion 壁.
     + The day's Ten Gods bring Resource, which helps this purpose.
     ! Almanac says avoid Moving into a new home.
-  [thai] Good 3.5 best 06:00–07:30 (day watch 1, ruled by พุธ Mercury: your มูละ planet)
+  [thai] Good 3.5 best 12:00–13:30 (day watch 5, ruled by อังคาร Mars: your ศรี planet)
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
-    + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
+    + Until 14:02 the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.
   [western] Fair 2
     + The Moon is waxing (82% of the way to full): good for things that should grow.
@@ -2514,11 +2538,12 @@
     + the day stem 己 turns 貪狼 化權 (authority) in your 遷移 Travel palace.
     + the day stem 己 turns 天梁 化科 (recognition) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: 化科 (recognition) on 天梁 sits in the day's palace; helpful stars (右弼) sit in the day's palace.
-  [vedic] Excellent 7.5 best 06:45–08:11, clear of Rahu Kalam 12:28–13:54
+  [vedic] Excellent 10.5 best 06:45–08:11, clear of Rahu Kalam 12:28–13:54
     + Panchang at sunrise (06:45): Shukla Trayodashi, Mrigashira, Indra yoga, Kaulava karana.
     + Shukla Trayodashi: a favourable tithi.
     + The Moon is in Mrigashira, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ardra at 17:47.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Wednesday (Mercury): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
 2027-01-21 wd4: Avoid score -1 (agree 1, against 5)
@@ -2530,7 +2555,8 @@
     ! Officer 闭 Close is unfavourable for new starts.
   [thai] Fair 1.5 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet)
     + Thursday is your มนตรี day (Support).
-    + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    + Until 12:33 the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    ! From 12:33 the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Good 3.5 best 06:45–07:43 (hour of Jupiter)
     + The Moon is in Cancer at midday, a sign that suits this purpose.
     + The Moon is at home in Cancer.
@@ -2580,10 +2606,11 @@
     ! Black Path day (朱雀).
     ! The day branch 丑 clashes your day branch 未 (your own 破日).
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your day branch (丑–未 clash).
-  [thai] Fair -1 best 13:30–15:00 (day watch 6, ruled by อังคาร Mars: your ศรี planet)
+  [thai] Fair 0.5 best 13:30–15:00 (day watch 6, ruled by อังคาร Mars: your ศรี planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
+    + From 10:56 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
-    ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
+    ! Until 10:56 the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Good 3 best 17:15–18:13 (hour of Jupiter)
     + The Moon is in Cancer at midday, a sign that suits this purpose.
     + The Moon is at home in Cancer.
@@ -2618,6 +2645,7 @@
     + Shukla Purnima: a favourable tithi.
     + The Moon is in Punarvasu, a movable (Chara) nakshatra.
     + It moves into Pushya at 11:55.
+    + Sarvartha Siddhi: The weekday and the Moon’s star make this a good time for most things.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
@@ -2635,7 +2663,7 @@
     + Good for you: Stem Water is favourable, Branch Wood is favourable.
   [thai] Fair -1.5 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
+    + From 09:21 the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
     ! Unlucky lunar-day names: ทรธึก, อัคนิโรธ, โลกาวินาศ.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
   [western] Fair 2.5 best 12:29–13:27 (hour of Moon)
@@ -2681,7 +2709,7 @@
   [thai] Avoid -99
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
-    ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
+    ! From 07:49 the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Fair 1.5 best 16:19–17:16 (hour of Moon)
     + The Moon is in Leo at midday, a sign that suits this purpose.
     + Transiting Moon trine your natal Sun: a helpful link to you.
@@ -2728,8 +2756,8 @@
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by อังคาร Mars: your ศรี planet, มหัทธโนฤกษ์)
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Monday is your เดช day (Power).
-    + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
+    + Today the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
+    ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait. Some websites call it a good day because of the lucky side (วันธงชัย), but many books say to avoid it.
   [western] Fair -1 best 06:45–07:43 (hour of Moon)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
@@ -2777,7 +2805,7 @@
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: บอด.
-    ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
+    ! Today the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Fair -1
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
@@ -2822,9 +2850,9 @@
     + 三会 with your day pillar (Completes 巳午未 Fire frame).
     ! Black Path day (天牢).
     ! Weak for your chart: Stem Fire is unfavourable, Branch Fire is unfavourable.
-  [thai] Good 4.5 best 06:00–07:30 (day watch 1, ruled by พุธ Mercury: your มูละ planet, ภูมิปาโลฤกษ์)
+  [thai] Good 4.5 best 12:00–13:30 (day watch 5, ruled by อังคาร Mars: your ศรี planet, ภูมิปาโลฤกษ์)
     + Wednesday is your มูละ day (Foundation: property, savings, roots and stability), which serves this purpose.
-    + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
+    + Today the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
     ! Unlucky lunar-day names: กาลสูร.
     ! From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.
   [western] Good 3 best 07:43–08:40 (hour of Moon)
@@ -2872,7 +2900,7 @@
     ! Weak for your chart: Stem Fire is unfavourable, Branch Earth is unfavourable.
   [thai] Fair -1.5 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet)
     + Thursday is your มนตรี day (Support).
-    + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
+    + Today the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! Unlucky lunar-day names: ยมขันธ์, พิฆาต.
     ! ดิถีอัคนิโรธ: today the textbook says avoid ปลูกบ้าน ขึ้นบ้านใหม่ (building a house or moving into a new one).
   [western] Fair 0.5 best 11:33–12:30 (hour of Moon)
@@ -2922,9 +2950,9 @@
     + The day's Ten Gods bring Resource, which helps this purpose.
     ! Almanac says avoid Moving into a new home.
     ! Weak for your chart: Stem Earth is unfavourable, Branch Metal is unfavourable.
-  [thai] Fair 1.5 best 06:00–07:30 (day watch 1, ruled by ศุกร์ Venus: your บริวาร planet)
+  [thai] Fair 1.5 best 07:30–09:00 (day watch 2, ruled by พุธ Mercury: your มูละ planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
-    + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
+    + Today the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
     ! Unlucky lunar-day names: กาลทัณฑ์, มฤตยู, อายกรรมพลาย (ปฐม).
   [western] Fair 1.5 best 08:40–09:38 (hour of Moon)
     + The Moon is in Scorpio, a fixed sign (for what should last).
@@ -2982,7 +3010,7 @@
     ! Unlucky lunar-day names: ทินศูร, ทินสูรย์, อายกรรมพลาย (ทุติยะ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
-    ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
+    ! Today the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair 1.5 best 12:31–13:28 (hour of Moon)
     + The Moon is in Scorpio, a fixed sign (for what should last).
     + Transiting Venus trine your natal Sun: a helpful link to you.
@@ -3030,7 +3058,7 @@
     + The day's Ten Gods bring Resource, which helps this purpose.
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
-    + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
+    + Today the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: มฤตยู.
@@ -3092,7 +3120,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
   [thai] Fair -0.5 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
+    + ก่อน 20:19 น. ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
     ! ดิถีร้าย: ยมขันธ์ วินาศ และพิฆาต
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
   [western] Fair 0.5 best 08:34–09:31 (ชั่วโมงจันทร์)
@@ -3147,7 +3175,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษและกิ่งดินธาตุไฟให้โทษ
   [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
-    + ช่วงเช้าดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    + ก่อน 20:52 น. ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันทรธึก
     ! ดิถีร้าย: ยมขันธ์, วินาศ, พิฆาต และอายกรรมพลาย (ปฐม)
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
@@ -3178,10 +3206,11 @@
   [ziwei] Fair -1 best 19:00–21:00 (ยาม 戊戌: 貪狼 化祿 และยามนี้อยู่ที่ตำหนักเดินทาง)
     + ก้านวัน 辛 ทำให้ 巨門 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 辛 ทำให้ 文昌 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -8
+  [vedic] Avoid -5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:41): กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ
     + ดวงจันทร์อยู่นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรวิสาขา เวลา 20:50
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
@@ -3202,7 +3231,7 @@
   [thai] Avoid -99
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
     ! ดิถีร้าย: อายกรรมพลาย (ทุติยะ)
-    ! ช่วงเช้าดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair -1 best 09:32–10:28 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีพิจิก ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -3251,8 +3280,8 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณและกิ่งดินธาตุดินให้โทษ
   [thai] Avoid -99 best 10:30–12:00 (ยามกลางวันที่ 4 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
-    + ช่วงเช้าดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
-    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า
+    + วันนี้ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
+    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง
     ! วันนี้ตำราให้เลี่ยงงานมงคล: อายกรรมพลาย (ตติยะ)
     ! ดิถีร้าย: ยมขันธ์ ทัคธทิน กาลทัณฑ์ และพิฆาต
   [western] Fair 0 best 13:19–14:16 (ชั่วโมงจันทร์)
@@ -3280,6 +3309,7 @@
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรเชษฐา เวลา 01:45
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันจันทร์ (โสมวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
@@ -3295,7 +3325,7 @@
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
   [thai] Fair 2.5 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
+    + วันนี้ดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
   [western] Fair -0.5 best 10:29–11:26 (ชั่วโมงจันทร์)
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -3344,7 +3374,7 @@
   [thai] Fair 2
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
     ! ตั้งแต่ 18:00 น. เป็นวันพุธกลางคืน เวลาของราหู ดาวกาลกิณีของคุณ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น
-    ! ช่วงเช้าดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 0 best 19:07–20:10 (ชั่วโมงศุกร์)
     + ดาวจันทร์จรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -3394,7 +3424,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและมหัทธโนฤกษ์)
     + วันพฤหัสบดีเป็นวันมนตรีของคุณ (คนคอยช่วย)
-    + ช่วงเช้าดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
+    + วันนี้ดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันดับ
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
   [western] Fair -1 best 11:27–12:24 (ชั่วโมงจันทร์)
@@ -3441,7 +3471,7 @@
   [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
-    ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Avoid -3.5 best 08:37–09:34 (ชั่วโมงจันทร์)
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -3487,10 +3517,11 @@
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
   [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและภูมิปาโลฤกษ์)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
-    + ช่วงเช้าดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    + ตั้งแต่ 08:46 น. ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: ดิถีมหาสูญ
     ! ดิถีร้าย: กระทิงวัน
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
+    ! ก่อน 08:46 น. ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 4 best 12:24–13:21 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีกุมภ์ ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 8% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
@@ -3536,7 +3567,7 @@
     ! กิ่งดินของวันชงกับกิ่งวันของคุณ 未 (เป็น 破日 ของคุณเอง)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งวันของคุณ (六冲)
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและภูมิปาโลฤกษ์)
-    + ช่วงเช้าดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    + ก่อน 11:12 น. ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
   [western] Good 5 best 09:34–10:31 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีกุมภ์ ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
@@ -3582,8 +3613,8 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่
   [thai] Avoid -99 best 10:30–12:00 (ยามกลางวันที่ 4 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
-    + ช่วงเช้าดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
-    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า
+    + ก่อน 13:17 น. ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
+    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันทรธึก
     ! ดิถีร้าย: ทักทิน
   [western] Good 4 best 18:07–19:10 (ชั่วโมงศุกร์)
@@ -3635,8 +3666,9 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่
   [thai] Fair 2 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    + ก่อน 15:07 น. ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
     ! ดิถีร้าย: ทักทิน
+    ! ตั้งแต่ 15:07 น. ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 2.5 best 10:32–11:29 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 27% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -3683,13 +3715,14 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่และย้ายบ้าน
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-  [thai] Fair 0.5 best 16:30–18:00 (ยามกลางวันที่ 8 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
+  [thai] Fair 2 best 16:31–18:00 (ยามกลางวันที่ 8 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + ดิถีดี: ดิถีราชาโชค
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
+    + ตั้งแต่ 16:31 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
     ! ดิถีร้าย: วินาศ
     ! ดิถีอัคนิโรธ วันนี้ตำราให้เลี่ยงปลูกบ้าน ขึ้นบ้านใหม่
     ! ตั้งแต่ 18:00 น. เป็นวันพุธกลางคืน เวลาของราหู ดาวกาลกิณีของคุณ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น
-    ! ช่วงเช้าดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ก่อน 16:31 น. ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 1.5 best 07:41–08:38 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 33% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -3737,7 +3770,7 @@
     + ดาวฤกษ์ประจำวัน 斗 เป็นดาวดี
   [thai] Fair 1 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันพฤหัสบดีเป็นวันมนตรีของคุณ (คนคอยช่วย)
-    + ช่วงเช้าดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
+    + ก่อน 17:27 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
     ! ดิถีร้าย: อายกรรมพลาย (ปฐม)
   [western] Good 4 best 11:29–12:26 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 39% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
@@ -3784,10 +3817,11 @@
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
+    + ก่อน 17:55 น. ดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันศูนย์
     ! ดิถีร้าย: ยมขันธ์, วินาศ, พิฆาต และอายกรรมพลาย (ทุติยะ)
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
+    ! ตั้งแต่ 17:55 น. ดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 3.5 best 08:39–09:36 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 46% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
     + ดาวจันทร์จรทำมุมโยคกับลัคนากำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -3813,11 +3847,12 @@
   [ziwei] Fair 2 best 07:00–09:00 (ยาม 戊辰: 貪狼 化祿)
     + ก้านวัน 甲 ทำให้ 廉貞 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 甲 ทำให้ 太陽 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักพี่น้อง (兄弟)
-  [vedic] Excellent 8.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
+  [vedic] Excellent 11.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ สัปตมี นักษัตรเรวดี โยคศิวะ กรณะวณิชะ
     + ศุกลปักษ์ สัปตมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรเรวดี กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอัศวินี เวลา 01:21
+    + อมฤตสิทธิโยค, สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่พอดี เริ่มเรื่องใหม่ได้ดีมาก
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สาธนะ (ความสำเร็จ) นับจากนักษัตรเกิดโรหิณีของคุณ ทำอะไรก็ได้ผล
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 11 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
@@ -3832,10 +3867,11 @@
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
   [thai] Avoid -99 best 19:30–21:00 (ยามกลางคืนที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณและมหัทธโนฤกษ์)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
+    + ตั้งแต่ 17:53 น. ดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: อายกรรมพลาย (ตติยะ)
     ! ดิถีร้าย: ยมขันธ์ วินาศ และพิฆาต
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
-    ! ช่วงเช้าดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ก่อน 17:53 น. ดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 5.5 best 12:27–13:24 (ชั่วโมงจันทร์)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีพฤษภ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นอุจจ์ในราศีพฤษภ เรื่องที่เริ่มจะมั่นคงและได้ผลดี
@@ -3879,8 +3915,9 @@
     + 天干合 กับเสาวันของคุณ
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุทองให้โทษ
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและมหัทธโนฤกษ์)
-    + ช่วงเช้าดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
+    + ก่อน 17:25 น. ดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
+    ! ตั้งแต่ 17:25 น. ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Excellent 6.5 best 09:36–10:33 (ชั่วโมงจันทร์)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีพฤษภ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นอุจจ์ในราศีพฤษภ เรื่องที่เริ่มจะมั่นคงและได้ผลดี
@@ -3926,9 +3963,10 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุทองให้โทษ
   [thai] Avoid -99 best 19:30–21:00 (ยามกลางคืนที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและภูมิปาโลฤกษ์)
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
-    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า
+    + ตั้งแต่ 16:31 น. ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง
     ! ดิถีร้าย: ยมขันธ์ ทัคธทิน กาลทัณฑ์ และพิฆาต
-    ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ก่อน 16:31 น. ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 5 best 18:10–19:13 (ชั่วโมงศุกร์)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีพฤษภ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นอุจจ์ในราศีพฤษภ เรื่องที่เริ่มจะมั่นคงและได้ผลดี
@@ -3979,7 +4017,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
   [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและภูมิปาโลฤกษ์)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    + ก่อน 15:20 น. ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: ดิถีมหาสูญ
   [western] Good 3 best 10:34–11:31 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 74% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
@@ -4024,7 +4062,7 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่
   [thai] Good 3.5 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
+    + ก่อน 14:02 น. ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
     ! ตั้งแต่ 18:00 น. เป็นวันพุธกลางคืน เวลาของราหู ดาวกาลกิณีของคุณ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น
   [western] Fair 2 best 19:14–20:17 (ชั่วโมงศุกร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 82% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
@@ -4054,11 +4092,12 @@
     + ก้านวัน 己 ทำให้ 貪狼 เป็น 化權 (อำนาจ) ในตำหนักเดินทาง (遷移)ของคุณ
     + ก้านวัน 己 ทำให้ 天梁 เป็น 化科 (ชื่อเสียง) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化科 (ชื่อเสียง) ที่ 天梁 อยู่ในตำหนักของวัน · มีดาวช่วย (右弼) อยู่ในตำหนักของวัน
-  [vedic] Excellent 7.5 best 07:00–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
+  [vedic] Excellent 10.5 best 07:00–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ตรโยทศี นักษัตรมฤคศิรา โยคอินทระ กรณะเกาลวะ
     + ศุกลปักษ์ ตรโยทศี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรมฤคศิรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอารทรา เวลา 17:47
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
 2027-01-21 wd4: Avoid score -1 (agree 1, against 5)
@@ -4070,7 +4109,8 @@
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
   [thai] Fair 1.5 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันพฤหัสบดีเป็นวันมนตรีของคุณ (คนคอยช่วย)
-    + ช่วงเช้าดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    + ก่อน 12:33 น. ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    ! ตั้งแต่ 12:33 น. ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 3.5
     + ตอนเที่ยงดวงจันทร์อยู่ราศีกรกฎ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นเกษตรในราศีกรกฎ
@@ -4120,10 +4160,11 @@
     ! วันทางดำ (黑道) 朱雀 (หงส์แดง)
     ! กิ่งดินของวันชงกับกิ่งวันของคุณ 未 (เป็น 破日 ของคุณเอง)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งวันของคุณ (六冲)
-  [thai] Fair -1 best 13:30–15:00 (ยามกลางวันที่ 6 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
+  [thai] Fair 0.5 best 13:30–15:00 (ยามกลางวันที่ 6 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
+    + ตั้งแต่ 10:56 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
-    ! ช่วงเช้าดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ก่อน 10:56 น. ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 3 best 17:15–18:13 (ชั่วโมงพฤหัส)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีกรกฎ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นเกษตรในราศีกรกฎ
@@ -4158,6 +4199,7 @@
     + ศุกลปักษ์ ปูรณิมา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรปุนัพสุ กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรปุษยะ เวลา 11:55
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
@@ -4175,7 +4217,7 @@
     + ดีกับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณและกิ่งดินธาตุไม้ให้คุณ
   [thai] Fair -1.5 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
-    + ช่วงเช้าดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
+    + ตั้งแต่ 09:21 น. ดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
     ! ดิถีร้าย: ทรธึก อัคนิโรธ และโลกาวินาศ
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
   [western] Fair 2.5 best 12:29–13:27 (ชั่วโมงจันทร์)
@@ -4221,7 +4263,7 @@
   [thai] Avoid -99
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
     ! ดิถีร้าย: กระทิงวัน
-    ! ช่วงเช้าดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ตั้งแต่ 07:49 น. ดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 1.5 best 16:19–17:16 (ชั่วโมงจันทร์)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีสิงห์ ซึ่งเหมาะกับเรื่องนี้
     + ดาวจันทร์จรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -4268,8 +4310,8 @@
   [thai] Avoid -99 best 10:30–12:00 (ยามกลางวันที่ 4 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและมหัทธโนฤกษ์)
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
-    + ช่วงเช้าดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
-    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า
+    + วันนี้ดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
+    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง
   [western] Fair -1 best 13:27–14:25 (ชั่วโมงจันทร์)
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -4317,7 +4359,7 @@
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันทรธึก
     ! ดิถีร้าย: บอด
-    ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair -1 best 19:17–20:20 (ชั่วโมงพฤหัส)
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -4364,7 +4406,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุไฟให้โทษ
   [thai] Good 4.5 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและภูมิปาโลฤกษ์)
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    + วันนี้ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
     ! ดิถีร้าย: กาลสูร
     ! ตั้งแต่ 18:00 น. เป็นวันพุธกลางคืน เวลาของราหู ดาวกาลกิณีของคุณ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น
   [western] Good 3 best 07:43–08:40 (ชั่วโมงจันทร์)
@@ -4412,7 +4454,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุดินให้โทษ
   [thai] Fair -1.5 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันพฤหัสบดีเป็นวันมนตรีของคุณ (คนคอยช่วย)
-    + ช่วงเช้าดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
+    + วันนี้ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
     ! ดิถีร้าย: ยมขันธ์และพิฆาต
     ! ดิถีอัคนิโรธ วันนี้ตำราให้เลี่ยงปลูกบ้าน ขึ้นบ้านใหม่
   [western] Fair 0.5 best 11:33–12:30 (ชั่วโมงจันทร์)
@@ -4464,7 +4506,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษและกิ่งดินธาตุทองให้โทษ
   [thai] Fair 1.5 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    + วันนี้ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
     ! ดิถีร้าย: กาลทัณฑ์, มฤตยู และอายกรรมพลาย (ปฐม)
   [western] Fair 1.5 best 08:40–09:38 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีพิจิก ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
@@ -4522,7 +4564,7 @@
     ! ดิถีร้าย: ทินศูร, ทินสูรย์ และอายกรรมพลาย (ทุติยะ)
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
-    ! ช่วงเช้าดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 1.5 best 12:31–13:28 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีพิจิก ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
     + ดาวศุกร์จรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -4570,7 +4612,7 @@
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
-    + ช่วงเช้าดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
+    + วันนี้ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
     ! วันนี้ตำราให้เลี่ยงงานมงคล: อายกรรมพลาย (ตติยะ)
     ! ดิถีร้าย: มฤตยู
@@ -4630,9 +4672,9 @@
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
-  [thai] Fair -0.5 best 06:00–07:30 (ยามกลางวันที่ 1 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
+  [thai] Fair -0.5 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
+    + ก่อน 20:19 น. ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
     ! ดิถีร้าย: ยมขันธ์ วินาศ และพิฆาต
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
   [western] Fair 0.5 best 08:34–09:31 (ชั่วโมงจันทร์)
@@ -4687,7 +4729,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษและกิ่งดินธาตุไฟให้โทษ
   [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
-    + ช่วงเช้าดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    + ก่อน 20:52 น. ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันทรธึก
     ! ดิถีร้าย: ยมขันธ์, วินาศ, พิฆาต และอายกรรมพลาย (ปฐม)
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
@@ -4718,10 +4760,11 @@
   [ziwei] Fair -1 best 19:00–21:00 (ยาม 戊戌: 貪狼 化祿 และยามนี้อยู่ที่ตำหนักเดินทาง)
     + ก้านวัน 辛 ทำให้ 巨門 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 辛 ทำให้ 文昌 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -8
+  [vedic] Avoid -5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:41): กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ
     + ดวงจันทร์อยู่นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรวิสาขา เวลา 20:50
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
@@ -4739,10 +4782,10 @@
     ! วันปะทะเดือน (月破) ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ อาบน้ำชำระกาย รื้อบ้าน และทุบกำแพง นอกนั้นไม่ควรทำ (餘事勿取)
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่และย้ายบ้าน
-  [thai] Avoid -99 best 22:30–00:00 (ยามกลางคืนที่ 4 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
+  [thai] Avoid -99
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
     ! ดิถีร้าย: อายกรรมพลาย (ทุติยะ)
-    ! ช่วงเช้าดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 0 best 09:32–10:28 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีพิจิก ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -4790,8 +4833,8 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณและกิ่งดินธาตุดินให้โทษ
   [thai] Avoid -99 best 10:30–12:00 (ยามกลางวันที่ 4 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
-    + ช่วงเช้าดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
-    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า
+    + วันนี้ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
+    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง
     ! วันนี้ตำราให้เลี่ยงงานมงคล: อายกรรมพลาย (ตติยะ)
     ! ดิถีร้าย: ยมขันธ์ ทัคธทิน กาลทัณฑ์ และพิฆาต
   [western] Fair 0 best 06:42–07:39 (ชั่วโมงจันทร์)
@@ -4819,6 +4862,7 @@
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรเชษฐา เวลา 01:45
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันจันทร์ (โสมวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
@@ -4832,9 +4876,9 @@
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
-  [thai] Fair 2.5 best 06:00–07:30 (ยามกลางวันที่ 1 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
+  [thai] Fair 2.5 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
+    + วันนี้ดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
   [western] Fair -0.5 best 10:29–11:26 (ชั่วโมงจันทร์)
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -4883,7 +4927,7 @@
   [thai] Fair 2
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
     ! ตั้งแต่ 18:00 น. เป็นวันพุธกลางคืน เวลาของราหู ดาวกาลกิณีของคุณ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น
-    ! ช่วงเช้าดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 0
     + ดาวจันทร์จรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -4933,7 +4977,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและมหัทธโนฤกษ์)
     + วันพฤหัสบดีเป็นวันมนตรีของคุณ (คนคอยช่วย)
-    + ช่วงเช้าดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
+    + วันนี้ดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันดับ
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
   [western] Fair -1 best 11:27–12:24 (ชั่วโมงจันทร์)
@@ -4980,7 +5024,7 @@
   [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
-    ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Avoid -3.5 best 08:37–09:34 (ชั่วโมงจันทร์)
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -5026,10 +5070,11 @@
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
   [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและภูมิปาโลฤกษ์)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
-    + ช่วงเช้าดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    + ตั้งแต่ 08:46 น. ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: ดิถีมหาสูญ
     ! ดิถีร้าย: กระทิงวัน
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
+    ! ก่อน 08:46 น. ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 4 best 12:24–13:21 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีกุมภ์ ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 8% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
@@ -5075,7 +5120,7 @@
     ! กิ่งดินของวันชงกับกิ่งวันของคุณ 未 (เป็น 破日 ของคุณเอง)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งวันของคุณ (六冲)
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและภูมิปาโลฤกษ์)
-    + ช่วงเช้าดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    + ก่อน 11:12 น. ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
   [western] Good 5 best 09:34–10:31 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีกุมภ์ ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
@@ -5121,8 +5166,8 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่
   [thai] Avoid -99 best 10:30–12:00 (ยามกลางวันที่ 4 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
-    + ช่วงเช้าดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
-    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า
+    + ก่อน 13:17 น. ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
+    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันทรธึก
     ! ดิถีร้าย: ทักทิน
   [western] Good 4 best 06:44–07:41 (ชั่วโมงจันทร์)
@@ -5172,10 +5217,11 @@
     + ดาวฤกษ์ประจำวัน 尾 เป็นดาวดี
     + 半合 กับเสาวันของคุณ
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่
-  [thai] Fair 2 best 06:00–07:30 (ยามกลางวันที่ 1 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
+  [thai] Fair 2 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    + ก่อน 15:07 น. ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
     ! ดิถีร้าย: ทักทิน
+    ! ตั้งแต่ 15:07 น. ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 2.5 best 10:32–11:29 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 27% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -5222,13 +5268,14 @@
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่และย้ายบ้าน
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
     ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
-  [thai] Fair 0.5 best 16:30–18:00 (ยามกลางวันที่ 8 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
+  [thai] Fair 2 best 16:31–18:00 (ยามกลางวันที่ 8 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + ดิถีดี: ดิถีราชาโชค
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
+    + ตั้งแต่ 16:31 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
     ! ดิถีร้าย: วินาศ
     ! ดิถีอัคนิโรธ วันนี้ตำราให้เลี่ยงปลูกบ้าน ขึ้นบ้านใหม่
     ! ตั้งแต่ 18:00 น. เป็นวันพุธกลางคืน เวลาของราหู ดาวกาลกิณีของคุณ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น
-    ! ช่วงเช้าดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ก่อน 16:31 น. ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 1.5 best 07:41–08:38 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 33% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -5276,7 +5323,7 @@
     + ดาวฤกษ์ประจำวัน 斗 เป็นดาวดี
   [thai] Fair 1 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันพฤหัสบดีเป็นวันมนตรีของคุณ (คนคอยช่วย)
-    + ช่วงเช้าดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
+    + ก่อน 17:27 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
     ! ดิถีร้าย: อายกรรมพลาย (ปฐม)
   [western] Good 4 best 11:29–12:26 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 39% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
@@ -5321,12 +5368,13 @@
     + 六合 กับเสาวันของคุณ
     + 三会 กับเสาวันของคุณ
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
-  [thai] Avoid -99 best 06:00–07:30 (ยามกลางวันที่ 1 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
+  [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
+    + ก่อน 17:55 น. ดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันศูนย์
     ! ดิถีร้าย: ยมขันธ์, วินาศ, พิฆาต และอายกรรมพลาย (ทุติยะ)
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
+    ! ตั้งแต่ 17:55 น. ดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 3.5 best 08:39–09:36 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 46% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
     + ดาวจันทร์จรทำมุมโยคกับลัคนากำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -5352,11 +5400,12 @@
   [ziwei] Fair 2 best 21:00–23:00 (ยาม 乙亥: 天梁 化權 และยามนี้อยู่ที่ตำหนักบ้านที่ดิน)
     + ก้านวัน 甲 ทำให้ 廉貞 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 甲 ทำให้ 太陽 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักพี่น้อง (兄弟)
-  [vedic] Excellent 8.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
+  [vedic] Excellent 11.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ สัปตมี นักษัตรเรวดี โยคศิวะ กรณะวณิชะ
     + ศุกลปักษ์ สัปตมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรเรวดี กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอัศวินี เวลา 01:21
+    + อมฤตสิทธิโยค, สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่พอดี เริ่มเรื่องใหม่ได้ดีมาก
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สาธนะ (ความสำเร็จ) นับจากนักษัตรเกิดโรหิณีของคุณ ทำอะไรก็ได้ผล
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 11 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
@@ -5371,10 +5420,11 @@
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
   [thai] Avoid -99 best 19:30–21:00 (ยามกลางคืนที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณและมหัทธโนฤกษ์)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
+    + ตั้งแต่ 17:53 น. ดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: อายกรรมพลาย (ตติยะ)
     ! ดิถีร้าย: ยมขันธ์ วินาศ และพิฆาต
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
-    ! ช่วงเช้าดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ก่อน 17:53 น. ดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 5.5 best 12:27–13:24 (ชั่วโมงจันทร์)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีพฤษภ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นอุจจ์ในราศีพฤษภ เรื่องที่เริ่มจะมั่นคงและได้ผลดี
@@ -5418,8 +5468,9 @@
     + 天干合 กับเสาวันของคุณ
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุทองให้โทษ
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและมหัทธโนฤกษ์)
-    + ช่วงเช้าดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
+    + ก่อน 17:25 น. ดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
+    ! ตั้งแต่ 17:25 น. ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Excellent 6.5 best 09:36–10:33 (ชั่วโมงจันทร์)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีพฤษภ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นอุจจ์ในราศีพฤษภ เรื่องที่เริ่มจะมั่นคงและได้ผลดี
@@ -5465,9 +5516,10 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุทองให้โทษ
   [thai] Avoid -99 best 19:30–21:00 (ยามกลางคืนที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและภูมิปาโลฤกษ์)
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
-    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า
+    + ตั้งแต่ 16:31 น. ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง
     ! ดิถีร้าย: ยมขันธ์ ทัคธทิน กาลทัณฑ์ และพิฆาต
-    ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ก่อน 16:31 น. ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 5 best 06:45–07:42 (ชั่วโมงจันทร์)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีพฤษภ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นอุจจ์ในราศีพฤษภ เรื่องที่เริ่มจะมั่นคงและได้ผลดี
@@ -5516,9 +5568,9 @@
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
-  [thai] Avoid -99 best 06:00–07:30 (ยามกลางวันที่ 1 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและภูมิปาโลฤกษ์)
+  [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและภูมิปาโลฤกษ์)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    + ก่อน 15:20 น. ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: ดิถีมหาสูญ
   [western] Good 3 best 10:34–11:31 (ชั่วโมงจันทร์)
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 74% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
@@ -5561,9 +5613,9 @@
     + ดาวฤกษ์ประจำวัน 壁 เป็นดาวดี
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่
-  [thai] Good 3.5 best 06:00–07:30 (ยามกลางวันที่ 1 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
+  [thai] Good 3.5 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
+    + ก่อน 14:02 น. ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
     ! ตั้งแต่ 18:00 น. เป็นวันพุธกลางคืน เวลาของราหู ดาวกาลกิณีของคุณ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น
   [western] Fair 2
     + ดวงจันทร์ข้างขึ้น (เดินมาแล้ว 82% ของทางสู่วันเพ็ญ) เหมาะกับเรื่องที่อยากให้เติบโต
@@ -5593,11 +5645,12 @@
     + ก้านวัน 己 ทำให้ 貪狼 เป็น 化權 (อำนาจ) ในตำหนักเดินทาง (遷移)ของคุณ
     + ก้านวัน 己 ทำให้ 天梁 เป็น 化科 (ชื่อเสียง) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化科 (ชื่อเสียง) ที่ 天梁 อยู่ในตำหนักของวัน · มีดาวช่วย (右弼) อยู่ในตำหนักของวัน
-  [vedic] Excellent 7.5 best 06:45–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
+  [vedic] Excellent 10.5 best 06:45–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ตรโยทศี นักษัตรมฤคศิรา โยคอินทระ กรณะเกาลวะ
     + ศุกลปักษ์ ตรโยทศี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรมฤคศิรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอารทรา เวลา 17:47
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
 2027-01-21 wd4: Avoid score -1 (agree 1, against 5)
@@ -5609,7 +5662,8 @@
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
   [thai] Fair 1.5 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันพฤหัสบดีเป็นวันมนตรีของคุณ (คนคอยช่วย)
-    + ช่วงเช้าดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    + ก่อน 12:33 น. ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    ! ตั้งแต่ 12:33 น. ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 3.5 best 06:45–07:43 (ชั่วโมงพฤหัส)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีกรกฎ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นเกษตรในราศีกรกฎ
@@ -5659,10 +5713,11 @@
     ! วันทางดำ (黑道) 朱雀 (หงส์แดง)
     ! กิ่งดินของวันชงกับกิ่งวันของคุณ 未 (เป็น 破日 ของคุณเอง)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งวันของคุณ (六冲)
-  [thai] Fair -1 best 13:30–15:00 (ยามกลางวันที่ 6 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
+  [thai] Fair 0.5 best 13:30–15:00 (ยามกลางวันที่ 6 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
+    + ตั้งแต่ 10:56 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
-    ! ช่วงเช้าดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ก่อน 10:56 น. ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Good 3 best 17:15–18:13 (ชั่วโมงพฤหัส)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีกรกฎ ซึ่งเหมาะกับเรื่องนี้
     + ดวงจันทร์เป็นเกษตรในราศีกรกฎ
@@ -5697,6 +5752,7 @@
     + ศุกลปักษ์ ปูรณิมา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรปุนัพสุ กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรปุษยะ เวลา 11:55
+    + สรวารถสิทธิโยค: วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
@@ -5714,7 +5770,7 @@
     + ดีกับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณและกิ่งดินธาตุไม้ให้คุณ
   [thai] Fair -1.5 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันอธิบดี เหมาะกับการรับตำแหน่งและติดต่อผู้ใหญ่
-    + ช่วงเช้าดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
+    + ตั้งแต่ 09:21 น. ดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
     ! ดิถีร้าย: ทรธึก อัคนิโรธ และโลกาวินาศ
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
   [western] Fair 2.5 best 12:29–13:27 (ชั่วโมงจันทร์)
@@ -5760,7 +5816,7 @@
   [thai] Avoid -99
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
     ! ดิถีร้าย: กระทิงวัน
-    ! ช่วงเช้าดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! ตั้งแต่ 07:49 น. ดวงจันทร์อยู่ทลิทโทฤกษ์ (ฤกษ์ของคนยาก เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 1.5 best 16:19–17:16 (ชั่วโมงจันทร์)
     + ตอนเที่ยงดวงจันทร์อยู่ราศีสิงห์ ซึ่งเหมาะกับเรื่องนี้
     + ดาวจันทร์จรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -5807,8 +5863,8 @@
   [thai] Avoid -99 best 10:30–12:00 (ยามกลางวันที่ 4 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและมหัทธโนฤกษ์)
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
-    + ช่วงเช้าดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
-    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า
+    + วันนี้ดวงจันทร์อยู่มหัทธโนฤกษ์ (ฤกษ์ของเศรษฐี เด่นเรื่องเงิน การค้า และการเก็บสะสม) เหมาะกับเรื่องนี้
+    ! วันนี้เป็นทั้งวันธงชัยและวันโลกาวินาศ งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง
   [western] Fair -1 best 06:45–07:43 (ชั่วโมงจันทร์)
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -5856,7 +5912,7 @@
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
     ! วันนี้ตำราให้เลี่ยงงานมงคล: วันทรธึก
     ! ดิถีร้าย: บอด
-    ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair -1
     + ดาวพฤหัสจรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -5901,9 +5957,9 @@
     + 三会 กับเสาวันของคุณ
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุไฟให้โทษ
-  [thai] Good 4.5 best 06:00–07:30 (ยามกลางวันที่ 1 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณและภูมิปาโลฤกษ์)
+  [thai] Good 4.5 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณและภูมิปาโลฤกษ์)
     + วันพุธเป็นวันมูละของคุณ (ฐานะ: ทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
+    + วันนี้ดวงจันทร์อยู่ภูมิปาโลฤกษ์ (ฤกษ์ของผู้ปกครองแผ่นดิน เด่นเรื่องที่ดิน ความมั่นคง และการดูแลคนอื่น) เหมาะกับเรื่องนี้
     ! ดิถีร้าย: กาลสูร
     ! ตั้งแต่ 18:00 น. เป็นวันพุธกลางคืน เวลาของราหู ดาวกาลกิณีของคุณ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น
   [western] Good 3 best 07:43–08:40 (ชั่วโมงจันทร์)
@@ -5951,7 +6007,7 @@
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุดินให้โทษ
   [thai] Fair -1.5 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวอังคารเป็นเจ้ายาม: ดาวศรีของคุณ)
     + วันพฤหัสบดีเป็นวันมนตรีของคุณ (คนคอยช่วย)
-    + ช่วงเช้าดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
+    + วันนี้ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
     ! ดิถีร้าย: ยมขันธ์และพิฆาต
     ! ดิถีอัคนิโรธ วันนี้ตำราให้เลี่ยงปลูกบ้าน ขึ้นบ้านใหม่
   [western] Fair 0.5 best 11:33–12:30 (ชั่วโมงจันทร์)
@@ -6001,9 +6057,9 @@
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
     ! ปฏิทินจีนให้เลี่ยงขึ้นบ้านใหม่
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษและกิ่งดินธาตุทองให้โทษ
-  [thai] Fair 1.5 best 06:00–07:30 (ยามกลางวันที่ 1 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
+  [thai] Fair 1.5 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวพุธเป็นเจ้ายาม: ดาวมูละของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
-    + ช่วงเช้าดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
+    + วันนี้ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย)
     ! ดิถีร้าย: กาลทัณฑ์, มฤตยู และอายกรรมพลาย (ปฐม)
   [western] Fair 1.5 best 08:40–09:38 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีพิจิก ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
@@ -6061,7 +6117,7 @@
     ! ดิถีร้าย: ทินศูร, ทินสูรย์ และอายกรรมพลาย (ทุติยะ)
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
-    ! ช่วงเช้าดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
+    ! วันนี้ดวงจันทร์อยู่เพชฌฆาตฤกษ์ (ฤกษ์ของเพชฌฆาต ตัดสินใจเด็ดขาด ไม่ลังเล) เป็นฤกษ์ที่ตำราให้เลี่ยง
   [western] Fair 1.5 best 12:31–13:28 (ชั่วโมงจันทร์)
     + ดวงจันทร์อยู่ราศีพิจิก ซึ่งเป็นสถิรราศี (เหมาะกับเรื่องที่อยากให้อยู่ยาว)
     + ดาวศุกร์จรทำมุมตรีโกณกับดาวอาทิตย์กำเนิดของคุณ ส่งผลดีต่อคุณ
@@ -6109,7 +6165,7 @@
     + สิบเทพของวันมีธาตุอุปถัมภ์ ซึ่งช่วยเรื่องนี้
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
-    + ช่วงเช้าดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
+    + วันนี้ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
     ! วันนี้ตำราให้เลี่ยงงานมงคล: อายกรรมพลาย (ตติยะ)
     ! ดิถีร้าย: มฤตยู

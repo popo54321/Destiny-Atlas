@@ -67,11 +67,13 @@ export type OriginId =
   | 'afghan'
   | 'tatar'
   | 'sakha'
+  | 'turkic'
   | 'kurdish'
   | 'azerbaijani'
   | 'georgian'
   | 'armenian'
   | 'zoroastrian'
+  | 'vainakh'
   | 'assyrian'
   | 'iraqi'
   | 'ancient-mesopotamian'
@@ -86,10 +88,12 @@ export type OriginId =
   | 'somali'
   | 'swahili'
   | 'rwandan'
+  | 'akan'
   | 'asante'
   | 'akuapem'
   | 'ga'
   | 'igbo'
+  | 'yoruba'
   | 'fon'
   | 'hueda'
   | 'aawambo'
@@ -204,11 +208,13 @@ export const ORIGINS: Record<OriginId, Origin> = {
   afghan: { region: 'highasia', name: { en: 'Afghan', th: 'อัฟกานิสถาน' }, withCultures: [] },
   tatar: { region: 'highasia', name: { en: 'Tatar', th: 'ตาตาร์' }, withCultures: [] },
   sakha: { region: 'highasia', name: { en: 'Sakha', th: 'ซาฮา' }, withCultures: [] },
+  turkic: { region: 'highasia', name: { en: 'Turkic', th: 'ชาวเติร์ก' }, withCultures: [] },
   kurdish: { region: 'mideastafrica', name: { en: 'Kurdish', th: 'เคิร์ด' }, withCultures: [] },
   azerbaijani: { region: 'mideastafrica', name: { en: 'Azerbaijani', th: 'อาเซอร์ไบจาน' }, withCultures: [] },
   georgian: { region: 'mideastafrica', name: { en: 'Georgian', th: 'จอร์เจีย' }, withCultures: [] },
   armenian: { region: 'mideastafrica', name: { en: 'Armenian', th: 'อาร์เมเนีย' }, withCultures: [] },
   zoroastrian: { region: 'mideastafrica', name: { en: 'Zoroastrian', th: 'โซโรอัสเตอร์' }, withCultures: [] },
+  vainakh: { region: 'mideastafrica', name: { en: 'Chechen and Ingush', th: 'เชเชนและอินกุช' }, withCultures: [] },
   assyrian: { region: 'mideastafrica', name: { en: 'Assyrian', th: 'อัสซีเรีย' }, withCultures: [] },
   iraqi: { region: 'mideastafrica', name: { en: 'Iraqi', th: 'อิรัก' }, withCultures: [] },
   'ancient-mesopotamian': { region: 'mideastafrica', name: { en: 'Ancient Mesopotamian', th: 'เมโสโปเตเมียโบราณ' }, withCultures: [] },
@@ -223,10 +229,12 @@ export const ORIGINS: Record<OriginId, Origin> = {
   somali: { region: 'mideastafrica', name: { en: 'Somali', th: 'โซมาลี' }, withCultures: [] },
   swahili: { region: 'mideastafrica', name: { en: 'Swahili', th: 'สวาฮีลี' }, withCultures: [] },
   rwandan: { region: 'mideastafrica', name: { en: 'Rwandan', th: 'รวันดา' }, withCultures: [] },
+  akan: { region: 'mideastafrica', name: { en: 'Akan', th: 'อาคัน (กานา)' }, withCultures: [] },
   asante: { region: 'mideastafrica', name: { en: 'Asante', th: 'อาซันตี' }, withCultures: [] },
   akuapem: { region: 'mideastafrica', name: { en: 'Akuapem', th: 'อากัวเปม' }, withCultures: [] },
   ga: { region: 'mideastafrica', name: { en: 'Ga', th: 'กา (กานา)' }, withCultures: [] },
   igbo: { region: 'mideastafrica', name: { en: 'Igbo', th: 'อิกโบ' }, withCultures: [] },
+  yoruba: { region: 'mideastafrica', name: { en: 'Yoruba', th: 'โยรูบา' }, withCultures: [] },
   fon: { region: 'mideastafrica', name: { en: 'Fon', th: 'ฟอน (เบนิน)' }, withCultures: [] },
   hueda: { region: 'mideastafrica', name: { en: 'Hueda', th: 'ฮูเอดา (เบนิน)' }, withCultures: [] },
   aawambo: { region: 'mideastafrica', name: { en: 'Aawambo', th: 'โอวัมโบ' }, withCultures: [] },

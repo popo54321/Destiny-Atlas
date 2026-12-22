@@ -8,7 +8,8 @@ import { monthOverlay } from '../arts/flyingstars/flyingstars.ts'
 import { sajuChart } from '../arts/saju/chart.ts'
 import { pillarMeets, seun } from '../arts/saju/daeun.ts'
 import { thaiChart } from '../arts/thai/thai.ts'
-import { periodTone, thaiPeriods } from '../arts/thai/yearAhead.ts'
+import { periodTone } from '../arts/thai/chapter.ts'
+import { thaiPeriods } from '../arts/thai/yearAhead.ts'
 import { exactTransits, transits } from '../arts/western/western.ts'
 import { pointLon } from '../astro/ephemeris.ts'
 import { gdPerson } from '../calendar/gooddays/person.ts'
@@ -24,13 +25,13 @@ const ya = yearAhead(p, START)
 const month = (art: string, y: number, m: number) => ya.months.find((x) => x.year === y && x.month === m)!.arts.find((a) => a.art === art)!
 const events = (art: string) => ya.events.filter((e) => e.art === art)
 
-describe('every art has twelve months', () => {
+describe('every art that reads the year has twelve months', () => {
   it('with a birth time', () => {
-    for (const art of ORDER.culture) for (const m of ya.months) expect(m.arts.some((a) => a.art === art && a.title && a.term), `${art} ${m.label}`).toBe(true)
+    for (const art of ORDER.yearAhead) for (const m of ya.months) expect(m.arts.some((a) => a.art === art && a.title && a.term), `${art} ${m.label}`).toBe(true)
   })
   it('without one, only Thai and Zi Wei stay out', () => {
     const none = yearAhead(gdPerson(computeChart({ ...base, date: { year: 1994, month: 4, day: 15 }, time: null, gender: 'male' }), 'x'), START)
-    for (const m of none.months) expect(ORDER.culture.filter((art) => !m.arts.some((a) => a.art === art)).sort()).toEqual(['thai', 'ziwei'])
+    for (const m of none.months) expect(ORDER.yearAhead.filter((art) => !m.arts.some((a) => a.art === art)).sort()).toEqual(['thai', 'ziwei'])
   })
 })
 

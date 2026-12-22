@@ -71,6 +71,12 @@ export function overallTone(arts: ArtMatch[], timesKnown = true, own: TraditionI
   return { tone: v ? TONE_OF[v] : 'mixed', good: arts.filter((a) => a.tone === 'good').length, hard: arts.filter((a) => a.tone === 'hard').length, together }
 }
 
+/** The arts' average, without an art that gives a kind of tie and no mark, unless it is the only one. */
+function averageScore(arts: readonly ArtMatch[]): number {
+  const marked = arts.some((m) => !m.tie) ? arts.filter((m) => !m.tie) : arts
+  return marked.length ? Math.round(marked.reduce((s, m) => s + m.score, 0) / marked.length) : 50
+}
+
 /** The first point of each art, up to four: the summary shows the strongest from different arts. */
 const onePerArt = (xs: Highlight[]) => xs.filter((p, i) => xs.findIndex((q) => q.art === p.art) === i).slice(0, 4)
 
@@ -96,7 +102,7 @@ export function compare(a: MatchPerson, b: MatchPerson, purpose: Purpose, today 
     purpose,
     arts,
     ...overallTone(arts, a.timeKnown && b.timeKnown, own),
-    score: arts.length ? Math.round(arts.reduce((s, m) => s + m.score, 0) / arts.length) : 50,
+    score: averageScore(arts),
     strengths: onePerArt(all.filter((p) => p.tone === 'good' && p.weight >= 8).sort((x, y) => y.weight - x.weight)),
     cautions: onePerArt(all.filter((p) => p.tone === 'hard' && p.weight <= -6).sort((x, y) => x.weight - y.weight)),
     skipped,
@@ -106,6 +112,9 @@ export function compare(a: MatchPerson, b: MatchPerson, purpose: Purpose, today 
 const PURPOSE_EN: Record<Purpose, string> = { love: 'partner', business: 'business partners', coworker: 'coworkers', friend: 'friends', parent: 'parent and child', siblings: 'siblings' }
 /** The tone in the copied text: the English word in lower case. */
 const toneText = (t: MatchTone) => MATCH_TONE_WORD[t].en.toLowerCase()
+
+/** An art's mark in the copied text. */
+const markOf = (m: ArtMatch) => (m.tie ? 'a kind of tie, no score' : `${m.score} of 100`)
 
 /** The whole comparison as plain text, to paste into an AI chat. Always English: pass a match built with lang 'en'. */
 export function matchText(m: Match, a: MatchPerson, b: MatchPerson, advice: string[] = []): string {
@@ -118,11 +127,11 @@ export function matchText(m: Match, a: MatchPerson, b: MatchPerson, advice: stri
     `Compatibility (${PURPOSE_EN[m.purpose]}): ${a.name} and ${b.name}`,
     `${a.name}: born ${born(a)}`,
     `${b.name}: born ${born(b)}`,
-    m.arts.length === 1 ? `Overall: ${toneText(m.tone)} (${m.arts[0].name} only, ${m.score} of 100)` : `Overall: ${toneText(m.tone)} (${m.good} of ${m.arts.length} arts say good, ${m.hard} hard; average score ${m.score} of 100)`,
+    m.arts.length === 1 ? `Overall: ${toneText(m.tone)} (${m.arts[0].name} only, ${markOf(m.arts[0])})` : `Overall: ${toneText(m.tone)} (${m.good} of ${m.arts.length} arts say good, ${m.hard} hard; average score ${m.score} of 100)`,
     ...advice,
   ]
   for (const art of m.arts) {
-    lines.push('', `${art.name} ${art.native}: ${art.headline} (${toneText(art.tone)}, ${art.score} of 100). Compared: ${art.method}.`)
+    lines.push('', `${art.name} ${art.native}: ${art.headline} (${toneText(art.tone)}, ${markOf(art)}). Compared: ${art.method}.`)
     for (const p of art.points) lines.push(`- ${p.tone === 'good' ? '+' : p.tone === 'hard' ? '−' : '·'} ${p.text}`)
     if (art.years) lines.push(`- Birth years: ${[`${art.years.pair}. ${art.years.line}`, ...art.years.others].join(' ')} Not counted in the score.`)
     if (art.now) lines.push(...[art.now.first, ...art.now.parts.map((p) => `${p.head}: ${p.lines.join(' ')}`), art.now.basis].filter(Boolean).map((t) => `- ${t}`))

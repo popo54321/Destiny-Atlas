@@ -23,7 +23,7 @@ export const vedic: ArtModule = {
   goodDaysMethod: vedicMethod,
   match: { names: vedicMatchNames, read: (a, b, purpose, { lang }) => vedicMatch(a, b, purpose, lang), skip: 'unread' },
   export: vedicExport,
-  exportSize: { perDay: 400, profile: 3500, msPerDay: 6.7 },
+  exportSize: { perDay: 400, profile: 4300, msPerDay: 6.7 },
   lucky: { person: vedicPerson, day: vedicLuckDay },
   yearAhead: { month: yearMonth, keyDates: yearEvents },
   topics: vedicTopics,

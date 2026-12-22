@@ -16,6 +16,8 @@ import { reminderEvents, reminderFile } from './calendar.ts'
 import { planNotices, type PlanInput } from './plan.ts'
 import { makeNotices } from './run.ts'
 import { KINDS, _resetReminders, getReminders, setReminders, type ReminderKind } from './settings.ts'
+import { loadToldFestivals } from '../sections/world.ts'
+import { ORIGINS, type OriginId } from '../systems/regions.ts'
 import type { ToWorker } from '../export/worker/protocol.ts'
 import { createRunner } from '../export/worker/runner.ts'
 import type { WorkerLike } from '../export/worker/client.ts'
@@ -165,6 +167,57 @@ describe('what is said on which day', () => {
     for (const lang of ['en', 'th'] as const)
       for (const n of planNotices(input([...KINDS], { lang, vows: ['2026-12-30'], cultures: ['thai', 'chinese'] }), FROM, 90)) expect(n.title + n.body).not.toMatch(/today|tomorrow|วันนี้|พรุ่งนี้/i)
   })
+})
+
+describe('the birthday year (J107)', () => {
+  const person = gdPerson(chartFor({ ...DEFAULT_FORM, date: '1988-05-17', time: '09:30' }).chart!)
+  const list = (more: Partial<PlanInput>, on: ReminderKind[] = ['birthYear']) => planNotices(input(on, { person, ...more }), FROM, 365)
+  it('comes once a year, a week before the birthday, and opens Year ahead', () => {
+    for (const arts of [['thai'], ['western']] as ArtId[][]) {
+      const got = list({ arts })
+      expect(got.map((n) => n.date)).toEqual([{ year: 2027, month: 5, day: 10 }])
+      expect(got[0].tab).toBe('year')
+      expect(got[0].body).toBe('Your birthday is Monday 17 May 2027. A new year of your own starts then. See what it is about.')
+    }
+    expect(list({ lang: 'th' })[0].body).toContain('วันเกิดคุณคือ')
+    // Several people and none marked as me: it can't say “your”.
+    expect(list({ who: 'Ann' })[0].body).toBe('Ann’s birthday is Monday 17 May 2027. A new year starts for Ann then. See what it is about.')
+  })
+  it('stays away from someone whose new year can’t be read', () => {
+    expect(list({ person: null })).toEqual([])
+    expect(list({ arts: ['bazi'] })).toEqual([])
+    const noTime = gdPerson(chartFor({ ...DEFAULT_FORM, date: '1988-05-17', timeUnknown: true }).chart!)
+    expect(list({ arts: ['western'], person: noTime })).toEqual([])
+    expect(list({ arts: ['thai'], person: noTime })).toHaveLength(1)
+  })
+  it('keeps 29 February on 1 March in a year without one', () => {
+    const leap = gdPerson(chartFor({ ...DEFAULT_FORM, date: '1988-02-29', time: '09:30' }).chart!)
+    expect(list({ person: leap })[0].date).toEqual({ year: 2027, month: 2, day: 22 })
+  })
+})
+
+describe('festivals of other peoples (J107)', () => {
+  const told = async (who: OriginId[], year = 2027) => {
+    await loadToldFestivals(who)
+    return planNotices(input(['festival'], { cultures: who }), { year, month: 1, day: 1 }, 365)
+  }
+  it('tells of a day of silence without asking anyone to get things ready', async () => {
+    const nyepi = (await told(['balinese'])).filter((n) => n.body.includes('Nyepi'))
+    expect(nyepi).toHaveLength(2)
+    expect(nyepi.map((n) => n.body).join()).not.toContain('get things ready')
+  })
+  it('sends nothing for a royal day that comes every six weeks', async () => {
+    expect((await told(['asante'])).map((n) => n.body).join()).not.toContain('Akwasidae')
+  })
+  it('never speaks of bad luck, in a whole year of every people', async () => {
+    const all = Object.keys(ORIGINS) as OriginId[]
+    await loadToldFestivals(all)
+    for (const lang of ['en', 'th'] as const) {
+      const list = planNotices(input(['festival', 'birthYear', 'holyDay'], { cultures: all, lang }), { year: 2027, month: 1, day: 1 }, 365)
+      expect(new Set(list.map((n) => JSON.stringify(n.date))).size).toBe(list.length)
+      for (const n of list) expect(n.title + n.body).not.toMatch(/unlucky|ไม่ดี|โชคร้าย/i)
+    }
+  }, 60_000)
 })
 
 describe('worked out away from the page', () => {

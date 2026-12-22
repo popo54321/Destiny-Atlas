@@ -8,6 +8,10 @@ import { REUK_TEXT, TAKSA_TEXT } from './texts.ts'
 type Taksa = S.TaksaPlace
 type Reuk = S.ReukGroup
 
+/** When in the waking day the Moon is in a group: from, until, both, or null for all of it. */
+export type MoonWhen = { from?: string; to?: string } | null
+const at = (o: MoonWhen) => (!o ? 'Today' : o.from ? (o.to ? `From ${o.from} to ${o.to}` : `From ${o.from}`) : `Until ${o.to}`)
+
 export interface ThaiGdWords {
   thongchai: string
   athibodi: string
@@ -35,11 +39,11 @@ export interface ThaiGdWords {
   noHaircutWednesday: string
   noCremationFriday: string
   phaophi15: string
-  reukSuits: (r: Reuk) => string
+  reukSuits: (r: Reuk, when: MoonWhen) => string
   /** ทลิทโทฤกษ์ for a new car. */
-  reukInstalments: string
-  reukHarsh: (r: Reuk) => string
-  reukPlain: (r: Reuk) => string
+  reukInstalments: (when: MoonWhen) => string
+  reukHarsh: (r: Reuk, when: MoonWhen) => string
+  reukPlain: (r: Reuk, when: MoonWhen) => string
   best: (o: { from: string; to: string; night: boolean; index: number; planet: DayPlanet; why: string[] }) => string
   /** The time of a day on which no watch stands out; `harsh` when the Moon is in a harsh ฤกษ์ all through it. */
   anyTime: (o: { from: string; to: string; harsh: boolean }) => string
@@ -56,6 +60,9 @@ export interface ThaiGdWords {
   slotsNote: string
 }
 
+/** hora.in.th/reuk takes the good side first; พลูหลวง (p. 5) and most other sites the bad one. */
+const CONTESTED = (good: string) => `Some websites call it a good day because of the lucky side${good ? ` (${good})` : ''}, but many books say to avoid it.`
+
 export const THAI_GD_EN: ThaiGdWords = {
   thongchai: `วันธงชัย Victory day: this Thai year's best weekday for starting things.`,
   athibodi: `วันอธิบดี Lordship day: good for taking office and dealing with people above you.`,
@@ -63,7 +70,7 @@ export const THAI_GD_EN: ThaiGdWords = {
   ubat: `วันอุบาทว์ Misfortune day of this Thai year.`,
   lokaBlock: `This Thai year's worst weekday for new beginnings (วันโลกาวินาศ).`,
   loka: `วันโลกาวินาศ Ruin day of this Thai year.`,
-  kalaBoth: (names) => `${names.join(' and ')} fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.`,
+  kalaBoth: (names) => `${names.join(' and ')} fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait. ${CONTESTED(names[0])}`,
   goodDithi: (names) => `Lucky lunar day: ${names.join(', ')}.`,
   banBlock: (names) => `The textbook bans weddings, openings and other happy ceremonies today (${names.join(', ')}).`,
   ban: (names) => `Textbook ban day: ${names.join(', ')}.`,
@@ -82,10 +89,10 @@ export const THAI_GD_EN: ThaiGdWords = {
   noHaircutWednesday: 'Custom says no haircut on a Wednesday (ห้ามตัดผมวันพุธ).',
   noCremationFriday: 'Custom says no cremation on a Friday (ห้ามเผาศพวันศุกร์).',
   phaophi15: 'เผาผี 15: cremation is avoided on the 15th of the moon.',
-  reukSuits: (r) => `In the morning the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}), which suits this purpose.`,
-  reukInstalments: `In the morning the Moon gives ${S.REUK_TH.thalittho} (${REUK_TEXT.thalittho}), which suits a car bought on instalments. If you pay in full it adds nothing.`,
-  reukHarsh: (r) => `In the morning the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}), one of the three harsh ฤกษ์.`,
-  reukPlain: (r) => `In the morning the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}).`,
+  reukSuits: (r, o) => `${at(o)} the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}), which suits this purpose.`,
+  reukInstalments: (o) => `${at(o)} the Moon gives ${S.REUK_TH.thalittho} (${REUK_TEXT.thalittho}), which suits a car bought on instalments. If you pay in full it adds nothing.`,
+  reukHarsh: (r, o) => `${at(o)} the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}), one of the three harsh ฤกษ์.`,
+  reukPlain: (r, o) => `${at(o)} the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}).`,
   best: (o) => `${o.from}–${o.to} (${o.night ? 'night' : 'day'} watch ${o.index}, ruled by ${DAY_PLANET_TH[o.planet]} ${DAY_PLANET_EN[o.planet]}${o.why.length ? `: ${o.why.join(', ')}` : ''})`,
   anyTime: (o) => (o.harsh ? `The Moon is in a harsh spot for most of the day. If you go ahead, ${o.from}–${o.to} is the best there is.` : `No hour stands out. If you go ahead, any time from ${o.from} to ${o.to} is equally fine.`),
   rahuNightBad: 'From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.',
@@ -110,7 +117,7 @@ export const THAI_GD_PLAIN_EN: ThaiGdWords = {
   ubat: withTerm('An unlucky weekday this Thai year.', 'วันอุบาทว์'),
   lokaBlock: withTerm("This year's worst weekday in the Thai calendar for anything new.", 'วันโลกาวินาศ'),
   loka: withTerm('A bad weekday this Thai year.', 'วันโลกาวินาศ'),
-  kalaBoth: (names) => withTerm('This weekday is both lucky and unlucky in the Thai calendar this year. The bad side comes first, so leave happy ceremonies for another day.', names.join(' + ')),
+  kalaBoth: (names) => withTerm('This weekday is both lucky and unlucky in the Thai calendar this year. The bad side comes first, so leave happy ceremonies for another day. ' + CONTESTED(''), names.join(' + ')),
   goodDithi: (names) => withTerm('A lucky day of the lunar month.', `ดิถี ${names.join(', ')}`),
   banBlock: (names) => withTerm('The old books ban happy ceremonies on this day of the lunar month.', names.join(', ')),
   ban: (names) => withTerm('A day of the lunar month the old books warn against.', names.join(', ')),
@@ -129,10 +136,10 @@ export const THAI_GD_PLAIN_EN: ThaiGdWords = {
   noHaircutWednesday: withTerm('Thai custom says no haircut on a Wednesday.', 'ห้ามตัดผมวันพุธ'),
   noCremationFriday: withTerm('Thai custom says no cremation on a Friday.', 'ห้ามเผาศพวันศุกร์'),
   phaophi15: withTerm('Cremation is avoided on the 15th day of the moon.', 'เผาผี 15'),
-  reukSuits: (r) => withTerm(`The Moon this morning suits this: ${REUK_TEXT[r].split(': ')[1]}.`, S.REUK_TH[r]),
-  reukInstalments: withTerm('The Moon this morning suits a car bought on instalments. If you pay in full it adds nothing.', S.REUK_TH.thalittho),
-  reukHarsh: (r) => withTerm(`The Moon this morning is in a harsh spot: ${REUK_TEXT[r].split(': ')[1]}.`, `${S.REUK_TH[r]}, ฤกษ์ร้าย`),
-  reukPlain: (r) => withTerm(`The Moon this morning brings ${REUK_TEXT[r].split(': ')[1]}.`, S.REUK_TH[r]),
+  reukSuits: (r, o) => withTerm(`${at(o)} the Moon suits this: ${REUK_TEXT[r].split(': ')[1]}.`, S.REUK_TH[r]),
+  reukInstalments: (o) => withTerm(`${at(o)} the Moon suits a car bought on instalments. If you pay in full it adds nothing.`, S.REUK_TH.thalittho),
+  reukHarsh: (r, o) => withTerm(`${at(o)} the Moon is in a harsh spot: ${REUK_TEXT[r].split(': ')[1]}.`, `${S.REUK_TH[r]}, ฤกษ์ร้าย`),
+  reukPlain: (r, o) => withTerm(`${at(o)} the Moon brings ${REUK_TEXT[r].split(': ')[1]}.`, S.REUK_TH[r]),
   best: (o) =>
     withTerm(
       `${o.from}–${o.to}${o.why.length ? `: ${o.why.map(textOf).join(', ')}` : ''}`,

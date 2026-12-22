@@ -374,9 +374,6 @@ export const TH: ThaiWords = {
     weak: (ds) => `ดาวนี้อยู่ในตำแหน่งที่กำลังน้อย (${dignityList(ds)}) ค่อยๆ สร้างตัวและเลือกคบคนให้ดี แล้วจะไปได้ดี`,
     even: 'ดาวนี้ไม่มีกำลังพิเศษหรือจุดอ่อนในราศีนั้น จะเป็นแบบไหนจึงต้องดูดาวที่มาเกี่ยวด้วย',
     plain1: (h) => `เรื่องที่มีผลกับชีวิตคุณมากคือ${PLAIN_HOUSE[h - 1]}`,
-    plainStrong: 'ดวงเรื่องนี้ของคุณดี ชีวิตจึงมักมั่นคง',
-    plainWeak: 'ดวงเรื่องนี้ของคุณต้องพยายามหน่อย ค่อยๆ สร้างตัวและเลือกคบคนให้ดี แล้วจะไปได้ดี',
-    plainEven: 'ดวงเรื่องนี้ของคุณกลางๆ คนและเรื่องรอบตัวจึงมีผลกับคุณมาก',
   },
   planets: {
     title: 'ดาวในดวง',
@@ -459,7 +456,6 @@ export const TH: ThaiWords = {
     p2: (o) => `ในช่วงนี้มีช่วงย่อยของ${dayPlanetName(o.planet)} ตั้งแต่ ${date(o.start)} ถึง ${date(o.end)} และมีเรื่อง${MAHA[o.planet]}ด้วย`,
     p3: (age, p) => `ปีนี้ (อายุย่าง ${age}) ทักษาจรตกที่${dayPlanetName(p)} เรื่องสำคัญของปีคือ${MAHA[p]}`,
     plain1: (p, end) => `โหรไทยแบ่งชีวิตเป็นช่วงยาวๆ แปดช่วง ตอนนี้คุณอยู่ในช่วงที่เด่นเรื่อง${PLAIN_MAHA_TH[p].theme} ไปจนถึง ${date(end)} ${PLAIN_MAHA_TH[p].tip}`,
-    plain2: (p, end) => `ในช่วงนี้มีช่วงสั้นๆ ไปจนถึง ${date(end)} ที่มีเรื่อง${PLAIN_MAHA_TH[p].theme}ด้วย`,
     plain3: (p) => `ปีนี้เด่นเรื่อง${PLAIN_MAHA_TH[p].theme} ${PLAIN_MAHA_TH[p].tip}`,
     bullet: (r) => `${dayPlanetName(r.lord)} อายุ ${r.startAge} ปี (${date(r.start)} ถึง ${date(r.end)}) ${MAHA[r.lord]}`,
   },

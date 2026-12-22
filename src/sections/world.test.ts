@@ -4,12 +4,16 @@ import { describe, expect, it } from 'vitest'
 import { ORIGINS, fromElsewhere, shownWith } from '../systems/regions.ts'
 import { CHARMS } from './charms/charmList.ts'
 import { STONES } from './charms/data.ts'
+import { OTHER_DIRECTIONS } from './compass/elsewhere.ts'
 import { DREAMS } from './dreams/data.ts'
 import { BAD_DREAM_CUSTOMS } from './dreams/after.ts'
+import { CHANTS } from './chants/data.ts'
+import { OTHER_CHANTS, OTHER_VOWS } from './chants/others.ts'
 import { FESTIVALS, MOVED_FESTIVALS } from './festivals/data.ts'
 import { FESTIVAL_YEARS, datesOf } from './festivals/dates.ts'
 import type { Festival } from './festivals/types.ts'
 import { TIPS } from './house/data.ts'
+import { OTHER_NUMBERS } from './names/elsewhere.ts'
 import { PLACES } from './pray/data.ts'
 import { SIGNS, UNDO_WAYS } from './signs/data.ts'
 import type { Source } from './content.types.ts'
@@ -24,9 +28,13 @@ const entriesOf = (name: string) => LISTS.filter((l) => l.name === name).flatMap
 
 /** The ids the app's own lists have, by the world list that stands beside them. */
 const TAKEN: Record<string, readonly string[]> = {
+  chants: [...CHANTS, ...OTHER_CHANTS].map((x) => x.id),
+  vows: OTHER_VOWS.map((x) => x.id),
   charms: CHARMS.map((x) => x.id),
   stones: STONES.map((x) => x.id),
   customs: BAD_DREAM_CUSTOMS.map((x) => x.id),
+  directions: OTHER_DIRECTIONS.map((x) => x.id),
+  numbers: OTHER_NUMBERS.map((x) => x.id),
   festivals: [...FESTIVALS.map((x) => x.id), ...Object.keys(MOVED_FESTIVALS)],
   tips: TIPS.map((x) => x.id),
   places: PLACES.map((x) => x.id),
@@ -49,7 +57,7 @@ const people = (e: object) => ('readings' in e ? (e.readings as object[]).flatMa
 
 describe('the entries of the rest of the world', () => {
   it('has a list for each topic that takes some', () => {
-    expect(Object.keys(FILES)).toEqual(expect.arrayContaining(['charms', 'dreams', 'festivals', 'house', 'pray', 'signs'].map((t) => `./${t}/world.ts`)))
+    expect(Object.keys(FILES)).toEqual(expect.arrayContaining(['chants', 'charms', 'compass', 'dreams', 'festivals', 'house', 'names', 'pray', 'signs'].map((t) => `./${t}/world.ts`)))
   })
   it.each(LISTS.map((l) => [l.at, l] as const))('%s: every entry is a new people’s, in both languages, with a source to open', (_, { name, entries }) => {
     const ids = entries.flatMap((e) => e.id ?? [])

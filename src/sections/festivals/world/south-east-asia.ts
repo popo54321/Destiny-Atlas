@@ -97,6 +97,7 @@ export default {
     },
     {
       id: 'nyepi',
+      notice: 'plain',
       names: { en: 'Nyepi, Bali’s day of silence', th: 'เญปี วันแห่งความเงียบของบาหลี', local: [{ lang: b('Balinese', 'บาหลี'), text: 'Nyepi' }] },
       origins: ['balinese'],
       when: b('A day in March, at the dark moon that starts the Balinese year. It runs from 6 in the morning until 6 the next morning.', 'วันหนึ่งในเดือนมีนาคม ตรงคืนเดือนมืดที่ขึ้นปีใหม่ของบาหลี เริ่ม 06:00 น. ถึง 06:00 น. ของวันถัดไป'),

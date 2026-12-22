@@ -3,8 +3,8 @@
 import { useEffect, useState } from 'react'
 import type { World } from '../../sections/world.ts'
 import { fromElsewhere, shownWith, type OriginId } from '../../systems/regions.ts'
-import { getFollowed } from './customs.ts'
-import { inFilter, type CultureFilter } from './lens.ts'
+import { getFollowed, useFollowed } from './customs.ts'
+import { inFilter, isWide, shownOrigins, useLens, type CultureFilter } from './lens.ts'
 
 /** The topic's world lists: empty at first, then what the file holds. With `wanted` false it isn't fetched. */
 export function useWorld<T extends object>(world: World<T>, wanted = true): T {
@@ -43,6 +43,18 @@ export function sortWorld<T>(main: readonly T[], world: readonly T[], filter: Cu
 export function restOf<T>(main: readonly T[], world: readonly T[], shown: readonly T[], keep: (list: readonly T[]) => T[], peopleOf: (x: T) => readonly OriginId[]): T[] {
   const has = new Set(shown)
   return keep([...main.filter((x) => fromElsewhere(peopleOf(x))), ...world].filter((x) => !has.has(x)))
+}
+
+/**
+ * For a page with no culture filter (chants, vows, numbers, the compass): the entries of the peoples chosen
+ * or followed, and the rest for the fold. With everything chosen, only the followed ones come forward.
+ */
+export function useSplit<T>(entries: readonly T[], peopleOf: (x: T) => readonly OriginId[]): { near: T[]; rest: T[] } {
+  const { lens } = useLens()
+  const followed = useFollowed()
+  const mine = isWide(lens) ? followed : shownOrigins(lens)
+  const isNear = (x: T) => shownWith({ origins: [...peopleOf(x)] }).some((o) => mine.includes(o))
+  return { near: entries.filter(isNear), rest: entries.filter((x) => !isNear(x)) }
 }
 
 /** Whether a page's filter shows what this one people says, its own or through the culture it comes under. */

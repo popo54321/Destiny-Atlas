@@ -11,6 +11,7 @@ import { tr, type Lang } from '../../i18n/lang.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import { todayIso } from '../../calendar/monthShift.ts'
+import { thaiIndianSplit } from '../../calendar/gooddays/thaiIndian.ts'
 import ArtBlock from './ArtBlock.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import type { Person } from '../../people/people.ts'
@@ -29,6 +30,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
   // The arts' words speak of today; on another day they speak of that day.
   const about = <T,>(x: T): T => (d.iso === todayIso() ? x : thatDay(x))
   const splitOn = ag && ag.purpose ? splitTopics(ag) : []
+  const thaiIndian = open ? thaiIndianSplit(d.arts, lang) : null
   const aw = AGREE_WORDS[lang === 'th' ? 'th' : 'en']
   return (
     <div className={`good-day grade-${d.grade.toLowerCase()}`} data-ask>
@@ -91,6 +93,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
               : pickWords(W, lang).showEachArtS}
           </button>
           {open && ag && <AgreeRows rows={about(dayRows(ag, lang))} lang={lang} />}
+          {thaiIndian && <p className="small muted">{thaiIndian}</p>}
           {open &&
             byGroup.map(({ g, arts }) => (
               <div key={g.id} className="gd-culture">

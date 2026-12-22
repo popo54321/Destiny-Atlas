@@ -33,6 +33,8 @@ export const KEYS = {
   thaiCalendar: 'bazi.thaiCalendar',
   westernCalendar: 'bazi.westernCalendar',
   ninestarCalendar: 'bazi.ninestarCalendar',
+  /** The month open in Sukuyō's calendar. Added 22 December 2026 (J92). */
+  sukuyoCalendar: 'bazi.sukuyoCalendar',
   sajuCalendar: 'bazi.sajuCalendar',
   numerologyCalendar: 'bazi.numerologyCalendar',
   flyingstarsCalendar: 'bazi.flyingstarsCalendar',
@@ -41,6 +43,8 @@ export const KEYS = {
   vedicCalendarPlace: 'bazi.vedicCalendarPlace',
   // Per-art choices and data
   vedicStyle: 'bazi.vedicStyle',
+  /** Set once the person has closed the box that says how Indian astrology differs from ดวงไทย (arts/vedic/ThaiDiffers.tsx). Added 22 December 2026 (J95). */
+  vedicVsThai: 'bazi.vedicVsThai.v1',
   westernHouses: 'bazi.westernHouses',
   flyingstarsHomes: 'bazi.flyingstars.homes.v1',
   numerologyNames: 'bazi.numerologyNames.v1',

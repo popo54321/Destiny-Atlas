@@ -62,6 +62,11 @@ export interface ArtMatch {
   mood?: boolean
   /** Zi Wei, when both birth times are known: the ten years each is in, and how another school reads the two (ROADMAP J85). Words only, like `years`. */
   lives?: { title: string; people: { name: string; text: string }[]; together: string; note: string; school: { title: string; lines: { text: string; term?: string }[]; note: string } }
+  /**
+   * An art that names a kind of tie and gives no mark (Sukuyō): the name, shown where other arts show their
+   * score, with the art's own headline above it. Its score is only for combining the arts.
+   */
+  tie?: string
   /** Thai, for a couple only: what the old books say of the two birth years (ROADMAP J66). Words only: it is not a point, so no score, topic or advice ever sees it. */
   years?: { pair: string; line: string; others: string[]; chinese: 'clash' | 'harmony' | null }
   /** What the year holds for the two of them (Nine Star Ki, ROADMAP J91). Words only, like `years`: nothing here moves the score. */

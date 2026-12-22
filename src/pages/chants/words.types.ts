@@ -7,6 +7,9 @@ export interface ChantWords {
   notice: string
   cowAlt: string
   group: Record<ChantGroup, string>
+  /** For someone who didn't choose Thai: whose chants these are, and where the others stand. */
+  thaiFirst: string
+  welcome: string
   otherTitle: string
   otherText: string
   readAt: (by: string) => string
@@ -78,6 +81,11 @@ export interface VowWords {
   how: string[]
   lateTitle: string
   late: string[]
+  /** How other peoples keep a promise (J106). */
+  elsewhereTitle: string
+  elsewhereIntro: string
+  thanksWith: string
+  ifNot: string
   undo: string
   takeBack: string
   toChants: string

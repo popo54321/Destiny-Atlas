@@ -1,7 +1,7 @@
 // The app-wide choice of what to see (ROADMAP J16): which arts each choice holds, how it is
 // saved, and where the pages' own filters start.
 import { afterEach, describe, expect, it } from 'vitest'
-import { FIRST_NINE, ORDER } from '../../arts/base.ts'
+import { FIRST_NINE, ORDER, firstNine } from '../../arts/base.ts'
 import { chosenArts, loadArt, pageChoice } from '../../pages/gooddays/choices.ts'
 import { _resetLensCache, getLensState, inFilter, isLens, isWide, lensArts, lensCulture, lensCultures, lensFamily, lensOf, lensView, readLens, setCombine, setLens, startFilter, startLens, toggled, wholeCultures, wholeFamily, THAI_CHINESE, type Lens } from './lens.ts'
 import { lensLabel, shortLensLabel } from './lensLabel.ts'
@@ -27,8 +27,8 @@ afterEach(() => {
 })
 
 describe('what each choice holds', () => {
-  it('everything holds all nine arts', () => {
-    expect(lensArts('all')).toEqual([...ORDER.culture])
+  it('everything as it was saved holds all of the first nine', () => {
+    expect(lensArts('all')).toEqual(firstNine(ORDER.culture))
   })
   it('everything saved before a tenth art means the first nine; `world` means every art', () => {
     expect(FIRST_NINE).toEqual(['bazi', 'ziwei', 'flyingstars', 'ninestar', 'saju', 'thai', 'vedic', 'western', 'numerology'])
@@ -101,7 +101,8 @@ describe('ticking and unticking', () => {
   it('starts again from one thing when everything was chosen', () => {
     expect(tap('all', 'culture:indian')).toBe('culture:indian')
     expect(tap('all', 'art:ziwei')).toBe('art:ziwei')
-    expect(tap('all', 'region:east')).toBe(EAST)
+    // A tap on a culture or a region ticks its later arts too, where the person can see them (J99).
+    expect(tap('all', 'region:east')).toBe('mix:chinese+japanese+art.sukuyo+korean')
   })
   it('never leaves nothing chosen', () => {
     expect(tap('culture:thai', 'culture:thai')).toBe('culture:thai')
@@ -117,9 +118,11 @@ describe('ticking and unticking', () => {
     expect(tap('mix:thai+art.bazi', 'culture:chinese')).toBe('mix:thai+chinese')
   })
   it('takes the simplest name for a family or for everything', () => {
-    expect(tap('culture:chinese', 'culture:japanese', 'culture:korean')).toBe(EAST)
+    expect(tap('culture:chinese', 'culture:japanese', 'culture:korean', 'art:sukuyo')).toBe(EAST)
     expect(tap(EAST, 'culture:korean')).toBe('mix:chinese+japanese')
     expect(tap(EAST, 'region:southseasia', 'culture:western')).toBe('all')
+    // Ticking every art by hand never signs anyone up for arts still to come.
+    expect(tap(EAST, 'art:sukuyo', 'region:southseasia', 'culture:western')).toMatch(/^mix:/)
   })
   it('gives every set of arts a choice that holds exactly those arts', () => {
     const arts = [...ORDER.culture]

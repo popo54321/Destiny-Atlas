@@ -5,6 +5,7 @@ import { createRoot, type Root } from 'react-dom/client'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import NumberCheck from '../../arts/numerology/NumberCheck.tsx'
 import { KEYS, readJson } from '../../core/store/index.ts'
+import { NAMES_WORLD } from '../../sections/names/handle.ts'
 import NamesPage from './NamesPage.tsx'
 import { openNames } from './handoff.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
@@ -42,6 +43,23 @@ afterEach(async () => {
 })
 
 describe('Lucky numbers', () => {
+  it('says what a typed number means elsewhere in a closed line, and leaves the result as it is', async () => {
+    await show(page)
+    await act(async () => void (await NAMES_WORLD.load()))
+    await click(button('House number'))
+    await type('.names-field input', '13/5')
+    const answer = el('.names-result').textContent
+    expect(host.textContent).not.toContain('streets go from house 12 to 14')
+    const folds = [...host.querySelectorAll<HTMLElement>('details.fold')]
+    const numbers = folds.find((d) => d.textContent!.startsWith('What numbers mean elsewhere'))!
+    await click(numbers.querySelector('summary')!)
+    expect(numbers.querySelector('h4')!.textContent).toBe('About your number, 13/5')
+    expect(numbers.textContent).toContain('This doesn’t change the Thai result above.')
+    expect(el('.names-result').textContent).toBe(answer)
+    await click(folds.find((d) => d.textContent!.startsWith('Colours of the week'))!.querySelector('summary')!)
+    expect(host.querySelectorAll('.names-week > div')).toHaveLength(14)
+  })
+
   it('keeps the list to compare and opens a line of it in the checker', async () => {
     await show(page)
     await click(button('Phone number'))

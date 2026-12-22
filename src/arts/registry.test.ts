@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import './everyArt.ts'
 import { ART_NAMES, ART_ORDER } from '../calendar/gooddays/types.ts'
 import { EXPORT_ARTS } from '../export/calendar/document.ts'
 import { ARTICLES, ARTICLES_TH } from '../learn/articles/index.ts'
@@ -6,7 +7,7 @@ import { ALL_GROUPED, FAMILIES, GROUPS, groupOfArt } from '../systems/groups.ts'
 import { SEALS } from '../systems/pageTheme.ts'
 import { SYSTEMS } from '../systems/systems.ts'
 import { THEMES } from '../systems/themes.ts'
-import { ARTS, ART_BASE, ART_IDS, ORDER, hasSlot } from './registry.ts'
+import { ARTS, ART_BASE, ART_IDS, FIRST_NINE, ORDER, firstNine, hasSlot } from './registry.ts'
 import { ART_ANSWERS } from './answers.ts'
 import { ART_CALENDARS } from './calendars.ts'
 import { ART_VIEWS } from './views.ts'
@@ -15,9 +16,9 @@ import type { ArtId } from './types.ts'
 const sorted = (xs: readonly string[]) => [...xs].sort()
 
 describe('art registry', () => {
-  it('holds each of the nine arts once, under its own id', () => {
-    expect(ART_IDS).toHaveLength(9)
-    expect(new Set(ART_IDS).size).toBe(9)
+  it('holds each of the ten arts once, under its own id', () => {
+    expect(ART_IDS).toHaveLength(10)
+    expect(new Set(ART_IDS).size).toBe(10)
     expect(sorted(Object.keys(ARTS))).toEqual(sorted(ART_IDS))
     expect(sorted(Object.keys(ART_BASE))).toEqual(sorted(ART_IDS))
     expect(sorted(Object.keys(ART_ANSWERS))).toEqual(sorted(ART_IDS))
@@ -37,7 +38,7 @@ describe('art registry', () => {
   })
 
   it('keeps each page’s order as it was', () => {
-    expect(ORDER.info).toEqual(['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic'])
+    expect(ORDER.info).toEqual(['bazi', 'thai', 'western', 'ninestar', 'saju', 'numerology', 'flyingstars', 'ziwei', 'vedic', 'sukuyo'])
     expect(SYSTEMS.map((s) => s.id)).toEqual([...ORDER.info])
     expect(ART_ORDER).toEqual([...ORDER.info])
     expect(ALL_GROUPED).toEqual([...ORDER.culture])
@@ -85,7 +86,8 @@ describe('art registry', () => {
 
   it('gives every art a reader for Good days, Compatibility and Export, and the lucky arts their rules', () => {
     // The first nine do everything; a later art may leave a part out, and then its list in ORDER does too.
-    for (const slot of ['goodDays', 'calendar', 'match', 'export', 'yearAhead'] as const) expect(sorted(ORDER[slot])).toEqual(sorted(ART_IDS))
+    for (const slot of ['goodDays', 'calendar', 'match', 'export', 'yearAhead'] as const) expect(sorted(firstNine(ORDER[slot]))).toEqual(sorted(FIRST_NINE))
+    expect(ART_IDS.filter((id) => !hasSlot(id, 'yearAhead'))).toEqual(['sukuyo'])
     for (const id of ART_IDS) {
       expect(typeof ARTS[id].goodDays === 'function', id).toBe(hasSlot(id, 'goodDays'))
       expect(typeof ARTS[id].match?.read === 'function', id).toBe(hasSlot(id, 'match'))

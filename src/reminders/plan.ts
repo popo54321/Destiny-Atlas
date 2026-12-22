@@ -9,6 +9,7 @@ import { findDays, type DayResult } from '../calendar/gooddays/finder.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
 import { PURPOSES, purposeById, type Purpose } from '../calendar/purposes.ts'
 import type { TraditionId } from '../core/agree/index.ts'
+import { birthdayIn } from '../core/time/age.ts'
 import { BANGKOK, addDays, isoOf, type YMD } from '../core/time/index.ts'
 import { longDate, shortDate } from '../i18n/dates.ts'
 import { pick, tr, type Lang } from '../i18n/lang.ts'
@@ -32,11 +33,13 @@ export interface Notice {
 export interface PlanInput {
   settings: ReminderSettings
   person: GdPerson | null
+  /** The person's name, when they may not be the reader: several people are saved and none is marked “me”. */
+  who?: string
   /** The arts and cultures in the header's "What to see". */
   arts: readonly ArtId[]
   /** The arts the good days are read with: all of them when the person combines the arts, else the one the Good days page shows (input.ts). */
   goodDayArts: readonly ArtId[]
-  /** The cultures in the choice and the peoples followed for their customs. The followed ones' festivals must be here first (sections/world.ts, loadToldFestivals). */
+  /** The cultures in the choice and, when the reader asked for them too, the peoples followed for their customs. The followed ones' festivals must be here first (sections/world.ts, loadToldFestivals). */
   cultures: readonly string[]
   own: TraditionId | null
   lang: Lang
@@ -51,6 +54,19 @@ const FESTIVAL_AHEAD = [3, 0]
 /** A god's day gets one notice, the day before: there are too many in a year for two each. */
 const SHRINE_AHEAD = [1]
 const VOW_AHEAD = [7, 1, 0]
+/** One notice a year, a week before the birthday. */
+const BIRTHDAY_AHEAD = 7
+
+/**
+ * The birthday that begins a new year of life, when one of the chosen arts reads that year on the Year
+ * ahead page: Thai astrology from the birth date, Western from the birth time and place. Null otherwise.
+ */
+function newYearOfLife(day: YMD, { person, arts }: PlanInput): YMD | null {
+  if (!person || !((arts.includes('thai') && person.thaiPlanet) || (arts.includes('western') && person.western?.asc))) return null
+  const at = addDays(day, BIRTHDAY_AHEAD)
+  const birthday = birthdayIn(person.birth, at.year)
+  return at.year > person.birth.year && isoOf(birthday) === isoOf(at) ? birthday : null
+}
 
 export const minuteOf = (time: string): number => Number(time.slice(0, 2)) * 60 + Number(time.slice(3))
 const weekdayOf = (d: YMD) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()
@@ -71,14 +87,16 @@ function lines(day: YMD, p: PlanInput, purpose: Purpose, good: ReadonlyMap<strin
       // Not the monthly days: วันพระ has its own reminder, and the rest come too often to be news.
       for (const { f, date } of startingOn(at, p.cultures as readonly OriginId[])) {
         const kind = kindOf(f)
-        if (kind === 'monthly' || !(kind === 'shrine' ? SHRINE_AHEAD : FESTIVAL_AHEAD).includes(n)) continue
+        if (kind === 'monthly' || f.notice === 'none' || !(kind === 'shrine' ? SHRINE_AHEAD : FESTIVAL_AHEAD).includes(n)) continue
         const first = isoOf(date.start) === isoOf(at)
         // Ahead of time, only the first day counts. On the day, the day that counts is named too.
         if (n && !first) continue
         const name = tr(n ? f.names : nameOn(f, date, at), p.lang)
-        out.push({ kind: 'festival', head: name, text: w.festival(name, n ? longDate(at, p.lang) : null, !!date.end && first && !(date.days && !n)) })
+        out.push({ kind: 'festival', head: name, text: w.festival(name, n ? longDate(at, p.lang) : null, !!date.end && first && !(date.days && !n), f.notice === 'plain') })
       }
     }
+  const birthday = on('birthYear') ? newYearOfLife(day, p) : null
+  if (birthday) out.push({ kind: 'birthYear', head: w.birthYearHead(p.who ?? null), text: w.birthYear(longDate(birthday, p.lang), p.who ?? null) })
   if (on('holyDay') && holyDays(day, day).length) out.push({ kind: 'holyDay', head: w.holyDayHead, text: w.holyDay })
   if (on('goodDay')) {
     const next = addDays(day, 1)
@@ -98,7 +116,7 @@ function lines(day: YMD, p: PlanInput, purpose: Purpose, good: ReadonlyMap<strin
   return out
 }
 
-const TAB: Record<ReminderKind, string> = { vow: 'vows', festival: 'festivals', holyDay: 'pray', goodDay: 'gooddays', colour: 'today' }
+const TAB: Record<ReminderKind, string> = { vow: 'vows', festival: 'festivals', birthYear: 'year', holyDay: 'pray', goodDay: 'gooddays', colour: 'today' }
 
 /** The notices for `days` days from `from`, in order. A day with nothing to say has none. */
 export function planNotices(p: PlanInput, from: YMD, days: number): Notice[] {

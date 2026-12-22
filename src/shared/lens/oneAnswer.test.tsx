@@ -2,6 +2,7 @@
 // One choice, one answer (ROADMAP J22): with one art chosen, every page gives that art's own answer,
 // Home says what Today says, nothing counts "1 of 1 arts", and no other art shows.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import '../../arts/everyArt.ts'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-22T03:00:00Z'))
@@ -12,7 +13,7 @@ import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { STONES } from '../../sections/charms/data.ts'
 import { STONE_ORIGINS, STONE_TRADITIONS } from '../../sections/charms/traditions.ts'
 import { PLACES } from '../../sections/pray/data.ts'
-import { ORDER } from '../../arts/registry.ts'
+import { ORDER, hasSlot } from '../../arts/registry.ts'
 import { _resetPeopleCache, addPerson, confirmPerson, isUnfilled } from '../../people/people.ts'
 import { longDate, monthYear, shortDate } from '../../i18n/dates.ts'
 import { filterPlaces } from '../../pages/pray/filters.ts'
@@ -150,8 +151,8 @@ describe('Year ahead with one art', () => {
     const text = show(<YearAheadPage />)
     expect(text).not.toMatch(/No art is chosen|switched off|no month stands out/)
     expect(text).not.toMatch(/of 1 (arts|traditions)/)
-    // Something useful always shows: months, or the reason there are none.
-    expect(!!box.querySelector('.ya-month') || !!box.querySelector('.ya-silent')).toBe(true)
+    // Something useful always shows: months, or the reason there are none (Sukuyō doesn't read the year month by month).
+    expect(!!box.querySelector('.ya-month') || !!box.querySelector('.ya-silent') || (!hasSlot(art, 'yearAhead') && !!box.querySelector('.no-slot'))).toBe(true)
   })
   it('asks for the birth time when that is what is missing', () => {
     save('art:ziwei', false, [{ ...A, timeUnknown: true }])

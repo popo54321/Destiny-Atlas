@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import '../arts/everyArt.ts'
 import { computeChart } from '../chart/engine/chart.ts'
 import { GROUPS, loadGroupChoice } from './groups.ts'
 import { GROUP_THEME, THEMES, contrast, mix } from './themes.ts'

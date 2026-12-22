@@ -94,6 +94,11 @@ export interface CompassWords {
   details: string
 
   // Folds
+  /** What this direction means to other peoples (J106). */
+  elsewhereTitle: string
+  elsewhereIntro: (dir: string) => string
+  /** Beside a custom that has nothing for this direction. */
+  elsewhereNone: (dir: string) => string
   howHoldTitle: string
   howHold: string[]
   frontBackTitle: string

@@ -21,6 +21,11 @@ import { shortDate } from '../../i18n/dates.ts'
 import { eraYear } from '../../i18n/years.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { AskPart } from '../../shared/askai/AskPart.tsx'
+import { Fold } from '../../shared/answer/Fold.tsx'
+import { STRENGTH, changeSoon, stretches } from './chapter.ts'
+import { DEEPER_WORDS } from './deeperWords.ts'
+import { OtherSites } from './OtherSites.tsx'
+import { weigh } from './weigh.ts'
 
 export default function ThaiView({ chart: base, name }: { chart: ChartResult; name?: string }) {
   const [lang] = useLang()
@@ -35,6 +40,9 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
   const wd = w.weekday[chart.weekday.planet]
   const hex = WEEKDAY_TEXT[chart.weekday.planet].hex
   const v = THAI_VIEW[lang]
+  const deeper = DEEPER_WORDS[lang]
+  // With houses the column gives each planet's one conclusion; without a birth time, only how strong it is.
+  const strength = chart.houses ? deeper.weigh.col : v.col.strength
   return (
     <>
       <ReadingView reading={shown} title={pick(W).yourReading} chartBelow />
@@ -95,45 +103,50 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
                 <tr>
                   <th><Head l={v.col.planet} /></th>
                   <th><Head l={v.col.house} /></th>
-                  <th><Head l={v.col.strength} /></th>
+                  <th><Head l={strength} /></th>
                   <th><Head l={v.col.star} /></th>
                 </tr>
               </thead>
               <tbody>
-                {chart.planets.map((p) => (
-                  <tr key={p.key}>
-                    <td>
-                      <b>{th ? `ดาว${p.th}` : p.en}</b> <Note>{THAI_DIGIT[p.num]}{th ? '' : ` ${p.th}`}</Note>
-                      <div className="small">{w.plainBody[p.key].label}</div>
-                      <div className="small">
-                        {th ? `${v.inSign}${SIGN_TH[p.sign]}` : `${v.inSign} ${SIGN_EN[p.sign]}`}{' '}
-                        <Note>
-                          {th ? '' : `${SIGN_TH[p.sign]} `}
-                          {p.degree}°{String(p.minute).padStart(2, '0')}′
-                        </Note>
-                      </div>
-                      {p.retrograde ? <div className="small muted">{v.retro}</div> : null}
-                    </td>
-                    <td data-label={v.col.house[0]}>{p.house ? <>{w.plainArea[p.house - 1]} <Note>{v.houseTerm(p.house, S.HOUSE_TH[p.house - 1])}</Note></> : '–'}</td>
-                    <td className="small" data-label={v.col.strength[0]}>
-                      {p.dignities.length ? (
-                        p.dignities.map((d) => (
-                          <div key={d}>
-                            {v.dignity[d]} <Note>{S.DIGNITY_TH[d]}</Note>
-                          </div>
-                        ))
-                      ) : (
-                        <span className="muted">{v.ordinary}</span>
-                      )}
-                    </td>
-                    <td className="small" data-label={v.col.star[0]}>
-                      {v.reuk[p.nakshatra.reuk]} <Note>{p.nakshatra.th}</Note>
-                    </td>
-                  </tr>
-                ))}
+                {chart.planets.map((p) => {
+                  const verdict = weigh(p)
+                  return (
+                    <tr key={p.key}>
+                      <td>
+                        <b>{th ? `ดาว${p.th}` : p.en}</b> <Note>{THAI_DIGIT[p.num]}{th ? '' : ` ${p.th}`}</Note>
+                        <div className="small">{w.plainBody[p.key].label}</div>
+                        <div className="small">
+                          {th ? `${v.inSign}${SIGN_TH[p.sign]}` : `${v.inSign} ${SIGN_EN[p.sign]}`}{' '}
+                          <Note>
+                            {th ? '' : `${SIGN_TH[p.sign]} `}
+                            {p.degree}°{String(p.minute).padStart(2, '0')}′
+                          </Note>
+                        </div>
+                        {p.retrograde ? <div className="small muted">{v.retro}</div> : null}
+                      </td>
+                      <td data-label={v.col.house[0]}>{p.house ? <>{w.plainArea[p.house - 1]} <Note>{v.houseTerm(p.house, S.HOUSE_TH[p.house - 1])}</Note></> : '–'}</td>
+                      <td className="small" data-label={strength[0]}>
+                        {verdict ? <div>{deeper.weigh.verdict[verdict]}</div> : null}
+                        {p.dignities.length ? (
+                          p.dignities.map((d) => (
+                            <div key={d} className={verdict ? 'muted' : undefined}>
+                              {v.dignity[d]} <Note>{S.DIGNITY_TH[d]}</Note>
+                            </div>
+                          ))
+                        ) : verdict ? null : (
+                          <span className="muted">{v.ordinary}</span>
+                        )}
+                      </td>
+                      <td className="small" data-label={v.col.star[0]}>
+                        {v.reuk[p.nakshatra.reuk]} <Note>{p.nakshatra.th}</Note>
+                      </td>
+                    </tr>
+                  )
+                })}
               </tbody>
             </table>
           </div>
+          <OtherSites base={base} chart={chart} />
           <AskPart title={v.taksaTitle[0]}>
             <h3>
               {v.taksaTitle[0]} <Note>{v.taksaTitle[1]}</Note>
@@ -162,15 +175,24 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
   )
 }
 
-/** ดาวเสวยอายุ: the life chapter now, the years it covers, the next one, and all eight on a bar. */
+const lowerFirst = (x: string) => x.charAt(0).toLowerCase() + x.slice(1)
+
+/** ดาวเสวยอายุ: the life chapter now, the years it covers, the shorter stretch (ดาวแทรก) inside it, the next one, and all eight on a bar. */
 export function LifeChapter({ chart }: { chart: ThaiChart }) {
   const [lang] = useLang()
   const w = pick(THAI_WORDS, lang)
   const v = THAI_VIEW[lang].chapter
+  const d = DEEPER_WORDS[lang].chapter
+  const { main, sub } = stretches(chart)
+  const soon = changeSoon(chart)
   const { index, now, next, ends } = mahaNowNext(chart)
   const date = (d: { year: number; month: number; day: number }) => shortDate(d, lang)
   if (!now) return null
   const name = (p: keyof typeof DAY_PLANET_TH) => (lang === 'th' ? `ดาว${DAY_PLANET_TH[p]}` : DAY_PLANET_EN[p])
+  const place = (k: typeof main.place) => (lang === 'th' ? THAI_VIEW.th.taksaPlace[k] : lowerFirst(THAI_VIEW.en.taksaPlace[k]))
+  const same = sub.planet === main.planet
+  const act = (p: typeof main.planet) => ({ planet: name(p), n: STRENGTH[p] })
+  const days = [main.planet, ...(same ? [] : [sub.planet])].map((p) => w.plainDay[p].name)
   return (
     <div className="thai-chapter" data-ask>
       <h3>
@@ -179,9 +201,13 @@ export function LifeChapter({ chart }: { chart: ThaiChart }) {
       <p className="small">{v.intro}</p>
       <p>
         <b>{v.now({ theme: w.plainMaha[now.lord].theme, from: date(now.start), to: date(now.end), ageFrom: now.startAge, ageTo: ends[index] })}</b>{' '}
-        {w.plainMaha[now.lord].tip} <Note>{v.term(name(now.lord), DAY_PLANET_TH[now.lord])}</Note>
+        {w.plainMaha[now.lord].tip} {d.main[main.tone](place(main.place))} <Note>{v.term(name(now.lord), DAY_PLANET_TH[now.lord])}</Note>
+      </p>
+      <p>
+        {same ? d.same(date(sub.end)) : d.sub(w.plainMaha[sub.planet].theme, date(sub.end))} {d.subTone[sub.tone]} <Note>{d.subTerm(name(sub.planet), sub.place)}</Note>
       </p>
       <p className="small">
+        {soon ? <b>{d.soon(soon)} </b> : null}
         {next ? v.next({ theme: w.plainMaha[next.lord].theme, from: date(next.start), age: next.startAge }) : v.last}
         {next ? <Note>{v.term(name(next.lord), DAY_PLANET_TH[next.lord])}</Note> : null}
       </p>
@@ -210,6 +236,14 @@ export function LifeChapter({ chart }: { chart: ThaiChart }) {
         ))}
       </div>
       <p className="small muted">{v.bar}</p>
+      <Fold title={d.doTitle}>
+        {d.doLines(act(main.planet), same ? null : act(sub.planet)).map((x) => (
+          <p key={x}>{x}</p>
+        ))}
+        <p>
+          <a href="#birthday">{d.doLink(days)}</a>
+        </p>
+      </Fold>
       <AskAi title={v.title[0]} />
     </div>
   )

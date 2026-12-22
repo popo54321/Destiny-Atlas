@@ -35,4 +35,14 @@ export interface NamesWords {
   rowCarPair: (pair: string) => string
   rowHouse: (n: number) => string
   goodDay: { phone: string; plate: string }
+  /** For someone who didn't choose Thai. */
+  thaiResult: string
+  /** What numbers and weekday colours mean to other peoples (J106). */
+  elsewhereTitle: string
+  yourNumber: (typed: string) => string
+  elsewhereSame: string
+  weekTitle: string
+  weekIntro: string
+  /** Sunday to Saturday. */
+  weekdays: readonly string[]
 }

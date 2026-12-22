@@ -111,10 +111,11 @@ describe('with Isan chosen', () => {
     })
     // Counted again when the lucky lunar days got their own weights (ROADMAP J69): more days are good, and
     // Isan customs still change about as many. The research's own numbers were for one point each.
+    // And again when the Moon was judged at the time the day gives (ROADMAP J80): more good days once more.
     expect(got).toEqual([
-      [28, 73, 70, 7],
-      [27, 64, 62, 7],
-      [29, 76, 77, 7],
+      [29, 84, 82, 7],
+      [27, 79, 75, 9],
+      [29, 90, 89, 9],
     ])
   })
   it('says how to choose when the central books and Isan differ', () => {

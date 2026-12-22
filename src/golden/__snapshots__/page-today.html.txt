@@ -1333,7 +1333,7 @@
 <b>Thai</b> <span class="today-term">ฤกษ์</span> <span class="grade good">Good</span>
 </div>
 <div class="small">A good day for “Any important matter”.</div>
-<div class="small">Best time:<!-- --> <!-- -->06:00–07:30<span class="today-term">its planet is good for you (fortune), the Moon brings charm · ยามอัฐกาล, day watch 1, อังคาร Mars · ดาวศรี · เทวีฤกษ์</span>
+<div class="small">Best time:<!-- --> <!-- -->12:00–13:30<span class="today-term">its planet is good for you (power), the Moon brings charm · ยามอัฐกาล, day watch 5, จันทร์ Moon · ดาวเดช · เทวีฤกษ์</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
@@ -1524,7 +1524,7 @@
 <span class="ask-lead">Good<!-- -->: </span>Tuesday brings you luck, money, charm and blessings, which helps with this.<span class="gd-term">วันศรี, ทักษา</span>
 </li>
 <li class="harmony">
-<span class="ask-lead">Good<!-- -->: </span>The Moon this morning suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
+<span class="ask-lead">Good<!-- -->: </span>Today the Moon suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
 </li>
 <li class="tension">
 <span class="ask-lead">Needs care<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>
@@ -3692,7 +3692,7 @@
 <b>ไทย</b> <span class="today-term">ฤกษ์</span> <span class="grade good">ดี</span>
 </div>
 <div class="small">วันนี้ดีสำหรับเรื่องสำคัญ</div>
-<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->06:00–07:30<span class="today-term">its planet is good for you (fortune), the Moon brings charm · ยามอัฐกาล, day watch 1, อังคาร Mars · ดาวศรี · เทวีฤกษ์</span>
+<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->12:00–13:30<span class="today-term">its planet is good for you (power), the Moon brings charm · ยามอัฐกาล, day watch 5, จันทร์ Moon · ดาวเดช · เทวีฤกษ์</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
@@ -3883,7 +3883,7 @@
 <span class="ask-lead">ดี<!-- -->: </span>Tuesday brings you luck, money, charm and blessings, which helps with this.<span class="gd-term">วันศรี, ทักษา</span>
 </li>
 <li class="harmony">
-<span class="ask-lead">ดี<!-- -->: </span>The Moon this morning suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
+<span class="ask-lead">ดี<!-- -->: </span>Today the Moon suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
 </li>
 <li class="tension">
 <span class="ask-lead">ต้องระวัง<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>
@@ -6281,7 +6281,7 @@
 </p>
 <ul>
 <li class="harmony">
-<span class="ask-lead">Good<!-- -->: </span>The Moon this morning suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
+<span class="ask-lead">Good<!-- -->: </span>Today the Moon suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
 </li>
 <li class="tension">
 <span class="ask-lead">Needs care<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>
@@ -8655,7 +8655,7 @@
 </p>
 <ul>
 <li class="harmony">
-<span class="ask-lead">ดี<!-- -->: </span>The Moon this morning suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
+<span class="ask-lead">ดี<!-- -->: </span>Today the Moon suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
 </li>
 <li class="tension">
 <span class="ask-lead">ต้องระวัง<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>

@@ -55,7 +55,7 @@ export const artInGroup = (a: ArtId, lang: Lang) => (IN_GROUP[a] ? tr(IN_GROUP[a
 /** How many days the answer card shows. */
 const BEST_SHOWN = 3
 /** The days on the answer card, and on its picture: the first good ones of a ranked list. */
-export const bestOf = (ranked: DayResult[]) => ranked.filter((d) => d.grade === 'Excellent' || d.grade === 'Good').slice(0, BEST_SHOWN)
+export const bestOf = (ranked: DayResult[], shown = BEST_SHOWN) => ranked.filter((d) => d.grade === 'Excellent' || d.grade === 'Good').slice(0, shown)
 
 export const gradeWord = (g: Grade, lang: Lang) => tr(GRADE_WORD[g], lang)
 

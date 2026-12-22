@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import '../../arts/everyArt.ts'
 import { renderToString } from 'react-dom/server'
 import LearnPage from './LearnPage.tsx'
 import { ARTICLES } from '../../learn/articles/index.ts'

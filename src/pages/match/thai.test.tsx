@@ -1,5 +1,6 @@
 import { ARTS } from '../../arts/registry.ts'
 import { beforeAll, describe, expect, it, vi } from 'vitest'
+import '../../arts/everyArt.ts'
 import { renderToString } from 'react-dom/server'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { gdPerson } from '../../calendar/gooddays/person.ts'

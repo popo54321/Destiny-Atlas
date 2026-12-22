@@ -2,6 +2,7 @@
 // Home's "Your day" card (ROADMAP J30): it answers in everyday words, agrees with Today and Good
 // days, shows only the chosen arts, and on a day to be careful says what to do about it.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
+import '../../arts/everyArt.ts'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date('2026-12-22T03:00:00Z'))
