@@ -14,7 +14,21 @@ const GANA = ['Deva', 'Manushya', 'Rakshasa'] as const
 const GANA_EN = ['divine', 'human', 'fierce'] as const
 const NADI = ['Adi', 'Madhya', 'Antya'] as const
 
-export interface VedicMatchWords {
+/** An old rule that sets the Nadi point aside: one star in two signs, or one sign with two stars. */
+export type NadiAside = 'same-star' | 'same-sign' | null
+/** An old rule that sets the Bhakoot point aside: one planet rules both signs, or the two rulers are friends. */
+export type BhakootAside = 'same-lord' | 'friends' | null
+
+/** What the Mars check says when it is not the plain "one has it, the other does not". */
+interface MangalWords {
+  mangalNone: string
+  /** The mark is there but an exception in the old rules sets it aside. */
+  mangalAside: (names: string[]) => string
+  /** Both have it, and for the second person an exception also applies. */
+  mangalBothAside: (has: string, aside: string) => string
+}
+
+export interface VedicMatchWords extends MangalWords {
   kootaName: (k: KootaId) => string
   varna: (b: number, g: number) => string
   vashya: (b: number, g: number) => string
@@ -27,8 +41,8 @@ export interface VedicMatchWords {
   moonStars: (boy: string, nb: number, sb: number, girl: string, ng: number, sg: number) => string
   groomSide: (boy: string) => string
   kootaLine: (name: string, got: string, max: number, text: string) => string
-  nadiDosha: string
-  bhakootDosha: string
+  nadiDosha: (aside: NadiAside) => string
+  bhakootDosha: (aside: BhakootAside) => string
   gunaHead: (total: string, level: 'excellent' | MatchTone) => string
   workHead: (got: string) => string
   workNote: string
@@ -39,7 +53,7 @@ export interface VedicMatchWords {
 }
 
 /** The plain words the page shows first, with the art's term kept apart. */
-export interface VedicMatchPlainWords {
+export interface VedicMatchPlainWords extends MangalWords {
   moonStars: string
   groomSide: (boy: string) => string
   koota: Record<KootaId, string>
@@ -57,8 +71,8 @@ export interface VedicMatchPlainWords {
   }
   fourChecks: (work: boolean) => string
   fourChecksTerm: string
-  nadiDosha: string
-  bhakootDosha: string
+  nadiDosha: (aside: NadiAside) => string
+  bhakootDosha: (aside: BhakootAside) => string
   mangalBoth: string
   mangalOne: (has: string, not: string) => string
   doshaTerm: { nadi: string; bhakoot: string; mangal: string }
@@ -77,14 +91,17 @@ export const VEDIC_MATCH_EN: VedicMatchWords = {
   moonStars: (boy, nb, sb, girl, ng, sg) => `Moon stars: ${boy} ${NAKSHATRAS[nb]} in ${RASHI[sb]} (${V_SIGN_EN[sb]}), ${girl} ${NAKSHATRAS[ng]} in ${RASHI[sg]} (${V_SIGN_EN[sg]}).`,
   groomSide: (boy) => `The kootas are written for a bride and groom; ${boy} is read on the groom's side here.`,
   kootaLine: (name, got, max, text) => `${name} ${got} of ${max}: ${text}.`,
-  nadiDosha: 'Nadi dosha: both Moons share one nadi. Tradition treats this seriously, though an astrologer may find it cancelled (for example when both share the same Moon sign and lord).',
-  bhakootDosha: 'Bhakoot dosha: the Moon signs sit at a hard distance. It is often cancelled when the two Moon-sign lords are the same or friends.',
+  nadiDosha: (x) => `Nadi dosha: both Moons share one nadi. ${x ? `The points stay as they are, but Jyotirnibandha sets it aside for ${x === 'same-star' ? 'one nakshatra in two rashis' : 'one rashi with two nakshatras'}, as here.` : 'The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.'}`,
+  bhakootDosha: (x) => `Bhakoot dosha: the Moon signs sit at a hard distance. ${x ? `The points stay as they are, but it is counted as cancelled because ${x === 'same-lord' ? 'one planet rules both Moon signs' : 'the lords of the two Moon signs are friends'}.` : 'The usual exception (one lord for both Moon signs, or lords who are friends) does not fit this pair.'}`,
   gunaHead: (total, level) => `${total} of 36 gunas: ${{ excellent: 'excellent', good: 'very good', mixed: 'middling', hard: 'below the usual mark' }[level]}`,
   workHead: (got) => `${got} of 21 on the working kootas`,
   workNote: 'Ashtakoota is made for marriage. For a working match, astrologers look mainly at Tara (luck), Graha Maitri (how minds get on), Gana (temperament) and Bhakoot (money together).',
   kinHead: (got) => `${got} of 21 on the kootas for goodwill and temperament`,
   kinNote: 'Ashtakoota is made for marriage. For family and friends, astrologers look mainly at Tara (luck), Graha Maitri (how minds get on), Gana (temperament) and Bhakoot (how you prosper together).',
   mangalBoth: 'Both have Mangal (Mars) dosha, so tradition says it cancels out between you.',
+  mangalNone: 'Neither has Mangal (Mars) dosha, so there is nothing to weigh here.',
+  mangalAside: (names) => `${names.join(' and ')} ${names.length > 1 ? 'have' : 'has'} Mars in a Mangal dosha house, but an exception in the texts cancels it.`,
+  mangalBothAside: (has, aside) => `Both have Mars in a Mangal dosha house, and for ${aside} an exception also cancels it, so the usual warning for ${has} is softened.`,
   mangalOne: (has, not) => `${has} has Mangal (Mars) dosha and ${not} does not: the usual warning before marriage. Many astrologers ask for remedies or look for cancellations.`,
 }
 
@@ -118,9 +135,18 @@ export const VEDIC_MATCH_PLAIN_EN: VedicMatchPlainWords = {
       ? 'The Hindu match is made for marriage. For people who work together, only four of its eight checks count: luck, how your minds get on, temperament and money together.'
       : 'The Hindu match is made for marriage. For family and friends, only four of its eight checks count: luck, how your minds get on, temperament and how you prosper together.',
   fourChecksTerm: 'Ashtakoota: Tara, Graha Maitri, Gana, Bhakoot',
-  nadiDosha: 'Your two Moons fall in the same group, which the old rules link to health and children. An astrologer may find it cancelled.',
-  bhakootDosha: 'Your Moon signs sit at an awkward distance, which the old rules link to strain over family life and money. It is often cancelled.',
+  nadiDosha: (x) =>
+    x
+      ? `Your two Moons fall in the same group, so this check scores 0. An old rule sets it aside for you: ${x === 'same-star' ? 'you share a birth star but not a Moon sign' : 'you share a Moon sign but not a birth star'}. The score stays as counted; you needn't worry about it.`
+      : 'Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.',
+  bhakootDosha: (x) =>
+    x
+      ? `Your Moon signs sit at an awkward distance, so this check scores 0. An old rule sets it aside for you: ${x === 'same-lord' ? 'the same planet rules both signs' : 'the planets that rule your two signs are friends'}. The score stays as counted; you needn't worry about it.`
+      : 'Your Moon signs sit at an awkward distance, so this check scores 0. The old rules link it to strain over family life and money, and the usual exceptions do not fit the two of you.',
   mangalBoth: 'You both have the Mars mark that the old rules check before marriage, so it cancels out between you.',
-  mangalOne: (has, not) => `${has} has the Mars mark that the old rules check before marriage, and ${not} does not. It is the usual warning; many astrologers suggest remedies or look for what cancels it.`,
+  mangalNone: 'Neither of you has the Mars mark that the old rules check before marriage, so there is nothing to watch here.',
+  mangalAside: (names) => `${names.join(' and ')} ${names.length > 1 ? 'have' : 'has'} the Mars mark that the old rules check before marriage, but the same rules make an exception for how Mars sits there. It doesn't count against you.`,
+  mangalBothAside: (has, aside) => `You both have the Mars mark that the old rules check before marriage, and for ${aside} the rules also make an exception. That softens the usual warning for ${has}.`,
+  mangalOne: (has, not) => `${has} has the Mars mark that the old rules check before marriage, and ${not} does not. The rules read it as a quick temper to be careful with. Many people with the mark have happy marriages, and astrologers differ on what cancels it.`,
   doshaTerm: { nadi: 'Nadi dosha', bhakoot: 'Bhakoot dosha', mangal: 'Mangal dosha' },
 }

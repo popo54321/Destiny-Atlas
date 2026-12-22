@@ -84,6 +84,8 @@ export function baziMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang
   const dk = branchRelation(a.dayBranch, b.dayBranch)
   // The day branch is the spouse palace (family, and passion for a couple); the year animals are the families.
   pts.push(tag(branchPoint(dk, w.dayBranches(a.dayBranch, b.dayBranch, love, w.branch[dk]), byPurpose(purpose, 1, 0.5), pw.dayBranch(love, dk), pw.dayTerm(a.dayBranch, b.dayBranch, love, dk)), love ? ['family', 'passion'] : ['family']))
+  // No link is an answer too: without a line, a calm pair looked as if it had not been checked (J38).
+  if (dk === 'none') pts.push(say(note(w.dayBranches(a.dayBranch, b.dayBranch, love, w.branch[dk])), pw.dayBranch(love, dk), pw.dayTerm(a.dayBranch, b.dayBranch, love, dk)))
   const yk = branchRelation(a.yearBranch, b.yearBranch)
   pts.push(tag(branchPoint(yk, w.yearAnimals(w.animal(a.yearBranch), w.animal(b.yearBranch), w.branch[yk]), 0.5, pw.yearAnimals(animalOf(a.yearBranch, lang), animalOf(b.yearBranch, lang), yk), pw.yearTerm(a.yearBranch, b.yearBranch, yk)), ['family']))
   const points = pts.filter((p): p is MatchPoint => !!p)

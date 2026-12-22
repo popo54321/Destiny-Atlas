@@ -6,10 +6,10 @@ import { SIGN_LORD, type Graha, type VedicChart } from './vedic.ts'
 import { TARAS, taraOf } from './panchang.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
-import { VARNA, type KootaId } from './matchWords.ts'
+import { VARNA, type BhakootAside, type KootaId, type NadiAside } from './matchWords.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
 import type { MatchTopic } from '../../core/agree/types.ts'
-import { finish, good, hard, note, say, type ArtMatch, type MatchPerson, type MatchPoint, bondOf } from '../../match/types.ts'
+import { finish, good, hard, note, on, say, type ArtMatch, type MatchPerson, type MatchPoint, bondOf } from '../../match/types.ts'
 import type { MatchTone } from '../../core/tone/index.ts'
 import type { Purpose, Topic } from '../../match/kinds.ts'
 
@@ -94,6 +94,9 @@ export interface Ashtakoota {
   /** The 7- or 8-point koota scored nothing. */
   bhakootDosha: boolean
   nadiDosha: boolean
+  /** The old rule that sets a dosha aside, if one fits. The points are never changed. */
+  bhakootAside: BhakootAside
+  nadiAside: NadiAside
 }
 
 interface MoonFacts {
@@ -137,14 +140,25 @@ export function ashtakoota(boy: MoonFacts, girl: MoonFacts, lang: Lang = 'en'): 
   const nb = NADI_OF(boy.nak)
   const ng = NADI_OF(girl.nak)
   ks.push({ name: 'Nadi', max: 8, got: nb === ng ? 0 : 8, text: w.nadi(nb, ng), detail: d.nadi(nb, ng) })
-  return { kootas: ks, total: ks.reduce((s, k) => s + k.got, 0), bhakootDosha: bhakoot === 0, nadiDosha: nb === ng }
+  // Exceptions, both opened for J38. Nadi: Jyotirnibandha, one star with two signs or one sign with two stars
+  // (onlinejyotish.com, nadi-kootam). Bhakoot: one lord for both signs, or lords who are mutual friends, which
+  // are the pairs with all 5 points in Graha Maitri (onlinejyotish.com, bhakoota-kootam). The lists of exempt
+  // stars differ from text to text, so none is used.
+  const nadiDosha = nb === ng
+  const bhakootDosha = bhakoot === 0
+  const nadiAside: NadiAside = !nadiDosha ? null : boy.nak === girl.nak && boy.sign !== girl.sign ? 'same-star' : boy.sign === girl.sign && boy.nak !== girl.nak ? 'same-sign' : null
+  const bhakootAside: BhakootAside = !bhakootDosha ? null : lb === lg ? 'same-lord' : MAITRI_TABLE[MAITRI_ORDER.indexOf(lg)][MAITRI_ORDER.indexOf(lb)] === 5 ? 'friends' : null
+  return { kootas: ks, total: ks.reduce((s, k) => s + k.got, 0), bhakootDosha, nadiDosha, bhakootAside, nadiAside }
 }
 
-/** Drik Panchang's reading of the total, with its stricter scale when Bhakoot fails. */
+/**
+ * Drik Panchang's reading of the total, with its stricter scale when Bhakoot fails. A dosha an old rule
+ * sets aside doesn't lower the reading; the total itself is never touched.
+ */
 function gunaTone(k: Ashtakoota): MatchTone {
   const t = k.total
-  const tone: MatchTone = k.bhakootDosha ? (t >= 26 ? 'good' : t >= 21 ? 'mixed' : 'hard') : t >= 21 ? 'good' : t >= 17 ? 'mixed' : 'hard'
-  return k.nadiDosha && tone === 'good' ? 'mixed' : tone
+  const tone: MatchTone = k.bhakootDosha && !k.bhakootAside ? (t >= 26 ? 'good' : t >= 21 ? 'mixed' : 'hard') : t >= 21 ? 'good' : t >= 17 ? 'mixed' : 'hard'
+  return k.nadiDosha && !k.nadiAside && tone === 'good' ? 'mixed' : tone
 }
 
 /** What a low score in each koota is about. */
@@ -194,8 +208,10 @@ export function vedicMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lan
   const kootaPoint = (x: Koota) => {
     const got = fmtPts(x.got)
     const t = w.kootaLine(w.kootaName(x.name), got, x.max, x.text)
-    const pt = x.got >= x.max * 0.75 ? good(t, 0) : x.got <= x.max * 0.25 ? hard(t, 0, KOOTA_TOPIC[x.name]) : note(t)
-    return say(pt, pw.kootaLine(pw.koota[x.name], x.got, x.max, got), pw.kootaTerm(w.kootaName(x.name), got, x.max, x.detail))
+    // A koota with nothing because of a dosha that is set aside is background, not a strain.
+    const aside = purpose === 'love' && ((x.name === 'Nadi' && k.nadiAside) || (x.name === 'Bhakoot' && k.bhakootAside))
+    const pt = x.got >= x.max * 0.75 ? good(t, 0) : x.got <= x.max * 0.25 && !aside ? hard(t, 0, KOOTA_TOPIC[x.name]) : note(t)
+    return say(on(pt, ...KOOTA_ABOUT[x.name]), pw.kootaLine(pw.koota[x.name], x.got, x.max, got), pw.kootaTerm(w.kootaName(x.name), got, x.max, x.detail))
   }
   let score: number
   let tone: MatchTone
@@ -204,8 +220,9 @@ export function vedicMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lan
   if (purpose === 'love') {
     read = k.kootas
     points.push(...k.kootas.map(kootaPoint))
-    if (k.nadiDosha) points.push(say(hard(w.nadiDosha, 8, 'health'), pw.nadiDosha, pw.doshaTerm.nadi))
-    if (k.bhakootDosha) points.push(say(hard(w.bhakootDosha, 7, 'money'), pw.bhakootDosha, pw.doshaTerm.bhakoot))
+    const dosha = (text: string, aside: boolean, weight: number, topic: Topic) => (aside ? note(text) : hard(text, weight, topic))
+    if (k.nadiDosha) points.push(say(dosha(w.nadiDosha(k.nadiAside), !!k.nadiAside, 8, 'health'), pw.nadiDosha(k.nadiAside), pw.doshaTerm.nadi))
+    if (k.bhakootDosha) points.push(say(dosha(w.bhakootDosha(k.bhakootAside), !!k.bhakootAside, 7, 'money'), pw.bhakootDosha(k.bhakootAside), pw.doshaTerm.bhakoot))
     score = Math.round((k.total / 36) * 100)
     tone = gunaTone(k)
     headline = w.gunaHead(fmtPts(k.total), k.total >= 31 ? 'excellent' : tone)
@@ -221,16 +238,21 @@ export function vedicMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lan
     headline = bondOf(purpose) === 'work' ? w.workHead(fmtPts(got)) : w.kinHead(fmtPts(got))
   }
   // Mangal dosha: matters for marriage; one person with it and the other without is the classic warning.
-  const da = kujaDosha(ca).status === 'present'
-  const db = kujaDosha(cb).status === 'present'
-  const topics = kootaTopics(read, purpose === 'love' ? { nadi: k.nadiDosha, bhakoot: k.bhakootDosha, mangal: da !== db } : {})
+  // Every outcome gets a line, so a clear result is not mistaken for a missing check (J38).
+  const ma = kujaDosha(ca).status
+  const mbs = kujaDosha(cb).status
+  const oneSided = (ma === 'present' && mbs === 'absent') || (ma === 'absent' && mbs === 'present')
+  const topics = kootaTopics(read, purpose === 'love' ? { nadi: k.nadiDosha && !k.nadiAside, bhakoot: k.bhakootDosha && !k.bhakootAside, mangal: oneSided } : {})
   if (purpose === 'love') {
-    if (da && db) points.push(say(note(w.mangalBoth), pw.mangalBoth, pw.doshaTerm.mangal))
-    else if (da || db) {
-      const [has, not] = da ? [a.name, b.name] : [b.name, a.name]
-      points.push(say(hard(w.mangalOne(has, not), 8, 'temper'), pw.mangalOne(has, not), pw.doshaTerm.mangal))
+    const [first, second] = ma === 'present' ? [a.name, b.name] : [b.name, a.name]
+    const aside = [ma === 'cancelled' ? a.name : '', mbs === 'cancelled' ? b.name : ''].filter(Boolean)
+    if (oneSided) {
+      points.push(say(hard(w.mangalOne(first, second), 8, 'temper'), pw.mangalOne(first, second), pw.doshaTerm.mangal))
       if (tone === 'good') tone = 'mixed'
-    }
+    } else if (ma === 'present' && mbs === 'present') points.push(say(note(w.mangalBoth), pw.mangalBoth, pw.doshaTerm.mangal))
+    else if (ma === 'present' || mbs === 'present') points.push(say(note(w.mangalBothAside(first, second)), pw.mangalBothAside(first, second), pw.doshaTerm.mangal))
+    else if (aside.length) points.push(say(note(w.mangalAside(aside)), pw.mangalAside(aside), pw.doshaTerm.mangal))
+    else points.push(say(note(w.mangalNone), pw.mangalNone, pw.doshaTerm.mangal))
   }
   return finish({ art: 'vedic', name: w.artName.vedic, native: 'गुण मिलान', method: purpose === 'love' ? w.method.vedic : bondOf(purpose) === 'work' ? w.method.vedicWork : w.method.vedicKin, points, purpose, score, tone, headline, topics }, w)
 }

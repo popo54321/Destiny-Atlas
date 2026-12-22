@@ -1,4 +1,5 @@
 // Compatibility in Western astrology: synastry, the planets of one chart against the other.
+import { houseOf } from '../../astro/ephemeris.ts'
 import { findAspects, SIGN_ELEMENT, type Aspect, type WesternChart } from './western.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
@@ -44,6 +45,19 @@ const PAIR: Record<Purpose, Record<string, number>> = {
 }
 /** Bonds where Saturn meeting the other's planets is duty and backing rather than a weight. */
 const SATURN_HELPS = new Set<Purpose>(['business', 'coworker', 'parent'])
+/**
+ * How far helpful contacts are scaled down, and straining ones up, so that two strangers land near 50.
+ * Two charts always share more helpful contacts than hard ones (elements, meetings and trines all help),
+ * so without this 78 of 100 random couples scored "good" and only 4 "hard". Measured over 400 random
+ * pairs per bond (J38): the middle pair now scores about 50, with 1 in 4 or 5 good and as many hard.
+ */
+const GOOD_SHARE: Record<Purpose, number> = { love: 0.49, business: 0.55, coworker: 0.59, friend: 0.58, parent: 0.61, siblings: 0.64 }
+const HARD_SHARE = 1.25
+const level = (p: MatchPoint, purpose: Purpose): MatchPoint => ({ ...p, weight: Math.round(p.weight * (p.weight > 0 ? GOOD_SHARE[purpose] : HARD_SHARE)) || 0 })
+
+/** The house (1 to 12) one person's Sun falls in on the other's chart, when that chart has houses. */
+const sunHouse = (of: WesternChart, on: WesternChart): number | null => (on.cusps ? houseOf(of.planets.find((p) => p.key === 'Sun')!.lon, on.cusps) : null)
+
 const pairKey = (x: Key, y: Key) => [x, y].sort().join('-')
 const HEAVY = new Set<Key>(['Saturn', 'Pluto'])
 
@@ -116,7 +130,12 @@ export function westernMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, l
     if (ea === eb) points.push(say(on(good(w.sameElement(body, ea), 4), 'talking'), pw.sameElement[body], pw.elementTerm(body, ea)))
     else if (COMPLEMENT[ea] === eb) points.push(say(on(good(w.complement(body, ea, eb), 3), 'talking'), pw.complement[body], pw.elementTerm(body, ea, eb)))
   }
+  // House overlay, for a couple: which part of the other's life each one's Sun falls in. Background, so it does not score.
+  if (purpose === 'love') for (const [me, other] of [[a, b], [b, a]] as const) {
+    const h = sunHouse(me.western!, other.western!)
+    if (h) points.push(say(note(w.sunHouse(me.name, other.name, h)), pw.sunHouse(me.name, other.name, h), pw.sunHouseTerm(other.name, h)))
+  }
   if (!contacts.length) points.push(say(note(w.fewContacts), w.fewContacts))
   if (!a.timeKnown || !b.timeKnown) points.push(say(note(w.noTimes), pw.noTimes))
-  return finish({ art: 'western', name: w.artName.western, native: '☉ ☽', method: purpose === 'love' ? w.method.western : bondOf(purpose) === 'work' ? w.method.westernWork : w.method.westernKin, points, purpose }, w)
+  return finish({ art: 'western', name: w.artName.western, native: '☉ ☽', method: purpose === 'love' ? w.method.western : bondOf(purpose) === 'work' ? w.method.westernWork : w.method.westernKin, points: points.map((p) => level(p, purpose)), purpose }, w)
 }

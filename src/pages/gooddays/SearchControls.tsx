@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import type { Place } from '../../chart/engine/places.ts'
 import type { Place as TimesPlace } from '../../core/time/index.ts'
 import PlaceSearch from '../../chart/PlaceSearch.tsx'
@@ -34,12 +35,14 @@ interface Props {
   useChart: boolean
   setUseChart: (v: boolean) => void
   who: PersonView | null
+  /** The second person's choice, when the page has more than one saved person. */
+  second?: ReactNode
   lang: Lang
 }
 
 /** What to search for: the purpose, the dates, which days, the order, whose hours, and the person's chart. */
 export default function SearchControls(p: Props) {
-  const { purposeId, setPurposeId, from, setFrom, daysText, setDaysText, span, when, setWhen, sortBy, setSortBy, placeChoice, setPlaceChoice, town, setTown, place, placeName, daytime, setDaytime, useChart, setUseChart, who, lang } = p
+  const { purposeId, setPurposeId, from, setFrom, daysText, setDaysText, span, when, setWhen, sortBy, setSortBy, placeChoice, setPlaceChoice, town, setTown, place, placeName, daytime, setDaytime, useChart, setUseChart, who, second, lang } = p
   const w = pick(W, lang)
   return (
     <div className="controls">
@@ -118,6 +121,7 @@ export default function SearchControls(p: Props) {
         <input type="checkbox" checked={useChart} disabled={!who} onChange={(e) => setUseChart(e.target.checked)} /> {w.useMyChart}
         {who ? w.born(who.name, who.birth) : ''}
       </label>
+      {second}
     </div>
   )
 }

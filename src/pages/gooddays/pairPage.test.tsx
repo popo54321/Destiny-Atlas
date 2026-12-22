@@ -1,0 +1,105 @@
+// Good days for two people on the page (ROADMAP J38): opened from Compatibility, offered for a wedding, and the calendar file.
+import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
+vi.hoisted(() => {
+  vi.useFakeTimers({ toFake: ['Date'] })
+  vi.setSystemTime(new Date('2026-12-22T05:00:00Z'))
+})
+vi.mock('../../i18n/lang.ts', async (orig) => {
+  const real = await orig<typeof import('../../i18n/lang.ts')>()
+  return { ...real, useLang: () => [real.getLang(), real.setLang] as const }
+})
+import { renderToString } from 'react-dom/server'
+import { inLang } from '../../golden/fixtures.ts'
+import { _resetPeopleCache } from '../../people/people.ts'
+import { BANGKOK } from '../../core/time/index.ts'
+import type { PairDay } from '../../calendar/gooddays/pair.ts'
+import GoodDaysView from './GoodDaysView.tsx'
+import MatchPage from '../match/MatchPage.tsx'
+import { askGoodDays, clearGoodDaysAsk } from './handoff.ts'
+import { pairEvents } from './calendarFile.ts'
+import { toIcs } from './ics.ts'
+
+const mem = new Map<string, string>()
+beforeAll(() => {
+  globalThis.localStorage = {
+    getItem: (k: string) => mem.get(k) ?? null,
+    setItem: (k: string, v: string) => void mem.set(k, String(v)),
+    removeItem: (k: string) => void mem.delete(k),
+    clear: () => mem.clear(),
+    key: (i: number) => [...mem.keys()][i] ?? null,
+    get length() {
+      return mem.size
+    },
+  } as Storage
+})
+const place = { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }
+const who = (id: string, name: string, date: string, gender: string) => ({ id, form: { name, date, time: '09:00', timeUnknown: false, place, manualZone: '', manualLongitude: '', manualLatitude: '', gender, useTrueSolarTime: false, ziHourRule: 'next-day' }, updated: 1 })
+const save = (n: number) => {
+  mem.set('bazi.people.v1', JSON.stringify({ people: [who('p1', 'Ann', '1991-03-04', 'female'), who('p2', 'Ben', '1990-09-12', 'male')].slice(0, n), activeId: 'p1', meId: 'p1' }))
+  _resetPeopleCache()
+}
+const text = (html: string) => html.replace(/<[^>]*>/g, '').replace(/&quot;/g, '"')
+beforeEach(() => {
+  clearGoodDaysAsk()
+  save(2)
+})
+
+describe('Good days for two', () => {
+  it('opens with both people when another page asks for it', () => {
+    askGoodDays({ purpose: 'wedding', from: '2027-01-01', days: 60, with: 'p2' })
+    const en = inLang('en', () => text(renderToString(<GoodDaysView />)))
+    expect(en).toContain('for Ann and Ben')
+    expect(en).toContain('The best days for Ann and Ben')
+    expect(en).toContain('Good for both of you.')
+    expect(en).toMatch(/Best hours for both: \d\d:\d\d–\d\d:\d\d|No daytime hours are good for both/)
+    expect(en).toContain('Good for one of you only')
+    askGoodDays({ purpose: 'wedding', from: '2027-01-01', days: 60, with: 'p2' })
+    const th = inLang('th', () => text(renderToString(<GoodDaysView />)))
+    expect(th).toContain('วันที่ดีที่สุดของ Ann และ Ben')
+    expect(th).toContain('ดีกับทั้งคู่')
+  })
+
+  it('reads one person unless asked, and offers the second for a wedding', () => {
+    expect(inLang('en', () => text(renderToString(<GoodDaysView />)))).not.toContain('second person too')
+    askGoodDays({ purpose: 'wedding', from: '2027-01-01', days: 30 })
+    const html = inLang('en', () => text(renderToString(<GoodDaysView />)))
+    expect(html).toContain('Check the days for a second person too')
+    expect(html).toContain('No, only Ann')
+    expect(html).not.toContain('Good for both of you.')
+  })
+
+  it('asks for the other person’s details when only one is saved', () => {
+    save(1)
+    askGoodDays({ purpose: 'wedding', from: '2027-01-01', days: 30 })
+    expect(inLang('en', () => text(renderToString(<GoodDaysView />)))).toContain('Add the other person’s birth details')
+  })
+
+  it('writes one event for both, inside their shared hours', () => {
+    const one = (grade: string) => ({ date: { year: 2027, month: 1, day: 8 }, grade, arts: [{ art: 'bazi', score: 3, grade, reasons: ['a fine day'], warnings: [] }] })
+    const d = { iso: '2027-01-08', fit: 'both', grade: 'Good', a: one('Good'), b: one('Excellent') } as unknown as PairDay
+    const file = toIcs(pairEvents([{ d, best: { from: 540, to: 660 } }], { a: 'Ann', b: 'Ben' }, { purpose: { id: 'wedding', en: 'Wedding' }, place: BANGKOK, key: 'bazi-pair' }), 'x').replace(/\r\n /g, '')
+    expect(file).toContain('DTSTART:20270108T020000Z')
+    expect(file).toContain('DTEND:20270108T040000Z')
+    expect(file).toContain('for Ann and Ben')
+    expect(file).toContain('good time for both')
+  })
+})
+
+describe('Compatibility', () => {
+  it('shows each art in three parts and leads to a day for both', () => {
+    for (const [lang, words] of [
+      ['en', ['What goes well', 'Where you may rub', 'Make the most of it:', 'What to do:', 'Find a wedding day for both of you']],
+      ['th', ['ข้อดีของคู่นี้', 'เรื่องที่อาจขัดกัน', 'วิธีใช้ข้อดีนี้', 'หาวันแต่งงานที่ดีกับทั้งคู่']],
+    ] as const) {
+      const html = inLang(lang, () => text(renderToString(<MatchPage />)))
+      for (const w of words) expect(html).toContain(w)
+    }
+  })
+
+  it('gives the same piece of advice at most twice: once up front and once in the detail', () => {
+    const html = inLang('en', () => text(renderToString(<MatchPage />)))
+    const tips = [...html.matchAll(/What to do: ([^.]+\.)/g)].map((m) => m[1]).filter((t) => !t.startsWith('see the advice'))
+    expect(tips.length).toBeGreaterThan(2)
+    for (const t of tips) expect(tips.filter((x) => x === t).length, t).toBeLessThanOrEqual(2)
+  })
+})
