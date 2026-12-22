@@ -27,7 +27,7 @@ Update this table in every pull request that belongs to the expansion.
 |---|---|---|
 | 1 | Research team: which arts, region by region (J50) | Done, 22 December 2026 (#189). Start with `docs/world-2026/README.md` |
 | 2 | Po picks the arts and the order from the list (J51) | Done, 22 December 2026: the first group, J57 to J63 |
-| 3 | For each art: expert team, build, test, publish (J52, then J57 to J63) | Expert research under way. Building waits for the research to finish |
+| 3 | For each art: expert team, build, test, publish (J52, then the building jobs) | Research done, 22 December 2026. Building: J57 to J109 in `ROADMAP.md` |
 
 ## Already decided by Po
 
@@ -66,7 +66,17 @@ Update this table in every pull request that belongs to the expansion.
   - Where ยามอุบากอง and ยามอัฐกาล both like a time, show it, marked as our own reading. (Po asked whether choosing a region already settles this. It doesn't: the region setting is about days, and these two are about hours and belong to no region.)
   - Couples by birth-year group get words only and no score.
   - One region at a time: off, northern or Isan.
-- **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J54 is done (J47 was done the same day, #192).
+- **Smaller choices made for Po.** They were put to Po on 22 December 2026 as "unless you say otherwise". Po has not objected, but has not confirmed them one by one either, so ask again if one turns out to matter:
+  - The medieval moon book is kept, without mentioning the church (J62).
+  - The open hand (hamsa) comes out and the blue eye bead stays (J67).
+  - The quiet note on วันเก้ากอง stays for people choosing a cremation day; the Tai Lue month count waits (J57).
+  - Happy ages such as 60 and 77 go at the bottom of the ปีชงและเบญจเพส page (J105).
+  - The Balinese task days are left out at first (J61).
+  - New arts start switched off for people who already use the app (J99).
+  - The Zoroastrian days are built as a small card without a birth reading (J108). Malagasy vintana stays on hold.
+  - The Eight Stars (J109) and Sukuyō (J92) are added.
+  - Day of the Dead stays. Sham el-Nessim, Maslenitsa and Satu Suro are left out (J101).
+- **Research came first, then the jobs.** Po, the same day: "Actually keep doing the research since our previous task still running." That task is finished, and the research is split into jobs J57 to J109 in `ROADMAP.md`.
 - **What happens after the research.** Po, the same day: "Just do your research first. After everything is done here we will split all research into job as usual and then started to clear all the job." So nothing from J57 to J65 is built until the research is finished and split into jobs on the board.
 - **Birth time is being fixed in another chat.** Po, the same day: "When we hit the birth time job then you can cross check to the new version again." It was merged the same day (J56 on the board, #195). Leave birth-time code alone here. When that job comes up, compare the new version with what the research found: summer time (`docs/world-2026/core/bazi.md` has the table of countries and years, `korean.md` and `ziwei-fengshui.md` have failing examples), the Korean way of counting the hour, and Thai years before พ.ศ. 2484 for January to March births.
 

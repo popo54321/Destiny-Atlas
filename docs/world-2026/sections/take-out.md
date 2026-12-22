@@ -13,6 +13,7 @@ Po's rule of 22 December 2026, in `docs/world-expansion.md`: nothing from the Ab
 | The Muslim and Jewish customs after a bad dream | `src/sections/dreams/after.ts`, `types.ts` | Remove |
 | The glass broken at Jewish weddings | `src/sections/signs/home.ts` | Remove |
 | The number 13 | Signs | Remove the Last Supper and the line that one of 13 diners will die. The plain superstition can stay |
+| Twelve places in Dreams and Signs, Joseph's dreams and the salt thrown at the Devil among them | listed one by one in part 7 of `dreams-signs.md` | Follow that list |
 | "Church" and "angel" readings | `src/sections/dreams/data.ts`, `more/things.ts` | Check each one |
 
 History told in the About articles, such as the title of William Lilly's book *Christian Astrology*, is a fact about the art and can stay. Never rename or reuse a removed id or storage key.
