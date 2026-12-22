@@ -3,7 +3,7 @@ import { afterEach, expect, test } from 'vitest'
 import { KEYS, remove } from '../core/store/index.ts'
 import { longDate, monthYear, shortDate } from './dates.ts'
 import { setLang } from './lang.ts'
-import { eraYear, getYears, setYears, typedYear, yearIn } from './years.ts'
+import { eraYear, getYears, oldThaiYear, setYears, typedYear, yearIn } from './years.ts'
 
 afterEach(() => {
   remove(KEYS.years)
@@ -34,4 +34,10 @@ test('years before AD 1 are BC', () => {
 
 test('a typed year is understood in either count', () => {
   expect(['2537', '1994', '2343', '2200', '253', ''].map(typedYear)).toEqual([1994, 1994, 1800, 2200, null, null])
+})
+
+test('January to March of an old Thai year fall in the next Western year (J68)', () => {
+  expect([oldThaiYear(2480, 2), oldThaiYear(2432, 1), oldThaiYear(2482, 3)]).toEqual([1938, 1890, 1940])
+  // From April the usual sum holds; 2483 had no January, and 2484 began in one.
+  expect([oldThaiYear(2480, 4), oldThaiYear(2431, 2), oldThaiYear(2483, 2), oldThaiYear(2484, 1)]).toEqual([null, null, null, null])
 })

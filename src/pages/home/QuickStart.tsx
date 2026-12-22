@@ -28,6 +28,8 @@ export default function QuickStart({ onDone, children }: { onDone: () => void; c
   const w = useWords(QUICK_WORDS)
   const lens = useLens()
   const [date, setDate] = useState('')
+  // The old Thai year question (J68) has been answered for this date.
+  const [yearChecked, setYearChecked] = useState(false)
   const [day, setDay] = useState(savedDay)
   // Nobody is born after today, wherever on the map today is latest.
   const [latest] = useState(() => nowIn('Pacific/Kiritimati').iso)
@@ -45,12 +47,28 @@ export default function QuickStart({ onDone, children }: { onDone: () => void; c
           onSubmit={(e) => {
             e.preventDefault()
             if (!date) return
-            startWithDate(date)
+            startWithDate(date, yearChecked)
             onDone()
           }}
         >
           <h3>{w.title}</h3>
-          <DateField label={w.birthDate} value={date} onChange={setDate} max={latest} />
+          <DateField
+            label={w.birthDate}
+            value={date}
+            onChange={(d) => {
+              if (d.slice(0, 4) !== date.slice(0, 4)) setYearChecked(false)
+              setDate(d)
+            }}
+            max={latest}
+            onOldYear={
+              yearChecked
+                ? undefined
+                : (d) => {
+                    setDate(d)
+                    setYearChecked(true)
+                  }
+            }
+          />
           <button type="submit" className="btn" disabled={!date}>
             {w.see}
           </button>

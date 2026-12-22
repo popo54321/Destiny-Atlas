@@ -123,10 +123,10 @@ export function updatePerson(id: string, form: FormState): void {
  * Someone new who gave only their birth date (ROADMAP J76). They take the place of the empty
  * example the app opens with; anyone already filled in, or locked, is left as they are.
  */
-export function startWithDate(date: string): void {
+export function startWithDate(date: string, thaiYearChecked = false): void {
   const s = load()
   const p = activePerson(s)
-  const mine = { form: { ...DEFAULT_FORM, date, time: '', timeUnknown: true }, updated: now(), dateOnly: true }
+  const mine = { form: { ...DEFAULT_FORM, date, time: '', timeUnknown: true, ...(thaiYearChecked ? { thaiYearChecked } : {}) }, updated: now(), dateOnly: true }
   if (isUnfilled(p) && !p.locked) save({ ...s, people: s.people.map((x) => (x.id === p.id ? { ...x, ...mine } : x)) })
   else {
     const id = newId()

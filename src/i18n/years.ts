@@ -44,6 +44,17 @@ export function eraYear(year: number, lang: Lang = getLang(), years: Years = get
 }
 
 /**
+ * The Western year of a month in a พ.ศ. year from an old Thai certificate, when it is not the
+ * usual พ.ศ. less 543, else null. From 2432 the Thai year began on 1 April, so January to March
+ * came at its end: February 2480 was February 1938. The year 2483 ran only from April to December,
+ * and 2484 was the first to begin in January, so 2482 is the last with a January of its own.
+ * Checked in docs/world-2026/core/bazi.md (R10) and thai.md (part 6, 1c).
+ */
+export function oldThaiYear(be: number, month: number): number | null {
+  return be >= 2432 && be <= 2482 && month >= 1 && month <= 3 ? be - AHEAD + 1 : null
+}
+
+/**
  * A four-figure year as typed, in either count (2558 and 2015 are the same), or null while it is
  * not one yet. The app goes from 1800 to 2200, which is พ.ศ. 2343 to 2743, so the two never meet.
  */

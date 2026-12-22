@@ -74,6 +74,7 @@ export interface ThaiChart {
   tanusesh?: DayPlanet
   weekday: S.BirthWeekday
   taksa: Record<S.TaksaPlace, DayPlanet>
+  /** The lunar day, animal and จ.ศ. of the Thai birth day, which is the day before for a birth before 06:00. */
   lunar: ReturnType<typeof S.toThaiLunar>
   animal: string
   animalEn: string
@@ -240,7 +241,10 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
   }
 
   const todayD = todayYmd(today)
-  const lunar = S.toThaiLunar(local)
+  // Before 06:00 the lunar day, the year animal and จ.ศ. belong to the day before too, like the weekday.
+  const thaiDay = weekday.previousDay ? addDays(local, -1) : local
+  const lunar = S.toThaiLunar(thaiDay)
+  const yearAnimal = S.yearAnimal(thaiDay)
   const age = S.runningAge(local, todayD)
   const birthPlanet = weekday.planet
   const round = S.mahaTaksaRound(birthPlanet)
@@ -278,8 +282,8 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
     weekday,
     taksa: S.taksa(birthPlanet),
     lunar,
-    animal: S.yearAnimal(local).th,
-    animalEn: ANIMAL_EN[S.yearAnimal(local).index],
+    animal: yearAnimal.th,
+    animalEn: ANIMAL_EN[yearAnimal.index],
     be: local.year + 543,
     cs: lunar.cs,
     birth: local,

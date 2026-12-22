@@ -584,7 +584,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 ### Profile chart data
 
 Korean Saju (사주팔자) chart for Tokyo 2000, no time
-Birth: 2000-02-29 (time unknown) Asia/Tokyo, male, clock time
+Birth: 2000-02-29 (time unknown) Asia/Tokyo, male
 시주 병오(丙午): 천간 겁재, 지지 비견; 지장간 여기 병(丙) 10일 겁재, 중기 기(己) 9일 식신, 정기 정(丁) 11일 비견; 12운성 건록 (자좌 제왕); 12신살 재살 (년지) / 연살 (일지); 납음 天河水
 일주 정사(丁巳): 천간 일간, 지지 겁재; 지장간 여기 무(戊) 7일 상관, 중기 경(庚) 7일 정재, 정기 병(丙) 16일 겁재; 12운성 제왕 (자좌 제왕); 12신살 겁살 (년지) / 지살 (일지); 납음 沙中土
 월주 무인(戊寅): 천간 상관, 지지 정인; 지장간 여기 무(戊) 7일 상관, 중기 병(丙) 7일 겁재, 정기 갑(甲) 16일 정인; 12운성 사 (자좌 장생); 12신살 역마살 (년지) / 겁살 (일지); 납음 城头土
@@ -2103,7 +2103,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 ### Profile chart data
 
 Korean Saju (사주팔자) chart for Tokyo 2000, no time
-Birth: 2000-02-29 (time unknown) Asia/Tokyo, male, clock time
+Birth: 2000-02-29 (time unknown) Asia/Tokyo, male
 시주 병오(丙午): 천간 겁재, 지지 비견; 지장간 여기 병(丙) 10일 겁재, 중기 기(己) 9일 식신, 정기 정(丁) 11일 비견; 12운성 건록 (자좌 제왕); 12신살 재살 (년지) / 연살 (일지); 납음 天河水
 일주 정사(丁巳): 천간 일간, 지지 겁재; 지장간 여기 무(戊) 7일 상관, 중기 경(庚) 7일 정재, 정기 병(丙) 16일 겁재; 12운성 제왕 (자좌 제왕); 12신살 겁살 (년지) / 지살 (일지); 납음 沙中土
 월주 무인(戊寅): 천간 상관, 지지 정인; 지장간 여기 무(戊) 7일 상관, 중기 병(丙) 7일 겁재, 정기 갑(甲) 16일 정인; 12운성 사 (자좌 장생); 12신살 역마살 (년지) / 겁살 (일지); 납음 城头土

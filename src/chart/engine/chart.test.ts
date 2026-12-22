@@ -121,14 +121,15 @@ describe('luck pillars', () => {
 })
 
 describe('ten gods, hidden stems and life stages match lunar-typescript', () => {
-  // Pseudo-random sample of dates and hours, Beijing time so both engines see the same moment.
+  // Pseudo-random sample of dates and hours, Beijing time so both engines see the same moment. The
+  // library knows no summer time, so the zone is one that never had it (Asia/Shanghai did, J68).
   const samples: [number, number, number, number][] = []
   let seed = 7
   const rnd = (n: number) => ((seed = (seed * 16807) % 2147483647), seed % n)
   for (let i = 0; i < 200; i++) samples.push([1900 + rnd(200), 1 + rnd(12), 1 + rnd(28), rnd(24)])
 
   test.each(samples)('%i-%i-%i %i:00', (y, m, d, h) => {
-    const r = computeChart({ ...base, date: { year: y, month: m, day: d }, time: { hour: h, minute: 15 }, timeZone: 'Asia/Shanghai' })
+    const r = computeChart({ ...base, date: { year: y, month: m, day: d }, time: { hour: h, minute: 15 }, timeZone: 'Etc/GMT-8' })
     const ec = Solar.fromYmdHms(y, m, d, h, 15, 0).getLunar().getEightChar()
     ec.setSect(1)
     const keys = ['Year', 'Month', 'Day', 'Time'] as const

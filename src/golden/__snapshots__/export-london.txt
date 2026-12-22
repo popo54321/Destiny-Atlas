@@ -710,7 +710,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 ### Profile chart data
 
 Korean Saju (사주팔자) chart for London 1987
-Birth: 1987-11-03 22:10 Europe/London, female, true solar time (16 min)
+Birth: 1987-11-03 22:10 Europe/London, female, birth time counted the Korean way as 22:09 (-1 min from the clock)
 시주 기해(己亥): 천간 상관, 지지 편관; 지장간 여기 무(戊) 7일 식신, 중기 갑(甲) 7일 편인, 정기 임(壬) 16일 편관; 12운성 절 (자좌 태); 12신살 지살 (년지) / 망신살 (일지); 납음 平地木
 일주 병진(丙辰): 천간 일간, 지지 식신; 지장간 여기 을(乙) 9일 정인, 중기 계(癸) 3일 정관, 정기 무(戊) 18일 식신; 12운성 관대 (자좌 관대); 12신살 반안살 (년지) / 화개살 (일지); 납음 沙中土
 월주 경술(庚戌): 천간 편재, 지지 식신; 지장간 여기 신(辛) 9일 정재, 중기 정(丁) 3일 겁재, 정기 무(戊) 18일 식신; 12운성 묘 (자좌 쇠); 12신살 천살 (년지) / 월살 (일지); 납음 钗钏金
@@ -2439,7 +2439,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 ### Profile chart data
 
 Korean Saju (사주팔자) chart for London 1987
-Birth: 1987-11-03 22:10 Europe/London, female, true solar time (16 min)
+Birth: 1987-11-03 22:10 Europe/London, female, birth time counted the Korean way as 22:09 (-1 min from the clock)
 시주 기해(己亥): 천간 상관, 지지 편관; 지장간 여기 무(戊) 7일 식신, 중기 갑(甲) 7일 편인, 정기 임(壬) 16일 편관; 12운성 절 (자좌 태); 12신살 지살 (년지) / 망신살 (일지); 납음 平地木
 일주 병진(丙辰): 천간 일간, 지지 식신; 지장간 여기 을(乙) 9일 정인, 중기 계(癸) 3일 정관, 정기 무(戊) 18일 식신; 12운성 관대 (자좌 관대); 12신살 반안살 (년지) / 화개살 (일지); 납음 沙中土
 월주 경술(庚戌): 천간 편재, 지지 식신; 지장간 여기 신(辛) 9일 정재, 중기 정(丁) 3일 겁재, 정기 무(戊) 18일 식신; 12운성 묘 (자좌 쇠); 12신살 천살 (년지) / 월살 (일지); 납음 钗钏金
