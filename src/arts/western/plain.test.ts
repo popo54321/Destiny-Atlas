@@ -51,3 +51,18 @@ describe('Western reading in plain English', () => {
     expect(core).toContain('birth time')
   })
 })
+
+describe('the audit of December 2026 (J37)', () => {
+  const now = (d: string, lang: 'en' | 'th' = 'en') => {
+    const b = computeChart(inputs.po)
+    return westernReading(westernChart(b.utcMillis, { timeKnown: true, latitude: 13.75, longitude: 100.5 }), new Date(d), lang).sections.find((s) => s.id === 'now')!
+  }
+  it('says which of the big turning points is already past', () => {
+    expect(now('2026-12-15').plain!.at(-1)).toMatch(/^Your first big turning point .* is behind you\. The next comes around age 59\.$/)
+    expect(now('2015-12-15').plain!.at(-1)).toMatch(/^Big turning points .* fall around ages/)
+    expect(now('2026-12-15', 'th').plain!.at(-1)).toContain('ครั้งแรกผ่านไปแล้ว')
+  })
+  it('explains months close together as one return', () => {
+    expect(now('2026-12-15').paragraphs.join(' ')).toContain('Months close together belong to one return')
+  })
+})

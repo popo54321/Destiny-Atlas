@@ -7,6 +7,7 @@ import type { ArtModule } from '../types.ts'
 import { ninestar as articleEn } from './article.ts'
 import { ninestar as articleTh } from './article.th.ts'
 import { ninestarBase } from './base.ts'
+import { nineStarDirection } from './direction.ts'
 import { nineStarExport } from './export.ts'
 import { japaneseDay } from './goodDays.ts'
 import { ninestarLucky } from './lucky.ts'
@@ -23,6 +24,7 @@ export const ninestar: ArtModule = {
   exportSize: { perDay: 260, profile: 1600 },
   lucky: ninestarLucky,
   yearAhead: { month: nineStarYaMonth, keyDates: nineStarYaEvents },
+  dayDirection: nineStarDirection,
   topics: ninestarTopics,
   article: { en: articleEn, th: articleTh },
 }

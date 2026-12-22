@@ -4,10 +4,19 @@ import type { ChartResult } from '../chart/engine/chart.ts'
 import { gdPerson, type GdPerson } from '../calendar/gooddays/person.ts'
 import { ARTS, ORDER } from '../arts/registry.ts'
 import type { ArtId } from '../arts/ids.ts'
+import { safeOr } from '../core/text/index.ts'
 import type { ArtLuck } from './lucky.ts'
+import type { DayDirection } from './direction.ts'
 
 /** The arts that give lucky colours or numbers, out of a list (the choice of what to see, ROADMAP J22). */
 export const luckyArts = (arts: readonly ArtId[]): ArtId[] => ORDER.lucky.filter((id) => arts.includes(id))
+
+/** The arts out of a list whose own rules give a lucky direction for this day, in the order given. */
+export const dayDirections = (date: { year: number; month: number; day: number }, person: GdPerson | null, arts: readonly ArtId[]): { art: ArtId; dir: DayDirection }[] =>
+  arts.flatMap((art) => {
+    const dir = safeOr(() => ARTS[art].dayDirection?.(date, person) ?? null, null)
+    return dir ? [{ art, dir }] : []
+  })
 
 /** The person's lifelong colours and numbers, from the arts given (all of them by default). */
 export function personLuck(chart: ChartResult, arts: readonly ArtId[] = ORDER.lucky): ArtLuck[] {

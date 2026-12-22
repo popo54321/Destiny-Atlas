@@ -1,5 +1,6 @@
 // Western astrology's lucky colours: the colours of the planets that rule the Sun sign and the
-// rising sign, for the lucky colours card (src/lucky). No lucky numbers: the art has none.
+// rising sign, for the lucky colours card (src/lucky). No lucky numbers: Lilly
+// gives Jupiter the number three, but most Western astrologers use none, so the app gives none.
 import type { Tr } from '../../i18n/lang.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { sw, type ArtLuck, type LuckRow, type Swatch } from '../../lucky/lucky.ts'
@@ -9,12 +10,16 @@ const W_NAME: Record<WPlanet, Tr> = {
   Sun: { en: 'the Sun', th: 'อาทิตย์' }, Moon: { en: 'the Moon', th: 'จันทร์' }, Mercury: { en: 'Mercury', th: 'พุธ' }, Venus: { en: 'Venus', th: 'ศุกร์' },
   Mars: { en: 'Mars', th: 'อังคาร' }, Jupiter: { en: 'Jupiter', th: 'พฤหัส' }, Saturn: { en: 'Saturn', th: 'เสาร์' },
 }
-/** Traditional planetary colours (as in William Lilly, 1647, simplified). */
+/**
+ * Traditional planetary colours (as in William Lilly, 1647, simplified). Venus: "In colours she signifieth
+ * White, or milky Skie colour mixed with brown, or a little Green"
+ * (enochian.org/articles/astrology/venus-by-william-lilly). Pink for Venus is a modern habit.
+ */
 const W_COLOURS: Record<WPlanet, Swatch[]> = {
   Sun: [sw('#e0a52b', 'gold', 'ทอง'), sw('#e0822b', 'orange', 'ส้ม')],
   Moon: [sw('#f4f1ea', 'white', 'ขาว'), sw('#b8bcc4', 'silver', 'เงิน')],
   Mercury: [sw('#9a9a8e', 'dove grey', 'เทานกพิราบ'), sw('#d9b13b', 'mixed yellow', 'เหลืองหม่น')],
-  Venus: [sw('#2f8a4f', 'green', 'เขียว'), sw('#e9c8d4', 'pale pink', 'ชมพูอ่อน')],
+  Venus: [sw('#f4f1ea', 'white', 'ขาว'), sw('#bcd9ea', 'light blue', 'ฟ้าอ่อน'), sw('#2f8a4f', 'green', 'เขียว')],
   Mars: [sw('#c8312b', 'red', 'แดง')],
   Jupiter: [sw('#4a3a8a', 'royal purple', 'ม่วงเข้ม'), sw('#2f5fa0', 'blue', 'น้ำเงิน')],
   Saturn: [sw('#1d1d22', 'black', 'ดำ'), sw('#4a3f35', 'dark brown', 'น้ำตาลเข้ม')],
@@ -40,7 +45,7 @@ function westernLuck(sunSign: number, ascSign: number | null): ArtLuck {
   return {
     art: 'western',
     title: { en: 'Western planet colours', th: 'สีตามดาวแบบตะวันตก' },
-    basis: { en: 'From the traditional ruling planets and their colours. Western astrology has no fixed lucky numbers, so none are given.', th: 'มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหราศาสตร์ตะวันตกไม่มีเลขมงคลที่ตายตัว จึงไม่ได้ใส่เลขไว้' },
+    basis: { en: 'From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.', th: 'มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล ตรงนี้จึงไม่มีเลข' },
     rows,
   }
 }

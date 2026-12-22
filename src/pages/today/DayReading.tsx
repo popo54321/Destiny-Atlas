@@ -98,7 +98,7 @@ export function DayReading({ iso: day, head, wide = false }: { iso?: string; hea
   const byGroup = FAMILIES.map((g) => ({ g, arts: arts.filter((a) => familyOf(groupOfArt(a.art)).id === g.id) })).filter((x) => x.arts.length)
   const noSlots = arts.filter((a) => !a.slots?.length)
   // The calendar file stays in English, like Export, so it is built from an English run.
-  const fileArts = lang === 'en' ? arts : artsFor(iso, purposeId, place, waking, person).filter((a) => ids.includes(a.art))
+  const fileArts = lang === 'en' ? arts : artsFor(iso, purposeId, place, waking, person, 'en', ids)
   // A day already gone has no good times left to add; a day ahead keeps all of them.
   const fileFrom = live ? now.minute : iso > now.iso ? -1 : 1440
   const events = todayEvents(date, lang === 'en' ? together : combinedSlots(fileArts, 'en', hourOpts), fileFrom, fileArts, { purpose, place, name: who && person ? who.name : undefined, waking })
@@ -125,6 +125,9 @@ export function DayReading({ iso: day, head, wide = false }: { iso?: string; hea
           events={events}
           iso={iso}
           purpose={purpose}
+          ctx={ctx}
+          arts={ids}
+          own={own}
         />
       )}
       {!oneAnswer && arts.length > 1 && <EachArtAnswer arts={arts} aim={aim} live={live} lang={lang} />}

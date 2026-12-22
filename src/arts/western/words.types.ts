@@ -139,7 +139,10 @@ export interface WesternWords {
     plainProg: (sign: Sign) => string
     plainTransit: (a: AspectFacts) => string
     plainNoTransit: string
-    plainAges: (ages: number[]) => string
+    /** Ages at Saturn's returns, and how many of them are already past. */
+    plainAges: (ages: number[], past: number) => string
+    /** Three dates close together are one return that passes the same place three times. */
+    saturnPasses: string
   }
 
   /** Calendar words. */

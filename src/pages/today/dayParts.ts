@@ -48,11 +48,11 @@ export function load(): Saved {
 export const artName = (a: ArtId) => (IN_GROUP[a] ? tr(IN_GROUP[a]) : artNameIn(a))
 export const placeName = (p: Place) => (p === BANGKOK ? tr({ en: p.name, th: 'กรุงเทพฯ' }) : p.name)
 
-/** Every art's verdict on one day (ISO date) at a place. */
-export function artsFor(iso: string, purposeId: string, place: Place, waking: boolean, person: GdPerson | null, lang: Lang = 'en'): ArtDay[] {
+/** The arts' verdicts (all of them by default) on one day (ISO date) at a place. */
+export function artsFor(iso: string, purposeId: string, place: Place, waking: boolean, person: GdPerson | null, lang: Lang = 'en', arts: ArtId[] = ART_ORDER): ArtDay[] {
   const [year, month, day] = iso.split('-').map(Number)
   const purpose = PURPOSES.find((p) => p.id === purposeId) ?? PURPOSES[0]
-  return findDays(ART_ORDER, { purpose, from: { year, month, day }, days: 1, person, place, daytimeOnly: waking, lang })[0]?.arts ?? []
+  return findDays(arts, { purpose, from: { year, month, day }, days: 1, person, place, daytimeOnly: waking, lang })[0]?.arts ?? []
 }
 
 /** The weekday (0 = Sunday) of an ISO date. */

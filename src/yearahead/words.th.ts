@@ -11,6 +11,7 @@ import { NUMEROLOGY_YA_TH } from '../arts/numerology/yearAheadWords.th.ts'
 import { THAI_YA_TH } from '../arts/thai/yearAheadWords.th.ts'
 import { VEDIC_YA_TH } from '../arts/vedic/yearAheadWords.th.ts'
 import { ZIWEI_YA_TH } from '../arts/ziwei/yearAheadWords.th.ts'
+import { FLYINGSTARS_YA_TH } from '../arts/flyingstars/yearAheadWords.th.ts'
 import { SAJU_YA_TH } from '../arts/saju/yearAheadWords.th.ts'
 import { TH as WESTERN_TH } from '../arts/western/words.th.ts'
 import type { YaWords } from './words.types.ts'
@@ -32,20 +33,21 @@ export const TH: YaWords = {
   monthLabel: (y, m) => monthYear(y, m, 'th'),
   art: {
     bazi: { name: 'ดวงจีน', how: 'เทียบเดือนจีนแต่ละเดือนกับดวงกำเนิดของคุณ (เสาเดือน 月柱)' },
-    vedic: { name: 'ฮินดู', how: 'ดูว่าตอนนี้คุณอยู่ช่วงชีวิตไหนและช่วงย่อยไหน แต่ละช่วงมีดาวดวงหนึ่งคุม (วิมโศตรีทศา)' },
+    vedic: { name: 'ฮินดู', how: 'ดูว่าตอนนี้คุณอยู่ช่วงชีวิตไหนและช่วงย่อยไหน แต่ละช่วงมีดาวดวงหนึ่งคุม (วิมโศตรีทศา) และตอนนี้ดาวพฤหัสบดีกับดาวเสาร์อยู่ตรงไหนเมื่อนับจากดวงจันทร์ของคุณ (โคจร)' },
     western: { name: 'ตะวันตก', how: 'ดูดาวเดินช้าตั้งแต่ดาวพฤหัสบดีถึงดาวพลูโต เวลาเดินมาทำมุมกับจุดสำคัญในดวงกำเนิดของคุณ' },
     ninestar: { name: 'เก้าดาว', how: 'ดูว่าดาวประจำตัวของคุณไปอยู่ช่องไหนในผังของเดือน' },
     ziwei: { name: 'จื่อเวย', how: 'ดูว่าเดือนจันทรคติแต่ละเดือนเน้นด้านไหนของชีวิตคุณ แล้วนับวันดีกับวันที่ต้องระวัง (流月)' },
     numerology: { name: 'เลขศาสตร์', how: 'คิดเลขประจำแต่ละเดือนจากวันเกิดของคุณ (เลขเดือนส่วนตัว)' },
-    thai: { name: 'ไทย', how: 'ดูช่วงที่ดาวบนฟ้าตอนนี้ไปกระทบดวงกำเนิดของคุณ (ดาวจร)' },
-    saju: { name: 'เกาหลี', how: 'ดูสามปีที่ต้องระวัง ซึ่งวนมาทุกสิบสองปี (삼재)' },
+    thai: { name: 'ไทย', how: 'แบ่งแต่ละปีของชีวิตเป็นแปดช่วง ช่วงละหนึ่งดาว (อนุทักษา) แล้วดูวันที่ดาวบนฟ้าตอนนี้ไปกระทบดวงเกิดของคุณ (ดาวจร)' },
+    saju: { name: 'เกาหลี', how: 'ดูว่าแต่ละเดือนและแต่ละปีเข้ากับดวงคุณแค่ไหน (월운 세운) แล้วบอกสามปีที่ต้องระวัง ซึ่งวนมาทุกสิบสองปี (삼재)' },
+    flyingstars: { name: 'ฮวงจุ้ย', how: 'ดูดาวเก้าดวงที่ย้ายที่ในบ้านทุกเดือนและทุกปี (玄空飛星) แล้วบอกว่าส่วนไหนของบ้านควรใช้ให้มากขึ้น ส่วนไหนควรให้เงียบไว้ ใช้ได้กับบ้านทุกหลัง' },
   },
 
   bazi: BAZI_YA_TH,
   vedic: VEDIC_YA_TH,
   western: {
     title: (hits) => `เรื่องที่เด่น: ${list([...new Set(hits.map((a) => WESTERN_TH.plainPoint[a.b]))])}`,
-    text: (hits, more) => `${hits.map((a) => WESTERN_TH.now.plainTransit(a)).join(' ')}${more > 0 ? ` และยังมีเรื่องเล็กกว่านี้อีก ${more} เรื่อง` : ''}`,
+    text: (hits, more, exact) => `${hits.map((a) => WESTERN_TH.now.plainTransit(a)).join(' ')}${more > 0 ? ` และยังมีเรื่องเล็กกว่านี้อีก ${more} เรื่อง` : ''}${exact.length ? ` น่าจะรู้สึกชัดสุดราววันที่ ${list(exact.map((d) => String(d.day)))} ${MONTHS_TH[exact[0].month - 1]}` : ''}`,
     term: (hits, more) => `${list(hits.map(westernHit))}${more > 0 ? ` และมุมที่เบากว่านี้อีก ${more} มุม` : ''} (ดาวจร)`,
     noneTitle: 'เดือนที่นิ่ง',
     noneText: 'ไม่มีแรงใหญ่จากข้างนอกมากระทบ เดือนนี้จึงไปตามแรงของคุณเอง',
@@ -67,5 +69,6 @@ export const TH: YaWords = {
   ziwei: ZIWEI_YA_TH,
   numerology: NUMEROLOGY_YA_TH,
   saju: SAJU_YA_TH,
+  flyingstars: FLYINGSTARS_YA_TH,
   thai: THAI_YA_TH,
 }

@@ -57,7 +57,16 @@ export function thaiMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang
   const head = words.bornOn(pa, pb)
   // The birth-day planets as a pair (คู่มิตร, คู่ศัตรู…): temper and closeness, so talking and passion.
   if (pa === pb) points.push(say(on(good(words.sameDay(head), 5), 'talking', 'passion'), pw.sameDay(pa), pw.bornTerm(pa, pb)))
-  for (const k of S.planetPair(pa, pb)) {
+  const kinds = S.planetPair(pa, pb)
+  const helps = kinds.find((k) => PAIR_WEIGHT[k] > 0)
+  const rubs = kinds.includes('sattru')
+  // Some days are on two lists at once (Monday and Thursday share an element and are also rivals):
+  // one line says both, with the two weights added up, instead of two lines that contradict each other.
+  if (helps && rubs) {
+    const v = kinds.reduce((s, k) => s + PAIR_WEIGHT[k], 0)
+    const t = kinds.map((k) => words.pairLine(head, S.PAIR_TH[k], words.pair[k])).join(' ')
+    points.push(say(on(v > 0 ? good(t, v) : hard(t, -v, 'temper'), 'talking', 'passion'), pw.pairBoth(helps), kinds.map((k) => pw.pairTerm(k, pa, pb)).join(lang === 'th' ? ' ' : '; ')))
+  } else for (const k of kinds) {
     const w = PAIR_WEIGHT[k]
     const t = words.pairLine(head, S.PAIR_TH[k], words.pair[k])
     points.push(say(on(w > 0 ? good(t, w) : hard(t, -w, 'temper'), 'talking', 'passion'), pw.pair[k], pw.pairTerm(k, pa, pb)))

@@ -16,6 +16,13 @@ export const NAME_SOURCES: readonly Source[] = [
   TOTALS,
 ]
 
+/** The name finder: every meaning is from the dictionary, the letters and numbers from the same guides as the name check, and the rule for registering a name from the ministry's manual. */
+export const FIND_SOURCES: readonly Source[] = [
+  { title: 'พจนานุกรม ฉบับราชบัณฑิตยสถาน พ.ศ. 2554', by: 'Office of the Royal Society, Thailand', year: 2011, url: 'https://dictionary.orst.go.th/' },
+  { title: 'คู่มือทางการทะเบียน: ทะเบียนชื่อบุคคล', by: 'Department of Provincial Administration, Ministry of Interior', url: 'https://www.bora.dopa.go.th/?p=36845' },
+  ...NAME_SOURCES,
+]
+
 export const PHONE_SOURCES: readonly Source[] = [
   { title: 'เบอร์มงคล ผลรวมเบอร์โทรศัพท์แบบไหนเสริมพลังแห่งโชคลาภ', by: 'Thairath Online', year: 2021, url: 'https://www.thairath.co.th/horoscope/belief/2272055' },
   { title: 'เลขศาสตร์ไทย — คู่มือฉบับสมบูรณ์ เบอร์มงคล ชื่อมงคล', by: 'thaksa.ai', url: 'https://thaksa.ai/guide/thai-numerology' },

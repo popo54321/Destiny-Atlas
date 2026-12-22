@@ -236,6 +236,8 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
   const wealthGod: TenGod[] = ['偏财', '正财']
   const wealthAt = c.pillars.filter((p) => (p.stemGod && wealthGod.includes(p.stemGod)) || wealthGod.includes(p.branchGod)).map((p) => pk(p.key))
   const wealthEl = STEM_INFO_CONTROLS[dmInfo.element]
+  // With companions the largest group, the line above may already warn about lending; saying it once is enough.
+  const keepApart = groups.Companion >= 30 && (sorted[0] !== 'Companion' || groups.Wealth < 10 || (groups.Wealth >= 25 && weak))
   sections.push({
     id: 'money',
     title: w.money.title,
@@ -243,12 +245,12 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
     paragraphs: [
       w.money.p1({ el: wealthEl, pct: groups.Wealth, at: wealthAt }),
       groups.Wealth >= 25 && weak ? w.money.jaeda : groups.Wealth < 10 ? w.money.thin(sorted[0], wealthEl) : w.sentence(w.groupText[sorted[0]].money),
-      groups.Companion >= 30 ? w.sentence(w.groupText.Companion.money) : w.money.saving,
+      keepApart ? w.sentence(w.groupText.Companion.money) : w.money.saving,
     ],
     plainTitle: w.money.plainTitle,
     plain: [
       groups.Wealth >= 25 && weak ? w.money.plainJaeda : groups.Wealth < 10 ? w.money.plainThin(sorted[0]) : w.groupPlain[sorted[0]].money,
-      groups.Companion >= 30 ? w.groupPlain.Companion.money : w.money.plainSaving,
+      keepApart ? w.groupPlain.Companion.money : w.money.plainSaving,
     ],
   })
 

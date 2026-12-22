@@ -223,3 +223,13 @@ describe('many charts', () => {
     }
   })
 })
+
+describe('part of a panchang month', () => {
+  it('gives the same days as the whole month, wherever the part starts', () => {
+    for (const [y, m] of [[2027, 2], [2026, 12]] as const) {
+      const all = panchangMonth(y, m, BANGKOK)
+      const parts = Array.from({ length: 8 }, (_, i) => panchangMonth(y, m, BANGKOK, 1 + i * 4, 4 + i * 4)).flat()
+      expect(parts).toEqual(all)
+    }
+  })
+})

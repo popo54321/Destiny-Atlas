@@ -36,6 +36,7 @@ function numerologyDayLuck(personalDayValue: number): ArtLuck {
     art: 'numerology',
     title: { en: 'Numerology for you today', th: 'เลขศาสตร์ของคุณวันนี้' },
     lead: { en: `Today suits ${DAY_SUITS[n].suits}. It is less good for ${DAY_SUITS[n].avoid}.`, th: `วันนี้เหมาะกับ${DAY_SUITS_TH[n].suits} ไม่ค่อยเหมาะกับ${DAY_SUITS_TH[n].avoid}` },
+    suits: { yes: { en: DAY_SUITS[n].suits, th: DAY_SUITS_TH[n].suits }, no: { en: DAY_SUITS[n].avoid, th: DAY_SUITS_TH[n].avoid } },
     basis: { en: `Your personal day number today is ${n}, worked out from your birth date and today's date.`, th: `เลขวันส่วนตัวของคุณวันนี้คือ ${n} คิดจากวันเกิดของคุณกับวันที่วันนี้` },
     rows: [{ occasion: { en: 'Wear today', th: 'ควรใส่วันนี้' }, colours: [NUM_COLOUR[n]], numbers: [n], why: { en: `the colour of ${n}`, th: `สีของเลข ${n}` } }],
     note: { en: 'Number colours are a modern custom and vary between books.', th: 'สีของเลขเป็นธรรมเนียมสมัยใหม่ และแต่ละตำราให้ไว้ไม่ตรงกัน' },

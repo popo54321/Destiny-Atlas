@@ -1,17 +1,25 @@
 // Good days and Today as calendar events, for a calendar file a phone can open.
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
+import type { PairDay, Stretch } from '../../calendar/gooddays/pair.ts'
 import { ART_NAMES, type ArtDay, type Place, type TimeSlot, type YMD } from '../../calendar/gooddays/types.ts'
+import type { Lang } from '../../i18n/lang.ts'
+import { notesTh, pairNotesTh, titleTh } from './calendarFile.th.ts'
 import { bestStretch, goodStretches, hhmmWrap, type IcsEvent } from './ics.ts'
 
 export type EventShape = 'day' | 'best'
 
 interface Common {
-  purpose: { id: string; en: string }
+  purpose: { id: string; en: string; th?: string }
+  /** The language of the titles and notes (English when left out). The date and time fields are the same in both. */
+  lang?: Lang
   place: Place
   /** Whose chart the days were picked for, if anyone's. */
   name?: string
   waking: boolean
 }
+
+/** The calendar's name, which some apps show above the events. */
+export const fileName = (p: Common['purpose'], lang: Lang) => (lang === 'th' ? `วันดีสำหรับ${p.th ?? p.en}` : `Good days: ${p.en}`)
 
 const MAX_REASONS = 3
 
@@ -51,10 +59,38 @@ export function dayEvents(days: DayResult[], c: Common & { shape: EventShape; ke
       from: slot?.from,
       to: slot?.to,
       timeZone: c.place.timeZone,
-      title: `${c.purpose.en}: ${slot ? 'good time' : `${d.grade.toLowerCase()} day`}`,
-      description: notes(d, c, slot),
+      title: c.lang === 'th' ? titleTh(c.purpose, d.grade, slot && 'ช่วงเวลาดี') : `${c.purpose.en}: ${slot ? 'good time' : `${d.grade.toLowerCase()} day`}`,
+      description: c.lang === 'th' ? notesTh(d, c, slot) : notes(d, c, slot),
     }
   })
+}
+
+/**
+ * Days for two people: one event each, over the longest stretch good for both (or the whole day),
+ * with each person's arts in the notes.
+ */
+export function pairEvents(days: { d: PairDay; best?: Stretch }[], names: { a: string; b: string }, c: Omit<Common, 'name' | 'waking'> & { key: string }): IcsEvent[] {
+  return days.map(({ d, best }) => ({
+    uid: uidOf(d.a.date, c.purpose.id, c.key),
+    date: d.a.date,
+    from: best?.from,
+    to: best?.to,
+    timeZone: c.place.timeZone,
+    title: c.lang === 'th' ? titleTh(c.purpose, d.grade, best && 'เวลาที่ดีกับทั้งคู่') : `${c.purpose.en}: ${best ? 'good time for both' : `${d.grade.toLowerCase()} day`}`,
+    description: c.lang === 'th' ? pairNotesTh(d, names, c, best) : [
+      `Picked by Holy Moo for ${names.a} and ${names.b}, for: ${c.purpose.en}.`,
+      d.fit === 'both' ? 'Good for both.' : `${names.a}: ${d.a.grade}. ${names.b}: ${d.b.grade}.`,
+      best ? `${hhmmWrap(best.from)}–${hhmmWrap(best.to)} is the longest daytime stretch good for both. Times are for ${c.place.name}.` : '',
+      '',
+      `For ${names.a}`,
+      ...d.a.arts.map(artLine),
+      '',
+      `For ${names.b}`,
+      ...d.b.arts.map(artLine),
+      '',
+      'A tradition to reflect on, not a promise of how things will go.',
+    ].join('\n'),
+  }))
 }
 
 /** One event per good stretch still ahead today (the one running now counts), for the Today page. */

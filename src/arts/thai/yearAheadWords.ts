@@ -1,9 +1,14 @@
 // Thai astrology's words on the Year ahead page (yearahead/words.ts puts them under `thai`).
+import type { TaksaPlace } from 'suriyayatra'
+import type { Tone } from '../../core/tone/index.ts'
 import type { YMD } from '../../core/time/index.ts'
 import { andList as list } from '../../core/text/index.ts'
-import { BODY_EN, SIGN_EN, type Body } from './thai.ts'
-import { HOUSE_TEXT as THAI_HOUSE } from './texts.ts'
+import { PLAIN_MAHA } from './plainTexts.ts'
+import { BODY_EN, SIGN_EN, type Body, type DayPlanet } from './thai.ts'
+import { HOUSE_TEXT as THAI_HOUSE, TAKSA_TEXT } from './texts.ts'
+import { THAI_WORDS } from './words.ts'
 
+const dayPlanetName = THAI_WORDS.en.dayPlanetName
 export type ThaiPoint = Body | 'ascendant'
 
 /** One Thai trigger: a slow planet's sign change (or the Sun's) setting off birth points. */
@@ -17,9 +22,41 @@ export interface ThaiTrigger {
   to: YMD
 }
 
+/** One of the eight อนุทักษา periods of a year of life. */
+export interface ThaiPeriod {
+  planet: DayPlanet
+  /** The planet's place in the birth ทักษา. */
+  place: TaksaPlace
+  start: number
+  end: number
+}
+/** A new year of life by ทักษาจร. */
+export interface ThaiYearFacts {
+  /** The running age (อายุย่าง) that begins. */
+  age: number
+  planet: DayPlanet
+  /** The year's ศรี and กาลกิณี. */
+  sri: DayPlanet
+  bad: DayPlanet
+}
+
 export interface ThaiYaWords {
-  /** The parts of life the month's triggers touch, most often first. */
-  title: (houses: number[]) => string
+  /** What the month is about: its period's planet. */
+  title: (planet: DayPlanet) => string
+  /** Whether that goes the person's way, and what to do. */
+  period: (planet: DayPlanet, tone: Tone) => string
+  /** Another period that fills the first days of the month, until a date. */
+  before: (planet: DayPlanet, until: YMD) => string
+  /** Another period that starts in the month. */
+  after: (planet: DayPlanet, from: YMD) => string
+  periodTerm: (planet: DayPlanet, place: TaksaPlace) => string
+  yearTitle: (f: ThaiYearFacts) => string
+  yearText: (f: ThaiYearFacts) => string
+  yearTerm: (f: ThaiYearFacts) => string
+  /** A new chapter of life (ดาวเสวยอายุ). */
+  lifeTitle: (planet: DayPlanet) => string
+  lifeText: (planet: DayPlanet, end: YMD) => string
+  lifeTerm: (planet: DayPlanet) => string
   /** One trigger in everyday words: when, and which parts of life. */
   trigger: (t: ThaiTrigger) => string
   /** One trigger in the art's words: which planet, in which sign, meets which birth points. */
@@ -36,7 +73,17 @@ const thaiHouse = (h: number) => THAI_HOUSE[h - 1].en.toLowerCase()
 const days = (t: { from: YMD; to: YMD }) => (t.from.month === t.to.month ? `${t.from.day} to ${date(t.to)}` : `${date(t.from)} to ${date(t.to)}`)
 
 export const THAI_YA_EN: ThaiYaWords = {
-  title: (houses) => `Changes around ${list(houses.slice(0, 3).map(thaiHouse))}`,
+  title: (p) => `A time for ${PLAIN_MAHA[p].theme}`,
+  period: (p, tone) => `${tone === 'good' ? 'These things tend to go your way now.' : tone === 'hard' ? 'These things take more care now, so go slowly and keep it simple.' : 'It is an even spell.'} ${PLAIN_MAHA[p].tip}`,
+  before: (p, until) => `Until ${until.day} ${SHORT[until.month - 1]} it is still about ${PLAIN_MAHA[p].theme}.`,
+  after: (p, from) => `From ${from.day} ${SHORT[from.month - 1]} it turns to ${PLAIN_MAHA[p].theme}.`,
+  periodTerm: (p, place) => `${dayPlanetName(p)} period of the year (อนุทักษา), your ${place} (${TAKSA_TEXT[place].en.toLowerCase()})`,
+  yearTitle: (f) => `A new year of your life, about ${PLAIN_MAHA[f.planet].theme}`,
+  yearText: (f) => `${PLAIN_MAHA[f.planet].tip} What tends to go well this year: ${PLAIN_MAHA[f.sri].theme}. Take more care with ${PLAIN_MAHA[f.bad].theme}.`,
+  yearTerm: (f) => `The yearly wheel (ทักษาจร) for running age ${f.age}: ${dayPlanetName(f.planet)} leads (บริวาร), ${dayPlanetName(f.sri)} is ศรี, ${dayPlanetName(f.bad)} is กาลกิณี`,
+  lifeTitle: (p) => `A new chapter of your life begins: ${PLAIN_MAHA[p].theme}`,
+  lifeText: (p, end) => `It runs until ${date(end)}. ${PLAIN_MAHA[p].tip}`,
+  lifeTerm: (p) => `${dayPlanetName(p)} becomes the planet of these years (ดาวเสวยอายุ)`,
   trigger: (t) => `${cap(days(t))}: news or changes around ${list(t.houses.map(thaiHouse))}.`,
   term: (t) => {
     const point = (x: ThaiPoint) => (x === 'ascendant' ? 'rising sign' : BODY_EN[x])
@@ -46,8 +93,8 @@ export const THAI_YA_EN: ThaiYaWords = {
     ]
       .filter((g) => g.pts.length)
       .map((g) => `${g.verb} your ${list(g.pts)}`)
-    return `${BODY_EN[t.body]} in ${SIGN_EN[t.sign]} ${list(hits)}`
+    return `${BODY_EN[t.body]} in ${SIGN_EN[t.sign]} ${list(hits)} (ดาวจร)`
   },
   join: (xs) => [...new Set(xs)].join(' '),
-  joinTerms: (xs) => `${xs.join('. ')} (ดาวจร)`,
+  joinTerms: (xs) => xs.join('. '),
 }

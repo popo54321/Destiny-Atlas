@@ -2,7 +2,7 @@
 // house number link). Held in memory for the next time the page opens, then cleared.
 import type { NumberKind } from '../../shared/numbers/words.types.ts'
 
-export type PartId = 'name' | NumberKind
+export type PartId = 'name' | 'find' | NumberKind
 
 let pending: PartId | null = null
 

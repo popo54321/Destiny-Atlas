@@ -8,7 +8,7 @@ export const fmtDate = (d: YMD) => EN.date(d)
 
 const bodyOf = (p: DayPlanet): Body => DAY_PLANET_BODY[p]
 
-function dignityScore(p: ThaiPlanet): number {
+export function dignityScore(p: ThaiPlanet): number {
   return p.dignities.reduce((s, d) => s + DIGNITY_TEXT[d].strength, 0)
 }
 

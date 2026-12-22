@@ -30,3 +30,14 @@
 .sign-undo-group h3 { margin: 0.4rem 0 0; }
 .sign-undo h4 { margin: 0 0 0.2rem; }
 .sign-undo-sources { padding-left: 1.1rem; }
+/* Moles (J44): the drawing, its dots and the buttons for each place. */
+.moles { display: grid; gap: 0.8rem; min-width: 0; }
+.moles > * { margin: 0; }
+.moles .person-chip { min-height: 2.75rem; }
+.mole-pick figure { margin: 0; text-align: center; }
+.mole-drawing { width: min(100%, 15rem); height: auto; cursor: pointer; touch-action: manipulation; }
+.mole-lines { fill: none; stroke: var(--muted); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.mole-lines .mole-hair { fill: var(--moo-pink-mid); }
+.mole-dot { fill: var(--accent); }
+.mole-dot.on { fill: var(--heading); stroke: var(--card); stroke-width: 3; }
+.mole-places { display: flex; flex-wrap: wrap; gap: 0.4rem; }

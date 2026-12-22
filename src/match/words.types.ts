@@ -30,5 +30,6 @@ export interface MatchWords extends BaziMatchWords, NumerologyMatchWords, ThaiMa
   sameElement: (body: 'Sun' | 'Moon', el: string) => string
   complement: (body: 'Sun' | 'Moon', x: string, y: string) => string
   fewContacts: string
+  sunHouse: (me: string, other: string, house: number) => string
   noTimes: string
 }

@@ -1,5 +1,5 @@
 // Signs and everyday beliefs (ลางบอกเหตุ, ROADMAP J5): everyday omens and the
-// everyday don'ts, what each tradition says, and the ways people undo a bad sign.
+// everyday don'ts, what each tradition says, the ways people undo a bad sign, and moles (J44).
 // The search box (ROADMAP J31) is the main way in; the topic and the tradition are filters. The data is in
 // src/sections/signs/data.ts.
 import { useState } from 'react'
@@ -15,6 +15,7 @@ import type { Both } from '../../sections/content.types.ts'
 import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources, Topics } from '../shelf/Shelf.tsx'
 import { SHELF_WORDS } from '../shelf/words.ts'
 import { filterSigns, orderedReadings, searchSigns, signTraditions, topicCounts } from './filters.ts'
+import { Moles } from './Moles.tsx'
 import { SIGNS_WORDS } from './words.ts'
 import './signs.css'
 
@@ -185,7 +186,7 @@ export default function SignsPage() {
   const t = useText()
   const sw = useWords(SHELF_WORDS)
   const [query, setQuery] = useState('')
-  const [shelf, setShelf] = useState<'signs' | 'undoWays'>('signs')
+  const [shelf, setShelf] = useState<'signs' | 'undoWays' | 'moles'>('signs')
   const [topic, setTopic] = useState<SignTopic | null>(null)
   // Starts on the culture chosen in the header (ROADMAP J16).
   const [tradition, setTradition] = useCultureFilter(signTraditions(SIGNS))
@@ -216,13 +217,15 @@ export default function SignsPage() {
         <p>{w.intro}</p>
       </ShelfIntro>
       <div className="shelf-switch" role="group" aria-label={w.title}>
-        {(['signs', 'undoWays'] as const).map((s) => (
+        {(['signs', 'undoWays', 'moles'] as const).map((s) => (
           <button key={s} className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
             {w[s]}
           </button>
         ))}
       </div>
-      {shelf === 'undoWays' ? (
+      {shelf === 'moles' ? (
+        <Moles />
+      ) : shelf === 'undoWays' ? (
         <>
           <ShelfAdjust shown={UNDO_WAYS.filter((u) => inFilter(tradition, u.tradition)).length} total={UNDO_WAYS.length} on={tradition ? [filterLabel(tradition, w.traditions, lang)!] : []} onClear={() => setTradition(null)}>
             <div className="shelf-filters">{picker}</div>
@@ -251,6 +254,13 @@ export default function SignsPage() {
                 {TOPIC_ICON[topic]} {w.topic[topic]}
               </strong>{' '}
               <span className="muted">{w.topicNote[topic]}</span>
+            </p>
+          )}
+          {/mole|ไฝ|ขี้แมลงวัน/i.test(query) && (
+            <p>
+              <button type="button" className="btn secondary" onClick={() => setShelf('moles')}>
+                {w.mole.toMoles}
+              </button>
             </p>
           )}
           {meant && <ShelfNote>{sw.didYouMean(meant.join(' '))}</ShelfNote>}

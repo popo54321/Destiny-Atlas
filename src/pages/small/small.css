@@ -1,0 +1,20 @@
+/* The small arts on the Readings and Year ahead pages (J44, J45). */
+.small-art { display: grid; gap: 0.6rem; min-width: 0; }
+.small-art > * { margin: 0; min-width: 0; }
+.small-art h4 { margin: 0.4rem 0 0; }
+.small-head { font-family: var(--display); font-size: 1.4rem; font-weight: 500; color: var(--heading); }
+.small-art ul.seven-lines, .small-art ol.seven-lines { display: grid; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.seven-line { padding: 0.5rem 0.8rem; border-left: 4px solid var(--moo-gold); border-radius: 8px; background: var(--card); }
+.seven-line.good { border-left-color: var(--moo-green); }
+.seven-line.care { border-left-color: var(--accent); }
+.seven-line p { margin: 0.2rem 0 0; }
+.seven-grid { display: grid; gap: 0.6rem; }
+.seven-grid h5 { margin: 0 0 0.2rem; font-size: 0.95rem; }
+.seven-grid ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(4rem, 1fr)); gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
+.seven-grid li { display: grid; justify-items: center; padding: 0.3rem 0.1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card); }
+.seven-grid li span { font-size: 0.8rem; color: var(--muted); }
+.year-pick { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.year-pick .btn { min-height: 44px; }
+.old-verse { margin: 0; padding: 0.5rem 0.8rem; border-left: 4px solid var(--border); }
+.old-verse p { margin: 0; font-size: 1.15rem; }
+.verse-says { font-family: var(--display); font-size: 1.25rem; color: var(--heading); }

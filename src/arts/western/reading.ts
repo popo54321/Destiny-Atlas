@@ -5,7 +5,7 @@ import { moonSigns, progressed, returns, transits, type ElementW, type Modality,
 import { WESTERN_WORDS, type AspectFacts, type Key, type WesternWords } from './words.ts'
 
 const SIGN_ORDER = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces'] as const
-const signOf = (lon: number) => SIGN_ORDER[Math.floor((((lon % 360) + 360) % 360) / 30)]
+export const signOf = (lon: number) => SIGN_ORDER[Math.floor((((lon % 360) + 360) % 360) / 30)]
 const opposite = (s: string) => SIGN_ORDER[(SIGN_ORDER.indexOf(s as (typeof SIGN_ORDER)[number]) + 6) % 12]
 const MINOR: Point[] = ['Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto']
 
@@ -114,14 +114,14 @@ export function westernReading(c: WesternChart, today = new Date(), lang: Lang =
   const tr = transits(c, today)
   const sat = returns(c, 'Saturn', c.utc.getUTCFullYear() + 25, c.utc.getUTCFullYear() + 62)
   const timing: string[] = [w.now.prog({ sun: prog.sun.sign, moon: prog.moon.sign, age: Math.floor(prog.age) })]
-  if (sat.length) timing.push(w.now.saturnReturn(sat))
+  if (sat.length) timing.push(sat.some((d, i) => i > 0 && d.getTime() - sat[i - 1].getTime() < 2 * 365 * 86400000) ? `${w.now.saturnReturn(sat)} ${w.now.saturnPasses}` : w.now.saturnReturn(sat))
   sections.push({
     id: 'now',
     title: w.now.title,
     native: w.now.native,
     paragraphs: timing,
     plainTitle: w.now.plainTitle,
-    plain: nowPlain(c, prog.moon.sign, tr, sat, w),
+    plain: nowPlain(c, prog.moon.sign, tr, sat, today, w),
     bullets: tr.length ? tr.map((a) => w.now.bullet(a)) : [w.now.noTransit],
   })
 
@@ -160,17 +160,20 @@ function aspectsPlain(strong: (AspectFacts & { nature: string })[], w: WesternWo
   return out
 }
 
-function nowPlain(c: WesternChart, progMoon: Sign, tr: AspectFacts[], sat: Date[], w: WesternWords): string[] {
+function nowPlain(c: WesternChart, progMoon: Sign, tr: AspectFacts[], sat: Date[], today: Date, w: WesternWords): string[] {
   const out = [w.now.plainProg(progMoon)]
   if (tr.length) out.push(tr.slice(0, 2).map((a) => w.now.plainTransit(a)).join(' '))
   else out.push(w.now.plainNoTransit)
   const born = c.utc.getUTCFullYear()
   const ages: number[] = []
+  // A return is past once its last pass is.
+  const last: Date[] = []
   for (const d of sat) {
     const age = d.getUTCFullYear() - born
     if (!ages.some((x) => Math.abs(x - age) <= 2)) ages.push(age)
+    last[ages.length - 1] = d
   }
-  if (ages.length) out.push(w.now.plainAges(ages))
+  if (ages.length) out.push(w.now.plainAges(ages, last.filter((d) => d < today).length))
   return out
 }
 

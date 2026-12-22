@@ -7,10 +7,12 @@ import type { ArtModule } from '../types.ts'
 import { flyingstars as articleEn } from './article.ts'
 import { flyingstars as articleTh } from './article.th.ts'
 import { flyingstarsBase } from './base.ts'
+import { fengShuiDirection } from './direction.ts'
 import { flyingStarsExport } from './export.ts'
 import { flyingStarsDay } from './goodDays.ts'
 import { fengShuiMatch } from './match.ts'
 import { flyingstarsTopics } from './topics.ts'
+import { yearEvents, yearMonth } from './yearAhead.ts'
 
 export const flyingstars: ArtModule = {
   ...flyingstarsBase,
@@ -19,6 +21,8 @@ export const flyingstars: ArtModule = {
   match: { read: (a, b, purpose, { lang }) => fengShuiMatch(a, b, purpose, lang), skip: 'unread' },
   export: flyingStarsExport,
   exportSize: { perDay: 150, profile: 500 },
+  dayDirection: fengShuiDirection,
+  yearAhead: { month: yearMonth, keyDates: yearEvents },
   topics: flyingstarsTopics,
   article: { en: articleEn, th: articleTh },
 }

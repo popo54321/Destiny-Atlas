@@ -2294,6 +2294,16 @@ colours:
         }
       }
     ],
+    "suits": {
+      "no": {
+        "en": "confrontation and rushing decisions",
+        "th": "การปะทะและการรีบตัดสินใจ"
+      },
+      "yes": {
+        "en": "teamwork, negotiation, listening, detail work, quiet talks with a partner",
+        "th": "ทำงานเป็นทีม เจรจา รับฟัง งานละเอียด และคุยเงียบ ๆ กับคู่"
+      }
+    },
     "title": {
       "en": "Numerology for you today",
       "th": "เลขศาสตร์ของคุณวันนี้"
@@ -4683,6 +4693,16 @@ colours:
         }
       }
     ],
+    "suits": {
+      "no": {
+        "en": "confrontation and rushing decisions",
+        "th": "การปะทะและการรีบตัดสินใจ"
+      },
+      "yes": {
+        "en": "teamwork, negotiation, listening, detail work, quiet talks with a partner",
+        "th": "ทำงานเป็นทีม เจรจา รับฟัง งานละเอียด และคุยเงียบ ๆ กับคู่"
+      }
+    },
     "title": {
       "en": "Numerology for you today",
       "th": "เลขศาสตร์ของคุณวันนี้"
@@ -6994,6 +7014,16 @@ colours:
         }
       }
     ],
+    "suits": {
+      "no": {
+        "en": "confrontation and rushing decisions",
+        "th": "การปะทะและการรีบตัดสินใจ"
+      },
+      "yes": {
+        "en": "teamwork, negotiation, listening, detail work, quiet talks with a partner",
+        "th": "ทำงานเป็นทีม เจรจา รับฟัง งานละเอียด และคุยเงียบ ๆ กับคู่"
+      }
+    },
     "title": {
       "en": "Numerology for you today",
       "th": "เลขศาสตร์ของคุณวันนี้"
@@ -9408,6 +9438,16 @@ colours:
         }
       }
     ],
+    "suits": {
+      "no": {
+        "en": "confrontation and rushing decisions",
+        "th": "การปะทะและการรีบตัดสินใจ"
+      },
+      "yes": {
+        "en": "teamwork, negotiation, listening, detail work, quiet talks with a partner",
+        "th": "ทำงานเป็นทีม เจรจา รับฟัง งานละเอียด และคุยเงียบ ๆ กับคู่"
+      }
+    },
     "title": {
       "en": "Numerology for you today",
       "th": "เลขศาสตร์ของคุณวันนี้"
@@ -11718,6 +11758,16 @@ colours:
         }
       }
     ],
+    "suits": {
+      "no": {
+        "en": "interfering in other people’s business",
+        "th": "ยุ่งเรื่องของคนอื่น"
+      },
+      "yes": {
+        "en": "home, family, caring, beauty, fixing relationships, hosting",
+        "th": "เรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง"
+      }
+    },
     "title": {
       "en": "Numerology for you today",
       "th": "เลขศาสตร์ของคุณวันนี้"
@@ -14224,6 +14274,16 @@ colours:
         }
       }
     ],
+    "suits": {
+      "no": {
+        "en": "interfering in other people’s business",
+        "th": "ยุ่งเรื่องของคนอื่น"
+      },
+      "yes": {
+        "en": "home, family, caring, beauty, fixing relationships, hosting",
+        "th": "เรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง"
+      }
+    },
     "title": {
       "en": "Numerology for you today",
       "th": "เลขศาสตร์ของคุณวันนี้"
@@ -16347,6 +16407,16 @@ colours:
         }
       }
     ],
+    "suits": {
+      "no": {
+        "en": "signing long-term commitments on impulse",
+        "th": "เซ็นสัญญาระยะยาวตามอารมณ์"
+      },
+      "yes": {
+        "en": "travel, change, marketing, meeting new people, trying something new",
+        "th": "เดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่"
+      }
+    },
     "title": {
       "en": "Numerology for you today",
       "th": "เลขศาสตร์ของคุณวันนี้"
@@ -18599,6 +18669,16 @@ colours:
         }
       }
     ],
+    "suits": {
+      "no": {
+        "en": "signing long-term commitments on impulse",
+        "th": "เซ็นสัญญาระยะยาวตามอารมณ์"
+      },
+      "yes": {
+        "en": "travel, change, marketing, meeting new people, trying something new",
+        "th": "เดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่"
+      }
+    },
     "title": {
       "en": "Numerology for you today",
       "th": "เลขศาสตร์ของคุณวันนี้"

@@ -79,3 +79,17 @@
 .adjust-sheet .controls label.check { display: flex; align-items: center; gap: 0.6rem; }
 .gd-every > .fold-body > .good-list { margin-top: 0.6rem; }
 .gd-pick { min-width: 2.75rem; min-height: 2.75rem; justify-content: center; }
+
+/* Good days for two people (ROADMAP J38). */
+.gd-pair-sub { margin: 1rem 0 0.5rem; font-size: 1rem; }
+.gd-pair-side { overflow-wrap: anywhere; }
+.gd-pair-lines { display: grid; gap: 0.2rem; }
+.gd-pair-more { min-height: 2.75rem; }
+.gd-with { display: grid; gap: 0.3rem; margin: 0.6rem 0; }
+.gd-with select { min-height: 2.75rem; max-width: 100%; }
+.gd-customs { margin: 0.6rem 0; }
+.gd-customs > summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; }
+.gd-customs ul { margin: 0.2rem 0 0.4rem; padding-left: 1.2rem; }
+.gd-customs > summary::before { content: '▸'; margin-right: 0.4rem; color: var(--accent); }
+.gd-customs[open] > summary::before { content: '▾'; }
+.gd-pair-progress { width: 100%; height: 0.75rem; accent-color: var(--accent); }

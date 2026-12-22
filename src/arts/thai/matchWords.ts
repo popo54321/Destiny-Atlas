@@ -25,6 +25,8 @@ export interface ThaiMatchPlainWords {
   sameDay: (p: S.DayPlanet) => string
   bornTerm: (pa: S.DayPlanet, pb: S.DayPlanet) => string
   pair: Record<PairKind, string>
+  /** A pair that helps and rubs at once. */
+  pairBoth: (helps: PairKind) => string
   pairTerm: (k: PairKind, pa: S.DayPlanet, pb: S.DayPlanet) => string
   taksa: Record<TaksaPlace, (me: string, other: string) => string>
   taksaTerm: (me: string, other: string, place: TaksaPlace) => string
@@ -43,7 +45,7 @@ export const THAI_MATCH_EN: ThaiMatchWords = {
     มูละ: { en: 'roots and property', text: 'helps build a home base and savings' },
     อุตสาหะ: { en: 'effort and work', text: 'makes for hard work together' },
     มนตรี: { en: 'patrons and protection', text: 'protects, advises and backs up' },
-    กาลกิณี: { en: 'misfortune', text: 'brings setbacks and quarrels, the worst place for a partner' },
+    กาลกิณี: { en: 'misfortune', text: 'can bring setbacks and quarrels, the hardest place for a pair' },
   },
   pair: { mit: 'friends', sompon: 'a well-matched pair', thatu: 'the same element', sattru: 'enemies' },
   bornOn: (pa, pb) => `Born on ${DAY_PLANET_EN[pa]} (${DAY_PLANET_TH[pa]}) and ${DAY_PLANET_EN[pb]} (${DAY_PLANET_TH[pb]})`,
@@ -75,6 +77,8 @@ export const THAI_MATCH_PLAIN_EN: ThaiMatchPlainWords = {
     thatu: 'Your birth days share an element, so you work together easily.',
     sattru: 'Your birth days make an enemy pair: you can rub each other up the wrong way.',
   },
+  pairBoth: (k) =>
+    `${{ mit: 'Your birth days help each other', sompon: 'Your birth days make each other stronger', thatu: 'Your birth days share an element, so you work together easily', sattru: '' }[k]}, but the same two days can also rub each other up the wrong way. You get on, with small irritations now and then.`,
   pairTerm: (k, pa, pb) => `${S.PAIR_TH[k]}: ${WEEKDAY[pa]} ${DAY_PLANET_TH[pa]}, ${WEEKDAY[pb]} ${DAY_PLANET_TH[pb]}`,
   taksa: {
     บริวาร: (me, o) => `${o} is part of ${me}'s inner circle.`,
@@ -84,7 +88,7 @@ export const THAI_MATCH_PLAIN_EN: ThaiMatchPlainWords = {
     มูละ: (me, o) => `${o} helps ${me} build a home and savings.`,
     อุตสาหะ: (me, o) => `${o} and ${me} work hard together.`,
     มนตรี: (me, o) => `${o} protects, advises and backs ${me}.`,
-    กาลกิณี: (me, o) => `${o} can bring ${me} setbacks and quarrels. By the Thai birth-day rules this is the worst spot.`,
+    กาลกิณี: (me, o) => `${o} can bring ${me} setbacks and quarrels. The Thai birth-day rules call this the hardest spot, so talk things over early.`,
   },
   taksaTerm: (me, o, place) => `ทักษา: ${o}'s birth day is ${me}'s ${place}`,
   signWhere: { rising: 'In how you come across', moon: 'In your feelings' },

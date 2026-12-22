@@ -2,9 +2,9 @@
 // cycle, with the dates in the window when something bigger turns over. Answer first (ROADMAP J18):
 // the year in one card, then twelve months closed to a line each, to tap open; the choices sit
 // behind "Adjust".
-import { useLens } from '../../shared/lens/lens.ts'
+import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
-import { useMemo, useState } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
 import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
 import './yearahead.css'
@@ -30,6 +30,12 @@ import { monthRows, overallSentence } from '../../shared/agree/rows.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import PrintYear from './PrintYear.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
+import { Fold } from '../../shared/answer/Fold.tsx'
+import { SMALL_WORDS } from '../small/words.ts'
+import type { YMD } from '../../core/time/date.ts'
+
+/** Korea's New Year fortune book, with its 144 verses, fetched when it is opened. */
+const KoreanYearBook = lazy(() => import('../small/KoreanYearBook.tsx'))
 
 const toneWord = (t: Tone) => tr(YEAR_TONE_WORD[t])
 
@@ -208,9 +214,9 @@ function Silent({ arts, timeKnown, lang }: { arts: ArtId[]; timeKnown: boolean; 
       <ul>
         {arts.map((a) => (
           <li key={a}>
-            {needsTime(a) ? p.why.needsTime(name(a)) : a === 'flyingstars' ? p.why.fengshui : a === 'saju' ? p.why.saju : p.why.other(name(a))}{' '}
-            <a className="ya-link-in" href={needsTime(a) ? '#people' : a === 'flyingstars' ? '#house' : '#read'}>
-              {needsTime(a) ? p.enterBirthDetails : a === 'flyingstars' ? p.toLuckyHome : p.toReading}
+            {needsTime(a) ? p.why.needsTime(name(a)) : p.why.other(name(a))}{' '}
+            <a className="ya-link-in" href={needsTime(a) ? '#people' : '#read'}>
+              {needsTime(a) ? p.enterBirthDetails : p.toReading}
             </a>
           </li>
         ))}
@@ -225,7 +231,7 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
   const p = pick(W, lang)
   const [todayKey] = useState(todayInBangkok)
   const lens = useLens()
-  /** Some month has a mark. Thai astrology and numerology name each month's theme without rating it. */
+  /** Some month has a mark. Numerology and feng shui say what each month is about without rating it. */
   const rated = ya.months.some((m) => m.tone !== 'neutral')
   const next = ya.events.find((e) => Date.UTC(e.date.year, e.date.month - 1, e.date.day) >= todayKey)
   return (
@@ -330,6 +336,21 @@ function ClashYearLink({ go }: { go?: (tab: string) => void }) {
   )
 }
 
+/** 토정비결 (ROADMAP J45), with Korea in the choice of what to see, and already open when Korea is all of it. */
+function KoreanBookFold({ birth }: { birth: YMD }) {
+  const cultures = lensCultures(useLens().lens)
+  const w = pick(SMALL_WORDS).book
+  if (!cultures.includes('korean')) return null
+  const alone = cultures.length === 1
+  return (
+    <Fold key={String(alone)} title={w.title} note={w.note} className="ya-korean" startOpen={alone}>
+      <Suspense fallback={null}>
+        <KoreanYearBook birth={birth} />
+      </Suspense>
+    </Fold>
+  )
+}
+
 export default function YearAheadPage({ go }: Partial<TabProps>) {
   usePageArt(null)
   const who = usePerson()
@@ -353,7 +374,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   const allArts = everyArt.filter(lens.has)
   const outKey = [...hidden, ...everyArt.filter((a) => !lens.has(a))].join(',')
   const ya = useMemo(() => (full ? filterYear(full, outKey ? (outKey.split(',') as ArtId[]) : []) : null), [full, outKey])
-  /** Chosen arts with no months to show, and why (ROADMAP J22; J36 gives them months). */
+  /** Chosen arts with no months to show, and why (ROADMAP J22): with J36 every art has months, so this is a missing birth time. */
   const silent = lens.arts.filter((a) => !hidden.includes(a) && !full?.months.some((m) => m.arts.some((x) => x.art === a)))
   const hasMonths = !!ya?.months.some((m) => m.arts.length)
   const shownArts = allArts.filter((a) => !hidden.includes(a))
@@ -435,6 +456,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
       {shownCount > 0 && <YearCard ya={ya} one={one} arts={shownArts} lang={lang} onPrint={() => setPrinting(true)} />}
+      <KoreanBookFold birth={who.chart.input.date} />
       <ClashYearLink go={go} />
 
       {silent.length > 0 && !hasMonths && <Silent arts={silent} timeKnown={person.timeKnown} lang={lang} />}
@@ -481,7 +503,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
           ))}
           {lens.has('flyingstars') && (
             <li>
-              <b>{pick(W).fengShui}</b> {pick(W).isLeftOutIts}
+              <b>{pick(W).fengShui}</b> {pick(W).fengShuiParts}
             </li>
           )}
           {lens.has('ziwei') && !person.timeKnown && (
@@ -489,7 +511,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
               <b>{pick(W).ziWei}</b> {pick(W).isLeftOutBecause}
             </li>
           )}
-          {(lens.has('numerology') || lens.has('thai')) && <li>{pick(W).numerologyAndThaiSay}</li>}
+          {(lens.has('numerology') || lens.has('flyingstars')) && <li>{pick(W).notRatedArts}</li>}
         </ul>
       </details>
     </div>

@@ -102,6 +102,8 @@ The month branch 辰 is Earth, so the Day Master is 相 in its season (supported
 
 Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against.
 
+The old climate table 窮通寶鑑, which looks at heat and cold, names 壬 (Water) and 甲 (Wood), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+
 Useful elements: Wood 木 and Water 水. Elements to go easy on: Earth 土, Metal 金 and Fire 火.
 
 Element mix: Wood 18.89%, Fire 11.11%, Earth 38.89%, Metal 17.78%, Water 13.33%. Earth dominates.
@@ -1450,7 +1452,7 @@ North Node in Scorpio (6th house): your growth lies in becoming more intense, de
 
 Progressed Sun in Taurus and progressed Moon in Leo at age 32. The progressed Moon changes sign about every two and a half years; in Leo your emotional focus is on being warm, proud and creative.
 
-Saturn returns to its birth place around 2024-02, 2053-03, 2053-10 and 2053-12. Each one is a turning point, when life asks you to grow up and take on more responsibility.
+Saturn returns to its birth place around 2024-02, 2053-03, 2053-10 and 2053-12. Each one is a turning point, when life asks you to grow up and take on more responsibility. Months close together belong to one return: Saturn passes the place, turns back over it, then passes it again.
 
 - Jupiter □ your Pluto (square, fading): Jupiter, growth, luck and belief, puts pressure on power and transformation.
 - Saturn ⚹ your Moon (sextile, building): Saturn, discipline, limits and maturity, opens chances for your emotions and needs.
@@ -1835,6 +1837,8 @@ Supporting points (Companion and Resource) are 56.67% of the chart.
 The month branch 辰 is Earth, so the Day Master is 相 in its season (supported).
 
 Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against.
+
+The old climate table 窮通寶鑑, which looks at heat and cold, names 壬 (Water) and 甲 (Wood), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
 
 Useful elements: Wood 木 and Water 水. Elements to go easy on: Earth 土, Metal 金 and Fire 火.
 
@@ -3184,7 +3188,7 @@ North Node in Scorpio (6th house): your growth lies in becoming more intense, de
 
 Progressed Sun in Taurus and progressed Moon in Leo at age 32. The progressed Moon changes sign about every two and a half years; in Leo your emotional focus is on being warm, proud and creative.
 
-Saturn returns to its birth place around 2024-02, 2053-03, 2053-10 and 2053-12. Each one is a turning point, when life asks you to grow up and take on more responsibility.
+Saturn returns to its birth place around 2024-02, 2053-03, 2053-10 and 2053-12. Each one is a turning point, when life asks you to grow up and take on more responsibility. Months close together belong to one return: Saturn passes the place, turns back over it, then passes it again.
 
 - Jupiter □ your Pluto (square, fading): Jupiter, growth, luck and belief, puts pressure on power and transformation.
 - Saturn ⚹ your Moon (sextile, building): Saturn, discipline, limits and maturity, opens chances for your emotions and needs.

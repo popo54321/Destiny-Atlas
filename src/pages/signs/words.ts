@@ -9,6 +9,7 @@ const EN: SignsWords = {
   cowAlt: 'The cow with a little house lizard on its hoof',
   signs: 'Signs',
   undoWays: 'Ways to undo bad luck',
+  moles: 'Moles',
   search: 'What happened?',
   searchHint: 'For example: right eye twitching',
   topicsTitle: 'What kind of sign?',
@@ -30,6 +31,24 @@ const EN: SignsWords = {
   beliefNote: 'This is what people believe and say. A sign cannot foretell anything.',
   undoIntro: 'Each tradition has its own ways to brush off a bad sign or a run of bad luck. People do them to feel at ease again; none of them is needed, and none can promise anything.',
   howItIsDone: 'How it is done',
+  mole: {
+    intro: 'Where is the mole? Tap the drawing or choose the place below, and see what Thai and Chinese belief say about it.',
+    toMoles: 'Look up a mole',
+    tap: 'Tap the spot nearest your mole',
+    face: 'Face',
+    body: 'Body',
+    drawing: (part) => `Drawing of the ${part.toLowerCase()}, to tap where the mole is`,
+    head: (place) => `A mole here: ${place.toLowerCase()}`,
+    pick: 'Choose the place',
+    thai: 'Thai belief',
+    chinese: 'Old Chinese book',
+    tone: { good: 'Good sign', care: 'Take a little care', mixed: 'It depends' },
+    harsh: 'The old Chinese book’s words for this place don’t suit people today, so they are left out. There is nothing to worry about.',
+    silent: 'We found nothing on this place in the texts we read.',
+    oldText: 'The old line',
+    doctorTitle: 'When to see a doctor',
+    apart: 'Thai lists learned a lot from Chinese face reading, but the two don’t always agree, so they are kept apart.',
+  },
 }
 
 export const SIGNS_WORDS = { en: EN, th: TH }

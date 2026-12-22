@@ -7,196 +7,6 @@
       "arts": [
         {
           "art": "bazi",
-          "term": "Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: help from mentors, learning and rest, and it takes extra effort. Later: fresh ideas and breaking out of old routines, and it goes your way. Take care with family.",
-          "title": "Support first, then new ideas",
-          "tone": "mixed",
-          "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
-          }
-        },
-        {
-          "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
-          "title": "Stepping up and being seen, with a turn of learning and connecting",
-          "tone": "mixed",
-          "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
-          }
-        },
-        {
-          "art": "western",
-          "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
-          "title": "A quiet month",
-          "tone": "neutral",
-          "topics": {}
-        },
-        {
-          "art": "ninestar",
-          "term": "Your star sits in the south-west square of the month’s board",
-          "text": "Results come slowly, so lay foundations and work steadily. It is good for health routines and family.",
-          "title": "A time for groundwork",
-          "tone": "mixed",
-          "topics": {
-            "health": 1,
-            "home": 1,
-            "money": -1,
-            "work": 1
-          }
-        },
-        {
-          "art": "numerology",
-          "term": "Personal Month 1",
-          "text": "",
-          "title": "A month to start something; act on your own initiative",
-          "tone": "neutral"
-        }
-      ],
-      "good": 0,
-      "hard": 0,
-      "label": "April 2027",
-      "month": 4,
-      "together": {
-        "overall": {
-          "avoid": [
-            "money"
-          ],
-          "good": [
-            "work",
-            "health",
-            "home"
-          ],
-          "mixed": [
-            "love",
-            "travel",
-            "study"
-          ],
-          "none": [],
-          "result": "veryGood 0.5, 1/3 agree [chinese 0, japanese 0.5, thaiIndian 0]",
-          "split": []
-        },
-        "topics": {
-          "health": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "home": "veryGood 1, 1/2 agree [chinese 0, japanese 1]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]"
-        }
-      },
-      "tone": "good",
-      "year": 2027
-    },
-    {
-      "arts": [
-        {
-          "art": "bazi",
-          "term": "Month pillar 丙午 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: bold moves and rivalry. Later: friends, partners and some healthy competition. Both take extra effort. Take care with future plans.",
-          "title": "Rivals first, then friends",
-          "tone": "hard",
-          "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -2,
-            "study": -1,
-            "travel": -1,
-            "work": -1
-          }
-        },
-        {
-          "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
-          "title": "Stepping up and being seen, with a turn of learning and connecting",
-          "tone": "mixed",
-          "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
-          }
-        },
-        {
-          "art": "western",
-          "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
-          "title": "A quiet month",
-          "tone": "neutral",
-          "topics": {}
-        },
-        {
-          "art": "ninestar",
-          "term": "Your star sits in the south-east square of the month’s board",
-          "text": "Deals, travel and partnerships are favoured, and your good name spreads. Say yes to the right invitations.",
-          "title": "A time of growth and connection",
-          "tone": "good",
-          "topics": {
-            "love": 2,
-            "money": 1,
-            "travel": 2,
-            "work": 1
-          }
-        },
-        {
-          "art": "numerology",
-          "term": "Personal Month 3",
-          "text": "",
-          "title": "A month to communicate, create and enjoy company",
-          "tone": "neutral"
-        }
-      ],
-      "good": 1,
-      "hard": 1,
-      "label": "June 2027",
-      "month": 6,
-      "together": {
-        "overall": {
-          "avoid": [
-            "money",
-            "health",
-            "study",
-            "home"
-          ],
-          "good": [
-            "love",
-            "travel"
-          ],
-          "mixed": [],
-          "none": [],
-          "result": "good 0.18, 1/3 agree [chinese -1.14, japanese 1.5, thaiIndian 0]",
-          "split": [
-            "work"
-          ]
-        },
-        "topics": {
-          "health": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
-          "home": "avoid -1, 1/1 agree [chinese -1]",
-          "love": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
-          "money": "avoid -0.5, 1/2 agree [chinese -2, japanese 1]",
-          "study": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
-          "travel": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
-          "work": "split 0, 1/3 agree [chinese -1, japanese 1, thaiIndian 0]"
-        }
-      },
-      "tone": "good",
-      "year": 2027
-    },
-    {
-      "arts": [
-        {
-          "art": "bazi",
           "term": "Month pillar 己酉 (月柱). The Chinese month starts about the 6th.",
           "text": "Early in the month: creativity, enjoyment and better health. Later: opportunities, side income and a busy social life. Both go your way. Help comes through home life and family.",
           "title": "Talent first, then opportunity",
@@ -213,8 +23,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 5th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
           "tone": "mixed",
           "topics": {
@@ -226,7 +36,7 @@
         {
           "art": "western",
           "term": "Uranus square your Sun, Jupiter opposition your Sun and Jupiter opposition your Mercury (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. A season of growth and luck is testing, often through other people, your core self, though it is fading. A season of growth and luck is testing, often through other people, your thinking, and it is building.",
+          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. A season of growth and luck is testing, often through other people, your core self, though it is fading. A season of growth and luck is testing, often through other people, your thinking, and it is building. You may feel it most around 10 and 24 Sep.",
           "title": "Focus on your core self and thinking",
           "tone": "hard",
           "topics": {
@@ -252,6 +62,29 @@
           "text": "",
           "title": "A month to focus on home, family and responsibilities",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 己酉, from about 8 Sep",
+          "text": "It also brings business chances, deals and travel. It is an even month, so pick one or two things and finish them. What helps you is metal energy (structure, clear rules and firm decisions).",
+          "title": "Talent, enjoyment and steady creative work",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 8 Sep: 7 in the middle, 五黃 (5) east, 二黑 (2) south, 1 north-east",
+          "text": "No drilling or building work on the east side, nor on the north side, which stays quiet all year. Keep the south side bright, airy and tidy, for everyone’s health. The north-east side has good luck this month, best for career moves, learning and meeting people, so spend more time there.",
+          "title": "Keep the east side quiet and use the north-east side more",
+          "tone": "neutral"
         }
       ],
       "good": 2,
@@ -271,19 +104,252 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 0.99, 2/4 agree [chinese 1.29, japanese 2, thaiIndian 0, western -0.33]",
+          "result": "veryGood 0.99, 2/5 agree [chinese 1.29, japanese 2, korean 0, thaiIndian 0, western -0.33]",
           "split": [
             "work"
           ]
         },
         "topics": {
-          "health": "veryGood 1, 1/2 agree [chinese 1, thaiIndian 0]",
-          "home": "veryGood 1, 1/1 agree [chinese 1]",
-          "love": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "money": "veryGood 2, 2/2 agree [chinese 2, japanese 2]",
-          "study": "veryGood 2, 1/3 agree [chinese 2, thaiIndian 0, western 0]",
-          "travel": "veryGood 1, 1/2 agree [chinese 1, western 0]",
-          "work": "split 0, 1/3 agree [chinese 1, thaiIndian 0, western -1]"
+          "health": "veryGood 1, 1/3 agree [chinese 1, korean 0, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 1, korean 0]",
+          "love": "veryGood 1.5, 2/3 agree [chinese 1, japanese 2, korean 0]",
+          "money": "veryGood 2, 2/3 agree [chinese 2, japanese 2, korean 0]",
+          "study": "veryGood 2, 1/4 agree [chinese 2, korean 0, thaiIndian 0, western 0]",
+          "travel": "veryGood 1, 1/3 agree [chinese 1, korean 0, western 0]",
+          "work": "split 0, 1/4 agree [chinese 1, korean 0, thaiIndian 0, western -1]"
+        }
+      },
+      "tone": "good",
+      "year": 2027
+    },
+    {
+      "arts": [
+        {
+          "art": "bazi",
+          "term": "Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.",
+          "text": "Early in the month: opportunities, side income and a busy social life. Later: recognition, promotion and commitments. Both go your way. Take care with home life and work. Help comes through work and future plans.",
+          "title": "Opportunity first, then position",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "vedic",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 4th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
+          "title": "Stepping up and being seen, with a turn of learning and connecting",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "study": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "western",
+          "term": "Uranus square your Sun (transits)",
+          "text": "A wave of sudden change is putting pressure on your core self, though it is fading.",
+          "title": "Focus on your core self",
+          "tone": "hard",
+          "topics": {
+            "work": -1
+          }
+        },
+        {
+          "art": "ninestar",
+          "term": "Your star sits in the south square of the month’s board",
+          "text": "You are more visible, for good and bad, and hidden things come out. Stay honest and steer clear of quarrels.",
+          "title": "A time in the spotlight",
+          "tone": "mixed",
+          "topics": {
+            "work": 1
+          }
+        },
+        {
+          "art": "numerology",
+          "term": "Personal Month 8",
+          "text": "",
+          "title": "A month to push for results in work and money",
+          "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 辛亥, from about 7 Nov",
+          "text": "It also brings responsibility, titles, rules and reputation. It works in your favour, so ask, launch or decide now. What helps you is metal energy (structure, clear rules and firm decisions) and water energy (rest, reflection and going with the flow). Go gently with your personal life, where friction comes easily.",
+          "title": "Business chances, deals and travel",
+          "tone": "good",
+          "topics": {
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 2,
+            "study": 1,
+            "travel": 1,
+            "work": 2
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 7 Nov: 5 in the middle, 五黃 (5) centre, 二黑 (2) south-west, 9 south",
+          "text": "No drilling or building work in the middle of your home, nor on the north side, which stays quiet all year. Keep the south-west side bright, airy and tidy, for everyone’s health. The south side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.",
+          "title": "Keep the middle of your home quiet and use the south side more",
+          "tone": "neutral"
+        }
+      ],
+      "good": 1,
+      "hard": 1,
+      "label": "November 2027",
+      "month": 11,
+      "together": {
+        "overall": {
+          "avoid": [],
+          "good": [
+            "work",
+            "money",
+            "love",
+            "health",
+            "travel",
+            "study",
+            "home"
+          ],
+          "mixed": [],
+          "none": [],
+          "result": "good 0.43, 2/5 agree [chinese 0, japanese 1, korean 1.29, thaiIndian 0, western -1]",
+          "split": []
+        },
+        "topics": {
+          "health": "veryGood 1, 1/3 agree [chinese 0, korean 1, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "love": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "money": "veryGood 2, 1/2 agree [chinese 0, korean 2]",
+          "study": "veryGood 1, 1/3 agree [chinese 0, korean 1, thaiIndian 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "work": "veryGood 0.67, 2/5 agree [chinese 0, japanese 1, korean 2, thaiIndian 0, western -1]"
+        }
+      },
+      "tone": "good",
+      "year": 2027
+    },
+    {
+      "arts": [
+        {
+          "art": "bazi",
+          "term": "Month pillar 壬子 (月柱). The Chinese month starts about the 6th.",
+          "text": "Early in the month: recognition, promotion and commitments. Later: big tests and chances to take charge. Both go your way. Take care with future plans. Help comes through family.",
+          "title": "Position first, then pressure",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "vedic",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 10th and Saturn 4th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Saturn is pressing on home life for now, so give home and rest more time.",
+          "title": "Stepping up and being seen, with a turn of learning and connecting",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "study": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "western",
+          "term": "No close slow transits to your personal planets",
+          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
+          "title": "A quiet month",
+          "tone": "neutral",
+          "topics": {}
+        },
+        {
+          "art": "ninestar",
+          "term": "Your star sits in the north square of the month’s board",
+          "text": "Progress is slow, so rest, study and plan. It is good for quiet romance and inner work.",
+          "title": "A quiet, low-energy time",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "love": 1,
+            "money": -1,
+            "study": 1,
+            "work": -1
+          }
+        },
+        {
+          "art": "numerology",
+          "term": "Personal Month 9",
+          "text": "",
+          "title": "A month to finish things and clear the decks",
+          "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 壬子, from about 7 Dec",
+          "text": "It also brings pressure, challenge and tests of nerve. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow). Go gently with your plans for later life, where friction comes easily.",
+          "title": "Responsibility, titles, rules and reputation",
+          "tone": "good",
+          "topics": {
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 1,
+            "study": 1,
+            "travel": 1,
+            "work": 2
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 7 Dec: 4 in the middle, 五黃 (5) north-west, 二黑 (2) east, 1 south-west",
+          "text": "No drilling or building work on the north-west side, nor on the north side, which stays quiet all year. Keep the east side bright, airy and tidy, for everyone’s health. The south-west side has good luck this month, best for career moves, learning and meeting people, so spend more time there.",
+          "title": "Keep the north-west side quiet and use the south-west side more",
+          "tone": "neutral"
+        }
+      ],
+      "good": 1,
+      "hard": 1,
+      "label": "December 2027",
+      "month": 12,
+      "together": {
+        "overall": {
+          "avoid": [],
+          "good": [
+            "work",
+            "love",
+            "travel",
+            "study",
+            "home"
+          ],
+          "mixed": [],
+          "none": [],
+          "result": "good 0.47, 1/4 agree [chinese 0, japanese -0.2, korean 1.14, thaiIndian 0]",
+          "split": [
+            "money",
+            "health"
+          ]
+        },
+        "topics": {
+          "health": "split 0, 1/4 agree [chinese 0, japanese -1, korean 1, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "love": "veryGood 1, 2/3 agree [chinese 0, japanese 1, korean 1]",
+          "money": "split 0, 1/3 agree [chinese 0, japanese -1, korean 1]",
+          "study": "veryGood 1, 2/4 agree [chinese 0, japanese 1, korean 1, thaiIndian 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "work": "veryGood 0.5, 1/4 agree [chinese 0, japanese -1, korean 2, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -302,6 +368,18 @@
       "text": "Family, home and relationships take centre stage. Commitments deepen, which can mean marriage, a new home, children or caring duties. Others will lean on you. It is a warm, settling year if you accept responsibility without martyrdom.",
       "title": "From today: a year of home, love and responsibility",
       "tone": "neutral"
+    },
+    {
+      "art": "vedic",
+      "date": {
+        "day": 25,
+        "month": 1,
+        "year": 2027
+      },
+      "term": "Jupiter enters the 8th sign from your Moon (gochar)",
+      "text": "Count on yourself more than on luck for now, and take care with sudden changes and shared money.",
+      "title": "Jupiter moves on, and luck turns quieter",
+      "tone": "mixed"
     },
     {
       "art": "bazi",
@@ -326,6 +404,30 @@
       "text": "Big new ventures are risky now, so finish what you have started and look inward.",
       "title": "For the year: a turning point",
       "tone": "mixed"
+    },
+    {
+      "art": "saju",
+      "date": {
+        "day": 4,
+        "month": 2,
+        "year": 2027
+      },
+      "term": "세운 (歲運) 丁未, from 입춘",
+      "text": "This year is about independence and standing on your own feet. It also brings talent, enjoyment and steady creative work. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
+      "title": "The Korean year turns: a year to go carefully",
+      "tone": "hard"
+    },
+    {
+      "art": "flyingstars",
+      "date": {
+        "day": 4,
+        "month": 2,
+        "year": 2027
+      },
+      "term": "Year stars (流年) 2027, from 立春: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west",
+      "text": "Until early February 2028, no drilling or building work on the north side, nor on the south-west, north-east or west sides. If something there must be mended, mend it, and keep the work short. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck all year, best for career moves, learning and meeting people, so spend more time there.",
+      "title": "The feng shui year turns: keep the north side quiet",
+      "tone": "neutral"
     },
     {
       "art": "western",
@@ -376,6 +478,18 @@
       "tone": "mixed"
     },
     {
+      "art": "vedic",
+      "date": {
+        "day": 26,
+        "month": 6,
+        "year": 2027
+      },
+      "term": "Jupiter enters the 9th sign from your Moon (gochar)",
+      "text": "Jupiter is the planet of luck and growth. Say yes to chances in this part of your life.",
+      "title": "Jupiter begins to help good fortune, teachers and long journeys",
+      "tone": "good"
+    },
+    {
       "art": "western",
       "date": {
         "day": 7,
@@ -386,6 +500,18 @@
       "text": "Until 28 Oct 2027. Mix-ups and delays happen more easily. A good time to review and finish things.",
       "title": "Check messages, travel plans and contracts twice",
       "tone": "mixed"
+    },
+    {
+      "art": "vedic",
+      "date": {
+        "day": 26,
+        "month": 11,
+        "year": 2027
+      },
+      "term": "Jupiter enters the 10th sign from your Moon (gochar)",
+      "text": "Jupiter is the planet of luck and growth. This part of your life comes forward, neither easy nor hard, so give it some time.",
+      "title": "Jupiter turns to your work and your good name",
+      "tone": "neutral"
     }
   ],
   "hardest": [
@@ -409,8 +535,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Saturn antardasha (Vimshottari)",
-          "text": "Until 26 Feb 2027, watch for delays, heavy loads or tiredness. Choose long projects and keep showing up.",
+          "term": "Sun mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 8th and Saturn 4th from your Moon",
+          "text": "Until 26 Feb 2027, watch for delays, heavy loads or tiredness. Choose long projects and keep showing up. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of hard work that lasts",
           "tone": "hard",
           "topics": {
@@ -421,7 +547,7 @@
         {
           "art": "western",
           "term": "Saturn conjunction your Mars (transits)",
-          "text": "A season of hard work and responsibility is landing right on your drive, and it is building.",
+          "text": "A season of hard work and responsibility is landing right on your drive, and it is building. You may feel it most around 28 Feb.",
           "title": "Focus on your drive",
           "tone": "hard",
           "topics": {
@@ -445,6 +571,29 @@
           "text": "",
           "title": "A month to push for results in work and money",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 壬寅, from about 4 Feb",
+          "text": "It also brings study, paperwork, qualifications and support from others. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).",
+          "title": "Responsibility, titles, rules and reputation",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 4 Feb: 5 in the middle, 五黃 (5) centre, 二黑 (2) south-west, 9 south",
+          "text": "No drilling or building work in the middle of your home, nor on the north side, which stays quiet all year. Keep the south-west side bright, airy and tidy, for everyone’s health. The south side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.",
+          "title": "Keep the middle of your home quiet and use the south side more",
+          "tone": "neutral"
         }
       ],
       "good": 0,
@@ -465,17 +614,17 @@
           "good": [],
           "mixed": [],
           "none": [],
-          "result": "avoid -0.89, 3/4 agree [chinese -1.57, japanese 1, thaiIndian -2, western -1]",
+          "result": "avoid -0.89, 3/5 agree [chinese -1.57, japanese 1, korean 0, thaiIndian -2, western -1]",
           "split": []
         },
         "topics": {
-          "health": "avoid -1.67, 3/3 agree [chinese -2, thaiIndian -2, western -1]",
-          "home": "avoid -2, 1/1 agree [chinese -2]",
-          "love": "avoid -1, 1/1 agree [chinese -1]",
-          "money": "avoid -1, 1/1 agree [chinese -1]",
-          "study": "avoid -2, 1/1 agree [chinese -2]",
-          "travel": "avoid -1, 1/1 agree [chinese -1]",
-          "work": "avoid -1, 3/4 agree [chinese -2, japanese 1, thaiIndian -2, western -1]"
+          "health": "avoid -1.67, 3/4 agree [chinese -2, korean 0, thaiIndian -2, western -1]",
+          "home": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "love": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "money": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "study": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "travel": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "work": "avoid -1, 3/5 agree [chinese -2, japanese 1, korean 0, thaiIndian -2, western -1]"
         }
       },
       "tone": "hard",
@@ -501,8 +650,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 5th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
           "tone": "mixed",
           "topics": {
@@ -539,10 +688,33 @@
           "text": "",
           "title": "A month to work steadily and get organised",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 丁未, from about 7 Jul",
+          "text": "It also brings talent, enjoyment and steady creative work. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
+          "title": "Independence and standing on your own feet",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -2,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 7 Jul: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west",
+          "text": "No drilling or building work on the north side, where the year’s hardest luck sits too. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck this month, best for career moves, learning and meeting people, so spend more time there.",
+          "title": "Keep the north side quiet and use the north-west side more",
+          "tone": "neutral"
         }
       ],
       "good": 0,
-      "hard": 1,
+      "hard": 2,
       "label": "July 2027",
       "month": 7,
       "together": {
@@ -550,27 +722,26 @@
           "avoid": [
             "work",
             "money",
-            "travel"
-          ],
-          "good": [],
-          "mixed": [
             "love",
             "health",
+            "travel",
             "study",
             "home"
           ],
+          "good": [],
+          "mixed": [],
           "none": [],
-          "result": "avoid -1, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]",
+          "result": "avoid -1.05, 3/5 agree [chinese 0, japanese -1, korean -1.14, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "work": "avoid -1, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]"
+          "health": "avoid -1, 1/3 agree [chinese 0, korean -1, thaiIndian 0]",
+          "home": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "love": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "money": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "study": "avoid -2, 1/3 agree [chinese 0, korean -2, thaiIndian 0]",
+          "travel": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "work": "avoid -1, 3/5 agree [chinese 0, japanese -1, korean -1, thaiIndian 0, western -1]"
         }
       },
       "tone": "hard",
@@ -596,8 +767,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 5th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
           "tone": "mixed",
           "topics": {
@@ -609,7 +780,7 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading.",
+          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. You may feel it most around 2 Oct.",
           "title": "Focus on your core self",
           "tone": "hard",
           "topics": {
@@ -633,6 +804,29 @@
           "text": "",
           "title": "A month to reflect, study and rest",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 庚戌, from about 8 Oct",
+          "text": "It also brings speaking out, new ideas and breaking old habits. It is an even month, so pick one or two things and finish them. What helps you is metal energy (structure, clear rules and firm decisions). Go gently with your family background, where friction comes easily.",
+          "title": "Steady pay, saving and careful planning",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 8 Oct: 6 in the middle, 五黃 (5) south-east, 二黑 (2) north, 9 north-east",
+          "text": "No drilling or building work on the south-east side, nor on the north side, which stays quiet all year. Keep the north side bright, airy and tidy, for everyone’s health. The north-east side has good luck this month, best for celebrations and good news, so spend more time there.",
+          "title": "Keep the south-east side quiet and use the north-east side more",
+          "tone": "neutral"
         }
       ],
       "good": 0,
@@ -654,17 +848,17 @@
             "home"
           ],
           "none": [],
-          "result": "avoid -1, 1/4 agree [chinese 0, japanese 0, thaiIndian 0, western -1]",
+          "result": "avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 2/2 agree [chinese 0, japanese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "mixed 0, 1/1 agree [chinese 0]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "avoid -1, 1/4 agree [chinese 0, japanese 0, thaiIndian 0, western -1]"
+          "health": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "home": "mixed 0, 3/3 agree [chinese 0, japanese 0, korean 0]",
+          "love": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "money": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "study": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "work": "avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western -1]"
         }
       },
       "tone": "hard",
@@ -692,8 +886,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Saturn antardasha (Vimshottari)",
-          "text": "Until 26 Feb 2027, watch for delays, heavy loads or tiredness. Choose long projects and keep showing up.",
+          "term": "Sun mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 4th from your Moon",
+          "text": "Until 26 Feb 2027, watch for delays, heavy loads or tiredness. Choose long projects and keep showing up. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of hard work that lasts",
           "tone": "hard",
           "topics": {
@@ -726,6 +920,29 @@
           "text": "",
           "title": "A month to reflect, study and rest",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 辛丑, from about 5 Jan",
+          "text": "It also brings talent, enjoyment and steady creative work. It is an even month, so pick one or two things and finish them. What helps you is metal energy (structure, clear rules and firm decisions).",
+          "title": "Business chances, deals and travel",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 5 Jan: 6 in the middle, 五黃 (5) south-east, 二黑 (2) north, 9 north-east",
+          "text": "No drilling or building work on the south-east side, nor on the south side, which stays quiet all year. Keep the north side bright, airy and tidy, for everyone’s health. The north-east side has good luck this month, best for celebrations and good news, so spend more time there.",
+          "title": "Keep the south-east side quiet and use the north-east side more",
+          "tone": "neutral"
         }
       ],
       "good": 1,
@@ -747,17 +964,17 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "avoid -0.35, 1/3 agree [chinese 1.29, japanese 0, thaiIndian -2]",
+          "result": "avoid -0.35, 1/4 agree [chinese 1.29, japanese 0, korean 0, thaiIndian -2]",
           "split": []
         },
         "topics": {
-          "health": "avoid -0.5, 1/2 agree [chinese 1, thaiIndian -2]",
-          "home": "veryGood 1, 1/2 agree [chinese 1, japanese 0]",
-          "love": "veryGood 1, 1/1 agree [chinese 1]",
-          "money": "veryGood 2, 1/1 agree [chinese 2]",
-          "study": "veryGood 2, 1/1 agree [chinese 2]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "avoid -0.5, 1/3 agree [chinese 1, japanese 0, thaiIndian -2]"
+          "health": "avoid -0.5, 1/3 agree [chinese 1, korean 0, thaiIndian -2]",
+          "home": "veryGood 1, 1/3 agree [chinese 1, japanese 0, korean 0]",
+          "love": "veryGood 1, 1/2 agree [chinese 1, korean 0]",
+          "money": "veryGood 2, 1/2 agree [chinese 2, korean 0]",
+          "study": "veryGood 2, 1/2 agree [chinese 2, korean 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 1, korean 0]",
+          "work": "avoid -0.5, 1/4 agree [chinese 1, japanese 0, korean 0, thaiIndian -2]"
         }
       },
       "tone": "hard",
@@ -783,8 +1000,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Saturn antardasha (Vimshottari)",
-          "text": "Until 26 Feb 2027, watch for delays, heavy loads or tiredness. Choose long projects and keep showing up.",
+          "term": "Sun mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 8th and Saturn 4th from your Moon",
+          "text": "Until 26 Feb 2027, watch for delays, heavy loads or tiredness. Choose long projects and keep showing up. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of hard work that lasts",
           "tone": "hard",
           "topics": {
@@ -795,7 +1012,7 @@
         {
           "art": "western",
           "term": "Saturn conjunction your Mars (transits)",
-          "text": "A season of hard work and responsibility is landing right on your drive, and it is building.",
+          "text": "A season of hard work and responsibility is landing right on your drive, and it is building. You may feel it most around 28 Feb.",
           "title": "Focus on your drive",
           "tone": "hard",
           "topics": {
@@ -819,6 +1036,29 @@
           "text": "",
           "title": "A month to push for results in work and money",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 壬寅, from about 4 Feb",
+          "text": "It also brings study, paperwork, qualifications and support from others. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).",
+          "title": "Responsibility, titles, rules and reputation",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 4 Feb: 5 in the middle, 五黃 (5) centre, 二黑 (2) south-west, 9 south",
+          "text": "No drilling or building work in the middle of your home, nor on the north side, which stays quiet all year. Keep the south-west side bright, airy and tidy, for everyone’s health. The south side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.",
+          "title": "Keep the middle of your home quiet and use the south side more",
+          "tone": "neutral"
         }
       ],
       "good": 0,
@@ -839,17 +1079,17 @@
           "good": [],
           "mixed": [],
           "none": [],
-          "result": "avoid -0.89, 3/4 agree [chinese -1.57, japanese 1, thaiIndian -2, western -1]",
+          "result": "avoid -0.89, 3/5 agree [chinese -1.57, japanese 1, korean 0, thaiIndian -2, western -1]",
           "split": []
         },
         "topics": {
-          "health": "avoid -1.67, 3/3 agree [chinese -2, thaiIndian -2, western -1]",
-          "home": "avoid -2, 1/1 agree [chinese -2]",
-          "love": "avoid -1, 1/1 agree [chinese -1]",
-          "money": "avoid -1, 1/1 agree [chinese -1]",
-          "study": "avoid -2, 1/1 agree [chinese -2]",
-          "travel": "avoid -1, 1/1 agree [chinese -1]",
-          "work": "avoid -1, 3/4 agree [chinese -2, japanese 1, thaiIndian -2, western -1]"
+          "health": "avoid -1.67, 3/4 agree [chinese -2, korean 0, thaiIndian -2, western -1]",
+          "home": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "love": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "money": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "study": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "travel": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "work": "avoid -1, 3/5 agree [chinese -2, japanese 1, korean 0, thaiIndian -2, western -1]"
         }
       },
       "tone": "hard",
@@ -875,20 +1115,20 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 8th and Saturn 4th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
+            "health": -1,
+            "study": -1,
+            "work": -1
           }
         },
         {
           "art": "western",
           "term": "Saturn sextile your Venus and Saturn conjunction your Mars (transits)",
-          "text": "A season of hard work and responsibility is opening chances for your love life, though it is fading. A season of hard work and responsibility is landing right on your drive, though it is fading.",
+          "text": "A season of hard work and responsibility is opening chances for your love life, though it is fading. A season of hard work and responsibility is landing right on your drive, though it is fading. You may feel it most around 4 Mar.",
           "title": "Focus on your love life and drive",
           "tone": "mixed",
           "topics": {
@@ -918,10 +1158,33 @@
           "text": "",
           "title": "A month to finish things and clear the decks",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 癸卯, from about 6 Mar",
+          "text": "It also brings unusual knowledge, intuition and specialist skills. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).",
+          "title": "Pressure, challenge and tests of nerve",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 6 Mar: 4 in the middle, 五黃 (5) north-west, 二黑 (2) east, 1 south-west",
+          "text": "No drilling or building work on the north-west side, nor on the north side, which stays quiet all year. Keep the east side bright, airy and tidy, for everyone’s health. The south-west side has good luck this month, best for career moves, learning and meeting people, so spend more time there.",
+          "title": "Keep the north-west side quiet and use the south-west side more",
+          "tone": "neutral"
         }
       ],
       "good": 0,
-      "hard": 2,
+      "hard": 3,
       "label": "March 2027",
       "month": 3,
       "together": {
@@ -938,19 +1201,19 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "avoid -0.59, 1/4 agree [chinese -1.57, japanese -0.2, thaiIndian 0, western 0]",
+          "result": "avoid -0.69, 2/5 agree [chinese -1.57, japanese -0.2, korean 0, thaiIndian -1, western 0]",
           "split": [
             "money"
           ]
         },
         "topics": {
-          "health": "avoid -1.33, 3/4 agree [chinese -2, japanese -1, thaiIndian 0, western -1]",
-          "home": "avoid -2, 1/1 agree [chinese -2]",
-          "love": "good 0.33, 2/3 agree [chinese -1, japanese 1, western 1]",
-          "money": "split -0.33, 2/3 agree [chinese -1, japanese -1, western 1]",
-          "study": "avoid -0.5, 1/3 agree [chinese -2, japanese 1, thaiIndian 0]",
-          "travel": "avoid -1, 1/1 agree [chinese -1]",
-          "work": "avoid -1.33, 3/4 agree [chinese -2, japanese -1, thaiIndian 0, western -1]"
+          "health": "avoid -1.25, 4/5 agree [chinese -2, japanese -1, korean 0, thaiIndian -1, western -1]",
+          "home": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "love": "good 0.33, 2/4 agree [chinese -1, japanese 1, korean 0, western 1]",
+          "money": "split -0.33, 2/4 agree [chinese -1, japanese -1, korean 0, western 1]",
+          "study": "avoid -0.67, 2/4 agree [chinese -2, japanese 1, korean 0, thaiIndian -1]",
+          "travel": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "work": "avoid -1.25, 4/5 agree [chinese -2, japanese -1, korean 0, thaiIndian -1, western -1]"
         }
       },
       "tone": "hard",
@@ -976,14 +1239,14 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 8th and Saturn 4th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
+            "health": -1,
+            "study": -1,
+            "work": -1
           }
         },
         {
@@ -1013,42 +1276,64 @@
           "text": "",
           "title": "A month to start something; act on your own initiative",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 甲辰, from about 5 Apr",
+          "text": "It also brings speaking out, new ideas and breaking old habits. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
+          "title": "Study, paperwork, qualifications and support from others",
+          "tone": "hard",
+          "topics": {
+            "health": -2,
+            "home": -2,
+            "love": -1,
+            "money": -1,
+            "study": -2,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 5 Apr: 3 in the middle, 五黃 (5) west, 二黑 (2) south-east, 9 south-west",
+          "text": "No drilling or building work on the west side, nor on the north side, which stays quiet all year. Keep the south-east side bright, airy and tidy, for everyone’s health. The south-west side has good luck this month, best for celebrations and good news, so spend more time there.",
+          "title": "Keep the west side quiet and use the south-west side more",
+          "tone": "neutral"
         }
       ],
       "good": 0,
-      "hard": 0,
+      "hard": 2,
       "label": "April 2027",
       "month": 4,
       "together": {
         "overall": {
           "avoid": [
-            "money"
-          ],
-          "good": [
-            "work",
+            "money",
+            "love",
             "health",
+            "travel",
+            "study",
             "home"
           ],
-          "mixed": [
-            "love",
-            "travel",
-            "study"
-          ],
+          "good": [],
+          "mixed": [],
           "none": [],
-          "result": "veryGood 0.5, 1/3 agree [chinese 0, japanese 0.5, thaiIndian 0]",
-          "split": []
+          "result": "avoid -0.64, 2/4 agree [chinese 0, japanese 0.5, korean -1.43, thaiIndian -1]",
+          "split": [
+            "work"
+          ]
         },
         "topics": {
-          "health": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "home": "veryGood 1, 1/2 agree [chinese 0, japanese 1]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]"
+          "health": "avoid -0.67, 2/4 agree [chinese 0, japanese 1, korean -2, thaiIndian -1]",
+          "home": "avoid -0.5, 1/3 agree [chinese 0, japanese 1, korean -2]",
+          "love": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "money": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "study": "avoid -1.5, 2/3 agree [chinese 0, korean -2, thaiIndian -1]",
+          "travel": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "work": "split -0.33, 2/4 agree [chinese 0, japanese 1, korean -1, thaiIndian -1]"
         }
       },
-      "tone": "good",
+      "tone": "hard",
       "year": 2027
     },
     {
@@ -1071,14 +1356,14 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 8th and Saturn 4th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
+            "health": -1,
+            "study": -1,
+            "work": -1
           }
         },
         {
@@ -1107,10 +1392,33 @@
           "text": "",
           "title": "A month to slow down, co-operate and attend to details",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 乙巳, from about 6 May",
+          "text": "It also brings competition, bold moves and money that comes and goes. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
+          "title": "Unusual knowledge, intuition and specialist skills",
+          "tone": "hard",
+          "topics": {
+            "health": -2,
+            "home": -2,
+            "love": -1,
+            "money": -2,
+            "study": -2,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 6 May: 2 in the middle, 五黃 (5) north-east, 二黑 (2) centre, 9 east",
+          "text": "No drilling or building work on the north-east side, nor on the north side, which stays quiet all year. Keep the middle of your home bright, airy and tidy, for everyone’s health. The east side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.",
+          "title": "Keep the north-east side quiet and use the east side more",
+          "tone": "neutral"
         }
       ],
       "good": 1,
-      "hard": 1,
+      "hard": 3,
       "label": "May 2027",
       "month": 5,
       "together": {
@@ -1122,27 +1430,26 @@
             "study",
             "home"
           ],
-          "good": [
-            "work"
-          ],
+          "good": [],
           "mixed": [],
           "none": [],
-          "result": "split -0.12, 1/3 agree [chinese -1.57, japanese 1.33, thaiIndian 0]",
+          "result": "avoid -0.7, 3/4 agree [chinese -1.57, japanese 1.33, korean -1.57, thaiIndian -1]",
           "split": [
+            "work",
             "travel"
           ]
         },
         "topics": {
-          "health": "avoid -2, 1/2 agree [chinese -2, thaiIndian 0]",
-          "home": "avoid -2, 1/1 agree [chinese -2]",
-          "love": "avoid -1, 1/1 agree [chinese -1]",
-          "money": "avoid -2, 1/1 agree [chinese -2]",
-          "study": "avoid -0.5, 1/3 agree [chinese -2, japanese 1, thaiIndian 0]",
-          "travel": "split 0, 1/2 agree [chinese -1, japanese 1]",
-          "work": "veryGood 0.5, 1/3 agree [chinese -1, japanese 2, thaiIndian 0]"
+          "health": "avoid -1.67, 3/3 agree [chinese -2, korean -2, thaiIndian -1]",
+          "home": "avoid -2, 2/2 agree [chinese -2, korean -2]",
+          "love": "avoid -1, 2/2 agree [chinese -1, korean -1]",
+          "money": "avoid -2, 2/2 agree [chinese -2, korean -2]",
+          "study": "avoid -1, 3/4 agree [chinese -2, japanese 1, korean -2, thaiIndian -1]",
+          "travel": "split -0.33, 2/3 agree [chinese -1, japanese 1, korean -1]",
+          "work": "split -0.25, 3/4 agree [chinese -1, japanese 2, korean -1, thaiIndian -1]"
         }
       },
-      "tone": "mixed",
+      "tone": "hard",
       "year": 2027
     },
     {
@@ -1165,14 +1472,14 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 8th and Saturn 5th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
+            "health": -1,
+            "study": -1,
+            "work": -1
           }
         },
         {
@@ -1202,42 +1509,64 @@
           "text": "",
           "title": "A month to communicate, create and enjoy company",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 丙午, from about 6 Jun",
+          "text": "It also brings independence and standing on your own feet. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
+          "title": "Competition, bold moves and money that comes and goes",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -2,
+            "study": -1,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 6 Jun: 1 in the middle, 五黃 (5) south, 二黑 (2) north-west, 9 south-east",
+          "text": "No drilling or building work on the south side, nor on the north side, which stays quiet all year. Keep the north-west side bright, airy and tidy, for everyone’s health. The south-east side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.",
+          "title": "Keep the south side quiet and use the south-east side more",
+          "tone": "neutral"
         }
       ],
       "good": 1,
-      "hard": 1,
+      "hard": 3,
       "label": "June 2027",
       "month": 6,
       "together": {
         "overall": {
           "avoid": [
+            "work",
             "money",
             "health",
             "study",
             "home"
           ],
-          "good": [
-            "love",
-            "travel"
-          ],
+          "good": [],
           "mixed": [],
           "none": [],
-          "result": "good 0.18, 1/3 agree [chinese -1.14, japanese 1.5, thaiIndian 0]",
+          "result": "avoid -0.44, 3/4 agree [chinese -1.14, japanese 1.5, korean -1.14, thaiIndian -1]",
           "split": [
-            "work"
+            "love",
+            "travel"
           ]
         },
         "topics": {
-          "health": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
-          "home": "avoid -1, 1/1 agree [chinese -1]",
-          "love": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
-          "money": "avoid -0.5, 1/2 agree [chinese -2, japanese 1]",
-          "study": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
-          "travel": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
-          "work": "split 0, 1/3 agree [chinese -1, japanese 1, thaiIndian 0]"
+          "health": "avoid -1, 3/3 agree [chinese -1, korean -1, thaiIndian -1]",
+          "home": "avoid -1, 2/2 agree [chinese -1, korean -1]",
+          "love": "split 0, 2/3 agree [chinese -1, japanese 2, korean -1]",
+          "money": "avoid -1, 2/3 agree [chinese -2, japanese 1, korean -2]",
+          "study": "avoid -1, 3/3 agree [chinese -1, korean -1, thaiIndian -1]",
+          "travel": "split 0, 2/3 agree [chinese -1, japanese 2, korean -1]",
+          "work": "avoid -0.5, 3/4 agree [chinese -1, japanese 1, korean -1, thaiIndian -1]"
         }
       },
-      "tone": "good",
+      "tone": "hard",
       "year": 2027
     },
     {
@@ -1260,8 +1589,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 5th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
           "tone": "mixed",
           "topics": {
@@ -1298,10 +1627,33 @@
           "text": "",
           "title": "A month to work steadily and get organised",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 丁未, from about 7 Jul",
+          "text": "It also brings talent, enjoyment and steady creative work. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
+          "title": "Independence and standing on your own feet",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -2,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 7 Jul: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west",
+          "text": "No drilling or building work on the north side, where the year’s hardest luck sits too. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck this month, best for career moves, learning and meeting people, so spend more time there.",
+          "title": "Keep the north side quiet and use the north-west side more",
+          "tone": "neutral"
         }
       ],
       "good": 0,
-      "hard": 1,
+      "hard": 2,
       "label": "July 2027",
       "month": 7,
       "together": {
@@ -1309,27 +1661,26 @@
           "avoid": [
             "work",
             "money",
-            "travel"
-          ],
-          "good": [],
-          "mixed": [
             "love",
             "health",
+            "travel",
             "study",
             "home"
           ],
+          "good": [],
+          "mixed": [],
           "none": [],
-          "result": "avoid -1, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]",
+          "result": "avoid -1.05, 3/5 agree [chinese 0, japanese -1, korean -1.14, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "work": "avoid -1, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]"
+          "health": "avoid -1, 1/3 agree [chinese 0, korean -1, thaiIndian 0]",
+          "home": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "love": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "money": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "study": "avoid -2, 1/3 agree [chinese 0, korean -2, thaiIndian 0]",
+          "travel": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "work": "avoid -1, 3/5 agree [chinese 0, japanese -1, korean -1, thaiIndian 0, western -1]"
         }
       },
       "tone": "hard",
@@ -1355,8 +1706,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 5th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
           "tone": "mixed",
           "topics": {
@@ -1368,7 +1719,7 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, and it is building.",
+          "text": "A wave of sudden change is putting pressure on your core self, and it is building. You may feel it most around 29 Aug.",
           "title": "Focus on your core self",
           "tone": "hard",
           "topics": {
@@ -1392,6 +1743,29 @@
           "text": "",
           "title": "A month to expect change, movement and new contacts",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 戊申, from about 8 Aug",
+          "text": "It also brings steady pay, saving and careful planning. It is an even month, so pick one or two things and finish them. What helps you is metal energy (structure, clear rules and firm decisions). Go gently with your working life, where friction comes easily.",
+          "title": "Speaking out, new ideas and breaking old habits",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 8 Aug: 8 in the middle, 五黃 (5) south-west, 二黑 (2) north-east, 9 north-west",
+          "text": "No drilling or building work on the south-west side, nor on the north side, which stays quiet all year. Keep the north-east side bright, airy and tidy, for everyone’s health. The north-west side has good luck this month, best for celebrations and good news, so spend more time there.",
+          "title": "Keep the south-west side quiet and use the north-west side more",
+          "tone": "neutral"
         }
       ],
       "good": 1,
@@ -1414,17 +1788,17 @@
             "home"
           ],
           "none": [],
-          "result": "mixed -0.25, 2/4 agree [chinese 0, japanese 0.5, thaiIndian 0, western -1]",
+          "result": "mixed -0.25, 3/5 agree [chinese 0, japanese 0.5, korean 0, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "avoid -1, 1/3 agree [chinese 0, japanese -1, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "mixed 0, 1/1 agree [chinese 0]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "veryGood 0.5, 1/4 agree [chinese 0, japanese 2, thaiIndian 0, western -1]"
+          "health": "avoid -1, 1/4 agree [chinese 0, japanese -1, korean 0, thaiIndian 0]",
+          "home": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "love": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "money": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "study": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "work": "veryGood 0.5, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian 0, western -1]"
         }
       },
       "tone": "mixed",
@@ -1450,8 +1824,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 5th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
           "tone": "mixed",
           "topics": {
@@ -1463,7 +1837,7 @@
         {
           "art": "western",
           "term": "Uranus square your Sun, Jupiter opposition your Sun and Jupiter opposition your Mercury (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. A season of growth and luck is testing, often through other people, your core self, though it is fading. A season of growth and luck is testing, often through other people, your thinking, and it is building.",
+          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. A season of growth and luck is testing, often through other people, your core self, though it is fading. A season of growth and luck is testing, often through other people, your thinking, and it is building. You may feel it most around 10 and 24 Sep.",
           "title": "Focus on your core self and thinking",
           "tone": "hard",
           "topics": {
@@ -1489,6 +1863,29 @@
           "text": "",
           "title": "A month to focus on home, family and responsibilities",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 己酉, from about 8 Sep",
+          "text": "It also brings business chances, deals and travel. It is an even month, so pick one or two things and finish them. What helps you is metal energy (structure, clear rules and firm decisions).",
+          "title": "Talent, enjoyment and steady creative work",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 8 Sep: 7 in the middle, 五黃 (5) east, 二黑 (2) south, 1 north-east",
+          "text": "No drilling or building work on the east side, nor on the north side, which stays quiet all year. Keep the south side bright, airy and tidy, for everyone’s health. The north-east side has good luck this month, best for career moves, learning and meeting people, so spend more time there.",
+          "title": "Keep the east side quiet and use the north-east side more",
+          "tone": "neutral"
         }
       ],
       "good": 2,
@@ -1508,19 +1905,19 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 0.99, 2/4 agree [chinese 1.29, japanese 2, thaiIndian 0, western -0.33]",
+          "result": "veryGood 0.99, 2/5 agree [chinese 1.29, japanese 2, korean 0, thaiIndian 0, western -0.33]",
           "split": [
             "work"
           ]
         },
         "topics": {
-          "health": "veryGood 1, 1/2 agree [chinese 1, thaiIndian 0]",
-          "home": "veryGood 1, 1/1 agree [chinese 1]",
-          "love": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "money": "veryGood 2, 2/2 agree [chinese 2, japanese 2]",
-          "study": "veryGood 2, 1/3 agree [chinese 2, thaiIndian 0, western 0]",
-          "travel": "veryGood 1, 1/2 agree [chinese 1, western 0]",
-          "work": "split 0, 1/3 agree [chinese 1, thaiIndian 0, western -1]"
+          "health": "veryGood 1, 1/3 agree [chinese 1, korean 0, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 1, korean 0]",
+          "love": "veryGood 1.5, 2/3 agree [chinese 1, japanese 2, korean 0]",
+          "money": "veryGood 2, 2/3 agree [chinese 2, japanese 2, korean 0]",
+          "study": "veryGood 2, 1/4 agree [chinese 2, korean 0, thaiIndian 0, western 0]",
+          "travel": "veryGood 1, 1/3 agree [chinese 1, korean 0, western 0]",
+          "work": "split 0, 1/4 agree [chinese 1, korean 0, thaiIndian 0, western -1]"
         }
       },
       "tone": "good",
@@ -1546,8 +1943,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 5th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
           "tone": "mixed",
           "topics": {
@@ -1559,7 +1956,7 @@
         {
           "art": "western",
           "term": "Uranus square your Sun (transits)",
-          "text": "A wave of sudden change is putting pressure on your core self, though it is fading.",
+          "text": "A wave of sudden change is putting pressure on your core self, though it is fading. You may feel it most around 2 Oct.",
           "title": "Focus on your core self",
           "tone": "hard",
           "topics": {
@@ -1583,6 +1980,29 @@
           "text": "",
           "title": "A month to reflect, study and rest",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 庚戌, from about 8 Oct",
+          "text": "It also brings speaking out, new ideas and breaking old habits. It is an even month, so pick one or two things and finish them. What helps you is metal energy (structure, clear rules and firm decisions). Go gently with your family background, where friction comes easily.",
+          "title": "Steady pay, saving and careful planning",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 8 Oct: 6 in the middle, 五黃 (5) south-east, 二黑 (2) north, 9 north-east",
+          "text": "No drilling or building work on the south-east side, nor on the north side, which stays quiet all year. Keep the north side bright, airy and tidy, for everyone’s health. The north-east side has good luck this month, best for celebrations and good news, so spend more time there.",
+          "title": "Keep the south-east side quiet and use the north-east side more",
+          "tone": "neutral"
         }
       ],
       "good": 0,
@@ -1604,17 +2024,17 @@
             "home"
           ],
           "none": [],
-          "result": "avoid -1, 1/4 agree [chinese 0, japanese 0, thaiIndian 0, western -1]",
+          "result": "avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 2/2 agree [chinese 0, japanese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "mixed 0, 1/1 agree [chinese 0]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "avoid -1, 1/4 agree [chinese 0, japanese 0, thaiIndian 0, western -1]"
+          "health": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "home": "mixed 0, 3/3 agree [chinese 0, japanese 0, korean 0]",
+          "love": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "money": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "study": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "work": "avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western -1]"
         }
       },
       "tone": "hard",
@@ -1640,8 +2060,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 9th and Saturn 4th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Jupiter, the planet of luck, now helps good fortune, teachers and long journeys. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
           "tone": "mixed",
           "topics": {
@@ -1676,17 +2096,40 @@
           "text": "",
           "title": "A month to push for results in work and money",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 辛亥, from about 7 Nov",
+          "text": "It also brings responsibility, titles, rules and reputation. It works in your favour, so ask, launch or decide now. What helps you is metal energy (structure, clear rules and firm decisions) and water energy (rest, reflection and going with the flow). Go gently with your personal life, where friction comes easily.",
+          "title": "Business chances, deals and travel",
+          "tone": "good",
+          "topics": {
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 2,
+            "study": 1,
+            "travel": 1,
+            "work": 2
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 7 Nov: 5 in the middle, 五黃 (5) centre, 二黑 (2) south-west, 9 south",
+          "text": "No drilling or building work in the middle of your home, nor on the north side, which stays quiet all year. Keep the south-west side bright, airy and tidy, for everyone’s health. The south side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.",
+          "title": "Keep the middle of your home quiet and use the south side more",
+          "tone": "neutral"
         }
       ],
-      "good": 0,
+      "good": 1,
       "hard": 1,
       "label": "November 2027",
       "month": 11,
       "together": {
         "overall": {
           "avoid": [],
-          "good": [],
-          "mixed": [
+          "good": [
+            "work",
             "money",
             "love",
             "health",
@@ -1694,23 +2137,22 @@
             "study",
             "home"
           ],
+          "mixed": [],
           "none": [],
-          "result": "split 0, 1/4 agree [chinese 0, japanese 1, thaiIndian 0, western -1]",
-          "split": [
-            "work"
-          ]
+          "result": "good 0.43, 2/5 agree [chinese 0, japanese 1, korean 1.29, thaiIndian 0, western -1]",
+          "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "mixed 0, 1/1 agree [chinese 0]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "split 0, 1/4 agree [chinese 0, japanese 1, thaiIndian 0, western -1]"
+          "health": "veryGood 1, 1/3 agree [chinese 0, korean 1, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "love": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "money": "veryGood 2, 1/2 agree [chinese 0, korean 2]",
+          "study": "veryGood 1, 1/3 agree [chinese 0, korean 1, thaiIndian 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "work": "veryGood 0.67, 2/5 agree [chinese 0, japanese 1, korean 2, thaiIndian 0, western -1]"
         }
       },
-      "tone": "mixed",
+      "tone": "good",
       "year": 2027
     },
     {
@@ -1733,8 +2175,8 @@
         },
         {
           "art": "vedic",
-          "term": "Sun mahadasha, Mercury antardasha (Vimshottari)",
-          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice.",
+          "term": "Sun mahadasha, Mercury antardasha (Vimshottari). Gochar: Jupiter 10th and Saturn 4th from your Moon",
+          "text": "Until 3 Jan 2028, the focus is learning, writing, trade and networking. Take a course, write things down and read contracts twice. Saturn is pressing on home life for now, so give home and rest more time.",
           "title": "Stepping up and being seen, with a turn of learning and connecting",
           "tone": "mixed",
           "topics": {
@@ -1771,42 +2213,64 @@
           "text": "",
           "title": "A month to finish things and clear the decks",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 壬子, from about 7 Dec",
+          "text": "It also brings pressure, challenge and tests of nerve. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow). Go gently with your plans for later life, where friction comes easily.",
+          "title": "Responsibility, titles, rules and reputation",
+          "tone": "good",
+          "topics": {
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 1,
+            "study": 1,
+            "travel": 1,
+            "work": 2
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "Month stars (流月) from about 7 Dec: 4 in the middle, 五黃 (5) north-west, 二黑 (2) east, 1 south-west",
+          "text": "No drilling or building work on the north-west side, nor on the north side, which stays quiet all year. Keep the east side bright, airy and tidy, for everyone’s health. The south-west side has good luck this month, best for career moves, learning and meeting people, so spend more time there.",
+          "title": "Keep the north-west side quiet and use the south-west side more",
+          "tone": "neutral"
         }
       ],
-      "good": 0,
+      "good": 1,
       "hard": 1,
       "label": "December 2027",
       "month": 12,
       "together": {
         "overall": {
-          "avoid": [
-            "work",
-            "money",
-            "health"
-          ],
+          "avoid": [],
           "good": [
+            "work",
             "love",
-            "study"
-          ],
-          "mixed": [
             "travel",
+            "study",
             "home"
           ],
+          "mixed": [],
           "none": [],
-          "result": "mixed -0.2, 3/3 agree [chinese 0, japanese -0.2, thaiIndian 0]",
-          "split": []
+          "result": "good 0.47, 1/4 agree [chinese 0, japanese -0.2, korean 1.14, thaiIndian 0]",
+          "split": [
+            "money",
+            "health"
+          ]
         },
         "topics": {
-          "health": "avoid -1, 1/3 agree [chinese 0, japanese -1, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "veryGood 1, 1/2 agree [chinese 0, japanese 1]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "avoid -1, 1/3 agree [chinese 0, japanese -1, thaiIndian 0]"
+          "health": "split 0, 1/4 agree [chinese 0, japanese -1, korean 1, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "love": "veryGood 1, 2/3 agree [chinese 0, japanese 1, korean 1]",
+          "money": "split 0, 1/3 agree [chinese 0, japanese -1, korean 1]",
+          "study": "veryGood 1, 2/4 agree [chinese 0, japanese 1, korean 1, thaiIndian 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "work": "veryGood 0.5, 1/4 agree [chinese 0, japanese -1, korean 2, thaiIndian 0]"
         }
       },
-      "tone": "mixed",
+      "tone": "good",
       "year": 2027
     }
   ],
@@ -1820,196 +2284,6 @@
 
 {
   "best": [
-    {
-      "arts": [
-        {
-          "art": "bazi",
-          "term": "เสาเดือน 甲辰 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน ช่วงนี้ต้องออกแรงมากกว่าปกติ ปลายเดือนเด่นเรื่องไอเดียใหม่และการหลุดจากกิจวัตรเดิม ช่วงนี้ไปได้ดี ระวังเรื่องครอบครัวและผู้ใหญ่",
-          "title": "เรื่องคนช่วยมาก่อน แล้วตามด้วยเรื่องไอเดียใหม่",
-          "tone": "mixed",
-          "topics": {
-            "health": 0,
-            "home": 0,
-            "love": 0,
-            "money": 0,
-            "study": 0,
-            "travel": 0,
-            "work": 0
-          }
-        },
-        {
-          "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
-          "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
-          "tone": "mixed",
-          "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
-          }
-        },
-        {
-          "art": "western",
-          "term": "ไม่มีดาวเดินช้าทำมุมใกล้กับดาวส่วนตัวของคุณ",
-          "text": "ไม่มีแรงใหญ่จากข้างนอกมากระทบ เดือนนี้จึงไปตามแรงของคุณเอง",
-          "title": "เดือนที่นิ่ง",
-          "tone": "neutral",
-          "topics": {}
-        },
-        {
-          "art": "ninestar",
-          "term": "ดาวของคุณอยู่ช่องตะวันตกเฉียงใต้ในผังของเดือน",
-          "text": "ผลมาช้า ควรวางรากฐานและทำงานอย่างสม่ำเสมอ เหมาะกับการดูแลสุขภาพและครอบครัว",
-          "title": "ช่วงวางรากฐาน",
-          "tone": "mixed",
-          "topics": {
-            "health": 1,
-            "home": 1,
-            "money": -1,
-            "work": 1
-          }
-        },
-        {
-          "art": "numerology",
-          "term": "เลขเดือนส่วนตัว 1",
-          "text": "",
-          "title": "เดือนนี้เหมาะจะเริ่มอะไรใหม่ และลงมือตามความคิดของตัวเอง",
-          "tone": "neutral"
-        }
-      ],
-      "good": 0,
-      "hard": 0,
-      "label": "เมษายน 2570",
-      "month": 4,
-      "together": {
-        "overall": {
-          "avoid": [
-            "money"
-          ],
-          "good": [
-            "work",
-            "health",
-            "home"
-          ],
-          "mixed": [
-            "love",
-            "travel",
-            "study"
-          ],
-          "none": [],
-          "result": "veryGood 0.5, 1/3 agree [chinese 0, japanese 0.5, thaiIndian 0]",
-          "split": []
-        },
-        "topics": {
-          "health": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "home": "veryGood 1, 1/2 agree [chinese 0, japanese 1]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]"
-        }
-      },
-      "tone": "good",
-      "year": 2027
-    },
-    {
-      "arts": [
-        {
-          "art": "bazi",
-          "term": "เสาเดือน 丙午 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องการตัดสินใจกล้าๆ และคู่แข่ง ปลายเดือนเด่นเรื่องเพื่อน หุ้นส่วน และการแข่งขันพอดีๆ ทั้งสองช่วงต้องออกแรงมากกว่าปกติ ระวังเรื่องลูกและแผนข้างหน้า",
-          "title": "เรื่องคู่แข่งมาก่อน แล้วตามด้วยเรื่องเพื่อน",
-          "tone": "hard",
-          "topics": {
-            "health": -1,
-            "home": -1,
-            "love": -1,
-            "money": -2,
-            "study": -1,
-            "travel": -1,
-            "work": -1
-          }
-        },
-        {
-          "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
-          "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
-          "tone": "mixed",
-          "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
-          }
-        },
-        {
-          "art": "western",
-          "term": "ไม่มีดาวเดินช้าทำมุมใกล้กับดาวส่วนตัวของคุณ",
-          "text": "ไม่มีแรงใหญ่จากข้างนอกมากระทบ เดือนนี้จึงไปตามแรงของคุณเอง",
-          "title": "เดือนที่นิ่ง",
-          "tone": "neutral",
-          "topics": {}
-        },
-        {
-          "art": "ninestar",
-          "term": "ดาวของคุณอยู่ช่องตะวันออกเฉียงใต้ในผังของเดือน",
-          "text": "การเจรจา การเดินทาง และหุ้นส่วนเป็นไปด้วยดี และชื่อเสียงของคุณกระจายออกไป ตอบรับคำชวนที่ใช่",
-          "title": "ช่วงเติบโตและได้เครือข่าย",
-          "tone": "good",
-          "topics": {
-            "love": 2,
-            "money": 1,
-            "travel": 2,
-            "work": 1
-          }
-        },
-        {
-          "art": "numerology",
-          "term": "เลขเดือนส่วนตัว 3",
-          "text": "",
-          "title": "เดือนนี้เหมาะจะสื่อสาร สร้างสรรค์ และสนุกกับเพื่อนฝูง",
-          "tone": "neutral"
-        }
-      ],
-      "good": 1,
-      "hard": 1,
-      "label": "มิถุนายน 2570",
-      "month": 6,
-      "together": {
-        "overall": {
-          "avoid": [
-            "money",
-            "health",
-            "study",
-            "home"
-          ],
-          "good": [
-            "love",
-            "travel"
-          ],
-          "mixed": [],
-          "none": [],
-          "result": "good 0.18, 1/3 agree [chinese -1.14, japanese 1.5, thaiIndian 0]",
-          "split": [
-            "work"
-          ]
-        },
-        "topics": {
-          "health": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
-          "home": "avoid -1, 1/1 agree [chinese -1]",
-          "love": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
-          "money": "avoid -0.5, 1/2 agree [chinese -2, japanese 1]",
-          "study": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
-          "travel": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
-          "work": "split 0, 1/3 agree [chinese -1, japanese 1, thaiIndian 0]"
-        }
-      },
-      "tone": "good",
-      "year": 2027
-    },
     {
       "arts": [
         {
@@ -2030,8 +2304,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 5 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
           "tone": "mixed",
           "topics": {
@@ -2043,7 +2317,7 @@
         {
           "art": "western",
           "term": "ดาวยูเรนัสจรทำมุมจตุโกณกับดาวอาทิตย์ของคุณ ดาวพฤหัสบดีจรเล็งดาวอาทิตย์ของคุณ และดาวพฤหัสบดีจรเล็งดาวพุธของคุณ (ดาวจร)",
-          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ แต่เริ่มจางลงแล้ว ช่วงเติบโตและมีโชค มาทดสอบตัวตนข้างในของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว ช่วงเติบโตและมีโชค มาทดสอบความคิดของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น",
+          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ แต่เริ่มจางลงแล้ว ช่วงเติบโตและมีโชค มาทดสอบตัวตนข้างในของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว ช่วงเติบโตและมีโชค มาทดสอบความคิดของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น น่าจะรู้สึกชัดสุดราววันที่ 10 และ 24 กันยายน",
           "title": "เรื่องที่เด่น: ตัวตนข้างในและความคิด",
           "tone": "hard",
           "topics": {
@@ -2069,6 +2343,29 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะใส่ใจบ้าน ครอบครัว และหน้าที่",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 己酉 เริ่มราววันที่ 8 กันยายน",
+          "text": "มีเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทางตามมาด้วย เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ ตัวช่วยคือธาตุทอง (ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด)",
+          "title": "เด่นเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอ",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 8 กันยายน ดาว 7 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันออก 二黑 (2) อยู่ทิศใต้ ดาว 1 อยู่ทิศตะวันออกเฉียงเหนือ",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันออกของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศใต้ของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันออกเฉียงเหนือของบ้านดวงดีเดือนนี้ ดีกับเรื่องงาน การเรียนรู้ และการเจอคนใหม่ๆ ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันออกของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันออกเฉียงเหนือให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 2,
@@ -2088,19 +2385,252 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 0.99, 2/4 agree [chinese 1.29, japanese 2, thaiIndian 0, western -0.33]",
+          "result": "veryGood 0.99, 2/5 agree [chinese 1.29, japanese 2, korean 0, thaiIndian 0, western -0.33]",
           "split": [
             "work"
           ]
         },
         "topics": {
-          "health": "veryGood 1, 1/2 agree [chinese 1, thaiIndian 0]",
-          "home": "veryGood 1, 1/1 agree [chinese 1]",
-          "love": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "money": "veryGood 2, 2/2 agree [chinese 2, japanese 2]",
-          "study": "veryGood 2, 1/3 agree [chinese 2, thaiIndian 0, western 0]",
-          "travel": "veryGood 1, 1/2 agree [chinese 1, western 0]",
-          "work": "split 0, 1/3 agree [chinese 1, thaiIndian 0, western -1]"
+          "health": "veryGood 1, 1/3 agree [chinese 1, korean 0, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 1, korean 0]",
+          "love": "veryGood 1.5, 2/3 agree [chinese 1, japanese 2, korean 0]",
+          "money": "veryGood 2, 2/3 agree [chinese 2, japanese 2, korean 0]",
+          "study": "veryGood 2, 1/4 agree [chinese 2, korean 0, thaiIndian 0, western 0]",
+          "travel": "veryGood 1, 1/3 agree [chinese 1, korean 0, western 0]",
+          "work": "split 0, 1/4 agree [chinese 1, korean 0, thaiIndian 0, western -1]"
+        }
+      },
+      "tone": "good",
+      "year": 2027
+    },
+    {
+      "arts": [
+        {
+          "art": "bazi",
+          "term": "เสาเดือน 辛亥 (月柱) เดือนจีนเริ่มราววันที่ 6",
+          "text": "ต้นเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงไปได้ดี ระวังเรื่องบ้านและคู่ครอง และเรื่องงาน มีคนช่วยในเรื่องงาน และเรื่องลูกและแผนข้างหน้า",
+          "title": "เรื่องโอกาสมาก่อน แล้วตามด้วยเรื่องตำแหน่ง",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "vedic",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
+          "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "study": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "western",
+          "term": "ดาวยูเรนัสจรทำมุมจตุโกณกับดาวอาทิตย์ของคุณ (ดาวจร)",
+          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ แต่เริ่มจางลงแล้ว",
+          "title": "เรื่องที่เด่น: ตัวตนข้างใน",
+          "tone": "hard",
+          "topics": {
+            "work": -1
+          }
+        },
+        {
+          "art": "ninestar",
+          "term": "ดาวของคุณอยู่ช่องใต้ในผังของเดือน",
+          "text": "คนเห็นคุณมากขึ้นทั้งด้านดีและไม่ดี และเรื่องที่ซ่อนไว้จะถูกเปิดเผย ซื่อตรงไว้และเลี่ยงการทะเลาะ",
+          "title": "ช่วงอยู่ในสายตาคน",
+          "tone": "mixed",
+          "topics": {
+            "work": 1
+          }
+        },
+        {
+          "art": "numerology",
+          "term": "เลขเดือนส่วนตัว 8",
+          "text": "",
+          "title": "เดือนนี้เหมาะจะเร่งให้ได้ผลเรื่องงานและเงิน",
+          "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 辛亥 เริ่มราววันที่ 7 พฤศจิกายน",
+          "text": "มีเรื่องความรับผิดชอบ ตำแหน่ง กฎระเบียบ และชื่อเสียงตามมาด้วย เดือนนี้เป็นใจให้คุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุทอง (ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด) และธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการปล่อยไปตามจังหวะ) เรื่องชีวิตส่วนตัวมักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "title": "เด่นเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทาง",
+          "tone": "good",
+          "topics": {
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 2,
+            "study": 1,
+            "travel": 1,
+            "work": 2
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 7 พฤศจิกายน ดาว 5 อยู่กลางผัง 五黃 (5) อยู่กลางผัง 二黑 (2) อยู่ทิศตะวันตกเฉียงใต้ ดาว 9 อยู่ทิศใต้",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมกลางบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันตกเฉียงใต้ของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศใต้ของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้ และยังเป็นทิศดีประจำตัวของคุณด้วย",
+          "title": "กลางบ้านให้เงียบไว้ แล้วใช้ทิศใต้ให้มากขึ้น",
+          "tone": "neutral"
+        }
+      ],
+      "good": 1,
+      "hard": 1,
+      "label": "พฤศจิกายน 2570",
+      "month": 11,
+      "together": {
+        "overall": {
+          "avoid": [],
+          "good": [
+            "work",
+            "money",
+            "love",
+            "health",
+            "travel",
+            "study",
+            "home"
+          ],
+          "mixed": [],
+          "none": [],
+          "result": "good 0.43, 2/5 agree [chinese 0, japanese 1, korean 1.29, thaiIndian 0, western -1]",
+          "split": []
+        },
+        "topics": {
+          "health": "veryGood 1, 1/3 agree [chinese 0, korean 1, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "love": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "money": "veryGood 2, 1/2 agree [chinese 0, korean 2]",
+          "study": "veryGood 1, 1/3 agree [chinese 0, korean 1, thaiIndian 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "work": "veryGood 0.67, 2/5 agree [chinese 0, japanese 1, korean 2, thaiIndian 0, western -1]"
+        }
+      },
+      "tone": "good",
+      "year": 2027
+    },
+    {
+      "arts": [
+        {
+          "art": "bazi",
+          "term": "เสาเดือน 壬子 (月柱) เดือนจีนเริ่มราววันที่ 6",
+          "text": "ต้นเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ทั้งสองช่วงไปได้ดี ระวังเรื่องลูกและแผนข้างหน้า มีคนช่วยในเรื่องครอบครัวและผู้ใหญ่",
+          "title": "เรื่องตำแหน่งมาก่อน แล้วตามด้วยเรื่องแรงกดดัน",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "vedic",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 10 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
+          "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "study": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "western",
+          "term": "ไม่มีดาวเดินช้าทำมุมใกล้กับดาวส่วนตัวของคุณ",
+          "text": "ไม่มีแรงใหญ่จากข้างนอกมากระทบ เดือนนี้จึงไปตามแรงของคุณเอง",
+          "title": "เดือนที่นิ่ง",
+          "tone": "neutral",
+          "topics": {}
+        },
+        {
+          "art": "ninestar",
+          "term": "ดาวของคุณอยู่ช่องเหนือในผังของเดือน",
+          "text": "งานคืบช้า ควรพัก เรียน และวางแผน เหมาะกับความรักแบบเงียบ ๆ และการทำงานกับใจตัวเอง",
+          "title": "ช่วงเงียบและแรงน้อย",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "love": 1,
+            "money": -1,
+            "study": 1,
+            "work": -1
+          }
+        },
+        {
+          "art": "numerology",
+          "term": "เลขเดือนส่วนตัว 9",
+          "text": "",
+          "title": "เดือนนี้เหมาะจะปิดงานที่ค้างและเก็บกวาดให้โล่ง",
+          "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 壬子 เริ่มราววันที่ 7 ธันวาคม",
+          "text": "มีเรื่องแรงกดดัน ความท้าทาย และบททดสอบความกล้าตามมาด้วย เดือนนี้เป็นใจให้คุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการปล่อยไปตามจังหวะ) เรื่องแผนชีวิตบั้นปลายมักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "title": "เด่นเรื่องความรับผิดชอบ ตำแหน่ง กฎระเบียบ และชื่อเสียง",
+          "tone": "good",
+          "topics": {
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 1,
+            "study": 1,
+            "travel": 1,
+            "work": 2
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 7 ธันวาคม ดาว 4 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันตกเฉียงเหนือ 二黑 (2) อยู่ทิศตะวันออก ดาว 1 อยู่ทิศตะวันตกเฉียงใต้",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันตกเฉียงเหนือของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันออกของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันตกเฉียงใต้ของบ้านดวงดีเดือนนี้ ดีกับเรื่องงาน การเรียนรู้ และการเจอคนใหม่ๆ ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันตกเฉียงเหนือของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันตกเฉียงใต้ให้มากขึ้น",
+          "tone": "neutral"
+        }
+      ],
+      "good": 1,
+      "hard": 1,
+      "label": "ธันวาคม 2570",
+      "month": 12,
+      "together": {
+        "overall": {
+          "avoid": [],
+          "good": [
+            "work",
+            "love",
+            "travel",
+            "study",
+            "home"
+          ],
+          "mixed": [],
+          "none": [],
+          "result": "good 0.47, 1/4 agree [chinese 0, japanese -0.2, korean 1.14, thaiIndian 0]",
+          "split": [
+            "money",
+            "health"
+          ]
+        },
+        "topics": {
+          "health": "split 0, 1/4 agree [chinese 0, japanese -1, korean 1, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "love": "veryGood 1, 2/3 agree [chinese 0, japanese 1, korean 1]",
+          "money": "split 0, 1/3 agree [chinese 0, japanese -1, korean 1]",
+          "study": "veryGood 1, 2/4 agree [chinese 0, japanese 1, korean 1, thaiIndian 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "work": "veryGood 0.5, 1/4 agree [chinese 0, japanese -1, korean 2, thaiIndian 0]"
         }
       },
       "tone": "good",
@@ -2119,6 +2649,18 @@
       "text": "ครอบครัว บ้าน และความสัมพันธ์ขึ้นมาอยู่กลางเวที ความผูกพันลึกขึ้น อาจเป็นการแต่งงาน บ้านใหม่ ลูก หรือหน้าที่ดูแลใครสักคน คนอื่นจะพึ่งคุณ เป็นปีที่อบอุ่นและลงหลักปักฐานได้ ถ้ารับผิดชอบโดยไม่เสียสละจนเป็นทุกข์",
       "title": "ตั้งแต่วันนี้: ปีแห่งบ้าน ความรัก และความรับผิดชอบ",
       "tone": "neutral"
+    },
+    {
+      "art": "vedic",
+      "date": {
+        "day": 25,
+        "month": 1,
+        "year": 2027
+      },
+      "term": "ดาวพฤหัสบดีจรเข้าราศีที่ 8 จากดวงจันทร์ของคุณ (โคจร)",
+      "text": "ช่วงนี้พึ่งตัวเองมากกว่าโชค และดูแลเรื่องเรื่องกะทันหันและเงินที่ใช้ร่วมกับคนอื่นให้ดี",
+      "title": "ดาวพฤหัสบดีย้ายไป โชคเบาลงหน่อย",
+      "tone": "mixed"
     },
     {
       "art": "bazi",
@@ -2143,6 +2685,30 @@
       "text": "เรื่องใหญ่ที่เริ่มใหม่ตอนนี้มีความเสี่ยง ควรทำเรื่องที่เริ่มไว้ให้เสร็จและมองเข้าข้างใน",
       "title": "ทั้งปีเป็นช่วงจุดเปลี่ยน",
       "tone": "mixed"
+    },
+    {
+      "art": "saju",
+      "date": {
+        "day": 4,
+        "month": 2,
+        "year": 2027
+      },
+      "term": "세운 (歲運) ปี 丁未 นับจาก 입춘",
+      "text": "ปีนี้เด่นเรื่องความเป็นอิสระและการยืนได้ด้วยตัวเอง มีเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอตามมาด้วย ปีนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
+      "title": "ขึ้นปีใหม่แบบเกาหลี เป็นปีที่ควรระวังหน่อย",
+      "tone": "hard"
+    },
+    {
+      "art": "flyingstars",
+      "date": {
+        "day": 4,
+        "month": 2,
+        "year": 2027
+      },
+      "term": "ดาวเหินประจำปี 2570 (流年) นับจาก 立春 ดาว 9 อยู่กลางผัง 五黃 (5) อยู่ทิศเหนือ 二黑 (2) อยู่ทิศตะวันตก ดาว 1 อยู่ทิศตะวันตกเฉียงเหนือ",
+      "text": "ไปจนถึงต้นเดือนกุมภาพันธ์ 2571 อย่าเจาะหรือต่อเติมทิศเหนือของบ้าน รวมถึงทิศตะวันตกเฉียงใต้ ทิศตะวันออกเฉียงเหนือ และทิศตะวันตก ถ้ามีอะไรเสียก็ซ่อมได้ แค่ทำให้เสร็จเร็วๆ ทิศตะวันตกของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันตกเฉียงเหนือของบ้านดวงดีทั้งปี ดีกับเรื่องงาน การเรียนรู้ และการเจอคนใหม่ๆ ใช้ตรงนั้นให้มากขึ้นได้",
+      "title": "ขึ้นปีใหม่ของฮวงจุ้ย ทิศเหนือของบ้านให้เงียบไว้",
+      "tone": "neutral"
     },
     {
       "art": "western",
@@ -2193,6 +2759,18 @@
       "tone": "mixed"
     },
     {
+      "art": "vedic",
+      "date": {
+        "day": 26,
+        "month": 6,
+        "year": 2027
+      },
+      "term": "ดาวพฤหัสบดีจรเข้าราศีที่ 9 จากดวงจันทร์ของคุณ (โคจร)",
+      "text": "ดาวพฤหัสบดีเป็นดาวแห่งโชคและการเติบโต มีโอกาสในเรื่องนี้เข้ามาก็รับไว้",
+      "title": "ดาวพฤหัสบดีเริ่มหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล",
+      "tone": "good"
+    },
+    {
       "art": "western",
       "date": {
         "day": 7,
@@ -2203,6 +2781,18 @@
       "text": "ไปจนถึง 28 ต.ค. 2570 เรื่องคลาดเคลื่อนและล่าช้าเกิดง่ายกว่าปกติ เหมาะกับการทบทวนและเก็บงานให้จบ",
       "title": "ตรวจข้อความ แผนเดินทาง และสัญญาให้ดีอีกรอบ",
       "tone": "mixed"
+    },
+    {
+      "art": "vedic",
+      "date": {
+        "day": 26,
+        "month": 11,
+        "year": 2027
+      },
+      "term": "ดาวพฤหัสบดีจรเข้าราศีที่ 10 จากดวงจันทร์ของคุณ (โคจร)",
+      "text": "ดาวพฤหัสบดีเป็นดาวแห่งโชคและการเติบโต เรื่องนี้จะเด่นขึ้น ไม่ได้ง่ายหรือยากเป็นพิเศษ แบ่งเวลาให้หน่อย",
+      "title": "ดาวพฤหัสบดีย้ายมาที่เรื่องการงานและชื่อเสียง",
+      "tone": "neutral"
     }
   ],
   "hardest": [
@@ -2226,8 +2816,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวเสาร์ (วิมโศตรี)",
-          "text": "ไปจนถึง 26 ก.พ. 2027 ระวังความล่าช้า ภาระหนัก หรือความเหนื่อยล้า เลือกงานระยะยาว แล้วทำต่อเนื่องไปเรื่อยๆ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวเสาร์ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 8 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 26 ก.พ. 2570 ระวังความล่าช้า ภาระหนัก หรือความเหนื่อยล้า เลือกงานระยะยาว แล้วทำต่อเนื่องไปเรื่อยๆ ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องงานหนักที่อยู่ได้นานแทรกเข้ามา",
           "tone": "hard",
           "topics": {
@@ -2238,7 +2828,7 @@
         {
           "art": "western",
           "term": "ดาวเสาร์จรกุมดาวอังคารของคุณ (ดาวจร)",
-          "text": "ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่แรงผลักดันของคุณ และกำลังแรงขึ้น",
+          "text": "ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่แรงผลักดันของคุณ และกำลังแรงขึ้น น่าจะรู้สึกชัดสุดราววันที่ 28 กุมภาพันธ์",
           "title": "เรื่องที่เด่น: แรงผลักดัน",
           "tone": "hard",
           "topics": {
@@ -2262,6 +2852,29 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะเร่งให้ได้ผลเรื่องงานและเงิน",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 壬寅 เริ่มราววันที่ 4 กุมภาพันธ์",
+          "text": "มีเรื่องการเรียน งานเอกสาร วุฒิการศึกษา และการได้คนช่วยตามมาด้วย เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการปล่อยไปตามจังหวะ)",
+          "title": "เด่นเรื่องความรับผิดชอบ ตำแหน่ง กฎระเบียบ และชื่อเสียง",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 4 กุมภาพันธ์ ดาว 5 อยู่กลางผัง 五黃 (5) อยู่กลางผัง 二黑 (2) อยู่ทิศตะวันตกเฉียงใต้ ดาว 9 อยู่ทิศใต้",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมกลางบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันตกเฉียงใต้ของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศใต้ของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้ และยังเป็นทิศดีประจำตัวของคุณด้วย",
+          "title": "กลางบ้านให้เงียบไว้ แล้วใช้ทิศใต้ให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 0,
@@ -2282,17 +2895,17 @@
           "good": [],
           "mixed": [],
           "none": [],
-          "result": "avoid -0.89, 3/4 agree [chinese -1.57, japanese 1, thaiIndian -2, western -1]",
+          "result": "avoid -0.89, 3/5 agree [chinese -1.57, japanese 1, korean 0, thaiIndian -2, western -1]",
           "split": []
         },
         "topics": {
-          "health": "avoid -1.67, 3/3 agree [chinese -2, thaiIndian -2, western -1]",
-          "home": "avoid -2, 1/1 agree [chinese -2]",
-          "love": "avoid -1, 1/1 agree [chinese -1]",
-          "money": "avoid -1, 1/1 agree [chinese -1]",
-          "study": "avoid -2, 1/1 agree [chinese -2]",
-          "travel": "avoid -1, 1/1 agree [chinese -1]",
-          "work": "avoid -1, 3/4 agree [chinese -2, japanese 1, thaiIndian -2, western -1]"
+          "health": "avoid -1.67, 3/4 agree [chinese -2, korean 0, thaiIndian -2, western -1]",
+          "home": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "love": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "money": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "study": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "travel": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "work": "avoid -1, 3/5 agree [chinese -2, japanese 1, korean 0, thaiIndian -2, western -1]"
         }
       },
       "tone": "hard",
@@ -2318,8 +2931,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 5 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
           "tone": "mixed",
           "topics": {
@@ -2356,10 +2969,33 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะทำงานสม่ำเสมอและจัดระเบียบ",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 丁未 เริ่มราววันที่ 7 กรกฎาคม",
+          "text": "มีเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
+          "title": "เด่นเรื่องความเป็นอิสระและการยืนได้ด้วยตัวเอง",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -2,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 7 กรกฎาคม ดาว 9 อยู่กลางผัง 五黃 (5) อยู่ทิศเหนือ 二黑 (2) อยู่ทิศตะวันตก ดาว 1 อยู่ทิศตะวันตกเฉียงเหนือ",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศเหนือของบ้าน ตรงนี้ต้องให้เงียบทั้งปีอยู่แล้ว ทิศตะวันตกของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันตกเฉียงเหนือของบ้านดวงดีเดือนนี้ ดีกับเรื่องงาน การเรียนรู้ และการเจอคนใหม่ๆ ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศเหนือของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันตกเฉียงเหนือให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 0,
-      "hard": 1,
+      "hard": 2,
       "label": "กรกฎาคม 2570",
       "month": 7,
       "together": {
@@ -2367,27 +3003,26 @@
           "avoid": [
             "work",
             "money",
-            "travel"
-          ],
-          "good": [],
-          "mixed": [
             "love",
             "health",
+            "travel",
             "study",
             "home"
           ],
+          "good": [],
+          "mixed": [],
           "none": [],
-          "result": "avoid -1, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]",
+          "result": "avoid -1.05, 3/5 agree [chinese 0, japanese -1, korean -1.14, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "work": "avoid -1, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]"
+          "health": "avoid -1, 1/3 agree [chinese 0, korean -1, thaiIndian 0]",
+          "home": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "love": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "money": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "study": "avoid -2, 1/3 agree [chinese 0, korean -2, thaiIndian 0]",
+          "travel": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "work": "avoid -1, 3/5 agree [chinese 0, japanese -1, korean -1, thaiIndian 0, western -1]"
         }
       },
       "tone": "hard",
@@ -2413,8 +3048,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 5 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
           "tone": "mixed",
           "topics": {
@@ -2426,7 +3061,7 @@
         {
           "art": "western",
           "term": "ดาวยูเรนัสจรทำมุมจตุโกณกับดาวอาทิตย์ของคุณ (ดาวจร)",
-          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ แต่เริ่มจางลงแล้ว",
+          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ แต่เริ่มจางลงแล้ว น่าจะรู้สึกชัดสุดราววันที่ 2 ตุลาคม",
           "title": "เรื่องที่เด่น: ตัวตนข้างใน",
           "tone": "hard",
           "topics": {
@@ -2450,6 +3085,29 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะใคร่ครวญ เรียนรู้ และพักผ่อน",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 庚戌 เริ่มราววันที่ 8 ตุลาคม",
+          "text": "มีเรื่องการกล้าพูด ความคิดใหม่ และการเลิกนิสัยเก่าตามมาด้วย เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ ตัวช่วยคือธาตุทอง (ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด) เรื่องพื้นเพครอบครัวมักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "title": "เด่นเรื่องรายได้ประจำ การออมเงิน และการวางแผนอย่างรอบคอบ",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 8 ตุลาคม ดาว 6 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันออกเฉียงใต้ 二黑 (2) อยู่ทิศเหนือ ดาว 9 อยู่ทิศตะวันออกเฉียงเหนือ",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันออกเฉียงใต้ของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศเหนือของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันออกเฉียงเหนือของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันออกเฉียงใต้ของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันออกเฉียงเหนือให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 0,
@@ -2471,17 +3129,17 @@
             "home"
           ],
           "none": [],
-          "result": "avoid -1, 1/4 agree [chinese 0, japanese 0, thaiIndian 0, western -1]",
+          "result": "avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 2/2 agree [chinese 0, japanese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "mixed 0, 1/1 agree [chinese 0]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "avoid -1, 1/4 agree [chinese 0, japanese 0, thaiIndian 0, western -1]"
+          "health": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "home": "mixed 0, 3/3 agree [chinese 0, japanese 0, korean 0]",
+          "love": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "money": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "study": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "work": "avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western -1]"
         }
       },
       "tone": "hard",
@@ -2509,8 +3167,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวเสาร์ (วิมโศตรี)",
-          "text": "ไปจนถึง 26 ก.พ. 2027 ระวังความล่าช้า ภาระหนัก หรือความเหนื่อยล้า เลือกงานระยะยาว แล้วทำต่อเนื่องไปเรื่อยๆ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวเสาร์ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 26 ก.พ. 2570 ระวังความล่าช้า ภาระหนัก หรือความเหนื่อยล้า เลือกงานระยะยาว แล้วทำต่อเนื่องไปเรื่อยๆ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องงานหนักที่อยู่ได้นานแทรกเข้ามา",
           "tone": "hard",
           "topics": {
@@ -2543,6 +3201,29 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะใคร่ครวญ เรียนรู้ และพักผ่อน",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 辛丑 เริ่มราววันที่ 5 มกราคม",
+          "text": "มีเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอตามมาด้วย เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ ตัวช่วยคือธาตุทอง (ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด)",
+          "title": "เด่นเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทาง",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 5 มกราคม ดาว 6 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันออกเฉียงใต้ 二黑 (2) อยู่ทิศเหนือ ดาว 9 อยู่ทิศตะวันออกเฉียงเหนือ",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันออกเฉียงใต้ของบ้าน รวมถึงทิศใต้ที่ต้องให้เงียบทั้งปี ทิศเหนือของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันออกเฉียงเหนือของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันออกเฉียงใต้ของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันออกเฉียงเหนือให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 1,
@@ -2564,17 +3245,17 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "avoid -0.35, 1/3 agree [chinese 1.29, japanese 0, thaiIndian -2]",
+          "result": "avoid -0.35, 1/4 agree [chinese 1.29, japanese 0, korean 0, thaiIndian -2]",
           "split": []
         },
         "topics": {
-          "health": "avoid -0.5, 1/2 agree [chinese 1, thaiIndian -2]",
-          "home": "veryGood 1, 1/2 agree [chinese 1, japanese 0]",
-          "love": "veryGood 1, 1/1 agree [chinese 1]",
-          "money": "veryGood 2, 1/1 agree [chinese 2]",
-          "study": "veryGood 2, 1/1 agree [chinese 2]",
-          "travel": "veryGood 1, 1/1 agree [chinese 1]",
-          "work": "avoid -0.5, 1/3 agree [chinese 1, japanese 0, thaiIndian -2]"
+          "health": "avoid -0.5, 1/3 agree [chinese 1, korean 0, thaiIndian -2]",
+          "home": "veryGood 1, 1/3 agree [chinese 1, japanese 0, korean 0]",
+          "love": "veryGood 1, 1/2 agree [chinese 1, korean 0]",
+          "money": "veryGood 2, 1/2 agree [chinese 2, korean 0]",
+          "study": "veryGood 2, 1/2 agree [chinese 2, korean 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 1, korean 0]",
+          "work": "avoid -0.5, 1/4 agree [chinese 1, japanese 0, korean 0, thaiIndian -2]"
         }
       },
       "tone": "hard",
@@ -2600,8 +3281,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวเสาร์ (วิมโศตรี)",
-          "text": "ไปจนถึง 26 ก.พ. 2027 ระวังความล่าช้า ภาระหนัก หรือความเหนื่อยล้า เลือกงานระยะยาว แล้วทำต่อเนื่องไปเรื่อยๆ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวเสาร์ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 8 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 26 ก.พ. 2570 ระวังความล่าช้า ภาระหนัก หรือความเหนื่อยล้า เลือกงานระยะยาว แล้วทำต่อเนื่องไปเรื่อยๆ ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องงานหนักที่อยู่ได้นานแทรกเข้ามา",
           "tone": "hard",
           "topics": {
@@ -2612,7 +3293,7 @@
         {
           "art": "western",
           "term": "ดาวเสาร์จรกุมดาวอังคารของคุณ (ดาวจร)",
-          "text": "ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่แรงผลักดันของคุณ และกำลังแรงขึ้น",
+          "text": "ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่แรงผลักดันของคุณ และกำลังแรงขึ้น น่าจะรู้สึกชัดสุดราววันที่ 28 กุมภาพันธ์",
           "title": "เรื่องที่เด่น: แรงผลักดัน",
           "tone": "hard",
           "topics": {
@@ -2636,6 +3317,29 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะเร่งให้ได้ผลเรื่องงานและเงิน",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 壬寅 เริ่มราววันที่ 4 กุมภาพันธ์",
+          "text": "มีเรื่องการเรียน งานเอกสาร วุฒิการศึกษา และการได้คนช่วยตามมาด้วย เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการปล่อยไปตามจังหวะ)",
+          "title": "เด่นเรื่องความรับผิดชอบ ตำแหน่ง กฎระเบียบ และชื่อเสียง",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 4 กุมภาพันธ์ ดาว 5 อยู่กลางผัง 五黃 (5) อยู่กลางผัง 二黑 (2) อยู่ทิศตะวันตกเฉียงใต้ ดาว 9 อยู่ทิศใต้",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมกลางบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันตกเฉียงใต้ของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศใต้ของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้ และยังเป็นทิศดีประจำตัวของคุณด้วย",
+          "title": "กลางบ้านให้เงียบไว้ แล้วใช้ทิศใต้ให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 0,
@@ -2656,17 +3360,17 @@
           "good": [],
           "mixed": [],
           "none": [],
-          "result": "avoid -0.89, 3/4 agree [chinese -1.57, japanese 1, thaiIndian -2, western -1]",
+          "result": "avoid -0.89, 3/5 agree [chinese -1.57, japanese 1, korean 0, thaiIndian -2, western -1]",
           "split": []
         },
         "topics": {
-          "health": "avoid -1.67, 3/3 agree [chinese -2, thaiIndian -2, western -1]",
-          "home": "avoid -2, 1/1 agree [chinese -2]",
-          "love": "avoid -1, 1/1 agree [chinese -1]",
-          "money": "avoid -1, 1/1 agree [chinese -1]",
-          "study": "avoid -2, 1/1 agree [chinese -2]",
-          "travel": "avoid -1, 1/1 agree [chinese -1]",
-          "work": "avoid -1, 3/4 agree [chinese -2, japanese 1, thaiIndian -2, western -1]"
+          "health": "avoid -1.67, 3/4 agree [chinese -2, korean 0, thaiIndian -2, western -1]",
+          "home": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "love": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "money": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "study": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "travel": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "work": "avoid -1, 3/5 agree [chinese -2, japanese 1, korean 0, thaiIndian -2, western -1]"
         }
       },
       "tone": "hard",
@@ -2692,20 +3396,20 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 8 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
+            "health": -1,
+            "study": -1,
+            "work": -1
           }
         },
         {
           "art": "western",
           "term": "ดาวเสาร์จรทำมุมโยคกับดาวศุกร์ของคุณและดาวเสาร์จรกุมดาวอังคารของคุณ (ดาวจร)",
-          "text": "ช่วงงานหนักและความรับผิดชอบ เปิดโอกาสให้ชีวิตรักของคุณ แต่เริ่มจางลงแล้ว ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่แรงผลักดันของคุณ แต่เริ่มจางลงแล้ว",
+          "text": "ช่วงงานหนักและความรับผิดชอบ เปิดโอกาสให้ชีวิตรักของคุณ แต่เริ่มจางลงแล้ว ช่วงงานหนักและความรับผิดชอบ มาตกตรงที่แรงผลักดันของคุณ แต่เริ่มจางลงแล้ว น่าจะรู้สึกชัดสุดราววันที่ 4 มีนาคม",
           "title": "เรื่องที่เด่น: ชีวิตรักและแรงผลักดัน",
           "tone": "mixed",
           "topics": {
@@ -2735,10 +3439,33 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะปิดงานที่ค้างและเก็บกวาดให้โล่ง",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 癸卯 เริ่มราววันที่ 6 มีนาคม",
+          "text": "มีเรื่องความรู้แปลกใหม่ ลางสังหรณ์ และทักษะเฉพาะทางตามมาด้วย เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการปล่อยไปตามจังหวะ)",
+          "title": "เด่นเรื่องแรงกดดัน ความท้าทาย และบททดสอบความกล้า",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 6 มีนาคม ดาว 4 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันตกเฉียงเหนือ 二黑 (2) อยู่ทิศตะวันออก ดาว 1 อยู่ทิศตะวันตกเฉียงใต้",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันตกเฉียงเหนือของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันออกของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันตกเฉียงใต้ของบ้านดวงดีเดือนนี้ ดีกับเรื่องงาน การเรียนรู้ และการเจอคนใหม่ๆ ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันตกเฉียงเหนือของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันตกเฉียงใต้ให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 0,
-      "hard": 2,
+      "hard": 3,
       "label": "มีนาคม 2570",
       "month": 3,
       "together": {
@@ -2755,19 +3482,19 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "avoid -0.59, 1/4 agree [chinese -1.57, japanese -0.2, thaiIndian 0, western 0]",
+          "result": "avoid -0.69, 2/5 agree [chinese -1.57, japanese -0.2, korean 0, thaiIndian -1, western 0]",
           "split": [
             "money"
           ]
         },
         "topics": {
-          "health": "avoid -1.33, 3/4 agree [chinese -2, japanese -1, thaiIndian 0, western -1]",
-          "home": "avoid -2, 1/1 agree [chinese -2]",
-          "love": "good 0.33, 2/3 agree [chinese -1, japanese 1, western 1]",
-          "money": "split -0.33, 2/3 agree [chinese -1, japanese -1, western 1]",
-          "study": "avoid -0.5, 1/3 agree [chinese -2, japanese 1, thaiIndian 0]",
-          "travel": "avoid -1, 1/1 agree [chinese -1]",
-          "work": "avoid -1.33, 3/4 agree [chinese -2, japanese -1, thaiIndian 0, western -1]"
+          "health": "avoid -1.25, 4/5 agree [chinese -2, japanese -1, korean 0, thaiIndian -1, western -1]",
+          "home": "avoid -2, 1/2 agree [chinese -2, korean 0]",
+          "love": "good 0.33, 2/4 agree [chinese -1, japanese 1, korean 0, western 1]",
+          "money": "split -0.33, 2/4 agree [chinese -1, japanese -1, korean 0, western 1]",
+          "study": "avoid -0.67, 2/4 agree [chinese -2, japanese 1, korean 0, thaiIndian -1]",
+          "travel": "avoid -1, 1/2 agree [chinese -1, korean 0]",
+          "work": "avoid -1.25, 4/5 agree [chinese -2, japanese -1, korean 0, thaiIndian -1, western -1]"
         }
       },
       "tone": "hard",
@@ -2793,14 +3520,14 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 8 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
+            "health": -1,
+            "study": -1,
+            "work": -1
           }
         },
         {
@@ -2830,42 +3557,64 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะเริ่มอะไรใหม่ และลงมือตามความคิดของตัวเอง",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 甲辰 เริ่มราววันที่ 5 เมษายน",
+          "text": "มีเรื่องการกล้าพูด ความคิดใหม่ และการเลิกนิสัยเก่าตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
+          "title": "เด่นเรื่องการเรียน งานเอกสาร วุฒิการศึกษา และการได้คนช่วย",
+          "tone": "hard",
+          "topics": {
+            "health": -2,
+            "home": -2,
+            "love": -1,
+            "money": -1,
+            "study": -2,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 5 เมษายน ดาว 3 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันตก 二黑 (2) อยู่ทิศตะวันออกเฉียงใต้ ดาว 9 อยู่ทิศตะวันตกเฉียงใต้",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันตกของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันออกเฉียงใต้ของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันตกเฉียงใต้ของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันตกของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันตกเฉียงใต้ให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 0,
-      "hard": 0,
+      "hard": 2,
       "label": "เมษายน 2570",
       "month": 4,
       "together": {
         "overall": {
           "avoid": [
-            "money"
-          ],
-          "good": [
-            "work",
+            "money",
+            "love",
             "health",
+            "travel",
+            "study",
             "home"
           ],
-          "mixed": [
-            "love",
-            "travel",
-            "study"
-          ],
+          "good": [],
+          "mixed": [],
           "none": [],
-          "result": "veryGood 0.5, 1/3 agree [chinese 0, japanese 0.5, thaiIndian 0]",
-          "split": []
+          "result": "avoid -0.64, 2/4 agree [chinese 0, japanese 0.5, korean -1.43, thaiIndian -1]",
+          "split": [
+            "work"
+          ]
         },
         "topics": {
-          "health": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "home": "veryGood 1, 1/2 agree [chinese 0, japanese 1]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]"
+          "health": "avoid -0.67, 2/4 agree [chinese 0, japanese 1, korean -2, thaiIndian -1]",
+          "home": "avoid -0.5, 1/3 agree [chinese 0, japanese 1, korean -2]",
+          "love": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "money": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "study": "avoid -1.5, 2/3 agree [chinese 0, korean -2, thaiIndian -1]",
+          "travel": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "work": "split -0.33, 2/4 agree [chinese 0, japanese 1, korean -1, thaiIndian -1]"
         }
       },
-      "tone": "good",
+      "tone": "hard",
       "year": 2027
     },
     {
@@ -2888,14 +3637,14 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 8 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
+            "health": -1,
+            "study": -1,
+            "work": -1
           }
         },
         {
@@ -2924,10 +3673,33 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะช้าลง ร่วมมือกับคนอื่น และดูแลรายละเอียด",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 乙巳 เริ่มราววันที่ 6 พฤษภาคม",
+          "text": "มีเรื่องการแข่งขัน การกล้าได้กล้าเสีย และเงินที่มาแล้วก็ไปตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
+          "title": "เด่นเรื่องความรู้แปลกใหม่ ลางสังหรณ์ และทักษะเฉพาะทาง",
+          "tone": "hard",
+          "topics": {
+            "health": -2,
+            "home": -2,
+            "love": -1,
+            "money": -2,
+            "study": -2,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 6 พฤษภาคม ดาว 2 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันออกเฉียงเหนือ 二黑 (2) อยู่กลางผัง ดาว 9 อยู่ทิศตะวันออก",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันออกเฉียงเหนือของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี กลางบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันออกของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้ และยังเป็นทิศดีประจำตัวของคุณด้วย",
+          "title": "ทิศตะวันออกเฉียงเหนือของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันออกให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 1,
-      "hard": 1,
+      "hard": 3,
       "label": "พฤษภาคม 2570",
       "month": 5,
       "together": {
@@ -2939,27 +3711,26 @@
             "study",
             "home"
           ],
-          "good": [
-            "work"
-          ],
+          "good": [],
           "mixed": [],
           "none": [],
-          "result": "split -0.12, 1/3 agree [chinese -1.57, japanese 1.33, thaiIndian 0]",
+          "result": "avoid -0.7, 3/4 agree [chinese -1.57, japanese 1.33, korean -1.57, thaiIndian -1]",
           "split": [
+            "work",
             "travel"
           ]
         },
         "topics": {
-          "health": "avoid -2, 1/2 agree [chinese -2, thaiIndian 0]",
-          "home": "avoid -2, 1/1 agree [chinese -2]",
-          "love": "avoid -1, 1/1 agree [chinese -1]",
-          "money": "avoid -2, 1/1 agree [chinese -2]",
-          "study": "avoid -0.5, 1/3 agree [chinese -2, japanese 1, thaiIndian 0]",
-          "travel": "split 0, 1/2 agree [chinese -1, japanese 1]",
-          "work": "veryGood 0.5, 1/3 agree [chinese -1, japanese 2, thaiIndian 0]"
+          "health": "avoid -1.67, 3/3 agree [chinese -2, korean -2, thaiIndian -1]",
+          "home": "avoid -2, 2/2 agree [chinese -2, korean -2]",
+          "love": "avoid -1, 2/2 agree [chinese -1, korean -1]",
+          "money": "avoid -2, 2/2 agree [chinese -2, korean -2]",
+          "study": "avoid -1, 3/4 agree [chinese -2, japanese 1, korean -2, thaiIndian -1]",
+          "travel": "split -0.33, 2/3 agree [chinese -1, japanese 1, korean -1]",
+          "work": "split -0.25, 3/4 agree [chinese -1, japanese 2, korean -1, thaiIndian -1]"
         }
       },
-      "tone": "mixed",
+      "tone": "hard",
       "year": 2027
     },
     {
@@ -2982,14 +3753,14 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 8 และดาวเสาร์อยู่ราศีที่ 5 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
-            "health": 0,
-            "study": 0,
-            "work": 0
+            "health": -1,
+            "study": -1,
+            "work": -1
           }
         },
         {
@@ -3019,42 +3790,64 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะสื่อสาร สร้างสรรค์ และสนุกกับเพื่อนฝูง",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 丙午 เริ่มราววันที่ 6 มิถุนายน",
+          "text": "มีเรื่องความเป็นอิสระและการยืนได้ด้วยตัวเองตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
+          "title": "เด่นเรื่องการแข่งขัน การกล้าได้กล้าเสีย และเงินที่มาแล้วก็ไป",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -2,
+            "study": -1,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 6 มิถุนายน ดาว 1 อยู่กลางผัง 五黃 (5) อยู่ทิศใต้ 二黑 (2) อยู่ทิศตะวันตกเฉียงเหนือ ดาว 9 อยู่ทิศตะวันออกเฉียงใต้",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศใต้ของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันตกเฉียงเหนือของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันออกเฉียงใต้ของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้ และยังเป็นทิศดีประจำตัวของคุณด้วย",
+          "title": "ทิศใต้ของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันออกเฉียงใต้ให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 1,
-      "hard": 1,
+      "hard": 3,
       "label": "มิถุนายน 2570",
       "month": 6,
       "together": {
         "overall": {
           "avoid": [
+            "work",
             "money",
             "health",
             "study",
             "home"
           ],
-          "good": [
-            "love",
-            "travel"
-          ],
+          "good": [],
           "mixed": [],
           "none": [],
-          "result": "good 0.18, 1/3 agree [chinese -1.14, japanese 1.5, thaiIndian 0]",
+          "result": "avoid -0.44, 3/4 agree [chinese -1.14, japanese 1.5, korean -1.14, thaiIndian -1]",
           "split": [
-            "work"
+            "love",
+            "travel"
           ]
         },
         "topics": {
-          "health": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
-          "home": "avoid -1, 1/1 agree [chinese -1]",
-          "love": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
-          "money": "avoid -0.5, 1/2 agree [chinese -2, japanese 1]",
-          "study": "avoid -1, 1/2 agree [chinese -1, thaiIndian 0]",
-          "travel": "veryGood 0.5, 1/2 agree [chinese -1, japanese 2]",
-          "work": "split 0, 1/3 agree [chinese -1, japanese 1, thaiIndian 0]"
+          "health": "avoid -1, 3/3 agree [chinese -1, korean -1, thaiIndian -1]",
+          "home": "avoid -1, 2/2 agree [chinese -1, korean -1]",
+          "love": "split 0, 2/3 agree [chinese -1, japanese 2, korean -1]",
+          "money": "avoid -1, 2/3 agree [chinese -2, japanese 1, korean -2]",
+          "study": "avoid -1, 3/3 agree [chinese -1, korean -1, thaiIndian -1]",
+          "travel": "split 0, 2/3 agree [chinese -1, japanese 2, korean -1]",
+          "work": "avoid -0.5, 3/4 agree [chinese -1, japanese 1, korean -1, thaiIndian -1]"
         }
       },
-      "tone": "good",
+      "tone": "hard",
       "year": 2027
     },
     {
@@ -3077,8 +3870,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 5 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
           "tone": "mixed",
           "topics": {
@@ -3115,10 +3908,33 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะทำงานสม่ำเสมอและจัดระเบียบ",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 丁未 เริ่มราววันที่ 7 กรกฎาคม",
+          "text": "มีเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
+          "title": "เด่นเรื่องความเป็นอิสระและการยืนได้ด้วยตัวเอง",
+          "tone": "hard",
+          "topics": {
+            "health": -1,
+            "home": -1,
+            "love": -1,
+            "money": -1,
+            "study": -2,
+            "travel": -1,
+            "work": -1
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 7 กรกฎาคม ดาว 9 อยู่กลางผัง 五黃 (5) อยู่ทิศเหนือ 二黑 (2) อยู่ทิศตะวันตก ดาว 1 อยู่ทิศตะวันตกเฉียงเหนือ",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศเหนือของบ้าน ตรงนี้ต้องให้เงียบทั้งปีอยู่แล้ว ทิศตะวันตกของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันตกเฉียงเหนือของบ้านดวงดีเดือนนี้ ดีกับเรื่องงาน การเรียนรู้ และการเจอคนใหม่ๆ ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศเหนือของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันตกเฉียงเหนือให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 0,
-      "hard": 1,
+      "hard": 2,
       "label": "กรกฎาคม 2570",
       "month": 7,
       "together": {
@@ -3126,27 +3942,26 @@
           "avoid": [
             "work",
             "money",
-            "travel"
-          ],
-          "good": [],
-          "mixed": [
             "love",
             "health",
+            "travel",
             "study",
             "home"
           ],
+          "good": [],
+          "mixed": [],
           "none": [],
-          "result": "avoid -1, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]",
+          "result": "avoid -1.05, 3/5 agree [chinese 0, japanese -1, korean -1.14, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "work": "avoid -1, 2/4 agree [chinese 0, japanese -1, thaiIndian 0, western -1]"
+          "health": "avoid -1, 1/3 agree [chinese 0, korean -1, thaiIndian 0]",
+          "home": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "love": "avoid -1, 1/2 agree [chinese 0, korean -1]",
+          "money": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "study": "avoid -2, 1/3 agree [chinese 0, korean -2, thaiIndian 0]",
+          "travel": "avoid -1, 2/3 agree [chinese 0, japanese -1, korean -1]",
+          "work": "avoid -1, 3/5 agree [chinese 0, japanese -1, korean -1, thaiIndian 0, western -1]"
         }
       },
       "tone": "hard",
@@ -3172,8 +3987,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 5 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
           "tone": "mixed",
           "topics": {
@@ -3185,7 +4000,7 @@
         {
           "art": "western",
           "term": "ดาวยูเรนัสจรทำมุมจตุโกณกับดาวอาทิตย์ของคุณ (ดาวจร)",
-          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ และกำลังแรงขึ้น",
+          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ และกำลังแรงขึ้น น่าจะรู้สึกชัดสุดราววันที่ 29 สิงหาคม",
           "title": "เรื่องที่เด่น: ตัวตนข้างใน",
           "tone": "hard",
           "topics": {
@@ -3209,6 +4024,29 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะเตรียมรับความเปลี่ยนแปลง การเคลื่อนไหว และคนรู้จักใหม่",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 戊申 เริ่มราววันที่ 8 สิงหาคม",
+          "text": "มีเรื่องรายได้ประจำ การออมเงิน และการวางแผนอย่างรอบคอบตามมาด้วย เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ ตัวช่วยคือธาตุทอง (ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด) เรื่องการงานมักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "title": "เด่นเรื่องการกล้าพูด ความคิดใหม่ และการเลิกนิสัยเก่า",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 8 สิงหาคม ดาว 8 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันตกเฉียงใต้ 二黑 (2) อยู่ทิศตะวันออกเฉียงเหนือ ดาว 9 อยู่ทิศตะวันตกเฉียงเหนือ",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันตกเฉียงใต้ของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันออกเฉียงเหนือของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันตกเฉียงเหนือของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันตกเฉียงใต้ของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันตกเฉียงเหนือให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 1,
@@ -3231,17 +4069,17 @@
             "home"
           ],
           "none": [],
-          "result": "mixed -0.25, 2/4 agree [chinese 0, japanese 0.5, thaiIndian 0, western -1]",
+          "result": "mixed -0.25, 3/5 agree [chinese 0, japanese 0.5, korean 0, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "avoid -1, 1/3 agree [chinese 0, japanese -1, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "mixed 0, 1/1 agree [chinese 0]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "veryGood 0.5, 1/4 agree [chinese 0, japanese 2, thaiIndian 0, western -1]"
+          "health": "avoid -1, 1/4 agree [chinese 0, japanese -1, korean 0, thaiIndian 0]",
+          "home": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "love": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "money": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "study": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "work": "veryGood 0.5, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian 0, western -1]"
         }
       },
       "tone": "mixed",
@@ -3267,8 +4105,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 5 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
           "tone": "mixed",
           "topics": {
@@ -3280,7 +4118,7 @@
         {
           "art": "western",
           "term": "ดาวยูเรนัสจรทำมุมจตุโกณกับดาวอาทิตย์ของคุณ ดาวพฤหัสบดีจรเล็งดาวอาทิตย์ของคุณ และดาวพฤหัสบดีจรเล็งดาวพุธของคุณ (ดาวจร)",
-          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ แต่เริ่มจางลงแล้ว ช่วงเติบโตและมีโชค มาทดสอบตัวตนข้างในของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว ช่วงเติบโตและมีโชค มาทดสอบความคิดของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น",
+          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ แต่เริ่มจางลงแล้ว ช่วงเติบโตและมีโชค มาทดสอบตัวตนข้างในของคุณ มักผ่านคนรอบตัว แต่เริ่มจางลงแล้ว ช่วงเติบโตและมีโชค มาทดสอบความคิดของคุณ มักผ่านคนรอบตัว และกำลังแรงขึ้น น่าจะรู้สึกชัดสุดราววันที่ 10 และ 24 กันยายน",
           "title": "เรื่องที่เด่น: ตัวตนข้างในและความคิด",
           "tone": "hard",
           "topics": {
@@ -3306,6 +4144,29 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะใส่ใจบ้าน ครอบครัว และหน้าที่",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 己酉 เริ่มราววันที่ 8 กันยายน",
+          "text": "มีเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทางตามมาด้วย เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ ตัวช่วยคือธาตุทอง (ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด)",
+          "title": "เด่นเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอ",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 8 กันยายน ดาว 7 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันออก 二黑 (2) อยู่ทิศใต้ ดาว 1 อยู่ทิศตะวันออกเฉียงเหนือ",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันออกของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศใต้ของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันออกเฉียงเหนือของบ้านดวงดีเดือนนี้ ดีกับเรื่องงาน การเรียนรู้ และการเจอคนใหม่ๆ ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันออกของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันออกเฉียงเหนือให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 2,
@@ -3325,19 +4186,19 @@
           ],
           "mixed": [],
           "none": [],
-          "result": "veryGood 0.99, 2/4 agree [chinese 1.29, japanese 2, thaiIndian 0, western -0.33]",
+          "result": "veryGood 0.99, 2/5 agree [chinese 1.29, japanese 2, korean 0, thaiIndian 0, western -0.33]",
           "split": [
             "work"
           ]
         },
         "topics": {
-          "health": "veryGood 1, 1/2 agree [chinese 1, thaiIndian 0]",
-          "home": "veryGood 1, 1/1 agree [chinese 1]",
-          "love": "veryGood 1.5, 2/2 agree [chinese 1, japanese 2]",
-          "money": "veryGood 2, 2/2 agree [chinese 2, japanese 2]",
-          "study": "veryGood 2, 1/3 agree [chinese 2, thaiIndian 0, western 0]",
-          "travel": "veryGood 1, 1/2 agree [chinese 1, western 0]",
-          "work": "split 0, 1/3 agree [chinese 1, thaiIndian 0, western -1]"
+          "health": "veryGood 1, 1/3 agree [chinese 1, korean 0, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 1, korean 0]",
+          "love": "veryGood 1.5, 2/3 agree [chinese 1, japanese 2, korean 0]",
+          "money": "veryGood 2, 2/3 agree [chinese 2, japanese 2, korean 0]",
+          "study": "veryGood 2, 1/4 agree [chinese 2, korean 0, thaiIndian 0, western 0]",
+          "travel": "veryGood 1, 1/3 agree [chinese 1, korean 0, western 0]",
+          "work": "split 0, 1/4 agree [chinese 1, korean 0, thaiIndian 0, western -1]"
         }
       },
       "tone": "good",
@@ -3363,8 +4224,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 5 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
           "tone": "mixed",
           "topics": {
@@ -3376,7 +4237,7 @@
         {
           "art": "western",
           "term": "ดาวยูเรนัสจรทำมุมจตุโกณกับดาวอาทิตย์ของคุณ (ดาวจร)",
-          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ แต่เริ่มจางลงแล้ว",
+          "text": "คลื่นความเปลี่ยนแปลงกะทันหัน กดดันตัวตนข้างในของคุณ แต่เริ่มจางลงแล้ว น่าจะรู้สึกชัดสุดราววันที่ 2 ตุลาคม",
           "title": "เรื่องที่เด่น: ตัวตนข้างใน",
           "tone": "hard",
           "topics": {
@@ -3400,6 +4261,29 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะใคร่ครวญ เรียนรู้ และพักผ่อน",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 庚戌 เริ่มราววันที่ 8 ตุลาคม",
+          "text": "มีเรื่องการกล้าพูด ความคิดใหม่ และการเลิกนิสัยเก่าตามมาด้วย เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ ตัวช่วยคือธาตุทอง (ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด) เรื่องพื้นเพครอบครัวมักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "title": "เด่นเรื่องรายได้ประจำ การออมเงิน และการวางแผนอย่างรอบคอบ",
+          "tone": "mixed",
+          "topics": {
+            "health": 0,
+            "home": 0,
+            "love": 0,
+            "money": 0,
+            "study": 0,
+            "travel": 0,
+            "work": 0
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 8 ตุลาคม ดาว 6 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันออกเฉียงใต้ 二黑 (2) อยู่ทิศเหนือ ดาว 9 อยู่ทิศตะวันออกเฉียงเหนือ",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันออกเฉียงใต้ของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศเหนือของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันออกเฉียงเหนือของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันออกเฉียงใต้ของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันออกเฉียงเหนือให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
       "good": 0,
@@ -3421,17 +4305,17 @@
             "home"
           ],
           "none": [],
-          "result": "avoid -1, 1/4 agree [chinese 0, japanese 0, thaiIndian 0, western -1]",
+          "result": "avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western -1]",
           "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 2/2 agree [chinese 0, japanese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "mixed 0, 1/1 agree [chinese 0]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "avoid -1, 1/4 agree [chinese 0, japanese 0, thaiIndian 0, western -1]"
+          "health": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "home": "mixed 0, 3/3 agree [chinese 0, japanese 0, korean 0]",
+          "love": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "money": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "study": "mixed 0, 3/3 agree [chinese 0, korean 0, thaiIndian 0]",
+          "travel": "mixed 0, 2/2 agree [chinese 0, korean 0]",
+          "work": "avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western -1]"
         }
       },
       "tone": "hard",
@@ -3457,8 +4341,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 9 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ตอนนี้ดาวพฤหัสบดีซึ่งเป็นดาวแห่งโชคช่วยหนุนเรื่องโชค ครูอาจารย์ และการเดินทางไกล ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
           "tone": "mixed",
           "topics": {
@@ -3493,17 +4377,40 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะเร่งให้ได้ผลเรื่องงานและเงิน",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 辛亥 เริ่มราววันที่ 7 พฤศจิกายน",
+          "text": "มีเรื่องความรับผิดชอบ ตำแหน่ง กฎระเบียบ และชื่อเสียงตามมาด้วย เดือนนี้เป็นใจให้คุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุทอง (ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด) และธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการปล่อยไปตามจังหวะ) เรื่องชีวิตส่วนตัวมักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "title": "เด่นเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทาง",
+          "tone": "good",
+          "topics": {
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 2,
+            "study": 1,
+            "travel": 1,
+            "work": 2
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 7 พฤศจิกายน ดาว 5 อยู่กลางผัง 五黃 (5) อยู่กลางผัง 二黑 (2) อยู่ทิศตะวันตกเฉียงใต้ ดาว 9 อยู่ทิศใต้",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมกลางบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันตกเฉียงใต้ของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศใต้ของบ้านดวงดีเดือนนี้ ดีกับงานฉลองและข่าวดี ใช้ตรงนั้นให้มากขึ้นได้ และยังเป็นทิศดีประจำตัวของคุณด้วย",
+          "title": "กลางบ้านให้เงียบไว้ แล้วใช้ทิศใต้ให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
-      "good": 0,
+      "good": 1,
       "hard": 1,
       "label": "พฤศจิกายน 2570",
       "month": 11,
       "together": {
         "overall": {
           "avoid": [],
-          "good": [],
-          "mixed": [
+          "good": [
+            "work",
             "money",
             "love",
             "health",
@@ -3511,23 +4418,22 @@
             "study",
             "home"
           ],
+          "mixed": [],
           "none": [],
-          "result": "split 0, 1/4 agree [chinese 0, japanese 1, thaiIndian 0, western -1]",
-          "split": [
-            "work"
-          ]
+          "result": "good 0.43, 2/5 agree [chinese 0, japanese 1, korean 1.29, thaiIndian 0, western -1]",
+          "split": []
         },
         "topics": {
-          "health": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "mixed 0, 1/1 agree [chinese 0]",
-          "money": "mixed 0, 1/1 agree [chinese 0]",
-          "study": "mixed 0, 2/2 agree [chinese 0, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "split 0, 1/4 agree [chinese 0, japanese 1, thaiIndian 0, western -1]"
+          "health": "veryGood 1, 1/3 agree [chinese 0, korean 1, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "love": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "money": "veryGood 2, 1/2 agree [chinese 0, korean 2]",
+          "study": "veryGood 1, 1/3 agree [chinese 0, korean 1, thaiIndian 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "work": "veryGood 0.67, 2/5 agree [chinese 0, japanese 1, korean 2, thaiIndian 0, western -1]"
         }
       },
-      "tone": "mixed",
+      "tone": "good",
       "year": 2027
     },
     {
@@ -3550,8 +4456,8 @@
         },
         {
           "art": "vedic",
-          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี)",
-          "text": "ไปจนถึง 3 ม.ค. 2028 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ",
+          "term": "มหาทศาดาวอาทิตย์ อันตรทศาดาวพุธ (วิมโศตรี) ส่วนดาวจร ดาวพฤหัสบดีอยู่ราศีที่ 10 และดาวเสาร์อยู่ราศีที่ 4 จากดวงจันทร์ของคุณ (โคจร)",
+          "text": "ไปจนถึง 3 ม.ค. 2571 เรื่องเด่นคือการเรียน งานเขียน การค้า และการสร้างเครือข่าย ลงคอร์สเรียน จดทุกอย่าง และอ่านสัญญาสองรอบ ช่วงนี้ดาวเสาร์กดดันเรื่องบ้าน ให้เวลากับบ้านและการพักผ่อนมากขึ้น",
           "title": "ช่วงการก้าวขึ้นมาให้คนเห็น มีเรื่องการเรียนรู้และการติดต่อผู้คนแทรกเข้ามา",
           "tone": "mixed",
           "topics": {
@@ -3588,42 +4494,64 @@
           "text": "",
           "title": "เดือนนี้เหมาะจะปิดงานที่ค้างและเก็บกวาดให้โล่ง",
           "tone": "neutral"
+        },
+        {
+          "art": "saju",
+          "term": "월운 (月運) 壬子 เริ่มราววันที่ 7 ธันวาคม",
+          "text": "มีเรื่องแรงกดดัน ความท้าทาย และบททดสอบความกล้าตามมาด้วย เดือนนี้เป็นใจให้คุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการปล่อยไปตามจังหวะ) เรื่องแผนชีวิตบั้นปลายมักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "title": "เด่นเรื่องความรับผิดชอบ ตำแหน่ง กฎระเบียบ และชื่อเสียง",
+          "tone": "good",
+          "topics": {
+            "health": 1,
+            "home": 1,
+            "love": 1,
+            "money": 1,
+            "study": 1,
+            "travel": 1,
+            "work": 2
+          }
+        },
+        {
+          "art": "flyingstars",
+          "term": "ดาวเหินประจำเดือน (流月) เริ่มราววันที่ 7 ธันวาคม ดาว 4 อยู่กลางผัง 五黃 (5) อยู่ทิศตะวันตกเฉียงเหนือ 二黑 (2) อยู่ทิศตะวันออก ดาว 1 อยู่ทิศตะวันตกเฉียงใต้",
+          "text": "อย่าเพิ่งเจาะหรือต่อเติมทิศตะวันตกเฉียงเหนือของบ้าน รวมถึงทิศเหนือที่ต้องให้เงียบทั้งปี ทิศตะวันออกของบ้านให้สว่าง อากาศถ่ายเท และเก็บให้เรียบร้อย เพื่อสุขภาพของคนในบ้าน ทิศตะวันตกเฉียงใต้ของบ้านดวงดีเดือนนี้ ดีกับเรื่องงาน การเรียนรู้ และการเจอคนใหม่ๆ ใช้ตรงนั้นให้มากขึ้นได้",
+          "title": "ทิศตะวันตกเฉียงเหนือของบ้านให้เงียบไว้ แล้วใช้ทิศตะวันตกเฉียงใต้ให้มากขึ้น",
+          "tone": "neutral"
         }
       ],
-      "good": 0,
+      "good": 1,
       "hard": 1,
       "label": "ธันวาคม 2570",
       "month": 12,
       "together": {
         "overall": {
-          "avoid": [
-            "work",
-            "money",
-            "health"
-          ],
+          "avoid": [],
           "good": [
+            "work",
             "love",
-            "study"
-          ],
-          "mixed": [
             "travel",
+            "study",
             "home"
           ],
+          "mixed": [],
           "none": [],
-          "result": "mixed -0.2, 3/3 agree [chinese 0, japanese -0.2, thaiIndian 0]",
-          "split": []
+          "result": "good 0.47, 1/4 agree [chinese 0, japanese -0.2, korean 1.14, thaiIndian 0]",
+          "split": [
+            "money",
+            "health"
+          ]
         },
         "topics": {
-          "health": "avoid -1, 1/3 agree [chinese 0, japanese -1, thaiIndian 0]",
-          "home": "mixed 0, 1/1 agree [chinese 0]",
-          "love": "veryGood 1, 1/2 agree [chinese 0, japanese 1]",
-          "money": "avoid -1, 1/2 agree [chinese 0, japanese -1]",
-          "study": "veryGood 1, 1/3 agree [chinese 0, japanese 1, thaiIndian 0]",
-          "travel": "mixed 0, 1/1 agree [chinese 0]",
-          "work": "avoid -1, 1/3 agree [chinese 0, japanese -1, thaiIndian 0]"
+          "health": "split 0, 1/4 agree [chinese 0, japanese -1, korean 1, thaiIndian 0]",
+          "home": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "love": "veryGood 1, 2/3 agree [chinese 0, japanese 1, korean 1]",
+          "money": "split 0, 1/3 agree [chinese 0, japanese -1, korean 1]",
+          "study": "veryGood 1, 2/4 agree [chinese 0, japanese 1, korean 1, thaiIndian 0]",
+          "travel": "veryGood 1, 1/2 agree [chinese 0, korean 1]",
+          "work": "veryGood 0.5, 1/4 agree [chinese 0, japanese -1, korean 2, thaiIndian 0]"
         }
       },
-      "tone": "mixed",
+      "tone": "good",
       "year": 2027
     }
   ],

@@ -99,7 +99,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
         <details className="tech">
           <summary>{pa.details}</summary>
           <ul className="small">
-            {w.reasoning(strengthFacts(s, chart.dayMaster.element)).map((r) => (
+            {w.reasoning(strengthFacts(s, chart.dayMaster.stem)).map((r) => (
               <li key={r}>{r}</li>
             ))}
             <li>{pf ? w.patternDetail(pf) : a.pattern.detail}</li>

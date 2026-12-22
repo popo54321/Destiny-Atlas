@@ -28,6 +28,8 @@ export interface MatchPlainWords extends BaziMatchPlainWords, NumerologyMatchPla
   yearTerm: (x: string, y: string, kind: BranchKind) => string
 
   // Hindu and Western
+  sunHouse: (me: string, other: string, house: number) => string
+  sunHouseTerm: (other: string, house: number) => string
   noTimes: string
 
   // Western

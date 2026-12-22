@@ -1,11 +1,12 @@
 // The year ahead: twelve months from a starting month, each read by the arts that have a
 // monthly cycle (Bazi month pillars, Vedic dasha sub-periods, Western slow transits, Nine Star Ki
-// month boards, Zi Wei flowing months, numerology Personal Months), plus the dates in the window
-// when something bigger turns over (a new Chinese year or luck pillar, a dasha change, a planet's
-// return, a Korean 삼재 year, a Thai slow-planet trigger, a new Personal Year).
+// month boards, Zi Wei flowing months, numerology Personal Months, Korean 월운, Thai อนุทักษา periods, feng
+// shui's monthly stars), plus the dates in the window when something bigger turns over (a new Chinese,
+// Korean or feng shui year, a luck pillar, a dasha change, Sade Sati, a planet's return, a Korean 삼재
+// year, a Thai year of life, a new Personal Year).
 import type { GdPerson } from '../calendar/gooddays/person.ts'
 import type { YMD } from '../calendar/gooddays/types.ts'
-import { thaiHighlights, thaiYaMonth, type Highlight } from '../arts/thai/yearAhead.ts'
+import { thaiWindow, thaiYaMonth, type ThaiWindow } from '../arts/thai/yearAhead.ts'
 import { pick, type Lang } from '../i18n/lang.ts'
 import { YA_WORDS } from './words.ts'
 import type { YaWords } from './words.types.ts'
@@ -72,17 +73,17 @@ interface YaCtx {
   w: YaWords
   from: number
   to: number
-  thai: Highlight[]
+  thai: ThaiWindow | null
   opts: YaOptions
 }
 
 /**
  * Thai astrology's word on a month, which yearAhead.ts still reads itself: it works out the
- * triggers for the whole window once (thaiHighlights), and the registry's yearAhead slot is
+ * periods and triggers for the whole window once (thaiWindow), and the registry's yearAhead slot is
  * given one month at a time. Every other art gives its month in the registry (yearAhead.month).
  */
 const MONTH: Partial<Record<ArtId, (c: YaCtx, year: number, month: number, mid: number) => ArtMonth | null>> = {
-  thai: ({ thai, w }, year, month) => thaiYaMonth(thai, year, month, w),
+  thai: ({ thai, w }, year, month) => (thai ? thaiYaMonth(thai, year, month, w) : null),
 }
 
 /** One art's word on a month: from the registry, or from MONTH for Thai. */
@@ -102,7 +103,7 @@ export function yearAhead(p: GdPerson, start: { year: number; month: number }, c
   const from = msOf({ ...start, day: 1 }, 0)
   const endYm = addMonths(start.year, start.month, count)
   const to = msOf({ ...endYm, day: 1 }, 0)
-  const thai = safeOr(() => thaiHighlights(p, from, to), [])
+  const thai = safeOr(() => thaiWindow(p, from, to), null)
   const c: YaCtx = { p, w, from, to, thai, opts: { own, timeKnown: p.timeKnown } }
   const months: YaMonth[] = []
   for (let k = 0; k < count; k++) {

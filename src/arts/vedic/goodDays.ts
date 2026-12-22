@@ -15,15 +15,18 @@ import { appendText } from '../../calendar/gooddays/term.ts'
 import type { ChogNote, NakClass, VedicBar, VedicGdWords, WeakLimb } from './goodDaysWords.ts'
 import { WAKING, addDays } from '../../core/time/index.ts'
 
+/** Days worked out in one go: a whole month at once would hold up a slow phone (usePairDays.ts). */
+const CHUNK = 4
 const cache = new Map<string, PanchangDay[]>()
 function panchangDay(d: { year: number; month: number; day: number }, place: Place): PanchangDay {
-  const k = `${place.latitude},${place.longitude},${place.timeZone},${d.year}-${d.month}`
+  const first = d.day - ((d.day - 1) % CHUNK)
+  const k = `${place.latitude},${place.longitude},${place.timeZone},${d.year}-${d.month}-${first}`
   let days = cache.get(k)
   if (!days) {
-    days = panchangMonth(d.year, d.month, place)
+    days = panchangMonth(d.year, d.month, place, first, first + CHUNK - 1)
     cache.set(k, days)
   }
-  return days[d.day - 1]
+  return days[d.day - first]
 }
 
 // Nakshatra classes (0 = Ashwini … 26 = Revati), as Muhurta Chintamani groups them.

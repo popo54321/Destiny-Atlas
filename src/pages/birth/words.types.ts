@@ -62,6 +62,44 @@ export interface BirthWords {
     certificate: (animal: string) => string
     redThread: string
   }
+  /** The unlucky ages, on the clash-year page (ROADMAP J44). */
+  ages: {
+    toChong: string
+    toAges: string
+    title: string
+    intro: string
+    calm: string
+    noBirth: string
+    thaiTitle: string
+    thaiTerm: string
+    thaiNow: (age: number) => string
+    thaiFull25: string
+    thaiClear: (running: number) => string
+    thaiNext: (age: number, from: string, to: string) => string
+    thaiPast: string
+    thaiCount: string
+    thaiFull: (from: string, to: string) => string
+    thaiOthers: string
+    goingOn: (age: number) => string
+    span: (from: string, to: string) => string
+    japanTitle: string
+    japanTerm: string
+    sexLabel: string
+    sex: Record<'male' | 'female', string>
+    part: Record<'before' | 'main' | 'after', string>
+    japanNow: (part: 'before' | 'main' | 'after', age: number, year: string) => string
+    japanClear: (counted: number, year: string) => string
+    japanNext: (from: string, to: string, age: number) => string
+    japanCount: string
+    japanAge: (age: number) => string
+    great: string
+    some: string
+    varies: string
+    whichAges: string
+    doTitle: string
+    notInChoice: string
+    showBoth: string
+  }
   /** The birthday page. */
   day: {
     title: string

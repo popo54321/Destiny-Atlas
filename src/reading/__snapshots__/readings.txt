@@ -17,6 +17,7 @@ Your Day Master is strong: 56.67% of the chart supports it. Born in 辰 month, M
 Supporting points (Companion and Resource) are 56.67% of the chart.
 The month branch 辰 is Earth, so the Day Master is 相 in its season (supported).
 Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 壬 (Water) and 甲 (Wood), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
 Useful elements: Wood 木 and Water 水. Elements to go easy on: Earth 土, Metal 金 and Fire 火.
 Element mix: Wood 18.89%, Fire 11.11%, Earth 38.89%, Metal 17.78%, Water 13.33%. Earth dominates.
 Plain: What gives you energy
@@ -1076,7 +1077,7 @@ Plain: Where your life is heading
 
 ## Now: transits and progressions (Timing) [now]
 Progressed Sun in Taurus and progressed Moon in Leo at age 32. The progressed Moon changes sign about every two and a half years; in Leo your emotional focus is on being warm, proud and creative.
-Saturn returns to its birth place around 2024-02, 2053-03, 2053-10 and 2053-12. Each one is a turning point, when life asks you to grow up and take on more responsibility.
+Saturn returns to its birth place around 2024-02, 2053-03, 2053-10 and 2053-12. Each one is a turning point, when life asks you to grow up and take on more responsibility. Months close together belong to one return: Saturn passes the place, turns back over it, then passes it again.
 - Jupiter □ your Pluto (square, fading): Jupiter, growth, luck and belief, puts pressure on power and transformation.
 - Saturn ⚹ your Moon (sextile, building): Saturn, discipline, limits and maturity, opens chances for your emotions and needs.
 - Neptune ☌ your Mars (conjunction, fading): Neptune, dreams, ideals and spirituality, brings its theme straight into drive, desire and anger.
@@ -1085,7 +1086,7 @@ Saturn returns to its birth place around 2024-02, 2053-03, 2053-10 and 2053-12. 
 Plain: This year for you
   Right now your inner focus is on being warm, proud and creative. This mood shifts every two to three years.
   A season of growth and luck is putting pressure on your inner strength, though it is fading. A season of hard work and responsibility is opening chances for your feelings, and it is building.
-  Big turning points of growing up and taking on responsibility fall around ages 30 and 59.
+  Your first big turning point of growing up and taking on responsibility, around age 30, is behind you. The next comes around age 59.
 
 # numerology
 Headline: Life Path 15/6, The Nurturer, with Expression 12/3 and Soul Urge 9. 2026 is your Personal Year 11/2: a year of patience and partnership.
@@ -1269,6 +1270,7 @@ Your Day Master is weak: 42.22% of the chart supports it. Born in 戌 month, Fir
 Supporting points (Companion and Resource) are 42.22% of the chart.
 The month branch 戌 is Earth, so the Day Master is 休 in its season (not supported).
 Earth is the heaviest drain, so Resource (Wood) to support the Day Master comes first, then Fire.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 壬 (Water), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
 Useful elements: Wood 木 and Fire 火. Elements to go easy on: Earth 土, Metal 金 and Water 水.
 Element mix: Wood 17.78%, Fire 24.44%, Earth 31.11%, Metal 17.78%, Water 8.89%. Earth dominates.
 Plain: What gives you energy
@@ -2321,7 +2323,7 @@ Plain: Where your life is heading
 
 ## Now: transits and progressions (Timing) [now]
 Progressed Sun in Sagittarius and progressed Moon in Virgo at age 39. The progressed Moon changes sign about every two and a half years; in Virgo your emotional focus is on being precise, helpful and analytical.
-Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. Each one is a turning point, when life asks you to grow up and take on more responsibility.
+Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. Each one is a turning point, when life asks you to grow up and take on more responsibility. Months close together belong to one return: Saturn passes the place, turns back over it, then passes it again.
 - Saturn △ your Ascendant (trine, fading): Saturn, discipline, limits and maturity, eases and supports your outer manner and first impression.
 - North Node ⚹ your Uranus (sextile, fading): North Node, your life direction (North Node), opens chances for freedom and sudden change.
 - Jupiter ⚹ your Mercury (sextile, fading): Jupiter, growth, luck and belief, opens chances for your mind and communication.
@@ -2329,7 +2331,7 @@ Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. 
 Plain: This year for you
   Right now your inner focus is on being precise, helpful and analytical. This mood shifts every two to three years.
   A season of hard work and responsibility is easing and supporting your first impression, though it is fading. A pull towards your life direction is opening chances for your independent streak, though it is fading.
-  Big turning points of growing up and taking on responsibility fall around ages 29 and 59.
+  Your first big turning point of growing up and taking on responsibility, around age 29, is behind you. The next comes around age 59.
 
 # numerology
 Headline: Life Path 21/3, The Communicator, with Expression 16/7 and Soul Urge 21/3. 2026 is your Personal Year 6: a year of home, love and responsibility.
@@ -2514,6 +2516,7 @@ Your Day Master is strong: 60% of the chart supports it. Born in 寅 month, Fire
 Supporting points (Companion and Resource) are 60% of the chart.
 The month branch 寅 is Wood, so the Day Master is 相 in its season (supported).
 Companions (Fire) are the main source of strength, so Water (Influence) to discipline them comes first, then Earth and Metal.
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 庚 (Metal), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
 Useful elements: Water 水, Earth 土 and Metal 金. Elements to go easy on: Fire 火 and Wood 木.
 Element mix: Wood 16.67%, Fire 43.33%, Earth 24.44%, Metal 14.44%, Water 1.11%. Fire dominates.
 Plain: What gives you energy
@@ -2741,10 +2744,10 @@ Plain: Work and career
 ## Money (재물운 財物運) [money]
 재성 (財星, the wealth star) is the element your 일간 controls: for you that is 금(金), at 14.44% of the chart, shown in your 년주 (year pillar).
 Money is shared with or contested by others, so keep finances separate from friendship and avoid lending or guaranteeing loans (보증).
-Money is shared with or contested by others, so keep finances separate from friendship and avoid lending or guaranteeing loans (보증).
+Keep a steady saving habit; your chart rewards patience more than speculation.
 Plain: Money
   Keep money and friendship separate, and think twice before lending or co-signing for anyone.
-  Keep money and friendship separate, and think twice before lending or co-signing for anyone.
+  A steady saving habit suits you better than quick bets.
 
 ## Love and marriage (연애 · 결혼 · 배우자궁) [love]
 The day branch 사(巳) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 겁재(劫財), which suggests a lively, strong-willed partner; keep money matters clear between you.

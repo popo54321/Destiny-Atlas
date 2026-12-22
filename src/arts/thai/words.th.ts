@@ -224,10 +224,10 @@ const KALA: Record<KalaKey, { en: string; text: string }> = {
 const PLAIN_BODY: Record<Body, { label: string; gift: string; watch: string }> = {
   sun: { label: 'ความภูมิใจในตัวเอง', gift: 'ความนับถือตัวเองและความกล้ายืนแถวหน้า', watch: 'ความทะนงและการขัดกับเจ้านาย' },
   moon: { label: 'อารมณ์ความรู้สึก', gift: 'ความอ่อนโยน จินตนาการ และการผูกใจคน', watch: 'อารมณ์แปรปรวนและความกังวล' },
-  mars: { label: 'แรงขับ', gift: 'ความกล้าและแรงที่ทำให้งานได้เริ่ม', watch: 'การผลีผลามและการทะเลาะ' },
+  mars: { label: 'ความกระตือรือร้น', gift: 'ความกล้าและแรงที่ทำให้งานได้เริ่ม', watch: 'การผลีผลามและการทะเลาะ' },
   mercury: { label: 'ความคิด', gift: 'หัวไวและพูดเก่ง', watch: 'อยู่ไม่สุขและเปลี่ยนใจบ่อย' },
   jupiter: { label: 'สติปัญญา', gift: 'วิจารณญาณดี ใจกว้าง และมีผู้รู้คอยช่วย', watch: 'มั่นใจเกินไปและรับงานเกินตัว' },
-  venus: { label: 'เรื่องรัก', gift: 'เสน่ห์ รสนิยม และการทำให้ชีวิตน่าอยู่', watch: 'ใช้เงินเกินตัวและตามใจความอยาก' },
+  venus: { label: 'ความรัก', gift: 'เสน่ห์ รสนิยม และการทำให้ชีวิตน่าอยู่', watch: 'ใช้เงินเกินตัวและตามใจความอยาก' },
   saturn: { label: 'ความอดทน', gift: 'ความอดทน วินัย และผลงานที่อยู่ได้นาน', watch: 'ความรู้สึกหนักอึ้งหรือการแบกทุกอย่างคนเดียว' },
   rahu: { label: 'ความทะเยอทะยาน', gift: 'ใจกล้าและกล้าไปในที่ที่คนอื่นไม่กล้า', watch: 'การทำอะไรเกินเลยและเรื่องร้ายที่มาไม่ทันตั้งตัว' },
   ketu: { label: 'สัญชาตญาณ', gift: 'ญาณหยั่งรู้และการรู้จักปล่อยวาง', watch: 'แผนที่เปลี่ยนโดยไม่บอกล่วงหน้า' },
@@ -262,7 +262,7 @@ const PLAIN_DAY: Record<DayPlanet, { name: string; short: string; traits: string
   7: { name: 'วันเสาร์', short: 'อดทน จริงจัง และทรหด', traits: 'อดทน จริงจัง ทรหด และสร้างชีวิตด้วยลำแข้งตัวเอง' },
 }
 
-const PLAIN_MAHA: Record<DayPlanet, { theme: string; tip: string }> = {
+export const PLAIN_MAHA_TH: Record<DayPlanet, { theme: string; tip: string }> = {
   1: { theme: 'การได้รับการยอมรับ ฐานะ และการทำงานกับผู้มีอำนาจ', tip: 'ระวังความทะนง และแบ่งความดีความชอบให้คนอื่นบ้าง' },
   2: { theme: 'อารมณ์ บ้าน ครอบครัว และผู้คนรอบตัว', tip: 'ดูแลการพักผ่อนและคนใกล้ชิด แล้วปล่อยให้ช่วงขึ้นลงผ่านไป' },
   3: { theme: 'การลงมือทำ การแข่งขัน และความกล้า', tip: 'ระวังบนท้องถนน และนับหนึ่งถึงสิบก่อนเถียงกับใคร' },
@@ -329,7 +329,7 @@ export const TH: ThaiWords = {
   plainHouse: PLAIN_HOUSE,
   plainArea: PLAIN_AREA,
   plainDay: PLAIN_DAY,
-  plainMaha: PLAIN_MAHA,
+  plainMaha: PLAIN_MAHA_TH,
   plainReuk: PLAIN_REUK,
 
   start: (c) => (c.dayStart.rule === 'sunrise' ? `ดวงอาทิตย์ขึ้น (วันนั้นขึ้นเวลา ${hhmm(c.dayStart.minute)} น.)` : 'หกโมงเช้า'),
@@ -460,9 +460,9 @@ export const TH: ThaiWords = {
       `โหราศาสตร์ไทยแบ่งอายุขัย 108 ปีเป็นแปดช่วง แต่ละช่วงมีดาวครองหนึ่งดวง เริ่มจากดาวประจำวันเกิด ตอนนี้คุณอยู่ในช่วงของ${dayPlanetName(o.planet)} ตั้งแต่ ${date(o.start)} ถึง ${date(o.end)} เด่นเรื่อง${MAHA[o.planet]}`,
     p2: (o) => `ในช่วงนี้มีช่วงย่อยของ${dayPlanetName(o.planet)} ตั้งแต่ ${date(o.start)} ถึง ${date(o.end)} เพิ่มเรื่อง${MAHA[o.planet]}`,
     p3: (age, p) => `ปีนี้ (อายุย่าง ${age}) ทักษาจรตกที่${dayPlanetName(p)} คาดได้ว่าจะมีเรื่อง${MAHA[p]}`,
-    plain1: (p, end) => `คติไทยแบ่งชีวิตเป็นแปดช่วงยาว ตอนนี้คุณอยู่ในช่วงที่เด่นเรื่อง${PLAIN_MAHA[p].theme} ไปจนถึง ${date(end)} ${PLAIN_MAHA[p].tip}`,
-    plain2: (p, end) => `ในช่วงนี้มีช่วงสั้นกว่าซ้อนอยู่จนถึง ${date(end)} เพิ่มเรื่อง${PLAIN_MAHA[p].theme}`,
-    plain3: (p) => `ปีนี้เด่นเรื่อง${PLAIN_MAHA[p].theme} ${PLAIN_MAHA[p].tip}`,
+    plain1: (p, end) => `คติไทยแบ่งชีวิตเป็นแปดช่วงยาว ตอนนี้คุณอยู่ในช่วงที่เด่นเรื่อง${PLAIN_MAHA_TH[p].theme} ไปจนถึง ${date(end)} ${PLAIN_MAHA_TH[p].tip}`,
+    plain2: (p, end) => `ในช่วงนี้มีช่วงสั้นกว่าซ้อนอยู่จนถึง ${date(end)} เพิ่มเรื่อง${PLAIN_MAHA_TH[p].theme}`,
+    plain3: (p) => `ปีนี้เด่นเรื่อง${PLAIN_MAHA_TH[p].theme} ${PLAIN_MAHA_TH[p].tip}`,
     bullet: (r) => `${dayPlanetName(r.lord)} อายุ ${r.startAge} ปี (${date(r.start)} ถึง ${date(r.end)}) ${MAHA[r.lord]}`,
   },
   transits: {
@@ -492,5 +492,5 @@ export const TH: ThaiWords = {
     plainLagnaLord: (l) => `สิ่งที่ควรฝึกให้มากขึ้น คือ${PLAIN_BODY[DAY_PLANET_BODY[l]].gift}`,
   },
   headline: (o) => `คนเกิด${WEEKDAY[o.birth].day}${o.lagna != null ? ` ลัคนา${sign(o.lagna)}` : ''} ตอนนี้อยู่ในมหาทักษาของ${dayPlanet(o.period)}`,
-  plainHeadline: (o) => `คุณเป็นคนเกิด${PLAIN_DAY[o.birth].name} ${PLAIN_DAY[o.birth].short} ตอนนี้อยู่ในช่วงชีวิตที่เด่นเรื่อง${PLAIN_MAHA[o.period].theme}`,
+  plainHeadline: (o) => `คุณเป็นคนเกิด${PLAIN_DAY[o.birth].name} ${PLAIN_DAY[o.birth].short} ตอนนี้อยู่ในช่วงชีวิตที่เด่นเรื่อง${PLAIN_MAHA_TH[o.period].theme}`,
 }
