@@ -83,9 +83,8 @@
 </div>
 <div>
 </div>
-<button class="day   feel-bad ">
+<button class="day   feel-neutral ">
 <span class="date">1</span>
-<span class="plain-word bad">Hard for you</span>
 <span class="vd-tithi" title="Ashtami · Magha">waning 8</span>
 </button>
 <button class="day   feel-neutral v-challenging">
@@ -143,7 +142,7 @@
 <span class="vd-mark bad" title="Moon 8th (Chandrashtama)">Touchy day</span>
 <span class="vd-tithi" title="Dwitiya · Purva Ashadha">waxing 2</span>
 </button>
-<button class="day   feel-bad v-favourable">
+<button class="day   feel-neutral v-favourable">
 <span class="date">12</span>
 <span class="plain-word good">Good to start</span>
 <span class="vd-mark bad" title="Moon 8th (Chandrashtama)">Touchy day</span>
@@ -197,14 +196,14 @@
 <span class="plain-word good">Good to start</span>
 <span class="vd-tithi" title="Dwadashi · Bharani">waxing 12</span>
 </button>
-<button class="day   feel-good v-favourable">
+<button class="day   feel-neutral v-favourable">
 <span class="date">22</span>
 <span class="plain-word good">Good to start</span>
-<span class="plain-word good">Good for you</span>
 <span class="vd-tithi" title="Trayodashi · Krittika">waxing 13</span>
 </button>
-<button class="day   feel-neutral ">
+<button class="day   feel-good ">
 <span class="date">23</span>
+<span class="plain-word good">Good for you</span>
 <span class="vd-tithi" title="Chaturdashi · Rohini">waxing 14</span>
 </button>
 <button class="day   feel-bad v-favourable">
@@ -256,6 +255,7 @@
 <li>Tithi: the lunar day, 12° of the Moon’s gain on the Sun. Shukla (Shu) is the waxing half, Krishna (Kri) the waning half.</li>
 <li>Rahu Kalam: an eighth of the daylight, by weekday, avoided for new ventures across South India.</li>
 <li>Tara Bala: the day’s nakshatra counted from your birth nakshatra; Chandra Bala: the day’s Moon sign counted from your Moon sign. Indian astrologers check both before choosing a day (muhurta).</li>
+<li>The Moon can move on during the day. Each square is marked by how most of the daylight looks for you; pick a day to see the time things change.</li>
 <li>Ekadashi is marked by the sunrise (Smarta) rule. Positions use the Lahiri ayanamsa, so dates match most Indian panchangs; regional calendars can differ by a day for festivals.</li>
 </ul>
 </section>
@@ -347,9 +347,8 @@
 </div>
 <div>
 </div>
-<button class="day   feel-bad ">
+<button class="day   feel-neutral ">
 <span class="date">1</span>
-<span class="plain-word bad">Hard for you</span>
 <span class="vd-tithi" title="Ashtami · Magha">waning 8</span>
 </button>
 <button class="day   feel-neutral v-challenging">
@@ -407,7 +406,7 @@
 <span class="vd-mark bad" title="วันที่ควรใจเย็น (จันทราษฏมะ)">Touchy day</span>
 <span class="vd-tithi" title="Dwitiya · Purva Ashadha">waxing 2</span>
 </button>
-<button class="day   feel-bad v-favourable">
+<button class="day   feel-neutral v-favourable">
 <span class="date">12</span>
 <span class="plain-word good">Good to start</span>
 <span class="vd-mark bad" title="วันที่ควรใจเย็น (จันทราษฏมะ)">Touchy day</span>
@@ -461,14 +460,14 @@
 <span class="plain-word good">Good to start</span>
 <span class="vd-tithi" title="Dwadashi · Bharani">waxing 12</span>
 </button>
-<button class="day   feel-good v-favourable">
+<button class="day   feel-neutral v-favourable">
 <span class="date">22</span>
 <span class="plain-word good">Good to start</span>
-<span class="plain-word good">Good for you</span>
 <span class="vd-tithi" title="Trayodashi · Krittika">waxing 13</span>
 </button>
-<button class="day   feel-neutral ">
+<button class="day   feel-good ">
 <span class="date">23</span>
+<span class="plain-word good">Good for you</span>
 <span class="vd-tithi" title="Chaturdashi · Rohini">waxing 14</span>
 </button>
 <button class="day   feel-bad v-favourable">
@@ -520,6 +519,7 @@
 <li>Tithi: the lunar day, 12° of the Moon’s gain on the Sun. Shukla (Shu) is the waxing half, Krishna (Kri) the waning half.</li>
 <li>Rahu Kalam: an eighth of the daylight, by weekday, avoided for new ventures across South India.</li>
 <li>Tara Bala: the day’s nakshatra counted from your birth nakshatra; Chandra Bala: the day’s Moon sign counted from your Moon sign. Indian astrologers check both before choosing a day (muhurta).</li>
+<li>The Moon can move on during the day. Each square is marked by how most of the daylight looks for you; pick a day to see the time things change.</li>
 <li>Ekadashi is marked by the sunrise (Smarta) rule. Positions use the Lahiri ayanamsa, so dates match most Indian panchangs; regional calendars can differ by a day for festivals.</li>
 </ul>
 </section>

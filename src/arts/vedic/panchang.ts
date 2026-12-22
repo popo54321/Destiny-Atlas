@@ -100,6 +100,25 @@ function sunEvent(obs: A.Observer, dir: 1 | -1, from: number): number {
   return r ? r.date.getTime() : from + (dir === 1 ? 6 : 18) * HOUR
 }
 
+/**
+ * The lucky midday stretch (Abhijit) as it may be recommended. It isn't used on a Wednesday, when Rahu Kalam begins at
+ * midday, and on a Friday its first half falls inside Rahu Kalam, so only what comes after that is left.
+ */
+export function bestMidday(d: PanchangDay): [number, number] | null {
+  if (d.weekday === 3) return null
+  const [from, to] = d.abhijit
+  const [a, b] = d.rahuKalam
+  return b > from && a < to ? [b, to] : [from, to]
+}
+
+/**
+ * The month in the North Indian count, full moon to full moon: the waning half already belongs to the next month,
+ * except in a leap month, whose two halves carry one name in both counts.
+ */
+export function purnimantaMonth(d: PanchangDay): number {
+  return (d.amanta.month + (d.tithis[0].index > 15 && !d.amanta.adhika ? 1 : 0)) % 12
+}
+
 /** The new moon before a moment and the Amanta month it starts. */
 export function amantaMonth(ms: number): { month: number; adhika: boolean; newMoon: number } {
   let nm = A.SearchMoonPhase(0, new Date(ms - 32 * DAY), 32)!.date.getTime()
@@ -226,11 +245,60 @@ export function chandraBala(natalMoonSign: number, daySign: number): { house: nu
   return { house, good: null, label: 'middling Moon' }
 }
 
+const feelOf = (tara: number, cb: ReturnType<typeof chandraBala>): 'good' | 'bad' | 'neutral' => {
+  const good = TARAS[tara].good
+  return good === false || cb.house === 8 ? 'bad' : good && cb.good ? 'good' : 'neutral'
+}
+
+/** The person's day as it stands at sunrise only; personalParts follows it through the day. */
 export function personalDay(birthNak: number, natalMoonSign: number, d: PanchangDay) {
   const tara = taraOf(birthNak, d.nakshatras[0].index)
   const cb = chandraBala(natalMoonSign, d.moonSign)
-  const T = TARAS[tara]
-  const feel = T.good === false || cb.house === 8 ? 'bad' : T.good && cb.good ? 'good' : 'neutral'
-  return { tara, cb, feel: feel as 'good' | 'bad' | 'neutral' }
+  return { tara, cb, feel: feelOf(tara, cb) }
 }
 
+/** A stretch of the day in which the Moon stands the same way to a person. */
+export interface PersonalPart {
+  from: number
+  to: number
+  tara: number
+  cb: ReturnType<typeof chandraBala>
+  /** The Moon's houses from the natal Moon in this stretch: two when it moves sign and the verdict stays. */
+  houses: number[]
+  feel: 'good' | 'bad' | 'neutral'
+}
+
+/** The Indian day, sunrise to sunrise, cut where the Moon enters a new star or a new sign. */
+export function personalParts(birthNak: number, natalMoonSign: number, d: PanchangDay): PersonalPart[] {
+  const cuts = d.nakshatras.flatMap((n) => (n.ends ? [n.ends] : []))
+  // A sign can begin with a star. Each moment was found on its own to within half a minute, so they count as one.
+  const sc = d.moonSignChange
+  const signAt = sc ? (cuts.find((c) => Math.abs(c - sc.at) < 60000) ?? sc.at) : null
+  if (signAt !== null && !cuts.includes(signAt)) cuts.push(signAt)
+  cuts.sort((a, b) => a - b)
+  const out: PersonalPart[] = []
+  let from = d.sunrise
+  for (const to of [...cuts, d.nextSunrise]) {
+    const nak = d.nakshatras.find((n) => n.ends === null || from < n.ends)!.index
+    const tara = taraOf(birthNak, nak)
+    const cb = chandraBala(natalMoonSign, sc && signAt !== null && from >= signAt ? sc.sign : d.moonSign)
+    const last = out[out.length - 1]
+    if (last && last.tara === tara && last.cb.label === cb.label) {
+      last.to = to
+      last.houses.push(cb.house)
+    } else out.push({ from, to, tara, cb, houses: [cb.house], feel: feelOf(tara, cb) })
+    from = to
+  }
+  return out
+}
+
+/**
+ * One mark for the day's square: how most of the daylight sits with the person, or neutral when nothing holds for
+ * more than half of it. `eighth` tells that the Moon is in their 8th sign in daylight, and such a day is never good.
+ */
+export function personalMark(parts: PersonalPart[], d: PanchangDay): { feel: PersonalPart['feel']; eighth: boolean } {
+  const light = (p: PersonalPart) => Math.max(0, Math.min(p.to, d.sunset) - Math.max(p.from, d.sunrise))
+  const eighth = parts.some((p) => p.cb.house === 8 && light(p) > 0)
+  const most = (feel: PersonalPart['feel']) => parts.reduce((sum, p) => sum + (p.feel === feel ? light(p) : 0), 0) > (d.sunset - d.sunrise) / 2
+  return { feel: most('bad') ? 'bad' : most('good') && !eighth ? 'good' : 'neutral', eighth }
+}

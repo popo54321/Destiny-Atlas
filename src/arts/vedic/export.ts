@@ -1,6 +1,6 @@
 // Vedic astrology's section of the calendar export (src/export/calendar): the Hindu panchang day by
 // day, the dasha periods and Saturn's phases in the range, and the reading.
-import { LUNAR_MONTHS, TARAS, panchangMonth, personalDay, type PanchangDay } from './panchang.ts'
+import { LUNAR_MONTHS, TARAS, bestMidday, panchangMonth, personalParts, type PanchangDay } from './panchang.ts'
 import { vedicExtras, vedicFromChart, vedicReading, vedicText } from './reading.ts'
 import { NAKSHATRAS, RASHI, SIGN_EN, VARA, YOGAS, karanaName, subPeriods, tithiName, type VedicChart } from './vedic.ts'
 import { byMonths, cached, dateTimeIn, isoIn, offsetLabel, timeOn, type ExportCtx, type ExportPerson } from '../../export/calendar/context.ts'
@@ -70,7 +70,7 @@ export const vedicExport: ArtExport = {
       const x = all.get(d.iso)!
       const t = (ms: number) => timeOn(ms, tz, d.iso)
       const limb = (xs: { index: number; ends: number | null }[], name: (i: number) => string) => xs.map((l) => `${name(l.index)}${l.ends ? ` until ${t(l.ends)}` : ''}`).join(', then ')
-      const pd = personalDay(moon.nak, moon.sign, x)
+      const mid = bestMidday(x)
       return [
         `${wd(d)} ${VARA[x.weekday]}`,
         `${t(x.sunrise)}–${t(x.sunset)}`,
@@ -83,10 +83,12 @@ export const vedicExport: ArtExport = {
         `${t(x.rahuKalam[0])}–${t(x.rahuKalam[1])}`,
         `${t(x.yamaganda[0])}–${t(x.yamaganda[1])}`,
         `${t(x.gulika[0])}–${t(x.gulika[1])}`,
-        `${t(x.abhijit[0])}–${t(x.abhijit[1])}`,
+        mid ? `${t(mid[0])}–${t(mid[1])}` : 'not used on Wednesday',
         list([...x.special, x.sankranti && `Sun enters ${RASHI[x.sankranti.sign]} ${t(x.sankranti.at)}`]),
         `${x.general}${x.cautions.length ? ` (${x.cautions.join(', ')})` : ''}`,
-        `${TARAS[pd.tara].name} tara ${TARAS[pd.tara].en}; Moon ${pd.cb.house} from your Moon, ${pd.cb.label}`,
+        personalParts(moon.nak, moon.sign, x)
+          .map((p, i) => `${i ? `from ${t(p.from)} ` : ''}${TARAS[p.tara].name} tara ${TARAS[p.tara].en}; Moon ${p.houses.join(' then ')} from your Moon, ${p.cb.label}`)
+          .join(', then '),
       ].join(' | ')
     })
   },
