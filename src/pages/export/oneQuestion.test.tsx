@@ -100,7 +100,7 @@ describe('the card', () => {
     act(() => root.render(<OneQuestion who={{ ...personFor(getPeople(), who.person), ...(view ? {} : { view: null }) }} />))
   }
   it('shows the text before it is copied, with the name only when asked for', async () => {
-    const wrote = vi.fn((_: string) => Promise.resolve())
+    const wrote = vi.fn<(text: string) => Promise<void>>(() => Promise.resolve())
     Object.defineProperty(navigator, 'clipboard', { value: { writeText: wrote }, configurable: true })
     show(true)
     for (let i = 0; i < 400 && !box.querySelector('pre'); i++) await act(() => new Promise((r) => setTimeout(r, 20)))

@@ -1,4 +1,5 @@
-import type { TimeId } from './oneQuestion.ts'
+/** The times to ask about. */
+export type TimeId = 'today' | 'month' | 'year'
 
 export interface OneQuestionWords {
   heading: string

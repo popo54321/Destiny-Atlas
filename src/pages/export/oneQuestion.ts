@@ -20,14 +20,15 @@ import { answerOfOne, dayAnswer, dayAnswerSteps, placeOfSaved, type DayAsk } fro
 import type { Saved } from '../today/dayParts.ts'
 import { nowIn } from '../today/today.ts'
 import { ONE_QUESTION_WORDS } from './oneQuestionWords.ts'
+import type { TimeId } from './oneQuestionWords.types.ts'
 
 /** The whole copied text stays under this many characters (docs/world-2026/core/thai-users.md, gap 9). */
 export const ONE_MAX = 3000
 /** The most a typed question may hold, so that the chart facts keep their room. */
 export const QUESTION_MAX = 400
 
-export const TIMES = ['today', 'month', 'year'] as const
-export type TimeId = (typeof TIMES)[number]
+export type { TimeId } from './oneQuestionWords.types.ts'
+export const TIMES: readonly TimeId[] = ['today', 'month', 'year']
 
 export interface OneAsk {
   who: PersonView
