@@ -4,6 +4,7 @@ import { gdPerson } from '../../calendar/gooddays/person.ts'
 import { westernMatch } from './match.ts'
 import { westernText } from './text.ts'
 import { moonSigns, returns, solarReturn, transits, westernChart } from './western.ts'
+import { westernPerson } from './lucky.ts'
 import { westernReading } from './reading.ts'
 import { SIGNS, angles, place, pointLon } from '../../astro/ephemeris.ts'
 
@@ -115,5 +116,14 @@ describe('a chart with no birth time', () => {
     const known = computeChart({ date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', latitude: 51.5, longitude: -0.13, gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' })
     const m = westernMatch(gdPerson(chart, 'A'), gdPerson(known, 'B'), 'love')!
     expect(m.points.filter((p) => /A[’']s Moon/.test(p.text))).toEqual([])
+  })
+})
+
+describe('planet colours (audit E12, E13)', () => {
+  it('gives Venus the colours Lilly gives her, and does not say the art has no numbers at all', () => {
+    const b = computeChart({ gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day', date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75 })
+    const luck = westernPerson(gdPerson(b))!
+    expect(luck.rows.find((r) => r.occasion.en === 'Love and charm')!.colours!.map((c) => c.name.en)).toEqual(['white', 'light blue', 'green'])
+    expect(luck.basis.en).toContain('Most Western astrologers use no lucky numbers')
   })
 })

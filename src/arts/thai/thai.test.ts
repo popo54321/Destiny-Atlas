@@ -171,3 +171,13 @@ describe('Thai wheel, star number and inner planet', () => {
     expect([...s.paragraphs, ...s.plain!].join(' ')).not.toMatch(/body|health|well\b|wellbeing/)
   })
 })
+
+describe('Thai wording of the weak planets (J37)', () => {
+  it('never doubles เรื่อง, whichever planet is weak', () => {
+    const keys = ['sun', 'moon', 'mars', 'mercury', 'jupiter', 'venus', 'saturn', 'rahu', 'ketu', 'uranus'] as const
+    for (const k of keys) {
+      for (const line of [TH.strength.plainWeak([k], k), TH.strength.plainStrong([k], k), TH.planets.plainBack([k])]) expect(line, k).not.toMatch(/เรื่องเรื่อง|undefined/)
+    }
+    expect(TH.strength.plainWeak(['venus'], 'venus')).toMatch(/^เรื่องความรักต้อง/)
+  })
+})

@@ -406,7 +406,14 @@ export const TH: WesternWords = {
     plainProg: (s) => `ตอนนี้ใจคุณจดจ่อกับการเป็นคน${kw(s)} อารมณ์แบบนี้จะเปลี่ยนทุกสองถึงสามปี`,
     plainTransit: (a) => `${PLAIN_FORCE[a.a] ?? pp(a.a)} ${PLAIN_TRANSIT[a.name](pp(a.b))}${a.applying ? ' และกำลังแรงขึ้น' : ' แต่เริ่มจางลงแล้ว'}`,
     plainNoTransit: 'ตอนนี้ไม่มีแรงกดดันใหญ่จากภายนอก เป็นช่วงที่นิ่งพอจะค่อย ๆ สร้างอะไรสักอย่าง',
-    plainAges: (ages) => `จุดเปลี่ยนใหญ่ที่ชีวิตเรียกร้องให้โตขึ้นและรับผิดชอบมากขึ้น จะมาถึงราวอายุ ${list(ages.map(String))}`,
+    plainAges: (ages, past) => {
+      const at = (xs: number[]) => `อายุ ${list(xs.map(String))}`
+      const what = 'จุดเปลี่ยนใหญ่ที่ชีวิตเรียกร้องให้โตขึ้นและรับผิดชอบมากขึ้น'
+      if (!past) return `${what} จะมาถึงราว${at(ages)}`
+      if (past === ages.length) return `${what} ผ่านไปแล้วตอนราว${at(ages)}`
+      return `${what} ครั้งแรกผ่านไปแล้วตอนราว${at(ages.slice(0, past))} ครั้งต่อไปราว${at(ages.slice(past))}`
+    },
+    saturnPasses: 'เดือนที่อยู่ใกล้กันนับเป็นรอบเดียวกัน ดาวเสาร์เดินผ่านจุดเดิม ถอยกลับมา แล้วเดินผ่านอีกครั้ง',
   },
 
   months: MONTHS,

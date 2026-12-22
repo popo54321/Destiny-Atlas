@@ -39,12 +39,12 @@ const gifts = (core: StarPlacement[], w: ZiweiWords) => w.gifts(core.filter(isMa
 const strong = (s?: StarPlacement) => s?.brightness === '廟' || s?.brightness === '旺'
 const weak = (s?: StarPlacement) => s?.brightness === '陷' || s?.brightness === '不'
 /** One plain sentence on what this person brings to an area of life. */
-function areaLine(c: ZiweiChart, p: ZiweiPalace, w: ZiweiWords): string {
+export function areaLine(c: ZiweiChart, p: ZiweiPalace, w: ZiweiWords): string {
   const s = speaking(c, p).find(isMain)
   return s ? w.plainIn(s.name, p.name) : w.areaNone
 }
 /** A rough score for how easy an area of life is, from the same stars the detailed text lists. */
-function areaScore(p: ZiweiPalace): number {
+export function areaScore(p: ZiweiPalace): number {
   let n = 0
   for (const s of p.stars) {
     if (s.kind === 'lucky' || s.kind === 'lu' || s.kind === 'horse') n++

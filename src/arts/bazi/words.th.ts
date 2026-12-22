@@ -10,9 +10,11 @@ import type { PillarKey } from './pillars.ts'
 import type { StrengthLabel, Structure } from './strength.ts'
 import type { Verdict } from './flow.ts'
 import { thaiList } from '../../i18n/thai.ts'
-import type { BaziWords, Nature, Polarity, RelFacts, SeasonState } from './words.types.ts'
+import type { BaziWords, Nature, Polarity, RelFacts, SeasonState, YearTurn } from './words.types.ts'
 
 const list = thaiList
+/** เดือนมกราคมยังเป็นปีเก่าอยู่ จึงบอกวันที่เปลี่ยนปีไว้ด้วย */
+const turn = (t?: YearTurn) => (t ? (t.kind === 'until' ? ` (ถึง ${t.day} ก.พ. นี้)` : ` (เริ่ม ${t.day} ก.พ. นี้)`) : '')
 
 export const ELEMENT: Record<Element, string> = { Wood: 'ไม้', Fire: 'ไฟ', Earth: 'ดิน', Metal: 'ทอง', Water: 'น้ำ' }
 const E = ELEMENT
@@ -539,6 +541,7 @@ export const TH: BaziWords = {
     else if (c.kind === 'companion') out.push(`ธาตุเพื่อน (${E[c.dmEl]}) เป็นแหล่งกำลังหลัก จึงใช้${el(c.influence)} (ธาตุอำนาจ) ขัดเกลาไว้ก่อน แล้วจึงตามด้วย${el(c.output)}และ${el(c.wealth)}`)
     else if (c.kind === 'wealthDrain') out.push(`ธาตุทรัพย์ (${E[c.wealth]}) ดึงกำลังไปมากที่สุด จึงใช้ธาตุเพื่อน (${E[c.dmEl]}) ช่วยแบกก่อน แล้วจึงตามด้วย${el(c.resource)}`)
     else out.push(`${el(c.drain)}ดึงกำลังไปมากที่สุด จึงใช้ธาตุอุปถัมภ์ (${E[c.resource]}) หนุนธาตุประจำตัวก่อน แล้วจึงตามด้วย${el(c.dmEl)}`)
+    out.push(`ตำราเก่า 窮通寶鑑 ซึ่งดูเรื่องร้อนเย็นของฤดู เรียงธาตุที่ควรใช้สำหรับเดือนเกิดนี้เป็น ${list(f.climate.map((x) => `${x.stem} (${E[x.element]})`))} ในแอปนี้เรียงตามกำลังของดวงก่อน แล้วใช้ตำรานี้ดูประกอบ`)
     if (f.extreme) out.push('เมื่อสุดขั้วแบบนี้ บางสำนักอ่านเป็นดวงตาม (從格) ซึ่งกลับด้านธาตุที่เป็นคุณ ให้ถือรายการนี้เป็นแนวทางแรก')
     return out
   },
@@ -740,8 +743,8 @@ export const TH: BaziWords = {
   years: {
     title: 'ปีจรข้างหน้า',
     plainTitle: 'สามปีข้างหน้า',
-    label: (y) => `ปี ${y} คือ`,
-    plain: (o) => `ปี ${o.y} ดูเป็น${VERDICT_PLAIN[o.verdict].year} มี${o.themes}เข้ามา ${o.tip}`,
+    label: (y, t) => `ปี ${y}${turn(t)} คือ`,
+    plain: (o) => `ปี ${o.y}${turn(o.turns)} ดูเป็น${VERDICT_PLAIN[o.verdict].year} มี${o.themes}เข้ามา ${o.tip}`,
   },
   advice: {
     title: 'คำแนะนำในชีวิตประจำวัน',
