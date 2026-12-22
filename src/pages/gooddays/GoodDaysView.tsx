@@ -27,7 +27,6 @@ import { GROUP_THEME } from '../../systems/themes.ts'
 import { personFor, usePersonChart } from '../../people/usePerson.ts'
 import { personLabel } from '../../people/people.ts'
 import PersonSelect from '../../people/PersonSelect.tsx'
-import { useZiHourRule } from '../../shared/settings.ts'
 import { byPair, pairDays, rankPairs, type PairDay } from '../../calendar/gooddays/pair.ts'
 import { PairBest, PairDayCard } from './PairDays.tsx'
 import { memoBy } from '../../shared/agree/memo.ts'
@@ -105,10 +104,9 @@ export default function GoodDaysView() {
   // A second person (ROADMAP J38): every day is then read for both. Kept for this visit only, so a
   // later search for one person never quietly reads two.
   const people = chart.people
-  const [zi] = useZiHourRule()
   const [secondId, setSecondId] = useState(ask?.with ?? '')
   const second = secondId && secondId !== chart.person.id ? people.people.find((x) => x.id === secondId) : undefined
-  const whoB = useMemo(() => (second ? personFor(people, second, zi).view : null), [people, second, zi])
+  const whoB = useMemo(() => (second ? personFor(people, second).view : null), [people, second])
   const personB = person && whoB ? whoB.views : null
   const two = useMemo(() => (person && personB ? { a: person, b: personB } : null), [person, personB])
   const names = { a: personLabel(chart.person, people.people.indexOf(chart.person), lang), b: second ? personLabel(second, people.people.indexOf(second), lang) : '' }

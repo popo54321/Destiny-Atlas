@@ -114,13 +114,13 @@ describe('what is said on which day', () => {
     expect(planNotices(input(['vow'], { vows: ['2026-12-31'] }), FROM, 14).every((n) => n.tab === 'vows')).toBe(true)
   })
   it('tells of a good day the day before', () => {
-    const person = gdPerson(chartFor({ ...DEFAULT_FORM, date: '1988-05-17', time: '09:30' }, 'next-day').chart!)
+    const person = gdPerson(chartFor({ ...DEFAULT_FORM, date: '1988-05-17', time: '09:30' }).chart!)
     const [n] = planNotices(input(['goodDay'], { person }), FROM, 14)
     expect(n.title).toContain('A good day is coming')
     expect(n.body).toMatch(/is a (very )?good day for: any important matter\./)
   })
   it('says what to wear and what to skip, for the person or for everyone', () => {
-    const person = gdPerson(chartFor({ ...DEFAULT_FORM, date: '1988-05-17', time: '09:30' }, 'next-day').chart!)
+    const person = gdPerson(chartFor({ ...DEFAULT_FORM, date: '1988-05-17', time: '09:30' }).chart!)
     const [mine] = planNotices(input(['colour'], { person }), FROM, 1)
     expect(mine.body).toBe('Wear purple (work, authority and winning), or orange (money, luck and charm). Skip yellow.')
     expect(planNotices(input(['colour']), FROM, 1)[0].body).toContain('Wear ')

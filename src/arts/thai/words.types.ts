@@ -77,7 +77,7 @@ export interface ThaiWords {
   plainReuk: Record<ReukGroup, string>
 
   /** When the birth day starts: the textbook 06:00 or the sunrise time used. */
-  start: (c: ThaiChart) => string
+  start: string
 
   planet: {
     head: (p: ThaiPlanet) => string

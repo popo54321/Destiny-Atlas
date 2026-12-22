@@ -1,35 +1,23 @@
 import type { ReactNode } from 'react'
-import type { Gender, ZiHourRule } from './engine/chart.ts'
+import type { Gender } from './engine/chart.ts'
 import { BUILT_IN_PLACES } from './engine/places.ts'
 import PlaceSearch from './PlaceSearch.tsx'
-import { DEFAULT_FORM, type FormState } from './formState.ts'
-import { artTimeOf, DEFAULT_ART_TIME, type ArtTime } from './engine/artTime.ts'
+import type { FormState } from './formState.ts'
 import { useT, useWords } from '../core/text/index.ts'
 import DateField from '../core/ui/DateField.tsx'
-import { Fold } from '../shared/answer/Fold.tsx'
 import { FORM_WORDS as W } from './formWords.ts'
 
-/** One line on what a choice does to this birth: plain words, and the art's own terms for the small grey note. */
-export interface TimeNote {
+/** What one or more arts make of this birth: "Thai astrology: you count as born on Friday". */
+export interface CountLine {
+  arts: string
   text: string
-  term?: string
-  /** The choice gives this birth a different reading, so it is worth opening. */
-  matters?: boolean
-}
-
-export interface TimeNotes {
-  solar?: TimeNote
-  zi?: TimeNote
-  saju?: TimeNote
-  ziwei?: TimeNote
-  thai?: TimeNote
 }
 
 interface Props {
   value: FormState
   onChange: (f: FormState) => void
-  /** What the time choices do to this particular birth. */
-  timeNotes?: TimeNotes
+  /** What each art makes of this particular birth, once there is a chart. */
+  count?: readonly CountLine[] | null
   /** Show the details read-only (a locked person). */
   locked?: boolean
 }
@@ -39,38 +27,7 @@ function Term({ children }: { children: ReactNode }) {
   return <span className="small muted form-term">{children}</span>
 }
 
-function NoteLine({ note }: { note?: TimeNote }) {
-  if (!note) return null
-  return (
-    <div className="time-note small">
-      {note.text}
-      {note.term && <Term>{note.term}</Term>}
-    </div>
-  )
-}
-
-/**
- * Beside the closed fold: which choices this person has changed, else whether any of them can
- * change this birth's reading, else that most people can skip them.
- */
-function TimeSummary({ value: f, notes }: { value: FormState; notes?: TimeNotes }) {
-  const w = useWords(W)
-  const at = artTimeOf(f)
-  const own = (k: keyof ArtTime) => at[k] !== DEFAULT_ART_TIME[k]
-  const changed = [
-    f.useTrueSolarTime !== DEFAULT_FORM.useTrueSolarTime && w.changedSun,
-    f.ziHourRule !== DEFAULT_FORM.ziHourRule && w.changedLate,
-    (own('sajuSolar') || own('sajuZi')) && w.changedOwn(w.koreanSaju),
-    (own('ziweiSolar') || own('ziweiZi')) && w.changedOwn(w.ziWei),
-    at.thaiDayStart === 'sunrise' && w.changedThaiSunrise,
-    at.thaiDayStart === 'midnight' && w.changedThaiMidnight,
-  ].filter(Boolean)
-  if (changed.length) return <span className="time-fold-on">{w.changedLead} {changed.join(' · ')}</span>
-  if (notes?.solar?.matters || notes?.zi?.matters || notes?.thai?.matters) return <span className="time-fold-on">{w.worthALook}</span>
-  return w.mostCanSkip
-}
-
-export default function ChartForm({ value: f, onChange, timeNotes, locked = false }: Props) {
+export default function ChartForm({ value: f, onChange, count, locked = false }: Props) {
   const t = useT()
   const w = useWords(W)
   const set = <K extends keyof FormState>(k: K, v: FormState[K]) => onChange({ ...f, [k]: v })
@@ -164,194 +121,23 @@ export default function ChartForm({ value: f, onChange, timeNotes, locked = fals
           </div>
         </div>
       </div>
-      <Fold className="time-fold" eager title={w.birthTimeRules} note={<TimeSummary value={f} notes={timeNotes} />}>
-        <fieldset className="time-options" aria-label={w.birthTimeRules}>
-          <p className="small form-intro">
-            {w.rulesHelp}
-          </p>
-          <div className="option-block">
-            <label className="check">
-              <input type="checkbox" checked={f.useTrueSolarTime} onChange={(e) => set('useTrueSolarTime', e.target.checked)} />{' '}
-              <b>{w.countByTheSun}</b>
-            </label>
-            <span className="small">
-              {w.movesTheBirthTime}
-              <Term>{w.trueSolarTime}</Term>
-            </span>
-            <details className="explain small">
-              <summary>{w.whatIsThis}</summary>
-              <p>
-                {w.clocksFollowATime}
-              </p>
-              <p>
-                {w.chineseAstrologyWasBuilt}
-              </p>
-              <p>
-                {w.itOnlyMattersWhen}
-              </p>
-            </details>
-            <NoteLine note={timeNotes?.solar} />
-          </div>
-          <div className="option-block">
-            <label className="small">
-              <span>
-                <b>{w.lateBirths}</b> {w.countAs}
-              </span>
-              <select value={f.ziHourRule} onChange={(e) => set('ziHourRule', e.target.value as ZiHourRule)}>
-                <option value="next-day">{w.nextDayRule}</option>
-                <option value="same-day">{w.sameDayRule}</option>
-              </select>
-            </label>
-            <span className="small">
-              {w.lateBirthHelp}
-              <Term>{w.ratHourRuleEarly}</Term>
-            </span>
-            <details className="explain small">
-              <summary>{w.whyAChoice}</summary>
-              <p>
-                {w.theChineseDayStarts}
-              </p>
-            </details>
-            <NoteLine note={timeNotes?.zi} />
-          </div>
-          <ArtTimeChoices value={artTimeOf(f)} bazi={{ solar: f.useTrueSolarTime, zi: f.ziHourRule }} onChange={(k, v) => set('artTime', { ...f.artTime, [k]: v })} notes={timeNotes} />
-        </fieldset>
-      </Fold>
+      <div className="time-auto">
+        <p className="small">{w.adjustsItself}</p>
+        {count && count.length > 0 && (
+          <details className="explain small">
+            <summary>{w.seeHow}</summary>
+            <ul>
+              {count.map((l) => (
+                <li key={l.arts}>
+                  <b>{l.arts}</b>: {l.text}
+                </li>
+              ))}
+            </ul>
+            <p>{w.whyItDiffers}</p>
+          </details>
+        )}
+      </div>
       </fieldset>
     </form>
-  )
-}
-
-/** Korean Saju, Zi Wei and Thai each have their own way of counting the birth time. */
-function ArtTimeChoices({
-  value: at,
-  bazi,
-  onChange,
-  notes,
-}: {
-  value: ArtTime
-  bazi: { solar: boolean; zi: ZiHourRule }
-  onChange: <K extends keyof ArtTime>(k: K, v: ArtTime[K]) => void
-  notes?: TimeNotes
-}) {
-  const w = useWords(W)
-  const solarWord = (on: boolean) => (on ? w.theSun : w.theClock)
-  const ziWord = (z: ZiHourRule) => (z === 'next-day' ? w.theNextDay : w.theSameDay)
-  // What each art's own books usually do, so the list says which choice is the art's usual one.
-  const usual: Record<'saju' | 'ziwei', { solar: 'on' | 'off'; zi: ZiHourRule; solarWhy: string; ziWhy: string }> = {
-    saju: {
-      solar: 'on',
-      zi: 'same-day',
-      solarWhy: w.usualInKorea,
-      ziWhy: w.usualInKoreaYaja,
-    },
-    ziwei: {
-      solar: 'off',
-      zi: 'next-day',
-      solarWhy: w.usualForZiWei,
-      ziWhy: w.usualForZiWeiClassical,
-    },
-  }
-  const sameAs = (art: 'saju' | 'ziwei', label: string, term: string, short: string, explain: string) => {
-    const u = usual[art]
-    const solarNow = at[`${art}Solar`] === 'bazi' ? bazi.solar : at[`${art}Solar`] === 'on'
-    const ziNow = at[`${art}Zi`] === 'bazi' ? bazi.zi : (at[`${art}Zi`] as ZiHourRule)
-    const mark = (isUsual: boolean, why: string) => (isUsual ? ` (${why})` : '')
-    return (
-      <div className="option-block">
-        <b>
-          {label}
-          <Term>{term}</Term>
-        </b>
-        <div className="art-time-row small">
-          <label>
-            {w.countTheBirthTime}
-            <select value={at[`${art}Solar`]} onChange={(e) => onChange(`${art}Solar`, e.target.value as ArtTime['sajuSolar'])}>
-              <option value="on">
-                {w.localSunTime}
-                {mark(u.solar === 'on', u.solarWhy)}
-              </option>
-              <option value="off">
-                {w.theClock}
-                {mark(u.solar === 'off', u.solarWhy)}
-              </option>
-              <option value="bazi">{w.sameAsBoxAbove(solarWord(bazi.solar))}</option>
-            </select>
-          </label>
-          <label>
-            {w.lateBirthCountsAs}
-            <select value={at[`${art}Zi`]} onChange={(e) => onChange(`${art}Zi`, e.target.value as ArtTime['sajuZi'])}>
-              <option value="next-day">
-                {w.theNextDay}
-                {mark(u.zi === 'next-day', u.ziWhy)}
-              </option>
-              <option value="same-day">
-                {w.theSameDay}
-                {mark(u.zi === 'same-day', u.ziWhy)}
-              </option>
-              <option value="bazi">{w.sameAsChoiceAbove(ziWord(bazi.zi))}</option>
-            </select>
-          </label>
-        </div>
-        <p className="art-time-now small">
-          {w.nowCountsTheBirth(short, solarWord(solarNow), ziWord(ziNow))}
-          {(solarNow !== (u.solar === 'on') || ziNow !== u.zi) &&
-            w.usualWayForArt(solarWord(u.solar === 'on'), ziWord(u.zi))}
-        </p>
-        <details className="explain small">
-          <summary>{w.whyDoTheArts}</summary>
-          <p>{explain}</p>
-        </details>
-        <NoteLine note={notes?.[art]} />
-      </div>
-    )
-  }
-  return (
-    <fieldset className="art-time">
-      <legend>{w.eachArtsOwnWay}</legend>
-      <p className="small form-intro">
-        {w.koreanSajuZiWei}
-      </p>
-      {sameAs(
-        'saju',
-        w.koreanSaju,
-        '사주',
-        w.koreanSaju,
-        w.mostKoreanCalendarApps,
-      )}
-      {sameAs(
-        'ziwei',
-        w.ziWei,
-        '紫微斗數',
-        w.ziWei,
-        w.ziWeiUsesOnly,
-      )}
-      <div className="option-block">
-        <label className="small">
-          <span>
-            <b>{w.thaiAstrology}</b> {w.aNewDayStarts}
-          </span>
-          <select value={at.thaiDayStart} onChange={(e) => onChange('thaiDayStart', e.target.value as ArtTime['thaiDayStart'])}>
-            <option value="six">{w.n0600TheTextbook}</option>
-            <option value="sunrise">{w.sunriseAtTheBirth}</option>
-            <option value="midnight">{w.midnightTheCalendarDate}</option>
-          </select>
-        </label>
-        <span className="small">
-          {w.decidesWhichWeekdayYou}
-          <Term>{w.birthWeekday}</Term>
-        </span>
-        <details className="explain small">
-          <summary>{w.whyDoesThisMatter}</summary>
-          <p>
-            {w.thaiNote}
-          </p>
-        </details>
-        <NoteLine note={notes?.thai} />
-      </div>
-      <p className="small muted">
-        {w.othersNote}
-      </p>
-    </fieldset>
   )
 }

@@ -292,13 +292,13 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
         <p className="small muted">
           {lang === 'th' ? (
             <>
-              <b>เวลา:</b> หมอดูเกาหลีดูยามเกิดตามเวลาสุริยะจริง (진태양시) นาฬิกาเกาหลีตั้งตามเส้นแวง 135°E แต่โซลอยู่ราว 127°E ดวงอาทิตย์ที่โซลจึงช้ากว่านาฬิกาประมาณ 32 นาที แอป 만세력 ของเกาหลีจึงให้แต่ละยามเริ่มช้าลงราว 30 นาที (23:30 น. 01:30 น. ไปเรื่อยๆ) แอปนี้แก้ให้แบบเดียวกันกับทุกสถานที่เกิด เมื่อเปิดเวลาสุริยะของดวงซาจูเกาหลีไว้ในข้อมูลวันเกิด (ถ้าไม่ได้ตั้งแยก จะใช้ค่าเดียวกับดวงจีน){' '}
-              {i.useTrueSolarTime && i.time ? <>ดวงนี้เปิดไว้: {corr < 0 ? 'ช้ากว่า' : 'เร็วกว่า'}นาฬิกา {Math.abs(corr)} นาที</> : <>ดวงนี้ปิดไว้ จึงใช้เวลาตามนาฬิกา</>}
+              <b>เวลา:</b> หมอดูเกาหลีดูยามเกิดตามเวลาสุริยะจริง (진태양시) นาฬิกาเกาหลีตั้งตามเส้นแวง 135°E แต่โซลอยู่ราว 127°E ดวงอาทิตย์ที่โซลจึงช้ากว่านาฬิกาประมาณ 32 นาที แอป 만세력 ของเกาหลีจึงให้แต่ละยามเริ่มช้าลงราว 30 นาที (23:30 น. 01:30 น. ไปเรื่อยๆ) แอปนี้แก้ให้แบบเดียวกันกับทุกสถานที่เกิด{' '}
+              {i.useTrueSolarTime && i.time && i.longitude !== undefined ? <>ดวงนี้ดวงอาทิตย์{corr < 0 ? 'ช้ากว่า' : 'เร็วกว่า'}นาฬิกา {Math.abs(corr)} นาที</> : <>ดวงนี้ใช้เวลาตามนาฬิกา เพราะยังไม่รู้เวลาเกิดหรือตำแหน่งของที่เกิด</>}
             </>
           ) : (
             <>
-              <b>Time:</b> Korean practice reads the hour by true solar time (진태양시). Korea's clocks follow 135°E, but Seoul lies near 127°E, so the sun in Seoul runs about 32 minutes behind the clock. For this reason Korean 만세력 apps move the hour boundaries about 30 minutes later (23:30, 01:30 and so on). This app applies the same correction for any birth place when sun time is on for Korean Saju in Birth details (it follows the Bazi choice unless you set it separately).{' '}
-              {i.useTrueSolarTime && i.time ? <>For this chart it is on: {Math.abs(corr)} minutes {corr < 0 ? 'behind' : 'ahead of'} the clock.</> : <>For this chart it is off, so clock time is used.</>}
+              <b>Time:</b> Korean practice reads the hour by true solar time (진태양시). Korea's clocks follow 135°E, but Seoul lies near 127°E, so the sun in Seoul runs about 32 minutes behind the clock. For this reason Korean 만세력 apps move the hour boundaries about 30 minutes later (23:30, 01:30 and so on). This app makes the same correction for any birth place.{' '}
+              {i.useTrueSolarTime && i.time && i.longitude !== undefined ? <>For this chart the sun is {Math.abs(corr)} minutes {corr < 0 ? 'behind' : 'ahead of'} the clock.</> : <>For this chart clock time is used, because the birth time or how far east or west the birth place lies is not known.</>}
             </>
           )}
         </p>

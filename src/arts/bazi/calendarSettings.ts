@@ -1,8 +1,7 @@
 // The Bazi calendar's settings (year, month, time zone, chart box) and its
-// "Reset to defaults" (ROADMAP 8e). They live under `bazi-calendar-settings`;
-// the 23:00 rule is shared by every page and lives in `bazi.shared.v1`.
+// "Reset to defaults" (ROADMAP 8e). They live under `bazi-calendar-settings`.
 import { KEYS, remove } from '../../core/store/index.ts'
-import { browserUtcOffset, DEFAULT_SHARED, type ZiHourRule } from '../../shared/settings.ts'
+import { browserUtcOffset } from '../../shared/settings.ts'
 
 export interface Settings {
   year: number
@@ -18,27 +17,19 @@ export function defaultSettings(): Settings {
 }
 
 /** True when the calendar already shows the defaults, so "Reset to defaults" has nothing to do. */
-export function atDefaults(s: Settings, rule: ZiHourRule): boolean {
+export function atDefaults(s: Settings): boolean {
   const d = defaultSettings()
-  return s.year === d.year && s.month === d.month && s.utcOffset === d.utcOffset && !s.chart.trim() && rule === DEFAULT_SHARED.ziHourRule
-}
-
-/** What a reset changed, kept so it can be undone when it threw away something typed or a rule that moves charts elsewhere. */
-export interface ResetUndo {
-  settings: Settings
-  rule: ZiHourRule
+  return s.year === d.year && s.month === d.month && s.utcOffset === d.utcOffset && !s.chart.trim()
 }
 
 /**
- * The reset itself: the saved calendar settings are removed (so the calendar starts at the
- * current month again on every visit, as it did before anything was saved) and the 23:00 rule
- * goes back to the default. Returns the defaults to show.
+ * The reset itself: the saved calendar settings are removed, so the calendar starts at the
+ * current month again on every visit, as it did before anything was saved. Returns the defaults to show.
  */
-export function resetCalendar(setRule: (r: ZiHourRule) => void): Settings {
+export function resetCalendar(): Settings {
   remove(KEYS.calendarSettings)
-  setRule(DEFAULT_SHARED.ziHourRule)
   return defaultSettings()
 }
 
-/** Ask to keep an "Undo" only when the reset loses the typed chart, or a 23:00 rule that also moves the charts on other pages. */
-export const resetLoses = (s: Settings, rule: ZiHourRule): boolean => !!s.chart.trim() || rule !== DEFAULT_SHARED.ziHourRule
+/** Ask to keep an "Undo" only when the reset loses the typed chart. */
+export const resetLoses = (s: Settings): boolean => !!s.chart.trim()

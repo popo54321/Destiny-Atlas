@@ -21,7 +21,7 @@ What does 2027 hold?
 
 Name: Po
 Gender: male
-Birth: 1994-04-15T09:31 (Asia/Bangkok)
+Birth: 1994-04-15T09:31 (Asia/Bangkok), true solar time applied
 Day Master: 辛 Xin (Yin Metal)
 
 | | Hour | Day | Month | Year |
@@ -60,6 +60,7 @@ Current year 2026 (Bazi year from 立春 Start of Spring): 丙午 Bing Wu, stem 
 App's outlook: current luck pillar challenging, current year challenging
 
 Calculation notes:
+- Day and hour pillars use true solar time (-18 minutes from clock time).
 - Day pillar changes at 23:00 (early/late Zi hour not split).
 
 ### Machine-readable data
@@ -77,7 +78,7 @@ Calculation notes:
         "longitude": 100.5
       },
       "hourKnown": true,
-      "solarTimeCorrected": false
+      "solarTimeCorrected": true
     }
   },
   "input": {
@@ -159,6 +160,7 @@ Calculation notes:
     ]
   },
   "notes": [
+    "Day and hour pillars use true solar time (-18 minutes from clock time).",
     "Day pillar changes at 23:00 (early/late Zi hour not split)."
   ]
 }
@@ -186,7 +188,7 @@ What does 2027 hold?
 
 Name: Po
 Gender: male
-Birth: 1994-04-15T09:31 (Asia/Bangkok)
+Birth: 1994-04-15T09:31 (Asia/Bangkok), true solar time applied
 Day Master: 辛 Xin (Yin Metal)
 
 | | Hour | Day | Month | Year |
@@ -225,6 +227,7 @@ Current year 2026 (Bazi year from 立春 Start of Spring): 丙午 Bing Wu, stem 
 App's outlook: current luck pillar challenging, current year challenging
 
 Calculation notes:
+- Day and hour pillars use true solar time (-18 minutes from clock time).
 - Day pillar changes at 23:00 (early/late Zi hour not split).
 
 ### Machine-readable data
@@ -242,7 +245,7 @@ Calculation notes:
         "longitude": 100.5
       },
       "hourKnown": true,
-      "solarTimeCorrected": false
+      "solarTimeCorrected": true
     }
   },
   "input": {
@@ -324,6 +327,7 @@ Calculation notes:
     ]
   },
   "notes": [
+    "Day and hour pillars use true solar time (-18 minutes from clock time).",
     "Day pillar changes at 23:00 (early/late Zi hour not split)."
   ]
 }
@@ -351,7 +355,7 @@ What does 2027 hold?
 
 Name: London 1987
 Gender: female
-Birth: 1987-11-03T22:10 (Europe/London)
+Birth: 1987-11-03T22:10 (Europe/London), true solar time applied
 Day Master: 丙 Bing (Yang Fire)
 
 | | Hour | Day | Month | Year |
@@ -390,6 +394,7 @@ Current year 2026 (Bazi year from 立春 Start of Spring): 丙午 Bing Wu, stem 
 App's outlook: current luck pillar favourable, current year favourable
 
 Calculation notes:
+- Day and hour pillars use true solar time (16 minutes from clock time).
 - Day pillar changes at 23:00 (early/late Zi hour not split).
 
 ### Machine-readable data
@@ -407,7 +412,7 @@ Calculation notes:
         "longitude": -0.13
       },
       "hourKnown": true,
-      "solarTimeCorrected": false
+      "solarTimeCorrected": true
     }
   },
   "input": {
@@ -489,6 +494,7 @@ Calculation notes:
     ]
   },
   "notes": [
+    "Day and hour pillars use true solar time (16 minutes from clock time).",
     "Day pillar changes at 23:00 (early/late Zi hour not split)."
   ]
 }
@@ -516,7 +522,7 @@ What does 2027 hold?
 
 Name: London 1987
 Gender: female
-Birth: 1987-11-03T22:10 (Europe/London)
+Birth: 1987-11-03T22:10 (Europe/London), true solar time applied
 Day Master: 丙 Bing (Yang Fire)
 
 | | Hour | Day | Month | Year |
@@ -555,6 +561,7 @@ Current year 2026 (Bazi year from 立春 Start of Spring): 丙午 Bing Wu, stem 
 App's outlook: current luck pillar favourable, current year favourable
 
 Calculation notes:
+- Day and hour pillars use true solar time (16 minutes from clock time).
 - Day pillar changes at 23:00 (early/late Zi hour not split).
 
 ### Machine-readable data
@@ -572,7 +579,7 @@ Calculation notes:
         "longitude": -0.13
       },
       "hourKnown": true,
-      "solarTimeCorrected": false
+      "solarTimeCorrected": true
     }
   },
   "input": {
@@ -654,6 +661,7 @@ Calculation notes:
     ]
   },
   "notes": [
+    "Day and hour pillars use true solar time (16 minutes from clock time).",
     "Day pillar changes at 23:00 (early/late Zi hour not split)."
   ]
 }

@@ -7,7 +7,6 @@ import './match.css'
 import { personLabel, type Person } from '../../people/people.ts'
 import PersonSelect from '../../people/PersonSelect.tsx'
 import { personFor, usePersonChart, type PersonView } from '../../people/usePerson.ts'
-import { useZiHourRule } from '../../shared/settings.ts'
 import { useNameEntry } from '../../arts/personData.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import CopyText from '../../systems/CopyText.tsx'
@@ -346,7 +345,6 @@ export default function MatchPage() {
   const ui = pick(W, lang)
   const who = usePersonChart()
   const s = who.people
-  const [zi] = useZiHourRule()
   const [own] = useTradition()
   const lens = useLens()
   const [saved, setSaved] = useState<Saved>(loadSaved)
@@ -364,7 +362,7 @@ export default function MatchPage() {
   const nA = JSON.stringify(namesA)
   const nB = JSON.stringify(namesB)
   // The first person comes from the header; the second is worked out the same way.
-  const whoB = useMemo(() => (pb ? personFor(s, pb, zi) : null), [s, pb, zi])
+  const whoB = useMemo(() => (pb ? personFor(s, pb) : null), [s, pb])
   const result = useMemo(() => {
     const a = toMatchPerson(who.view, JSON.parse(nA))
     const b = toMatchPerson(whoB?.view, JSON.parse(nB))

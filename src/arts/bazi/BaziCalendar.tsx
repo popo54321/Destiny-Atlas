@@ -20,8 +20,7 @@ import {
   toCsv,
   toMarkdown,
 } from '../../core/almanac/index.ts'
-import { useZiHourRule, type ZiHourRule } from '../../shared/settings.ts'
-import { atDefaults, defaultSettings, resetCalendar, resetLoses, type ResetUndo, type Settings } from './calendarSettings.ts'
+import { atDefaults, defaultSettings, resetCalendar, resetLoses, type Settings } from './calendarSettings.ts'
 import { analyseMyChart, myChartText, useMyChart } from './myChart.ts'
 import { assessPillar, type Verdict } from './flow.ts'
 import type { PillarKey, SimplePillar } from './pillars.ts'
@@ -129,7 +128,7 @@ function DayCell({ d, chart, personal, selected, onSelect, lang, mark }: { d: Ca
 
 const OFFICER_ORDER = '建除满平定执破危成收开闭'
 
-export function DayDetail({ d, chart, personal, rule, lang }: { d: CalendarDay; chart?: NatalChart; personal?: Personal; rule: ZiHourRule; lang: Lang }) {
+export function DayDetail({ d, chart, personal, lang }: { d: CalendarDay; chart?: NatalChart; personal?: Personal; lang: Lang }) {
   const i = chart ? interact(d.day, chart) : undefined
   const [y, m, dd] = d.date.split('-').map(Number)
   const a = almanacFor(y, m, dd)
@@ -192,7 +191,7 @@ export function DayDetail({ d, chart, personal, rule, lang }: { d: CalendarDay; 
       <h4>{w.hours}</h4>
       <p className="small muted">{w.hoursHelp}</p>
       <div className="hours">
-        {hourPillars(d.day.stem, rule).map((h) => {
+        {hourPillars(d.day.stem, 'next-day').map((h) => {
           const ah = a.hours.find((x) => x.branch === h.pillar.branch)
           const use = ah && godUse(ah.god)
           return (
@@ -238,10 +237,9 @@ export function DayDetail({ d, chart, personal, rule, lang }: { d: CalendarDay; 
 
 export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
   const [s, setS] = useState<Settings>(loadSettings)
-  const [ziHourRule, setZiHourRule] = useZiHourRule()
   const [selected, setSelected] = useState<string>()
   const [note, setNote] = useState('')
-  const [undo, setUndo] = useState<ResetUndo | null>(null)
+  const [undo, setUndo] = useState<Settings | null>(null)
   const [resetNote, setResetNote] = useState('')
   const [lang] = useLang()
   const th = lang === 'th'
@@ -254,9 +252,8 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
     setResetNote('')
   }
   const reset = () => {
-    const before = { settings: s, rule: ziHourRule }
-    setS(resetCalendar(setZiHourRule))
-    setUndo(resetLoses(s, ziHourRule) ? before : null)
+    setS(resetCalendar())
+    setUndo(resetLoses(s) ? s : null)
     setResetNote(
       s.chart.trim()
         ? pick(W, lang).defaultsChartCleared(s.chart.trim())
@@ -265,9 +262,8 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
   }
   const undoReset = () => {
     if (!undo) return
-    setS(undo.settings)
-    writeJson(KEYS.calendarSettings, undo.settings)
-    setZiHourRule(undo.rule)
+    setS(undo)
+    writeJson(KEYS.calendarSettings, undo)
     setUndo(null)
     setResetNote('')
   }
@@ -288,7 +284,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
   const exportInput = (whole: boolean) => {
     const ds = whole ? getCalendar(s.year, { utcOffset: s.utcOffset }) : days
     const ts = whole ? terms : terms.filter((t) => t.at.month === s.month)
-    return { year: s.year, utcOffset: s.utcOffset, days: ds, terms: ts, chart, ziHourRule }
+    return { year: s.year, utcOffset: s.utcOffset, days: ds, terms: ts, chart }
   }
   const copy = async (whole: boolean) => {
     try {
@@ -320,13 +316,6 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
         <label>
           {pick(W, lang).timeZoneUtcHours} <NumberInput value={s.utcOffset} min={-12} max={14} step={0.5} size={5} onValue={(utcOffset) => update({ utcOffset })} />
         </label>
-        <label>
-          {pick(W, lang).lateHourBelongsTo}
-          <select value={ziHourRule} onChange={(e) => setZiHourRule(e.target.value as ZiHourRule)}>
-            <option value="next-day">{pick(W, lang).theNextDay}</option>
-            <option value="same-day">{pick(W, lang).theSameDay}</option>
-          </select>
-        </label>
         <label className="wide">
           {pick(W, lang).chartToCompareYear} <input placeholder={my ? myChartText(my) : '庚午 戊寅 甲子 丙寅'} value={s.chart} onChange={(e) => update({ chart: e.target.value })} />
         </label>
@@ -335,7 +324,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
           type="button"
           className="btn secondary cal-reset"
           onClick={reset}
-          disabled={atDefaults(s, ziHourRule)}
+          disabled={atDefaults(s)}
           aria-describedby="cal-reset-help"
         >
           {pick(W, lang).resetToDefaults}
@@ -384,7 +373,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
           <DayCell key={d.date} d={d} chart={chart} personal={personal} selected={d.date === selected} onSelect={() => { setSelected(d.date); hook?.onPick(d.date); }} lang={lang} mark={hook?.mark?.(d.date)} />
         ))}
       </div>
-      {sel && <DayDetail d={sel} chart={chart} personal={personal} rule={ziHourRule} lang={lang} />}
+      {sel && <DayDetail d={sel} chart={chart} personal={personal} lang={lang} />}
       {sel && hook?.panel(sel.date)}
 
       <div className="export">

@@ -54,22 +54,22 @@ export const PEOPLE: GoldenPerson[] = [
     id: 'po',
     name: 'Po',
     birthName: 'Somchai Jaidee',
-    input: { date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' },
-    form: { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' },
+    input: { date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: true, ziHourRule: 'next-day' },
+    form: { name: 'Po', date: '1994-04-15', time: '09:31', timeUnknown: false, place: { name: 'Bangkok', country: 'Thailand', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male' },
   },
   {
     id: 'london',
     name: 'London 1987',
     birthName: 'Eleanor Mary Whitfield',
-    input: { date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', longitude: -0.13, latitude: 51.5, gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' },
-    form: { name: 'London 1987', date: '1987-11-03', time: '22:10', timeUnknown: false, place: { name: 'London', country: 'United Kingdom', latitude: 51.5, longitude: -0.13, timeZone: 'Europe/London' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' },
+    input: { date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', longitude: -0.13, latitude: 51.5, gender: 'female', useTrueSolarTime: true, ziHourRule: 'next-day' },
+    form: { name: 'London 1987', date: '1987-11-03', time: '22:10', timeUnknown: false, place: { name: 'London', country: 'United Kingdom', latitude: 51.5, longitude: -0.13, timeZone: 'Europe/London' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'female' },
   },
   {
     id: 'tokyo',
     name: 'Tokyo 2000, no time',
     birthName: 'Kenji Yamamoto',
-    input: { date: { year: 2000, month: 2, day: 29 }, timeZone: 'Asia/Tokyo', longitude: 139.7, latitude: 35.7, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' } as ChartInput,
-    form: { name: 'Tokyo 2000, no time', date: '2000-02-29', time: '12:00', timeUnknown: true, place: { name: 'Tokyo', country: 'Japan', latitude: 35.7, longitude: 139.7, timeZone: 'Asia/Tokyo' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' },
+    input: { date: { year: 2000, month: 2, day: 29 }, timeZone: 'Asia/Tokyo', longitude: 139.7, latitude: 35.7, gender: 'male', useTrueSolarTime: true, ziHourRule: 'next-day' } as ChartInput,
+    form: { name: 'Tokyo 2000, no time', date: '2000-02-29', time: '12:00', timeUnknown: true, place: { name: 'Tokyo', country: 'Japan', latitude: 35.7, longitude: 139.7, timeZone: 'Asia/Tokyo' }, manualZone: '', manualLongitude: '', manualLatitude: '', gender: 'male' },
   },
 ]
 

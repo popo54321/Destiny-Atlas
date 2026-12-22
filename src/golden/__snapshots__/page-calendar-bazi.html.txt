@@ -53,11 +53,6 @@
 </label>
 <label>Time zone (UTC±hours)<!-- --> <input size="5" type="text" inputMode="decimal" value="0"/>
 </label>
-<label>Hour 23:00–00:00 belongs to<select>
-<option value="next-day" selected="">the next day</option>
-<option value="same-day">the same day</option>
-</select>
-</label>
 <label class="wide">Chart to compare (year month day hour)<!-- --> <input placeholder="庚午 戊寅 甲子 丙寅" value=""/>
 </label>
 <button type="button" class="btn secondary cal-reset" disabled="" aria-describedby="cal-reset-help">Reset to defaults</button>
@@ -491,11 +486,6 @@
 </select>
 </label>
 <label>Time zone (UTC±hours)<!-- --> <input size="5" type="text" inputMode="decimal" value="0"/>
-</label>
-<label>Hour 23:00–00:00 belongs to<select>
-<option value="next-day" selected="">the next day</option>
-<option value="same-day">the same day</option>
-</select>
 </label>
 <label class="wide">Chart to compare (year month day hour)<!-- --> <input placeholder="庚午 戊寅 甲子 丙寅" value=""/>
 </label>

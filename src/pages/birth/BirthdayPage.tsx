@@ -11,7 +11,6 @@ import type { Both } from '../../sections/content.types.ts'
 import { BIRTH_DAYS, DAY_BUDDHAS, type BirthDay } from '../../sections/birth/birthday.ts'
 import { BIRTH_CHEDIS } from '../../sections/birth/chedis.ts'
 import { animalOfYear, chineseYearOf, thaiYearOf } from '../../sections/birth/chong.ts'
-import { USUAL_DAY_START } from '../../sections/birth/dayStart.ts'
 import { CHEDI_SOURCES, DAY_SOURCES } from '../../sections/birth/sources.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
@@ -79,8 +78,7 @@ export default function BirthdayPage({ go }: TabProps) {
   const d = DAY_BUDDHAS[day]
   const mineDay = !!person && !pickedDay
   const timeKnown = !!person?.views.timeKnown
-  // When the Thai day starts, as Birth details has it (06:00 unless changed): a birth before that belongs to the day before.
-  const start = person?.dayStart ?? USUAL_DAY_START
+  // The Thai day starts at 06:00: a birth before that belongs to the day before.
   const beforeDawn = mineDay && timeKnown && (day === 8 ? 4 : day) !== weekdayOf(person!.birth) + 1
   const wednesday = day === 4 || day === 8
   // A weekday or animal picked by hand is not the person's own, so their birth date stays out.
@@ -128,11 +126,11 @@ export default function BirthdayPage({ go }: TabProps) {
           <span className="birth-swatch" style={{ background: d.colour.hex }} aria-hidden="true" />
           {w.colour}: <strong>{t(d.colour)}</strong>
         </p>
-        {beforeDawn && <p className="shelf-notice small">{w.beforeDawn(t(d.name), start)}</p>}
-        {mineDay && !timeKnown && !wednesday && start.rule !== 'midnight' && <p className="shelf-notice small">{w.noTime(start)}</p>}
+        {beforeDawn && <p className="shelf-notice small">{w.beforeDawn(t(d.name))}</p>}
+        {mineDay && !timeKnown && !wednesday && <p className="shelf-notice small">{w.noTime}</p>}
         {wednesday && (
           <p className="shelf-notice small">
-            {mineDay && !timeKnown ? w.wednesdayNoTime(start) : w.wednesday(start)}{' '}
+            {mineDay && !timeKnown ? w.wednesdayNoTime : w.wednesday}{' '}
             <button type="button" className="btn secondary birth-inline" onClick={() => show(day === 4 ? 8 : 4)}>
               {w.see(t(DAY_BUDDHAS[day === 4 ? 8 : 4].name))}
             </button>

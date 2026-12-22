@@ -118,7 +118,7 @@ td, th { padding: 0.25rem 0.7rem; border-bottom: 1px solid var(--border); text-a
    may now shrink, and wide tables scroll inside their own card instead. */
 .reading, .export-page, .export-includes, .vd-dasha, .group-page,
 .together-art dl, .together-notes, .good-list, .profile-page,
-.people-bar, .time-options, .option-block { grid-template-columns: minmax(0, 1fr); }
+.people-bar { grid-template-columns: minmax(0, 1fr); }
 .app, main, .read-page, .art-body, .card, .art-section, .art-theme, .cal-theme,
 .group-page > *, .reading > *, .export-page > *, .profile-page > * { min-width: 0; }
 img, video, canvas { max-width: 100%; height: auto; }
