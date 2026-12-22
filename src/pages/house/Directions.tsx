@@ -1,18 +1,63 @@
 // The Home page's own cards: the person's good directions (Eight Mansions, from
 // the Flying Stars art's own working, so the two always agree), a way into the
 // Flying Stars house chart, the feng shui compass (J9), and moving day in Good days.
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
 import { useWords } from '../../core/text/t.ts'
+import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { useLang } from '../../i18n/lang.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
-import { personDirections, type DirectionRow } from '../../sections/house/directions.ts'
+import { agree, disturbedNow, personDirections, type DirectionRow, type PersonDirections } from '../../sections/house/directions.ts'
 import { openGoodDay, openHouseChart } from './links.ts'
 import { HOUSE_WORDS } from './words.ts'
+
+/** What this year (and, near its end, next year) leaves disturbed in any home. */
+function Disturbed({ mine }: { mine: string[] }) {
+  const [lang] = useLang()
+  const w = useWords(HOUSE_WORDS)
+  const [today] = useState(() => new Date())
+  const years = useMemo(() => disturbedNow(today, lang), [today, lang])
+  return (
+    <>
+      {years.map(({ year, sides }, i) => (
+        <div key={year}>
+          <h4>{i === 0 ? w.disturbedNow(year + 1) : w.disturbedNext(year)}</h4>
+          <ul className="small">
+            {sides.map((s) => (
+              <li key={s.palace}>
+                <b>{s.dir}</b>: {lang === 'th' ? s.notes.join(' · ') : `${s.notes.join('; ')}.`}{mine.includes(s.palace) && <span className="muted"> {s.notToFace ? w.disturbedNotDesk : w.disturbedMine}</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </>
+  )
+}
+
+/** Bed and door where Thai custom and feng shui agree, and both views where they do not. */
+function BedAndDoor({ dirs }: { dirs: PersonDirections }) {
+  const w = useWords(HOUSE_WORDS)
+  const bed = agree(dirs, 'bed')
+  const door = agree(dirs, 'door')
+  return (
+    <>
+      <h4>{w.bothTitle}</h4>
+      <ul className="small">
+        <li>
+          {w.bothBed(bed.picks[0], bed.picks[1])} {bed.picks[0].palace === 'N' && w.bothLanna}
+        </li>
+        <li>{w.bothDoor(door.picks[0], door.picks[1])}</li>
+        {bed.west && <li>{w.bothWest}</li>}
+      </ul>
+    </>
+  )
+}
 
 export function Directions({ go }: { go: (tab: string) => void }) {
   const [lang] = useLang()
   const w = useWords(HOUSE_WORDS)
   const { chart, name } = usePersonChart()
+  const { lens } = useLens()
   const dirs = useMemo(() => (chart ? personDirections(chart, lang) : null), [chart, lang])
   const row = (r: DirectionRow) => (
     <li key={r.star}>
@@ -36,6 +81,7 @@ export function Directions({ go }: { go: (tab: string) => void }) {
               <ul>{dirs.bad.map(row)}</ul>
             </div>
           </div>
+          {lensCultures(lens).includes('thai') && <BedAndDoor dirs={dirs} />}
         </>
       ) : (
         <p>
@@ -45,6 +91,9 @@ export function Directions({ go }: { go: (tab: string) => void }) {
           </button>
         </p>
       )}
+      <h4>{w.partTitle}</h4>
+      <p className="small">{w.partText}</p>
+      <Disturbed mine={dirs ? dirs.good.map((r) => r.palace) : []} />
       <p className="house-actions">
         <span className="small muted">{w.dirHowToFace}</span>
         <button className="btn secondary" onClick={() => go('compass')}>

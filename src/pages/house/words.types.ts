@@ -1,6 +1,6 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
-import type { MansionStar } from '../../sections/house/directions.ts'
+import type { MansionStar, Settled } from '../../sections/house/directions.ts'
 import type { HouseTopic, HouseTradition } from '../../sections/house/types.ts'
 
 export interface HouseWords {
@@ -30,6 +30,22 @@ export interface HouseWords {
   /** What to use each direction for in the home. */
   dirUse: Record<MansionStar, string>
   dirNoChart: string
+  /** Which part of the home, against which way you face. */
+  partTitle: string
+  partText: string
+  /** The sides to leave alone, until 4 February of `until`. */
+  disturbedNow: (until: number) => string
+  disturbedNext: (year: number) => string
+  /** The side is also one of the person's good directions. */
+  disturbedMine: string
+  /** The same, when the desk should face another way that year. */
+  disturbedNotDesk: string
+  /** Where Thai custom and feng shui agree on the bed and the door. */
+  bothTitle: string
+  bothBed: (first: Settled, second: Settled | undefined) => string
+  bothDoor: (first: Settled, second: Settled | undefined) => string
+  bothLanna: string
+  bothWest: string
   dirAddDetails: string
   /** How to find which way the house faces, with the app's own compass (J9). */
   dirHowToFace: string

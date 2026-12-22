@@ -6,7 +6,7 @@ import { CLASH_USE, STAR_USE } from '../../calendar/gooddays/hourUse.ts'
 import type { Star } from '../../core/luoshu/index.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import { fsDay, type Activity } from './calendarDays.ts'
-import { BRANCHES, monthOverlay, yearOverlay, type Palace } from './flyingstars.ts'
+import { BRANCHES, monthOverlay, periodOfYear, periodStart, yearOverlay, type Palace } from './flyingstars.ts'
 import { A } from '../../astro/ephemeris.ts'
 import type { Branch } from '../../core/ganzhi/index.ts'
 import { doubleHours } from '../../calendar/gooddays/doubleHours.ts'
@@ -31,11 +31,17 @@ export function flyingStarsDay(ctx: DayCtx): ArtDay {
   const t = new Tally()
   const d = fsDay(ctx.date, ctx.lang ?? 'en')
   const sname = w.star(d.star)
+  const sy = solarYearMonth(Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day, 3))
+  const period = periodOfYear(sy.year)
+  const from = periodStart(period, sy.year)
+  /** The 20 years the day falls in: their star is the best visitor. */
+  const era = { period, from, to: from + 19 }
 
   // The day's star in the centre.
-  switch (d.star) {
+  if (d.star === era.period && d.star !== 5) t.good(3, w.ruling(sname, era))
+  else switch (d.star) {
     case 9:
-      t.good(3, w.s9(sname))
+      t.good(2, w.nine(sname))
       break
     case 1:
     case 6:
@@ -76,7 +82,6 @@ export function flyingStarsDay(ctx: DayCtx): ArtDay {
   if (d.ji.includes('诸事不宜') && pid !== 'funeral') t.block(w.nothing)
 
   // Year breaker day and the person's clash.
-  const sy = solarYearMonth(Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day, 3))
   const yb = sy.yearBranch
   if (d.branch === BRANCHES[(BRANCHES.indexOf(yb) + 6) % 12] && pid !== 'funeral') t.block(w.yearBreaker(d.branch, yb))
   if (ctx.person && d.clash === ctx.person.solarYearBranch) t.bad(2, w.clashBirth(ctx.person.solarYearBranch))
@@ -91,9 +96,12 @@ export function flyingStarsDay(ctx: DayCtx): ArtDay {
     add(y.two, 'y2')
     add(y.sanSha.palace, 'ySanSha')
     add(y.breaker.palace, 'yBreak')
+    // 太歲 is a rule for building, moving and the bed, not for a trip.
+    if (pid !== 'travel') add(y.taiSui.palace, 'yTaiSui')
     add(m.five, 'm5')
     add(m.two, 'm2')
     add(m.breaker.palace, 'mBreak')
+    if (pid === 'renovation') add(m.sanSha.palace, 'mSanSha')
     const list = [...bad].map(([p, what]) => w.afflicted(p, what))
     t.warnings.push(pid === 'travel' ? w.travelAvoid(list) : w.houseAvoid(list))
     const kua = ctx.person?.kua
@@ -104,7 +112,7 @@ export function flyingStarsDay(ctx: DayCtx): ArtDay {
     }
   }
   return t.done('flyingstars', [5, 3, -1.5], {
-    slots: hourSlots(ctx, d.branch, words),
+    slots: hourSlots(ctx, d.branch, words, period),
     slotsNote: w.slotsNote,
   })
 }
@@ -141,10 +149,11 @@ export function hourStar(d: YMD, dayBranch: string, hourIndex: number): Star {
   return ((((v % 9) + 9) % 9) + 1) as Star
 }
 
-function rateStar(star: Star, pid: string): { rating: SlotRating; why: FsStarWhy } {
+function rateStar(star: Star, pid: string, period: Star): { rating: SlotRating; why: FsStarWhy } {
+  if (star === period && star !== 5) return { rating: 'good', why: 'ruling' }
   switch (star) {
     case 9:
-      return { rating: 'good', why: 'ruling' }
+      return { rating: 'good', why: 'celebration' }
     case 1:
     case 6:
     case 8:
@@ -164,7 +173,7 @@ function rateStar(star: Star, pid: string): { rating: SlotRating; why: FsStarWhy
 
 const DOWN: Record<SlotRating, SlotRating> = { good: 'fair', fair: 'poor', poor: 'poor' }
 
-function hourSlots(ctx: DayCtx, dayBranch: string, words: GoodDaysWords): TimeSlot[] {
+function hourSlots(ctx: DayCtx, dayBranch: string, words: GoodDaysWords, period: Star): TimeSlot[] {
   const w = words.flyingstars
   const pid = ruleId(ctx.purpose)
   const nd = new Date(Date.UTC(ctx.date.year, ctx.date.month - 1, ctx.date.day + 1))
@@ -177,7 +186,7 @@ function hourSlots(ctx: DayCtx, dayBranch: string, words: GoodDaysWords): TimeSl
     const i = BRANCHES.indexOf(p.branch)
     const db = late ? nextBranch : dayBranch
     const star = hourStar(late ? next : ctx.date, db, i)
-    const r = rateStar(star, pid)
+    const r = rateStar(star, pid, period)
     let rating = r.rating
     const notes = [w.hourStar(star, r.why)]
     if (BRANCHES[(BRANCHES.indexOf(db) + 6) % 12] === p.branch) {

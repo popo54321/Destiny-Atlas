@@ -14,7 +14,7 @@ export const TH: FlyingstarsViewWords = {
   name: 'ชื่อ',
   facingDegrees: 'องศาหน้าบ้าน',
   yearBuiltOrMoved: 'ปีที่สร้างหรือย้ายเข้า',
-  yearExample: 'เช่น 2019',
+  yearExample: 'เช่น 2562',
   save: 'บันทึก',
   cancel: 'ยกเลิก',
   edit: 'แก้ไข',

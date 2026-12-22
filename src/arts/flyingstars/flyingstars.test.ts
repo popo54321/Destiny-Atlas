@@ -231,7 +231,10 @@ describe('years, months and afflictions', () => {
     expect(monthOverlay(2026, 11)).toMatchObject({ center: 7, afflictions: { branch: '子' } })
   })
   it('judges timeliness by period', () => {
-    expect([9, 1, 2, 8, 5, 3].map((s) => timeliness(s as 1, 9))).toEqual(['prosperous', 'growing', 'growing', 'retreating', 'killing', 'dead'])
+    expect([9, 1, 2, 8, 5, 3].map((s) => timeliness(s as 1, 9))).toEqual(['prosperous', 'growing', 'dead', 'retreating', 'killing', 'dead'])
+    // 2 is the Sickness Star in Period 9 (J24; it was 'growing', which offered 2 and 5 rooms as bedrooms), and rises in Period 1.
+    expect(timeliness(2, 1)).toBe('growing')
+    expect(timeliness(1, 8)).toBe('growing')
   })
 })
 
@@ -262,14 +265,16 @@ describe('reading', () => {
   const k = kuaProfile(1994, 'male')
   it('reads sectors', () => {
     const c = natalChart(8, 180)
-    const s = readSector(c, 'S')
+    const s = readSector(c, 'S', 8)
     expect(s).toMatchObject({ mountain: 8, facing: 8, mountainState: 'prosperous', facingState: 'prosperous', tone: 'favourable' })
-    const worst = readSectors(c).filter((x) => x.mountain === 5 || x.facing === 5)
+    // The same square of the same building once Period 9 has begun: 8 is past its peak (J24, E1).
+    expect(readSector(c, 'S', 9)).toMatchObject({ mountain: 8, facing: 8, mountainState: 'retreating', facingState: 'retreating' })
+    const worst = readSectors(c, 9).filter((x) => x.mountain === 5 || x.facing === 5)
     expect(worst.every((x) => x.cures.join().includes('metal'))).toBe(true)
   })
   it('writes the full reading and copy text', () => {
     const r = flyingStarsReading({ kua: k, homes: [home], today })
-    expect(r.sections.map((s) => s.id)).toEqual(['kua', 'kua-use', 'home-h', 'home-h-sectors', 'home-h-layout', 'home-h-year', 'home-h-month', 'home-h-next', 'notes'])
+    expect(r.sections.map((s) => s.id)).toEqual(['kua', 'kua-use', 'home-h-now', 'home-h', 'home-h-sectors', 'home-h-layout', 'home-h-year', 'home-h-month', 'home-h-next', 'notes'])
     expect(r.headline).toContain('Gua 6')
     expect(r.headline).toContain('子山午向')
     expect(r.sections.find((s) => s.id === 'home-h-sectors')!.bullets).toHaveLength(9)
