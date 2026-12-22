@@ -12,6 +12,25 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Your birth time now adjusts itself to each art',
+      notes: [
+        'There is nothing to set any more. From your birth place and time, the app works out the time each art needs: Chinese and Korean astrology go by the sun where you were born, for example.',
+        'If you were born near the end of a two-hour slot (close to an odd hour, such as 09:00 or 11:00) or around 23:00, some of your readings may change.',
+        'To see what it makes of your birth, open “How does each art count it?” on Birth details.',
+      ],
+    },
+    th: {
+      title: 'เวลาเกิดปรับให้เข้ากับแต่ละศาสตร์เองแล้ว',
+      notes: [
+        'ไม่ต้องตั้งค่าอะไรอีก แอปดูจากสถานที่เกิดและเวลาเกิด แล้วใช้เวลาที่เหมาะกับศาสตร์นั้นให้เอง เช่น ดวงจีนและดวงเกาหลีนับตามดวงอาทิตย์ที่สถานที่เกิด',
+        'ถ้าเกิดใกล้เวลาเปลี่ยนยาม (ใกล้ชั่วโมงคี่ เช่น 09:00 หรือ 11:00) หรือช่วง 23:00 น. คำทำนายบางส่วนอาจเปลี่ยน',
+        'อยากรู้ว่าของตัวเองเป็นยังไง เปิด “แต่ละศาสตร์นับยังไง” ในหน้าข้อมูลวันเกิด',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Ask AI about any part of a reading',
       notes: [
         'Look for “Ask AI” under each part of a reading. It copies only that part, ready to paste into Claude, ChatGPT or Gemini.',

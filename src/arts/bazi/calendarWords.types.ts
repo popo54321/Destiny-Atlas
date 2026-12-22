@@ -16,9 +16,6 @@ export interface BaziCalendarWords {
   year: string
   month: string
   timeZoneUtcHours: string
-  lateHourBelongsTo: string
-  theNextDay: string
-  theSameDay: string
   chartToCompareYear: string
   useMyChart: string
   resetToDefaults: string

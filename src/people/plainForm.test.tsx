@@ -7,7 +7,7 @@ import { renderToString } from 'react-dom/server'
 import ProfilePage from './ProfilePage.tsx'
 import ChartForm from '../chart/ChartForm.tsx'
 import { DEFAULT_FORM } from '../chart/formState.ts'
-import { timeNotes } from './personChart.ts'
+import { birthCount } from './personChart.ts'
 import { PEOPLE, inLang, savePeople } from '../golden/fixtures.ts'
 import type { Lang } from '../i18n/lang.ts'
 
@@ -51,9 +51,7 @@ function isBare({ tag, text }: Bit): boolean {
 
 /** The help paragraphs under "What is this?" may name a term after explaining it; only their summary line is checked. */
 function formBits(html: string): Bit[] {
-  // The fold over the birth-time choices is opened first: what is inside it is still checked.
-  const unfolded = html.replace(/<details class="fold time-fold">([\s\S]*)<\/details>/, (_m, inside: string) => inside.replace(/<\/?summary[^>]*>/, '').replace('</summary>', ''))
-  const noDetails = unfolded.replace(/<details[^>]*>\s*(<summary>[\s\S]*?<\/summary>)[\s\S]*?<\/details>/g, '$1')
+  const noDetails = html.replace(/<details[^>]*>\s*(<summary>[\s\S]*?<\/summary>)[\s\S]*?<\/details>/g, '$1')
   return mainText(noDetails)
 }
 
@@ -85,68 +83,16 @@ describe('Birth details in plain words', () => {
     })
   }
 
-  it('keeps the place typed by hand in plain words, with every art set its own way', () => {
-    const form = {
-      ...DEFAULT_FORM,
-      date: '1990-06-01',
-      time: '23:20',
-      place: null,
-      manualZone: 'Asia/Seoul',
-      manualLongitude: '127',
-      manualLatitude: '37.5',
-      useTrueSolarTime: true,
-      artTime: { sajuSolar: 'off', sajuZi: 'same-day', ziweiSolar: 'on', ziweiZi: 'same-day', thaiDayStart: 'midnight' },
-    } as typeof DEFAULT_FORM
-    for (const lang of ['th', 'en'] as const) {
-      const notes = timeNotes(form, 'next-day', lang)
-      expect(bare(lang, () => renderToString(<ChartForm value={form} onChange={() => {}} timeNotes={notes} />))).toEqual([])
-    }
+  it('keeps the place typed by hand in plain words, for a late-night birth', () => {
+    const form = { ...DEFAULT_FORM, date: '1990-06-01', time: '23:50', place: null, manualZone: 'Asia/Seoul', manualLongitude: '127', manualLatitude: '37.5' }
+    for (const lang of ['th', 'en'] as const) expect(bare(lang, () => renderToString(<ChartForm value={form} onChange={() => {}} count={birthCount(form, lang)} />))).toEqual([])
   })
 
-  it('marks each art’s usual choice and keeps the stored values', () => {
-    const html = inLang('en', () => renderToString(<ChartForm value={DEFAULT_FORM} onChange={() => {}} />)).replace(/<!-- -->/g, '')
-    for (const v of ['next-day', 'same-day', 'on', 'off', 'bazi', 'six', 'sunrise', 'midnight']) expect(html).toContain(`value="${v}"`)
-    expect(html).toContain('the same day (usual in Korea, the 야자시 rule)')
-    expect(html).toContain('the clock (usual for Zi Wei)')
-    expect(html).toContain('06:00 (the textbook rule, usual)')
-    expect(html).toContain('the next day (the classical rule, usual)')
-  })
-
-  it('puts the pillars in the grey note, not the plain line', () => {
-    for (const lang of ['th', 'en'] as const) {
-      const n = timeNotes({ ...DEFAULT_FORM, date: '1994-04-15', time: '11:05' }, 'next-day', lang)
-      for (const k of ['solar', 'zi', 'thai'] as const) expect(n[k]?.text ?? '').not.toMatch(SCRIPT)
-      expect(n.solar?.term).toMatch(SCRIPT)
-    }
-    expect(timeNotes({ ...DEFAULT_FORM, date: '1994-04-15', time: '03:00' }, 'next-day', 'en').thai?.text).toMatch(/Thursday by 06:00.*Friday by midnight/)
-  })
-
-  describe('the closed fold over the birth-time choices (J47)', () => {
-    const note = (form: Partial<typeof DEFAULT_FORM>) => {
-      const f = { ...DEFAULT_FORM, ...form }
-      const html = inLang('en', () => renderToString(<ChartForm value={f} onChange={() => {}} timeNotes={timeNotes(f, f.ziHourRule, 'en')} />)).replace(/<!-- -->/g, '')
-      expect(html).toMatch(/<details class="fold time-fold">/)
-      return /<details class="fold time-fold">.*?<span class="fold-note">(.*?)<\/summary>/s.exec(html)![1].replace(/<[^>]+>/g, '')
-    }
-    it('says most people can skip it when nothing depends on it', () => {
-      expect(note({ time: '12:00' })).toBe('Most people can skip this')
-      expect(note({ timeUnknown: true })).toBe('Most people can skip this')
-    })
-    it('says so when a choice would change this birth’s reading', () => {
-      for (const time of ['11:05', '23:30', '03:00']) expect(note({ time })).toMatch(/^Worth a look/)
-    })
-    it('names what a saved person has changed', () => {
-      expect(note({ useTrueSolarTime: true, artTime: { sajuSolar: 'on', thaiDayStart: 'sunrise' } })).toBe('Changed: counted by the sun · Korean Saju is set on its own · the Thai day starts at sunrise')
-      expect(note({ ziHourRule: 'same-day', artTime: { ziweiZi: 'next-day', thaiDayStart: 'midnight' } })).toBe('Changed: births after 23:00 stay on the same day · Zi Wei is set on its own · the Thai day starts at midnight')
-      // The arts' own starting values, saved as they are, are no change.
-      expect(note({ artTime: { sajuSolar: 'bazi', thaiDayStart: 'six' } })).toBe('Most people can skip this')
-    })
-  })
-
-  it('says how Korean Saju starts, and how to get the way usual in Korea', () => {
-    const html = inLang('en', () => renderToString(<ChartForm value={DEFAULT_FORM} onChange={() => {}} />)).replace(/<!-- -->/g, '')
-    expect(html).toContain('Korean Saju now counts the birth time by the clock')
-    expect(html).toContain('That is not this art’s usual way, which is to count by the sun')
-    expect(html).toContain('Those start with the clock, so Korean Saju does too')
+  it('has nothing to choose about how the birth time is counted, and says it adjusts itself', () => {
+    const html = inLang('en', () => renderToString(<ChartForm value={DEFAULT_FORM} onChange={() => {}} count={birthCount(DEFAULT_FORM, 'en')} />)).replace(/<!-- -->/g, '')
+    expect(html).toContain('The app adjusts this date and time to suit each art by itself')
+    expect(html.match(/<select/g) ?? []).toHaveLength(2) // the day and month of the birth date
+    expect(html.match(/type="checkbox"/g)).toHaveLength(1) // only "I don't know the birth time"
+    for (const art of ['Chinese astrology, Korean Saju and Zi Wei', 'Thai astrology', 'Western and Indian astrology and Nine Star Ki', 'Feng shui and numerology']) expect(html).toContain(art)
   })
 })

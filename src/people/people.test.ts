@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { _resetPeopleCache, addPerson, exportPeople, getPeople, importPeople, removePerson, setLocked, setMe, updatePerson } from './people.ts'
 import { _resetMyChartCache, getMyChart } from '../arts/bazi/myChart.ts'
-import { timeNotes } from './personChart.ts'
+import { birthCount } from './personChart.ts'
 import { DEFAULT_FORM } from '../chart/formState.ts'
 
 const store: Record<string, string> = {}
@@ -95,18 +95,18 @@ describe('gender migration', () => {
   })
 })
 
-describe('time notes', () => {
-  it("explains that sun time does not change Po's hour", () => {
-    const n = timeNotes({ ...DEFAULT_FORM, date: '1994-04-15', time: '09:31' }, 'next-day')
-    expect(n.solar?.text).toMatch(/does not change your reading/)
-    expect(n.solar?.term).toMatch(/巳 Snake hour/)
-    expect(n.zi?.text).toMatch(/does not affect/)
+describe('how each art counts a birth', () => {
+  const lines = (time: string, extra = {}) => birthCount({ ...DEFAULT_FORM, date: '1994-04-15', time, ...extra })!
+  it('gives the time by the sun and the Thai day', () => {
+    const [sun, thai] = lines('09:31')
+    expect(sun.text).toBe('by the sun at your birth place. 09:31 on the clock was 09:12 by the sun.')
+    expect(thai.text).toContain('born on Friday')
+    expect(lines('03:00')[1].text).toContain('born on Thursday')
   })
-  it('flags a birth where sun time changes the hour', () => {
-    const n = timeNotes({ ...DEFAULT_FORM, date: '1994-04-15', time: '11:05' }, 'next-day')
-    expect(n.solar?.text).toMatch(/your reading changes/)
-    expect(n.solar?.text).not.toMatch(/\p{Script=Han}/u)
-    expect(n.solar?.term).toMatch(/clock: .+ hour · sun: .+ hour/)
+  it('explains a late-night birth, a missing map position and a missing time', () => {
+    expect(lines('23:40')[0].text).toContain('Korean Saju stays on the same day')
+    expect(lines('09:31', { place: null, manualZone: 'Asia/Bangkok' })[0].text).toContain('by the clock')
+    expect(lines('09:31', { timeUnknown: true })[0].arts).toBe('Without a birth time')
   })
 })
 

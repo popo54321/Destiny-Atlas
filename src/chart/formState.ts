@@ -1,5 +1,5 @@
-import type { ArtTime } from './engine/artTime.ts'
-import type { ChartInput, Gender, ZiHourRule } from './engine/chart.ts'
+import { BIRTH_TIME } from './engine/artTime.ts'
+import type { ChartInput, Gender } from './engine/chart.ts'
 import { BUILT_IN_PLACES, type Place } from './engine/places.ts'
 import { tr } from '../i18n/lang.ts'
 
@@ -13,10 +13,6 @@ export interface FormState {
   manualLongitude: string
   manualLatitude: string
   gender: Gender
-  useTrueSolarTime: boolean
-  ziHourRule: ZiHourRule
-  /** Korean, Zi Wei and Thai ways of counting the birth time; missing means the defaults. */
-  artTime?: Partial<ArtTime>
 }
 
 export const DEFAULT_FORM: FormState = {
@@ -29,8 +25,6 @@ export const DEFAULT_FORM: FormState = {
   manualLongitude: '',
   manualLatitude: '',
   gender: 'male',
-  useTrueSolarTime: false,
-  ziHourRule: 'next-day',
 }
 
 export function formToInput(f: FormState): ChartInput {
@@ -74,9 +68,7 @@ export function formToInput(f: FormState): ChartInput {
     latitude,
     placeName: f.place?.name,
     gender: f.gender,
-    useTrueSolarTime: f.useTrueSolarTime,
-    ziHourRule: f.ziHourRule,
-    artTime: f.artTime,
+    ...BIRTH_TIME,
   }
 }
 

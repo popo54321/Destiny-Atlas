@@ -74,24 +74,9 @@ button.link { border: 0; background: none; padding: 0; text-align: start; color:
 tr.this-year { background: color-mix(in srgb, var(--accent) 7%, transparent); }
 .void { color: var(--muted); font-style: italic; }
 
-.time-options { display: grid; gap: 0.6rem; }
-.time-fold { margin-bottom: 0; }
-/* The arrow keeps its place beside a title too long for one line on a phone. */
-.time-fold .fold-note { flex-basis: 100%; }
-/* What this person changed, or that it matters for this birth: darker than an ordinary fold's note. */
-.time-fold-on { color: var(--text); font-weight: 600; }
-/* On paper the closed choices still show, as they did before they were folded. */
-@media print { .time-fold::details-content { content-visibility: visible; display: block; } }
-.option-block { display: grid; gap: 0.25rem; }
+.time-note { background: #f1e6cf; border-radius: 6px; padding: 0.35rem 0.5rem; }
 .explain summary { cursor: pointer; color: var(--accent); }
 .explain p { margin: 0.35rem 0; }
-.time-note { background: #f1e6cf; border-radius: 6px; padding: 0.35rem 0.5rem; }
-.art-time { display: grid; gap: 0.6rem; border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0.7rem; margin: 0; min-width: 0; }
-.art-time legend { font-weight: 600; padding: 0 0.3rem; }
-.art-time-row { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; }
-.art-time-row label { display: inline-flex; flex-wrap: wrap; gap: 0.3rem; align-items: center; }
-.art-time select { max-width: 100%; }
-.art-time-now { margin: 0.4rem 0 0.2rem; }
 .plain-period { margin: 0.3rem 0 0.6rem; }
 .luck-years td { vertical-align: top; }
 details.tech { margin-top: 0.25rem; color: var(--muted); }
@@ -101,6 +86,7 @@ details.tech summary { cursor: pointer; color: var(--accent); font-size: 0.85em;
 /* The art's own term after the plain words on the birth form (ROADMAP 8e). */
 .form-term { display: block; font-weight: 400; }
 .form-intro { margin: 0; }
-/* Long option texts ("the same day (usual in Korea, the 야자시 rule)") must not push the form off a phone. */
-.art-time-row label, .time-options label { max-width: 100%; min-width: 0; }
-.time-options select { max-width: 100%; min-width: 0; }
+
+/* The line under the birth details that says each art's time is worked out for you. */
+.time-auto { display: grid; gap: 0.3rem; }
+.time-auto p, .time-auto ul { margin: 0.2rem 0; }

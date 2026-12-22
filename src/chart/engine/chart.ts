@@ -1,4 +1,3 @@
-import type { ArtTime } from './artTime.types.ts'
 import { LunarUtil, Solar } from 'lunar-typescript'
 import { analyseChart, type ChartAnalysis } from '../../arts/bazi/analysis.ts'
 import { palaces as palacesOf, type Palace } from '../../arts/bazi/palaces.ts'
@@ -40,8 +39,6 @@ export interface ChartInput {
   gender: Gender
   useTrueSolarTime: boolean
   ziHourRule: ZiHourRule
-  /** Each art's own way of counting the birth time, where it has one (see artTime.ts). */
-  artTime?: Partial<ArtTime>
 }
 
 interface HiddenStem {
@@ -121,7 +118,9 @@ function hiddenFor(branch: Branch, dm: Stem): HiddenStem[] {
   }))
 }
 
-export function computeChart(input: ChartInput): ChartResult {
+export function computeChart(given: ChartInput): ChartResult {
+  // With no birth time there is nothing to move by the sun.
+  const input: ChartInput = given.time ? given : { ...given, useTrueSolarTime: false }
   const notes: string[] = []
   const timeKnown = input.time !== null
   const clock = input.time ?? { hour: 12, minute: 0 }

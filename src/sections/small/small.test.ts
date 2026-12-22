@@ -41,7 +41,7 @@ describe('เลข ๗ ตัว', () => {
         }
   })
   it('counts the day from 06:00, the month from the new moon and the year from month 5', () => {
-    const at = (date: string, time?: string) => sevenOf(chartFor({ ...DEFAULT_FORM, date, time: time ?? '12:00', timeUnknown: !time }, 'next-day').chart!)
+    const at = (date: string, time?: string) => sevenOf(chartFor({ ...DEFAULT_FORM, date, time: time ?? '12:00', timeUnknown: !time }).chart!)
     const day = at('1994-04-15', '09:31')
     expect([day.weekday, day.lunar.month, day.animal, day.dayBefore]).toEqual([6, 5, 11, false])
     expect([at('1994-04-15', '05:59').weekday, at('1994-04-15', '05:59').dayBefore]).toEqual([5, true])

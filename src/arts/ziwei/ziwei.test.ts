@@ -131,13 +131,14 @@ describe('rules and settings', () => {
     expect(BRANCHES[a.ming]).toBe('卯')
     expect(BRANCHES[b.ming]).toBe('辰')
   })
-  it('follows the 23:00 setting', () => {
+  it('starts the new lunar day at 23:00, whatever the Chinese chart was set to', () => {
     const late = { ...base, date: { year: 2000, month: 8, day: 16 }, time: { hour: 23, minute: 30 } }
     const next = ziweiChart(computeChart({ ...late, ziHourRule: 'next-day' }))!
-    const same = ziweiChart(computeChart({ ...late, ziHourRule: 'same-day' }))!
+    const other = ziweiChart(computeChart({ ...late, ziHourRule: 'same-day' }))!
     expect(next.input.hourBranch).toBe('子')
-    expect(same.input.hourBranch).toBe('子')
-    expect(next.input.lunarDay).toBe(same.input.lunarDay + 1)
+    const evening = ziweiChart(computeChart({ ...late, time: { hour: 21, minute: 0 } }))!
+    expect(next.input.lunarDay).toBe(evening.input.lunarDay + 1)
+    expect(other.input.lunarDay).toBe(next.input.lunarDay)
   })
   it('needs a birth time, and always runs the periods: a woman goes the other way', () => {
     expect(ziweiChart(computeChart({ ...base, time: null }))).toBeNull()

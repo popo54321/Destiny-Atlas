@@ -5,7 +5,6 @@
 import { useLens } from '../../shared/lens/lens.ts'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { personFor, usePersonChart } from '../../people/usePerson.ts'
-import { useZiHourRule } from '../../shared/settings.ts'
 import { useLang } from '../../i18n/lang.ts'
 import { copyText, download, tFor } from '../../core/text/index.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -33,7 +32,6 @@ export default function ExportPage() {
   const [lang] = useLang()
   const t = tFor(lang)
   const w = pickWords(W, lang)
-  const [zi] = useZiHourRule()
   const [savedOpts, setOpts] = useState<Options>(loadOptions)
   // Only the arts in the app-wide choice of what to see (ROADMAP J16); if none of the saved
   // arts is in it, every art in it.
@@ -67,7 +65,7 @@ export default function ExportPage() {
   const mainNames = useNameEntry(mainP.id)
   const secondNames = useNameEntry(secondP?.id)
   // The first person comes from the header; the second is worked out the same way.
-  const whoB = useMemo(() => (secondP ? personFor(s, secondP, zi) : null), [s, secondP, zi])
+  const whoB = useMemo(() => (secondP ? personFor(s, secondP) : null), [s, secondP])
   const main = useMemo(() => exportPerson(who, mainNames), [who, mainNames])
   const second = useMemo(() => exportPerson(whoB, secondNames), [whoB, secondNames])
 
@@ -85,7 +83,7 @@ export default function ExportPage() {
   const problem = !range ? w.enterBothDates : (rangeProblem && t(rangeProblem, rangeProblemTh!)) ?? main.error ?? second.error ?? null
   const estimate = range && days > 0 ? estimateChars({ ...range, arts: opts.arts, include: opts.include, second: second.person }) : 0
   const noBirthPlace = main.person && opts.place === 'birth' && !birthPlace(main.person.chart)
-  const key = JSON.stringify([mainP.id, mainP.updated, secondP?.id, secondP?.updated, zi, opts.arts, range && isoOf(range.from), range && isoOf(range.to), opts.place, opts.include, mainNames, secondNames])
+  const key = JSON.stringify([mainP.id, mainP.updated, secondP?.id, secondP?.updated, opts.arts, range && isoOf(range.from), range && isoOf(range.to), opts.place, opts.include, mainNames, secondNames])
 
   const generate = async () => {
     if (problem || !range || !main.person) return

@@ -6,7 +6,6 @@ import type { Lang } from '../../i18n/lang.ts'
 import { BODY_EN, DAY_PLANET_BODY, DAY_PLANET_EN, DAY_PLANET_TH, S, SIGN_EN, THAI_DIGIT, lunarEn, type Body, type DayPlanet, type YMD } from './thai.ts'
 import { PLAIN_AREA, PLAIN_BODY, PLAIN_DAY, PLAIN_HOUSE, PLAIN_MAHA, PLAIN_REUK, fromSemi } from './plainTexts.ts'
 import { andList, SIGN_TH } from '../../core/text/index.ts'
-import { hhmm } from '../../core/time/index.ts'
 import { ASPECT_TEXT, DIGNITY_TEXT, DIRECTION_EN, HOUSE_TEXT, KALA_TEXT, LETTERS, MAHA_TEXT, PAIR_TEXT, PLANET_TEXT, REUK_TEXT, SIGN_TEXT, TAKSA_TEXT, WEEKDAY_TEXT } from './texts.ts'
 import { TH } from './words.th.ts'
 import type { Point, ThaiWords } from './words.types.ts'
@@ -68,7 +67,7 @@ export const EN: ThaiWords = {
   plainMaha: PLAIN_MAHA,
   plainReuk: PLAIN_REUK,
 
-  start: (c) => (c.dayStart.rule === 'sunrise' ? `sunrise (${hhmm(c.dayStart.minute)} that day)` : '06:00'),
+  start: '06:00',
 
   planet: {
     head: (p) => `${bodyName(p.key)} in ${SIGN_EN[p.sign]} (${SIGN_TH[p.sign]}), ${p.degree}°: it rules ${PLANET_TEXT[p.key].rules}.`,
