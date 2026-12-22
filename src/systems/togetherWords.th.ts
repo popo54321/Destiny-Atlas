@@ -2,7 +2,7 @@
 // art's own terms come from that art's Thai word set, so the summary names a
 // palace, star or sign exactly as the art's own section does. Chinese, Korean
 // and Japanese terms stay in their script, as in English.
-import { SIGN_TH } from 'suriyayatra'
+import { SIGN_TH } from '../core/text/index.ts'
 import type { Point, Sign } from '../astro/ephemeris.ts'
 import { thaiList } from '../i18n/thai.ts'
 import type { Palace } from '../arts/flyingstars/flyingstars.ts'

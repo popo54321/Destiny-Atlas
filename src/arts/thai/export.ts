@@ -40,7 +40,7 @@ export const thaiExport: ArtExport = {
     const ages = new Set([S.runningAge(birth, ctx.from), S.runningAge(birth, ctx.to)])
     for (const age of ages) {
       const t = S.taksaTransitYear(planet, age)
-      out.push(`ทักษาจร for running age ${age}: the count lands on ${t.landed === 9 ? 'the centre (ภูมิกลาง)' : planetName(t.landed)}; places this year: ${Object.entries(t.places).map(([k, v]) => `${k} ${DAY_PLANET_EN[v]}`).join(', ')}`)
+      out.push(`ทักษาจร for running age ${age}: the count lands on ${t.landed === 9 ? 'the centre (ภูมิกลาง), where Jupiter (๕ พฤหัสบดี) stands in' : planetName(t.landed)}; places this year: ${Object.entries(t.places).map(([k, v]) => `${k} ${DAY_PLANET_EN[v]}`).join(', ')}`)
     }
     const csSeen = new Set<number>()
     for (const d of ctx.days) {
