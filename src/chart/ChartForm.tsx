@@ -48,7 +48,8 @@ export default function ChartForm({ value: f, onChange, count, locked = false }:
         <div className="time-field">
           <label>
             {w.birthTime} <span className="muted small">{w.asOnTheClock}</span>
-            <input type="time" value={f.time} disabled={f.timeUnknown} onChange={(e) => set('time', e.target.value)} />
+            {/* Typing a time unticks “I don’t know”; while it is ticked the box is empty, so no made-up time shows (ROADMAP J76). */}
+            <input type="time" value={f.timeUnknown ? '' : f.time} onChange={(e) => (e.target.value || !f.timeUnknown) && onChange({ ...f, time: e.target.value, timeUnknown: false })} />
           </label>
           <label className="check small">
             <input type="checkbox" checked={f.timeUnknown} onChange={(e) => set('timeUnknown', e.target.checked)} /> {w.timeUnknown}

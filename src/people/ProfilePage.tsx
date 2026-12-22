@@ -7,6 +7,7 @@ import { vowsOf } from './vows.ts'
 import { birthCount } from './personChart.ts'
 import { usePersonChart } from './usePerson.ts'
 import PersonSelect from './PersonSelect.tsx'
+import DateOnlyNote from './DateOnlyNote.tsx'
 import { useLang, pick } from '../i18n/lang.ts'
 import { ANIMAL_TH, ELEMENT_TH } from './thaiNames.ts'
 import '../chart/chart.css'
@@ -25,9 +26,14 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
   const w = pick(W, lang)
   const { combined } = useLens()
   const locked = !!person.locked
+  const unfilled = isUnfilled(person)
+  // The example's noon must not pass for a real birth time: it stays unknown until one is typed (ROADMAP J76).
+  const form = useMemo<FormState>(() => (unfilled && !locked ? { ...person.form, time: '', timeUnknown: true } : person.form), [person.form, unfilled, locked])
   const onChange = (f: FormState) => {
     if (locked) return
     updatePerson(person.id, f)
+    // Someone whose real details equal the example, once they typed the time themselves.
+    if (unfilled && isUnfilled({ ...person, form: f })) confirmPerson(person.id)
   }
   const count = useMemo(() => birthCount(person.form, lang), [person.form, lang])
   const label = personLabel(person, undefined, lang)
@@ -54,23 +60,6 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
             {w.addPerson}
           </button>
         </div>
-        <div className="people-actions small">
-          <button className="btn secondary" onClick={downloadPeople}>{w.downloadAll}</button>
-          <button className="btn secondary" onClick={() => fileRef.current?.click()}>{w.loadFromFile}</button>
-          <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => { onFile(e.target.files?.[0], 'merge'); e.target.value = '' }} />
-          <button className={`btn secondary lock-btn${locked ? ' on' : ''}`} aria-pressed={locked} onClick={() => setLocked(person.id, !locked)}>
-            {locked ? w.unlock(label) : w.lock(label)}
-          </button>
-          {s.people.length > 1 && !locked && (
-            <button className="btn secondary" onClick={() => confirm(w.removeFromThisBrowser(label, vowsOf(person.id).length)) && removePerson(person.id)}>
-              {w.remove(label)}
-            </button>
-          )}
-        </div>
-        <p className="muted small">
-          {w.storageNote}
-        </p>
-        {msg && <p className="small time-note">{msg}</p>}
       </section>
 
       {locked && (
@@ -78,15 +67,16 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
           {w.lockedNote(label)}
         </p>
       )}
-      {isUnfilled(person) && (
+      <DateOnlyNote full />
+      {unfilled && (
         <div className="card small example-note">
           <p>{w.exampleNote}</p>
-          <button className="btn secondary" onClick={() => confirmPerson(person.id)}>
+          <button className="btn secondary" onClick={() => (locked ? confirmPerson(person.id) : updatePerson(person.id, form))}>
             {w.exampleIsRight}
           </button>
         </div>
       )}
-      <ChartForm value={person.form} onChange={onChange} count={count} locked={locked} />
+      <ChartForm value={form} onChange={onChange} count={count} locked={locked} />
 
       {/* It only counts in the combined answer, so it shows only while the arts are combined (J47). */}
       {combined && (
@@ -121,10 +111,32 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
             ) : (
               <button className="btn secondary" onClick={() => setMe(person.id)}>{w.thisPersonIsMe}</button>
             )}
-            <button className="btn" onClick={onRead}>{w.read(label)}</button>
+            <a className="btn" href="#home">{w.today(label)}</a>
+            <button className="btn secondary" onClick={onRead}>{w.read(label)}</button>
           </div>
         </section>
       )}
+
+      {/* Files and locks come after the details, so a newcomer meets the birth date first (ROADMAP J76). */}
+      <section className="card people-bar">
+        <div className="people-actions small">
+          <button className="btn secondary" onClick={downloadPeople}>{w.downloadAll}</button>
+          <button className="btn secondary" onClick={() => fileRef.current?.click()}>{w.loadFromFile}</button>
+          <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => { onFile(e.target.files?.[0], 'merge'); e.target.value = '' }} />
+          <button className={`btn secondary lock-btn${locked ? ' on' : ''}`} aria-pressed={locked} onClick={() => setLocked(person.id, !locked)}>
+            {locked ? w.unlock(label) : w.lock(label)}
+          </button>
+          {s.people.length > 1 && !locked && (
+            <button className="btn secondary" onClick={() => confirm(w.removeFromThisBrowser(label, vowsOf(person.id).length)) && removePerson(person.id)}>
+              {w.remove(label)}
+            </button>
+          )}
+        </div>
+        <p className="muted small">
+          {w.storageNote}
+        </p>
+        {msg && <p className="small time-note">{msg}</p>}
+      </section>
     </div>
   )
 }

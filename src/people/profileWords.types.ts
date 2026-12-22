@@ -19,5 +19,7 @@ export interface ProfileWords {
   yourChineseBirthChart: string
   thisIsYouMarked: string
   thisPersonIsMe: string
+  /** The button to today's card on Home. */
+  today: (label: string) => string
   read: (label: string | number) => string
 }

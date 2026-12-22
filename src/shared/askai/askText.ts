@@ -10,6 +10,8 @@ export function birthLine(p: Person, index: number, lang: Lang): string | null {
   if (isUnfilled(p)) return null
   const w = pick(ASK_AI_WORDS, lang)
   const f = p.form
+  // Only a date was given: the place and sex in the form are nobody's (ROADMAP J76).
+  if (p.dateOnly) return w.bornDateOnly(personLabel(p, index, lang), f.date)
   return w.born(personLabel(p, index, lang), f.date, f.timeUnknown || !f.time ? w.timeUnknown : f.time, f.place?.name ?? '', f.gender)
 }
 

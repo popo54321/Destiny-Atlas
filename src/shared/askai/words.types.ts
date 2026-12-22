@@ -21,6 +21,8 @@ export interface AskAiWords {
   /** Where on the page it sits, such as the art. */
   within: (places: string) => string
   born: (name: string, date: string, time: string, place: string, gender: string) => string
+  /** For someone who gave only their birth date. */
+  bornDateOnly: (name: string, date: string) => string
   timeUnknown: string
   yearsNote: string
 }

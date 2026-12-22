@@ -2,7 +2,7 @@
 // then the sections (from the sections registry): the charts across the whole width, a card to tap
 // for each section with one page, a wider card for each with more, a
 // smaller tile for each planned section, and the shell's other tabs.
-import { Suspense, lazy } from 'react'
+import { Suspense, lazy, useRef } from 'react'
 import InstallButton from '../../install/InstallButton.tsx'
 import AppCard, { APP_CARD_ID } from '../../install/AppCard.tsx'
 import { INSTALL_WORDS } from '../../install/words.ts'
@@ -13,12 +13,16 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { useActivePerson } from '../../people/usePerson.ts'
 import { isUnfilled } from '../../people/people.ts'
 import { Cow } from '../../mascot/Cow.tsx'
+import DateOnlyNote from '../../people/DateOnlyNote.tsx'
+import QuickStart from './QuickStart.tsx'
 import { SectionPicture } from './pictures.tsx'
 import './home.css'
 import { HOME_PAGE_WORDS as W } from './words.ts'
 
 // "Your day" reads the arts for today, so its code loads after the page and works in small steps.
 const YourDay = lazy(() => import('../today/YourDay.tsx'))
+// The season (New Year, the clash year, Songkran) brings the festivals' calendars, so it loads after the page too.
+const SeasonCard = lazy(() => import('./SeasonCard.tsx'))
 
 /** A link to one tab, in the reader's language. */
 export interface HomeLink {
@@ -69,6 +73,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
   const w = pick(W, lang)
   const { person } = useActivePerson()
   const hasPerson = !isUnfilled(person)
+  const head = useRef<HTMLHeadingElement>(null)
   const name = hasPerson ? person.form.name.trim() : ''
   const ready = sections.filter((s) => !s.placeholder)
   // A section with one page is one card to tap: a link inside it would only repeat its name.
@@ -80,6 +85,12 @@ export default function HomePage({ sections, more, onGo }: Props) {
     saveGroupChoice(g)
     onGo('read')
   }
+
+  const yourDay = (
+    <Suspense fallback={<p className="moo-luck yd-wait">…</p>}>
+      <YourDay />
+    </Suspense>
+  )
 
   const tile = (s: HomeSection) => (
     <section key={s.id} className={`moo-tile moo-tile-${s.id} card`}>
@@ -116,14 +127,22 @@ export default function HomePage({ sections, more, onGo }: Props) {
           <Cow size={150} title={w.cowHello} className="moo-hero-cow" />
           <div>
             <p className="moo-hello">{w.hello(name)}</p>
-            <h2>{w.luckToday(name)}</h2>
+            <h2 ref={head} tabIndex={-1}>
+              {w.luckToday(name)}
+            </h2>
           </div>
         </div>
         <div className="moo-hero-text">
-          <Suspense fallback={<p className="moo-luck yd-wait">…</p>}>
-            <YourDay />
-          </Suspense>
-          {!hasPerson && <p className="small muted">{w.generalReading}</p>}
+          {/* Once the date is in, the reader is taken back to the heading, as the answer stands where the form was. */}
+          {hasPerson ? (
+            yourDay
+          ) : (
+            <QuickStart onDone={() => head.current?.focus()}>
+              <p className="small muted">{w.generalReading}</p>
+              {yourDay}
+            </QuickStart>
+          )}
+          <DateOnlyNote />
           <div className="moo-hero-actions">
             <button className="btn" onClick={() => onGo('today')}>
               {w.seeToday}
@@ -136,6 +155,9 @@ export default function HomePage({ sections, more, onGo }: Props) {
           </div>
         </div>
       </section>
+      <Suspense fallback={null}>
+        <SeasonCard onGo={onGo} />
+      </Suspense>
       <p className="moo-fun small">{w.entertainmentOnly}</p>
       <InstallButton />
       <a className="get-app-link small" href={`#${APP_CARD_ID}`} onClick={(e) => (e.preventDefault(), document.getElementById(APP_CARD_ID)?.scrollIntoView({ behavior: 'smooth' }))}>
