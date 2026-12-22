@@ -1,6 +1,6 @@
 # Handover: Holy Moo (was Destiny Atlas)
 
-Updated 21 December 2026. This file is the single source of truth for whoever (person or Claude) picks the project up next. Read it before changing anything.
+Updated 22 December 2026. This file explains how the app is built and how to work on it. **What to do next is in "Start here" at the top of `ROADMAP.md`: read that first**, then this file before changing anything.
 
 Owner: Po (GitHub `popo54321`), based in Bangkok (UTC+7). Po prefers plain, direct British English, and wants every page readable by anyone who can read English: explain each term the first time it appears.
 
@@ -117,7 +117,7 @@ Workflow: one branch per change (`claude/<name>`) made from `main`, a pull reque
 
 ## 6. Future plan
 
-Every job on the board in `ROADMAP.md` is done (21 December 2026): the lucky bracelet maker (J2), the feng shui compass (J9) and faster long exports (J10) were the last. On 22 December 2026 a master of each art went through the app: their reports are in `docs/audit-2026-12/`, and the jobs that came out of them (J22 to J45) are on the board. Po gave the word to do them all the same day. The Thai translation is done (see "Languages: English and Thai"), Po scrapped the Chinese translation on 15 December 2026, and Holy Moo went live on 17 December 2026. How Holy Moo was first planned is under "History".
+Every job from J1 to J21 is done (21 December 2026): the lucky bracelet maker (J2), the feng shui compass (J9) and faster long exports (J10) were the last. On 22 December 2026 a master of each art went through the app: their reports are in `docs/audit-2026-12/`, and the jobs that came out of them (J22 to J45) are on the board. Po gave the word to do them all the same day. The Thai translation is done (see "Languages: English and Thai"), Po scrapped the Chinese translation on 15 December 2026, and Holy Moo went live on 17 December 2026. How Holy Moo was first planned is under "History".
 
 ## 6b. Ideas for more arts (for Po to choose)
 
