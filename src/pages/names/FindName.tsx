@@ -80,8 +80,10 @@ export function FindName({ birth, choice, onChange, personId, onOpen }: { birth:
   return (
     <>
       <p>{f.intro}</p>
-      <p>{f.choice}</p>
-      <p className="small muted">{f.forBaby}</p>
+      <p>
+        {f.choice} {f.register}
+      </p>
+      {choice.baby && <p className="small muted">{f.forBaby}</p>}
       <div className="names-choices">
         <label className="names-field">
           <span className="small muted">{f.wish}</span>
@@ -103,8 +105,17 @@ export function FindName({ birth, choice, onChange, personId, onOpen }: { birth:
             ))}
           </select>
         </label>
+        <label className="names-field">
+          <span className="small muted">{f.age}</span>
+          <select value={choice.baby ? 'baby' : 'grown'} onChange={(e) => set({ baby: e.target.value === 'baby' })}>
+            <option value="baby">{f.ages.baby}</option>
+            <option value="grown">{f.ages.grown}</option>
+          </select>
+        </label>
       </div>
-      <p className="small muted">{f.usualNote}</p>
+      <p className="small muted">
+        {f.usualNote} {choice.baby && choice.kind === 'first' && f.olderNote}
+      </p>
       {choice.kind === 'first' && (
         <label className="names-field">
           <span className="small muted">{f.surname}</span>
