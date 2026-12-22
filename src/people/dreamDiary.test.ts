@@ -1,7 +1,7 @@
 // The dream diary: kept per person, carried by the people file, and never sent anywhere.
 import { beforeEach, describe, expect, it } from 'vitest'
 import { DEFAULT_FORM } from '../chart/formState.ts'
-import { _resetDiaryCache, cleanEntries, deleteEntry, diaryOf, getDiary, saveEntry } from './dreamDiary.ts'
+import { _resetDiaryCache, cleanEntries, deleteEntry, diaryOf, draftOf, dropDraft, getDiary, keepDraft, saveEntry } from './dreamDiary.ts'
 import { _resetPeopleCache, addPerson, exportPeople, getPeople, importPeople, removePerson, setLocked } from './people.ts'
 
 const store: Record<string, string> = {}
@@ -34,7 +34,7 @@ describe('dream diary', () => {
     saveEntry({ ...first, text: 'A green snake' })
     expect(diaryOf(me).map((e) => e.text)).toEqual(['My teeth', 'A green snake'])
     deleteEntry(last.id)
-    expect(JSON.parse(store[KEY])).toHaveLength(1)
+    expect(JSON.parse(store[KEY]).entries).toHaveLength(1)
   })
   it('keeps each person’s dreams apart, and removes them with the person', () => {
     const me = getPeople().people[0].id
@@ -61,6 +61,35 @@ describe('dream diary', () => {
     store[KEY] = 'not json'
     reload()
     expect(getDiary()).toEqual([])
+  })
+})
+
+describe('a draft', () => {
+  it('is kept for each person through a restart, and goes on save, on discard and with the person', () => {
+    const me = getPeople().people[0].id
+    const other = addPerson({ ...DEFAULT_FORM, name: 'Other' })
+    keepDraft({ person: me, date: '', text: 'half', dreams: ['snake'] })
+    keepDraft({ person: other, date: '2026-12-20', text: 'theirs', dreams: [] })
+    reload()
+    expect(draftOf(me)).toEqual({ person: me, date: '', text: 'half', dreams: ['snake'] })
+    expect(getDiary()).toEqual([])
+    saveEntry({ person: me, date: '2026-12-20', text: 'half and the rest', dreams: [] })
+    reload()
+    expect(draftOf(me)).toBeUndefined()
+    expect(draftOf(other)?.text).toBe('theirs')
+    keepDraft({ person: me, date: '2026-12-20', text: 'again', dreams: [] })
+    dropDraft(me)
+    removePerson(other)
+    reload()
+    expect([draftOf(me), draftOf(other)]).toEqual([undefined, undefined])
+  })
+  it('stays on the device: never in the people file, and still there after loading one', () => {
+    const me = getPeople().people[0].id
+    keepDraft({ person: me, date: '2026-12-20', text: 'unsaved secret', dreams: [] })
+    const file = exportPeople()
+    expect(file).not.toContain('unsaved secret')
+    importPeople(file, 'replace')
+    expect(draftOf(me)?.text).toBe('unsaved secret')
   })
 })
 

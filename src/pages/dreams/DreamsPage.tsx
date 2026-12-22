@@ -20,7 +20,7 @@ import { SHELF_WORDS } from '../shelf/words.ts'
 import { AfterBadDream } from './AfterBadDream.tsx'
 import { allSources, FLAG, sortBooks } from './books.tsx'
 import { Care } from './Care.tsx'
-import { Diary } from './Diary.tsx'
+import { Diary, DiaryDoor } from './Diary.tsx'
 import { searchDreams } from './filters.ts'
 import { OwnLines } from './OwnLines.tsx'
 import { WhatHappened } from './WhatHappened.tsx'
@@ -198,7 +198,7 @@ export default function DreamsPage() {
         <ShelfSearch label={w.search} hint={w.searchHint} value={query} onChange={setQuery} />
       </div>
       <div className="dream-calls dream-doors">
-        <button type="button" className="btn secondary" onClick={() => go({ page: 'diary' })}>📔 {w.diary.title}</button>
+        <DiaryDoor onOpen={() => go({ page: 'diary' })} />
         <button type="button" className="btn secondary" onClick={() => go({ page: 'after' })}>🌤️ {w.after.title}</button>
       </div>
       {/* The kind of dream sits behind Adjust (ROADMAP J20); the search box stays in view. */}

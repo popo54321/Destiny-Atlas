@@ -35,39 +35,78 @@ export function cleanEntries(raw: unknown): DiaryEntry[] {
     }))
 }
 
-let cache: DiaryEntry[] | null = null
-const load = (): DiaryEntry[] => (cache ??= cleanEntries(readJson<unknown>(KEYS.dreamDiary, [])))
+/** What someone was writing and has not saved: kept so that leaving the page or closing the app loses nothing. */
+export type DiaryDraft = Omit<DiaryEntry, 'id' | 'updated'> & { /** The entry being changed; none for a new one. */ id?: string }
+
+interface Stored {
+  entries: DiaryEntry[]
+  /** At most one for each person, by the person's id. Never in the people file. */
+  drafts: Record<string, DiaryDraft>
+}
+
+function cleanStored(raw: unknown): Stored {
+  const r = raw && typeof raw === 'object' ? (raw as { entries?: unknown; drafts?: unknown }) : {}
+  const drafts: Record<string, DiaryDraft> = {}
+  if (r.drafts && typeof r.drafts === 'object')
+    for (const [person, d] of Object.entries(r.drafts as Record<string, Partial<DiaryDraft> | null>))
+      // The date may be empty while someone is still choosing it.
+      if (d && typeof d.text === 'string')
+        drafts[person] = {
+          person,
+          date: typeof d.date === 'string' ? d.date : '',
+          text: d.text,
+          dreams: Array.isArray(d.dreams) ? d.dreams.filter((x) => typeof x === 'string') : [],
+          ...(typeof d.id === 'string' ? { id: d.id } : {}),
+        }
+  return { entries: cleanEntries(r.entries), drafts }
+}
+
+let cache: Stored | null = null
+const load = (): Stored => (cache ??= cleanStored(readJson<unknown>(KEYS.dreamDiary, null)))
 const store = createStore(load)
 
 /** Saves, and says whether the browser really kept it: storage can be full or blocked. */
-function save(entries: DiaryEntry[]): boolean {
-  cache = entries
-  writeJson(KEYS.dreamDiary, entries)
+function save(change: Partial<Stored>): boolean {
+  cache = { ...load(), ...change }
+  writeJson(KEYS.dreamDiary, cache)
   store.notify()
-  return read(KEYS.dreamDiary) === JSON.stringify(entries)
+  return read(KEYS.dreamDiary) === JSON.stringify(cache)
 }
 
-export const getDiary = (): DiaryEntry[] => load()
-export const useDiary = (): DiaryEntry[] => useStore(store)
+const without = (person: string) => Object.fromEntries(Object.entries(load().drafts).filter(([p]) => p !== person))
+
+export const getDiary = (): DiaryEntry[] => load().entries
+export const useDiary = (): DiaryEntry[] => useStore(store).entries
+
+/** What this person was writing, if they left without saving. */
+export const draftOf = (person: string): DiaryDraft | undefined => load().drafts[person]
+export const useDraft = (person: string): DiaryDraft | undefined => useStore(store).drafts[person]
+export function keepDraft(d: DiaryDraft): void {
+  save({ drafts: { ...load().drafts, [d.person]: d } })
+}
+export function dropDraft(person: string): void {
+  if (load().drafts[person]) save({ drafts: without(person) })
+}
 
 /** One person's entries, the latest night first. */
-export const diaryOf = (person: string, entries: DiaryEntry[] = load()): DiaryEntry[] =>
+export const diaryOf = (person: string, entries: DiaryEntry[] = getDiary()): DiaryEntry[] =>
   entries.filter((e) => e.person === person).sort((a, b) => b.date.localeCompare(a.date) || b.updated.localeCompare(a.updated))
 
-/** Adds an entry, or changes the one with this id. False when the browser could not keep it. */
-export function saveEntry(e: Omit<DiaryEntry, 'id' | 'updated'> & { id?: string }): boolean {
+/** Adds an entry, or changes the one with this id, and clears the person's draft. False when the browser could not keep it. */
+export function saveEntry(e: DiaryDraft): boolean {
   const entry: DiaryEntry = { ...e, id: e.id ?? newId(), updated: new Date().toISOString() }
-  const s = load()
-  return save(s.some((x) => x.id === entry.id) ? s.map((x) => (x.id === entry.id ? entry : x)) : [...s, entry])
+  const s = getDiary()
+  const entries = s.some((x) => x.id === entry.id) ? s.map((x) => (x.id === entry.id ? entry : x)) : [...s, entry]
+  return save({ entries, drafts: without(e.person) })
 }
 
 export function deleteEntry(id: string): void {
-  save(load().filter((e) => e.id !== id))
+  save({ entries: getDiary().filter((e) => e.id !== id) })
 }
 
 /** A person was removed: their diary goes too. */
 export function removeDiaryOf(person: string): void {
-  if (load().some((e) => e.person === person)) save(load().filter((e) => e.person !== person))
+  if (draftOf(person) || getDiary().some((e) => e.person === person)) save({ entries: getDiary().filter((e) => e.person !== person), drafts: without(person) })
 }
 
 /**
@@ -76,7 +115,7 @@ export function removeDiaryOf(person: string): void {
  * people who are still there.
  */
 export function importDiary(raw: unknown, people: string[], mode: 'merge' | 'replace'): void {
-  const here = load()
+  const here = getDiary()
   if (raw === undefined && mode === 'merge') return
   const incoming = cleanEntries(raw).filter((e) => people.includes(e.person))
   const byId = new Map((mode === 'merge' || raw === undefined ? here.filter((e) => people.includes(e.person)) : []).map((e) => [e.id, e]))
@@ -84,7 +123,7 @@ export function importDiary(raw: unknown, people: string[], mode: 'merge' | 'rep
     const old = byId.get(e.id)
     if (!old || e.updated > old.updated) byId.set(e.id, e)
   }
-  save([...byId.values()])
+  save({ entries: [...byId.values()], drafts: Object.fromEntries(Object.entries(load().drafts).filter(([p]) => people.includes(p))) })
 }
 
 /** For tests. */

@@ -1,12 +1,11 @@
 // The dream diary (ROADMAP J32): one person's dreams by date, kept on this device only
 // (src/people/dreamDiary.ts). Nothing here sends or studies the text; the dreams it offers to link
 // come from the page's own search, on the device.
-import { useEffect, useMemo, useState } from 'react'
-import { useBackCloses } from '../../app/back.ts'
+import { useMemo, useState } from 'react'
 import { todayIso } from '../../calendar/monthShift.ts'
 import { useWords } from '../../core/text/t.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
-import { deleteEntry, diaryOf, saveEntry, useDiary, type DiaryEntry } from '../../people/dreamDiary.ts'
+import { deleteEntry, diaryOf, draftOf, dropDraft, keepDraft, saveEntry, useDiary, useDraft, type DiaryDraft } from '../../people/dreamDiary.ts'
 import { activePerson, downloadPeople, personLabel, usePeople } from '../../people/people.ts'
 import { DREAMS } from '../../sections/dreams/data.ts'
 import type { Dream } from '../../sections/dreams/types.ts'
@@ -19,23 +18,28 @@ import { DREAMS_WORDS } from './words.ts'
 
 const byIds = (ids: readonly string[]): Dream[] => ids.flatMap((id) => DREAMS.filter((d) => d.id === id))
 
-type Draft = Pick<DiaryEntry, 'person' | 'date' | 'text' | 'dreams'> & { id?: string }
+const blank = (person: string, dreams: string[] = []): DiaryDraft => ({ person, date: todayIso(), text: '', dreams })
 
-function EntryForm({ start, onChanged, onDone }: { start: Draft; onChanged: (changed: boolean) => void; onDone: (kept: boolean) => void }) {
+/** Everything typed is kept as the person's draft at once, so switching tabs or closing the app loses nothing. */
+function EntryForm({ start, onDone }: { start: DiaryDraft; onDone: (kept: boolean) => void }) {
   const [lang] = useLang()
   const w = useWords(DREAMS_WORDS).diary
-  const [draft, setDraft] = useState(start)
+  const [unfinished] = useState(() => draftOf(start.person))
+  const [draft, setState] = useState(unfinished ?? start)
+  const setDraft = (d: DiaryDraft) => {
+    setState(d)
+    keepDraft(d)
+  }
   const care = careInDiary(draft.text)
   const offered = useMemo(() => suggestDreams(draft.text), [draft.text])
   const linked = byIds(draft.dreams)
-  const link = (id: string) => setDraft((d) => ({ ...d, dreams: d.dreams.includes(id) ? d.dreams.filter((x) => x !== id) : [...d.dreams, id] }))
-  const changed = draft.text !== start.text || draft.date !== start.date
-  useEffect(() => {
-    onChanged(changed)
-    return () => onChanged(false)
-  }, [changed, onChanged])
-  const cancel = () => { if (!changed || confirm(w.discard)) onDone(true) }
-  useBackCloses(true, cancel)
+  const link = (id: string) => setDraft({ ...draft, dreams: draft.dreams.includes(id) ? draft.dreams.filter((x) => x !== id) : [...draft.dreams, id] })
+  const cancel = () => {
+    const changed = !!unfinished || draft.text !== start.text || draft.date !== start.date
+    if (changed && !confirm(w.discard)) return
+    dropDraft(draft.person)
+    onDone(true)
+  }
   const names = [...DREAMS].sort((a, b) => pick(a.names, lang).localeCompare(pick(b.names, lang), lang))
   return (
     <form
@@ -45,6 +49,7 @@ function EntryForm({ start, onChanged, onDone }: { start: Draft; onChanged: (cha
         if (draft.text.trim() && draft.date) onDone(saveEntry({ id: draft.id, person: draft.person, date: draft.date, text: draft.text.trim(), dreams: draft.dreams }))
       }}
     >
+      {unfinished && <p className="shelf-note">{w.unfinished}</p>}
       <label>
         <span className="small muted">{w.date}</span>
         <input type="date" required value={draft.date} max={todayIso()} onChange={(e) => setDraft({ ...draft, date: e.target.value })} />
@@ -81,35 +86,47 @@ function EntryForm({ start, onChanged, onDone }: { start: Draft; onChanged: (cha
   )
 }
 
+/** The way into the diary from the Dreams page; it says when something there is not saved yet. */
+export function DiaryDoor({ onOpen }: { onOpen: () => void }) {
+  const w = useWords(DREAMS_WORDS).diary
+  const draft = useDraft(activePerson(usePeople()).id)
+  return <button type="button" className="btn secondary" onClick={onOpen}>📔 {w.title}{draft && ` (${w.unsaved})`}</button>
+}
+
+type DiaryProps = { start?: { dreams: string[] }; back?: string; onBack: () => void; onDream: (id: string) => void }
+
 /** `start` opens the form at once: from a dream's page, with that dream linked. */
-export function Diary({ start, back, onBack, onDream }: { start?: { dreams: string[] }; back?: string; onBack: () => void; onDream: (id: string) => void }) {
+export function Diary(p: DiaryProps) {
+  return <DiaryOfPerson key={activePerson(usePeople()).id} {...p} />
+}
+
+function DiaryOfPerson({ start, back, onBack, onDream }: DiaryProps) {
   const [lang] = useLang()
   const w = useWords(DREAMS_WORDS).diary
   const people = usePeople()
   const person = activePerson(people)
   const name = personLabel(person, people.people.length > 1 ? people.people.indexOf(person) : undefined, lang)
   const entries = diaryOf(person.id, useDiary())
-  const [editing, setEditing] = useState<Draft | null>(() => (start ? { person: person.id, date: todayIso(), text: '', dreams: start.dreams } : null))
-  /** Someone else was picked in the header while writing: the form waits, unseen, for its own person. */
-  const writing = editing?.person === person.id
-  const [unsaved, setUnsaved] = useState(false)
+  const [editing, setEditing] = useState<DiaryDraft | null>(() => {
+    const draft = draftOf(person.id)
+    if (draft) return entries.find((e) => e.id === draft.id) ?? blank(person.id)
+    return start ? blank(person.id, start.dreams) : null
+  })
   const [full, setFull] = useState(false)
   return (
-    <ShelfDetail title={`📔 ${w.title}`} sub={people.people.length > 1 || person.form.name.trim() ? w.of(name) : undefined} back={back} onBack={() => { if (!unsaved || confirm(w.discard)) onBack() }}>
+    <ShelfDetail title={`📔 ${w.title}`} sub={people.people.length > 1 || person.form.name.trim() ? w.of(name) : undefined} back={back} onBack={onBack}>
       <Part title={w.privateTitle}>
         <p>{w.privateText}</p>
         {entries.length > 0 && <button type="button" className="btn secondary dream-tall" onClick={downloadPeople}>{w.backup}</button>}
       </Part>
       {full && <p className="shelf-note" role="alert">{w.full}</p>}
       {editing && (
-        <div hidden={!writing}>
-          <EntryForm key={editing.id ?? 'new'} start={editing} onChanged={setUnsaved} onDone={(kept) => { setFull(!kept); setEditing(null) }} />
-        </div>
+        <EntryForm key={editing.id ?? 'new'} start={editing} onDone={(kept) => { setFull(!kept); setEditing(null) }} />
       )}
       {!editing && (
-        <button type="button" className="btn dream-tall" onClick={() => setEditing({ person: person.id, date: todayIso(), text: '', dreams: [] })}>✏️ {w.write}</button>
+        <button type="button" className="btn dream-tall" onClick={() => setEditing(blank(person.id))}>✏️ {w.write}</button>
       )}
-      {!entries.length && !writing && <p className="muted dream-note">{w.empty}</p>}
+      {!entries.length && !editing && <p className="muted dream-note">{w.empty}</p>}
       {entries.filter((e) => e.id !== editing?.id).map((e) => {
         const care = careInDiary(e.text)
         return (

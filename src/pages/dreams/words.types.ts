@@ -67,6 +67,9 @@ export interface DreamsWords {
     remove: string
     deleteAsk: (date: string) => string
     discard: string
+    /** Over text that was left without saving, and beside the diary's button. */
+    unfinished: string
+    unsaved: string
     /** The browser could not keep the entry. */
     full: string
   }
