@@ -82,10 +82,7 @@ export function mergeVows(incoming: Vow[], personIds: readonly string[]): void {
 
 // ---------- Days ----------
 
-/** Today on this phone, "2026-12-22". */
-export function localToday(d: Date = new Date()): string {
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
-}
+export { todayIso as localToday } from '../core/time/index.ts'
 /** Whole days from today to the day of thanks; below zero once it has passed. Null with no date. */
 export const daysLeft = (v: Pick<Vow, 'due'>, today: string): number | null => (v.due ? Math.round((Date.parse(v.due) - Date.parse(today)) / 86_400_000) : null)
 

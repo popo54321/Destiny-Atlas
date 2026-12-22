@@ -7,7 +7,7 @@
 import * as A from 'astronomy-engine'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { lifeStage } from '../../chart/engine/chart.ts'
-import { chartForArt } from '../../chart/engine/artTime.ts'
+import { chartForArt, koreanTime } from '../../chart/engine/artTime.ts'
 import { STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
 import { johuStems } from '../bazi/climate.ts'
 import { kongWang } from '../bazi/stars.ts'
@@ -120,7 +120,7 @@ function yongsinOf(pillars: SimplePillar[], base: ChartResult): Yongsin {
 // ---------- Main ----------
 
 export function sajuChart(bazi: ChartResult): SajuChart {
-  // Korean practice keeps a birth from 23:00 to midnight on the same day (chart/engine/artTime.ts).
+  // The birth hour the Korean way, with a birth from 23:00 to midnight on the same day (chart/engine/artTime.ts).
   const base = chartForArt(bazi, 'saju')
   const simple: SimplePillar[] = base.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
   const dm = base.dayMaster.stem
@@ -172,6 +172,7 @@ export function sajuChart(bazi: ChartResult): SajuChart {
 
   return {
     base,
+    time: koreanTime(bazi),
     gender: base.input.gender,
     pillars,
     dm,

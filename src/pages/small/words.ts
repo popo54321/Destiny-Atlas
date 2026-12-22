@@ -30,14 +30,16 @@ const EN: SmallWords = {
   maya: {
     title: 'Your Maya day',
     note: 'The day you were born in the 260-day count kept in Guatemala',
-    head: (n, name) => `${n} ${name}`,
-    means: (sign) => `The name brings to mind ${sign}.`,
+    head: (sign) => `Your day: ${sign}`,
+    name: (n, name) => `${n} ${name}`,
     names: (k, y) => `${k} in K’iche’, ${y} in Yucatec Maya. Books often call the count Tzolk’in; K’iche’ people call it Cholq’ij.`,
-    day: 'What the day is for',
+    day: 'What people do or ask for on this day',
     born: 'People born on it',
     next: (date) => `Your day comes round again on ${date}.`,
+    todayIsYours: (today, next) => `Today, ${today}, is your day. This pair of number and name comes round every 260 days. The next one is ${next}.`,
     today: (n, name) => `Today is ${n} ${name}.`,
     newRound: (date) => `The next new round, 8 B’atz’, begins on ${date}.`,
+    newRoundToday: (next) => `Today is 8 B’atz’, when a new round of 260 days begins. The one after it begins on ${next}.`,
     respectTitle: 'A living tradition',
     respect: [
       'Maya communities in the highlands of Guatemala still count these days. Daykeepers (ajq’ij) train for a long time to read them, and use them for ceremonies, planting, and helping people decide.',
@@ -45,7 +47,7 @@ const EN: SmallWords = {
       'What you see here is a first look. A real reading comes from a daykeeper, who will ask about you as well as your date.',
     ],
     get count() {
-      return `The number goes from 1 to 13 and the name through twenty signs, so each pair comes back after 260 days. Dates are matched the usual way, with 21 December ${yearIn(2012, 'en')} as 4 Ajpu. The calendar date where you were born is used.`
+      return `The number goes from 1 to 13 and the name through twenty signs, so each pair comes back after 260 days. Dates are matched so that 18 January ${yearIn(2025, 'en')} is 8 B’atz’, the day it was celebrated in Guatemala. The calendar date where you were born is used.`
     },
   },
   book: {

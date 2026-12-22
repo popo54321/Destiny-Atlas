@@ -23,7 +23,7 @@ This document was made by Tokyo 2000, no time's divination app (Holy Moo), which
 - Bazi 八字 with the Chinese almanac 通勝: Ziping (子平) school; the year starts at 立春 (Start of Spring) and each month at its exact 節 solar term; the day changes at 23:00 (the 子 hour starts the next day); birth pillars from clock time; almanac (宜/忌, officers, gods, mansions) as lunar-typescript gives it.
 - Zi Wei Dou Shu 紫微斗數: This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead). Ages are nominal (虛歲); 流月 by the 斗君 rule; 流日 counted from the month palace.
 - Feng shui Flying Stars 玄空飛星: Shen school (沈氏玄空) for the stars, with replacement charts (替卦) past 4.5° from a mountain's middle; Eight Mansions (八宅) for the Gua number (Gua 5 counts as 2 for men, 8 for women); years from 立春, months from the 節 solar terms; the daily star (日家紫白) switches at the 甲子 day nearest each solstice.
-- Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice (no special rule for the rare 240-day gap); 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
+- Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice, with the leap (閏) of Japanese almanacs: when two switches are 240 days apart, the count turns 30 days early, on a 甲午 day; 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
 - Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
@@ -460,14 +460,14 @@ Month star 月命星: 五黄土星 (Five Yellow Earth)
 Day star 日命星: 九紫火星 (Nine Purple Fire)
 Tilt palace 傾斜宮: 離宮 (south)
 Birth month board: C 5, NW 6, W 7, NE 8, S 9, N 1, SW 2, E 3, SE 4
-Year from 4 Feb 2026: centre 一白水星, my star in south-east; best east; good west and north-east; avoid north-west (本命的殺), south (五黄殺), north (暗剣殺, 歳破) and south-east (本命殺)
-Year from 4 Feb 2027: centre 九紫火星, my star in centre; best west and south-east; good none; avoid north-east (歳破), south (暗剣殺) and north (五黄殺)
-Month 子 (from 7 Dec): centre 七赤金星, my star in west; best north-west; avoid west (暗剣殺, 本命殺), south (月破) and east (五黄殺, 本命的殺)
-Month 丑 (from 6 Jan): centre 六白金星, my star in north-east; best west and north; avoid north-west (暗剣殺), north-east (本命殺), south-west (本命的殺, 月破) and south-east (五黄殺)
+Year from 4 Feb 2026: centre 一白水星, my star in south-east; best east; good north-east; avoid north-west (本命的殺), south (五黄殺, 月命殺), north (暗剣殺, 歳破, 月命的殺) and south-east (本命殺); not so good, teachers differ: west (定位対冲)
+Year from 4 Feb 2027: centre 九紫火星, my star in centre; best west and south-east; good none; avoid north-east (歳破), south (暗剣殺, 月命的殺) and north (五黄殺, 月命殺); not so good, teachers differ: east (定位対冲)
+Month 子 (from 7 Dec): centre 七赤金星, my star in west; best north-west; avoid west (暗剣殺, 本命殺, 月命的殺), south (月破) and east (五黄殺, 本命的殺, 月命殺); not so good, teachers differ: south-east (定位対冲)
+Month 丑 (from 6 Jan): centre 六白金星, my star in north-east; best west and north; avoid north-west (暗剣殺, 月命的殺), north-east (本命殺), south-west (本命的殺, 月破) and south-east (五黄殺, 月命殺); not so good, teachers differ: south (定位対冲)
 Month 寅 (from 4 Feb): centre 五黄土星, my star in south; best north-east; avoid south (本命殺), north (本命的殺) and south-west (月破)
-Month 卯 (from 6 Mar): centre 四緑木星, my star in north; best east; avoid north-west (五黄殺), west (月破), south (本命的殺), north (本命殺) and south-east (暗剣殺)
-Month 辰 (from 5 Apr): centre 三碧木星, my star in south-west; best north and south-east; avoid north-west (月破), west (五黄殺), north-east (本命的殺), south-west (本命殺) and east (暗剣殺)
-Month 巳 (from 5 May): centre 二黒土星, my star in east; best none; avoid north-west (月破), west (本命的殺), north-east (五黄殺), south-west (暗剣殺) and east (本命殺)
+Month 卯 (from 6 Mar): centre 四緑木星, my star in north; best east; avoid north-west (五黄殺, 月命殺), west (月破), south (本命的殺), north (本命殺, 定位対冲) and south-east (暗剣殺, 月命的殺)
+Month 辰 (from 5 Apr): centre 三碧木星, my star in south-west; best north and south-east; avoid north-west (月破, 定位対冲), west (五黄殺, 月命殺), north-east (本命的殺), south-west (本命殺) and east (暗剣殺, 月命的殺)
+Month 巳 (from 5 May): centre 二黒土星, my star in east; best none; avoid north-west (月破), west (本命的殺), north-east (五黄殺, 月命殺), south-west (暗剣殺, 月命的殺, 定位対冲) and east (本命殺)
 
 ### Profile reading
 
@@ -521,13 +521,13 @@ Stars you feed (二黒土星, 五黄土星 and 八白土星) are good too, thoug
 
 The Nine Star Ki year runs from 4 February 2026 to 3 February 2027, with 一白水星 (One White Water) in the centre. This year your star sits in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads.
 
-Best directions to move, travel or face: east; also good: west and north-east. Avoid moving or long trips towards north-west (本命的殺), south (五黄殺), north (暗剣殺, 歳破) and south-east (本命殺).
+Best directions to move, travel or face: east; also good: north-east. Avoid moving or long trips towards north-west (本命的殺), south (五黄殺, 月命殺), north (暗剣殺, 歳破, 月命的殺) and south-east (本命殺). Some teachers also avoid west (定位対冲).
 
 #### Next year: 2027 to 2028 2027年 · 九紫火星年 (mixed)
 
 The Nine Star Ki year runs from 4 February 2027 to 3 February 2028, with 九紫火星 (Nine Purple Fire) in the centre. This year your star sits in the Centre (八方塞がり): a turning point. You are hemmed in on every side, so big moves are risky, but it is a good time to look inward and finish what has been building. Keep steady and avoid starting large ventures.
 
-Best directions to move, travel or face: west and south-east. Avoid moving or long trips towards north-east (歳破), south (暗剣殺) and north (五黄殺).
+Best directions to move, travel or face: west and south-east. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 月命的殺) and north (五黄殺, 月命殺). Some teachers also avoid east (定位対冲).
 
 #### The next twelve months 月運
 
@@ -558,23 +558,24 @@ Nine Star Ki directions are measured from where you sleep: 30° each for north, 
 
 ### Periods in this range
 
-- Year from 立春 2026 (午): centre 一白水星 (One White Water); your star in South-east (巽宮); directions: best east; good west, north-east; avoid north-west, south, north, south-east
-- Month 子 (in force on 2026-12-15): centre 七赤金星 (Seven Red Metal); your star in West (兌宮); directions: best north-west; good north, south-west; avoid west, south, east
+- Year from 立春 2026 (午): centre 一白水星 (One White Water); your star in South-east (巽宮); directions: best east; good north-east; not so good west; avoid north-west, south, north, south-east
+- Month 子 (in force on 2026-12-15): centre 七赤金星 (Seven Red Metal); your star in West (兌宮); directions: best north-west; good north, south-west; not so good south-east; avoid west, south, east
 
 ### Day by day
 
 Fields: date weekday | day stem-branch | lunar month/day | 六曜 | day star | special days | spells | day officer 十二直 | day star against your main star | your day directions (for short trips and errands)
 
-- 2026-12-15 Tue | 癸亥 | 11/7 | 大安 great peace | 一白水星 (One White Water) | 一粒万倍日 one grain becomes ten thousand (good) | - | 閉 Shut | controls-you | best east; good west, north-east; avoid north-west, south, north, south-east
-- 2026-12-16 Wed | 甲子 | 11/8 | 赤口 red mouth | 一白水星 (One White Water) | 天赦日 heaven's pardon (good), 一粒万倍日 one grain becomes ten thousand (good), 甲子の日 rat day (good) | - | 建 Build | controls-you | best east; good west, north-east; avoid north-west, south, north, south-east
-- 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | you-support | best -; good north-west; avoid west, north-east, south-west, east
-- 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | supports-you | best north, south-east; good north-west; avoid west, north-east, south-west, east
-- 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | supports-you | best east; good -; avoid north-west, west, south, north, south-east
-- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | you-support | best north-east, south-west; good east, south-east; avoid north-west, south, north
-- 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | you-control | best west, north; good east; avoid north-west, north-east, south-west, south-east
+- 2026-12-15 Tue | 癸亥 | 11/7 | 大安 great peace | 一白水星 (One White Water) | 一粒万倍日 one grain becomes ten thousand (good) | - | 閉 Shut | controls-you | best east; good north-east; not so good west; avoid north-west, south, north, south-east
+- 2026-12-16 Wed | 甲子 | 11/8 | 赤口 red mouth | 一白水星 (One White Water) | 天赦日 heaven's pardon (good), 一粒万倍日 one grain becomes ten thousand (good), 甲子の日 rat day (good) | - | 建 Build | controls-you | best east; good north-east; not so good west; avoid north-west, south, north, south-east
+- 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | you-support | best -; good north-west; not so good -; avoid west, north-east, south-west, east
+- 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | supports-you | best north, south-east; good -; not so good north-west; avoid west, north-east, south-west, east
+- 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | supports-you | best east; good -; not so good -; avoid north-west, west, south, north, south-east
+- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | you-support | best north-east, south-west; good east, south-east; not so good -; avoid north-west, south, north
+- 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | you-control | best west, north; good east; not so good south; avoid north-west, north-east, south-west, south-east
 
 - 六曜: 大安 great peace: lucky all day; the favourite day for weddings, openings and moving; 赤口 red mouth: unlucky except around noon (11 to 13); avoid fire, knives and quarrels; 先勝 first wins: lucky in the morning, unlucky in the afternoon; act early; 友引 pulling friends: good in the morning and evening, bad at noon; good for celebrations, avoided for funerals; 先負 first loses: unlucky in the morning, fine in the afternoon; keep quiet and wait; 仏滅 Buddha's death: the least lucky day; avoid celebrations and new starts.
 - Relations: same, supports-you and you-support are easy; you-control is workable; controls-you is the hard one.
+- Directions: "not so good" ones carry only a mark that some teachers leave out: your month star’s square (月命殺), the one opposite it (月命的殺), or a star opposite its own home (定位対冲). They are never good, and lighter than "avoid".
 
 ## Korean Saju 사주팔자 with the Korean almanac 만세력
 
@@ -583,7 +584,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 ### Profile chart data
 
 Korean Saju (사주팔자) chart for Tokyo 2000, no time
-Birth: 2000-02-29 (time unknown) Asia/Tokyo, male, clock time
+Birth: 2000-02-29 (time unknown) Asia/Tokyo, male
 시주 병오(丙午): 천간 겁재, 지지 비견; 지장간 여기 병(丙) 10일 겁재, 중기 기(己) 9일 식신, 정기 정(丁) 11일 비견; 12운성 건록 (자좌 제왕); 12신살 재살 (년지) / 연살 (일지); 납음 天河水
 일주 정사(丁巳): 천간 일간, 지지 겁재; 지장간 여기 무(戊) 7일 상관, 중기 경(庚) 7일 정재, 정기 병(丙) 16일 겁재; 12운성 제왕 (자좌 제왕); 12신살 겁살 (년지) / 지살 (일지); 납음 沙中土
 월주 무인(戊寅): 천간 상관, 지지 정인; 지장간 여기 무(戊) 7일 상관, 중기 병(丙) 7일 겁재, 정기 갑(甲) 16일 정인; 12운성 사 (자좌 장생); 12신살 역마살 (년지) / 겁살 (일지); 납음 城头土
@@ -1126,13 +1127,13 @@ Gemstones are often sold as remedies; this app does not recommend buying any. Th
 
 Fields: date weekday (vara) | sunrise–sunset | tithi | nakshatra | yoga | karana | Moon sign | lunar month (amanta) | Rahu Kalam | Yamaganda | Gulika | Abhijit muhurta | special days | quality for new starts at sunrise | for you (Tara Bala; Chandra Bala)
 
-- 2026-12-15 Tue Mangalavara | 06:43–16:28 | Shukla Shashthi until 2026-12-16 00:49, then Shukla Saptami | Dhanishtha until 15:23, then Shatabhisha | Harshana until 17:08, then Vajra | Kaulava until 11:52, then Taitila until 2026-12-16 00:49, then Garaja | Kumbha (Aquarius) | Margashirsha | 14:02–15:15 | 09:09–10:22 | 11:36–12:49 | 11:16–11:55 | - | neutral | Pratyak tara obstruction; Moon 3 from your Moon, strong Moon
-- 2026-12-16 Wed Budhavara | 06:43–16:29 | Shukla Saptami until 2026-12-17 02:16, then Shukla Ashtami | Shatabhisha until 17:33, then Purva Bhadrapada | Vajra until 17:16, then Siddhi | Garaja until 13:38, then Vanija until 2026-12-17 02:16, then Vishti | Kumbha (Aquarius) | Margashirsha | 11:36–12:49 | 07:57–09:10 | 10:23–11:36 | 11:17–11:56 | Sankranti, Sun enters Dhanu 13:55 | neutral (inauspicious yoga) | Sadhana tara achievement; Moon 3 from your Moon, strong Moon
-- 2026-12-17 Thu Guruvara | 06:44–16:29 | Shukla Ashtami until 2026-12-18 02:56, then Shukla Navami | Purva Bhadrapada until 19:00, then Uttara Bhadrapada | Siddhi until 16:52, then Vyatipata | Vishti until 14:42, then Bava until 2026-12-18 02:56, then Balava | Kumbha (Aquarius), Meena from 12:43 | Margashirsha | 12:50–14:03 | 06:44–07:57 | 09:10–10:23 | 11:17–11:56 | - | neutral (Vishti (Bhadra) karana) | Naidhana tara destruction; Moon 3 from your Moon, strong Moon
-- 2026-12-18 Fri Shukravara | 06:45–16:29 | Shukla Navami until 2026-12-19 02:44, then Shukla Dashami | Uttara Bhadrapada until 19:40, then Revati | Vyatipata until 15:49, then Variyana | Balava until 14:57, then Kaulava until 2026-12-19 02:44, then Taitila | Meena (Pisces) | Margashirsha | 10:24–11:37 | 14:03–15:16 | 07:58–09:11 | 11:18–11:57 | - | avoid (Rikta (empty) tithi, inauspicious yoga) | Mitra tara friend; Moon 4 from your Moon, weak Moon
-- 2026-12-19 Sat Shanivara | 06:45–16:30 | Shukla Dashami until 2026-12-20 01:40, then Shukla Ekadashi | Revati until 19:28, then Ashwini | Variyana until 14:05, then Parigha | Taitila until 14:19, then Garaja until 2026-12-20 01:40, then Vanija | Meena (Pisces), Mesha from 19:28 | Margashirsha | 09:11–10:24 | 12:51–14:04 | 06:45–07:58 | 11:18–11:57 | - | good | Parama Mitra tara best friend; Moon 4 from your Moon, weak Moon
-- 2026-12-20 Sun Ravivara | 06:46–16:30 | Shukla Ekadashi until 23:45, then Shukla Dwadashi | Ashwini until 18:26, then Bharani | Parigha until 11:40, then Shiva | Vanija until 12:48, then Vishti until 23:45, then Bava | Mesha (Aries) | Margashirsha | 15:17–16:30 | 11:38–12:51 | 14:04–15:17 | 11:19–11:58 | Ekadashi | neutral (inauspicious yoga) | Janma tara birth star; Moon 5 from your Moon, middling Moon
-- 2026-12-21 Mon Somavara | 06:46–16:31 | Shukla Dwadashi until 21:07, then Shukla Trayodashi | Bharani until 16:39, then Krittika | Shiva until 08:37, then Siddha until 2026-12-22 05:02, then Sadhya | Bava until 10:30, then Balava until 21:07, then Kaulava | Mesha (Aries), Vrishabha from 22:06 | Margashirsha | 07:59–09:12 | 10:26–11:39 | 12:52–14:05 | 11:19–11:58 | - | good | Sampat tara wealth; Moon 5 from your Moon, middling Moon
+- 2026-12-15 Tue Mangalavara | 06:43–16:28 | Shukla Shashthi until 2026-12-16 00:49, then Shukla Saptami | Dhanishtha until 15:23, then Shatabhisha | Harshana until 17:08, then Vajra | Kaulava until 11:52, then Taitila until 2026-12-16 00:49, then Garaja | Kumbha (Aquarius) | Margashirsha | 14:02–15:15 | 09:09–10:22 | 11:36–12:49 | 11:16–11:55 | - | neutral | Pratyak tara obstruction; Moon 3 from your Moon, strong Moon, then from 15:23 Sadhana tara achievement; Moon 3 from your Moon, strong Moon
+- 2026-12-16 Wed Budhavara | 06:43–16:29 | Shukla Saptami until 2026-12-17 02:16, then Shukla Ashtami | Shatabhisha until 17:33, then Purva Bhadrapada | Vajra until 17:16, then Siddhi | Garaja until 13:38, then Vanija until 2026-12-17 02:16, then Vishti | Kumbha (Aquarius) | Margashirsha | 11:36–12:49 | 07:57–09:10 | 10:23–11:36 | not used on Wednesday | Sankranti, Sun enters Dhanu 13:55 | neutral (inauspicious yoga) | Sadhana tara achievement; Moon 3 from your Moon, strong Moon, then from 17:33 Naidhana tara destruction; Moon 3 from your Moon, strong Moon
+- 2026-12-17 Thu Guruvara | 06:44–16:29 | Shukla Ashtami until 2026-12-18 02:56, then Shukla Navami | Purva Bhadrapada until 19:00, then Uttara Bhadrapada | Siddhi until 16:52, then Vyatipata | Vishti until 14:42, then Bava until 2026-12-18 02:56, then Balava | Kumbha (Aquarius), Meena from 12:43 | Margashirsha | 12:50–14:03 | 06:44–07:57 | 09:10–10:23 | 11:17–11:56 | - | neutral (Vishti (Bhadra) karana) | Naidhana tara destruction; Moon 3 from your Moon, strong Moon, then from 12:43 Naidhana tara destruction; Moon 4 from your Moon, weak Moon, then from 19:00 Mitra tara friend; Moon 4 from your Moon, weak Moon
+- 2026-12-18 Fri Shukravara | 06:45–16:29 | Shukla Navami until 2026-12-19 02:44, then Shukla Dashami | Uttara Bhadrapada until 19:40, then Revati | Vyatipata until 15:49, then Variyana | Balava until 14:57, then Kaulava until 2026-12-19 02:44, then Taitila | Meena (Pisces) | Margashirsha | 10:24–11:37 | 14:03–15:16 | 07:58–09:11 | 11:37–11:57 | - | avoid (Rikta (empty) tithi, inauspicious yoga) | Mitra tara friend; Moon 4 from your Moon, weak Moon, then from 19:40 Parama Mitra tara best friend; Moon 4 from your Moon, weak Moon
+- 2026-12-19 Sat Shanivara | 06:45–16:30 | Shukla Dashami until 2026-12-20 01:40, then Shukla Ekadashi | Revati until 19:28, then Ashwini | Variyana until 14:05, then Parigha | Taitila until 14:19, then Garaja until 2026-12-20 01:40, then Vanija | Meena (Pisces), Mesha from 19:28 | Margashirsha | 09:11–10:24 | 12:51–14:04 | 06:45–07:58 | 11:18–11:57 | - | good | Parama Mitra tara best friend; Moon 4 from your Moon, weak Moon, then from 19:28 Janma tara birth star; Moon 5 from your Moon, middling Moon
+- 2026-12-20 Sun Ravivara | 06:46–16:30 | Shukla Ekadashi until 23:45, then Shukla Dwadashi | Ashwini until 18:26, then Bharani | Parigha until 11:40, then Shiva | Vanija until 12:48, then Vishti until 23:45, then Bava | Mesha (Aries) | Margashirsha | 15:17–16:30 | 11:38–12:51 | 14:04–15:17 | 11:19–11:58 | Ekadashi | neutral (inauspicious yoga) | Janma tara birth star; Moon 5 from your Moon, middling Moon, then from 18:26 Sampat tara wealth; Moon 5 from your Moon, middling Moon
+- 2026-12-21 Mon Somavara | 06:46–16:31 | Shukla Dwadashi until 21:07, then Shukla Trayodashi | Bharani until 16:39, then Krittika | Shiva until 08:37, then Siddha until 2026-12-22 05:02, then Sadhya | Bava until 10:30, then Balava until 21:07, then Kaulava | Mesha (Aries), Vrishabha from 22:06 | Margashirsha | 07:59–09:12 | 10:26–11:39 | 12:52–14:05 | 11:19–11:58 | - | good | Sampat tara wealth; Moon 5 from your Moon, middling Moon, then from 16:39 Vipat tara danger; Moon 5 from your Moon, middling Moon, then from 22:06 Vipat tara danger; Moon 6 from your Moon, strong Moon
 
 ## Western astrology
 
@@ -1541,7 +1542,7 @@ This document was made by Tokyo 2000, no time's divination app (Holy Moo), which
 - Bazi 八字 with the Chinese almanac 通勝: Ziping (子平) school; the year starts at 立春 (Start of Spring) and each month at its exact 節 solar term; the day changes at 23:00 (the 子 hour starts the next day); birth pillars from clock time; almanac (宜/忌, officers, gods, mansions) as lunar-typescript gives it.
 - Zi Wei Dou Shu 紫微斗數: This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead). Ages are nominal (虛歲); 流月 by the 斗君 rule; 流日 counted from the month palace.
 - Feng shui Flying Stars 玄空飛星: Shen school (沈氏玄空) for the stars, with replacement charts (替卦) past 4.5° from a mountain's middle; Eight Mansions (八宅) for the Gua number (Gua 5 counts as 2 for men, 8 for women); years from 立春, months from the 節 solar terms; the daily star (日家紫白) switches at the 甲子 day nearest each solstice.
-- Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice (no special rule for the rare 240-day gap); 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
+- Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice, with the leap (閏) of Japanese almanacs: when two switches are 240 days apart, the count turns 30 days early, on a 甲午 day; 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
 - Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
@@ -1978,14 +1979,14 @@ Month star 月命星: 五黄土星 (Five Yellow Earth)
 Day star 日命星: 九紫火星 (Nine Purple Fire)
 Tilt palace 傾斜宮: 離宮 (south)
 Birth month board: C 5, NW 6, W 7, NE 8, S 9, N 1, SW 2, E 3, SE 4
-Year from 4 Feb 2026: centre 一白水星, my star in south-east; best east; good west and north-east; avoid north-west (本命的殺), south (五黄殺), north (暗剣殺, 歳破) and south-east (本命殺)
-Year from 4 Feb 2027: centre 九紫火星, my star in centre; best west and south-east; good none; avoid north-east (歳破), south (暗剣殺) and north (五黄殺)
-Month 子 (from 7 Dec): centre 七赤金星, my star in west; best north-west; avoid west (暗剣殺, 本命殺), south (月破) and east (五黄殺, 本命的殺)
-Month 丑 (from 6 Jan): centre 六白金星, my star in north-east; best west and north; avoid north-west (暗剣殺), north-east (本命殺), south-west (本命的殺, 月破) and south-east (五黄殺)
+Year from 4 Feb 2026: centre 一白水星, my star in south-east; best east; good north-east; avoid north-west (本命的殺), south (五黄殺, 月命殺), north (暗剣殺, 歳破, 月命的殺) and south-east (本命殺); not so good, teachers differ: west (定位対冲)
+Year from 4 Feb 2027: centre 九紫火星, my star in centre; best west and south-east; good none; avoid north-east (歳破), south (暗剣殺, 月命的殺) and north (五黄殺, 月命殺); not so good, teachers differ: east (定位対冲)
+Month 子 (from 7 Dec): centre 七赤金星, my star in west; best north-west; avoid west (暗剣殺, 本命殺, 月命的殺), south (月破) and east (五黄殺, 本命的殺, 月命殺); not so good, teachers differ: south-east (定位対冲)
+Month 丑 (from 6 Jan): centre 六白金星, my star in north-east; best west and north; avoid north-west (暗剣殺, 月命的殺), north-east (本命殺), south-west (本命的殺, 月破) and south-east (五黄殺, 月命殺); not so good, teachers differ: south (定位対冲)
 Month 寅 (from 4 Feb): centre 五黄土星, my star in south; best north-east; avoid south (本命殺), north (本命的殺) and south-west (月破)
-Month 卯 (from 6 Mar): centre 四緑木星, my star in north; best east; avoid north-west (五黄殺), west (月破), south (本命的殺), north (本命殺) and south-east (暗剣殺)
-Month 辰 (from 5 Apr): centre 三碧木星, my star in south-west; best north and south-east; avoid north-west (月破), west (五黄殺), north-east (本命的殺), south-west (本命殺) and east (暗剣殺)
-Month 巳 (from 5 May): centre 二黒土星, my star in east; best none; avoid north-west (月破), west (本命的殺), north-east (五黄殺), south-west (暗剣殺) and east (本命殺)
+Month 卯 (from 6 Mar): centre 四緑木星, my star in north; best east; avoid north-west (五黄殺, 月命殺), west (月破), south (本命的殺), north (本命殺, 定位対冲) and south-east (暗剣殺, 月命的殺)
+Month 辰 (from 5 Apr): centre 三碧木星, my star in south-west; best north and south-east; avoid north-west (月破, 定位対冲), west (五黄殺, 月命殺), north-east (本命的殺), south-west (本命殺) and east (暗剣殺, 月命的殺)
+Month 巳 (from 5 May): centre 二黒土星, my star in east; best none; avoid north-west (月破), west (本命的殺), north-east (五黄殺, 月命殺), south-west (暗剣殺, 月命的殺, 定位対冲) and east (本命殺)
 
 ### Profile reading
 
@@ -2039,13 +2040,13 @@ Stars you feed (二黒土星, 五黄土星 and 八白土星) are good too, thoug
 
 The Nine Star Ki year runs from 4 February 2026 to 3 February 2027, with 一白水星 (One White Water) in the centre. This year your star sits in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads.
 
-Best directions to move, travel or face: east; also good: west and north-east. Avoid moving or long trips towards north-west (本命的殺), south (五黄殺), north (暗剣殺, 歳破) and south-east (本命殺).
+Best directions to move, travel or face: east; also good: north-east. Avoid moving or long trips towards north-west (本命的殺), south (五黄殺, 月命殺), north (暗剣殺, 歳破, 月命的殺) and south-east (本命殺). Some teachers also avoid west (定位対冲).
 
 #### Next year: 2027 to 2028 2027年 · 九紫火星年 (mixed)
 
 The Nine Star Ki year runs from 4 February 2027 to 3 February 2028, with 九紫火星 (Nine Purple Fire) in the centre. This year your star sits in the Centre (八方塞がり): a turning point. You are hemmed in on every side, so big moves are risky, but it is a good time to look inward and finish what has been building. Keep steady and avoid starting large ventures.
 
-Best directions to move, travel or face: west and south-east. Avoid moving or long trips towards north-east (歳破), south (暗剣殺) and north (五黄殺).
+Best directions to move, travel or face: west and south-east. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 月命的殺) and north (五黄殺, 月命殺). Some teachers also avoid east (定位対冲).
 
 #### The next twelve months 月運
 
@@ -2076,23 +2077,24 @@ Nine Star Ki directions are measured from where you sleep: 30° each for north, 
 
 ### Periods in this range
 
-- Year from 立春 2026 (午): centre 一白水星 (One White Water); your star in South-east (巽宮); directions: best east; good west, north-east; avoid north-west, south, north, south-east
-- Month 子 (in force on 2026-12-15): centre 七赤金星 (Seven Red Metal); your star in West (兌宮); directions: best north-west; good north, south-west; avoid west, south, east
+- Year from 立春 2026 (午): centre 一白水星 (One White Water); your star in South-east (巽宮); directions: best east; good north-east; not so good west; avoid north-west, south, north, south-east
+- Month 子 (in force on 2026-12-15): centre 七赤金星 (Seven Red Metal); your star in West (兌宮); directions: best north-west; good north, south-west; not so good south-east; avoid west, south, east
 
 ### Day by day
 
 Fields: date weekday | day stem-branch | lunar month/day | 六曜 | day star | special days | spells | day officer 十二直 | day star against your main star | your day directions (for short trips and errands)
 
-- 2026-12-15 Tue | 癸亥 | 11/7 | 大安 great peace | 一白水星 (One White Water) | 一粒万倍日 one grain becomes ten thousand (good) | - | 閉 Shut | controls-you | best east; good west, north-east; avoid north-west, south, north, south-east
-- 2026-12-16 Wed | 甲子 | 11/8 | 赤口 red mouth | 一白水星 (One White Water) | 天赦日 heaven's pardon (good), 一粒万倍日 one grain becomes ten thousand (good), 甲子の日 rat day (good) | - | 建 Build | controls-you | best east; good west, north-east; avoid north-west, south, north, south-east
-- 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | you-support | best -; good north-west; avoid west, north-east, south-west, east
-- 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | supports-you | best north, south-east; good north-west; avoid west, north-east, south-west, east
-- 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | supports-you | best east; good -; avoid north-west, west, south, north, south-east
-- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | you-support | best north-east, south-west; good east, south-east; avoid north-west, south, north
-- 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | you-control | best west, north; good east; avoid north-west, north-east, south-west, south-east
+- 2026-12-15 Tue | 癸亥 | 11/7 | 大安 great peace | 一白水星 (One White Water) | 一粒万倍日 one grain becomes ten thousand (good) | - | 閉 Shut | controls-you | best east; good north-east; not so good west; avoid north-west, south, north, south-east
+- 2026-12-16 Wed | 甲子 | 11/8 | 赤口 red mouth | 一白水星 (One White Water) | 天赦日 heaven's pardon (good), 一粒万倍日 one grain becomes ten thousand (good), 甲子の日 rat day (good) | - | 建 Build | controls-you | best east; good north-east; not so good west; avoid north-west, south, north, south-east
+- 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | you-support | best -; good north-west; not so good -; avoid west, north-east, south-west, east
+- 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | supports-you | best north, south-east; good -; not so good north-west; avoid west, north-east, south-west, east
+- 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | supports-you | best east; good -; not so good -; avoid north-west, west, south, north, south-east
+- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | you-support | best north-east, south-west; good east, south-east; not so good -; avoid north-west, south, north
+- 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | you-control | best west, north; good east; not so good south; avoid north-west, north-east, south-west, south-east
 
 - 六曜: 大安 great peace: lucky all day; the favourite day for weddings, openings and moving; 赤口 red mouth: unlucky except around noon (11 to 13); avoid fire, knives and quarrels; 先勝 first wins: lucky in the morning, unlucky in the afternoon; act early; 友引 pulling friends: good in the morning and evening, bad at noon; good for celebrations, avoided for funerals; 先負 first loses: unlucky in the morning, fine in the afternoon; keep quiet and wait; 仏滅 Buddha's death: the least lucky day; avoid celebrations and new starts.
 - Relations: same, supports-you and you-support are easy; you-control is workable; controls-you is the hard one.
+- Directions: "not so good" ones carry only a mark that some teachers leave out: your month star’s square (月命殺), the one opposite it (月命的殺), or a star opposite its own home (定位対冲). They are never good, and lighter than "avoid".
 
 ## Korean Saju 사주팔자 with the Korean almanac 만세력
 
@@ -2101,7 +2103,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 ### Profile chart data
 
 Korean Saju (사주팔자) chart for Tokyo 2000, no time
-Birth: 2000-02-29 (time unknown) Asia/Tokyo, male, clock time
+Birth: 2000-02-29 (time unknown) Asia/Tokyo, male
 시주 병오(丙午): 천간 겁재, 지지 비견; 지장간 여기 병(丙) 10일 겁재, 중기 기(己) 9일 식신, 정기 정(丁) 11일 비견; 12운성 건록 (자좌 제왕); 12신살 재살 (년지) / 연살 (일지); 납음 天河水
 일주 정사(丁巳): 천간 일간, 지지 겁재; 지장간 여기 무(戊) 7일 상관, 중기 경(庚) 7일 정재, 정기 병(丙) 16일 겁재; 12운성 제왕 (자좌 제왕); 12신살 겁살 (년지) / 지살 (일지); 납음 沙中土
 월주 무인(戊寅): 천간 상관, 지지 정인; 지장간 여기 무(戊) 7일 상관, 중기 병(丙) 7일 겁재, 정기 갑(甲) 16일 정인; 12운성 사 (자좌 장생); 12신살 역마살 (년지) / 겁살 (일지); 납음 城头土
@@ -2644,13 +2646,13 @@ Gemstones are often sold as remedies; this app does not recommend buying any. Th
 
 Fields: date weekday (vara) | sunrise–sunset | tithi | nakshatra | yoga | karana | Moon sign | lunar month (amanta) | Rahu Kalam | Yamaganda | Gulika | Abhijit muhurta | special days | quality for new starts at sunrise | for you (Tara Bala; Chandra Bala)
 
-- 2026-12-15 Tue Mangalavara | 06:33–17:52 | Shukla Shashthi until 22:50, then Shukla Saptami | Dhanishtha until 13:23, then Shatabhisha | Harshana until 15:07, then Vajra | Kaulava until 09:52, then Taitila until 22:50, then Garaja | Kumbha (Aquarius) | Margashirsha | 15:02–16:27 | 09:23–10:48 | 12:12–13:37 | 11:50–12:35 | - | neutral | Pratyak tara obstruction; Moon 3 from your Moon, strong Moon
-- 2026-12-16 Wed Budhavara | 06:33–17:53 | Shukla Saptami until 2026-12-17 00:16, then Shukla Ashtami | Shatabhisha until 15:32, then Purva Bhadrapada | Vajra until 15:16, then Siddhi | Garaja until 11:38, then Vanija until 2026-12-17 00:16, then Vishti | Kumbha (Aquarius) | Margashirsha | 12:13–13:38 | 07:58–09:23 | 10:48–12:13 | 11:50–12:36 | Sankranti, Sun enters Dhanu 11:55 | neutral (inauspicious yoga) | Sadhana tara achievement; Moon 3 from your Moon, strong Moon
-- 2026-12-17 Thu Guruvara | 06:34–17:53 | Shukla Ashtami until 2026-12-18 00:56, then Shukla Navami | Purva Bhadrapada until 17:01, then Uttara Bhadrapada | Siddhi until 14:52, then Vyatipata | Vishti until 12:42, then Bava until 2026-12-18 00:56, then Balava | Kumbha (Aquarius), Meena from 10:43 | Margashirsha | 13:38–15:03 | 06:34–07:59 | 09:24–10:49 | 11:51–12:36 | - | neutral (Vishti (Bhadra) karana) | Naidhana tara destruction; Moon 3 from your Moon, strong Moon
-- 2026-12-18 Fri Shukravara | 06:34–17:54 | Shukla Navami until 2026-12-19 00:44, then Shukla Dashami | Uttara Bhadrapada until 17:40, then Revati | Vyatipata until 13:49, then Variyana | Balava until 12:57, then Kaulava until 2026-12-19 00:44, then Taitila | Meena (Pisces) | Margashirsha | 10:49–12:14 | 15:04–16:29 | 07:59–09:24 | 11:51–12:37 | - | avoid (Rikta (empty) tithi, inauspicious yoga) | Mitra tara friend; Moon 4 from your Moon, weak Moon
-- 2026-12-19 Sat Shanivara | 06:35–17:54 | Shukla Dashami until 23:40, then Shukla Ekadashi | Revati until 17:28, then Ashwini | Variyana until 12:05, then Parigha | Taitila until 12:18, then Garaja until 23:40, then Vanija | Meena (Pisces), Mesha from 17:28 | Margashirsha | 09:25–10:50 | 13:39–15:04 | 06:35–08:00 | 11:52–12:37 | - | good | Parama Mitra tara best friend; Moon 4 from your Moon, weak Moon
-- 2026-12-20 Sun Ravivara | 06:35–17:54 | Shukla Ekadashi until 21:45, then Shukla Dwadashi | Ashwini until 16:26, then Bharani | Parigha until 09:40, then Shiva | Vanija until 10:48, then Vishti until 21:45, then Bava | Mesha (Aries) | Margashirsha | 16:30–17:54 | 12:15–13:40 | 15:05–16:30 | 11:52–12:38 | Ekadashi | neutral (inauspicious yoga) | Janma tara birth star; Moon 5 from your Moon, middling Moon
-- 2026-12-21 Mon Somavara | 06:36–17:55 | Shukla Dwadashi until 19:06, then Shukla Trayodashi | Bharani until 14:39, then Krittika | Shiva until 06:37, then Siddha until 2026-12-22 03:02, then Sadhya | Bava until 08:31, then Balava until 19:06, then Kaulava until 2026-12-22 05:34, then Taitila | Mesha (Aries), Vrishabha from 20:06 | Margashirsha | 08:01–09:26 | 10:51–12:15 | 13:40–15:05 | 11:53–12:38 | - | good | Sampat tara wealth; Moon 5 from your Moon, middling Moon
+- 2026-12-15 Tue Mangalavara | 06:33–17:52 | Shukla Shashthi until 22:50, then Shukla Saptami | Dhanishtha until 13:23, then Shatabhisha | Harshana until 15:07, then Vajra | Kaulava until 09:52, then Taitila until 22:50, then Garaja | Kumbha (Aquarius) | Margashirsha | 15:02–16:27 | 09:23–10:48 | 12:12–13:37 | 11:50–12:35 | - | neutral | Pratyak tara obstruction; Moon 3 from your Moon, strong Moon, then from 13:23 Sadhana tara achievement; Moon 3 from your Moon, strong Moon
+- 2026-12-16 Wed Budhavara | 06:33–17:53 | Shukla Saptami until 2026-12-17 00:16, then Shukla Ashtami | Shatabhisha until 15:32, then Purva Bhadrapada | Vajra until 15:16, then Siddhi | Garaja until 11:38, then Vanija until 2026-12-17 00:16, then Vishti | Kumbha (Aquarius) | Margashirsha | 12:13–13:38 | 07:58–09:23 | 10:48–12:13 | not used on Wednesday | Sankranti, Sun enters Dhanu 11:55 | neutral (inauspicious yoga) | Sadhana tara achievement; Moon 3 from your Moon, strong Moon, then from 15:32 Naidhana tara destruction; Moon 3 from your Moon, strong Moon
+- 2026-12-17 Thu Guruvara | 06:34–17:53 | Shukla Ashtami until 2026-12-18 00:56, then Shukla Navami | Purva Bhadrapada until 17:01, then Uttara Bhadrapada | Siddhi until 14:52, then Vyatipata | Vishti until 12:42, then Bava until 2026-12-18 00:56, then Balava | Kumbha (Aquarius), Meena from 10:43 | Margashirsha | 13:38–15:03 | 06:34–07:59 | 09:24–10:49 | 11:51–12:36 | - | neutral (Vishti (Bhadra) karana) | Naidhana tara destruction; Moon 3 from your Moon, strong Moon, then from 10:43 Naidhana tara destruction; Moon 4 from your Moon, weak Moon, then from 17:01 Mitra tara friend; Moon 4 from your Moon, weak Moon
+- 2026-12-18 Fri Shukravara | 06:34–17:54 | Shukla Navami until 2026-12-19 00:44, then Shukla Dashami | Uttara Bhadrapada until 17:40, then Revati | Vyatipata until 13:49, then Variyana | Balava until 12:57, then Kaulava until 2026-12-19 00:44, then Taitila | Meena (Pisces) | Margashirsha | 10:49–12:14 | 15:04–16:29 | 07:59–09:24 | 12:14–12:37 | - | avoid (Rikta (empty) tithi, inauspicious yoga) | Mitra tara friend; Moon 4 from your Moon, weak Moon, then from 17:40 Parama Mitra tara best friend; Moon 4 from your Moon, weak Moon
+- 2026-12-19 Sat Shanivara | 06:35–17:54 | Shukla Dashami until 23:40, then Shukla Ekadashi | Revati until 17:28, then Ashwini | Variyana until 12:05, then Parigha | Taitila until 12:18, then Garaja until 23:40, then Vanija | Meena (Pisces), Mesha from 17:28 | Margashirsha | 09:25–10:50 | 13:39–15:04 | 06:35–08:00 | 11:52–12:37 | - | good | Parama Mitra tara best friend; Moon 4 from your Moon, weak Moon, then from 17:28 Janma tara birth star; Moon 5 from your Moon, middling Moon
+- 2026-12-20 Sun Ravivara | 06:35–17:54 | Shukla Ekadashi until 21:45, then Shukla Dwadashi | Ashwini until 16:26, then Bharani | Parigha until 09:40, then Shiva | Vanija until 10:48, then Vishti until 21:45, then Bava | Mesha (Aries) | Margashirsha | 16:30–17:54 | 12:15–13:40 | 15:05–16:30 | 11:52–12:38 | Ekadashi | neutral (inauspicious yoga) | Janma tara birth star; Moon 5 from your Moon, middling Moon, then from 16:26 Sampat tara wealth; Moon 5 from your Moon, middling Moon
+- 2026-12-21 Mon Somavara | 06:36–17:55 | Shukla Dwadashi until 19:06, then Shukla Trayodashi | Bharani until 14:39, then Krittika | Shiva until 06:37, then Siddha until 2026-12-22 03:02, then Sadhya | Bava until 08:31, then Balava until 19:06, then Kaulava until 2026-12-22 05:34, then Taitila | Mesha (Aries), Vrishabha from 20:06 | Margashirsha | 08:01–09:26 | 10:51–12:15 | 13:40–15:05 | 11:53–12:38 | - | good | Sampat tara wealth; Moon 5 from your Moon, middling Moon, then from 14:39 Vipat tara danger; Moon 5 from your Moon, middling Moon, then from 20:06 Vipat tara danger; Moon 6 from your Moon, strong Moon
 
 ## Western astrology
 

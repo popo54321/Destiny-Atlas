@@ -5,7 +5,7 @@ import type { NameEntry } from '../../arts/personData.ts'
 import type { ExportPerson, PlaceChoice } from '../../export/calendar/context.ts'
 import { DEFAULT_INCLUDE, EXPORT_ARTS, type Include } from '../../export/calendar/document.ts'
 import { PRESETS, presetRange, type PresetId } from '../../export/calendar/range.ts'
-import { isoOf, type YMD } from '../../core/time/index.ts'
+import { isoOf, todayYmd } from '../../core/time/index.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 import { tr } from '../../i18n/lang.ts'
 import type { ArtId } from '../../arts/types.ts'
@@ -33,10 +33,7 @@ export interface Options {
   include: Include
 }
 
-export const todayYmd = (): YMD => {
-  const d = new Date()
-  return { year: d.getFullYear(), month: d.getMonth() + 1, day: d.getDate() }
-}
+export { todayYmd }
 
 export function loadOptions(): Options {
   const t = todayYmd()
@@ -67,7 +64,7 @@ export function exportPerson(r: PersonResult | null, names: NameEntry): { person
   if (!r) return {}
   const { person: p, name: label, chart, error } = r
   if (!chart) return { error: `${label}: ${error ?? tr({ en: 'the birth details are incomplete.', th: 'ข้อมูลวันเกิดยังไม่ครบ' })}` }
-  return { person: { id: p.id, name: label, chart, names } }
+  return { person: { id: p.id, name: label, chart, names, ...(p.dateOnly ? { dateOnly: true } : {}) } }
 }
 
 export interface Part {

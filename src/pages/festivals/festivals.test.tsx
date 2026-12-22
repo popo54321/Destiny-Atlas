@@ -168,6 +168,19 @@ describe('festivals page', () => {
     expect([...box.querySelectorAll('button')].some((b) => b.textContent === 'Add to my calendar')).toBe(true)
   })
 
+  it('opens the older day for a festival that was taken out, and the list when none stands in its place', async () => {
+    askFestival({ id: 'halloween', year: 2027 })
+    await show()
+    expect(box.querySelector('h2')!.textContent).toContain('Samhain')
+    expect(box.textContent).toContain('31 October 2027')
+    act(() => root!.unmount())
+    box.remove()
+    clearFestivalAsk()
+    askFestival({ id: 'easter', year: 2027 })
+    await show()
+    expect(box.querySelectorAll('.shelf-card').length).toBeGreaterThan(20)
+  })
+
   it('narrows to the days that come every month', async () => {
     await show()
     click('Adjust')

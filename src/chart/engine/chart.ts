@@ -19,6 +19,7 @@ import {
   zoneOffsetMinutes,
   type LocalDateTime,
 } from './time.ts'
+import { summerMinutes } from './summerTime.ts'
 
 export type Gender = 'male' | 'female'
 
@@ -39,6 +40,8 @@ export interface ChartInput {
   gender: Gender
   useTrueSolarTime: boolean
   ziHourRule: ZiHourRule
+  /** Count the day and hour the Korean way (see koreanOffsetMinutes) instead of by the sun or the clock. */
+  koreanHour?: boolean
 }
 
 interface HiddenStem {
@@ -85,9 +88,9 @@ export interface ChartResult {
   input: ChartInput
   /** The UTC instant of birth (null-time charts use local noon) */
   utcMillis: number
-  /** Clock time actually used for the day and hour pillars */
+  /** The time actually used for the day and hour pillars: by the sun, the Korean way, or the clock without summer time */
   usedLocalTime: LocalDateTime
-  /** Minutes the used time differs from the entered clock time (true solar correction) */
+  /** Minutes the used time differs from the entered clock time */
   solarCorrectionMinutes: number
   pillars: Pillar[] // year, month, day, (hour)
   dayMaster: { stem: Stem; element: Element; polarity: 'Yang' | 'Yin' }
@@ -118,9 +121,25 @@ function hiddenFor(branch: Branch, dm: Stem): HiddenStem[] {
   }))
 }
 
+/** The zones of the Korean peninsula, where the half hour of the Korean way applies. */
+export const inKorea = (timeZone: string): boolean => /^(asia\/(seoul|pyongyang)|rok)$/i.test(timeZone)
+
+/**
+ * How far ahead of Greenwich the Korean way counts the birth hour (docs/world-2026/core/korean.md, rule 1).
+ * In Korea half an hour comes off standard time while that is nine hours ahead, and nothing in the years
+ * it was eight and a half, so both come to 8 h 30 min. Elsewhere it is standard time less four minutes for
+ * each degree between the zone's meridian and the birth place, which is the mean time of the place itself.
+ * No summer time, and no daily swing of the sun. Without a longitude, standard time.
+ */
+export function koreanOffsetMinutes(input: Pick<ChartInput, 'timeZone' | 'longitude'>, utcMillis: number): number {
+  const standard = zoneOffsetMinutes(input.timeZone, utcMillis) - summerMinutes(input.timeZone, utcMillis)
+  if (inKorea(input.timeZone)) return Math.min(standard, 510)
+  return input.longitude === undefined ? standard : Math.round(input.longitude * 4)
+}
+
 export function computeChart(given: ChartInput): ChartResult {
-  // With no birth time there is nothing to move by the sun.
-  const input: ChartInput = given.time ? given : { ...given, useTrueSolarTime: false }
+  // With no birth time there is nothing to move by the sun, and with no longitude no way to work it out.
+  const input: ChartInput = given.time && given.longitude !== undefined ? given : { ...given, useTrueSolarTime: false }
   const notes: string[] = []
   const timeKnown = input.time !== null
   const clock = input.time ?? { hour: 12, minute: 0 }
@@ -130,15 +149,13 @@ export function computeChart(given: ChartInput): ChartResult {
   const utc = localToUtc(local, input.timeZone)
   const zoneOffset = zoneOffsetMinutes(input.timeZone, utc)
 
-  // Day and hour pillars follow the local (optionally true-solar) clock.
-  let pillarOffset = zoneOffset
-  if (input.useTrueSolarTime) {
-    if (input.longitude === undefined) {
-      notes.push('True solar time needs a longitude; clock time used instead.')
-    } else {
-      pillarOffset = trueSolarOffsetMinutes(input.longitude, utc)
-    }
-  }
+  // Day and hour pillars follow the sun, the Korean count, or the clock with summer time taken off.
+  const summer = summerMinutes(input.timeZone, utc)
+  let pillarOffset = zoneOffset - summer
+  if (timeKnown && input.koreanHour) pillarOffset = koreanOffsetMinutes(input, utc)
+  else if (input.useTrueSolarTime) pillarOffset = trueSolarOffsetMinutes(input.longitude!, utc)
+  if (timeKnown && given.useTrueSolarTime && input.longitude === undefined) notes.push('True solar time needs a longitude; clock time used instead.')
+  if (timeKnown && summer) notes.push('The clocks were ahead for summer time at this birth. That is taken off before the day and hour are counted.')
   const used = utcToFixedOffset(utc, pillarOffset)
   const sect = input.ziHourRule === 'next-day' ? 1 : 2
 

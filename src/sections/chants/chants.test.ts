@@ -97,7 +97,6 @@ describe('chants and places', () => {
     expect(at('wat-khaek-silom').chants.map((c) => c.id)).toEqual(['ganesha', 'uma'])
     expect(at('ai-khai-wat-chedi')).toMatchObject({ chants: [], linked: [{ id: 'ai-khai' }] })
     expect(at('wat-pho').chants.map((c) => c.id)).toEqual(['namo', 'itipiso'])
-    expect(at('quiapo-church').chants).toEqual([])
     expect(at('naritasan-shinshoji').chants).toEqual([])
   })
 })

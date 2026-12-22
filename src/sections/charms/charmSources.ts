@@ -67,8 +67,6 @@ export const CSRC = {
   clover: wiki('Four-leaf clover', 'Four-leaf_clover'),
   nazar: wiki('Nazar (amulet)', 'Nazar_(amulet)'),
   symbolNazar: { title: 'What Is the Nazar Boncugu?', by: 'Symbol Sage', url: 'https://symbolsage.com/?p=1169' },
-  hamsa: wiki('Hamsa', 'Hamsa'),
-  christopher: wiki('Saint Christopher', 'Saint_Christopher'),
   cornicello: wiki('Cornicello', 'Cornicello'),
   // Buying safely.
   who: { title: 'Mercury and health', by: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/mercury-and-health' },
@@ -95,5 +93,4 @@ export const L = {
   ko: local(b('Korean', 'เกาหลี')),
   hi: local(b('Hindi', 'ฮินดี')),
   tr: local(b('Turkish', 'ตุรกี')),
-  ar: local(b('Arabic', 'อาหรับ')),
 } as const

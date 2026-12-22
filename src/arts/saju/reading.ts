@@ -1,5 +1,6 @@
 // Rule-based Korean Saju reading, with Korean terms glossed. The rules live here;
 // every word comes from the word set in words.ts (English) or words.th.ts (Thai).
+import { hhmm } from '../../core/time/index.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
@@ -467,7 +468,7 @@ export function nextSamjae(c: SajuChart, from: number): { year: number; kind: st
 export function sajuText(c: SajuChart, name?: string, today: Date = new Date()): string {
   const L: string[] = [`Korean Saju (사주팔자) chart${name ? ` for ${name}` : ''}`]
   const i = c.base.input
-  L.push(`Birth: ${i.date.year}-${String(i.date.month).padStart(2, '0')}-${String(i.date.day).padStart(2, '0')}${i.time ? ` ${String(i.time.hour).padStart(2, '0')}:${String(i.time.minute).padStart(2, '0')}` : ' (time unknown)'} ${i.placeName ?? i.timeZone}, ${c.gender}${i.useTrueSolarTime ? `, true solar time (${c.base.solarCorrectionMinutes} min)` : ', clock time'}`)
+  L.push(`Birth: ${i.date.year}-${String(i.date.month).padStart(2, '0')}-${String(i.date.day).padStart(2, '0')}${i.time ? ` ${String(i.time.hour).padStart(2, '0')}:${String(i.time.minute).padStart(2, '0')}` : ' (time unknown)'} ${i.placeName ?? i.timeZone}, ${c.gender}${c.time ? `, birth time counted the Korean way as ${hhmm(c.time.time.hour * 60 + c.time.time.minute)} (${c.time.minutes} min from the clock)` : ''}`)
   for (const p of [...c.pillars].reverse()) {
     L.push(
       `${PILLAR_KO[p.key].ko} ${gzKo(p.stem, p.branch)}: 천간 ${p.stemGod ? TEN_GOD_KO[p.stemGod].ko : '일간'}, 지지 ${TEN_GOD_KO[p.branchGod].ko}; 지장간 ${p.hidden.map((h) => `${h.role} ${charKo(h.stem)} ${h.days}일 ${TEN_GOD_KO[h.god].ko}`).join(', ')}; 12운성 ${STAGE_KO[p.stage].ko} (자좌 ${STAGE_KO[p.selfStage].ko}); 12신살 ${p.byYear} (년지) / ${p.byDay} (일지); 납음 ${p.naYin}`,

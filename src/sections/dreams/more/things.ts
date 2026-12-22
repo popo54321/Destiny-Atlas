@@ -249,13 +249,12 @@ export const THING_DREAMS: Dream[] = [
   {
     id: 'angels-gods',
     theme: 'spirit',
-    icon: '👼',
-    names: { en: 'Angels or gods', th: 'เทวดาหรือเทพเจ้า' },
-    keywords: ['angel', 'angels', 'god', 'gods', 'goddess', 'deity', 'jesus', 'heaven', 'guan yin', 'ganesha', 'เทวดา', 'นางฟ้า', 'เทพ', 'เทพเจ้า', 'เจ้าแม่กวนอิม', 'พระพิฆเนศ', 'พระพรหม', 'สวรรค์', 'เจ้าที่', 'พระเยซู', 'ท้าวเวสสุวรรณ', 'เซียน'],
+    icon: '🌟',
+    names: { en: 'Gods or heavenly beings', th: 'เทวดาหรือเทพเจ้า' },
+    keywords: ['angel', 'angels', 'god', 'gods', 'goddess', 'deity', 'heaven', 'guan yin', 'ganesha', 'เทวดา', 'นางฟ้า', 'เทพ', 'เทพเจ้า', 'เจ้าแม่กวนอิม', 'พระพิฆเนศ', 'พระพรหม', 'สวรรค์', 'เจ้าที่', 'ท้าวเวสสุวรรณ', 'เซียน'],
     chinese: { says: { en: 'Very good. Buddhas and bodhisattvas are very lucky, and an immortal coming to the house brings a good post and good fortune.', th: 'ดีมาก เห็นพระพุทธเจ้าหรือพระโพธิสัตว์ถือว่าโชคดีมาก เซียนมาที่บ้าน ทายว่าจะได้ทั้งตำแหน่งและโชค' }, lines: ['諸佛菩薩大吉利', '仙聖到家福祿至'] },
-    western: { says: { en: 'Angels mean a change in your life. A happy dream of them brings good news of friends, and even an inheritance.', th: 'ฝันเห็นเทวดา ทายว่าชีวิตจะเปลี่ยนไป ถ้าเป็นฝันที่มีความสุขแปลว่าจะได้ข่าวดีของเพื่อน อาจได้มรดกด้วย' } },
-    calm: { en: 'A blessing in the Chinese book and a comfort in Miller’s.', th: 'ตำราจีนว่าเป็นมงคล มิลเลอร์ว่าเป็นเรื่องให้อุ่นใจ' },
-    sources: [ZHOU, MILLER],
+    calm: { en: 'A blessing in the Chinese dream book.', th: 'ตำราฝันของจีนว่าเป็นมงคล' },
+    sources: [ZHOU],
   },
   {
     id: 'giant',

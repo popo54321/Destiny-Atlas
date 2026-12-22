@@ -1,4 +1,5 @@
 // Month arithmetic shared by the calendars' Previous month / Next month buttons.
+import { todayYmd } from '../core/time/index.ts'
 
 export interface YearMonth {
   year: number
@@ -11,14 +12,10 @@ export function shiftMonth(ym: YearMonth, by: number): YearMonth {
   return { year: Math.floor(k / 12), month: (k % 12) + 1 }
 }
 
-/** This month, on the device's clock. */
-export function thisMonth(): YearMonth {
-  const d = new Date()
-  return { year: d.getFullYear(), month: d.getMonth() + 1 }
-}
+export { todayIso } from '../core/time/index.ts'
 
-/** Today, on the device's clock, as YYYY-MM-DD. */
-export function todayIso(): string {
-  const d = new Date()
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+/** The month today is in. */
+export function thisMonth(): YearMonth {
+  const { year, month } = todayYmd()
+  return { year, month }
 }

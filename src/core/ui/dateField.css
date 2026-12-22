@@ -3,3 +3,5 @@
 .date-year { display: inline-flex; gap: 0.35rem; align-items: center; }
 .date-year input { width: 5.2em; }
 .date-wrong { color: var(--fire); }
+.old-year { display: block; max-width: 26rem; }
+.old-year-answers { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.35rem; }

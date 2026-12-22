@@ -2,7 +2,7 @@
 // are Indian as well as Thai, and Leng Noei Yi is Chinese as well as Thai. Everything in Thailand is
 // also Thai, since Thai people pray there in the Thai way, apart from the Shinto shrine. Buddhist
 // temples outside Thailand follow their country. Places that fit none of the app's six traditions
-// (the pagodas of Myanmar, Laos and Cambodia, Vietnam's own goddess, a church) have no tradition and
+// (the pagodas of Myanmar, Laos and Cambodia, Vietnam's own goddess) have no tradition and
 // show under "All".
 import type { CultureId } from '../../arts/ids.ts'
 import type { Country, Place, PlaceKind } from './types.ts'

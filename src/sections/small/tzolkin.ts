@@ -22,13 +22,15 @@ export function mayaDay(d: YMD): MayaDay {
   return { number: mod(since + 3, 13) + 1, sign: mod(since + 19, 20) }
 }
 
+/** The same number and sign: the day itself has come round, which `nextMayaDay` never says. */
+export const sameMayaDay = (a: MayaDay, b: MayaDay): boolean => a.number === b.number && a.sign === b.sign
+
 /** The first day after `from` that has a given number and sign. */
 export function nextMayaDay(day: MayaDay, from: YMD): YMD {
   const start = dayNumber(from.year, from.month, from.day)
   for (let k = 1; k <= 260; k++) {
     const d = fromDayNumber(start + k)
-    const m = mayaDay(d)
-    if (m.number === day.number && m.sign === day.sign) return d
+    if (sameMayaDay(mayaDay(d), day)) return d
   }
   throw new Error('every pair of number and sign comes round within 260 days')
 }

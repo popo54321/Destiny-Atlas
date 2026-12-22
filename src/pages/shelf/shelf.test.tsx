@@ -319,7 +319,7 @@ describe('more from a dream (J32)', () => {
   it('opens “After a bad dream” with the customs and who to call, and comes back', () => {
     show(<DreamsPage />, 'th')
     press('ฝันร้ายแล้วทำอย่างไรดี')
-    expect(box.querySelectorAll('.dream-custom')).toHaveLength(10)
+    expect(box.querySelectorAll('.dream-custom')).toHaveLength(8)
     expect(box.querySelector('.shelf-detail')!.textContent).toContain('สมพรปากเถิด')
     expect(box.querySelector('a[href="tel:1323"]')).toBeTruthy()
     press('กลับ')

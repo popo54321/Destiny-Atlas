@@ -99,7 +99,8 @@ function Dirs({ dirs }: { dirs: DirectionInfo[] }) {
   const w = pick(NINESTAR_WORDS, lang)
   const pv = PLAIN_NS_VIEW[lang]
   const good = dirs.filter((d) => d.status === 'best' || d.status === 'good').map((d) => w.palace[d.palace])
-  const bad = dirs.filter((d) => d.status === 'bad').map((d) => `${w.palace[d.palace]} (${plainWhy(d, pv).join(', ')})`)
+  const why = (s: DirectionInfo['status']) => dirs.filter((d) => d.status === s).map((d) => `${w.palace[d.palace]} (${plainWhy(d, pv).join(', ')})`)
+  const mild = why('mild')
   return (
     <p className="small ns-dirs">
       <span className="good-text">
@@ -107,8 +108,16 @@ function Dirs({ dirs }: { dirs: DirectionInfo[] }) {
       </span>
       <br />
       <span className="bad-text">
-        {pv.avoid}: {w.list(bad)}
+        {pv.avoid}: {w.list(why('bad'))}
       </span>
+      {mild.length > 0 && (
+        <>
+          <br />
+          <span>
+            {pv.mild}: {w.list(mild)}
+          </span>
+        </>
+      )}
     </p>
   )
 }

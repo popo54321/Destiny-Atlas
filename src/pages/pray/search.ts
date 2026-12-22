@@ -52,7 +52,6 @@ const KIND_WORDS: Partial<Record<PlaceKind, string>> = {
   'hindu-shrine': 'hindu, ฮินดู, เทพฮินดู, เทพอินเดีย, เทวาลัย',
   'chinese-shrine': 'chinese, taoist, ศาลเจ้าจีน, วัดจีน, เทพเจ้าจีน, เทพจีน',
   'shinto-shrine': 'shinto, jinja, ชินโต, ศาลเจ้าญี่ปุ่น, ศาลเจ้าชินโต',
-  church: 'church, catholic, christian, jesus, โบสถ์คริสต์, โบสถ์คาทอลิก, คาทอลิก, คริสต์, พระเยซู',
   'sikh-temple': 'sikh, gurdwara, ซิกข์, คุรุทวารา',
 }
 
@@ -215,7 +214,9 @@ export function searchPlaces(places: readonly Place[], query: string, given?: Pl
   }
   const all = scored.filter((x) => x.groups === groups.size)
   if (all.length) return { found: all.map((x) => x.p), meant }
-  const most = scored[0]?.groups ?? 0
+  // A country the app knows but has no place in, such as the Philippines since J67.
+  if (!scored.length) return { found: [] }
+  const most = scored[0].groups
   return { found: scored.filter((x) => x.groups === most).map((x) => x.p), meant, near: true }
 }
 

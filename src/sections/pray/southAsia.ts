@@ -98,7 +98,7 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     kind: 'hindu-shrine',
     country: 'india',
     region: b('Shirdi, Maharashtra', 'เมืองชีร์ดี รัฐมหาราษฏระ'),
-    deity: b('Sai Baba of Shirdi, a holy man who lived here until 1918 and taught Hindus and Muslims alike. His tomb is inside.', 'ไสบาบาแห่งชีร์ดี นักบุญที่อยู่เมืองนี้จนถึง พ.ศ. 2461 สอนทั้งชาวฮินดูและมุสลิม ข้างในมีที่ฝังร่างของท่าน'),
+    deity: b('Sai Baba of Shirdi, a holy man who lived here until 1918. His tomb is inside.', 'ไสบาบาแห่งชีร์ดี นักพรตที่อยู่เมืองนี้จนถึง พ.ศ. 2461 ข้างในมีที่ฝังร่างของท่าน'),
     askFor: ['health', 'protection'],
     why: b(
       'Sai Baba gave visitors ash from his fire, and people believed it healed and protected them. The ash is called udi.',
@@ -399,8 +399,8 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     deity: b('Kataragama Deviyo, known to Hindus as Murugan or Skanda, son of Shiva', 'เทพกตรคาม ที่ชาวฮินดูเรียกว่าพระขันทกุมาร (พระมุรุกัน) โอรสของพระศิวะ'),
     askFor: ['protection', 'health', 'safety'],
     why: b(
-      'Buddhists, Hindus and Muslims all come here. People make a vow when they are ill or in trouble, and new car owners make this their first trip.',
-      'ทั้งชาวพุทธ ฮินดู และมุสลิมมาที่นี่ คนมาบนเวลาป่วยหรือมีเรื่องเดือดร้อน คนที่ออกรถใหม่ก็ขับมาที่นี่เป็นที่แรก',
+      'People of several faiths come here. People make a vow when they are ill or in trouble, and new car owners make this their first trip.',
+      'คนหลายความเชื่อมาที่นี่ มาบนเวลาป่วยหรือมีเรื่องเดือดร้อน คนที่ออกรถใหม่ก็ขับมาที่นี่เป็นที่แรก',
     ),
     howToPray: [
       b('Bathe or wash your hands and feet in the river, Menik Ganga, and put on clean clothes.', 'อาบน้ำหรือล้างมือล้างเท้าในแม่น้ำเมนิกคงคา แล้วใส่เสื้อผ้าสะอาด'),

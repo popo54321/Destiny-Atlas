@@ -238,7 +238,7 @@ export const UNDO_WAYS: readonly UndoWay[] = [
     id: 'western-salt-shoulder',
     tradition: 'western',
     names: { en: 'Salt over the left shoulder', th: 'โยนเกลือข้ามไหล่ซ้าย' },
-    what: { en: 'Spilt salt is bad luck; a pinch thrown over the left shoulder goes into the face of the Devil, who waits there.', th: 'เกลือหกเป็นลางร้าย โยนเกลือหยิบมือหนึ่งข้ามไหล่ซ้ายให้โดนหน้าปีศาจที่รออยู่' },
+    what: { en: 'Spilt salt is bad luck; throwing a pinch over the left shoulder is said to undo it.', th: 'เกลือหกเป็นลางร้าย เชื่อกันว่าโยนเกลือหยิบมือหนึ่งข้ามไหล่ซ้ายจะช่วยแก้ได้' },
     how: [{ en: 'Take a pinch of the spilt salt and throw it over your left shoulder.', th: 'หยิบเกลือที่หกขึ้นมาแล้วโยนข้ามไหล่ซ้าย' }],
     sources: [S.salt],
   },

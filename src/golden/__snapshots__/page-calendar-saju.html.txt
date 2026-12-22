@@ -220,7 +220,7 @@
 <button class="day  holiday">
 <span class="date">25</span>
 <span class="plain-word " title="12직 수 收">Collect, buy</span>
-<span class="tag hol" title="성탄절">Christmas Day</span>
+<span class="tag hol" title="공휴일">Winter holiday</span>
 <span class="cal-term" title="음력 11.17 · 일진 계유일">음 <!-- -->11.17<!-- --> <!-- -->癸<!-- -->酉</span>
 </button>
 <button class="day off-good">
@@ -489,7 +489,7 @@
 <button class="day  holiday">
 <span class="date">25</span>
 <span class="plain-word " title="12직 수 收">Collect, buy</span>
-<span class="tag hol" title="성탄절">Christmas Day</span>
+<span class="tag hol" title="공휴일">Winter holiday</span>
 <span class="cal-term" title="음력 11.17 · 일진 계유일">음 <!-- -->11.17<!-- --> <!-- -->癸<!-- -->酉</span>
 </button>
 <button class="day off-good">

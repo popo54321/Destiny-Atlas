@@ -5,7 +5,7 @@ import { TH } from './words.th.ts'
 const EN: HomePageWords = {
   hello: (name) => (name ? `Hello, ${name}!` : 'Hello there!'),
   luckToday: (name) => (name ? `Today’s luck for ${name}` : 'Today’s luck'),
-  generalReading: 'This is a general reading. Add a birth date and the cow will read your own luck every day.',
+  generalReading: 'Below is today’s reading for everyone. It is not worked out from your birth date.',
   seeToday: 'See today’s good times',
   enterBirthDetails: 'Enter birth details',
   entertainmentOnly: 'For entertainment only: these are the old arts’ own rules, worked out for you. They cannot tell what will happen.',

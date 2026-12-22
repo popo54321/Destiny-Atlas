@@ -50,10 +50,7 @@ export const bestOf = (ranked: DayResult[]) => ranked.filter((d) => d.grade === 
 
 export const gradeWord = (g: Grade, lang: Lang) => tr(GRADE_WORD[g], lang)
 
-export const today = () => {
-  const d = new Date()
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
-}
+export { todayIso as today } from '../../core/time/index.ts'
 
 export const loadArt = (): Choice => {
   const v = read(KEYS.goodDaysArt)

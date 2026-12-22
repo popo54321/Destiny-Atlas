@@ -29,7 +29,7 @@ export function WhatHappened({ choices }: { choices: readonly DreamChoice[] }) {
           <div className="dream-answer">
             {sortBooks(
               BOOK_ORDER.flatMap((b) => {
-                const r = b === 'jewish' ? undefined : on.says[b]
+                const r = on.says[b]
                 return r
                   ? [{
                       id: b,

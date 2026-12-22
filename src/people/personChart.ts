@@ -1,9 +1,12 @@
-import { computeChart, type ChartInput, type ChartResult } from '../chart/engine/chart.ts'
+import { computeChart, inKorea, type ChartInput, type ChartResult } from '../chart/engine/chart.ts'
+import { koreanTime } from '../chart/engine/artTime.ts'
+import { summerMinutes } from '../chart/engine/summerTime.ts'
 import type { CountLine } from '../chart/ChartForm.tsx'
 import { FORM_WORDS } from '../chart/formWords.ts'
 import { birthWeekday } from 'suriyayatra'
 import { THAI_DAY_START } from '../arts/thai/thai.ts'
 import { formToInput, type FormState } from '../chart/formState.ts'
+import { longDate } from '../i18n/dates.ts'
 import { pick, type Lang } from '../i18n/lang.ts'
 import { hhmm, pad2, type Place } from '../core/time/index.ts'
 
@@ -35,10 +38,27 @@ export function birthCount(form: FormState, lang: Lang = 'en'): CountLine[] | nu
   if (t) {
     const clock = hhmm(t.hour * 60 + t.minute)
     const u = chart.usedLocalTime
-    if (chart.input.longitude === undefined) out.push({ arts: w.artsBySun, text: w.noLongitude })
+    const { timeZone, longitude } = chart.input
+    const used = hhmm(u.hour * 60 + u.minute)
+    const ahead = summerMinutes(timeZone, chart.utcMillis)
+    const summer = ahead ? w.summerOff(ahead) : null
+    const line = (arts: string, ...text: (string | false | null)[]) => out.push({ arts, text: text.filter(Boolean).join(' ') })
+    const byClock = [w.noLongitude, summer, summer && w.clockWithoutSummer(clock, used)]
+    line(w.artsBySun, ...(longitude === undefined ? byClock : [w.bySun(clock, used), summer]), u.hour === 23 && w.lateNight)
+    const k = koreanTime(chart)!
+    const korea = inKorea(timeZone)
+    if (longitude === undefined && !korea) line(w.koreanArt, ...byClock, k.time.hour === 23 && w.koreanLateNight)
     else {
-      const lateKorean = u.hour === 23 ? ` ${w.lateNight}` : ''
-      out.push({ arts: w.artsBySun, text: w.bySun(clock, hhmm(u.hour * 60 + u.minute)) + lateKorean })
+      const { date } = chart.input
+      line(
+        w.koreanArt,
+        w.koreanTime(clock, hhmm(k.time.hour * 60 + k.time.minute)),
+        korea ? k.minutes + ahead !== 0 && w.koreanHalfHour : w.koreanAbroad,
+        summer,
+        Date.UTC(k.time.year, k.time.month - 1, k.time.day) < Date.UTC(date.year, date.month - 1, date.day)
+          ? w.koreanDayBefore(longDate(k.time, lang))
+          : k.time.hour === 23 && w.koreanLateNight,
+      )
     }
     const day = birthWeekday(chart.input.date, t.hour, t.minute, THAI_DAY_START)
     out.push({ arts: w.thaiArt, text: w.thaiDay(lang === 'th' ? day.dayTh : WEEKDAY_EN[day.index]) })

@@ -44,11 +44,17 @@ export default function ChartForm({ value: f, onChange, count, locked = false }:
           {w.name} <span className="muted small">{w.optional}</span>
           <input value={f.name} onChange={(e) => set('name', e.target.value)} placeholder={w.nameExample} />
         </label>
-        <DateField label={w.birthDate} value={f.date} onChange={(date) => set('date', date)} />
+        <DateField
+          label={w.birthDate}
+          value={f.date}
+          onChange={(date) => onChange({ ...f, date, ...(f.thaiYearChecked && date.slice(0, 4) !== f.date.slice(0, 4) ? { thaiYearChecked: false } : {}) })}
+          onOldYear={locked || f.thaiYearChecked ? undefined : (date) => onChange({ ...f, date, thaiYearChecked: true })}
+        />
         <div className="time-field">
           <label>
             {w.birthTime} <span className="muted small">{w.asOnTheClock}</span>
-            <input type="time" value={f.time} disabled={f.timeUnknown} onChange={(e) => set('time', e.target.value)} />
+            {/* Typing a time unticks “I don’t know”; while it is ticked the box is empty, so no made-up time shows (ROADMAP J76). */}
+            <input type="time" value={f.timeUnknown ? '' : f.time} onChange={(e) => (e.target.value || !f.timeUnknown) && onChange({ ...f, time: e.target.value, timeUnknown: false })} />
           </label>
           <label className="check small">
             <input type="checkbox" checked={f.timeUnknown} onChange={(e) => set('timeUnknown', e.target.checked)} /> {w.timeUnknown}

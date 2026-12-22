@@ -5,6 +5,7 @@ import { ALL_KEYS, KEYS, createStore, read, readJson, remove, write, writeJson }
 // they saved: never rename or drop a key; a new key is added on purpose.
 const TODAY = [
   'bazi-calendar-settings',
+  'bazi.birthWeekday.v1',
   'bazi.calendarArt',
   'bazi.calendarExport.v1',
   'bazi.calendarView.v1',

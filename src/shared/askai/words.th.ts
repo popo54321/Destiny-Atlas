@@ -22,6 +22,7 @@ export const TH: AskAiWords = {
   copiedOn: (day) => `คัดลอกเมื่อ ${day}`,
   within: (places) => `อยู่ในส่วน ${places}`,
   born: (name, date, time, place, gender) => `${name} เกิดวันที่ ${date} (ค.ศ.) ${time === 'ไม่รู้เวลาเกิด' ? time : `เวลา ${time}`}${place ? ` ที่ ${place}` : ''} เพศ${GENDER[gender] ?? gender}`,
+  bornDateOnly: (name, date) => `${name} เกิดวันที่ ${date} (ค.ศ.) ไม่ได้บอกเวลาเกิด ที่เกิด และเพศ แอปใช้กรุงเทพฯ และเพศชายไปก่อน`,
   timeUnknown: 'ไม่รู้เวลาเกิด',
   yearsNote: 'ปีที่ขึ้นต้นด้วย 24 หรือ 25 หรือมี พ.ศ. กำกับ เป็นปี พ.ศ. ให้ลบ 543 จะได้ ค.ศ.',
 }

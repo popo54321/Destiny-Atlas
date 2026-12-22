@@ -1,6 +1,7 @@
 // The shapes of a Saju chart (pillars, 사령, strength, 용신), as types only, so daeun.ts can
 // name them without importing chart.ts, which imports daeun.ts.
 import type { ChartResult } from '../../chart/engine/chart.ts'
+import type { LocalDateTime } from '../../chart/engine/time.ts'
 import type { Structure } from '../bazi/strength.ts'
 import type { PillarKey } from '../bazi/pillars.ts'
 import type { Branch, Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
@@ -58,6 +59,8 @@ export interface Yongsin {
 
 export interface SajuChart {
   base: ChartResult
+  /** The birth time as counted here, the Korean way, and its minutes from the clock. Null with no birth time. */
+  time: { time: LocalDateTime; minutes: number } | null
   gender: ChartResult['input']['gender']
   pillars: SajuPillar[]
   dm: Stem

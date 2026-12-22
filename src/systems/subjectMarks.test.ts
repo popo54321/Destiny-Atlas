@@ -28,11 +28,14 @@ describe('marks and sentences', () => {
     expect(pointsApart('easy', ['This chart gives good support to money.'])).toBe(false)
   })
 
-  it('never point opposite ways, over 300 births, five subjects and all nine arts', () => {
+  // 300 births in ten parts: in one test they took 50 seconds of work, and ran past the time limit on a busy computer (ROADMAP J74).
+  let marked = 0
+  let births = 0
+  it.each([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])('never point opposite ways, over 300 births, five subjects and all nine arts: part %i', (part) => {
     const apart: Record<string, number> = {}
-    let marked = 0
     const examples: string[] = []
-    for (let k = 0; k < 300; k++) {
+    for (let k = part * 30; k < part * 30 + 30; k++) {
+      births++
       const t = new Date(Date.UTC(1950, 0, 3) + k * 81.83 * 86400000)
       const chart = computeChart({
         date: { year: t.getUTCFullYear(), month: t.getUTCMonth() + 1, day: t.getUTCDate() },
@@ -49,7 +52,10 @@ describe('marks and sentences', () => {
           if (examples.length < 12) examples.push(`${a.art} ${s} ${a.ease}: ${a.say.join(' ')}`)
         }
     }
-    expect(marked).toBeGreaterThan(6000)
     expect(apart, examples.join('\n')).toEqual({})
   }, 120_000)
+  it('read enough marks in those births to mean something', () => {
+    expect(births).toBe(300)
+    expect(marked).toBeGreaterThan(6000)
+  })
 })

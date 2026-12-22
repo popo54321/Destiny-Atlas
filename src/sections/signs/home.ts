@@ -19,7 +19,6 @@ const S = {
   supertaste: src('初一早上不能吃「這個」！新春討吉利必守８項禁忌，打破東西教你１招化解', 'TVBS 食尚玩家', 'https://supertaste.tvbs.com.tw/hot/328277'),
   polterabend: src('Polterabend', 'Wikipedia', 'https://en.wikipedia.org/wiki/Polterabend'),
   plates: src('Plate smashing', 'Wikipedia', 'https://en.wikipedia.org/wiki/Plate_smashing'),
-  jewishWedding: src('Jewish wedding', 'Wikipedia', 'https://en.wikipedia.org/wiki/Jewish_wedding'),
   shoesTable: src('Shoes on a table', 'Wikipedia', 'https://en.wikipedia.org/wiki/Shoes_on_a_table'),
   nippon: src('和食文化の基本「箸遣い」：タブーが多いのは「食事＝神事」だから？', 'nippon.com', 'https://www.nippon.com/ja/guide-to-japan/gu020010/', 2026),
   chopsticks: src('Chopsticks', 'Wikipedia', 'https://en.wikipedia.org/wiki/Chopsticks'),
@@ -69,8 +68,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     readings: [
       { tradition: 'western', tone: 'bad', meaning: { en: 'Bad luck. Salt was precious and stood for trust and friendship, so spilling it could mean broken trust; an old German saying goes “whoever spills salt stirs up a feud”.', th: 'โชคร้าย เกลือเคยมีค่ามากและหมายถึงความไว้ใจและมิตรภาพ ทำเกลือหกจึงหมายถึงความไว้ใจที่แตกหัก ชาวเยอรมันมีคำโบราณว่า “ใครทำเกลือหกจะมีเรื่องบาดหมาง”' } },
     ],
-    undo: [{ tradition: 'western', text: { en: 'Throw a pinch of the spilt salt over your left shoulder with your right hand, into the eyes of the Devil, who is said to wait there.', th: 'หยิบเกลือที่หกขึ้นมาหยิบมือหนึ่ง แล้วใช้มือขวาโยนข้ามไหล่ซ้าย ใส่ตาปีศาจที่เชื่อว่ารออยู่ตรงนั้น' } }],
-    known: { en: 'The popular story that it comes from Judas spilling salt in Leonardo’s Last Supper does not fit: the belief is older than the painting.', th: 'ที่เล่ากันว่ามาจากภาพอาหารมื้อสุดท้ายของเลโอนาร์โด ซึ่งยูดาสทำเกลือหก ไม่น่าจริง เพราะความเชื่อนี้เก่ากว่าภาพ' },
+    undo: [{ tradition: 'western', text: { en: 'Throw a pinch of the spilt salt over your left shoulder with your right hand.', th: 'หยิบเกลือที่หกขึ้นมาหยิบมือหนึ่ง แล้วใช้มือขวาโยนข้ามไหล่ซ้าย' } }],
     sources: [S.salt, S.fox, S.arts],
   },
   {
@@ -89,10 +87,9 @@ export const HOME_SIGNS: readonly Sign[] = [
       { tradition: 'chinese', tone: 'mixed', meaning: { en: 'Breaking a bowl or plate, above all at Chinese New Year, is said to break your luck for the year. Saying “broken pieces, peace” (碎碎平安), which sounds like “peace year after year” (岁岁平安), turns it into a good sign.', th: 'ทำถ้วยชามแตก โดยเฉพาะช่วงตรุษจีน ถือว่าโชคทั้งปีแตกไปด้วย แต่ถ้าพูดว่า “碎碎平安” (แตกเป็นชิ้นๆ แต่ปลอดภัย) ซึ่งเสียงพ้องกับ “岁岁平安” (ปลอดภัยทุกปี) ก็กลายเป็นลางดี' } },
       { tradition: 'western', where: { en: 'Germany', th: 'เยอรมนี' }, tone: 'good', meaning: { en: 'On the night before a wedding (Polterabend) guests smash china for the couple’s luck: “shards bring luck”. Glass and mirrors are not broken.', th: 'คืนก่อนแต่งงาน (โพลเทอร์อาเบนด์) แขกจะทุบเครื่องกระเบื้องให้คู่บ่าวสาวโชคดี “เศษแตกนำโชค” แต่ไม่ทุบแก้วหรือกระจก' } },
       { tradition: 'western', where: { en: 'Greece', th: 'กรีซ' }, tone: 'good', meaning: { en: 'Smashing plates was a party custom, at its height in the 1960s and 1970s; today it lives on mostly at weddings, often with plaster plates.', th: 'การทุบจานเป็นธรรมเนียมงานรื่นเริงที่นิยมที่สุดช่วง ค.ศ. 1960 ถึง 1979 ทุกวันนี้เหลือในงานแต่งงานเป็นหลัก และมักใช้จานปูนปลาสเตอร์' } },
-      { tradition: 'western', where: { en: 'Jewish weddings', th: 'งานแต่งงานชาวยิว' }, tone: 'neutral', meaning: { en: 'The groom breaks a glass underfoot. It is not about luck: it recalls the destruction of the Temple in Jerusalem, so that joy is tempered.', th: 'เจ้าบ่าวเหยียบแก้วให้แตก ไม่ได้เกี่ยวกับโชค แต่เพื่อระลึกถึงพระวิหารในเยรูซาเลมที่ถูกทำลาย จะได้ดีใจกันแต่พอดี' } },
     ],
     undo: [{ tradition: 'chinese', text: { en: 'Say “suì suì píng ān” (碎碎平安) straight away. If it happens on New Year’s Day, wrap the pieces in red paper, say something lucky and throw them out after the fifth day of the new year (破五).', th: 'พูด “碎碎平安” ทันที ถ้าแตกวันชิวอิด ให้ห่อเศษด้วยกระดาษแดง พูดคำมงคล แล้วรอทิ้งหลังวันที่ห้าของปีใหม่ (破五)' } }],
-    sources: [S.chinaTimes, S.supertaste, S.polterabend, S.plates, S.jewishWedding],
+    sources: [S.chinaTimes, S.supertaste, S.polterabend, S.plates],
   },
   {
     id: 'shoes-on-table',
@@ -179,7 +176,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     topic: 'home',
     names: { en: 'The number 13, and Friday the 13th', th: 'เลข 13 และวันศุกร์ที่ 13' },
     readings: [
-      { tradition: 'western', where: { en: 'most countries', th: 'ประเทศส่วนใหญ่' }, tone: 'bad', meaning: { en: 'Thirteen is unlucky: many buildings have no 13th floor, and 13 people at a table means one will die within the year. Friday the 13th is an unlucky day.', th: 'เลข 13 เป็นเลขไม่เป็นมงคล หลายตึกไม่มีชั้น 13 และเชื่อว่าถ้านั่งโต๊ะเดียวกัน 13 คน จะมีคนหนึ่งเสียชีวิตภายในปีนั้น วันศุกร์ที่ 13 เป็นวันโชคร้าย' } },
+      { tradition: 'western', where: { en: 'most countries', th: 'ประเทศส่วนใหญ่' }, tone: 'bad', meaning: { en: 'Thirteen is unlucky: many buildings have no 13th floor. Friday the 13th is an unlucky day.', th: 'เลข 13 เป็นเลขไม่เป็นมงคล หลายตึกไม่มีชั้น 13 วันศุกร์ที่ 13 เป็นวันโชคร้าย' } },
       { tradition: 'western', where: { en: 'Spanish- and Greek-speaking countries', th: 'ประเทศที่พูดภาษาสเปนและกรีก' }, tone: 'bad', meaning: { en: 'The unlucky day is Tuesday the 13th instead.', th: 'วันโชคร้ายคือวันอังคารที่ 13 แทน' } },
       { tradition: 'western', where: { en: 'Italy', th: 'อิตาลี' }, tone: 'mixed', meaning: { en: 'Friday the 17th is the unlucky day, and 13 is mostly a lucky number.', th: 'วันศุกร์ที่ 17 คือวันโชคร้าย ส่วนเลข 13 ส่วนใหญ่ถือเป็นเลขดี' } },
     ],

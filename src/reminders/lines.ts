@@ -9,7 +9,8 @@ interface Lines {
   holyDayHead: string
   holyDay: string
   goodDayHead: string
-  goodDay: (on: string, purpose: string, very: boolean) => string
+  /** `art`: the one art it was read by, when several are chosen but not combined. */
+  goodDay: (on: string, purpose: string, very: boolean, art: string | null) => string
   colourHead: string
   /** With a single choice of colour, what it is for goes unsaid. */
   colour: (wear: { colour: string; what: string }[], skip: string[]) => string
@@ -30,7 +31,7 @@ export const REMINDER_LINES: { en: Lines; th: Lines } = {
     holyDayHead: 'Buddhist holy day',
     holyDay: 'Buddhist holy day (wan phra): a good day to visit a temple or give alms.',
     goodDayHead: 'A good day is coming',
-    goodDay: (on, purpose, very) => `${on} is a ${very ? 'very good' : 'good'} day for: ${low(purpose)}.`,
+    goodDay: (on, purpose, very, art) => `${on} is a ${very ? 'very good' : 'good'} day for: ${low(purpose)}.${art ? ` Read by: ${art}.` : ''}`,
     colourHead: 'Colours to wear',
     colour: (wear, skip) => `Wear ${wear.map((x) => wear.length > 1 ? `${x.colour} (${low(x.what)})` : x.colour).join(', or ')}.${skip.length ? ` Skip ${skip.join(' and ')}.` : ''}`,
     last: 'Open Holy Moo to plan the next reminders.',
@@ -44,7 +45,7 @@ export const REMINDER_LINES: { en: Lines; th: Lines } = {
     holyDayHead: 'วันพระ',
     holyDay: 'ตรงกับวันพระ เหมาะกับการเข้าวัดหรือใส่บาตร',
     goodDayHead: 'ใกล้ถึงวันดี',
-    goodDay: (on, purpose, very) => `${on} เป็นวัน${very ? 'ดีมาก' : 'ดี'}สำหรับ${purpose.startsWith('เรื่อง') ? '' : 'เรื่อง'}${purpose}`,
+    goodDay: (on, purpose, very, art) => `${on} เป็นวัน${very ? 'ดีมาก' : 'ดี'}สำหรับ${purpose.startsWith('เรื่อง') ? '' : 'เรื่อง'}${purpose}${art ? ` (ดูแบบ${art})` : ''}`,
     colourHead: 'สีที่ควรใส่',
     colour: (wear, skip) => `ใส่สี${wear.map((x) => wear.length > 1 ? `${x.colour} (${x.what})` : x.colour).join(' หรือสี')}${skip.length ? ` เลี่ยงสี${skip.join('และสี')}` : ''}`,
     last: 'เปิดแอป Holy Moo เพื่อให้แจ้งเตือนต่อ',

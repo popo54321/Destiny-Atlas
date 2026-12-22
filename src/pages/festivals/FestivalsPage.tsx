@@ -10,14 +10,14 @@ import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import type { TabProps } from '../../sections/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { FESTIVALS } from '../../sections/festivals/data.ts'
+import { FESTIVALS, festivalById } from '../../sections/festivals/data.ts'
 import { FESTIVAL_YEARS, festivalDate, festivalDates, type FestivalDate } from '../../sections/festivals/dates.ts'
 import { FIRST_TIME } from '../../sections/festivals/firstTime.ts'
 import { CULTURES, KINDS, type Culture, type Festival, type GoodDaysLink, type Kind } from '../../sections/festivals/types.ts'
 import { kindOf } from '../../sections/festivals/upcoming.ts'
 import { downloadIcs, toIcs } from '../gooddays/ics.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
-import { addDays } from '../../core/time/date.ts'
+import { addDays, todayYmd } from '../../core/time/index.ts'
 import { Lines, Part, Pills, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { festivalEvents } from './calendarFile.ts'
@@ -27,12 +27,6 @@ import { FESTIVAL_WORDS } from './words.ts'
 import './festivals.css'
 
 const CULTURE_ICON: Record<Culture, string> = { thai: '🪷', chinese: '🏮', indian: '🪔', japanese: '⛩️', korean: '🥮', western: '🕯️' }
-
-/** Today in Thai time, where the app's users mostly are. */
-function todayYmd() {
-  const d = new Date(Date.now() + 7 * 3_600_000)
-  return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() }
-}
 
 function GoodDaysLinks({ f, year, go }: { f: Festival; year: number; go: (tab: string) => void }) {
   const [lang] = useLang()
@@ -199,7 +193,7 @@ export default function FestivalsPage({ go }: TabProps) {
     setOpen(id)
     window.scrollTo({ top: 0 })
   }
-  const festival = open ? FESTIVALS.find((f) => f.id === open) : undefined
+  const festival = open ? festivalById(open) : undefined
   if (festival)
     return (
       <div className="shelf-page festivals-page">

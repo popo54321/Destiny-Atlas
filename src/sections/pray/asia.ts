@@ -256,25 +256,6 @@ export const ASIA_PLACES: Place[] = [
     visitNote: b('About two hours from the south coast. Visitors pay an entrance fee. Ceremonies can close parts of it.', 'ห่างจากชายฝั่งทางใต้ราวสองชั่วโมง เสียค่าเข้า บางวันมีพิธีและปิดบางส่วน'),
     sources: [SRC.ktcAsia, SRC.poKtcMustvisi, SRC.poPassionasiTop10mos],
   },
-  // Philippines
-  {
-    id: 'quiapo-church',
-    names: { en: 'Quiapo Church (Black Nazarene)', th: 'โบสถ์กียาโป (พระเยซูดำ)', local: [{ lang: b('Filipino', 'ฟิลิปิโน'), text: 'Simbahan ng Quiapo' }] },
-    kind: 'church',
-    country: 'philippines',
-    region: b('Quiapo, Manila', 'เขตกียาโป มะนิลา'),
-    deity: b('The Black Nazarene, a dark wooden statue of Jesus carrying the cross, brought to Manila by Spanish galleon in the 1600s', 'พระเยซูดำ (แบล็กนาซารีน) รูปไม้สีเข้มของพระเยซูแบกไม้กางเขน มากับเรือสเปนในคริสต์ศตวรรษที่ 17'),
-    askFor: ['health', 'protection', 'luck'],
-    why: b(
-      'Many Filipinos believe the statue works miracles. Thousands come every Friday to pray for their needs, and millions join the procession on 9 January.',
-      'ชาวฟิลิปปินส์จำนวนมากเชื่อว่ารูปพระเยซูดำศักดิ์สิทธิ์ ทุกวันศุกร์คนหลายพันมาสวดขอพร และวันที่ 9 มกราคม มีคนร่วมขบวนแห่หลายล้านคน',
-    ),
-    howToPray: [b('Join the Friday service (novena) if you can.', 'ถ้าได้ ให้ร่วมพิธีมิสซาและนพวารวันศุกร์ (โนวีนา)'), b('Climb the stairs behind the altar to touch or wipe the statue’s foot with a handkerchief, as devotees do.', 'ขึ้นบันไดหลังแท่นบูชา ไปแตะหรือเช็ดพระบาทด้วยผ้าเช็ดหน้า อย่างที่ผู้ศรัทธาทำ'), b('Pray quietly for what you need.', 'สวดขอพรเงียบๆ')],
-    offerings: [b('Candles, sold around the church, and a donation.', 'เทียน มีขายรอบโบสถ์ และทำบุญ')],
-    etiquette: [b('Dress modestly: no sleeveless tops or short shorts.', 'แต่งกายสุภาพ ไม่ใส่เสื้อแขนกุดหรือกางเกงขาสั้นมาก'), b('Stay quiet during Mass and mind your bag in the crowd.', 'ระหว่างมิสซาให้เงียบ และระวังกระเป๋าในที่คนเยอะ')],
-    visitNote: b('Fridays and 9 January are very crowded.', 'วันศุกร์และวันที่ 9 มกราคม คนแน่นมาก'),
-    sources: [SRC.quiapo],
-  },
   // China
   {
     id: 'yonghe-lama-temple',

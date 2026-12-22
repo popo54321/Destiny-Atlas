@@ -5,13 +5,13 @@
 // says what the part belongs to. The Export tab still makes the full file.
 import { useId, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { useWords, copyText, download } from '../../core/text/index.ts'
+import { useWords } from '../../core/text/index.ts'
 import { useLang } from '../../i18n/lang.ts'
-import { isoOf } from '../../core/time/index.ts'
+import { todayIso } from '../../core/time/index.ts'
 import { usePeople, activePerson, type Person } from '../../people/people.ts'
-import { isNative, shareText } from '../../install/native.ts'
 import { Sheet } from '../sheet/Sheet.tsx'
 import { askText, birthLine } from './askText.ts'
+import { SendText } from './SendText.tsx'
 import { sectionText } from './sectionText.ts'
 import { ASK_AI_WORDS } from './words.ts'
 import './askai.css'
@@ -23,57 +23,25 @@ interface Props {
   people?: readonly Person[]
 }
 
-const todayIso = () => {
-  const d = new Date()
-  return isoOf({ year: d.getFullYear(), month: d.getMonth() + 1, day: d.getDate() })
-}
-const canShare = () => isNative() || typeof navigator.share === 'function'
-
 function Panel({ title, body, within, people }: { title: string; body: string; within: readonly string[]; people: readonly string[] }) {
   const w = useWords(ASK_AI_WORDS)
   const [lang] = useLang()
   const id = useId()
   const [withPeople, setWithPeople] = useState(true)
   const [question, setQuestion] = useState('')
-  const [said, setSaid] = useState<'copied' | 'failed' | null>(null)
   const text = askText({ title, body, within, people: withPeople ? people : [], question, lang, today: todayIso() })
-  const copy = () =>
-    copyText(text).then(
-      () => setSaid('copied'),
-      () => setSaid('failed'),
-    )
-  const share = async () => {
-    if (isNative()) return shareText(text)
-    // Closing the share sheet is no fault; anything else, and copying still works.
-    await navigator.share({ text }).catch((e: Error) => (e.name === 'AbortError' ? undefined : copy()))
-  }
   return (
     <div className="ask-ai-panel">
       <p className="small">{w.intro(title)}</p>
       <label htmlFor={id}>{w.question}</label>
-      <textarea id={id} rows={2} value={question} placeholder={w.usualQuestion} onChange={(e) => (setQuestion(e.target.value), setSaid(null))} />
+      <textarea id={id} rows={2} value={question} placeholder={w.usualQuestion} onChange={(e) => setQuestion(e.target.value)} />
       {people.length > 0 && (
         <label className="ask-ai-who">
-          <input type="checkbox" checked={withPeople} onChange={() => (setWithPeople(!withPeople), setSaid(null))} /> {w.addPeople(people.length > 1)}
+          <input type="checkbox" checked={withPeople} onChange={() => setWithPeople(!withPeople)} /> {w.addPeople(people.length > 1)}
         </label>
       )}
       <p className="small muted">{w.addPeopleNote}</p>
-      <div className="ask-ai-buttons">
-        <button type="button" className="btn" onClick={() => void copy()}>
-          {w.copy}
-        </button>
-        {canShare() && (
-          <button type="button" className="btn secondary" onClick={() => void share()}>
-            {w.share}
-          </button>
-        )}
-        <button type="button" className="btn secondary" onClick={() => download(`holy-moo-${todayIso()}.txt`, text, 'text/plain;charset=utf-8')}>
-          {w.save}
-        </button>
-      </div>
-      <p className="ask-ai-said" role="status">
-        {said === 'copied' ? w.copied : said === 'failed' ? w.copyFailed : ''}
-      </p>
+      <SendText text={text} />
       <details>
         <summary>{w.see}</summary>
         <pre className="ask-ai-text">{text}</pre>

@@ -30,14 +30,18 @@ export interface SmallWords {
   maya: {
     title: string
     note: string
-    head: (number: number, name: string) => string
-    means: (sign: string) => string
+    /** What the day's name means comes first; the number and name follow in small type. */
+    head: (sign: string) => string
+    name: (number: number, name: string) => string
     names: (kiche: string, yucatec: string) => string
     day: string
     born: string
     next: (date: string) => string
+    /** Today is the person's own Maya day. */
+    todayIsYours: (today: string, next: string) => string
     today: (number: number, name: string) => string
     newRound: (date: string) => string
+    newRoundToday: (next: string) => string
     respectTitle: string
     respect: readonly string[]
     count: string

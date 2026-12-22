@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
+import { hhmm } from '../../core/time/index.ts'
 import { BRANCH_INFO, STEM_INFO, type Element } from '../../core/ganzhi/index.ts'
 import CopyText from '../../systems/CopyText.tsx'
 import { BRANCH_KO, ELEMENT_HANJA, ELEMENT_KO, STAGE_KO, STEM_KO, TEN_GOD_KO, elKo, gzKo } from './korean.ts'
@@ -43,8 +44,8 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
   const ui = pick(W, lang)
   const cols = [...c.pillars].reverse() // Korean charts read 시 일 월 년 from left to right
   const y = c.yongsin
-  const i = c.base.input
-  const corr = c.base.solarCorrectionMinutes
+  const k = c.time
+  const counted = k && hhmm(k.time.hour * 60 + k.time.minute)
   const v = SAJU_VIEW[lang]
   const pl = PLAIN_LUCK[lang]
   const pc = PLAIN_CHART[lang]
@@ -292,13 +293,13 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
         <p className="small muted">
           {lang === 'th' ? (
             <>
-              <b>เวลา:</b> หมอดูเกาหลีดูยามเกิดตามเวลาสุริยะจริง (진태양시) นาฬิกาเกาหลีตั้งตามเส้นแวง 135°E แต่โซลอยู่ราว 127°E ดวงอาทิตย์ที่โซลจึงช้ากว่านาฬิกาประมาณ 32 นาที แอป 만세력 ของเกาหลีจึงให้แต่ละยามเริ่มช้าลงราว 30 นาที (23:30 น. 01:30 น. ไปเรื่อยๆ) แอปนี้แก้ให้แบบเดียวกันกับทุกสถานที่เกิด{' '}
-              {i.useTrueSolarTime && i.time && i.longitude !== undefined ? <>ดวงนี้ดวงอาทิตย์{corr < 0 ? 'ช้ากว่า' : 'เร็วกว่า'}นาฬิกา {Math.abs(corr)} นาที</> : <>ดวงนี้ใช้เวลาตามนาฬิกา เพราะยังไม่รู้เวลาเกิดหรือตำแหน่งของที่เกิด</>}
+              <b>เวลา:</b> นาฬิกาเกาหลีตั้งตามเส้นแวง 135°E แต่โซลอยู่ราว 127°E ดวงอาทิตย์ที่โซลจึงช้ากว่านาฬิกาประมาณครึ่งชั่วโมง หมอดูและแอป 만세력 ของเกาหลีจึงหักออก 30 นาที แต่ละยามเลยเริ่มที่ 23:30 น. 01:30 น. ไปเรื่อยๆ แอปนี้นับแบบเดียวกัน ถ้าเกิดนอกเกาหลีจะปรับตามลองจิจูดของที่เกิด{' '}
+              {k ? <>ดวงนี้นับเวลาเกิดเป็น {counted} น.{k.minutes ? ` (ห่างจากนาฬิกา ${k.minutes > 0 ? '+' : ''}${k.minutes} นาที)` : ''}</> : <>ดวงนี้ยังไม่รู้เวลาเกิด</>}
             </>
           ) : (
             <>
-              <b>Time:</b> Korean practice reads the hour by true solar time (진태양시). Korea's clocks follow 135°E, but Seoul lies near 127°E, so the sun in Seoul runs about 32 minutes behind the clock. For this reason Korean 만세력 apps move the hour boundaries about 30 minutes later (23:30, 01:30 and so on). This app makes the same correction for any birth place.{' '}
-              {i.useTrueSolarTime && i.time && i.longitude !== undefined ? <>For this chart the sun is {Math.abs(corr)} minutes {corr < 0 ? 'behind' : 'ahead of'} the clock.</> : <>For this chart clock time is used, because the birth time or how far east or west the birth place lies is not known.</>}
+              <b>Time:</b> Korea's clocks follow 135°E, but Seoul lies near 127°E, so the sun in Seoul runs about half an hour behind the clock. Korean readers and 만세력 apps take off 30 minutes, so the hours change at 23:30, 01:30 and so on. This app does the same, and for a birth outside Korea it goes by the longitude of the birth place.{' '}
+              {k ? <>This chart counts the birth time as {counted}{k.minutes ? ` (${k.minutes > 0 ? '+' : ''}${k.minutes} min from the clock)` : ''}.</> : <>The birth time of this chart is not known.</>}
             </>
           )}
         </p>

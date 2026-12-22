@@ -21,6 +21,7 @@ import ArtsFieldset from './ArtsFieldset.tsx'
 import TimeFrameFieldset from './TimeFrameFieldset.tsx'
 import IncludeFieldset from './IncludeFieldset.tsx'
 import ExportResult from './ExportResult.tsx'
+import OneQuestion from './OneQuestion.tsx'
 import '../../systems/themes.css'
 import './export.css'
 import { EXPORT_PAGE_WORDS as W } from './words.ts'
@@ -153,6 +154,7 @@ export default function ExportPage() {
 
   return (
     <div className="export-page">
+      <OneQuestion who={who} />
       <div className="card">
         <h2>{w.exportForClaude}</h2>
         <p className="small muted">

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { computeChart } from '../../chart/engine/chart.ts'
-import { BANGKOK, amantaMonth, chandraBala, panchangMonth, taraOf } from './panchang.ts'
+import { BANGKOK, amantaMonth, bestMidday, chandraBala, panchangMonth, personalDay, personalMark, personalParts, purnimantaMonth, taraOf, type Place } from './panchang.ts'
 import { vedicExtras, vedicFromChart, vedicReading, vedicText } from './reading.ts'
 import {
   ayanamsa,
@@ -230,6 +230,76 @@ describe('part of a panchang month', () => {
       const all = panchangMonth(y, m, BANGKOK)
       const parts = Array.from({ length: 8 }, (_, i) => panchangMonth(y, m, BANGKOK, 1 + i * 4, 4 + i * 4)).flat()
       expect(parts).toEqual(all)
+    }
+  })
+})
+
+// docs/world-2026/core/vedic.md, section 2, errors 3, 4 and 5 (ROADMAP J72).
+describe('the day in the Indian calendar', () => {
+  const bkk = (ms: number) => fmtTime(ms, 'Asia/Bangkok')
+  const DELHI: Place = { name: 'New Delhi', latitude: 28.6139, longitude: 77.209, timeZone: 'Asia/Kolkata' }
+
+  it('never gives a best time inside the time to avoid', () => {
+    for (const place of [BANGKOK, DELHI]) {
+      let clash = 0
+      for (let m = 1; m <= 12; m++) {
+        for (const d of panchangMonth(2027, m, place)) {
+          const [a, b] = d.rahuKalam
+          if (d.abhijit[1] > a && d.abhijit[0] < b) clash++
+          const best = bestMidday(d)
+          expect(best === null, d.iso).toBe(d.weekday === 3)
+          if (best) {
+            expect(best[1] <= a || best[0] >= b, d.iso).toBe(true)
+            expect(best[1] - best[0], d.iso).toBeGreaterThan(20 * 60000)
+            if (d.weekday !== 5) expect(best).toEqual(d.abhijit)
+          }
+        }
+      }
+      expect(clash).toBe(105) // every Wednesday and Friday of 2027
+    }
+  })
+
+  it('keeps one month name through a leap month in both counts, as Prokerala does for June 2026', () => {
+    const june = panchangMonth(2026, 6, BANGKOK)
+    for (const d of june.slice(0, 15)) {
+      expect(d.amanta, d.iso).toEqual({ month: 2, adhika: true }) // leap Jyeshtha
+      expect(purnimantaMonth(d), d.iso).toBe(2)
+    }
+    // The usual Jyeshtha follows; its waning half is Ashadha in the North.
+    const after = panchangMonth(2026, 7, BANGKOK)[4]
+    expect([after.amanta.month, after.amanta.adhika, purnimantaMonth(after)]).toEqual([2, false, 3])
+    // The waning half before the leap month is already Jyeshtha in the North.
+    const before = panchangMonth(2026, 5, BANGKOK)[9]
+    expect([before.amanta.month, before.amanta.adhika, purnimantaMonth(before)]).toEqual([1, false, 2])
+  })
+
+  it('follows the Moon through the day for a person', () => {
+    // 15 April 1994, 09:31, Bangkok: Moon in Rohini, Taurus.
+    const d = panchangMonth(2027, 2, BANGKOK)[1]
+    expect(personalDay(3, 1, d).feel).toBe('good') // at sunrise
+    const parts = personalParts(3, 1, d)
+    const eighth = parts.find((p) => p.cb.house === 8)!
+    expect(bkk(eighth.from)).toBe('10:52')
+    expect(parts.filter((p) => p.from < eighth.from).every((p) => p.cb.house === 7)).toBe(true)
+    expect(personalMark(parts, d)).toEqual({ feel: 'bad', eighth: true })
+  })
+
+  it('covers sunrise to sunrise without a gap, for every birth star', () => {
+    for (const d of panchangMonth(2027, 2, BANGKOK)) {
+      for (let nak = 0; nak < 27; nak++) {
+        const sign = Math.floor((nak * 4) / 9)
+        const parts = personalParts(nak, sign, d)
+        const first = personalDay(nak, sign, d)
+        expect([parts[0].from, parts[parts.length - 1].to]).toEqual([d.sunrise, d.nextSunrise])
+        expect([parts[0].tara, parts[0].cb, parts[0].feel]).toEqual([first.tara, first.cb, first.feel])
+        parts.slice(1).forEach((p, i) => {
+          expect(p.from).toBe(parts[i].to)
+          expect(p.to - p.from).toBeGreaterThanOrEqual(60000)
+        })
+        const mark = personalMark(parts, d)
+        if (mark.eighth) expect(mark.feel).not.toBe('good')
+        if (parts.length === 1) expect(mark.feel).toBe(first.feel)
+      }
     }
   })
 })

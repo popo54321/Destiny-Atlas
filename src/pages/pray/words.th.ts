@@ -62,7 +62,6 @@ export const TH: PrayWords = {
     'spirit-shrine': 'ศาลสิ่งศักดิ์สิทธิ์และเจ้าที่',
     'city-pillar': 'ศาลหลักเมือง',
     'royal-shrine': 'พระบรมราชานุสาวรีย์และอนุสาวรีย์บุคคลสำคัญ',
-    church: 'โบสถ์คาทอลิก',
     'sikh-temple': 'วัดซิกข์ (คุรุทวารา)',
   },
   whoIsThere: 'ไหว้ใคร',

@@ -104,7 +104,7 @@ export const THAI_FESTIVALS: Festival[] = [
   },
   {
     id: 'sart-thai',
-    names: { en: 'Thai All Souls’ Day (Sart Thai)', th: 'วันสารทไทย' },
+    names: { en: 'Sart Thai, merit for family who have died', th: 'วันสารทไทย' },
     culture: 'thai',
     when: b('The last day of the tenth Thai lunar month (the 15th night of the waning moon), in September or October.', 'แรม 15 ค่ำ เดือน 10 ตรงกับกันยายนหรือตุลาคม'),
     whatFor: b(

@@ -12,6 +12,141 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Birth times: the Korean way, and old Thai certificates',
+      notes: [
+        'Korean Saju now counts the birth hour as Korean readers do: half an hour comes off the clock for a birth in Korea. Elsewhere it goes by how far east or west you were born. If you were born near the end of a two-hour slot or around midnight, your Korean reading may change.',
+        'Thai astrology: if you were born before 06:00, your lunar day now belongs to the day before, like your birth weekday. For a few people the year animal changes too.',
+        'Born between January and March before 1941, with a Thai year from an old birth certificate? Birth details now asks about it, because the Thai year used to begin in April. Your saved dates stay as they are until you answer.',
+        'If you typed a time zone by hand without a map position, summer time is now taken off for the Chinese and Korean arts.',
+      ],
+    },
+    th: {
+      title: 'เวลาเกิดแบบเกาหลี และปีเกิดจากสูติบัตรเก่า',
+      notes: [
+        'ดวงซาจูเกาหลีนับยามเกิดแบบหมอดูเกาหลีแล้ว ถ้าเกิดในเกาหลีจะหักออกครึ่งชั่วโมง ถ้าเกิดที่อื่นจะปรับตามว่าที่เกิดอยู่ไปทางตะวันออกหรือตะวันตกแค่ไหน คนที่เกิดใกล้เวลาเปลี่ยนยามหรือช่วงเที่ยงคืน ดวงเกาหลีอาจเปลี่ยน',
+        'ดวงไทย ถ้าเกิดก่อน 06:00 น. ข้างขึ้นข้างแรมจะนับเป็นของวันก่อนหน้า เหมือนวันเกิด บางคนปีนักษัตรจะเปลี่ยนด้วย',
+        'ใครเกิดเดือนมกราคมถึงมีนาคมก่อน พ.ศ. 2484 หน้าข้อมูลวันเกิดจะถามว่าปีเกิดมาจากสูติบัตรใบเดิมหรือเปล่า เพราะเมื่อก่อนไทยขึ้นปีใหม่เดือนเมษายน วันเกิดที่บันทึกไว้จะไม่เปลี่ยนจนกว่าจะตอบ',
+        'ถ้าใส่เขตเวลาเองโดยไม่ได้ใส่ตำแหน่งที่เกิด ดวงจีนและดวงเกาหลีจะหักเวลาที่ปรับนาฬิกาช่วงหน้าร้อนออกให้แล้ว',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Nine Star Ki: birth-day star and good directions corrected',
+      notes: [
+        'Your good directions may have changed. Some that the app used to call good are now marked “not so good”, because some Japanese teachers avoid them.',
+        'The birth-day star is corrected for about 1 person in 35, born in certain months such as late December 2008 to mid-January 2009.',
+        'On Good days, the days for a trip or a move may change too. Feng shui stays the same.',
+      ],
+    },
+    th: {
+      title: 'แก้ดาววันเกิดและทิศที่ดีในเก้าดาว',
+      notes: [
+        'ทิศที่ดีของคุณอาจเปลี่ยน บางทิศที่แอปเคยบอกว่าดี ตอนนี้ขึ้นว่า “ไม่ค่อยดี” เพราะครูญี่ปุ่นบางคนเลี่ยงทิศนั้น',
+        'แก้ดาววันเกิดให้ถูกแล้ว มีผลกับคนราว 1 ใน 35 ที่เกิดในบางช่วง เช่น ปลายเดือนธันวาคม พ.ศ. 2551 ถึงกลางเดือนมกราคม พ.ศ. 2552',
+        'วันเดินทางและวันย้ายบ้านในหน้าหาฤกษ์อาจเปลี่ยนด้วย ส่วนฮวงจุ้ยเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Indian calendar: better times for the day',
+      notes: [
+        'On Wednesdays and Fridays, the best time to start something no longer overlaps the time to avoid. Wednesdays have no lucky midday stretch, and on Fridays it is shorter.',
+        'The line for you now says when the day changes, for example good until 10:52, then a time to keep things calm. Some days are marked differently from before.',
+        'In a leap month, the month name under Details is now right for the North Indian count too.',
+      ],
+    },
+    th: {
+      title: 'ปฏิทินอินเดียบอกช่วงเวลาได้ตรงขึ้น',
+      notes: [
+        'วันพุธและวันศุกร์ ช่วงที่เริ่มเรื่องใหม่ได้ดีไม่ซ้อนกับช่วงที่ควรเลี่ยงแล้ว วันพุธไม่มีฤกษ์ดีช่วงเที่ยง ส่วนวันศุกร์ช่วงนี้จะสั้นลง',
+        'คำทำนายของคุณบอกแล้วว่าดวงเปลี่ยนตอนกี่โมง เช่น ดีถึง 10:52 น. หลังจากนั้นให้ใจเย็นๆ สีของบางวันจึงไม่เหมือนเดิม',
+        'เดือนอธิกมาสแบบอินเดีย (เดือนที่เพิ่มมา) แสดงชื่อเดือนแบบอินเดียเหนือในรายละเอียดถูกต้องแล้ว',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Older festivals, and a clearer line on what the app covers',
+      notes: [
+        'Western festivals now tell the older days: Samhain at the time of Halloween, Yule in midwinter, Beltane on 1 May, Imbolc on 1 February, and two from ancient Rome.',
+        'The app no longer covers Christian, Jewish or Muslim customs, so a few festivals, charms, dream readings and signs, and one place to pray, are gone.',
+        'Nothing you saved has changed.',
+      ],
+    },
+    th: {
+      title: 'เทศกาลตะวันตกเล่าถึงวันเก่าแก่กว่าเดิม',
+      notes: [
+        'เพิ่มซาวินซึ่งอยู่คืนเดียวกับฮาโลวีน ยูลช่วงกลางหน้าหนาว เบลเทนวันที่ 1 พฤษภาคม อิมบอล์กวันที่ 1 กุมภาพันธ์ และอีกสองเทศกาลของโรมันโบราณ',
+        'แอปไม่ได้รวมธรรมเนียมของศาสนาคริสต์ ยิว และอิสลามแล้ว เทศกาล เครื่องราง คำทำนายฝัน และลางบางข้อ กับที่ขอพรหนึ่งแห่ง จึงหายไป',
+        'ข้อมูลที่บันทึกไว้ยังอยู่ครบ',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: '“Today” is now the same day on every page',
+      notes: [
+        'Every page now goes by the date on your phone. If you live outside Thailand, some pages used to show tomorrow or yesterday. In Thailand you will see no change, unless you set Today to use the hours of a birth place abroad.',
+        'Reminders about good days no longer mix the arts when you haven’t turned on “Combine the arts into one answer”. They go by the one art you picked on “Find a good day for…” and say which one it is, so you may be reminded of different days than before.',
+        'The Maya day card tells you when today is your own day. A few lines on it were rewritten.',
+      ],
+    },
+    th: {
+      title: 'ทุกหน้านับ “วันนี้” ตรงกันแล้ว',
+      notes: [
+        'ทุกหน้าใช้วันที่ตามมือถือของคุณ เมื่อก่อนคนที่อยู่ต่างประเทศอาจเห็นบางหน้าเป็นวันพรุ่งนี้หรือเมื่อวาน ถ้าอยู่ในไทยทุกอย่างเหมือนเดิม ยกเว้นคนที่ตั้งหน้าวันนี้ให้ใช้เวลาของที่เกิดในต่างประเทศ',
+        'ถ้าไม่ได้เปิด “รวมทุกศาสตร์เป็นคำตอบเดียว” การเตือนวันดีจะไม่เอาหลายศาสตร์มารวมกันแล้ว แต่ดูจากศาสตร์เดียวที่เลือกไว้ในหน้าหาฤกษ์ และบอกด้วยว่าเป็นศาสตร์ไหน วันที่เตือนจึงอาจไม่เหมือนเดิม',
+        'การ์ดวันเกิดตามปฏิทินชาวมายาบอกแล้วว่าวันนี้ตรงกับวันของคุณไหม และแก้คำอธิบายบางบรรทัด',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Your luck today from just your birth date',
+      notes: [
+        'New here? Put your birth date on the home page and today’s reading appears. The time and place can wait, and the app says when an answer rests on the date alone.',
+        'If you only want today’s Thai colours, pick the weekday you were born on.',
+        'The home page now shows the season when it comes round: New Year, the clash year with Chinese New Year, and Songkran.',
+        'On Birth details, the buttons for saving files and locking are now at the bottom. People you have saved stay as they are.',
+      ],
+    },
+    th: {
+      title: 'ใส่แค่วันเกิดก็ดูดวงวันนี้ได้แล้ว',
+      notes: [
+        'เพิ่งเริ่มใช้ ใส่วันเดือนปีเกิดที่หน้าแรกแล้วดูดวงวันนี้ได้เลย เวลาและที่เกิดค่อยใส่ทีหลัง ถ้าดูจากวันเกิดอย่างเดียว แอปจะบอกไว้ให้',
+        'อยากดูแค่สีมงคลวันนี้ กดเลือกวันที่เกิด เช่น วันศุกร์ ได้เลย',
+        'หน้าแรกมีการ์ดตามเทศกาล ทั้งปีใหม่ ปีชงกับตรุษจีน และสงกรานต์',
+        'หน้าข้อมูลวันเกิดย้ายปุ่มบันทึกไฟล์และปุ่มล็อกไปไว้ด้านล่าง ส่วนรายชื่อที่บันทึกไว้ยังอยู่เหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Ask AI one question',
+      notes: [
+        'On the Export page, pick a subject (love, work, money, health or family) and a time (today, this month or the next 12 months). You get a short text to paste into Claude, ChatGPT or Gemini.',
+        'You see the whole text before you copy it. Your name is left out unless you tick it, and you can leave out the birth details too.',
+      ],
+    },
+    th: {
+      title: 'ถาม AI ทีละเรื่องได้แล้ว',
+      notes: [
+        'ในหน้าเอาดวงไปถาม AI เลือกเรื่องที่อยากรู้ (ความรัก การงาน การเงิน สุขภาพ หรือครอบครัว) กับช่วงเวลา (วันนี้ เดือนนี้ หรือ 12 เดือนข้างหน้า) แอปจะเขียนข้อความสั้นๆ ให้เอาไปวางใน Claude, ChatGPT หรือ Gemini',
+        'เห็นข้อความทั้งหมดก่อนคัดลอก ชื่อจะไม่อยู่ในข้อความถ้าไม่ได้ติ๊กไว้ และเลือกไม่ใส่วันเกิดก็ได้',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Your birth time now adjusts itself to each art',
       notes: [
         'There is nothing to set any more. From your birth place and time, the app works out the time each art needs: Chinese and Korean astrology go by the sun where you were born, for example.',

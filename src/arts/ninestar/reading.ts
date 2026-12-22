@@ -22,11 +22,15 @@ const list = EN.list
 export const starName = (s: Star, w: NineStarWords = EN) => `${STARS[s].ja} (${w.starEn[s]})`
 
 function dirSummary(dirs: DirectionInfo[], w: NineStarWords = EN): PeriodDirs {
+  const withTerms = (d: DirectionInfo) => `${w.palace[d.palace]} (${d.reasons.map((r) => r.split(' ')[0]).join(', ')})`
   const best = dirs.filter((d) => d.status === 'best').map((d) => w.palace[d.palace])
   const good = dirs.filter((d) => d.status === 'good').map((d) => w.palace[d.palace])
-  const bad = dirs.filter((d) => d.status === 'bad').map((d) => `${w.palace[d.palace]} (${d.reasons.map((r) => r.split(' ')[0]).join(', ')})`)
+  const bad = dirs.filter((d) => d.status === 'bad').map(withTerms)
   const badNames = dirs.filter((d) => d.status === 'bad').map((d) => w.palace[d.palace])
-  return { best, good, bad, badNames }
+  const mildDirs = dirs.filter((d) => d.status === 'mild')
+  const mild = mildDirs.map(withTerms)
+  const mildNames = mildDirs.map((d) => w.palace[d.palace])
+  return { best, good, bad, badNames, mild, mildNames }
 }
 
 export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang: Lang = 'en'): Reading {
@@ -169,6 +173,9 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
   return { system: 'ninestar', headline, plainHeadline, sections }
 }
 
+/** The lighter bad marks, for the copied text. */
+const doubtful = (d: PeriodDirs) => (d.mild.length ? `; not so good, teachers differ: ${list(d.mild)}` : '')
+
 export function nineStarText(c: NineStarChart, name?: string, today: Date = new Date()): string {
   const now = boardsAt(today.getTime())
   const lines = [`Nine Star Ki (九星気学) profile${name ? ` for ${name}` : ''}`]
@@ -180,14 +187,14 @@ export function nineStarText(c: NineStarChart, name?: string, today: Date = new 
   for (const y of [now.year, now.year + 1]) {
     const p = yearPeriod(c, y)
     const d = dirSummary(p.dirs)
-    lines.push(`Year from 4 Feb ${y}: centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; good ${list(d.good) || 'none'}; avoid ${list(d.bad)}`)
+    lines.push(`Year from 4 Feb ${y}: centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; good ${list(d.good) || 'none'}; avoid ${list(d.bad)}${doubtful(d)}`)
   }
   for (let i = 0; i < 6; i++) {
     const m = ((now.month - 1 + i) % 12) + 1
     const y = now.year + Math.floor((now.month - 1 + i) / 12)
     const p = monthPeriod(c, y, m)
     const d = dirSummary(p.dirs)
-    lines.push(`Month ${p.branch} (from ${SOLAR_MONTH_START[m - 1]}): centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; avoid ${list(d.bad)}`)
+    lines.push(`Month ${p.branch} (from ${SOLAR_MONTH_START[m - 1]}): centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; avoid ${list(d.bad)}${doubtful(d)}`)
   }
   return lines.join('\n')
 }

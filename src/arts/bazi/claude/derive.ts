@@ -5,7 +5,7 @@ import { LunarUtil, Solar } from 'lunar-typescript'
 import { analyseChart } from '../analysis.ts'
 import { palaces } from '../palaces.ts'
 import { assessPillar } from '../flow.ts'
-import { dateAtOffset } from '../../../core/time/index.ts'
+import { dateAtOffset, todayIso } from '../../../core/time/index.ts'
 
 // Tables are shared with the chart generator so both use the same hidden stems.
 const STEMS = STEM_INFO
@@ -116,8 +116,8 @@ function currentLuckPillar(luck: LuckPillarInput[] | undefined, asOf: Date): Luc
   if (!luck?.length) return null
   const sorted = [...luck].sort((a, b) => a.startYear - b.startYear)
   const byDate = sorted.every((l) => l.startDate)
-  const today = asOf.toISOString().slice(0, 10)
-  const year = asOf.getUTCFullYear()
+  const today = todayIso(asOf)
+  const year = asOf.getFullYear()
   let current: LuckPillarInput | null = null
   for (const l of sorted) if (byDate ? l.startDate! <= today : l.startYear <= year) current = l
   return current

@@ -5,12 +5,15 @@ import { isUnfilled, personLabel } from '../../people/people.ts'
 import { ASK_AI_WORDS } from './words.ts'
 import { pick } from '../../i18n/lang.ts'
 
-/** Birth details in one line. The date stays as saved (YYYY-MM-DD, AD), whatever count of years the app shows. */
-export function birthLine(p: Person, index: number, lang: Lang): string | null {
+/** Birth details in one line. The date stays as saved (YYYY-MM-DD, AD), whatever count of years the app shows. `called` stands in for the name. */
+export function birthLine(p: Person, index: number, lang: Lang, called?: string): string | null {
   if (isUnfilled(p)) return null
   const w = pick(ASK_AI_WORDS, lang)
   const f = p.form
-  return w.born(personLabel(p, index, lang), f.date, f.timeUnknown || !f.time ? w.timeUnknown : f.time, f.place?.name ?? '', f.gender)
+  const name = called ?? personLabel(p, index, lang)
+  // Only a date was given: the place and sex in the form are nobody's (ROADMAP J76).
+  if (p.dateOnly) return w.bornDateOnly(name, f.date)
+  return w.born(name, f.date, f.timeUnknown || !f.time ? w.timeUnknown : f.time, f.place?.name ?? '', f.gender)
 }
 
 export interface AskParts {

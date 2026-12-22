@@ -2,7 +2,7 @@ import * as S from 'suriyayatra'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { angles, norm, pointLon } from '../../astro/ephemeris.ts'
 import { SIGN_TH } from '../../core/text/index.ts'
-import { addDays, dateAtOffset, pad2, type YMD } from '../../core/time/index.ts'
+import { addDays, dateAtOffset, pad2, todayYmd, type YMD } from '../../core/time/index.ts'
 
 export type Body = S.Body
 export type DayPlanet = S.DayPlanet
@@ -74,6 +74,7 @@ export interface ThaiChart {
   tanusesh?: DayPlanet
   weekday: S.BirthWeekday
   taksa: Record<S.TaksaPlace, DayPlanet>
+  /** The lunar day, animal and จ.ศ. of the Thai birth day, which is the day before for a birth before 06:00. */
   lunar: ReturnType<typeof S.toThaiLunar>
   animal: string
   animalEn: string
@@ -239,9 +240,11 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
     }))
   }
 
-  const todayYmd = thaiDateOf(today.getTime())
-  const todayD: YMD = { year: todayYmd.year, month: todayYmd.month, day: todayYmd.day }
-  const lunar = S.toThaiLunar(local)
+  const todayD = todayYmd(today)
+  // Before 06:00 the lunar day, the year animal and จ.ศ. belong to the day before too, like the weekday.
+  const thaiDay = weekday.previousDay ? addDays(local, -1) : local
+  const lunar = S.toThaiLunar(thaiDay)
+  const yearAnimal = S.yearAnimal(thaiDay)
   const age = S.runningAge(local, todayD)
   const birthPlanet = weekday.planet
   const round = S.mahaTaksaRound(birthPlanet)
@@ -279,8 +282,8 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
     weekday,
     taksa: S.taksa(birthPlanet),
     lunar,
-    animal: S.yearAnimal(local).th,
-    animalEn: ANIMAL_EN[S.yearAnimal(local).index],
+    animal: yearAnimal.th,
+    animalEn: ANIMAL_EN[yearAnimal.index],
     be: local.year + 543,
     cs: lunar.cs,
     birth: local,

@@ -4,6 +4,7 @@
 // notify.ts hands the notices to Android, calendar.ts writes them into a calendar file.
 import { holyDays } from 'suriyayatra'
 import type { ArtId } from '../arts/ids.ts'
+import { artNameIn } from '../calendar/gooddays/types.ts'
 import { findDays, type DayResult } from '../calendar/gooddays/finder.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
 import { PURPOSES, purposeById, type Purpose } from '../calendar/purposes.ts'
@@ -33,6 +34,8 @@ export interface PlanInput {
   person: GdPerson | null
   /** The arts and cultures in the header's "What to see". */
   arts: readonly ArtId[]
+  /** The arts the good days are read with: all of them when the person combines the arts, else the one the Good days page shows (input.ts). */
+  goodDayArts: readonly ArtId[]
   cultures: readonly string[]
   own: TraditionId | null
   lang: Lang
@@ -80,7 +83,7 @@ function lines(day: YMD, p: PlanInput, purpose: Purpose, good: ReadonlyMap<strin
     const next = addDays(day, 1)
     const r = good.get(isoOf(next))
     if (r && (r.grade === 'Good' || r.grade === 'Excellent'))
-      out.push({ kind: 'goodDay', head: w.goodDayHead, text: w.goodDay(longDate(next, p.lang), p.lang === 'th' ? purpose.th : purpose.en, r.grade === 'Excellent') })
+      out.push({ kind: 'goodDay', head: w.goodDayHead, text: w.goodDay(longDate(next, p.lang), p.lang === 'th' ? purpose.th : purpose.en, r.grade === 'Excellent', p.goodDayArts.length === 1 && p.arts.length > 1 ? artNameIn(p.goodDayArts[0], p.lang) : null) })
   }
   if (on('colour')) {
     const art = dayLuck(day, weekdayOf(day), p.person, p.arts).find((a) => a.rows.some((r) => !r.avoid && r.colours.length))
@@ -103,8 +106,8 @@ export function planNotices(p: PlanInput, from: YMD, days: number): Notice[] {
   const shift = minute >= EVENING ? 1 : 0
   const purpose = purposeById(p.settings.purpose) ?? PURPOSES[0]
   // The good days are the slow part, so they are looked up once for the whole stretch.
-  const good = p.settings.on.includes('goodDay') && p.arts.length
-    ? findDays([...p.arts], { purpose, from: addDays(from, shift + 1), days, person: p.person, place: BANGKOK, daytimeOnly: false, lang: p.lang, own: p.own })
+  const good = p.settings.on.includes('goodDay') && p.goodDayArts.length
+    ? findDays([...p.goodDayArts], { purpose, from: addDays(from, shift + 1), days, person: p.person, place: BANGKOK, daytimeOnly: false, lang: p.lang, own: p.own })
     : []
   const byDay = new Map(good.map((d) => [d.iso, d]))
   const out: Notice[] = []

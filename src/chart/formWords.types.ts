@@ -38,6 +38,15 @@ export interface FormWords {
   artsBySun: string
   bySun: (clock: string, sun: string) => string
   lateNight: string
+  /** Added when summer time was in force: how many minutes ahead the clocks were. */
+  summerOff: (minutes: number) => string
+  clockWithoutSummer: (clock: string, used: string) => string
+  koreanArt: string
+  koreanTime: (clock: string, used: string) => string
+  koreanHalfHour: string
+  koreanAbroad: string
+  koreanDayBefore: (date: string) => string
+  koreanLateNight: string
   noLongitude: string
   thaiArt: string
   thaiDay: (day: string) => string

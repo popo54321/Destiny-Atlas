@@ -150,8 +150,8 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: b('An image of Lakshmi, the Hindu goddess of wealth and love, in a Buddhist temple', 'พระแม่ลักษมี เทวีแห่งความร่ำรวยและความรัก ประดิษฐานในวัดพุทธ'),
     askFor: ['love', 'money'],
     why: b(
-      'This Lakshmi became famous after a well-known Thai actress had the image made and gave it to the temple. People come to ask for love and money in one visit, so it is popular with traders, business owners and investors, and with single people before Valentine’s Day.',
-      'พระแม่ลักษมีวัดไผ่เงินดังขึ้นมาเพราะนักแสดงสาวชื่อดังสร้างถวายวัด คนมาขอได้ทั้งความรักและการเงินในที่เดียว จึงเป็นที่นิยมของคนค้าขาย ทำธุรกิจ และลงทุน ส่วนคนโสดก็มาขอคู่ก่อนวาเลนไทน์',
+      'This Lakshmi became famous after a well-known Thai actress had the image made and gave it to the temple. People come to ask for love and money in one visit, so it is popular with traders, business owners and investors, and with single people in early February.',
+      'พระแม่ลักษมีวัดไผ่เงินดังขึ้นมาเพราะนักแสดงสาวชื่อดังสร้างถวายวัด คนมาขอได้ทั้งความรักและการเงินในที่เดียว จึงเป็นที่นิยมของคนค้าขาย ทำธุรกิจ และลงทุน ส่วนคนโสดก็มาขอคู่ช่วงต้นเดือนกุมภาพันธ์',
     ),
     howToPray: [LAKSHMI_NAME, LAKSHMI_NO_VOW, LAKSHMI_MANTRA, LAKSHMI_WAY_OUT],
     offerings: [

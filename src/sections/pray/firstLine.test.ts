@@ -41,6 +41,6 @@ describe('first time at a temple', () => {
     }
   })
   it('leaves out the places that have only one of their kind', () => {
-    expect(PLACES.filter((p) => !visitKindOf(p)).map((p) => p.id).sort()).toEqual(['golden-temple-amritsar', 'quiapo-church', 'sriracha-shinto-shrine'])
+    expect(PLACES.filter((p) => !visitKindOf(p)).map((p) => p.id).sort()).toEqual(['golden-temple-amritsar', 'sriracha-shinto-shrine'])
   })
 })

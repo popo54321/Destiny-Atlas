@@ -85,14 +85,14 @@ export const EN: NineStarWords = {
     plainTitle: (thisYear) => `${thisYear ? 'This year' : 'Next year'} for you`,
     p1: (o) => `The Nine Star Ki year runs from 4 February ${o.y} to 3 February ${o.y + 1}, with ${o.centre} in the centre. This year your star sits in the ${o.palaceName}: ${o.palaceText}.`,
     dirs: (d) =>
-      d.best.length
+      (d.best.length
         ? `Best directions to move, travel or face: ${list(d.best)}${d.good.length ? `; also good: ${list(d.good)}` : ''}. Avoid moving or long trips towards ${list(d.bad)}.`
         : d.good.length
           ? `Good directions to move, travel or face: ${list(d.good)}. Avoid moving or long trips towards ${list(d.bad)}.`
-          : `No direction is fully lucky for you this year, so keep moves small. Avoid ${list(d.bad)} most of all.`,
+          : `No direction is fully lucky for you this year, so keep moves small. Avoid ${list(d.bad)} most of all.`) + (d.mild.length ? ` Some teachers also avoid ${list(d.mild)}.` : ''),
     plain1: (o) => `From early February ${o.y} to early February ${o.y + 1} is ${o.short} for you. ${o.text}`,
     plain2: (d) =>
-      `${d.best.length || d.good.length ? `Good directions for trips or a move: ${list([...d.best, ...d.good])}.` : 'No direction is fully lucky, so keep moves small.'} Avoid moving house or long trips towards the ${list(d.badNames)}.`,
+      `${d.best.length || d.good.length ? `Good directions for trips or a move: ${list([...d.best, ...d.good])}.` : 'No direction is fully lucky, so keep moves small.'} Avoid moving house or long trips towards the ${list(d.badNames)}.${d.mildNames.length ? ` Some teachers also avoid the ${list(d.mildNames)}, so pick another direction if you can.` : ''}`,
   },
   months: {
     title: 'The next twelve months',
