@@ -222,6 +222,7 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
   const w = pick(YA_WORDS, lang)
   const p = pick(W, lang)
   const [todayKey] = useState(todayInBangkok)
+  const lens = useLens()
   /** Some month has a mark. Thai astrology and numerology name each month's theme without rating it. */
   const rated = ya.months.some((m) => m.tone !== 'neutral')
   const next = ya.events.find((e) => Date.UTC(e.date.year, e.date.month - 1, e.date.day) >= todayKey)
@@ -307,7 +308,7 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
         <button type="button" className="btn ya-print" onClick={onPrint}>
           {pick(PLANNER_WORDS, lang).printButton}
         </button>
-        <span className="small muted">{pick(PLANNER_WORDS, lang).printHelp}</span>
+        <span className="small muted">{lens.has('bazi') ? pick(PLANNER_WORDS, lang).printHelp : pick(PLANNER_WORDS, lang).printHelpShort}</span>
       </div>
     </div>
   )

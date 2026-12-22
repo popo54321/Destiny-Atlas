@@ -6,6 +6,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useLens } from '../../shared/lens/lens.ts'
 import { LENS_WORDS } from '../../shared/lens/words.ts'
+import { shortDate } from '../../i18n/dates.ts'
 import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
 import './gooddays.css'
@@ -163,7 +164,7 @@ export default function GoodDaysView() {
     <div className="calendar good-days">
       <h2>{w.goodDayFinder}</h2>
       {/* Answer first (ROADMAP J20): the search behind Adjust, one card with the best days, the rest folded. */}
-      <AdjustRow className="gd-adjust" title={w.adjustTitle} summary={`${w.searchLine(lang === 'th' ? purpose.th : purpose.en, span, from)}${artLine}`}>
+      <AdjustRow className="gd-adjust" title={w.adjustTitle} summary={`${w.searchLine(lang === 'th' ? purpose.th : purpose.en, span, shortDate(from, lang))}${artLine}`}>
         {artChoice}
         <SearchControls
           purposeId={purposeId}

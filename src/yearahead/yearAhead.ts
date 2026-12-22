@@ -122,14 +122,18 @@ const rankOf = (m: YaMonth) => {
 }
 
 function withRanks(months: YaMonth[], events: YearAhead['events'], opts: YaOptions): YearAhead {
-  const score = rankOf
-  const ranked = [...months].sort((a, b) => score(b) - score(a) || a.year - b.year || a.month - b.month)
+  // Three months, or more when several share third place: leaving one of them out would say it is
+  // better or worse than its equals. Shown in calendar order.
+  const top = (tone: Tone, dir: 1 | -1) => {
+    const all = months.filter((m) => m.tone === tone).sort((a, b) => dir * (rankOf(b) - rankOf(a)))
+    return months.filter((m) => all.includes(m) && (all.length <= 3 || dir * (rankOf(m) - rankOf(all[2])) >= 0))
+  }
   return {
     months,
     events,
     opts,
-    best: ranked.filter((m) => m.tone === 'good').slice(0, 3),
-    hardest: ranked.reverse().filter((m) => m.tone === 'hard').slice(0, 3),
+    best: top('good', 1),
+    hardest: top('hard', -1),
   }
 }
 

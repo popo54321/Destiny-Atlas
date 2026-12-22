@@ -67,7 +67,7 @@ describe('a day read ahead', () => {
       expect(a[part], part).toBeTruthy()
       expect(b[part], part).toBe(a[part])
     }
-    expect(ahead).toContain('วันอาทิตย์ที่ 20 ธันวาคม พ.ศ. 2569')
+    expect(ahead).toContain('วันอาทิตย์ที่ 20 ธันวาคม 2569')
   })
 
   it('leaves out the present moment on another day', () => {

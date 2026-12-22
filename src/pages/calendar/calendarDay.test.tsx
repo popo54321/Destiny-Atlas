@@ -77,7 +77,7 @@ describe('Calendar: tap a day to read it like Today', () => {
     tap20()
     const p = panel()!
     expect(p).not.toBeNull()
-    expect(p.querySelector('h3')!.textContent).toBe('ดวงประจำวันของคุณ วันอาทิตย์ที่ 20 ธันวาคม พ.ศ. 2569')
+    expect(p.querySelector('h3')!.textContent).toBe('ดวงประจำวันของคุณ วันอาทิตย์ที่ 20 ธันวาคม 2569')
     expect(p.textContent).toContain('ภาพรวมของวัน')
     expect(p.textContent).toContain('ทุกศาสตร์รวมกันตลอดวัน')
     expect(p.textContent).toContain('สีมงคลและเลขมงคลของวันนั้น')

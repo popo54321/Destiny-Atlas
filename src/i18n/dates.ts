@@ -1,6 +1,6 @@
 // Dates as a person reads them, one way in each language (ROADMAP J22). English: "Tuesday 22 December
-// 2026" in full, "22 Dec 2026" short. Thai: "วันอังคารที่ 22 ธันวาคม พ.ศ. 2569" in full, "22 ธ.ค. 2569"
-// short; Thai years are always พ.ศ. (the Western year plus 543). Text for an AI chat, calendar files and
+// 2026" in full, "22 Dec 2026" short. Thai: "วันอังคารที่ 22 ธันวาคม 2569" in full, "22 ธ.ค. 2569"
+// short; Thai years are always พ.ศ. (the Western year plus 543), without the label. Text for an AI chat, calendar files and
 // saved dates keep the ISO form.
 import { getLang, type Lang } from './lang.ts'
 
@@ -20,11 +20,11 @@ const ymd = (d: string | YMD): YMD => {
 /** The year as the language counts it: 2026, or 2569 in Thai. */
 export const yearIn = (year: number, lang: Lang = getLang()) => (lang === 'th' ? year + 543 : year)
 
-/** "Tuesday 22 December 2026", "วันอังคารที่ 22 ธันวาคม พ.ศ. 2569". */
+/** "Tuesday 22 December 2026", "วันอังคารที่ 22 ธันวาคม 2569". */
 export function longDate(date: string | YMD, lang: Lang = getLang()): string {
   const { year, month, day } = ymd(date)
   const wd = new Date(Date.UTC(year, month - 1, day)).getUTCDay()
-  return lang === 'th' ? `วัน${DAYS_TH[wd]}ที่ ${day} ${MONTHS_TH[month - 1]} พ.ศ. ${year + 543}` : `${DAYS_EN[wd]} ${day} ${MONTHS_EN[month - 1]} ${year}`
+  return lang === 'th' ? `วัน${DAYS_TH[wd]}ที่ ${day} ${MONTHS_TH[month - 1]} ${year + 543}` : `${DAYS_EN[wd]} ${day} ${MONTHS_EN[month - 1]} ${year}`
 }
 
 /** "22 Dec 2026", "22 ธ.ค. 2569". A date not filled in yet comes back as it was typed. */

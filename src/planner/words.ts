@@ -48,6 +48,7 @@ const EN: PlannerWords = {
   ],
   printButton: 'Print my year',
   printHelp: 'One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.',
+  printHelpShort: 'The year at a glance on one page, to print or save as a PDF.',
   printNow: 'Print or save as PDF',
   back: 'Back to Year ahead',
   preparing: (d, a) => `Working out the months: ${d} of ${a}…`,

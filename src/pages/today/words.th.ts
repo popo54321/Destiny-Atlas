@@ -1,4 +1,5 @@
 // The Thai words of the Today page. The English is in words.ts.
+import { thaiOf } from '../../i18n/thai.ts'
 import type { TodayPageWords } from './words.types.ts'
 
 export const TH: TodayPageWords = {
@@ -7,7 +8,7 @@ export const TH: TodayPageWords = {
   ofArtsSayGood: (agree, length, _x, x2) => `${agree} จาก ${length} ศาสตร์บอกว่าดี${x2}`,
   rightNow: 'ตอนนี้',
   goodSlot: (_x, _x2, thaiList) => `ช่วงดี: ${thaiList}`,
-  noGoodStretch: 'วันนั้นไม่มีช่วงไหนดีเด่นเป็นพิเศษ',
+  noGoodStretch: 'วันนั้นไม่มีช่วงไหนดีเป็นพิเศษ',
   thisIsAGood: (end) => `ตอนนี้อยู่ในช่วงดี ไปจนถึง ${end} น.`,
   nextGoodStretch: (hm, end) => `ช่วงดีถัดไป: ${hm}–${end} น.`,
   noStretchLaterToday: 'วันนี้ไม่มีช่วงดีเหลือแล้ว',
@@ -16,9 +17,9 @@ export const TH: TodayPageWords = {
   stretchHelp: 'แต่ละช่วงนับศาสตร์ที่ให้ดี แล้วหักศาสตร์ที่ให้ไม่ดีออก',
   in: (hm, _name, placeName) => `${hm} น. ที่${placeName}`,
   timesAreFor: (_name, placeName) => `เวลาตาม${placeName}`,
-  for: (name) => (/^[ก-๙]/.test(String(name)) ? `ของ${name}` : `ของ ${name}`),
-  aGeneralReading: 'ดวงทั่วไป เหมือนกันทุกคน',
-  addBirthDetails: 'ใส่ข้อมูลเกิดเพื่อดูดวงของตัวเอง',
+  for: (name) => thaiOf(name),
+  aGeneralReading: 'ดวงทั่วไป ใครดูก็เหมือนกัน',
+  addBirthDetails: 'ใส่ข้อมูลวันเกิดเพื่อดูดวงของตัวเอง',
   noArtIsChosen: 'ยังไม่ได้เลือกศาสตร์ แตะ “ปรับ” เพื่อเลือก',
   theWholeDayOnly: (_x, _x2, _x3, thaiList) => `${thaiList} ดูทั้งวันอย่างเดียว จึงไม่ได้อยู่ในแถบรายชั่วโมง`,
   eachArtThroughDay: 'แต่ละศาสตร์ตลอดวัน',
@@ -42,7 +43,7 @@ export const TH: TodayPageWords = {
   noOneChosenToday: 'ยังไม่ได้เลือกใคร จึงเป็นสีทั่วไปของวันนี้ ใส่ข้อมูลวันเกิดเพื่อให้เป็นของคุณเอง',
   noOneChosenDay: 'ยังไม่ได้เลือกใคร จึงเป็นสีทั่วไปของวันนั้น ใส่ข้อมูลวันเกิดเพื่อให้เป็นของคุณเอง',
   yourLifelongLuckyColours: 'ดูสีมงคลประจำตัวตลอดชีวิตในหน้าดวงฉัน',
-  noLuckyColours: (arts) => `ในแอปยังไม่มีสีมงคลตามแบบ${arts} ถ้าอยากดูสี เลือกสายอื่นที่ปุ่ม “ดูศาสตร์ไหน” ด้านบน`,
+  noLuckyColours: (arts) => `แอปยังไม่มีสีมงคลของ${arts} ถ้าอยากดูสี เลือกสายอื่นที่ปุ่ม “ดูศาสตร์ไหน” ด้านบน`,
   good: 'ดี',
   fair: 'พอใช้',
   poor: 'ไม่ดี',
@@ -64,8 +65,8 @@ export const TH: TodayPageWords = {
   whyMore: 'ดูทุกศาสตร์ทีละชั่วโมง',
   hideWhy: 'ซ่อนรายละเอียด',
   eachArtSaysToday: 'แต่ละศาสตร์ว่าวันนี้เป็นอย่างไร',
-  artsDiffer: 'ศาสตร์ที่คุณเลือกมองวันนี้ต่างกัน:',
-  theDayHourByHour: 'ทั้งวัน ทีละช่วงเวลา',
+  artsDiffer: 'แต่ละศาสตร์ที่เลือกไว้มองวันนี้ไม่เหมือนกัน',
+  theDayHourByHour: 'ไล่ดูทีละช่วงทั้งวัน',
   findABetterDay: 'หาวันดี',
   eachArtSaysDay: 'แต่ละศาสตร์ว่าวันนั้นเป็นอย่างไร',
 }

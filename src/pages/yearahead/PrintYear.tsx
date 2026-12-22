@@ -7,6 +7,7 @@
 import { useEffect, useState } from 'react'
 import { shortDate } from '../../i18n/dates.ts'
 import type { PersonView } from '../../people/usePerson.ts'
+import { useLens } from '../../shared/lens/lens.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import type { YaMonth, YearAhead } from '../../yearahead/types.ts'
 import { YEAR_TONE_WORD } from '../../core/tone/index.ts'
@@ -27,6 +28,9 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
   const w = pick(PLANNER_WORDS, lang)
   const [plans, setPlans] = useState<PlanDay[][]>([])
   const person = who.views
+  // The day-by-day months and the element guide come from the Chinese almanac and chart, so they are
+  // printed only when that art is in the choice of what to see (ROADMAP J22).
+  const chinese = useLens().has('bazi')
 
   // Hide the app's header and footer on paper while this page is open.
   useEffect(() => {
@@ -37,6 +41,7 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
 
   // About a third of a second a month, so one month at a time: the page stays responsive and shows progress.
   useEffect(() => {
+    if (!chinese) return
     let stop = false
     const out: PlanDay[][] = []
     const step = () => {
@@ -51,9 +56,9 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
       stop = true
       clearTimeout(t)
     }
-  }, [ya, person])
+  }, [ya, person, chinese])
 
-  const ready = plans.length === ya.months.length
+  const ready = !chinese || plans.length === ya.months.length
   const first = ya.months[0]
   const last = ya.months[ya.months.length - 1]
   return (
@@ -99,11 +104,13 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
         </ul>
       </section>
 
-      <div className="print-section">
-        <ElementGuideCard person={person} lang={lang} />
-      </div>
+      {chinese && (
+        <div className="print-section">
+          <ElementGuideCard person={person} lang={lang} />
+        </div>
+      )}
 
-      {ya.months.map((m, k) => {
+      {chinese && ya.months.map((m, k) => {
         const days = plans[k]
         return (
           <section key={m.label} className="print-section print-month">
@@ -126,14 +133,18 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
         )
       })}
 
-      <section className="print-section print-month small">
-        <h3>{w.howTitle}</h3>
-        <ul>
-          {w.how.map((l) => (
-            <li key={l}>{l}</li>
-          ))}
-        </ul>
-        <p>{w.key}</p>
+      <section className={`print-section small${chinese ? ' print-month' : ''}`}>
+        {chinese && (
+          <>
+            <h3>{w.howTitle}</h3>
+            <ul>
+              {w.how.map((l) => (
+                <li key={l}>{l}</li>
+              ))}
+            </ul>
+            <p>{w.key}</p>
+          </>
+        )}
         <p>
           <b>{pick(APP_WORDS, lang).entertainmentOnly}</b>
         </p>

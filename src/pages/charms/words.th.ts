@@ -1,4 +1,5 @@
 // The Thai words of the Charms page. The English is in words.ts.
+import { thaiOf } from '../../i18n/thai.ts'
 import type { CharmsWords } from './words.types.ts'
 import { thaiList } from '../../i18n/thai.ts'
 
@@ -9,7 +10,7 @@ export const TH: CharmsWords = {
   cowAlt: 'เจ้าวัวอวดกำไลลูกปัด',
   stones: 'หินมงคล',
   maker: 'ร้อยกำไล',
-  tradition: 'ความเชื่อของ',
+  tradition: 'สาย',
   forWhat: 'เสริมเรื่อง',
   colour: 'สี',
   wish: { love: 'ความรัก', money: 'การเงิน', work: 'การงาน', health: 'สุขภาพ', calm: 'ใจสงบ', protection: 'คุ้มครอง', study: 'การเรียน', luck: 'โชคลาภ' },
@@ -30,7 +31,7 @@ export const TH: CharmsWords = {
   fit: { close: 'พอดี (ข้อมือ + 1 ซม.)', loose: 'หลวม (ข้อมือ + 2 ซม.)' },
   anyWish: 'ทุกเรื่อง',
   makerSummary: (wish, wrist, mm) => `${wish ? `เรื่อง${wish}` : 'ทุกเรื่อง'} · ข้อมือ ${wrist} ซม. · หิน ${mm} มม.`,
-  braceletFor: (name) => `กำไลของ${name}`,
+  braceletFor: (name) => `กำไล${thaiOf(name)}`,
   fromArts: (t) => `เลือกจากสีมงคลที่ศาสตร์${t}ให้กับดวงของคุณ`,
   noArts: 'ศาสตร์ที่เลือกไว้ไม่มีเรื่องสีมงคล หินชุดนี้จึงเลือกจากเรื่องที่อยากเสริมอย่างเดียว',
   noChart: 'ใส่ข้อมูลวันเกิดก่อน แล้วจะเลือกหินจากดวงให้ ระหว่างนี้หินเลือกจากเรื่องที่อยากเสริมอย่างเดียว',
