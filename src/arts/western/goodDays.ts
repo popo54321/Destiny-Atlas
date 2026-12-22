@@ -2,7 +2,7 @@
 // astrologers use them): the Moon's sign and phase for the purpose, the Moon void of course,
 // Mercury, Venus and Mars retrograde, eclipses, the Moon's and benefics' aspects to the natal
 // Sun, Moon and Ascendant, and the planetary hour.
-import { PLANET_HOUR_USE, VOC_USE } from '../../calendar/gooddays/hourUse.ts'
+import { MALEFIC_HOUR_USE, PLANET_HOUR_USE, VOC_USE } from '../../calendar/gooddays/hourUse.ts'
 import { A, norm, placePoint, pointLon, SIGNS, type Body, type Sign } from '../../astro/ephemeris.ts'
 import { fmtTime } from '../vedic/vedic.ts'
 import { sunDay } from '../../calendar/gooddays/sun.ts'
@@ -225,6 +225,14 @@ export function westernDay(ctx: DayCtx): ArtDay {
   }
   if (SURGERY.has(ctx.purpose.id) && Math.abs(phase - 180) < 15) t.bad(3, w.fullSurgery)
 
+  // The old rule of the Zodiac Man: leave alone the part of the body ruled by the sign the Moon is in. The
+  // app doesn't know which part is to be treated, so it names the part and takes nothing off, except for
+  // teeth, which belong to the head (Aries). Source: en.wikipedia.org/wiki/Zodiac_Man.
+  if (SURGERY.has(ctx.purpose.id)) {
+    const signs = [...new Set([signAt(dayFrom), signAt(dayTo)])].map((i) => SIGNS[i])
+    t.bad(ctx.purpose.id === 'dental' && moonSign === 'Aries' ? 2 : 0, w.bodyPart(signs))
+  }
+
   // Void of course.
   const vocs = vocPeriods(sun.midnight, sun.midnight + DAY)
   const window = [dayFrom, dayTo]
@@ -374,7 +382,7 @@ function planetarySlots(ctx: DayCtx, rule: Rule, today: PlanetHour[], dayVocs: V
     for (let i = 0; i + 1 < cuts.length; i++) {
       const [c, d] = [cuts[i], cuts[i + 1]]
       let [rating, note] = rate(h.ruler)
-      let use = PLANET_HOUR_USE[h.ruler]
+      let use = (rating === 'poor' ? MALEFIC_HOUR_USE[h.ruler] : undefined) ?? PLANET_HOUR_USE[h.ruler]
       if (vocs.some((v) => v.from < d && v.to > c)) {
         if (rule.voc) {
           ;[rating, note] = ['poor', w.voc]

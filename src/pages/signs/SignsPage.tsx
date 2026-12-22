@@ -1,6 +1,6 @@
 // Signs and everyday beliefs (ลางบอกเหตุ, ROADMAP J5): everyday omens and the
 // everyday don'ts, what each tradition says, and the ways people undo a bad sign.
-// The topic is the main way in; the tradition is a second filter. The data is in
+// The search box (ROADMAP J31) is the main way in; the topic and the tradition are filters. The data is in
 // src/sections/signs/data.ts.
 import { useState } from 'react'
 import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
@@ -12,10 +12,14 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { SIGNS, UNDO_WAYS } from '../../sections/signs/data.ts'
 import { SIGN_TOPICS, TRADITIONS, type Sign, type SignReading, type SignTable, type SignTopic, type Tradition } from '../../sections/signs/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
-import { filterSigns, orderedReadings, signTraditions, topicCounts } from './filters.ts'
+import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources, Topics } from '../shelf/Shelf.tsx'
+import { SHELF_WORDS } from '../shelf/words.ts'
+import { filterSigns, orderedReadings, searchSigns, signTraditions, topicCounts } from './filters.ts'
 import { SIGNS_WORDS } from './words.ts'
 import './signs.css'
+
+/** The signs people look up most, offered when a search finds nothing. */
+const COMMON_SIGNS = ['eye-twitch', 'lizard-call', 'black-cat', 'itchy-palm', 'broken-mirror', 'owl']
 
 /** An icon per topic, on the topic buttons. */
 const TOPIC_ICON: Record<SignTopic, string> = { body: '👁️', animals: '🦎', home: '🪞', taboos: '🚫' }
@@ -179,6 +183,8 @@ export default function SignsPage() {
   usePageArt(null)
   const w = useWords(SIGNS_WORDS)
   const t = useText()
+  const sw = useWords(SHELF_WORDS)
+  const [query, setQuery] = useState('')
   const [shelf, setShelf] = useState<'signs' | 'undoWays'>('signs')
   const [topic, setTopic] = useState<SignTopic | null>(null)
   // Starts on the culture chosen in the header (ROADMAP J16).
@@ -196,7 +202,12 @@ export default function SignsPage() {
       </div>
     )
 
-  const signs = filterSigns(SIGNS, topic, tradition)
+  const { found: all, meant } = searchSigns(SIGNS, query)
+  const matching = filterSigns(all, topic, tradition)
+  // A filter left on must not hide the one sign someone typed the name of.
+  const outside = !matching.length && all.length > 0 && !!query.trim()
+  const signs = outside ? all : matching
+  const reset = () => { setQuery(''); setTopic(null); setTradition(null) }
   const counts = topicCounts(SIGNS, tradition)
   const picker = <Picker label={w.tradition} options={[...mineOption(lang), ...signTraditions(SIGNS).map((id) => ({ id, label: w.traditions[id] }))]} value={tradition} onChange={setTradition} />
   return (
@@ -220,6 +231,9 @@ export default function SignsPage() {
         </>
       ) : (
         <>
+          <div className="shelf-filters">
+            <ShelfSearch label={w.search} hint={w.searchHint} value={query} onChange={setQuery} />
+          </div>
           {/* The topic and the tradition sit behind Adjust (ROADMAP J20). */}
           <ShelfAdjust shown={signs.length} total={SIGNS.length} on={[topic && `${TOPIC_ICON[topic]} ${w.topic[topic]}`, filterLabel(tradition, w.traditions, lang)].filter((x): x is string => !!x)} onClear={() => { setTopic(null); setTradition(null) }}>
             <Topics
@@ -239,7 +253,12 @@ export default function SignsPage() {
               <span className="muted">{w.topicNote[topic]}</span>
             </p>
           )}
-          <ShelfList pose="lizard" total={SIGNS.length} shown={signs.length} onReset={() => { setTopic(null); setTradition(null) }}>
+          {meant && <ShelfNote>{sw.didYouMean(meant.join(' '))}</ShelfNote>}
+          {outside && <ShelfNote>{sw.outsideFilter}</ShelfNote>}
+          {!all.length ? (
+            <ShelfNotFound query={query} near={false} offers={COMMON_SIGNS.flatMap((id) => SIGNS.filter((s) => s.id === id)).map((s) => ({ id: s.id, label: t(s.names) }))} onOpen={show} onReset={reset} />
+          ) : (
+          <ShelfList pose="lizard" total={SIGNS.length} shown={signs.length} onReset={reset}>
             {signs.map((s) => {
               const readings = orderedReadings(s, tradition)
               return (
@@ -254,6 +273,7 @@ export default function SignsPage() {
               )
             })}
           </ShelfList>
+          )}
         </>
       )}
     </div>

@@ -116,8 +116,8 @@ export const UNDO_WAYS: readonly UndoWay[] = [
   {
     id: 'chinese-tai-sui',
     tradition: 'chinese',
-    names: { en: 'Making peace with the year’s god (Tai Sui)', th: 'ไหว้ไท่ส่วยแก้ชง', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '安太歲' }] },
-    what: { en: 'Each year some zodiac animals clash with the god of the year, Tai Sui. Temples hold a ceremony at Chinese New Year to make peace with him.', th: 'ทุกปีมีบางนักษัตรที่ชงกับไท่ส่วย เทพประจำปี ศาลเจ้าจะจัดพิธีไหว้ช่วงตรุษจีนเพื่อขอให้ท่านคุ้มครอง' },
+    names: { en: 'Making peace with the year’s god (Tai Sui)', th: 'ไหว้ไท้ส่วยแก้ชง', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '安太歲' }] },
+    what: { en: 'Each year some zodiac animals clash with the god of the year, Tai Sui. Temples hold a ceremony at Chinese New Year to make peace with him.', th: 'ทุกปีมีบางนักษัตรที่ชงกับไท้ส่วย เทพประจำปี ศาลเจ้าจะจัดพิธีไหว้ช่วงตรุษจีนเพื่อขอให้ท่านคุ้มครอง' },
     how: [
       { en: 'Go to a Chinese temple at New Year and join the ceremony.', th: 'ไปศาลเจ้าจีนช่วงตรุษจีนและร่วมพิธี' },
       { en: 'Keep the talisman you are given for the year.', th: 'เก็บยันต์ที่ได้ไว้ตลอดปี' },

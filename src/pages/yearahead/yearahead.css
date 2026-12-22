@@ -77,3 +77,5 @@
 .ya-dates > summary, .ya-key > summary, .ya-how > summary { min-height: 2.75rem; padding: 0.6rem 0; cursor: pointer; }
 .ya-dates .ya-events { margin-bottom: 0.4rem; }
 .ya-how { margin-top: 1rem; }
+.ya-chong { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 0.8rem; }
+.ya-chong .btn { min-height: 2.75rem; }

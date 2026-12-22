@@ -1,6 +1,8 @@
 // Meanings used by Thai เลขศาสตร์. Name and number totals follow the 1–100 list published by
 // Sanook Horoscope (sanook.com/horoscope/84525), shortened and put in plain English. Thai teachers
-// grade some totals differently; this is one widely read list, not the only one.
+// grade some totals differently; this is one widely read list, not the only one. The grades are the
+// app's own, by one rule: an entry the list opens with "not good" (ไม่ดีเลย, ไม่ค่อยดี) is weak, even
+// when it goes on to name something better (35, 62, 81 and 94 were "mixed" until J27).
 
 export type Verdict = 'good' | 'mixed' | 'bad'
 export interface ThaiMeaning {
@@ -45,10 +47,10 @@ export const THAI_TOTAL: Record<number, ThaiMeaning> = {
   29: b('Force', 'life breaks halfway; hidden sadness, false friends and accidents'),
   30: m('Accidents', 'a restless life needing caution; few friends, quiet, moderate obstacles'),
   31: m('Uncertain fate', 'hard early, better later; love and position can break midway'),
-  32: m('Charm with a sting', 'good start, weaker finish; patrons help'),
+  32: m('Charm with a sting', 'hard start, better finish; patrons help, but take care with accidents and health'),
   33: b('Hot temper', 'impulsive and self-willed; sudden accidents and fights'),
   34: m('Sharp intellect', 'quick, brave and outspoken, but many obstacles; take care with falls'),
-  35: m('Good and bad', 'hard early, later success through patrons; gullible'),
+  35: b('Good and bad', 'hard early, later success through patrons; gullible'),
   36: g('Love and warmth', 'success, many friends, an inventive mind, charm, a good partner and high position'),
   37: b('Destruction', 'quarrels, misfortune, accidents and separation'),
   38: b('Delusion', 'drawn to vices, gambling and drink; quick anger'),
@@ -75,7 +77,7 @@ export const THAI_TOTAL: Record<number, ThaiMeaning> = {
   59: g('Tradition', 'kind and principled, good in love, helped by others, prosperous'),
   60: b('Fantasy', 'loves beauty and luxury, dreamy, overreaches'),
   61: b('Complex nature', 'inner conflict; tiredness and decline late in life'),
-  62: m('Support and reversal', 'easily misled, though helpers are there; attractive to others'),
+  62: b('Support and reversal', 'easily misled, though helpers are there; attractive to others'),
   63: g('Endless love', 'few obstacles; progress in study and career, good love, many friends'),
   64: m('Sensitivity and change', 'refined and charming; beware deception; moderate comfort'),
   65: g('Progress and charm', 'clever, backed by elders, attractive; affairs run smoothly'),
@@ -94,7 +96,7 @@ export const THAI_TOTAL: Record<number, ThaiMeaning> = {
   78: b('Trouble', 'frequent setbacks and disputes; do not trust too easily'),
   79: g('Wealth and health', 'stable money, inheritance and business success after early effort'),
   80: b('Ill fortune', 'being pressed or robbed; take care of your safety'),
-  81: m('Separation', 'apart from family and often moving, yet life still grows'),
+  81: b('Separation', 'apart from family and often moving, yet life still grows'),
   82: b('Instability', 'lonely; marriage is hard to settle'),
   83: b('Error', 'break-ups and harm from bad company'),
   84: b('A heavy number', 'misfortune, accidents and disputes'),
@@ -107,7 +109,7 @@ export const THAI_TOTAL: Record<number, ThaiMeaning> = {
   91: m('Seeking', 'hard-working and progressive, prefers solitude; mind your health'),
   92: g('Tradition', 'gentle, loves the past and old things, many friends'),
   93: b('Fierce success', 'harsh and self-willed; frequent accidents'),
-  94: m('Uphill', 'success comes with many obstacles'),
+  94: b('Uphill', 'success comes with many obstacles'),
   95: g('Blessed success', 'luck, helpers, honour, foresight and a devoted partner'),
   96: m('Soft heart', 'good company lifts you, bad company drags you down'),
   97: g('Glory', 'career success, profitable business, wealth and respect; take care on the road'),

@@ -14,7 +14,7 @@ const EN: MonthGridWords = {
   smallDate: {
     thai: 'the Thai lunar date',
     chinese: 'the Chinese lunar date',
-    japanese: 'the Japanese lucky-day name that wall calendars print',
+    japanese: 'the lucky-day name Japanese wall calendars print, with a word on what it means',
     korean: 'the Korean lunar date (month.day)',
     indian: 'the Hindu lunar day',
     western: 'the Moon’s shape that night',
@@ -37,7 +37,9 @@ const EN: MonthGridWords = {
   koMove: 'A day Koreans choose for moving house or opening a shop.',
 
   rokuyo: (w, t) => `${w}: ${t}.`,
-  jaOld: (m, d) => `Old Japanese calendar: day ${d} of the ${ord(m)} month`,
+  jaOld: (m, d, leap) => `Old Japanese calendar: day ${d} of the ${ord(m)} month${leap ? ' (an extra, leap month)' : ''}`,
+  jaOfficer: (t) => `In the old almanac: ${t}`,
+  jaKey: 'What the small words mean',
 
   inShort: (w, d) => `${w ? 'Shukla' : 'Krishna'} ${d}`,
   inFull: (w, d, m, extra) => `Day ${d} of the ${w ? 'waxing' : 'waning'} moon, in the Hindu month of ${m}${extra ? ' (an extra month)' : ''}`,

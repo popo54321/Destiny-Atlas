@@ -5,11 +5,17 @@
 // exactly as before.
 import { enActivity } from '../../core/almanac/almanac.ts'
 import { BRANCH_INFO, type Branch, type Element, type Stem, type PillarName } from '../../core/ganzhi/index.ts'
+import type { WeddingWarnings } from './dayTaboos.ts'
 import type { Role } from '../../calendar/purposes.ts'
 
 /** The Chinese almanac's verdict on a day, as facts, so each language can word it. */
 export interface ChineseDayFacts {
   nothing: boolean
+  /** "Nothing else" (餘事勿取) and this matter is not on the list: what the list names. */
+  onlyListed: string[] | null
+  /** A 破 day: banned for this matter, or one of the few things it allows. */
+  monthBreak: 'ban' | 'allowed' | null
+  wedding: WeddingWarnings | null
   suits: string[]
   avoid: string[]
   yellow: boolean

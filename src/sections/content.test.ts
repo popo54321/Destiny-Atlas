@@ -164,11 +164,12 @@ describe('list section data', () => {
 })
 
 describe('dream meanings', () => {
-  it('fills the dreams: enough of them, every group, every dream read by at least two books', () => {
-    expect(DREAMS.length).toBeGreaterThanOrEqual(40)
+  it('fills the dreams: enough of them, every group, every dream read by at least one book', () => {
+    expect(DREAMS.length).toBeGreaterThanOrEqual(110)
     for (const t of DREAM_THEMES) expect(DREAMS.filter((d) => d.theme === t).length, t).toBeGreaterThanOrEqual(3)
     for (const d of DREAMS) {
-      expect([d.thai, d.chinese, d.western].filter(Boolean).length, d.id).toBeGreaterThanOrEqual(2)
+      // One book is enough since J31: people search for trains and celebrities, and only Miller has them. The page says so for the others.
+      expect([d.thai, d.chinese, d.western].filter(Boolean).length, d.id).toBeGreaterThanOrEqual(1)
       expect(d.calm.th, d.id).toMatch(THAI)
       expect(d.icon, d.id).toBeTruthy()
       expect(d.sources.every((s) => s.url?.startsWith('https://')), d.id).toBe(true)

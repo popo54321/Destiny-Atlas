@@ -230,7 +230,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'japan',
     region: b('Asakusa, Tokyo', 'ย่านอาซากุสะ โตเกียว'),
-    deity: b('The temple’s holy image, which Thai guides describe as bringing luck and healing', 'องค์ประธานของวัด ที่คนไทยเชื่อว่าประทานโชคลาภและช่วยให้หายจากโรคภัย'),
+    deity: b('The temple’s holy image, which Thai guides describe as bringing luck and healing', 'เจ้าแม่กวนอิม (คันนง) องค์ประธานของวัด เชื่อกันว่าประทานโชคลาภและช่วยให้หายจากโรคภัย'),
     askFor: ['luck', 'money', 'work', 'love', 'health', 'protection'],
     why: b(
       'The oldest Buddhist temple in Tokyo, founded in 628. Thai visitors call it the “red lantern temple”, after the huge lantern in the Kaminarimon gate. People come for luck, money, work, love and health, and to keep bad things away.',

@@ -10,8 +10,10 @@ import {
   MOUNTAINS,
   kuaProfile,
   mountainAt,
+  isPastFormation,
   mountainLabel,
   natalChart,
+  periodAt,
   periodOfYear,
   periodStart,
   type FormationId,
@@ -21,7 +23,7 @@ import {
   type Palace,
   type Star,
 } from '../../arts/flyingstars/flyingstars.ts'
-import { houseFit, loadHomes, newHomeId, readSectors, saveHomes, type Home, type Sector } from '../../arts/flyingstars/home.ts'
+import { chartYears, houseFit, loadHomes, newHomeId, readSectors, saveHomes, touchyMoney, type Home, type Sector } from '../../arts/flyingstars/home.ts'
 import { flyingStarsReading } from '../../arts/flyingstars/reading.ts'
 import { FLYINGSTARS_WORDS } from '../../arts/flyingstars/words.ts'
 import { PLAIN_FS_VIEW, cellKind } from '../../arts/flyingstars/plainView.ts'
@@ -106,11 +108,13 @@ export interface HouseAnswer {
   to: number
   chart: NatalChart
   sectors: Sector[]
-  /** Where the period's facing star sits: the place for the front door, a desk, a busy room. */
+  /** Where the facing star of the period running now sits: the place for the front door, a desk, a busy room. */
   money: Palace[]
-  /** Where the period's mountain star sits: the place for bedrooms and rest. */
+  /** Where its mountain star sits: the place for bedrooms and rest. */
   rest: Palace[]
-  /** Where the Five Yellow (五黃) sits in either star: keep it quiet. */
+  /** The money places with a 5 or a sickness star beside them: use them, but no drilling. */
+  touchy: Palace[]
+  /** Where the Five Yellow (五黃) sits in either star, without the touchy money places: keep it quiet. */
   quiet: Palace[]
   formations: FormationNote[]
   /** The Eight Mansions check against the person chosen in the header, when they have a chart. */
@@ -123,16 +127,22 @@ export interface HouseAnswer {
   term: string
 }
 
-/** The house reading for a front that faces `facingDeg`, built in `period`, for the person's chart (or none). */
-export function houseAnswer(facingDeg: number, period: Star, lang: Lang, person?: ChartResult | null, year: number | null = null): HouseAnswer {
+/**
+ * The house reading for a front that faces `facingDeg`, built in `period`, for the person's chart (or
+ * none). The chart is the building's; which stars are strong follows the period running on `today`.
+ */
+export function houseAnswer(facingDeg: number, period: Star, lang: Lang, person?: ChartResult | null, year: number | null = null, today: Date = new Date()): HouseAnswer {
   const c = natalChart(period, facingDeg)
   const w = FLYINGSTARS_WORDS[lang]
   const pv = PLAIN_FS_VIEW[lang]
-  const sectors = readSectors(c, lang)
+  const now = periodAt(today)
+  const sectors = readSectors(c, now, lang)
   const outer = sectors.filter((s) => s.palace !== 'C')
   const k = person ? kuaProfile(solarYearMonth(person.utcMillis).year, person.input.gender) : null
   const fit = k ? houseFit(k, c) : null
-  const from = periodStart(period, year ?? solarYearMonth(Date.now()).year)
+  const { from, to } = chartYears(c, now, year ?? solarYearMonth(today.getTime()).year)
+  const money = outer.filter((s) => s.facingState === 'prosperous')
+  const touchy = money.filter(touchyMoney).map((s) => s.palace)
   const off = Math.abs(Math.round(c.offset * 10) / 10)
   return {
     facingDeg: c.facingDeg,
@@ -140,13 +150,17 @@ export function houseAnswer(facingDeg: number, period: Star, lang: Lang, person?
     sitting: info(c.sitting, lang),
     period,
     from,
-    to: from + 19,
+    to,
     chart: c,
     sectors,
-    money: outer.filter((s) => s.facingState === 'prosperous').map((s) => s.palace),
+    money: money.map((s) => s.palace),
+    touchy,
     rest: outer.filter((s) => s.mountainState === 'prosperous').map((s) => s.palace),
-    quiet: outer.filter((s) => s.mountain === 5 || s.facing === 5).map((s) => s.palace),
-    formations: c.formations.map((id) => ({ id, name: pv.formation[id], text: w.plainFormation[id], zh: w.formation[id].zh, good: w.formation[id].good })),
+    quiet: outer.filter((s) => (s.mountain === 5 || s.facing === 5) && !touchy.includes(s.palace)).map((s) => s.palace),
+    formations: c.formations.map((id) => {
+      const past = isPastFormation(id, c.period, now)
+      return { id, name: past ? pv.past(pv.formation[id], from, to) : pv.formation[id], text: past ? w.pastFormation(id, from, to) : w.plainFormation[id], zh: w.formation[id].zh, good: past ? null : w.formation[id].good }
+    }),
     fit: fit && k ? { fits: fit.fits, houseGroup: fit.houseGroup, personGroup: k.group, front: fit.facingMansion, back: fit.sittingMansion } : null,
     method: c.method === 'replacement' ? pv.adjusted(off) : pv.usual,
     onLine: c.voidLine ? pv.onLine : null,
@@ -171,13 +185,13 @@ const COMPASS_HOME = 'compass'
 /**
  * The house parts of the Flying Stars reading (the whole chart, each room, this year, this month
  * and next year), exactly as the Readings page writes them. The part that checks the house against
- * a person's own directions is kept only when there is a person.
+ * a person's own directions, and the three answers it begins with, are kept only when there is a person.
  */
 export function houseSections(a: HouseAnswer, name: string, lang: Lang, person?: ChartResult | null, today: Date = new Date()): ReadingSection[] {
   const k = person ? kuaProfile(solarYearMonth(person.utcMillis).year, person.input.gender) : kuaProfile(2000, 'male')
   const home: Home = { id: COMPASS_HOME, name, facing: a.facingDeg, period: a.period, year: a.from }
   const sections = flyingStarsReading({ kua: k, homes: [home], today }, lang).sections.filter((s) => s.id.startsWith(`home-${COMPASS_HOME}`))
-  return person ? sections : sections.filter((s) => s.id !== `home-${COMPASS_HOME}-layout`)
+  return person ? sections : sections.filter((s) => s.id !== `home-${COMPASS_HOME}-layout` && s.id !== `home-${COMPASS_HOME}-now`)
 }
 
 /**

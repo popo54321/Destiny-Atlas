@@ -10,6 +10,67 @@ export interface ChangeEntry {
 
 export const CHANGELOG: ChangeEntry[] = [
   {
+    date: '2026-12-22',
+    en: {
+      title: 'One answer everywhere, and good days you can rely on',
+      notes: [
+        'Home, Today, Year ahead and Compatibility now give the same answer when you choose one tradition. What to see has a new choice: Thai and Chinese together.',
+        'Good days: the best time, the table of hours and the advice beside each hour always agree. Some days that looked good but break an old rule are now marked to avoid.',
+        'Feng shui reads an older home by the 20 years we are in now, and starts with where to sleep, where to work and which part to leave alone this year.',
+        'Many smaller fixes: the Thai rising sign for people born abroad, Korean and Chinese lucky elements, Hindu colours, and more.',
+      ],
+    },
+    th: {
+      title: 'ดูหน้าไหนก็ได้คำตอบเดียวกัน และหาฤกษ์แล้วข้อมูลไม่ขัดกัน',
+      notes: [
+        'เลือกดูศาสตร์เดียว แล้วหน้าแรก วันนี้ ปีข้างหน้า และสมพงษ์จะให้คำตอบตรงกัน และเลือกดูแบบไทยรวมกับจีนได้แล้ว',
+        'หาฤกษ์: เวลาที่ดีที่สุด ตารางเวลา และคำแนะนำของแต่ละช่วงตรงกันเสมอ บางวันที่เคยขึ้นว่าดีแต่ผิดหลักของตำรา ตอนนี้ขึ้นว่าควรเลี่ยง',
+        'ฮวงจุ้ย: บ้านเก่าอ่านตามยุค 20 ปีที่เราอยู่ตอนนี้ และบอกก่อนเลยว่าควรนอนตรงไหน ทำงานตรงไหน และปีนี้ไม่ควรยุ่งกับมุมไหน',
+        'แก้จุดเล็กๆ อีกหลายจุด เช่น ลัคนาของคนที่เกิดต่างประเทศ ธาตุที่ถูกกับดวงแบบเกาหลีและจีน และสีมงคลแบบอินเดีย',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Clash year, your birthday, and 72 more dreams',
+      notes: [
+        'New: Clash year (ปีชง) tells you if your animal clashes with 2027 or any other year, on the Thai and the Chinese list, and what people do about it.',
+        'New: Your birthday shows the Buddha image, prayer, colour and birth-year pagoda for the day you were born.',
+        'Dreams: type it the way you would tell a friend. There are 125 dreams now, and Signs has the same search.',
+        'Lucky names and numbers gives the right answer for +66 numbers, plates and names with a title. It also checks house numbers and bank accounts, says what to change, and compares up to ten.',
+        'Japanese lucky days now match the calendars printed in Japan.',
+      ],
+    },
+    th: {
+      title: 'ปีชง วันเกิดของคุณ และความฝันเพิ่มอีก 72 เรื่อง',
+      notes: [
+        'ใหม่: หน้าปีชง ดูได้ว่าปีนักษัตรของคุณชงกับปี 2570 หรือปีไหนๆ ไหม ทั้งแบบไทยและแบบจีน พร้อมวิธีแก้ชงที่คนนิยมทำ',
+        'ใหม่: หน้าวันเกิดของคุณ มีพระประจำวันเกิด บทสวด สีประจำวัน และพระธาตุประจำปีเกิด',
+        'ทำนายฝัน: พิมพ์เล่าเหมือนเล่าให้เพื่อนฟังได้เลย ตอนนี้มี 125 เรื่อง และหน้าลางก็ค้นแบบเดียวกันได้',
+        'ชื่อและเลขมงคล: เบอร์ที่ขึ้นต้นด้วย +66 ทะเบียนรถ และชื่อที่มีคำนำหน้า ได้ผลถูกต้องแล้ว เช็กบ้านเลขที่กับเลขบัญชีได้ บอกว่าควรเปลี่ยนตรงไหน และเทียบกันได้ถึง 10 รายการ',
+        'วันมงคลแบบญี่ปุ่นตรงกับปฏิทินที่พิมพ์ในญี่ปุ่นแล้ว',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'More respectful Thai in Places to pray',
+      notes: [
+        'In the Thai version, the texts about kings, Buddha images, monks and gods now use the proper respectful words.',
+        'This is the first part. The rest of the Thai is being checked too.',
+      ],
+    },
+    th: {
+      title: 'แก้คำในหน้าที่ไหว้ให้สุภาพขึ้น',
+      notes: [
+        'ข้อความเรื่องพระมหากษัตริย์ พระพุทธรูป พระสงฆ์ และเทพเจ้า ใช้คำที่ถูกต้องและให้เกียรติแล้ว',
+        'รอบนี้เป็นส่วนแรก ภาษาไทยส่วนอื่นกำลังตรวจอยู่',
+      ],
+    },
+  },
+  {
     date: '2026-12-21',
     en: {
       title: 'A bar at the bottom of the screen',
@@ -45,7 +106,7 @@ export const CHANGELOG: ChangeEntry[] = [
       title: 'แอป Android ตัวจริง',
       notes: [
         'แอป Android เป็นแอปจริงแล้ว ไม่มีแถบเบราว์เซอร์ด้านบน และใช้ได้แม้ไม่มีเน็ตตั้งแต่เปิดครั้งแรก',
-        'แอปดาวน์โหลดรุ่นใหม่ไว้เบื้องหลังแล้วเปลี่ยนให้เอง อัปเดตส่วนใหญ่จึงไม่ต้องติดตั้งใหม่',
+        'แอปดาวน์โหลดอัปเดตไว้เบื้องหลังแล้วเปลี่ยนให้เอง อัปเดตส่วนใหญ่จึงไม่ต้องติดตั้งใหม่',
         'สั่งพิมพ์ (พิมพ์ทั้งปี) และบันทึกไฟล์ในแอป Android ได้แล้ว',
         'เคยลงแอป Android ตัวเก่า? ย้ายรายชื่อคนที่บันทึกไว้ครั้งเดียว: กดดาวน์โหลดทั้งหมดในแอปตัวเก่า แล้วกดโหลดจากไฟล์ในแอปตัวใหม่',
       ],
@@ -66,7 +127,7 @@ export const CHANGELOG: ChangeEntry[] = [
       notes: [
         'มีการ์ด “แอปและการอัปเดต” ใหม่ ท้ายหน้าแรก เห็นได้ทั้งในมือถือและคอมพิวเตอร์',
         'ในการ์ดมีปุ่มดาวน์โหลดแอป Android หน้าดาวน์โหลด Android และลิงก์เว็บแอปสำหรับ iPhone พร้อมวิธีติดตั้งแต่ละแบบ',
-        'บอกด้วยว่าตอนนี้ใช้รุ่นไหน กดเช็กรุ่นใหม่ได้ และดูได้ว่าแต่ละรุ่นเปลี่ยนอะไร',
+        'บอกด้วยว่าตอนนี้ใช้เวอร์ชันไหน กดเช็กอัปเดตได้ และดูได้ว่าแต่ละเวอร์ชันเปลี่ยนอะไร',
       ],
     },
   },

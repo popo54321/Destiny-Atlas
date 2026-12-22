@@ -4,12 +4,12 @@ import { KEYS, useMonthState } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import Board from './Board.tsx'
-import { STARS, board, dayDirections, monthPeriod, nineStarChart, nineStarMonth, relation, solarYearMonth, type DayInfo, type NineStarChart } from './ninestar.ts'
+import { STARS, board, dayDirections, monthPeriod, nineStarChart, nineStarMonth, relation, boardsOn, type DayInfo, type NineStarChart } from './ninestar.ts'
 import { starName } from './reading.ts'
-import { MARK_TEXT, ROKUYO_TEXT } from './texts.ts'
+import { CHOKU_TEXT, MARK_TEXT, ROKUYO_TEXT, SPELL_TEXT } from './texts.ts'
 import { NINESTAR_WORDS, type NineStarWords } from './words.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
-import { MARK_SHORT, MARK_TH, NS_CAL, ROKUYO_SHORT, ROKUYO_TH } from './plainCalendar.ts'
+import { CHOKU_TH, MARK_SHORT, MARK_TH, NS_CAL, ROKUYO_SHORT, ROKUYO_TH, SPELL_SHORT, SPELL_TH, cellWord } from './plainCalendar.ts'
 import Tech from '../../calendar/Tech.tsx'
 import '../../calendar/calendar.css'
 import './ninestar.css'
@@ -23,6 +23,9 @@ const MONTHS: Record<Lang, string[]> = {
 }
 const WEEK: Record<Lang, string[]> = { en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], th: ['อา.', 'จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.'] }
 const ROK_CLASS: Record<string, string> = { 大安: 'rok-taian', 仏滅: 'rok-butsumetsu' }
+
+/** The most special days a cell shows; the rest are in the day's panel. */
+const CELL_MARKS = 3
 
 function useMe() {
   const who = usePerson()
@@ -54,8 +57,8 @@ export default function NineStarCalendar({ day: hook }: { day?: CalendarDayHook 
   const sel = selected ? days[selected - 1] : undefined
   const solar = useMemo(() => {
     if (!ok || !me) return []
-    const a = solarYearMonth(Date.UTC(ym.year, ym.month - 1, 1, 6))
-    const b = solarYearMonth(Date.UTC(ym.year, ym.month - 1, 28, 6))
+    const a = boardsOn({ ...ym, day: 1 })
+    const b = boardsOn({ ...ym, day: 28 })
     const ps = [monthPeriod(me.chart, a.year, a.month)]
     if (b.month !== a.month) ps.push(monthPeriod(me.chart, b.year, b.month))
     return ps
@@ -103,9 +106,10 @@ export default function NineStarCalendar({ day: hook }: { day?: CalendarDayHook 
             <button key={d.date.day} className={`day ${ROK_CLASS[d.rokuyo] ?? ''} feel-${feel} ${selected === d.date.day ? 'selected' : ''}${hook?.mark?.(isoOf(d.date)) ? ` ${hook.mark(isoOf(d.date))}` : ''}`} onClick={() => { setSelected(d.date.day); hook?.onPick(isoOf(d.date)) }}>
               <span className="date">{d.date.day}</span>
               <span className={`plain-word ${ROKUYO_SHORT[d.rokuyo]?.tone ?? ''}`} title={d.rokuyo}>{tr(ROKUYO_SHORT[d.rokuyo]?.word ?? { en: d.rokuyo }, lang)}</span>
-              {d.marks.map((m) => (
-                <span key={m} className={`ns-mark ${MARK_TEXT[m].good ? 'good' : 'bad'}`} title={m}>{tr(MARK_SHORT[m] ?? { en: m }, lang)}</span>
+              {d.marks.slice(0, CELL_MARKS).map((m) => (
+                <span key={m} className={`ns-mark ${MARK_TEXT[m].good ? 'good' : 'bad'}`} title={`${tr(MARK_SHORT[m], lang)} ${m}`}>{tr(cellWord(m), lang)}</span>
               ))}
+              {d.marks.length > CELL_MARKS && <span className="ns-mark more">{NS_CAL[lang].more(d.marks.length - CELL_MARKS)}</span>}
               <span className="cal-term" title={starName(d.star, w)}>
                 <span style={{ color: STARS[d.star].hex }}>{STARS[d.star].ja.slice(0, 2)}</span> {d.rokuyo}
               </span>
@@ -158,6 +162,14 @@ export function DayDetail({ d, me, w, lang }: { d: DayInfo; me?: NineStarChart; 
           <b>{tr(MARK_SHORT[m] ?? { en: m }, lang)}:</b> {(th ? MARK_TH : MARK_TEXT)[m].text}{dot} <span className="cal-term">{m} ({(th ? MARK_TH : MARK_TEXT)[m].en})</span>
         </p>
       ))}
+      {d.spells.map((s) => (
+        <p key={s} className={SPELL_TEXT[s].good ? 'good-text' : 'bad-text'}>
+          <b>{tr(SPELL_SHORT[s], lang)}:</b> {(th ? SPELL_TH : SPELL_TEXT)[s].text}{dot} <span className="cal-term">{s} ({(th ? SPELL_TH : SPELL_TEXT)[s].en})</span>
+        </p>
+      ))}
+      <p>
+        <b>{pc.building}:</b> {(th ? CHOKU_TH : CHOKU_TEXT)[d.choku].text}{dot} <span className="cal-term">十二直 {d.choku} ({(th ? CHOKU_TH : CHOKU_TEXT)[d.choku].en})</span>
+      </p>
       {me && (
         <p className="personal">
           <b>{pick(W, lang).forYou}</b> {pc.you[feelOf(me, d)]}
@@ -166,7 +178,7 @@ export function DayDetail({ d, me, w, lang }: { d: DayInfo; me?: NineStarChart; 
       <Board board={board(d.star)} title={pick(W, lang).dayBoardForShort} mine={me?.honmei} dirs={dirs} plain lang={lang} />
       <Tech art={pc.art}>
         <p>
-          {pc.dayStar}: <b style={{ color: STARS[d.star].hex }}>{starName(d.star, w)}</b> · {d.ganzhi}日 · {pick(W, lang).lunar} {d.lunar.month}/{d.lunar.day}
+          {pc.dayStar}: <b style={{ color: STARS[d.star].hex }}>{starName(d.star, w)}</b> · {d.ganzhi}日 · {pick(W, lang).lunar} {d.lunar.leap ? pc.leap : ''}{d.lunar.month}/{d.lunar.day}
         </p>
         {me && <p>{th ? `ดาวประจำวันกับ ${STARS[me.honmei].ja} ของคุณ: ${w.relation[relation(me.honmei, d.star)]}` : `The day star and your ${STARS[me.honmei].ja} meet as ${w.relation[relation(me.honmei, d.star)]}.`}</p>}
       </Tech>

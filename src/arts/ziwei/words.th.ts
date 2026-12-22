@@ -85,6 +85,7 @@ export const TH: ZiweiWords = {
   palaceLabel: (p) => `${p} ${tam(p)}`,
   palaceRef: (p) => tam(p),
   brightNote: (kind, b) => (kind === 'strong' ? ` ที่นี่ดาวอยู่ในระดับ${b} ด้านดีจึงออกมาง่าย` : ` ที่นี่ดาวอยู่ในระดับ${b} ข้อดีจึงต้องใช้แรงมากขึ้นกว่าจะออกมา`),
+  harshNote: { tame: ' ตรงนี้ไม่ค่อยก่อเรื่อง', rough: ' ตรงนี้แรง ให้ระวัง' },
   who: (likes) => (likes.length > 1 ? `ส่วนผสมของ${list(likes)}` : (likes[0] ?? 'คนที่สิ่งรอบตัวหล่อหลอมขึ้นมา')),
   gifts: (g) => (g.length > 1 ? `${g.slice(0, -1).join(' ')} รวมทั้ง${g[g.length - 1]}` : (g[0] ?? 'การปรับตัว')),
   areaNone: 'เรื่องนี้ขึ้นอยู่กับสิ่งที่คุณลงมือทำเป็นหลัก',

@@ -1,6 +1,23 @@
-// The Signs page's filters: by topic and by tradition.
+// The Signs page's search and filters: by words, by topic and by tradition.
+import { search, searchIndex, type SearchIndex, type SearchOptions } from '../../core/text/search.ts'
+import { SIGN_WORDS } from '../../sections/signs/searchWords.ts'
 import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
 import { SIGN_TOPICS, TRADITIONS, type Sign, type SignTopic, type Tradition } from '../../sections/signs/types.ts'
+
+/** Every phrase a sign answers to: its names, its local names and its search words. */
+export const signIndex = (list: readonly Sign[], options?: SearchOptions): SearchIndex =>
+  searchIndex(list.map((s) => ({ id: s.id, words: [s.names.en, s.names.th, ...(s.names.local?.flatMap((n) => n.text.split(/[・/、 ]/)) ?? []), ...(SIGN_WORDS[s.id] ?? [])] })), options)
+
+let made: { list: readonly Sign[]; index: SearchIndex } | null = null
+
+/** The signs a query is about, best first, and the words we think were meant if the spelling was off. Empty: all of them. */
+export function searchSigns(list: readonly Sign[], query: string): { found: Sign[]; meant?: string[] } {
+  if (!query.trim()) return { found: [...list] }
+  if (made?.list !== list) made = { list, index: signIndex(list) }
+  const { ids, meant, empty } = search(made.index, query)
+  if (empty) return { found: [...list] }
+  return { found: ids.flatMap((id) => list.filter((s) => s.id === id)), meant }
+}
 
 /** The signs that match the filters (null means any), in the list's order. */
 export function filterSigns(list: readonly Sign[], topic: SignTopic | null, tradition: CultureFilter<Tradition>): Sign[] {

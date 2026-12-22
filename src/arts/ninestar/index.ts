@@ -21,7 +21,7 @@ export const ninestar: ArtModule = {
   goodDays: japaneseDay,
   match: { read: (a, b, purpose, { lang }) => nineStarMatch(a, b, purpose, lang), skip: 'unread' },
   export: nineStarExport,
-  exportSize: { perDay: 230, profile: 1600 },
+  exportSize: { perDay: 260, profile: 1600 },
   lucky: ninestarLucky,
   yearAhead: { month: nineStarYaMonth, keyDates: nineStarYaEvents },
   dayDirection: nineStarDirection,

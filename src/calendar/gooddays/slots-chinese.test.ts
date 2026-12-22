@@ -210,3 +210,17 @@ describe('speed', () => {
       expect(ms).toBeLessThan(600)
     })
 })
+
+describe('Feng shui: building and moving warnings (J24)', () => {
+  const warn = (iso: string, purpose: string) => day('flyingstars', iso, purpose)!.warnings.join(' ')
+  it('name the Grand Duke for building and moving, not for a trip', () => {
+    expect(warn('2027-05-10', 'renovation')).toContain('太歲')
+    expect(warn('2027-05-10', 'move')).toContain('太歲')
+    expect(warn('2027-05-10', 'travel')).not.toContain('太歲')
+  })
+  it('count the ruling star by the 20 years the day falls in', () => {
+    const text = (y: number) => Array.from({ length: 9 }, (_, i) => JSON.stringify(day('flyingstars', `${y}-06-0${i + 1}`, 'any'))).join(' ')
+    expect(text(2023)).toContain('Period 8 (2004–2023)')
+    expect(text(2026)).toContain('Period 9 (2024–2043)')
+  })
+})

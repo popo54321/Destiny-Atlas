@@ -26,7 +26,7 @@
           "value": "Fire"
         }
       ],
-      "headline": "Sun in Aries, Moon in Gemini and Gemini rising. Strongest element: Fire.",
+      "headline": "You are bold, direct and pioneering at heart (your star sign is Aries), and to feel at ease you need conversation and variety. You have a strong streak of get-up-and-go.",
       "id": "western",
       "name": "Western astrology",
       "native": "Tropical natal chart"
@@ -54,7 +54,7 @@
           "value": "6, Venus"
         }
       ],
-      "headline": "Life Path 15/6, The Nurturer, with Expression 12/3 and Soul Urge 9. 2026 is your Personal Year 11/2: a year of patience and partnership.",
+      "headline": "You are a natural carer: warm and responsible, with a talent for self-expression, creativity and social life. For you, 2026 is a slower year for patience and teamwork.",
       "id": "numerology",
       "name": "Numerology",
       "native": "Pythagorean"
@@ -96,7 +96,7 @@
           "value": "ไฟ"
         }
       ],
-      "headline": "ดาวอาทิตย์ในราศีเมษ ดาวจันทร์ในราศีเมถุน และลัคนาราศีเมถุน ธาตุที่เด่นที่สุดคือธาตุไฟ",
+      "headline": "ลึกๆ แล้วคุณเป็นคนกล้า ตรงไปตรงมา และชอบบุกเบิก (ราศีเกิดของคุณคือราศีเมษ) เวลาจะสบายใจ คุณต้องได้คุยและได้เจอเรื่องหลากหลาย และในตัวคุณมีความใจสู้และความกระตือรือร้นอยู่มาก",
       "id": "western",
       "name": "โหราศาสตร์ตะวันตก",
       "native": "ดวงกำเนิดแบบทรอปิคอล"
@@ -124,7 +124,7 @@
           "value": "6 ดาวศุกร์"
         }
       ],
-      "headline": "เลขเส้นทางชีวิต 15/6 ผู้ดูแล กับเลขแสดงออก 12/3 และเลขหัวใจ 9 ปี 2026 เป็นเลขปีส่วนตัว 11/2 ของคุณ ปีแห่งความอดทนและการเป็นคู่",
+      "headline": "คุณเป็นผู้ดูแลโดยธรรมชาติ อบอุ่นและรับผิดชอบ มีพรสวรรค์ด้านการแสดงออก ความคิดสร้างสรรค์ และชีวิตสังคม สำหรับคุณ ปี 2026 เป็นปีที่ช้าลง เหมาะกับความอดทนและการทำงานเป็นทีม",
       "id": "numerology",
       "name": "เลขศาสตร์",
       "native": "พีทาโกรัส"
@@ -166,7 +166,7 @@
           "value": "Fire"
         }
       ],
-      "headline": "Sun in Scorpio, Moon in Aries and Leo rising. Strongest element: Fire.",
+      "headline": "You are intense, deep and private at heart (your star sign is Scorpio), and to feel at ease you need action and room to move. You have a strong streak of get-up-and-go.",
       "id": "western",
       "name": "Western astrology",
       "native": "Tropical natal chart"
@@ -194,7 +194,7 @@
           "value": "3, Jupiter"
         }
       ],
-      "headline": "Life Path 21/3, The Communicator, with Expression 16/7 and Soul Urge 21/3. 2026 is your Personal Year 6: a year of home, love and responsibility.",
+      "headline": "You are a natural communicator: lively and creative, with a talent for study, reflection and inner growth. For you, 2026 is a year centred on home, family and love.",
       "id": "numerology",
       "name": "Numerology",
       "native": "Pythagorean"
@@ -236,7 +236,7 @@
           "value": "ไฟ"
         }
       ],
-      "headline": "ดาวอาทิตย์ในราศีพิจิก ดาวจันทร์ในราศีเมษ และลัคนาราศีสิงห์ ธาตุที่เด่นที่สุดคือธาตุไฟ",
+      "headline": "ลึกๆ แล้วคุณเป็นคนเข้มข้น ลึกซึ้ง และเก็บตัว (ราศีเกิดของคุณคือราศีพิจิก) เวลาจะสบายใจ คุณต้องได้ลงมือทำและมีที่ให้ขยับตัว และในตัวคุณมีความใจสู้และความกระตือรือร้นอยู่มาก",
       "id": "western",
       "name": "โหราศาสตร์ตะวันตก",
       "native": "ดวงกำเนิดแบบทรอปิคอล"
@@ -264,7 +264,7 @@
           "value": "3 ดาวพฤหัสบดี"
         }
       ],
-      "headline": "เลขเส้นทางชีวิต 21/3 นักสื่อสาร กับเลขแสดงออก 16/7 และเลขหัวใจ 21/3 ปี 2026 เป็นเลขปีส่วนตัว 6 ของคุณ ปีแห่งบ้าน ความรัก และความรับผิดชอบ",
+      "headline": "คุณเป็นนักสื่อสารโดยธรรมชาติ มีชีวิตชีวาและสร้างสรรค์ มีพรสวรรค์ด้านการเรียนรู้ การใคร่ครวญ และการเติบโตข้างใน สำหรับคุณ ปี 2026 เป็นปีที่หมุนรอบบ้าน ครอบครัว และความรัก",
       "id": "numerology",
       "name": "เลขศาสตร์",
       "native": "พีทาโกรัส"
@@ -291,14 +291,14 @@
         },
         {
           "label": "Moon",
-          "value": "Capricorn"
+          "value": "Sagittarius / Capricorn"
         },
         {
           "label": "Strongest element",
-          "value": "Earth"
+          "value": "Water"
         }
       ],
-      "headline": "Sun in Pisces and Moon in Capricorn. Strongest element: Earth.",
+      "headline": "You are imaginative, compassionate and spiritual at heart (your star sign is Pisces), and your birth time would show what helps you feel at ease. You have a strong streak of deep feeling.",
       "id": "western",
       "name": "Western astrology",
       "native": "Tropical natal chart"
@@ -326,7 +326,7 @@
           "value": "2, Moon"
         }
       ],
-      "headline": "Life Path 15/6, The Nurturer, with Expression 26/8 and Soul Urge 10/1. 2026 is your Personal Year 5: a year of change and freedom.",
+      "headline": "You are a natural carer: warm and responsible, with a talent for achievement, money and authority. For you, 2026 is a year of change, travel and surprises.",
       "id": "numerology",
       "name": "Numerology",
       "native": "Pythagorean"
@@ -340,7 +340,7 @@
     },
     {
       "kind": "note",
-      "text": "Cheiro links 2 to Moon. In your birth chart Moon is in Capricorn (in detriment, so its gifts come with effort). Read the number’s themes through that placement.",
+      "text": "Cheiro links 2 to Moon. In your birth chart Moon is in Capricorn. Read the number’s themes through that placement.",
       "title": "Your Cheiro birth number 2 and Moon"
     }
   ]
@@ -358,14 +358,14 @@
         },
         {
           "label": "ดาวจันทร์",
-          "value": "ราศีมังกร"
+          "value": "ราศีธนู / ราศีมังกร"
         },
         {
           "label": "ธาตุที่เด่นที่สุด",
-          "value": "ดิน"
+          "value": "น้ำ"
         }
       ],
-      "headline": "ดาวอาทิตย์ในราศีมีน และดาวจันทร์ในราศีมังกร ธาตุที่เด่นที่สุดคือธาตุดิน",
+      "headline": "ลึกๆ แล้วคุณเป็นคนช่างจินตนาการ มีเมตตา และสนใจเรื่องจิตใจ (ราศีเกิดของคุณคือราศีมีน) ในตัวคุณมีความรู้สึกที่ลึกซึ้งอยู่มาก",
       "id": "western",
       "name": "โหราศาสตร์ตะวันตก",
       "native": "ดวงกำเนิดแบบทรอปิคอล"
@@ -393,7 +393,7 @@
           "value": "2 ดาวจันทร์"
         }
       ],
-      "headline": "เลขเส้นทางชีวิต 15/6 ผู้ดูแล กับเลขแสดงออก 26/8 และเลขหัวใจ 10/1 ปี 2026 เป็นเลขปีส่วนตัว 5 ของคุณ ปีแห่งความเปลี่ยนแปลงและอิสรภาพ",
+      "headline": "คุณเป็นผู้ดูแลโดยธรรมชาติ อบอุ่นและรับผิดชอบ มีพรสวรรค์ด้านความสำเร็จ เงิน และอำนาจ สำหรับคุณ ปี 2026 เป็นปีของความเปลี่ยนแปลง การเดินทาง และเรื่องเซอร์ไพรส์",
       "id": "numerology",
       "name": "เลขศาสตร์",
       "native": "พีทาโกรัส"
@@ -407,7 +407,7 @@
     },
     {
       "kind": "note",
-      "text": "ไคโรผูกเลข 2 กับดาวจันทร์ ในดวงกำเนิดของคุณ ดาวจันทร์อยู่ราศีมังกร (เป็นประ ข้อดีของดาวจึงต้องแลกด้วยความพยายาม) ให้อ่านความหมายของเลขผ่านตำแหน่งดาวนี้",
+      "text": "ไคโรผูกเลข 2 กับดาวจันทร์ ในดวงกำเนิดของคุณ ดาวจันทร์อยู่ราศีมังกร ให้อ่านความหมายของเลขผ่านตำแหน่งดาวนี้",
       "title": "เลขวันเกิดแบบไคโร 2 กับดาวจันทร์"
     }
   ]

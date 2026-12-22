@@ -39,6 +39,11 @@ export function place(lon: number, speed = 0): Placed {
     degree += 1
     minute = 0
   }
+  // A place a few seconds short of the next sign is still in this one: 29°59′, never 30°00′.
+  if (degree === 30) {
+    degree = 29
+    minute = 59
+  }
   return { lon: l, sign: SIGNS[signIndex], signIndex, degree, minute, speed, retrograde: speed < 0 }
 }
 
@@ -63,10 +68,10 @@ export function meanNode(d: Date): number {
   return norm(125.04452 - 1934.136261 * T + 0.0020708 * T * T + (T * T * T) / 450000)
 }
 
-/** Mean lunar apogee (Black Moon Lilith). */
+/** Mean lunar apogee (Black Moon Lilith): the mean perigee and half a turn more. */
 function meanLilith(d: Date): number {
   const T = centuries(d)
-  return norm(83.3532465 + 4069.0137287 * T - 0.01032 * T * T - (T * T * T) / 80053)
+  return norm(263.3532465 + 4069.0137287 * T - 0.01032 * T * T - (T * T * T) / 80053)
 }
 
 export function pointLon(p: Point, d: Date): number {

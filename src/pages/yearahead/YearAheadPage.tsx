@@ -9,6 +9,8 @@ import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
 import './yearahead.css'
 import { usePerson } from '../../people/usePerson.ts'
+import type { TabProps } from '../../sections/types.ts'
+import { BIRTH_WORDS } from '../birth/words.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { filterYear, fmtYmd, yearAhead, yearArts, type YaMonth } from '../../yearahead/yearAhead.ts'
 import type { YearAhead } from '../../yearahead/types.ts'
@@ -314,7 +316,21 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
   )
 }
 
-export default function YearAheadPage() {
+/** The way to the clash-year page (ปีชง, ROADMAP J28), shown with or without a birth chart. */
+function ClashYearLink({ go }: { go?: (tab: string) => void }) {
+  const w = pick(BIRTH_WORDS).fromYearAhead
+  if (!go) return null
+  return (
+    <p className="card ya-chong">
+      <span>{w.text}</span>{' '}
+      <button type="button" className="btn secondary" onClick={() => go('chong')}>
+        {w.button}
+      </button>
+    </p>
+  )
+}
+
+export default function YearAheadPage({ go }: Partial<TabProps>) {
   usePageArt(null)
   const who = usePerson()
   const [lang] = useLang()
@@ -360,6 +376,7 @@ export default function YearAheadPage() {
             {pick(W).enterBirthDetails}
           </a>
         </div>
+        <ClashYearLink go={go} />
       </div>
     )
   }
@@ -418,6 +435,7 @@ export default function YearAheadPage() {
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
       {shownCount > 0 && <YearCard ya={ya} one={one} arts={shownArts} lang={lang} onPrint={() => setPrinting(true)} />}
+      <ClashYearLink go={go} />
 
       {silent.length > 0 && !hasMonths && <Silent arts={silent} timeKnown={person.timeKnown} lang={lang} />}
 

@@ -153,7 +153,8 @@ describe('the hours', () => {
     expect(h.read).toBe(true)
     expect(h.good.length).toBeLessThanOrEqual(2)
     for (const g of h.good) expect(g.slot.to).toBeGreaterThan(600)
-    expect(dayHours(ask('art:ziwei'), null, 600).read).toBe(false)
+    // Numerology reads the day as a whole and has no hours.
+    expect(dayHours(ask('art:numerology'), null, 600).read).toBe(false)
   })
 })
 

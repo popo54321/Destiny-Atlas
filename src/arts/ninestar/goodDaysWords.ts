@@ -2,10 +2,16 @@
 // star and the lucky directions (calendar/gooddays/words.ts and words.plain.ts put them under
 // `japanese`). The plain set keeps the art's term after an invisible mark.
 import { cap, withTerm } from '../../calendar/gooddays/term.ts'
-import { PALACE_EN, type Palace, type Rokuyo } from './ninestar.ts'
+import { PALACE_EN, type Choku, type Palace, type Rokuyo } from './ninestar.ts'
 
-export type JapanMark = 'tensha' | 'ichiryuLoan' | 'ichiryu' | 'ichiryuFuneral' | 'fujoju' | 'fujojuPlain' | 'sanrinbo' | 'sanrinboMove' | 'tora' | 'toraWedding' | 'toraFuneral' | 'miWedding'
+export type JapanMark = 'tensha' | 'ichiryuLoan' | 'ichiryu' | 'ichiryuFuneral' | 'fujoju' | 'fujojuPlain' | 'sanrinbo' | 'sanrinboMove' | 'tora' | 'toraWedding' | 'toraFuneral' | 'miWedding' | 'kinoene' | 'kishuku' | 'kishukuWedding' | 'tsuchi' | 'tsuchiMild' | 'doyo' | 'doyoMild' | 'tenichi'
 export type KokuPart = 'night' | 'on' | 'first' | 'second' | null
+
+export interface DayOnly {
+  p: Palace
+  month: boolean
+  year: boolean
+}
 
 export interface NineStarGdWords {
   taian: (r: Rokuyo) => string
@@ -20,6 +26,8 @@ export interface NineStarGdWords {
   butsumetsu: (r: Rokuyo) => string
   mark: Record<JapanMark, string>
   mi: (strong: boolean) => string
+  /** The day officer (十二直) on a day it helps or hinders building work, or moving house. */
+  choku: (c: Choku, good: boolean, move: boolean) => string
   starSupports: (star: string, mine: string) => string
   starSame: (star: string) => string
   starControls: (star: string, mine: string) => string
@@ -27,9 +35,13 @@ export interface NineStarGdWords {
   moveDirections: (ps: Palace[]) => string
   yearMonthDirections: (ps: Palace[]) => string
   travelDirections: (ps: Palace[]) => string
+  /** Directions good on the day's board but bad on the month's or the year's: for a day trip only. */
+  travelDayOnly: (ds: DayOnly[]) => string
   /** The 六曜's good hours in words; undefined for 仏滅, which has none. */
   rokuyoTime: Record<Rokuyo, string | undefined>
   best: (r: Rokuyo, heads: Palace[] | null) => string
+  /** 赤口 on a day that is lucky for a stronger reason: noon if there is a choice. */
+  bestNoon: (r: Rokuyo, heads: Palace[] | null) => string
   /** One note per stretch, in the order of ROKUYO_HOURS in goodDays.ts. */
   rokuyoHours: Record<Rokuyo, string[]>
   tomobikiFuneralHour: string
@@ -43,6 +55,12 @@ const rk = (r: Rokuyo) => `${r} ${ROKUYO_EN[r]}`
 /** The twelve 刻 (two-hour periods on the modern clock, 子 from 23:00). */
 const KOKU = ['子 Rat', '丑 Ox', '寅 Tiger', '卯 Rabbit', '辰 Dragon', '巳 Snake', '午 Horse', '未 Goat', '申 Monkey', '酉 Rooster', '戌 Dog', '亥 Pig']
 const dirs = (ps: Palace[]) => ps.map((p) => PALACE_EN[p]).join(', ')
+
+const CHOKU_EN: Record<Choku, string> = { 建: 'Build', 除: 'Clear out', 満: 'Full', 平: 'Level', 定: 'Settle', 執: 'Hold', 破: 'Break', 危: 'Danger', 成: 'Complete', 収: 'Take in', 開: 'Open', 閉: 'Shut' }
+const chokuTerm = (c: Choku) => `十二直 ${c} ${CHOKU_EN[c]}`
+const chokuText = (good: boolean, move: boolean) => (good ? `The old almanac calls this a good day to ${move ? 'move house' : 'build or repair'}.` : `The old almanac says not to ${move ? 'move house' : 'build or repair'} today.`)
+const dayOnly = (ds: DayOnly[]) => ds.map((d) => `${PALACE_EN[d.p]} (bad for you ${d.month && d.year ? 'this month and this year' : d.month ? 'this month' : 'this year'})`).join(', ')
+const DAY_ONLY = (ds: DayOnly[]) => `For a day trip only: ${dayOnly(ds)}. ${ds.length > 1 ? 'These directions are' : 'This direction is'} lucky today, but do not stay the night there.`
 
 export const NINESTAR_GD_EN: NineStarGdWords = {
   taian: (r) => `${rk(r)}: the best of the six days, good for everything.`,
@@ -68,8 +86,17 @@ export const NINESTAR_GD_EN: NineStarGdWords = {
     toraWedding: '寅の日 Tiger day: avoided for weddings (the bride may “come home”).',
     toraFuneral: '寅の日 Tiger day: avoided for funerals (death may “return”).',
     miWedding: '巳の日: some avoid weddings, as Benzaiten is jealous.',
+    kinoene: '甲子の日 Rat day of Daikokuten, god of wealth, and the first day of the 60-day round: good for new starts.',
+    kishuku: '鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.',
+    kishukuWedding: '鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.',
+    tsuchi: '犯土 No-digging days: the earth is left alone, so no digging, wells or planting.',
+    tsuchiMild: '犯土 No-digging days: indoor work is fine, but put off anything that digs up the ground.',
+    doyo: '土用 The earth god’s season: no digging, foundations or first pillars.',
+    doyoMild: '土用 The earth god’s season: indoor work is fine, but put off digging, foundations and wall plastering.',
+    tenichi: '天一天上: the old direction god is up in heaven, so no direction is closed because of him.',
   },
   mi: (strong) => `${strong ? '己巳の日' : '巳の日'} Snake day of Benzaiten: good for money and the arts${strong ? ', the strongest of them (every 60 days)' : ''}.`,
+  choku: (c, good, move) => `${chokuTerm(c)}: ${chokuText(good, move)}`,
   starSupports: (star, mine) => `The day star ${star} supports your main star ${mine}.`,
   starSame: (star) => `The day star ${star} is the same element as your main star.`,
   starControls: (star, mine) => `The day star ${star} controls your main star ${mine}: a day of pressure for you.`,
@@ -77,6 +104,7 @@ export const NINESTAR_GD_EN: NineStarGdWords = {
   moveDirections: (ps) => `Lucky directions to move towards (year, month and day all agree): ${dirs(ps)}.`,
   yearMonthDirections: (ps) => `Lucky directions this year and month: ${dirs(ps)} (not lucky on this day itself).`,
   travelDirections: (ps) => `Lucky directions to travel towards today: ${dirs(ps)}.`,
+  travelDayOnly: DAY_ONLY,
   rokuyoTime: {
     大安: 'any time of day (大安 is good all day)',
     先勝: 'the morning, before noon (先勝: “the early one wins”)',
@@ -86,6 +114,7 @@ export const NINESTAR_GD_EN: NineStarGdWords = {
     仏滅: undefined,
   },
   best: (r, heads) => `${NINESTAR_GD_EN.rokuyoTime[r]}${heads ? `; head ${dirs(heads)}` : ''}`,
+  bestNoon: (r, heads) => `any time, but around noon (11:00–13:00) if you can choose (${r})${heads ? `; head ${dirs(heads)}` : ''}`,
   rokuyoHours: {
     大安: ['大安: good all day'],
     先勝: ['先勝: before noon is lucky', '先勝: afternoon, before the bad stretch', '先勝: the unlucky afternoon', '先勝: evening, after the bad stretch'],
@@ -137,14 +166,25 @@ export const NINESTAR_GD_PLAIN_EN: NineStarGdWords = {
     toraWedding: withTerm('Weddings are avoided on a tiger day (the bride may “come home”).', '寅の日'),
     toraFuneral: withTerm('Funerals are avoided on a tiger day (death may “come back”).', '寅の日'),
     miWedding: withTerm('Some people avoid weddings today, as the goddess Benzaiten is jealous.', '巳の日'),
+    kinoene: withTerm('The day of Daikokuten, god of wealth, and the first day of a 60-day round: good for new starts.', '甲子の日 Rat day'),
+    kishuku: withTerm('The demon stays at home today and troubles nobody, so it is lucky for almost everything.', '鬼宿日'),
+    kishukuWedding: withTerm('Lucky for almost everything else, but many people avoid weddings and engagements today.', '鬼宿日'),
+    tsuchi: withTerm('A week when the earth is left alone: no digging, wells or planting.', '犯土'),
+    tsuchiMild: withTerm('A week when the earth is left alone: indoor work is fine, but put off anything that digs up the ground.', '犯土'),
+    doyo: withTerm('The earth god’s season before the weather turns: no digging, foundations or first pillars.', '土用'),
+    doyoMild: withTerm('The earth god’s season before the weather turns: indoor work is fine, but put off digging, foundations and wall plastering.', '土用'),
+    tenichi: withTerm('The old direction god is up in heaven these days, so no direction is closed because of him.', '天一天上'),
   },
   mi: (strong) => withTerm(`A day of the goddess Benzaiten: good for money and the arts${strong ? ', and the strongest of them (every 60 days)' : ''}.`, strong ? '己巳の日 Snake day' : '巳の日 Snake day'),
+  choku: (c, good, move) => withTerm(chokuText(good, move), chokuTerm(c)),
+  travelDayOnly: (ds) => withTerm(DAY_ONLY(ds), '月盤 年盤 month and year boards'),
   starSupports: (star, mine) => withTerm("The day's energy supports you.", `day star ${star}, your main star ${mine} (九星 Nine Star Ki)`),
   starSame: (star) => withTerm("The day's energy matches yours.", `day star ${star} (九星 Nine Star Ki)`),
   starControls: (star, mine) => withTerm("The day's energy presses on you: a day of pressure.", `day star ${star}, your main star ${mine} (九星 Nine Star Ki)`),
   noDirection: withTerm('No direction is lucky for you both this year and this month, so a move now goes against your Japanese stars.', '九星 Nine Star Ki'),
   rokuyoTime: ROKUYO_TIME,
   best: (r, heads) => withTerm(`${cap(ROKUYO_TIME[r] ?? '')}${heads ? `; head ${dirs(heads)}` : ''}`, rk(r)),
+  bestNoon: (r, heads) => withTerm(`Any time, but around noon (11:00–13:00) if you can choose${heads ? `; head ${dirs(heads)}` : ''}`, rk(r)),
   rokuyoHours: mapHours(NINESTAR_GD_EN.rokuyoHours),
   tomobikiFuneralHour: splitHead(NINESTAR_GD_EN.tomobikiFuneralHour),
   butsumetsuRitesHour: splitHead(NINESTAR_GD_EN.butsumetsuRitesHour),

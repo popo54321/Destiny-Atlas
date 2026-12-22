@@ -3,11 +3,20 @@
 import type { Element } from '../../core/luoshu/index.ts'
 import type { FormationId, MansionStar, Mountain, NatalChart, Palace, Star, Timeliness } from './flyingstars.ts'
 import type { ROOM_TEXT, FlyingStarText } from './texts.ts'
+import type { HomeAdvice, LayoutMood, VisitKind } from './home.types.ts'
 
 export type Group = 'East' | 'West'
 
 /** What a part of the home is good for, decided by the rules in reading.ts. */
 export type GoodFor = 'both' | 'work' | 'rest' | 'everyday'
+
+/** What the lighter visiting stars bring to the parts of a home, for one line of the plain reading. */
+export interface VisitSummary {
+  good: { p: Palace; use: 'one' | 'four' | 'six' | 'eight' | 'nine' }[]
+  /** Where quarrels (3) and loss (7) sit; none when they are in the middle. */
+  quarrel?: Palace
+  loss?: Palace
+}
 
 export type Activity = 'move' | 'renovate' | 'start'
 
@@ -57,6 +66,8 @@ export interface FlyingStarsWords {
   elementCure: Record<Element, string>
   plainKua: Record<Star, { image: string; short: string }>
   plainFormation: Record<FormationId, string>
+  /** A pattern that belonged to an earlier 20 years, in plain words; the others keep plainFormation. */
+  pastFormation: (f: FormationId, from: number, to: number) => string
   plainNotes: string[]
   /** The twelve animals, from the Rat. */
   animal: string[]
@@ -77,18 +88,9 @@ export interface FlyingStarsWords {
     quarrel: string
     centre: string
   }
-  visit: {
-    fiveOnHeavy: string
-    five: string
-    twoOnFive: string
-    two: string
-    period: string
-    threeOnTwo: string
-    sevenOnThree: string
-    nineOnEarth: string
+  visit: Record<Exclude<VisitKind, 'taiSui' | 'breaker'>, string> & {
     taiSui: (zh: string) => string
     breaker: (kind: 'year' | 'month', zh: string) => string
-    sanSha: string
   }
 
   kuaCore: {
@@ -113,8 +115,18 @@ export interface FlyingStarsWords {
   affliction: (a: AfflictionFacts) => string
   chartSummary: (c: NatalChart) => string
   sectorsPlain: (o: { b1: Palace; b2: Palace; use: GoodFor; weakest: Palace; weak: boolean; heavy: boolean }) => string[]
-  yearPlain: (o: { year: number; five: Palace; two: Palace; avoid: Palace[]; taiSui: Palace; sanSha: Palace; lift: Palace[] }) => string[]
-  monthPlain: (o: { start: number; five: Palace; two: Palace; overlap: Palace[] }) => string[]
+  yearPlain: (o: { year: number; five: Palace; two: Palace; avoid: Palace[]; taiSui: Palace; sanSha: Palace; lift: Palace[]; visits: VisitSummary }) => string[]
+  monthPlain: (o: { start: number; five: Palace; two: Palace; overlap: Palace[]; lift: Palace[]; visits: VisitSummary }) => string[]
+
+  /** The three answers a home begins with: sleep here, work here, leave this alone this year. */
+  now: {
+    title: (name: string) => string
+    sleep: (o: HomeAdvice) => string
+    work: (o: HomeAdvice) => string
+    leave: (o: HomeAdvice, year: number) => string
+    /** Which part of the home, against which way you face. */
+    note: string
+  }
 
   natal: {
     title: (name: string) => string
@@ -123,8 +135,9 @@ export interface FlyingStarsWords {
     method: (c: NatalChart) => string
     voidLine: (c: NatalChart) => string
     forms: (forms: FormationId[]) => string
-    formLine: (f: FormationId) => string
-    plain: (o: { name: string; facing: Palace; voidLine: boolean; tone: 'favourable' | 'challenging' | 'mixed' }) => string
+    /** `past` holds the years of a pattern that belonged to an earlier period. */
+    formLine: (f: FormationId, past: { period: Star; from: number; to: number } | null) => string
+    plain: (o: { name: string; facing: Palace; voidLine: boolean; mood: LayoutMood }) => string
   }
   rooms: {
     title: (name: string) => string
@@ -137,10 +150,12 @@ export interface FlyingStarsWords {
     money: (period: Star, at: Palace[]) => string
     people: (period: Star, at: Palace[]) => string
     quiet: (at: Palace[]) => string
+    /** Good for money or work, with a 5 beside it: one sentence for both. */
+    touchy: (at: Palace[]) => string
     overall: (best: Palace[], weakest: Palace[]) => string
     house: (o: { sitting: Palace; houseGroup: Group; houseGua: Star; group: Group; fits: boolean; back: MansionStar; front: MansionStar }) => string
     both: (bed: Palace[], desk: Palace[]) => string
-    plain: (o: { money: Palace[]; desk: Palace[]; people: Palace[]; bed: Palace[]; quiet: Palace[]; fits: boolean }) => string[]
+    plain: (o: { money: Palace[]; desk: Palace[]; people: Palace[]; bed: Palace[]; quiet: Palace[]; touchy: Palace[]; fits: boolean }) => string[]
   }
   year: {
     title: (name: string, year: number) => string
@@ -155,9 +170,9 @@ export interface FlyingStarsWords {
   }
   next: {
     title: (name: string, year: number) => string
-    p: (o: { five: Palace; two: Palace; m5: Star; f5: Star; m2: Star; f2: Star; sanSha: Palace }) => string
+    p: (o: { five: Palace; two: Palace; m5: Star; f5: Star; m2: Star; f2: Star; avoid: Palace[] }) => string
     plainTitle: (name: string) => string
-    plain: (o: { year: number; five: Palace; two: Palace; sanSha: Palace; sanShaCovered: boolean }) => string[]
+    plain: (o: { year: number; five: Palace; two: Palace; avoid: Palace[] }) => string[]
   }
   none: { title: string; p: string; plainTitle: string; plain: string }
   notes: { title: string; paragraphs: (centre: string) => string[]; plainTitle: string }

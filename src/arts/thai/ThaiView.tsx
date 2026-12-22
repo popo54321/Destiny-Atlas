@@ -1,3 +1,4 @@
+import { SIGN_TH } from '../../core/text/index.ts'
 import { useMemo } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import ReadingView from '../../reading/ReadingView.tsx'
@@ -50,7 +51,7 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
               <p>
                 {v.rising[0]}: <b>{th ? w.sign(chart.lagna.sign) : SIGN_EN[chart.lagna.sign]}</b>{' '}
                 <Note>
-                  {v.rising[1]} {th ? '' : S.SIGN_TH[chart.lagna.sign]} {chart.lagna.degree}°
+                  {v.rising[1]} {th ? '' : SIGN_TH[chart.lagna.sign]} {chart.lagna.degree}°
                 </Note>
               </p>
             )}
@@ -63,7 +64,9 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
               </p>
             ) : null}
             {!chart.timeKnown && <p className="small muted">{v.noTime}</p>}
-            {chart.timeKnown && !chart.lagna && <p className="small muted">{v.noPlace}</p>}
+            {chart.timeKnown && !chart.lagna && <p className="small muted">{chart.lagnaPolar ? w.core.polar : v.noPlace}</p>}
+            {chart.lagnaNear && <p className="small">{w.core.plainNear(chart.lagnaNear)}</p>}
+            {chart.lagnaTimes === 'latitude' && <p className="small muted">{w.core.lagnaAbroad}</p>}
             {chart.lagnaFrom === 'bangkok' && <p className="small muted">{v.bangkok}</p>}
             <p className="small muted">{v.legend}</p>
             <details className="tech small">
@@ -89,9 +92,9 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
                     <b>{th ? `ดาว${p.th}` : p.en}</b> <Note>{THAI_DIGIT[p.num]}{th ? '' : ` ${p.th}`}</Note>
                     <div className="small">{w.plainBody[p.key].label}</div>
                     <div className="small">
-                      {th ? `${v.inSign}${S.SIGN_TH[p.sign]}` : `${v.inSign} ${SIGN_EN[p.sign]}`}{' '}
+                      {th ? `${v.inSign}${SIGN_TH[p.sign]}` : `${v.inSign} ${SIGN_EN[p.sign]}`}{' '}
                       <Note>
-                        {th ? '' : `${S.SIGN_TH[p.sign]} `}
+                        {th ? '' : `${SIGN_TH[p.sign]} `}
                         {p.degree}°{String(p.minute).padStart(2, '0')}′
                       </Note>
                     </div>

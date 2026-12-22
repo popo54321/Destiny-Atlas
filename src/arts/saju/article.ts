@@ -61,7 +61,7 @@ export const saju: Article = {
       term: '대운 · 세운 · 삼재',
       paras: [
         'Each ten-year stretch (대운) brings a stem and branch for ten years, and the reader judges whether it brings the element that helps the chart (용신) or the one that works against it (기신). Each year has its own pillar too (세운, 歲運). Ages are a source of confusion: older books and many readers count in the traditional Korean age (세는나이), in which a baby is one at birth and everyone gains a year at New Year, while the law switched to the international age (만 나이) in June 2023.',
-        'The “three disasters” (삼재, 三災) come in a nine-year cycle in which three years in a row are counted as risky. Which years they are depends on the birth-year animal: people born in the years of the monkey, rat or dragon (申子辰), for instance, have them in the years of the tiger, rabbit and dragon. The three years are called entering (들삼재), staying (눌삼재) and leaving (날삼재). The three hard years belong to folk practice more than to the classical study, and many serious readers play it down, but it is widely known and some families still buy a talisman against them (부적) or visit a temple when one begins.',
+        'The “three disasters” (삼재, 三災) are three risky years in a row in every twelve, with nine clear years between. Which years they are depends on the birth-year animal: people born in the years of the monkey, rat or dragon (申子辰), for instance, have them in the years of the tiger, rabbit and dragon. The three years are called entering (들삼재), staying (눌삼재) and leaving (날삼재). The three hard years belong to folk practice more than to the classical study, and many serious readers play it down, but it is widely known and some families still buy a talisman against them (부적) or visit a temple when one begins.',
       ],
     },
     {
@@ -129,7 +129,7 @@ export const saju: Article = {
     { term: '원진', plain: 'Pairs that resent each other', meaning: 'Six pairs of branches said to resent each other, such as the rat (子) and the goat (未).' },
     { term: '공망', plain: 'Empty spots', meaning: 'The void: two branches read as empty for a given pillar.' },
     { term: '대운 · 세운', plain: 'Ten-year stretches and single years', meaning: 'Ten-year luck periods, and the pillar of each single year.' },
-    { term: '삼재', plain: 'Three hard years', meaning: 'Three risky years in a row, every nine years, set by the birth-year animal.' },
+    { term: '삼재', plain: 'Three hard years', meaning: 'Three risky years in a row in every twelve, with nine clear years between, set by the birth-year animal.' },
     { term: '궁합', plain: 'Marriage matching', meaning: 'Marriage matching: comparing two people’s charts.' },
     { term: '토정비결', plain: 'A New Year fortune book', meaning: 'A separate book of yearly fortunes, read at New Year, which does not use the four pillars.' },
   ],

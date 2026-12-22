@@ -1,6 +1,7 @@
 // The shapes of the words in words.ts, as types only. The Thai words import them
 // from here, so the English and Thai files no longer import each other.
 import type { Branch, Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
+import type { OwnPattern, PatternKey } from './pattern.ts'
 import type { StrengthLabel, Structure } from './strength.ts'
 import type { PillarKey } from './pillars.ts'
 import type { Verdict } from './flow.ts'
@@ -30,7 +31,7 @@ export interface StrengthFacts {
 }
 
 export type PatternFacts =
-  | { kind: 'own'; branch: Branch; zh: string; god: TenGod }
+  | { kind: 'own'; own: OwnPattern; branch: Branch; zh: string; god: TenGod }
   | { kind: 'revealed'; stem: Stem; branch: Branch; zh: string; god: TenGod }
   | { kind: 'main'; stem: Stem; zh: string; god: TenGod }
 
@@ -88,7 +89,7 @@ export interface BaziWords {
   relDetail: (r: RelFacts) => string
   palaceName: (zh: string, en: string) => string
   palaceMeaning: (zh: string, meaning: string) => string
-  patternName: (god: TenGod | null, en: string) => string
+  patternName: (key: PatternKey | null, en: string) => string
   patternDetail: (p: PatternFacts) => string
   reasoning: (f: StrengthFacts) => string[]
   flowNotes: (f: FlowNoteFacts) => string[]
@@ -96,10 +97,10 @@ export interface BaziWords {
   // ---------- Interpretation tables ----------
   dayMaster: Record<Stem, { image: string; nature: string; strengths: string; cautions: string }>
   nature: (s: Stem) => Nature
-  patternText: Record<TenGod, string>
+  patternText: Record<PatternKey, string>
   stemTip: Record<Stem, string>
   polarityPlain: Record<Polarity, string>
-  patternPlain: Record<TenGod, string[]>
+  patternPlain: Record<PatternKey, string[]>
   rolePlain: Record<TenGod, { trait: string; theme: string; tip: string }>
   missingRole: Record<string, string>
   areaShort: Record<PillarKey, string>
@@ -124,6 +125,8 @@ export interface BaziWords {
     plain1: (side: 'strong' | 'weak' | 'even', seasonSupports: boolean) => string
     plain2: (fav: Element[], unfav: Element) => string
     plain3: (side: 'strong' | 'weak' | 'even', missing: Element[]) => string
+    /** A chart almost all on one side can be read the opposite way (從格): say so, with the other way's elements. */
+    plainTwoWays: (side: 'strong' | 'weak', other: Element[]) => string
   }
   pattern: {
     title: string

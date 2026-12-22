@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { computeChart } from '../../chart/engine/chart.ts'
-import { rasiSvg, thaiChart } from './thai.ts'
+import { angles, norm, pointLon } from '../../astro/ephemeris.ts'
+import { S, rasiSvg, thaiChart } from './thai.ts'
 import { thaiReading, thaiText } from './reading.ts'
 import { plainProblems } from '../../reading/plainCheck.ts'
 import { EN } from './words.ts'
@@ -92,5 +93,81 @@ describe('Thai reading in Thai', () => {
     const r = thaiReading(thaiChart(po, today), 'th')
     expect(r.sections.find((s) => s.id === 'core')!.paragraphs[0]).toContain('พ.ศ. 2537')
     expect(r.sections.find((s) => s.id === 'periods')!.bullets!.join(' ')).toMatch(/25\d\d/)
+  })
+})
+
+describe('Rising sign by birth place', () => {
+  const born = (over: Partial<Parameters<typeof computeChart>[0]>) =>
+    thaiChart(computeChart({ date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', longitude: -0.1278, latitude: 51.5074, gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day', ...over }), today)
+
+  it("keeps the book's own table in Thailand", () => {
+    // The library's plain answer, with no table passed.
+    for (const [lat, lon] of [[13.75, 100.5], [18.79, 98.98], [7.88, 98.39], [15.24, 104.85]])
+      for (let h = 0; h < 24; h += 3) {
+        const c = born({ timeZone: 'Asia/Bangkok', latitude: lat, longitude: lon, time: { hour: h, minute: 10 } })
+        const { year, month, day } = S.momentDate(c.at)
+        const plain = S.ascendant({ at: c.at, sunrise: S.sunriseMinute({ year, month, day }, lat, lon)! })
+        expect(c.lagna!.longitude).toBe(plain)
+        expect(c.lagnaTimes).toBe('book')
+      }
+  })
+
+  it('gives a London birth the sign that was really rising', () => {
+    const c = born({})
+    expect(c.lagna!.sign).toBe(3) // Cancer; the Thai table gave Gemini
+    expect(c.lagnaTimes).toBe('latitude')
+  })
+
+  it('gives the sign really rising in far cities, but for the last degree or two at a border', () => {
+    const cities = [
+      ['Europe/London', 51.5, -0.13], ['America/New_York', 40.71, -74.01], ['Asia/Shanghai', 31.23, 121.47],
+      ['Australia/Sydney', -33.87, 151.21], ['Pacific/Auckland', -36.85, 174.76], ['Atlantic/Reykjavik', 64.15, -21.94], ['America/Los_Angeles', 34.05, -118.24],
+    ] as const
+    for (const [timeZone, latitude, longitude] of cities)
+      for (const month of [1, 4, 6, 10])
+        for (let hour = 0; hour < 24; hour += 2) {
+          const base = computeChart({ date: { year: 1990, month, day: 11 }, time: { hour, minute: 20 }, timeZone, latitude, longitude, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
+          const c = thaiChart(base, today)
+          const d = new Date(base.utcMillis)
+          const zero = pointLon('Sun', d) - c.planets.find((p) => p.key === 'sun')!.longitude / 60
+          const real = norm(angles(d, latitude, longitude).asc - zero)
+          const border = Math.min(real % 30, 30 - (real % 30))
+          if (border > 2) expect(c.lagna!.sign, `${timeZone} ${month} ${hour}`).toBe(Math.floor(real / 30))
+        }
+  })
+
+  it('says so when a pole is too near for a rising sign', () => {
+    const c = born({ timeZone: 'Europe/Oslo', latitude: 69.65, longitude: 18.96, date: { year: 1987, month: 3, day: 21 } })
+    expect(c.lagna).toBeUndefined()
+    expect(thaiReading(c).sections[0].plain!.join(' ')).toContain('near a pole')
+  })
+
+  it('warns when ten minutes would change the rising sign', () => {
+    const c = thaiChart(po, today) // Taurus 28°
+    expect(c.lagnaNear).toMatchObject({ sign: 2, when: 'later' })
+    expect(thaiReading(c).sections[0].plain!.join(' ')).toContain('Check your exact birth time')
+    expect(thaiReading(c, 'th').sections[0].plain!.join(' ')).toContain('เช็กเวลาเกิด')
+    const mid = born({ timeZone: 'Asia/Bangkok', latitude: 13.75, longitude: 100.5, date: { year: 1994, month: 4, day: 15 }, time: { hour: 8, minute: 40 } })
+    expect(mid.lagnaNear).toBeUndefined()
+  })
+})
+
+describe('Thai wheel, star number and inner planet', () => {
+  it('reads a year that lands on the centre as Jupiter', () => {
+    const c = thaiChart(po, new Date('2032-06-01T05:00:00Z'))
+    expect(c.taksaYear.landed).toBe(9)
+    const p = thaiReading(c).sections.find((s) => s.id === 'periods')!
+    expect(p.paragraphs[2]).toContain('Jupiter')
+    expect(p.plain![2]).toContain('growth, learning, mentors')
+  })
+  it('counts the 27 birth stars from 1', () => {
+    const c = thaiChart(po, today)
+    expect(thaiReading(c).sections.find((s) => s.id === 'moon')!.paragraphs[0]).toContain('lunar mansion 4 of 27')
+    expect(thaiReading(c, 'th').sections.find((s) => s.id === 'moon')!.paragraphs[0]).toContain('ฤกษ์ที่ 4 ใน 27')
+  })
+  it('reads ตนุเศษ as the inner self, not health', () => {
+    const s = thaiReading(thaiChart(po, today)).sections.find((x) => x.id === 'tanusesh')!
+    expect(s.plainTitle).toBe('What you want deep down')
+    expect([...s.paragraphs, ...s.plain!].join(' ')).not.toMatch(/body|health|well\b|wellbeing/)
   })
 })

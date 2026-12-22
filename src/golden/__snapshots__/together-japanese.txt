@@ -6,23 +6,23 @@
     {
       "facts": [
         {
-          "label": "本命星 Main star",
-          "value": "六白金星 (Six White Metal)"
+          "label": "Your birth-year star (本命星)",
+          "value": "Six White Metal (六白金星)"
         },
         {
-          "label": "月命星 Month star",
-          "value": "三碧木星 (Three Jade Wood)"
+          "label": "Your birth-month star (月命星)",
+          "value": "Three Jade Wood (三碧木星)"
         },
         {
-          "label": "傾斜 Tilt palace",
-          "value": "艮宮 (north-east)"
+          "label": "Your hidden side points (傾斜)",
+          "value": "north-east (艮宮)"
         },
         {
           "label": "Good directions for moves and travel in 2026",
           "value": "north-west, south-west and east"
         }
       ],
-      "headline": "六白金星 Six White Metal, month star 三碧木星, 艮宮傾斜; this year north palace",
+      "headline": "At heart you are principled, proud and hard-working, and this year is a quiet, low-energy time for you.",
       "id": "ninestar",
       "name": "Nine Star Ki",
       "native": "九星気学"
@@ -49,23 +49,23 @@
     {
       "facts": [
         {
-          "label": "本命星 ดาวประจำปีเกิด",
-          "value": "六白金星 (หกขาว ธาตุทอง)"
+          "label": "ดาวประจำปีเกิด (本命星)",
+          "value": "หกขาว ธาตุทอง (六白金星)"
         },
         {
-          "label": "月命星 ดาวประจำเดือนเกิด",
-          "value": "三碧木星 (สามเขียวหยก ธาตุไม้)"
+          "label": "ดาวประจำเดือนเกิด (月命星)",
+          "value": "สามเขียวหยก ธาตุไม้ (三碧木星)"
         },
         {
-          "label": "傾斜 วังเอียง",
-          "value": "艮宮 (ทิศตะวันออกเฉียงเหนือ)"
+          "label": "มุมที่คนไม่ค่อยเห็น (傾斜)",
+          "value": "ทิศตะวันออกเฉียงเหนือ (艮宮)"
         },
         {
-          "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2026",
+          "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2569",
           "value": "ทิศตะวันตกเฉียงเหนือ ทิศตะวันตกเฉียงใต้ และทิศตะวันออก"
         }
       ],
-      "headline": "六白金星 หกขาว ธาตุทอง ดาวประจำเดือน 三碧木星 艮宮傾斜 ปีนี้ดาวอยู่วังเหนือ",
+      "headline": "โดยพื้นฐานคุณเป็นคนมีหลักการ ภูมิใจในตัวเอง และทำงานหนัก และปีนี้เป็นช่วงเงียบและแรงน้อยของคุณ",
       "id": "ninestar",
       "name": "เก้าดาว",
       "native": "九星気学"
@@ -79,7 +79,7 @@
     },
     {
       "kind": "agree",
-      "text": "ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมีทิศตะวันตกเฉียงเหนือ และทิศตะวันตกเฉียงใต้ ซึ่งเป็นทิศดีของกั้ว 6 ในฮวงจุ้ยจีนด้วย ย้ายหรือเดินทางไปทางนั้นจึงมีทั้งสองศาสตร์หนุน",
+      "text": "ทิศดีของเก้าดาวปีนี้สำหรับเดินทางและย้ายบ้านมีทิศตะวันตกเฉียงเหนือและทิศตะวันตกเฉียงใต้ ซึ่งเป็นทิศดีของกั้ว 6 ในฮวงจุ้ยจีนด้วย ย้ายหรือเดินทางไปทางนั้นจึงมีทั้งสองศาสตร์หนุน",
       "title": "เทียบกับสายอื่น: ทิศในปี 2026"
     }
   ]
@@ -92,23 +92,23 @@
     {
       "facts": [
         {
-          "label": "本命星 Main star",
-          "value": "四緑木星 (Four Green Wood)"
+          "label": "Your birth-year star (本命星)",
+          "value": "Four Green Wood (四緑木星)"
         },
         {
-          "label": "月命星 Month star",
-          "value": "九紫火星 (Nine Purple Fire)"
+          "label": "Your birth-month star (月命星)",
+          "value": "Nine Purple Fire (九紫火星)"
         },
         {
-          "label": "傾斜 Tilt palace",
-          "value": "離宮 (south)"
+          "label": "Your hidden side points (傾斜)",
+          "value": "south (離宮)"
         },
         {
           "label": "Good directions for moves and travel in 2026",
           "value": "west and south-east"
         }
       ],
-      "headline": "四緑木星 Four Green Wood, month star 九紫火星, 離宮傾斜; this year north-east palace",
+      "headline": "At heart you are gentle, sociable and easy to like, and this year is a time of change for you.",
       "id": "ninestar",
       "name": "Nine Star Ki",
       "native": "九星気学"
@@ -135,23 +135,23 @@
     {
       "facts": [
         {
-          "label": "本命星 ดาวประจำปีเกิด",
-          "value": "四緑木星 (สี่เขียว ธาตุไม้)"
+          "label": "ดาวประจำปีเกิด (本命星)",
+          "value": "สี่เขียว ธาตุไม้ (四緑木星)"
         },
         {
-          "label": "月命星 ดาวประจำเดือนเกิด",
-          "value": "九紫火星 (เก้าม่วง ธาตุไฟ)"
+          "label": "ดาวประจำเดือนเกิด (月命星)",
+          "value": "เก้าม่วง ธาตุไฟ (九紫火星)"
         },
         {
-          "label": "傾斜 วังเอียง",
-          "value": "離宮 (ทิศใต้)"
+          "label": "มุมที่คนไม่ค่อยเห็น (傾斜)",
+          "value": "ทิศใต้ (離宮)"
         },
         {
-          "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2026",
-          "value": "ทิศตะวันตก และทิศตะวันออกเฉียงใต้"
+          "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2569",
+          "value": "ทิศตะวันตกและทิศตะวันออกเฉียงใต้"
         }
       ],
-      "headline": "四緑木星 สี่เขียว ธาตุไม้ ดาวประจำเดือน 九紫火星 離宮傾斜 ปีนี้ดาวอยู่วังตะวันออกเฉียงเหนือ",
+      "headline": "โดยพื้นฐานคุณเป็นคนอ่อนโยน เข้าสังคมเก่ง และคนชอบได้ง่าย และปีนี้เป็นช่วงเปลี่ยนแปลงของคุณ",
       "id": "ninestar",
       "name": "เก้าดาว",
       "native": "九星気学"
@@ -178,23 +178,23 @@
     {
       "facts": [
         {
-          "label": "本命星 Main star",
-          "value": "九紫火星 (Nine Purple Fire)"
+          "label": "Your birth-year star (本命星)",
+          "value": "Nine Purple Fire (九紫火星)"
         },
         {
-          "label": "月命星 Month star",
-          "value": "五黄土星 (Five Yellow Earth)"
+          "label": "Your birth-month star (月命星)",
+          "value": "Five Yellow Earth (五黄土星)"
         },
         {
-          "label": "傾斜 Tilt palace",
-          "value": "離宮 (south)"
+          "label": "Your hidden side points (傾斜)",
+          "value": "south (離宮)"
         },
         {
           "label": "Good directions for moves and travel in 2026",
           "value": "west, north-east and east"
         }
       ],
-      "headline": "九紫火星 Nine Purple Fire, month star 五黄土星, 離宮傾斜; this year south-east palace",
+      "headline": "At heart you are bright, passionate and artistic, and this year is a time of growth and connection for you.",
       "id": "ninestar",
       "name": "Nine Star Ki",
       "native": "九星気学"
@@ -221,23 +221,23 @@
     {
       "facts": [
         {
-          "label": "本命星 ดาวประจำปีเกิด",
-          "value": "九紫火星 (เก้าม่วง ธาตุไฟ)"
+          "label": "ดาวประจำปีเกิด (本命星)",
+          "value": "เก้าม่วง ธาตุไฟ (九紫火星)"
         },
         {
-          "label": "月命星 ดาวประจำเดือนเกิด",
-          "value": "五黄土星 (ห้าเหลือง ธาตุดิน)"
+          "label": "ดาวประจำเดือนเกิด (月命星)",
+          "value": "ห้าเหลือง ธาตุดิน (五黄土星)"
         },
         {
-          "label": "傾斜 วังเอียง",
-          "value": "離宮 (ทิศใต้)"
+          "label": "มุมที่คนไม่ค่อยเห็น (傾斜)",
+          "value": "ทิศใต้ (離宮)"
         },
         {
-          "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2026",
+          "label": "ทิศดีสำหรับย้ายบ้านและเดินทางในปี 2569",
           "value": "ทิศตะวันตก ทิศตะวันออกเฉียงเหนือ และทิศตะวันออก"
         }
       ],
-      "headline": "九紫火星 เก้าม่วง ธาตุไฟ ดาวประจำเดือน 五黄土星 離宮傾斜 ปีนี้ดาวอยู่วังตะวันออกเฉียงใต้",
+      "headline": "โดยพื้นฐานคุณเป็นคนสดใส มีไฟ และมีหัวศิลปะ และปีนี้เป็นช่วงเติบโตและได้เครือข่ายของคุณ",
       "id": "ninestar",
       "name": "เก้าดาว",
       "native": "九星気学"

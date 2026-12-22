@@ -2,12 +2,14 @@
 // almanac, then the person's own chart (useful elements and clashes), and picks the best hours.
 // Good days reads it through goodDays.ts.
 import { Solar } from 'lunar-typescript'
-import { BRANCH_INFO, STEM_INFO, type Branch, type Stem, SIX_CLASH, pairKey } from '../../core/ganzhi/index.ts'
+import { BRANCHES, BRANCH_INFO, STEM_INFO, type Branch, type Stem, SIX_CLASH, pairKey } from '../../core/ganzhi/index.ts'
 import type { SimplePillar } from './pillars.ts'
 import type { StrengthResult } from './strength.ts'
 import { assessPillar, type Verdict } from './flow.ts'
 import { almanacFor, enActivity, type Almanac, type AlmanacHour } from '../../core/almanac/almanac.ts'
 import type { Purpose } from '../../calendar/purposes.ts'
+import type { SlotRating } from '../../core/tone/index.ts'
+import { dayRules, type DayRules } from './dayTaboos.ts'
 
 interface HourPick {
   hour: AlmanacHour
@@ -27,6 +29,7 @@ export interface GoodDay {
   personal?: Verdict
   hours: HourPick[]
   almanac: Almanac
+  rules: DayRules
 }
 
 export interface FindOptions {
@@ -41,6 +44,8 @@ export interface FindOptions {
 }
 
 const DAYTIME: Branch[] = ['辰', '巳', '午', '未', '申', '酉', '戌']
+/** Points a wedding day loses for each custom against it; any of them also keeps it from Excellent. */
+const WEDDING_COST = { yearBreak: 3, eve: 2, sanNiang: 1 }
 
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 
@@ -55,9 +60,30 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
   const warnings: string[] = []
   let blocked = false
 
-  if (a.yi.includes('诸事不宜')) {
+  const rules = dayRules(a, purpose)
+  if (rules.nothing) {
     blocked = true
     warnings.push('The almanac marks this day "nothing is suitable".')
+  }
+  if (rules.monthBreak === 'ban') {
+    blocked = true
+    warnings.push('Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.')
+  }
+  if (rules.onlyListed) warnings.push(rules.onlyListed.length ? `The almanac allows only ${rules.onlyListed.map(enActivity).join(', ')} today and nothing else (餘事勿取).` : 'The almanac allows nothing beyond everyday business today (餘事勿取).')
+  if (rules.wedding) {
+    const { yearBreak, eve, sanNiang } = rules.wedding
+    if (yearBreak) {
+      score -= WEDDING_COST.yearBreak
+      warnings.push('The day clashes with the year (歲破), which many families avoid for a wedding.')
+    }
+    if (eve) {
+      score -= WEDDING_COST.eve
+      warnings.push(eve === '四離' ? 'The day before an equinox or solstice (四離), avoided for weddings by custom.' : 'The day before a new season (四絕), avoided for weddings by custom.')
+    }
+    if (sanNiang) {
+      score -= WEDDING_COST.sanNiang
+      warnings.push(`Lunar day ${sanNiang}, a San Niang day (三娘煞): some families avoid it for weddings.`)
+    }
   }
   const hit = purpose.terms.filter((t) => a.yi.includes(t))
   const bad = purpose.terms.filter((t) => a.ji.includes(t))
@@ -81,7 +107,9 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
   if (a.officerGood === true) {
     score += 1
     reasons.push(`Officer ${a.officer} ${a.officerEn} is a good officer.`)
-  } else if (a.officerGood === false) {
+  } else if (rules.monthBreak === 'allowed') {
+    reasons.push('Month-breaking day (月破, officer 破): this is one of the few things the almanac still allows on it.')
+  } else if (a.officerGood === false && !rules.monthBreak) {
     score -= 2
     warnings.push(`Officer ${a.officer} ${a.officerEn} is unfavourable for new starts.`)
   }
@@ -120,45 +148,71 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
     }
   }
 
-  const grade: GoodDay['grade'] = blocked ? 'Avoid' : score >= 7 ? 'Excellent' : score >= 4 ? 'Good' : score >= 1 ? 'Fair' : 'Avoid'
   const hours = bestHours(a, purpose, chart, opts.daytimeOnly ?? true)
-  return { stem, branch, score: blocked ? -99 : Math.round(score * 10) / 10, grade, reasons, warnings, personal, hours }
+  return { stem, branch, score: blocked ? -99 : Math.round(score * 10) / 10, grade: blocked ? 'Avoid' : cap(gradeOf(score), rules), reasons, warnings, personal, hours, rules }
+}
+
+const gradeOf = (score: number): GoodDay['grade'] => (score >= 7 ? 'Excellent' : score >= 4 ? 'Good' : score >= 1 ? 'Fair' : 'Avoid')
+
+/** "Nothing else" keeps a day at Fair, a wedding custom against it at Good, whatever its points. */
+function cap(g: GoodDay['grade'], rules: DayRules): GoodDay['grade'] {
+  if (rules.onlyListed && (g === 'Excellent' || g === 'Good')) return 'Fair'
+  return rules.wedding && g === 'Excellent' ? 'Good' : g
+}
+
+/** One hour judged: its points, its rating, and what went into them, for the day's table and its best time alike. */
+export interface HourVerdict {
+  score: number
+  rating: SlotRating
+  clashDay: boolean
+  fits: string[]
+  against: string[]
+  /** The almanac marks the hour bad for everything. */
+  nothing: boolean
+  clashMyDay: boolean
+  clashMyYear: boolean
+  /** The hour branch's element is good (true) or bad (false) for the chart. */
+  element: boolean | null
+}
+
+/** `dayClash` is the branch that clashes the day the hour belongs to. */
+export function judgeHour(h: AlmanacHour, dayClash: Branch, purpose: Purpose, chart?: FindOptions['chart']): HourVerdict {
+  const fits = purpose.terms.filter((t) => h.yi.includes(t))
+  const against = purpose.terms.filter((t) => h.ji.includes(t))
+  const clashDay = h.branch === dayClash
+  const nothing = h.ji.includes('诸事不宜') && !fits.length
+  const el = BRANCH_INFO[h.branch].element
+  const element = chart?.strength.favourable.includes(el) ? true : chart?.strength.unfavourable.includes(el) ? false : null
+  const mine = (key: string) => !!chart && clashes(h.branch, chart.pillars.find((p) => p.key === key)!.branch)
+  const clashMyDay = mine('day')
+  let score = h.lucky ? 2 : -1
+  if (clashDay) score -= 2
+  if (fits.length) score += 1
+  if (against.length) score -= 2
+  if (element !== null) score += element ? 1 : -0.5
+  if (chart?.strength.favourable.includes(STEM_INFO[h.stem].element)) score += 0.5
+  // A clash or a warning against this very matter outweighs a lucky hour god.
+  const poor = clashDay || clashMyDay || against.length > 0 || score < 0 || (nothing && score < 2)
+  return { score, rating: poor ? 'poor' : score >= 2 && !nothing ? 'good' : 'fair', clashDay, fits, against, nothing, clashMyDay, clashMyYear: mine('year'), element }
 }
 
 function bestHours(a: Almanac, purpose: Purpose, chart?: FindOptions['chart'], daytimeOnly = true): HourPick[] {
   const picks: HourPick[] = []
-  for (const h of a.hours) {
+  for (const h of daytimeOnly ? a.hours : [...a.hours, a.lateHour]) {
     if (daytimeOnly && !DAYTIME.includes(h.branch)) continue
+    const v = judgeHour(h, h === a.lateHour ? nextDayClash(a) : a.clashBranch, purpose, chart)
+    if (v.rating !== 'good') continue
     const reasons: string[] = []
-    let score = 0
-    if (h.lucky) {
-      score += 2
-      reasons.push(`Yellow Path hour (${h.god})`)
-    } else score -= 1
-    // An hour whose branch clashes the day's own branch breaks the day (日破時).
-    if (h.branch === a.clashBranch) score -= 2
-    const fits = purpose.terms.filter((t) => h.yi.includes(t))
-    if (fits.length) {
-      score += 1
-      reasons.push(`suits ${fits.map(enActivity).join(', ')}`)
-    }
-    if (purpose.terms.some((t) => h.ji.includes(t))) score -= 2
-    if (chart) {
-      const day = chart.pillars.find((p) => p.key === 'day')!
-      if (clashes(h.branch, day.branch)) continue
-      const el = BRANCH_INFO[h.branch].element
-      const sEl = STEM_INFO[h.stem].element
-      if (chart.strength.favourable.includes(el)) {
-        score += 1
-        reasons.push(`${el} hour helps you`)
-      }
-      if (chart.strength.favourable.includes(sEl)) score += 0.5
-      if (chart.strength.unfavourable.includes(el)) score -= 0.5
-    }
-    if (score >= 2) picks.push({ hour: h, score, reasons })
+    if (h.lucky) reasons.push(`Yellow Path hour (${h.god})`)
+    if (v.fits.length) reasons.push(`suits ${v.fits.map(enActivity).join(', ')}`)
+    if (v.element) reasons.push(`${BRANCH_INFO[h.branch].element} hour helps you`)
+    picks.push({ hour: h, score: v.score, reasons })
   }
   return picks.sort((x, y) => y.score - x.score).slice(0, 3)
 }
+
+/** The branch that clashes the next day: the late 子 hour is that day's first. */
+export const nextDayClash = (a: Almanac): Branch => BRANCHES[(BRANCHES.indexOf(a.clashBranch) + 1) % 12]
 
 export function findGoodDays(opts: FindOptions): GoodDay[] {
   const out: GoodDay[] = []

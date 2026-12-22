@@ -13,6 +13,8 @@ export interface WesternGdWords {
   fallScorpio: string
   detrCapricorn: string
   newMoon: string
+  /** The parts of the body the Moon's sign (or two, when it moves on that day) rules. */
+  bodyPart: (signs: Sign[]) => string
   waxing: (pct: number) => string
   waning: string
   waningTreat: string
@@ -52,6 +54,22 @@ export const HOUR_GLOSS: Record<string, string> = {
   Saturn: 'delays, burdens, endings',
 }
 
+/** The Zodiac Man: which part of the body each sign rules. */
+const BODY_PART: Record<Sign, string> = {
+  Aries: 'the head and face',
+  Taurus: 'the neck and throat',
+  Gemini: 'the shoulders, arms and hands',
+  Cancer: 'the chest',
+  Leo: 'the heart, sides and upper back',
+  Virgo: 'the belly',
+  Libra: 'the lower back and buttocks',
+  Scorpio: 'the private parts',
+  Sagittarius: 'the hips and thighs',
+  Capricorn: 'the knees',
+  Aquarius: 'the lower legs',
+  Pisces: 'the feet',
+}
+
 export const WESTERN_GD_EN: WesternGdWords = {
   moonSuits: (s) => `The Moon is in ${s} at midday, a sign that suits this purpose.`,
   moonMod: (s, mod) => `The Moon is in ${s}, a ${mod} sign (${mod === 'fixed' ? 'for what should last' : mod === 'cardinal' ? 'for a quick start' : 'for what may change'}).`,
@@ -59,7 +77,8 @@ export const WESTERN_GD_EN: WesternGdWords = {
   homeCancer: 'The Moon is at home in Cancer.',
   fallScorpio: 'The Moon is in its fall in Scorpio: feelings run deep and things can turn sour.',
   detrCapricorn: 'The Moon is in its detriment in Capricorn: cool and hard going.',
-  newMoon: 'New Moon day (the dark Moon): wait until the crescent shows before starting.',
+  newMoon: 'New Moon day (the dark Moon): decide what you want today, and start when the crescent shows, a day or two from now.',
+  bodyPart: (signs) => `The Moon is in ${signs.join(', then ')}: the old rule leaves ${signs.map((s) => BODY_PART[s]).join(' and ')} alone today. If that is the part to be treated, ask for another day, unless your doctor says it can’t wait.`,
   waxing: (pct) => `The Moon is waxing (${pct}% of the way to full): good for things that should grow.`,
   waning: 'The Moon is waning: better for finishing than for starting.',
   waningTreat: 'The Moon is waning, the traditional time for treatment and removing things.',

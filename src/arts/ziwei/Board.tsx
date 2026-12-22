@@ -4,7 +4,7 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { ZIWEI_WORDS } from './words.ts'
 import type { ZiweiChart } from './chart.ts'
 import type { StarPlacement } from './stars.ts'
-import { brightMark, starPlain, ZIWEI_VIEW } from './plainView.ts'
+import { brightMark, brightWord, starPlain, ZIWEI_VIEW } from './plainView.ts'
 import { ZIWEI_VIEW_WORDS as W } from './viewWords.ts'
 
 /** The standard ring layout: 巳午未申 on top, 寅丑子亥 at the bottom. */
@@ -16,7 +16,7 @@ const GRID: { pos: number; row: number; col: number }[] = [
 ].map(([b, row, col]) => ({ pos: BRANCHES.indexOf(b as (typeof BRANCHES)[number]), row: row as number, col: col as number }))
 
 function Star({ s, plain, hua, bright }: { s: StarPlacement; plain: string; hua?: string; bright?: string }) {
-  const mark = brightMark(s.brightness)
+  const mark = brightMark(s.brightness, s.kind === 'malefic')
   return (
     <span className={`zw-star zw-${s.kind}`} title={[s.name, s.brightness && `${s.brightness} ${bright ?? ''}`, s.hua && `化${s.hua}`].filter(Boolean).join(' · ')}>
       {plain}
@@ -38,7 +38,7 @@ export default function Board({ chart, marks = {}, selected, onSelect, centre }:
   const [lang] = useLang()
   const w = pick(ZIWEI_WORDS, lang)
   const v = ZIWEI_VIEW[lang]
-  const star = (st: StarPlacement) => <Star key={st.name} s={st} plain={starPlain(st.name, w, v, lang)} hua={st.hua && v.hua[st.hua]} bright={st.brightness && v.bright[st.brightness]} />
+  const star = (st: StarPlacement) => <Star key={st.name} s={st} plain={starPlain(st.name, w, v, lang)} hua={st.hua && v.hua[st.hua]} bright={brightWord(st, v)} />
   return (
     <div className="zw-board-wrap">
       <div className="zw-board">

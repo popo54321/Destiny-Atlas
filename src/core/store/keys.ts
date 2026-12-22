@@ -38,6 +38,8 @@ export const KEYS = {
   flyingstarsHomes: 'bazi.flyingstars.homes.v1',
   numerologyNames: 'bazi.numerologyNames.v1',
   // Pages
+  /** The phone numbers, plates, names and house numbers a person is comparing on Lucky names and numbers, per person. Bank accounts are never kept. Added 22 December 2026 (J27). */
+  numberLists: 'bazi.numberLists.v1',
   goodDaysArt: 'bazi.goodDaysArt',
   today: 'bazi.today.v1',
   yearAhead: 'bazi.yearahead.v1',

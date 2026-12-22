@@ -29,6 +29,35 @@ export const CLASH_USE: Tr = {
   th: 'ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน',
 }
 
+// The lines above speak for the hour god alone. When the day, the matter or the person's chart
+// changes the rating, one of these is shown in its place, so the advice and the rating agree.
+
+/** The hour clashes the person's own birth day. */
+export const CLASH_YOU_USE: Tr = {
+  en: 'This hour clashes with your birth day. It may suit other people, but put off anything important of your own.',
+  th: 'ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน',
+}
+/** The almanac's list for the hour names this very matter among the things to avoid. */
+export const WARNED_USE: Tr = {
+  en: 'Fine for other things, but the almanac warns against this matter in this hour.',
+  th: 'เรื่องอื่นทำได้ แต่ปฏิทินให้เลี่ยงเรื่องนี้ในยามนี้',
+}
+/** The almanac marks the hour bad for everything (諸事不宜). */
+export const NOTHING_USE: Tr = {
+  en: 'The almanac calls this hour bad for everything: keep to routine.',
+  th: 'ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ',
+}
+/** A lucky hour god held back by the chart or the day. */
+export const LUCKY_WEAK_USE: Tr = {
+  en: 'Lucky for most people but weaker for you: fine for everyday things.',
+  th: 'ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้',
+}
+/** An unlucky hour god eased by the chart or by the almanac's list. */
+export const UNLUCKY_EASED_USE: Tr = {
+  en: 'Unlucky in the almanac, but something else in the hour helps: small things are fine.',
+  th: 'ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้',
+}
+
 /** Thai ยามอัฐกาล watch planets, by Thai day-planet number (1 Sun … 8 Rahu). */
 export const THAI_WATCH_USE: Record<number, Tr> = {
   1: { en: 'Sun watch: good for dealing with bosses and officials, and matters of rank.', th: 'ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง' },
@@ -47,6 +76,17 @@ export const KALAKINI_USE: Tr = {
   th: 'ดาวเจ้ายามเป็นกาลกิณีของวันเกิดคุณ เลี่ยงเรื่องสำคัญทุกอย่าง',
 }
 
+/** Wednesday night, Rahu's time, for someone whose กาลกิณี is Rahu (born on a Friday). */
+export const RAHU_NIGHT_USE: Tr = {
+  en: 'Wednesday night is your unlucky time of the week: leave anything important for another day.',
+  th: 'คืนวันพุธเป็นช่วงกาลกิณีของคุณ เรื่องสำคัญเก็บไว้ทำวันอื่น',
+}
+/** A watch inside a harsh ฤกษ์ with nothing to outweigh it. */
+export const HARSH_REUK_USE: Tr = {
+  en: 'The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.',
+  th: 'ช่วงนี้ดวงจันทร์อยู่ในฤกษ์ร้าย ทำงานประจำไปก่อน เรื่องใหม่รอช่วงอื่น',
+}
+
 /** Western planetary hours, by ruler. */
 export const PLANET_HOUR_USE: Record<string, Tr> = {
   Sun: { en: 'Sun hour: good for job interviews, asking a boss, and matters of standing and health.', th: 'ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ' },
@@ -56,6 +96,12 @@ export const PLANET_HOUR_USE: Record<string, Tr> = {
   Mars: { en: 'Mars hour: good for sport and bold or physical work; poor for talks and making peace.', th: 'ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา' },
   Jupiter: { en: 'Jupiter hour: good for money, law, growth, asking favours and ceremonies.', th: 'ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ' },
   Saturn: { en: 'Saturn hour: good for discipline, property, long projects and endings; poor for new starts.', th: 'ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่' },
+}
+
+/** The hours of Mars and Saturn, for a matter that doesn't want them. */
+export const MALEFIC_HOUR_USE: Record<string, Tr> = {
+  Mars: { en: 'Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.', th: 'ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้' },
+  Saturn: { en: 'Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.', th: 'ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้' },
 }
 
 /** The Moon void of course: what starts now tends to come to nothing. */
@@ -77,6 +123,16 @@ export const CHOG_USE: Record<string, Tr> = {
 export const RAHU_KALAM_USE: Tr = {
   en: 'A bad period every Hindu almanac marks: don’t start anything important now.',
   th: 'ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้',
+}
+/** The Moon in the 8th sign from the person's own. */
+export const MOON8_USE: Tr = {
+  en: 'The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.',
+  th: 'ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ',
+}
+/** A good choghadiya held back by the star or the lunar day it falls in. */
+export const MUHURTA_WEAK_USE: Tr = {
+  en: 'The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.',
+  th: 'ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น',
 }
 export const ABHIJIT_USE: Tr = {
   en: 'The winning hour around local noon: good for starting almost anything.',
@@ -108,4 +164,9 @@ export const ZIWEI_USE: Record<'good' | 'fair' | 'poor', Tr> = {
   good: { en: 'The hour’s stars help the part of your chart that rules this matter: a good time to act on it.', th: 'ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ' },
   fair: { en: 'The hour’s stars leave this matter alone: fine for everyday things.', th: 'ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้' },
   poor: { en: 'The hour brings trouble and delay (化忌) to this matter: don’t start it now.', th: 'ยามนี้นำอุปสรรคและความล่าช้า (化忌) มาที่เรื่องนี้ อย่าเริ่มตอนนี้' },
+}
+/** A Zi Wei hour that brings the matter something good and something bad, or only a little of either. */
+export const ZIWEI_MIXED_USE: Tr = {
+  en: 'The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.',
+  th: 'ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้',
 }

@@ -15,8 +15,8 @@
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-04 wd1: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-04 wd1: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Universal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
@@ -25,8 +25,8 @@
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-06 wd3: Fair score 1 (agree 0, against 0)
-  [numerology] Fair 1
+2027-01-06 wd3: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -58,8 +58,8 @@
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-13 wd3: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-13 wd3: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Universal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
@@ -68,8 +68,8 @@
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-15 wd5: Fair score 1 (agree 0, against 0)
-  [numerology] Fair 1
+2027-01-15 wd5: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -101,8 +101,8 @@
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-22 wd5: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-22 wd5: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Universal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
@@ -111,8 +111,8 @@
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-24 wd0: Fair score 1 (agree 0, against 0)
-  [numerology] Fair 1
+2027-01-24 wd0: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -144,14 +144,21 @@
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-31 wd0: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-31 wd0: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Universal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
 
 ==================== any, en, daytime only true: ranked ====================
 
+2027-01-04 Good 3
+2027-01-06 Good 3
+2027-01-13 Good 3
+2027-01-15 Good 3
+2027-01-22 Good 3
+2027-01-24 Good 3
+2027-01-31 Good 3
 2027-01-02 Fair 2.5
 2027-01-11 Fair 2.5
 2027-01-20 Fair 2.5
@@ -159,19 +166,12 @@
 2027-01-09 Fair 2.3
 2027-01-18 Fair 2.3
 2027-01-27 Fair 2.3
-2027-01-04 Fair 2
-2027-01-13 Fair 2
-2027-01-22 Fair 2
-2027-01-31 Fair 2
 2027-01-07 Fair 1.5
 2027-01-08 Fair 1.5
 2027-01-16 Fair 1.5
 2027-01-17 Fair 1.5
 2027-01-25 Fair 1.5
 2027-01-26 Fair 1.5
-2027-01-06 Fair 1
-2027-01-15 Fair 1
-2027-01-24 Fair 1
 2027-01-01 Fair 0.8
 2027-01-10 Fair 0.8
 2027-01-19 Fair 0.8
@@ -200,8 +200,8 @@
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-04 wd1: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-04 wd1: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Universal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
@@ -210,8 +210,8 @@
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-06 wd3: Fair score 1 (agree 0, against 0)
-  [numerology] Fair 1
+2027-01-06 wd3: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -243,8 +243,8 @@
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-13 wd3: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-13 wd3: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Universal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
@@ -253,8 +253,8 @@
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-15 wd5: Fair score 1 (agree 0, against 0)
-  [numerology] Fair 1
+2027-01-15 wd5: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -286,8 +286,8 @@
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-22 wd5: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-22 wd5: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Universal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
@@ -296,8 +296,8 @@
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-24 wd0: Fair score 1 (agree 0, against 0)
-  [numerology] Fair 1
+2027-01-24 wd0: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -329,14 +329,21 @@
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
-2027-01-31 wd0: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-31 wd0: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Universal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
 
 ==================== any, en, daytime only false: ranked ====================
 
+2027-01-04 Good 3
+2027-01-06 Good 3
+2027-01-13 Good 3
+2027-01-15 Good 3
+2027-01-22 Good 3
+2027-01-24 Good 3
+2027-01-31 Good 3
 2027-01-02 Fair 2.5
 2027-01-11 Fair 2.5
 2027-01-20 Fair 2.5
@@ -344,19 +351,12 @@
 2027-01-09 Fair 2.3
 2027-01-18 Fair 2.3
 2027-01-27 Fair 2.3
-2027-01-04 Fair 2
-2027-01-13 Fair 2
-2027-01-22 Fair 2
-2027-01-31 Fair 2
 2027-01-07 Fair 1.5
 2027-01-08 Fair 1.5
 2027-01-16 Fair 1.5
 2027-01-17 Fair 1.5
 2027-01-25 Fair 1.5
 2027-01-26 Fair 1.5
-2027-01-06 Fair 1
-2027-01-15 Fair 1
-2027-01-24 Fair 1
 2027-01-01 Fair 0.8
 2027-01-10 Fair 0.8
 2027-01-19 Fair 0.8
@@ -385,8 +385,8 @@
     + เลขวันสากล 6: เหมาะกับเรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับพักผ่อน เรียน ค้นคว้า ใคร่ครวญ ปฏิบัติธรรม และอยู่คนเดียวมากกว่า และเตือนเรื่องขายแบบกดดันและบีบให้ตัดสินใจ
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
-2027-01-04 wd1: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-04 wd1: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + เลขวันส่วนตัว 8: เหมาะกับธุรกิจ เรื่องเงิน เจรจา ตัดสินใจ และติดต่อผู้มีอำนาจ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันสากล 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับพักผ่อน เรียน ค้นคว้า ใคร่ครวญ ปฏิบัติธรรม และอยู่คนเดียวมากกว่า และเตือนเรื่องขายแบบกดดันและบีบให้ตัดสินใจ
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
@@ -395,8 +395,8 @@
     + เลขวันสากล 8: เหมาะกับธุรกิจ เรื่องเงิน เจรจา ตัดสินใจ และติดต่อผู้มีอำนาจ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับปิดงาน เก็บกวาด ให้ ให้อภัย และจบสิ่งที่จบแล้วมากกว่า และเตือนเรื่องเริ่มกิจการใหม่เรื่องใหญ่
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
-2027-01-06 wd3: Fair score 1 (agree 0, against 0)
-  [numerology] Fair 1
+2027-01-06 wd3: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + เลขวันส่วนตัว 1: เหมาะกับเริ่มสิ่งใหม่ สมัครงาน เปิดตัว นำทีม และทำงานคนเดียว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ที่คุณกำลังเจออยู่ บทเรียนนั้นมักโผล่มาวันนี้
     ! เลขวันสากล 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับปิดงาน เก็บกวาด ให้ ให้อภัย และจบสิ่งที่จบแล้วมากกว่า และเตือนเรื่องเริ่มกิจการใหม่เรื่องใหญ่
@@ -428,8 +428,8 @@
     + เลขวันสากล 6: เหมาะกับเรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับพักผ่อน เรียน ค้นคว้า ใคร่ครวญ ปฏิบัติธรรม และอยู่คนเดียวมากกว่า และเตือนเรื่องขายแบบกดดันและบีบให้ตัดสินใจ
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
-2027-01-13 wd3: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-13 wd3: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + เลขวันส่วนตัว 8: เหมาะกับธุรกิจ เรื่องเงิน เจรจา ตัดสินใจ และติดต่อผู้มีอำนาจ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันสากล 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับพักผ่อน เรียน ค้นคว้า ใคร่ครวญ ปฏิบัติธรรม และอยู่คนเดียวมากกว่า และเตือนเรื่องขายแบบกดดันและบีบให้ตัดสินใจ
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
@@ -438,8 +438,8 @@
     + เลขวันสากล 8: เหมาะกับธุรกิจ เรื่องเงิน เจรจา ตัดสินใจ และติดต่อผู้มีอำนาจ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับปิดงาน เก็บกวาด ให้ ให้อภัย และจบสิ่งที่จบแล้วมากกว่า และเตือนเรื่องเริ่มกิจการใหม่เรื่องใหญ่
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
-2027-01-15 wd5: Fair score 1 (agree 0, against 0)
-  [numerology] Fair 1
+2027-01-15 wd5: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + เลขวันส่วนตัว 1: เหมาะกับเริ่มสิ่งใหม่ สมัครงาน เปิดตัว นำทีม และทำงานคนเดียว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ที่คุณกำลังเจออยู่ บทเรียนนั้นมักโผล่มาวันนี้
     ! เลขวันสากล 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับปิดงาน เก็บกวาด ให้ ให้อภัย และจบสิ่งที่จบแล้วมากกว่า และเตือนเรื่องเริ่มกิจการใหม่เรื่องใหญ่
@@ -471,8 +471,8 @@
     + เลขวันสากล 6: เหมาะกับเรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับพักผ่อน เรียน ค้นคว้า ใคร่ครวญ ปฏิบัติธรรม และอยู่คนเดียวมากกว่า และเตือนเรื่องขายแบบกดดันและบีบให้ตัดสินใจ
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
-2027-01-22 wd5: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-22 wd5: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + เลขวันส่วนตัว 8: เหมาะกับธุรกิจ เรื่องเงิน เจรจา ตัดสินใจ และติดต่อผู้มีอำนาจ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันสากล 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับพักผ่อน เรียน ค้นคว้า ใคร่ครวญ ปฏิบัติธรรม และอยู่คนเดียวมากกว่า และเตือนเรื่องขายแบบกดดันและบีบให้ตัดสินใจ
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
@@ -481,8 +481,8 @@
     + เลขวันสากล 8: เหมาะกับธุรกิจ เรื่องเงิน เจรจา ตัดสินใจ และติดต่อผู้มีอำนาจ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับปิดงาน เก็บกวาด ให้ ให้อภัย และจบสิ่งที่จบแล้วมากกว่า และเตือนเรื่องเริ่มกิจการใหม่เรื่องใหญ่
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
-2027-01-24 wd0: Fair score 1 (agree 0, against 0)
-  [numerology] Fair 1
+2027-01-24 wd0: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + เลขวันส่วนตัว 1: เหมาะกับเริ่มสิ่งใหม่ สมัครงาน เปิดตัว นำทีม และทำงานคนเดียว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ที่คุณกำลังเจออยู่ บทเรียนนั้นมักโผล่มาวันนี้
     ! เลขวันสากล 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับปิดงาน เก็บกวาด ให้ ให้อภัย และจบสิ่งที่จบแล้วมากกว่า และเตือนเรื่องเริ่มกิจการใหม่เรื่องใหญ่
@@ -514,14 +514,21 @@
     + เลขวันสากล 6: เหมาะกับเรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับพักผ่อน เรียน ค้นคว้า ใคร่ครวญ ปฏิบัติธรรม และอยู่คนเดียวมากกว่า และเตือนเรื่องขายแบบกดดันและบีบให้ตัดสินใจ
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
-2027-01-31 wd0: Fair score 2 (agree 0, against 0)
-  [numerology] Fair 2
+2027-01-31 wd0: Good score 3 (agree 1, against 0)
+  [numerology] Good 3
     + เลขวันส่วนตัว 8: เหมาะกับธุรกิจ เรื่องเงิน เจรจา ตัดสินใจ และติดต่อผู้มีอำนาจ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันสากล 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับพักผ่อน เรียน ค้นคว้า ใคร่ครวญ ปฏิบัติธรรม และอยู่คนเดียวมากกว่า และเตือนเรื่องขายแบบกดดันและบีบให้ตัดสินใจ
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
 
 ==================== any, th, daytime only true: ranked ====================
 
+2027-01-04 Good 3
+2027-01-06 Good 3
+2027-01-13 Good 3
+2027-01-15 Good 3
+2027-01-22 Good 3
+2027-01-24 Good 3
+2027-01-31 Good 3
 2027-01-02 Fair 2.5
 2027-01-11 Fair 2.5
 2027-01-20 Fair 2.5
@@ -529,19 +536,12 @@
 2027-01-09 Fair 2.3
 2027-01-18 Fair 2.3
 2027-01-27 Fair 2.3
-2027-01-04 Fair 2
-2027-01-13 Fair 2
-2027-01-22 Fair 2
-2027-01-31 Fair 2
 2027-01-07 Fair 1.5
 2027-01-08 Fair 1.5
 2027-01-16 Fair 1.5
 2027-01-17 Fair 1.5
 2027-01-25 Fair 1.5
 2027-01-26 Fair 1.5
-2027-01-06 Fair 1
-2027-01-15 Fair 1
-2027-01-24 Fair 1
 2027-01-01 Fair 0.8
 2027-01-10 Fair 0.8
 2027-01-19 Fair 0.8
@@ -561,8 +561,8 @@
     ! Personal Day 5: a poor fit; this number is better for travel, change, marketing, meeting new people, trying something new, and warns against signing long-term commitments on impulse.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
     slots: 
-2027-01-02 wd6: Good score 3 (agree 1, against 0)
-  [numerology] Good 3
+2027-01-02 wd6: Good score 4 (agree 1, against 0)
+  [numerology] Good 4
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
     + The Personal Day equals your Life Path 6: a day that feels like your own.
     ! Universal Day 5: a poor fit; this number is better for travel, change, marketing, meeting new people, trying something new, and warns against signing long-term commitments on impulse.
@@ -611,8 +611,8 @@
     ! Personal Day 5: a poor fit; this number is better for travel, change, marketing, meeting new people, trying something new, and warns against signing long-term commitments on impulse.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
     slots: 
-2027-01-11 wd1: Good score 3 (agree 1, against 0)
-  [numerology] Good 3
+2027-01-11 wd1: Good score 4 (agree 1, against 0)
+  [numerology] Good 4
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
     + The Personal Day equals your Life Path 6: a day that feels like your own.
     ! Universal Day 5: a poor fit; this number is better for travel, change, marketing, meeting new people, trying something new, and warns against signing long-term commitments on impulse.
@@ -661,8 +661,8 @@
     ! Personal Day 5: a poor fit; this number is better for travel, change, marketing, meeting new people, trying something new, and warns against signing long-term commitments on impulse.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
     slots: 
-2027-01-20 wd3: Good score 3 (agree 1, against 0)
-  [numerology] Good 3
+2027-01-20 wd3: Good score 4 (agree 1, against 0)
+  [numerology] Good 4
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
     + The Personal Day equals your Life Path 6: a day that feels like your own.
     ! Universal Day 5: a poor fit; this number is better for travel, change, marketing, meeting new people, trying something new, and warns against signing long-term commitments on impulse.
@@ -711,8 +711,8 @@
     ! Personal Day 5: a poor fit; this number is better for travel, change, marketing, meeting new people, trying something new, and warns against signing long-term commitments on impulse.
     slots note: Numerology rates whole days, not hours: the Personal and Universal Day numbers hold from midnight to midnight.
     slots: 
-2027-01-29 wd5: Good score 3 (agree 1, against 0)
-  [numerology] Good 3
+2027-01-29 wd5: Good score 4 (agree 1, against 0)
+  [numerology] Good 4
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
     + The Personal Day equals your Life Path 6: a day that feels like your own.
     ! Universal Day 5: a poor fit; this number is better for travel, change, marketing, meeting new people, trying something new, and warns against signing long-term commitments on impulse.
@@ -732,10 +732,10 @@
 
 ==================== wedding, en, daytime only true: ranked ====================
 
-2027-01-02 Good 3
-2027-01-11 Good 3
-2027-01-20 Good 3
-2027-01-29 Good 3
+2027-01-02 Good 4
+2027-01-11 Good 4
+2027-01-20 Good 4
+2027-01-29 Good 4
 2027-01-08 Fair 2.3
 2027-01-17 Fair 2.3
 2027-01-26 Fair 2.3
@@ -761,8 +761,8 @@
     ! เลขวันส่วนตัว 5: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับเดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่มากกว่า และเตือนเรื่องเซ็นสัญญาระยะยาวตามอารมณ์
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
     slots: 
-2027-01-02 wd6: Good score 3 (agree 1, against 0)
-  [numerology] Good 3
+2027-01-02 wd6: Good score 4 (agree 1, against 0)
+  [numerology] Good 4
     + เลขวันส่วนตัว 6: เหมาะกับเรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     + เลขวันส่วนตัวตรงกับเลขเส้นทางชีวิต 6 ของคุณ วันนี้จะรู้สึกเป็นวันของตัวเอง
     ! เลขวันสากล 5: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับเดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่มากกว่า และเตือนเรื่องเซ็นสัญญาระยะยาวตามอารมณ์
@@ -811,8 +811,8 @@
     ! เลขวันส่วนตัว 5: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับเดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่มากกว่า และเตือนเรื่องเซ็นสัญญาระยะยาวตามอารมณ์
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
     slots: 
-2027-01-11 wd1: Good score 3 (agree 1, against 0)
-  [numerology] Good 3
+2027-01-11 wd1: Good score 4 (agree 1, against 0)
+  [numerology] Good 4
     + เลขวันส่วนตัว 6: เหมาะกับเรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     + เลขวันส่วนตัวตรงกับเลขเส้นทางชีวิต 6 ของคุณ วันนี้จะรู้สึกเป็นวันของตัวเอง
     ! เลขวันสากล 5: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับเดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่มากกว่า และเตือนเรื่องเซ็นสัญญาระยะยาวตามอารมณ์
@@ -861,8 +861,8 @@
     ! เลขวันส่วนตัว 5: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับเดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่มากกว่า และเตือนเรื่องเซ็นสัญญาระยะยาวตามอารมณ์
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
     slots: 
-2027-01-20 wd3: Good score 3 (agree 1, against 0)
-  [numerology] Good 3
+2027-01-20 wd3: Good score 4 (agree 1, against 0)
+  [numerology] Good 4
     + เลขวันส่วนตัว 6: เหมาะกับเรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     + เลขวันส่วนตัวตรงกับเลขเส้นทางชีวิต 6 ของคุณ วันนี้จะรู้สึกเป็นวันของตัวเอง
     ! เลขวันสากล 5: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับเดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่มากกว่า และเตือนเรื่องเซ็นสัญญาระยะยาวตามอารมณ์
@@ -911,8 +911,8 @@
     ! เลขวันส่วนตัว 5: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับเดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่มากกว่า และเตือนเรื่องเซ็นสัญญาระยะยาวตามอารมณ์
     slots note: ศาสตร์ตัวเลขดูทั้งวัน ไม่แบ่งเป็นชั่วโมง เลขวันส่วนตัวและเลขวันสากลใช้ได้ตั้งแต่เที่ยงคืนถึงเที่ยงคืน
     slots: 
-2027-01-29 wd5: Good score 3 (agree 1, against 0)
-  [numerology] Good 3
+2027-01-29 wd5: Good score 4 (agree 1, against 0)
+  [numerology] Good 4
     + เลขวันส่วนตัว 6: เหมาะกับเรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     + เลขวันส่วนตัวตรงกับเลขเส้นทางชีวิต 6 ของคุณ วันนี้จะรู้สึกเป็นวันของตัวเอง
     ! เลขวันสากล 5: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะกับเดินทาง เปลี่ยนแปลง การตลาด พบคนใหม่ และลองอะไรใหม่มากกว่า และเตือนเรื่องเซ็นสัญญาระยะยาวตามอารมณ์
@@ -932,10 +932,10 @@
 
 ==================== wedding, th, daytime only true: ranked ====================
 
-2027-01-02 Good 3
-2027-01-11 Good 3
-2027-01-20 Good 3
-2027-01-29 Good 3
+2027-01-02 Good 4
+2027-01-11 Good 4
+2027-01-20 Good 4
+2027-01-29 Good 4
 2027-01-08 Fair 2.3
 2027-01-17 Fair 2.3
 2027-01-26 Fair 2.3

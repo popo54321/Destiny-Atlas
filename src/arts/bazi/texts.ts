@@ -1,5 +1,6 @@
 // Interpretation texts for the in-app reading. Traditional meanings in plain English.
 import type { Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
+import type { PatternKey } from './pattern.ts'
 
 export const DAY_MASTER: Record<Stem, { image: string; nature: string; strengths: string; cautions: string }> = {
   甲: { image: 'a tall tree', nature: 'Upright and principled, always reaching to grow. You like to lead from the front and you keep your word.', strengths: 'A clear sense of direction, honesty, drive and a protective streak for the people around you.', cautions: 'Can be stubborn or slow to bend. A tree needs pruning to grow well, so take advice and accept change.' },
@@ -22,7 +23,8 @@ export const ELEMENT_LIFE: Record<Element, { colours: string; direction: string;
   Water: { colours: 'black, navy and blue', direction: 'North', numbers: '1 and 6', season: 'winter', work: 'trading, logistics and travel, communication, sales and marketing, research, drinks and water-related trades', organs: 'kidneys, bladder, ears, bones and hormones', habits: 'swimming, rest and good sleep, reflection, travel' },
 }
 
-export const PATTERN_TEXT: Record<TenGod, string> = {
+export const PATTERN_TEXT: Record<PatternKey, string> = {
+  jie: 'A Rival month pattern: born in the season of your own element, next to its twin. You are capable, sociable and used to sharing and competing. You do best with a clear trade or role of your own, and with money kept separate from friends and partners.',
   比肩: 'A Prosperity pattern: self-made and independent. You do best running your own show or as a trusted specialist. Wealth or Influence in the chart gives your strength a direction.',
   劫财: 'A Sword pattern: fierce, competitive and brave. You work well under pressure and in roles with authority or discipline, but keep money away from impulsive moves.',
   食神: 'An Eating God pattern: talented, easy-going and expressive. Creative work, food, teaching and anything you enjoy suit you, and what you make tends to turn into income.',

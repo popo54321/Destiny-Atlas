@@ -1,0 +1,33 @@
+/* The clash year (J28) and Your birthday (J29). Shared colour tokens only; buttons at least 44 px tall. */
+.birth-page .btn, .birth-page .person-chip, .adjust-sheet .birth-choices .person-chip { min-height: 2.75rem; }
+.birth-choices { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.birth-year { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.6rem; }
+.birth-year strong { min-width: 3.5rem; text-align: center; font-family: var(--display); font-size: 1.4rem; font-weight: 500; color: var(--heading); }
+.birth-answer { border: 2px solid var(--moo-pink-mid); }
+.birth-answer.clear { border-color: var(--moo-green); }
+.birth-answer h3 { font-size: 1.3rem; color: var(--heading); }
+.birth-answer p, .birth-answer ul { margin: 0.5rem 0 0; }
+.birth-answer .birth-lead { font-weight: 600; }
+.birth-inline { margin-top: 0.4rem; }
+.birth-lists { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); margin: 0.6rem 0; }
+.birth-list { min-width: 0; padding: 0.6rem 0.8rem; border: 1px solid var(--border); border-radius: 14px; }
+.birth-list h4 { margin: 0 0 0.3rem; }
+.birth-page .birth-list ul { list-style: none; margin: 0; padding: 0; }
+.birth-page .birth-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.5rem; margin: 0; padding: 0.4rem; border-top: 1px dashed var(--moo-pink-mid); }
+.birth-list li.mine { background: var(--moo-gold-soft); border-radius: 8px; }
+.birth-page h4 { margin: 0.9rem 0 0.4rem; }
+.birth-page .birth-list h4 { margin-top: 0; }
+.birth-places { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.birth-place { display: grid; gap: 0.1rem; width: 100%; min-height: 2.75rem; padding: 0.55rem 0.8rem; text-align: left; font: inherit; color: var(--text); background: var(--card); border: 2px solid var(--moo-pink-mid); border-radius: 14px; cursor: pointer; overflow-wrap: anywhere; }
+.birth-place:hover, .birth-place:focus-visible { border-color: var(--accent); }
+.birth-friends { margin: 0; }
+.birth-friends div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; padding: 0.35rem 0; border-top: 1px dashed var(--moo-pink-mid); }
+.birth-friends dt { color: var(--muted); }
+.birth-friends dd { margin: 0; font-weight: 600; }
+.birth-colour { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.birth-swatch { width: 1.6rem; height: 1.6rem; border: 1px solid var(--text); border-radius: 50%; }
+.birth-chant { padding: 0.6rem 0.8rem; border-left: 4px solid var(--moo-gold); border-radius: 8px; background: var(--moo-gold-soft); overflow-wrap: anywhere; }
+.birth-chant p { margin: 0; line-height: 1.8; }
+.birth-chant .birth-chant-big { font-size: 1.3rem; font-weight: 600; }
+.birth-page .shelf-part > .birth-chant + p, .birth-page .fold-body > * { margin: 0.5rem 0 0; }
+.birth-page .shelf-part > .fold, .birth-page .shelf-part > .birth-places { margin-top: 0.6rem; }

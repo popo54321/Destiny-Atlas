@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { computeChart } from '../../chart/engine/chart.ts'
-import { board, dayInfo, dayStar, monthPeriod, monthStar, nineStarChart, nineStarMonth, solarYearMonth, yearPeriod, yearStar } from './ninestar.ts'
+import { board, dayInfo, dayStar, monthPeriod, monthStar, nineStarChart, nineStarMonth, solarYearMonth, yearPeriod, yearStar, type Mark } from './ninestar.ts'
 import { nineStarReading, nineStarText } from './reading.ts'
 
 const po = computeChart({
@@ -39,7 +39,7 @@ describe('Nine Star Ki stars', () => {
 
 describe('Japanese calendar days, December 2026', () => {
   const days = nineStarMonth(2026, 12)
-  const with_ = (m: string) => days.filter((d) => d.marks.includes(m)).map((d) => d.date.day)
+  const with_ = (m: Mark) => days.filter((d) => d.marks.includes(m)).map((d) => d.date.day)
   it('matches the published 六曜', () => {
     const r = Object.fromEntries(days.map((d) => [d.date.day, d.rokuyo]))
     expect([r[1], r[2], r[3], r[4], r[5], r[6], r[15], r[16], r[21], r[26], r[31]]).toEqual(['友引', '先負', '仏滅', '大安', '赤口', '先勝', '大安', '赤口', '大安', '仏滅', '先負'])
@@ -60,6 +60,16 @@ describe('Nine Star Ki profile', () => {
   const c = nineStarChart(po)
   it('works out Po\'s stars', () => {
     expect(c).toMatchObject({ honmei: 6, getsumei: 3, keisha: 'NE', solarYear: 1994 })
+  })
+  it('gives the usual tilt when the year and month stars are the same', () => {
+    // yakumoin.info/about/keisha, table 1 (中宮傾斜). Double Five stays out: schools disagree.
+    const tilt: Record<number, string | null> = {}
+    for (let y = 1980; y < 1989; y++)
+      for (let m = 1; m <= 12; m++) {
+        const p = nineStarChart(computeChart({ ...po.input, date: { year: y, month: m, day: 20 } }))
+        if (p.honmei === p.getsumei) tilt[p.honmei] = p.keisha
+      }
+    expect(tilt).toEqual({ 1: 'S', 2: 'NW', 3: 'SE', 4: 'E', 5: null, 6: 'SW', 7: 'NE', 8: 'W', 9: 'N' })
   })
   it('finds lucky and unlucky directions', () => {
     const y = yearPeriod(c, 2026)

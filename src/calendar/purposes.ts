@@ -108,6 +108,8 @@ export const PURPOSES: Purpose[] = [
     { id: 'invest', en: 'Investing or buying shares', th: 'ลงทุน / ซื้อหุ้น', terms: ['纳财', '求财', '交易'], helps: ['Wealth'], base: 'money' },
     { id: 'gold', en: 'Buying gold or jewellery', th: 'ซื้อทอง / เครื่องประดับ', terms: ['纳财', '交易'], helps: ['Wealth'], base: 'money' },
     { id: 'car', en: 'Buying a car or motorbike', th: 'ซื้อรถ / ออกรถ', terms: ['交易', '置产'], helps: ['Wealth', 'Resource'], base: 'property' },
+    { id: 'newplate', en: 'Putting on a new number plate', th: 'เปลี่ยนป้ายทะเบียนรถ', terms: [], base: 'any' },
+    { id: 'newphone', en: 'Starting to use a new phone number', th: 'เริ่มใช้เบอร์โทรใหม่', terms: [], base: 'any' },
     { id: 'collect', en: 'Collecting a debt or payment', th: 'ทวงหนี้ / เก็บเงินลูกค้า', terms: ['纳财', '求财'], helps: ['Wealth'], base: 'money' },
     { id: 'loan', en: 'Taking out a loan', th: 'กู้เงิน / ขอสินเชื่อ', terms: ['立券', '交易'], helps: ['Wealth'], base: 'contract' },
     { id: 'repay', en: 'Paying off a debt or a large sum', th: 'ใช้หนี้ / จ่ายเงินก้อนใหญ่', terms: ['出货财'], base: 'money' },
@@ -180,6 +182,7 @@ export const PURPOSES: Purpose[] = [
     { id: 'court', en: 'A court hearing', th: 'ขึ้นศาล', terms: ['词讼'], helps: ['Influence'], base: 'lawsuit' },
     { id: 'settle', en: 'Settling a dispute', th: 'ไกล่เกลี่ย / ยอมความ', terms: ['会亲友', '交易'], helps: ['Influence'], base: 'contract' },
     { id: 'paperwork', en: 'Applying for a visa, licence or permit', th: 'ยื่นขอวีซ่า ใบอนุญาต เอกสารราชการ', terms: ['见贵'], helps: ['Influence'], base: 'interview' },
+    { id: 'rename', en: 'Changing your name', th: 'เปลี่ยนชื่อ', terms: [], helps: ['Output'], base: 'any' },
   ]),
   ...P('endings', [
     { id: 'funeral', en: 'Funeral rites', th: 'งานศพ / สวดอภิธรรม', terms: ['入殓', '成服', '行丧'] },

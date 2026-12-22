@@ -45,19 +45,20 @@ export interface WesternWords {
   plainLink: Record<string, string>
   plainForce: Record<string, string>
 
-  headline: (o: { sun: Sign; moon: Sign; asc: Sign | null; element: ElementW }) => string
-  plainHeadline: (o: { sun: Sign; moon: Sign; element: ElementW }) => string
+  /** `moon` holds two signs when the birth time is unknown and the Moon changed sign that day. */
+  headline: (o: { sun: Sign; moon: Sign[]; asc: Sign | null; element: ElementW }) => string
+  plainHeadline: (o: { sun: Sign; moon: Sign[]; element: ElementW }) => string
   core: {
     title: string
     native: string
-    sun: (sign: Sign, house: number | null) => string
-    moon: (sign: Sign, timeKnown: boolean) => string
+    sun: (sign: Sign, house: number | null, dignity: Dignity | null) => string
+    moon: (signs: Sign[], timeKnown: boolean, dignity: Dignity | null) => string
     asc: (asc: Deg, ruler: Point | null) => string
     noAsc: string
     phase: (name: string, illumination: number) => string
     plainTitle: string
     plainSun: (sign: Sign) => string
-    plainMoon: (sign: Sign, timeKnown: boolean) => string
+    plainMoon: (signs: Sign[], timeKnown: boolean) => string
     plainAsc: (asc: Sign | null, phase: string) => string
   }
   planets: {
@@ -78,10 +79,11 @@ export interface WesternWords {
     /** Rows are percentages, strongest first. */
     elements: (rows: [ElementW, number][], high: ElementW, low: ElementW | null) => string
     modes: (rows: [Modality, number][], top: Modality) => string
-    hemi: (above: boolean, east: boolean) => string
+    /** null where the planets are evenly split. */
+    hemi: (above: boolean | null, east: boolean | null) => string
     plainTitle: string
     plainElements: (high: ElementW, low: ElementW | null) => string
-    plainHemi: (above: boolean, east: boolean) => string
+    plainHemi: (above: boolean | null, east: boolean | null) => string
   }
   aspects: {
     title: string

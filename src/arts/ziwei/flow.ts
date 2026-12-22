@@ -1,9 +1,9 @@
 // Zi Wei Dou Shu 紫微斗數: timing. The 四化 a stem brings, the periods in force in a lunar year
 // (大限, 小限, 流年), the 流月 palace by the 斗君 rule, and each day's 流日 palace and tone.
 import { Lunar, Solar } from 'lunar-typescript'
-import { BRANCHES, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { BRANCHES, STEMS, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { daysInMonth } from '../../core/time/index.ts'
-import { fixedMonth, lunarOf, palaceOf, sanFang, starPos, type LunarDate, type PalaceName, type ZiweiChart } from './chart.ts'
+import { fixedMonth, lunarOf, mainStarsAt, palaceOf, sanFang, starPos, type LunarDate, type PalaceName, type ZiweiChart } from './chart.ts'
 import { HUAS, SIHUA, mod, type Hua } from './stars.ts'
 
 const B = (b: Branch) => BRANCHES.indexOf(b)
@@ -67,7 +67,7 @@ export interface FlowDay {
   dayPos: number
   hua: HuaPlace[]
   score: number
-  feel: 'good' | 'caution' | 'neutral'
+  feel: FlowFeel
   reasons: string[]
   /** The same reasons as facts, so each language can word them. */
   why: DayReason[]
@@ -105,47 +105,64 @@ export function dayReasonText(r: DayReason): string {
 const LUCKY_SET = new Set<string>(['左輔', '右弼', '文昌', '文曲', '天魁', '天鉞', '祿存'])
 const HARSH_SET = new Set<string>(['擎羊', '陀羅', '火星', '鈴星', '地空', '地劫'])
 
-export function flowDay(c: ZiweiChart, y: number, m: number, d: number): FlowDay {
-  const lunar = lunarOf(y, m, d)
-  const sl = Solar.fromYmd(y, m, d).getLunar()
-  const dayStem = sl.getDayGan() as Stem
-  const dayBranch = sl.getDayZhi() as Branch
-  const yearPos = B(lunar.yearBranch)
-  const monthPos = monthPalace(c, lunar.yearBranch, lunar.month, lunar.isLeap, lunar.day)
-  const dayPos = mod(monthPos + lunar.day - 1)
-  const hua = huaOf(c, dayStem)
-  const tri = sanFang(dayPos)
+export type FlowFeel = 'good' | 'caution' | 'neutral'
+
+export interface FlowVerdict {
+  hua: HuaPlace[]
+  score: number
+  feel: FlowFeel
+  why: DayReason[]
+}
+
+/** The palace whose main stars an empty palace borrows (借星): the opposite one. Null when the palace has main stars of its own. */
+export const borrowedFrom = (c: ZiweiChart, pos: number): number | null => (mainStarsAt(c, pos).length ? null : mod(pos + 6))
+
+/** Is this transformation in the palace: on a star that sits there, or on a main star an empty palace borrows from the opposite one? */
+export function inPalace(c: ZiweiChart, pos: number, h: HuaPlace): boolean {
+  if (h.pos === pos) return true
+  const opp = borrowedFrom(c, pos)
+  return opp !== null && h.pos === opp && mainStarsAt(c, opp).some((s) => s.name === h.star)
+}
+
+/**
+ * How a period goes, from the palace it falls in and the four transformations its stem brings: the same
+ * points for a day (流日) and a month (流月), so the calendar, Good days and the Year ahead agree.
+ */
+export function judgeFlow(c: ZiweiChart, pos: number, stem: Stem): FlowVerdict {
+  const hua = huaOf(c, stem)
+  const tri = sanFang(pos)
   let score = 0
   const why: DayReason[] = []
   const at = (h: Hua) => hua.find((x) => x.hua === h)!
   const lu = at('祿')
   const ji = at('忌')
-  if (lu.pos === dayPos) {
+  if (inPalace(c, pos, lu)) {
     score += 2
     why.push({ kind: 'lu-in', star: lu.star })
   } else if (tri.includes(lu.pos)) {
     score += 1
     why.push({ kind: 'lu-near', star: lu.star })
   }
-  for (const h of ['權', '科'] as Hua[]) {
+  for (const h of ['權', '科'] as const) {
     const x = at(h)
-    if (x.pos === dayPos) {
+    if (inPalace(c, pos, x)) {
       score += 1
-      why.push({ kind: 'hua-in', hua: h as '權' | '科', star: x.star })
+      why.push({ kind: 'hua-in', hua: h, star: x.star })
     }
   }
-  if (ji.pos === dayPos) {
+  if (inPalace(c, pos, ji)) {
     score -= 2
     why.push({ kind: 'ji-in', star: ji.star })
   } else if (tri.includes(ji.pos)) {
     score -= 1
     why.push({ kind: 'ji-near', star: ji.star })
   }
-  if (ji.pos === c.ming) {
-    score -= 1
+  // An obstacle on the birth 命宮 is felt by the person whatever palace the period is in.
+  if (ji.pos === c.ming && pos !== c.ming) {
+    score -= 2
     why.push({ kind: 'ji-ming' })
   }
-  const here = c.palaces[dayPos].stars
+  const here = c.palaces[pos].stars
   if (here.some((s) => LUCKY_SET.has(s.name))) {
     score += 1
     why.push({ kind: 'lucky', stars: here.filter((s) => LUCKY_SET.has(s.name)).map((s) => s.name) })
@@ -155,20 +172,27 @@ export function flowDay(c: ZiweiChart, y: number, m: number, d: number): FlowDay
     score -= 1
     why.push({ kind: 'harsh', stars: harsh.map((s) => s.name) })
   }
-  return {
-    date: { year: y, month: m, day: d },
-    lunar,
-    dayStem,
-    dayBranch,
-    yearPos,
-    monthPos,
-    dayPos,
-    hua,
-    score,
-    feel: score >= 2 ? 'good' : score <= -2 ? 'caution' : 'neutral',
-    reasons: why.map(dayReasonText),
-    why,
-  }
+  return { hua, score, feel: score >= 2 ? 'good' : score <= -2 ? 'caution' : 'neutral', why }
+}
+
+/** The month's own stem, by 五虎遁: the first month of a 甲 or 己 year is 丙寅. */
+export const monthStem = (yearStem: Stem, fixedLunarMonth: number): Stem => STEMS[((STEMS.indexOf(yearStem) % 5) * 2 + 2 + fixedLunarMonth - 1) % 10]
+
+/** The lunar month in force on a day, judged by its palace and its own stem. */
+export function judgeMonth(c: ZiweiChart, d: FlowDay): FlowVerdict {
+  return judgeFlow(c, d.monthPos, monthStem(d.lunar.yearStem, fixedMonth(d.lunar.month, d.lunar.isLeap, d.lunar.day)))
+}
+
+export function flowDay(c: ZiweiChart, y: number, m: number, d: number): FlowDay {
+  const lunar = lunarOf(y, m, d)
+  const sl = Solar.fromYmd(y, m, d).getLunar()
+  const dayStem = sl.getDayGan() as Stem
+  const dayBranch = sl.getDayZhi() as Branch
+  const yearPos = B(lunar.yearBranch)
+  const monthPos = monthPalace(c, lunar.yearBranch, lunar.month, lunar.isLeap, lunar.day)
+  const dayPos = mod(monthPos + lunar.day - 1)
+  const v = judgeFlow(c, dayPos, dayStem)
+  return { date: { year: y, month: m, day: d }, lunar, dayStem, dayBranch, yearPos, monthPos, dayPos, ...v, reasons: v.why.map(dayReasonText) }
 }
 
 export function flowMonth(c: ZiweiChart, year: number, month: number): FlowDay[] {

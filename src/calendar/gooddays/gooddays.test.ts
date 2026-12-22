@@ -121,6 +121,39 @@ describe('Japanese', () => {
     expect(r.grade).toBe('Avoid')
     expect(text(r)).toContain('不成就日')
   })
+  it('bars a wedding on 28 Feb 2027, 仏滅 on Japan’s calendar though a 天赦日', () => {
+    const r = day('ninestar', '2027-02-28', 'wedding')
+    expect(r.grade).toBe('Avoid')
+    expect(text(r)).toContain('仏滅')
+  })
+  it('leads with the reason that earned the grade', () => {
+    // 9 January 2027: 先勝, but the day is good for a business because of 一粒万倍日.
+    expect(day('ninestar', '2027-01-09', 'business').reasons[0]).toContain('一粒万倍日')
+    const r = day('ninestar', '2026-12-16', 'business')
+    expect(r.reasons[0]).toContain('天赦日')
+    expect(r.best).toMatch(/^any time, but around noon/)
+  })
+  it('names a direction for a day trip only when the month or the year is against it', () => {
+    // 29 April 2027 for a 1994-04-15 birth: west is 五黄殺, east 暗剣殺 and north-west 月破 that month.
+    const r = day('ninestar', '2027-04-29', 'travel')
+    expect(r.reasons.find((x) => x.startsWith('Lucky directions'))).toBe('Lucky directions to travel towards today: south-east.')
+    const w = r.warnings.find((x) => x.startsWith('For a day trip only'))!
+    for (const d of ['west', 'east', 'north-west']) expect(w).toContain(`${d} (bad for you this month`)
+    expect(r.best).toContain('south-east')
+    expect(r.best).not.toContain('west')
+    expect(day('ninestar', '2027-04-29', 'emigrate').warnings.join()).not.toContain('day trip')
+  })
+  it('puts off digging in the no-digging spells, and only advises for other house work', () => {
+    // 大犯土 25 February to 3 March 2026 (koyomi8.com).
+    expect(text(day('ninestar', '2026-02-26', 'groundbreaking'))).toContain('no digging')
+    expect(text(day('ninestar', '2026-02-26', 'renovation'))).toContain('indoor work is fine')
+    expect(text(day('ninestar', '2026-02-26', 'wedding'))).not.toContain('犯土')
+  })
+  it('reads the day officers for building and moving only', () => {
+    expect(text(day('ninestar', '2027-01-01', 'move'))).toContain('十二直 定')
+    expect(text(day('ninestar', '2027-01-01', 'renovation'))).toContain('says not to build')
+    expect(text(day('ninestar', '2027-01-01', 'wedding'))).not.toContain('十二直')
+  })
 })
 
 describe('Korean', () => {
@@ -173,13 +206,16 @@ describe('Zi Wei', () => {
 })
 
 describe('Vedic', () => {
-  it('finds Bhadra (Vishti) from 17:56 IST on 2 Mar 2026 and keeps the best window clear of it and of Rahu Kalam', () => {
+  it('finds Bhadra (Vishti) from 17:56 IST on 2 Mar 2026 and offers no best window on a day whose every good hour is spoilt', () => {
     // goodreturns.in (Holika Dahan 2026): Bhadra 2 Mar 17:55 – 3 Mar 05:28 IST. Rahu Kalam on Monday is the 2nd eighth of daylight.
     const r = day('vedic', '2026-03-02', 'business', po, DELHI)
     const v = r.warnings.find((w) => w.startsWith('Vishti'))!
     expect(v).toMatch(/17:5[5-7]/)
-    expect(r.best).toMatch(/–17:5[5-7], clear of Rahu Kalam 08:1\d–09:3\d and Bhadra/)
     expect(text(r)).toContain('Rikta') // Shukla Chaturdashi
+    // Until J25 the best time ran up to 17:56 through the empty (Rikta) lunar day; Bhadra follows it
+    // at once, so no hour of this day is a good one for opening a business.
+    expect(r.best).toBeUndefined()
+    expect(r.slots!.find((s) => s.from <= 1080 && s.to > 1080)).toMatchObject({ rating: 'poor' })
   })
   it('blocks a start on Naidhana tara', () => {
     // Po's birth star is Rohini (4); Ashwini (1) is the 25th from it, 25 mod 9 = 7, Naidhana.

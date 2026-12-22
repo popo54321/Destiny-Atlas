@@ -96,6 +96,12 @@ export interface ThaiWords {
     previousDay: (start: string) => string
     lagna: (s: number) => string
     lagnaStar: (c: ThaiChart) => string
+    /** The birth time is minutes away from another rising sign. */
+    lagnaNear: (o: NonNullable<ThaiChart['lagnaNear']>) => string
+    plainNear: (o: NonNullable<ThaiChart['lagnaNear']>) => string
+    /** The rising times were worked out for a latitude outside Thailand's. */
+    lagnaAbroad: string
+    polar: string
     noPlace: string
     noTime: string
     plainBorn: (p: DayPlanet) => string

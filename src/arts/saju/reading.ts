@@ -4,6 +4,7 @@ import { pick, type Lang } from '../../i18n/lang.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
 import type { PillarKey } from '../bazi/pillars.ts'
+import { stretchIndex, stretchNow } from '../bazi/luckNow.ts'
 import { BRANCH_INFO, STEM_INFO, tenGod, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import { dayNumber, termsAround } from './almanac.ts'
 import { BRANCH_TTI, JIJANGGAN, TEN_GOD_KO, STAGE_KO, charKo, elKo, godKo, gzKo } from './korean.ts'
@@ -12,7 +13,7 @@ import { seun, type SeunYear } from './daeun.ts'
 import { SHINSAL12_HANJA, type ShinsalHit } from './sinsal.ts'
 import { SPECIAL_ORDER } from './plainTexts.ts'
 import { VERDICT_KO } from './texts.ts'
-import { SAJU_WORDS, type PatternFacts, type Season, type StrengthFacts, type SajuWords, type YongsinFacts } from './words.ts'
+import { SAJU_WORDS, type PatternFacts, type Season, type StrengthFacts, type SajuWords, type YearRole, type YearWhy, type YongsinFacts } from './words.ts'
 
 const STRUCTURES: Structure[] = ['Companion', 'Output', 'Wealth', 'Influence', 'Resource']
 const mainQi = (b: Branch): Stem => JIJANGGAN[b][JIJANGGAN[b].length - 1].stem
@@ -151,7 +152,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
   })
 
   // 4. Yongsin
-  const johuEl = STEM_INFO[y.johu[0]].element
+  const johuEl = y.method === '조후' ? y.yongsin : STEM_INFO[y.johu[0]].element
   const ast = c.base.analysis.strength
   const yStrong = ast.label === 'Strong' || ast.label === 'Very strong'
   const dmEl = dmInfo.element
@@ -296,7 +297,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
   // 11. Daeun
   const yNow = sajuYearOf(today)
   const d = c.daeun
-  const current = d.pillars.find((p) => p.startYear <= yNow && yNow <= p.endYear)
+  const current = stretchNow(d, today)
   sections.push({
     id: 'daeun',
     title: w.daeun.title,
@@ -304,12 +305,12 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
     paragraphs: [
       w.daeun.p1({ forward: d.forward, gender: c.gender, yang: STEM_INFO[year.stem].polarity === 'Yang', yearStem: charKo(year.stem), daeunsu: d.daeunsu, start: d.startDate }),
       w.daeun.ages,
-      ...(current ? [w.daeun.current({ gz: gzKo(current.stem, current.branch), start: current.startYear, end: current.endYear, verdict: current.verdict })] : []),
+      ...(current ? [w.daeun.current({ gz: gzKo(current.stem, current.branch), start: current.startYear, end: current.endYear + 1, verdict: current.verdict })] : []),
     ],
     bullets: d.pillars.map((p) => w.daeun.bullet(p, c.gender)),
     tone: current?.verdict,
     plainTitle: w.daeun.plainTitle,
-    plain: chaptersPlain(d.pillars, yNow, w),
+    plain: chaptersPlain(d, today, w),
   })
 
   // 12. This year and next
@@ -317,7 +318,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
   const sam = c.samjaeBranches
   for (const i of [0, 1] as const) {
     const s = years[i]
-    const brings = STEM_INFO[s.stem].element === y.yongsin || BRANCH_INFO[s.branch].element === y.yongsin ? 'yong' : STEM_INFO[s.stem].element === y.gisin || BRANCH_INFO[s.branch].element === y.gisin ? 'gi' : null
+    const why = yearWhy(s, y)
     sections.push({
       id: i === 0 ? 'year' : 'nextyear',
       title: w.year.title(i === 0, s.year),
@@ -327,11 +328,11 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
         w.year.p1(s, c.gender),
         w.year.p2(s),
         w.year.p3(w.flowRels(s.relations, s.links)),
-        w.year.p4({ brings, y, verdict: s.verdict }),
+        w.year.p4({ stem: why.stem, branch: why.branch, clash: why.clash, verdict: s.verdict }),
         ...(s.samjae ? [w.year.samjae(s.samjae)] : []),
       ],
       plainTitle: w.year.plainTitle(i === 0, s.year),
-      plain: [w.year.plain1(s), w.year.plain2(s.verdict, brings), ...(s.samjae ? [w.year.plainSamjae] : [])],
+      plain: [w.year.plain1(s), w.year.plain2(s.verdict, why), ...(s.samjae ? [w.year.plainSamjae] : [])],
     })
   }
   sections.push({
@@ -421,10 +422,11 @@ function signsPlain(c: SajuChart, w: SajuWords): string[] {
 }
 
 /** Plain words for the current and next ten-year chapters. */
-function chaptersPlain(ps: SajuChart['daeun']['pillars'], yNow: number, w: SajuWords): string[] {
-  const i = ps.findIndex((p) => p.startYear <= yNow && yNow <= p.endYear)
+function chaptersPlain(d: SajuChart['daeun'], today: Date, w: SajuWords): string[] {
+  const ps = d.pillars
+  const i = stretchIndex(d, today)
   const cur = i >= 0 ? ps[i] : undefined
-  const next = cur ? ps[i + 1] : ps.find((p) => p.startYear > yNow)
+  const next = cur ? ps[i + 1] : ps.find((p) => p.startYear >= today.getFullYear())
   const out: string[] = [w.daeun.plainIntro]
   if (cur) out.push(w.daeun.plainCurrent(cur))
   if (next) out.push(w.daeun.plainNext(next, !!cur))
@@ -432,6 +434,16 @@ function chaptersPlain(ps: SajuChart['daeun']['pillars'], yNow: number, w: SajuW
 }
 
 /** Plain words for the next few years. */
+const ROLE_OF = (e: Element, y: SajuChart['yongsin']): YearRole => (e === y.yongsin ? 'yong' : e === y.huisin ? 'hui' : e === y.gisin ? 'gi' : e === y.gusin ? 'gu' : 'han')
+
+/** Why a year is easy or hard: what its two elements are to the chart, and the pillars it clashes with. */
+export function yearWhy(s: SeunYear, y: SajuChart['yongsin']): YearWhy {
+  const of = (e: Element) => ({ element: e, role: ROLE_OF(e, y) })
+  const [stem, branch] = [of(STEM_INFO[s.stem].element), of(BRANCH_INFO[s.branch].element)]
+  const pick = (roles: YearRole[]) => [...new Set([stem, branch].filter((x) => roles.includes(x.role)).map((x) => x.element))]
+  return { stem, branch, good: pick(['yong', 'hui']), bad: pick(['gi', 'gu']), clash: [...new Set(s.links.filter((l) => l.zh === '六冲').flatMap((l) => l.with))] }
+}
+
 function yearsPlain(years: SeunYear[], careful: { year: number }[], w: SajuWords): string[] {
   const good = years.filter((x) => x.verdict === 'favourable').map((x) => String(x.year))
   const hard = years.filter((x) => x.verdict === 'challenging').map((x) => String(x.year))

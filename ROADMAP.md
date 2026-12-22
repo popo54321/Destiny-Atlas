@@ -10,7 +10,7 @@ Updated 22 December 2026, Bangkok time. This is the to-do list. Work from the to
 
 Po has given full authority to decide details and keep going until everything is done, and wants a short progress report after each step. Ask Po first only for anything that costs money, reaches other people, or needs a Po-only action such as a GitHub setting or a signing key.
 
-## Job board (17 December 2026, redesign jobs added 21 December 2026, J22–J44 proposed 22 December 2026)
+## Job board (17 December 2026, redesign jobs added 21 December 2026, J22–J45 added 22 December 2026)
 
 This is the project's pipeline: the remaining work, split into separate jobs, each done in its own chat. The table says which jobs can start now and what each of the rest is waiting for. The details under it say what to build in each job.
 
@@ -37,33 +37,37 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J13 | Buttons inside the art pages | either | Po's decision (given 17 December 2026: Holy Moo look) | Done (#132) |
 | J14 | Check on a real phone | Po | Po's phone; best after J12 | Done (#152) |
 | J15 | Your year in plain words: month grid, element guide, Print my year | `main` | Nothing | Done (#125) |
-| J22 | One choice, one answer: Home, Today and every card agree, and only the chosen arts show | `main` | Nothing | Proposed |
-| J23 | Japanese lucky days on Japan’s own calendar (before 6 February 2027) | `main` | Nothing | Proposed |
-| J24 | Feng shui: read older homes by the period running now | `main` | Nothing | Proposed |
-| J25 | Good days you can rely on | `main` | Nothing | Proposed |
-| J26 | Smaller wrong answers in the arts | `main` | Po’s answers on rising signs abroad and the useful element | Proposed |
-| J27 | Names, phone numbers and plates: one correct checker | `main` | Po’s answer on the 08/06/09 prefix | Proposed |
-| J28 | ปีชง and your birth animal’s year (before 6 February 2027) | `main` | Nothing | Proposed |
-| J29 | Your birthday: Buddha image, prayer and birth-year pagoda | `main` | Nothing | Proposed |
-| J30 | Home: a “Your day” card, and what to do when the app says avoid | `main` | J22 | Proposed |
-| J31 | Dreams: a search that understands people, and about 60 more dreams | `main` | Nothing | Proposed |
-| J32 | Dreams: what happened in it, after a bad dream, and a private diary | `main` | J31 | Proposed |
-| J33 | Rebuild the bracelet maker | `main` | Po’s answer on precious gems | Proposed |
-| J34 | Charm finder: real เครื่องราง by wish and tradition | `main` | Po’s answer on กุมารทอง and ปลัดขิก | Proposed |
-| J35 | Chants, and a private list of vows | `main` | Nothing | Proposed |
-| J36 | Year ahead for every art | `main` | J22 | Proposed |
-| J37 | Readings by subject: love, work, money, health, family | `main` | Nothing | Proposed |
-| J38 | A wedding day for two, and fuller Compatibility | `main` | J25 | Proposed |
-| J39 | Festivals and holy days: Korean, Chinese shrine days, more Hindu, Thai and Western | `main` | Nothing | Proposed |
-| J40 | Reminders, share cards and a lucky wallpaper | `main` | Po’s answer on which reminders and pictures | Proposed |
-| J41 | Name finder | `main` | J27; Po’s answer on suggesting names | Proposed |
-| J42 | Your home: put your rooms on the plan, a condo path, and Indian Vastu | `main` | J24; Po’s answer on condos | Proposed |
-| J43 | Places to pray: fuller entries, deity search, more countries | `main` | J22 | Proposed |
-| J44 | Small arts to add: moles, เลข ๗ ตัว, unlucky ages (เบญจเพส, 厄年), Mayan day sign | `main` | Po’s yes on moles | Proposed |
+| J22 | One choice, one answer: Home, Today and every card agree, and only the chosen arts show | `main` | Nothing | Done (#172) |
+| J23 | Japanese lucky days on Japan’s own calendar (before 6 February 2027) | `main` | Nothing | Done (#171) |
+| J24 | Feng shui: read older homes by the period running now | `main` | Nothing | Done (#172) |
+| J25 | Good days you can rely on | `main` | Nothing | Done (#172) |
+| J26 | Smaller wrong answers in the arts | `main` | Po’s answers on rising signs abroad and the useful element | Done (#172) |
+| J27 | Names, phone numbers and plates: one correct checker | `main` | Po’s answer on the 08/06/09 prefix | Done (#171) |
+| J28 | ปีชง and your birth animal’s year (before 6 February 2027) | `main` | Nothing | Done (#171) |
+| J29 | Your birthday: Buddha image, prayer and birth-year pagoda | `main` | Nothing | Done (#171) |
+| J30 | Home: a “Your day” card, and what to do when the app says avoid | `main` | J22 | Taken, 22 December 2026 |
+| J31 | Dreams: a search that understands people, and about 60 more dreams | `main` | Nothing | Done (#171) |
+| J32 | Dreams: what happened in it, after a bad dream, and a private diary | `main` | J31 | Taken, 22 December 2026 |
+| J33 | Rebuild the bracelet maker | `main` | Po’s answer on precious gems | Taken, 22 December 2026 |
+| J34 | Charm finder: real เครื่องราง by wish and tradition | `main` | Po’s answer on กุมารทอง and ปลัดขิก | Taken, 22 December 2026 |
+| J35 | Chants, and a private list of vows | `main` | Nothing | Taken, 22 December 2026 |
+| J36 | Year ahead for every art | `main` | J22 | Taken, 22 December 2026 |
+| J37 | Readings by subject: love, work, money, health, family | `main` | Nothing | Open |
+| J38 | A wedding day for two, and fuller Compatibility | `main` | J25 | Taken, 22 December 2026 |
+| J39 | Festivals and holy days: Korean, Chinese shrine days, more Hindu, Thai and Western | `main` | Nothing | Taken, 22 December 2026 |
+| J40 | Reminders, share cards and a lucky wallpaper | `main` | Po’s answer on which reminders and pictures | Open |
+| J41 | Name finder | `main` | J27; Po’s answer on suggesting names | Taken, 22 December 2026 |
+| J42 | Your home: put your rooms on the plan, a condo path, and Indian Vastu | `main` | J24; Po’s answer on condos | Taken, 22 December 2026 |
+| J43 | Places to pray: fuller entries, deity search, more countries | `main` | J22 | Open |
+| J44 | Small arts to add: moles, เลข ๗ ตัว, unlucky ages (เบญจเพส, 厄年), Mayan day sign | `main` | Po’s yes on moles | Open |
+| J45 | Korea’s New Year fortune book (토정비결), worked out from the birth date | `main` | Nothing | Open |
+| J46 | A communication expert checks that everyone can understand every page | `main` | J22 to J45 | Waiting for J22 to J45 |
+| J47 | A user experience (UX) expert and a separate visual design (UI) expert work with the communication expert | `main` | J46, if its expert finds the design in the way | Waiting for J46 |
+| J48 | A Thai cultural expert, a modern Thai language expert, and Gen Z and late Gen Y readers go through all the Thai together, and it is all fixed | `main` | Review now; fixes after J22 to J45 | Taken, 22 December 2026 |
 
 Po, 21 December 2026: the redesign comes first, so its jobs (J16–J21) sit at the top of the table and the other open jobs wait until it is done. The numbers stay as they were, because older pull requests and notes refer to them.
 
-Status is one of: **Proposed** (from the masters’ audit of 22 December 2026; don’t start it until Po says yes, or picks it by number), **Open** (anyone can take it), **Taken, <date>** (a chat is working on it), **Waiting for …**, or **Done (#<pull request>)**. The number of jobs marked Taken is the number of chats working on the project right now.
+Status is one of: **Open** (anyone can take it), **Taken, <date>** (a chat is working on it), **Waiting for …**, or **Done (#<pull request>)**. The number of jobs marked Taken is the number of chats working on the project right now.
 
 **How to take a job**
 
@@ -77,7 +81,7 @@ Status is one of: **Proposed** (from the masters’ audit of 22 December 2026; d
    > **Done:** J<n>, <what it did in one line> (#<pull request>).
    > **Can start now:** the Open jobs, by number and name.
    > **Still waiting:** each Waiting job and what it waits for.
-   > **Left:** <how many> of 44 jobs not done.
+   > **Left:** <how many> of 48 jobs not done.
 
 Several chats can work at once. Two section jobs can both touch `src/sections/registry.ts`, `src/sections/planned/index.tsx` and the home page, so merge `main` into your branch just before you merge.
 
@@ -114,9 +118,19 @@ Several chats can work at once. Two section jobs can both touch `src/sections/re
 - **J11 Tidy old notes.** `docs/architecture.md` still lists fortune telling and herbs as planned. Mark it as history, or update it, and check HANDOVER for anything else that is out of date.
   - Done (#163), 21 December 2026. `docs/architecture.md` now opens with a note that it is a record of the step 12 review, with what was dropped later (fortune telling, the step 13 sections such as herbs, the header row of tabs). HANDOVER has a new "History" part (before "Picking this up") holding the retired test version (`next`), how Holy Moo was first planned, and what came out of `next` (fortune telling and herbs). "Future plan" points to this job board, "Ideas for more arts" lists only what isn't built, "Sections on next" and "Holy Moo look and mascot" no longer say "on `next`", the notes about header buttons now name the More page, the "Left for later" notes from J16 to J20 say what was done since, the test count is 1,293, the storage keys are 37, and moved file paths (Year ahead, Compatibility, their tests) are fixed. README describes the bottom bar, the seven sections and the current folders; `docs/claude-export.md` matches the code (Start of Spring, luck pillar by date). No app code changed.
 
-**From the masters' audit (J22–J44, proposed 22 December 2026)**
+**From the masters' audit (J22–J45, 22 December 2026)**
 
 Po asked for a master of each art to go through the whole app and say what is missing. The 13 reports, and the list of faults that were checked a second time, are in `docs/audit-2026-12/`. Open the reports named after each job before starting it: they give the file and line, the rule and the sources. J22 to J27 fix wrong answers, so they come first. J23 and J28 have a date: the Goat year starts on 6 February 2027.
+
+Po, 22 December 2026: "Walk by yourself and complete the whole process for me." One chat is doing all of J22 to J45, several at a time, so other chats should leave them alone. Decisions taken for Po, any of which can be changed later:
+
+- Bracelets use affordable stones in place of ruby, emerald, diamond and sapphire. กุมารทอง and ปลัดขิก are explained with safety notes, with no human remains and no love-binding spells.
+- Moles are added as a lookup. Face and palm reading, tarot, temple fortune sticks, lottery numbers and caesarean timing stay out. 토정비결 is allowed, because it is worked out from the birth date and nothing is cast.
+- The bad-luck digit isn't counted in a phone number's 06, 08 or 09. The app may suggest names, for babies and adults.
+- Older homes are read by the year built, and a condo's front is its balcony or largest window.
+- ปีชง shows the Thai and Chinese lists side by side where they differ.
+- Wallpapers use the app's own drawings, with no deities. Every reminder is off until the person turns it on.
+- Saju's useful element goes by strength first; climate leads only when the chart lacks that balance. Thai rising signs for births in Thailand don't change.
 
 - **J22 One choice, one answer.** The Home line ignores "What to see" (`TodayLine.tsx`). Other arts show when one is chosen: "Who does what", lucky colours, life periods, the stones list. With one art, the headline can say Good above a card that says Mixed. Year ahead comes up empty for feng shui, for many Korean charts and for Thai with no birth time. Places to pray filters by country, so "Indian" shows none and "Chinese" two. (All reports.)
 - **J23 Japanese lucky days.** Use Japan's lunar months for 六曜 and 不成就日, and the day a solar term falls on for 一粒万倍日 and 天赦日. Fix the tilt palace when the year and month stars match. (`japanese.md`)
@@ -141,6 +155,13 @@ Po asked for a master of each art to go through the whole app and say what is mi
 - **J42 Your home.** Mark the door, bed, desk and stove; compare a condo's balcony with its entrance; Vastu, and Japan's 鬼門. (`fengshui.md`, `vedic.md`, `japanese.md`)
 - **J43 Places to pray.** Replace the general text, say how to give thanks, search by deity, and add India, Nepal, Sri Lanka and Korea. (`pray-festivals.md`)
 - **J44 Small arts.** Moles as a lookup inside Signs, เลข ๗ ตัว (needs no birth time), unlucky ages, the Mayan day sign. (`whole-app.md`, `dreams-signs.md`, `thai.md`, `japanese.md`)
+
+**The clarity check (J46–J47, Po asked 22 December 2026)**
+
+- **J46 Communication expert.** Once the content jobs are done, one agent reads every page in English and Thai as someone who knows nothing about any of the arts, and rewrites whatever they couldn't follow. The detailed readings and the arts' own words stay for people who know the art or want the depth, one tap away from the plain version.
+- **J47 UX and UI experts.** If the communication expert finds the design in the way, two more agents join, one for how the app works (UX) and a different one for how it looks (UI). The three of them talk to each other and decide together. Po has already said yes to design changes that come out of this.
+
+- **J48 The Thai version.** Po asked on 22 December 2026 for two experts, one in Thai culture and one in modern Thai, to work together on weird or inappropriate Thai, and for all of it to be fixed. Po then added a Gen Z reader and a late Gen Y reader to check the choice of words. The four of them read what is there now and write a style guide the other jobs follow; once the new content is in, they fix the old and new text together. Thai can mix in everyday English words (CLAUDE.md "Writing").
 
 **Redesign for phones and computers (J16–J21)**
 
@@ -210,8 +231,22 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 21 December 2026: J10 done (#166). Long exports run in the background in Web Workers, several at once, with a Cancel button: a 10-year export with every art and Good days went from about 6 minutes to about 1½ to 2 on the cloud computer it was measured on, and the page no longer stops for seconds at a time. The document is unchanged to the byte (HANDOVER "Faster long exports").
 - 21 December 2026: J2 done (#165). Charms' "Make a bracelet" now builds a lucky bracelet for the person: stones picked from the lucky colours their chart gives in the chosen traditions, with colours to avoid left out, a picture of the bead ring, the bead count and length for their wrist and bead size, the steps to make it, and which wrist and when in each tradition, with sources (HANDOVER "Make your own lucky bracelet").
 - 21 December 2026: J11 done (#163). The project notes are up to date with the redesign: HANDOVER has a "History" part for the retired test version and the first Holy Moo plan, `docs/architecture.md` is marked as a record, and README describes the app as it is now.
-- 22 December 2026, Po: a master of each art went through the whole app and reported what is wrong and what to add (#167). The reports are in `docs/audit-2026-12/`, and 23 jobs came out of them, J22 to J44, marked Proposed until Po picks. No app code changed.
-- Left: 23 of 44 jobs, all Proposed.
+- 22 December 2026, Po: a master of each art went through the whole app and reported what is wrong and what to add (#167). The reports are in `docs/audit-2026-12/`, and 23 jobs came out of them, J22 to J44, No app code changed.
+- 22 December 2026, Po gave the word to do them all, and J45 was added.
+- 22 December 2026, Po asked for a communication expert, with UX and UI experts if needed, once the content is in: J46 and J47.
+- 22 December 2026, Po asked: the Thai app now says เช็กอัปเดต and เวอร์ชัน where it said เช็กรุ่นใหม่ and รุ่น, which sounded like a new phone model (#169).
+- 22 December 2026, J48 begun (#170): Po's rules on Thai wording are in CLAUDE.md (English words in Thai letters, no slang at all). The Thai cultural expert's review is in, with 146 lines to change besides the repeated patterns. The 26 most disrespectful ones in Places to pray (kings, Buddha images, monks, gods, แม่นาค) are fixed now; the rest waits for the new content. Decided: one belief notice per page is enough, and the charms page keeps its name because real charms come with J34.
+- 22 December 2026, first batch from the audit (#171): J23, J27, J28, J29 and J31 are done.
+  - J23, Japanese lucky days: they now follow Japan's own calendar, so 六曜 and the lucky days match what Japanese calendars print (checked for every day of 2025, 2026 and 2027). Added more almanac days, a warning when a trip's direction is bad for the month or year, the missing tilt reading for people whose birth year and month stars match, the main reason first in Good days, and plain words under the kanji on the month page.
+  - J27: Lucky names and numbers now gives the right answer for +66 numbers, plates and names with นาย or นางสาว in front, checks house numbers and bank accounts too, says what to change, and puts several names, numbers or plates in order. The numerology reading uses the same checker.
+  - J28 and J29: two new pages under More and on the home page. "Clash year (ปีชง)" says whether your birth animal clashes with any year, on the Thai list and the Chinese list side by side, what people do about it, which temples they go to and what to be careful with; it opens on the Year of the Goat, 2570 (2027), from 6 February. "Your birthday" gives the Buddha image of your weekday of birth, its story, the prayer with the sounds in English letters, how many times to say it, your colour and your birth-year chedi. Places to pray gained the seven missing birth-year chedis (all twelve are there now) and three more temples for a clash year.
+  - J31: **Dreams: a search that understands people, and 72 more dreams.** You can type a whole sentence, in English or Thai, with a spelling slip, and the right dream comes up. On the 180 searches from the audit it finds 98% (before: 37%). Forty new searches it had never seen: 93%. There are now 125 dreams: ex, being chased, car crash, exam, lost phone and so on. When we have nothing, the page says so and offers close dreams. Dreams of being hurt or wanting to die get a kind word and helpline numbers, with no reading. The Signs page has the same search box. Diary, remedies and other countries are J32.
+- 22 December 2026, second batch from the audit (#172): J22, J24, J25 and J26 are done.
+  - **One choice, one answer (J22):** Home, Today, Year ahead and Compatibility now give the same answer when you pick one tradition or art, and nothing says "1 of 1 arts agree" any more. Lucky colours, life periods, stones, places to pray and the Good days notes show only what you picked, with "Show all" on the lists. "What to see" has a new choice, Thai + Chinese. A new user is asked for birth details first, so nobody gets a reading of the example person. Thai dates are always in พ.ศ.
+  - J24, feng shui for older homes: a home built before 2024 is now read by the 20 years we are in, not the years it was built. A layout that was lucky only in its own time says so. Each home begins with three answers (sleep here, work here, leave this alone this year), and shows what all nine visiting stars bring to each part, this year and this month. The Grand Duke is now in the building and moving warnings. Lucky home says what is disturbed this year and finds bed and door directions that suit both Thai custom and feng shui.
+  - **Good days you can rely on (J25).** A day's best time, its hour table and the advice next to each hour now always agree. Chinese: days that break with the month are ruled out except for the few things the almanac allows, "nothing else today" is respected, and weddings get four old warnings. Zi Wei: every chart has good hours, one verdict everywhere, and months are no longer nearly all good. Hindu: a good hour stops where a bad star, lunar day or sensitive Moon begins. Thai: days the books call both best and worst are treated as bad, the harsh hours count as good for what they are for, Friday births are warned about Wednesday night, and April shows both sets of weekdays. Korean: good and hard years are nearly even, and money has good days. Western: surgery names the body part to leave alone, and the New Moon gets one piece of advice.
+  - **Smaller wrong answers in the arts (J26):** Thai births abroad now get a rising sign worked out for that place (births in Thailand are unchanged), and everyone born minutes from a sign border is told to check the birth time. Saju picks the helping element by strength first and says why a year is hard. Western has Lilith, return dates and unknown birth times right. Hindu colours never say "wear" and "avoid" for the same colour without explaining it. Bazi's ten-year stretch changes on its real start date, and "At a glance" for Zi Wei, Saju and Nine Star Ki starts with everyday words.
+- Left: 18 of 48 jobs.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.
