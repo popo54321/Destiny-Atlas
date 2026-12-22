@@ -12,6 +12,17 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Mix any traditions you like',
+      notes: ['What to see now lets you tick as many traditions and single arts as you want, such as Thai with Western, or Korean with Bazi. Tap one again to take it off.'],
+    },
+    th: {
+      title: 'ผสมศาสตร์ชาติไหนก็ได้',
+      notes: ['ปุ่มดูศาสตร์ไหน เลือกได้หลายอย่างพร้อมกันแล้ว จะดูไทยกับตะวันตก หรือเกาหลีกับดวงจีนก็ได้ แตะซ้ำเพื่อเอาออก'],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Charms, chants, vows, a dream diary and your rooms',
       notes: [
         'New: 40 charms from Thailand, China, Japan, Korea, India and the West. Find one by wish or tradition, with how to use it, care for it and buy it safely.',

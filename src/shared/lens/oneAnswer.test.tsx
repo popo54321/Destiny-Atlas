@@ -72,6 +72,25 @@ async function showHome() {
   return box.textContent!
 }
 
+describe('any mix of traditions (J49)', () => {
+  const MIXED: Lens[] = ['mix:thai+western', 'mix:korean+art.bazi+indian', 'mix:art.numerology+japanese+thai']
+  it.each(MIXED.flatMap((lens) => [[lens, false], [lens, true]] as const))('every page opens on %s (combined: %s)', async (lens, combine) => {
+    save(lens, combine)
+    expect((await showHome()).length).toBeGreaterThan(20)
+    const pages = { today: <TodayPage />, year: <YearAheadPage />, match: <MatchPage />, read: <ReadPage onEdit={() => {}} />, charms: <CharmsPage /> }
+    for (const [name, page] of Object.entries(pages)) expect(show(page).length, name).toBeGreaterThan(20)
+  })
+  it('Readings has a card for each tradition ticked, and numerology once', () => {
+    save('mix:thai+western')
+    const text = show(<ReadPage onEdit={() => {}} />)
+    expect(text).toContain('Thai')
+    expect(text).toContain('Western')
+    expect(text).not.toContain('Zi Wei')
+    const heads = [...box.querySelectorAll('.art-section .art-toggle')].filter((b) => b.textContent?.includes('Numerology'))
+    expect(heads.length).toBeLessThanOrEqual(1)
+  })
+})
+
 describe('Home says what Today says', () => {
   it.each(ORDER.culture)('%s on its own: the same grade, and no count of arts', async (art) => {
     save(`art:${art}`)

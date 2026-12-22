@@ -64,6 +64,7 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J46 | A communication expert checks that everyone can understand every page | `main` | J22 to J45 | Waiting for J22 to J45 |
 | J47 | A user experience (UX) expert and a separate visual design (UI) expert work with the communication expert | `main` | J46, if its expert finds the design in the way | Waiting for J46 |
 | J48 | A Thai cultural expert, a modern Thai language expert, and Gen Z and late Gen Y readers go through all the Thai together, and it is all fixed | `main` | Review now; fixes after J22 to J45 | Taken, 22 December 2026 |
+| J49 | What to see: mix any traditions and single arts | `main` | Nothing | Done (#174) |
 
 Po, 21 December 2026: the redesign comes first, so its jobs (J16–J21) sit at the top of the table and the other open jobs wait until it is done. The numbers stay as they were, because older pull requests and notes refer to them.
 
@@ -81,7 +82,7 @@ Status is one of: **Open** (anyone can take it), **Taken, <date>** (a chat is wo
    > **Done:** J<n>, <what it did in one line> (#<pull request>).
    > **Can start now:** the Open jobs, by number and name.
    > **Still waiting:** each Waiting job and what it waits for.
-   > **Left:** <how many> of 48 jobs not done.
+   > **Left:** <how many> of 49 jobs not done.
 
 Several chats can work at once. Two section jobs can both touch `src/sections/registry.ts`, `src/sections/planned/index.tsx` and the home page, so merge `main` into your branch just before you merge.
 
@@ -162,6 +163,9 @@ Po, 22 December 2026: "Walk by yourself and complete the whole process for me." 
 - **J47 UX and UI experts.** If the communication expert finds the design in the way, two more agents join, one for how the app works (UX) and a different one for how it looks (UI). The three of them talk to each other and decide together. Po has already said yes to design changes that come out of this.
 
 - **J48 The Thai version.** Po asked on 22 December 2026 for two experts, one in Thai culture and one in modern Thai, to work together on weird or inappropriate Thai, and for all of it to be fixed. Po then added a Gen Z reader and a late Gen Y reader to check the choice of words. The four of them read what is there now and write a style guide the other jobs follow; once the new content is in, they fix the old and new text together. Thai can mix in everyday English words (CLAUDE.md "Writing").
+
+- **J49 Mix any traditions.** Po asked on 22 December 2026 why Holy Moo can only combine Thai and Chinese. Every tradition and single art in "What to see" can now be ticked together.
+  - Done (#174), 22 December 2026. A tap adds a tradition, a family or a single art, and a second tap takes it off; at least one stays. With Everything on, a tap starts again from just that one; with a whole tradition on, a tap on one of its arts keeps only that art. The first one ticked comes first on the pages. The ready-made Thai + Chinese button left the panel (tick the two), and stays on the first-launch question. People who had it saved keep it (HANDOVER "What to see").
 
 **Redesign for phones and computers (J16–J21)**
 
@@ -247,6 +251,7 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
   - **Good days you can rely on (J25).** A day's best time, its hour table and the advice next to each hour now always agree. Chinese: days that break with the month are ruled out except for the few things the almanac allows, "nothing else today" is respected, and weddings get four old warnings. Zi Wei: every chart has good hours, one verdict everywhere, and months are no longer nearly all good. Hindu: a good hour stops where a bad star, lunar day or sensitive Moon begins. Thai: days the books call both best and worst are treated as bad, the harsh hours count as good for what they are for, Friday births are warned about Wednesday night, and April shows both sets of weekdays. Korean: good and hard years are nearly even, and money has good days. Western: surgery names the body part to leave alone, and the New Moon gets one piece of advice.
   - **Smaller wrong answers in the arts (J26):** Thai births abroad now get a rising sign worked out for that place (births in Thailand are unchanged), and everyone born minutes from a sign border is told to check the birth time. Saju picks the helping element by strength first and says why a year is hard. Western has Lilith, return dates and unknown birth times right. Hindu colours never say "wear" and "avoid" for the same colour without explaining it. Bazi's ten-year stretch changes on its real start date, and "At a glance" for Zi Wei, Saju and Nine Star Ki starts with everyday words.
 - 22 December 2026, third batch from the audit (#173): J32, J33, J34, J35 and J42 are done.
+- 22 December 2026, Po moved the rest of J22 to J48 to a Claude Duet task, because the Claude Code chat reached its limit. J49 done (#174): "What to see" can mix any traditions and single arts, where before the only mix was Thai + Chinese.
   - J32: **Dreams: what happened in it, bad dreams, a diary and other countries.** Forty dreams now ask "What happened in it?" (a snake bit you, you killed it, it was white), and the answer changes with your choice: 209 choices in all. "After a bad dream" is a calm page with ten customs people use, from telling the dream to water to the Japanese baku, and who to call if nightmares keep coming. "My dream diary" keeps each person's dreams on the device: write, link dreams, edit, delete. It is in the "Download all" file. Some dreams also show what people say in Korea and Japan, in an old Hindu book and in the Qur'an. Source links are easier to tap.
   - J33: The bracelet maker is rebuilt. Your birth-weekday stone comes first and takes every other bead, then a stone in the colour your chart gives for what you want, then one said to help with it. No more diamond, ruby, emerald or sapphire beads: it says which affordable stone people wear in their place. Soft stones, the colours you should avoid (Friday's grey now counts, and black with it) and the pairs Indian belief keeps apart are left out. Any stone can be swapped, and opening a stone no longer loses your choices.
   - J34: The charms page now holds 40 real charms beside the stones: 12 Thai (ตะกรุด, นางกวัก, ท้าวเวสสุวรรณ, เบี้ยแก้ and others), 6 Chinese, 7 Japanese, 4 Korean, 5 Indian and 6 from the West and the Mediterranean. Find one by wish, by tradition or by where you keep it; each says what it means, the first use, care, what to avoid and when to let it go. กุมารทอง and ปลัดขิก are explained calmly with safety notes. A guide covers เช่า/บูชา, fakes, online scams, ivory and tiger parts, human remains and charms that hold mercury.

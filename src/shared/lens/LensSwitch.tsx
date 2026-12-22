@@ -1,69 +1,79 @@
 // The "What to see" button in the header, its panel, the first-launch question and the
 // small note a page shows when several arts answer on their own (ROADMAP J16).
 import { useEffect, useRef, useState } from 'react'
-import type { CultureId } from '../../arts/ids.ts'
+import type { ArtId, CultureId } from '../../arts/ids.ts'
 import { tr, pick, useLang, type Lang } from '../../i18n/lang.ts'
-import { cultureName, lensLabel } from './lensLabel.ts'
-import { FAMILIES, groupInfo, readyArts } from '../../systems/groups.ts'
+import { cultureName, lensLabel, shortLensLabel } from './lensLabel.ts'
+import { FAMILIES, familyArts, groupInfo, groupOfArt, readyArts } from '../../systems/groups.ts'
 import { systemText } from '../../systems/systems.ts'
 import { groupThemeStyle } from '../../systems/themes.ts'
-import { keepLens, lensArts, setCombine, setLens, useLens, MIXES, type Lens, type MixId } from './lens.ts'
+import { keepLens, lensArts, setCombine, setLens, toggled, useLens, wholeCultures, THAI_CHINESE } from './lens.ts'
 import { LENS_WORDS } from './words.ts'
 import { useBackCloses } from '../../app/back.ts'
 import './lens.css'
 
-const MIX_IDS = Object.keys(MIXES) as MixId[]
-
-/** One choice button in the panel. */
-function Choice({ lens, current, label, note, sub, culture }: { lens: Lens; current: Lens; label: string; note?: string; sub?: boolean; culture?: CultureId }) {
-  const on = lens === current
+/** One choice button in the panel. A ticked one has a tick, so it is plain that several can be on. */
+function Choice({ on, onTap, label, note, sub, culture }: { on: boolean; onTap: () => void; label: string; note?: string; sub?: boolean; culture?: CultureId }) {
   return (
     <button
       type="button"
       className={`person-chip${sub ? ' sub' : ''}${on ? ' active' : ''}`}
       aria-pressed={on}
       style={culture ? groupThemeStyle(culture) : undefined}
-      onClick={() => setLens(lens)}
+      onClick={onTap}
     >
+      {on && <span aria-hidden="true">✓ </span>}
       {label}
       {note && <span className="small"> {note}</span>}
     </button>
   )
 }
 
-/** The choices: everything, then each family with its cultures and their arts. */
+/** What stands beside a culture's name: its own name for itself, and its art when it has just one. */
+function cultureNote(c: CultureId, lang: Lang, withArt: boolean): string | undefined {
+  const { native, arts } = groupInfo(c)
+  const name = cultureName(c, lang)
+  const parts = [native === name || native === cultureName(c, 'en') ? '' : native, withArt && arts.length === 1 ? systemText(arts[0], lang).name : '']
+  return parts.filter(Boolean).join(' · ') || undefined
+}
+
+/** The choices: everything, then each family with its cultures and their arts. Any of them can be ticked together. */
 export function LensChoices({ lang }: { lang: Lang }) {
   const w = pick(LENS_WORDS, lang)
   const { lens, combine, arts } = useLens()
+  const all = lens === 'all'
+  const whole = all ? [] : wholeCultures(lens)
+  // A single art is ticked only when its culture is not chosen whole.
+  const artOn = (a: ArtId) => !all && arts.includes(a) && !whole.includes(groupOfArt(a))
   return (
     <div className="lens-choices">
       <div className="lens-row">
-        <Choice lens="all" current={lens} label={w.everything} note={w.everythingNote} />
-        {MIX_IDS.map((m) => (
-          <Choice key={m} lens={`mix:${m}`} current={lens} label={lensLabel(`mix:${m}`, lang)} note={w.mixNote} />
-        ))}
+        <Choice on={all} onTap={() => setLens('all')} label={w.everything} note={w.everythingNote} />
       </div>
-      {FAMILIES.map((f) => (
-        <section key={f.id} className="lens-family">
-          <h4>
-            {w.family(tr(f.name, lang))} <span className="small muted">{f.native}</span>
-          </h4>
-          <div className="lens-row">
-            {f.groups.length > 1 && <Choice lens={`family:${f.id}`} current={lens} label={w.allOfFamily(tr(f.name, lang))} />}
-            {f.groups.map((c) => (
-              <Choice key={c} lens={`culture:${c}`} current={lens} label={cultureName(c, lang)} note={groupInfo(c).native === cultureName(c, 'en') ? undefined : groupInfo(c).native} culture={c} />
-            ))}
-          </div>
-          {f.groups.some((c) => lensArts(`culture:${c}`).length > 1) && (
-            <div className="lens-row lens-arts">
-              <span className="small muted">{w.orOneArt}</span>
-              {f.groups.flatMap((c) => readyArts(groupInfo(c))).map((a) => (
-                <Choice key={a} lens={`art:${a}`} current={lens} label={systemText(a, lang).name} sub />
+      {FAMILIES.map((f) => {
+        const severalArts = f.groups.filter((c) => lensArts(`culture:${c}`).length > 1)
+        return (
+          <section key={f.id} className="lens-family">
+            <h4>
+              {w.family(tr(f.name, lang))} <span className="small muted">{f.native}</span>
+            </h4>
+            <div className="lens-row">
+              {f.groups.length > 1 && <Choice on={!all && familyArts(f).every((a) => arts.includes(a))} onTap={() => setLens(toggled(lens, `family:${f.id}`))} label={w.allOfFamily(tr(f.name, lang))} />}
+              {f.groups.map((c) => (
+                <Choice key={c} on={whole.includes(c)} onTap={() => setLens(toggled(lens, `culture:${c}`))} label={cultureName(c, lang)} note={cultureNote(c, lang, severalArts.length > 0)} culture={c} />
               ))}
             </div>
-          )}
-        </section>
-      ))}
+            {severalArts.length > 0 && (
+              <div className="lens-row lens-arts">
+                <span className="small muted">{w.orOneArt}</span>
+                {severalArts.flatMap((c) => readyArts(groupInfo(c))).map((a) => (
+                  <Choice key={a} on={artOn(a)} onTap={() => setLens(toggled(lens, `art:${a}`))} label={systemText(a, lang).name} sub />
+                ))}
+              </div>
+            )}
+          </section>
+        )
+      })}
       {arts.length > 1 && (
         <label className="lens-combine">
           <input type="checkbox" checked={combine} onChange={(e) => setCombine(e.target.checked)} />
@@ -102,7 +112,7 @@ export default function LensSwitch() {
     <div className="lens-switch">
       <button ref={button} type="button" className="lens-pill" aria-expanded={open} aria-haspopup="dialog" aria-label={`${w.whatToSee}: ${lensLabel(lens, lang)}`} onClick={() => setOpen(!open)}>
         <span aria-hidden="true">👁️ </span>
-        {lensLabel(lens, lang)} <span aria-hidden="true">▾</span>
+        {shortLensLabel(lens, lang)} <span aria-hidden="true">▾</span>
       </button>
       {open && (
         <>
@@ -139,11 +149,9 @@ export function LensWelcome() {
             {cultureName(c, lang)} {groupInfo(c).native !== cultureName(c, 'en') && <span className="small">{groupInfo(c).native}</span>}
           </button>
         ))}
-        {MIX_IDS.map((m) => (
-          <button key={m} type="button" className="person-chip" onClick={() => setLens(`mix:${m}`)}>
-            {lensLabel(`mix:${m}`, lang)}
-          </button>
-        ))}
+        <button type="button" className="person-chip" onClick={() => setLens(THAI_CHINESE)}>
+          {lensLabel(THAI_CHINESE, lang)}
+        </button>
       </div>
       <button type="button" className="link" onClick={() => (lens === 'all' ? keepLens() : setLens('all'))}>
         {w.later}

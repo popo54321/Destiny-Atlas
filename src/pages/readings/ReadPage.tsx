@@ -9,7 +9,7 @@ import SubjectView from './SubjectView.tsx'
 import SystemsPage from './SystemsPage.tsx'
 import FamilyPage from './FamilyPage.tsx'
 import GroupPage from './GroupPage.tsx'
-import { CULTURE_EXTRA, lensCultures, lensFamily, useLens } from '../../shared/lens/lens.ts'
+import { CULTURE_EXTRA, lensArts, lensCultures, lensFamily, useLens, wholeCultures } from '../../shared/lens/lens.ts'
 import { FAMILIES, familyArts, familyInfo, familyOf, groupInfo, groupOfArt, groupText, useGroupChoice, type FamilyId, type FamilyInfo, type GroupId } from '../../systems/groups.ts'
 import { GROUP_THEME } from '../../systems/themes.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -226,7 +226,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
 /** The arts the page reads: the page's own family and culture, else the choice of what to see with its extra readings. */
 function pageArts(lens: LensView, family: FamilyInfo | null, culture: GroupId | 'all'): ArtId[] {
   if (family) return familyArts(family).filter((a) => culture === 'all' || groupOfArt(a) === culture)
-  const extra = lens.lens.startsWith('culture:') || lens.lens.startsWith('mix:') ? lensCultures(lens.lens).flatMap((c) => CULTURE_EXTRA[c] ?? []) : []
+  const extra = lens.lens.startsWith('culture:') || lens.lens.startsWith('mix:') ? wholeCultures(lens.lens).flatMap((c) => CULTURE_EXTRA[c] ?? []) : []
   return [...new Set([...lens.arts, ...extra])]
 }
 
@@ -254,13 +254,15 @@ function LensReadings({ lens, arts, culture, chart, name, personId }: { lens: Le
     const f = familyInfo(fam)
     return <FamilyPage key={f.id} family={f} group={f.groups[0]} only={culture} chart={chart} name={name} personId={personId} />
   }
-  // One culture, or each culture of a mix such as Thai and Chinese.
+  // One culture, or each culture of a mix such as Thai and Western.
   return lensCultures(lens).map((one) => <CultureReadings key={`${lens}:${one}`} lens={lens} one={one} arts={arts} chart={chart} name={name} personId={personId} />)
 }
 
 function CultureReadings({ lens, one, arts, chart, name, personId }: { lens: Lens; one: GroupId; arts: ArtId[]; chart: ChartResult; name?: string; personId: string }) {
   const own = arts.filter((a) => groupOfArt(a) === one)
-  // An art read in this culture's way too, though it sits with another (numerology under Thai).
-  const extra = lens.startsWith('art:') ? [] : (CULTURE_EXTRA[one] ?? [])
+  // An art read in this culture's way too, though it sits with another (numerology under Thai). A mix
+  // that holds that art itself shows it once, under its own culture.
+  const inChoice = lensArts(lens)
+  const extra = lens.startsWith('art:') ? [] : (CULTURE_EXTRA[one] ?? []).filter((a) => !inChoice.includes(a))
   return <GroupPage group={groupInfo(one)} only={own} extra={extra} chart={chart} name={name} personId={personId} />
 }

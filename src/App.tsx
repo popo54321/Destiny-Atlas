@@ -35,6 +35,9 @@ export default function App() {
   const [lang] = useLang()
   // A new choice of what to see opens each page afresh, so its own filters start from it (ROADMAP J16).
   const { lens } = useLens()
+  // A new choice opens the page afresh. Settings holds the choice itself, so it stays as it is while
+  // the person ticks one tradition after another.
+  const mainKey = tab === 'settings' ? lang : `${lang}|${lens}`
   // Each tab wears its section's look (today the Holy Moo look everywhere); only the
   // arts' own sections inside a page are themed.
   const current = tabOf(tab)
@@ -145,7 +148,7 @@ export default function App() {
         </button>
         <SideBar tab={tab} tabs={TABS} go={choose} />
         <div className="app-main">
-          <main key={`${lang}|${lens}`} ref={mainRef} tabIndex={-1} className={`page-${tab}`}>
+          <main key={mainKey} ref={mainRef} tabIndex={-1} className={`page-${tab}`}>
             <LensWelcome />
             <SubTabs tab={tab} tabs={TABS} go={choose} />
             <div className="page-body">{page}</div>
@@ -175,7 +178,7 @@ export default function App() {
           <LensSwitch />
         </div>
       </header>
-      <main key={`${lang}|${lens}`} className={`page-${tab}`}>
+      <main key={mainKey} className={`page-${tab}`}>
         <LensWelcome />
         <SubTabs tab={tab} tabs={TABS} go={choose} />
         {page}
