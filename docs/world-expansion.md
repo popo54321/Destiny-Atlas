@@ -46,6 +46,8 @@ Update this table in every pull request that belongs to the expansion.
 - **The arts Thai people use most get the deepest research.** Po, the same day: "ดวงจีน, ดวงเกาหลี, ดวงญี่ปุ่น, ดวงอินเดีย, ดวงไทย are what Thai people probably using the most so I want even more extensive research to make sure we cover everything and our app is the best of the best". This is J63, in `docs/world-2026/core/`.
 - **Korean Saju counts the birth hour the Korean way.** Po, the same day, "Yes", knowing that some people's results will change (J63, `docs/world-2026/core/korean.md`).
 - **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J54 is done (J47 was done the same day, #192).
+- **What happens after the research.** Po, the same day: "Just do your research first. After everything is done here we will split all research into job as usual and then started to clear all the job." So nothing from J55 to J63 is built until the research is finished and split into jobs on the board.
+- **Birth time is being fixed in another chat.** Po, the same day: "When we hit the birth time job then you can cross check to the new version again." Leave birth-time code alone here. When that job comes up, compare the new version with what the research found: summer time (`docs/world-2026/core/bazi.md` has the table of countries and years, `korean.md` and `ziwei-fengshui.md` have failing examples), the Korean way of counting the hour, and Thai years before พ.ศ. 2484 for January to March births.
 
 ## What the app has now
 
