@@ -2,7 +2,7 @@
 // The list sections' pages (charms, places to pray, signs): the intro with the cow and the notice, the
 // filters, the cards and the detail, and the "being filled in" state when a list
 // is empty. Thai and English.
-import { afterEach, beforeAll, describe, expect, it } from 'vitest'
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import { renderToStaticMarkup } from 'react-dom/server'
@@ -20,6 +20,8 @@ import { _resetPeopleCache } from '../../people/people.ts'
 import { EmptyShelf } from './Shelf.tsx'
 import { STONES } from '../../sections/charms/data.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
+import { _resetDiaryCache } from '../../people/dreamDiary.ts'
+import { _resetPeopleCache } from '../../people/people.ts'
 import { PLACES } from '../../sections/pray/data.ts'
 
 let root: Root | null = null
@@ -246,6 +248,123 @@ describe('the search box (J31)', () => {
     expect(box.querySelectorAll('.shelf-card')).toHaveLength(1)
     type('qqqq')
     expect(box.querySelectorAll('.shelf-offers button').length).toBeGreaterThan(3)
+  })
+})
+
+describe('more from a dream (J32)', () => {
+  const fill = (sel: string, value: string) => {
+    const el = box.querySelector<HTMLInputElement | HTMLTextAreaElement>(sel)!
+    act(() => {
+      Object.getOwnPropertyDescriptor(Object.getPrototypeOf(el), 'value')!.set!.call(el, value)
+      el.dispatchEvent(new Event('input', { bubbles: true }))
+    })
+  }
+  const openDream = (name: string, lang: 'en' | 'th' = 'en') => {
+    show(<DreamsPage />, lang)
+    type(name)
+    act(() => box.querySelector<HTMLElement>('.shelf-card')!.click())
+  }
+  afterEach(() => {
+    _resetPeopleCache()
+    _resetDiaryCache()
+  })
+  it('answers what happened in the dream, and takes it back', () => {
+    openDream('snake')
+    expect(box.querySelector('.dream-answer')).toBeNull()
+    press('You killed it')
+    expect(box.querySelector('.dream-answer')!.textContent).toContain('you will win over the people who oppose you')
+    press('You killed it')
+    expect(box.querySelector('.dream-answer')).toBeNull()
+  })
+  it('puts the culture chosen in the header first, and folds the others away', () => {
+    localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:korean', combine: false, chosen: true }))
+    _resetLensCache()
+    openDream('pig')
+    expect(box.querySelector('.dream-others')!.textContent).toContain('Thai dream books')
+    expect(box.querySelector('.dream-others')!.textContent).not.toContain('What people say in Korea')
+    expect(box.textContent).toContain('What people say in Korea')
+    localStorage.clear()
+    _resetLensCache()
+  })
+  it('opens “After a bad dream” with the customs and who to call, and comes back', () => {
+    show(<DreamsPage />, 'th')
+    press('ฝันร้ายแล้วทำอย่างไรดี')
+    expect(box.querySelectorAll('.dream-custom')).toHaveLength(10)
+    expect(box.querySelector('.shelf-detail')!.textContent).toContain('สมพรปากเถิด')
+    expect(box.querySelector('a[href="tel:1323"]')).toBeTruthy()
+    press('กลับ')
+    expect(box.querySelector('.shelf-search')).toBeTruthy()
+  })
+  it('keeps a diary: writes with a dream linked, shows it, edits and deletes it', () => {
+    show(<DreamsPage />)
+    press('My dream diary')
+    press('Write down a dream')
+    fill('.dream-form textarea', 'A tiger came into my house')
+    press('Tiger')
+    act(() => box.querySelector<HTMLFormElement>('.dream-form')!.requestSubmit())
+    const entry = () => box.querySelector('.dream-entry')
+    expect(entry()!.textContent).toContain('A tiger came into my house')
+    expect(JSON.parse(localStorage.getItem('bazi.dreamDiary.v1')!).entries[0].dreams).toEqual(['tiger'])
+    press('Edit')
+    fill('.dream-form textarea', 'A tiger ran away')
+    act(() => box.querySelector<HTMLFormElement>('.dream-form')!.requestSubmit())
+    expect(entry()!.textContent).toContain('A tiger ran away')
+    act(() => [...entry()!.querySelectorAll('button')].find((b) => b.textContent!.includes('Tiger'))!.click())
+    expect(box.querySelector('.shelf-detail h2')!.textContent).toContain('Tiger')
+    press('Back')
+    vi.stubGlobal('confirm', () => true)
+    press('Delete')
+    vi.unstubAllGlobals()
+    expect(entry()).toBeNull()
+  })
+  it('brings back unsaved text after a tab switch or a restart, and asks before throwing it away', () => {
+    show(<DreamsPage />)
+    press('My dream diary')
+    press('Write down a dream')
+    fill('.dream-form textarea', 'half a dream')
+    act(() => root!.unmount())
+    box.remove()
+    _resetDiaryCache()
+    show(<DreamsPage />)
+    press('My dream diary (not saved yet)')
+    const text = () => box.querySelector<HTMLTextAreaElement>('.dream-form textarea')?.value
+    expect(text()).toBe('half a dream')
+    expect(box.textContent).toContain('You were writing this and had not saved it yet.')
+    press('Back to the list')
+    press('My dream diary')
+    vi.stubGlobal('confirm', () => false)
+    press('Cancel')
+    expect(text()).toBe('half a dream')
+    vi.stubGlobal('confirm', () => true)
+    press('Cancel')
+    vi.unstubAllGlobals()
+    expect(text()).toBeUndefined()
+    press('Back to the list')
+    expect(box.textContent).not.toContain('not saved yet')
+  })
+  it('keeps an unsaved change to an old entry apart from the entry, until it is saved', () => {
+    show(<DreamsPage />)
+    press('My dream diary')
+    press('Write down a dream')
+    fill('.dream-form textarea', 'A tiger')
+    act(() => box.querySelector<HTMLFormElement>('.dream-form')!.requestSubmit())
+    press('Edit')
+    fill('.dream-form textarea', 'A tiger, sleeping')
+    press('Back to the list')
+    press('My dream diary')
+    expect(JSON.parse(localStorage.getItem('bazi.dreamDiary.v1')!).entries[0].text).toBe('A tiger')
+    act(() => box.querySelector<HTMLFormElement>('.dream-form')!.requestSubmit())
+    expect([...box.querySelectorAll('.dream-entry-text')].map((e) => e.textContent)).toEqual(['A tiger, sleeping'])
+  })
+  it('shows the helplines, and offers no readings, for an entry about harm', () => {
+    show(<DreamsPage />, 'th')
+    press('ไดอารี่ความฝัน')
+    press('เขียนความฝัน')
+    fill('.dream-form textarea', 'ฝันเห็นงู แล้วตื่นมารู้สึกอยากตาย')
+    expect(box.querySelector('.dream-form a[href="tel:1323"]')).toBeTruthy()
+    expect(box.querySelector('.dream-links')).toBeNull()
+    act(() => box.querySelector<HTMLFormElement>('.dream-form')!.requestSubmit())
+    expect(box.querySelector('.dream-entry a[href="tel:1323"]')).toBeTruthy()
   })
 })
 

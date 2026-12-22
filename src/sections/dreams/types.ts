@@ -51,3 +51,50 @@ export interface DreamTiming {
   watches: { when: Both; says: Both }[]
   source: Source
 }
+
+/** The books and customs a dream can be read by, beside the first three. */
+export type OtherTradition = 'korean' | 'japanese' | 'indian' | 'islamic'
+export type DreamTradition = 'thai' | 'chinese' | 'western' | OtherTradition
+
+/** What one tradition says about one thing that happened in the dream. */
+export interface ChoiceReading {
+  says: Both
+  /** The Duke of Zhou's own lines, for a Chinese reading. */
+  lines?: string[]
+}
+
+/** One answer to "What happened in it?": the snake bit you, the water was muddy. */
+export interface DreamChoice {
+  /** Unique within its dream. */
+  id: string
+  label: Both
+  /** Only the traditions whose source says something about this. */
+  says: Partial<Record<DreamTradition, ChoiceReading>>
+}
+
+/** The choices of one dream, with the pages they add to the dream's own sources. */
+export interface DreamChoices {
+  choices: DreamChoice[]
+  sources?: Source[]
+}
+
+/** What another country's book or custom says of a dream, with its sources. */
+export interface CountryReading {
+  tradition: OtherTradition
+  says: Both
+  sources: Source[]
+}
+
+/** One thing people do after a bad dream. */
+export interface BadDreamCustom {
+  id: string
+  tradition: DreamTradition | 'jewish'
+  names: Both
+  /** What to do, a step a line. */
+  how: Both[]
+  /** What it is for, or where it comes from. */
+  why: Both
+  /** Words to say or a line quoted from an old book, in its own script. */
+  quote?: { text: string; lang: string; means: Both }
+  source: Source
+}
