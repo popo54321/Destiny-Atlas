@@ -1,6 +1,7 @@
 // Plain words for the Korean calendar's day cells, legend and day detail (ROADMAP 8e).
 // The Korean terms (손 없는 날, 12직, 일진, 충) stay as small grey notes or under "Details".
 import type { Lang } from '../../i18n/lang.ts'
+import type { AgeDay } from './ageDays.ts'
 
 export interface SajuCalendarWords {
   art: string
@@ -12,6 +13,10 @@ export interface SajuCalendarWords {
   legendTerm: string
   legendHoliday: string
   legendClash: string
+  /** The day by the person's age in one word; the three plain kinds have none. */
+  age: Partial<Record<AgeDay, string>>
+  legendAgeGood: string
+  legendAgeCare: string
   termName: string
   holidayName: string
   moveLine: string
@@ -31,6 +36,9 @@ const EN: SajuCalendarWords = {
   legendTerm: 'change of season',
   legendHoliday: 'holiday',
   legendClash: 'clashes with your chart',
+  age: { 생기: 'Lively', 천의: 'Mending', 복덕: 'Blessing', 화해: 'Friction', 절명: 'Rest' },
+  legendAgeGood: 'your lucky days by age',
+  legendAgeCare: 'your quieter days by age',
   termName: 'Season marker',
   holidayName: 'Holiday',
   moveLine: 'the day Koreans choose for moving house, opening a shop or starting a big job. Removal firms are busy and cost more.',
@@ -50,6 +58,9 @@ const TH: SajuCalendarWords = {
   legendTerm: 'เปลี่ยนฤดู',
   legendHoliday: 'วันหยุด',
   legendClash: 'ชงกับดวงของคุณ',
+  age: { 생기: 'สดใส', 천의: 'ฟื้นตัว', 복덕: 'มีโชค', 화해: 'ใจเย็น', 절명: 'วันพัก' },
+  legendAgeGood: 'วันดีตามอายุของคุณ',
+  legendAgeCare: 'วันที่ควรเบาๆ ตามอายุของคุณ',
   termName: 'เปลี่ยนฤดู',
   holidayName: 'วันหยุด',
   moveLine: 'วันที่คนเกาหลีเลือกย้ายบ้าน เปิดร้าน หรือเริ่มงานใหญ่ บริษัทขนย้ายคิวแน่นและคิดราคาแพงขึ้น',

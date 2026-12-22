@@ -522,7 +522,7 @@
 <span class="mt-score small muted"> <!-- -->64 of 100</span>
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your birth-year animals, how close you are deep down, and what each of you brings the other.</span>
+<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your birth-year animals, how close you are deep down, what each of you brings the other, and what you are to each other.</span>
 </p>
 <section>
 <h4 class="mt-sub">What goes well</h4>
@@ -562,14 +562,43 @@
 </p>
 </div>
 </section>
+<section>
+<h4 class="mt-sub">Good to know</h4>
+<ul class="mt-points">
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">With other people around you, your birth years carry the same element, Fire: you are alike here.<span class="muted mt-term">겉궁합 (outer match), 납음 of the year pillars</span>
+</span>
+</li>
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">When it is just the two of you, your birth days carry the same element, Earth: you are alike here.<span class="muted mt-term">속궁합 (inner match), 납음 of the day pillars</span>
+</span>
+</li>
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">To Po: London 1987 is someone to respect, and to do right by.<span class="muted mt-term">정관(正官)</span>
+</span>
+</li>
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">To London 1987: Po is someone steady, to share a home and plans with.<span class="muted mt-term">정재(正財)</span>
+</span>
+</li>
+</ul>
+</section>
 <details class="small muted mt-tech">
 <summary>Details for Korean readers</summary>
-<p>Compared: 겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신.</p>
+<p>Compared: 겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성).</p>
 <ul>
 <li>겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 묘(卯) 토끼띠 are 육합(六合).</li>
 <li>속궁합 (the inner match, by day pillar): the day stems 신(辛) and 병(丙) form 천간합 (天干合), a close natural bond.</li>
 <li>London 1987&#x27;s chart is strongest in 토(土), Po&#x27;s 구신 (feeds what works against).</li>
 <li>Po&#x27;s chart is strongest in 토(土), London 1987&#x27;s 구신 (feeds what works against).</li>
+<li>납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 화(火), the same element.</li>
+<li>납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.</li>
+<li>London 1987&#x27;s day stem is Po&#x27;s 정관(正官).</li>
+<li>Po&#x27;s day stem is London 1987&#x27;s 정재(正財).</li>
 </ul>
 </details>
 <div class="ask-ai">
@@ -1477,7 +1506,7 @@
 <span class="mt-score small muted"> <!-- -->64 of 100</span>
 </h3>
 <p class="mt-headline">
-<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your birth-year animals, how close you are deep down, and what each of you brings the other.</span>
+<b>A good match<!-- -->.</b> <span class="small muted mt-looks">Looks at your birth-year animals, how close you are deep down, what each of you brings the other, and what you are to each other.</span>
 </p>
 <section>
 <h4 class="mt-sub">What goes well</h4>
@@ -1517,14 +1546,43 @@
 </p>
 </div>
 </section>
+<section>
+<h4 class="mt-sub">Good to know</h4>
+<ul class="mt-points">
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">With other people around you, your birth years carry the same element, Fire: you are alike here.<span class="muted mt-term">겉궁합 (outer match), 납음 of the year pillars</span>
+</span>
+</li>
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">When it is just the two of you, your birth days carry the same element, Earth: you are alike here.<span class="muted mt-term">속궁합 (inner match), 납음 of the day pillars</span>
+</span>
+</li>
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">To Po: London 1987 is someone to respect, and to do right by.<span class="muted mt-term">정관(正官)</span>
+</span>
+</li>
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">To London 1987: Po is someone steady, to share a home and plans with.<span class="muted mt-term">정재(正財)</span>
+</span>
+</li>
+</ul>
+</section>
 <details class="small muted mt-tech">
 <summary>Details for Korean readers</summary>
-<p>Compared: 겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신.</p>
+<p>Compared: 겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성).</p>
 <ul>
 <li>겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 묘(卯) 토끼띠 are 육합(六合).</li>
 <li>속궁합 (the inner match, by day pillar): the day stems 신(辛) and 병(丙) form 천간합 (天干合), a close natural bond.</li>
 <li>London 1987&#x27;s chart is strongest in 토(土), Po&#x27;s 구신 (feeds what works against).</li>
 <li>Po&#x27;s chart is strongest in 토(土), London 1987&#x27;s 구신 (feeds what works against).</li>
+<li>납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 화(火), the same element.</li>
+<li>납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.</li>
+<li>London 1987&#x27;s day stem is Po&#x27;s 정관(正官).</li>
+<li>Po&#x27;s day stem is London 1987&#x27;s 정재(正財).</li>
 </ul>
 </details>
 <div class="ask-ai">

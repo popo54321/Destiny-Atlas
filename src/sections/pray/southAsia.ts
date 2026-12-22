@@ -317,7 +317,7 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     country: 'nepal',
     region: b('Kathmandu', 'กาฐมาณฑุ'),
     deity: b('Shiva, as Pashupati, lord of all animals', 'พระศิวะ ในนามพระปศุปติ เจ้าแห่งสัตว์ทั้งปวง'),
-    askFor: ['luck', 'protection'],
+    askFor: ['luck', 'protection', 'anything'],
     why: b(
       'The most important Hindu temple in Nepal. An old Hindu scripture says the Shiva here can grant any wish. Families also bring their dead to be cremated beside the river.',
       'วัดฮินดูที่สำคัญที่สุดของเนปาล คัมภีร์ฮินดูเล่าว่าพระศิวะที่นี่ประทานพรได้ทุกอย่าง ริมแม่น้ำเป็นที่ที่ครอบครัวนำร่างผู้เสียชีวิตมาเผาด้วย',
@@ -356,7 +356,7 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     country: 'nepal',
     region: b('Gorkha', 'กอร์กา'),
     deity: b('Bhagwati, a form of Parvati (Uma Devi)', 'พระแม่ภควดี ปางหนึ่งของพระแม่อุมา'),
-    askFor: ['luck', 'children'],
+    askFor: ['luck', 'children', 'anything'],
     why: b(
       'The name means having your wishes come true, and people believe the goddess grants whatever they ask for. Newly married Newari couples come to pray for a son.',
       'ชื่อแปลว่าสมความปรารถนา คนเชื่อว่าพระแม่ประทานให้ได้ทุกเรื่องที่ขอ คู่แต่งงานใหม่ชาวเนวารีมาขอลูกชายกันมาก',

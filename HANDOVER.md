@@ -1809,3 +1809,66 @@ Research: `docs/world-2026/core/bazi.md`, section 10, jobs 2 and 3. The books gi
 **Rules kept.** Nothing about a death, an illness, an accident, blood, war or prison (tests in `sections/dreams/world.test.ts` and `sections/signs/world.test.ts`), nothing that needs a religion to explain it, no lucky number but the one note on Naples that Po allowed. Before adding from the old American and Bolivian lists, know that they also hold lines about race.
 
 **Peoples added to `regions.ts`:** Canadian, Ila, Ekoi, Xhosa, Nahua. No Thai page could be opened to check the Thai names of the last four.
+
+## Charms, stones and lucky home from around the world (J103, added 22 December 2026)
+
+**Entries.** `src/sections/charms/world/` (`south-east-asia`, `high-asia`, `middle-east-africa`, `europe`, `americas`, `stones`) and `src/sections/house/world/` (`asia`, `europe`, `africa-americas`). Sources stand inside each file. Every page named was opened on 22 December 2026. Lines on how to do it in a flat, what to buy and how to stay safe are ours, and the file heads say so; keep them worded as an idea ("In a flat…"), never as part of the custom. An object that is both a charm and a home custom stands once: the Peruvian bulls and the Basque sun flower are charms, the pomegranate at the door is a home tip.
+
+**Search** (`src/pages/charms/search.ts`): the shared search over names, peoples, what a charm is for, a stone's colours and more words. The app's own entries have theirs in `sections/charms/searchWords.ts` (a new one needs a line, or `search.test.tsx` fails); a world entry carries `search: [...]` on itself. The app's list and the world's are searched as ONE index, so a whole name in one beats part of a word in the other; pages before this search the two apart. One query serves both lists, and a button leads to the other list when it has something.
+
+**Lucky home.** New topic `guests` (world entries only so far) and two new peoples, `gullah` and `pennsylvania-dutch`. Korea has only one tip, so `startTraditions` and `thinFirst` in `pages/house/filters.ts` keep a Korean reader on the Thai and Chinese tips they always had, with the Korean one on top. A tradition with three or more of the app's own tips opens on its own, as before. J104 may want a Latvian, Russian and Mongolian reading on the door-sill sign; the sources are in `latvian-threshold`, `domovoy` and `ger-threshold`.
+
+**Stones.** World stones are for reading only; the bracelet maker uses `STONES`. Amethyst, lapis and rutilated quartz no longer claim more about Greeks, Egyptians, Romans and Chinese than an old text shows. `SRC.kunz`, `SRC.budge` and `SRC.pliny37` are there for more; none of their cures may be printed.
+
+**Compass.** Part 2 of `home-compass.md` (rings, "This direction in other traditions") is J106's.
+
+## Places round the world, lucky spots and "ask for anything" (J102, added 22 December 2026)
+
+- **Where:** `src/sections/pray/world/` has a file per region (`high-asia`, `south-east-asia`, `africa`, `europe`, `americas-pacific`): 27 places. `sections/pray/overseas.ts` has 5 Japanese and Chinese shrines outside Asia. They are of the first six peoples, so they can't be world entries; they come last in `PLACES`, which adds them to the lists of Japanese, Chinese, Thai with Chinese, and Everything. A Thai-only list is unchanged.
+- **A new country is one line** in `sections/pray/countries.ts` (names in both languages, search words). Its order is the order of the country filter. `types.ts`, `search.ts` and the words files need no edit any more.
+- **New kinds:** `folk-spot` (จุดเสริมดวง), `sacred-nature` (rock, mountain, tree) and `candomble-house`. None gets first-visit steps or advice on vows. Don't file a shrine of another faith abroad as `spirit-shrine`: outside Thailand that kind shows the steps of a Buddhist temple.
+- **A lucky spot's page** says "The story", "What to do there" and "What to bring" (left out when `offerings` is empty) and never "pray" or "temple"; `luckySpots.test.tsx` checks it. `grouped` in `PrayPage.tsx` puts the spots under their heading, in the list and in each region of the fold.
+- **The wish `anything`** (ขอได้ทุกเรื่อง) is only for a place whose source says any wish, or one free wish. Eight of the app's own places have it, because their text already said so (Wat Phothi Somphon in Udon Thani, Besakih, Gatbawi and others).
+- **Whose place:** `OF_COUNTRY` in `traditions.ts` now names a people for every country, so the 14 places without one are in the fold. Kyaiktiyo is also Mon, Besakih and Goa Gajah also Balinese.
+- **Card lines:** the Thai first line on a card ends at a space. `THAI_END` can't name a world entry, so word the first sentence so that the cut falls right (no space inside the thought, no digit before its counting word). `world.test.ts` checks only the length and the worst endings: read new ones on the page.
+- **Rules kept:** no `health` or `children` in any new place, no tale that needs a church, a saint or the Bible, no statue touched where it would be rude, and nothing sacred to a first people unless they themselves invite visitors.
+- **Will go out of date:** prices (Blarney, Karnak, Trevi, Tirta Empul) and the note that the crossings between Thailand and Cambodia are closed (UK travel advice, read 22 December 2026).
+
+## Korean lucky days, couples, lucky things and careful years (J89, added 22 December 2026)
+Rules 5, 6, 8 and 10 of `docs/world-2026/core/korean.md`. No shared chart code changed.
+
+- **Lucky days by age** (`src/arts/saju/ageDays.ts`): age by the Korean lunar year, then sex, give one of eight trigrams; changing its lines gives the kind of day. `ageDays.test.ts` holds the published table for ages 1 to 90. In `koreanDay` it is scored last (+2, -2 for 화해, -3 for 절명; our own scale), moves a day one step at most and never makes a day Avoid. Keep it last: the limit depends on the score so far. A funeral doesn't use it. The three plain kinds say nothing. Never translate 절명 or print its Chinese characters.
+- **Couples** (`match.ts`): what each is to the other (십성) is a `note` with no weight, so no score or topic sees it; every one of the ten can be a good couple. 납음: +4 when one element feeds the other, either way round, -2 when one controls the other. A gap filled: under 8% against 25% or more, +4 for the helping element and +2 for another, once for each person, never for an element that works against them, and never when `yongsinPoint` already counts it. Two people with the same day sign 辰, 午, 酉 or 亥 lose 1 point, not 5; the same birth-year animal still loses 5. Nothing may tell two people to part, stay or put up with things (`match.test.ts`).
+- **Lucky things** (`lucky.ts`, and `saju` in `ORDER.lucky` after `bazi`): colours from 용신, then 희신; for a day, the one of the two that the day's pillar doesn't already bring. The note about the Chinese card shows only when `p.strength.favourable[0]` is another element. The bracelet, Today and Home take it from the registry.
+- **Careful years** (`koreanYear.ts`, card `src/pages/small/CarefulYears.tsx`, words `src/sections/small/carefulYearsWords.ts`): a small art, `careful-years`, so it is on Short readings and beside 토정비결 on Year ahead. That fills Korea's two places on Year ahead: another Korean card for the year would show only on Short readings. The research says a third of people are in their careful years; it is a quarter (3 animals of 12), and the card says so.
+- `sidesToLeave` gives 대장군방 and 삼살방 for a year. It is told on that card only, and Good days doesn't count it.
+- Pages take these rules from `src/arts/koreanRules.ts`, never from inside `src/arts/saju/`, as with `thaiRules.ts`.
+- `ipchun` moved from `reading.ts` to `almanac.ts`.
+- **For J88:** rule 6 also asks for the couple's good years: run rule 3 for both people and show the years where both have 2 points or more. It needs J88's points. Put it in the Korean card on Compatibility as a `note`.
+
+## Festivals of the rest of the world (J101, added 22 December 2026)
+
+Entries are in `src/sections/festivals/world/`, one file a region: `south-east-asia.ts`, `high-asia.ts`, `middle-east.ts`, `africa.ts`, `west.ts`, `americas-pacific.ts`. The European gods' days of J67 stay in `western.ts`.
+
+**Dates** come from `festivals/calendars.ts`, which imports no entry: `everyYear` (fixed), `cycle` (every 42, 210, 260 or 365 days from a known one), `weekdayFrom`, `sunDay`, `nowruz` (Iran's rule: the next day if the equinox is after noon; the other Iranian days are counted from it), `thingyan` and `thadingyut` (Yan Naing Aye's algorithm, from AD 1950), `lunarNewYear` and `tibetanFullMoon` (Janson's Phugpa and Mongolian calendars, the same steps as `docs/world-2026/arts/tibetan/calculation.md`, so J60 can use them), `ethiopianNewYear`. J61 can use `cycle` and Galungan's day for the Balinese count.
+
+**Days that are announced are tables, and they end.** Add a year when its list is published: Nyepi (2026 and 2027 only, because Bali shuts and a wrong date matters), Khmer New Year and the Sinhala and Tamil New Year (2026, 2027), Pchum Ben (to 2029: 2028 and 2029 agree in two calendars, 2030 doesn't), Matariki (to 2052, New Zealand's own list).
+
+**"About this time of year"** is `about: { from, to, says }` on a `Festival` (`AboutThen` in `types.ts`). For a year in which `dates` gives nothing, `list.ts` puts the festival at `from`, with an empty `all` and `about` set; the card and the page print `says`. It is never "next", "over", in Today, the Calendar, a reminder or a calendar file, because those read `datesOf`. A festival with neither shows nowhere that year.
+
+**Watch for:** `sections/abrahamic.test.ts` reads links too, so a source whose address has a forbidden word can't be cited. Þorri begins 90 days before Iceland's First Day of Summer; the research's "Friday from 19 to 25 January" is wrong in years such as 2024 (26 January). Thai names of small peoples are transcriptions, since no Thai source was found.
+
+**Left out on purpose:** by Po, Satu Suro, Maslenitsa and Sham el-Nessim; with their reasons, see "Left" in the pull request. Vodun Days waits for the Fon people's page.
+
+Tests: `calendars.test.ts` holds the calendars and 22 festivals against printed dates for 2026 to 2030, and checks that every festival has a day or a time of year in any year.
+
+## Birthdays and ages from around the world (J105, added 22 December 2026)
+
+- **Where.** `src/sections/birth/customTypes.ts` has one shape, `BirthCustom`, for all three lists: `birthday` (on `#birthday`), `ages` (careful) and `happy` (to celebrate), both on `#chong`. Entries of the first six peoples are in `customs.ts`; everybody else's in `birth/world/*.ts`, gathered by `birth/world.ts`. The handle is `BIRTH_WORLD` in `birth/handle.ts`. J108's Zoroastrian day can be one more `birthday` entry.
+- **An entry.** `rows` is its table and `find` gives the person's row (two rows when it hangs on an unknown birth time). `own` is a sentence for the person when rows can't say it, in both languages. `place` adds a button to Places to pray. `small` adds a button to Short readings, and shows only when that small art exists: `careful-years` is J89's card, so the button appears by itself once J89 is merged.
+- **Drawing** is in `src/pages/birth/Customs.tsx`, words in `customWords.ts`. What the choice or a followed people brings stands in the page; the rest is in the fold. With Everything chosen only followed peoples stand out. Unlike the other topics, the fold here also holds the first six's new entries (China, Korea), since a Thai reader has no filter to find them with. Someone who didn't choose Thai sees "Your birthday in other traditions" above the Buddha image. The line at the top is this page's own now, not `ThaiWay`.
+- **Counting traps.** The Burmese Wednesday splits at noon, the Thai one at 18:00: never reuse `BirthDay` 8. The own-animal year goes by Chinese New Year and is the same year as ปีคัก. Tam Tai goes by Tết, which differs from Chinese New Year by a month in 1985 (`tet` in `world/ages.ts`; other years differ by a day at most and only years are shown). Kazakh, Kyrgyz, Tibetan, Korean "nine" and Roman ages have no personal line, because sources differ on the start (AG-01, AG-02) or don't say how to count; a test holds that. The Newar date is "around": families use the lunar calendar.
+- **Happy ages** are one closed line at the bottom of both halves of the clash-year page (Po's choice of place). The next birthday on Japan's list is said once, because Japan, Korea and India share 60.
+- **The birthday ranking** (`BirthdayRanking`): no rank is copied. It gives the person's Nine Star year in its place through `YearNow`, exported from `src/arts/japaneseDays.tsx`; from December it speaks of the coming year.
+- **New peoples:** `newar` and `danish` in `systems/regions.ts`.
+- **Tests:** `sections/birth/customs.test.ts` (published examples, and words that must never appear), `pages/birth/customs.test.tsx`.

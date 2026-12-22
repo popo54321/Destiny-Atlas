@@ -486,6 +486,118 @@
     }
   },
   {
+    "art": "saju",
+    "basis": {
+      "en": "Wood is the element that helps you most, and Water comes next. Each has its colours, two numbers and a side of the compass: yours are east, then north.",
+      "th": "ธาตุไม้ช่วยคุณมากที่สุด รองลงมาคือธาตุน้ำ แต่ละธาตุมีสี เลขสองตัว และทิศของตัวเอง ทิศของคุณคือทิศตะวันออก รองลงมาคือทิศเหนือ"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          {
+            "hex": "#2c7a7b",
+            "name": {
+              "en": "teal",
+              "th": "เขียวอมฟ้า"
+            }
+          }
+        ],
+        "numbers": [
+          3,
+          8
+        ],
+        "occasion": {
+          "en": "Every day, first choice",
+          "th": "ทุกวัน เลือกสีนี้ก่อน"
+        },
+        "why": {
+          "en": "the colours of Wood, which helps you most (용신)",
+          "th": "สีของธาตุไม้ซึ่งช่วยคุณมากที่สุด (용신)"
+        }
+      },
+      {
+        "colours": [
+          {
+            "hex": "#1d1d22",
+            "name": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          {
+            "hex": "#203a6b",
+            "name": {
+              "en": "navy blue",
+              "th": "น้ำเงินเข้ม"
+            }
+          }
+        ],
+        "numbers": [
+          1,
+          6
+        ],
+        "occasion": {
+          "en": "Every day, second choice",
+          "th": "ทุกวัน ตัวเลือกรอง"
+        },
+        "why": {
+          "en": "the colours of Water, which helps Wood (희신)",
+          "th": "สีของธาตุน้ำซึ่งช่วยหนุนธาตุไม้ (희신)"
+        }
+      },
+      {
+        "avoid": true,
+        "colours": [
+          {
+            "hex": "#f4f1ea",
+            "name": {
+              "en": "white",
+              "th": "ขาว"
+            }
+          },
+          {
+            "hex": "#c9a43b",
+            "name": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          {
+            "hex": "#b8bcc4",
+            "name": {
+              "en": "silver",
+              "th": "เงิน"
+            }
+          }
+        ],
+        "numbers": [
+          4,
+          9
+        ],
+        "occasion": {
+          "en": "Go easy on",
+          "th": "ไม่ควรใช้มาก"
+        },
+        "why": {
+          "en": "Metal works against the element that helps you (기신)",
+          "th": "ธาตุทองไปขัดกับธาตุที่ช่วยคุณ (기신)"
+        }
+      }
+    ],
+    "term": "개운법",
+    "title": {
+      "en": "Korean lucky colours",
+      "th": "สีมงคลแบบเกาหลี"
+    }
+  },
+  {
     "art": "vedic",
     "basis": {
       "en": "In an Indian chart a planet looks after each part of your life, and you wear that planet’s colour for it. The numbers are the planets’ numbers in Indian numerology.",
@@ -1409,6 +1521,118 @@
     "title": {
       "en": "Chinese lucky colours",
       "th": "สีมงคลตามธาตุจีน"
+    }
+  },
+  {
+    "art": "saju",
+    "basis": {
+      "en": "Wood is the element that helps you most, and Water comes next. Each has its colours, two numbers and a side of the compass: yours are east, then north.",
+      "th": "ธาตุไม้ช่วยคุณมากที่สุด รองลงมาคือธาตุน้ำ แต่ละธาตุมีสี เลขสองตัว และทิศของตัวเอง ทิศของคุณคือทิศตะวันออก รองลงมาคือทิศเหนือ"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          {
+            "hex": "#2c7a7b",
+            "name": {
+              "en": "teal",
+              "th": "เขียวอมฟ้า"
+            }
+          }
+        ],
+        "numbers": [
+          3,
+          8
+        ],
+        "occasion": {
+          "en": "Every day, first choice",
+          "th": "ทุกวัน เลือกสีนี้ก่อน"
+        },
+        "why": {
+          "en": "the colours of Wood, which helps you most (용신)",
+          "th": "สีของธาตุไม้ซึ่งช่วยคุณมากที่สุด (용신)"
+        }
+      },
+      {
+        "colours": [
+          {
+            "hex": "#1d1d22",
+            "name": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          {
+            "hex": "#203a6b",
+            "name": {
+              "en": "navy blue",
+              "th": "น้ำเงินเข้ม"
+            }
+          }
+        ],
+        "numbers": [
+          1,
+          6
+        ],
+        "occasion": {
+          "en": "Every day, second choice",
+          "th": "ทุกวัน ตัวเลือกรอง"
+        },
+        "why": {
+          "en": "the colours of Water, which helps Wood (희신)",
+          "th": "สีของธาตุน้ำซึ่งช่วยหนุนธาตุไม้ (희신)"
+        }
+      },
+      {
+        "avoid": true,
+        "colours": [
+          {
+            "hex": "#f4f1ea",
+            "name": {
+              "en": "white",
+              "th": "ขาว"
+            }
+          },
+          {
+            "hex": "#c9a43b",
+            "name": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          {
+            "hex": "#b8bcc4",
+            "name": {
+              "en": "silver",
+              "th": "เงิน"
+            }
+          }
+        ],
+        "numbers": [
+          4,
+          9
+        ],
+        "occasion": {
+          "en": "Go easy on",
+          "th": "ไม่ควรใช้มาก"
+        },
+        "why": {
+          "en": "Metal works against the element that helps you (기신)",
+          "th": "ธาตุทองไปขัดกับธาตุที่ช่วยคุณ (기신)"
+        }
+      }
+    ],
+    "term": "개운법",
+    "title": {
+      "en": "Korean lucky colours",
+      "th": "สีมงคลแบบเกาหลี"
     }
   },
   {
@@ -2370,6 +2594,125 @@
     "title": {
       "en": "Chinese lucky colours",
       "th": "สีมงคลตามธาตุจีน"
+    }
+  },
+  {
+    "art": "saju",
+    "basis": {
+      "en": "Water is the element that helps you most, and Metal comes next. Each has its colours, two numbers and a side of the compass: yours are north, then west.",
+      "th": "ธาตุน้ำช่วยคุณมากที่สุด รองลงมาคือธาตุทอง แต่ละธาตุมีสี เลขสองตัว และทิศของตัวเอง ทิศของคุณคือทิศเหนือ รองลงมาคือทิศตะวันตก"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#1d1d22",
+            "name": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          {
+            "hex": "#203a6b",
+            "name": {
+              "en": "navy blue",
+              "th": "น้ำเงินเข้ม"
+            }
+          }
+        ],
+        "numbers": [
+          1,
+          6
+        ],
+        "occasion": {
+          "en": "Every day, first choice",
+          "th": "ทุกวัน เลือกสีนี้ก่อน"
+        },
+        "why": {
+          "en": "the colours of Water, which helps you most (용신)",
+          "th": "สีของธาตุน้ำซึ่งช่วยคุณมากที่สุด (용신)"
+        }
+      },
+      {
+        "colours": [
+          {
+            "hex": "#f4f1ea",
+            "name": {
+              "en": "white",
+              "th": "ขาว"
+            }
+          },
+          {
+            "hex": "#c9a43b",
+            "name": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          {
+            "hex": "#b8bcc4",
+            "name": {
+              "en": "silver",
+              "th": "เงิน"
+            }
+          }
+        ],
+        "numbers": [
+          4,
+          9
+        ],
+        "occasion": {
+          "en": "Every day, second choice",
+          "th": "ทุกวัน ตัวเลือกรอง"
+        },
+        "why": {
+          "en": "the colours of Metal, which helps Water (희신)",
+          "th": "สีของธาตุทองซึ่งช่วยหนุนธาตุน้ำ (희신)"
+        }
+      },
+      {
+        "avoid": true,
+        "colours": [
+          {
+            "hex": "#d9b13b",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            }
+          },
+          {
+            "hex": "#8a5a2b",
+            "name": {
+              "en": "brown",
+              "th": "น้ำตาล"
+            }
+          },
+          {
+            "hex": "#d8c8a8",
+            "name": {
+              "en": "beige",
+              "th": "ครีม"
+            }
+          }
+        ],
+        "numbers": [
+          5,
+          10
+        ],
+        "occasion": {
+          "en": "Go easy on",
+          "th": "ไม่ควรใช้มาก"
+        },
+        "why": {
+          "en": "Earth works against the element that helps you (기신)",
+          "th": "ธาตุดินไปขัดกับธาตุที่ช่วยคุณ (기신)"
+        }
+      }
+    ],
+    "term": "개운법",
+    "title": {
+      "en": "Korean lucky colours",
+      "th": "สีมงคลแบบเกาหลี"
     }
   },
   {

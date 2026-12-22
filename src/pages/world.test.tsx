@@ -122,10 +122,13 @@ describe('the closed line at the end of a list', () => {
   it('is not there when a topic has nothing from the rest of the world', () => {
     HOUSE_WORLD._set({})
     PRAY_WORLD._set({})
-    for (const el of [<HousePage key="h" {...page} />, <PrayPage key="p" {...page} />]) {
-      show(el, 'culture:thai')
-      expect(fold()).toBeNull()
-    }
+    show(<HousePage {...page} />, 'culture:thai')
+    expect(fold()).toBeNull()
+    // Places to pray always has one: Shwedagon and the rest of the app's own list that none of the first six keeps (J102).
+    show(<PrayPage {...page} />, 'culture:thai')
+    open(fold()!)
+    expect(fold()!.textContent).toContain('Shwedagon')
+    expect(fold()!.textContent).not.toContain('Pretend')
   })
   it('opens to a row a region, then the entries with their people’s name; an entry opened from it comes back to the open fold', () => {
     show(<CharmsPage {...page} />, 'culture:thai')

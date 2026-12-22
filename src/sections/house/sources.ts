@@ -7,6 +7,11 @@ import type { Both, Source } from '../content.types.ts'
 export const b = (en: string, th: string): Both => ({ en, th })
 
 export const SRC = {
+  // Korean and Indian moving-in customs, opened and read on 22 December 2026 (J103)
+  heraldLuck: { title: 'From piggy banks to fake fish: The modern pursuit of good fortune', by: 'The Korea Herald, on Asia News Network', year: 2024, url: 'https://asianews.network/from-piggy-banks-to-fake-fish-the-modern-pursuit-of-good-fortune/' },
+  ajdRice: { title: '이사할 때 밥솥 먼저 챙기세요. 그 이유는?', by: 'Ajungdang', year: 2025, url: 'https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9D%B4%EC%82%AC%ED%95%A0_%EB%95%8C_%EB%B0%A5%EC%86%A5_%EB%A8%BC%EC%A0%80_%EC%B1%99%EA%B8%B0%EC%84%B8%EC%9A%94._%EA%B7%B8_%EC%9D%B4%EC%9C%A0%EB%8A%94-42458' },
+  jagranMilk: { title: 'Griha Pravesh Ritual: Why Is Milk Boiled In A New Home For The First Time?', by: 'The Daily Jagran', year: 2026, url: 'https://www.thedailyjagran.com/spiritual/griha-pravesh-ritual-why-is-milk-boiled-in-a-new-home-for-the-first-time-10333452' },
+  livingetcWarm: { title: 'Housewarming rituals from around the world', by: 'Livingetc', url: 'https://www.livingetc.com/advice/housewarming-rituals-from-around-the-world' },
   // Thai
   wikiSpiritHouse: { title: 'ศาลพระภูมิ', by: 'วิกิพีเดีย', url: 'https://th.wikipedia.org/wiki/ศาลพระภูมิ' },
   wongnaiShrine: { title: 'วิธีตั้งศาลพระภูมิให้ถูกต้อง ปัง ๆ เฮง ๆ เสริมโชคปี 2563', by: 'Wongnai', url: 'https://www.wongnai.com/beauty-tips/phra-phut-shrine' },

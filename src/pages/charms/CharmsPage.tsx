@@ -13,6 +13,7 @@ import { PRECIOUS } from '../../sections/charms/braceletRules.ts'
 import { BraceletMaker } from './BraceletMaker.tsx'
 import { MAKER_START, type MakerChoices } from './makerChoices.ts'
 import { CHARMS, CHARM_ORIGINS } from '../../sections/charms/charmList.ts'
+import type { Charm } from '../../sections/charms/charmTypes.ts'
 import { BuyGuide, CharmDetail, CharmFinder } from './CharmFinder.tsx'
 import { FINDER_START, type FinderFilters } from './finder.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
@@ -20,6 +21,8 @@ import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { STONE_ORIGINS } from '../../sections/charms/traditions.ts'
 import { filterStones, stonePeople } from './filters.ts'
+import { Results, SearchBox } from './SearchBox.tsx'
+import { searchBoth } from './search.ts'
 import { CHARMS_WORDS } from './words.ts'
 import { CHARMS_WORLD } from '../../sections/world.ts'
 import { sortWorld, useWorld } from '../../shared/lens/useWorld.ts'
@@ -68,6 +71,11 @@ function StoneDetail({ s, onBack }: { s: Stone; onBack: () => void }) {
   )
 }
 
+/** The stones offered when a search finds nothing. */
+const COMMON_STONES = ['amethyst', 'rose-quartz', 'jade', 'moonstone', 'tigers-eye', 'clear-quartz']
+/** Stable, so that the search index of a list is made once. */
+const charmPeople = (c: Charm) => c.origins
+
 /** The guide to getting a charm safely, opened like an entry. */
 const GUIDE = 'guide'
 
@@ -95,6 +103,8 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
     setWish(null)
     setColour(null)
   }
+  // One search for both lists (J103), kept while an entry is open.
+  const [query, setQuery] = useState('')
   const [open, setOpen] = useState<string | null>(null)
   // The charm the buying guide was opened from, to go back to it.
   const [guideFrom, setGuideFrom] = useState<string | null>(null)
@@ -116,7 +126,27 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
   if (charm) return <div className="shelf-page"><CharmDetail c={charm} onBack={() => show(null)} onGuide={() => { setGuideFrom(charm.id); show(GUIDE) }} go={go} /></div>
   if (open === GUIDE) return <div className="shelf-page"><BuyGuide onBack={() => { setGuideFrom(null); show(guideFrom) }} /></div>
 
-  const { shown: stones, rest } = sortWorld<Stone>(STONES, world.stones, tradition, (l, of) => filterStones(l, wish, colour, of), stonePeople)
+  const found = searchBoth<Stone>(STONES, world.stones, query, stonePeople)
+  const { shown: matching, rest } = sortWorld<Stone>(found.own, found.world, tradition, (l, of) => filterStones(l, wish, colour, of), stonePeople)
+  // A filter left on must not hide the one stone someone typed the name of.
+  const outside = !matching.length && found.own.length > 0 && !!query.trim()
+  const stones = outside ? found.own : matching
+  const reset = () => {
+    clear()
+    setQuery('')
+  }
+  /** The way to the other list, for a search that finds something there and nothing misspelt. */
+  const other = (to: 'charms' | 'stones') => {
+    if (!query.trim()) return null
+    const there = to === 'stones' ? found : searchBoth(CHARMS, world.charms, query, charmPeople)
+    const n = there.own.length + there.world.length
+    if (!n || there.meant || n === (to === 'stones' ? STONES.length + world.stones.length : CHARMS.length + world.charms.length)) return null
+    return (
+      <button type="button" className="btn secondary charm-other" onClick={() => setShelf(to)}>
+        {w.inOther[to](n)}
+      </button>
+    )
+  }
   const card = (s: Stone) => (
     <ShelfCard key={s.id} title={t(s.names)} sub={[...(s.origins ? [s.origins.map((x) => names[x]).join(', ')] : []), s.colours.map((c) => w.colours[c]).join(', ')].join(' · ')} text={t(s.saidToHelp)} tags={s.wishes.map((x) => w.wish[x])} onOpen={() => show(s.id)} />
   )
@@ -133,10 +163,11 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
         ))}
       </div>
       {shelf === 'charms' ? (
-        <CharmFinder filters={finder} onFilters={setFinder} tradition={charmsOf} onTradition={setCharmsOf} onOpen={show} onGuide={() => show(GUIDE)} folds={folds} origins={charmOrigins} />
+        <CharmFinder filters={finder} onFilters={setFinder} tradition={charmsOf} onTradition={setCharmsOf} onOpen={show} onGuide={() => show(GUIDE)} folds={folds} origins={charmOrigins} query={query} onQuery={setQuery} other={other('stones')} />
       ) : shelf === 'stones' ? (
         <>
           <p>{w.stonesIntro}</p>
+          <SearchBox shelf="stones" query={query} onQuery={setQuery} />
           <ShelfAdjust shown={stones.length} total={Math.max(STONES.length, stones.length)} on={[filterLabel(tradition, names, lang), wish && w.wish[wish], colour && w.colours[colour]].filter((x): x is string => !!x)} onClear={clear}>
             <div className="shelf-filters">
               <OriginPicker pills label={w.tradition} options={stoneOrigins} names={names} value={tradition} onChange={setTradition} />
@@ -145,12 +176,16 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
             </div>
           </ShelfAdjust>
           <LensNote options={stoneOrigins} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
-          <ShelfList pose="bracelet" total={STONES.length} shown={stones.length} onReset={clear}>
-            {stones.map(card)}
-          </ShelfList>
-          <WorldFold id="stones" entries={rest} peopleOf={stonePeople} folds={folds}>
-            {(l) => <div className="shelf-cards">{l.map(card)}</div>}
-          </WorldFold>
+          <Results query={query} meant={found.meant} outside={outside} found={stones.length} more={rest.length} offers={COMMON_STONES.flatMap((id) => STONES.filter((s) => s.id === id)).map((s) => ({ id: s.id, label: t(s.names) }))} onOpen={show} onReset={reset} other={other('charms')}>
+            {(stones.length > 0 || !rest.length || !query.trim()) && (
+              <ShelfList pose="bracelet" total={STONES.length} shown={stones.length} onReset={reset}>
+                {stones.map(card)}
+              </ShelfList>
+            )}
+            <WorldFold id="stones" entries={rest} peopleOf={stonePeople} folds={folds} startOpen={!!query.trim() && !stones.length}>
+              {(l) => <div className="shelf-cards">{l.map(card)}</div>}
+            </WorldFold>
+          </Results>
         </>
       ) : (
         <BraceletMaker choices={maker} onChoices={setMaker} onOpen={show} />

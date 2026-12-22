@@ -1,9 +1,10 @@
 
 ==================== any, en, daytime only true ====================
 
-2027-01-01 wd5: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-01 wd5: Fair score 1 (agree 0, against 0)
+  [saju] Fair 1
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 丙子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
@@ -19,9 +20,10 @@
     19:20-21:20 poor 술시 丙戌時 (Dog hour) | 흑도시 백호 白虎 (White Tiger); clashes the day 辰 (일파) | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:20-23:20 good 해시 丁亥時 (Pig hour) | 황도시 옥당 玉堂 (Jade Hall) | A lucky hour: good for study, office work and requests.
     23:20-00:00 poor 야자시 夜子時, late 자시 戊子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
-2027-01-02 wd6: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-02 wd6: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 집 執 (Hold) is a good officer (good for building work, planting, catching pests, firming up plans).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 戊子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger) | An unlucky hour: avoid travel, operations and risky moves.
     01:20-03:20 poor 축시 己丑時 (Ox hour) | 황도시 옥당 玉堂 (Jade Hall); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -87,9 +89,10 @@
     19:20-21:20 good 술시 甲戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 poor 해시 乙亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array) | An unlucky hour: delays and tangles; avoid new starts.
     23:20-00:00 good 야자시 夜子時, late 자시 丙子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-06 wd3: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-06 wd3: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 丙子時 (Rat hour) | 황도시 사명 司命 (Life Keeper); 귀인시 (nobleman hour of the day stem) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 丁丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -137,9 +140,10 @@
     19:20-21:20 good 술시 庚戌時 (Dog hour) | 황도시 금궤 金匱 (Golden Coffer) | A lucky hour: good for money matters, buying and weddings.
     21:20-23:20 good 해시 辛亥時 (Pig hour) | 황도시 천덕 天德 (Heavenly Virtue); 귀인시 (nobleman hour of the day stem) | A lucky hour: good for most things, asking favours and ceremonies.
     23:20-00:00 poor 야자시 夜子時, late 자시 壬子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger) | An unlucky hour: avoid travel, operations and risky moves.
-2027-01-09 wd6: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-09 wd6: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 壬子時 (Rat hour) | 황도시 금궤 金匱 (Golden Coffer) | A lucky hour: good for money matters, buying and weddings.
     01:20-03:20 poor 축시 癸丑時 (Ox hour) | 황도시 천덕 天德 (Heavenly Virtue); 귀인시 (nobleman hour of the day stem); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -157,6 +161,7 @@
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
     + 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip.
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 己丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 fair 조자시 朝子時, early 자시 甲子時 (Rat hour) | 흑도시 천형 天刑 (Heavenly Punishment); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
@@ -172,9 +177,10 @@
     19:20-21:20 good 술시 甲戌時 (Dog hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
     21:20-23:20 good 해시 乙亥時 (Pig hour) | 황도시 명당 明堂 (Bright Hall) | A lucky hour: good for meetings, seeing important people and signing.
     23:20-00:00 fair 야자시 夜子時, late 자시 丙子時 (Rat hour) | 흑도시 천형 天刑 (Heavenly Punishment); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-11 wd1: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-11 wd1: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 丙子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
     01:20-03:20 poor 축시 丁丑時 (Ox hour) | 황도시 명당 明堂 (Bright Hall); 귀인시 (nobleman hour of the day stem); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -189,8 +195,9 @@
     19:20-21:20 good 술시 丙戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 poor 해시 丁亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array) | An unlucky hour: delays and tangles; avoid new starts.
     23:20-00:00 good 야자시 夜子時, late 자시 戊子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-12 wd2: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-12 wd2: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 戊子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 己丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -205,8 +212,9 @@
     19:20-21:20 poor 술시 戊戌時 (Dog hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:20-23:20 poor 해시 己亥時 (Pig hour) | 흑도시 현무 玄武 (Black Tortoise) | An unlucky hour: watch for theft and lies; avoid money deals.
     23:20-00:00 good 야자시 夜子時, late 자시 庚子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
-2027-01-13 wd3: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-13 wd3: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 庚子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
@@ -222,9 +230,10 @@
     19:20-21:20 poor 술시 庚戌時 (Dog hour) | 흑도시 백호 白虎 (White Tiger); clashes the day 辰 (일파) | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:20-23:20 good 해시 辛亥時 (Pig hour) | 황도시 옥당 玉堂 (Jade Hall) | A lucky hour: good for study, office work and requests.
     23:20-00:00 poor 야자시 夜子時, late 자시 壬子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
-2027-01-14 wd4: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-14 wd4: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 壬子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger) | An unlucky hour: avoid travel, operations and risky moves.
     01:20-03:20 poor 축시 癸丑時 (Ox hour) | 황도시 옥당 玉堂 (Jade Hall); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -290,9 +299,10 @@
     19:20-21:20 good 술시 戊戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 fair 해시 己亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:20-00:00 good 야자시 夜子時, late 자시 庚子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-18 wd1: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-18 wd1: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 庚子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 辛丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -340,9 +350,10 @@
     19:20-21:20 good 술시 甲戌時 (Dog hour) | 황도시 금궤 金匱 (Golden Coffer) | A lucky hour: good for money matters, buying and weddings.
     21:20-23:20 good 해시 乙亥時 (Pig hour) | 황도시 천덕 天德 (Heavenly Virtue) | A lucky hour: good for most things, asking favours and ceremonies.
     23:20-00:00 fair 야자시 夜子時, late 자시 丙子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-21 wd4: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-21 wd4: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 丙子時 (Rat hour) | 황도시 금궤 金匱 (Golden Coffer) | A lucky hour: good for money matters, buying and weddings.
     01:20-03:20 poor 축시 丁丑時 (Ox hour) | 황도시 천덕 天德 (Heavenly Virtue); 귀인시 (nobleman hour of the day stem); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -360,6 +371,7 @@
 2027-01-22 wd5: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
     + 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip.
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 辛丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 戊子時 (Rat hour) | 흑도시 천형 天刑 (Heavenly Punishment) | An unlucky hour: keep to routine work; avoid legal matters and signing.
@@ -375,9 +387,10 @@
     19:20-21:20 good 술시 戊戌時 (Dog hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
     21:20-23:20 good 해시 己亥時 (Pig hour) | 황도시 명당 明堂 (Bright Hall) | A lucky hour: good for meetings, seeing important people and signing.
     23:20-00:00 poor 야자시 夜子時, late 자시 庚子時 (Rat hour) | 흑도시 천형 天刑 (Heavenly Punishment) | An unlucky hour: keep to routine work; avoid legal matters and signing.
-2027-01-23 wd6: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-23 wd6: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 庚子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
     01:20-03:20 poor 축시 辛丑時 (Ox hour) | 황도시 명당 明堂 (Bright Hall); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -392,8 +405,9 @@
     19:20-21:20 good 술시 庚戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 poor 해시 辛亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array) | An unlucky hour: delays and tangles; avoid new starts.
     23:20-00:00 good 야자시 夜子時, late 자시 壬子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-24 wd0: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-24 wd0: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 壬子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 癸丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -408,8 +422,9 @@
     19:20-21:20 poor 술시 壬戌時 (Dog hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:20-23:20 poor 해시 癸亥時 (Pig hour) | 흑도시 현무 玄武 (Black Tortoise) | An unlucky hour: watch for theft and lies; avoid money deals.
     23:20-00:00 good 야자시 夜子時, late 자시 甲子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
-2027-01-25 wd1: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-25 wd1: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 甲子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
@@ -425,9 +440,10 @@
     19:20-21:20 poor 술시 甲戌時 (Dog hour) | 흑도시 백호 白虎 (White Tiger); clashes the day 辰 (일파) | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:20-23:20 good 해시 乙亥時 (Pig hour) | 황도시 옥당 玉堂 (Jade Hall) | A lucky hour: good for study, office work and requests.
     23:20-00:00 poor 야자시 夜子時, late 자시 丙子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
-2027-01-26 wd2: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-26 wd2: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 fair 조자시 朝子時, early 자시 丙子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:20-03:20 poor 축시 丁丑時 (Ox hour) | 황도시 옥당 玉堂 (Jade Hall); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -493,9 +509,10 @@
     19:20-21:20 good 술시 壬戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 poor 해시 癸亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array) | An unlucky hour: delays and tangles; avoid new starts.
     23:20-00:00 good 야자시 夜子時, late 자시 甲子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-30 wd6: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-30 wd6: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 甲子時 (Rat hour) | 황도시 사명 司命 (Life Keeper); 귀인시 (nobleman hour of the day stem) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 乙丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -529,36 +546,39 @@
 
 ==================== any, en, daytime only true: ranked ====================
 
-2027-01-06 Good 3
+2027-01-06 Excellent 5
+2027-01-18 Excellent 5
+2027-01-30 Excellent 5
+2027-01-02 Good 3
 2027-01-08 Good 3
-2027-01-18 Good 3
+2027-01-11 Good 3
+2027-01-14 Good 3
 2027-01-20 Good 3
-2027-01-30 Good 3
-2027-01-02 Fair 1
+2027-01-23 Good 3
+2027-01-26 Good 3
+2027-01-01 Fair 1
 2027-01-04 Fair 1
 2027-01-05 Fair 1
-2027-01-11 Fair 1
-2027-01-14 Fair 1
 2027-01-15 Fair 1
 2027-01-17 Fair 1
-2027-01-23 Fair 1
-2027-01-26 Fair 1
 2027-01-27 Fair 1
 2027-01-29 Fair 1
 2027-01-07 Fair 0
-2027-01-12 Fair 0
+2027-01-13 Fair 0
 2027-01-19 Fair 0
-2027-01-24 Fair 0
+2027-01-25 Fair 0
 2027-01-31 Fair 0
-2027-01-01 Fair -1
-2027-01-09 Fair -1
-2027-01-21 Fair -1
+2027-01-09 Fair -1.5
+2027-01-12 Fair -1.5
+2027-01-21 Fair -1.5
+2027-01-24 Fair -1.5
 
 ==================== any, en, daytime only false ====================
 
-2027-01-01 wd5: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-01 wd5: Fair score 1 (agree 0, against 0)
+  [saju] Fair 1
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 丙子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
@@ -574,9 +594,10 @@
     19:20-21:20 poor 술시 丙戌時 (Dog hour) | 흑도시 백호 白虎 (White Tiger); clashes the day 辰 (일파) | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:20-23:20 good 해시 丁亥時 (Pig hour) | 황도시 옥당 玉堂 (Jade Hall) | A lucky hour: good for study, office work and requests.
     23:20-00:00 poor 야자시 夜子時, late 자시 戊子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
-2027-01-02 wd6: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-02 wd6: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 집 執 (Hold) is a good officer (good for building work, planting, catching pests, firming up plans).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 戊子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger) | An unlucky hour: avoid travel, operations and risky moves.
     01:20-03:20 poor 축시 己丑時 (Ox hour) | 황도시 옥당 玉堂 (Jade Hall); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -642,9 +663,10 @@
     19:20-21:20 good 술시 甲戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 poor 해시 乙亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array) | An unlucky hour: delays and tangles; avoid new starts.
     23:20-00:00 good 야자시 夜子時, late 자시 丙子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-06 wd3: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-06 wd3: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 丙子時 (Rat hour) | 황도시 사명 司命 (Life Keeper); 귀인시 (nobleman hour of the day stem) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 丁丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -692,9 +714,10 @@
     19:20-21:20 good 술시 庚戌時 (Dog hour) | 황도시 금궤 金匱 (Golden Coffer) | A lucky hour: good for money matters, buying and weddings.
     21:20-23:20 good 해시 辛亥時 (Pig hour) | 황도시 천덕 天德 (Heavenly Virtue); 귀인시 (nobleman hour of the day stem) | A lucky hour: good for most things, asking favours and ceremonies.
     23:20-00:00 poor 야자시 夜子時, late 자시 壬子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger) | An unlucky hour: avoid travel, operations and risky moves.
-2027-01-09 wd6: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-09 wd6: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 壬子時 (Rat hour) | 황도시 금궤 金匱 (Golden Coffer) | A lucky hour: good for money matters, buying and weddings.
     01:20-03:20 poor 축시 癸丑時 (Ox hour) | 황도시 천덕 天德 (Heavenly Virtue); 귀인시 (nobleman hour of the day stem); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -712,6 +735,7 @@
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
     + 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip.
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 己丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 fair 조자시 朝子時, early 자시 甲子時 (Rat hour) | 흑도시 천형 天刑 (Heavenly Punishment); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
@@ -727,9 +751,10 @@
     19:20-21:20 good 술시 甲戌時 (Dog hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
     21:20-23:20 good 해시 乙亥時 (Pig hour) | 황도시 명당 明堂 (Bright Hall) | A lucky hour: good for meetings, seeing important people and signing.
     23:20-00:00 fair 야자시 夜子時, late 자시 丙子時 (Rat hour) | 흑도시 천형 天刑 (Heavenly Punishment); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-11 wd1: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-11 wd1: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 丙子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
     01:20-03:20 poor 축시 丁丑時 (Ox hour) | 황도시 명당 明堂 (Bright Hall); 귀인시 (nobleman hour of the day stem); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -744,8 +769,9 @@
     19:20-21:20 good 술시 丙戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 poor 해시 丁亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array) | An unlucky hour: delays and tangles; avoid new starts.
     23:20-00:00 good 야자시 夜子時, late 자시 戊子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-12 wd2: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-12 wd2: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 戊子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 己丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -760,8 +786,9 @@
     19:20-21:20 poor 술시 戊戌時 (Dog hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:20-23:20 poor 해시 己亥時 (Pig hour) | 흑도시 현무 玄武 (Black Tortoise) | An unlucky hour: watch for theft and lies; avoid money deals.
     23:20-00:00 good 야자시 夜子時, late 자시 庚子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
-2027-01-13 wd3: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-13 wd3: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 庚子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
@@ -777,9 +804,10 @@
     19:20-21:20 poor 술시 庚戌時 (Dog hour) | 흑도시 백호 白虎 (White Tiger); clashes the day 辰 (일파) | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:20-23:20 good 해시 辛亥時 (Pig hour) | 황도시 옥당 玉堂 (Jade Hall) | A lucky hour: good for study, office work and requests.
     23:20-00:00 poor 야자시 夜子時, late 자시 壬子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
-2027-01-14 wd4: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-14 wd4: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 壬子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger) | An unlucky hour: avoid travel, operations and risky moves.
     01:20-03:20 poor 축시 癸丑時 (Ox hour) | 황도시 옥당 玉堂 (Jade Hall); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -845,9 +873,10 @@
     19:20-21:20 good 술시 戊戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 fair 해시 己亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     23:20-00:00 good 야자시 夜子時, late 자시 庚子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-18 wd1: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-18 wd1: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 庚子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 辛丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -895,9 +924,10 @@
     19:20-21:20 good 술시 甲戌時 (Dog hour) | 황도시 금궤 金匱 (Golden Coffer) | A lucky hour: good for money matters, buying and weddings.
     21:20-23:20 good 해시 乙亥時 (Pig hour) | 황도시 천덕 天德 (Heavenly Virtue) | A lucky hour: good for most things, asking favours and ceremonies.
     23:20-00:00 fair 야자시 夜子時, late 자시 丙子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
-2027-01-21 wd4: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-21 wd4: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 丙子時 (Rat hour) | 황도시 금궤 金匱 (Golden Coffer) | A lucky hour: good for money matters, buying and weddings.
     01:20-03:20 poor 축시 丁丑時 (Ox hour) | 황도시 천덕 天德 (Heavenly Virtue); 귀인시 (nobleman hour of the day stem); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -915,6 +945,7 @@
 2027-01-22 wd5: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
     + 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip.
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 辛丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 戊子時 (Rat hour) | 흑도시 천형 天刑 (Heavenly Punishment) | An unlucky hour: keep to routine work; avoid legal matters and signing.
@@ -930,9 +961,10 @@
     19:20-21:20 good 술시 戊戌時 (Dog hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
     21:20-23:20 good 해시 己亥時 (Pig hour) | 황도시 명당 明堂 (Bright Hall) | A lucky hour: good for meetings, seeing important people and signing.
     23:20-00:00 poor 야자시 夜子時, late 자시 庚子時 (Rat hour) | 흑도시 천형 天刑 (Heavenly Punishment) | An unlucky hour: keep to routine work; avoid legal matters and signing.
-2027-01-23 wd6: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-23 wd6: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 庚子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
     01:20-03:20 poor 축시 辛丑時 (Ox hour) | 황도시 명당 明堂 (Bright Hall); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -947,8 +979,9 @@
     19:20-21:20 good 술시 庚戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 poor 해시 辛亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array) | An unlucky hour: delays and tangles; avoid new starts.
     23:20-00:00 good 야자시 夜子時, late 자시 壬子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-24 wd0: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-24 wd0: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 壬子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 癸丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -963,8 +996,9 @@
     19:20-21:20 poor 술시 壬戌時 (Dog hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
     21:20-23:20 poor 해시 癸亥時 (Pig hour) | 흑도시 현무 玄武 (Black Tortoise) | An unlucky hour: watch for theft and lies; avoid money deals.
     23:20-00:00 good 야자시 夜子時, late 자시 甲子時 (Rat hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
-2027-01-25 wd1: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-25 wd1: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 poor 조자시 朝子時, early 자시 甲子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
@@ -980,9 +1014,10 @@
     19:20-21:20 poor 술시 甲戌時 (Dog hour) | 흑도시 백호 白虎 (White Tiger); clashes the day 辰 (일파) | The worst hour of the day: it clashes with the day itself, so put off anything important.
     21:20-23:20 good 해시 乙亥時 (Pig hour) | 황도시 옥당 玉堂 (Jade Hall) | A lucky hour: good for study, office work and requests.
     23:20-00:00 poor 야자시 夜子時, late 자시 丙子時 (Rat hour) | 흑도시 천뢰 天牢 (Heavenly Prison) | An unlucky hour: things get stuck; keep quiet and don’t start anything new.
-2027-01-26 wd2: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-26 wd2: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 fair 조자시 朝子時, early 자시 丙子時 (Rat hour) | 흑도시 백호 白虎 (White Tiger); 귀인시 (nobleman hour of the day stem) | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     01:20-03:20 poor 축시 丁丑時 (Ox hour) | 황도시 옥당 玉堂 (Jade Hall); clashes (충) your day branch 未 | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
@@ -1048,9 +1083,10 @@
     19:20-21:20 good 술시 壬戌時 (Dog hour) | 황도시 사명 司命 (Life Keeper) | A lucky hour: good for everyday business, better by day than at night.
     21:20-23:20 poor 해시 癸亥時 (Pig hour) | 흑도시 구진 勾陳 (Hooked Array) | An unlucky hour: delays and tangles; avoid new starts.
     23:20-00:00 good 야자시 夜子時, late 자시 甲子時 (Rat hour) | 황도시 청룡 靑龍 (Green Dragon) | A lucky hour: good for starting things, business and travel.
-2027-01-30 wd6: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-30 wd6: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     00:00-01:20 good 조자시 朝子時, early 자시 甲子時 (Rat hour) | 황도시 사명 司命 (Life Keeper); 귀인시 (nobleman hour of the day stem) | A lucky hour: good for everyday business, better by day than at night.
     01:20-03:20 poor 축시 乙丑時 (Ox hour) | 흑도시 구진 勾陳 (Hooked Array); clashes (충) your day branch 未 | An unlucky hour: delays and tangles; avoid new starts.
@@ -1084,36 +1120,39 @@
 
 ==================== any, en, daytime only false: ranked ====================
 
-2027-01-06 Good 3
+2027-01-06 Excellent 5
+2027-01-18 Excellent 5
+2027-01-30 Excellent 5
+2027-01-02 Good 3
 2027-01-08 Good 3
-2027-01-18 Good 3
+2027-01-11 Good 3
+2027-01-14 Good 3
 2027-01-20 Good 3
-2027-01-30 Good 3
-2027-01-02 Fair 1
+2027-01-23 Good 3
+2027-01-26 Good 3
+2027-01-01 Fair 1
 2027-01-04 Fair 1
 2027-01-05 Fair 1
-2027-01-11 Fair 1
-2027-01-14 Fair 1
 2027-01-15 Fair 1
 2027-01-17 Fair 1
-2027-01-23 Fair 1
-2027-01-26 Fair 1
 2027-01-27 Fair 1
 2027-01-29 Fair 1
 2027-01-07 Fair 0
-2027-01-12 Fair 0
+2027-01-13 Fair 0
 2027-01-19 Fair 0
-2027-01-24 Fair 0
+2027-01-25 Fair 0
 2027-01-31 Fair 0
-2027-01-01 Fair -1
-2027-01-09 Fair -1
-2027-01-21 Fair -1
+2027-01-09 Fair -1.5
+2027-01-12 Fair -1.5
+2027-01-21 Fair -1.5
+2027-01-24 Fair -1.5
 
 ==================== any, th, daytime only true ====================
 
-2027-01-01 wd5: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-01 wd5: Fair score 1 (agree 0, against 0)
+  [saju] Fair 1
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 poor 조자시 朝子時 자시 丙子時 (ยามชวด) ช่วงเช้ามืด | 흑도시 천뢰 天牢 (คุกสวรรค์) | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
@@ -1129,9 +1168,10 @@
     19:20-21:20 poor 술시 丙戌時 (ยามจอ) | 흑도시 백호 白虎 (เสือขาว) · ชงกับวัน 辰 (일파) | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     21:20-23:20 good 해시 丁亥時 (ยามกุน) | 황도시 옥당 玉堂 (หอหยก) | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
     23:20-00:00 poor 야자시 夜子時 자시 戊子時 (ยามชวด) ช่วงดึก | 흑도시 천뢰 天牢 (คุกสวรรค์) | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
-2027-01-02 wd6: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-02 wd6: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 집 執 (ยึด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับงานก่อสร้าง ปลูกพืช กำจัดศัตรูพืช และวางแผน)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 poor 조자시 朝子時 자시 戊子時 (ยามชวด) ช่วงเช้ามืด | 흑도시 백호 白虎 (เสือขาว) | ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง
     01:20-03:20 poor 축시 己丑時 (ยามฉลู) | 황도시 옥당 玉堂 (หอหยก) · ชง (충) กับกิ่งวันของคุณ 未 | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1197,9 +1237,10 @@
     19:20-21:20 good 술시 甲戌時 (ยามจอ) | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     21:20-23:20 poor 해시 乙亥時 (ยามกุน) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
     23:20-00:00 good 야자시 夜子時 자시 丙子時 (ยามชวด) ช่วงดึก | 황도시 청룡 靑龍 (มังกรเขียว) | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
-2027-01-06 wd3: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-06 wd3: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 good 조자시 朝子時 자시 丙子時 (ยามชวด) ช่วงเช้ามืด | 황도시 사명 司命 (ผู้คุมชะตา) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     01:20-03:20 poor 축시 丁丑時 (ยามฉลู) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) · ชง (충) กับกิ่งวันของคุณ 未 | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
@@ -1247,9 +1288,10 @@
     19:20-21:20 good 술시 庚戌時 (ยามจอ) | 황도시 금궤 金匱 (หีบทอง) | ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง
     21:20-23:20 good 해시 辛亥時 (ยามกุน) | 황도시 천덕 天德 (คุณธรรมสวรรค์) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) | ยามดี: ทำได้แทบทุกเรื่อง เหมาะกับการขอความช่วยเหลือและงานพิธี
     23:20-00:00 poor 야자시 夜子時 자시 壬子時 (ยามชวด) ช่วงดึก | 흑도시 백호 白虎 (เสือขาว) | ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง
-2027-01-09 wd6: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-09 wd6: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! 12직 폐 閉 (ปิด) เป็นเทพประจำวันฝ่ายปิด (เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค)
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 good 조자시 朝子時 자시 壬子時 (ยามชวด) ช่วงเช้ามืด | 황도시 금궤 金匱 (หีบทอง) | ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง
     01:20-03:20 poor 축시 癸丑時 (ยามฉลู) | 황도시 천덕 天德 (คุณธรรมสวรรค์) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) · ชง (충) กับกิ่งวันของคุณ 未 | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1267,6 +1309,7 @@
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
     + 12직 건 建 (ตั้ง): ดีสำหรับเริ่มงาน ยื่นเรื่อง พบผู้ใหญ่ และออกเดินทาง
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! วัน 己丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 fair 조자시 朝子時 자시 甲子時 (ยามชวด) ช่วงเช้ามืด | 흑도시 천형 天刑 (โทษสวรรค์) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
@@ -1282,9 +1325,10 @@
     19:20-21:20 good 술시 甲戌時 (ยามจอ) | 황도시 청룡 靑龍 (มังกรเขียว) | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
     21:20-23:20 good 해시 乙亥時 (ยามกุน) | 황도시 명당 明堂 (หอสว่าง) | ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา
     23:20-00:00 fair 야자시 夜子時 자시 丙子時 (ยามชวด) ช่วงดึก | 흑도시 천형 天刑 (โทษสวรรค์) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-11 wd1: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-11 wd1: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 good 조자시 朝子時 자시 丙子時 (ยามชวด) ช่วงเช้ามืด | 황도시 청룡 靑龍 (มังกรเขียว) | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
     01:20-03:20 poor 축시 丁丑時 (ยามฉลู) | 황도시 명당 明堂 (หอสว่าง) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) · ชง (충) กับกิ่งวันของคุณ 未 | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1299,8 +1343,9 @@
     19:20-21:20 good 술시 丙戌時 (ยามจอ) | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     21:20-23:20 poor 해시 丁亥時 (ยามกุน) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
     23:20-00:00 good 야자시 夜子時 자시 戊子時 (ยามชวด) ช่วงดึก | 황도시 청룡 靑龍 (มังกรเขียว) | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
-2027-01-12 wd2: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-12 wd2: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 good 조자시 朝子時 자시 戊子時 (ยามชวด) ช่วงเช้ามืด | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     01:20-03:20 poor 축시 己丑時 (ยามฉลู) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) · ชง (충) กับกิ่งวันของคุณ 未 | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
@@ -1315,8 +1360,9 @@
     19:20-21:20 poor 술시 戊戌時 (ยามจอ) | 흑도시 천뢰 天牢 (คุกสวรรค์) | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
     21:20-23:20 poor 해시 己亥時 (ยามกุน) | 흑도시 현무 玄武 (เต่าดำ) | ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน
     23:20-00:00 good 야자시 夜子時 자시 庚子時 (ยามชวด) ช่วงดึก | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
-2027-01-13 wd3: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-13 wd3: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 poor 조자시 朝子時 자시 庚子時 (ยามชวด) ช่วงเช้ามืด | 흑도시 천뢰 天牢 (คุกสวรรค์) | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
@@ -1332,9 +1378,10 @@
     19:20-21:20 poor 술시 庚戌時 (ยามจอ) | 흑도시 백호 白虎 (เสือขาว) · ชงกับวัน 辰 (일파) | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     21:20-23:20 good 해시 辛亥時 (ยามกุน) | 황도시 옥당 玉堂 (หอหยก) | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
     23:20-00:00 poor 야자시 夜子時 자시 壬子時 (ยามชวด) ช่วงดึก | 흑도시 천뢰 天牢 (คุกสวรรค์) | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
-2027-01-14 wd4: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-14 wd4: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 poor 조자시 朝子時 자시 壬子時 (ยามชวด) ช่วงเช้ามืด | 흑도시 백호 白虎 (เสือขาว) | ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง
     01:20-03:20 poor 축시 癸丑時 (ยามฉลู) | 황도시 옥당 玉堂 (หอหยก) · ชง (충) กับกิ่งวันของคุณ 未 | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1400,9 +1447,10 @@
     19:20-21:20 good 술시 戊戌時 (ยามจอ) | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     21:20-23:20 fair 해시 己亥時 (ยามกุน) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     23:20-00:00 good 야자시 夜子時 자시 庚子時 (ยามชวด) ช่วงดึก | 황도시 청룡 靑龍 (มังกรเขียว) | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
-2027-01-18 wd1: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-18 wd1: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 good 조자시 朝子時 자시 庚子時 (ยามชวด) ช่วงเช้ามืด | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     01:20-03:20 poor 축시 辛丑時 (ยามฉลู) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) · ชง (충) กับกิ่งวันของคุณ 未 | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
@@ -1450,9 +1498,10 @@
     19:20-21:20 good 술시 甲戌時 (ยามจอ) | 황도시 금궤 金匱 (หีบทอง) | ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง
     21:20-23:20 good 해시 乙亥時 (ยามกุน) | 황도시 천덕 天德 (คุณธรรมสวรรค์) | ยามดี: ทำได้แทบทุกเรื่อง เหมาะกับการขอความช่วยเหลือและงานพิธี
     23:20-00:00 fair 야자시 夜子時 자시 丙子時 (ยามชวด) ช่วงดึก | 흑도시 백호 白虎 (เสือขาว) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
-2027-01-21 wd4: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-21 wd4: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! 12직 폐 閉 (ปิด) เป็นเทพประจำวันฝ่ายปิด (เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค)
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 good 조자시 朝子時 자시 丙子時 (ยามชวด) ช่วงเช้ามืด | 황도시 금궤 金匱 (หีบทอง) | ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง
     01:20-03:20 poor 축시 丁丑時 (ยามฉลู) | 황도시 천덕 天德 (คุณธรรมสวรรค์) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) · ชง (충) กับกิ่งวันของคุณ 未 | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1470,6 +1519,7 @@
 2027-01-22 wd5: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
     + 12직 건 建 (ตั้ง): ดีสำหรับเริ่มงาน ยื่นเรื่อง พบผู้ใหญ่ และออกเดินทาง
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! วัน 辛丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 poor 조자시 朝子時 자시 戊子時 (ยามชวด) ช่วงเช้ามืด | 흑도시 천형 天刑 (โทษสวรรค์) | ยามไม่ดี: ทำงานประจำไป เลี่ยงเรื่องกฎหมายและการเซ็นสัญญา
@@ -1485,9 +1535,10 @@
     19:20-21:20 good 술시 戊戌時 (ยามจอ) | 황도시 청룡 靑龍 (มังกรเขียว) | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
     21:20-23:20 good 해시 己亥時 (ยามกุน) | 황도시 명당 明堂 (หอสว่าง) | ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา
     23:20-00:00 poor 야자시 夜子時 자시 庚子時 (ยามชวด) ช่วงดึก | 흑도시 천형 天刑 (โทษสวรรค์) | ยามไม่ดี: ทำงานประจำไป เลี่ยงเรื่องกฎหมายและการเซ็นสัญญา
-2027-01-23 wd6: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-23 wd6: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 good 조자시 朝子時 자시 庚子時 (ยามชวด) ช่วงเช้ามืด | 황도시 청룡 靑龍 (มังกรเขียว) | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
     01:20-03:20 poor 축시 辛丑時 (ยามฉลู) | 황도시 명당 明堂 (หอสว่าง) · ชง (충) กับกิ่งวันของคุณ 未 | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1502,8 +1553,9 @@
     19:20-21:20 good 술시 庚戌時 (ยามจอ) | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     21:20-23:20 poor 해시 辛亥時 (ยามกุน) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
     23:20-00:00 good 야자시 夜子時 자시 壬子時 (ยามชวด) ช่วงดึก | 황도시 청룡 靑龍 (มังกรเขียว) | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
-2027-01-24 wd0: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-24 wd0: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 good 조자시 朝子時 자시 壬子時 (ยามชวด) ช่วงเช้ามืด | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     01:20-03:20 poor 축시 癸丑時 (ยามฉลู) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) · ชง (충) กับกิ่งวันของคุณ 未 | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
@@ -1518,8 +1570,9 @@
     19:20-21:20 poor 술시 壬戌時 (ยามจอ) | 흑도시 천뢰 天牢 (คุกสวรรค์) | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
     21:20-23:20 poor 해시 癸亥時 (ยามกุน) | 흑도시 현무 玄武 (เต่าดำ) | ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน
     23:20-00:00 good 야자시 夜子時 자시 甲子時 (ยามชวด) ช่วงดึก | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
-2027-01-25 wd1: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-25 wd1: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 poor 조자시 朝子時 자시 甲子時 (ยามชวด) ช่วงเช้ามืด | 흑도시 천뢰 天牢 (คุกสวรรค์) | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
@@ -1535,9 +1588,10 @@
     19:20-21:20 poor 술시 甲戌時 (ยามจอ) | 흑도시 백호 白虎 (เสือขาว) · ชงกับวัน 辰 (일파) | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     21:20-23:20 good 해시 乙亥時 (ยามกุน) | 황도시 옥당 玉堂 (หอหยก) | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
     23:20-00:00 poor 야자시 夜子時 자시 丙子時 (ยามชวด) ช่วงดึก | 흑도시 천뢰 天牢 (คุกสวรรค์) | ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่
-2027-01-26 wd2: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-26 wd2: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 fair 조자시 朝子時 자시 丙子時 (ยามชวด) ช่วงเช้ามืด | 흑도시 백호 白虎 (เสือขาว) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     01:20-03:20 poor 축시 丁丑時 (ยามฉลู) | 황도시 옥당 玉堂 (หอหยก) · ชง (충) กับกิ่งวันของคุณ 未 | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
@@ -1603,9 +1657,10 @@
     19:20-21:20 good 술시 壬戌時 (ยามจอ) | 황도시 사명 司命 (ผู้คุมชะตา) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     21:20-23:20 poor 해시 癸亥時 (ยามกุน) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
     23:20-00:00 good 야자시 夜子時 자시 甲子時 (ยามชวด) ช่วงดึก | 황도시 청룡 靑龍 (มังกรเขียว) | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
-2027-01-30 wd6: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-30 wd6: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     00:00-01:20 good 조자시 朝子時 자시 甲子時 (ยามชวด) ช่วงเช้ามืด | 황도시 사명 司命 (ผู้คุมชะตา) · 귀인시 (ยามผู้มีพระคุณของก้านวัน) | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     01:20-03:20 poor 축시 乙丑時 (ยามฉลู) | 흑도시 구진 勾陳 (ตะขอเกี่ยว) · ชง (충) กับกิ่งวันของคุณ 未 | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
@@ -1639,42 +1694,46 @@
 
 ==================== any, th, daytime only true: ranked ====================
 
-2027-01-06 Good 3
+2027-01-06 Excellent 5
+2027-01-18 Excellent 5
+2027-01-30 Excellent 5
+2027-01-02 Good 3
 2027-01-08 Good 3
-2027-01-18 Good 3
+2027-01-11 Good 3
+2027-01-14 Good 3
 2027-01-20 Good 3
-2027-01-30 Good 3
-2027-01-02 Fair 1
+2027-01-23 Good 3
+2027-01-26 Good 3
+2027-01-01 Fair 1
 2027-01-04 Fair 1
 2027-01-05 Fair 1
-2027-01-11 Fair 1
-2027-01-14 Fair 1
 2027-01-15 Fair 1
 2027-01-17 Fair 1
-2027-01-23 Fair 1
-2027-01-26 Fair 1
 2027-01-27 Fair 1
 2027-01-29 Fair 1
 2027-01-07 Fair 0
-2027-01-12 Fair 0
+2027-01-13 Fair 0
 2027-01-19 Fair 0
-2027-01-24 Fair 0
+2027-01-25 Fair 0
 2027-01-31 Fair 0
-2027-01-01 Fair -1
-2027-01-09 Fair -1
-2027-01-21 Fair -1
+2027-01-09 Fair -1.5
+2027-01-12 Fair -1.5
+2027-01-21 Fair -1.5
+2027-01-24 Fair -1.5
 
 ==================== wedding, en, daytime only true ====================
 
-2027-01-01 wd5: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-01 wd5: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 정 定 (Settle): good for contracts, engagements and weddings, hiring, buying animals.
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-02 wd6: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-02 wd6: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 집 執 (Hold) is a good officer (good for building work, planting, catching pests, firming up plans).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 fair, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 poor
 2027-01-03 wd0: Avoid score -99 (agree 0, against 1)
@@ -1692,10 +1751,11 @@
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-06 wd3: Good score 4 (agree 1, against 0)
-  [saju] Good 4
+2027-01-06 wd3: Excellent score 6 (agree 1, against 0)
+  [saju] Excellent 6
     + 손 없는 날 (lunar day 29).
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-07 wd4: Fair score 1 (agree 0, against 0)
@@ -1711,30 +1771,36 @@
 2027-01-09 wd6: Avoid score -3 (agree 0, against 1)
   [saju] Avoid -3
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 己丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 fair, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 good, 23:20-00:00 fair
-2027-01-11 wd1: Avoid score -3 (agree 0, against 1)
-  [saju] Avoid -3
+2027-01-11 wd1: Fair score -1 (agree 0, against 0)
+  [saju] Fair -1
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! 12직 제 除 (Remove): avoid weddings and lending money.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-12 wd2: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-12 wd2: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-13 wd3: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-13 wd3: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-14 wd4: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-14 wd4: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 정 定 (Settle): good for contracts, engagements and weddings, hiring, buying animals.
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 fair, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 poor
 2027-01-15 wd5: Fair score 1 (agree 0, against 0)
@@ -1754,9 +1820,10 @@
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 fair, 19:20-21:20 good, 21:20-23:20 fair, 23:20-00:00 good
-2027-01-18 wd1: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-18 wd1: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 fair, 23:20-00:00 good
 2027-01-19 wd2: Fair score 0 (agree 0, against 0)
@@ -1771,31 +1838,37 @@
 2027-01-21 wd4: Avoid score -3 (agree 0, against 1)
   [saju] Avoid -3
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-22 wd5: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 辛丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 good, 11:20-13:20 fair, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-23 wd6: Avoid score -3 (agree 0, against 1)
-  [saju] Avoid -3
+2027-01-23 wd6: Fair score -1 (agree 0, against 0)
+  [saju] Fair -1
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! 12직 제 除 (Remove): avoid weddings and lending money.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-24 wd0: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-24 wd0: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 fair, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-25 wd1: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-25 wd1: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-26 wd2: Good score 4 (agree 1, against 0)
-  [saju] Good 4
+2027-01-26 wd2: Excellent score 6 (agree 1, against 0)
+  [saju] Excellent 6
     + 손 없는 날 (lunar day 19).
     + 12직 정 定 (Settle): good for contracts, engagements and weddings, hiring, buying animals.
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 fair, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 fair
 2027-01-27 wd3: Fair score 2 (agree 0, against 0)
@@ -1814,9 +1887,10 @@
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-30 wd6: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-30 wd6: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-31 wd0: Fair score 0 (agree 0, against 0)
@@ -1826,38 +1900,44 @@
 
 ==================== wedding, en, daytime only true: ranked ====================
 
-2027-01-06 Good 4
-2027-01-26 Good 4
+2027-01-06 Excellent 6
+2027-01-26 Excellent 6
+2027-01-14 Excellent 5
+2027-01-18 Excellent 5
+2027-01-30 Excellent 5
+2027-01-01 Good 3
+2027-01-02 Good 3
 2027-01-08 Good 3
-2027-01-14 Good 3
-2027-01-18 Good 3
 2027-01-20 Good 3
-2027-01-30 Good 3
 2027-01-17 Fair 2
 2027-01-27 Fair 2
-2027-01-01 Fair 1
-2027-01-02 Fair 1
 2027-01-04 Fair 1
 2027-01-05 Fair 1
 2027-01-07 Fair 1
 2027-01-15 Fair 1
 2027-01-29 Fair 1
-2027-01-12 Fair 0
+2027-01-13 Fair 0
 2027-01-19 Fair 0
-2027-01-24 Fair 0
+2027-01-25 Fair 0
 2027-01-31 Fair 0
+2027-01-11 Fair -1
+2027-01-23 Fair -1
+2027-01-12 Fair -1.5
+2027-01-24 Fair -1.5
 
 ==================== wedding, th, daytime only true ====================
 
-2027-01-01 wd5: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-01 wd5: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 정 定 (มั่น): ดีสำหรับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-02 wd6: Fair score 1 (agree 0, against 0)
-  [saju] Fair 1
+2027-01-02 wd6: Good score 3 (agree 1, against 0)
+  [saju] Good 3
     + 12직 집 執 (ยึด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับงานก่อสร้าง ปลูกพืช กำจัดศัตรูพืช และวางแผน)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 fair, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 poor
 2027-01-03 wd0: Avoid score -99 (agree 0, against 1)
@@ -1875,10 +1955,11 @@
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบๆ ที่ต้องระวัง)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-06 wd3: Good score 4 (agree 1, against 0)
-  [saju] Good 4
+2027-01-06 wd3: Excellent score 6 (agree 1, against 0)
+  [saju] Excellent 6
     + 손 없는 날 (วันที่ 29 ทางจันทรคติ)
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-07 wd4: Fair score 1 (agree 0, against 0)
@@ -1894,30 +1975,36 @@
 2027-01-09 wd6: Avoid score -3 (agree 0, against 1)
   [saju] Avoid -3
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! วัน 己丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 fair, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 good, 23:20-00:00 fair
-2027-01-11 wd1: Avoid score -3 (agree 0, against 1)
-  [saju] Avoid -3
+2027-01-11 wd1: Fair score -1 (agree 0, against 0)
+  [saju] Fair -1
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! 12직 제 除 (ขจัด): เลี่ยงแต่งงานและให้ยืมเงิน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-12 wd2: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-12 wd2: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-13 wd3: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-13 wd3: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-14 wd4: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-14 wd4: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 정 定 (มั่น): ดีสำหรับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 fair, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 poor
 2027-01-15 wd5: Fair score 1 (agree 0, against 0)
@@ -1937,9 +2024,10 @@
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบๆ ที่ต้องระวัง)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 fair, 19:20-21:20 good, 21:20-23:20 fair, 23:20-00:00 good
-2027-01-18 wd1: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-18 wd1: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 fair, 23:20-00:00 good
 2027-01-19 wd2: Fair score 0 (agree 0, against 0)
@@ -1954,31 +2042,37 @@
 2027-01-21 wd4: Avoid score -3 (agree 0, against 1)
   [saju] Avoid -3
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-22 wd5: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! วัน 辛丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 good, 11:20-13:20 fair, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-23 wd6: Avoid score -3 (agree 0, against 1)
-  [saju] Avoid -3
+2027-01-23 wd6: Fair score -1 (agree 0, against 0)
+  [saju] Fair -1
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! 12직 제 除 (ขจัด): เลี่ยงแต่งงานและให้ยืมเงิน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-24 wd0: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-24 wd0: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 fair, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-25 wd1: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-25 wd1: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-26 wd2: Good score 4 (agree 1, against 0)
-  [saju] Good 4
+2027-01-26 wd2: Excellent score 6 (agree 1, against 0)
+  [saju] Excellent 6
     + 손 없는 날 (วันที่ 19 ทางจันทรคติ)
     + 12직 정 定 (มั่น): ดีสำหรับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 fair, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 fair
 2027-01-27 wd3: Fair score 2 (agree 0, against 0)
@@ -1997,9 +2091,10 @@
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบๆ ที่ต้องระวัง)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-30 wd6: Good score 3 (agree 1, against 0)
-  [saju] Good 3
+2027-01-30 wd6: Excellent score 5 (agree 1, against 0)
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-31 wd0: Fair score 0 (agree 0, against 0)
@@ -2009,38 +2104,44 @@
 
 ==================== wedding, th, daytime only true: ranked ====================
 
-2027-01-06 Good 4
-2027-01-26 Good 4
+2027-01-06 Excellent 6
+2027-01-26 Excellent 6
+2027-01-14 Excellent 5
+2027-01-18 Excellent 5
+2027-01-30 Excellent 5
+2027-01-01 Good 3
+2027-01-02 Good 3
 2027-01-08 Good 3
-2027-01-14 Good 3
-2027-01-18 Good 3
 2027-01-20 Good 3
-2027-01-30 Good 3
 2027-01-17 Fair 2
 2027-01-27 Fair 2
-2027-01-01 Fair 1
-2027-01-02 Fair 1
 2027-01-04 Fair 1
 2027-01-05 Fair 1
 2027-01-07 Fair 1
 2027-01-15 Fair 1
 2027-01-29 Fair 1
-2027-01-12 Fair 0
+2027-01-13 Fair 0
 2027-01-19 Fair 0
-2027-01-24 Fair 0
+2027-01-25 Fair 0
 2027-01-31 Fair 0
+2027-01-11 Fair -1
+2027-01-23 Fair -1
+2027-01-12 Fair -1.5
+2027-01-24 Fair -1.5
 
 ==================== move, en, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-01 wd5: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 24 the spirit 손 is in the south, so do not move or work towards the south.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-02 wd6: Avoid score -4 (agree 0, against 1)
-  [saju] Avoid -4
+2027-01-02 wd6: Avoid score -2 (agree 0, against 1)
+  [saju] Avoid -2
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 25 the spirit 손 is in the west, so do not move or work towards the west.
     ! 12직 집 執 (Hold): avoid moving house, opening a shop and taking money out.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
@@ -2063,10 +2164,11 @@
     ! Not a 손 없는 날: on lunar day 28 the spirit 손 is in the north, so do not move or work towards the north.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-06 wd3: Excellent score 7 (agree 1, against 0)
-  [saju] Excellent 7
+2027-01-06 wd3: Excellent score 9 (agree 1, against 0)
+  [saju] Excellent 9
     + 손 없는 날 (lunar day 29): the wandering spirit 손 is away, the day Koreans choose for moving (expect moving firms to be busy and dearer).
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-07 wd4: Good score 4 (agree 1, against 0)
@@ -2084,34 +2186,40 @@
   [saju] Avoid -4
     ! Not a 손 없는 날: on lunar day 2 the spirit 손 is in the east, so do not move or work towards the east.
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 3 the spirit 손 is in the south, so do not move or work towards the south.
     ! The day 己丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 fair, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 good, 23:20-00:00 fair
-2027-01-11 wd1: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-11 wd1: Fair score 2 (agree 0, against 0)
+  [saju] Fair 2
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 4 the spirit 손 is in the south, so do not move or work towards the south.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-12 wd2: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-12 wd2: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! Not a 손 없는 날: on lunar day 5 the spirit 손 is in the west, so do not move or work towards the west.
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-13 wd3: Avoid score -3 (agree 0, against 1)
-  [saju] Avoid -3
+2027-01-13 wd3: Fair score -1 (agree 0, against 0)
+  [saju] Fair -1
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 6 the spirit 손 is in the west, so do not move or work towards the west.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-14 wd4: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-14 wd4: Fair score 2 (agree 0, against 0)
+  [saju] Fair 2
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 7 the spirit 손 is in the north, so do not move or work towards the north.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 fair, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 poor
@@ -2133,9 +2241,10 @@
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 fair, 19:20-21:20 good, 21:20-23:20 fair, 23:20-00:00 good
-2027-01-18 wd1: Fair score 2 (agree 0, against 0)
-  [saju] Fair 2
+2027-01-18 wd1: Good score 4 (agree 1, against 0)
+  [saju] Good 4
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     ! Not a 손 없는 날: on lunar day 11 the spirit 손 is in the east, so do not move or work towards the east.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 fair, 23:20-00:00 good
@@ -2154,35 +2263,41 @@
   [saju] Avoid -4
     ! Not a 손 없는 날: on lunar day 14 the spirit 손 is in the south, so do not move or work towards the south.
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-22 wd5: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 15 the spirit 손 is in the west, so do not move or work towards the west.
     ! The day 辛丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 good, 11:20-13:20 fair, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-23 wd6: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-23 wd6: Fair score 2 (agree 0, against 0)
+  [saju] Fair 2
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 16 the spirit 손 is in the west, so do not move or work towards the west.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-24 wd0: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-24 wd0: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! Not a 손 없는 날: on lunar day 17 the spirit 손 is in the north, so do not move or work towards the north.
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 fair, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-25 wd1: Avoid score -3 (agree 0, against 1)
-  [saju] Avoid -3
+2027-01-25 wd1: Fair score -1 (agree 0, against 0)
+  [saju] Fair -1
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 18 the spirit 손 is in the north, so do not move or work towards the north.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-26 wd2: Excellent score 5 (agree 1, against 0)
-  [saju] Excellent 5
+2027-01-26 wd2: Excellent score 7 (agree 1, against 0)
+  [saju] Excellent 7
     + 손 없는 날 (lunar day 19): the wandering spirit 손 is away, the day Koreans choose for moving (expect moving firms to be busy and dearer).
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 fair, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 fair
 2027-01-27 wd3: Fair score 1 (agree 0, against 0)
@@ -2203,9 +2318,10 @@
     ! Not a 손 없는 날: on lunar day 22 the spirit 손 is in the east, so do not move or work towards the east.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-30 wd6: Fair score 2 (agree 0, against 0)
-  [saju] Fair 2
+2027-01-30 wd6: Good score 4 (agree 1, against 0)
+  [saju] Good 4
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     ! Not a 손 없는 날: on lunar day 23 the spirit 손 is in the south, so do not move or work towards the south.
     slots note: The day's twelve 시 (double hours) by local solar time, so each starts 20 minutes after the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes with the day and your chart.
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
@@ -2217,37 +2333,42 @@
 
 ==================== move, en, daytime only true: ranked ====================
 
-2027-01-06 Excellent 7
+2027-01-06 Excellent 9
+2027-01-26 Excellent 7
 2027-01-17 Excellent 5
-2027-01-26 Excellent 5
 2027-01-07 Good 4
+2027-01-18 Good 4
+2027-01-30 Good 4
 2027-01-08 Fair 2
-2027-01-18 Fair 2
+2027-01-11 Fair 2
+2027-01-14 Fair 2
 2027-01-20 Fair 2
-2027-01-30 Fair 2
+2027-01-23 Fair 2
 2027-01-27 Fair 1
+2027-01-01 Fair 0
 2027-01-04 Fair 0
 2027-01-05 Fair 0
-2027-01-11 Fair 0
-2027-01-14 Fair 0
-2027-01-23 Fair 0
 2027-01-29 Fair 0
-2027-01-12 Fair -1
+2027-01-13 Fair -1
 2027-01-19 Fair -1
-2027-01-24 Fair -1
+2027-01-25 Fair -1
 2027-01-31 Fair -1
+2027-01-12 Fair -1.5
+2027-01-24 Fair -1.5
 
 ==================== move, th, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -2 (agree 0, against 1)
-  [saju] Avoid -2
+2027-01-01 wd5: Fair score 0 (agree 0, against 0)
+  [saju] Fair 0
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 24 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-02 wd6: Avoid score -4 (agree 0, against 1)
-  [saju] Avoid -4
+2027-01-02 wd6: Avoid score -2 (agree 0, against 1)
+  [saju] Avoid -2
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 25 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     ! 12직 집 執 (ยึด): เลี่ยงย้ายบ้าน เปิดร้าน และถอนเงิน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
@@ -2270,10 +2391,11 @@
     ! ไม่ใช่ 손 없는 날: วันที่ 28 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-06 wd3: Excellent score 7 (agree 1, against 0)
-  [saju] Excellent 7
+2027-01-06 wd3: Excellent score 9 (agree 1, against 0)
+  [saju] Excellent 9
     + 손 없는 날 (วันที่ 29 ทางจันทรคติ) ผีเร่ร่อน 손 ไม่อยู่ คนเกาหลีเลือกวันนี้ย้ายบ้าน (บริษัทขนย้ายจะคิวแน่นและแพงขึ้น)
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-07 wd4: Good score 4 (agree 1, against 0)
@@ -2291,34 +2413,40 @@
   [saju] Avoid -4
     ! ไม่ใช่ 손 없는 날: วันที่ 2 ทางจันทรคติ 손 อยู่ทิศตะวันออก อย่าย้ายหรือทำงานไปทางทิศตะวันออก
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 3 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     ! วัน 己丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 fair, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 good, 23:20-00:00 fair
-2027-01-11 wd1: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-11 wd1: Fair score 2 (agree 0, against 0)
+  [saju] Fair 2
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 4 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-12 wd2: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-12 wd2: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! ไม่ใช่ 손 없는 날: วันที่ 5 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-13 wd3: Avoid score -3 (agree 0, against 1)
-  [saju] Avoid -3
+2027-01-13 wd3: Fair score -1 (agree 0, against 0)
+  [saju] Fair -1
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 6 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-14 wd4: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-14 wd4: Fair score 2 (agree 0, against 0)
+  [saju] Fair 2
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 7 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 fair, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 poor
@@ -2340,9 +2468,10 @@
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบๆ ที่ต้องระวัง)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 fair, 19:20-21:20 good, 21:20-23:20 fair, 23:20-00:00 good
-2027-01-18 wd1: Fair score 2 (agree 0, against 0)
-  [saju] Fair 2
+2027-01-18 wd1: Good score 4 (agree 1, against 0)
+  [saju] Good 4
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     ! ไม่ใช่ 손 없는 날: วันที่ 11 ทางจันทรคติ 손 อยู่ทิศตะวันออก อย่าย้ายหรือทำงานไปทางทิศตะวันออก
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 fair, 23:20-00:00 good
@@ -2361,35 +2490,41 @@
   [saju] Avoid -4
     ! ไม่ใช่ 손 없는 날: วันที่ 14 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
 2027-01-22 wd5: Avoid score -99 (agree 0, against 1)
   [saju] Avoid -99
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 15 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     ! วัน 辛丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 good, 11:20-13:20 fair, 13:20-15:20 poor, 15:20-17:20 good, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-23 wd6: Fair score 0 (agree 0, against 0)
-  [saju] Fair 0
+2027-01-23 wd6: Fair score 2 (agree 0, against 0)
+  [saju] Fair 2
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 16 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 fair, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-24 wd0: Fair score -1 (agree 0, against 0)
-  [saju] Fair -1
+2027-01-24 wd0: Fair score -1.5 (agree 0, against 0)
+  [saju] Fair -1.5
     ! ไม่ใช่ 손 없는 날: วันที่ 17 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 good, 07:20-09:20 poor, 09:20-11:20 fair, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-25 wd1: Avoid score -3 (agree 0, against 1)
-  [saju] Avoid -3
+2027-01-25 wd1: Fair score -1 (agree 0, against 0)
+  [saju] Fair -1
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 18 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 poor, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 fair, 15:20-17:20 good, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 good, 23:20-00:00 poor
-2027-01-26 wd2: Excellent score 5 (agree 1, against 0)
-  [saju] Excellent 5
+2027-01-26 wd2: Excellent score 7 (agree 1, against 0)
+  [saju] Excellent 7
     + 손 없는 날 (วันที่ 19 ทางจันทรคติ) ผีเร่ร่อน 손 ไม่อยู่ คนเกาหลีเลือกวันนี้ย้ายบ้าน (บริษัทขนย้ายจะคิวแน่นและแพงขึ้น)
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 fair, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 fair
 2027-01-27 wd3: Fair score 1 (agree 0, against 0)
@@ -2410,9 +2545,10 @@
     ! ไม่ใช่ 손 없는 날: วันที่ 22 ทางจันทรคติ 손 อยู่ทิศตะวันออก อย่าย้ายหรือทำงานไปทางทิศตะวันออก
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 poor, 05:20-07:20 poor, 07:20-09:20 fair, 09:20-11:20 good, 11:20-13:20 poor, 13:20-15:20 good, 15:20-17:20 poor, 17:20-19:20 poor, 19:20-21:20 good, 21:20-23:20 poor, 23:20-00:00 good
-2027-01-30 wd6: Fair score 2 (agree 0, against 0)
-  [saju] Fair 2
+2027-01-30 wd6: Good score 4 (agree 1, against 0)
+  [saju] Good 4
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     ! ไม่ใช่ 손 없는 날: วันที่ 23 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     slots note: 시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่ จึงเริ่มช้ากว่าปกติ 20 นาที (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชงกับวันและดวงของคุณ
     slots: 00:00-01:20 good, 01:20-03:20 poor, 03:20-05:20 good, 05:20-07:20 poor, 07:20-09:20 poor, 09:20-11:20 poor, 11:20-13:20 good, 13:20-15:20 good, 15:20-17:20 fair, 17:20-19:20 good, 19:20-21:20 poor, 21:20-23:20 poor, 23:20-00:00 good
@@ -2424,22 +2560,25 @@
 
 ==================== move, th, daytime only true: ranked ====================
 
-2027-01-06 Excellent 7
+2027-01-06 Excellent 9
+2027-01-26 Excellent 7
 2027-01-17 Excellent 5
-2027-01-26 Excellent 5
 2027-01-07 Good 4
+2027-01-18 Good 4
+2027-01-30 Good 4
 2027-01-08 Fair 2
-2027-01-18 Fair 2
+2027-01-11 Fair 2
+2027-01-14 Fair 2
 2027-01-20 Fair 2
-2027-01-30 Fair 2
+2027-01-23 Fair 2
 2027-01-27 Fair 1
+2027-01-01 Fair 0
 2027-01-04 Fair 0
 2027-01-05 Fair 0
-2027-01-11 Fair 0
-2027-01-14 Fair 0
-2027-01-23 Fair 0
 2027-01-29 Fair 0
-2027-01-12 Fair -1
+2027-01-13 Fair -1
 2027-01-19 Fair -1
-2027-01-24 Fair -1
+2027-01-25 Fair -1
 2027-01-31 Fair -1
+2027-01-12 Fair -1.5
+2027-01-24 Fair -1.5

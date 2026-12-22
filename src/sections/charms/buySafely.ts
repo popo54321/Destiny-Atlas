@@ -1,12 +1,12 @@
 // How to get a charm safely (ROADMAP J34): the words people use at Thai temples, fakes and scams,
-// ivory and other protected animals, human remains, and charms that hold poison. No penalty figures:
+// charms from other countries (J103), ivory and other protected animals, human remains, and charms that hold poison. No penalty figures:
 // the sources give different ones.
 import type { Both, Source } from '../content.types.ts'
 import { CSRC } from './charmSources.ts'
 import { b } from './sources.ts'
 
 export interface GuidePart {
-  id: 'words' | 'fakes' | 'scams' | 'wildlife' | 'remains' | 'poison'
+  id: 'words' | 'fakes' | 'scams' | 'abroad' | 'wildlife' | 'remains' | 'poison'
   title: Both
   lines: readonly Both[]
   tone?: 'care'
@@ -40,6 +40,17 @@ export const BUY_SAFELY: readonly GuidePart[] = [
       b('Thai police warn of sellers who ask for the transfer first, then send nothing or send a fake. See the piece, or pay when it arrives.', 'ตำรวจเตือนว่ามีคนหลอกให้โอนเงินก่อน แล้วไม่ส่งของหรือส่งของปลอมมา ควรขอดูของจริงก่อน หรือเลือกจ่ายเงินปลายทาง'),
       b('Stop if someone says you are cursed and only a payment to them will lift it.', 'ถ้ามีคนทักว่ามีเคราะห์หนัก ต้องจ่ายเงินให้เขาแก้เท่านั้น ให้หยุดคุย'),
       b('If you have already paid a cheat in Thailand, call 1441, day or night, to have the account frozen, then report it to the police.', 'ถ้าโอนไปแล้ว โทร 1441 ได้ตลอด 24 ชั่วโมง เพื่อขอระงับบัญชี แล้วแจ้งความ'),
+    ],
+  },
+  {
+    id: 'abroad',
+    title: b('A charm from another country', 'เครื่องรางจากต่างประเทศ'),
+    lines: [
+      b('Buy from the people whose charm it is, or from a shop that names the maker.', 'ซื้อจากคนในวัฒนธรรมนั้น หรือร้านที่บอกชื่อคนทำ'),
+      b('New is fine. An “ancient” piece without clear papers may be stolen or fake, and a new one means just as much.', 'ของใหม่ก็ใช้ได้ ของที่อ้างว่าโบราณแต่ไม่มีเอกสารชัดเจน อาจถูกขโมยมาหรือเป็นของปลอม ของทำใหม่ก็มีความหมายเหมือนกัน'),
+      b('If someone puts a charm in your hand and then asks for money, give it back.', 'ถ้ามีคนยัดเครื่องรางใส่มือแล้วขอเงิน คืนไปได้เลย'),
+      b('Some charms are only given, by a temple or a teacher. Wait until one is offered.', 'บางอย่างเป็นของที่วัดหรือครูมอบให้เท่านั้น รอให้ท่านให้เอง'),
+      b('Coral, shells, feathers, seeds and dried plants may be stopped at the border. Choose metal, glass, clay or cloth.', 'ปะการัง เปลือกหอย ขนนก เมล็ดพืช และต้นไม้แห้ง อาจนำเข้าประเทศไม่ได้ เลือกแบบโลหะ แก้ว ดินเผา หรือผ้าแทน'),
     ],
   },
   {

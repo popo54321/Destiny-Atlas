@@ -291,7 +291,7 @@
     {
       "art": "saju",
       "headline": "A good match",
-      "method": "겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신",
+      "method": "겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성)",
       "name": "Korean",
       "native": "궁합",
       "points": [
@@ -339,6 +339,34 @@
           "tone": "hard",
           "topic": "space",
           "weight": -4
+        },
+        {
+          "plain": "With other people around you, your birth years carry the same element, Fire: you are alike here.",
+          "term": "겉궁합 (outer match), 납음 of the year pillars",
+          "text": "납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 화(火), the same element.",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "When it is just the two of you, your birth days carry the same element, Earth: you are alike here.",
+          "term": "속궁합 (inner match), 납음 of the day pillars",
+          "text": "납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "To Po: London 1987 is someone to respect, and to do right by.",
+          "term": "정관(正官)",
+          "text": "London 1987's day stem is Po's 정관(正官).",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "To London 1987: Po is someone steady, to share a home and plans with.",
+          "term": "정재(正財)",
+          "text": "Po's day stem is London 1987's 정재(正財).",
+          "tone": "note",
+          "weight": 0
         }
       ],
       "score": 64,
@@ -862,11 +890,15 @@ Nine Star Ki 相性: Some ease, some effort (mixed, 47 of 100). Compared: the el
 - From 4 Feb 2027: For Po it is a time for groundwork. For London 1987 it is a time in the spotlight. Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare. For London 1987: get promises in writing. Good directions for you both on a long trip: north-west. For moving home, pick a month that agrees too.
 - Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.
 
-Korean 궁합: A good match (good, 64 of 100). Compared: 겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신.
+Korean 궁합: A good match (good, 64 of 100). Compared: 겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성).
 - + 겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 묘(卯) 토끼띠 are 육합(六合).
 - + 속궁합 (the inner match, by day pillar): the day stems 신(辛) and 병(丙) form 천간합 (天干合), a close natural bond.
 - − London 1987's chart is strongest in 토(土), Po's 구신 (feeds what works against).
 - − Po's chart is strongest in 토(土), London 1987's 구신 (feeds what works against).
+- · 납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 화(火), the same element.
+- · 납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.
+- · London 1987's day stem is Po's 정관(正官).
+- · Po's day stem is London 1987's 정재(正財).
 
 Thai ดวงคู่: A good match (good, 83 of 100). Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.
 - + Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.
@@ -1201,7 +1233,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
     {
       "art": "saju",
       "headline": "คู่ที่เข้ากันดี",
-      "method": "겉궁합 จากนักษัตรปีเกิด 속궁합 จากเสาวัน และ 용신 ของแต่ละคน",
+      "method": "겉궁합 จากนักษัตรปีเกิด 속궁합 จากเสาวัน (ทั้งสองแบบดู 납음 ด้วย) 용신 ของแต่ละคน ธาตุที่แต่ละคนขาด และก้านวันของแต่ละฝ่ายเป็นอะไรกับอีกฝ่าย (십성)",
       "name": "ดวงเกาหลี",
       "native": "궁합",
       "points": [
@@ -1249,6 +1281,34 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "tone": "hard",
           "topic": "space",
           "weight": -4
+        },
+        {
+          "plain": "เวลาอยู่กับคนอื่นด้วย ปีเกิดของทั้งคู่เป็นธาตุไฟเหมือนกัน เรื่องนี้คล้ายกันมาก",
+          "term": "겉궁합 (ดวงคู่ภายนอก) 납음 ของเสาปี",
+          "text": "납음 (ธาตุตามเสียงของเสา) 겉궁합 จากเสาปี ธาตุไฟ 화(火) กับธาตุไฟ 화(火) ธาตุเดียวกัน",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "เวลาอยู่กันสองคน วันเกิดของทั้งคู่เป็นธาตุดินเหมือนกัน เรื่องนี้คล้ายกันมาก",
+          "term": "속궁합 (ดวงคู่ภายใน) 납음 ของเสาวัน",
+          "text": "납음 (ธาตุตามเสียงของเสา) 속궁합 จากเสาวัน ธาตุดิน 토(土) กับธาตุดิน 토(土) ธาตุเดียวกัน",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "สำหรับ Po แล้ว London 1987 เป็นคนที่นับถือ และอยากทำดีด้วย",
+          "term": "정관 ดูจากก้านวัน",
+          "text": "ก้านวันของ London 1987 เป็น 정관 ของ Po",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "สำหรับ London 1987 แล้ว Po เป็นคนที่มั่นคง แบ่งกันดูแลบ้านและวางแผนด้วยกันได้",
+          "term": "정재 ดูจากก้านวัน",
+          "text": "ก้านวันของ Po เป็น 정재 ของ London 1987",
+          "tone": "note",
+          "weight": 0
         }
       ],
       "score": 64,

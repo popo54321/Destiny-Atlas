@@ -44,6 +44,10 @@ export const SRC = {
   giaZircon: gia('Zircon', 'zircon'),
   giaJade: gia('Jade', 'jade'),
   giaAmethyst: gia('Amethyst', 'amethyst'),
+  // Old stone lore, opened and read on 22 December 2026 (J103).
+  pliny37: { title: 'Natural History, book 37 (on gemstones)', by: 'Pliny the Elder, translated by D. E. Eichholz', url: 'https://www.attalus.org/pliny/hn37b.html' },
+  kunz: { title: 'The Curious Lore of Precious Stones', by: 'George Frederick Kunz', year: 1913, url: 'https://archive.org/details/curiousloreprec00kunz' },
+  budge: { title: 'Amulets and Superstitions', by: 'E. A. Wallis Budge', year: 1930, url: 'https://archive.org/details/amuletssuperstit00budg' },
   giaCitrine: gia('Citrine', 'citrine'),
   giaRoseQuartz: gia('Rose quartz', 'rose-quartz'),
   giaTourmaline: gia('Tourmaline', 'tourmaline'),

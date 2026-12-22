@@ -32,8 +32,8 @@ export const ASIAN_STONES: Stone[] = [
     colours: ['clear', 'yellow'],
     wishes: ['work', 'luck', 'protection'],
     saidToHelp: b(
-      'Thai sellers call it “gold silk” (ไหมทอง), for the golden threads inside. Western crystal sellers say it makes your wishes stronger, clears your head, pushes away bad energy and builds confidence. The Romans and the Chinese both wore it for strength.',
-      'เรียกกันว่าไหมทองตามเส้นสีทองข้างใน คนขายคริสตัลฝั่งตะวันตกว่าช่วยหนุนให้สมหวังง่ายขึ้น คิดได้ชัด ไล่พลังไม่ดี และเพิ่มความมั่นใจ ชาวโรมันและชาวจีนเคยใส่เป็นเครื่องรางเสริมพลัง',
+      'Thai sellers call it “gold silk” (ไหมทอง), for the golden threads inside. Western crystal sellers say it makes your wishes stronger, clears your head, pushes away bad energy and builds confidence. One seller adds that Romans and Chinese people wore it for strength long ago, but we found no old book that says so.',
+      'เรียกกันว่าไหมทองตามเส้นสีทองข้างใน คนขายคริสตัลฝั่งตะวันตกว่าช่วยหนุนให้สมหวังง่ายขึ้น คิดได้ชัด ไล่พลังไม่ดี และเพิ่มความมั่นใจ ร้านหนึ่งเล่าว่าชาวโรมันและชาวจีนสมัยก่อนใส่เสริมพลัง แต่ยังไม่พบหนังสือเก่าที่ยืนยันเรื่องนี้',
     ),
     whatItIs: b(
       'Clear quartz with fine needles of rutile, a titanium mineral, growing inside. The needles can be gold, silver, red or black. Hard: 7 out of 10, like all quartz.',

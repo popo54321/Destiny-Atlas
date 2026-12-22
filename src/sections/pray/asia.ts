@@ -57,7 +57,7 @@ export const ASIA_PLACES: Place[] = [
     country: 'laos',
     region: b('Vientiane', 'เวียงจันทน์'),
     deity: b('The city pillar of Vientiane (lak muang), a sacred post that guards the city, and Nang Si Muang, a woman of legend who gave her life when the pillar was set up', 'เสาหลักเมืองเวียงจันทน์ และนางสีเมือง หญิงในตำนานที่สละชีวิตตอนตั้งเสาหลักเมือง'),
-    askFor: ['luck', 'protection', 'health'],
+    askFor: ['luck', 'protection', 'health', 'anything'],
     why: b(
       'The temple dates from 1563 and holds the city pillar. People come for wishes of every kind, and to ask a question with a small Buddha image that is lifted from its cushion.',
       'วัดสร้างเมื่อ พ.ศ. 2106 เป็นที่ตั้งเสาหลักเมือง คนมาขอพรได้ทุกเรื่อง และมาเสี่ยงทายด้วยการยกพระพุทธรูปองค์เล็กขึ้นจากหมอน',
@@ -245,7 +245,7 @@ export const ASIA_PLACES: Place[] = [
     region: b('Karangasem, Bali', 'การังอาเซ็ม บาหลี'),
     address: 'Mount Agung slopes, Bali, Indonesia',
     deity: b('The gods of Balinese Hinduism, above all Shiva, on the slopes of Mount Agung', 'เทพในศาสนาฮินดูแบบบาหลี โดยเฉพาะพระศิวะ บนเชิงภูเขาไฟอากุง'),
-    askFor: ['luck', 'health', 'protection'],
+    askFor: ['luck', 'health', 'protection', 'anything'],
     why: b(
       'The largest and holiest temple in Bali. People say you can ask for anything, especially at the shrine of Shiva at the top.',
       'วัดที่ใหญ่และศักดิ์สิทธิ์ที่สุดในบาหลี เชื่อกันว่าขอได้ทุกเรื่อง โดยเฉพาะที่แท่นบูชาพระศิวะบนยอด',
@@ -338,7 +338,7 @@ export const ASIA_PLACES: Place[] = [
     country: 'taiwan',
     region: b('Wanhua, Taipei', 'เขตว่านฮวา ไทเป'),
     deity: b('Guanyin, with Yue Lao (matchmaking), Wenchang (study and exams), Mazu, Guan Yu and Hua Tuo (medicine)', 'เจ้าแม่กวนอิม เทพเย่ว์เหล่า (ความรัก) เทพบุ๋นเชียง (การเรียนและสอบ) เจ้าแม่ทับทิม (หม่าโจ้ว) เทพเจ้ากวนอู และหมอฮูโต๋ (สุขภาพ)'),
-    askFor: ['love', 'study', 'health', 'luck'],
+    askFor: ['love', 'study', 'health', 'luck', 'anything'],
     why: b(
       'Founded in 1738. You can ask almost anything here, because each god looks after something: Yue Lao for love, Wenchang for exams, Hua Tuo for health.',
       'สร้างเมื่อ พ.ศ. 2281 ขอได้แทบทุกเรื่อง เพราะเทพแต่ละองค์ดูแลคนละเรื่อง เทพเย่ว์เหล่าเรื่องความรัก เทพบุ๋นเชียงเรื่องสอบ หมอฮูโต๋เรื่องสุขภาพ',
@@ -484,7 +484,7 @@ export const ASIA_PLACES: Place[] = [
     country: 'korea',
     region: b('Gyeongsan, near Daegu', 'เมืองคยองซาน ใกล้แทกู'),
     deity: b('A 4-metre stone Medicine Buddha on a mountain peak, wearing a flat stone like a hat', 'พระไภษัชยคุรุหินสูง 4 เมตร บนยอดเขา มีแผ่นหินแบนบนพระเศียรเหมือนหมวก'),
-    askFor: ['study', 'health'],
+    askFor: ['study', 'health', 'anything'],
     why: b(
       'People believe this Buddha answers one heartfelt prayer. Before Korea’s university entrance exam (수능), parents and students climb up to pray for a good result.',
       'เชื่อกันว่าถ้าขอด้วยใจจริงหนึ่งข้อ ท่านจะประทานให้ ก่อนสอบเข้ามหาวิทยาลัย (ซูนึง) พ่อแม่และนักเรียนจะเดินขึ้นเขามาขอให้สอบได้',

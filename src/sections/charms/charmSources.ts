@@ -3,7 +3,7 @@
 import type { Both, LocalName, Source } from '../content.types.ts'
 import { b } from './sources.ts'
 
-const wiki = (title: string, page: string, lang = 'en'): Source => ({ title, by: lang === 'th' ? 'วิกิพีเดีย' : 'Wikipedia', url: `https://${lang}.wikipedia.org/wiki/${page}` })
+export const wiki = (title: string, page: string, lang = 'en'): Source => ({ title, by: lang === 'th' ? 'วิกิพีเดีย' : 'Wikipedia', url: `https://${lang}.wikipedia.org/wiki/${page}` })
 const pptv = (title: string, id: number): Source => ({ title, by: 'PPTV Online', url: `https://www.pptvhd36.com/news/%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%AA%E0%B9%84%E0%B8%95%E0%B8%A5%E0%B9%8C/${id}` })
 
 export const CSRC = {
@@ -88,7 +88,7 @@ export const CLINE = {
 } as const
 
 /** A charm's name as it is written at home. */
-const local = (lang: Both) => (text: string): LocalName => ({ lang, text })
+export const local = (lang: Both) => (text: string): LocalName => ({ lang, text })
 export const L = {
   zh: local(b('Chinese', 'จีน')),
   ja: local(b('Japanese', 'ญี่ปุ่น')),

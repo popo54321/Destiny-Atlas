@@ -18,9 +18,9 @@ import type { SajuFlowFacts } from './yearAheadWords.ts'
 
 const TONE = { favourable: 'good', mixed: 'mixed', challenging: 'hard' } as const
 
-/** The person's Saju chart, worked out once for the twelve months. */
+/** The person's Saju chart, worked out once for the twelve months, and for the lucky colours. */
 const charts = new WeakMap<ChartResult, SajuChart>()
-function chartOf(p: GdPerson): SajuChart {
+export function chartOf(p: GdPerson): SajuChart {
   let c = charts.get(p.chart)
   if (!c) charts.set(p.chart, (c = sajuChart(p.chart)))
   return c

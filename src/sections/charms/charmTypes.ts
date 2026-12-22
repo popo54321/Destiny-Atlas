@@ -33,4 +33,6 @@ export interface Charm extends Entry, Owned {
   goodDay?: string
   /** Safety: poison, the law, scams, human remains. */
   safety?: Both[]
+  /** More words people type for it. The app's own charms have theirs in searchWords.ts. */
+  search?: readonly string[]
 }

@@ -2,7 +2,8 @@
 import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
 import { traditionsOfPlace } from '../../sections/pray/traditions.ts'
 import { deitiesOf, type DeityId } from '../../sections/pray/deities.ts'
-import { COUNTRIES, PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sections/pray/types.ts'
+import { COUNTRIES } from '../../sections/pray/countries.ts'
+import { PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sections/pray/types.ts'
 import { shownWith, type OriginId } from '../../systems/regions.ts'
 
 /**

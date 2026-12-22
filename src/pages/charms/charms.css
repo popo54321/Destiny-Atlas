@@ -22,5 +22,5 @@
 .swap-options { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
 .swap-options .btn { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0.6rem; width: 100%; min-height: 2.75rem; text-align: left; }
 .swap-options .btn > span:last-child { display: grid; min-width: 0; overflow-wrap: anywhere; }
-.charm-guide { justify-self: start; min-height: 2.75rem; }
+.charm-guide, .charm-other { justify-self: start; min-height: 2.75rem; }
 .shelf-detail .btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }

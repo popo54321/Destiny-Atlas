@@ -7,7 +7,7 @@ import { STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
 import type { PillarKey } from '../bazi/pillars.ts'
 import { stretchIndex, stretchNow } from '../bazi/luckNow.ts'
 import { BRANCH_INFO, BRANCHES, STEM_INFO, tenGod, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
-import { dayNumber, lunarDate, termsAround } from './almanac.ts'
+import { ipchun, lunarDate } from './almanac.ts'
 import { fromDayNumber } from '../../core/lunisolar/index.ts'
 import { BRANCH_TTI, JIJANGGAN, TEN_GOD_KO, STAGE_KO, charKo, elKo, godKo, gzKo } from './korean.ts'
 import { PILLAR_KO, type SajuChart } from './chart.ts'
@@ -25,7 +25,6 @@ export function sajuYearOf(d: Date): number {
   const start = ipchun(y)
   return start && d.getTime() < start.utcMs ? y - 1 : y
 }
-const ipchun = (y: number) => termsAround(y).find((t) => t.hanja === '立春' && t.day >= dayNumber(y, 1, 1))
 
 /** With this many days or fewer to the next 입춘, the running year is too short to plan by. */
 const YEAR_NEARLY_OVER = 90

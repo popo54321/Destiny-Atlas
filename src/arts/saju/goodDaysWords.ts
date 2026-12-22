@@ -4,6 +4,7 @@
 // src/calendar/gooddays/words.ts puts these in GoodDaysWords as its korean part, so the text is
 // exactly as before.
 import { BRANCH_INFO, type Branch } from '../../core/ganzhi/index.ts'
+import type { AgeDay } from './ageDays.ts'
 import type { Holiday, Officer } from './almanac.ts'
 
 /** The twelve 시 by branch, in Korean. */
@@ -31,6 +32,8 @@ export interface SajuGdWords {
   holidayClosed: (h: Holiday) => string
   holidayFamily: (h: Holiday) => string
   holidayRite: (h: Holiday) => string
+  /** The day by the person's age (생기복덕); never asked for the three plain kinds. */
+  ageDay: (kind: AgeDay) => string
   slotsNote: (shift: number, person: boolean) => string
   god: (g: { ko: string; hanja: string; en: string; yellow: boolean }) => string
   gwiin: string
@@ -39,6 +42,16 @@ export interface SajuGdWords {
   clashMyYear: (b: Branch) => string
   hourLabel: (i: number, gz: string, branch: Branch, part: -1 | 0 | 1) => string
 }
+
+/** What each lucky or quiet day by age is called and is for. The Korean words are never translated: 절명 reads as something far harsher than it is. */
+const AGE_DAY: Partial<Record<AgeDay, string>> = {
+  생기: 'A lively day for your age: good for starting things, moving and weddings.',
+  천의: 'A mending day for your age: good for exams, seeing a doctor and making up.',
+  복덕: 'A blessing day for your age: good for weddings, signing and celebrating.',
+  화해: 'A friction day for your age: leave arguments and big signings for another day.',
+  절명: 'A rest day for your age: leave big starts for another day.',
+}
+export const ageDayText = (k: AgeDay): string => AGE_DAY[k] ?? ''
 
 export const SAJU_GD_EN: SajuGdWords = {
   officer: (o) => `12직 ${o.ko} ${o.hanja} (${o.en})`,
@@ -62,6 +75,7 @@ export const SAJU_GD_EN: SajuGdWords = {
   holidayClosed: (h) => `${h.ko} ${h.en}: a public holiday in Korea, offices are closed.`,
   holidayFamily: (h) => `${h.ko} ${h.en}: a family holiday, not used for weddings or moves.`,
   holidayRite: (h) => `${h.ko} ${h.en}: a traditional day for rites.`,
+  ageDay: (k) => `생기복덕 (lucky days by age), ${k}일. ${ageDayText(k)}`,
   slotsNote: (shift, person) =>
     `The day's twelve 시 (double hours) by local solar time, so each starts ${Math.abs(shift)} minutes ${shift >= 0 ? 'after' : 'before'} the odd clock hour here (Korean almanacs shift them 30 minutes for Seoul), rated by 황도시 and 흑도시, the 귀인시 of the day stem and clashes${person ? ' with the day and your chart' : ' with the day'}.`,
   god: (g) => `${g.yellow ? '황도시' : '흑도시'} ${g.ko} ${g.hanja} (${g.en})`,

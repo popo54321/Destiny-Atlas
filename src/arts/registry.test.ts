@@ -98,7 +98,7 @@ describe('art registry', () => {
       if (hasSlot(id, 'goodDays') || hasSlot(id, 'match') || hasSlot(id, 'yearAhead')) expect(ARTS[id].topics, id).toBeDefined()
     }
     expect(ORDER.lucky.every((id) => ARTS[id].lucky?.person)).toBe(true)
-    expect(ART_IDS.filter((id) => ARTS[id].lucky?.day)).toEqual(['bazi', 'thai', 'numerology', 'vedic'])
+    expect(ART_IDS.filter((id) => ARTS[id].lucky?.day)).toEqual(['bazi', 'thai', 'saju', 'numerology', 'vedic'])
     expect(ART_IDS.filter((id) => ARTS[id].match?.skip === 'needsTime')).toEqual(['ziwei'])
   })
 })

@@ -17,6 +17,7 @@ import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { Lines, Part, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { Ages } from './Ages.tsx'
+import { HappyAges } from './Customs.tsx'
 import { AnimalButtons, PlaceButton } from './Buttons.tsx'
 import { animalName, longDate, todayYmd, useBirthPerson } from './helpers.ts'
 import { BIRTH_WORDS } from './words.ts'
@@ -287,6 +288,7 @@ export default function ChongPage({ go }: TabProps) {
       <Fold title={w.whichTitle} eager>
         <Lines items={[...w.which]} />
       </Fold>
+      <HappyAges born={mine ? person : null} go={go} />
       <AskAi whole="page" title={w.title} people={mine ? undefined : []} />
       <Fold title={words.sources}>
         <Sources sources={CHONG_SOURCES} />

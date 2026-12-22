@@ -8,6 +8,7 @@ import { useWords } from '../../core/text/t.ts'
 import type { YMD } from '../../core/time/date.ts'
 import { BENJAPHET_AGES, YAKUDOSHI, runningAge, goingOn, thaiAgeNow, thaiAgeSpans, yakuNow, yakuYears, type Sex } from '../../sections/birth/ages.ts'
 import { AGE_SOURCES, JAPAN_AGE_DO, THAI_AGE_DO } from '../../sections/birth/agesText.ts'
+import { AgesElsewhere, HappyAges } from './Customs.tsx'
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { Lines, Part, Sources } from '../shelf/Shelf.tsx'
@@ -118,15 +119,6 @@ export function Ages({ go }: { go: (tab: string) => void }) {
   const cultures = lensCultures(lens)
   const thai = both || cultures.includes('thai')
   const japan = both || cultures.includes('japanese')
-  if (!thai && !japan)
-    return (
-      <section className="card">
-        <p>{w.notInChoice}</p>
-        <button type="button" className="btn secondary" onClick={() => setBoth(true)}>
-          {w.showBoth}
-        </button>
-      </section>
-    )
   return (
     <>
       {!person && (
@@ -139,6 +131,16 @@ export function Ages({ go }: { go: (tab: string) => void }) {
       )}
       {thai && <ThaiAges born={person} />}
       {japan && <JapanAges born={person} />}
+      <AgesElsewhere born={person} go={go} />
+      {!thai && !japan && (
+        <section className="card">
+          <p>{w.notInChoice}</p>
+          <button type="button" className="btn secondary" onClick={() => setBoth(true)}>
+            {w.showBoth}
+          </button>
+        </section>
+      )}
+      <HappyAges born={person} go={go} />
       <Fold title={words.sources}>
         <Sources sources={AGE_SOURCES} />
       </Fold>

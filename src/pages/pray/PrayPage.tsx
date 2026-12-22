@@ -1,10 +1,11 @@
 // Places to pray (ROADMAP step 13): which temple or shrine to visit to ask for
-// what, and how to pray there; Thailand first, then the rest of Asia.
+// what, and how to pray there; Thailand first, then the rest of Asia, then the world's in the fold.
+// Lucky spots (statues, stones, streets) stand under a heading of their own, in the list and in the fold (J102).
 // The search (search.ts) and the topic (what to ask for) are the main ways in, both in view over the
 // list (ROADMAP J47); the god, the tradition and the country are second filters, behind Adjust.
 // A card shows the first line of why people go; a place's page has the rest.
 // The data is in src/sections/pray/data.ts.
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import type { CultureFilter } from '../../shared/lens/lens.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
@@ -53,6 +54,7 @@ const WISH_ICON: Record<PrayWish, string> = {
   house: '🏠',
   visa: '✈️',
   charm: '✨',
+  anything: '🙏',
 }
 
 /** The twelve birth-year relic towers. */
@@ -68,6 +70,8 @@ function PlaceDetail({ p, all, onBack, onDeity, go }: { p: Place; /** Every plac
   const other = lang === 'th' ? p.names.en : p.names.th
   const thanks = thanksOf(p)
   const visit = visitKindOf(p)
+  // Nobody is worshipped at a lucky spot, so its page doesn't say "pray" (J102).
+  const spot = p.kind === 'folk-spot'
   const facts = ([['hours', p.hours], ['fee', p.fee], ['getThere', p.getThere]] as const).filter((x): x is readonly ['hours' | 'fee' | 'getThere', Both] => !!x[1])
   // The gods with other places to see as well.
   const shared = deitiesOf(p.id).filter((id) => all.some((x) => x.id !== p.id && deitiesOf(x.id).includes(id)))
@@ -99,7 +103,7 @@ function PlaceDetail({ p, all, onBack, onDeity, go }: { p: Place; /** Every plac
         )}
         <p className="small muted">{w.beliefNote}</p>
       </Part>
-      <Part title={w.whoIsThere}>
+      <Part title={spot ? w.story : w.whoIsThere}>
         <p>{t(p.deity)}</p>
         {shared.length > 0 && (
           <div className="shelf-offers">
@@ -123,7 +127,7 @@ function PlaceDetail({ p, all, onBack, onDeity, go }: { p: Place; /** Every plac
           </div>
         </Fold>
       )}
-      <Part title={w.howToPray}>
+      <Part title={spot ? w.whatToDo : w.howToPray}>
         <ol>
           {p.howToPray.map((s) => (
             <li key={s.en}>{t(s)}</li>
@@ -131,9 +135,11 @@ function PlaceDetail({ p, all, onBack, onDeity, go }: { p: Place; /** Every plac
         </ol>
       </Part>
       {go && <PlaceChants place={p} go={go} />}
-      <Part title={w.offerings}>
-        <Lines items={p.offerings.map(t)} />
-      </Part>
+      {p.offerings.length > 0 && (
+        <Part title={spot ? w.toBring : w.offerings}>
+          <Lines items={p.offerings.map(t)} />
+        </Part>
+      )}
       <Part title={w.etiquette}>
         <Lines items={p.etiquette.map(t)} />
       </Part>
@@ -160,7 +166,7 @@ function PlaceDetail({ p, all, onBack, onDeity, go }: { p: Place; /** Every plac
           </dl>
         )}
         {p.visitNote && <p>{t(p.visitNote)}</p>}
-        <p className="small">{w.notice}</p>
+        <p className="small">{spot ? w.spotNotice : w.notice}</p>
         <p>
           <a className="btn secondary pray-map" href={mapLink(p)} target="_blank" rel="noreferrer">
             {w.map}
@@ -267,6 +273,23 @@ export default function PrayPage({ go }: Partial<TabProps>) {
   const card = (p: Place) => (
     <ShelfCard key={p.id} title={t(p.names)} sub={[...(p.origins ? [p.origins.map((o) => names[o]).join(', ')] : []), w.kind[p.kind], `${t(p.region)}, ${w.countries[p.country]}`].join(' · ')} text={t(firstLine(p))} tags={p.askFor.map((x) => w.wish[x])} onOpen={() => show(p.id)} />
   )
+  // The temples and shrines, then the lucky spots under their own heading.
+  const grouped = (l: readonly Place[], cards: (c: ReactNode) => ReactNode) => {
+    const spots = l.filter((p) => p.kind === 'folk-spot')
+    const pray = l.filter((p) => p.kind !== 'folk-spot')
+    return (
+      <>
+        {(pray.length > 0 || !spots.length) && cards(pray.map(card))}
+        {spots.length > 0 && (
+          <section className="pray-spots">
+            <h3>{w.luckySpots}</h3>
+            <p className="small muted">{w.luckySpotsNote}</p>
+            <div className="shelf-cards">{spots.map(card)}</div>
+          </section>
+        )}
+      </>
+    )
+  }
   return (
     <div className="shelf-page pray-page">
       <ShelfIntro pose="wai" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
@@ -309,13 +332,14 @@ export default function PrayPage({ go }: Partial<TabProps>) {
       ) : (
         <>
           {/* A search that found something only in the rest of the world opens the fold and leaves out the empty list. */}
-          {(places.length > 0 || !rest.length || !query.trim()) && (
-            <ShelfList pose="wai" total={PLACES.length} shown={places.length} onReset={reset}>
-              {places.map(card)}
-            </ShelfList>
-          )}
+          {(places.length > 0 || !rest.length || !query.trim()) &&
+            grouped(places, (cards) => (
+              <ShelfList pose="wai" total={PLACES.length} shown={places.length} onReset={reset}>
+                {cards}
+              </ShelfList>
+            ))}
           <WorldFold entries={rest} peopleOf={traditionsOfPlace} folds={folds} startOpen={!!query.trim() && !places.length}>
-            {(l) => <div className="shelf-cards">{l.map(card)}</div>}
+            {(l) => grouped(l, (cards) => <div className="shelf-cards">{cards}</div>)}
           </WorldFold>
         </>
       )}

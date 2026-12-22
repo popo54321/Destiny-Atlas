@@ -18,11 +18,11 @@ import { Lines, OriginPicker, Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail,
 import { Directions, MovingDay } from './Directions.tsx'
 import { openGoodDay } from './links.ts'
 import { openNames } from '../names/handoff.ts'
-import { filterTips, shownTraditions, tipFor, tipTopics } from './filters.ts'
+import { filterTips, shownTraditions, startTraditions, thinFirst, tipFor, tipTopics } from './filters.ts'
 import { HOUSE_WORLD } from '../../sections/world.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
 import { restOf, useWorld } from '../../shared/lens/useWorld.ts'
-import { originsIn } from '../../systems/regions.ts'
+import { originsIn, type OriginId } from '../../systems/regions.ts'
 import { useFolds } from '../shelf/useFolds.ts'
 import { WorldFold } from '../shelf/WorldFold.tsx'
 import { HOUSE_WORDS } from './words.ts'
@@ -78,8 +78,8 @@ export default function HousePage({ go }: TabProps) {
   // With everything chosen, the rest of the world waits in the fold but for the peoples followed (J100).
   const mine = world.filter((x) => tipFor(x, isWide(lens) ? followed : shownOrigins(lens)))
   const traditions = originsIn([...shownTraditions(shownOrigins(lens)), ...mine.map((x) => x.tradition)])
-  const [tradition, setTradition] = useCultureFilter(traditions)
-  const all = [...TIPS, ...mine].filter((x) => traditions.includes(x.tradition))
+  const [tradition, setTradition] = useCultureFilter<OriginId>(startTraditions(traditions))
+  const all = thinFirst([...TIPS, ...mine].filter((x) => traditions.includes(x.tradition)), isWide(lens) ? [] : shownOrigins(lens))
   const [topic, setTopic] = useState<HouseTopic | null>(null)
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {
@@ -105,7 +105,7 @@ export default function HousePage({ go }: TabProps) {
       <ShelfIntro pose="house" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>
           {w.intro}
-          {(['indian', 'japanese'] as const).filter((x) => traditions.includes(x)).map((x) => ` ${w.introMore[x]}`)}
+          {(['indian', 'japanese', 'korean'] as const).filter((x) => traditions.includes(x)).map((x) => ` ${w.introMore[x]}`)}
         </p>
       </ShelfIntro>
       <div className="house-cards">

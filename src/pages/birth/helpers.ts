@@ -23,7 +23,7 @@ export function useBirthPerson() {
   // The Thai day starts at 06:00: a birth before that belongs to the day before, as on the Thai chart.
   const { time } = view.views.chart.input
   const thaiDay = time && time.hour * 60 + time.minute < THAI_DAY_START ? addDays(birth, -1) : birth
-  return { name: personLabel(view.person, index, lang), birth, thaiDay, sex: view.person.form.gender, views: view.views }
+  return { name: personLabel(view.person, index, lang), birth, time, thaiDay, sex: view.person.form.gender, views: view.views }
 }
 
 export { todayYmd } from '../../core/time/index.ts'

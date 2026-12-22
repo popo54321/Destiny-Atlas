@@ -145,7 +145,7 @@ export const ASIA_NEW_PLACES: Place[] = [
     country: 'korea',
     region: b('Gijang, Busan', 'กีจัง ปูซาน'),
     deity: b('Guanyin, whom Koreans call Gwaneum, in a temple built on the rocks by the sea', 'เจ้าแม่กวนอิม (กวานอึมในภาษาเกาหลี) ในวัดที่สร้างบนโขดหินริมทะเล'),
-    askFor: ['luck', 'study', 'children'],
+    askFor: ['luck', 'study', 'children', 'anything'],
     why: b('People say the temple grants one wish to anyone who prays with their whole heart. Along the path are smaller statues for passing exams and for having a son.', 'เล่ากันว่าถ้าตั้งใจอธิษฐาน จะสมหวังหนึ่งเรื่อง ตามทางเดินมีรูปเคารพองค์เล็กสำหรับขอให้สอบผ่านและขอลูกชาย'),
     howToPray: [b('Walk down the 108 steps, which stand for the 108 troubles of the mind.', 'เดินลงบันได 108 ขั้น ซึ่งแทนกิเลส 108 อย่าง'), b('Bow in the main hall, then climb to the big Guanyin facing the sea and ask for one thing.', 'ไหว้ในวิหารหลัก แล้วขึ้นไปหาเจ้าแม่กวนอิมองค์ใหญ่ที่หันหน้าออกทะเล ขอเรื่องเดียว')],
     offerings: [b('Coins or a small donation at the statues.', 'เหรียญหรือเงินทำบุญเล็กน้อยที่รูปเคารพแต่ละองค์')],

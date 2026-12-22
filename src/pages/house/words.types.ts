@@ -8,7 +8,7 @@ export interface HouseWords {
   title: string
   intro: string
   /** Added to the introduction for the traditions shown only when the choice of what to see includes them. */
-  introMore: { indian: string; japanese: string }
+  introMore: { indian: string; japanese: string; korean: string }
   notice: string
   cowAlt: string
   tradition: string

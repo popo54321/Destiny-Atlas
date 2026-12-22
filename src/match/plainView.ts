@@ -28,7 +28,7 @@ const BRANCH_FRAG: Record<BranchKind, string> = {
   harm: 'small hurts and misunderstandings can build up',
   punish: 'the same friction keeps coming back unless you talk it through',
   destroy: 'plans can come undone unless you agree the details',
-  wonjin: 'you can irritate each other for no clear reason',
+  wonjin: 'you may get on each other’s nerves over small things, so give each other space',
   none: 'you neither help nor get in each other’s way, so habits are yours to make',
 }
 const ELEMENT_SIGN: Record<string, string> = { Fire: 'Fire', Earth: 'Earth', Air: 'Air', Water: 'Water' }

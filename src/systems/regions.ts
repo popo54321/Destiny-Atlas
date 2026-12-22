@@ -58,6 +58,8 @@ export type OriginId =
   | 'filipino'
   | 'sri-lankan'
   | 'nepali'
+  | 'bhutanese'
+  | 'newar'
   | 'kazakh'
   | 'kyrgyz'
   | 'uzbek'
@@ -74,6 +76,7 @@ export type OriginId =
   | 'iraqi'
   | 'ancient-mesopotamian'
   | 'ancient-egyptian'
+  | 'egyptian'
   | 'amazigh'
   | 'tuareg'
   | 'mauritanian'
@@ -88,6 +91,7 @@ export type OriginId =
   | 'ga'
   | 'igbo'
   | 'fon'
+  | 'hueda'
   | 'aawambo'
   | 'merina'
   | 'lamba'
@@ -104,7 +108,9 @@ export type OriginId =
   | 'icelandic'
   | 'norwegian'
   | 'swedish'
+  | 'danish'
   | 'german'
+  | 'belgian'
   | 'dutch'
   | 'french'
   | 'spanish'
@@ -114,6 +120,7 @@ export type OriginId =
   | 'sardinian'
   | 'maltese'
   | 'polish'
+  | 'hungarian'
   | 'slavic'
   | 'ukrainian'
   | 'russian'
@@ -124,6 +131,8 @@ export type OriginId =
   | 'american'
   | 'canadian'
   | 'african-american'
+  | 'gullah'
+  | 'pennsylvania-dutch'
   | 'mexican'
   | 'nahua'
   | 'haitian'
@@ -141,6 +150,7 @@ export type OriginId =
   | 'maori'
   | 'tahitian'
   | 'kanak'
+  | 'australian'
 
 export interface Origin {
   region: RegionId
@@ -185,6 +195,8 @@ export const ORIGINS: Record<OriginId, Origin> = {
   filipino: { region: 'southseasia', name: { en: 'Filipino', th: 'ฟิลิปปินส์' }, withCultures: [] },
   'sri-lankan': { region: 'southseasia', name: { en: 'Sri Lankan', th: 'ศรีลังกา' }, withCultures: [] },
   nepali: { region: 'southseasia', name: { en: 'Nepali', th: 'เนปาล' }, withCultures: [] },
+  bhutanese: { region: 'southseasia', name: { en: 'Bhutanese', th: 'ภูฏาน' }, withCultures: [] },
+  newar: { region: 'southseasia', name: { en: 'Newar', th: 'เนวาร์ (เนปาล)' }, withCultures: [] },
   kazakh: { region: 'highasia', name: { en: 'Kazakh', th: 'คาซัค' }, withCultures: [] },
   kyrgyz: { region: 'highasia', name: { en: 'Kyrgyz', th: 'คีร์กีซ' }, withCultures: [] },
   uzbek: { region: 'highasia', name: { en: 'Uzbek', th: 'อุซเบก' }, withCultures: [] },
@@ -201,6 +213,7 @@ export const ORIGINS: Record<OriginId, Origin> = {
   iraqi: { region: 'mideastafrica', name: { en: 'Iraqi', th: 'อิรัก' }, withCultures: [] },
   'ancient-mesopotamian': { region: 'mideastafrica', name: { en: 'Ancient Mesopotamian', th: 'เมโสโปเตเมียโบราณ' }, withCultures: [] },
   'ancient-egyptian': { region: 'mideastafrica', name: { en: 'Ancient Egyptian', th: 'อียิปต์โบราณ' }, withCultures: [] },
+  egyptian: { region: 'mideastafrica', name: { en: 'Egyptian', th: 'อียิปต์' }, withCultures: [] },
   amazigh: { region: 'mideastafrica', name: { en: 'Amazigh', th: 'อามาซิก' }, withCultures: [] },
   tuareg: { region: 'mideastafrica', name: { en: 'Tuareg', th: 'ทัวเร็ก' }, withCultures: [] },
   mauritanian: { region: 'mideastafrica', name: { en: 'Mauritanian', th: 'มอริเตเนีย' }, withCultures: [] },
@@ -215,8 +228,9 @@ export const ORIGINS: Record<OriginId, Origin> = {
   ga: { region: 'mideastafrica', name: { en: 'Ga', th: 'กา (กานา)' }, withCultures: [] },
   igbo: { region: 'mideastafrica', name: { en: 'Igbo', th: 'อิกโบ' }, withCultures: [] },
   fon: { region: 'mideastafrica', name: { en: 'Fon', th: 'ฟอน (เบนิน)' }, withCultures: [] },
+  hueda: { region: 'mideastafrica', name: { en: 'Hueda', th: 'ฮูเอดา (เบนิน)' }, withCultures: [] },
   aawambo: { region: 'mideastafrica', name: { en: 'Aawambo', th: 'โอวัมโบ' }, withCultures: [] },
-  merina: { region: 'mideastafrica', name: { en: 'Merina', th: 'เมรีนา (มาดากัสการ์)' }, withCultures: [] },
+  merina: { region: 'mideastafrica', name: { en: 'Merina', th: 'เมรินา (มาดากัสการ์)' }, withCultures: [] },
   lamba: { region: 'mideastafrica', name: { en: 'Lamba', th: 'ลัมบา (แซมเบีย)' }, withCultures: [] },
   ila: { region: 'mideastafrica', name: { en: 'Ila', th: 'อีลา (แซมเบีย)' }, withCultures: [] },
   ekoi: { region: 'mideastafrica', name: { en: 'Ekoi', th: 'เอโคย (ไนจีเรีย)' }, withCultures: [] },
@@ -231,7 +245,9 @@ export const ORIGINS: Record<OriginId, Origin> = {
   icelandic: { region: 'west', name: { en: 'Icelandic', th: 'ไอซ์แลนด์' }, withCultures: ['western'] },
   norwegian: { region: 'west', name: { en: 'Norwegian', th: 'นอร์เวย์' }, withCultures: ['western'] },
   swedish: { region: 'west', name: { en: 'Swedish', th: 'สวีเดน' }, withCultures: ['western'] },
+  danish: { region: 'west', name: { en: 'Danish', th: 'เดนมาร์ก' }, withCultures: ['western'] },
   german: { region: 'west', name: { en: 'German', th: 'เยอรมนี' }, withCultures: ['western'] },
+  belgian: { region: 'west', name: { en: 'Belgian', th: 'เบลเยียม' }, withCultures: ['western'] },
   dutch: { region: 'west', name: { en: 'Dutch', th: 'เนเธอร์แลนด์' }, withCultures: ['western'] },
   french: { region: 'west', name: { en: 'French', th: 'ฝรั่งเศส' }, withCultures: ['western'] },
   spanish: { region: 'west', name: { en: 'Spanish', th: 'สเปน' }, withCultures: ['western'] },
@@ -241,6 +257,7 @@ export const ORIGINS: Record<OriginId, Origin> = {
   sardinian: { region: 'west', name: { en: 'Sardinian', th: 'ซาร์ดิเนีย' }, withCultures: ['western'] },
   maltese: { region: 'west', name: { en: 'Maltese', th: 'มอลตา' }, withCultures: ['western'] },
   polish: { region: 'west', name: { en: 'Polish', th: 'โปแลนด์' }, withCultures: ['western'] },
+  hungarian: { region: 'west', name: { en: 'Hungarian', th: 'ฮังการี' }, withCultures: ['western'] },
   slavic: { region: 'west', name: { en: 'Slavic', th: 'สลาฟ' }, withCultures: ['western'] },
   ukrainian: { region: 'west', name: { en: 'Ukrainian', th: 'ยูเครน' }, withCultures: ['western'] },
   russian: { region: 'west', name: { en: 'Russian', th: 'รัสเซีย' }, withCultures: ['western'] },
@@ -251,6 +268,8 @@ export const ORIGINS: Record<OriginId, Origin> = {
   american: { region: 'americaspacific', name: { en: 'American', th: 'สหรัฐอเมริกา' }, withCultures: ['western'] },
   canadian: { region: 'americaspacific', name: { en: 'Canadian', th: 'แคนาดา' }, withCultures: ['western'] },
   'african-american': { region: 'americaspacific', name: { en: 'African American', th: 'แอฟริกันอเมริกัน' }, withCultures: [] },
+  gullah: { region: 'americaspacific', name: { en: 'Gullah Geechee', th: 'กัลลากีชี (สหรัฐอเมริกา)' }, withCultures: [] },
+  'pennsylvania-dutch': { region: 'americaspacific', name: { en: 'Pennsylvania Dutch', th: 'เพนซิลเวเนียดัตช์' }, withCultures: ['western'] },
   mexican: { region: 'americaspacific', name: { en: 'Mexican', th: 'เม็กซิโก' }, withCultures: [] },
   nahua: { region: 'americaspacific', name: { en: 'Nahua', th: 'นาวา (เม็กซิโก)' }, withCultures: [] },
   haitian: { region: 'americaspacific', name: { en: 'Haitian', th: 'เฮติ' }, withCultures: [] },
@@ -268,6 +287,7 @@ export const ORIGINS: Record<OriginId, Origin> = {
   maori: { region: 'americaspacific', name: { en: 'Māori', th: 'เมารี' }, withCultures: [] },
   tahitian: { region: 'americaspacific', name: { en: 'Tahitian', th: 'ตาฮีตี' }, withCultures: [] },
   kanak: { region: 'americaspacific', name: { en: 'Kanak', th: 'คานัก' }, withCultures: [] },
+  australian: { region: 'americaspacific', name: { en: 'Australian', th: 'ออสเตรเลีย' }, withCultures: ['western'] },
 }
 
 /** The six the app began with. An entry of any other people comes from "the rest of the world" in the look-things-up topics. */

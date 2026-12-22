@@ -30,6 +30,8 @@ export interface Stone extends Entry, Partial<Owned> {
   cleanse?: Both[]
   /** Anything to watch out for: fakes, dyes, fragile stones. */
   caution?: Both
+  /** More words people type for it. The app's own stones have theirs in searchWords.ts. */
+  search?: readonly string[]
 }
 
 /** A way to make a lucky bracelet or charm, from stones in the list. */

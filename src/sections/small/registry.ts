@@ -11,6 +11,7 @@ import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { YMD } from '../../core/time/date.ts'
 import { SMALL_WORDS } from '../../pages/small/words.ts'
 import { ORIGINS, type OriginId } from '../../systems/regions.ts'
+import { CAREFUL_YEARS_WORDS } from './carefulYearsWords.ts'
 import type { Both } from '../content.types.ts'
 
 /** What a person comes to ask, in the order of the page's headings. */
@@ -143,6 +144,15 @@ export const SMALL_ARTS: readonly SmallArt[] = [
     answers: 'year',
     needs: [],
     load: () => import('../../pages/small/MayaYear.tsx').then((m) => m.MayaYear),
+  },
+  {
+    id: 'careful-years',
+    origin: 'korean',
+    name: { en: CAREFUL_YEARS_WORDS.en.title, th: CAREFUL_YEARS_WORDS.th.title },
+    note: { en: CAREFUL_YEARS_WORDS.en.note, th: CAREFUL_YEARS_WORDS.th.note },
+    answers: 'year',
+    needs: ['date'],
+    load: () => import('../../pages/small/CarefulYears.tsx').then((m) => m.default),
   },
 ]
 

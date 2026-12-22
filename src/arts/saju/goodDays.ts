@@ -1,8 +1,10 @@
 // Korean 택일: 손 없는 날 for moving, the 12직 (建除十二神) good-for and avoid lists, the day's clash
-// (충) with the person's day and year branches, 윤달 (leap month) customs, 삼재 years and holidays.
+// (충) with the person's day and year branches, 윤달 (leap month) customs, 삼재 years, holidays and
+// the person's lucky and quiet days by age (생기복덕, ageDays.ts).
 import { CLASH_USE, CLASH_YEAR_GOOD_USE, CLASH_YOU_USE, LUCKY_WEAK_USE, UNLUCKY_EASED_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
 import { SIX_CLASH, pairKey, BRANCHES, STEMS, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { koreanMonth, type KoreanDay } from './almanac.ts'
+import { AGE_DAY_POINTS, ageDay } from './ageDays.ts'
 import { samjaeOf } from './sinsal.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import { zoneOffsetMinutes } from '../../chart/engine/time.ts'
@@ -43,6 +45,9 @@ const SON_DIR = ['none', 'east', 'east', 'south', 'south', 'west', 'west', 'nort
 const OFFICE_CLOSED = new Set(['contract', 'property', 'business', 'job', 'lawsuit', 'interview', 'medical'])
 /** Purposes based on a lawsuit that need no open office: contests are often held on holidays. */
 const NO_OFFICE = new Set(['ranked', 'competition'])
+
+/** Grade cuts: Excellent, Good, Fair. */
+const CUTS: [number, number, number] = [5, 3, -1.5]
 
 const clash = (a: Branch, b: Branch) => SIX_CLASH.has(pairKey(a, b))
 
@@ -101,8 +106,14 @@ export function koreanDay(ctx: DayCtx): ArtDay {
     else if (h.traditional && (pid === 'wedding' || pid === 'move') && (h.ko === '설날' || h.ko === '추석')) t.bad(1, w.holidayFamily(h))
     else if (h.traditional && pid === 'prayer') t.good(1, w.holidayRite(h))
   }
+  // 생기복덕, the day by the person's age. It comes last: alone it moves a day one step at most, and it
+  // never makes a day one to avoid. A funeral takes the day it needs.
+  const kind = p && pid !== 'funeral' ? ageDay(p.birth, p.chart.input.gender, d.lunar.year, d.ilJin.branch) : null
+  const points = kind ? AGE_DAY_POINTS[kind] : 0
+  if (points > 0) t.good(points, w.ageDay(kind!))
+  else if (points < 0) t.bad(Math.max(0, Math.min(-points, t.score - (t.score >= CUTS[0] ? CUTS[1] : CUTS[2]))), w.ageDay(kind!))
   const shift = lmtShift(ctx.date, ctx.place)
-  return t.done('saju', [5, 3, -1.5], {
+  return t.done('saju', CUTS, {
     slots: koreanSlots(ctx, d.ilJin.stem, d.ilJin.branch, shift, words),
     slotsNote: w.slotsNote(shift, !!p),
   })

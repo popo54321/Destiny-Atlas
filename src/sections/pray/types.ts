@@ -1,23 +1,26 @@
 // The shape of the Places to pray section's data (data.ts). Types only.
 import type { Both, Entry } from '../content.types.ts'
 import type { OriginId } from '../../systems/regions.ts'
+import type { Country } from './countries.ts'
 
-/** The countries, Thailand first, then South-East Asia, then East Asia, then South Asia. */
-export const COUNTRIES = ['thailand', 'myanmar', 'laos', 'cambodia', 'vietnam', 'malaysia', 'singapore', 'indonesia', 'philippines', 'china', 'hong-kong', 'macau', 'taiwan', 'japan', 'korea', 'india', 'nepal', 'sri-lanka', 'bhutan'] as const
-export type Country = (typeof COUNTRIES)[number]
+export type { Country }
 
 /**
  * What people go to ask for: the main way to browse the page. In the order of
  * the topic buttons. `luck` covers lottery and gambling luck, `protection`
  * warding off bad luck (แก้ชง, สะเดาะเคราะห์), `court` court cases, rivals and disputes,
  * `house` buying or selling a house or land, `visa` visas and moving abroad to
- * study or work, `charm` being liked and helped by others (เสน่ห์, เมตตามหานิยม).
+ * study or work, `charm` being liked and helped by others (เสน่ห์, เมตตามหานิยม),
+ * `anything` a place known for granting whatever is asked, or one free wish (its source must say so).
  */
-export const PRAY_WISHES = ['love', 'work', 'money', 'luck', 'study', 'health', 'children', 'safety', 'protection', 'court', 'house', 'visa', 'charm'] as const
+export const PRAY_WISHES = ['love', 'work', 'money', 'luck', 'study', 'health', 'children', 'safety', 'protection', 'court', 'house', 'visa', 'charm', 'anything'] as const
 export type PrayWish = (typeof PRAY_WISHES)[number]
 
-/** What kind of place it is. */
-export type PlaceKind = 'buddhist-temple' | 'hindu-shrine' | 'chinese-shrine' | 'shinto-shrine' | 'spirit-shrine' | 'city-pillar' | 'royal-shrine' | 'sikh-temple'
+/**
+ * What kind of place it is. `candomble-house` is a house of one of the gods of Candomblé. `sacred-nature` is a holy rock, mountain or tree. `folk-spot` is a statue, stone or
+ * street with a lucky custom (จุดเสริมดวง): nobody is worshipped there, so the page puts it under a heading of its own.
+ */
+export type PlaceKind = 'buddhist-temple' | 'hindu-shrine' | 'chinese-shrine' | 'shinto-shrine' | 'spirit-shrine' | 'city-pillar' | 'royal-shrine' | 'sikh-temple' | 'candomble-house' | 'sacred-nature' | 'folk-spot'
 
 /** One temple or shrine. */
 export interface Place extends Entry {
@@ -42,7 +45,7 @@ export interface Place extends Entry {
    * checked position: closer than a search for the name.
    */
   address?: string
-  /** Who is worshipped there, in plain words. */
+  /** Who is worshipped there, in plain words. At a folk spot: the story behind it. */
   deity: Both
   /** What people ask for there, the main reason first. Empty for a place of pilgrimage, where people go to pay respects (the Buddha's birthplace). */
   askFor: PrayWish[]
@@ -50,7 +53,7 @@ export interface Place extends Entry {
   why: Both
   /** How to pray there, one step each. */
   howToPray: Both[]
-  /** What people bring, and what they give back when a wish comes true. */
+  /** What people bring, and what they give back when a wish comes true. Empty at a folk spot where nothing is needed. */
   offerings: Both[]
   /** What to wear and how to behave there. */
   etiquette: Both[]

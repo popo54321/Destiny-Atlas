@@ -7,7 +7,8 @@
 // kind of thing named ("Ganesha" and "Pune"). A place called by its name always comes first.
 import { search, searchIndex, type SearchIndex, type SearchOptions } from '../../core/text/search.ts'
 import { DEITIES, DEITY_IDS, deitiesOf } from '../../sections/pray/deities.ts'
-import { COUNTRIES, PRAY_WISHES, type Country, type Place, type PlaceKind, type PrayWish } from '../../sections/pray/types.ts'
+import { COUNTRIES, COUNTRY_TABLE } from '../../sections/pray/countries.ts'
+import { PRAY_WISHES, type Place, type PlaceKind, type PrayWish } from '../../sections/pray/types.ts'
 
 /** How people say what they want to ask for. */
 const WISH_WORDS: Record<PrayWish, string> = {
@@ -24,35 +25,16 @@ const WISH_WORDS: Record<PrayWish, string> = {
   house: 'house, land, property, condo, real estate, sell house, buy house, บ้าน, ที่ดิน, ขายบ้าน, ขายที่ดิน, ซื้อบ้าน, คอนโด, บ้านใหม่',
   visa: 'visa, abroad, overseas, immigration, work abroad, study abroad, วีซ่า, ต่างประเทศ, เมืองนอก, ไปเมืองนอก, เรียนต่อต่างประเทศ, ทำงานต่างประเทศ',
   charm: 'charm, charisma, popular, liked, attractive, เสน่ห์, เมตตา, เมตตามหานิยม, คนเอ็นดู, มหาเสน่ห์, ผู้ใหญ่เมตตา',
+  anything: 'anything, any wish, everything, ขอได้ทุกเรื่อง, ทุกเรื่อง, ทุกอย่าง, อะไรก็ได้, ขออะไรก็ได้',
 }
 
-const COUNTRY_WORDS: Record<Country, string> = {
-  thailand: 'thailand, thai, ไทย, ประเทศไทย, เมืองไทย',
-  myanmar: 'myanmar, burma, burmese, เมียนมา, พม่า, ประเทศพม่า',
-  laos: 'laos, lao, ลาว, ประเทศลาว',
-  cambodia: 'cambodia, khmer, กัมพูชา, เขมร',
-  vietnam: 'vietnam, vietnamese, เวียดนาม',
-  malaysia: 'malaysia, มาเลเซีย, มาเล',
-  singapore: 'singapore, สิงคโปร์',
-  indonesia: 'indonesia, bali, อินโดนีเซีย, บาหลี',
-  philippines: 'philippines, manila, ฟิลิปปินส์, มะนิลา',
-  china: 'china, จีน, เมืองจีน, ประเทศจีน',
-  'hong-kong': 'hong kong, hongkong, ฮ่องกง',
-  macau: 'macau, macao, มาเก๊า',
-  taiwan: 'taiwan, ไต้หวัน',
-  japan: 'japan, japanese, ญี่ปุ่น',
-  korea: 'korea, korean, เกาหลี, เกาหลีใต้',
-  india: 'india, indian, อินเดีย, ประเทศอินเดีย',
-  nepal: 'nepal, เนปาล',
-  'sri-lanka': 'sri lanka, ceylon, ศรีลังกา',
-  bhutan: 'bhutan, ภูฏาน',
-}
 
 const KIND_WORDS: Partial<Record<PlaceKind, string>> = {
   'hindu-shrine': 'hindu, ฮินดู, เทพฮินดู, เทพอินเดีย, เทวาลัย',
   'chinese-shrine': 'chinese, taoist, ศาลเจ้าจีน, วัดจีน, เทพเจ้าจีน, เทพจีน',
   'shinto-shrine': 'shinto, jinja, ชินโต, ศาลเจ้าญี่ปุ่น, ศาลเจ้าชินโต',
   'sikh-temple': 'sikh, gurdwara, ซิกข์, คุรุทวารา',
+  'folk-spot': 'statue, statues, lucky statue, จุดเสริมดวง, รูปปั้นนำโชค, รูปปั้น',
 }
 
 /** What people call a place besides its names. */
@@ -146,7 +128,7 @@ export interface PlaceIndex {
 export function placeIndex(places: readonly Place[], options: SearchOptions = {}): PlaceIndex {
   const of = new Map(places.map((p) => [p.id, new Set([`place:${p.id}`, `country:${p.country}`, `kind:${p.kind}`, ...p.askFor.map((w) => `wish:${w}`), ...deitiesOf(p.id).map((d) => `deity:${d}`)])]))
   const lower = (words: readonly string[]) => words.map((x) => x.toLowerCase())
-  const countryWords = new Set(Object.values(COUNTRY_WORDS).flatMap((x) => lower(list(x))))
+  const countryWords = new Set(COUNTRIES.flatMap((c) => lower(list(COUNTRY_TABLE[c].words))))
   const areaWords = new Set<string>()
   for (const p of places)
     for (const a of areas(p)) {
@@ -161,7 +143,7 @@ export function placeIndex(places: readonly Place[], options: SearchOptions = {}
     ...places.map((p) => ({ id: `place:${p.id}`, words: namesOf(p).filter((x) => !taken.has(x.toLowerCase())) })),
     ...DEITY_IDS.map((id) => ({ id: `deity:${id}`, words: DEITIES[id].words.map(tidy) })),
     ...PRAY_WISHES.map((id) => ({ id: `wish:${id}`, words: list(WISH_WORDS[id]) })),
-    ...COUNTRIES.map((id) => ({ id: `country:${id}`, words: list(COUNTRY_WORDS[id]) })),
+    ...COUNTRIES.map((id) => ({ id: `country:${id}`, words: list(COUNTRY_TABLE[id].words) })),
     ...(Object.keys(KIND_WORDS) as PlaceKind[]).map((id) => ({ id: `kind:${id}`, words: list(KIND_WORDS[id]!) })),
     ...[...areaWords].map((a) => ({ id: `area:${a.toLowerCase()}`, words: [a] })),
   ]
