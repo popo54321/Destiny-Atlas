@@ -28,7 +28,7 @@ const EN: NumerologyViewWords = {
   fromSinsaeComS: 'From sinsae.com, s-momclub.com and programcalculator.com, which agree on every sign they list. ไม้ตรี is missing from some tables; 7 is the value common tables give it.',
   checkANumber: 'Check a number',
   thisIsThaiPopular: 'This is Thai popular practice, for fun and reflection.',
-  moreOnNamesPage: 'Compare several numbers or check a Thai name on Lucky names and numbers.',
+  moreOnNamesPage: 'Compare several numbers on the Lucky numbers page.',
   yourNameInNumbers: 'Your name in numbers',
   vowels: 'vowels',
   consonants: 'consonants',

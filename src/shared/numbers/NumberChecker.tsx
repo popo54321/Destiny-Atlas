@@ -1,5 +1,5 @@
 // The one checker for phone numbers, car plates, house numbers and bank accounts (ROADMAP J27).
-// The Lucky names and numbers page and the numerology reading's "Check a number" both show this,
+// The Lucky numbers page and the numerology reading's "Check a number" both show this,
 // so the same number always reads the same. The working is in src/sections/names/check.ts.
 import type { ReactNode } from 'react'
 import { useWords } from '../../core/text/t.ts'

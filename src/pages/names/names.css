@@ -1,26 +1,9 @@
-/* Lucky names and numbers (ROADMAP J6). Builds on shelf.css; the fields, grades and results are in shared/numbers/numbers.css. */
-.names-letters { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; }
-.shelf-part .names-letters li + li { margin-top: 0; }
-.names-letter { display: grid; justify-items: center; gap: 0.1rem; min-width: 4.5rem; max-width: 8rem; padding: 0.4rem 0.5rem; border-radius: 12px; border: 2px solid var(--moo-pink); background: var(--card); text-align: center; }
-.names-letter b { font-size: 1.5rem; line-height: 1.2; }
-.names-letter.best { border-color: #8cc79a; background: #f1faf2; }
-.names-letter.bad { border-color: #e0a59b; background: #fdf3f1; }
+/* Lucky numbers (ROADMAP J6). Builds on shelf.css; the fields, grades and results are in shared/numbers/numbers.css. */
 
-.names-table { width: 100%; border-collapse: collapse; }
-.names-table th, .names-table td { padding: 0.45rem 0.4rem; border-top: 1px solid var(--moo-pink); text-align: left; vertical-align: top; }
-.names-table th { font-weight: 600; width: 55%; }
-.names-table td { font-size: 1.1rem; overflow-wrap: anywhere; }
-.names-table tr.best th { color: #1f5a33; }
-.names-table tr.bad th, .names-table tr.bad td { color: #8a2a1b; background: #fdf3f1; }
-.names-means { display: block; font-weight: 400; }
+.names-compare-box summary { min-height: 2.75rem; padding: 0.6rem 0; box-sizing: border-box; cursor: pointer; font-weight: 600; }
+.names-compare-box { padding-block: 0.3rem; }
+.names-compare { padding-bottom: 0.7rem; }
 
-.names-how summary, .names-compare-box summary { min-height: 2.75rem; padding: 0.6rem 0; box-sizing: border-box; cursor: pointer; font-weight: 600; }
-.names-how, .names-compare-box { padding-block: 0.3rem; }
-.names-how p:last-child, .names-compare { padding-bottom: 0.7rem; }
-.names-how p { margin: 0.5rem 0 0; }
-
-.names-totals { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
-.names-save { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
 .names-page .btn { min-height: 2.75rem; }
 
 /* Several side by side. */
@@ -34,17 +17,4 @@
 .names-ranked .names-v { align-self: start; }
 .names-ranked .small { grid-column: 1 / -1; }
 
-/* The name finder. */
-.names-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.7rem; }
-.names-how .names-choices { padding-bottom: 0.7rem; }
 .names-field select { min-height: 2.75rem; }
-.names-count { font-weight: 600; }
-.names-finds { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.7rem; }
-.names-found { display: flex; flex-direction: column; gap: 0.25rem; margin: 0; padding: 0.8rem; min-width: 0; border: 2px solid var(--moo-pink-mid); border-radius: 14px; background: var(--card); overflow-wrap: anywhere; }
-.names-found h3, .names-found p { margin: 0; }
-.names-found h3 { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.3rem; font-size: 1.35rem; }
-.names-found-means { font-weight: 600; }
-.names-why { margin: 0.2rem 0 0; padding-left: 1.1rem; }
-.names-why li + li { margin-top: 0.1rem; }
-.names-why .fits { color: #1f5a33; font-weight: 600; }
-.names-found-do { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; padding-top: 0.5rem; }

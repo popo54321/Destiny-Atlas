@@ -1,12 +1,10 @@
 // @vitest-environment happy-dom
-// Lucky names and numbers on the page (ROADMAP J27): the parts, saving a name to the person, the
-// list to compare, the link from Lucky home, and the one checker shared with the numerology reading.
+// Lucky numbers on the page (ROADMAP J27): the parts, the list to compare, the link from Lucky home, and the one checker shared with the numerology reading.
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import NumberCheck from '../../arts/numerology/NumberCheck.tsx'
 import { KEYS, readJson } from '../../core/store/index.ts'
-import { setNameEntry } from '../../arts/personData.ts'
 import NamesPage from './NamesPage.tsx'
 import { openNames } from './handoff.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
@@ -43,16 +41,7 @@ afterEach(async () => {
   host.remove()
 })
 
-describe('Lucky names and numbers', () => {
-  it('saves a typed name to the person, where numerology keeps names', async () => {
-    await show(page)
-    await type('.names-field input', 'นายพิพัฒน์ ใจดี')
-    expect(host.textContent).toContain('The title นาย is left out')
-    await click(button('Save this name'))
-    expect(readJson<Record<string, { thai?: string }>>(KEYS.numerologyNames, {})[id].thai).toBe('นายพิพัฒน์ ใจดี')
-    expect(host.textContent).toContain('Saved for Tester')
-  })
-
+describe('Lucky numbers', () => {
   it('keeps the list to compare and opens a line of it in the checker', async () => {
     await show(page)
     await click(button('Phone number'))
@@ -95,44 +84,9 @@ describe('Lucky names and numbers', () => {
     expect(el('.names-result').textContent).toBe(onPage)
   })
 
-  const pickOption = (nth: number, value: string) =>
-    act(async () => {
-      const s = host.querySelectorAll<HTMLSelectElement>('.names-choices select')[nth]
-      s.value = value
-      s.dispatchEvent(new Event('change', { bubbles: true }))
-    })
-
-  it('finds names for a wish, saves one with the surname, and opens it in the check and back', async () => {
+  it('no longer checks or finds names (Po, 22 December 2026)', async () => {
     await show(page)
-    await click(button('Find names that suit this birth day'))
-    expect(el('.shelf-switch [aria-pressed=true]').textContent).toBe('Find a name')
-    // Born on Friday: luck and money is จ to ญ.
-    await pickOption(0, 'money')
-    await type('.names-field input', 'ใจดี')
-    const first = el('.names-found')
-    expect(first.querySelector('.fits')!.textContent).toMatch(/^First letter [จฉชซฌญ]: Luck and money$/)
-    expect(first.textContent).toContain('With the surname:')
-    const name = `${first.querySelector('h3 [lang=th]')!.textContent} ใจดี`
-    await click(first.querySelector<HTMLElement>('.names-found-do button')!)
-    expect(readJson<Record<string, unknown>>(KEYS.numberLists, {})[id]).toEqual({ name })
-    expect(el('.names-found-do button').getAttribute('aria-pressed')).toBe('true')
-    expect(el('.names-ranked b').textContent).toBe(`1. ${name}`)
-    await click(host.querySelectorAll<HTMLElement>('.names-found-do button')[1])
-    expect((el('.names-field input') as HTMLInputElement).value).toBe(name)
-    // The choices are still there on the way back, and the name can be taken out of the list.
-    await click(button('Find a name'))
-    expect((el('.names-field input') as HTMLInputElement).value).toBe('ใจดี')
-    await click(el('.names-found-do button'))
-    expect(readJson<Record<string, unknown>>(KEYS.numberLists, {})[id]).toBeUndefined()
-  })
-
-  it('starts with the person’s own surname and leaves it off nicknames', async () => {
-    setNameEntry(id, { thai: 'นายพิพัฒน์ ใจดี' })
-    await show(page)
-    await click(button('Find a name'))
-    expect((el('.names-field input') as HTMLInputElement).value).toBe('ใจดี')
-    await pickOption(3, 'nick')
-    expect(host.querySelector('.names-page > .names-field input')).toBeNull()
-    expect(host.textContent).not.toContain('With the surname:')
+    expect([...host.querySelectorAll('.shelf-switch button')].map((b) => b.textContent)).toEqual(['Phone number', 'Car plate', 'House number', 'Bank account'])
+    expect(host.textContent).not.toMatch(/\bnames?\b/i)
   })
 })

@@ -12,6 +12,17 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Lucky numbers on their own',
+      notes: ['Checking and finding lucky names has been taken out. The page is now Lucky numbers, for phone numbers, car plates, house numbers and bank accounts. A Thai name you saved is still in the numerology reading.'],
+    },
+    th: {
+      title: 'เหลือแค่เบอร์มงคล',
+      notes: ['เอาส่วนเช็กชื่อและหาชื่อมงคลออกแล้ว หน้านี้เหลือเบอร์โทร ทะเบียนรถ บ้านเลขที่ และเลขบัญชี ส่วนชื่อไทยที่เคยบันทึกไว้ยังอยู่ในหน้าดูดวงเลขศาสตร์'],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Reminders, pictures to share and a lucky wallpaper',
       notes: [
         'New: Reminders for Buddhist holy days, festivals, a vow, a good day coming up or the day’s colour, at the time you pick. All of them are off until you turn them on. The Android app reminds you by itself once you install its newest version; anywhere else, save a calendar file with alerts.',

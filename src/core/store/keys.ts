@@ -45,7 +45,7 @@ export const KEYS = {
   // Pages
   /** Which reminders are on, at what time, and for what kind of good day (src/reminders/settings.ts). Nothing is on until someone turns it on. Added 22 December 2026 (J40). */
   reminders: 'bazi.reminders.v1',
-  /** The phone numbers, plates, names and house numbers a person is comparing on Lucky names and numbers, per person. Bank accounts are never kept. Added 22 December 2026 (J27). */
+  /** The phone numbers, plates and house numbers a person is comparing on Lucky numbers, per person. Bank accounts are never kept. Added 22 December 2026 (J27). */
   numberLists: 'bazi.numberLists.v1',
   goodDaysArt: 'bazi.goodDaysArt',
   today: 'bazi.today.v1',
