@@ -136,3 +136,8 @@
   .side-bar, .skip-link { display: none !important; }
   .app.layout-computer { display: block; max-width: none; padding: 0; }
 }
+
+/* A column that stays in view while the page scrolls is a layer of its own, so a panel opened inside
+   it could end up under the next column (a user's report, 22 December 2026: Today's answer covered
+   "Who is this for?"). While a panel is open in one, that column goes on top of everything else. */
+.side-bar:has([role='dialog'][aria-label]), .today-answer-col:has(.sheet), .mg-side:has(.sheet) { z-index: 65; }

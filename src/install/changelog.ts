@@ -11,6 +11,11 @@ export interface ChangeEntry {
 export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
+    en: { title: 'The list of people opens on top again', notes: ['On a computer, parts of some pages, such as Today and Export, covered the list of people and the “What to see” choices when you opened them from the menu. Both now open on top of the page.'] },
+    th: { title: 'รายชื่อคนไม่โดนบังแล้ว', notes: ['ในคอมพิวเตอร์ พอกดเลือกคนหรือเลือกว่าจะดูดวงแบบไหนจากเมนู บางส่วนของหน้าวันนี้และหน้าอื่นเคยขึ้นมาบังอยู่ ตอนนี้เปิดแล้วอยู่ด้านบนสุดเสมอ'] },
+  },
+  {
+    date: '2026-12-22',
     en: {
       title: 'Easier to read, even if you are new to all this',
       notes: [
