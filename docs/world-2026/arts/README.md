@@ -2,7 +2,7 @@
 
 > **Po's rule, 22 December 2026: nothing from the Abrahamic religions** (Christianity, Judaism, Islam and the faiths that grew from them). It overrides anything in these files that suggests otherwise. The exact words and what is out are in [world-expansion.md](../../world-expansion.md).
 
-Each approved art has its own folder here. The files are written by a team of expert sub-agents and are what the builder works from. **Research only: no app code changes until J47 and J54 are done.**
+Each approved art has its own folder here. The files are written by a team of expert sub-agents and are what the builder works from. **The research is done. Building is J57 to J63 and J66 on the board.**
 
 | Folder | Art | Job |
 |---|---|---|

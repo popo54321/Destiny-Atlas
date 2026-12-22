@@ -17,7 +17,7 @@ Po moved the work from Claude Duet to Claude Code. This part is the one place to
 | Order | Job | State | Branch | Read first |
 |---|---|---|---|---|
 | 1 | Put right what is wrong today: J67, J68 to J74 | J67, J68, J71, J72 and J74 can start now | none | the job's links on the board |
-| 2 | What people see every day: J75, J76, J66, J57, J77 | J76 can start now | none | `docs/world-2026/core/thai-users.md` |
+| 2 | What people see every day: J75, J76, J66, J57, J77 | J76 and J66 can start now | none | `docs/world-2026/core/thai-users.md` |
 | 3 | The five arts Thai people use most, made deeper: J78 to J95, and J96 | J96 can start now | none | `docs/world-2026/core/README.md` |
 | 4 | The rest of the world: J58, J97 to J99, J63, J62, J59 to J61, then J100 to J109 | J58 and J97 can start now | none | `docs/world-expansion.md`, `docs/world-2026/arts/app-fit.md` |
 
@@ -97,7 +97,7 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J49 | What to see: mix any traditions and single arts | `main` | Nothing | Done (#174) |
 | J50 | World expansion, stage 1: a research team finds which arts to add, going west round the globe | `main` | Nothing (Po, 22 December 2026: research can start before the building) | Done (#189) |
 | J51 | World expansion, stage 2: Po picks the arts and the order | Po | J50 (done) | Done, 22 December 2026: the first group in [the summary](docs/world-2026/README.md) |
-| J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 (done) | Research done, except one last check for J66. Building is J57 to J63 and J66 |
+| J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 (done) | Research done (#197). Building is J57 to J63 and J66 |
 | J53 | The year setting: พ.ศ. or ค.ศ., apart from the language, with AD and BE in English | `main` | J48 (done) | Done (#186) |
 | J54 | The last check of the live app, on every page, phone and computer (steps in [docs/last-check.md](docs/last-check.md)) | `main` | J46 and J47 (done) | Done (#193) |
 | J55 | "Ask AI" on every reading: a button that takes only its own section (Po, 22 December 2026) | `main` | J54 (done) | Done (#194) |
@@ -114,7 +114,7 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J74 | Small faults found on the way: good-day reminders that combine arts when Combine is off, two different "today" dates for people abroad, tests that failed for a researcher, four Maya lines and "today is your day" ([arts/app-fit.md](docs/world-2026/arts/app-fit.md), [maya/fit.md](docs/world-2026/arts/maya/fit.md), [maya/culture.md](docs/world-2026/arts/maya/culture.md)) | `main` | Nothing | Open |
 | J75 | A daily reading that is really yours: Thai first, with money, work and love, and tomorrow and the week ([core/thai-users.md](docs/world-2026/core/thai-users.md), [core/thai.md](docs/world-2026/core/thai.md)) | `main` | J69 | Waiting for J69 |
 | J76 | The first minute: today's luck without a long form, and the season (New Year, ปีชง, ตรุษจีน, สงกรานต์) on Home ([core/thai-users.md](docs/world-2026/core/thai-users.md)) | `main` | Nothing | Open |
-| J66 | More Thai rules: ยามอุบากอง first, then couples by birth-year group, Isan วันจม and วันฟู, นางสงกรานต์ (before April 2027) and the elephant rhyme ([thaimore/fit.md](docs/world-2026/arts/thaimore/fit.md), [thaimore/rules.md](docs/world-2026/arts/thaimore/rules.md)) | `main` | Its second check | Waiting for Its second check |
+| J66 | More Thai rules: ยามอุบากอง first, then couples by birth-year group, Isan วันจม and วันฟู, นางสงกรานต์ (before April 2027) and the elephant rhyme ([thaimore/fit.md](docs/world-2026/arts/thaimore/fit.md), [thaimore/rules.md](docs/world-2026/arts/thaimore/rules.md)) | `main` | Nothing | Open |
 | J57 | Northern Thai วันเสีย in Good days, sharing one region setting with Isan ([lanna/fit.md](docs/world-2026/arts/lanna/fit.md), [thaimore/fit.md](docs/world-2026/arts/thaimore/fit.md)) | `main` | J74 | Waiting for J74 |
 | J77 | ราหูย้าย, เสาร์ย้าย, พฤหัสย้าย: a page with the dates, and what each move means for your own chart ([core/thai.md](docs/world-2026/core/thai.md), [core/thai-users.md](docs/world-2026/core/thai-users.md)) | `main` | J69 | Waiting for J69 |
 | J78 | Thai, deeper: why other sites differ (with a ลาหิรี view), planets weighed with their houses, ดาวเสวยอายุ and แทรก for this person ([core/thai.md](docs/world-2026/core/thai.md)) | `main` | J69 | Waiting for J69 |
