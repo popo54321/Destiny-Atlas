@@ -17,7 +17,7 @@ export const signs: SectionModule = {
       id: 'signs',
       label: { en: 'Signs', th: 'ลางบอกเหตุ' },
       icon: '🦎',
-      note: { en: 'What everyday signs mean in each tradition', th: 'ลางต่าง ๆ แต่ละความเชื่อว่าไว้อย่างไร' },
+      note: { en: 'What everyday signs and moles mean in each tradition', th: 'ลางและไฝในแต่ละตำราหมายถึงอะไร' },
       Page: lazyPage(() => import('../../pages/signs/SignsPage.tsx')),
     },
   ],
