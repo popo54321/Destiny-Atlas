@@ -39,7 +39,7 @@ function ModeSwitch() {
   )
 }
 
-export default function ReadingView({ reading: said, title, chartBelow }: { reading: Reading; title?: string; /** The page shows the chart after the reading, in a ChartPart. */ chartBelow?: boolean }) {
+export default function ReadingView({ reading: said, title, about, chartBelow }: { reading: Reading; title?: string; /** One small line on how this art stands beside another. */ about?: string; /** The page shows the chart after the reading, in a ChartPart. */ chartBelow?: boolean }) {
   const [lang] = useLang()
   const reading = useMemo(() => yearsFor(said, lang), [said, lang])
   const [mode] = useReadingMode()
@@ -63,7 +63,9 @@ export default function ReadingView({ reading: said, title, chartBelow }: { read
           {reading.sections.map((s) => (
             <a key={s.id} href={`#r-${reading.system}-${s.id}`} onClick={(e) => {
               e.preventDefault()
-              document.getElementById(`r-${reading.system}-${s.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+              const card = document.getElementById(`r-${reading.system}-${s.id}`)
+              card?.querySelector('details.reading-fold')?.setAttribute('open', '')
+              card?.scrollIntoView({ behavior: 'smooth', block: 'start' })
             }}>
               {titleOf(s)}
             </a>
@@ -79,33 +81,54 @@ export default function ReadingView({ reading: said, title, chartBelow }: { read
         </nav>
         <AskAi title={title ?? pick(W).yourReading} />
       </div>
-      {reading.sections.map((s) => (
-        <article key={s.id} id={`r-${reading.system}-${s.id}`} className={`card reading-section${s.tone ? ` v-${s.tone}` : ''}`} data-ask>
+      {reading.sections.map((s) => {
+        const head = (
           <h3>
             {titleOf(s)}
             {!plain && s.native && <span className="native">{s.native}</span>}
           </h3>
-          {plain && s.plain && s.plain.length > 0 ? (
-            <>
-              <div className="plain-text">
-                {s.plain.map((p, i) => (
-                  <p key={i}>{p}</p>
-                ))}
-              </div>
-              <details className="plain-detail">
-                <summary>
-                  {pick(W).showTheDetail}
-                  {s.native ? ` · ${s.native}` : ''}
-                </summary>
-                <Detail s={s} />
+        )
+        const body = (
+          <>
+            {plain && s.plain && s.plain.length > 0 ? (
+              <>
+                <div className="plain-text">
+                  {s.plain.map((p, i) => (
+                    <p key={i}>{p}</p>
+                  ))}
+                </div>
+                {s.note && <p className="small muted">{s.note}</p>}
+                <details className="plain-detail">
+                  <summary>
+                    {pick(W).showTheDetail}
+                    {s.native ? ` · ${s.native}` : ''}
+                  </summary>
+                  <Detail s={s} />
+                </details>
+              </>
+            ) : (
+              <Detail s={s} />
+            )}
+            <AskAi title={titleOf(s)} />
+          </>
+        )
+        return (
+          <article key={s.id} id={`r-${reading.system}-${s.id}`} className={`card reading-section${s.tone ? ` v-${s.tone}` : ''}`} data-ask>
+            {plain && s.fold ? (
+              <details className="reading-fold">
+                <summary>{head}</summary>
+                {body}
               </details>
-            </>
-          ) : (
-            <Detail s={s} />
-          )}
-          <AskAi title={titleOf(s)} />
-        </article>
-      ))}
+            ) : (
+              <>
+                {head}
+                {body}
+              </>
+            )}
+          </article>
+        )
+      })}
+      {about && <p className="muted small reading-note">{about}</p>}
       <p className="muted small reading-note" data-no-ask>
         {pick(W).thisReadingIsGenerated}
       </p>

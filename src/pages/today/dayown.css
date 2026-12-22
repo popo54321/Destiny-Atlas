@@ -1,0 +1,41 @@
+/* The person's own day (ROADMAP J75): on Home's card, Today, and each day of the week. */
+.day-own { display: grid; gap: 0.6rem; min-width: 0; }
+.day-own p { margin: 0; overflow-wrap: anywhere; }
+.own-lead { font-size: 1.12rem; line-height: 1.5; font-weight: 600; color: var(--heading); }
+.own-because { display: block; font-size: 0.88rem; font-weight: 400; color: var(--muted); }
+.own-from { font-size: 0.85rem; font-weight: 400; color: var(--muted); }
+.own-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
+.own-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.05rem 0.6rem; align-items: baseline; padding-left: 0.7rem; border-left: 4px solid var(--border); }
+.own-good { border-left-color: var(--moo-gold, var(--wood)); }
+.own-care { border-left-color: var(--fire); }
+.own-area { font-weight: 600; color: var(--heading); }
+.own-level { font-size: 0.85rem; font-weight: 600; color: var(--muted); text-align: right; }
+.own-good .own-level { color: var(--heading); }
+.own-care .own-level { color: var(--fire); }
+.own-line { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.own-later, .own-more { color: var(--muted); }
+.own-more a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.own-why > summary { display: list-item; min-height: 2.75rem; padding: 0.6rem 0; cursor: pointer; }
+.own-why li span { display: block; }
+.own-why ul { margin: 0 0 0.6rem; padding-left: 1.1rem; display: grid; gap: 0.4rem; }
+.day-own .own-how { margin-top: 0.6rem; color: var(--muted); }
+
+/* Today, Tomorrow, 7 days. */
+.day-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; margin: 0 0 0.6rem; }
+.day-tabs .person-chip { min-height: 2.75rem; padding: 0.3rem 0.2rem; justify-content: center; text-align: center; margin: 0; }
+
+.week-days { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.week-day { border: 1px solid var(--border); border-radius: 0.8rem; background: var(--card); min-width: 0; }
+.week-day > summary { cursor: pointer; padding: 0.7rem 0.8rem; min-height: 2.75rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.15rem 0.6rem; align-items: baseline; list-style: none; }
+.week-day > summary::-webkit-details-marker { display: none; }
+.week-date { font-weight: 600; color: var(--heading); }
+.week-bits { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.1rem 0.9rem; font-size: 0.9rem; color: var(--muted); }
+.week-grade { font-weight: 600; font-size: 0.9rem; }
+.week-grade.excellent, .week-grade.good { color: var(--heading); }
+.week-grade.fair { color: var(--muted); }
+.week-grade.avoid { color: var(--fire); }
+.week-grade::after { content: ' ▾'; color: var(--muted); font-weight: 400; }
+.week-day[open] .week-grade::after { content: ' ▴'; }
+.week-open { padding: 0 0.8rem 0.8rem; display: grid; gap: 0.6rem; }
+.week-open .btn { width: 100%; }
+.day-evening { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem; }

@@ -42,7 +42,7 @@ describe('Saju plain-English mode', () => {
 
   it('covers the optional sections and the no-time note', () => {
     expect(sajuReading(po, today).sections.map((s) => s.id)).toContain('relations')
-    expect(sajuReading(noTime, today).sections[0].plain!.join(' ')).toMatch(/birth time is not known/)
+    expect(sajuReading(noTime, today).sections.find((s) => s.id === 'pillars')!.plain!.join(' ')).toMatch(/birth time is not known/)
   })
 
   it('stays plain across many birth dates and both genders', () => {

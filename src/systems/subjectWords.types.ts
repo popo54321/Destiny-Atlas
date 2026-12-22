@@ -32,7 +32,6 @@ export interface SubjectWords {
   children: (e: Ease, theme: string) => string
   baziDo: { love: Record<'easy' | 'care', string>; family: Record<'easy' | 'care', string> }
   sajuDo: { love: string; family: Record<'easy' | 'care', string> }
-  ziweiDo: Record<SubjectId, string>
   westernMoney: (gift: string) => string
   westernFamily: (gift: string) => string
   face: Record<Exclude<SubjectId, 'family'>, (dir: string) => string>

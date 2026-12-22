@@ -27,7 +27,7 @@ const EN: CompassWords = {
   },
   findTitleCondo: 'Which way does your condo face?',
   answerTitleCondo: (front, deg) => `Your condo faces ${front} (${deg})`,
-  condoNote: 'This is read from the balcony or largest window. Some teachers use the building’s main entrance: save this home, open its chart and press edit to add the entrance, and you will see both.',
+  condoNote: 'This is read from the balcony or largest window. Some teachers use the building’s main entrance or your own front door: save this home, open its chart and press edit to add them, and you will see each one.',
   stanceLabel: 'Where you stand with the phone',
   stance: {
     front: 'In the front doorway, looking out',
@@ -75,9 +75,8 @@ const EN: CompassWords = {
   answerBack: (back) => `Its back faces ${back}.`,
   moneyLine: (places) => `For the front door, a desk and busy rooms, the best part is the ${places}. Coming and going there helps money and work.`,
   touchyLine: (places) => `The best part for work and money is the ${places}, but it is touchy. A desk or the front door there is fine; drilling and building work are not.`,
-  moneyNone: 'The best luck for money sits in the middle of the house, so keep the middle open and use the next best part for work.',
+  moneyNone: (places) => `The best luck for money sits in the middle of the house, so keep the middle open and work in the ${places}.`,
   restLine: (places) => `For bedrooms and rest, the best part is the ${places}. Something solid and still there, like a tall cupboard, helps too.`,
-  restNone: 'The best luck for rest sits in the middle of the house, so sleep in the next best part.',
   quietLine: (places) => `Keep the ${places} calm: storage or a room you rarely use, and no building work or drilling there.`,
   layout: 'The layout as a whole',
   fit: (o) =>

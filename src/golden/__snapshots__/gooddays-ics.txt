@@ -69,22 +69,22 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9
  ou. Watch: Transiting Moon square your natal Moon: a touch of friction.\nJ
  apanese: Mixed. 一粒万倍日 One grain\, ten-thousandfold: what starts 
  today multiplies (also true of debts\, so do not borrow). Watch: 仏滅 Bu
- ddha’s death: the unluckiest of the six days\; most people avoid starts 
- and moves.\nKorean: Mixed.\nNumerology: Mixed. Universal Day 6: home\, fam
- ily\, caring\, beauty\, fixing relationships\, hosting. Watch: Personal Da
- y 7: a poor fit\; this number is better for rest\, study\, research\, refl
- ection\, spiritual practice\, time alone\, and warns against hard selling 
- and pushing for decisions.\nFeng shui: Mixed. Day star 一白 One White: o
- ne of the three white stars\, auspicious for most matters.\nZi Wei: Mixed.
-  Best time 11:00–13:00 (甲午 hour: 廉貞 化祿) An ordinary day\, fa
- lling in your 父母 Parents palace: the day's 化祿 (gain) on 巨門 sup
- ports the day's palace.\nIndian: Good. Best time 19:42–21:00\, clear of 
- Rahu Kalam 15:16–16:42 and Bhadra. Panchang at sunrise (06:44): Shukla C
- haturthi\, Shatabhisha\, Vyatipata yoga\, Vishti karana. Shukla Panchami: 
- a favourable tithi. The Moon is in Shatabhisha\, a movable (Chara) nakshat
- ra\, classically suited to this. Watch: Tuesday (Mars): a harsh weekday fo
- r auspicious starts.\n\nA tradition to reflect on\, not a promise of how t
- hings will go.
+ tsumetsu: the unluckiest of the six days\; most people avoid starts and mo
+ ves.\nKorean: Mixed.\nNumerology: Mixed. Universal Day 6: home\, family\, 
+ caring\, beauty\, fixing relationships\, hosting. Watch: Personal Day 7: a
+  poor fit\; this number is better for rest\, study\, research\, reflection
+ \, spiritual practice\, time alone\, and warns against hard selling and pu
+ shing for decisions.\nFeng shui: Mixed. Day star 一白 One White: one of 
+ the three white stars\, auspicious for most matters.\nZi Wei: Mixed. Best 
+ time 11:00–13:00 (甲午 hour: 廉貞 化祿) An ordinary day\, falling 
+ in your 父母 Parents palace: the day's 化祿 (gain) on 巨門 supports 
+ the day's palace.\nIndian: Good. Best time 19:42–21:00\, clear of Rahu K
+ alam 15:16–16:42 and Bhadra. Panchang at sunrise (06:44): Shukla Chaturt
+ hi\, Shatabhisha\, Vyatipata yoga\, Vishti karana. Shukla Panchami: a favo
+ urable tithi. The Moon is in Shatabhisha\, a movable (Chara) nakshatra\, c
+ lassically suited to this. Watch: Tuesday (Mars): a harsh weekday for ausp
+ icious starts.\n\nA tradition to reflect on\, not a promise of how things 
+ will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270114-any-all@destiny-atlas
@@ -276,23 +276,22 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9
  Transiting Saturn sextile your natal Moon: a helpful link to you. Watch: T
  ransiting Moon square your natal Moon: a touch of friction.\nJapanese: Mix
  ed. 一粒万倍日 One grain\, ten-thousandfold: what starts today multip
- lies (also true of debts\, so do not borrow). Watch: 仏滅 Buddha’s dea
- th: the unluckiest of the six days\; most people avoid starts and moves.\n
- Korean: Mixed.\nNumerology: Mixed. Universal Day 6: home\, family\, caring
- \, beauty\, fixing relationships\, hosting. Watch: Personal Day 7: a poor 
- fit\; this number is better for rest\, study\, research\, reflection\, spi
- ritual practice\, time alone\, and warns against hard selling and pushing 
- for decisions.\nFeng shui: Mixed. Day star 一白 One White: one of the th
- ree white stars\, auspicious for most matters.\nZi Wei: Mixed. Best time 1
- 1:00–13:00 (甲午 hour: 廉貞 化祿) An ordinary day\, falling in you
- r 父母 Parents palace: the day's 化祿 (gain) on 巨門 supports the da
- y's palace.\nIndian: Good. Best time 19:42–21:00\, clear of Rahu Kalam 1
- 5:16–16:42 and Bhadra. Panchang at sunrise (06:44): Shukla Chaturthi\, S
- hatabhisha\, Vyatipata yoga\, Vishti karana. Shukla Panchami: a favourable
-  tithi. The Moon is in Shatabhisha\, a movable (Chara) nakshatra\, classic
- ally suited to this. Watch: Tuesday (Mars): a harsh weekday for auspicious
-  starts.\n\nA tradition to reflect on\, not a promise of how things will g
- o.
+ lies (also true of debts\, so do not borrow). Watch: 仏滅 Butsumetsu: th
+ e unluckiest of the six days\; most people avoid starts and moves.\nKorean
+ : Mixed.\nNumerology: Mixed. Universal Day 6: home\, family\, caring\, bea
+ uty\, fixing relationships\, hosting. Watch: Personal Day 7: a poor fit\; 
+ this number is better for rest\, study\, research\, reflection\, spiritual
+  practice\, time alone\, and warns against hard selling and pushing for de
+ cisions.\nFeng shui: Mixed. Day star 一白 One White: one of the three wh
+ ite stars\, auspicious for most matters.\nZi Wei: Mixed. Best time 11:00
+ –13:00 (甲午 hour: 廉貞 化祿) An ordinary day\, falling in your 
+ 父母 Parents palace: the day's 化祿 (gain) on 巨門 supports the day'
+ s palace.\nIndian: Good. Best time 19:42–21:00\, clear of Rahu Kalam 15:
+ 16–16:42 and Bhadra. Panchang at sunrise (06:44): Shukla Chaturthi\, Sha
+ tabhisha\, Vyatipata yoga\, Vishti karana. Shukla Panchami: a favourable t
+ ithi. The Moon is in Shatabhisha\, a movable (Chara) nakshatra\, classical
+ ly suited to this. Watch: Tuesday (Mars): a harsh weekday for auspicious s
+ tarts.\n\nA tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270114-any-all@destiny-atlas

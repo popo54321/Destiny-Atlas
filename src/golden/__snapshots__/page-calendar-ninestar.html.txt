@@ -53,6 +53,12 @@
 </label>
 </div>
 <p class="small muted">Each day shows its day star (日家九星), its 六曜 (the six-day luck cycle that Japanese people still check for weddings and funerals), and special lucky or unlucky days.<!-- --> For <!-- -->Po<!-- --> (<!-- -->六白金星<!-- -->), a green edge marks days whose star supports yours and a red edge days whose star presses on yours.</p>
+<details class="fold jp-lucky">
+<summary class="fold-summary">
+<span class="fold-title">Next lucky days in Japan</span>
+<span class="fold-note">for a wallet, a lottery ticket or a new shop</span>
+</summary>
+</details>
 <div class="grid">
 <div class="wd">Sun</div>
 <div class="wd">Mon</div>
@@ -89,7 +95,7 @@
 <button class="day rok-taian feel-neutral ">
 <span class="date">4</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="Demon stays home 鬼宿日">Lucky</span>
+<span class="ns-mark good" title="28-day lucky day 鬼宿日">Lucky</span>
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
 </button>
@@ -442,6 +448,12 @@
 </label>
 </div>
 <p class="small muted">Each day shows its day star (日家九星), its 六曜 (the six-day luck cycle that Japanese people still check for weddings and funerals), and special lucky or unlucky days.<!-- --> For <!-- -->Po<!-- --> (<!-- -->六白金星<!-- -->), a green edge marks days whose star supports yours and a red edge days whose star presses on yours.</p>
+<details class="fold jp-lucky">
+<summary class="fold-summary">
+<span class="fold-title">Next lucky days in Japan</span>
+<span class="fold-note">for a wallet, a lottery ticket or a new shop</span>
+</summary>
+</details>
 <div class="grid">
 <div class="wd">Sun</div>
 <div class="wd">Mon</div>
@@ -478,7 +490,7 @@
 <button class="day rok-taian feel-neutral ">
 <span class="date">4</span>
 <span class="plain-word good" title="大安">Lucky all day</span>
-<span class="ns-mark good" title="Demon stays home 鬼宿日">Lucky</span>
+<span class="ns-mark good" title="28-day lucky day 鬼宿日">Lucky</span>
 <span class="cal-term" title="三碧木星 (Three Jade Wood)">
 <span style="color:#2c7a7b">三碧</span> <!-- -->大安</span>
 </button>

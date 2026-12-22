@@ -23,7 +23,7 @@ import { askGoodDays } from '../gooddays/handoff.ts'
 import { ADVICE_WORDS } from '../../match/advice.words.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
-import { bondOf, isPurpose, PURPOSES, type ArtMatch, type MatchPerson, type MatchPoint, type MatchTone, type Purpose, type Topic } from '../../match/types.ts'
+import { bondOf, isPurpose, PURPOSES, type ArtMatch, type MatchNow, type MatchPerson, type MatchPoint, type MatchTone, type Purpose, type Topic } from '../../match/types.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 import { MATCH_TONE_WORD } from '../../core/tone/index.ts'
 import { MATCH_PAGE_WORDS as W } from './words.ts'
@@ -179,6 +179,7 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
         ))}
       </section>
       {m.years && <BirthYearsPart y={m.years} />}
+      {m.now && <NowPart now={m.now} />}
       {c.notes.length > 0 && (
         <section>
           <h4 className="mt-sub">{ui.goodToKnow}</h4>
@@ -196,6 +197,29 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
       </details>
       <AskAi title={m.name} people={people} />
     </div>
+  )
+}
+
+/** What the year holds for the two of them, in the art's own card (Nine Star Ki, ROADMAP J91). */
+function NowPart({ now }: { now: MatchNow }) {
+  return (
+    <section>
+      <h4 className="mt-sub">{now.title}</h4>
+      {now.first && <p className="small">{now.first}</p>}
+      {now.parts.map((p) => (
+        <div key={p.head} className="mt-now">
+          <b className="small">{p.head}</b>
+          {p.lines.map((t) => (
+            <p key={t} className="small">
+              {t}
+            </p>
+          ))}
+        </div>
+      ))}
+      <p className="small muted">
+        {now.basis} ({now.term})
+      </p>
+    </section>
   )
 }
 

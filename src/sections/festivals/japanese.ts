@@ -44,7 +44,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
     whatToDo: [
       b('Throw the beans out of the door shouting “Oni wa soto!” (demons out), and into the house shouting “Fuku wa uchi!” (luck in).', 'โปรยถั่วออกนอกประตู ตะโกน “โอนิวะโซโตะ” (ยักษ์ออกไป) และโปรยเข้าบ้าน ตะโกน “ฟุกุวะอุจิ” (โชคเข้ามา)'),
       b('Eat as many beans as your age, plus one for the year ahead.', 'กินถั่วเท่าอายุ บวกอีกหนึ่งเม็ดสำหรับปีที่จะมาถึง'),
-      b('Eat a whole sushi roll (ehōmaki) in silence, facing the year’s lucky direction printed on the packet.', 'กินซูชิม้วนทั้งแท่ง (เอโฮมากิ) โดยไม่พูด หันหน้าไปทางทิศมงคลของปีที่พิมพ์ไว้บนห่อ'),
+      b('Eat a whole sushi roll (ehōmaki) in silence, facing the year’s lucky direction. There are only four, and they take turns by the last digit of the year.', 'กินซูชิม้วนทั้งแท่ง (เอโฮมากิ) โดยไม่พูด หันหน้าไปทางทิศมงคลของปี มีแค่ 4 ทิศ สลับกันตามเลขท้ายของปี ค.ศ.'),
     ],
     sources: [SRC.setsubun],
   },

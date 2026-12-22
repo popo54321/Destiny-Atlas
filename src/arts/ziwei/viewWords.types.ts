@@ -9,4 +9,16 @@ export interface ZiweiViewWords {
   and: string
   profileReading: string
   noMainStar: string
+  /** The board's year and month, and the year in twelve lines (YearSteps.tsx). */
+  yearLabel: (y: number) => string
+  yearBack: string
+  yearNext: string
+  monthLabel: (m: number) => string
+  monthBack: string
+  monthNext: string
+  backToNow: string
+  yearList: (y: number) => string
+  wholeYear: string
+  monthFeel: Record<'good' | 'neutral' | 'caution', string>
+  monthText: (start: string, area: string) => string
 }

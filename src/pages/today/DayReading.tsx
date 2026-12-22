@@ -24,23 +24,25 @@ import { dayCard } from './shareCard.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import NoSlot from '../../shared/lens/NoSlot.tsx'
-import { noneHas } from '../../arts/registry.ts'
+import { ARTS, noneHas } from '../../arts/registry.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { FAMILIES, familyOf, groupOfArt } from '../../systems/groups.ts'
 import { combinedSlots, nextGood, slotAt } from './today.ts'
 import { readsHours } from './dayCard.ts'
-import { todayAt } from '../../core/time/index.ts'
+import { addDays, isoOf, todayAt } from '../../core/time/index.ts'
 import { todayEvents } from '../gooddays/calendarFile.ts'
 import { tr, useLang, type Tr } from '../../i18n/lang.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { KEYS, writeJson } from '../../core/store/index.ts'
 import { useHomeTown } from '../../shared/homeTown/homeTown.ts'
-import { dayAnswer, placeOfSaved, purposeOfSaved } from './dayAnswer.ts'
+import { answerOfOne, dayAnswer, placeOfSaved, purposeOfSaved } from './dayAnswer.ts'
 import { artName, load, placeName, weekdayOf, type Saved } from './dayParts.ts'
 import { useClock } from './useClock.ts'
 import DayControls from './DayControls.tsx'
 import DayVerdict from './DayVerdict.tsx'
+import DayOwn from './DayOwn.tsx'
+import { dailyOf } from './daily.ts'
 import DayLuck from './DayLuck.tsx'
 import SetOut from './SetOut.tsx'
 import MoonRhyme from './MoonRhyme.tsx'
@@ -97,7 +99,8 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
   // The home page's line comes from the same place (dayAnswer.ts), so the two always agree.
   const [own] = useTradition()
   const lens = useLens()
-  const { ctx, allArts, arts, oneAnswer, ag, grade } = dayAnswer({ iso, saved, who, lens, own, lang })
+  const whole = dayAnswer({ iso, saved, who, lens, own, lang })
+  const { ctx, allArts, arts, oneAnswer, ag, grade } = whole
   const toggle = (a: ArtId) => set({ hidden: saved.hidden.includes(a) ? saved.hidden.filter((x) => x !== a) : [...saved.hidden, a] })
   const ids = arts.map((a) => a.art)
   /** One art is read, so nothing on the page speaks of several arts agreeing. */
@@ -121,6 +124,13 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
   const fileFrom = minute ?? (iso > now.placeIso ? -1 : 1440)
   const events = todayEvents(date, combinedSlots(fileArts, 'en', hourOpts), fileFrom, fileArts, { purpose, place, name: who && person ? who.name : undefined, waking })
 
+  // The person's own day (ROADMAP J75), as on Home. With several arts apart, the first that has a daily reading of its own gives it.
+  const when = live ? 'today' : iso === isoOf(addDays(now.date, 1)) ? 'tomorrow' : 'other'
+  const personal = arts.find((a) => ARTS[a.art].daily)?.art
+  const ownDay = (named: boolean) => {
+    const daily = oneAnswer ? dailyOf(whole) : personal && person ? dailyOf(answerOfOne(whole, personal, own)) : null
+    return daily && <DayOwn daily={daily} iso={iso} when={when} lang={lang} named={named} best={oneAnswer ? solo : true} />
+  }
   // Answer first (ROADMAP J18): one card with the verdict, the good hours and what to do.
   const answer = (
     <>
@@ -146,9 +156,17 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
           ctx={ctx}
           arts={ids}
           own={own}
-        />
+        >
+          {ownDay(!solo)}
+        </DayVerdict>
       )}
       {!oneAnswer && arts.length > 1 && <EachArtAnswer arts={arts} aim={aim} live={live} lang={lang} />}
+      {!oneAnswer && arts.length > 1 && personal && person && (
+        <div className="card" data-ask>
+          <h3 className="own-title">{artName(personal)}</h3>
+          {ownDay(false)}
+        </div>
+      )}
     </>
   )
   // The old Thai table of times to leave home (ROADMAP J66), when Thai is read. It moves no grade and no hour above.

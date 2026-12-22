@@ -180,6 +180,30 @@
       "mood": true,
       "name": "Nine Star Ki",
       "native": "相性",
+      "now": {
+        "basis": "Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.",
+        "parts": [
+          {
+            "head": "Until 3 Feb 2027",
+            "lines": [
+              "For Po it is a quiet, low-energy time. For Tokyo 2000, no time it is a time of growth and connection.",
+              "Tokyo 2000, no time has the energy to take the lead, and Po should decide the pace.",
+              "For Po: get promises in writing and keep a spare date.",
+              "No direction is good for you both on a long trip. For a short one, the month counts instead."
+            ]
+          },
+          {
+            "head": "From 4 Feb 2027",
+            "lines": [
+              "For Po it is a time for groundwork. For Tokyo 2000, no time it is a turning point.",
+              "Keep plans small. Tokyo 2000, no time has to tread carefully, and Po has little energy to spare.",
+              "Good directions for you both on a long trip: west and south-east."
+            ]
+          }
+        ],
+        "term": "年盤 · 吉方位",
+        "title": "The two of you this year"
+      },
       "points": [
         {
           "plain": "In how you meet the world, Tokyo 2000, no time can dominate Po, so Po may feel pressed.",
@@ -667,6 +691,9 @@ Feng shui 八宅: A working match that needs care (needs care, 26 of 100). Compa
 Nine Star Ki 相性: A working match that needs care (needs care, 33 of 100). Compared: the elements of the two main stars and the two month stars.
 - − Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 九紫火星 (Nine Purple Fire) are 相剋: Tokyo 2000, no time's element controls Po's, so Po can feel pressed.
 - − Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 五黄土星 (Five Yellow Earth) are 相剋: Po's element controls Tokyo 2000, no time's, so Po can dominate without meaning to.
+- Until 3 Feb 2027: For Po it is a quiet, low-energy time. For Tokyo 2000, no time it is a time of growth and connection. Tokyo 2000, no time has the energy to take the lead, and Po should decide the pace. For Po: get promises in writing and keep a spare date. No direction is good for you both on a long trip. For a short one, the month counts instead.
+- From 4 Feb 2027: For Po it is a time for groundwork. For Tokyo 2000, no time it is a turning point. Keep plans small. Tokyo 2000, no time has to tread carefully, and Po has little energy to spare. Good directions for you both on a long trip: west and south-east.
+- Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.
 
 Korean 궁합: A working match that needs care (needs care, 32 of 100). Compared: 겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신.
 - − 겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 진(辰) 용띠 are 충(沖).
@@ -886,6 +913,30 @@ Numerology 1–9: Workable with clear roles (mixed, 57 of 100). Compared: Life P
       "mood": true,
       "name": "เก้าดาว",
       "native": "相性",
+      "now": {
+        "basis": "ทิศนับจากบ้านของตัวเอง สำหรับเที่ยว 4 คืนขึ้นไป ดูวันของแต่ละคนได้ที่ \"เที่ยวเสริมดวงและย้ายบ้าน\" ในดวงเก้าดาว เรื่องพวกนี้ไม่คิดเป็นคะแนน",
+        "parts": [
+          {
+            "head": "ถึงวันที่ 3 ก.พ. 2570",
+            "lines": [
+              "ของ Po เป็นช่วงเงียบและแรงน้อย ของ Tokyo 2000, no time เป็นช่วงเติบโตและได้รู้จักคน",
+              "Tokyo 2000, no time มีแรงนำ ส่วนจะไปเร็วหรือช้าให้ Po เป็นคนบอก",
+              "Po ควรระวัง: ตกลงอะไรให้เขียนไว้ และเผื่อวันสำรอง",
+              "เที่ยวหลายวันยังไม่มีทิศไหนดีกับทั้งคู่ ถ้าไปไม่กี่วันให้ดูเป็นรายเดือนแทน"
+            ]
+          },
+          {
+            "head": "ตั้งแต่วันที่ 4 ก.พ. 2570",
+            "lines": [
+              "ของ Po เป็นช่วงวางรากฐาน ของ Tokyo 2000, no time เป็นช่วงจุดเปลี่ยน",
+              "ทำแผนเล็กๆ ไปก่อน Tokyo 2000, no time ต้องระวังหน่อย ส่วน Po ยังไม่ค่อยมีแรง",
+              "ทิศที่ดีกับทั้งคู่เวลาเที่ยวหลายวัน: ตะวันตกและตะวันออกเฉียงใต้"
+            ]
+          }
+        ],
+        "term": "年盤 · 吉方位",
+        "title": "ปีนี้ของทั้งคู่"
+      },
       "points": [
         {
           "plain": "เวลาอยู่กับคนอื่น Tokyo 2000, no time อาจเผลอข่ม Po จน Po รู้สึกถูกกดดัน",

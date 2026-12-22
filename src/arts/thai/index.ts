@@ -10,6 +10,7 @@ import { thai as articleEn } from './article.ts'
 import { thai as articleTh } from './article.th.ts'
 import { thaiBase } from './base.ts'
 import { thaiExport } from './export.ts'
+import { thaiDaily } from './daily.ts'
 import { thaiDay } from './goodDays.ts'
 import { thaiLucky } from './lucky.ts'
 import { thaiMatch } from './match.ts'
@@ -20,6 +21,7 @@ export const thai: ArtModule = {
   ...thaiBase,
   info: { en: systemInfo('thai'), th: SYSTEMS_TH.thai },
   goodDays: thaiDay,
+  daily: thaiDaily,
   goodDaysMethod: thaiMethod,
   match: { names: thaiMatchNames, read: (a, b, purpose, { lang }) => thaiMatch(a, b, purpose, lang), skip: 'unread' },
   export: thaiExport,

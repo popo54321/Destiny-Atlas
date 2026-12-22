@@ -6,6 +6,8 @@ import type { AuxText, MainStarText, PalaceText } from './texts.ts'
 import type { Bureau, PalaceName, ZiweiNote } from './chart.ts'
 import type { Brightness, Hua, MainStar } from './stars.ts'
 import type { DayReason } from './flow.ts'
+import type { AreaWords } from './areaWords.types.ts'
+import type { LayerWords } from './layerWords.types.ts'
 
 /** A lunar date, as the chart input holds it. */
 interface LunarFacts {
@@ -49,6 +51,10 @@ export interface ZiweiWords {
   /** "1994 to 2003". */
   years: (from: number, to: number) => string
   schoolNote: string
+  /** Birth, ten years and year together, and the year's own areas (layers.ts). */
+  layer: LayerWords
+  /** An area of life with the boxes that reach it (areas.ts). */
+  areas: AreaWords
 
   /** "命宮 Life palace", the palace's full label. */
   palaceLabel: (p: PalaceName) => string
@@ -124,7 +130,6 @@ export interface ZiweiWords {
     weakMain: string
     /** For the health area, where the lines above would sound like an illness. */
     strainHealth: string
-    loveWork: (love: string, work: string) => string
   }
   sihua: {
     title: string
@@ -156,11 +161,11 @@ export interface ZiweiWords {
     childPlainTitle: string
     next: string
     tone: (items: string[]) => string
-    toneEmpty: (opp: PalaceName) => string
+    toneEmpty: (opp: PalaceName, stars: string[]) => string
     outside: string
     p1: (o: { start: number; end: number; years: string; label: string; gz: string; period: string; tone: string }) => string
     p2: (o: { stem: string; luStar: string; luWhere: string; luText: string; jiStar: string; jiWhere: string; jiText: string }) => string
-    plain1: (o: { years: string; period: string; gift?: string }) => string
+    plain1: (o: { years: string; period: string; gift: string; lent: boolean }) => string
     plain2: (lu?: string, ji?: string) => string
     plainNext: (year: number, period: string) => string
     child: (n: number, p: PalaceName) => string
@@ -169,14 +174,13 @@ export interface ZiweiWords {
   year: {
     title: (thisYear: boolean, gz: string) => string
     plainTitle: (thisYear: boolean) => string
-    p1: (o: { gz: string; start: string; end: string; age: number; label: string; branch: string; period: string; stars: string[]; colour: string }) => string
+    p1: (o: { gz: string; start: string; end: string; age: number; label: string; branch: string; period: string; stars: string[] }) => string
     huaItem: (hua: Hua, star: string, p: PalaceName, text: string) => string
     hua: (stem: string, items: string[]) => string
     minor: (label: string, period: string) => string
     inDecade: (childhood: boolean, p: PalaceName) => string
-    plain1: (o: { start: string; end: string; period: string; tone: 'favourable' | 'challenging' | 'mixed' }) => string
-    plain2: (lu: string, ji: string, care: string) => string
-    plainMinor: (area: string) => string
+    plain1: (o: { start: string; end: string; period: string; word: string }) => string
+    plainMinor: (area: string, half: 'first' | 'second' | null) => string
   }
   advice: {
     title: string
@@ -184,12 +188,12 @@ export interface ZiweiWords {
     buildItem: (name: string, brief: string) => string
     build: (items: string[]) => string
     luck: (p: PalaceName, theme: string) => string
-    lesson: (p: PalaceName, theme: string) => string
+    lesson: (p: PalaceName, theme: string, todo: string) => string
     note: string
     plain1: (gifts: string) => string
-    plain2: (lu: string, ji: string) => string
+    plain2: (lu: string, ji: string, todo: string) => string
     /** plain2 when luck and lesson share one area. */
-    plainBoth: (area: string) => string
+    plainBoth: (area: string, todo: string) => string
     plain3: (tip?: string) => string
   }
   headline: (o: { branch: string; stars: string; borrowed: boolean; bureau: string; body: PalaceName }) => string

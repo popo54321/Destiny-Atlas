@@ -2,7 +2,8 @@
 import type { Star } from '../../core/luoshu/index.ts'
 import { CTRL, FLIGHT, GEN, GOOD_MANSIONS, elementOf, houseGua, groupOf, natalChart, periodStart, timeliness, timely, isPastFormation, type Afflictions, type FormationId, type KuaProfile, type MansionStar, type NatalChart, type Palace, type Timeliness } from './flyingstars.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import { ROOM_KINDS, type HomeAdvice, type LayoutMood, type RoomPlan, type VisitKind } from './home.types.ts'
+import { ROOM_KINDS, type BedMate, type HomeAdvice, type LayoutMood, type OutsidePlan, type RoomPlan, type VisitKind } from './home.types.ts'
+import { cleanOutside } from './place.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 
@@ -21,6 +22,18 @@ export interface Home {
   entrance?: number
   /** Where the rooms are (J42). */
   rooms?: RoomPlan
+  /** A condo's third reading: the way its own front door faces, in degrees (J86). */
+  door?: number
+  /** A condo whose balcony stays shut is read from its own door instead, once `door` is known (J86). */
+  shut?: true
+  /** The home is rented, so nothing that needs drilling, painting or moving a stove is suggested (J86). */
+  rent?: true
+  /** One room for everything (J86). */
+  studio?: true
+  /** Who else sleeps in the bed in each part of the home (J86). */
+  beds?: Partial<Record<Palace, BedMate>>
+  /** What stands outside on each side (J86). */
+  outside?: OutsidePlan
 }
 
 export interface Sector {
@@ -69,7 +82,7 @@ export function readSector(c: NatalChart, palace: Palace, now: Star, lang: Lang 
   const suits: string[] = []
   if (palace !== 'C') {
     if (timely(fs)) suits.push(room.door, room.work)
-    if (timely(ms)) suits.push(room.bed)
+    if (timely(ms) && m !== 5 && f !== 5) suits.push(room.bed)
     if (!timely(fs) && !timely(ms) && (hard(m, ms) || hard(f, fs))) suits.push(room.quiet)
   }
 
@@ -100,7 +113,11 @@ export function readSector(c: NatalChart, palace: Palace, now: Star, lang: Lang 
   }
 }
 
-export const homeChart = (h: Home) => natalChart(h.period, h.facing)
+/** The side a home is read from: a condo's own door when the balcony stays shut and the door is known, else the facing. */
+export const frontBy = (h: Home): 'balcony' | 'door' => (h.kind === 'condo' && h.shut && h.door !== undefined ? 'door' : 'balcony')
+export const homeFront = (h: Home): number => (frontBy(h) === 'door' ? h.door! : h.facing)
+
+export const homeChart = (h: Home) => natalChart(h.period, homeFront(h))
 
 export const readSectors = (c: NatalChart, now: Star, lang: Lang = 'en') => FLIGHT.map((p) => readSector(c, p, now, lang))
 
@@ -153,12 +170,16 @@ export function homeAdvice(sectors: Sector[], k: KuaProfile | null, year: Afflic
     const v = (s: Sector) => (s[star] === now ? 100 : s[star] === next ? 50 : 0) - (s.mountain === 5 || s.facing === 5 ? 60 : 0) + (mine(s.palace) ? 10 : 0) + s.score
     return outer.filter((s) => timely(s[`${star}State`])).sort((a, b) => v(b) - v(a))
   }
-  const beds = ranked('mountain')
-  const desks = ranked('facing')
-  const [sleep, work] = [beds[0], desks[0]]
+  // A part with a 5 is never the bedroom while another will do: first the other star in season, then
+  // the best part with neither a 5 nor a 2.
+  const inSeason = ranked('mountain')
+  const beds = inSeason.filter((s) => !hasFive(s))
+  const work = ranked('facing')[0]
+  const plainPart = (ok: (s: Sector) => boolean) => outer.filter((s) => ok(s) && ![s.mountain, s.facing].some((x) => x === 5 || x === 2)).sort((a, b) => b.score - a.score)[0]
+  const sleep = beds[0] ?? plainPart((s) => s !== work && s.palace !== year.five) ?? inSeason[0]
   const free = (s: Sector) => s !== sleep && s !== work && s.palace !== year.five
   // With no other star in season, the best part without a 5 or a 2 for the people in it.
-  const other = beds.find(free) ?? outer.filter((s) => free(s) && ![s.mountain, s.facing].some((x) => x === 5 || x === 2)).sort((a, b) => b.score - a.score)[0]
+  const other = beds.find(free) ?? plainPart(free)
   return {
     sleep: sleep.palace,
     sleepAlt: sleep === work || sleep.palace === year.five ? (other?.palace ?? null) : null,
@@ -217,7 +238,9 @@ const isBearing = (x: unknown): x is number => typeof x === 'number' && x >= 0 &
 
 /** A saved home with only the parts of J42 that can be read; everything older is left as it was saved. */
 function cleanHome(h: Home): Home {
-  const { kind, entrance, rooms, ...old } = h
+  const { kind, entrance, rooms, door, shut, rent, studio, beds, outside, ...old } = h
+  const sides = cleanOutside(outside)
+  const mates = Object.fromEntries(FLIGHT.flatMap((p) => { const b = beds?.[p]; return b && typeof b.id === 'string' && typeof b.name === 'string' && b.kua >= 1 && b.kua <= 9 && b.kua !== 5 ? [[p, b]] : [] }))
   const plan: RoomPlan = {}
   if (rooms && typeof rooms === 'object')
     for (const p of FLIGHT) {
@@ -230,6 +253,12 @@ function cleanHome(h: Home): Home {
     ...(kind === 'condo' ? { kind } : {}),
     ...(kind === 'condo' && isBearing(entrance) ? { entrance } : {}),
     ...(Object.keys(plan).length ? { rooms: plan } : {}),
+    ...(kind === 'condo' && isBearing(door) ? { door } : {}),
+    ...(kind === 'condo' && shut === true ? { shut } : {}),
+    ...(rent === true ? { rent } : {}),
+    ...(studio === true ? { studio } : {}),
+    ...(Object.keys(mates).length ? { beds: mates } : {}),
+    ...(sides ? { outside: sides } : {}),
   }
 }
 
@@ -241,6 +270,14 @@ export function loadHomes(personId: string): Home[] {
     return []
   }
 }
+
+/** Homes with each shared bed's other person as they are saved now: a new name or birth date counts, and a removed person leaves the bed. */
+export const freshBeds = (homes: Home[], others: readonly BedMate[]): Home[] =>
+  homes.map((h) => {
+    if (!h.beds) return h
+    const beds = Object.fromEntries(Object.entries(h.beds).flatMap(([p, b]) => { const o = others.find((x) => x.id === b.id); return o ? [[p, o]] : [] }))
+    return { ...h, beds }
+  })
 
 export function saveHomes(personId: string, homes: Home[]): void {
   const all = readJson<Record<string, Home[]>>(KEYS.flyingstarsHomes, {})

@@ -2,7 +2,7 @@
 import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import type { Palace } from './flyingstars.ts'
 import type { RoomKind } from './home.types.ts'
-import { VASTU } from './rooms.ts'
+import { VASTU, type TwoFronts } from './rooms.ts'
 import type { RoomWords } from './roomWords.types.ts'
 
 const D: Record<Palace, string> = { C: 'กลางบ้าน', N: 'เหนือ', S: 'ใต้', E: 'ตะวันออก', W: 'ตะวันตก', NE: 'ตะวันออกเฉียงเหนือ', SE: 'ตะวันออกเฉียงใต้', NW: 'ตะวันตกเฉียงเหนือ', SW: 'ตะวันตกเฉียงใต้' }
@@ -11,6 +11,7 @@ const dir = (p: Palace) => (p === 'C' ? D.C : `ทิศ${D[p]}`)
 const at = (p: Palace) => (p === 'C' ? 'ตรงกลางบ้าน' : `ทาง${dir(p)}`)
 const list = (ps: readonly Palace[]) => thaiList(ps.map(dir))
 const or = (ps: readonly Palace[]) => ps.map(dir).join(' หรือ')
+const main = (t: TwoFronts) => (t.by === 'door' ? 'ประตูห้อง' : 'ด้านระเบียง')
 const ROOM: Record<RoomKind, string> = { door: 'ประตูหน้าบ้าน', bedroom: 'ห้องนอน', kitchen: 'ห้องครัว', toilet: 'ห้องน้ำ', desk: 'โต๊ะทำงาน', living: 'ห้องนั่งเล่น', shelf: 'หิ้งพระ', storage: 'ที่เก็บของ' }
 
 const VASTU_TIP: Record<RoomKind, string> = {
@@ -40,33 +41,44 @@ export const TH: RoomWords = {
   grade: { good: 'อยู่ถูกที่แล้ว', fine: 'อยู่ตรงนี้ได้', care: 'ดูแลเพิ่มนิดหน่อย' },
   remove: 'เอาออก',
   removeRoom: (kind, place) => `เอา${ROOM[kind]}ออก ${place}`,
-  says: ({ kind, cell, grade }) => {
+  says: ({ kind, cell, grade, stove }) => {
     if (kind === 'toilet' && grade === 'good') return 'ห้องน้ำอยู่ตรงนี้ดีแล้ว เพราะเป็นมุมที่ไม่ค่อยเหมาะกับห้องอื่น'
     if (kind === 'storage' && grade === 'good') return 'มุมนี้ไม่ค่อยเหมาะกับห้องอื่น ใช้เก็บของดีแล้ว'
     if (kind === 'toilet' && ['money', 'both', 'touchy', 'rest'].includes(cell)) return 'บางอาจารย์เสียดายที่มุมดีๆ เป็นห้องน้ำ แต่แค่ดูแลให้สะอาดก็พอ'
     if (kind === 'storage' && ['money', 'both', 'touchy', 'rest'].includes(cell)) return 'เก็บของได้ แต่มุมนี้เป็นมุมดีของบ้าน ถ้าจัดเป็นห้องที่ใช้บ่อยก็ดีเหมือนกัน'
     if (cell === 'centre' && grade === 'care') return `กลางบ้านควรโล่ง ถ้า${ROOM[kind]}ต้องอยู่ตรงนี้ ให้เก็บให้เรียบร้อย แห้ง และอากาศถ่ายเท`
+    if (stove && cell === 'weak') return stove.good ? 'มุมนี้ไม่ค่อยเหมาะกับห้องอื่น แต่ตั้งเตาตรงนี้ดีกับคุณ' : 'มุมนี้ไม่ค่อยเหมาะกับห้องครัว แค่ดูแลให้สะอาดและแห้งก็พอ'
+    if (stove) return stove.good ? 'มุมนี้เหมาะตั้งเตาสำหรับคุณ' : 'ตั้งเตาตรงนี้ได้ ดูแลให้สะอาดแล้วใช้ตามปกติ'
     if (grade === 'care') return kind === 'door' ? 'มุมนี้ต้องดูแลหน่อย แต่ประตูย้ายไม่ได้และไม่จำเป็นต้องย้าย' : `มุมนี้ไม่ค่อยเหมาะกับ${ROOM[kind]} ปรับนิดหน่อยก็พอ`
     if (kind === 'door') return grade === 'good' ? 'เป็นมุมที่ดีมากกับเรื่องเงินและงาน เข้าออกทางนี้ได้เลย' : 'มุมนี้กลางๆ เป็นประตูหน้าบ้านได้'
-    if (kind === 'bedroom') return grade === 'good' ? 'เป็นมุมที่เหมาะกับการนอนมาก' : 'นอนตรงนี้ได้สบาย'
+    if (kind === 'bedroom') return grade === 'good' ? 'เป็นมุมที่เหมาะกับการนอนมาก' : cell === 'uneasy' ? 'นอนตรงนี้ได้ แต่มีมุมอื่นที่เหมาะกับการพักมากกว่า' : 'นอนตรงนี้ได้สบาย'
     if (kind === 'living' && cell === 'centre') return 'กลางบ้านควรโล่งอยู่แล้ว ห้องนั่งเล่นจึงเหมาะกับตรงนี้'
     if (grade === 'good') return kind === 'desk' ? 'เป็นมุมที่ดีมากกับเรื่องงานและเงิน' : 'มุมนี้ยิ่งมีคนอยู่ มีเสียงพูดคุย ก็ยิ่งดี'
     if (kind === 'shelf') return 'อยู่มุมไหนก็ได้ ดูแลหิ้งให้ดีสำคัญกว่า'
     return ''
   },
-  todo: ({ kind, turn, better, grade }, thai) => {
+  todo: ({ kind, turn, better, grade, stove, two, rent, studio }, thai) => {
     const second = turn[1] ? ` หรือ${dir(turn[1])}` : ''
     const out: Record<RoomKind, string[]> = {
       door: ['ดูแลทางเข้าให้สว่าง สะอาด และไม่มีของขวาง'],
-      bedroom: [`หันหัวเตียงไปทาง${dir(turn[0])}${second} ให้ชิดผนังทึบ`, 'ถ้ามีกระจกส่องเตียง ให้หันไปทางอื่นหรือหาผ้าคลุม'],
-      kitchen: ['เว้นที่ระหว่างเตากับอ่างล้างจาน', 'เช็ดคราบมัน ซ่อมก๊อกที่หยด และเปิดเครื่องดูดควัน'],
+      bedroom: [
+        !two
+          ? `หันหัวเตียงไปทาง${dir(turn[0])}${second} ให้ชิดผนังทึบ`
+          : `หันหัวเตียงไปทาง${dir(turn[0])} ให้ชิดผนังทึบ ${two.goodFor === 'both' ? `ทิศนี้ดีทั้งกับคุณและ ${two.name}` : two.goodFor === 'me' ? `ทิศนี้ดีกับคุณ ส่วน ${two.name} นอนได้ตามปกติ` : `ทิศนี้ดีกับ ${two.name} ส่วนคุณนอนได้ตามปกติ`} ถ้าใครนอนแล้วไม่สบาย ให้เอาที่นอนสบายไว้ก่อน`,
+        'ถ้ามีกระจกส่องเตียง ให้หันไปทางอื่นหรือหาผ้าคลุม'],
+      kitchen: [
+        'อย่าเปิดเตาทิ้งไว้โดยไม่มีคนอยู่ ถ้าใช้แก๊ส ให้ปิดวาล์วที่ถังทุกครั้งหลังใช้',
+        `เช็ดคราบมัน ${rent ? 'ถ้าก๊อกหยดให้บอกเจ้าของห้อง' : 'ซ่อมก๊อกที่หยด'} และเปิดเครื่องดูดควัน`,
+        rent ? 'ถ้าเตาอยู่ติดกับอ่างล้างจาน ให้วางถาดโลหะหรือเซรามิกคั่นไว้' : 'เว้นที่ระหว่างเตากับอ่างล้างจาน',
+        ...(stove && !rent ? [`เตาอยู่ที่เดิมได้ ถ้าวันไหนจะเปลี่ยนเตาใหม่ หันปุ่มเตาไปทาง${dir(stove.knobs[0])}หรือ${dir(stove.knobs[1])}จะดีที่สุด ถ้าเป็นเตาแก๊สให้ช่างติดตั้ง`] : []),
+      ],
       toilet: ['ปิดประตู ปิดฝาชักโครก และดูแลให้แห้ง อากาศถ่ายเท'],
       desk: [`นั่งหันหน้าไปทาง${dir(turn[0])}${second} ให้มีผนังอยู่ด้านหลัง`],
       living: ['ให้ห้องสว่าง และเว้นทางเดินให้โล่ง'],
       shelf: [thai ? 'ตั้งให้สูงกว่าศีรษะ หันไปทางเหนือ ตะวันออกเฉียงเหนือ หรือตะวันออก' : 'ตั้งให้สูงกว่าศีรษะ และดูแลให้สะอาด', 'อย่าให้ติดผนังเดียวกับห้องน้ำ'],
       storage: ['คัดของที่ไม่ใช้ออก ที่เหลืออย่าวางกองกับพื้น'],
     }
-    const extra = !better ? [] : kind === 'bedroom' ? [`ถ้าเลือกห้องได้ ห้อง${at(better)}เหมาะกับการนอนมากกว่า`] : [`ถ้าย้ายโต๊ะได้ ${at(better)}ดีกับงานมากกว่า`]
+    const extra = !better ? [] : kind === 'bedroom' ? [studio ? `ถ้าขยับเตียงได้ ${at(better)}เหมาะกับการนอนมากกว่า` : `ถ้าเลือกห้องได้ ห้อง${at(better)}เหมาะกับการนอนมากกว่า`] : [`ถ้าย้ายโต๊ะได้ ${at(better)}ดีกับงานมากกว่า`]
     const calm = grade === 'care' && (kind === 'bedroom' || kind === 'living' || kind === 'desk') ? ['ให้ห้องสงบ สว่าง และเรียบร้อย'] : []
     return [...out[kind], ...calm, ...extra]
   },
@@ -117,8 +129,8 @@ export const TH: RoomWords = {
   entranceHelp: 'ถ้าไม่รู้ ปล่อยว่างไว้ก่อน แล้วมาใส่ทีหลังได้',
   condoFront: 'หน้าบ้านของคอนโดในหน้านี้คือด้านระเบียงหรือหน้าต่างบานใหญ่ที่สุด',
   addEntrance: 'บางอาจารย์ใช้ทางเข้าหลักของตึกแทน กดแก้ไขแล้วใส่ทิศของทางเข้า จะได้เห็นทั้งสองแบบ',
-  frontsTitle: 'คอนโดดูได้สองแบบ',
-  frontsWhy: 'อาจารย์แต่ละคนนับหน้าคอนโดคนละด้าน ให้เริ่มจากข้อที่สองแบบตรงกันก่อน ข้อที่ไม่ตรงกันให้ยึดด้านระเบียง',
+  frontsTitle: 'คอนโดดูได้หลายแบบ',
+  frontsWhy: (t) => `อาจารย์แต่ละคนนับหน้าคอนโดคนละด้าน ให้เริ่มจากข้อที่ทุกแบบตรงกันก่อน ข้อที่ไม่ตรงกันให้ยึด${main(t)}`,
   same: 'วัดจากด้านไหนก็ได้คำตอบเดียวกัน ไม่ต้องเลือก',
   agree: (t) =>
     [
@@ -126,20 +138,20 @@ export const TH: RoomWords = {
       t.work.length ? `ตรงกันว่าเหมาะกับการทำงานหรือห้องที่ใช้บ่อย: ${list(t.work)}` : '',
       t.quiet.length ? `ตรงกันว่าควรให้เงียบไว้: ${list(t.quiet)}` : '',
     ].filter(Boolean),
-  noAgree: 'สองแบบไม่มีมุมไหนตรงกันเลย ให้ยึดด้านระเบียง',
+  noAgree: (t) => `ไม่มีมุมไหนที่ทุกแบบตรงกันเลย ให้ยึด${main(t)}`,
   byBalcony: 'วัดจากระเบียง',
   byBuilding: 'วัดจากทางเข้าตึก',
+  byDoor: 'วัดจากประตูห้อง',
   sleepRow: 'นอนตรงไหนดี',
   workRow: 'ทำงานตรงไหนดี',
   place: (p) => dir(p),
-  condoReading: (name) => `${name}: ดูจากระเบียงและจากทางเข้าตึก`,
+  condoReading: (name) => `${name}: ดูจากหลายด้าน`,
   condoPlain: (t) => {
-    if (t.same) return ['วัดจากระเบียงหรือทางเข้าตึกก็ได้คำตอบเดียวกัน']
-    const both = [t.sleep.length ? `สองแบบตรงกันว่า${list(t.sleep)}เหมาะกับการนอน` : '', t.work.length ? `${t.sleep.length ? 'และ' : 'สองแบบตรงกันว่า'}${list(t.work)}เหมาะกับการทำงาน` : ''].filter(Boolean)
+    if (t.same) return ['วัดจากด้านไหนของห้องนี้ก็ได้คำตอบเดียวกัน']
+    const both = [t.sleep.length ? `ทุกแบบตรงกันว่า${list(t.sleep)}เหมาะกับการนอน` : '', t.work.length ? `${t.sleep.length ? 'และ' : 'ทุกแบบตรงกันว่า'}${list(t.work)}เหมาะกับการทำงาน` : ''].filter(Boolean)
     return [
-      both.length ? both.join(' ') : 'สองแบบไม่มีมุมนอนหรือมุมทำงานที่ตรงกัน ให้ยึดด้านระเบียง',
-      `วัดจากระเบียง ให้นอน${at(t.balcony.sleep)} และทำงาน${at(t.balcony.work)}`,
-      `วัดจากทางเข้าตึก ให้นอน${at(t.building.sleep)} และทำงาน${at(t.building.work)}`,
+      both.length ? both.join(' ') : `ไม่มีมุมนอนหรือมุมทำงานที่ทุกแบบตรงกัน ให้ยึด${main(t)}`,
+      ...([['ระเบียง', t.balcony], ['ทางเข้าตึก', t.building], ['ประตูห้อง', t.door]] as const).flatMap(([side, a]) => (a ? [`วัดจาก${side} ให้นอน${at(a.sleep)} และทำงาน${at(a.work)}`] : [])),
     ]
   },
   buildingChart: 'ผังที่วัดจากทางเข้าตึก',

@@ -16,11 +16,8 @@ import {
   GOD_PLAIN,
   GROUP_PLAIN,
   PARTNER_PLAIN,
-  SPECIAL_PLAIN,
-  STAGE_PLAIN,
   STEM_PLAIN,
   TENSION_PLAIN,
-  TWELVE_PLAIN,
   VERDICT_CHAPTER,
   VERDICT_LOOKS,
   VERDICT_PLAIN,
@@ -85,7 +82,6 @@ export const EN: SajuWords = {
   stageName: Object.fromEntries(Object.entries(STAGE_KO).map(([k, v]) => [k, v.en])),
   pillarName: { year: PILLAR_KO.year.en, month: PILLAR_KO.month.en, day: PILLAR_KO.day.en, hour: PILLAR_KO.hour.en },
   stageText: STAGE_TEXT,
-  stagePlain: STAGE_PLAIN,
   shinsal12Text: SHINSAL12_TEXT,
   shinsalText: SHINSAL_TEXT,
   relationText: RELATION_TEXT,
@@ -97,8 +93,6 @@ export const EN: SajuWords = {
   godPlain: GOD_PLAIN,
   partnerPlain: PARTNER_PLAIN,
   areaPlain: AREA_PLAIN,
-  specialPlain: SPECIAL_PLAIN,
-  twelvePlain: TWELVE_PLAIN,
   tensionPlain: TENSION_PLAIN,
   verdictPlain: VERDICT_PLAIN,
   yearTip: YEAR_TIP,
@@ -119,12 +113,11 @@ export const EN: SajuWords = {
 
   pillars: {
     title: 'Your eight characters',
-    plainTitle: 'Your core nature',
+    plainTitle: 'Your eight characters',
     p1: (pillars) =>
       `Saju (사주, "four pillars") is the Korean name for the Four Pillars of Destiny. Your pillars are ${pillars}. Korean readers call the day stem the 일간 (日干, "day master"): it stands for you, and every other character is read against it as one of the 십성 (十星, ten gods).`,
     p2: (o) => `Your 일간 is ${o.char}, ${o.ko}: ${o.yang ? 'yang' : 'yin'} ${elKo(o.el)}, the image of ${o.image}. ${o.nature}`,
     p3: (o) => `You were born in ${an(animal[o.branch])} year (${o.tti}띠, ${o.branch}) by the saju calendar, which starts each year at 입춘 (立春, Start of Spring, about 4 February), not at 설날.`,
-    plain1: (image, nature) => `At heart you're like ${image}: ${lowerFirst(nature)}`,
     plain2: (b) => `By birth year you are ${an(animal[b].toLowerCase())} in the zodiac. This tradition starts each year in early February, not on 1 January.`,
     everyday: (b) => `Korean apps that count from lunar New Year may call you ${an(animal[b].toLowerCase())}.`,
     noTime: 'Your birth time is not known, so the parts that speak of children and later life are left out.',
@@ -133,14 +126,13 @@ export const EN: SajuWords = {
     title: 'Character',
     plainTitle: 'Your personality',
     strengths: (st, c) => `Strengths: ${st} Watch for: ${c}`,
-    stage: (o) => `Your day pillar ${o.gz} sits in the 12운성 (十二運星, twelve life stages) stage of ${STAGE_KO[o.stage].ko} (${STAGE_KO[o.stage].hanja}, ${STAGE_KO[o.stage].en.toLowerCase()}): ${o.text}.`,
     groups: (o) => `Of the five 십성 groups, ${groupName(o.first)} leads with ${o.firstPct}% and ${groupName(o.second)} follows with ${o.secondPct}%. ${cap(GROUP_TEXT[o.first].heavy)}.`,
     pattern: (p) => `The month branch decides your 격국 (格局, chart structure): ${p.en} (${p.zh}). ${p.detail}`,
     plainBest: (st, watch) => `Your best qualities: ${lowerFirst(st)} ${watch}`,
   },
   balance: {
     title: 'Five elements and strength',
-    plainTitle: 'Your energy balance',
+    plainTitle: 'How your chart balances',
     elements: (es) =>
       `오행 (五行, five elements) by weighted points: ${es.map((e) => `${elKo(e.element)} ${e.percent}%`).join(', ')}. Counting only the eight visible characters: ${es.map((e) => `${elKo(e.element).slice(0, 1)} ${e.count}`).join(', ')}.`,
     testsIntro: `Korean readers judge strength with three tests before counting points:`,
@@ -180,7 +172,7 @@ export const EN: SajuWords = {
   },
   shinsal: {
     title: 'Symbolic stars',
-    plainTitle: 'Special gifts and quirks',
+    plainTitle: 'Your marker stars',
     intro: (yc, dc) =>
       `신살 (神殺) are symbolic stars. Korean teachers today treat them as seasoning, not the main dish: they colour a chart but never override the elements. The 12신살 (twelve stars) are counted from the 삼합 group of a base branch. The old method uses your year branch ${yc}; many modern Korean readers also use the day branch ${dc}. Both are shown.`,
     carries: (pillar, names, texts) => `${cap(pillar)} carries ${list(names)}: ${texts.join('; ')}.`,
@@ -188,7 +180,7 @@ export const EN: SajuWords = {
       `공망 (空亡, empty branches) by the day pillar: ${o.byDay[0]} and ${o.byDay[1]}; by the year pillar: ${o.byYear[0]} and ${o.byYear[1]}. ${o.hits.length ? `${cap(list(o.hits.map((h) => `your ${h.pillar} ${h.char} is empty by the ${h.by} pillar`)))}. What an empty pillar stands for feels hollow or delayed, though a clash or combination in a later year can "fill" it.` : 'No pillar falls empty, so no area of life is hollowed out.'}`,
     twelve: (o) => `${o.pillar} ${o.char}: ${o.byYear} by year branch, ${o.byDay} by day branch`,
     plainEmpty: (ks) => `${cap(list(ks.map((k) => AREA_PLAIN[k])))} can feel slow or empty at first, though this tends to ease with time.`,
-    plainNone: 'No special signs stand out, so your story is told mainly by your core nature and balance.',
+    plainNone: 'No special signs stand out, so your birth day tells most of your story.',
   },
   work: {
     title: 'Work and calling',
@@ -226,14 +218,12 @@ export const EN: SajuWords = {
       `Your spouse palace is touched by ${list(rels)}. ${tension ? 'Expect some friction or change at home; space, patience and clear roles help the bond last.' : 'This supports harmony at home.'}`,
     noDayRel: 'Nothing clashes or combines with your spouse palace, so home life is fairly settled.',
     peach: 'Peach blossom stars (도화, 홍염) in the chart add charm and attention from others.',
-    noPeach: 'No peach blossom star: love grows from trust and shared life rather than instant attraction.',
     plain1: (o) =>
       `In love you tend to find ${PARTNER_PLAIN[o.god]}.${o.central ? ' Partnership is a central theme in your life.' : o.none ? ' Love often arrives with good timing in particular years rather than being there all along.' : ''}`,
     plainFriction: 'Home life can bring some friction or change. Give each other space and agree clear roles, and the bond lasts.',
     plainHarmony: 'Your home life has a natural harmony.',
     plainSettled: 'Home life tends to be fairly settled.',
     plainCharm: 'You also have a natural charm that draws attention.',
-    plainTrust: 'Love grows best from trust and shared everyday life rather than instant sparks.',
   },
   health: {
     title: 'Health tendencies',

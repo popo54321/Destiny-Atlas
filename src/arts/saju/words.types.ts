@@ -102,7 +102,6 @@ export interface SajuWords {
   /** "Year", "Month" and so on, under the Korean pillar names in the chart table. */
   pillarName: Record<PillarKey, string>
   stageText: Record<string, string>
-  stagePlain: Record<string, string>
   shinsal12Text: Record<Shinsal12, string>
   shinsalText: Record<string, string>
   relationText: Record<string, string>
@@ -114,8 +113,6 @@ export interface SajuWords {
   godPlain: Record<TenGod, string>
   partnerPlain: Record<TenGod, string>
   areaPlain: Record<PillarKey, string>
-  specialPlain: Record<string, string>
-  twelvePlain: Record<string, string>
   tensionPlain: Record<string, string>
   verdictPlain: Record<Verdict, string>
   yearTip: Record<Verdict, string>
@@ -144,7 +141,6 @@ export interface SajuWords {
     p1: (pillars: string) => string
     p2: (o: { char: string; ko: string; yang: boolean; el: Element; image: string; nature: string }) => string
     p3: (o: { branch: Branch; tti: string }) => string
-    plain1: (image: string, nature: string) => string
     plain2: (b: Branch) => string
     /** For a birth between 입춘 and lunar New Year: the animal everyday Korea goes by. */
     everyday: (b: Branch) => string
@@ -154,7 +150,6 @@ export interface SajuWords {
     title: string
     plainTitle: string
     strengths: (strengths: string, cautions: string) => string
-    stage: (o: { gz: string; stage: string; text: string }) => string
     groups: (o: { first: Structure; firstPct: number; second: Structure; secondPct: number }) => string
     pattern: (p: Pattern, f: PatternFacts) => string
     plainBest: (strengths: string, watch: string) => string
@@ -238,13 +233,11 @@ export interface SajuWords {
     dayRel: (rels: string[], tension: boolean) => string
     noDayRel: string
     peach: string
-    noPeach: string
     plain1: (o: { god: TenGod; central: boolean; none: boolean }) => string
     plainFriction: string
     plainHarmony: string
     plainSettled: string
     plainCharm: string
-    plainTrust: string
   }
   health: {
     title: string

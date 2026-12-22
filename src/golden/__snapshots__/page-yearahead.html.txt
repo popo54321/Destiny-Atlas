@@ -2313,7 +2313,7 @@
 <span class="ya-date">6 Feb 2027</span>
 <span class="ya-art-name">Zi Wei</span>
 <span class="small">
-<b>Lunar New Year: the year brings money and earning to the fore<!-- -->.</b> This part of your life covers how you earn, handle and spend money.<span class="muted ya-term">Year palace (流年) 財帛, Wealth</span>
+<b>Lunar New Year: the year brings money and earning to the fore<!-- -->.</b> This part of your life covers how you earn, handle and spend money. On the whole it is a good year.<span class="muted ya-term">Year palace (流年) 財帛, Wealth</span>
 </span>
 </li>
 <li>
@@ -4744,7 +4744,7 @@
 <span class="ya-date">6 Feb 2027</span>
 <span class="ya-art-name">Zi Wei</span>
 <span class="small">
-<b>Lunar New Year: the year brings money and earning to the fore<!-- -->.</b> This part of your life covers how you earn, handle and spend money.<span class="muted ya-term">Year palace (流年) 財帛, Wealth</span>
+<b>Lunar New Year: the year brings money and earning to the fore<!-- -->.</b> This part of your life covers how you earn, handle and spend money. On the whole it is a good year.<span class="muted ya-term">Year palace (流年) 財帛, Wealth</span>
 </span>
 </li>
 <li>

@@ -1,11 +1,14 @@
 import { Lunar } from 'lunar-typescript'
 import { yearIn } from '../../i18n/dates.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
+import type { ReadingTone } from '../../core/tone/index.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
+import { areaText, reachText, type Said } from './areas.ts'
+import { decadeOverlaps, halfOf, judgeYear, kindTerm, movingStars, overlaps, wordTone, yearArea, yearAreas, type YearArea } from './layers.ts'
 import { findPatterns } from './patterns.ts'
 import { NOTABLE_MINOR } from './texts.ts'
 import { EN, ZIWEI_WORDS, type ZiweiWords } from './words.ts'
-import { PALACE_NAMES, lunarOf, sanFang, type ZiweiChart, type ZiweiPalace } from './chart.ts'
+import { PALACE_NAMES, lunarOf, palaceOf, sanFang, type PalaceName, type ZiweiChart, type ZiweiPalace } from './chart.ts'
 import { HUAS, MAIN_STARS, mod, type MainStar, type StarPlacement } from './stars.ts'
 import { huaOf, periodFor, type HuaPlace, type Period } from './flow.ts'
 
@@ -181,7 +184,7 @@ function decadeText(c: ZiweiChart, pos: number, w: ZiweiWords): string[] {
   const p = c.palaces[pos]
   const d = p.decade!
   const ms = mains(p)
-  const starTone = ms.length ? D.tone(ms.map((s) => `${s.name}${s.brightness ? ` ${s.brightness}` : ''} (${w.mainStar[s.name].gloss})`)) : D.toneEmpty(c.palaces[mod(pos + 6)].name)
+  const starTone = ms.length ? D.tone(ms.map((s) => `${s.name}${s.brightness ? ` ${s.brightness}` : ''} (${w.mainStar[s.name].gloss})`)) : D.toneEmpty(c.palaces[mod(pos + 6)].name, speaking(c, p).map((s) => s.name))
   const hua = huaOf(c, p.stem)
   const where = (h: HuaPlace) => (h.pos >= 0 ? w.palaceRef(c.palaces[h.pos].name) : D.outside)
   const lu = hua[0]
@@ -195,26 +198,55 @@ function decadeText(c: ZiweiChart, pos: number, w: ZiweiWords): string[] {
 function decadePlain(c: ZiweiChart, pos: number, w: ZiweiWords): string[] {
   const p = c.palaces[pos]
   const d = p.decade!
-  const s = mains(p)[0]
+  const s = speaking(c, p)[0] as StarPlacement & { name: MainStar }
   const hua = huaOf(c, p.stem)
   const lu = hua[0].pos >= 0 ? c.palaces[hua[0].pos] : undefined
   const ji = hua[3].pos >= 0 ? c.palaces[hua[3].pos] : undefined
+  const half = halfOf(c, pos)
+  const first = c.input.lunarYear + d.start - 1
+  const meets = decadeOverlaps(c, p.stem)
+  // An area the birth chart already speaks of gets the line that joins the two; the rest as before.
+  const told = (q?: ZiweiPalace) => !!q && meets.some((o) => o.pos === q.pos)
+  const luOnly = lu && !told(lu) ? area(lu, w) : undefined
+  const jiOnly = ji && !told(ji) ? area(ji, w) : undefined
   return [
-    w.decade.plain1({ years: yearsOf(c, d.start, d.end, w), period: w.plainPeriod(p.name), gift: s ? w.plainStar[s.name].gift : undefined }),
-    w.decade.plain2(lu ? area(lu, w) : undefined, ji ? area(ji, w) : undefined),
+    [w.decade.plain1({ years: yearsOf(c, d.start, d.end, w), period: w.plainPeriod(p.name), gift: w.plainStar[s.name].gift, lent: !mains(p).length }), half ? w.layer.half.ten(half === 'first', half === 'first' ? first + 4 : first + 5) : ''].filter(Boolean).join(' '),
+    [luOnly || jiOnly ? w.decade.plain2(luOnly, jiOnly) : '', ...meets.map((o) => w.layer.meet(o.id, c.palaces[o.pos].name, true))].filter(Boolean).slice(0, 2).join(' '),
   ]
 }
 
-function yearTone(c: ZiweiChart, per: Period): 'favourable' | 'challenging' | 'mixed' {
-  const tri = sanFang(per.year)
-  let s = 0
-  const lu = per.yearHua[0]
-  const ji = per.yearHua[3]
-  if (tri.includes(lu.pos)) s++
-  if (ji.pos === per.year) s -= 2
-  else if (tri.includes(ji.pos)) s--
-  if (c.palaces[per.year].stars.some((x) => x.hua === '忌')) s--
-  return s > 0 ? 'favourable' : s < 0 ? 'challenging' : 'mixed'
+/** The year's word as the card's colour. */
+const READING_TONE: Record<'good' | 'mixed' | 'hard', ReadingTone> = { good: 'favourable', mixed: 'mixed', hard: 'challenging' }
+
+/** Where birth, ten years and year meet, in plain sentences, and where the year's luck and snag fall when no line has said it. */
+export function meetLines(c: ZiweiChart, per: Period, w: ZiweiWords): string[] {
+  const L = w.layer
+  const name = (pos: number) => c.palaces[pos].name
+  const found = overlaps(c, per)
+  const lu = per.yearHua[0].pos
+  const ji = per.yearHua[3].pos
+  if (lu === ji) return [L.both(name(lu))]
+  const said = new Set<number>()
+  const out: string[] = []
+  // One line for an area. What holds for all ten years is told with the ten years.
+  for (const o of found.filter((x) => !x.allTen).slice(0, 3)) {
+    if (said.has(o.pos)) continue
+    said.add(o.pos)
+    out.push(o.id === 'doubleLu' && found.some((x) => x.id === 'jiOnLu' && x.pos === o.pos) ? L.luHeld(name(o.pos)) : L.meet(o.id, name(o.pos)))
+  }
+  if (!said.has(lu)) out.push(L.lu(name(lu)))
+  if (!said.has(ji)) out.push(L.ji(name(ji)))
+  return out.slice(0, 3)
+}
+
+/** An area's facts in one line, at most two of them. */
+export function yearAreaFacts(a: YearArea, w: ZiweiWords): string {
+  const L = w.layer
+  const [x, y] = a.mark === 'care' || a.mark === 'slow' ? [a.bad, a.good] : [a.good, a.bad]
+  const first = x[0] ?? y[0]
+  if (!first) return L.quiet
+  if (x[0] && y[0]) return L.join(L.fact[x[0]], L.fact[y[0]], y[0] !== 'rest' && y[0] !== 'trip')
+  return x[1] ? L.join(L.fact[first], L.fact[x[1]], false) : L.fact[first]
 }
 
 function yearSection(c: ZiweiChart, per: Period, id: string, thisYear: boolean, w: ZiweiWords, lang: Lang): ReadingSection {
@@ -223,21 +255,38 @@ function yearSection(c: ZiweiChart, per: Period, id: string, thisYear: boolean, 
   const start = Lunar.fromYmd(per.lunarYear, 1, 1).getSolar()
   const end = Lunar.fromYmd(per.lunarYear + 1, 1, 1).getSolar().next(-1)
   const fmt = (s: typeof start) => w.date(s.getDay(), s.getMonth(), s.getYear())
-  const ms = mains(p)
   const gz = `${per.yearStem}${per.yearBranch}`
+  const v = judgeYear(c, per)
   const paragraphs = [
-    Y.p1({ gz, start: fmt(start), end: fmt(end), age: per.age, label: palaceLabel(p, w), branch: p.branch, period: w.palace[p.name].period, stars: ms.map((s) => s.name), colour: ms.length ? w.mainStar[ms[0].name].in['命宮'] : '' }),
+    Y.p1({ gz, start: fmt(start), end: fmt(end), age: per.age, label: palaceLabel(p, w), branch: p.branch, period: w.palace[p.name].period, stars: mains(p).map((s) => s.name) }),
     Y.hua(per.yearStem, per.yearHua.map((h) => Y.huaItem(h.hua, h.star, c.palaces[h.pos].name, w.palace[c.palaces[h.pos].name].hua[h.hua]))),
   ]
   if (per.minor !== undefined) paragraphs.push(Y.minor(palaceLabel(c.palaces[per.minor], w), w.palace[c.palaces[per.minor].name].period))
   if (per.decade) paragraphs.push(Y.inDecade(!!per.decade.childhood, c.palaces[per.decade.pos].name))
-  const tone = yearTone(c, per)
-  const lu = c.palaces[per.yearHua[0].pos]
-  const ji = c.palaces[per.yearHua[3].pos]
-  const plain = [Y.plain1({ start: fmt(start), end: fmt(end), period: w.plainPeriod(p.name), tone }), Y.plain2(area(lu, w), area(ji, w), w.plainCare(ji.name))]
-  if (per.minor !== undefined && per.minor !== per.year) plain.push(Y.plainMinor(area(c.palaces[per.minor], w)))
-  return { id, title: Y.title(thisYear, gz), native: `流年 ${yearIn(per.lunarYear, lang)}`, paragraphs, tone, plainTitle: Y.plainTitle(thisYear), plain }
+  paragraphs.push(w.layer.how(v), ...overlaps(c, per).map((o) => w.layer.meetTerm(o.id, palaceLabel(c.palaces[o.pos], w))))
+  const plain = [Y.plain1({ start: fmt(start), end: fmt(end), period: w.plainPeriod(p.name), word: w.layer.word[v.word] }), meetLines(c, per, w).join(' ')]
+  if (per.minor !== undefined && per.minor !== per.year) plain.push(Y.plainMinor(area(c.palaces[per.minor], w), halfOf(c, per.minor)))
+  return { id, title: Y.title(thisYear, gz), native: `流年 ${yearIn(per.lunarYear, lang)}`, paragraphs, tone: READING_TONE[wordTone(v.word)], plainTitle: Y.plainTitle(thisYear), plain }
 }
+
+/** Love, work and money in this year's own boxes and in next year's; every area is in the detail. */
+function yearAreasSection(c: ZiweiChart, now: Period, next: Period, w: ZiweiWords): ReadingSection {
+  const L = w.layer
+  const line = (per: Period, n: PalaceName) => {
+    const a = yearArea(c, per, n)
+    return { lead: L.lead[a.mark], facts: yearAreaFacts(a, w) }
+  }
+  const terms = (per: Period) => {
+    const stars = Object.entries(movingStars(per.yearStem, per.yearBranch))
+    const at = (pos: number) => [...stars.filter(([, x]) => x === pos).map(([s]) => s), ...per.yearHua.filter((h) => h.pos === pos).map((h) => `${h.star}化${h.hua}`)]
+    return [L.moving(`${per.yearStem}${per.yearBranch}`, stars.map(([s, pos]) => L.movingItem(s, c.palaces[pos].name))), ...yearAreas(c, per).map((a) => L.areaTerm(a.name, c.palaces[a.pos].branch, L.mark[a.mark], at(a.pos)))]
+  }
+  return { id: 'yearareas', title: L.areasTitle, native: '流年十二宮', paragraphs: [], bullets: [...terms(now), ...terms(next)], plainTitle: L.areasPlainTitle, plain: BIG_THREE.map((n) => L.twoYears(n, line(now, n), line(next, n))) }
+}
+
+const BIG_THREE: PalaceName[] = ['夫妻', '官祿', '財帛']
+/** The other areas a reader asks about, told in the detail and in each box of the board. */
+const REST: PalaceName[] = ['田宅', '父母', '子女', '兄弟', '福德']
 
 export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang = 'en'): Reading {
   const w = pick(ZIWEI_WORDS, lang)
@@ -288,8 +337,6 @@ export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang
   const ranked = c.palaces.filter((p) => p.name !== '命宮' && p !== care).map((p) => ({ p, n: areaScore(c, p) })).sort((a, b) => b.n - a.n)
   const good = ranked.filter((x) => x.n > 0).slice(0, 2).map((x) => x.p)
   const second = ranked.filter((x) => x.n < 0 && !x.p.stars.some((s) => s.hua === '祿')).at(-1)?.p
-  const spouse = c.palaces.find((p) => p.name === '夫妻')!
-  const career = c.palaces.find((p) => p.name === '官祿')!
   sections.push({
     id: 'palaces',
     title: w.palaces.title,
@@ -299,8 +346,17 @@ export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang
     plain: [
       good.length ? w.palaces.strong(area(good[0], w), good[1] ? area(good[1], w) : undefined, areaLine(c, good[0], w)) : w.palaces.noStrong,
       [w.palaces.hard(care.name === '命宮' ? w.palaces.self : area(care, w), w.plainCare(care.name), helped(care)), second ? w.palaces.second(area(second, w), strainOf(second, w)) : ''].filter(Boolean).join(' '),
-      w.palaces.loveWork(areaLine(c, spouse, w), areaLine(c, career, w)),
     ],
+  })
+  const said: Said = new Set()
+  sections.push({
+    id: 'areas',
+    title: w.areas.title,
+    native: '三方四正',
+    paragraphs: BIG_THREE.map((n) => reachText(c, palaceOf(c, n), w)),
+    bullets: REST.map((n) => `${w.plainArea[n].short}: ${areaText(c, palaceOf(c, n), w)}`),
+    plainTitle: w.areas.plainTitle,
+    plain: BIG_THREE.map((n) => areaText(c, palaceOf(c, n), w, said)),
   })
   sections.push(huaSection(c, w))
 
@@ -346,7 +402,8 @@ export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang
     })
   }
   sections.push(yearSection(c, per, 'year', true, w, lang))
-  sections.push(yearSection(c, periodFor(c, now.year + 1), 'nextyear', false, w, lang))
+  const after = periodFor(c, now.year + 1)
+  sections.push(yearSection(c, after, 'nextyear', false, w, lang), yearAreasSection(c, per, after, w))
 
   const A = w.advice
   const lu = c.palaces.find((p) => p.stars.some((s) => s.hua === '祿'))!
@@ -356,15 +413,22 @@ export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang
     id: 'advice',
     title: A.title,
     native: '建議',
-    paragraphs: [A.build(core.map((s) => A.buildItem(s.name, w.strengthBrief[s.name]))), A.luck(lu.name, w.palace[lu.name].theme), A.lesson(ji.name, w.palace[ji.name].theme), A.note],
+    paragraphs: [A.build(core.map((s) => A.buildItem(s.name, w.strengthBrief[s.name]))), A.luck(lu.name, w.palace[lu.name].theme), A.lesson(ji.name, w.palace[ji.name].theme, w.layer.careDo[ji.name]), A.note],
     plainTitle: A.plainTitle,
-    plain: [A.plain1(gifts(core, w)), lu === ji ? A.plainBoth(area(lu, w)) : A.plain2(area(lu, w), area(ji, w)), A.plain3(cs[0]?.tip)],
+    plain: [A.plain1(gifts(core, w)), lu === ji ? A.plainBoth(area(lu, w), w.layer.careDo[ji.name]) : A.plain2(area(lu, w), area(ji, w), w.layer.careDo[ji.name]), A.plain3(cs[0]?.tip)],
   })
 
   const borrowed = !mains(ming).length
   const headline = w.headline({ branch: ming.branch, stars: core.map((s) => s.name).join(' '), borrowed, bureau: c.bureau.name, body: body.name })
   const plainHeadline = w.plainHeadline({ borrowed, who: who(core, w), body: body.name })
   return { system: 'ziwei', headline, plainHeadline, sections }
+}
+
+/** How the three layers of a year meet, for the copied chart data. */
+function layerNote(c: ZiweiChart, per: Period): string {
+  const v = judgeYear(c, per)
+  const meets = overlaps(c, per).map((o) => `${{ doubleLu: 'ten-year 化祿 and year 化祿 together', doubleJi: 'ten-year 化忌 and year 化忌 together', jiOnLu: 'later 化忌 on or opposite an earlier 化祿', jiOnJi: 'later 化忌 on the birth 化忌' }[o.id]} in ${c.palaces[o.pos].name}`)
+  return `birth ${v.birth}, ten years ${v.ten ?? 'not started'}, year ${v.year}${kindTerm(v.term) ? ` (${v.term})` : ''}${meets.length ? `; ${meets.join('; ')}` : ''}`
 }
 
 export function ziweiText(c: ZiweiChart, name?: string, today: Date = new Date()): string {
@@ -383,7 +447,7 @@ export function ziweiText(c: ZiweiChart, name?: string, today: Date = new Date()
   for (const y of [now.year, now.year + 1]) {
     const per = periodFor(c, y)
     lines.push(
-      `Lunar year ${y} ${per.yearStem}${per.yearBranch} (nominal age ${per.age}): 流年 palace ${c.palaces[per.year].name} (${c.palaces[per.year].branch})${per.decade ? `; 大限 in ${c.palaces[per.decade.pos].name}` : ''}${per.minor !== undefined ? `; 小限 in ${c.palaces[per.minor].name}` : ''}; 流年四化 ${per.yearHua.map((h) => `${h.star}化${h.hua}→${c.palaces[h.pos].name}`).join(', ')}`,
+      `Lunar year ${y} ${per.yearStem}${per.yearBranch} (nominal age ${per.age}): 流年 palace ${c.palaces[per.year].name} (${c.palaces[per.year].branch})${per.decade ? `; 大限 in ${c.palaces[per.decade.pos].name}` : ''}${per.minor !== undefined ? `; 小限 in ${c.palaces[per.minor].name}` : ''}; 流年四化 ${per.yearHua.map((h) => `${h.star}化${h.hua}→${c.palaces[h.pos].name}`).join(', ')}; ${layerNote(c, per)}`,
     )
   }
   return lines.join('\n')

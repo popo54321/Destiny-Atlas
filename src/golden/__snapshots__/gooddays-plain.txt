@@ -85,10 +85,10 @@
     22:14-23:18 fair Moon hour ⟨planetary hour, night hour 5⟩ | Moon: journeys, the public, home matters | Moon hour: good for home, family, short trips and dealing with the public.
     23:18-00:00 poor Saturn hour, on past midnight ⟨planetary hour, night hour 6⟩ | Saturn is a harsh planet: delays, burdens, endings ⟨malefic⟩ | Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.
   [ninestar] Fair 0.5
-    + The demon stays at home today and troubles nobody, so it is lucky for almost everything. ⟨鬼宿日⟩
+    + The demon stays at home today and troubles nobody, so it is lucky for almost everything. ⟨鬼宿日 28-day lucky day⟩
     + The day's energy supports you. ⟨day star 八白土星, your main star 六白金星 (九星 Nine Star Ki)⟩
-    ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Buddha’s death⟩
-    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Buddha’s death⟩
+    ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Butsumetsu⟩
+    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Butsumetsu⟩
     00:00-01:00 poor Rat hour, from 23:00 the night before ⟨子の刻⟩ | Unlucky all day ⟨仏滅⟩ | An unlucky window: put off celebrations and new starts.
     01:00-03:00 poor Ox hour ⟨丑の刻⟩ | Unlucky all day ⟨仏滅⟩ | An unlucky window: put off celebrations and new starts.
     03:00-05:00 poor Tiger hour ⟨寅の刻⟩ | Unlucky all day ⟨仏滅⟩ | An unlucky window: put off celebrations and new starts.
@@ -1171,8 +1171,8 @@
     23:20-00:00 good Venus hour, on past midnight ⟨planetary hour, night hour 6⟩ | Venus suits this: love, marriage, beauty, pleasure | Venus hour: good for love, art, parties, beauty and buying luxuries.
   [ninestar] Fair -1.5
     + The day's energy supports you. ⟨day star 五黄土星, your main star 六白金星 (九星 Nine Star Ki)⟩
-    ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Buddha’s death⟩
-    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Buddha’s death⟩
+    ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Butsumetsu⟩
+    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Butsumetsu⟩
     00:00-01:00 poor Rat hour, from 23:00 the night before ⟨子の刻⟩ | Unlucky all day ⟨仏滅⟩ | An unlucky window: put off celebrations and new starts.
     01:00-03:00 poor Ox hour ⟨丑の刻⟩ | Unlucky all day ⟨仏滅⟩ | An unlucky window: put off celebrations and new starts.
     03:00-05:00 poor Tiger hour ⟨寅の刻⟩ | Unlucky all day ⟨仏滅⟩ | An unlucky window: put off celebrations and new starts.
@@ -1346,7 +1346,7 @@
     22:14-23:18 fair ชั่วโมงของดาวจันทร์ ⟨ชั่วโมงดาว ชั่วโมงกลางคืนที่ 5⟩ | ดาวจันทร์: การเดินทาง การพบผู้คน และเรื่องบ้าน | ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ๆ และงานที่ต้องเจอคนมาก
     23:18-00:00 poor ชั่วโมงของดาวเสาร์ ต่อเลยเที่ยงคืน ⟨ชั่วโมงดาว ชั่วโมงกลางคืนที่ 6⟩ | ช่วงนี้ต้องระวัง: ความล่าช้า ภาระ และการปิดฉาก ⟨บาปเคราะห์⟩ | ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้
   [ninestar] Fair 0.5
-    + วันนี้ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง ⟨鬼宿日⟩
+    + วันนี้ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง ⟨鬼宿日 วันดีรอบ 28 วัน⟩
     + วันนี้หนุนดวงคุณ ⟨ดาวประจำวัน 八白土星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
     ! วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย ⟨仏滅 (วันบุทสึเมตสึ)⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงที่ถือว่าดีของวันนี้ในรอบหกวันได้คะแนนมาก ⟨刻 六曜 仏滅 (วันบุทสึเมตสึ)⟩
@@ -2553,9 +2553,9 @@
     slots: 00:00-00:21 good, 00:21-01:24 fair, 01:24-02:27 good, 02:27-03:31 poor, 03:31-04:34 good, 04:34-05:37 poor, 05:37-06:41 fair, 06:41-07:38 good, 07:38-08:34 fair, 08:34-09:31 good, 09:31-10:27 poor, 10:27-11:24 poor, 11:24-12:21 poor, 12:21-13:17 poor, 13:17-14:14 poor, 14:14-15:11 poor, 15:11-16:07 poor, 16:07-17:04 poor, 17:04-17:16 poor, 17:16-18:01 good, 18:01-19:04 poor, 19:04-20:08 fair, 20:08-21:11 good, 21:11-22:14 fair, 22:14-23:18 good, 23:18-00:00 poor
   [ninestar] Avoid -99
     + The day's energy supports you. ⟨day star 八白土星, your main star 六白金星 (九星 Nine Star Ki)⟩
-    ! The unluckiest day of the six-day cycle: no weddings or engagements. ⟨仏滅 Buddha’s death⟩
-    ! Lucky for almost everything else, but many people avoid weddings and engagements today. ⟨鬼宿日⟩
-    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Buddha’s death⟩
+    ! The unluckiest day of the six-day cycle: no weddings or engagements. ⟨仏滅 Butsumetsu⟩
+    ! Lucky for almost everything else, but many people avoid weddings and engagements today. ⟨鬼宿日 28-day lucky day⟩
+    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Butsumetsu⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
   [saju] Fair 1
     + The Korean almanac rates today good for contracts, engagements and weddings, hiring, buying animals. ⟨12직 정 定 (Settle)⟩
@@ -2925,8 +2925,8 @@
     slots: 00:00-00:23 good, 00:23-01:27 poor, 01:27-02:30 fair, 02:30-03:33 good, 03:33-04:36 fair, 04:36-05:40 good, 05:40-06:43 poor, 06:43-07:40 good, 07:40-08:36 poor, 08:36-09:33 fair, 09:33-10:30 good, 10:30-11:27 fair, 11:27-12:24 good, 12:24-13:20 poor, 13:20-14:17 good, 14:17-15:14 poor, 15:14-16:11 fair, 16:11-17:07 good, 17:07-18:04 fair, 18:04-19:08 good, 19:08-20:11 poor, 20:11-21:14 good, 21:14-22:17 poor, 22:17-23:20 fair, 23:20-00:00 good
   [ninestar] Avoid -99
     + The day's energy supports you. ⟨day star 五黄土星, your main star 六白金星 (九星 Nine Star Ki)⟩
-    ! The unluckiest day of the six-day cycle: no weddings or engagements. ⟨仏滅 Buddha’s death⟩
-    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Buddha’s death⟩
+    ! The unluckiest day of the six-day cycle: no weddings or engagements. ⟨仏滅 Butsumetsu⟩
+    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Butsumetsu⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
   [saju] Fair 1
     + A day free of the wandering spirit. ⟨손 없는 날, lunar day 30⟩
@@ -2991,7 +2991,7 @@
   [ninestar] Avoid -99
     + วันนี้หนุนดวงคุณ ⟨ดาวประจำวัน 八白土星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
     ! วันที่ควรเลี่ยงที่สุดในรอบหกวัน ไม่จัดงานแต่งและงานหมั้น ⟨仏滅 (วันบุทสึเมตสึ)⟩
-    ! เรื่องอื่นดีเกือบหมด แต่หลายคนเลี่ยงงานแต่งและงานหมั้นวันนี้ ⟨鬼宿日⟩
+    ! เรื่องอื่นดีเกือบหมด แต่หลายคนเลี่ยงงานแต่งและงานหมั้นวันนี้ ⟨鬼宿日 วันดีรอบ 28 วัน⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงที่ถือว่าดีของวันนี้ในรอบหกวันได้คะแนนมาก ⟨刻 六曜 仏滅 (วันบุทสึเมตสึ)⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
   [saju] Fair 1
@@ -3426,12 +3426,12 @@
     slots note: Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle. ⟨planetary hours, Moon void of course⟩
     slots: 00:00-00:21 good, 00:21-01:24 fair, 01:24-02:27 good, 02:27-03:31 poor, 03:31-04:34 good, 04:34-05:37 poor, 05:37-06:41 fair, 06:41-07:38 good, 07:38-08:34 fair, 08:34-09:31 good, 09:31-10:27 poor, 10:27-11:24 poor, 11:24-12:21 poor, 12:21-13:17 poor, 13:17-14:14 poor, 14:14-15:11 poor, 15:11-16:07 poor, 16:07-17:04 poor, 17:04-17:16 poor, 17:16-18:01 good, 18:01-19:04 poor, 19:04-20:08 fair, 20:08-21:11 good, 21:11-22:14 fair, 22:14-23:18 good, 23:18-00:00 poor
   [ninestar] Fair -0.5
-    + The demon stays at home today and troubles nobody, so it is lucky for almost everything. ⟨鬼宿日⟩
+    + The demon stays at home today and troubles nobody, so it is lucky for almost everything. ⟨鬼宿日 28-day lucky day⟩
     + The day's energy supports you. ⟨day star 八白土星, your main star 六白金星 (九星 Nine Star Ki)⟩
     + The old almanac calls this a good day to move house. ⟨十二直 定 Settle⟩
-    ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Buddha’s death⟩
+    ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Butsumetsu⟩
     ! No direction is lucky for you both this year and this month, so a move now goes against your Japanese stars. ⟨九星 Nine Star Ki⟩
-    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Buddha’s death⟩
+    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Butsumetsu⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
   [saju] Avoid -2
     + A good day in the Korean almanac’s 12-day cycle (good for contracts, engagements and weddings, hiring, buying animals). ⟨12직 정 定 (Settle)⟩
@@ -3827,9 +3827,9 @@
     slots: 00:00-00:23 good, 00:23-01:27 poor, 01:27-02:30 fair, 02:30-03:33 good, 03:33-04:36 fair, 04:36-05:40 good, 05:40-06:43 poor, 06:43-07:40 good, 07:40-08:36 poor, 08:36-09:33 fair, 09:33-10:30 good, 10:30-11:27 fair, 11:27-12:24 good, 12:24-13:20 poor, 13:20-14:17 good, 14:17-15:14 poor, 15:14-16:11 fair, 16:11-17:07 good, 17:07-18:04 fair, 18:04-19:08 good, 19:08-20:11 poor, 20:11-21:14 good, 21:14-22:17 poor, 22:17-23:20 fair, 23:20-00:00 good
   [ninestar] Avoid -3.5
     + The day's energy supports you. ⟨day star 五黄土星, your main star 六白金星 (九星 Nine Star Ki)⟩
-    ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Buddha’s death⟩
+    ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Butsumetsu⟩
     ! No direction is lucky for you both this year and this month, so a move now goes against your Japanese stars. ⟨九星 Nine Star Ki⟩
-    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Buddha’s death⟩
+    slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Butsumetsu⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
   [saju] Good 4
     + A day free of the wandering spirit: the day Koreans choose for moving (expect moving firms to be busy and dearer). ⟨손 없는 날, lunar day 30⟩
@@ -3896,7 +3896,7 @@
     slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 12 ช่วงเท่าๆ กัน นับจากพระอาทิตย์ขึ้นและตก แต่ละช่วงมีดาวประจำ ช่วงไหนดาวเข้ากับเรื่องที่จะทำจะได้คะแนนมาก ส่วนช่วงที่ไม่เหมาะเริ่มเรื่องใหม่จะได้น้อยลง ⟨ชั่วโมงดาว ดวงจันทร์ว่างราศี⟩
     slots: 00:00-00:21 good, 00:21-01:24 fair, 01:24-02:27 good, 02:27-03:31 poor, 03:31-04:34 good, 04:34-05:37 poor, 05:37-06:41 fair, 06:41-07:38 good, 07:38-08:34 fair, 08:34-09:31 good, 09:31-10:27 poor, 10:27-11:24 poor, 11:24-12:21 poor, 12:21-13:17 poor, 13:17-14:14 poor, 14:14-15:11 poor, 15:11-16:07 poor, 16:07-17:04 poor, 17:04-17:16 poor, 17:16-18:01 good, 18:01-19:04 poor, 19:04-20:08 fair, 20:08-21:11 good, 21:11-22:14 fair, 22:14-23:18 good, 23:18-00:00 poor
   [ninestar] Fair -0.5
-    + วันนี้ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง ⟨鬼宿日⟩
+    + วันนี้ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง ⟨鬼宿日 วันดีรอบ 28 วัน⟩
     + วันนี้หนุนดวงคุณ ⟨ดาวประจำวัน 八白土星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
     + ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน ⟨十二直 定 (ลงตัว)⟩
     ! วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย ⟨仏滅 (วันบุทสึเมตสึ)⟩

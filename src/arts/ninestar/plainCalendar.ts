@@ -24,7 +24,7 @@ export const MARK_SHORT: Record<string, Tr> = {
   不成就日: { en: 'Plans fail', th: 'ไม่สำเร็จ' },
   三隣亡: { en: 'No building', th: 'งดก่อสร้าง' },
   甲子の日: { en: 'New round, wealth', th: 'โชคเรื่องเงิน' },
-  鬼宿日: { en: 'Demon stays home', th: 'ยักษ์อยู่บ้าน' },
+  鬼宿日: { en: '28-day lucky day', th: 'วันดีรอบ 28 วัน' },
 }
 
 /** A word short enough for a day on a phone (the month grid), and what it means for the list under the grid. */

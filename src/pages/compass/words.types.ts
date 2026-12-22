@@ -67,11 +67,10 @@ export interface CompassWords {
   answerTitle: (front: string, deg: string) => string
   answerBack: (back: string) => string
   moneyLine: (places: string) => string
-  moneyNone: string
+  moneyNone: (places: string) => string
   /** The money part has a troubled star beside it: use it, but no drilling. */
   touchyLine: (places: string) => string
   restLine: (places: string) => string
-  restNone: string
   quietLine: (places: string) => string
   layout: string
   /** The Eight Mansions check against the person chosen in the header. */

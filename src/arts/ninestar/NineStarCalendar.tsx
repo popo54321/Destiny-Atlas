@@ -4,6 +4,7 @@ import { KEYS, useMonthState } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import Board from './Board.tsx'
+import { LuckyDays } from './LuckyDays.tsx'
 import { STARS, board, dayDirections, monthPeriod, nineStarChart, nineStarMonth, relation, boardsOn, type DayInfo, type NineStarChart } from './ninestar.ts'
 import { starName } from './reading.ts'
 import { CHOKU_TEXT, MARK_TEXT, ROKUYO_TEXT, SPELL_TEXT } from './texts.ts'
@@ -96,6 +97,7 @@ export default function NineStarCalendar({ day: hook }: { day?: CalendarDayHook 
           </>
         )}
       </p>
+      <LuckyDays />
       <div className="grid">
         {WEEK[lang].map((d) => (
           <div key={d} className="wd">{d}</div>

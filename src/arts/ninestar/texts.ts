@@ -140,7 +140,7 @@ export const ROKUYO_TEXT: Record<string, { en: string; text: string }> = {
   先勝: { en: 'first wins', text: 'lucky in the morning, unlucky in the afternoon; act early' },
   友引: { en: 'pulling friends', text: 'good in the morning and evening, bad at noon; good for celebrations, avoided for funerals' },
   先負: { en: 'first loses', text: 'unlucky in the morning, fine in the afternoon; keep quiet and wait' },
-  仏滅: { en: 'Buddha\'s death', text: 'the least lucky day; avoid celebrations and new starts' },
+  仏滅: { en: 'butsumetsu', text: 'the least lucky day; avoid celebrations and new starts' },
 }
 
 export const MARK_TEXT: Record<string, { en: string; good: boolean; text: string }> = {

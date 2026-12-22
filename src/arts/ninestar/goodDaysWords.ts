@@ -50,7 +50,7 @@ export interface NineStarGdWords {
   slotsNote: (r: Rokuyo) => string
 }
 
-const ROKUYO_EN: Record<Rokuyo, string> = { 大安: 'Great peace', 赤口: 'Red mouth', 先勝: 'Win first', 友引: 'Pull a friend', 先負: 'Lose first', 仏滅: 'Buddha’s death' }
+const ROKUYO_EN: Record<Rokuyo, string> = { 大安: 'Great peace', 赤口: 'Red mouth', 先勝: 'Win first', 友引: 'Pull a friend', 先負: 'Lose first', 仏滅: 'Butsumetsu' }
 const rk = (r: Rokuyo) => `${r} ${ROKUYO_EN[r]}`
 /** The twelve 刻 (two-hour periods on the modern clock, 子 from 23:00). */
 const KOKU = ['子 Rat', '丑 Ox', '寅 Tiger', '卯 Rabbit', '辰 Dragon', '巳 Snake', '午 Horse', '未 Goat', '申 Monkey', '酉 Rooster', '戌 Dog', '亥 Pig']
@@ -87,7 +87,7 @@ export const NINESTAR_GD_EN: NineStarGdWords = {
     toraFuneral: '寅の日 Tiger day: avoided for funerals (death may “return”).',
     miWedding: '巳の日: some avoid weddings, as Benzaiten is jealous.',
     kinoene: '甲子の日 Rat day of Daikokuten, god of wealth, and the first day of the 60-day round: good for new starts.',
-    kishuku: '鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.',
+    kishuku: '鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.',
     kishukuWedding: '鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.',
     tsuchi: '犯土 No-digging days: the earth is left alone, so no digging, wells or planting.',
     tsuchiMild: '犯土 No-digging days: indoor work is fine, but put off anything that digs up the ground.',
@@ -167,8 +167,8 @@ export const NINESTAR_GD_PLAIN_EN: NineStarGdWords = {
     toraFuneral: withTerm('Funerals are avoided on a tiger day (death may “come back”).', '寅の日'),
     miWedding: withTerm('Some people avoid weddings today, as the goddess Benzaiten is jealous.', '巳の日'),
     kinoene: withTerm('The day of Daikokuten, god of wealth, and the first day of a 60-day round: good for new starts.', '甲子の日 Rat day'),
-    kishuku: withTerm('The demon stays at home today and troubles nobody, so it is lucky for almost everything.', '鬼宿日'),
-    kishukuWedding: withTerm('Lucky for almost everything else, but many people avoid weddings and engagements today.', '鬼宿日'),
+    kishuku: withTerm('The demon stays at home today and troubles nobody, so it is lucky for almost everything.', '鬼宿日 28-day lucky day'),
+    kishukuWedding: withTerm('Lucky for almost everything else, but many people avoid weddings and engagements today.', '鬼宿日 28-day lucky day'),
     tsuchi: withTerm('A week when the earth is left alone: no digging, wells or planting.', '犯土'),
     tsuchiMild: withTerm('A week when the earth is left alone: indoor work is fine, but put off anything that digs up the ground.', '犯土'),
     doyo: withTerm('The earth god’s season before the weather turns: no digging, foundations or first pillars.', '土用'),

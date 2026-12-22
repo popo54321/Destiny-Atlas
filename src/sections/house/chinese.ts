@@ -112,6 +112,29 @@ export const CHINESE_TIPS: HouseTip[] = [
     sources: [SRC.pro360Kitchen, SRC.housefeelKitchen, SRC.lineKitchen, SRC.bellaLayout],
   },
   {
+    id: 'stove-place',
+    names: { en: 'Where your own stove should stand', th: 'เตาของคุณควรอยู่ทิศไหน' },
+    tradition: 'chinese',
+    topic: 'kitchen',
+    terms: '坐凶向吉',
+    summary: b('The old rule puts the stove in one of your less good directions, with its knobs facing a good one. A stove that is already fitted can stay.', 'ตำราเก่าให้ตั้งเตาในทิศที่ไม่ค่อยดีของคุณ แล้วหันปุ่มเตาไปทางทิศดี เตาที่ติดตั้งแล้วไม่ต้องย้าย'),
+    belief: b(
+      'Eight Mansions feng shui (八宅) says a stove should “sit on the bad and face the good” (坐凶向吉). One Hong Kong writer explains it by the old wood stove: it made smoke and soot, so people put it in a part of the home they used least, and the mouth that took in air faced a good direction. Today the side with the knobs stands in for the mouth. Teachers disagree on the details: some count from the wall behind the stove, and some want the kitchen in a good direction too.',
+      'ฮวงจุ้ยแบบแปดทิศ (八宅) ว่าเตาควร "ตั้งในทิศไม่ดี หันไปทางทิศดี" (坐凶向吉) นักเขียนฮ่องกงคนหนึ่งอธิบายว่ามาจากสมัยเตาฟืน เตามีควันและเขม่า คนจึงตั้งไว้ในมุมที่ใช้น้อย แล้วหันปากเตาที่ลมเข้าไปทางทิศดี สมัยนี้นับด้านที่มีปุ่มแทนปากเตา แต่อาจารย์แต่ละคนนับไม่เหมือนกัน บางคนนับจากผนังหลังเตา บางคนว่าครัวก็ควรอยู่ในทิศดีด้วย',
+    ),
+    doThis: [
+      b('Put your kitchen on the plan in your house chart to see how it fits you.', 'ใส่ห้องครัวลงในผังบ้าน แล้วดูว่าเข้ากับคุณไหม'),
+      b('Only think about direction when you are putting in a new stove, and have gas fitted by a qualified person.', 'ค่อยคิดเรื่องทิศตอนจะเปลี่ยนเตาใหม่ ถ้าเป็นเตาแก๊สให้ช่างติดตั้ง'),
+    ],
+    avoid: [b('Moving a gas stove yourself, or paying to move one that works well.', 'ย้ายเตาแก๊สเอง หรือเสียเงินย้ายเตาที่ใช้ดีอยู่แล้ว')],
+    sense: b(
+      'Safety comes first. Close the valve on the gas cylinder after each use and stay with the stove while it is on. If you smell gas, close the valves, open the doors and windows, and don’t touch any switch or fan.',
+      'ความปลอดภัยมาก่อน ปิดวาล์วที่ถังแก๊สทุกครั้งหลังใช้ และอยู่ดูเตาตลอดตอนเปิดไฟ ถ้าได้กลิ่นแก๊ส ให้ปิดวาล์ว เปิดประตูหน้าต่าง และอย่าแตะสวิตช์ไฟหรือพัดลม',
+    ),
+    goodDay: 'stove',
+    sources: [SRC.uncleKin, SRC.annango, SRC.sinsaeKitchen, SRC.thaipbsGas],
+  },
+  {
     id: 'water-and-fire',
     names: { en: 'Keep the sink and fridge apart from the stove', th: 'อย่าให้อ่างล้างจานกับตู้เย็นชนเตา' },
     tradition: 'chinese',
@@ -237,16 +260,16 @@ export const CHINESE_TIPS: HouseTip[] = [
     terms: '坐向',
     summary: b('The balcony or largest window, for most modern flats. Some teachers use the building’s entrance or your own door, so check both.', 'คอนโดสมัยนี้มักนับด้านระเบียงหรือหน้าต่างบานใหญ่ที่สุด บางอาจารย์นับทางเข้าตึกหรือประตูห้อง จึงควรดูทั้งสองแบบ'),
     belief: b(
-      'A house has its front where its door is. In a tower, the door opens on a corridor, so teachers disagree. One says the front is where light and air come in: the balcony or the big window. One says it is the entrance of the building, the same for every flat. One says it is your own door, where people come in. A Hong Kong guide goes by the living room. This app reads the balcony first and shows the building’s entrance beside it.',
-      'บ้านเดี่ยวนับด้านที่มีประตูเป็นหน้าบ้าน แต่ประตูคอนโดเปิดออกทางเดินในตึก อาจารย์จึงเห็นต่างกัน บางคนนับด้านที่แสงและลมเข้า คือระเบียงหรือหน้าต่างบานใหญ่ บางคนนับทางเข้าตึก ซึ่งเหมือนกันทุกห้อง บางคนนับประตูห้องเพราะเป็นทางที่คนเข้า ส่วนคู่มือจากฮ่องกงนับด้านห้องนั่งเล่น แอปนี้ดูจากระเบียงก่อน แล้วบอกแบบที่นับทางเข้าตึกไว้ข้างกัน',
+      'A house has its front where its door is. In a tower, the door opens on a corridor, so teachers disagree. One says the front is where light and air come in: the balcony or the big window. One says it is the entrance of the building, the same for every flat. One says it is your own door, where people come in. A Hong Kong guide goes by the living room. This app reads the balcony first and shows the building’s entrance and your own door beside it. If the balcony stays shut, one Thai practice goes by the door, and so does the app when you tell it so.',
+      'บ้านเดี่ยวนับด้านที่มีประตูเป็นหน้าบ้าน แต่ประตูคอนโดเปิดออกทางเดินในตึก อาจารย์จึงเห็นต่างกัน บางคนนับด้านที่แสงและลมเข้า คือระเบียงหรือหน้าต่างบานใหญ่ บางคนนับทางเข้าตึก ซึ่งเหมือนกันทุกห้อง บางคนนับประตูห้องเพราะเป็นทางที่คนเข้า ส่วนคู่มือจากฮ่องกงนับด้านห้องนั่งเล่น แอปนี้ดูจากระเบียงก่อน แล้วบอกแบบที่นับทางเข้าตึกและประตูห้องไว้ข้างกัน ถ้าแทบไม่เปิดระเบียง ซินแสไทยรายหนึ่งให้ดูจากประตูห้อง ถ้าบอกแอปไว้ แอปก็จะดูจากประตูให้',
     ),
     doThis: [
       b('Measure from the balcony with the feng shui compass, and choose Condo or flat.', 'วัดจากระเบียงด้วยเข็มทิศฮวงจุ้ย แล้วเลือกคอนโด'),
-      b('Add the building’s entrance to your house chart, and start with what both readings share.', 'ใส่ทิศของทางเข้าตึกในผังบ้าน แล้วเริ่มจากข้อที่สองแบบตรงกัน'),
+      b('Add the building’s entrance and your own door to your house chart, and start with what the readings share.', 'ใส่ทิศของทางเข้าตึกและประตูห้องในผังบ้าน แล้วเริ่มจากข้อที่ทุกแบบตรงกัน'),
       b('Renting? Move what is yours: the bed, the desk, lamps, rugs, curtains and mirrors.', 'ถ้าเช่าอยู่ ให้ย้ายของที่เป็นของเรา เช่น เตียง โต๊ะ โคมไฟ พรม ม่าน และกระจก'),
     ],
     avoid: [b('Drilling or changing a rented room before you ask the owner.', 'เจาะผนังหรือเปลี่ยนห้องเช่าโดยยังไม่ได้ถามเจ้าของห้อง')],
-    sources: [SRC.condoBalcony, SRC.condoBuilding, SRC.condoDoor, SRC.condoLiving, SRC.vastuRent],
+    sources: [SRC.condoBalcony, SRC.condoBuilding, SRC.condoDoor, SRC.condoLiving, SRC.sinsaeCondo, SRC.vastuRent],
   },
   {
     id: 'flying-stars-home',

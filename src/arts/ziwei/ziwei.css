@@ -56,3 +56,22 @@
 .zw-cell .zw-foot { grid-template-columns: 1fr; }
 .zw-cell .zw-gz { text-align: left; }
 .zw-detail .zw-cn, .zw-centre .zw-cn { font-size: 0.72rem; }
+/* A change the chosen year brings: outlined, so it can't be taken for one from birth. */
+.zw-hua-y { background: var(--card); border: 1px solid currentColor; padding: 1px 2px; }
+.zw-hua-y-祿 { color: #276841; }
+.zw-hua-y-權 { color: #a8281e; }
+.zw-hua-y-科 { color: #1f4f8a; }
+.zw-hua-y-忌 { color: #3b3330; }
+/* Year and month of the board: two steppers and the way back, all of one width on a phone. */
+.zw-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.4rem; margin: 0.6rem 0; }
+.zw-step { display: grid; grid-template-columns: 2.75rem 1fr 2.75rem; align-items: center; text-align: center; border: 1px solid var(--border); border-radius: 0.5rem; overflow: hidden; }
+.zw-step button { min-height: 2.75rem; border: 0; border-radius: 0; font-size: 1.3rem; }
+.zw-now { min-height: 2.75rem; }
+.zw-year { margin: 0.6rem 0; }
+.zw-year summary { cursor: pointer; padding: 0.5rem 0; }
+.zw-year dl { margin: 0; }
+.zw-row { padding: 0.35rem 0.6rem; border-left: 4px solid var(--border); margin-bottom: 0.3rem; }
+.zw-row.is-good { border-color: var(--wood); }
+.zw-row.is-hard { border-color: var(--fire); }
+.zw-row dt { font-weight: 700; color: var(--accent); }
+.zw-row dd { margin: 0; }

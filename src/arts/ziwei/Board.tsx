@@ -3,7 +3,7 @@ import { BRANCHES } from '../../core/ganzhi/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { ZIWEI_WORDS } from './words.ts'
 import type { ZiweiChart } from './chart.ts'
-import type { StarPlacement } from './stars.ts'
+import type { Hua, StarPlacement } from './stars.ts'
 import { brightMark, brightWord, starPlain, ZIWEI_VIEW } from './plainView.ts'
 import { ZIWEI_VIEW_WORDS as W } from './viewWords.ts'
 
@@ -15,13 +15,14 @@ const GRID: { pos: number; row: number; col: number }[] = [
   ['寅', 4, 1], ['丑', 4, 2], ['子', 4, 3], ['亥', 4, 4],
 ].map(([b, row, col]) => ({ pos: BRANCHES.indexOf(b as (typeof BRANCHES)[number]), row: row as number, col: col as number }))
 
-function Star({ s, plain, hua, bright }: { s: StarPlacement; plain: string; hua?: string; bright?: string }) {
+function Star({ s, plain, hua, bright, year }: { s: StarPlacement; plain: string; hua?: string; bright?: string; year?: { hua: Hua; plain: string } }) {
   const mark = brightMark(s.brightness, s.kind === 'malefic')
   return (
     <span className={`zw-star zw-${s.kind}`} data-ask-as="line" title={[s.name, s.brightness && `${s.brightness} ${bright ?? ''}`, s.hua && `化${s.hua}`].filter(Boolean).join(' · ')}>
       {plain}
       {mark && <sup className="zw-bright">{mark}</sup>}
-      {s.hua && <span className={`zw-hua zw-hua-${s.hua}`} data-ask-say={` ${hua}`}>{hua}</span>} <span className="zw-cn">{s.name}</span>
+      {s.hua && <span className={`zw-hua zw-hua-${s.hua}`} data-ask-say={` ${hua}`}>{hua}</span>}
+      {year && <span className={`zw-hua zw-hua-y zw-hua-y-${year.hua}`} title={`流年 ${s.name}化${year.hua}`} data-ask-say={` ${year.plain}`}>{year.plain}</span>} <span className="zw-cn">{s.name}</span>
     </span>
   )
 }
@@ -32,13 +33,15 @@ export interface BoardMarks {
   minor?: number
   month?: number
   day?: number
+  /** The year's own four changes, by star, beside those of birth. */
+  yearHua?: Record<string, Hua>
 }
 
 export default function Board({ chart, marks = {}, selected, onSelect, centre }: { chart: ZiweiChart; marks?: BoardMarks; selected?: number; onSelect?: (pos: number) => void; centre: ReactNode }) {
   const [lang] = useLang()
   const w = pick(ZIWEI_WORDS, lang)
   const v = ZIWEI_VIEW[lang]
-  const star = (st: StarPlacement) => <Star key={st.name} s={st} plain={starPlain(st.name, w, v, lang)} hua={st.hua && v.hua[st.hua]} bright={brightWord(st, v)} />
+  const star = (st: StarPlacement) => <Star key={st.name} s={st} plain={starPlain(st.name, w, v, lang)} hua={st.hua && v.hua[st.hua]} bright={brightWord(st, v)} year={marks.yearHua?.[st.name] && { hua: marks.yearHua[st.name], plain: v.yearHua(v.hua[marks.yearHua[st.name]]) }} />
   return (
     <>
     <p className="small muted zw-slide" data-no-ask>{v.slide}</p>

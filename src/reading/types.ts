@@ -21,6 +21,10 @@ export interface ReadingSection {
    * available under "Show the detail".
    */
   plain?: string[]
+  /** Plain mode: one small line under the text, for a fact about the reading itself (a name, a birth time). It may hold the art's own script. */
+  note?: string
+  /** Plain mode: the card starts closed, with its title to open it, for what another part of the page tells better. */
+  fold?: boolean
 }
 
 export interface Reading {

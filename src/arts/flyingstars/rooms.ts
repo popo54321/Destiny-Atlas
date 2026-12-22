@@ -3,9 +3,10 @@
 // readings compare; and where Indian Vastu and Japanese home lore (鬼門) would put the same rooms.
 // Sources are listed in HANDOVER, "Your rooms on the plan".
 import { solarYearMonth, type Star } from '../../core/luoshu/index.ts'
-import { FLIGHT, natalChart, norm, periodAt, timely, yearOverlay, type KuaProfile, type MansionStar, type Palace } from './flyingstars.ts'
-import { hasFive, homeAdvice, homeChart, readSectors, yearNoBuilding, type Home, type Sector } from './home.ts'
+import { FLIGHT, mansions, natalChart, norm, periodAt, timely, yearOverlay, type KuaProfile, type MansionStar, type Palace } from './flyingstars.ts'
+import { frontBy, homeAdvice, homeChart, readSectors, yearNoBuilding, type Home, type Sector } from './home.ts'
 import { ROOM_KINDS, type HomeAdvice, type RoomKind, type RoomPlan } from './home.types.ts'
+import { BED_TURN, bedForTwo, stoveFacts, type BedForTwo, type StoveFacts } from './place.ts'
 import { cellKind, type CellKind } from './plainView.ts'
 
 export type RoomGrade = 'good' | 'fine' | 'care'
@@ -65,11 +66,17 @@ export interface RoomFacts {
   turn: Palace[]
   /** The part has a 5 or a 2 out of season, where feng shui adds something metal. */
   metal: boolean
+  /** The stove in this part, for this person (kitchens only). */
+  stove: StoveFacts | null
+  /** The one way for two people's bed to point, when someone else sleeps in it too. */
+  two: (BedForTwo & { name: string }) | null
+  rent: boolean
+  studio: boolean
 }
 
 // West is left out for the bed, as Thai custom avoids it (Lucky home settles it the same way).
 const TURN: Partial<Record<RoomKind, readonly MansionStar[]>> = {
-  bedroom: ['tianYi', 'yanNian', 'fuWei', 'shengQi'],
+  bedroom: BED_TURN,
   desk: ['shengQi', 'fuWei', 'tianYi', 'yanNian'],
 }
 
@@ -83,11 +90,15 @@ export function roomFacts(home: Home, kua: KuaProfile, today: Date): RoomFacts[]
   return placedRooms(home.rooms).map(({ kind, at }) => {
     const s = sectors.find((x) => x.palace === at)!
     const cell = cellKind(s, at)
-    // A bedroom beside a 5 is never "one of the best": the home's own answer goes elsewhere (homeAdvice).
-    const graded = roomGrade(kind, cell)
-    const grade = kind === 'bedroom' && graded === 'good' && hasFive(s) ? 'fine' : graded
     const best = kind === 'bedroom' ? (advice.careful.sleep ? advice.sleepAlt : advice.sleep) : kind === 'desk' ? advice.work : null
-    const turn = (TURN[kind] ?? []).map((m) => kua.dirs[m]).filter((p) => (kind === 'bedroom' ? p !== 'W' : p !== a.taiSui.palace))
+    const stove = kind === 'kitchen' && at !== 'C' ? stoveFacts(kua, at) : null
+    const graded = roomGrade(kind, cell)
+    // The part the home's own answer names is always a good place, whatever star it was picked for. A
+    // stove in one of the person's less good parts is where the old rule wants it (坐凶向吉).
+    const grade: RoomGrade = best === at ? 'good' : stove?.good ? (graded === 'care' ? 'fine' : 'good') : graded
+    const mate = kind === 'bedroom' ? home.beds?.[at] : undefined
+    const two = mate ? { ...bedForTwo(kua, { ...kua, kua: mate.kua, dirs: mansions(mate.kua) }), name: mate.name } : null
+    const turn = two ? [two.turn] : (TURN[kind] ?? []).map((m) => kua.dirs[m]).filter((p) => (kind === 'bedroom' ? p !== 'W' : p !== a.taiSui.palace))
     return {
       kind,
       at,
@@ -98,6 +109,10 @@ export function roomFacts(home: Home, kua: KuaProfile, today: Date): RoomFacts[]
       better: best && best !== at && grade !== 'good' ? best : null,
       turn: turn.slice(0, 2),
       metal: at !== 'C' && heavy(s),
+      stove,
+      two,
+      rent: !!home.rent,
+      studio: !!home.studio,
     }
   })
 }
@@ -105,35 +120,43 @@ export function roomFacts(home: Home, kua: KuaProfile, today: Date): RoomFacts[]
 /** A 5, or a 2 out of season: the stars the chart's own advice calms with metal. */
 const heavy = (s: Sector) => s.mountain === 5 || s.facing === 5 || (s.mountain === 2 && !timely(s.mountainState)) || (s.facing === 2 && !timely(s.facingState))
 
-// ---------- A condo's two readings ----------
+// ---------- A condo's readings: balcony, building and own door ----------
+
+export type FrontKind = 'balcony' | 'building' | 'door'
 
 export interface TwoFronts {
-  /** Both directions give the same chart, so there is only one answer. */
+  /** The side the rest of the page is read from. */
+  by: 'balcony' | 'door'
+  /** Every direction gives the same chart, so there is only one answer. */
   same: boolean
-  /** Parts both readings call good for sleep, good for work, and best left quiet. */
+  /** Parts all the readings call good for sleep, good for work, and best left quiet. */
   sleep: Palace[]
   work: Palace[]
   quiet: Palace[]
   balcony: HomeAdvice
-  building: HomeAdvice
+  building?: HomeAdvice
+  door?: HomeAdvice
 }
 
-/** A condo read from its balcony and from the building's entrance, side by side; null until the entrance is known. */
+/** A condo read from its balcony, the building's entrance and its own door, side by side; null until one of the last two is known. */
 export function twoFronts(home: Home, kua: KuaProfile, today: Date): TwoFronts | null {
-  if (home.kind !== 'condo' || home.entrance === undefined) return null
+  if (home.kind !== 'condo' || (home.entrance === undefined && home.door === undefined)) return null
   const now: Star = periodAt(today)
   const a = yearOverlay(solarYearMonth(today.getTime()).year).afflictions
-  const [c1, c2] = [homeChart(home), natalChart(home.period, norm(home.entrance))]
-  const [s1, s2] = [readSectors(c1, now), readSectors(c2, now)]
-  const both = (want: readonly CellKind[], ok: (s: Sector) => boolean = () => true) =>
-    FLIGHT.filter((p) => p !== 'C' && [s1, s2].every((ss) => { const s = ss.find((x) => x.palace === p)!; return want.includes(cellKind(s, p)) && ok(s) }))
+  const charts = [home.facing, home.entrance, home.door].map((x) => (x === undefined ? null : natalChart(home.period, norm(x))))
+  const known = charts.filter((c) => c !== null)
+  const all = known.map((c) => readSectors(c, now))
+  const advice = (i: number) => (charts[i] ? homeAdvice(readSectors(charts[i], now), kua, a, now) : undefined)
+  const shared = (want: readonly CellKind[]) => FLIGHT.filter((p) => p !== 'C' && all.every((ss) => want.includes(cellKind(ss.find((x) => x.palace === p)!, p))))
   return {
-    same: FLIGHT.every((p) => c1.mountainStars[p] === c2.mountainStars[p] && c1.facingStars[p] === c2.facingStars[p]),
-    sleep: both(['rest', 'both'], (s) => !hasFive(s)),
-    work: both(['money', 'both', 'touchy']),
-    quiet: both(['weak']),
-    balcony: homeAdvice(s1, kua, a, now),
-    building: homeAdvice(s2, kua, a, now),
+    by: frontBy(home),
+    same: known.every((c) => FLIGHT.every((p) => known[0].mountainStars[p] === c.mountainStars[p] && known[0].facingStars[p] === c.facingStars[p])),
+    sleep: shared(['rest', 'both']),
+    work: shared(['money', 'both', 'touchy']),
+    quiet: shared(['weak']),
+    balcony: advice(0)!,
+    building: advice(1),
+    door: advice(2),
   }
 }
 

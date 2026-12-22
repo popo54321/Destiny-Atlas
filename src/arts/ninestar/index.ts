@@ -22,7 +22,7 @@ export const ninestar: ArtModule = {
   info: { en: systemInfo('ninestar'), th: SYSTEMS_TH.ninestar },
   goodDays: japaneseDay,
   goodDaysMethod: ninestarMethod,
-  match: { names: ninestarMatchNames, read: (a, b, purpose, { lang }) => nineStarMatch(a, b, purpose, lang), skip: 'unread' },
+  match: { names: ninestarMatchNames, read: (a, b, purpose, { today, lang }) => nineStarMatch(a, b, purpose, today, lang), skip: 'unread' },
   export: nineStarExport,
   exportSize: { perDay: 260, profile: 1600, msPerDay: 0.22 },
   lucky: ninestarLucky,

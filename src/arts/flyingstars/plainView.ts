@@ -5,11 +5,11 @@
 import { thaiYear } from '../../i18n/thai.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { timely, type FormationId, type MansionStar, type Palace } from './flyingstars.ts'
-import { touchyMoney, type Sector } from './home.ts'
+import { hasFive, touchyMoney, type Sector } from './home.ts'
 import type { VisitKind } from './home.types.ts'
 
-/** What a square of the home is good for, decided from its two stars. */
-export type CellKind = 'both' | 'money' | 'touchy' | 'rest' | 'weak' | 'everyday' | 'centre'
+/** What a square of the home is good for, decided from its two stars. `uneasy` is a part for rest with a 5 in it (J86). */
+export type CellKind = 'both' | 'money' | 'touchy' | 'rest' | 'uneasy' | 'weak' | 'everyday' | 'centre'
 
 export interface PlainFlyingStarsView {
   intro: string
@@ -113,6 +113,7 @@ const EN: PlainFlyingStarsView = {
     money: ['good for money', 'keep it busy'],
     touchy: ['good for money', 'but no drilling'],
     rest: ['good for rest', 'keep it calm'],
+    uneasy: ['fine to sleep', 'but not the best'],
     weak: ['weak spot', 'keep it quiet'],
     everyday: ['everyday use', ''],
     centre: ['keep it open', 'and tidy'],
@@ -122,6 +123,7 @@ const EN: PlainFlyingStarsView = {
     money: 'Good for money: keep it busy.',
     touchy: 'Good for money but touchy: use it, with no drilling or loud work, and something metal there.',
     rest: 'Good for rest: keep it calm.',
+    uneasy: 'Good for rest, but trouble sits here too, so another part makes a better bedroom. If your bed is here, keep the room calm.',
     weak: 'A weak spot: keep it quiet.',
     everyday: 'Fine for everyday use.',
     centre: 'Keep it open and tidy.',
@@ -219,6 +221,7 @@ const TH: PlainFlyingStarsView = {
     money: ['ดีเรื่องเงิน', 'ควรใช้บ่อยๆ'],
     touchy: ['ดีเรื่องเงิน', 'แต่อย่าเจาะ'],
     rest: ['เหมาะพักผ่อน', 'ให้สงบ'],
+    uneasy: ['นอนได้', 'แต่มีมุมที่ดีกว่า'],
     weak: ['ต้องระวัง', 'อย่าเสียงดัง'],
     everyday: ['ใช้ได้ทั่วไป', ''],
     centre: ['เปิดให้โล่ง', 'เก็บให้เรียบร้อย'],
@@ -228,6 +231,7 @@ const TH: PlainFlyingStarsView = {
     money: 'ดีเรื่องเงิน ควรใช้บ่อยๆ',
     touchy: 'ดีเรื่องเงินแต่ต้องระวัง ใช้ได้ แต่อย่าเจาะผนังหรือทำเสียงดัง และควรมีของโลหะไว้ตรงนั้น',
     rest: 'เหมาะกับการพักผ่อน ให้สงบไว้',
+    uneasy: 'พักผ่อนได้ แต่มุมนี้มีเรื่องต้องระวังอยู่ด้วย มีมุมอื่นที่เหมาะเป็นห้องนอนมากกว่า ถ้าเตียงอยู่ตรงนี้ก็ให้ห้องสงบไว้',
     weak: 'มุมนี้ต้องระวังหน่อย ใช้น้อยๆ และอย่าทำเสียงดัง',
     everyday: 'ใช้งานทั่วไปได้',
     centre: 'เปิดให้โล่งและเก็บให้เรียบร้อย',
@@ -283,7 +287,7 @@ export function cellKind(s: Sector, palace: Palace): CellKind {
   const rest = timely(s.mountainState)
   if (money && rest) return 'both'
   if (money) return touchyMoney(s) ? 'touchy' : 'money'
-  if (rest) return 'rest'
+  if (rest) return hasFive(s) ? 'uneasy' : 'rest'
   if (s.tone === 'challenging' || hard(s)) return 'weak'
   return 'everyday'
 }

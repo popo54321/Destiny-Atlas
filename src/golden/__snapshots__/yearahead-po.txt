@@ -535,7 +535,7 @@
         "year": 2027
       },
       "term": "Year palace (流年) 財帛, Wealth",
-      "text": "This part of your life covers how you earn, handle and spend money.",
+      "text": "This part of your life covers how you earn, handle and spend money. On the whole it is a good year.",
       "title": "Lunar New Year: the year brings money and earning to the fore",
       "tone": "neutral"
     },
@@ -3574,7 +3574,7 @@
         "year": 2027
       },
       "term": "ตำหนักประจำปี (流年) 財帛 ตำหนักทรัพย์",
-      "text": "เรื่องที่เด่นคือวิธีหาเงิน ดูแลเงิน และใช้เงินของคุณ",
+      "text": "เรื่องที่เด่นคือวิธีหาเงิน ดูแลเงิน และใช้เงินของคุณ โดยรวมเป็นปีที่ดี",
       "title": "ตรุษจีน: ปีนี้เรื่องเงินและการหารายได้เด่น",
       "tone": "neutral"
     },

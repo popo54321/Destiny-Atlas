@@ -265,8 +265,8 @@ Birth 四化 (stem 甲): 廉貞化祿 in 遷移, 破軍化權 in 福德, 武曲�
 福德 丁丑 大限 26-35 養: 紫微廟 破軍旺化權 天魁 陀羅廟 破碎
 父母 丙子 大限 16-25 胎: 天機廟 天貴 鳳閣 蜚廉
 Patterns 格局: 府相朝垣
-Lunar year 2026 丙午 (nominal age 33): 流年 palace 疾厄 (午); 大限 in 福德; 小限 in 父母; 流年四化 天同化祿→子女, 天機化權→父母, 文昌化科→遷移, 廉貞化忌→遷移
-Lunar year 2027 丁未 (nominal age 34): 流年 palace 財帛 (未); 大限 in 福德; 小限 in 福德; 流年四化 太陰化祿→交友, 天同化權→子女, 天機化科→父母, 巨門化忌→疾厄
+Lunar year 2026 丙午 (nominal age 33): 流年 palace 疾厄 (午); 大限 in 福德; 小限 in 父母; 流年四化 天同化祿→子女, 天機化權→父母, 文昌化科→遷移, 廉貞化忌→遷移; birth good, ten years good, year good (大吉); later 化忌 on or opposite an earlier 化祿 in 遷移
+Lunar year 2027 丁未 (nominal age 34): 流年 palace 財帛 (未); 大限 in 福德; 小限 in 福德; 流年四化 太陰化祿→交友, 天同化權→子女, 天機化科→父母, 巨門化忌→疾厄; birth good, ten years good, year good (大吉); ten-year 化祿 and year 化祿 together in 交友; ten-year 化忌 and year 化忌 together in 疾厄
 
 ### Profile reading
 
@@ -326,6 +326,20 @@ Your Body palace is in the Spouse palace: partnership becomes central in later l
 
 父母 Parents palace (丙子): parents, seniors, bosses and official papers. 天機 (Strategist star), 廟: Parents or teachers shape how you think; relations are close but can be changeable. It is temple (at its best) here, so its good side shows easily. Minor stars: 天貴 (nobility and honours) and 鳳閣 (elegance and the arts).
 
+#### Areas of life with the palaces that reach them 三方四正
+
+夫妻 Spouse palace, read with its three partners (三方四正): 福德 (紫微 破軍化權 天魁 陀羅), 遷移 (廉貞化祿 貪狼 文昌), 官祿 (天府 擎羊).
+
+官祿 Career palace, read with its three partners (三方四正): 財帛 (天相 天鉞), 命宮 (nothing that counts here), 夫妻 (武曲化科 七殺 文曲).
+
+財帛 Wealth palace, read with its three partners (三方四正): 命宮 (nothing that counts here), 官祿 (天府 擎羊), 福德 (紫微 破軍化權 天魁 陀羅).
+
+- Home: You like a comfortable, relaxed home. What helps is careful saving and friends who step in; what can get in the way is holding on too tightly and worry about other things. Have a second plan ready.
+- Parents and bosses: Parents or teachers shape how you think; relations are close but can be changeable. What helps is friends who step in; what can get in the way is sudden costs and keeping things to yourself. Keep a little money and time in reserve.
+- Children and creativity: Children bring joy and are easy to get on with. What helps is friends who step in and careful saving; what can get in the way is keeping things to yourself and sudden costs. Tell someone early when something is bothering you.
+- Siblings and peers: You give a lot to siblings and peers, and brothers or older men in the family matter in your story. What helps is careful saving and friends who step in; what can get in the way is thinking about it too much and holding on too tightly. Settle who pays for what before you start anything together.
+- Peace of mind: Your inner life wants dignity and quality; you are happiest when your effort is recognised. What helps is your readiness to take charge and backing from older people. Put time into it, because it tends to pay you back.
+
 #### The four transformations 生年四化
 
 Your birth year stem 甲 turns four stars into carriers of 化祿 (Prosperity), 化權 (Power), 化科 (Fame) and 化忌 (Obstacle). They show where life flows easily and where it asks for work.
@@ -356,29 +370,66 @@ The decade's stem 丁 sends 化祿 to 太陰 in your 交友 palace (friends and 
 
 Next:
 
-Nominal ages 36 to 45 (about 2029 to 2038): your ten-year period (大限) is in the 田宅 Property palace (丙寅). This decade brings home, family and property to the fore. It has no main star, so it borrows from the opposite 子女 palace and the decade is shaped by circumstances more than by one strong drive.
+Nominal ages 36 to 45 (about 2029 to 2038): your ten-year period (大限) is in the 田宅 Property palace (丙寅). This decade brings home, family and property to the fore. It has no main star, so it borrows 天同 and 天梁 from the opposite 子女 palace, which set its tone more softly.
 
 The decade's stem 丙 sends 化祿 to 天同 in your 子女 palace (children or creative work bring joy and gain) and 化忌 to 廉貞 in your 遷移 palace (travel and outside dealings bring friction; plan carefully). Lean into the first and handle the second with patience.
 
-#### This year: 丙午 流年 2026 (mixed)
+#### This year: 丙午 流年 2026 (favourable)
 
-The 丙午 year runs from 17 February 2026 to 5 February 2027 (Chinese New Year to New Year). You are 33 by Chinese reckoning. The year's palace (流年命宮) is your 疾厄 Health palace in 午, so this year puts body and energy in focus: a time to look after yourself. Its stars, 巨門, colour the year: You live by words and questions; you learn by testing and arguing things through.
+The 丙午 year runs from 17 February 2026 to 5 February 2027 (Chinese New Year to New Year). You are 33 by Chinese reckoning. The year's palace (流年命宮) is your 疾厄 Health palace in 午, so this year puts body and energy in focus: a time to look after yourself. Its main star is 巨門.
 
 The year's four transformations (流年四化) from the stem 丙: 化祿 on 天同 falls in your 子女 palace (children or creative work bring joy and gain); 化權 on 天機 falls in your 父母 palace (parents or bosses are strong-willed); 化科 on 文昌 falls in your 遷移 palace (you are well regarded outside); 化忌 on 廉貞 falls in your 遷移 palace (travel and outside dealings bring friction; plan carefully).
 
 Your one-year minor period (小限) is in the 父母 Parents palace, which adds a second theme: it brings parents, seniors, bosses and paperwork to the fore.
 
-This year sits inside your ten-year period in the 福德 palace, which sets the background mood.
+This year sits inside your ten-year period in the 福德 palace, and the two are read together.
 
-#### Next year: 丁未 流年 2027 (mixed)
+Birth, ten years and year read together: the birth chart is good, the ten-year period (大限) is good and the year (流年) is good. The old name for that is 大吉.
 
-The 丁未 year runs from 6 February 2027 to 25 January 2028 (Chinese New Year to New Year). You are 34 by Chinese reckoning. The year's palace (流年命宮) is your 財帛 Wealth palace in 未, so this year brings money and earning to the fore. Its stars, 天相, colour the year: You are fair and dependable, and people trust your judgement.
+化忌 falls in or opposite your 遷移 Travel palace, where an earlier 化祿 sits.
+
+#### Next year: 丁未 流年 2027 (favourable)
+
+The 丁未 year runs from 6 February 2027 to 25 January 2028 (Chinese New Year to New Year). You are 34 by Chinese reckoning. The year's palace (流年命宮) is your 財帛 Wealth palace in 未, so this year brings money and earning to the fore. Its main star is 天相.
 
 The year's four transformations (流年四化) from the stem 丁: 化祿 on 太陰 falls in your 交友 palace (friends and staff bring help); 化權 on 天同 falls in your 子女 palace (children are strong-willed); 化科 on 天機 falls in your 父母 palace (you are helped by seniors and do well with papers); 化忌 on 巨門 falls in your 疾厄 palace (one area of the body asks for steady care; do not ignore small signs).
 
 Your one-year minor period (小限) is in the 福德 Wellbeing palace, which adds a second theme: it brings inner life, peace of mind and personal interests to the fore.
 
-This year sits inside your ten-year period in the 福德 palace, which sets the background mood.
+This year sits inside your ten-year period in the 福德 palace, and the two are read together.
+
+Birth, ten years and year read together: the birth chart is good, the ten-year period (大限) is good and the year (流年) is good. The old name for that is 大吉.
+
+The ten-year 化祿 and the year’s 化祿 both fall in your 交友 Friends palace (雙祿).
+
+The ten-year 化忌 and the year’s 化忌 both fall in your 疾厄 Health palace (雙忌).
+
+#### The year’s own twelve palaces 流年十二宮
+
+- The moving stars of the 丙午 year, by the birth palace they pass through: 流祿 (income or a favour) in 遷移; 流羊 (haste and sharp words) in 疾厄; 流陀 (delay) in 交友; 流魁 (help from a senior) in 命宮; 流鉞 (help from a senior) in 夫妻; 流昌 (study and exams) in 子女; 流曲 (study and exams) in 疾厄; 流馬 (a move or a trip) in 子女; 流鸞 (romance) in 夫妻; 流喜 (celebration) in 官祿; 小耗 (small spending) in 命宮; 龍德 (help arrives) in 福德; 天德 (help arrives) in 官祿.
+- 流年 兄弟 Siblings palace of the year, in 巳: Ups and downs (流祿 文昌化科 廉貞化忌)
+- 流年 夫妻 Spouse palace of the year, in 辰: Ups and downs (流陀)
+- 流年 子女 Children palace of the year, in 卯: Good (流喜 天德)
+- 流年 財帛 Wealth palace of the year, in 寅: Good
+- 流年 疾厄 Health palace of the year, in 丑: Ups and downs (龍德)
+- 流年 遷移 Travel palace of the year, in 子: Ups and downs (天機化權)
+- 流年 交友 Friends palace of the year, in 亥: Take care (流魁 小耗)
+- 流年 官祿 Career palace of the year, in 戌: Quiet
+- 流年 田宅 Property palace of the year, in 酉: Ups and downs (流鉞 流鸞)
+- 流年 福德 Wellbeing palace of the year, in 申: Good (流昌 流馬 天同化祿)
+- 流年 父母 Parents palace of the year, in 未: Fairly good
+- The moving stars of the 丁未 year, by the birth palace they pass through: 流祿 (income or a favour) in 疾厄; 流羊 (haste and sharp words) in 財帛; 流陀 (delay) in 遷移; 流魁 (help from a senior) in 命宮; 流鉞 (help from a senior) in 夫妻; 流昌 (study and exams) in 夫妻; 流曲 (study and exams) in 遷移; 流馬 (a move or a trip) in 遷移; 流鸞 (romance) in 子女; 流喜 (celebration) in 田宅; 小耗 (small spending) in 父母; 龍德 (help arrives) in 田宅; 天德 (help arrives) in 交友.
+- 流年 兄弟 Siblings palace of the year, in 午: Take care (流祿 巨門化忌)
+- 流年 夫妻 Spouse palace of the year, in 巳: Ups and downs (流陀 流曲 流馬)
+- 流年 子女 Children palace of the year, in 辰: Good (天德 太陰化祿)
+- 流年 財帛 Wealth palace of the year, in 卯: Quiet
+- 流年 疾厄 Health palace of the year, in 寅: Ups and downs (流喜 龍德)
+- 流年 遷移 Travel palace of the year, in 丑: Fairly good
+- 流年 交友 Friends palace of the year, in 子: Good (小耗 天機化科)
+- 流年 官祿 Career palace of the year, in 亥: Fairly good (流魁)
+- 流年 田宅 Property palace of the year, in 戌: Ups and downs
+- 流年 福德 Wellbeing palace of the year, in 酉: Fairly good (流鉞 流昌)
+- 流年 父母 Parents palace of the year, in 申: Good (流鸞 天同化權)
 
 #### Practical advice 建議
 
@@ -386,7 +437,7 @@ Build on your Life stars: 廉貞 gives determination and 貪狼 gives charm. Cho
 
 Your natural luck runs through the 遷移 palace (化祿): how the world meets you away from home: travel, moves and public life. Invest time there.
 
-Your lesson sits in the 兄弟 palace (化忌): brothers, sisters and close peers, and also your cash flow. Go slowly, keep things in writing and do not let worry run the show.
+Your lesson sits in the 兄弟 palace (化忌): brothers, sisters and close peers, and also your cash flow. Settle who pays for what before you start anything together.
 
 Zi Wei readings are tendencies, not fixed fate. The tradition itself says the chart shows the weather; how you sail is up to you.
 
@@ -706,10 +757,10 @@ Fields: date weekday | day stem-branch | lunar month/day | 六曜 | day star | s
 - 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | supports-you | best -; good -; not so good north-west, south-east; avoid north-east, south, north, south-west
 - 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | you-control | best -; good south, north, south-east; not so good north-west; avoid west, north-east, south-west, east
 - 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | you-control | best south-west; good north-east, south; not so good north; avoid north-west, west, east, south-east
-- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | supports-you | best north; good north-east, south-west; not so good west, east; avoid north-west, south-east
+- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 butsumetsu | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | supports-you | best north; good north-east, south-west; not so good west, east; avoid north-west, south-east
 - 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | same | best -; good west, north; not so good north-east, south, south-west; avoid north-west, south-east
 
-- 六曜: 大安 great peace: lucky all day; the favourite day for weddings, openings and moving; 赤口 red mouth: unlucky except around noon (11 to 13); avoid fire, knives and quarrels; 先勝 first wins: lucky in the morning, unlucky in the afternoon; act early; 友引 pulling friends: good in the morning and evening, bad at noon; good for celebrations, avoided for funerals; 先負 first loses: unlucky in the morning, fine in the afternoon; keep quiet and wait; 仏滅 Buddha's death: the least lucky day; avoid celebrations and new starts.
+- 六曜: 大安 great peace: lucky all day; the favourite day for weddings, openings and moving; 赤口 red mouth: unlucky except around noon (11 to 13); avoid fire, knives and quarrels; 先勝 first wins: lucky in the morning, unlucky in the afternoon; act early; 友引 pulling friends: good in the morning and evening, bad at noon; good for celebrations, avoided for funerals; 先負 first loses: unlucky in the morning, fine in the afternoon; keep quiet and wait; 仏滅 butsumetsu: the least lucky day; avoid celebrations and new starts.
 - Relations: same, supports-you and you-support are easy; you-control is workable; controls-you is the hard one.
 - Directions: "not so good" ones carry only a mark that some teachers leave out: your month star’s square (月命殺), the one opposite it (月命的殺), or a star opposite its own home (定位対冲). They are never good, and lighter than "avoid".
 
@@ -752,67 +803,17 @@ Birth: 1994-04-15 09:31 Asia/Bangkok, male, birth time counted the Korean way as
 
 Headline: 신미(辛未) 일주, 신강; 용신 목(木); now in 신미(辛未) 대운; 2026 보통 (mixed)
 
-#### Your eight characters 사주팔자 四柱八字
+#### Your birth day 일주 신미(辛未)
 
-Saju (사주, "four pillars") is the Korean name for the Four Pillars of Destiny. Your pillars are 년주 갑술(甲戌), 월주 무진(戊辰), 일주 신미(辛未) and 시주 계사(癸巳). Korean readers call the day stem the 일간 (日干, "day master"): it stands for you, and every other character is read against it as one of the 십성 (十星, ten gods).
+Your 일주 (日柱, day pillar) is 신미(辛未), number 8 of the sixty. Korean readers begin with this pair (일주론): the top sign is you, and the bottom sign is your seat, which speaks of home and partner.
 
-Your 일간 is 신(辛), 신금: yin 금(金), the image of a jewel or fine blade (보석). Refined, sensitive and self-respecting. You have high standards and a good eye for quality.
+In the seat: the main hidden stem of 미(未) is 기(己), your 편인(偏印), which suggests an unusual, independent-minded partner; respect each other’s space.
 
-You were born in a Dog year (개띠, 戌) by the saju calendar, which starts each year at 입춘 (立春, Start of Spring, about 4 February), not at 설날.
+Life stage: your 일간 is at 쇠(衰) here: past the peak: mature, careful and experienced, better at advising than charging.
 
-#### Character 성격 性格 (favourable)
+No star comes with this pair by itself.
 
-Strengths: Precision, elegance, a persuasive manner and a confidence that shows more as you mature. Watch for: Sensitive to criticism and to rough treatment; avoid perfectionism and pride.
-
-Your day pillar 신미(辛未) sits in the 12운성 (十二運星, twelve life stages) stage of 쇠 (衰, decline): past the peak: mature, careful and experienced, better at advising than charging.
-
-Of the five 십성 groups, 인성 (resource) leads with 38.89% and 재성 (wealth) follows with 18.89%. 인성 (印星, resource) is heavy: you are thoughtful, learned and protected, but can overthink, wait for support or start late.
-
-The month branch decides your 격국 (格局, chart structure): Direct Resource pattern (正印格). 戊 in the month branch 辰 is revealed as a stem, so the chart takes the Direct Resource pattern (正印格).
-
-#### Five elements and strength 오행 · 신강신약
-
-오행 (五行, five elements) by weighted points: 목(木) 18.89%, 화(火) 11.11%, 토(土) 38.89%, 금(金) 17.78%, 수(水) 13.33%. Counting only the eight visible characters: 목 1, 화 1, 토 4, 금 1, 수 1.
-
-Korean readers judge strength with three tests before counting points:
-
-득령 (得令, the season backs you): yes. The month branch 辰's main stem 戊 is 인성 (resource) to you.
-
-득지 (得地, the seat backs you): yes. The day branch 未's main stem 己 is 인성 (resource).
-
-득세 (得勢, numbers back you): no. 2 of the other 5 characters (the other stems, and the year and hour branches) are 비겁 or 인성.
-
-득시 (得時, the hour backs you): no.
-
-With 2 of the three main tests passed and 56.67% of the weighted points on your side (month branch counted double), the day master reads as 신강 (身強).
-
-사령 (司令, the ruling stem): you were born on day 11 after 청명, when the 중기 stem 계(癸) of 진(辰) rules the month (월률분야). It is your 식신(食神), which colours the whole month's energy.
-
-#### Useful element 용신 用神 (favourable)
-
-용신 (用神, "the god to use") is the element that best balances your chart. Korean practice weighs two methods.
-
-억부 (抑扶) method: The day master is strong, so 억부 (抑扶, "hold down the strong, lift the weak") looks for an element that drains or controls it. Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against. Result: 목(木).
-
-조후 (調候, climate) method: 궁통보감 (窮通寶鑑) gives 壬, 甲 for a 辛 day master born in a 辰 month (spring). 壬 (Water) is the first choice and 甲 (Wood) the helper.
-
-Born in spring, the climate is mild, so 억부 decides the 용신 (Wood); 조후 is kept as a check.
-
-The 조후 list also contains Wood, so the two methods agree in substance.
-
-From the 용신 follow the other four: 희신 (喜神, helper) is the element that feeds it, 기신 (忌神, the harmful one) is the element that attacks it, 구신 (仇神, enemy) feeds the 기신, and 한신 (閑神, idle) is what is left.
-
-Your 용신 is 목(木), 희신 수(水), 기신 금(金), 구신 토(土) and 한신 화(火). Times, places and people that bring the 용신 and 희신 tend to go well for you; those that bring the 기신 and 구신 ask for more care.
-
-#### Combinations and clashes 합충형파해 (mixed)
-
-합 (合) joins, 충 (沖) clashes, 형 (刑) punishes, 파 (破) breaks, 해 (害) harms and 원진 (怨嗔) resents. Each pillar stands for a part of life: year for ancestors and the wider world, month for parents and work, day for you and your spouse, hour for children and later life.
-
-- 충 (沖) between your 년주 (year pillar) and 월주 (month pillar): 戌辰 clash. Clash and movement: change, moves and friction between those parts of life.
-- 형 (刑) between your 년주 (year pillar) and 일주 (day pillar): 戌未 punishment: 지세지형 (持勢之刑, power). Punishment: friction, legal or health matters, or harsh lessons that refine you.
-- 파 (破) between your 년주 (year pillar) and 일주 (day pillar): 戌未 break. Breaking: plans or ties that crack and need repair.
-- 원진 (怨嗔) between your 년주 (year pillar) and 시주 (hour pillar): 戌巳 resentment. Resentment: love-hate tension that needs space and patience.
-- 천간합 (天干合) between your 월주 (month pillar) and 시주 (hour pillar): 戊癸 combine towards Fire. A bond and attraction between those parts of life; it can also tie you down.
+The portrait above is written for this app from these facts. The picture is the top sign seen on the bottom sign.
 
 #### Symbolic stars 신살 神殺
 
@@ -836,57 +837,6 @@ Your 용신 is 목(木), 희신 수(水), 기신 금(金), 구신 토(土) and �
 - 월주 (month pillar) 진(辰): 월살 by year branch, 반안살 by day branch
 - 일주 (day pillar) 미(未): 반안살 by year branch, 화개살 by day branch
 - 시주 (hour pillar) 사(巳): 망신살 by year branch, 역마살 by day branch
-
-#### Work and calling 직업 · 적성
-
-Your leading group, 인성 (resource), points to education, research, writing, counselling, licences and qualifications, property or any role that rewards knowledge. The second, 재성 (wealth), adds business, finance, trading, management of budgets and assets, or sales.
-
-Fields of your 용신 목(木) help most: education, publishing, design, fashion, plants, wellness and social work. Fields of your 희신 수(水) help too: trade, logistics, travel, communication, research and drinks.
-
-With 관성 and 인성 together strong, Korean readers call this a 관인상생 (官印相生) tendency: a recognised post, qualifications and a clear ladder suit you better than gambling on your own.
-
-#### Money 재물운 財物運
-
-재성 (財星, the wealth star) is the element your 일간 controls: for you that is 목(木), at 18.89% of the chart, shown in your 년주 (year pillar).
-
-Money comes through documents, qualifications, property and the backing of institutions.
-
-Keep a steady saving habit; your chart rewards patience more than speculation.
-
-#### Love and marriage 연애 · 결혼 · 배우자궁
-
-The day branch 미(未) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 편인(偏印), which suggests an unusual, independent-minded partner; respect each other’s space.
-
-Your spouse star (배우자성) as a man is 재성, above all 정재 (正財). It appears in 년주 (year pillar), 월주 (month pillar) and 일주 (day pillar).
-
-Your spouse palace is touched by 형 (戌未 punishment: 지세지형 (持勢之刑, power)) and 파 (戌未 break). Expect some friction or change at home; space, patience and clear roles help the bond last.
-
-No peach blossom star: love grows from trust and shared life rather than instant attraction.
-
-#### Health tendencies 건강 健康
-
-Saju links each element to parts of the body. This is a traditional reflection, not medical advice.
-
-Strong 토(土) links to the stomach, spleen and digestion: an area to keep in good balance rather than overwork.
-
-Your 기신 금(金) links to the lungs, large intestine, skin and breathing; in years heavy with it, rest more and keep routines steady.
-
-#### Ten-year luck 대운 大運 (challenging)
-
-대운 (大運, great luck) changes every ten years. Your 대운 run forwards (순행), because a man born in a yang year (갑(甲)) runs forwards. Your 대운수 (大運數, start number) is 7: the first 대운 began on 7 March 2001.
-
-Ages: Korea moved to 만 나이 (international age, counted from birth) for law and official use in June 2023. Older books and many 만세력 apps still label 대운 with 세는나이 (Korean age, one at birth and one more each new year), which is one or two years higher. Both are given below.
-
-You are now in the 신미(辛未) 대운 (2021 to 2031): 주의 (needs care).
-
-- 2001 to 2011, 만 7 / 세는나이 8: 기사(己巳), 편인(偏印) over 정관(正官), 사(死). Unusual knowledge, intuition, spirituality and specialist skills; post, title, rules and reputation. 보통 (mixed). 천간합: 己–甲 combine (Earth) with your 년주; 원진: 巳–戌 resentment with your 년주.
-- 2011 to 2021, 만 17 / 세는나이 18: 경오(庚午), 겁재(劫財) over 편관(偏官), 병(病). Rivals, bold moves, competition and money that comes and goes; pressure, challenge, power and risk. 보통 (mixed). 천간충: 庚–甲 clash with your 년주; 육합: 午–未 combine (Fire/Earth) with your 일주; 반합: 午戌 half Fire frame with your 년주; 방합: Completes 巳午未 Fire frame with your 시주 and 일주.
-- 2021 to 2031, 만 27 / 세는나이 28: 신미(辛未), 비견(比肩) over 편인(偏印), 쇠(衰). Self, peers, independence and equal partners; unusual knowledge, intuition, spirituality and specialist skills. 주의 (needs care). 파: 未–戌 destruction with your 년주; 형: 未–戌 punishment (bullying) with your 년주; 복음 (伏吟, same pillar): Same pillar as your day pillar (辛未) with your 일주.
-- 2031 to 2041, 만 37 / 세는나이 38: 임신(壬申), 상관(傷官) over 겁재(劫財), 제왕(帝旺). Sharp expression, rebellion, performance and new ideas; rivals, bold moves, competition and money that comes and goes. 보통 (mixed). 육합: 申–巳 combine (Water) with your 시주; 파: 申–巳 destruction with your 시주; 형: 申–巳 punishment (ungrateful) with your 시주.
-- 2041 to 2051, 만 47 / 세는나이 48: 계유(癸酉), 식신(食神) over 비견(比肩), 건록(建祿). Talent, food, enjoyment, steady creative output and health; self, peers, independence and equal partners. 보통 (mixed). 해: 酉–戌 harm with your 년주; 천간합: 癸–戊 combine (Fire) with your 월주; 육합: 酉–辰 combine (Metal) with your 월주; 반합: 酉巳 half Metal frame with your 시주.
-- 2051 to 2061, 만 57 / 세는나이 58: 갑술(甲戌), 정재(正財) over 정인(正印), 관대(冠帶). Salary, savings and careful management, and the wife; study, mother, documents, licences, property and protection. 보통 (mixed). 복음 (伏吟, same pillar): Same pillar as your year pillar (甲戌) with your 년주; 충: 戌–辰 clash with your 월주; 파: 戌–未 destruction with your 일주; 형: 戌–未 punishment (bullying) with your 일주; 원진: 戌–巳 resentment with your 시주.
-- 2061 to 2071, 만 67 / 세는나이 68: 을해(乙亥), 편재(偏財) over 상관(傷官), 목욕(沐浴). Big money, business, trading and travel, and romance; sharp expression, rebellion, performance and new ideas. 좋음 (good). 천간충: 乙–辛 clash with your 일주; 충: 亥–巳 clash with your 시주; 원진: 亥–辰 resentment with your 월주.
-- 2071 to 2081, 만 77 / 세는나이 78: 병자(丙子), 정관(正官) over 식신(食神), 장생(長生). Post, title, rules and reputation; talent, food, enjoyment, steady creative output and health. 보통 (mixed). 천간합: 丙–辛 combine (Water) with your 일주; 해: 子–未 harm with your 일주; 반합: 子辰 half Water frame with your 월주; 원진: 子–未 resentment with your 일주.
 
 #### This year: 2026 2026 세운 병오(丙午) (mixed)
 
@@ -923,6 +873,73 @@ Your next 삼재 years: 2028 들삼재, 2029 눌삼재 and 2030 날삼재.
 - 2030 경술(庚戌), 개 year (세는나이 37): 겁재(劫財) over 정인(正印), so rivals, bold moves, competition and money that comes and goes; and study, mother, documents, licences, property and protection. 12운성 관대(冠帶); 12신살 화개살 (by year branch). Overall 주의 (needs care). It is your 날삼재 (三災) year. 천간충: 庚–甲 clash with your 년주; 충: 戌–辰 clash with your 월주; 파: 戌–未 destruction with your 일주; 형: 戌–未 punishment (bullying) with your 일주; 원진: 戌–巳 resentment with your 시주.
 - 2031 신해(辛亥), 돼지 year (세는나이 38): 비견(比肩) over 상관(傷官), so self, peers, independence and equal partners; and sharp expression, rebellion, performance and new ideas. 12운성 목욕(沐浴); 12신살 겁살 (by year branch). Overall 보통 (mixed). 충: 亥–巳 clash with your 시주; 원진: 亥–辰 resentment with your 월주.
 
+#### Ten-year luck 대운 大運 (challenging)
+
+대운 (大運, great luck) changes every ten years. Your 대운 run forwards (순행), because a man born in a yang year (갑(甲)) runs forwards. Your 대운수 (大運數, start number) is 7: the first 대운 began on 7 March 2001.
+
+Ages: Korea moved to 만 나이 (international age, counted from birth) for law and official use in June 2023. Older books and many 만세력 apps still label 대운 with 세는나이 (Korean age, one at birth and one more each new year), which is one or two years higher. Both are given below.
+
+You are now in the 신미(辛未) 대운 (2021 to 2031): 주의 (needs care).
+
+- 2001 to 2011, 만 7 / 세는나이 8: 기사(己巳), 편인(偏印) over 정관(正官), 사(死). Unusual knowledge, intuition, spirituality and specialist skills; post, title, rules and reputation. 보통 (mixed). 천간합: 己–甲 combine (Earth) with your 년주; 원진: 巳–戌 resentment with your 년주.
+- 2011 to 2021, 만 17 / 세는나이 18: 경오(庚午), 겁재(劫財) over 편관(偏官), 병(病). Rivals, bold moves, competition and money that comes and goes; pressure, challenge, power and risk. 보통 (mixed). 천간충: 庚–甲 clash with your 년주; 육합: 午–未 combine (Fire/Earth) with your 일주; 반합: 午戌 half Fire frame with your 년주; 방합: Completes 巳午未 Fire frame with your 시주 and 일주.
+- 2021 to 2031, 만 27 / 세는나이 28: 신미(辛未), 비견(比肩) over 편인(偏印), 쇠(衰). Self, peers, independence and equal partners; unusual knowledge, intuition, spirituality and specialist skills. 주의 (needs care). 파: 未–戌 destruction with your 년주; 형: 未–戌 punishment (bullying) with your 년주; 복음 (伏吟, same pillar): Same pillar as your day pillar (辛未) with your 일주.
+- 2031 to 2041, 만 37 / 세는나이 38: 임신(壬申), 상관(傷官) over 겁재(劫財), 제왕(帝旺). Sharp expression, rebellion, performance and new ideas; rivals, bold moves, competition and money that comes and goes. 보통 (mixed). 육합: 申–巳 combine (Water) with your 시주; 파: 申–巳 destruction with your 시주; 형: 申–巳 punishment (ungrateful) with your 시주.
+- 2041 to 2051, 만 47 / 세는나이 48: 계유(癸酉), 식신(食神) over 비견(比肩), 건록(建祿). Talent, food, enjoyment, steady creative output and health; self, peers, independence and equal partners. 보통 (mixed). 해: 酉–戌 harm with your 년주; 천간합: 癸–戊 combine (Fire) with your 월주; 육합: 酉–辰 combine (Metal) with your 월주; 반합: 酉巳 half Metal frame with your 시주.
+- 2051 to 2061, 만 57 / 세는나이 58: 갑술(甲戌), 정재(正財) over 정인(正印), 관대(冠帶). Salary, savings and careful management, and the wife; study, mother, documents, licences, property and protection. 보통 (mixed). 복음 (伏吟, same pillar): Same pillar as your year pillar (甲戌) with your 년주; 충: 戌–辰 clash with your 월주; 파: 戌–未 destruction with your 일주; 형: 戌–未 punishment (bullying) with your 일주; 원진: 戌–巳 resentment with your 시주.
+- 2061 to 2071, 만 67 / 세는나이 68: 을해(乙亥), 편재(偏財) over 상관(傷官), 목욕(沐浴). Big money, business, trading and travel, and romance; sharp expression, rebellion, performance and new ideas. 좋음 (good). 천간충: 乙–辛 clash with your 일주; 충: 亥–巳 clash with your 시주; 원진: 亥–辰 resentment with your 월주.
+- 2071 to 2081, 만 77 / 세는나이 78: 병자(丙子), 정관(正官) over 식신(食神), 장생(長生). Post, title, rules and reputation; talent, food, enjoyment, steady creative output and health. 보통 (mixed). 천간합: 丙–辛 combine (Water) with your 일주; 해: 子–未 harm with your 일주; 반합: 子辰 half Water frame with your 월주; 원진: 子–未 resentment with your 일주.
+
+#### Love and marriage 연애 · 결혼 · 배우자궁
+
+The day branch 미(未) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 편인(偏印), which suggests an unusual, independent-minded partner; respect each other’s space.
+
+Your spouse star (배우자성) as a man is 재성, above all 정재 (正財). It appears in 년주 (year pillar), 월주 (month pillar) and 일주 (day pillar).
+
+Your spouse palace is touched by 형 (戌未 punishment: 지세지형 (持勢之刑, power)) and 파 (戌未 break). Expect some friction or change at home; space, patience and clear roles help the bond last.
+
+#### Work and calling 직업 · 적성
+
+Your leading group, 인성 (resource), points to education, research, writing, counselling, licences and qualifications, property or any role that rewards knowledge. The second, 재성 (wealth), adds business, finance, trading, management of budgets and assets, or sales.
+
+Fields of your 용신 목(木) help most: education, publishing, design, fashion, plants, wellness and social work. Fields of your 희신 수(水) help too: trade, logistics, travel, communication, research and drinks.
+
+With 관성 and 인성 together strong, Korean readers call this a 관인상생 (官印相生) tendency: a recognised post, qualifications and a clear ladder suit you better than gambling on your own.
+
+#### Money 재물운 財物運
+
+재성 (財星, the wealth star) is the element your 일간 controls: for you that is 목(木), at 18.89% of the chart, shown in your 년주 (year pillar).
+
+Money comes through documents, qualifications, property and the backing of institutions.
+
+Keep a steady saving habit; your chart rewards patience more than speculation.
+
+#### Health tendencies 건강 健康
+
+Saju links each element to parts of the body. This is a traditional reflection, not medical advice.
+
+Strong 토(土) links to the stomach, spleen and digestion: an area to keep in good balance rather than overwork.
+
+Your 기신 금(金) links to the lungs, large intestine, skin and breathing; in years heavy with it, rest more and keep routines steady.
+
+#### Character 성격 性格 (favourable)
+
+Strengths: Precision, elegance, a persuasive manner and a confidence that shows more as you mature. Watch for: Sensitive to criticism and to rough treatment; avoid perfectionism and pride.
+
+Of the five 십성 groups, 인성 (resource) leads with 38.89% and 재성 (wealth) follows with 18.89%. 인성 (印星, resource) is heavy: you are thoughtful, learned and protected, but can overthink, wait for support or start late.
+
+The month branch decides your 격국 (格局, chart structure): Direct Resource pattern (正印格). 戊 in the month branch 辰 is revealed as a stem, so the chart takes the Direct Resource pattern (正印格).
+
+#### Combinations and clashes 합충형파해 (mixed)
+
+합 (合) joins, 충 (沖) clashes, 형 (刑) punishes, 파 (破) breaks, 해 (害) harms and 원진 (怨嗔) resents. Each pillar stands for a part of life: year for ancestors and the wider world, month for parents and work, day for you and your spouse, hour for children and later life.
+
+- 충 (沖) between your 년주 (year pillar) and 월주 (month pillar): 戌辰 clash. Clash and movement: change, moves and friction between those parts of life.
+- 형 (刑) between your 년주 (year pillar) and 일주 (day pillar): 戌未 punishment: 지세지형 (持勢之刑, power). Punishment: friction, legal or health matters, or harsh lessons that refine you.
+- 파 (破) between your 년주 (year pillar) and 일주 (day pillar): 戌未 break. Breaking: plans or ties that crack and need repair.
+- 원진 (怨嗔) between your 년주 (year pillar) and 시주 (hour pillar): 戌巳 resentment. Resentment: love-hate tension that needs space and patience.
+- 천간합 (天干合) between your 월주 (month pillar) and 시주 (hour pillar): 戊癸 combine towards Fire. A bond and attraction between those parts of life; it can also tie you down.
+
 #### Practical advice 개운법 開運法
 
 Lucky elements: 목(木) first, then 수(水).
@@ -938,6 +955,48 @@ With 귀문관살 in the chart, guard your sleep and avoid overstimulation late 
 With 역마살, travel and change of scene recharge you; a job with movement suits you.
 
 For moving house, Korean custom picks a 손 없는 날 (a lunar day ending in 9 or 0); the Korean calendar tab marks them.
+
+#### Your eight characters 사주팔자 四柱八字
+
+Saju (사주, "four pillars") is the Korean name for the Four Pillars of Destiny. Your pillars are 년주 갑술(甲戌), 월주 무진(戊辰), 일주 신미(辛未) and 시주 계사(癸巳). Korean readers call the day stem the 일간 (日干, "day master"): it stands for you, and every other character is read against it as one of the 십성 (十星, ten gods).
+
+Your 일간 is 신(辛), 신금: yin 금(金), the image of a jewel or fine blade (보석). Refined, sensitive and self-respecting. You have high standards and a good eye for quality.
+
+You were born in a Dog year (개띠, 戌) by the saju calendar, which starts each year at 입춘 (立春, Start of Spring, about 4 February), not at 설날.
+
+#### Five elements and strength 오행 · 신강신약
+
+오행 (五行, five elements) by weighted points: 목(木) 18.89%, 화(火) 11.11%, 토(土) 38.89%, 금(金) 17.78%, 수(水) 13.33%. Counting only the eight visible characters: 목 1, 화 1, 토 4, 금 1, 수 1.
+
+Korean readers judge strength with three tests before counting points:
+
+득령 (得令, the season backs you): yes. The month branch 辰's main stem 戊 is 인성 (resource) to you.
+
+득지 (得地, the seat backs you): yes. The day branch 未's main stem 己 is 인성 (resource).
+
+득세 (得勢, numbers back you): no. 2 of the other 5 characters (the other stems, and the year and hour branches) are 비겁 or 인성.
+
+득시 (得時, the hour backs you): no.
+
+With 2 of the three main tests passed and 56.67% of the weighted points on your side (month branch counted double), the day master reads as 신강 (身強).
+
+사령 (司令, the ruling stem): you were born on day 11 after 청명, when the 중기 stem 계(癸) of 진(辰) rules the month (월률분야). It is your 식신(食神), which colours the whole month's energy.
+
+#### Useful element 용신 用神 (favourable)
+
+용신 (用神, "the god to use") is the element that best balances your chart. Korean practice weighs two methods.
+
+억부 (抑扶) method: The day master is strong, so 억부 (抑扶, "hold down the strong, lift the weak") looks for an element that drains or controls it. Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against. Result: 목(木).
+
+조후 (調候, climate) method: 궁통보감 (窮通寶鑑) gives 壬, 甲 for a 辛 day master born in a 辰 month (spring). 壬 (Water) is the first choice and 甲 (Wood) the helper.
+
+Born in spring, the climate is mild, so 억부 decides the 용신 (Wood); 조후 is kept as a check.
+
+The 조후 list also contains Wood, so the two methods agree in substance.
+
+From the 용신 follow the other four: 희신 (喜神, helper) is the element that feeds it, 기신 (忌神, the harmful one) is the element that attacks it, 구신 (仇神, enemy) feeds the 기신, and 한신 (閑神, idle) is what is left.
+
+Your 용신 is 목(木), 희신 수(水), 기신 금(金), 구신 토(土) and 한신 화(火). Times, places and people that bring the 용신 and 희신 tend to go well for you; those that bring the 기신 and 구신 ask for more care.
 
 ### Periods in this range
 
@@ -2036,8 +2095,8 @@ Birth 四化 (stem 甲): 廉貞化祿 in 遷移, 破軍化權 in 福德, 武曲�
 福德 丁丑 大限 26-35 養: 紫微廟 破軍旺化權 天魁 陀羅廟 破碎
 父母 丙子 大限 16-25 胎: 天機廟 天貴 鳳閣 蜚廉
 Patterns 格局: 府相朝垣
-Lunar year 2026 丙午 (nominal age 33): 流年 palace 疾厄 (午); 大限 in 福德; 小限 in 父母; 流年四化 天同化祿→子女, 天機化權→父母, 文昌化科→遷移, 廉貞化忌→遷移
-Lunar year 2027 丁未 (nominal age 34): 流年 palace 財帛 (未); 大限 in 福德; 小限 in 福德; 流年四化 太陰化祿→交友, 天同化權→子女, 天機化科→父母, 巨門化忌→疾厄
+Lunar year 2026 丙午 (nominal age 33): 流年 palace 疾厄 (午); 大限 in 福德; 小限 in 父母; 流年四化 天同化祿→子女, 天機化權→父母, 文昌化科→遷移, 廉貞化忌→遷移; birth good, ten years good, year good (大吉); later 化忌 on or opposite an earlier 化祿 in 遷移
+Lunar year 2027 丁未 (nominal age 34): 流年 palace 財帛 (未); 大限 in 福德; 小限 in 福德; 流年四化 太陰化祿→交友, 天同化權→子女, 天機化科→父母, 巨門化忌→疾厄; birth good, ten years good, year good (大吉); ten-year 化祿 and year 化祿 together in 交友; ten-year 化忌 and year 化忌 together in 疾厄
 
 ### Profile reading
 
@@ -2097,6 +2156,20 @@ Your Body palace is in the Spouse palace: partnership becomes central in later l
 
 父母 Parents palace (丙子): parents, seniors, bosses and official papers. 天機 (Strategist star), 廟: Parents or teachers shape how you think; relations are close but can be changeable. It is temple (at its best) here, so its good side shows easily. Minor stars: 天貴 (nobility and honours) and 鳳閣 (elegance and the arts).
 
+#### Areas of life with the palaces that reach them 三方四正
+
+夫妻 Spouse palace, read with its three partners (三方四正): 福德 (紫微 破軍化權 天魁 陀羅), 遷移 (廉貞化祿 貪狼 文昌), 官祿 (天府 擎羊).
+
+官祿 Career palace, read with its three partners (三方四正): 財帛 (天相 天鉞), 命宮 (nothing that counts here), 夫妻 (武曲化科 七殺 文曲).
+
+財帛 Wealth palace, read with its three partners (三方四正): 命宮 (nothing that counts here), 官祿 (天府 擎羊), 福德 (紫微 破軍化權 天魁 陀羅).
+
+- Home: You like a comfortable, relaxed home. What helps is careful saving and friends who step in; what can get in the way is holding on too tightly and worry about other things. Have a second plan ready.
+- Parents and bosses: Parents or teachers shape how you think; relations are close but can be changeable. What helps is friends who step in; what can get in the way is sudden costs and keeping things to yourself. Keep a little money and time in reserve.
+- Children and creativity: Children bring joy and are easy to get on with. What helps is friends who step in and careful saving; what can get in the way is keeping things to yourself and sudden costs. Tell someone early when something is bothering you.
+- Siblings and peers: You give a lot to siblings and peers, and brothers or older men in the family matter in your story. What helps is careful saving and friends who step in; what can get in the way is thinking about it too much and holding on too tightly. Settle who pays for what before you start anything together.
+- Peace of mind: Your inner life wants dignity and quality; you are happiest when your effort is recognised. What helps is your readiness to take charge and backing from older people. Put time into it, because it tends to pay you back.
+
 #### The four transformations 生年四化
 
 Your birth year stem 甲 turns four stars into carriers of 化祿 (Prosperity), 化權 (Power), 化科 (Fame) and 化忌 (Obstacle). They show where life flows easily and where it asks for work.
@@ -2127,29 +2200,66 @@ The decade's stem 丁 sends 化祿 to 太陰 in your 交友 palace (friends and 
 
 Next:
 
-Nominal ages 36 to 45 (about 2029 to 2038): your ten-year period (大限) is in the 田宅 Property palace (丙寅). This decade brings home, family and property to the fore. It has no main star, so it borrows from the opposite 子女 palace and the decade is shaped by circumstances more than by one strong drive.
+Nominal ages 36 to 45 (about 2029 to 2038): your ten-year period (大限) is in the 田宅 Property palace (丙寅). This decade brings home, family and property to the fore. It has no main star, so it borrows 天同 and 天梁 from the opposite 子女 palace, which set its tone more softly.
 
 The decade's stem 丙 sends 化祿 to 天同 in your 子女 palace (children or creative work bring joy and gain) and 化忌 to 廉貞 in your 遷移 palace (travel and outside dealings bring friction; plan carefully). Lean into the first and handle the second with patience.
 
-#### This year: 丙午 流年 2026 (mixed)
+#### This year: 丙午 流年 2026 (favourable)
 
-The 丙午 year runs from 17 February 2026 to 5 February 2027 (Chinese New Year to New Year). You are 33 by Chinese reckoning. The year's palace (流年命宮) is your 疾厄 Health palace in 午, so this year puts body and energy in focus: a time to look after yourself. Its stars, 巨門, colour the year: You live by words and questions; you learn by testing and arguing things through.
+The 丙午 year runs from 17 February 2026 to 5 February 2027 (Chinese New Year to New Year). You are 33 by Chinese reckoning. The year's palace (流年命宮) is your 疾厄 Health palace in 午, so this year puts body and energy in focus: a time to look after yourself. Its main star is 巨門.
 
 The year's four transformations (流年四化) from the stem 丙: 化祿 on 天同 falls in your 子女 palace (children or creative work bring joy and gain); 化權 on 天機 falls in your 父母 palace (parents or bosses are strong-willed); 化科 on 文昌 falls in your 遷移 palace (you are well regarded outside); 化忌 on 廉貞 falls in your 遷移 palace (travel and outside dealings bring friction; plan carefully).
 
 Your one-year minor period (小限) is in the 父母 Parents palace, which adds a second theme: it brings parents, seniors, bosses and paperwork to the fore.
 
-This year sits inside your ten-year period in the 福德 palace, which sets the background mood.
+This year sits inside your ten-year period in the 福德 palace, and the two are read together.
 
-#### Next year: 丁未 流年 2027 (mixed)
+Birth, ten years and year read together: the birth chart is good, the ten-year period (大限) is good and the year (流年) is good. The old name for that is 大吉.
 
-The 丁未 year runs from 6 February 2027 to 25 January 2028 (Chinese New Year to New Year). You are 34 by Chinese reckoning. The year's palace (流年命宮) is your 財帛 Wealth palace in 未, so this year brings money and earning to the fore. Its stars, 天相, colour the year: You are fair and dependable, and people trust your judgement.
+化忌 falls in or opposite your 遷移 Travel palace, where an earlier 化祿 sits.
+
+#### Next year: 丁未 流年 2027 (favourable)
+
+The 丁未 year runs from 6 February 2027 to 25 January 2028 (Chinese New Year to New Year). You are 34 by Chinese reckoning. The year's palace (流年命宮) is your 財帛 Wealth palace in 未, so this year brings money and earning to the fore. Its main star is 天相.
 
 The year's four transformations (流年四化) from the stem 丁: 化祿 on 太陰 falls in your 交友 palace (friends and staff bring help); 化權 on 天同 falls in your 子女 palace (children are strong-willed); 化科 on 天機 falls in your 父母 palace (you are helped by seniors and do well with papers); 化忌 on 巨門 falls in your 疾厄 palace (one area of the body asks for steady care; do not ignore small signs).
 
 Your one-year minor period (小限) is in the 福德 Wellbeing palace, which adds a second theme: it brings inner life, peace of mind and personal interests to the fore.
 
-This year sits inside your ten-year period in the 福德 palace, which sets the background mood.
+This year sits inside your ten-year period in the 福德 palace, and the two are read together.
+
+Birth, ten years and year read together: the birth chart is good, the ten-year period (大限) is good and the year (流年) is good. The old name for that is 大吉.
+
+The ten-year 化祿 and the year’s 化祿 both fall in your 交友 Friends palace (雙祿).
+
+The ten-year 化忌 and the year’s 化忌 both fall in your 疾厄 Health palace (雙忌).
+
+#### The year’s own twelve palaces 流年十二宮
+
+- The moving stars of the 丙午 year, by the birth palace they pass through: 流祿 (income or a favour) in 遷移; 流羊 (haste and sharp words) in 疾厄; 流陀 (delay) in 交友; 流魁 (help from a senior) in 命宮; 流鉞 (help from a senior) in 夫妻; 流昌 (study and exams) in 子女; 流曲 (study and exams) in 疾厄; 流馬 (a move or a trip) in 子女; 流鸞 (romance) in 夫妻; 流喜 (celebration) in 官祿; 小耗 (small spending) in 命宮; 龍德 (help arrives) in 福德; 天德 (help arrives) in 官祿.
+- 流年 兄弟 Siblings palace of the year, in 巳: Ups and downs (流祿 文昌化科 廉貞化忌)
+- 流年 夫妻 Spouse palace of the year, in 辰: Ups and downs (流陀)
+- 流年 子女 Children palace of the year, in 卯: Good (流喜 天德)
+- 流年 財帛 Wealth palace of the year, in 寅: Good
+- 流年 疾厄 Health palace of the year, in 丑: Ups and downs (龍德)
+- 流年 遷移 Travel palace of the year, in 子: Ups and downs (天機化權)
+- 流年 交友 Friends palace of the year, in 亥: Take care (流魁 小耗)
+- 流年 官祿 Career palace of the year, in 戌: Quiet
+- 流年 田宅 Property palace of the year, in 酉: Ups and downs (流鉞 流鸞)
+- 流年 福德 Wellbeing palace of the year, in 申: Good (流昌 流馬 天同化祿)
+- 流年 父母 Parents palace of the year, in 未: Fairly good
+- The moving stars of the 丁未 year, by the birth palace they pass through: 流祿 (income or a favour) in 疾厄; 流羊 (haste and sharp words) in 財帛; 流陀 (delay) in 遷移; 流魁 (help from a senior) in 命宮; 流鉞 (help from a senior) in 夫妻; 流昌 (study and exams) in 夫妻; 流曲 (study and exams) in 遷移; 流馬 (a move or a trip) in 遷移; 流鸞 (romance) in 子女; 流喜 (celebration) in 田宅; 小耗 (small spending) in 父母; 龍德 (help arrives) in 田宅; 天德 (help arrives) in 交友.
+- 流年 兄弟 Siblings palace of the year, in 午: Take care (流祿 巨門化忌)
+- 流年 夫妻 Spouse palace of the year, in 巳: Ups and downs (流陀 流曲 流馬)
+- 流年 子女 Children palace of the year, in 辰: Good (天德 太陰化祿)
+- 流年 財帛 Wealth palace of the year, in 卯: Quiet
+- 流年 疾厄 Health palace of the year, in 寅: Ups and downs (流喜 龍德)
+- 流年 遷移 Travel palace of the year, in 丑: Fairly good
+- 流年 交友 Friends palace of the year, in 子: Good (小耗 天機化科)
+- 流年 官祿 Career palace of the year, in 亥: Fairly good (流魁)
+- 流年 田宅 Property palace of the year, in 戌: Ups and downs
+- 流年 福德 Wellbeing palace of the year, in 酉: Fairly good (流鉞 流昌)
+- 流年 父母 Parents palace of the year, in 申: Good (流鸞 天同化權)
 
 #### Practical advice 建議
 
@@ -2157,7 +2267,7 @@ Build on your Life stars: 廉貞 gives determination and 貪狼 gives charm. Cho
 
 Your natural luck runs through the 遷移 palace (化祿): how the world meets you away from home: travel, moves and public life. Invest time there.
 
-Your lesson sits in the 兄弟 palace (化忌): brothers, sisters and close peers, and also your cash flow. Go slowly, keep things in writing and do not let worry run the show.
+Your lesson sits in the 兄弟 palace (化忌): brothers, sisters and close peers, and also your cash flow. Settle who pays for what before you start anything together.
 
 Zi Wei readings are tendencies, not fixed fate. The tradition itself says the chart shows the weather; how you sail is up to you.
 
@@ -2477,10 +2587,10 @@ Fields: date weekday | day stem-branch | lunar month/day | 六曜 | day star | s
 - 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | supports-you | best -; good -; not so good north-west, south-east; avoid north-east, south, north, south-west
 - 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | you-control | best -; good south, north, south-east; not so good north-west; avoid west, north-east, south-west, east
 - 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | you-control | best south-west; good north-east, south; not so good north; avoid north-west, west, east, south-east
-- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | supports-you | best north; good north-east, south-west; not so good west, east; avoid north-west, south-east
+- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 butsumetsu | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | supports-you | best north; good north-east, south-west; not so good west, east; avoid north-west, south-east
 - 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | same | best -; good west, north; not so good north-east, south, south-west; avoid north-west, south-east
 
-- 六曜: 大安 great peace: lucky all day; the favourite day for weddings, openings and moving; 赤口 red mouth: unlucky except around noon (11 to 13); avoid fire, knives and quarrels; 先勝 first wins: lucky in the morning, unlucky in the afternoon; act early; 友引 pulling friends: good in the morning and evening, bad at noon; good for celebrations, avoided for funerals; 先負 first loses: unlucky in the morning, fine in the afternoon; keep quiet and wait; 仏滅 Buddha's death: the least lucky day; avoid celebrations and new starts.
+- 六曜: 大安 great peace: lucky all day; the favourite day for weddings, openings and moving; 赤口 red mouth: unlucky except around noon (11 to 13); avoid fire, knives and quarrels; 先勝 first wins: lucky in the morning, unlucky in the afternoon; act early; 友引 pulling friends: good in the morning and evening, bad at noon; good for celebrations, avoided for funerals; 先負 first loses: unlucky in the morning, fine in the afternoon; keep quiet and wait; 仏滅 butsumetsu: the least lucky day; avoid celebrations and new starts.
 - Relations: same, supports-you and you-support are easy; you-control is workable; controls-you is the hard one.
 - Directions: "not so good" ones carry only a mark that some teachers leave out: your month star’s square (月命殺), the one opposite it (月命的殺), or a star opposite its own home (定位対冲). They are never good, and lighter than "avoid".
 
@@ -2523,67 +2633,17 @@ Birth: 1994-04-15 09:31 Asia/Bangkok, male, birth time counted the Korean way as
 
 Headline: 신미(辛未) 일주, 신강; 용신 목(木); now in 신미(辛未) 대운; 2026 보통 (mixed)
 
-#### Your eight characters 사주팔자 四柱八字
+#### Your birth day 일주 신미(辛未)
 
-Saju (사주, "four pillars") is the Korean name for the Four Pillars of Destiny. Your pillars are 년주 갑술(甲戌), 월주 무진(戊辰), 일주 신미(辛未) and 시주 계사(癸巳). Korean readers call the day stem the 일간 (日干, "day master"): it stands for you, and every other character is read against it as one of the 십성 (十星, ten gods).
+Your 일주 (日柱, day pillar) is 신미(辛未), number 8 of the sixty. Korean readers begin with this pair (일주론): the top sign is you, and the bottom sign is your seat, which speaks of home and partner.
 
-Your 일간 is 신(辛), 신금: yin 금(金), the image of a jewel or fine blade (보석). Refined, sensitive and self-respecting. You have high standards and a good eye for quality.
+In the seat: the main hidden stem of 미(未) is 기(己), your 편인(偏印), which suggests an unusual, independent-minded partner; respect each other’s space.
 
-You were born in a Dog year (개띠, 戌) by the saju calendar, which starts each year at 입춘 (立春, Start of Spring, about 4 February), not at 설날.
+Life stage: your 일간 is at 쇠(衰) here: past the peak: mature, careful and experienced, better at advising than charging.
 
-#### Character 성격 性格 (favourable)
+No star comes with this pair by itself.
 
-Strengths: Precision, elegance, a persuasive manner and a confidence that shows more as you mature. Watch for: Sensitive to criticism and to rough treatment; avoid perfectionism and pride.
-
-Your day pillar 신미(辛未) sits in the 12운성 (十二運星, twelve life stages) stage of 쇠 (衰, decline): past the peak: mature, careful and experienced, better at advising than charging.
-
-Of the five 십성 groups, 인성 (resource) leads with 38.89% and 재성 (wealth) follows with 18.89%. 인성 (印星, resource) is heavy: you are thoughtful, learned and protected, but can overthink, wait for support or start late.
-
-The month branch decides your 격국 (格局, chart structure): Direct Resource pattern (正印格). 戊 in the month branch 辰 is revealed as a stem, so the chart takes the Direct Resource pattern (正印格).
-
-#### Five elements and strength 오행 · 신강신약
-
-오행 (五行, five elements) by weighted points: 목(木) 18.89%, 화(火) 11.11%, 토(土) 38.89%, 금(金) 17.78%, 수(水) 13.33%. Counting only the eight visible characters: 목 1, 화 1, 토 4, 금 1, 수 1.
-
-Korean readers judge strength with three tests before counting points:
-
-득령 (得令, the season backs you): yes. The month branch 辰's main stem 戊 is 인성 (resource) to you.
-
-득지 (得地, the seat backs you): yes. The day branch 未's main stem 己 is 인성 (resource).
-
-득세 (得勢, numbers back you): no. 2 of the other 5 characters (the other stems, and the year and hour branches) are 비겁 or 인성.
-
-득시 (得時, the hour backs you): no.
-
-With 2 of the three main tests passed and 56.67% of the weighted points on your side (month branch counted double), the day master reads as 신강 (身強).
-
-사령 (司令, the ruling stem): you were born on day 11 after 청명, when the 중기 stem 계(癸) of 진(辰) rules the month (월률분야). It is your 식신(食神), which colours the whole month's energy.
-
-#### Useful element 용신 用神 (favourable)
-
-용신 (用神, "the god to use") is the element that best balances your chart. Korean practice weighs two methods.
-
-억부 (抑扶) method: The day master is strong, so 억부 (抑扶, "hold down the strong, lift the weak") looks for an element that drains or controls it. Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against. Result: 목(木).
-
-조후 (調候, climate) method: 궁통보감 (窮通寶鑑) gives 壬, 甲 for a 辛 day master born in a 辰 month (spring). 壬 (Water) is the first choice and 甲 (Wood) the helper.
-
-Born in spring, the climate is mild, so 억부 decides the 용신 (Wood); 조후 is kept as a check.
-
-The 조후 list also contains Wood, so the two methods agree in substance.
-
-From the 용신 follow the other four: 희신 (喜神, helper) is the element that feeds it, 기신 (忌神, the harmful one) is the element that attacks it, 구신 (仇神, enemy) feeds the 기신, and 한신 (閑神, idle) is what is left.
-
-Your 용신 is 목(木), 희신 수(水), 기신 금(金), 구신 토(土) and 한신 화(火). Times, places and people that bring the 용신 and 희신 tend to go well for you; those that bring the 기신 and 구신 ask for more care.
-
-#### Combinations and clashes 합충형파해 (mixed)
-
-합 (合) joins, 충 (沖) clashes, 형 (刑) punishes, 파 (破) breaks, 해 (害) harms and 원진 (怨嗔) resents. Each pillar stands for a part of life: year for ancestors and the wider world, month for parents and work, day for you and your spouse, hour for children and later life.
-
-- 충 (沖) between your 년주 (year pillar) and 월주 (month pillar): 戌辰 clash. Clash and movement: change, moves and friction between those parts of life.
-- 형 (刑) between your 년주 (year pillar) and 일주 (day pillar): 戌未 punishment: 지세지형 (持勢之刑, power). Punishment: friction, legal or health matters, or harsh lessons that refine you.
-- 파 (破) between your 년주 (year pillar) and 일주 (day pillar): 戌未 break. Breaking: plans or ties that crack and need repair.
-- 원진 (怨嗔) between your 년주 (year pillar) and 시주 (hour pillar): 戌巳 resentment. Resentment: love-hate tension that needs space and patience.
-- 천간합 (天干合) between your 월주 (month pillar) and 시주 (hour pillar): 戊癸 combine towards Fire. A bond and attraction between those parts of life; it can also tie you down.
+The portrait above is written for this app from these facts. The picture is the top sign seen on the bottom sign.
 
 #### Symbolic stars 신살 神殺
 
@@ -2607,57 +2667,6 @@ Your 용신 is 목(木), 희신 수(水), 기신 금(金), 구신 토(土) and �
 - 월주 (month pillar) 진(辰): 월살 by year branch, 반안살 by day branch
 - 일주 (day pillar) 미(未): 반안살 by year branch, 화개살 by day branch
 - 시주 (hour pillar) 사(巳): 망신살 by year branch, 역마살 by day branch
-
-#### Work and calling 직업 · 적성
-
-Your leading group, 인성 (resource), points to education, research, writing, counselling, licences and qualifications, property or any role that rewards knowledge. The second, 재성 (wealth), adds business, finance, trading, management of budgets and assets, or sales.
-
-Fields of your 용신 목(木) help most: education, publishing, design, fashion, plants, wellness and social work. Fields of your 희신 수(水) help too: trade, logistics, travel, communication, research and drinks.
-
-With 관성 and 인성 together strong, Korean readers call this a 관인상생 (官印相生) tendency: a recognised post, qualifications and a clear ladder suit you better than gambling on your own.
-
-#### Money 재물운 財物運
-
-재성 (財星, the wealth star) is the element your 일간 controls: for you that is 목(木), at 18.89% of the chart, shown in your 년주 (year pillar).
-
-Money comes through documents, qualifications, property and the backing of institutions.
-
-Keep a steady saving habit; your chart rewards patience more than speculation.
-
-#### Love and marriage 연애 · 결혼 · 배우자궁
-
-The day branch 미(未) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 편인(偏印), which suggests an unusual, independent-minded partner; respect each other’s space.
-
-Your spouse star (배우자성) as a man is 재성, above all 정재 (正財). It appears in 년주 (year pillar), 월주 (month pillar) and 일주 (day pillar).
-
-Your spouse palace is touched by 형 (戌未 punishment: 지세지형 (持勢之刑, power)) and 파 (戌未 break). Expect some friction or change at home; space, patience and clear roles help the bond last.
-
-No peach blossom star: love grows from trust and shared life rather than instant attraction.
-
-#### Health tendencies 건강 健康
-
-Saju links each element to parts of the body. This is a traditional reflection, not medical advice.
-
-Strong 토(土) links to the stomach, spleen and digestion: an area to keep in good balance rather than overwork.
-
-Your 기신 금(金) links to the lungs, large intestine, skin and breathing; in years heavy with it, rest more and keep routines steady.
-
-#### Ten-year luck 대운 大運 (challenging)
-
-대운 (大運, great luck) changes every ten years. Your 대운 run forwards (순행), because a man born in a yang year (갑(甲)) runs forwards. Your 대운수 (大運數, start number) is 7: the first 대운 began on 7 March 2001.
-
-Ages: Korea moved to 만 나이 (international age, counted from birth) for law and official use in June 2023. Older books and many 만세력 apps still label 대운 with 세는나이 (Korean age, one at birth and one more each new year), which is one or two years higher. Both are given below.
-
-You are now in the 신미(辛未) 대운 (2021 to 2031): 주의 (needs care).
-
-- 2001 to 2011, 만 7 / 세는나이 8: 기사(己巳), 편인(偏印) over 정관(正官), 사(死). Unusual knowledge, intuition, spirituality and specialist skills; post, title, rules and reputation. 보통 (mixed). 천간합: 己–甲 combine (Earth) with your 년주; 원진: 巳–戌 resentment with your 년주.
-- 2011 to 2021, 만 17 / 세는나이 18: 경오(庚午), 겁재(劫財) over 편관(偏官), 병(病). Rivals, bold moves, competition and money that comes and goes; pressure, challenge, power and risk. 보통 (mixed). 천간충: 庚–甲 clash with your 년주; 육합: 午–未 combine (Fire/Earth) with your 일주; 반합: 午戌 half Fire frame with your 년주; 방합: Completes 巳午未 Fire frame with your 시주 and 일주.
-- 2021 to 2031, 만 27 / 세는나이 28: 신미(辛未), 비견(比肩) over 편인(偏印), 쇠(衰). Self, peers, independence and equal partners; unusual knowledge, intuition, spirituality and specialist skills. 주의 (needs care). 파: 未–戌 destruction with your 년주; 형: 未–戌 punishment (bullying) with your 년주; 복음 (伏吟, same pillar): Same pillar as your day pillar (辛未) with your 일주.
-- 2031 to 2041, 만 37 / 세는나이 38: 임신(壬申), 상관(傷官) over 겁재(劫財), 제왕(帝旺). Sharp expression, rebellion, performance and new ideas; rivals, bold moves, competition and money that comes and goes. 보통 (mixed). 육합: 申–巳 combine (Water) with your 시주; 파: 申–巳 destruction with your 시주; 형: 申–巳 punishment (ungrateful) with your 시주.
-- 2041 to 2051, 만 47 / 세는나이 48: 계유(癸酉), 식신(食神) over 비견(比肩), 건록(建祿). Talent, food, enjoyment, steady creative output and health; self, peers, independence and equal partners. 보통 (mixed). 해: 酉–戌 harm with your 년주; 천간합: 癸–戊 combine (Fire) with your 월주; 육합: 酉–辰 combine (Metal) with your 월주; 반합: 酉巳 half Metal frame with your 시주.
-- 2051 to 2061, 만 57 / 세는나이 58: 갑술(甲戌), 정재(正財) over 정인(正印), 관대(冠帶). Salary, savings and careful management, and the wife; study, mother, documents, licences, property and protection. 보통 (mixed). 복음 (伏吟, same pillar): Same pillar as your year pillar (甲戌) with your 년주; 충: 戌–辰 clash with your 월주; 파: 戌–未 destruction with your 일주; 형: 戌–未 punishment (bullying) with your 일주; 원진: 戌–巳 resentment with your 시주.
-- 2061 to 2071, 만 67 / 세는나이 68: 을해(乙亥), 편재(偏財) over 상관(傷官), 목욕(沐浴). Big money, business, trading and travel, and romance; sharp expression, rebellion, performance and new ideas. 좋음 (good). 천간충: 乙–辛 clash with your 일주; 충: 亥–巳 clash with your 시주; 원진: 亥–辰 resentment with your 월주.
-- 2071 to 2081, 만 77 / 세는나이 78: 병자(丙子), 정관(正官) over 식신(食神), 장생(長生). Post, title, rules and reputation; talent, food, enjoyment, steady creative output and health. 보통 (mixed). 천간합: 丙–辛 combine (Water) with your 일주; 해: 子–未 harm with your 일주; 반합: 子辰 half Water frame with your 월주; 원진: 子–未 resentment with your 일주.
 
 #### This year: 2026 2026 세운 병오(丙午) (mixed)
 
@@ -2694,6 +2703,73 @@ Your next 삼재 years: 2028 들삼재, 2029 눌삼재 and 2030 날삼재.
 - 2030 경술(庚戌), 개 year (세는나이 37): 겁재(劫財) over 정인(正印), so rivals, bold moves, competition and money that comes and goes; and study, mother, documents, licences, property and protection. 12운성 관대(冠帶); 12신살 화개살 (by year branch). Overall 주의 (needs care). It is your 날삼재 (三災) year. 천간충: 庚–甲 clash with your 년주; 충: 戌–辰 clash with your 월주; 파: 戌–未 destruction with your 일주; 형: 戌–未 punishment (bullying) with your 일주; 원진: 戌–巳 resentment with your 시주.
 - 2031 신해(辛亥), 돼지 year (세는나이 38): 비견(比肩) over 상관(傷官), so self, peers, independence and equal partners; and sharp expression, rebellion, performance and new ideas. 12운성 목욕(沐浴); 12신살 겁살 (by year branch). Overall 보통 (mixed). 충: 亥–巳 clash with your 시주; 원진: 亥–辰 resentment with your 월주.
 
+#### Ten-year luck 대운 大運 (challenging)
+
+대운 (大運, great luck) changes every ten years. Your 대운 run forwards (순행), because a man born in a yang year (갑(甲)) runs forwards. Your 대운수 (大運數, start number) is 7: the first 대운 began on 7 March 2001.
+
+Ages: Korea moved to 만 나이 (international age, counted from birth) for law and official use in June 2023. Older books and many 만세력 apps still label 대운 with 세는나이 (Korean age, one at birth and one more each new year), which is one or two years higher. Both are given below.
+
+You are now in the 신미(辛未) 대운 (2021 to 2031): 주의 (needs care).
+
+- 2001 to 2011, 만 7 / 세는나이 8: 기사(己巳), 편인(偏印) over 정관(正官), 사(死). Unusual knowledge, intuition, spirituality and specialist skills; post, title, rules and reputation. 보통 (mixed). 천간합: 己–甲 combine (Earth) with your 년주; 원진: 巳–戌 resentment with your 년주.
+- 2011 to 2021, 만 17 / 세는나이 18: 경오(庚午), 겁재(劫財) over 편관(偏官), 병(病). Rivals, bold moves, competition and money that comes and goes; pressure, challenge, power and risk. 보통 (mixed). 천간충: 庚–甲 clash with your 년주; 육합: 午–未 combine (Fire/Earth) with your 일주; 반합: 午戌 half Fire frame with your 년주; 방합: Completes 巳午未 Fire frame with your 시주 and 일주.
+- 2021 to 2031, 만 27 / 세는나이 28: 신미(辛未), 비견(比肩) over 편인(偏印), 쇠(衰). Self, peers, independence and equal partners; unusual knowledge, intuition, spirituality and specialist skills. 주의 (needs care). 파: 未–戌 destruction with your 년주; 형: 未–戌 punishment (bullying) with your 년주; 복음 (伏吟, same pillar): Same pillar as your day pillar (辛未) with your 일주.
+- 2031 to 2041, 만 37 / 세는나이 38: 임신(壬申), 상관(傷官) over 겁재(劫財), 제왕(帝旺). Sharp expression, rebellion, performance and new ideas; rivals, bold moves, competition and money that comes and goes. 보통 (mixed). 육합: 申–巳 combine (Water) with your 시주; 파: 申–巳 destruction with your 시주; 형: 申–巳 punishment (ungrateful) with your 시주.
+- 2041 to 2051, 만 47 / 세는나이 48: 계유(癸酉), 식신(食神) over 비견(比肩), 건록(建祿). Talent, food, enjoyment, steady creative output and health; self, peers, independence and equal partners. 보통 (mixed). 해: 酉–戌 harm with your 년주; 천간합: 癸–戊 combine (Fire) with your 월주; 육합: 酉–辰 combine (Metal) with your 월주; 반합: 酉巳 half Metal frame with your 시주.
+- 2051 to 2061, 만 57 / 세는나이 58: 갑술(甲戌), 정재(正財) over 정인(正印), 관대(冠帶). Salary, savings and careful management, and the wife; study, mother, documents, licences, property and protection. 보통 (mixed). 복음 (伏吟, same pillar): Same pillar as your year pillar (甲戌) with your 년주; 충: 戌–辰 clash with your 월주; 파: 戌–未 destruction with your 일주; 형: 戌–未 punishment (bullying) with your 일주; 원진: 戌–巳 resentment with your 시주.
+- 2061 to 2071, 만 67 / 세는나이 68: 을해(乙亥), 편재(偏財) over 상관(傷官), 목욕(沐浴). Big money, business, trading and travel, and romance; sharp expression, rebellion, performance and new ideas. 좋음 (good). 천간충: 乙–辛 clash with your 일주; 충: 亥–巳 clash with your 시주; 원진: 亥–辰 resentment with your 월주.
+- 2071 to 2081, 만 77 / 세는나이 78: 병자(丙子), 정관(正官) over 식신(食神), 장생(長生). Post, title, rules and reputation; talent, food, enjoyment, steady creative output and health. 보통 (mixed). 천간합: 丙–辛 combine (Water) with your 일주; 해: 子–未 harm with your 일주; 반합: 子辰 half Water frame with your 월주; 원진: 子–未 resentment with your 일주.
+
+#### Love and marriage 연애 · 결혼 · 배우자궁
+
+The day branch 미(未) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 편인(偏印), which suggests an unusual, independent-minded partner; respect each other’s space.
+
+Your spouse star (배우자성) as a man is 재성, above all 정재 (正財). It appears in 년주 (year pillar), 월주 (month pillar) and 일주 (day pillar).
+
+Your spouse palace is touched by 형 (戌未 punishment: 지세지형 (持勢之刑, power)) and 파 (戌未 break). Expect some friction or change at home; space, patience and clear roles help the bond last.
+
+#### Work and calling 직업 · 적성
+
+Your leading group, 인성 (resource), points to education, research, writing, counselling, licences and qualifications, property or any role that rewards knowledge. The second, 재성 (wealth), adds business, finance, trading, management of budgets and assets, or sales.
+
+Fields of your 용신 목(木) help most: education, publishing, design, fashion, plants, wellness and social work. Fields of your 희신 수(水) help too: trade, logistics, travel, communication, research and drinks.
+
+With 관성 and 인성 together strong, Korean readers call this a 관인상생 (官印相生) tendency: a recognised post, qualifications and a clear ladder suit you better than gambling on your own.
+
+#### Money 재물운 財物運
+
+재성 (財星, the wealth star) is the element your 일간 controls: for you that is 목(木), at 18.89% of the chart, shown in your 년주 (year pillar).
+
+Money comes through documents, qualifications, property and the backing of institutions.
+
+Keep a steady saving habit; your chart rewards patience more than speculation.
+
+#### Health tendencies 건강 健康
+
+Saju links each element to parts of the body. This is a traditional reflection, not medical advice.
+
+Strong 토(土) links to the stomach, spleen and digestion: an area to keep in good balance rather than overwork.
+
+Your 기신 금(金) links to the lungs, large intestine, skin and breathing; in years heavy with it, rest more and keep routines steady.
+
+#### Character 성격 性格 (favourable)
+
+Strengths: Precision, elegance, a persuasive manner and a confidence that shows more as you mature. Watch for: Sensitive to criticism and to rough treatment; avoid perfectionism and pride.
+
+Of the five 십성 groups, 인성 (resource) leads with 38.89% and 재성 (wealth) follows with 18.89%. 인성 (印星, resource) is heavy: you are thoughtful, learned and protected, but can overthink, wait for support or start late.
+
+The month branch decides your 격국 (格局, chart structure): Direct Resource pattern (正印格). 戊 in the month branch 辰 is revealed as a stem, so the chart takes the Direct Resource pattern (正印格).
+
+#### Combinations and clashes 합충형파해 (mixed)
+
+합 (合) joins, 충 (沖) clashes, 형 (刑) punishes, 파 (破) breaks, 해 (害) harms and 원진 (怨嗔) resents. Each pillar stands for a part of life: year for ancestors and the wider world, month for parents and work, day for you and your spouse, hour for children and later life.
+
+- 충 (沖) between your 년주 (year pillar) and 월주 (month pillar): 戌辰 clash. Clash and movement: change, moves and friction between those parts of life.
+- 형 (刑) between your 년주 (year pillar) and 일주 (day pillar): 戌未 punishment: 지세지형 (持勢之刑, power). Punishment: friction, legal or health matters, or harsh lessons that refine you.
+- 파 (破) between your 년주 (year pillar) and 일주 (day pillar): 戌未 break. Breaking: plans or ties that crack and need repair.
+- 원진 (怨嗔) between your 년주 (year pillar) and 시주 (hour pillar): 戌巳 resentment. Resentment: love-hate tension that needs space and patience.
+- 천간합 (天干合) between your 월주 (month pillar) and 시주 (hour pillar): 戊癸 combine towards Fire. A bond and attraction between those parts of life; it can also tie you down.
+
 #### Practical advice 개운법 開運法
 
 Lucky elements: 목(木) first, then 수(水).
@@ -2709,6 +2785,48 @@ With 귀문관살 in the chart, guard your sleep and avoid overstimulation late 
 With 역마살, travel and change of scene recharge you; a job with movement suits you.
 
 For moving house, Korean custom picks a 손 없는 날 (a lunar day ending in 9 or 0); the Korean calendar tab marks them.
+
+#### Your eight characters 사주팔자 四柱八字
+
+Saju (사주, "four pillars") is the Korean name for the Four Pillars of Destiny. Your pillars are 년주 갑술(甲戌), 월주 무진(戊辰), 일주 신미(辛未) and 시주 계사(癸巳). Korean readers call the day stem the 일간 (日干, "day master"): it stands for you, and every other character is read against it as one of the 십성 (十星, ten gods).
+
+Your 일간 is 신(辛), 신금: yin 금(金), the image of a jewel or fine blade (보석). Refined, sensitive and self-respecting. You have high standards and a good eye for quality.
+
+You were born in a Dog year (개띠, 戌) by the saju calendar, which starts each year at 입춘 (立春, Start of Spring, about 4 February), not at 설날.
+
+#### Five elements and strength 오행 · 신강신약
+
+오행 (五行, five elements) by weighted points: 목(木) 18.89%, 화(火) 11.11%, 토(土) 38.89%, 금(金) 17.78%, 수(水) 13.33%. Counting only the eight visible characters: 목 1, 화 1, 토 4, 금 1, 수 1.
+
+Korean readers judge strength with three tests before counting points:
+
+득령 (得令, the season backs you): yes. The month branch 辰's main stem 戊 is 인성 (resource) to you.
+
+득지 (得地, the seat backs you): yes. The day branch 未's main stem 己 is 인성 (resource).
+
+득세 (得勢, numbers back you): no. 2 of the other 5 characters (the other stems, and the year and hour branches) are 비겁 or 인성.
+
+득시 (得時, the hour backs you): no.
+
+With 2 of the three main tests passed and 56.67% of the weighted points on your side (month branch counted double), the day master reads as 신강 (身強).
+
+사령 (司令, the ruling stem): you were born on day 11 after 청명, when the 중기 stem 계(癸) of 진(辰) rules the month (월률분야). It is your 식신(食神), which colours the whole month's energy.
+
+#### Useful element 용신 用神 (favourable)
+
+용신 (用神, "the god to use") is the element that best balances your chart. Korean practice weighs two methods.
+
+억부 (抑扶) method: The day master is strong, so 억부 (抑扶, "hold down the strong, lift the weak") looks for an element that drains or controls it. Resource (Earth) is the main source of strength, so Wood (Wealth) to control it comes first, then Water (Output) to release it. Fire would feed the Earth, so it counts against. Result: 목(木).
+
+조후 (調候, climate) method: 궁통보감 (窮通寶鑑) gives 壬, 甲 for a 辛 day master born in a 辰 month (spring). 壬 (Water) is the first choice and 甲 (Wood) the helper.
+
+Born in spring, the climate is mild, so 억부 decides the 용신 (Wood); 조후 is kept as a check.
+
+The 조후 list also contains Wood, so the two methods agree in substance.
+
+From the 용신 follow the other four: 희신 (喜神, helper) is the element that feeds it, 기신 (忌神, the harmful one) is the element that attacks it, 구신 (仇神, enemy) feeds the 기신, and 한신 (閑神, idle) is what is left.
+
+Your 용신 is 목(木), 희신 수(水), 기신 금(金), 구신 토(土) and 한신 화(火). Times, places and people that bring the 용신 and 희신 tend to go well for you; those that bring the 기신 and 구신 ask for more care.
 
 ### Periods in this range
 

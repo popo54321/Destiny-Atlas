@@ -93,8 +93,9 @@ details.fs-tech summary { cursor: pointer; color: var(--accent); font-size: 0.85
 .fs-rooms h4, .fs-fronts h4 { margin: 1rem 0 0.3rem; }
 .fs-room-picks { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0; }
 .fs-room-picks .person-chip { min-height: 2.75rem; }
-.fs-plan { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 30rem; border: 2px solid var(--board-line); background: var(--card); }
+.fs-plan, .fs-around { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 30rem; border: 2px solid var(--board-line); background: var(--card); }
 .fs-plan-part { min-height: 5rem; min-width: 0; border: 1px solid var(--border); background: transparent; color: var(--text); font: inherit; padding: 0.3rem; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; text-align: left; overflow-wrap: anywhere; }
+span.fs-plan-part { cursor: default; align-items: center; justify-content: center; font-size: 1.5rem; }
 .fs-plan-part:hover { border-color: var(--gold); }
 .fs-plan-part.has { background: #f7eedb; box-shadow: inset 0 0 0 2px var(--accent); }
 .fs-plan-dir { font-size: 0.72rem; color: #665846; }
@@ -113,3 +114,6 @@ details.fs-tech summary { cursor: pointer; color: var(--accent); font-size: 0.85
 .fs-two th, .fs-two td { border: 1px solid var(--border); padding: 0.4rem; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 .fs-form .adjust-options .person-chip { min-height: 2.75rem; }
 .fs-said { min-height: 1.4em; margin: 0.4rem 0; }
+.fs-bed { display: grid; gap: 0.25rem; margin: 0.4rem 0; }
+.fs-bed select { min-height: 2.75rem; max-width: 100%; }
+.fs-form .adjust-choices { display: grid; gap: 0.3rem; margin-bottom: 0.7rem; }

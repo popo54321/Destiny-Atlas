@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import type { Purpose } from '../../calendar/purposes.ts'
 import type { ArtId } from '../../arts/types.ts'
 import { hm, wakingSlots, type DayCtx, type TimeSlot } from '../../calendar/gooddays/types.ts'
@@ -37,19 +38,22 @@ interface Props {
   ctx: DayCtx
   arts: readonly ArtId[]
   own: TraditionId | null
+  /** The person's own day: money, work and love (DayOwn, ROADMAP J75), under what to do. */
+  children?: ReactNode
 }
 
 /**
  * The answer card (ROADMAP J18): the verdict for the day, what to do, right now and the good
  * stretches, and the calendar file. The hours of all arts together are under "Why?" (DayWhy).
  */
-export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, hasHours, events, iso, purpose, ctx, arts, own }: Props) {
+export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, hasHours, events, iso, purpose, ctx, arts, own, children }: Props) {
   return (
       <div className={`today-now card grade-${grade.toLowerCase()}`} data-ask>
         <div className="today-day">
           <AgreeHeadline r={head} sentence={sentence} lang={lang} nearest={nearest} lead={<>{pick({ en: W.en.todayOverall, th: W.th.todayOverall }, { en: W.en.theDayOverall, th: W.th.theDayOverall })} </>} />
         </div>
         <p className="today-advice">{tr(dayAdvice(grade, aim, live, live ? !!next : goodStretches.length > 0))}</p>
+        {children}
         {here && hasHours && (
           <div className="today-right-now">
             <span className="today-label">{pickWords(W).rightNow}</span> <span className={`gd-slot-rate ${here.rating}`}>{tr(WORD[here.rating])}</span>{' '}

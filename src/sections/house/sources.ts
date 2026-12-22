@@ -77,6 +77,12 @@ export const SRC = {
   condoBuilding: { title: '【不動產風水4】陽宅風水坐向、房屋陽台、大門方位', by: 'Ariel Hsu的祕密花園', url: 'https://arielhsu.tw/feng-shui-4/' },
   condoDoor: { title: '住宅坐向怎麼判斷才準？認清納氣口與門外細節', by: '董易奇命理風水網站', url: 'https://www.dongyiqi.com/course/knowledge-of-feng-shui/19166' },
   condoLiving: { title: '【置業前要準備】揀樓時，座向真的如此重要?', by: 'Bowtie', url: 'https://www.bowtie.com.hk/blog/zh/租樓置業/買樓-座向/' },
+  // The stove for one person, and condos (J86)
+  uncleKin: { title: '八宅堪輿完整版', by: 'Uncle Kin', url: 'http://unclekin2604.blogspot.com/2012/03/blog-post.html' },
+  annango: { title: '八宅風水是什麼？東四宅西四宅、命卦與居家格局應用', by: 'OPEN Design', url: 'https://www.annangolife.com/blog/eight-mansions-feng-shui-guide.html' },
+  sinsaeKitchen: { title: 'ฮวงจุ้ยห้องครัว ตำแหน่งเตาไฟ ทิศเตา และวิธีแก้แบบไม่ทุบ', by: 'ซินแสแบงค์', url: 'https://sinsaebank.com/fengshui-kitchen/' },
+  sinsaeCondo: { title: 'จัดฮวงจุ้ยคอนโด ห้องเช่า หอพัก', by: 'ซินแสแบงค์', url: 'https://sinsaebank.com/รับจัดฮวงจุ้ยคอนโด/' },
+  thaipbsGas: { title: 'วิธีป้องกัน-รับมือภัยใกล้ตัว ก่อน "ถังก๊าซรั่ว" จนไหม้หรือระเบิด', by: 'Thai PBS', url: 'https://www.thaipbs.or.th/news/content/318924' },
   // Indian Vastu (J42)
   vastuDharma: { title: '2 BHK Flat Vastu Plan: Ideal Layout, Directions and No-Demolition Remedies', by: 'Vastu Dharma', url: 'https://vastudharma.com/2-bhk-flat-vastu-plan-layout-directions-remedies/' },
   vastuPanchang: { title: 'Vastu Shastra for Apartments and Flats: Practical Remedies Without Demolition', by: 'Panchang Vastu', url: 'https://www.panchangvastu.com/blogs/vastu-for-apartments-english.php' },

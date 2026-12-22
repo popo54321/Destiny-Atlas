@@ -25,10 +25,10 @@
     ! Transiting Moon opposite your natal Sun: a touch of friction.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -0.5
-    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
+    + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + The day star 八白土星 supports your main star 六白金星.
     + 十二直 定 Settle: The old almanac calls this a good day to move house.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Avoid -2
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
@@ -324,7 +324,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -3.5
     + The day star 五黄土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Good 4
     + 손 없는 날 (lunar day 30): the wandering spirit 손 is away, the day Koreans choose for moving (expect moving firms to be busy and dearer).
@@ -562,7 +562,7 @@
   [ninestar] Avoid -2
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     + 十二直 満 Full: The old almanac calls this a good day to move house.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Fair -1
     ! Not a 손 없는 날: on lunar day 5 the spirit 손 is in the west, so do not move or work towards the west.
@@ -855,7 +855,7 @@
   [ninestar] Avoid -3
     + 十二直 成 Complete: The old almanac calls this a good day to move house.
     + The day star 七赤金星 is the same element as your main star.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Fair 2
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
@@ -1145,7 +1145,7 @@
   [ninestar] Avoid -2
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     + 十二直 満 Full: The old almanac calls this a good day to move house.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Fair -1
     ! Not a 손 없는 날: on lunar day 17 the spirit 손 is in the north, so do not move or work towards the north.
@@ -1385,7 +1385,7 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
+    + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
@@ -1443,7 +1443,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -4
     + 十二直 成 Complete: The old almanac calls this a good day to move house.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Fair 2
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
@@ -1552,10 +1552,10 @@
     ! Transiting Moon opposite your natal Sun: a touch of friction.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -0.5
-    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
+    + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + The day star 八白土星 supports your main star 六白金星.
     + 十二直 定 Settle: The old almanac calls this a good day to move house.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Avoid -2
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
@@ -1850,7 +1850,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -3.5
     + The day star 五黄土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Good 4
     + 손 없는 날 (lunar day 30): the wandering spirit 손 is away, the day Koreans choose for moving (expect moving firms to be busy and dearer).
@@ -2088,7 +2088,7 @@
   [ninestar] Avoid -2
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     + 十二直 満 Full: The old almanac calls this a good day to move house.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Fair -1
     ! Not a 손 없는 날: on lunar day 5 the spirit 손 is in the west, so do not move or work towards the west.
@@ -2381,7 +2381,7 @@
   [ninestar] Avoid -3
     + 十二直 成 Complete: The old almanac calls this a good day to move house.
     + The day star 七赤金星 is the same element as your main star.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Fair 2
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
@@ -2671,7 +2671,7 @@
   [ninestar] Avoid -2
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     + 十二直 満 Full: The old almanac calls this a good day to move house.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Fair -1
     ! Not a 손 없는 날: on lunar day 17 the spirit 손 is in the north, so do not move or work towards the north.
@@ -2911,7 +2911,7 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
+    + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
@@ -2969,7 +2969,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -4
     + 十二直 成 Complete: The old almanac calls this a good day to move house.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Fair 2
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
@@ -3078,7 +3078,7 @@
     ! ดาวจันทร์จรทำมุมเล็งกับดาวอาทิตย์กำเนิดของคุณ วันนี้อาจติดขัดเล็กน้อย
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Fair -0.5
-    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
+    + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     + 十二直 定 (ลงตัว): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
@@ -4438,7 +4438,7 @@
     ! ดวงจันทร์ข้างแรม เหมาะกับปิดงานมากกว่าเริ่มงาน
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
-    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
+    + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
@@ -4605,7 +4605,7 @@
     ! ดาวจันทร์จรทำมุมเล็งกับดาวอาทิตย์กำเนิดของคุณ วันนี้อาจติดขัดเล็กน้อย
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Fair -0.5
-    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
+    + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     + 十二直 定 (ลงตัว): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
@@ -5964,7 +5964,7 @@
     ! ดวงจันทร์ข้างแรม เหมาะกับปิดงานมากกว่าเริ่มงาน
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
-    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
+    + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว

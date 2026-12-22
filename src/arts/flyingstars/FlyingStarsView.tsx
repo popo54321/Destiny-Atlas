@@ -1,7 +1,8 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import NumberInput from '../../shared/NumberInput.tsx'
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import { activePerson, usePeople } from '../../people/people.ts'
+import { activePerson, isUnfilled, personLabel, usePeople, type PeopleState } from '../../people/people.ts'
+import { chartFor } from '../../people/personChart.ts'
 import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
@@ -30,21 +31,33 @@ import {
 } from './flyingstars.ts'
 import { MountainRing, NatalGrid } from './FsGrid.tsx'
 import { VisitList } from './VisitList.tsx'
-import { CondoFronts, RenterList } from './CondoFronts.tsx'
+import { CondoFronts, RenterList, StudioList } from './CondoFronts.tsx'
+import { Outside } from './Outside.tsx'
+import type { BedMate } from './home.types.ts'
+import { restingLuck } from './place.ts'
+import { PLACE_WORDS } from './placeWords.ts'
 import { RoomPlan } from './RoomPlan.tsx'
 import { ROOM_WORDS } from './roomWords.ts'
 import { ChoiceList } from '../../shared/answer/AdjustRow.tsx'
-import { chartYears, homeAdvice, homeChart, loadHomes, newHomeId, readSectors, saveHomes, visitKinds, type Home, type Sector } from './home.ts'
+import { chartYears, freshBeds, homeAdvice, homeChart, homeFront, loadHomes, newHomeId, readSectors, saveHomes, visitKinds, type Home, type Sector } from './home.ts'
 import { chartSummary, flyingStarsReading, flyingStarsText } from './reading.ts'
 import { PALACE_ZH } from './texts.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
 import { PLAIN_FS_VIEW, cellKind } from './plainView.ts'
-import { pick, useLang } from '../../i18n/lang.ts'
+import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import './flyingstars.css'
 import { FLYINGSTARS_VIEW_WORDS as W } from './viewWords.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 const PERIODS = [1, 2, 3, 4, 5, 6, 7, 8, 9] as Star[]
+
+/** The other saved people, each with their direction number, for a bed two people share. */
+function bedMates(people: PeopleState, me: string, lang: Lang): BedMate[] {
+  return people.people.flatMap((p, i) => {
+    const c = p.id === me || isUnfilled(p) ? undefined : chartFor(p.form).chart
+    return c ? [{ id: p.id, name: personLabel(p, i, lang), kua: kuaProfile(solarYearMonth(c.utcMillis).year, c.input.gender).kua }] : []
+  })
+}
 
 export default function FlyingStarsView({ chart: base, name }: { chart: ChartResult; name?: string }) {
   const [lang] = useLang()
@@ -56,8 +69,14 @@ export default function FlyingStarsView({ chart: base, name }: { chart: ChartRes
   const kua = useMemo(() => kuaProfile(solarYear, gender), [solarYear, gender])
 
   const [homesState, setHomesState] = useState<{ id: string; homes: Home[] }>(() => ({ id: personId, homes: loadHomes(personId) }))
-  const homes = homesState.id === personId ? homesState.homes : loadHomes(personId)
-  if (homesState.id !== personId) setHomesState({ id: personId, homes })
+  const others = useMemo(() => bedMates(people, personId, lang), [people, personId, lang])
+  const stored = homesState.id === personId ? homesState.homes : loadHomes(personId)
+  const homes = useMemo(() => freshBeds(stored, others), [stored, others])
+  if (homesState.id !== personId) setHomesState({ id: personId, homes: stored })
+  // The reading and the AI export read the saved homes, so a corrected bed is saved too.
+  useEffect(() => {
+    if (JSON.stringify(homes) !== JSON.stringify(stored)) saveHomes(personId, homes)
+  }, [homes, stored, personId])
   const setHomes = (hs: Home[]) => {
     setHomesState({ id: personId, homes: hs })
     saveHomes(personId, hs)
@@ -117,7 +136,8 @@ export default function FlyingStarsView({ chart: base, name }: { chart: ChartRes
               kua={kua}
               today={today}
               onEdit={() => setEditing(open)}
-              onRooms={(rooms) => setHomes(homes.map((x) => (x.id === open.id ? { ...x, rooms } : x)))}
+              others={others}
+              onHome={(h) => setHomes(homes.map((x) => (x.id === h.id ? h : x)))}
               onDelete={() => {
                 if (!confirm(pick(W).removeConfirm(open.name))) return
                 setHomes(homes.filter((h) => h.id !== open.id))
@@ -189,6 +209,9 @@ function KuaBody({ kua }: { kua: KuaProfile }) {
   )
 }
 
+/** Typed degrees as a bearing, or nothing when the box is empty or can't be read. */
+const degrees = (t: string) => (t.trim() !== '' && Number.isFinite(Number(t)) ? norm(Number(t)) : undefined)
+
 function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) => void; onCancel: () => void }) {
   const [lang] = useLang()
   const w = pick(FLYINGSTARS_WORDS, lang)
@@ -199,19 +222,26 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
   const facing = norm(Number.isFinite(h.facing) ? h.facing : 0)
   const rw = ROOM_WORDS[lang]
   const [entranceText, setEntranceText] = useState(home.entrance === undefined ? '' : String(home.entrance))
+  const pw = PLACE_WORDS[lang]
+  const [doorText, setDoorText] = useState(home.door === undefined ? '' : String(home.door))
   const save = () => {
-    const { kind, entrance: _, ...rest } = h
-    const n = Number(entranceText)
-    const entrance = entranceText.trim() !== '' && Number.isFinite(n) ? norm(n) : undefined
-    onSave({ ...rest, name: h.name.trim() || pick(W).home, facing, ...(kind === 'condo' ? { kind, ...(entrance === undefined ? {} : { entrance }) } : {}) })
+    const { kind, entrance: _, door: _door, shut, ...rest } = h
+    const entrance = degrees(entranceText)
+    const door = degrees(doorText)
+    onSave({ ...rest, name: h.name.trim() || pick(W).home, facing, ...(kind === 'condo' ? { kind, ...(entrance === undefined ? {} : { entrance }), ...(door === undefined ? {} : { door }), ...(shut ? { shut } : {}) } : {}) })
   }
-  const c = natalChart(h.period, facing)
-  const fm = mountainAt(facing)
+  // A condo whose balcony stays shut shows the chart by its own door, as the page will read it.
+  const front = homeFront({ ...h, facing, door: degrees(doorText) })
+  const c = natalChart(h.period, front)
+  const fm = mountainAt(front)
   const off = Math.abs(Math.round(c.offset * 10) / 10)
   const label = (m: typeof fm) => (th ? `${w.palace[m.palace]} ${(m.index % 3) + 1}` : `${m.pinyin}, ${mountainLabel(m)}`)
   return (
     <div className="fs-form" data-no-ask>
       <ChoiceList label={rw.homeType} options={[{ id: 'house', label: rw.house }, { id: 'condo', label: rw.condo }]} value={h.kind ?? 'house'} onChange={(v) => setH({ ...h, kind: v === 'condo' ? 'condo' : undefined })} />
+      <ChoiceList label={pw.studioLabel} options={[{ id: 'rooms', label: pw.studio.rooms }, { id: 'one', label: pw.studio.one }]} value={h.studio ? 'one' : 'rooms'} onChange={(v) => setH({ ...h, studio: v === 'one' ? true : undefined })} />
+      <ChoiceList label={pw.rentLabel} options={[{ id: 'own', label: pw.rent.own }, { id: 'rent', label: pw.rent.rent }]} value={h.rent ? 'rent' : 'own'} onChange={(v) => setH({ ...h, rent: v === 'rent' ? true : undefined })} />
+      {h.kind === 'condo' && <ChoiceList label={pw.shutLabel} options={[{ id: 'open', label: pw.shut.open }, { id: 'shut', label: pw.shut.shut }]} value={h.shut ? 'shut' : 'open'} onChange={(v) => setH({ ...h, shut: v === 'shut' ? true : undefined })} />}
       <div className="controls">
         <label>
           {pick(W).name}
@@ -230,6 +260,13 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
             {rw.entranceLabel}
             <input type="text" inputMode="decimal" size={6} value={entranceText} onChange={(e) => setEntranceText(e.target.value.replace(/[^\d.]/g, '').slice(0, 5))} />
             <span className="small muted">{rw.entranceHelp}</span>
+          </label>
+        )}
+        {h.kind === 'condo' && (
+          <label>
+            {pw.doorLabel}
+            <input type="text" inputMode="decimal" size={6} value={doorText} onChange={(e) => setDoorText(e.target.value.replace(/[^\d.]/g, '').slice(0, 5))} />
+            <span className="small muted">{pw.doorHelp}</span>
           </label>
         )}
         <label>
@@ -262,10 +299,10 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
         </label>
       </div>
       <div className="fs-form-body">
-        <MountainRing facing={facing} />
+        <MountainRing facing={front} />
         <div className="small">
           <p>
-            <b>{pv.faces(w.palace[fm.palace], `${Math.round(facing * 10) / 10}°`)}</b>{' '}
+            <b>{pv.faces(w.palace[fm.palace], `${Math.round(front * 10) / 10}°`)}</b>{' '}
             {c.method === 'replacement' ? pv.adjusted(off) : pv.usual}
             {c.voidLine && ` ${pv.onLine}`}
           </p>
@@ -285,6 +322,7 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
             )}
           </p>
           <p className="muted">{pv.measure}</p>
+          {h.kind === 'condo' && <p className="muted">{pw.condoMeasure}</p>}
         </div>
       </div>
       <div className="fs-form-buttons">
@@ -295,7 +333,12 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
   )
 }
 
-function HomeChart({ home, kua, today, onEdit, onDelete, onRooms }: { home: Home; kua: KuaProfile; today: Date; onEdit: () => void; onDelete: () => void; onRooms: (rooms: Home['rooms']) => void }) {
+const withBed = (home: Home, at: Palace, mate: BedMate | undefined): Home => {
+  const { [at]: _, ...rest } = home.beds ?? {}
+  return { ...home, beds: mate ? { ...rest, [at]: mate } : rest }
+}
+
+function HomeChart({ home, kua, today, onEdit, onDelete, onHome, others }: { home: Home; kua: KuaProfile; today: Date; others: BedMate[]; onEdit: () => void; onDelete: () => void; onHome: (h: Home) => void }) {
   const [lang] = useLang()
   const w = pick(FLYINGSTARS_WORDS, lang)
   const pv = PLAIN_FS_VIEW[lang]
@@ -334,14 +377,19 @@ function HomeChart({ home, kua, today, onEdit, onDelete, onRooms }: { home: Home
         <li>{w.now.sleep(advice)}</li>
         <li>{w.now.work(advice)}</li>
         <li>{w.now.leave(advice, now.year)}</li>
+        {restingLuck(c, running, now.year).map((r) => (
+          <li key={r.kind}>{PLACE_WORDS[lang].resting(r)}</li>
+        ))}
       </ul>
       <p className="small muted">
         {w.now.note} {pv.readNow(nowFrom, nowFrom + 19)}
       </p>
       <AskAi title={home.name} />
       {home.kind === 'condo' && <CondoFronts home={home} kua={kua} today={today} />}
-      <RoomPlan home={home} chart={c} kua={kua} today={today} onChange={onRooms} />
-      {home.kind === 'condo' && <RenterList />}
+      <RoomPlan home={home} chart={c} kua={kua} today={today} others={others} onChange={(rooms) => onHome({ ...home, rooms })} onBed={(at, mate) => onHome(withBed(home, at, mate))} />
+      <Outside home={home} chart={c} today={today} onChange={(outside) => onHome({ ...home, outside })} />
+      {home.studio && <StudioList />}
+      {(home.kind === 'condo' || home.rent) && <RenterList home={home} />}
       {c.formations.length > 0 && (
         <p className="fs-forms">
           {c.formations.map((f) => {

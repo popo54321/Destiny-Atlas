@@ -1,0 +1,5 @@
+/* The next strong days of the Japanese almanac (ROADMAP J91). */
+.jp-lucky { margin-top: 0.8rem; }
+.jp-lucky-days { list-style: none; margin: 0.4rem 0; padding: 0; }
+.jp-lucky-days li { padding: 0.6rem 0; border-top: 1px dashed var(--border); overflow-wrap: anywhere; }
+.jp-lucky-care { font-weight: 600; }
