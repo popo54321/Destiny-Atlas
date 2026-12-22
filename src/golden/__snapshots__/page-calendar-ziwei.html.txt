@@ -470,7 +470,7 @@
 </button>
 </div>
 <p class="small">
-<span class="zw-key good">วันดี</span> <span class="zw-key bad">ต้องระวัง</span> ·<!-- --> <!-- -->คำในแต่ละช่องคือเรื่องในชีวิตที่วันนั้นแตะ (ตำหนักที่วันนั้นตกในดวงของคุณ) 初一 คือวันแรกของเดือนจันทรคติ ซึ่งเป็นวันที่ตำหนักของเดือนขยับไป</p>
+<span class="zw-key good">วันดี</span> <span class="zw-key bad">ต้องระวัง</span> ·<!-- --> <!-- -->คำในแต่ละช่องคือเรื่องสำคัญของวันนั้น (ตำหนักที่วันนั้นตกในดวงของคุณ) 初一 คือวันแรกของเดือนจันทรคติ ซึ่งเป็นวันที่เปลี่ยนตำหนักของเดือน</p>
 </div>
 </div>
 <p class="small muted cal-split-key">A two-colour corner marks a day the traditions disagree on.</p>

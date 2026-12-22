@@ -142,7 +142,7 @@ describe('calendar day details in plain words', () => {
         expect(visibleTexts(lead).join(' '), html).toMatch(PLAIN)
       }
       const joined = all.join('\n')
-      expect(joined).toContain(lang === 'th' ? 'รายละเอียดสำหรับคนที่อ่าน' : 'Details for ')
+      expect(joined).toContain(lang === 'th' ? 'รายละเอียดสำหรับคนที่ดู' : 'Details for ')
       if (lang === 'th') expect(joined).not.toMatch(/Good for:|Details for |For you:/)
     })
   }

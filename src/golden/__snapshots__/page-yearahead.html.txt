@@ -2287,11 +2287,11 @@
 ==================== th ====================
 
 <div class="calendar year-ahead">
-<h2>ปีข้างหน้า<span class="small muted plain-term">流年</span>
+<h2>ดวง 12 เดือนข้างหน้า<span class="small muted plain-term">流年</span>
 </h2>
 <div class="ya-adjust-row">
 <span class="small">12 เดือนของ Po เริ่มตั้งแต่December 2026</span>
-<button type="button" class="btn secondary ya-adjust" aria-haspopup="dialog" aria-expanded="false">ปรับ</button>
+<button type="button" class="btn secondary ya-adjust" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
 <div class="card ya-year">
 <p>
@@ -2300,16 +2300,16 @@
 <b>Hardest months:</b> <!-- -->January 2027, July 2027, October 2027.</p>
 <div class="ya-strip" aria-label="Month by month">
 <span class="ya-cell good" title="December 2026: ดี">Dec</span>
-<span class="ya-cell hard" title="January 2027: หนัก">Jan</span>
+<span class="ya-cell hard" title="January 2027: ต้องระวัง">Jan</span>
 <span class="ya-cell good" title="February 2027: ดี">Feb</span>
 <span class="ya-cell good" title="March 2027: ดี">Mar</span>
 <span class="ya-cell good" title="April 2027: ดี">Apr</span>
 <span class="ya-cell good" title="May 2027: ดี">May</span>
-<span class="ya-cell mixed" title="June 2027: กลาง ๆ">Jun</span>
-<span class="ya-cell hard" title="July 2027: หนัก">Jul</span>
-<span class="ya-cell mixed" title="August 2027: กลาง ๆ">Aug</span>
-<span class="ya-cell mixed" title="September 2027: กลาง ๆ">Sep</span>
-<span class="ya-cell hard" title="October 2027: หนัก">Oct</span>
+<span class="ya-cell mixed" title="June 2027: กลางๆ">Jun</span>
+<span class="ya-cell hard" title="July 2027: ต้องระวัง">Jul</span>
+<span class="ya-cell mixed" title="August 2027: กลางๆ">Aug</span>
+<span class="ya-cell mixed" title="September 2027: กลางๆ">Sep</span>
+<span class="ya-cell hard" title="October 2027: ต้องระวัง">Oct</span>
 <span class="ya-cell good" title="November 2027: ดี">Nov</span>
 </div>
 <p class="ya-next">
@@ -2326,7 +2326,7 @@
 </summary>
 </details>
 <h3>ทีละเดือน</h3>
-<p class="small muted ya-tap">แตะเดือนเพื่อดูว่าแต่ละศาสตร์ว่าอย่างไร</p>
+<p class="small muted ya-tap">กดเดือนเพื่อดูว่าแต่ละศาสตร์ว่าอย่างไร</p>
 <div class="ya-months">
 <details class="card ya-month ya-good">
 <summary class="ya-month-head">
@@ -2439,14 +2439,14 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Rivals first, then talent<!-- -->.</b> Early in the month: bold moves and rivalry, and it takes extra effort. Later: creativity, enjoyment and better health, and it goes your way. Take care with home life and family. Help comes through work.<span class="muted ya-term">Month pillar 庚子 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
 </span>
@@ -2467,14 +2467,14 @@
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>The month brings money and earning to the fore<!-- -->.</b> Helpful stars sit there. 7 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to expect change, movement and new contacts<!-- -->.</b>
 <span class="muted ya-term">Personal Month 5</span>
@@ -2482,21 +2482,21 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings talent, enjoyment and steady creative work. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).<span class="muted ya-term">월운 (月運) 庚子, from about 7 Dec</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Thai</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A time for love, money, art and comfort<!-- -->.</b> It is an even spell. Enjoy it, but set yourself a spending limit. 6 to 14 Dec 2026: news or changes around partner, loss, wealth and children. 12 to 20 Dec 2026: news or changes around fortune and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the east side quiet and use the west side more<!-- -->.</b> No drilling or building work on the east side, nor on the south side, which stays quiet all year. Keep the south side bright, airy and tidy, for everyone’s health. The west side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Month stars (流月) from about 7 Dec: 7 in the middle, 五黃 (5) east, 二黑 (2) south, 9 west</span>
 </span>
@@ -2506,7 +2506,7 @@
 <details class="card ya-month ya-hard">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>January 2027</b> <span class="ya-tone hard">หนัก</span>
+<b>January 2027</b> <span class="ya-tone hard">ต้องระวัง</span>
 </span>
 <span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
@@ -2610,14 +2610,14 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Friends first, then special skills<!-- -->.</b> Early in the month: friends, partners and some healthy competition. Later: study, research and quiet time alone. Both take extra effort. Take care with home life, work and family.<span class="muted ya-term">Month pillar 辛丑 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
 </span>
@@ -2631,21 +2631,21 @@
 </li>
 <li>
 <span class="ya-art-name">Nine Star Ki</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A turning point<!-- -->.</b> Big new ventures are risky now, so finish what you have started and look inward.<span class="muted ya-term">Your star sits in the centre square of the month’s board</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>The month brings children, students, creativity and pleasure to the fore<!-- -->.</b> Helpful stars sit there. 11 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 子女, Children, by the lunar month: 右弼</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to work steadily and get organised<!-- -->.</b>
 <span class="muted ya-term">Personal Month 4</span>
@@ -2653,21 +2653,21 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Independence and standing on your own feet<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit. Go gently with your personal life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛丑, from about 5 Jan</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Thai</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is an even spell. Keep your pride in check and share the credit. Until 8 Jan it is still about love, money, art and comfort. 11 to 19 Jan 2027: news or changes around partner, loss, wealth and children.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the south-east side quiet and use the north-east side more<!-- -->.</b> No drilling or building work on the south-east side, nor on the south side, which stays quiet all year. Keep the north side bright, airy and tidy, for everyone’s health. The north-east side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Month stars (流月) from about 5 Jan: 6 in the middle, 五黃 (5) south-east, 二黑 (2) north, 9 north-east</span>
 </span>
@@ -2782,14 +2782,14 @@
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A quiet month<!-- -->.</b> Nothing big pushes on you from outside, so the month runs on your own steam.<span class="muted ya-term">No close slow transits to your personal planets</span>
 </span>
@@ -2803,14 +2803,14 @@
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>The month brings siblings, partners and cash flow to the fore<!-- -->.</b> 3 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 兄弟, Siblings, by the lunar month</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to expect change, movement and new contacts<!-- -->.</b>
 <span class="muted ya-term">Personal Month 5</span>
@@ -2832,7 +2832,7 @@
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the middle of your home quiet and use the south side more<!-- -->.</b> No drilling or building work in the middle of your home, nor on the north side, which stays quiet all year. Keep the south-west side bright, airy and tidy, for everyone’s health. The south side has good luck this month, best for celebrations and good news, so spend more time there.<span class="muted ya-term">Month stars (流月) from about 4 Feb: 5 in the middle, 五黃 (5) centre, 二黑 (2) south-west, 9 south</span>
 </span>
@@ -2948,7 +2948,7 @@
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
 </span>
@@ -2969,14 +2969,14 @@
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>The month puts you yourself at the centre: a time of personal direction and new starts<!-- -->.</b> A snag lands right on it. 10 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 命宮, Life, by the lunar month: 貪狼 化忌</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to focus on home, family and responsibilities<!-- -->.</b>
 <span class="muted ya-term">Personal Month 6</span>
@@ -2998,7 +2998,7 @@
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the north-west side quiet and use the south-west side more<!-- -->.</b> No drilling or building work on the north-west side, nor on the north side, which stays quiet all year. Keep the east side bright, airy and tidy, for everyone’s health. The south-west side has good luck this month, best for career moves, learning and meeting people, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Month stars (流月) from about 6 Mar: 4 in the middle, 五黃 (5) north-west, 二黑 (2) east, 1 south-west</span>
 </span>
@@ -3113,14 +3113,14 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Steady money first, then support<!-- -->.</b> Early in the month: steady earnings and responsibility, and it goes your way. Later: help from mentors, learning and rest, and it takes extra effort. Take care with family.<span class="muted ya-term">Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
 </span>
@@ -3134,21 +3134,21 @@
 </li>
 <li>
 <span class="ya-art-name">Nine Star Ki</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A time of change<!-- -->.</b> Jobs, homes or plans may shift as old things end. Treat it as a reset rather than holding on.<span class="muted ya-term">Your star sits in the north-east square of the month’s board</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>The month brings parents, seniors, bosses and paperwork to the fore<!-- -->.</b> 3 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 父母, Parents, by the lunar month</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to reflect, study and rest<!-- -->.</b>
 <span class="muted ya-term">Personal Month 7</span>
@@ -3156,7 +3156,7 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Steady pay, saving and careful planning<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. It is an even month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your family background, where friction comes easily.<span class="muted ya-term">월운 (月運) 甲辰, from about 5 Apr</span>
 </span>
@@ -3170,7 +3170,7 @@
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the west side quiet and use the south-west side more<!-- -->.</b> No drilling or building work on the west side, nor on the north side, which stays quiet all year. Keep the south-east side bright, airy and tidy, for everyone’s health. The south-west side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Month stars (流月) from about 5 Apr: 3 in the middle, 五黃 (5) west, 二黑 (2) south-east, 9 south-west</span>
 </span>
@@ -3279,14 +3279,14 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Opportunity first, then position<!-- -->.</b> Early in the month: opportunities, side income and a busy social life, and it goes your way. Later: recognition, promotion and commitments, and it takes extra effort. Take care with home life.<span class="muted ya-term">Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
 </span>
@@ -3300,7 +3300,7 @@
 </li>
 <li>
 <span class="ya-art-name">Nine Star Ki</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A time in the spotlight<!-- -->.</b> You are more visible, for good and bad, and hidden things come out. Stay honest and steer clear of quarrels.<span class="muted ya-term">Your star sits in the south square of the month’s board</span>
 </span>
@@ -3314,7 +3314,7 @@
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to push for results in work and money<!-- -->.</b>
 <span class="muted ya-term">Personal Month 8</span>
@@ -3322,7 +3322,7 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Business chances, deals and travel<!-- -->.</b> It also brings responsibility, titles, rules and reputation. It is an even month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 乙巳, from about 6 May</span>
 </span>
@@ -3336,7 +3336,7 @@
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the north-east side quiet and use the east side more<!-- -->.</b> No drilling or building work on the north-east side, nor on the north side, which stays quiet all year. Keep the middle of your home bright, airy and tidy, for everyone’s health. The east side has good luck this month, best for celebrations and good news, so spend more time there.<span class="muted ya-term">Month stars (流月) from about 6 May: 2 in the middle, 五黃 (5) north-east, 二黑 (2) centre, 9 east</span>
 </span>
@@ -3346,7 +3346,7 @@
 <details class="card ya-month ya-mixed">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>June 2027</b> <span class="ya-tone mixed">กลาง ๆ</span>
+<b>June 2027</b> <span class="ya-tone mixed">กลางๆ</span>
 </span>
 <span class="ya-month-line small">Good for love, health, travel and study; not good for work and money.</span>
 </summary>
@@ -3450,28 +3450,28 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Position first, then pressure<!-- -->.</b> Early in the month: recognition, promotion and commitments. Later: big tests and chances to take charge. Both take extra effort. Help comes through home life.<span class="muted ya-term">Month pillar 丙午 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 12th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Focus on your core self and feelings<!-- -->.</b> A season of hard work and responsibility is landing right on your core self, though it is fading. A wave of sudden change is landing right on your feelings, and it is building. You may feel it most around 10 Jun.<span class="muted ya-term">Saturn conjunction your Sun and Uranus conjunction your Moon (transits)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Nine Star Ki</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>A quiet, low-energy time<!-- -->.</b> Progress is slow, so rest, study and plan. It is good for quiet romance and inner work.<span class="muted ya-term">Your star sits in the north square of the month’s board</span>
 </span>
@@ -3485,7 +3485,7 @@
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to finish things and clear the decks<!-- -->.</b>
 <span class="muted ya-term">Personal Month 9</span>
@@ -3493,7 +3493,7 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Responsibility, titles, rules and reputation<!-- -->.</b> It also brings pressure, challenge and tests of nerve. It is an even month, so pick one or two things and finish them.<span class="muted ya-term">월운 (月運) 丙午, from about 6 Jun</span>
 </span>
@@ -3507,7 +3507,7 @@
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the south side quiet and use the south-east side more<!-- -->.</b> No drilling or building work on the south side, nor on the north side, which stays quiet all year. Keep the north-west side bright, airy and tidy, for everyone’s health. The south-east side has good luck this month, best for celebrations and good news, so spend more time there.<span class="muted ya-term">Month stars (流月) from about 6 Jun: 1 in the middle, 五黃 (5) south, 二黑 (2) north-west, 9 south-east</span>
 </span>
@@ -3517,7 +3517,7 @@
 <details class="card ya-month ya-hard">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>July 2027</b> <span class="ya-tone hard">หนัก</span>
+<b>July 2027</b> <span class="ya-tone hard">ต้องระวัง</span>
 </span>
 <span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
@@ -3622,42 +3622,42 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Pressure first, then special skills<!-- -->.</b> Early in the month: big tests and chances to take charge. Later: study, research and quiet time alone. Both take extra effort. Take care with family and future plans.<span class="muted ya-term">Month pillar 丁未 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Focus on your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is landing right on your feelings, and it is building. A wave of sudden change is opening chances for your thinking, and it is building. A wave of sudden change is putting pressure on your public image, and it is building. Plus 1 smaller one.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point), plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Nine Star Ki</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A time for groundwork<!-- -->.</b> Results come slowly, so lay foundations and work steadily. It is good for health routines and family.<span class="muted ya-term">Your star sits in the south-west square of the month’s board</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>The month brings career and achievement to the fore<!-- -->.</b> 9 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 官祿, Career, by the lunar month</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to start something; act on your own initiative<!-- -->.</b>
 <span class="muted ya-term">Personal Month 1</span>
@@ -3665,21 +3665,21 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Pressure, challenge and tests of nerve<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 丁未, from about 7 Jul</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Thai</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>A time for ambition, risk and sudden ups and downs<!-- -->.</b> These things take more care now, so go slowly and keep it simple. Think twice before a big gamble or a tempting shortcut. 13 to 21 Jul 2027: news or changes around partner, loss, wealth and children. 20 to 28 Jul 2027: news or changes around self, siblings and work.<span class="muted ya-term">Rahu (๘ ราหู) period of the year (อนุทักษา), your กาลกิณี (misfortune). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Mars in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the north side quiet and use the north-west side more<!-- -->.</b> No drilling or building work on the north side, where the year’s hardest luck sits too. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck this month, best for career moves, learning and meeting people, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Month stars (流月) from about 7 Jul: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west</span>
 </span>
@@ -3689,7 +3689,7 @@
 <details class="card ya-month ya-mixed">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>August 2027</b> <span class="ya-tone mixed">กลาง ๆ</span>
+<b>August 2027</b> <span class="ya-tone mixed">กลางๆ</span>
 </span>
 <span class="ya-month-line small">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span>
 </summary>
@@ -3807,21 +3807,21 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Support first, then rivals<!-- -->.</b> Early in the month: help from mentors, learning and rest. Later: bold moves and rivalry. Both take extra effort. Take care with future plans. Help comes through future plans.<span class="muted ya-term">Month pillar 戊申 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Focus on your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, and it is building. A wave of sudden change is opening chances for your thinking, though it is fading. A wave of sudden change is landing right on your feelings, though it is fading. You may feel it most around 6, 8 and 23 Aug.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon (transits)</span>
 </span>
@@ -3835,14 +3835,14 @@
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>The month brings friends, teams and networks to the fore<!-- -->.</b> It brings a chance to lead or be noticed and a snag nearby weighs on it. 10 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 交友, Friends, by the lunar month: 太陰 化權, 天機 化忌</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to slow down, co-operate and attend to details<!-- -->.</b>
 <span class="muted ya-term">Personal Month 11</span>
@@ -3850,21 +3850,21 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Study, paperwork, qualifications and support from others<!-- -->.</b> It also brings competition, bold moves and money that comes and goes. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 戊申, from about 8 Aug</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Thai</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A time for love, money, art and comfort<!-- -->.</b> It is an even spell. Enjoy it, but set yourself a spending limit. 14 to 22 Aug 2027: news or changes around fortune and work. 18 to 26 Aug 2027: news or changes around home, crisis, gains, self and enemies.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Libra joins (กุม) your Jupiter and faces (เล็ง) your Sun and Venus (ดาวจร)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the south-west side quiet and use the north-west side more<!-- -->.</b> No drilling or building work on the south-west side, nor on the north side, which stays quiet all year. Keep the north-east side bright, airy and tidy, for everyone’s health. The north-west side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Month stars (流月) from about 8 Aug: 8 in the middle, 五黃 (5) south-west, 二黑 (2) north-east, 9 north-west</span>
 </span>
@@ -3874,7 +3874,7 @@
 <details class="card ya-month ya-mixed">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>September 2027</b> <span class="ya-tone mixed">กลาง ๆ</span>
+<b>September 2027</b> <span class="ya-tone mixed">กลางๆ</span>
 </span>
 <span class="ya-month-line small">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span>
 </summary>
@@ -3994,21 +3994,21 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Special skills first, then friends<!-- -->.</b> Early in the month: study, research and quiet time alone. Later: friends, partners and some healthy competition. Both take extra effort. Take care with family. Help comes through work.<span class="muted ya-term">Month pillar 己酉 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Focus on your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, though it is fading. A wave of sudden change is opening chances for your thinking, though it is fading. A wave of sudden change is landing right on your feelings, though it is fading. Plus 3 smaller ones.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon, plus 3 lighter contacts (transits)</span>
 </span>
@@ -4029,7 +4029,7 @@
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to communicate, create and enjoy company<!-- -->.</b>
 <span class="muted ya-term">Personal Month 3</span>
@@ -4037,21 +4037,21 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Unusual knowledge, intuition and specialist skills<!-- -->.</b> It also brings independence and standing on your own feet. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 己酉, from about 8 Sep</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Thai</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A time for love, money, art and comfort<!-- -->.</b> It is an even spell. Enjoy it, but set yourself a spending limit. 14 to 22 Sep 2027: news or changes around partner, loss, wealth and children. 14 to 22 Sep 2027: news or changes around self, siblings and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the east side quiet and use the north-east side more<!-- -->.</b> No drilling or building work on the east side, nor on the north side, which stays quiet all year. Keep the south side bright, airy and tidy, for everyone’s health. The north-east side has good luck this month, best for career moves, learning and meeting people, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Month stars (流月) from about 8 Sep: 7 in the middle, 五黃 (5) east, 二黑 (2) south, 1 north-east</span>
 </span>
@@ -4061,7 +4061,7 @@
 <details class="card ya-month ya-hard">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>October 2027</b> <span class="ya-tone hard">หนัก</span>
+<b>October 2027</b> <span class="ya-tone hard">ต้องระวัง</span>
 </span>
 <span class="ya-month-line small">Unclear for love; not good for work, money, health, travel, study and home and family.</span>
 </summary>
@@ -4170,42 +4170,42 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Rivals first, then support<!-- -->.</b> Early in the month: bold moves and rivalry. Later: help from mentors, learning and rest. Both take extra effort. Take care with home life, work and family.<span class="muted ya-term">Month pillar 庚戌 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Focus on your public image, thinking and core self<!-- -->.</b> A wave of sudden change is putting pressure on your public image, though it is fading. A wave of sudden change is opening chances for your thinking, and it is building. A season of hard work and responsibility is landing right on your core self, though it is fading. Plus 3 smaller ones. You may feel it most around 9, 12 and 23 Oct.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Saturn conjunction your Sun, plus 3 lighter contacts (transits)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Nine Star Ki</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A turning point<!-- -->.</b> Big new ventures are risky now, so finish what you have started and look inward.<span class="muted ya-term">Your star sits in the centre square of the month’s board</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>The month puts body and energy in focus: a time to look after yourself<!-- -->.</b> Some gain reaches it from nearby, helpful stars sit there and harsh stars sit there. 5 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 疾厄, Health, by the lunar month: 太陽 化祿, 左輔, 火星 地空</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to work steadily and get organised<!-- -->.</b>
 <span class="muted ya-term">Personal Month 4</span>
@@ -4213,21 +4213,21 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">หนัก</span>
+<span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
 <b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. Expect more effort than usual, so keep plans simple, rest more and check details before you commit. Go gently with your working life, where friction comes easily.<span class="muted ya-term">월운 (月運) 庚戌, from about 8 Oct</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Thai</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is an even spell. Keep your pride in check and share the credit. Until 12 Oct it is still about love, money, art and comfort. 2 to 10 Oct 2027: news or changes around self, siblings and work. 14 to 22 Oct 2027: news or changes around fortune and work. 14 to 22 Oct 2027: news or changes around home, crisis, gains, self and enemies.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Mars in Scorpio joins (กุม) your Rahu and faces (เล็ง) your rising sign and Moon (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Ketu in Aries joins (กุม) your Sun and Venus and faces (เล็ง) your Jupiter (ดาวจร)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the south-east side quiet and use the north-east side more<!-- -->.</b> No drilling or building work on the south-east side, nor on the north side, which stays quiet all year. Keep the north side bright, airy and tidy, for everyone’s health. The north-east side has good luck this month, best for celebrations and good news, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Month stars (流月) from about 8 Oct: 6 in the middle, 五黃 (5) south-east, 二黑 (2) north, 9 north-east</span>
 </span>
@@ -4340,21 +4340,21 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Friends first, then new ideas<!-- -->.</b> Early in the month: friends, partners and some healthy competition, and it takes extra effort. Later: fresh ideas and breaking out of old routines, and it goes your way. Take care with future plans.<span class="muted ya-term">Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Hindu</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Focus on your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is landing right on your feelings, though it is fading. A wave of sudden change is opening chances for your thinking, though it is fading. A wave of sudden change is putting pressure on your public image, though it is fading.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point) (transits)</span>
 </span>
@@ -4368,14 +4368,14 @@
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>The month brings money and earning to the fore<!-- -->.</b> Helpful stars sit there. 3 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Numerology</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>A month to expect change, movement and new contacts<!-- -->.</b>
 <span class="muted ya-term">Personal Month 5</span>
@@ -4383,7 +4383,7 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone mixed">กลาง ๆ</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Independence and standing on your own feet<!-- -->.</b> It also brings speaking out, new ideas and breaking old habits. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow). Go gently with your plans for later life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛亥, from about 7 Nov</span>
 </span>
@@ -4397,7 +4397,7 @@
 </li>
 <li>
 <span class="ya-art-name">Feng shui</span>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
 <b>Keep the middle of your home quiet and use the south side more<!-- -->.</b> No drilling or building work in the middle of your home, nor on the north side, which stays quiet all year. Keep the south-west side bright, airy and tidy, for everyone’s health. The south side has good luck this month, best for celebrations and good news, so spend more time there.<span class="muted ya-term">Month stars (流月) from about 7 Nov: 5 in the middle, 五黃 (5) centre, 二黑 (2) south-west, 9 south</span>
 </span>
@@ -4407,7 +4407,7 @@
 </div>
 <details class="card ya-dates">
 <summary>
-<b>วันที่ควรจำ</b> <span class="small muted">(<!-- -->16<!-- -->)</span>
+<b>วันที่ควรจดไว้</b> <span class="small muted">(<!-- -->16<!-- -->)</span>
 </summary>
 <ul class="ya-events">
 <li>
@@ -4526,23 +4526,23 @@
 </details>
 <details class="card ya-key small">
 <summary>
-<b>วิธีอ่านเครื่องหมาย</b>
+<b>ป้ายแต่ละเดือนบอกอะไร</b>
 </summary>
-<p>แต่ละศาสตร์ให้เครื่องหมายของเดือนตามแบบของตัวเอง</p>
+<p>แต่ละศาสตร์มีวิธีดูเดือนของตัวเอง</p>
 <ul>
 <li>
-<span class="ya-tone good">ดี</span> <!-- -->ศาสตร์นั้นบอกว่าเดือนนี้เป็นใจให้คุณ</li>
+<span class="ya-tone good">ดี</span> <!-- -->ศาสตร์นั้นว่าเดือนนี้ดีกับคุณ</li>
 <li>
-<span class="ya-tone mixed">กลาง ๆ</span> <!-- -->ศาสตร์นั้นเห็นทั้งเรื่องดีและเรื่องยุ่งพอ ๆ กัน หรือไม่มีอะไรเด่นไปทางไหน</li>
+<span class="ya-tone mixed">กลางๆ</span> <!-- -->มีทั้งเรื่องดีและเรื่องยุ่งพอๆ กัน หรือไม่มีเรื่องไหนเด่น</li>
 <li>
-<span class="ya-tone hard">หนัก</span> <!-- -->ศาสตร์นั้นเตือนว่ามีเรื่องยุ่ง ควรระวังมากขึ้น</li>
+<span class="ya-tone hard">ต้องระวัง</span> <!-- -->ศาสตร์นั้นว่ามีเรื่องยุ่ง ให้ระวังมากขึ้น</li>
 <li>
-<span class="ya-tone neutral">ไม่ให้คะแนน</span> <!-- -->ศาสตร์นั้นบอกว่าเดือนนี้เป็นเรื่องอะไร แต่ไม่ได้บอกว่าดีหรือไม่ดี เลขศาสตร์และฮวงจุ้ยดูแบบนี้ จึงไม่ได้นับรวม</li>
+<span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span> <!-- -->ศาสตร์นั้นบอกว่าเดือนนี้เด่นเรื่องอะไร แต่ไม่ได้บอกว่าดีหรือร้าย เลขศาสตร์และฮวงจุ้ยดูแบบนี้ จึงไม่ได้นับรวม</li>
 </ul>
-<p>ถ้าดูศาสตร์เดียว ป้ายข้างชื่อเดือนคือผลของศาสตร์นั้นเลย ถ้ารวมหลายศาสตร์ แต่ละศาสตร์จะบอกว่าเดือนนั้นเป็นอย่างไรในเรื่องงาน เงิน ความรัก สุขภาพ เดินทาง เรียน และบ้าน แล้วเฉลี่ยภายในสายเดียวกันก่อน ค่อยเฉลี่ยระหว่างสาย แล้วได้ออกมาเป็นป้ายของเดือน</p>
+<p>แต่ละเดือนมีป้าย ดี กลางๆ หรือต้องระวัง ตามที่ศาสตร์ส่วนใหญ่ว่าไว้ ถ้าสูสีกันจะเป็นกลางๆ ศาสตร์ที่มาจากตำราเดียวกัน เช่น จีน จะนับรวมกันก่อน แล้วค่อยเทียบกับตำราอื่น</p>
 </details>
 <details class="small muted ya-how">
-<summary>แต่ละศาสตร์อ่านปีอย่างไร</summary>
+<summary>แต่ละศาสตร์ดูดวงปีอย่างไร</summary>
 <ul>
 <li>
 <b>Bazi<!-- -->:</b> <!-- -->compares each Chinese month with your birth chart (month pillars, 月柱)<!-- -->.</li>
@@ -4563,8 +4563,8 @@
 <li>
 <b>Feng shui<!-- -->:</b> <!-- -->follows nine stars that change places in a home each month and each year (玄空飛星). It says which part of your home to use more and which to leave alone, for any home<!-- -->.</li>
 <li>
-<b>ฮวงจุ้ย</b> <!-- -->ดูดวงของบ้านทีละส่วน จึงบอกว่าส่วนไหนควรใช้ให้มากขึ้น ส่วนไหนควรให้เงียบไว้ ถ้าบันทึกบ้านไว้ที่หน้าบ้านมงคล ปฏิทินฮวงจุ้ยจะดูผังของบ้านหลังนั้นให้ด้วย</li>
-<li>เลขศาสตร์และฮวงจุ้ยบอกว่าเดือนนี้เป็นเรื่องอะไร โดยไม่ได้บอกว่าดีหรือหนัก จึงขึ้นว่า “ไม่ให้คะแนน” และไม่ได้นับรวมในเครื่องหมายของเดือน</li>
+<b>ฮวงจุ้ย</b> <!-- -->ฮวงจุ้ยดูบ้าน ไม่ได้ดูคน บอกว่าเดือนนี้มุมไหนของบ้านควรใช้ให้มาก มุมไหนควรให้เงียบไว้ ถ้าบันทึกบ้านไว้ที่หน้าบ้านมงคล ปฏิทินฮวงจุ้ยจะดูบ้านหลังนั้นให้ด้วย</li>
+<li>เลขศาสตร์และฮวงจุ้ยบอกแค่ว่าเดือนนี้เด่นเรื่องอะไร จึงขึ้นว่า “ไม่ได้บอกว่าดีหรือร้าย” และไม่ได้นับรวมในป้ายของเดือน</li>
 </ul>
 </details>
 </div>

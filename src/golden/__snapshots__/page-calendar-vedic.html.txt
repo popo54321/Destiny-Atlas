@@ -286,13 +286,13 @@
 </div>
 <div class="art-theme cal-theme" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif" data-art="vedic">
 <div class="calendar vd-cal">
-<h2>ปฏิทินฮินดู पञ्चाङ्ग · ปัญจางค์</h2>
+<h2>ปฏิทินอินเดีย पञ्चाङ्ग · ปัญจางค์</h2>
 <div class="month-step">
 <button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
 <button type="button" class="btn secondary">Next month<!-- --> ›</button>
 </div>
 <div class="controls">
-<label>ปี (ค.ศ.)<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
+<label>ปี<!-- --> <input size="6" type="text" inputMode="numeric" value="2026"/>
 </label>
 <label>เดือน<select>
 <option value="1">January</option>
@@ -325,7 +325,7 @@
 </i> <!-- -->โดยรวมเหมาะกับการเริ่มเรื่องใหม่</span>
 <span>
 <i class="vd-key gen-bad">
-</i> <!-- -->ไม่ควรเริ่มเรื่องใหม่ (ดิถีว่าง วันดับ ภัทรา หรือโยคร้าย)</span>
+</i> <!-- -->ไม่ควรเริ่มเรื่องใหม่</span>
 <span>
 <i class="vd-key good">
 </i> <!-- -->good for Po (Tara Bala and Chandra Bala both strong)</span>
@@ -399,18 +399,18 @@
 </button>
 <button class="day   feel-bad ">
 <span class="date">10</span>
-<span class="vd-mark bad" title="จันทร์ภพ 8 (จันทราษฏมะ)">Touchy day</span>
+<span class="vd-mark bad" title="วันที่ควรใจเย็น (จันทราษฏมะ)">Touchy day</span>
 <span class="vd-tithi" title="Pratipada · Mula">waxing 1</span>
 </button>
 <button class="day   feel-bad ">
 <span class="date">11</span>
-<span class="vd-mark bad" title="จันทร์ภพ 8 (จันทราษฏมะ)">Touchy day</span>
+<span class="vd-mark bad" title="วันที่ควรใจเย็น (จันทราษฏมะ)">Touchy day</span>
 <span class="vd-tithi" title="Dwitiya · Purva Ashadha">waxing 2</span>
 </button>
 <button class="day   feel-bad v-favourable">
 <span class="date">12</span>
 <span class="plain-word good">Good to start</span>
-<span class="vd-mark bad" title="จันทร์ภพ 8 (จันทราษฏมะ)">Touchy day</span>
+<span class="vd-mark bad" title="วันที่ควรใจเย็น (จันทราษฏมะ)">Touchy day</span>
 <span class="vd-tithi" title="Tritiya · Uttara Ashadha">waxing 3</span>
 </button>
 <button class="day   feel-neutral v-challenging">

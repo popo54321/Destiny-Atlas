@@ -48,8 +48,8 @@ describe('nine-year round', () => {
     expect(en).toContain('<span class="ns-term">year 1 of 9<!-- --> · <!-- -->坎宮<!-- --> <!-- -->停滞運')
     lang = 'th'
     const th = renderToString(<NineYearStrip chart={po} solarYear={2026} />)
-    expect(th).toContain('ปีนี้ (2026) เป็นช่วงเงียบและแรงน้อย')
-    expect(th).toContain('ปีดีถัดไปคือปี 2028')
+    expect(th).toContain('ปีนี้ (2569) ')
+    expect(th).toContain('2571')
     expect(th.replace(/<[^>]*>/g, ' ')).not.toMatch(/[A-Za-z]{3,}/)
   })
 })

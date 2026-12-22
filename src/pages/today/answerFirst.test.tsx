@@ -108,11 +108,11 @@ describe('Today, answer first', () => {
 
   it('speaks Thai', () => {
     show('th', { lens: 'culture:thai', combine: false, chosen: true })
-    expect(button('ปรับ')).toBeTruthy()
-    expect(box.querySelector('.today-adjust-row')!.textContent).toContain('ทำอะไร:')
+    expect(button('เปลี่ยนตัวเลือก')).toBeTruthy()
+    expect(box.querySelector('.today-adjust-row')!.textContent).toContain('ดูวันสำหรับ:')
     expect(box.querySelector('.today-why summary')!.textContent).toContain('ทำไม')
-    act(() => button('ปรับ').click())
-    expect(sheet()!.textContent).toContain('ปรับการดูดวง')
+    act(() => button('เปลี่ยนตัวเลือก').click())
+    expect(sheet()!.textContent).toContain('เปลี่ยนตัวเลือก')
     expect(button('เสร็จ')).toBeTruthy()
   })
 })

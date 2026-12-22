@@ -51,7 +51,7 @@ describe('chart cards in plain words (Thai)', () => {
     const html = renderToString(<ThaiView chart={po} />)
     expect(jargonCells(html, TERMS_TH)).toEqual([])
     expect(html).toContain('สีมงคลของคุณในแต่ละเรื่อง')
-    expect(html).toContain('ชีวิตผูกกับเรื่องไหน')
+    expect(html).toContain('คุณทุ่มเทให้เรื่องไหน')
     expect(html).toContain('ดูรายละเอียด<!-- --> · เจ้าเรือนลัคนา')
   })
   it('Vedic', () => {

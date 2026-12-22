@@ -36,7 +36,7 @@ const THAI_PLACES: { place: S.TaksaPlace; occasion: Tr }[] = [
   { place: 'บริวาร', occasion: { en: 'Family, partner and the people around you', th: 'ครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง' } },
   { place: 'มูละ', occasion: { en: 'Property, savings and stability', th: 'ทรัพย์สิน เงินเก็บ และความมั่นคง' } },
   { place: 'อุตสาหะ', occasion: { en: 'Hard work and persistence', th: 'ความขยันและความอดทน' } },
-  { place: 'กาลกิณี', occasion: { en: 'Avoid', th: 'สีที่ควรเลี่ยง (กาลกิณี)' } },
+  { place: 'กาลกิณี', occasion: { en: 'Avoid', th: 'สีที่ควรเลี่ยง' } },
 ]
 
 function thaiRows(from: ThaiPlanet): LuckRow[] {
@@ -77,7 +77,7 @@ export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): Ar
   if (birthPlanet) {
     const bad = (S.taksa(birthPlanet) as Record<S.TaksaPlace, ThaiPlanet>)['กาลกิณี']
     rows.push({
-      occasion: { en: 'Your own colour to avoid, every day', th: 'สีที่คุณควรเลี่ยงทุกวัน (กาลกิณี)' },
+      occasion: { en: 'Your own colour to avoid, every day', th: 'สีที่คุณควรเลี่ยงทุกวัน' },
       term: 'กาลกิณี',
       colours: [THAI_COLOUR[bad]],
       numbers: [bad],
@@ -131,7 +131,7 @@ function thaiPersonDayLuck(dayPlanet: ThaiPlanet, birthPlanet: ThaiPlanet): ArtL
         : r,
     )
   rows.push({
-    occasion: { en: 'Avoid today', th: 'สีที่ควรเลี่ยงวันนี้ (กาลกิณี)' },
+    occasion: { en: 'Avoid today', th: 'สีที่ควรเลี่ยงวันนี้' },
     term: 'กาลกิณี',
     colours: [...new Map([myBad, todayBad].map((p) => [THAI_COLOUR[p].hex, THAI_COLOUR[p]])).values()],
     numbers: [...new Set([myBad, todayBad])],

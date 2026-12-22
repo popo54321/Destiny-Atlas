@@ -45,11 +45,12 @@ describe('About the arts in Thai', () => {
     }
   })
 
-  it('uses Western years in every article but the Thai one, which uses พ.ศ.', () => {
+  it('marks every Western year as ค.ศ., so a bare year is always พ.ศ.', () => {
     for (const a of ARTICLES_TH) {
       const text = a.sections.flatMap((s) => s.paras).join(' ')
+      const rest = text.replace(/ค\.ศ\. ?\d{3,4}( ถึง (ค\.ศ\. )?\d{3,4}|–\d{3,4})?/g, '')
+      expect(rest, a.id).not.toMatch(/(?<!\d)(1[6-9]|20)\d\d(?!\d)/)
       if (a.id === 'thai') expect(text).toMatch(/พ\.ศ\./)
-      else expect(text, a.id).not.toMatch(/พ\.ศ\./)
     }
   })
 
