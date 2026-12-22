@@ -14,6 +14,7 @@ import type { TabProps } from '../../sections/types.ts'
 import { Lines, Part, Picker, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { Directions, MovingDay } from './Directions.tsx'
 import { openGoodDay } from './links.ts'
+import { openNames } from '../names/handoff.ts'
 import { filterTips, tipTopics } from './filters.ts'
 import { HOUSE_WORDS } from './words.ts'
 import './house.css'
@@ -88,6 +89,11 @@ export default function HousePage({ go }: TabProps) {
         <Directions go={go} />
         <MovingDay go={go} />
       </div>
+      <p className="house-number">
+        <button type="button" className="link-btn" onClick={() => openNames(go, 'house')}>
+          🔢 {w.numberLink}
+        </button>
+      </p>
       {/* Whose belief and which part of the home sit behind Adjust (ROADMAP J20). */}
       <ShelfAdjust shown={tips.length} total={TIPS.length} on={[tradition && w.traditions[tradition], shownTopic && w.topics[shownTopic]].filter((x): x is string => !!x)} onClear={() => { setTradition(null); setTopic(null) }}>
         <div className="shelf-filters">

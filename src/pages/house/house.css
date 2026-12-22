@@ -9,3 +9,4 @@
 .house-actions { display: flex; flex-wrap: wrap; gap: 0.4rem 0.75rem; align-items: center; }
 .house-page .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 .house-cards .btn { min-height: 2.75rem; }
+.house-number .link-btn { min-height: 2.75rem; font: inherit; }

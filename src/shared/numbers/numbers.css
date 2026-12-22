@@ -1,0 +1,35 @@
+/* The number checker's fields, grades and results (shared/numbers), also used by the names page. */
+.names-field { display: grid; gap: 0.3rem; min-width: 0; }
+.names-field input, .names-field select { width: 100%; min-width: 0; box-sizing: border-box; padding: 0.55rem 0.75rem; border: 2px solid var(--moo-pink-mid); border-radius: 12px; background: var(--card); color: var(--text); font: inherit; font-size: 1.05rem; }
+
+.names-result { display: grid; gap: 0.3rem; border: 2px solid var(--moo-pink-mid); }
+.names-result p { margin: 0; }
+.names-result.good { border-color: #8cc79a; background: #f1faf2; }
+.names-result.mixed { border-color: #ecd38a; background: #fffaf0; }
+.names-result.bad { border-color: #e0a59b; background: #fdf3f1; }
+.names-headline { font-weight: 600; }
+
+.names-v { display: inline-block; padding: 0 0.45rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+.names-v.good { background: #dcefd9; color: #1f5a33; }
+.names-v.mixed { background: #f4e2a6; color: #5a4300; }
+.names-v.bad { background: #ecd0cb; color: #6d1f14; }
+.names-term { display: inline-block; margin-left: 0.35rem; color: var(--muted); }
+
+.names-pairs { list-style: none; padding: 0; }
+.names-pairs b { display: inline-block; min-width: 1.8rem; }
+.names-pairs li + li { margin-top: 0.25rem; }
+.names-last { margin: 0.6rem 0 0.1rem; }
+.names-change { display: grid; gap: 0.3rem; margin-top: 0.3rem; padding-top: 0.5rem; border-top: 1px solid rgb(0 0 0 / 0.12); }
+.names-endings { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0; padding: 0; list-style: none; }
+.names-endings li { padding: 0.1rem 0.7rem; border-radius: 999px; border: 1px solid #8cc79a; background: #f1faf2; color: #1f5a33; font-weight: 600; }
+
+.num-part { margin: 0; }
+.num-part h3 { margin: 0 0 0.4rem; }
+.num-part p, .num-part ul { margin: 0.2rem 0 0; }
+
+/* Inside the numerology reading. */
+.nu-number { display: grid; gap: 0.8rem; margin-top: 0.6rem; }
+.nu-number > * { min-width: 0; margin: 0; }
+/* The numerology pages number their headings (artStyles.css); the checker's own parts are not steps. */
+.art-theme[data-art] .num-part h3 { counter-increment: none; }
+.art-theme[data-art] .num-part h3::before { content: none; }

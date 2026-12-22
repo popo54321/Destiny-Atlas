@@ -23,6 +23,7 @@ const TODAY = [
   'bazi.match.v1',
   'bazi.myChart.v1',
   'bazi.ninestarCalendar',
+  'bazi.numberLists.v1',
   'bazi.numerologyCalendar',
   'bazi.numerologyNames.v1',
   'bazi.people.v1',
