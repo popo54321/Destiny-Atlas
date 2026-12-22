@@ -5,6 +5,7 @@ import { DEFAULT_FORM, type FormState } from '../chart/formState.ts'
 import { tr, type Lang } from '../i18n/lang.ts'
 import { download } from '../core/text/index.ts'
 import { KEYS, createStore, read, remove, useStore, writeJson } from '../core/store/index.ts'
+import { getDiary, importDiary, removeDiaryOf } from './dreamDiary.ts'
 
 export interface Person {
   id: string
@@ -116,6 +117,7 @@ export function removePerson(id: string): void {
     activeId: s.activeId === id ? people[0].id : s.activeId,
     meId: s.meId === id ? null : s.meId,
   })
+  removeDiaryOf(id)
 }
 
 export function setActive(id: string): void {
@@ -130,8 +132,11 @@ export function setMe(id: string | null): void {
 
 const FILE_KIND = 'bazi-iching-people'
 
+/** The people, and the dream diary of each when there is one. The version stays 1: an older app reads the people and leaves the diary. */
 export function exportPeople(s: PeopleState = load()): string {
-  return JSON.stringify({ kind: FILE_KIND, version: 1, exported: now(), ...s }, null, 2)
+  const ids = new Set(s.people.map((p) => p.id))
+  const dreamDiary = getDiary().filter((e) => ids.has(e.person))
+  return JSON.stringify({ kind: FILE_KIND, version: 1, exported: now(), ...s, ...(dreamDiary.length ? { dreamDiary } : {}) }, null, 2)
 }
 
 /** Reads a downloaded file. Returns how many people were added or updated. */
@@ -145,12 +150,14 @@ export function importPeople(text: string, mode: 'merge' | 'replace' = 'merge'):
   const s = load()
   if (mode === 'replace') {
     save({ people: incoming, activeId: incoming[0].id, meId: incoming.some((p) => p.id === data.meId) ? data.meId : null })
+    importDiary(data.dreamDiary, incoming.map((p) => p.id), 'replace')
     return incoming.length
   }
   const byId = new Map(s.people.map((p) => [p.id, p]))
   // A locked person in this browser is never overwritten by a file.
   for (const p of incoming) if (!byId.get(p.id)?.locked) byId.set(p.id, p)
   save({ ...s, people: [...byId.values()], meId: s.meId ?? (incoming.some((p) => p.id === data.meId) ? data.meId : null) })
+  importDiary(data.dreamDiary, [...byId.keys()], 'merge')
   return incoming.length
 }
 

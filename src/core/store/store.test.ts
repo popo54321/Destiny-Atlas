@@ -9,6 +9,7 @@ const TODAY = [
   'bazi.calendarExport.v1',
   'bazi.calendarView.v1',
   'bazi.chartForm.v1',
+  'bazi.dreamDiary.v1',
   'bazi.flyingstars.gender.v1',
   'bazi.flyingstars.homes.v1',
   'bazi.flyingstarsCalendar',
