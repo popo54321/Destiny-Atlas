@@ -20,7 +20,7 @@ export default function SearchNotes({ days, max, all, who, useChart, person, noZ
       )}
       {!who && (
         <p className="small">
-          {w.needBirthDetails}
+          {w.needBirthDetails} <a href="#people">{w.addBirthDetails}</a>
         </p>
       )}
       {who && useChart && !who.isMe && (

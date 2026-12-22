@@ -3,6 +3,7 @@ import MonthStep from '../../calendar/MonthStep.tsx'
 import { KEYS, useMonthState } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { useActivePerson } from '../../people/usePerson.ts'
+import { isUnfilled } from '../../people/people.ts'
 import { ageOn, cycleAt, cycleLabel, dateNumbers, label, personalMonth, personalYear, single, universalMonth, universalYear, type DateNumbers, type YMD } from './numerology.ts'
 import { numerologyMonth, type NumDay } from './calendarDays.ts'
 import { pick, tr, useLang } from '../../i18n/lang.ts'
@@ -26,6 +27,7 @@ interface Me {
 function useMe(): Me | null {
   const { person: me } = useActivePerson()
   return useMemo(() => {
+    if (isUnfilled(me)) return null
     const [year, month, day] = me.form.date.split('-').map(Number)
     if (!year || !month || !day) return null
     const birth = { year, month, day }

@@ -6,7 +6,7 @@ import type { ChartResult } from '../chart/engine/chart.ts'
 import { gdPerson, type GdPerson } from '../calendar/gooddays/person.ts'
 import type { Place } from '../core/time/index.ts'
 import { useZiHourRule, type ZiHourRule } from '../shared/settings.ts'
-import { activePerson, personLabel, usePeople, type PeopleState, type Person } from './people.ts'
+import { activePerson, isUnfilled, personLabel, usePeople, type PeopleState, type Person } from './people.ts'
 import { birthPlace, chartFor } from './personChart.ts'
 
 /** A person whose birth details give a chart. */
@@ -34,6 +34,8 @@ export interface PersonResult {
   index: number
   name: string
   isMe: boolean
+  /** Nobody has filled the birth details in yet, so there is no chart: pages ask for them (ROADMAP J22). */
+  unfilled?: boolean
   chart?: ChartResult
   error?: string
   /** Set when there is a chart. */
@@ -73,9 +75,13 @@ export function personResult(s: PeopleState, p: Person, result: { chart?: ChartR
   return { people: s, person: p, index, name, isMe, chart, view }
 }
 
+/** No chart is read from birth details nobody has filled in. */
+const resultFor = (s: PeopleState, p: Person, result: { chart?: ChartResult; error?: string } | null): PersonResult =>
+  result ? personResult(s, p, result) : { ...personResult(s, p, {}), unfilled: true }
+
 /** Any saved person with their chart: the second person on Compatibility and Export. */
 export function personFor(s: PeopleState, p: Person, zi: ZiHourRule): PersonResult {
-  return personResult(s, p, chartFor(p.form, zi))
+  return resultFor(s, p, isUnfilled(p) ? null : chartFor(p.form, zi))
 }
 
 /** The person chosen in the header, without working out a chart: for pages that only need the birth details. */
@@ -88,11 +94,11 @@ export function useActivePerson(): { people: PeopleState; person: Person } {
 export function usePersonChart(): PersonResult {
   const { people: s, person: p } = useActivePerson()
   const [zi] = useZiHourRule()
-  const result = useMemo(() => chartFor(p.form, zi), [p.form, zi])
-  return useMemo(() => personResult(s, p, result), [s, p, result])
+  const result = useMemo(() => (isUnfilled(p) ? null : chartFor(p.form, zi)), [p, zi])
+  return useMemo(() => resultFor(s, p, result), [s, p, result])
 }
 
-/** The person chosen in the header, or null when their birth details give no chart. */
+/** The person chosen in the header, or null when their birth details give no chart or are not filled in. */
 export function usePerson(): PersonView | null {
   return usePersonChart().view
 }

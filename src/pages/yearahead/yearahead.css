@@ -1,3 +1,6 @@
+.ya-silent ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.6rem; }
+.ya-link { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
+.ya-link-in { display: inline-block; padding: 0.6rem 0; color: var(--accent); }
 /* The Year ahead page. Colours come from the page theme variables. */
 .ya-tone { font-weight: 700; font-size: 0.85rem; }
 .ya-tone.good { color: var(--wood); }

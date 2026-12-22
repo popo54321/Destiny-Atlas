@@ -74,7 +74,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const fests = useMemo(() => monthFestivals(ym.year, ym.month, festivalCultures(culture, cultures)), [culture, cultures, ym.year, ym.month])
   const now = thisMonth()
   const years = Array.from({ length: 11 }, (_, k) => now.year - 1 + k)
-  if (!who) return <p className="card small">{w.noPerson}</p>
+  const forWhom = who?.name ?? dw.everyone
   const n = daysInMonth(ym.year, ym.month)
   const isos = Array.from({ length: n }, (_, k) => isoOf({ year: ym.year, month: ym.month, day: k + 1 }))
   const lead = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()
@@ -115,7 +115,13 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const month = (
     <>
       <h3>{w.title(w.months[ym.month - 1], ym.year)}</h3>
-      <p className="small muted">{beside ? dw.monthIntroWide(who.name, mw.smallDate[culture]) : dw.monthIntro(who.name, mw.smallDate[culture])}</p>
+      <p className="small muted">{beside ? dw.monthIntroWide(forWhom, mw.smallDate[culture]) : dw.monthIntro(forWhom, mw.smallDate[culture])}</p>
+      {/* With no birth details the dates, festivals and general day dots still show (ROADMAP J22). */}
+      {!who && (
+        <p className="small">
+          {w.noPerson} <a href="#people">{w.enterBirthDetails}</a>
+        </p>
+      )}
       <div className="plan-nav">
         <button className="btn secondary" onClick={() => setYm(shift(ym, -1))} aria-label={w.prevMonth}>
           ‹ {w.prevMonth}
@@ -172,9 +178,9 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
       </div>
       <p className="small muted mg-legend">
         {dw.legend} {dotSource}
-        {chinese && ` ${dw.legendClash}`}
+        {chinese && views && ` ${dw.legendClash}`}
       </p>
-      {chinese ? (
+      {chinese && views ? (
         <BestDays days={best} lang={lang} monthName={w.months[ym.month - 1]} />
       ) : (
         allIn && (
@@ -196,7 +202,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
           </section>
         )
       )}
-      {chinese && <HowItWorks lang={lang} />}
+      {chinese && views && <HowItWorks lang={lang} />}
     </>
   )
   if (beside)

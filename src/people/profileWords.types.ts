@@ -11,6 +11,9 @@ export interface ProfileWords {
   removeFromThisBrowser: (label: string | number) => string
   remove: (label: string | number) => string
   storageNote: string
+  /** The form still holds the example it opens with. */
+  exampleNote: string
+  exampleIsRight: string
   lockedNote: (label: string | number) => string
   yourChineseBirthChart: string
   thisIsYouMarked: string

@@ -18,6 +18,7 @@ import { NINESTAR_WORDS } from '../arts/ninestar/words.ts'
 import { pick, type Lang } from '../i18n/lang.ts'
 import { safe } from '../core/text/index.ts'
 import type { YMD } from '../core/time/index.ts'
+import type { ArtId } from '../arts/ids.ts'
 import { LP_WORDS, type LpArt, type LpTone, type LpWords } from './words.ts'
 
 /** One stretch, from and to in decimal years (2026.5 is about the start of July 2026). */
@@ -146,8 +147,12 @@ function ninestar(c: ChartResult, w: LpWords, lang: Lang, end: number): Raw[] {
   return out
 }
 
+/** The arts that mark long stretches of a life, in the order of the rows. */
+const PERIOD_ARTS: readonly LpArt[] = ['thai', 'bazi', 'saju', 'ziwei', 'vedic', 'numerology', 'western', 'ninestar']
+export const hasLifePeriods = (arts: readonly ArtId[]): boolean => PERIOD_ARTS.some((a) => arts.includes(a))
+
 /** Every art's long periods for a person, with today's marked, from birth to `years` later. */
-export function lifePeriods(c: ChartResult, today: Date, lang: Lang = 'en', years = 90): LifePeriods {
+export function lifePeriods(c: ChartResult, today: Date, lang: Lang = 'en', years = 90, only?: readonly ArtId[]): LifePeriods {
   const w = pick(LP_WORDS, lang)
   const birth = decYmd(c.input.date)
   const now = decMs(today.getTime())
@@ -162,7 +167,8 @@ export function lifePeriods(c: ChartResult, today: Date, lang: Lang = 'en', year
     ['western', () => western(c, w, birth, end)],
     ['ninestar', () => ninestar(c, w, lang, end)],
   ]
-  const rows = sets.map(([art, f]): LpRow => {
+  // Only the arts in the choice of what to see, when one is given (ROADMAP J22).
+  const rows = sets.filter(([art]) => !only || only.includes(art)).map(([art, f]): LpRow => {
     const raw = safe(f)
     if (raw === null) return { art, spans: [], missing: art === 'ziwei' ? w.noTime : w.none }
     const spans = (raw ?? [])

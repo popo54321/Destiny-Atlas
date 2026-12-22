@@ -7,6 +7,7 @@ const EN: PrayWords = {
   intro: 'Pick what you want to ask for, and see which temples and shrines people go to for it, in Thailand and across South-East and East Asia. Each place says how people pray there, what they bring, what to wear, and how they give thanks when a wish comes true.',
   notice: 'Opening hours and customs change. Check before you go, dress politely, and follow what the temple or shrine asks.',
   cowAlt: 'The cow with its hooves joined in a wai',
+  tradition: 'Tradition',
   country: 'Country',
   askFor: 'To ask for',
   topicsTitle: 'What do you want to ask for?',

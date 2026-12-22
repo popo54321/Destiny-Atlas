@@ -1,9 +1,10 @@
 // The Year ahead page's month and date texts in Thai, the same shape as EN in
-// words.ts. Years stay in the Western count. Each art's terms come from that
+// words.ts. Years are in พ.ศ., as everywhere in the Thai app (src/i18n/dates.ts). Each art's terms come from that
 // art's own Thai word set, so the page reads the same as the art's reading.
 // Each row leads with everyday Thai; the art's terms go in the small grey note.
 import type { YMD } from '../calendar/gooddays/types.ts'
 import type { Aspect } from '../arts/western/western.ts'
+import { MONTHS_TH, monthYear, shortDate } from '../i18n/dates.ts'
 import { thaiList } from '../i18n/thai.ts'
 import { NINESTAR_YA_TH } from '../arts/ninestar/yearAheadWords.th.ts'
 import { NUMEROLOGY_YA_TH } from '../arts/numerology/yearAheadWords.th.ts'
@@ -15,9 +16,7 @@ import { TH as WESTERN_TH } from '../arts/western/words.th.ts'
 import type { YaWords } from './words.types.ts'
 import { BAZI_YA_TH } from '../arts/bazi/yearAheadWords.th.ts'
 
-const MONTHS = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
-const SHORT = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
-const date = (d: YMD) => `${d.day} ${SHORT[d.month - 1]} ${d.year}`
+const date = (d: YMD) => shortDate(d, 'th')
 const list = thaiList
 
 /** A planet or point in the Western chart, with the career point spelt out. */
@@ -28,9 +27,9 @@ const westernHit = (a: Aspect) => {
 }
 
 export const TH: YaWords = {
-  months: MONTHS,
+  months: [...MONTHS_TH],
   date,
-  monthLabel: (y, m) => `${MONTHS[m - 1]} ${y}`,
+  monthLabel: (y, m) => monthYear(y, m, 'th'),
   art: {
     bazi: { name: 'ดวงจีน', how: 'เทียบเดือนจีนแต่ละเดือนกับดวงกำเนิดของคุณ (เสาเดือน 月柱)' },
     vedic: { name: 'ฮินดู', how: 'ดูว่าตอนนี้คุณอยู่ช่วงชีวิตไหนและช่วงย่อยไหน แต่ละช่วงมีดาวดวงหนึ่งคุม (วิมโศตรีทศา)' },

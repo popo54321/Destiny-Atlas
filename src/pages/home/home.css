@@ -10,6 +10,8 @@
 .moo-hero-text h2 { margin: 0; font-size: 1.45rem; }
 .moo-hero-text p { margin: 0; }
 .moo-hello { font-family: var(--display); font-size: 1.05rem; color: var(--accent); }
+.moo-luck-arts { list-style: none; margin: 0.4rem 0 0; padding: 0; display: grid; gap: 0.35rem; }
+.moo-luck-arts li { overflow-wrap: anywhere; }
 .moo-luck { font-size: 1.05rem; line-height: 1.5; }
 .moo-grade { display: inline-block; padding: 0.05rem 0.65rem; border-radius: 999px; font-family: var(--display); font-weight: 500; }
 .moo-grade.excellent, .moo-grade.good { background: var(--moo-gold); color: #4a3405; box-shadow: 0 0 0 2px #e0a82e inset; }

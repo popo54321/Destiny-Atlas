@@ -1,3 +1,4 @@
+.mt-link { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
 /* The Compatibility page. Colours come from the page theme variables. */
 .mt-tone { font-weight: 700; font-size: 0.85rem; }
 .mt-tone.good { color: var(--wood); }

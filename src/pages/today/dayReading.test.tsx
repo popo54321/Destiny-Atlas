@@ -24,12 +24,12 @@ const BEFORE = new Date('2026-12-16T03:00:00Z')
 function steady(html: string) {
   const grade = /<div class="today-day">[\s\S]*?(<span class="agree-badge[\s\S]*?)<\/p>/.exec(html)?.[1]
   const bar = /<div class="gd-slots">[\s\S]*?<\/ul><\/div>/.exec(html)?.[0]
-  const luck = /<details class="today-luck"[^>]*><summary>[\s\S]*?<\/summary><p class="small">[\s\S]*?<\/p>([\s\S]*?)<p class="small muted">/.exec(html)?.[1]
+  const luck = /<details class="today-luck"[^>]*><summary>[\s\S]*?<\/summary><p class="small">[\s\S]*?<\/p>([\s\S]*?)<p class="small"><a href="#read">/.exec(html)?.[1]
   const arts = html.slice(html.indexOf('<div class="gd-culture">'), html.indexOf('<details class="today-details'))
   return { grade, bar, luck, arts }
 }
 
-/** React's text-joining comments taken out, so "Sunday 2026-12-20" reads as one string. */
+/** React's text-joining comments taken out, so a date reads as one string. */
 const html = (node: ReactNode, lang: 'en' | 'th') => inLang(lang, () => renderToString(node)).replaceAll('<!-- -->', '')
 
 function both(lang: 'en' | 'th') {
@@ -53,8 +53,8 @@ describe('a day read ahead', () => {
       expect(a[part], part).toBeTruthy()
       expect(b[part], part).toBe(a[part])
     }
-    expect(today).toContain('Sunday 2026-12-20')
-    expect(ahead).toContain('Sunday 2026-12-20')
+    expect(today).toContain('Sunday 20 December 2026')
+    expect(ahead).toContain('Sunday 20 December 2026')
     expect(today).toContain('for Po')
     expect(ahead).toContain('for Po')
   })
@@ -67,7 +67,7 @@ describe('a day read ahead', () => {
       expect(a[part], part).toBeTruthy()
       expect(b[part], part).toBe(a[part])
     }
-    expect(ahead).toContain('วันอาทิตย์ 2026-12-20')
+    expect(ahead).toContain('วันอาทิตย์ที่ 20 ธันวาคม 2569')
   })
 
   it('leaves out the present moment on another day', () => {

@@ -15,6 +15,8 @@ import type { YearAhead } from '../../yearahead/types.ts'
 import { Sheet } from '../../shared/sheet/Sheet.tsx'
 import { YA_WORDS } from '../../yearahead/words.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
+import { thaiList } from '../../i18n/thai.ts'
+import { systemText } from '../../systems/systems.ts'
 import { dateAtOffset } from '../../core/time/index.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 import { YEAR_TONE_WORD, type Tone } from '../../core/tone/index.ts'
@@ -130,8 +132,9 @@ function MonthCard({ m, months, lang, one }: { m: YaMonth; months: YaMonth[]; la
     <details className={`card ya-month ya-${one ? m.tone : 'neutral'}`}>
       <summary className="ya-month-head">
         <span className="ya-month-name">
-          <b>{m.label}</b> {one && <span className={`ya-tone ${m.tone}`}>{toneWord(m.tone)}</span>}
+          <b>{m.label}</b> {one && m.arts.length > 0 && <span className={`ya-tone ${m.tone}`}>{toneWord(m.tone)}</span>}
         </span>
+        {!m.arts.length && <span className="ya-month-line small muted">{pick(W, lang).quietMonth}</span>}
         {line && <span className="ya-month-line small">{line}</span>}
         {!one && m.arts.length > 0 && (
           <span className="ya-dots" title={m.arts.map((a) => `${w.art[a.art]?.name ?? a.art}: ${toneWord(a.tone)}`).join(', ')}>
@@ -192,43 +195,70 @@ function ToneKey() {
   )
 }
 
+/** Arts chosen but with no months to show: the true reason, and the page that does have something. */
+function Silent({ arts, timeKnown, lang }: { arts: ArtId[]; timeKnown: boolean; lang: Lang }) {
+  const p = pick(W, lang)
+  const needsTime = (a: ArtId) => !timeKnown && (a === 'thai' || a === 'ziwei')
+  const name = (a: ArtId) => systemText(a, lang).name
+  return (
+    <section className="card ya-silent">
+      <h3>{p.notHereYet}</h3>
+      <ul>
+        {arts.map((a) => (
+          <li key={a}>
+            {needsTime(a) ? p.why.needsTime(name(a)) : a === 'flyingstars' ? p.why.fengshui : a === 'saju' ? p.why.saju : p.why.other(name(a))}{' '}
+            <a className="ya-link-in" href={needsTime(a) ? '#people' : a === 'flyingstars' ? '#house' : '#read'}>
+              {needsTime(a) ? p.enterBirthDetails : a === 'flyingstars' ? p.toLuckyHome : p.toReading}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
 /** The year in one card: the best and hardest months (one answer) or each art's own (several), the next date and Print my year. */
 function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolean; arts: ArtId[]; lang: Lang; onPrint: () => void }) {
   const w = pick(YA_WORDS, lang)
   const p = pick(W, lang)
   const [todayKey] = useState(todayInBangkok)
+  const lens = useLens()
+  /** Some month has a mark. Thai astrology and numerology name each month's theme without rating it. */
+  const rated = ya.months.some((m) => m.tone !== 'neutral')
   const next = ya.events.find((e) => Date.UTC(e.date.year, e.date.month - 1, e.date.day) >= todayKey)
   return (
     <div className="card ya-year">
       {one ? (
         <>
-          <p>
+          {!rated && <p>{p.notRated}</p>}
+          {rated && !ya.best.length && !ya.hardest.length && <p>{p.noneStandsOut}</p>}
+          {ya.best.length > 0 && <p>
             <b>{p.bestMonths}</b>{' '}
             {tr(
               {
-                en: `${ya.best.length ? ya.best.map((m) => m.label).join(', ') : 'no month stands out as clearly good'}.`,
-                th: ya.best.length ? ya.best.map((m) => m.label).join(' ') : 'ไม่มีเดือนไหนที่ดีเด่นชัด',
+                en: `${ya.best.map((m) => m.label).join(', ')}.`,
+                th: thaiList(ya.best.map((m) => m.label)),
               },
               lang,
             )}
-          </p>
-          <p>
+          </p>}
+          {ya.hardest.length > 0 && <p>
             <b>{p.hardestMonths}</b>{' '}
             {tr(
               {
-                en: `${ya.hardest.length ? ya.hardest.map((m) => m.label).join(', ') : 'no month stands out as clearly hard'}.`,
-                th: ya.hardest.length ? ya.hardest.map((m) => m.label).join(' ') : 'ไม่มีเดือนไหนที่หนักเด่นชัด',
+                en: `${ya.hardest.map((m) => m.label).join(', ')}.`,
+                th: thaiList(ya.hardest.map((m) => m.label)),
               },
               lang,
             )}
-          </p>
-          <div className="ya-strip" aria-label={p.monthByMonth}>
+          </p>}
+          {rated && <div className="ya-strip" aria-label={p.monthByMonth}>
             {ya.months.map((m) => (
               <span key={m.label} className={`ya-cell ${m.tone}`} title={`${m.label}: ${toneWord(m.tone)}`}>
                 {STRIP[lang][m.month - 1]}
               </span>
             ))}
-          </div>
+          </div>}
         </>
       ) : (
         <>
@@ -278,7 +308,7 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
         <button type="button" className="btn ya-print" onClick={onPrint}>
           {pick(PLANNER_WORDS, lang).printButton}
         </button>
-        <span className="small muted">{pick(PLANNER_WORDS, lang).printHelp}</span>
+        <span className="small muted">{lens.has('bazi') ? pick(PLANNER_WORDS, lang).printHelp : pick(PLANNER_WORDS, lang).printHelpShort}</span>
       </div>
     </div>
   )
@@ -307,6 +337,9 @@ export default function YearAheadPage() {
   const allArts = everyArt.filter(lens.has)
   const outKey = [...hidden, ...everyArt.filter((a) => !lens.has(a))].join(',')
   const ya = useMemo(() => (full ? filterYear(full, outKey ? (outKey.split(',') as ArtId[]) : []) : null), [full, outKey])
+  /** Chosen arts with no months to show, and why (ROADMAP J22; J36 gives them months). */
+  const silent = lens.arts.filter((a) => !hidden.includes(a) && !full?.months.some((m) => m.arts.some((x) => x.art === a)))
+  const hasMonths = !!ya?.months.some((m) => m.arts.length)
   const shownArts = allArts.filter((a) => !hidden.includes(a))
   const shownCount = shownArts.length
   const hiddenCount = allArts.length - shownCount
@@ -321,14 +354,19 @@ export default function YearAheadPage() {
     return (
       <div className="calendar year-ahead">
         <h2>{title}</h2>
-        <p className="card">{pick(W).needsChart}</p>
+        <div className="card">
+          <p>{pick(W).needsChart}</p>
+          <a className="btn ya-link" href="#people">
+            {pick(W).enterBirthDetails}
+          </a>
+        </div>
       </div>
     )
   }
 
   if (printing) return <PrintYear who={who} ya={ya} lang={lang} onBack={() => setPrinting(false)} />
 
-  const shown = Object.entries(w.art).filter(([id]) => id !== 'ziwei' || (person.timeKnown && person.ziwei))
+  const shown = Object.entries(w.art).filter(([id]) => lens.has(id as ArtId)).filter(([id]) => id !== 'ziwei' || (person.timeKnown && person.ziwei))
   return (
     <div className="calendar year-ahead">
       <h2>{title}</h2>
@@ -376,11 +414,15 @@ export default function YearAheadPage() {
           </div>
         )}
       </Sheet>
-      {shownCount === 0 && <p className="card small">{pick(W).noArtIsChosen}</p>}
+      {shownCount === 0 && silent.length === 0 && <p className="card small">{pick(W).noArtIsChosen}</p>}
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
       {shownCount > 0 && <YearCard ya={ya} one={one} arts={shownArts} lang={lang} onPrint={() => setPrinting(true)} />}
 
+      {silent.length > 0 && !hasMonths && <Silent arts={silent} timeKnown={person.timeKnown} lang={lang} />}
+
+      {hasMonths && (
+        <>
       <h3>{pick(W).monthByMonth}</h3>
       <p className="small muted ya-tap">{pick(W).tapMonth}</p>
       <div className="ya-months">
@@ -388,6 +430,9 @@ export default function YearAheadPage() {
           <MonthCard key={m.label} m={m} months={ya.months} lang={lang} one={one} />
         ))}
       </div>
+        </>
+      )}
+      {silent.length > 0 && hasMonths && <Silent arts={silent} timeKnown={person.timeKnown} lang={lang} />}
 
       {ya.events.length > 0 && (
         <details className="card ya-dates">
@@ -405,7 +450,7 @@ export default function YearAheadPage() {
           </ul>
         </details>
       )}
-      {one && <ToneKey />}
+      {one && hasMonths && <ToneKey />}
 
       <details className="small muted ya-how">
         <summary>{pick(W).howEachArtReads}</summary>
@@ -416,15 +461,17 @@ export default function YearAheadPage() {
               {lang === 'th' ? '' : '.'}
             </li>
           ))}
-          <li>
-            <b>{pick(W).fengShui}</b> {pick(W).isLeftOutIts}
-          </li>
-          {!person.timeKnown && (
+          {lens.has('flyingstars') && (
+            <li>
+              <b>{pick(W).fengShui}</b> {pick(W).isLeftOutIts}
+            </li>
+          )}
+          {lens.has('ziwei') && !person.timeKnown && (
             <li>
               <b>{pick(W).ziWei}</b> {pick(W).isLeftOutBecause}
             </li>
           )}
-          <li>{pick(W).numerologyAndThaiSay}</li>
+          {(lens.has('numerology') || lens.has('thai')) && <li>{pick(W).numerologyAndThaiSay}</li>}
         </ul>
       </details>
     </div>
