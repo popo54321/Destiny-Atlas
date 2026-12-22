@@ -3,6 +3,7 @@ import { TH } from './words.th.ts'
 
 const EN: AskAiWords = {
   button: 'Ask AI',
+  buttonWhole: { page: 'Ask AI about the whole page', all: 'Ask AI about all of this' },
   about: (title) => `Ask AI about: ${title}`,
   title: 'Ask AI about this',
   close: 'Close',

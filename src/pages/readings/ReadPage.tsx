@@ -276,7 +276,7 @@ function Lucky({ chart, arts }: { chart: ChartResult; arts: readonly ArtId[] }) 
       {list.length > 0 && <p className="small muted">{w.luckyNote(list.length)}</p>}
       <LuckList list={list} ask />
       {without.length > 0 && <p className="small muted">{w.noLuckyIn(lang === 'th' ? thaiList(without) : without.join(', '), without.length === 1)}</p>}
-      {list.length > 1 && <AskAi title={w.luckyTitle} />}
+      {list.length > 1 && <AskAi whole="all" title={w.luckyTitle} />}
     </div>
   )
 }

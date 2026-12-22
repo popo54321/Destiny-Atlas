@@ -339,7 +339,7 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
         <span className="small muted">{lens.has('bazi') ? pick(PLANNER_WORDS, lang).printHelp : pick(PLANNER_WORDS, lang).printHelpShort}</span>
       </div>
       {/* The whole page: the year, its months and its dates. */}
-      <AskAi title={p.yearAhead} />
+      <AskAi whole="page" title={p.yearAhead} />
     </div>
   )
 }

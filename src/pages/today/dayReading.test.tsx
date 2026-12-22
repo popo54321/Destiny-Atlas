@@ -25,7 +25,7 @@ const BEFORE = new Date('2026-12-16T03:00:00Z')
 function steady(html: string) {
   const grade = /<div class="today-day">[\s\S]*?(<span class="agree-badge[\s\S]*?)<\/p>/.exec(html)?.[1]
   const bar = /<div class="gd-slots">[\s\S]*?<\/ul><\/div>/.exec(html)?.[0]
-  const luck = /<details class="today-luck"[^>]*><summary>[\s\S]*?<\/summary><p class="small">[\s\S]*?<\/p>([\s\S]*?)<p class="small"[^>]*><a href="#read">/.exec(html)?.[1]
+  const luck = /<details class="today-luck"[^>]*><summary>[\s\S]*?<\/summary><p class="small">[\s\S]*?<\/p>([\s\S]*?)<div class="ask-row"><a [^>]*href="#read"/.exec(html)?.[1]
   const arts = html.slice(html.indexOf('<div class="gd-culture">'), html.indexOf('<details class="today-details'))
   return { grade, bar, luck, arts }
 }

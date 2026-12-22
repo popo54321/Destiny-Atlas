@@ -36,12 +36,14 @@ export default function DayLuck({ pick, person, whoName, date, weekday, arts, to
             )}
       </p>}
       {luck.length > 0 && <LuckList list={today ? luck : thatDay(luck)} />}
-      {colourArts.length > 0 && person && (
-        <p className="small" data-no-ask>
-          <a href="#read">{pickWords(W).yourLifelongLuckyColours}</a>
-        </p>
-      )}
-      {luck.length > 0 && <AskAi title={pick({ en: W.en.luckyToday, th: W.th.luckyToday }, { en: W.en.luckyForDay, th: W.th.luckyForDay })} />}
+      <div className="ask-row">
+        {colourArts.length > 0 && person && (
+          <a className="small" href="#read" data-no-ask>
+            {pickWords(W).yourLifelongLuckyColours}
+          </a>
+        )}
+        {luck.length > 0 && <AskAi title={pick({ en: W.en.luckyToday, th: W.th.luckyToday }, { en: W.en.luckyForDay, th: W.th.luckyForDay })} />}
+      </div>
     </details>
   )
 }

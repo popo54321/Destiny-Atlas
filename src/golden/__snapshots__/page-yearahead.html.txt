@@ -33,9 +33,9 @@
 <button type="button" class="btn ya-print">Print my year</button>
 <span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
 </div>
-<div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Year ahead">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<div class="ask-ai ask-whole">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about the whole page: Year ahead">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI about the whole page</button>
 </div>
 </div>
 <div data-ask="true" data-ask-in="Year ahead › Western">
@@ -2461,9 +2461,9 @@
 <button type="button" class="btn ya-print">Print my year</button>
 <span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
 </div>
-<div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Year ahead">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<div class="ask-ai ask-whole">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about the whole page: Year ahead">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI about the whole page</button>
 </div>
 </div>
 <div data-ask="true" data-ask-in="Year ahead › Western">

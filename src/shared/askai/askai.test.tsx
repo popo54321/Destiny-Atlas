@@ -34,6 +34,22 @@ const html = (s: string) => {
   return out
 }
 
+describe('two buttons on one page', () => {
+  it('don’t look the same: the one for the whole page says so', () => {
+    show(
+      <div data-ask>
+        <section data-ask>
+          <AskAi title="Lucky colours" />
+        </section>
+        <AskAi whole="page" title="Today" />
+      </div>,
+    )
+    const buttons = [...box.querySelectorAll('.ask-ai-btn')]
+    expect(buttons.map((b) => b.textContent!.replace(/^\W+/, ''))).toEqual(['Ask AI', 'Ask AI about the whole page'])
+    expect(buttons[1].getAttribute('aria-label')).toBe('Ask AI about the whole page: Today')
+  })
+})
+
 describe('the text of a part of a page', () => {
   it('keeps headings, paragraphs and lists, and leaves out the controls', () => {
     expect(html('<h3>Love <button>Hide</button></h3><p>A <b>good</b> month.</p><ul><li>Call them</li><li>Rest</li></ul><select><option>2026</option></select>')).toBe('### Love\n\nA good month.\n\n- Call them\n- Rest')

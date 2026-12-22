@@ -95,9 +95,9 @@
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </p>
-<div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Compatibility">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<div class="ask-ai ask-whole">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about all of this: Compatibility">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI about all of this</button>
 </div>
 </div>
 <p class="pic-open">
@@ -1006,9 +1006,9 @@
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </p>
-<div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Compatibility">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<div class="ask-ai ask-whole">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about all of this: Compatibility">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI about all of this</button>
 </div>
 </div>
 <p class="pic-open">

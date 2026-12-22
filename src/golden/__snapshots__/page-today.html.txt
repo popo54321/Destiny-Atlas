@@ -2263,17 +2263,17 @@
 </table>
 <p class="small muted">Number colours are a modern custom and vary between books.</p>
 </section>
-<p class="small" data-no-ask="true">
-<a href="#read">See your lifelong lucky colours under Me</a>
-</p>
+<div class="ask-row">
+<a class="small" href="#read" data-no-ask="true">See your lifelong lucky colours under Me</a>
 <div class="ask-ai">
 <button type="button" class="ask-ai-btn" aria-label="Ask AI about: Lucky colours and numbers today">
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
+</div>
 </details>
-<div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Today: Tuesday 15 December 2026">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<div class="ask-ai ask-whole">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about the whole page: Today: Tuesday 15 December 2026">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI about the whole page</button>
 </div>
 </div>
 
@@ -4541,17 +4541,17 @@
 </table>
 <p class="small muted">สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
-<p class="small" data-no-ask="true">
-<a href="#read">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
-</p>
+<div class="ask-row">
+<a class="small" href="#read" data-no-ask="true">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
 <div class="ask-ai">
 <button type="button" class="ask-ai-btn" aria-label="Ask AI about: สีมงคลและเลขมงคลวันนี้">
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
+</div>
 </details>
-<div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: วันนี้: วันอังคารที่ 15 ธันวาคม 2569">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<div class="ask-ai ask-whole">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about the whole page: วันนี้: วันอังคารที่ 15 ธันวาคม 2569">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI about the whole page</button>
 </div>
 </div>
 
@@ -6857,17 +6857,17 @@
 </table>
 <p class="small muted">Number colours are a modern custom and vary between books.</p>
 </section>
-<p class="small" data-no-ask="true">
-<a href="#read">See your lifelong lucky colours under Me</a>
-</p>
+<div class="ask-row">
+<a class="small" href="#read" data-no-ask="true">See your lifelong lucky colours under Me</a>
 <div class="ask-ai">
 <button type="button" class="ask-ai-btn" aria-label="Ask AI about: Lucky colours and numbers today">
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
+</div>
 </details>
-<div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Today: Tuesday 15 December 2026">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<div class="ask-ai ask-whole">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about the whole page: Today: Tuesday 15 December 2026">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI about the whole page</button>
 </div>
 </div>
 
@@ -9173,16 +9173,16 @@
 </table>
 <p class="small muted">สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
-<p class="small" data-no-ask="true">
-<a href="#read">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
-</p>
+<div class="ask-row">
+<a class="small" href="#read" data-no-ask="true">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
 <div class="ask-ai">
 <button type="button" class="ask-ai-btn" aria-label="Ask AI about: สีมงคลและเลขมงคลวันนี้">
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
+</div>
 </details>
-<div class="ask-ai">
-<button type="button" class="ask-ai-btn" aria-label="Ask AI about: วันนี้: วันอังคารที่ 15 ธันวาคม 2569">
-<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+<div class="ask-ai ask-whole">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about the whole page: วันนี้: วันอังคารที่ 15 ธันวาคม 2569">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI about the whole page</button>
 </div>
 </div>
