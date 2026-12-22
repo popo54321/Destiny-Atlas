@@ -39,12 +39,27 @@ function FestivalsPicture() {
   )
 }
 
+/** Your birth day and year: a lotus in bloom under a small moon, on a pink round. */
+function BirthPicture() {
+  return (
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="46" fill="#fde3ea" />
+      <path d="M58 14 A12 12 0 1 0 66 34 A10 10 0 0 1 58 14 Z" fill="#f6d77a" stroke={LINE} strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M50 74 C24 74 14 60 14 52 C28 50 42 58 50 74 C58 58 72 50 86 52 C86 60 76 74 50 74 Z" fill="#f7b9c9" stroke={LINE} strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M50 74 C32 66 28 50 32 42 C42 46 50 58 50 74 C50 58 58 46 68 42 C72 50 68 66 50 74 Z" fill="#fbd3de" stroke={LINE} strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M50 74 C40 62 42 44 50 36 C58 44 60 62 50 74 Z" fill="#fffdf8" stroke={LINE} strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M26 80 Q50 88 74 80" fill="none" stroke="#2f7d4f" strokeWidth="3.5" strokeLinecap="round" />
+    </svg>
+  )
+}
+
 const PICTURES: Record<string, () => JSX.Element> = {
   charts: DestinyPicture,
   charms: () => <Cow pose="bracelet" size={88} />,
   pray: () => <Cow pose="wai" size={88} />,
   dreams: () => <Cow pose="dream" size={88} />,
   festivals: FestivalsPicture,
+  birth: BirthPicture,
   signs: () => <Cow pose="lizard" size={88} />,
 }
 

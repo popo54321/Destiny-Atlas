@@ -38,6 +38,8 @@ export interface HouseWords {
   houseChart: string
   houseChartNote: string
   // Moving day
+  /** The small link to the house number check on Lucky names and numbers (J27). */
+  numberLink: string
   movingTitle: string
   movingText: string
   movingButton: string

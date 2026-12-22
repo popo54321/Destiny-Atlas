@@ -1,13 +1,15 @@
 // Nine Star Ki (九星氣学): the person's stars, the year, month and day boards read for them,
-// lucky directions and the Japanese almanac day. The Lo Shu board itself (stars, squares,
+// and lucky directions. The Japanese almanac day is in almanac.ts. The Lo Shu board itself (stars, squares,
 // flight, year, month and day stars) is in core/luoshu, shared with Flying Stars; it is
 // re-exported here so the art's own files keep one place to import from.
-import { Solar } from 'lunar-typescript'
-import { daysInMonth, type YMD } from '../../core/time/index.ts'
+import { dateAtOffset, type YMD } from '../../core/time/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
+import { UTC9, type SolarMonth } from '../../core/lunisolar/index.ts'
+import type { DayInfo } from './almanac.ts'
 import { FLIGHT, OPPOSITE, STARS, board, dayStar, monthStar, palaceOf, solarYearMonth, yearStar, type Board, type Element, type Palace, type Star } from '../../core/luoshu/index.ts'
 
 export { FLIGHT, PALACE_EN, PALACE_JA, STARS, board, dayStar, monthStar, palaceOf, solarYearMonth, yearStar, type Board, type Palace, type Star } from '../../core/luoshu/index.ts'
+export { CHOKU, MARKS, ROKUYO, dayInfo, nineStarMonth, type Choku, type DayInfo, type Mark, type Rokuyo, type Spell } from './almanac.ts'
 export type { YMD } from '../../core/time/index.ts'
 
 const BRANCHES = '子丑寅卯辰巳午未申酉戌亥'
@@ -55,40 +57,12 @@ function directions(b: Board, honmei: Star, getsumei: Star | null, branch: strin
   })
 }
 
-export const ROKUYO = ['大安', '赤口', '先勝', '友引', '先負', '仏滅'] as const
-export type Rokuyo = (typeof ROKUYO)[number]
-
-export interface DayInfo {
-  date: YMD
-  star: Star
-  rokuyo: Rokuyo
-  ganzhi: string
-  monthBranch: string
-  lunar: { month: number; day: number }
-  marks: string[]
-}
-
-const ICHIRYU: Record<string, string> = { 寅: '丑午', 卯: '酉寅', 辰: '子卯', 巳: '卯辰', 午: '巳午', 未: '酉午', 申: '子未', 酉: '卯申', 戌: '午酉', 亥: '酉戌', 子: '亥子', 丑: '卯子' }
-const FUJOJU: number[][] = [[3, 11, 19, 27], [2, 10, 18, 26], [1, 9, 17, 25], [4, 12, 20, 28], [5, 13, 21, 29], [6, 14, 22, 30]]
-const TENSHA: Record<string, string> = { 寅: '戊寅', 卯: '戊寅', 辰: '戊寅', 巳: '甲午', 午: '甲午', 未: '甲午', 申: '戊申', 酉: '戊申', 戌: '戊申', 亥: '甲子', 子: '甲子', 丑: '甲子' }
-const SANRINBO: Record<string, string> = { 寅: '亥', 巳: '亥', 申: '亥', 亥: '亥', 卯: '寅', 午: '寅', 酉: '寅', 子: '寅', 辰: '午', 未: '午', 戌: '午', 丑: '午' }
-
-export function dayInfo(d: YMD): DayInfo {
-  const l = Solar.fromYmdHms(d.year, d.month, d.day, 12, 0, 0).getLunar()
-  const gz = l.getDayInGanZhi()
-  const br = gz[1]
-  const mb = l.getMonthZhiExact()
-  const lm = Math.abs(l.getMonth())
-  const ld = l.getDay()
-  const marks: string[] = []
-  if (TENSHA[mb] === gz) marks.push('天赦日')
-  if (ICHIRYU[mb].includes(br)) marks.push('一粒万倍日')
-  if (br === '寅') marks.push('寅の日')
-  if (br === '巳') marks.push(gz === '己巳' ? '己巳の日' : '巳の日')
-  if (FUJOJU[(lm - 1) % 6].includes(ld)) marks.push('不成就日')
-  if (SANRINBO[mb] === br) marks.push('三隣亡')
-  return { date: d, star: dayStar(d), rokuyo: ROKUYO[(lm + ld) % 6], ganzhi: gz, monthBranch: mb, lunar: { month: lm, day: ld }, marks }
-}
+/**
+ * The tilt palace (傾斜宮) when the year star and the month star are the same, so the star sits in
+ * the centre of its own month board (中宮傾斜): the usual table, from yakumoin.info/about/keisha.
+ * Double Five is left out: tables give one answer for men and another for women, and schools differ.
+ */
+const CENTRE_TILT: Record<Star, Palace | null> = { 1: 'S', 2: 'NW', 3: 'SE', 4: 'E', 5: null, 6: 'SW', 7: 'NE', 8: 'W', 9: 'N' }
 
 export interface NineStarChart {
   honmei: Star
@@ -107,7 +81,7 @@ export function nineStarChart(base: ChartResult): NineStarChart {
   const getsumei = monthStar(honmei, sy.month)
   const mb = board(getsumei)
   let keisha: Palace | null = FLIGHT.find((p) => mb[p] === honmei)!
-  if (keisha === 'C') keisha = honmei === 5 ? null : OPPOSITE[STARS[honmei].home]
+  if (keisha === 'C') keisha = CENTRE_TILT[honmei]
   return {
     honmei,
     getsumei,
@@ -124,6 +98,17 @@ const yearBranch = (solarYear: number) => BRANCHES[(((solarYear - 4) % 12) + 12)
 const monthBranchOf = (solarMonth: number) => BRANCHES[(solarMonth + 1) % 12]
 /** Solar month 1 (寅) starts at 立春 in early February, so month m starts in Gregorian month m + 1. */
 export const SOLAR_MONTH_START = ['4 Feb', '6 Mar', '5 Apr', '5 May', '6 Jun', '7 Jul', '7 Aug', '8 Sep', '8 Oct', '7 Nov', '7 Dec', '6 Jan']
+
+/**
+ * The solar year and month whose boards rule a calendar day in Japan: the whole day a solar term
+ * falls on takes the new board. A birth still goes by its exact moment (`solarYearMonth`).
+ */
+export const boardsOn = (d: YMD): SolarMonth => UTC9.solarMonth(d)
+/** The same for a moment, read on the calendar in Japan. */
+export function boardsAt(ms: number): SolarMonth {
+  const t = dateAtOffset(ms, 9)
+  return boardsOn({ year: t.getUTCFullYear(), month: t.getUTCMonth() + 1, day: t.getUTCDate() })
+}
 
 export interface Period {
   solarYear: number
@@ -186,9 +171,4 @@ export function nextCycleYear(c: NineStarChart, solarYear: number, kind: CycleKi
 
 export function dayDirections(c: NineStarChart, info: DayInfo): DirectionInfo[] {
   return directions(board(info.star), c.honmei, c.getsumei, info.ganzhi[1], '日破')
-}
-
-export function nineStarMonth(year: number, month: number): DayInfo[] {
-  const n = daysInMonth(year, month)
-  return Array.from({ length: n }, (_, i) => dayInfo({ year, month, day: i + 1 }))
 }

@@ -26,19 +26,8 @@ export interface NumerologyViewWords {
   theLetterTable: string
   fromSinsaeComS: string
   checkANumber: string
-  kind: string
-  phoneNumber: string
-  carPlate: string
-  mobileNumber: string
-  plateLettersAndDigits: string
-  total: string
-  letters: string
-  digits: string
-  none: string
-  beyondThe1To: string
-  phoneMethod: string
-  plateMethod: string
   thisIsThaiPopular: string
+  moreOnNamesPage: string
   yourNameInNumbers: string
   vowels: string
   consonants: string

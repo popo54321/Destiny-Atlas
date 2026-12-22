@@ -2,7 +2,7 @@
 // what, and how to pray there; Thailand first, then South-East and East Asia.
 // The topic (what to ask for) is the main way in; the country is a second filter.
 // The data is in src/sections/pray/data.ts.
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { CultureId } from '../../arts/ids.ts'
 import { getLensState, lensCulture } from '../../shared/lens/lens.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
@@ -13,6 +13,7 @@ import { PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sect
 import type { Both } from '../../sections/content.types.ts'
 import { Lines, Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from './filters.ts'
+import { clearPlaceAsk, peekPlaceAsk } from './handoff.ts'
 import { PRAY_WORDS } from './words.ts'
 import './pray.css'
 
@@ -93,7 +94,9 @@ export default function PrayPage() {
   // Starts on the home country of the culture chosen in the header (ROADMAP J16).
   const [country, setCountry] = useState<Country | null>(() => HOME_COUNTRY[lensCulture(getLensState().lens) ?? 'western'] ?? null)
   const [wish, setWish] = useState<PrayWish | null>(null)
-  const [open, setOpen] = useState<string | null>(null)
+  // Another page (ปีชง, Your birthday) can ask for one place to be open.
+  const [open, setOpen] = useState<string | null>(peekPlaceAsk)
+  useEffect(clearPlaceAsk, [])
   const show = (id: string | null) => {
     setOpen(id)
     window.scrollTo({ top: 0 })

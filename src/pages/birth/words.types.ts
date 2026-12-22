@@ -1,0 +1,105 @@
+// The shape of the words in words.ts and words.th.ts, as a type only.
+import type { ThaiClash } from '../../sections/birth/chong.ts'
+
+export interface BirthWords {
+  /** A year as people write it: 2027, or 2570 in Thai. */
+  year: (y: number) => string
+  weekdays: readonly string[]
+  months: readonly string[]
+  /** "Saturday 6 February 2027". */
+  date: (weekday: string, day: number, month: string, year: string) => string
+  /** "Year of the Dog", "ปีจอ". */
+  animalYear: (animal: string) => string
+  adjust: string
+  animalPick: string
+  /** The choice that goes back to the person's own animal or day. */
+  mine: (name: string) => string
+  addBirth: string
+  sources: string
+  /** The clash-year page. */
+  chong: {
+    title: string
+    intro: string
+    notice: string
+    cowAlt: string
+    prev: string
+    next: string
+    summary: (animal: string, year: string) => string
+    pickTitle: string
+    pickText: string
+    head: (kind: ThaiClash | 'chinese' | null, year: string, animal: string) => string
+    none: string
+    chineseOnly: string
+    span: (from: string, to: string, animal: string) => string
+    chineseSays: string
+    chineseNothing: string
+    listsTitle: string
+    listsIntro: string
+    thaiList: string
+    chineseList: string
+    you: string
+    onlyThai: (names: string) => string
+    onlyChinese: (names: string) => string
+    thaiNote: string
+    careTitle: string
+    doTitle: string
+    when: (from: string, to: string) => string
+    steps: string
+    merit: string
+    temples: string
+    friendsTitle: (animal: string) => string
+    partner: string
+    goodFriends: string
+    across: string
+    friction: string
+    frictionNote: string
+    laterTitle: string
+    whichTitle: string
+    which: readonly string[]
+    bornBefore: (date: string, animal: string) => string
+    spring: (animal: string) => string
+    showAs: (animal: string) => string
+    certificate: (animal: string) => string
+    redThread: string
+  }
+  /** The birthday page. */
+  day: {
+    title: string
+    intro: string
+    notice: string
+    cowAlt: string
+    summary: (day: string, animal: string) => string
+    pickTitle: string
+    pickText: string
+    dayPick: string
+    born: (day: string) => string
+    rounds: (n: number) => string
+    roundsNote: string
+    colour: string
+    look: string
+    story: string
+    prayerTitle: string
+    first: string
+    namo: string
+    short: (n: number) => string
+    sounds: string
+    soundKey: string
+    means: string
+    namoMeans: string
+    shortMeans: string
+    full: string
+    fullNote: (n: number) => string
+    beforeDawn: (day: string) => string
+    noTime: string
+    wednesday: string
+    wednesdayNoTime: string
+    see: (day: string) => string
+    chediTitle: (animalYear: string) => string
+    openPlace: string
+    songkran: (date: string, thai: string, chinese: string, place: string) => string
+    allChedis: string
+    toChong: string
+  }
+  /** On Year ahead: the line and button that open the clash-year page. */
+  fromYearAhead: { text: string; button: string }
+}
