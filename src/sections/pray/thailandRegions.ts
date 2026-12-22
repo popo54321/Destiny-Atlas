@@ -5,13 +5,12 @@ import { b, SRC } from './sources.ts'
 
 const TEMPLE_DRESS = b('Cover your shoulders and knees, and take off your shoes before going into a hall.', 'แต่งกายสุภาพ ปิดไหล่และเข่า ถอดรองเท้าก่อนเข้าโบสถ์หรือวิหาร')
 const SHRINE_DRESS = b('Dress politely. It is an open-air shrine, so shoes can stay on.', 'แต่งกายสุภาพ ศาลอยู่กลางแจ้ง ใส่รองเท้าได้')
-const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบา ๆ และอย่ายืนบังคนที่กำลังไหว้')
+const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบาๆ และอย่ายืนบังคนที่กำลังไหว้')
 const ONE_WISH = b('Say your name, then ask for one thing, clearly.', 'บอกชื่อ นามสกุล แล้วขอเรื่องเดียวให้ชัด')
 const LIGHT = b('Light incense and a candle, and offer flowers.', 'จุดธูปเทียน แล้วถวายดอกไม้')
 const NAMO = b('Say Namo three times (นะโม ตัสสะ…), then make your wish.', 'ตั้งนะโม 3 จบ แล้วอธิษฐาน')
 const BASIC_SET = b('Incense, candles and flowers.', 'ธูป เทียน และดอกไม้')
 const BIRTH_YEAR = b('Say Namo three times and the birth-year prayer if you know it, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุประจำปีเกิดถ้าสวดได้ แล้วอธิษฐาน')
-const CHECK_EN = 'Check before you go.'
 
 export const THAI_REGION_PLACES: Place[] = [
   // North
@@ -26,12 +25,12 @@ export const THAI_REGION_PLACES: Place[] = [
     askFor: ['work', 'charm', 'money'],
     why: b(
       'An old temple first called Wat Don Kaeo, built in 2345 BE (1802). People come to its Ganesha, who has four arms and stands south of the main hall, for success at work and for things to go smoothly. The temple is also known for Lanna-style lucky charms that people keep to be liked and to make money.',
-      'วัดเก่า เดิมชื่อวัดดอนแก้ว สร้างเมื่อ พ.ศ. 2345 สายมูนิยมมาขอพรพระพิฆเนศสี่กรที่อยู่ทางทิศใต้ของวิหารหลวง ให้งานก้าวหน้าและราบรื่น วัดนี้ยังขึ้นชื่อเรื่องเครื่องรางล้านนา อย่างตะกรุดมหาหวาน ตะกรุดสาริกาคู่ แมลงภู่คำ และต่อเงินต่อทอง ที่คนเช่าไปบูชาเสริมเสน่ห์และการค้าขาย',
+      'วัดเก่า เดิมชื่อวัดดอนแก้ว สร้างเมื่อ พ.ศ. 2345 คนนิยมมาขอพรพระพิฆเนศสี่กรที่อยู่ทางทิศใต้ของวิหารหลวง ให้งานก้าวหน้าและราบรื่น วัดนี้ยังขึ้นชื่อเรื่องเครื่องรางล้านนา อย่างตะกรุดมหาหวาน ตะกรุดสาริกาคู่ แมลงภู่คำ และต่อเงินต่อทอง ที่คนเช่าไปบูชาเสริมเสน่ห์และการค้าขาย',
     ),
     howToPray: [b('Go to the Ganesha south of the main hall.', 'ไปที่องค์พระพิฆเนศทางทิศใต้ของวิหารหลวง'), LIGHT, ONE_WISH],
     offerings: [b('Flowers, candles and incense. Lanna yantra sheets (squares of sacred writing) and charms are sold at the temple.', 'ดอกไม้ ธูป เทียน ที่วัดมีแผ่นยันต์ล้านนาและเครื่องรางให้เช่า')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`In Pa Daet, Mueang Chiang Mai. ${CHECK_EN}`, 'อยู่ ต.ป่าแดด อ.เมืองเชียงใหม่ ควรเช็กก่อนไป'),
+    visitNote: b(`In Pa Daet, Mueang Chiang Mai.`, 'อยู่ ต.ป่าแดด อ.เมืองเชียงใหม่'),
     sources: [SRC.poKapook251282],
   },
   {
@@ -45,12 +44,12 @@ export const THAI_REGION_PLACES: Place[] = [
     askFor: ['work', 'luck', 'money'],
     why: b(
       'A well-known Chiang Mai temple for people who want their work to go well. People believe praying to Phra Upakhut opens the way to a good job, money coming in and a life that keeps getting better.',
-      'วัดดังของเชียงใหม่สำหรับคนที่อยากเสริมดวงเรื่องงาน เชื่อกันว่าขอพรพระอุปคุตแล้วจะมีโชคลาภ มีงานดี ๆ เข้ามาไม่ขาดสาย และชีวิตเจริญรุ่งเรือง',
+      'วัดดังของเชียงใหม่สำหรับคนที่อยากเสริมดวงเรื่องงาน เชื่อกันว่าขอพรพระอุปคุตแล้วจะมีโชคลาภ มีงานดีๆ เข้ามาไม่ขาดสาย และชีวิตเจริญรุ่งเรือง',
     ),
     howToPray: [b('Go up to the image of Phra Upakhut in the hall.', 'ขึ้นไปไหว้องค์พระอุปคุตบนวิหาร'), LIGHT, ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`Open every day, 6.30 to 18.00. ${CHECK_EN}`, 'เปิดทุกวัน 06.30–18.00 น. ควรเช็กก่อนไป'),
+    visitNote: b(`Open every day, 6:30 to 18:00.`, 'เปิดทุกวัน 06:30–18:00 น.'),
     sources: [SRC.poKindeeyunuHome],
   },
   {
@@ -69,7 +68,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`Open every day, 6.00 to 18.00, on the Chiang Mai–Lampang Superhighway. ${CHECK_EN}`, 'เปิดทุกวัน 06.00–18.00 น. อยู่ริมถนนซุปเปอร์ไฮเวย์เชียงใหม่-ลำปาง ควรเช็กก่อนไป'),
+    visitNote: b(`Open every day, 6:00 to 18:00, on the Chiang Mai–Lampang Superhighway.`, 'เปิดทุกวัน 06:00–18:00 น. อยู่ริมถนนซุปเปอร์ไฮเวย์เชียงใหม่-ลำปาง'),
     sources: [SRC.poTraveloka37026],
   },
   {
@@ -87,14 +86,13 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR, b('Go behind the main hall to pray to Phra Chao Than Jai.', 'ไปไหว้ขอพรพระเจ้าทันใจด้านหลังวิหารหลวง')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, b('Only men may go into the hall of the Buddha footprint to see the upside-down shadow of the chedi.', 'มณฑปพระพุทธบาทที่มีเงาพระธาตุหัวกลับ ให้เฉพาะผู้ชายเข้าชม')],
-    visitNote: b('Check the hours before you go.', 'ควรเช็กเวลาก่อนไป'),
     sources: [SRC.poManageronl96700000],
   },
   // Isan
   {
     id: 'thao-suranaree-monument',
     names: { en: 'Thao Suranaree Monument (Ya Mo)', th: 'อนุสาวรีย์ท้าวสุรนารี (ย่าโม)' },
-    kind: 'spirit-shrine',
+    kind: 'royal-shrine',
     country: 'thailand',
     region: b('Mueang Nakhon Ratchasima (Korat)', 'อ.เมือง จ.นครราชสีมา'),
     address: 'Between Ratchadamnoen & Chumphon Rd, Mueang Nakhon Ratchasima',
@@ -105,9 +103,10 @@ export const THAI_REGION_PLACES: Place[] = [
       'อนุสาวรีย์รำลึกถึงย่าโม วีรสตรีสามัญชนคนแรกของไทย ชาวโคราชนิยมมาบนบานขอพรเรื่องงานและขอลูก',
     ),
     howToPray: [LIGHT, ONE_WISH, b('Walk through Chumphon Gate behind the statue. People say you will come back to Korat, or marry someone from there.', 'ลอดซุ้มประตูชุมพลหลังอนุสาวรีย์ เชื่อกันว่าจะได้กลับมาโคราชอีก หรือได้คู่เป็นคนโคราช')],
-    offerings: [BASIC_SET, b('When a wish comes true, people give thanks (แก้บน) by paying for Korat folk singing (เพลงโคราช), which Ya Mo is said to love.', 'ถ้าสมหวัง คนนิยมแก้บนด้วยเพลงโคราช ซึ่งเชื่อกันว่าย่าโมโปรด')],
+    offerings: [BASIC_SET],
+    thanks: [b('When a wish comes true, people give thanks (แก้บน) by paying for Korat folk singing (เพลงโคราช), which Ya Mo is said to love.', 'ถ้าสมหวัง คนนิยมแก้บนด้วยเพลงโคราช ซึ่งเชื่อกันว่าย่าโมโปรด')],
     etiquette: [SHRINE_DRESS, QUIET],
-    visitNote: b(`In the middle of town, between Ratchadamnoen and Chumphon roads. ${CHECK_EN}`, 'อยู่กลางเมือง ระหว่างถนนราชดำเนินกับถนนชุมพล ควรเช็กก่อนไป'),
+    visitNote: b(`In the middle of town, between Ratchadamnoen and Chumphon roads.`, 'อยู่กลางเมือง ระหว่างถนนราชดำเนินกับถนนชุมพล'),
     sources: [SRC.poTraveloka119444],
   },
   {
@@ -125,7 +124,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, b('It is a forest shrine: keep quiet and don’t leave rubbish.', 'เป็นที่ศักดิ์สิทธิ์ในป่า ควรสำรวมและไม่ทิ้งขยะ')],
-    visitNote: b(`In Wang Nam Khiao district, Nakhon Ratchasima. ${CHECK_EN}`, 'อยู่ อ.วังน้ำเขียว จ.นครราชสีมา ควรเช็กก่อนไป'),
+    visitNote: b(`In Wang Nam Khiao district, Nakhon Ratchasima.`, 'อยู่ อ.วังน้ำเขียว จ.นครราชสีมา'),
     sources: [SRC.poOceanlife20sacred],
   },
   {
@@ -143,7 +142,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [b('Go up to the top floor, where the relic is kept.', 'ขึ้นไปชั้นบนสุดที่บรรจุพระบรมสารีริกธาตุ'), NAMO],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`In Khon Kaen city. ${CHECK_EN}`, 'อยู่ในตัวเมืองขอนแก่น ควรเช็กก่อนไป'),
+    visitNote: b(`In Khon Kaen city.`, 'อยู่ในตัวเมืองขอนแก่น'),
     sources: [SRC.poTraveloka119444],
   },
   {
@@ -162,7 +161,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, NAMO, ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`In Udon Thani town. ${CHECK_EN}`, 'อยู่ในตัวเมืองอุดรธานี ควรเช็กก่อนไป'),
+    visitNote: b(`In Udon Thani town.`, 'อยู่ในตัวเมืองอุดรธานี'),
     sources: [SRC.poTraveloka119444],
   },
   {
@@ -180,7 +179,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [b('Press gold leaf on the copy of Luang Pho Phra Sai outside the ordination hall.', 'ปิดทององค์จำลองหลวงพ่อพระใสด้านนอกอุโบสถ'), b('Go inside to pay respect to the real image, then make your wish.', 'เข้าไปกราบองค์จริงในอุโบสถ แล้วอธิษฐาน')],
     offerings: [BASIC_SET, b('Gold leaf for the copy outside.', 'ทองคำเปลวสำหรับปิดองค์จำลอง')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`In Nong Khai town. ${CHECK_EN}`, 'อยู่ในตัวเมืองหนองคาย ควรเช็กก่อนไป'),
+    visitNote: b(`In Nong Khai town.`, 'อยู่ในตัวเมืองหนองคาย'),
     sources: [SRC.poTraveloka119444],
   },
   {
@@ -199,7 +198,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, NAMO],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`On the Mekong in Nong Khai town. ${CHECK_EN}`, 'อยู่ริมแม่น้ำโขงในตัวเมืองหนองคาย ควรเช็กก่อนไป'),
+    visitNote: b(`On the Mekong in Nong Khai town.`, 'อยู่ริมแม่น้ำโขงในตัวเมืองหนองคาย'),
     sources: [SRC.poTraveloka119444],
   },
   {
@@ -218,7 +217,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, b('Pay respect at the chedi and to Luang Pho Ong Saen in the hall, then make your wish.', 'ไหว้พระธาตุและหลวงพ่อองค์แสนในวิหาร แล้วอธิษฐาน')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`In Sakon Nakhon town. ${CHECK_EN}`, 'อยู่ในตัวเมืองสกลนคร ควรเช็กก่อนไป'),
+    visitNote: b(`In Sakon Nakhon town.`, 'อยู่ในตัวเมืองสกลนคร'),
     sources: [SRC.poTraveloka119444],
   },
   // South
@@ -238,7 +237,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, b('Pay respect to Luang Pho Chaem and ask for good health.', 'ไหว้หลวงพ่อแช่ม แล้วขอพรเรื่องสุขภาพ')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`Open about 8.00 to 17.00, less than 10 km from Phuket Town. ${CHECK_EN}`, 'เปิดราว 08.00–17.00 น. ห่างตัวเมืองภูเก็ตไม่ถึง 10 กม. ควรเช็กก่อนไป'),
+    visitNote: b(`Open about 8:00 to 17:00, less than 10 km from Phuket Town.`, 'เปิดราว 08:00–17:00 น. ห่างตัวเมืองภูเก็ตไม่ถึง 10 กม.'),
     sources: [SRC.poTrueidtravRmQRBEPJ],
   },
   {
@@ -248,16 +247,16 @@ export const THAI_REGION_PLACES: Place[] = [
     country: 'thailand',
     region: b('Rawai Beach, Phuket', 'หาดราไวย์ จ.ภูเก็ต'),
     address: 'Rawai Beach, Mueang Phuket',
-    deity: b('Srimant Ganapati, a form of Ganesha (the elephant-headed Hindu god) said to be the richest in the world', 'ศรีมันต์คณปติ พระพิฆเนศปางที่เชื่อกันว่าร่ำรวยที่สุดในโลก'),
+    deity: b('Srimant Ganapati, a form of Ganesha (the elephant-headed Hindu god) said to be the richest in the world', 'ศรีมันต์คณปติ พระพิฆเนศปางที่เชื่อกันว่าประทานความร่ำรวยมากที่สุด'),
     askFor: ['money', 'work', 'luck'],
     why: b(
       'A shrine that has become very popular in Phuket. People come to ask for money, success and good luck.',
-      'เทวาลัยที่กำลังดังมากในภูเก็ต สายมูนิยมมาขอพรเรื่องเงิน ความสำเร็จ และความเฮง',
+      'เทวาลัยที่กำลังดังมากในภูเก็ต คนนิยมมาขอพรเรื่องเงิน ความสำเร็จ และโชคดี',
     ),
     howToPray: [LIGHT, ONE_WISH, b('If an aarti is on (a prayer where a lamp of fire is waved before the god), you can join in.', 'ถ้ามีพิธีอารตี (บูชาด้วยการวนประทีปไฟหน้าองค์เทพ) ร่วมพิธีได้')],
     offerings: [b('Flowers, fruit and sweets. No meat.', 'ดอกไม้ ผลไม้ และขนม ห้ามของคาว')],
     etiquette: [TEMPLE_DRESS, b('Bring no meat or savoury food as an offering.', 'ห้ามนำของคาวมาถวาย')],
-    visitNote: b(`At Rawai Beach, Phuket. ${CHECK_EN}`, 'อยู่หาดราไวย์ จ.ภูเก็ต ควรเช็กก่อนไป'),
+    visitNote: b(`At Rawai Beach, Phuket.`, 'อยู่หาดราไวย์ จ.ภูเก็ต'),
     sources: [SRC.poLemon875509552],
   },
   {
@@ -275,7 +274,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, NAMO],
     offerings: [BASIC_SET],
     etiquette: [SHRINE_DRESS, QUIET],
-    visitNote: b(`In the middle of town on the Sanam Na Mueang field, next to the Mueang police station. ${CHECK_EN}`, 'อยู่กลางเมือง บริเวณสนามหน้าเมือง ติดสถานีตำรวจภูธรอำเภอเมือง ควรเช็กก่อนไป'),
+    visitNote: b(`In the middle of town on the Sanam Na Mueang field, next to the Mueang police station.`, 'อยู่กลางเมือง บริเวณสนามหน้าเมือง ติดสถานีตำรวจภูธรอำเภอเมือง'),
     sources: [SRC.poWongnaiTemplesn],
   },
   {
@@ -293,7 +292,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, b('Ask to be kept safe from harm.', 'ขอพรให้แคล้วคลาดปลอดภัย')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`About 30 to 40 minutes’ drive from Phatthalung town. ${CHECK_EN}`, 'ขับรถจากตัวเมืองพัทลุงราว 30–40 นาที ควรเช็กก่อนไป'),
+    visitNote: b(`About 30 to 40 minutes’ drive from Phatthalung town.`, 'ขับรถจากตัวเมืองพัทลุงราว 30–40 นาที'),
     sources: [SRC.poLemon8Home],
   },
 ]

@@ -16,6 +16,8 @@ import { SIGNS, UNDO_WAYS } from './signs/data.ts'
 import { SIGN_TOPICS, TRADITIONS } from './signs/types.ts'
 import type { Entry } from './content.types.ts'
 
+/** Places people visit to pay respects; nobody goes there to ask for one thing. */
+const PILGRIMAGE = ['kashi-vishwanath', 'mahabodhi-bodh-gaya', 'sarnath', 'kushinagar', 'lumbini-maya-devi', 'boudhanath', 'temple-of-the-tooth-kandy', 'mahamuni-mandalay']
 const THAI = /[฀-๿]/
 const ENTRIES: [string, readonly Entry[]][] = [
   ['stones', STONES],
@@ -109,7 +111,8 @@ describe('list section data', () => {
     const firstAbroad = PLACES.findIndex((p) => p.country !== 'thailand')
     expect(PLACES.slice(firstAbroad).every((p) => p.country !== 'thailand')).toBe(true)
     for (const p of PLACES) {
-      expect(p.askFor.length, p.id).toBeGreaterThan(0)
+      // A place of pilgrimage has none: people go to pay respects, not to ask for something (J43).
+      if (!PILGRIMAGE.includes(p.id)) expect(p.askFor.length, p.id).toBeGreaterThan(0)
       expect(new Set(p.askFor).size, p.id).toBe(p.askFor.length)
       expect(p.names.th, p.id).toMatch(THAI)
       expect(p.names.en, p.id).toMatch(/[A-Za-z]/)
@@ -117,7 +120,12 @@ describe('list section data', () => {
       expect(p.howToPray.length, p.id).toBeGreaterThan(0)
       expect(p.offerings.length, p.id).toBeGreaterThan(0)
       expect(p.etiquette.length, p.id).toBeGreaterThan(0)
-      expect(p.visitNote.en, p.id).toMatch(/check/i)
+      // "Check the opening hours" is said once on the page, not on every place (J43). This test
+      // used to ask for it in each note.
+      for (const note of [p.visitNote, p.hours, p.fee, p.getThere]) {
+        expect(note?.en ?? '', p.id).not.toMatch(/check (?:the |its )?(?:opening )?(?:hours|times)|check .*before you go/i)
+        expect(note?.th ?? '', p.id).not.toMatch(/เช็ก[^ ]*(?:เวลา|ก่อนไป)/)
+      }
       if (p.address) expect(p.address, p.id).not.toMatch(/unknown/i)
     }
     for (const w of PRAY_WISHES) expect(PLACES.filter((p) => p.askFor.includes(w)).length, w).toBeGreaterThanOrEqual(3)
