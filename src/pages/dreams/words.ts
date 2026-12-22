@@ -1,6 +1,7 @@
 // The English words of the Dream meanings page. The Thai is in words.th.ts.
 import type { DreamsWords } from './words.types.ts'
 import { TH } from './words.th.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 const EN: DreamsWords = {
   title: 'Dream meanings',
@@ -23,9 +24,9 @@ const EN: DreamsWords = {
   inPlainWords: 'In plain words',
   thai: 'Thai dream books',
   chinese: 'Chinese: the Duke of Zhou’s dream book',
-  western: 'Western: Miller’s dream book (1901)',
-  short: { thai: 'Thai', chinese: 'Chinese', western: 'Western', korean: 'Korean', japanese: 'Japanese', indian: 'Indian' },
-  countries: { korean: 'What people say in Korea', japanese: 'What people say in Japan', indian: 'India: the Agni Purana, an old Hindu book' },
+  western: 'An American book: Miller’s dream book (1901)',
+  short: { ...ORIGIN_NAMES.en, western: 'American book, 1901' },
+  countries: { ...ORIGIN_NAMES.en, korean: 'What people say in Korea', japanese: 'What people say in Japan', indian: 'India: the Agni Purana, an old Hindu book' },
   happened: 'What happened in it?',
   happenedHint: 'Tap the one that fits your dream, and read what the books say about just that.',
   back: 'Back',

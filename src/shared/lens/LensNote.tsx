@@ -1,11 +1,11 @@
 // The line above a list that follows the choice of what to see: whose entries show, with a "Show
 // all" button; or, when the page has nothing for the choice, that everything is shown (ROADMAP J22).
-import { pick, type Lang } from '../../i18n/lang.ts'
-import { isWide, lensCulture, startFilter, useLens, type CultureFilter } from './lens.ts'
+import { pick, useLang, type Lang } from '../../i18n/lang.ts'
+import { isWide, lensCulture, lensCultures, startFilter, useLens, type CultureFilter } from './lens.ts'
 import { cultureName, lensLabel } from './lensLabel.ts'
 import { LENS_WORDS } from './words.ts'
 
-export default function LensNote<T extends string>({ options, filter, names, onAll, lang }: { options: readonly T[]; filter: CultureFilter<T>; names: Record<T, string>; onAll: () => void; lang: Lang }) {
+export default function LensNote<T extends string>({ options, filter, names, onAll, none, lang }: { options: readonly T[]; filter: CultureFilter<T>; names: Record<T, string>; onAll: () => void; /** What to say when the page has nothing for the choice, where it doesn't then show everything. */ none?: (name: string) => string; lang: Lang }) {
   const { lens } = useLens()
   const w = pick(LENS_WORDS, lang)
   if (filter && filter === startFilter(options, lens))
@@ -18,6 +18,13 @@ export default function LensNote<T extends string>({ options, filter, names, onA
       </p>
     )
   const one = lensCulture(lens)
-  if (!filter && one && !isWide(lens) && !(options as readonly string[]).includes(one)) return <p className="small muted lens-only">{w.noneYet(cultureName(one, lang))}</p>
+  if (!filter && one && !isWide(lens) && !(options as readonly string[]).includes(one)) return <p className="small muted lens-only">{(none ?? w.noneYet)(cultureName(one, lang))}</p>
   return null
+}
+
+/** On a page that is all done the Thai way: a line saying so for someone who didn't choose Thai (J99). */
+export function ThaiWay() {
+  const [lang] = useLang()
+  const { lens } = useLens()
+  return lensCultures(lens).includes('thai') ? null : <p className="small muted lens-only">{pick(LENS_WORDS, lang).thaiWay}</p>
 }

@@ -1,7 +1,8 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
 import type { MansionStar, Settled } from '../../sections/house/directions.ts'
-import type { HouseTopic, HouseTradition } from '../../sections/house/types.ts'
+import type { HouseTopic } from '../../sections/house/types.ts'
+import type { OriginId } from '../../systems/regions.ts'
 
 export interface HouseWords {
   title: string
@@ -12,7 +13,9 @@ export interface HouseWords {
   cowAlt: string
   tradition: string
   topic: string
-  traditions: Record<HouseTradition, string>
+  traditions: Record<OriginId, string>
+  /** The choice of what to see has no home beliefs here. */
+  noneYet: (name: string) => string
   topics: Record<HouseTopic, string>
   // One tip's page
   belief: string

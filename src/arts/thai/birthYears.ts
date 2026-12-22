@@ -5,7 +5,7 @@
 // pair, and nothing here may ever tell a couple to put up with things, forgive or stay.
 import { BRANCHES, pairKey, SIX_CLASH, SIX_COMBINE, type Branch } from '../../core/ganzhi/index.ts'
 import type { YMD } from '../../core/time/index.ts'
-import { chineseYearOf, thaiYearOf } from '../../sections/birth/chong.ts'
+import { chineseYearOf, songkranYearOf } from '../../sections/birth/chong.ts'
 import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { ANIMAL_TH, ANIMAL_YEAR_EN } from './animals.ts'
 
@@ -87,7 +87,7 @@ export function birthYears(a: YearBorn, c: YearBorn, lang: Lang): BirthYears {
   const seen = new Set([pairOf(x, y)])
   for (const [yearOf, say] of [
     [chineseYearOf, (p: string, l: string) => (lang === 'th' ? `ถ้านับปีแบบตรุษจีน จะเป็น${p} ${l}` : `If you count from Chinese New Year, it is ${p}. ${l}`)],
-    [thaiYearOf, (p: string, l: string) => (lang === 'th' ? `ถ้านับปีตั้งแต่ 13 เมษายน จะเป็น${p} ${l}` : `If you count from 13 April, it is ${p}. ${l}`)],
+    [songkranYearOf, (p: string, l: string) => (lang === 'th' ? `ถ้านับปีตั้งแต่ 13 เมษายน จะเป็น${p} ${l}` : `If you count from 13 April, it is ${p}. ${l}`)],
   ] as const) {
     const [p, q] = [animalOfYear(yearOf(a.birth)), animalOfYear(yearOf(c.birth))]
     if (seen.has(pairOf(p, q))) continue

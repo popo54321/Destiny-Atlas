@@ -7,9 +7,9 @@
 import { useEffect, useRef, useState } from 'react'
 import type { CultureFilter } from '../../shared/lens/lens.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
-import { cultureName, filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
+import { filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
-import { PRAY_TRADITIONS, type PrayTradition } from '../../sections/pray/traditions.ts'
+import { PRAY_ORIGINS } from '../../sections/pray/traditions.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -31,6 +31,7 @@ import { clearPlaceAsk, peekPlaceAsk } from './handoff.ts'
 import { searchPlaces } from './search.ts'
 import { PRAY_WORDS } from './words.ts'
 import './pray.css'
+import { ORIGIN_NAMES, type OriginId } from '../../systems/regions.ts'
 
 /** An icon per topic, beside its name on the topic buttons. */
 const WISH_ICON: Record<PrayWish, string> = {
@@ -136,10 +137,12 @@ function PlaceDetail({ p, onBack, onDeity, go }: { p: Place; onBack: () => void;
           <Lines items={p.dont.map(t)} />
         </Part>
       )}
-      <Part title={w.thanks}>
-        <Lines items={thanks.lines.map(t)} />
-        {thanks.common && <p className="small muted">{w.thanksCommon}</p>}
-      </Part>
+      {thanks.lines.length > 0 && (
+        <Part title={w.thanks}>
+          <Lines items={thanks.lines.map(t)} />
+          {thanks.common && <p className="small muted">{w.thanksCommon}</p>}
+        </Part>
+      )}
       <Part title={w.beforeYouGo} tone="care">
         {facts.length > 0 && (
           <dl className="pray-facts">
@@ -173,8 +176,8 @@ export default function PrayPage({ go }: Partial<TabProps>) {
   const [query, setQuery] = useState('')
   const [deity, setDeity] = useState<DeityId | null>(null)
   // Starts on the tradition chosen in the header, in whatever country its places stand (ROADMAP J22).
-  const [tradition, setTradition] = useCultureFilter<PrayTradition>(PRAY_TRADITIONS)
-  const names = Object.fromEntries(PRAY_TRADITIONS.map((c) => [c, cultureName(c, lang)])) as Record<PrayTradition, string>
+  const [tradition, setTradition] = useCultureFilter(PRAY_ORIGINS)
+  const names = ORIGIN_NAMES[lang]
   const [country, setCountry] = useState<Country | null>(null)
   const [wish, setWish] = useState<PrayWish | null>(null)
   // The topic buttons fill most of a phone's screen, so choosing one brings its list into view.
@@ -223,7 +226,7 @@ export default function PrayPage({ go }: Partial<TabProps>) {
     }
     setCountry(c)
   }
-  const pickTradition = (x: CultureFilter<PrayTradition>) => {
+  const pickTradition = (x: CultureFilter<OriginId>) => {
     if (country && !filterPlaces(PLACES, country, null, x).length) setCountry(null)
     if (deity && !filterPlaces(PLACES, null, null, x, deity).length) setDeity(null)
     setTradition(x)
@@ -266,11 +269,11 @@ export default function PrayPage({ go }: Partial<TabProps>) {
       <ShelfAdjust shown={places.length} total={PLACES.length} on={on} onClear={clear}>
         <div className="shelf-filters">
           <Picker label={w.deity} options={deityCounts.map(({ id, n }) => ({ id, label: `${t(DEITIES[id].names)} (${n})` }))} value={deity} onChange={pickDeity} />
-          <Picker label={w.tradition} options={[...mineOption(lang), ...PRAY_TRADITIONS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={pickTradition} />
+          <Picker label={w.tradition} options={[...mineOption(lang), ...PRAY_ORIGINS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={pickTradition} />
           <Picker label={w.country} options={placeCountries(PLACES).map((id) => ({ id, label: w.countries[id] }))} value={country} onChange={pickCountry} />
         </div>
       </ShelfAdjust>
-      <LensNote options={PRAY_TRADITIONS} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
+      <LensNote options={PRAY_ORIGINS} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
       {wish && !outside && (
         <p className="pray-chosen" ref={chosen}>
           <strong>

@@ -32,7 +32,7 @@ const withBrackets = (s: string) => {
 const artLines = (a: ArtDay): string[] => [
   '',
   `${artName(a.art, 'th')} ${gradeWord(a.grade, 'th')}`,
-  ...(a.best ? [`เวลาดีที่สุด ${withBrackets(a.best)}`] : []),
+  ...(a.best ? [`เวลาดีที่สุด ${withBrackets(a.best)}`] : a.anyTime ? [a.anyTime] : []),
   ...a.reasons.slice(0, MAX_REASONS).map(withBrackets),
   ...a.warnings.slice(0, 1).map((w) => `ข้อควรระวัง ${withBrackets(w)}`),
   ...(a.notes ?? []).map((n) => n.text),

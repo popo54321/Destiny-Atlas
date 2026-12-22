@@ -5,6 +5,7 @@
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { useEffect, useState } from 'react'
 import { useWords } from '../../core/text/t.ts'
+import { ThaiWay } from '../../shared/lens/LensNote.tsx'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import type { TabProps } from '../../sections/types.ts'
@@ -48,6 +49,7 @@ export default function NamesPage({ go }: TabProps) {
     <div className="shelf-page names-page">
       <ShelfIntro pose="number" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
+        <ThaiWay />
       </ShelfIntro>
       <div className="shelf-switch" role="group" aria-label={w.title}>
         {PARTS.map((p) => (

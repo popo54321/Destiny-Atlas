@@ -5,7 +5,7 @@
 // the day in good choghadiya (or Abhijit), clear of Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra). Muhurta reads the limbs at the moment of
 // the act, so the hours are cut where a new star, lunar day, yoga or Moon sign begins.
 import { ABHIJIT_USE, CHOG_USE, MOON8_USE, MUHURTA_WEAK_USE, RAHU_KALAM_USE } from '../../calendar/gooddays/hourUse.ts'
-import { TARAS, panchangMonth, personalDay, type Limb, type PanchangDay } from './panchang.ts'
+import { TARAS, bestMidday, chandraBala, moonReaches, panchangMonth, taraOf, type Limb, type PanchangDay } from './panchang.ts'
 import { fmtTime, siderealLon, sunMoon } from './vedic.ts'
 import { sunDay } from '../../calendar/gooddays/sun.ts'
 import { Tally, type ArtDay, type DayCtx, type Place, type SlotRating, type TimeSlot } from '../../calendar/gooddays/types.ts'
@@ -27,6 +27,14 @@ function panchangDay(d: { year: number; month: number; day: number }, place: Pla
     cache.set(k, days)
   }
   return days[d.day - first]
+}
+
+/** Keeps the days of a month worked out elsewhere (all of them, in order), so they aren't worked out again here. */
+export function keepDays(days: PanchangDay[], place: Place) {
+  for (let i = 0; i < days.length; i += CHUNK) {
+    const { year, month } = days[i].date
+    cache.set(`${place.latitude},${place.longitude},${place.timeZone},${year}-${month}-${i + 1}`, days.slice(i, i + CHUNK))
+  }
 }
 
 // Nakshatra classes (0 = Ashwini … 26 = Revati), as Muhurta Chintamani groups them.
@@ -83,42 +91,123 @@ function spans(limbs: Limb[], sunrise: number, nextSunrise: number) {
 }
 const at = (s: ReturnType<typeof spans>, t: number) => (s.find((x) => t >= x.from && t < x.to) ?? s[s.length - 1]).index
 
-export function vedicDay(ctx: DayCtx): ArtDay {
+type Range = [number, number]
+/** A stretch must stay open this long to earn a day anything (docs/world-2026/core/vedic.md 5.1). */
+const OPEN_MIN = 60 * 60_000
+/** What is left of a range once the closed stretches are taken out. */
+function minus([from, to]: Range, closed: Range[]): Range[] {
+  const out: Range[] = []
+  let at = from
+  for (const [a, b] of [...closed].sort((x, y) => x[0] - y[0])) {
+    if (a > at) out.push([at, Math.min(a, to)])
+    at = Math.max(at, b)
+    if (at >= to) break
+  }
+  if (at < to) out.push([at, to])
+  return out.filter(([a, b]) => b > a)
+}
+const clip = (r: Range[], [from, to]: Range): Range[] => r.map(([a, b]): Range => [Math.max(a, from), Math.min(b, to)]).filter(([a, b]) => b > a)
+const long = (r: Range[]) => r.filter(([a, b]) => b - a >= OPEN_MIN)
+const mid = ([a, b]: Range) => (a + b) / 2
+const byLength = (r: Range[]) => [...r].sort((x, y) => y[1] - y[0] - (x[1] - x[0]) || x[0] - y[0])
+
+export const vedicDay = (ctx: DayCtx): ArtDay => judge(ctx).day
+
+/**
+ * The day read at the hour that would be used (J93). For a start, the stretches from sunrise to the next
+ * sunrise in which the Moon's star, the lunar day, the yoga and the half-day all allow the matter are "open".
+ * The star, lunar day, yoga and personal points come from the time picked inside the longest open stretch,
+ * so a star that has gone by then earns nothing. Everything is cut at the exact moments, not in steps.
+ * `window` is the best time in milliseconds.
+ */
+export function judge(ctx: DayCtx): { day: ArtDay; window: Range | null } {
   const pid = ruleId(ctx.purpose)
   const words = gdWords(ctx.lang, ctx.plain)
   const w = words.vedic
   const t = new Tally()
   const d = panchangDay(ctx.date, ctx.place)
+  const prevDay = panchangDay(addDays(ctx.date, -1), ctx.place)
   const tz = ctx.place.timeZone
   const start = STARTS.has(pid)
   const H = 3_600_000
-  const tithi = d.tithis[0].index
-  const nak = d.nakshatras[0].index
-  const yoga = d.yogas[0].index
+  const wd = ctx.weekday
+  const pv = ctx.person?.vedic
+  const list = forPurpose(NAK, ctx.purpose)
+  const localMid = sunDay(ctx.date, ctx.place).midnight
+  const midnight = localMid + 24 * H
+  const ts = spans(d.tithis, d.sunrise, d.nextSunrise)
+  const ns = spans(d.nakshatras, d.sunrise, d.nextSunrise)
+  const ys = spans(d.yogas, d.sunrise, d.nextSunrise)
+  const ks = spans(d.karanas, d.sunrise, d.nextSunrise)
 
-  // Tithi at sunrise.
+  // The open stretches: first for anyone, then with the person's own closed ones taken out.
+  const faults = start ? limbFaults(d, prevDay, list, pid === 'wedding', pv) : []
+  const whole: Range = [d.sunrise, d.nextSunrise]
+  const bhadra = ks.filter((k) => isVishti(k.index)).map((k): Range => [k.from, k.to])
+  const offList = start ? [] : ns.filter((n) => !list.includes(n.index)).map((n): Range => [n.from, n.to])
+  const open = long(minus(whole, [...bhadra, ...offList, ...faults.filter((f) => f.limb).map((f) => f.at)]))
+  const mine = long(minus(whole, [...minus(whole, open), ...faults.filter((f) => 'bar' in f && (f.bar === 'moon8' || f.bar === 'naidhana')).map((f) => f.at)]))
+
+  // Best window: a good slot (choghadiya or Abhijit, clear of Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti)
+  // inside an open stretch.
+  const slots = muhurtaSlots(ctx, d, prevDay, localMid, ks, w, faults)
+  const free: Range[] = []
+  for (const sl of slots) {
+    if (sl.rating !== 'good') continue
+    const a = localMid + sl.from * 60_000
+    const b = localMid + sl.to * 60_000
+    const last = free[free.length - 1]
+    if (last && last[1] === a) last[1] = b
+    else free.push([a, b])
+  }
+  const waking: Range = [Math.max(d.sunrise, localMid + WAKING.from * 60_000), localMid + WAKING.to * 60_000]
+  // By day first, then the evening until 21:00; a day is seldom planned for later than that.
+  const byDay: Range = ctx.daytimeOnly ? [waking[0], Math.min(waking[1], d.sunset)] : [d.sunrise, d.sunset]
+  const evening: Range = [byDay[0], waking[1]]
+  const midday = bestMidday(d)
+  const find = (from: Range[], usable: Range) => {
+    for (const stretch of byLength(clip(from, usable))) {
+      const got = bestIn(clip(free, stretch), midday)
+      if (got) return got
+    }
+    return null
+  }
+  let got = find(mine, byDay) ?? (start ? find(mine, evening) : (find([whole], byDay) ?? (ctx.daytimeOnly ? find([whole], evening) : null)))
+  const late = got || !start || !mine.length ? null : find(mine, [d.sunrise, midnight])
+  if (late && !ctx.daytimeOnly) got = late
+  const longest = byLength(mine)[0] ?? byLength(open)[0]
+  /** The moment the day is read at. */
+  const when = got ? mid(got.at) : late ? mid(late.at) : longest ? mid(longest) : d.sunrise
+  const nak = at(ns, when)
+  const yoga = at(ys, when)
+  const rite = pid === 'prayer' || pid === 'funeral' // a rite keeps the lunar day of the sunrise
+  const tithi = rite ? d.tithis[0].index : at(ts, when)
+  const ch = d.moonSignChange
+  const moonSign = ch && when >= ch.at ? ch.sign : d.moonSign
+
+  // Tithi.
   const tn = w.tithi(tithi <= 15, tithi)
   if (tithi === 30) {
-    if (pid === 'prayer' || pid === 'funeral') t.good(1, w.amavasyaRite)
+    if (rite) t.good(1, w.amavasyaRite)
     else t.bad(4, w.amavasya)
   } else if (RIKTA.includes(tithi)) {
-    if (start) t.bad(3, w.rikta(tn))
+    if (start && pid !== 'wedding') t.bad(3, w.rikta(tn))
   } else if (GOOD_TITHI.includes(tithi) && start) t.good(2, w.goodTithi(tn))
   if (start && SAMSKARA.has(pid) && tithi > 20 && tithi < 30) t.bad(1, w.lateWaning(tn))
   if (pid === 'prayer' && d.special.includes('Ekadashi')) t.good(3, w.ekadashi)
   if (pid === 'prayer' && d.special.includes('Purnima')) t.good(2, w.purnima)
   if (start && d.special.includes('Sankranti')) t.bad(2, w.sankranti)
 
-  // Nakshatra at sunrise.
-  const list = forPurpose(NAK, ctx.purpose)
+  // Nakshatra, with the time it begins or ends when that falls in the day.
   const nn = w.nak(nak, CLASS(nak))
   if (list.includes(nak)) t.good(3, w.nakSuits(nn))
   else if (start && (FIERCE.includes(nak) || SHARP.includes(nak)) && pid !== 'lawsuit') t.bad(2, w.nakAvoid(nn))
   else if (pid !== 'funeral') t.good(0, w.nakPlain(nn))
-  if (d.nakshatras.length > 1 && d.nakshatras[0].ends) t.reasons.push(w.nakMoves(d.nakshatras[1].index, fmtTime(d.nakshatras[0].ends, tz)))
+  const star = ns.findIndex((n) => when >= n.from && when < n.to)
+  if (star > 0) t.reasons.push(w.nakSince(fmtTime(ns[star].from, tz)))
+  if (star >= 0 && star < ns.length - 1) t.reasons.push(w.nakMoves(ns[star + 1].index, fmtTime(ns[star].to, tz)))
 
   // Weekday (vara).
-  const wd = ctx.weekday
   if (start && [1, 3, 4, 5].includes(wd)) t.good(1, w.beneficDay(wd))
   if (start && (wd === 2 || wd === 6)) t.bad(1, w.harshDay(wd))
   if (ctx.purpose.id === 'loan' && wd === 2) t.bad(2, w.loanTuesday)
@@ -128,133 +217,151 @@ export function vedicDay(ctx: DayCtx): ArtDay {
   // Yoga.
   if (yoga === 16 || yoga === 26) {
     if (start) t.block(w.mahapata(yoga))
-  } else if ([0, 5, 8, 9, 12, 14, 18].includes(yoga) && start) t.bad(1.5, w.badYoga(yoga))
+  } else if (BAD_YOGA.includes(yoga) && start) t.bad(1.5, w.badYoga(yoga))
   else if ([15, 20, 22, 23, 24].includes(yoga)) t.good(1, w.goodYoga(yoga))
 
-  // Karana: Vishti (Bhadra).
-  const ks = spans(d.karanas, d.sunrise, d.nextSunrise)
-  const localMid = sunDay(ctx.date, ctx.place).midnight
-  const from = ctx.daytimeOnly ? Math.max(d.sunrise, localMid + WAKING.from * 60_000) : d.sunrise
-  const to = ctx.daytimeOnly ? localMid + WAKING.to * 60_000 : d.sunset
+  // Karana: Vishti (Bhadra). It costs nothing when there is an open stretch clear of it.
+  const [from, to]: Range = ctx.daytimeOnly ? waking : [d.sunrise, d.sunset]
   const vishti = ks.filter((k) => isVishti(k.index) && k.to > from && k.from < to)
   for (const v of vishti) {
-    const a = Math.max(v.from, from)
-    const b = Math.min(v.to, to)
-    const share = (b - a) / (to - from)
-    const text = w.vishti(fmtTime(Math.max(v.from, localMid), tz), v.to < localMid + 24 * H ? fmtTime(v.to, tz) : null)
-    if (start && share > 0.6) t.bad(3, text)
-    else if (start) t.bad(1, text)
+    const share = (Math.min(v.to, to) - Math.max(v.from, from)) / (to - from)
+    const text = w.vishti(fmtTime(Math.max(v.from, localMid), tz), v.to < midnight ? fmtTime(v.to, tz) : null)
+    if (start && !open.length) t.bad(share > 0.6 ? 3 : 1, text)
     else t.warnings.push(text)
   }
 
   // Personal: Tara Bala and Chandra Bala.
-  const pv = ctx.person?.vedic
   if (pv) {
-    const p = personalDay(pv.nak, pv.moonSign, d)
-    const T = TARAS[p.tara]
-    if (T.good === true) t.good(1.5, w.taraGood(p.tara, pv.nak))
+    const tara = taraOf(pv.nak, nak)
+    const cb = chandraBala(pv.moonSign, moonSign)
+    const T = TARAS[tara]
+    if (T.good === true) t.good(1.5, w.taraGood(tara, pv.nak))
     else if (T.good === false) {
-      if (p.tara === 6 && start) t.block(w.taraBad(p.tara))
-      else t.bad(2, w.taraBad(p.tara))
-    } else t.warnings.push(w.taraNeutral(p.tara))
-    const ch = d.moonSignChange
-    if (p.cb.house !== 8 && start && ch && houseFrom(pv.moonSign, ch.sign) === 8 && ch.at < localMid + 24 * H) t.bad(1, w.moon8From(fmtTime(ch.at, tz)))
-    if (p.cb.house === 8) {
+      if (tara === 6 && start) t.block(w.taraBad(tara))
+      else t.bad(2, w.taraBad(tara))
+    } else t.warnings.push(w.taraNeutral(tara))
+    if (cb.house !== 8 && start && ch && ch.at < midnight) {
+      if (ch.at > when && houseFrom(pv.moonSign, ch.sign) === 8) t.warnings.push(w.moon8From(fmtTime(ch.at, tz)))
+      if (ch.at <= when && houseFrom(pv.moonSign, d.moonSign) === 8) t.warnings.push(w.moon8Until(fmtTime(ch.at, tz)))
+    }
+    if (cb.house === 8) {
       if (start) t.block(w.chandrashtamaBlock)
       else t.bad(2, w.chandrashtama)
-    } else if (p.cb.good) t.good(1, w.cbGood(p.cb.house))
-    else if (p.cb.good === false) t.bad(1, w.cbBad(p.cb.house, p.cb.label))
-  }
-
-  // Season bars for weddings and house-warming (widely kept in North India).
-  if (SAMSKARA.has(pid)) {
-    if (d.sunSign === 8 || d.sunSign === 11) t.bad(4, w.kharmas(d.sunSign === 8))
-    const m = d.amanta.month
-    if ((m === 3 && tithi >= 11) || m === 4 || m === 5 || m === 6 || (m === 7 && tithi < 11)) t.bad(3, w.chaturmas(m))
-    if (d.amanta.adhika) t.bad(3, w.adhika(m))
-    const noon = (d.sunrise + d.sunset) / 2
-    const sun = sunMoon(noon).sun
-    const dist = (g: 'Venus' | 'Jupiter') => {
-      const x = Math.abs(((siderealLon(g, noon) - sun + 540) % 360) - 180)
-      return x
-    }
-    if (dist('Venus') < 10) t.bad(4, w.shukraAsta)
-    if (dist('Jupiter') < 11) t.bad(4, w.guruAsta)
+    } else if (cb.good) t.good(1, w.cbGood(cb.house))
+    else if (cb.good === false) t.bad(1, w.cbBad(cb.house, cb.label))
   }
 
   // Panchaka: the Moon in Aquarius or Pisces (from the second half of Dhanishtha to Revati).
-  if (d.moonSign === 10 || d.moonSign === 11) {
+  if (moonSign === 10 || moonSign === 11) {
     if (pid === 'funeral') t.bad(3, w.panchakaFuneral)
     if (pid === 'bed' || pid === 'renovation') t.bad(2, w.panchakaBed(pid === 'bed'))
     if (pid === 'travel') t.warnings.push(w.panchakaSouth)
   }
 
-  // Best window: inside the usable hours, clear of Rahu Kalam, Yamaganda, Gulika, Vishti and
-  // any stretch whose star, lunar day, yoga or Moon sign spoils a start, and within good choghadiya (or Abhijit muhurta), so it falls on slots rated good.
-  const prevDay = panchangDay(addDays(ctx.date, -1), ctx.place)
-  const slots = muhurtaSlots(ctx, d, prevDay, localMid, ks, w, start ? limbFaults(d, prevDay, list, pid !== 'lawsuit', pv?.moonSign) : [])
-  const ns = spans(d.nakshatras, d.sunrise, d.nextSunrise)
-  const free: [number, number][] = []
-  for (const sl of slots) {
-    if (sl.rating !== 'good') continue
-    const a = Math.max(from, localMid + sl.from * 60_000)
-    const b = Math.min(to, localMid + sl.to * 60_000)
-    if (b <= a) continue
-    const last = free[free.length - 1]
-    if (last && last[1] === a) last[1] = b
-    else free.push([a, b])
+  // A start with no good time open to it is fair at most, however well the day began.
+  if (start && !t.blocked && !(got && !late)) {
+    const night = got ? null : (late?.at ?? null)
+    const after = mine.length && mine.every((r) => r[0] >= midnight) ? byLength(mine)[0] : null
+    // A wedding or a move with no hour the rules allow is a day to avoid; for other matters it is an ordinary day.
+    if (!open.length) t.hold(w.noOpen, SAMSKARA.has(pid) ? 2 : 0)
+    else if (got) t.warnings.push(w.nightOnly(fmtTime(got.at[0], tz), false))
+    else if (night) t.hold(w.nightOnly(fmtTime(night[0], tz), false))
+    else if (after) t.hold(w.nightOnly(fmtTime(after[0], tz), true))
+    else t.hold(w.noHour)
   }
-  let best: string | undefined
-  let bestScore = -Infinity
+
+  // Seasons in which weddings and house-warming wait (widely kept in North India): fair at most, the reason first.
+  if (SAMSKARA.has(pid)) {
+    const m = d.amanta.month
+    const lunar = d.tithis[0].index
+    if (d.amanta.adhika) t.hold(w.adhika(m))
+    const noon = (d.sunrise + d.sunset) / 2
+    const sun = sunMoon(noon).sun
+    const dist = (g: 'Venus' | 'Jupiter') => Math.abs(((siderealLon(g, noon) - sun + 540) % 360) - 180)
+    if (dist('Jupiter') < 11) t.hold(w.guruAsta)
+    if (dist('Venus') < 10) t.hold(w.shukraAsta)
+    if (d.sunSign === 8 || d.sunSign === 11) t.hold(w.kharmas(d.sunSign === 8))
+    if ((m === 3 && lunar >= 11) || m === 4 || m === 5 || m === 6 || (m === 7 && lunar < 11)) t.hold(w.chaturmas(m))
+    else if (pid === 'wedding' && [3, 4, 5].includes(d.sunSign)) t.hold(w.sunWaits)
+  }
+
+  const window = got?.at ?? null
+  const best = got ? w.best({ from: fmtTime(got.at[0], tz), to: got.at[1] >= midnight ? '24:00' : fmtTime(got.at[1], tz), abhijit: got.abhijit, rahuFrom: fmtTime(d.rahuKalam[0], tz), rahuTo: fmtTime(d.rahuKalam[1], tz), bhadra: vishti.length > 0 }) : undefined
+  t.reasons.unshift(w.panchang({ sunrise: fmtTime(d.sunrise, tz), tithi: w.tithi(d.tithis[0].index <= 15, d.tithis[0].index), nak: d.nakshatras[0].index, yoga: d.yogas[0].index, karana: d.karanas[0].index }))
+  return { day: t.done('vedic', [6, 3, -1.5], { best, slots, slotsNote: w.slotsNote }), window }
+}
+
+/** The best of some free ranges: up to three hours from its start, or Abhijit when it falls later in it. */
+function bestIn(free: Range[], abhijit: Range | null): { at: Range; abhijit: 'is' | 'takes' | null } | null {
+  let best: ReturnType<typeof bestIn> = null
+  let score = -Infinity
   for (const [a, b] of free) {
     if (b - a < 24 * 60_000) continue
-    const mid = (a + b) / 2
-    let s = (b - a) / H / 4
-    const ab = d.abhijit
-    const hasAbhijit = wd !== 3 && ab[0] >= a - 60_000 && ab[1] <= b + 60_000
-    if (hasAbhijit) s += 2
-    if (list.includes(at(ns, mid))) s += 2
-    if (s > bestScore) {
-      bestScore = s
-      const end = Math.min(b, a + 3 * H)
-      const win = hasAbhijit && ab[0] > end ? [ab[0], ab[1]] : [a, end]
-      best = w.best({ from: fmtTime(win[0], tz), to: fmtTime(win[1], tz), abhijit: hasAbhijit && win[0] === ab[0] ? 'is' : hasAbhijit ? 'takes' : null, rahuFrom: fmtTime(d.rahuKalam[0], tz), rahuTo: fmtTime(d.rahuKalam[1], tz), bhadra: vishti.length > 0 })
-    }
+    const has = !!abhijit && abhijit[0] >= a - 60_000 && abhijit[1] <= b + 60_000
+    const s = (b - a) / 3_600_000 / 4 + (has ? 2 : 0)
+    if (s <= score) continue
+    score = s
+    const end = Math.min(b, a + 3 * 3_600_000)
+    const win: Range = has && abhijit[0] > end ? [abhijit[0], abhijit[1]] : [a, end]
+    best = { at: win, abhijit: has ? (win[0] === abhijit[0] ? 'is' : 'takes') : null }
   }
-  t.reasons.unshift(w.panchang({ sunrise: fmtTime(d.sunrise, tz), tithi: tn, nak, yoga, karana: d.karanas[0].index }))
-  // A day with no good hour left for a start can't be a good day for it, however well it began.
-  const spent = start && !best
-  if (spent && !t.blocked && t.score >= 3) t.bad(0, w.noHour)
-  return t.done('vedic', spent ? [Infinity, Infinity, -1.5] : [6, 3, -1.5], { best, slots, slotsNote: w.slotsNote })
+  return best
 }
 
 const houseFrom = (natalSign: number, sign: number) => ((sign - natalSign + 12) % 12) + 1
 
-/** A stretch in which one limb of the panchang spoils a start: `bar` rules it out, `weak` keeps it at fair. */
+/**
+ * A stretch that spoils a start: `bar` rules it out, `weak` keeps it at fair. `limb` marks those that close the
+ * hour for everyone: the star, the lunar day and the yoga, not Dur Muhurta or the person's own.
+ */
 type Fault = { bar: VedicBar } | { weak: WeakLimb }
-type LimbFault = { at: [number, number] } & Fault
+type LimbFault = { at: Range; limb: boolean } & Fault
 
-/** Those stretches from yesterday's sunrise to tomorrow's. `list` is the activity's own stars, which a fierce or sharp class can't spoil. */
-function limbFaults(d: PanchangDay, prev: PanchangDay, list: number[], stars: boolean, natalMoon?: number): LimbFault[] {
-  const out: LimbFault[] = []
-  const each = (pick: (x: PanchangDay) => { index: number; ends: number | null }[], fault: (i: number) => Fault | null) => {
+/** Lunar days and yogas a wedding does without, read off the published 2027 list (docs/world-2026/core/vedic.md 5.1). */
+const WEDDING_TITHI = [8, 15, 29]
+const BAD_YOGA = [0, 5, 8, 9, 12, 14, 18]
+/** Quarters of a star a wedding does without: the first of Magha and of Mula, the last of Revati (dekhopanchang.com, Vivah Muhurta). */
+const WEDDING_QUARTER: Record<number, 0 | 3> = { 9: 0, 18: 0, 26: 3 }
+/** Dur Muhurta, the fifteenths of the daylight to leave alone, Sunday to Saturday. Tuesday's night one is left out. */
+const DUR = [[14], [9, 12], [4], [8], [6, 12], [4, 9], [3]]
+export const durMuhurta = (d: PanchangDay): Range[] => {
+  const part = (d.sunset - d.sunrise) / 15
+  return DUR[d.weekday].map((n) => [d.sunrise + (n - 1) * part, d.sunrise + n * part])
+}
+
+/** Those stretches from yesterday's sunrise to tomorrow's. `list` is the activity's own stars. */
+function limbFaults(d: PanchangDay, prev: PanchangDay, list: number[], wedding: boolean, person?: { nak: number; moonSign: number }): LimbFault[] {
+  const out: LimbFault[] = durMuhurta(d).map((at) => ({ at, limb: false, bar: 'dur' }))
+  const each = (pick: (x: PanchangDay) => { index: number; ends: number | null }[], limb: boolean, fault: (i: number) => Fault | null) => {
     for (const [day, next] of [[prev, d.sunrise], [d, d.nextSunrise]] as const) {
       let from = day.sunrise
       for (const l of pick(day)) {
         const to = Math.min(l.ends ?? next, next)
         const f = fault(l.index)
-        if (f && to > from) out.push({ at: [from, to], ...f })
+        if (f && to > from) out.push({ at: [from, to], limb, ...f })
         from = to
       }
     }
   }
-  each((x) => x.tithis, (i) => (i === 30 ? { bar: 'newmoon' } : RIKTA.includes(i) ? { weak: 'rikta' } : null))
-  each((x) => x.yogas, (i) => (i === 16 || i === 26 ? { bar: 'mahapata' } : null))
-  if (stars) each((x) => x.nakshatras, (i) => (!list.includes(i) && (FIERCE.includes(i) || SHARP.includes(i)) ? { weak: 'star' } : null))
-  if (natalMoon !== undefined) {
+  each((x) => x.tithis, true, (i) => (i === 30 ? { bar: 'newmoon' } : wedding ? (WEDDING_TITHI.includes(i) ? { weak: 'tithi' } : null) : RIKTA.includes(i) ? { weak: 'rikta' } : null))
+  each((x) => x.yogas, true, (i) => (i === 16 || i === 26 ? { bar: 'mahapata' } : wedding && BAD_YOGA.includes(i) ? { weak: 'yoga' } : null))
+  each((x) => x.nakshatras, true, (i) => (list.includes(i) ? null : { weak: FIERCE.includes(i) || SHARP.includes(i) ? 'star' : 'offlist' }))
+  if (wedding) {
+    for (const [day, next] of [[prev, d.sunrise], [d, d.nextSunrise]] as const)
+      for (const { index } of day.nakshatras) {
+        const q = WEDDING_QUARTER[index]
+        if (q === undefined) continue
+        const turn = moonReaches((index * 40 + (q ? 30 : 10)) / 3, day.sunrise, next)
+        const at: Range = q ? [turn, next] : [day.sunrise, turn]
+        if (at[1] > at[0]) out.push({ at, limb: true, weak: 'quarter' })
+      }
+  }
+  if (person) {
+    each((x) => x.nakshatras, false, (i) => (taraOf(person.nak, i) === 6 ? { bar: 'naidhana' } : null))
     each(
       (x) => (x.moonSignChange ? [{ index: x.moonSign, ends: x.moonSignChange.at }, { index: x.moonSignChange.sign, ends: null }] : [{ index: x.moonSign, ends: null }]),
-      (i) => (houseFrom(natalMoon, i) === 8 ? { bar: 'moon8' } : null),
+      false,
+      (i) => (houseFrom(person.moonSign, i) === 8 ? { bar: 'moon8' } : null),
     )
   }
   return out
@@ -339,7 +446,7 @@ function muhurtaSlots(ctx: DayCtx, d: PanchangDay, prev: PanchangDay, mid: numbe
     const whose = w.whose(c.vara !== wd ? c.vara : null, c.night)
     const hit = bars.filter((b) => b.at.some((r) => inside(from, r)))
     let slot: TimeSlot
-    if (hit.length) slot = { from, to, rating: 'poor', label: w.barJoin(hit.map((b) => b.name)), note: hit[0].note, use: hit[0].k === 'moon8' ? MOON8_USE : RAHU_KALAM_USE }
+    if (hit.length) slot = { from, to, rating: 'poor', label: w.barJoin(hit.map((b) => b.name)), note: hit[0].note, use: hit[0].k === 'moon8' || hit[0].k === 'naidhana' ? MOON8_USE : RAHU_KALAM_USE }
     else if (abhijit && inside(from, abhijit)) slot = { from, to, rating: 'good', label: w.abhijit, note: w.abhijitNote, use: ABHIJIT_USE }
     else {
       const r = chogRating(c.c, pid)

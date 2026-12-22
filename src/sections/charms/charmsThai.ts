@@ -9,7 +9,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'buddha-amulet',
     names: { en: 'Buddha amulet', th: 'พระเครื่อง' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['protection', 'luck'],
     kept: 'worn',
     temple: true,
@@ -29,7 +29,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'takrut',
     names: { en: 'Takrut, the rolled metal charm', th: 'ตะกรุด' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['protection', 'work', 'luck'],
     kept: 'worn',
     temple: true,
@@ -45,7 +45,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'pha-yant',
     names: { en: 'Yantra cloth (Pha yant)', th: 'ผ้ายันต์' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['protection', 'luck', 'money'],
     kept: 'home',
     temple: true,
@@ -61,7 +61,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'sarika',
     names: { en: 'Salika, the golden-tongued myna', th: 'สาริกาลิ้นทอง' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['love', 'work', 'money'],
     kept: 'both',
     temple: true,
@@ -80,7 +80,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'nang-kwak',
     names: { en: 'Nang Kwak, the beckoning lady', th: 'นางกวัก (แม่นางกวัก)' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['money', 'work', 'luck'],
     kept: 'home',
     temple: true,
@@ -96,7 +96,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'thao-wessuwan',
     names: { en: 'Thao Wessuwan, the guardian giant', th: 'ท้าวเวสสุวรรณ' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['protection', 'money', 'work'],
     kept: 'both',
     temple: true,
@@ -112,7 +112,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'bia-kae',
     names: { en: 'Bia kae, the sealed cowrie', th: 'เบี้ยแก้' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['protection'],
     kept: 'worn',
     temple: true,
@@ -131,7 +131,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'sai-sin',
     names: { en: 'Sai sin, the blessed thread', th: 'สายสิญจน์' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['protection', 'luck', 'health'],
     kept: 'worn',
     temple: true,
@@ -147,7 +147,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'ganesha',
     names: { en: 'Ganesha pendant or image', th: 'พระพิฆเนศ' },
-    traditions: ['indian', 'thai'],
+    origins: ['indian', 'thai'],
     uses: ['study', 'work', 'luck'],
     kept: 'both',
     temple: true,
@@ -163,7 +163,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'phra-rahu',
     names: { en: 'Phra Rahu, the god of eclipses', th: 'พระราหู' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['protection', 'luck'],
     kept: 'both',
     temple: true,
@@ -179,7 +179,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'kuman-thong',
     names: { en: 'Kuman Thong, the golden boy', th: 'กุมารทอง' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['luck', 'money', 'protection'],
     kept: 'home',
     temple: true,
@@ -199,7 +199,7 @@ export const THAI_CHARMS: readonly Charm[] = [
   {
     id: 'palad-khik',
     names: { en: 'Palad khik, the phallus charm', th: 'ปลัดขิก' },
-    traditions: ['thai'],
+    origins: ['thai'],
     uses: ['protection', 'money', 'luck'],
     kept: 'both',
     temple: true,

@@ -69,7 +69,8 @@ const JIE_NAME: Record<number, string> = {
 
 // ---------- 용신 ----------
 
-/** Under this share of the weighted points, a chart has less than one full character (10 of 90) of an element. */
+/** One full character's weight. Under it the chart nearly lacks the element. In points, not percent: a chart with
+ *  no birth hour has 70 points in all, not 90, so 10% of it would be less than one character. */
 const CLIMATE_LACK = 10
 
 function yongsinOf(pillars: SimplePillar[], base: ChartResult): Yongsin {
@@ -90,9 +91,10 @@ function yongsinOf(pillars: SimplePillar[], base: ChartResult): Yongsin {
   // would balance it: fire for a cold month or water for a hot one, asked for by the book's list for this
   // stem and month, and holding less than one of the eight characters' weight.
   const need: Element | null = cold ? 'Fire' : hot ? 'Water' : null
-  const needPercent = need ? base.analysis.elements.find((e) => e.key === need)!.percent : 0
+  const needed = need ? base.analysis.elements.find((e) => e.key === need)! : null
+  const needPercent = needed?.percent ?? 0
   const onList = !!need && johu.some((x) => STEM_INFO[x].element === need)
-  const climateLeads = !!need && onList && needPercent < CLIMATE_LACK
+  const climateLeads = !!needed && onList && needed.points < CLIMATE_LACK
   const method: Yongsin['method'] = climateLeads ? '조후' : '억부'
   const johuEl = climateLeads ? need! : STEM_INFO[johu[0]].element
   const yongsin = climateLeads ? need! : eokbu

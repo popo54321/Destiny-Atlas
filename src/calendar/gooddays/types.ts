@@ -57,6 +57,11 @@ export interface ArtDay {
   /** Best time of day, where the art has one, in plain words. */
   best?: string
   /**
+   * For a day that may be used but has no hour above the rest, and so no `best`: a whole sentence with
+   * the hours to use all the same (ROADMAP J69). Never counted, and never on a day to avoid.
+   */
+  anyTime?: string
+  /**
    * The whole day broken into the art's own time slots, each rated for the
    * purpose, in time order from 00:00 to 24:00. Missing when the art has no
    * hour system; then slotsNote says why.
@@ -115,6 +120,7 @@ export const hm = (minutes: number) => `${pad2(Math.floor((((minutes % 1440) + 1
 export class Tally {
   score = 0
   blocked = false
+  private held: number | null = null
   reasons: string[] = []
   warnings: string[] = []
   bans: string[] = []
@@ -134,6 +140,11 @@ export class Tally {
     this.warnings.push(text)
     this.bans.push(text)
   }
+  /** The day is Fair at most, whatever else it has, and this says why before anything else. `points` come off after that. */
+  hold(text: string, points = 0) {
+    this.held = Math.max(this.held ?? 0, points)
+    this.warnings.unshift(text)
+  }
   /**
    * Put the reasons in the order of what they counted for, so the first one is what earned the
    * grade (the short cards show only the first). Bans come first among the warnings; ties stay as written.
@@ -144,6 +155,7 @@ export class Tally {
     this.warnings.sort((a, b) => weight(b) - weight(a))
   }
   done(art: ArtId, cut: [number, number, number], extra: Partial<ArtDay> = {}): ArtDay {
+    if (this.held !== null) this.score = Math.min(this.score, 0) - this.held
     return { art, score: this.blocked ? -99 : round1(this.score), grade: gradeOf(this.score, this.blocked, cut), reasons: this.reasons, warnings: this.warnings, ...(this.bans.length ? { bans: this.bans } : {}), ...extra }
   }
 }

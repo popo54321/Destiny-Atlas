@@ -349,9 +349,9 @@
         {
           "art": "ninestar",
           "term": "Your star sits in the south-east square of the month’s board",
-          "text": "Deals, travel and partnerships are favoured, and your good name spreads. Say yes to the right invitations.",
+          "text": "Deals, travel and partnerships are favoured, and your good name spreads. Say yes to the right invitations. Plans may break off or move, so keep a spare date. This lifts on 7 Dec 2027.",
           "title": "A time of growth and connection",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 1,
@@ -422,7 +422,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 2,
       "hard": 3,
       "label": "November 2027",
       "month": 11,
@@ -504,9 +504,9 @@
         "year": 2027
       },
       "term": "New Nine Star year from 立春: your star moves to the south square",
-      "text": "You are more visible, for good and bad, and hidden things come out. Stay honest and steer clear of quarrels.",
+      "text": "You are more visible, for good and bad, and hidden things come out. Stay honest and steer clear of quarrels. Trouble is more likely to come from other people, so get promises in writing and don’t rest a big decision on someone else’s word. This lifts on 4 Feb 2028.",
       "title": "For the year: a time in the spotlight",
-      "tone": "mixed"
+      "tone": "hard"
     },
     {
       "art": "saju",
@@ -1476,9 +1476,9 @@
         {
           "art": "ninestar",
           "term": "Your star sits in the north-west square of the month’s board",
-          "text": "Work grows and people above you notice your effort. Push ahead, but watch for overwork.",
+          "text": "Work grows and people above you notice your effort. Push ahead, but watch for overwork. Plans may break off or move, so keep a spare date. This lifts on 6 May 2027.",
           "title": "A busy, productive time",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "health": -1,
             "work": 2
@@ -1547,7 +1547,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
       "label": "April 2027",
       "month": 4,
@@ -1925,9 +1925,9 @@
         {
           "art": "ninestar",
           "term": "Your star sits in the south square of the month’s board",
-          "text": "You are more visible, for good and bad, and hidden things come out. Stay honest and steer clear of quarrels.",
+          "text": "You are more visible, for good and bad, and hidden things come out. Stay honest and steer clear of quarrels. Trouble is more likely to come from other people, so get promises in writing and don’t rest a big decision on someone else’s word. This lifts on 8 Aug 2027.",
           "title": "A time in the spotlight",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
             "work": 1
           }
@@ -1996,7 +1996,7 @@
         }
       ],
       "good": 1,
-      "hard": 1,
+      "hard": 2,
       "label": "July 2027",
       "month": 7,
       "together": {
@@ -2527,9 +2527,9 @@
         {
           "art": "ninestar",
           "term": "Your star sits in the south-east square of the month’s board",
-          "text": "Deals, travel and partnerships are favoured, and your good name spreads. Say yes to the right invitations.",
+          "text": "Deals, travel and partnerships are favoured, and your good name spreads. Say yes to the right invitations. Plans may break off or move, so keep a spare date. This lifts on 7 Dec 2027.",
           "title": "A time of growth and connection",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 1,
@@ -2600,7 +2600,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 2,
       "hard": 3,
       "label": "November 2027",
       "month": 11,
@@ -3221,9 +3221,9 @@
         {
           "art": "ninestar",
           "term": "ดาวของคุณอยู่ช่องตะวันออกเฉียงใต้ในผังของเดือน",
-          "text": "เรื่องเจรจา เดินทาง และหุ้นส่วนไปได้ดี คนเริ่มรู้จักคุณมากขึ้น งานไหนใช่ก็รับไว้",
+          "text": "เรื่องเจรจา เดินทาง และหุ้นส่วนไปได้ดี คนเริ่มรู้จักคุณมากขึ้น งานไหนใช่ก็รับไว้ แผนอาจล้มหรือเลื่อน เผื่อวันสำรองไว้ด้วย พ้นช่วงนี้วันที่ 7 ธ.ค. 2570",
           "title": "ช่วงเติบโตและได้รู้จักคน",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 1,
@@ -3294,7 +3294,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 2,
       "hard": 3,
       "label": "พฤศจิกายน 2570",
       "month": 11,
@@ -3376,9 +3376,9 @@
         "year": 2027
       },
       "term": "ปีใหม่ของเก้าดาวเริ่มที่ 立春 ดาวของคุณย้ายไปช่องใต้",
-      "text": "คนเห็นคุณมากขึ้น ทั้งข้อดีและข้อเสีย เรื่องที่ปิดไว้อาจมีคนรู้ ซื่อตรงไว้และอย่าทะเลาะกับใคร",
+      "text": "คนเห็นคุณมากขึ้น ทั้งข้อดีและข้อเสีย เรื่องที่ปิดไว้อาจมีคนรู้ ซื่อตรงไว้และอย่าทะเลาะกับใคร ระวังปัญหาที่มาจากคนอื่น ตกลงอะไรให้เขียนไว้ และอย่าตัดสินใจเรื่องใหญ่จากคำพูดของคนอื่นอย่างเดียว พ้นช่วงนี้วันที่ 4 ก.พ. 2571",
       "title": "ทั้งปีเป็นช่วงอยู่ในสายตาคน",
-      "tone": "mixed"
+      "tone": "hard"
     },
     {
       "art": "saju",
@@ -4348,9 +4348,9 @@
         {
           "art": "ninestar",
           "term": "ดาวของคุณอยู่ช่องตะวันตกเฉียงเหนือในผังของเดือน",
-          "text": "งานเพิ่มขึ้นและผู้ใหญ่เห็นว่าคุณตั้งใจ เดินหน้าได้เลย แต่ระวังหักโหม",
+          "text": "งานเพิ่มขึ้นและผู้ใหญ่เห็นว่าคุณตั้งใจ เดินหน้าได้เลย แต่ระวังหักโหม แผนอาจล้มหรือเลื่อน เผื่อวันสำรองไว้ด้วย พ้นช่วงนี้วันที่ 6 พ.ค. 2570",
           "title": "ช่วงงานยุ่งและได้ผล",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "health": -1,
             "work": 2
@@ -4419,7 +4419,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
       "label": "เมษายน 2570",
       "month": 4,
@@ -4797,9 +4797,9 @@
         {
           "art": "ninestar",
           "term": "ดาวของคุณอยู่ช่องใต้ในผังของเดือน",
-          "text": "คนเห็นคุณมากขึ้น ทั้งข้อดีและข้อเสีย เรื่องที่ปิดไว้อาจมีคนรู้ ซื่อตรงไว้และอย่าทะเลาะกับใคร",
+          "text": "คนเห็นคุณมากขึ้น ทั้งข้อดีและข้อเสีย เรื่องที่ปิดไว้อาจมีคนรู้ ซื่อตรงไว้และอย่าทะเลาะกับใคร ระวังปัญหาที่มาจากคนอื่น ตกลงอะไรให้เขียนไว้ และอย่าตัดสินใจเรื่องใหญ่จากคำพูดของคนอื่นอย่างเดียว พ้นช่วงนี้วันที่ 8 ส.ค. 2570",
           "title": "ช่วงอยู่ในสายตาคน",
-          "tone": "mixed",
+          "tone": "hard",
           "topics": {
             "work": 1
           }
@@ -4868,7 +4868,7 @@
         }
       ],
       "good": 1,
-      "hard": 1,
+      "hard": 2,
       "label": "กรกฎาคม 2570",
       "month": 7,
       "together": {
@@ -5399,9 +5399,9 @@
         {
           "art": "ninestar",
           "term": "ดาวของคุณอยู่ช่องตะวันออกเฉียงใต้ในผังของเดือน",
-          "text": "เรื่องเจรจา เดินทาง และหุ้นส่วนไปได้ดี คนเริ่มรู้จักคุณมากขึ้น งานไหนใช่ก็รับไว้",
+          "text": "เรื่องเจรจา เดินทาง และหุ้นส่วนไปได้ดี คนเริ่มรู้จักคุณมากขึ้น งานไหนใช่ก็รับไว้ แผนอาจล้มหรือเลื่อน เผื่อวันสำรองไว้ด้วย พ้นช่วงนี้วันที่ 7 ธ.ค. 2570",
           "title": "ช่วงเติบโตและได้รู้จักคน",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 1,
@@ -5472,7 +5472,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 3,
+      "good": 2,
       "hard": 3,
       "label": "พฤศจิกายน 2570",
       "month": 11,

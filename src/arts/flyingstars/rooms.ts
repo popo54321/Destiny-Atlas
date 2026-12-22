@@ -4,7 +4,7 @@
 // Sources are listed in HANDOVER, "Your rooms on the plan".
 import { solarYearMonth, type Star } from '../../core/luoshu/index.ts'
 import { FLIGHT, natalChart, norm, periodAt, timely, yearOverlay, type KuaProfile, type MansionStar, type Palace } from './flyingstars.ts'
-import { homeAdvice, homeChart, readSectors, yearNoBuilding, type Home, type Sector } from './home.ts'
+import { hasFive, homeAdvice, homeChart, readSectors, yearNoBuilding, type Home, type Sector } from './home.ts'
 import { ROOM_KINDS, type HomeAdvice, type RoomKind, type RoomPlan } from './home.types.ts'
 import { cellKind, type CellKind } from './plainView.ts'
 
@@ -83,7 +83,9 @@ export function roomFacts(home: Home, kua: KuaProfile, today: Date): RoomFacts[]
   return placedRooms(home.rooms).map(({ kind, at }) => {
     const s = sectors.find((x) => x.palace === at)!
     const cell = cellKind(s, at)
-    const grade = roomGrade(kind, cell)
+    // A bedroom beside a 5 is never "one of the best": the home's own answer goes elsewhere (homeAdvice).
+    const graded = roomGrade(kind, cell)
+    const grade = kind === 'bedroom' && graded === 'good' && hasFive(s) ? 'fine' : graded
     const best = kind === 'bedroom' ? (advice.careful.sleep ? advice.sleepAlt : advice.sleep) : kind === 'desk' ? advice.work : null
     const turn = (TURN[kind] ?? []).map((m) => kua.dirs[m]).filter((p) => (kind === 'bedroom' ? p !== 'W' : p !== a.taiSui.palace))
     return {
@@ -123,10 +125,11 @@ export function twoFronts(home: Home, kua: KuaProfile, today: Date): TwoFronts |
   const a = yearOverlay(solarYearMonth(today.getTime()).year).afflictions
   const [c1, c2] = [homeChart(home), natalChart(home.period, norm(home.entrance))]
   const [s1, s2] = [readSectors(c1, now), readSectors(c2, now)]
-  const both = (want: readonly CellKind[]) => FLIGHT.filter((p) => p !== 'C' && [s1, s2].every((ss) => want.includes(cellKind(ss.find((s) => s.palace === p)!, p))))
+  const both = (want: readonly CellKind[], ok: (s: Sector) => boolean = () => true) =>
+    FLIGHT.filter((p) => p !== 'C' && [s1, s2].every((ss) => { const s = ss.find((x) => x.palace === p)!; return want.includes(cellKind(s, p)) && ok(s) }))
   return {
     same: FLIGHT.every((p) => c1.mountainStars[p] === c2.mountainStars[p] && c1.facingStars[p] === c2.facingStars[p]),
-    sleep: both(['rest', 'both']),
+    sleep: both(['rest', 'both'], (s) => !hasFive(s)),
     work: both(['money', 'both', 'touchy']),
     quiet: both(['weak']),
     balcony: homeAdvice(s1, kua, a, now),

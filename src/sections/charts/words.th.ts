@@ -10,6 +10,8 @@ export const TH: ChartsSectionWords = {
   readingsNote: 'ดวงของคุณในแต่ละศาสตร์ แบบอ่านง่าย',
   yearAhead: 'ดวง 12 เดือน',
   theNextTwelveMonths: 'เดือนไหนดี เดือนไหนต้องระวัง',
+  shortReadings: 'คำทำนายสั้นๆ',
+  shortReadingsNote: 'ศาสตร์เล็กๆ จากหลายที่ เช่น เลข 7 ตัว และวันเกิดแบบมายา',
   compatibility: 'ดวงคู่',
   compareTwoSavedPeople: 'เทียบดวงของสองคน ทั้งแฟน เพื่อน และหุ้นส่วน',
   goodDays: 'หาฤกษ์',

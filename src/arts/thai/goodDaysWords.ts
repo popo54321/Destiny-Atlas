@@ -36,9 +36,13 @@ export interface ThaiGdWords {
   noCremationFriday: string
   phaophi15: string
   reukSuits: (r: Reuk) => string
+  /** ทลิทโทฤกษ์ for a new car. */
+  reukInstalments: string
   reukHarsh: (r: Reuk) => string
   reukPlain: (r: Reuk) => string
   best: (o: { from: string; to: string; night: boolean; index: number; planet: DayPlanet; why: string[] }) => string
+  /** The time of a day on which no watch stands out; `harsh` when the Moon is in a harsh ฤกษ์ all through it. */
+  anyTime: (o: { from: string; to: string; harsh: boolean }) => string
   rahuNightBad: string
   rahuNightGood: (place: Taksa) => string
   /** The same, as a note on a watch of that night. */
@@ -79,9 +83,11 @@ export const THAI_GD_EN: ThaiGdWords = {
   noCremationFriday: 'Custom says no cremation on a Friday (ห้ามเผาศพวันศุกร์).',
   phaophi15: 'เผาผี 15: cremation is avoided on the 15th of the moon.',
   reukSuits: (r) => `In the morning the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}), which suits this purpose.`,
+  reukInstalments: `In the morning the Moon gives ${S.REUK_TH.thalittho} (${REUK_TEXT.thalittho}), which suits a car bought on instalments. If you pay in full it adds nothing.`,
   reukHarsh: (r) => `In the morning the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}), one of the three harsh ฤกษ์.`,
   reukPlain: (r) => `In the morning the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}).`,
   best: (o) => `${o.from}–${o.to} (${o.night ? 'night' : 'day'} watch ${o.index}, ruled by ${DAY_PLANET_TH[o.planet]} ${DAY_PLANET_EN[o.planet]}${o.why.length ? `: ${o.why.join(', ')}` : ''})`,
+  anyTime: (o) => (o.harsh ? `The Moon is in a harsh spot for most of the day. If you go ahead, ${o.from}–${o.to} is the best there is.` : `No hour stands out. If you go ahead, any time from ${o.from} to ${o.to} is equally fine.`),
   rahuNightBad: 'From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.',
   rahuNightGood: (place) => `From 18:00 it is Wednesday night, the time of Rahu, your ${place} planet: a good evening for you.`,
   rahuTimeBad: "Wednesday night, the time of your กาลกิณี planet Rahu",
@@ -124,6 +130,7 @@ export const THAI_GD_PLAIN_EN: ThaiGdWords = {
   noCremationFriday: withTerm('Thai custom says no cremation on a Friday.', 'ห้ามเผาศพวันศุกร์'),
   phaophi15: withTerm('Cremation is avoided on the 15th day of the moon.', 'เผาผี 15'),
   reukSuits: (r) => withTerm(`The Moon this morning suits this: ${REUK_TEXT[r].split(': ')[1]}.`, S.REUK_TH[r]),
+  reukInstalments: withTerm('The Moon this morning suits a car bought on instalments. If you pay in full it adds nothing.', S.REUK_TH.thalittho),
   reukHarsh: (r) => withTerm(`The Moon this morning is in a harsh spot: ${REUK_TEXT[r].split(': ')[1]}.`, `${S.REUK_TH[r]}, ฤกษ์ร้าย`),
   reukPlain: (r) => withTerm(`The Moon this morning brings ${REUK_TEXT[r].split(': ')[1]}.`, S.REUK_TH[r]),
   best: (o) =>

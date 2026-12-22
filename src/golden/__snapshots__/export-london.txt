@@ -24,7 +24,7 @@ This document was made by London 1987's divination app (Holy Moo), which works o
 - Zi Wei Dou Shu 紫微斗數: This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead). Ages are nominal (虛歲); 流月 by the 斗君 rule; 流日 counted from the month palace.
 - Feng shui Flying Stars 玄空飛星: Shen school (沈氏玄空) for the stars, with replacement charts (替卦) past 4.5° from a mountain's middle; Eight Mansions (八宅) for the Gua number (Gua 5 counts as 2 for men, 8 for women); years from 立春, months from the 節 solar terms; the daily star (日家紫白) switches at the 甲子 day nearest each solstice.
 - Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice, with the leap (閏) of Japanese almanacs: when two switches are 240 days apart, the count turns 30 days early, on a 甲午 day; 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
-- Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
+- Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds less than the weight of one full character (10 points) of Fire, or a 巳午未 month chart of Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
 - Western astrology: Tropical zodiac; Placidus houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points. Annual profections (one sign for each birthday, from the rising sign) and lots use whole-sign houses, whatever the choice above.
@@ -58,7 +58,7 @@ Ten Gods share: Eating God 20%, Direct Resource 14.44%, Rob Wealth 13.33%, Frien
 Day Master strength: Weak (42.22% support; month 戌 Earth, 休)
 Favourable elements: Wood, Fire. Unfavourable: Earth, Metal, Water
 Pattern: 食神格 Eating God pattern
-Symbolic stars: 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 亡神 Death God in hour; 福星貴人 Fortune Star in month; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in day; 天羅地網 Heaven and Earth Net in month; 天羅地網 Heaven and Earth Net in hour; 日德 Day Virtue in day
+Symbolic stars: 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 亡神 Death God in hour; 福星貴人 Fortune Star in month; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in day; 日德 Day Virtue in day
 Void branches (空亡): by day 子丑, by year 戌亥
 Interactions inside the chart: 六合 卯戌 combine (Fire) (year+month); 六害 卯辰 harm (year+day); 六沖 戌辰 clash (month+day); 半合 亥卯 half Wood frame (hour+year)
 Palaces: 胎元 辛丑 壁上土; 胎息 辛酉 石榴木; 命宮 戊申 大驿土; 身宮 庚戌 钗钏金
@@ -113,7 +113,7 @@ Element mix: Wood 17.78%, Fire 24.44%, Earth 31.11%, Metal 17.78%, Water 8.89%. 
 
 Eating God pattern. No month-branch stem is revealed, so the main qi 戊 gives the Eating God pattern (食神格).
 
-An Eating God pattern: talented, easy-going and expressive. Creative work, food, teaching and anything you enjoy suit you, and what you make tends to turn into income.
+You are talented, easy-going and expressive. Giving out ideas and talent all day tires you, so rest between projects.
 
 #### Your Ten Gods profile 十神
 
@@ -126,7 +126,7 @@ The Ten Gods describe the roles in your life: friends, output, money, authority 
 
 #### Career and wealth 事業 · 財運
 
-Strong Output: creative, technical, teaching or performing work where your skills are visible.
+Strong Output, but its element is one to go easy on. Work that suits you: a job with time to learn and rest, as creating or performing all day tires you.
 
 Industries that carry your useful elements: Wood: education, publishing, writing, design, fashion and textiles, plants and wellness, social work. Fire: media, marketing, technology and electronics, energy, food and restaurants, beauty, entertainment.
 
@@ -134,7 +134,7 @@ Money is Fire controlling Metal. Wealth is not your useful element, so build ski
 
 #### Love and relationships 婚姻 · 感情
 
-Your spouse star is Direct Officer (正官) and Seven Killings (七杀), which makes up 9% of the chart. It is present in moderate amounts, which suits a steady partnership.
+Your spouse star is Direct Officer (正官) and Seven Killings (七杀), which makes up 9% of the chart. It is present in moderate amounts, but its element is one to go easy on, so choose a partner who supports you in return.
 
 Your spouse palace is 辰 Dragon, Earth. Its element is not one of your useful elements, so give and take in the relationship matters.
 
@@ -157,12 +157,10 @@ Each pillar stands for a part of life. The Ten God on each pillar colours that a
 
 #### Symbolic stars 神煞
 
-You have 8 helpful stars and 3 to handle with care. Stars add detail; they never outweigh the balance of elements.
+You have 6 helpful stars and 1 to handle with care. Stars add detail; they never outweigh the balance of elements.
 
 Void (空亡) falls on your month pillar (戌) and hour pillar (亥). What that pillar stands for can feel empty or delayed until a year or luck pillar fills it.
 
-- Nobleman 天乙貴人, hour pillar (亥): Helpful people appear when needed.
-- Tai Ji Nobleman 太極貴人, year pillar (卯): Interest in philosophy, religion and deep study.
 - Nobleman 天乙貴人, hour pillar (亥): Helpful people appear when needed.
 - Tai Ji Nobleman 太極貴人, year pillar (卯): Interest in philosophy, religion and deep study.
 - Fortune Star 福星貴人, month pillar (戌): Comfort and blessings in daily life.
@@ -170,8 +168,6 @@ Void (空亡) falls on your month pillar (戌) and hour pillar (亥). What that 
 - Monthly Virtue 月德貴人, day pillar (辰): Kindness returned; quiet protection.
 - Day Virtue 日德, day pillar (辰): Kind nature and good conduct.
 - Death God 亡神, hour pillar (亥): Scheming or hidden worries; keep plans careful.
-- Heaven and Earth Net 天羅地網, month pillar (戌): Feeling caught or delayed; patience pays.
-- Heaven and Earth Net 天羅地網, hour pillar (亥): Feeling caught or delayed; patience pays.
 
 #### Combinations and clashes in your chart 刑沖合害
 
@@ -507,7 +503,7 @@ Overall the strongest sectors are south, north-west and west; the weakest are no
 
 Eight Mansions check: the house sits in south-west, so it is a West house (宅卦 2). You are West group, so it suits you. Its back is your 伏位 Stability side and its front your 生氣 Life Breath side.
 
-Rooms that suit both your Gua and the stars: for sleep, north-east; for work, north-west.
+The stars and your Gua together: sleep in the north-east, which is also one of your good directions. Work in the north-west, which is also one of your good directions.
 
 #### Family house: this year (from 4 February 2026) 2026 流年 (mixed)
 
@@ -587,12 +583,12 @@ Day star 日命星: 五黄土星 (Five Yellow Earth)
 Tilt palace 傾斜宮: 離宮 (south)
 Birth month board: C 9, NW 1, W 2, NE 3, S 4, N 5, SW 6, E 7, SE 8
 Year from 4 Feb 2026: centre 一白水星, my star in north-east; best none; good none; avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺); not so good, teachers differ: north-west (月命的殺), west (定位対冲) and south-east (月命殺)
-Year from 4 Feb 2027: centre 九紫火星, my star in south; best none; good north-west; avoid north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺); not so good, teachers differ: east (定位対冲)
+Year from 4 Feb 2027: centre 九紫火星, my star in south; best none; good north-west; avoid north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺); not so good, teachers differ: east (定位対冲); my star is under 暗剣殺
 Month 子 (from 7 Dec): centre 七赤金星, my star in south-west; best north; avoid west (暗剣殺, 月命殺), north-east (本命的殺), south (月破), south-west (本命殺) and east (五黄殺, 月命的殺); not so good, teachers differ: south-east (定位対冲)
 Month 丑 (from 6 Jan): centre 六白金星, my star in east; best none; avoid north-west (暗剣殺), west (本命的殺), south-west (月破, 月命的殺), east (本命殺) and south-east (五黄殺); not so good, teachers differ: north-east (月命殺) and south (定位対冲)
 Month 寅 (from 4 Feb): centre 五黄土星, my star in south-east; best east; avoid north-west (本命的殺), south-west (月破) and south-east (本命殺); not so good, teachers differ: south (月命殺) and north (月命的殺)
 Month 卯 (from 6 Mar): centre 四緑木星, my star in centre; best none; avoid north-west (五黄殺), west (月破) and south-east (暗剣殺); not so good, teachers differ: south (月命的殺) and north (月命殺, 定位対冲)
-Month 辰 (from 5 Apr): centre 三碧木星, my star in north-west; best none; avoid north-west (本命殺, 月破, 定位対冲), west (五黄殺), east (暗剣殺) and south-east (本命的殺); not so good, teachers differ: north-east (月命的殺) and south-west (月命殺)
+Month 辰 (from 5 Apr): centre 三碧木星, my star in north-west; best none; avoid north-west (本命殺, 月破, 定位対冲), west (五黄殺), east (暗剣殺) and south-east (本命的殺); not so good, teachers differ: north-east (月命的殺) and south-west (月命殺); my star is under 月破
 Month 巳 (from 5 May): centre 二黒土星, my star in west; best none; avoid north-west (月破), west (本命殺, 月命的殺), north-east (五黄殺), south-west (暗剣殺, 定位対冲) and east (本命的殺, 月命殺)
 
 ### Profile reading
@@ -647,11 +643,17 @@ Stars you feed (九紫火星) are good too, though you give more. Stars in a con
 
 The Nine Star Ki year runs from 4 February 2026 to 3 February 2027, with 一白水星 (One White Water) in the centre. This year your star sits in the North-east (艮宮): change. Jobs, homes and plans may shift, and old matters end so new ones can begin. Use it to reset rather than hold on.
 
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 九紫火星 (Nine Purple Fire): attention and things coming out into the open.
+
 No direction is fully lucky for you this year, so keep moves small. Avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺) most of all. Some teachers also avoid north-west (月命的殺), west (定位対冲) and south-east (月命殺).
 
-#### Next year: 2027 to 2028 2027年 · 九紫火星年 (mixed)
+#### Next year: 2027 to 2028 2027年 · 九紫火星年 (challenging)
 
 The Nine Star Ki year runs from 4 February 2027 to 3 February 2028, with 九紫火星 (Nine Purple Fire) in the centre. This year your star sits in the South (離宮): fame and exposure. You are seen, both good and bad, and secrets come out. Good for recognition, bad for disputes; stay honest.
+
+Your own star is under 暗剣殺. Trouble is more likely to come from other people, so get promises in writing and don’t rest a big decision on someone else’s word. This lifts on 4 February 2028.
+
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 八白土星 (Eight White Earth): changes around you that move your own plans.
 
 Good directions to move, travel or face: north-west. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺). Some teachers also avoid east (定位対冲).
 
@@ -663,14 +665,14 @@ Each solar month starts on a fixed solar term (about the 4th to 8th of the Weste
 - From 6 Jan 2027 (丑 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
 - From 4 Feb 2027 (寅 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
 - From 6 Mar 2027 (卯 month, 四緑木星 centre): centre palace, a turning point. Good: south-west.
-- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. No lucky direction, so keep trips short.
+- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. No lucky direction, so keep trips short. Plans may move, so keep a spare date.
 - From 5 May 2027 (巳 month, 二黒土星 centre): west palace, harvest and enjoyment. Good: south-east.
 - From 6 Jun 2027 (午 month, 一白水星 centre): north-east palace, change. No lucky direction, so keep trips short.
-- From 7 Jul 2027 (未 month, 九紫火星 centre): south palace, fame and exposure. Good: north-west.
+- From 7 Jul 2027 (未 month, 九紫火星 centre): south palace, fame and exposure. Good: north-west. Get promises in writing.
 - From 7 Aug 2027 (申 month, 八白土星 centre): north palace, rest and the lowest point of the cycle. Good: west.
 - From 8 Sep 2027 (酉 month, 七赤金星 centre): south-west palace, groundwork. Best: north.
 - From 8 Oct 2027 (戌 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
-- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
+- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east. Plans may move, so keep a spare date.
 
 #### Practical advice 開運
 
@@ -678,7 +680,7 @@ Your star colour is green; wearing or placing it in your home palace, the south-
 
 This year has no fully lucky direction for you, so keep trips short and avoid moving house if you can.
 
-Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months.
+Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months. For about a month from 7 July 2027, both are good towards the north-west.
 
 Nine Star Ki directions are measured from where you sleep: 30° each for north, south, east and west, and 60° each for the four corners.
 
@@ -843,7 +845,7 @@ Keep a steady saving habit; your chart rewards patience more than speculation.
 
 The day branch 진(辰) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 식신(食神), which suggests an easy-going, caring partner and a comfortable home life.
 
-Your spouse star (배우자성) as a woman is 관성, above all 정관 (正官). It appears in 일주 (day pillar) and 시주 (hour pillar). Close to the day pillar, so partnership is central to your life.
+Your spouse star (배우자성) as a woman is 관성, above all 정관 (正官). It appears in 일주 (day pillar) and 시주 (hour pillar).
 
 Your spouse palace is touched by 해 (卯辰 harm), 충 (戌辰 clash) and 원진 (辰亥 resentment). Expect some friction or change at home; space, patience and clear roles help the bond last.
 
@@ -865,8 +867,8 @@ Ages: Korea moved to 만 나이 (international age, counted from birth) for law 
 
 You are now in the 갑인(甲寅) 대운 (2019 to 2029): 좋음 (good).
 
-- 1989 to 1999, 만 1 / 세는나이 3: 신해(辛亥), 정재(正財) over 편관(偏官), 절(絕). Salary, savings and careful management; pressure, challenge, power and risk, and a lover. 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
-- 1999 to 2009, 만 11 / 세는나이 13: 임자(壬子), 편관(偏官) over 정관(正官), 태(胎). Pressure, challenge, power and risk, and a lover; post, title, rules and reputation, and the husband. 좋음 (good). 천간합: 壬–丁 combine (Wood) with your 년주; 형: 子–卯 punishment (rude) with your 년주; 천간충: 壬–丙 clash with your 일주; 반합: 子辰 half Water frame with your 일주.
+- 1989 to 1999, 만 1 / 세는나이 3: 신해(辛亥), 정재(正財) over 편관(偏官), 절(絕). Salary, savings and careful management; pressure, challenge, power and risk, and someone intense or unexpected. 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
+- 1999 to 2009, 만 11 / 세는나이 13: 임자(壬子), 편관(偏官) over 정관(正官), 태(胎). Pressure, challenge, power and risk, and someone intense or unexpected; post, title, rules and reputation, and the husband. 좋음 (good). 천간합: 壬–丁 combine (Wood) with your 년주; 형: 子–卯 punishment (rude) with your 년주; 천간충: 壬–丙 clash with your 일주; 반합: 子辰 half Water frame with your 일주.
 - 2009 to 2019, 만 21 / 세는나이 23: 계축(癸丑), 정관(正官) over 상관(傷官), 양(養). Post, title, rules and reputation, and the husband; sharp expression, rebellion, performance and new ideas. 보통 (mixed). 천간충: 癸–丁 clash with your 년주; 형: 丑–戌 punishment (bullying) with your 월주; 파: 丑–辰 destruction with your 일주.
 - 2019 to 2029, 만 31 / 세는나이 33: 갑인(甲寅), 편인(偏印) over 편인(偏印), 장생(長生). Unusual knowledge, intuition, spirituality and specialist skills; unusual knowledge, intuition, spirituality and specialist skills. 좋음 (good). 천간충: 甲–庚 clash with your 월주; 천간합: 甲–己 combine (Earth) with your 시주; 육합: 寅–亥 combine (Wood) with your 시주; 파: 寅–亥 destruction with your 시주; 방합: Completes 寅卯辰 Wood frame with your 년주 and 일주.
 - 2029 to 2039, 만 41 / 세는나이 43: 을묘(乙卯), 정인(正印) over 정인(正印), 목욕(沐浴). Study, mother, documents, licences, property and protection; study, mother, documents, licences, property and protection. 좋음 (good). 천간합: 乙–庚 combine (Metal) with your 월주; 육합: 卯–戌 combine (Fire) with your 월주; 해: 卯–辰 harm with your 일주; 반합: 卯亥 half Wood frame with your 시주.
@@ -883,6 +885,8 @@ Your 일간 is at the 제왕(帝旺) stage this year: at the peak: strong will a
 With your chart: 파: 午–卯 destruction with your 년주; 반합: 午戌 half Fire frame with your 월주.
 
 Its stem brings 화(火), your 한신 (neither good nor bad for you); its branch brings 화(火), your 한신 (neither good nor bad for you). Overall: 보통 (mixed).
+
+In the Korean count 2026 ends on 3 February 2027, so for new plans go by 2027.
 
 It is your 눌삼재 (三災, the three-year misfortune cycle). Be careful with risk, contracts and travel that year, but it is nothing to fear.
 
@@ -909,7 +913,7 @@ Your next 삼재 years: 2025 들삼재, 2026 눌삼재 and 2027 날삼재.
 - 2028 무신(戊申), 원숭이 year (세는나이 42): 식신(食神) over 편재(偏財), so talent, food, enjoyment, steady creative output and health; and big money, business, trading and travel. 12운성 병(病); 12신살 겁살 (by year branch). Overall 주의 (needs care). 해: 申–亥 harm with your 시주; 원진: 申–卯 resentment with your 년주.
 - 2029 기유(己酉), 닭 year (세는나이 43): 상관(傷官) over 정재(正財), so sharp expression, rebellion, performance and new ideas; and salary, savings and careful management. 12운성 사(死); 12신살 재살 (by year branch). Overall 주의 (needs care). 충: 酉–卯 clash with your 년주; 해: 酉–戌 harm with your 월주; 육합: 酉–辰 combine (Metal) with your 일주.
 - 2030 경술(庚戌), 개 year (세는나이 44): 편재(偏財) over 식신(食神), so big money, business, trading and travel; and talent, food, enjoyment, steady creative output and health. 12운성 묘(墓); 12신살 천살 (by year branch). Overall 주의 (needs care). 육합: 戌–卯 combine (Fire) with your 년주; 복음 (伏吟, same pillar): Same pillar as your month pillar (庚戌) with your 월주; 충: 戌–辰 clash with your 일주.
-- 2031 신해(辛亥), 돼지 year (세는나이 45): 정재(正財) over 편관(偏官), so salary, savings and careful management; and pressure, challenge, power and risk, and a lover. 12운성 절(絕); 12신살 지살 (by year branch). Overall 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
+- 2031 신해(辛亥), 돼지 year (세는나이 45): 정재(正財) over 편관(偏官), so salary, savings and careful management; and pressure, challenge, power and risk, and someone intense or unexpected. 12운성 절(絕); 12신살 지살 (by year branch). Overall 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
 
 #### Practical advice 개운법 開運法
 
@@ -1341,13 +1345,13 @@ Gemstones are often sold as remedies; this app does not recommend buying any. Th
 
 Fields: date weekday (vara) | sunrise–sunset | tithi | nakshatra | yoga | karana | Moon sign | lunar month (amanta) | Rahu Kalam | Yamaganda | Gulika | Abhijit muhurta | special days | quality for new starts at sunrise | for you (Tara Bala; Chandra Bala)
 
-- 2026-12-15 Tue Mangalavara | 07:59–15:51 | Shukla Shashthi until 15:50, then Shukla Saptami | Shatabhisha | Harshana until 08:08, then Vajra | Taitila until 15:50, then Garaja until 2026-12-16 04:38, then Vanija | Kumbha (Aquarius) | Margashirsha | 13:53–14:52 | 09:57–10:56 | 11:55–12:54 | 11:39–12:11 | Sankranti, Sun enters Dhanu 2026-12-16 04:55 | neutral | Naidhana tara destruction; Moon 12 from your Moon, weak Moon
+- 2026-12-15 Tue Mangalavara | 07:59–15:51 | Shukla Shashthi until 15:50, then Shukla Saptami | Shatabhisha | Harshana until 08:08, then Vajra | Taitila until 15:50, then Garaja until 2026-12-16 04:38, then Vanija | Kumbha (Aquarius) | Margashirsha | 13:53–14:52 | 09:57–10:56 | 11:55–12:54 | 11:39–11:55 | Sankranti, Sun enters Dhanu 2026-12-16 04:55 | neutral | Naidhana tara destruction; Moon 12 from your Moon, weak Moon
 - 2026-12-16 Wed Budhavara | 08:00–15:51 | Shukla Saptami until 17:16, then Shukla Ashtami | Shatabhisha until 08:32, then Purva Bhadrapada | Vajra until 08:16, then Siddhi until 2026-12-17 07:52, then Vyatipata | Vanija until 17:16, then Vishti until 2026-12-17 05:42, then Bava | Kumbha (Aquarius), Meena from 2026-12-17 03:43 | Margashirsha | 11:56–12:54 | 08:59–09:58 | 10:57–11:56 | not used on Wednesday | - | neutral (inauspicious yoga) | Naidhana tara destruction; Moon 12 from your Moon, weak Moon, then from 08:32 Mitra tara friend; Moon 12 from your Moon, weak Moon, then from 2026-12-17 03:43 Mitra tara friend; Moon 1 from your Moon, strong Moon
 - 2026-12-17 Thu Guruvara | 08:01–15:51 | Shukla Ashtami until 17:56, then Shukla Navami | Purva Bhadrapada until 10:01, then Uttara Bhadrapada | Vyatipata until 2026-12-18 06:48, then Variyana | Bava until 17:56, then Balava until 2026-12-18 05:57, then Kaulava | Meena (Pisces) | Margashirsha | 12:55–13:54 | 08:01–09:00 | 09:58–10:57 | 11:40–12:12 | - | neutral (inauspicious yoga) | Mitra tara friend; Moon 1 from your Moon, strong Moon, then from 10:01 Parama Mitra tara best friend; Moon 1 from your Moon, strong Moon
 - 2026-12-18 Fri Shukravara | 08:01–15:52 | Shukla Navami until 17:45, then Shukla Dashami | Uttara Bhadrapada until 10:40, then Revati | Variyana until 2026-12-19 05:05, then Parigha | Kaulava until 17:45, then Taitila until 2026-12-19 05:18, then Garaja | Meena (Pisces) | Margashirsha | 10:58–11:57 | 13:54–14:53 | 09:00–09:59 | 11:57–12:12 | - | neutral (Rikta (empty) tithi) | Parama Mitra tara best friend; Moon 1 from your Moon, strong Moon, then from 10:40 Janma tara birth star; Moon 1 from your Moon, strong Moon
 - 2026-12-19 Sat Shanivara | 08:02–15:52 | Shukla Dashami until 16:40, then Shukla Ekadashi | Revati until 10:28, then Ashwini | Parigha until 2026-12-20 02:40, then Shiva | Garaja until 16:40, then Vanija until 2026-12-20 03:48, then Vishti | Meena (Pisces), Mesha from 10:28 | Margashirsha | 10:00–10:58 | 12:56–13:55 | 08:02–09:01 | 11:41–12:13 | - | neutral (inauspicious yoga) | Janma tara birth star; Moon 1 from your Moon, strong Moon, then from 10:28 Sampat tara wealth; Moon 2 from your Moon, middling Moon
-- 2026-12-20 Sun Ravivara | 08:03–15:53 | Shukla Ekadashi until 14:45, then Shukla Dwadashi | Ashwini until 09:26, then Bharani until 2026-12-21 07:39, then Krittika | Shiva until 23:37, then Siddha | Vishti until 14:45, then Bava until 2026-12-21 01:30, then Balava | Mesha (Aries) | Margashirsha | 14:54–15:53 | 11:58–12:56 | 13:55–14:54 | 11:42–12:13 | Ekadashi | neutral (Vishti (Bhadra) karana) | Sampat tara wealth; Moon 2 from your Moon, middling Moon, then from 09:26 Vipat tara danger; Moon 2 from your Moon, middling Moon, then from 2026-12-21 07:39 Kshema tara well-being; Moon 2 from your Moon, middling Moon
-- 2026-12-21 Mon Somavara | 08:03–15:53 | Shukla Dwadashi until 12:06, then Shukla Trayodashi | Krittika until 2026-12-22 05:15, then Rohini | Siddha until 20:02, then Sadhya | Balava until 12:06, then Kaulava until 22:34, then Taitila | Mesha (Aries), Vrishabha from 13:06 | Margashirsha | 09:02–10:01 | 10:59–11:58 | 12:57–13:56 | 11:42–12:14 | Pradosha | good | Kshema tara well-being; Moon 2 from your Moon, middling Moon, then from 13:06 Kshema tara well-being; Moon 3 from your Moon, strong Moon, then from 2026-12-22 05:15 Pratyak tara obstruction; Moon 3 from your Moon, strong Moon
+- 2026-12-20 Sun Ravivara | 08:03–15:53 | Shukla Ekadashi until 14:45, then Shukla Dwadashi | Ashwini until 09:26, then Bharani until 2026-12-21 07:39, then Krittika | Shiva until 23:37, then Siddha | Vishti until 14:45, then Bava until 2026-12-21 01:30, then Balava | Mesha (Aries) | Margashirsha | 14:54–15:53 | 11:58–12:56 | 13:55–14:54 | 11:42–11:58 | Ekadashi | neutral (Vishti (Bhadra) karana) | Sampat tara wealth; Moon 2 from your Moon, middling Moon, then from 09:26 Vipat tara danger; Moon 2 from your Moon, middling Moon, then from 2026-12-21 07:39 Kshema tara well-being; Moon 2 from your Moon, middling Moon
+- 2026-12-21 Mon Somavara | 08:03–15:53 | Shukla Dwadashi until 12:06, then Shukla Trayodashi | Krittika until 2026-12-22 05:15, then Rohini | Siddha until 20:02, then Sadhya | Balava until 12:06, then Kaulava until 22:34, then Taitila | Mesha (Aries), Vrishabha from 13:06 | Margashirsha | 09:02–10:01 | 10:59–11:58 | 12:57–13:56 | 11:58–12:14 | Pradosha | good | Kshema tara well-being; Moon 2 from your Moon, middling Moon, then from 13:06 Kshema tara well-being; Moon 3 from your Moon, strong Moon, then from 2026-12-22 05:15 Pratyak tara obstruction; Moon 3 from your Moon, strong Moon
 
 ## Western astrology
 
@@ -1728,20 +1732,20 @@ From the app's Good days finder (擇日) with all ticked arts together: each art
 
 Fields: date weekday | overall grade (arts for / against) | each art's grade | best times
 
-- 2026-12-15 Tue | Good (2 for, 2 against) | Chinese Avoid, Thai Fair, Western Fair, Japanese Excellent, Korean Fair, Numerology Good, Feng shui Fair, Zi Wei Fair, Indian Avoid | Chinese 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), Fire hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命)); Thai 07:30–09:00 (day watch 2, ruled by อาทิตย์ Sun: your มนตรี planet, เทวีฤกษ์); Western 11:55–12:34 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 07:00–09:00 (丙辰 hour: 天同 化祿, 文昌 化科); Indian 17:52–19:53, clear of Rahu Kalam 13:53–14:52
-- 2026-12-16 Wed | Fair (4 for, 4 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Excellent, Korean Good, Numerology Avoid, Feng shui Avoid, Zi Wei Good, Indian Avoid | Western 09:58–10:37 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Zi Wei 15:00–17:00 (壬申 hour: 天梁 化祿 supports from 遷移); Indian 08:00–08:32, clear of Rahu Kalam 11:56–12:54 and Bhadra
+- 2026-12-15 Tue | Good (2 for, 2 against) | Chinese Avoid, Thai Fair, Western Fair, Japanese Excellent, Korean Fair, Numerology Good, Feng shui Fair, Zi Wei Fair, Indian Avoid | Chinese 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), Fire hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命)); Thai 07:30–09:00 (day watch 2, ruled by อาทิตย์ Sun: your มนตรี planet, เทวีฤกษ์); Western 11:55–12:34 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 07:00–09:00 (丙辰 hour: 天同 化祿, 文昌 化科)
+- 2026-12-16 Wed | Fair (4 for, 4 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Excellent, Korean Good, Numerology Avoid, Feng shui Avoid, Zi Wei Good, Indian Avoid | Western 09:58–10:37 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Zi Wei 15:00–17:00 (壬申 hour: 天梁 化祿 supports from 遷移)
 - 2026-12-17 Thu | Good (3 for, 1 against) | Chinese Fair, Thai Fair, Western Good, Japanese Fair, Korean Fair, Numerology Good, Feng shui Fair, Zi Wei Good, Indian Avoid | Chinese 09:00–11:00 (辛巳 hour: Yellow Path hour (玉堂), Fire hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (司命)); Thai 09:00–10:30 (day watch 3, ruled by อาทิตย์ Sun: your มนตรี planet, ราชาฤกษ์); Western 18:33–19:54 (hour of Jupiter); Japanese the morning, before noon (先勝: “the early one wins”); Zi Wei 19:00–21:00 (丙戌 hour: 天同 化祿, 文昌 化科)
-- 2026-12-18 Fri | Fair (2 for, 1 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Good | Chinese 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), Fire hour helps you); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂)); Thai 10:30–12:00 (day watch 4, ruled by เสาร์ Saturn: your เดช planet); Western 10:38–11:17 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引); Zi Wei 13:00–15:00 (乙未 hour: 天機 化祿 supports from 官祿, hour palace 命宮); Indian 19:54–21:00, clear of Rahu Kalam 10:58–11:57
+- 2026-12-18 Fri | Good (2 for, 1 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Excellent | Chinese 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), Fire hour helps you); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂)); Thai 10:30–12:00 (day watch 4, ruled by เสาร์ Saturn: your เดช planet); Western 10:38–11:17 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引); Zi Wei 13:00–15:00 (乙未 hour: 天機 化祿 supports from 官祿, hour palace 命宮); Indian 19:54–21:00, clear of Rahu Kalam 10:58–11:57
 - 2026-12-19 Sat | Excellent (4 for, 0 against) | Chinese Fair, Thai Good, Western Good, Japanese Fair, Korean Fair, Numerology Good, Feng shui Fair, Zi Wei Fair, Indian Good | Chinese 11:00–13:00 (丙午 hour: Yellow Path hour (金匮), Fire hour helps you); 13:00–15:00 (丁未 hour: Yellow Path hour (天德)); Thai 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your ศรี planet); Western 08:41–09:20 (hour of Jupiter); Japanese the afternoon, from 14:00 (先負: “haste loses”); Zi Wei 11:00–13:00 (丙午 hour: 天同 化祿, 文昌 化科, hour palace 命宮); Indian 11:41–12:13, taking in Abhijit muhurta, clear of Rahu Kalam 10:00–10:58
 - 2026-12-20 Sun | Fair (2 for, 3 against) | Chinese Avoid, Thai Avoid, Western Excellent, Japanese Avoid, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Good, Indian Fair | Chinese 09:00–11:00 (丁巳 hour: Yellow Path hour (明堂), Fire hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (青龙)); Thai 12:00–13:30 (day watch 5, ruled by เสาร์ Saturn: your เดช planet, มหัทธโนฤกษ์); Western 11:18–11:58 (hour of Jupiter); Zi Wei 07:00–09:00 (丙辰 hour: 天同 化祿, 文昌 化科)
-- 2026-12-21 Mon | Avoid (2 for, 3 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Avoid, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Avoid, Indian Good | Chinese 11:00–13:00 (庚午 hour: Yellow Path hour (青龙), Fire hour helps you); Thai 07:30–09:00 (day watch 2, ruled by เสาร์ Saturn: your เดช planet, มหัทธโนฤกษ์); Western 09:21–10:01 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 15:00–17:00 (壬申 hour: 天梁 化祿 supports from 遷移); Indian 13:56–15:53, clear of Rahu Kalam 09:02–10:01
+- 2026-12-21 Mon | Avoid (1 for, 3 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Avoid, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Avoid, Indian Fair | Chinese 11:00–13:00 (庚午 hour: Yellow Path hour (青龙), Fire hour helps you); Thai 07:30–09:00 (day watch 2, ruled by เสาร์ Saturn: your เดช planet, มหัทธโนฤกษ์); Western 09:21–10:01 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 15:00–17:00 (壬申 hour: 天梁 化祿 supports from 遷移)
 
 Best days, best first:
 - 2026-12-19 Sat (Excellent): Chinese: Day pillar 丁卯.; Yellow Path day (玉堂). (but The almanac allows only Ancestor offerings, Road works, Ending mourning, Wearing mourning clothes, Burial today and nothing else (餘事勿取).) · Thai: วันอธิบดี Lordship day: good for taking office and dealing with people above you.; Saturday is your เดช day (Power: authority, influence, reputation and winning), which serves this purpose. (but Unlucky lunar-day names: กาลโชค, กาลกรรณี, อายกรรมพลาย (ทุติยะ).) · Western: The Moon is waxing (65% of the way to full): good for things that should grow.; Transiting Venus conjunct your natal Sun: a helpful link to you. (but The Moon is void of course 16:39–20:30: do not start then.) · Japanese: The day star 四緑木星 is the same element as your main star.; 先負 Lose first: keep things quiet in the morning; the afternoon is better. · Korean: - (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this. · Feng shui: Day star 四綠 Four Green: gentle, favours study and romance. · Zi Wei: An ordinary day, falling in your 遷移 Travel palace: the day's 化祿 (gain) on 太陰 supports the day's palace. · Indian: Panchang at sunrise (08:02): Shukla Dashami, Revati, Parigha yoga, Garaja karana.; Shukla Dashami: a favourable tithi. (but Saturday (Saturn): a harsh weekday for auspicious starts.)
-- 2026-12-15 Tue (Good): Chinese: Day pillar 癸亥.; Lucky mansion 尾. (but Black Path day (朱雀).) · Thai: In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose. (but Unlucky lunar-day names: วินาศ.) · Western: The Moon is waxing (39% of the way to full): good for things that should grow.; Transiting Saturn trine your natal Ascendant: a helpful link to you. (but Transiting Venus square your natal Ascendant: a touch of friction.) · Japanese: 大安 Great peace: the best of the six days, good for everything.; 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow). · Korean: - (but 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).) · Numerology: Personal Day 6: home, family, caring, beauty, fixing relationships, hosting.; Universal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this. · Feng shui: Day star 一白 One White: one of the three white stars, auspicious for most matters. (but 闭 Close day: poor for new starts.) · Zi Wei: An ordinary day, falling in your 福德 Wellbeing palace: 化科 (recognition) on 太陰 sits in the day's palace. · Indian: Panchang at sunrise (07:59): Shukla Shashthi, Shatabhisha, Harshana yoga, Taitila karana.; The Moon is in Shatabhisha, a movable (Chara) nakshatra, classically suited to this. (but Sankranti (the Sun changes sign today): avoided for muhurta.)
+- 2026-12-15 Tue (Good): Chinese: Day pillar 癸亥.; Lucky mansion 尾. (but Black Path day (朱雀).) · Thai: In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose. (but Unlucky lunar-day names: วินาศ.) · Western: The Moon is waxing (39% of the way to full): good for things that should grow.; Transiting Saturn trine your natal Ascendant: a helpful link to you. (but Transiting Venus square your natal Ascendant: a touch of friction.) · Japanese: 大安 Great peace: the best of the six days, good for everything.; 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow). · Korean: - (but 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).) · Numerology: Personal Day 6: home, family, caring, beauty, fixing relationships, hosting.; Universal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this. · Feng shui: Day star 一白 One White: one of the three white stars, auspicious for most matters. (but 闭 Close day: poor for new starts.) · Zi Wei: An ordinary day, falling in your 福德 Wellbeing palace: 化科 (recognition) on 太陰 sits in the day's palace. · Indian: Panchang at sunrise (07:59): Shukla Shashthi, Shatabhisha, Harshana yoga, Taitila karana.; Shukla Saptami: a favourable tithi. (but Sankranti (the Sun changes sign today): avoided for muhurta.)
+- 2026-12-18 Fri (Good): Chinese: Day pillar 丙寅.; Good for you: Stem Fire is favourable, Branch Wood is favourable. (but Black Path day (白虎).) · Thai: In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose. (but The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).) · Western: The Moon is waxing (58% of the way to full): good for things that should grow.; Transiting Moon trine your natal Ascendant: a helpful link to you. · Japanese: 友引 Pull a friend: good in the morning and evening.; The day star 三碧木星 is the same element as your main star. · Korean: - (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Universal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines. (but Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.) · Feng shui: - (but Day star 三碧 Three Jade: the quarrel star; disputes and gossip come easily.) · Zi Wei: An ordinary day, falling in your 交友 Friends palace: the day's 化忌 (obstacle) on 廉貞 presses on the day's palace. · Indian: Panchang at sunrise (08:01): Shukla Navami, Uttara Bhadrapada, Variyana yoga, Kaulava karana.; Shukla Dashami: a favourable tithi. (but Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.)
 - 2026-12-17 Thu (Good): Chinese: Day pillar 乙丑.; Yellow Path day (天德). (but Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.) · Thai: Thursday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose. (but Unlucky lunar-day names: ทรธึก, ทัคธทิน, กาลโชค, กาลสูร, กาลทัณฑ์, โลกาวินาศ, วินาศ, มฤตยู.) · Western: The Moon is waxing (52% of the way to full): good for things that should grow.; Transiting Venus conjunct your natal Sun: a helpful link to you. (but The Moon is void of course 05:42–14:35: do not start then.) · Japanese: 先勝 Win first: good in the morning, poor in the afternoon. · Korean: 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites). (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.; Universal Day 3: socialising, writing, presenting, creative work, celebrations. · Feng shui: - (but Day star 二黑 Two Black: the sickness star.) · Zi Wei: A good day in general: the day's 化祿 (gain) lands on 天機 in the day's own palace; helpful stars (文曲) sit in the day's palace. · Indian: Panchang at sunrise (08:01): Shukla Ashtami, Purva Bhadrapada, Vyatipata yoga, Bava karana.; It moves into Uttara Bhadrapada at 10:01. (but The Moon is in Purva Bhadrapada, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.)
-- 2026-12-20 Sun (Fair): Chinese: Day pillar 戊辰.; Officer 定 Stable is a good officer. (but Black Path day (天牢).) · Thai: Lucky lunar day: ดิถีสิทธิโชค.; Sunday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose. (but An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.) · Western: The Moon is in Taurus at midday, a sign that suits this purpose.; The Moon is exalted in Taurus: steady and fruitful. (but Transiting Moon opposite your natal Sun: a touch of friction.) · Japanese: - (but 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.) · Korean: 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals). (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. · Feng shui: 定 Stable day: a good officer. (but Day star 五黃 Five Yellow: the Five Yellow, the heaviest misfortune star.) · Zi Wei: A good day in general: the day's 化祿 (gain) on 貪狼 supports the day's palace; helpful stars (祿存) sit in the day's palace. · Indian: Panchang at sunrise (08:03): Shukla Ekadashi, Ashwini, Shiva yoga, Vishti karana.; Shukla Ekadashi: a favourable tithi. (but Vishti (Bhadra) karana 00:00–14:45: no auspicious work in that time.)
-- 2026-12-18 Fri (Fair): Chinese: Day pillar 丙寅.; Good for you: Stem Fire is favourable, Branch Wood is favourable. (but Black Path day (白虎).) · Thai: In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose. (but The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).) · Western: The Moon is waxing (58% of the way to full): good for things that should grow.; Transiting Moon trine your natal Ascendant: a helpful link to you. · Japanese: 友引 Pull a friend: good in the morning and evening.; The day star 三碧木星 is the same element as your main star. · Korean: - (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Universal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines. (but Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.) · Feng shui: - (but Day star 三碧 Three Jade: the quarrel star; disputes and gossip come easily.) · Zi Wei: An ordinary day, falling in your 交友 Friends palace: the day's 化忌 (obstacle) on 廉貞 presses on the day's palace. · Indian: Panchang at sunrise (08:01): Shukla Navami, Uttara Bhadrapada, Variyana yoga, Kaulava karana.; The Moon is in Uttara Bhadrapada, a fixed (Dhruva) nakshatra, classically suited to this. (but Shukla Navami is a Rikta (empty) tithi: avoided for auspicious starts.)
+- 2026-12-20 Sun (Fair): Chinese: Day pillar 戊辰.; Officer 定 Stable is a good officer. (but Black Path day (天牢).) · Thai: Lucky lunar day: ดิถีสิทธิโชค.; Sunday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose. (but An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.) · Western: The Moon is in Taurus at midday, a sign that suits this purpose.; The Moon is exalted in Taurus: steady and fruitful. (but Transiting Moon opposite your natal Sun: a touch of friction.) · Japanese: - (but 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.) · Korean: 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals). (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. · Feng shui: 定 Stable day: a good officer. (but Day star 五黃 Five Yellow: the Five Yellow, the heaviest misfortune star.) · Zi Wei: A good day in general: the day's 化祿 (gain) on 貪狼 supports the day's palace; helpful stars (祿存) sit in the day's palace. · Indian: Panchang at sunrise (08:03): Shukla Ekadashi, Ashwini, Shiva yoga, Vishti karana.; Shukla Ekadashi: a favourable tithi. (but At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.)
 
 Days to avoid for this purpose: 2026-12-21.
 
@@ -1785,7 +1789,7 @@ This document was made by London 1987's divination app (Holy Moo), which works o
 - Zi Wei Dou Shu 紫微斗數: This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead). Ages are nominal (虛歲); 流月 by the 斗君 rule; 流日 counted from the month palace.
 - Feng shui Flying Stars 玄空飛星: Shen school (沈氏玄空) for the stars, with replacement charts (替卦) past 4.5° from a mountain's middle; Eight Mansions (八宅) for the Gua number (Gua 5 counts as 2 for men, 8 for women); years from 立春, months from the 節 solar terms; the daily star (日家紫白) switches at the 甲子 day nearest each solstice.
 - Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice, with the leap (閏) of Japanese almanacs: when two switches are 240 days apart, the count turns 30 days early, on a 甲午 day; 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
-- Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
+- Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds less than the weight of one full character (10 points) of Fire, or a 巳午未 month chart of Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
 - Western astrology: Tropical zodiac; Placidus houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points. Annual profections (one sign for each birthday, from the rising sign) and lots use whole-sign houses, whatever the choice above.
@@ -1819,7 +1823,7 @@ Ten Gods share: Eating God 20%, Direct Resource 14.44%, Rob Wealth 13.33%, Frien
 Day Master strength: Weak (42.22% support; month 戌 Earth, 休)
 Favourable elements: Wood, Fire. Unfavourable: Earth, Metal, Water
 Pattern: 食神格 Eating God pattern
-Symbolic stars: 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 亡神 Death God in hour; 福星貴人 Fortune Star in month; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in day; 天羅地網 Heaven and Earth Net in month; 天羅地網 Heaven and Earth Net in hour; 日德 Day Virtue in day
+Symbolic stars: 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 亡神 Death God in hour; 福星貴人 Fortune Star in month; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in day; 日德 Day Virtue in day
 Void branches (空亡): by day 子丑, by year 戌亥
 Interactions inside the chart: 六合 卯戌 combine (Fire) (year+month); 六害 卯辰 harm (year+day); 六沖 戌辰 clash (month+day); 半合 亥卯 half Wood frame (hour+year)
 Palaces: 胎元 辛丑 壁上土; 胎息 辛酉 石榴木; 命宮 戊申 大驿土; 身宮 庚戌 钗钏金
@@ -1874,7 +1878,7 @@ Element mix: Wood 17.78%, Fire 24.44%, Earth 31.11%, Metal 17.78%, Water 8.89%. 
 
 Eating God pattern. No month-branch stem is revealed, so the main qi 戊 gives the Eating God pattern (食神格).
 
-An Eating God pattern: talented, easy-going and expressive. Creative work, food, teaching and anything you enjoy suit you, and what you make tends to turn into income.
+You are talented, easy-going and expressive. Giving out ideas and talent all day tires you, so rest between projects.
 
 #### Your Ten Gods profile 十神
 
@@ -1887,7 +1891,7 @@ The Ten Gods describe the roles in your life: friends, output, money, authority 
 
 #### Career and wealth 事業 · 財運
 
-Strong Output: creative, technical, teaching or performing work where your skills are visible.
+Strong Output, but its element is one to go easy on. Work that suits you: a job with time to learn and rest, as creating or performing all day tires you.
 
 Industries that carry your useful elements: Wood: education, publishing, writing, design, fashion and textiles, plants and wellness, social work. Fire: media, marketing, technology and electronics, energy, food and restaurants, beauty, entertainment.
 
@@ -1895,7 +1899,7 @@ Money is Fire controlling Metal. Wealth is not your useful element, so build ski
 
 #### Love and relationships 婚姻 · 感情
 
-Your spouse star is Direct Officer (正官) and Seven Killings (七杀), which makes up 9% of the chart. It is present in moderate amounts, which suits a steady partnership.
+Your spouse star is Direct Officer (正官) and Seven Killings (七杀), which makes up 9% of the chart. It is present in moderate amounts, but its element is one to go easy on, so choose a partner who supports you in return.
 
 Your spouse palace is 辰 Dragon, Earth. Its element is not one of your useful elements, so give and take in the relationship matters.
 
@@ -1918,12 +1922,10 @@ Each pillar stands for a part of life. The Ten God on each pillar colours that a
 
 #### Symbolic stars 神煞
 
-You have 8 helpful stars and 3 to handle with care. Stars add detail; they never outweigh the balance of elements.
+You have 6 helpful stars and 1 to handle with care. Stars add detail; they never outweigh the balance of elements.
 
 Void (空亡) falls on your month pillar (戌) and hour pillar (亥). What that pillar stands for can feel empty or delayed until a year or luck pillar fills it.
 
-- Nobleman 天乙貴人, hour pillar (亥): Helpful people appear when needed.
-- Tai Ji Nobleman 太極貴人, year pillar (卯): Interest in philosophy, religion and deep study.
 - Nobleman 天乙貴人, hour pillar (亥): Helpful people appear when needed.
 - Tai Ji Nobleman 太極貴人, year pillar (卯): Interest in philosophy, religion and deep study.
 - Fortune Star 福星貴人, month pillar (戌): Comfort and blessings in daily life.
@@ -1931,8 +1933,6 @@ Void (空亡) falls on your month pillar (戌) and hour pillar (亥). What that 
 - Monthly Virtue 月德貴人, day pillar (辰): Kindness returned; quiet protection.
 - Day Virtue 日德, day pillar (辰): Kind nature and good conduct.
 - Death God 亡神, hour pillar (亥): Scheming or hidden worries; keep plans careful.
-- Heaven and Earth Net 天羅地網, month pillar (戌): Feeling caught or delayed; patience pays.
-- Heaven and Earth Net 天羅地網, hour pillar (亥): Feeling caught or delayed; patience pays.
 
 #### Combinations and clashes in your chart 刑沖合害
 
@@ -2268,7 +2268,7 @@ Overall the strongest sectors are south, north-west and west; the weakest are no
 
 Eight Mansions check: the house sits in south-west, so it is a West house (宅卦 2). You are West group, so it suits you. Its back is your 伏位 Stability side and its front your 生氣 Life Breath side.
 
-Rooms that suit both your Gua and the stars: for sleep, north-east; for work, north-west.
+The stars and your Gua together: sleep in the north-east, which is also one of your good directions. Work in the north-west, which is also one of your good directions.
 
 #### Family house: this year (from 4 February 2026) 2026 流年 (mixed)
 
@@ -2348,12 +2348,12 @@ Day star 日命星: 五黄土星 (Five Yellow Earth)
 Tilt palace 傾斜宮: 離宮 (south)
 Birth month board: C 9, NW 1, W 2, NE 3, S 4, N 5, SW 6, E 7, SE 8
 Year from 4 Feb 2026: centre 一白水星, my star in north-east; best none; good none; avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺); not so good, teachers differ: north-west (月命的殺), west (定位対冲) and south-east (月命殺)
-Year from 4 Feb 2027: centre 九紫火星, my star in south; best none; good north-west; avoid north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺); not so good, teachers differ: east (定位対冲)
+Year from 4 Feb 2027: centre 九紫火星, my star in south; best none; good north-west; avoid north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺); not so good, teachers differ: east (定位対冲); my star is under 暗剣殺
 Month 子 (from 7 Dec): centre 七赤金星, my star in south-west; best north; avoid west (暗剣殺, 月命殺), north-east (本命的殺), south (月破), south-west (本命殺) and east (五黄殺, 月命的殺); not so good, teachers differ: south-east (定位対冲)
 Month 丑 (from 6 Jan): centre 六白金星, my star in east; best none; avoid north-west (暗剣殺), west (本命的殺), south-west (月破, 月命的殺), east (本命殺) and south-east (五黄殺); not so good, teachers differ: north-east (月命殺) and south (定位対冲)
 Month 寅 (from 4 Feb): centre 五黄土星, my star in south-east; best east; avoid north-west (本命的殺), south-west (月破) and south-east (本命殺); not so good, teachers differ: south (月命殺) and north (月命的殺)
 Month 卯 (from 6 Mar): centre 四緑木星, my star in centre; best none; avoid north-west (五黄殺), west (月破) and south-east (暗剣殺); not so good, teachers differ: south (月命的殺) and north (月命殺, 定位対冲)
-Month 辰 (from 5 Apr): centre 三碧木星, my star in north-west; best none; avoid north-west (本命殺, 月破, 定位対冲), west (五黄殺), east (暗剣殺) and south-east (本命的殺); not so good, teachers differ: north-east (月命的殺) and south-west (月命殺)
+Month 辰 (from 5 Apr): centre 三碧木星, my star in north-west; best none; avoid north-west (本命殺, 月破, 定位対冲), west (五黄殺), east (暗剣殺) and south-east (本命的殺); not so good, teachers differ: north-east (月命的殺) and south-west (月命殺); my star is under 月破
 Month 巳 (from 5 May): centre 二黒土星, my star in west; best none; avoid north-west (月破), west (本命殺, 月命的殺), north-east (五黄殺), south-west (暗剣殺, 定位対冲) and east (本命的殺, 月命殺)
 
 ### Profile reading
@@ -2408,11 +2408,17 @@ Stars you feed (九紫火星) are good too, though you give more. Stars in a con
 
 The Nine Star Ki year runs from 4 February 2026 to 3 February 2027, with 一白水星 (One White Water) in the centre. This year your star sits in the North-east (艮宮): change. Jobs, homes and plans may shift, and old matters end so new ones can begin. Use it to reset rather than hold on.
 
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 九紫火星 (Nine Purple Fire): attention and things coming out into the open.
+
 No direction is fully lucky for you this year, so keep moves small. Avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺) most of all. Some teachers also avoid north-west (月命的殺), west (定位対冲) and south-east (月命殺).
 
-#### Next year: 2027 to 2028 2027年 · 九紫火星年 (mixed)
+#### Next year: 2027 to 2028 2027年 · 九紫火星年 (challenging)
 
 The Nine Star Ki year runs from 4 February 2027 to 3 February 2028, with 九紫火星 (Nine Purple Fire) in the centre. This year your star sits in the South (離宮): fame and exposure. You are seen, both good and bad, and secrets come out. Good for recognition, bad for disputes; stay honest.
+
+Your own star is under 暗剣殺. Trouble is more likely to come from other people, so get promises in writing and don’t rest a big decision on someone else’s word. This lifts on 4 February 2028.
+
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 八白土星 (Eight White Earth): changes around you that move your own plans.
 
 Good directions to move, travel or face: north-west. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺). Some teachers also avoid east (定位対冲).
 
@@ -2424,14 +2430,14 @@ Each solar month starts on a fixed solar term (about the 4th to 8th of the Weste
 - From 6 Jan 2027 (丑 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
 - From 4 Feb 2027 (寅 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
 - From 6 Mar 2027 (卯 month, 四緑木星 centre): centre palace, a turning point. Good: south-west.
-- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. No lucky direction, so keep trips short.
+- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. No lucky direction, so keep trips short. Plans may move, so keep a spare date.
 - From 5 May 2027 (巳 month, 二黒土星 centre): west palace, harvest and enjoyment. Good: south-east.
 - From 6 Jun 2027 (午 month, 一白水星 centre): north-east palace, change. No lucky direction, so keep trips short.
-- From 7 Jul 2027 (未 month, 九紫火星 centre): south palace, fame and exposure. Good: north-west.
+- From 7 Jul 2027 (未 month, 九紫火星 centre): south palace, fame and exposure. Good: north-west. Get promises in writing.
 - From 7 Aug 2027 (申 month, 八白土星 centre): north palace, rest and the lowest point of the cycle. Good: west.
 - From 8 Sep 2027 (酉 month, 七赤金星 centre): south-west palace, groundwork. Best: north.
 - From 8 Oct 2027 (戌 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
-- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
+- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east. Plans may move, so keep a spare date.
 
 #### Practical advice 開運
 
@@ -2439,7 +2445,7 @@ Your star colour is green; wearing or placing it in your home palace, the south-
 
 This year has no fully lucky direction for you, so keep trips short and avoid moving house if you can.
 
-Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months.
+Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months. For about a month from 7 July 2027, both are good towards the north-west.
 
 Nine Star Ki directions are measured from where you sleep: 30° each for north, south, east and west, and 60° each for the four corners.
 
@@ -2604,7 +2610,7 @@ Keep a steady saving habit; your chart rewards patience more than speculation.
 
 The day branch 진(辰) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 식신(食神), which suggests an easy-going, caring partner and a comfortable home life.
 
-Your spouse star (배우자성) as a woman is 관성, above all 정관 (正官). It appears in 일주 (day pillar) and 시주 (hour pillar). Close to the day pillar, so partnership is central to your life.
+Your spouse star (배우자성) as a woman is 관성, above all 정관 (正官). It appears in 일주 (day pillar) and 시주 (hour pillar).
 
 Your spouse palace is touched by 해 (卯辰 harm), 충 (戌辰 clash) and 원진 (辰亥 resentment). Expect some friction or change at home; space, patience and clear roles help the bond last.
 
@@ -2626,8 +2632,8 @@ Ages: Korea moved to 만 나이 (international age, counted from birth) for law 
 
 You are now in the 갑인(甲寅) 대운 (2019 to 2029): 좋음 (good).
 
-- 1989 to 1999, 만 1 / 세는나이 3: 신해(辛亥), 정재(正財) over 편관(偏官), 절(絕). Salary, savings and careful management; pressure, challenge, power and risk, and a lover. 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
-- 1999 to 2009, 만 11 / 세는나이 13: 임자(壬子), 편관(偏官) over 정관(正官), 태(胎). Pressure, challenge, power and risk, and a lover; post, title, rules and reputation, and the husband. 좋음 (good). 천간합: 壬–丁 combine (Wood) with your 년주; 형: 子–卯 punishment (rude) with your 년주; 천간충: 壬–丙 clash with your 일주; 반합: 子辰 half Water frame with your 일주.
+- 1989 to 1999, 만 1 / 세는나이 3: 신해(辛亥), 정재(正財) over 편관(偏官), 절(絕). Salary, savings and careful management; pressure, challenge, power and risk, and someone intense or unexpected. 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
+- 1999 to 2009, 만 11 / 세는나이 13: 임자(壬子), 편관(偏官) over 정관(正官), 태(胎). Pressure, challenge, power and risk, and someone intense or unexpected; post, title, rules and reputation, and the husband. 좋음 (good). 천간합: 壬–丁 combine (Wood) with your 년주; 형: 子–卯 punishment (rude) with your 년주; 천간충: 壬–丙 clash with your 일주; 반합: 子辰 half Water frame with your 일주.
 - 2009 to 2019, 만 21 / 세는나이 23: 계축(癸丑), 정관(正官) over 상관(傷官), 양(養). Post, title, rules and reputation, and the husband; sharp expression, rebellion, performance and new ideas. 보통 (mixed). 천간충: 癸–丁 clash with your 년주; 형: 丑–戌 punishment (bullying) with your 월주; 파: 丑–辰 destruction with your 일주.
 - 2019 to 2029, 만 31 / 세는나이 33: 갑인(甲寅), 편인(偏印) over 편인(偏印), 장생(長生). Unusual knowledge, intuition, spirituality and specialist skills; unusual knowledge, intuition, spirituality and specialist skills. 좋음 (good). 천간충: 甲–庚 clash with your 월주; 천간합: 甲–己 combine (Earth) with your 시주; 육합: 寅–亥 combine (Wood) with your 시주; 파: 寅–亥 destruction with your 시주; 방합: Completes 寅卯辰 Wood frame with your 년주 and 일주.
 - 2029 to 2039, 만 41 / 세는나이 43: 을묘(乙卯), 정인(正印) over 정인(正印), 목욕(沐浴). Study, mother, documents, licences, property and protection; study, mother, documents, licences, property and protection. 좋음 (good). 천간합: 乙–庚 combine (Metal) with your 월주; 육합: 卯–戌 combine (Fire) with your 월주; 해: 卯–辰 harm with your 일주; 반합: 卯亥 half Wood frame with your 시주.
@@ -2644,6 +2650,8 @@ Your 일간 is at the 제왕(帝旺) stage this year: at the peak: strong will a
 With your chart: 파: 午–卯 destruction with your 년주; 반합: 午戌 half Fire frame with your 월주.
 
 Its stem brings 화(火), your 한신 (neither good nor bad for you); its branch brings 화(火), your 한신 (neither good nor bad for you). Overall: 보통 (mixed).
+
+In the Korean count 2026 ends on 3 February 2027, so for new plans go by 2027.
 
 It is your 눌삼재 (三災, the three-year misfortune cycle). Be careful with risk, contracts and travel that year, but it is nothing to fear.
 
@@ -2670,7 +2678,7 @@ Your next 삼재 years: 2025 들삼재, 2026 눌삼재 and 2027 날삼재.
 - 2028 무신(戊申), 원숭이 year (세는나이 42): 식신(食神) over 편재(偏財), so talent, food, enjoyment, steady creative output and health; and big money, business, trading and travel. 12운성 병(病); 12신살 겁살 (by year branch). Overall 주의 (needs care). 해: 申–亥 harm with your 시주; 원진: 申–卯 resentment with your 년주.
 - 2029 기유(己酉), 닭 year (세는나이 43): 상관(傷官) over 정재(正財), so sharp expression, rebellion, performance and new ideas; and salary, savings and careful management. 12운성 사(死); 12신살 재살 (by year branch). Overall 주의 (needs care). 충: 酉–卯 clash with your 년주; 해: 酉–戌 harm with your 월주; 육합: 酉–辰 combine (Metal) with your 일주.
 - 2030 경술(庚戌), 개 year (세는나이 44): 편재(偏財) over 식신(食神), so big money, business, trading and travel; and talent, food, enjoyment, steady creative output and health. 12운성 묘(墓); 12신살 천살 (by year branch). Overall 주의 (needs care). 육합: 戌–卯 combine (Fire) with your 년주; 복음 (伏吟, same pillar): Same pillar as your month pillar (庚戌) with your 월주; 충: 戌–辰 clash with your 일주.
-- 2031 신해(辛亥), 돼지 year (세는나이 45): 정재(正財) over 편관(偏官), so salary, savings and careful management; and pressure, challenge, power and risk, and a lover. 12운성 절(絕); 12신살 지살 (by year branch). Overall 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
+- 2031 신해(辛亥), 돼지 year (세는나이 45): 정재(正財) over 편관(偏官), so salary, savings and careful management; and pressure, challenge, power and risk, and someone intense or unexpected. 12운성 절(絕); 12신살 지살 (by year branch). Overall 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
 
 #### Practical advice 개운법 開運法
 
@@ -3102,13 +3110,13 @@ Gemstones are often sold as remedies; this app does not recommend buying any. Th
 
 Fields: date weekday (vara) | sunrise–sunset | tithi | nakshatra | yoga | karana | Moon sign | lunar month (amanta) | Rahu Kalam | Yamaganda | Gulika | Abhijit muhurta | special days | quality for new starts at sunrise | for you (Tara Bala; Chandra Bala)
 
-- 2026-12-15 Tue Mangalavara | 06:33–17:52 | Shukla Shashthi until 22:50, then Shukla Saptami | Dhanishtha until 13:23, then Shatabhisha | Harshana until 15:07, then Vajra | Kaulava until 09:52, then Taitila until 22:50, then Garaja | Kumbha (Aquarius) | Margashirsha | 15:02–16:27 | 09:23–10:48 | 12:12–13:37 | 11:50–12:35 | - | neutral | Sadhana tara achievement; Moon 12 from your Moon, weak Moon, then from 13:23 Naidhana tara destruction; Moon 12 from your Moon, weak Moon
+- 2026-12-15 Tue Mangalavara | 06:33–17:52 | Shukla Shashthi until 22:50, then Shukla Saptami | Dhanishtha until 13:23, then Shatabhisha | Harshana until 15:07, then Vajra | Kaulava until 09:52, then Taitila until 22:50, then Garaja | Kumbha (Aquarius) | Margashirsha | 15:02–16:27 | 09:23–10:48 | 12:12–13:37 | 11:50–12:12 | - | neutral | Sadhana tara achievement; Moon 12 from your Moon, weak Moon, then from 13:23 Naidhana tara destruction; Moon 12 from your Moon, weak Moon
 - 2026-12-16 Wed Budhavara | 06:33–17:53 | Shukla Saptami until 2026-12-17 00:16, then Shukla Ashtami | Shatabhisha until 15:32, then Purva Bhadrapada | Vajra until 15:16, then Siddhi | Garaja until 11:38, then Vanija until 2026-12-17 00:16, then Vishti | Kumbha (Aquarius) | Margashirsha | 12:13–13:38 | 07:58–09:23 | 10:48–12:13 | not used on Wednesday | Sankranti, Sun enters Dhanu 11:55 | neutral (inauspicious yoga) | Naidhana tara destruction; Moon 12 from your Moon, weak Moon, then from 15:32 Mitra tara friend; Moon 12 from your Moon, weak Moon
 - 2026-12-17 Thu Guruvara | 06:34–17:53 | Shukla Ashtami until 2026-12-18 00:56, then Shukla Navami | Purva Bhadrapada until 17:01, then Uttara Bhadrapada | Siddhi until 14:52, then Vyatipata | Vishti until 12:42, then Bava until 2026-12-18 00:56, then Balava | Kumbha (Aquarius), Meena from 10:43 | Margashirsha | 13:38–15:03 | 06:34–07:59 | 09:24–10:49 | 11:51–12:36 | - | neutral (Vishti (Bhadra) karana) | Mitra tara friend; Moon 12 from your Moon, weak Moon, then from 10:43 Mitra tara friend; Moon 1 from your Moon, strong Moon, then from 17:01 Parama Mitra tara best friend; Moon 1 from your Moon, strong Moon
 - 2026-12-18 Fri Shukravara | 06:34–17:54 | Shukla Navami until 2026-12-19 00:44, then Shukla Dashami | Uttara Bhadrapada until 17:40, then Revati | Vyatipata until 13:49, then Variyana | Balava until 12:57, then Kaulava until 2026-12-19 00:44, then Taitila | Meena (Pisces) | Margashirsha | 10:49–12:14 | 15:04–16:29 | 07:59–09:24 | 12:14–12:37 | - | avoid (Rikta (empty) tithi, inauspicious yoga) | Parama Mitra tara best friend; Moon 1 from your Moon, strong Moon, then from 17:40 Janma tara birth star; Moon 1 from your Moon, strong Moon
 - 2026-12-19 Sat Shanivara | 06:35–17:54 | Shukla Dashami until 23:40, then Shukla Ekadashi | Revati until 17:28, then Ashwini | Variyana until 12:05, then Parigha | Taitila until 12:18, then Garaja until 23:40, then Vanija | Meena (Pisces), Mesha from 17:28 | Margashirsha | 09:25–10:50 | 13:39–15:04 | 06:35–08:00 | 11:52–12:37 | - | good | Janma tara birth star; Moon 1 from your Moon, strong Moon, then from 17:28 Sampat tara wealth; Moon 2 from your Moon, middling Moon
-- 2026-12-20 Sun Ravivara | 06:35–17:54 | Shukla Ekadashi until 21:45, then Shukla Dwadashi | Ashwini until 16:26, then Bharani | Parigha until 09:40, then Shiva | Vanija until 10:48, then Vishti until 21:45, then Bava | Mesha (Aries) | Margashirsha | 16:30–17:54 | 12:15–13:40 | 15:05–16:30 | 11:52–12:38 | Ekadashi | neutral (inauspicious yoga) | Sampat tara wealth; Moon 2 from your Moon, middling Moon, then from 16:26 Vipat tara danger; Moon 2 from your Moon, middling Moon
-- 2026-12-21 Mon Somavara | 06:36–17:55 | Shukla Dwadashi until 19:06, then Shukla Trayodashi | Bharani until 14:39, then Krittika | Shiva until 06:37, then Siddha until 2026-12-22 03:02, then Sadhya | Bava until 08:31, then Balava until 19:06, then Kaulava until 2026-12-22 05:34, then Taitila | Mesha (Aries), Vrishabha from 20:06 | Margashirsha | 08:01–09:26 | 10:51–12:15 | 13:40–15:05 | 11:53–12:38 | - | good | Vipat tara danger; Moon 2 from your Moon, middling Moon, then from 14:39 Kshema tara well-being; Moon 2 from your Moon, middling Moon, then from 20:06 Kshema tara well-being; Moon 3 from your Moon, strong Moon
+- 2026-12-20 Sun Ravivara | 06:35–17:54 | Shukla Ekadashi until 21:45, then Shukla Dwadashi | Ashwini until 16:26, then Bharani | Parigha until 09:40, then Shiva | Vanija until 10:48, then Vishti until 21:45, then Bava | Mesha (Aries) | Margashirsha | 16:30–17:54 | 12:15–13:40 | 15:05–16:30 | 11:52–12:15 | Ekadashi | neutral (inauspicious yoga) | Sampat tara wealth; Moon 2 from your Moon, middling Moon, then from 16:26 Vipat tara danger; Moon 2 from your Moon, middling Moon
+- 2026-12-21 Mon Somavara | 06:36–17:55 | Shukla Dwadashi until 19:06, then Shukla Trayodashi | Bharani until 14:39, then Krittika | Shiva until 06:37, then Siddha until 2026-12-22 03:02, then Sadhya | Bava until 08:31, then Balava until 19:06, then Kaulava until 2026-12-22 05:34, then Taitila | Mesha (Aries), Vrishabha from 20:06 | Margashirsha | 08:01–09:26 | 10:51–12:15 | 13:40–15:05 | 12:15–12:38 | - | good | Vipat tara danger; Moon 2 from your Moon, middling Moon, then from 14:39 Kshema tara well-being; Moon 2 from your Moon, middling Moon, then from 20:06 Kshema tara well-being; Moon 3 from your Moon, strong Moon
 
 ## Western astrology
 
@@ -3489,22 +3497,22 @@ From the app's Good days finder (擇日) with all ticked arts together: each art
 
 Fields: date weekday | overall grade (arts for / against) | each art's grade | best times
 
-- 2026-12-15 Tue | Excellent (2 for, 1 against) | Chinese Avoid, Thai Fair, Western Fair, Japanese Excellent, Korean Fair, Numerology Good, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), Fire hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命)); Thai 07:30–09:00 (day watch 2, ruled by อาทิตย์ Sun: your มนตรี planet, เทวีฤกษ์); Western 12:12–13:09 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 07:00–09:00 (丙辰 hour: 天同 化祿, 文昌 化科); Indian 19:27–21:00, clear of Rahu Kalam 15:02–16:27
-- 2026-12-16 Wed | Fair (4 for, 4 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Excellent, Korean Good, Numerology Avoid, Feng shui Avoid, Zi Wei Good, Indian Avoid | Western 09:23–10:20 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Zi Wei 15:00–17:00 (壬申 hour: 天梁 化祿 supports from 遷移); Indian 07:00–07:58, clear of Rahu Kalam 12:13–13:38
+- 2026-12-15 Tue | Excellent (2 for, 1 against) | Chinese Avoid, Thai Fair, Western Fair, Japanese Excellent, Korean Fair, Numerology Good, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), Fire hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命)); Thai 07:30–09:00 (day watch 2, ruled by อาทิตย์ Sun: your มนตรี planet, เทวีฤกษ์); Western 12:12–13:09 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 07:00–09:00 (丙辰 hour: 天同 化祿, 文昌 化科); Indian 10:48–12:12, taking in Abhijit muhurta, clear of Rahu Kalam 15:02–16:27
+- 2026-12-16 Wed | Fair (4 for, 4 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Excellent, Korean Good, Numerology Avoid, Feng shui Avoid, Zi Wei Good, Indian Avoid | Western 09:23–10:20 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Zi Wei 15:00–17:00 (壬申 hour: 天梁 化祿 supports from 遷移)
 - 2026-12-17 Thu | Excellent (3 for, 0 against) | Chinese Fair, Thai Fair, Western Good, Japanese Fair, Korean Fair, Numerology Good, Feng shui Fair, Zi Wei Good, Indian Fair | Chinese 09:00–11:00 (辛巳 hour: Yellow Path hour (玉堂), Fire hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (司命)); Thai 09:00–10:30 (day watch 3, ruled by อาทิตย์ Sun: your มนตรี planet, ราชาฤกษ์); Western 08:27–09:24 (hour of Sun); Japanese the morning, before noon (先勝: “the early one wins”); Zi Wei 19:00–21:00 (丙戌 hour: 天同 化祿, 文昌 化科)
-- 2026-12-18 Fri | Avoid (1 for, 2 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Avoid | Chinese 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), Fire hour helps you); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂)); Thai 10:30–12:00 (day watch 4, ruled by เสาร์ Saturn: your เดช planet); Western 10:21–11:17 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引); Zi Wei 13:00–15:00 (乙未 hour: 天機 化祿 supports from 官祿, hour palace 命宮)
+- 2026-12-18 Fri | Fair (1 for, 1 against) | Chinese Fair, Thai Avoid, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), Fire hour helps you); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂)); Thai 10:30–12:00 (day watch 4, ruled by เสาร์ Saturn: your เดช planet); Western 10:21–11:17 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引); Zi Wei 13:00–15:00 (乙未 hour: 天機 化祿 supports from 官祿, hour palace 命宮)
 - 2026-12-19 Sat | Excellent (4 for, 0 against) | Chinese Fair, Thai Good, Western Good, Japanese Fair, Korean Fair, Numerology Good, Feng shui Fair, Zi Wei Fair, Indian Good | Chinese 11:00–13:00 (丙午 hour: Yellow Path hour (金匮), Fire hour helps you); 13:00–15:00 (丁未 hour: Yellow Path hour (天德)); Thai 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your ศรี planet); Western 07:31–08:28 (hour of Jupiter); Japanese the afternoon, from 14:00 (先負: “haste loses”); Zi Wei 11:00–13:00 (丙午 hour: 天同 化祿, 文昌 化科, hour palace 命宮); Indian 11:52–12:37, taking in Abhijit muhurta, clear of Rahu Kalam 09:25–10:50
-- 2026-12-20 Sun | Fair (2 for, 3 against) | Chinese Avoid, Thai Avoid, Western Excellent, Japanese Avoid, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Good, Indian Fair | Chinese 09:00–11:00 (丁巳 hour: Yellow Path hour (明堂), Fire hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (青龙)); Thai 12:00–13:30 (day watch 5, ruled by เสาร์ Saturn: your เดช planet, มหัทธโนฤกษ์); Western 11:18–12:15 (hour of Jupiter); Zi Wei 07:00–09:00 (丙辰 hour: 天同 化祿, 文昌 化科); Indian 09:25–10:48, clear of Rahu Kalam 16:30–17:54 and Bhadra
-- 2026-12-21 Mon | Avoid (1 for, 3 against) | Chinese Fair, Thai Avoid, Western Excellent, Japanese Avoid, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Avoid, Indian Fair | Chinese 11:00–13:00 (庚午 hour: Yellow Path hour (青龙), Fire hour helps you); Thai 07:30–09:00 (day watch 2, ruled by เสาร์ Saturn: your เดช planet, มหัทธโนฤกษ์); Western 08:29–09:26 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 15:00–17:00 (壬申 hour: 天梁 化祿 supports from 遷移); Indian 15:05–17:55, clear of Rahu Kalam 08:01–09:26
+- 2026-12-20 Sun | Fair (3 for, 3 against) | Chinese Avoid, Thai Avoid, Western Excellent, Japanese Avoid, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Good, Indian Excellent | Chinese 09:00–11:00 (丁巳 hour: Yellow Path hour (明堂), Fire hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (青龙)); Thai 12:00–13:30 (day watch 5, ruled by เสาร์ Saturn: your เดช planet, มหัทธโนฤกษ์); Western 11:18–12:15 (hour of Jupiter); Zi Wei 07:00–09:00 (丙辰 hour: 天同 化祿, 文昌 化科); Indian 09:25–10:48, clear of Rahu Kalam 16:30–17:54 and Bhadra
+- 2026-12-21 Mon | Avoid (1 for, 3 against) | Chinese Fair, Thai Avoid, Western Excellent, Japanese Avoid, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Avoid, Indian Fair | Chinese 11:00–13:00 (庚午 hour: Yellow Path hour (青龙), Fire hour helps you); Thai 07:30–09:00 (day watch 2, ruled by เสาร์ Saturn: your เดช planet, มหัทธโนฤกษ์); Western 08:29–09:26 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 15:00–17:00 (壬申 hour: 天梁 化祿 supports from 遷移)
 
 Best days, best first:
 - 2026-12-19 Sat (Excellent): Chinese: Day pillar 丁卯.; Yellow Path day (玉堂). (but The almanac allows only Ancestor offerings, Road works, Ending mourning, Wearing mourning clothes, Burial today and nothing else (餘事勿取).) · Thai: วันอธิบดี Lordship day: good for taking office and dealing with people above you.; Saturday is your เดช day (Power: authority, influence, reputation and winning), which serves this purpose. (but Unlucky lunar-day names: กาลโชค, กาลกรรณี, อายกรรมพลาย (ทุติยะ).) · Western: The Moon is waxing (63% of the way to full): good for things that should grow.; Transiting Moon conjunct your natal Moon: a helpful link to you. · Japanese: The day star 四緑木星 is the same element as your main star.; 先負 Lose first: keep things quiet in the morning; the afternoon is better. · Korean: - (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this. · Feng shui: Day star 四綠 Four Green: gentle, favours study and romance. · Zi Wei: An ordinary day, falling in your 遷移 Travel palace: the day's 化祿 (gain) on 太陰 supports the day's palace. · Indian: Panchang at sunrise (06:35): Shukla Dashami, Revati, Variyana yoga, Taitila karana.; Shukla Dashami: a favourable tithi. (but Saturday (Saturn): a harsh weekday for auspicious starts.)
 - 2026-12-15 Tue (Excellent): Chinese: Day pillar 癸亥.; Lucky mansion 尾. (but Black Path day (朱雀).) · Thai: In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose. (but Unlucky lunar-day names: วินาศ.) · Western: The Moon is waxing (37% of the way to full): good for things that should grow.; Transiting Saturn trine your natal Ascendant: a helpful link to you. (but The Moon is void of course 05:39–11:36: do not start then.) · Japanese: 大安 Great peace: the best of the six days, good for everything.; 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow). · Korean: - (but 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).) · Numerology: Personal Day 6: home, family, caring, beauty, fixing relationships, hosting.; Universal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this. · Feng shui: Day star 一白 One White: one of the three white stars, auspicious for most matters. (but 闭 Close day: poor for new starts.) · Zi Wei: An ordinary day, falling in your 福德 Wellbeing palace: 化科 (recognition) on 太陰 sits in the day's palace. · Indian: Panchang at sunrise (06:33): Shukla Shashthi, Dhanishtha, Harshana yoga, Kaulava karana.; The Moon is in Dhanishtha, a movable (Chara) nakshatra, classically suited to this. (but Tuesday (Mars): a harsh weekday for auspicious starts.)
-- 2026-12-17 Thu (Excellent): Chinese: Day pillar 乙丑.; Yellow Path day (天德). (but Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.) · Thai: Thursday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose. (but Unlucky lunar-day names: ทรธึก, ทัคธทิน, กาลโชค, กาลสูร, กาลทัณฑ์, โลกาวินาศ, วินาศ, มฤตยู.) · Western: The Moon is waxing (50% of the way to full): good for things that should grow.; Transiting Venus conjunct your natal Sun: a helpful link to you. (but The Moon is void of course 12:42–21:35: do not start then.) · Japanese: 先勝 Win first: good in the morning, poor in the afternoon. · Korean: 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites). (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.; Universal Day 3: socialising, writing, presenting, creative work, celebrations. · Feng shui: - (but Day star 二黑 Two Black: the sickness star.) · Zi Wei: A good day in general: the day's 化祿 (gain) lands on 天機 in the day's own palace; helpful stars (文曲) sit in the day's palace. · Indian: Panchang at sunrise (06:34): Shukla Ashtami, Purva Bhadrapada, Siddhi yoga, Vishti karana.; It moves into Uttara Bhadrapada at 17:01. (but The Moon is in Purva Bhadrapada, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.)
-- 2026-12-20 Sun (Fair): Chinese: Day pillar 戊辰.; Officer 定 Stable is a good officer. (but Black Path day (天牢).) · Thai: Lucky lunar day: ดิถีสิทธิโชค.; Sunday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose. (but An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.) · Western: The Moon is in Taurus at midday, a sign that suits this purpose.; The Moon is exalted in Taurus: steady and fruitful. (but Transiting Moon square your natal Ascendant: a touch of friction.) · Japanese: - (but 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.) · Korean: 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals). (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. · Feng shui: 定 Stable day: a good officer. (but Day star 五黃 Five Yellow: the Five Yellow, the heaviest misfortune star.) · Zi Wei: A good day in general: the day's 化祿 (gain) on 貪狼 supports the day's palace; helpful stars (祿存) sit in the day's palace. · Indian: Panchang at sunrise (06:35): Shukla Ekadashi, Ashwini, Parigha yoga, Vanija karana.; Shukla Ekadashi: a favourable tithi. (but Parigha yoga at sunrise: counted inauspicious.)
+- 2026-12-17 Thu (Excellent): Chinese: Day pillar 乙丑.; Yellow Path day (天德). (but Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.) · Thai: Thursday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose. (but Unlucky lunar-day names: ทรธึก, ทัคธทิน, กาลโชค, กาลสูร, กาลทัณฑ์, โลกาวินาศ, วินาศ, มฤตยู.) · Western: The Moon is waxing (50% of the way to full): good for things that should grow.; Transiting Venus conjunct your natal Sun: a helpful link to you. (but The Moon is void of course 12:42–21:35: do not start then.) · Japanese: 先勝 Win first: good in the morning, poor in the afternoon. · Korean: 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites). (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.; Universal Day 3: socialising, writing, presenting, creative work, celebrations. · Feng shui: - (but Day star 二黑 Two Black: the sickness star.) · Zi Wei: A good day in general: the day's 化祿 (gain) lands on 天機 in the day's own palace; helpful stars (文曲) sit in the day's palace. · Indian: Panchang at sunrise (06:34): Shukla Ashtami, Purva Bhadrapada, Siddhi yoga, Vishti karana.; It moves into Uttara Bhadrapada at 17:01. (but At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.)
+- 2026-12-20 Sun (Fair): Chinese: Day pillar 戊辰.; Officer 定 Stable is a good officer. (but Black Path day (天牢).) · Thai: Lucky lunar day: ดิถีสิทธิโชค.; Sunday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose. (but An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.) · Western: The Moon is in Taurus at midday, a sign that suits this purpose.; The Moon is exalted in Taurus: steady and fruitful. (but Transiting Moon square your natal Ascendant: a touch of friction.) · Japanese: - (but 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.) · Korean: 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals). (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. · Feng shui: 定 Stable day: a good officer. (but Day star 五黃 Five Yellow: the Five Yellow, the heaviest misfortune star.) · Zi Wei: A good day in general: the day's 化祿 (gain) on 貪狼 supports the day's palace; helpful stars (祿存) sit in the day's palace. · Indian: Panchang at sunrise (06:35): Shukla Ekadashi, Ashwini, Parigha yoga, Vanija karana.; Shukla Ekadashi: a favourable tithi. (but Vishti (Bhadra) karana 10:48–21:45: no auspicious work in that time.)
 - 2026-12-16 Wed (Fair): Chinese: Day pillar 甲子.; Yellow Path day (金匮). (but Weak for your chart: Stem Wood is favourable, Branch Water is unfavourable.) · Thai: - (but The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).) · Western: The Moon is waxing (43% of the way to full): good for things that should grow.; Transiting Moon trine your natal Sun: a helpful link to you. (but Transiting Venus square your natal Ascendant: a touch of friction.) · Japanese: 天赦日 Heaven’s pardon day: the luckiest day in the Japanese calendar, when heaven forgives everything; good for any start.; 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow). (but 赤口 Red mouth: unlucky except at noon (11:00–13:00).) · Korean: 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip. (but 눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared.) · Numerology: - (but Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.) · Feng shui: Day star 一白 One White: one of the three white stars, auspicious for most matters. (but 歲破日 Year breaker day: the day branch 子 clashes the year's 午, the worst kind of day in the year.) · Zi Wei: A good day in general: the day's 化祿 (gain) on 廉貞 supports the day's palace; helpful stars (右弼) sit in the day's palace. · Indian: Panchang at sunrise (06:33): Shukla Saptami, Shatabhisha, Vajra yoga, Garaja karana.; Shukla Saptami: a favourable tithi. (but Sankranti (the Sun changes sign today): avoided for muhurta.)
 
-Days to avoid for this purpose: 2026-12-18, 2026-12-21.
+Days to avoid for this purpose: 2026-12-21.
 
 ## Suggested prompt (edit before sending)
 

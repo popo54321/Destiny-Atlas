@@ -2,11 +2,12 @@
 import type { MonthGridWords } from './words.types.ts'
 import { THAI_DIGIT } from '../../arts/thai/thai.ts'
 import { LUNAR_MONTH_TH } from '../../arts/vedic/texts.th.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 const thd = (n: number) => String(n).split('').map((c) => THAI_DIGIT[Number(c)]).join('')
 
 export const TH: MonthGridWords = {
-  culture: { thai: 'ไทย', chinese: 'จีน', japanese: 'ญี่ปุ่น', korean: 'เกาหลี', indian: 'อินเดีย', western: 'ตะวันตก' },
+  culture: ORIGIN_NAMES.th,
   smallDate: {
     thai: 'วันข้างขึ้นข้างแรมแบบไทย',
     chinese: 'วันตามปฏิทินจันทรคติจีน (เดือน.วัน เช่น 11.5 คือวันที่ 5 เดือน 11)',

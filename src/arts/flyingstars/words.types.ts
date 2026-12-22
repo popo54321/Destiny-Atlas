@@ -148,14 +148,14 @@ export interface FlyingStarsWords {
     title: (name: string) => string
     plainTitle: (name: string) => string
     money: (period: Star, at: Palace[]) => string
-    people: (period: Star, at: Palace[]) => string
+    people: (period: Star, at: Palace[], sleep: Palace) => string
     quiet: (at: Palace[]) => string
     /** Good for money or work, with a 5 beside it: one sentence for both. */
     touchy: (at: Palace[]) => string
     overall: (best: Palace[], weakest: Palace[]) => string
     house: (o: { sitting: Palace; houseGroup: Group; houseGua: Star; group: Group; fits: boolean; back: MansionStar; front: MansionStar }) => string
-    both: (bed: Palace[], desk: Palace[]) => string
-    plain: (o: { money: Palace[]; desk: Palace[]; people: Palace[]; bed: Palace[]; quiet: Palace[]; touchy: Palace[]; fits: boolean }) => string[]
+    both: (o: { sleep: Palace; work: Palace; sleepMine: boolean; workMine: boolean }) => string
+    plain: (o: { money: Palace[]; people: Palace[]; advice: HomeAdvice; quiet: Palace[]; touchy: Palace[]; fits: boolean }) => string[]
   }
   year: {
     title: (name: string, year: number) => string

@@ -4,19 +4,19 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { BAD_DREAM_CUSTOMS, HSE, SANOOK_FIVE } from '../../sections/dreams/after.ts'
 import type { BadDreamCustom } from '../../sections/dreams/types.ts'
+import { cultureName } from '../../shared/lens/lensLabel.ts'
 import { Lines, Part, ShelfDetail, Sources } from '../shelf/Shelf.tsx'
-import { BOOK_ORDER, FLAG, sortBooks } from './books.tsx'
+import { BOOK_ORDER, flagged, sortBooks } from './books.tsx'
 import { Calls } from './Care.tsx'
 import { DREAMS_WORDS } from './words.ts'
 
 function Custom({ c }: { c: BadDreamCustom }) {
   const [lang] = useLang()
-  const w = useWords(DREAMS_WORDS)
   return (
     <details className="dream-custom card">
       <summary>
-        <strong>{FLAG[c.tradition]} {pick(c.names, lang)}</strong>
-        <span className="small muted">{w.short[c.tradition]}</span>
+        <strong>{flagged(c.tradition, pick(c.names, lang))}</strong>
+        <span className="small muted">{cultureName(c.tradition, lang)}</span>
       </summary>
       <ol>
         {c.how.map((h) => (

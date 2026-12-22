@@ -1,22 +1,16 @@
 // The shape of one charm in the charm finder (ROADMAP J34). Types and lists only.
-import type { CultureId } from '../../arts/ids.ts'
 import type { Both, Entry } from '../content.types.ts'
 import { CHARM_WISHES } from './types.ts'
+import type { Owned } from '../../systems/regions.ts'
 
 /** What people keep a charm for: the stones' wishes and travel. */
 export const CHARM_USES = [...CHARM_WISHES, 'travel'] as const
 export type CharmUse = (typeof CHARM_USES)[number]
 
-/** The traditions with charms in the list. */
-export const FINDER_TRADITIONS = ['thai', 'chinese', 'japanese', 'korean', 'indian', 'western'] as const satisfies readonly CultureId[]
-export type FinderTradition = (typeof FINDER_TRADITIONS)[number]
-
 /** Where a charm is kept: on the body, at home or in the shop, either, or left at the shrine. */
 export type CharmPlace = 'worn' | 'home' | 'both' | 'shrine'
 
-export interface Charm extends Entry {
-  /** Whose charm it is, its home first. */
-  traditions: FinderTradition[]
+export interface Charm extends Entry, Owned {
   uses: CharmUse[]
   kept: CharmPlace
   /** What the thing is, in a line. Shown on the card. */

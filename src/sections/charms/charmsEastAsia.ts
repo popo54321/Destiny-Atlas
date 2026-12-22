@@ -9,7 +9,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'pixiu',
     names: { en: 'Pixiu, the winged lion', th: 'ปี่เซียะ', local: [L.zh('貔貅')] },
-    traditions: ['chinese', 'thai'],
+    origins: ['chinese', 'thai'],
     uses: ['money', 'protection', 'luck'],
     kept: 'both',
     what: b('A winged lion of Chinese legend with a big mouth, as a bracelet bead, a pendant or a statue.', 'สัตว์มงคลจีนคล้ายสิงโตมีปีก ปากกว้าง มีทั้งแบบกำไล จี้ และองค์ตั้ง'),
@@ -26,7 +26,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'five-emperor-coins',
     names: { en: 'Five-emperor coins', th: 'เหรียญห้าจักรพรรดิ', local: [L.zh('五帝錢')] },
-    traditions: ['chinese'],
+    origins: ['chinese'],
     uses: ['money', 'protection'],
     kept: 'both',
     what: b('Five old coins with square holes, one from each of five Qing emperors: Shunzhi, Kangxi, Yongzheng, Qianlong and Jiaqing.', 'เหรียญจีนโบราณรูเหลี่ยม 5 เหรียญ จากจักรพรรดิราชวงศ์ชิง 5 พระองค์ ได้แก่ ซุ่นจื้อ คังซี ยงเจิ้ง เฉียนหลง และเจียชิ่ง'),
@@ -41,7 +41,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'tai-sui-charm',
     names: { en: 'Tai Sui charm, for the god of the year', th: 'ยันต์ไท้ส่วยเอี๊ย', local: [L.zh('太歲符')] },
-    traditions: ['chinese'],
+    origins: ['chinese'],
     uses: ['protection', 'luck'],
     kept: 'home',
     what: b('A paper charm for the god who looks after the year, given at a temple.', 'กระดาษยันต์ของเทพเจ้าผู้ดูแลปีนั้น รับได้ที่ศาลเจ้า'),
@@ -56,7 +56,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'peace-charm',
     names: { en: 'Peace charm from a Chinese temple', th: 'ฮู้คุ้มครองจากศาลเจ้า', local: [L.zh('平安符')] },
-    traditions: ['chinese'],
+    origins: ['chinese'],
     uses: ['protection', 'travel', 'health'],
     kept: 'worn',
     what: b('A small folded paper charm or a red pouch from a temple.', 'กระดาษยันต์พับเล็กๆ หรือถุงผ้าสีแดงที่ได้จากศาลเจ้า'),
@@ -71,7 +71,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'yue-lao-thread',
     names: { en: 'Yue Lao’s red thread', th: 'ด้ายแดงเฒ่าจันทรา (เทพเจ้าแห่งความรักของจีน)', local: [L.zh('月老紅線')] },
-    traditions: ['chinese'],
+    origins: ['chinese'],
     uses: ['love'],
     kept: 'worn',
     what: b('A length of red thread from a temple of Yue Lao, the old man under the moon who ties couples together.', 'ด้ายแดงจากศาลเฒ่าจันทรา เทพเจ้าผู้ผูกคู่ให้คนรักได้พบกัน'),
@@ -86,7 +86,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'gourd',
     names: { en: 'Lucky gourd', th: 'น้ำเต้า', local: [L.zh('葫蘆')] },
-    traditions: ['chinese'],
+    origins: ['chinese'],
     uses: ['health', 'protection', 'luck'],
     kept: 'home',
     what: b('A bottle gourd, or one made of copper, jade or clay, shaped like a figure 8.', 'ลูกน้ำเต้าจริง หรือทำจากทองแดง หยก หรือดินเผา รูปคล้ายเลข 8'),
@@ -101,7 +101,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'omamori',
     names: { en: 'Omamori, the shrine pouch', th: 'โอมาโมริ', local: [L.ja('お守り')] },
-    traditions: ['japanese'],
+    origins: ['japanese'],
     uses: ['study', 'love', 'travel', 'health', 'protection', 'money'],
     kept: 'worn',
     what: b('A small brocade pouch from a Japanese shrine or temple with a prayer inside.', 'ถุงผ้าปักใบเล็กจากศาลเจ้าหรือวัดญี่ปุ่น ข้างในมีคำอธิษฐาน'),
@@ -116,7 +116,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'maneki-neko',
     names: { en: 'Lucky cat (Maneki-neko)', th: 'แมวกวัก (มาเนกิเนโกะ)', local: [L.ja('招き猫')] },
-    traditions: ['japanese'],
+    origins: ['japanese'],
     uses: ['money', 'work', 'luck'],
     kept: 'home',
     what: b('A cat with one paw raised, beckoning.', 'ตุ๊กตาแมวยกขาหน้ากวักเรียก'),
@@ -130,7 +130,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'daruma',
     names: { en: 'Daruma doll', th: 'ตุ๊กตาดารุมะ', local: [L.ja('だるま')] },
-    traditions: ['japanese'],
+    origins: ['japanese'],
     uses: ['work', 'study', 'luck'],
     kept: 'home',
     what: b('A round red doll with blank eyes that always rolls back upright, made after Bodhidharma, the founder of Zen.', 'ตุ๊กตากลมสีแดงที่ยังไม่ได้วาดตา ล้มแล้วลุกเอง มีต้นแบบมาจากพระโพธิธรรมหรือตั๊กม้อ'),
@@ -145,7 +145,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'ema',
     names: { en: 'Ema wishing plaque', th: 'แผ่นไม้ขอพรเอมะ', local: [L.ja('絵馬')] },
-    traditions: ['japanese'],
+    origins: ['japanese'],
     uses: ['study', 'love', 'health', 'luck'],
     kept: 'shrine',
     what: b('A small wooden plaque with a picture on one side and room for a wish on the other.', 'แผ่นไม้เล็กๆ ด้านหนึ่งมีรูป อีกด้านเว้นไว้ให้เขียนคำขอ'),
@@ -159,7 +159,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'hamaya',
     names: { en: 'Hamaya, the demon-breaking arrow', th: 'ฮามายะ ลูกศรกันสิ่งชั่วร้าย', local: [L.ja('破魔矢')] },
-    traditions: ['japanese'],
+    origins: ['japanese'],
     uses: ['protection', 'luck'],
     kept: 'home',
     what: b('A decorated arrow sold at shrines at New Year.', 'ลูกศรประดับสวยงามที่ศาลเจ้าให้เช่าช่วงปีใหม่'),
@@ -174,7 +174,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'ofuda',
     names: { en: 'Ofuda, the slip for a home shrine', th: 'โอฟุดะ', local: [L.ja('お札')] },
-    traditions: ['japanese'],
+    origins: ['japanese'],
     uses: ['protection', 'luck'],
     kept: 'home',
     what: b('A slip of paper or wood with the name of a god, from a Japanese shrine.', 'แผ่นกระดาษหรือไม้เขียนพระนามเทพเจ้า จากศาลเจ้าญี่ปุ่น'),
@@ -189,7 +189,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'kumade',
     names: { en: 'Kumade lucky rake', th: 'คราดมงคลคุมาเดะ', local: [L.ja('熊手')] },
-    traditions: ['japanese'],
+    origins: ['japanese'],
     uses: ['money', 'work', 'luck'],
     kept: 'home',
     what: b('A bamboo rake covered in lucky figures, from the Tori no Ichi fairs in November.', 'คราดไม้ไผ่ประดับของมงคล หาได้ในงานโทริโนะอิจิเดือนพฤศจิกายน'),
@@ -205,7 +205,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'bujeok',
     names: { en: 'Bujeok paper charm', th: 'ยันต์เกาหลี (พูจอก)', local: [L.ko('부적')] },
-    traditions: ['korean'],
+    origins: ['korean'],
     uses: ['protection', 'luck', 'health', 'love'],
     kept: 'both',
     what: b('Yellow paper with red letters and patterns, drawn by a monk, a shaman or a fortune teller.', 'กระดาษสีเหลืองเขียนอักขระและลวดลายสีแดง โดยพระ ร่างทรง หรือหมอดูเกาหลี'),
@@ -220,7 +220,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'bokjumeoni',
     names: { en: 'Lucky pouch (Bokjumeoni)', th: 'ถุงผ้านำโชคเกาหลี (พกจูมอนี)', local: [L.ko('복주머니')] },
-    traditions: ['korean'],
+    origins: ['korean'],
     uses: ['luck', 'health', 'protection'],
     kept: 'worn',
     what: b('A small silk pouch with a drawstring, often embroidered with signs for luck and long life.', 'ถุงผ้าไหมใบเล็กมีเชือกรูด มักปักลายที่หมายถึงโชคและอายุยืน'),
@@ -234,7 +234,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'norigae',
     names: { en: 'Norigae, the dress tassel', th: 'โนรีแก', local: [L.ko('노리개')] },
-    traditions: ['korean'],
+    origins: ['korean'],
     uses: ['luck', 'health', 'money'],
     kept: 'worn',
     what: b('A tasselled ornament with knots and a jewel or small figure, hung on a hanbok, the traditional Korean dress.', 'พู่ห้อยถักเงื่อนประดับหยกหรือของมงคล ใช้ห้อยชุดฮันบก'),
@@ -248,7 +248,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
   {
     id: 'bokjori',
     names: { en: 'Lucky rice strainer (Bokjori)', th: 'กระชอนข้าวมงคล (พกโจรี)', local: [L.ko('복조리')] },
-    traditions: ['korean'],
+    origins: ['korean'],
     uses: ['luck', 'money'],
     kept: 'home',
     what: b('A small bamboo scoop once used to lift clean rice from water.', 'กระชอนไม้ไผ่เล็กๆ ที่สมัยก่อนใช้ช้อนข้าวสารจากน้ำ'),

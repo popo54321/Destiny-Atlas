@@ -41,5 +41,27 @@
 .vd-key.gen-good { box-shadow: inset 0 -3px 0 var(--wood); }
 .vd-key.gen-bad { box-shadow: inset 0 -3px 0 var(--fire); }
 .vd-key.today { outline: 2px solid var(--gold); }
-.vd-times { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.2rem 1rem; font-size: 0.88rem; }
+/* The hours of the day (DayHours.tsx) */
+.vd-hours { margin: 0.6rem 0; }
+.vd-hours-say { margin: 0 0 0.4rem; }
+.vd-strip { position: relative; display: flex; height: 1.1rem; border-radius: 0.3rem; overflow: hidden; }
+.vd-strip span { flex: 0 0 auto; box-shadow: inset -1px 0 0 var(--card); }
+.vd-strip .good { background: var(--wood); }
+.vd-strip .fair { background: color-mix(in srgb, var(--muted) 35%, var(--card)); }
+.vd-strip .poor { background: color-mix(in srgb, var(--fire) 65%, var(--card)); }
+.vd-strip i { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--text); }
+.vd-strip-scale { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.75rem; }
+.detail details.vd-each { margin-top: 0.4rem; }
+.vd-each summary { cursor: pointer; color: var(--accent); font-size: 0.9em; padding: 0.3rem 0; }
+.vd-parts { list-style: none; margin: 0.3rem 0; padding: 0; display: grid; gap: 0.35rem; }
+.vd-parts li { display: grid; grid-template-columns: 6.4rem 4.2rem minmax(0, 1fr); gap: 0.4rem; align-items: baseline; }
+@media (max-width: 480px) {
+  .vd-parts li { grid-template-columns: auto 1fr; column-gap: 0.7rem; row-gap: 0; }
+  .vd-parts li > span:last-child { grid-column: 1 / -1; }
+}
+.vd-part-time { font-variant-numeric: tabular-nums; }
+.vd-parts b.good { color: var(--wood); }
+.vd-parts b.fair { color: var(--muted); }
+.vd-parts b.poor { color: var(--fire); }
+.vd-hora { display: inline-block; margin-right: 0.35rem; }
 .vd-maha-head b { white-space: nowrap; }

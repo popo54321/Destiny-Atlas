@@ -9,7 +9,7 @@ export const INDIAN_WESTERN_CHARMS: readonly Charm[] = [
   {
     id: 'rudraksha',
     names: { en: 'Rudraksha beads', th: 'ลูกประคำรุทรักษะ', local: [L.hi('रुद्राक्ष')] },
-    traditions: ['indian'],
+    origins: ['indian'],
     uses: ['calm', 'protection', 'health'],
     kept: 'worn',
     what: b('Dried seeds of a tree, with natural grooves called faces. A string has 108 beads and one more.', 'เมล็ดไม้แห้งที่มีร่องธรรมชาติ เรียกว่าหน้า หนึ่งเส้นมี 108 เม็ดบวกอีกหนึ่งเม็ด'),
@@ -24,7 +24,7 @@ export const INDIAN_WESTERN_CHARMS: readonly Charm[] = [
   {
     id: 'yantra-plate',
     names: { en: 'Yantra plate', th: 'แผ่นยันต์อินเดีย (ยันตระ)', local: [L.hi('यंत्र')] },
-    traditions: ['indian'],
+    origins: ['indian'],
     uses: ['money', 'luck', 'calm'],
     kept: 'home',
     what: b('A metal plate engraved with triangles, petals and a centre point, such as the Sri Yantra.', 'แผ่นโลหะสลักรูปสามเหลี่ยม กลีบบัว และจุดกลาง เช่น ศรียันตระ'),
@@ -39,7 +39,7 @@ export const INDIAN_WESTERN_CHARMS: readonly Charm[] = [
   {
     id: 'navaratna-ring',
     names: { en: 'Nine-gem ring or pendant (Navaratna)', th: 'แหวนหรือจี้นพรัตน์', local: [L.hi('नवरत्न')] },
-    traditions: ['indian', 'thai'],
+    origins: ['indian', 'thai'],
     uses: ['protection', 'luck', 'work'],
     kept: 'worn',
     what: b('One piece of jewellery set with nine gems, one for each planet, with the Sun’s ruby in the middle in India.', 'เครื่องประดับชิ้นเดียวฝังพลอย 9 ชนิดแทนดาว 9 ดวง แบบอินเดียวางทับทิมซึ่งแทนดวงอาทิตย์ไว้ตรงกลาง'),
@@ -54,7 +54,7 @@ export const INDIAN_WESTERN_CHARMS: readonly Charm[] = [
   {
     id: 'kalava',
     names: { en: 'Kalava, the red temple thread', th: 'ด้ายแดงกาลาวา', local: [L.hi('कलावा')] },
-    traditions: ['indian'],
+    origins: ['indian'],
     uses: ['protection', 'luck'],
     kept: 'worn',
     what: b('Red or red and yellow cotton thread that a priest ties on the wrist.', 'ด้ายฝ้ายสีแดง หรือแดงสลับเหลือง ที่พราหมณ์ผูกข้อมือให้'),
@@ -69,7 +69,7 @@ export const INDIAN_WESTERN_CHARMS: readonly Charm[] = [
   {
     id: 'nimbu-mirchi',
     names: { en: 'Lemon and chillies (Nimbu mirchi)', th: 'มะนาวกับพริกแขวน (นิมบู มิรจี)', local: [L.hi('नींबू मिर्ची')] },
-    traditions: ['indian'],
+    origins: ['indian'],
     uses: ['protection', 'work', 'money'],
     kept: 'home',
     what: b('A lemon and seven green chillies on one thread.', 'มะนาวหนึ่งลูกกับพริกเขียวเจ็ดเม็ด ร้อยด้วยด้ายเส้นเดียว'),
@@ -85,7 +85,7 @@ export const INDIAN_WESTERN_CHARMS: readonly Charm[] = [
   {
     id: 'horseshoe',
     names: { en: 'Horseshoe', th: 'เกือกม้า' },
-    traditions: ['western'],
+    origins: ['western'],
     uses: ['luck', 'protection'],
     kept: 'home',
     what: b('An iron shoe from a horse, or a small copy.', 'เกือกม้าเหล็กของจริง หรือแบบจำลองชิ้นเล็ก'),
@@ -99,7 +99,7 @@ export const INDIAN_WESTERN_CHARMS: readonly Charm[] = [
   {
     id: 'four-leaf-clover',
     names: { en: 'Four-leaf clover', th: 'ใบโคลเวอร์สี่แฉก' },
-    traditions: ['western'],
+    origins: ['western'],
     uses: ['luck'],
     kept: 'worn',
     what: b('A clover with four leaflets instead of three. About one in 5,000 has them.', 'ใบโคลเวอร์ที่มีสี่แฉกแทนที่จะเป็นสามแฉก เจอราวหนึ่งใน 5,000 ต้น'),
@@ -113,24 +113,25 @@ export const INDIAN_WESTERN_CHARMS: readonly Charm[] = [
   },
   {
     id: 'nazar',
-    names: { en: 'Blue eye bead (Nazar)', th: 'ลูกปัดตาสีฟ้า (นาซาร์)', local: [L.tr('nazar boncuğu')] },
-    traditions: ['western'],
+    names: { en: 'Blue eye bead (Nazar)', th: 'ลูกปัดตาสีฟ้า (นาซาร์)', local: [L.tr('nazar boncuğu'), L.el('μάτι'), L.fa('چشم‌نظر')] },
+    origins: ['turkish', 'greek', 'iranian'],
+    withCultures: ['western'], // Greece is in Europe too, so someone who follows the West keeps it
     uses: ['protection', 'travel'],
     kept: 'both',
     what: b('A blue glass bead with an eye on it, from Turkey, Greece and Iran.', 'ลูกปัดแก้วสีน้ำเงินรูปดวงตา จากตุรกี กรีซ และอิหร่าน'),
-    meaning: b('It stares back at the evil eye, the harm believed to come from an envious look.', 'เชื่อกันว่าสายตาของคนที่อิจฉาทำให้เกิดเรื่องไม่ดีได้ ลูกปัดนี้จะจ้องกลับแทนเรา'),
+    meaning: b('It stares back at the evil eye, the harm believed to come from an envious look. In Iran, blue beads, shells and agate do the same job.', 'เชื่อกันว่าสายตาของคนที่อิจฉาทำให้เกิดเรื่องไม่ดีได้ ลูกปัดนี้จะจ้องกลับแทนเรา ที่อิหร่านใช้ลูกปัดสีฟ้า เปลือกหอย หรือหินอาเกตกันสายตาแบบนี้เหมือนกัน'),
     place: [b('Over a door, in the car or office, or worn as jewellery.', 'แขวนเหนือประตู ในรถ ที่ทำงาน หรือใส่เป็นเครื่องประดับ')],
     firstUse: [CLINE.noRite],
     care: [b('Wipe the glass with a soft cloth.', 'เช็ดแก้วด้วยผ้านุ่ม')],
     taboos: [],
     retire: [b('If it cracks, believers say it has done its job. Wrap the glass, throw it away and hang a new one.', 'ถ้าแตก ถือว่ารับแทนเราไปแล้ว ห่อเศษแก้วทิ้ง แล้วเปลี่ยนอันใหม่')],
     safety: [b('Don’t pin beads on a baby’s clothes or cot: they can come loose and choke.', 'ไม่กลัดลูกปัดไว้ที่เสื้อหรือเปลเด็กทารก เพราะหลุดเข้าปากติดคอได้')],
-    sources: [CSRC.nazar, CSRC.symbolNazar],
+    sources: [CSRC.kansasNazar, CSRC.iranicaEye, CSRC.nazar, CSRC.symbolNazar],
   },
   {
     id: 'cornicello',
     names: { en: 'Italian horn (Cornicello)', th: 'เขาแดงอิตาลี (คอร์นิเชลโล)' },
-    traditions: ['western'],
+    origins: ['western'],
     uses: ['protection', 'luck'],
     kept: 'worn',
     what: b('A small twisted horn, often red, that looks like a chilli.', 'จี้รูปเขาบิดเกลียว มักเป็นสีแดง คล้ายพริก'),

@@ -25,6 +25,7 @@ import { dayActs, dayHours, dayLucky, type Act } from './dayCard.ts'
 import { artName, load } from './dayParts.ts'
 import { hm } from '../../calendar/gooddays/types.ts'
 import NextGoodDay from './NextGoodDay.tsx'
+import NextHours from './NextHours.tsx'
 import { SetOutLine } from './SetOut.tsx'
 import { SET_OUT_WORDS } from './setOutWords.ts'
 import { artDayLine } from './plainToday.ts'
@@ -166,7 +167,7 @@ export default function YourDay() {
       <dl className="yd-rows">
         <HolyToday iso={iso} lens={lens.lens} />
         <Row icon="⏰" label={careful ? w.saferHours : w.bestHours}>
-          {!hours.read ? w.noHours : hours.good.length ? hours.good.map(({ slot, now: on }) => (on ? w.nowUntil(until(slot.to)) : w.stretch(hm(slot.from), until(slot.to)))).join(w.thenJoin) : w.noneLeft}
+          {!hours.read ? w.noHours : hours.good.length ? hours.good.map(({ slot, now: on }) => (on ? w.nowUntil(until(slot.to)) : w.stretch(hm(slot.from), until(slot.to)))).join(w.thenJoin) : <NextHours had={hours.had} ctx={ctx} arts={answer.arts.map((a) => a.art)} own={own} lang={lang} />}
         </Row>
         {answer.arts.some((a) => a.art === 'thai') && (
           <Row icon="🚪" label={pick(SET_OUT_WORDS, lang).row}>

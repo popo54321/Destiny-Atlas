@@ -171,7 +171,7 @@
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
-<span class="agree-mark" title="Thai and Indian: yes">Thai and Indian<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Western: yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
@@ -224,7 +224,7 @@
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Western: neither yes nor no">Western<!-- --> <!-- -->—</span>
 </span>
 </button>
@@ -1499,7 +1499,7 @@
 <b>Indian</b> <span class="today-term">मुहूर्त</span> <span class="grade good">Good</span>
 </div>
 <div class="small">A good day for “Any important matter”.</div>
-<div class="small">Best time:<!-- --> <!-- -->10:48–12:12<span class="today-term">clear of the unlucky stretch 15:02–16:27 · Rahu Kalam</span>
+<div class="small">Best time:<!-- --> <!-- -->10:48–12:12<span class="today-term">taking in the lucky midday stretch, clear of the unlucky stretch 15:02–16:27 · Abhijit muhurta · Rahu Kalam</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
@@ -1515,9 +1515,13 @@
 </span>
 <span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 Needs care: A period of illness: avoid new starts, and treatment that can wait.">
 </span>
-<span class="gd-seg poor" style="left:33.19444444444444%;width:5.902777777777778%" title="07:58–09:23 Needs care: A period of unease: avoid new starts, though dealings with government can go ahead.">
+<span class="gd-seg poor" style="left:33.19444444444444%;width:3.5416666666666665%" title="07:58–08:49 Needs care: A period of unease: avoid new starts, though dealings with government can go ahead.">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:5.902777777777778%" title="09:23–10:48 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
+<span class="gd-seg poor" style="left:36.736111111111114%;width:2.361111111111111%" title="08:49–09:23 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
+</span>
+<span class="gd-seg poor" style="left:39.09722222222222%;width:0.7638888888888888%" title="09:23–09:34 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
+</span>
+<span class="gd-seg poor" style="left:39.861111111111114%;width:5.138888888888888%" title="09:34–10:48 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
 </span>
 <span class="gd-seg good" style="left:45%;width:4.305555555555555%" title="10:48–11:50 Good: A period of gain: good for business, buying and study.">
 </span>
@@ -1587,18 +1591,32 @@
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:58</span>
 <span class="gd-slot-rate poor">Needs care</span>
 <span class="gd-slot-label">A period of illness: avoid new starts, and treatment that can wait.</span>
-<span class="today-term">Illness time · Rog choghadiya</span>
-<span class="gd-slot-why muted">Why this rating: <!-- -->illness: avoid new work</span>
+<span class="today-term">Rest time · Rog choghadiya</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->better for resting: avoid new work</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">07:58<!-- -->–<!-- -->09:23</span>
+<span class="gd-slot-time">07:58<!-- -->–<!-- -->08:49</span>
 <span class="gd-slot-rate poor">Needs care</span>
 <span class="gd-slot-label">A period of unease: avoid new starts, though dealings with government can go ahead.</span>
 <span class="today-term">Anxiety time · Udveg choghadiya</span>
 <span class="gd-slot-why muted">Why this rating: <!-- -->unsettled: avoid new work</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">09:23<!-- -->–<!-- -->10:48</span>
+<span class="gd-slot-time">08:49<!-- -->–<!-- -->09:23</span>
+<span class="gd-slot-rate poor">Needs care</span>
+<span class="gd-slot-label">A bad period every Indian almanac marks: don’t start anything important now.</span>
+<span class="today-term">Unlucky stretch · Dur Muhurta</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->no new starts</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">09:23<!-- -->–<!-- -->09:34</span>
+<span class="gd-slot-rate poor">Needs care</span>
+<span class="gd-slot-label">A bad period every Indian almanac marks: don’t start anything important now.</span>
+<span class="today-term">Unlucky stretch · Yamaganda · Dur Muhurta</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->no new starts</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">09:34<!-- -->–<!-- -->10:48</span>
 <span class="gd-slot-rate poor">Needs care</span>
 <span class="gd-slot-label">A bad period every Indian almanac marks: don’t start anything important now.</span>
 <span class="today-term">Unlucky stretch · Yamaganda</span>
@@ -1644,8 +1662,8 @@
 <span class="gd-slot-time">16:27<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate poor">Needs care</span>
 <span class="gd-slot-label">A period of illness: avoid new starts, and treatment that can wait.</span>
-<span class="today-term">Illness time · Rog choghadiya</span>
-<span class="gd-slot-why muted">Why this rating: <!-- -->illness: avoid new work</span>
+<span class="today-term">Rest time · Rog choghadiya</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->better for resting: avoid new work</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->19:27</span>
@@ -1685,7 +1703,7 @@
 </div>
 </div>
 <div class="small" hidden="" data-ask-keep="true">
-<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta</span>
+<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta</span>
 </p>
 <ul>
 <li class="harmony">
@@ -2449,7 +2467,7 @@
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
-<span class="agree-mark" title="Thai and Indian: yes">Thai and Indian<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Western: yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
@@ -2502,7 +2520,7 @@
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Western: neither yes nor no">Western<!-- --> <!-- -->—</span>
 </span>
 </button>
@@ -3777,7 +3795,7 @@
 <b>อินเดีย</b> <span class="today-term">मुहूर्त</span> <span class="grade good">ดี</span>
 </div>
 <div class="small">วันนี้ดีสำหรับเรื่องสำคัญ</div>
-<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->10:48–12:12<span class="today-term">clear of the unlucky stretch 15:02–16:27 · Rahu Kalam</span>
+<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->10:48–12:12<span class="today-term">taking in the lucky midday stretch, clear of the unlucky stretch 15:02–16:27 · Abhijit muhurta · Rahu Kalam</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
@@ -3793,9 +3811,13 @@
 </span>
 <span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 ต้องระวัง: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้">
 </span>
-<span class="gd-seg poor" style="left:33.19444444444444%;width:5.902777777777778%" title="07:58–09:23 ต้องระวัง: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
+<span class="gd-seg poor" style="left:33.19444444444444%;width:3.5416666666666665%" title="07:58–08:49 ต้องระวัง: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:5.902777777777778%" title="09:23–10:48 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+<span class="gd-seg poor" style="left:36.736111111111114%;width:2.361111111111111%" title="08:49–09:23 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+</span>
+<span class="gd-seg poor" style="left:39.09722222222222%;width:0.7638888888888888%" title="09:23–09:34 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+</span>
+<span class="gd-seg poor" style="left:39.861111111111114%;width:5.138888888888888%" title="09:34–10:48 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
 <span class="gd-seg good" style="left:45%;width:4.305555555555555%" title="10:48–11:50 ดี: ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
 </span>
@@ -3865,18 +3887,32 @@
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:58</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
 <span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้</span>
-<span class="today-term">Illness time · Rog choghadiya</span>
-<span class="gd-slot-why muted">เหตุผล: <!-- -->illness: avoid new work</span>
+<span class="today-term">Rest time · Rog choghadiya</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->better for resting: avoid new work</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">07:58<!-- -->–<!-- -->09:23</span>
+<span class="gd-slot-time">07:58<!-- -->–<!-- -->08:49</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
 <span class="gd-slot-label">ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้</span>
 <span class="today-term">Anxiety time · Udveg choghadiya</span>
 <span class="gd-slot-why muted">เหตุผล: <!-- -->unsettled: avoid new work</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">09:23<!-- -->–<!-- -->10:48</span>
+<span class="gd-slot-time">08:49<!-- -->–<!-- -->09:23</span>
+<span class="gd-slot-rate poor">ต้องระวัง</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="today-term">Unlucky stretch · Dur Muhurta</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->no new starts</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">09:23<!-- -->–<!-- -->09:34</span>
+<span class="gd-slot-rate poor">ต้องระวัง</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="today-term">Unlucky stretch · Yamaganda · Dur Muhurta</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->no new starts</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">09:34<!-- -->–<!-- -->10:48</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
 <span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
 <span class="today-term">Unlucky stretch · Yamaganda</span>
@@ -3922,8 +3958,8 @@
 <span class="gd-slot-time">16:27<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
 <span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้</span>
-<span class="today-term">Illness time · Rog choghadiya</span>
-<span class="gd-slot-why muted">เหตุผล: <!-- -->illness: avoid new work</span>
+<span class="today-term">Rest time · Rog choghadiya</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->better for resting: avoid new work</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->19:27</span>
@@ -3963,7 +3999,7 @@
 </div>
 </div>
 <div class="small" hidden="" data-ask-keep="true">
-<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta</span>
+<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta</span>
 </p>
 <ul>
 <li class="harmony">
@@ -4727,7 +4763,7 @@
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
-<span class="agree-mark" title="Thai and Indian: yes">Thai and Indian<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
@@ -4779,7 +4815,7 @@
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Western: yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
@@ -4823,11 +4859,13 @@
 </span>
 <span class="gd-seg fair split" style="left:78.88888888888889%;width:0.2777777777777778%" title="18:56–19:00 Mixed: 3 of 8 arts say good, 5 say it needs care">
 </span>
-<span class="gd-seg good" style="left:79.16666666666666%;width:4.097222222222222%" title="19:00–19:59 Good: 4 to 5 of 8 arts say good, 2 to 3 say it needs care">
+<span class="gd-seg good" style="left:79.16666666666666%;width:4.097222222222222%" title="19:00–19:59 Good: 4 of 8 arts say good, 3 say it needs care">
 </span>
-<span class="gd-seg fair split" style="left:83.26388888888889%;width:4.236111111111112%" title="19:59–21:00 Mixed: 4 of 8 arts say good, 3 say it needs care">
+<span class="gd-seg poor" style="left:83.26388888888889%;width:4.236111111111112%" title="19:59–21:00 Needs care: 3 of 8 arts say good, 4 say it needs care">
 </span>
-<span class="gd-seg good" style="left:87.5%;width:12.5%" title="21:00–24:00 Good: 4 to 7 of 8 arts say good, 0 to 2 say it needs care">
+<span class="gd-seg fair split" style="left:87.5%;width:0.1388888888888889%" title="21:00–21:02 Mixed: 3 of 8 arts say good, 3 say it needs care">
+</span>
+<span class="gd-seg good" style="left:87.63888888888889%;width:12.36111111111111%" title="21:02–24:00 Good: 4 to 6 of 8 arts say good, 1 to 2 say it needs care">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -4930,18 +4968,23 @@
 <li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->19:59</span>
 <span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">4 to 5 of 8 arts say good, 2 to 3 say it needs care</span>
+<span class="gd-slot-label">4 of 8 arts say good, 3 say it needs care</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">19:59<!-- -->–<!-- -->21:00</span>
+<span class="gd-slot-rate poor">Needs care</span>
+<span class="gd-slot-label">3 of 8 arts say good, 4 say it needs care</span>
 </li>
 <li class="fair split">
-<span class="gd-slot-time">19:59<!-- -->–<!-- -->21:00</span>
+<span class="gd-slot-time">21:00<!-- -->–<!-- -->21:02</span>
 <span class="gd-slot-rate fair">Mixed</span>
-<span class="gd-slot-label">4 of 8 arts say good, 3 say it needs care<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
+<span class="gd-slot-label">3 of 8 arts say good, 3 say it needs care<span class="agree-split-tag"> (<!-- -->split<!-- -->)</span>
 </span>
 </li>
 <li class="good">
-<span class="gd-slot-time">21:00<!-- -->–<!-- -->24:00</span>
+<span class="gd-slot-time">21:02<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">4 to 7 of 8 arts say good, 0 to 2 say it needs care</span>
+<span class="gd-slot-label">4 to 6 of 8 arts say good, 1 to 2 say it needs care</span>
 </li>
 </ul>
 </div>
@@ -6090,7 +6133,7 @@
 <b>Indian</b> <span class="today-term">मुहूर्त</span> <span class="grade fair">Mixed</span>
 </div>
 <div class="small">An ordinary day for “Any important matter”: fine for everyday things.</div>
-<div class="small">Best time:<!-- --> <!-- -->10:48–12:12<span class="today-term">clear of the unlucky stretch 15:02–16:27 · Rahu Kalam</span>
+<div class="small">Best time:<!-- --> <!-- -->10:48–12:12<span class="today-term">taking in the lucky midday stretch, clear of the unlucky stretch 15:02–16:27 · Abhijit muhurta · Rahu Kalam</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
@@ -6106,29 +6149,27 @@
 </span>
 <span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 Needs care: A period of illness: avoid new starts, and treatment that can wait.">
 </span>
-<span class="gd-seg poor" style="left:33.19444444444444%;width:5.902777777777778%" title="07:58–09:23 Needs care: A period of unease: avoid new starts, though dealings with government can go ahead.">
+<span class="gd-seg poor" style="left:33.19444444444444%;width:3.5416666666666665%" title="07:58–08:49 Needs care: A period of unease: avoid new starts, though dealings with government can go ahead.">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:5.902777777777778%" title="09:23–10:48 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
+<span class="gd-seg poor" style="left:36.736111111111114%;width:2.361111111111111%" title="08:49–09:23 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
+</span>
+<span class="gd-seg poor" style="left:39.09722222222222%;width:0.7638888888888888%" title="09:23–09:34 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
+</span>
+<span class="gd-seg poor" style="left:39.861111111111114%;width:5.138888888888888%" title="09:34–10:48 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
 </span>
 <span class="gd-seg good" style="left:45%;width:4.305555555555555%" title="10:48–11:50 Good: A period of gain: good for business, buying and study.">
 </span>
 <span class="gd-seg good" style="left:49.30555555555556%;width:1.5277777777777777%" title="11:50–12:12 Good: The winning hour around local noon: good for starting almost anything.">
 </span>
-<span class="gd-seg poor" style="left:50.83333333333333%;width:5.902777777777778%" title="12:12–13:37 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
+<span class="gd-seg poor" style="left:50.83333333333333%;width:4.930555555555555%" title="12:12–13:23 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
 </span>
-<span class="gd-seg poor" style="left:56.73611111111111%;width:5.902777777777778%" title="13:37–15:02 Needs care: A period of loss: avoid new starts and spending.">
+<span class="gd-seg poor" style="left:55.76388888888889%;width:0.9722222222222222%" title="13:23–13:37 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
+</span>
+<span class="gd-seg poor" style="left:56.73611111111111%;width:5.902777777777778%" title="13:37–15:02 Needs care: The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.">
 </span>
 <span class="gd-seg poor" style="left:62.638888888888886%;width:5.902777777777778%" title="15:02–16:27 Needs care: A bad period every Indian almanac marks: don’t start anything important now.">
 </span>
-<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 Needs care: A period of illness: avoid new starts, and treatment that can wait.">
-</span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:6.597222222222222%" title="17:52–19:27 Needs care: A period of loss: avoid new starts and spending.">
-</span>
-<span class="gd-seg good" style="left:81.04166666666667%;width:6.597222222222222%" title="19:27–21:02 Good: A period of gain: good for business, buying and study.">
-</span>
-<span class="gd-seg poor" style="left:87.63888888888889%;width:6.666666666666667%" title="21:02–22:38 Needs care: A period of unease: avoid new starts, though dealings with government can go ahead.">
-</span>
-<span class="gd-seg good" style="left:94.30555555555556%;width:5.694444444444445%" title="22:38–24:00 Good: A lucky period: good for weddings, ceremonies and starting good work.">
+<span class="gd-seg poor" style="left:68.54166666666667%;width:31.458333333333332%" title="16:27–24:00 Needs care: The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -6178,18 +6219,32 @@
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:58</span>
 <span class="gd-slot-rate poor">Needs care</span>
 <span class="gd-slot-label">A period of illness: avoid new starts, and treatment that can wait.</span>
-<span class="today-term">Illness time · Rog choghadiya</span>
-<span class="gd-slot-why muted">Why this rating: <!-- -->illness: avoid new work</span>
+<span class="today-term">Rest time · Rog choghadiya</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->better for resting: avoid new work</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">07:58<!-- -->–<!-- -->09:23</span>
+<span class="gd-slot-time">07:58<!-- -->–<!-- -->08:49</span>
 <span class="gd-slot-rate poor">Needs care</span>
 <span class="gd-slot-label">A period of unease: avoid new starts, though dealings with government can go ahead.</span>
 <span class="today-term">Anxiety time · Udveg choghadiya</span>
 <span class="gd-slot-why muted">Why this rating: <!-- -->unsettled: avoid new work</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">09:23<!-- -->–<!-- -->10:48</span>
+<span class="gd-slot-time">08:49<!-- -->–<!-- -->09:23</span>
+<span class="gd-slot-rate poor">Needs care</span>
+<span class="gd-slot-label">A bad period every Indian almanac marks: don’t start anything important now.</span>
+<span class="today-term">Unlucky stretch · Dur Muhurta</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->no new starts</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">09:23<!-- -->–<!-- -->09:34</span>
+<span class="gd-slot-rate poor">Needs care</span>
+<span class="gd-slot-label">A bad period every Indian almanac marks: don’t start anything important now.</span>
+<span class="today-term">Unlucky stretch · Yamaganda · Dur Muhurta</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->no new starts</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">09:34<!-- -->–<!-- -->10:48</span>
 <span class="gd-slot-rate poor">Needs care</span>
 <span class="gd-slot-label">A bad period every Indian almanac marks: don’t start anything important now.</span>
 <span class="today-term">Unlucky stretch · Yamaganda</span>
@@ -6211,60 +6266,39 @@
 <span class="gd-slot-why muted">Why this rating: <!-- -->the winning stretch around midday, good for any start</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">12:12<!-- -->–<!-- -->13:37</span>
+<span class="gd-slot-time">12:12<!-- -->–<!-- -->13:23</span>
 <span class="gd-slot-rate poor">Needs care</span>
 <span class="gd-slot-label">A bad period every Indian almanac marks: don’t start anything important now.</span>
 <span class="today-term">Unlucky stretch · Gulika Kalam</span>
 <span class="gd-slot-why muted">Why this rating: <!-- -->avoided for new starts</span>
 </li>
 <li class="poor">
+<span class="gd-slot-time">13:23<!-- -->–<!-- -->13:37</span>
+<span class="gd-slot-rate poor">Needs care</span>
+<span class="gd-slot-label">A bad period every Indian almanac marks: don’t start anything important now.</span>
+<span class="today-term">Unlucky stretch + Stretch to leave alone · Gulika Kalam · Naidhana tara</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->avoided for new starts</span>
+</li>
+<li class="poor">
 <span class="gd-slot-time">13:37<!-- -->–<!-- -->15:02</span>
 <span class="gd-slot-rate poor">Needs care</span>
-<span class="gd-slot-label">A period of loss: avoid new starts and spending.</span>
-<span class="today-term">Loss time · Kaal choghadiya</span>
-<span class="gd-slot-why muted">Why this rating: <!-- -->loss: avoid new work</span>
+<span class="gd-slot-label">The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.</span>
+<span class="today-term">Stretch to leave alone · Naidhana tara</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->the hardest star of the month for you</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">15:02<!-- -->–<!-- -->16:27</span>
 <span class="gd-slot-rate poor">Needs care</span>
 <span class="gd-slot-label">A bad period every Indian almanac marks: don’t start anything important now.</span>
-<span class="today-term">Unlucky stretch · Rahu Kalam</span>
+<span class="today-term">Unlucky stretch + Stretch to leave alone · Rahu Kalam · Naidhana tara</span>
 <span class="gd-slot-why muted">Why this rating: <!-- -->no new starts</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">16:27<!-- -->–<!-- -->17:52</span>
+<span class="gd-slot-time">16:27<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate poor">Needs care</span>
-<span class="gd-slot-label">A period of illness: avoid new starts, and treatment that can wait.</span>
-<span class="today-term">Illness time · Rog choghadiya</span>
-<span class="gd-slot-why muted">Why this rating: <!-- -->illness: avoid new work</span>
-</li>
-<li class="poor">
-<span class="gd-slot-time">17:52<!-- -->–<!-- -->19:27</span>
-<span class="gd-slot-rate poor">Needs care</span>
-<span class="gd-slot-label">A period of loss: avoid new starts and spending.</span>
-<span class="today-term">Loss time, night · Kaal choghadiya</span>
-<span class="gd-slot-why muted">Why this rating: <!-- -->loss: avoid new work</span>
-</li>
-<li class="good">
-<span class="gd-slot-time">19:27<!-- -->–<!-- -->21:02</span>
-<span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">A period of gain: good for business, buying and study.</span>
-<span class="today-term">Gain time, night · Labh choghadiya</span>
-<span class="gd-slot-why muted">Why this rating: <!-- -->gain, good for business and study</span>
-</li>
-<li class="poor">
-<span class="gd-slot-time">21:02<!-- -->–<!-- -->22:38</span>
-<span class="gd-slot-rate poor">Needs care</span>
-<span class="gd-slot-label">A period of unease: avoid new starts, though dealings with government can go ahead.</span>
-<span class="today-term">Anxiety time, night · Udveg choghadiya</span>
-<span class="gd-slot-why muted">Why this rating: <!-- -->unsettled: avoid new work</span>
-</li>
-<li class="good">
-<span class="gd-slot-time">22:38<!-- -->–<!-- -->24:00</span>
-<span class="gd-slot-rate good">Good</span>
-<span class="gd-slot-label">A lucky period: good for weddings, ceremonies and starting good work.</span>
-<span class="today-term">Auspicious time, night · Shubh choghadiya</span>
-<span class="gd-slot-why muted">Why this rating: <!-- -->lucky, good for ceremonies and starts</span>
+<span class="gd-slot-label">The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.</span>
+<span class="today-term">Stretch to leave alone · Naidhana tara</span>
+<span class="gd-slot-why muted">Why this rating: <!-- -->the hardest star of the month for you</span>
 </li>
 </ul>
 </div>
@@ -6276,7 +6310,7 @@
 </div>
 </div>
 <div class="small" hidden="" data-ask-keep="true">
-<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta</span>
+<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta</span>
 </p>
 <ul>
 <li class="harmony">
@@ -7043,7 +7077,7 @@
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
-<span class="agree-mark" title="Thai and Indian: yes">Thai and Indian<!-- --> <!-- -->👍</span>
+<span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Western: strongly yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
@@ -7095,7 +7129,7 @@
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
-<span class="agree-mark" title="Thai and Indian: neither yes nor no">Thai and Indian<!-- --> <!-- -->—</span>
+<span class="agree-mark" title="Thai and Indian: no">Thai and Indian<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Western: yes">Western<!-- --> <!-- -->👍</span>
 </span>
 </button>
@@ -7139,11 +7173,13 @@
 </span>
 <span class="gd-seg fair split" style="left:78.88888888888889%;width:0.2777777777777778%" title="18:56–19:00 กลางๆ: 3 of 8 arts say good, 5 say it needs care">
 </span>
-<span class="gd-seg good" style="left:79.16666666666666%;width:4.097222222222222%" title="19:00–19:59 ดี: 4 to 5 of 8 arts say good, 2 to 3 say it needs care">
+<span class="gd-seg good" style="left:79.16666666666666%;width:4.097222222222222%" title="19:00–19:59 ดี: 4 of 8 arts say good, 3 say it needs care">
 </span>
-<span class="gd-seg fair split" style="left:83.26388888888889%;width:4.236111111111112%" title="19:59–21:00 กลางๆ: 4 of 8 arts say good, 3 say it needs care">
+<span class="gd-seg poor" style="left:83.26388888888889%;width:4.236111111111112%" title="19:59–21:00 ต้องระวัง: 3 of 8 arts say good, 4 say it needs care">
 </span>
-<span class="gd-seg good" style="left:87.5%;width:12.5%" title="21:00–24:00 ดี: 4 to 7 of 8 arts say good, 0 to 2 say it needs care">
+<span class="gd-seg fair split" style="left:87.5%;width:0.1388888888888889%" title="21:00–21:02 กลางๆ: 3 of 8 arts say good, 3 say it needs care">
+</span>
+<span class="gd-seg good" style="left:87.63888888888889%;width:12.36111111111111%" title="21:02–24:00 ดี: 4 to 6 of 8 arts say good, 1 to 2 say it needs care">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -7246,18 +7282,23 @@
 <li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->19:59</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">4 to 5 of 8 arts say good, 2 to 3 say it needs care</span>
+<span class="gd-slot-label">4 of 8 arts say good, 3 say it needs care</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">19:59<!-- -->–<!-- -->21:00</span>
+<span class="gd-slot-rate poor">ต้องระวัง</span>
+<span class="gd-slot-label">3 of 8 arts say good, 4 say it needs care</span>
 </li>
 <li class="fair split">
-<span class="gd-slot-time">19:59<!-- -->–<!-- -->21:00</span>
+<span class="gd-slot-time">21:00<!-- -->–<!-- -->21:02</span>
 <span class="gd-slot-rate fair">กลางๆ</span>
-<span class="gd-slot-label">4 of 8 arts say good, 3 say it needs care<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
+<span class="gd-slot-label">3 of 8 arts say good, 3 say it needs care<span class="agree-split-tag"> (<!-- -->เห็นต่าง<!-- -->)</span>
 </span>
 </li>
 <li class="good">
-<span class="gd-slot-time">21:00<!-- -->–<!-- -->24:00</span>
+<span class="gd-slot-time">21:02<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">4 to 7 of 8 arts say good, 0 to 2 say it needs care</span>
+<span class="gd-slot-label">4 to 6 of 8 arts say good, 1 to 2 say it needs care</span>
 </li>
 </ul>
 </div>
@@ -8406,7 +8447,7 @@
 <b>อินเดีย</b> <span class="today-term">मुहूर्त</span> <span class="grade fair">กลางๆ</span>
 </div>
 <div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
-<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->10:48–12:12<span class="today-term">clear of the unlucky stretch 15:02–16:27 · Rahu Kalam</span>
+<div class="small">เวลาดีที่สุด:<!-- --> <!-- -->10:48–12:12<span class="today-term">taking in the lucky midday stretch, clear of the unlucky stretch 15:02–16:27 · Abhijit muhurta · Rahu Kalam</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
@@ -8422,29 +8463,27 @@
 </span>
 <span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 ต้องระวัง: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้">
 </span>
-<span class="gd-seg poor" style="left:33.19444444444444%;width:5.902777777777778%" title="07:58–09:23 ต้องระวัง: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
+<span class="gd-seg poor" style="left:33.19444444444444%;width:3.5416666666666665%" title="07:58–08:49 ต้องระวัง: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:5.902777777777778%" title="09:23–10:48 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+<span class="gd-seg poor" style="left:36.736111111111114%;width:2.361111111111111%" title="08:49–09:23 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+</span>
+<span class="gd-seg poor" style="left:39.09722222222222%;width:0.7638888888888888%" title="09:23–09:34 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+</span>
+<span class="gd-seg poor" style="left:39.861111111111114%;width:5.138888888888888%" title="09:34–10:48 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
 <span class="gd-seg good" style="left:45%;width:4.305555555555555%" title="10:48–11:50 ดี: ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
 </span>
 <span class="gd-seg good" style="left:49.30555555555556%;width:1.5277777777777777%" title="11:50–12:12 ดี: ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง">
 </span>
-<span class="gd-seg poor" style="left:50.83333333333333%;width:5.902777777777778%" title="12:12–13:37 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+<span class="gd-seg poor" style="left:50.83333333333333%;width:4.930555555555555%" title="12:12–13:23 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
-<span class="gd-seg poor" style="left:56.73611111111111%;width:5.902777777777778%" title="13:37–15:02 ต้องระวัง: ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
+<span class="gd-seg poor" style="left:55.76388888888889%;width:0.9722222222222222%" title="13:23–13:37 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+</span>
+<span class="gd-seg poor" style="left:56.73611111111111%;width:5.902777777777778%" title="13:37–15:02 ต้องระวัง: ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ">
 </span>
 <span class="gd-seg poor" style="left:62.638888888888886%;width:5.902777777777778%" title="15:02–16:27 ต้องระวัง: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
-<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 ต้องระวัง: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้">
-</span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:6.597222222222222%" title="17:52–19:27 ต้องระวัง: ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
-</span>
-<span class="gd-seg good" style="left:81.04166666666667%;width:6.597222222222222%" title="19:27–21:02 ดี: ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
-</span>
-<span class="gd-seg poor" style="left:87.63888888888889%;width:6.666666666666667%" title="21:02–22:38 ต้องระวัง: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
-</span>
-<span class="gd-seg good" style="left:94.30555555555556%;width:5.694444444444445%" title="22:38–24:00 ดี: ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ">
+<span class="gd-seg poor" style="left:68.54166666666667%;width:31.458333333333332%" title="16:27–24:00 ต้องระวัง: ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -8494,18 +8533,32 @@
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:58</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
 <span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้</span>
-<span class="today-term">Illness time · Rog choghadiya</span>
-<span class="gd-slot-why muted">เหตุผล: <!-- -->illness: avoid new work</span>
+<span class="today-term">Rest time · Rog choghadiya</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->better for resting: avoid new work</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">07:58<!-- -->–<!-- -->09:23</span>
+<span class="gd-slot-time">07:58<!-- -->–<!-- -->08:49</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
 <span class="gd-slot-label">ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้</span>
 <span class="today-term">Anxiety time · Udveg choghadiya</span>
 <span class="gd-slot-why muted">เหตุผล: <!-- -->unsettled: avoid new work</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">09:23<!-- -->–<!-- -->10:48</span>
+<span class="gd-slot-time">08:49<!-- -->–<!-- -->09:23</span>
+<span class="gd-slot-rate poor">ต้องระวัง</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="today-term">Unlucky stretch · Dur Muhurta</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->no new starts</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">09:23<!-- -->–<!-- -->09:34</span>
+<span class="gd-slot-rate poor">ต้องระวัง</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="today-term">Unlucky stretch · Yamaganda · Dur Muhurta</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->no new starts</span>
+</li>
+<li class="poor">
+<span class="gd-slot-time">09:34<!-- -->–<!-- -->10:48</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
 <span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
 <span class="today-term">Unlucky stretch · Yamaganda</span>
@@ -8527,60 +8580,39 @@
 <span class="gd-slot-why muted">เหตุผล: <!-- -->the winning stretch around midday, good for any start</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">12:12<!-- -->–<!-- -->13:37</span>
+<span class="gd-slot-time">12:12<!-- -->–<!-- -->13:23</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
 <span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
 <span class="today-term">Unlucky stretch · Gulika Kalam</span>
 <span class="gd-slot-why muted">เหตุผล: <!-- -->avoided for new starts</span>
 </li>
 <li class="poor">
+<span class="gd-slot-time">13:23<!-- -->–<!-- -->13:37</span>
+<span class="gd-slot-rate poor">ต้องระวัง</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="today-term">Unlucky stretch + Stretch to leave alone · Gulika Kalam · Naidhana tara</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->avoided for new starts</span>
+</li>
+<li class="poor">
 <span class="gd-slot-time">13:37<!-- -->–<!-- -->15:02</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
-<span class="gd-slot-label">ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
-<span class="today-term">Loss time · Kaal choghadiya</span>
-<span class="gd-slot-why muted">เหตุผล: <!-- -->loss: avoid new work</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ</span>
+<span class="today-term">Stretch to leave alone · Naidhana tara</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->the hardest star of the month for you</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">15:02<!-- -->–<!-- -->16:27</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
 <span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
-<span class="today-term">Unlucky stretch · Rahu Kalam</span>
+<span class="today-term">Unlucky stretch + Stretch to leave alone · Rahu Kalam · Naidhana tara</span>
 <span class="gd-slot-why muted">เหตุผล: <!-- -->no new starts</span>
 </li>
 <li class="poor">
-<span class="gd-slot-time">16:27<!-- -->–<!-- -->17:52</span>
+<span class="gd-slot-time">16:27<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
-<span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้</span>
-<span class="today-term">Illness time · Rog choghadiya</span>
-<span class="gd-slot-why muted">เหตุผล: <!-- -->illness: avoid new work</span>
-</li>
-<li class="poor">
-<span class="gd-slot-time">17:52<!-- -->–<!-- -->19:27</span>
-<span class="gd-slot-rate poor">ต้องระวัง</span>
-<span class="gd-slot-label">ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
-<span class="today-term">Loss time, night · Kaal choghadiya</span>
-<span class="gd-slot-why muted">เหตุผล: <!-- -->loss: avoid new work</span>
-</li>
-<li class="good">
-<span class="gd-slot-time">19:27<!-- -->–<!-- -->21:02</span>
-<span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
-<span class="today-term">Gain time, night · Labh choghadiya</span>
-<span class="gd-slot-why muted">เหตุผล: <!-- -->gain, good for business and study</span>
-</li>
-<li class="poor">
-<span class="gd-slot-time">21:02<!-- -->–<!-- -->22:38</span>
-<span class="gd-slot-rate poor">ต้องระวัง</span>
-<span class="gd-slot-label">ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้</span>
-<span class="today-term">Anxiety time, night · Udveg choghadiya</span>
-<span class="gd-slot-why muted">เหตุผล: <!-- -->unsettled: avoid new work</span>
-</li>
-<li class="good">
-<span class="gd-slot-time">22:38<!-- -->–<!-- -->24:00</span>
-<span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ</span>
-<span class="today-term">Auspicious time, night · Shubh choghadiya</span>
-<span class="gd-slot-why muted">เหตุผล: <!-- -->lucky, good for ceremonies and starts</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ</span>
+<span class="today-term">Stretch to leave alone · Naidhana tara</span>
+<span class="gd-slot-why muted">เหตุผล: <!-- -->the hardest star of the month for you</span>
 </li>
 </ul>
 </div>
@@ -8592,7 +8624,7 @@
 </div>
 </div>
 <div class="small" hidden="" data-ask-keep="true">
-<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta</span>
+<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta</span>
 </p>
 <ul>
 <li class="harmony">

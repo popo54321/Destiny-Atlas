@@ -1,6 +1,7 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
-import type { Culture, Kind } from '../../sections/festivals/types.ts'
+import type { Kind } from '../../sections/festivals/types.ts'
+import type { OriginId } from '../../systems/regions.ts'
 
 export interface FestivalWords {
   title: string
@@ -8,7 +9,7 @@ export interface FestivalWords {
   notice: string
   cowAlt: string
   culture: string
-  cultures: Record<Culture, string>
+  cultures: Record<OriginId, string>
   /** The kinds of day (J39): festivals, the gods' days, monthly holy days. */
   kind: string
   kinds: Record<Kind, string>

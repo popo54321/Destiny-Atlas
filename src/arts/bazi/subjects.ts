@@ -31,7 +31,7 @@ const read: Read = (x, s, w) => {
     const n = (palace === 'easy' ? 1 : palace === 'care' ? -1 : 0) + (tension ? -1 : rels.length ? 1 : 0)
     // The last sentence may say that closeness takes effort (孤辰 and its kind), whatever the partner's place says.
     const space = b.love.plainSpace
-    const lines = section(r, 'love').plain!.map((t): Line => (t.includes(space) ? { t, tone: 'care' } : t.includes(b.love.plainPalace('good')) ? { t, tone: 'easy' } : t.includes(b.love.plainPalace('bad')) ? { t, tone: 'care' } : { t }))
+    const lines = section(r, 'love').plain!.map((t): Line => (t.includes(space) || t === b.love.plainSpouse('costs') ? { t, tone: 'care' } : t.includes(b.love.plainPalace('good')) ? { t, tone: 'easy' } : t.includes(b.love.plainPalace('bad')) ? { t, tone: 'care' } : { t }))
     const { ease, say } = settle(easeOf(n), lines, (e) => w.house('love', e))
     return of('love', say, ease, w.baziDo.love[two(ease)])
   }

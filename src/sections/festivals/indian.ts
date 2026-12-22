@@ -12,7 +12,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   {
     id: 'makar-sankranti',
     names: { en: 'Makar Sankranti', th: 'มกรสังกรานติ', local: [hi('मकर संक्रांति')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('The day the Sun moves into Capricorn by the Indian zodiac, 14 or 15 January. If it moves after sunset, the festival is the next day.', 'วันที่ดวงอาทิตย์ย้ายเข้าราศีมกรตามจักรราศีแบบอินเดีย 14 หรือ 15 มกราคม ถ้าย้ายหลังพระอาทิตย์ตก จะฉลองวันรุ่งขึ้น'),
     whatFor: b(
       'A harvest festival for the Sun god, Surya, as the days start to grow longer. People bathe in rivers, give to the poor, eat sweets of sesame and raw cane sugar, and in Gujarat fly kites. Tamil Nadu keeps it as Pongal.',
@@ -29,7 +29,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   {
     id: 'maha-shivaratri',
     names: { en: 'Maha Shivaratri', th: 'มหาศิวราตรี', local: [hi('महाशिवरात्रि')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('The 14th night of the waning moon before the new moon of Phalguna (Magha in the South), in February or March. It is a night festival, so it is kept on the date whose midnight falls in that 14th lunar day.', 'คืนแรม 14 ค่ำ ก่อนจันทร์ดับของเดือนผาลคุน (ทางใต้เรียกเดือนมาฆะ) ตรงกับกุมภาพันธ์หรือมีนาคม เป็นงานกลางคืน จึงดูว่าเที่ยงคืนของวันไหนยังเป็นแรม 14 ค่ำ'),
     whatFor: b('The great night of Shiva. People fast, stay awake through the night and pray to Shiva for a good life, a good husband or wife, and freedom from past wrongs.', 'ราตรีใหญ่ของพระศิวะ คนถือศีลอด อยู่ไม่นอนตลอดคืน และขอพรพระศิวะให้ชีวิตดี ได้คู่ที่ดี และพ้นจากบาปที่ทำมา'),
     offerings: [
@@ -44,7 +44,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   {
     id: 'holi',
     names: { en: 'Holi, the festival of colours', th: 'โฮลี เทศกาลสาดสี', local: [hi('होली')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('The full moon of Phalguna, in February or March. The bonfire (Holika Dahan) is on the evening of the full moon, and the colours are the next day.', 'วันเพ็ญเดือนผาลคุน ตรงกับกุมภาพันธ์หรือมีนาคม จุดกองไฟ (โฮลิกา ทหัน) ตอนค่ำวันเพ็ญ และเล่นสาดสีวันรุ่งขึ้น'),
     whatFor: b(
       'The bonfire remembers the young Prahlad, who survived the fire his aunt Holika tried to burn him in because he kept praying to Vishnu. The next day people throw coloured powder and water at each other to welcome spring and make up old quarrels.',
@@ -58,7 +58,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   {
     id: 'raksha-bandhan',
     names: { en: 'Raksha Bandhan', th: 'รักษาบันธัน (วันผูกข้อมือพี่น้อง)', local: [hi('रक्षा बंधन')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('The full moon of Shravana, in August.', 'วันเพ็ญเดือนศราวณะ ตรงกับสิงหาคม'),
     whatFor: b('A sister ties a thread (rakhi) round her brother’s wrist and prays for him, and he gives her a gift and promises to look after her. Cousins and close friends do it too.', 'น้องสาวหรือพี่สาวผูกด้ายราขีที่ข้อมือพี่ชายหรือน้องชาย แล้วขอพรให้เขา ฝ่ายชายให้ของขวัญและสัญญาว่าจะดูแลเธอ ลูกพี่ลูกน้องและเพื่อนสนิทก็ผูกกันได้'),
     offerings: [b('A plate with the rakhi, red powder (roli), a few grains of rice, a small lamp and sweets.', 'ถาดใส่ราขี ผงสีแดง (โรลี) ข้าวสารเล็กน้อย ตะเกียงดวงเล็ก และขนมหวาน')],
@@ -72,7 +72,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   {
     id: 'janmashtami',
     names: { en: 'Krishna Janmashtami', th: 'กฤษณชันมาษฏมี (วันประสูติพระกฤษณะ)', local: [hi('कृष्ण जन्माष्टमी')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('The eighth day of the waning moon in Bhadrapada (Shravana in the South), in August or September. Some people keep it a day earlier.', 'แรม 8 ค่ำ เดือนภาทรปท (ทางใต้เรียกเดือนศราวณะ) ตรงกับสิงหาคมหรือกันยายน บางที่จัดก่อนหนึ่งวัน'),
     whatFor: b('The birthday of Krishna, born at midnight. People fast until midnight, sing for him, rock a cradle with the baby Krishna in it, and break the fast once he is born.', 'วันประสูติของพระกฤษณะ ซึ่งประสูติตอนเที่ยงคืน คนถือศีลอดถึงเที่ยงคืน ร้องเพลงบูชา ไกวเปลพระกฤษณะวัยแบเบาะ แล้วจึงละศีลอด'),
     offerings: [b('Butter, curd and milk sweets, which Krishna loved as a child.', 'เนย นมเปรี้ยว และขนมนม ซึ่งพระกฤษณะโปรดเมื่อทรงพระเยาว์'), b('Tulsi (holy basil) leaves, flowers and fruit.', 'ใบกะเพรา ดอกไม้ และผลไม้')],
@@ -83,7 +83,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   {
     id: 'ganesh-chaturthi',
     names: { en: 'Ganesh Chaturthi', th: 'คเณศจตุรถี (วันประสูติพระพิฆเนศ)', local: [hi('गणेश चतुर्थी')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('The fourth day of the waxing moon in Bhadrapada, in August or September.', 'ขึ้น 4 ค่ำ เดือนภาทรปท ตรงกับสิงหาคมหรือกันยายน'),
     whatFor: b(
       'The birthday of Ganesha, the elephant-headed god who removes obstacles and is prayed to before anything new. Families bring a clay Ganesha home for one and a half to ten days, then carry him to a river or the sea. In Thailand it is one of the biggest days at Ganesha shrines.',
@@ -101,7 +101,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   {
     id: 'navaratri',
     names: { en: 'Navaratri and Dussehra', th: 'นวราตรี และวิชัยทศมี', local: [hi('नवरात्रि'), hi('दशहरा')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('The first nine nights of the waxing moon in Ashvin, ending with Dussehra on the tenth day, in September or October.', 'เก้าคืนแรกของข้างขึ้นเดือนอาศวิน และวิชัยทศมีวันที่สิบ ตรงกับกันยายนหรือตุลาคม'),
     whatFor: b(
       'Nine nights for the Goddess, Durga, in her nine forms, ending with her victory over the buffalo demon. Dussehra also remembers Prince Rama’s victory over the demon king Ravana. In Bangkok, the Sri Maha Mariamman temple on Silom Road holds a big procession on the tenth day.',
@@ -119,7 +119,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   {
     id: 'diwali',
     names: { en: 'Diwali, the festival of lights', th: 'ดิวาลี เทศกาลแห่งแสงไฟ', local: [hi('दीपावली')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('The new moon at the end of Ashvin (Kartika in the North), in October or November. The prayers to Lakshmi are that evening, after sunset. The festival runs five days around it.', 'คืนจันทร์ดับปลายเดือนอาศวิน (ทางเหนือเรียกเดือนการติกะ) ตรงกับตุลาคมหรือพฤศจิกายน บูชาพระแม่ลักษมีกันค่ำนั้นหลังพระอาทิตย์ตก งานจริงมีห้าวันรอบวันนี้'),
     whatFor: b(
       'Lamps are lit to welcome Lakshmi, the goddess of wealth, and to remember Prince Rama coming home to his city after years away. Families clean and decorate the house, wear new clothes, share sweets, and business families open new account books. Two days before, on Dhanteras, people buy gold, silver or new pots.',

@@ -9,7 +9,7 @@ import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import type { TabProps } from '../../sections/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { CHONG_YEARS, animalOfYear, chineseClash, chineseList, chineseNewYear, chineseYearOf, friendsOf, nextThaiClashes, springYearOf, startYear, thaiClash, thaiList, thaiYearOf } from '../../sections/birth/chong.ts'
+import { CHONG_YEARS, animalOfYear, certificateYearOf, chineseClash, chineseList, chineseNewYear, chineseYearOf, friendsOf, nextThaiClashes, springYearOf, startYear, thaiClash, thaiList, thaiYearOf } from '../../sections/birth/chong.ts'
 import { CARE, CHINESE_CLASH, CHONG_TEMPLES, MERIT, TEMPLE_STEPS, THAI_CLASH } from '../../sections/birth/chongText.ts'
 import { CHONG_SOURCES } from '../../sections/birth/sources.ts'
 import { getLensState, lensCulture } from '../../shared/lens/lens.ts'
@@ -118,8 +118,10 @@ export default function ChongPage({ go }: TabProps) {
     if (byNewYear < b.year) out.push({ text: w.bornBefore(longDate(chineseNewYear(b.year), lang), name(animalOfYear(byNewYear))) })
     const spring = springYearOf(b)
     if (spring !== byNewYear) out.push({ text: w.spring(name(animalOfYear(spring))), other: animalOfYear(spring) })
-    const songkran = thaiYearOf(b)
-    if (songkran !== byNewYear) out.push({ text: w.certificate(name(animalOfYear(songkran))) })
+    const chart = thaiYearOf(person!.thaiDay)
+    if (chart !== byNewYear) out.push({ text: w.thaiChart(name(animalOfYear(chart))) })
+    const paper = certificateYearOf(b)
+    if (paper !== byNewYear) out.push({ text: w.certificate(name(animalOfYear(paper))) })
     return out
   }
 

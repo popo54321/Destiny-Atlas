@@ -12,6 +12,7 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { useActivePerson } from '../../people/usePerson.ts'
 import { isUnfilled } from '../../people/people.ts'
+import NewArtCard from '../../shared/lens/NewArtCard.tsx'
 import { Cow } from '../../mascot/Cow.tsx'
 import DateOnlyNote, { DateOnlyLine } from '../../people/DateOnlyNote.tsx'
 import QuickStart from './QuickStart.tsx'
@@ -161,6 +162,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
       <Suspense fallback={null}>
         <SeasonCard onGo={onGo} />
       </Suspense>
+      <NewArtCard hasPerson={hasPerson} />
       <p className="moo-fun small">{w.entertainmentOnly}</p>
       <InstallButton />
       <a className="get-app-link small" href={`#${APP_CARD_ID}`} onClick={(e) => (e.preventDefault(), document.getElementById(APP_CARD_ID)?.scrollIntoView({ behavior: 'smooth' }))}>

@@ -48,9 +48,9 @@
         {
           "art": "ninestar",
           "term": "Your star sits in the west square of the month’s board",
-          "text": "Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check.",
+          "text": "Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check. Trouble is more likely to come from other people, so get promises in writing and don’t rest a big decision on someone else’s word. This lifts on 8 Oct 2027.",
           "title": "A time of harvest and enjoyment",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 2
@@ -87,7 +87,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
       "label": "September 2027",
       "month": 9,
@@ -1849,9 +1849,9 @@
         {
           "art": "ninestar",
           "term": "Your star sits in the west square of the month’s board",
-          "text": "Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check.",
+          "text": "Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check. Trouble is more likely to come from other people, so get promises in writing and don’t rest a big decision on someone else’s word. This lifts on 8 Oct 2027.",
           "title": "A time of harvest and enjoyment",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 2
@@ -1888,7 +1888,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
       "label": "September 2027",
       "month": 9,
@@ -2329,9 +2329,9 @@
         {
           "art": "ninestar",
           "term": "ดาวของคุณอยู่ช่องตะวันตกในผังของเดือน",
-          "text": "เงินและความสนุกมาง่ายขึ้น และมีโอกาสเรื่องความรัก สนุกได้ แต่อย่าใช้เงินเพลิน",
+          "text": "เงินและความสนุกมาง่ายขึ้น และมีโอกาสเรื่องความรัก สนุกได้ แต่อย่าใช้เงินเพลิน ระวังปัญหาที่มาจากคนอื่น ตกลงอะไรให้เขียนไว้ และอย่าตัดสินใจเรื่องใหญ่จากคำพูดของคนอื่นอย่างเดียว พ้นช่วงนี้วันที่ 8 ต.ค. 2570",
           "title": "ช่วงเก็บเกี่ยวและสนุก",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 2
@@ -2368,7 +2368,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
       "label": "กันยายน 2570",
       "month": 9,
@@ -4130,9 +4130,9 @@
         {
           "art": "ninestar",
           "term": "ดาวของคุณอยู่ช่องตะวันตกในผังของเดือน",
-          "text": "เงินและความสนุกมาง่ายขึ้น และมีโอกาสเรื่องความรัก สนุกได้ แต่อย่าใช้เงินเพลิน",
+          "text": "เงินและความสนุกมาง่ายขึ้น และมีโอกาสเรื่องความรัก สนุกได้ แต่อย่าใช้เงินเพลิน ระวังปัญหาที่มาจากคนอื่น ตกลงอะไรให้เขียนไว้ และอย่าตัดสินใจเรื่องใหญ่จากคำพูดของคนอื่นอย่างเดียว พ้นช่วงนี้วันที่ 8 ต.ค. 2570",
           "title": "ช่วงเก็บเกี่ยวและสนุก",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 2
@@ -4169,7 +4169,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 2,
+      "good": 1,
       "hard": 1,
       "label": "กันยายน 2570",
       "month": 9,

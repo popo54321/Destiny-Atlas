@@ -10,6 +10,14 @@ export type SeasonState = '旺' | '相' | '休' | '囚' | '死'
 
 export type Polarity = 'Yang' | 'Yin'
 
+/** Whether money (財) and rank (官殺) each help this chart, by its useful and harmful elements. */
+export interface MoneyRank {
+  money: boolean
+  rank: boolean
+}
+/** How much of the partner star a chart has: none, a trace, a fair share (which can cost the person) or a lot. */
+export type LoveStep = 'none' | 'faint' | 'costs' | 'steady' | 'strong'
+
 /** Why the Day Master gets its useful elements: which case of the rule applied. */
 type StrengthCase =
   | { kind: 'resource'; resource: Element; wealth: Element; output: Element; influence: Element }
@@ -109,8 +117,12 @@ export interface BaziWords {
   stemTip: Record<Stem, string>
   polarityPlain: Record<Polarity, string>
   patternPlain: Record<PatternKey, string[]>
+  /** In place of the pattern's advice when its element is one to go easy on. */
+  patternCosts: Record<Structure, string>
   rolePlain: Record<TenGod, { trait: string; theme: string; tip: string }>
   missingRole: Record<string, string>
+  /** The same when its element helps the chart. */
+  missingHelps: Partial<Record<Structure, string>>
   areaShort: Record<PillarKey, string>
   starPhrase: (zh: string, meaning: string) => string
   palacePhrase: (zh: string, fallback: string) => string
@@ -146,7 +158,7 @@ export interface BaziWords {
     title: string
     plainTitle: string
     intro: string
-    absent: (xs: Structure[]) => string
+    absent: (xs: Structure[], helps: Record<Structure, boolean>) => string
     bullet: (g: TenGod, pct: number) => string
   }
   career: {
@@ -154,20 +166,23 @@ export interface BaziWords {
     plainTitle: string
     line: Record<Structure, string>
     industries: (es: Element[]) => string
-    money: (dm: Element, wealth: Element, useful: boolean) => string
+    /** Strong in the chart, but its element is one to go easy on: detailed, then plain. */
+    lineCosts: (k: Structure) => string
+    money: (dm: Element, wealth: Element, helps: MoneyRank) => string
     plainWork: (ks: Structure[]) => string
+    plainWorkCosts: Record<Structure, string>
     plainNone: string
     plainFields: (a: Element, b: Element | undefined) => string
-    plainMoney: (useful: boolean) => string
+    plainMoney: (helps: MoneyRank) => string
   }
   love: {
     title: string
     plainTitle: string
-    spouse: (gods: TenGod[], pct: number) => string
+    spouse: (gods: TenGod[], pct: number, step: LoveStep) => string
     palace: (o: { branch: string; animal: string; element: string; tone: 'good' | 'bad' | 'none' }) => string
     dayRels: (items: string[], tension: boolean) => string
     star: (o: { zh: string; pillar: PillarKey }) => string
-    plainSpouse: (pct: number) => string
+    plainSpouse: (step: LoveStep) => string
     plainPalace: (tone: 'good' | 'bad' | 'none') => string
     plainHome: (tension: boolean) => string
     plainCharm: string
@@ -201,8 +216,9 @@ export interface BaziWords {
     void: (hits: { pillar: PillarKey; branch: string }[]) => string
     noVoid: (byDay: string) => string
     bullet: (o: { zh: string; pillar: PillarKey; branch: string }) => string
-    plainCount: (good: number, bad: number, phrases: string[]) => string
-    plainWatch: (phrases: string[]) => string
+    /** The helpful signs worth naming, at most two; none when there are none. */
+    plainGood: (phrases: string[]) => string
+    plainWatch: (phrase: string) => string
     plainVoid: (areas: string[]) => string
   }
   interactions: {

@@ -192,7 +192,8 @@ export function DayDetail({ d, chart, personal, lang }: { d: CalendarDay; chart?
       <p className="small muted">{w.hoursHelp}</p>
       <div className="hours">
         {hourPillars(d.day.stem, 'next-day').map((h) => {
-          const ah = a.hours.find((x) => x.branch === h.pillar.branch)
+          // From 23:00 the hour is already the next day's, with that day's luck.
+          const ah = h.nextDay ? a.lateHour : a.hours.find((x) => x.branch === h.pillar.branch)
           const use = ah && godUse(ah.god)
           return (
             <span key={h.range} title={use ? tr(use, lang) : undefined}>

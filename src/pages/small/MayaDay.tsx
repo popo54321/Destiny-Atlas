@@ -1,4 +1,4 @@
-// The Maya day of birth on the Readings page (ROADMAP J44), shown with everything chosen: the number
+// The Maya day of birth (ROADMAP J44), on Short readings and, with everything chosen, on Readings: the number
 // and day sign, what daykeepers say the day is for, and when it comes round again. It says plainly
 // whose tradition it is and that the real reading is a daykeeper's.
 import { pick, useLang } from '../../i18n/lang.ts'

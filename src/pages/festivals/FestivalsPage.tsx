@@ -10,10 +10,10 @@ import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import type { TabProps } from '../../sections/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { FESTIVALS, festivalById } from '../../sections/festivals/data.ts'
+import { FESTIVALS, FESTIVAL_ORIGINS, festivalById } from '../../sections/festivals/data.ts'
 import { FESTIVAL_YEARS, festivalDate, festivalDates, type FestivalDate } from '../../sections/festivals/dates.ts'
 import { FIRST_TIME } from '../../sections/festivals/firstTime.ts'
-import { CULTURES, KINDS, type Culture, type Festival, type GoodDaysLink, type Kind } from '../../sections/festivals/types.ts'
+import { KINDS, type Festival, type GoodDaysLink, type Kind } from '../../sections/festivals/types.ts'
 import { kindOf } from '../../sections/festivals/upcoming.ts'
 import { downloadIcs, toIcs } from '../gooddays/ics.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
@@ -27,8 +27,11 @@ import { clearFestivalAsk, peekFestivalAsk } from './handoff.ts'
 import { dateLabel, festivalsOf, goodDaysFrom, isOver, nextFestivals, daysBetween, yearAhead, type Dated } from './list.ts'
 import { FESTIVAL_WORDS } from './words.ts'
 import './festivals.css'
+import type { OriginId } from '../../systems/regions.ts'
 
-const CULTURE_ICON: Record<Culture, string> = { thai: '🪷', chinese: '🏮', indian: '🪔', japanese: '⛩️', korean: '🥮', western: '🕯️' }
+/** A picture for each of the first six; any other people gets the plain one. */
+const CULTURE_ICON: Partial<Record<OriginId, string>> = { thai: '🪷', chinese: '🏮', indian: '🪔', japanese: '⛩️', korean: '🥮', western: '🕯️' }
+const iconOf = (id: OriginId): string => CULTURE_ICON[id] ?? '🎉'
 
 function GoodDaysLinks({ f, year, go }: { f: Festival; year: number; go: (tab: string) => void }) {
   const [lang] = useLang()
@@ -124,7 +127,7 @@ function FestivalDetail({ f, year, onBack, go }: { f: Festival; year: number; on
   const ahead = dates.filter((d) => !isOver(d, today))
   const toAdd = ahead.length ? ahead : festivalDates(f.id, Math.max(year, today.year) + 1)
   return (
-    <ShelfDetail title={`${CULTURE_ICON[f.culture]} ${t(f.names)}`} sub={`${w.cultures[f.culture]} · ${w.alsoCalled}: ${[other, ...local].join(' · ')}`} onBack={onBack}>
+    <ShelfDetail title={`${iconOf(f.origins[0])} ${t(f.names)}`} sub={`${f.origins.map((o) => w.cultures[o]).join(', ')} · ${w.alsoCalled}: ${[other, ...local].join(' · ')}`} onBack={onBack}>
       <Part title={w.when}>
         <Dates f={f} dates={dates} year={year} />
         <p>{t(f.when)}</p>
@@ -189,7 +192,7 @@ export default function FestivalsPage({ go }: TabProps) {
   // The year the list is on, kept while a festival from another year is open.
   const [listYear, setListYear] = useState(today.year)
   // Starts on the culture chosen in the header (ROADMAP J16).
-  const [culture, setCulture] = useCultureFilter<Culture>(CULTURES)
+  const [culture, setCulture] = useCultureFilter(FESTIVAL_ORIGINS)
   const [kind, setKind] = useState<Kind | null>(null)
   const [open, setOpen] = useState<string | null>(ask?.id ?? null)
   const show = (id: string | null) => {
@@ -218,10 +221,10 @@ export default function FestivalsPage({ go }: TabProps) {
   const card = ({ f, date }: Dated) => (
     <ShelfCard
       key={f.id}
-      title={`${CULTURE_ICON[f.culture]} ${t(f.names)}`}
+      title={`${iconOf(f.origins[0])} ${t(f.names)}`}
       sub={dateLabel(date, w, true)}
       text={t(f.whatFor)}
-      tags={[w.cultures[f.culture], ...(kindOf(f) === 'festival' ? [] : [w.kinds[kindOf(f)]]), ...(isOver(date, today) ? [w.passed] : [])]}
+      tags={[...f.origins.map((o) => w.cultures[o]), ...(kindOf(f) === 'festival' ? [] : [w.kinds[kindOf(f)]]), ...(isOver(date, today) ? [w.passed] : [])]}
       onOpen={() => {
         // A card from the start of next year opens on that year.
         setYear(date.start.year)
@@ -246,7 +249,7 @@ export default function FestivalsPage({ go }: TabProps) {
                 show(n.f.id)
               }}
             >
-              {CULTURE_ICON[n.f.culture]} {w.nextUp(t(n.f.names), n.days)}
+              {iconOf(n.f.origins[0])} {w.nextUp(t(n.f.names), n.days)}
             </button>
           ))}
         </div>
@@ -265,7 +268,7 @@ export default function FestivalsPage({ go }: TabProps) {
               setListYear(y)
             }}
           />
-          <Pills label={w.culture} options={[...mineOption(lang), ...CULTURES.map((id) => ({ id, label: `${CULTURE_ICON[id]} ${w.cultures[id]}` }))]} value={culture} onChange={setCulture} />
+          <Pills label={w.culture} options={[...mineOption(lang), ...FESTIVAL_ORIGINS.map((id) => ({ id, label: `${iconOf(id)} ${w.cultures[id]}` }))]} value={culture} onChange={setCulture} />
           <Pills label={w.kind} options={KINDS.map((id) => ({ id, label: w.kinds[id] }))} value={kind} onChange={setKind} />
         </div>
       </AdjustRow>

@@ -82,16 +82,20 @@ export const FIRST_VISIT: Record<VisitKind, FirstVisit> = {
   },
 }
 
+/** The kinds whose steps abroad are those of a Buddhist temple. */
+const BUDDHIST_ABROAD: readonly string[] = ['buddhist-temple', 'spirit-shrine', 'city-pillar', 'royal-shrine']
+
 /**
  * Which first-visit steps suit a place. None for a Sikh temple or the shrine in Si Racha: there is
- * one of each, and its own entry already starts at the gate.
+ * one of each, and its own entry already starts at the gate. None for a kind not named here either: a
+ * new kind of place gets steps of its own or none, never another faith's (J99).
  */
 export function visitKindOf({ kind, country }: Pick<Place, 'kind' | 'country'>): VisitKind | null {
   const thai = country === 'thailand'
   if (kind === 'chinese-shrine') return 'chinese'
   if (kind === 'hindu-shrine') return 'hindu'
   if (kind === 'shinto-shrine') return thai ? null : 'shinto'
-  if (kind === 'sikh-temple') return null
+  if (!BUDDHIST_ABROAD.includes(kind)) return null
   if (!thai) return 'buddhist-abroad'
   return kind === 'buddhist-temple' ? 'thai-temple' : 'thai-shrine'
 }

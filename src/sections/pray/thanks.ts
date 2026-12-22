@@ -19,9 +19,16 @@ const SHINTO = b('Go back and thank the god at the shrine. Some people hang a se
 const CHARM = b('Take an old charm back to the shrine you got it from, usually after about a year.', 'เครื่องรางเก่าให้นำกลับไปคืนศาลเจ้าที่ได้มา ปกติราวหนึ่งปีหลังจากได้มา')
 const PROMISE = b('If you promised something, come back and do it. If not, a prayer of thanks is enough, and a gift is up to you.', 'ถ้าเคยสัญญาอะไรไว้ก็กลับไปทำตามนั้น ถ้าไม่ได้สัญญาไว้ แค่สวดขอบคุณก็พอ จะทำบุญหรือไม่ก็ตามศรัทธา')
 
-/** What to do when the wish comes true: the place's own custom, else the common way of its kind. */
+/** The kinds these ways are known to suit. */
+const KNOWN: readonly string[] = ['buddhist-temple', 'hindu-shrine', 'chinese-shrine', 'shinto-shrine', 'spirit-shrine', 'city-pillar', 'royal-shrine', 'sikh-temple']
+
+/**
+ * What to do when the wish comes true: the place's own custom, else the common way of its kind. No
+ * lines for a kind not named here: nobody is told to keep a promise in a way its people may not have (J99).
+ */
 export function thanksOf(p: Pick<Place, 'thanks' | 'kind' | 'country'>): { lines: Both[]; common: boolean; sources: Source[] } {
   if (p.thanks?.length) return { lines: p.thanks, common: false, sources: [] }
+  if (!KNOWN.includes(p.kind)) return { lines: [], common: false, sources: [] }
   if (p.kind === 'shinto-shrine') return { lines: [SHINTO, CHARM], common: true, sources: [MORE_SRC.emaThanks, MORE_SRC.omamori] }
   if (p.country === 'thailand') return { lines: [VOW, NO_VOW], common: true, sources: [MORE_SRC.vowThairath] }
   if (p.kind === 'chinese-shrine') return { lines: [CHINESE], common: true, sources: [MORE_SRC.yuelaoThanks] }

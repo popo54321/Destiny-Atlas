@@ -12,6 +12,149 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Better Indian good days, the day’s hours, and your own town',
+      notes: [
+        'Indian Good days now looks at the hour you would use, not only at sunrise. Some results you have seen will change, most of all for weddings, moving house and business.',
+        'Weddings and house-warmings are no longer called good in the months when Indian custom says to wait.',
+        'Pick a day in the Indian calendar to see when to start something important, when to wait, and what each stretch of the day is good for.',
+        'Choose “Where I live now” under Times for on Today, or under Place in the Indian calendar. Today, the Indian calendar and Good days then use that town’s hours. Your birth place stays as it is.',
+      ],
+    },
+    th: {
+      title: 'ฤกษ์อินเดียดูตามเวลาที่ใช้จริง มีแถบเวลาทั้งวัน และเลือกเมืองที่อยู่ได้',
+      notes: [
+        'หาฤกษ์แบบอินเดียดูจากเวลาที่จะใช้จริงแล้ว เดิมดูแค่ตอนพระอาทิตย์ขึ้น ผลบางวันที่เคยเห็นจะเปลี่ยน โดยเฉพาะงานแต่ง ย้ายบ้าน และธุรกิจ',
+        'เดือนที่ธรรมเนียมอินเดียให้รอ จะไม่ขึ้นว่าเป็นวันดีสำหรับงานแต่งและขึ้นบ้านใหม่แล้ว',
+        'กดเลือกวันในปฏิทินอินเดีย จะเห็นว่าเริ่มเรื่องสำคัญได้ตอนไหน ช่วงไหนควรพักไว้ก่อน และแต่ละช่วงเหมาะกับอะไร',
+        'เลือก "ที่อยู่ตอนนี้" ได้ในหน้าวันนี้และปฏิทินอินเดีย แล้วหน้าวันนี้ ปฏิทินอินเดีย และหาฤกษ์จะใช้เวลาของเมืองนั้น ส่วนสถานที่เกิดยังเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Clearer answers in Bazi, Zi Wei and feng shui',
+      notes: [
+        'Some of your readings will change. These three could tell you two opposite things on one page, and now they don’t.',
+        'Bazi looks at money and job titles separately, and no longer suggests work that your chart says to go easy on. It also names your best signs instead of counting some of them twice.',
+        'Zi Wei used to name the wrong area of life as the one needing most care for many people. It now matches your main life lesson.',
+        'Feng shui gives a home one bedroom and one place to work, on every page.',
+        'In the Chinese calendar, the hour from 23:00 now shows the luck of the day that starts then.',
+      ],
+    },
+    th: {
+      title: 'ดวงจีน จื่อเวย และฮวงจุ้ย ตอบชัดขึ้น',
+      notes: [
+        'คำทำนายบางส่วนของคุณจะเปลี่ยนไป เมื่อก่อนสามศาสตร์นี้บางทีบอกสองอย่างที่ขัดกันในหน้าเดียว ตอนนี้แก้แล้ว',
+        'ดวงจีนดูเรื่องเงินกับเรื่องตำแหน่งแยกกัน และไม่แนะนำงานที่ดวงบอกว่าทำแล้วเหนื่อยง่าย ส่วนสิ่งดีที่ติดตัวก็บอกชื่อให้เลย จากเดิมที่นับบางอย่างซ้ำ',
+        'จื่อเวยเคยบอกเรื่องที่ต้องใส่ใจมากที่สุดผิดไปสำหรับหลายคน ตอนนี้ตรงกับเรื่องที่คุณต้องเรียนรู้มากที่สุดแล้ว',
+        'ฮวงจุ้ยแนะนำห้องนอนห้องเดียวและที่ทำงานที่เดียวต่อบ้าน ตรงกันทุกหน้า',
+        'ปฏิทินจีนช่วง 23:00 น. บอกดีหรือไม่ดีตามวันใหม่ที่เริ่มตอนนั้นแล้ว',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'What to see, by region of the world',
+      notes: [
+        '“What to see” is shorter now. Traditions are folded by region, each with a line on what it tells you, and Done is always in view.',
+        'What you chose before stays as it was, and so do your readings.',
+        'Chants, Your birthday, Lucky numbers and Lucky home now say so when they have nothing from the tradition you follow.',
+        'The blue eye bead is now listed as Turkish, Greek and Iranian. If you follow Western, you still see it.',
+      ],
+    },
+    th: {
+      title: 'เลือกดูดวงแบบไหน แยกตามภูมิภาคแล้ว',
+      notes: [
+        'หน้า “ดูดวงแบบไหน” สั้นลง แต่ละตำราพับไว้ตามภูมิภาค มีบอกสั้นๆ ว่าดูเรื่องอะไร และเห็นปุ่มเสร็จตลอด',
+        'ที่เคยเลือกไว้ยังอยู่เหมือนเดิม คำทำนายก็ไม่เปลี่ยน',
+        'หน้าบทสวดมนต์ พระประจำวันเกิด เบอร์มงคล และบ้านมงคล จะบอกให้รู้ถ้ายังไม่มีเรื่องของตำราที่เลือก',
+        'ลูกปัดตาสีฟ้าระบุแล้วว่าเป็นของตุรกี กรีก และอิหร่าน คนที่เลือกตะวันตกยังเห็นเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Short readings, all on one page',
+      notes: [
+        'Short readings is a new page, first in the More list. It holds the Thai seven numbers, your Maya day and Korea’s New Year fortune book.',
+        'You see all three there whatever you chose in What to see. They are still on Readings and Year ahead as well.',
+        'They stand on their own and don’t change any of your other results.',
+      ],
+    },
+    th: {
+      title: 'รวมคำทำนายสั้นๆ ไว้หน้าเดียว',
+      notes: [
+        'มีหน้าใหม่ชื่อคำทำนายสั้นๆ อยู่บนสุดของหน้าเพิ่มเติม มีเลข 7 ตัว วันเกิดแบบมายา และหนังสือดวงปีใหม่ของเกาหลี',
+        'ดูได้ครบทั้ง 3 เรื่อง ไม่ว่าจะเลือกดูดวงแบบไหนไว้ ส่วนในหน้าดูดวงกับดวง 12 เดือนก็ยังดูได้เหมือนเดิม',
+        'แต่ละเรื่องแยกดูต่างหาก ผลดวงอื่นๆ ของคุณไม่เปลี่ยน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Lucky trips and moving house, the Japanese way',
+      notes: [
+        'Open your full Nine Star Ki reading and tap “Plan a lucky trip or a move”. Choose where you live, how long you’ll be away and where to, and it shows the good months and the days to set off. It works offline and doesn’t save where you live.',
+        'Moving house has its own answer: the months when the year and the month are both good in that direction.',
+        'Nine Star Ki also tells you when a year or month is a touchy one for your own star, what to watch and the date it ends. Some months in Year ahead are marked a step lower because of this.',
+      ],
+    },
+    th: {
+      title: 'เที่ยวเสริมดวงและย้ายบ้านแบบญี่ปุ่น',
+      notes: [
+        'เปิดดวงเก้าดาวแบบเต็ม แล้วกด "วางแผนเที่ยวเสริมดวงหรือย้ายบ้าน" เลือกว่าอยู่ที่ไหน จะไปกี่คืน และไปที่ไหน แล้วดูเดือนที่ดีกับวันที่ควรออกเดินทางได้เลย ใช้ได้ตอนไม่มีเน็ต และแอปไม่บันทึกว่าคุณอยู่ที่ไหน',
+        'ถ้าจะย้ายบ้าน มีบอกแยกไว้ว่าเดือนไหนที่ทิศนั้นดีทั้งปีและเดือน',
+        'เก้าดาวบอกเพิ่มว่าปีไหนเดือนไหนดาวของคุณต้องระวัง ระวังเรื่องอะไร และพ้นช่วงนั้นวันไหน บางเดือนในหน้าดวง 12 เดือนจึงได้ผลลดลงหนึ่งขั้น',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Korean readings put right',
+      notes: [
+        'Near the end of a Korean year, your Korean reading says which day it ends and points your plans to the next one.',
+        'If you were born in winter or summer and don’t know your birth time, the element that helps you may change, and your lucky colours and good years with it.',
+        'Born between early February and Korean New Year? The reading tells you which animal Korean apps may give you.',
+      ],
+    },
+    th: {
+      title: 'แก้ดวงเกาหลีให้ถูกขึ้น',
+      notes: [
+        'ช่วงใกล้หมดปีแบบเกาหลี ดวงเกาหลีจะบอกว่าปีนั้นหมดวันไหน และให้ดูดวงปีถัดไปถ้าจะวางแผนใหม่',
+        'ถ้าเกิดหน้าหนาวหรือหน้าร้อนและไม่รู้เวลาเกิด ธาตุที่ช่วยคุณอาจเปลี่ยน สีมงคลกับปีที่ดีก็เปลี่ยนตาม',
+        'ถ้าเกิดช่วงต้นกุมภาพันธ์ใกล้ๆ ตรุษเกาหลี ดวงเกาหลีจะบอกว่าแอปเกาหลีอาจนับคุณเป็นปีนักษัตรไหน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Thai: one birth animal, and a time for every usable day',
+      notes: [
+        'Your birthday now shows the same birth-year animal as your Thai chart. If you were born between mid-March and 12 April, it may be a different one from before. Both pages tell you when your birth certificate may say another animal, and why.',
+        'Good days by Thai astrology now gives the luckiest lunar days more weight, so some days change their rating. January and February 2027 now have days for collecting a new car.',
+        'Every Thai day that isn’t one to avoid now gives a time. When no hour stands out, it says so.',
+        'When Home has no good hour left to show, it says whether today’s have passed or there were none, and when the next ones are.',
+      ],
+    },
+    th: {
+      title: 'ดวงไทย: ปีนักษัตรตรงกันทุกหน้า และบอกเวลาได้ทุกวันที่ใช้ได้',
+      notes: [
+        'หน้าพระประจำวันเกิดใช้ปีนักษัตรเดียวกับดวงไทยแล้ว คนที่เกิดช่วงกลางเดือน มี.ค. ถึง 12 เม.ย. อาจเห็นปีเปลี่ยนไปจากเดิม ถ้าในสูติบัตรอาจเขียนเป็นปีอื่น ทั้งสองหน้าจะบอกพร้อมเหตุผล',
+        'หาฤกษ์แบบไทยให้น้ำหนักกับข้างขึ้นข้างแรมที่ดีมากกว่าเดิม บางวันจึงได้ผลไม่เหมือนเดิม เดือน ม.ค. และ ก.พ. 2570 มีวันออกรถแล้ว',
+        'วันแบบไทยที่ไม่ใช่วันต้องระวัง มีเวลาบอกทุกวันแล้ว วันไหนไม่มีช่วงเด่นก็จะบอกตรงๆ',
+        'ถ้าหน้าแรกไม่มีช่วงดีเหลือให้ดูแล้ว จะบอกว่าช่วงดีของวันนี้ผ่านไปแล้วหรือไม่มีตั้งแต่แรก และช่วงดีถัดไปคือเมื่อไร',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Tidier buttons',
       notes: [
         'Where a page had two “Ask AI” buttons that looked the same, the one that takes everything now says so.',

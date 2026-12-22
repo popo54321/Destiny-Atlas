@@ -29,7 +29,10 @@ const EN: YourDayWords = {
   stretch: (from, to) => `${from}–${to || 'midnight'}`,
   thenJoin: ', then ',
   noHours: 'All day: this art does not read single hours.',
-  noneLeft: 'No good time is left today. Tomorrow starts fresh.',
+  hoursOver: 'Today’s good hours have passed.',
+  hoursNone: 'No hour stands out today. Do everyday things whenever it suits you.',
+  hoursLooking: 'Looking for the next good hours…',
+  hoursNext: (day, hours) => `Next good hours: ${day ?? 'tomorrow'}, ${hours}.`,
   act: {
     work: ['Take a step at work: apply, sign or start the new task.', 'Ask your boss or a client for what you need.'],
     money: ['Ask for money you are owed, or talk about a raise.', 'Put some money aside, even a little.'],

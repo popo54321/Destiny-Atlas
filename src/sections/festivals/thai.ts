@@ -12,7 +12,7 @@ export const THAI_FESTIVALS: Festival[] = [
   {
     id: 'songkran',
     names: { en: 'Songkran, the Thai New Year', th: 'สงกรานต์' },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('13 to 15 April every year. The 13th is the great Songkran day, the 14th the day in between and the 15th the start of the new era year.', '13–15 เมษายนทุกปี วันที่ 13 เป็นวันมหาสงกรานต์ 14 วันเนา และ 15 วันเถลิงศก'),
     whatFor: b(
       'The old Thai New Year, when the Sun moves into Aries. People go home to their families, make merit, and pour water on Buddha images and on the hands of their elders to ask for a blessing. The water fights in the streets grew out of this.',
@@ -40,7 +40,7 @@ export const THAI_FESTIVALS: Festival[] = [
   {
     id: 'makha-bucha',
     names: { en: 'Makha Bucha', th: 'วันมาฆบูชา', local: [{ lang: b('Pali', 'บาลี'), text: 'Māgha Pūjā' }] },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('The full moon of the third Thai lunar month (the fourth in a year with an extra month), usually in February or March.', 'ขึ้น 15 ค่ำ เดือน 3 (ปีที่มีเดือน 8 สองหน เลื่อนเป็นเดือน 4) มักตรงกับกุมภาพันธ์หรือมีนาคม'),
     whatFor: b(
       'The day 1,250 monks came to see the Buddha without being called, and he gave them the heart of his teaching: do good, avoid evil, and keep the mind clear. People do good deeds (make merit), such as giving to monks, and walk round the temple with candles in the evening.',
@@ -54,7 +54,7 @@ export const THAI_FESTIVALS: Festival[] = [
   {
     id: 'visakha-bucha',
     names: { en: 'Visakha Bucha', th: 'วันวิสาขบูชา', local: [{ lang: b('Pali', 'บาลี'), text: 'Visākha Pūjā' }] },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('The full moon of the sixth Thai lunar month (the seventh in a year with an extra month), usually in May or June.', 'ขึ้น 15 ค่ำ เดือน 6 (ปีที่มีเดือน 8 สองหน เลื่อนเป็นเดือน 7) มักตรงกับพฤษภาคมหรือมิถุนายน'),
     whatFor: b(
       'The day of the Buddha’s birth, his enlightenment and his death, which the texts say all fell on this full moon. It is the most important Buddhist day of the year, and the United Nations marks it as the Day of Vesak.',
@@ -68,7 +68,7 @@ export const THAI_FESTIVALS: Festival[] = [
   {
     id: 'asanha-bucha',
     names: { en: 'Asanha Bucha', th: 'วันอาสาฬหบูชา', local: [{ lang: b('Pali', 'บาลี'), text: 'Āsāḷha Pūjā' }] },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('The full moon of the eighth Thai lunar month (the second eighth month in a year with an extra month), usually in July.', 'ขึ้น 15 ค่ำ เดือน 8 (ปีที่มีเดือน 8 สองหน ใช้เดือน 8 หลัง) มักตรงกับกรกฎาคม'),
     whatFor: b(
       'The day the Buddha gave his first sermon, to five ascetics, and the first of them became a monk. People do good deeds (make merit), such as giving to monks, and walk round the temple with candles, as on the other great Buddhist days.',
@@ -82,7 +82,7 @@ export const THAI_FESTIVALS: Festival[] = [
   {
     id: 'khao-phansa',
     names: { en: 'Start of the rains retreat (Khao Phansa)', th: 'วันเข้าพรรษา' },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('The day after Asanha Bucha: the first day of the waning moon of the eighth lunar month, usually in July.', 'วันถัดจากอาสาฬหบูชา คือแรม 1 ค่ำ เดือน 8 มักตรงกับกรกฎาคม'),
     whatFor: b(
       'Monks stay in one temple for the three months of the rainy season, to study and practise. Lay people give them what they need for the season, and many make a promise of their own for the three months, such as giving up alcohol.',
@@ -105,7 +105,7 @@ export const THAI_FESTIVALS: Festival[] = [
   {
     id: 'sart-thai',
     names: { en: 'Sart Thai, merit for family who have died', th: 'วันสารทไทย' },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('The last day of the tenth Thai lunar month (the 15th night of the waning moon), in September or October.', 'แรม 15 ค่ำ เดือน 10 ตรงกับกันยายนหรือตุลาคม'),
     whatFor: b(
       'A day to do good deeds, such as giving to monks, on behalf of relatives who have died (making merit), at the time the first rice of the year ripens. In the South, where it is called the Tenth Month Festival, people believe the spirits of the dead come back for fifteen days and go home on this day.',
@@ -125,7 +125,7 @@ export const THAI_FESTIVALS: Festival[] = [
   {
     id: 'ok-phansa',
     names: { en: 'End of the rains retreat (Ok Phansa)', th: 'วันออกพรรษา' },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('The full moon of the eleventh Thai lunar month, in October. The big food giving to monks, Tak Bat Thewo, is the next morning.', 'ขึ้น 15 ค่ำ เดือน 11 ตรงกับตุลาคม ตักบาตรเทโวเช้าวันรุ่งขึ้น'),
     whatFor: b(
       'The three months of the retreat end. The next morning is Tak Bat Thewo, which remembers the Buddha coming back down to earth after teaching his mother in heaven, when everyone came to give him food.',
@@ -145,7 +145,7 @@ export const THAI_FESTIVALS: Festival[] = [
   {
     id: 'kathin',
     names: { en: 'Kathin robe offering', th: 'ทอดกฐิน' },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('The month after the rains retreat: from the day after Ok Phansa to the full moon of the twelfth lunar month (Loy Krathong).', 'หนึ่งเดือนหลังออกพรรษา ตั้งแต่แรม 1 ค่ำ เดือน 11 ถึงขึ้น 15 ค่ำ เดือน 12 (วันลอยกระทง)'),
     whatFor: b(
       'Lay people give new robes to the monks who spent the retreat in a temple. A temple can receive a Kathin only once a year, in this month, so it counts as one of the best good deeds (merit) a Buddhist can do.',
@@ -165,7 +165,7 @@ export const THAI_FESTIVALS: Festival[] = [
   {
     id: 'loy-krathong',
     names: { en: 'Loy Krathong', th: 'วันลอยกระทง' },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('The full moon of the twelfth Thai lunar month, in November.', 'ขึ้น 15 ค่ำ เดือน 12 ตรงกับพฤศจิกายน'),
     whatFor: b(
       'People float small baskets on rivers and ponds to thank the water goddess, Phra Mae Khongkha, and to say sorry for using and dirtying the water. Many believe the krathong also carries their bad luck away. In Chiang Mai, the Yi Peng festival on the same night sends lanterns into the sky.',

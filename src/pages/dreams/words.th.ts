@@ -1,5 +1,6 @@
 // The Thai words of the Dream meanings page. The English is in words.ts.
 import type { DreamsWords } from './words.types.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 export const TH: DreamsWords = {
   title: 'ทำนายฝัน',
@@ -22,9 +23,9 @@ export const TH: DreamsWords = {
   inPlainWords: 'สรุปง่ายๆ',
   thai: 'ตำราทำนายฝันไทย',
   chinese: 'จีน: ตำราฝันของโจวกง',
-  western: 'ตะวันตก: ตำราฝันของมิลเลอร์ (ค.ศ. 1901)',
-  short: { thai: 'ไทย', chinese: 'จีน', western: 'ตะวันตก', korean: 'เกาหลี', japanese: 'ญี่ปุ่น', indian: 'อินเดีย' },
-  countries: { korean: 'คนเกาหลีว่าไว้แบบนี้', japanese: 'คนญี่ปุ่นว่าไว้แบบนี้', indian: 'อินเดีย: คัมภีร์อัคนีปุราณะของฮินดู' },
+  western: 'อเมริกา: ตำราฝันของมิลเลอร์ (ค.ศ. 1901)',
+  short: { ...ORIGIN_NAMES.th, western: 'ตำราอเมริกา ค.ศ. 1901' },
+  countries: { ...ORIGIN_NAMES.th, korean: 'คนเกาหลีว่าไว้แบบนี้', japanese: 'คนญี่ปุ่นว่าไว้แบบนี้', indian: 'อินเดีย: คัมภีร์อัคนีปุราณะของฮินดู' },
   happened: 'ในฝันเกิดอะไรขึ้น',
   happenedHint: 'กดข้อที่ตรงกับฝัน แล้วอ่านว่าตำราว่าไว้อย่างไร',
   back: 'กลับ',

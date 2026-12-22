@@ -2,15 +2,17 @@
 // how many times to say it, the day's colour, and the chedi of the birth year. Works from a birth
 // date alone. The data is in src/sections/birth/birthday.ts and chedis.ts.
 import { useState } from 'react'
+import type { YMD } from '../../core/time/date.ts'
 import { BRANCHES, type Branch } from '../../core/ganzhi/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
+import { ThaiWay } from '../../shared/lens/LensNote.tsx'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import type { TabProps } from '../../sections/types.ts'
 import type { Both } from '../../sections/content.types.ts'
 import { BIRTH_DAYS, DAY_BUDDHAS, type BirthDay } from '../../sections/birth/birthday.ts'
 import { BIRTH_CHEDIS } from '../../sections/birth/chedis.ts'
-import { animalOfYear, chineseYearOf, thaiYearOf } from '../../sections/birth/chong.ts'
+import { animalOfYear, certificateYearOf, chineseYearOf, songkranYearOf, thaiYearOf } from '../../sections/birth/chong.ts'
 import { CHEDI_SOURCES, DAY_SOURCES } from '../../sections/birth/sources.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
@@ -27,6 +29,30 @@ import { thaiBirth } from './lady.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './birth.css'
 
+/** For a birth near the turn of the year: which other animal another way of counting gives, and its chedi. */
+function OtherAnimals({ birth, thaiDay }: { birth: YMD; thaiDay: YMD }) {
+  const [lang] = useLang()
+  const w = useWords(BIRTH_WORDS).day
+  const own = animalOfYear(thaiYearOf(thaiDay))
+  const other = (year: number) => {
+    const a = animalOfYear(year)
+    return a === own ? null : ([animalName(a, lang), pick(placeById(BIRTH_CHEDIS[a].place).names, lang)] as const)
+  }
+  const chinese = other(chineseYearOf(birth))
+  const paper = other(certificateYearOf(birth))
+  const north = other(songkranYearOf(birth))
+  const lines = [chinese && w.byNewYear(...chinese), paper && w.byCertificate(paper[0]), north && w.byNorth(...north)].filter(Boolean)
+  if (!lines.length) return null
+  return (
+    <div className="shelf-notice small">
+      <p>{w.byAstrologers(longDate(birth, lang), animalName(own, lang))}</p>
+      {lines.map((x) => (
+        <p key={x}>{x}</p>
+      ))}
+    </div>
+  )
+}
+
 export default function BirthdayPage({ go }: TabProps) {
   usePageArt(null)
   const [lang] = useLang()
@@ -38,8 +64,7 @@ export default function BirthdayPage({ go }: TabProps) {
   const [pickedAnimal, setPickedAnimal] = useState<Branch | null>(null)
   const ownDay = (person?.views.thaiPlanet ?? (person ? weekdayOf(person.birth) + 1 : null)) as BirthDay | null
   const day = pickedDay ?? ownDay
-  const thaiAnimal = person && animalOfYear(thaiYearOf(person.birth))
-  const newYearAnimal = person && animalOfYear(chineseYearOf(person.birth))
+  const thaiAnimal = person && animalOfYear(thaiYearOf(person.thaiDay))
   const animal = pickedAnimal ?? thaiAnimal
   const show = (d: BirthDay) => {
     setPickedDay(d)
@@ -49,6 +74,7 @@ export default function BirthdayPage({ go }: TabProps) {
   const intro = (
     <ShelfIntro pose="lotus" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
       <p>{w.intro}</p>
+      <ThaiWay />
     </ShelfIntro>
   )
   const dayButtons = (
@@ -185,9 +211,7 @@ export default function BirthdayPage({ go }: TabProps) {
           <PlaceButton id={chedi.place} go={go} hint={w.openPlace} />
           <p>{t(place.why)}</p>
           {chedi.nearer && <p>{t(chedi.nearer)}</p>}
-          {!pickedAnimal && thaiAnimal !== newYearAnimal && (
-            <p className="shelf-notice small">{w.songkran(longDate(person!.birth, lang), animalName(thaiAnimal!, lang), animalName(newYearAnimal!, lang), pick(placeById(BIRTH_CHEDIS[newYearAnimal!].place).names, lang))}</p>
-          )}
+          {!pickedAnimal && person && <OtherAnimals birth={person.birth} thaiDay={person.thaiDay} />}
         </Part>
       ) : (
         <Part title={words.chong.pickTitle}>

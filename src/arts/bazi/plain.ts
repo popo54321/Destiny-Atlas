@@ -5,6 +5,7 @@ import type { Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
 import type { PatternKey } from './pattern.ts'
 import type { PillarKey } from './pillars.ts'
 import type { Verdict } from './flow.ts'
+import type { Structure } from './strength.ts'
 import { DAY_MASTER } from './texts.ts'
 import { andList as list } from '../../core/text/index.ts'
 
@@ -64,6 +65,15 @@ export const PATTERN_PLAIN: Record<PatternKey, string[]> = {
   正印: ['You are thoughtful and kind, and good mentors tend to turn up.', 'Study, qualifications and caring roles suit you, and help usually arrives when you need it.'],
 }
 
+/** What to say in place of a pattern's advice when its element is one the chart should go easy on (J70). */
+export const PATTERN_COSTS: Record<Structure, string> = {
+  Influence: 'Big titles and strict rules tire you, so take on responsibility a little at a time.',
+  Wealth: 'Chasing every chance tires you, so choose a few and save what you earn.',
+  Output: 'Giving out ideas and talent all day tires you, so rest between projects.',
+  Resource: 'You already study and think a lot, so put what you know to use.',
+  Companion: 'You already have plenty of drive, so give it a clear job to do instead of competing with others.',
+}
+
 /** Each of the ten roles in everyday words: as a trait, and as the theme of a period. */
 export const ROLE_PLAIN: Record<TenGod, { trait: string; theme: string; tip: string }> = {
   比肩: { trait: 'You have a strong sense of self and loyal friends, and you like doing things your own way.', theme: 'friends, partners and some healthy competition', tip: 'Keep shared money clear.' },
@@ -86,12 +96,27 @@ export const MISSING_ROLE_PLAIN: Record<string, string> = {
   Companion: 'You work best with a few trusted partners.',
 }
 
+/** The same when the missing role's element helps the chart, so it isn't talked down (J70). */
+export const MISSING_HELPS_PLAIN: Partial<Record<Structure, string>> = {
+  Wealth: 'Money isn’t marked in your birth chart, but it suits you, so make the most of the years that bring it.',
+  Influence: 'You prefer freedom to hierarchy, but a clear role brings out your best.',
+}
+
 export const WORK_PLAIN: Record<string, string> = {
   Influence: 'organisations with clear ranks, management or public service',
   Output: 'creative, technical or teaching work where your skills show',
   Wealth: 'business, sales and anything with clear targets and rewards',
   Resource: 'education, advice, research or care work',
   Companion: 'partnerships, working for yourself and peer networks',
+}
+
+/** What to say of a kind of work that is strong in the chart but whose element is one to go easy on (J70). */
+export const WORK_COSTS: Record<Structure, string> = {
+  Influence: 'Work that suits you: a job with clear duties and limits, as many ranks and rules tire you.',
+  Output: 'Work that suits you: a job with time to learn and rest, as creating or performing all day tires you.',
+  Wealth: 'Work that suits you: a job where people you trust share the load, as being paid by targets tires you.',
+  Resource: 'Work that suits you: a job where you make or sell something, as study and theory alone tire you.',
+  Companion: 'Work that suits you: a job with a clear part of your own, as sharing or competing all day tires you.',
 }
 
 /** Each part of the chart as an area of life. */
@@ -140,7 +165,6 @@ export const STAR_PLAIN: Record<string, string> = {
   國印貴人: 'trust and official roles',
   福星貴人: 'comfort and small blessings in daily life',
   災煞: 'accidents or sudden trouble',
-  天羅地網: 'spells of feeling stuck or delayed',
   魁罡: 'a strong will and decisive leadership',
   陰差陽錯: 'family and relationship ties that need extra care',
   十惡大敗: 'family money that may slip away',
@@ -155,5 +179,3 @@ export const PALACE_PLAIN: Record<string, string> = {
   命宮: 'how others see you',
   身宮: 'what you build later in life',
 }
-
-export const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`

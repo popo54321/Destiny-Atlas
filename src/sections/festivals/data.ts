@@ -9,6 +9,7 @@ import { THAI_FESTIVALS } from './thai.ts'
 import { THAI_DAYS } from './thaiDays.ts'
 import { WESTERN_FESTIVALS } from './western.ts'
 import type { Festival } from './types.ts'
+import { originsIn } from '../../systems/regions.ts'
 
 export const FESTIVALS: readonly Festival[] = [
   ...THAI_FESTIVALS,
@@ -21,6 +22,9 @@ export const FESTIVALS: readonly Festival[] = [
   ...KOREAN_FESTIVALS,
   ...WESTERN_FESTIVALS,
 ]
+
+/** Whose festivals there are, in the table's order. */
+export const FESTIVAL_ORIGINS = originsIn(FESTIVALS.flatMap((f) => f.origins))
 
 /**
  * Festivals taken out in J67, and the one that stands in their place now, if any. Never reuse

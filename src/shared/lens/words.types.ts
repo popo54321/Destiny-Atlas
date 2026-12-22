@@ -1,6 +1,6 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
-import type { ArtId } from '../../arts/ids.ts'
+import type { ArtId, CultureId } from '../../arts/ids.ts'
 
 export interface LensWords {
   /** The header button's label for screen readers, and the panel's title. */
@@ -13,10 +13,21 @@ export interface LensWords {
   firstNine: string
   /** A mix of three or more on the header button: the first name and how many more. */
   andMore: (first: string, more: number) => string
-  /** The heading over one family's cultures. */
-  family: (name: string) => string
-  /** The button that picks a whole family. */
-  allOfFamily: (name: string) => string
+  /** What "Everything" holds once the app has a tenth art. */
+  everythingLater: string
+  /** The line at the top of the panel: the choice, and how many arts it holds. */
+  chosenNow: (name: string, arts: number) => string
+  /** Over the chosen cultures, each with a button that takes it off. */
+  yourChoice: string
+  takeOff: (name: string) => string
+  /** Beside a region: how many of its cultures are chosen. */
+  onOf: (on: number, total: number) => string
+  /** The row that picks a whole region. */
+  allOfRegion: (name: string) => string
+  /** What each culture tells you, under its name. */
+  cultureTells: Record<CultureId, string>
+  /** The arrow that opens a culture's arts, for screen readers. */
+  showArts: (name: string) => string
   /** The line under the cultures with more than one art: tick single arts. */
   orOneArt: string
   /** What an art reads, after its name where a culture has several. */
@@ -28,6 +39,8 @@ export interface LensWords {
   welcomeTitle: string
   welcomeBody: string
   later: string
+  /** Under the first-launch question: opens the panel. */
+  moreChoices: string
   /** On a page with several arts and the combined verdict off. */
   eachOnItsOwn: string
   /** The button that turns the combined verdict on from a page. */
@@ -42,4 +55,6 @@ export interface LensWords {
   showAll: string
   /** The page has nothing for the choice, so everything shows. */
   noneYet: (name: string) => string
+  /** On a page that only has the Thai way, for someone who didn't choose Thai. */
+  thaiWay: string
 }

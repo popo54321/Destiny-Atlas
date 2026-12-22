@@ -39,6 +39,7 @@ import { PAIR_WORDS } from './pairWords.ts'
 import { usePairDays } from './usePairDays.ts'
 import { FOR_TWO, WEDDING, bestForBoth, hoursForBoth } from './pairView.ts'
 import WeddingCustoms from './WeddingCustoms.tsx'
+import { homePlace, placeNameIn, useHomeTown } from '../../shared/homeTown/homeTown.ts'
 import { timesPlace, type TimesChoice } from './timesPlace.ts'
 import { dayEvents, fileName, pairEvents, type EventShape } from './calendarFile.ts'
 import { downloadIcs, toIcs } from './ics.ts'
@@ -109,11 +110,12 @@ function GoodDays() {
   const [when, setWhen] = useState<When>('all')
   const [daytime, setDaytime] = useState(false)
   const [showAll, setShowAll] = useState(false)
-  const [placeChoice, setPlaceChoice] = useState<TimesChoice>('bangkok')
+  const [placeChoice, setPlaceChoice] = useState<TimesChoice>(() => (homePlace() ? 'home' : 'bangkok'))
+  const home = useHomeTown()
   const [town, setTown] = useState<Place | null>(null)
   const purpose = purposeById(purposeId) ?? PURPOSES[0]
-  const place = timesPlace(placeChoice, town, who?.birthPlace ?? null)
-  const placeName = place === BANGKOK ? w.bangkokPlace : place.name
+  const place = timesPlace(placeChoice, town, who?.birthPlace ?? null, home)
+  const placeName = place === BANGKOK ? w.bangkokPlace : placeNameIn(place, lang)
   const arts = chosenArts(art, wide, lens.lens)
   const all = arts.length > 1
   const max = all ? MAX_ALL : MAX_ONE

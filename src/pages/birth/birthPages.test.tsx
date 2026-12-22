@@ -98,6 +98,16 @@ describe('the clash year', () => {
     chong()
     expect(box.textContent).toContain('You were born before Chinese New Year, which was Saturday 27 January 1990 that year, so your animal is the one before: the Snake.')
   })
+  it('says what the Thai chart and the birth certificate call the same person', () => {
+    born('1994-03-20')
+    chong()
+    expect(box.textContent).toContain('Your Thai chart says Rooster')
+    expect(box.textContent).not.toContain('Your birth certificate may say')
+    born('1993-12-20')
+    chong()
+    expect(box.textContent).toContain('Your birth certificate may say Dog')
+    expect(box.textContent).not.toContain('Your Thai chart says')
+  })
   it('offers the other animal to a birth between 立春 and Chinese New Year', () => {
     born('1985-02-10')
     chong()
@@ -153,11 +163,27 @@ describe('the birthday', () => {
     tap('See Wednesday night')
     expect(box.textContent).toContain('Pang Pa Lelai')
   })
-  it('goes by the Thai year before Songkran, and names the other chedi', () => {
+  it('names the same animal as the Thai chart, and the other chedi where another count gives one', () => {
     born('1994-03-20')
     birthday()
     expect(box.textContent).toContain('Your birth-year chedi: Year of the Rooster')
     expect(box.textContent).toContain('By Chinese New Year you are the Dog, whose chedi is Wat Ket Karam')
+    expect(box.textContent).toContain('Your birth certificate may say Dog')
+    expect(box.textContent).not.toContain('In the north')
+    // 11 April 1994 is the first day of the fifth month: the Dog on the chart, still the Rooster at Songkran (J69).
+    born('1994-04-11')
+    birthday()
+    expect(box.textContent).toContain('Your birth-year chedi: Year of the Dog')
+    expect(box.textContent).toContain('By that count you are the Rooster')
+    expect(box.textContent).not.toContain('Your birth certificate may say')
+    // Born before 06:00 on that day: the day before counts, as on the chart.
+    born('1994-04-11', '05:00')
+    birthday()
+    expect(box.textContent).toContain('Your birth-year chedi: Year of the Rooster')
+    // Away from the turn of the year there is nothing to explain.
+    born('1994-08-01')
+    birthday()
+    expect(box.textContent).not.toContain('near the turn of the year')
   })
   it('reads in Thai, without the English sounds', () => {
     born('1994-04-15')

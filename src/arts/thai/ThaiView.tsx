@@ -5,6 +5,8 @@ import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import { DAY_PLANET_BODY, DAY_PLANET_EN, DAY_PLANET_TH, S, THAI_DIGIT, mahaNowNext, rasiSvg, thaiChart, SIGN_EN, lunarEn, type ThaiChart } from './thai.ts'
+import { ANIMAL_TH, ANIMAL_YEAR_EN } from './animals.ts'
+import { certificateYearOf } from '../../sections/birth/chong.ts'
 import { THAI_VIEW } from './plainView.ts'
 import { plainLed } from '../../systems/plainLed.ts'
 import { Head, Note } from '../../systems/PlainTerm.tsx'
@@ -26,6 +28,8 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
   const w = pick(THAI_WORDS, lang)
   const chart = useMemo(() => thaiChart(base), [base])
   const reading = useMemo(() => thaiReading(chart, lang), [chart, lang])
+  // The animal a birth certificate can carry, one ahead of the chart's for about four months of the year.
+  const paper = ANIMAL_TH[(certificateYearOf(chart.birth) + 8) % 12]
   const shown = useMemo(() => plainLed(reading), [reading])
   const svg = useMemo(() => rasiSvg(chart), [chart])
   const wd = w.weekday[chart.weekday.planet]
@@ -72,6 +76,7 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
                   </Note>
                 </p>
               ) : null}
+              {paper !== chart.animal && <p className="small muted">{v.certificate(th ? paper : ANIMAL_YEAR_EN[ANIMAL_TH.indexOf(paper)])}</p>}
               {!chart.timeKnown && <p className="small muted">{v.noTime}</p>}
               {chart.timeKnown && !chart.lagna && <p className="small muted">{chart.lagnaPolar ? w.core.polar : v.noPlace}</p>}
               {chart.lagnaNear && <p className="small">{w.core.plainNear(chart.lagnaNear)}</p>}

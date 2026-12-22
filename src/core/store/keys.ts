@@ -58,8 +58,12 @@ export const KEYS = {
   tradition: 'bazi.tradition.v1',
   /** What to see across the whole app: everything, a family, a culture or one art, and whether to combine the arts (src/shared/lens.ts). Added 21 December 2026 (J16). */
   lens: 'bazi.lens.v1',
+  /** What each person said to the arts that came after the first nine: 'added' or 'left' (src/shared/lens/newArts.ts). Added 22 December 2026 (J99). */
+  newArts: 'bazi.newArts.v1',
   /** The region whose customs the Thai day rules follow (src/shared/thaiRegion/): 'isan'; missing means none. Added 22 December 2026 (J66). J57 adds the north. */
   thaiRegion: 'bazi.thaiRegion.v1',
+  /** "Where I live now": the town whose hours Today, the Indian calendar and Good days use (src/shared/homeTown/). Missing means none. Added 22 December 2026 (J93). */
+  homeTown: 'bazi.homeTown.v1',
   /** Which art fills Home's "Your day" card when several are chosen and not combined. Added 22 December 2026 (J30). */
   homeArt: 'bazi.homeArt.v1',
   /** The weekday of birth picked on Home by someone with no birth date saved, for the day's colours: 1 Sunday to 7 Saturday, 8 Wednesday night. Added 22 December 2026 (J76). */

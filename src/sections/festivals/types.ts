@@ -1,9 +1,6 @@
 // The shape of a festival (ROADMAP J8). Types only, so any file may import this.
 import type { Both, Entry } from '../content.types.ts'
-
-/** The six traditions, in the order the page lists them. */
-export const CULTURES = ['thai', 'chinese', 'indian', 'japanese', 'korean', 'western'] as const
-export type Culture = (typeof CULTURES)[number]
+import type { Owned } from '../../systems/regions.ts'
 
 /**
  * What sort of day it is (ROADMAP J39): a festival a whole people keeps, the day
@@ -28,8 +25,7 @@ export interface GoodDaysLink {
   why: Both
 }
 
-export interface Festival extends Entry {
-  culture: Culture
+export interface Festival extends Entry, Owned {
   /** A festival when left out. */
   kind?: Kind
   /** When it falls, as a rule in everyday words: "the full moon of the third lunar month". */

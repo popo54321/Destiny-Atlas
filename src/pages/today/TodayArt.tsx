@@ -30,6 +30,7 @@ export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDa
           {best.detail && <span className="today-term">{best.detail}</span>}
         </div>
       )}
+      {a.anyTime && <div className="small">{a.anyTime}</div>}
       {hasSlots ? (
         <TodayTimeline slots={a.slots} waking={waking} now={now} />
       ) : (

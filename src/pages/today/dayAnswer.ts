@@ -8,14 +8,15 @@ import { ART_ORDER, type ArtDay, type DayCtx, type Grade, type Place } from '../
 import type { ArtId } from '../../arts/types.ts'
 import type { TraditionId } from '../../core/agree/index.ts'
 import { BANGKOK } from '../../core/time/index.ts'
+import { homePlace } from '../../shared/homeTown/homeTown.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import type { PersonView } from '../../people/usePerson.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
 import type { LensView } from '../../shared/lens/lens.ts'
 import { weekdayOf, ymdOfIso, type Saved } from './dayParts.ts'
 
-/** Whose hours the saved choice means: Bangkok, or the person's birth place when it is known. */
-export const placeOfSaved = (saved: Saved, who: PersonView | null): Place => (saved.place === 'birth' && who?.birthPlace ? who.birthPlace : BANGKOK)
+/** Whose hours the saved choice means: the town the person lives in once they picked one, else Bangkok, or the birth place when it is known. */
+export const placeOfSaved = (saved: Saved, who: PersonView | null): Place => homePlace() ?? (saved.place === 'birth' && who?.birthPlace ? who.birthPlace : BANGKOK)
 export const purposeOfSaved = (saved: Saved): Purpose => PURPOSES.find((p) => p.id === saved.purpose) ?? PURPOSES[0]
 
 export interface DayAnswer {

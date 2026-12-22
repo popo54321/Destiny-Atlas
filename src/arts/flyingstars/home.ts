@@ -107,6 +107,9 @@ export const readSectors = (c: NatalChart, now: Star, lang: Lang = 'en') => FLIG
 /** Trouble in the square beside a money star in season: a 5, or a 2 out of season. Use the room, but no drilling. */
 export const touchyMoney = (s: Sector): boolean => s.palace !== 'C' && timely(s.facingState) && (s.mountain === 5 || (s.mountain === 2 && !timely(s.mountainState)))
 
+/** A 5 in either star of the square. A bedroom goes elsewhere when it can, however good the star for rest. */
+export const hasFive = (s: Sector): boolean => s.mountain === 5 || s.facing === 5
+
 /** The years a home's chart belongs to, and whether they are over on the date being read. */
 export function chartYears(c: NatalChart, now: Star, nearYear: number): { from: number; to: number; past: boolean } {
   const from = periodStart(c.period, nearYear)
@@ -139,11 +142,12 @@ export const yearNoBuilding = (a: Afflictions): Palace[] => uniq([a.taiSui.palac
 
 /**
  * Picks the three answers. The star of the period running now comes first, then the next period's; a
- * 5 in the square counts against it; then the person's own good directions and the better score.
+ * 5 in the square counts against it; then the person's own good directions (when there is a person) and
+ * the better score. Every page that names a bedroom or a workroom takes it from here, so a home gets one answer.
  */
-export function homeAdvice(sectors: Sector[], k: KuaProfile, year: Afflictions, now: Star): HomeAdvice {
+export function homeAdvice(sectors: Sector[], k: KuaProfile | null, year: Afflictions, now: Star): HomeAdvice {
   const outer = sectors.filter((s) => s.palace !== 'C')
-  const mine = (p: Palace) => GOOD_MANSIONS.some((m) => k.dirs[m] === p)
+  const mine = (p: Palace) => !!k && GOOD_MANSIONS.some((m) => k.dirs[m] === p)
   const next = ((now % 9) + 1) as Star
   const ranked = (star: 'mountain' | 'facing') => {
     const v = (s: Sector) => (s[star] === now ? 100 : s[star] === next ? 50 : 0) - (s.mountain === 5 || s.facing === 5 ? 60 : 0) + (mine(s.palace) ? 10 : 0) + s.score

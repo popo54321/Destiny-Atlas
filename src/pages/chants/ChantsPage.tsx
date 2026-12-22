@@ -9,6 +9,7 @@ import { CHANT_GROUPS, type Chant, type ChantPart } from '../../sections/chants/
 import type { Both } from '../../sections/content.types.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
+import { ThaiWay } from '../../shared/lens/LensNote.tsx'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { PlaceButton } from '../birth/Buttons.tsx'
 import { Lines, Part, ShelfCard, ShelfDetail, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
@@ -132,6 +133,7 @@ export default function ChantsPage({ go }: TabProps) {
     <div className="shelf-page chants-page">
       <ShelfIntro pose="book" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
+        <ThaiWay />
       </ShelfIntro>
       {CHANT_GROUPS.map((g) => (
         <section key={g} className="chant-group">

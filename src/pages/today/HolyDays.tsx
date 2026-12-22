@@ -7,7 +7,6 @@ import { useLens, lensCultures } from '../../shared/lens/lens.ts'
 import { addDays, isoOf, todayYmd, type YMD } from '../../core/time/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { FIRST_TIME } from '../../sections/festivals/firstTime.ts'
-import { CULTURES, type Culture } from '../../sections/festivals/types.ts'
 import { daysBetween, holyDaysOn, nameOn, nextWithin, startingOn, type Coming } from '../../sections/festivals/upcoming.ts'
 import { askFestival } from '../festivals/handoff.ts'
 import { useClock } from './useClock.ts'
@@ -22,7 +21,7 @@ export default function HolyDays() {
   const clock = useClock()
   const today = todayYmd(clock)
   const w = pick(W, lang)
-  const cultures = lensCultures(lens.lens).filter((c): c is Culture => (CULTURES as readonly string[]).includes(c))
+  const cultures = lensCultures(lens.lens)
   const tomorrow = addDays(today, 1)
   const now = holyDaysOn(today, cultures)
   const shown = new Set(now.map((x) => x.f.id))

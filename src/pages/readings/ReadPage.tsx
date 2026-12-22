@@ -33,9 +33,7 @@ import type { Lens, LensView } from '../../shared/lens/lens.ts'
 import '../../chart/chart.css'
 import '../../people/people.css'
 import './readings.css'
-import { SevenNumbers } from '../small/SevenNumbers.tsx'
-import { MayaDay } from '../small/MayaDay.tsx'
-import { SMALL_WORDS } from '../small/words.ts'
+import { SmallArtsBeside } from '../small/SmallArts.tsx'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
 import { SUBJECT_WORDS } from '../../systems/subjectWords.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
@@ -91,7 +89,6 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   const [bySubject, setBySubject] = useState(false)
   const how = pick(SUBJECT_WORDS, lang).page
   const cultures: readonly GroupId[] = family ? (shownCulture === 'all' ? family.groups : [shownCulture]) : lensCultures(lens.lens)
-  const small = pick(SMALL_WORDS, lang)
 
   // Read from the Chinese chart's elements, so it sits right under the card that names them (ROADMAP J47).
   const elements = result.view && (
@@ -239,17 +236,8 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
               <LifePeriodsView chart={result.chart} arts={arts} />
             </Fold>
           )}
-          {/* Small arts (ROADMAP J44): the seven numbers with Thai, the Maya day with everything. */}
-          {cultures.includes('thai') && (
-            <Fold title={small.seven.title} note={small.seven.note} className="read-seven">
-              <SevenNumbers chart={result.chart} />
-            </Fold>
-          )}
-          {wide && family === null && (
-            <Fold title={small.maya.title} note={small.maya.note} className="read-maya">
-              <MayaDay birth={result.chart.input.date} />
-            </Fold>
-          )}
+          {/* Small arts (ROADMAP J44, J98): the seven numbers with Thai, the Maya day too with everything. */}
+          <SmallArtsBeside question="birth" cultures={cultures} everything={wide && family === null} me={{ birth: result.chart.input.date, chart: result.chart }} prefix="read" />
         </section>
       )}
     </div>

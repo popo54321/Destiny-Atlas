@@ -6,7 +6,7 @@ import { KEYS, read, useMonthState, write } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { personLabel } from '../../people/people.ts'
 import { usePerson } from '../../people/usePerson.ts'
-import { BANGKOK, LUNAR_MONTHS, TARAS, bestMidday, panchangMonth, personalMark, personalParts, purnimantaMonth, type Limb, type PanchangDay, type PersonalPart, type Place } from './panchang.ts'
+import { BANGKOK, LUNAR_MONTHS, TARAS, panchangMonth, personalMark, personalParts, purnimantaMonth, type Limb, type PanchangDay, type PersonalPart, type Place } from './panchang.ts'
 import { vedicFromChart } from './reading.ts'
 import { KARANA_GLOSS, SPECIAL_TEXT, YOGA_GLOSS } from './texts.ts'
 import { KARANA_GLOSS_TH, KARANA_NAME_TH, LUNAR_MONTH_TH, SPECIAL_NAME_TH, SPECIAL_TH, TARA_TH, VARA_TH, WEEKDAY_TH, YOGA_GLOSS_TH, YOGA_NAME_TH, tithiNameTh } from './texts.th.ts'
@@ -15,6 +15,12 @@ import { useLang, getLang, pick } from '../../i18n/lang.ts'
 import { yearIn } from '../../i18n/dates.ts'
 import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import { VD_CAL } from './plainCalendar.ts'
+import { DayHours, HourDetails } from './DayHours.tsx'
+import { dayHours, monthGrades } from './dayHours.ts'
+import { useHomeTown } from '../../shared/homeTown/homeTown.ts'
+import { PlaceChoice } from '../../shared/homeTown/PlaceChoice.tsx'
+import { townName } from '../../shared/homeTown/towns.ts'
+import type { Grade } from '../../core/tone/index.ts'
 import { CAL_WORDS } from '../../calendar/plainDay.ts'
 import Tech from '../../calendar/Tech.tsx'
 import { NAKSHATRAS, RASHI, SIGN_EN, VARA, YOGAS, fmtTime, karanaName, nakLord, ordinal, tithiName } from './vedic.ts'
@@ -40,7 +46,7 @@ const chandraTh = (cb: { house: number; good: boolean | null }) =>
   cb.house === 8 ? 'จันทราษฏมะ (ดวงจันทร์อยู่ราศีที่ 8) เป็นวันที่อ่อนไหวที่สุดของเดือน' : cb.good ? 'ดวงจันทร์มีกำลัง' : cb.good === false ? 'ดวงจันทร์อ่อนกำลัง' : 'ดวงจันทร์มีกำลังพอใช้'
 /** "ขึ้น 4 ค่ำ" or "แรม 15 ค่ำ": the Thai way to name a lunar day. */
 const tithiDay = (t: number) => `${t <= 15 ? 'ขึ้น' : 'แรม'} ${((t - 1) % 15) + 1} ค่ำ`
-const placeTh = (name: string) => (name === BANGKOK.name ? 'กรุงเทพฯ' : name === 'birth place' ? 'สถานที่เกิด' : name)
+const placeTh = (name: string) => (name === 'birth place' ? 'สถานที่เกิด' : townName(name, 'th'))
 
 function useMe() {
   const who = usePerson()
@@ -67,9 +73,11 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
     setYm(p)
     setSelected(undefined)
   }
-  const place = usePersonPlace && me?.place ? me.place : BANGKOK
+  const home = useHomeTown()
+  const place = home?.on ? home : usePersonPlace && me?.place ? me.place : BANGKOK
   const ok = ym.year >= 1800 && ym.year <= 2200 && Math.abs(place.latitude) < 64
   const days = useMemo(() => (ok ? panchangMonth(ym.year, ym.month, place) : []), [ym, ok, place])
+  const grades = useMemo(() => monthGrades(days, place), [days, place])
   const [today] = useState(() => todayIso())
   const sel = days.find((d) => d.iso === selected)
   const first = days[0]?.weekday ?? 0
@@ -94,19 +102,18 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
             ))}
           </select>
         </label>
-        <label>
-          {pick(W).place}
-          <select
-            value={usePersonPlace && me?.place ? 'person' : 'bangkok'}
-            onChange={(e) => {
-              setUsePersonPlace(e.target.value === 'person')
-              write(KEYS.vedicCalendarPlace, e.target.value)
-            }}
-          >
-            {me?.place && <option value="person">{th ? `${placeTh(me.place.name)} (สถานที่เกิดของ ${me.name})` : `${me.place.name} (${me.name}’s birth place)`}</option>}
-            <option value="bangkok">{pick(W).bangkok}</option>
-          </select>
-        </label>
+        <PlaceChoice
+          label={pick(W).place}
+          value={usePersonPlace && me?.place ? 'person' : 'bangkok'}
+          onChange={(v) => {
+            setUsePersonPlace(v === 'person')
+            write(KEYS.vedicCalendarPlace, v)
+          }}
+          options={[
+            ...(me?.place ? [{ value: 'person', text: th ? `${placeTh(me.place.name)} (สถานที่เกิดของ ${me.name})` : `${me.place.name} (${me.name}’s birth place)` }] : []),
+            { value: 'bangkok', text: pick(W).bangkok },
+          ]}
+        />
       </div>
       {!ok && <p className="error">{pick(W).yearRange}</p>}
       <p className="small muted">
@@ -134,14 +141,15 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
         {days.map((d) => {
           const pd = me ? personalMark(personalParts(me.nak, me.moonSign, d), d) : null
           const t = d.tithis[0].index
+          const general = generalOf(grades.get(d.iso))
           return (
             <button
               key={d.iso}
-              className={`day ${d.iso === today ? 'today' : ''} ${d.iso === selected ? 'selected' : ''} feel-${pd?.feel ?? 'neutral'} ${d.general === 'good' ? 'v-favourable' : d.general === 'avoid' ? 'v-challenging' : ''}${hook?.mark?.(d.iso) ? ` ${hook.mark(d.iso)}` : ''}`}
+              className={`day ${d.iso === today ? 'today' : ''} ${d.iso === selected ? 'selected' : ''} feel-${pd?.feel ?? 'neutral'} ${general === 'good' ? 'v-favourable' : general === 'avoid' ? 'v-challenging' : ''}${hook?.mark?.(d.iso) ? ` ${hook.mark(d.iso)}` : ''}`}
               onClick={() => { setSelected(d.iso); hook?.onPick(d.iso) }}
             >
               <span className="date">{d.date.day}</span>
-              {d.general !== 'neutral' && <span className={`plain-word ${d.general === 'good' ? 'good' : 'bad'}`}>{d.general === 'good' ? vc.cell.good : vc.cell.avoid}</span>}
+              {general !== 'neutral' && <span className={`plain-word ${general === 'good' ? 'good' : 'bad'}`}>{general === 'good' ? vc.cell.good : vc.cell.avoid}</span>}
               {pd && pd.feel !== 'neutral' && !pd.eighth && <span className={`plain-word ${pd.feel}`}>{pd.feel === 'good' ? CAL_WORDS[lang].cellYou.good : CAL_WORDS[lang].cellYou.bad}</span>}
               {d.special.map((s) => (
                 <span key={s} className="vd-mark holy">{th ? SPECIAL_NAME_TH[s] : s}</span>
@@ -152,7 +160,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
           )
         })}
       </div>
-      {sel && (th ? <DayDetailTh d={sel} place={place} me={me} /> : <DayDetail d={sel} place={place} me={me} />)}
+      {sel && (th ? <DayDetailTh d={sel} place={place} me={me} grade={grades.get(sel.iso)} /> : <DayDetail d={sel} place={place} me={me} grade={grades.get(sel.iso)} />)}
       {sel && hook?.panel(sel.iso)}
       {th ? (
         <section>
@@ -181,41 +189,40 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
   )
 }
 
+/** The day for anyone's new start, as Good days grades it. */
+const generalOf = (g?: Grade) => (g === 'Good' || g === 'Excellent' ? 'good' : g === 'Avoid' ? 'avoid' : 'neutral')
+
 /** What the Moon's sign means for the person, in everyday words. */
 const moonLine = (w: (typeof VD_CAL)['en']['moon'], cb: PersonalPart['cb']) => (cb.house === 8 ? w.eighth : cb.good ? w.good : cb.good === false ? w.bad : w.neutral)
 
 const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
 
 /** The day in English. For the person, parts that begin after midnight are left out: most people sleep through them. */
-export function DayDetail({ d, place, me }: { d: PanchangDay; place: Place; me: ReturnType<typeof useMe> }) {
+export function DayDetail({ d, place, me, grade }: { d: PanchangDay; place: Place; me: ReturnType<typeof useMe>; grade?: Grade }) {
   const tz = place.timeZone
   const vc = VD_CAL.en
   const t = (ms: number) => `${fmtTime(ms, tz)}${localIso(ms, tz) !== d.iso ? ' (next day)' : ''}`
   const until = (l: Limb) => (l.ends ? ` until ${t(l.ends)}` : '')
   const parts = me ? personalParts(me.nak, me.moonSign, d) : []
-  const midday = bestMidday(d)
+  const general = generalOf(grade)
+  const hours = useMemo(() => dayHours(d, place, me, 'en'), [d, place, me])
   const purnimanta = purnimantaMonth(d)
   return (
     <section className="detail">
       <h3>
         {d.date.day} {MONTHS[d.date.month - 1]} {d.date.year}, {WEEK[d.weekday]}
       </h3>
-      {d.general === 'good' && <p className="good-text"><b>{CAL_WORDS.en.inShort}</b> a good day to begin new things: the Moon’s day and the day’s mood are both favourable, with no unlucky stretch at sunrise.</p>}
-      {d.cautions.length > 0 && (
+      {general === 'good' && <p className="good-text"><b>{CAL_WORDS.en.inShort}</b> a good day to begin new things.</p>}
+      {general !== 'good' && (general === 'avoid' || d.cautions.length > 0) && (
         <p className="bad-text">
-          <b>{CAL_WORDS.en.inShort}</b> {d.general === 'avoid' ? 'avoid starting important things today.' : 'a mild caution for new starts.'} <span className="cal-term">At sunrise: {d.cautions.join(', ')}</span>
+          <b>{CAL_WORDS.en.inShort}</b> {general === 'avoid' ? 'avoid starting important things today.' : 'a mild caution for new starts.'} {d.cautions.length > 0 && <span className="cal-term">At sunrise: {d.cautions.join(', ')}</span>}
         </p>
       )}
-      {d.general !== 'good' && d.cautions.length === 0 && <p><b>{CAL_WORDS.en.inShort}</b> {vc.plain}</p>}
+      {general === 'neutral' && d.cautions.length === 0 && <p><b>{CAL_WORDS.en.inShort}</b> {vc.plain}</p>}
       {d.special.map((s) => (
         <p key={s} className="good-text"><b>{s}</b>: {SPECIAL_TEXT[s]}.</p>
       ))}
-      <div className="vd-times">
-        <span>Sunrise <b>{t(d.sunrise)}</b></span>
-        <span>Sunset <b>{t(d.sunset)}</b></span>
-        <span className="bad-text">{vc.avoidTime}: <b>{t(d.rahuKalam[0])}–{t(d.rahuKalam[1])}</b> <span className="cal-term">Rahu Kalam</span></span>
-        {midday ? <span className="good-text">{vc.bestTime}: <b>{t(midday[0])}–{t(midday[1])}</b> <span className="cal-term">Abhijit muhurta</span></span> : <span>{vc.noMidday} <span className="cal-term">Abhijit muhurta</span></span>}
-      </div>
+      <DayHours d={d} hours={hours} t={t} lang="en" />
       {me && parts.map((pd, i) => localIso(pd.from, tz) === d.iso && (
         <p key={pd.from} className={`personal v-${pd.feel === 'good' ? 'favourable' : pd.feel === 'bad' ? 'challenging' : 'mixed'}`}>
           <b>{vc.part(me.name, i ? t(pd.from) : undefined, i < parts.length - 1 ? t(pd.to) : undefined)}</b> {cap(TARAS[pd.tara].text)}. {moonLine(parts.length > 1 ? vc.moonPart : vc.moon, pd.cb)}{' '}
@@ -262,19 +269,21 @@ export function DayDetail({ d, place, me }: { d: PanchangDay; place: Place; me: 
             {d.sankranti ? `, entering ${RASHI[d.sankranti.sign]} at ${t(d.sankranti.at)} (${RASHI[d.sankranti.sign]} Sankranti)` : ''}
           </li>
         </ul>
+        <HourDetails d={d} t={t} lang="en" />
       </Tech>
     </section>
   )
 }
 
 /** The day in Thai. Same facts as DayDetail; the English one feeds nothing else. */
-export function DayDetailTh({ d, place, me }: { d: PanchangDay; place: Place; me: ReturnType<typeof useMe> }) {
+export function DayDetailTh({ d, place, me, grade }: { d: PanchangDay; place: Place; me: ReturnType<typeof useMe>; grade?: Grade }) {
   const tz = place.timeZone
   const vc = VD_CAL.th
   const t = (ms: number) => `${fmtTime(ms, tz)} น.${localIso(ms, tz) !== d.iso ? ' (วันถัดไป)' : ''}`
   const until = (l: Limb) => (l.ends ? ` ถึง ${t(l.ends)}` : '')
   const parts = me ? personalParts(me.nak, me.moonSign, d) : []
-  const midday = bestMidday(d)
+  const general = generalOf(grade)
+  const hours = useMemo(() => dayHours(d, place, me, 'th'), [d, place, me])
   const purnimanta = purnimantaMonth(d)
   const then = (i: number) => (i ? ' แล้วเป็น' : '')
   return (
@@ -282,22 +291,17 @@ export function DayDetailTh({ d, place, me }: { d: PanchangDay; place: Place; me
       <h3>
         {WEEKDAY_TH[d.weekday]}ที่ {d.date.day} {MONTHS_TH[d.date.month - 1]} {thaiYear(d.date.year)}
       </h3>
-      {d.general === 'good' && <p className="good-text"><b>{CAL_WORDS.th.inShort}</b> วันดี เหมาะจะเริ่มเรื่องใหม่</p>}
-      {d.cautions.length > 0 && (
+      {general === 'good' && <p className="good-text"><b>{CAL_WORDS.th.inShort}</b> วันดี เหมาะจะเริ่มเรื่องใหม่</p>}
+      {general !== 'good' && (general === 'avoid' || d.cautions.length > 0) && (
         <p className="bad-text">
-          <b>{CAL_WORDS.th.inShort}</b> {d.general === 'avoid' ? 'วันนี้ไม่ควรเริ่มเรื่องสำคัญ' : 'ถ้าจะเริ่มเรื่องใหม่ให้ระวังหน่อย'} <span className="cal-term">ตอนพระอาทิตย์ขึ้นมี{thaiList(d.cautions.map((c) => CAUTION_TH[c] ?? c))}</span>
+          <b>{CAL_WORDS.th.inShort}</b> {general === 'avoid' ? 'วันนี้ไม่ควรเริ่มเรื่องสำคัญ' : 'ถ้าจะเริ่มเรื่องใหม่ให้ระวังหน่อย'} {d.cautions.length > 0 && <span className="cal-term">ตอนพระอาทิตย์ขึ้นมี{thaiList(d.cautions.map((c) => CAUTION_TH[c] ?? c))}</span>}
         </p>
       )}
-      {d.general !== 'good' && d.cautions.length === 0 && <p><b>{CAL_WORDS.th.inShort}</b> {vc.plain}</p>}
+      {general === 'neutral' && d.cautions.length === 0 && <p><b>{CAL_WORDS.th.inShort}</b> {vc.plain}</p>}
       {d.special.map((s) => (
         <p key={s} className="good-text"><b>{SPECIAL_NAME_TH[s]}</b>: {SPECIAL_TH[s]}</p>
       ))}
-      <div className="vd-times">
-        <span>พระอาทิตย์ขึ้น <b>{t(d.sunrise)}</b></span>
-        <span>พระอาทิตย์ตก <b>{t(d.sunset)}</b></span>
-        <span className="bad-text">{vc.avoidTime}: <b>{t(d.rahuKalam[0])}–{t(d.rahuKalam[1])}</b> <span className="cal-term">ราหูกาล</span></span>
-        {midday ? <span className="good-text">{vc.bestTime}: <b>{t(midday[0])}–{t(midday[1])}</b> <span className="cal-term">อภิชิตมุหูรตะ</span></span> : <span>{vc.noMidday} <span className="cal-term">อภิชิตมุหูรตะ</span></span>}
-      </div>
+      <DayHours d={d} hours={hours} t={t} lang="th" />
       {me && parts.map((pd, i) => localIso(pd.from, tz) === d.iso && (
         <p key={pd.from} className={`personal v-${pd.feel === 'good' ? 'favourable' : pd.feel === 'bad' ? 'challenging' : 'mixed'}`}>
           <b>{vc.part(me.name, i ? t(pd.from) : undefined, i < parts.length - 1 ? t(pd.to) : undefined)}</b> {TARA_TH[pd.tara].text} {moonLine(parts.length > 1 ? vc.moonPart : vc.moon, pd.cb)}{' '}
@@ -345,6 +349,7 @@ export function DayDetailTh({ d, place, me }: { d: PanchangDay; place: Place; me
             {d.sankranti ? ` ย้ายเข้าราศี${SIGN_TH[d.sankranti.sign]}เวลา ${t(d.sankranti.at)} (สงกรานต์ราศี${SIGN_TH[d.sankranti.sign]})` : ''}
           </li>
         </ul>
+        <HourDetails d={d} t={t} lang="th" />
       </Tech>
     </section>
   )

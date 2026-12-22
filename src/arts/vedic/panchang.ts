@@ -101,14 +101,19 @@ function sunEvent(obs: A.Observer, dir: 1 | -1, from: number): number {
 }
 
 /**
- * The lucky midday stretch (Abhijit) as it may be recommended. It isn't used on a Wednesday, when Rahu Kalam begins at
- * midday, and on a Friday its first half falls inside Rahu Kalam, so only what comes after that is left.
+ * The lucky midday stretch (Abhijit) as it may be recommended: what is left of it outside Rahu Kalam, Yamaganda and
+ * Gulika, as in Good days. It isn't used on a Wednesday. The others each cover half of it on Friday (Rahu Kalam),
+ * Sunday and Monday (Yamaganda) and Tuesday (Gulika).
  */
 export function bestMidday(d: PanchangDay): [number, number] | null {
   if (d.weekday === 3) return null
-  const [from, to] = d.abhijit
-  const [a, b] = d.rahuKalam
-  return b > from && a < to ? [b, to] : [from, to]
+  let [from, to] = d.abhijit
+  for (const [a, b] of [d.rahuKalam, d.yamaganda, d.gulika]) {
+    if (b <= from || a >= to) continue
+    if (a > from) to = a
+    else from = b
+  }
+  return [from, to]
 }
 
 /**
@@ -217,6 +222,19 @@ export function panchangMonth(year: number, month: number, place: Place, first =
   return days
 }
 
+/** When the Moon reaches a longitude between two moments a day or so apart, to half a minute; the nearer end when it doesn't. */
+export function moonReaches(lon: number, from: number, to: number): number {
+  const past = (t: number) => (((sunMoon(t).moon - lon + 540) % 360) - 180) >= 0
+  if (past(from)) return from
+  if (!past(to)) return to
+  while (to - from > 30_000) {
+    const m = (from + to) / 2
+    if (past(m)) to = m
+    else from = m
+  }
+  return to
+}
+
 // ---------- Personal strength of a day ----------
 
 export const TARAS = [
@@ -250,7 +268,7 @@ const feelOf = (tara: number, cb: ReturnType<typeof chandraBala>): 'good' | 'bad
   return good === false || cb.house === 8 ? 'bad' : good && cb.good ? 'good' : 'neutral'
 }
 
-/** The person's day as it stands at sunrise only; personalParts follows it through the day. */
+/** The person's day as it stands at sunrise only. Nothing on a page uses it any more: personalParts follows the day, and Good days reads the hour. */
 export function personalDay(birthNak: number, natalMoonSign: number, d: PanchangDay) {
   const tara = taraOf(birthNak, d.nakshatras[0].index)
   const cb = chandraBala(natalMoonSign, d.moonSign)

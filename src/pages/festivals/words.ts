@@ -2,6 +2,7 @@
 import type { FestivalWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 import { yearIn } from '../../i18n/years.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 const EN: FestivalWords = {
   title: 'Festivals and offerings',
@@ -9,7 +10,7 @@ const EN: FestivalWords = {
   notice: 'Temples and families keep these days in their own ways, and a lunar date can differ by a day from place to place. Check with your temple or shrine if the exact day matters.',
   cowAlt: 'The cow, carrying a red lantern',
   culture: 'Tradition',
-  cultures: { thai: 'Thai', chinese: 'Chinese', indian: 'Indian', japanese: 'Japanese', korean: 'Korean', western: 'Western' },
+  cultures: ORIGIN_NAMES.en,
   kind: 'What sort of day',
   kinds: { festival: 'Festivals', shrine: 'Days of the gods', monthly: 'Every month' },
   monthlyTitle: 'Holy days that come every month',

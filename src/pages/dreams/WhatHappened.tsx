@@ -5,7 +5,7 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import type { DreamChoice } from '../../sections/dreams/types.ts'
 import { Part } from '../shelf/Shelf.tsx'
-import { BOOK_ORDER, FLAG, sortBooks } from './books.tsx'
+import { BOOK_ORDER, flagged, sortBooks } from './books.tsx'
 import { OwnLines } from './OwnLines.tsx'
 import { DREAMS_WORDS } from './words.ts'
 
@@ -36,7 +36,7 @@ export function WhatHappened({ choices }: { choices: readonly DreamChoice[] }) {
                       key: b,
                       node: (
                         <div className="dream-says">
-                          <h4>{FLAG[b]} {w.short[b]}</h4>
+                          <h4>{flagged(b, w.short[b])}</h4>
                           <p>{pick(r.says, lang)}</p>
                           {r.lines && <OwnLines lines={r.lines} />}
                         </div>

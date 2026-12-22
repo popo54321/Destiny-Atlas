@@ -1049,7 +1049,7 @@ A 10-year export with every art and Good days used to run in the page, one step 
 
 **Thai.** Between latitudes 5.5 and 20.5 N the rising sign comes from the book table, as before. Elsewhere the count still starts at sunrise, but the time each sign takes to rise is worked out for the birth latitude, and the reading says so. Near the poles, where some signs never rise, no rising sign is given. A birth close to a border gets the other sign's description too. The yearly ทักษา centre for Jupiter and the ฤกษ์ number are corrected, and ตนุเศษ means the inner self (sources: maau.app/learn/tanuset, sana-anong5.blogspot.com 2015/11). `thaiList` joins a pair with no space ("งานและเงิน"), and keeps the space when an item already holds และ.
 
-**Saju.** `src/arts/saju/chart.ts`: 억부 (strength) decides. 조후 (climate) leads only in the winter months (Fire) or summer months (Water), when 궁통보감 lists that element and the chart holds under 10% of it (`CLIMATE_LACK`). If the element that feeds the useful one is already 30% or more, it counts as harmful and the second strength element helps instead. Year texts name the element that makes a year hard. Holidays: 노동절 from 2026, 제헌절 public before 2008 and from 2026 (weekly.khan.co.kr 202604281408001). Substitute holidays are still not shown.
+**Saju.** `src/arts/saju/chart.ts`: 억부 (strength) decides. 조후 (climate) leads only in the winter months (Fire) or summer months (Water), when 궁통보감 lists that element and the chart holds under one full character's weight of it (`CLIMATE_LACK`). If the element that feeds the useful one is already 30% or more, it counts as harmful and the second strength element helps instead. Year texts name the element that makes a year hard. Holidays: 노동절 from 2026, 제헌절 public before 2008 and from 2026 (weekly.khan.co.kr 202604281408001). Substitute holidays are still not shown.
 
 **Bazi.** `luckNow.ts` finds the ten-year stretch by its start date; use it, never the year alone. Labels run "2021 to 2031". `pattern.ts` has the blade pattern for yang stems only (戊 己 in 巳 午 stay Resource, a school choice). Kui Gang is 庚辰 庚戌 壬辰 戊戌, without 壬戌. Golden God is a 甲 day with the hours 乙丑 己巳 癸酉. Combinations count by the element they build, so one that builds a harmful element lowers the score. `lucky.ts` `against()` gives the true reason for each replaced element. Very strong and very weak charts say in plain mode that another school reads them the other way (follow charts).
 
@@ -1477,3 +1477,111 @@ The first three groups are read through `src/arts/answers.ts` (`ART_ANSWERS`), s
 **Changes to earlier HANDOVER text:** "What to see" lists `family:east` as a saved choice, which is no longer written. "Readings by subject" and "Read together" name `subjects.ts` and `together.ts` for what each art says, which is now in the art's folder.
 
 **Tests.** `src/arts/pretend.test.tsx` has a tenth art with only a reading, and checks that people on Everything never see it. `src/arts/late.test.tsx` covers loading.
+
+## Thai year animal, car days and the next good hours (J69, added 22 December 2026)
+
+This replaces "The birth-year chedi goes by the Thai year, which changes at Songkran" in the section on ปีชง and Your birthday.
+
+- **One function for each way of counting the animal year**, all in `src/sections/birth/chong.ts`: `thaiYearOf` (ขึ้น 1 ค่ำ เดือน 5, the Thai chart's rule, for every Thai page), `certificateYearOf` (ขึ้น 1 ค่ำ เดือนอ้าย, birth certificates), `songkranYearOf` (13 April, the northern way), `chineseYearOf` (ปีชง) and `springYearOf`. A test holds `thaiYearOf` to `S.yearAnimal` for every day of 60 years. Give it the Thai birth day: `useBirthPerson().thaiDay` is the day before for a birth before 06:00.
+- **Sources:** khunatham.wordpress.com/2015/02/04/204 (it cites the Interior Ministry's circular มท 0310.1/ว4 of 5 February 1996, and says the north changes at Songkran) and hora.in.th/roi-year. Certificates before 1996 vary, so the text says "may".
+- **The chedi** follows the chart's animal, so one page never names two animals as yours. `OtherAnimals` in `BirthdayPage.tsx` names the other chedi by Chinese New Year or by the northern count.
+- **Lucky lunar days** (`DITHI_POINTS` in `src/arts/thai/goodDays.ts`): อำมฤตโชค 3, มหาสิทธิโชค and สิทธิโชค 2, ชัยโชค and ราชาโชค 1 (hora.in.th/reuk). They count for every purpose.
+- **ทลิทโทฤกษ์ suits a car bought on instalments** (พลูหลวง, การให้ฤกษ์ฉบับง่าย, p. 6). The app can't know how the car is paid for, so the reason says it adds nothing if you pay in full.
+- **`ArtDay.anyTime`** (`calendar/gooddays/types.ts`): a whole sentence with the hours to use on a day that has no `best`. Tests hold that `best` always falls on good hours, so never put such hours in `best`. It is never set on a day to avoid. Good days, the arts' own cards on Today and calendar files show it. Export doesn't.
+- **Hours on Home:** `dayHours` has `had` (today had good hours between 07:00 and 21:00). `nextGoodHours.ts` looks up to 14 days ahead in waking hours, skips days to avoid and runs in steps like `nextGoodDay.ts`. `readsHours` says whether an art reads single hours. Don't count combined stretches for that: a day that is the same all through is one stretch, and Home used to call it "this art does not read single hours".
+- **For J80:** the day's ฤกษ์ is still judged at 09:00, so a day can be good while most of its hours need care (8 January 2027). พลูหลวง p. 39 also says โจโรฤกษ์ suits "taking a vehicle out of the garage" (เอารถออกจากอู่). The app still counts it against a new car, as most sources do. Not done either: the note when วันธงชัย and วันโลกาวินาศ share a weekday, the note on Tuesdays and Saturdays, and the monthly list.
+
+## Small wrong answers in Korean Saju (J73, added 22 December 2026)
+Rule 9 of `docs/world-2026/core/korean.md`. All in `src/arts/saju/`; no shared chart code was changed.
+
+- **A year nearly over** (`reading.ts`): `yearEnding` gives the last day of the running year (Korean time) when 입춘 is under 90 days away. `yearsPlain` then starts from the next year, for easy and hard years alike, so it speaks of five years, not six. The year's own section adds `year.ending`. The year-by-year list still includes the running year.
+- **Heat and cold** (`chart.ts`): `CLIMATE_LACK` is 10 points, one full character, never a percentage. A chart has 90 points with an hour and 70 without. This replaces "under 10%" in "Smaller wrong answers in the arts (J26)".
+- **The animal of everyday Korea** (`everydayAnimal`): compares the year sign from 입춘 with `lunarDate` of the birth date as typed. It speaks only when they differ, both ways round.
+- **"Partnership is a central theme"**: only when the partner star is the main sign of the day seat, or both signs of one pillar carry it.
+- Plain sections allow three paragraphs of three sentences, so new lines are joined to existing ones.
+
+## Nine Star Ki: your star is hit, trips and moving house (J90, added 22 December 2026)
+
+- **Hits:** `src/arts/ninestar/hits.ts`. `starHits(period)` says whether the person's own square is also 暗剣殺 (`outside`) or 歳破 / 月破 (`clash`); `periodEnd` gives the day it lifts; `lowerTone` drops the tone a step. Used by the reading, the boards, Year ahead and the text for AI. Month *topics* in Year ahead (`PALACE_TOPICS`) are unchanged, so only the tone and the count of good months move.
+- **被同会:** `visitor(period, chart)`, for a year only. The source (uranai-laboratory.com/nine-star-ki-doukai) reads a month against the year's board, which is another sum, so don't reuse it for months. The nine meanings in `hitWords.ts` are that page's themes for each star, turned to "from other people" by its general rule. No book has been checked.
+- **Planner:** `src/arts/ninestar/trip/`. `bearing.ts` (great circle, true north, 30° and 60°), `plan.ts` (which board counts, and when), `towns.ts` (places), `TripPlanner.tsx` (the card on the full reading). The board: day for out and back under 200 km, month for one to three nights or from 200 km, year for four nights or from 500 km, year and month together for a move; none is good for a move while the star is in the centre (curanzsounds.com/kyusei/rules, opened 22 December 2026).
+- **Near a line between two directions** (within 3°, or more for a near town, since a home can be 15 km from the town's centre) both directions are named and a time is good only if it suits both. Chiang Mai and Ayutthaya from Bangkok are such places. The margin is our own. Under 25 km no direction is given: the reader picks it from a map.
+- **States of a time:** `good`, `fine` (nothing against it) and `care`. When the year is against a direction, the page lists months the month board leaves clear and never says to cancel. From 4 February 2027 this is Japan from Bangkok, for everyone.
+- **Good days is stricter on purpose:** it doesn't know how long a trip is, so it offers a direction only when year and month are clear (J71). The planner knows the length.
+- **Privacy:** home starts at the birth place. The choices live in the component only: no storage key, no request. Don't use `PlaceSearch` here, as it calls Open-Meteo.
+- **Towns:** from GeoNames (CC BY 4.0, credited under "How this is worked out"), rounded to a hundredth of a degree. To add one, add a line with its Thai name.
+- 方違え (a night in another direction first) is described as an old custom, from ja.wikipedia.org/wiki/方違え, whose page itself asks for more sources.
+
+## Short readings (J98, added 22 December 2026)
+
+**The list.** `SMALL_ARTS` in `src/sections/small/registry.ts`. The Short readings page (`src/pages/small/ShortPage.tsx`, tab `short` in `sections/charts`, under More), Readings and Year ahead all read it. A small art has no `ArtId`, is not in "What to see" and never joins the combined answer.
+
+**To add one:**
+1. Rules, words and sources in `src/sections/small/`, the card in `src/pages/small/`.
+2. One entry in `SMALL_ARTS`: `id` (never change it), `origin` (an `OriginId`; a new people is one line in `systems/regions.ts`), `name` and `note` in both languages, `answers` (`birth`, `today` or `year`), `needs` and `load`.
+
+One entry is one card for one question. An art that answers two (the moon book and the larger Maya count: your birth, and today) gets two entries. The "Today" heading exists but has no card yet, so it doesn't show.
+
+**`needs`.** `date`, `time` or `sex`: only what the card can't do without. A card that needs the time asks for it when it is unknown. The app always holds a sex (the form's default), so `sex` is only named, not asked for. Empty means the card rests on today's date alone: it shows before anyone has given birth details, and must not read its props, as there are none.
+
+**The frame.** `SmallArtFold` in `src/pages/small/SmallArts.tsx` draws the fold, the line saying whose art it is and what it uses, and the card. Each card is a file of its own, fetched when the page is up, so it opens at once and later works offline. If it can't be fetched, the fold says so with "Try again" and the rest of the page stays.
+
+**On Readings and Year ahead.** `smallArtsBeside` picks the small arts of the cultures on the page (`withCultures` in `regions.ts` counts), or of any people when everything is chosen, two at most, then a link to all. It takes the first two in the list, so new entries go below the first three or one of those would drop off these pages.
+
+**Watch for:** the frame's words are in `pages/small/shortWords.ts`, both languages in one file. `SmallArts.tsx` reads them with `pick(…)` and not `useWords`, because the page snapshots draw Thai that way. A filter by region is worth adding when there are more than about ten.
+
+**For the "Short readings" row in "What to see" (J99):** it should open the tab `short`: `go('short')`, or a link to `#short`. The page's title is "Short readings" / "คำทำนายสั้นๆ". Nothing is ticked there.
+
+**Changes to earlier HANDOVER text:** "Small arts (J44)" says the Maya day is "Shown only with Everything". That is still so on Readings, but Short readings shows it to everyone. "Korea's New Year fortune book (J45)": the fold on Year ahead is now drawn from the list.
+
+## What to see by region, new arts, and one table of peoples (J99, added 22 December 2026)
+
+**The panel** is `src/shared/lens/LensPanel.tsx` (`LensPanel` for the header, `LensChoices` inside it and on Settings). `REGIONS` in `src/systems/regions.ts` gives the folds; one with no culture in the app is left out. A region is never saved: a tap on "All of East Asia" ticks its cultures. A new culture shows up by itself once it is in `GROUPS` and `ORIGINS`; it also needs a line in `cultureTells` (the words files), or the build fails. The first-launch question names only the first six cultures and opens the header's panel with "More ways to choose".
+
+**Short readings row:** it shows when the sections have a tab with the id `short`, with that tab's own icon, label and note, and is a plain link to `#short`. Nothing else to join.
+
+**What a chosen culture holds** (`artsIn` in `lens.ts`): for the first six cultures, their arts among the first nine, for good. A later art stands beside its culture: `mix:japanese+art.sukuyo`. So an art added to a culture people have already chosen joins nobody. This settles the question J97 left open. A culture that comes later holds all its arts. A tap on a culture in the panel ticks its later arts too, where the person can see them.
+
+**The card for a new art:** `NewArtCard.tsx` on Home, with the answers in `newArts.ts` under the new key `bazi.newArts.v1` (`{"<art>": "added" | "left"}`). There is no list to keep: every art after `FIRST_NINE` in `ORDER.culture` gets a card until it is answered. Its text comes from the art's own `name` and the first three lines of `goodAt` in `systems.ts` and `systems.th.ts`, so write those three lines for someone who has never heard of the art. It waits for the first-launch question and, in Thai, for a birth date. Someone on `world` sees "Keep it" and "Leave it out". Ticking every art by hand never saves `world`; only the Everything button does.
+
+**Peoples:** `ORIGINS` in `regions.ts` is the one list, in the order pages list them, the first six first. `originsIn(...)` gives a page's filter its choices from its data. Charms and festivals hold `origins: [...]` in place of `traditions` and `culture`; a sign's reading, a home tip and a dream reading keep `tradition`, now any `OriginId`; a place may say `origins`, and must if it belongs to a people beyond the first six. `withCultures` (on the people, or on one charm or festival) says which cultures' lists show it too. Use `shownWith(entry)` with `inFilter`, never `origins` alone. Words files take names from `ORIGIN_NAMES`.
+
+**Traps:** a new kind of place gets no first-visit steps and no advice about vows until it is named in `firstVisit.ts` and `thanks.ts`. A festival of a people with `withCultures: ['western']` would appear on Today, Home and in reminders for everyone on Western or on the old Everything, so J101 has to decide about that first. `BOOK_ORDER` in `pages/dreams/books.tsx` keeps the old order of the first six dream books on purpose.
+
+**Tests:** `src/sections/shown.test.ts` holds the ids each topic shows for ten choices, saved before the table came, and what 2027 shows day by day. A line may change only for a new entry. `src/shared/lens/newArt.test.tsx` uses the pretend art; `src/pages/worldNotes.test.tsx` covers the notes and the unknown kinds.
+
+**Changes to earlier HANDOVER text:** "What to see" (J16) describes chips by family; they are rows by region now. J97's "No page shows the region names yet" and its warning about adding an art to an existing culture no longer hold.
+
+## One answer in Bazi, Zi Wei and feng shui (J70, added 22 December 2026)
+
+Research: `docs/world-2026/core/bazi.md` (sections 2, 7 and job 7) and `ziwei-fengshui.md` (W2, W3 and rule 2). Only the faults. The helping element itself is J81, dates J82, the Zi Wei layers J84 and the full home answer J86.
+
+**Bazi**
+- `sidesThatHelp` in `src/arts/bazi/reading.ts` says which of the five sides (friends, output, money, rank, support) the chart's own list backs. Advice about work, money, the pattern or a partner must ask it first. `contradictions.test.ts` reads 2,000 charts and fails when a line sends someone towards an element on their "go easy on" list. If J81 changes the list, the texts follow by themselves.
+- Money and rank have four texts (`career.plainMoney`). "Money costs, rank helps" can't happen with today's strength rules, but the text is ready for J81.
+- When a pattern or a strong kind of work is on that list, `PATTERN_COSTS` and `WORK_COSTS` replace the usual advice. `missingHelps` does the same for money or rank missing from a chart that they would help.
+- The partner star goes by `LoveStep`: none, faint (under 5%), costs or steady (5% to 20%), strong. "Settled" is only said for steady.
+- `StarHit.from` is now a list. A star counts once in a pillar, and the small note names every pillar it was counted from. 天羅地網 is gone. The plain text names two good signs and one to watch, by pillar: day, month, hour, year.
+- The calendar's 23:00 row must use `almanac.lateHour`, never a search by branch, because 子 comes twice a day.
+
+**Zi Wei**
+- `careArea(c)` is the palace of the birth-year 化忌. The care line, the life lesson and the advice all use it, and it is never offered as a strong area too. A second area can follow from `areaScore`, with a reason of its own (`palaces.strain`). The health area has a fixed line about rest instead.
+- `areaScore(c, p)` now takes the chart. An empty palace borrows the main stars opposite at half weight. The half is our own rule.
+- When luck (化祿) and lesson share a palace, `plainBoth` says so in one go.
+
+**Feng shui**
+- `homeAdvice` is the only place that picks a bedroom and a workroom. The layout section and the compass page now use its choice; J86 should build on it. It accepts `null` for "no person". `hasFive` marks a part with a 5 in it: a bedroom there is "fine" at best on the room plan, and it is left out of what a condo's two readings share.
+
+## Indian Good days by the hour, the hours strip and "Where I live now" (J93, added 22 December 2026)
+
+**Good days.** `judge(ctx)` in `src/arts/vedic/goodDays.ts` returns the day and its best time in milliseconds; `vedicDay` is `judge(ctx).day`.
+- For a start, `limbFaults` lists the stretches the star, lunar day or yoga close. What is left between one sunrise and the next, without Vishti and at least an hour long, is "open". The best time is a good slot inside the longest open stretch: by day first, then until 21:00, then (waking hours off) until midnight with a warning. Star, lunar day, yoga, Tara Bala and Chandra Bala are read at the middle of the best time. The cuts are the exact moments, not five-minute steps.
+- Purposes that aren't starts (prayer, treatment, haircut) keep their old hour table and are only read at the best time.
+- `Tally.hold(text, points)` in `calendar/gooddays/types.ts` caps a day at Fair and puts the reason first. Seasons use it, and so does a day with no usable hour. A wedding or move with no open hour at all loses 2 more, which makes it a day to avoid. That last step is our own choice.
+- Weddings have rules of their own: `WEDDING_TITHI`, `BAD_YOGA`, `WEDDING_QUARTER`, and the Sun in Cancer, Leo or Virgo. The lunar days and yogas were read off a published list, not a text. The 4th, 9th and 14th lunar days no longer count against a wedding. They still do for moving, because the published moving list (44 dates) never uses them.
+- Dur Muhurta (`durMuhurta`) is now a bad stretch for every start, in Good days and in the strip. Varjyam is shown under Details only and isn't counted.
+- `bestMidday` also keeps clear of Yamaganda and Gulika, so Abhijit is cut in half on Sunday, Monday, Tuesday and Friday.
+
+**The strip.** `dayHours.ts` joins Good days' own slots for "Any important matter" into one sunrise-to-sunrise day; `DayHours.tsx` draws it. The calendar squares use the same grade (`monthGrades`), so a square and the panel under it agree. `keepDays` hands the month's days to Good days so that nothing is worked out twice. Don't give the strip rules of its own. `PanchangDay.general` (sunrise only) is now used by the export alone.
+
+**Where I live now.** `src/shared/homeTown/`, new key `bazi.homeTown.v1` (`{name, country, latitude, longitude, timeZone, on}`). One town for Today, Home's day card, the Calendar page's day marks, the Indian calendar and Good days. `placeOfSaved` reads it first. `on: false` means the person went back to Bangkok or the birth place; the town stays in the list. In Good days a town searched for stays with that search unless the person presses "I live here". Without internet there are the 21 built-in towns (`towns.ts` has their Thai names); the search itself wants English letters. Reminders, the plain month view, the festivals and the calendar export still use Bangkok, their own dates or their own place setting.

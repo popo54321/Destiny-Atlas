@@ -1,6 +1,7 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
-import type { SignTone, SignTopic, Tradition } from '../../sections/signs/types.ts'
+import type { SignTone, SignTopic } from '../../sections/signs/types.ts'
+import type { OriginId } from '../../systems/regions.ts'
 
 export interface SignsWords {
   title: string
@@ -21,7 +22,7 @@ export interface SignsWords {
   /** "12 signs" on a topic button. */
   count: (n: number) => string
   tradition: string
-  traditions: Record<Tradition, string>
+  traditions: Record<OriginId, string>
   /** The tone of a reading, as a short tag. */
   tone: Record<SignTone, string>
   /** The tone of a don't: "bad luck if you do it" rather than "a warning". */

@@ -177,7 +177,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
                   <td>
                     {pc.column[st.pillar]}{' '}
                     <Term>
-                      {PILLAR(st.pillar)} <span className="cn">{st.branch}</span> · {pa.countedFrom(w.pillarCap[st.from])}
+                      {PILLAR(st.pillar)} <span className="cn">{st.branch}</span> · {pa.countedFrom(st.from.map((k) => w.pillarCap[k]))}
                     </Term>
                   </td>
                   <td>{w.starMeaning(st.zh)}</td>

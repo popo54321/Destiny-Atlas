@@ -5,12 +5,17 @@ import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import Board from './Board.tsx'
-import { CYCLE_JA, PALACE_JA, STARS, type DirectionInfo, type NineStarChart, monthPeriod, nextCycleYear, nineStarChart, nineYearCycle, boardsAt, yearPeriod } from './ninestar.ts'
+import { CYCLE_JA, PALACE_JA, STARS, type DirectionInfo, type NineStarChart, type Period, monthPeriod, nextCycleYear, nineStarChart, nineYearCycle, boardsAt, yearPeriod } from './ninestar.ts'
 import { nineStarReading, nineStarText } from './reading.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { NINESTAR_WORDS } from './words.ts'
 import { PLAIN_NS_VIEW, plainWhy } from './plainView.ts'
 import './ninestar.css'
+import { periodEnd, starHits } from './hits.ts'
+import { HIT_WORDS } from './hitWords.ts'
+import TripPlanner, { TRIP_ID } from './trip/TripPlanner.tsx'
+import { TRIP_WORDS } from './trip/words.ts'
+import { shortDate } from '../../i18n/dates.ts'
 import { NINESTAR_VIEW_WORDS as W } from './viewWords.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 
@@ -28,7 +33,16 @@ export default function NineStarView({ chart: base, name }: { chart: ChartResult
   const h = STARS[chart.honmei]
   return (
     <>
+      <p data-no-ask>
+        <a href={`#${TRIP_ID}`} onClick={(e) => {
+          e.preventDefault()
+          document.getElementById(TRIP_ID)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        }}>
+          🧳 {pick(TRIP_WORDS, lang).jump}
+        </a>
+      </p>
       <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <TripPlanner chart={chart} birthPlace={{ name: base.input.placeName, latitude: base.input.latitude, longitude: base.input.longitude }} />
       <ChartPart system="ninestar">
         <section className="card ns-chart">
           <h2>
@@ -63,11 +77,13 @@ export default function NineStarView({ chart: base, name }: { chart: ChartResult
             <Board plain lang={lang} board={chart.monthBoard} title={pv.birthMonth} mine={chart.honmei} />
             <div data-ask>
               <Board plain lang={lang} board={yp.board} title={pv.thisYear(yp.solarYear)} mine={chart.honmei} dirs={yp.dirs} />
+              <Hits period={yp} />
               <Dirs dirs={yp.dirs} />
               <AskAi title={pv.thisYear(yp.solarYear)} />
             </div>
             <div data-ask>
               <Board plain lang={lang} board={mp.board} title={pv.thisMonth} mine={chart.honmei} dirs={mp.dirs} />
+              <Hits period={mp} />
               <Dirs dirs={mp.dirs} />
               <AskAi title={pv.thisMonth} />
             </div>
@@ -91,6 +107,13 @@ function Fact({ label, children }: { label: [string, string]; children: ReactNod
 
 function Term({ children }: { children: ReactNode }) {
   return <span className="ns-term">{children}</span>
+}
+
+/** What lands on your own star on a board, and when it lifts. */
+function Hits({ period }: { period: Period }) {
+  const [lang] = useLang()
+  const hits = starHits(period)
+  return hits.length ? <p className="small ns-hit">{pick(HIT_WORDS, lang).plain({ hits, end: shortDate(periodEnd(period), lang) })}</p> : null
 }
 
 /** The good and bad directions under a board, in words, with why each bad one is bad. */

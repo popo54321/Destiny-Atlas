@@ -10,7 +10,7 @@ import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { STONES } from '../../sections/charms/data.ts'
-import { CHARM_TRADITIONS, STONE_TRADITIONS } from '../../sections/charms/traditions.ts'
+import { STONE_ORIGINS, STONE_TRADITIONS } from '../../sections/charms/traditions.ts'
 import { PLACES } from '../../sections/pray/data.ts'
 import { ORDER } from '../../arts/registry.ts'
 import { _resetPeopleCache, addPerson, confirmPerson, isUnfilled } from '../../people/people.ts'
@@ -190,7 +190,7 @@ describe('other arts stay out', () => {
     save('culture:indian')
     show(<CharmsPage />)
     // The page opens on the charms since J34; they keep to the choice too (finder.test.tsx).
-    const charms = CHARMS.filter((c) => c.traditions.includes('indian')).length
+    const charms = CHARMS.filter((c) => c.origins.includes('indian')).length
     expect(box.querySelectorAll('.shelf-card').length).toBe(charms)
     act(() => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes('Stones'))!.click())
     const text = box.textContent
@@ -210,7 +210,7 @@ describe('other arts stay out', () => {
     for (const s of STONES) {
       const t = STONE_TRADITIONS[s.id]
       expect(t.length, s.id).toBeGreaterThan(0)
-      for (const c of t) expect(CHARM_TRADITIONS as readonly string[]).toContain(c)
+      for (const c of t) expect(STONE_ORIGINS as readonly string[]).toContain(c)
       if (t.includes('chinese')) expect(s.saidToHelp.en, s.id).toContain('Chinese')
       if (t.includes('indian')) expect(s.sources.some((x) => /navaratna/i.test(x.title + (x.url ?? ''))), s.id).toBe(true)
       expect(t.includes('thai'), s.id).toBe(/Thai/.test(s.saidToHelp.en))

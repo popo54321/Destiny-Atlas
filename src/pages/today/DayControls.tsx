@@ -4,6 +4,7 @@ import type { Purpose } from '../../calendar/purposes.ts'
 import { ART_ORDER, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { pick, tr } from '../../i18n/lang.ts'
 import type { PersonView } from '../../people/usePerson.ts'
+import { PlaceChoice } from '../../shared/homeTown/PlaceChoice.tsx'
 import { Sheet } from '../../shared/sheet/Sheet.tsx'
 import { PurposeOptions } from '../gooddays/PurposeOptions.tsx'
 import { artName, type Saved } from './dayParts.ts'
@@ -55,16 +56,15 @@ function DayChoices({ purpose, saved, set, who, allArts, toggle }: Props) {
             <PurposeOptions />
           </select>
         </label>
-        <label>
-          {pick(W).timesFor}
-          <select value={saved.place} onChange={(e) => set({ place: e.target.value as Saved['place'] })}>
-            <option value="bangkok">{pick(W).bangkok}</option>
-            <option value="birth" disabled={!who?.birthPlace}>
-              {pick(W).birthPlace}
-              {who?.birthPlace ? ` (${who.birthPlace.name})` : ''}
-            </option>
-          </select>
-        </label>
+        <PlaceChoice
+          label={pick(W).timesFor}
+          value={saved.place}
+          onChange={(v) => set({ place: v as Saved['place'] })}
+          options={[
+            { value: 'bangkok', text: pick(W).bangkok },
+            { value: 'birth', text: `${pick(W).birthPlace}${who?.birthPlace ? ` (${who.birthPlace.name})` : ''}`, disabled: !who?.birthPlace },
+          ]}
+        />
         <label className="today-check">
           <input type="checkbox" checked={saved.waking} onChange={(e) => set({ waking: e.target.checked })} />
           <span>{pick(W).wakingHoursOnly}</span>

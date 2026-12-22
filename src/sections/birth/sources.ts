@@ -13,7 +13,8 @@ export const CHONG_SOURCES: Source[] = [
   s('2027羊年犯太歲生肖', 'TVBS', 'https://news.tvbs.com.tw/life/4066292'),
   s('2026馬年犯太歲生肖', '聯合新聞網 (udn)', 'https://udn.com/news/story/7268/9261870'),
   s('十二生肖三合六合六沖六害', '搜狐 (Sohu)', 'https://m.sohu.com/n/468325846/'),
-  s('Thai lunar calendar', 'Wikipedia', 'https://en.wikipedia.org/wiki/Thai_lunar_calendar'),
+  s('เกณฑ์การเปลี่ยนปีนักษัตร', 'บอกกล่าวเล่าขาน', 'https://khunatham.wordpress.com/2015/02/04/204/'),
+  s('ปฏิทิน 100 ปี', 'hora.in.th', 'https://www.hora.in.th/roi-year'),
 ]
 
 /** พระประจำวันเกิด: the images, their stories, the prayers and the number of rounds. */
@@ -33,5 +34,6 @@ export const DAY_SOURCES: Source[] = [
 export const CHEDI_SOURCES: Source[] = [
   s('พระธาตุประจำปีเกิด 12 นักษัตร', 'Wongnai', 'https://www.wongnai.com/trips/twelve-relics-years-of-birth'),
   s('พระธาตุประจำปีเกิด 12 ราศี', 'KTC', 'https://www.ktc.co.th/article/travel-stories/thailand/th/phra-that-of-12-star'),
-  s('Thai lunar calendar', 'Wikipedia', 'https://en.wikipedia.org/wiki/Thai_lunar_calendar'),
+  s('เกณฑ์การเปลี่ยนปีนักษัตร', 'บอกกล่าวเล่าขาน', 'https://khunatham.wordpress.com/2015/02/04/204/'),
+  s('ปฏิทิน 100 ปี', 'hora.in.th', 'https://www.hora.in.th/roi-year'),
 ]

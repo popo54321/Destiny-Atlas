@@ -128,9 +128,10 @@ describe('someone who chose Everything before the tenth art came', () => {
     expect(lensOf(FIRST_NINE)).toBe('all')
     expect(chosenArts('all', true, 'all')).toEqual(ART_ORDER)
   })
-  it('sees the tenth art on no page', () => {
+  // The pretend art is Japanese, so a whole Japanese tradition chosen before it came must not hold it (J99).
+  it.each(['all', 'culture:japanese'])('sees the tenth art on no page (%s)', (lens) => {
     for (const page of [<GoodDaysView key="gooddays" />, <TodayPage key="today" />, <MatchPage key="match" />, <YearAheadPage key="year" />, <ExportPage key="ExportPage" />, <CalendarPage key="CalendarPage" />, <ReadPage key="ReadPage" onEdit={() => {}} />]) {
-      show(page, 'all')
+      show(page, lens)
       box.querySelectorAll('.read-systems').forEach((x) => x.remove())
       expect(box.innerHTML).not.toMatch(/pretend/i)
       act(() => root?.unmount())

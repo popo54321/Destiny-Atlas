@@ -104,6 +104,9 @@
 <span class="fold-note">Your verse for the year, from your birthday</span>
 </summary>
 </details>
+<p class="small-all" data-no-ask="true">
+<a href="#short">See all short readings</a>
+</p>
 <h3>Month by month</h3>
 <p class="small muted ya-tap" data-no-ask="true">Tap a month to see what each art says.</p>
 <div class="ya-months" data-ask-in="Year ahead">
@@ -643,7 +646,7 @@
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">5 of 7 say good, 2 say it needs care</p>
+<p class="small muted ya-count">4 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
@@ -762,9 +765,9 @@
 </li>
 <li>
 <span class="ya-art-name">Nine Star Ki</span>
-<span class="ya-tone good">Good</span>
+<span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>A time of harvest and enjoyment<!-- -->.</b> Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check.<span class="muted ya-term">Your star sits in the west square of the month’s board</span>
+<b>A time of harvest and enjoyment<!-- -->.</b> Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check. Plans may break off or move, so keep a spare date. This lifts on 5 Apr 2027.<span class="muted ya-term">Your star sits in the west square of the month’s board</span>
 </span>
 </li>
 <li>
@@ -1288,7 +1291,7 @@
 <span class="ya-art-name">Nine Star Ki</span>
 <span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>A quiet, low-energy time<!-- -->.</b> Progress is slow, so rest, study and plan. It is good for quiet romance and inner work.<span class="muted ya-term">Your star sits in the north square of the month’s board</span>
+<b>A quiet, low-energy time<!-- -->.</b> Progress is slow, so rest, study and plan. It is good for quiet romance and inner work. Trouble may come from other people and plans may break off or move, so get promises in writing and keep a spare date. This lifts on 7 Jul 2027.<span class="muted ya-term">Your star sits in the north square of the month’s board</span>
 </span>
 </li>
 <li>
@@ -2532,6 +2535,9 @@
 <span class="fold-note">คำทำนายทั้งปีจากวันเกิด</span>
 </summary>
 </details>
+<p class="small-all" data-no-ask="true">
+<a href="#short">ดูคำทำนายสั้นๆ ทั้งหมด</a>
+</p>
 <h3>ทีละเดือน</h3>
 <p class="small muted ya-tap" data-no-ask="true">กดเดือนเพื่อดูว่าแต่ละศาสตร์ว่าอย่างไร</p>
 <div class="ya-months" data-ask-in="ดวง 12 เดือนข้างหน้า">
@@ -3071,7 +3077,7 @@
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">5 of 7 say good, 2 say it needs care</p>
+<p class="small muted ya-count">4 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
@@ -3190,9 +3196,9 @@
 </li>
 <li>
 <span class="ya-art-name">Nine Star Ki</span>
-<span class="ya-tone good">ดี</span>
+<span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>A time of harvest and enjoyment<!-- -->.</b> Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check.<span class="muted ya-term">Your star sits in the west square of the month’s board</span>
+<b>A time of harvest and enjoyment<!-- -->.</b> Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check. Plans may break off or move, so keep a spare date. This lifts on 5 Apr 2027.<span class="muted ya-term">Your star sits in the west square of the month’s board</span>
 </span>
 </li>
 <li>
@@ -3716,7 +3722,7 @@
 <span class="ya-art-name">Nine Star Ki</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>A quiet, low-energy time<!-- -->.</b> Progress is slow, so rest, study and plan. It is good for quiet romance and inner work.<span class="muted ya-term">Your star sits in the north square of the month’s board</span>
+<b>A quiet, low-energy time<!-- -->.</b> Progress is slow, so rest, study and plan. It is good for quiet romance and inner work. Trouble may come from other people and plans may break off or move, so get promises in writing and keep a spare date. This lifts on 7 Jul 2027.<span class="muted ya-term">Your star sits in the north square of the month’s board</span>
 </span>
 </li>
 <li>

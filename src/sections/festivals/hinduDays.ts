@@ -14,7 +14,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'vasant-panchami',
     names: { en: 'Vasant Panchami, Saraswati’s day', th: 'วสันตปัญจมี (วันบูชาพระแม่สรัสวดี)', local: [hi('वसंत पंचमी')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('The fifth day of the growing Moon in the month of Magha, in January or February.', 'ขึ้น 5 ค่ำ เดือนมาฆะ ตรงกับมกราคมหรือกุมภาพันธ์'),
     whatFor: b('The first sign of spring, and the day of Saraswati, goddess of learning and music. Children write their first letters, and students ask her blessing for their books.', 'วันต้อนรับฤดูใบไม้ผลิ และวันบูชาพระแม่สรัสวดี เทวีแห่งความรู้และดนตรี เด็กเล็กหัดเขียนตัวอักษรตัวแรกวันนี้ นักเรียนก็ขอพรเรื่องเรียน'),
     offerings: [b('Yellow flowers, yellow sweets or saffron rice, and fruit.', 'ดอกไม้สีเหลือง ขนมหรือข้าวสีเหลือง และผลไม้'), b('Your books, pens or musical instrument, placed in front of her picture to be blessed.', 'หนังสือ ปากกา หรือเครื่องดนตรี วางหน้ารูปพระแม่เพื่อขอพร')],
@@ -24,7 +24,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'pongal',
     names: { en: 'Pongal, the Tamil harvest festival', th: 'โปงกัล เทศกาลเก็บเกี่ยวของชาวทมิฬ', local: [ta('பொங்கல்')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('Four days in the middle of January. Thai Pongal, the main day, is when the Sun enters Capricorn by the Indian zodiac, 14 or 15 January.', '4 วันกลางเดือนมกราคม วันหลักคือวันที่ดวงอาทิตย์ย้ายเข้าราศีมกรแบบอินเดีย 14 หรือ 15 มกราคม'),
     whatFor: b('Tamil families thank the Sun, the rain and the cattle for the harvest. “Pongal” means boiling over: a pot of rice and milk that spills over stands for plenty.', 'ชาวทมิฬขอบคุณพระอาทิตย์ ฝน และวัวควายที่ช่วยให้ได้ผลผลิต โปงกัลแปลว่าเดือดจนล้น หม้อข้าวหุงนมที่ล้นออกมาหมายถึงความอุดมสมบูรณ์'),
     offerings: [b('New rice cooked in milk with jaggery (raw cane sugar), offered to the Sun.', 'ข้าวใหม่หุงกับนมและน้ำตาลอ้อย ถวายพระอาทิตย์'), b('Sugar cane, bananas and fresh turmeric.', 'อ้อย กล้วย และขมิ้นสด')],
@@ -38,7 +38,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'thaipusam',
     names: { en: 'Thaipusam', th: 'ไทปูซัม', local: [ta('தைப்பூசம்')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('Near the full moon of the Tamil month of Thai, when the Moon is with the star Pusam, in January or February.', 'ใกล้วันเพ็ญเดือนไทของทมิฬ ตอนที่ดวงจันทร์อยู่กับดาวปูซัม ตรงกับมกราคมหรือกุมภาพันธ์'),
     whatFor: b('The day of Murugan, the god who beats bad things with his spear. People who made a promise to him walk to his temple carrying milk or a decorated frame called a kavadi. The best known walk is at Batu Caves in Malaysia.', 'วันบูชาพระขันทกุมาร (มุรุกัน) เทพเจ้าผู้ถือหอกปราบสิ่งไม่ดี คนที่เคยบนไว้เดินไปวัดโดยถือหม้อนมหรือแบกโครงประดับที่เรียกว่ากาวาดี งานที่คนรู้จักมากที่สุดอยู่ที่ถ้ำบาตู มาเลเซีย'),
     offerings: [b('A pot of milk, carried on the head or shoulder.', 'หม้อนม ทูนบนศีรษะหรือแบกบนบ่า'), FLOWERS_LAMP],
@@ -49,7 +49,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'ugadi',
     names: { en: 'Ugadi and Gudi Padwa, the Hindu spring New Year', th: 'อุกาดี ปีใหม่ฮินดูช่วงฤดูใบไม้ผลิ', local: [hi('गुड़ी पड़वा')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('The first day of the growing Moon in the month of Chaitra, in March or April.', 'ขึ้น 1 ค่ำ เดือนไจตระ ตรงกับมีนาคมหรือเมษายน'),
     whatFor: b('The new year of the lunar calendar in the south and west of India.', 'วันขึ้นปีใหม่ตามจันทรคติของคนทางใต้และตะวันตกของอินเดีย'),
     offerings: [b('Pachadi, a dish with six tastes: sweet, sour, salty, bitter, hot and tangy, for everything a year can bring.', 'ปัจจะดี อาหารที่มี 6 รส หวาน เปรี้ยว เค็ม ขม เผ็ด และฝาด แทนทุกเรื่องที่จะเจอในปีใหม่'), FLOWERS_LAMP],
@@ -59,7 +59,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'rama-navami',
     names: { en: 'Rama Navami, birthday of Rama', th: 'รามนวมี (วันประสูติพระราม)', local: [hi('राम नवमी')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('The ninth day of the growing Moon in the month of Chaitra, in March or April.', 'ขึ้น 9 ค่ำ เดือนไจตระ ตรงกับมีนาคมหรือเมษายน'),
     whatFor: b('The birthday of Rama, the prince who is the hero of the Ramayana, India’s great old story. Thais know it as the Ramakien. People think about being fair and keeping one’s word.', 'วันประสูติพระราม ตัวเอกของรามายณะ ที่คนไทยรู้จักจากรามเกียรติ์ วันนี้คนนิยมคิดทบทวนเรื่องความยุติธรรมและการรักษาคำพูด'),
     offerings: [FLOWERS_LAMP, b('Panaka, water sweetened with raw cane sugar, shared with everyone who comes.', 'ปานกะ น้ำหวานจากน้ำตาลอ้อย แจกให้ทุกคนที่มา')],
@@ -70,7 +70,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'hanuman-jayanti',
     names: { en: 'Hanuman Jayanti, birthday of Hanuman', th: 'หนุมานชยันตี (วันประสูติหนุมาน)', local: [hi('हनुमान जयंती')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('The full moon of the month of Chaitra, in March or April, in most of north India. Parts of the south keep it on another date.', 'วันเพ็ญเดือนไจตระ ตรงกับมีนาคมหรือเมษายน ในอินเดียตอนเหนือ บางรัฐทางใต้จัดวันอื่น'),
     whatFor: b('Hanuman, the monkey god of the Ramayana story, stands for strength, courage and loyal service. People ask him for the strength to get through something hard.', 'หนุมานเป็นตัวแทนของพละกำลัง ความกล้า และความซื่อสัตย์ คนนิยมขอกำลังใจให้ผ่านเรื่องยากๆ ไปได้'),
     offerings: [b('Red or orange powder (sindoor), flowers, fruit and sweets.', 'ผงสีแดงส้ม (สินทูร) ดอกไม้ ผลไม้ และขนมหวาน')],
@@ -80,7 +80,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'akshaya-tritiya',
     names: { en: 'Akshaya Tritiya, the day that never runs out', th: 'อักษยตฤติยา วันที่ความดีไม่มีหมด', local: [hi('अक्षय तृतीया')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('The third day of the growing Moon in the month of Vaishakha, in April or May.', 'ขึ้น 3 ค่ำ เดือนไวศาขะ ตรงกับเมษายนหรือพฤษภาคม'),
     whatFor: b('“Akshaya” means never getting less. People believe that good things begun or given on this day keep growing, so it is a favourite for first steps and for giving.', 'อักษยะแปลว่าไม่มีวันหมด เชื่อกันว่าสิ่งดีที่เริ่มหรือให้คนอื่นในวันนี้จะงอกงามต่อไปเรื่อยๆ คนจึงนิยมใช้เริ่มเรื่องใหม่และทำทาน'),
     offerings: [b('Rice, flowers and a lamp for Vishnu and Lakshmi.', 'ข้าวสาร ดอกไม้ และตะเกียง ถวายพระวิษณุและพระแม่ลักษมี')],
@@ -92,7 +92,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'guru-purnima',
     names: { en: 'Guru Purnima, teachers’ day', th: 'คุรุปูรณิมา วันบูชาครู', local: [hi('गुरु पूर्णिमा')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('The full moon of the month of Ashadha, in July.', 'วันเพ็ญเดือนอาษาฒะ ประมาณเดือนกรกฎาคม'),
     whatFor: b('Hindus, Buddhists and Jains thank the teachers who showed them the way, at school and in life.', 'คนฮินดู พุทธ และเชน ขอบคุณครูที่ชี้ทางให้ ทั้งครูที่โรงเรียนและครูในชีวิต'),
     offerings: [b('Flowers, fruit or a small gift for your teacher.', 'ดอกไม้ ผลไม้ หรือของขวัญเล็กๆ ให้ครู')],
@@ -102,7 +102,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'onam',
     names: { en: 'Onam, Kerala’s harvest festival', th: 'โอนัม เทศกาลเก็บเกี่ยวของรัฐเกรละ', local: [{ lang: b('Malayalam', 'มลยาฬัม'), text: 'ഓണം' }] },
-    culture: 'indian',
+    origins: ['indian'],
     when: b('In August or September, when the Moon is with the star Thiruvonam. That is the main day; the festival starts nine days earlier.', 'เดือนสิงหาคมหรือกันยายน ตอนที่ดวงจันทร์อยู่กับดาวติรุโวณัม วันนี้คือวันหลัก งานเริ่มก่อนหน้านั้น 9 วัน'),
     whatFor: b('Kerala welcomes back King Mahabali, a kind king of legend who comes to see his people once a year. People of every religion join in.', 'ชาวเกรละต้อนรับท้าวมหาพลี กษัตริย์ใจดีในตำนานที่กลับมาเยี่ยมราษฎรปีละครั้ง คนทุกศาสนาร่วมงานด้วยกัน'),
     offerings: [b('A carpet of fresh flowers (pookalam) in front of the house.', 'พรมดอกไม้สด (ปูกะลัม) หน้าบ้าน'), b('Onam sadya, a big meat-free meal of many dishes on a banana leaf.', 'โอนัมสัทยะ อาหารไม่มีเนื้อสัตว์หลายอย่างวางบนใบตอง')],
@@ -112,7 +112,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'karva-chauth',
     names: { en: 'Karva Chauth', th: 'การ์วาโจถ วันอดอาหารเพื่อคู่ชีวิต', local: [hi('करवा चौथ')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('The fourth day after the full moon of October or November.', 'วันที่ 4 หลังวันเพ็ญช่วงเดือนตุลาคมหรือพฤศจิกายน'),
     whatFor: b('In north India, married women go without food and water from sunrise until the Moon rises, for their husbands’ health and long life.', 'ทางอินเดียตอนเหนือ ผู้หญิงที่แต่งงานแล้วอดอาหารและน้ำตั้งแต่พระอาทิตย์ขึ้นจนพระจันทร์ขึ้น เพื่อขอให้สามีแข็งแรงและอายุยืน'),
     offerings: [b('A clay pot (karva) of water, a lamp, sweets and fruit.', 'หม้อดิน (การ์วา) ใส่น้ำ ตะเกียง ขนมหวาน และผลไม้')],
@@ -123,7 +123,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'dhanteras',
     names: { en: 'Dhanteras, the first day of Diwali', th: 'ธนเตรัส วันแรกของดิวาลี', local: [hi('धनतेरस')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('The 13th day of the shrinking Moon, about two days before Diwali.', 'แรม 13 ค่ำ ก่อนวันดิวาลีประมาณ 2 วัน'),
     whatFor: b('The day to open the home to Lakshmi, goddess of wealth. Families clean, light lamps and buy something made of metal for luck.', 'วันเปิดบ้านรับพระแม่ลักษมี เทวีแห่งโชคลาภ ครอบครัวทำความสะอาดบ้าน จุดตะเกียง และซื้อของที่เป็นโลหะเพื่อความเป็นมงคล'),
     offerings: [FLOWERS_LAMP],
@@ -133,7 +133,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'chhath',
     names: { en: 'Chhath, thanks to the Sun', th: 'ฉัฐบูชา วันขอบคุณพระอาทิตย์', local: [hi('छठ')] },
-    culture: 'indian',
+    origins: ['indian'],
     when: when('Four days, six days after Diwali, in October or November.', '4 วัน หลังดิวาลีประมาณ 6 วัน ตรงกับตุลาคมหรือพฤศจิกายน'),
     whatFor: b('In Bihar and Nepal, families stand in a river at sunset and again at dawn to thank the Sun, who gives life.', 'ในรัฐพิหารและเนปาล ครอบครัวลงไปยืนในแม่น้ำตอนพระอาทิตย์ตก และอีกครั้งตอนรุ่งเช้า เพื่อขอบคุณพระอาทิตย์ผู้ให้ชีวิต'),
     offerings: [b('Fruit, sugar cane, coconut and thekua (sweet wheat biscuits) in a bamboo basket.', 'ผลไม้ อ้อย มะพร้าว และเทกุอา (ขนมแป้งสาลีหวาน) ใส่ตะกร้าไม้ไผ่')],
@@ -148,7 +148,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'ekadashi',
     names: { en: 'Ekadashi, Vishnu’s fasting day', th: 'เอกาทศี วันถือศีลอดบูชาพระวิษณุ', local: [hi('एकादशी')] },
-    culture: 'indian',
+    origins: ['indian'],
     kind: 'monthly',
     when: when('Twice a lunar month: the 11th day of the growing Moon and the 11th day of the shrinking Moon. These are the days most families keep; followers of Vishnu sometimes keep the next day.', 'เดือนละ 2 ครั้ง คือขึ้น 11 ค่ำ และแรม 11 ค่ำ วันที่แสดงเป็นวันที่ครอบครัวส่วนใหญ่ถือกัน ผู้นับถือพระวิษณุบางกลุ่มถือวันถัดไป'),
     whatFor: b('A day for Vishnu, the Hindu god who protects the world, when people eat little and think clearly. Each of the 24 in a year has its own name and story, and two more come in a year with an extra month.', 'วันกินน้อยและทำใจให้นิ่ง ปีหนึ่งมี 24 ครั้ง แต่ละครั้งมีชื่อและตำนานของตัวเอง ปีที่มีเดือนเพิ่มจะมีอีก 2 ครั้ง'),
@@ -160,7 +160,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'pradosh',
     names: { en: 'Pradosh, Shiva’s evening', th: 'ประโทษ คืนบูชาพระศิวะ', local: [hi('प्रदोष')] },
-    culture: 'indian',
+    origins: ['indian'],
     kind: 'monthly',
     when: when('Twice a lunar month, on the evening of the 13th day of the growing and of the shrinking Moon. The time is from an hour and a half before sunset to an hour and a half after.', 'เดือนละ 2 ครั้ง ตอนเย็นวันขึ้น 13 ค่ำ และแรม 13 ค่ำ ตั้งแต่ก่อนพระอาทิตย์ตก 1 ชั่วโมงครึ่ง จนถึงหลังพระอาทิตย์ตก 1 ชั่วโมงครึ่ง'),
     whatFor: b('A quiet hour at dusk to put down the day’s troubles and ask Shiva, one of the great Hindu gods, for a clear start.', 'ช่วงเวลาเงียบๆ ตอนพระอาทิตย์ตก วางเรื่องหนักใจลง แล้วขอพระศิวะให้เริ่มใหม่ได้ดี'),
@@ -172,7 +172,7 @@ export const HINDU_DAYS: Festival[] = [
   {
     id: 'sankashti',
     names: { en: 'Sankashti, Ganesha’s fasting day', th: 'สังกัษฏีจตุรถี วันถือศีลอดบูชาพระพิฆเนศ', local: [hi('संकष्टी चतुर्थी')] },
-    culture: 'indian',
+    origins: ['indian'],
     kind: 'monthly',
     when: when('Once a lunar month, the fourth day after the full moon. One that falls on a Tuesday counts most.', 'เดือนละครั้ง วันที่ 4 หลังวันเพ็ญ ถ้าตรงกับวันอังคารถือว่าสำคัญเป็นพิเศษ'),
     whatFor: b('Ganesha is the elephant-headed god who clears what is in the way. People fast through the day and ask him to help with one problem.', 'พระพิฆเนศช่วยขจัดอุปสรรค คนถือศีลอดทั้งวันแล้วขอให้ท่านช่วยเรื่องที่ติดขัด'),

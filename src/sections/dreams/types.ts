@@ -1,5 +1,6 @@
 // The shape of the Dream meanings section's data (data.ts). Types only.
 import type { Both, Entry, Source } from '../content.types.ts'
+import type { OriginId } from '../../systems/regions.ts'
 
 /** The groups a dream sits in, in the order of the filter. */
 export const DREAM_THEMES = ['animals', 'people', 'danger', 'body', 'travel', 'spirit', 'home', 'nature', 'money'] as const
@@ -52,10 +53,6 @@ export interface DreamTiming {
   source: Source
 }
 
-/** The books and customs a dream can be read by, beside the first three. */
-export type OtherTradition = 'korean' | 'japanese' | 'indian'
-export type DreamTradition = 'thai' | 'chinese' | 'western' | OtherTradition
-
 /** What one tradition says about one thing that happened in the dream. */
 export interface ChoiceReading {
   says: Both
@@ -69,7 +66,7 @@ export interface DreamChoice {
   id: string
   label: Both
   /** Only the traditions whose source says something about this. */
-  says: Partial<Record<DreamTradition, ChoiceReading>>
+  says: Partial<Record<OriginId, ChoiceReading>>
 }
 
 /** The choices of one dream, with the pages they add to the dream's own sources. */
@@ -80,7 +77,7 @@ export interface DreamChoices {
 
 /** What another country's book or custom says of a dream, with its sources. */
 export interface CountryReading {
-  tradition: OtherTradition
+  tradition: OriginId
   says: Both
   sources: Source[]
 }
@@ -88,7 +85,7 @@ export interface CountryReading {
 /** One thing people do after a bad dream. */
 export interface BadDreamCustom {
   id: string
-  tradition: DreamTradition
+  tradition: OriginId
   names: Both
   /** What to do, a step a line. */
   how: Both[]

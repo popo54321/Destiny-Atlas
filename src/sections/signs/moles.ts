@@ -5,6 +5,10 @@
 // opened page prints it. Lines about death, poverty, killing relatives, sex and a woman's virtue
 // are left out, and so is every "have it removed": a mole is a matter for a doctor.
 import type { Both, Source } from '../content.types.ts'
+import type { OriginId } from '../../systems/regions.ts'
+
+/** The two books a place on the body can have a reading from: fields of MolePlace, named by their people. */
+export const MOLE_BOOKS = ['thai', 'chinese'] as const satisfies readonly OriginId[]
 
 export type MoleTone = 'good' | 'care' | 'mixed'
 export interface MoleReading {

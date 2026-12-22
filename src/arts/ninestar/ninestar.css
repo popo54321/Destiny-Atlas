@@ -48,3 +48,23 @@
 .ns-key.rest b { background: #e4e8ef; }
 .ns-key.care b { background: #f6ecd6; }
 .ns-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ns-trip .ns-trip-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.6rem 1rem; align-items: end; margin: 0.6rem 0; }
+.ns-trip-controls label { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+.ns-trip-controls select { width: 100%; min-width: 0; }
+.ns-trip h3 { margin: 0.8rem 0 0.3rem; }
+.ns-trip-windows, .ns-trip-sides { list-style: none; padding: 0; margin: 0.3rem 0; }
+.ns-trip-windows li { margin: 0.4rem 0; padding-left: 0.6rem; border-left: 3px solid var(--gold); }
+.ns-trip-sides > li { padding: 0.5rem 0; border-top: 1px solid var(--border); }
+.ns-trip-side { display: inline-block; }
+.ns-trip-side::first-letter { text-transform: uppercase; }
+.ns-trip-note { padding: 0.5rem 0.7rem; border-radius: 8px; background: #fbf3d9; }
+.ns-hit { max-width: 13rem; margin: 0.3rem 0 0; padding: 0.3rem 0.5rem; border-radius: 6px; background: #fbf3d9; }
+/* On a phone the easy board fills the card, and a square's direction has a line of its own: the long
+   Thai names used to run into the numbers. */
+@media (max-width: 520px) {
+  .ns-boards .ns-board, .ns-boards > * { width: 100%; }
+  .ns-grid.plain { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(5.6rem, auto)); }
+  .ns-grid.plain .ns-dir { position: static; font-size: 0.68rem; line-height: 1.25; text-align: center; }
+  .ns-grid.plain .ns-ja, .ns-grid.plain .ns-word { font-size: 0.7rem; }
+  .ns-dirs, .ns-hit { max-width: none; }
+}

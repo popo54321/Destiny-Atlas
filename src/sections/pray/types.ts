@@ -1,5 +1,6 @@
 // The shape of the Places to pray section's data (data.ts). Types only.
 import type { Both, Entry } from '../content.types.ts'
+import type { OriginId } from '../../systems/regions.ts'
 
 /** The countries, Thailand first, then South-East Asia, then East Asia, then South Asia. */
 export const COUNTRIES = ['thailand', 'myanmar', 'laos', 'cambodia', 'vietnam', 'malaysia', 'singapore', 'indonesia', 'philippines', 'china', 'hong-kong', 'macau', 'taiwan', 'japan', 'korea', 'india', 'nepal', 'sri-lanka', 'bhutan'] as const
@@ -22,6 +23,11 @@ export type PlaceKind = 'buddhist-temple' | 'hindu-shrine' | 'chinese-shrine' | 
 export interface Place extends Entry {
   kind: PlaceKind
   country: Country
+  /**
+   * Whose place it is, its own people first. A place of the first six cultures leaves it out: traditions.ts
+   * works it out from the kind and the country. A place of any other people must say.
+   */
+  origins?: OriginId[]
   /** The province, state or city, in both languages. */
   region: Both
   /**

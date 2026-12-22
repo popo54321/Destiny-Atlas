@@ -61,6 +61,7 @@ export interface BirthWords {
     bornBefore: (date: string, animal: string) => string
     spring: (animal: string) => string
     showAs: (animal: string) => string
+    thaiChart: (animal: string) => string
     certificate: (animal: string) => string
     redThread: string
   }
@@ -133,7 +134,11 @@ export interface BirthWords {
     see: (day: string) => string
     chediTitle: (animalYear: string) => string
     openPlace: string
-    songkran: (date: string, thai: string, chinese: string, place: string) => string
+    /** Near the turn of the year: how the app counts, then each other way that gives another animal. */
+    byAstrologers: (date: string, animal: string) => string
+    byNewYear: (animal: string, place: string) => string
+    byCertificate: (animal: string) => string
+    byNorth: (animal: string, place: string) => string
     allChedis: string
     toItipiso: string
     toChants: string

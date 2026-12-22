@@ -244,18 +244,20 @@ describe('the day in the Indian calendar', () => {
       let clash = 0
       for (let m = 1; m <= 12; m++) {
         for (const d of panchangMonth(2027, m, place)) {
-          const [a, b] = d.rahuKalam
-          if (d.abhijit[1] > a && d.abhijit[0] < b) clash++
+          const cut = [d.rahuKalam, d.yamaganda, d.gulika].filter(([a, b]) => d.abhijit[1] > a && d.abhijit[0] < b)
+          if (cut.length) clash++
           const best = bestMidday(d)
           expect(best === null, d.iso).toBe(d.weekday === 3)
           if (best) {
-            expect(best[1] <= a || best[0] >= b, d.iso).toBe(true)
+            // J93: Good days also keeps clear of Yamaganda (Sunday, Monday) and Gulika (Tuesday), so this does too.
+            for (const [a, b] of [d.rahuKalam, d.yamaganda, d.gulika]) expect(best[1] <= a || best[0] >= b, d.iso).toBe(true)
             expect(best[1] - best[0], d.iso).toBeGreaterThan(20 * 60000)
-            if (d.weekday !== 5) expect(best).toEqual(d.abhijit)
+            expect(cut.length, d.iso).toBe([0, 1, 2, 5].includes(d.weekday) ? 1 : 0)
+            if (!cut.length) expect(best).toEqual(d.abhijit)
           }
         }
       }
-      expect(clash).toBe(105) // every Wednesday and Friday of 2027
+      expect(clash).toBe(261) // every day of 2027 but Thursday and Saturday
     }
   })
 

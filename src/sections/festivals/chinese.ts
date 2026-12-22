@@ -13,7 +13,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
   {
     id: 'chinese-new-year',
     names: { en: 'Chinese New Year', th: 'ตรุษจีน', local: [zh('春節')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The first day of the first Chinese lunar month, between 21 January and 20 February. In Thailand the dates shown are the shopping day, the offering day (New Year’s Eve) and the visiting day (New Year’s Day).', 'ขึ้น 1 ค่ำ เดือน 1 ตามปฏิทินจีน อยู่ระหว่าง 21 มกราคมถึง 20 กุมภาพันธ์ วันที่แสดงคือวันจ่าย วันไหว้ (วันสิ้นปี) และวันเที่ยว (วันขึ้นปีใหม่)'),
     whatFor: b(
       'The start of the Chinese year. Families thank the household gods and their ancestors for the year that ended, ask for luck in the new one, and get together for a big meal. On New Year’s Day people visit relatives and give red envelopes of money.',
@@ -46,7 +46,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
   {
     id: 'lantern-festival',
     names: { en: 'Lantern Festival', th: 'เทศกาลหยวนเซียว (ง่วนเซียว)', local: [zh('元宵節')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The 15th day of the first Chinese lunar month, the first full moon of the year.', 'ขึ้น 15 ค่ำ เดือน 1 ตามปฏิทินจีน วันเพ็ญแรกของปี'),
     whatFor: b(
       'The last day of the New Year festival. People hang lanterns, solve riddles written on them, and eat sweet rice balls whose round shape stands for a family together. Temples hold prayers for a good year.',
@@ -59,7 +59,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
   {
     id: 'qingming',
     names: { en: 'Qingming, tomb-sweeping day', th: 'เช็งเม้ง', local: [zh('清明節')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The day called Qingming in the Chinese calendar, 4 or 5 April. Families in Thailand go on a day near it, often in the ten days before.', 'วันเริ่มช่วงชิงหมิง (清明) หนึ่งใน 24 ช่วงฤดูของปฏิทินจีน คือ 4 หรือ 5 เมษายน ครอบครัวในไทยมักไปวันใกล้ๆ กัน ส่วนใหญ่ในช่วง 10 วันก่อน'),
     whatFor: b(
       'The day to visit the graves of parents and ancestors. Families clean the grave, repaint the writing, make offerings and eat together there, as a way of looking after the dead.',
@@ -77,7 +77,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
   {
     id: 'dragon-boat',
     names: { en: 'Dragon Boat Festival', th: 'เทศกาลไหว้บ๊ะจ่าง', local: [zh('端午節')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The fifth day of the fifth Chinese lunar month, in May or June.', 'ขึ้น 5 ค่ำ เดือน 5 ตามปฏิทินจีน ตรงกับพฤษภาคมหรือมิถุนายน'),
     whatFor: b(
       'It remembers Qu Yuan, a poet and official who drowned himself in a river; people threw rice into the water so the fish would leave his body alone. Families eat sticky rice dumplings wrapped in bamboo leaves, and dragon boats race in China.',
@@ -90,7 +90,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
   {
     id: 'ghost-festival',
     names: { en: 'Hungry Ghost Festival (Sart Chin)', th: 'สารทจีน', local: [zh('中元節')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The 15th day of the seventh Chinese lunar month, in August or September.', 'ขึ้น 15 ค่ำ เดือน 7 ตามปฏิทินจีน ตรงกับสิงหาคมหรือกันยายน'),
     whatFor: b(
       'The seventh month is the month the gates of the underworld open and spirits come out. On the 15th, families make offerings to their own ancestors and give food to the wandering spirits who have no family to feed them.',
@@ -108,7 +108,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
   {
     id: 'mid-autumn',
     names: { en: 'Mid-Autumn Festival (Moon Festival)', th: 'ไหว้พระจันทร์', local: [zh('中秋節')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The 15th day of the eighth Chinese lunar month, the brightest full moon of the year, in September or October.', 'ขึ้น 15 ค่ำ เดือน 8 ตามปฏิทินจีน วันเพ็ญที่สว่างที่สุดของปี ตรงกับกันยายนหรือตุลาคม'),
     whatFor: b(
       'A night to thank the Moon goddess (嫦娥) and to be with family. The women of the house usually lead the prayers, and people ask for beauty, love and a happy family.',
@@ -125,7 +125,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
   {
     id: 'vegetarian-festival',
     names: { en: 'Vegetarian Festival (Nine Emperor Gods)', th: 'เทศกาลกินเจ', local: [zh('九皇爺誕')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The first nine days of the ninth Chinese lunar month, in September or October. Most shrines begin on the evening before the first day.', '9 วันแรกของเดือน 9 ตามปฏิทินจีน ตรงกับกันยายนหรือตุลาคม ศาลเจ้าส่วนใหญ่เริ่มตั้งแต่เย็นวันก่อน'),
     whatFor: b(
       'Nine days of eating no meat and keeping body and mind clean, in honour of the Nine Emperor Gods. People believe it brings merit, health and good luck. Phuket and Trang hold the best-known processions.',
@@ -143,7 +143,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
   {
     id: 'dongzhi',
     names: { en: 'Winter Solstice Festival', th: 'เทศกาลตังโจ่ย (ไหว้ขนมบัวลอย)', local: [zh('冬至')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The day of the winter solstice, 21 or 22 December.', 'วันเหมายัน 21 หรือ 22 ธันวาคม'),
     whatFor: b(
       'The longest night of the year, after which the days grow longer again. Families offer sweet rice balls to the household gods and ancestors and eat them together; people say eating them makes you a year older.',
@@ -156,7 +156,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
   {
     id: 'kitchen-god',
     names: { en: 'Seeing off the Kitchen God', th: 'ส่งเจ้าขึ้นสวรรค์ (ไหว้เจ้าเตาไฟ)', local: [zh('送灶')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The 24th day of the 12th Chinese lunar month in the south of China and in Thailand (the 23rd in the north), about a week before New Year.', 'วันที่ 24 เดือน 12 ตามปฏิทินจีน (ทางเหนือของจีนใช้วันที่ 23) ราวหนึ่งสัปดาห์ก่อนตรุษจีน'),
     whatFor: b(
       'The Kitchen God goes up to heaven to report on the family’s year to the Jade Emperor. Families give him sweets so that he says sweet things, then clean the house while he is away.',

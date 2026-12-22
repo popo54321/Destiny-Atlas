@@ -1,6 +1,7 @@
 // The English words of the Signs and everyday beliefs page. The Thai is in words.th.ts.
 import type { SignsWords } from './words.types.ts'
 import { TH } from './words.th.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 const EN: SignsWords = {
   title: 'Signs and everyday beliefs',
@@ -22,7 +23,7 @@ const EN: SignsWords = {
   },
   count: (n) => (n === 1 ? '1 sign' : `${n} signs`),
   tradition: 'Tradition',
-  traditions: { thai: 'Thai', chinese: 'Chinese', japanese: 'Japanese', korean: 'Korean', indian: 'Indian', western: 'Western' },
+  traditions: ORIGIN_NAMES.en,
   tone: { good: 'Good sign', bad: 'Warning', mixed: 'Good or bad', neutral: 'Neither good nor bad' },
   taboo: 'Bad luck if you do it',
   whatTheySay: 'What each tradition says',

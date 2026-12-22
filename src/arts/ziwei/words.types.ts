@@ -113,8 +113,17 @@ export interface ZiweiWords {
     plainTitle: string
     strong: (a0: string, a1: string | undefined, line: string) => string
     noStrong: string
-    hard: (area: string, care: string) => string
-    noHard: string
+    /** The birth-year snag (化忌); `helped` when its area also has a strong main star and helping stars. */
+    hard: (area: string, care: string, helped: boolean) => string
+    /** In place of the area's name when the snag is in the Life palace. */
+    self: string
+    /** Another area under strain, with a reason from the stars that are there. */
+    second: (area: string, why: string) => string
+    /** What each harsh star does in an area, or a weak main star when none is harsh. */
+    strain: Record<string, string>
+    weakMain: string
+    /** For the health area, where the lines above would sound like an illness. */
+    strainHealth: string
     loveWork: (love: string, work: string) => string
   }
   sihua: {
@@ -126,6 +135,8 @@ export interface ZiweiWords {
     plain1: (area: string, good: string) => string
     plain2: (a1: string, a2: string) => string
     plain3: (area: string, care: string) => string
+    /** plain3 when luck and lesson share one area. */
+    plainBoth: (care: string) => string
   }
   patterns: {
     title: string
@@ -177,6 +188,8 @@ export interface ZiweiWords {
     note: string
     plain1: (gifts: string) => string
     plain2: (lu: string, ji: string) => string
+    /** plain2 when luck and lesson share one area. */
+    plainBoth: (area: string) => string
     plain3: (tip?: string) => string
   }
   headline: (o: { branch: string; stars: string; borrowed: boolean; bureau: string; body: PalaceName }) => string

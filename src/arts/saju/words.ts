@@ -62,6 +62,7 @@ const GOD_EN: Record<TenGod, string> = {
   比肩: 'companion', 劫财: 'rival', 食神: 'eating god (talent)', 伤官: 'hurting officer (expression)', 偏财: 'indirect wealth',
   正财: 'direct wealth', 七杀: 'seven killings (pressure)', 正官: 'direct officer', 偏印: 'indirect resource', 正印: 'direct resource',
 }
+const an = (x: string) => `${/^[aeiou]/i.test(x) ? 'an' : 'a'} ${x}`
 const plural = (n: number, one: string, more: string) => (n > 1 ? more : one)
 
 /** What each of the five is to you, for one year's stem or branch. */
@@ -122,9 +123,10 @@ export const EN: SajuWords = {
     p1: (pillars) =>
       `Saju (사주, "four pillars") is the Korean name for the Four Pillars of Destiny. Your pillars are ${pillars}. Korean readers call the day stem the 일간 (日干, "day master"): it stands for you, and every other character is read against it as one of the 십성 (十星, ten gods).`,
     p2: (o) => `Your 일간 is ${o.char}, ${o.ko}: ${o.yang ? 'yang' : 'yin'} ${elKo(o.el)}, the image of ${o.image}. ${o.nature}`,
-    p3: (o) => `You were born in a ${animal[o.branch]} year (${o.tti}띠, ${o.branch}) by the saju calendar, which starts each year at 입춘 (立春, Start of Spring, about 4 February), not at 설날.`,
+    p3: (o) => `You were born in ${an(animal[o.branch])} year (${o.tti}띠, ${o.branch}) by the saju calendar, which starts each year at 입춘 (立春, Start of Spring, about 4 February), not at 설날.`,
     plain1: (image, nature) => `At heart you're like ${image}: ${lowerFirst(nature)}`,
-    plain2: (b) => `By birth year you are a ${animal[b].toLowerCase()} in the zodiac. This tradition starts each year in early February, not on 1 January.`,
+    plain2: (b) => `By birth year you are ${an(animal[b].toLowerCase())} in the zodiac. This tradition starts each year in early February, not on 1 January.`,
+    everyday: (b) => `Korean apps that count from lunar New Year may call you ${an(animal[b].toLowerCase())}.`,
     noTime: 'Your birth time is not known, so the parts that speak of children and later life are left out.',
   },
   character: {
@@ -219,14 +221,14 @@ export const EN: SajuWords = {
     plainTitle: 'Love and partnership',
     p1: (o) => `The day branch ${o.char} is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your ${godKo(o.god)}, which suggests ${SPOUSE_PALACE[o.god]}.`,
     p2: (o) =>
-      `Your spouse star (배우자성) as a ${o.male ? 'man is 재성, above all 정재 (正財)' : 'woman is 관성, above all 정관 (正官)'}. It appears in ${o.at.length ? list(o.at) : 'no pillar, so partners come through luck pillars and years that bring it'}.${o.close ? ' Close to the day pillar, so partnership is central to your life.' : ''}`,
+      `Your spouse star (배우자성) as a ${o.male ? 'man is 재성, above all 정재 (正財)' : 'woman is 관성, above all 정관 (正官)'}. It appears in ${o.at.length ? list(o.at) : 'no pillar, so partners come through luck pillars and years that bring it'}.${o.central ? ' It is strong in your chart, so partnership is central to your life.' : ''}`,
     dayRel: (rels, tension) =>
       `Your spouse palace is touched by ${list(rels)}. ${tension ? 'Expect some friction or change at home; space, patience and clear roles help the bond last.' : 'This supports harmony at home.'}`,
     noDayRel: 'Nothing clashes or combines with your spouse palace, so home life is fairly settled.',
     peach: 'Peach blossom stars (도화, 홍염) in the chart add charm and attention from others.',
     noPeach: 'No peach blossom star: love grows from trust and shared life rather than instant attraction.',
     plain1: (o) =>
-      `In love you tend to find ${PARTNER_PLAIN[o.god]}.${o.close ? ' Partnership is a central theme in your life.' : o.none ? ' Love often arrives with good timing in particular years rather than being there all along.' : ''}`,
+      `In love you tend to find ${PARTNER_PLAIN[o.god]}.${o.central ? ' Partnership is a central theme in your life.' : o.none ? ' Love often arrives with good timing in particular years rather than being there all along.' : ''}`,
     plainFriction: 'Home life can bring some friction or change. Give each other space and agree clear roles, and the bond lasts.',
     plainHarmony: 'Your home life has a natural harmony.',
     plainSettled: 'Home life tends to be fairly settled.',
@@ -278,6 +280,7 @@ export const EN: SajuWords = {
       return `Overall it ${VERDICT_LOOKS[v]}, ${YEAR_TIP[v]}${good}${bad}`
     },
     plainSamjae: `It is also one of your three careful years in Korean folk belief. Take extra care with risky deals, contracts and travel, but there is no need to fear it.`,
+    ending: (y, last) => `In the Korean count ${y} ends on ${last.day} ${MONTH_NAMES[last.month - 1]} ${last.year}, so for new plans go by ${y + 1}.`,
   },
   years: {
     title: 'The next few years',

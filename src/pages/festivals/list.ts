@@ -2,9 +2,10 @@
 // coming up, and the date labels. No React, so the tests can call it directly.
 import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
 import { festivalDates, type FestivalDate } from '../../sections/festivals/dates.ts'
-import type { Culture, Festival, Kind } from '../../sections/festivals/types.ts'
+import type { Festival, Kind } from '../../sections/festivals/types.ts'
 import { daysBetween, kindOf, lastDay, mainDay } from '../../sections/festivals/upcoming.ts'
 import { addDays, isoOf, type YMD } from '../../core/time/date.ts'
+import { shownWith, type OriginId } from '../../systems/regions.ts'
 
 export { daysBetween, lastDay }
 
@@ -20,7 +21,7 @@ export interface Dated {
 export const isOver = (d: FestivalDate, today: YMD) => daysBetween(today, lastDay(d)) < 0
 
 export interface Pick {
-  culture?: CultureFilter<Culture>
+  culture?: CultureFilter<OriginId>
   kind?: Kind | null
 }
 
@@ -50,7 +51,7 @@ export function yearAhead(list: readonly Festival[], today: YMD, by: Pick = {}):
 
 function inOrder(list: readonly Festival[], { culture, kind }: Pick, dates: (f: Festival) => FestivalDate[], today?: YMD): Dated[] {
   return list
-    .filter((f) => inFilter(culture ?? null, f.culture) && (!kind || kindOf(f) === kind))
+    .filter((f) => inFilter(culture ?? null, shownWith(f)) && (!kind || kindOf(f) === kind))
     .map((f) => ({ f, all: dates(f) }))
     .filter((x) => x.all.length > 0)
     .map(({ f, all }) => ({ f, all, date: (today && all.find((d) => !isOver(d, today))) ?? all[0] }))
@@ -68,8 +69,8 @@ export interface NextFestival {
  * Every festival on today, or else the next one with any others on the same day, looking into next year if
  * this year's are all over. The monthly holy days are left out, as one of them is nearly always next.
  */
-export function nextFestivals(list: readonly Festival[], today: YMD, culture: CultureFilter<Culture>): NextFestival[] {
-  const yearly = list.filter((f) => kindOf(f) !== 'monthly' && inFilter(culture, f.culture))
+export function nextFestivals(list: readonly Festival[], today: YMD, culture: CultureFilter<OriginId>): NextFestival[] {
+  const yearly = list.filter((f) => kindOf(f) !== 'monthly' && inFilter(culture, shownWith(f)))
   const ahead = [today.year - 1, today.year, today.year + 1]
     .flatMap((y) => yearly.flatMap((f) => festivalDates(f.id, y).map((date) => ({ f, date }))))
     .filter((x) => !isOver(x.date, today))

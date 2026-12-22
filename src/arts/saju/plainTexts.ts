@@ -132,7 +132,7 @@ export const SPECIAL_PLAIN: Record<string, string> = {
   천을귀인: 'You have a helper sign: people tend to turn up when you need them, so do ask for help.',
   문창귀인: 'You learn quickly and have a gift for writing and exams.',
   양인살: 'You have real drive and courage, with a fierce temper at times, so take extra care on the road.',
-  백호살: 'You carry strong, intense energy that suits demanding, precise work, so take sensible care with safety.',
+  백호살: 'You have drive and focus that suit demanding, exact work, as long as you don’t rush.',
   괴강살: 'You have a commanding will and a sharp mind, so leave room for give and take with a partner.',
   귀문관살: 'You have sharp intuition and nervous energy, so a steady routine and good sleep keep you balanced.',
   원진살: 'Small irritations can build up with someone close, so patience and a little space help.',

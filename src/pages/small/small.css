@@ -18,3 +18,9 @@
 .old-verse { margin: 0; padding: 0.5rem 0.8rem; border-left: 4px solid var(--border); }
 .old-verse p { margin: 0; font-size: 1.15rem; }
 .verse-says { font-family: var(--display); font-size: 1.25rem; color: var(--heading); }
+/* The frame round each small art, and the Short readings page (J98). */
+.small-from { margin: 0 0 0.6rem; }
+.small-all { margin: 0.2rem 0 0.8rem; }
+.small-all a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.short-part { margin-top: 1.2rem; }
+.short-part > h3 { margin: 0 0 0.6rem; }
