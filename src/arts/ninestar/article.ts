@@ -79,6 +79,8 @@ export const ninestar: Article = {
         { lead: 'Your own star’s square', term: '本命殺', text: 'The square where your own main star sits. Trouble through yourself, often health.' },
         { lead: 'Opposite your own star', term: '本命的殺', text: 'The square opposite your main star. Plans that go off target.' },
         { lead: 'The broken direction', term: '歳破 · 月破', text: 'The square opposite the year’s or month’s animal sign, said to be broken.' },
+        { lead: 'Your month star’s line', term: '月命殺 · 月命的殺', text: 'The square where your month star sits, and the one opposite it. A lighter mark, which some teachers leave out.' },
+        { lead: 'A star opposite its home', term: '定位対冲', text: 'Every star but Five Yellow has a home direction. When it lands straight across from it, that direction is thought weak for everyone. This too is a lighter mark.' },
       ],
     },
     {
@@ -112,9 +114,9 @@ export const ninestar: Article = {
     {
       heading: 'In Holy Moo',
       paras: [
-        'Holy Moo works out your main, month and day stars and your tilt palace from the exact moment of birth, with the year turning at the start of spring and the months at the solar terms. It leaves the tilt palace out when both main and month star are Five Yellow. It draws the year and month grids and marks each direction as best, good, neutral or bad, naming the reason for each bad one: the worst direction, danger from outside, your own star or its opposite, or the broken direction (五黄殺, 暗剣殺, 本命殺, 本命的殺, 歳破, 月破). There is a year and month outlook, a profile reading and a plain-English version.',
-        'The Nine Star Ki calendar shows each day’s star with the six-day cycle (六曜) and the special days of Japanese almanacs: the best day of the year (天赦日), days when a little grows a lot (一粒万倍日), days when nothing comes off (不成就日), tiger and snake days for money (寅の日, 巳の日) and days that bring bad luck to building (三隣亡), along with your good and bad directions for the day. Day stars switch at the first day of the sixty-day cycle (甲子) nearest each solstice; in the rare years when that leaves an odd gap the app applies no special rule.',
-        'Nine Star Ki also feeds other tabs. Good days weighs the six-day cycle, the special days and the day star against your main star, and for a move checks the year, month and day directions together. Year ahead shows which square your star sits in each month. Compatibility compares two people’s main stars by the five elements, with the month stars at lower weight. Read together sets your main star’s element beside the Bazi day master and this year’s directions beside your feng shui Gua directions. The feng shui Flying Stars tab uses the same year, month and day stars.',
+        'Holy Moo works out your main, month and day stars and your tilt palace from the exact moment of birth, with the year turning at the start of spring and the months at the solar terms. It leaves the tilt palace out when both main and month star are Five Yellow. It draws the year and month grids and marks each direction as best, good, neutral, not so good or bad, naming the reason for each bad one: the worst direction, danger from outside, your own star or its opposite, or the broken direction (五黄殺, 暗剣殺, 本命殺, 本命的殺, 歳破, 月破). “Not so good” is for the lighter marks that teachers differ on (月命殺, 月命的殺, 定位対冲); such a direction is never shown as good. There is a year and month outlook, a profile reading and a plain-English version.',
+        'The Nine Star Ki calendar shows each day’s star with the six-day cycle (六曜) and the special days of Japanese almanacs: the best day of the year (天赦日), days when a little grows a lot (一粒万倍日), days when nothing comes off (不成就日), tiger and snake days for money (寅の日, 巳の日) and days that bring bad luck to building (三隣亡), along with your good and bad directions for the day. Day stars switch at the first day of the sixty-day cycle (甲子) nearest each solstice; every 11 or 12 years that leaves a gap of 240 days, and the app then does what Japanese almanacs do and turns the count 30 days early (九星の閏). Teachers differ on a few of these spells, such as the winter of 2019 to 2020.',
+        'Nine Star Ki also feeds other tabs. Good days weighs the six-day cycle, the special days and the day star against your main star, and for a move checks the year, month and day directions together. Year ahead shows which square your star sits in each month. Compatibility compares two people’s main stars by the five elements, with the month stars at lower weight. Read together sets your main star’s element beside the Bazi day master and this year’s directions beside your feng shui Gua directions. The feng shui Flying Stars tab uses the same year and month stars, and the same day star outside those rare spells, which it counts without the Japanese change.',
       ],
     },
   ],
@@ -134,6 +136,8 @@ export const ninestar: Article = {
     { term: '暗剣殺 (ankensatsu)', plain: 'Danger from outside', meaning: 'The Dark Sword: the direction opposite Five Yellow.' },
     { term: '本命殺 and 本命的殺', plain: 'Your own bad directions', meaning: 'The direction where your own star sits, and the one opposite it. Both are thought bad for you.' },
     { term: '歳破 and 月破', plain: 'The broken direction', meaning: 'The direction opposite the year’s or month’s animal sign, said to be broken.' },
+    { term: '月命殺 and 月命的殺', plain: 'Your month star’s line', meaning: 'The direction where your month star sits, and the one opposite it. Some teachers count them as bad.' },
+    { term: '定位対冲 (jōi-taichū)', plain: 'A star opposite its home', meaning: 'A direction whose star sits straight across from its home direction. Some teachers count it as bad.' },
     { term: '方違え (katatagae)', plain: 'Going round a closed direction', meaning: 'The old Heian court habit of stopping the night somewhere else first, so as not to travel straight towards a closed direction.' },
     { term: '六曜 (rokuyō)', plain: 'The six-day luck cycle', meaning: 'A six-day cycle of lucky and unlucky days printed in Japanese calendars beside the stars.' },
   ],

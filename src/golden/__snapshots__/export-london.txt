@@ -23,7 +23,7 @@ This document was made by London 1987's divination app (Holy Moo), which works o
 - Bazi 八字 with the Chinese almanac 通勝: Ziping (子平) school; the year starts at 立春 (Start of Spring) and each month at its exact 節 solar term; the day changes at 23:00 (the 子 hour starts the next day); birth pillars from true solar time; almanac (宜/忌, officers, gods, mansions) as lunar-typescript gives it.
 - Zi Wei Dou Shu 紫微斗數: This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead). Ages are nominal (虛歲); 流月 by the 斗君 rule; 流日 counted from the month palace.
 - Feng shui Flying Stars 玄空飛星: Shen school (沈氏玄空) for the stars, with replacement charts (替卦) past 4.5° from a mountain's middle; Eight Mansions (八宅) for the Gua number (Gua 5 counts as 2 for men, 8 for women); years from 立春, months from the 節 solar terms; the daily star (日家紫白) switches at the 甲子 day nearest each solstice.
-- Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice (no special rule for the rare 240-day gap); 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
+- Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice, with the leap (閏) of Japanese almanacs: when two switches are 240 days apart, the count turns 30 days early, on a 甲午 day; 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
 - Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
@@ -586,14 +586,14 @@ Month star 月命星: 九紫火星 (Nine Purple Fire)
 Day star 日命星: 五黄土星 (Five Yellow Earth)
 Tilt palace 傾斜宮: 離宮 (south)
 Birth month board: C 9, NW 1, W 2, NE 3, S 4, N 5, SW 6, E 7, SE 8
-Year from 4 Feb 2026: centre 一白水星, my star in north-east; best west and south-east; good none; avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺)
-Year from 4 Feb 2027: centre 九紫火星, my star in south; best none; good north-west; avoid north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺)
-Month 子 (from 7 Dec): centre 七赤金星, my star in south-west; best north; avoid west (暗剣殺), north-east (本命的殺), south (月破), south-west (本命殺) and east (五黄殺)
-Month 丑 (from 6 Jan): centre 六白金星, my star in east; best north-east; avoid north-west (暗剣殺), west (本命的殺), south-west (月破), east (本命殺) and south-east (五黄殺)
-Month 寅 (from 4 Feb): centre 五黄土星, my star in south-east; best south and east; avoid north-west (本命的殺), south-west (月破) and south-east (本命殺)
-Month 卯 (from 6 Mar): centre 四緑木星, my star in centre; best north; avoid north-west (五黄殺), west (月破) and south-east (暗剣殺)
-Month 辰 (from 5 Apr): centre 三碧木星, my star in north-west; best south-west; avoid north-west (本命殺, 月破), west (五黄殺), east (暗剣殺) and south-east (本命的殺)
-Month 巳 (from 5 May): centre 二黒土星, my star in west; best none; avoid north-west (月破), west (本命殺), north-east (五黄殺), south-west (暗剣殺) and east (本命的殺)
+Year from 4 Feb 2026: centre 一白水星, my star in north-east; best none; good none; avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺); not so good, teachers differ: north-west (月命的殺), west (定位対冲) and south-east (月命殺)
+Year from 4 Feb 2027: centre 九紫火星, my star in south; best none; good north-west; avoid north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺); not so good, teachers differ: east (定位対冲)
+Month 子 (from 7 Dec): centre 七赤金星, my star in south-west; best north; avoid west (暗剣殺, 月命殺), north-east (本命的殺), south (月破), south-west (本命殺) and east (五黄殺, 月命的殺); not so good, teachers differ: south-east (定位対冲)
+Month 丑 (from 6 Jan): centre 六白金星, my star in east; best none; avoid north-west (暗剣殺), west (本命的殺), south-west (月破, 月命的殺), east (本命殺) and south-east (五黄殺); not so good, teachers differ: north-east (月命殺) and south (定位対冲)
+Month 寅 (from 4 Feb): centre 五黄土星, my star in south-east; best east; avoid north-west (本命的殺), south-west (月破) and south-east (本命殺); not so good, teachers differ: south (月命殺) and north (月命的殺)
+Month 卯 (from 6 Mar): centre 四緑木星, my star in centre; best none; avoid north-west (五黄殺), west (月破) and south-east (暗剣殺); not so good, teachers differ: south (月命的殺) and north (月命殺, 定位対冲)
+Month 辰 (from 5 Apr): centre 三碧木星, my star in north-west; best none; avoid north-west (本命殺, 月破, 定位対冲), west (五黄殺), east (暗剣殺) and south-east (本命的殺); not so good, teachers differ: north-east (月命的殺) and south-west (月命殺)
+Month 巳 (from 5 May): centre 二黒土星, my star in west; best none; avoid north-west (月破), west (本命殺, 月命的殺), north-east (五黄殺), south-west (暗剣殺, 定位対冲) and east (本命的殺, 月命殺)
 
 ### Profile reading
 
@@ -647,36 +647,36 @@ Stars you feed (九紫火星) are good too, though you give more. Stars in a con
 
 The Nine Star Ki year runs from 4 February 2026 to 3 February 2027, with 一白水星 (One White Water) in the centre. This year your star sits in the North-east (艮宮): change. Jobs, homes and plans may shift, and old matters end so new ones can begin. Use it to reset rather than hold on.
 
-Best directions to move, travel or face: west and south-east. Avoid moving or long trips towards north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺).
+No direction is fully lucky for you this year, so keep moves small. Avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺) most of all. Some teachers also avoid north-west (月命的殺), west (定位対冲) and south-east (月命殺).
 
 #### Next year: 2027 to 2028 2027年 · 九紫火星年 (mixed)
 
 The Nine Star Ki year runs from 4 February 2027 to 3 February 2028, with 九紫火星 (Nine Purple Fire) in the centre. This year your star sits in the South (離宮): fame and exposure. You are seen, both good and bad, and secrets come out. Good for recognition, bad for disputes; stay honest.
 
-Good directions to move, travel or face: north-west. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺).
+Good directions to move, travel or face: north-west. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺). Some teachers also avoid east (定位対冲).
 
 #### The next twelve months 月運
 
 Each solar month starts on a fixed solar term (about the 4th to 8th of the Western month). The palace your star visits sets the mood of the month, and the best directions are where to go for trips, meetings or a move.
 
 - From 7 Dec 2026 (子 month, 七赤金星 centre): south-west palace, groundwork. Best: north.
-- From 6 Jan 2027 (丑 month, 六白金星 centre): east palace, new starts. Best: north-east.
-- From 4 Feb 2027 (寅 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: south and east.
-- From 6 Mar 2027 (卯 month, 四緑木星 centre): centre palace, a turning point. Best: north.
-- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. Best: south-west.
+- From 6 Jan 2027 (丑 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
+- From 4 Feb 2027 (寅 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
+- From 6 Mar 2027 (卯 month, 四緑木星 centre): centre palace, a turning point. Good: south-west.
+- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. No lucky direction, so keep trips short.
 - From 5 May 2027 (巳 month, 二黒土星 centre): west palace, harvest and enjoyment. Good: south-east.
-- From 6 Jun 2027 (午 month, 一白水星 centre): north-east palace, change. Best: west and south-east.
+- From 6 Jun 2027 (午 month, 一白水星 centre): north-east palace, change. No lucky direction, so keep trips short.
 - From 7 Jul 2027 (未 month, 九紫火星 centre): south palace, fame and exposure. Good: north-west.
-- From 7 Aug 2027 (申 month, 八白土星 centre): north palace, rest and the lowest point of the cycle. Best: north-west.
+- From 7 Aug 2027 (申 month, 八白土星 centre): north palace, rest and the lowest point of the cycle. Good: west.
 - From 8 Sep 2027 (酉 month, 七赤金星 centre): south-west palace, groundwork. Best: north.
-- From 8 Oct 2027 (戌 month, 六白金星 centre): east palace, new starts. Best: north-east and south-west.
-- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: south and east.
+- From 8 Oct 2027 (戌 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
+- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
 
 #### Practical advice 開運
 
 Your star colour is green; wearing or placing it in your home palace, the south-east, is the traditional way to strengthen your luck.
 
-For a lucky trip this year (吉方位旅行), go west and stay at least one night; the further and longer, the stronger the effect, according to the tradition.
+This year has no fully lucky direction for you, so keep trips short and avoid moving house if you can.
 
 Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months.
 
@@ -684,23 +684,24 @@ Nine Star Ki directions are measured from where you sleep: 30° each for north, 
 
 ### Periods in this range
 
-- Year from 立春 2026 (午): centre 一白水星 (One White Water); your star in North-east (艮宮); directions: best west, south-east; good -; avoid north-east, south, north, south-west
-- Month 子 (in force on 2026-12-15): centre 七赤金星 (Seven Red Metal); your star in South-west (坤宮); directions: best north; good -; avoid west, north-east, south, south-west, east
+- Year from 立春 2026 (午): centre 一白水星 (One White Water); your star in North-east (艮宮); directions: best -; good -; not so good north-west, west, south-east; avoid north-east, south, north, south-west
+- Month 子 (in force on 2026-12-15): centre 七赤金星 (Seven Red Metal); your star in South-west (坤宮); directions: best north; good -; not so good south-east; avoid west, north-east, south, south-west, east
 
 ### Day by day
 
 Fields: date weekday | day stem-branch | lunar month/day | 六曜 | day star | special days | spells | day officer 十二直 | day star against your main star | your day directions (for short trips and errands)
 
-- 2026-12-15 Tue | 癸亥 | 11/7 | 大安 great peace | 一白水星 (One White Water) | 一粒万倍日 one grain becomes ten thousand (good) | - | 閉 Shut | supports-you | best west; good -; avoid north-east, south, north, south-west, south-east
-- 2026-12-16 Wed | 甲子 | 11/8 | 赤口 red mouth | 一白水星 (One White Water) | 天赦日 heaven's pardon (good), 一粒万倍日 one grain becomes ten thousand (good), 甲子の日 rat day (good) | - | 建 Build | supports-you | best west, south-east; good -; avoid north-east, south, north, south-west
-- 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | you-control | best north-west; good south-east; avoid west, north-east, south-west, east
-- 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | same | best -; good -; avoid north-west, west, south-west, east, south-east
-- 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | same | best north; good south-west; avoid north-west, west, south-east
-- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | you-control | best south, east; good north; avoid north-west, south-east
-- 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | controls-you | best north-east, south-west; good south; avoid north-west, west, east, south-east
+- 2026-12-15 Tue | 癸亥 | 11/7 | 大安 great peace | 一白水星 (One White Water) | 一粒万倍日 one grain becomes ten thousand (good) | - | 閉 Shut | supports-you | best -; good -; not so good north-west, west; avoid north-east, south, north, south-west, south-east
+- 2026-12-16 Wed | 甲子 | 11/8 | 赤口 red mouth | 一白水星 (One White Water) | 天赦日 heaven's pardon (good), 一粒万倍日 one grain becomes ten thousand (good), 甲子の日 rat day (good) | - | 建 Build | supports-you | best -; good -; not so good north-west, west, south-east; avoid north-east, south, north, south-west
+- 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | you-control | best north-west; good south-east; not so good -; avoid west, north-east, south-west, east
+- 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | same | best -; good -; not so good north-east; avoid north-west, west, south-west, east, south-east
+- 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | same | best -; good south-west; not so good south, north; avoid north-west, west, south-east
+- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | you-control | best east; good -; not so good south, north; avoid north-west, south-east
+- 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | controls-you | best -; good -; not so good north-east, south, south-west; avoid north-west, west, east, south-east
 
 - 六曜: 大安 great peace: lucky all day; the favourite day for weddings, openings and moving; 赤口 red mouth: unlucky except around noon (11 to 13); avoid fire, knives and quarrels; 先勝 first wins: lucky in the morning, unlucky in the afternoon; act early; 友引 pulling friends: good in the morning and evening, bad at noon; good for celebrations, avoided for funerals; 先負 first loses: unlucky in the morning, fine in the afternoon; keep quiet and wait; 仏滅 Buddha's death: the least lucky day; avoid celebrations and new starts.
 - Relations: same, supports-you and you-support are easy; you-control is workable; controls-you is the hard one.
+- Directions: "not so good" ones carry only a mark that some teachers leave out: your month star’s square (月命殺), the one opposite it (月命的殺), or a star opposite its own home (定位対冲). They are never good, and lighter than "avoid".
 
 ## Korean Saju 사주팔자 with the Korean almanac 만세력
 
@@ -1751,7 +1752,7 @@ This document was made by London 1987's divination app (Holy Moo), which works o
 - Bazi 八字 with the Chinese almanac 通勝: Ziping (子平) school; the year starts at 立春 (Start of Spring) and each month at its exact 節 solar term; the day changes at 23:00 (the 子 hour starts the next day); birth pillars from true solar time; almanac (宜/忌, officers, gods, mansions) as lunar-typescript gives it.
 - Zi Wei Dou Shu 紫微斗數: This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead). Ages are nominal (虛歲); 流月 by the 斗君 rule; 流日 counted from the month palace.
 - Feng shui Flying Stars 玄空飛星: Shen school (沈氏玄空) for the stars, with replacement charts (替卦) past 4.5° from a mountain's middle; Eight Mansions (八宅) for the Gua number (Gua 5 counts as 2 for men, 8 for women); years from 立春, months from the 節 solar terms; the daily star (日家紫白) switches at the 甲子 day nearest each solstice.
-- Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice (no special rule for the rare 240-day gap); 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
+- Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice, with the leap (閏) of Japanese almanacs: when two switches are 240 days apart, the count turns 30 days early, on a 甲午 day; 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
 - Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
@@ -2314,14 +2315,14 @@ Month star 月命星: 九紫火星 (Nine Purple Fire)
 Day star 日命星: 五黄土星 (Five Yellow Earth)
 Tilt palace 傾斜宮: 離宮 (south)
 Birth month board: C 9, NW 1, W 2, NE 3, S 4, N 5, SW 6, E 7, SE 8
-Year from 4 Feb 2026: centre 一白水星, my star in north-east; best west and south-east; good none; avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺)
-Year from 4 Feb 2027: centre 九紫火星, my star in south; best none; good north-west; avoid north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺)
-Month 子 (from 7 Dec): centre 七赤金星, my star in south-west; best north; avoid west (暗剣殺), north-east (本命的殺), south (月破), south-west (本命殺) and east (五黄殺)
-Month 丑 (from 6 Jan): centre 六白金星, my star in east; best north-east; avoid north-west (暗剣殺), west (本命的殺), south-west (月破), east (本命殺) and south-east (五黄殺)
-Month 寅 (from 4 Feb): centre 五黄土星, my star in south-east; best south and east; avoid north-west (本命的殺), south-west (月破) and south-east (本命殺)
-Month 卯 (from 6 Mar): centre 四緑木星, my star in centre; best north; avoid north-west (五黄殺), west (月破) and south-east (暗剣殺)
-Month 辰 (from 5 Apr): centre 三碧木星, my star in north-west; best south-west; avoid north-west (本命殺, 月破), west (五黄殺), east (暗剣殺) and south-east (本命的殺)
-Month 巳 (from 5 May): centre 二黒土星, my star in west; best none; avoid north-west (月破), west (本命殺), north-east (五黄殺), south-west (暗剣殺) and east (本命的殺)
+Year from 4 Feb 2026: centre 一白水星, my star in north-east; best none; good none; avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺); not so good, teachers differ: north-west (月命的殺), west (定位対冲) and south-east (月命殺)
+Year from 4 Feb 2027: centre 九紫火星, my star in south; best none; good north-west; avoid north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺); not so good, teachers differ: east (定位対冲)
+Month 子 (from 7 Dec): centre 七赤金星, my star in south-west; best north; avoid west (暗剣殺, 月命殺), north-east (本命的殺), south (月破), south-west (本命殺) and east (五黄殺, 月命的殺); not so good, teachers differ: south-east (定位対冲)
+Month 丑 (from 6 Jan): centre 六白金星, my star in east; best none; avoid north-west (暗剣殺), west (本命的殺), south-west (月破, 月命的殺), east (本命殺) and south-east (五黄殺); not so good, teachers differ: north-east (月命殺) and south (定位対冲)
+Month 寅 (from 4 Feb): centre 五黄土星, my star in south-east; best east; avoid north-west (本命的殺), south-west (月破) and south-east (本命殺); not so good, teachers differ: south (月命殺) and north (月命的殺)
+Month 卯 (from 6 Mar): centre 四緑木星, my star in centre; best none; avoid north-west (五黄殺), west (月破) and south-east (暗剣殺); not so good, teachers differ: south (月命的殺) and north (月命殺, 定位対冲)
+Month 辰 (from 5 Apr): centre 三碧木星, my star in north-west; best none; avoid north-west (本命殺, 月破, 定位対冲), west (五黄殺), east (暗剣殺) and south-east (本命的殺); not so good, teachers differ: north-east (月命的殺) and south-west (月命殺)
+Month 巳 (from 5 May): centre 二黒土星, my star in west; best none; avoid north-west (月破), west (本命殺, 月命的殺), north-east (五黄殺), south-west (暗剣殺, 定位対冲) and east (本命的殺, 月命殺)
 
 ### Profile reading
 
@@ -2375,36 +2376,36 @@ Stars you feed (九紫火星) are good too, though you give more. Stars in a con
 
 The Nine Star Ki year runs from 4 February 2026 to 3 February 2027, with 一白水星 (One White Water) in the centre. This year your star sits in the North-east (艮宮): change. Jobs, homes and plans may shift, and old matters end so new ones can begin. Use it to reset rather than hold on.
 
-Best directions to move, travel or face: west and south-east. Avoid moving or long trips towards north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺).
+No direction is fully lucky for you this year, so keep moves small. Avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺) most of all. Some teachers also avoid north-west (月命的殺), west (定位対冲) and south-east (月命殺).
 
 #### Next year: 2027 to 2028 2027年 · 九紫火星年 (mixed)
 
 The Nine Star Ki year runs from 4 February 2027 to 3 February 2028, with 九紫火星 (Nine Purple Fire) in the centre. This year your star sits in the South (離宮): fame and exposure. You are seen, both good and bad, and secrets come out. Good for recognition, bad for disputes; stay honest.
 
-Good directions to move, travel or face: north-west. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺).
+Good directions to move, travel or face: north-west. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺). Some teachers also avoid east (定位対冲).
 
 #### The next twelve months 月運
 
 Each solar month starts on a fixed solar term (about the 4th to 8th of the Western month). The palace your star visits sets the mood of the month, and the best directions are where to go for trips, meetings or a move.
 
 - From 7 Dec 2026 (子 month, 七赤金星 centre): south-west palace, groundwork. Best: north.
-- From 6 Jan 2027 (丑 month, 六白金星 centre): east palace, new starts. Best: north-east.
-- From 4 Feb 2027 (寅 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: south and east.
-- From 6 Mar 2027 (卯 month, 四緑木星 centre): centre palace, a turning point. Best: north.
-- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. Best: south-west.
+- From 6 Jan 2027 (丑 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
+- From 4 Feb 2027 (寅 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
+- From 6 Mar 2027 (卯 month, 四緑木星 centre): centre palace, a turning point. Good: south-west.
+- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. No lucky direction, so keep trips short.
 - From 5 May 2027 (巳 month, 二黒土星 centre): west palace, harvest and enjoyment. Good: south-east.
-- From 6 Jun 2027 (午 month, 一白水星 centre): north-east palace, change. Best: west and south-east.
+- From 6 Jun 2027 (午 month, 一白水星 centre): north-east palace, change. No lucky direction, so keep trips short.
 - From 7 Jul 2027 (未 month, 九紫火星 centre): south palace, fame and exposure. Good: north-west.
-- From 7 Aug 2027 (申 month, 八白土星 centre): north palace, rest and the lowest point of the cycle. Best: north-west.
+- From 7 Aug 2027 (申 month, 八白土星 centre): north palace, rest and the lowest point of the cycle. Good: west.
 - From 8 Sep 2027 (酉 month, 七赤金星 centre): south-west palace, groundwork. Best: north.
-- From 8 Oct 2027 (戌 month, 六白金星 centre): east palace, new starts. Best: north-east and south-west.
-- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: south and east.
+- From 8 Oct 2027 (戌 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
+- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
 
 #### Practical advice 開運
 
 Your star colour is green; wearing or placing it in your home palace, the south-east, is the traditional way to strengthen your luck.
 
-For a lucky trip this year (吉方位旅行), go west and stay at least one night; the further and longer, the stronger the effect, according to the tradition.
+This year has no fully lucky direction for you, so keep trips short and avoid moving house if you can.
 
 Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months.
 
@@ -2412,23 +2413,24 @@ Nine Star Ki directions are measured from where you sleep: 30° each for north, 
 
 ### Periods in this range
 
-- Year from 立春 2026 (午): centre 一白水星 (One White Water); your star in North-east (艮宮); directions: best west, south-east; good -; avoid north-east, south, north, south-west
-- Month 子 (in force on 2026-12-15): centre 七赤金星 (Seven Red Metal); your star in South-west (坤宮); directions: best north; good -; avoid west, north-east, south, south-west, east
+- Year from 立春 2026 (午): centre 一白水星 (One White Water); your star in North-east (艮宮); directions: best -; good -; not so good north-west, west, south-east; avoid north-east, south, north, south-west
+- Month 子 (in force on 2026-12-15): centre 七赤金星 (Seven Red Metal); your star in South-west (坤宮); directions: best north; good -; not so good south-east; avoid west, north-east, south, south-west, east
 
 ### Day by day
 
 Fields: date weekday | day stem-branch | lunar month/day | 六曜 | day star | special days | spells | day officer 十二直 | day star against your main star | your day directions (for short trips and errands)
 
-- 2026-12-15 Tue | 癸亥 | 11/7 | 大安 great peace | 一白水星 (One White Water) | 一粒万倍日 one grain becomes ten thousand (good) | - | 閉 Shut | supports-you | best west; good -; avoid north-east, south, north, south-west, south-east
-- 2026-12-16 Wed | 甲子 | 11/8 | 赤口 red mouth | 一白水星 (One White Water) | 天赦日 heaven's pardon (good), 一粒万倍日 one grain becomes ten thousand (good), 甲子の日 rat day (good) | - | 建 Build | supports-you | best west, south-east; good -; avoid north-east, south, north, south-west
-- 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | you-control | best north-west; good south-east; avoid west, north-east, south-west, east
-- 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | same | best -; good -; avoid north-west, west, south-west, east, south-east
-- 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | same | best north; good south-west; avoid north-west, west, south-east
-- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | you-control | best south, east; good north; avoid north-west, south-east
-- 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | controls-you | best north-east, south-west; good south; avoid north-west, west, east, south-east
+- 2026-12-15 Tue | 癸亥 | 11/7 | 大安 great peace | 一白水星 (One White Water) | 一粒万倍日 one grain becomes ten thousand (good) | - | 閉 Shut | supports-you | best -; good -; not so good north-west, west; avoid north-east, south, north, south-west, south-east
+- 2026-12-16 Wed | 甲子 | 11/8 | 赤口 red mouth | 一白水星 (One White Water) | 天赦日 heaven's pardon (good), 一粒万倍日 one grain becomes ten thousand (good), 甲子の日 rat day (good) | - | 建 Build | supports-you | best -; good -; not so good north-west, west, south-east; avoid north-east, south, north, south-west
+- 2026-12-17 Thu | 乙丑 | 11/9 | 先勝 first wins | 二黒土星 (Two Black Earth) | - | - | 除 Clear out | you-control | best north-west; good south-east; not so good -; avoid west, north-east, south-west, east
+- 2026-12-18 Fri | 丙寅 | 11/10 | 友引 pulling friends | 三碧木星 (Three Jade Wood) | 三隣亡 ruin of three neighbours (bad), 寅の日 tiger day (good) | - | 満 Full | same | best -; good -; not so good north-east; avoid north-west, west, south-west, east, south-east
+- 2026-12-19 Sat | 丁卯 | 11/11 | 先負 first loses | 四緑木星 (Four Green Wood) | - | - | 平 Level | same | best -; good south-west; not so good south, north; avoid north-west, west, south-east
+- 2026-12-20 Sun | 戊辰 | 11/12 | 仏滅 Buddha's death | 五黄土星 (Five Yellow Earth) | - | - | 定 Settle | you-control | best east; good -; not so good south, north; avoid north-west, south-east
+- 2026-12-21 Mon | 己巳 | 11/13 | 大安 great peace | 六白金星 (Six White Metal) | 不成就日 day of no success (bad), 己巳の日 earth-snake day (good) | - | 執 Hold | controls-you | best -; good -; not so good north-east, south, south-west; avoid north-west, west, east, south-east
 
 - 六曜: 大安 great peace: lucky all day; the favourite day for weddings, openings and moving; 赤口 red mouth: unlucky except around noon (11 to 13); avoid fire, knives and quarrels; 先勝 first wins: lucky in the morning, unlucky in the afternoon; act early; 友引 pulling friends: good in the morning and evening, bad at noon; good for celebrations, avoided for funerals; 先負 first loses: unlucky in the morning, fine in the afternoon; keep quiet and wait; 仏滅 Buddha's death: the least lucky day; avoid celebrations and new starts.
 - Relations: same, supports-you and you-support are easy; you-control is workable; controls-you is the hard one.
+- Directions: "not so good" ones carry only a mark that some teachers leave out: your month star’s square (月命殺), the one opposite it (月命的殺), or a star opposite its own home (定位対冲). They are never good, and lighter than "avoid".
 
 ## Korean Saju 사주팔자 with the Korean almanac 만세력
 

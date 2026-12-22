@@ -284,7 +284,7 @@
 <b style="color:#c0352b">七赤</b>
 <span class="ns-num">7</span>
 </div>
-<div class="ns-cell neutral" title="">
+<div class="ns-cell mild" title="月命殺 (your month star)">
 <span class="ns-dir">south</span>
 <b style="color:#2c7a7b">三碧</b>
 <span class="ns-num">3</span>
@@ -310,12 +310,12 @@
 <b style="color:#8a9bb0">一白</b>
 <span class="ns-num">1</span>
 </div>
-<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside)">
+<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside); 定位対冲 (a star opposite its home)">
 <span class="ns-dir">north-east</span>
 <b style="color:#3a332c">二黒</b>
 <span class="ns-num">2</span>
 </div>
-<div class="ns-cell neutral" title="">
+<div class="ns-cell mild" title="月命的殺 (opposite your month star)">
 <span class="ns-dir">north</span>
 <b style="color:#2f7a4f">四緑</b>
 <span class="ns-num">4</span>
@@ -327,18 +327,18 @@
 </div>
 </div>
 </figure>
-<p class="small">Your star is in the East (震宮): new starts. Energy rises, plans move and your voice is heard. Act on your ideas, but think before you speak. Best directions: none. Avoid: west, north-east, south-west, east, south-east.</p>
+<p class="small">Your star is in the East (震宮): new starts. Energy rises, plans move and your voice is heard. Act on your ideas, but think before you speak. Best directions: none. Avoid: west, north-east, south-west, east, south-east. Not so good: south, north.</p>
 </div>
 <div class="ns-month">
 <figure class="ns-board">
 <figcaption>子 month, 七赤金星 centre</figcaption>
 <div class="ns-grid" data-ask-cols="3">
-<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself)">
+<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself); 定位対冲 (a star opposite its home)">
 <span class="ns-dir">south-east</span>
 <b style="color:#7d7f86">六白</b>
 <span class="ns-num">6</span>
 </div>
-<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal)">
+<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal); 月命的殺 (opposite your month star)">
 <span class="ns-dir">south</span>
 <b style="color:#3a332c">二黒</b>
 <span class="ns-num">2</span>
@@ -369,7 +369,7 @@
 <b style="color:#8a9bb0">一白</b>
 <span class="ns-num">1</span>
 </div>
-<div class="ns-cell neutral" title="">
+<div class="ns-cell mild" title="月命殺 (your month star)">
 <span class="ns-dir">north</span>
 <b style="color:#2c7a7b">三碧</b>
 <span class="ns-num">3</span>
@@ -381,7 +381,7 @@
 </div>
 </div>
 </figure>
-<p class="small">Your star is in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads. Best directions: north-east. Avoid: north-west, west, south, east, south-east.</p>
+<p class="small">Your star is in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads. Best directions: north-east. Avoid: north-west, west, south, east, south-east. Not so good: north.</p>
 </div>
 </section>
 </div>
@@ -673,7 +673,7 @@
 <b style="color:#c0352b">七赤</b>
 <span class="ns-num">7</span>
 </div>
-<div class="ns-cell neutral" title="">
+<div class="ns-cell mild" title="月命殺 (your month star)">
 <span class="ns-dir">ใต้</span>
 <b style="color:#2c7a7b">三碧</b>
 <span class="ns-num">3</span>
@@ -699,12 +699,12 @@
 <b style="color:#8a9bb0">一白</b>
 <span class="ns-num">1</span>
 </div>
-<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside)">
+<div class="ns-cell bad" title="暗剣殺 (Dark Sword: trouble from outside); 定位対冲 (a star opposite its home)">
 <span class="ns-dir">ตะวันออกเฉียงเหนือ</span>
 <b style="color:#3a332c">二黒</b>
 <span class="ns-num">2</span>
 </div>
-<div class="ns-cell neutral" title="">
+<div class="ns-cell mild" title="月命的殺 (opposite your month star)">
 <span class="ns-dir">เหนือ</span>
 <b style="color:#2f7a4f">四緑</b>
 <span class="ns-num">4</span>
@@ -716,18 +716,18 @@
 </div>
 </div>
 </figure>
-<p class="small">Your star is in the East (震宮): new starts. Energy rises, plans move and your voice is heard. Act on your ideas, but think before you speak. Best directions: none. Avoid: west, north-east, south-west, east, south-east.</p>
+<p class="small">Your star is in the East (震宮): new starts. Energy rises, plans move and your voice is heard. Act on your ideas, but think before you speak. Best directions: none. Avoid: west, north-east, south-west, east, south-east. Not so good: south, north.</p>
 </div>
 <div class="ns-month">
 <figure class="ns-board">
 <figcaption>子 month, 七赤金星 centre</figcaption>
 <div class="ns-grid" data-ask-cols="3">
-<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself)">
+<div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself); 定位対冲 (a star opposite its home)">
 <span class="ns-dir">ตะวันออกเฉียงใต้</span>
 <b style="color:#7d7f86">六白</b>
 <span class="ns-num">6</span>
 </div>
-<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal)">
+<div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal); 月命的殺 (opposite your month star)">
 <span class="ns-dir">ใต้</span>
 <b style="color:#3a332c">二黒</b>
 <span class="ns-num">2</span>
@@ -758,7 +758,7 @@
 <b style="color:#8a9bb0">一白</b>
 <span class="ns-num">1</span>
 </div>
-<div class="ns-cell neutral" title="">
+<div class="ns-cell mild" title="月命殺 (your month star)">
 <span class="ns-dir">เหนือ</span>
 <b style="color:#2c7a7b">三碧</b>
 <span class="ns-num">3</span>
@@ -770,7 +770,7 @@
 </div>
 </div>
 </figure>
-<p class="small">Your star is in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads. Best directions: north-east. Avoid: north-west, west, south, east, south-east.</p>
+<p class="small">Your star is in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads. Best directions: north-east. Avoid: north-west, west, south, east, south-east. Not so good: north.</p>
 </div>
 </section>
 </div>

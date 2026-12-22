@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { computeChart } from '../../chart/engine/chart.ts'
-import { board, dayInfo, dayStar, monthPeriod, monthStar, nineStarChart, nineStarMonth, solarYearMonth, yearPeriod, yearStar, type Mark } from './ninestar.ts'
+import { STARS, board, dayInfo, japaneseDayStar, monthPeriod, monthStar, nineStarChart, nineStarMonth, palaceOf, solarYearMonth, yearPeriod, yearStar, type Mark } from './ninestar.ts'
+import { dayStar } from '../../core/luoshu/index.ts'
 import { nineStarReading, nineStarText } from './reading.ts'
 
 const po = computeChart({
@@ -31,10 +32,49 @@ describe('Nine Star Ki stars', () => {
     expect(board(5)).toEqual({ C: 5, NW: 6, W: 7, NE: 8, S: 9, N: 1, SW: 2, E: 3, SE: 4 })
   })
   it('gives the day star, switching at the 甲子 day nearest the solstice', () => {
-    expect(dayStar({ year: 2026, month: 12, day: 16 })).toBe(1)
-    expect(dayStar({ year: 2026, month: 12, day: 17 })).toBe(2)
-    expect(dayStar({ year: 2026, month: 12, day: 14 })).toBe(2)
+    expect(japaneseDayStar({ year: 2026, month: 12, day: 16 })).toBe(1)
+    expect(japaneseDayStar({ year: 2026, month: 12, day: 17 })).toBe(2)
+    expect(japaneseDayStar({ year: 2026, month: 12, day: 14 })).toBe(2)
   })
+})
+
+describe('the leap of the Japanese day star (九星の閏)', () => {
+  const at = (iso: string, f = japaneseDayStar) => {
+    const [year, month, day] = iso.split('-').map(Number)
+    return f({ year, month, day })
+  }
+  const days = (from: string, to: string) => {
+    const out: string[] = []
+    for (let t = Date.parse(from); t <= Date.parse(to); t += 864e5) out.push(new Date(t).toISOString().slice(0, 10))
+    return out
+  }
+  it('gives the published stars', () => {
+    expect(at('2008-12-31')).toBe(9) // nobml.hatenablog.jp/entry/20121231/1356881216
+    expect(at('2008-12-20')).toBe(7)
+    expect(at('2019-12-17')).toBe(7) // koyomi8.com/doc/mlwa/201912170.html
+    expect(at('2020-06-20')).toBe(3) // nobml
+    expect(at('2031-12-20')).toBe(7)
+    expect(at('1990-06-15')).toBe(6) // nanba-no-okan.com/kiji/nichimeisei
+  })
+  it('turns on the leap days of the published list, where 7 or 3 falls twice running', () => {
+    // curanzsounds.com/kyusei/rules, 1950 to 2045
+    const all = days('1950-01-01', '2045-12-31')
+    const twice = all.filter((d, i) => i > 0 && at(d) === at(all[i - 1]) && [3, 7].includes(at(d))).map((d) => `${d} ${at(d)}`)
+    expect(twice).toEqual(['1951-12-20 7', '1962-12-22 7', '1974-06-22 3', '1985-12-21 7', '1997-06-21 3', '2008-12-20 7', '2020-06-20 3', '2031-12-20 7', '2042-12-22 7'])
+  }, 60_000)
+  it('moves one star a day, and stands still only where the count turns', () => {
+    const all = days('1995-01-01', '2010-12-31')
+    all.slice(1).forEach((d, i) => {
+      const step = (at(d) - at(all[i]) + 9) % 9
+      if (step === 0) expect([1, 3, 7, 9]).toContain(at(d))
+      else expect([1, 8]).toContain(step)
+    })
+  }, 60_000)
+  it('leaves the Chinese day star of Flying Stars without the leap', () => {
+    expect(at('2008-12-31', dayStar)).toBe(4)
+    expect(at('2020-06-20', dayStar)).toBe(4)
+    expect(days('2020-07-20', '2031-12-19').every((d) => at(d) === at(d, dayStar))).toBe(true)
+  }, 60_000)
 })
 
 describe('Japanese calendar days, December 2026', () => {
@@ -80,6 +120,38 @@ describe('Nine Star Ki profile', () => {
     expect(y.dirs.find((d) => d.palace === 'N')!.reasons.join()).toMatch(/暗剣殺.*本命殺.*歳破/)
     const m = monthPeriod(c, 2026, 11)
     expect(m.branch).toBe('子')
+  })
+  it('never calls the month star line, or a star opposite its home, good', () => {
+    // 2026 for 六白 and 三碧: yakumoin.info/kyusei/direction_year/id/6/3
+    const y = yearPeriod(c, 2026).dirs
+    const by = (s: string) => y.filter((d) => d.status === s).map((d) => d.palace).sort()
+    const why = (p: string) => y.find((d) => d.palace === p)!.reasons.map((r) => r.split(' ')[0])
+    expect([by('best'), by('good')]).toEqual([[], ['NW', 'SW']])
+    expect(why('E')).toEqual(['月命的殺'])
+    expect(why('W')).toEqual(['月命殺', '定位対冲'])
+    expect(by('mild')).toEqual(['E', 'W'])
+    // 2027: a table for 六白 lists the south-east, west and north-west (shindan.kosazukari.com/kyusei/kippoui).
+    const n = yearPeriod(c, 2027).dirs
+    expect(n.filter((d) => ['best', 'good'].includes(d.status)).map((d) => d.palace).sort()).toEqual(['NW', 'SE', 'W'])
+    expect(n.find((d) => d.palace === 'E')!.reasons.join()).toContain('定位対冲')
+  })
+  it('keeps every bad mark off the good directions, for every pair of stars', () => {
+    const across: Record<string, string> = { N: 'S', S: 'N', E: 'W', W: 'E', NE: 'SW', SW: 'NE', NW: 'SE', SE: 'NW', C: '' }
+    for (const honmei of [1, 2, 3, 4, 5, 6, 7, 8, 9] as const)
+      for (const getsumei of [1, 2, 3, 4, 5, 6, 7, 8, 9] as const)
+        for (let y = 2026; y < 2035; y++) {
+          const p = yearPeriod({ ...c, honmei, getsumei }, y)
+          for (const d of p.dirs.filter((x) => x.status === 'best' || x.status === 'good')) {
+            for (const s of [5, honmei, getsumei] as const) expect([palaceOf(p.board, s), across[palaceOf(p.board, s)]]).not.toContain(d.palace)
+            expect(d.palace).not.toBe(across[STARS[d.star].home])
+          }
+        }
+  })
+  it('names the lighter marks in the reading, apart from the good directions', () => {
+    const plain = nineStarReading(c, today).sections.find((s) => s.id === 'year')!.plain!.join(' ')
+    expect(plain).toMatch(/Good directions for trips or a move: .*north-west/)
+    expect(plain).not.toMatch(/Good directions[^.]*\beast\b/)
+    expect(plain).toContain('Some teachers also avoid the')
   })
   it('writes a full reading and copy text', () => {
     const r = nineStarReading(c, today)

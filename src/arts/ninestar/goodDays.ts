@@ -190,9 +190,9 @@ export function japaneseDay(ctx: DayCtx): ArtDay {
         else t.good(0.5, w.yearMonthDirections(ym))
       } else {
         // The day board is for a day trip; nights away go by the month board and longer stays by the
-        // year's (yakumoin.info/about/distance_and_span). So a direction that is bad on either is not
+        // year's (yakumoin.info/about/distance_and_span). So a direction with a bad mark on either, a lighter one too, is not
         // offered as today's direction, and is named with a warning instead.
-        const badOn = (ds: DirectionInfo[], p: Palace) => ds.some((x) => x.palace === p && x.status === 'bad')
+        const badOn = (ds: DirectionInfo[], p: Palace) => ds.some((x) => x.palace === p && (x.status === 'bad' || x.status === 'mild'))
         const bad = [...day].filter((p) => badOn(year, p) || badOn(month, p))
         set = new Set([...day].filter((p) => !bad.includes(p)))
         if (set.size) t.good(1, w.travelDirections([...set]))

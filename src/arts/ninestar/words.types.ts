@@ -9,6 +9,9 @@ export interface PeriodDirs {
   bad: string[]
   /** Bad directions by name only, without the reasons. */
   badNames: string[]
+  /** Directions with only a lighter bad mark, which some teachers leave out: with the reasons, and by name. */
+  mild: string[]
+  mildNames: string[]
 }
 
 export interface NineStarWords {

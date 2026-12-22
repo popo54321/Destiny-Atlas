@@ -6,9 +6,9 @@ import { dateAtOffset, type YMD } from '../../core/time/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { UTC9, type SolarMonth } from '../../core/lunisolar/index.ts'
 import type { DayInfo } from './almanac.ts'
-import { FLIGHT, OPPOSITE, STARS, board, dayStar, monthStar, palaceOf, solarYearMonth, yearStar, type Board, type Element, type Palace, type Star } from '../../core/luoshu/index.ts'
+import { FLIGHT, OPPOSITE, STARS, board, japaneseDayStar, monthStar, palaceOf, solarYearMonth, yearStar, type Board, type Element, type Palace, type Star } from '../../core/luoshu/index.ts'
 
-export { FLIGHT, PALACE_EN, PALACE_JA, STARS, board, dayStar, monthStar, palaceOf, solarYearMonth, yearStar, type Board, type Palace, type Star } from '../../core/luoshu/index.ts'
+export { FLIGHT, PALACE_EN, PALACE_JA, STARS, board, japaneseDayStar, monthStar, palaceOf, solarYearMonth, yearStar, type Board, type Palace, type Star } from '../../core/luoshu/index.ts'
 export { CHOKU, MARKS, ROKUYO, dayInfo, nineStarMonth, type Choku, type DayInfo, type Mark, type Rokuyo, type Spell } from './almanac.ts'
 export type { YMD } from '../../core/time/index.ts'
 
@@ -32,14 +32,20 @@ const goodRelation = (r: Relation) => r === 'same' || r === 'supports-you' || r 
 export interface DirectionInfo {
   palace: Palace
   star: Star
-  status: 'best' | 'good' | 'neutral' | 'bad'
+  /** `mild`: a lighter bad mark that not every teacher counts. Better to pick another, and never good. */
+  status: 'best' | 'good' | 'neutral' | 'mild' | 'bad'
   reasons: string[]
 }
 
-/** Lucky and unlucky directions on a board for a person. */
+/**
+ * Lucky and unlucky directions on a board for a person (curanzsounds.com/kyusei/rules, and for 2026
+ * yakumoin.info/kyusei/direction_year/id/6/3). A direction with any bad mark is never good, however
+ * well its star suits the person; the marks only some teachers count make it `mild`.
+ */
 function directions(b: Board, honmei: Star, getsumei: Star | null, branch: string, breakLabel: string): DirectionInfo[] {
   const five = FLIGHT.find((p) => b[p] === 5)!
   const mine = FLIGHT.find((p) => b[p] === honmei)!
+  const inner = getsumei && getsumei !== honmei ? palaceOf(b, getsumei) : null
   const bi = BRANCHES.indexOf(branch)
   const broken = bi >= 0 ? BRANCH_PALACE[(bi + 6) % 12] : null
   return FLIGHT.filter((p) => p !== 'C').map((palace) => {
@@ -50,7 +56,11 @@ function directions(b: Board, honmei: Star, getsumei: Star | null, branch: strin
     if (palace === mine) reasons.push('本命殺 (your own star: trouble through yourself)')
     if (mine !== 'C' && palace === OPPOSITE[mine]) reasons.push('本命的殺 (opposite your star: plans go off target)')
     if (palace === broken) reasons.push(`${breakLabel} (the direction broken by this period's animal)`)
-    if (reasons.length) return { palace, star, status: 'bad', reasons }
+    const heavy = reasons.length > 0
+    if (palace === inner) reasons.push('月命殺 (your month star)')
+    if (inner && inner !== 'C' && palace === OPPOSITE[inner]) reasons.push('月命的殺 (opposite your month star)')
+    if (palace === OPPOSITE[STARS[star].home]) reasons.push('定位対冲 (a star opposite its home)')
+    if (reasons.length) return { palace, star, status: heavy ? 'bad' : 'mild', reasons }
     const g1 = goodRelation(relation(honmei, star)) && star !== 5
     const g2 = getsumei ? goodRelation(relation(getsumei, star)) : true
     return { palace, star, status: g1 && g2 ? 'best' : g1 ? 'good' : 'neutral', reasons }
@@ -85,7 +95,7 @@ export function nineStarChart(base: ChartResult): NineStarChart {
   return {
     honmei,
     getsumei,
-    nichimei: dayStar(base.input.date),
+    nichimei: japaneseDayStar(base.input.date),
     keisha,
     solarYear: sy.year,
     birthBoard: board(honmei),
