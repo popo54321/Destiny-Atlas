@@ -138,7 +138,7 @@ export const VEDIC_GD_EN: VedicGdWords = {
     moon8: { name: 'Chandrashtama', note: 'the Moon is in the 8th sign from yours: no new starts' },
   },
   barJoin: (names) => names.join(' + '),
-  weakLimb: { star: 'a good choghadiya, but the Moon is in a fierce or sharp nakshatra', rikta: 'a good choghadiya, but in a Rikta (empty) tithi' },
+  weakLimb: { star: 'a good period, but the Moon is in a fierce or sharp nakshatra', rikta: 'a good period, but in a Rikta (empty) tithi' },
   abhijit: 'Abhijit muhurta',
   abhijitNote: 'the victorious midday muhurta, good for any start',
 }

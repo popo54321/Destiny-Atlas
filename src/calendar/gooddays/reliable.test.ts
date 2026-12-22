@@ -208,6 +208,8 @@ describe('Thai: when the books disagree, the bad side first', () => {
     const d = thaiMonth(2027, 1)[10]
     expect(d.rules.kala).toEqual(['thongchai', 'lokawinat'])
     expect(dayScore({ ...d, rules: { ...d.rules, good: [], bad: [], bans: [] } })).toBe(-3)
+    // Monday 25 January 2027 has two good marks of its own, and is still a bad day.
+    expect(dayScore(thaiMonth(2027, 1)[24])).toBeLessThanOrEqual(-2)
   })
   it('does not call ทลิทโทฤกษ์ harsh for a proposal, a loan or collecting a debt', () => {
     const harsh = (p: string) => year2027().filter((iso) => day('thai', iso, p, null).warnings.some((x) => x.includes('ทลิทโท')))

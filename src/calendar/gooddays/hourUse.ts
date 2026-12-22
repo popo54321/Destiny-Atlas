@@ -50,7 +50,7 @@ export const NOTHING_USE: Tr = {
 /** A lucky hour god held back by the chart or the day. */
 export const LUCKY_WEAK_USE: Tr = {
   en: 'Lucky for most people but weaker for you: fine for everyday things.',
-  th: 'ดีกับคนทั่วไป แต่อ่อนสำหรับคุณ ทำธุระประจำวันได้',
+  th: 'ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้',
 }
 /** An unlucky hour god eased by the chart or by the almanac's list. */
 export const UNLUCKY_EASED_USE: Tr = {
@@ -127,7 +127,7 @@ export const RAHU_KALAM_USE: Tr = {
 /** The Moon in the 8th sign from the person's own. */
 export const MOON8_USE: Tr = {
   en: 'The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.',
-  th: 'ดวงจันทร์อยู่ตำแหน่งที่หนักที่สุดสำหรับคุณ พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ',
+  th: 'ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ',
 }
 /** A good choghadiya held back by the star or the lunar day it falls in. */
 export const MUHURTA_WEAK_USE: Tr = {

@@ -94,5 +94,6 @@ export function dayScore(d: ThaiDay): number {
   s += d.rules.good.length
   s -= d.rules.bans.length * 2
   s -= Math.min(d.rules.bad.length, 2) * 0.5
-  return s
+  // The bad side comes first, so other good marks don't lift such a day out of "bad".
+  return kalaClash(d.rules.kala) ? Math.min(s, -2) : s
 }

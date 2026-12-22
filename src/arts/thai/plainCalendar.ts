@@ -54,7 +54,7 @@ const EN: ThaiCalendarWords = {
 
 const TH: ThaiCalendarWords = {
   art: 'โหราศาสตร์ไทย',
-  cell: { noCeremony: 'งดงานมงคล', good: 'วันดี', bad: 'วันไม่ดี', holy: 'วันพระ', night: 'กลางคืนระวัง' },
+  cell: { noCeremony: 'งดงานมงคล', good: 'วันดี', bad: 'วันไม่ดี', holy: 'วันพระ', night: 'ระวังตอนค่ำ' },
   kalaWhen: (date, side) => (date ? `กาลโยค ${side === 'to' ? 'ถึง' : 'ตั้งแต่'} ${date}${side === 'from' ? ' (วันเถลิงศก)' : ''}:` : 'กาลโยคของปีนี้ (นับจากวันเถลิงศก 16 เมษายน):'),
   kalaName: { thongchai: 'วันธงชัย', athibodi: 'วันอธิบดี', ubat: 'วันอุบาทว์', lokawinat: 'วันโลกาวินาศ' },
   kalaBoth: 'วันนี้ตำราให้ทั้งดีและร้าย ถือข้างร้ายไว้ก่อน งดงานมงคล',
