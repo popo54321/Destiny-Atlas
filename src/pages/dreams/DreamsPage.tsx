@@ -24,6 +24,7 @@ import { Diary, DiaryDoor } from './Diary.tsx'
 import { searchDreams } from './filters.ts'
 import { OwnLines } from './OwnLines.tsx'
 import { WhatHappened } from './WhatHappened.tsx'
+import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import { DREAMS_WORDS } from './words.ts'
 import './dreams.css'
 
@@ -79,6 +80,7 @@ function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: s
       <Part title={w.inPlainWords}>
         <p>{t(d.calm)}</p>
         <p className="small muted">{w.beliefNote}</p>
+        <SharePicture key={d.id} name={`holy-moo-dream-${d.id}`} card={() => ({ over: w.cardOver, title: `${d.icon} ${t(d.names)}`, lines: [t(d.calm)] })} />
       </Part>
       {choices && <WhatHappened key={d.id} choices={choices} />}
       {sortBooks(books, lang)}

@@ -3,6 +3,8 @@
 
 export interface TodayPageWords {
   todayOverall: string
+  /** On the picture to share, before what the colours are for. */
+  cardColours: string
   theDayOverall: string
   ofArtsSayGood: (agree: string | number, length: string | number, x: string | number, x2: string | number) => string
   rightNow: string

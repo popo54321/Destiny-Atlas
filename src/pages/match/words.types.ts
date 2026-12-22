@@ -53,6 +53,8 @@ export interface MatchPageWords {
   /** The heading of the Adjust panel (the second person and what the match is for). */
   adjustTitle: string
   /** The two names, for the line beside Adjust. */
+  /** The title of the picture to share while the names are off. */
+  twoPeople: string
   pair: (a: string, b: string) => string
   why: string
   whyMore: string

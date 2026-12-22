@@ -3,6 +3,7 @@ import type { TodayPageWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 
 const EN: TodayPageWords = {
+  cardColours: 'Colours to wear',
   todayOverall: 'Today overall:',
   theDayOverall: 'The day overall:',
   ofArtsSayGood: (agree, length, x) => `${agree} of ${length} arts say good${x}`,

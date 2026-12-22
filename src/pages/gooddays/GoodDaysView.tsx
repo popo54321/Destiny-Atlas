@@ -40,6 +40,9 @@ import CalendarFileCard from './CalendarFileCard.tsx'
 import DayCard from './DayCard.tsx'
 import SchoolsNote from './SchoolsNote.tsx'
 import BestDays from './BestDays.tsx'
+import { goodDaysCard } from './shareCard.ts'
+import { cardPerson } from '../../shared/picture/cardPerson.ts'
+import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
@@ -160,6 +163,8 @@ export default function GoodDaysView() {
   // The line beside Adjust names the art when the page reads one art at a time.
   const artLine = arts.length === 1 && inLens.length > 1 ? ` · ${artInGroup(arts[0], lang)}` : ''
 
+  const shareCard = goodDaysCard(ranked, purpose, lang)
+
   return (
     <div className="calendar good-days">
       <h2>{w.goodDayFinder}</h2>
@@ -202,6 +207,7 @@ export default function GoodDaysView() {
       </AdjustRow>
       <SearchNotes days={days} max={max} all={all} who={who} useChart={useChart} person={person} noZiwei={noZiwei} arts={arts} lang={lang} />
       <BestDays days={ranked} searched={span} lang={lang} />
+      {shareCard && <SharePicture name="holy-moo-good-days" card={() => shareCard} people={useChart && who ? [cardPerson(who.person, who.index, lang)] : []} />}
       <Fold main className="gd-every" title={w.everyDay} note={w.everyDayNote} openTitle={w.hideEveryDay}>
         {!wide && <ArtMethods arts={arts} lang={lang} />}
         <PurposeNote purpose={purpose} lang={lang} arts={arts} />

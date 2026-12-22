@@ -77,6 +77,7 @@ const EN: DreamsWords = {
     unsaved: 'not saved yet',
     full: 'This device has no room to keep that entry. It is on the page until you close the app, so copy the text somewhere safe.',
   },
+  cardOver: 'Dreaming of',
   beliefNote: 'These are what the books say people believe. A dream cannot tell what will happen.',
 }
 

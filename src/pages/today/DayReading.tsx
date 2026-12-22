@@ -16,6 +16,10 @@ import { memoBy } from '../../shared/agree/memo.ts'
 import { AgreeRows, TraditionPicker } from '../../shared/agree/AgreeBlock.tsx'
 import { dayRows, daySentence } from '../../shared/agree/rows.ts'
 import { personLabel } from '../../people/people.ts'
+import { dayLuck } from '../../lucky/forPerson.ts'
+import { cardPerson } from '../../shared/picture/cardPerson.ts'
+import { SharePicture } from '../../shared/picture/SharePicture.tsx'
+import { dayCard } from './shareCard.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
@@ -130,6 +134,14 @@ export function DayReading({ iso: day, head, wide = false }: { iso?: string; hea
       {!oneAnswer && arts.length > 1 && <EachArtAnswer arts={arts} aim={aim} live={live} lang={lang} />}
     </>
   )
+  // Whether it speaks of someone is the reader's to choose in the panel.
+  const share = arts.length > 0 && (
+    <SharePicture
+      name={`holy-moo-${iso}`}
+      card={() => dayCard({ iso, live, grade, arts, aim, luck: dayLuck(date, weekday, person, lens.arts), lang })}
+      people={who ? [cardPerson(who.person, who.index, lang)] : []}
+    />
+  )
   // "Why?": the topics, the hours of all the arts together and each art through the day.
   const why = (
     <>
@@ -203,6 +215,7 @@ export function DayReading({ iso: day, head, wide = false }: { iso?: string; hea
         <div className="today-cols">
           <div className="today-answer-col">
             {answer}
+            {share}
             {luck}
           </div>
           <div className="today-detail-col">{why}</div>
@@ -210,6 +223,7 @@ export function DayReading({ iso: day, head, wide = false }: { iso?: string; hea
       ) : (
         <>
           {answer}
+          {share}
           {why}
           {luck}
         </>

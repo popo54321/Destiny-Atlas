@@ -2,6 +2,7 @@
 // small helpers its parts share.
 import type { ArtId } from '../../arts/types.ts'
 import { ART_ORDER, artNameIn } from '../../calendar/gooddays/types.ts'
+import type { DayResult } from '../../calendar/gooddays/finder.ts'
 import { FAMILIES, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
 import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { GOOD_DAYS_IN_GROUP, GRADE_WORD, type Grade } from '../../core/tone/index.ts'
@@ -42,6 +43,11 @@ export const artsOf = (c: Choice): ArtId[] => (c === 'all' ? ART_ORDER : c.start
 const IN_GROUP: Partial<Record<ArtId, Tr>> = GOOD_DAYS_IN_GROUP
 export const artName = (a: ArtId, lang: Lang) => artNameIn(a, lang)
 export const artInGroup = (a: ArtId, lang: Lang) => (IN_GROUP[a] ? tr(IN_GROUP[a], lang) : artName(a, lang))
+/** How many days the answer card shows. */
+const BEST_SHOWN = 3
+/** The days on the answer card, and on its picture: the first good ones of a ranked list. */
+export const bestOf = (ranked: DayResult[]) => ranked.filter((d) => d.grade === 'Excellent' || d.grade === 'Good').slice(0, BEST_SHOWN)
+
 export const gradeWord = (g: Grade, lang: Lang) => tr(GRADE_WORD[g], lang)
 
 export const today = () => {

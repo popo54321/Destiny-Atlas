@@ -67,6 +67,8 @@ export interface GooddaysPageWords {
   adjustTitle: string
   artsLabel: string
   bestDays: string
+  /** Above the purpose, on the picture to share. */
+  bestDaysFor: string
   noGoodDay: (days: number) => string
   everyDay: string
   everyDayNote: string

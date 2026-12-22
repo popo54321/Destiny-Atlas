@@ -43,6 +43,8 @@ export interface DreamsWords {
   /** Named in one line: the books that have nothing on this dream. */
   notInBook: (books: string) => string
   beliefNote: string
+  /** Above the dream's name, on the picture to share. */
+  cardOver: string
   /** Shown in place of a reading when the dream is about being hurt or wanting to die. */
   care: { title: string; text: string; mind: string; abuse: string; elsewhere: string }
   /** The page "After a bad dream". */
