@@ -2,7 +2,7 @@ import * as S from 'suriyayatra'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { angles, norm, pointLon } from '../../astro/ephemeris.ts'
 import { SIGN_TH } from '../../core/text/index.ts'
-import { addDays, dateAtOffset, pad2, type YMD } from '../../core/time/index.ts'
+import { addDays, dateAtOffset, pad2, todayYmd, type YMD } from '../../core/time/index.ts'
 
 export type Body = S.Body
 export type DayPlanet = S.DayPlanet
@@ -239,8 +239,7 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
     }))
   }
 
-  const todayYmd = thaiDateOf(today.getTime())
-  const todayD: YMD = { year: todayYmd.year, month: todayYmd.month, day: todayYmd.day }
+  const todayD = todayYmd(today)
   const lunar = S.toThaiLunar(local)
   const age = S.runningAge(local, todayD)
   const birthPlanet = weekday.planet

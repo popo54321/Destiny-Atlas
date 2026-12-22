@@ -7,7 +7,7 @@ import { useId, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useWords, copyText, download } from '../../core/text/index.ts'
 import { useLang } from '../../i18n/lang.ts'
-import { isoOf } from '../../core/time/index.ts'
+import { todayIso } from '../../core/time/index.ts'
 import { usePeople, activePerson, type Person } from '../../people/people.ts'
 import { isNative, shareText } from '../../install/native.ts'
 import { Sheet } from '../sheet/Sheet.tsx'
@@ -23,10 +23,6 @@ interface Props {
   people?: readonly Person[]
 }
 
-const todayIso = () => {
-  const d = new Date()
-  return isoOf({ year: d.getFullYear(), month: d.getMonth() + 1, day: d.getDate() })
-}
 const canShare = () => isNative() || typeof navigator.share === 'function'
 
 function Panel({ title, body, within, people }: { title: string; body: string; within: readonly string[]; people: readonly string[] }) {

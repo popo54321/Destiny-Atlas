@@ -3,7 +3,7 @@ import { byMonths, cached, type ExportPerson } from '../../export/calendar/conte
 import { WEEKDAY, type DayRef } from '../../export/calendar/range.ts'
 import type { ArtExport } from '../../export/calendar/arts/types.ts'
 import { dashList as list } from '../../core/text/index.ts'
-import { isoOf } from '../../core/time/index.ts'
+import { isoOf, todayIso } from '../../core/time/index.ts'
 import { DAY_PLANET_EN, DAY_PLANET_TH, S, lunarEn, thaiChart, type ThaiChart } from './thai.ts'
 import { thaiReading, thaiText } from './reading.ts'
 import { KALA_TEXT, TAKSA_TEXT } from './texts.ts'
@@ -13,7 +13,7 @@ const wd = (d: DayRef) => `${d.iso} ${WEEKDAY[d.weekday]}`
 
 const DITHI_EN: Record<string, string> = { amrit: 'nectar', sitthi: 'success', mahasitthi: 'great success', chai: 'victory', racha: 'royal' }
 const HOLY_EN: Record<string, string> = { makhaBucha: 'Makha Bucha', visakhaBucha: 'Visakha Bucha', asalhaBucha: 'Asalha Bucha', khaoPhansa: 'Start of Buddhist Lent', okPhansa: 'End of Buddhist Lent', loyKrathong: 'Loy Krathong' }
-const th = (p: ExportPerson, today: Date): ThaiChart => cached(p.chart, `thai-${today.toISOString().slice(0, 10)}`, () => thaiChart(p.chart, today))
+const th = (p: ExportPerson, today: Date): ThaiChart => cached(p.chart, `thai-${todayIso(today)}`, () => thaiChart(p.chart, today))
 const planetName = (p: number) => `${DAY_PLANET_EN[p as 1]} ${DAY_PLANET_TH[p as 1]}`
 const ymd = (d: { year: number; month: number; day: number }) => isoOf(d)
 

@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { chartFor } from '../../people/personChart.ts'
-import { nextMayaDay, mayaDay, EIGHT_BATZ } from './tzolkin.ts'
+import { nextMayaDay, mayaDay, sameMayaDay, EIGHT_BATZ } from './tzolkin.ts'
 import { DAY_SIGNS, TZOLKIN_SOURCES } from './tzolkinText.ts'
 import { monthNumber, sevenGrid, sevenLines, sevenOf, yearNumber } from './sevenNumbers.ts'
 import { PLACES, SEVEN_SOURCES } from './sevenText.ts'
@@ -80,12 +80,19 @@ describe('the Maya day', () => {
     const born = mayaDay(d(1994, 4, 15))
     expect(mayaDay(nextMayaDay(born, d(2026, 12, 22)))).toEqual(born)
   })
+  it('knows the day itself, and the days beside it (J74)', () => {
+    const born = mayaDay(d(1994, 4, 15))
+    expect([11, 12, 13].map((day) => sameMayaDay(born, mayaDay(d(2027, 1, day))))).toEqual([false, true, false])
+    expect(nextMayaDay(born, d(2027, 1, 12))).toEqual(d(2027, 9, 29))
+    expect(sameMayaDay(EIGHT_BATZ, mayaDay(d(2027, 3, 9)))).toBe(true)
+  })
   it('has twenty signs in both languages', () => {
     expect(new Set(DAY_SIGNS.map((s) => s.kiche)).size).toBe(20)
     expect(new Set(DAY_SIGNS.map((s) => s.thai)).size).toBe(20)
     for (const s of DAY_SIGNS) {
       expect(`${s.thai}${s.sign.th}${s.day.th}${s.born.th}`, s.kiche).not.toMatch(/[A-Za-z,—]/)
-      expect(`${s.day.en}${s.born.en}`, s.kiche).not.toMatch(/\bdeath|suffer|evil\b/i)
+      expect(`${s.day.en}${s.born.en}`, s.kiche).not.toMatch(/\bdeath|suffer|evil\b|\bill(ness)?\b|health|accident/i)
+      expect(`${s.day.th}${s.born.th}`, s.kiche).not.toMatch(/เจ็บ|ป่วย|สุขภาพ|อุบัติเหตุ|เดินทางปลอดภัย/)
     }
   })
   it('names its sources', () => {

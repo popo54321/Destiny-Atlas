@@ -1,16 +1,15 @@
 // Today's and tomorrow's festivals and holy days on the Today tab (ROADMAP J39),
 // for the traditions in the app-wide choice of what to see: the name, one easy thing
 // to do, and a link that opens it in Festivals and offerings. On a day with none, the
-// next festival of the week, so there is time to buy what it needs. Dates go by
-// Thailand's day, like the rest of the page.
+// next festival of the week, so there is time to buy what it needs. Today is the
+// reader's own date, like everywhere in the app (core/time/today.ts).
 import { useLens, lensCultures } from '../../shared/lens/lens.ts'
-import { BANGKOK, addDays, isoOf, type YMD } from '../../core/time/index.ts'
+import { addDays, isoOf, todayYmd, type YMD } from '../../core/time/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { FIRST_TIME } from '../../sections/festivals/firstTime.ts'
 import { CULTURES, type Culture } from '../../sections/festivals/types.ts'
 import { daysBetween, holyDaysOn, nameOn, nextWithin, startingOn, type Coming } from '../../sections/festivals/upcoming.ts'
 import { askFestival } from '../festivals/handoff.ts'
-import { nowIn } from './today.ts'
 import { useClock } from './useClock.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 
@@ -21,7 +20,7 @@ export default function HolyDays() {
   const [lang] = useLang()
   const lens = useLens()
   const clock = useClock()
-  const today = nowIn(BANGKOK.timeZone, clock).date
+  const today = todayYmd(clock)
   const w = pick(W, lang)
   const cultures = lensCultures(lens.lens).filter((c): c is Culture => (CULTURES as readonly string[]).includes(c))
   const tomorrow = addDays(today, 1)

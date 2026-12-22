@@ -25,7 +25,7 @@ import { artName, load } from './dayParts.ts'
 import { hm } from '../../calendar/gooddays/types.ts'
 import NextGoodDay from './NextGoodDay.tsx'
 import { artDayLine } from './plainToday.ts'
-import { nowIn } from './today.ts'
+import { todayAt } from '../../core/time/index.ts'
 import { useClock } from './useClock.ts'
 import { TODAY_PAGE_WORDS } from './words.ts'
 import { YOUR_DAY_WORDS } from './yourDayWords.ts'
@@ -87,7 +87,7 @@ export default function YourDay() {
   // Today's own choices (what for, whose hours, arts switched off): read once, as nothing on Home changes them.
   const [saved] = useState(load)
   const [homeArt, setHomeArt] = useState(() => readJson<ArtId | null>(KEYS.homeArt, null))
-  const now = nowIn(placeOfSaved(saved, who).timeZone, clock)
+  const now = todayAt(placeOfSaved(saved, who).timeZone, clock)
   const { iso } = now
   const ask: DayAsk = { iso, saved, who, lens, own, lang }
   const ready = useInSteps(dayAnswerWork(ask))
@@ -115,7 +115,7 @@ export default function YourDay() {
   const luckArts = each ? [art] : [...lens.arts].sort((a, b) => +(ART_BASE[b].tradition === own) - +(ART_BASE[a].tradition === own))
   const lucky = dayLucky(answer, luckArts)
   const acts = dayActs(answer, answer.arts.length === 1 ? lucky.suits : undefined)!
-  const hours = dayHours(answer, own, now.minute)
+  const hours = dayHours(answer, own, now.minute ?? -1)
   const aim = { en: ctx.purpose.en, th: ctx.purpose.th }
   const careful = grade === 'Avoid'
   const variant = ctx.date.day % 2

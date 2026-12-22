@@ -22,11 +22,7 @@ export function useBirthPerson() {
   return { name: personLabel(view.person, index, lang), birth, sex: view.person.form.gender, views: view.views }
 }
 
-/** Today in Thai time, where the app's users mostly are. */
-export function todayYmd(): YMD {
-  const d = new Date(Date.now() + 7 * 3_600_000)
-  return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() }
-}
+export { todayYmd } from '../../core/time/index.ts'
 
 /** 0 Sunday to 6 Saturday. */
 export const weekdayOf = (d: YMD): number => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()

@@ -74,8 +74,9 @@ describe('festival data', () => {
       }
   })
 
-  it('finds a day for every festival in every year from 2000 to 2060', () => {
-    for (let y = 2000; y <= 2060; y++)
+  // Ten years a test: all 61 in one took over 8 seconds of work, and ran past the time limit on a busy computer (ROADMAP J74).
+  it.each([2000, 2010, 2020, 2030, 2040, 2050, 2060])('finds a day for every festival in every year, ten years from %i (up to 2060)', (from) => {
+    for (let y = from; y <= Math.min(from + 9, 2060); y++)
       for (const id of DATED_IDS) {
         const d = festivalDate(id, y)
         expect(d, `${id} ${y}`).not.toBeNull()

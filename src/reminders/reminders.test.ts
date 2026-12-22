@@ -5,6 +5,13 @@ import { DEFAULT_FORM } from '../chart/formState.ts'
 import { gdPerson } from '../calendar/gooddays/person.ts'
 import { chartFor } from '../people/personChart.ts'
 import { KEYS } from '../core/store/index.ts'
+import type { ArtId } from '../arts/ids.ts'
+import { findDays } from '../calendar/gooddays/finder.ts'
+import { ART_NAMES } from '../calendar/gooddays/types.ts'
+import { purposeById } from '../calendar/purposes.ts'
+import { BANGKOK, addDays } from '../core/time/index.ts'
+import { lensArts, type Lens } from '../shared/lens/lens.ts'
+import { goodDayArts } from './input.ts'
 import { reminderEvents, reminderFile } from './calendar.ts'
 import { planNotices, type PlanInput } from './plan.ts'
 import { makeNotices } from './run.ts'
@@ -54,7 +61,7 @@ vi.mock('@capacitor/local-notifications', () => ({
 }))
 
 const FROM = { year: 2026, month: 12, day: 22 }
-const input = (on: ReminderKind[], more: Partial<PlanInput> = {}, time = '07:00'): PlanInput => ({ settings: { on, time, purpose: 'any' }, person: null, arts: ['thai'], cultures: ['thai'], own: null, lang: 'en', vows: [], ...more })
+const input = (on: ReminderKind[], more: Partial<PlanInput> = {}, time = '07:00'): PlanInput => ({ goodDayArts: more.arts ?? ['thai'], settings: { on, time, purpose: 'any' }, person: null, arts: ['thai'], cultures: ['thai'], own: null, lang: 'en', vows: [], ...more })
 const titles = (p: PlanInput, days = 40) => planNotices(p, FROM, days).map((n) => `${n.title} | ${n.body}`)
 
 beforeEach(() => {
@@ -118,6 +125,30 @@ describe('what is said on which day', () => {
     const [n] = planNotices(input(['goodDay'], { person }), FROM, 14)
     expect(n.title).toContain('A good day is coming')
     expect(n.body).toMatch(/is a (very )?good day for: any important matter\./)
+  })
+  it('goes by one art, and names it, when the arts are not combined (J74)', () => {
+    const person = gdPerson(chartFor({ ...DEFAULT_FORM, date: '1988-05-17', time: '09:30' }).chart!)
+    const three: ArtId[] = ['bazi', 'thai', 'western']
+    const good = (goodDayArts: ArtId[]) => planNotices(input(['goodDay'], { person, arts: three, goodDayArts }), FROM, 60)
+    for (const art of three) {
+      const own = findDays([art], { purpose: purposeById('any')!, from: { year: 2026, month: 12, day: 23 }, days: 60, person, place: BANGKOK, daytimeOnly: false })
+      const list = good([art])
+      expect(list.map((n) => addDays(n.date, 1))).toEqual(own.filter((x) => x.grade === 'Good' || x.grade === 'Excellent').map((x) => x.date))
+      expect(list.every((n) => n.body.endsWith(`Read by: ${ART_NAMES[art].name}.`))).toBe(true)
+    }
+    const together = good(three)
+    expect(together.map((n) => n.date)).not.toEqual(good(['bazi']).map((n) => n.date))
+    expect(together.map((n) => n.body).join()).not.toContain('Read by')
+  })
+  it('takes the art from the Good days page while Combine is off, and every art while it is on (J74)', () => {
+    const lens = (lens: Lens, combine: boolean) => goodDayArts({ lens, combine, chosen: true })
+    expect(lens('all', false)).toEqual(['bazi'])
+    localStorage.setItem(KEYS.goodDaysArt, 'western')
+    expect(lens('all', false)).toEqual(['western'])
+    expect(lens('mix:thai+chinese', false)).toHaveLength(1)
+    expect(lens('mix:thai+chinese', false)).not.toContain('western')
+    expect(lens('culture:thai', true)).toEqual(['thai'])
+    expect(lens('mix:thai+chinese', true)).toEqual(lensArts('mix:thai+chinese'))
   })
   it('says what to wear and what to skip, for the person or for everyone', () => {
     const person = gdPerson(chartFor({ ...DEFAULT_FORM, date: '1988-05-17', time: '09:30' }).chart!)

@@ -10,13 +10,13 @@ import type { Lang } from '../../i18n/lang.ts'
 import { useInSteps } from '../../shared/useInSteps.ts'
 import { askGoodDays } from '../gooddays/handoff.ts'
 import { NEXT_DAYS, nextGoodDayWork } from './nextGoodDay.ts'
-import { nowIn } from './today.ts'
+import { todayAt } from '../../core/time/index.ts'
 import { useClock } from './useClock.ts'
 import { YOUR_DAY_WORDS } from './yourDayWords.ts'
 
 export default function NextGoodDay({ ctx, purpose, arts, own, lang, className = '' }: { ctx: DayCtx; purpose: Purpose; arts: readonly ArtId[]; own: TraditionId | null; lang: Lang; className?: string }) {
   const w = useWords(YOUR_DAY_WORDS)
-  const today = nowIn(ctx.place.timeZone, useClock())
+  const today = todayAt(ctx.place.timeZone, useClock())
   const found = useInSteps(nextGoodDayWork(ctx, purpose, arts, own, today))
   return (
     <span className={`next-good${className ? ` ${className}` : ''}`}>

@@ -1,6 +1,7 @@
 import { SIGN_TH } from '../../core/text/index.ts'
 import { useMemo, useState } from 'react'
 import MonthStep from '../../calendar/MonthStep.tsx'
+import { todayIso } from '../../core/time/index.ts'
 import { KEYS, read, useMonthState, write } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { personLabel } from '../../people/people.ts'
@@ -54,6 +55,7 @@ function useMe() {
   }, [who])
 }
 
+/** The date of a moment at the calendar's place, for the hours that run past midnight. */
 const localIso = (ms: number, tz: string) => new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ms))
 
 export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) {
@@ -68,8 +70,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
   const place = usePersonPlace && me?.place ? me.place : BANGKOK
   const ok = ym.year >= 1800 && ym.year <= 2200 && Math.abs(place.latitude) < 64
   const days = useMemo(() => (ok ? panchangMonth(ym.year, ym.month, place) : []), [ym, ok, place])
-  const [nowMs] = useState(() => Date.now())
-  const todayIso = localIso(nowMs, place.timeZone)
+  const [today] = useState(() => todayIso())
   const sel = days.find((d) => d.iso === selected)
   const first = days[0]?.weekday ?? 0
   const [lang] = useLang()
@@ -136,7 +137,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
           return (
             <button
               key={d.iso}
-              className={`day ${d.iso === todayIso ? 'today' : ''} ${d.iso === selected ? 'selected' : ''} feel-${pd?.feel ?? 'neutral'} ${d.general === 'good' ? 'v-favourable' : d.general === 'avoid' ? 'v-challenging' : ''}${hook?.mark?.(d.iso) ? ` ${hook.mark(d.iso)}` : ''}`}
+              className={`day ${d.iso === today ? 'today' : ''} ${d.iso === selected ? 'selected' : ''} feel-${pd?.feel ?? 'neutral'} ${d.general === 'good' ? 'v-favourable' : d.general === 'avoid' ? 'v-challenging' : ''}${hook?.mark?.(d.iso) ? ` ${hook.mark(d.iso)}` : ''}`}
               onClick={() => { setSelected(d.iso); hook?.onPick(d.iso) }}
             >
               <span className="date">{d.date.day}</span>

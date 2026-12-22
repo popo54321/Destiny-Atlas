@@ -6,7 +6,7 @@
 import type { LocalNotificationsPlugin } from '@capacitor/local-notifications'
 import { Capacitor } from '@capacitor/core'
 import { isNative } from '../install/native.ts'
-import { type YMD } from '../core/time/index.ts'
+import { todayYmd, type YMD } from '../core/time/index.ts'
 import { pick } from '../i18n/lang.ts'
 import { REMINDER_LINES } from './lines.ts'
 import type { Notice } from './plan.ts'
@@ -27,8 +27,6 @@ const plugin = async (): Promise<{ LN: LocalNotificationsPlugin }> => ({ LN: (aw
 export const noticeId = (d: YMD): number => d.year * 10_000 + d.month * 100 + d.day
 /** Our numbers only, in case the app ever sends other kinds of notice. */
 const ours = (id: number) => id > 20_000_000 && id < 30_000_000
-
-const localToday = (at: Date): YMD => ({ year: at.getFullYear(), month: at.getMonth() + 1, day: at.getDate() })
 
 /** What to hand to Android: the notices still ahead, the last one with a line asking to open the app. */
 export function toSchedule(notices: Notice[], now: Date, lastLine: string) {
@@ -70,7 +68,7 @@ async function plan(): Promise<void> {
   if (reminderWay() !== 'app') return
   const { LN } = await plugin()
   const now = new Date()
-  const today = localToday(now)
+  const today = todayYmd(now)
   const w = pick(REMINDER_LINES)
   const wanted = getReminders().on.length > 0 && (await allowed())
   // The rules of every art load only for someone who wants reminders.
@@ -129,4 +127,4 @@ export function startReminders(): void {
 }
 
 /** The first day of a plan made now. */
-export const planStart = (now = new Date()): YMD => localToday(now)
+export const planStart = (now = new Date()): YMD => todayYmd(now)
