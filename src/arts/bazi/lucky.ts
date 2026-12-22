@@ -48,7 +48,7 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
     }
     const light = { en: `your own element, ${own.en}, which is light in your chart`, th: `ธาตุ${own.th}ซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย` }
     if (el === output) return { en: `${n.en} draws strength out of ${light.en}`, th: `ธาตุ${n.th}ดึงแรงไปจาก${light.th}` }
-    if (el === wealth) return { en: `Handling ${n.en} takes strength from ${light.en}`, th: `การคุมธาตุ${n.th}ต้องใช้แรงของ${light.th}` }
+    if (el === wealth) return { en: `Handling ${n.en} takes strength from ${light.en}`, th: `การคุมธาตุ${n.th}ต้องดึงแรงจาก${light.th}` }
     return { en: `${n.en} presses on ${light.en}`, th: `ธาตุ${n.th}กด${light.th}` }
   }
   /** An occasion's own element if it helps the chart; otherwise the chart's best element, which has to come first. */
@@ -66,12 +66,12 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
         th: `ธาตุ${ELEMENT_NAME[el].th}ช่วยปรับสมดุลธาตุประจำตัวของคุณ`,
       }),
     ),
-    occ({ en: 'Money and deals', th: 'การเงิน ค้าขาย' }, wealth, { en: 'Wealth element (財)', th: 'ธาตุทรัพย์ (財)' }),
-    occ({ en: 'Career, rank and exams of authority', th: 'การงาน ตำแหน่ง ความก้าวหน้า' }, influence, { en: 'Influence element (官)', th: 'ธาตุอำนาจ (官)' }),
-    occ({ en: 'Study, support and health', th: 'การเรียน ผู้อุปถัมภ์ สุขภาพ' }, resource, { en: 'Resource element (印)', th: 'ธาตุอุปถัมภ์ (印)' }),
-    occ({ en: 'Speaking, selling and creative work', th: 'การพูด การขาย งานสร้างสรรค์' }, output, { en: 'Output element (食傷)', th: 'ธาตุแสดงออก (食傷)' }),
+    occ({ en: 'Money and deals', th: 'การเงินและค้าขาย' }, wealth, { en: 'Wealth element (財)', th: 'ธาตุทรัพย์ (財)' }),
+    occ({ en: 'Career, rank and exams of authority', th: 'การงาน ตำแหน่ง และการสอบ' }, influence, { en: 'Influence element (官)', th: 'ธาตุอำนาจ (官)' }),
+    occ({ en: 'Study, support and health', th: 'การเรียน คนคอยช่วย และสุขภาพ' }, resource, { en: 'Resource element (印)', th: 'ธาตุอุปถัมภ์ (印)' }),
+    occ({ en: 'Speaking, selling and creative work', th: 'การพูด การขาย และงานสร้างสรรค์' }, output, { en: 'Output element (食傷)', th: 'ธาตุแสดงออก (食傷)' }),
     occ(
-      { en: 'Love and marriage', th: 'ความรัก การแต่งงาน' },
+      { en: 'Love and marriage', th: 'ความรักและการแต่งงาน' },
       gender === 'male' ? wealth : influence,
       gender === 'male' ? { en: 'spouse star, Wealth (財)', th: 'ดาวคู่ครอง คือธาตุทรัพย์ (財)' } : { en: 'spouse star, Influence (官)', th: 'ดาวคู่ครอง คือธาตุอำนาจ (官)' },
     ),
@@ -89,7 +89,7 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
     rows,
     note: {
       en: 'The favourable elements come from a first reading of chart strength; a full Bazi reading may refine them. Korean Saju uses the same five elements.',
-      th: 'ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น การอ่านดวงจีนแบบเต็มอาจปรับได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน',
+      th: 'ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น ถ้าดูดวงจีนแบบเต็มอาจเปลี่ยนได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน',
     },
   }
 }
@@ -111,14 +111,14 @@ function chineseDayLuck(dayStemElement: Element, dayGanZhi: string, strength: St
             en: `Today's element is ${el.en}, and it works against you. Wear your own lucky colours to balance it, and go easy on the day's colours.`,
             th: `ธาตุของวันนี้คือธาตุ${el.th} ซึ่งไม่เข้ากับคุณ ใส่สีมงคลของคุณช่วยได้ และอย่าใส่สีของวันมากนัก`,
           }
-        : { en: `Today's element is ${el.en}, neither good nor bad for you. Wear your own lucky colours.`, th: `ธาตุของวันนี้คือธาตุ${el.th} ไม่ดีไม่ร้ายกับคุณ ใส่สีมงคลของคุณเองได้` },
+        : { en: `Today's element is ${el.en}, neither good nor bad for you. Wear your own lucky colours.`, th: `ธาตุของวันนี้คือธาตุ${el.th} ไม่ดีไม่ร้ายกับคุณ ใส่สีมงคลของคุณเองได้เลย` },
     basis: {
       en: `Today in the Chinese calendar is ${dayGanZhi} (the day pillar, 日柱). Its first character, ${dayGanZhi.charAt(0)}, gives the day's element, which is weighed against the favourable elements (用神) of your Bazi chart.`,
       th: `วันนี้ในปฏิทินจีนคือวัน ${dayGanZhi} (เสาวัน 日柱) อักษรตัวแรก ${dayGanZhi.charAt(0)} บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ`,
     },
     rows: [
       elRow({ en: 'Wear today', th: 'ควรใส่วันนี้' }, good ? dayStemElement : best, good ? { en: 'goes with the day and with you', th: 'เข้ากับวันและเข้ากับคุณ' } : { en: 'your most helpful element', th: 'ธาตุที่เป็นคุณที่สุดของคุณ' }),
-      ...(bad ? [elRow({ en: 'Go easy on today', th: 'วันนี้ไม่ควรใช้มาก' }, dayStemElement, { en: 'the day’s element, already strong today', th: 'ธาตุของวัน ซึ่งแรงอยู่แล้ววันนี้' }, true)] : []),
+      ...(bad ? [elRow({ en: 'Go easy on today', th: 'วันนี้ไม่ควรใช้มาก' }, dayStemElement, { en: 'the day’s element, already strong today', th: 'เป็นธาตุของวันนี้ ซึ่งแรงอยู่แล้ว' }, true)] : []),
     ],
   }
 }

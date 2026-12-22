@@ -8,6 +8,7 @@ import { palaceParagraph, ziweiReading, ziweiText } from './reading.ts'
 import { lunarOf, ziweiChart } from './chart.ts'
 import type { MainStar } from './stars.ts'
 import { periodFor } from './flow.ts'
+import { shortDate } from '../../i18n/dates.ts'
 import { pick, tr, useLang } from '../../i18n/lang.ts'
 import { ZIWEI_WORDS } from './words.ts'
 import { brightWord, starFull, starPlain, stagePlain, ZIWEI_VIEW } from './plainView.ts'
@@ -50,7 +51,7 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
         {name ? ` · ${name}` : ''} <span className="zw-cn">紫微斗數</span>
       </div>
       <div>
-        {chart.birth?.solar} {lang === 'th' && chart.birth ? `${chart.birth.time}${chart.birth.sunTime ? ` (เวลาสุริยะ ${chart.birth.sunTime})` : ''}` : chart.birth?.clock}
+        {lang === 'th' && chart.birth ? shortDate(chart.birth.solar, 'th') : chart.birth?.solar} {lang === 'th' && chart.birth ? `${chart.birth.time}${chart.birth.sunTime ? ` (เวลาสุริยะ ${chart.birth.sunTime})` : ''}` : chart.birth?.clock}
       </div>
       <div className="muted">
         {lang === 'th'
@@ -90,8 +91,16 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
           {v.title} <span className="small muted">紫微斗數</span>
         </h2>
         <p className="small muted">
-          {v.intro} <span className="zw-cn">{v.introTerms}</span>
+          {v.intro} {!v.key && <span className="zw-cn">{v.introTerms}</span>}
         </p>
+        {v.key && (
+          <details className="tech">
+            <summary>วิธีอ่านสีและเครื่องหมาย</summary>
+            <p className="small muted">
+              {v.key} <span className="zw-cn">{v.introTerms}</span>
+            </p>
+          </details>
+        )}
         <Board chart={chart} marks={{ decade: per.decade?.pos, year: per.year, minor: per.minor }} selected={sel} onSelect={(p) => setSel(p === sel ? undefined : p)} centre={centre} />
         {selP && (
           <div className="zw-detail">

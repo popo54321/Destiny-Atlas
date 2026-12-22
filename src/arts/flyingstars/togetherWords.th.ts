@@ -15,5 +15,5 @@ export const FLYINGSTARS_TOGETHER_TH: FlyingStarsTogetherWords = {
   avoid: 'ทิศที่ควรเลี่ยง',
   mansions: (xs) => list(xs.map(({ dir: d, m }) => `${dir(d)} (${FS.mansion[m].zh} ${FS.mansion[m].en})`)),
   home: 'บ้าน',
-  noHome: 'ยังไม่ได้เพิ่มบ้าน เพิ่มได้ในส่วนฮวงจุ้ยเพื่อดูผังดาวเหินของบ้าน',
+  noHome: 'ยังไม่ได้เพิ่มบ้าน เพิ่มได้ในหน้าฮวงจุ้ย แล้วจะเห็นผังดาวเหินของบ้าน',
 }

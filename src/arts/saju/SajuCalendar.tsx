@@ -7,6 +7,7 @@ import { usePerson } from '../../people/usePerson.ts'
 import { pairKey, SIX_CLASH, tenGod, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { koreanMonth, type KoreanDay } from './almanac.ts'
 import { BRANCH_KO, BRANCH_TTI, STAGE_KO, STEM_KO, TEN_GOD_KO, gzKo } from './korean.ts'
+import { yearIn } from '../../i18n/dates.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { HOLIDAY_TH, OFFICER_TH, TERM_TH } from './almanac.th.ts'
 import { SAJU_WORDS } from './words.ts'
@@ -78,7 +79,7 @@ export default function SajuCalendar({ day: hook }: { day?: CalendarDayHook }) {
       <MonthStep year={ym.year} month={ym.month} onChange={set} />
       <div className="controls">
         <label>
-          {ui.year} <NumberInput value={ym.year} min={1800} max={2200} size={6} onValue={(year) => set({ year })} />
+          {ui.year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
           {ui.month}
@@ -140,7 +141,7 @@ export default function SajuCalendar({ day: hook }: { day?: CalendarDayHook }) {
           <>
             <h3>วิธีอ่านปฏิทินนี้</h3>
             <p>
-              <b>손 없는 날</b> (วันไม่มี 손): ความเชื่อพื้นบ้านเกาหลีว่าวิญญาณเร่ร่อนชื่อ 손 เวียนไปตามสี่ทิศ และหยุดพักเฉพาะวันจันทรคติที่ลงท้ายด้วย 9 หรือ 0 (วันที่ 9, 10, 19, 20, 29 และ 30) วันเหล่านี้ยังเป็นวันยอดนิยมสำหรับย้ายบ้านและเปิดร้าน บริษัทขนย้ายถึงกับคิดราคาแพงขึ้นในวันนี้
+              <b>손 없는 날</b> (วันไม่มี 손): ความเชื่อเกาหลีว่าวิญญาณเร่ร่อนชื่อ 손 เวียนไปตามสี่ทิศ และหยุดพักเฉพาะวันจันทรคติที่ลงท้ายด้วย 9 หรือ 0 (วันที่ 9 10 19 20 29 และ 30) วันเหล่านี้ยังเป็นวันยอดนิยมสำหรับย้ายบ้านและเปิดร้าน บริษัทขนย้ายถึงกับคิดราคาแพงขึ้นในวันนี้
             </p>
             <p>
               <b>12직</b> (เจ้าวันสิบสองตัว) วนตามลำดับตายตัว เริ่มจาก 건 (建) ซึ่งตกในวันที่กิ่งตรงกับกิ่งเดือน เดือนเปลี่ยนที่ 절 แต่ละครั้ง (สารท 입춘 경칩 청명 และต่อไป) ตอนนั้นเจ้าวันตัวหนึ่งจะซ้ำ กลอนโบราณว่า 建滿平收 พอใช้ได้ 除危定執 ดี 成開 ใช้ได้ทุกเรื่อง ส่วน 閉破 ควรเลี่ยง
@@ -177,7 +178,7 @@ export function DayDetail({ d, me, lang }: { d: KoreanDay; me: Me | null; lang: 
   return (
     <section className="detail">
       <h3>
-        {d.date.day} {months[d.date.month - 1]} {d.date.year} <span className="cal-term">{d.date.year}년 {d.date.month}월 {d.date.day}일 ({WEEK_KO[d.weekday]})</span>
+        {d.date.day} {months[d.date.month - 1]} {yearIn(d.date.year, lang)} <span className="cal-term">{d.date.year}년 {d.date.month}월 {d.date.day}일 ({WEEK_KO[d.weekday]})</span>
       </h3>
       <p className={o.tone === 'good' ? 'good-text' : o.tone === 'bad' ? 'bad-text' : ''}>
         <b>{officerWord(o.hanja, lang)}.</b> {th ? cn.officerLine(ot.goodFor, ot.avoid) : cn.officerLine(o.goodFor, o.avoid)}

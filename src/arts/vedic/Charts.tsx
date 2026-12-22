@@ -116,7 +116,7 @@ export function SouthChart({ title, term, lagnaSign, marks, lagnaKnown }: ChartP
               {th ? SIGN_TH[sign] : SIGN_EN[sign].slice(0, 3)}
               <title>{th ? `ราศี${SIGN_TH[sign]}` : `${RASHI[sign]} (${SIGN_EN[sign]})`}</title>
             </text>
-            <Labels x={col * c + c / 2} y={row * c + c / 2 + 6} marks={sign === lagnaSign ? [{ label: th ? (lagnaKnown ? 'ลัคนา' : 'ล.จันทร์') : lagnaKnown ? 'Asc' : 'Mo-L', tone: 'lagna', title: th ? (lagnaKnown ? 'ลัคนา บุคลิกที่คนอื่นเห็น' : 'จันทรลัคนา นับเรื่องในชีวิตจากราศีของดาวจันทร์') : lagnaKnown ? 'Your rising sign (lagna): how you come across' : 'Moon sign used in place of the rising sign (Chandra lagna)' }, ...marks[sign]] : marks[sign]} width={c - 6} />
+            <Labels x={col * c + c / 2} y={row * c + c / 2 + 6} marks={sign === lagnaSign ? [{ label: th ? (lagnaKnown ? 'ลัคนา' : 'ล.จันทร์') : lagnaKnown ? 'Asc' : 'Mo-L', tone: 'lagna', title: th ? (lagnaKnown ? 'ลัคนา คนอื่นมองคุณแบบไหน' : 'จันทรลัคนา นับเรื่องในชีวิตจากราศีของดาวจันทร์') : lagnaKnown ? 'Your rising sign (lagna): how you come across' : 'Moon sign used in place of the rising sign (Chandra lagna)' }, ...marks[sign]] : marks[sign]} width={c - 6} />
           </g>
         ))}
         <rect x={c} y={c} width={2 * c} height={2 * c} className="vd-centre" />

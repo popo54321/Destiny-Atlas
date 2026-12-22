@@ -4,6 +4,6 @@ import type { WesternViewWords } from './viewWords.types.ts'
 export const TH: WesternViewWords = {
   birthChartWheel: 'วงดวงกำเนิด',
   rising: 'ลัคนา',
-  risingSignAscendantHow: 'ลัคนา บุคลิกที่คนอื่นเห็น',
+  risingSignAscendantHow: 'ลัคนา คนอื่นมองคุณแบบไหน',
   yourReading: 'คำทำนายดวงกำเนิด',
 }

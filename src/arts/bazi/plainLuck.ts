@@ -6,6 +6,7 @@ import type { PillarKey } from './pillars.ts'
 import type { StrengthResult } from './strength.ts'
 import type { Element, TenGod } from '../../core/ganzhi/index.ts'
 import type { Lang } from '../../i18n/lang.ts'
+import { thaiYear } from '../../i18n/thai.ts'
 import { BAZI_WORDS } from './words.ts'
 
 type Tone = 'good' | 'bad' | null
@@ -141,16 +142,16 @@ const EN: PlainLuckWords = {
   },
 }
 
-const TH_AREA: Record<PillarKey, string> = { year: 'ครอบครัวและผู้ใหญ่', month: 'งาน', day: 'บ้านและคู่ครอง', hour: 'ลูกและแผนข้างหน้า' }
+const TH_AREA: Record<PillarKey, string> = { year: 'ครอบครัวและผู้ใหญ่', month: 'งาน', day: 'บ้านและชีวิตคู่', hour: 'ลูกและแผนข้างหน้า' }
 
 const TH_BAD: Record<Bad, string> = {
-  shake: 'อาจพลิกผันครั้งใหญ่',
-  change: 'มีการเปลี่ยนแปลง',
-  friction: 'มีปากเสียงหรือติดขัดเรื่องกฎ',
-  hurt: 'มีเรื่องให้น้อยใจ',
-  break: 'แผนสะดุด',
-  disagree: 'เห็นไม่ตรงกัน',
-  repeat: 'เรื่องเก่าวนกลับมา',
+  shake: 'อาจเปลี่ยนแปลงครั้งใหญ่',
+  change: 'อาจเปลี่ยนแปลง',
+  friction: 'อาจเถียงกันหรือติดเรื่องเอกสาร',
+  hurt: 'อาจน้อยใจกัน',
+  break: 'แผนอาจสะดุด',
+  disagree: 'อาจเห็นไม่ตรงกัน',
+  repeat: 'เรื่องเก่าอาจกลับมา',
 }
 
 const thList = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(' ')} และ${xs[xs.length - 1]}`)
@@ -160,11 +161,11 @@ function thEvents(f: PlainFacts): string {
   const out: string[] = []
   if (g.bad.length) out.push(`ระวัง${thList(g.bad.map((b) => `เรื่อง${TH_AREA[b.area]} (${b.kinds.map((k) => TH_BAD[k]).join(' ')})`))}`)
   if (g.self) out.push('อย่ากดดันตัวเองมากไป')
-  if (g.help.length) out.push(`มีคนช่วยในเรื่อง${thList(g.help.map((k) => TH_AREA[k]))}`)
+  if (g.help.length) out.push(`มีคนช่วยเรื่อง${thList(g.help.map((k) => TH_AREA[k]))}`)
   return out.join(' ')
 }
 
-const thTone = (t: Tone) => (t === 'good' ? ' ช่วงนี้ไปได้ดี' : t === 'bad' ? ' ช่วงนี้ต้องเหนื่อยกว่าปกติ' : '')
+const thTone = (t: Tone) => (t === 'good' ? ' และไปได้ดี' : t === 'bad' ? ' แต่ต้องเหนื่อยกว่าปกติ' : '')
 const thBoth = (t: Tone) => (t === 'good' ? 'ทั้งสองช่วงไปได้ดี' : 'ทั้งสองช่วงต้องเหนื่อยกว่าปกติ')
 
 function thHalves(a: string, b: string, ta: Tone, tb: Tone, first: string, second: string): string {
@@ -194,7 +195,7 @@ const TH: PlainLuckWords = {
     const theme = BAZI_WORDS.th.rolePlain
     const a = theme[f.stemGod].theme
     const b = theme[f.branchGod].theme
-    const head = a === b ? `ปี ${o.from} ถึง ${o.to} เด่นเรื่อง${a}${thTone(f.stemTone ?? f.branchTone)}` : thHalves(a, b, f.stemTone, f.branchTone, `ปี ${o.from} ถึง ${o.mid - 1} `, `ส่วนปี ${o.mid} ถึง ${o.to} `)
+    const head = a === b ? `ปี ${thaiYear(o.from)} ถึง ${thaiYear(o.to)} เด่นเรื่อง${a}${thTone(f.stemTone ?? f.branchTone)}` : thHalves(a, b, f.stemTone, f.branchTone, `ปี ${thaiYear(o.from)} ถึง ${thaiYear(o.mid - 1)} `, `ส่วนปี ${thaiYear(o.mid)} ถึง ${thaiYear(o.to)} `)
     return [head, thEvents(f)].filter(Boolean).join(' ')
   },
 }

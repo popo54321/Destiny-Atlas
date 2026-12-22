@@ -15,17 +15,17 @@ const days = (t: { from: YMD; to: YMD }) => (t.from.month === t.to.month ? `${t.
 
 export const THAI_YA_TH: ThaiYaWords = {
   title: (p) => `ช่วงนี้เด่นเรื่อง${MAHA[p].theme}`,
-  period: (p, tone) => `${tone === 'good' ? 'เรื่องพวกนี้เป็นใจให้คุณ' : tone === 'hard' ? 'เรื่องพวกนี้ต้องระวังกว่าปกติ ค่อยๆ ทำและทำให้ง่ายไว้' : 'ช่วงนี้กลางๆ'} ${MAHA[p].tip}`,
+  period: (p, tone) => `${tone === 'good' ? 'เรื่องพวกนี้มักไปได้ดี' : tone === 'hard' ? 'เรื่องพวกนี้ต้องระวังกว่าปกติ ค่อยๆ ทำ อย่าทำให้ยุ่งยาก' : 'ดวงช่วงนี้กลางๆ'} ${MAHA[p].tip}`,
   before: (p, until) => `จนถึงวันที่ ${dayMonth(until)} ยังเป็นเรื่อง${MAHA[p].theme}`,
   after: (p, from) => `ตั้งแต่วันที่ ${dayMonth(from)} เปลี่ยนเป็นเรื่อง${MAHA[p].theme}`,
   periodTerm: (p, place) => `อนุทักษา: ช่วงของ${THAI_TH.dayPlanetName(p)} ซึ่งเป็น${place}ของคุณ`,
-  yearTitle: (f) => `ขึ้นปีใหม่ของชีวิต ปีนี้เด่นเรื่อง${MAHA[f.planet].theme}`,
+  yearTitle: (f) => `อายุย่างปีใหม่ ปีนี้เด่นเรื่อง${MAHA[f.planet].theme}`,
   yearText: (f) => `${MAHA[f.planet].tip} เรื่องที่มักไปได้ดีในปีนี้คือ${MAHA[f.sri].theme} ส่วนที่ควรระวังคือ${MAHA[f.bad].theme}`,
   yearTerm: (f) => `ทักษาจร อายุย่าง ${f.age} ปี: ${planet(f.planet)}เป็นบริวารจร ${planet(f.sri)}เป็นศรีจร ${planet(f.bad)}เป็นกาลกิณีจร`,
   lifeTitle: (p) => `ชีวิตเข้าช่วงใหม่ เด่นเรื่อง${MAHA[p].theme}`,
   lifeText: (p, end) => `ช่วงนี้ไปจนถึง ${date(end)} ${MAHA[p].tip}`,
   lifeTerm: (p) => `${planet(p)}เข้าเสวยอายุ (มหาทักษา)`,
-  trigger: (t) => `${days(t)} อาจมีข่าวหรือเรื่องเปลี่ยนแปลงเกี่ยวกับ${list(t.houses.map((h) => THAI_TH.houseLower(h)))}`,
+  trigger: (t) => `${days(t)} ให้ใส่ใจเรื่อง${list(t.houses.map((h) => THAI_TH.houseLower(h))).replace(/^เรื่อง/, '')} อาจมีข่าวหรือมีอะไรเปลี่ยน`,
   term: (t) => {
     const hits = [
       { verb: 'กุม', pts: t.joins.map(thaiPoint) },

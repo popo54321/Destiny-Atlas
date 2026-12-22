@@ -1,4 +1,5 @@
 // The Thai words of the Bazi calendar. The English is in calendarWords.ts.
+import { thaiYear } from '../../i18n/thai.ts'
 import type { BaziCalendarWords } from './calendarWords.types.ts'
 
 export const TH: BaziCalendarWords = {
@@ -9,7 +10,7 @@ export const TH: BaziCalendarWords = {
   lunarDayDayPillar: (lunar, pillarText) => `วันจันทรคติ ${lunar} เสาวัน ${pillarText}`,
   defaultsChartCleared: (x) => `กลับเป็นค่าเริ่มต้นแล้ว ลบดวงที่พิมพ์ไว้ (${x}) แล้ว`,
   defaultsRestored: 'กลับเป็นค่าเริ่มต้นแล้ว',
-  copiedAsMarkdownPaste: (_x, x2) => `คัดลอก${x2}เป็น Markdown แล้ว วางลงใน Claude ได้เลย`,
+  copiedAsMarkdownPaste: (_x, x2) => `คัดลอก${x2}แล้ว เอาไปวางใน AI ได้เลย`,
   baziCalendar: 'ปฏิทินดวงจีน 萬年曆',
   year: 'ปี',
   month: 'เดือน',
@@ -21,10 +22,10 @@ export const TH: BaziCalendarWords = {
   useMyChart: 'ใช้ดวงของฉัน',
   resetToDefaults: 'กลับไปค่าเริ่มต้น',
   undo: 'ย้อนกลับ',
-  yearOutOfRange: (MIN_YEAR, MAX_YEAR) => `ปีต้องอยู่ระหว่าง ${MIN_YEAR} ถึง ${MAX_YEAR}`,
+  yearOutOfRange: (MIN_YEAR, MAX_YEAR) => `ปีต้องอยู่ระหว่าง ${thaiYear(Number(MIN_YEAR))} ถึง ${thaiYear(Number(MAX_YEAR))}`,
   copyMonthForClaude: 'คัดลอกเดือนนี้ไปให้ Claude',
   copyYearForClaude: 'คัดลอกทั้งปีไปให้ Claude',
-  downloadYearAsCsv: 'ดาวน์โหลดทั้งปีดาวน์โหลดเป็นไฟล์ตาราง (CSV)',
-  solarTerms: (year) => `ยี่สิบสี่สารท ปี ${year}`,
+  downloadYearAsCsv: 'ดาวน์โหลดทั้งปีเป็นไฟล์ตาราง (CSV)',
+  solarTerms: (year) => `ยี่สิบสี่สารท ปี ${thaiYear(Number(year))}`,
   startsMonth: (monthBranch) => `เริ่มเดือน ${monthBranch}`,
 }

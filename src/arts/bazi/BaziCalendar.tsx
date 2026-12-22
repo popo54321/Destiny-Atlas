@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import MonthStep from '../../calendar/MonthStep.tsx'
+import { yearIn } from '../../i18n/dates.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import '../../calendar/calendar.css'
 import {
@@ -59,7 +60,7 @@ function parseChartText(text: string, lang: Lang): { chart?: NatalChart; error?:
     const [year, month, day, hour] = parts
     return { chart: parseChart({ year, month, day, hour }) }
   } catch (e) {
-    return { error: tr({ en: (e as Error).message, th: `อ่านดวงที่ใส่ไม่ได้ ลองตรวจตัวอักษรจีนอีกครั้ง (${(e as Error).message})` }, lang) }
+    return { error: tr({ en: (e as Error).message, th: `ดวงที่ใส่มาไม่ถูกต้อง ลองตรวจตัวอักษรจีนอีกครั้ง (${(e as Error).message})` }, lang) }
   }
 }
 
@@ -298,7 +299,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
       <MonthStep year={s.year} month={s.month} onChange={(ym) => update(ym)} />
       <div className="controls">
         <label>
-          {pick(W, lang).year} <NumberInput value={s.year} min={MIN_YEAR} max={MAX_YEAR} size={6} onValue={(year) => update({ year })} />
+          {pick(W, lang).year} <NumberInput value={yearIn(s.year, lang)} min={yearIn(MIN_YEAR, lang)} max={yearIn(MAX_YEAR, lang)} size={6} onValue={(y) => update({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
           {pick(W, lang).month}
@@ -359,7 +360,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
           {tr(
             {
               en: `Using your chart ${myChartText(my!)}. Green days suit you, red days are harder; tap a day for the almanac and why.`,
-              th: `ใช้ดวงของคุณ ${myChartText(my!)} วันสีเขียวเข้ากับคุณ วันสีแดงจะหนักกว่า กดที่วันเพื่อดูปฏิทินจีนและเหตุผล`,
+              th: `ใช้ดวงของคุณ ${myChartText(my!)} วันสีเขียวเข้ากับคุณ วันสีแดงต้องระวัง กดที่วันเพื่อดูปฏิทินจีนและเหตุผล`,
             },
             lang,
           )}

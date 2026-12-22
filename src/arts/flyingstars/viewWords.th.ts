@@ -4,7 +4,7 @@ import type { FlyingstarsViewWords } from './viewWords.types.ts'
 export const TH: FlyingstarsViewWords = {
   fengShuiFlyingStars: 'ฮวงจุ้ยดาวเหิน',
   yourHomes: 'บ้านของคุณ',
-  saveThePlacesYou: 'บันทึกที่ที่คุณใช้เวลาอยู่ เช่น บ้านและที่ทำงาน ข้อมูลเก็บไว้ในเบราว์เซอร์นี้ เฉพาะของคนนี้เท่านั้น',
+  saveThePlacesYou: 'บันทึกบ้านหรือที่ทำงาน ข้อมูลเก็บไว้ในเครื่องนี้ แยกตามแต่ละคน',
   office: 'ที่ทำงาน',
   home: 'บ้าน',
   addAHome: 'เพิ่มบ้าน',

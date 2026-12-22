@@ -1,5 +1,6 @@
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
+import { yearIn } from '../../i18n/dates.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import {
   BAD_MANSIONS,
@@ -211,7 +212,7 @@ function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): R
   out.push({
     id: `${id}-year`,
     title: w.year.title(h.name, now.year),
-    native: `${now.year} 流年`,
+    native: `${yearIn(now.year, lang)} 流年`,
     tone: 'mixed',
     paragraphs: [afflictionLine(yo, 'year', w), w.year.intro],
     bullets: overlayLines(c, yo, running, w, lang),
@@ -232,7 +233,7 @@ function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): R
   out.push({
     id: `${id}-next`,
     title: w.next.title(h.name, now.year + 1),
-    native: `${now.year + 1} 流年`,
+    native: `${yearIn(now.year + 1, lang)} 流年`,
     paragraphs: [
       afflictionLine(ny, 'year', w),
       w.next.p({ five: n.five, two: n.two, m5: c.mountainStars[n.five], f5: c.facingStars[n.five], m2: c.mountainStars[n.two], f2: c.facingStars[n.two], avoid: nextAvoid }),

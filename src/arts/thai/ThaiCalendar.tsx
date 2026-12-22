@@ -5,6 +5,7 @@ import { KEYS, useMonthState } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
+import { yearIn } from '../../i18n/dates.ts'
 import { DAY_PLANET_EN, DAY_PLANET_TH, S, SIGN_EN, THAI_DIGIT, lunarEn, thaiChart, type DayPlanet } from './thai.ts'
 import { dayScore, kalaClash, rahuNight, taksaFeel, thaiMonth, thaiTime, yamAttakan, type ThaiDay } from './thaiDays.ts'
 import { KALA_TEXT, TAKSA_TEXT } from './texts.ts'
@@ -105,7 +106,7 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
       <MonthStep year={ym.year} month={ym.month} onChange={set} />
       <div className="controls">
         <label>
-          {pick(W).year} <NumberInput value={ym.year} min={1800} max={2200} size={6} onValue={(year) => set({ year })} />
+          {pick(W).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
           {pick(W).month}
@@ -130,7 +131,7 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
       {me && (
         <p className="small muted">
           {th
-            ? `สำหรับ${me.name} (คนเกิด${w.weekday[me.planet].day}) ขอบสีเขียวคือวันศรี เดช และมนตรีในทักษา ขอบสีแดงคือวันกาลกิณี`
+            ? `สำหรับ ${me.name} (คนเกิด${w.weekday[me.planet].day}) ขอบสีเขียวคือวันศรี เดช และมนตรีในทักษา ขอบสีแดงคือวันกาลกิณี`
             : `For ${me.name} (${w.weekday[me.planet].day}-born): a green edge marks your Fortune, Power and Support weekdays in ทักษา, a red edge your Misfortune weekday.`}
         </p>
       )}

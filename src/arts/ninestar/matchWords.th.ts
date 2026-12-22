@@ -4,7 +4,7 @@ import type { NineStarMatchPlainWords, NineStarMatchWords } from './matchWords.t
 import { TH as NS } from './words.th.ts'
 
 const REL: Record<Relation, (a: string, b: string) => string> = {
-  same: () => 'ธาตุเดียวกัน (比和) เข้ากันง่ายและคุ้นเคย แต่มีจุดบอดเหมือนกัน',
+  same: () => 'ธาตุเดียวกัน (比和) เข้ากันง่าย แต่มีข้อเสียเหมือนกัน',
   'supports-you': (a, b) => `เป็น 相生 คู่ที่ดีที่สุดในเก้าดาว ธาตุของ ${b} หนุนธาตุของ ${a}`,
   'you-support': (a, b) => `เป็น 相生 คู่ที่ดีที่สุดในเก้าดาว ธาตุของ ${a} หนุนธาตุของ ${b}`,
   'you-control': (a, b) => `เป็น 相剋 ธาตุของ ${a} ข่มธาตุของ ${b} ${a} จึงอาจเผลอเป็นฝ่ายคุม`,
@@ -15,16 +15,16 @@ export const NINESTAR_MATCH_TH: NineStarMatchWords = {
   starName: (s) => `${STARS[s].ja} (${NS.starEn[s]})`,
   rel: REL,
   starLine: (label, x, y, rel) => `${label} ${x} กับ ${y} ${rel}`,
-  mainStars: 'ดาวประจำปีเกิด (本命星 ท่าทีที่มีต่อโลก)',
+  mainStars: 'ดาวประจำปีเกิด (本命星 เวลาอยู่กับคนอื่น)',
   monthStars: 'ดาวประจำเดือนเกิด (月命星 นิสัยข้างใน)',
 }
 
 export const NINESTAR_MATCH_PLAIN_TH: NineStarMatchPlainWords = {
-  starWhere: { main: 'เวลาอยู่กับคนอื่น', month: 'ในนิสัยข้างใน' },
+  starWhere: { main: 'เวลาอยู่กับคนอื่น', month: 'นิสัยข้างใน' },
   rel: {
-    same: () => 'คล้ายกัน เข้ากันง่ายและคุ้นเคย แต่มีจุดบอดเหมือนกัน',
-    'supports-you': (a, b) => `${b} คอยหนุนและเติมแรงให้ ${a}`,
-    'you-support': (a, b) => `${a} คอยหนุนและเติมแรงให้ ${b}`,
+    same: () => 'คล้ายกัน เข้ากันง่าย แต่มีข้อเสียเหมือนกัน',
+    'supports-you': (a, b) => `${b} คอยช่วยและให้กำลังใจ ${a}`,
+    'you-support': (a, b) => `${a} คอยช่วยและให้กำลังใจ ${b}`,
     'you-control': (a, b) => `${a} อาจเผลอข่ม ${b}`,
     'controls-you': (a, b) => `${b} อาจเผลอข่ม ${a} จน ${a} รู้สึกถูกกดดัน`,
   },

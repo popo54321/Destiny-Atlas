@@ -190,7 +190,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
               กิ่งช่องว่าง 空亡: นับจากเสาวัน <span className="cn">{a.kongWang.byDay.join('')}</span> นับจากเสาปี{' '}
               <span className="cn">{a.kongWang.byYear.join('')}</span>
               {a.kongWang.hits.length > 0 &&
-                ` ช่องว่างในดวงของคุณ: ${thaiList(a.kongWang.hits.map((h) => `${PILLAR(h.pillar)} ${h.branch} (นับจากเสา${w.pillarCap[h.by]})`))} สิ่งที่เสาที่ตกช่องว่างสัญญาไว้มักรู้สึกว่างเปล่า จนกว่าจะมีการชงหรือการประสานมาเติม`}
+                ` ช่องว่างในดวงของคุณ: ${thaiList(a.kongWang.hits.map((h) => `${PILLAR(h.pillar)} ${h.branch} (นับจากเสา${w.pillarCap[h.by]})`))} เรื่องของเสาที่ตกช่องว่างมักมาช้า จนกว่าจะมีการชงหรือการประสานมาเติม`}
             </p>
           ) : (
             <p className="small muted">

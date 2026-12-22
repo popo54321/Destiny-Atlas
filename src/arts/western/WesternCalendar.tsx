@@ -5,6 +5,7 @@ import NumberInput from '../../shared/NumberInput.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import { POINT_GLYPH, SIGN_GLYPH, placePoint, BODIES, type Point } from '../../astro/ephemeris.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
+import { yearIn } from '../../i18n/dates.ts'
 import { transits, westernChart } from './western.ts'
 import { planetaryHours, retroPeriods, westernMonth, type WDay, type WEvent } from './westernDays.ts'
 import { WESTERN_WORDS, type Key, type WesternWords } from './words.ts'
@@ -65,7 +66,7 @@ export default function WesternCalendar({ day: hook }: { day?: CalendarDayHook }
       <MonthStep year={ym.year} month={ym.month} onChange={set} />
       <div className="controls">
         <label>
-          {pick(W).year} <NumberInput value={ym.year} min={1800} max={2200} size={6} onValue={(year) => set({ year })} />
+          {pick(W).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
           {pick(W).month}
@@ -83,7 +84,7 @@ export default function WesternCalendar({ day: hook }: { day?: CalendarDayHook }
           <>
             {' '}
             {lang === 'th'
-              ? `วันที่ดาวจันทร์อยู่ราศีอาทิตย์ของคุณ (${w.sign[sunSign]})${ascSign ? ` หรือราศีลัคนา (${w.sign[ascSign]})` : ''} จะขีดเส้นใต้ไว้ วันแบบนี้คุณมักรู้สึกเป็นตัวเองและมีคนสังเกตเห็นมากขึ้น`
+              ? `วันที่ดาวจันทร์อยู่ราศีอาทิตย์ของคุณ (${w.sign[sunSign]})${ascSign ? ` หรือราศีลัคนา (${w.sign[ascSign]})` : ''} จะขีดเส้นใต้ไว้ วันแบบนี้คุณมักเป็นตัวของตัวเอง และคนสังเกตเห็นคุณมากขึ้น`
               : `Days when the Moon is in your Sun sign (${sunSign})${ascSign ? ` or rising sign (${ascSign})` : ''} are underlined: you tend to feel more yourself and noticed.`}
           </>
         )}
@@ -158,7 +159,7 @@ export function WesternDayDetail({ d, me, w }: { d: WDay; me: ReturnType<typeof 
             <li key={i}>
               {hm(e.at)}: {eventText(e, w)}
               {e.kind === 'phase' ? (en ? `, ${w.quarter[e.quarter].text}.` : ` ${w.quarter[e.quarter].text}`) : ''}
-              {e.kind === 'ingress' && e.body !== 'Moon' ? (en ? `: ${w.pointText[e.body].role} takes on the style of ${e.to}.` : ` เรื่อง${w.pointText[e.body].role}จะออกมาในแบบของ${w.sign[e.to]}`) : ''}
+              {e.kind === 'ingress' && e.body !== 'Moon' ? (en ? `: ${w.pointText[e.body].role} takes on the style of ${e.to}.` : ` ช่วงนี้เรื่อง${w.pointText[e.body].role}จะเป็นแบบ${w.sign[e.to]}`) : ''}
               {e.kind === 'station'
                 ? en
                   ? e.direct
@@ -166,7 +167,7 @@ export function WesternDayDetail({ d, me, w }: { d: WDay; me: ReturnType<typeof 
                     : ': its matters slow down and come back for review.'
                   : e.direct
                     ? ' เรื่องที่ดาวนี้ดูแลเริ่มเดินหน้าอีกครั้ง'
-                    : ' เรื่องที่ดาวนี้ดูแลจะช้าลงและวนกลับมาให้ทบทวน'
+                    : ' เรื่องที่ดาวนี้ดูแลจะช้าลง และต้องกลับมาทบทวน'
                 : ''}
             </li>
           ))}
@@ -174,7 +175,7 @@ export function WesternDayDetail({ d, me, w }: { d: WDay; me: ReturnType<typeof 
       )}
       {me && (
         <>
-          <h4>{en ? `Slow planets touching ${me.name === 'you' ? 'your' : `${me.name}'s`} chart` : `ดาวเคลื่อนช้าที่ทำมุมกับดวงของ${me.name === 'you' ? 'คุณ' : me.name}`}</h4>
+          <h4>{en ? `Slow planets touching ${me.name === 'you' ? 'your' : `${me.name}'s`} chart` : `ดาวเคลื่อนช้าที่ทำมุมกับดวงของ${me.name === 'you' ? 'คุณ' : ` ${me.name}`}`}</h4>
           {trs.length ? (
             <ul className="small">
               {trs.map((a, i) => (
@@ -196,7 +197,7 @@ export function WesternDayDetail({ d, me, w }: { d: WDay; me: ReturnType<typeof 
           <p className="small muted">
             {en
               ? `An old European and Arabic tradition: each daylight and night-time hour (a twelfth of the time from sunrise to sunset, or sunset to sunrise) is ruled by a planet. Worked out for ${me?.place ? 'your birth place' : 'Bangkok'}.`
-              : `ตำราเก่าของยุโรปและอาหรับ แบ่งกลางวัน (พระอาทิตย์ขึ้นถึงตก) และกลางคืน (ตกถึงขึ้น) ออกเป็นช่วงละ 12 ชั่วโมง แต่ละชั่วโมงมีดาวดวงหนึ่งเป็นเจ้า คำนวณตาม${me?.place ? 'สถานที่เกิดของคุณ' : 'กรุงเทพฯ'}`}
+              : `ตำราเก่าของยุโรปและอาหรับ แบ่งกลางวัน (พระอาทิตย์ขึ้นถึงตก) และกลางคืน (ตกถึงขึ้น) เป็นอย่างละ 12 ช่วงเท่าๆ กัน แต่ละช่วงมีดาวประจำ คำนวณตาม${me?.place ? 'สถานที่เกิดของคุณ' : 'กรุงเทพฯ'}`}
           </p>
           <div className="hours">
             {hours.map((h) => (

@@ -1,4 +1,5 @@
 import { Lunar } from 'lunar-typescript'
+import { yearIn } from '../../i18n/dates.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { findPatterns } from './patterns.ts'
@@ -199,7 +200,7 @@ function yearTone(c: ZiweiChart, per: Period): 'favourable' | 'challenging' | 'm
   return s > 0 ? 'favourable' : s < 0 ? 'challenging' : 'mixed'
 }
 
-function yearSection(c: ZiweiChart, per: Period, id: string, thisYear: boolean, w: ZiweiWords): ReadingSection {
+function yearSection(c: ZiweiChart, per: Period, id: string, thisYear: boolean, w: ZiweiWords, lang: Lang): ReadingSection {
   const Y = w.year
   const p = c.palaces[per.year]
   const start = Lunar.fromYmd(per.lunarYear, 1, 1).getSolar()
@@ -218,7 +219,7 @@ function yearSection(c: ZiweiChart, per: Period, id: string, thisYear: boolean, 
   const ji = c.palaces[per.yearHua[3].pos]
   const plain = [Y.plain1({ start: fmt(start), end: fmt(end), period: w.plainPeriod(p.name), tone }), Y.plain2(area(lu, w), area(ji, w), w.plainCare(ji.name))]
   if (per.minor !== undefined && per.minor !== per.year) plain.push(Y.plainMinor(area(c.palaces[per.minor], w)))
-  return { id, title: Y.title(thisYear, gz), native: `流年 ${per.lunarYear}`, paragraphs, tone, plainTitle: Y.plainTitle(thisYear), plain }
+  return { id, title: Y.title(thisYear, gz), native: `流年 ${yearIn(per.lunarYear, lang)}`, paragraphs, tone, plainTitle: Y.plainTitle(thisYear), plain }
 }
 
 export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang = 'en'): Reading {
@@ -325,8 +326,8 @@ export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang
       plain: [D.childPlain(firstDecadeYear, area(c.palaces[per.decade.pos], w))],
     })
   }
-  sections.push(yearSection(c, per, 'year', true, w))
-  sections.push(yearSection(c, periodFor(c, now.year + 1), 'nextyear', false, w))
+  sections.push(yearSection(c, per, 'year', true, w, lang))
+  sections.push(yearSection(c, periodFor(c, now.year + 1), 'nextyear', false, w, lang))
 
   const A = w.advice
   const lu = c.palaces.find((p) => p.stars.some((s) => s.hua === '祿'))!

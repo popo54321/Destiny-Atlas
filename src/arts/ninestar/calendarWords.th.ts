@@ -7,9 +7,9 @@ export const TH: NinestarCalendarWords = {
   and: 'และ',
   year: 'ปี',
   month: 'เดือน',
-  yearRange: 'ปฏิทินนี้ครอบคลุมปี 1901 ถึง 2099',
+  yearRange: 'ปฏิทินนี้ครอบคลุมปี 2444 ถึง 2642',
   yourDirectionsThisMonth: 'ทิศของคุณเดือนนี้',
   forYou: 'สำหรับคุณ:',
-  dayBoardForShort: 'ผังประจำวัน (สำหรับเดินทางใกล้ๆ และธุระ)',
+  dayBoardForShort: 'ผังประจำวัน (สำหรับทำธุระและเดินทางใกล้ๆ)',
   lunar: 'จันทรคติ',
 }

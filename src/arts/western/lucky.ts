@@ -38,14 +38,14 @@ function westernLuck(sunSign: number, ascSign: number | null): ArtLuck {
   ]
   if (ascSign !== null && W_RULER[ascSign] !== sr) {
     const ar = W_RULER[ascSign]
-    rows.push({ occasion: { en: 'First impressions, your rising sign', th: 'ภาพลักษณ์ภายนอก ตามลัคนา' }, colours: W_COLOURS[ar], why: { en: `${W_SIGN[ascSign].en} rising is ruled by ${W_NAME[ar].en}`, th: `ลัคนาราศี${W_SIGN[ascSign].th}มีดาว${W_NAME[ar].th}เป็นเจ้าราศี` } })
+    rows.push({ occasion: { en: 'First impressions, your rising sign', th: 'ความประทับใจแรก ตามลัคนา' }, colours: W_COLOURS[ar], why: { en: `${W_SIGN[ascSign].en} rising is ruled by ${W_NAME[ar].en}`, th: `ลัคนาราศี${W_SIGN[ascSign].th}มีดาว${W_NAME[ar].th}เป็นเจ้าราศี` } })
   }
-  rows.push({ occasion: { en: 'Love and charm', th: 'ความรัก เสน่ห์' }, colours: W_COLOURS.Venus, why: { en: 'Venus rules love in every chart', th: 'ดาวศุกร์ดูแลเรื่องความรักในทุกดวง' } })
-  rows.push({ occasion: { en: 'Money and growth', th: 'การเงิน การเติบโต' }, colours: W_COLOURS.Jupiter, why: { en: 'Jupiter, the greater benefic, rules increase', th: 'ดาวพฤหัส ดาวศุภเคราะห์ใหญ่ ดูแลความงอกเงย' } })
+  rows.push({ occasion: { en: 'Love and charm', th: 'ความรักและเสน่ห์' }, colours: W_COLOURS.Venus, why: { en: 'Venus rules love in every chart', th: 'ดาวศุกร์ดูแลเรื่องความรักในทุกดวง' } })
+  rows.push({ occasion: { en: 'Money and growth', th: 'การเงินและความก้าวหน้า' }, colours: W_COLOURS.Jupiter, why: { en: 'Jupiter, the greater benefic, rules increase', th: 'ดาวพฤหัสเป็นดาวดีดวงใหญ่ ดูแลเรื่องโชคลาภและความก้าวหน้า' } })
   return {
     art: 'western',
     title: { en: 'Western planet colours', th: 'สีตามดาวแบบตะวันตก' },
-    basis: { en: 'From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.', th: 'มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล ตรงนี้จึงไม่มีเลข' },
+    basis: { en: 'From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.', th: 'มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้' },
     rows,
   }
 }

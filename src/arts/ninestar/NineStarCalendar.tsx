@@ -8,6 +8,7 @@ import { STARS, board, dayDirections, monthPeriod, nineStarChart, nineStarMonth,
 import { starName } from './reading.ts'
 import { CHOKU_TEXT, MARK_TEXT, ROKUYO_TEXT, SPELL_TEXT } from './texts.ts'
 import { NINESTAR_WORDS, type NineStarWords } from './words.ts'
+import { yearIn } from '../../i18n/dates.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { CHOKU_TH, MARK_SHORT, MARK_TH, NS_CAL, ROKUYO_SHORT, ROKUYO_TH, SPELL_SHORT, SPELL_TH, cellWord } from './plainCalendar.ts'
 import Tech from '../../calendar/Tech.tsx'
@@ -70,7 +71,7 @@ export default function NineStarCalendar({ day: hook }: { day?: CalendarDayHook 
       <MonthStep year={ym.year} month={ym.month} onChange={set} />
       <div className="controls">
         <label>
-          {pick(W, lang).year} <NumberInput value={ym.year} min={1800} max={2200} size={6} onValue={(year) => set({ year })} />
+          {pick(W, lang).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
           {pick(W, lang).month}
@@ -86,7 +87,7 @@ export default function NineStarCalendar({ day: hook }: { day?: CalendarDayHook 
         {th ? (
           <>
             แต่ละวันบอกดาวประจำวัน (日家九星) 六曜 (รอบโชคหกวันที่คนญี่ปุ่นยังดูกันก่อนจัดงานแต่งและงานศพ) และวันพิเศษที่ดีหรือไม่ดี
-            {me && <> สำหรับ{me.name} ({STARS[me.chart.honmei].ja}) ขอบสีเขียวคือวันที่ดาวประจำวันหนุนดาวของคุณ ขอบสีแดงคือวันที่ดาวประจำวันกดดาวของคุณ</>}
+            {me && <> สำหรับ {me.name} ({STARS[me.chart.honmei].ja}) ขอบสีเขียวคือวันที่ดาวประจำวันหนุนดาวของคุณ ขอบสีแดงคือวันที่ดาวประจำวันกดดาวของคุณ</>}
           </>
         ) : (
           <>
@@ -130,7 +131,7 @@ export default function NineStarCalendar({ day: hook }: { day?: CalendarDayHook 
                 <Board board={p.board} title={th ? `เดือน ${p.branch} ${STARS[p.center].ja} อยู่กลาง` : `${p.branch} month, ${STARS[p.center].ja} centre`} mine={me.chart.honmei} dirs={p.dirs} />
                 <p className="small">
                   {th
-                    ? `ดาวของคุณอยู่วัง${w.palaceTheme[p.mine].name}: ${w.palaceTheme[p.mine].text} ทิศดีที่สุด: ${best.length ? w.list(best) : 'ไม่มี'} ควรเลี่ยง: ${w.list(bad)}`
+                    ? `ดาวของคุณอยู่ช่อง${w.palaceTheme[p.mine].name}: ${w.palaceTheme[p.mine].text} ทิศดีที่สุด: ${best.length ? w.list(best) : 'ไม่มี'} ควรเลี่ยง: ${w.list(bad)}`
                     : `Your star is in the ${w.palaceTheme[p.mine].name}: ${w.palaceTheme[p.mine].text}. Best directions: ${best.join(', ') || 'none'}. Avoid: ${bad.join(', ')}.`}
                 </p>
               </div>
@@ -152,7 +153,7 @@ export function DayDetail({ d, me, w, lang }: { d: DayInfo; me?: NineStarChart; 
   return (
     <section className="detail">
       <h3>
-        {d.date.day} {MONTHS[lang][d.date.month - 1]} {d.date.year}
+        {d.date.day} {MONTHS[lang][d.date.month - 1]} {yearIn(d.date.year, lang)}
       </h3>
       <p className={rs?.tone === 'good' ? 'good-text' : rs?.tone === 'bad' ? 'bad-text' : ''}>
         <b>{tr(rs?.word ?? { en: d.rokuyo }, lang)}:</b> {r.text}{dot} <span className="cal-term">{pc.sixDay} {d.rokuyo} ({r.en})</span>
