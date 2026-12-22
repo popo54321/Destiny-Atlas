@@ -13,3 +13,8 @@
 .seven-grid ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(4rem, 1fr)); gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
 .seven-grid li { display: grid; justify-items: center; padding: 0.3rem 0.1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card); }
 .seven-grid li span { font-size: 0.8rem; color: var(--muted); }
+.year-pick { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.year-pick .btn { min-height: 44px; }
+.old-verse { margin: 0; padding: 0.5rem 0.8rem; border-left: 4px solid var(--border); }
+.old-verse p { margin: 0; font-size: 1.15rem; }
+.verse-says { font-family: var(--display); font-size: 1.25rem; color: var(--heading); }

@@ -45,6 +45,30 @@ const EN: SmallWords = {
     ],
     count: 'The number goes from 1 to 13 and the name through twenty signs, so each pair comes back after 260 days. Dates are matched the usual way, with 21 December 2012 as 4 Ajpu. The calendar date where you were born is used.',
   },
+  book: {
+    title: 'Korea’s New Year fortune book',
+    note: 'Your verse for the year, from your birthday',
+    intro: 'Around the New Year, many Koreans look up their verse in this old book. Your birthday finds it, so nothing is drawn or thrown and your birth time isn’t needed.',
+    pickYear: 'Year to read',
+    yearHead: (y) => `Your verse for ${y}`,
+    from: (date) => `The Korean year starts at Seollal, the lunar New Year: ${date}.`,
+    doTitle: 'What to do with it',
+    tone: { good: 'A good year', mixed: 'A bit of both', care: 'Take a little care' },
+    howTitle: 'The old verse, and how it was found',
+    verse: 'The verse in old Chinese, and how Koreans read it aloud',
+    how: (r) => `Your birthday in the Korean lunar calendar is day ${r.day} of month ${r.month}, and that year you are ${r.age} by the traditional Korean count. Age and year give ${r.upper}, the month gives ${r.middle} and the day gives ${r.lower}, so your verse is number ${r.code} in the book.`,
+    ages: 'The traditional count makes you 1 at birth and a year older every New Year.',
+    shortMonth: 'You were born on day 30, but the month has only 29 days in this year, so day 29 is used.',
+    leapMonth: 'You were born in a leap month, an extra month some lunar years have. It is read as the ordinary month with the same number.',
+    aboutTitle: 'About the book',
+    about: [
+      'It is called Tojeong Bigyeol (토정비결). It carries the name of the scholar Yi Ji-ham (1517–1578), but the book only turns up in the middle of the 1800s, so he probably didn’t write it.',
+      'It has 144 verses, one for a whole year. The wording changes a little from one printing to another.',
+      'Many books and websites today add a verse for every month. Those were written after 1945, so they are left out here.',
+      'The meanings and the advice are in the app’s own words.',
+    ],
+    belief: 'This is a New Year custom for fun. If the verse is a gloomy one, take it as a reminder to be careful.',
+  },
 }
 
 export const SMALL_WORDS = { en: EN, th: TH }

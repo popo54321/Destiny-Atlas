@@ -1,4 +1,6 @@
 // The shape of the words in words.ts and words.th.ts, as a type only.
+import type { VerseTone } from '../../sections/small/tojeong.ts'
+
 export interface SmallWords {
   sources: string
   seven: {
@@ -39,5 +41,25 @@ export interface SmallWords {
     respectTitle: string
     respect: readonly string[]
     count: string
+  }
+  book: {
+    title: string
+    note: string
+    intro: string
+    /** The group of year buttons. */
+    pickYear: string
+    yearHead: (year: number) => string
+    from: (date: string) => string
+    doTitle: string
+    tone: Record<VerseTone, string>
+    howTitle: string
+    verse: string
+    how: (r: { month: number; day: number; age: number; upper: number; middle: number; lower: number; code: number }) => string
+    ages: string
+    shortMonth: string
+    leapMonth: string
+    aboutTitle: string
+    about: readonly string[]
+    belief: string
   }
 }

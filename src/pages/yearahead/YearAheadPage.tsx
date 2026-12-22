@@ -2,9 +2,9 @@
 // cycle, with the dates in the window when something bigger turns over. Answer first (ROADMAP J18):
 // the year in one card, then twelve months closed to a line each, to tap open; the choices sit
 // behind "Adjust".
-import { useLens } from '../../shared/lens/lens.ts'
+import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
-import { useMemo, useState } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
 import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
 import './yearahead.css'
@@ -30,6 +30,12 @@ import { monthRows, overallSentence } from '../../shared/agree/rows.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import PrintYear from './PrintYear.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
+import { Fold } from '../../shared/answer/Fold.tsx'
+import { SMALL_WORDS } from '../small/words.ts'
+import type { YMD } from '../../core/time/date.ts'
+
+/** Korea's New Year fortune book, with its 144 verses, fetched when it is opened. */
+const KoreanYearBook = lazy(() => import('../small/KoreanYearBook.tsx'))
 
 const toneWord = (t: Tone) => tr(YEAR_TONE_WORD[t])
 
@@ -330,6 +336,21 @@ function ClashYearLink({ go }: { go?: (tab: string) => void }) {
   )
 }
 
+/** 토정비결 (ROADMAP J45), with Korea in the choice of what to see, and already open when Korea is all of it. */
+function KoreanBookFold({ birth }: { birth: YMD }) {
+  const cultures = lensCultures(useLens().lens)
+  const w = pick(SMALL_WORDS).book
+  if (!cultures.includes('korean')) return null
+  const alone = cultures.length === 1
+  return (
+    <Fold key={String(alone)} title={w.title} note={w.note} className="ya-korean" startOpen={alone}>
+      <Suspense fallback={null}>
+        <KoreanYearBook birth={birth} />
+      </Suspense>
+    </Fold>
+  )
+}
+
 export default function YearAheadPage({ go }: Partial<TabProps>) {
   usePageArt(null)
   const who = usePerson()
@@ -435,6 +456,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
       {shownCount > 0 && <YearCard ya={ya} one={one} arts={shownArts} lang={lang} onPrint={() => setPrinting(true)} />}
+      <KoreanBookFold birth={who.chart.input.date} />
       <ClashYearLink go={go} />
 
       {silent.length > 0 && !hasMonths && <Silent arts={silent} timeKnown={person.timeKnown} lang={lang} />}
