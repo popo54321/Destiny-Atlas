@@ -43,8 +43,8 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
           <span className="small muted">
             {tr(
               {
-                en: `${d.agree} of ${d.arts.length} arts say good${d.against ? `, ${d.against} say avoid` : ''}`,
-                th: `${d.agree} จาก ${d.arts.length} ศาสตร์ว่าดี${d.against ? ` อีก ${d.against} ศาสตร์ว่าควรเลี่ยง` : ''}`,
+                en: `${d.agree} of ${d.arts.length} arts say good${d.against ? `, ${d.against} say it needs care` : ''}`,
+                th: `${d.agree} จาก ${d.arts.length} ศาสตร์ว่าดี${d.against ? ` อีก ${d.against} ศาสตร์ว่าต้องระวัง` : ''}`,
               },
               lang,
             )}
@@ -79,7 +79,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
               </span>
             ))}
           </div>
-          <button className="link-btn small" onClick={() => setOpen(!open)}>
+          <button className="link-btn small" aria-expanded={open} onClick={() => setOpen(!open)}>
             {open
               ? pickWords(W, lang).hideEachArtS
               : pickWords(W, lang).showEachArtS}

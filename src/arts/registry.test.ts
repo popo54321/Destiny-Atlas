@@ -77,8 +77,8 @@ describe('art registry', () => {
     expect(n('saju').exportLabel).toEqual(['Saju', '사주'])
     expect(n('saju').exportTh).toBe('ซาจู')
     expect(n('bazi').calendar.name.en).toBe('Chinese almanac')
-    expect(n('vedic').exportLabel[0]).toBe('Vedic')
-    expect(n('vedic').short.en).toBe('Hindu')
+    expect(n('vedic').exportLabel[0]).toBe('Indian')
+    expect(n('vedic').short.en).toBe('Indian')
   })
 
   it('gives every art a reader for Good days, Compatibility and Export, and the lucky arts their rules', () => {

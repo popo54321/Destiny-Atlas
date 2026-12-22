@@ -18,6 +18,8 @@ export interface MonthGridWords {
   holyNote: string
 
   // Chinese lunar calendar
+  /** Before a small date in an extra month: "leap 6.5". */
+  leapShort: string
   cnFull: (month: number, day: number, leap: boolean) => string
   cnFirst: string
   cnFifteenth: string

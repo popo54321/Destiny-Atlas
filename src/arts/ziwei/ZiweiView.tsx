@@ -2,6 +2,7 @@ import { shortDate } from '../../i18n/dates.ts'
 import { useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { BRANCHES } from '../../core/ganzhi/index.ts'
+import ChartHead from '../../reading/ChartHead.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import Board from './Board.tsx'
@@ -86,6 +87,8 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
   )
   return (
     <>
+      <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <ChartHead system="ziwei" />
       <section className="card zw-chart">
         <h2>
           {v.title} <span className="small muted">紫微斗數</span>
@@ -144,7 +147,6 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
           <p className="small muted">{w.schoolNote}</p>
         </details>
       </section>
-      <ReadingView reading={reading} title={pick(W).profileReading} />
       <CopyText text={ziweiText(chart, name, today)} />
     </>
   )

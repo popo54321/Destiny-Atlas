@@ -57,17 +57,27 @@ function inOrder(list: readonly Festival[], { culture, kind }: Pick, dates: (f: 
     .sort((a, b) => isoOf(a.date.start).localeCompare(isoOf(b.date.start)) || list.indexOf(a.f) - list.indexOf(b.f))
 }
 
+/** A festival that is on or coming, with how many days until the day that counts (0 while it is on). */
+export interface NextFestival {
+  f: Festival
+  date: FestivalDate
+  days: number
+}
+
 /**
- * The festival on now or coming up next, looking into next year if this year's are all over,
- * with how many days until the day that counts (0 while it is on). The monthly holy days are left
- * out, as one of them is nearly always next.
+ * Every festival on today, or else the next one with any others on the same day, looking into next year if
+ * this year's are all over. The monthly holy days are left out, as one of them is nearly always next.
  */
-export function nextFestival(list: readonly Festival[], today: YMD, culture: CultureFilter<Culture>): { f: Festival; date: FestivalDate; days: number } | null {
+export function nextFestivals(list: readonly Festival[], today: YMD, culture: CultureFilter<Culture>): NextFestival[] {
   const yearly = list.filter((f) => kindOf(f) !== 'monthly' && inFilter(culture, f.culture))
-  const all = [today.year - 1, today.year, today.year + 1].flatMap((y) => yearly.flatMap((f) => festivalDates(f.id, y).map((date) => ({ f, date }))))
-  const days = (d: FestivalDate) => Math.max(0, daysBetween(today, mainDay(d)))
-  const next = all.filter((x) => !isOver(x.date, today)).sort((a, b) => daysBetween(b.date.start, a.date.start))[0]
-  return next ? { ...next, days: days(next.date) } : null
+  const ahead = [today.year - 1, today.year, today.year + 1]
+    .flatMap((y) => yearly.flatMap((f) => festivalDates(f.id, y).map((date) => ({ f, date }))))
+    .filter((x) => !isOver(x.date, today))
+    .map((x) => ({ ...x, days: Math.max(0, daysBetween(today, mainDay(x.date))) }))
+    .sort((a, b) => daysBetween(b.date.start, a.date.start))
+  // The one that starts first, unless another is already at the day that counts.
+  const days = ahead.some((x) => x.days === 0) ? 0 : ahead[0]?.days
+  return ahead.filter((x, i) => x.days === days && ahead.findIndex((y) => y.f.id === x.f.id) === i)
 }
 
 /** Words for a date label. */

@@ -70,7 +70,7 @@ const P = PILLAR
 const pillars = (ks: PillarKey[]) => `เสา${list(ks.map((k) => P[k]))}`
 
 const STRENGTH: Record<StrengthLabel, string> = { 'Very strong': 'แข็งมาก', Strong: 'แข็ง', Balanced: 'สมดุล', Weak: 'อ่อน', 'Very weak': 'อ่อนมาก' }
-const VERDICT: Record<Verdict, string> = { favourable: 'เป็นคุณ', mixed: 'กลางๆ', challenging: 'ต้องระวัง' }
+const VERDICT: Record<Verdict, string> = { favourable: 'ดี', mixed: 'กลางๆ', challenging: 'ต้องระวัง' }
 const SEASON_STATE: Record<SeasonState, string> = { 旺: 'กำลังรุ่งเรือง', 相: 'ได้รับการหล่อเลี้ยง', 休: 'กำลังพัก', 囚: 'ถูกกักไว้', 死: 'อ่อนแรงที่สุด' }
 
 const DIRECTION: Record<string, string> = {
@@ -479,9 +479,9 @@ const AREA_PLAIN: Record<PillarKey, string> = { year: 'วัยเด็ก', m
 const AREA_SHORT: Record<PillarKey, string> = { year: 'พ่อแม่ปู่ย่าตายาย', month: 'ชีวิตการงาน', day: 'ชีวิตในบ้าน', hour: 'บั้นปลายชีวิต' }
 
 const VERDICT_PLAIN: Record<Verdict, { stretch: string; year: string; tip: string }> = {
-  favourable: { stretch: 'ที่หนุนคุณ', year: 'ปีที่ดีสำหรับคุณ', tip: 'ตั้งใจทำแล้วมักได้ผล มีแผนสำคัญก็ลงมือได้เลย' },
-  mixed: { stretch: 'ที่มีทั้งดีและไม่ดี', year: 'ปีที่มีทั้งดีและไม่ดี', tip: 'ผลขึ้นอยู่กับจังหวะและการตัดสินใจ จะทำอะไรให้ดูจังหวะก่อน' },
-  challenging: { stretch: 'ที่ต้องเหนื่อยกว่าปกติ', year: 'ปีที่ต้องระวัง', tip: 'ค่อยๆ ไป ดูแลสุขภาพและเรื่องเงิน ฝึกฝีมือไว้ก่อน อย่าเพิ่งเสี่ยงเรื่องใหญ่' },
+  favourable: { stretch: 'ที่ดี', year: 'ปีที่ดีสำหรับคุณ', tip: 'ตั้งใจทำแล้วมักได้ผล มีแผนสำคัญก็ลงมือได้เลย' },
+  mixed: { stretch: 'กลางๆ', year: 'ปีกลางๆ', tip: 'ผลขึ้นอยู่กับจังหวะและการตัดสินใจ จะทำอะไรให้ดูจังหวะก่อน' },
+  challenging: { stretch: 'ที่ต้องระวัง', year: 'ปีที่ต้องระวัง', tip: 'ค่อยๆ ไป ดูแลสุขภาพและเรื่องเงิน ฝึกฝีมือไว้ก่อน อย่าเพิ่งเสี่ยงเรื่องใหญ่' },
 }
 
 const FAMILY_LIFE: Record<PillarKey, string> = {
@@ -687,7 +687,7 @@ export const TH: BaziWords = {
     intro: 'แต่ละเสาคือช่วงหนึ่งของชีวิต เทพบนเสานั้นบอกว่าช่วงนั้นเป็นอย่างไร',
     life: FAMILY_LIFE,
     bullet: (o) =>
-      `เสา${P[o.key]} ${o.stem}${o.branch} (${FAMILY_LIFE[o.key]}): ${god(o.god)}${o.fromBranch ? ' (จากกิ่งดิน)' : ''} ${o.tone === 'supportive' ? 'เป็นคุณ' : o.tone === 'demanding' ? 'ต้องเหนื่อยกว่าปกติ' : 'เป็นกลาง'} เรื่อง${THEME[o.god].short}เด่นในช่วงนี้`,
+      `เสา${P[o.key]} ${o.stem}${o.branch} (${FAMILY_LIFE[o.key]}): ${god(o.god)}${o.fromBranch ? ' (จากกิ่งดิน)' : ''} ${o.tone === 'supportive' ? 'ดี' : o.tone === 'demanding' ? 'ต้องระวัง' : 'เป็นกลาง'} เรื่อง${THEME[o.god].short}เด่นในช่วงนี้`,
     plainSplit: (areas) => `คำทำนายแบ่งชีวิตเป็น ${areas.length} ช่วง คือ ${list(areas.map((k) => AREA_PLAIN[k]))}`,
     plainSupportive: (areas) => (areas.length ? `ช่วงที่หนุนคุณมากที่สุด: ${list(areas.map((k) => AREA_PLAIN[k]))}` : 'ทุกช่วงต้องขยันแล้วจะได้ผล'),
     plainDemanding: (areas) => (areas.length ? `ช่วงที่ต้องใช้ความอดทนมากกว่าช่วงอื่น: ${list(areas.map((k) => AREA_PLAIN[k]))} แต่ก็เป็นช่วงที่ได้เรียนรู้มากที่สุด` : 'ไม่มีช่วงไหนต้องเหนื่อยเป็นพิเศษ'),

@@ -172,9 +172,9 @@ export const ELEMENT_LUCK: Record<Element, { colour: string; direction: string; 
 }
 
 export const VERDICT_KO = {
-  favourable: '좋음 (helpful)',
+  favourable: '좋음 (good)',
   mixed: '보통 (mixed)',
-  challenging: '주의 (take care)',
+  challenging: '주의 (needs care)',
 } as const
 
 /** Fields of work for each element, for the work section. */

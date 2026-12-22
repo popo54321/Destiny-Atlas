@@ -36,7 +36,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     deity: b('A relic of the Buddha, kept in a small shrine inside the hall. Most relics are buried under a chedi (relic tower); this one is not', 'พระบรมธาตุ อยู่ในกู่เล็กๆ ในวิหาร ไม่ได้บรรจุไว้ใต้เจดีย์เหมือนที่อื่น'),
     askFor: ['luck'],
     why: b(
-      'It is the birth-year relic tower (chedi) for people born in the Year of the Rat, and there are rat figures around the temple. Two villagers began building it in 1995 BE (1452). It is about 58 km from Chiang Mai city. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'It is the birth-year relic tower (chedi) for people born in the Year of the Rat, and there are rat figures around the temple. Two villagers began building it in 1995 BE (1452). It is about 58 km from Chiang Mai city.',
       'เป็นพระธาตุประจำปีเกิดของคนปีชวด ในวัดเลยมีรูปหนูอยู่หลายจุด พ่อสร้อยกับแม่เม็งสองสามีภรรยาเริ่มสร้างวัดเมื่อ พ.ศ. 1995 อยู่ห่างตัวเมืองเชียงใหม่ราว 58 กม.',
     ),
     howToPray: [LIGHT, BIRTH_YEAR],
@@ -55,7 +55,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     deity: b('An eight-sided golden chedi (relic tower), 33 metres tall, said to hold relics of the Buddha, and a Buddha image called Phra Chao Than Jai', 'พระธาตุแปดเหลี่ยมสีทอง สูง 33 เมตร บรรจุพระบรมสารีริกธาตุ และพระเจ้าทันใจ'),
     askFor: ['luck'],
     why: b(
-      'It is the birth-year relic tower (chedi) for people born in the Year of the Tiger. It stands on a low hill about 9 km from Phrae town, and people like to offer it fine satin cloth. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'It is the birth-year relic tower (chedi) for people born in the Year of the Tiger. It stands on a low hill about 9 km from Phrae town, and people like to offer it fine satin cloth.',
       'เป็นพระธาตุประจำปีเกิดของคนปีขาล อยู่บนเนินเตี้ยๆ ห่างตัวเมืองแพร่ราว 9 กม. คนนิยมเอาผ้าแพรมาถวาย',
     ),
     howToPray: [LIGHT, BIRTH_YEAR],
@@ -74,7 +74,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     deity: b('A golden chedi (relic tower), over 55 metres tall, said to hold relics of the Buddha brought from Sukhothai', 'พระธาตุสีทอง สูงกว่า 55 เมตร บรรจุพระบรมสารีริกธาตุที่อัญเชิญมาจากสุโขทัย'),
     askFor: ['luck'],
     why: b(
-      'It is the birth-year relic tower (chedi) for people born in the Year of the Rabbit. It is more than 600 years old and recalls the friendship between Nan and Sukhothai. It is on a low hill about 3 km from Nan town, and you can see it from far away. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'It is the birth-year relic tower (chedi) for people born in the Year of the Rabbit. It is more than 600 years old and recalls the friendship between Nan and Sukhothai. It is on a low hill about 3 km from Nan town, and you can see it from far away.',
       'เป็นพระธาตุประจำปีเกิดของคนปีเถาะ อายุกว่า 600 ปี เป็นที่ระลึกว่าเมืองน่านกับสุโขทัยเคยเป็นไมตรีกัน อยู่บนเนินห่างตัวเมืองน่านราว 3 กม. มองเห็นได้แต่ไกล',
     ),
     howToPray: [LIGHT, BIRTH_YEAR],
@@ -93,7 +93,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     deity: b('Phra Phuttha Sihing (Phra Singh), the Buddha image that belongs to the city of Chiang Mai, and the temple’s chedi (relic tower)', 'พระพุทธสิหิงค์ (พระสิงห์) พระพุทธรูปคู่เมืองเชียงใหม่ และพระธาตุของวัด'),
     askFor: ['luck'],
     why: b(
-      'Its chedi is the birth-year relic tower for people born in the Year of the Dragon. King Phayu of Chiang Mai built it in 1888 BE (1345) for his father’s ashes. The temple is inside the old city of Chiang Mai. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'Its chedi is the birth-year relic tower for people born in the Year of the Dragon. King Phayu of Chiang Mai built it in 1888 BE (1345) for his father’s ashes. The temple is inside the old city of Chiang Mai.',
       'พระธาตุที่นี่เป็นพระธาตุประจำปีเกิดของคนปีมะโรง พญาผายูทรงสร้างเมื่อ พ.ศ. 1888 เพื่อบรรจุพระอัฐิของพระราชบิดา วัดอยู่ในเขตคูเมืองเชียงใหม่',
     ),
     howToPray: [b('Pay respect to Phra Singh in the hall, then go to the chedi.', 'ไหว้พระสิงห์ในวิหารก่อน แล้วค่อยไปที่พระธาตุ'), LIGHT, BIRTH_YEAR],
@@ -112,7 +112,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     deity: b('A golden chedi (relic tower) said to hold a hair relic of the Buddha in a gold urn', 'พระธาตุสีทอง บรรจุพระเกศาธาตุของพระพุทธเจ้าในโกศทองคำ'),
     askFor: ['luck'],
     why: b(
-      'It is the birth-year relic tower (chedi) for people born in the Year of the Rooster. It stands in the middle of Lamphun town, and King Tilokarat of Chiang Mai restored it to its present shape more than 500 years ago. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'It is the birth-year relic tower (chedi) for people born in the Year of the Rooster. It stands in the middle of Lamphun town, and King Tilokarat of Chiang Mai restored it to its present shape more than 500 years ago.',
       'เป็นพระธาตุประจำปีเกิดของคนปีระกา อยู่กลางเมืองลำพูน พระเจ้าติโลกราชทรงบูรณะจนเป็นทรงที่เห็นทุกวันนี้เมื่อกว่า 500 ปีก่อน',
     ),
     howToPray: [LIGHT, BIRTH_YEAR],
@@ -131,7 +131,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     deity: b('A chedi (relic tower) that stands in for Phra Ket Kaeo Chulamani, the chedi Buddhists believe is in heaven', 'พระธาตุที่คนไหว้แทนพระธาตุเกศแก้วจุฬามณี ซึ่งเชื่อกันว่าอยู่บนสวรรค์'),
     askFor: ['luck'],
     why: b(
-      'The birth-year relic tower (chedi) of people born in the Year of the Dog is said to be in Tavatimsa heaven, where nobody can visit. So they come to this temple by the Ping River, built in 1971 BE (1428). It also has a small museum of old things and photographs. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'The birth-year relic tower (chedi) of people born in the Year of the Dog is said to be in Tavatimsa heaven, where nobody can visit. So they come to this temple by the Ping River, built in 1971 BE (1428). It also has a small museum of old things and photographs.',
       'พระธาตุประจำปีเกิดของคนปีจอเชื่อกันว่าอยู่บนสวรรค์ชั้นดาวดึงส์ ไปไหว้เองไม่ได้ คนปีจอเลยมาไหว้ที่วัดนี้แทน วัดอยู่ริมแม่น้ำปิง สร้างเมื่อ พ.ศ. 1971 มีพิพิธภัณฑ์เก็บของเก่ากับรูปเก่าๆ ด้วย',
     ),
     howToPray: [LIGHT, BIRTH_YEAR],
@@ -150,7 +150,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     deity: b('Two small chedis (relic towers) side by side, said to hold the Buddha’s left collarbone', 'พระธาตุองค์เล็กคู่กัน 2 องค์ บรรจุพระรากขวัญเบื้องซ้าย (กระดูกไหปลาร้า) ของพระพุทธเจ้า'),
     askFor: ['luck'],
     why: b(
-      'It is the birth-year relic tower (chedi) for people born in the Year of the Pig. It is up on Doi Tung, about 46 km from Chiang Rai town. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'It is the birth-year relic tower (chedi) for people born in the Year of the Pig. It is up on Doi Tung, about 46 km from Chiang Rai town.',
       'เป็นพระธาตุประจำปีเกิดของคนปีกุน อยู่บนดอยตุง ห่างตัวเมืองเชียงรายราว 46 กม.',
     ),
     howToPray: [LIGHT, BIRTH_YEAR],

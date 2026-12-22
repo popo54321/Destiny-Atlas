@@ -26,10 +26,10 @@ const art = (id: ArtDay['art'], slots?: TimeSlot[]): ArtDay => ({ art: id, score
 describe('Today in Thai', () => {
   it('counts the arts in Thai and keeps the English count', () => {
     const arts = [art('bazi', [slot(0, 720, 'good'), slot(720, 1440, 'poor')]), art('thai', [slot(0, 360, 'poor'), slot(360, 1440, 'good')]), art('western', [slot(0, 1440, 'good')])]
-    expect(combinedSlots(arts)[0].label).toBe('2 to 3 of 3 arts good, 0 to 1 poor')
-    expect(combinedSlots(arts, 'th')[0].label).toBe('2 ถึง 3 จาก 3 ศาสตร์ว่าดี อีก 0 ถึง 1 ศาสตร์ว่าไม่ดี')
-    expect(tallyLabel({ good: [2, 2], poor: [3, 3] }, 8)).toBe('2 of 8 arts good, 3 poor')
-    expect(tallyLabel({ good: [2, 2], poor: [3, 3] }, 8, 'th')).toBe('2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี')
+    expect(combinedSlots(arts)[0].label).toBe('2 to 3 of 3 arts say good, 0 to 1 say it needs care')
+    expect(combinedSlots(arts, 'th')[0].label).toBe('2 ถึง 3 จาก 3 ศาสตร์ว่าดี อีก 0 ถึง 1 ศาสตร์ว่าต้องระวัง')
+    expect(tallyLabel({ good: [2, 2], poor: [3, 3] }, 8)).toBe('2 of 8 arts say good, 3 say it needs care')
+    expect(tallyLabel({ good: [2, 2], poor: [3, 3] }, 8, 'th')).toBe('2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง')
   })
 
   it('names every art in Thai', () => {

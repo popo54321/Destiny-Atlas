@@ -30,6 +30,7 @@ export const TH: ReadingsPageWords = {
   allSystems: 'ทุกศาสตร์',
   luckyTitle: 'สีมงคลและเลขมงคล',
   elementsTitle: 'ธาตุของคุณเอาไปใช้อย่างไร',
+  elementsNote: 'สี สถานที่ และของใช้ตามธาตุที่ช่วยคุณ',
   lifePeriods: 'ช่วงชีวิต',
   fixTheBirthDetails: 'แก้ข้อมูลวันเกิด',
   luckyNote: (n) => (n === 1 ? 'สีและเลขมงคลของคนนี้' : 'สีและเลขมงคลของคนนี้ แยกตามศาสตร์ แต่ละศาสตร์มีตำราของตัวเอง สีเลยอาจไม่ตรงกัน'),
@@ -46,4 +47,5 @@ export const TH: ReadingsPageWords = {
   howEachArtWorks: 'แต่ละศาสตร์ดูอย่างไร',
   howEachArtWorksNote: 'เก่งเรื่องไหน และมีข้อจำกัดอะไร',
   moreAboutYou: 'เรื่องอื่นของคุณ',
+  jumpTo: 'ไปที่:',
 }

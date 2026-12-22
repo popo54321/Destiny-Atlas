@@ -23,7 +23,7 @@ export interface BaziYaWords {
 }
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
-const VERDICT_WORD: Record<Verdict, string> = { favourable: 'a good year', mixed: 'a mixed year', challenging: 'a demanding year' }
+const VERDICT_WORD: Record<Verdict, string> = { favourable: 'a good year', mixed: 'a mixed year', challenging: 'a year that needs care' }
 
 /** Areas to take care of, areas that help, and the ones that are both. */
 export const splitAreas = <T>({ care, help }: { care: T[]; help: T[] }) => ({ care: care.filter((k) => !help.includes(k)), help: help.filter((k) => !care.includes(k)), both: care.filter((k) => help.includes(k)) })
@@ -31,7 +31,7 @@ export const splitAreas = <T>({ care, help }: { care: T[]; help: T[] }) => ({ ca
 /** A Bazi month in plain words: what each half brings, whether it helps, and where to take care. */
 function baziMonth(f: PlainFacts): string {
   const theme = BAZI_WORDS.en.rolePlain
-  const tone = (t: PlainFacts['stemTone']) => (t === 'good' ? ', and it goes your way' : t === 'bad' ? ', and it takes extra effort' : '')
+  const tone = (t: PlainFacts['stemTone']) => (t === 'good' ? ', and it goes your way' : t === 'bad' ? ', and it needs care' : '')
   const a = theme[f.stemGod].theme
   const b = theme[f.branchGod].theme
   const both = f.stemTone && f.stemTone === f.branchTone
@@ -39,7 +39,7 @@ function baziMonth(f: PlainFacts): string {
     a === b
       ? `${cap(a)}${tone(f.stemTone ?? f.branchTone)}.`
       : both
-        ? `Early in the month: ${a}. Later: ${b}. ${f.stemTone === 'good' ? 'Both go your way.' : 'Both take extra effort.'}`
+        ? `Early in the month: ${a}. Later: ${b}. ${f.stemTone === 'good' ? 'Both go your way.' : 'Both need care.'}`
         : `Early in the month: ${a}${tone(f.stemTone)}. Later: ${b}${tone(f.branchTone)}.`
   // An area that gets both friction and help is said once, not as a warning and a promise side by side.
   const { care, help, both: mixed } = splitAreas(areasOf(f))
@@ -54,7 +54,7 @@ export const BAZI_YA_EN: BaziYaWords = {
   },
   monthText: baziMonth,
   monthTerm: (gz) => `Month pillar ${gz} (月柱). The Chinese month starts about the 6th.`,
-  yearTitle: (v) => `A new Bazi year begins: on the whole, ${VERDICT_WORD[v]} for you`,
+  yearTitle: (v) => `A new Bazi year begins: on the whole, ${VERDICT_WORD[v]}`,
   yearTerm: (gz) => `${gz} year (流年), counted from 立春, the start of spring in the Chinese solar calendar`,
   luckTitle: 'A new ten-year stretch of your life begins',
   luckTerm: (stem, branch) => `Ten-year luck pillar ${stem}${branch} (大運)`,

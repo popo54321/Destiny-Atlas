@@ -62,7 +62,7 @@ export const THAI_REGION_PLACES: Place[] = [
     deity: b('A chedi (relic tower) with seven spires, built to look like the great temple at Bodh Gaya in India', 'เจดีย์เจ็ดยอด ทรงคล้ายมหาเจดีย์พุทธคยา ประเทศอินเดีย'),
     askFor: ['luck'],
     why: b(
-      'It is the birth-year relic tower (chedi) for people born in the Year of the Snake, who come to do good deeds (make merit) for luck in life. The 8th council to check the Buddhist scriptures (the Tipitaka) was held here. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'It is the birth-year relic tower (chedi) for people born in the Year of the Snake, who come to do good deeds (make merit) for luck in life. The 8th council to check the Buddhist scriptures (the Tipitaka) was held here.',
       'เป็นวัดพระธาตุประจำปีเกิดของคนเกิดปีมะเส็ง ซึ่งนิยมมาไหว้พระทำบุญเสริมสิริมงคล ที่นี่ยังเคยเป็นที่สังคายนาพระไตรปิฎกครั้งที่ 8',
     ),
     howToPray: [LIGHT, BIRTH_YEAR],
@@ -80,7 +80,7 @@ export const THAI_REGION_PLACES: Place[] = [
     deity: b('A large northern-style (Lanna) chedi, or relic tower, covered in cut brass plates, said to hold a relic of the Buddha, and a Buddha image called Phra Chao Than Jai', 'พระธาตุเจดีย์ทรงล้านนาหุ้มแผ่นทองเหลืองฉลุลาย บรรจุพระบรมสารีริกธาตุ และพระเจ้าทันใจ'),
     askFor: ['luck'],
     why: b(
-      'It is the birth-year relic tower (chedi) for people born in the Year of the Ox. Behind the main hall is Phra Chao Than Jai, a Buddha image people believe grants wishes quickly. The main hall also has Phra Chao Lan Thong, the largest bronze Buddha in Lampang. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'It is the birth-year relic tower (chedi) for people born in the Year of the Ox. Behind the main hall is Phra Chao Than Jai, a Buddha image people believe grants wishes quickly. The main hall also has Phra Chao Lan Thong, the largest bronze Buddha in Lampang.',
       'เป็นพระธาตุประจำปีเกิดของคนเกิดปีฉลู ด้านหลังวิหารหลวงมีพระเจ้าทันใจ เชื่อกันว่าขอแล้วจะสมหวังดังใจ ในวิหารหลวงมีพระเจ้าล้านทอง พระพุทธรูปทองสำริดที่ใหญ่ที่สุดในลำปาง',
     ),
     howToPray: [LIGHT, BIRTH_YEAR, b('Go behind the main hall to pray to Phra Chao Than Jai.', 'ไปไหว้ขอพรพระเจ้าทันใจด้านหลังวิหารหลวง')],

@@ -332,22 +332,22 @@ Birth: 1994-04-15 09:31 Asia/Bangkok, male, clock time
 대운 순행, 대운수 7:
   2001-2010 만7/세는8 기사(己巳) 편인/정관 사 보통 (mixed)
   2011-2020 만17/세는18 경오(庚午) 겁재/편관 병 보통 (mixed)
-  2021-2030 만27/세는28 신미(辛未) 비견/편인 쇠 주의 (take care)
+  2021-2030 만27/세는28 신미(辛未) 비견/편인 쇠 주의 (needs care)
   2031-2040 만37/세는38 임신(壬申) 상관/겁재 제왕 보통 (mixed)
   2041-2050 만47/세는48 계유(癸酉) 식신/비견 건록 보통 (mixed)
   2051-2060 만57/세는58 갑술(甲戌) 정재/정인 관대 보통 (mixed)
-  2061-2070 만67/세는68 을해(乙亥) 편재/상관 목욕 좋음 (helpful)
+  2061-2070 만67/세는68 을해(乙亥) 편재/상관 목욕 좋음 (good)
   2071-2080 만77/세는78 병자(丙子) 정관/식신 장생 보통 (mixed)
 세운:
   2026 병오(丙午) 정관/편관 병 장성살 보통 (mixed)
-  2027 정미(丁未) 편관/편인 쇠 반안살 주의 (take care)
-  2028 무신(戊申) 정인/겁재 제왕 역마살 들삼재 주의 (take care)
-  2029 기유(己酉) 편인/비견 건록 육해살 눌삼재 주의 (take care)
-  2030 경술(庚戌) 겁재/정인 관대 화개살 날삼재 주의 (take care)
+  2027 정미(丁未) 편관/편인 쇠 반안살 주의 (needs care)
+  2028 무신(戊申) 정인/겁재 제왕 역마살 들삼재 주의 (needs care)
+  2029 기유(己酉) 편인/비견 건록 육해살 눌삼재 주의 (needs care)
+  2030 경술(庚戌) 겁재/정인 관대 화개살 날삼재 주의 (needs care)
 
 ### Periods in this range (Po)
 
-- 대운 신미(辛未) 2021–2030 (만 27세 from 3/7): 비견 over 편인, 12운성 쇠; 주의 (take care); 파: 未–戌 destruction with your 년주; 형: 未–戌 punishment (bullying) with your 년주; 복음 (伏吟, same pillar): Same pillar as your day pillar (辛未) with your 일주
+- 대운 신미(辛未) 2021–2030 (만 27세 from 3/7): 비견 over 편인, 12운성 쇠; 주의 (needs care); 파: 未–戌 destruction with your 년주; 형: 未–戌 punishment (bullying) with your 년주; 복음 (伏吟, same pillar): Same pillar as your day pillar (辛未) with your 일주
 - 세운 (from 입춘) 2026 병오(丙午), 말 year (세는나이 33): 정관(正官) over 편관(偏官), so post, title, rules and reputation; and pressure, challenge, power and risk. 12운성 병(病); 12신살 장성살 (by year branch). Overall 보통 (mixed). 천간합: 丙–辛 combine (Water) with your 일주; 육합: 午–未 combine (Fire/Earth) with your 일주; 반합: 午戌 half Fire frame with your 년주; 방합: Completes 巳午未 Fire frame with your 시주 and 일주.
 
 ### Profile chart data (London 1987)
@@ -367,23 +367,23 @@ Birth: 1987-11-03 22:10 Europe/London, female, clock time
 공망: 일주 子丑, 년주 戌亥
 대운 순행, 대운수 1:
   1989-1998 만1/세는3 신해(辛亥) 정재/편관 절 보통 (mixed)
-  1999-2008 만11/세는13 임자(壬子) 편관/정관 태 좋음 (helpful)
+  1999-2008 만11/세는13 임자(壬子) 편관/정관 태 좋음 (good)
   2009-2018 만21/세는23 계축(癸丑) 정관/상관 양 보통 (mixed)
-  2019-2028 만31/세는33 갑인(甲寅) 편인/편인 장생 좋음 (helpful)
-  2029-2038 만41/세는43 을묘(乙卯) 정인/정인 목욕 좋음 (helpful)
-  2039-2048 만51/세는53 병진(丙辰) 비견/식신 관대 주의 (take care)
+  2019-2028 만31/세는33 갑인(甲寅) 편인/편인 장생 좋음 (good)
+  2029-2038 만41/세는43 을묘(乙卯) 정인/정인 목욕 좋음 (good)
+  2039-2048 만51/세는53 병진(丙辰) 비견/식신 관대 주의 (needs care)
   2049-2058 만61/세는63 정사(丁巳) 겁재/비견 건록 보통 (mixed)
   2059-2068 만71/세는73 무오(戊午) 식신/겁재 제왕 보통 (mixed)
 세운:
   2026 병오(丙午) 비견/겁재 제왕 육해살 눌삼재 보통 (mixed)
   2027 정미(丁未) 겁재/상관 쇠 화개살 날삼재 보통 (mixed)
-  2028 무신(戊申) 식신/편재 병 겁살 주의 (take care)
-  2029 기유(己酉) 상관/정재 사 재살 주의 (take care)
-  2030 경술(庚戌) 편재/식신 묘 천살 주의 (take care)
+  2028 무신(戊申) 식신/편재 병 겁살 주의 (needs care)
+  2029 기유(己酉) 상관/정재 사 재살 주의 (needs care)
+  2030 경술(庚戌) 편재/식신 묘 천살 주의 (needs care)
 
 ### Periods in this range (London 1987)
 
-- 대운 갑인(甲寅) 2019–2028 (만 31세 from 3/14): 편인 over 편인, 12운성 장생; 좋음 (helpful); 천간충: 甲–庚 clash with your 월주; 천간합: 甲–己 combine (Earth) with your 시주; 육합: 寅–亥 combine (Wood) with your 시주; 파: 寅–亥 destruction with your 시주; 방합: Completes 寅卯辰 Wood frame with your 년주 and 일주
+- 대운 갑인(甲寅) 2019–2028 (만 31세 from 3/14): 편인 over 편인, 12운성 장생; 좋음 (good); 천간충: 甲–庚 clash with your 월주; 천간합: 甲–己 combine (Earth) with your 시주; 육합: 寅–亥 combine (Wood) with your 시주; 파: 寅–亥 destruction with your 시주; 방합: Completes 寅卯辰 Wood frame with your 년주 and 일주
 - 세운 (from 입춘) 2026 병오(丙午), 말 year (세는나이 40): 비견(比肩) over 겁재(劫財), so self, peers, independence and equal partners; and rivals, bold moves, competition and money that comes and goes. 12운성 제왕(帝旺); 12신살 육해살 (by year branch). Overall 보통 (mixed). It is your 눌삼재 (三災) year. 파: 午–卯 destruction with your 년주; 반합: 午戌 half Fire frame with your 월주.
 
 ## Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย

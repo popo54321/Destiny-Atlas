@@ -11,7 +11,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -28,7 +28,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -46,7 +46,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -63,7 +63,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow; hour breaker, clashes the day 未 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -80,7 +80,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 poor 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period; hour breaker, clashes the day 申 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -98,7 +98,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 poor 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star; hour breaker, clashes the day 酉 | The worst hour of the day: it clashes with the day itself, so put off anything important.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -134,7 +134,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 poor 巳 Snake hour, star 3 三碧 | 三碧 quarrel star; hour breaker, clashes the day 亥 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -153,7 +153,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 poor 午 Horse hour, star 7 七赤 | 七赤 robbery star; hour breaker, clashes the day 子 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -170,7 +170,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 poor 未 Goat hour, star 2 二黑 | 二黑 sickness star; hour breaker, clashes the day 丑 | The worst hour of the day: it clashes with the day itself, so put off anything important.
@@ -187,7 +187,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -204,7 +204,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -222,7 +222,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -240,7 +240,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -257,7 +257,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -275,7 +275,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow; hour breaker, clashes the day 未 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -292,7 +292,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 poor 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period; hour breaker, clashes the day 申 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -310,7 +310,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 poor 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star; hour breaker, clashes the day 酉 | The worst hour of the day: it clashes with the day itself, so put off anything important.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -345,7 +345,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 poor 巳 Snake hour, star 3 三碧 | 三碧 quarrel star; hour breaker, clashes the day 亥 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -364,7 +364,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 poor 午 Horse hour, star 7 七赤 | 七赤 robbery star; hour breaker, clashes the day 子 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -381,7 +381,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 poor 未 Goat hour, star 2 二黑 | 二黑 sickness star; hour breaker, clashes the day 丑 | The worst hour of the day: it clashes with the day itself, so put off anything important.
@@ -398,7 +398,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -415,7 +415,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -433,7 +433,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -451,7 +451,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -468,7 +468,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -486,7 +486,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow; hour breaker, clashes the day 未 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -503,7 +503,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 poor 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period; hour breaker, clashes the day 申 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -521,7 +521,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 poor 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star; hour breaker, clashes the day 酉 | The worst hour of the day: it clashes with the day itself, so put off anything important.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -586,7 +586,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -603,7 +603,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -621,7 +621,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -638,7 +638,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow; hour breaker, clashes the day 未 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -655,7 +655,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 poor 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period; hour breaker, clashes the day 申 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -673,7 +673,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 poor 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star; hour breaker, clashes the day 酉 | The worst hour of the day: it clashes with the day itself, so put off anything important.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -709,7 +709,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 poor 巳 Snake hour, star 3 三碧 | 三碧 quarrel star; hour breaker, clashes the day 亥 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -728,7 +728,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 poor 午 Horse hour, star 7 七赤 | 七赤 robbery star; hour breaker, clashes the day 子 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -745,7 +745,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 poor 未 Goat hour, star 2 二黑 | 二黑 sickness star; hour breaker, clashes the day 丑 | The worst hour of the day: it clashes with the day itself, so put off anything important.
@@ -762,7 +762,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -779,7 +779,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -797,7 +797,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -815,7 +815,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -832,7 +832,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -850,7 +850,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow; hour breaker, clashes the day 未 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -867,7 +867,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 poor 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period; hour breaker, clashes the day 申 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -885,7 +885,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 poor 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star; hour breaker, clashes the day 酉 | The worst hour of the day: it clashes with the day itself, so put off anything important.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -920,7 +920,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 poor 巳 Snake hour, star 3 三碧 | 三碧 quarrel star; hour breaker, clashes the day 亥 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -939,7 +939,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 poor 午 Horse hour, star 7 七赤 | 七赤 robbery star; hour breaker, clashes the day 子 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -956,7 +956,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 poor 未 Goat hour, star 2 二黑 | 二黑 sickness star; hour breaker, clashes the day 丑 | The worst hour of the day: it clashes with the day itself, so put off anything important.
@@ -973,7 +973,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -990,7 +990,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -1008,7 +1008,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -1026,7 +1026,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -1043,7 +1043,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -1061,7 +1061,7 @@
     01:00-03:00 poor 丑 Ox hour, star 5 五黃 | 五黃 the Five Yellow; hour breaker, clashes the day 未 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     03:00-05:00 good 寅 Tiger hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair 卯 Rabbit hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair 辰 Dragon hour, star 8 八白 | 八白 a white star; clashes your birth year 戌 | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good 巳 Snake hour, star 9 九紫 | 九紫 ruling star of this 20-year period | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good 午 Horse hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair 未 Goat hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
@@ -1078,7 +1078,7 @@
     01:00-03:00 good 丑 Ox hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 poor 寅 Tiger hour, star 9 九紫 | 九紫 ruling star of this 20-year period; hour breaker, clashes the day 申 | The worst hour of the day: it clashes with the day itself, so put off anything important.
     05:00-07:00 good 卯 Rabbit hour, star 1 一白 | 一白 a white star | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor 辰 Dragon hour, star 2 二黑 | 二黑 sickness star; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair 巳 Snake hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair 午 Horse hour, star 4 四綠 | 四綠 gentle scholar star | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor 未 Goat hour, star 5 五黃 | 五黃 the Five Yellow | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -1096,7 +1096,7 @@
     01:00-03:00 fair 丑 Ox hour, star 2 二黑 | 二黑 sickness star | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair 寅 Tiger hour, star 3 三碧 | 三碧 quarrel star | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 poor 卯 Rabbit hour, star 4 四綠 | 四綠 gentle scholar star; hour breaker, clashes the day 酉 | The worst hour of the day: it clashes with the day itself, so put off anything important.
-    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor 辰 Dragon hour, star 5 五黃 | 五黃 the Five Yellow; clashes your birth year 戌 | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good 巳 Snake hour, star 6 六白 | 六白 a white star | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair 午 Horse hour, star 7 七赤 | 七赤 robbery star | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good 未 Goat hour, star 8 八白 | 八白 a white star | Star 8, a lucky white star: good for money, property and steady gain.
@@ -1161,7 +1161,7 @@
     01:00-03:00 poor ยาม 丑 (ฉลู) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยาม 午 (มะเมีย) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 fair ยาม 未 (มะแม) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
@@ -1178,7 +1178,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1196,7 +1196,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1213,7 +1213,7 @@
     01:00-03:00 poor ยาม 丑 (ฉลู) ดาว 5 五黃 | 五黃 ห้าเหลือง · ยามปะทะวัน ชงกับ 未 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยาม 午 (มะเมีย) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 fair ยาม 未 (มะแม) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
@@ -1230,7 +1230,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 poor ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ · ยามปะทะวัน ชงกับ 申 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1248,7 +1248,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 poor ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน · ยามปะทะวัน ชงกับ 酉 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1284,7 +1284,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 poor ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท · ยามปะทะวัน ชงกับ 亥 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1303,7 +1303,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 poor ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร · ยามปะทะวัน ชงกับ 子 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1320,7 +1320,7 @@
     01:00-03:00 poor ยาม 丑 (ฉลู) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยาม 午 (มะเมีย) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 2 二黑 | 二黑 ดาวโรค · ยามปะทะวัน ชงกับ 丑 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
@@ -1337,7 +1337,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1354,7 +1354,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1372,7 +1372,7 @@
     01:00-03:00 poor ยาม 丑 (ฉลู) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยาม 午 (มะเมีย) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 fair ยาม 未 (มะแม) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
@@ -1390,7 +1390,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1407,7 +1407,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1425,7 +1425,7 @@
     01:00-03:00 poor ยาม 丑 (ฉลู) ดาว 5 五黃 | 五黃 ห้าเหลือง · ยามปะทะวัน ชงกับ 未 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยาม 午 (มะเมีย) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 fair ยาม 未 (มะแม) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
@@ -1442,7 +1442,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 poor ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ · ยามปะทะวัน ชงกับ 申 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1460,7 +1460,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 poor ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน · ยามปะทะวัน ชงกับ 酉 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1495,7 +1495,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 poor ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท · ยามปะทะวัน ชงกับ 亥 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1514,7 +1514,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 poor ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร · ยามปะทะวัน ชงกับ 子 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1531,7 +1531,7 @@
     01:00-03:00 poor ยาม 丑 (ฉลู) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยาม 午 (มะเมีย) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 2 二黑 | 二黑 ดาวโรค · ยามปะทะวัน ชงกับ 丑 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
@@ -1548,7 +1548,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1565,7 +1565,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1583,7 +1583,7 @@
     01:00-03:00 poor ยาม 丑 (ฉลู) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยาม 午 (มะเมีย) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 fair ยาม 未 (มะแม) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
@@ -1601,7 +1601,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1618,7 +1618,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1636,7 +1636,7 @@
     01:00-03:00 poor ยาม 丑 (ฉลู) ดาว 5 五黃 | 五黃 ห้าเหลือง · ยามปะทะวัน ชงกับ 未 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     03:00-05:00 good ยาม 寅 (ขาล) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยาม 卯 (เถาะ) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยาม 辰 (มะโรง) ดาว 8 八白 | 八白 ดาวขาว · ชงกับปีเกิดของคุณ 戌 | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยาม 午 (มะเมีย) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 fair ยาม 未 (มะแม) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
@@ -1653,7 +1653,7 @@
     01:00-03:00 good ยาม 丑 (ฉลู) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 poor ยาม 寅 (ขาล) ดาว 9 九紫 | 九紫 ดาวที่ดีที่สุดในช่วงนี้ · ยามปะทะวัน ชงกับ 申 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     05:00-07:00 good ยาม 卯 (เถาะ) ดาว 1 一白 | 一白 ดาวขาว | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 2 二黑 | 二黑 ดาวโรค · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยาม 巳 (มะเส็ง) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยาม 未 (มะแม) ดาว 5 五黃 | 五黃 ห้าเหลือง | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1671,7 +1671,7 @@
     01:00-03:00 fair ยาม 丑 (ฉลู) ดาว 2 二黑 | 二黑 ดาวโรค | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยาม 寅 (ขาล) ดาว 3 三碧 | 三碧 ดาววิวาท | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 poor ยาม 卯 (เถาะ) ดาว 4 四綠 | 四綠 ดาวบัณฑิตที่อ่อนโยน · ยามปะทะวัน ชงกับ 酉 | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
-    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยาม 辰 (มะโรง) ดาว 5 五黃 | 五黃 ห้าเหลือง · ชงกับปีเกิดของคุณ 戌 | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยาม 巳 (มะเส็ง) ดาว 6 六白 | 六白 ดาวขาว | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยาม 午 (มะเมีย) ดาว 7 七赤 | 七赤 ดาวโจร | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยาม 未 (มะแม) ดาว 8 八白 | 八白 ดาวขาว | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง

@@ -33,7 +33,8 @@ const EN: SignsWords = {
   howItIsDone: 'How it is done',
   mole: {
     intro: 'Where is the mole? Tap the drawing or choose the place below, and see what Thai and Chinese belief say about it.',
-    toMoles: 'Look up a mole',
+    toMoles: 'Do you have a mole?',
+    toMolesNote: 'Show where it is on a drawing, and see what Thai and Chinese belief say about it.',
     tap: 'Tap the spot nearest your mole',
     face: 'Face',
     body: 'Body',

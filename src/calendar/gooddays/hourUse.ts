@@ -37,6 +37,16 @@ export const CLASH_YOU_USE: Tr = {
   en: 'This hour clashes with your birth day. It may suit other people, but put off anything important of your own.',
   th: 'ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน',
 }
+/** A good hour brought down because it clashes the person's birth year. */
+export const CLASH_YEAR_GOOD_USE: Tr = {
+  en: 'This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.',
+  th: 'ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า',
+}
+/** An hour the clash with the person's birth year makes poor, or that was poor already. */
+export const CLASH_YEAR_USE: Tr = {
+  en: 'This hour clashes with your birth year, so put off anything important of your own.',
+  th: 'ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน',
+}
 /** The almanac's list for the hour names this very matter among the things to avoid. */
 export const WARNED_USE: Tr = {
   en: 'Fine for other things, but the almanac warns against this matter in this hour.',
@@ -121,7 +131,7 @@ export const CHOG_USE: Record<string, Tr> = {
   Rog: { en: 'A period of illness: avoid new starts, and treatment that can wait.', th: 'ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้' },
 }
 export const RAHU_KALAM_USE: Tr = {
-  en: 'A bad period every Hindu almanac marks: don’t start anything important now.',
+  en: 'A bad period every Indian almanac marks: don’t start anything important now.',
   th: 'ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้',
 }
 /** The Moon in the 8th sign from the person's own. */

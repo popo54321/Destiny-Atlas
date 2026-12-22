@@ -108,10 +108,10 @@ export const AREA_SHORT: Record<PillarKey, string> = {
   hour: 'your later years',
 }
 
-export const VERDICT_PLAIN: Record<Verdict, { stretch: string; year: string; tip: string }> = {
-  favourable: { stretch: 'supportive', year: 'a good year for you', tip: 'Effort tends to pay off, so push ahead with plans that matter.' },
-  mixed: { stretch: 'mixed', year: 'a mixed year', tip: 'Results depend on timing and choices, so pick your moments.' },
-  challenging: { stretch: 'demanding', year: 'a year to tread carefully', tip: 'Move carefully, look after your health and money, and build skills instead of taking big risks.' },
+export const VERDICT_PLAIN: Record<Verdict, { stretch: string; looks: string; year: string; tip: string }> = {
+  favourable: { stretch: 'a good ten-year stretch', looks: 'looks good', year: 'a good year for you', tip: 'Effort tends to pay off, so push ahead with plans that matter.' },
+  mixed: { stretch: 'a mixed ten-year stretch', looks: 'looks mixed', year: 'a mixed year', tip: 'Results depend on timing and choices, so pick your moments.' },
+  challenging: { stretch: 'a ten-year stretch that needs care', looks: 'needs care', year: 'a year that needs care', tip: 'Move carefully, look after your health and money, and build skills instead of taking big risks.' },
 }
 
 /** Symbolic stars as everyday phrases. */

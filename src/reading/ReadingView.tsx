@@ -4,6 +4,7 @@ import { useReadingMode } from './readingMode.ts'
 import { pick, useLang } from '../i18n/lang.ts'
 import { yearsFor } from '../i18n/yearText.ts'
 import './reading.css'
+import { chartHeadId } from './headIds.ts'
 import { READING_VIEW_WORDS as W } from './viewWords.ts'
 
 function Detail({ s }: { s: ReadingSection }) {
@@ -37,7 +38,7 @@ function ModeSwitch() {
   )
 }
 
-export default function ReadingView({ reading: said, title }: { reading: Reading; title?: string }) {
+export default function ReadingView({ reading: said, title, chartBelow }: { reading: Reading; title?: string; /** The page shows the chart after the reading, under a ChartHead. */ chartBelow?: boolean }) {
   const [lang] = useLang()
   const reading = useMemo(() => yearsFor(said, lang), [said, lang])
   const [mode] = useReadingMode()
@@ -66,6 +67,14 @@ export default function ReadingView({ reading: said, title }: { reading: Reading
               {titleOf(s)}
             </a>
           ))}
+          {chartBelow && (
+            <a href={`#${chartHeadId(reading.system)}`} className="to-chart" onClick={(e) => {
+              e.preventDefault()
+              document.getElementById(chartHeadId(reading.system))?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+            }}>
+              {pick(W).toChart}
+            </a>
+          )}
         </nav>
       </div>
       {reading.sections.map((s) => (

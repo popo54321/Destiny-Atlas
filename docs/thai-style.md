@@ -49,7 +49,7 @@ Say what to be careful of, then what to do. No threat, no promise. "ช่วง
 |---|---|
 | รุ่น (of an app) | เวอร์ชัน |
 | อินเทอร์เน็ต, เช็ค, รีโนเวท | เน็ต, เช็ก, รีโนเวต |
-| ต้องออกแรง (of love, a month) | a period: ต้องเหนื่อยกว่าปกติ; a couple: ต้องปรับเข้าหากัน |
+| ต้องออกแรง (of love, a month) | a period: ต้องเหนื่อยกว่าปกติ; a couple, in a sentence: ต้องปรับเข้าหากัน (the badge says ต้องระวัง, like every other badge) |
 | พลังงานของวันนี้, พลังชีวิต | วันนี้…, ธาตุ, แรง; or cut it |
 | เผื่อที่ให้ปรับ, ให้พื้นที่ | เผื่อเปลี่ยนแผน, ให้เวลาส่วนตัว |
 | แรงขับ | สิ่งที่อยากทำ, ความกระตือรือร้น |

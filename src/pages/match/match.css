@@ -61,7 +61,10 @@
 .mt-first { margin: 0.7rem 0 0; }
 .mt-why > .fold-body { display: grid; gap: 0.8rem; }
 .mt-why > .fold-body > * { margin: 0; }
-.mt-how > summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; }
+.mt-how > summary { display: flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; cursor: pointer; list-style: none; }
+.mt-how > summary::-webkit-details-marker { display: none; }
+.mt-how > summary::before { content: '▸'; color: var(--accent); }
+.mt-how[open] > summary::before { content: '▾'; }
 
 /* An art's card in three parts (ROADMAP J38). */
 .mt-art section { margin-top: 0.7rem; }

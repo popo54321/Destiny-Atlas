@@ -278,7 +278,7 @@ export const EN: VedicWords = {
   panchang: {
     title: 'Birth panchang: the five limbs of your birth day',
     native: 'जन्म पञ्चाङ्ग · Panchang',
-    intro: 'The panchang (five limbs) is the Hindu almanac of the moment. Each limb of your birth time adds a quality.',
+    intro: 'The panchang (five limbs) is the Indian almanac of the moment. Each limb of your birth time adds a quality.',
     tithi: (o) => `Tithi (lunar day): ${o.shukla ? 'Shukla' : 'Krishna'} ${EN.tithiName(o.tithi)}, the ${ordinal(((o.tithi - 1) % 15) + 1)} day of the ${o.shukla ? 'waxing' : 'waning'} Moon, a ${TITHI_GROUP[o.group]} tithi, ${TITHI_GROUP_TEXT[o.group]}.`,
     vara: (o) => `Vara (weekday, from sunrise): ${VARA[o.vara]} (${WEEKDAY_EN[o.vara]}), ${VARA_TEXT[o.vara]}.${o.sunrise ? ` Sunrise that day was at ${fmtTime(o.sunrise, o.tz)}.` : ''}`,
     nak: (o) => `Nakshatra: ${NAKSHATRAS[o.nak]}, ruled by ${o.lord}.`,

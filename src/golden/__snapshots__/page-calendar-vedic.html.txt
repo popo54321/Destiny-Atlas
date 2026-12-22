@@ -15,14 +15,14 @@
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip active" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Hindu<!-- --> <span class="small">पञ्चाङ्ग</span>
+<button class="person-chip active" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian<!-- --> <span class="small">पञ्चाङ्ग</span>
 </button>
 <button class="person-chip" style="--accent:#1e5b3a;--gold:#a07a17;--accent3:#a07a17;--bg:#f3f0e2;--card:#fcfbf3;--border:#d4cdab;--heading:#184a2f;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif Thai&#x27;, &#x27;Sukhumvit Set&#x27;, &#x27;Leelawadee UI&#x27;, &#x27;Thonburi&#x27;, &#x27;Tahoma&#x27;, serif">Thai<!-- --> <span class="small">ปฏิทินไทย</span>
 </button>
 </div>
 <div class="art-theme cal-theme" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif" data-art="vedic">
 <div class="calendar vd-cal">
-<h2>Hindu calendar पञ्चाङ्ग · Panchang</h2>
+<h2>Indian calendar पञ्चाङ्ग · Panchang</h2>
 <div class="month-step">
 <button type="button" class="btn secondary">‹ <!-- -->Previous month</button>
 <button type="button" class="btn secondary">Next month<!-- --> ›</button>
@@ -51,7 +51,7 @@
 </select>
 </label>
 </div>
-<p class="small muted">Times are for Bangkok (Asia/Bangkok). Each Hindu day runs from sunrise to sunrise, so each square shows the tithi (lunar day) and nakshatra (Moon’s mansion) at sunrise. Lunar months (amanta, new moon to new moon): Kartika, Margashirsha.</p>
+<p class="small muted">Times are for Bangkok (Asia/Bangkok). Each Indian day runs from sunrise to sunrise, so each square shows the tithi (lunar day) and nakshatra (Moon’s mansion) at sunrise. Lunar months (amanta, new moon to new moon): Kartika, Margashirsha.</p>
 <div class="vd-legend">
 <span>
 <i class="vd-key today">
@@ -279,7 +279,7 @@
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip active" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Hindu<!-- --> <span class="small">पञ्चाङ्ग</span>
+<button class="person-chip active" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian<!-- --> <span class="small">पञ्चाङ्ग</span>
 </button>
 <button class="person-chip" style="--accent:#1e5b3a;--gold:#a07a17;--accent3:#a07a17;--bg:#f3f0e2;--card:#fcfbf3;--border:#d4cdab;--heading:#184a2f;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif Thai&#x27;, &#x27;Sukhumvit Set&#x27;, &#x27;Leelawadee UI&#x27;, &#x27;Thonburi&#x27;, &#x27;Tahoma&#x27;, serif">Thai<!-- --> <span class="small">ปฏิทินไทย</span>
 </button>
@@ -315,7 +315,7 @@
 </select>
 </label>
 </div>
-<p class="small muted">Times are for Bangkok (Asia/Bangkok). Each Hindu day runs from sunrise to sunrise, so each square shows the tithi (lunar day) and nakshatra (Moon’s mansion) at sunrise. Lunar months (amanta, new moon to new moon): Kartika, Margashirsha.</p>
+<p class="small muted">Times are for Bangkok (Asia/Bangkok). Each Indian day runs from sunrise to sunrise, so each square shows the tithi (lunar day) and nakshatra (Moon’s mansion) at sunrise. Lunar months (amanta, new moon to new moon): Kartika, Margashirsha.</p>
 <div class="vd-legend">
 <span>
 <i class="vd-key today">

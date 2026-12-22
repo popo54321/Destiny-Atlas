@@ -15,7 +15,7 @@ export interface VedicCalendarWords {
 }
 
 const EN: VedicCalendarWords = {
-  art: 'Hindu calendar',
+  art: 'Indian calendar',
   cell: { good: 'Good to start', avoid: 'No new starts', moon8: 'Touchy day' },
   lunarShort: (w, d) => `${w ? 'waxing' : 'waning'} ${d}`,
   avoidTime: 'Don’t start anything important',

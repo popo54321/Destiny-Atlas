@@ -1,6 +1,7 @@
 /* Home: the good-directions and moving-day cards above the list. */
 .house-cards { display: grid; gap: 0.75rem; grid-template-columns: minmax(0, 1fr); }
 .house-cards h3 { margin: 0 0 0.4rem; }
+.house-cards h4 { margin: 1rem 0 0.4rem; }
 .house-dirs-lists { display: grid; gap: 0.5rem 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 .house-dirs-lists h4 { margin: 0.3rem 0; }
 .house-dirs-lists ul { margin: 0; padding-left: 1.1rem; }

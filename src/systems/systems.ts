@@ -168,10 +168,10 @@ export const SYSTEMS: SystemInfo[] = [
   },
   {
     id: 'vedic',
-    name: 'Vedic astrology',
+    name: 'Indian astrology',
     native: 'ज्योतिष · Jyotish',
     ready: true,
-    origin: 'India. Rooted in the Vedanga Jyotisha (about 1000 BC) and shaped by Parashara’s Brihat Parashara Hora Shastra and Varahamihira’s Brihat Jataka (6th century AD). Still consulted across India and Nepal for marriages, naming, house moves and festivals.',
+    origin: 'India. In English it is often called Vedic astrology. It is rooted in the Vedanga Jyotisha (about 1000 BC) and shaped by Parashara’s Brihat Parashara Hora Shastra and Varahamihira’s Brihat Jataka (6th century AD). Still consulted across India and Nepal for marriages, naming, house moves and festivals.',
     how: 'The planets are placed among the stars at the moment you were born. The sign rising in the east then (lagna) sets out twelve parts of life. The group of stars the Moon was in (nakshatra, one of 27) decides the order and dates of your life chapters, each ruled by a planet.',
     goodAt: [
       'Timing: life chapters with dates, and smaller chapters inside them (dasha)',

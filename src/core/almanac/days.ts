@@ -34,6 +34,7 @@ export interface CalendarDay {
   monthChange?: { at: string; month: Pillar; year: Pillar }
   /** Solar terms (jie or qi) falling on this date, with local time. */
   terms: { zh: string; en: string; kind: 'jie' | 'qi'; time: string }[]
+  /** 冬, 廿三. An extra month is marked by `leap` alone (the library writes 闰 into the month too). */
   lunar: { month: string; day: string; leap: boolean }
   /** 建除十二值星 officer of the day, from lunar-typescript. */
   officer: string
@@ -103,7 +104,7 @@ export function getCalendar(year: number, opts: CalendarOptions = {}): CalendarD
         month: start.month,
         year: start.year,
         terms: todays.map((t) => ({ zh: t.zh, en: t.en, kind: t.kind, time: `${pad2(t.at.hour)}:${pad2(t.at.minute)}` })),
-        lunar: { month: lunar.getMonthInChinese(), day: lunar.getDayInChinese(), leap: lunar.getMonth() < 0 },
+        lunar: { month: lunar.getMonthInChinese().replace('闰', ''), day: lunar.getDayInChinese(), leap: lunar.getMonth() < 0 },
         officer: lunar.getZhiXing(),
         clash: lunar.getDayChongDesc(),
         naYin: lunar.getDayNaYin(),

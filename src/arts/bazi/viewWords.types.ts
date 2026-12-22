@@ -2,6 +2,10 @@
 // need not import each other.
 
 export interface BaziViewWords {
+  /** The button that copies the chart to paste into Claude, and what it says after. */
+  copyForClaude: string
+  copiedForClaude: string
+  copyFailed: string
   fourPillars: string
   dayMaster: string
   dayAndHourPillars: string

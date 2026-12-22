@@ -36,7 +36,7 @@ const EN: NumberWords = {
   notTen: 'A Thai mobile number has 10 digits. The check still runs, but it takes the last seven digits as yours.',
   howCommon: 'Most numbers come out mixed. In a test on random mobile numbers with the birth day counted, about 1 in 7 was good, so there is nothing wrong with yours if it is mixed.',
   pairsTitle: 'Pairs of digits',
-  pairsCount: (good, mixed, bad) => `Of the six pairs in the last seven digits, ${good} good, ${mixed} mixed and ${bad} weak.`,
+  pairsCount: (good, mixed, bad) => `Of the six pairs in the last seven digits, ${good} good, ${mixed} mixed and ${bad} that need care.`,
   lastFour: 'last four digits',
   pairsMethod: 'Method: digit pairs (คู่เลข). They count twice as much as the total. The first three digits belong to the network, so they are left out. 24 and 42 mean the same. Meanings after simdeedonjai.com, checked against muutelu.com.',
   sumTitle: 'All the digits added up',

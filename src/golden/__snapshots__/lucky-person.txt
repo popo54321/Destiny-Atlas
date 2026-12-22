@@ -488,7 +488,7 @@
   {
     "art": "vedic",
     "basis": {
-      "en": "In a Hindu chart a planet looks after each part of your life, and you wear that planet’s colour for it. The numbers are the planets’ numbers in Indian numerology.",
+      "en": "In an Indian chart a planet looks after each part of your life, and you wear that planet’s colour for it. The numbers are the planets’ numbers in Indian numerology.",
       "th": "ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
     },
     "rows": [
@@ -661,7 +661,7 @@
       }
     ],
     "title": {
-      "en": "Hindu planet colours",
+      "en": "Indian planet colours",
       "th": "สีตามดาวแบบอินเดีย"
     }
   },
@@ -1414,7 +1414,7 @@
   {
     "art": "vedic",
     "basis": {
-      "en": "In a Hindu chart a planet looks after each part of your life, and you wear that planet’s colour for it. The numbers are the planets’ numbers in Indian numerology.",
+      "en": "In an Indian chart a planet looks after each part of your life, and you wear that planet’s colour for it. The numbers are the planets’ numbers in Indian numerology.",
       "th": "ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
     },
     "rows": [
@@ -1617,7 +1617,7 @@
       }
     ],
     "title": {
-      "en": "Hindu planet colours",
+      "en": "Indian planet colours",
       "th": "สีตามดาวแบบอินเดีย"
     }
   },
@@ -2375,7 +2375,7 @@
   {
     "art": "vedic",
     "basis": {
-      "en": "In a Hindu chart a planet looks after each part of your life, and you wear that planet’s colour for it. Your birth time isn’t known, so this is worked out from your Moon sign and may change if you add it. The numbers are the planets’ numbers in Indian numerology.",
+      "en": "In an Indian chart a planet looks after each part of your life, and you wear that planet’s colour for it. Your birth time isn’t known, so this is worked out from your Moon sign and may change if you add it. The numbers are the planets’ numbers in Indian numerology.",
       "th": "ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น คุณยังไม่ได้ใส่เวลาเกิด จึงคิดจากราศีที่ดวงจันทร์อยู่ ถ้าใส่เวลาเกิดแล้วสีอาจเปลี่ยน ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
     },
     "rows": [
@@ -2564,7 +2564,7 @@
       }
     ],
     "title": {
-      "en": "Hindu planet colours",
+      "en": "Indian planet colours",
       "th": "สีตามดาวแบบอินเดีย"
     }
   },

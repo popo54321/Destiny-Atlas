@@ -77,6 +77,9 @@ describe('the header button', () => {
     show(<LensSwitch />, { lens: 'all', combine: false, chosen: true })
     const pill = box.querySelector<HTMLButtonElement>('.lens-pill')!
     expect(pill.textContent).toContain('Everything')
+    // The label is on the button itself, not only in its accessible name (J47).
+    expect(pill.querySelector('.lens-pill-label')!.textContent).toContain('What to see')
+    expect(pill.getAttribute('aria-label')).toBe('What to see: Everything')
     act(() => pill.click())
     expect(box.querySelector('[role="dialog"]')).not.toBeNull()
     act(() => button('Korean').click())

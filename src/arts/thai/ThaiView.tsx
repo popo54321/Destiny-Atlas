@@ -1,6 +1,7 @@
 import { SIGN_TH } from '../../core/text/index.ts'
 import { useMemo } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
+import ChartHead from '../../reading/ChartHead.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import { DAY_PLANET_BODY, DAY_PLANET_EN, DAY_PLANET_TH, S, THAI_DIGIT, mahaNowNext, rasiSvg, thaiChart, SIGN_EN, lunarEn, type ThaiChart } from './thai.ts'
@@ -30,6 +31,8 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
   const v = THAI_VIEW[lang]
   return (
     <>
+      <ReadingView reading={shown} title={pick(W).yourReading} chartBelow />
+      <ChartHead system="thai" />
       <section className="card thai-chart">
         <div className="western-top">
           {svg ? (
@@ -144,7 +147,6 @@ export default function ThaiView({ chart: base, name }: { chart: ChartResult; na
         </div>
         <LifeChapter chart={chart} />
       </section>
-      <ReadingView reading={shown} title={pick(W).yourReading} />
       <CopyText text={thaiText(chart, name)} />
     </>
   )

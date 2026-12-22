@@ -34,6 +34,8 @@ export interface YaWords {
     title: (hits: Aspect[]) => string
     /** `exact` holds the days in the month when one of the contacts named is exact. */
     text: (hits: Aspect[], more: number, exact: YMD[]) => string
+    /** What to do about the contact that sets the month's tone: `easy` when it helps. */
+    advice: (body: string, easy: boolean) => string
     term: (hits: Aspect[], more: number) => string
     noneTitle: string
     noneText: string

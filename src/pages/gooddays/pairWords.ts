@@ -39,7 +39,7 @@ const EN: PairWords = {
   searchFor: (a, b) => `for ${a} and ${b}`,
   title: (a, b) => `The best days for ${a} and ${b}`,
   goodForBoth: 'Good for both of you.',
-  goodForOne: (good, other, avoid) => (avoid ? `Good for ${good}, but a day for ${other} to avoid.` : `Good for ${good}, only average for ${other}.`),
+  goodForOne: (good, other, avoid) => (avoid ? `Good for ${good}, but needs care for ${other}.` : `Good for ${good}, only mixed for ${other}.`),
   plain: 'Usable for both of you, but not a strong day.',
   avoid: 'Better to pick another day.',
   nothingSpecial: 'Little in its favour.',
@@ -58,7 +58,7 @@ const EN: PairWords = {
   customsLines: {
     thai: 'Thai: Wednesdays, Buddhist holy days (วันพระ) and the lunar days kept for couples (ดิถีเรียงหมอน) are already counted in each day.',
     bazi: 'Chinese: many families also avoid a day that clashes with the animal year of either set of parents, or that falls on a parent’s birthday. This page checks only the people you choose, so ask them. The odd lunar months from the 1st to the 9th are chosen less often, above all the 7th, the ghost month.',
-    vedic: 'Hindu: family astrologers check the day against the birth Moon of both partners, as this page does when you choose two people. The rainy-season months and the weeks when Venus or Jupiter is too close to the Sun are avoided too, and are already counted.',
+    vedic: 'Indian: family astrologers check the day against the birth Moon of both partners, as this page does when you choose two people. The rainy-season months and the weeks when Venus or Jupiter is too close to the Sun are avoided too, and are already counted.',
     ninestar: 'Japanese: a day that is good for only part of the day can still be used. Hold the ceremony inside its good hours, which are listed for each day.',
   },
 }
@@ -72,7 +72,7 @@ const TH: PairWords = {
   searchFor: (a, b) => `สำหรับ ${a} และ ${b}`,
   title: (a, b) => `วันที่ดีที่สุดของ ${a} และ ${b}`,
   goodForBoth: 'ดีกับทั้งคู่',
-  goodForOne: (good, other, avoid) => (avoid ? `ดีกับ ${good} แต่ ${other} ควรเลี่ยงวันนี้` : `ดีกับ ${good} ส่วน ${other} พอใช้ได้`),
+  goodForOne: (good, other, avoid) => (avoid ? `ดีกับ ${good} แต่ ${other} ต้องระวังวันนี้` : `ดีกับ ${good} ส่วน ${other} กลางๆ`),
   plain: 'ใช้ได้ทั้งคู่ แต่ไม่ใช่วันเด่น',
   avoid: 'เลือกวันอื่นดีกว่า',
   nothingSpecial: 'ไม่มีอะไรช่วยเสริมมากนัก',

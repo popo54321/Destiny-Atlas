@@ -41,16 +41,16 @@ const SAMJAE_TITLE: Record<Samjae, string> = {
   날삼재: 'The last of three careful years begins',
 }
 const MONTH_TIP: Record<Verdict, string> = {
-  favourable: 'It works in your favour, so ask, launch or decide now.',
-  mixed: 'It is an even month, so pick one or two things and finish them.',
-  challenging: 'Expect more effort than usual, so keep plans simple, rest more and check details before you commit.',
+  favourable: 'It is a good month for you, so ask, launch or decide now.',
+  mixed: 'It is a mixed month, so pick one or two things and finish them.',
+  challenging: 'This month needs care, so keep plans simple, rest more and check details before you commit.',
 }
 const YEAR_TIP: Record<Verdict, string> = {
-  favourable: 'It works in your favour, so plan your big steps for this year.',
-  mixed: 'It is an even year, so pick one or two priorities and pace yourself.',
-  challenging: 'Expect more effort than usual, so keep plans simple, rest more and check details before you commit.',
+  favourable: 'It is a good year for you, so plan your big steps for this year.',
+  mixed: 'It is a mixed year, so pick one or two priorities and pace yourself.',
+  challenging: 'This year needs care, so keep plans simple, rest more and check details before you commit.',
 }
-const YEAR_WORD: Record<Verdict, string> = { favourable: 'a good year for you', mixed: 'an even year for you', challenging: 'a year to go carefully' }
+const YEAR_WORD: Record<Verdict, string> = { favourable: 'a good year for you', mixed: 'a mixed year for you', challenging: 'a year that needs care' }
 const SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 /** What balances the person, and what to go gently with. */

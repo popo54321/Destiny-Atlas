@@ -110,7 +110,7 @@
     01:20-03:20 poor Ox hour ⟨축시 丁丑時⟩ | an unlucky hour; a helper hour for the day; clashes with your birth day ⟨흑도시 현무 玄武 (Black Tortoise) · 귀인시 · 충 day branch 未⟩ | An unlucky hour: watch for theft and lies; avoid money deals.
     03:20-05:20 good Tiger hour ⟨인시 戊寅時⟩ | a lucky hour ⟨황도시 사명 司命 (Life Keeper)⟩ | A lucky hour: good for everyday business, better by day than at night.
     05:20-07:20 poor Rabbit hour ⟨묘시 己卯時⟩ | an unlucky hour ⟨흑도시 구진 勾陳 (Hooked Array)⟩ | An unlucky hour: delays and tangles; avoid new starts.
-    07:20-09:20 fair Dragon hour ⟨진시 庚辰時⟩ | a lucky hour; clashes with your birth year ⟨황도시 청룡 靑龍 (Green Dragon) · 충 year branch 戌⟩ | Lucky for most people but weaker for you: fine for everyday things.
+    07:20-09:20 fair Dragon hour ⟨진시 庚辰時⟩ | a lucky hour; clashes with your birth year ⟨황도시 청룡 靑龍 (Green Dragon) · 충 year branch 戌⟩ | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:20-11:20 good Snake hour ⟨사시 辛巳時⟩ | a lucky hour ⟨황도시 명당 明堂 (Bright Hall)⟩ | A lucky hour: good for meetings, seeing important people and signing.
     11:20-13:20 poor Horse hour ⟨오시 壬午時⟩ | an unlucky hour ⟨흑도시 천형 天刑 (Heavenly Punishment)⟩ | An unlucky hour: keep to routine work; avoid legal matters and signing.
     13:20-15:20 fair Goat hour ⟨미시 癸未時⟩ | an unlucky hour; a helper hour for the day ⟨흑도시 주작 朱雀 (Red Bird) · 귀인시⟩ | Unlucky in the almanac, but something else in the hour helps: small things are fine.
@@ -131,7 +131,7 @@
     01:00-03:00 poor Ox hour ⟨丑, star 5 五黃⟩ | the worst star ⟨star 五黃⟩ | Star 5, the Five Yellow, the worst star: avoid starting anything.
     03:00-05:00 good Tiger hour ⟨寅, star 6 六白⟩ | a lucky white star ⟨star 六白⟩ | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair Rabbit hour ⟨卯, star 7 七赤⟩ | brings loss and theft ⟨star 七赤⟩ | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair Dragon hour ⟨辰, star 8 八白⟩ | a lucky white star; clashes with your birth year ⟨star 八白 · 冲 戌⟩ | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair Dragon hour ⟨辰, star 8 八白⟩ | a lucky white star; clashes with your birth year ⟨star 八白 · 冲 戌⟩ | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good Snake hour ⟨巳, star 9 九紫⟩ | the luckiest star of these 20 years ⟨star 九紫⟩ | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good Horse hour ⟨午, star 1 一白⟩ | a lucky white star ⟨star 一白⟩ | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair Goat hour ⟨未, star 2 二黑⟩ | brings illness ⟨star 二黑⟩ | Star 2, the sickness star: avoid medical matters and new starts.
@@ -172,13 +172,13 @@
     03:31-05:06 fair Auspicious time, Thursday's night ⟨Shubh choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     05:06-06:41 fair Nectar time, Thursday's night ⟨Amrit choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     06:41-08:06 fair Moving time ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
-    08:06-09:31 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:06-09:31 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:31-10:56 fair Nectar time ⟨Amrit choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    10:56-12:21 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    10:56-12:21 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:21-12:43 fair Lucky midday stretch ⟨Abhijit muhurta⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:43-13:46 fair Auspicious time ⟨Shubh choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     13:46-15:11 poor Illness time ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
-    15:11-16:36 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:11-16:36 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:36-18:01 fair Moving time ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
     18:01-19:36 poor Illness time, night ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
     19:36-21:11 poor Loss time, night ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
@@ -289,7 +289,7 @@
     01:20-03:20 poor Ox hour ⟨축시 己丑時⟩ | a lucky hour; clashes with your birth day ⟨황도시 옥당 玉堂 (Jade Hall) · 충 day branch 未⟩ | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
     03:20-05:20 fair Tiger hour ⟨인시 庚寅時⟩ | an unlucky hour; a helper hour for the day ⟨흑도시 천뢰 天牢 (Heavenly Prison) · 귀인시⟩ | Unlucky in the almanac, but something else in the hour helps: small things are fine.
     05:20-07:20 poor Rabbit hour ⟨묘시 辛卯時⟩ | an unlucky hour ⟨흑도시 현무 玄武 (Black Tortoise)⟩ | An unlucky hour: watch for theft and lies; avoid money deals.
-    07:20-09:20 fair Dragon hour ⟨진시 壬辰時⟩ | a lucky hour; clashes with your birth year ⟨황도시 사명 司命 (Life Keeper) · 충 year branch 戌⟩ | Lucky for most people but weaker for you: fine for everyday things.
+    07:20-09:20 fair Dragon hour ⟨진시 壬辰時⟩ | a lucky hour; clashes with your birth year ⟨황도시 사명 司命 (Life Keeper) · 충 year branch 戌⟩ | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:20-11:20 poor Snake hour ⟨사시 癸巳時⟩ | an unlucky hour ⟨흑도시 구진 勾陳 (Hooked Array)⟩ | An unlucky hour: delays and tangles; avoid new starts.
     11:20-13:20 good Horse hour ⟨오시 甲午時⟩ | a lucky hour; a helper hour for the day ⟨황도시 청룡 靑龍 (Green Dragon) · 귀인시⟩ | A lucky hour: good for starting things, business and travel.
     13:20-15:20 good Goat hour ⟨미시 乙未時⟩ | a lucky hour ⟨황도시 명당 明堂 (Bright Hall)⟩ | A lucky hour: good for meetings, seeing important people and signing.
@@ -309,7 +309,7 @@
     01:00-03:00 good Ox hour ⟨丑, star 8 八白⟩ | a lucky white star ⟨star 八白⟩ | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 good Tiger hour ⟨寅, star 9 九紫⟩ | the luckiest star of these 20 years ⟨star 九紫⟩ | Star 9, the luckiest star of this period: good for celebrations and being seen.
     05:00-07:00 good Rabbit hour ⟨卯, star 1 一白⟩ | a lucky white star ⟨star 一白⟩ | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor Dragon hour ⟨辰, star 2 二黑⟩ | brings illness; clashes with your birth year ⟨star 二黑 · 冲 戌⟩ | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor Dragon hour ⟨辰, star 2 二黑⟩ | brings illness; clashes with your birth year ⟨star 二黑 · 冲 戌⟩ | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair Snake hour ⟨巳, star 3 三碧⟩ | brings arguments ⟨star 三碧⟩ | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair Horse hour ⟨午, star 4 四綠⟩ | a gentle star for study ⟨star 四綠⟩ | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor Goat hour ⟨未, star 5 五黃⟩ | the worst star ⟨star 五黃⟩ | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -346,13 +346,13 @@
     00:00-00:21 poor Anxiety time, Friday's night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     00:21-01:56 good Auspicious time, Friday's night ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     01:56-03:13 good Nectar time, Friday's night ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
-    03:13-06:41 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:41-08:06 poor Unlucky stretch + Unlucky half-day ⟨Gulika Kalam · Vishti (Bhadra)⟩ | avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:06-09:31 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:31-10:56 poor Unlucky stretch + Unlucky half-day ⟨Rahu Kalam · Vishti (Bhadra)⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    10:56-13:46 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:46-15:11 poor Unlucky stretch + Unlucky half-day ⟨Yamaganda · Vishti (Bhadra)⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:11-15:54 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Hindu almanac marks: don’t start anything important now.
+    03:13-06:41 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    06:41-08:06 poor Unlucky stretch + Unlucky half-day ⟨Gulika Kalam · Vishti (Bhadra)⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:06-09:31 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    09:31-10:56 poor Unlucky stretch + Unlucky half-day ⟨Rahu Kalam · Vishti (Bhadra)⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    10:56-13:46 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    13:46-15:11 poor Unlucky stretch + Unlucky half-day ⟨Yamaganda · Vishti (Bhadra)⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:11-15:54 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
     15:54-16:36 good Nectar time ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
     16:36-18:01 poor Loss time ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     18:01-19:36 good Gain time, night ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -487,7 +487,7 @@
     01:00-03:00 fair Ox hour ⟨丑, star 2 二黑⟩ | brings illness ⟨star 二黑⟩ | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair Tiger hour ⟨寅, star 3 三碧⟩ | brings arguments ⟨star 三碧⟩ | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 fair Rabbit hour ⟨卯, star 4 四綠⟩ | a gentle star for study ⟨star 四綠⟩ | Star 4, the scholar star: good for study, exams, writing and gentle romance.
-    07:00-09:00 poor Dragon hour ⟨辰, star 5 五黃⟩ | the worst star; clashes with your birth year ⟨star 五黃 · 冲 戌⟩ | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor Dragon hour ⟨辰, star 5 五黃⟩ | the worst star; clashes with your birth year ⟨star 五黃 · 冲 戌⟩ | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good Snake hour ⟨巳, star 6 六白⟩ | a lucky white star ⟨star 六白⟩ | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair Horse hour ⟨午, star 7 七赤⟩ | brings loss and theft ⟨star 七赤⟩ | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good Goat hour ⟨未, star 8 八白⟩ | a lucky white star ⟨star 八白⟩ | Star 8, a lucky white star: good for money, property and steady gain.
@@ -529,10 +529,10 @@
     09:32-10:57 good Gain time ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
     10:57-11:59 good Nectar time ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
     11:59-12:22 good Lucky midday stretch ⟨Abhijit muhurta⟩ | the winning stretch around midday, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:22-13:47 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:22-13:47 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:47-15:12 good Auspicious time ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    15:12-16:37 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:37-18:02 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:12-16:37 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:37-18:02 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:02-19:37 good Auspicious time, night ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     19:37-21:12 good Nectar time, night ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
     21:12-22:47 fair Moving time, night ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
@@ -668,7 +668,7 @@
     01:00-03:00 poor Ox hour ⟨丑, star 5 五黃⟩ | the worst star; clashes with the day ⟨star 五黃 · hour breaker, 未⟩ | The worst hour of the day: it clashes with the day itself, so put off anything important.
     03:00-05:00 good Tiger hour ⟨寅, star 6 六白⟩ | a lucky white star ⟨star 六白⟩ | Star 6, a lucky white star: good for authority, bosses and official business.
     05:00-07:00 fair Rabbit hour ⟨卯, star 7 七赤⟩ | brings loss and theft ⟨star 七赤⟩ | Star 7, the robbery star: avoid money deals and watch your things.
-    07:00-09:00 fair Dragon hour ⟨辰, star 8 八白⟩ | a lucky white star; clashes with your birth year ⟨star 八白 · 冲 戌⟩ | Star 8, a lucky white star: good for money, property and steady gain.
+    07:00-09:00 fair Dragon hour ⟨辰, star 8 八白⟩ | a lucky white star; clashes with your birth year ⟨star 八白 · 冲 戌⟩ | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:00-11:00 good Snake hour ⟨巳, star 9 九紫⟩ | the luckiest star of these 20 years ⟨star 九紫⟩ | Star 9, the luckiest star of this period: good for celebrations and being seen.
     11:00-13:00 good Horse hour ⟨午, star 1 一白⟩ | a lucky white star ⟨star 一白⟩ | Star 1, a lucky white star: good for career, new contacts and romance.
     13:00-15:00 fair Goat hour ⟨未, star 2 二黑⟩ | brings illness ⟨star 二黑⟩ | Star 2, the sickness star: avoid medical matters and new starts.
@@ -708,12 +708,12 @@
     03:32-05:07 poor Anxiety time, Sunday's night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     05:07-06:42 good Auspicious time, Sunday's night ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     06:42-08:07 good Nectar time ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
-    08:07-09:32 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:07-09:32 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:32-10:57 good Auspicious time ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    10:57-12:22 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    10:57-12:22 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:22-12:45 good Lucky midday stretch ⟨Abhijit muhurta⟩ | the winning stretch around midday, good for any start | The winning hour around local noon: good for starting almost anything.
     12:45-13:47 poor Anxiety time ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:47-15:12 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:47-15:12 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:12-16:37 good Gain time ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
     16:37-18:03 good Nectar time ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
     18:03-19:38 fair Moving time, night ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
@@ -823,7 +823,7 @@
     01:20-03:20 poor Ox hour ⟨축시 乙丑時⟩ | a lucky hour; a helper hour for the day; clashes with your birth day ⟨황도시 명당 明堂 (Bright Hall) · 귀인시 · 충 day branch 未⟩ | This hour clashes with your birth day. It may suit other people, but put off anything important of your own.
     03:20-05:20 poor Tiger hour ⟨인시 丙寅時⟩ | an unlucky hour; clashes with the day itself ⟨흑도시 천형 天刑 (Heavenly Punishment) · 申 일파⟩ | The worst hour of the day: it clashes with the day itself, so put off anything important.
     05:20-07:20 poor Rabbit hour ⟨묘시 丁卯時⟩ | an unlucky hour ⟨흑도시 주작 朱雀 (Red Bird)⟩ | An unlucky hour: quarrels and gossip come easily; avoid arguments and signing papers.
-    07:20-09:20 fair Dragon hour ⟨진시 戊辰時⟩ | a lucky hour; clashes with your birth year ⟨황도시 금궤 金匱 (Golden Coffer) · 충 year branch 戌⟩ | Lucky for most people but weaker for you: fine for everyday things.
+    07:20-09:20 fair Dragon hour ⟨진시 戊辰時⟩ | a lucky hour; clashes with your birth year ⟨황도시 금궤 金匱 (Golden Coffer) · 충 year branch 戌⟩ | This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.
     09:20-11:20 good Snake hour ⟨사시 己巳時⟩ | a lucky hour ⟨황도시 천덕 天德 (Heavenly Virtue)⟩ | A lucky hour: good for most things, asking favours and ceremonies.
     11:20-13:20 poor Horse hour ⟨오시 庚午時⟩ | an unlucky hour ⟨흑도시 백호 白虎 (White Tiger)⟩ | An unlucky hour: avoid travel, operations and risky moves.
     13:20-15:20 good Goat hour ⟨미시 辛未時⟩ | a lucky hour; a helper hour for the day ⟨황도시 옥당 玉堂 (Jade Hall) · 귀인시⟩ | A lucky hour: good for study, office work and requests.
@@ -843,7 +843,7 @@
     01:00-03:00 good Ox hour ⟨丑, star 8 八白⟩ | a lucky white star ⟨star 八白⟩ | Star 8, a lucky white star: good for money, property and steady gain.
     03:00-05:00 poor Tiger hour ⟨寅, star 9 九紫⟩ | the luckiest star of these 20 years; clashes with the day ⟨star 九紫 · hour breaker, 申⟩ | The worst hour of the day: it clashes with the day itself, so put off anything important.
     05:00-07:00 good Rabbit hour ⟨卯, star 1 一白⟩ | a lucky white star ⟨star 一白⟩ | Star 1, a lucky white star: good for career, new contacts and romance.
-    07:00-09:00 poor Dragon hour ⟨辰, star 2 二黑⟩ | brings illness; clashes with your birth year ⟨star 二黑 · 冲 戌⟩ | Star 2, the sickness star: avoid medical matters and new starts.
+    07:00-09:00 poor Dragon hour ⟨辰, star 2 二黑⟩ | brings illness; clashes with your birth year ⟨star 二黑 · 冲 戌⟩ | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 fair Snake hour ⟨巳, star 3 三碧⟩ | brings arguments ⟨star 三碧⟩ | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     11:00-13:00 fair Horse hour ⟨午, star 4 四綠⟩ | a gentle star for study ⟨star 四綠⟩ | Star 4, the scholar star: good for study, exams, writing and gentle romance.
     13:00-15:00 poor Goat hour ⟨未, star 5 五黃⟩ | the worst star ⟨star 五黃⟩ | Star 5, the Five Yellow, the worst star: avoid starting anything.
@@ -884,17 +884,17 @@
     05:07-06:42 fair Moving time, Monday's night ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
     06:42-08:07 poor Illness time ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
     08:07-09:32 poor Anxiety time ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    09:32-10:58 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:32-10:58 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     10:58-12:00 fair Gain time ⟨Labh choghadiya⟩ | a lucky stretch, but the Moon is in a harsh star group ⟨fierce or sharp nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:00-12:23 fair Lucky midday stretch ⟨Abhijit muhurta⟩ | a lucky stretch, but the Moon is in a harsh star group ⟨fierce or sharp nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    12:23-13:48 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:23-13:48 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:48-15:13 poor Loss time ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
-    15:13-16:38 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:13-16:38 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:38-18:03 poor Illness time ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
     18:03-19:38 poor Loss time, night ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     19:38-21:13 fair Gain time, night ⟨Labh choghadiya⟩ | a lucky stretch, but the Moon is in a harsh star group ⟨fierce or sharp nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:13-22:09 poor Anxiety time, night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    22:09-00:00 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Hindu almanac marks: don’t start anything important now.
+    22:09-00:00 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-06 wd3: Avoid score -0.4 (agree 2, against 2)
   together: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
     work: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
@@ -1028,7 +1028,7 @@
     01:00-03:00 fair Ox hour ⟨丑, star 2 二黑⟩ | brings illness ⟨star 二黑⟩ | Star 2, the sickness star: avoid medical matters and new starts.
     03:00-05:00 fair Tiger hour ⟨寅, star 3 三碧⟩ | brings arguments ⟨star 三碧⟩ | Star 3, the quarrel star: avoid contracts, arguments and court matters.
     05:00-07:00 poor Rabbit hour ⟨卯, star 4 四綠⟩ | a gentle star for study; clashes with the day ⟨star 四綠 · hour breaker, 酉⟩ | The worst hour of the day: it clashes with the day itself, so put off anything important.
-    07:00-09:00 poor Dragon hour ⟨辰, star 5 五黃⟩ | the worst star; clashes with your birth year ⟨star 五黃 · 冲 戌⟩ | Star 5, the Five Yellow, the worst star: avoid starting anything.
+    07:00-09:00 poor Dragon hour ⟨辰, star 5 五黃⟩ | the worst star; clashes with your birth year ⟨star 五黃 · 冲 戌⟩ | This hour clashes with your birth year, so put off anything important of your own.
     09:00-11:00 good Snake hour ⟨巳, star 6 六白⟩ | a lucky white star ⟨star 六白⟩ | Star 6, a lucky white star: good for authority, bosses and official business.
     11:00-13:00 fair Horse hour ⟨午, star 7 七赤⟩ | brings loss and theft ⟨star 七赤⟩ | Star 7, the robbery star: avoid money deals and watch your things.
     13:00-15:00 good Goat hour ⟨未, star 8 八白⟩ | a lucky white star ⟨star 八白⟩ | Star 8, a lucky white star: good for money, property and steady gain.
@@ -1062,13 +1062,13 @@
     ! Today's star is poor for you, counted from your birth star: the most difficult star; rest and avoid risks. ⟨Tara Bala: Naidhana (destruction)⟩
     ! The Moon is in its hardest place for you: the most sensitive days of your month. ⟨Chandrashtama, the 8th sign from your Moon⟩
     slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    00:00-04:37 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Hindu almanac marks: don’t start anything important now.
-    04:37-08:08 poor Unlucky half-day + Sensitive stretch for you ⟨Vishti (Bhadra) · Chandrashtama⟩ | no happy events | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:08-09:33 poor Unlucky stretch + Unlucky half-day + Sensitive stretch for you ⟨Yamaganda · Vishti (Bhadra) · Chandrashtama⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:33-10:58 poor Unlucky half-day + Sensitive stretch for you ⟨Vishti (Bhadra) · Chandrashtama⟩ | no happy events | A bad period every Hindu almanac marks: don’t start anything important now.
-    10:58-11:26 poor Unlucky stretch + Unlucky half-day + Sensitive stretch for you ⟨Gulika Kalam · Vishti (Bhadra) · Chandrashtama⟩ | avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    11:26-12:23 poor Unlucky stretch + Sensitive stretch for you ⟨Gulika Kalam · Chandrashtama⟩ | avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:23-13:48 poor Unlucky stretch + Sensitive stretch for you ⟨Rahu Kalam · Chandrashtama⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-04:37 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    04:37-08:08 poor Unlucky half-day + Sensitive stretch for you ⟨Vishti (Bhadra) · Chandrashtama⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    08:08-09:33 poor Unlucky stretch + Unlucky half-day + Sensitive stretch for you ⟨Yamaganda · Vishti (Bhadra) · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:33-10:58 poor Unlucky half-day + Sensitive stretch for you ⟨Vishti (Bhadra) · Chandrashtama⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    10:58-11:26 poor Unlucky stretch + Unlucky half-day + Sensitive stretch for you ⟨Gulika Kalam · Vishti (Bhadra) · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:26-12:23 poor Unlucky stretch + Sensitive stretch for you ⟨Gulika Kalam · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:23-13:48 poor Unlucky stretch + Sensitive stretch for you ⟨Rahu Kalam · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:48-00:00 poor Sensitive stretch for you ⟨Chandrashtama⟩ | the Moon is in its hardest place for you | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
 2027-01-07 wd4: Avoid score -1.5 (agree 1, against 4)
   together: avoid -1.5, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -2, western 0] firm: bazi, thai, flyingstars, vedic, vedic
@@ -1231,13 +1231,13 @@
     ! The Moon is in its hardest place for you: the most sensitive days of your month. ⟨Chandrashtama, the 8th sign from your Moon⟩
     slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
     00:00-00:44 poor Sensitive stretch for you ⟨Chandrashtama⟩ | the Moon is in its hardest place for you | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    00:44-06:43 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:43-08:08 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Yamaganda · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:08-09:33 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:33-10:58 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Gulika Kalam · Amavasya · Chandrashtama⟩ | avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    10:58-13:49 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:49-15:14 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Rahu Kalam · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:14-00:00 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:44-06:43 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    06:43-08:08 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Yamaganda · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:08-09:33 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:33-10:58 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Gulika Kalam · Amavasya · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    10:58-13:49 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    13:49-15:14 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Rahu Kalam · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:14-00:00 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
 
 ==================== any, th ====================
 
@@ -1350,7 +1350,7 @@
     01:20-03:20 poor ยามฉลู ⟨축시 丁丑時⟩ | ยามไม่ดี · ยามที่มีคนคอยช่วย · ขัดกับวันเกิดของคุณ ⟨흑도시 현무 玄武 (เต่าดำ) · 귀인시 · 충 กิ่งวัน 未⟩ | ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน
     03:20-05:20 good ยามขาล ⟨인시 戊寅時⟩ | ยามดี ⟨황도시 사명 司命 (ผู้คุมชะตา)⟩ | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
     05:20-07:20 poor ยามเถาะ ⟨묘시 己卯時⟩ | ยามไม่ดี ⟨흑도시 구진 勾陳 (ตะขอเกี่ยว)⟩ | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
-    07:20-09:20 fair ยามมะโรง ⟨진시 庚辰時⟩ | ยามดี · ขัดกับปีเกิดของคุณ ⟨황도시 청룡 靑龍 (มังกรเขียว) · 충 กิ่งปี 戌⟩ | ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้
+    07:20-09:20 fair ยามมะโรง ⟨진시 庚辰時⟩ | ยามดี · ขัดกับปีเกิดของคุณ ⟨황도시 청룡 靑龍 (มังกรเขียว) · 충 กิ่งปี 戌⟩ | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:20-11:20 good ยามมะเส็ง ⟨사시 辛巳時⟩ | ยามดี ⟨황도시 명당 明堂 (หอสว่าง)⟩ | ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา
     11:20-13:20 poor ยามมะเมีย ⟨오시 壬午時⟩ | ยามไม่ดี ⟨흑도시 천형 天刑 (โทษสวรรค์)⟩ | ยามไม่ดี: ทำงานประจำไป เลี่ยงเรื่องกฎหมายและการเซ็นสัญญา
     13:20-15:20 fair ยามมะแม ⟨미시 癸未時⟩ | ยามไม่ดี · ยามที่มีคนคอยช่วย ⟨흑도시 주작 朱雀 (หงส์แดง) · 귀인시⟩ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
@@ -1371,7 +1371,7 @@
     01:00-03:00 poor ยามฉลู ⟨丑 ดาว 5 五黃⟩ | ดาวที่ต้องระวังที่สุด ⟨ดาว 五黃⟩ | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
     03:00-05:00 good ยามขาล ⟨寅 ดาว 6 六白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 六白⟩ | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยามเถาะ ⟨卯 ดาว 7 七赤⟩ | ระวังเรื่องเงินและของหาย ⟨ดาว 七赤⟩ | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยามมะโรง ⟨辰 ดาว 8 八白⟩ | ดาวขาวที่ให้โชค · ขัดกับปีเกิดของคุณ ⟨ดาว 八白 · ชง 戌⟩ | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยามมะโรง ⟨辰 ดาว 8 八白⟩ | ดาวขาวที่ให้โชค · ขัดกับปีเกิดของคุณ ⟨ดาว 八白 · ชง 戌⟩ | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยามมะเส็ง ⟨巳 ดาว 9 九紫⟩ | ดาวที่ดีที่สุดในช่วงนี้ ⟨ดาว 九紫⟩ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยามมะเมีย ⟨午 ดาว 1 一白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 一白⟩ | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 fair ยามมะแม ⟨未 ดาว 2 二黑⟩ | ดูแลสุขภาพหน่อย ⟨ดาว 二黑⟩ | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
@@ -1529,7 +1529,7 @@
     01:20-03:20 poor ยามฉลู ⟨축시 己丑時⟩ | ยามดี · ขัดกับวันเกิดของคุณ ⟨황도시 옥당 玉堂 (หอหยก) · 충 กิ่งวัน 未⟩ | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
     03:20-05:20 fair ยามขาล ⟨인시 庚寅時⟩ | ยามไม่ดี · ยามที่มีคนคอยช่วย ⟨흑도시 천뢰 天牢 (คุกสวรรค์) · 귀인시⟩ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
     05:20-07:20 poor ยามเถาะ ⟨묘시 辛卯時⟩ | ยามไม่ดี ⟨흑도시 현무 玄武 (เต่าดำ)⟩ | ยามไม่ดี: ระวังของหายและคนโกหก เลี่ยงการตกลงเรื่องเงิน
-    07:20-09:20 fair ยามมะโรง ⟨진시 壬辰時⟩ | ยามดี · ขัดกับปีเกิดของคุณ ⟨황도시 사명 司命 (ผู้คุมชะตา) · 충 กิ่งปี 戌⟩ | ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้
+    07:20-09:20 fair ยามมะโรง ⟨진시 壬辰時⟩ | ยามดี · ขัดกับปีเกิดของคุณ ⟨황도시 사명 司命 (ผู้คุมชะตา) · 충 กิ่งปี 戌⟩ | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:20-11:20 poor ยามมะเส็ง ⟨사시 癸巳時⟩ | ยามไม่ดี ⟨흑도시 구진 勾陳 (ตะขอเกี่ยว)⟩ | ยามไม่ดี: ล่าช้าและยุ่งเหยิง อย่าเริ่มเรื่องใหม่
     11:20-13:20 good ยามมะเมีย ⟨오시 甲午時⟩ | ยามดี · ยามที่มีคนคอยช่วย ⟨황도시 청룡 靑龍 (มังกรเขียว) · 귀인시⟩ | ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง
     13:20-15:20 good ยามมะแม ⟨미시 乙未時⟩ | ยามดี ⟨황도시 명당 明堂 (หอสว่าง)⟩ | ยามดี: เหมาะกับการนัดพบ พบผู้ใหญ่ และเซ็นสัญญา
@@ -1549,7 +1549,7 @@
     01:00-03:00 good ยามฉลู ⟨丑 ดาว 8 八白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 八白⟩ | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 good ยามขาล ⟨寅 ดาว 9 九紫⟩ | ดาวที่ดีที่สุดในช่วงนี้ ⟨ดาว 九紫⟩ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     05:00-07:00 good ยามเถาะ ⟨卯 ดาว 1 一白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 一白⟩ | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยามมะโรง ⟨辰 ดาว 2 二黑⟩ | ดูแลสุขภาพหน่อย · ขัดกับปีเกิดของคุณ ⟨ดาว 二黑 · ชง 戌⟩ | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยามมะโรง ⟨辰 ดาว 2 二黑⟩ | ดูแลสุขภาพหน่อย · ขัดกับปีเกิดของคุณ ⟨ดาว 二黑 · ชง 戌⟩ | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยามมะเส็ง ⟨巳 ดาว 3 三碧⟩ | ทำให้ทะเลาะกันง่าย ⟨ดาว 三碧⟩ | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยามมะเมีย ⟨午 ดาว 4 四綠⟩ | ดาวอ่อนโยน ช่วยเรื่องการเรียน ⟨ดาว 四綠⟩ | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยามมะแม ⟨未 ดาว 5 五黃⟩ | ดาวที่ต้องระวังที่สุด ⟨ดาว 五黃⟩ | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -1727,7 +1727,7 @@
     01:00-03:00 fair ยามฉลู ⟨丑 ดาว 2 二黑⟩ | ดูแลสุขภาพหน่อย ⟨ดาว 二黑⟩ | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยามขาล ⟨寅 ดาว 3 三碧⟩ | ทำให้ทะเลาะกันง่าย ⟨ดาว 三碧⟩ | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 fair ยามเถาะ ⟨卯 ดาว 4 四綠⟩ | ดาวอ่อนโยน ช่วยเรื่องการเรียน ⟨ดาว 四綠⟩ | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
-    07:00-09:00 poor ยามมะโรง ⟨辰 ดาว 5 五黃⟩ | ดาวที่ต้องระวังที่สุด · ขัดกับปีเกิดของคุณ ⟨ดาว 五黃 · ชง 戌⟩ | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยามมะโรง ⟨辰 ดาว 5 五黃⟩ | ดาวที่ต้องระวังที่สุด · ขัดกับปีเกิดของคุณ ⟨ดาว 五黃 · ชง 戌⟩ | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยามมะเส็ง ⟨巳 ดาว 6 六白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 六白⟩ | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยามมะเมีย ⟨午 ดาว 7 七赤⟩ | ระวังเรื่องเงินและของหาย ⟨ดาว 七赤⟩ | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยามมะแม ⟨未 ดาว 8 八白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 八白⟩ | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
@@ -1908,7 +1908,7 @@
     01:00-03:00 poor ยามฉลู ⟨丑 ดาว 5 五黃⟩ | ดาวที่ต้องระวังที่สุด · ช่วงเวลานี้ปะทะกับวัน ⟨ดาว 五黃 · ชง 未⟩ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     03:00-05:00 good ยามขาล ⟨寅 ดาว 6 六白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 六白⟩ | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     05:00-07:00 fair ยามเถาะ ⟨卯 ดาว 7 七赤⟩ | ระวังเรื่องเงินและของหาย ⟨ดาว 七赤⟩ | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
-    07:00-09:00 fair ยามมะโรง ⟨辰 ดาว 8 八白⟩ | ดาวขาวที่ให้โชค · ขัดกับปีเกิดของคุณ ⟨ดาว 八白 · ชง 戌⟩ | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
+    07:00-09:00 fair ยามมะโรง ⟨辰 ดาว 8 八白⟩ | ดาวขาวที่ให้โชค · ขัดกับปีเกิดของคุณ ⟨ดาว 八白 · ชง 戌⟩ | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:00-11:00 good ยามมะเส็ง ⟨巳 ดาว 9 九紫⟩ | ดาวที่ดีที่สุดในช่วงนี้ ⟨ดาว 九紫⟩ | ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น
     11:00-13:00 good ยามมะเมีย ⟨午 ดาว 1 一白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 一白⟩ | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
     13:00-15:00 fair ยามมะแม ⟨未 ดาว 2 二黑⟩ | ดูแลสุขภาพหน่อย ⟨ดาว 二黑⟩ | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
@@ -2063,7 +2063,7 @@
     01:20-03:20 poor ยามฉลู ⟨축시 乙丑時⟩ | ยามดี · ยามที่มีคนคอยช่วย · ขัดกับวันเกิดของคุณ ⟨황도시 명당 明堂 (หอสว่าง) · 귀인시 · 충 กิ่งวัน 未⟩ | ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน
     03:20-05:20 poor ยามขาล ⟨인시 丙寅時⟩ | ยามไม่ดี · ยามนี้ขัดกับวันนี้ ⟨흑도시 천형 天刑 (โทษสวรรค์) · 申 일파⟩ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     05:20-07:20 poor ยามเถาะ ⟨묘시 丁卯時⟩ | ยามไม่ดี ⟨흑도시 주작 朱雀 (หงส์แดง)⟩ | ยามไม่ดี: ทะเลาะกันง่าย มีเรื่องซุบซิบ เลี่ยงการโต้เถียงและการเซ็นเอกสาร
-    07:20-09:20 fair ยามมะโรง ⟨진시 戊辰時⟩ | ยามดี · ขัดกับปีเกิดของคุณ ⟨황도시 금궤 金匱 (หีบทอง) · 충 กิ่งปี 戌⟩ | ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้
+    07:20-09:20 fair ยามมะโรง ⟨진시 戊辰時⟩ | ยามดี · ขัดกับปีเกิดของคุณ ⟨황도시 금궤 金匱 (หีบทอง) · 충 กิ่งปี 戌⟩ | ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า
     09:20-11:20 good ยามมะเส็ง ⟨사시 己巳時⟩ | ยามดี ⟨황도시 천덕 天德 (คุณธรรมสวรรค์)⟩ | ยามดี: ทำได้แทบทุกเรื่อง เหมาะกับการขอความช่วยเหลือและงานพิธี
     11:20-13:20 poor ยามมะเมีย ⟨오시 庚午時⟩ | ยามไม่ดี ⟨흑도시 백호 白虎 (เสือขาว)⟩ | ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง
     13:20-15:20 good ยามมะแม ⟨미시 辛未時⟩ | ยามดี · ยามที่มีคนคอยช่วย ⟨황도시 옥당 玉堂 (หอหยก) · 귀인시⟩ | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
@@ -2083,7 +2083,7 @@
     01:00-03:00 good ยามฉลู ⟨丑 ดาว 8 八白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 八白⟩ | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง
     03:00-05:00 poor ยามขาล ⟨寅 ดาว 9 九紫⟩ | ดาวที่ดีที่สุดในช่วงนี้ · ช่วงเวลานี้ปะทะกับวัน ⟨ดาว 九紫 · ชง 申⟩ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
     05:00-07:00 good ยามเถาะ ⟨卯 ดาว 1 一白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 一白⟩ | ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก
-    07:00-09:00 poor ยามมะโรง ⟨辰 ดาว 2 二黑⟩ | ดูแลสุขภาพหน่อย · ขัดกับปีเกิดของคุณ ⟨ดาว 二黑 · ชง 戌⟩ | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
+    07:00-09:00 poor ยามมะโรง ⟨辰 ดาว 2 二黑⟩ | ดูแลสุขภาพหน่อย · ขัดกับปีเกิดของคุณ ⟨ดาว 二黑 · ชง 戌⟩ | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 fair ยามมะเส็ง ⟨巳 ดาว 3 三碧⟩ | ทำให้ทะเลาะกันง่าย ⟨ดาว 三碧⟩ | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     11:00-13:00 fair ยามมะเมีย ⟨午 ดาว 4 四綠⟩ | ดาวอ่อนโยน ช่วยเรื่องการเรียน ⟨ดาว 四綠⟩ | ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป
     13:00-15:00 poor ยามมะแม ⟨未 ดาว 5 五黃⟩ | ดาวที่ต้องระวังที่สุด ⟨ดาว 五黃⟩ | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
@@ -2268,7 +2268,7 @@
     01:00-03:00 fair ยามฉลู ⟨丑 ดาว 2 二黑⟩ | ดูแลสุขภาพหน่อย ⟨ดาว 二黑⟩ | ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่
     03:00-05:00 fair ยามขาล ⟨寅 ดาว 3 三碧⟩ | ทำให้ทะเลาะกันง่าย ⟨ดาว 三碧⟩ | ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ
     05:00-07:00 poor ยามเถาะ ⟨卯 ดาว 4 四綠⟩ | ดาวอ่อนโยน ช่วยเรื่องการเรียน · ช่วงเวลานี้ปะทะกับวัน ⟨ดาว 四綠 · ชง 酉⟩ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
-    07:00-09:00 poor ยามมะโรง ⟨辰 ดาว 5 五黃⟩ | ดาวที่ต้องระวังที่สุด · ขัดกับปีเกิดของคุณ ⟨ดาว 五黃 · ชง 戌⟩ | ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่
+    07:00-09:00 poor ยามมะโรง ⟨辰 ดาว 5 五黃⟩ | ดาวที่ต้องระวังที่สุด · ขัดกับปีเกิดของคุณ ⟨ดาว 五黃 · ชง 戌⟩ | ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน
     09:00-11:00 good ยามมะเส็ง ⟨巳 ดาว 6 六白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 六白⟩ | ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ
     11:00-13:00 fair ยามมะเมีย ⟨午 ดาว 7 七赤⟩ | ระวังเรื่องเงินและของหาย ⟨ดาว 七赤⟩ | ดาว 7 ดาวโจร: เลี่ยงการตกลงเรื่องเงินและระวังของหาย
     13:00-15:00 good ยามมะแม ⟨未 ดาว 8 八白⟩ | ดาวขาวที่ให้โชค ⟨ดาว 八白⟩ | ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง

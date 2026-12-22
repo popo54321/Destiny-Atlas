@@ -21,6 +21,8 @@ import {
   STEM_PLAIN,
   TENSION_PLAIN,
   TWELVE_PLAIN,
+  VERDICT_CHAPTER,
+  VERDICT_LOOKS,
   VERDICT_PLAIN,
   YEAR_TIP,
   energy,
@@ -254,8 +256,8 @@ export const EN: SajuWords = {
     bullet: (p, gender) =>
       `${p.startYear} to ${p.endYear + 1}, 만 ${p.ageMan} / 세는나이 ${p.ageKorean}: ${gzKo(p.stem, p.branch)}, ${godKo(p.stemGod)} over ${godKo(p.branchGod)}, ${stageKo(p.stage)}. ${cap(godText(p.stemGod, gender))}; ${godText(p.branchGod, gender)}. ${VERDICT_KO[p.verdict]}.${p.relations.length ? ` ${p.relations.join('; ')}.` : ''}`,
     plainIntro: 'Life moves in ten-year chapters, each with its own mood.',
-    plainCurrent: (p) => `From ${p.startYear} to ${p.endYear + 1} you are in a ${VERDICT_PLAIN[p.verdict]} chapter, with themes of ${GOD_PLAIN[p.stemGod]}. ${CHAPTER_TIP[p.verdict]}`,
-    plainNext: (p, cur) => `The ${cur ? 'next' : 'first'} chapter, from ${p.startYear}, looks ${VERDICT_PLAIN[p.verdict]} and brings ${GOD_PLAIN[p.stemGod]}.`,
+    plainCurrent: (p) => `From ${p.startYear} to ${p.endYear + 1} you are in ${VERDICT_CHAPTER[p.verdict]}, with themes of ${GOD_PLAIN[p.stemGod]}. ${CHAPTER_TIP[p.verdict]}`,
+    plainNext: (p, cur) => `The ${cur ? 'next' : 'first'} chapter, from ${p.startYear}, ${VERDICT_LOOKS[p.verdict]} and brings ${GOD_PLAIN[p.stemGod]}.`,
   },
   year: {
     title: (t, y) => `${t ? 'This year' : 'Next year'}: ${y}`,
@@ -273,7 +275,7 @@ export const EN: SajuWords = {
       const good = y.good.length ? ` ${v === 'challenging' ? 'What still helps' : 'What helps'} is ${names(y.good)}, which balances you.` : ''
       const areas = y.clash.length ? list(y.clash.map((k) => AREA_PLAIN[k])) : ''
       const bad = y.bad.length ? ` The hard part is ${names(y.bad)}, which ${y.bad.length > 1 ? 'work' : 'works'} against you${areas && y.bad.length < 2 ? `, and friction with ${areas}` : ''}.` : areas ? ` The hard part is friction with ${areas}.` : ''
-      return `Overall it looks ${VERDICT_PLAIN[v]}, ${YEAR_TIP[v]}${good}${bad}`
+      return `Overall it ${VERDICT_LOOKS[v]}, ${YEAR_TIP[v]}${good}${bad}`
     },
     plainSamjae: `It is also one of your three careful years in Korean folk belief. Take extra care with risky deals, contracts and travel, but there is no need to fear it.`,
   },

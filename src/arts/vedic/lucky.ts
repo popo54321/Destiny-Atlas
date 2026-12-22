@@ -120,10 +120,10 @@ export function vedicLuck(firstSign: number, lagnaKnown: boolean): ArtLuck {
   if (avoid.colours.length) rows.push(avoid)
   return {
     art: 'vedic',
-    title: { en: 'Hindu planet colours', th: 'สีตามดาวแบบอินเดีย' },
+    title: { en: 'Indian planet colours', th: 'สีตามดาวแบบอินเดีย' },
     basis: lagnaKnown
-      ? { en: 'In a Hindu chart a planet looks after each part of your life, and you wear that planet’s colour for it. The numbers are the planets’ numbers in Indian numerology.', th: 'ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' }
-      : { en: 'In a Hindu chart a planet looks after each part of your life, and you wear that planet’s colour for it. Your birth time isn’t known, so this is worked out from your Moon sign and may change if you add it. The numbers are the planets’ numbers in Indian numerology.', th: 'ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น คุณยังไม่ได้ใส่เวลาเกิด จึงคิดจากราศีที่ดวงจันทร์อยู่ ถ้าใส่เวลาเกิดแล้วสีอาจเปลี่ยน ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' },
+      ? { en: 'In an Indian chart a planet looks after each part of your life, and you wear that planet’s colour for it. The numbers are the planets’ numbers in Indian numerology.', th: 'ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' }
+      : { en: 'In an Indian chart a planet looks after each part of your life, and you wear that planet’s colour for it. Your birth time isn’t known, so this is worked out from your Moon sign and may change if you add it. The numbers are the planets’ numbers in Indian numerology.', th: 'ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น คุณยังไม่ได้ใส่เวลาเกิด จึงคิดจากราศีที่ดวงจันทร์อยู่ ถ้าใส่เวลาเกิดแล้วสีอาจเปลี่ยน ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' },
     rows,
   }
 }
@@ -133,7 +133,7 @@ function vedicDayLuck(weekday: number): ArtLuck {
   const p: Graha = (['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'] as Graha[])[weekday]
   return {
     art: 'vedic',
-    title: { en: 'Hindu colour of the day', th: 'สีประจำวันแบบอินเดีย' },
+    title: { en: 'Indian colour of the day', th: 'สีประจำวันแบบอินเดีย' },
     basis: { en: `Each day of the week belongs to a planet. Today is the day of ${inText(p)}.`, th: `แต่ละวันมีดาวประจำวัน วันนี้เป็นวันของดาว${GRAHA_NAME[p].th}` },
     rows: [grahaRow({ en: 'Wear today, for any purpose', th: 'ควรใส่วันนี้ ใช้ได้ทุกเรื่อง' }, [p], { en: `the colour of ${inText(p)}, today's planet`, th: `สีของดาว${GRAHA_NAME[p].th} ดาวประจำวันนี้` })],
   }
@@ -177,7 +177,7 @@ function vedicPersonDayLuck(weekday: number, firstSign: number, lagnaKnown: bool
   const ln = { en: shortEn(l1), th: GRAHA_NAME[l1].th }
   return {
     art: 'vedic',
-    title: { en: 'Hindu colour for you today', th: 'สีตามดาวแบบอินเดียของคุณวันนี้' },
+    title: { en: 'Indian colour for you today', th: 'สีตามดาวแบบอินเดียของคุณวันนี้' },
     lead: good
       ? { en: `Today's planet, ${pn.en}, is on your side. Wear its colour.`, th: `ดาวประจำวันนี้คือดาว${pn.th} ซึ่งช่วยคุณ ใส่สีของดาวนี้ได้เลย` }
       : bad
@@ -186,7 +186,7 @@ function vedicPersonDayLuck(weekday: number, firstSign: number, lagnaKnown: bool
           ? { en: `Today's planet, ${pn.en}, helps you with ${matter.en} and nothing else. Wear its colour for that, and the colour of ${ln.en} for everything else.`, th: `ดาวประจำวันนี้คือดาว${pn.th} ช่วยคุณเฉพาะเรื่อง${matter.th} จะทำเรื่องนั้นก็ใส่สีของดาวนี้ เรื่องอื่นใส่สีของดาว${ln.th}` }
           : { en: `Today's planet, ${pn.en}, is neither good nor bad for you, so wear the colour of your own planet, ${ln.en}.`, th: `ดาวประจำวันนี้คือดาว${pn.th} ไม่ดีไม่ร้ายกับคุณ จึงใส่สีของดาวประจำตัวคุณ คือดาว${ln.th}` },
     basis: {
-      en: `Today is the day of ${inText(p)}. In your Hindu chart this planet ${ruled.en}, so ${good ? 'the day is on your side' : bad ? 'its colour does not suit you today' : only ? `its colour is for ${matter.en} only` : 'it is neither good nor bad for you'}.${lagnaKnown ? '' : ' Your birth time isn’t known, so this is worked out from your Moon sign.'}`,
+      en: `Today is the day of ${inText(p)}. In your Indian chart this planet ${ruled.en}, so ${good ? 'the day is on your side' : bad ? 'its colour does not suit you today' : only ? `its colour is for ${matter.en} only` : 'it is neither good nor bad for you'}.${lagnaKnown ? '' : ' Your birth time isn’t known, so this is worked out from your Moon sign.'}`,
       th: `วันนี้เป็นวันของดาว${GRAHA_NAME[p].th} ในดวงอินเดียของคุณ ดาวนี้${ruled.th} ${good ? 'วันนี้ดาวจึงช่วยคุณ' : bad ? 'สีของดาวนี้จึงไม่เหมาะกับคุณวันนี้' : only ? `สีของดาวนี้จึงใช้เฉพาะเรื่อง${matter.th}` : 'จึงไม่ดีไม่ร้ายกับคุณ'}${lagnaKnown ? '' : ' (ไม่รู้เวลาเกิด จึงคิดจากราศีจันทร์ของคุณ)'}`,
     },
     rows,

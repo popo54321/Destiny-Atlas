@@ -4,7 +4,7 @@ import { TH } from './words.th.ts'
 
 const EN: PrayWords = {
   title: 'Places to pray',
-  intro: 'Type what you want to ask for, or press Adjust to pick it from a list, and see which temples and shrines people go to for it, in Thailand and across South-East, East and South Asia. Each place says how people pray there, what they bring, what to wear, and how they give thanks when a wish comes true.',
+  intro: 'Choose what you want to ask for, or type it in the search box, and see which temples and shrines people go to for it, in Thailand and across Asia. Each place says how to pray there, what to bring and wear, and how to give thanks when a wish comes true.',
   notice: 'Opening hours and customs change. Check before you go, dress politely, and follow what the temple or shrine asks.',
   cowAlt: 'The cow with its hooves joined in a wai',
   search: 'Search',
@@ -70,6 +70,17 @@ const EN: PrayWords = {
   why: 'Why people go',
   howToPray: 'How to pray there',
   offerings: 'What to bring',
+  firstVisit: {
+    'thai-temple': 'First time at a Thai temple?',
+    'thai-shrine': 'First time at a Thai shrine?',
+    chinese: 'First time at a Chinese temple?',
+    hindu: 'First time at a Hindu temple or shrine?',
+    shinto: 'First time at a Japanese shrine?',
+    'buddhist-abroad': 'First time at a temple in this part of Asia?',
+  },
+  firstVisitNote: 'If this place has its own way, follow the steps below. When you aren’t sure, do what the people around you do.',
+  birthYear: 'In Thai belief each of the 12 animal years has its own relic tower, and people like to visit theirs.',
+  findBirthYear: 'Find your birth-year tower',
   etiquette: 'What to wear and how to behave',
   dont: 'What not to do',
   thanks: 'When your wish comes true',

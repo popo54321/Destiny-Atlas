@@ -10,13 +10,13 @@ const ord = (n: number) => {
 }
 
 const EN: MonthGridWords = {
-  culture: { thai: 'Thai', chinese: 'Chinese', japanese: 'Japanese', korean: 'Korean', indian: 'Hindu', western: 'Western' },
+  culture: { thai: 'Thai', chinese: 'Chinese', japanese: 'Japanese', korean: 'Korean', indian: 'Indian', western: 'Western' },
   smallDate: {
     thai: 'the Thai lunar date: waxing while the Moon grows, waning while it shrinks',
-    chinese: 'the Chinese lunar date',
+    chinese: 'the Chinese lunar date (month.day, so 11.5 is day 5 of the 11th month)',
     japanese: 'the lucky-day name Japanese wall calendars print, with a word on what it means',
-    korean: 'the Korean lunar date (month.day)',
-    indian: 'the Hindu lunar day: waxing while the Moon grows, waning while it shrinks',
+    korean: 'the Korean lunar date (month.day, so 11.5 is day 5 of the 11th month)',
+    indian: 'the Indian lunar day: waxing while the Moon grows, waning while it shrinks',
     western: 'the Moon’s shape that night',
   },
 
@@ -26,6 +26,7 @@ const EN: MonthGridWords = {
   holyDay: 'Holy day',
   holyNote: 'A Buddhist holy day. Many people go to the temple, give food to monks and keep the Buddhist rules (precepts) for the day.',
 
+  leapShort: 'leap',
   cnFull: (m, d, leap) => `Day ${d} of the ${ord(m)} month${leap ? ' (an extra, leap month)' : ''}, Chinese lunar calendar`,
   cnFirst: 'The 1st of the lunar month, at the new moon. Many Chinese families make offerings at home or at a shrine on the 1st and the 15th.',
   cnFifteenth: 'The 15th of the lunar month, at the full moon. Many Chinese families make offerings at home or at a shrine on the 1st and the 15th.',
@@ -42,7 +43,7 @@ const EN: MonthGridWords = {
   jaKey: 'What the small words mean',
 
   inShort: (w, d) => `${w ? 'waxing' : 'waning'} ${d}`,
-  inFull: (w, d, m, extra) => `Day ${d} of the ${w ? 'waxing' : 'waning'} moon, in the Hindu month of ${m}${extra ? ' (an extra month)' : ''}`,
+  inFull: (w, d, m, extra) => `Day ${d} of the ${w ? 'waxing' : 'waning'} moon, in the Indian month of ${m}${extra ? ' (an extra month)' : ''}`,
   inMonths: LUNAR_MONTHS,
   inSpecial: {
     Ekadashi: { label: 'Ekadashi', note: 'Ekadashi, the 11th day of the waxing or waning moon. Many Hindus fast or eat no grains.' },

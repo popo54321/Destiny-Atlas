@@ -10,7 +10,7 @@ const lower = (s: string) => (/^[A-Z][a-z]/.test(s) ? s[0].toLowerCase() + s.sli
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 const EN: AgreeWords = {
-  verdict: { veryGood: 'Very good', good: 'Good', split: 'Split', mixed: 'Mixed', avoid: 'Avoid' },
+  verdict: { veryGood: 'Very good', good: 'Good', split: 'Split', mixed: 'Mixed', avoid: 'Needs care' },
   noView: 'No view',
   topic: { work: 'Work', money: 'Money', love: 'Love', health: 'Health', travel: 'Travel', study: 'Study', home: 'Home and family' },
   topicIn: { work: 'work', money: 'money', love: 'love', health: 'health', travel: 'travel', study: 'study', home: 'home and family' },
@@ -66,7 +66,7 @@ const EN: AgreeWords = {
   splitOn: (ts) => `Split on ${list(ts)}`,
   splitBadge: 'Split',
   calendarKey: 'A two-colour corner marks a day the traditions disagree on.',
-  monthSides: (topic, yes, no) => `${topic}: ${list(yes)} ${yes.length > 1 ? 'see' : 'sees'} a good month; ${list(no)} ${no.length > 1 ? 'see' : 'sees'} a hard one.`,
+  monthSides: (topic, yes, no) => `${topic}: ${list(yes)} ${yes.length > 1 ? 'see' : 'sees'} a good month; ${list(no)} ${no.length > 1 ? 'say' : 'says'} it needs care.`,
   matchSplit: 'The traditions disagree here. Both sides are shown; your own tradition does not settle a match.',
   splitHour: 'split',
 }

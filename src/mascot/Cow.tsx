@@ -227,9 +227,9 @@ function SunAndMoon() {
   return (
     <g>
       {Array.from({ length: 8 }, (_, i) => (
-        <path key={i} d="M24 113 V106" transform={`rotate(${i * 45} 24 132)`} stroke={COW.halo} strokeWidth="4" strokeLinecap="round" />
+        <path key={i} d="M30 113 V106" transform={`rotate(${i * 45} 30 132)`} stroke={COW.halo} strokeWidth="4" strokeLinecap="round" />
       ))}
-      <circle cx="24" cy="132" r="14" fill={COW.haloLight} {...stroke} />
+      <circle cx="30" cy="132" r="14" fill={COW.haloLight} {...stroke} />
       <path d="M182 114 A18 18 0 1 0 190 145 A15 15 0 0 1 182 114 Z" fill={COW.haloLight} {...stroke} />
     </g>
   )
@@ -269,8 +269,8 @@ const POSES: Record<CowPose, { behind?: ReactNode; front: ReactNode }> = {
   wai: {
     front: (
       <>
-        <Arm x={93} y={160} angle={14} />
-        <Arm x={107} y={160} angle={-14} />
+        <Arm x={82} y={166} angle={38} />
+        <Arm x={118} y={166} angle={-38} />
         <Sparkle x={36} y={140} s={0.8} />
         <Sparkle x={168} y={136} s={0.8} />
       </>

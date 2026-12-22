@@ -164,21 +164,24 @@ describe('Places to pray', () => {
   it('lists the places by topic first, opens one with how to pray and a map link', () => {
     show(<PrayPage />, 'th')
     expect(box.querySelector('[data-pose="wai"]')).toBeTruthy()
-    // The topics and the country sit behind "เปลี่ยนตัวเลือก" (Adjust, J20); the list shows at once.
-    expect(box.textContent).not.toContain('อยากขอเรื่องอะไร')
+    // What to ask for is in view over the list (J47); the country sits behind "เปลี่ยนตัวเลือก" (Adjust, J20).
+    expect(box.textContent).toContain('อยากขอเรื่องอะไร')
     expect(box.querySelectorAll('.shelf-card').length).toBeGreaterThan(5)
+    // A card has the first line; the rest is on the place's page.
+    expect(box.querySelector('.shelf-card-text')!.textContent).toBe('ตั้งขึ้นในปี พ.ศ. 2499 ตอนสร้างโรงแรมเอราวัณ')
     click('เปลี่ยนตัวเลือก')
-    expect(box.querySelector('.sheet')!.textContent).toContain('อยากขอเรื่องอะไร')
+    expect(box.querySelector('.sheet')!.textContent).not.toContain('อยากขอเรื่องอะไร')
     const countries = [...[...box.querySelectorAll('select')].at(-1)!.options].map((o) => o.textContent)
     expect(countries.slice(0, 3)).toEqual(['ทั้งหมด', 'ไทย', 'เมียนมา'])
+    click('เสร็จ')
     const topic = [...box.querySelectorAll<HTMLButtonElement>('.shelf-topic')].find((b) => b.textContent?.includes('ความรัก'))!
     act(() => topic.click())
     expect(topic.getAttribute('aria-pressed')).toBe('true')
-    click('เสร็จ')
     expect(box.querySelector('.shelf-adjust')!.textContent).toContain('ความรัก')
     expect(box.querySelector('.shelf-card strong')?.textContent).toBe('ศาลพระตรีมูรติ เซ็นทรัลเวิลด์')
     click('ศาลท้าวมหาพรหม')
     expect(box.textContent).toContain('ไหว้อย่างไร')
+    expect(box.querySelector('.fold')!.textContent).toBe('ไม่เคยไปไหว้เทพฮินดู เริ่มแบบนี้')
     expect(box.textContent).toContain('การแต่งกายและมารยาท')
     expect(box.querySelector('a[href^="https://www.google.com/maps/"]')).toBeTruthy()
   })

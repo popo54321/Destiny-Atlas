@@ -2,7 +2,7 @@ import type { Article } from '../../learn/types.ts'
 
 export const vedic: Article = {
   id: 'vedic',
-  name: 'Vedic astrology',
+  name: 'Indian astrology',
   native: 'ज्योतिष',
   summary:
     'The astrology of India, Jyotish: a chart read against the fixed stars, with the Moon’s nakshatra at its centre and life timed by planetary periods called dashas.',
@@ -93,7 +93,7 @@ export const vedic: Article = {
       paras: [
         'The app casts the chart with the Lahiri gap (ayanamsa), mean nodes and whole-sign houses, and draws it in the North or South Indian style. It shows the main chart (rashi) with the ninths chart for marriage (navamsa, D9) and the tenths chart for career (dasamsa, D10), each planet’s star station, quarter and dignity, whether it is too close to the Sun (combust) or seems to move backwards (retrograde), and the almanac for the birth day. Without a birth time it leaves out the rising sign and houses.',
         'It works out the planet periods (Vimshottari dasha) to the third level, finds the main combinations (yogas: Gajakesari, Budhaditya, the Pancha Mahapurusha, raja and dhana yogas, the yogakaraka, Neecha Bhanga) and the faults (doshas: Kuja, Kemadruma, Kaal Sarp, the last marked as modern), and gives the dates of Saturn’s seven and a half years (Sade Sati). It then writes a reading.',
-        'The Hindu calendar shows the daily almanac (panchang) with ending times, Rahu’s period and the other stretches to avoid, holy days such as Ekadashi, and your own star and Moon strength for the day (Tara Bala, Chandra Bala). Good days choose times by the rules for choosing times (muhurta). Compatibility runs the 36-point marriage match (Ashtakoota Guna Milan) with the Mars fault (Mangal dosha), and Year ahead marks when your planet period (dasha) and sub-period change.',
+        'The Indian calendar shows the daily almanac (panchang) with ending times, Rahu’s period and the other stretches to avoid, holy days such as Ekadashi, and your own star and Moon strength for the day (Tara Bala, Chandra Bala). Good days choose times by the rules for choosing times (muhurta). Compatibility runs the 36-point marriage match (Ashtakoota Guna Milan) with the Mars fault (Mangal dosha), and Year ahead marks when your planet period (dasha) and sub-period change.',
       ],
     },
   ],

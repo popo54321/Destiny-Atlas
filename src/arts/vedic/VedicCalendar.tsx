@@ -111,7 +111,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
       <p className="small muted">
         {th
           ? `เวลาทั้งหมดเป็นเวลาของ${placeTh(place.name)} (${place.timeZone}) วันแบบอินเดียนับจากพระอาทิตย์ขึ้นถึงพระอาทิตย์ขึ้นวันถัดไป แต่ละช่องจึงบอกวันทางจันทรคติ (ดิถี) และกลุ่มดาวที่ดวงจันทร์อยู่ (นักษัตร) ตอนพระอาทิตย์ขึ้น เดือนจันทรคติ (แบบอมานตะ นับจากวันดับถึงวันดับ): ${months.join(' ')}`
-          : `Times are for ${place.name} (${place.timeZone}). Each Hindu day runs from sunrise to sunrise, so each square shows the tithi (lunar day) and nakshatra (Moon’s mansion) at sunrise. Lunar month${months.length > 1 ? 's' : ''} (amanta, new moon to new moon): ${months.join(', ')}.`}
+          : `Times are for ${place.name} (${place.timeZone}). Each Indian day runs from sunrise to sunrise, so each square shows the tithi (lunar day) and nakshatra (Moon’s mansion) at sunrise. Lunar month${months.length > 1 ? 's' : ''} (amanta, new moon to new moon): ${months.join(', ')}.`}
       </p>
       <div className="vd-legend">
         <span><i className="vd-key today" /> {pick(W).today}</span>

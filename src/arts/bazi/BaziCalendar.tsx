@@ -39,6 +39,7 @@ import Tech from '../../calendar/Tech.tsx'
 import { PLAIN_LUCK, plainFacts } from './plainLuck.ts'
 import { PLAIN_CHART } from './plainChart.ts'
 import { BAZI_WORDS } from './words.ts'
+import { chineseDay, chineseMonth } from '../../core/lunisolar/chineseDate.ts'
 import { godUse } from '../../calendar/gooddays/hourUse.ts'
 import { OFFICERS } from '../saju/almanac.ts'
 import { OFFICER_TH as OFFICER_TH_KO } from '../saju/almanac.th.ts'
@@ -100,7 +101,9 @@ function DayCell({ d, chart, personal, selected, onSelect, lang, mark }: { d: Ca
   const harmony = i?.relations.some((r) => r.tone === 'harmony')
   const tone = officerTone(d.officer)
   const you = CAL_WORDS[lang].cellYou
-  const lunar = d.lunar.day === '初一' ? `${d.lunar.leap ? '闰' : ''}${d.lunar.month}月` : d.lunar.day
+  // Month.day in numbers (11.23), as on the month grid; the Chinese is in the tooltip and the day's details.
+  const lunar = `${d.lunar.leap ? `${pick(W, lang).leapShort} ` : ''}${chineseMonth(d.lunar.month)}.${chineseDay(d.lunar.day)}`
+  const lunarZh = `${d.lunar.leap ? '闰' : ''}${d.lunar.month}月${d.lunar.day}`
   return (
     <button className={`day ${selected ? 'selected' : ''} ${v ? `v-${v}` : ''}${mark ? ` ${mark}` : ''}`} onClick={onSelect} title={v ? pick(W, lang).forYou(v, BAZI_TH.verdict[v]) : undefined}>
       <span className="date">{Number(d.date.slice(8))}</span>
@@ -116,7 +119,7 @@ function DayCell({ d, chart, personal, selected, onSelect, lang, mark }: { d: Ca
           {tension && <span className="dot tension" title={pick(W, lang).tension} />}
         </span>
       )}
-      <span className="cal-term" title={pick(W, lang).lunarDayDayPillar(lunar, pillarText(d.day))}>
+      <span className="cal-term" title={pick(W, lang).lunarDayDayPillar(lunarZh, pillarText(d.day))}>
         {lunar} <span className={el(d.day.stem)}>{pillarText(d.day)}</span>
       </span>
     </button>

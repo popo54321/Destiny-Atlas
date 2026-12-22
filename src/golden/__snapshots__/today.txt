@@ -18,23 +18,23 @@ verdict: {
   "score": 41.1
 }
 combined slots:
-  00:00-00:12 fair 2 of 8 arts good, 2 poor good 2-2 poor 2-2
-  00:12-01:00 good 2 of 8 arts good, 2 poor good 2-2 poor 2-2
-  01:00-01:47 fair 2 of 8 arts good, 4 poor good 2-2 poor 4-4
-  01:47-02:19 good 3 of 8 arts good, 3 poor good 3-3 poor 3-3
-  02:19-03:00 fair 2 of 8 arts good, 3 poor good 2-2 poor 3-3
-  03:00-04:58 good 5 of 8 arts good, 1 to 2 poor good 5-5 poor 1-2
-  04:58-05:20 fair 3 to 4 of 8 arts good, 2 poor good 3-4 poor 2-2
-  05:20-07:00 good 3 to 4 of 8 arts good, 0 to 2 poor good 3-4 poor 0-2
-  07:00-09:20 fair 2 of 8 arts good, 3 to 4 poor good 2-2 poor 3-4
-  09:20-10:48 poor 2 of 8 arts good, 5 poor good 2-2 poor 5-5
-  10:48-11:00 fair 3 of 8 arts good, 4 poor good 3-3 poor 4-4
-  11:00-15:59 good 3 to 6 of 8 arts good, 1 to 3 poor good 3-6 poor 1-3
-  15:59-17:52 fair 2 of 8 arts good, 3 to 4 poor good 2-2 poor 3-4
-  17:52-18:56 poor 2 of 8 arts good, 5 poor good 2-2 poor 5-5
-  18:56-00:00 good 3 to 8 of 8 arts good, 0 to 4 poor good 3-8 poor 0-4
+  00:00-00:12 fair 2 of 8 arts say good, 2 say it needs care good 2-2 poor 2-2
+  00:12-01:00 good 2 of 8 arts say good, 2 say it needs care good 2-2 poor 2-2
+  01:00-01:47 fair 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
+  01:47-02:19 good 3 of 8 arts say good, 3 say it needs care good 3-3 poor 3-3
+  02:19-03:00 fair 2 of 8 arts say good, 3 say it needs care good 2-2 poor 3-3
+  03:00-04:58 good 5 of 8 arts say good, 1 to 2 say it needs care good 5-5 poor 1-2
+  04:58-05:20 fair 3 to 4 of 8 arts say good, 2 say it needs care good 3-4 poor 2-2
+  05:20-07:00 good 3 to 4 of 8 arts say good, 0 to 2 say it needs care good 3-4 poor 0-2
+  07:00-09:20 fair 2 of 8 arts say good, 3 to 4 say it needs care good 2-2 poor 3-4
+  09:20-10:48 poor 2 of 8 arts say good, 5 say it needs care good 2-2 poor 5-5
+  10:48-11:00 fair 3 of 8 arts say good, 4 say it needs care good 3-3 poor 4-4
+  11:00-15:59 good 3 to 6 of 8 arts say good, 1 to 3 say it needs care good 3-6 poor 1-3
+  15:59-17:52 fair 2 of 8 arts say good, 3 to 4 say it needs care good 2-2 poor 3-4
+  17:52-18:56 poor 2 of 8 arts say good, 5 say it needs care good 2-2 poor 5-5
+  18:56-00:00 good 3 to 8 of 8 arts say good, 0 to 4 say it needs care good 3-8 poor 0-4
 here: 11:00-15:59 good
-next good: 11:00-15:59 3 to 6 of 8 arts good, 1 to 3 poor
+next good: 11:00-15:59 3 to 6 of 8 arts say good, 1 to 3 say it needs care
 arts:
 [
   {
@@ -1278,8 +1278,8 @@ arts:
         "rating": "fair",
         "to": 560,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -1445,8 +1445,8 @@ arts:
         "rating": "fair",
         "to": 540,
         "use": {
-          "en": "Star 8, a lucky white star: good for money, property and steady gain.",
-          "th": "ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -1796,7 +1796,7 @@ arts:
         "rating": "poor",
         "to": 648,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -1829,7 +1829,7 @@ arts:
         "rating": "poor",
         "to": 817,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -1851,7 +1851,7 @@ arts:
         "rating": "poor",
         "to": 987,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -2189,7 +2189,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
+      "en": "Today is the day of Mars (Mangala). In your Indian chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
       "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้คุมเรื่องคู่ชีวิตและหุ้นส่วน และเรื่องรายจ่าย (ภพที่ 7 และ 12 ของคุณ) สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
     },
     "lead": {
@@ -2252,7 +2252,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour for you today",
+      "en": "Indian colour for you today",
       "th": "สีตามดาวแบบอินเดียของคุณวันนี้"
     }
   },
@@ -2324,37 +2324,37 @@ DTSTART:20261215T040000Z
 DTEND:20261215T085900Z
 SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 to 6 
- of 8 arts good\, 1 to 3 poor. Times are for Bangkok.\n\nChinese: Fair. Bes
- t time 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮)) Day pillar 
- 癸亥. Lucky mansion 尾. Watch: Black Path day (朱雀).\nThai: Good. Be
- st time 12:00–13:30 (day watch 5\, ruled by จันทร์ Moon: you
- r เดช planet\, เทวีฤกษ์) Tuesday is your ศรี d
- ay (Fortune: luck\, money\, charm and blessings)\, which serves this purpo
- se. In the morning the Moon gives เทวีฤกษ์ (the goddess's 
- star: charm\, beauty\, arts and the favour of women)\, which suits this pu
- rpose. Watch: Unlucky lunar-day names: วินาศ.\nWestern: Fair. Be
- st time 12:12–13:09 (hour of Jupiter) The Moon is waxing (37% of the way
-  to full): good for things that should grow. Transiting Saturn sextile you
- r natal Moon: a helpful link to you. Watch: The Moon is void of course 05:
- 39–11:36: do not start then.\nJapanese: Excellent. Best time any time of
-  day (大安 is good all day) 大安 Great peace: the best of the six days
- \, good for everything. 一粒万倍日 One grain\, ten-thousandfold: what
-  starts today multiplies (also true of debts\, so do not borrow).\nKorean:
-  Fair. Watch: 12직 폐 閉 (Close) is a closing officer (avoid openings\,
-  travel and starting treatment).\nNumerology: Fair. Universal Day 1: start
- ing things\, applying\, launching\, taking the lead\, working alone. The b
- est number for this.\nFeng shui: Fair. Day star 一白 One White: one of t
- he three white stars\, auspicious for most matters. Watch: 闭 Close day: 
- poor for new starts.\nZi Wei: Good. Best time 11:00–13:00 (戊午 hour: 
- 貪狼 化祿) A good day in general: the day's 化祿 (gain) lands on 破
- 軍 in the day's own palace\; the day's 化忌 (obstacle) on 貪狼 presse
- s on the day's palace\; helpful stars (天魁) sit in the day's palace.\nH
- indu: Good. Best time 19:27–21:00\, clear of Rahu Kalam 15:02–16:27. P
- anchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\,
-  Kaulava karana. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\,
-  classically suited to this. It moves into Shatabhisha at 13:23. Watch: Tu
- esday (Mars): a harsh weekday for auspicious starts.\n\nA tradition to ref
- lect on\, not a promise of how things will go.
+ of 8 arts say good\, 1 to 3 say it needs care. Times are for Bangkok.\n\nC
+ hinese: Mixed. Best time 19:00–21:00 (壬戌 hour: Yellow Path hour (金
+ 匮)) Day pillar 癸亥. Lucky mansion 尾. Watch: Black Path day (朱雀)
+ .\nThai: Good. Best time 12:00–13:30 (day watch 5\, ruled by จัน
+ ทร์ Moon: your เดช planet\, เทวีฤกษ์) Tuesday 
+ is your ศรี day (Fortune: luck\, money\, charm and blessings)\, whic
+ h serves this purpose. In the morning the Moon gives เทวีฤกษ
+ ์ (the goddess's star: charm\, beauty\, arts and the favour of women)\, 
+ which suits this purpose. Watch: Unlucky lunar-day names: วินาศ.
+ \nWestern: Mixed. Best time 12:12–13:09 (hour of Jupiter) The Moon is wa
+ xing (37% of the way to full): good for things that should grow. Transitin
+ g Saturn sextile your natal Moon: a helpful link to you. Watch: The Moon i
+ s void of course 05:39–11:36: do not start then.\nJapanese: Very good. B
+ est time any time of day (大安 is good all day) 大安 Great peace: the 
+ best of the six days\, good for everything. 一粒万倍日 One grain\, te
+ n-thousandfold: what starts today multiplies (also true of debts\, so do n
+ ot borrow).\nKorean: Mixed. Watch: 12직 폐 閉 (Close) is a closing offi
+ cer (avoid openings\, travel and starting treatment).\nNumerology: Mixed. 
+ Universal Day 1: starting things\, applying\, launching\, taking the lead\
+ , working alone. The best number for this.\nFeng shui: Mixed. Day star 一
+ 白 One White: one of the three white stars\, auspicious for most matters.
+  Watch: 闭 Close day: poor for new starts.\nZi Wei: Good. Best time 11:00
+ –13:00 (戊午 hour: 貪狼 化祿) A good day in general: the day's 化
+ 祿 (gain) lands on 破軍 in the day's own palace\; the day's 化忌 (obs
+ tacle) on 貪狼 presses on the day's palace\; helpful stars (天魁) sit 
+ in the day's palace.\nIndian: Good. Best time 19:27–21:00\, clear of Rah
+ u Kalam 15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhan
+ ishtha\, Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a mov
+ able (Chara) nakshatra\, classically suited to this. It moves into Shatabh
+ isha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious start
+ s.\n\nA tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-1136@destiny-atlas
@@ -2363,37 +2363,37 @@ DTSTART:20261215T115600Z
 DTEND:20261215T140000Z
 SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 to 8 
- of 8 arts good\, 0 to 4 poor. Times are for Bangkok.\n\nChinese: Fair. Bes
- t time 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮)) Day pillar 
- 癸亥. Lucky mansion 尾. Watch: Black Path day (朱雀).\nThai: Good. Be
- st time 12:00–13:30 (day watch 5\, ruled by จันทร์ Moon: you
- r เดช planet\, เทวีฤกษ์) Tuesday is your ศรี d
- ay (Fortune: luck\, money\, charm and blessings)\, which serves this purpo
- se. In the morning the Moon gives เทวีฤกษ์ (the goddess's 
- star: charm\, beauty\, arts and the favour of women)\, which suits this pu
- rpose. Watch: Unlucky lunar-day names: วินาศ.\nWestern: Fair. Be
- st time 12:12–13:09 (hour of Jupiter) The Moon is waxing (37% of the way
-  to full): good for things that should grow. Transiting Saturn sextile you
- r natal Moon: a helpful link to you. Watch: The Moon is void of course 05:
- 39–11:36: do not start then.\nJapanese: Excellent. Best time any time of
-  day (大安 is good all day) 大安 Great peace: the best of the six days
- \, good for everything. 一粒万倍日 One grain\, ten-thousandfold: what
-  starts today multiplies (also true of debts\, so do not borrow).\nKorean:
-  Fair. Watch: 12직 폐 閉 (Close) is a closing officer (avoid openings\,
-  travel and starting treatment).\nNumerology: Fair. Universal Day 1: start
- ing things\, applying\, launching\, taking the lead\, working alone. The b
- est number for this.\nFeng shui: Fair. Day star 一白 One White: one of t
- he three white stars\, auspicious for most matters. Watch: 闭 Close day: 
- poor for new starts.\nZi Wei: Good. Best time 11:00–13:00 (戊午 hour: 
- 貪狼 化祿) A good day in general: the day's 化祿 (gain) lands on 破
- 軍 in the day's own palace\; the day's 化忌 (obstacle) on 貪狼 presse
- s on the day's palace\; helpful stars (天魁) sit in the day's palace.\nH
- indu: Good. Best time 19:27–21:00\, clear of Rahu Kalam 15:02–16:27. P
- anchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\,
-  Kaulava karana. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\,
-  classically suited to this. It moves into Shatabhisha at 13:23. Watch: Tu
- esday (Mars): a harsh weekday for auspicious starts.\n\nA tradition to ref
- lect on\, not a promise of how things will go.
+ of 8 arts say good\, 0 to 4 say it needs care. Times are for Bangkok.\n\nC
+ hinese: Mixed. Best time 19:00–21:00 (壬戌 hour: Yellow Path hour (金
+ 匮)) Day pillar 癸亥. Lucky mansion 尾. Watch: Black Path day (朱雀)
+ .\nThai: Good. Best time 12:00–13:30 (day watch 5\, ruled by จัน
+ ทร์ Moon: your เดช planet\, เทวีฤกษ์) Tuesday 
+ is your ศรี day (Fortune: luck\, money\, charm and blessings)\, whic
+ h serves this purpose. In the morning the Moon gives เทวีฤกษ
+ ์ (the goddess's star: charm\, beauty\, arts and the favour of women)\, 
+ which suits this purpose. Watch: Unlucky lunar-day names: วินาศ.
+ \nWestern: Mixed. Best time 12:12–13:09 (hour of Jupiter) The Moon is wa
+ xing (37% of the way to full): good for things that should grow. Transitin
+ g Saturn sextile your natal Moon: a helpful link to you. Watch: The Moon i
+ s void of course 05:39–11:36: do not start then.\nJapanese: Very good. B
+ est time any time of day (大安 is good all day) 大安 Great peace: the 
+ best of the six days\, good for everything. 一粒万倍日 One grain\, te
+ n-thousandfold: what starts today multiplies (also true of debts\, so do n
+ ot borrow).\nKorean: Mixed. Watch: 12직 폐 閉 (Close) is a closing offi
+ cer (avoid openings\, travel and starting treatment).\nNumerology: Mixed. 
+ Universal Day 1: starting things\, applying\, launching\, taking the lead\
+ , working alone. The best number for this.\nFeng shui: Mixed. Day star 一
+ 白 One White: one of the three white stars\, auspicious for most matters.
+  Watch: 闭 Close day: poor for new starts.\nZi Wei: Good. Best time 11:00
+ –13:00 (戊午 hour: 貪狼 化祿) A good day in general: the day's 化
+ 祿 (gain) lands on 破軍 in the day's own palace\; the day's 化忌 (obs
+ tacle) on 貪狼 presses on the day's palace\; helpful stars (天魁) sit 
+ in the day's palace.\nIndian: Good. Best time 19:27–21:00\, clear of Rah
+ u Kalam 15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhan
+ ishtha\, Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a mov
+ able (Chara) nakshatra\, classically suited to this. It moves into Shatabh
+ isha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious start
+ s.\n\nA tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -2417,23 +2417,23 @@ verdict: {
   "score": 41.1
 }
 combined slots:
-  00:00-00:12 fair 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 2-2 poor 2-2
-  00:12-01:00 good 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 2-2 poor 2-2
-  01:00-01:47 fair 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 2-2 poor 4-4
-  01:47-02:19 good 3 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 3-3 poor 3-3
-  02:19-03:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  03:00-04:58 good 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าไม่ดี good 5-5 poor 1-2
-  04:58-05:20 fair 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 3-4 poor 2-2
-  05:20-07:00 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าไม่ดี good 3-4 poor 0-2
-  07:00-09:20 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าไม่ดี good 2-2 poor 3-4
-  09:20-10:48 poor 2 จาก 8 ศาสตร์ว่าดี อีก 5 ศาสตร์ว่าไม่ดี good 2-2 poor 5-5
-  10:48-11:00 fair 3 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 3-3 poor 4-4
-  11:00-15:59 good 3 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี good 3-6 poor 1-3
-  15:59-17:52 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าไม่ดี good 2-2 poor 3-4
-  17:52-18:56 poor 2 จาก 8 ศาสตร์ว่าดี อีก 5 ศาสตร์ว่าไม่ดี good 2-2 poor 5-5
-  18:56-00:00 good 3 ถึง 8 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 4 ศาสตร์ว่าไม่ดี good 3-8 poor 0-4
+  00:00-00:12 fair 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  00:12-01:00 good 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  01:00-01:47 fair 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
+  01:47-02:19 good 3 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 3-3 poor 3-3
+  02:19-03:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  03:00-04:58 good 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าต้องระวัง good 5-5 poor 1-2
+  04:58-05:20 fair 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 3-4 poor 2-2
+  05:20-07:00 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าต้องระวัง good 3-4 poor 0-2
+  07:00-09:20 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-4
+  09:20-10:48 poor 2 จาก 8 ศาสตร์ว่าดี อีก 5 ศาสตร์ว่าต้องระวัง good 2-2 poor 5-5
+  10:48-11:00 fair 3 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 3-3 poor 4-4
+  11:00-15:59 good 3 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-6 poor 1-3
+  15:59-17:52 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-4
+  17:52-18:56 poor 2 จาก 8 ศาสตร์ว่าดี อีก 5 ศาสตร์ว่าต้องระวัง good 2-2 poor 5-5
+  18:56-00:00 good 3 ถึง 8 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 4 ศาสตร์ว่าต้องระวัง good 3-8 poor 0-4
 here: 11:00-15:59 good
-next good: 11:00-15:59 3 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี
+next good: 11:00-15:59 3 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง
 arts:
 [
   {
@@ -3677,8 +3677,8 @@ arts:
         "rating": "fair",
         "to": 560,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -3844,8 +3844,8 @@ arts:
         "rating": "fair",
         "to": 540,
         "use": {
-          "en": "Star 8, a lucky white star: good for money, property and steady gain.",
-          "th": "ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -4195,7 +4195,7 @@ arts:
         "rating": "poor",
         "to": 648,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -4228,7 +4228,7 @@ arts:
         "rating": "poor",
         "to": 817,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -4250,7 +4250,7 @@ arts:
         "rating": "poor",
         "to": 987,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -4588,7 +4588,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
+      "en": "Today is the day of Mars (Mangala). In your Indian chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
       "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้คุมเรื่องคู่ชีวิตและหุ้นส่วน และเรื่องรายจ่าย (ภพที่ 7 และ 12 ของคุณ) สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
     },
     "lead": {
@@ -4651,7 +4651,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour for you today",
+      "en": "Indian colour for you today",
       "th": "สีตามดาวแบบอินเดียของคุณวันนี้"
     }
   },
@@ -4729,22 +4729,22 @@ verdict: {
   "score": 30.3
 }
 combined slots:
-  00:00-00:12 fair 2 of 8 arts good, 3 poor good 2-2 poor 3-3
-  00:12-01:16 poor 1 of 8 arts good, 3 poor good 1-1 poor 3-3
-  01:16-01:47 fair 2 of 8 arts good, 3 poor good 2-2 poor 3-3
-  01:47-02:19 good 3 of 8 arts good, 2 poor good 3-3 poor 2-2
-  02:19-03:00 fair 2 of 8 arts good, 2 poor good 2-2 poor 2-2
-  03:00-04:58 good 5 to 6 of 8 arts good, 1 to 2 poor good 5-6 poor 1-2
-  04:58-05:20 fair 3 to 4 of 8 arts good, 2 poor good 3-4 poor 2-2
-  05:20-07:00 good 3 to 4 of 8 arts good, 0 to 2 poor good 3-4 poor 0-2
-  07:00-09:20 fair 2 of 8 arts good, 3 to 4 poor good 2-2 poor 3-4
-  09:20-10:48 poor 2 of 8 arts good, 5 poor good 2-2 poor 5-5
-  10:48-11:00 fair 3 of 8 arts good, 4 poor good 3-3 poor 4-4
-  11:00-17:52 good 3 to 7 of 8 arts good, 1 to 4 poor good 3-7 poor 1-4
-  17:52-18:56 poor 2 of 8 arts good, 4 poor good 2-2 poor 4-4
-  18:56-00:00 good 3 to 8 of 8 arts good, 0 to 3 poor good 3-8 poor 0-3
+  00:00-00:12 fair 2 of 8 arts say good, 3 say it needs care good 2-2 poor 3-3
+  00:12-01:16 poor 1 of 8 arts say good, 3 say it needs care good 1-1 poor 3-3
+  01:16-01:47 fair 2 of 8 arts say good, 3 say it needs care good 2-2 poor 3-3
+  01:47-02:19 good 3 of 8 arts say good, 2 say it needs care good 3-3 poor 2-2
+  02:19-03:00 fair 2 of 8 arts say good, 2 say it needs care good 2-2 poor 2-2
+  03:00-04:58 good 5 to 6 of 8 arts say good, 1 to 2 say it needs care good 5-6 poor 1-2
+  04:58-05:20 fair 3 to 4 of 8 arts say good, 2 say it needs care good 3-4 poor 2-2
+  05:20-07:00 good 3 to 4 of 8 arts say good, 0 to 2 say it needs care good 3-4 poor 0-2
+  07:00-09:20 fair 2 of 8 arts say good, 3 to 4 say it needs care good 2-2 poor 3-4
+  09:20-10:48 poor 2 of 8 arts say good, 5 say it needs care good 2-2 poor 5-5
+  10:48-11:00 fair 3 of 8 arts say good, 4 say it needs care good 3-3 poor 4-4
+  11:00-17:52 good 3 to 7 of 8 arts say good, 1 to 4 say it needs care good 3-7 poor 1-4
+  17:52-18:56 poor 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
+  18:56-00:00 good 3 to 8 of 8 arts say good, 0 to 3 say it needs care good 3-8 poor 0-3
 here: 11:00-17:52 good
-next good: 11:00-17:52 3 to 7 of 8 arts good, 1 to 4 poor
+next good: 11:00-17:52 3 to 7 of 8 arts say good, 1 to 4 say it needs care
 arts:
 [
   {
@@ -5994,8 +5994,8 @@ arts:
         "rating": "fair",
         "to": 560,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -6161,8 +6161,8 @@ arts:
         "rating": "fair",
         "to": 540,
         "use": {
-          "en": "Star 8, a lucky white star: good for money, property and steady gain.",
-          "th": "ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -6516,7 +6516,7 @@ arts:
         "rating": "poor",
         "to": 648,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -6549,7 +6549,7 @@ arts:
         "rating": "poor",
         "to": 817,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -6571,7 +6571,7 @@ arts:
         "rating": "poor",
         "to": 987,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -6909,7 +6909,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
+      "en": "Today is the day of Mars (Mangala). In your Indian chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
       "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้คุมเรื่องคู่ชีวิตและหุ้นส่วน และเรื่องรายจ่าย (ภพที่ 7 และ 12 ของคุณ) สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
     },
     "lead": {
@@ -6972,7 +6972,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour for you today",
+      "en": "Indian colour for you today",
       "th": "สีตามดาวแบบอินเดียของคุณวันนี้"
     }
   },
@@ -7043,46 +7043,46 @@ DTSTAMP:20261215T050000Z
 DTSTART:20261215T040000Z
 DTEND:20261215T105200Z
 SUMMARY:Wedding: good time
-DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 to 7 of 8 arts goo
- d\, 1 to 4 poor. Times are for Bangkok.\n\nChinese: Avoid. Best time 21:00
- –23:00 (癸亥 hour: Yellow Path hour (天德)\, suits Wedding\, Water h
- our helps you)\; 23:00–24:00 (甲子 hour: Yellow Path hour (金匮)\, s
- uits Wedding\, Water hour helps you)\; 19:00–21:00 (壬戌 hour: Yellow 
- Path hour (金匮)\, suits Wedding) Day pillar 癸亥. Lucky mansion 尾. 
- Watch: Lunar day 7\, a San Niang day (三娘煞): some families avoid it f
- or weddings.\nThai: Good. Best time 06:00–07:30 (day watch 1\, ruled by 
- อังคาร Mars: your ศรี planet\, เทวีฤกษ์)
-  Tuesday is your ศรี day (Fortune: luck\, money\, charm and blessing
- s)\, which serves this purpose. In the morning the Moon gives เทวี
- ฤกษ์ (the goddess's star: charm\, beauty\, arts and the favour of 
- women)\, which suits this purpose. Watch: Unlucky lunar-day names: วิ
- นาศ.\nWestern: Good. Best time 15:02–15:59 (hour of Venus) The Moo
- n is in Pisces at midday\, a sign that suits this purpose. The Moon is wax
- ing (37% of the way to full): good for things that should grow. Transiting
-  Saturn sextile your natal Moon: a helpful link to you. Watch: The Moon is
-  void of course 05:39–11:36: do not start then.\nJapanese: Excellent. Be
- st time any time of day (大安 is good all day) 大安 Great peace: the b
- est of the six days\, good for everything. 一粒万倍日 One grain\, ten
- -thousandfold: what starts today multiplies (also true of debts\, so do no
- t borrow).\nKorean: Avoid. Watch: 12직 폐 閉 (Close): avoid openings\, 
- travel and starting treatment.\nNumerology: Fair. Personal Day 11/2: teamw
- ork\, negotiation\, listening\, detail work\, quiet talks with a partner.\
- nFeng shui: Fair. Day star 一白 One White: one of the three white stars\
- , auspicious for most matters. Watch: 闭 Close day: poor for new starts.\
- nZi Wei: Fair. Best time 03:00–05:00 (甲寅 hour: 廉貞 化祿 support
- s from 遷移\, 武曲 化科) The day falls in your 福德 Wellbeing pala
- ce\, which faces or supports the 夫妻 Spouse palace. the day stem 癸 tu
- rns 破軍 化祿 (gain)\, supporting the 夫妻 Spouse palace. A good day
-  in general: the day's 化祿 (gain) lands on 破軍 in the day's own pala
- ce\; the day's 化忌 (obstacle) on 貪狼 presses on the day's palace\; h
- elpful stars (天魁) sit in the day's palace. Watch: the day stem 癸 tur
- ns 貪狼 化忌 (obstacle)\, pressing on the 夫妻 Spouse palace from 
- 遷移 Travel.\nHindu: Fair. Best time 10:48–12:12\, clear of Rahu Kalam
-  15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\
- , Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a movable (C
- hara) nakshatra. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars)
- : a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, no
- t a promise of how things will go.
+DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 to 7 of 8 arts say
+  good\, 1 to 4 say it needs care. Times are for Bangkok.\n\nChinese: Needs
+  care. Best time 21:00–23:00 (癸亥 hour: Yellow Path hour (天德)\, s
+ uits Wedding\, Water hour helps you)\; 23:00–24:00 (甲子 hour: Yellow 
+ Path hour (金匮)\, suits Wedding\, Water hour helps you)\; 19:00–21:00
+  (壬戌 hour: Yellow Path hour (金匮)\, suits Wedding) Day pillar 癸
+ 亥. Lucky mansion 尾. Watch: Lunar day 7\, a San Niang day (三娘煞): 
+ some families avoid it for weddings.\nThai: Good. Best time 06:00–07:30 
+ (day watch 1\, ruled by อังคาร Mars: your ศรี planet\, 
+ เทวีฤกษ์) Tuesday is your ศรี day (Fortune: luck\, m
+ oney\, charm and blessings)\, which serves this purpose. In the morning th
+ e Moon gives เทวีฤกษ์ (the goddess's star: charm\, beauty\
+ , arts and the favour of women)\, which suits this purpose. Watch: Unlucky
+  lunar-day names: วินาศ.\nWestern: Good. Best time 15:02–15:59
+  (hour of Venus) The Moon is in Pisces at midday\, a sign that suits this 
+ purpose. The Moon is waxing (37% of the way to full): good for things that
+  should grow. Transiting Saturn sextile your natal Moon: a helpful link to
+  you. Watch: The Moon is void of course 05:39–11:36: do not start then.\
+ nJapanese: Very good. Best time any time of day (大安 is good all day) 
+ 大安 Great peace: the best of the six days\, good for everything. 一粒
+ 万倍日 One grain\, ten-thousandfold: what starts today multiplies (also
+  true of debts\, so do not borrow).\nKorean: Needs care. Watch: 12직 폐 
+ 閉 (Close): avoid openings\, travel and starting treatment.\nNumerology: 
+ Mixed. Personal Day 11/2: teamwork\, negotiation\, listening\, detail work
+ \, quiet talks with a partner.\nFeng shui: Mixed. Day star 一白 One Whit
+ e: one of the three white stars\, auspicious for most matters. Watch: 闭 
+ Close day: poor for new starts.\nZi Wei: Mixed. Best time 03:00–05:00 (
+ 甲寅 hour: 廉貞 化祿 supports from 遷移\, 武曲 化科) The day f
+ alls in your 福德 Wellbeing palace\, which faces or supports the 夫妻 
+ Spouse palace. the day stem 癸 turns 破軍 化祿 (gain)\, supporting th
+ e 夫妻 Spouse palace. A good day in general: the day's 化祿 (gain) lan
+ ds on 破軍 in the day's own palace\; the day's 化忌 (obstacle) on 貪
+ 狼 presses on the day's palace\; helpful stars (天魁) sit in the day's 
+ palace. Watch: the day stem 癸 turns 貪狼 化忌 (obstacle)\, pressing 
+ on the 夫妻 Spouse palace from 遷移 Travel.\nIndian: Mixed. Best time 
+ 10:48–12:12\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06
+ :33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The M
+ oon is in Dhanishtha\, a movable (Chara) nakshatra. It moves into Shatabhi
+ sha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious starts
+ .\n\nA tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-wedding-today-1136@destiny-atlas
@@ -7090,46 +7090,46 @@ DTSTAMP:20261215T050000Z
 DTSTART:20261215T115600Z
 DTEND:20261215T170000Z
 SUMMARY:Wedding: good time
-DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 to 8 of 8 arts goo
- d\, 0 to 3 poor. Times are for Bangkok.\n\nChinese: Avoid. Best time 21:00
- –23:00 (癸亥 hour: Yellow Path hour (天德)\, suits Wedding\, Water h
- our helps you)\; 23:00–24:00 (甲子 hour: Yellow Path hour (金匮)\, s
- uits Wedding\, Water hour helps you)\; 19:00–21:00 (壬戌 hour: Yellow 
- Path hour (金匮)\, suits Wedding) Day pillar 癸亥. Lucky mansion 尾. 
- Watch: Lunar day 7\, a San Niang day (三娘煞): some families avoid it f
- or weddings.\nThai: Good. Best time 06:00–07:30 (day watch 1\, ruled by 
- อังคาร Mars: your ศรี planet\, เทวีฤกษ์)
-  Tuesday is your ศรี day (Fortune: luck\, money\, charm and blessing
- s)\, which serves this purpose. In the morning the Moon gives เทวี
- ฤกษ์ (the goddess's star: charm\, beauty\, arts and the favour of 
- women)\, which suits this purpose. Watch: Unlucky lunar-day names: วิ
- นาศ.\nWestern: Good. Best time 15:02–15:59 (hour of Venus) The Moo
- n is in Pisces at midday\, a sign that suits this purpose. The Moon is wax
- ing (37% of the way to full): good for things that should grow. Transiting
-  Saturn sextile your natal Moon: a helpful link to you. Watch: The Moon is
-  void of course 05:39–11:36: do not start then.\nJapanese: Excellent. Be
- st time any time of day (大安 is good all day) 大安 Great peace: the b
- est of the six days\, good for everything. 一粒万倍日 One grain\, ten
- -thousandfold: what starts today multiplies (also true of debts\, so do no
- t borrow).\nKorean: Avoid. Watch: 12직 폐 閉 (Close): avoid openings\, 
- travel and starting treatment.\nNumerology: Fair. Personal Day 11/2: teamw
- ork\, negotiation\, listening\, detail work\, quiet talks with a partner.\
- nFeng shui: Fair. Day star 一白 One White: one of the three white stars\
- , auspicious for most matters. Watch: 闭 Close day: poor for new starts.\
- nZi Wei: Fair. Best time 03:00–05:00 (甲寅 hour: 廉貞 化祿 support
- s from 遷移\, 武曲 化科) The day falls in your 福德 Wellbeing pala
- ce\, which faces or supports the 夫妻 Spouse palace. the day stem 癸 tu
- rns 破軍 化祿 (gain)\, supporting the 夫妻 Spouse palace. A good day
-  in general: the day's 化祿 (gain) lands on 破軍 in the day's own pala
- ce\; the day's 化忌 (obstacle) on 貪狼 presses on the day's palace\; h
- elpful stars (天魁) sit in the day's palace. Watch: the day stem 癸 tur
- ns 貪狼 化忌 (obstacle)\, pressing on the 夫妻 Spouse palace from 
- 遷移 Travel.\nHindu: Fair. Best time 10:48–12:12\, clear of Rahu Kalam
-  15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\
- , Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a movable (C
- hara) nakshatra. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars)
- : a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, no
- t a promise of how things will go.
+DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 to 8 of 8 arts say
+  good\, 0 to 3 say it needs care. Times are for Bangkok.\n\nChinese: Needs
+  care. Best time 21:00–23:00 (癸亥 hour: Yellow Path hour (天德)\, s
+ uits Wedding\, Water hour helps you)\; 23:00–24:00 (甲子 hour: Yellow 
+ Path hour (金匮)\, suits Wedding\, Water hour helps you)\; 19:00–21:00
+  (壬戌 hour: Yellow Path hour (金匮)\, suits Wedding) Day pillar 癸
+ 亥. Lucky mansion 尾. Watch: Lunar day 7\, a San Niang day (三娘煞): 
+ some families avoid it for weddings.\nThai: Good. Best time 06:00–07:30 
+ (day watch 1\, ruled by อังคาร Mars: your ศรี planet\, 
+ เทวีฤกษ์) Tuesday is your ศรี day (Fortune: luck\, m
+ oney\, charm and blessings)\, which serves this purpose. In the morning th
+ e Moon gives เทวีฤกษ์ (the goddess's star: charm\, beauty\
+ , arts and the favour of women)\, which suits this purpose. Watch: Unlucky
+  lunar-day names: วินาศ.\nWestern: Good. Best time 15:02–15:59
+  (hour of Venus) The Moon is in Pisces at midday\, a sign that suits this 
+ purpose. The Moon is waxing (37% of the way to full): good for things that
+  should grow. Transiting Saturn sextile your natal Moon: a helpful link to
+  you. Watch: The Moon is void of course 05:39–11:36: do not start then.\
+ nJapanese: Very good. Best time any time of day (大安 is good all day) 
+ 大安 Great peace: the best of the six days\, good for everything. 一粒
+ 万倍日 One grain\, ten-thousandfold: what starts today multiplies (also
+  true of debts\, so do not borrow).\nKorean: Needs care. Watch: 12직 폐 
+ 閉 (Close): avoid openings\, travel and starting treatment.\nNumerology: 
+ Mixed. Personal Day 11/2: teamwork\, negotiation\, listening\, detail work
+ \, quiet talks with a partner.\nFeng shui: Mixed. Day star 一白 One Whit
+ e: one of the three white stars\, auspicious for most matters. Watch: 闭 
+ Close day: poor for new starts.\nZi Wei: Mixed. Best time 03:00–05:00 (
+ 甲寅 hour: 廉貞 化祿 supports from 遷移\, 武曲 化科) The day f
+ alls in your 福德 Wellbeing palace\, which faces or supports the 夫妻 
+ Spouse palace. the day stem 癸 turns 破軍 化祿 (gain)\, supporting th
+ e 夫妻 Spouse palace. A good day in general: the day's 化祿 (gain) lan
+ ds on 破軍 in the day's own palace\; the day's 化忌 (obstacle) on 貪
+ 狼 presses on the day's palace\; helpful stars (天魁) sit in the day's 
+ palace. Watch: the day stem 癸 turns 貪狼 化忌 (obstacle)\, pressing 
+ on the 夫妻 Spouse palace from 遷移 Travel.\nIndian: Mixed. Best time 
+ 10:48–12:12\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06
+ :33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The M
+ oon is in Dhanishtha\, a movable (Chara) nakshatra. It moves into Shatabhi
+ sha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious starts
+ .\n\nA tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -7153,22 +7153,22 @@ verdict: {
   "score": 30.3
 }
 combined slots:
-  00:00-00:12 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  00:12-01:16 poor 1 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 1-1 poor 3-3
-  01:16-01:47 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  01:47-02:19 good 3 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 3-3 poor 2-2
-  02:19-03:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 2-2 poor 2-2
-  03:00-04:58 good 5 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าไม่ดี good 5-6 poor 1-2
-  04:58-05:20 fair 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 3-4 poor 2-2
-  05:20-07:00 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าไม่ดี good 3-4 poor 0-2
-  07:00-09:20 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าไม่ดี good 2-2 poor 3-4
-  09:20-10:48 poor 2 จาก 8 ศาสตร์ว่าดี อีก 5 ศาสตร์ว่าไม่ดี good 2-2 poor 5-5
-  10:48-11:00 fair 3 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 3-3 poor 4-4
-  11:00-17:52 good 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 4 ศาสตร์ว่าไม่ดี good 3-7 poor 1-4
-  17:52-18:56 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 2-2 poor 4-4
-  18:56-00:00 good 3 ถึง 8 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 3 ศาสตร์ว่าไม่ดี good 3-8 poor 0-3
+  00:00-00:12 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  00:12-01:16 poor 1 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 1-1 poor 3-3
+  01:16-01:47 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  01:47-02:19 good 3 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 3-3 poor 2-2
+  02:19-03:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  03:00-04:58 good 5 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าต้องระวัง good 5-6 poor 1-2
+  04:58-05:20 fair 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 3-4 poor 2-2
+  05:20-07:00 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าต้องระวัง good 3-4 poor 0-2
+  07:00-09:20 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-4
+  09:20-10:48 poor 2 จาก 8 ศาสตร์ว่าดี อีก 5 ศาสตร์ว่าต้องระวัง good 2-2 poor 5-5
+  10:48-11:00 fair 3 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 3-3 poor 4-4
+  11:00-17:52 good 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 4 ศาสตร์ว่าต้องระวัง good 3-7 poor 1-4
+  17:52-18:56 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
+  18:56-00:00 good 3 ถึง 8 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-8 poor 0-3
 here: 11:00-17:52 good
-next good: 11:00-17:52 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 4 ศาสตร์ว่าไม่ดี
+next good: 11:00-17:52 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 4 ศาสตร์ว่าต้องระวัง
 arts:
 [
   {
@@ -8418,8 +8418,8 @@ arts:
         "rating": "fair",
         "to": 560,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -8585,8 +8585,8 @@ arts:
         "rating": "fair",
         "to": 540,
         "use": {
-          "en": "Star 8, a lucky white star: good for money, property and steady gain.",
-          "th": "ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -8940,7 +8940,7 @@ arts:
         "rating": "poor",
         "to": 648,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -8973,7 +8973,7 @@ arts:
         "rating": "poor",
         "to": 817,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -8995,7 +8995,7 @@ arts:
         "rating": "poor",
         "to": 987,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -9333,7 +9333,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
+      "en": "Today is the day of Mars (Mangala). In your Indian chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
       "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้คุมเรื่องคู่ชีวิตและหุ้นส่วน และเรื่องรายจ่าย (ภพที่ 7 และ 12 ของคุณ) สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก"
     },
     "lead": {
@@ -9396,7 +9396,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour for you today",
+      "en": "Indian colour for you today",
       "th": "สีตามดาวแบบอินเดียของคุณวันนี้"
     }
   },
@@ -9474,25 +9474,25 @@ verdict: {
   "score": -0.5
 }
 combined slots:
-  00:00-01:00 poor 2 of 8 arts good, 4 poor good 2-2 poor 4-4
-  01:00-04:30 good 3 to 5 of 8 arts good, 1 to 3 poor good 3-5 poor 1-3
-  04:30-04:36 fair 4 of 8 arts good, 4 poor good 4-4 poor 4-4
-  04:36-05:58 good 3 to 5 of 8 arts good, 1 to 3 poor good 3-5 poor 1-3
-  05:58-06:00 fair 2 of 8 arts good, 2 poor good 2-2 poor 2-2
-  06:00-09:00 good 3 to 6 of 8 arts good, 0 to 2 poor good 3-6 poor 0-2
-  09:00-09:18 poor 1 of 8 arts good, 4 poor good 1-1 poor 4-4
-  09:18-09:57 fair 2 of 8 arts good, 4 poor good 2-2 poor 4-4
-  09:57-10:36 poor 1 of 8 arts good, 4 poor good 1-1 poor 4-4
-  10:36-10:56 fair 2 of 8 arts good, 4 poor good 2-2 poor 4-4
-  10:56-15:00 good 3 to 7 of 8 arts good, 0 to 4 poor good 3-7 poor 0-4
-  15:00-15:12 fair 2 of 8 arts good, 3 poor good 2-2 poor 3-3
-  15:12-15:51 good 3 of 8 arts good, 3 poor good 3-3 poor 3-3
-  15:51-17:12 poor 2 of 8 arts good, 4 to 5 poor good 2-2 poor 4-5
-  17:12-18:33 good 3 to 4 of 8 arts good, 3 to 4 poor good 3-4 poor 3-4
-  18:33-21:00 fair 3 to 4 of 8 arts good, 3 to 4 poor good 3-4 poor 3-4
-  21:00-00:00 good 4 to 7 of 8 arts good, 1 to 2 poor good 4-7 poor 1-2
+  00:00-01:00 poor 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
+  01:00-04:30 good 3 to 5 of 8 arts say good, 1 to 3 say it needs care good 3-5 poor 1-3
+  04:30-04:36 fair 4 of 8 arts say good, 4 say it needs care good 4-4 poor 4-4
+  04:36-05:58 good 3 to 5 of 8 arts say good, 1 to 3 say it needs care good 3-5 poor 1-3
+  05:58-06:00 fair 2 of 8 arts say good, 2 say it needs care good 2-2 poor 2-2
+  06:00-09:00 good 3 to 6 of 8 arts say good, 0 to 2 say it needs care good 3-6 poor 0-2
+  09:00-09:18 poor 1 of 8 arts say good, 4 say it needs care good 1-1 poor 4-4
+  09:18-09:57 fair 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
+  09:57-10:36 poor 1 of 8 arts say good, 4 say it needs care good 1-1 poor 4-4
+  10:36-10:56 fair 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
+  10:56-15:00 good 3 to 7 of 8 arts say good, 0 to 4 say it needs care good 3-7 poor 0-4
+  15:00-15:12 fair 2 of 8 arts say good, 3 say it needs care good 2-2 poor 3-3
+  15:12-15:51 good 3 of 8 arts say good, 3 say it needs care good 3-3 poor 3-3
+  15:51-17:12 poor 2 of 8 arts say good, 4 to 5 say it needs care good 2-2 poor 4-5
+  17:12-18:33 good 3 to 4 of 8 arts say good, 3 to 4 say it needs care good 3-4 poor 3-4
+  18:33-21:00 fair 3 to 4 of 8 arts say good, 3 to 4 say it needs care good 3-4 poor 3-4
+  21:00-00:00 good 4 to 7 of 8 arts say good, 1 to 2 say it needs care good 4-7 poor 1-2
 here: 04:36-05:58 good
-next good: 04:36-05:58 3 to 5 of 8 arts good, 1 to 3 poor
+next good: 04:36-05:58 3 to 5 of 8 arts say good, 1 to 3 say it needs care
 arts:
 [
   {
@@ -10831,7 +10831,7 @@ arts:
     "warnings": [
       "Not a 손 없는 날: on lunar day 7 the spirit 손 is in the north, so do not move or work towards the north.",
       "12직 폐 閉 (Close): avoid openings, travel and starting treatment.",
-      "눌삼재: you are in your 삼재 (three hard years); keep big starts modest and well prepared."
+      "눌삼재: you are in your 삼재 (three careful years); keep big starts modest and well prepared."
     ]
   },
   {
@@ -10962,8 +10962,8 @@ arts:
         "rating": "poor",
         "to": 1140,
         "use": {
-          "en": "Star 3, the quarrel star: avoid contracts, arguments and court matters.",
-          "th": "ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ"
+          "en": "This hour clashes with your birth year, so put off anything important of your own.",
+          "th": "ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน"
         }
       },
       {
@@ -11253,7 +11253,7 @@ arts:
         "rating": "poor",
         "to": 656,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -11286,7 +11286,7 @@ arts:
         "rating": "poor",
         "to": 774,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -11308,7 +11308,7 @@ arts:
         "rating": "poor",
         "to": 892,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -11683,7 +11683,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side.",
+      "en": "Today is the day of Mars (Mangala). In your Indian chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side.",
       "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้เป็นดาวดีของคุณ คุมเรื่องลูกและการเรียน (ภพที่ 5 ของคุณ) วันนี้ดาวจึงช่วยคุณ"
     },
     "lead": {
@@ -11716,7 +11716,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour for you today",
+      "en": "Indian colour for you today",
       "th": "สีตามดาวแบบอินเดียของคุณวันนี้"
     }
   },
@@ -11788,45 +11788,45 @@ DTSTART:20261215T070000Z
 DTEND:20261215T090000Z
 SUMMARY:Moving house: good time
 DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 to 6
-  of 8 arts good\, 0 to 2 poor. Times are for London.\n\nChinese: Avoid. Be
- st time 11:00–13:00 (戊午 hour: Yellow Path hour (青龙)\, suits Movi
- ng into a new home\, Moving house\, Fire hour helps you)\; 13:00–15:00 (
- 己未 hour: Yellow Path hour (明堂)\, suits Moving house)\; 07:00–09:
- 00 (丙辰 hour: Yellow Path hour (司命)) Day pillar 癸亥. Lucky mansi
- on 尾. Watch: Almanac says avoid Moving into a new home\, Moving house.\n
- Thai: Fair. Best time 15:00–16:30 (day watch 7\, ruled by พฤหั
- สบดี Jupiter: your ศรี planet) Tuesday is your บริว
- าร day (People around you: family\, partner\, staff and followers)\, w
- hich serves this purpose. In the morning the Moon gives เทวีฤก
- ษ์ (the goddess's star: charm\, beauty\, arts and the favour of women)
- . Watch: Unlucky lunar-day names: วินาศ.\nWestern: Fair. Best ti
- me 10:36–11:16 (hour of Moon) The Moon is waxing (39% of the way to full
- ): good for things that should grow. Transiting Saturn trine your natal As
- cendant: a helpful link to you. Watch: Transiting Venus square your natal 
- Ascendant: a touch of friction.\nJapanese: Good. Best time any time of day
-  (大安 is good all day) 大安 Great peace: the best of the six days\, g
- ood for everything. 一粒万倍日 One grain\, ten-thousandfold: what sta
- rts today multiplies (also true of debts\, so do not borrow). The day star
-  一白水星 supports your main star 四緑木星. Watch: No direction is
-  lucky for you in both this year and this month: a move now goes against N
- ine Star Ki.\nKorean: Avoid. Watch: Not a 손 없는 날: on lunar day 7 t
- he spirit 손 is in the north\, so do not move or work towards the north.\
- nNumerology: Good. Personal Day 6: home\, family\, caring\, beauty\, fixin
- g relationships\, hosting. The best number for this.\nFeng shui: Avoid. Da
- y star 一白 One White: one of the three white stars\, auspicious for mos
- t matters. Your good Ming Gua 2 directions that are clear this month: nort
- h-east (生氣 Life energy)\, west (天醫 Heavenly doctor)\, south-west (
- 伏位 Stability). Watch: 闭 Close day: the almanac says avoid 移徙\, 
- 入宅.\nZi Wei: Avoid. Best time 11:00–13:00 (戊午 hour: 貪狼 化
- 祿\, 右弼 化科) the day stem 癸 turns 破軍 化祿 (gain)\, support
- ing the 田宅 Property palace. Watch: the day stem 癸 turns 貪狼 化
- 忌 (obstacle) in your 田宅 Property palace: an obstacle falls right on 
- this matter.\nHindu: Avoid. Best time 17:52–19:53\, clear of Rahu Kalam 
- 13:53–14:52. Panchang at sunrise (07:59): Shukla Shashthi\, Shatabhisha\
- , Harshana yoga\, Taitila karana. The Moon is in Shatabhisha\, a movable (
- Chara) nakshatra. Watch: Sankranti (the Sun changes sign today): avoided f
- or muhurta.\n\nA tradition to reflect on\, not a promise of how things wil
- l go.
+  of 8 arts say good\, 0 to 2 say it needs care. Times are for London.\n\nC
+ hinese: Needs care. Best time 11:00–13:00 (戊午 hour: Yellow Path hour
+  (青龙)\, suits Moving into a new home\, Moving house\, Fire hour helps 
+ you)\; 13:00–15:00 (己未 hour: Yellow Path hour (明堂)\, suits Movin
+ g house)\; 07:00–09:00 (丙辰 hour: Yellow Path hour (司命)) Day pill
+ ar 癸亥. Lucky mansion 尾. Watch: Almanac says avoid Moving into a new 
+ home\, Moving house.\nThai: Mixed. Best time 15:00–16:30 (day watch 7\, 
+ ruled by พฤหัสบดี Jupiter: your ศรี planet) Tuesday 
+ is your บริวาร day (People around you: family\, partner\, staf
+ f and followers)\, which serves this purpose. In the morning the Moon give
+ s เทวีฤกษ์ (the goddess's star: charm\, beauty\, arts and 
+ the favour of women). Watch: Unlucky lunar-day names: วินาศ.\nWe
+ stern: Mixed. Best time 10:36–11:16 (hour of Moon) The Moon is waxing (3
+ 9% of the way to full): good for things that should grow. Transiting Satur
+ n trine your natal Ascendant: a helpful link to you. Watch: Transiting Ven
+ us square your natal Ascendant: a touch of friction.\nJapanese: Good. Best
+  time any time of day (大安 is good all day) 大安 Great peace: the bes
+ t of the six days\, good for everything. 一粒万倍日 One grain\, ten-t
+ housandfold: what starts today multiplies (also true of debts\, so do not 
+ borrow). The day star 一白水星 supports your main star 四緑木星. W
+ atch: No direction is lucky for you in both this year and this month: a mo
+ ve now goes against Nine Star Ki.\nKorean: Needs care. Watch: Not a 손 
+ 없는 날: on lunar day 7 the spirit 손 is in the north\, so do not move
+  or work towards the north.\nNumerology: Good. Personal Day 6: home\, fami
+ ly\, caring\, beauty\, fixing relationships\, hosting. The best number for
+  this.\nFeng shui: Needs care. Day star 一白 One White: one of the three
+  white stars\, auspicious for most matters. Your good Ming Gua 2 direction
+ s that are clear this month: north-east (生氣 Life energy)\, west (天
+ 醫 Heavenly doctor)\, south-west (伏位 Stability). Watch: 闭 Close day
+ : the almanac says avoid 移徙\, 入宅.\nZi Wei: Needs care. Best time 1
+ 1:00–13:00 (戊午 hour: 貪狼 化祿\, 右弼 化科) the day stem 癸
+  turns 破軍 化祿 (gain)\, supporting the 田宅 Property palace. Watch
+ : the day stem 癸 turns 貪狼 化忌 (obstacle) in your 田宅 Property 
+ palace: an obstacle falls right on this matter.\nIndian: Needs care. Best 
+ time 17:52–19:53\, clear of Rahu Kalam 13:53–14:52. Panchang at sunris
+ e (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila karana.
+  The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankrant
+ i (the Sun changes sign today): avoided for muhurta.\n\nA tradition to ref
+ lect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-move-today-656@destiny-atlas
@@ -11835,45 +11835,45 @@ DTSTART:20261215T105600Z
 DTEND:20261215T150000Z
 SUMMARY:Moving house: good time
 DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 to 7
-  of 8 arts good\, 0 to 4 poor. Times are for London.\n\nChinese: Avoid. Be
- st time 11:00–13:00 (戊午 hour: Yellow Path hour (青龙)\, suits Movi
- ng into a new home\, Moving house\, Fire hour helps you)\; 13:00–15:00 (
- 己未 hour: Yellow Path hour (明堂)\, suits Moving house)\; 07:00–09:
- 00 (丙辰 hour: Yellow Path hour (司命)) Day pillar 癸亥. Lucky mansi
- on 尾. Watch: Almanac says avoid Moving into a new home\, Moving house.\n
- Thai: Fair. Best time 15:00–16:30 (day watch 7\, ruled by พฤหั
- สบดี Jupiter: your ศรี planet) Tuesday is your บริว
- าร day (People around you: family\, partner\, staff and followers)\, w
- hich serves this purpose. In the morning the Moon gives เทวีฤก
- ษ์ (the goddess's star: charm\, beauty\, arts and the favour of women)
- . Watch: Unlucky lunar-day names: วินาศ.\nWestern: Fair. Best ti
- me 10:36–11:16 (hour of Moon) The Moon is waxing (39% of the way to full
- ): good for things that should grow. Transiting Saturn trine your natal As
- cendant: a helpful link to you. Watch: Transiting Venus square your natal 
- Ascendant: a touch of friction.\nJapanese: Good. Best time any time of day
-  (大安 is good all day) 大安 Great peace: the best of the six days\, g
- ood for everything. 一粒万倍日 One grain\, ten-thousandfold: what sta
- rts today multiplies (also true of debts\, so do not borrow). The day star
-  一白水星 supports your main star 四緑木星. Watch: No direction is
-  lucky for you in both this year and this month: a move now goes against N
- ine Star Ki.\nKorean: Avoid. Watch: Not a 손 없는 날: on lunar day 7 t
- he spirit 손 is in the north\, so do not move or work towards the north.\
- nNumerology: Good. Personal Day 6: home\, family\, caring\, beauty\, fixin
- g relationships\, hosting. The best number for this.\nFeng shui: Avoid. Da
- y star 一白 One White: one of the three white stars\, auspicious for mos
- t matters. Your good Ming Gua 2 directions that are clear this month: nort
- h-east (生氣 Life energy)\, west (天醫 Heavenly doctor)\, south-west (
- 伏位 Stability). Watch: 闭 Close day: the almanac says avoid 移徙\, 
- 入宅.\nZi Wei: Avoid. Best time 11:00–13:00 (戊午 hour: 貪狼 化
- 祿\, 右弼 化科) the day stem 癸 turns 破軍 化祿 (gain)\, support
- ing the 田宅 Property palace. Watch: the day stem 癸 turns 貪狼 化
- 忌 (obstacle) in your 田宅 Property palace: an obstacle falls right on 
- this matter.\nHindu: Avoid. Best time 17:52–19:53\, clear of Rahu Kalam 
- 13:53–14:52. Panchang at sunrise (07:59): Shukla Shashthi\, Shatabhisha\
- , Harshana yoga\, Taitila karana. The Moon is in Shatabhisha\, a movable (
- Chara) nakshatra. Watch: Sankranti (the Sun changes sign today): avoided f
- or muhurta.\n\nA tradition to reflect on\, not a promise of how things wil
- l go.
+  of 8 arts say good\, 0 to 4 say it needs care. Times are for London.\n\nC
+ hinese: Needs care. Best time 11:00–13:00 (戊午 hour: Yellow Path hour
+  (青龙)\, suits Moving into a new home\, Moving house\, Fire hour helps 
+ you)\; 13:00–15:00 (己未 hour: Yellow Path hour (明堂)\, suits Movin
+ g house)\; 07:00–09:00 (丙辰 hour: Yellow Path hour (司命)) Day pill
+ ar 癸亥. Lucky mansion 尾. Watch: Almanac says avoid Moving into a new 
+ home\, Moving house.\nThai: Mixed. Best time 15:00–16:30 (day watch 7\, 
+ ruled by พฤหัสบดี Jupiter: your ศรี planet) Tuesday 
+ is your บริวาร day (People around you: family\, partner\, staf
+ f and followers)\, which serves this purpose. In the morning the Moon give
+ s เทวีฤกษ์ (the goddess's star: charm\, beauty\, arts and 
+ the favour of women). Watch: Unlucky lunar-day names: วินาศ.\nWe
+ stern: Mixed. Best time 10:36–11:16 (hour of Moon) The Moon is waxing (3
+ 9% of the way to full): good for things that should grow. Transiting Satur
+ n trine your natal Ascendant: a helpful link to you. Watch: Transiting Ven
+ us square your natal Ascendant: a touch of friction.\nJapanese: Good. Best
+  time any time of day (大安 is good all day) 大安 Great peace: the bes
+ t of the six days\, good for everything. 一粒万倍日 One grain\, ten-t
+ housandfold: what starts today multiplies (also true of debts\, so do not 
+ borrow). The day star 一白水星 supports your main star 四緑木星. W
+ atch: No direction is lucky for you in both this year and this month: a mo
+ ve now goes against Nine Star Ki.\nKorean: Needs care. Watch: Not a 손 
+ 없는 날: on lunar day 7 the spirit 손 is in the north\, so do not move
+  or work towards the north.\nNumerology: Good. Personal Day 6: home\, fami
+ ly\, caring\, beauty\, fixing relationships\, hosting. The best number for
+  this.\nFeng shui: Needs care. Day star 一白 One White: one of the three
+  white stars\, auspicious for most matters. Your good Ming Gua 2 direction
+ s that are clear this month: north-east (生氣 Life energy)\, west (天
+ 醫 Heavenly doctor)\, south-west (伏位 Stability). Watch: 闭 Close day
+ : the almanac says avoid 移徙\, 入宅.\nZi Wei: Needs care. Best time 1
+ 1:00–13:00 (戊午 hour: 貪狼 化祿\, 右弼 化科) the day stem 癸
+  turns 破軍 化祿 (gain)\, supporting the 田宅 Property palace. Watch
+ : the day stem 癸 turns 貪狼 化忌 (obstacle) in your 田宅 Property 
+ palace: an obstacle falls right on this matter.\nIndian: Needs care. Best 
+ time 17:52–19:53\, clear of Rahu Kalam 13:53–14:52. Panchang at sunris
+ e (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila karana.
+  The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankrant
+ i (the Sun changes sign today): avoided for muhurta.\n\nA tradition to ref
+ lect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-move-today-912@destiny-atlas
@@ -11882,44 +11882,45 @@ DTSTART:20261215T151200Z
 DTEND:20261215T155100Z
 SUMMARY:Moving house: good time
 DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 of 8
-  arts good\, 3 poor. Times are for London.\n\nChinese: Avoid. Best time 11
- :00–13:00 (戊午 hour: Yellow Path hour (青龙)\, suits Moving into a 
- new home\, Moving house\, Fire hour helps you)\; 13:00–15:00 (己未 hou
- r: Yellow Path hour (明堂)\, suits Moving house)\; 07:00–09:00 (丙辰
-  hour: Yellow Path hour (司命)) Day pillar 癸亥. Lucky mansion 尾. Wa
- tch: Almanac says avoid Moving into a new home\, Moving house.\nThai: Fair
- . Best time 15:00–16:30 (day watch 7\, ruled by พฤหัสบดี
-  Jupiter: your ศรี planet) Tuesday is your บริวาร day (P
- eople around you: family\, partner\, staff and followers)\, which serves t
- his purpose. In the morning the Moon gives เทวีฤกษ์ (the g
- oddess's star: charm\, beauty\, arts and the favour of women). Watch: Unlu
- cky lunar-day names: วินาศ.\nWestern: Fair. Best time 10:36–11
- :16 (hour of Moon) The Moon is waxing (39% of the way to full): good for t
- hings that should grow. Transiting Saturn trine your natal Ascendant: a he
- lpful link to you. Watch: Transiting Venus square your natal Ascendant: a 
- touch of friction.\nJapanese: Good. Best time any time of day (大安 is g
- ood all day) 大安 Great peace: the best of the six days\, good for every
- thing. 一粒万倍日 One grain\, ten-thousandfold: what starts today mul
- tiplies (also true of debts\, so do not borrow). The day star 一白水星
-  supports your main star 四緑木星. Watch: No direction is lucky for yo
- u in both this year and this month: a move now goes against Nine Star Ki.\
- nKorean: Avoid. Watch: Not a 손 없는 날: on lunar day 7 the spirit 손
-  is in the north\, so do not move or work towards the north.\nNumerology: 
- Good. Personal Day 6: home\, family\, caring\, beauty\, fixing relationshi
- ps\, hosting. The best number for this.\nFeng shui: Avoid. Day star 一白
-  One White: one of the three white stars\, auspicious for most matters. Yo
- ur good Ming Gua 2 directions that are clear this month: north-east (生
- 氣 Life energy)\, west (天醫 Heavenly doctor)\, south-west (伏位 Stab
- ility). Watch: 闭 Close day: the almanac says avoid 移徙\, 入宅.\nZi 
- Wei: Avoid. Best time 11:00–13:00 (戊午 hour: 貪狼 化祿\, 右弼 
- 化科) the day stem 癸 turns 破軍 化祿 (gain)\, supporting the 田
- 宅 Property palace. Watch: the day stem 癸 turns 貪狼 化忌 (obstacle
- ) in your 田宅 Property palace: an obstacle falls right on this matter.\
- nHindu: Avoid. Best time 17:52–19:53\, clear of Rahu Kalam 13:53–14:52
- . Panchang at sunrise (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yo
- ga\, Taitila karana. The Moon is in Shatabhisha\, a movable (Chara) naksha
- tra. Watch: Sankranti (the Sun changes sign today): avoided for muhurta.\n
- \nA tradition to reflect on\, not a promise of how things will go.
+  arts say good\, 3 say it needs care. Times are for London.\n\nChinese: Ne
+ eds care. Best time 11:00–13:00 (戊午 hour: Yellow Path hour (青龙)\
+ , suits Moving into a new home\, Moving house\, Fire hour helps you)\; 13:
+ 00–15:00 (己未 hour: Yellow Path hour (明堂)\, suits Moving house)\;
+  07:00–09:00 (丙辰 hour: Yellow Path hour (司命)) Day pillar 癸亥.
+  Lucky mansion 尾. Watch: Almanac says avoid Moving into a new home\, Mov
+ ing house.\nThai: Mixed. Best time 15:00–16:30 (day watch 7\, ruled by 
+ พฤหัสบดี Jupiter: your ศรี planet) Tuesday is your 
+ บริวาร day (People around you: family\, partner\, staff and fo
+ llowers)\, which serves this purpose. In the morning the Moon gives เท
+ วีฤกษ์ (the goddess's star: charm\, beauty\, arts and the favo
+ ur of women). Watch: Unlucky lunar-day names: วินาศ.\nWestern: M
+ ixed. Best time 10:36–11:16 (hour of Moon) The Moon is waxing (39% of th
+ e way to full): good for things that should grow. Transiting Saturn trine 
+ your natal Ascendant: a helpful link to you. Watch: Transiting Venus squar
+ e your natal Ascendant: a touch of friction.\nJapanese: Good. Best time an
+ y time of day (大安 is good all day) 大安 Great peace: the best of the
+  six days\, good for everything. 一粒万倍日 One grain\, ten-thousandf
+ old: what starts today multiplies (also true of debts\, so do not borrow).
+  The day star 一白水星 supports your main star 四緑木星. Watch: No
+  direction is lucky for you in both this year and this month: a move now g
+ oes against Nine Star Ki.\nKorean: Needs care. Watch: Not a 손 없는 날
+ : on lunar day 7 the spirit 손 is in the north\, so do not move or work t
+ owards the north.\nNumerology: Good. Personal Day 6: home\, family\, carin
+ g\, beauty\, fixing relationships\, hosting. The best number for this.\nFe
+ ng shui: Needs care. Day star 一白 One White: one of the three white sta
+ rs\, auspicious for most matters. Your good Ming Gua 2 directions that are
+  clear this month: north-east (生氣 Life energy)\, west (天醫 Heavenly
+  doctor)\, south-west (伏位 Stability). Watch: 闭 Close day: the almana
+ c says avoid 移徙\, 入宅.\nZi Wei: Needs care. Best time 11:00–13:00
+  (戊午 hour: 貪狼 化祿\, 右弼 化科) the day stem 癸 turns 破
+ 軍 化祿 (gain)\, supporting the 田宅 Property palace. Watch: the day 
+ stem 癸 turns 貪狼 化忌 (obstacle) in your 田宅 Property palace: an
+  obstacle falls right on this matter.\nIndian: Needs care. Best time 17:52
+ –19:53\, clear of Rahu Kalam 13:53–14:52. Panchang at sunrise (07:59):
+  Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila karana. The Moon 
+ is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankranti (the Sun
+  changes sign today): avoided for muhurta.\n\nA tradition to reflect on\, 
+ not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-move-today-1032@destiny-atlas
@@ -11928,45 +11929,45 @@ DTSTART:20261215T171200Z
 DTEND:20261215T183300Z
 SUMMARY:Moving house: good time
 DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 to 4
-  of 8 arts good\, 3 to 4 poor. Times are for London.\n\nChinese: Avoid. Be
- st time 11:00–13:00 (戊午 hour: Yellow Path hour (青龙)\, suits Movi
- ng into a new home\, Moving house\, Fire hour helps you)\; 13:00–15:00 (
- 己未 hour: Yellow Path hour (明堂)\, suits Moving house)\; 07:00–09:
- 00 (丙辰 hour: Yellow Path hour (司命)) Day pillar 癸亥. Lucky mansi
- on 尾. Watch: Almanac says avoid Moving into a new home\, Moving house.\n
- Thai: Fair. Best time 15:00–16:30 (day watch 7\, ruled by พฤหั
- สบดี Jupiter: your ศรี planet) Tuesday is your บริว
- าร day (People around you: family\, partner\, staff and followers)\, w
- hich serves this purpose. In the morning the Moon gives เทวีฤก
- ษ์ (the goddess's star: charm\, beauty\, arts and the favour of women)
- . Watch: Unlucky lunar-day names: วินาศ.\nWestern: Fair. Best ti
- me 10:36–11:16 (hour of Moon) The Moon is waxing (39% of the way to full
- ): good for things that should grow. Transiting Saturn trine your natal As
- cendant: a helpful link to you. Watch: Transiting Venus square your natal 
- Ascendant: a touch of friction.\nJapanese: Good. Best time any time of day
-  (大安 is good all day) 大安 Great peace: the best of the six days\, g
- ood for everything. 一粒万倍日 One grain\, ten-thousandfold: what sta
- rts today multiplies (also true of debts\, so do not borrow). The day star
-  一白水星 supports your main star 四緑木星. Watch: No direction is
-  lucky for you in both this year and this month: a move now goes against N
- ine Star Ki.\nKorean: Avoid. Watch: Not a 손 없는 날: on lunar day 7 t
- he spirit 손 is in the north\, so do not move or work towards the north.\
- nNumerology: Good. Personal Day 6: home\, family\, caring\, beauty\, fixin
- g relationships\, hosting. The best number for this.\nFeng shui: Avoid. Da
- y star 一白 One White: one of the three white stars\, auspicious for mos
- t matters. Your good Ming Gua 2 directions that are clear this month: nort
- h-east (生氣 Life energy)\, west (天醫 Heavenly doctor)\, south-west (
- 伏位 Stability). Watch: 闭 Close day: the almanac says avoid 移徙\, 
- 入宅.\nZi Wei: Avoid. Best time 11:00–13:00 (戊午 hour: 貪狼 化
- 祿\, 右弼 化科) the day stem 癸 turns 破軍 化祿 (gain)\, support
- ing the 田宅 Property palace. Watch: the day stem 癸 turns 貪狼 化
- 忌 (obstacle) in your 田宅 Property palace: an obstacle falls right on 
- this matter.\nHindu: Avoid. Best time 17:52–19:53\, clear of Rahu Kalam 
- 13:53–14:52. Panchang at sunrise (07:59): Shukla Shashthi\, Shatabhisha\
- , Harshana yoga\, Taitila karana. The Moon is in Shatabhisha\, a movable (
- Chara) nakshatra. Watch: Sankranti (the Sun changes sign today): avoided f
- or muhurta.\n\nA tradition to reflect on\, not a promise of how things wil
- l go.
+  of 8 arts say good\, 3 to 4 say it needs care. Times are for London.\n\nC
+ hinese: Needs care. Best time 11:00–13:00 (戊午 hour: Yellow Path hour
+  (青龙)\, suits Moving into a new home\, Moving house\, Fire hour helps 
+ you)\; 13:00–15:00 (己未 hour: Yellow Path hour (明堂)\, suits Movin
+ g house)\; 07:00–09:00 (丙辰 hour: Yellow Path hour (司命)) Day pill
+ ar 癸亥. Lucky mansion 尾. Watch: Almanac says avoid Moving into a new 
+ home\, Moving house.\nThai: Mixed. Best time 15:00–16:30 (day watch 7\, 
+ ruled by พฤหัสบดี Jupiter: your ศรี planet) Tuesday 
+ is your บริวาร day (People around you: family\, partner\, staf
+ f and followers)\, which serves this purpose. In the morning the Moon give
+ s เทวีฤกษ์ (the goddess's star: charm\, beauty\, arts and 
+ the favour of women). Watch: Unlucky lunar-day names: วินาศ.\nWe
+ stern: Mixed. Best time 10:36–11:16 (hour of Moon) The Moon is waxing (3
+ 9% of the way to full): good for things that should grow. Transiting Satur
+ n trine your natal Ascendant: a helpful link to you. Watch: Transiting Ven
+ us square your natal Ascendant: a touch of friction.\nJapanese: Good. Best
+  time any time of day (大安 is good all day) 大安 Great peace: the bes
+ t of the six days\, good for everything. 一粒万倍日 One grain\, ten-t
+ housandfold: what starts today multiplies (also true of debts\, so do not 
+ borrow). The day star 一白水星 supports your main star 四緑木星. W
+ atch: No direction is lucky for you in both this year and this month: a mo
+ ve now goes against Nine Star Ki.\nKorean: Needs care. Watch: Not a 손 
+ 없는 날: on lunar day 7 the spirit 손 is in the north\, so do not move
+  or work towards the north.\nNumerology: Good. Personal Day 6: home\, fami
+ ly\, caring\, beauty\, fixing relationships\, hosting. The best number for
+  this.\nFeng shui: Needs care. Day star 一白 One White: one of the three
+  white stars\, auspicious for most matters. Your good Ming Gua 2 direction
+ s that are clear this month: north-east (生氣 Life energy)\, west (天
+ 醫 Heavenly doctor)\, south-west (伏位 Stability). Watch: 闭 Close day
+ : the almanac says avoid 移徙\, 入宅.\nZi Wei: Needs care. Best time 1
+ 1:00–13:00 (戊午 hour: 貪狼 化祿\, 右弼 化科) the day stem 癸
+  turns 破軍 化祿 (gain)\, supporting the 田宅 Property palace. Watch
+ : the day stem 癸 turns 貪狼 化忌 (obstacle) in your 田宅 Property 
+ palace: an obstacle falls right on this matter.\nIndian: Needs care. Best 
+ time 17:52–19:53\, clear of Rahu Kalam 13:53–14:52. Panchang at sunris
+ e (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila karana.
+  The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankrant
+ i (the Sun changes sign today): avoided for muhurta.\n\nA tradition to ref
+ lect on\, not a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -11990,25 +11991,25 @@ verdict: {
   "score": -0.5
 }
 combined slots:
-  00:00-01:00 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 2-2 poor 4-4
-  01:00-04:30 good 3 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี good 3-5 poor 1-3
-  04:30-04:36 fair 4 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 4-4 poor 4-4
-  04:36-05:58 good 3 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี good 3-5 poor 1-3
-  05:58-06:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 2-2 poor 2-2
-  06:00-09:00 good 3 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าไม่ดี good 3-6 poor 0-2
-  09:00-09:18 poor 1 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 1-1 poor 4-4
-  09:18-09:57 fair 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 2-2 poor 4-4
-  09:57-10:36 poor 1 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 1-1 poor 4-4
-  10:36-10:56 fair 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 2-2 poor 4-4
-  10:56-15:00 good 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 4 ศาสตร์ว่าไม่ดี good 3-7 poor 0-4
-  15:00-15:12 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  15:12-15:51 good 3 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 3-3 poor 3-3
-  15:51-17:12 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ถึง 5 ศาสตร์ว่าไม่ดี good 2-2 poor 4-5
-  17:12-18:33 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าไม่ดี good 3-4 poor 3-4
-  18:33-21:00 fair 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าไม่ดี good 3-4 poor 3-4
-  21:00-00:00 good 4 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าไม่ดี good 4-7 poor 1-2
+  00:00-01:00 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
+  01:00-04:30 good 3 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-5 poor 1-3
+  04:30-04:36 fair 4 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 4-4 poor 4-4
+  04:36-05:58 good 3 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-5 poor 1-3
+  05:58-06:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  06:00-09:00 good 3 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าต้องระวัง good 3-6 poor 0-2
+  09:00-09:18 poor 1 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 1-1 poor 4-4
+  09:18-09:57 fair 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
+  09:57-10:36 poor 1 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 1-1 poor 4-4
+  10:36-10:56 fair 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
+  10:56-15:00 good 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 4 ศาสตร์ว่าต้องระวัง good 3-7 poor 0-4
+  15:00-15:12 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  15:12-15:51 good 3 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 3-3 poor 3-3
+  15:51-17:12 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ถึง 5 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-5
+  17:12-18:33 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าต้องระวัง good 3-4 poor 3-4
+  18:33-21:00 fair 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าต้องระวัง good 3-4 poor 3-4
+  21:00-00:00 good 4 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าต้องระวัง good 4-7 poor 1-2
 here: 04:36-05:58 good
-next good: 04:36-05:58 3 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี
+next good: 04:36-05:58 3 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง
 arts:
 [
   {
@@ -13478,8 +13479,8 @@ arts:
         "rating": "poor",
         "to": 1140,
         "use": {
-          "en": "Star 3, the quarrel star: avoid contracts, arguments and court matters.",
-          "th": "ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ"
+          "en": "This hour clashes with your birth year, so put off anything important of your own.",
+          "th": "ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน"
         }
       },
       {
@@ -13769,7 +13770,7 @@ arts:
         "rating": "poor",
         "to": 656,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -13802,7 +13803,7 @@ arts:
         "rating": "poor",
         "to": 774,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -13824,7 +13825,7 @@ arts:
         "rating": "poor",
         "to": 892,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -14199,7 +14200,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side.",
+      "en": "Today is the day of Mars (Mangala). In your Indian chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side.",
       "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้เป็นดาวดีของคุณ คุมเรื่องลูกและการเรียน (ภพที่ 5 ของคุณ) วันนี้ดาวจึงช่วยคุณ"
     },
     "lead": {
@@ -14232,7 +14233,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour for you today",
+      "en": "Indian colour for you today",
       "th": "สีตามดาวแบบอินเดียของคุณวันนี้"
     }
   },
@@ -14310,26 +14311,26 @@ verdict: {
   "score": 9.7
 }
 combined slots:
-  00:00-00:12 fair 2 of 7 arts good, 2 poor good 2-2 poor 2-2
-  00:12-04:26 good 2 to 6 of 7 arts good, 0 to 2 poor good 2-6 poor 0-2
-  04:26-04:30 fair 4 of 7 arts good, 3 poor good 4-4 poor 3-3
-  04:30-05:20 poor 2 to 3 of 7 arts good, 4 poor good 2-3 poor 4-4
-  05:20-05:29 fair 2 of 7 arts good, 3 poor good 2-2 poor 3-3
-  05:29-05:39 good 3 of 7 arts good, 2 poor good 3-3 poor 2-2
-  05:39-06:00 fair 2 of 7 arts good, 3 poor good 2-2 poor 3-3
-  06:00-06:33 good 3 of 7 arts good, 2 poor good 3-3 poor 2-2
-  06:33-07:00 fair 3 of 7 arts good, 3 poor good 3-3 poor 3-3
-  07:00-09:00 good 4 to 5 of 7 arts good, 2 poor good 4-5 poor 2-2
-  09:00-09:20 fair 3 of 7 arts good, 4 poor good 3-3 poor 4-4
-  09:20-11:00 poor 2 to 3 of 7 arts good, 4 to 5 poor good 2-3 poor 4-5
-  11:00-13:09 good 4 to 6 of 7 arts good, 1 to 3 poor good 4-6 poor 1-3
-  13:09-13:30 fair 3 of 7 arts good, 4 poor good 3-3 poor 4-4
-  13:30-15:59 good 3 to 5 of 7 arts good, 1 to 3 poor good 3-5 poor 1-3
-  15:59-17:52 fair 2 of 7 arts good, 2 poor good 2-2 poor 2-2
-  17:52-18:56 poor 2 of 7 arts good, 3 poor good 2-2 poor 3-3
-  18:56-00:00 good 3 to 6 of 7 arts good, 1 to 3 poor good 3-6 poor 1-3
+  00:00-00:12 fair 2 of 7 arts say good, 2 say it needs care good 2-2 poor 2-2
+  00:12-04:26 good 2 to 6 of 7 arts say good, 0 to 2 say it needs care good 2-6 poor 0-2
+  04:26-04:30 fair 4 of 7 arts say good, 3 say it needs care good 4-4 poor 3-3
+  04:30-05:20 poor 2 to 3 of 7 arts say good, 4 say it needs care good 2-3 poor 4-4
+  05:20-05:29 fair 2 of 7 arts say good, 3 say it needs care good 2-2 poor 3-3
+  05:29-05:39 good 3 of 7 arts say good, 2 say it needs care good 3-3 poor 2-2
+  05:39-06:00 fair 2 of 7 arts say good, 3 say it needs care good 2-2 poor 3-3
+  06:00-06:33 good 3 of 7 arts say good, 2 say it needs care good 3-3 poor 2-2
+  06:33-07:00 fair 3 of 7 arts say good, 3 say it needs care good 3-3 poor 3-3
+  07:00-09:00 good 4 to 5 of 7 arts say good, 2 say it needs care good 4-5 poor 2-2
+  09:00-09:20 fair 3 of 7 arts say good, 4 say it needs care good 3-3 poor 4-4
+  09:20-11:00 poor 2 to 3 of 7 arts say good, 4 to 5 say it needs care good 2-3 poor 4-5
+  11:00-13:09 good 4 to 6 of 7 arts say good, 1 to 3 say it needs care good 4-6 poor 1-3
+  13:09-13:30 fair 3 of 7 arts say good, 4 say it needs care good 3-3 poor 4-4
+  13:30-15:59 good 3 to 5 of 7 arts say good, 1 to 3 say it needs care good 3-5 poor 1-3
+  15:59-17:52 fair 2 of 7 arts say good, 2 say it needs care good 2-2 poor 2-2
+  17:52-18:56 poor 2 of 7 arts say good, 3 say it needs care good 2-2 poor 3-3
+  18:56-00:00 good 3 to 6 of 7 arts say good, 1 to 3 say it needs care good 3-6 poor 1-3
 here: 11:00-13:09 good
-next good: 11:00-13:09 4 to 6 of 7 arts good, 1 to 3 poor
+next good: 11:00-13:09 4 to 6 of 7 arts say good, 1 to 3 say it needs care
 arts:
 [
   {
@@ -15649,8 +15650,8 @@ arts:
         "rating": "fair",
         "to": 1280,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -15818,8 +15819,8 @@ arts:
         "rating": "poor",
         "to": 1260,
         "use": {
-          "en": "Star 2, the sickness star: avoid medical matters and new starts.",
-          "th": "ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่"
+          "en": "This hour clashes with your birth year, so put off anything important of your own.",
+          "th": "ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน"
         }
       },
       {
@@ -15946,7 +15947,7 @@ arts:
         "rating": "poor",
         "to": 648,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -15979,7 +15980,7 @@ arts:
         "rating": "poor",
         "to": 817,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -16001,7 +16002,7 @@ arts:
         "rating": "poor",
         "to": 987,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -16332,7 +16333,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side. Your birth time isn’t known, so this is worked out from your Moon sign.",
+      "en": "Today is the day of Mars (Mangala). In your Indian chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side. Your birth time isn’t known, so this is worked out from your Moon sign.",
       "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้เป็นดาวดีของคุณ คุมเรื่องลูกและการเรียน (ภพที่ 5 ของคุณ) วันนี้ดาวจึงช่วยคุณ (ไม่รู้เวลาเกิด จึงคิดจากราศีจันทร์ของคุณ)"
     },
     "lead": {
@@ -16365,7 +16366,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour for you today",
+      "en": "Indian colour for you today",
       "th": "สีตามดาวแบบอินเดียของคุณวันนี้"
     }
   },
@@ -16437,38 +16438,38 @@ DTSTART:20261215T040000Z
 DTEND:20261215T060900Z
 SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
- t matter.\n4 to 6 of 7 arts good\, 1 to 3 poor. Times are for Bangkok.\n\n
- Chinese: Avoid. Best time 13:00–15:00 (己未 hour: Yellow Path hour (
- 明堂)\, Earth hour helps you)\; 19:00–21:00 (壬戌 hour: Yellow Path 
- hour (金匮)\, Earth hour helps you)\; 07:00–09:00 (丙辰 hour: Yellow
-  Path hour (司命)\, Earth hour helps you) Day pillar 癸亥. Lucky mansi
- on 尾. Watch: Black Path day (朱雀).\nThai: Fair. Best time 07:30–09:
- 00 (day watch 2\, ruled by อาทิตย์ Sun: your มนตรี
-  planet\, เทวีฤกษ์) In the morning the Moon gives เท
- วีฤกษ์ (the goddess's star: charm\, beauty\, arts and the favo
- ur of women)\, which suits this purpose. Watch: Unlucky lunar-day names: 
- วินาศ.\nWestern: Good. Best time 12:12–13:09 (hour of Jupiter)
-  The Moon is waxing (37% of the way to full): good for things that should 
- grow. Transiting Moon sextile your natal Moon: a helpful link to you. Tran
- siting Venus trine your natal Sun: a helpful link to you. Watch: The Moon 
- is void of course 05:39–11:36: do not start then.\nJapanese: Good. Best 
- time any time of day (大安 is good all day) 大安 Great peace: the best
-  of the six days\, good for everything. 一粒万倍日 One grain\, ten-th
- ousandfold: what starts today multiplies (also true of debts\, so do not b
- orrow). Watch: The day star 一白水星 controls your main star 九紫火
- 星: a day of pressure for you.\nKorean: Avoid. Watch: 12직 폐 閉 (Clos
- e) is a closing officer (avoid openings\, travel and starting treatment).\
- nNumerology: Fair. Your Personal Month 8 also suits this. Universal Day 1:
-  starting things\, applying\, launching\, taking the lead\, working alone.
-  The best number for this.\nFeng shui: Fair. Day star 一白 One White: on
- e of the three white stars\, auspicious for most matters. Watch: 闭 Close
-  day: poor for new starts.\nHindu: Fair. Best time 19:27–21:00\, clear o
- f Rahu Kalam 15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\,
-  Dhanishtha\, Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, 
- a movable (Chara) nakshatra\, classically suited to this. It moves into Sh
- atabhisha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious 
- starts.\n\nA tradition to reflect on\, not a promise of how things will go
- .
+ t matter.\n4 to 6 of 7 arts say good\, 1 to 3 say it needs care. Times are
+  for Bangkok.\n\nChinese: Needs care. Best time 13:00–15:00 (己未 hour
+ : Yellow Path hour (明堂)\, Earth hour helps you)\; 19:00–21:00 (壬
+ 戌 hour: Yellow Path hour (金匮)\, Earth hour helps you)\; 07:00–09:0
+ 0 (丙辰 hour: Yellow Path hour (司命)\, Earth hour helps you) Day pill
+ ar 癸亥. Lucky mansion 尾. Watch: Black Path day (朱雀).\nThai: Mixed
+ . Best time 07:30–09:00 (day watch 2\, ruled by อาทิตย์ Su
+ n: your มนตรี planet\, เทวีฤกษ์) In the morning 
+ the Moon gives เทวีฤกษ์ (the goddess's star: charm\, beaut
+ y\, arts and the favour of women)\, which suits this purpose. Watch: Unluc
+ ky lunar-day names: วินาศ.\nWestern: Good. Best time 12:12–13:
+ 09 (hour of Jupiter) The Moon is waxing (37% of the way to full): good for
+  things that should grow. Transiting Moon sextile your natal Moon: a helpf
+ ul link to you. Transiting Venus trine your natal Sun: a helpful link to y
+ ou. Watch: The Moon is void of course 05:39–11:36: do not start then.\nJ
+ apanese: Good. Best time any time of day (大安 is good all day) 大安 G
+ reat peace: the best of the six days\, good for everything. 一粒万倍
+ 日 One grain\, ten-thousandfold: what starts today multiplies (also true 
+ of debts\, so do not borrow). Watch: The day star 一白水星 controls yo
+ ur main star 九紫火星: a day of pressure for you.\nKorean: Needs care.
+  Watch: 12직 폐 閉 (Close) is a closing officer (avoid openings\, trave
+ l and starting treatment).\nNumerology: Mixed. Your Personal Month 8 also 
+ suits this. Universal Day 1: starting things\, applying\, launching\, taki
+ ng the lead\, working alone. The best number for this.\nFeng shui: Mixed. 
+ Day star 一白 One White: one of the three white stars\, auspicious for m
+ ost matters. Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Be
+ st time 19:27–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sun
+ rise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karan
+ a. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\, classically s
+ uited to this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): 
+ a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not 
+ a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-810@destiny-atlas
@@ -16477,38 +16478,38 @@ DTSTART:20261215T063000Z
 DTEND:20261215T085900Z
 SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
- t matter.\n3 to 5 of 7 arts good\, 1 to 3 poor. Times are for Bangkok.\n\n
- Chinese: Avoid. Best time 13:00–15:00 (己未 hour: Yellow Path hour (
- 明堂)\, Earth hour helps you)\; 19:00–21:00 (壬戌 hour: Yellow Path 
- hour (金匮)\, Earth hour helps you)\; 07:00–09:00 (丙辰 hour: Yellow
-  Path hour (司命)\, Earth hour helps you) Day pillar 癸亥. Lucky mansi
- on 尾. Watch: Black Path day (朱雀).\nThai: Fair. Best time 07:30–09:
- 00 (day watch 2\, ruled by อาทิตย์ Sun: your มนตรี
-  planet\, เทวีฤกษ์) In the morning the Moon gives เท
- วีฤกษ์ (the goddess's star: charm\, beauty\, arts and the favo
- ur of women)\, which suits this purpose. Watch: Unlucky lunar-day names: 
- วินาศ.\nWestern: Good. Best time 12:12–13:09 (hour of Jupiter)
-  The Moon is waxing (37% of the way to full): good for things that should 
- grow. Transiting Moon sextile your natal Moon: a helpful link to you. Tran
- siting Venus trine your natal Sun: a helpful link to you. Watch: The Moon 
- is void of course 05:39–11:36: do not start then.\nJapanese: Good. Best 
- time any time of day (大安 is good all day) 大安 Great peace: the best
-  of the six days\, good for everything. 一粒万倍日 One grain\, ten-th
- ousandfold: what starts today multiplies (also true of debts\, so do not b
- orrow). Watch: The day star 一白水星 controls your main star 九紫火
- 星: a day of pressure for you.\nKorean: Avoid. Watch: 12직 폐 閉 (Clos
- e) is a closing officer (avoid openings\, travel and starting treatment).\
- nNumerology: Fair. Your Personal Month 8 also suits this. Universal Day 1:
-  starting things\, applying\, launching\, taking the lead\, working alone.
-  The best number for this.\nFeng shui: Fair. Day star 一白 One White: on
- e of the three white stars\, auspicious for most matters. Watch: 闭 Close
-  day: poor for new starts.\nHindu: Fair. Best time 19:27–21:00\, clear o
- f Rahu Kalam 15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\,
-  Dhanishtha\, Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, 
- a movable (Chara) nakshatra\, classically suited to this. It moves into Sh
- atabhisha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious 
- starts.\n\nA tradition to reflect on\, not a promise of how things will go
- .
+ t matter.\n3 to 5 of 7 arts say good\, 1 to 3 say it needs care. Times are
+  for Bangkok.\n\nChinese: Needs care. Best time 13:00–15:00 (己未 hour
+ : Yellow Path hour (明堂)\, Earth hour helps you)\; 19:00–21:00 (壬
+ 戌 hour: Yellow Path hour (金匮)\, Earth hour helps you)\; 07:00–09:0
+ 0 (丙辰 hour: Yellow Path hour (司命)\, Earth hour helps you) Day pill
+ ar 癸亥. Lucky mansion 尾. Watch: Black Path day (朱雀).\nThai: Mixed
+ . Best time 07:30–09:00 (day watch 2\, ruled by อาทิตย์ Su
+ n: your มนตรี planet\, เทวีฤกษ์) In the morning 
+ the Moon gives เทวีฤกษ์ (the goddess's star: charm\, beaut
+ y\, arts and the favour of women)\, which suits this purpose. Watch: Unluc
+ ky lunar-day names: วินาศ.\nWestern: Good. Best time 12:12–13:
+ 09 (hour of Jupiter) The Moon is waxing (37% of the way to full): good for
+  things that should grow. Transiting Moon sextile your natal Moon: a helpf
+ ul link to you. Transiting Venus trine your natal Sun: a helpful link to y
+ ou. Watch: The Moon is void of course 05:39–11:36: do not start then.\nJ
+ apanese: Good. Best time any time of day (大安 is good all day) 大安 G
+ reat peace: the best of the six days\, good for everything. 一粒万倍
+ 日 One grain\, ten-thousandfold: what starts today multiplies (also true 
+ of debts\, so do not borrow). Watch: The day star 一白水星 controls yo
+ ur main star 九紫火星: a day of pressure for you.\nKorean: Needs care.
+  Watch: 12직 폐 閉 (Close) is a closing officer (avoid openings\, trave
+ l and starting treatment).\nNumerology: Mixed. Your Personal Month 8 also 
+ suits this. Universal Day 1: starting things\, applying\, launching\, taki
+ ng the lead\, working alone. The best number for this.\nFeng shui: Mixed. 
+ Day star 一白 One White: one of the three white stars\, auspicious for m
+ ost matters. Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Be
+ st time 19:27–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sun
+ rise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karan
+ a. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\, classically s
+ uited to this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): 
+ a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not 
+ a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-1136@destiny-atlas
@@ -16517,38 +16518,38 @@ DTSTART:20261215T115600Z
 DTEND:20261215T140000Z
 SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
- t matter.\n3 to 6 of 7 arts good\, 1 to 3 poor. Times are for Bangkok.\n\n
- Chinese: Avoid. Best time 13:00–15:00 (己未 hour: Yellow Path hour (
- 明堂)\, Earth hour helps you)\; 19:00–21:00 (壬戌 hour: Yellow Path 
- hour (金匮)\, Earth hour helps you)\; 07:00–09:00 (丙辰 hour: Yellow
-  Path hour (司命)\, Earth hour helps you) Day pillar 癸亥. Lucky mansi
- on 尾. Watch: Black Path day (朱雀).\nThai: Fair. Best time 07:30–09:
- 00 (day watch 2\, ruled by อาทิตย์ Sun: your มนตรี
-  planet\, เทวีฤกษ์) In the morning the Moon gives เท
- วีฤกษ์ (the goddess's star: charm\, beauty\, arts and the favo
- ur of women)\, which suits this purpose. Watch: Unlucky lunar-day names: 
- วินาศ.\nWestern: Good. Best time 12:12–13:09 (hour of Jupiter)
-  The Moon is waxing (37% of the way to full): good for things that should 
- grow. Transiting Moon sextile your natal Moon: a helpful link to you. Tran
- siting Venus trine your natal Sun: a helpful link to you. Watch: The Moon 
- is void of course 05:39–11:36: do not start then.\nJapanese: Good. Best 
- time any time of day (大安 is good all day) 大安 Great peace: the best
-  of the six days\, good for everything. 一粒万倍日 One grain\, ten-th
- ousandfold: what starts today multiplies (also true of debts\, so do not b
- orrow). Watch: The day star 一白水星 controls your main star 九紫火
- 星: a day of pressure for you.\nKorean: Avoid. Watch: 12직 폐 閉 (Clos
- e) is a closing officer (avoid openings\, travel and starting treatment).\
- nNumerology: Fair. Your Personal Month 8 also suits this. Universal Day 1:
-  starting things\, applying\, launching\, taking the lead\, working alone.
-  The best number for this.\nFeng shui: Fair. Day star 一白 One White: on
- e of the three white stars\, auspicious for most matters. Watch: 闭 Close
-  day: poor for new starts.\nHindu: Fair. Best time 19:27–21:00\, clear o
- f Rahu Kalam 15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\,
-  Dhanishtha\, Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, 
- a movable (Chara) nakshatra\, classically suited to this. It moves into Sh
- atabhisha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious 
- starts.\n\nA tradition to reflect on\, not a promise of how things will go
- .
+ t matter.\n3 to 6 of 7 arts say good\, 1 to 3 say it needs care. Times are
+  for Bangkok.\n\nChinese: Needs care. Best time 13:00–15:00 (己未 hour
+ : Yellow Path hour (明堂)\, Earth hour helps you)\; 19:00–21:00 (壬
+ 戌 hour: Yellow Path hour (金匮)\, Earth hour helps you)\; 07:00–09:0
+ 0 (丙辰 hour: Yellow Path hour (司命)\, Earth hour helps you) Day pill
+ ar 癸亥. Lucky mansion 尾. Watch: Black Path day (朱雀).\nThai: Mixed
+ . Best time 07:30–09:00 (day watch 2\, ruled by อาทิตย์ Su
+ n: your มนตรี planet\, เทวีฤกษ์) In the morning 
+ the Moon gives เทวีฤกษ์ (the goddess's star: charm\, beaut
+ y\, arts and the favour of women)\, which suits this purpose. Watch: Unluc
+ ky lunar-day names: วินาศ.\nWestern: Good. Best time 12:12–13:
+ 09 (hour of Jupiter) The Moon is waxing (37% of the way to full): good for
+  things that should grow. Transiting Moon sextile your natal Moon: a helpf
+ ul link to you. Transiting Venus trine your natal Sun: a helpful link to y
+ ou. Watch: The Moon is void of course 05:39–11:36: do not start then.\nJ
+ apanese: Good. Best time any time of day (大安 is good all day) 大安 G
+ reat peace: the best of the six days\, good for everything. 一粒万倍
+ 日 One grain\, ten-thousandfold: what starts today multiplies (also true 
+ of debts\, so do not borrow). Watch: The day star 一白水星 controls yo
+ ur main star 九紫火星: a day of pressure for you.\nKorean: Needs care.
+  Watch: 12직 폐 閉 (Close) is a closing officer (avoid openings\, trave
+ l and starting treatment).\nNumerology: Mixed. Your Personal Month 8 also 
+ suits this. Universal Day 1: starting things\, applying\, launching\, taki
+ ng the lead\, working alone. The best number for this.\nFeng shui: Mixed. 
+ Day star 一白 One White: one of the three white stars\, auspicious for m
+ ost matters. Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Be
+ st time 19:27–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sun
+ rise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karan
+ a. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\, classically s
+ uited to this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): 
+ a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not 
+ a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -16572,26 +16573,26 @@ verdict: {
   "score": 9.7
 }
 combined slots:
-  00:00-00:12 fair 2 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 2-2 poor 2-2
-  00:12-04:26 good 2 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าไม่ดี good 2-6 poor 0-2
-  04:26-04:30 fair 4 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 4-4 poor 3-3
-  04:30-05:20 poor 2 ถึง 3 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 2-3 poor 4-4
-  05:20-05:29 fair 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  05:29-05:39 good 3 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 3-3 poor 2-2
-  05:39-06:00 fair 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  06:00-06:33 good 3 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 3-3 poor 2-2
-  06:33-07:00 fair 3 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 3-3 poor 3-3
-  07:00-09:00 good 4 ถึง 5 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 4-5 poor 2-2
-  09:00-09:20 fair 3 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 3-3 poor 4-4
-  09:20-11:00 poor 2 ถึง 3 จาก 7 ศาสตร์ว่าดี อีก 4 ถึง 5 ศาสตร์ว่าไม่ดี good 2-3 poor 4-5
-  11:00-13:09 good 4 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี good 4-6 poor 1-3
-  13:09-13:30 fair 3 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 3-3 poor 4-4
-  13:30-15:59 good 3 ถึง 5 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี good 3-5 poor 1-3
-  15:59-17:52 fair 2 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 2-2 poor 2-2
-  17:52-18:56 poor 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  18:56-00:00 good 3 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี good 3-6 poor 1-3
+  00:00-00:12 fair 2 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  00:12-04:26 good 2 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าต้องระวัง good 2-6 poor 0-2
+  04:26-04:30 fair 4 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 4-4 poor 3-3
+  04:30-05:20 poor 2 ถึง 3 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-3 poor 4-4
+  05:20-05:29 fair 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  05:29-05:39 good 3 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 3-3 poor 2-2
+  05:39-06:00 fair 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  06:00-06:33 good 3 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 3-3 poor 2-2
+  06:33-07:00 fair 3 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 3-3 poor 3-3
+  07:00-09:00 good 4 ถึง 5 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 4-5 poor 2-2
+  09:00-09:20 fair 3 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 3-3 poor 4-4
+  09:20-11:00 poor 2 ถึง 3 จาก 7 ศาสตร์ว่าดี อีก 4 ถึง 5 ศาสตร์ว่าต้องระวัง good 2-3 poor 4-5
+  11:00-13:09 good 4 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 4-6 poor 1-3
+  13:09-13:30 fair 3 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 3-3 poor 4-4
+  13:30-15:59 good 3 ถึง 5 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-5 poor 1-3
+  15:59-17:52 fair 2 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  17:52-18:56 poor 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  18:56-00:00 good 3 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-6 poor 1-3
 here: 11:00-13:09 good
-next good: 11:00-13:09 4 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี
+next good: 11:00-13:09 4 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง
 arts:
 [
   {
@@ -17911,8 +17912,8 @@ arts:
         "rating": "fair",
         "to": 1280,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -18080,8 +18081,8 @@ arts:
         "rating": "poor",
         "to": 1260,
         "use": {
-          "en": "Star 2, the sickness star: avoid medical matters and new starts.",
-          "th": "ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่"
+          "en": "This hour clashes with your birth year, so put off anything important of your own.",
+          "th": "ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน"
         }
       },
       {
@@ -18208,7 +18209,7 @@ arts:
         "rating": "poor",
         "to": 648,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -18241,7 +18242,7 @@ arts:
         "rating": "poor",
         "to": 817,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -18263,7 +18264,7 @@ arts:
         "rating": "poor",
         "to": 987,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -18594,7 +18595,7 @@ colours:
   {
     "art": "vedic",
     "basis": {
-      "en": "Today is the day of Mars (Mangala). In your Hindu chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side. Your birth time isn’t known, so this is worked out from your Moon sign.",
+      "en": "Today is the day of Mars (Mangala). In your Indian chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side. Your birth time isn’t known, so this is worked out from your Moon sign.",
       "th": "วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้เป็นดาวดีของคุณ คุมเรื่องลูกและการเรียน (ภพที่ 5 ของคุณ) วันนี้ดาวจึงช่วยคุณ (ไม่รู้เวลาเกิด จึงคิดจากราศีจันทร์ของคุณ)"
     },
     "lead": {
@@ -18627,7 +18628,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour for you today",
+      "en": "Indian colour for you today",
       "th": "สีตามดาวแบบอินเดียของคุณวันนี้"
     }
   },
@@ -18705,25 +18706,25 @@ verdict: {
   "score": 40.7
 }
 combined slots:
-  00:00-00:12 poor 2 of 7 arts good, 3 poor good 2-2 poor 3-3
-  00:12-01:00 fair 2 of 7 arts good, 3 poor good 2-2 poor 3-3
-  01:00-04:26 good 3 to 5 of 7 arts good, 0 to 2 poor good 3-5 poor 0-2
-  04:26-04:58 fair 3 of 7 arts good, 3 poor good 3-3 poor 3-3
-  04:58-05:20 poor 2 of 7 arts good, 3 poor good 2-2 poor 3-3
-  05:20-05:29 fair 2 of 7 arts good, 2 poor good 2-2 poor 2-2
-  05:29-05:39 good 3 of 7 arts good, 1 poor good 3-3 poor 1-1
-  05:39-06:00 fair 2 of 7 arts good, 2 poor good 2-2 poor 2-2
-  06:00-06:33 good 3 of 7 arts good, 2 poor good 3-3 poor 2-2
-  06:33-07:00 fair 3 of 7 arts good, 3 poor good 3-3 poor 3-3
-  07:00-09:00 good 4 to 5 of 7 arts good, 2 poor good 4-5 poor 2-2
-  09:00-09:20 fair 3 of 7 arts good, 4 poor good 3-3 poor 4-4
-  09:20-11:00 poor 2 to 3 of 7 arts good, 4 to 5 poor good 2-3 poor 4-5
-  11:00-15:59 good 3 to 6 of 7 arts good, 1 to 3 poor good 3-6 poor 1-3
-  15:59-17:52 fair 2 of 7 arts good, 3 poor good 2-2 poor 3-3
-  17:52-18:56 poor 2 of 7 arts good, 4 poor good 2-2 poor 4-4
-  18:56-00:00 good 3 to 7 of 7 arts good, 0 to 3 poor good 3-7 poor 0-3
+  00:00-00:12 poor 2 of 7 arts say good, 3 say it needs care good 2-2 poor 3-3
+  00:12-01:00 fair 2 of 7 arts say good, 3 say it needs care good 2-2 poor 3-3
+  01:00-04:26 good 3 to 5 of 7 arts say good, 0 to 2 say it needs care good 3-5 poor 0-2
+  04:26-04:58 fair 3 of 7 arts say good, 3 say it needs care good 3-3 poor 3-3
+  04:58-05:20 poor 2 of 7 arts say good, 3 say it needs care good 2-2 poor 3-3
+  05:20-05:29 fair 2 of 7 arts say good, 2 say it needs care good 2-2 poor 2-2
+  05:29-05:39 good 3 of 7 arts say good, 1 say it needs care good 3-3 poor 1-1
+  05:39-06:00 fair 2 of 7 arts say good, 2 say it needs care good 2-2 poor 2-2
+  06:00-06:33 good 3 of 7 arts say good, 2 say it needs care good 3-3 poor 2-2
+  06:33-07:00 fair 3 of 7 arts say good, 3 say it needs care good 3-3 poor 3-3
+  07:00-09:00 good 4 to 5 of 7 arts say good, 2 say it needs care good 4-5 poor 2-2
+  09:00-09:20 fair 3 of 7 arts say good, 4 say it needs care good 3-3 poor 4-4
+  09:20-11:00 poor 2 to 3 of 7 arts say good, 4 to 5 say it needs care good 2-3 poor 4-5
+  11:00-15:59 good 3 to 6 of 7 arts say good, 1 to 3 say it needs care good 3-6 poor 1-3
+  15:59-17:52 fair 2 of 7 arts say good, 3 say it needs care good 2-2 poor 3-3
+  17:52-18:56 poor 2 of 7 arts say good, 4 say it needs care good 2-2 poor 4-4
+  18:56-00:00 good 3 to 7 of 7 arts say good, 0 to 3 say it needs care good 3-7 poor 0-3
 here: 11:00-15:59 good
-next good: 11:00-15:59 3 to 6 of 7 arts good, 1 to 3 poor
+next good: 11:00-15:59 3 to 6 of 7 arts say good, 1 to 3 say it needs care
 arts:
 [
   {
@@ -20325,7 +20326,7 @@ arts:
         "rating": "poor",
         "to": 648,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -20358,7 +20359,7 @@ arts:
         "rating": "poor",
         "to": 817,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -20380,7 +20381,7 @@ arts:
         "rating": "poor",
         "to": 987,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -20690,7 +20691,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour of the day",
+      "en": "Indian colour of the day",
       "th": "สีประจำวันแบบอินเดีย"
     }
   }
@@ -20709,32 +20710,33 @@ DTSTART:20261215T040000Z
 DTEND:20261215T085900Z
 SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo\, for: Any important matter.\n3 to 6 of 7 ar
- ts good\, 1 to 3 poor. Times are for Bangkok.\n\nChinese: Avoid. Best time
-  07:00–09:00 (丙辰 hour: Yellow Path hour (司命))\; 11:00–13:00 (
- 戊午 hour: Yellow Path hour (青龙))\; 13:00–15:00 (己未 hour: Yell
- ow Path hour (明堂)) Day pillar 癸亥. Lucky mansion 尾. Watch: Black 
- Path day (朱雀).\nThai: Fair. Best time 07:30–09:00 (day watch 2\, rul
- ed by อาทิตย์ Sun: เทวีฤกษ์) In the morning 
- the Moon gives เทวีฤกษ์ (the goddess's star: charm\, beaut
- y\, arts and the favour of women)\, which suits this purpose. Watch: Unluc
- ky lunar-day names: วินาศ.\nWestern: Fair. Best time 12:12–13:
- 09 (hour of Jupiter) The Moon is waxing (37% of the way to full): good for
-  things that should grow. Watch: The Moon is void of course 05:39–11:36:
-  do not start then.\nJapanese: Excellent. Best time any time of day (大
- 安 is good all day) 大安 Great peace: the best of the six days\, good f
- or everything. 一粒万倍日 One grain\, ten-thousandfold: what starts t
- oday multiplies (also true of debts\, so do not borrow).\nKorean: Fair. Wa
- tch: 12직 폐 閉 (Close) is a closing officer (avoid openings\, travel a
- nd starting treatment).\nNumerology: Excellent. Universal Day 1: starting 
- things\, applying\, launching\, taking the lead\, working alone. The best 
- number for this.\nFeng shui: Fair. Day star 一白 One White: one of the t
- hree white stars\, auspicious for most matters. Watch: 闭 Close day: poor
-  for new starts.\nHindu: Fair. Best time 19:27–21:00\, clear of Rahu Kal
- am 15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishth
- a\, Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a movable 
- (Chara) nakshatra\, classically suited to this. It moves into Shatabhisha 
- at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious starts.\n\
- nA tradition to reflect on\, not a promise of how things will go.
+ ts say good\, 1 to 3 say it needs care. Times are for Bangkok.\n\nChinese:
+  Needs care. Best time 07:00–09:00 (丙辰 hour: Yellow Path hour (司
+ 命))\; 11:00–13:00 (戊午 hour: Yellow Path hour (青龙))\; 13:00–1
+ 5:00 (己未 hour: Yellow Path hour (明堂)) Day pillar 癸亥. Lucky man
+ sion 尾. Watch: Black Path day (朱雀).\nThai: Mixed. Best time 07:30–
+ 09:00 (day watch 2\, ruled by อาทิตย์ Sun: เทวีฤ
+ กษ์) In the morning the Moon gives เทวีฤกษ์ (the god
+ dess's star: charm\, beauty\, arts and the favour of women)\, which suits 
+ this purpose. Watch: Unlucky lunar-day names: วินาศ.\nWestern: M
+ ixed. Best time 12:12–13:09 (hour of Jupiter) The Moon is waxing (37% of
+  the way to full): good for things that should grow. Watch: The Moon is vo
+ id of course 05:39–11:36: do not start then.\nJapanese: Very good. Best 
+ time any time of day (大安 is good all day) 大安 Great peace: the best
+  of the six days\, good for everything. 一粒万倍日 One grain\, ten-th
+ ousandfold: what starts today multiplies (also true of debts\, so do not b
+ orrow).\nKorean: Mixed. Watch: 12직 폐 閉 (Close) is a closing officer 
+ (avoid openings\, travel and starting treatment).\nNumerology: Very good. 
+ Universal Day 1: starting things\, applying\, launching\, taking the lead\
+ , working alone. The best number for this.\nFeng shui: Mixed. Day star 一
+ 白 One White: one of the three white stars\, auspicious for most matters.
+  Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Best time 19:2
+ 7–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:33)
+ : Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moon 
+ is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to thi
+ s. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh week
+ day for auspicious starts.\n\nA tradition to reflect on\, not a promise of
+  how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-1136@destiny-atlas
@@ -20743,32 +20745,33 @@ DTSTART:20261215T115600Z
 DTEND:20261215T140000Z
 SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo\, for: Any important matter.\n3 to 7 of 7 ar
- ts good\, 0 to 3 poor. Times are for Bangkok.\n\nChinese: Avoid. Best time
-  07:00–09:00 (丙辰 hour: Yellow Path hour (司命))\; 11:00–13:00 (
- 戊午 hour: Yellow Path hour (青龙))\; 13:00–15:00 (己未 hour: Yell
- ow Path hour (明堂)) Day pillar 癸亥. Lucky mansion 尾. Watch: Black 
- Path day (朱雀).\nThai: Fair. Best time 07:30–09:00 (day watch 2\, rul
- ed by อาทิตย์ Sun: เทวีฤกษ์) In the morning 
- the Moon gives เทวีฤกษ์ (the goddess's star: charm\, beaut
- y\, arts and the favour of women)\, which suits this purpose. Watch: Unluc
- ky lunar-day names: วินาศ.\nWestern: Fair. Best time 12:12–13:
- 09 (hour of Jupiter) The Moon is waxing (37% of the way to full): good for
-  things that should grow. Watch: The Moon is void of course 05:39–11:36:
-  do not start then.\nJapanese: Excellent. Best time any time of day (大
- 安 is good all day) 大安 Great peace: the best of the six days\, good f
- or everything. 一粒万倍日 One grain\, ten-thousandfold: what starts t
- oday multiplies (also true of debts\, so do not borrow).\nKorean: Fair. Wa
- tch: 12직 폐 閉 (Close) is a closing officer (avoid openings\, travel a
- nd starting treatment).\nNumerology: Excellent. Universal Day 1: starting 
- things\, applying\, launching\, taking the lead\, working alone. The best 
- number for this.\nFeng shui: Fair. Day star 一白 One White: one of the t
- hree white stars\, auspicious for most matters. Watch: 闭 Close day: poor
-  for new starts.\nHindu: Fair. Best time 19:27–21:00\, clear of Rahu Kal
- am 15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishth
- a\, Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a movable 
- (Chara) nakshatra\, classically suited to this. It moves into Shatabhisha 
- at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious starts.\n\
- nA tradition to reflect on\, not a promise of how things will go.
+ ts say good\, 0 to 3 say it needs care. Times are for Bangkok.\n\nChinese:
+  Needs care. Best time 07:00–09:00 (丙辰 hour: Yellow Path hour (司
+ 命))\; 11:00–13:00 (戊午 hour: Yellow Path hour (青龙))\; 13:00–1
+ 5:00 (己未 hour: Yellow Path hour (明堂)) Day pillar 癸亥. Lucky man
+ sion 尾. Watch: Black Path day (朱雀).\nThai: Mixed. Best time 07:30–
+ 09:00 (day watch 2\, ruled by อาทิตย์ Sun: เทวีฤ
+ กษ์) In the morning the Moon gives เทวีฤกษ์ (the god
+ dess's star: charm\, beauty\, arts and the favour of women)\, which suits 
+ this purpose. Watch: Unlucky lunar-day names: วินาศ.\nWestern: M
+ ixed. Best time 12:12–13:09 (hour of Jupiter) The Moon is waxing (37% of
+  the way to full): good for things that should grow. Watch: The Moon is vo
+ id of course 05:39–11:36: do not start then.\nJapanese: Very good. Best 
+ time any time of day (大安 is good all day) 大安 Great peace: the best
+  of the six days\, good for everything. 一粒万倍日 One grain\, ten-th
+ ousandfold: what starts today multiplies (also true of debts\, so do not b
+ orrow).\nKorean: Mixed. Watch: 12직 폐 閉 (Close) is a closing officer 
+ (avoid openings\, travel and starting treatment).\nNumerology: Very good. 
+ Universal Day 1: starting things\, applying\, launching\, taking the lead\
+ , working alone. The best number for this.\nFeng shui: Mixed. Day star 一
+ 白 One White: one of the three white stars\, auspicious for most matters.
+  Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Best time 19:2
+ 7–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:33)
+ : Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moon 
+ is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to thi
+ s. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh week
+ day for auspicious starts.\n\nA tradition to reflect on\, not a promise of
+  how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -20792,25 +20795,25 @@ verdict: {
   "score": 40.7
 }
 combined slots:
-  00:00-00:12 poor 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  00:12-01:00 fair 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  01:00-04:26 good 3 ถึง 5 จาก 7 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าไม่ดี good 3-5 poor 0-2
-  04:26-04:58 fair 3 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 3-3 poor 3-3
-  04:58-05:20 poor 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  05:20-05:29 fair 2 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 2-2 poor 2-2
-  05:29-05:39 good 3 จาก 7 ศาสตร์ว่าดี อีก 1 ศาสตร์ว่าไม่ดี good 3-3 poor 1-1
-  05:39-06:00 fair 2 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 2-2 poor 2-2
-  06:00-06:33 good 3 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 3-3 poor 2-2
-  06:33-07:00 fair 3 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 3-3 poor 3-3
-  07:00-09:00 good 4 ถึง 5 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าไม่ดี good 4-5 poor 2-2
-  09:00-09:20 fair 3 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 3-3 poor 4-4
-  09:20-11:00 poor 2 ถึง 3 จาก 7 ศาสตร์ว่าดี อีก 4 ถึง 5 ศาสตร์ว่าไม่ดี good 2-3 poor 4-5
-  11:00-15:59 good 3 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี good 3-6 poor 1-3
-  15:59-17:52 fair 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี good 2-2 poor 3-3
-  17:52-18:56 poor 2 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าไม่ดี good 2-2 poor 4-4
-  18:56-00:00 good 3 ถึง 7 จาก 7 ศาสตร์ว่าดี อีก 0 ถึง 3 ศาสตร์ว่าไม่ดี good 3-7 poor 0-3
+  00:00-00:12 poor 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  00:12-01:00 fair 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  01:00-04:26 good 3 ถึง 5 จาก 7 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าต้องระวัง good 3-5 poor 0-2
+  04:26-04:58 fair 3 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 3-3 poor 3-3
+  04:58-05:20 poor 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  05:20-05:29 fair 2 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  05:29-05:39 good 3 จาก 7 ศาสตร์ว่าดี อีก 1 ศาสตร์ว่าต้องระวัง good 3-3 poor 1-1
+  05:39-06:00 fair 2 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  06:00-06:33 good 3 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 3-3 poor 2-2
+  06:33-07:00 fair 3 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 3-3 poor 3-3
+  07:00-09:00 good 4 ถึง 5 จาก 7 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 4-5 poor 2-2
+  09:00-09:20 fair 3 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 3-3 poor 4-4
+  09:20-11:00 poor 2 ถึง 3 จาก 7 ศาสตร์ว่าดี อีก 4 ถึง 5 ศาสตร์ว่าต้องระวัง good 2-3 poor 4-5
+  11:00-15:59 good 3 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-6 poor 1-3
+  15:59-17:52 fair 2 จาก 7 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
+  17:52-18:56 poor 2 จาก 7 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
+  18:56-00:00 good 3 ถึง 7 จาก 7 ศาสตร์ว่าดี อีก 0 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-7 poor 0-3
 here: 11:00-15:59 good
-next good: 11:00-15:59 3 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าไม่ดี
+next good: 11:00-15:59 3 ถึง 6 จาก 7 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง
 arts:
 [
   {
@@ -22412,7 +22415,7 @@ arts:
         "rating": "poor",
         "to": 648,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -22445,7 +22448,7 @@ arts:
         "rating": "poor",
         "to": 817,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -22467,7 +22470,7 @@ arts:
         "rating": "poor",
         "to": 987,
         "use": {
-          "en": "A bad period every Hindu almanac marks: don’t start anything important now.",
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
           "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
@@ -22777,7 +22780,7 @@ colours:
       }
     ],
     "title": {
-      "en": "Hindu colour of the day",
+      "en": "Indian colour of the day",
       "th": "สีประจำวันแบบอินเดีย"
     }
   }

@@ -1,6 +1,7 @@
 import { yearIn } from '../../i18n/dates.ts'
 import { useMemo, useState, type ReactNode } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
+import ChartHead from '../../reading/ChartHead.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import Board from './Board.tsx'
@@ -26,6 +27,8 @@ export default function NineStarView({ chart: base, name }: { chart: ChartResult
   const h = STARS[chart.honmei]
   return (
     <>
+      <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <ChartHead system="ninestar" />
       <section className="card ns-chart">
         <h2>
           {pick(W).nineStarKi} <span className="cn small muted">九星気学</span>
@@ -68,7 +71,6 @@ export default function NineStarView({ chart: base, name }: { chart: ChartResult
         </div>
         <NineYearStrip chart={chart} solarYear={yp.solarYear} />
       </section>
-      <ReadingView reading={reading} title={pick(W).profileReading} />
       <CopyText text={nineStarText(chart, name)} />
     </>
   )

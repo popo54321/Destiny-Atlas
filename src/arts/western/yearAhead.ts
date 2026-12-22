@@ -44,6 +44,8 @@ export function yearMonth(p: GdPerson, { year, month, mid: t }: { year: number; 
   const tone: Tone = !hits.length ? 'neutral' : good > hard ? 'good' : hard > good ? 'hard' : 'mixed'
   const top = hits.slice(0, 3)
   const more = hits.length - top.length
+  // What to do follows the closest contact that agrees with the month's tone, so the two never clash.
+  const lead = top.find((a) => aspectTone(a) === tone) ?? hits.find((a) => aspectTone(a) === tone) ?? top[0]
   // The days in this month when a named contact is exact, so the reader has a date and not only a month.
   const from = msOf({ year, month, day: 1 }, 0)
   const to = msOf(month === 12 ? { year: year + 1, month: 1, day: 1 } : { year, month: month + 1, day: 1 }, 0)
@@ -52,7 +54,7 @@ export function yearMonth(p: GdPerson, { year, month, mid: t }: { year: number; 
     art: 'western',
     tone,
     title: hits.length ? w.western.title(top) : w.western.noneTitle,
-    text: hits.length ? w.western.text(top, more, exact) : w.western.noneText,
+    text: hits.length ? `${w.western.text(top, more, exact)} ${w.western.advice(lead.a, aspectTone(lead) === 'good')}` : w.western.noneText,
     term: hits.length ? w.western.term(top, more) : w.western.noneTerm,
     topics: westernMonthTopics(hits.map((h) => ({ b: h.b, tone: aspectTone(h) }))),
   }

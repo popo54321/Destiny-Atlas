@@ -63,6 +63,10 @@ describe('mole data', () => {
 })
 
 describe('the Moles shelf', () => {
+  it('opens from the list of signs', () => {
+    tap('Do you have a mole?Show where it is on a drawing, and see what Thai and Chinese belief say about it.')
+    expect(box.textContent).toContain('Tap the spot nearest your mole')
+  })
   it('answers from a button, Thai and Chinese apart, with the doctor line', () => {
     tap('Moles')
     expect(box.textContent).toContain('have a skin doctor look at it')

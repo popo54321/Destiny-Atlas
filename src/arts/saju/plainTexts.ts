@@ -162,7 +162,11 @@ export const TENSION_PLAIN: Record<string, string> = {
   원진: 'love-hate moments that need patience',
 }
 
-export const VERDICT_PLAIN: Record<Verdict, string> = { favourable: 'helpful', mixed: 'mixed', challenging: 'demanding' }
+export const VERDICT_PLAIN: Record<Verdict, string> = { favourable: 'good', mixed: 'mixed', challenging: 'needs care' }
+/** The same mark after "this stretch …". */
+export const VERDICT_LOOKS: Record<Verdict, string> = { favourable: 'looks good', mixed: 'looks mixed', challenging: 'needs care' }
+/** The same mark as a chapter of life. */
+export const VERDICT_CHAPTER: Record<Verdict, string> = { favourable: 'a good chapter', mixed: 'a mixed chapter', challenging: 'a chapter that needs care' }
 
 export const YEAR_TIP: Record<Verdict, string> = {
   favourable: 'so plan big pushes and new starts for this time.',

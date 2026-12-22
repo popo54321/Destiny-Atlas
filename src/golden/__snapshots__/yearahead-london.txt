@@ -8,7 +8,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: big tests and chances to take charge, and it takes extra effort. Later: study, research and quiet time alone, and it goes your way. Help comes through family. Expect some friction and some help with home life and future plans.",
+          "text": "Early in the month: big tests and chances to take charge, and it needs care. Later: study, research and quiet time alone, and it goes your way. Help comes through family. Expect some friction and some help with home life and future plans.",
           "title": "Pressure first, then special skills",
           "tone": "mixed",
           "topics": {
@@ -38,7 +38,7 @@
         {
           "art": "western",
           "term": "Pluto opposition your rising sign and Uranus opposition your Venus (transits)",
-          "text": "A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A wave of sudden change is testing, often through other people, your love life, but it is already easing off.",
+          "text": "A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A wave of sudden change is testing, often through other people, your love life, but it is already easing off. What to do: take a big change one step at a time.",
           "title": "Mostly about your first impression and love life",
           "tone": "hard",
           "topics": {
@@ -86,7 +86,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 壬寅, from about 4 Feb",
-          "text": "It also brings unusual knowledge, intuition and specialist skills. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).",
+          "text": "It also brings unusual knowledge, intuition and specialist skills. It is a good month for you, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).",
           "title": "Pressure, challenge and tests of nerve",
           "tone": "good",
           "topics": {
@@ -189,7 +189,7 @@
         {
           "art": "western",
           "term": "Jupiter trine your Moon, Pluto opposition your rising sign and Neptune trine your rising sign (transits)",
-          "text": "A time of growth and luck is easing and supporting your feelings, and you may notice it more as the weeks go by. A time of deep change is testing, often through other people, your first impression, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, and you may notice it more as the weeks go by. You may feel it most around 17 May.",
+          "text": "A time of growth and luck is easing and supporting your feelings, and you may notice it more as the weeks go by. A time of deep change is testing, often through other people, your first impression, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, and you may notice it more as the weeks go by. You may feel it most around 17 May. What to do: say yes to a chance to learn or grow.",
           "title": "Mostly about your feelings and first impression",
           "tone": "good",
           "topics": {
@@ -234,7 +234,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 乙巳, from about 6 May",
-          "text": "It also brings independence and standing on your own feet. It is an even month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your plans for later life, where friction comes easily.",
+          "text": "It also brings independence and standing on your own feet. It is a mixed month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your plans for later life, where friction comes easily.",
           "title": "Study, paperwork, qualifications and support from others",
           "tone": "mixed",
           "topics": {
@@ -312,7 +312,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both take extra effort. Help comes through family.",
+          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both need care. Help comes through family.",
           "title": "Steady money first, then pressure",
           "tone": "hard",
           "topics": {
@@ -339,7 +339,7 @@
         {
           "art": "western",
           "term": "Uranus sextile your rising sign (transits)",
-          "text": "A wave of sudden change is gently helping your first impression, and you may notice it more as the weeks go by.",
+          "text": "A wave of sudden change is gently helping your first impression, and you may notice it more as the weeks go by. What to do: try a new way of doing things.",
           "title": "Mostly about your first impression",
           "tone": "good",
           "topics": {
@@ -385,7 +385,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 辛亥, from about 7 Nov",
-          "text": "It also brings pressure, challenge and tests of nerve. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).",
+          "text": "It also brings pressure, challenge and tests of nerve. It is a mixed month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).",
           "title": "Steady pay, saving and careful planning",
           "tone": "mixed",
           "topics": {
@@ -492,8 +492,8 @@
         "year": 2027
       },
       "term": "丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar",
-      "text": "First half: bold moves and rivalry, and it goes your way. Second half: fresh ideas and breaking out of old routines, and it takes extra effort. Take care with work (arguments or red tape, setbacks). Help comes through family and future plans.",
-      "title": "A new Bazi year begins: on the whole, a mixed year for you",
+      "text": "First half: bold moves and rivalry, and it goes your way. Second half: fresh ideas and breaking out of old routines, and it needs care. Take care with work (arguments or red tape, setbacks). Help comes through family and future plans.",
+      "title": "A new Bazi year begins: on the whole, a mixed year",
       "tone": "mixed"
     },
     {
@@ -516,8 +516,8 @@
         "year": 2027
       },
       "term": "세운 (歲運) 丁未, from 입춘",
-      "text": "This year is about competition, bold moves and money that comes and goes. It also brings speaking out, new ideas and breaking old habits. It is an even year, so pick one or two priorities and pace yourself.",
-      "title": "A new Korean year begins: an even year for you",
+      "text": "This year is about competition, bold moves and money that comes and goes. It also brings speaking out, new ideas and breaking old habits. It is a mixed year, so pick one or two priorities and pace yourself.",
+      "title": "A new Korean year begins: a mixed year for you",
       "tone": "mixed"
     },
     {
@@ -671,7 +671,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 戊申 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: creativity, enjoyment and better health. Later: opportunities, side income and a busy social life. Both take extra effort. Take care with future plans.",
+          "text": "Early in the month: creativity, enjoyment and better health. Later: opportunities, side income and a busy social life. Both need care. Take care with future plans.",
           "title": "Talent first, then opportunity",
           "tone": "hard",
           "topics": {
@@ -698,7 +698,7 @@
         {
           "art": "western",
           "term": "Saturn opposition your Mercury, Neptune trine your rising sign and Pluto opposition your rising sign (transits)",
-          "text": "A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, but it is already easing off. A time of deep change is testing, often through other people, your first impression, but it is already easing off.",
+          "text": "A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, but it is already easing off. A time of deep change is testing, often through other people, your first impression, but it is already easing off. What to do: finish what you have promised before you take on more.",
           "title": "Mostly about your thinking and first impression",
           "tone": "hard",
           "topics": {
@@ -747,7 +747,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 戊申, from about 8 Aug",
-          "text": "It also brings business chances, deals and travel. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
+          "text": "It also brings business chances, deals and travel. This month needs care, so keep plans simple, rest more and check details before you commit.",
           "title": "Talent, enjoyment and steady creative work",
           "tone": "hard",
           "topics": {
@@ -825,7 +825,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 己酉 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both take extra effort. Take care with work and family. Help comes through home life.",
+          "text": "Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both need care. Take care with work and family. Help comes through home life.",
           "title": "New ideas first, then steady money",
           "tone": "hard",
           "topics": {
@@ -852,7 +852,7 @@
         {
           "art": "western",
           "term": "Jupiter sextile your Sun and Saturn opposition your Mercury (transits)",
-          "text": "A time of growth and luck is gently helping your core self, and you may notice it more as the weeks go by. A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. You may feel it most around 15 Sep.",
+          "text": "A time of growth and luck is gently helping your core self, and you may notice it more as the weeks go by. A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. You may feel it most around 15 Sep. What to do: say yes to a chance to learn or grow.",
           "title": "Mostly about your core self and thinking",
           "tone": "mixed",
           "topics": {
@@ -900,7 +900,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 己酉, from about 8 Sep",
-          "text": "It also brings steady pay, saving and careful planning. Expect more effort than usual, so keep plans simple, rest more and check details before you commit. Go gently with your family background, where friction comes easily.",
+          "text": "It also brings steady pay, saving and careful planning. This month needs care, so keep plans simple, rest more and check details before you commit. Go gently with your family background, where friction comes easily.",
           "title": "Speaking out, new ideas and breaking old habits",
           "tone": "hard",
           "topics": {
@@ -979,7 +979,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛丑 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: steady earnings and responsibility. Later: fresh ideas and breaking out of old routines. Both take extra effort. Take care with home life and work.",
+          "text": "Early in the month: steady earnings and responsibility. Later: fresh ideas and breaking out of old routines. Both need care. Take care with home life and work.",
           "title": "Steady money first, then new ideas",
           "tone": "hard",
           "topics": {
@@ -1009,7 +1009,7 @@
         {
           "art": "western",
           "term": "Saturn trine your rising sign and Uranus opposition your Venus (transits)",
-          "text": "A time of hard work and responsibility is easing and supporting your first impression, but it is already easing off. A wave of sudden change is testing, often through other people, your love life, and you may notice it more as the weeks go by.",
+          "text": "A time of hard work and responsibility is easing and supporting your first impression, but it is already easing off. A wave of sudden change is testing, often through other people, your love life, and you may notice it more as the weeks go by. What to do: work steadily on something that takes time.",
           "title": "Mostly about your first impression and love life",
           "tone": "mixed",
           "topics": {
@@ -1056,7 +1056,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 辛丑, from about 5 Jan",
-          "text": "It also brings speaking out, new ideas and breaking old habits. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
+          "text": "It also brings speaking out, new ideas and breaking old habits. This month needs care, so keep plans simple, rest more and check details before you commit.",
           "title": "Steady pay, saving and careful planning",
           "tone": "hard",
           "topics": {
@@ -1133,7 +1133,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: big tests and chances to take charge, and it takes extra effort. Later: study, research and quiet time alone, and it goes your way. Help comes through family. Expect some friction and some help with home life and future plans.",
+          "text": "Early in the month: big tests and chances to take charge, and it needs care. Later: study, research and quiet time alone, and it goes your way. Help comes through family. Expect some friction and some help with home life and future plans.",
           "title": "Pressure first, then special skills",
           "tone": "mixed",
           "topics": {
@@ -1163,7 +1163,7 @@
         {
           "art": "western",
           "term": "Pluto opposition your rising sign and Uranus opposition your Venus (transits)",
-          "text": "A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A wave of sudden change is testing, often through other people, your love life, but it is already easing off.",
+          "text": "A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A wave of sudden change is testing, often through other people, your love life, but it is already easing off. What to do: take a big change one step at a time.",
           "title": "Mostly about your first impression and love life",
           "tone": "hard",
           "topics": {
@@ -1211,7 +1211,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 壬寅, from about 4 Feb",
-          "text": "It also brings unusual knowledge, intuition and specialist skills. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).",
+          "text": "It also brings unusual knowledge, intuition and specialist skills. It is a good month for you, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).",
           "title": "Pressure, challenge and tests of nerve",
           "tone": "good",
           "topics": {
@@ -1287,7 +1287,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 癸卯 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: recognition, promotion and commitments, and it takes extra effort. Later: help from mentors, learning and rest, and it goes your way. Take care with home life and family. Help comes through work and future plans.",
+          "text": "Early in the month: recognition, promotion and commitments, and it needs care. Later: help from mentors, learning and rest, and it goes your way. Take care with home life and family. Help comes through work and future plans.",
           "title": "Position first, then support",
           "tone": "mixed",
           "topics": {
@@ -1314,7 +1314,7 @@
         {
           "art": "western",
           "term": "Jupiter trine your Moon, Pluto opposition your rising sign and Saturn conjunction your Midheaven (career point) (transits)",
-          "text": "A time of growth and luck is easing and supporting your feelings, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your public image, and you may notice it more as the weeks go by. You may feel it most around 10 and 28 Mar.",
+          "text": "A time of growth and luck is easing and supporting your feelings, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your public image, and you may notice it more as the weeks go by. You may feel it most around 10 and 28 Mar. What to do: take a big change one step at a time.",
           "title": "Mostly about your feelings, first impression and public image",
           "tone": "hard",
           "topics": {
@@ -1361,7 +1361,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 癸卯, from about 6 Mar",
-          "text": "It also brings study, paperwork, qualifications and support from others. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).",
+          "text": "It also brings study, paperwork, qualifications and support from others. It is a good month for you, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).",
           "title": "Responsibility, titles, rules and reputation",
           "tone": "good",
           "topics": {
@@ -1437,7 +1437,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: study, research and quiet time alone, and it goes your way. Later: creativity, enjoyment and better health, and it takes extra effort. Take care with work and family.",
+          "text": "Early in the month: study, research and quiet time alone, and it goes your way. Later: creativity, enjoyment and better health, and it needs care. Take care with work and family.",
           "title": "Special skills first, then talent",
           "tone": "hard",
           "topics": {
@@ -1464,7 +1464,7 @@
         {
           "art": "western",
           "term": "Saturn conjunction your Moon, Jupiter sextile your Mars and Pluto opposition your rising sign, plus 3 lighter contacts (transits)",
-          "text": "A time of hard work and responsibility is touching your feelings, and you may notice it more as the weeks go by. A time of growth and luck is gently helping your drive, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. Plus 3 smaller influences. You may feel it most around 16 Apr.",
+          "text": "A time of hard work and responsibility is touching your feelings, and you may notice it more as the weeks go by. A time of growth and luck is gently helping your drive, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. Plus 3 smaller influences. You may feel it most around 16 Apr. What to do: finish what you have promised before you take on more.",
           "title": "Mostly about your feelings, drive and first impression",
           "tone": "mixed",
           "topics": {
@@ -1510,7 +1510,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 甲辰, from about 5 Apr",
-          "text": "It also brings talent, enjoyment and steady creative work. It is an even month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your working life, where friction comes easily.",
+          "text": "It also brings talent, enjoyment and steady creative work. It is a mixed month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your working life, where friction comes easily.",
           "title": "Unusual knowledge, intuition and specialist skills",
           "tone": "mixed",
           "topics": {
@@ -1615,7 +1615,7 @@
         {
           "art": "western",
           "term": "Jupiter trine your Moon, Pluto opposition your rising sign and Neptune trine your rising sign (transits)",
-          "text": "A time of growth and luck is easing and supporting your feelings, and you may notice it more as the weeks go by. A time of deep change is testing, often through other people, your first impression, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, and you may notice it more as the weeks go by. You may feel it most around 17 May.",
+          "text": "A time of growth and luck is easing and supporting your feelings, and you may notice it more as the weeks go by. A time of deep change is testing, often through other people, your first impression, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, and you may notice it more as the weeks go by. You may feel it most around 17 May. What to do: say yes to a chance to learn or grow.",
           "title": "Mostly about your feelings and first impression",
           "tone": "good",
           "topics": {
@@ -1660,7 +1660,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 乙巳, from about 6 May",
-          "text": "It also brings independence and standing on your own feet. It is an even month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your plans for later life, where friction comes easily.",
+          "text": "It also brings independence and standing on your own feet. It is a mixed month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your plans for later life, where friction comes easily.",
           "title": "Study, paperwork, qualifications and support from others",
           "tone": "mixed",
           "topics": {
@@ -1765,7 +1765,7 @@
         {
           "art": "western",
           "term": "Pluto opposition your rising sign, Uranus sextile your rising sign and Neptune trine your rising sign (transits)",
-          "text": "A time of deep change is testing, often through other people, your first impression, but it is already easing off. A wave of sudden change is gently helping your first impression, and you may notice it more as the weeks go by. A dreamy, uncertain spell is easing and supporting your first impression, and you may notice it more as the weeks go by. You may feel it most around 24 Jun.",
+          "text": "A time of deep change is testing, often through other people, your first impression, but it is already easing off. A wave of sudden change is gently helping your first impression, and you may notice it more as the weeks go by. A dreamy, uncertain spell is easing and supporting your first impression, and you may notice it more as the weeks go by. You may feel it most around 24 Jun. What to do: try a new way of doing things.",
           "title": "Mostly about your first impression",
           "tone": "good",
           "topics": {
@@ -1809,7 +1809,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 丙午, from about 6 Jun",
-          "text": "It also brings competition, bold moves and money that comes and goes. It is an even month, so pick one or two things and finish them.",
+          "text": "It also brings competition, bold moves and money that comes and goes. It is a mixed month, so pick one or two things and finish them.",
           "title": "Independence and standing on your own feet",
           "tone": "mixed",
           "topics": {
@@ -1886,7 +1886,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 丁未 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: bold moves and rivalry, and it goes your way. Later: fresh ideas and breaking out of old routines, and it takes extra effort. Take care with work. Help comes through family and future plans.",
+          "text": "Early in the month: bold moves and rivalry, and it goes your way. Later: fresh ideas and breaking out of old routines, and it needs care. Take care with work. Help comes through family and future plans.",
           "title": "Rivals first, then new ideas",
           "tone": "mixed",
           "topics": {
@@ -1913,7 +1913,7 @@
         {
           "art": "western",
           "term": "Jupiter sextile your Mercury, Saturn opposition your Mercury and Neptune trine your rising sign, plus 2 lighter contacts (transits)",
-          "text": "A time of growth and luck is gently helping your thinking, and you may notice it more as the weeks go by. A time of hard work and responsibility is testing, often through other people, your thinking, and you may notice it more as the weeks go by. A dreamy, uncertain spell is easing and supporting your first impression, but it is already easing off. Plus 2 smaller influences. You may feel it most around 16 Jul.",
+          "text": "A time of growth and luck is gently helping your thinking, and you may notice it more as the weeks go by. A time of hard work and responsibility is testing, often through other people, your thinking, and you may notice it more as the weeks go by. A dreamy, uncertain spell is easing and supporting your first impression, but it is already easing off. Plus 2 smaller influences. You may feel it most around 16 Jul. What to do: say yes to a chance to learn or grow.",
           "title": "Mostly about your thinking and first impression",
           "tone": "good",
           "topics": {
@@ -1958,7 +1958,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 丁未, from about 7 Jul",
-          "text": "It also brings speaking out, new ideas and breaking old habits. It is an even month, so pick one or two things and finish them.",
+          "text": "It also brings speaking out, new ideas and breaking old habits. It is a mixed month, so pick one or two things and finish them.",
           "title": "Competition, bold moves and money that comes and goes",
           "tone": "mixed",
           "topics": {
@@ -2036,7 +2036,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 戊申 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: creativity, enjoyment and better health. Later: opportunities, side income and a busy social life. Both take extra effort. Take care with future plans.",
+          "text": "Early in the month: creativity, enjoyment and better health. Later: opportunities, side income and a busy social life. Both need care. Take care with future plans.",
           "title": "Talent first, then opportunity",
           "tone": "hard",
           "topics": {
@@ -2063,7 +2063,7 @@
         {
           "art": "western",
           "term": "Saturn opposition your Mercury, Neptune trine your rising sign and Pluto opposition your rising sign (transits)",
-          "text": "A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, but it is already easing off. A time of deep change is testing, often through other people, your first impression, but it is already easing off.",
+          "text": "A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, but it is already easing off. A time of deep change is testing, often through other people, your first impression, but it is already easing off. What to do: finish what you have promised before you take on more.",
           "title": "Mostly about your thinking and first impression",
           "tone": "hard",
           "topics": {
@@ -2112,7 +2112,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 戊申, from about 8 Aug",
-          "text": "It also brings business chances, deals and travel. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.",
+          "text": "It also brings business chances, deals and travel. This month needs care, so keep plans simple, rest more and check details before you commit.",
           "title": "Talent, enjoyment and steady creative work",
           "tone": "hard",
           "topics": {
@@ -2190,7 +2190,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 己酉 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both take extra effort. Take care with work and family. Help comes through home life.",
+          "text": "Early in the month: fresh ideas and breaking out of old routines. Later: steady earnings and responsibility. Both need care. Take care with work and family. Help comes through home life.",
           "title": "New ideas first, then steady money",
           "tone": "hard",
           "topics": {
@@ -2217,7 +2217,7 @@
         {
           "art": "western",
           "term": "Jupiter sextile your Sun and Saturn opposition your Mercury (transits)",
-          "text": "A time of growth and luck is gently helping your core self, and you may notice it more as the weeks go by. A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. You may feel it most around 15 Sep.",
+          "text": "A time of growth and luck is gently helping your core self, and you may notice it more as the weeks go by. A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. You may feel it most around 15 Sep. What to do: say yes to a chance to learn or grow.",
           "title": "Mostly about your core self and thinking",
           "tone": "mixed",
           "topics": {
@@ -2265,7 +2265,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 己酉, from about 8 Sep",
-          "text": "It also brings steady pay, saving and careful planning. Expect more effort than usual, so keep plans simple, rest more and check details before you commit. Go gently with your family background, where friction comes easily.",
+          "text": "It also brings steady pay, saving and careful planning. This month needs care, so keep plans simple, rest more and check details before you commit. Go gently with your family background, where friction comes easily.",
           "title": "Speaking out, new ideas and breaking old habits",
           "tone": "hard",
           "topics": {
@@ -2342,7 +2342,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 庚戌 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: opportunities, side income and a busy social life. Later: creativity, enjoyment and better health. Both take extra effort. Take care with home life and work. Help comes through family.",
+          "text": "Early in the month: opportunities, side income and a busy social life. Later: creativity, enjoyment and better health. Both need care. Take care with home life and work. Help comes through family.",
           "title": "Opportunity first, then talent",
           "tone": "hard",
           "topics": {
@@ -2369,7 +2369,7 @@
         {
           "art": "western",
           "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month is what you make of it.",
+          "text": "Nothing big pushes on you from outside, so carry on with your own plans.",
           "title": "A quiet month",
           "tone": "neutral",
           "topics": {}
@@ -2412,7 +2412,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 庚戌, from about 8 Oct",
-          "text": "It also brings talent, enjoyment and steady creative work. Expect more effort than usual, so keep plans simple, rest more and check details before you commit. Go gently with your personal life, where friction comes easily.",
+          "text": "It also brings talent, enjoyment and steady creative work. This month needs care, so keep plans simple, rest more and check details before you commit. Go gently with your personal life, where friction comes easily.",
           "title": "Business chances, deals and travel",
           "tone": "hard",
           "topics": {
@@ -2490,7 +2490,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both take extra effort. Help comes through family.",
+          "text": "Early in the month: steady earnings and responsibility. Later: big tests and chances to take charge. Both need care. Help comes through family.",
           "title": "Steady money first, then pressure",
           "tone": "hard",
           "topics": {
@@ -2517,7 +2517,7 @@
         {
           "art": "western",
           "term": "Uranus sextile your rising sign (transits)",
-          "text": "A wave of sudden change is gently helping your first impression, and you may notice it more as the weeks go by.",
+          "text": "A wave of sudden change is gently helping your first impression, and you may notice it more as the weeks go by. What to do: try a new way of doing things.",
           "title": "Mostly about your first impression",
           "tone": "good",
           "topics": {
@@ -2563,7 +2563,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 辛亥, from about 7 Nov",
-          "text": "It also brings pressure, challenge and tests of nerve. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).",
+          "text": "It also brings pressure, challenge and tests of nerve. It is a mixed month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).",
           "title": "Steady pay, saving and careful planning",
           "tone": "mixed",
           "topics": {
@@ -2641,7 +2641,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 壬子 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both take extra effort. Take care with home life. Expect some friction and some help with family.",
+          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both need care. Take care with home life. Expect some friction and some help with family.",
           "title": "Pressure first, then position",
           "tone": "hard",
           "topics": {
@@ -2668,7 +2668,7 @@
         {
           "art": "western",
           "term": "Uranus sextile your rising sign, Pluto opposition your rising sign and Saturn conjunction your Moon (transits)",
-          "text": "A wave of sudden change is gently helping your first impression, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your feelings, and you may notice it more as the weeks go by. You may feel it most around 14 Dec.",
+          "text": "A wave of sudden change is gently helping your first impression, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your feelings, and you may notice it more as the weeks go by. You may feel it most around 14 Dec. What to do: take a big change one step at a time.",
           "title": "Mostly about your first impression and feelings",
           "tone": "hard",
           "topics": {
@@ -2714,7 +2714,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 壬子, from about 7 Dec",
-          "text": "It also brings responsibility, titles, rules and reputation. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow).",
+          "text": "It also brings responsibility, titles, rules and reputation. It is a good month for you, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow).",
           "title": "Pressure, challenge and tests of nerve",
           "tone": "good",
           "topics": {
@@ -2802,7 +2802,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 壬寅 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องเหนื่อยกว่าปกติ ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ เรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้ามีทั้งคนช่วยและเรื่องขัดใจ",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องระวัง ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ เรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้ามีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องแรงกดดัน ปลายเดือนเรื่องความรู้เฉพาะ",
           "tone": "mixed",
           "topics": {
@@ -2832,7 +2832,7 @@
         {
           "art": "western",
           "term": "ดาวพลูโตจรเล็งลัคนาของคุณและดาวยูเรนัสจรเล็งดาวศุกร์ของคุณ (ดาวจร)",
-          "text": "ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีเรื่องให้คิดเกี่ยวกับชีวิตรักของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว",
+          "text": "ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีเรื่องให้คิดเกี่ยวกับชีวิตรักของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว สิ่งที่ควรทำ: เรื่องใหญ่ค่อยๆ เปลี่ยนทีละขั้น",
           "title": "เรื่องที่เด่น: ความประทับใจแรกและชีวิตรัก",
           "tone": "hard",
           "topics": {
@@ -2880,7 +2880,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 壬寅 เริ่มราววันที่ 4 กุมภาพันธ์",
-          "text": "มีเรื่องความรู้แปลกใหม่ ลางสังหรณ์ และความรู้เฉพาะทางตามมาด้วย เดือนนี้เป็นใจให้คุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการไม่ฝืน) และธาตุไม้ (การเติบโต การเรียนรู้ และการเริ่มใหม่)",
+          "text": "มีเรื่องความรู้แปลกใหม่ ลางสังหรณ์ และความรู้เฉพาะทางตามมาด้วย เดือนนี้ดีกับคุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการไม่ฝืน) และธาตุไม้ (การเติบโต การเรียนรู้ และการเริ่มใหม่)",
           "title": "เด่นเรื่องแรงกดดัน ความท้าทาย และเรื่องที่ต้องกล้า",
           "tone": "good",
           "topics": {
@@ -2983,7 +2983,7 @@
         {
           "art": "western",
           "term": "ดาวพฤหัสบดีจรทำมุมตรีโกณกับดาวจันทร์ของคุณ ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ (ดาวจร)",
-          "text": "ช่วงเติบโตและมีโชค ช่วยให้เรื่องความรู้สึกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 17 พฤษภาคม",
+          "text": "ช่วงเติบโตและมีโชค ช่วยให้เรื่องความรู้สึกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 17 พฤษภาคม สิ่งที่ควรทำ: มีโอกาสได้เรียนหรือได้ขยับขยายก็รับไว้",
           "title": "เรื่องที่เด่น: ความรู้สึกและความประทับใจแรก",
           "tone": "good",
           "topics": {
@@ -3106,7 +3106,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛亥 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ทั้งสองช่วงต้องเหนื่อยกว่าปกติ มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ต้องระวังทั้งสองช่วง มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
           "title": "ต้นเดือนเรื่องเงินประจำ ปลายเดือนเรื่องแรงกดดัน",
           "tone": "hard",
           "topics": {
@@ -3133,7 +3133,7 @@
         {
           "art": "western",
           "term": "ดาวยูเรนัสจรทำมุมโยคกับลัคนาของคุณ (ดาวจร)",
-          "text": "ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีโอกาสดีๆ เรื่องความประทับใจแรก และจะเห็นชัดขึ้นเรื่อยๆ",
+          "text": "ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีโอกาสดีๆ เรื่องความประทับใจแรก และจะเห็นชัดขึ้นเรื่อยๆ สิ่งที่ควรทำ: ลองทำอะไรด้วยวิธีใหม่ๆ",
           "title": "เรื่องที่เด่น: ความประทับใจแรก",
           "tone": "good",
           "topics": {
@@ -3287,7 +3287,7 @@
       },
       "term": "ปี 丁未 (流年) นับจาก 立春 วันเริ่มฤดูใบไม้ผลิตามปฏิทินสุริยคติจีน",
       "text": "ครึ่งปีแรกเด่นเรื่องการตัดสินใจกล้าๆ และคู่แข่ง และไปได้ดี ครึ่งปีหลังเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ แต่ต้องเหนื่อยกว่าปกติ ระวังเรื่องงาน (อาจเถียงกันหรือติดเรื่องเอกสาร แผนอาจสะดุด) มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ และลูกและแผนข้างหน้า",
-      "title": "เปลี่ยนปีจีน: โดยรวมเป็นปีกลางๆ มีทั้งดีและไม่ดีสำหรับคุณ",
+      "title": "เปลี่ยนปีจีน: โดยรวมเป็นปีกลางๆ",
       "tone": "mixed"
     },
     {
@@ -3465,7 +3465,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 戊申 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น ปลายเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ทั้งสองช่วงต้องเหนื่อยกว่าปกติ ระวังเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น ปลายเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ต้องระวังทั้งสองช่วง ระวังเรื่องลูกและแผนข้างหน้า",
           "title": "ต้นเดือนเรื่องฝีมือ ปลายเดือนเรื่องโอกาส",
           "tone": "hard",
           "topics": {
@@ -3492,7 +3492,7 @@
         {
           "art": "western",
           "term": "ดาวเสาร์จรเล็งดาวพุธของคุณ ดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ และดาวพลูโตจรเล็งลัคนาของคุณ (ดาวจร)",
-          "text": "ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว",
+          "text": "ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว สิ่งที่ควรทำ: ทำเรื่องที่รับปากไว้ให้เสร็จก่อน ค่อยรับเรื่องใหม่",
           "title": "เรื่องที่เด่น: ความคิดและความประทับใจแรก",
           "tone": "hard",
           "topics": {
@@ -3541,7 +3541,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 戊申 เริ่มราววันที่ 8 สิงหาคม",
-          "text": "มีเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทางตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
+          "text": "มีเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทางตามมาด้วย เดือนนี้ต้องระวัง ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
           "title": "เด่นเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอ",
           "tone": "hard",
           "topics": {
@@ -3619,7 +3619,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 己酉 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ ปลายเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ทั้งสองช่วงต้องเหนื่อยกว่าปกติ ระวังเรื่องงาน และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยเรื่องบ้านและชีวิตคู่",
+          "text": "ต้นเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ ปลายเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ต้องระวังทั้งสองช่วง ระวังเรื่องงาน และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยเรื่องบ้านและชีวิตคู่",
           "title": "ต้นเดือนเรื่องไอเดียใหม่ ปลายเดือนเรื่องเงินประจำ",
           "tone": "hard",
           "topics": {
@@ -3646,7 +3646,7 @@
         {
           "art": "western",
           "term": "ดาวพฤหัสบดีจรทำมุมโยคกับดาวอาทิตย์ของคุณและดาวเสาร์จรเล็งดาวพุธของคุณ (ดาวจร)",
-          "text": "ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องตัวตน และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว น่าจะรู้สึกชัดสุดราววันที่ 15 กันยายน",
+          "text": "ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องตัวตน และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว น่าจะรู้สึกชัดสุดราววันที่ 15 กันยายน สิ่งที่ควรทำ: มีโอกาสได้เรียนหรือได้ขยับขยายก็รับไว้",
           "title": "เรื่องที่เด่น: ตัวตนและความคิด",
           "tone": "mixed",
           "topics": {
@@ -3694,7 +3694,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 己酉 เริ่มราววันที่ 8 กันยายน",
-          "text": "มีเรื่องรายได้ประจำ การออมเงิน และการวางแผนอย่างรอบคอบตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร เรื่องครอบครัวที่โตมามักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "text": "มีเรื่องรายได้ประจำ การออมเงิน และการวางแผนอย่างรอบคอบตามมาด้วย เดือนนี้ต้องระวัง ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร เรื่องครอบครัวที่โตมามักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
           "title": "เด่นเรื่องการกล้าพูด ความคิดใหม่ และการเลิกนิสัยเก่า",
           "tone": "hard",
           "topics": {
@@ -3773,7 +3773,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛丑 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ ทั้งสองช่วงต้องเหนื่อยกว่าปกติ ระวังเรื่องบ้านและชีวิตคู่ และเรื่องงาน",
+          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ ต้องระวังทั้งสองช่วง ระวังเรื่องบ้านและชีวิตคู่ และเรื่องงาน",
           "title": "ต้นเดือนเรื่องเงินประจำ ปลายเดือนเรื่องไอเดียใหม่",
           "tone": "hard",
           "topics": {
@@ -3803,7 +3803,7 @@
         {
           "art": "western",
           "term": "ดาวเสาร์จรทำมุมตรีโกณกับลัคนาของคุณและดาวยูเรนัสจรเล็งดาวศุกร์ของคุณ (ดาวจร)",
-          "text": "ช่วงงานหนักและความรับผิดชอบ ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีเรื่องให้คิดเกี่ยวกับชีวิตรักของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ",
+          "text": "ช่วงงานหนักและความรับผิดชอบ ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีเรื่องให้คิดเกี่ยวกับชีวิตรักของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ สิ่งที่ควรทำ: ค่อยๆ ทำงานที่ต้องใช้เวลา",
           "title": "เรื่องที่เด่น: ความประทับใจแรกและชีวิตรัก",
           "tone": "mixed",
           "topics": {
@@ -3850,7 +3850,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 辛丑 เริ่มราววันที่ 5 มกราคม",
-          "text": "มีเรื่องการกล้าพูด ความคิดใหม่ และการเลิกนิสัยเก่าตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
+          "text": "มีเรื่องการกล้าพูด ความคิดใหม่ และการเลิกนิสัยเก่าตามมาด้วย เดือนนี้ต้องระวัง ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
           "title": "เด่นเรื่องรายได้ประจำ การออมเงิน และการวางแผนอย่างรอบคอบ",
           "tone": "hard",
           "topics": {
@@ -3927,7 +3927,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 壬寅 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องเหนื่อยกว่าปกติ ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ เรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้ามีทั้งคนช่วยและเรื่องขัดใจ",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องระวัง ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ เรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้ามีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องแรงกดดัน ปลายเดือนเรื่องความรู้เฉพาะ",
           "tone": "mixed",
           "topics": {
@@ -3957,7 +3957,7 @@
         {
           "art": "western",
           "term": "ดาวพลูโตจรเล็งลัคนาของคุณและดาวยูเรนัสจรเล็งดาวศุกร์ของคุณ (ดาวจร)",
-          "text": "ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีเรื่องให้คิดเกี่ยวกับชีวิตรักของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว",
+          "text": "ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีเรื่องให้คิดเกี่ยวกับชีวิตรักของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว สิ่งที่ควรทำ: เรื่องใหญ่ค่อยๆ เปลี่ยนทีละขั้น",
           "title": "เรื่องที่เด่น: ความประทับใจแรกและชีวิตรัก",
           "tone": "hard",
           "topics": {
@@ -4005,7 +4005,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 壬寅 เริ่มราววันที่ 4 กุมภาพันธ์",
-          "text": "มีเรื่องความรู้แปลกใหม่ ลางสังหรณ์ และความรู้เฉพาะทางตามมาด้วย เดือนนี้เป็นใจให้คุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการไม่ฝืน) และธาตุไม้ (การเติบโต การเรียนรู้ และการเริ่มใหม่)",
+          "text": "มีเรื่องความรู้แปลกใหม่ ลางสังหรณ์ และความรู้เฉพาะทางตามมาด้วย เดือนนี้ดีกับคุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการไม่ฝืน) และธาตุไม้ (การเติบโต การเรียนรู้ และการเริ่มใหม่)",
           "title": "เด่นเรื่องแรงกดดัน ความท้าทาย และเรื่องที่ต้องกล้า",
           "tone": "good",
           "topics": {
@@ -4081,7 +4081,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 癸卯 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ แต่ต้องเหนื่อยกว่าปกติ ปลายเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน และไปได้ดี ระวังเรื่องบ้านและชีวิตคู่ และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยเรื่องงาน และเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ แต่ต้องระวัง ปลายเดือนเด่นเรื่องความช่วยเหลือจากผู้ใหญ่ การเรียนรู้ และการพักผ่อน และไปได้ดี ระวังเรื่องบ้านและชีวิตคู่ และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยเรื่องงาน และเรื่องลูกและแผนข้างหน้า",
           "title": "ต้นเดือนเรื่องตำแหน่ง ปลายเดือนเรื่องคนช่วย",
           "tone": "mixed",
           "topics": {
@@ -4108,7 +4108,7 @@
         {
           "art": "western",
           "term": "ดาวพฤหัสบดีจรทำมุมตรีโกณกับดาวจันทร์ของคุณ, ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเสาร์จรกุมจุดกลางฟ้า (จุดการงาน)ของคุณ (ดาวจร)",
-          "text": "ช่วงเติบโตและมีโชค ช่วยให้เรื่องความรู้สึกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ ส่งผลกับเรื่องภาพลักษณ์ในสายตาคนอื่นของคุณโดยตรง และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 10 และ 28 มีนาคม",
+          "text": "ช่วงเติบโตและมีโชค ช่วยให้เรื่องความรู้สึกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ ส่งผลกับเรื่องภาพลักษณ์ในสายตาคนอื่นของคุณโดยตรง และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 10 และ 28 มีนาคม สิ่งที่ควรทำ: เรื่องใหญ่ค่อยๆ เปลี่ยนทีละขั้น",
           "title": "เรื่องที่เด่น: ความรู้สึก ความประทับใจแรก และภาพลักษณ์ในสายตาคนอื่น",
           "tone": "hard",
           "topics": {
@@ -4155,7 +4155,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 癸卯 เริ่มราววันที่ 6 มีนาคม",
-          "text": "มีเรื่องการเรียน งานเอกสาร วุฒิการศึกษา และการมีคนช่วยตามมาด้วย เดือนนี้เป็นใจให้คุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการไม่ฝืน) และธาตุไม้ (การเติบโต การเรียนรู้ และการเริ่มใหม่)",
+          "text": "มีเรื่องการเรียน งานเอกสาร วุฒิการศึกษา และการมีคนช่วยตามมาด้วย เดือนนี้ดีกับคุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการไม่ฝืน) และธาตุไม้ (การเติบโต การเรียนรู้ และการเริ่มใหม่)",
           "title": "เด่นเรื่องความรับผิดชอบ ตำแหน่ง กฎระเบียบ และชื่อเสียง",
           "tone": "good",
           "topics": {
@@ -4231,7 +4231,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 甲辰 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี ปลายเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น แต่ต้องเหนื่อยกว่าปกติ ระวังเรื่องงาน และเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี ปลายเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น แต่ต้องระวัง ระวังเรื่องงาน และเรื่องครอบครัวและผู้ใหญ่",
           "title": "ต้นเดือนเรื่องความรู้เฉพาะ ปลายเดือนเรื่องฝีมือ",
           "tone": "hard",
           "topics": {
@@ -4258,7 +4258,7 @@
         {
           "art": "western",
           "term": "ดาวเสาร์จรกุมดาวจันทร์ของคุณ ดาวพฤหัสบดีจรทำมุมโยคกับดาวอังคารของคุณ และดาวพลูโตจรเล็งลัคนาของคุณ และมุมที่เบากว่านี้อีก 3 มุม (ดาวจร)",
-          "text": "ช่วงงานหนักและความรับผิดชอบ ส่งผลกับเรื่องความรู้สึกของคุณโดยตรง และจะเห็นชัดขึ้นเรื่อยๆ ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องความมุ่งมั่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ และยังมีเรื่องเล็กกว่านี้อีก 3 เรื่อง น่าจะรู้สึกชัดสุดราววันที่ 16 เมษายน",
+          "text": "ช่วงงานหนักและความรับผิดชอบ ส่งผลกับเรื่องความรู้สึกของคุณโดยตรง และจะเห็นชัดขึ้นเรื่อยๆ ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องความมุ่งมั่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ และยังมีเรื่องเล็กกว่านี้อีก 3 เรื่อง น่าจะรู้สึกชัดสุดราววันที่ 16 เมษายน สิ่งที่ควรทำ: ทำเรื่องที่รับปากไว้ให้เสร็จก่อน ค่อยรับเรื่องใหม่",
           "title": "เรื่องที่เด่น: ความรู้สึก ความมุ่งมั่น และความประทับใจแรก",
           "tone": "mixed",
           "topics": {
@@ -4409,7 +4409,7 @@
         {
           "art": "western",
           "term": "ดาวพฤหัสบดีจรทำมุมตรีโกณกับดาวจันทร์ของคุณ ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ (ดาวจร)",
-          "text": "ช่วงเติบโตและมีโชค ช่วยให้เรื่องความรู้สึกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 17 พฤษภาคม",
+          "text": "ช่วงเติบโตและมีโชค ช่วยให้เรื่องความรู้สึกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 17 พฤษภาคม สิ่งที่ควรทำ: มีโอกาสได้เรียนหรือได้ขยับขยายก็รับไว้",
           "title": "เรื่องที่เด่น: ความรู้สึกและความประทับใจแรก",
           "tone": "good",
           "topics": {
@@ -4559,7 +4559,7 @@
         {
           "art": "western",
           "term": "ดาวพลูโตจรเล็งลัคนาของคุณ ดาวยูเรนัสจรทำมุมโยคกับลัคนาของคุณ และดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ (ดาวจร)",
-          "text": "ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีโอกาสดีๆ เรื่องความประทับใจแรก และจะเห็นชัดขึ้นเรื่อยๆ ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 24 มิถุนายน",
+          "text": "ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีโอกาสดีๆ เรื่องความประทับใจแรก และจะเห็นชัดขึ้นเรื่อยๆ ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 24 มิถุนายน สิ่งที่ควรทำ: ลองทำอะไรด้วยวิธีใหม่ๆ",
           "title": "เรื่องที่เด่น: ความประทับใจแรก",
           "tone": "good",
           "topics": {
@@ -4680,7 +4680,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 丁未 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องการตัดสินใจกล้าๆ และคู่แข่ง และไปได้ดี ปลายเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ แต่ต้องเหนื่อยกว่าปกติ ระวังเรื่องงาน มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ และเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องการตัดสินใจกล้าๆ และคู่แข่ง และไปได้ดี ปลายเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ แต่ต้องระวัง ระวังเรื่องงาน มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ และเรื่องลูกและแผนข้างหน้า",
           "title": "ต้นเดือนเรื่องคู่แข่ง ปลายเดือนเรื่องไอเดียใหม่",
           "tone": "mixed",
           "topics": {
@@ -4707,7 +4707,7 @@
         {
           "art": "western",
           "term": "ดาวพฤหัสบดีจรทำมุมโยคกับดาวพุธของคุณ ดาวเสาร์จรเล็งดาวพุธของคุณ และดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ และมุมที่เบากว่านี้อีก 2 มุม (ดาวจร)",
-          "text": "ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องความคิด และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว และยังมีเรื่องเล็กกว่านี้อีก 2 เรื่อง น่าจะรู้สึกชัดสุดราววันที่ 16 กรกฎาคม",
+          "text": "ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องความคิด และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว และยังมีเรื่องเล็กกว่านี้อีก 2 เรื่อง น่าจะรู้สึกชัดสุดราววันที่ 16 กรกฎาคม สิ่งที่ควรทำ: มีโอกาสได้เรียนหรือได้ขยับขยายก็รับไว้",
           "title": "เรื่องที่เด่น: ความคิดและความประทับใจแรก",
           "tone": "good",
           "topics": {
@@ -4830,7 +4830,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 戊申 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น ปลายเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ทั้งสองช่วงต้องเหนื่อยกว่าปกติ ระวังเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น ปลายเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ต้องระวังทั้งสองช่วง ระวังเรื่องลูกและแผนข้างหน้า",
           "title": "ต้นเดือนเรื่องฝีมือ ปลายเดือนเรื่องโอกาส",
           "tone": "hard",
           "topics": {
@@ -4857,7 +4857,7 @@
         {
           "art": "western",
           "term": "ดาวเสาร์จรเล็งดาวพุธของคุณ ดาวเนปจูนจรทำมุมตรีโกณกับลัคนาของคุณ และดาวพลูโตจรเล็งลัคนาของคุณ (ดาวจร)",
-          "text": "ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว",
+          "text": "ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว ช่วงที่ยังไม่ชัดเจนและไม่แน่นอน ช่วยให้เรื่องความประทับใจแรกของคุณราบรื่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว สิ่งที่ควรทำ: ทำเรื่องที่รับปากไว้ให้เสร็จก่อน ค่อยรับเรื่องใหม่",
           "title": "เรื่องที่เด่น: ความคิดและความประทับใจแรก",
           "tone": "hard",
           "topics": {
@@ -4906,7 +4906,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 戊申 เริ่มราววันที่ 8 สิงหาคม",
-          "text": "มีเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทางตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
+          "text": "มีเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทางตามมาด้วย เดือนนี้ต้องระวัง ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร",
           "title": "เด่นเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอ",
           "tone": "hard",
           "topics": {
@@ -4984,7 +4984,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 己酉 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ ปลายเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ทั้งสองช่วงต้องเหนื่อยกว่าปกติ ระวังเรื่องงาน และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยเรื่องบ้านและชีวิตคู่",
+          "text": "ต้นเดือนเด่นเรื่องไอเดียใหม่และการเปลี่ยนจากสิ่งที่เคยทำ ปลายเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ต้องระวังทั้งสองช่วง ระวังเรื่องงาน และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยเรื่องบ้านและชีวิตคู่",
           "title": "ต้นเดือนเรื่องไอเดียใหม่ ปลายเดือนเรื่องเงินประจำ",
           "tone": "hard",
           "topics": {
@@ -5011,7 +5011,7 @@
         {
           "art": "western",
           "term": "ดาวพฤหัสบดีจรทำมุมโยคกับดาวอาทิตย์ของคุณและดาวเสาร์จรเล็งดาวพุธของคุณ (ดาวจร)",
-          "text": "ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องตัวตน และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว น่าจะรู้สึกชัดสุดราววันที่ 15 กันยายน",
+          "text": "ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องตัวตน และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ มีเรื่องให้คิดเกี่ยวกับความคิดของคุณ มักมาจากคนรอบตัว แต่ใกล้ผ่านไปแล้ว น่าจะรู้สึกชัดสุดราววันที่ 15 กันยายน สิ่งที่ควรทำ: มีโอกาสได้เรียนหรือได้ขยับขยายก็รับไว้",
           "title": "เรื่องที่เด่น: ตัวตนและความคิด",
           "tone": "mixed",
           "topics": {
@@ -5059,7 +5059,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 己酉 เริ่มราววันที่ 8 กันยายน",
-          "text": "มีเรื่องรายได้ประจำ การออมเงิน และการวางแผนอย่างรอบคอบตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร เรื่องครอบครัวที่โตมามักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "text": "มีเรื่องรายได้ประจำ การออมเงิน และการวางแผนอย่างรอบคอบตามมาด้วย เดือนนี้ต้องระวัง ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร เรื่องครอบครัวที่โตมามักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
           "title": "เด่นเรื่องการกล้าพูด ความคิดใหม่ และการเลิกนิสัยเก่า",
           "tone": "hard",
           "topics": {
@@ -5136,7 +5136,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 庚戌 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ปลายเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น ทั้งสองช่วงต้องเหนื่อยกว่าปกติ ระวังเรื่องบ้านและชีวิตคู่ และเรื่องงาน มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องโอกาส รายได้เสริม และชีวิตสังคมที่คึกคัก ปลายเดือนเด่นเรื่องความคิดสร้างสรรค์ ความสุข และสุขภาพที่ดีขึ้น ต้องระวังทั้งสองช่วง ระวังเรื่องบ้านและชีวิตคู่ และเรื่องงาน มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
           "title": "ต้นเดือนเรื่องโอกาส ปลายเดือนเรื่องฝีมือ",
           "tone": "hard",
           "topics": {
@@ -5206,7 +5206,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 庚戌 เริ่มราววันที่ 8 ตุลาคม",
-          "text": "มีเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอตามมาด้วย เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร เรื่องชีวิตส่วนตัวมักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
+          "text": "มีเรื่องพรสวรรค์ ความสุขสบาย และงานสร้างสรรค์ที่ทำได้สม่ำเสมอตามมาด้วย เดือนนี้ต้องระวัง ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร เรื่องชีวิตส่วนตัวมักติดขัดง่าย ค่อยๆ ทำ ไม่ต้องรีบ",
           "title": "เด่นเรื่องโอกาสทางธุรกิจ การค้าขาย และการเดินทาง",
           "tone": "hard",
           "topics": {
@@ -5284,7 +5284,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 辛亥 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ทั้งสองช่วงต้องเหนื่อยกว่าปกติ มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องรายได้ที่มั่นคงและความรับผิดชอบ ปลายเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ต้องระวังทั้งสองช่วง มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
           "title": "ต้นเดือนเรื่องเงินประจำ ปลายเดือนเรื่องแรงกดดัน",
           "tone": "hard",
           "topics": {
@@ -5311,7 +5311,7 @@
         {
           "art": "western",
           "term": "ดาวยูเรนัสจรทำมุมโยคกับลัคนาของคุณ (ดาวจร)",
-          "text": "ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีโอกาสดีๆ เรื่องความประทับใจแรก และจะเห็นชัดขึ้นเรื่อยๆ",
+          "text": "ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีโอกาสดีๆ เรื่องความประทับใจแรก และจะเห็นชัดขึ้นเรื่อยๆ สิ่งที่ควรทำ: ลองทำอะไรด้วยวิธีใหม่ๆ",
           "title": "เรื่องที่เด่น: ความประทับใจแรก",
           "tone": "good",
           "topics": {
@@ -5435,7 +5435,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 壬子 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงต้องเหนื่อยกว่าปกติ ระวังเรื่องบ้านและชีวิตคู่ เรื่องครอบครัวและผู้ใหญ่มีทั้งคนช่วยและเรื่องขัดใจ",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ต้องระวังทั้งสองช่วง ระวังเรื่องบ้านและชีวิตคู่ เรื่องครอบครัวและผู้ใหญ่มีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องแรงกดดัน ปลายเดือนเรื่องตำแหน่ง",
           "tone": "hard",
           "topics": {
@@ -5462,7 +5462,7 @@
         {
           "art": "western",
           "term": "ดาวยูเรนัสจรทำมุมโยคกับลัคนาของคุณ ดาวพลูโตจรเล็งลัคนาของคุณ และดาวเสาร์จรกุมดาวจันทร์ของคุณ (ดาวจร)",
-          "text": "ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีโอกาสดีๆ เรื่องความประทับใจแรก แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ ส่งผลกับเรื่องความรู้สึกของคุณโดยตรง และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 14 ธันวาคม",
+          "text": "ช่วงที่มีเรื่องเปลี่ยนกะทันหัน มีโอกาสดีๆ เรื่องความประทับใจแรก แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ ช่วงงานหนักและความรับผิดชอบ ส่งผลกับเรื่องความรู้สึกของคุณโดยตรง และจะเห็นชัดขึ้นเรื่อยๆ น่าจะรู้สึกชัดสุดราววันที่ 14 ธันวาคม สิ่งที่ควรทำ: เรื่องใหญ่ค่อยๆ เปลี่ยนทีละขั้น",
           "title": "เรื่องที่เด่น: ความประทับใจแรกและความรู้สึก",
           "tone": "hard",
           "topics": {
@@ -5508,7 +5508,7 @@
         {
           "art": "saju",
           "term": "월운 (月運) 壬子 เริ่มราววันที่ 7 ธันวาคม",
-          "text": "มีเรื่องความรับผิดชอบ ตำแหน่ง กฎระเบียบ และชื่อเสียงตามมาด้วย เดือนนี้เป็นใจให้คุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการไม่ฝืน)",
+          "text": "มีเรื่องความรับผิดชอบ ตำแหน่ง กฎระเบียบ และชื่อเสียงตามมาด้วย เดือนนี้ดีกับคุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย ตัวช่วยคือธาตุน้ำ (การพักผ่อน การทบทวนตัวเอง และการไม่ฝืน)",
           "title": "เด่นเรื่องแรงกดดัน ความท้าทาย และเรื่องที่ต้องกล้า",
           "tone": "good",
           "topics": {

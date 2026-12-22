@@ -13,16 +13,16 @@ const SAMJAE_TITLE: Record<Samjae, string> = {
 }
 const SAMJAE_WAY: Record<Samjae, string> = { 들삼재: 'ขาเข้า', 눌삼재: 'ขาอยู่', 날삼재: 'ขาออก' }
 const MONTH_TIP: Record<Verdict, string> = {
-  favourable: 'เดือนนี้เป็นใจให้คุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย',
+  favourable: 'เดือนนี้ดีกับคุณ อยากขออะไร เริ่มอะไร หรือตัดสินใจเรื่องไหน ทำได้เลย',
   mixed: 'เดือนนี้กลางๆ เลือกทำสักเรื่องสองเรื่องแล้วทำให้เสร็จ',
-  challenging: 'เดือนนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร',
+  challenging: 'เดือนนี้ต้องระวัง ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร',
 }
 const YEAR_TIP: Record<Verdict, string> = {
-  favourable: 'ปีนี้เป็นใจให้คุณ วางเรื่องใหญ่ไว้ทำปีนี้ได้',
+  favourable: 'ปีนี้ดีกับคุณ วางเรื่องใหญ่ไว้ทำปีนี้ได้',
   mixed: 'ปีนี้กลางๆ เลือกเรื่องสำคัญสักเรื่องสองเรื่องแล้วค่อยๆ ทำ',
-  challenging: 'ปีนี้ต้องเหนื่อยกว่าปกติ ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร',
+  challenging: 'ปีนี้ต้องระวัง ทำแผนให้ง่าย พักให้มากขึ้น และเช็กรายละเอียดก่อนตกลงอะไร',
 }
-const YEAR_WORD: Record<Verdict, string> = { favourable: 'เป็นปีที่ดีของคุณ', mixed: 'เป็นปีกลางๆ', challenging: 'เป็นปีที่ควรระวังหน่อย' }
+const YEAR_WORD: Record<Verdict, string> = { favourable: 'เป็นปีที่ดีของคุณ', mixed: 'เป็นปีกลางๆ', challenging: 'เป็นปีที่ต้องระวัง' }
 /** What balances the person, and what to go gently with. */
 const more = (f: SajuFlowFacts) =>
   [

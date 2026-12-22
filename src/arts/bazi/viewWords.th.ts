@@ -3,6 +3,9 @@ import { thaiYear } from '../../i18n/thai.ts'
 import type { BaziViewWords } from './viewWords.types.ts'
 
 export const TH: BaziViewWords = {
+  copyForClaude: 'คัดลอกดวงนี้ไปให้ Claude',
+  copiedForClaude: 'คัดลอกแล้ว เอาไปวางใน Claude ได้เลย',
+  copyFailed: 'คัดลอกไม่สำเร็จ ลองใหม่อีกครั้ง',
   fourPillars: 'สี่เสา',
   dayMaster: 'ธาตุประจำตัว',
   dayAndHourPillars: ' เสาวันและเสายามใช้',
