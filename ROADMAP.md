@@ -61,6 +61,8 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J43 | Places to pray: fuller entries, deity search, more countries | `main` | J22 | Open |
 | J44 | Small arts to add: moles, เลข ๗ ตัว, unlucky ages (เบญจเพส, 厄年), Mayan day sign | `main` | Po’s yes on moles | Open |
 | J45 | Korea’s New Year fortune book (토정비결), worked out from the birth date | `main` | Nothing | Open |
+| J46 | A communication expert checks that everyone can understand every page | `main` | J22 to J45 | Waiting for J22 to J45 |
+| J47 | A user experience (UX) expert and a separate visual design (UI) expert work with the communication expert | `main` | J46, if its expert finds the design in the way | Waiting for J46 |
 
 Po, 21 December 2026: the redesign comes first, so its jobs (J16–J21) sit at the top of the table and the other open jobs wait until it is done. The numbers stay as they were, because older pull requests and notes refer to them.
 
@@ -78,7 +80,7 @@ Status is one of: **Open** (anyone can take it), **Taken, <date>** (a chat is wo
    > **Done:** J<n>, <what it did in one line> (#<pull request>).
    > **Can start now:** the Open jobs, by number and name.
    > **Still waiting:** each Waiting job and what it waits for.
-   > **Left:** <how many> of 45 jobs not done.
+   > **Left:** <how many> of 47 jobs not done.
 
 Several chats can work at once. Two section jobs can both touch `src/sections/registry.ts`, `src/sections/planned/index.tsx` and the home page, so merge `main` into your branch just before you merge.
 
@@ -153,6 +155,11 @@ Po, 22 December 2026: "Walk by yourself and complete the whole process for me." 
 - **J43 Places to pray.** Replace the general text, say how to give thanks, search by deity, and add India, Nepal, Sri Lanka and Korea. (`pray-festivals.md`)
 - **J44 Small arts.** Moles as a lookup inside Signs, เลข ๗ ตัว (needs no birth time), unlucky ages, the Mayan day sign. (`whole-app.md`, `dreams-signs.md`, `thai.md`, `japanese.md`)
 
+**The clarity check (J46–J47, Po asked 22 December 2026)**
+
+- **J46 Communication expert.** Once the content jobs are done, one agent reads every page in English and Thai as someone who knows nothing about any of the arts, and rewrites whatever they couldn't follow. The detailed readings and the arts' own words stay for people who know the art or want the depth, one tap away from the plain version.
+- **J47 UX and UI experts.** If the communication expert finds the design in the way, two more agents join, one for how the app works (UX) and a different one for how it looks (UI). The three of them talk to each other and decide together. Po has already said yes to design changes that come out of this.
+
 **Redesign for phones and computers (J16–J21)**
 
 Po asked on 21 December 2026 for a simpler phone design: the app felt big, crowded and hard to find your way around. Measured on an iPhone 13 screen (844 pixels tall) on that day: the header takes about a quarter of the screen, only 3 or 4 of the 15 tabs fit in its sideways strip, and the pages run long: Today about 25 screens, Year ahead 28, Charms 12, Readings 11, Compatibility 9. Today has a purpose list, a place list, an awake-hours box and 10 tradition buttons above the reading.
@@ -223,7 +230,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 21 December 2026: J11 done (#163). The project notes are up to date with the redesign: HANDOVER has a "History" part for the retired test version and the first Holy Moo plan, `docs/architecture.md` is marked as a record, and README describes the app as it is now.
 - 22 December 2026, Po: a master of each art went through the whole app and reported what is wrong and what to add (#167). The reports are in `docs/audit-2026-12/`, and 23 jobs came out of them, J22 to J44, No app code changed.
 - 22 December 2026, Po gave the word to do them all, and J45 was added.
-- Left: 24 of 45 jobs.
+- 22 December 2026, Po asked for a communication expert, with UX and UI experts if needed, once the content is in: J46 and J47.
+- Left: 26 of 47 jobs.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.
