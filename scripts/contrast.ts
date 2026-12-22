@@ -482,6 +482,14 @@ async function main() {
               await chip.click()
             }
           }
+          // Reminders with every switch on, and the lucky wallpaper (ROADMAP J40).
+          await go('reminders')
+          await audit('reminders')
+          for (const row of await page.locator('.reminders-page .rem-row').all()) await row.click()
+          await settle(page)
+          await audit('reminders, all on')
+          await go('wallpaper')
+          await audit('wallpaper')
           // Good days: the best days and, opened, every day; then each art choice, which sits in the Adjust panel (ROADMAP J20).
           await go('gooddays')
           await audit('gooddays')

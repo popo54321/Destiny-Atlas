@@ -32,6 +32,7 @@ const TODAY = [
   'bazi.people.v1',
   'bazi.plum.history.v1',
   'bazi.readingMode.v1',
+  'bazi.reminders.v1',
   'bazi.sajuCalendar',
   'bazi.shared.v1',
   'bazi.system.v1',

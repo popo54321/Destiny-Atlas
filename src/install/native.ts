@@ -34,6 +34,22 @@ export async function shareTextFile(filename: string, text: string): Promise<voi
   })
 }
 
+/** The same for a file that isn't text, such as a picture. */
+export async function shareFile(filename: string, blob: Blob): Promise<void> {
+  const { Filesystem, Directory } = await import('@capacitor/filesystem')
+  const { Share } = await import('@capacitor/share')
+  const data = await new Promise<string>((resolve, reject) => {
+    const r = new FileReader()
+    r.onload = () => resolve(String(r.result).split(',')[1] ?? '')
+    r.onerror = () => reject(r.error)
+    r.readAsDataURL(blob)
+  })
+  const { uri } = await Filesystem.writeFile({ path: filename, data, directory: Directory.Cache })
+  await Share.share({ title: filename, files: [uri] }).catch(() => {
+    // The person closed the share sheet.
+  })
+}
+
 /** Called once from main.tsx in the Android app. */
 export function setUpNative(): void {
   document.documentElement.classList.add('native-app')

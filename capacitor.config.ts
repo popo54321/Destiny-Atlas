@@ -8,6 +8,8 @@ const config: CapacitorConfig = {
   webDir: 'dist',
   backgroundColor: '#fff7ea',
   android: { allowMixedContent: false },
+  // The reminders' small icon (android/app/src/main/res/drawable/ic_stat_moo.xml) and its colour.
+  plugins: { LocalNotifications: { smallIcon: 'ic_stat_moo', iconColor: '#A8325C' } },
 }
 
 export default config

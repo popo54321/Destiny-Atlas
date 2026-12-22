@@ -6,17 +6,14 @@ import { daySentence } from '../../shared/agree/rows.ts'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import { gradeWord } from './choices.ts'
+import { bestOf, gradeWord } from './choices.ts'
 import TermText from './TermText.tsx'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
-
-/** How many days the answer card shows. */
-export const BEST_SHOWN = 3
 
 export default function BestDays({ days, searched, lang }: { days: DayResult[]; searched: number; lang: Lang }) {
   const w = pick(W, lang)
   const aw = pick(AGREE_WORDS, lang)
-  const best = days.filter((d) => d.grade === 'Excellent' || d.grade === 'Good').slice(0, BEST_SHOWN)
+  const best = bestOf(days)
   return (
     <section className="card gd-best" aria-labelledby="gd-best-title">
       <h3 id="gd-best-title">{w.bestDays}</h3>

@@ -1271,3 +1271,29 @@ A 10-year export with every art and Good days used to run in the page, one step 
 - **Search:** `pages/pray/search.ts` on the shared search (`core/text/search.ts`). It reads whole sentences, Thai or English, and splits them into what to ask for, the god, the country or area and the kind of place; a place must fit each part named. If nothing fits all of them, the nearest show, with a line saying so.
 - **Prices and hours change.** Prices say the month they were read. Myanmar entries tell people to check travel advice first.
 - **Tests:** `pages/pray/search.test.ts`.
+
+## Reminders, share pictures and lucky wallpaper (J40, added 22 December 2026)
+
+**Reminders** (`src/reminders/`, page `src/pages/reminders/`, tab `#reminders`)
+- `settings.ts` keeps `{ on, time, purpose }` under `bazi.reminders.v1`. Everything is off at first. One time serves all kinds, so a day has at most one notice, with a line for each thing on that day.
+- `plan.ts` (pure) works out the notices, with the words in `lines.ts`: a vow (7 days before, 1 day before, on the day), a festival (3 days before its first day, on that day and on its main day, for the cultures in What to see; a god's day gets one notice, the day before; the ones that come every month get none), a holy day, a good day (the day before, graded Good or Excellent for the chosen purpose), the day's colours. From 17:00 on, a notice speaks of the next day. The title carries the date and the text never says "today", because a phone that was off shows it late.
+- `input.ts` reads whose day it is: the person marked as me, or else the one in the header.
+- `run.ts` plans in the export's worker file (a new `notices` message in `src/export/worker/protocol.ts`), because looking for good days with nine arts takes about 0.15 seconds a day on the build computer. If no worker starts, the page does it one day at a time.
+- `notify.ts` is the Android side, with `@capacitor/local-notifications` 8.3.2. It plans 14 days ahead when the app starts, when it is put away or comes back, and after each change of choice. A notice's id is its date (20261224), and the old plan is taken away before the new one goes in, so notices can't double. The last one asks the reader to open the app. After two weeks without opening the app they stop. Unread notices from earlier days are cleared at the next opening. If nobody opens the app or clears them, at most 14 can stand in the notification list.
+- Permission is asked only when a reminder is turned on. Always check permission before `schedule()`: the plugin asks by itself otherwise. Keep `isExactNotification: false`, or it opens Android's exact alarm settings.
+- `vows.ts` reads the days set on the Vows page (J35) that are not kept yet. A notice never says what the vow is. If a vow is added while the app is open, it is planned when the app is put away. The tap opens the Vows page.
+- `calendar.ts` makes the calendar file (30, 90 or 365 days) with an alert in each event. `IcsEvent` in `src/pages/gooddays/ics.ts` has a new optional `alert`. An event's id is its date, so a newer file updates the same event in calendars that follow ids. Events already in a calendar stay until they are deleted there.
+
+**Android:** version and `minNativeVersion` are 2.1.0, so everyone installs a new APK once. The manifest gains `POST_NOTIFICATIONS` and `RECEIVE_BOOT_COMPLETED` from the plugin; `SCHEDULE_EXACT_ALARM` and `WAKE_LOCK` are removed with `tools:node="remove"`. The status bar icon is `drawable/ic_stat_moo.xml`. An app without the plugin shows "install the newest one" and the calendar file.
+**Not tested on a phone:** there was no Android SDK on the build computer, so the APK was never built. Check on a real phone: the permission question, a notice arriving, the icon, a restart, and that the manifest merge drops the two permissions. Without `WAKE_LOCK`, watch that a notice still arrives while the phone sleeps.
+
+**Pictures to share** (`src/shared/picture/`)
+- A page makes a `ShareCard` (its `shareCard.ts`) with no name in it. `withPeople` adds names or birthdays only when their switch is on; both are off each time the panel opens. Birth time and place are never offered.
+- `draw.ts` paints 1080 by 1350 on a canvas with the app's fonts and makes the text smaller until it fits. `wrap.ts` breaks Thai between words with `Intl.Segmenter`.
+- `PictureBox` draws before any tap, because an iPhone opens its share sheet only straight from a tap. Android: a file in the cache and the share sheet (`shareFile` in `native.ts`). Browsers: share sheet where it takes pictures, and always a download.
+
+**Lucky wallpaper** (`src/pages/wallpaper/`, tab `#wallpaper`)
+- Colours come from `personLuck` for the arts in What to see, without that art's colours to avoid. Clouds, waves, flowers, stars or cow spots, with or without the cow. No gods, Buddha images or yantra (Po's rule).
+- Size: the phone's own screen in pixels, upright, up to 4096 high; 1080 by 2400 on a computer. The same choices always give the same picture.
+
+**Tests:** `src/reminders/reminders.test.ts` (days, one a day, workers, calendar file, and the Android side with a stand-in plugin), `src/pages/reminders/reminders.test.tsx`, `src/shared/picture/picture.test.tsx`, `src/pages/wallpaper/wallpaper.test.ts`. The saved keys now number 43. The Today and Compatibility golden files gained the picture button, and nothing else changed in them.

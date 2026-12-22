@@ -13,7 +13,7 @@
 <div class="card mt-summary mt-good">
 <h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
 </h3>
-<p>On the whole, the arts favour this match.<!-- --> <!-- -->6 of 9 arts say good; the average score is 64 of 100.</p>
+<p>On the whole, the arts favour this match. 6 of 9 arts say good; the average score is 64 of 100.</p>
 <div class="mt-bars" aria-label="Score in each art">
 <div class="mt-bar-row">
 <span class="small">Bazi</span>
@@ -94,6 +94,9 @@
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </p>
 </div>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
+</p>
 <div class="mt-days">
 <a class="btn secondary mt-link" href="#gooddays">Find a wedding day for both of you</a>
 <a class="btn secondary mt-link" href="#gooddays">Find a day to move in together</a>
@@ -858,7 +861,7 @@
 <div class="card mt-summary mt-good">
 <h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
 </h3>
-<p>On the whole, the arts favour this match.<!-- --> <!-- -->6 of 9 arts say good; the average score is 64 of 100.</p>
+<p>On the whole, the arts favour this match. 6 of 9 arts say good; the average score is 64 of 100.</p>
 <div class="mt-bars" aria-label="Score in each art">
 <div class="mt-bar-row">
 <span class="small">Bazi</span>
@@ -939,6 +942,9 @@
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </p>
 </div>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
+</p>
 <div class="mt-days">
 <a class="btn secondary mt-link" href="#gooddays">Find a wedding day for both of you</a>
 <a class="btn secondary mt-link" href="#gooddays">Find a day to move in together</a>

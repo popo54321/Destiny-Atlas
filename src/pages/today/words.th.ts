@@ -3,6 +3,7 @@ import { thaiOf } from '../../i18n/thai.ts'
 import type { TodayPageWords } from './words.types.ts'
 
 export const TH: TodayPageWords = {
+  cardColours: 'สีที่ควรใส่',
   todayOverall: 'ภาพรวมวันนี้:',
   theDayOverall: 'ภาพรวมของวัน:',
   ofArtsSayGood: (agree, length, _x, x2) => `${agree} จาก ${length} ศาสตร์บอกว่าดี${x2}`,

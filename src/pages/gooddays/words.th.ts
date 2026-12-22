@@ -65,6 +65,7 @@ export const TH: GooddaysPageWords = {
   searchLine: (purpose, days, from) => `ดูวันสำหรับ: ${purpose} · ${days} วัน เริ่ม ${from}`,
   adjustTitle: 'ค้นวันแบบไหน',
   artsLabel: 'ใช้ศาสตร์ไหน',
+  bestDaysFor: 'วันดีสำหรับเรื่อง',
   bestDays: 'วันที่ดีที่สุด',
   noGoodDay: (days) => `ใน ${days} วันนี้ไม่มีวันที่ดีเลย กด "ปรับ" เพื่อค้นให้หลายวันขึ้น หรือเปลี่ยนวันในสัปดาห์ที่จะดู`,
   everyDay: 'ดูทุกวัน พร้อมเหตุผล',
