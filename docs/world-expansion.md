@@ -27,7 +27,7 @@ Update this table in every pull request that belongs to the expansion.
 |---|---|---|
 | 1 | Research team: which arts, region by region (J50) | Done, 22 December 2026 (#189). Start with `docs/world-2026/README.md` |
 | 2 | Po picks the arts and the order from the list (J51) | Done, 22 December 2026: the first group, J57 to J63 |
-| 3 | For each art: expert team, build, test, publish (J52, then J57 to J63) | Expert research under way. Building waits for the research to finish |
+| 3 | For each art: expert team, build, test, publish (J52, then the building jobs) | Research done, 22 December 2026. Building: J57 to J109 in `ROADMAP.md` |
 
 ## Already decided by Po
 
@@ -37,16 +37,46 @@ Update this table in every pull request that belongs to the expansion.
 - **No herbs, remedies or healing recipes.** Scrapped on 17 December 2026: "I want it to be 100% สายมู".
 
 - **The first group is approved** (22 December 2026, "Approve as you say"): northern Thai วันเสีย, the year lord in Western astrology, Burmese Mahabote, Tibetan elements, Java and Bali, the medieval moon book, and the larger Maya day count. The recommendations in `docs/world-2026/README.md` went with it:
-  - Arts that speak in the name of God, a prophet or an Imam stay out, so no Shia thirty days and no lunar mansions. A few Turkish weekday customs can go in Signs.
+  - Arts that speak in the name of God, a prophet or an Imam stay out, so no Shia thirty days and no lunar mansions. (A few Turkish weekday customs were to go in Signs; see the rule on Abrahamic religions below.)
   - The Akan birth weekday may be built later, with the traits only and no name given to the person.
-  - Saints' name days get one festival entry. Naples dream numbers get one note. Adinkra signs stay out.
+  - Naples dream numbers get one note. Adinkra signs stay out. (Saints' name days were to get one festival entry; they are out since the rule on Abrahamic religions below.)
 - **No outside readers.** Po, the same day: "this is just me alone, we don't have any expert reader help checking on this." So the experts are sub-agents, and nobody is to be contacted. The Zoroastrian thirty days and Malagasy vintana, which the culture check would only pass with a reader from the culture, stay on hold. Every new art's page says in plain words where its rules come from.
 - **As many experts per art as possible**, and they also work out where each art goes in the app and in each of its functions.
 - **The look-things-up topics go west too.** Po, the same day, with a picture of the menu: "many of this stuff are only stuck into Asian too. Westward project need to touch these topics too okay?" This is J64, in `docs/world-2026/sections/`.
 - **The arts Thai people use most get the deepest research.** Po, the same day: "ดวงจีน, ดวงเกาหลี, ดวงญี่ปุ่น, ดวงอินเดีย, ดวงไทย are what Thai people probably using the most so I want even more extensive research to make sure we cover everything and our app is the best of the best". This is J65, in `docs/world-2026/core/`.
 - **Korean Saju counts the birth hour the Korean way.** Po, the same day, "Yes", knowing that some people's results will change (J65, `docs/world-2026/core/korean.md`).
 - **The Korean health text that names parts of the body stays.** Po, the same day: "For korean body part = Keep". The same kind of text in Bazi, Zi Wei, Nine Star Ki, Indian astrology and feng shui is left as it is too, since Po has not asked for a change there. New arts still leave illness out.
-- **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J54 is done (J47 was done the same day, #192).
+- **A culture can be followed for its customs only.** Po, the same day, "Yes": people can choose a culture for its festivals, charms and the like without its fortune art (J64).
+- **Places to pray are famous places to ask for something, never ordinary places of worship.** Po, the same day, asked about a mosque, a church and a Sikh temple in Thailand: "If it is special then yes. But generic place of worship no. We can't add every church, temple. So we add famous place to go ask for X kind of place". This goes for every country: each place needs a source saying what people go there to ask for (J64).
+- **Nothing from the Abrahamic religions.** Po, 22 December 2026, on Christian saints for the birthday page: "No, we don't touch christian. Also we don't touch Abrahamic religion and believe at all. They have their one true God, so people don't combine them and we don't want to combine them with our basically pegan believes". **This overrides every earlier answer and every research file.**
+  - Out: Christianity, Judaism, Islam and the faiths that grew from them (Bahá'í, Mandaean, Druze). That covers their prayers, holy places, saints, prophets, angels, holy days, holy books and the arts and customs that rest on them.
+  - So these are out, whatever the research files say: churches and mosques in Places to pray, saints by date and name days, the Talmud's day and hour of birth and its dreams, the Shia thirty days, the Ottoman book of days and customs taken from it, Muslim talismans, Christian charms, and Christian, Jewish, Muslim and Bahá'í prayers and vows.
+  - An old folk custom from a country where most people are Christian or Muslim can stay only when the custom itself has nothing to do with the religion, such as Nowruz or a midsummer fire. If a custom needs a saint, a prophet, a holy book or a church to explain it, it is out.
+  - Never explain the rule to users in a way that judges any religion.
+  - **Use the older pagan day where there is one.** Po, the same day: "Something like Halloween where it have original pegan root you use the original one". So Halloween becomes Samhain, and Christmas becomes the midwinter feast (Yule, Saturnalia), told as the old custom without the Christian story. Do this only where a source shows the older day. Where the pagan root is a modern claim, as is often said of Easter and Valentine's Day, say so in the notes and leave the day out.
+- **Four more Thai rules are approved.** Po, the same day, "yes": ยามอุบากอง first, then couples by birth-year group, Isan วันจม and วันฟู, and นางสงกรานต์ (J66).
+- **Menu topics, Po's answers** (22 December 2026, all as recommended, J64):
+  - Lucky statues, stones and streets get their own heading in Places to pray, "จุดเสริมดวง" (lucky spots).
+  - Places to pray gets an "ask for anything" topic, ขอได้ทุกเรื่อง.
+  - The Persian poem's weekday colours: the colour table only, without the poem.
+  - The note on Germany's 88 and 18 stays, because Nazi groups use both as code.
+  - Festival colours go on the wallpaper page under their own heading.
+  - One reminder a year for a person's birthday year.
+- **The extra Thai rules, Po's answers** (22 December 2026, "Agree with you", J66 and J57):
+  - Where ยามอุบากอง and ยามอัฐกาล both like a time, show it, marked as our own reading. (Po asked whether choosing a region already settles this. It doesn't: the region setting is about days, and these two are about hours and belong to no region.)
+  - Couples by birth-year group get words only and no score.
+  - One region at a time: off, northern or Isan.
+- **Smaller choices made for Po.** They were put to Po on 22 December 2026 as "unless you say otherwise". Po has not objected, but has not confirmed them one by one either, so ask again if one turns out to matter:
+  - The medieval moon book is kept, without mentioning the church (J62).
+  - The open hand (hamsa) comes out and the blue eye bead stays (J67).
+  - The quiet note on วันเก้ากอง stays for people choosing a cremation day; the Tai Lue month count waits (J57).
+  - Happy ages such as 60 and 77 go at the bottom of the ปีชงและเบญจเพส page (J105).
+  - The Balinese task days are left out at first (J61).
+  - New arts start switched off for people who already use the app (J99).
+  - The Zoroastrian days are built as a small card without a birth reading (J108). Malagasy vintana stays on hold.
+  - The Eight Stars (J109) and Sukuyō (J92) are added.
+  - Day of the Dead stays. Sham el-Nessim, Maslenitsa and Satu Suro are left out (J101).
+- **Research came first, then the jobs.** Po, the same day: "Actually keep doing the research since our previous task still running." That task is finished, and the research is split into jobs J57 to J109 in `ROADMAP.md`.
 - **What happens after the research.** Po, the same day: "Just do your research first. After everything is done here we will split all research into job as usual and then started to clear all the job." So nothing from J57 to J65 is built until the research is finished and split into jobs on the board.
 - **Birth time is being fixed in another chat.** Po, the same day: "When we hit the birth time job then you can cross check to the new version again." It was merged the same day (J56 on the board, #195). Leave birth-time code alone here. When that job comes up, compare the new version with what the research found: summer time (`docs/world-2026/core/bazi.md` has the table of countries and years, `korean.md` and `ziwei-fengshui.md` have failing examples), the Korean way of counting the hour, and Thai years before พ.ศ. 2484 for January to March births.
 

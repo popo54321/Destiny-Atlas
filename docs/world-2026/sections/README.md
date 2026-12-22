@@ -1,5 +1,7 @@
 # The look-things-up sections go west too (J64)
 
+> **Po's rule, 22 December 2026: nothing from the Abrahamic religions** (Christianity, Judaism, Islam and the faiths that grew from them). It overrides anything in these files that suggests otherwise. The exact words and what is out are in [world-expansion.md](../../world-expansion.md).
+
 Po, 22 December 2026, with a picture of the menu: "many of this stuff are only stuck into Asian too. Westward project need to touch these topics too okay?"
 
 The menu topics in the picture: charms, places to pray, chants, making and keeping a vow, clash year and unlucky ages, the Buddha for your birthday, dreams, signs, lucky home, feng shui compass, festivals and offerings, lucky numbers, reminders, and the lucky colour wallpaper.

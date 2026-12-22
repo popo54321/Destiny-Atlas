@@ -1,5 +1,7 @@
 # World expansion, stage 1: what the research found
 
+> **Po's rule, 22 December 2026: nothing from the Abrahamic religions** (Christianity, Judaism, Islam and the faiths that grew from them). It overrides anything in these files that suggests otherwise. The exact words and what is out are in [world-expansion.md](../world-expansion.md).
+
 Written 22 December 2026 for job J50. Seven researchers each took one region, four checkers reopened the sources and worked the examples again, and one more checked culture and respect. This page puts their results together. Po approved the first group on 22 December 2026, along with the recommendations under "Questions for Po". Nothing has been built yet.
 
 Where a regional report and a check disagree, **the check is right**. The corrections are listed in the check files. Apart from two in the Middle East report, they have not been copied into the reports, so read both before building.

@@ -1,5 +1,7 @@
 # Middle East: Mesopotamian, Jewish, Arabic, Turkish and Anatolian traditions
 
+> **Changed by Po's rule of 22 December 2026: nothing from the Abrahamic religions** (the words are in `docs/world-expansion.md`). Most of this report is out: the Talmud, the Shia thirty days, the Ottoman book of days, the lunar mansions, and the Jewish, Christian, Muslim and Mandaean customs. The Babylonian part stands.
+
 > **Read this with its checks.** [Source check 2](check-sources-2.md) and the [culture check](check-culture.md) correct parts of this report, and some sizes below were cut. Where they differ, the check is right. The results are in the [summary](README.md).
 
 Research for `docs/world-expansion.md`, region 3, December 2026. Nothing here has been built.
