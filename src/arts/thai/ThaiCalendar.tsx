@@ -1,3 +1,4 @@
+import { SIGN_TH } from '../../core/text/index.ts'
 import { useMemo, useState } from 'react'
 import MonthStep from '../../calendar/MonthStep.tsx'
 import { KEYS, useMonthState } from '../../core/store/index.ts'
@@ -290,8 +291,8 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
               {changes.map((c, i) => (
                 <li key={i}>
                   {th
-                    ? `${thaiTime(c.minute)} น. ${THAI_DIGIT[S.BODY_NUMBER[c.body]]} ${S.BODY_TH[c.body]} ย้ายเข้าราศี${S.SIGN_TH[c.to]}`
-                    : `${thaiTime(c.minute)}: ${THAI_DIGIT[S.BODY_NUMBER[c.body]]} ${S.BODY_TH[c.body]} enters ${SIGN_EN[c.to]} (${S.SIGN_TH[c.to]})`}
+                    ? `${thaiTime(c.minute)} น. ${THAI_DIGIT[S.BODY_NUMBER[c.body]]} ${S.BODY_TH[c.body]} ย้ายเข้าราศี${SIGN_TH[c.to]}`
+                    : `${thaiTime(c.minute)}: ${THAI_DIGIT[S.BODY_NUMBER[c.body]]} ${S.BODY_TH[c.body]} enters ${SIGN_EN[c.to]} (${SIGN_TH[c.to]})`}
                 </li>
               ))}
             </ul>

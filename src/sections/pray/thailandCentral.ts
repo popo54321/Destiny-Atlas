@@ -191,7 +191,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['love'],
     why: b(
       'People come to ask Krishna for a partner. The story is that he stayed true to Radha, the cowherd girl who was his first love, and the guide says many have found love after praying here.',
-      'คนมาขอคู่กับพระกฤษณะ เพราะท่านมีรักมั่นคงต่อนางราธา หญิงเลี้ยงวัวที่เป็นรักแรกของท่าน ว่ากันว่ามาขอเรื่องคู่ที่นี่แล้วสมหวังกันมาเยอะ',
+      'คนมาขอคู่กับพระกฤษณะ เพราะท่านมีรักมั่นคงต่อพระแม่ราธา รักแรกของท่าน ว่ากันว่ามาขอเรื่องคู่ที่นี่แล้วสมหวังกันมาเยอะ',
     ),
     howToPray: [b('Bring your own offerings: the temple doesn’t sell them.', 'เตรียมของไหว้ไปเอง ที่วัดไม่มีขาย'), b('Place them before Krishna and pray quietly.', 'วางของถวายหน้าพระกฤษณะ แล้วอธิษฐานเงียบ ๆ'), ONE_WISH],
     offerings: [
@@ -295,11 +295,11 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     country: 'thailand',
     region: b('Dusit, Bangkok', 'เขตดุสิต กรุงเทพฯ'),
     address: 'Royal Plaza, in front of the Ananta Samakhom Throne Hall, Dusit, Bangkok',
-    deity: b('King Chulalongkorn (Rama V), shown on horseback', 'สมเด็จพระปิยมหาราช (รัชกาลที่ 5) ทรงม้า'),
+    deity: b('King Chulalongkorn (Rama V), shown on horseback', 'พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว (รัชกาลที่ 5) หรือสมเด็จพระปิยมหาราช'),
     askFor: ['work', 'money'],
     why: b(
       'People come to ask King Rama V for a life that goes well, in business or at work, whether they work for a company or the government. The belief is that he grants what you ask as long as your heart is honest and you have no thought of cheating.',
-      'เป็นที่เลื่องลือเรื่องขอให้ชีวิตรุ่งเรือง ทั้งธุรกิจและการงาน ไม่ว่าจะทำงานเอกชนหรือรับราชการ เชื่อกันว่าขอแค่มีจิตบริสุทธิ์ ไม่คิดคดโกง ท่านจะประทานสิ่งที่ขอให้',
+      'เป็นที่เลื่องลือเรื่องขอให้ชีวิตรุ่งเรือง ทั้งธุรกิจและการงาน ไม่ว่าจะทำงานเอกชนหรือรับราชการ เชื่อกันว่าขอแค่มีจิตบริสุทธิ์ ไม่คิดคดโกง พระองค์จะพระราชทานพรให้สมหวัง',
     ),
     howToPray: [b('Offer flowers or a garland and pay respect to the statue.', 'ถวายดอกไม้หรือพวงมาลัย แล้วถวายความเคารพพระบรมรูป'), b('Ask with an honest heart, for one thing.', 'อธิษฐานด้วยใจบริสุทธิ์ ขอเรื่องเดียว')],
     offerings: [b('Flowers or a garland.', 'ดอกไม้หรือพวงมาลัย')],
@@ -411,11 +411,11 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     country: 'thailand',
     region: b('Amphawa, Samut Songkhram', 'อ.อัมพวา จ.สมุทรสงคราม'),
     address: '93 Moo 9, Bang Chang, Amphawa, Samut Songkhram',
-    deity: b('Thao Wessuwan, a guardian god who keeps evil away and owns great treasure; and the body of Luang Pho Nueang, a former abbot, which has not decayed', 'ท้าวเวสสุวรรณ เทพผู้ปกป้องสิ่งชั่วร้ายและมีสมบัติมาก และสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง อดีตเจ้าอาวาส'),
+    deity: b('Thao Wessuwan, a guardian god who keeps evil away and owns great treasure; and the body of Luang Pho Nueang, a former abbot, which has not decayed', 'ท้าวเวสสุวรรณ เทพผู้ปกป้องคนจากสิ่งชั่วร้าย และเป็นเทพแห่งทรัพย์ และสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง อดีตเจ้าอาวาส'),
     askFor: ['money', 'luck', 'protection'],
     why: b(
       'An old temple on Khlong Amphawa, built late in the Ayutthaya period. Many come to pay respect to the body of Luang Pho Nueang Kowit, a former abbot, which has not decayed, and to see the marble chapel. People believe Thao Wessuwan protects people from evil and, because he owns great treasure, brings wealth to those who pray to him.',
-      'วัดเก่าแก่ริมคลองอัมพวา สร้างตั้งแต่สมัยอยุธยาตอนปลาย คนมากราบสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง โกวิท อดีตเจ้าอาวาส และชมโบสถ์จัตุรมุขหินอ่อน เชื่อกันว่าท้าวเวสสุวรรณคุ้มครองโลกและปกป้องสิ่งชั่วร้าย ท่านมีสมบัติมากมาย ใครได้กราบไหว้จะมีโชคลาภ ร่ำรวย',
+      'วัดเก่าแก่ริมคลองอัมพวา สร้างตั้งแต่สมัยอยุธยาตอนปลาย คนมากราบสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง โกวิท อดีตเจ้าอาวาส และชมโบสถ์จัตุรมุขหินอ่อน เชื่อกันว่าท้าวเวสสุวรรณคุ้มครองโลกและป้องกันสิ่งชั่วร้าย ท่านมีสมบัติมากมาย ใครได้กราบไหว้จะมีโชคลาภ ร่ำรวย',
     ),
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
@@ -471,7 +471,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['charm', 'work', 'luck'],
     why: b(
       'The temple is more than 100 years old and famous for its Naga Palace cave, said to be the largest naga cave in Thailand, with about a thousand naga figures and wax models of famous monks. People believe praying to the naga makes others kind to you (เมตตา) and brings success and luck. The temple also has Luang Pho Pa Lelai, Luang Pho Sivali and Luang Pho Phan Lan, which people come to pray to as well.',
-      'วัดเก่าแก่อายุกว่า 100 ปี ดังเรื่องวังรัตนมณีมหานครบาดาลนาคราช หรือถ้ำพญานาค ว่ากันว่าใหญ่ที่สุดในไทย มีพญานาคนับพันตัวและหุ่นขี้ผึ้งพระเกจิชื่อดัง เชื่อกันว่าขอพรพญานาคแล้วจะได้รับความเมตตา ประสบความสำเร็จ และมีโชคลาภ ในวัดยังมีหลวงพ่อพระปางป่าเลไลยก์ หลวงพ่อสิวลี และหลวงพ่อพันล้านให้กราบไหว้ด้วย',
+      'วัดเก่าแก่อายุกว่า 100 ปี ดังเรื่องวังรัตนมณีมหานครบาดาลนาคราช หรือถ้ำพญานาค ว่ากันว่าใหญ่ที่สุดในไทย มีรูปพญานาคนับพันองค์และหุ่นขี้ผึ้งพระเกจิชื่อดัง เชื่อกันว่าขอพรพญานาคแล้วจะได้รับความเมตตา ประสบความสำเร็จ และมีโชคลาภ ในวัดยังมีหลวงพ่อพระปางป่าเลไลยก์ หลวงพ่อสิวลี และหลวงพ่อพันล้านให้กราบไหว้ด้วย',
     ),
     howToPray: [b('Walk into the Naga Palace cave and pray before the golden Buddha.', 'เดินเข้าถ้ำพญานาค แล้วกราบพระพุทธรูปองค์ใหญ่สีทอง'), LIGHT_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],

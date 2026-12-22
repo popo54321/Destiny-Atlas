@@ -5,7 +5,7 @@ import type { DignityKey } from 'suriyayatra'
 import type { Lang } from '../../i18n/lang.ts'
 import { BODY_EN, DAY_PLANET_BODY, DAY_PLANET_EN, DAY_PLANET_TH, S, SIGN_EN, THAI_DIGIT, lunarEn, type Body, type DayPlanet, type YMD } from './thai.ts'
 import { PLAIN_AREA, PLAIN_BODY, PLAIN_DAY, PLAIN_HOUSE, PLAIN_MAHA, PLAIN_REUK, fromSemi } from './plainTexts.ts'
-import { andList } from '../../core/text/index.ts'
+import { andList, SIGN_TH } from '../../core/text/index.ts'
 import { hhmm } from '../../core/time/index.ts'
 import { ASPECT_TEXT, DIGNITY_TEXT, DIRECTION_EN, HOUSE_TEXT, KALA_TEXT, LETTERS, MAHA_TEXT, PAIR_TEXT, PLANET_TEXT, REUK_TEXT, SIGN_TEXT, TAKSA_TEXT, WEEKDAY_TEXT } from './texts.ts'
 import { TH } from './words.th.ts'
@@ -37,7 +37,7 @@ export const EN: ThaiWords = {
   dayPlanet: (p) => DAY_PLANET_EN[p],
   dayPlanetName,
   sign: (s) => SIGN_EN[s],
-  signFull: (s) => `${SIGN_EN[s]} (${S.SIGN_TH[s]})`,
+  signFull: (s) => `${SIGN_EN[s]} (${SIGN_TH[s]})`,
   houseName,
   houseLower,
   lunar: (c) => lunarEn(c.lunar),
@@ -71,7 +71,7 @@ export const EN: ThaiWords = {
   start: (c) => (c.dayStart.rule === 'sunrise' ? `sunrise (${hhmm(c.dayStart.minute)} that day)` : '06:00'),
 
   planet: {
-    head: (p) => `${bodyName(p.key)} in ${SIGN_EN[p.sign]} (${S.SIGN_TH[p.sign]}), ${p.degree}°: it rules ${PLANET_TEXT[p.key].rules}.`,
+    head: (p) => `${bodyName(p.key)} in ${SIGN_EN[p.sign]} (${SIGN_TH[p.sign]}), ${p.degree}°: it rules ${PLANET_TEXT[p.key].rules}.`,
     inHouse: (h) => `In the ${houseName(h)}, it works through ${HOUSE_TEXT[h - 1].about}.`,
     good: (gift) => `Expect its good side: ${gift}.`,
     weak: (risk) => `Watch its weak side: ${risk}.`,
@@ -90,9 +90,13 @@ export const EN: ThaiWords = {
     previousDay: (start) => `You were born before ${start}, so by Thai custom your birth day is the day before the calendar date.`,
     lagna: (s) => {
       const t = SIGN_TEXT[s]
-      return `Your rising sign (ลัคนา) is ${SIGN_EN[s]} (${S.SIGN_TH[s]}), ${t.element === 'earth' || t.element === 'air' ? 'an' : 'a'} ${t.element} sign of the ${t.quality} kind. ${t.lagna}`
+      return `Your rising sign (ลัคนา) is ${SIGN_EN[s]} (${SIGN_TH[s]}), ${t.element === 'earth' || t.element === 'air' ? 'an' : 'a'} ${t.element} sign of the ${t.quality} kind. ${t.lagna}`
     },
     lagnaStar: (c) => `The rising degree sits in the lunar mansion ${c.lagna!.nakshatra.th}, ${REUK_TEXT[c.lagna!.nakshatra.reuk]}.`,
+    lagnaNear: (o) => `Your birth time is close to a border. Born ${o.minutes} minute${o.minutes > 1 ? 's' : ''} ${o.when}, your rising sign would be ${SIGN_EN[o.sign]} (${SIGN_TH[o.sign]}) and every house would move by one. Check the time on your birth certificate, and read the ${SIGN_EN[o.sign]} description too.`,
+    plainNear: (o) => `Check your exact birth time. Only ${o.minutes} minute${o.minutes > 1 ? 's' : ''} ${o.when}, this part would read like this: ${SIGN_TEXT[o.sign].lagna.charAt(0).toLowerCase()}${SIGN_TEXT[o.sign].lagna.slice(1)} The areas of your life below would change too.`,
+    lagnaAbroad: 'You were born well north or south of Thailand, where the signs rise at a different pace. The rising sign was counted from sunrise as Thai books do, with rising times worked out for your birth place instead of the Thai table.',
+    polar: 'You were born so near a pole that some signs never rise there, so this method can’t give a rising sign.',
     noPlace: 'The rising sign needs a birth place with latitude, so it is left out.',
     noTime: 'Without a birth time the rising sign and the houses are left out; the planets by sign still hold.',
     plainBorn: (p) => `You were born on a ${PLAIN_DAY[p].name}. Thai tradition sees ${PLAIN_DAY[p].name} people as ${PLAIN_DAY[p].traits}.`,
@@ -165,20 +169,20 @@ export const EN: ThaiWords = {
     plainNone: 'No area stands out as especially easy or hard, so your own effort decides most.',
   },
   tanusesh: {
-    title: 'The body remainder',
+    title: 'Your inner self',
     native: 'ตนุเศษ',
-    plainTitle: 'What keeps you well',
+    plainTitle: 'What you want deep down',
     p: (o) =>
-      `Your ตนุเศษ is ${dayPlanetName(o.planet)}. Thai textbooks treat it as a second marker of the self, showing how your body and luck respond. It sits in ${SIGN_EN[o.sign]}${o.house ? ` in the ${houseName(o.house)}` : ''}, so ${HOUSE_TEXT[(o.house ?? 1) - 1].about} matter more to your wellbeing than they first seem.`,
-    plain1: (b) => `Thai astrologers look at one more marker to see what keeps your body and luck in good shape. For you it is tied to your ${PLAIN_BODY[b].label}.`,
-    plain2: (h) => `It points to ${PLAIN_HOUSE[h - 1]}, so this part of life matters more to your wellbeing than it seems. Keeping it in good order tends to help you feel well.`,
+      `Your ตนุเศษ is ${dayPlanetName(o.planet)}. It is a second marker of the self and shows your temper, your feelings and what your heart wants. It sits in ${SIGN_EN[o.sign]}${o.house ? ` in the ${houseName(o.house)}` : ''}, so your heart is set on ${HOUSE_TEXT[(o.house ?? 1) - 1].about}, more than others may notice.`,
+    plain1: (b) => `Thai astrologers look at one more marker to see who you are inside. For you it is tied to your ${PLAIN_BODY[b].label}, so that side is closest to your real self.`,
+    plain2: (h) => `What you want deep down has to do with ${PLAIN_HOUSE[h - 1]}. When a big choice comes up, ask what it would do for this part of life.`,
   },
   moon: {
     title: 'Your birth star',
     native: 'ฤกษ์ประจำตัว',
     plainTitle: 'Your instincts and luck',
     p: (n) =>
-      `At your birth the Moon stood in ${n.th} (lunar mansion ${n.index + 1} of 27, quarter ${n.quarter}). It belongs to ${S.REUK_TH[n.reuk]}, ${REUK_TEXT[n.reuk]}. This colours your instincts and the kind of luck you attract.`,
+      `At your birth the Moon stood in ${n.th} (lunar mansion ${n.index} of 27, quarter ${n.quarter}). It belongs to ${S.REUK_TH[n.reuk]}, ${REUK_TEXT[n.reuk]}. This colours your instincts and the kind of luck you attract.`,
     plain1: 'Where the moon stood when you were born shapes your gut instincts and the kind of luck you attract.',
     plain2: (r) => `${PLAIN_REUK[r]}.`,
   },
@@ -237,7 +241,7 @@ export const EN: ThaiWords = {
       `Your birth colour is ${WEEKDAY_TEXT[o.birth].colour}. ${PLAIN_DAY[o.sri].name} is a good day to ask for money or a favour, and ${PLAIN_DAY[o.det].name} is good for negotiating.`,
     plainLagnaLord: (l) => `Qualities worth growing: ${PLAIN_BODY[DAY_PLANET_BODY[l]].gift}.`,
   },
-  headline: (o) => `${WEEKDAY_TEXT[o.birth].day}-born${o.lagna != null ? `, ${SIGN_EN[o.lagna]} rising (ลัคนา${S.SIGN_TH[o.lagna]})` : ''}, now in the ${DAY_PLANET_EN[o.period]} period`,
+  headline: (o) => `${WEEKDAY_TEXT[o.birth].day}-born${o.lagna != null ? `, ${SIGN_EN[o.lagna]} rising (ลัคนา${SIGN_TH[o.lagna]})` : ''}, now in the ${DAY_PLANET_EN[o.period]} period`,
   plainHeadline: (o) => `You are a ${PLAIN_DAY[o.birth].name} person, ${PLAIN_DAY[o.birth].short}, now in a life chapter about ${PLAIN_MAHA[o.period].theme}.`,
 }
 

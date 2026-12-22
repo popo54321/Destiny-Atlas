@@ -1,7 +1,7 @@
 import { useLang, pick } from '../../i18n/lang.ts'
 import NumberCheck from './NumberCheck.tsx'
 import type { numerologyChart } from './reading.ts'
-import { THAI_TABLE } from './thaiNumbers.ts'
+import { birthPlanet, THAI_TABLE } from './thaiNumbers.ts'
 import type { NumerologyWords } from './words.ts'
 import { NUMEROLOGY_VIEW_WORDS as W } from './viewWords.ts'
 
@@ -71,7 +71,7 @@ export default function ThaiCard({ c, w }: { c: ReturnType<typeof numerologyChar
           {pick(W).fromSinsaeComS}
         </p>
       </details>
-      <NumberCheck w={w} />
+      <NumberCheck birth={birthPlanet(c.birth, c.time)} />
     </section>
   )
 }

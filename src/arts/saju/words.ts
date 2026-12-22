@@ -46,9 +46,10 @@ import {
 } from './texts.ts'
 import { TH } from './words.th.ts'
 import { andList as list } from '../../core/text/index.ts'
-import type { SajuWords } from './words.types.ts'
+import type { Element } from '../../core/ganzhi/index.ts'
+import type { SajuWords, YearRole } from './words.types.ts'
 
-export type { StrengthFacts, Season, YongsinFacts, PatternFacts, SajuWords } from './words.types.ts'
+export type { StrengthFacts, Season, YearRole, YearWhy, YongsinFacts, PatternFacts, SajuWords } from './words.types.ts'
 
 const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1)
 const pk = (k: PillarKey) => `${PILLAR_KO[k].ko} (${PILLAR_KO[k].en.toLowerCase()} pillar)`
@@ -60,6 +61,11 @@ const GOD_EN: Record<TenGod, string> = {
   正财: 'direct wealth', 七杀: 'seven killings (pressure)', 正官: 'direct officer', 偏印: 'indirect resource', 正印: 'direct resource',
 }
 const plural = (n: number, one: string, more: string) => (n > 1 ? more : one)
+
+/** What each of the five is to you, for one year's stem or branch. */
+const ROLE_YEAR: Record<YearRole, string> = {
+  yong: '용신 (the element that helps you most)', hui: '희신 (its helper)', gi: '기신 (the element that works against you)', gu: '구신 (it feeds the one that works against you)', han: '한신 (neither good nor bad for you)',
+}
 
 export const EN: SajuWords = {
   list,
@@ -246,9 +252,9 @@ export const EN: SajuWords = {
     ages: `Ages: Korea moved to 만 나이 (international age, counted from birth) for law and official use in June 2023. Older books and many 만세력 apps still label 대운 with 세는나이 (Korean age, one at birth and one more each new year), which is one or two years higher. Both are given below.`,
     current: (o) => `You are now in the ${o.gz} 대운 (${o.start} to ${o.end}): ${VERDICT_KO[o.verdict]}.`,
     bullet: (p, gender) =>
-      `${p.startYear} to ${p.endYear}, 만 ${p.ageMan} / 세는나이 ${p.ageKorean}: ${gzKo(p.stem, p.branch)}, ${godKo(p.stemGod)} over ${godKo(p.branchGod)}, ${stageKo(p.stage)}. ${cap(godText(p.stemGod, gender))}; ${godText(p.branchGod, gender)}. ${VERDICT_KO[p.verdict]}.${p.relations.length ? ` ${p.relations.join('; ')}.` : ''}`,
+      `${p.startYear} to ${p.endYear + 1}, 만 ${p.ageMan} / 세는나이 ${p.ageKorean}: ${gzKo(p.stem, p.branch)}, ${godKo(p.stemGod)} over ${godKo(p.branchGod)}, ${stageKo(p.stage)}. ${cap(godText(p.stemGod, gender))}; ${godText(p.branchGod, gender)}. ${VERDICT_KO[p.verdict]}.${p.relations.length ? ` ${p.relations.join('; ')}.` : ''}`,
     plainIntro: 'Life moves in ten-year chapters, each with its own mood.',
-    plainCurrent: (p) => `From ${p.startYear} to ${p.endYear} you are in a ${VERDICT_PLAIN[p.verdict]} chapter, with themes of ${GOD_PLAIN[p.stemGod]}. ${CHAPTER_TIP[p.verdict]}`,
+    plainCurrent: (p) => `From ${p.startYear} to ${p.endYear + 1} you are in a ${VERDICT_PLAIN[p.verdict]} chapter, with themes of ${GOD_PLAIN[p.stemGod]}. ${CHAPTER_TIP[p.verdict]}`,
     plainNext: (p, cur) => `The ${cur ? 'next' : 'first'} chapter, from ${p.startYear}, looks ${VERDICT_PLAIN[p.verdict]} and brings ${GOD_PLAIN[p.stemGod]}.`,
   },
   year: {
@@ -259,11 +265,16 @@ export const EN: SajuWords = {
     p2: (s) => `Your 일간 is at the ${stageKo(s.stage)} stage this year: ${STAGE_TEXT[s.stage]}. By 12신살 the year is your ${s.byYear} (${SHINSAL12_TEXT[s.byYear]}).`,
     p3: (rels) => (rels.length ? `With your chart: ${rels.join('; ')}.` : 'It forms no strong combination or clash with your pillars.'),
     p4: (o) =>
-      `${o.brings === 'yong' ? `It brings your 용신 ${elKo(o.y.yongsin)}, a real plus.` : o.brings === 'gi' ? `It brings your 기신 ${elKo(o.y.gisin)}, so pace yourself.` : 'It is neither your 용신 nor your 기신.'} Overall: ${VERDICT_KO[o.verdict]}.`,
+      `Its stem brings ${elKo(o.stem.element)}, your ${ROLE_YEAR[o.stem.role]}; its branch brings ${elKo(o.branch.element)}, your ${ROLE_YEAR[o.branch.role]}.${o.clash.length ? ` It also clashes (충) with your ${list(o.clash.map((k) => pk(k)))}.` : ''} Overall: ${VERDICT_KO[o.verdict]}.`,
     samjae: (kind) => `It is your ${kind} (三災, the three-year misfortune cycle). Be careful with risk, contracts and travel that year, but it is nothing to fear.`,
     plain1: (s) => `${s.year} brings ${GOD_PLAIN[s.stemGod]}, with ${GOD_PLAIN[s.branchGod]} underneath.`,
-    plain2: (v, b) =>
-      `Overall it looks ${VERDICT_PLAIN[v]}, ${YEAR_TIP[v]}${b === 'yong' ? ' It also brings the energy that balances you, a real plus.' : b === 'gi' ? ' It also brings the energy you handle least well, so pace yourself.' : ''}`,
+    plain2: (v, y) => {
+      const names = (es: Element[]) => list(es.map((e) => `${ELEMENT_PLAIN[e].word} energy (${ELEMENT_PLAIN[e].gist})`))
+      const good = y.good.length ? ` ${v === 'challenging' ? 'What still helps' : 'What helps'} is ${names(y.good)}, which balances you.` : ''
+      const areas = y.clash.length ? list(y.clash.map((k) => AREA_PLAIN[k])) : ''
+      const bad = y.bad.length ? ` The hard part is ${names(y.bad)}, which ${y.bad.length > 1 ? 'work' : 'works'} against you${areas && y.bad.length < 2 ? `, and friction with ${areas}` : ''}.` : areas ? ` The hard part is friction with ${areas}.` : ''
+      return `Overall it looks ${VERDICT_PLAIN[v]}, ${YEAR_TIP[v]}${good}${bad}`
+    },
     plainSamjae: `It is also one of your three careful years in Korean folk belief. Take extra care with risky deals, contracts and travel, but there is no need to fear it.`,
   },
   years: {
@@ -272,7 +283,7 @@ export const EN: SajuWords = {
     p1: (o) =>
       `삼재 (三災, "three disasters") is a folk belief, still widely checked in Korea, that every twelve years each zodiac group has three careful years. For your ${o.tti} year (${o.branch}) they are the ${list(o.sam.map((b) => `${b.tti} (${b.branch})`))} years: 들삼재 (entering), 눌삼재 (staying) and 날삼재 (leaving). Most Korean almanacs count them from 입춘; some count from 설날.`,
     p2: (next) => `Your next 삼재 years: ${list(next.map((x) => `${x.year} ${x.kind}`))}.`,
-    plainGood: (ys) => `Your brighter years ahead are ${list(ys)}, so save big plans for then.`,
+    plainGood: (ys) => `${ys.length === 1 ? 'Your brighter year ahead is' : 'Your brighter years ahead are'} ${list(ys)}, so save big plans for then.`,
     plainNone: (n) => `None of the next ${NUMBER_WORDS[n] ?? n} years stands out as easy, so steady effort pays more than big gambles.`,
     plainHard: (ys) => `Take more care in ${list(ys)}: rest well and check the details before you commit.`,
     plainCareful: (ys) => `Korean folk belief also marks ${list(ys)} as your three careful years. Treat them as a nudge to avoid big risks, not as a reason to worry.`,

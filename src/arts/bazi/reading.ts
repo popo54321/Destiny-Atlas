@@ -5,7 +5,9 @@ import { BRANCH_INFO, CONTROLS, ELEMENTS, ELEMENT_CN, GENERATES, STEM_INFO, tenG
 import { type StrengthResult } from './strength.ts'
 import type { ChartAnalysis } from './analysis.ts'
 import type { PillarKey, SimplePillar } from './pillars.ts'
+import { patternKey } from './pattern.ts'
 import { assessPillar, yearGanZhi, type FlowAssessment } from './flow.ts'
+import { stretchNow } from './luckNow.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { BAZI_WORDS, type BaziWords, type FlowNoteFacts, type PatternFacts, type RelFacts, type StrengthFacts } from './words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
@@ -66,7 +68,7 @@ export function patternFacts(a: ChartAnalysis, pillars: SimplePillar[]): Pattern
   if (!g) return null
   const month = pillars.find((p) => p.key === 'month')!
   const dm = pillars.find((p) => p.key === 'day')!.stem
-  if (g === '比肩' || g === '劫财') return { kind: 'own', branch: month.branch, zh: a.pattern.zh, god: g }
+  if (a.pattern.own) return { kind: 'own', own: a.pattern.own, branch: month.branch, zh: a.pattern.zh, god: g }
   const hidden = BRANCH_INFO[month.branch].hidden
   if (!a.pattern.revealed) return { kind: 'main', stem: hidden[0], zh: a.pattern.zh, god: g }
   const others = pillars.filter((p) => p.key !== 'day').map((p) => p.stem)
@@ -118,6 +120,7 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   const strongSide = s.label === 'Strong' || s.label === 'Very strong'
   const weakSide = s.label === 'Weak' || s.label === 'Very weak'
   const side = strongSide ? 'strong' : weakSide ? 'weak' : 'even'
+  const extreme = s.label === 'Very strong' || s.label === 'Very weak'
   const elCn = (e: Element) => `${w.element[e]} ${ELEMENT_CN[e]}`
 
   // 1. Day Master
@@ -155,7 +158,12 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
       w.balance.mix({ mix: a.elements.map((e) => ({ e: e.key, pct: e.percent })), excess, missing }),
     ],
     plainTitle: w.balance.plainTitle,
-    plain: [w.balance.plain1(side, s.season.supports), w.balance.plain2(s.favourable.slice(0, 2), s.unfavourable[0]), w.balance.plain3(side, missing)],
+    // Three paragraphs at most, so on a chart nearly all on one side the two-ways note comes in place of the last.
+    plain: [
+      w.balance.plain1(side, s.season.supports),
+      w.balance.plain2(s.favourable.slice(0, 2), s.unfavourable[0]),
+      extreme ? w.balance.plainTwoWays(s.label === 'Very strong' ? 'strong' : 'weak', s.unfavourable.slice(0, 2)) : w.balance.plain3(side, missing),
+    ],
   })
 
   // 3. Pattern
@@ -164,9 +172,9 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
     id: 'pattern',
     title: w.pattern.title,
     native: a.pattern.zh,
-    paragraphs: [w.pattern.p1(w.patternName(a.pattern.tenGod, a.pattern.en), pf ? w.patternDetail(pf) : a.pattern.detail), a.pattern.tenGod ? w.patternText[a.pattern.tenGod] : ''].filter(Boolean),
+    paragraphs: [w.pattern.p1(w.patternName(patternKey(a.pattern), a.pattern.en), pf ? w.patternDetail(pf) : a.pattern.detail), a.pattern.tenGod ? w.patternText[patternKey(a.pattern)!] : ''].filter(Boolean),
     plainTitle: w.pattern.plainTitle,
-    plain: a.pattern.tenGod ? [w.patternPlain[a.pattern.tenGod].join(' ')] : [w.pattern.plainNone],
+    plain: a.pattern.tenGod ? [w.patternPlain[patternKey(a.pattern)!].join(' ')] : [w.pattern.plainNone],
   })
 
   // 4. Ten Gods profile
@@ -313,14 +321,14 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
     })
 
   // 11. Luck pillars
-  const cur = chart.luck.pillars.find((l) => year >= l.startYear && year <= l.endYear)
+  const cur = stretchNow(chart.luck, today)
   const next = cur ? chart.luck.pillars.find((l) => l.index === cur.index + 1) : chart.luck.pillars[0]
   const lines: string[] = [w.luck.run(chart.luck.forward, chart.luck.startDate.year)]
-  if (cur) lines.push(flowLine(w, w.luck.now(cur.startYear, cur.endYear), assessPillar(cur.stem, cur.branch, simple, s), female))
-  if (next) lines.push(flowLine(w, w.luck.next(next.startYear, next.endYear), assessPillar(next.stem, next.branch, simple, s), female))
+  if (cur) lines.push(flowLine(w, w.luck.now(cur.startYear, cur.endYear + 1), assessPillar(cur.stem, cur.branch, simple, s), female))
+  if (next) lines.push(flowLine(w, w.luck.next(next.startYear, next.endYear + 1), assessPillar(next.stem, next.branch, simple, s), female))
   const all = chart.luck.pillars.map((l) => ({ l, f: assessPillar(l.stem, l.branch, simple, s) }))
-  const best = all.filter((x) => x.f.verdict === 'favourable').map((x) => w.luck.range(x.l.startYear, x.l.endYear, `${x.l.stem}${x.l.branch}`))
-  const bestPlain = all.filter((x) => x.f.verdict === 'favourable').slice(0, 4).map((x) => w.luck.range(x.l.startYear, x.l.endYear))
+  const best = all.filter((x) => x.f.verdict === 'favourable').map((x) => w.luck.range(x.l.startYear, x.l.endYear + 1, `${x.l.stem}${x.l.branch}`))
+  const bestPlain = all.filter((x) => x.f.verdict === 'favourable').slice(0, 4).map((x) => w.luck.range(x.l.startYear, x.l.endYear + 1))
   sections.push({
     id: 'luck',
     title: w.luck.title,
@@ -333,7 +341,7 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
       ...(cur
         ? (() => {
             const f = assessPillar(cur.stem, cur.branch, simple, s)
-            return [w.luck.plainNow({ start: cur.startYear, end: cur.endYear, verdict: f.verdict, themes: plainThemes(w, f, female).themes })]
+            return [w.luck.plainNow({ start: cur.startYear, end: cur.endYear + 1, verdict: f.verdict, themes: plainThemes(w, f, female).themes })]
           })()
         : []),
       ...(next
@@ -401,7 +409,7 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
       })(),
     })
 
-  const headline = w.headline({ stem: dm.stem, element: dm.element, label: s.label, pattern: w.patternName(a.pattern.tenGod, a.pattern.en), fav })
+  const headline = w.headline({ stem: dm.stem, element: dm.element, label: s.label, pattern: w.patternName(patternKey(a.pattern), a.pattern.en), fav })
   const plainHeadline = w.plainHeadline(nature, fav.slice(0, 2))
   return { system: 'bazi', headline, plainHeadline, sections }
 }

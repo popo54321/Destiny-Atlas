@@ -1,5 +1,6 @@
 // Thai astrology's words on the Compatibility page. match/words.ts and match/plainView.ts
 // take these fields into their word sets (MatchWords, MatchPlainWords).
+import { SIGN_TH } from '../../core/text/index.ts'
 import { DAY_PLANET_EN, DAY_PLANET_TH, SIGN_EN as THAI_SIGN_EN, S } from './thai.ts'
 
 export type TaksaPlace = (typeof S.TAKSA_PLACES)[number]
@@ -51,7 +52,7 @@ export const THAI_MATCH_EN: ThaiMatchWords = {
   sameDay: (head) => `${head}: the same birth day, so you think alike.`,
   pairLine: (head, th, pair) => `${head}: ${th}, the two planets are ${pair}.`,
   taksa: (me, o, place) => `In ${me}'s ทักษา, ${o}'s birth day falls on ${place} (${THAI_MATCH_EN.place[place].en}): ${o} ${THAI_MATCH_EN.place[place].text}.`,
-  signHead: (label, a, sa, b, sb) => `${label}: ${a} ${THAI_SIGN_EN[sa]} (${S.SIGN_TH[sa]}), ${b} ${THAI_SIGN_EN[sb]} (${S.SIGN_TH[sb]})`,
+  signHead: (label, a, sa, b, sb) => `${label}: ${a} ${THAI_SIGN_EN[sa]} (${SIGN_TH[sa]}), ${b} ${THAI_SIGN_EN[sb]} (${SIGN_TH[sb]})`,
   sign: {
     kum: (h) => `${h}, the same sign (กุม): alike in outlook.`,
     trikon: (h) => `${h}, in ตรีโกณ (trine, five signs apart): the easiest harmony.`,
@@ -101,5 +102,5 @@ export const THAI_MATCH_PLAIN_EN: ThaiMatchPlainWords = {
   },
   signLine: (where, kind) => `${where}, ${kind}.`,
   signTerm: (rising, sa, sb, k) =>
-    `${rising ? 'ลัคนา rising signs' : 'Moon signs (the rising sign needs both birth times)'}: ${THAI_SIGN_EN[sa]} ${S.SIGN_TH[sa]} + ${THAI_SIGN_EN[sb]} ${S.SIGN_TH[sb]}, ${SIGN_TERM[k]}`,
+    `${rising ? 'ลัคนา rising signs' : 'Moon signs (the rising sign needs both birth times)'}: ${THAI_SIGN_EN[sa]} ${SIGN_TH[sa]} + ${THAI_SIGN_EN[sb]} ${SIGN_TH[sb]}, ${SIGN_TERM[k]}`,
 }

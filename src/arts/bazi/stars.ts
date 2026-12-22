@@ -21,8 +21,8 @@ const map = (o: Record<string, string>) => o as Record<string, string>
 const NOBLEMAN = map({ 甲: '丑未', 戊: '丑未', 庚: '丑未', 乙: '子申', 己: '子申', 丙: '亥酉', 丁: '亥酉', 辛: '寅午', 壬: '巳卯', 癸: '巳卯' })
 const TAIJI = map({ 甲: '子午', 乙: '子午', 丙: '卯酉', 丁: '卯酉', 戊: '辰戌丑未', 己: '辰戌丑未', 庚: '寅亥', 辛: '寅亥', 壬: '巳申', 癸: '巳申' })
 const WENCHANG = map({ 甲: '巳', 乙: '午', 丙: '申', 丁: '酉', 戊: '申', 己: '酉', 庚: '亥', 辛: '子', 壬: '寅', 癸: '卯' })
-const LU = map({ 甲: '寅', 乙: '卯', 丙: '巳', 丁: '午', 戊: '巳', 己: '午', 庚: '申', 辛: '酉', 壬: '亥', 癸: '子' })
-const YANGREN = map({ 甲: '卯', 乙: '辰', 丙: '午', 丁: '未', 戊: '午', 己: '未', 庚: '酉', 辛: '戌', 壬: '子', 癸: '丑' })
+export const LU = map({ 甲: '寅', 乙: '卯', 丙: '巳', 丁: '午', 戊: '巳', 己: '午', 庚: '申', 辛: '酉', 壬: '亥', 癸: '子' })
+export const YANGREN = map({ 甲: '卯', 乙: '辰', 丙: '午', 丁: '未', 戊: '午', 己: '未', 庚: '酉', 辛: '戌', 壬: '子', 癸: '丑' })
 const HONGYAN = map({ 甲: '午', 乙: '申', 丙: '寅', 丁: '未', 戊: '辰', 己: '辰', 庚: '戌', 辛: '酉', 壬: '子', 癸: '申' })
 const GOLDEN_CARRIAGE = map({ 甲: '辰', 乙: '巳', 丙: '未', 丁: '申', 戊: '未', 己: '申', 庚: '戌', 辛: '亥', 壬: '丑', 癸: '寅' })
 
@@ -144,13 +144,15 @@ export function symbolicStars(pillars: SimplePillar[]): StarHit[] {
   const dayStar = (zh: string, list: string[]) => {
     if (list.includes(dp)) hits.push({ zh, en: STAR_INFO[zh].en, pillar: 'day', branch: byKey.day!.branch, from: 'day', meaning: STAR_INFO[zh].meaning })
   }
-  dayStar('魁罡', ['庚辰', '庚戌', '壬辰', '壬戌', '戊戌'])
+  // Four days only: 三命通會 on the six 壬 days, "六壬日除壬辰為魁罡", so 壬戌 is an ordinary day.
+  dayStar('魁罡', ['庚辰', '庚戌', '壬辰', '戊戌'])
   dayStar('陰差陽錯', ['丙子', '丁丑', '戊寅', '辛卯', '壬辰', '癸巳', '丙午', '丁未', '戊申', '辛酉', '壬戌', '癸亥'])
   dayStar('十惡大敗', ['甲辰', '乙巳', '丙申', '丁亥', '戊戌', '己丑', '庚辰', '辛巳', '壬申', '癸亥'])
   dayStar('孤鸞', ['乙巳', '丁巳', '辛亥', '戊申', '甲寅', '壬子', '丙午', '戊午'])
   dayStar('日德', ['甲寅', '丙辰', '戊辰', '庚辰', '壬戌'])
+  // Three hours, for a 甲 day: 三命通會, "止有三時乃癸酉己巳乙丑，此格六甲日為主". (Some books add 己 days.)
   for (const p of pillars)
-    if ((p.key === 'day' || p.key === 'hour') && ['乙丑', '己巳', '癸酉'].includes(p.stem + p.branch))
+    if (p.key === 'hour' && dm === '甲' && ['乙丑', '己巳', '癸酉'].includes(p.stem + p.branch))
       hits.push({ zh: '金神', en: STAR_INFO['金神'].en, pillar: p.key, branch: p.branch, from: p.key, meaning: STAR_INFO['金神'].meaning })
 
   const yb = byKey.year!.branch

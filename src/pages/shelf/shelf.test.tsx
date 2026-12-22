@@ -7,6 +7,7 @@ import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import { renderToStaticMarkup } from 'react-dom/server'
 import CharmsPage from '../charms/CharmsPage.tsx'
+import DreamsPage from '../dreams/DreamsPage.tsx'
 import PrayPage from '../pray/PrayPage.tsx'
 import SignsPage from '../signs/SignsPage.tsx'
 import { filterSigns, orderedReadings, signTraditions, topicCounts } from '../signs/filters.ts'
@@ -200,6 +201,51 @@ describe('Signs and everyday beliefs', () => {
     const sneeze = SIGNS.find((s) => s.id === 'sneeze')!
     expect(orderedReadings(sneeze, 'japanese')[0].tradition).toBe('japanese')
     expect(orderedReadings(sneeze, null)[0].tradition).toBe('thai')
+  })
+})
+
+const type = (text: string) => {
+  const input = box.querySelector<HTMLInputElement>('.shelf-search input')!
+  act(() => {
+    Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value')!.set!.call(input, text)
+    input.dispatchEvent(new Event('input', { bubbles: true }))
+  })
+}
+const press = (label: string) => act(() => [...box.querySelectorAll('button')].find((b) => b.textContent?.includes(label))!.click())
+
+describe('the search box (J31)', () => {
+  it('finds a dream from a sentence, and names the books that have nothing in one line', () => {
+    show(<DreamsPage />)
+    type('I was on a train')
+    expect(box.querySelectorAll('.shelf-card')).toHaveLength(1)
+    act(() => box.querySelector<HTMLElement>('.shelf-card')!.click())
+    expect(box.textContent).toContain('We found nothing on this dream in: ')
+  })
+  it('says “Did you mean” over a close spelling', () => {
+    show(<DreamsPage />)
+    type('butterlfy')
+    expect(box.querySelector('.shelf-note')?.textContent).toBe('Did you mean “butterfly”?')
+  })
+  it('says when nothing is found, offers close dreams, opens one, and clears', () => {
+    show(<DreamsPage />, 'th')
+    type('ฝันเห็นแมลงสาบ')
+    expect(box.textContent).toContain('ยังไม่มีเรื่อง “ฝันเห็นแมลงสาบ”')
+    expect([...box.querySelectorAll('.shelf-offers button')].map((b) => b.textContent)).toEqual(['🦟 แมลงวันหรือยุง', '🐜 มด', '🐛 ตะขาบ'])
+    press('ดูทั้งหมด')
+    expect(box.querySelectorAll('.shelf-card').length).toBeGreaterThan(100)
+  })
+  it('gives the helplines and no reading for a dream of being hurt', () => {
+    show(<DreamsPage />)
+    type('I was raped')
+    expect([...box.querySelectorAll('.dream-calls a')].map((a) => a.getAttribute('href'))).toEqual(['tel:1323', 'tel:1300', 'https://findahelpline.com/'])
+    expect(box.querySelector('.shelf-card')).toBeNull()
+  })
+  it('is on the Signs page too', () => {
+    show(<SignsPage />, 'th')
+    type('ตาขวากระตุก')
+    expect(box.querySelectorAll('.shelf-card')).toHaveLength(1)
+    type('qqqq')
+    expect(box.querySelectorAll('.shelf-offers button').length).toBeGreaterThan(3)
   })
 })
 

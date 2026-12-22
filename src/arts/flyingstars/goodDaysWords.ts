@@ -6,14 +6,24 @@ import { enActivity, OFFICER_EN } from '../../core/almanac/almanac.ts'
 import { addTerm, cap, joinTermed, pt, withTerm } from '../../calendar/gooddays/term.ts'
 import { BRANCH_INFO, type Branch } from '../../core/ganzhi/index.ts'
 import { PALACE_EN, STARS, type Palace, type Star } from '../../core/luoshu/index.ts'
+import { STAR_FS } from './texts.ts'
 
-export type FsStarWhy = 'ruling' | 'white' | 'scholarGood' | 'scholar' | 'quarrel' | 'robbery' | 'sickness' | 'five'
-export type FsAffliction = 'y5' | 'y2' | 'ySanSha' | 'yBreak' | 'm5' | 'm2' | 'mBreak'
+export type FsStarWhy = 'ruling' | 'celebration' | 'white' | 'scholarGood' | 'scholar' | 'quarrel' | 'robbery' | 'sickness' | 'five'
+export type FsAffliction = 'y5' | 'y2' | 'ySanSha' | 'yBreak' | 'yTaiSui' | 'm5' | 'm2' | 'mBreak' | 'mSanSha'
+/** The 20-year period (元運) a day falls in. */
+export interface FsEra {
+  period: Star
+  from: number
+  to: number
+}
 export type FsMansion = 'shengQi' | 'tianYi' | 'yanNian' | 'fuWei'
 
 export interface FlyingStarsGdWords {
   star: (s: Star) => string
-  s9: (name: string) => string
+  /** The star of the 20 years the day falls in. */
+  ruling: (name: string, era: FsEra) => string
+  /** Nine Purple when another star rules. */
+  nine: (name: string) => string
   white: (name: string) => string
   s4Good: (name: string) => string
   s4: (name: string) => string
@@ -46,7 +56,8 @@ export interface FlyingStarsGdWords {
 
 const MANSION_EN: Record<FsMansion, string> = { shengQi: '生氣 Life energy', tianYi: '天醫 Heavenly doctor', yanNian: '延年 Longevity', fuWei: '伏位 Stability' }
 const HOUR_WHY: Record<FsStarWhy, string> = {
-  ruling: 'ruling star of Period 9',
+  ruling: 'ruling star of this 20-year period',
+  celebration: 'bright star of celebrations',
   white: 'a white star',
   scholarGood: 'scholar and romance star, good for this',
   scholar: 'gentle scholar star',
@@ -57,8 +68,9 @@ const HOUR_WHY: Record<FsStarWhy, string> = {
 }
 
 export const FLYINGSTARS_GD_EN: FlyingStarsGdWords = {
-  star: (s) => `${STARS[s].ja.slice(0, 2)} ${STARS[s].en.replace(/ (Water|Earth|Wood|Metal|Fire)$/, '')}`,
-  s9: (name) => `Day star ${name}: the ruling star of Period 9 (2024–2043), bright and celebratory.`,
+  star: (s) => `${STAR_FS[s].zh.slice(0, 2)} ${STARS[s].en.replace(/ (Water|Earth|Wood|Metal|Fire)$/, '')}`,
+  ruling: (name, e) => `Day star ${name}: the ruling star of Period ${e.period} (${e.from}–${e.to}), the best visitor there is now.`,
+  nine: (name) => `Day star ${name}: bright and celebratory.`,
   white: (name) => `Day star ${name}: one of the three white stars, auspicious for most matters.`,
   s4Good: (name) => `Day star ${name}: the scholar and romance star, good for this.`,
   s4: (name) => `Day star ${name}: gentle, favours study and romance.`,
@@ -75,7 +87,7 @@ export const FLYINGSTARS_GD_EN: FlyingStarsGdWords = {
   nothing: 'The almanac says nothing is suitable today.',
   yearBreaker: (b, yb) => `歲破日 Year breaker day: the day branch ${b} clashes the year's ${yb}, the worst kind of day in the year.`,
   clashBirth: (b) => `The day clashes your birth-year branch ${b}.`,
-  affliction: { y5: 'year 五黃', y2: 'year 二黑', ySanSha: 'year 三煞', yBreak: '歲破', m5: 'month 五黃', m2: 'month 二黑', mBreak: '月破' },
+  affliction: { y5: 'year 五黃', y2: 'year 二黑', ySanSha: 'year 三煞', yBreak: '歲破', yTaiSui: '太歲', m5: 'month 五黃', m2: 'month 二黑', mBreak: '月破', mSanSha: 'month 三煞' },
   afflicted: (p, what) => `${PALACE_EN[p]} (${what.join(', ')})`,
   travelAvoid: (list) => `Afflicted directions to avoid heading towards: ${list.join('; ')}.`,
   houseAvoid: (list) => `Do not break ground, renovate or move towards: ${list.join('; ')}.`,
@@ -84,11 +96,11 @@ export const FLYINGSTARS_GD_EN: FlyingStarsGdWords = {
   slotsNote:
     'The day\'s twelve double hours (clock time) with their hourly flying star (時家紫白, rising after the winter solstice and falling after the summer one), rated by that star for this purpose, by the hour breaker (the hour that clashes the day branch) and by any clash with your birth year. There is no reliable hourly officer, so none is used.',
   hourWhy: HOUR_WHY,
-  hourStar: (s, why) => `${STARS[s].ja.slice(0, 2)} ${HOUR_WHY[why]}`,
+  hourStar: (s, why) => `${STAR_FS[s].zh.slice(0, 2)} ${HOUR_WHY[why]}`,
   hourBreaker: (b) => `hour breaker, clashes the day ${b}`,
   hourClashBirth: (b) => `clashes your birth year ${b}`,
   hourLabel: (o) => {
-    const name = `${o.branch} ${BRANCH_INFO[o.branch].animal} hour, star ${o.star} ${STARS[o.star].ja.slice(0, 2)}`
+    const name = `${o.branch} ${BRANCH_INFO[o.branch].animal} hour, star ${o.star} ${STAR_FS[o.star].zh.slice(0, 2)}`
     return o.late ? `${name} (late 子, the next day's)` : o.branch === '子' ? `${name} (early 子)` : name
   },
 }
@@ -101,9 +113,10 @@ const ziPart = (branch: Branch, part: -1 | 0 | 1, late: string) => (part === 1 ?
 /** Each Ming Gua direction's gift, in everyday words. */
 const MANSION: Record<FsMansion, string> = { shengQi: 'success', tianYi: 'health', yanNian: 'relationships', fuWei: 'calm' }
 const MANSION_ZH: Record<FsMansion, string> = { shengQi: '生氣', tianYi: '天醫', yanNian: '延年', fuWei: '伏位' }
-const FS_STAR_SHORT = (s: Star) => `${STARS[s].ja.slice(0, 2)} ${STARS[s].en.replace(/ (Water|Earth|Wood|Metal|Fire)$/, '')}`
+const FS_STAR_SHORT = (s: Star) => `${STAR_FS[s].zh.slice(0, 2)} ${STARS[s].en.replace(/ (Water|Earth|Wood|Metal|Fire)$/, '')}`
 const FS_WHY = {
-  ruling: 'the brightest star of this era',
+  ruling: 'the luckiest star of these 20 years',
+  celebration: 'a bright star, good for celebrations',
   white: 'a lucky white star',
   scholarGood: 'favours study and romance, good for this',
   scholar: 'a gentle star for study',
@@ -116,7 +129,8 @@ const FS_WHY = {
 export const FLYINGSTARS_GD_PLAIN_EN: FlyingStarsGdWords = {
   ...FLYINGSTARS_GD_EN,
   star: FS_STAR_SHORT,
-  s9: (name) => withTerm('The day’s star is the brightest one of this 20-year era: good for celebrations.', `day star ${name}, Period 9 (2024–2043)`),
+  ruling: (name, e) => withTerm('The day’s star is the luckiest one of these 20 years: good for celebrations.', `day star ${name}, Period ${e.period} (${e.from}–${e.to})`),
+  nine: (name) => withTerm('The day’s star is a bright one: good for celebrations.', `day star ${name}`),
   white: (name) => withTerm('The day’s star is one of the three lucky white stars: good for most things.', `day star ${name}`),
   s4Good: (name) => withTerm('The day’s star favours study and romance: good for this.', `day star ${name}`),
   s4: (name) => withTerm('The day’s star is a gentle one that favours study and romance.', `day star ${name}`),
@@ -131,9 +145,9 @@ export const FLYINGSTARS_GD_PLAIN_EN: FlyingStarsGdWords = {
   closeOfficer: (off) => withTerm('A “closing” day in the almanac’s 12-day cycle: poor for new starts.', off),
   yearBreaker: (b, yb) => withTerm('The worst kind of day in the year: today clashes with the year itself.', `歲破日 year breaker, ${b} 冲 ${yb}`),
   clashBirth: (b) => withTerm('Today clashes with your birth year.', `冲 ${b}`),
-  affliction: { y5: "this year's worst star", y2: "this year's sickness star", ySanSha: "this year's danger side", yBreak: 'clashes with the year', m5: "this month's worst star", m2: "this month's sickness star", mBreak: 'clashes with the month' },
+  affliction: { y5: "this year's worst star", y2: "this year's sickness star", ySanSha: "this year's danger side", yBreak: 'clashes with the year', yTaiSui: 'the side not to disturb this year', m5: "this month's worst star", m2: "this month's sickness star", mBreak: 'clashes with the month', mSanSha: "this month's danger side" },
   travelAvoid: (list) => withTerm(`Directions not to head towards: ${list.join('; ')}.`, 'afflicted directions: 五黃 二黑 三煞 歲破 月破'),
-  houseAvoid: (list) => withTerm(`Don't break ground, renovate or move towards: ${list.join('; ')}.`, 'afflicted directions: 五黃 二黑 三煞 歲破 月破'),
+  houseAvoid: (list) => withTerm(`Don't break ground, renovate or move towards: ${list.join('; ')}.`, 'afflicted directions: 太歲 五黃 二黑 三煞 歲破 月破'),
   kuaClear: (kua, ds) =>
     withTerm(`Your own lucky directions that are clear this month: ${ds.map((d) => `${PALACE_EN[d.p]} (${MANSION[d.m]})`).join(', ')}.`, `Ming Gua ${kua}: ${ds.map((d) => MANSION_ZH[d.m]).join(' ')}`),
   kuaNone: (kua) => withTerm('All your own lucky directions have a bad star on them this month.', `Ming Gua ${kua}`),
@@ -142,10 +156,10 @@ export const FLYINGSTARS_GD_PLAIN_EN: FlyingStarsGdWords = {
     '時家紫白 hourly flying stars',
   ),
   hourWhy: FS_WHY,
-  hourStar: (s, why) => withTerm(FS_WHY[why], `star ${STARS[s].ja.slice(0, 2)}`),
+  hourStar: (s, why) => withTerm(FS_WHY[why], `star ${STAR_FS[s].zh.slice(0, 2)}`),
   hourBreaker: (b) => withTerm('clashes with the day', `hour breaker, ${b}`),
   hourClashBirth: (b) => withTerm('clashes with your birth year', `冲 ${b}`),
-  hourLabel: (o) => withTerm(`${animal(o.branch)} hour${ziPart(o.branch, o.late ? 1 : 0, "late part, the next day's")}`, `${o.branch}, star ${o.star} ${STARS[o.star].ja.slice(0, 2)}`),
+  hourLabel: (o) => withTerm(`${animal(o.branch)} hour${ziPart(o.branch, o.late ? 1 : 0, "late part, the next day's")}`, `${o.branch}, star ${o.star} ${STAR_FS[o.star].zh.slice(0, 2)}`),
 }
 
 /** The Flying Stars almanac verdicts (words.ts) with their Chinese terms taken out. */

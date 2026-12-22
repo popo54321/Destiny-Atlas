@@ -68,6 +68,7 @@ export const EN: ZiweiWords = {
   palaceLabel: (p) => `${p} ${PALACE_TEXT[p].en} palace`,
   palaceRef: (p) => `${p} palace`,
   brightNote: (kind, b) => (kind === 'strong' ? ` It is ${b} here, so its good side shows easily.` : ` It is ${b} here, so its gifts take more effort to bring out.`),
+  harshNote: { tame: ', well behaved here', rough: ', at its harshest here, so take care' },
   who: (likes) => (likes.length > 1 ? `a mix of ${list(likes)}` : (likes[0] ?? 'someone shaped by circumstance')),
   gifts: (g) => (g.length > 1 ? `${g.slice(0, -1).join('; ')}, as well as ${g[g.length - 1]}` : (g[0] ?? 'adaptability')),
   areaNone: 'This area is shaped mostly by what you make of it.',

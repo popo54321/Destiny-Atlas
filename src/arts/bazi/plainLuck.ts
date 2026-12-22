@@ -47,7 +47,7 @@ export function plainFacts(f: FlowAssessment, s: StrengthResult): PlainFacts {
   const byKind = new Map<EventKind, Set<PillarKey>>()
   const shaken = new Set(f.relations.filter((r) => r.type === 'fan-yin').flatMap((r) => r.with))
   for (const r of f.relations) {
-    const kind = KIND_OF[r.type] ?? (r.tone === 'harmony' ? 'help' : undefined)
+    const kind = KIND_OF[r.type] ?? (r.tone === 'harmony' && (r.type === 'six-combine' || !s.unfavourable.includes(r.note as Element)) ? 'help' : undefined)
     if (!kind) continue
     // A full stem-and-branch clash already says it all for that pillar.
     const areas = (r.with as PillarKey[]).filter((k) => kind === 'shake' || !(shaken.has(k) && (kind === 'change' || kind === 'disagree')))

@@ -60,7 +60,7 @@ export const ASIA_PLACES: Place[] = [
     askFor: ['luck', 'protection', 'health'],
     why: b(
       'The temple dates from 1563 and holds the city pillar. People come for wishes of every kind, and to ask a question with a small Buddha image that is lifted from its cushion.',
-      'วัดสร้างเมื่อ พ.ศ. 2106 เป็นที่ตั้งเสาหลักเมือง คนมาขอพรได้ทุกเรื่อง และมาเสี่ยงทายกับพระองค์เล็กที่ยกขึ้นจากหมอน',
+      'วัดสร้างเมื่อ พ.ศ. 2106 เป็นที่ตั้งเสาหลักเมือง คนมาขอพรได้ทุกเรื่อง และมาเสี่ยงทายด้วยการยกพระพุทธรูปองค์เล็กขึ้นจากหมอน',
     ),
     howToPray: [b('Ask a monk for a blessing in the front room if you like.', 'ถ้าต้องการ ขอให้พระในห้องด้านหน้าผูกแขนให้พร'), b('Think of your question or wish and lift the small Buddha off its cushion three times.', 'ตั้งคำถามหรือคำขอในใจ แล้วยกพระองค์เล็กขึ้นจากหมอน 3 ครั้ง'), b('People say that if it feels right, the wish will be granted.', 'เชื่อกันว่าถ้ารู้สึกว่าใช่ คำขอจะสมหวัง')],
     offerings: [b('Bananas, coconuts, flowers, incense and candles, sold at the entrance.', 'กล้วย มะพร้าว ดอกไม้ ธูป และเทียน มีขายหน้าวัด'), b('When a wish comes true, people come back with more offerings to say thanks.', 'เมื่อสมหวัง คนจะกลับมาถวายของแก้บน')],
@@ -304,9 +304,9 @@ export const ASIA_PLACES: Place[] = [
     askFor: ['luck', 'love', 'protection', 'health'],
     why: b(
       'The temple’s saying is “what you ask for, you get” (有求必應). It is the first stop for many Thai visitors to Hong Kong, who ask for luck and love and ward off a bad year with the 60 gods of the year (Tai Sui).',
-      'คำขวัญของวัดคือ "ขออะไรได้อย่างนั้น" (有求必應) เป็นที่แรกที่คนไทยไปฮ่องกงต้องแวะ นิยมขอโชคลาภ ความรัก และแก้ชงกับเทพไท่ส่วย 60 องค์',
+      'คำขวัญของวัดคือ "ขออะไรได้อย่างนั้น" (有求必應) เป็นที่แรกที่คนไทยไปฮ่องกงต้องแวะ นิยมขอโชคลาภ ความรัก และแก้ชงกับเทพไท้ส่วย 60 องค์',
     ),
-    howToPray: [b('Light 3 sticks of incense and pray at the main altar, kneeling if you like.', 'จุดธูป 3 ดอก ไหว้หน้าแท่นบูชาหลัก จะคุกเข่าก็ได้'), b('To ask a question, shake the cup of fortune sticks (kau cim) until one falls out, then take its number to a reader.', 'ถ้าอยากถาม ให้เขย่ากระบอกเซียมซีจนไม้หล่นออกมาหนึ่งอัน แล้วนำเลขไปให้คนแปล'), b('In the Tai Sui hall, write your name and birth date on paper, pray to the god of your year, and sweep the paper down from your head 13 times before dropping it in the box.', 'ที่โถงไท่ส่วย เขียนชื่อและวันเกิดลงกระดาษ ไหว้เทพประจำปีของตัวเอง แล้วปัดกระดาษจากศีรษะลงมา 13 ครั้ง ก่อนหย่อนลงตู้')],
+    howToPray: [b('Light 3 sticks of incense and pray at the main altar, kneeling if you like.', 'จุดธูป 3 ดอก ไหว้หน้าแท่นบูชาหลัก จะคุกเข่าก็ได้'), b('To ask a question, shake the cup of fortune sticks (kau cim) until one falls out, then take its number to a reader.', 'ถ้าอยากถาม ให้เขย่ากระบอกเซียมซีจนไม้หล่นออกมาหนึ่งอัน แล้วนำเลขไปให้คนแปล'), b('In the Tai Sui hall, write your name and birth date on paper, pray to the god of your year, and sweep the paper down from your head 13 times before dropping it in the box.', 'ที่โถงไท้ส่วย เขียนชื่อและวันเกิดลงกระดาษ ไหว้เทพประจำปีของตัวเอง แล้วปัดกระดาษจากศีรษะลงมา 13 ครั้ง ก่อนหย่อนลงตู้')],
     offerings: [b('3 sticks of incense, fruit and flowers.', 'ธูป 3 ดอก ผลไม้ และดอกไม้')],
     etiquette: [TEMPLE_DRESS, QUIET],
     visitNote: b('Open 7.00 to 17.00, and all night on Chinese New Year’s Eve. Next to Wong Tai Sin MTR. Check before you go.', 'เปิด 07.00–17.00 น. คืนก่อนตรุษจีนเปิดทั้งคืน ติดสถานี MTR หวังต้าเซียน ควรเช็กก่อนไป'),
@@ -501,7 +501,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'korea',
     region: b('Gyeongsan, near Daegu', 'เมืองคยองซาน ใกล้แทกู'),
-    deity: b('A 4-metre stone Medicine Buddha on a mountain peak, wearing a flat stone like a hat', 'พระไภษัชยคุรุหินสูง 4 เมตร บนยอดเขา มีแผ่นหินแบนบนศีรษะเหมือนหมวก'),
+    deity: b('A 4-metre stone Medicine Buddha on a mountain peak, wearing a flat stone like a hat', 'พระไภษัชยคุรุหินสูง 4 เมตร บนยอดเขา มีแผ่นหินแบนบนพระเศียรเหมือนหมวก'),
     askFor: ['study', 'health'],
     why: b(
       'People believe this Buddha answers one heartfelt prayer. Before Korea’s university entrance exam (수능), parents and students climb up to pray for a good result.',

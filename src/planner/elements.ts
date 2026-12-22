@@ -4,6 +4,8 @@
 //   《五行大義》 by 蕭吉 (Sui dynasty, about 594), with the in-between directions from the elements of the
 //   eight trigrams (後天八卦: 巽 Wood, 坤 and 艮 Earth, 乾 Metal).
 // - Shapes and the kinds of place and object are the feng shui reading of the same table (形 by element).
+// - An element's direction is a side of town or of a room to use. Which way to face, sit and sleep is
+//   settled by the Gua directions, so a direction that is bad for the person is never printed as one to face.
 // - The kinds of work are a modern Chinese custom (行業五行), not a classical rule, and the card says so.
 // - The four good directions come from the person's Gua number (命卦, Eight Mansions 八宅), as the
 //   Flying Stars art already works them out.
@@ -12,6 +14,8 @@ import type { Element } from '../core/ganzhi/index.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
 import { STEM_INFO } from '../core/ganzhi/index.ts'
 import { ELEMENT_COLOURS, ELEMENT_NAME } from '../arts/bazi/lucky.ts'
+import { andList } from '../core/text/index.ts'
+import { thaiList } from '../i18n/thai.ts'
 import type { Tr } from '../i18n/lang.ts'
 import type { Swatch } from '../lucky/lucky.ts'
 import type { MansionStar } from '../arts/flyingstars/flyingstars.ts'
@@ -22,6 +26,8 @@ export interface ElementUse {
   name: Tr
   colours: Swatch[]
   directions: Tr
+  /** The same directions as compass points; the centre is not one. */
+  sides: Palace[]
   places: Tr
   objects: Tr
   shapes: Tr
@@ -31,6 +37,7 @@ export interface ElementUse {
 const USE: Record<Element, Omit<ElementUse, 'element' | 'name' | 'colours'>> = {
   Wood: {
     directions: { en: 'East and south-east', th: 'ตะวันออก และตะวันออกเฉียงใต้' },
+    sides: ['E', 'SE'],
     places: { en: 'Parks and gardens, rooms with plants and wooden furniture, bookshops and schools', th: 'สวนสาธารณะ ห้องที่มีต้นไม้และเฟอร์นิเจอร์ไม้ ร้านหนังสือ และโรงเรียน' },
     objects: { en: 'Living plants, wooden things, books and paper', th: 'ต้นไม้จริง ของที่ทำจากไม้ หนังสือ และกระดาษ' },
     shapes: { en: 'Tall and long: columns and stripes', th: 'ทรงสูงและยาว เช่น เสาและลายทาง' },
@@ -38,6 +45,7 @@ const USE: Record<Element, Omit<ElementUse, 'element' | 'name' | 'colours'>> = {
   },
   Fire: {
     directions: { en: 'South', th: 'ใต้' },
+    sides: ['S'],
     places: { en: 'Bright, sunny rooms, busy lively places, stages and kitchens', th: 'ห้องสว่างที่แดดส่อง ที่ที่คึกคักมีคนเยอะ เวที และห้องครัว' },
     objects: { en: 'Lamps and warm light, candles, screens and electronics', th: 'โคมไฟและแสงไฟโทนอุ่น เทียน จอและเครื่องใช้ไฟฟ้า' },
     shapes: { en: 'Triangles and points', th: 'สามเหลี่ยมและทรงแหลม' },
@@ -45,6 +53,7 @@ const USE: Record<Element, Omit<ElementUse, 'element' | 'name' | 'colours'>> = {
   },
   Earth: {
     directions: { en: 'The centre of the room, north-east and south-west', th: 'กลางห้อง ตะวันออกเฉียงเหนือ และตะวันตกเฉียงใต้' },
+    sides: ['NE', 'SW'],
     places: { en: 'Quiet, steady places close to the ground: a ground floor, a home, open land', th: 'ที่สงบ มั่นคง และติดดิน เช่น ชั้นล่าง บ้าน และที่ดินโล่ง' },
     objects: { en: 'Pottery and ceramics, stones and crystals', th: 'เครื่องปั้นดินเผา เซรามิก หิน และคริสตัล' },
     shapes: { en: 'Squares and flat, low shapes', th: 'สี่เหลี่ยมจัตุรัส ทรงแบนและเตี้ย' },
@@ -52,6 +61,7 @@ const USE: Record<Element, Omit<ElementUse, 'element' | 'name' | 'colours'>> = {
   },
   Metal: {
     directions: { en: 'West and north-west', th: 'ตะวันตก และตะวันตกเฉียงเหนือ' },
+    sides: ['W', 'NW'],
     places: { en: 'Tidy, orderly offices, banks, cool clean rooms', th: 'ออฟฟิศที่เป็นระเบียบ ธนาคาร และห้องที่สะอาดและเย็น' },
     objects: { en: 'Metal things, coins, a clock, bells, round objects', th: 'ของที่ทำจากโลหะ เหรียญ นาฬิกา กระดิ่ง และของทรงกลม' },
     shapes: { en: 'Round and oval', th: 'ทรงกลมและวงรี' },
@@ -59,6 +69,7 @@ const USE: Record<Element, Omit<ElementUse, 'element' | 'name' | 'colours'>> = {
   },
   Water: {
     directions: { en: 'North', th: 'เหนือ' },
+    sides: ['N'],
     places: { en: 'Near water (a river, the sea, a pool), quiet and cool places', th: 'ใกล้น้ำ เช่น แม่น้ำ ทะเล สระน้ำ และที่ที่เงียบและเย็น' },
     objects: { en: 'A small fountain or a fish tank, glass, mirrors', th: 'น้ำพุเล็กๆ หรือตู้ปลา ของแก้ว และกระจก' },
     shapes: { en: 'Wavy and free-flowing', th: 'ทรงคลื่นและรูปทรงอิสระ' },
@@ -75,6 +86,7 @@ const MANSION_USE: Record<'shengQi' | 'tianYi' | 'yanNian' | 'fuWei', Tr> = {
   yanNian: { en: 'love and getting on with people', th: 'ความรักและความสัมพันธ์' },
   fuWei: { en: 'calm, study and sleep', th: 'ความสงบ การเรียน และการนอน' },
 }
+const GOOD = Object.keys(MANSION_USE) as (keyof typeof MANSION_USE & MansionStar)[]
 const MANSION_TERM: Record<keyof typeof MANSION_USE, string> = { shengQi: '生氣', tianYi: '天醫', yanNian: '延年', fuWei: '伏位' }
 
 export interface GoodDirection {
@@ -85,6 +97,8 @@ export interface GoodDirection {
 
 export interface ElementGuide {
   dayMaster: ElementUse
+  /** The element's sides that are also among the person's good directions, so fine to face; null when none is, or without a Gua. */
+  faceToo: (u: ElementUse) => Tr | null
   helps: ElementUse[]
   less: ElementUse[]
   /** The Gua number and its four good directions, best first. */
@@ -99,12 +113,16 @@ export function elementGuide(p: GdPerson): ElementGuide {
   const kua = p.kua
   return {
     dayMaster: elementUse(dm),
+    faceToo: (u) => {
+      const both = kua ? u.sides.filter((s) => GOOD.some((m) => kua.dirs[m] === s)) : []
+      return both.length ? { en: andList(both.map((s) => PALACE_EN[s])), th: thaiList(both.map((s) => PALACE_TH[s])) } : null
+    },
     helps: p.strength.favourable.slice(0, 2).map(elementUse),
     less: p.strength.unfavourable.slice(0, 1).map(elementUse),
     gua: kua
       ? {
           number: kua.kua,
-          directions: (Object.keys(MANSION_USE) as (keyof typeof MANSION_USE & MansionStar)[]).map((m) => ({ use: MANSION_USE[m], direction: dirName(kua.dirs[m]), term: MANSION_TERM[m] })),
+          directions: GOOD.map((m) => ({ use: MANSION_USE[m], direction: dirName(kua.dirs[m]), term: MANSION_TERM[m] })),
         }
       : undefined,
   }

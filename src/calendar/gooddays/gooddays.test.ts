@@ -121,6 +121,39 @@ describe('Japanese', () => {
     expect(r.grade).toBe('Avoid')
     expect(text(r)).toContain('不成就日')
   })
+  it('bars a wedding on 28 Feb 2027, 仏滅 on Japan’s calendar though a 天赦日', () => {
+    const r = day('ninestar', '2027-02-28', 'wedding')
+    expect(r.grade).toBe('Avoid')
+    expect(text(r)).toContain('仏滅')
+  })
+  it('leads with the reason that earned the grade', () => {
+    // 9 January 2027: 先勝, but the day is good for a business because of 一粒万倍日.
+    expect(day('ninestar', '2027-01-09', 'business').reasons[0]).toContain('一粒万倍日')
+    const r = day('ninestar', '2026-12-16', 'business')
+    expect(r.reasons[0]).toContain('天赦日')
+    expect(r.best).toMatch(/^any time, but around noon/)
+  })
+  it('names a direction for a day trip only when the month or the year is against it', () => {
+    // 29 April 2027 for a 1994-04-15 birth: west is 五黄殺, east 暗剣殺 and north-west 月破 that month.
+    const r = day('ninestar', '2027-04-29', 'travel')
+    expect(r.reasons.find((x) => x.startsWith('Lucky directions'))).toBe('Lucky directions to travel towards today: south-east.')
+    const w = r.warnings.find((x) => x.startsWith('For a day trip only'))!
+    for (const d of ['west', 'east', 'north-west']) expect(w).toContain(`${d} (bad for you this month`)
+    expect(r.best).toContain('south-east')
+    expect(r.best).not.toContain('west')
+    expect(day('ninestar', '2027-04-29', 'emigrate').warnings.join()).not.toContain('day trip')
+  })
+  it('puts off digging in the no-digging spells, and only advises for other house work', () => {
+    // 大犯土 25 February to 3 March 2026 (koyomi8.com).
+    expect(text(day('ninestar', '2026-02-26', 'groundbreaking'))).toContain('no digging')
+    expect(text(day('ninestar', '2026-02-26', 'renovation'))).toContain('indoor work is fine')
+    expect(text(day('ninestar', '2026-02-26', 'wedding'))).not.toContain('犯土')
+  })
+  it('reads the day officers for building and moving only', () => {
+    expect(text(day('ninestar', '2027-01-01', 'move'))).toContain('十二直 定')
+    expect(text(day('ninestar', '2027-01-01', 'renovation'))).toContain('says not to build')
+    expect(text(day('ninestar', '2027-01-01', 'wedding'))).not.toContain('十二直')
+  })
 })
 
 describe('Korean', () => {

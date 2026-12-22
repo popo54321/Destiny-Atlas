@@ -37,6 +37,7 @@ const S = {
   thairathNine: src('Why Do Thai People Favor the Number 9? The Auspicious Number of Progress', 'Thairath Online', 'https://en.thairath.co.th/horoscope/belief/2946737', 2026),
   kitamakura: src('北枕', 'Wikipedia (Japanese)', 'https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9E%95'),
   sleepFoundation: src('Best Direction to Sleep', 'Sleep Foundation', 'https://www.sleepfoundation.org/sleeping-positions/best-direction-to-sleep', 2025),
+  guaBed: src('Discover Your Lucky Feng Shui Directions for Better Living', 'LoveToKnow', 'https://www.lovetoknow.com/home/design-decor/how-find-your-lucky-feng-shui-directions'),
   sanookWest: src('ทำไมคนโบราณห้ามนอนหันหัวไปทางทิศตะวันตก? แล้วในทางวิทยาศาสตร์เห็นด้วยหรือไม่?', 'Sanook', 'https://www.sanook.com/news/9835866/', 2025),
   sanookOmens: src('ลางบอกเหตุ ตามความเชื่อโบราณ', 'Sanook', 'https://www.sanook.com/horoscope/2425/', 2009),
 }
@@ -203,10 +204,10 @@ export const HOME_SIGNS: readonly Sign[] = [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'Don’t sleep with your head to the west: it is the way of the sunset and of the life after death, and people fear bad luck from the spirits of the dead.', th: 'ห้ามนอนหันหัวไปทางทิศตะวันตก เพราะเป็นทิศพระอาทิตย์ตกและทิศของโลกหลังความตาย คนโบราณกลัวจะโชคร้ายจากวิญญาณคนตาย' } },
       { tradition: 'japanese', tone: 'bad', meaning: { en: 'Don’t sleep with your head to the north (北枕): the dead are laid that way, as the Buddha lay, head to the north and face to the west, when he died.', th: 'ห้ามนอนหันหัวไปทางทิศเหนือ (北枕) เพราะเป็นท่าวางศพ ตามท่าที่พระพุทธเจ้าทรงหันพระเศียรไปทางทิศเหนือและหันพระพักตร์ไปทางทิศตะวันตกตอนปรินิพพาน' } },
       { tradition: 'indian', tone: 'bad', meaning: { en: 'Vastu, the Indian art of building, advises against sleeping with your head to the north, said to bring poor sleep and headaches. East is best, then south.', th: 'วาสตุ ศาสตร์การสร้างบ้านของอินเดีย ห้ามนอนหันหัวไปทางทิศเหนือ เชื่อว่าจะนอนไม่หลับและปวดหัว ทิศตะวันออกดีที่สุด รองลงมาคือทิศใต้' } },
-      { tradition: 'chinese', tone: 'good', meaning: { en: 'Feng shui, by contrast, counts head to the north as the best way to sleep.', th: 'ส่วนฮวงจุ้ยกลับถือว่าหันหัวไปทางทิศเหนือดีที่สุด' } },
+      { tradition: 'chinese', tone: 'mixed', meaning: { en: 'In feng shui it depends on you: your birth year gives your own health direction, and that is the way to point your head. The Lucky home page shows yours, under “Your good directions”. Some writers say north is best for everyone, but for about half of people it is one of their bad directions.', th: 'ฮวงจุ้ยว่าขึ้นกับแต่ละคน ปีเกิดบอกทิศสุขภาพประจำตัว ให้หันหัวไปทางนั้น ดูทิศของคุณได้ที่หน้าบ้านมงคล หัวข้อ "ทิศดีของคุณ" บางตำราว่าทิศเหนือดีที่สุดสำหรับทุกคน แต่คนราวครึ่งหนึ่งมีทิศเหนือเป็นทิศไม่ดี' } },
     ],
     known: { en: 'There is no clear scientific evidence that the way you face in bed affects your health.', th: 'ยังไม่มีหลักฐานทางวิทยาศาสตร์ที่ชัดเจนว่าทิศที่นอนมีผลต่อสุขภาพ' },
-    sources: [S.sanookWest, S.kitamakura, S.sleepFoundation],
+    sources: [S.sanookWest, S.kitamakura, S.sleepFoundation, S.guaBed],
   },
   {
     id: 'broken-comb',

@@ -21,15 +21,15 @@ export const THAI_PLACES: Place[] = [
     region: b('Ratchaprasong, Bangkok', 'แยกราชประสงค์ กรุงเทพฯ'),
     address: '494 Ratchadamri Rd, Lumphini, Pathum Wan, Bangkok 10330',
     at: { lat: 13.7443, lng: 100.5404 },
-    deity: b('Phra Phrom, the Thai form of the Hindu god Brahma, with four faces', 'ท้าวมหาพรหม (พระพรหม) มีสี่หน้า'),
+    deity: b('Phra Phrom, the Thai form of the Hindu god Brahma, with four faces', 'ท้าวมหาพรหม (พระพรหม) มีสี่พักตร์'),
     askFor: ['work', 'money', 'luck', 'love', 'health', 'children', 'visa', 'house'],
     why: b(
       'The shrine went up in 1956 while the Erawan Hotel was being built, after accidents on the site. It is one of the busiest shrines in Bangkok. People say each face looks after something different: the first work and study, the second money and property, the third health, love and family, the fourth luck and children. People going to the United States on a work and travel visa also pray here before the visa interview.',
-      'ตั้งขึ้นในปี พ.ศ. 2499 ตอนสร้างโรงแรมเอราวัณ หลังเกิดอุบัติเหตุในที่ก่อสร้างหลายครั้ง เป็นศาลที่คนไปไหว้มากที่สุดแห่งหนึ่งในกรุงเทพฯ เชื่อกันว่าแต่ละหน้าดูแลคนละเรื่อง หน้าแรกการงานและการเรียน หน้าที่สองเงินทองและบ้านที่ดิน หน้าที่สามสุขภาพ คู่ครอง และครอบครัว หน้าที่สี่โชคลาภและการมีลูก คนที่จะไปทำงานที่อเมริกาแบบ Work and Travel ก็นิยมมาไหว้ขอพรก่อนสัมภาษณ์วีซ่า',
+      'ตั้งขึ้นในปี พ.ศ. 2499 ตอนสร้างโรงแรมเอราวัณ หลังเกิดอุบัติเหตุในที่ก่อสร้างหลายครั้ง เป็นศาลที่คนไปไหว้มากที่สุดแห่งหนึ่งในกรุงเทพฯ เชื่อกันว่าแต่ละพักตร์ดูแลคนละเรื่อง พักตร์แรกการงานและการเรียน พักตร์ที่สองเงินทองและบ้านที่ดิน พักตร์ที่สามสุขภาพ คู่ครอง และครอบครัว พักตร์ที่สี่โชคลาภและการมีลูก คนที่จะไปทำงานที่อเมริกาแบบ Work and Travel ก็นิยมมาไหว้ขอพรก่อนสัมภาษณ์วีซ่า',
     ),
     howToPray: [
       b('Buy a set of incense, candles and flowers at the stall by the gate.', 'ซื้อชุดธูปเทียนดอกไม้ที่ซุ้มข้างประตู'),
-      b('Start at the front face, then walk round clockwise and pray at all four faces.', 'เริ่มไหว้หน้าแรก (ด้านหน้า) แล้วเดินวนตามเข็มนาฬิกาให้ครบทั้งสี่หน้า'),
+      b('Start at the front face, then walk round clockwise and pray at all four faces.', 'เริ่มไหว้พักตร์แรก (ด้านหน้า) แล้วเดินวนตามเข็มนาฬิกาให้ครบทั้งสี่พักตร์'),
       b('Say your name, what you ask for, and what you will give back if the wish comes true.', 'บอกชื่อ เรื่องที่ขอ และสิ่งที่จะแก้บนถ้าสมหวัง'),
     ],
     offerings: [
@@ -81,8 +81,8 @@ export const THAI_PLACES: Place[] = [
       'คนมาขอให้พระพิฆเนศช่วยขจัดอุปสรรคเรื่องงานและการเรียน ศาลนี้ตั้งขึ้นที่สี่แยกเพราะเคยเกิดอุบัติเหตุบ่อย เพื่อเตือนใจคนใช้รถใช้ถนน คนที่จะไปทำงานที่อเมริกาแบบ Work and Travel ก็นิยมมาไหว้ขอพรก่อนสัมภาษณ์วีซ่า',
     ),
     howToPray: [
-      b('Put your garland at Ganesha’s feet and ask for one thing.', 'วางพวงมาลัยที่เท้าพระพิฆเนศ แล้วขอพรเรื่องเดียว'),
-      b('Stroke his feet three times, then stroke the rat (his mount) three times.', 'ลูบเท้าองค์พระ 3 ครั้ง แล้วลูบตัวหนู (พาหนะของท่าน) 3 ครั้ง'),
+      b('Put your garland at Ganesha’s feet and ask for one thing.', 'ถวายพวงมาลัยแทบพระบาทพระพิฆเนศ แล้วขอพรเรื่องเดียว'),
+      b('Stroke his feet three times, then stroke the rat (his mount) three times.', 'ลูบพระบาทพระพิฆเนศ 3 ครั้ง แล้วลูบหนูมุสิกะ พาหนะของท่าน 3 ครั้ง'),
       b('Cover one of the rat’s ears and whisper your wish into the other.', 'ปิดหูหนูข้างหนึ่ง แล้วกระซิบคำขอที่หูอีกข้าง'),
     ],
     offerings: [
@@ -130,7 +130,7 @@ export const THAI_PLACES: Place[] = [
     howToPray: [
       b('Take off your shoes at the entrance.', 'ถอดรองเท้าก่อนเข้า'),
       b('Light nine sticks of incense and pray to the god you have come to see.', 'จุดธูป 9 ดอก แล้วไหว้เทพองค์ที่ตั้งใจมาขอ'),
-      b('Hand your offerings to the priest. He may give you blessed food (prasad) to take away.', 'ส่งของถวายให้พราหมณ์ อาจได้ของที่ผ่านพิธี (ประสาท) กลับไป'),
+      b('Hand your offerings to the priest. He may give you blessed food (prasad) to take away.', 'ส่งของถวายให้พราหมณ์ อาจได้ของมงคลที่ถวายองค์เทพแล้ว (ปรสาท) กลับไป'),
     ],
     offerings: [
       b('Flowers, garlands, coconuts, milk, fruit and Indian milk sweets.', 'ดอกไม้ พวงมาลัย มะพร้าว นม ผลไม้ และขนมนมแบบอินเดีย'),
@@ -151,7 +151,7 @@ export const THAI_PLACES: Place[] = [
     askFor: ['work', 'protection', 'court', 'money', 'children'],
     why: b(
       'People come to ask for promotion and luck, to ward off a bad year (แก้ชง, mostly around Chinese New Year) and for help in court cases. Couples who want a baby come together on the 15th day of the first Chinese month.',
-      'คนมาขอให้เจริญในหน้าที่การงาน ขอโชคลาภ แก้ชง (ส่วนใหญ่ช่วงตรุษจีน) และขอเรื่องคดีความ คู่ที่อยากมีลูกจะมาขอด้วยกันในวันหงวนเซียว (15 ค่ำ เดือนอ้าย ตามปฏิทินจีน)',
+      'คนมาขอให้เจริญในหน้าที่การงาน ขอโชคลาภ แก้ชง (ส่วนใหญ่ช่วงตรุษจีน) และขอเรื่องคดีความ คู่ที่อยากมีลูกจะมาขอด้วยกันในวันง่วนเซียว (ขึ้น 15 ค่ำ เดือน 1 จีน)',
     ),
     howToPray: [
       b('Light the pair of red candles and the incense, pray, and put them where the staff show you.', 'จุดเทียนแดงคู่และธูป อธิษฐาน แล้วปักตามจุดที่ศาลกำหนด'),
@@ -232,7 +232,7 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Charoen Krung Road, Chinatown, Bangkok', 'ถนนเจริญกรุง เยาวราช กรุงเทพฯ'),
     address: '423 Charoen Krung Rd, Pom Prap Sattru Phai, Bangkok',
-    deity: b('Guanyin and many other Chinese gods, including Tai Sui, the god of the year, and A-Pua, who protects small children', 'เจ้าแม่กวนอิม และเทพจีนอีกหลายองค์ เช่น ไท่ส่วยเอี๊ยะ (เทพประจำปี) และองค์อาพั้ว ผู้ดูแลเด็ก'),
+    deity: b('Guanyin and many other Chinese gods, including Tai Sui, the god of the year, and A-Pua, who protects small children', 'เจ้าแม่กวนอิม และเทพจีนอีกหลายองค์ เช่น ไท้ส่วยเอี๊ย (เทพประจำปี) และองค์อาพั้ว ผู้ดูแลเด็ก'),
     askFor: ['protection', 'money', 'children'],
     why: b(
       'The best-known place in Bangkok to ward off a bad year (แก้ชง) when your Chinese zodiac clashes with the year. Traders also come for business luck, especially at Chinese New Year, and couples ask A-Pua for a baby.',
@@ -240,7 +240,7 @@ export const THAI_PLACES: Place[] = [
     ),
     howToPray: [
       b('To ward off a bad year: write your name, age, birth date and time and zodiac year on the red form, and buy an offering set.', 'แก้ชง: เขียนชื่อ อายุ วันเดือนปีเวลาเกิด และปีนักษัตร ลงในใบสีแดง แล้วซื้อชุดของไหว้'),
-      b('Light three sticks of incense before Tai Sui and ask for protection.', 'จุดธูป 3 ดอก ไหว้ไท่ส่วยเอี๊ยะ ขอให้คุ้มครอง'),
+      b('Light three sticks of incense before Tai Sui and ask for protection.', 'จุดธูป 3 ดอก ไหว้ไท้ส่วยเอี๊ย ขอให้คุ้มครอง'),
       b('Pass the offering set round your body 12 times, then leave it in front of the god. It is burned at the end of the year.', 'วนชุดของไหว้รอบตัว 12 รอบ แล้ววางไว้หน้าองค์เทพ ทางวัดจะเผาตอนปลายปี'),
     ],
     offerings: [b('The temple’s own offering sets.', 'ชุดของไหว้ที่วัดจัดไว้'), b('For A-Pua: red-dyed boiled duck eggs, pomegranate twigs and baby clothes. People say she opens for this only on days 1 to 7 of the seventh Chinese month.', 'ของไหว้อาพั้ว ไข่เป็ดต้มย้อมแดง กิ่งทับทิม และเสื้อผ้าเด็ก ว่ากันว่าเปิดให้ขอลูกเฉพาะวันที่ 1–7 เดือน 7 ตามปฏิทินจีน')],
@@ -255,7 +255,7 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Sichon, Nakhon Si Thammarat', 'อ.สิชล จ.นครศรีธรรมราช'),
     address: '36/1 Tambon Chalong, Sichon, Nakhon Si Thammarat',
-    deity: b('Ai Khai, the spirit of a young boy in a wooden statue. Stories differ: a pupil of Luang Pu Thuat left to guard the temple, or a local boy who drowned', 'ไอ้ไข่ ดวงวิญญาณเด็กชายที่สิงในรูปไม้แกะ เรื่องเล่ามีหลายแบบ บ้างว่าเป็นลูกศิษย์หลวงปู่ทวดที่เฝ้าวัด บ้างว่าเป็นเด็กในพื้นที่ที่จมน้ำ'),
+    deity: b('Ai Khai, the spirit of a young boy in a wooden statue. Stories differ: a pupil of Luang Pu Thuat left to guard the temple, or a local boy who drowned', 'ไอ้ไข่ ดวงวิญญาณเด็กชายที่เชื่อกันว่าสถิตอยู่ในรูปไม้แกะสลัก เรื่องเล่ามีหลายแบบ บ้างว่าเป็นลูกศิษย์หลวงปู่ทวดที่เฝ้าวัด บ้างว่าเป็นเด็กในพื้นที่ที่จมน้ำ'),
     askFor: ['luck', 'money', 'work'],
     why: b(
       'Villagers first asked Ai Khai to find lost cattle, and people say the animals came back. Now people from all over Thailand ask for lottery luck, money and success in trade.',
@@ -321,7 +321,7 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Sukhumvit 77 (On Nut), Bangkok', 'ซอยสุขุมวิท 77 (อ่อนนุช) กรุงเทพฯ'),
     address: 'Sukhumvit 77, Soi On Nut 7, Suan Luang, Bangkok',
-    deity: b('Mae Nak, the ghost of a young woman who died in childbirth, from Thailand’s best-known ghost story', 'แม่นาค วิญญาณหญิงสาวที่ตายทั้งกลม จากเรื่องผีที่คนไทยรู้จักดีที่สุด'),
+    deity: b('Mae Nak, the ghost of a young woman who died in childbirth, from Thailand’s best-known ghost story', 'แม่นาค หรือย่านาค หญิงสาวในตำนานที่เสียชีวิตพร้อมลูกในครรภ์'),
     askFor: ['love', 'children', 'luck', 'protection'],
     why: b(
       'People ask Mae Nak for love, an easy birth, a baby and luck. Many also come to ask that a son or husband is not picked in the military draft.',
@@ -376,13 +376,13 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Chakkraphong Road, Banglamphu, Bangkok', 'ถนนจักรพงษ์ บางลำพู กรุงเทพฯ'),
     address: 'Banglamphu, Phra Nakhon, Bangkok',
-    deity: b('The main Buddha image of the chapel, and a statue of the Prince of the Front Palace under King Rama I', 'พระประธานในพระอุโบสถ และพระบรมรูปสมเด็จพระบวรราชเจ้ามหาสุรสิงหนาท'),
+    deity: b('The main Buddha image of the chapel, and a statue of the Prince of the Front Palace under King Rama I', 'พระประธานในพระอุโบสถ และพระบวรราชานุสาวรีย์ สมเด็จพระบวรราชเจ้ามหาสุรสิงหนาท'),
     askFor: ['court', 'work'],
     why: b(
       'The name means “the temple of winning the war”, so people come when they want to win: a court case, a dispute, a contest or a job against rivals.',
       'ชื่อวัดแปลว่าชนะสงคราม คนจึงมาขอให้ชนะ ทั้งคดีความ ข้อพิพาท การแข่งขัน และการชิงงานกับคู่แข่ง',
     ),
-    howToPray: [NAMO, b('Before the main Buddha: 3 sticks of incense, a candle and a lotus.', 'ไหว้พระประธาน ธูป 3 ดอก เทียน 1 เล่ม ดอกบัว 1 ดอก'), b('Before the prince’s statue: 5 sticks of incense, a candle and a lotus.', 'ไหว้พระบรมรูปสมเด็จพระบวรราชเจ้าฯ ธูป 5 ดอก เทียน 1 เล่ม ดอกบัว 1 ดอก')],
+    howToPray: [NAMO, b('Before the main Buddha: 3 sticks of incense, a candle and a lotus.', 'ไหว้พระประธาน ธูป 3 ดอก เทียน 1 เล่ม ดอกบัว 1 ดอก'), b('Before the prince’s statue: 5 sticks of incense, a candle and a lotus.', 'ถวายสักการะพระบวรราชานุสาวรีย์ ธูป 5 ดอก เทียน 1 เล่ม ดอกบัว 1 ดอก')],
     offerings: [b('Incense, candles and lotuses.', 'ธูป เทียน และดอกบัว')],
     etiquette: [TEMPLE_DRESS, QUIET],
     visitNote: b('Next to Khao San Road. Check the hours before you go.', 'อยู่ติดถนนข้าวสาร ควรเช็กเวลาก่อนไป'),
@@ -504,7 +504,7 @@ export const THAI_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Mueang Nan, Nan', 'อ.เมือง จ.น่าน'),
-    deity: b('The Buddha images of the cross-shaped chapel, and the famous mural of Pu Man Ya Man, a couple whispering', 'พระประธานจตุรมุขในพระอุโบสถ และจิตรกรรมปู่ม่านย่าม่าน ภาพกระซิบรักที่มีชื่อเสียง'),
+    deity: b('The Buddha images of the cross-shaped chapel, and the famous mural of Pu Man Ya Man, a couple whispering', 'พระประธานจตุรทิศ พระพุทธรูปสี่องค์หันพระพักตร์ออกสี่ทิศในพระอุโบสถ และจิตรกรรมปู่ม่านย่าม่าน ภาพกระซิบรักที่มีชื่อเสียง'),
     askFor: ['love'],
     why: b(
       'The mural of a man whispering in a woman’s ear is known as “the whisper of love”. Couples come to ask for a love that lasts.',
@@ -672,7 +672,7 @@ export const THAI_PLACES: Place[] = [
     askFor: ['protection', 'luck', 'visa'],
     why: b(
       'A royal temple where several kings were ordained as monks. People come to ask for a life without obstacles and to strengthen their luck. Thai students going abroad pray here for a clear head when making decisions.',
-      'พระอารามหลวงที่พระมหากษัตริย์หลายพระองค์เคยผนวช คนมาขอให้ชีวิตไม่มีอุปสรรค และเสริมดวง นักศึกษาไทยที่จะไปต่างประเทศนิยมมาขอให้มีสติ ตัดสินใจได้ดี',
+      'พระอารามหลวงที่พระมหากษัตริย์หลายพระองค์เคยทรงผนวช คนมาขอให้ชีวิตไม่มีอุปสรรค และเสริมดวง นักศึกษาไทยที่จะไปต่างประเทศนิยมมาขอให้มีสติ ตัดสินใจได้ดี',
     ),
     howToPray: [NAMO, THREE_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
@@ -686,7 +686,7 @@ export const THAI_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Doi Suthep, Chiang Mai', 'ดอยสุเทพ จ.เชียงใหม่'),
-    deity: b('A golden chedi said to hold half of a shoulder-bone relic of the Buddha', 'พระธาตุเจดีย์สีทอง เชื่อกันว่าบรรจุพระบรมสารีริกธาตุส่วนกระดูกไหล่'),
+    deity: b('A golden chedi said to hold half of a shoulder-bone relic of the Buddha', 'พระธาตุเจดีย์สีทอง เชื่อกันว่าบรรจุพระบรมสารีริกธาตุส่วนพระอังสา (ไหล่)'),
     askFor: ['luck', 'health'],
     why: b(
       'Legend says a white elephant carried the relic up the mountain, trumpeted three times and died, and the temple was built there. It is the birth-year chedi for people born in the Year of the Goat, who come to pay respect for luck in life.',

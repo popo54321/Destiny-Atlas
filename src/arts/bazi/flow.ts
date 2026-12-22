@@ -50,8 +50,15 @@ export function assessPillar(stem: Stem, branch: Branch, natal: SimplePillar[], 
       score -= 1
     } else if (r.tone === 'tension') {
       score -= touchesDay ? 1 : 0.5
+    } else if (r.type === 'six-combine') {
+      // Two branches that get on: a small plus, when it is the person's own (day) branch.
+      if (touchesDay) score += 0.5
     } else if (r.tone === 'harmony') {
-      score += touchesDay ? 0.5 : 0.25
+      // A frame or a stem pair brings the element it forms, so it helps or hurts as that element does.
+      const el = r.note as Element
+      const w = r.type === 'three-harmony' || r.type === 'directional' ? 1 : touchesDay ? 0.5 : 0.25
+      if (strength.favourable.includes(el)) score += w
+      else if (strength.unfavourable.includes(el)) score -= w
     }
   }
   const verdict: Verdict = score >= 1.5 ? 'favourable' : score <= -1.5 ? 'challenging' : 'mixed'

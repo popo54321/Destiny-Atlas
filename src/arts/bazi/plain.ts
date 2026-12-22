@@ -2,6 +2,7 @@
 // No art terms, no Chinese script, no percentages: these are read by people
 // who have never seen a birth chart. The detailed text keeps the terms.
 import type { Element, Stem, TenGod } from '../../core/ganzhi/index.ts'
+import type { PatternKey } from './pattern.ts'
 import type { PillarKey } from './pillars.ts'
 import type { Verdict } from './flow.ts'
 import { DAY_MASTER } from './texts.ts'
@@ -49,7 +50,8 @@ export const POLARITY_PLAIN = {
   Yin: 'You tend to work quietly and subtly, shaping things from the inside.',
 } as const
 
-export const PATTERN_PLAIN: Record<TenGod, string[]> = {
+export const PATTERN_PLAIN: Record<PatternKey, string[]> = {
+  jie: ['You are capable and sociable, and used to sharing and competing with the people around you.', 'A trade or role that is clearly your own suits you. Keep your money separate from friends and partners.'],
   比肩: ['You are self-made and independent.', 'You do best running your own show or as a trusted specialist, with a clear goal to aim your strength at.'],
   劫财: ['You are fierce, competitive and brave, and you do well under pressure.', 'Roles with real responsibility suit you. Guard your money from snap decisions.'],
   食神: ['You are talented, easy-going and expressive.', 'Creative work, food or teaching suit you, and what you enjoy can turn into income.'],

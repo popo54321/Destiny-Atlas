@@ -64,3 +64,12 @@
 .adjust-sheet .shelf-picker select { min-height: 2.75rem; }
 .shelf-card { min-height: 2.75rem; }
 .shelf-detail > .btn { min-height: 2.75rem; }
+
+/* The search box, the line over its results and the "nothing found" card (ROADMAP J31). */
+.shelf-search input { width: 100%; min-width: 0; min-height: 2.75rem; box-sizing: border-box; padding: 0.5rem 0.7rem; font: inherit; color: var(--text); border: 2px solid var(--moo-pink-mid); border-radius: 12px; background: var(--card); }
+.shelf-search input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.shelf-note { margin: 0; font-weight: 600; }
+.shelf-notfound { display: grid; gap: 0.6rem; justify-items: start; }
+.shelf-notfound p, .shelf-notfound h3 { margin: 0; overflow-wrap: anywhere; }
+.shelf-offers { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.shelf-offers .btn, .shelf-notfound > .btn { min-height: 2.75rem; }

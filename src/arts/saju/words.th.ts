@@ -10,7 +10,7 @@ import { BRANCH_TTI, GROUP_KO, STAGE_KO, elKo, godKo, gzKo, stageKo } from './ko
 import type { FlowLink, SajuRelation } from './relations.ts'
 import type { Shinsal12, ShinsalBasis, ShinsalNote } from './sinsal.ts'
 import { PILLAR_KO } from './chart.ts'
-import type { LuckLine, SajuWords, Season } from './words.types.ts'
+import type { LuckLine, SajuWords, Season, YearRole } from './words.types.ts'
 
 const list = thaiList
 
@@ -31,6 +31,12 @@ const pk = (k: PillarKey) => `${PILLAR_KO[k].ko} (${PILLAR[k]})`
 const ANIMAL: Record<Branch, string> = {
   子: 'ชวด (หนู)', 丑: 'ฉลู (วัว)', 寅: 'ขาล (เสือ)', 卯: 'เถาะ (กระต่าย)', 辰: 'มะโรง (งูใหญ่)', 巳: 'มะเส็ง (งูเล็ก)',
   午: 'มะเมีย (ม้า)', 未: 'มะแม (แพะ)', 申: 'วอก (ลิง)', 酉: 'ระกา (ไก่)', 戌: 'จอ (หมา)', 亥: 'กุน (หมู)',
+}
+const animal = (b: Branch) => ANIMAL[b].split(' ')[0]
+
+/** What each of the five is to you, for one year's stem or branch. */
+const ROLE_YEAR: Record<YearRole, string> = {
+  yong: '용신 (ธาตุที่ช่วยคุณที่สุด)', hui: '희신 (ตัวช่วยของธาตุนั้น)', gi: '기신 (ธาตุที่ไม่ถูกกับคุณ)', gu: '구신 (ธาตุที่ไปเลี้ยงตัวที่ไม่ถูกกับคุณ)', han: '한신 (ธาตุกลางๆ ไม่ดีไม่ร้าย)',
 }
 
 const MONTH = ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
@@ -337,7 +343,7 @@ const ELEMENT_PLAIN: Record<Element, { word: string; gist: string }> = {
   Metal: { word: 'ทอง', gist: 'ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด' },
   Water: { word: 'น้ำ', gist: 'การพักผ่อน การทบทวนตัวเอง และการปล่อยไปตามจังหวะ' },
 }
-const energy = (e: Element) => `พลังธาตุ${ELEMENT_PLAIN[e].word} (${ELEMENT_PLAIN[e].gist})`
+const energy = (e: Element) => `ธาตุ${ELEMENT_PLAIN[e].word} (${ELEMENT_PLAIN[e].gist})`
 
 const BODY_PLAIN: Record<Element, string> = { Wood: 'ตับและตา', Fire: 'หัวใจและการไหลเวียนเลือด', Earth: 'กระเพาะและการย่อย', Metal: 'ปอดและผิว', Water: 'ไตและกระดูก' }
 
@@ -533,7 +539,7 @@ export const TH: SajuWords = {
   seunLine: (y, gender) => {
     const sj = y.samjae ? ` เป็นปี ${y.samjae} (三災) ของคุณ` : ''
     const rel = y.links.length ? ` ${flowRels(y.links).join(' ')}` : ''
-    return `${y.year} ${gzKo(y.stem, y.branch)} ปี ${BRANCH_TTI[y.branch]} (세는나이 ${y.ageKorean}): ${godKo(y.stemGod)} บน ${godKo(y.branchGod)} ก้านหมายถึง${godText(y.stemGod, gender)} กิ่งหมายถึง${godText(y.branchGod, gender)} 12운성 ${stageKo(y.stage)} 12신살 ${y.byYear} (ตามกิ่งปี) โดยรวม ${VERDICT_KO[y.verdict]}${sj}${rel}`
+    return `${y.year} ปี${animal(y.branch)} (${BRANCH_TTI[y.branch]}띠, ${gzKo(y.stem, y.branch)}) (세는나이 ${y.ageKorean}): ${godKo(y.stemGod)} บน ${godKo(y.branchGod)} ก้านหมายถึง${godText(y.stemGod, gender)} กิ่งหมายถึง${godText(y.branchGod, gender)} 12운성 ${stageKo(y.stage)} 12신살 ${y.byYear} (ตามกิ่งปี) โดยรวม ${VERDICT_KO[y.verdict]}${sj}${rel}`
   },
   relDetail,
   flowRels: (_relations, links) => flowRels(links),
@@ -544,7 +550,7 @@ export const TH: SajuWords = {
     p1: (pillars) =>
       `ซาจู (사주 "สี่เสา") คือชื่อเกาหลีของดวงสี่เสา (ปาจื่อ) เสาของคุณคือ ${pillars} หมอดูเกาหลีเรียกก้านวันว่า 일간 (日干 "เจ้าชะตา") ซึ่งแทนตัวคุณ อักษรตัวอื่นทั้งหมดอ่านเทียบกับตัวนี้ในฐานะ 십성 (十星 สิบเทพ)`,
     p2: (o) => `일간 ของคุณคือ ${o.char} ${o.ko} ธาตุ${EL[o.el]}${o.yang ? 'หยาง' : 'หยิน'} ${elKo(o.el)} เปรียบได้กับ${o.image} ${o.nature}`,
-    p3: (o) => `ตามปฏิทินซาจู คุณเกิดปี${ANIMAL[o.branch].split(' ')[0]} (${o.tti}띠, ${o.branch}) ปฏิทินนี้เริ่มปีใหม่ที่ 입춘 (立春 วันเริ่มฤดูใบไม้ผลิ ราว 4 กุมภาพันธ์) ไม่ใช่ที่ 설날`,
+    p3: (o) => `ตามปฏิทินซาจู คุณเกิดปี${animal(o.branch)} (${o.tti}띠, ${o.branch}) ปฏิทินนี้เริ่มปีใหม่ที่ 입춘 (立春 วันเริ่มฤดูใบไม้ผลิ ราว 4 กุมภาพันธ์) ไม่ใช่ที่ 설날`,
     plain1: (image, nature) => `ลึก ๆ แล้วคุณเหมือน${image} ${nature}`,
     plain2: (b) => `ตามปีเกิด คุณเกิดปี${ANIMAL[b]} ศาสตร์นี้เริ่มปีใหม่ราวต้นเดือนกุมภาพันธ์ ไม่ใช่ 1 มกราคม`,
     noTime: 'ไม่ทราบเวลาเกิด จึงข้ามส่วนที่พูดถึงลูกและชีวิตช่วงบั้นปลาย',
@@ -614,14 +620,20 @@ export const TH: SajuWords = {
       `วิธี 조후 (調候 ปรับอากาศ): 궁통보감 (窮通寶鑑) ให้ ${y.johu.join(' ')} สำหรับ 일간 ${f.dm} ที่เกิดเดือน ${f.month} (${SEASON[f.season]}) ตัวแรกคือ ${stemEl(y.johu[0])}${y.johu[1] ? ` และตัวช่วยคือ ${stemEl(y.johu[1])}` : ''}`,
     reasoning: (y, f) => [
       y.method === '조후'
-        ? `เกิด${SEASON[f.season]} อากาศมาก่อน หมอดูเกาหลีให้ 조후 (調候 ปรับร้อนหนาว) นำหน้า 억부 เมื่ออากาศสุดขั้ว 용신 จึงเป็น ${el(f.johuEl)}`
-        : `เกิด${SEASON[f.season]} อากาศไม่สุดขั้ว 억부 จึงเป็นตัวกำหนด 용신 (${el(y.eokbu)}) ส่วน 조후 ใช้ตรวจทาน`,
+        ? `เกิด${SEASON[f.season]} และในดวงมี${el(y.yongsin)} แค่ ${y.climate.percent}% ดวงจึงไม่มีอะไรช่วย${y.yongsin === 'Fire' ? 'ให้อุ่นขึ้น' : 'ให้เย็นลง'} กรณีนี้ 조후 (調候 ปรับร้อนหนาว) มาก่อน 억부 용신 จึงเป็น ${el(y.yongsin)}`
+        : y.climate.element && y.climate.onList
+          ? `เกิด${SEASON[f.season]} แต่ในดวงมี${el(y.climate.element)} อยู่แล้ว ${y.climate.percent}% ช่วย${y.climate.element === 'Fire' ? 'ให้อุ่น' : 'ให้เย็น'}ได้ 억부 จึงเป็นตัวกำหนด 용신 (${el(y.eokbu)}) ส่วน 조후 ใช้เช็กอีกที`
+          : y.climate.element
+            ? `เกิด${SEASON[f.season]} แต่ 궁통보감 ไม่ได้ให้ใช้${el(y.climate.element)} กับ 일간 และเดือนนี้ 억부 จึงเป็นตัวกำหนด 용신 (${el(y.eokbu)}) ส่วน 조후 ใช้เช็กอีกที`
+            : `เกิด${SEASON[f.season]} อากาศไม่สุดขั้ว 억부 จึงเป็นตัวกำหนด 용신 (${el(y.eokbu)}) ส่วน 조후 ใช้เช็กอีกที`,
       f.agree === 'same'
         ? `ทั้งสองวิธีชี้ไปที่ ${el(y.eokbu)} จึงเลือกเป็น 용신 ได้อย่างมั่นใจ`
         : f.agree === 'list'
           ? `รายการของ 조후 ก็มี ${el(y.eokbu)} อยู่ด้วย สองวิธีจึงเห็นตรงกันในสาระ`
           : `สองวิธีไม่ตรงกัน (억부 ${el(y.eokbu)} กับ 조후 ${el(f.johuEl)}) หมอดูต้องชั่งว่าความต้องการไหนเร่งกว่า แอปนี้ทำตามกฎข้างบน`,
-      'จาก 용신 ได้อีกสี่ธาตุตามมา 희신 (喜神 ตัวช่วย) คือธาตุที่เลี้ยง 용신 기신 (忌神 ตัวร้าย) คือธาตุที่โจมตี 용신 구신 (仇神 ศัตรู) คือธาตุที่เลี้ยง 기신 และ 한신 (閑神 ตัวว่าง) คือธาตุที่เหลือ',
+      y.flooded
+        ? `ปกติ 희신 (喜神 ตัวช่วย) คือ${el(y.flooded)} เพราะเลี้ยง 용신 แต่ในดวงมีมากเกินไปแล้ว จึงให้${el(y.huisin)} เป็นตัวช่วยแทน และให้${el(y.flooded)} เป็น 구신 (仇神 ศัตรู) ส่วน${el(y.gisin)} โจมตี 용신 จึงเป็น 기신 (忌神 ตัวร้าย) และ${el(y.hansin)} เป็น 한신 (閑神 ตัวว่าง)`
+        : 'จาก 용신 ได้อีกสี่ธาตุตามมา 희신 (喜神 ตัวช่วย) คือธาตุที่เลี้ยง 용신 기신 (忌神 ตัวร้าย) คือธาตุที่โจมตี 용신 구신 (仇神 ศัตรู) คือธาตุที่เลี้ยง 기신 และ 한신 (閑神 ตัวว่าง) คือธาตุที่เหลือ',
     ],
     summary: (y) =>
       `용신 ของคุณคือ ${el(y.yongsin)} 희신 คือ ${el(y.huisin)} 기신 คือ ${el(y.gisin)} 구신 คือ ${el(y.gusin)} และ 한신 คือ ${el(y.hansin)} ช่วงเวลา สถานที่ และผู้คนที่นำ 용신 และ 희신 มา มักไปได้ดี ส่วนที่นำ 기신 และ 구신 มา ต้องระวังมากขึ้น`,
@@ -727,31 +739,35 @@ export const TH: SajuWords = {
     ages: 'เรื่องอายุ: ตั้งแต่มิถุนายน 2023 เกาหลีเปลี่ยนมาใช้ 만 나이 (อายุสากล นับจากวันเกิด) ในทางกฎหมายและราชการ แต่ตำราเก่าและแอป 만세력 จำนวนมากยังระบุ 대운 ด้วย 세는나이 (อายุแบบเกาหลี เกิดมานับหนึ่ง และเพิ่มอีกหนึ่งทุกปีใหม่) ซึ่งสูงกว่าหนึ่งหรือสองปี ด้านล่างให้ไว้ทั้งสองแบบ',
     current: (o) => `ตอนนี้คุณอยู่ใน 대운 ${o.gz} (${o.start} ถึง ${o.end}): ${VERDICT_KO[o.verdict]}`,
     bullet: (p, gender) =>
-      `${p.startYear} ถึง ${p.endYear}, 만 ${p.ageMan} / 세는나이 ${p.ageKorean}: ${gzKo(p.stem, p.branch)} ${godKo(p.stemGod)} บน ${godKo(p.branchGod)} ${stageKo(p.stage)} ก้านหมายถึง${godText(p.stemGod, gender)} กิ่งหมายถึง${godText(p.branchGod, gender)} ${VERDICT_KO[p.verdict]}${p.links.length ? ` ${flowRels(p.links).join(' ')}` : ''}`,
+      `${p.startYear} ถึง ${p.endYear + 1}, 만 ${p.ageMan} / 세는나이 ${p.ageKorean}: ${gzKo(p.stem, p.branch)} ${godKo(p.stemGod)} บน ${godKo(p.branchGod)} ${stageKo(p.stage)} ก้านหมายถึง${godText(p.stemGod, gender)} กิ่งหมายถึง${godText(p.branchGod, gender)} ${VERDICT_KO[p.verdict]}${p.links.length ? ` ${flowRels(p.links).join(' ')}` : ''}`,
     plainIntro: 'ชีวิตเดินเป็นบทละสิบปี แต่ละบทมีบรรยากาศของตัวเอง',
-    plainCurrent: (p) => `ตั้งแต่ ${p.startYear} ถึง ${p.endYear} คุณอยู่ในบทที่${VERDICT_PLAIN[p.verdict]} เรื่องเด่นคือ${GOD_PLAIN[p.stemGod]} ${CHAPTER_TIP[p.verdict]}`,
+    plainCurrent: (p) => `ตั้งแต่ ${p.startYear} ถึง ${p.endYear + 1} คุณอยู่ในบทที่${VERDICT_PLAIN[p.verdict]} เรื่องเด่นคือ${GOD_PLAIN[p.stemGod]} ${CHAPTER_TIP[p.verdict]}`,
     plainNext: (p, cur) => `บท${cur ? 'ถัดไป' : 'แรก'}เริ่มปี ${p.startYear} ดู${VERDICT_PLAIN[p.verdict]} และนำ${GOD_PLAIN[p.stemGod]}มาให้`,
   },
   year: {
     title: (t, y) => `${t ? 'ปีนี้' : 'ปีหน้า'}: ${y}`,
     plainTitle: (t, y) => `${t ? 'ปีนี้' : 'ปีหน้า'}ของคุณ (${y})`,
     p1: (s, g) =>
-      `${s.year} เป็นปี ${gzKo(s.stem, s.branch)} (${BRANCH_TTI[s.branch]}띠) นับจาก 입춘 ก้านฟ้าของปีเป็น ${godKo(s.stemGod)} ของคุณ (${godText(s.stemGod, g)}) และกิ่งดินเป็น ${godKo(s.branchGod)} (${godText(s.branchGod, g)})`,
+      `${s.year} เป็นปี${animal(s.branch)} (${BRANCH_TTI[s.branch]}띠, ${gzKo(s.stem, s.branch)}) นับจาก 입춘 ก้านฟ้าของปีเป็น ${godKo(s.stemGod)} ของคุณ (${godText(s.stemGod, g)}) และกิ่งดินเป็น ${godKo(s.branchGod)} (${godText(s.branchGod, g)})`,
     p2: (s) => `일간 ของคุณอยู่ในช่วง ${stageKo(s.stage)}: ${STAGE_TEXT[s.stage]} ตาม 12신살 เป็นปี ${s.byYear} ของคุณ (${SHINSAL12_TEXT[s.byYear]})`,
     p3: (rels) => (rels.length ? `กับดวงของคุณ: ${rels.join(' ')}` : 'ไม่รวมหรือปะทะแรง ๆ กับเสาใดของคุณ'),
     p4: (o) =>
-      `${o.brings === 'yong' ? `นำ 용신 ${el(o.y.yongsin)} ของคุณมา เป็นผลดีจริง ๆ` : o.brings === 'gi' ? `นำ 기신 ${el(o.y.gisin)} ของคุณมา จึงควรค่อย ๆ ไป` : 'ไม่ใช่ทั้ง 용신 และ 기신 ของคุณ'} โดยรวม: ${VERDICT_KO[o.verdict]}`,
+      `ก้านฟ้าของปีนำ ${el(o.stem.element)} มา เป็น ${ROLE_YEAR[o.stem.role]} ส่วนกิ่งดินนำ ${el(o.branch.element)} มา เป็น ${ROLE_YEAR[o.branch.role]}${o.clash.length ? ` และชน (충) กับ${list(o.clash.map((k) => pk(k)))}ของคุณ` : ''} โดยรวม: ${VERDICT_KO[o.verdict]}`,
     samjae: (kind) => `เป็นปี ${kind} (三災 วงรอบเคราะห์สามปี) ของคุณ ระวังเรื่องเสี่ยง สัญญา และการเดินทางในปีนั้น แต่ไม่ต้องกลัว`,
     plain1: (s) => `${s.year} นำ${GOD_PLAIN[s.stemGod]}มา โดยมี${GOD_PLAIN[s.branchGod]}อยู่ข้างใต้`,
-    plain2: (v, b) =>
-      `โดยรวมดู${VERDICT_PLAIN[v]} ${YEAR_TIP[v]}${b === 'yong' ? ' ยังนำพลังที่ปรับสมดุลให้คุณมาด้วย เป็นผลดีจริง ๆ' : b === 'gi' ? ' ยังนำพลังที่คุณรับมือได้ไม่ค่อยดีมาด้วย จึงควรค่อย ๆ ไป' : ''}`,
+    plain2: (v, y) => {
+      const good = y.good.length ? ` ${v === 'challenging' ? 'ที่ยังพอช่วยได้คือ' : 'ตัวช่วยของปีนี้คือ'}${list(y.good.map(energy))} ซึ่งช่วยปรับสมดุลให้คุณ` : ''
+      const areas = y.clash.length ? list(y.clash.map((k) => AREA_PLAIN[k])) : ''
+      const bad = y.bad.length ? ` ที่ต้องระวังคือ${list(y.bad.map(energy))} ซึ่งไม่ถูกกับดวงคุณ${areas ? ` และปีนี้ยังชนกับเรื่อง${areas}` : ''}` : areas ? ` ที่ต้องระวังคือปีนี้ชนกับเรื่อง${areas}` : ''
+      return `โดยรวมดู${VERDICT_PLAIN[v]} ${YEAR_TIP[v]}${good}${bad}`
+    },
     plainSamjae: 'ตามความเชื่อพื้นบ้านเกาหลี ปีดังกล่าวยังเป็นหนึ่งในสามปีที่ต้องระวังของคุณ ระวังดีลเสี่ยง สัญญา และการเดินทางเป็นพิเศษ แต่ไม่ต้องกลัว',
   },
   years: {
     title: 'อีกไม่กี่ปีข้างหน้า',
     plainTitle: 'ปีที่จะมาถึง',
     p1: (o) =>
-      `삼재 (三災 "สามเคราะห์") เป็นความเชื่อพื้นบ้านที่คนเกาหลียังเช็กกันมาก ว่าทุกสิบสองปี แต่ละกลุ่มนักษัตรจะมีสามปีที่ต้องระวัง สำหรับปี ${o.tti} (${o.branch}) ของคุณคือปี ${list(o.sam.map((b) => `${b.tti} (${b.branch})`))}: 들삼재 (ขาเข้า) 눌삼재 (ขาอยู่) และ 날삼재 (ขาออก) ปฏิทินเกาหลีส่วนใหญ่นับจาก 입춘 บางฉบับนับจาก 설날`,
+      `삼재 (三災 "สามเคราะห์") เป็นความเชื่อพื้นบ้านที่คนเกาหลียังเช็กกันมาก ว่าทุกสิบสองปี แต่ละกลุ่มนักษัตรจะมีสามปีที่ต้องระวัง สำหรับคนเกิดปี${animal(o.branch)} (${o.tti}띠, ${o.branch}) อย่างคุณคือปี${list(o.sam.map((b) => `${animal(b.branch)} (${b.tti}, ${b.branch})`))}: 들삼재 (ขาเข้า) 눌삼재 (ขาอยู่) และ 날삼재 (ขาออก) ปฏิทินเกาหลีส่วนใหญ่นับจาก 입춘 บางฉบับนับจาก 설날`,
     p2: (next) => `ปี 삼재 รอบถัดไปของคุณ: ${list(next.map((x) => `${x.year} ${x.kind}`))}`,
     plainGood: (ys) => `ปีที่สดใสข้างหน้าคือ ${list(ys)} เก็บแผนใหญ่ไว้ทำช่วงนั้น`,
     plainNone: (n) => `ในอีก ${n} ปีข้างหน้า ไม่มีปีไหนที่ง่ายเป็นพิเศษ ความพยายามอย่างสม่ำเสมอจึงคุ้มกว่าการเสี่ยงก้อนใหญ่`,

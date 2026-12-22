@@ -30,6 +30,19 @@ export interface StrengthFacts {
 
 export type Season = 'hot' | 'cold' | 'spring' | 'autumn'
 
+/** What an element is to a chart: 용신, 희신, 기신, 구신 or 한신. */
+export type YearRole = 'yong' | 'hui' | 'gi' | 'gu' | 'han'
+
+/** Why a year is easy or hard, as facts. */
+export interface YearWhy {
+  stem: { element: Element; role: YearRole }
+  branch: { element: Element; role: YearRole }
+  good: Element[]
+  bad: Element[]
+  /** Pillars the year's branch clashes with. */
+  clash: PillarKey[]
+}
+
 /** How the 용신 was chosen, as facts. */
 export interface YongsinFacts {
   strong: boolean
@@ -259,10 +272,10 @@ export interface SajuWords {
     p1: (s: SeunYear, gender: string) => string
     p2: (s: SeunYear) => string
     p3: (relations: string[]) => string
-    p4: (o: { brings: 'yong' | 'gi' | null; y: Yongsin; verdict: Verdict }) => string
+    p4: (o: Pick<YearWhy, 'stem' | 'branch' | 'clash'> & { verdict: Verdict }) => string
     samjae: (kind: string) => string
     plain1: (s: SeunYear) => string
-    plain2: (verdict: Verdict, brings: 'yong' | 'gi' | null) => string
+    plain2: (verdict: Verdict, why: YearWhy) => string
     plainSamjae: string
   }
   years: {

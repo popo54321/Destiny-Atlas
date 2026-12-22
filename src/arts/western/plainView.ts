@@ -28,7 +28,7 @@ export interface WesternViewWords {
 
 const EN: WesternViewWords = {
   title: ['Your birth chart', 'natal chart'],
-  noTime: 'No birth time, so the parts of life (houses) and how you come across (the rising sign) are left out, and the Moon may be a few degrees off.',
+  noTime: 'No birth time, so the parts of life (houses) and how you come across (the rising sign) are left out, and the Moon is given as the stretch it covered that day, with its links to the other planets left out.',
   noPlace: 'Add your birth place to see the parts of life (houses) and how you come across (the rising sign).',
   rising: ['How you come across', 'rising sign, Ascendant'],
   career: ['Where your career points', 'Midheaven, MC'],
@@ -54,7 +54,7 @@ const EN: WesternViewWords = {
 
 const TH: WesternViewWords = {
   title: ['ดวงกำเนิดของคุณ', 'ดวงกำเนิดแบบตะวันตก'],
-  noTime: 'ไม่มีเวลาเกิด จึงไม่แสดงเรือน (เรื่องต่างๆ ในชีวิต) และลัคนา (บุคลิกที่คนอื่นเห็น) และดาวจันทร์อาจคลาดไปไม่กี่องศา',
+  noTime: 'ไม่มีเวลาเกิด จึงไม่แสดงเรือน (เรื่องต่างๆ ในชีวิต) และลัคนา (บุคลิกที่คนอื่นเห็น) ส่วนดาวจันทร์บอกเป็นช่วงที่เดินผ่านในวันนั้น และไม่ได้ใส่มุมกับดาวอื่น',
   noPlace: 'ใส่สถานที่เกิด จึงจะเห็นเรือน (เรื่องต่างๆ ในชีวิต) และลัคนา (บุคลิกที่คนอื่นเห็น)',
   rising: ['บุคลิกที่คนอื่นเห็น', 'ลัคนา'],
   career: ['ทิศทางการงาน', 'จุดกลางฟ้า MC'],
