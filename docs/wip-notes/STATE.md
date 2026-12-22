@@ -75,8 +75,8 @@ The batches were squash-merged, so git doesn't see that these branches already h
 
 ### J43 Places to pray
 - **Branch:** `wip-j43`. A finished-looking commit (ad5281e) and a small one made at the stop.
-- **There:** search, gods to choose by, fuller entries, how to give thanks, and new places in India, Nepal, Myanmar, Japan, Korea and others.
-- **Left:** no report and no notes exist. Check against the job's line in ROADMAP (it also asks for Sri Lanka). Type check clean, tests not run. The Thai texts have had no cultural check. HANDOVER and ROADMAP text still to write.
+- **There:** search, gods to choose by, fuller entries, how to give thanks, and new places in India, Nepal, Sri Lanka, Myanmar, Japan, Korea and others.
+- **Left:** no report and no notes exist. Check against the job's line in ROADMAP. Type check clean, tests not run. The Thai texts have had no cultural check. HANDOVER and ROADMAP text still to write.
 
 ### J44 Small arts, and J45 토정비결
 - **Branch:** `wip-integ4`.
