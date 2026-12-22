@@ -1,5 +1,7 @@
 # Region 4: Africa and Madagascar
 
+> **Read this with its checks.** [Source check 4](check-sources-4.md) and the [culture check](check-culture.md) correct parts of this report, and some sizes below were cut. Where they differ, the check is right. The results are in the [summary](README.md).
+
 Research only, December 2026. Nothing here has been built. Every link was opened for this file unless it is marked "not opened". Paper sources I could not open are named so that someone can find them later.
 
 How sources are marked:

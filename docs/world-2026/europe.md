@@ -1,5 +1,7 @@
 # Region 5: Europe
 
+> **Read this with its checks.** [Source check 2](check-sources-2.md) and the [culture check](check-culture.md) correct parts of this report, and some sizes below were cut. Where they differ, the check is right. The results are in the [summary](README.md).
+
 Researched 22 December 2026 for job J50, from `docs/world-expansion.md`. Notes only: nothing in the app was changed.
 
 "Opened" below means the page or book text was read for this report. "Not opened" means it was only seen in a search result or named by another source. Worked examples are marked as the source's own or as made up here. Thai names marked † are suggestions made for this report, not names found in use, and need checking by the Thai writer.

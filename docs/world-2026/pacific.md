@@ -1,5 +1,7 @@
 # Region 7: the Pacific
 
+> **Read this with its checks.** [Source check 3](check-sources-3.md) and the [culture check](check-culture.md) correct parts of this report, and some sizes below were cut. Where they differ, the check is right. The results are in the [summary](README.md).
+
 Researched 22 December 2026. "Opened" means I read the page or document myself. "Not opened" means I saw it only in a search result or quoted inside another source, so nobody should build on it yet. Sources are paraphrased. Thai names marked (proposed) are mine and need the Thai writer.
 
 ## Summary

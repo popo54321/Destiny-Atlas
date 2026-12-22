@@ -1,5 +1,7 @@
 # Region 1: South-East Asia, Tibet and Mongolia
 
+> **Read this with its checks.** [Source check 1](check-sources-1.md) and the [culture check](check-culture.md) correct parts of this report, and some sizes below were cut. Where they differ, the check is right. The results are in the [summary](README.md).
+
 Researched 22 December 2026 from `docs/world-expansion.md`. Notes only: nothing in the app was changed.
 
 "Opened" means the page or paper was read for this report. "Not opened" means it was only seen in a search result or named by another source. Each worked example is marked as the source's own or as made up here. Thai names marked † are suggestions, not names found in use, and need checking by the Thai writer.

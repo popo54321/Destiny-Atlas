@@ -1,5 +1,7 @@
 # Middle East: Mesopotamian, Jewish, Arabic, Turkish and Anatolian traditions
 
+> **Read this with its checks.** [Source check 2](check-sources-2.md) and the [culture check](check-culture.md) correct parts of this report, and some sizes below were cut. Where they differ, the check is right. The results are in the [summary](README.md).
+
 Research for `docs/world-expansion.md`, region 3, December 2026. Nothing here has been built.
 
 "Opened" means I read the page or the relevant part of the book. Anything marked **not opened** was only seen as a search result, a footnote or a refused link. Thai names marked "suggested" are my wording and need a Thai reader's check. Worked examples marked "my example" use a date I picked.
@@ -42,7 +44,7 @@ Two findings affect any decision:
 
 The table compares three versions, all credited to Imam Ja'far al-Sadiq:
 
-- **Long**: Ibn Tawus, *al-Durūʿ al-wāqiya*, chapter 19. The birth lines come from here.
+- **Long**: Ibn Tawus, *al-Durūʿ al-wāqiya*, chapter 21. The birth lines come from here.
 - **Short**: the same book, chapter 22, a different chain of reporters.
 - **Makarim**: *Makārim al-akhlāq* by al-Tabarsi, as copied on the shrine forum.
 
@@ -55,7 +57,7 @@ The table compares three versions, all credited to Imam Ja'far al-Sadiq:
 | 5 | **Bad**. Start nothing. Cain's day | Well raised | Bad | Bad |
 | 6 | Good: marriage, travel, requests | Well raised, safe from harm | Good | Good |
 | 7 | Good for everything | Well raised, ample living | Good | Good |
-| 8 | Good: trade. Avoid travel | Finds the right path only with effort | Good, no travel | Good, no travel |
+| 8 | Good: trade. Avoid travel | Well raised | Good, no travel | Good, no travel |
 | 9 | Good for everything, travel brings money | Succeeds | Good | Good |
 | 10 | Good: trade, travel. Noah born | Long life, hard to raise | Good | Good, avoid rulers |
 | 11 | Good: starting work, trade, travel. Avoid rulers | Good life, poor late on | Good | Good, avoid rulers |
@@ -87,7 +89,7 @@ The long version also dates dreams: a dream on day 6 comes true after one day, o
 
 **5. Sources opened.**
 
-- Ibn Tawus (died AD 1266), *al-Durūʿ al-wāqiya*, [Arabic text at OpenITI](https://raw.githubusercontent.com/OpenITI/0675AH/master/data/0664IbnTawus/0664IbnTawus.DurucWaqiya/0664IbnTawus.DurucWaqiya.Shia001367-ara1). By the tradition's own scholar. I checked nine days of chapter 19 and all of chapter 22.
+- Ibn Tawus (died AD 1266), *al-Durūʿ al-wāqiya*, [Arabic text at OpenITI](https://raw.githubusercontent.com/OpenITI/0675AH/master/data/0664IbnTawus/0664IbnTawus.DurucWaqiya/0664IbnTawus.DurucWaqiya.Shia001367-ara1). By the tradition's own scholar. I checked nine days of chapter 21 and all of chapter 22.
 - Nuri Tabarsi (died about AD 1902), *Nafas al-Raḥmān*, [Arabic text at OpenITI](https://raw.githubusercontent.com/OpenITI/1325AH/master/data/1320NuriTabarsi/1320NuriTabarsi.NafsRahman/1320NuriTabarsi.NafsRahman.Shia004050-ara1). Quotes the long version in full, and says the versions differ a lot. Used for all thirty days. It depends on Ibn Tawus, so the two count as one source.
 - *Makārim al-akhlāq*, [copied on the al-Kafeel forum](https://forums.alkafeel.net/node/53610). An independent old version, but a forum copy.
 - [Birth-day list on the al-Kafeel forum](https://forums.alkafeel.net/node/30625). By people of the tradition, popular.

@@ -1,6 +1,6 @@
 # World expansion: arts from the rest of the world
 
-Written 22 December 2026. This is the whole plan for jobs J50 to J52 on the job board in `ROADMAP.md`. It is written so that a chat with no other history can carry on from it. The research started the same day; nothing has been built yet.
+Written 22 December 2026. This is the whole plan for jobs J50 to J52 on the job board in `ROADMAP.md`. It is written so that a chat with no other history can carry on from it. The research was done the same day; nothing has been built yet.
 
 **To carry on, say this in a new Claude Code chat with this repository attached:** "Read ROADMAP.md, HANDOVER.md and docs/world-expansion.md, then carry on with the world expansion from the first stage that isn't done."
 
@@ -25,8 +25,8 @@ Update this table in every pull request that belongs to the expansion.
 
 | Stage | What | Status |
 |---|---|---|
-| 1 | Research team: which arts, region by region (J50) | Started 22 December 2026, before J46, J47 and J54, because Po said the research can go first. Reports go to `docs/world-2026/` |
-| 2 | Po picks the arts and the order from the list (J51) | Waiting for stage 1 |
+| 1 | Research team: which arts, region by region (J50) | Done, 22 December 2026 (#189). Start with `docs/world-2026/README.md` |
+| 2 | Po picks the arts and the order from the list (J51) | Waiting for Po's answer |
 | 3 | For each art: expert team, build, test, publish (J52, then one new job per art) | Waiting for stage 2 |
 
 ## Already decided by Po
@@ -114,7 +114,7 @@ Save each report as `docs/world-2026/<region>.md`.
 
 ## Stage 2: Po picks (J51)
 
-Send Po the list in plain words, best first, with one line on what each art would tell a person. Ask which ones to build and in what order, and put the open question above. Then add one job per chosen art to the board, starting at J53, and write Po's answers in this file. Don't build an art Po hasn't picked.
+Send Po the list in plain words, best first, with one line on what each art would tell a person. Ask which ones to build and in what order, and put the open question above. Then add one job per chosen art to the board, starting at J55, and write Po's answers in this file. Don't build an art Po hasn't picked.
 
 ## Stage 3: one art at a time (J52 and the jobs added after it)
 

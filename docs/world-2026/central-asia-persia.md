@@ -1,5 +1,7 @@
 # Region 2: Central Asia and Persia
 
+> **Read this with its checks.** [Source check 1](check-sources-1.md) and the [culture check](check-culture.md) correct parts of this report, and some sizes below were cut. Where they differ, the check is right. The results are in the [summary](README.md).
+
 Research for job J50, written 22 December 2026. It covers Iranian, Zoroastrian (including Parsi), Turkic Central Asian and Azerbaijani traditions. Mongolia and Tibet, and Mesopotamia, Arabic, Jewish and Anatolian Turkish traditions, have their own reports; overlaps are noted here and left to them.
 
 "Opened" means the page, book scan or article was read for this report. "Seen in search only" means it was not. Translations from Turkish and Kazakh are mine and need a native reader. The Thai names and the "say it" lines are my suggestions unless a source is given, because I found no Thai writing on these arts.

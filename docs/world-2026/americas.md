@@ -1,5 +1,7 @@
 # Region 6: the Americas
 
+> **Read this with its checks.** [Source check 3](check-sources-3.md) and the [culture check](check-culture.md) correct parts of this report, and some sizes below were cut. Where they differ, the check is right. The results are in the [summary](README.md).
+
 Researched 22 December 2026 for J50. "Opened" means I read the page or PDF itself. "Not opened" means I saw it only in a search result or as a citation inside another source. Sources are paraphrased. Thai names marked (proposed) are my own suggestions and need the Thai writer. Cast arts (seeds, shells, coca leaves, cards) were left alone, as Po decided.
 
 ## Summary
