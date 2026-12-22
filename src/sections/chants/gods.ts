@@ -124,7 +124,7 @@ export const GOD_CHANTS: Chant[] = [
     namo: true,
     rounds: b('Four times.', '4 จบ'),
     when: b('At his shrine, going round all four faces.', 'ที่ศาล ไหว้ให้ครบทั้ง 4 พักตร์'),
-    prepare: [b('For the full set, each face gets 9 candles, 9 lotuses and a bottle of water, with 16 sticks of incense at the first, 36 at the second, 39 at the third and 19 at the fourth.', 'ถ้าไหว้แบบเต็มชุด แต่ละพักตร์ใช้เทียน 9 เล่ม ดอกบัว 9 ดอก น้ำ 1 ขวด ธูปพักตร์แรก 16 ดอก พักตร์ที่ 2 ใช้ 36 ดอก พักตร์ที่ 3 ใช้ 39 ดอก และพักตร์ที่ 4 ใช้ 19 ดอก'), b('Fruit such as banana or coconut. No meat.', 'ผลไม้ เช่น กล้วย มะพร้าว ไม่ถวายเนื้อสัตว์')],
+    prepare: [b('For a simple visit, 12 sticks of incense, 3 at each face.', 'แบบง่ายใช้ธูป 12 ดอก พักตร์ละ 3 ดอก'), b('For the full set, each face gets 9 candles, 9 lotuses and a bottle of water, with 16 sticks of incense at the first, 36 at the second, 39 at the third and 19 at the fourth.', 'ถ้าไหว้แบบเต็มชุด แต่ละพักตร์ใช้เทียน 9 เล่ม ดอกบัว 9 ดอก น้ำ 1 ขวด ธูปพักตร์แรก 16 ดอก พักตร์ที่ 2 ใช้ 36 ดอก พักตร์ที่ 3 ใช้ 39 ดอก และพักตร์ที่ 4 ใช้ 19 ดอก'), b('Fruit such as banana or coconut. No meat.', 'ผลไม้ เช่น กล้วย มะพร้าว ไม่ถวายเนื้อสัตว์')],
     how: [
       b('Say Ganesha’s prayer first, then Brahma’s.', 'สวดบูชาพระพิฆเนศก่อน แล้วจึงสวดบูชาพระพรหม'),
       b('Begin at the face by the entrance and go round clockwise.', 'เริ่มที่พักตร์ตรงทางเข้า แล้วเดินวนตามเข็มนาฬิกา'),
@@ -133,7 +133,7 @@ export const GOD_CHANTS: Chant[] = [
     parts: [{ text: 'โอม พรหมมายะ นะมะห์', sound: 'Om Brahmaya Namah', means: b('Honour to Brahma.', 'ขอนอบน้อมแด่พระพรหม') }],
     notes: [b('There is a long prayer too. We leave it out because the copies differ and we found no page that explains it.', 'มีบทยาวด้วย แต่ไม่ได้ใส่ไว้ เพราะแต่ละที่พิมพ์ไม่ตรงกันและไม่พบที่ไหนแปลไว้')],
     places: ['erawan-shrine'],
-    sources: [SRC.brahmaShopee, SRC.brahmaThairath, SRC.brahmaThairath2],
+    sources: [SRC.kapook, SRC.brahmaShopee, SRC.brahmaThairath, SRC.brahmaThairath2],
   },
   {
     id: 'guanyin',
@@ -144,7 +144,7 @@ export const GOD_CHANTS: Chant[] = [
     namo: true,
     rounds: b('Three times, with a bow each time.', '3 จบ จบหนึ่งกราบหนึ่งครั้ง'),
     when: b('At her shrine or in front of her image at home.', 'ที่ศาลเจ้า หรือต่อหน้าองค์เจ้าแม่ที่บ้าน'),
-    prepare: [b('9 sticks of incense, 2 candles, 1 or 3 cups of tea, 2 vases of willow or lotus, and 2 kinds of fruit. Leave out mangosteen, salak, sapodilla, mango and jujube.', 'ธูป 9 ดอก เทียน 2 เล่ม น้ำชา 1 หรือ 3 ถ้วย แจกัน 2 ใบใส่กิ่งหลิวหรือดอกบัว และผลไม้ 2 ชนิด ไม่ถวายมังคุด ระกำ ละมุด มะม่วง และพุทรา')],
+    prepare: [b('9 sticks of incense, 2 candles, 1 or 3 cups of tea, 2 vases of willow or lotus, and 2 kinds of fruit. Leave out mangosteen, salak, sapodilla, mango and jujube. No meat.', 'ธูป 9 ดอก เทียน 2 เล่ม น้ำชา 1 หรือ 3 ถ้วย แจกัน 2 ใบใส่กิ่งหลิวหรือดอกบัว และผลไม้ 2 ชนิด ไม่ถวายมังคุด ระกำ ละมุด มะม่วง และพุทรา และไม่ถวายเนื้อสัตว์')],
     parts: [
       {
         text: 'นำโมไต๋ชื้อ ไต๋ปุย กิวโคว่ กิวหลั่ง\nกวงไต๋เล่งก้ำ กวงสี่อิมผู่สัก',
@@ -152,9 +152,9 @@ export const GOD_CHANTS: Chant[] = [
         means: b('Honour to Guanyin, full of great love and pity, who saves people from pain and trouble and answers those who call. In Chinese: 南無大慈大悲救苦救難廣大靈感觀世音菩薩.', 'ขอนอบน้อมแด่พระโพธิสัตว์กวนอิม ผู้มีเมตตากรุณายิ่งใหญ่ ช่วยให้พ้นทุกข์พ้นภัย และรับฟังผู้ที่เรียกหา ตัวจีนเขียนว่า 南無大慈大悲救苦救難廣大靈感觀世音菩薩'),
       },
     ],
-    notes: [b('This is Chinese read the Teochew way, written in Thai letters. Other temples may say it in Mandarin or Cantonese; the words are the same.', 'เป็นภาษาจีนอ่านเสียงแต้จิ๋ว ศาลอื่นอาจสวดเสียงจีนกลางหรือกวางตุ้ง แต่เป็นบทเดียวกัน')],
+    notes: [b('This is Chinese read the Teochew way, written in Thai letters. Other temples may say it in Mandarin or Cantonese; the words are the same. At a temple in another country, you can also just put your hands together and bow in silence.', 'เป็นภาษาจีนอ่านเสียงแต้จิ๋ว ศาลอื่นอาจสวดเสียงจีนกลางหรือกวางตุ้ง แต่เป็นบทเดียวกัน ถ้าไปวัดในต่างประเทศ พนมมือไหว้เงียบๆ ก็ได้')],
     places: ['thian-fa-guanyin', 'kian-an-keng', 'wat-leng-noei-yi', 'wat-leng-noei-yi-2', 'kek-lok-si', 'kwan-im-thong-hood-cho', 'repulse-bay-kwun-yam', 'longshan-temple-taipei', 'one-pillar-pagoda', 'senso-ji'],
-    sources: [SRC.guanyinThairath, SRC.guanyinPptv, SRC.guanyinZh],
+    sources: [SRC.guanyinThairath, SRC.guanyinPptv, SRC.guanyinMeat, SRC.guanyinZh],
   },
   {
     id: 'rahu',
@@ -169,18 +169,18 @@ export const GOD_CHANTS: Chant[] = [
     how: [
       b('Face north-west.', 'หันหน้าไปทางทิศตะวันตกเฉียงเหนือ'),
       b('Light the incense, say the Namo three times, then the prayer.', 'จุดธูปเทียน ตั้งนะโม 3 จบ แล้วสวด'),
-      b('When the incense is nearly out, ask for the food back and eat it.', 'พอธูปใกล้หมด ลาของไหว้มากินได้'),
+      b('When the incense is nearly out, ask for the food back and eat it.', 'พอธูปใกล้หมด ลาของไหว้มารับประทานได้'),
     ],
     parts: [
       {
         title: SHORT,
         text: DAY_BUDDHAS[8].short.text,
         times: b('12 times', '12 จบ'),
-        means: b('Seven sounds picked out of Itipiso, the praise of the Buddha. They don’t make a sentence.', 'ทั้ง 7 คำดึงมาจากบทอิติปิโส อ่านแล้วไม่ได้เป็นประโยค'),
+        means: b('Seven sounds picked out of Itipiso, the praise of the Buddha. They don’t make a sentence.', 'ทั้ง 7 พยางค์มาจากบทอิติปิโส อ่านแล้วไม่ได้เป็นประโยค'),
       },
       {
         title: b('When Rahu lets go of the sun', 'บทพระราหูปล่อยพระอาทิตย์'),
-        text: 'กินนุ สันตะระมาโน วะราหุ สุริยัง ปะมุญจะสิ\nสังวิคคะรูโป อาคัมมะ กินนุ ภีโต วะ ติฏฐะสีติ\nสัตตะธา เม ผะเล มุทธา ชีวันโต นะ สุขัง ละเภ\nพุทธะคาถาภิคีโตมหิ โน เจ มุญเจยยะ สุริยันติ',
+        text: 'กินนุ สันตะระมาโนวะ ราหุ สุริยัง ปะมุญจะสิ\nสังวิคคะรูโป อาคัมมะ กินนุ ภีโต วะ ติฏฐะสีติ\nสัตตะธา เม ผะเล มุทธา ชีวันโต นะ สุขัง ละเภ\nพุทธะคาถาภิคีโตมหิ โน เจ มุญเจยยะ สุริยันติ',
         means: b('The same story as the moon verse below, with the sun in her place.', 'เรื่องเดียวกับบทถัดไป เปลี่ยนจากพระจันทร์เป็นพระอาทิตย์'),
       },
       {
@@ -189,9 +189,12 @@ export const GOD_CHANTS: Chant[] = [
         means: DAY_BUDDHAS[8].full.means,
       },
     ],
-    notes: [b('Temples may use a longer set. Follow the sheet they hand out.', 'บางวัดมีบทสวดยาวกว่านี้ ให้สวดตามใบที่วัดแจก')],
+    notes: [
+      b('Temples may use a longer set. Follow the sheet they hand out.', 'บางวัดมีบทสวดยาวกว่านี้ ให้สวดตามใบที่วัดแจก'),
+      b('Many Thai pages print the first line as สันตะระมาโน วะราหุ. The letters are the same. We put the space where the Pali has it, before Rahu’s name.', 'หลายที่เว้นวรรคบรรทัดแรกเป็น สันตะระมาโน วะราหุ ตัวหนังสือเหมือนกันทุกตัว ที่นี่เว้นวรรคตามบาลี คือก่อนคำว่า ราหุ'),
+    ],
     places: ['wat-sisa-thong'],
-    sources: [SRC.rahuWongnai, SRC.rahuThairath, SRC.rahuAmarin],
+    sources: [SRC.rahuWongnai, SRC.rahuThairath, SRC.rahuAmarin, SRC.suriya, SRC.suriyaSafeguard],
   },
   {
     id: 'wealth-god',
@@ -218,12 +221,12 @@ export const GOD_CHANTS: Chant[] = [
     icon: '🍊',
     group: 'steps',
     names: b('Asking to take the offerings back', 'ลาของไหว้'),
-    about: b('Said before you take the food home and eat it.', 'กล่าวก่อนนำของไหว้กลับมากิน'),
+    about: b('Said before you take the food home and eat it.', 'กล่าวก่อนนำของไหว้กลับมารับประทาน'),
     namo: true,
     rounds: b('Once.', '1 จบ'),
     when: b('When the incense is nearly out.', 'ตอนธูปใกล้หมด'),
     parts: [{ text: 'เสสัง มังคะลัง ยาจามิ', means: b('I ask for what is left, as a blessing.', 'ขอของที่เหลือนี้เพื่อเป็นมงคล') }],
-    notes: [b('Food given to keep a vow is different: by old custom you don’t eat it yourself.', 'ของแก้บนต่างออกไป โบราณถือว่าไม่ควรกินเอง')],
+    notes: [b('Food given to keep a vow is different: by old custom you don’t eat it yourself.', 'ของแก้บนต่างออกไป โบราณถือว่าไม่ควรรับประทานเอง')],
     places: [],
     sources: [SRC.aiKhaiWongnai, SRC.rahuThairath],
   },
@@ -245,7 +248,7 @@ export const GOD_CHANTS: Chant[] = [
     parts: [
       {
         text: 'อิมัง มิจฉา อะธิฏฐานัง ปัจจุทธะรามิ\nทุติยัมปิ อิมัง มิจฉา อะธิฏฐานัง ปัจจุทธะรามิ\nตะติยัมปิ อิมัง มิจฉา อะธิฏฐานัง ปัจจุทธะรามิ',
-        means: b('I take back this promise that I made wrongly. Said a second and a third time.', 'ขอถอนคำอธิษฐานที่ตั้งไว้ผิดนี้ ว่าซ้ำเป็นครั้งที่ 2 และครั้งที่ 3'),
+        means: b('I take back this promise, which was not a fitting one to make. Said a second and a third time.', 'ขอถอนคำอธิษฐานที่ตั้งไว้โดยไม่เหมาะสมนี้ ว่าซ้ำเป็นครั้งที่ 2 และครั้งที่ 3'),
       },
     ],
     notes: [b('If you do remember the vow and the place, going back to give what you promised is the simple way, even late.', 'ถ้าจำได้ว่าบนอะไรไว้ที่ไหน กลับไปแก้บนตามที่บอกไว้ได้เลย ช้าก็ไม่เป็นไร')],

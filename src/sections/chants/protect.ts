@@ -24,7 +24,7 @@ const PAHUNG: ChantPart[] = [
   verse(5, 'กัตตะวานะ กัฏฐะมุทะรัง อิวะ คัพภินียา\nจิญจายะ ทุฏฐะวะจะนัง ชะนะกายะมัชเฌ\nสันเตนะ โสมะวิธินา ชิตะวา มุนินโท', 'A woman, Cinca, tied wood to her belly and accused him in front of a crowd of making her pregnant. The Buddha won by staying calm.', 'นางจิญจมาณวิกาเอาไม้ผูกท้องทำเป็นคนท้อง แล้วใส่ร้ายพระองค์กลางฝูงชน พระพุทธเจ้าทรงชนะด้วยความสงบ'),
   verse(6, 'สัจจัง วิหายะ มะติสัจจะกะวาทะเกตุง\nวาทาภิโรปิตะมะนัง อะติอันธะภูตัง\nปัญญาปะทีปะชะลิโต ชิตะวา มุนินโท', 'Saccaka, proud of his debating, cared more for winning than for the truth. The Buddha won with wisdom, bright as a lamp.', 'สัจจกนิครนถ์หลงคารมตัวเอง อยากเอาชนะจนทิ้งความจริง พระพุทธเจ้าทรงชนะด้วยปัญญาที่สว่างเหมือนดวงประทีป'),
   verse(7, 'นันโทปะนันทะภุชะคัง วิพุธัง มะหิทธิง\nปุตเตนะ เถระภุชะเคนะ ทะมาปะยันโต\nอิทธูปะเทสะวิธินา ชิตะวา มุนินโท', 'The great serpent Nandopananda held wrong ideas. The Buddha sent his disciple Moggallana, who became a serpent too and tamed it.', 'พญานาคนันโทปนันทะมีฤทธิ์มากแต่หลงผิด พระพุทธเจ้าทรงให้พระโมคคัลลานะแปลงเป็นนาคไปปราบ'),
-  verse(8, 'ทุคคาหะทิฏฐิภุชะเคนะ สุทัฏฐะหัตถัง\nพรัหมัง วิสุทธิชุติมิทธิพะกาภิธานัง\nญาณาคะเทนะ วิธินา ชิตะวา มุนินโท', 'The god Baka was gripped by a wrong belief, as if a snake held his hand. The Buddha won with understanding, given like medicine.', 'พกาพรหมยึดความเห็นผิดแน่นเหมือนถูกงูรัดมือ พระพุทธเจ้าทรงชนะด้วยพระปัญญาญาณ เหมือนให้ยารักษา'),
+  verse(8, 'ทุคคาหะทิฏฐิภุชะเคนะ สุทัฏฐะหัตถัง\nพรัหมัง วิสุทธิชุติมิทธิพะกาภิธานัง\nญาณาคะเทนะ วิธินา ชิตะวา มุนินโท', 'The god Baka held on to a wrong belief, like a hand badly bitten by a snake. The Buddha won with understanding, given like medicine.', 'พกาพรหมยึดความเห็นผิดไว้แน่น เหมือนมือที่ถูกงูกัด พระพุทธเจ้าทรงชนะด้วยพระปัญญาญาณ เหมือนให้ยารักษา'),
   {
     title: b('Closing the eight verses', 'บทปิดท้าย 8 บท'),
     text: 'เอตาปิ พุทธะชะยะมังคะละอัฏฐะคาถา\nโย วาจะโน ทินะทิเน สะระเต มะตันที\nหิตวานะเนกะวิวิธานิ จุปัททะวานิ\nโมกขัง สุขัง อะธิคะเมยยะ นะโร สะปัญโญ',
@@ -58,7 +58,7 @@ const CHINABANCHON: ChantPart[] = [
   china(6, 'เกสันเต ปิฏฐิภาคัส๎มิง\nสุริโย วะ ปะภังกะโร\nนิสินโน สิริสัมปันโน\nโสภิโต มุนิ ปุงคะโว', 'Sobhita, bright as the sun, sits at the ends of my hair and behind me.', 'พระโสภิตะผู้สว่างเหมือนพระอาทิตย์ อยู่ที่ปลายเส้นผมและเบื้องหลัง'),
   china(7, 'กุมาระกัสสะโป เถโร\nมะเหสี จิตตะวาทะโก\nโส มัยหัง วะทะเน นิจจัง\nปะติฏฐาสิ คุณากะโร', 'Kumara Kassapa, who spoke so well, is always at my mouth.', 'พระกุมารกัสสปะผู้พูดไพเราะ อยู่ที่ปากของข้าพเจ้าเสมอ'),
   china(8, 'ปุณโณ อังคุลิมาโล จะ\nอุปาลี นันทะสีวะลี\nเถรา ปัญจะ อิเม ชาตา\nนะลาเฏ ติละกา มะมะ', 'Punna, Angulimala, Upali, Nanda and Sivali are like marks of blessing on my forehead.', 'พระปุณณะ พระองคุลิมาล พระอุบาลี พระนันทะ และพระสีวลี เป็นเหมือนรอยเจิมที่หน้าผาก'),
-  china(9, 'เสสาสีติ มะหาเถรา\nวิชิตา ชินะสาวะกา\nเอตาสีติ มะหาเถรา\nชิตะวันโต ชิโนระสา\nชะลันตา สีละเตเชนะ\nอังคะมังเคสุ สัณฐิตา', 'The rest of the eighty great disciples, shining with goodness, are in every part of my body.', 'พระมหาเถระ 80 รูปที่เหลือ ผู้รุ่งเรืองด้วยศีล อยู่ในทุกส่วนของร่างกาย'),
+  china(9, 'เสสาสีติ มะหาเถรา\nวิชิตา ชินะสาวะกา\nเอเตสีติ มะหาเถรา\nชิตะวันโต ชิโนระสา\nชะลันตา สีละเตเชนะ\nอังคะมังเคสุ สัณฐิตา', 'The rest of the eighty great disciples, shining with goodness, are in every part of my body.', 'พระมหาเถระรูปอื่นๆ ในจำนวน 80 รูป ผู้รุ่งเรืองด้วยศีล อยู่ในทุกส่วนของร่างกาย'),
   china(10, 'ระตะนัง ปุระโต อาสิ\nทักขิเณ เมตตะสุตตะกัง\nธะชัคคัง ปัจฉะโต อาสิ\nวาเม อังคุลิมาละกัง', 'Then four protective teachings stand guard: the Jewels in front, Loving Kindness on the right, the Banner behind, Angulimala on the left.', 'จากนั้นอัญเชิญบทสวดคุ้มครอง 4 บท พระรัตนสูตรอยู่ข้างหน้า พระเมตตสูตรอยู่ทางขวา พระธชัคคสูตรอยู่ข้างหลัง พระอังคุลิมาลปริตรอยู่ทางซ้าย'),
   china(11, 'ขันธะโมระปะริตตัญจะ\nอาฏานาฏิยะสุตตะกัง\nอากาเส ฉะทะนัง อาสิ\nเสสา ปาการะสัณฐิตา', 'Three more make a roof over me, and all the others a wall around me.', 'พระขันธปริตร พระโมรปริตร และพระอาฏานาฏิยสูตร เป็นหลังคา ส่วนพระสูตรอื่นๆ เป็นกำแพงล้อมรอบ'),
   china(12, 'ชินาณา วะระสังยุตตา\nสัตตัปปาการะลังกะตา\nวาตะปิตตาทิสัญชาตา\nพาหิรัชฌัตตุปัททะวา', 'The Buddha’s power is a wall seven layers deep against trouble from outside and illness from inside.', 'อำนาจของพระพุทธเจ้าเป็นกำแพง 7 ชั้น กันอันตรายจากภายนอก และโรคภัยจากภายใน'),
@@ -91,7 +91,7 @@ export const PROTECT_CHANTS: Chant[] = [
       b('พรัหมัง is said “phram-mang” and พรัหมะ is said “phram-ma”.', 'พรัหมัง อ่านว่า พรัม-มัง ส่วน พรัหมะ อ่านว่า พรัม-มะ'),
     ],
     places: [],
-    sources: [SRC.plook, SRC.pahungThairath, SRC.pahungWongnai, SRC.safeguard],
+    sources: [SRC.plook, SRC.pahungThairath, SRC.pahungWongnai, SRC.pahungPhotoDharma, SRC.safeguard],
   },
   {
     id: 'chinabanchon',
@@ -100,7 +100,7 @@ export const PROTECT_CHANTS: Chant[] = [
     names: b('Chinabanchon (the Buddha’s shelter)', 'พระคาถาชินบัญชร'),
     about: b('Asks the Buddhas and their great disciples to stand round you like armour. It is tied to the monk Somdet To of Wat Rakhang.', 'อัญเชิญพระพุทธเจ้าและพระสาวกมาคุ้มครองรอบตัว ผูกพันกับสมเด็จพระพุฒาจารย์ (โต พรหมรังสี) วัดระฆัง'),
     namo: true,
-    rounds: b('The full chant once. The short one 9 times (some books say 10).', 'แบบเต็ม 1 จบ แบบย่อ 9 จบ (บางตำราว่า 10 จบ)'),
+    rounds: b('The full chant once. The short one 10 times (some people say it 9 times).', 'แบบเต็ม 1 จบ แบบย่อ 10 จบ (บางคนสวด 9 จบ)'),
     when: b('Usually before sleep. Prince Damrong, a son of King Rama IV, said it every morning.', 'ส่วนใหญ่สวดก่อนนอน ส่วนสมเด็จฯ กรมพระยาดำรงราชานุภาพทรงสวดทุกเช้า'),
     how: [
       b('Say the Namo three times.', 'ตั้งนะโม 3 จบ'),
@@ -111,16 +111,17 @@ export const PROTECT_CHANTS: Chant[] = [
       {
         title: b('The short one', 'แบบย่อ'),
         text: 'ชิ นะ ปัญ ชะ ระ ปะ ริต ตัง\nมัง รัก ขะ ตุ สัพ พะ ทา',
-        times: b('9 times', '9 จบ'),
+        times: b('10 times', '10 จบ'),
         means: b('May the Chinabanchon chant look after me always.', 'ขอพระปริตรชินบัญชรคุ้มครองข้าพเจ้าทุกเมื่อ'),
       },
       ...CHINABANCHON,
     ],
     notes: [
       b('The chant is older than Somdet To: he took an old text from the north and Lanka and shaped it into the one people say now. Books differ on a few words.', 'บทนี้เก่ากว่าสมัยสมเด็จโต ท่านนำของเก่าที่มีในล้านนาและลังกามาปรับจนเป็นบทที่สวดกันทุกวันนี้ แต่ละตำราต่างกันบางคำ'),
+      b('Verse 12 begins ชินา นานาวะระสังยุตตา or ชินนานา วะระสังยุตตา in some books, and one has เอตาสีติ for เอเตสีติ in verse 9. If your temple prints it that way, say it that way.', 'บทที่ 12 บางตำราเป็น ชินา นานาวะระสังยุตตา หรือ ชินนานา วะระสังยุตตา ส่วนบทที่ 9 บางตำราเป็น เอตาสีติ แทน เอเตสีติ ถ้าหนังสือของวัดพิมพ์แบบไหน สวดตามนั้นได้เลย'),
     ],
     places: ['wat-rakhang'],
-    sources: [SRC.chinaPbs, SRC.chinaWongnai, SRC.chinaSilpa, SRC.chinaThairath, SRC.safeguard],
+    sources: [SRC.chinaPbs, SRC.chinaWongnai, SRC.chinaSilpa, SRC.chinaThairath, SRC.chinaThairath2, SRC.chinaThairath3, SRC.safeguard],
   },
   {
     id: 'bad-dream',
