@@ -13,7 +13,7 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { useActivePerson } from '../../people/usePerson.ts'
 import { isUnfilled } from '../../people/people.ts'
 import { Cow } from '../../mascot/Cow.tsx'
-import DateOnlyNote from '../../people/DateOnlyNote.tsx'
+import DateOnlyNote, { DateOnlyLine } from '../../people/DateOnlyNote.tsx'
 import QuickStart from './QuickStart.tsx'
 import { SectionPicture } from './pictures.tsx'
 import './home.css'
@@ -135,7 +135,10 @@ export default function HomePage({ sections, more, onGo }: Props) {
         <div className="moo-hero-text">
           {/* Once the date is in, the reader is taken back to the heading, as the answer stands where the form was. */}
           {hasPerson ? (
-            yourDay
+            <>
+              <DateOnlyLine />
+              {yourDay}
+            </>
           ) : (
             <QuickStart onDone={() => head.current?.focus()}>
               <p className="small muted">{w.generalReading}</p>

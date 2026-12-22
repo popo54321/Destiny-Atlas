@@ -111,8 +111,8 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
             ) : (
               <button className="btn secondary" onClick={() => setMe(person.id)}>{w.thisPersonIsMe}</button>
             )}
-            <a className="btn" href="#home">{w.today(label)}</a>
-            <button className="btn secondary" onClick={onRead}>{w.read(label)}</button>
+            <a className="btn" href="#home">{w.today(person.form.name.trim())}</a>
+            <button className="btn secondary" onClick={onRead}>{w.read(person.form.name.trim())}</button>
           </div>
         </section>
       )}

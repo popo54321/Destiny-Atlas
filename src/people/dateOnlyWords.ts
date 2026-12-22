@@ -4,6 +4,7 @@ import { TH } from './dateOnlyWords.th.ts'
 
 const EN: DateOnlyWords = {
   restsOn: (date) => `This rests on the birth date alone (${date}). The birth time counts as unknown, and for now the app uses Bangkok and male. Some answers may change once you add the rest.`,
+  short: (date) => `From your birth date alone: ${date}`,
   thaiDay: 'The Thai day starts at 06:00, so a birth before that belongs to the day before.',
   thaiWednesday: 'A birth after 18:00 on a Wednesday counts as Wednesday night, which has colours of its own.',
   add: 'Add time, place and sex',

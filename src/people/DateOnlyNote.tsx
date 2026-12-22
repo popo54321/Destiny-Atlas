@@ -10,6 +10,14 @@ import { confirmPerson } from './people.ts'
 import { useActivePerson } from './usePerson.ts'
 import './dateOnly.css'
 
+/** One line to stand over an answer, whose note comes under it. */
+export function DateOnlyLine() {
+  const { person } = useActivePerson()
+  const [lang] = useLang()
+  const w = useWords(DATE_ONLY_WORDS)
+  return person.dateOnly && person.form.date ? <p className="small muted">{w.short(shortDate(person.form.date, lang))}</p> : null
+}
+
 /** `full`: on Birth details, with what each missing detail is for and a way to say they are right. */
 export default function DateOnlyNote({ full = false }: { full?: boolean }) {
   const { person } = useActivePerson()

@@ -18,8 +18,8 @@ const EN: ProfileWords = {
   yourChineseBirthChart: 'Your Chinese birth chart in short: one column each for the year, month, day and hour you were born, with its element and animal underneath. Open the reading to see what they mean for you.',
   thisIsYouMarked: 'This is you, marked “me” in the list at the top of the page.',
   thisPersonIsMe: 'This person is me',
-  today: (label) => `See today for ${label}`,
-  read: (label) => `See ${label}’s reading →`,
+  today: (name) => (name ? `See today for ${name}` : 'See today’s luck'),
+  read: (name) => (name ? `See ${name}’s reading →` : 'See the full reading →'),
 }
 
 export const PROFILE_WORDS = { en: EN, th: TH }
