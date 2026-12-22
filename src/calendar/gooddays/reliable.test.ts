@@ -2,10 +2,14 @@
 // day's best time, its hour table and the advice beside each hour say the same thing.
 import { describe, expect, it } from 'vitest'
 import type { ArtId } from '../../arts/ids.ts'
+import { mainStarsAt } from '../../arts/ziwei/chart.ts'
+import { flowDay, inPalace, monthStem } from '../../arts/ziwei/flow.ts'
+import { yearMonth as ziweiYearMonth } from '../../arts/ziwei/yearAhead.ts'
 import { BANGKOK } from '../../arts/vedic/panchang.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { purposeById } from '../purposes.ts'
+import { YA_WORDS } from '../../yearahead/words.ts'
 import { artDay } from './finder.ts'
 import { gdPerson, type GdPerson } from './person.ts'
 import type { ArtDay } from './types.ts'
@@ -84,6 +88,54 @@ describe('Chinese: customs against a wedding', () => {
   })
 })
 
+describe('Zi Wei: a chart with an empty palace', () => {
+  it('gives everyone good hours and a best time, whatever the matter', () => {
+    // The first person's 命宮 is empty and never had one good hour in 2027.
+    for (const person of PEOPLE)
+      for (const p of ['any', 'money', 'job', 'wedding', 'surgery']) {
+        const days = year2027(7).map((iso) => day('ziwei', iso, p, person))
+        expect(days.filter((r) => r.slots!.some((s) => s.rating === 'good')).length, p).toBeGreaterThan(days.length / 2)
+        expect(days.filter((r) => r.best).length, p).toBeGreaterThan(10)
+      }
+  })
+  it('counts gain on the opposite palace’s main stars as the empty palace’s own', () => {
+    const c = friday.ziwei!
+    expect(mainStarsAt(c, c.ming)).toHaveLength(0)
+    const opp = (c.ming + 6) % 12
+    const star = mainStarsAt(c, opp)[0].name
+    expect(inPalace(c, c.ming, { hua: '祿', star, pos: opp })).toBe(true)
+    // A lender's minor star is not borrowed, and a palace with stars of its own borrows nothing.
+    expect(inPalace(c, c.ming, { hua: '科', star: '文昌', pos: opp })).toBe(false)
+    const full = c.palaces.find((x) => mainStarsAt(c, x.pos).length)!.pos
+    expect(inPalace(c, full, { hua: '祿', star, pos: (full + 6) % 12 })).toBe(false)
+  })
+})
+
+describe('Zi Wei: one verdict for the plain Calendar, its own calendar and the Year ahead', () => {
+  it('grades "any important matter" as the Zi Wei calendar marks the day', () => {
+    for (const person of PEOPLE)
+      for (const iso of year2027(5)) {
+        const [y, m, d] = iso.split('-').map(Number)
+        const feel = flowDay(person.ziwei!, y, m, d).feel
+        const g = day('ziwei', iso, 'any', person).grade
+        expect(feel === 'good', iso).toBe(g === 'Good' || g === 'Excellent')
+        expect(feel === 'caution', iso).toBe(g === 'Avoid')
+      }
+  })
+  it('judges a month by its palace and stem on that same scale, so few people get a year of good months', () => {
+    const tones = PEOPLE.flatMap((p) => Array.from({ length: 12 }, (_, i) => ziweiYearMonth(p, { year: 2027, month: i + 1 }, YA_WORDS.en)!))
+    const good = tones.filter((t) => t.tone === 'good').length
+    expect(good).toBeGreaterThan(0)
+    expect(good).toBeLessThan(tones.length / 2)
+    for (const t of tones) expect(t.text).not.toMatch(/undefined/)
+  })
+  it('gives the first month of a 丁 year the stem 壬 (五虎遁)', () => {
+    expect(monthStem('丁', 1)).toBe('壬')
+    expect(monthStem('甲', 1)).toBe('丙')
+    expect(monthStem('丙', 11)).toBe('庚') // the 子 month of December 2026 is 庚子
+  })
+})
+
 /** Advice that praises an hour, or damns it: neither may sit beside the opposite rating. */
 const PRAISE = /^A lucky|^The best kind|A lucky window|a good time to act|winning hour|luckiest/
 const DAMN = /worst|put off anything|^An unlucky hour:|don’t start|avoid anything important/
@@ -104,6 +156,7 @@ function hoursAgree(art: ArtId, purposes: string[], step: number) {
 
 describe('the best time, the hour table and the advice agree', () => {
   it('Chinese', () => hoursAgree('bazi', ['any', 'contract', 'wedding', 'surgery'], 9))
+  it('Zi Wei', () => hoursAgree('ziwei', ['any', 'contract', 'wedding', 'surgery'], 9))
   it('names the early Rat hour as 00:00 to 01:00 and never the 23:00 half with it', () => {
     for (const iso of year2027(3)) {
       const [y, m, d] = iso.split('-').map(Number)

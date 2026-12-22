@@ -138,3 +138,8 @@ export const ZIWEI_USE: Record<'good' | 'fair' | 'poor', Tr> = {
   fair: { en: 'The hour’s stars leave this matter alone: fine for everyday things.', th: 'ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้' },
   poor: { en: 'The hour brings trouble and delay (化忌) to this matter: don’t start it now.', th: 'ยามนี้นำอุปสรรคและความล่าช้า (化忌) มาที่เรื่องนี้ อย่าเริ่มตอนนี้' },
 }
+/** A Zi Wei hour that brings the matter something good and something bad, or only a little of either. */
+export const ZIWEI_MIXED_USE: Tr = {
+  en: 'The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.',
+  th: 'ยามนี้มีทั้งแรงหนุนและจุดสะดุดเล็ก ๆ กับเรื่องนี้ ไม่ถึงกับชี้ขาด ทำธุระประจำวันได้',
+}
