@@ -72,7 +72,7 @@ function AddToCalendar({ list, file }: { list: { f: Festival; dates: readonly Fe
   return (
     <div className="festival-add">
       <button className="btn secondary" onClick={() => downloadIcs(`${file}.ics`, toIcs(festivalEvents(list, lang), w.fileName))}>
-        {count === 1 ? w.addOne : w.addAll(count)}
+        {count === 1 ? w.addOne : w.addAll}
       </button>
       <p className="small muted">{w.addNote}</p>
     </div>

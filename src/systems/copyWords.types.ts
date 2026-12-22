@@ -5,4 +5,6 @@ export interface CopyWords {
   copied: string
   copyChartData: string
   pasteHint: string
+  /** The phone or browser refused the clipboard. */
+  copyFailed: string
 }

@@ -32,7 +32,7 @@ const EN: PrayWords = {
     charm: 'Being liked, getting help from others, and kind bosses',
   },
   places: (n) => (n === 1 ? '1 place' : `${n} places`),
-  shownFor: (n, wish) => `${n === 1 ? '1 place' : `${n} places`} people visit to ask for ${wish.toLowerCase()}. The places where it is the main reason come first.`,
+  mainFirst: 'The places where this is the main reason to go come first.',
   countries: {
     thailand: 'Thailand',
     myanmar: 'Myanmar',

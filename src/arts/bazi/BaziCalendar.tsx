@@ -32,7 +32,7 @@ import { thaiList } from '../../i18n/thai.ts'
 import { TEN_GOD as TEN_GOD_TH, TH as BAZI_TH } from './words.th.ts'
 import type { Relation } from '../../core/ganzhi/index.ts'
 import { MONTHS_SHORT_TH, MONTHS_TH, SOLAR_TERM_TH, WEEKDAY_TH } from '../../calendar/words.th.ts'
-import { download } from '../../core/text/index.ts'
+import { copyText, download } from '../../core/text/index.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 import { CAL_WORDS, CN_DAY, SHA_DIRECTION, officerTone, officerWord } from '../../calendar/plainDay.ts'
 import Tech from '../../calendar/Tech.tsx'
@@ -45,6 +45,7 @@ import { OFFICERS } from '../saju/almanac.ts'
 import { OFFICER_TH as OFFICER_TH_KO } from '../saju/almanac.th.ts'
 import type { CalendarDayHook } from '../types.ts'
 import { BAZI_CALENDAR_WORDS as W } from './calendarWords.ts'
+import { BAZI_VIEW_WORDS } from './viewWords.ts'
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
@@ -290,7 +291,11 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
     return { year: s.year, utcOffset: s.utcOffset, days: ds, terms: ts, chart, ziHourRule }
   }
   const copy = async (whole: boolean) => {
-    await navigator.clipboard.writeText(toMarkdown(exportInput(whole)))
+    try {
+      await copyText(toMarkdown(exportInput(whole)))
+    } catch {
+      return setNote(pick(BAZI_VIEW_WORDS, lang).copyFailed)
+    }
     setNote(
       pick(W, lang).copiedAsMarkdownPaste(whole ? 'the whole year' : MONTHS[s.month - 1], whole ? 'ทั้งปี' : `เดือน${MONTHS_TH[s.month - 1]}`),
     )

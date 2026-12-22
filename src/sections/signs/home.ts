@@ -179,7 +179,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     topic: 'home',
     names: { en: 'The number 13, and Friday the 13th', th: 'เลข 13 และวันศุกร์ที่ 13' },
     readings: [
-      { tradition: 'western', tone: 'bad', meaning: { en: 'Thirteen is unlucky: many buildings have no 13th floor, and 13 people at a table means one will die within the year. Friday the 13th is an unlucky day.', th: 'เลข 13 เป็นเลขไม่เป็นมงคล หลายตึกไม่มีชั้น 13 และเชื่อว่าถ้านั่งโต๊ะเดียวกัน 13 คน จะมีคนหนึ่งเสียชีวิตภายในปีนั้น วันศุกร์ที่ 13 เป็นวันโชคร้าย' } },
+      { tradition: 'western', where: { en: 'most countries', th: 'ประเทศส่วนใหญ่' }, tone: 'bad', meaning: { en: 'Thirteen is unlucky: many buildings have no 13th floor, and 13 people at a table means one will die within the year. Friday the 13th is an unlucky day.', th: 'เลข 13 เป็นเลขไม่เป็นมงคล หลายตึกไม่มีชั้น 13 และเชื่อว่าถ้านั่งโต๊ะเดียวกัน 13 คน จะมีคนหนึ่งเสียชีวิตภายในปีนั้น วันศุกร์ที่ 13 เป็นวันโชคร้าย' } },
       { tradition: 'western', where: { en: 'Spanish- and Greek-speaking countries', th: 'ประเทศที่พูดภาษาสเปนและกรีก' }, tone: 'bad', meaning: { en: 'The unlucky day is Tuesday the 13th instead.', th: 'วันโชคร้ายคือวันอังคารที่ 13 แทน' } },
       { tradition: 'western', where: { en: 'Italy', th: 'อิตาลี' }, tone: 'mixed', meaning: { en: 'Friday the 17th is the unlucky day, and 13 is mostly a lucky number.', th: 'วันศุกร์ที่ 17 คือวันโชคร้าย ส่วนเลข 13 ส่วนใหญ่ถือเป็นเลขดี' } },
     ],

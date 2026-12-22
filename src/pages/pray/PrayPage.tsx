@@ -278,7 +278,7 @@ export default function PrayPage({ go }: Partial<TabProps>) {
           </strong>{' '}
           <span className="muted">{w.wishNote[wish]}</span>
           <br />
-          <span className="small muted">{w.shownFor(places.length, w.wish[wish])}</span>
+          <span className="small muted">{w.mainFirst}</span>
         </p>
       )}
       {meant && <ShelfNote>{sw.didYouMean(meant.join(' '))}</ShelfNote>}

@@ -9,6 +9,8 @@ import { memoBy } from '../../shared/agree/memo.ts'
 import { familyOf, groupOfArt } from '../../systems/groups.ts'
 import { tr, type Lang } from '../../i18n/lang.ts'
 import { longDate } from '../../i18n/dates.ts'
+import { thatDay } from '../../i18n/thatDay.ts'
+import { todayIso } from '../../calendar/monthShift.ts'
 import ArtBlock from './ArtBlock.tsx'
 import { GD_GROUPS, artInGroup, artName, gradeWord } from './choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
@@ -22,6 +24,8 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
   const [open, setOpen] = useState(false)
   // The topics the purpose does not cover, for the "split on love" line: read once per shown day.
   const ag = d.together ? memoBy(d.together, `topics|${own}`, () => withTopics(d.together!, ctx, d.arts, { own })) : null
+  // The arts' words speak of today; on another day they speak of that day.
+  const about = <T,>(x: T): T => (d.iso === todayIso() ? x : thatDay(x))
   const splitOn = ag && ag.purpose ? splitTopics(ag) : []
   const aw = AGREE_WORDS[lang === 'th' ? 'th' : 'en']
   return (
@@ -59,7 +63,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
         <>
           {ag &&
             (open ? (
-              <AgreeHeadline r={ag.head} sentence={daySentence(ag, lang)} lang={lang} />
+              <AgreeHeadline r={about(ag.head)} sentence={daySentence(ag, lang)} lang={lang} />
             ) : (
               // Closed, one line: the sentence, and the firm rule flagged (opened, it is spelt out).
               <p className="small agree-card-line">
@@ -84,7 +88,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
               ? pickWords(W, lang).hideEachArtS
               : pickWords(W, lang).showEachArtS}
           </button>
-          {open && ag && <AgreeRows rows={dayRows(ag, lang)} lang={lang} />}
+          {open && ag && <AgreeRows rows={about(dayRows(ag, lang))} lang={lang} />}
           {open &&
             byGroup.map(({ g, arts }) => (
               <div key={g.id} className="gd-culture">

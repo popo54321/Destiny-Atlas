@@ -14,6 +14,7 @@ import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
 import { AgreeRows, TraditionPicker } from '../../shared/agree/AgreeBlock.tsx'
+import { thatDay } from '../../i18n/thatDay.ts'
 import { dayRows, daySentence } from '../../shared/agree/rows.ts'
 import { personLabel } from '../../people/people.ts'
 import { dayLuck } from '../../lucky/forPerson.ts'
@@ -76,6 +77,8 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
   /** The minute of the day for the "now" marks: none on any day but today. */
   const minute = live ? now.minute : undefined
   const pick = (today: Tr, other: Tr) => tr(live ? today : other)
+  /** The arts' words speak of today; on another day they speak of that day. */
+  const about = <T,>(x: T): T => (live ? x : thatDay(x))
   const { waking } = saved
   const person = who?.views ?? null
 
@@ -114,7 +117,7 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
       {grade && ag && (
         <DayVerdict
           grade={grade}
-          head={ag.head}
+          head={about(ag.head)}
           sentence={daySentence(ag, lang)}
           nearest={nearest}
           lang={lang}
@@ -156,7 +159,7 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
             </span>
             <span className="today-why-open">{pickWords(W).hideWhy}</span>
           </summary>
-          {lens.combined && ag && <AgreeRows rows={dayRows(ag, lang)} lang={lang} nearest={nearest} note={<TraditionPicker lang={lang} compact />} />}
+          {lens.combined && ag && <AgreeRows rows={about(dayRows(ag, lang))} lang={lang} nearest={nearest} note={<TraditionPicker lang={lang} compact />} />}
           {grade && !solo && (
             <>
               <h4>{pickWords(W).allArtsTogetherThrough}</h4>

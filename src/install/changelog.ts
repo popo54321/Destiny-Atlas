@@ -12,6 +12,25 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Small faults fixed on many pages',
+      notes: [
+        'On Birth details, tapping the words beside a tick box now ticks it.',
+        'In the calendar, readings for another day no longer say “today”.',
+        'Small lines are easier to tap, and if copying does not work the app says so.',
+      ],
+    },
+    th: {
+      title: 'แก้จุดเล็กๆ ในหลายหน้า',
+      notes: [
+        'หน้าข้อมูลวันเกิด แตะที่ข้อความข้างช่องติ๊กได้แล้ว ไม่ต้องกดให้ตรงช่อง',
+        'ดูวันอื่นในปฏิทินแล้วไม่ขึ้นคำว่า “วันนี้” อีก',
+        'ข้อความเล็กๆ กดง่ายขึ้น และถ้าคัดลอกไม่ได้ แอปจะบอก',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Pages that get to the point sooner',
       notes: [
         'Full readings start with the reading itself. The chart comes after it.',
