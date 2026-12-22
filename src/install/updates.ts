@@ -85,7 +85,7 @@ export function currentAppKind(): AppKind {
 
 /** The build's date, in Bangkok time, in the reader's language. */
 export function buildDate(build: BuildStamp, lang: 'en' | 'th'): string {
-  if (!build.time) return lang === 'th' ? 'รุ่นทดลองในเครื่อง' : 'a local test build'
+  if (!build.time) return lang === 'th' ? 'เวอร์ชันทดลองในเครื่อง' : 'a local test build'
   return new Date(build.time).toLocaleDateString(lang === 'th' ? 'th-TH' : 'en-GB', {
     timeZone: 'Asia/Bangkok',
     day: 'numeric',
