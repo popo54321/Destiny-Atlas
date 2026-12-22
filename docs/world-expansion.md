@@ -1,6 +1,6 @@
 # World expansion: arts from the rest of the world
 
-Written 22 December 2026. This is the whole plan for jobs J50 to J52 on the job board in `ROADMAP.md`. It is written so that a chat with no other history can carry on from it. Nothing has been researched or built yet.
+Written 22 December 2026. This is the whole plan for jobs J50 to J52 on the job board in `ROADMAP.md`. It is written so that a chat with no other history can carry on from it. The research started the same day; nothing has been built yet.
 
 **To carry on, say this in a new Claude Code chat with this repository attached:** "Read ROADMAP.md, HANDOVER.md and docs/world-expansion.md, then carry on with the world expansion from the first stage that isn't done."
 
@@ -25,7 +25,7 @@ Update this table in every pull request that belongs to the expansion.
 
 | Stage | What | Status |
 |---|---|---|
-| 1 | Research team: which arts, region by region (J50) | Not started. Waiting for J53, J46, J47 and J54 (see "Start here" in `ROADMAP.md`) |
+| 1 | Research team: which arts, region by region (J50) | Started 22 December 2026, before J46, J47 and J54, because Po said the research can go first. Reports go to `docs/world-2026/` |
 | 2 | Po picks the arts and the order from the list (J51) | Waiting for stage 1 |
 | 3 | For each art: expert team, build, test, publish (J52, then one new job per art) | Waiting for stage 2 |
 
