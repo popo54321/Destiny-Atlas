@@ -78,7 +78,9 @@
 .mg-sheet-part h4 { margin: 0 0 0.3rem; color: var(--heading); }
 .mg-said { margin: 0.2rem 0; line-height: 1.45; }
 .mg-said .cal-term { font-size: 0.8em; color: var(--muted); }
-.mg-fests { margin: 0.2rem 0; padding-left: 1.2rem; }
+.mg-fests { margin: 0.2rem 0; padding: 0; list-style: none; }
+.mg-fest { color: var(--heading); display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
+.mg-fest-tip { display: block; }
 .mg-cn p { margin: 0.25rem 0; }
 
 /* On a computer (ROADMAP J21, .mg-beside is drawn only there): the day panel beside the month,

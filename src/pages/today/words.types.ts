@@ -67,4 +67,10 @@ export interface TodayPageWords {
   /** The answer card's title when several arts each answer on their own. */
   eachArtSaysToday: string
   eachArtSaysDay: string
+  /** Today's and tomorrow's festivals and holy days (J39). */
+  festTitle: string
+  festToday: string
+  festTomorrow: string
+  festIn: (days: number) => string
+  festMore: (n: number) => string
 }

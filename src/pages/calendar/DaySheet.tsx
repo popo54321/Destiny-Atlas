@@ -13,6 +13,9 @@ import type { DayFestival } from '../../calendar/month/festivals.ts'
 import { MONTH_GRID_WORDS } from '../../calendar/month/words.ts'
 import type { PlanDay } from '../../planner/month.ts'
 import ChineseDay from '../../calendar/month/ChineseDay.tsx'
+import { FIRST_TIME } from '../../sections/festivals/firstTime.ts'
+import { nameOn } from '../../sections/festivals/upcoming.ts'
+import { askFestival } from '../festivals/handoff.ts'
 import { isoOf } from '../../core/time/index.ts'
 import { useBackCloses } from '../../app/back.ts'
 import { DayReading } from '../today/TodayPage.tsx'
@@ -89,14 +92,15 @@ export default function DaySheet({ iso, culture, cultures, fests, plan, onClose,
           <ul className="mg-fests">
             {fests.map((f) => (
               <li key={f.festival.id}>
-                <b>{f.festival.names[lang]}</b>
+                <a className="mg-fest" href="#festivals" onClick={() => askFestival({ id: f.festival.id, year: f.date.start.year })}>
+                  {nameOn(f.festival, f.date, { year, month, day })[lang]}
+                </a>
                 {f.end && isoOf(f.end) !== iso && ` (${dw.festivalUntil(dayMonth(isoOf(f.end), lang))})`}
+                <span className="mg-fest-tip small">{FIRST_TIME[f.festival.id][lang]}</span>
               </li>
             ))}
           </ul>
-          <p className="small">
-            <a href="#festivals">{dw.festivalMore}</a>
-          </p>
+          <p className="small muted">{dw.festivalMore}</p>
         </section>
       )}
       {plan && <ChineseDay d={plan} />}

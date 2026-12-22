@@ -68,8 +68,9 @@ describe('Calendar month grid', () => {
     expect(trad(13)).toBe('初五')
     expect(cell(13).getAttribute('aria-label')).toContain('Day 5 of the 11th month, Chinese lunar calendar')
     // The Chinese festival of the winter solstice, and Ōmisoka from Japan.
-    expect(label(22)).toBe('Winter Solstice Festival')
-    expect(label(31)).toBe('Ōmisoka')
+    // Korea's Dongji is the same day (J39), so the label says there is one more.
+    expect(label(22)).toBe('Winter Solstice Festival +1')
+    expect(label(31)).toBe('Ōmisoka +1')
     act(() => button('Thai').click())
     expect(trad(14)).toBe('waxing 5')
     expect(label(17)).toBe('Holy day')

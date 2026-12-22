@@ -64,6 +64,11 @@ const EN: TodayPageWords = {
   hideWhy: 'Hide the details',
   eachArtSaysToday: 'What each art says about today',
   eachArtSaysDay: 'What each art says about the day',
+  festTitle: 'Festivals and holy days',
+  festToday: 'Today',
+  festTomorrow: 'Tomorrow',
+  festIn: (n) => `In ${n} days`,
+  festMore: (n) => `${n} more in Festivals and offerings`,
 }
 
 export const TODAY_PAGE_WORDS = { en: EN, th: TH }

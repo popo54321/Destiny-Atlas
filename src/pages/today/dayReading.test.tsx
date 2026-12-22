@@ -87,8 +87,9 @@ describe('a day read ahead', () => {
     const page = renderToString(<TodayPage />)
     const day = renderToString(<DayReading iso="2026-12-16" />)
     expect(day).toContain('Right now in each art')
-    // The same page, only without the Today heading.
-    expect(page.replace(/<h2>[\s\S]*?<\/h2>/, '')).toBe(day)
+    // The same page, only without the Today heading and the festivals (J39), which load
+    // after the answer; the Calendar's day panel lists its own above the reading.
+    expect(page.replace(/<h2>[\s\S]*?<\/h2>/, '').replace(/<!--\$[?!]?-->[\s\S]*?<!--\/\$-->/, '')).toBe(day)
   })
 
   it('offers no calendar file for a day already gone', () => {

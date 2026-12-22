@@ -63,4 +63,9 @@ export const TH: TodayPageWords = {
   hideWhy: 'ซ่อนรายละเอียด',
   eachArtSaysToday: 'แต่ละศาสตร์ว่าวันนี้เป็นอย่างไร',
   eachArtSaysDay: 'แต่ละศาสตร์ว่าวันนั้นเป็นอย่างไร',
+  festTitle: 'เทศกาลและวันสำคัญ',
+  festToday: 'วันนี้',
+  festTomorrow: 'พรุ่งนี้',
+  festIn: (n) => `อีก ${n} วัน`,
+  festMore: (n) => `ดูอีก ${n} รายการในหน้าเทศกาลและของไหว้`,
 }
