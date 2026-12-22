@@ -366,17 +366,26 @@ async function main() {
           // The chants (J35): the list, one short chant and one long one; then the vows page and its form.
           await go('chants')
           await audit('chants')
-          for (const n of [0, 5]) {
-            await go('chants')
-            await page.locator('.shelf-card').nth(n).click()
+          for (const name of ['namo', 'pahung']) {
+            // Opened by the page's own list; Back returns to it (the address stays #chants).
+            await page.locator('.shelf-card', { hasText: name === 'namo' ? /นะโม|Namo/ : /พาหุงมหากา|Pahung/ }).first().click()
             await settle(page)
-            await audit(`chants, chant ${n + 1}`)
+            await audit(`chants, ${name}`)
+            await page.locator('.chants-page button').first().click()
+            await settle(page)
           }
           await go('vows')
           await audit('vows')
           await page.locator('.vows-page .btn').first().click()
           await settle(page)
           await audit('vows, a new vow')
+          await page.locator('.vow-form input').first().fill('พระพิฆเนศ')
+          await page.locator('.vow-form input[type=date]').last().fill('2026-12-18')
+          await page.locator('.vow-form button[type=submit]').click()
+          await settle(page)
+          await audit('vows, one vow')
+          await go('today')
+          await audit('today, a vow')
           // The feng shui compass (J9): the find card, the typing panel (a browser here has no compass),
           // the Adjust panel, then the answer with "Why?" opened (openAll opens the folds).
           await go('compass')
