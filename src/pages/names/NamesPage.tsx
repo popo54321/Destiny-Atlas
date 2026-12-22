@@ -44,7 +44,7 @@ export default function NamesPage({ go }: TabProps) {
   const setValue = (text: string) => setTyped((t) => ({ ...t, [part]: text }))
   return (
     <div className="shelf-page names-page">
-      <ShelfIntro pose="greet" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+      <ShelfIntro pose="number" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
       <div className="shelf-switch" role="group" aria-label={w.title}>

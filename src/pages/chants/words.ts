@@ -6,7 +6,7 @@ const CHANT_EN: ChantWords = {
   title: 'Chants',
   intro: 'The prayers Thai people say most, in large letters you can read aloud from. Each one has its sound in English letters, what it means, how many times to say it and what to have ready.',
   notice: 'These are customs of faith. Books and temples differ a little on the words and the number of times.',
-  cowAlt: 'The cow, hands together in a wai',
+  cowAlt: 'The cow, reading a prayer book',
   group: {
     everyday: 'Start here: chants for every day',
     protect: 'For protection and good luck',
@@ -48,7 +48,7 @@ const VOW_EN: VowWords = {
   title: 'My vows',
   intro: 'Asked for something and promised a gift in return (บน)? Write it down here, so you remember who to thank and what you promised (แก้บน).',
   notice: 'Your vows stay on this phone and are never sent anywhere. “Download all” in Birth details saves them in the same file as your people.',
-  cowAlt: 'The cow, hands together in a wai',
+  cowAlt: 'The cow, reading a prayer book',
   whose: (name) => `Vows made by ${name}`,
   add: '+ Write down a vow',
   none: 'No vows written down yet.',

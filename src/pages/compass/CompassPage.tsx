@@ -270,7 +270,7 @@ export default function CompassPage({ go, win }: TabProps & { win?: CompassWindo
   const sections = useMemo(() => (answer ? houseSections(answer, w.homeName, lang, chart ?? null) : []), [answer, w.homeName, lang, chart])
   return (
     <div className="shelf-page compass-page">
-      <ShelfIntro pose="greet" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+      <ShelfIntro pose="compass" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
         {!lens.has('flyingstars') && <p className="small">{w.lensNote(lensLabel(lens.lens, lang))}</p>}
       </ShelfIntro>

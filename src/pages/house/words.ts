@@ -13,7 +13,7 @@ const EN: HouseWords = {
     japanese: 'Japanese home lore is here too, for the two sides of a home people keep cleanest.',
   },
   notice: 'These are beliefs, not building rules. For anything structural, ask a builder or an architect.',
-  cowAlt: 'The cow, saying hello',
+  cowAlt: 'The cow, hugging a little house',
   tradition: 'Whose belief',
   topic: 'Part of the home',
   traditions: { thai: 'Thai', chinese: 'Chinese feng shui', indian: 'Indian Vastu', japanese: 'Japanese home lore' },

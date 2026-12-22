@@ -235,7 +235,7 @@ export default function FestivalsPage({ go }: TabProps) {
   const adding = (kind === 'monthly' ? monthly : yearly).map(({ f, all }) => ({ f, dates: all.filter((d) => !isOver(d, today)) }))
   return (
     <div className="shelf-page festivals-page">
-      <ShelfIntro pose="greet" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+      <ShelfIntro pose="lantern" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
       {next && (
@@ -270,7 +270,7 @@ export default function FestivalsPage({ go }: TabProps) {
       <AddToCalendar list={adding} file={`festivals-${year}${culture ? `-${culture}` : ''}`} />
       {!kind && adding.length > 0 && monthly.length > 0 && <p className="small muted">{w.addNoteMonthly}</p>}
       <ShelfList
-        pose="greet"
+        pose="lantern"
         total={list.length || FESTIVALS.length}
         shown={list.length}
         onReset={() => {
