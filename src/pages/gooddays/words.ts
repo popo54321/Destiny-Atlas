@@ -66,6 +66,7 @@ const EN: GooddaysPageWords = {
   searchLine: (purpose, days, from) => `What for: ${purpose} · ${days} days from ${from}`,
   adjustTitle: 'What to search for',
   artsLabel: 'Which arts',
+  bestDaysFor: 'The best days for',
   bestDays: 'The best days',
   noGoodDay: (days) => `No good day in these ${days} days. Tap Adjust to search more days, or to change which days of the week count.`,
   everyDay: 'Every day, with the reasons',

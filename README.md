@@ -4,7 +4,7 @@ Good fortune from every tradition. Holy Moo (มู as in มูเตลู, wi
 
 Every art has its own calendar and its own light colour theme. A bar at the bottom of the screen leads to Today (the day's good and poor hours), Me (your readings and the year ahead month by month), Calendar (a month grid with each tradition's own dates, and a good-day finder) and Together (compatibility between two people). More holds the other sections and the tools: the Export page writes a person's charts and calendar for a chosen period as one document for Claude to read. On a computer the same places sit in a sidebar. Everything runs in the browser, and the same app installs on Android.
 
-Besides the birth charts there are seven sections: Charms (34 lucky stones), Places to pray, Dream meanings, Signs and everyday beliefs, Lucky home, Festivals and offerings, and Lucky names and numbers. A "What to see" choice narrows the whole app to one art, one culture, one family of cultures or everything.
+Besides the birth charts there are seven sections: Charms (34 lucky stones), Places to pray, Dream meanings, Signs and everyday beliefs, Lucky home, Festivals and offerings, and Lucky numbers. A "What to see" choice narrows the whole app to one art, one culture, one family of cultures or everything.
 
 Fortune telling (Plum Blossom I Ching, three coins, finger reckoning and Great Six Ren) was taken out on Po's request on 16 December 2026. Herbs and remedies were scrapped on 17 December 2026, also at Po's request, so the app is only about fortune and faith (สายมู).
 

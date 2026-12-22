@@ -15,6 +15,8 @@ export interface IcsEvent {
   timeZone: string
   title: string
   description?: string
+  /** An alert this many minutes before the start; 0 is at the start. Left out: the calendar's own default. */
+  alert?: number
 }
 
 const ymd = (d: YMD) => `${d.year}${pad2(d.month)}${pad2(d.day)}`
@@ -74,6 +76,7 @@ export function toIcs(events: IcsEvent[], name: string, now: Date = new Date()):
     }
     lines.push(`SUMMARY:${icsText(e.title)}`)
     if (e.description) lines.push(`DESCRIPTION:${icsText(e.description)}`)
+    if (e.alert !== undefined) lines.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${icsText(e.title)}`, e.alert ? `TRIGGER:-PT${e.alert}M` : 'TRIGGER:PT0S', 'END:VALARM')
     lines.push('END:VEVENT')
   }
   lines.push('END:VCALENDAR')

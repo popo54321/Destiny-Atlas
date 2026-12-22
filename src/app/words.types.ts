@@ -28,6 +28,10 @@ export interface AppWords {
   subCalendar: string
   subGoodDays: string
   /** The More page: its title and its line on the home page. */
+  reminders: string
+  remindersNote: string
+  wallpaper: string
+  wallpaperNote: string
   more: string
   moreNote: string
   /** The Settings page and its parts. */

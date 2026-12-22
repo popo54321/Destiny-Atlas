@@ -9,7 +9,7 @@ import { NUMEROLOGY_VIEW_WORDS as W } from './viewWords.ts'
 
 const KINDS: readonly NumberKind[] = ['phone', 'plate', 'house', 'bank']
 
-/** Checks a phone number, car plate, house number or bank account: the same checker as the Lucky names and numbers page. */
+/** Checks a phone number, car plate, house number or bank account: the same checker as the Lucky numbers page. */
 export default function NumberCheck({ birth }: { birth: DayPlanet }) {
   const w = useWords(NUMBER_WORDS)
   const [kind, setKind] = useState<NumberKind>('phone')

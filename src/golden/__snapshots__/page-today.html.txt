@@ -28,6 +28,9 @@
 <button class="btn secondary">Add today’s 2 good stretches to my calendar</button> <span class="muted">Downloads a calendar file (.ics) that a phone calendar can open.</span>
 </div>
 </div>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
+</p>
 <details class="today-why">
 <summary class="btn today-why-btn">
 <span class="today-why-closed">Why?<!-- --> <span class="today-why-more">Every art, hour by hour</span>
@@ -1928,6 +1931,9 @@
 <button class="btn secondary">เพิ่มช่วงดี 2 ช่วงของวันนี้ลงปฏิทิน</button> <span class="muted">ดาวน์โหลดไฟล์ปฏิทิน (.ics) ที่เปิดในปฏิทินมือถือได้</span>
 </div>
 </div>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
+</p>
 <details class="today-why">
 <summary class="btn today-why-btn">
 <span class="today-why-closed">ทำไม<!-- --> <span class="today-why-more">ดูทุกศาสตร์ทีละชั่วโมง</span>
@@ -3828,6 +3834,9 @@
 <button class="btn secondary">Add today’s 4 good stretches to my calendar</button> <span class="muted">Downloads a calendar file (.ics) that a phone calendar can open.</span>
 </div>
 </div>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
+</p>
 <details class="today-why">
 <summary class="btn today-why-btn">
 <span class="today-why-closed">Why?<!-- --> <span class="today-why-more">Every art, hour by hour</span>
@@ -5754,6 +5763,9 @@
 <button class="btn secondary">เพิ่มช่วงดี 4 ช่วงของวันนี้ลงปฏิทิน</button> <span class="muted">ดาวน์โหลดไฟล์ปฏิทิน (.ics) ที่เปิดในปฏิทินมือถือได้</span>
 </div>
 </div>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
+</p>
 <details class="today-why">
 <summary class="btn today-why-btn">
 <span class="today-why-closed">ทำไม<!-- --> <span class="today-why-more">ดูทุกศาสตร์ทีละชั่วโมง</span>

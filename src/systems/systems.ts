@@ -34,7 +34,7 @@ export const SYSTEMS: SystemInfo[] = [
     origin: 'Thailand. Came from Indian Jyotish through Khmer and Mon courts and was adapted at the Ayutthaya and Rattanakosin courts, where court astrologers (โหรหลวง) set royal ceremonies. Still used across Thailand for names, weddings, ordinations and house moves.',
     how: 'Planets are placed in the sidereal zodiac (fixed against the stars) and numbered 1 to 9 and 0. The ascendant (ลัคนา) fixes the twelve houses. Your birth weekday sets your ทักษา, the eight roles each planet plays in your life.',
     goodAt: [
-      'Lucky colours, directions and name letters from your birth weekday',
+      'Lucky colours and directions from your birth weekday',
       'Life periods (มหาทักษา) that show which planet rules each stage',
       'Choosing auspicious days and times (ฤกษ์, ยามอัฐกาล)',
       'Fits Thai customs and the temple calendar',

@@ -1,0 +1,18 @@
+/* The lucky wallpaper page (ROADMAP J40). */
+.wallpaper-page { display: grid; gap: 0.9rem; }
+.wallpaper-page > * { margin: 0; min-width: 0; }
+.wallpaper-page .btn, .wallpaper-page .person-chip { min-height: 2.75rem; }
+.wallpaper-page summary { min-height: 2.75rem; display: flex; align-items: center; cursor: pointer; }
+.wallpaper-page summary h3 { margin: 0; }
+.wallpaper-page summary::before { content: '▸'; margin-inline-end: 0.5rem; }
+.wallpaper-page details[open] > summary::before { content: '▾'; }
+.wall-choices { display: grid; gap: 0.6rem; justify-items: start; }
+.wall-choices > * { margin: 0; min-width: 0; max-width: 100%; }
+.wall-field { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.7rem; }
+.wall-field select { min-height: 2.75rem; max-width: 100%; min-width: 0; }
+.wall-swatches { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; }
+.wall-dot { display: inline-block; width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 1px solid #8a7b7b; vertical-align: -0.2rem; }
+.wall-choices fieldset { border: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.wall-choices legend { font-weight: 600; padding: 0 0 0.3rem; }
+.wall-cow { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
+.wall-cow input { width: 1.3rem; height: 1.3rem; }

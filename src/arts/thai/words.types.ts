@@ -188,12 +188,10 @@ export interface ThaiWords {
     native?: string
     plainTitle: string
     p1: (birth: DayPlanet) => string
-    names: (good: DayPlanet[], bad: DayPlanet) => string
     colours: (o: { sri: DayPlanet; det: DayPlanet; montri: DayPlanet; bad: DayPlanet }) => string
     bullet: (place: TaksaPlace, p: DayPlanet) => string
     plain1: (birth: DayPlanet) => string
     plain2: (o: { sri: DayPlanet; det: DayPlanet; montri: DayPlanet; bad: DayPlanet }) => string
-    plain3: (sri: DayPlanet, bad: DayPlanet) => string
   }
   periods: {
     title: string

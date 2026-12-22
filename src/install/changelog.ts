@@ -12,6 +12,36 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Lucky numbers on their own',
+      notes: ['Checking and finding lucky names has been taken out. The page is now Lucky numbers, for phone numbers, car plates, house numbers and bank accounts. A Thai name you saved is still in the numerology reading.'],
+    },
+    th: {
+      title: 'เหลือแค่เบอร์มงคล',
+      notes: ['เอาส่วนเช็กชื่อและหาชื่อมงคลออกแล้ว หน้านี้เหลือเบอร์โทร ทะเบียนรถ บ้านเลขที่ และเลขบัญชี ส่วนชื่อไทยที่เคยบันทึกไว้ยังอยู่ในหน้าดูดวงเลขศาสตร์'],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Reminders, pictures to share and a lucky wallpaper',
+      notes: [
+        'New: Reminders for Buddhist holy days, festivals, a vow, a good day coming up or the day’s colour, at the time you pick. All of them are off until you turn them on. The Android app reminds you by itself once you install its newest version; anywhere else, save a calendar file with alerts.',
+        'Share as a picture: today, your best days, a match or a dream. Names and birthdays stay off the picture unless you turn them on.',
+        'New: Lucky wallpaper draws a phone background in your own lucky colours.',
+      ],
+    },
+    th: {
+      title: 'แจ้งเตือน แชร์เป็นรูป และวอลเปเปอร์สีมงคล',
+      notes: [
+        'ใหม่: แจ้งเตือนวันพระ เทศกาล วันแก้บน วันดีที่ใกล้ถึง หรือสีประจำวัน ตามเวลาที่เลือก ทุกข้อปิดไว้ก่อนจนกว่าจะเปิดเอง แอปบน Android เตือนได้เลยเมื่อติดตั้งเวอร์ชันล่าสุด ส่วนเครื่องอื่นให้บันทึกไฟล์ปฏิทินที่ตั้งเตือนไว้แล้ว',
+        'แชร์เป็นรูปได้ ทั้งดวงวันนี้ วันดี ดวงคู่ และความฝัน ในรูปจะไม่มีชื่อและวันเกิด ถ้าไม่ได้เปิดไว้',
+        'ใหม่: วอลเปเปอร์สีมงคล วาดภาพพื้นหลังมือถือตามสีมงคลของแต่ละคน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Fixes on every page, on phones and computers',
       notes: [
         'Tap a day in the Calendar, or look for a good day, and the notes now speak of that day. They used to say “today” whatever the date.',

@@ -51,6 +51,7 @@ const EN: MatchPageWords = {
   overallHelp: 'Overall, the match is called good or hard when clearly more arts lean that way, by at least a third of them.',
   ziweiNeedsTime: 'Zi Wei needs a birth time for at least one person. With no birth time, Western and Thai leave out how you come across (the rising sign).',
   adjustTitle: 'Who to compare, and for what',
+  twoPeople: 'Two people',
   pair: (a, b) => `${a} and ${b}`,
   why: 'Why?',
   oneArtGives: (art, score) => `${art} gives this pair ${score} out of 100.`,

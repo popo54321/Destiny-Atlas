@@ -189,16 +189,14 @@ export const EN: ThaiWords = {
   taksaSection: {
     title: 'Your eight-planet wheel',
     native: 'ทักษา',
-    plainTitle: 'Your lucky colours and names',
-    p1: (p) => `ทักษา places the eight weekday planets around you, starting from your birth planet ${dayPlanetName(p)}. Thais use it to choose names, colours and lucky days.`,
-    names: (good, bad) => `For names, letters of Fortune, Power and Support help: ${semi(good.map((p) => `${DAY_PLANET_EN[p]} ${LETTERS[p]}`))}. Avoid the Misfortune letters of ${DAY_PLANET_EN[bad]}: ${LETTERS[bad]}.`,
+    plainTitle: 'Your lucky colours',
+    p1: (p) => `ทักษา places the eight weekday planets around you, starting from your birth planet ${dayPlanetName(p)}. Thais use it to choose colours and lucky days.`,
     colours: (o) =>
       `For colours, ${WEEKDAY_TEXT[o.sri].colour} (Fortune), ${WEEKDAY_TEXT[o.det].colour} (Power) and ${WEEKDAY_TEXT[o.montri].colour} (Support) suit you; Thai custom avoids ${WEEKDAY_TEXT[o.bad].colour}, your Misfortune colour.`,
     bullet: (k, p) => `${TAKSA_TEXT[k].en} (${k}): ${dayPlanetName(p)}, ${TAKSA_TEXT[k].text}.`,
-    plain1: (p) => `Thai custom uses a wheel based on your ${PLAIN_DAY[p].name} birth to choose lucky colours, days and names.`,
+    plain1: (p) => `Thai custom uses a wheel based on your ${PLAIN_DAY[p].name} birth to choose lucky colours and days.`,
     plain2: (o) =>
       `Colours that suit you are ${WEEKDAY_TEXT[o.sri].colour}, ${WEEKDAY_TEXT[o.det].colour} and ${WEEKDAY_TEXT[o.montri].colour}. Thai custom avoids ${WEEKDAY_TEXT[o.bad].colour} for you, so wear it less on important days.`,
-    plain3: (sri, bad) => `If you ever choose a Thai name or nickname, favour the letters linked to ${PLAIN_DAY[sri].name} and avoid those linked to ${PLAIN_DAY[bad].name}. The detail lists them.`,
   },
   periods: {
     title: 'Life periods',

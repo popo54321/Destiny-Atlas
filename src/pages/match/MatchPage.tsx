@@ -30,6 +30,9 @@ import { AgreeRows } from '../../shared/agree/AgreeBlock.tsx'
 import { matchRows } from '../../shared/agree/rows.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
+import { cardPerson } from '../../shared/picture/cardPerson.ts'
+import { SharePicture } from '../../shared/picture/SharePicture.tsx'
+import { matchCard } from './shareCard.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 
 const PURPOSE_LABEL: Record<Purpose, { en: string; th: string }> = {
@@ -239,22 +242,26 @@ function AdviceBlock({ v, lang, full }: { v: Advice; lang: Lang; full: boolean }
   )
 }
 
+/** The answer in a sentence or two. With one art chosen: its own words and score, with no count of arts (ROADMAP J22). */
+function summaryOf(m: Match, lang: Lang): string {
+  const ui = pick(W, lang)
+  const solo = m.arts.length === 1 ? m.arts[0] : null
+  return solo
+    ? `${MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[solo.tone][m.purpose]}${lang === 'th' ? '' : '.'} ${ui.oneArtGives(solo.name, solo.score)}`
+    : `${tr(OVERALL[m.tone][m.purpose], lang)} ${ui.ofArtsSayGood(m.good, m.arts.length, m.hard ? `, ${m.hard} hard` : '', m.score, m.hard ? ` บอกว่ายาก ${m.hard} ศาสตร์` : '')}`
+}
+
 /** The answer card: the overall verdict (when there is one answer), each art's score and the first thing to do. */
 function AnswerCard({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string; b: string; lang: Lang; one: boolean }) {
   const ui = pick(W, lang)
   const aw = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
   const first = v.watch[0]
-  /** One art chosen: its own words and score, with no count of arts (ROADMAP J22). */
-  const solo = m.arts.length === 1 ? m.arts[0] : null
   return (
     <div className={`card mt-summary mt-${m.tone}`}>
       <h3>
         {ui.and(a, b)} {one && <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>}
       </h3>
-      {one && <p>
-        {solo ? `${MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[solo.tone][m.purpose]}${lang === 'th' ? '' : '.'} ${ui.oneArtGives(solo.name, solo.score)}` : <>{tr(OVERALL[m.tone][m.purpose], lang)}{' '}
-        {ui.ofArtsSayGood(m.good, m.arts.length, m.hard ? `, ${m.hard} hard` : '', m.score, m.hard ? ` บอกว่ายาก ${m.hard} ศาสตร์` : '')}</>}
-      </p>}
+      {one && <p>{summaryOf(m, lang)}</p>}
       <div className="mt-bars" aria-label={ui.scoreInEachArt}>
         {m.arts.map((x) => (
           <div key={x.art} className="mt-bar-row">
@@ -406,6 +413,12 @@ export default function MatchPage() {
             <>
               {result.m.arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}
               <AnswerCard m={result.m} v={result.v} a={result.a.name} b={result.b.name} lang={lang} one={one} />
+              <SharePicture
+                name="holy-moo-match"
+                card={() => matchCard(result.m, PURPOSE_LABEL[purpose], one ? summaryOf(result.m, lang) : null, lang)}
+                people={[pa, pb].map((p) => cardPerson(p, people.indexOf(p), lang))}
+                titled={([a, b]) => ui.pair(a, b)}
+              />
               <FindDays purpose={purpose} withId={pb.id} lang={lang} />
               <Fold main eager className="mt-why" title={ui.why} note={ui.whyMore} openTitle={ui.hideWhy}>
                 <WhyBlock m={result.m} v={result.v} lang={lang} one={one} />

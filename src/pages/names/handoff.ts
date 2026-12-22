@@ -1,12 +1,12 @@
-// Which part Lucky names and numbers opens on when another page sends people there (Lucky home's
+// Which part Lucky numbers opens on when another page sends people there (Lucky home's
 // house number link). Held in memory for the next time the page opens, then cleared.
 import type { NumberKind } from '../../shared/numbers/words.types.ts'
 
-export type PartId = 'name' | 'find' | NumberKind
+export type PartId = NumberKind
 
 let pending: PartId | null = null
 
-/** Opens Lucky names and numbers on one part. */
+/** Opens Lucky numbers on one part. */
 export function openNames(go: (tab: string) => void, part: PartId): void {
   pending = part
   go('names')
