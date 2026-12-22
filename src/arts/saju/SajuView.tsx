@@ -7,6 +7,8 @@ import { BRANCH_KO, ELEMENT_HANJA, ELEMENT_KO, STAGE_KO, STEM_KO, TEN_GOD_KO, el
 import { sajuReading, sajuText, sajuYearOf } from './reading.ts'
 import { PILLAR_KO, sajuChart, type SajuChart } from './chart.ts'
 import { seun, type SeunYear } from './daeun.ts'
+import PeriodCards from '../../core/ui/PeriodCards.tsx'
+import { usePickedInView } from '../../core/ui/pickedInView.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { SAJU_WORDS } from './words.ts'
 import { SAJU_VIEW } from './plainView.ts'
@@ -33,7 +35,7 @@ function Head({ row }: { row: [string, string] }) {
   )
 }
 
-function SajuChartCard({ c, years, yNow, lang }: { c: SajuChart; years: SeunYear[]; yNow: number; lang: Lang }) {
+function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: SeunYear[]; now: Date; yNow: number; lang: Lang }) {
   const w = pick(SAJU_WORDS, lang)
   const ui = pick(W, lang)
   const cols = [...c.pillars].reverse() // Korean charts read 시 일 월 년 from left to right
@@ -44,6 +46,11 @@ function SajuChartCard({ c, years, yNow, lang }: { c: SajuChart; years: SeunYear
   const pl = PLAIN_LUCK[lang]
   const pc = PLAIN_CHART[lang]
   const el = (e: Element) => w.elementPlain[e].word
+  // A tapped ten-year card shows its own ten years in the table below; with none tapped, the next five.
+  const [picked, setPicked] = useState<number | null>(null)
+  const yearsRef = usePickedInView<HTMLHeadingElement>(picked)
+  const open = picked === null ? undefined : c.daeun.pillars[picked]
+  const shown = open ? seun(c, open.startYear, open.endYear - open.startYear + 1) : years
   const koOnly = (x: string) => x.split(' ')[0]
   return (
       <section className="card saju-chart">
@@ -205,23 +212,37 @@ function SajuChartCard({ c, years, yNow, lang }: { c: SajuChart; years: SeunYear
         <h3>
           {v.daeunTitle} <Term>대운</Term>
         </h3>
-        <div className="saju-strip">
-          {c.daeun.pillars.map((p, i) => {
-            const cur = yNow > 0 && i === stretchIndex(c.daeun, new Date())
+        <PeriodCards
+          count={c.daeun.pillars.length}
+          now={stretchIndex(c.daeun, now)}
+          nowLabel={v.now}
+          picked={picked}
+          onPick={setPicked}
+          hint={v.showYears}
+          tone={(i) => `v-${c.daeun.pillars[i].verdict}`}
+        >
+          {(i) => {
+            const p = c.daeun.pillars[i]
             return (
-              <div key={p.index} className={`saju-cell v-${p.verdict}${cur ? ' current' : ''}`}>
-                <div className="small">{v.age(p.ageMan)}</div>
-                <div className="small muted">만 {p.ageMan} · 세는 {p.ageKorean}</div>
-                <div className="small" title={TEN_GOD_KO[p.stemGod].ko}>{pl.godShort[p.stemGod]}</div>
-                <div className="gz"><span className={`el-${EL_CLASS[STEM_INFO[p.stem].element]}`}>{p.stem}</span><span className={`el-${EL_CLASS[BRANCH_INFO[p.branch].element]}`}>{p.branch}</span></div>
-                <div className="small muted">{STEM_KO[p.stem]}{BRANCH_KO[p.branch]}</div>
-                <div className="small" title={TEN_GOD_KO[p.branchGod].ko}>{pl.godShort[p.branchGod]}</div>
-                <div className="small muted" title={STAGE_KO[p.stage].ko}>{pl.phase[p.stage]}</div>
-                <div className="small muted">{p.startYear}</div>
-              </div>
+              <>
+                <span className="period-note muted">
+                  {p.startYear}–{p.endYear + 1}
+                </span>
+                <span>{v.age(p.ageMan)}</span>
+                <span className="period-note muted">만 {p.ageMan} · 세는 {p.ageKorean}</span>
+                <span title={TEN_GOD_KO[p.stemGod].ko}>{pl.godShort[p.stemGod]}</span>
+                <span className="gz">
+                  <span className={`el-${EL_CLASS[STEM_INFO[p.stem].element]}`}>{p.stem}</span>
+                  <span className={`el-${EL_CLASS[BRANCH_INFO[p.branch].element]}`}>{p.branch}</span>
+                </span>
+                <span className="period-note muted">{STEM_KO[p.stem]}{BRANCH_KO[p.branch]}</span>
+                <span title={TEN_GOD_KO[p.branchGod].ko}>{pl.godShort[p.branchGod]}</span>
+                <span className={`verdict-tag ${p.verdict}`}>{w.verdictPlain[p.verdict]}</span>
+                <span className="period-note muted" title={STAGE_KO[p.stage].ko}>{pl.phase[p.stage]}</span>
+              </>
             )
-          })}
-        </div>
+          }}
+        </PeriodCards>
         <p className="small muted">
           {v.daeunNote}{' '}
           {lang === 'th'
@@ -229,8 +250,8 @@ function SajuChartCard({ c, years, yNow, lang }: { c: SajuChart; years: SeunYear
             : `(대운 ${c.daeun.forward ? '순행, forwards' : '역행, backwards'}; 대운수 ${c.daeun.daeunsu}.)`}
         </p>
 
-        <h3>
-          {v.seunTitle} <Term>세운</Term>
+        <h3 ref={yearsRef} className="period-years">
+          {open ? v.yearByYear(open.startYear, open.endYear) : v.seunTitle} <Term>세운</Term>
         </h3>
         <table className="saju-years">
           <thead>
@@ -241,8 +262,8 @@ function SajuChartCard({ c, years, yNow, lang }: { c: SajuChart; years: SeunYear
             </tr>
           </thead>
           <tbody>
-            {years.map((s) => (
-              <tr key={s.year} className={`v-${s.verdict}`}>
+            {shown.map((s) => (
+              <tr key={s.year} className={`v-${s.verdict}${s.year === yNow ? ' this-year' : ''}`}>
                 <td>{s.year}</td>
                 <td>
                   {v.sign(el(STEM_INFO[s.stem].element), w.animal[s.branch])} <span className="saju-term">{gzKo(s.stem, s.branch)}</span>
@@ -303,7 +324,7 @@ export default function SajuView({ chart: base, name }: { chart: ChartResult; na
   const years = useMemo(() => seun(c, yNow, 5), [c, yNow])
   return (
     <>
-      <SajuChartCard c={c} years={years} yNow={yNow} lang={lang} />
+      <SajuChartCard c={c} years={years} now={now} yNow={yNow} lang={lang} />
       <ReadingView reading={reading} title={pick(W).profileReading} />
       <CopyText text={sajuText(c, name, now)} />
     </>
