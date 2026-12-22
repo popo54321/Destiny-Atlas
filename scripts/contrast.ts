@@ -413,7 +413,7 @@ async function main() {
           await page.locator('.festival-next').click()
           await settle(page)
           await audit('festivals, next festival')
-          // Lucky names and numbers: each part with something typed in, so its results show.
+          // Lucky numbers: each part with something typed in, so its results show.
           await go('names')
           // The birth day sits in the Adjust panel (ROADMAP J20).
           if (await adjust()) {
@@ -422,12 +422,11 @@ async function main() {
             await audit('names, Adjust panel')
             await closePanel()
           }
-          for (const [i, text] of [[1, 'สมศักดิ์ ใจดี'], [2, '081-234-5678'], [3, '1กข 4567'], [4, '122/19'], [5, '123-4-56789-0']] as const) {
-            // The name finder sits between the name and the phone number.
-            await page.locator('.shelf-switch button').nth(i === 1 ? 0 : i).click()
+          for (const [i, text] of [[0, '081-234-5678'], [1, '1กข 4567'], [2, '122/19'], [3, '123-4-56789-0']] as const) {
+            await page.locator('.shelf-switch button').nth(i).click()
             await page.fill('.names-field input', text)
             // The list to compare, opened and filled; a bank account has none.
-            const list = i === 1 ? 'พิพัฒน์\nกมล' : i === 2 ? '081 465 6545\n083 713 7071' : i === 3 ? '9กด 9999\nฮฮ 1335' : i === 4 ? '122/19\n7\n4' : ''
+            const list = i === 0 ? '081 465 6545\n083 713 7071' : i === 1 ? '9กด 9999\nฮฮ 1335' : i === 2 ? '122/19\n7\n4' : ''
             if (list) {
               await page.locator('.names-compare-box').evaluate((d) => ((d as HTMLDetailsElement).open = true))
               await page.fill('.names-compare textarea', list)
@@ -435,14 +434,6 @@ async function main() {
             await settle(page)
             await audit(`names, part ${i}`)
           }
-          // The name finder (ROADMAP J41): a wish, a surname with bad-luck letters, and one name saved.
-          await page.locator('.shelf-switch button').nth(1).click()
-          await page.selectOption('.names-choices select', 'money')
-          await page.fill('.names-field input', 'ศรีสุข')
-          await openAll(page)
-          await page.locator('.names-found-do button').first().click()
-          await settle(page)
-          await audit('names, finder')
           // How the traditions agree (core/agree): an opened topic row, and the split states. A split
           // depends on the day, so a copy of the first row is drawn split (two-colour badge and border).
           await go('today')

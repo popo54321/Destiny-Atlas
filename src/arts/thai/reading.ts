@@ -178,17 +178,16 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
   // 9. Taksa
   const K = w.taksaSection
   const places = Object.entries(c.taksa) as [keyof typeof c.taksa, DayPlanet][]
-  const good = (['ศรี', 'เดช', 'มนตรี'] as const).map((k) => c.taksa[k])
   const bad = c.taksa['กาลกิณี']
   const cols = { sri: c.taksa['ศรี'], det: c.taksa['เดช'], montri: c.taksa['มนตรี'], bad }
   sections.push({
     id: 'taksa',
     title: K.title,
     native: K.native,
-    paragraphs: [K.p1(birth), K.names(good, bad), K.colours(cols)],
+    paragraphs: [K.p1(birth), K.colours(cols)],
     bullets: places.map(([k, p]) => K.bullet(k, p)),
     plainTitle: K.plainTitle,
-    plain: [K.plain1(birth), K.plain2(cols), K.plain3(c.taksa['ศรี'], bad)],
+    plain: [K.plain1(birth), K.plain2(cols)],
   })
 
   // 10. Life periods

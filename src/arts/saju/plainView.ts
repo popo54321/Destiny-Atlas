@@ -35,6 +35,10 @@ export interface SajuViewWords {
   daeunTitle: string
   age: (n: number) => string
   daeunNote: string
+  now: string
+  /** What tapping a ten-year card does. */
+  showYears: string
+  yearByYear: (from: number, to: number) => string
   seunTitle: string
   seunCols: [string, string, string, string]
   sign: (element: string, animal: string) => string
@@ -95,7 +99,10 @@ const EN: SajuViewWords = {
   daeunTitle: 'Your life in ten-year periods',
   age: (n) => `age ${n}`,
   daeunNote:
-    'Each box is ten years, starting at the age shown; the grey age is the Korean count, one or two years higher. The top word is what the first five years are about, the bottom word the last five. A green edge means a helpful stretch, red one that needs care, and the outlined box is now.',
+    'Tap a box to see each of its ten years, and tap it again to go back to the next five. Each box starts at the age shown; the grey age is the Korean count, one or two years higher. The top word is what the first five years are about, the bottom word the last five. A green top edge means a helpful stretch, gold a mix and red one that needs care.',
+  now: 'now',
+  showYears: 'See each of these ten years',
+  yearByYear: (a, b) => `Year by year, ${a}–${b}`,
   seunTitle: 'The next five years',
   seunCols: ['Year', 'Sign of the year', 'What it brings', 'Overall'],
   sign: (el, animal) => `${el} ${animal.toLowerCase()}`,
@@ -155,7 +162,10 @@ const TH: SajuViewWords = {
   daeunTitle: 'ชีวิตคุณทีละสิบปี',
   age: (n) => `อายุ ${n}`,
   daeunNote:
-    'แต่ละช่องคือ 10 ปี คำบนคือห้าปีแรก คำล่างคือห้าปีหลัง ขอบเขียวคือช่วงดี ขอบแดงคือช่วงที่ต้องระวัง ช่องที่มีกรอบคือตอนนี้ เลขสีเทาคืออายุแบบเกาหลี',
+    'กดช่องไหนก็ได้เพื่อดูทีละปีในช่วงนั้น กดซ้ำเพื่อกลับมาดูห้าปีข้างหน้า คำบนคือห้าปีแรก คำล่างคือห้าปีหลัง ขอบบนสีเขียวคือช่วงดี สีทองคือมีทั้งดีและไม่ดี สีแดงคือช่วงที่ต้องระวัง เลขสีเทาคืออายุแบบเกาหลี ซึ่งมากกว่าหนึ่งหรือสองปี',
+  now: 'ตอนนี้',
+  showYears: 'ดูทีละปีในสิบปีนี้',
+  yearByYear: (a, b) => `ทีละปี ${a}–${b}`,
   seunTitle: 'ห้าปีข้างหน้า',
   seunCols: ['ปี', 'สัญลักษณ์ของปี', 'เรื่องเด่น', 'ภาพรวม'],
   sign: (el, animal) => `ปี${animal} ธาตุ${el}`,

@@ -7,14 +7,28 @@ import { pick, useLang } from '../i18n/lang.ts'
 import { APP_WORDS } from '../app/words.ts'
 import { farDown } from './farDown.ts'
 
+/** How long the page is still before the button leaves the text alone. */
+export const REST_MS = 3000
+
 export default function BackToTop() {
   const [lang] = useLang()
   const [show, setShow] = useState(false)
   useEffect(() => {
-    const onScroll = () => setShow(farDown(window.scrollY, window.innerHeight))
+    let rest = 0
+    // It covers a corner of the text, so it leaves once the page has been still for a moment and
+    // comes back with the next move of the page (Po's phone, 22 December 2026).
+    const onScroll = () => {
+      window.clearTimeout(rest)
+      const far = farDown(window.scrollY, window.innerHeight)
+      setShow(far)
+      if (far) rest = window.setTimeout(() => setShow(false), REST_MS)
+    }
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
+    return () => {
+      window.clearTimeout(rest)
+      window.removeEventListener('scroll', onScroll)
+    }
   }, [])
   if (!show) return null
   const label = pick(APP_WORDS, lang).toTop

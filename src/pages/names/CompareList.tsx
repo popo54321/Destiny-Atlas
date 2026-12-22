@@ -1,11 +1,10 @@
-// Several numbers, plates or names side by side, best first (ROADMAP J27).
+// Several numbers or plates side by side, best first (ROADMAP J27).
 import { useState } from 'react'
 import { useWords } from '../../core/text/t.ts'
 import { compare, COMPARE_MAX, compareLines, totalVerdict, type Compared, type CompareKind, type DayPlanet } from '../../sections/names/check.ts'
 import { Grade } from '../../shared/numbers/NumberChecker.tsx'
 import { NUMBER_WORDS } from '../../shared/numbers/words.ts'
 import { setNumberList, useNumberList } from './lists.ts'
-import { glyphs } from './glyphs.ts'
 import { NAMES_WORDS } from './words.ts'
 
 export function CompareList({ kind, personId, birth, current, onOpen }: { kind: CompareKind; personId: string; birth: DayPlanet | null; current: string; onOpen: (text: string) => void }) {
@@ -32,8 +31,7 @@ export function CompareList({ kind, personId, birth, current, onOpen }: { kind: 
       const k = r.read.kalakini
       return [totalWord(r.read.tail ? r.read.digitTotal : r.read.total), k?.where && w.rowDigit(k.digit), r.read.badLetters.length && w.rowLetters(r.read.badLetters.join(' ')), r.read.carPairs.length && w.rowCarPair(r.read.carPairs[0].pair)].filter(Boolean).join(' · ')
     }
-    if (r.kind === 'house') return `${w.rowHouse(r.read.digit)} · ${n.house[r.read.digit].title}`
-    return [r.read.bad.length ? w.rowLetters(glyphs(r.read.bad)) : w.rowNoLetters, totalWord(r.read.given.total)].join(' · ')
+    return `${w.rowHouse(r.read.digit)} · ${n.house[r.read.digit].title}`
   }
 
   return (

@@ -15,7 +15,6 @@ export interface NumberWords {
   pair: Record<string, { v: Verdict; text: string }>
   house: Record<number, ThaiMeaning>
   bank: Record<number, ThaiMeaning>
-  feel: Record<number, ThaiMeaning>
   beyondList: string
 
   label: Record<NumberKind, string>

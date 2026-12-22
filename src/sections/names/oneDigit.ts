@@ -1,5 +1,5 @@
-// The meanings of the three checks that add down to one digit (ROADMAP J27): house numbers,
-// bank account numbers and อายตนะ 6 for a first name. In our own words, after the pages listed in
+// The meanings of the two checks that add down to one digit (ROADMAP J27): house numbers and
+// bank account numbers. In our own words, after the pages listed in
 // sources.ts. The grades are the app's own: 'mixed' where the source tells good and bad together,
 // or where two sources disagree, and then the text says so.
 import type { ThaiMeaning, Verdict } from '../../arts/numerology/thaiTexts.ts'
@@ -36,21 +36,3 @@ export const BANK = table([
   row('mixed', ['Tight for a while', 'money leaves as fast as it comes, though it does not last. MuCraft’s list likes 8 for a business account'], ['เงินขาดมือชั่วคราว', 'เข้าเท่าไรออกเท่านั้น แต่อยู่ไม่นาน ส่วนมูคราฟต์ว่าเลข 8 ดีกับบัญชีธุรกิจ']),
   row('mixed', ['Up and down', 'money rises and falls like the tide, but you manage. MuCraft’s list likes 9 for savings'], ['ขึ้นๆ ลงๆ', 'เงินมีขึ้นมีลง แต่เอาตัวรอดได้ ส่วนมูคราฟต์ว่าเลข 9 ดีกับบัญชีออมทรัพย์']),
 ])
-
-/** อายตนะ 6, after 79hora.com; Sanook names 1, 2, 6, 7, 8 and 9 as the ones to choose. */
-export const FEEL = table([
-  row('good', ['Like a father', 'responsible, looks after the people they love; can be tiring'], ['เหมือนพ่อ', 'รับผิดชอบ ดูแลคนที่รัก อาจเหนื่อยหน่อย']),
-  row('good', ['Like a mother', 'gentle and kind; people like being around them'], ['เหมือนแม่', 'อ่อนโยน ใจดี ใครก็อยากอยู่ใกล้']),
-  row('bad', ['Works for others', 'carries other people’s load and gets little thanks'], ['เหนื่อยเพราะคนอื่น', 'ต้องรับภาระของคนอื่น และมักไม่มีใครเห็นค่า']),
-  row('bad', ['Easily hurt', 'takes things to heart and worries a lot'], ['น้อยใจง่าย', 'เก็บเรื่องเล็กมาคิดมาก ใจไม่ค่อยสงบ']),
-  row('bad', ['Quick to anger', 'acts before thinking, so people keep their distance'], ['โมโหง่าย', 'ทำก่อนคิด คนเลยไม่ค่อยกล้าเข้าใกล้']),
-  row('good', ['Charm', 'liked at first sight, with a comfortable life'], ['มีเสน่ห์', 'ใครเห็นก็ชอบ ชีวิตสุขสบาย']),
-  row('good', ['A good talker', 'gives good reasons and wins people round; can be short-tempered'], ['พูดเก่ง', 'มีเหตุผล โน้มน้าวคนได้ แต่หงุดหงิดง่าย']),
-  row('good', ['A good boss', 'the team respects them, and they carry the team’s load'], ['เป็นหัวหน้าที่ดี', 'ลูกน้องเคารพ แต่ก็ต้องแบกงานของทีมด้วย']),
-  row('good', ['Respected', 'known, looked up to and kind'], ['คนนับถือ', 'เป็นที่รู้จัก มีคนยกย่อง เพราะมีเมตตา']),
-])
-
-/** The strength of each planet (กำลังพระเคราะห์), which its letters carry. */
-export const FEEL_VALUE: Record<number, number> = { 1: 6, 2: 15, 3: 8, 4: 17, 5: 19, 6: 21, 7: 10, 8: 12 }
-/** The Sun's signs that thaibabyname.com counts. Tone marks, ◌ั and ◌์ never count. */
-export const FEEL_VOWELS = 'อะาิีุูเโ'

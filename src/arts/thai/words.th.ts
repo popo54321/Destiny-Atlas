@@ -443,17 +443,14 @@ export const TH: ThaiWords = {
   },
   taksaSection: {
     title: 'ทักษา',
-    plainTitle: 'สีและชื่อมงคล',
-    p1: (p) => `ทักษานับดาวประจำวันทั้งแปดดวงเวียนไป เริ่มจากดาวประจำวันเกิดของคุณคือ${dayPlanetName(p)} คนนิยมใช้ทักษาตั้งชื่อ เลือกสี และหาวันดี`,
-    names: (good, bad) =>
-      `ตั้งชื่อให้ใช้อักษรของดาวที่เป็นศรี เดช และมนตรี ได้แก่ ${list(good.map((p) => `${DAY_PLANET_TH[p]} (${LETTERS[p]})`))} ส่วนอักษรกาลกิณีคืออักษรของ${dayPlanet(bad)} (${LETTERS[bad]}) ควรเลี่ยง`,
+    plainTitle: 'สีมงคลของคุณ',
+    p1: (p) => `ทักษานับดาวประจำวันทั้งแปดดวงเวียนไป เริ่มจากดาวประจำวันเกิดของคุณคือ${dayPlanetName(p)} คนนิยมใช้ทักษาเลือกสีและหาวันดี`,
     colours: (o) =>
       `สีที่ถูกโฉลกคือสี${WEEKDAY[o.sri].colour} (ศรี) สี${WEEKDAY[o.det].colour} (เดช) และสี${WEEKDAY[o.montri].colour} (มนตรี) ส่วนสี${WEEKDAY[o.bad].colour}เป็นสีกาลกิณีของคุณ ตำราให้เลี่ยง`,
     bullet: (k, p) => `${k} (${TAKSA[k].en}): ${dayPlanetName(p)} ${TAKSA[k].text}`,
-    plain1: (p) => `สี วัน และชื่อที่เป็นมงคลของคุณ เริ่มนับจากวันเกิด คือ${PLAIN_DAY[p].name}`,
+    plain1: (p) => `สีและวันที่เป็นมงคลของคุณ เริ่มนับจากวันเกิด คือ${PLAIN_DAY[p].name}`,
     plain2: (o) =>
       `สีที่ถูกโฉลกกับคุณคือสี${WEEKDAY[o.sri].colour} สี${WEEKDAY[o.det].colour} และสี${WEEKDAY[o.montri].colour} ส่วนสี${WEEKDAY[o.bad].colour}เป็นสีกาลกิณีของคุณ วันสำคัญควรเลี่ยง`,
-    plain3: (sri, bad) => `ถ้าจะตั้งชื่อหรือชื่อเล่น ให้เลือกอักษรประจำ${PLAIN_DAY[sri].name} และเลี่ยงอักษรประจำ${PLAIN_DAY[bad].name} ดูรายชื่ออักษรได้ในรายละเอียด`,
   },
   periods: {
     title: 'มหาทักษา',

@@ -2,14 +2,16 @@ import { useState } from 'react'
 import { ART_NAMES, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { tr, type Tr, pick } from '../../i18n/lang.ts'
 import { GRADE_WORD } from '../../core/tone/index.ts'
+import { thatDay } from '../../i18n/thatDay.ts'
 import TodayTimeline from './TodayTimeline.tsx'
 import { artDayLine, splitBest } from './plainToday.ts'
 import { artName } from './dayParts.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 
 /** One art through the day: its verdict, best time, hours and, opened, its reasons. */
-export default function TodayArt({ a, aim, waking, now, today }: { a: ArtDay; aim: Tr; waking: boolean; now?: number; today: boolean }) {
+export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDay; aim: Tr; waking: boolean; now?: number; today: boolean }) {
   const [open, setOpen] = useState(false)
+  const a = today ? day : { ...thatDay(day), almanac: day.almanac }
   const best = a.best ? splitBest(a.best) : null
   const hasSlots = !!a.slots?.length
   return (

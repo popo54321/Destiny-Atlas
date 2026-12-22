@@ -22,9 +22,22 @@ button.link { border: 0; background: none; padding: 0; color: var(--accent); tex
 .bar { height: 0.8rem; background: var(--bg); border-radius: 4px; overflow: hidden; border: 1px solid var(--border); }
 .fill { height: 100%; }
 
-.luck { display: flex; gap: 0.4rem; overflow-x: auto; flex-direction: row-reverse; justify-content: flex-end; }
-.luck-col { flex: 0 0 6.2rem; text-align: center; border: 1px solid var(--border); border-radius: 8px; padding: 0.4rem 0.2rem; background: var(--bg); }
-.luck-col.now { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); background: var(--card); }
+/* The ten-year cards (core/ui/PeriodCards.tsx): all of them in rows, so nothing hides off the side. */
+.periods { display: grid; grid-template-columns: repeat(auto-fill, minmax(5rem, 1fr)); gap: 0.8rem 0.4rem; margin: 0.9rem 0 0.7rem; }
+.period { position: relative; display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; min-width: 0; padding: 0.4rem 0.2rem; text-align: center; overflow-wrap: break-word; border: 1px solid var(--border); border-top: 4px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font-size: 0.85rem; line-height: 1.45; }
+.period > span { display: block; }
+.period .gz { font-family: var(--cjk); font-size: 1.6rem; line-height: 1.25; }
+.period .gz > span { font-family: inherit; }
+.period .period-note { font-size: 0.7rem; }
+.period.now { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); background: var(--card); }
+.period.v-favourable { border-top-color: var(--wood); }
+.period.v-challenging { border-top-color: var(--fire); }
+.period .now-tag { position: absolute; top: -0.75rem; left: 50%; transform: translateX(-50%); padding: 0 0.6rem; border-radius: 999px; background: var(--accent); color: #fbf3e4; font-size: 0.75rem; white-space: nowrap; }
+/* A real gold in every art: the Korean reading's own second colour is red, which here means hard. */
+.period.v-mixed { border-top-color: #a87a1f; }
+.period.selected { outline: 3px dashed #a87a1f; outline-offset: 2px; }
+.period:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.period-years { scroll-margin-top: 1rem; }
 .now-tag { color: var(--accent); font-weight: 600; }
 
 @media (max-width: 640px) {
@@ -47,19 +60,14 @@ button.link { border: 0; background: none; padding: 0; color: var(--accent); tex
 .table th { color: var(--accent); font-family: var(--serif); font-weight: 600; }
 .tone-harmony::marker { color: var(--wood); }
 .tone-tension::marker { color: var(--fire); }
-.luck-col { cursor: pointer; }
-.luck-col.v-favourable { border-top: 4px solid var(--wood); }
-.luck-col.v-challenging { border-top: 4px solid var(--fire); }
-.luck-col.v-mixed { border-top: 4px solid var(--gold); }
-.luck-col.selected { outline: 2px dashed var(--gold); }
 .verdict-tag { font-size: 0.75rem; font-weight: 600; }
 .verdict-tag.favourable { color: var(--wood); }
 .verdict-tag.challenging { color: var(--fire); }
-.verdict-tag.mixed { color: color-mix(in srgb, var(--gold) 70%, #000); }
+.verdict-tag.mixed { color: #76530f; }
 tr.this-year { background: color-mix(in srgb, var(--accent) 7%, transparent); }
 .void { color: var(--muted); font-style: italic; }
 
-.time-options { display: grid; gap: 0.6rem; max-width: 34rem; }
+.time-options { display: grid; gap: 0.6rem; flex: 1 1 100%; }
 .option-block { display: grid; gap: 0.25rem; }
 .explain summary { cursor: pointer; color: var(--accent); }
 .explain p { margin: 0.35rem 0; }

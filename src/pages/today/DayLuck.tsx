@@ -1,6 +1,7 @@
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import type { YMD } from '../../core/time/index.ts'
 import type { ArtId } from '../../arts/ids.ts'
+import { thatDay } from '../../i18n/thatDay.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { getLang, type Tr } from '../../i18n/lang.ts'
 import { dayLuck, luckyArts } from '../../lucky/forPerson.ts'
@@ -11,8 +12,9 @@ import { pick as pickWords } from '../../i18n/lang.ts'
 
 /** Lucky colours and numbers for the day, for the person or in general. */
 /** Only the arts in the choice of what to see (ROADMAP J22). */
-export default function DayLuck({ pick, person, whoName, date, weekday, arts }: { pick: (today: Tr, other: Tr) => string; person: GdPerson | null; whoName: string | undefined; date: YMD; weekday: number; arts: readonly ArtId[] }) {
+export default function DayLuck({ pick, person, whoName, date, weekday, arts, today }: { pick: (today: Tr, other: Tr) => string; person: GdPerson | null; whoName: string | undefined; date: YMD; weekday: number; arts: readonly ArtId[]; today: boolean }) {
   const colourArts = luckyArts(arts)
+  const luck = dayLuck(date, weekday, person, arts)
   const names = arts.map((a) => artName(a))
   return (
     <details className="today-luck">
@@ -31,7 +33,7 @@ export default function DayLuck({ pick, person, whoName, date, weekday, arts }: 
               { en: W.en.noOneChosenDay, th: W.th.noOneChosenDay },
             )}
       </p>}
-      {colourArts.length > 0 && <LuckList list={dayLuck(date, weekday, person, arts)} />}
+      {colourArts.length > 0 && <LuckList list={today ? luck : thatDay(luck)} />}
       {colourArts.length > 0 && person && (
         <p className="small">
           <a href="#read">{pickWords(W).yourLifelongLuckyColours}</a>

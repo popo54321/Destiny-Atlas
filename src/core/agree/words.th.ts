@@ -23,7 +23,7 @@ export const TH: AgreeWords = {
     })[v],
   noViewFor: (p) => `ไม่มีสายไหนดูเรื่อง${p}`,
   fromTopics: ({ good, split, avoid, mixed }) => {
-    const parts = [good.length ? `ดีเรื่อง${thaiList(good)}` : '', split.length ? `ยังไม่ชัดเรื่อง${thaiList(split)}` : '', avoid.length ? `ไม่ใช่วันของ${thaiList(avoid)}` : ''].filter(Boolean)
+    const parts = [good.length ? `ดีเรื่อง${thaiList(good)}` : '', split.length ? `ยังไม่ชัดเรื่อง${thaiList(split)}` : '', avoid.length ? `ไม่เหมาะกับ${thaiList(avoid)}` : ''].filter(Boolean)
     if (!parts.length) return mixed.length ? 'วันธรรมดา ไม่มีเรื่องไหนเด่น' : 'ไม่มีสายไหนดูวันนี้'
     return parts.join(' ')
   },

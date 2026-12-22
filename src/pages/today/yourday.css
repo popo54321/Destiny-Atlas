@@ -4,10 +4,11 @@
 .yd-head { overflow-wrap: anywhere; }
 .yd-by { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.5rem; }
 .yd-by select { min-height: 2.75rem; max-width: 100%; font: inherit; }
-.yd-rows { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 0.55rem 1.4rem; }
-.yd-row { min-width: 0; display: grid; grid-template-columns: 8.6rem minmax(0, 1fr); gap: 0.1rem 0.6rem; align-items: baseline; }
+/* Two answers side by side where there is room; one left alone in its row takes the whole of it. */
+.yd-rows { margin: 0; display: flex; flex-wrap: wrap; gap: 0.55rem 1.4rem; }
+.yd-row { flex: 1 1 min(100%, 21rem); min-width: 0; display: grid; grid-template-columns: minmax(0, 8.6rem) minmax(0, 1fr); gap: 0.1rem 0.6rem; align-items: baseline; }
 @media (max-width: 350px) { .yd-row { grid-template-columns: minmax(0, 1fr); } }
-.yd-rows .yd-wide { grid-column: 1 / -1; }
+.yd-rows .yd-wide { flex-basis: 100%; }
 .yd-rows dt { font-weight: 600; color: var(--heading); font-size: 0.92rem; }
 .yd-rows dd { margin: 0; overflow-wrap: anywhere; }
 .yd-line { display: block; }
@@ -18,4 +19,11 @@
 .yd-every > summary { display: list-item; min-height: 2.75rem; padding: 0.6rem 0; cursor: pointer; }
 .next-good { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem; margin-top: 0.3rem; }
 .next-good-day { font-weight: 600; min-width: 0; flex: 0 1 auto; }
-.next-good-btn { white-space: nowrap; display: inline-flex; align-items: center; min-height: 2.75rem; }
+.next-good-btn { flex: 0 0 auto; max-width: 100%; display: inline-flex; align-items: center; min-height: 2.75rem; }
+/* On a phone the label column narrows, and the button to more good days takes the row's width
+   instead of sticking out of the card. */
+@media (max-width: 480px) {
+  .yd-row { grid-template-columns: minmax(0, 7rem) minmax(0, 1fr); }
+  .next-good-day, .next-good-btn { flex: 1 1 100%; justify-content: center; text-align: center; }
+  .next-good-day { text-align: left; }
+}

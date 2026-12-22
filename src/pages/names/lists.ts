@@ -1,4 +1,4 @@
-// The numbers, plates and names a person is comparing (ROADMAP J27), kept in this browser per
+// The numbers and plates a person is comparing (ROADMAP J27), kept in this browser per
 // person as typed, one per line. Bank account numbers have no list and are never kept.
 import { KEYS, createStore, readJson, useStore, writeJson } from '../../core/store/index.ts'
 import type { CompareKind } from '../../sections/names/check.ts'

@@ -70,6 +70,7 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
 
   return (
     <section id={APP_CARD_ID} className="card app-card">
+      <div>
       <h2>📲 {w.appAndUpdates}</h2>
       <p className="small">{w.youHave(buildDate(BUILD, lang), kindText)}</p>
       <p className="small muted">{w.updatesArriveByThemselves}</p>
@@ -123,7 +124,9 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
           })}
         </ol>
       )}
+      </div>
 
+      <div>
       <h3>{w.getTheApp}</h3>
       <div className="app-card-row">
         <a className={`btn${androidBrowser ? '' : ' secondary'}`} href={androidApkUrl()} download>
@@ -142,6 +145,7 @@ export default function AppCard({ kind = currentAppKind(), androidBrowser = onAn
       </p>
       {!isNative() && <p className="small muted">{w.movingFromOldApp}</p>}
       <p className="small muted">{w.iphoneSteps}</p>
+      </div>
     </section>
   )
 }

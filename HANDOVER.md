@@ -1297,3 +1297,11 @@ A 10-year export with every art and Good days used to run in the page, one step 
 - Size: the phone's own screen in pixels, upright, up to 4096 high; 1080 by 2400 on a computer. The same choices always give the same picture.
 
 **Tests:** `src/reminders/reminders.test.ts` (days, one a day, workers, calendar file, and the Android side with a stand-in plugin), `src/pages/reminders/reminders.test.tsx`, `src/shared/picture/picture.test.tsx`, `src/pages/wallpaper/wallpaper.test.ts`. The saved keys now number 43. The Today and Compatibility golden files gained the picture button, and nothing else changed in them.
+
+## Lucky names taken out (22 December 2026)
+
+Po: "remove ชื่อมงคล, We will keep only number. I think name is too subjective and personal." The name check, the name finder and their files are gone (`FindName.tsx`, `NameCheck.tsx`, `find.*`, `glyphs.ts`, `finder.ts`, `firstNames.ts`), and so are the naming letters in the Thai reading. Sections above that describe them are history.
+
+- The page is **Lucky numbers** (เบอร์มงคล): phone, plate, house and bank account. The tab id, the folders and the address stay `names`, so old links work.
+- Lists of names people had saved stay in `bazi.numberLists.v1` unread; nothing deletes them.
+- Kept: the numerology reading's name numbers (that art is half names), the Good days purposes "Naming a baby" and "Changing your name", and the articles that say Thais choose names by weekday.

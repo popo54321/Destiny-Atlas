@@ -1,13 +1,11 @@
-// The Lucky names and numbers page's working (ROADMAP J6 and J27).
+// The Lucky numbers page's working (ROADMAP J6 and J27).
 import { describe, expect, it } from 'vitest'
 import { THAI_PAIR_TH, THAI_TOTAL_TH } from '../../arts/numerology/thaiTexts.th.ts'
 import { THAI_TOTAL } from '../../arts/numerology/thaiTexts.ts'
-import { BIRTH_DAYS, compare, digitRoot, goodDigits, goodEndings, grade, kalakiniDigit, lettersByPlace, readBank, readFeel, readHouse, readName, readPhone, readPlate } from './check.ts'
-import { FEEL } from './oneDigit.ts'
+import { BIRTH_DAYS, compare, digitRoot, goodDigits, goodEndings, grade, kalakiniDigit, readBank, readHouse, readPhone, readPlate } from './check.ts'
 import { NUMBER_WORDS } from '../../shared/numbers/words.ts'
-import { NAMES_WORDS } from '../../pages/names/words.ts'
 
-describe('the birth day’s letters and digits', () => {
+describe('the birth day’s digits', () => {
   it('gives the bad-luck digit of each birth day as Thairath lists it', () => {
     // Sunday 6, Monday 1, Tuesday 2, Wednesday 3, Wednesday night 5, Thursday 7, Friday 8, Saturday 4.
     expect(BIRTH_DAYS.map(kalakiniDigit)).toEqual([6, 1, 2, 3, 5, 7, 8, 4])
@@ -15,85 +13,10 @@ describe('the birth day’s letters and digits', () => {
   it('gives Sunday’s helpful digits: power 3, luck 4, support 8', () => {
     expect(goodDigits(1)).toEqual([3, 4, 8])
   })
-  it('gives the bad-luck letters each naming list gives', () => {
-    const bad = (d: Parameters<typeof lettersByPlace>[0]) => lettersByPlace(d).find((r) => r.place === 'กาลกิณี')!.letters.join('')
-    expect(bad(1)).toBe('ศษสหฬฮ') // Sunday
-    expect(bad(3)).toBe('กขฃคฅฆง') // Tuesday
-    expect(bad(8)).toBe('บปผฝพฟภม') // Wednesday night
-    expect(bad(5)).toBe('ดตถทธน') // Thursday
-    expect(bad(6)).toBe('ยรลว') // Friday
-    expect(bad(7)).toBe('ฎฏฐฑฒณ') // Saturday
-  })
   it('adds digits down to one', () => {
     expect(digitRoot(46)).toBe(1)
     expect(digitRoot(9)).toBe(9)
     expect(digitRoot(99)).toBe(9)
-  })
-})
-
-describe('a name', () => {
-  it('finds the bad-luck letters for the birth day, each once', () => {
-    const r = readName('สมศักดิ์ ศรีสุข', 1)! // Sunday: ศ ษ ส ห ฬ ฮ
-    expect(r.bad).toEqual(['ส', 'ศ'])
-  })
-  it('counts the vowels as the Sun’s letters, so Monday-born names avoid them', () => {
-    expect(readName('สมชาย', 2)!.bad).toEqual(['า'])
-    expect(readName('สมชย', 2)!.bad).toEqual([])
-    expect(readName('มานี', 2)!.bad).toEqual(['า', 'ี'])
-  })
-  it('takes the first consonant, past a leading vowel', () => {
-    const r = readName('เกศ', 4)!
-    expect(r.first?.ch).toBe('ก')
-    expect(r.letters.map((l) => l.ch)).toEqual(['เ', 'ก', 'ศ'])
-  })
-  it('leaves tone marks out of the letters but keeps the name’s number', () => {
-    const r = readName('น้ำ', 1)!
-    expect(r.letters.map((l) => l.ch)).toEqual(['น', 'ำ'])
-    expect(r.number?.total).toBe(5 + 2 + 1)
-  })
-  it('gives nothing for a name with no Thai letter', () => {
-    expect(readName('Somchai', 1)).toBeNull()
-  })
-})
-
-describe('the three numbers of a name (J27)', () => {
-  it('leaves the title out of every sum, typed with or without a space', () => {
-    for (const t of ['นาย สมชาย ใจดี', 'นายสมชาย ใจดี', 'ด.ช. สมชาย ใจดี', 'เด็กชายสมชาย ใจดี', 'Mr. สมชาย ใจดี', 'คุณ สมชาย ใจดี']) {
-      const r = readName(t, 6)!
-      expect([r.given.total, r.surname?.total, r.number!.total], t).toEqual([23, 20, 43])
-      expect(r.title, t).not.toBe('')
-    }
-    expect(readName('นางสาวกมล ใจดี', 6)!.given.text).toBe('กมล')
-  })
-  it('does not take a title out of a name that only starts like one', () => {
-    for (const t of ['คุณากร', 'นายิกา', 'นางเยาว์ ใจดี', 'นายก']) expect(readName(t, 6)!.title, t).toBe('')
-  })
-  it('gives no surname when one name is typed', () => {
-    expect(readName('สมชาย', 6)!.surname).toBeNull()
-  })
-  it('works อายตนะ 6 as published', () => {
-    // thaibabyname.com's own examples: ปิยปราชญ์ = 90 → 9 and วัจนะประสิทธิ์ = 126 → 9.
-    expect(readFeel('ปิยปราชญ์')).toMatchObject({ sum: 90, digit: 9 })
-    expect(readFeel('วัจนะประสิทธิ์')).toMatchObject({ sum: 126, digit: 9 })
-    // Three results published on theluckyname.com, as the audit report lists them.
-    expect([readFeel('กชกมล').digit, readFeel('ศรัณยพงศ์').digit, readFeel('สุวโรจน์').digit]).toEqual([6, 9, 3])
-  })
-  it('says what the other school gives when it counts every vowel', () => {
-    // แ is not among the eight vowels thaibabyname.com counts: 15 + 21 = 36 → 9, with แ 42 → 6.
-    expect(readFeel('แกส')).toMatchObject({ digit: 9, allVowels: 6 })
-    expect(readFeel('กมล').allVowels).toBeNull()
-  })
-  it('likes 1, 2, 6, 7, 8 and 9, as Sanook says', () => {
-    expect([1, 2, 3, 4, 5, 6, 7, 8, 9].filter((n) => FEEL.en[n].v === 'good')).toEqual([1, 2, 6, 7, 8, 9])
-  })
-  it('does not fail a Monday name for ◌ั alone', () => {
-    const r = readName('ธันว', 2)!
-    expect([r.bad, r.soft, r.grade === 'bad']).toEqual([[], true, false])
-  })
-  it('takes a bad-luck letter in the surname more lightly than one in the first name', () => {
-    expect(readName('สมชาย ใจดี', 6)!.grade).toBe('bad')
-    expect(readName('พิพัฒน์ ศรีสุข', 6)!).toMatchObject({ badGiven: [], bad: ['ร'], grade: 'mixed' })
-    expect(readName('พิพัฒน์', 6)!.grade).toBe('good')
   })
 })
 
@@ -182,8 +105,7 @@ describe('several side by side', () => {
     expect(rows.map((r) => r.text)).toEqual(['081 465 6545', '0651654565', '0837137071'])
     expect(unread).toEqual(['hello'])
   })
-  it('compares names for a birth day, plates and houses', () => {
-    expect(compare('name', 'สมชาย\nพิพัฒน์', 6).rows.map((r) => r.text)).toEqual(['พิพัฒน์', 'สมชาย'])
+  it('compares plates and houses', () => {
     expect(compare('plate', 'กข 1234\n9กด 9999', 6).rows[0].text).toBe('9กด 9999')
     expect(compare('house', '7, 122/19', null).rows.map((r) => r.text)).toEqual(['122/19', '7'])
   })
@@ -201,9 +123,6 @@ describe('real-looking numbers, worked by hand', () => {
   it.each([
     ['1กข 4567', 22, 26], ['4กข 5900', 14, 21], ['กข 1234', 10, 13], ['9กด 9999', 36, 47], ['ศว 1212', 6, 19], ['ศศ 5959', 28, 42], ['3ขค 88 เชียงใหม่', 16, 25],
   ])('plate %s totals %i and %i', (n, digits, all) => expect(readPlate(n, 1)!).toMatchObject({ digitTotal: digits, total: all }))
-  it.each([
-    ['สมชาย ใจดี', 23, 20], ['นายพิพัฒน์ ใจดี', 41, 20], ['มิลิน ถิ่นไทใจดี', 24, 41], ['ปิยปราชญ์ วัจนะประสิทธิ์', 36, 64], ['กมล รักไทย', 12, 27],
-  ])('name %s: %i and %i', (n, given, surname) => expect(readName(n, 1)!).toMatchObject({ given: { total: given }, surname: { total: surname } }))
   it.each([['99/9', 9], ['122/19', 6], ['1205', 8], ['88/4', 2]])('house %s comes to %i', (n, digit) => expect(readHouse(n, 1)!.digit).toBe(digit))
 })
 
@@ -220,12 +139,9 @@ describe('the words', () => {
     // The entries Sanook opens with "not good" are all weak.
     for (const n of [35, 37, 48, 49, 58, 61, 62, 66, 68, 70, 71, 73, 76, 77, 78, 80, 81, 83, 84, 94]) expect(THAI_TOTAL[n].v, String(n)).toBe('bad')
   })
-  it('names every birth day and place in both languages', () => {
-    for (const lang of ['en', 'th'] as const) {
-      const w = NAMES_WORDS[lang]
+  it('names every birth day in both languages', () => {
+    for (const lang of ['en', 'th'] as const)
       for (const d of BIRTH_DAYS) expect(NUMBER_WORDS[lang].day[d]).toBeTruthy()
-      for (const r of lettersByPlace(1)) expect(w.place[r.place].name && w.place[r.place].means).toBeTruthy()
-    }
   })
   it('says "an 8" and "a 6"', () => {
     expect(NUMBER_WORDS.en.digitLast(8, 'Friday')).toContain('an 8')

@@ -27,7 +27,7 @@ export const TH: NumerologyViewWords = {
   fromSinsaeComS: 'จาก sinsae.com s-momclub.com และ programcalculator.com ซึ่งให้ค่าตรงกันทุกตัวที่มี บางตารางไม่มีไม้ตรี ค่าที่ตารางทั่วไปให้คือ 7',
   checkANumber: 'เช็กเบอร์โทร ทะเบียนรถ บ้านเลขที่ หรือเลขบัญชี',
   thisIsThaiPopular: 'เป็นความเชื่อแบบไทย ไว้ดูประกอบการตัดสินใจ',
-  moreOnNamesPage: 'เทียบหลายเบอร์หรือเช็กชื่อไทยได้ที่หน้าชื่อมงคล เบอร์มงคล',
+  moreOnNamesPage: 'เทียบหลายเบอร์ได้ที่หน้าเบอร์มงคล',
   yourNameInNumbers: 'ชื่อของคุณเป็นตัวเลข',
   vowels: 'สระ',
   consonants: 'พยัญชนะ',

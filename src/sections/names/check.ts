@@ -1,24 +1,23 @@
-// The working of the Lucky names and numbers page (ROADMAP J6), without React. Pages may not
+// The working of the Lucky numbers page (ROADMAP J6), without React. Pages may not
 // reach inside an art's folder, so the page gets the numerology art's Thai tables from here.
-// A name: each letter's ทักษา group, and the place that group holds for the birth day.
 // A phone number or a car plate: the digit sum, the digit pairs, and the birth day's
 // bad-luck digit (เลขกาลกิณี). The letter table, the sums and the pairs are the
 // numerology art's own (src/arts/numerology/thaiNumbers.ts). House and bank account numbers add
 // down to one digit (oneDigit.ts holds their meanings). The numerology reading's "Check a
 // number" uses the same functions through src/shared/numbers, so both give the same answer.
 import * as S from 'suriyayatra'
-import { addDigits, birthPlanet, letterGroup, norm, pairKey, pairsOf, phoneCheck, plateCheck, PLANET_LETTERS, splitTitle, thaiName, toArabic, type ThaiName } from '../../arts/numerology/thaiNumbers.ts'
+import { addDigits, birthPlanet, pairKey, pairsOf, phoneCheck, plateCheck, PLANET_LETTERS, toArabic } from '../../arts/numerology/thaiNumbers.ts'
 import { THAI_PAIR, THAI_TOTAL, VERDICT_EN, type ThaiMeaning, type Verdict } from '../../arts/numerology/thaiTexts.ts'
-import { BANK, FEEL, FEEL_VALUE, FEEL_VOWELS, HOUSE } from './oneDigit.ts'
+import { BANK, HOUSE } from './oneDigit.ts'
 import { THAI_PAIR_TH, THAI_TOTAL_TH, VERDICT_TH } from '../../arts/numerology/thaiTexts.th.ts'
 
 export type { ThaiMeaning, Verdict }
-export { birthPlanet, pairKey, splitTitle }
+export { birthPlanet, pairKey }
 
 /** The 1–100 meanings, the pair and one-digit meanings and the grade words of Thai เลขศาสตร์, in each language. */
 export const MEANINGS = {
-  en: { total: THAI_TOTAL, pair: THAI_PAIR, verdict: VERDICT_EN, house: HOUSE.en, bank: BANK.en, feel: FEEL.en },
-  th: { total: THAI_TOTAL_TH, pair: THAI_PAIR_TH, verdict: VERDICT_TH, house: HOUSE.th, bank: BANK.th, feel: FEEL.th },
+  en: { total: THAI_TOTAL, pair: THAI_PAIR, verdict: VERDICT_EN, house: HOUSE.en, bank: BANK.en },
+  th: { total: THAI_TOTAL_TH, pair: THAI_PAIR_TH, verdict: VERDICT_TH, house: HOUSE.th, bank: BANK.th },
 }
 
 export type Place = S.TaksaPlace
@@ -30,21 +29,11 @@ export const BIRTH_DAYS: readonly DayPlanet[] = [1, 2, 3, 4, 8, 5, 6, 7]
 /** The eight places, in ทักษา order. */
 export const PLACES: readonly Place[] = S.TAKSA_PLACES
 
-/** The places naming guides want the first letter of a name to come from. */
+/** The three best places: power, luck and support. */
 export const BEST_PLACES: readonly Place[] = ['เดช', 'ศรี', 'มนตรี']
-
-/** How a place reads for a name or a number: one of the best three, the bad-luck place, or fine. */
-export type Feel = 'best' | 'fine' | 'bad'
-export const placeFeel = (p: Place): Feel => (p === 'กาลกิณี' ? 'bad' : BEST_PLACES.includes(p) ? 'best' : 'fine')
 
 /** The planet in each place for a birth day. */
 export const placesFor = (birth: DayPlanet): Record<Place, DayPlanet> => S.taksa(birth)
-
-/** The letters of each place for a birth day, in ทักษา order. */
-export function lettersByPlace(birth: DayPlanet): { place: Place; planet: DayPlanet; letters: string[] }[] {
-  const t = placesFor(birth)
-  return PLACES.map((place) => ({ place, planet: t[place], letters: [...PLANET_LETTERS[t[place]]] }))
-}
 
 /** The digit of a place for a birth day: the Thai planet numbers are the digits 1 to 8. */
 export const digitOf = (birth: DayPlanet, place: Place): number => placesFor(birth)[place]
@@ -61,8 +50,6 @@ export function digitRoot(n: number): number {
   while (x > 9) x = [...String(x)].reduce((a, c) => a + Number(c), 0)
   return x
 }
-
-const isConsonant = (c: string) => /[ก-ฮ]/.test(c)
 
 // ---------- One grade from several checks ----------
 
@@ -86,102 +73,6 @@ const scoreOf = (checks: readonly Weighed[]): number => checks.reduce((a, [v, n]
 /** The grade of a total in the 1–100 list; undefined beyond it. */
 export const totalVerdict = (n: number): Verdict | undefined => THAI_TOTAL[n]?.v
 const totalCheck = (n: number): Verdict => totalVerdict(n) ?? 'mixed'
-
-// ---------- A name ----------
-
-export interface LetterRead {
-  ch: string
-  planet: DayPlanet
-  place: Place
-}
-
-/** The number and grade of one part of a name. */
-export interface PartTotal {
-  text: string
-  total: number
-}
-
-/** อายตนะ 6: the planets' strengths added down to one digit. */
-export interface FeelRead {
-  sum: number
-  digit: number
-  /** The digit when every vowel counts, as some teachers do; null when it comes to the same. */
-  allVowels: number | null
-}
-
-export interface NameRead {
-  /** The title left out of every sum (นาย, นางสาว …), or ''. */
-  title: string
-  /** Every letter and vowel that a ทักษา group holds, in the order typed (tone marks left out). */
-  letters: LetterRead[]
-  /** The bad-luck letters found, each once, without the sign some teachers allow. */
-  bad: string[]
-  /** Those of them in the first name. */
-  badGiven: string[]
-  /** True when ไม้หันอากาศ (◌ั) falls in the bad-luck group: Wongnai's list avoids it, Sanook's allows it. */
-  soft: boolean
-  /** The first consonant of the name (leading vowels such as เ are skipped), if any. */
-  first: LetterRead | null
-  /** The name's number by the เลขศาสตร์ letter table. */
-  number: ThaiName | null
-  given: PartTotal
-  /** Everything after the first name, or null when only one name was typed. */
-  surname: PartTotal | null
-  /** The first name by อายตนะ 6. */
-  feel: FeelRead
-  grade: Verdict
-  score: number
-}
-
-/** The first name by อายตนะ 6 (thaibabyname.com's way: only อะ อา อิ อี อุ อู เอ โอ count among the vowels). */
-export function readFeel(given: string): FeelRead {
-  let sum = 0
-  let more = 0
-  for (const ch of norm(given)) {
-    const p = letterGroup(ch)
-    if (!p || ch === 'ั') continue
-    if (p !== 1 || FEEL_VOWELS.includes(ch)) sum += FEEL_VALUE[p]
-    else more += FEEL_VALUE[1]
-  }
-  const digit = digitRoot(sum)
-  const all = digitRoot(sum + more)
-  return { sum, digit, allVowels: all === digit ? null : all }
-}
-
-const SOFT = 'ั'
-
-/** Reads a Thai name for a birth day. Null when it holds no Thai letter. */
-export function readName(full: string, birth: DayPlanet): NameRead | null {
-  const { title, name } = splitTitle(full)
-  const number = thaiName(full)
-  if (!number) return null
-  const lettersOf = (text: string): LetterRead[] =>
-    [...norm(text)].flatMap((ch) => {
-      const planet = letterGroup(ch)
-      return planet ? [{ ch, planet, place: S.taksaPlace(birth, planet) }] : []
-    })
-  const letters = lettersOf(name)
-  if (!letters.length) return null
-  const badIn = (ls: LetterRead[]) => [...new Set(ls.filter((l) => l.place === 'กาลกิณี' && l.ch !== SOFT).map((l) => l.ch))]
-  const [givenWord, ...rest] = number.words
-  const given = { text: givenWord.word, total: givenWord.total }
-  const surname = rest.length ? { text: rest.map((w) => w.word).join(' '), total: rest.reduce((a, w) => a + w.total, 0) } : null
-  const bad = badIn(letters)
-  const badGiven = badIn(lettersOf(given.text))
-  const soft = letters.some((l) => l.ch === SOFT && l.place === 'กาลกิณี')
-  const first = letters.find((l) => isConsonant(l.ch)) ?? null
-  const feel = readFeel(given.text)
-  // The bad-luck letters are the firm rule, so one in the first name makes the name weak by itself.
-  // A family name is handed down and most people keep theirs, so there it only takes the edge off.
-  const checks: Weighed[] = [
-    [badGiven.length ? 'bad' : bad.length || soft ? 'mixed' : 'good', 3],
-    [first ? ({ best: 'good', fine: 'mixed', bad: 'bad' } as const)[placeFeel(first.place)] : 'mixed', 1],
-    [totalCheck(given.total), 1],
-    [FEEL.en[feel.digit].v, 1],
-  ]
-  if (surname) checks.push([totalCheck(number.total), 1])
-  return { title, letters, bad, badGiven, soft, first, number, given, surname, feel, grade: badGiven.length ? 'bad' : grade(checks), score: scoreOf(checks) }
-}
 
 // ---------- The birth day's bad-luck digit ----------
 
@@ -374,12 +265,11 @@ export const readBank = (input: string) => (toArabic(input).replace(/\D/g, '').l
 // ---------- Several side by side ----------
 
 /** What can be compared. Bank accounts are left out on purpose: nobody should paste a list of them. */
-export type CompareKind = 'phone' | 'plate' | 'name' | 'house'
+export type CompareKind = 'phone' | 'plate' | 'house'
 
 export type Compared = { text: string } & (
   | { kind: 'phone'; read: PhoneRead }
   | { kind: 'plate'; read: PlateRead }
-  | { kind: 'name'; read: NameRead }
   | { kind: 'house'; read: OneDigitRead }
 )
 export const COMPARE_MAX = 10
@@ -396,12 +286,8 @@ function readFor(kind: CompareKind, text: string, birth: DayPlanet | null): Comp
     const read = readPlate(text, birth)
     return read && { kind, text, read }
   }
-  if (kind === 'house') {
-    const read = readHouse(text, birth)
-    return read && { kind, text, read }
-  }
-  const read = birth && readName(text, birth)
-  return read ? { kind, text, read } : null
+  const read = readHouse(text, birth)
+  return read && { kind, text, read }
 }
 
 const RANK: Record<Verdict, number> = { good: 2, mixed: 1, bad: 0 }

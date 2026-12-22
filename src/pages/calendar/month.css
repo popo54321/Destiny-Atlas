@@ -95,3 +95,13 @@
   .mg-beside-panel .mg-sheet-head { border-radius: 16px 16px 0 0; }
   .mg-pick { margin: 0; border: 2px dashed var(--moo-pink-mid); }
 }
+
+/* On a phone: the two arrows side by side, the month and the year under them; and the dot sits in
+   the corner, clear of a two-figure date. */
+@media (max-width: 480px) {
+  .mg-month .plan-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+  .mg-month .plan-nav select { order: 1; width: 100%; min-height: 2.75rem; }
+  .mg-month .plan-nav button:nth-of-type(n + 3) { order: 2; grid-column: 1 / -1; }
+  .mg-num { align-self: flex-start; padding-left: 0.35rem; }
+  .mg-dot { top: 4px; right: 3px; width: 7px; height: 7px; }
+}

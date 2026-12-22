@@ -12,6 +12,17 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Lucky numbers on their own',
+      notes: ['Checking and finding lucky names has been taken out. The page is now Lucky numbers, for phone numbers, car plates, house numbers and bank accounts. A Thai name you saved is still in the numerology reading.'],
+    },
+    th: {
+      title: 'เหลือแค่เบอร์มงคล',
+      notes: ['เอาส่วนเช็กชื่อและหาชื่อมงคลออกแล้ว หน้านี้เหลือเบอร์โทร ทะเบียนรถ บ้านเลขที่ และเลขบัญชี ส่วนชื่อไทยที่เคยบันทึกไว้ยังอยู่ในหน้าดูดวงเลขศาสตร์'],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Reminders, pictures to share and a lucky wallpaper',
       notes: [
         'New: Reminders for Buddhist holy days, festivals, a vow, a good day coming up or the day’s colour, at the time you pick. All of them are off until you turn them on. The Android app reminds you by itself once you install its newest version; anywhere else, save a calendar file with alerts.',
@@ -25,6 +36,42 @@ export const CHANGELOG: ChangeEntry[] = [
         'ใหม่: แจ้งเตือนวันพระ เทศกาล วันแก้บน วันดีที่ใกล้ถึง หรือสีประจำวัน ตามเวลาที่เลือก ทุกข้อปิดไว้ก่อนจนกว่าจะเปิดเอง แอปบน Android เตือนได้เลยเมื่อติดตั้งเวอร์ชันล่าสุด ส่วนเครื่องอื่นให้บันทึกไฟล์ปฏิทินที่ตั้งเตือนไว้แล้ว',
         'แชร์เป็นรูปได้ ทั้งดวงวันนี้ วันดี ดวงคู่ และความฝัน ในรูปจะไม่มีชื่อและวันเกิด ถ้าไม่ได้เปิดไว้',
         'ใหม่: วอลเปเปอร์สีมงคล วาดภาพพื้นหลังมือถือตามสีมงคลของแต่ละคน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Fixes on every page, on phones and computers',
+      notes: [
+        'Tap a day in the Calendar, or look for a good day, and the notes now speak of that day. They used to say “today” whatever the date.',
+        'On a phone: the button back to the top leaves the screen once you stop scrolling, so it no longer covers the words. The two month buttons sit side by side, and the Zi Wei board says it can slide.',
+        'On a computer: a reading you open takes the whole width, and Lucky home, Birth details and More have no empty halves.',
+      ],
+    },
+    th: {
+      title: 'แก้จุดที่มีปัญหาทุกหน้า ทั้งในมือถือและคอมพิวเตอร์',
+      notes: [
+        'แตะวันในปฏิทินหรือหาวันดี คำอธิบายจะพูดถึงวันที่เลือกแล้ว จากเดิมที่เขียนว่า “วันนี้” ทุกวัน',
+        'ในมือถือ ปุ่มกลับขึ้นบนจะหายไปเองเมื่อหยุดเลื่อน ไม่บังตัวหนังสือแล้ว ปุ่มเดือนก่อนกับเดือนถัดไปอยู่คู่กัน และผังจื่อเวยบอกไว้ว่าปัดดูด้านข้างได้',
+        'ในคอมพิวเตอร์ ดวงที่เปิดอ่านกว้างเต็มหน้า ส่วนหน้าบ้านมงคล ข้อมูลเกิด และเพิ่มเติม ไม่มีที่ว่างครึ่งหน้าแล้ว',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'All your ten-year periods, and a tidier home page',
+      notes: [
+        'Chinese and Korean readings: every ten-year period now shows, from childhood on, with the one you are in marked “now”. Tap any of them to see its ten years.',
+        'Home: on a computer the cards fill the page with no gaps, and each topic is one card to tap. On a phone, nothing sticks out of the screen or covers the Holy Moo name any more.',
+      ],
+    },
+    th: {
+      title: 'เห็นชีวิตทีละสิบปีครบทุกช่วง และหน้าแรกเป็นระเบียบขึ้น',
+      notes: [
+        'ดวงจีนและซาจูเกาหลีแสดงครบทุกช่วงสิบปีตั้งแต่เด็ก ช่วงที่อยู่ตอนนี้มีป้ายบอก แตะช่วงไหนก็เห็นทีละปีในสิบปีนั้น',
+        'หน้าแรกบนคอมพิวเตอร์จัดการ์ดใหม่ ไม่มีช่องว่างแล้ว เรื่องละหนึ่งการ์ด แตะเข้าไปได้เลย ส่วนในมือถือไม่มีอะไรล้นจอหรือบังชื่อ Holy Moo อีก',
       ],
     },
   },
