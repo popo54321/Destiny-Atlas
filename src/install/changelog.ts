@@ -10,6 +10,23 @@ export interface ChangeEntry {
 
 export const CHANGELOG: ChangeEntry[] = [
   {
+    date: '2026-12-22',
+    en: {
+      title: 'More respectful Thai in Places to pray',
+      notes: [
+        'In the Thai version, the texts about kings, Buddha images, monks and gods now use the proper respectful words.',
+        'This is the first part. The rest of the Thai is being checked too.',
+      ],
+    },
+    th: {
+      title: 'แก้คำในหน้าที่ไหว้ให้สุภาพขึ้น',
+      notes: [
+        'ข้อความเรื่องพระมหากษัตริย์ พระพุทธรูป พระสงฆ์ และเทพเจ้า ใช้คำที่ถูกต้องและให้เกียรติแล้ว',
+        'รอบนี้เป็นส่วนแรก ภาษาไทยส่วนอื่นกำลังตรวจอยู่',
+      ],
+    },
+  },
+  {
     date: '2026-12-21',
     en: {
       title: 'A bar at the bottom of the screen',

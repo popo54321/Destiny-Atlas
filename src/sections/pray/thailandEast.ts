@@ -342,7 +342,7 @@ export const THAI_EAST_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Bang Phra, Sriracha, Chonburi', 'บางพระ อ.ศรีราชา จ.ชลบุรี'),
-    deity: b('Phra Mae Thorani, the Earth goddess, and the temple’s abbots, Luang Pho Sanga and before him Luang Pho Yongyut', 'พระแม่ธรณี และเจ้าอาวาสของวัด หลวงพ่อสังข์ และหลวงพ่อยงยุทธ เจ้าอาวาสองค์ก่อน'),
+    deity: b('Phra Mae Thorani, the Earth goddess, and the temple’s abbots, Luang Pho Sanga and before him Luang Pho Yongyut', 'พระแม่ธรณี และเจ้าอาวาสของวัด หลวงพ่อสังข์ และหลวงพ่อยงยุทธ เจ้าอาวาสรูปก่อน'),
     askFor: ['house', 'money'],
     why: b(
       'People bring the deeds of a house or land they want to sell. In 2023 Pattaya Mail reported thousands of owners and estate agents at a ceremony here, where the abbot sprinkled holy water on more than 3,000 deeds so the land would sell easily and at a good price. Some said they sold within a week.',
