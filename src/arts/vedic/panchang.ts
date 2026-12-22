@@ -56,14 +56,19 @@ function changes(f: (t: number) => number, from: number, to: number, step = HOUR
   let a = from
   let va = f(from)
   while (a < to) {
-    const b = Math.min(a + step, to)
-    const vb = f(b)
-    if (vb === va) {
-      a = b
+    // Look four steps ahead first. Everything asked for here only moves forward, and the quickest of
+    // them, the karana, lasts over nine hours, so at most one change fits in the stretch and an
+    // unchanged end means an unchanged stretch.
+    const far = Math.min(a + 4 * step, to)
+    if (f(far) === va) {
+      a = far
       continue
     }
-    let lo = a
-    let hi = b
+    // Find the single step that holds the change, then halve that one down.
+    let k = 1
+    while (a + k * step < to && k < 4 && f(a + k * step) === va) k++
+    let lo = a + (k - 1) * step
+    let hi = Math.min(a + k * step, to)
     while (hi - lo > 30000) {
       const mid = (lo + hi) / 2
       if (f(mid) === va) lo = mid
