@@ -31,12 +31,13 @@ import { strength, vedicReading } from '../arts/vedic/reading.ts'
 import { VEDIC_WORDS } from '../arts/vedic/words.ts'
 import { signOf, westernReading } from '../arts/western/reading.ts'
 import { WESTERN_WORDS } from '../arts/western/words.ts'
-import { areaLine, areaScore, palaceParagraph } from '../arts/ziwei/reading.ts'
+import { areaLine, areaScore, palaceParagraph, speakingMain } from '../arts/ziwei/reading.ts'
 import type { PalaceName } from '../arts/ziwei/chart.ts'
 import { ZIWEI_WORDS } from '../arts/ziwei/words.ts'
 import type { YaMonth, YearAhead } from '../yearahead/types.ts'
 import { Context, type TogetherOptions } from './together.ts'
 import { systemText } from './systems.ts'
+import { settle, together, SAJU_PARTNER_TONE, ZIWEI_TONE, type Line, type Tone } from './subjectTone.ts'
 import { SUBJECT_WORDS, type SubjectWords } from './subjectWords.ts'
 import type { ArtSaid, Ease, Meet, SubjectId, SubjectReading, ThemeId } from './subjects.types.ts'
 
@@ -87,7 +88,11 @@ const bazi: Read = (x, s, w) => {
     const tension = rels.some((i) => i.tone === 'tension')
     // The partner's place and what touches it: both good is easy, both hard needs care.
     const n = (palace === 'easy' ? 1 : palace === 'care' ? -1 : 0) + (tension ? -1 : rels.length ? 1 : 0)
-    return of('love', section(r, 'love').plain!, easeOf(n), w.baziDo.love[two(easeOf(n))])
+    // The last sentence may say that closeness takes effort (孤辰 and its kind), whatever the partner's place says.
+    const space = b.love.plainSpace
+    const lines = section(r, 'love').plain!.map((t): Line => (t.includes(space) ? { t, tone: 'care' } : t.includes(b.love.plainPalace('good')) ? { t, tone: 'easy' } : t.includes(b.love.plainPalace('bad')) ? { t, tone: 'care' } : { t }))
+    const { ease, say } = settle(easeOf(n), lines, (e) => w.house('love', e))
+    return of('love', say, ease, w.baziDo.love[two(ease)])
   }
   if (s === 'health') {
     const uneven = c.analysis.elements.some((e) => e.percent < 8 || e.percent >= 30)
@@ -100,7 +105,8 @@ const bazi: Read = (x, s, w) => {
     const line = key === 'month' ? w.parents : w.children
     return [{ ease, say: line(ease, b.rolePlain[p.stemTenGod].theme), why: w.why.pillar(`${p.stem}${p.branch}`, p.stemTenGod, b.element[p.stemElement], ease) }]
   })
-  return { say: parts.map((p) => p.say), ease: parts[0].ease, todo: w.baziDo.family[two(parts[0].ease)], term: '六親 · 宮位', why: [...parts.map((p) => p.why), ...reasons(section(r, 'family'))] }
+  const ease = together(parts.map((p) => p.ease))
+  return { say: parts.map((p) => p.say), ease, todo: ease === 'mixed' ? w.todo.family.mixed : w.baziDo.family[ease], term: '六親 · 宮位', why: [...parts.map((p) => p.why), ...reasons(section(r, 'family'))] }
 }
 
 const saju: Read = (x, s, w) => {
@@ -115,7 +121,11 @@ const saju: Read = (x, s, w) => {
   if (s === 'love') {
     const rel = c.relations.filter((i) => i.pillars.includes('day'))
     const tension = rel.some((i) => i.tone === 'tension')
-    return of('love', tension ? 'care' : 'easy', tension ? undefined : w.sajuDo.love)
+    const [partner, home, last] = section(r, 'love').plain!
+    const god = c.pillars.find((p) => p.key === 'day')!.branchGod
+    const lines: Line[] = [{ t: partner, tone: SAJU_PARTNER_TONE[god] ?? undefined }, { t: home, tone: tension ? 'care' : 'easy' }, { t: last }]
+    const { ease, say } = settle(tension ? 'care' : 'easy', lines, (e) => w.house('love', e))
+    return of('love', ease, w.sajuDo.love, say)
   }
   if (s === 'health') {
     const uneven = c.elements.some((e) => e.percent < 8 || e.percent >= 30)
@@ -129,7 +139,8 @@ const saju: Read = (x, s, w) => {
     const line = key === 'month' ? w.parents : w.children
     return [{ ease, say: line(ease, k.godPlain[p.stemGod]), why: w.why.pillar(gzKo(p.stem, p.branch), k.godName[p.stemGod], pick(BAZI_WORDS, x.lang).element[el], ease) }]
   })
-  return { say: parts.map((p) => p.say), ease: parts[0].ease, todo: w.sajuDo.family[two(parts[0].ease)], term: '육친 · 궁위', why: parts.map((p) => p.why) }
+  const ease = together(parts.map((p) => p.ease))
+  return { say: parts.map((p) => p.say), ease, todo: ease === 'mixed' ? w.todo.family.mixed : w.sajuDo.family[ease], term: '육친 · 궁위', why: parts.map((p) => p.why) }
 }
 
 const PALACES: Record<SubjectId, PalaceName[]> = { love: ['夫妻'], work: ['官祿'], money: ['財帛'], health: ['疾厄'], family: ['父母', '兄弟', '子女'] }
@@ -139,10 +150,15 @@ const ziwei: Read = (x, s, w) => {
   if (!c) return null
   const z = pick(ZIWEI_WORDS, x.lang)
   const ps = PALACES[s].map((n) => c.palaces.find((p) => p.name === n)!)
-  const hua = ps.flatMap((p) => p.stars.flatMap((q) => (q.hua === '忌' ? [z.plainCare(p.name)] : q.hua === '祿' ? [z.plainGood(p.name)] : [])))
+  const lines: Line[] = [
+    ...ps.map((p): Line => {
+      const star = speakingMain(c, p)
+      return { t: areaLine(c, p, z), tone: star ? ZIWEI_TONE[star][p.name] : undefined }
+    }),
+    ...ps.flatMap((p) => p.stars.flatMap((q): Line[] => (q.hua === '忌' ? [{ t: w.sentence(z.plainCare(p.name)), tone: 'care' }] : q.hua === '祿' ? [{ t: w.sentence(z.plainGood(p.name)), tone: 'easy' }] : []))),
+  ]
   return {
-    say: [...new Set([...ps.map((p) => areaLine(c, p, z)), ...hua])].slice(0, 3),
-    ease: easeOf(ps.reduce((n, p) => n + Math.sign(areaScore(p)), 0)),
+    ...settle(easeOf(ps.reduce((n, p) => n + Math.sign(areaScore(p)), 0)), lines, (e) => w.house(s, e)),
     todo: w.ziweiDo[s],
     term: PALACES[s].join(' · '),
     why: ps.map((p) => palaceParagraph(c, p, z)),
@@ -192,7 +208,8 @@ const thai: Read = (x, s, w) => {
   if (byHouse) {
     if (byHouse.lordHouse !== h) say.push(w.tied(t.plainHouse[byHouse.lordHouse - 1]))
     const here = byHouse.bodies.find((b) => b !== body && !(s === 'love' && b === 'venus'))
-    if (here) say.push(w.sits(t.plainBody[here].label, t.plainBody[here].gift))
+    // A planet at its best says nothing useful of a house that needs care.
+    if (here && ease !== 'care') say.push(w.sits(t.plainBody[here].label, t.plainBody[here].gift))
     why.push(houses.bullets![h! - 1])
   } else if (s !== 'love') why.push(w.why.taksa(THAI_TAKSA[s], t.dayPlanetName(lord)))
   why.push(planets.bullets![at])
@@ -210,27 +227,46 @@ const vedic: Read = (x, s, w) => {
   const v = pick(VEDIC_WORDS, x.lang)
   const lord = lordOfHouse(c, VEDIC_LORD[s])
   const rate = (k: 'strong' | 'weak' | 'mixed'): Ease => (k === 'strong' ? 'easy' : k === 'weak' ? 'care' : 'mixed')
-  let ease = rate(strength(c, lord))
+  const ease = rate(strength(c, lord))
   const p = v.planetPlain[lord]
-  const todo = () => (ease === 'care' ? w.watch(p.weak) : w.lean(p.strong))
+  const todo = (e: Ease) => (e === 'care' ? w.watch(p.weak) : w.lean(p.strong))
   if (s === 'family') {
     const h = c.houses[3]
     const say = [w.house(s, ease)]
     if (h.lordHouse !== 4) say.push(w.tied(v.areaPlain[h.lordHouse - 1]))
-    return { say, ease, todo: todo(), term: 'सुख भाव · 4th', why: [section(r, 'houses').bullets![3]] }
+    return { say, ease, todo: todo(ease), term: 'सुख भाव · 4th', why: [section(r, 'houses').bullets![3]] }
   }
   const sec = section(r, s === 'money' ? 'work' : s)
   const plain = sec.plain!
+  const tone = (e: Ease): Tone | undefined => (e === 'mixed' ? undefined : e)
+  const lead = (e: Ease) => w.house(s, e)
   if (s === 'health') {
     // The reading weighs the rising sign's planet, the Sun and the Moon together.
     const trio = [strength(c, lord), strength(c, 'Sun'), strength(c, 'Moon')]
-    ease = trio.filter((k) => k === 'weak').length >= 2 ? 'care' : trio.filter((k) => k === 'strong').length >= 2 ? 'easy' : 'mixed'
-    return { say: plain.slice(0, -1), ease, term: termOf(sec), why: sec.paragraphs }
+    const body: Ease = trio.filter((k) => k === 'weak').length >= 2 ? 'care' : trio.filter((k) => k === 'strong').length >= 2 ? 'easy' : 'mixed'
+    // Planets in the 6th or 8th house ask for rest; none there is a calm sign.
+    const strain = c.houses[5].occupants.length + c.houses[7].occupants.length > 0
+    if (body === 'mixed') return { say: plain.slice(0, 2), ease: body, term: termOf(sec), why: sec.paragraphs }
+    return { ...settle(body, [{ t: plain[0], tone: tone(body) }, { t: plain[1], tone: strain ? 'care' : 'easy' }], lead), term: termOf(sec), why: sec.paragraphs }
   }
-  const say = s === 'work' ? [plain[0]] : s === 'money' ? [plain[2], plain[1]] : plain
-  const why = s === 'work' ? sec.paragraphs.slice(0, 2) : s === 'money' ? sec.paragraphs.slice(2) : sec.paragraphs
-  // The money sentences already say what to do.
-  return { say, ease, todo: s === 'money' ? undefined : todo(), term: termOf(sec), why }
+  if (s === 'work') return { say: [plain[0]], ease, todo: todo(ease), term: termOf(sec), why: sec.paragraphs.slice(0, 2) }
+  if (s === 'money') {
+    const signs = x.vedicEx().yogas.some((y) => y.kind === 'dhana')
+    const lines: Line[] = [{ t: plain[2], tone: tone(ease) }, { t: plain[1], tone: signs ? 'easy' : undefined }]
+    // The money sentences already say what to do. An even income line speaks for itself.
+    if (ease === 'mixed') return { say: lines.map((l) => l.t), ease, term: termOf(sec), why: sec.paragraphs.slice(2) }
+    return { ...settle(ease, lines, lead), term: termOf(sec), why: sec.paragraphs.slice(2) }
+  }
+  // Love: the 7th house's planet, then Venus (and Jupiter for a woman), then the Mars check.
+  const about: Ease[] = [rate(strength(c, 'Venus')), c.grahas.find((q) => q.key === 'Venus')!.combust ? 'care' : 'mixed', x.base.input.gender === 'female' ? rate(strength(c, 'Jupiter')) : 'mixed']
+  const second = about.includes('easy') && about.includes('care') ? 'both' : tone(together(about))
+  const lines: Line[] = [
+    { t: plain[0], tone: tone(ease) },
+    { t: plain[1], tone: second },
+    { t: plain[2], tone: x.vedicEx().kuja.status === 'present' ? 'care' : undefined },
+  ]
+  const love = ease === 'mixed' ? { ease, say: plain } : settle(ease, lines, lead)
+  return { ...love, todo: todo(love.ease), term: termOf(sec), why: sec.paragraphs }
 }
 
 const western: Read = (x, s, w) => {
@@ -243,7 +279,10 @@ const western: Read = (x, s, w) => {
     const sec = section(r, 'love')
     const venus = c.planets[at('Venus')]
     const ease = venus.dignity === 'domicile' || venus.dignity === 'exaltation' ? 'easy' : venus.dignity ? 'care' : null
-    return { say: c.asc ? sec.plain! : sec.plain!.slice(0, 2), ease, todo: w.watch(t.signText[venus.sign].shadow), term: termOf(sec), why: [...sec.paragraphs, bullets[at('Venus')]] }
+    const plain = c.asc ? sec.plain! : sec.plain!.slice(0, 2)
+    // The sentences describe a style of loving; the mark is Venus's strength, so it is said first.
+    const said = ease ? settle(ease, [plain[0], ...plain.slice(1).reverse()].map((t) => ({ t })), (e) => w.house('love', e)) : { ease, say: plain }
+    return { ...said, todo: ease === 'easy' ? w.todo.love.easy : w.watch(t.signText[venus.sign].shadow), term: termOf(sec), why: [...sec.paragraphs, bullets[at('Venus')]] }
   }
   if (s === 'work') {
     const sec = section(r, 'career')

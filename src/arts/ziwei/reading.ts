@@ -38,6 +38,8 @@ const who = (core: StarPlacement[], w: ZiweiWords) => w.who(core.filter(isMain).
 const gifts = (core: StarPlacement[], w: ZiweiWords) => w.gifts(core.filter(isMain).map((s) => w.plainStar[s.name].gift))
 const strong = (s?: StarPlacement) => s?.brightness === '廟' || s?.brightness === '旺'
 const weak = (s?: StarPlacement) => s?.brightness === '陷' || s?.brightness === '不'
+/** The main star that speaks for an area: its own, or the one borrowed from across. */
+export const speakingMain = (c: ZiweiChart, p: ZiweiPalace): MainStar | null => (speaking(c, p).find(isMain)?.name as MainStar | undefined) ?? null
 /** One plain sentence on what this person brings to an area of life. */
 export function areaLine(c: ZiweiChart, p: ZiweiPalace, w: ZiweiWords): string {
   const s = speaking(c, p).find(isMain)
