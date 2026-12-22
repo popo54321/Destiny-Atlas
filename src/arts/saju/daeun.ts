@@ -5,20 +5,27 @@ import type { ChartResult } from '../../chart/engine/chart.ts'
 import { lifeStage } from '../../chart/engine/chart.ts'
 import type { SimplePillar } from '../bazi/pillars.ts'
 import { assessPillar, yearGanZhi, type Verdict } from '../bazi/flow.ts'
-import { STEM_INFO, tenGod, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { BRANCH_INFO, STEM_INFO, tenGod, type Branch, type Element, type Stem } from '../../core/ganzhi/index.ts'
 import type { SajuChart, Yongsin } from './chart.types.ts'
-import { JIJANGGAN, mainQi } from './korean.ts'
+import { mainQi } from './korean.ts'
 import { flowLinks, flowRelations } from './relations.ts'
 import { samjaeOf, shinsal12 } from './sinsal.ts'
 import type { Daeun, SeunYear } from './daeun.types.ts'
 
 export type { Daeun, SeunYear } from './daeun.types.ts'
 
-/** A period is only called helpful when it brings the 용신 or 희신 itself, not just combinations. */
-function capVerdict(v: Verdict, stem: Stem, branch: Branch, y: Yongsin): Verdict {
-  const good = [y.yongsin, y.huisin]
-  const brings = good.includes(STEM_INFO[stem].element) || good.includes(STEM_INFO[JIJANGGAN[branch][JIJANGGAN[branch].length - 1].stem].element)
-  return v === 'favourable' && !brings ? 'mixed' : v
+/**
+ * A year or ten-year stretch is judged by the elements it brings, as 용신 reading does: its stem
+ * counts 1 and its branch 1.5, for (용신, 희신) or against (기신, 구신). Its clashes and combinations
+ * with the birth chart move the result by half a point at most, so they can tip a year and never
+ * make one: before, any clash was enough, and 47 years in 100 came out hard against 16 good.
+ * Easy or hard takes 2 points: both elements, or the branch with the relations behind it.
+ */
+export function sajuVerdict(score: number, stem: Stem, branch: Branch, y: Yongsin): Verdict {
+  const of = (e: Element) => (e === y.yongsin || e === y.huisin ? 1 : e === y.gisin || e === y.gusin ? -1 : 0)
+  const elements = of(STEM_INFO[stem].element) + 1.5 * of(BRANCH_INFO[branch].element)
+  const total = elements + Math.max(-0.5, Math.min(0.5, score - elements))
+  return total >= 2 ? 'favourable' : total <= -2 ? 'challenging' : 'mixed'
 }
 
 /** The 대운 list: the shared engine's luck pillars with 대운수, ages and verdicts in Saju's terms. */
@@ -47,7 +54,7 @@ export function daeunOf(base: ChartResult, simple: SimplePillar[], yong: Yongsin
         endYear: l.endYear,
         ageMan: daeunsu + 10 * i,
         ageKorean: l.startYear - y + 1,
-        verdict: capVerdict(a.verdict, l.stem, l.branch, yong),
+        verdict: sajuVerdict(a.score, l.stem, l.branch, yong),
         relations: flowRelations(l.branch, a.relations, simple),
         links: flowLinks(l.branch, a.relations, simple),
       }
@@ -76,7 +83,7 @@ export function seun(c: SajuChart, from: number, count: number): SeunYear[] {
       byYear: shinsal12(yearB, branch),
       byDay: shinsal12(dayB, branch),
       samjae: samjaeOf(yearB, branch),
-      verdict: capVerdict(a.verdict, stem, branch, c.yongsin),
+      verdict: sajuVerdict(a.score, stem, branch, c.yongsin),
       relations: flowRelations(branch, a.relations, simple),
       links: flowLinks(branch, a.relations, simple),
       ageKorean: y - y0 + 1,

@@ -21,7 +21,7 @@ export type WEvent =
   | { kind: 'eclipse'; at: Date; solar: boolean; type: string }
 
 export const QUARTER = [
-  { name: 'New Moon', glyph: '●', text: 'a time to begin: set intentions and start small' },
+  { name: 'New Moon', glyph: '●', text: 'a time to decide what you want; start when the crescent shows, a day or two later' },
   { name: 'First Quarter', glyph: '◐', text: 'a time to act and push past the first obstacle' },
   { name: 'Full Moon', glyph: '○', text: 'a peak: things come to light, feelings run high, results show' },
   { name: 'Last Quarter', glyph: '◑', text: 'a time to clear out, finish and let go' },

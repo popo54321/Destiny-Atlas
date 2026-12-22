@@ -2,10 +2,13 @@
 // day's best time, its hour table and the advice beside each hour say the same thing.
 import { describe, expect, it } from 'vitest'
 import type { ArtId } from '../../arts/ids.ts'
+import { sajuChart } from '../../arts/saju/chart.ts'
+import { sajuVerdict, seun } from '../../arts/saju/daeun.ts'
 import { mainStarsAt } from '../../arts/ziwei/chart.ts'
 import { flowDay, inPalace, monthStem } from '../../arts/ziwei/flow.ts'
 import { yearMonth as ziweiYearMonth } from '../../arts/ziwei/yearAhead.ts'
 import { dayScore, thaiMonth } from '../../arts/thai/thaiDays.ts'
+import { QUARTER } from '../../arts/western/westernDays.ts'
 import { BANGKOK, panchangMonth } from '../../arts/vedic/panchang.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { pad2 } from '../../core/time/index.ts'
@@ -230,6 +233,59 @@ describe('Thai: when the books disagree, the bad side first', () => {
   })
 })
 
+describe('Korean: days and years that tell people apart', () => {
+  it('calls a day good for the matter its officer names, whatever the officer’s own tone', () => {
+    // 收 and 閉 both name money and neither is a "good officer": money never had a good day before.
+    const good = year2027().filter((iso) => ['Excellent', 'Good'].includes(day('saju', iso, 'money', null).grade))
+    expect(good.length).toBeGreaterThan(40)
+    for (const iso of good) expect(day('saju', iso, 'money', null).reasons.join()).toContain('good for')
+  })
+  it('mentions the three careful years without taking anything off the day', () => {
+    // Born in a Dog year (1994): 삼재 runs from 2028 to 2030.
+    const r = day('saju', '2028-03-15', 'any')
+    expect(r.warnings.join()).toContain('three hard years')
+    const other = day('saju', '2028-03-15', 'any', null)
+    expect(r.score).toBe(other.score)
+  })
+  it('judges a year by the elements it brings, with clashes only tipping it', () => {
+    const y = { yongsin: 'Wood', huisin: 'Water', gisin: 'Metal', gusin: 'Earth', hansin: 'Fire' } as never
+    expect(sajuVerdict(2.5, '甲', '寅', y)).toBe('favourable')
+    expect(sajuVerdict(-2.5, '庚', '申', y)).toBe('challenging')
+    // Neither harmful element in it: two clashes used to make this year hard on their own.
+    expect(sajuVerdict(-3, '丙', '午', y)).toBe('mixed')
+    // The branch helps and a combination backs it; a clash holds it back.
+    expect(sajuVerdict(2, '丙', '子', y)).toBe('favourable')
+    expect(sajuVerdict(0.5, '丙', '子', y)).toBe('mixed')
+  })
+  it('gives about as many good years as hard ones', () => {
+    const seen = { favourable: 0, mixed: 0, challenging: 0 }
+    for (let i = 0; i < 120; i++) {
+      const c = sajuChart(computeChart({ date: { year: 1950 + (i * 7) % 60, month: 1 + (i * 5) % 12, day: 1 + (i * 11) % 28 }, time: { hour: (i * 13) % 24, minute: 0 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: i % 2 ? 'male' : 'female', useTrueSolarTime: false, ziHourRule: 'next-day' }))
+      for (const s of seun(c, 2026, 12)) seen[s.verdict]++
+    }
+    expect(seen.challenging / seen.favourable).toBeLessThan(1.6)
+    expect(seen.challenging / seen.favourable).toBeGreaterThan(0.6)
+    expect(seen.mixed / 1440).toBeLessThan(0.6)
+  })
+})
+
+describe('Western: surgery and the New Moon', () => {
+  it('names the part of the body to leave alone, without marking the day down for it', () => {
+    // 5 January 2027: the Moon is in Sagittarius all day in Bangkok.
+    const r = day('western', '2027-01-05', 'surgery', null)
+    expect(r.warnings.join()).toContain('the hips and thighs')
+    expect(day('western', '2027-01-05', 'surgery', null, { lang: 'th' }).warnings.join()).toContain('ต้นขา')
+    expect(day('western', '2027-01-05', 'contract', null).warnings.join()).not.toContain('thighs')
+    for (const iso of year2027(5)) expect(day('western', iso, 'surgery', null).warnings.filter((x) => x.includes('the old rule leaves')).length, iso).toBe(1)
+  })
+  it('gives one piece of New Moon advice in the calendar and in Good days', () => {
+    // New Moon on 8 January 2027.
+    expect(day('western', '2027-01-08', 'business', null).warnings.join()).toMatch(/decide what you want.*crescent shows/)
+    expect(QUARTER[0].text).toMatch(/decide what you want.*crescent shows/)
+    expect(QUARTER[0].text).not.toMatch(/time to begin/)
+  })
+})
+
 /** Advice that praises an hour, or damns it: neither may sit beside the opposite rating. */
 const PRAISE = /^A lucky|(?<!not )good for|^The best kind|A lucky window|a good time to act|winning hour|luckiest/
 const DAMN = /worst|put off anything|^An unlucky hour:|don’t start|avoid anything important/
@@ -251,6 +307,8 @@ function hoursAgree(art: ArtId, purposes: string[], step: number) {
 describe('the best time, the hour table and the advice agree', () => {
   it('Chinese', () => hoursAgree('bazi', ['any', 'contract', 'wedding', 'surgery'], 9))
   it('Thai', () => hoursAgree('thai', ['any', 'contract', 'wedding', 'surgery'], 9))
+  it('Korean', () => hoursAgree('saju', ['any', 'contract', 'wedding', 'surgery'], 9))
+  it('Western', () => hoursAgree('western', ['any', 'contract', 'wedding', 'surgery'], 24))
   it('Hindu', () => hoursAgree('vedic', ['any', 'contract', 'wedding', 'surgery'], 24))
   it('Zi Wei', () => hoursAgree('ziwei', ['any', 'contract', 'wedding', 'surgery'], 9))
   it('names the early Rat hour as 00:00 to 01:00 and never the 23:00 half with it', () => {

@@ -98,6 +98,12 @@ export const PLANET_HOUR_USE: Record<string, Tr> = {
   Saturn: { en: 'Saturn hour: good for discipline, property, long projects and endings; poor for new starts.', th: 'ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่' },
 }
 
+/** The hours of Mars and Saturn, for a matter that doesn't want them. */
+export const MALEFIC_HOUR_USE: Record<string, Tr> = {
+  Mars: { en: 'Mars hour: tempers run short, so wait for another hour. Sport and physical work are fine.', th: 'ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้' },
+  Saturn: { en: 'Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.', th: 'ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้' },
+}
+
 /** The Moon void of course: what starts now tends to come to nothing. */
 export const VOC_USE: Tr = {
   en: 'The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.',
