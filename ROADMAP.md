@@ -69,7 +69,7 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J51 | World expansion, stage 2: Po picks the arts and the order | Po | J50 | Waiting for J50 |
 | J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 | Waiting for J51 |
 
-**World expansion (J50–J52).** Po asked on 22 December 2026 to take Holy Moo west from Asia until it covers the whole globe, once the work open that day is done, with a research team first and then a team of experts for each art. The full plan, with Po's words, the briefs to paste and the list of what a finished art needs, is in `docs/world-expansion.md`. Read that file before taking any of these three jobs.
+**World expansion (J50–J52).** Po asked on 22 December 2026 to take Holy Moo west from Asia until it covers the whole globe, once the work open that day is done, with a research team first and then a team of experts for each art. The full plan, with Po's words, the briefs to paste and the list of what a finished art needs, is in `docs/world-expansion.md`. Read that file before taking any of these three jobs. Po has since decided that arts where something is drawn or cast (tarot, runes) stay out, as do arts that judge a person's name, and that English years are AD, never CE (22 December 2026, #PRNUM).
 
 Po, 21 December 2026: the redesign comes first, so its jobs (J16–J21) sit at the top of the table and the other open jobs wait until it is done. The numbers stay as they were, because older pull requests and notes refer to them.
 

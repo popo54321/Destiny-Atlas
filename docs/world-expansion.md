@@ -31,15 +31,16 @@ Update this table in every pull request that belongs to the expansion.
 
 ## Already decided by Po
 
-- **No arts that judge a person's name.** Po, 22 December 2026: "remove ชื่อมงคล, We will keep only number. I think name is too subjective and personal." So letter-and-name methods such as gematria, abjad name values and lucky baby names stay out. The research team notes that they exist and moves on.
+- **No arts that judge a person's name.** Po, 22 December 2026: "remove ชื่อมงคล, We will keep only number. I think name is too subjective and personal." So letter-and-name methods such as gematria, abjad name values and lucky baby names stay out. Don't research them.
+- **No arts where something is drawn or cast.** Asked on 22 December 2026 whether arts like tarot and runes should stay out, Po answered: "Keep them out". That covers every art whose answer comes from chance: cards, runes, dice, sticks, thrown shells, nuts or seeds, sand marks. Ifá, sikidy and coffee-cup reading are out too. Don't research them. Fortune telling had already been removed on 16 December 2026 because the answers were too general (HANDOVER "Fortune telling removed").
+- **Years in English are AD and BC, never CE and BCE.** Po, 22 December 2026: "Since we all about spiritual and believe I don't think using CE is appropriate it is too academic." Reports and app text both follow this. Many sources use CE, so change it when you write.
 - **No herbs, remedies or healing recipes.** Scrapped on 17 December 2026: "I want it to be 100% สายมู".
 
-## Questions for Po
+## Question for Po
 
-Ask these when stage 1 is reported, unless Po has already answered. Write the answer here with the date.
+Ask this when stage 1 is reported, unless Po has already answered. Write the answer above with the date.
 
-1. **Should arts where something is drawn or cast (tarot, runes, thrown shells, sand marks) stay out?** Asked on 22 December 2026, no answer yet. Po had fortune telling removed on 16 December 2026 because the answers were too general without an online AI (HANDOVER "Fortune telling removed"). Tarot and temple fortune sticks are also on the "stay out" list in ROADMAP ("From the masters' audit"), but that was a decision a chat took for Po. Until Po answers, the research team lists these arts in a separate table and nobody builds one.
-2. **Arts that many followers of the local religion object to**, such as the Arabic lunar mansions. The audit said to leave these out (`docs/audit-2026-12/whole-app.md`). It was written before Po asked for the whole globe, so put the question to Po again with what the research found.
+- **Arts that many followers of the local religion object to**, such as the Arabic lunar mansions. The audit said to leave these out (`docs/audit-2026-12/whole-app.md`). It was written before Po asked for the whole globe, so put the question to Po again with what the research found.
 
 ## What the app has now
 
@@ -80,14 +81,14 @@ One sub-agent per region, then two more who check the work. The regions run west
 | 1 | Burmese Mahabote; Javanese weton and Balinese Pawukon day counts; Tibetan elemental astrology |
 | 2 | Persian almanac customs around Nowruz; the twelve-animal year as Turkic and Mongol peoples kept it |
 | 3 | Babylonian birth omens and lucky days; the Hebrew calendar and Jewish beliefs about the day and star of birth; the 28 Arabic lunar mansions |
-| 4 | Egyptian calendars of lucky and unlucky days, and the decans; Ethiopian calendar reckoning; the Akan soul names, set by the weekday of birth; Malagasy vintana. Ifá and Malagasy sikidy are cast |
-| 5 | Greek and Roman lucky days; saints' days; older Hellenistic methods the Western art lacks. Runes are cast. The Celtic "tree zodiac" is mostly a 20th-century invention |
+| 4 | Egyptian calendars of lucky and unlucky days, and the decans; Ethiopian calendar reckoning; the Akan soul names, set by the weekday of birth; Malagasy vintana |
+| 5 | Greek and Roman lucky days; saints' days; older Hellenistic methods the Western art lacks. The Celtic "tree zodiac" is mostly a 20th-century invention |
 | 6 | A fuller Maya count (the app has only the day sign); the Aztec tonalpohualli. The "Native American zodiac" and "Dreamspell" are modern |
 | 7 | Māori maramataka and the Hawaiian moon calendar, both of which rate days for planting and fishing |
 
 **Brief for each regional researcher** (paste it and fill in the region):
 
-> You are researching traditional arts of fate, luck and timing from **[region]** for Holy Moo, a web app about fortune and belief. Read `docs/world-expansion.md` first. Find every tradition that works something out from a person's birth details, their home or the date, and the main charms, festivals, signs, dreams and holy places. Arts that judge a person's name are out (Po's decision), so only list them by name. For each one, report:
+> You are researching traditional arts of fate, luck and timing from **[region]** for Holy Moo, a web app about fortune and belief. Read `docs/world-expansion.md` first. Find every tradition that works something out from a person's birth details, their home or the date, and the main charms, festivals, signs, dreams and holy places. Two kinds are out by Po's decision, so spend no time on them: arts that judge a person's name, and arts where something is drawn or cast. For each one, report:
 >
 > 1. Its name in its own language and script, in English and in Thai, with how to say it.
 > 2. Who keeps it, where and since when, and whether people still use it today.
@@ -97,9 +98,8 @@ One sub-agent per region, then two more who check the work. The regions run west
 > 6. How old it really is. Say plainly if it is a modern invention or a mix.
 > 7. Where practitioners disagree, and which version is most widely used.
 > 8. Whether it is closed (only initiated or community members may practise or share it), sacred, or disliked by many in its own culture.
-> 9. Whether anything is drawn or cast. If so, put it in the separate table.
-> 10. Where it fits: a full art, a small art, entries in a section, or leave out, and why.
-> 11. What people outside the region, above all in Thailand, would get from it.
+> 9. Where it fits: a full art, a small art, entries in a section, or leave out, and why.
+> 10. What people outside the region, above all in Thailand, would get from it.
 >
 > Don't fill gaps from memory. "Not found" is a useful answer. Don't change the app.
 
@@ -110,11 +110,11 @@ Save each report as `docs/world-2026/<region>.md`.
 - **A source checker** opens the sources behind every art proposed as a full or small art, works the example through again, and strikes out anything the source doesn't say.
 - **A culture and respect checker** looks for closed practices, sacred things turned into entertainment, stereotypes, modern inventions passed off as old, and one people's custom given another's name.
 
-**What stage 1 delivers:** `docs/world-2026/README.md`, with one table of every art found (region, what it answers, what it needs, how strong its sources are, where it fits, size), the arts left out and why, the arts that are drawn or cast, and a suggested build order going west. Merge that as a notes-only pull request, then go to stage 2.
+**What stage 1 delivers:** `docs/world-2026/README.md`, with one table of every art found (region, what it answers, what it needs, how strong its sources are, where it fits, size), the arts left out and why, and a suggested build order going west. Merge that as a notes-only pull request, then go to stage 2.
 
 ## Stage 2: Po picks (J51)
 
-Send Po the list in plain words, best first, with one line on what each art would tell a person. Ask which ones to build and in what order, and put the open questions above. Then add one job per chosen art to the board, starting at J53, and write Po's answers in this file. Don't build an art Po hasn't picked.
+Send Po the list in plain words, best first, with one line on what each art would tell a person. Ask which ones to build and in what order, and put the open question above. Then add one job per chosen art to the board, starting at J53, and write Po's answers in this file. Don't build an art Po hasn't picked.
 
 ## Stage 3: one art at a time (J52 and the jobs added after it)
 
