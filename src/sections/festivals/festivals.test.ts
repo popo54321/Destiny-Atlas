@@ -8,7 +8,6 @@ import { DATED_IDS, festivalDate, festivalDates, FESTIVAL_YEARS } from './dates.
 import { FIRST_TIME } from './firstTime.ts'
 import { holyDaysOn, nameOn, nextWithin, startingOn } from './upcoming.ts'
 import { hinduDate, type HinduRule } from './hindu.ts'
-import { CULTURES } from './types.ts'
 
 const THAI = /[฀-๿]/
 const iso = (id: string, year: number) => {
@@ -49,7 +48,7 @@ describe('festival data', () => {
   })
 
   it('covers all six traditions, with at least eight festivals each', () => {
-    for (const c of CULTURES) expect(FESTIVALS.filter((f) => f.culture === c).length, c).toBeGreaterThanOrEqual(8)
+    for (const c of ['thai', 'chinese', 'japanese', 'korean', 'indian', 'western'] as const) expect(FESTIVALS.filter((f) => f.origins.includes(c)).length, c).toBeGreaterThanOrEqual(8)
   })
 
   it('gives every festival one easy way in for someone new to it, in both languages', () => {

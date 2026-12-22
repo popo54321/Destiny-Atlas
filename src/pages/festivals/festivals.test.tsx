@@ -53,7 +53,7 @@ describe('festival list', () => {
     expect(list.slice(-2).map((x) => x.f.id)).toEqual(['omisoka', 'western-new-year'])
     const starts = list.map((x) => x.date.start.month * 100 + x.date.start.day)
     expect([...starts].sort((a, b) => a - b)).toEqual(starts)
-    expect(festivalsOf(FESTIVALS, 2026, { culture: 'thai' }).every((x) => x.f.culture === 'thai')).toBe(true)
+    expect(festivalsOf(FESTIVALS, 2026, { culture: 'thai' }).every((x) => x.f.origins.includes('thai'))).toBe(true)
   })
 
   it('finds the next festival, into next year after the last one', () => {
@@ -130,7 +130,7 @@ describe('festivals page', () => {
     click('Adjust')
     click('Japanese')
     click('Done')
-    expect(open()).toBe(FESTIVALS.filter((f) => f.culture === 'japanese').length)
+    expect(open()).toBe(FESTIVALS.filter((f) => f.origins.includes('japanese')).length)
     expect(box.querySelector('.shelf-adjust')!.textContent).toContain('Japanese')
     click('Obon')
     expect(box.textContent).toContain('What to offer')

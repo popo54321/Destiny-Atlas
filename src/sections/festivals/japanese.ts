@@ -12,7 +12,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'shogatsu',
     names: { en: 'New Year and the first shrine visit', th: 'โชกัตสึ ปีใหม่ญี่ปุ่น และไหว้ศาลเจ้าครั้งแรก', local: [ja('正月'), ja('初詣')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('1 to 3 January.', '1–3 มกราคม'),
     whatFor: b(
       'The biggest holiday of the Japanese year. Families welcome the god of the new year (歳神), eat special New Year food, and make the year’s first visit to a shrine or temple (hatsumōde) to pray for health and luck.',
@@ -37,7 +37,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'setsubun',
     names: { en: 'Setsubun, the bean-throwing night', th: 'เซ็ตสึบุน วันโปรยถั่ว', local: [ja('節分')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('The day before the start of spring (立春) by the old calendar, 2, 3 or 4 February.', 'วันก่อนวันเริ่มฤดูใบไม้ผลิ (ริชชุน) ตามปฏิทินเก่า ราว 2–4 กุมภาพันธ์'),
     whatFor: b('The night before spring, when people drive out bad luck and demons and invite good luck in for the new season.', 'คืนก่อนเข้าฤดูใบไม้ผลิ คนไล่โชคร้ายและยักษ์ออกจากบ้าน และเชิญโชคดีเข้ามารับฤดูใหม่'),
     offerings: [b('Roasted soybeans, first set before the household altar.', 'ถั่วเหลืองคั่ว วางบนหิ้งบูชาก่อน')],
@@ -51,7 +51,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'hinamatsuri',
     names: { en: 'Hinamatsuri, the Doll Festival (Girls’ Day)', th: 'ฮินะมัตสึริ วันเด็กผู้หญิง', local: [ja('雛祭り')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('3 March.', '3 มีนาคม'),
     whatFor: b('Families with daughters display dolls of the emperor, the empress and their court, and pray for the girls to grow up healthy and happy.', 'ครอบครัวที่มีลูกสาวตั้งตุ๊กตาจักรพรรดิ จักรพรรดินี และข้าราชบริพาร ขอให้ลูกสาวเติบโตแข็งแรงและมีความสุข'),
     offerings: [b('Diamond-shaped rice cakes in three colours (hishi mochi), and sweet rice puffs (hina arare), set before the dolls.', 'โมจิสามสีรูปข้าวหลามตัด (ฮิชิโมจิ) และข้าวพองหวาน (ฮินะอาราเระ) วางหน้าตุ๊กตา'), b('Peach blossom.', 'ดอกท้อ')],
@@ -62,7 +62,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'spring-higan',
     names: { en: 'Spring Higan, the equinox week', th: 'ฮิกัง ฤดูใบไม้ผลิ', local: [ja('春彼岸')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('Seven days with the spring equinox in the middle, around 17 to 23 March.', '7 วัน โดยมีวันวสันตวิษุวัตอยู่ตรงกลาง ราว 17–23 มีนาคม'),
     whatFor: b('A Buddhist week for the dead. Day and night are equal, and the other shore (higan, where the enlightened dead are) is thought closest. Families visit and clean the family grave.', 'สัปดาห์ทางพุทธสำหรับผู้ล่วงลับ ช่วงที่กลางวันกลางคืนยาวเท่ากัน เชื่อว่าฝั่งโน้น (ฮิกัง ที่อยู่ของผู้ล่วงลับที่หลุดพ้นแล้ว) อยู่ใกล้ที่สุด ครอบครัวไปทำความสะอาดและไหว้ที่สุสานบรรพบุรุษ'),
     offerings: [b('Botamochi, rice balls covered in sweet red bean paste.', 'โบตาโมจิ ข้าวเหนียวก้อนห่อถั่วแดงกวน'), b('Flowers, incense and water poured over the gravestone.', 'ดอกไม้ ธูป และน้ำรดป้ายสุสาน')],
@@ -73,7 +73,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'kodomo-no-hi',
     names: { en: 'Children’s Day (Boys’ Day)', th: 'โคโดโมะโนะฮิ วันเด็ก (วันเด็กผู้ชาย)', local: [ja('こどもの日'), ja('端午の節句')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('5 May.', '5 พฤษภาคม'),
     whatFor: b('A day to pray for children to grow up strong, once kept for boys. Carp streamers fly over the house, because the carp swims upstream.', 'วันขอพรให้เด็กเติบโตแข็งแรง เดิมเป็นวันของเด็กผู้ชาย บ้านแขวนธงปลาคาร์ป เพราะปลาคาร์ปว่ายทวนน้ำได้'),
     offerings: [b('Kashiwa mochi, rice cakes wrapped in oak leaves, and chimaki.', 'คาชิวะโมจิ โมจิห่อใบโอ๊ก และจิมากิ'), b('A small samurai helmet or doll displayed at home.', 'หมวกเกราะซามูไรหรือตุ๊กตานักรบตั้งไว้ในบ้าน')],
@@ -83,7 +83,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'tanabata',
     names: { en: 'Tanabata, the Star Festival', th: 'ทานาบาตะ เทศกาลดวงดาว', local: [ja('七夕')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('7 July (in Sendai and some other places, 7 August).', '7 กรกฎาคม (เซ็นไดและบางที่จัด 7 สิงหาคม)'),
     whatFor: b('The night the weaver star Orihime (Vega) and the herdsman Hikoboshi (Altair), kept apart by the Milky Way, meet once a year. People write wishes and hang them on bamboo.', 'คืนที่ดาวสาวทอผ้าโอริฮิเมะ (ดาวเวกา) กับหนุ่มเลี้ยงวัวฮิโกโบชิ (ดาวอัลแทร์) ซึ่งถูกทางช้างเผือกกั้นไว้ ได้พบกันปีละครั้ง คนเขียนคำอธิษฐานแขวนบนกิ่งไผ่'),
     offerings: [b('A wish written on a strip of coloured paper (tanzaku), tied to bamboo.', 'คำอธิษฐานเขียนบนกระดาษสียาว (ทันซาคุ) ผูกกับกิ่งไผ่')],
@@ -93,7 +93,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'obon',
     names: { en: 'Obon, the festival of the dead', th: 'โอบ้ง เทศกาลบรรพบุรุษ', local: [ja('お盆')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('13 to 16 August in most of Japan (in Tokyo and a few places, 13 to 16 July).', '13–16 สิงหาคม ในญี่ปุ่นส่วนใหญ่ (โตเกียวและบางที่จัด 13–16 กรกฎาคม)'),
     whatFor: b('The spirits of the ancestors come home for a few days. Families go back to their home towns, light a fire to welcome the spirits and another to send them off, and dance the Bon dance.', 'วิญญาณบรรพบุรุษกลับมาบ้านไม่กี่วัน ครอบครัวกลับบ้านเกิด จุดไฟต้อนรับวิญญาณ และจุดไฟอีกครั้งส่งกลับ แล้วร่วมเต้นรำบงโอโดริ'),
     offerings: [
@@ -111,7 +111,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'autumn-higan',
     names: { en: 'Autumn Higan, the equinox week', th: 'ฮิกัง ฤดูใบไม้ร่วง', local: [ja('秋彼岸')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('Seven days with the autumn equinox in the middle, around 20 to 26 September.', '7 วัน โดยมีวันศารทวิษุวัตอยู่ตรงกลาง ราว 20–26 กันยายน'),
     whatFor: b('The autumn week for the dead, kept the same way as in spring: families visit and clean the family grave.', 'สัปดาห์สำหรับผู้ล่วงลับในฤดูใบไม้ร่วง ทำเหมือนฮิกังฤดูใบไม้ผลิ ครอบครัวไปทำความสะอาดและไหว้ที่สุสานบรรพบุรุษ'),
     offerings: [b('Ohagi, rice balls in sweet red bean paste (the autumn name for botamochi).', 'โอฮางิ ข้าวเหนียวก้อนห่อถั่วแดงกวน (ชื่อฤดูใบไม้ร่วงของโบตาโมจิ)'), b('Flowers, incense and water for the gravestone.', 'ดอกไม้ ธูป และน้ำรดป้ายสุสาน')],
@@ -122,7 +122,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'shichi-go-san',
     names: { en: 'Shichi-Go-San (Seven-Five-Three)', th: 'ชิจิโกะซัง (เจ็ด-ห้า-สาม)', local: [ja('七五三')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('15 November, though many families go on a weekend in October or November.', '15 พฤศจิกายน แต่หลายครอบครัวไปวันเสาร์อาทิตย์ในเดือนตุลาคมหรือพฤศจิกายน'),
     whatFor: b('Girls of three and seven and boys of three and five are dressed up and taken to a shrine to thank the gods for their health and pray for a long life.', 'เด็กผู้หญิงอายุ 3 และ 7 ขวบ เด็กผู้ชายอายุ 3 และ 5 ขวบ แต่งชุดสวยไปศาลเจ้า ขอบคุณเทพที่ให้แข็งแรง และขอให้อายุยืน'),
     offerings: [COIN, b('Chitose ame, long red and white “thousand-year” sweets, for long life.', 'จิโตเสะอาเมะ ลูกอมยาวสีแดงขาว “พันปี” หมายถึงอายุยืน')],
@@ -133,7 +133,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
   {
     id: 'omisoka',
     names: { en: 'Ōmisoka, New Year’s Eve', th: 'โอมิโซกะ วันสิ้นปี', local: [ja('大晦日')] },
-    culture: 'japanese',
+    origins: ['japanese'],
     when: b('31 December.', '31 ธันวาคม'),
     whatFor: b('The last day of the year: the house is clean, the debts of the year are settled, and people see the old year out quietly with family.', 'วันสุดท้ายของปี ทำความสะอาดบ้านให้เสร็จ จัดการเรื่องที่ค้างไว้ให้จบ แล้วส่งท้ายปีเงียบๆ กับครอบครัว'),
     offerings: [b('Kagami mochi and New Year decorations, put up by now (never on the 31st itself, which is thought too late).', 'คางามิโมจิและเครื่องประดับปีใหม่ ตั้งไว้ก่อนแล้ว (ไม่ตั้งวันที่ 31 เพราะถือว่าช้าไป)')],

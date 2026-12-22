@@ -2,6 +2,7 @@
 import type { HouseWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 import { yearIn } from '../../i18n/years.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 const THAI_VIEW = { favours: 'Thai custom favours it too', accepts: 'Thai custom accepts it too', silent: 'Thai custom does not warn against it' }
 
@@ -16,7 +17,8 @@ const EN: HouseWords = {
   cowAlt: 'The cow, hugging a little house',
   tradition: 'Whose belief',
   topic: 'Part of the home',
-  traditions: { thai: 'Thai', chinese: 'Chinese feng shui', indian: 'Indian Vastu', japanese: 'Japanese home beliefs' },
+  noneYet: (name) => `There are no ${name} home beliefs here yet, so you see the Thai and Chinese ones.`,
+  traditions: { ...ORIGIN_NAMES.en, chinese: 'Chinese feng shui', indian: 'Indian Vastu', japanese: 'Japanese home beliefs' },
   topics: {
     'spirit-house': 'Spirit house',
     shrine: 'Buddha shelf',

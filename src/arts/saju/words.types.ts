@@ -146,6 +146,8 @@ export interface SajuWords {
     p3: (o: { branch: Branch; tti: string }) => string
     plain1: (image: string, nature: string) => string
     plain2: (b: Branch) => string
+    /** For a birth between 입춘 and lunar New Year: the animal everyday Korea goes by. */
+    everyday: (b: Branch) => string
     noTime: string
   }
   character: {
@@ -232,12 +234,12 @@ export interface SajuWords {
     title: string
     plainTitle: string
     p1: (o: { char: string; god: TenGod }) => string
-    p2: (o: { male: boolean; at: string[]; close: boolean }) => string
+    p2: (o: { male: boolean; at: string[]; central: boolean }) => string
     dayRel: (rels: string[], tension: boolean) => string
     noDayRel: string
     peach: string
     noPeach: string
-    plain1: (o: { god: TenGod; close: boolean; none: boolean }) => string
+    plain1: (o: { god: TenGod; central: boolean; none: boolean }) => string
     plainFriction: string
     plainHarmony: string
     plainSettled: string
@@ -277,6 +279,8 @@ export interface SajuWords {
     plain1: (s: SeunYear) => string
     plain2: (verdict: Verdict, why: YearWhy) => string
     plainSamjae: string
+    /** Shown in the year's last three months: the day it ends, 입춘 being the day after. */
+    ending: (year: number, last: { year: number; month: number; day: number }) => string
   }
   years: {
     title: string

@@ -1,12 +1,6 @@
 // The shape of the Home section's data (data.ts). Types only.
 import type { Both, Entry } from '../content.types.ts'
-
-/**
- * Whose belief a tip is: Thai custom, Chinese feng shui (風水), Indian Vastu (वास्तु) or Japanese
- * home lore (家相). The last two show only when "What to see" includes them (J42).
- */
-export const HOUSE_TRADITIONS = ['thai', 'chinese', 'indian', 'japanese'] as const
-export type HouseTradition = (typeof HOUSE_TRADITIONS)[number]
+import type { OriginId } from '../../systems/regions.ts'
 
 /**
  * What part of the home a tip is about, in the order of the topic filter. The
@@ -20,7 +14,11 @@ export type HouseTopic = (typeof HOUSE_TOPICS)[number]
 
 /** One belief about the home, with what to do about it. */
 export interface HouseTip extends Entry {
-  tradition: HouseTradition
+  /**
+   * Whose belief it is: Thai custom, Chinese feng shui (風水), Indian Vastu (वास्तु) or Japanese
+   * home lore (家相). The last two show only when "What to see" includes them (J42).
+   */
+  tradition: OriginId
   topic: HouseTopic
   /** One line for the card: the belief in everyday words. */
   summary: Both

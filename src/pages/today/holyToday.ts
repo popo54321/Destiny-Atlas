@@ -4,7 +4,6 @@
 import { toThaiLunar } from 'suriyayatra'
 import type { YMD } from '../../core/time/index.ts'
 import type { Tr } from '../../i18n/lang.ts'
-import { CULTURES, type Culture } from '../../sections/festivals/types.ts'
 import { holyDaysOn, nameOn } from '../../sections/festivals/upcoming.ts'
 import { lensCultures, type Lens } from '../../shared/lens/lens.ts'
 
@@ -12,7 +11,7 @@ import { lensCultures, type Lens } from '../../shared/lens/lens.ts'
 const WAN_PHRA = 'wan-phra'
 
 export function holyToday(today: YMD, lens: Lens): { festivals: { id: string; name: Tr }[]; wanPhra: boolean } {
-  const cultures = lensCultures(lens).filter((c): c is Culture => (CULTURES as readonly string[]).includes(c))
+  const cultures = lensCultures(lens)
   const on = holyDaysOn(today, cultures).filter(({ f }) => f.id !== WAN_PHRA)
   return { festivals: on.map(({ f, date }) => ({ id: f.id, name: nameOn(f, date, today) })), wanPhra: cultures.includes('thai') && toThaiLunar(today).holyDay }
 }

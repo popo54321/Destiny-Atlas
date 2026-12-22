@@ -2,16 +2,24 @@
 import type { ArtId, CultureId } from '../../arts/ids.ts'
 import { ART_BASE } from '../../arts/base.ts'
 import { tr, pick, type Lang } from '../../i18n/lang.ts'
-import { familyInfo, groupInfo, groupText } from '../../systems/groups.ts'
+import { familyInfo } from '../../systems/groups.ts'
+import { ORIGIN_NAMES, type OriginId } from '../../systems/regions.ts'
 import { systemText } from '../../systems/systems.ts'
-import { HAS_LATER_ARTS, getLensState, isWide, lensCultures, mixParts, wholeFamily, type CultureFilter, type Lens } from './lens.ts'
+import { FIRST_NINE } from '../../arts/base.ts'
+import { HAS_LATER_ARTS, getLensState, isWide, lensArts, lensCultures, mixParts, wholeFamily, type CultureFilter, type Lens } from './lens.ts'
 import { LENS_WORDS } from './words.ts'
 
-/** A culture's name in the reader's language. */
-export const cultureName = (c: CultureId, lang: Lang) => groupText(groupInfo(c), lang).name
+/** A culture's or any other people's name in the reader's language. */
+export const cultureName = (c: OriginId, lang: Lang): string => ORIGIN_NAMES[lang][c]
 
-/** The name of each part of a mix: a culture, or one art. */
-const mixNames = (lens: Lens, lang: Lang): string[] => mixParts(lens).map((p) => (p.startsWith('art.') ? systemText(p.slice(4) as ArtId, lang).name : cultureName(p as CultureId, lang)))
+/** The name of each part of a mix: a culture, or one art. All of the first nine go by that one name. */
+function mixNames(lens: Lens, lang: Lang, artName: (a: ArtId) => string = (a) => systemText(a, lang).name): string[] {
+  const arts = lensArts(lens)
+  const nine = FIRST_NINE.every((a) => arts.includes(a))
+  const parts = nine ? mixParts(lens).filter((p) => (p.startsWith('art.') ? !isFirst(p.slice(4)) : !lensArts(`culture:${p as CultureId}`).some(isFirst))) : mixParts(lens)
+  return [...(nine ? [pick(LENS_WORDS, lang).firstNine] : []), ...parts.map((p) => (p.startsWith('art.') ? artName(p.slice(4) as ArtId) : cultureName(p as CultureId, lang)))]
+}
+const isFirst = (a: string) => (FIRST_NINE as readonly string[]).includes(a)
 
 /** The arts whose full name is too long for the header button on a phone ("Feng shui Flying Stars"). */
 const LONG_NAME = new Set<string>(['ziwei', 'flyingstars', 'western'])
@@ -22,7 +30,7 @@ const shortPart = (art: string, lang: Lang): string => (LONG_NAME.has(art) ? pic
 /** The choice's name for the header button, where a long name or mix has no room: "Feng shui", "Thai + 2 more". */
 export function shortLensLabel(lens: Lens, lang: Lang): string {
   if (lens.startsWith('art:')) return shortPart(lens.slice(4), lang)
-  const names = mixParts(lens).map((p) => (p.startsWith('art.') ? shortPart(p.slice(4), lang) : cultureName(p as CultureId, lang)))
+  const names = lens.startsWith('mix:') ? mixNames(lens, lang, (a) => shortPart(a, lang)) : []
   if (names.length > 2 && !wholeFamily(lens)) return pick(LENS_WORDS, lang).andMore(names[0], names.length - 1)
   return names.length && !wholeFamily(lens) ? names.join(' + ') : lensLabel(lens, lang)
 }

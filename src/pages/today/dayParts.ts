@@ -2,8 +2,8 @@
 import type { ArtId } from '../../arts/types.ts'
 import { PURPOSES } from '../../calendar/purposes.ts'
 import { ART_ORDER, artNameIn, hm, type Place } from '../../calendar/gooddays/types.ts'
-import { BANGKOK } from '../../core/time/index.ts'
-import { tr, type Tr } from '../../i18n/lang.ts'
+import { placeNameIn } from '../../shared/homeTown/homeTown.ts'
+import { getLang, tr, type Tr } from '../../i18n/lang.ts'
 import { KEYS, readJson } from '../../core/store/index.ts'
 import { SLOT_WORD, TODAY_IN_GROUP } from '../../core/tone/index.ts'
 
@@ -43,7 +43,7 @@ export function load(): Saved {
 }
 
 export const artName = (a: ArtId) => (IN_GROUP[a] ? tr(IN_GROUP[a]) : artNameIn(a))
-export const placeName = (p: Place) => (p === BANGKOK ? tr({ en: p.name, th: 'กรุงเทพฯ' }) : p.name)
+export const placeName = (p: Place) => placeNameIn(p, getLang())
 
 /** The weekday (0 = Sunday) of an ISO date. */
 export const weekdayOf = (d: { year: number; month: number; day: number }) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()

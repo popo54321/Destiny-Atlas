@@ -46,9 +46,9 @@
         {
           "art": "ninestar",
           "term": "Your star sits in the west square of the month’s board",
-          "text": "Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check.",
+          "text": "Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check. Plans may break off or move, so keep a spare date. This lifts on 5 Apr 2027.",
           "title": "A time of harvest and enjoyment",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 2
@@ -117,7 +117,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 5,
+      "good": 4,
       "hard": 2,
       "label": "March 2027",
       "month": 3,
@@ -1460,9 +1460,9 @@
         {
           "art": "ninestar",
           "term": "Your star sits in the west square of the month’s board",
-          "text": "Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check.",
+          "text": "Money and fun flow more easily and romance is likely. Enjoy it, but keep spending in check. Plans may break off or move, so keep a spare date. This lifts on 5 Apr 2027.",
           "title": "A time of harvest and enjoyment",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 2
@@ -1531,7 +1531,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 5,
+      "good": 4,
       "hard": 2,
       "label": "March 2027",
       "month": 3,
@@ -1916,7 +1916,7 @@
         {
           "art": "ninestar",
           "term": "Your star sits in the north square of the month’s board",
-          "text": "Progress is slow, so rest, study and plan. It is good for quiet romance and inner work.",
+          "text": "Progress is slow, so rest, study and plan. It is good for quiet romance and inner work. Trouble may come from other people and plans may break off or move, so get promises in writing and keep a spare date. This lifts on 7 Jul 2027.",
           "title": "A quiet, low-energy time",
           "tone": "hard",
           "topics": {
@@ -3085,9 +3085,9 @@
         {
           "art": "ninestar",
           "term": "ดาวของคุณอยู่ช่องตะวันตกในผังของเดือน",
-          "text": "เงินและความสนุกมาง่ายขึ้น และมีโอกาสเรื่องความรัก สนุกได้ แต่อย่าใช้เงินเพลิน",
+          "text": "เงินและความสนุกมาง่ายขึ้น และมีโอกาสเรื่องความรัก สนุกได้ แต่อย่าใช้เงินเพลิน แผนอาจล้มหรือเลื่อน เผื่อวันสำรองไว้ด้วย พ้นช่วงนี้วันที่ 5 เม.ย. 2570",
           "title": "ช่วงเก็บเกี่ยวและสนุก",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 2
@@ -3156,7 +3156,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 5,
+      "good": 4,
       "hard": 2,
       "label": "มีนาคม 2570",
       "month": 3,
@@ -4499,9 +4499,9 @@
         {
           "art": "ninestar",
           "term": "ดาวของคุณอยู่ช่องตะวันตกในผังของเดือน",
-          "text": "เงินและความสนุกมาง่ายขึ้น และมีโอกาสเรื่องความรัก สนุกได้ แต่อย่าใช้เงินเพลิน",
+          "text": "เงินและความสนุกมาง่ายขึ้น และมีโอกาสเรื่องความรัก สนุกได้ แต่อย่าใช้เงินเพลิน แผนอาจล้มหรือเลื่อน เผื่อวันสำรองไว้ด้วย พ้นช่วงนี้วันที่ 5 เม.ย. 2570",
           "title": "ช่วงเก็บเกี่ยวและสนุก",
-          "tone": "good",
+          "tone": "mixed",
           "topics": {
             "love": 2,
             "money": 2
@@ -4570,7 +4570,7 @@
           "tone": "neutral"
         }
       ],
-      "good": 5,
+      "good": 4,
       "hard": 2,
       "label": "มีนาคม 2570",
       "month": 3,
@@ -4955,7 +4955,7 @@
         {
           "art": "ninestar",
           "term": "ดาวของคุณอยู่ช่องเหนือในผังของเดือน",
-          "text": "งานคืบช้า เหมาะจะพัก เรียน และวางแผน เรื่องความรักให้ค่อยๆ คบกันไป และดูแลใจตัวเองด้วย",
+          "text": "งานคืบช้า เหมาะจะพัก เรียน และวางแผน เรื่องความรักให้ค่อยๆ คบกันไป และดูแลใจตัวเองด้วย ระวังปัญหาที่มาจากคนอื่น และแผนอาจล้มหรือเลื่อน ตกลงอะไรให้เขียนไว้ แล้วเผื่อวันสำรองด้วย พ้นช่วงนี้วันที่ 7 ก.ค. 2570",
           "title": "ช่วงเงียบและแรงน้อย",
           "tone": "hard",
           "topics": {

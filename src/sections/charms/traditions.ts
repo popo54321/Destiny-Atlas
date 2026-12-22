@@ -4,9 +4,9 @@
 // in the entries' sources); `chinese` where the entry gives a Chinese belief; `western` for crystal
 // sellers and healers, and for the ancient Greek, Roman and Egyptian beliefs they repeat. The app
 // has no Japanese or Korean stones yet.
-import type { CultureId } from '../../arts/ids.ts'
+import { originsIn, type OriginId } from '../../systems/regions.ts'
 
-export const STONE_TRADITIONS: Record<string, readonly CultureId[]> = {
+export const STONE_TRADITIONS: Record<string, readonly OriginId[]> = {
   ruby: ['thai', 'indian', 'western'],
   moonstone: ['thai', 'western'],
   garnet: ['thai', 'indian', 'western'],
@@ -43,8 +43,7 @@ export const STONE_TRADITIONS: Record<string, readonly CultureId[]> = {
   'red-coral': ['thai', 'indian'],
 }
 
-export const traditionsOf = (stoneId: string): readonly CultureId[] => STONE_TRADITIONS[stoneId] ?? []
+export const traditionsOf = (stoneId: string): readonly OriginId[] => STONE_TRADITIONS[stoneId] ?? []
 
-/** The traditions with at least one stone, in reading order. */
-export const CHARM_TRADITIONS = ['thai', 'indian', 'chinese', 'western'] as const satisfies readonly CultureId[]
-export type CharmTradition = (typeof CHARM_TRADITIONS)[number]
+/** Whose beliefs the stones come from, in the table's order. */
+export const STONE_ORIGINS = originsIn(Object.values(STONE_TRADITIONS).flat())

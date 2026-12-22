@@ -22,7 +22,8 @@ import { load as loadToday, weekdayOf, ymdOfIso } from '../today/dayParts.ts'
 import { findDays } from '../../calendar/gooddays/finder.ts'
 import { dateCultures, dotArts, startCulture } from '../../calendar/month/choice.ts'
 import { dayAgree } from '../../calendar/gooddays/agree.ts'
-import { BANGKOK } from '../../core/time/index.ts'
+import { useHomeTown } from '../../shared/homeTown/homeTown.ts'
+import { placeOfSaved } from '../today/dayAnswer.ts'
 import { PURPOSES } from '../../calendar/purposes.ts'
 import { AGREE_WORDS, type RowResult } from '../../core/agree/index.ts'
 import PlainMonth from './PlainMonth.tsx'
@@ -150,9 +151,10 @@ function useDayHeads(lang: 'en' | 'th', arts: ArtId[], combine: boolean) {
   const [, bump] = useState(0)
   const person = who?.views ?? null
   const saved = loadToday()
-  const place = saved.place === 'birth' && who?.birthPlace ? who.birthPlace : BANGKOK
+  useHomeTown() // placeOfSaved reads the town itself
+  const place = placeOfSaved(saved, who)
   const purpose = PURPOSES.find((p) => p.id === saved.purpose) ?? PURPOSES[0]
-  const keyOf = (iso: string) => `head|${iso}|${purpose.id}|${place.name}|${saved.waking}|${arts.join(',')}|${own}|${combine}|${lang}`
+  const keyOf = (iso: string) => `head|${iso}|${purpose.id}|${place.name}|${place.latitude}|${saved.waking}|${arts.join(',')}|${own}|${combine}|${lang}`
   const cache = memoBy(person, 'dayHeads', () => new Map<string, RowResult | null>())
   const asked: string[] = []
   /** The day's combined result: undefined while it is still being worked out, null when no art has a view. */

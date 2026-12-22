@@ -27,9 +27,9 @@ Plain: What gives you energy
 
 ## Chart structure (正印格) [pattern]
 Direct Resource pattern. 戊 in the month branch 辰 is revealed as a stem, so the chart takes the Direct Resource pattern (正印格).
-A Direct Resource pattern: learned, kind and protected by mentors. Education, credentials, advisory and caring roles suit you, and support tends to arrive when needed.
+You are thoughtful and kind, and good mentors tend to turn up. You already study and think a lot, so put what you know to use.
 Plain: How your life tends to work
-  You are thoughtful and kind, and good mentors tend to turn up. Study, qualifications and caring roles suit you, and help usually arrives when you need it.
+  You are thoughtful and kind, and good mentors tend to turn up. You already study and think a lot, so put what you know to use.
 
 ## Your Ten Gods profile (十神) [tengods]
 The Ten Gods describe the roles in your life: friends, output, money, authority and support. The strongest ones shape your character most.
@@ -42,13 +42,13 @@ Plain: What drives you
   You have a strong sense of self and loyal friends, and you like doing things your own way.
 
 ## Career and wealth (事業 · 財運) [career]
-Strong Resource: education, advisory, research, health care and work backed by credentials.
+Strong Resource, but its element is one to go easy on. Work that suits you: a job where you make or sell something, as study and theory alone tire you.
 Industries that carry your useful elements: Wood: education, publishing, writing, design, fashion and textiles, plants and wellness, social work. Water: trading, logistics and travel, communication, sales and marketing, research, drinks and water-related trades.
-Money is Metal controlling Wood. Wealth is a useful element for you, so chasing money and responsibility tends to go well.
+Money is Metal controlling Wood. Wealth is a useful element for you and Influence (rank) is not, so your own work, such as sales, trade or a skill people pay for, suits you better than a title.
 Plain: Work and money
-  Work that suits you: education, advice, research or care work.
+  Work that suits you: a job where you make or sell something, as study and theory alone tire you.
   Fields that carry the energy you need include education, publishing and writing, or trading and logistics.
-  Chasing money and responsibility tends to go well for you, so aim for the bigger role when it comes.
+  Money comes best from your own work: sales, trade or a skill people pay for. A title with many rules may tire you more than it pays.
 
 ## Love and relationships (婚姻 · 感情) [love]
 Your spouse star is Direct Wealth (正财) and Indirect Wealth (偏财), which makes up 19% of the chart. It is present in moderate amounts, which suits a steady partnership.
@@ -80,7 +80,7 @@ Plain: Family and the stages of life
   Young adulthood and your partnership ask more of you, and that is where you grow most.
 
 ## Symbolic stars (神煞) [stars]
-You have 7 helpful stars and 5 to handle with care. Stars add detail; they never outweigh the balance of elements.
+You have 7 helpful stars and 3 to handle with care. Stars add detail; they never outweigh the balance of elements.
 Void (空亡) falls on your year pillar (戌). What that pillar stands for can feel empty or delayed until a year or luck pillar fills it.
 - Nobleman 天乙貴人, day pillar (未): Helpful people appear when needed.
 - Intelligence 文昌, hour pillar (巳): Good with study, writing and exams.
@@ -91,12 +91,10 @@ Void (空亡) falls on your year pillar (戌). What that pillar stands for can f
 - Red Phoenix 紅鸞, hour pillar (巳): Romance and marriage luck.
 - Sword (Goat Blade) 羊刃, year pillar (戌): Strong drive and courage; can be rash.
 - Death God 亡神, hour pillar (巳): Scheming or hidden worries; keep plans careful.
-- Heaven and Earth Net 天羅地網, month pillar (辰): Feeling caught or delayed; patience pays.
-- Heaven and Earth Net 天羅地網, hour pillar (巳): Feeling caught or delayed; patience pays.
 - Lonesome 寡宿, day pillar (未): Self-contained; relationships take effort.
 Plain: Lucky signs and things to watch
-  You have 7 helpful signs and 5 to handle with care. The helpful ones point to helpful people who turn up when you need them, plus a gift for study, writing and exams. These add detail, but they never outweigh the big picture.
-  To watch: strong drive that can tip into rashness, plus hidden worries or scheming around you.
+  The best signs in your chart point to helpful people who turn up when you need them, plus a gift for study, writing and exams. They add detail, but they never outweigh the big picture.
+  One thing to watch: a self-contained nature that makes closeness take effort.
   Your family roots may feel slow or empty for a while, until the right year fills the gap.
 
 ## Combinations and clashes in your chart (刑沖合害) [interactions]
@@ -220,7 +218,7 @@ Plain: Where life pulls and where it flows
 공망 (空亡, empty branches) by the day pillar: 술(戌) and 해(亥); by the year pillar: 신(申) and 유(酉). Your 년주 (year pillar) 술(戌) is empty by the day pillar. What an empty pillar stands for feels hollow or delayed, though a clash or combination in a later year can "fill" it.
 - 천을귀인 (天乙貴人) in your 일주 (day pillar), from year stem 甲 → 丑 未: the greatest of the noble stars: helpers appear in time of need and trouble tends to turn out well. Counted from the year stem, a secondary base.
 - 양인살 (羊刃殺) in your 년주 (year pillar), from day stem 辛 → 戌: the blade: courage, drive and a fierce temper; suits medicine, law, the armed forces or other precise, surgical work, and is a reason to drive carefully. This is the yin-stem form; many Korean teachers count 양인 for yang stems only, so read it lightly.
-- 백호살 (白虎殺) in your 월주 (month pillar), from the pillar itself: 갑진 을미 병술 정축 무진 임술 계축: the white tiger: strong energy that can bring sudden accidents or blood-related events to the relative of that pillar; channel it into demanding, precise work.
+- 백호살 (白虎殺) in your 월주 (month pillar), from the pillar itself: 갑진 을미 병술 정축 무진 임술 계축: the tiger star: drive and focus, well used in demanding, exact work; the thing to watch is rushing.
 - 귀문관살 (鬼門關殺) in your 년주 (year pillar) and 시주 (hour pillar), from branch pair 戌巳: the ghost gate: sharp intuition, sensitivity and nervous energy; sleep, rest and a steady routine keep it in balance. Pillars far apart, so it is mild.
 - 원진살 (怨嗔殺) in your 년주 (year pillar) and 시주 (hour pillar), from branch pair 戌巳: resentment: irritation and grudges between the people of those pillars, often with a partner or family; patience and space help. Pillars far apart, so it is mild.
 - 현침살 (懸針殺) in your 년주 (year pillar) and 일주 (day pillar), from needle-shaped characters 甲 辛 卯 午 申: 甲 辛: the needle: a sharp mind and sharp tongue, precision and skill with fine tools, such as medicine, design, IT or tailoring. Counted when it sits in the day pillar or appears twice or more. Some teachers also count 未.
@@ -230,7 +228,7 @@ Plain: Where life pulls and where it flows
 - 시주 (hour pillar) 사(巳): 망신살 by year branch, 역마살 by day branch
 Plain: Special gifts and quirks
   You have a helper sign: people tend to turn up when you need them, so do ask for help. You have a sharp mind and a sharp tongue, and a gift for fine, precise work.
-  You have real drive and courage, with a fierce temper at times, so take extra care on the road. You carry strong, intense energy that suits demanding, precise work, so take sensible care with safety.
+  You have real drive and courage, with a fierce temper at times, so take extra care on the road. You have drive and focus that suit demanding, exact work, as long as you don’t rush.
   You have a travelling streak: trips, moves and work with movement keep you fresh. You have a quiet artistic or spiritual side that enjoys study and time alone. Your family background can feel slow or empty at first, though this tends to ease with time.
 
 ## Work and calling (직업 · 적성) [work]
@@ -252,11 +250,11 @@ Plain: Money
 
 ## Love and marriage (연애 · 결혼 · 배우자궁) [love]
 The day branch 미(未) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 편인(偏印), which suggests an unusual, independent-minded partner; respect each other’s space.
-Your spouse star (배우자성) as a man is 재성, above all 정재 (正財). It appears in 년주 (year pillar), 월주 (month pillar) and 일주 (day pillar). Close to the day pillar, so partnership is central to your life.
+Your spouse star (배우자성) as a man is 재성, above all 정재 (正財). It appears in 년주 (year pillar), 월주 (month pillar) and 일주 (day pillar).
 Your spouse palace is touched by 형 (戌未 punishment: 지세지형 (持勢之刑, power)) and 파 (戌未 break). Expect some friction or change at home; space, patience and clear roles help the bond last.
 No peach blossom star: love grows from trust and shared life rather than instant attraction.
 Plain: Love and partnership
-  In love you tend to find an unusual, independent-minded partner, so give each other room. Partnership is a central theme in your life.
+  In love you tend to find an unusual, independent-minded partner, so give each other room.
   Home life can bring some friction or change. Give each other space and agree clear roles, and the bond lasts.
   Love grows best from trust and shared everyday life rather than instant sparks.
 
@@ -290,8 +288,9 @@ Plain: Your ten-year chapters
 Your 일간 is at the 병(病) stage this year: sensitive and caring: imaginative, empathic, careful with energy. By 12신살 the year is your 장성살 (the general: leadership, authority and pride).
 With your chart: 천간합: 丙–辛 combine (Water) with your 일주; 육합: 午–未 combine (Fire/Earth) with your 일주; 반합: 午戌 half Fire frame with your 년주; 방합: Completes 巳午未 Fire frame with your 시주 and 일주.
 Its stem brings 화(火), your 한신 (neither good nor bad for you); its branch brings 화(火), your 한신 (neither good nor bad for you). Overall: 보통 (mixed).
+In the Korean count 2026 ends on 3 February 2027, so for new plans go by 2027.
 Plain: This year for you (2026)
-  2026 brings responsibility, titles, rules and reputation, with pressure, challenge and tests of nerve underneath.
+  2026 brings responsibility, titles, rules and reputation, with pressure, challenge and tests of nerve underneath. In the Korean count 2026 ends on 3 February 2027, so for new plans go by 2027.
   Overall it looks mixed, so pick one or two priorities and pace yourself.
 
 ## Next year: 2027 (2027 세운 정미(丁未)) [nextyear, challenging]
@@ -313,7 +312,7 @@ Your next 삼재 years: 2028 들삼재, 2029 눌삼재 and 2030 날삼재.
 - 2030 경술(庚戌), 개 year (세는나이 37): 겁재(劫財) over 정인(正印), so rivals, bold moves, competition and money that comes and goes; and study, mother, documents, licences, property and protection. 12운성 관대(冠帶); 12신살 화개살 (by year branch). Overall 주의 (needs care). It is your 날삼재 (三災) year. 천간충: 庚–甲 clash with your 년주; 충: 戌–辰 clash with your 월주; 파: 戌–未 destruction with your 일주; 형: 戌–未 punishment (bullying) with your 일주; 원진: 戌–巳 resentment with your 시주.
 - 2031 신해(辛亥), 돼지 year (세는나이 38): 비견(比肩) over 상관(傷官), so self, peers, independence and equal partners; and sharp expression, rebellion, performance and new ideas. 12운성 목욕(沐浴); 12신살 겁살 (by year branch). Overall 보통 (mixed). 충: 亥–巳 clash with your 시주; 원진: 亥–辰 resentment with your 월주.
 Plain: The years ahead
-  None of the next six years stands out as easy, so steady effort pays more than big gambles.
+  None of the next five years stands out as easy, so steady effort pays more than big gambles.
   Take more care in 2027, 2028, 2029 and 2030: rest well and check the details before you commit.
   Korean folk belief also marks 2028, 2029 and 2030 as your three careful years. Treat them as a nudge to avoid big risks, not as a reason to worry.
 
@@ -377,7 +376,7 @@ Plain: Where life pulls you later on
 父母 Parents palace (丙子): parents, seniors, bosses and official papers. 天機 (Strategist star), 廟: Parents or teachers shape how you think; relations are close but can be changeable. It is temple (at its best) here, so its good side shows easily. Minor stars: 天貴 (nobility and honours) and 鳳閣 (elegance and the arts).
 Plain: Each area of your life
   Your strongest area is happiness and peace of mind, followed by life away from home. Your inner life wants dignity and quality; you are happiest when your effort is recognised.
-  The area that asks for most care is brothers, sisters and close peers. Ties with siblings or partners in business need care.
+  The area that asks for most care is brothers, sisters and close peers. Ties with siblings or partners in business need care. Look after friends, colleagues and your wider circle too: what you put in there can run out suddenly.
   Love needs softness: with a strong-willed partner, give each other room and avoid power struggles. At work, you suit management, finance, administration and any role that looks after resources.
 
 ## The four transformations (生年四化) [sihua]
@@ -512,10 +511,10 @@ Health and relationships: the mountain star of the period now running, 9, sits i
 Keep quiet: north and south-east hold the natal Five Yellow. Avoid noisy work there and keep it tidy and calm.
 Overall the strongest sectors are south, north-west and west; the weakest are north and south-east.
 Eight Mansions check: the house sits in south-west, so it is a West house (宅卦 2). You are West group, so it suits you. Its back is your 延年 Long Life side and its front your 天醫 Heavenly Doctor side.
-Rooms that suit both your Gua and the stars: for sleep, north-east; for work, north-west.
+The stars and your Gua together: sleep in the north-east, which is also one of your good directions. Work in the north-west, which is also one of your good directions.
 Plain: Family house: how to use the rooms
-  For money and activity, keep the north-west busy: a door, a desk or people passing through all help. For you personally, the north-west is the best place to work.
-  For rest and relationships, the north-east is best for a bedroom, or for something solid and still like a tall bookcase. For you personally, the north-east is the best place to sleep.
+  For money and activity, keep the north-west busy: a door, a desk or people passing through all help.
+  For rest and relationships, the north-east is best for a bedroom, or for something solid and still like a tall bookcase.
   Keep the north and the south-east calm and quiet, with no noisy work there. This home also suits your personal directions.
 
 ## Family house: this year (from 4 February 2026) (2026 流年) [home-h-year, mixed]
@@ -616,16 +615,21 @@ Plain: Who you get on with
 
 ## This year: 2026 to 2027 (2026年 · 一白水星年) [year, challenging]
 The Nine Star Ki year runs from 4 February 2026 to 3 February 2027, with 一白水星 (One White Water) in the centre. This year your star sits in the North (坎宮): rest and the lowest point of the cycle. Energy is low and progress is slow, so rest, study and plan. Good for quiet romance and inner work.
+Your own star is under 暗剣殺 and 歳破. Trouble may come from other people and plans may break off or move, so get promises in writing and keep a spare date. This lifts on 4 February 2027.
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 二黒土星 (Two Black Earth): steady work and requests for your help.
 Good directions to move, travel or face: north-west and south-west. Avoid moving or long trips towards south (五黄殺, 本命的殺) and north (暗剣殺, 本命殺, 歳破). Some teachers also avoid west (月命殺, 定位対冲) and east (月命的殺).
 Plain: This year for you
   From early February 2026 to early February 2027 is a quiet, low-energy time for you. Progress is slow, so rest, study and plan. It is good for quiet romance and inner work.
+  Trouble may come from other people and plans may break off or move, so get promises in writing and keep a spare date. This lifts on 4 February 2027. From other people, expect steady work and requests for your help.
   Good directions for trips or a move: north-west and south-west. Avoid moving house or long trips towards the south and north. Some teachers also avoid the west and east, so pick another direction if you can.
 
 ## Next year: 2027 to 2028 (2027年 · 九紫火星年) [nextyear, mixed]
 The Nine Star Ki year runs from 4 February 2027 to 3 February 2028, with 九紫火星 (Nine Purple Fire) in the centre. This year your star sits in the South-west (坤宮): groundwork. Results come slowly, so lay foundations, support others and work steadily. Good for health routines and family.
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 一白水星 (One White Water): quiet talks and some waiting.
 Best directions to move, travel or face: north-west; also good: west and south-east. Avoid moving or long trips towards north-east (本命的殺, 歳破, 月命殺), south (暗剣殺), north (五黄殺) and south-west (本命殺, 月命的殺). Some teachers also avoid east (定位対冲).
 Plain: Next year for you
   From early February 2027 to early February 2028 is a time for groundwork for you. Results come slowly, so lay foundations and work steadily. It is good for health routines and family.
+  From other people, expect quiet talks and some waiting.
   Good directions for trips or a move: north-west, west and south-east. Avoid moving house or long trips towards the north-east, south, north and south-west. Some teachers also avoid the east, so pick another direction if you can.
 
 ## The next twelve months (月運) [months]
@@ -633,10 +637,10 @@ Each solar month starts on a fixed solar term (about the 4th to 8th of the Weste
 - From 7 Dec 2026 (子 month, 七赤金星 centre): south-east palace, growth, trust and connections. Best: north-east.
 - From 6 Jan 2027 (丑 month, 六白金星 centre): centre palace, a turning point. Good: west and north.
 - From 4 Feb 2027 (寅 month, 五黄土星 centre): north-west palace, a busy, productive time. Best: north.
-- From 6 Mar 2027 (卯 month, 四緑木星 centre): west palace, harvest and enjoyment. Best: south-west.
+- From 6 Mar 2027 (卯 month, 四緑木星 centre): west palace, harvest and enjoyment. Best: south-west. Plans may move, so keep a spare date.
 - From 5 Apr 2027 (辰 month, 三碧木星 centre): north-east palace, change. Good: south, north and south-east.
 - From 5 May 2027 (巳 month, 二黒土星 centre): south palace, fame and exposure. No lucky direction, so keep trips short.
-- From 6 Jun 2027 (午 month, 一白水星 centre): north palace, rest and the lowest point of the cycle. Good: north-west and south-west.
+- From 6 Jun 2027 (午 month, 一白水星 centre): north palace, rest and the lowest point of the cycle. Good: north-west and south-west. Get promises in writing and keep a spare date.
 - From 7 Jul 2027 (未 month, 九紫火星 centre): south-west palace, groundwork. Best: north-west.
 - From 7 Aug 2027 (申 month, 八白土星 centre): east palace, new starts. Good: south-east.
 - From 8 Sep 2027 (酉 month, 七赤金星 centre): south-east palace, growth, trust and connections. Best: north-east.
@@ -650,12 +654,12 @@ Plain: Month by month
 ## Practical advice (開運) [advice]
 Your star colour is white; wearing or placing it in your home palace, the north-west, is the traditional way to strengthen your luck.
 For a lucky trip this year (吉方位旅行), go north-west and stay at least one night; the further and longer, the stronger the effect, according to the tradition.
-Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months.
+Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months. For about a month from 5 April 2027, both are good towards the south-east. For about a month from 6 June 2027, both are good towards the north-west.
 Nine Star Ki directions are measured from where you sleep: 30° each for north, south, east and west, and 60° each for the four corners.
 Plain: Everyday tips
   Your lucky colour is white. Wearing it, or keeping it in the north-west side of your home, is the traditional way to strengthen your luck.
   For a lucky trip this year, head north-west and stay at least one night.
-  Before moving house, check the good and bad directions for both the year and the month, measured from where you sleep.
+  Before moving house, check the good and bad directions for both the year and the month, measured from where you sleep. For about a month from 5 April 2027, both are good towards the south-east. For about a month from 6 June 2027, both are good towards the north-west.
 
 # thai
 Headline: Friday-born, Taurus rising (ลัคนาพฤษภ), now in the Moon period
@@ -1297,9 +1301,9 @@ Plain: What gives you energy
 
 ## Chart structure (食神格) [pattern]
 Eating God pattern. No month-branch stem is revealed, so the main qi 戊 gives the Eating God pattern (食神格).
-An Eating God pattern: talented, easy-going and expressive. Creative work, food, teaching and anything you enjoy suit you, and what you make tends to turn into income.
+You are talented, easy-going and expressive. Giving out ideas and talent all day tires you, so rest between projects.
 Plain: How your life tends to work
-  You are talented, easy-going and expressive. Creative work, food or teaching suit you, and what you enjoy can turn into income.
+  You are talented, easy-going and expressive. Giving out ideas and talent all day tires you, so rest between projects.
 
 ## Your Ten Gods profile (十神) [tengods]
 The Ten Gods describe the roles in your life: friends, output, money, authority and support. The strongest ones shape your character most.
@@ -1312,20 +1316,20 @@ Plain: What drives you
   You are kind and keen to learn, and mentors and family tend to back you.
 
 ## Career and wealth (事業 · 財運) [career]
-Strong Output: creative, technical, teaching or performing work where your skills are visible.
+Strong Output, but its element is one to go easy on. Work that suits you: a job with time to learn and rest, as creating or performing all day tires you.
 Industries that carry your useful elements: Wood: education, publishing, writing, design, fashion and textiles, plants and wellness, social work. Fire: media, marketing, technology and electronics, energy, food and restaurants, beauty, entertainment.
 Money is Fire controlling Metal. Wealth is not your useful element, so build skills and support first and let money follow; do not over-reach.
 Plain: Work and money
-  Work that suits you: creative, technical or teaching work where your skills show.
+  Work that suits you: a job with time to learn and rest, as creating or performing all day tires you.
   Fields that carry the energy you need include education, publishing and writing, or media and marketing.
   Money comes best as a result of skill, so build your skills and support first and let the pay follow.
 
 ## Love and relationships (婚姻 · 感情) [love]
-Your spouse star is Direct Officer (正官) and Seven Killings (七杀), which makes up 9% of the chart. It is present in moderate amounts, which suits a steady partnership.
+Your spouse star is Direct Officer (正官) and Seven Killings (七杀), which makes up 9% of the chart. It is present in moderate amounts, but its element is one to go easy on, so choose a partner who supports you in return.
 Your spouse palace is 辰 Dragon, Earth. Its element is not one of your useful elements, so give and take in the relationship matters.
 Your day branch is involved in: Harm 六害 (卯辰 harm) and Clash 六沖 (戌辰 clash). Tension on the spouse palace asks for patience and clear communication at home.
 Plain: Love and partners
-  Your chart suits a steady, settled partnership.
+  Love takes a lot of your energy, so choose someone who supports you in return.
   Your closest relationship works best with real give and take. Home life asks for patience and clear, calm talk.
 
 ## Health tendencies (健康) [health]
@@ -1347,10 +1351,8 @@ Plain: Family and the stages of life
   Young adulthood and later life ask more of you, and that is where you grow most.
 
 ## Symbolic stars (神煞) [stars]
-You have 8 helpful stars and 3 to handle with care. Stars add detail; they never outweigh the balance of elements.
+You have 6 helpful stars and 1 to handle with care. Stars add detail; they never outweigh the balance of elements.
 Void (空亡) falls on your month pillar (戌) and hour pillar (亥). What that pillar stands for can feel empty or delayed until a year or luck pillar fills it.
-- Nobleman 天乙貴人, hour pillar (亥): Helpful people appear when needed.
-- Tai Ji Nobleman 太極貴人, year pillar (卯): Interest in philosophy, religion and deep study.
 - Nobleman 天乙貴人, hour pillar (亥): Helpful people appear when needed.
 - Tai Ji Nobleman 太極貴人, year pillar (卯): Interest in philosophy, religion and deep study.
 - Fortune Star 福星貴人, month pillar (戌): Comfort and blessings in daily life.
@@ -1358,11 +1360,9 @@ Void (空亡) falls on your month pillar (戌) and hour pillar (亥). What that 
 - Monthly Virtue 月德貴人, day pillar (辰): Kindness returned; quiet protection.
 - Day Virtue 日德, day pillar (辰): Kind nature and good conduct.
 - Death God 亡神, hour pillar (亥): Scheming or hidden worries; keep plans careful.
-- Heaven and Earth Net 天羅地網, month pillar (戌): Feeling caught or delayed; patience pays.
-- Heaven and Earth Net 天羅地網, hour pillar (亥): Feeling caught or delayed; patience pays.
 Plain: Lucky signs and things to watch
-  You have 8 helpful signs and 3 to handle with care. The helpful ones point to helpful people who turn up when you need them, plus a pull towards philosophy and deep study. These add detail, but they never outweigh the big picture.
-  To watch: hidden worries or scheming around you, plus spells of feeling stuck or delayed.
+  The best signs in your chart point to protection, with trouble often sorting itself out, plus kindness that comes back to you. They add detail, but they never outweigh the big picture.
+  One thing to watch: hidden worries or scheming around you.
   Your working life and your later years may feel slow or empty for a while, until the right year fills the gap.
 
 ## Combinations and clashes in your chart (刑沖合害) [interactions]
@@ -1515,11 +1515,11 @@ Plain: Money
 
 ## Love and marriage (연애 · 결혼 · 배우자궁) [love]
 The day branch 진(辰) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 식신(食神), which suggests an easy-going, caring partner and a comfortable home life.
-Your spouse star (배우자성) as a woman is 관성, above all 정관 (正官). It appears in 일주 (day pillar) and 시주 (hour pillar). Close to the day pillar, so partnership is central to your life.
+Your spouse star (배우자성) as a woman is 관성, above all 정관 (正官). It appears in 일주 (day pillar) and 시주 (hour pillar).
 Your spouse palace is touched by 해 (卯辰 harm), 충 (戌辰 clash) and 원진 (辰亥 resentment). Expect some friction or change at home; space, patience and clear roles help the bond last.
 No peach blossom star: love grows from trust and shared life rather than instant attraction.
 Plain: Love and partnership
-  In love you tend to find an easy-going, caring partner and a comfortable home. Partnership is a central theme in your life.
+  In love you tend to find an easy-going, caring partner and a comfortable home.
   Home life can bring some friction or change. Give each other space and agree clear roles, and the bond lasts.
   Love grows best from trust and shared everyday life rather than instant sparks.
 
@@ -1535,8 +1535,8 @@ Plain: Health and energy
 대운 (大運, great luck) changes every ten years. Your 대운 run forwards (순행), because a woman born in a yin year (정(丁)) runs forwards. Your 대운수 (大運數, start number) is 1: the first 대운 began on 14 March 1989.
 Ages: Korea moved to 만 나이 (international age, counted from birth) for law and official use in June 2023. Older books and many 만세력 apps still label 대운 with 세는나이 (Korean age, one at birth and one more each new year), which is one or two years higher. Both are given below.
 You are now in the 갑인(甲寅) 대운 (2019 to 2029): 좋음 (good).
-- 1989 to 1999, 만 1 / 세는나이 3: 신해(辛亥), 정재(正財) over 편관(偏官), 절(絕). Salary, savings and careful management; pressure, challenge, power and risk, and a lover. 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
-- 1999 to 2009, 만 11 / 세는나이 13: 임자(壬子), 편관(偏官) over 정관(正官), 태(胎). Pressure, challenge, power and risk, and a lover; post, title, rules and reputation, and the husband. 좋음 (good). 천간합: 壬–丁 combine (Wood) with your 년주; 형: 子–卯 punishment (rude) with your 년주; 천간충: 壬–丙 clash with your 일주; 반합: 子辰 half Water frame with your 일주.
+- 1989 to 1999, 만 1 / 세는나이 3: 신해(辛亥), 정재(正財) over 편관(偏官), 절(絕). Salary, savings and careful management; pressure, challenge, power and risk, and someone intense or unexpected. 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
+- 1999 to 2009, 만 11 / 세는나이 13: 임자(壬子), 편관(偏官) over 정관(正官), 태(胎). Pressure, challenge, power and risk, and someone intense or unexpected; post, title, rules and reputation, and the husband. 좋음 (good). 천간합: 壬–丁 combine (Wood) with your 년주; 형: 子–卯 punishment (rude) with your 년주; 천간충: 壬–丙 clash with your 일주; 반합: 子辰 half Water frame with your 일주.
 - 2009 to 2019, 만 21 / 세는나이 23: 계축(癸丑), 정관(正官) over 상관(傷官), 양(養). Post, title, rules and reputation, and the husband; sharp expression, rebellion, performance and new ideas. 보통 (mixed). 천간충: 癸–丁 clash with your 년주; 형: 丑–戌 punishment (bullying) with your 월주; 파: 丑–辰 destruction with your 일주.
 - 2019 to 2029, 만 31 / 세는나이 33: 갑인(甲寅), 편인(偏印) over 편인(偏印), 장생(長生). Unusual knowledge, intuition, spirituality and specialist skills; unusual knowledge, intuition, spirituality and specialist skills. 좋음 (good). 천간충: 甲–庚 clash with your 월주; 천간합: 甲–己 combine (Earth) with your 시주; 육합: 寅–亥 combine (Wood) with your 시주; 파: 寅–亥 destruction with your 시주; 방합: Completes 寅卯辰 Wood frame with your 년주 and 일주.
 - 2029 to 2039, 만 41 / 세는나이 43: 을묘(乙卯), 정인(正印) over 정인(正印), 목욕(沐浴). Study, mother, documents, licences, property and protection; study, mother, documents, licences, property and protection. 좋음 (good). 천간합: 乙–庚 combine (Metal) with your 월주; 육합: 卯–戌 combine (Fire) with your 월주; 해: 卯–辰 harm with your 일주; 반합: 卯亥 half Wood frame with your 시주.
@@ -1553,9 +1553,10 @@ Plain: Your ten-year chapters
 Your 일간 is at the 제왕(帝旺) stage this year: at the peak: strong will and leadership, with a risk of going too far. By 12신살 the year is your 육해살 (small troubles and fatigue; also caring and healing instincts).
 With your chart: 파: 午–卯 destruction with your 년주; 반합: 午戌 half Fire frame with your 월주.
 Its stem brings 화(火), your 한신 (neither good nor bad for you); its branch brings 화(火), your 한신 (neither good nor bad for you). Overall: 보통 (mixed).
+In the Korean count 2026 ends on 3 February 2027, so for new plans go by 2027.
 It is your 눌삼재 (三災, the three-year misfortune cycle). Be careful with risk, contracts and travel that year, but it is nothing to fear.
 Plain: This year for you (2026)
-  2026 brings independence and standing on your own feet, with competition, bold moves and money that comes and goes underneath.
+  2026 brings independence and standing on your own feet, with competition, bold moves and money that comes and goes underneath. In the Korean count 2026 ends on 3 February 2027, so for new plans go by 2027.
   Overall it looks mixed, so pick one or two priorities and pace yourself.
   It is also one of your three careful years in Korean folk belief. Take extra care with risky deals, contracts and travel, but there is no need to fear it.
 
@@ -1578,9 +1579,9 @@ Your next 삼재 years: 2025 들삼재, 2026 눌삼재 and 2027 날삼재.
 - 2028 무신(戊申), 원숭이 year (세는나이 42): 식신(食神) over 편재(偏財), so talent, food, enjoyment, steady creative output and health; and big money, business, trading and travel. 12운성 병(病); 12신살 겁살 (by year branch). Overall 주의 (needs care). 해: 申–亥 harm with your 시주; 원진: 申–卯 resentment with your 년주.
 - 2029 기유(己酉), 닭 year (세는나이 43): 상관(傷官) over 정재(正財), so sharp expression, rebellion, performance and new ideas; and salary, savings and careful management. 12운성 사(死); 12신살 재살 (by year branch). Overall 주의 (needs care). 충: 酉–卯 clash with your 년주; 해: 酉–戌 harm with your 월주; 육합: 酉–辰 combine (Metal) with your 일주.
 - 2030 경술(庚戌), 개 year (세는나이 44): 편재(偏財) over 식신(食神), so big money, business, trading and travel; and talent, food, enjoyment, steady creative output and health. 12운성 묘(墓); 12신살 천살 (by year branch). Overall 주의 (needs care). 육합: 戌–卯 combine (Fire) with your 년주; 복음 (伏吟, same pillar): Same pillar as your month pillar (庚戌) with your 월주; 충: 戌–辰 clash with your 일주.
-- 2031 신해(辛亥), 돼지 year (세는나이 45): 정재(正財) over 편관(偏官), so salary, savings and careful management; and pressure, challenge, power and risk, and a lover. 12운성 절(絕); 12신살 지살 (by year branch). Overall 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
+- 2031 신해(辛亥), 돼지 year (세는나이 45): 정재(正財) over 편관(偏官), so salary, savings and careful management; and pressure, challenge, power and risk, and someone intense or unexpected. 12운성 절(絕); 12신살 지살 (by year branch). Overall 보통 (mixed). 천간합: 辛–丙 combine (Water) with your 일주; 자형: 亥–亥 self-punishment with your 시주; 반합: 亥卯 half Wood frame with your 년주; 원진: 亥–辰 resentment with your 일주.
 Plain: The years ahead
-  None of the next six years stands out as easy, so steady effort pays more than big gambles.
+  None of the next five years stands out as easy, so steady effort pays more than big gambles.
   Take more care in 2028, 2029 and 2030: rest well and check the details before you commit.
   Korean folk belief also marks 2025, 2026 and 2027 as your three careful years. Treat them as a nudge to avoid big risks, not as a reason to worry.
 
@@ -1642,7 +1643,7 @@ Plain: Where life pulls you later on
 父母 Parents palace (壬子): parents, seniors, bosses and official papers. 武曲 (Finance star), 旺: Parents are strict or practical; respect is clearer than tenderness. It is bright (strong) here, so its good side shows easily. 天府 (Treasury star), 廟: Parents or seniors are supportive and protective. It is temple (at its best) here, so its good side shows easily. Helpful stars: 左輔 (Left Assistant, brings helpers and support from peers). Testing stars: 地空 (Earth Void, brings emptiness, original ideas and loss of what is grasped too tightly). Minor stars: 紅鸞 (romance and marriage), 咸池 (romance and temptation) and 天德 (virtue that wards off trouble).
 Plain: Each area of your life
   Your strongest area is health and energy, followed by parents, bosses and paperwork. Slow down a little, since rushing is when knocks and strains happen.
-  The area that asks for most care is life away from home. Travel and outside dealings bring friction; plan carefully.
+  The area that asks for most care is work and career. Work brings pressure and a lesson; steady effort pays. Look after life away from home too: things there tend to move slowly.
   You want a partner you can talk to; a younger or very clever partner suits, but the bond needs steadiness. At work, you suit planning, analysis, technology, consulting and any work that rewards a sharp mind.
 
 ## The four transformations (生年四化) [sihua]
@@ -1775,10 +1776,10 @@ Health and relationships: the mountain star of the period now running, 9, sits i
 Keep quiet: north and south-east hold the natal Five Yellow. Avoid noisy work there and keep it tidy and calm.
 Overall the strongest sectors are south, north-west and west; the weakest are north and south-east.
 Eight Mansions check: the house sits in south-west, so it is a West house (宅卦 2). You are West group, so it suits you. Its back is your 伏位 Stability side and its front your 生氣 Life Breath side.
-Rooms that suit both your Gua and the stars: for sleep, north-east; for work, north-west.
+The stars and your Gua together: sleep in the north-east, which is also one of your good directions. Work in the north-west, which is also one of your good directions.
 Plain: Family house: how to use the rooms
-  For money and activity, keep the north-west busy: a door, a desk or people passing through all help. For you personally, the north-west is the best place to work.
-  For rest and relationships, the north-east is best for a bedroom, or for something solid and still like a tall bookcase. For you personally, the north-east is the best place to sleep.
+  For money and activity, keep the north-west busy: a door, a desk or people passing through all help.
+  For rest and relationships, the north-east is best for a bedroom, or for something solid and still like a tall bookcase.
   Keep the north and the south-east calm and quiet, with no noisy work there. This home also suits your personal directions.
 
 ## Family house: this year (from 4 February 2026) (2026 流年) [home-h-year, mixed]
@@ -1879,16 +1880,21 @@ Plain: Who you get on with
 
 ## This year: 2026 to 2027 (2026年 · 一白水星年) [year, mixed]
 The Nine Star Ki year runs from 4 February 2026 to 3 February 2027, with 一白水星 (One White Water) in the centre. This year your star sits in the North-east (艮宮): change. Jobs, homes and plans may shift, and old matters end so new ones can begin. Use it to reset rather than hold on.
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 九紫火星 (Nine Purple Fire): attention and things coming out into the open.
 No direction is fully lucky for you this year, so keep moves small. Avoid north-east (本命殺), south (五黄殺), north (暗剣殺, 歳破) and south-west (本命的殺) most of all. Some teachers also avoid north-west (月命的殺), west (定位対冲) and south-east (月命殺).
 Plain: This year for you
   From early February 2026 to early February 2027 is a time of change for you. Jobs, homes or plans may shift as old things end. Treat it as a reset rather than holding on.
+  From other people, expect attention and things coming out into the open.
   No direction is fully lucky, so keep moves small. Avoid moving house or long trips towards the north-east, south, north and south-west. Some teachers also avoid the north-west, west and south-east, so pick another direction if you can.
 
-## Next year: 2027 to 2028 (2027年 · 九紫火星年) [nextyear, mixed]
+## Next year: 2027 to 2028 (2027年 · 九紫火星年) [nextyear, challenging]
 The Nine Star Ki year runs from 4 February 2027 to 3 February 2028, with 九紫火星 (Nine Purple Fire) in the centre. This year your star sits in the South (離宮): fame and exposure. You are seen, both good and bad, and secrets come out. Good for recognition, bad for disputes; stay honest.
+Your own star is under 暗剣殺. Trouble is more likely to come from other people, so get promises in writing and don’t rest a big decision on someone else’s word. This lifts on 4 February 2028.
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 八白土星 (Eight White Earth): changes around you that move your own plans.
 Good directions to move, travel or face: north-west. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 本命殺) and north (五黄殺, 本命的殺). Some teachers also avoid east (定位対冲).
 Plain: Next year for you
   From early February 2027 to early February 2028 is a time in the spotlight for you. You are more visible, for good and bad, and hidden things come out. Stay honest and steer clear of quarrels.
+  Trouble is more likely to come from other people, so get promises in writing and don’t rest a big decision on someone else’s word. This lifts on 4 February 2028. From other people, expect changes around you that move your own plans.
   Good directions for trips or a move: north-west. Avoid moving house or long trips towards the north-east, south and north. Some teachers also avoid the east, so pick another direction if you can.
 
 ## The next twelve months (月運) [months]
@@ -1897,14 +1903,14 @@ Each solar month starts on a fixed solar term (about the 4th to 8th of the Weste
 - From 6 Jan 2027 (丑 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
 - From 4 Feb 2027 (寅 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
 - From 6 Mar 2027 (卯 month, 四緑木星 centre): centre palace, a turning point. Good: south-west.
-- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. No lucky direction, so keep trips short.
+- From 5 Apr 2027 (辰 month, 三碧木星 centre): north-west palace, a busy, productive time. No lucky direction, so keep trips short. Plans may move, so keep a spare date.
 - From 5 May 2027 (巳 month, 二黒土星 centre): west palace, harvest and enjoyment. Good: south-east.
 - From 6 Jun 2027 (午 month, 一白水星 centre): north-east palace, change. No lucky direction, so keep trips short.
-- From 7 Jul 2027 (未 month, 九紫火星 centre): south palace, fame and exposure. Good: north-west.
+- From 7 Jul 2027 (未 month, 九紫火星 centre): south palace, fame and exposure. Good: north-west. Get promises in writing.
 - From 7 Aug 2027 (申 month, 八白土星 centre): north palace, rest and the lowest point of the cycle. Good: west.
 - From 8 Sep 2027 (酉 month, 七赤金星 centre): south-west palace, groundwork. Best: north.
 - From 8 Oct 2027 (戌 month, 六白金星 centre): east palace, new starts. No lucky direction, so keep trips short.
-- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east.
+- From 7 Nov 2027 (亥 month, 五黄土星 centre): south-east palace, growth, trust and connections. Best: east. Plans may move, so keep a spare date.
 Plain: Month by month
   Each month here begins around the 4th to 8th of the calendar month. Your brighter months start on 6 January 2027, 4 February 2027, 5 April 2027 and 5 May 2027, among others.
   The quiet, low-energy month starts on 7 August 2027, so use it to rest and plan.
@@ -1913,12 +1919,12 @@ Plain: Month by month
 ## Practical advice (開運) [advice]
 Your star colour is green; wearing or placing it in your home palace, the south-east, is the traditional way to strengthen your luck.
 This year has no fully lucky direction for you, so keep trips short and avoid moving house if you can.
-Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months.
+Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months. For about a month from 7 July 2027, both are good towards the north-west.
 Nine Star Ki directions are measured from where you sleep: 30° each for north, south, east and west, and 60° each for the four corners.
 Plain: Everyday tips
   Your lucky colour is green. Wearing it, or keeping it in the south-east side of your home, is the traditional way to strengthen your luck.
   No direction is fully lucky for you this year, so keep trips short and avoid moving house if you can.
-  Before moving house, check the good and bad directions for both the year and the month, measured from where you sleep.
+  Before moving house, check the good and bad directions for both the year and the month, measured from where you sleep. For about a month from 7 July 2027, both are good towards the north-west.
 
 # thai
 Headline: Tuesday-born, Cancer rising (ลัคนากรกฎ), now in the Jupiter period
@@ -2578,13 +2584,13 @@ Plain: What drives you
 
 ## Career and wealth (事業 · 財運) [career]
 Strong Output: creative, technical, teaching or performing work where your skills are visible.
-Strong Companion: partnerships, self-employment and peer networks, though shared money needs clear rules.
+Strong Companion, but its element is one to go easy on. Work that suits you: a job with a clear part of your own, as sharing or competing all day tires you.
 Industries that carry your useful elements: Water: trading, logistics and travel, communication, sales and marketing, research, drinks and water-related trades. Earth: property and construction, agriculture, HR, consulting, insurance, storage and administration.
-Money is Fire controlling Metal. Wealth is a useful element for you, so chasing money and responsibility tends to go well.
+Money is Fire controlling Metal. Wealth and Influence (rank) are both useful elements for you, so money and position both suit you.
 Plain: Work and money
-  Work that suits you: creative, technical or teaching work where your skills show, or partnerships, working for yourself and peer networks.
+  Work that suits you: creative, technical or teaching work where your skills show.
   Fields that carry the energy you need include trading, logistics and travel, or property and construction.
-  Chasing money and responsibility tends to go well for you, so aim for the bigger role when it comes.
+  Money and position both suit you, so take the bigger role when it comes.
 
 ## Love and relationships (婚姻 · 感情) [love]
 Your spouse star is Direct Wealth (正财) and Indirect Wealth (偏财), which makes up 14% of the chart. It is present in moderate amounts, which suits a steady partnership.
@@ -2620,7 +2626,7 @@ Plain: Family and the stages of life
   Your partnership and later life ask more of you, and that is where you grow most.
 
 ## Symbolic stars (神煞) [stars]
-You have 10 helpful stars and 7 to handle with care. Stars add detail; they never outweigh the balance of elements.
+You have 10 helpful stars and 5 to handle with care. Stars add detail; they never outweigh the balance of elements.
 No natal pillar falls in the Void (空亡 子丑).
 - Tai Ji Nobleman 太極貴人, month pillar (寅): Interest in philosophy, religion and deep study.
 - Prosperity 祿神, hour pillar (午): Steady income and self-reliance.
@@ -2635,13 +2641,11 @@ No natal pillar falls in the Void (空亡 子丑).
 - Robbing 劫煞, day pillar (巳): Sudden loss or competition; act with care.
 - Robbing 劫煞, month pillar (寅): Sudden loss or competition; act with care.
 - Disaster 災煞, hour pillar (午): Accidents or sudden trouble; take care.
-- Heaven and Earth Net 天羅地網, year pillar (辰): Feeling caught or delayed; patience pays.
-- Heaven and Earth Net 天羅地網, day pillar (巳): Feeling caught or delayed; patience pays.
 - Lonely Phoenix 孤鸞, day pillar (巳): Marriage needs patience and give and take.
 - Solitary 孤辰, day pillar (巳): Independent; can feel alone.
 Plain: Lucky signs and things to watch
-  You have 10 helpful signs and 7 to handle with care. The helpful ones point to a pull towards philosophy and deep study, plus steady income and self-reliance. These add detail, but they never outweigh the big picture.
-  To watch: sudden losses or competition, plus accidents or sudden trouble.
+  The best signs in your chart point to protection, with trouble often sorting itself out, plus celebrations and good news. They add detail, but they never outweigh the big picture.
+  One thing to watch: sudden losses or competition.
 
 ## Combinations and clashes in your chart (刑沖合害) [interactions]
 These show built-in harmony and friction between areas of life.
@@ -2787,11 +2791,11 @@ Plain: Money
 
 ## Love and marriage (연애 · 결혼 · 배우자궁) [love]
 The day branch 사(巳) is your 배우자궁 (配偶者宮, spouse palace). Its main stem is your 겁재(劫財), which suggests a lively, strong-willed partner; keep money matters clear between you.
-Your spouse star (배우자성) as a man is 재성, above all 정재 (正財). It appears in 년주 (year pillar) and 일주 (day pillar). Close to the day pillar, so partnership is central to your life.
+Your spouse star (배우자성) as a man is 재성, above all 정재 (正財). It appears in 년주 (year pillar) and 일주 (day pillar).
 Your spouse palace is touched by 형 (寅巳 punishment: 무은지형 (無恩之刑, ungrateful)) and 해 (寅巳 harm). Expect some friction or change at home; space, patience and clear roles help the bond last.
 Peach blossom stars (도화, 홍염) in the chart add charm and attention from others.
 Plain: Love and partnership
-  In love you tend to find a lively, strong-willed partner, so keep money matters clear between you. Partnership is a central theme in your life.
+  In love you tend to find a lively, strong-willed partner, so keep money matters clear between you.
   Home life can bring some friction or change. Give each other space and agree clear roles, and the bond lasts.
   You also have a natural charm that draws attention.
 
@@ -2827,8 +2831,9 @@ Plain: Your ten-year chapters
 Your 일간 is at the 건록(建祿) stage this year: independent and capable: standing on your own feet at full strength. By 12신살 the year is your 재살 (confinement or disputes (also called 수옥살, prison star); also strategy and quick wit).
 With your chart: 자형: 午–午 self-punishment with your 시주; 복음 (伏吟, same pillar): Same pillar as your hour pillar (丙午) with your 시주; 반합: 午寅 half Fire frame with your 월주.
 Its stem brings 화(火), your 구신 (it feeds the one that works against you); its branch brings 화(火), your 구신 (it feeds the one that works against you). Overall: 주의 (needs care).
+In the Korean count 2026 ends on 3 February 2027, so for new plans go by 2027.
 Plain: This year for you (2026)
-  2026 brings competition, bold moves and money that comes and goes, with independence and standing on your own feet underneath.
+  2026 brings competition, bold moves and money that comes and goes, with independence and standing on your own feet underneath. In the Korean count 2026 ends on 3 February 2027, so for new plans go by 2027.
   Overall it needs care, so keep plans simple, rest more and check details before you commit. The hard part is fire energy (warmth, passion and being seen), which works against you.
 
 ## Next year: 2027 (2027 세운 정미(丁未)) [nextyear, challenging]
@@ -2851,7 +2856,7 @@ Your next 삼재 years: 2034 들삼재, 2035 눌삼재 and 2036 날삼재.
 - 2031 신해(辛亥), 돼지 year (세는나이 32): 편재(偏財) over 정관(正官), so big money, business, trading and travel, and romance; and post, title, rules and reputation. 12운성 태(胎); 12신살 망신살 (by year branch). Overall 좋음 (good). 육합: 亥–寅 combine (Wood) with your 월주; 파: 亥–寅 destruction with your 월주; 충: 亥–巳 clash with your 일주; 천간합: 辛–丙 combine (Water) with your 시주; 원진: 亥–辰 resentment with your 년주.
 Plain: The years ahead
   Your brighter year ahead is 2031, so save big plans for then.
-  Take more care in 2026 and 2027: rest well and check the details before you commit.
+  Take more care in 2027: rest well and check the details before you commit.
   Korean folk belief also marks 2034, 2035 and 2036 as your three careful years. Treat them as a nudge to avoid big risks, not as a reason to worry.
 
 ## Practical advice (개운법 開運法) [advice]
@@ -2937,10 +2942,10 @@ Health and relationships: the mountain star of the period now running, 9, sits i
 Keep quiet: north and south-east hold the natal Five Yellow. Avoid noisy work there and keep it tidy and calm.
 Overall the strongest sectors are south, north-west and west; the weakest are north and south-east.
 Eight Mansions check: the house sits in south-west, so it is a West house (宅卦 2). You are East group, so it is not your group; it still works, but lean on your good directions inside it. Its back is your 六煞 Six Killings side and its front your 禍害 Mishaps side.
-Rooms that suit both your Gua and the stars: for sleep, south; for work, none fully, so pick the best facing star and face your 生氣.
+The stars and your Gua together: sleep in the north-east and point the bed head to your 天醫, as it is not one of your good directions. Work in the north-west and face your 生氣, as it is not one of your good directions.
 Plain: Family house: how to use the rooms
   For money and activity, keep the north-west busy: a door, a desk or people passing through all help.
-  For rest and relationships, the north-east is best for a bedroom, or for something solid and still like a tall bookcase. For you personally, the south is the best place to sleep.
+  For rest and relationships, the north-east is best for a bedroom, or for something solid and still like a tall bookcase.
   Keep the north and the south-east calm and quiet, with no noisy work there. This home is not a natural match for your personal directions, but it still works if you face your good directions inside it.
 
 ## Family house: this year (from 4 February 2026) (2026 流年) [home-h-year, mixed]
@@ -3041,21 +3046,25 @@ Plain: Who you get on with
 
 ## This year: 2026 to 2027 (2026年 · 一白水星年) [year, favourable]
 The Nine Star Ki year runs from 4 February 2026 to 3 February 2027, with 一白水星 (One White Water) in the centre. This year your star sits in the South-east (巽宮): growth, trust and connections. Deals, travel, partnership and marriage are favoured; your reputation spreads.
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 五黄土星 (Five Yellow Earth): ups and downs, so let the small things go.
 Best directions to move, travel or face: east; also good: north-east. Avoid moving or long trips towards north-west (本命的殺), south (五黄殺, 月命殺), north (暗剣殺, 歳破, 月命的殺) and south-east (本命殺). Some teachers also avoid west (定位対冲).
 Plain: This year for you
   From early February 2026 to early February 2027 is a time of growth and connection for you. Deals, travel and partnerships are favoured, and your good name spreads. Say yes to the right invitations.
+  From other people, expect ups and downs, so let the small things go.
   Good directions for trips or a move: east and north-east. Avoid moving house or long trips towards the north-west, south, north and south-east. Some teachers also avoid the west, so pick another direction if you can.
 
 ## Next year: 2027 to 2028 (2027年 · 九紫火星年) [nextyear, mixed]
 The Nine Star Ki year runs from 4 February 2027 to 3 February 2028, with 九紫火星 (Nine Purple Fire) in the centre. This year your star sits in the Centre (八方塞がり): a turning point. You are hemmed in on every side, so big moves are risky, but it is a good time to look inward and finish what has been building. Keep steady and avoid starting large ventures.
+What comes to you from others is read from the star visiting your own star’s home square (被同会). In this year it is 四緑木星 (Four Green Wood): introductions and people putting their trust in you.
 Best directions to move, travel or face: west and south-east. Avoid moving or long trips towards north-east (歳破), south (暗剣殺, 月命的殺) and north (五黄殺, 月命殺). Some teachers also avoid east (定位対冲).
 Plain: Next year for you
   From early February 2027 to early February 2028 is a turning point for you. Big new ventures are risky now, so finish what you have started and look inward.
+  From other people, expect introductions and people putting their trust in you.
   Good directions for trips or a move: west and south-east. Avoid moving house or long trips towards the north-east, south and north. Some teachers also avoid the east, so pick another direction if you can.
 
 ## The next twelve months (月運) [months]
 Each solar month starts on a fixed solar term (about the 4th to 8th of the Western month). The palace your star visits sets the mood of the month, and the best directions are where to go for trips, meetings or a move.
-- From 7 Dec 2026 (子 month, 七赤金星 centre): west palace, harvest and enjoyment. Best: north-west.
+- From 7 Dec 2026 (子 month, 七赤金星 centre): west palace, harvest and enjoyment. Best: north-west. Get promises in writing.
 - From 6 Jan 2027 (丑 month, 六白金星 centre): north-east palace, change. Best: west and north.
 - From 4 Feb 2027 (寅 month, 五黄土星 centre): south palace, fame and exposure. Best: north-east.
 - From 6 Mar 2027 (卯 month, 四緑木星 centre): north palace, rest and the lowest point of the cycle. Best: east.
@@ -3064,7 +3073,7 @@ Each solar month starts on a fixed solar term (about the 4th to 8th of the Weste
 - From 6 Jun 2027 (午 month, 一白水星 centre): south-east palace, growth, trust and connections. Best: east.
 - From 7 Jul 2027 (未 month, 九紫火星 centre): centre palace, a turning point. Best: west and south-east.
 - From 7 Aug 2027 (申 month, 八白土星 centre): north-west palace, a busy, productive time. Good: south and north.
-- From 8 Sep 2027 (酉 month, 七赤金星 centre): west palace, harvest and enjoyment. Best: north-west and south.
+- From 8 Sep 2027 (酉 month, 七赤金星 centre): west palace, harvest and enjoyment. Best: north-west and south. Get promises in writing.
 - From 8 Oct 2027 (戌 month, 六白金星 centre): north-east palace, change. Best: west and north.
 - From 7 Nov 2027 (亥 month, 五黄土星 centre): south palace, fame and exposure. Best: north-east and south-west.
 Plain: Month by month
@@ -3075,12 +3084,12 @@ Plain: Month by month
 ## Practical advice (開運) [advice]
 Your star colour is purple; wearing or placing it in your home palace, the south, is the traditional way to strengthen your luck.
 For a lucky trip this year (吉方位旅行), go east and stay at least one night; the further and longer, the stronger the effect, according to the tradition.
-Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months.
+Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months. For about a month from 6 January 2027, both are good towards the east.
 Nine Star Ki directions are measured from where you sleep: 30° each for north, south, east and west, and 60° each for the four corners.
 Plain: Everyday tips
   Your lucky colour is purple. Wearing it, or keeping it in the south side of your home, is the traditional way to strengthen your luck.
   For a lucky trip this year, head east and stay at least one night.
-  Before moving house, check the good and bad directions for both the year and the month, measured from where you sleep.
+  Before moving house, check the good and bad directions for both the year and the month, measured from where you sleep. For about a month from 6 January 2027, both are good towards the east.
 
 # thai
 Headline: Tuesday-born, now in the Saturn period

@@ -13,7 +13,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'western-new-year',
     names: { en: 'New Year’s Eve and Day', th: 'คืนส่งท้ายปีและวันขึ้นปีใหม่' },
-    culture: 'western',
+    origins: ['western'],
     when: b('31 December and 1 January.', '31 ธันวาคมและ 1 มกราคม'),
     whatFor: b('People see the old year out together and try to start the new one with luck on their side.', 'คนมาส่งท้ายปีเก่าด้วยกัน และหาทางเริ่มปีใหม่ให้โชคดี'),
     offerings: [b('Spain: 12 grapes, one for each strike of the clock at midnight and each month ahead.', 'สเปน องุ่น 12 ผล กินทีละผลตามเสียงระฆังเที่ยงคืน แทน 12 เดือนข้างหน้า'), b('Scotland: the first visitor of the year brings a coin, bread, salt, coal or whisky, never empty hands.', 'สกอตแลนด์ แขกคนแรกของปีต้องมีของติดมือ เช่น เหรียญ ขนมปัง เกลือ ถ่าน หรือวิสกี้'), b('Ancient Rome: dates, dried figs and honey as presents, so that the year would be as sweet as its first day.', 'โรมันโบราณ ให้อินทผลัม มะเดื่อแห้ง และน้ำผึ้งเป็นของขวัญ ขอให้หวานทั้งปีเหมือนวันแรก')],
@@ -24,7 +24,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'imbolc',
     names: { en: 'Imbolc, the start of spring', th: 'อิมบอล์ก วันเริ่มฤดูใบไม้ผลิของไอริช', local: [{ lang: b('Irish', 'ไอริช'), text: 'Imbolc' }] },
-    culture: 'western',
+    origins: ['western'],
     when: b('1 February.', '1 กุมภาพันธ์'),
     whatFor: b('The first day of spring in old Ireland, when the ewes had milk again after the winter. The old Irish stories give the day and the sheep, but not what people did.', 'วันแรกของฤดูใบไม้ผลิในไอร์แลนด์สมัยก่อน เป็นช่วงที่แม่แกะเริ่มมีน้ำนมหลังผ่านหน้าหนาว เรื่องเล่าเก่าของไอริชบอกไว้แค่วันและเรื่องแกะ ไม่ได้บอกว่าคนทำอะไรกันบ้าง'),
     offerings: [b('No set offering is known. Milk fits the day.', 'ไม่มีบันทึกว่าไหว้อะไร ใช้นมก็เข้ากับวันนี้')],
@@ -34,7 +34,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'parentalia',
     names: { en: 'Parentalia, Roman days for family who have died', th: 'พาเรนทาเลีย วันไหว้บรรพบุรุษของโรมัน', local: [{ lang: b('Latin', 'ละติน'), text: 'Parentalia' }] },
-    culture: 'western',
+    origins: ['western'],
     when: b('13 to 21 February. On the 22nd the living family ate together.', '13 ถึง 21 กุมภาพันธ์ แล้ววันที่ 22 คนในครอบครัวกินข้าวด้วยกัน'),
     whatFor: b('In ancient Rome, families visited their tombs over these nine days. It is close in spirit to Qingming and Sart Thai.', 'ชาวโรมันโบราณไปไหว้สุสานของครอบครัวในช่วง 9 วันนี้ คล้ายกับเช็งเม้งและสารทไทย'),
     offerings: [b('Garlands, a little grain and salt, bread soaked in wine, and loose violets. The poet Ovid wrote that the dead ask for little.', 'พวงดอกไม้ ข้าวกับเกลือนิดหน่อย ขนมปังชุบไวน์ และดอกไวโอเล็ต โอวิด กวีโรมัน เขียนไว้ว่าผู้ล่วงลับไม่ได้ขออะไรมาก')],
@@ -44,7 +44,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'spring-equinox',
     names: { en: 'Spring equinox', th: 'วันวสันตวิษุวัต (เริ่มฤดูใบไม้ผลิ)' },
-    culture: 'western',
+    origins: ['western'],
     when: b(`Day and night are about the same length, 20 March most years. ${CLOCK.en}`, `วันที่กลางวันกับกลางคืนยาวพอๆ กัน ส่วนใหญ่ตรงกับ 20 มีนาคม ${CLOCK.th}`),
     whatFor: b('The Sun crosses the equator and the days in the north grow longer than the nights. Astrologers start their year here, as the Sun enters Aries.', 'ดวงอาทิตย์ผ่านเส้นศูนย์สูตร ทางซีกโลกเหนือกลางวันเริ่มยาวกว่ากลางคืน โหราศาสตร์ตะวันตกนับวันนี้เป็นต้นปี เพราะดวงอาทิตย์เข้าราศีเมษ'),
     offerings: [b('No set offering. Seeds, fresh flowers or an open window will do.', 'ไม่มีของไหว้ตายตัว ใช้เมล็ดพันธุ์หรือดอกไม้สดก็ได้')],
@@ -54,7 +54,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'beltane',
     names: { en: 'Beltane, the start of summer', th: 'เบลเทน วันเริ่มหน้าร้อนของไอริชและสกอต', local: [{ lang: b('Irish', 'ไอริช'), text: 'Bealtaine' }] },
-    culture: 'western',
+    origins: ['western'],
     when: b('1 May.', '1 พฤษภาคม'),
     whatFor: b('The day the herds went up to their summer grass in old Ireland and Scotland, and people asked for them to be kept safe. Two old Irish texts tell of cattle driven between two fires.', 'วันที่คนไอริชและสกอตสมัยก่อนต้อนสัตว์ขึ้นไปกินหญ้าหน้าร้อน และขอให้สัตว์ปลอดภัย บันทึกเก่าของไอริชสองเล่มเล่าว่ามีการต้อนวัวเดินผ่านระหว่างกองไฟสองกอง'),
     offerings: [b('Yellow flowers, put on doors and windows.', 'ดอกไม้สีเหลือง วางหรือแขวนที่ประตูและหน้าต่าง')],
@@ -65,7 +65,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'summer-solstice',
     names: { en: 'Midsummer, the longest day', th: 'มิดซัมเมอร์ วันที่กลางวันยาวที่สุด (ครีษมายัน)' },
-    culture: 'western',
+    origins: ['western'],
     when: b(`20 or 21 June. Sweden keeps it on a Friday and Saturday between 19 and 26 June. ${CLOCK.en}`, `20 หรือ 21 มิถุนายน สวีเดนจัดวันศุกร์และเสาร์ระหว่าง 19 ถึง 26 มิถุนายน ${CLOCK.th}`),
     whatFor: b('The Sun reaches its highest point in the north, and the nights are at their shortest. Stonehenge in England was built about 4,500 years ago in line with the Sun on this day and on the shortest day, and crowds still go to watch it rise.', 'ดวงอาทิตย์ขึ้นสูงที่สุดทางซีกโลกเหนือ และกลางคืนสั้นที่สุดของปี สโตนเฮนจ์ในอังกฤษสร้างเมื่อราว 4,500 ปีก่อน วางหินตรงแนวดวงอาทิตย์ของวันนี้และของวันที่กลางวันสั้นที่สุด ทุกวันนี้คนจำนวนมากยังไปรอดูพระอาทิตย์ขึ้นที่นั่น'),
     offerings: [b('Wild flowers and green leaves, worn or hung on the door.', 'ดอกไม้ป่าและใบไม้เขียว เอามาใส่หรือแขวนหน้าประตู')],
@@ -76,7 +76,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'autumn-equinox',
     names: { en: 'Autumn equinox', th: 'วันศารทวิษุวัต (เริ่มฤดูใบไม้ร่วง)' },
-    culture: 'western',
+    origins: ['western'],
     when: b(`22 or 23 September, when day and night are about equal again. ${CLOCK.en}`, `22 หรือ 23 กันยายน กลางวันกับกลางคืนกลับมายาวพอๆ กัน ${CLOCK.th}`),
     whatFor: b('The Sun crosses the equator again, and in the north the nights grow longer than the days. It falls at harvest time.', 'ดวงอาทิตย์ผ่านเส้นศูนย์สูตรอีกครั้ง ทางซีกโลกเหนือกลางคืนเริ่มยาวกว่ากลางวัน เป็นช่วงเก็บเกี่ยวพอดี'),
     offerings: [b('No set offering. Fruit, vegetables or bread of the season will do.', 'ไม่มีของไหว้ตายตัว ใช้ผลไม้ ผัก หรือขนมปังตามฤดูก็ได้')],
@@ -86,7 +86,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'samhain',
     names: { en: 'Samhain, the start of winter', th: 'ซาวิน วันเข้าหน้าหนาวของไอริช', local: [{ lang: b('Irish', 'ไอริช'), text: 'Samhain' }] },
-    culture: 'western',
+    origins: ['western'],
     when: b('From sunset on 31 October to 1 November.', 'ตั้งแต่พระอาทิตย์ตกวันที่ 31 ตุลาคม ถึงวันที่ 1 พฤศจิกายน'),
     whatFor: b('Said “sow-in”. The older feast behind Halloween: in old Ireland summer was over, the herds were home, and people met to eat together before the dark months.', 'เทศกาลที่เก่ากว่าฮาโลวีนและอยู่ในคืนเดียวกัน ในไอร์แลนด์สมัยก่อน พอหมดหน้าร้อนและต้อนสัตว์กลับบ้านแล้ว คนจะมากินเลี้ยงด้วยกันก่อนเข้าช่วงที่มืดและหนาว'),
     offerings: [b('Apples and nuts, from later folk custom. What was offered in the oldest days is not known.', 'แอปเปิลและถั่ว เป็นธรรมเนียมที่มาทีหลัง ส่วนสมัยแรกๆ ใช้อะไรไม่มีใครรู้')],
@@ -97,7 +97,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'saturnalia',
     names: { en: 'Saturnalia, Rome’s midwinter holiday', th: 'แซตเทอร์นาเลีย วันหยุดกลางหน้าหนาวของโรมัน', local: [{ lang: b('Latin', 'ละติน'), text: 'Saturnalia' }] },
-    culture: 'western',
+    origins: ['western'],
     when: b('17 to 23 December. The 17th is the feast itself.', '17 ถึง 23 ธันวาคม งานใหญ่คือวันที่ 17'),
     whatFor: b('A week of rest in ancient Rome for the god Saturn. People gave each other candles and small clay figures, and masters served their slaves at table.', 'ช่วงพักผ่อนของชาวโรมันโบราณเพื่อเทพแซตเทิร์น คนให้เทียนและตุ๊กตาดินเผาตัวเล็กเป็นของขวัญ และเจ้านายเป็นฝ่ายเสิร์ฟอาหารให้ทาส'),
     offerings: [b('Candles, small figures and nuts.', 'เทียน ตุ๊กตาตัวเล็ก และถั่ว')],
@@ -108,7 +108,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
   {
     id: 'winter-solstice',
     names: { en: 'Yule, the longest night', th: 'ยูล คืนที่ยาวที่สุดของปี (เหมายัน)', local: [{ lang: b('Old Norse', 'นอร์สโบราณ'), text: 'Jól' }] },
-    culture: 'western',
+    origins: ['western'],
     when: b(`21 or 22 December, the winter solstice. The old northern feast had no fixed day that we know of, so the app uses this one. ${CLOCK.en}`, `21 หรือ 22 ธันวาคม ซึ่งเป็นวันเหมายัน งานยูลสมัยก่อนตรงกับวันไหนแน่ไม่มีใครรู้ แอปจึงใช้วันนี้ ${CLOCK.th}`),
     whatFor: b('The midwinter feast of northern Europe: an old Norse saga tells of three nights of ale, food and toasts. After this night the days grow longer again. At Newgrange, a very old stone tomb in Ireland, the rising Sun reaches the inner room only at this time of year.', 'งานฉลองกลางหน้าหนาวของยุโรปเหนือ เรื่องเล่าเก่าของชาวนอร์สบอกว่าเลี้ยงฉลองกันสามคืน มีเบียร์ อาหาร และการดื่มอวยพร หลังคืนนี้กลางวันจะเริ่มยาวขึ้นอีกครั้ง ที่นิวเกรนจ์ สุสานหินเก่าแก่ในไอร์แลนด์ แสงอาทิตย์ยามเช้าส่องถึงห้องด้านในเฉพาะช่วงนี้ของปี'),
     offerings: [b('Ale, bread, evergreen branches and a shared meal.', 'เบียร์ ขนมปัง กิ่งไม้ที่เขียวตลอดปี และอาหารที่กินด้วยกัน')],

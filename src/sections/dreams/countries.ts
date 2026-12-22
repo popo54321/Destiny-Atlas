@@ -2,7 +2,8 @@
 // Japan and India. Only what the page named beside it says, retold in plain words. The
 // Agni Purana's uneasy dreams come with its own advice, so that nobody is left with a bad sign.
 import type { Both, Source } from '../content.types.ts'
-import type { CountryReading, OtherTradition } from './types.ts'
+import type { CountryReading } from './types.ts'
+import type { OriginId } from '../../systems/regions.ts'
 
 export const AGNI: Source = { title: 'Agni Purana, chapter 229: Good and bad dreams', by: 'N. Gangadharan (translator), Wisdom Library', year: 1954, url: 'https://www.wisdomlib.org/hinduism/book/the-agni-purana/d/doc1083458.html' }
 export const TAEMONG: Source = { title: '태몽 (胎夢), dreams about a baby on the way', by: 'Encyclopedia of Korean Culture, Academy of Korean Studies', url: 'https://encykorea.aks.ac.kr/Article/E0058917' }
@@ -12,7 +13,7 @@ export const KHAN_PIG: Source = { title: '돼지꿈은 길몽? 맹신은 금물!
 export const KHAN_FIRE: Source = { title: '불+분뇨+은어 연속 꿈꾼 뒤 “심봤다”', by: '스포츠경향 (Sports Kyunghyang)', year: 2009, url: 'https://sports.khan.co.kr/article/200902172124566' }
 export const HATSUYUME: Source = { title: '初夢 (Hatsuyume, the first dream of the year)', by: 'Wikipedia (Japanese)', url: 'https://ja.wikipedia.org/wiki/%E5%88%9D%E5%A4%A2' }
 
-const say = (tradition: OtherTradition, from: Source | Source[], en: string, th: string): CountryReading => ({ tradition, says: { en, th }, sources: Array.isArray(from) ? from : [from] })
+const say = (tradition: OriginId, from: Source | Source[], en: string, th: string): CountryReading => ({ tradition, says: { en, th }, sources: Array.isArray(from) ? from : [from] })
 const korea = (source: Source | Source[], en: string, th: string) => say('korean', source, en, th)
 const japan = (en: string, th: string) => say('japanese', HATSUYUME, en, th)
 const india = (en: string, th: string) => say('indian', AGNI, en, th)

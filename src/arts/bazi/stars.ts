@@ -12,8 +12,8 @@ export interface StarHit {
   /** Pillar the star falls in. */
   pillar: PillarKey
   branch: Branch
-  /** Pillar it was looked up from. */
-  from: PillarKey
+  /** The pillars it was looked up from: two when the day and the year both lead to it. */
+  from: PillarKey[]
   meaning: string
 }
 
@@ -77,7 +77,6 @@ export const STAR_INFO: Record<string, { en: string; meaning: string }> = {
   國印貴人: { en: 'National Seal', meaning: 'Authority, trust and official roles.' },
   福星貴人: { en: 'Fortune Star', meaning: 'Comfort and blessings in daily life.' },
   災煞: { en: 'Disaster', meaning: 'Accidents or sudden trouble; take care.' },
-  天羅地網: { en: 'Heaven and Earth Net', meaning: 'Feeling caught or delayed; patience pays.' },
   魁罡: { en: 'Kui Gang', meaning: 'Strong-willed, decisive, a natural leader.' },
   陰差陽錯: { en: 'Yin Yang Mismatch', meaning: 'Relationships or family ties need extra care.' },
   十惡大敗: { en: 'Ten Evils Big Defeat', meaning: 'Money from family may slip away; build your own.' },
@@ -88,9 +87,15 @@ export const STAR_INFO: Record<string, { en: string; meaning: string }> = {
 
 export function symbolicStars(pillars: SimplePillar[]): StarHit[] {
   const hits: StarHit[] = []
+  // A star counts once in a pillar, however many pillars it was looked up from.
+  const hit = (zh: string, p: SimplePillar, from: PillarKey) => {
+    const had = hits.find((h) => h.zh === zh && h.pillar === p.key)
+    if (!had) hits.push({ zh, en: STAR_INFO[zh].en, pillar: p.key, branch: p.branch, from: [from], meaning: STAR_INFO[zh].meaning })
+    else if (!had.from.includes(from)) had.from.push(from)
+  }
   const byKey = Object.fromEntries(pillars.map((p) => [p.key, p])) as Partial<Record<PillarKey, SimplePillar>>
   const push = (zh: string, targets: string, from: PillarKey) => {
-    for (const p of pillars) if (targets.includes(p.branch)) hits.push({ zh, en: STAR_INFO[zh].en, pillar: p.key, branch: p.branch, from, meaning: STAR_INFO[zh].meaning })
+    for (const p of pillars) if (targets.includes(p.branch)) hit(zh, p, from)
   }
   for (const from of ['day', 'year'] as const) {
     const st = byKey[from]!.stem
@@ -107,11 +112,11 @@ export function symbolicStars(pillars: SimplePillar[]): StarHit[] {
     const ref = byKey[from]!.branch
     for (const [zh, table] of Object.entries(BY_TRINE)) {
       const target = table[TRINE[ref]]
-      for (const p of pillars) if (p.key !== from && p.branch === target) hits.push({ zh, en: STAR_INFO[zh].en, pillar: p.key, branch: p.branch, from, meaning: STAR_INFO[zh].meaning })
+      for (const p of pillars) if (p.key !== from && p.branch === target) hit(zh, p, from)
     }
   }
   const any = (zh: string, from: PillarKey, test: (p: SimplePillar) => boolean) => {
-    for (const p of pillars) if (test(p)) hits.push({ zh, en: STAR_INFO[zh].en, pillar: p.key, branch: p.branch, from, meaning: STAR_INFO[zh].meaning })
+    for (const p of pillars) if (test(p)) hit(zh, p, from)
   }
   push('學堂', XUETANG[dm], 'day')
   for (const from of ['day', 'year'] as const) {
@@ -136,13 +141,11 @@ export function symbolicStars(pillars: SimplePillar[]): StarHit[] {
     const target = ZAISHA[TRINE[byKey[from]!.branch]]
     any('災煞', from, (p) => p.key !== from && p.branch === target)
   }
-  const branchesIn = new Set(pillars.map((p) => p.branch))
-  if (branchesIn.has('戌') && branchesIn.has('亥')) any('天羅地網', 'day', (p) => p.branch === '戌' || p.branch === '亥')
-  if (branchesIn.has('辰') && branchesIn.has('巳')) any('天羅地網', 'day', (p) => p.branch === '辰' || p.branch === '巳')
+  // 天羅地網 is left out (J70): 三命通會 keeps it for Fire, Water and Earth year-sounds ("金木二命無之"), and all it says is misfortune.
   // Day-pillar stars
   const dp = byKey.day!.stem + byKey.day!.branch
   const dayStar = (zh: string, list: string[]) => {
-    if (list.includes(dp)) hits.push({ zh, en: STAR_INFO[zh].en, pillar: 'day', branch: byKey.day!.branch, from: 'day', meaning: STAR_INFO[zh].meaning })
+    if (list.includes(dp)) hit(zh, byKey.day!, 'day')
   }
   // Four days only: 三命通會 on the six 壬 days, "六壬日除壬辰為魁罡", so 壬戌 is an ordinary day.
   dayStar('魁罡', ['庚辰', '庚戌', '壬辰', '戊戌'])
@@ -153,14 +156,14 @@ export function symbolicStars(pillars: SimplePillar[]): StarHit[] {
   // Three hours, for a 甲 day: 三命通會, "止有三時乃癸酉己巳乙丑，此格六甲日為主". (Some books add 己 days.)
   for (const p of pillars)
     if (p.key === 'hour' && dm === '甲' && ['乙丑', '己巳', '癸酉'].includes(p.stem + p.branch))
-      hits.push({ zh: '金神', en: STAR_INFO['金神'].en, pillar: p.key, branch: p.branch, from: p.key, meaning: STAR_INFO['金神'].meaning })
+      hit('金神', p, p.key)
 
   const yb = byKey.year!.branch
   const g = SEASON_GROUP(yb)
   for (const p of pillars) {
     if (p.key === 'year') continue
-    if (p.branch === GUCHEN[g]) hits.push({ zh: '孤辰', en: STAR_INFO['孤辰'].en, pillar: p.key, branch: p.branch, from: 'year', meaning: STAR_INFO['孤辰'].meaning })
-    if (p.branch === GUASU[g]) hits.push({ zh: '寡宿', en: STAR_INFO['寡宿'].en, pillar: p.key, branch: p.branch, from: 'year', meaning: STAR_INFO['寡宿'].meaning })
+    if (p.branch === GUCHEN[g]) hit('孤辰', p, 'year')
+    if (p.branch === GUASU[g]) hit('寡宿', p, 'year')
   }
   return hits
 }

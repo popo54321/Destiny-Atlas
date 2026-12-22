@@ -66,6 +66,8 @@ export const CSRC = {
   horseshoe: wiki('Horseshoe', 'Horseshoe'),
   clover: wiki('Four-leaf clover', 'Four-leaf_clover'),
   nazar: wiki('Nazar (amulet)', 'Nazar_(amulet)'),
+  kansasNazar: { title: 'Nazar', by: 'Center for Russian, East European and Eurasian Studies, University of Kansas', url: 'https://crees.ku.edu/nazar' },
+  iranicaEye: { title: 'Čašm-zaḵm (the evil eye)', by: 'Encyclopaedia Iranica', url: 'https://www.iranicaonline.org/articles/casm-zakm' },
   symbolNazar: { title: 'What Is the Nazar Boncugu?', by: 'Symbol Sage', url: 'https://symbolsage.com/?p=1169' },
   cornicello: wiki('Cornicello', 'Cornicello'),
   // Buying safely.
@@ -93,4 +95,6 @@ export const L = {
   ko: local(b('Korean', 'เกาหลี')),
   hi: local(b('Hindi', 'ฮินดี')),
   tr: local(b('Turkish', 'ตุรกี')),
+  el: local(b('Greek', 'กรีก')),
+  fa: local(b('Persian', 'เปอร์เซีย')),
 } as const

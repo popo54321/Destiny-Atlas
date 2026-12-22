@@ -1,6 +1,6 @@
 // The birth-year chedi (พระธาตุประจำปีเกิด) of each animal, by its id in Places to pray, with a
-// place in Thailand for the two that are abroad. The animal here is the Thai one, which changes
-// at Songkran (thaiYearOf in chong.ts).
+// place in Thailand for the two that are abroad. The animal here is the Thai chart's
+// (thaiYearOf in chong.ts); the page names the other chedi when another way of counting gives one.
 import type { Branch } from '../../core/ganzhi/index.ts'
 import type { Both } from '../content.types.ts'
 

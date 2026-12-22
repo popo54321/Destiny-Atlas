@@ -1,5 +1,6 @@
 // The Thai words of the Signs and everyday beliefs page. The English is in words.ts.
 import type { SignsWords } from './words.types.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 export const TH: SignsWords = {
   title: 'ลางบอกเหตุ',
@@ -21,7 +22,7 @@ export const TH: SignsWords = {
   },
   count: (n) => `${n} ลาง`,
   tradition: 'ความเชื่อของ',
-  traditions: { thai: 'ไทย', chinese: 'จีน', japanese: 'ญี่ปุ่น', korean: 'เกาหลี', indian: 'อินเดีย', western: 'ตะวันตก' },
+  traditions: ORIGIN_NAMES.th,
   tone: { good: 'ลางดี', bad: 'ลางร้าย', mixed: 'มีทั้งดีและร้าย', neutral: 'ไม่ดีไม่ร้าย' },
   taboo: 'ทำแล้วไม่ดี',
   whatTheySay: 'แต่ละความเชื่อว่าอย่างไร',

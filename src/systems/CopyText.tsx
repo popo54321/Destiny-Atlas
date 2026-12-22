@@ -23,7 +23,7 @@ export default function CopyText({ text, label }: { text: string; label?: string
       >
         {status === 'copied' ? pick(W).copied : status === 'error' ? pick(W).copyFailed : (label ?? pick(W).copyChartData)}
       </button>
-      <span className="small muted"> {pick(W).pasteHint}</span>
+      <div className="small muted copy-hint">{pick(W).pasteHint}</div>
     </div>
   )
 }

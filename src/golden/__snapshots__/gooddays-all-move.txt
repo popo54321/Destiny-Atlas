@@ -1,8 +1,8 @@
 
 ==================== en, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 3)
-  together: avoid -0.5, 2/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian -0.5×2, western 0]
+2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
+  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
   [bazi] Avoid -4 best 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
     + Day pillar 庚辰.
     + Almanac says suitable for Moving into a new home, Moving house.
@@ -47,17 +47,16 @@
     + The day falls in your 疾厄 Health palace, which faces or supports the 田宅 Property palace.
     + the day stem 庚 turns 太陽 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 庚 turns 天同 化忌 (obstacle) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -3
+  [vedic] Fair 0
     + Panchang at sunrise (06:41): Krishna Navami, Chitra, Atiganda yoga, Garaja karana.
     + The Moon is in Chitra, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Swati at 19:00.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
-    ! Krishna Navami is a Rikta (empty) tithi: avoided for auspicious starts.
-    ! Krishna Navami: late in the waning fortnight, weaker for weddings and house-warming.
-    ! Atiganda yoga at sunrise: counted inauspicious.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! The day has the right nakshatra and tithi, but none of its usable hours holds a good muhurta.
+    ! Krishna Dashami: late in the waning fortnight, weaker for weddings and house-warming.
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
   [bazi] Fair 1.5 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Moving house); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
@@ -98,18 +97,19 @@
   [ziwei] Fair -1 best 19:00–21:00 (戊戌 hour: 貪狼 化祿, hour palace 遷移)
     + the day stem 辛 turns 巨門 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 辛 turns 文昌 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -10 best 18:01–19:36, clear of Rahu Kalam 09:31–10:56 and Bhadra
+  [vedic] Avoid -8
     + Panchang at sunrise (06:41): Krishna Dashami, Swati, Sukarma yoga, Vishti karana.
     + The Moon is in Swati, a movable (Chara) nakshatra.
     + It moves into Vishakha at 20:50.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Krishna Dashami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Vishti (Bhadra) karana 00:00–15:54: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-03 wd0: Avoid score -1.4 (agree 1, against 6)
-  together: avoid -1.43, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
+2027-01-03 wd0: Avoid score -1.3 (agree 1, against 5)
+  together: avoid -1.29, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
   [bazi] Avoid -99 best 15:00–17:00 (戊申 hour: Yellow Path hour (青龙), suits Moving into a new home); 17:00–19:00 (己酉 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house)
     + Day pillar 壬午.
     + Yellow Path day (司命).
@@ -149,16 +149,18 @@
     + The day falls in your 子女 Children palace, which faces or supports the 田宅 Property palace.
     + the day stem 壬 turns 天梁 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: the day's 化祿 (gain) lands on 天梁 in the day's own palace; helpful stars (右弼) sit in the day's palace.
-  [vedic] Avoid -2.5 best 18:02–21:00, clear of Rahu Kalam 16:37–18:02
+  [vedic] Fair -0.5
     + Panchang at sunrise (06:42): Krishna Ekadashi, Vishakha, Dhriti yoga, Balava karana.
-    + The Moon is in Vishakha, a mixed (Mishra) nakshatra.
-    + It moves into Anuradha at 23:07.
-    + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
-    + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
-    ! Krishna Ekadashi: late in the waning fortnight, weaker for weddings and house-warming.
+    + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
+    + It is there from 23:07.
+    + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-04 wd1: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! The day has the right nakshatra and tithi, but none of its usable hours holds a good muhurta.
+    ! Krishna Dwadashi: late in the waning fortnight, weaker for weddings and house-warming.
+    ! Shula yoga at that time: counted inauspicious.
+    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
+2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Fair -1.2 best 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Moving into a new home); 19:00–21:00 (壬戌 hour: Yellow Path hour (青龙))
     + Day pillar 癸未.
     + Officer 危 Danger is a good officer.
@@ -193,16 +195,16 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲, month 二黑, 月破); north-west (year 二黑); north (year 三煞, 歲破); east (month 五黃).
   [ziwei] Avoid -2 best 11:00–13:00 (戊午 hour: 貪狼 化祿)
     ! the day stem 癸 turns 貪狼 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -3.5 best 15:12–18:03, clear of Rahu Kalam 08:07–09:32
+  [vedic] Fair 0 best 15:46–18:03, clear of Rahu Kalam 08:07–09:32
     + Panchang at sunrise (06:42): Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana.
     + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Jyeshtha at 01:45.
     + Monday (Moon): a benefic weekday.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
-    ! Krishna Dwadashi: late in the waning fortnight, weaker for weddings and house-warming.
-    ! Shula yoga at sunrise: counted inauspicious.
-    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! Krishna Dwadashi: late in the waning fortnight, weaker for weddings and house-warming.
+    ! Ganda yoga at that time: counted inauspicious.
+    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 5.5 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
@@ -239,16 +241,17 @@
     + the day stem 甲 turns 廉貞 化祿 (gain) in your 遷移 Travel palace.
     ! the day stem 甲 turns 太陽 化忌 (obstacle), pressing on the 田宅 Property palace from 兄弟 Siblings.
     ! A day to take care in general: the day's 化忌 (obstacle) lands on 太陽 in the day's own palace.
-  [vedic] Avoid -7
+  [vedic] Avoid -5
     + Panchang at sunrise (06:42): Krishna Trayodashi, Jyeshtha, Ganda yoga, Garaja karana.
     + It moves into Mula at 04:37.
     + Tara Bala: Sadhana (achievement) from your birth star Rohini, efforts succeed.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Krishna Trayodashi: late in the waning fortnight, weaker for weddings and house-warming.
     ! The Moon is in Jyeshtha, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
-    ! Ganda yoga at sunrise: counted inauspicious.
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! Ganda yoga at that time: counted inauspicious.
 2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
   together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
   [bazi] Avoid -2.2 best 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Moving house); 11:00–13:00 (壬午 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
@@ -290,13 +293,13 @@
   [vedic] Avoid -99
     + Panchang at sunrise (06:43): Krishna Chaturdashi, Mula, Vriddhi yoga, Vishti karana.
     + Wednesday (Mercury): a benefic weekday.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! Krishna Chaturdashi is a Rikta (empty) tithi: avoided for auspicious starts.
     ! Krishna Chaturdashi: late in the waning fortnight, weaker for weddings and house-warming.
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–11:26: no auspicious work in that time.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-07 wd4: Avoid score -0.8 (agree 1, against 5)
   together: avoid -0.81, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -2×2, western 0] firm: bazi, thai, flyingstars, flyingstars, flyingstars, vedic, vedic
   [bazi] Avoid -99 best 09:00–11:00 (癸巳 hour: Yellow Path hour (明堂))
@@ -341,20 +344,20 @@
     + Panchang at sunrise (06:43): Krishna Amavasya, Mula, Dhruva yoga, Chatushpada karana.
     + It moves into Purva Ashadha at 07:38.
     + Thursday (Jupiter): a benefic weekday.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! Amavasya (new moon): no new starts.
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-08 wd5: Fair score 19.9 (agree 3, against 3)
-  together: split -0.11, 3/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.67] firm: vedic
+2027-01-08 wd5: Good score 30.4 (agree 3, against 2)
+  together: good 0.39, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
   [bazi] Good 5 best 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
     + Day pillar 丁亥.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
     ! Weak for your chart: Stem Fire is unfavourable, Branch Water is favourable, clashes your hour branch (亥–巳 clash).
-  [thai] Good 4
+  [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
@@ -384,15 +387,15 @@
     + the day stem 丁 turns 天同 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: the day's 化祿 (gain) on 太陰 supports the day's palace; 化權 (authority) on 天同 sits in the day's palace; helpful stars (右弼) sit in the day's palace.
     ! the day stem 丁 turns 巨門 化忌 (obstacle), pressing on the 田宅 Property palace from 疾厄 Health.
-  [vedic] Avoid -99
+  [vedic] Fair 0
     + Panchang at sunrise (06:43): Shukla Pratipada, Purva Ashadha, Vyaghata yoga, Kimstughna karana.
-    + It moves into Uttara Ashadha at 10:43.
+    + The Moon is in Uttara Ashadha, a fixed (Dhruva) nakshatra, classically suited to this.
+    + It is there from 10:43.
     + Friday (Venus): a benefic weekday.
-    + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
-    ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
-    ! Vyaghata yoga at sunrise: counted inauspicious.
-    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
+    + Tara Bala: Parama Mitra (best friend) from your birth star Rohini, very favourable.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! The only good muhurta starts at 21:14, so most people would pick another day.
+    ! Chandrashtama until 17:29: the Moon is in the 8th sign from your Moon, so start after then.
 2027-01-09 wd6: Avoid score -0.8 (agree 2, against 4)
   together: avoid -0.76, 3/5 agree [chinese -1×2, japanese 0, korean -1×2, thaiIndian -1×2, western 0.67] firm: bazi, thai, flyingstars, flyingstars
   [bazi] Avoid -99 best 17:00–19:00 (辛酉 hour: Yellow Path hour (明堂), suits Moving into a new home)
@@ -432,14 +435,14 @@
   [ziwei] Good 4 best 11:00–13:00 (戊午 hour: 貪狼 化祿)
     + the day stem 戊 turns 貪狼 化祿 (gain) in your 遷移 Travel palace.
     + A good day in general: the day's 化祿 (gain) on 貪狼 supports the day's palace; helpful stars (文曲) sit in the day's palace.
-  [vedic] Fair 1.5 best 12:02–12:47, taking in Abhijit muhurta, clear of Rahu Kalam 09:34–10:59
+  [vedic] Fair 0 best 12:02–12:47, taking in Abhijit muhurta, clear of Rahu Kalam 09:34–10:59
     + Panchang at sunrise (06:43): Shukla Dwitiya, Uttara Ashadha, Harshana yoga, Balava karana.
     + Shukla Dwitiya: a favourable tithi.
     + The Moon is in Uttara Ashadha, a fixed (Dhruva) nakshatra, classically suited to this.
     + It moves into Shravana at 13:46.
     + Tara Bala: Parama Mitra (best friend) from your birth star Rohini, very favourable.
-    ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! Saturday (Saturn): a harsh weekday for auspicious starts.
 2027-01-10 wd0: Avoid score -0.9 (agree 3, against 4)
   together: avoid -0.9, 2/5 agree [chinese 0×2, japanese 0, korean -2×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, saju
   [bazi] Avoid -99 best 15:00–17:00 (壬申 hour: Yellow Path hour (司命), suits Moving into a new home); 19:00–21:00 (甲戌 hour: Yellow Path hour (青龙))
@@ -478,16 +481,17 @@
     + The day falls in your 兄弟 Siblings palace, which faces or supports the 田宅 Property palace.
     + the day stem 己 turns 貪狼 化權 (authority) in your 遷移 Travel palace.
     + the day stem 己 turns 天梁 化科 (recognition) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -3.5 best 18:06–21:00, clear of Rahu Kalam 16:41–18:06
+  [vedic] Avoid -2
     + Panchang at sunrise (06:44): Shukla Dwitiya, Shravana, Vajra yoga, Kaulava karana.
     + Shukla Dwitiya: a favourable tithi.
     + The Moon is in Shravana, a movable (Chara) nakshatra.
     + It moves into Dhanishtha at 16:42.
-    ! Vajra yoga at sunrise: counted inauspicious.
-    ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-11 wd1: Avoid score -0.7 (agree 2, against 4)
-  together: avoid -0.72, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1×2, western 1.33] firm: bazi, thai, thai, flyingstars
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
+    ! Vajra yoga at that time: counted inauspicious.
+    ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
+2027-01-11 wd1: Avoid score -0.9 (agree 2, against 5)
+  together: avoid -0.89, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 1.33] firm: bazi, thai, thai, flyingstars
   [bazi] Avoid -99 best 09:00–11:00 (辛巳 hour: Yellow Path hour (天德), suits Moving into a new home); 19:00–21:00 (丙戌 hour: Yellow Path hour (司命), suits Moving house); 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂))
     + Day pillar 庚寅.
     + Yellow Path day (金匮).
@@ -526,7 +530,7 @@
   [ziwei] Fair -1 best 11:00–13:00 (壬午 hour: 天梁 化祿, hour palace 遷移)
     + the day stem 庚 turns 太陽 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 庚 turns 天同 化忌 (obstacle) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Fair 2.5 best 09:35–10:58, clear of Rahu Kalam 08:09–09:35
+  [vedic] Avoid -2
     + Panchang at sunrise (06:44): Shukla Tritiya, Dhanishtha, Siddhi yoga, Garaja karana.
     + Shukla Tritiya: a favourable tithi.
     + The Moon is in Dhanishtha, a movable (Chara) nakshatra.
@@ -536,6 +540,7 @@
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
     + Chandra Bala: the Moon is 10th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
 2027-01-12 wd2: Avoid score -1.1 (agree 0, against 4)
   together: avoid -1.13, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars, vedic
   [bazi] Avoid -99 best 11:00–13:00 (甲午 hour: Yellow Path hour (金匮))
@@ -572,17 +577,17 @@
   [ziwei] Fair -1 best 07:00–09:00 (壬辰 hour: 天梁 化祿)
     + the day stem 辛 turns 巨門 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 辛 turns 文昌 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -99 best 19:42–21:00, clear of Rahu Kalam 15:16–16:42 and Bhadra
+  [vedic] Avoid -99
     + Panchang at sunrise (06:44): Shukla Chaturthi, Shatabhisha, Vyatipata yoga, Vishti karana.
     + The Moon is in Shatabhisha, a movable (Chara) nakshatra.
     + It moves into Purva Bhadrapada at 21:44.
     + Chandra Bala: the Moon is 10th from your Moon, a strong Moon for you.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! Shukla Chaturthi is a Rikta (empty) tithi: avoided for auspicious starts.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Vyatipata yoga: one of the two great evil yogas (Mahapata), never used for muhurta.
     ! Vishti (Bhadra) karana 00:00–12:59: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-13 wd3: Avoid score -1.3 (agree 0, against 4)
   together: avoid -1.33, 3/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -99 best 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙), suits Moving house); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house); 17:00–19:00 (己酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
@@ -627,17 +632,18 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲); north-west (year 二黑); north (year 三煞, 歲破, month 二黑); south-east (month 五黃); south-west (月破).
   [ziwei] Fair 2 best 07:00–09:00 (甲辰 hour: 廉貞 化祿, hour palace 遷移)
     + the day stem 壬 turns 天梁 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Fair -0.5
+  [vedic] Fair 0
     + Panchang at sunrise (06:44): Shukla Panchami, Purva Bhadrapada, Variyana yoga, Balava karana.
-    + Shukla Panchami: a favourable tithi.
-    + It moves into Uttara Bhadrapada at 23:35.
+    + The Moon is in Uttara Bhadrapada, a fixed (Dhruva) nakshatra, classically suited to this.
+    + It is there from 23:35.
     + Wednesday (Mercury): a benefic weekday.
-    + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
-    + Chandra Bala: the Moon is 10th from your Moon, a strong Moon for you.
-    ! The Moon is in Purva Bhadrapada, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
+    + Chandra Bala: the Moon is 11th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-14 wd4: Fair score 20.1 (agree 3, against 3)
-  together: split 0.06, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western 0.33]
+    ! The day has the right nakshatra and tithi, but none of its usable hours holds a good muhurta.
+    ! Parigha yoga at that time: counted inauspicious.
+    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
+2027-01-14 wd4: Good score 30.3 (agree 3, against 2)
+  together: good 0.33, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.33]
   [bazi] Excellent 7.3 best 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Moving into a new home)
     + Day pillar 癸巳.
     + Almanac says suitable for Moving into a new home, Moving house.
@@ -671,16 +677,16 @@
   [ziwei] Fair 1 best 11:00–13:00 (戊午 hour: 貪狼 化祿)
     + The day falls in your 田宅 Property palace (流日), the palace of this matter.
     ! the day stem 癸 turns 貪狼 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -4.5 best 12:04–13:52, taking in Abhijit muhurta, clear of Rahu Kalam 13:52–15:17
+  [vedic] Fair -0.5 best 12:04–13:52, taking in Abhijit muhurta, clear of Rahu Kalam 13:52–15:17
     + Panchang at sunrise (06:45): Shukla Shashthi, Uttara Bhadrapada, Parigha yoga, Taitila karana.
     + The Moon is in Uttara Bhadrapada, a fixed (Dhruva) nakshatra, classically suited to this.
     + It moves into Revati at 00:49.
     + Thursday (Jupiter): a benefic weekday.
     + Chandra Bala: the Moon is 11th from your Moon, a strong Moon for you.
-    ! Sankranti (the Sun changes sign today): avoided for muhurta.
-    ! Parigha yoga at sunrise: counted inauspicious.
-    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! Sankranti (the Sun changes sign today): avoided for muhurta.
+    ! Parigha yoga at that time: counted inauspicious.
+    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-15 wd5: Fair score 9.8 (agree 3, against 4)
   together: mixed -0.25, 1/5 agree [chinese 0.33×2, japanese -1, korean -1×2, thaiIndian 0×2, western 0.33] firm: thai
   [bazi] Fair 2.8 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
@@ -721,7 +727,7 @@
   [ziwei] Fair 2 best 07:00–09:00 (戊辰 hour: 貪狼 化祿)
     + the day stem 甲 turns 廉貞 化祿 (gain) in your 遷移 Travel palace.
     ! the day stem 甲 turns 太陽 化忌 (obstacle), pressing on the 田宅 Property palace from 兄弟 Siblings.
-  [vedic] Excellent 7.5 best 09:36–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
+  [vedic] Excellent 8.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
     + Panchang at sunrise (06:45): Shukla Saptami, Revati, Shiva yoga, Vanija karana.
     + Shukla Saptami: a favourable tithi.
     + The Moon is in Revati, a soft (Mridu) nakshatra, classically suited to this.
@@ -770,7 +776,7 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲); north-west (year 二黑); north (year 三煞, 歲破, month 二黑); south-east (month 五黃); south-west (月破).
   [ziwei] Fair 1 best 11:00–13:00 (壬午 hour: 天梁 化祿)
     + the day stem 乙 turns 天梁 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -99 best 12:04–12:50, taking in Abhijit muhurta, clear of Rahu Kalam 09:36–11:02
+  [vedic] Avoid -99
     + Panchang at sunrise (06:45): Shukla Ashtami, Ashwini, Siddha yoga, Bava karana.
     + The Moon is in Ashwini, a swift (Kshipra) nakshatra.
     + It moves into Bharani at 01:09.
@@ -817,15 +823,16 @@
     + the day stem 丙 turns 天同 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + the day stem 丙 turns 文昌 化科 (recognition) in your 遷移 Travel palace.
     ! the day stem 丙 turns 廉貞 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -4.5
+  [vedic] Avoid -6.5
     + Panchang at sunrise (06:45): Shukla Navami, Bharani, Sadhya yoga, Kaulava karana.
     + It moves into Krittika at 00:12.
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Shukla Navami is a Rikta (empty) tithi: avoided for auspicious starts.
     ! The Moon is in Bharani, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Chandra Bala: weak Moon (12th from your Moon).
-2027-01-18 wd1: Avoid score -0.5 (agree 2, against 4)
-  together: avoid -0.5, 2/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.67] firm: bazi, thai, flyingstars
+2027-01-18 wd1: Avoid score -1 (agree 1, against 5)
+  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 13:00–15:00 (丁未 hour: Yellow Path hour (天德), suits Moving house)
     + Day pillar 丁酉.
     + Officer 成 Success is a good officer.
@@ -865,7 +872,7 @@
     + the day stem 丁 turns 天同 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     ! the day stem 丁 turns 巨門 化忌 (obstacle), pressing on the 田宅 Property palace from 疾厄 Health.
     ! A day to take care in general: the day's 化忌 (obstacle) lands on 巨門 in the day's own palace; helpful stars (左輔) sit in the day's palace; harsh stars (火星 地空) sit in the day's palace.
-  [vedic] Excellent 6.5 best 15:19–18:10, clear of Rahu Kalam 08:11–09:36
+  [vedic] Avoid -2
     + Panchang at sunrise (06:45): Shukla Dashami, Krittika, Shubha yoga, Garaja karana.
     + Shukla Dashami: a favourable tithi.
     + The Moon is in Krittika, a mixed (Mishra) nakshatra.
@@ -874,8 +881,9 @@
     + Shubha yoga: an auspicious yoga.
     + Tara Bala: Parama Mitra (best friend) from your birth star Rohini, very favourable.
     + Chandra Bala: the Moon is 1st from your Moon, a strong Moon for you.
-2027-01-19 wd2: Avoid score -0.5 (agree 3, against 3)
-  together: avoid -0.47, 2/5 agree [chinese -1×2, japanese 0, korean 0×2, thaiIndian -0.5×2, western 0.67] firm: bazi, thai, flyingstars
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
+2027-01-19 wd2: Fair score 9.7 (agree 3, against 3)
+  together: mixed -0.27, 3/5 agree [chinese -1×2, japanese 0, korean 0×2, thaiIndian 0×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99
     + Day pillar 戊戌.
     + Yellow Path day (青龙).
@@ -909,12 +917,12 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲); north-west (year 二黑); north (year 三煞, 歲破, month 二黑); south-east (month 五黃); south-west (月破).
   [ziwei] Good 3 best 13:00–15:00 (己未 hour: 貪狼 化權, 天梁 化科, hour palace 田宅)
     + the day stem 戊 turns 貪狼 化祿 (gain) in your 遷移 Travel palace.
-  [vedic] Good 5 best 11:02–12:28, clear of Rahu Kalam 15:20–16:45 and Bhadra
+  [vedic] Excellent 6 best 11:02–12:28, taking in Abhijit muhurta, clear of Rahu Kalam 15:20–16:45 and Bhadra
     + Panchang at sunrise (06:45): Shukla Ekadashi, Rohini, Shukla yoga, Vishti karana.
-    + Shukla Ekadashi: a favourable tithi.
+    + Shukla Dwadashi: a favourable tithi.
     + The Moon is in Rohini, a fixed (Dhruva) nakshatra, classically suited to this.
     + It moves into Mrigashira at 20:24.
-    + Shukla yoga: an auspicious yoga.
+    + Brahma yoga: an auspicious yoga.
     + Chandra Bala: the Moon is 1st from your Moon, a strong Moon for you.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Vishti (Bhadra) karana 00:00–09:19: no auspicious work in that time.
@@ -960,14 +968,13 @@
     + the day stem 己 turns 貪狼 化權 (authority) in your 遷移 Travel palace.
     + the day stem 己 turns 天梁 化科 (recognition) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: 化科 (recognition) on 天梁 sits in the day's palace; helpful stars (右弼) sit in the day's palace.
-  [vedic] Excellent 8.5 best 07:00–08:11, clear of Rahu Kalam 12:28–13:54
+  [vedic] Excellent 7.5 best 07:00–08:11, clear of Rahu Kalam 12:28–13:54
     + Panchang at sunrise (06:45): Shukla Trayodashi, Mrigashira, Indra yoga, Kaulava karana.
     + Shukla Trayodashi: a favourable tithi.
     + The Moon is in Mrigashira, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ardra at 17:47.
     + Wednesday (Mercury): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
-    + Chandra Bala: the Moon is 1st from your Moon, a strong Moon for you.
 2027-01-21 wd4: Avoid score -1 (agree 1, against 5)
   together: avoid -1, 4/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian -1×2, western 0.67] firm: bazi, ninestar, flyingstars, flyingstars, vedic
   [bazi] Avoid -99 best 15:00–17:00 (甲申 hour: Yellow Path hour (青龙), suits Moving into a new home); 17:00–19:00 (乙酉 hour: Yellow Path hour (明堂), suits Moving house)
@@ -1015,8 +1022,8 @@
     ! The Moon is in Ardra, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Vaidhriti yoga: one of the two great evil yogas (Mahapata), never used for muhurta.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-2027-01-22 wd5: Avoid score -0.7 (agree 2, against 3)
-  together: avoid -0.71, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 0.5×2, western 0.67] firm: bazi, bazi, saju, flyingstars
+2027-01-22 wd5: Avoid score -1 (agree 1, against 4)
+  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian -0.5×2, western 0.67] firm: bazi, bazi, saju, flyingstars
   [bazi] Avoid -99
     + Day pillar 辛丑.
     + Lucky mansion 娄.
@@ -1058,7 +1065,7 @@
     + the day stem 辛 turns 巨門 化祿 (gain), supporting the 田宅 Property palace.
     + A good day in general: the day's 化祿 (gain) on 巨門 supports the day's palace; 化權 (authority) on 太陽 sits in the day's palace.
     ! the day stem 辛 turns 文昌 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Good 3 best 09:37–11:03, clear of Rahu Kalam 11:03–12:29 and Bhadra
+  [vedic] Avoid -2
     + Panchang at sunrise (06:45): Shukla Purnima, Punarvasu, Vishkambha yoga, Vishti karana.
     + Shukla Purnima: a favourable tithi.
     + The Moon is in Punarvasu, a movable (Chara) nakshatra.
@@ -1066,7 +1073,8 @@
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
-    ! Vishkambha yoga at sunrise: counted inauspicious.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
+    ! Vishkambha yoga at that time: counted inauspicious.
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
 2027-01-23 wd6: Fair score 20 (agree 2, against 3)
   together: split -0.05, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
@@ -1105,11 +1113,12 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲); north-west (year 二黑); north (year 三煞, 歲破, month 二黑); south-east (month 五黃); south-west (月破).
   [ziwei] Fair 2 best 15:00–17:00 (戊申 hour: 貪狼 化祿)
     + the day stem 壬 turns 天梁 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -2 best 08:11–09:01, clear of Rahu Kalam 09:37–11:03
+  [vedic] Avoid -4
     + Panchang at sunrise (06:45): Krishna Pratipada, Pushya, Priti yoga, Kaulava karana.
     + The Moon is in Pushya, a swift (Kshipra) nakshatra.
     + It moves into Ashlesha at 09:01.
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-24 wd0: Avoid score -1.4 (agree 0, against 7)
@@ -1157,8 +1166,8 @@
     ! The Moon is in Magha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-25 wd1: Avoid score -0.6 (agree 2, against 4)
-  together: avoid -0.62, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1×2, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
+  together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
   [bazi] Avoid -5.5 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
     + Day pillar 甲辰.
     + Lucky mansion 毕.
@@ -1197,17 +1206,18 @@
     + the day stem 甲 turns 廉貞 化祿 (gain) in your 遷移 Travel palace.
     + A good day in general: the day's 化祿 (gain) on 廉貞 supports the day's palace; 化權 (authority) on 破軍 sits in the day's palace; helpful stars (天魁) sit in the day's palace.
     ! the day stem 甲 turns 太陽 化忌 (obstacle), pressing on the 田宅 Property palace from 兄弟 Siblings.
-  [vedic] Fair 0.5
+  [vedic] Avoid -2
     + Panchang at sunrise (06:45): Krishna Tritiya, Purva Phalguni, Shobhana yoga, Vishti karana.
     + Krishna Tritiya: a favourable tithi.
     + It moves into Uttara Phalguni at 02:33.
     + Monday (Moon): a benefic weekday.
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! The Moon is in Purva Phalguni, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–09:41: no auspicious work in that time.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-26 wd2: Excellent score 40.7 (agree 4, against 2)
-  together: veryGood 0.72, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -1.5×2, western 0] firm: thai
+2027-01-26 wd2: Excellent score 41.1 (agree 5, against 1)
+  together: veryGood 1.06, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
   [bazi] Good 5.5 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
     + Day pillar 乙巳.
     + Almanac says suitable for Moving into a new home, Moving house.
@@ -1243,15 +1253,14 @@
     + The day falls in your 田宅 Property palace (流日), the palace of this matter.
     + the day stem 乙 turns 天梁 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: 化權 (authority) on 天梁 sits in the day's palace; helpful stars (祿存) sit in the day's palace.
-  [vedic] Avoid -2 best 11:04–12:30, clear of Rahu Kalam 15:22–16:48
+  [vedic] Good 4 best 11:04–12:30, taking in Abhijit muhurta, clear of Rahu Kalam 15:22–16:48
     + Panchang at sunrise (06:45): Krishna Chaturthi, Uttara Phalguni, Atiganda yoga, Balava karana.
+    + Krishna Panchami: a favourable tithi.
     + The Moon is in Uttara Phalguni, a fixed (Dhruva) nakshatra, classically suited to this.
     + It moves into Hasta at 01:36.
     + Tara Bala: Parama Mitra (best friend) from your birth star Rohini, very favourable.
-    ! Krishna Chaturthi is a Rikta (empty) tithi: avoided for auspicious starts.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
-    ! Atiganda yoga at sunrise: counted inauspicious.
-    ! Chandra Bala: weak Moon (4th from your Moon).
+    ! Atiganda yoga at that time: counted inauspicious.
 2027-01-27 wd3: Fair score 10 (agree 2, against 2)
   together: mixed 0, 2/5 agree [chinese -0.33×2, japanese -1, korean 0×2, thaiIndian 0.5×2, western 0.67]
   [bazi] Avoid -2.7 best 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Moving house)
@@ -1293,15 +1302,16 @@
     + the day stem 丙 turns 天同 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + the day stem 丙 turns 文昌 化科 (recognition) in your 遷移 Travel palace.
     ! the day stem 丙 turns 廉貞 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Fair 0 best 16:49–18:15, clear of Rahu Kalam 12:30–13:56
+  [vedic] Fair 0
     + Panchang at sunrise (06:45): Krishna Shashthi, Hasta, Sukarma yoga, Garaja karana.
-    + The Moon is in Hasta, a swift (Kshipra) nakshatra.
-    + It moves into Chitra at 01:26.
+    + The Moon is in Chitra, a soft (Mridu) nakshatra, classically suited to this.
+    + It is there from 01:26.
     + Wednesday (Mercury): a benefic weekday.
+    + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
+    ! The only good muhurta starts at 01:26 the next morning, so most people would pick another day.
     ! Krishna Shashthi: late in the waning fortnight, weaker for weddings and house-warming.
-    ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
-2027-01-28 wd4: Avoid score -0.9 (agree 1, against 3)
-  together: avoid -0.94, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 0.5×2, western 0] firm: bazi, saju, flyingstars
+2027-01-28 wd4: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 1×2, western 0] firm: bazi, saju, flyingstars
   [bazi] Avoid -99 best 09:00–11:00 (乙巳 hour: Yellow Path hour (玉堂), suits Moving into a new home)
     + Day pillar 丁未.
     + Lucky mansion 井.
@@ -1343,13 +1353,14 @@
     + the day stem 丁 turns 天同 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: the day's 化祿 (gain) lands on 太陰 in the day's own palace.
     ! the day stem 丁 turns 巨門 化忌 (obstacle), pressing on the 田宅 Property palace from 疾厄 Health.
-  [vedic] Good 3.5 best 17:22–19:49, clear of Rahu Kalam 13:57–15:23 and Bhadra
+  [vedic] Excellent 7.5 best 17:22–18:16, clear of Rahu Kalam 13:57–15:23 and Bhadra
     + Panchang at sunrise (06:45): Krishna Saptami, Chitra, Dhriti yoga, Vishti karana.
     + Krishna Saptami: a favourable tithi.
     + The Moon is in Chitra, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Swati at 02:03.
     + Thursday (Jupiter): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
+    + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
     ! Krishna Saptami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Vishti (Bhadra) karana 00:00–17:22: no auspicious work in that time.
 2027-01-29 wd5: Avoid score -0.6 (agree 2, against 4)
@@ -1396,14 +1407,15 @@
     + The day falls in your 遷移 Travel palace (流日), the palace of this matter.
     + the day stem 戊 turns 貪狼 化祿 (gain) in your 遷移 Travel palace.
     + A good day in general: the day's 化祿 (gain) lands on 貪狼 in the day's own palace; helpful stars (文昌) sit in the day's palace.
-  [vedic] Avoid -2.5 best 09:38–11:04, clear of Rahu Kalam 11:04–12:31
+  [vedic] Avoid -4.5
     + Panchang at sunrise (06:45): Krishna Ashtami, Swati, Shula yoga, Balava karana.
     + The Moon is in Swati, a movable (Chara) nakshatra.
     + It moves into Vishakha at 03:24.
     + Friday (Venus): a benefic weekday.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Krishna Ashtami: late in the waning fortnight, weaker for weddings and house-warming.
-    ! Shula yoga at sunrise: counted inauspicious.
+    ! Shula yoga at that time: counted inauspicious.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
 2027-01-30 wd6: Avoid score -1 (agree 1, against 5)
   together: avoid -1, 3/5 agree [chinese -1×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
@@ -1448,18 +1460,19 @@
     + The day falls in your 疾厄 Health palace, which faces or supports the 田宅 Property palace.
     + the day stem 己 turns 貪狼 化權 (authority) in your 遷移 Travel palace.
     + the day stem 己 turns 天梁 化科 (recognition) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -4
+  [vedic] Avoid -6
     + Panchang at sunrise (06:45): Krishna Navami, Vishakha, Ganda yoga, Taitila karana.
     + The Moon is in Vishakha, a mixed (Mishra) nakshatra.
     + It moves into Anuradha at 05:25.
     + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Krishna Navami is a Rikta (empty) tithi: avoided for auspicious starts.
     ! Krishna Navami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
-    ! Ganda yoga at sunrise: counted inauspicious.
-2027-01-31 wd0: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! Ganda yoga at that time: counted inauspicious.
+2027-01-31 wd0: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Avoid -4.5 best 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving house); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚戌.
     + Yellow Path day (青龙).
@@ -1492,31 +1505,31 @@
   [ziwei] Fair -1 best 11:00–13:00 (壬午 hour: 天梁 化祿)
     + the day stem 庚 turns 太陽 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 庚 turns 天同 化忌 (obstacle) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -2 best 09:38–12:31, clear of Rahu Kalam 16:50–18:17
+  [vedic] Fair 1 best 09:38–12:31, taking in Abhijit muhurta, clear of Rahu Kalam 16:50–18:17
     + Panchang at sunrise (06:45): Krishna Navami, Anuradha, Vriddhi yoga, Garaja karana.
     + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
-    ! Krishna Navami is a Rikta (empty) tithi: avoided for auspicious starts.
-    ! Krishna Navami: late in the waning fortnight, weaker for weddings and house-warming.
+    ! Krishna Dashami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 
 ==================== en, daytime only true: ranked ====================
 
-2027-01-26 Excellent 40.7
+2027-01-26 Excellent 41.1
 2027-01-17 Excellent 40.5
+2027-01-08 Good 30.4
+2027-01-14 Good 30.3
 2027-01-20 Good 30.1
-2027-01-14 Fair 20.1
 2027-01-23 Fair 20
-2027-01-08 Fair 19.9
 2027-01-27 Fair 10
 2027-01-06 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
+2027-01-19 Fair 9.7
 
 ==================== en, daytime only false ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 3)
-  together: avoid -0.5, 2/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian -0.5×2, western 0]
+2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
+  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
   [bazi] Avoid -4 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
     + Day pillar 庚辰.
     + Almanac says suitable for Moving into a new home, Moving house.
@@ -1561,17 +1574,16 @@
     + The day falls in your 疾厄 Health palace, which faces or supports the 田宅 Property palace.
     + the day stem 庚 turns 太陽 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 庚 turns 天同 化忌 (obstacle) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -3
+  [vedic] Fair 0
     + Panchang at sunrise (06:41): Krishna Navami, Chitra, Atiganda yoga, Garaja karana.
     + The Moon is in Chitra, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Swati at 19:00.
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
-    ! Krishna Navami is a Rikta (empty) tithi: avoided for auspicious starts.
-    ! Krishna Navami: late in the waning fortnight, weaker for weddings and house-warming.
-    ! Atiganda yoga at sunrise: counted inauspicious.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! The day has the right nakshatra and tithi, but none of its usable hours holds a good muhurta.
+    ! Krishna Dashami: late in the waning fortnight, weaker for weddings and house-warming.
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
   [bazi] Fair 1.5 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Moving house); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Moving house); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
@@ -1612,18 +1624,19 @@
   [ziwei] Fair -1 best 19:00–21:00 (戊戌 hour: 貪狼 化祿, hour palace 遷移)
     + the day stem 辛 turns 巨門 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 辛 turns 文昌 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -10 best 15:54–16:36, clear of Rahu Kalam 09:31–10:56 and Bhadra
+  [vedic] Avoid -8
     + Panchang at sunrise (06:41): Krishna Dashami, Swati, Sukarma yoga, Vishti karana.
     + The Moon is in Swati, a movable (Chara) nakshatra.
     + It moves into Vishakha at 20:50.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Krishna Dashami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Vishti (Bhadra) karana 00:00–15:54: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-03 wd0: Avoid score -1.4 (agree 1, against 6)
-  together: avoid -1.43, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
+2027-01-03 wd0: Avoid score -1.3 (agree 1, against 5)
+  together: avoid -1.29, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
   [bazi] Avoid -99 best 05:00–07:00 (癸卯 hour: Yellow Path hour (玉堂), suits Moving into a new home, Wood hour helps you); 15:00–17:00 (戊申 hour: Yellow Path hour (青龙), suits Moving into a new home); 17:00–19:00 (己酉 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house)
     + Day pillar 壬午.
     + Yellow Path day (司命).
@@ -1662,16 +1675,18 @@
     + The day falls in your 子女 Children palace, which faces or supports the 田宅 Property palace.
     + the day stem 壬 turns 天梁 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: the day's 化祿 (gain) lands on 天梁 in the day's own palace; helpful stars (右弼) sit in the day's palace.
-  [vedic] Avoid -2.5 best 09:32–12:22, clear of Rahu Kalam 16:37–18:02
+  [vedic] Fair -0.5
     + Panchang at sunrise (06:42): Krishna Ekadashi, Vishakha, Dhriti yoga, Balava karana.
-    + The Moon is in Vishakha, a mixed (Mishra) nakshatra.
-    + It moves into Anuradha at 23:07.
-    + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
-    + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
-    ! Krishna Ekadashi: late in the waning fortnight, weaker for weddings and house-warming.
+    + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
+    + It is there from 23:07.
+    + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-04 wd1: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! The day has the right nakshatra and tithi, but none of its usable hours holds a good muhurta.
+    ! Krishna Dwadashi: late in the waning fortnight, weaker for weddings and house-warming.
+    ! Shula yoga at that time: counted inauspicious.
+    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
+2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Fair -1.2 best 05:00–07:00 (乙卯 hour: Yellow Path hour (天德), suits Moving house, Wood hour helps you); 03:00–05:00 (甲寅 hour: Yellow Path hour (金匮), Wood hour helps you); 09:00–11:00 (丁巳 hour: Yellow Path hour (玉堂), suits Moving into a new home)
     + Day pillar 癸未.
     + Officer 危 Danger is a good officer.
@@ -1706,16 +1721,16 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲, month 二黑, 月破); north-west (year 二黑); north (year 三煞, 歲破); east (month 五黃).
   [ziwei] Avoid -2 best 00:00–01:00 (壬子 hour: 天梁 化祿)
     ! the day stem 癸 turns 貪狼 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -3.5 best 15:12–18:03, clear of Rahu Kalam 08:07–09:32
+  [vedic] Fair 0 best 15:46–18:03, clear of Rahu Kalam 08:07–09:32
     + Panchang at sunrise (06:42): Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana.
     + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Jyeshtha at 01:45.
     + Monday (Moon): a benefic weekday.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
-    ! Krishna Dwadashi: late in the waning fortnight, weaker for weddings and house-warming.
-    ! Shula yoga at sunrise: counted inauspicious.
-    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! Krishna Dwadashi: late in the waning fortnight, weaker for weddings and house-warming.
+    ! Ganda yoga at that time: counted inauspicious.
+    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 5.5 best 23:00–24:00 (丙子 hour: Yellow Path hour (司命), suits Moving into a new home, Water hour helps you); 19:00–21:00 (甲戌 hour: Yellow Path hour (司命))
@@ -1752,16 +1767,17 @@
     + the day stem 甲 turns 廉貞 化祿 (gain) in your 遷移 Travel palace.
     ! the day stem 甲 turns 太陽 化忌 (obstacle), pressing on the 田宅 Property palace from 兄弟 Siblings.
     ! A day to take care in general: the day's 化忌 (obstacle) lands on 太陽 in the day's own palace.
-  [vedic] Avoid -7
+  [vedic] Avoid -5
     + Panchang at sunrise (06:42): Krishna Trayodashi, Jyeshtha, Ganda yoga, Garaja karana.
     + It moves into Mula at 04:37.
     + Tara Bala: Sadhana (achievement) from your birth star Rohini, efforts succeed.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Krishna Trayodashi: late in the waning fortnight, weaker for weddings and house-warming.
     ! The Moon is in Jyeshtha, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
-    ! Ganda yoga at sunrise: counted inauspicious.
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! Ganda yoga at that time: counted inauspicious.
 2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
   together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
   [bazi] Avoid -2.2 best 00:00–01:00 (丙子 hour: Yellow Path hour (司命), suits Moving into a new home, Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (青龙), suits Moving into a new home, Wood hour helps you); 13:00–15:00 (癸未 hour: Yellow Path hour (天德), suits Moving house)
@@ -1803,13 +1819,13 @@
   [vedic] Avoid -99
     + Panchang at sunrise (06:43): Krishna Chaturdashi, Mula, Vriddhi yoga, Vishti karana.
     + Wednesday (Mercury): a benefic weekday.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! Krishna Chaturdashi is a Rikta (empty) tithi: avoided for auspicious starts.
     ! Krishna Chaturdashi: late in the waning fortnight, weaker for weddings and house-warming.
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–11:26: no auspicious work in that time.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-07 wd4: Avoid score -0.8 (agree 1, against 5)
   together: avoid -0.81, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -2×2, western 0] firm: bazi, thai, flyingstars, flyingstars, flyingstars, vedic, vedic
   [bazi] Avoid -99 best 21:00–23:00 (己亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Water hour helps you); 09:00–11:00 (癸巳 hour: Yellow Path hour (明堂))
@@ -1854,20 +1870,20 @@
     + Panchang at sunrise (06:43): Krishna Amavasya, Mula, Dhruva yoga, Chatushpada karana.
     + It moves into Purva Ashadha at 07:38.
     + Thursday (Jupiter): a benefic weekday.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! Amavasya (new moon): no new starts.
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-08 wd5: Fair score 19.9 (agree 3, against 3)
-  together: split -0.11, 3/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.67] firm: vedic
+2027-01-08 wd5: Good score 30.4 (agree 3, against 2)
+  together: good 0.39, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
   [bazi] Good 5 best 21:00–23:00 (辛亥 hour: Yellow Path hour (天德), suits Moving into a new home, Water hour helps you); 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
     + Day pillar 丁亥.
     + Almanac says suitable for Moving into a new home, Moving house.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
     ! Weak for your chart: Stem Fire is unfavourable, Branch Water is favourable, clashes your hour branch (亥–巳 clash).
-  [thai] Good 4
+  [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
@@ -1897,15 +1913,15 @@
     + the day stem 丁 turns 天同 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: the day's 化祿 (gain) on 太陰 supports the day's palace; 化權 (authority) on 天同 sits in the day's palace; helpful stars (右弼) sit in the day's palace.
     ! the day stem 丁 turns 巨門 化忌 (obstacle), pressing on the 田宅 Property palace from 疾厄 Health.
-  [vedic] Avoid -99
+  [vedic] Fair 0 best 21:14–22:49, clear of Rahu Kalam 10:59–12:24
     + Panchang at sunrise (06:43): Shukla Pratipada, Purva Ashadha, Vyaghata yoga, Kimstughna karana.
-    + It moves into Uttara Ashadha at 10:43.
+    + The Moon is in Uttara Ashadha, a fixed (Dhruva) nakshatra, classically suited to this.
+    + It is there from 10:43.
     + Friday (Venus): a benefic weekday.
-    + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
-    ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
-    ! Vyaghata yoga at sunrise: counted inauspicious.
-    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
+    + Tara Bala: Parama Mitra (best friend) from your birth star Rohini, very favourable.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! Chandrashtama until 17:29: the Moon is in the 8th sign from your Moon, so start after then.
+    ! The only good muhurta starts at 21:14, so most people would pick another day.
 2027-01-09 wd6: Avoid score -0.8 (agree 2, against 4)
   together: avoid -0.76, 3/5 agree [chinese -1×2, japanese 0, korean -1×2, thaiIndian -1×2, western 0.67] firm: bazi, thai, flyingstars, flyingstars
   [bazi] Avoid -99 best 05:00–07:00 (乙卯 hour: Yellow Path hour (玉堂), Wood hour helps you); 17:00–19:00 (辛酉 hour: Yellow Path hour (明堂), suits Moving into a new home)
@@ -1945,14 +1961,14 @@
   [ziwei] Good 4 best 00:00–01:00 (壬子 hour: 天梁 化祿)
     + the day stem 戊 turns 貪狼 化祿 (gain) in your 遷移 Travel palace.
     + A good day in general: the day's 化祿 (gain) on 貪狼 supports the day's palace; helpful stars (文曲) sit in the day's palace.
-  [vedic] Fair 1.5 best 12:02–12:47, taking in Abhijit muhurta, clear of Rahu Kalam 09:34–10:59
+  [vedic] Fair 0 best 12:02–12:47, taking in Abhijit muhurta, clear of Rahu Kalam 09:34–10:59
     + Panchang at sunrise (06:43): Shukla Dwitiya, Uttara Ashadha, Harshana yoga, Balava karana.
     + Shukla Dwitiya: a favourable tithi.
     + The Moon is in Uttara Ashadha, a fixed (Dhruva) nakshatra, classically suited to this.
     + It moves into Shravana at 13:46.
     + Tara Bala: Parama Mitra (best friend) from your birth star Rohini, very favourable.
-    ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! Saturday (Saturn): a harsh weekday for auspicious starts.
 2027-01-10 wd0: Avoid score -0.9 (agree 3, against 4)
   together: avoid -0.9, 2/5 agree [chinese 0×2, japanese 0, korean -2×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, saju
   [bazi] Avoid -99 best 21:00–23:00 (乙亥 hour: Yellow Path hour (明堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (金匮), Wood hour helps you); 05:00–07:00 (丁卯 hour: Yellow Path hour (天德), Wood hour helps you)
@@ -1991,16 +2007,17 @@
     + The day falls in your 兄弟 Siblings palace, which faces or supports the 田宅 Property palace.
     + the day stem 己 turns 貪狼 化權 (authority) in your 遷移 Travel palace.
     + the day stem 己 turns 天梁 化科 (recognition) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -3.5 best 09:34–12:25, clear of Rahu Kalam 16:41–18:06
+  [vedic] Avoid -2
     + Panchang at sunrise (06:44): Shukla Dwitiya, Shravana, Vajra yoga, Kaulava karana.
     + Shukla Dwitiya: a favourable tithi.
     + The Moon is in Shravana, a movable (Chara) nakshatra.
     + It moves into Dhanishtha at 16:42.
-    ! Vajra yoga at sunrise: counted inauspicious.
-    ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-11 wd1: Avoid score -0.7 (agree 2, against 4)
-  together: avoid -0.72, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1×2, western 1.33] firm: bazi, thai, thai, flyingstars
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
+    ! Vajra yoga at that time: counted inauspicious.
+    ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
+2027-01-11 wd1: Avoid score -0.9 (agree 2, against 5)
+  together: avoid -0.89, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 1.33] firm: bazi, thai, thai, flyingstars
   [bazi] Avoid -99 best 00:00–01:00 (丙子 hour: Yellow Path hour (青龙), Water hour helps you); 23:00–24:00 (戊子 hour: Yellow Path hour (司命), Water hour helps you); 09:00–11:00 (辛巳 hour: Yellow Path hour (天德), suits Moving into a new home)
     + Day pillar 庚寅.
     + Yellow Path day (金匮).
@@ -2039,7 +2056,7 @@
   [ziwei] Fair -1 best 05:00–07:00 (己卯 hour: 貪狼 化權, 天梁 化科, hour palace 田宅)
     + the day stem 庚 turns 太陽 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 庚 turns 天同 化忌 (obstacle) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Fair 2.5 best 06:44–08:09, clear of Rahu Kalam 08:09–09:35
+  [vedic] Avoid -2
     + Panchang at sunrise (06:44): Shukla Tritiya, Dhanishtha, Siddhi yoga, Garaja karana.
     + Shukla Tritiya: a favourable tithi.
     + The Moon is in Dhanishtha, a movable (Chara) nakshatra.
@@ -2049,6 +2066,7 @@
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
     + Chandra Bala: the Moon is 10th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
 2027-01-12 wd2: Avoid score -1.1 (agree 0, against 4)
   together: avoid -1.13, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars, vedic
   [bazi] Avoid -99 best 05:00–07:00 (辛卯 hour: Yellow Path hour (明堂), suits Moving into a new home, Wood hour helps you); 00:00–01:00 (戊子 hour: Yellow Path hour (司命), Water hour helps you); 03:00–05:00 (庚寅 hour: Yellow Path hour (青龙), Wood hour helps you)
@@ -2090,12 +2108,12 @@
     + The Moon is in Shatabhisha, a movable (Chara) nakshatra.
     + It moves into Purva Bhadrapada at 21:44.
     + Chandra Bala: the Moon is 10th from your Moon, a strong Moon for you.
+    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! Shukla Chaturthi is a Rikta (empty) tithi: avoided for auspicious starts.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Vyatipata yoga: one of the two great evil yogas (Mahapata), never used for muhurta.
     ! Vishti (Bhadra) karana 00:00–12:59: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-    ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-13 wd3: Avoid score -1.3 (agree 0, against 4)
   together: avoid -1.33, 3/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -99 best 03:00–05:00 (壬寅 hour: Yellow Path hour (司命), suits Moving into a new home, Moving house, Wood hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙), suits Moving house)
@@ -2140,17 +2158,18 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲); north-west (year 二黑); north (year 三煞, 歲破, month 二黑); south-east (month 五黃); south-west (月破).
   [ziwei] Fair 2 best 23:00–24:00 (壬子 hour: 天梁 化祿, hour palace 田宅)
     + the day stem 壬 turns 天梁 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Fair -0.5
+  [vedic] Fair 0
     + Panchang at sunrise (06:44): Shukla Panchami, Purva Bhadrapada, Variyana yoga, Balava karana.
-    + Shukla Panchami: a favourable tithi.
-    + It moves into Uttara Bhadrapada at 23:35.
+    + The Moon is in Uttara Bhadrapada, a fixed (Dhruva) nakshatra, classically suited to this.
+    + It is there from 23:35.
     + Wednesday (Mercury): a benefic weekday.
-    + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
-    + Chandra Bala: the Moon is 10th from your Moon, a strong Moon for you.
-    ! The Moon is in Purva Bhadrapada, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
+    + Chandra Bala: the Moon is 11th from your Moon, a strong Moon for you.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
-2027-01-14 wd4: Fair score 20.1 (agree 3, against 3)
-  together: split 0.06, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western 0.33]
+    ! The day has the right nakshatra and tithi, but none of its usable hours holds a good muhurta.
+    ! Parigha yoga at that time: counted inauspicious.
+    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
+2027-01-14 wd4: Good score 30.3 (agree 3, against 2)
+  together: good 0.33, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.33]
   [bazi] Excellent 7.3 best 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Moving into a new home)
     + Day pillar 癸巳.
     + Almanac says suitable for Moving into a new home, Moving house.
@@ -2184,16 +2203,16 @@
   [ziwei] Fair 1 best 00:00–01:00 (壬子 hour: 天梁 化祿, hour palace 田宅)
     + The day falls in your 田宅 Property palace (流日), the palace of this matter.
     ! the day stem 癸 turns 貪狼 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -4.5 best 12:04–13:52, taking in Abhijit muhurta, clear of Rahu Kalam 13:52–15:17
+  [vedic] Fair -0.5 best 12:04–13:52, taking in Abhijit muhurta, clear of Rahu Kalam 13:52–15:17
     + Panchang at sunrise (06:45): Shukla Shashthi, Uttara Bhadrapada, Parigha yoga, Taitila karana.
     + The Moon is in Uttara Bhadrapada, a fixed (Dhruva) nakshatra, classically suited to this.
     + It moves into Revati at 00:49.
     + Thursday (Jupiter): a benefic weekday.
     + Chandra Bala: the Moon is 11th from your Moon, a strong Moon for you.
-    ! Sankranti (the Sun changes sign today): avoided for muhurta.
-    ! Parigha yoga at sunrise: counted inauspicious.
-    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
+    ! Sankranti (the Sun changes sign today): avoided for muhurta.
+    ! Parigha yoga at that time: counted inauspicious.
+    ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-15 wd5: Fair score 9.8 (agree 3, against 4)
   together: mixed -0.25, 1/5 agree [chinese 0.33×2, japanese -1, korean -1×2, thaiIndian 0×2, western 0.33] firm: thai
   [bazi] Fair 2.8 best 05:00–07:00 (丁卯 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Wood hour helps you); 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂))
@@ -2234,7 +2253,7 @@
   [ziwei] Fair 2 best 21:00–23:00 (乙亥 hour: 天梁 化權, hour palace 田宅)
     + the day stem 甲 turns 廉貞 化祿 (gain) in your 遷移 Travel palace.
     ! the day stem 甲 turns 太陽 化忌 (obstacle), pressing on the 田宅 Property palace from 兄弟 Siblings.
-  [vedic] Excellent 7.5 best 09:36–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
+  [vedic] Excellent 8.5 best 09:47–11:01, clear of Rahu Kalam 11:01–12:27 and Bhadra
     + Panchang at sunrise (06:45): Shukla Saptami, Revati, Shiva yoga, Vanija karana.
     + Shukla Saptami: a favourable tithi.
     + The Moon is in Revati, a soft (Mridu) nakshatra, classically suited to this.
@@ -2283,7 +2302,7 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲); north-west (year 二黑); north (year 三煞, 歲破, month 二黑); south-east (month 五黃); south-west (月破).
   [ziwei] Fair 1 best 23:00–24:00 (戊子 hour: 貪狼 化祿, hour palace 遷移)
     + the day stem 乙 turns 天梁 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -99 best 12:04–12:50, taking in Abhijit muhurta, clear of Rahu Kalam 09:36–11:02
+  [vedic] Avoid -99
     + Panchang at sunrise (06:45): Shukla Ashtami, Ashwini, Siddha yoga, Bava karana.
     + The Moon is in Ashwini, a swift (Kshipra) nakshatra.
     + It moves into Bharani at 01:09.
@@ -2330,15 +2349,16 @@
     + the day stem 丙 turns 天同 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + the day stem 丙 turns 文昌 化科 (recognition) in your 遷移 Travel palace.
     ! the day stem 丙 turns 廉貞 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Avoid -4.5
+  [vedic] Avoid -6.5
     + Panchang at sunrise (06:45): Shukla Navami, Bharani, Sadhya yoga, Kaulava karana.
     + It moves into Krittika at 00:12.
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Shukla Navami is a Rikta (empty) tithi: avoided for auspicious starts.
     ! The Moon is in Bharani, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Chandra Bala: weak Moon (12th from your Moon).
-2027-01-18 wd1: Avoid score -0.5 (agree 2, against 4)
-  together: avoid -0.5, 2/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.67] firm: bazi, thai, flyingstars
+2027-01-18 wd1: Avoid score -1 (agree 1, against 5)
+  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 03:00–05:00 (壬寅 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house, Wood hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you); 13:00–15:00 (丁未 hour: Yellow Path hour (天德), suits Moving house)
     + Day pillar 丁酉.
     + Officer 成 Success is a good officer.
@@ -2378,7 +2398,7 @@
     + the day stem 丁 turns 天同 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     ! the day stem 丁 turns 巨門 化忌 (obstacle), pressing on the 田宅 Property palace from 疾厄 Health.
     ! A day to take care in general: the day's 化忌 (obstacle) lands on 巨門 in the day's own palace; helpful stars (左輔) sit in the day's palace; harsh stars (火星 地空) sit in the day's palace.
-  [vedic] Excellent 6.5 best 15:19–18:10, clear of Rahu Kalam 08:11–09:36
+  [vedic] Avoid -2
     + Panchang at sunrise (06:45): Shukla Dashami, Krittika, Shubha yoga, Garaja karana.
     + Shukla Dashami: a favourable tithi.
     + The Moon is in Krittika, a mixed (Mishra) nakshatra.
@@ -2387,8 +2407,9 @@
     + Shubha yoga: an auspicious yoga.
     + Tara Bala: Parama Mitra (best friend) from your birth star Rohini, very favourable.
     + Chandra Bala: the Moon is 1st from your Moon, a strong Moon for you.
-2027-01-19 wd2: Avoid score -0.5 (agree 3, against 3)
-  together: avoid -0.47, 2/5 agree [chinese -1×2, japanese 0, korean 0×2, thaiIndian -0.5×2, western 0.67] firm: bazi, thai, flyingstars
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
+2027-01-19 wd2: Fair score 9.7 (agree 3, against 3)
+  together: mixed -0.27, 3/5 agree [chinese -1×2, japanese 0, korean 0×2, thaiIndian 0×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 21:00–23:00 (癸亥 hour: Yellow Path hour (玉堂), Water hour helps you)
     + Day pillar 戊戌.
     + Yellow Path day (青龙).
@@ -2422,12 +2443,12 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲); north-west (year 二黑); north (year 三煞, 歲破, month 二黑); south-east (month 五黃); south-west (月破).
   [ziwei] Good 3 best 13:00–15:00 (己未 hour: 貪狼 化權, 天梁 化科, hour palace 田宅)
     + the day stem 戊 turns 貪狼 化祿 (gain) in your 遷移 Travel palace.
-  [vedic] Good 5 best 11:02–12:28, clear of Rahu Kalam 15:20–16:45 and Bhadra
+  [vedic] Excellent 6 best 11:02–12:28, taking in Abhijit muhurta, clear of Rahu Kalam 15:20–16:45 and Bhadra
     + Panchang at sunrise (06:45): Shukla Ekadashi, Rohini, Shukla yoga, Vishti karana.
-    + Shukla Ekadashi: a favourable tithi.
+    + Shukla Dwadashi: a favourable tithi.
     + The Moon is in Rohini, a fixed (Dhruva) nakshatra, classically suited to this.
     + It moves into Mrigashira at 20:24.
-    + Shukla yoga: an auspicious yoga.
+    + Brahma yoga: an auspicious yoga.
     + Chandra Bala: the Moon is 1st from your Moon, a strong Moon for you.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Vishti (Bhadra) karana 00:00–09:19: no auspicious work in that time.
@@ -2473,14 +2494,13 @@
     + the day stem 己 turns 貪狼 化權 (authority) in your 遷移 Travel palace.
     + the day stem 己 turns 天梁 化科 (recognition) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: 化科 (recognition) on 天梁 sits in the day's palace; helpful stars (右弼) sit in the day's palace.
-  [vedic] Excellent 8.5 best 06:45–08:11, clear of Rahu Kalam 12:28–13:54
+  [vedic] Excellent 7.5 best 06:45–08:11, clear of Rahu Kalam 12:28–13:54
     + Panchang at sunrise (06:45): Shukla Trayodashi, Mrigashira, Indra yoga, Kaulava karana.
     + Shukla Trayodashi: a favourable tithi.
     + The Moon is in Mrigashira, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Ardra at 17:47.
     + Wednesday (Mercury): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
-    + Chandra Bala: the Moon is 1st from your Moon, a strong Moon for you.
 2027-01-21 wd4: Avoid score -1 (agree 1, against 5)
   together: avoid -1, 4/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian -1×2, western 0.67] firm: bazi, ninestar, flyingstars, flyingstars, vedic
   [bazi] Avoid -99 best 05:00–07:00 (己卯 hour: Yellow Path hour (玉堂), suits Moving into a new home, Wood hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (青龙), suits Moving into a new home); 17:00–19:00 (乙酉 hour: Yellow Path hour (明堂), suits Moving house)
@@ -2528,8 +2548,8 @@
     ! The Moon is in Ardra, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Vaidhriti yoga: one of the two great evil yogas (Mahapata), never used for muhurta.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-2027-01-22 wd5: Avoid score -0.7 (agree 2, against 3)
-  together: avoid -0.71, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 0.5×2, western 0.67] firm: bazi, bazi, saju, flyingstars
+2027-01-22 wd5: Avoid score -1 (agree 1, against 4)
+  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian -0.5×2, western 0.67] firm: bazi, bazi, saju, flyingstars
   [bazi] Avoid -99 best 05:00–07:00 (辛卯 hour: Yellow Path hour (天德), suits Moving into a new home, Wood hour helps you); 03:00–05:00 (庚寅 hour: Yellow Path hour (金匮), Wood hour helps you); 21:00–23:00 (己亥 hour: Yellow Path hour (明堂), Water hour helps you)
     + Day pillar 辛丑.
     + Lucky mansion 娄.
@@ -2571,7 +2591,7 @@
     + the day stem 辛 turns 巨門 化祿 (gain), supporting the 田宅 Property palace.
     + A good day in general: the day's 化祿 (gain) on 巨門 supports the day's palace; 化權 (authority) on 太陽 sits in the day's palace.
     ! the day stem 辛 turns 文昌 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Good 3 best 09:37–11:03, clear of Rahu Kalam 11:03–12:29 and Bhadra
+  [vedic] Avoid -2
     + Panchang at sunrise (06:45): Shukla Purnima, Punarvasu, Vishkambha yoga, Vishti karana.
     + Shukla Purnima: a favourable tithi.
     + The Moon is in Punarvasu, a movable (Chara) nakshatra.
@@ -2579,7 +2599,8 @@
     + Friday (Venus): a benefic weekday.
     + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
-    ! Vishkambha yoga at sunrise: counted inauspicious.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
+    ! Vishkambha yoga at that time: counted inauspicious.
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
 2027-01-23 wd6: Fair score 20 (agree 2, against 3)
   together: split -0.05, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
@@ -2618,11 +2639,12 @@
     ! Do not break ground, renovate or move towards: south (year 五黃, 太歲); north-west (year 二黑); north (year 三煞, 歲破, month 二黑); south-east (month 五黃); south-west (月破).
   [ziwei] Fair 2 best 03:00–05:00 (壬寅 hour: 天梁 化祿)
     + the day stem 壬 turns 天梁 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -2 best 08:11–09:01, clear of Rahu Kalam 09:37–11:03
+  [vedic] Avoid -4
     + Panchang at sunrise (06:45): Krishna Pratipada, Pushya, Priti yoga, Kaulava karana.
     + The Moon is in Pushya, a swift (Kshipra) nakshatra.
     + It moves into Ashlesha at 09:01.
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-24 wd0: Avoid score -1.4 (agree 0, against 7)
@@ -2670,8 +2692,8 @@
     ! The Moon is in Magha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-25 wd1: Avoid score -0.6 (agree 2, against 4)
-  together: avoid -0.62, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1×2, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
+  together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
   [bazi] Avoid -5.5 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
     + Day pillar 甲辰.
     + Lucky mansion 毕.
@@ -2710,17 +2732,18 @@
     + the day stem 甲 turns 廉貞 化祿 (gain) in your 遷移 Travel palace.
     + A good day in general: the day's 化祿 (gain) on 廉貞 supports the day's palace; 化權 (authority) on 破軍 sits in the day's palace; helpful stars (天魁) sit in the day's palace.
     ! the day stem 甲 turns 太陽 化忌 (obstacle), pressing on the 田宅 Property palace from 兄弟 Siblings.
-  [vedic] Fair 0.5
+  [vedic] Avoid -2
     + Panchang at sunrise (06:45): Krishna Tritiya, Purva Phalguni, Shobhana yoga, Vishti karana.
     + Krishna Tritiya: a favourable tithi.
     + It moves into Uttara Phalguni at 02:33.
     + Monday (Moon): a benefic weekday.
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! The Moon is in Purva Phalguni, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–09:41: no auspicious work in that time.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-26 wd2: Excellent score 40.7 (agree 4, against 2)
-  together: veryGood 0.72, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -1.5×2, western 0] firm: thai
+2027-01-26 wd2: Excellent score 41.1 (agree 5, against 1)
+  together: veryGood 1.06, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
   [bazi] Good 5.5 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
     + Day pillar 乙巳.
     + Almanac says suitable for Moving into a new home, Moving house.
@@ -2756,15 +2779,14 @@
     + The day falls in your 田宅 Property palace (流日), the palace of this matter.
     + the day stem 乙 turns 天梁 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: 化權 (authority) on 天梁 sits in the day's palace; helpful stars (祿存) sit in the day's palace.
-  [vedic] Avoid -2 best 11:04–12:30, clear of Rahu Kalam 15:22–16:48
+  [vedic] Good 4 best 11:04–12:30, taking in Abhijit muhurta, clear of Rahu Kalam 15:22–16:48
     + Panchang at sunrise (06:45): Krishna Chaturthi, Uttara Phalguni, Atiganda yoga, Balava karana.
+    + Krishna Panchami: a favourable tithi.
     + The Moon is in Uttara Phalguni, a fixed (Dhruva) nakshatra, classically suited to this.
     + It moves into Hasta at 01:36.
     + Tara Bala: Parama Mitra (best friend) from your birth star Rohini, very favourable.
-    ! Krishna Chaturthi is a Rikta (empty) tithi: avoided for auspicious starts.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
-    ! Atiganda yoga at sunrise: counted inauspicious.
-    ! Chandra Bala: weak Moon (4th from your Moon).
+    ! Atiganda yoga at that time: counted inauspicious.
 2027-01-27 wd3: Fair score 10 (agree 2, against 2)
   together: mixed 0, 2/5 agree [chinese -0.33×2, japanese -1, korean 0×2, thaiIndian 0.5×2, western 0.67]
   [bazi] Avoid -2.7 best 05:00–07:00 (辛卯 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Wood hour helps you); 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Moving house)
@@ -2806,15 +2828,16 @@
     + the day stem 丙 turns 天同 化祿 (gain) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + the day stem 丙 turns 文昌 化科 (recognition) in your 遷移 Travel palace.
     ! the day stem 丙 turns 廉貞 化忌 (obstacle) in your 遷移 Travel palace.
-  [vedic] Fair 0 best 06:45–08:12, clear of Rahu Kalam 12:30–13:56
+  [vedic] Fair 0
     + Panchang at sunrise (06:45): Krishna Shashthi, Hasta, Sukarma yoga, Garaja karana.
-    + The Moon is in Hasta, a swift (Kshipra) nakshatra.
-    + It moves into Chitra at 01:26.
+    + The Moon is in Chitra, a soft (Mridu) nakshatra, classically suited to this.
+    + It is there from 01:26.
     + Wednesday (Mercury): a benefic weekday.
+    + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
+    ! The only good muhurta starts at 01:26 the next morning, so most people would pick another day.
     ! Krishna Shashthi: late in the waning fortnight, weaker for weddings and house-warming.
-    ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
-2027-01-28 wd4: Avoid score -0.9 (agree 1, against 3)
-  together: avoid -0.94, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 0.5×2, western 0] firm: bazi, saju, flyingstars
+2027-01-28 wd4: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 1×2, western 0] firm: bazi, saju, flyingstars
   [bazi] Avoid -99 best 05:00–07:00 (癸卯 hour: Yellow Path hour (天德), suits Moving into a new home, Wood hour helps you); 09:00–11:00 (乙巳 hour: Yellow Path hour (玉堂), suits Moving into a new home)
     + Day pillar 丁未.
     + Lucky mansion 井.
@@ -2856,13 +2879,14 @@
     + the day stem 丁 turns 天同 化權 (authority) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
     + A good day in general: the day's 化祿 (gain) lands on 太陰 in the day's own palace.
     ! the day stem 丁 turns 巨門 化忌 (obstacle), pressing on the 田宅 Property palace from 疾厄 Health.
-  [vedic] Good 3.5 best 17:22–18:16, clear of Rahu Kalam 13:57–15:23 and Bhadra
+  [vedic] Excellent 7.5 best 17:22–18:16, clear of Rahu Kalam 13:57–15:23 and Bhadra
     + Panchang at sunrise (06:45): Krishna Saptami, Chitra, Dhriti yoga, Vishti karana.
     + Krishna Saptami: a favourable tithi.
     + The Moon is in Chitra, a soft (Mridu) nakshatra, classically suited to this.
     + It moves into Swati at 02:03.
     + Thursday (Jupiter): a benefic weekday.
     + Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.
+    + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
     ! Krishna Saptami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Vishti (Bhadra) karana 00:00–17:22: no auspicious work in that time.
 2027-01-29 wd5: Avoid score -0.6 (agree 2, against 4)
@@ -2909,14 +2933,15 @@
     + The day falls in your 遷移 Travel palace (流日), the palace of this matter.
     + the day stem 戊 turns 貪狼 化祿 (gain) in your 遷移 Travel palace.
     + A good day in general: the day's 化祿 (gain) lands on 貪狼 in the day's own palace; helpful stars (文昌) sit in the day's palace.
-  [vedic] Avoid -2.5 best 09:38–11:04, clear of Rahu Kalam 11:04–12:31
+  [vedic] Avoid -4.5
     + Panchang at sunrise (06:45): Krishna Ashtami, Swati, Shula yoga, Balava karana.
     + The Moon is in Swati, a movable (Chara) nakshatra.
     + It moves into Vishakha at 03:24.
     + Friday (Venus): a benefic weekday.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Krishna Ashtami: late in the waning fortnight, weaker for weddings and house-warming.
-    ! Shula yoga at sunrise: counted inauspicious.
+    ! Shula yoga at that time: counted inauspicious.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
 2027-01-30 wd6: Avoid score -1 (agree 1, against 5)
   together: avoid -1, 3/5 agree [chinese -1×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
@@ -2961,18 +2986,19 @@
     + The day falls in your 疾厄 Health palace, which faces or supports the 田宅 Property palace.
     + the day stem 己 turns 貪狼 化權 (authority) in your 遷移 Travel palace.
     + the day stem 己 turns 天梁 化科 (recognition) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -4
+  [vedic] Avoid -6
     + Panchang at sunrise (06:45): Krishna Navami, Vishakha, Ganda yoga, Taitila karana.
     + The Moon is in Vishakha, a mixed (Mishra) nakshatra.
     + It moves into Anuradha at 05:25.
     + Tara Bala: Kshema (well-being) from your birth star Rohini, safe and comfortable.
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
+    ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Krishna Navami is a Rikta (empty) tithi: avoided for auspicious starts.
     ! Krishna Navami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
-    ! Ganda yoga at sunrise: counted inauspicious.
-2027-01-31 wd0: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! Ganda yoga at that time: counted inauspicious.
+2027-01-31 wd0: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Avoid -4.5 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Water hour helps you); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving house); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚戌.
     + Yellow Path day (青龙).
@@ -3005,31 +3031,31 @@
   [ziwei] Fair -1 best 03:00–05:00 (戊寅 hour: 貪狼 化祿)
     + the day stem 庚 turns 太陽 化祿 (gain), supporting the 田宅 Property palace.
     ! the day stem 庚 turns 天同 化忌 (obstacle) in your 子女 Children palace, whose stars your empty 田宅 Property palace borrows (借星).
-  [vedic] Avoid -2 best 09:38–12:31, clear of Rahu Kalam 16:50–18:17
+  [vedic] Fair 1 best 09:38–12:31, taking in Abhijit muhurta, clear of Rahu Kalam 16:50–18:17
     + Panchang at sunrise (06:45): Krishna Navami, Anuradha, Vriddhi yoga, Garaja karana.
     + The Moon is in Anuradha, a soft (Mridu) nakshatra, classically suited to this.
     + Chandra Bala: the Moon is 7th from your Moon, a strong Moon for you.
-    ! Krishna Navami is a Rikta (empty) tithi: avoided for auspicious starts.
-    ! Krishna Navami: late in the waning fortnight, weaker for weddings and house-warming.
+    ! Krishna Dashami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 
 ==================== en, daytime only false: ranked ====================
 
-2027-01-26 Excellent 40.7
+2027-01-26 Excellent 41.1
 2027-01-17 Excellent 40.5
+2027-01-08 Good 30.4
+2027-01-14 Good 30.3
 2027-01-20 Good 30.1
-2027-01-14 Fair 20.1
 2027-01-23 Fair 20
-2027-01-08 Fair 19.9
 2027-01-27 Fair 10
 2027-01-06 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
+2027-01-19 Fair 9.7
 
 ==================== th, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 3)
-  together: avoid -0.5, 2/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian -0.5×2, western 0]
+2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
+  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
   [bazi] Avoid -4 best 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
@@ -3074,17 +3100,16 @@
     + วันนี้ตกในตำหนักสุขภาพ (疾厄)ของคุณ ซึ่งหันหน้าเข้าหาหรือหนุนตำหนักบ้านที่ดิน (田宅)
     + ก้านวัน 庚 ทำให้ 太陽 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 庚 ทำให้ 天同 เป็น 化忌 (อุปสรรค) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -3
+  [vedic] Fair 0
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:41): กฤษณปักษ์ นวมี นักษัตรจิตรา โยคอติคัณฑะ กรณะครชะ
     + ดวงจันทร์อยู่นักษัตรจิตรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรสวาตี เวลา 19:00
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! กฤษณปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
-    ! กฤษณปักษ์ นวมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
-    ! โยคอติคัณฑะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! นักษัตรและดิถีเหมาะกับเรื่องนี้ แต่ช่วงที่ใช้ได้ของวันไม่มีฤกษ์ดีเลย
+    ! กฤษณปักษ์ ทศมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
   [bazi] Fair 1.5 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
@@ -3125,18 +3150,19 @@
   [ziwei] Fair -1 best 19:00–21:00 (ยาม 戊戌: 貪狼 化祿 และยามนี้อยู่ที่ตำหนักเดินทาง)
     + ก้านวัน 辛 ทำให้ 巨門 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 辛 ทำให้ 文昌 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -10 best 18:01–19:36 ไม่ตรงกับราหูกาล 09:31–10:56 และภัทรา
+  [vedic] Avoid -8
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:41): กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ
     + ดวงจันทร์อยู่นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรวิสาขา เวลา 20:50
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! กฤษณปักษ์ ทศมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–15:54: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-03 wd0: Avoid score -1.4 (agree 1, against 6)
-  together: avoid -1.43, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
+2027-01-03 wd0: Avoid score -1.3 (agree 1, against 5)
+  together: avoid -1.29, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
   [bazi] Avoid -99 best 15:00–17:00 (ยาม 戊申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่) · 17:00–19:00 (ยาม 己酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
     + เสาวัน 壬午
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
@@ -3176,16 +3202,18 @@
     + วันนี้ตกในตำหนักลูก (子女)ของคุณ ซึ่งหันหน้าเข้าหาหรือหนุนตำหนักบ้านที่ดิน (田宅)
     + ก้านวัน 壬 ทำให้ 天梁 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันตกที่ 天梁 ในตำหนักของวันเอง · มีดาวช่วย (右弼) อยู่ในตำหนักของวัน
-  [vedic] Avoid -2.5 best 18:02–21:00 ไม่ตรงกับราหูกาล 16:37–18:02
+  [vedic] Fair -0.5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ เอกาทศี นักษัตรวิสาขา โยคธฤติ กรณะพาลวะ
-    + ดวงจันทร์อยู่นักษัตรวิสาขา กลุ่มผสม (มิศระ)
-    + ย้ายเข้านักษัตรอนุราธา เวลา 23:07
-    + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
-    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! กฤษณปักษ์ เอกาทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
+    + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
+    + อยู่ตรงนี้ตั้งแต่ 23:07
+    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-04 wd1: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! นักษัตรและดิถีเหมาะกับเรื่องนี้ แต่ช่วงที่ใช้ได้ของวันไม่มีฤกษ์ดีเลย
+    ! กฤษณปักษ์ ทวาทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
+    ! โยคศูละในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
+2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Fair -1.2 best 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่) · 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 癸未
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
@@ -3220,16 +3248,16 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃, ไท้ส่วย 太歲, เดือน 二黑 และ 月破) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞 และ 歲破) · ทิศตะวันออก (เดือน 五黃)
   [ziwei] Avoid -2 best 11:00–13:00 (ยาม 戊午: 貪狼 化祿)
     ! ก้านวัน 癸 ทำให้ 貪狼 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -3.5 best 15:12–18:03 ไม่ตรงกับราหูกาล 08:07–09:32
+  [vedic] Fair 0 best 15:46–18:03 ไม่ตรงกับราหูกาล 08:07–09:32
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรเชษฐา เวลา 01:45
     + วันจันทร์ (โสมวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! กฤษณปักษ์ ทวาทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
-    ! โยคศูละตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! กฤษณปักษ์ ทวาทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
+    ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 5.5 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
@@ -3266,16 +3294,17 @@
     + ก้านวัน 甲 ทำให้ 廉貞 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 甲 ทำให้ 太陽 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักพี่น้อง (兄弟)
     ! โดยรวมเป็นวันที่ต้องระวัง: 化忌 (อุปสรรค) ของวันตกที่ 太陽 ในตำหนักของวันเอง
-  [vedic] Avoid -7
+  [vedic] Avoid -5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ ตรโยทศี นักษัตรเชษฐา โยคคัณฑะ กรณะครชะ
     + ย้ายเข้านักษัตรมูละ เวลา 04:37
     + ตาราพละ: สาธนะ (ความสำเร็จ) นับจากนักษัตรเกิดโรหิณีของคุณ ทำอะไรก็ได้ผล
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! กฤษณปักษ์ ตรโยทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! ดวงจันทร์อยู่นักษัตรเชษฐา กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
-    ! โยคคัณฑะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
 2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
   together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
   [bazi] Avoid -2.2 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
@@ -3317,13 +3346,13 @@
   [vedic] Avoid -99
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:43): กฤษณปักษ์ จตุรทศี นักษัตรมูละ โยควฤทธิ กรณะวิษฏิ
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! กฤษณปักษ์ จตุรทศี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! กฤษณปักษ์ จตุรทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–11:26: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-07 wd4: Avoid score -0.8 (agree 1, against 5)
   together: avoid -0.81, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -2×2, western 0] firm: bazi, thai, flyingstars, flyingstars, flyingstars, vedic, vedic
   [bazi] Avoid -99 best 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (明堂 (หอสว่าง)))
@@ -3368,20 +3397,20 @@
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:43): กฤษณปักษ์ อมาวสยา นักษัตรมูละ โยคธรุวะ กรณะจตุษปาท
     + ย้ายเข้านักษัตรปุรพาษาฒ เวลา 07:38
     + วันพฤหัสบดี (คุรุวาร) วันของดาวศุภเคราะห์
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! อมาวสยา (วันจันทร์ดับ) ไม่เริ่มเรื่องใหม่
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-08 wd5: Fair score 19.9 (agree 3, against 3)
-  together: split -0.11, 3/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.67] firm: vedic
+2027-01-08 wd5: Good score 30.4 (agree 3, against 2)
+  together: good 0.39, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
   [bazi] Good 5 best 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 丁亥
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุน้ำให้คุณ และชงกับกิ่งยามของคุณ (六冲)
-  [thai] Good 4
+  [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
     ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
@@ -3411,15 +3440,15 @@
     + ก้านวัน 丁 ทำให้ 天同 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันที่ 太陰 หนุนตำหนักของวัน · 化權 (อำนาจ) ที่ 天同 อยู่ในตำหนักของวัน · มีดาวช่วย (右弼) อยู่ในตำหนักของวัน
     ! ก้านวัน 丁 ทำให้ 巨門 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักสุขภาพ (疾厄)
-  [vedic] Avoid -99
+  [vedic] Fair 0
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:43): ศุกลปักษ์ ประติปทา นักษัตรปุรพาษาฒ โยควยาฆาตะ กรณะกิมสตุฆนะ
-    + ย้ายเข้านักษัตรอุตราษาฒ เวลา 10:43
+    + ดวงจันทร์อยู่นักษัตรอุตราษาฒ กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
+    + อยู่ตรงนี้ตั้งแต่ 10:43
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
-    + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
-    ! ดวงจันทร์อยู่นักษัตรปุรพาษาฒ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
-    ! โยควยาฆาตะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
+    + ตาราพละ: ปรมมิตระ (มิตรแท้) นับจากนักษัตรเกิดโรหิณีของคุณ ดีมาก
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! ฤกษ์ดีมีแค่ตั้งแต่ 21:14 น. เลือกวันอื่นสะดวกกว่า
+    ! จันทราษฏมะถึง 17:29 น. ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิด เริ่มหลังเวลานั้น
 2027-01-09 wd6: Avoid score -0.8 (agree 2, against 4)
   together: avoid -0.76, 3/5 agree [chinese -1×2, japanese 0, korean -1×2, thaiIndian -1×2, western 0.67] firm: bazi, thai, flyingstars, flyingstars
   [bazi] Avoid -99 best 17:00–19:00 (ยาม 辛酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
@@ -3459,14 +3488,14 @@
   [ziwei] Good 4 best 11:00–13:00 (ยาม 戊午: 貪狼 化祿)
     + ก้านวัน 戊 ทำให้ 貪狼 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันที่ 貪狼 หนุนตำหนักของวัน · มีดาวช่วย (文曲) อยู่ในตำหนักของวัน
-  [vedic] Fair 1.5 best 12:02–12:47 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 09:34–10:59
+  [vedic] Fair 0 best 12:02–12:47 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 09:34–10:59
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:43): ศุกลปักษ์ ทวิตียา นักษัตรอุตราษาฒ โยคหรรษณะ กรณะพาลวะ
     + ศุกลปักษ์ ทวิตียา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรอุตราษาฒ กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรศรวณะ เวลา 13:46
     + ตาราพละ: ปรมมิตระ (มิตรแท้) นับจากนักษัตรเกิดโรหิณีของคุณ ดีมาก
-    ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
 2027-01-10 wd0: Avoid score -0.9 (agree 3, against 4)
   together: avoid -0.9, 2/5 agree [chinese 0×2, japanese 0, korean -2×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, saju
   [bazi] Avoid -99 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับขึ้นบ้านใหม่) · 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (青龙 (มังกรเขียว)))
@@ -3505,16 +3534,17 @@
     + วันนี้ตกในตำหนักพี่น้อง (兄弟)ของคุณ ซึ่งหันหน้าเข้าหาหรือหนุนตำหนักบ้านที่ดิน (田宅)
     + ก้านวัน 己 ทำให้ 貪狼 เป็น 化權 (อำนาจ) ในตำหนักเดินทาง (遷移)ของคุณ
     + ก้านวัน 己 ทำให้ 天梁 เป็น 化科 (ชื่อเสียง) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -3.5 best 18:06–21:00 ไม่ตรงกับราหูกาล 16:41–18:06
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:44): ศุกลปักษ์ ทวิตียา นักษัตรศรวณะ โยควัชระ กรณะเกาลวะ
     + ศุกลปักษ์ ทวิตียา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรศรวณะ กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรธนิษฐา เวลา 16:42
-    ! โยควัชระตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-11 wd1: Avoid score -0.7 (agree 2, against 4)
-  together: avoid -0.72, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1×2, western 1.33] firm: bazi, thai, thai, flyingstars
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
+    ! โยควัชระในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
+2027-01-11 wd1: Avoid score -0.9 (agree 2, against 5)
+  together: avoid -0.89, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 1.33] firm: bazi, thai, thai, flyingstars
   [bazi] Avoid -99 best 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่) · 19:00–21:00 (ยาม 丙戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 庚寅
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
@@ -3553,7 +3583,7 @@
   [ziwei] Fair -1 best 11:00–13:00 (ยาม 壬午: 天梁 化祿 และยามนี้อยู่ที่ตำหนักเดินทาง)
     + ก้านวัน 庚 ทำให้ 太陽 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 庚 ทำให้ 天同 เป็น 化忌 (อุปสรรค) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Fair 2.5 best 09:35–10:58 ไม่ตรงกับราหูกาล 08:09–09:35
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:44): ศุกลปักษ์ ตฤตียา นักษัตรธนิษฐา โยคสิทธิ กรณะครชะ
     + ศุกลปักษ์ ตฤตียา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรธนิษฐา กลุ่มเคลื่อนไหว (จร)
@@ -3563,6 +3593,7 @@
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 10 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
 2027-01-12 wd2: Avoid score -1.1 (agree 0, against 4)
   together: avoid -1.13, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars, vedic
   [bazi] Avoid -99 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (金匮 (หีบทอง)))
@@ -3599,17 +3630,17 @@
   [ziwei] Fair -1 best 07:00–09:00 (ยาม 壬辰: 天梁 化祿)
     + ก้านวัน 辛 ทำให้ 巨門 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 辛 ทำให้ 文昌 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -99 best 19:42–21:00 ไม่ตรงกับราหูกาล 15:16–16:42 และภัทรา
+  [vedic] Avoid -99
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:44): ศุกลปักษ์ จตุรถี นักษัตรศตภิษัช โยควยตีปาตะ กรณะวิษฏิ
     + ดวงจันทร์อยู่นักษัตรศตภิษัช กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรปุรพภัทรบท เวลา 21:44
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 10 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! ศุกลปักษ์ จตุรถี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! โยควยตีปาตะ: หนึ่งในสองโยคร้ายใหญ่ (มหาปาตะ) ไม่ใช้หาฤกษ์เลย
     ! กรณะวิษฏิ (ภัทรา) 00:00–12:59: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-13 wd3: Avoid score -1.3 (agree 0, against 4)
   together: avoid -1.33, 3/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -99 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับย้ายบ้าน) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 17:00–19:00 (ยาม 己酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
@@ -3654,17 +3685,18 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃 และไท้ส่วย 太歲) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞, 歲破 และเดือน 二黑) · ทิศตะวันออกเฉียงใต้ (เดือน 五黃) · ทิศตะวันตกเฉียงใต้ (月破)
   [ziwei] Fair 2 best 07:00–09:00 (ยาม 甲辰: 廉貞 化祿 และยามนี้อยู่ที่ตำหนักเดินทาง)
     + ก้านวัน 壬 ทำให้ 天梁 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Fair -0.5
+  [vedic] Fair 0
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:44): ศุกลปักษ์ ปัญจมี นักษัตรปุรพภัทรบท โยควรียาน กรณะพาลวะ
-    + ศุกลปักษ์ ปัญจมี: ดิถีดี
-    + ย้ายเข้านักษัตรอุตรภัทรบท เวลา 23:35
+    + ดวงจันทร์อยู่นักษัตรอุตรภัทรบท กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
+    + อยู่ตรงนี้ตั้งแต่ 23:35
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
-    + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
-    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 10 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! ดวงจันทร์อยู่นักษัตรปุรพภัทรบท กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
+    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 11 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-14 wd4: Fair score 20.1 (agree 3, against 3)
-  together: split 0.06, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western 0.33]
+    ! นักษัตรและดิถีเหมาะกับเรื่องนี้ แต่ช่วงที่ใช้ได้ของวันไม่มีฤกษ์ดีเลย
+    ! โยคปริฆะในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
+2027-01-14 wd4: Good score 30.3 (agree 3, against 2)
+  together: good 0.33, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.33]
   [bazi] Excellent 7.3 best 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 癸巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
@@ -3698,16 +3730,16 @@
   [ziwei] Fair 1 best 11:00–13:00 (ยาม 戊午: 貪狼 化祿)
     + วันนี้ตกในตำหนักบ้านที่ดิน (田宅)ของคุณ (流日) ซึ่งเป็นตำหนักของเรื่องนี้
     ! ก้านวัน 癸 ทำให้ 貪狼 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -4.5 best 12:04–13:52 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 13:52–15:17
+  [vedic] Fair -0.5 best 12:04–13:52 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 13:52–15:17
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ษัษฐี นักษัตรอุตรภัทรบท โยคปริฆะ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรอุตรภัทรบท กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรเรวดี เวลา 00:49
     + วันพฤหัสบดี (คุรุวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 11 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! สงกรานต์ (ดวงอาทิตย์ย้ายราศีวันนี้) ตำราเลี่ยงในการหาฤกษ์
-    ! โยคปริฆะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! สงกรานต์ (ดวงอาทิตย์ย้ายราศีวันนี้) ตำราเลี่ยงในการหาฤกษ์
+    ! โยคปริฆะในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-15 wd5: Fair score 9.8 (agree 3, against 4)
   together: mixed -0.25, 1/5 agree [chinese 0.33×2, japanese -1, korean -1×2, thaiIndian 0×2, western 0.33] firm: thai
   [bazi] Fair 2.8 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
@@ -3748,7 +3780,7 @@
   [ziwei] Fair 2 best 07:00–09:00 (ยาม 戊辰: 貪狼 化祿)
     + ก้านวัน 甲 ทำให้ 廉貞 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 甲 ทำให้ 太陽 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักพี่น้อง (兄弟)
-  [vedic] Excellent 7.5 best 09:36–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
+  [vedic] Excellent 8.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ สัปตมี นักษัตรเรวดี โยคศิวะ กรณะวณิชะ
     + ศุกลปักษ์ สัปตมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรเรวดี กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
@@ -3797,7 +3829,7 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃 และไท้ส่วย 太歲) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞, 歲破 และเดือน 二黑) · ทิศตะวันออกเฉียงใต้ (เดือน 五黃) · ทิศตะวันตกเฉียงใต้ (月破)
   [ziwei] Fair 1 best 11:00–13:00 (ยาม 壬午: 天梁 化祿)
     + ก้านวัน 乙 ทำให้ 天梁 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -99 best 12:04–12:50 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 09:36–11:02
+  [vedic] Avoid -99
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ อัษฏมี นักษัตรอัศวินี โยคสิทธะ กรณะพวะ
     + ดวงจันทร์อยู่นักษัตรอัศวินี กลุ่มว่องไว (กษิประ)
     + ย้ายเข้านักษัตรภรณี เวลา 01:09
@@ -3844,15 +3876,16 @@
     + ก้านวัน 丙 ทำให้ 天同 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + ก้านวัน 丙 ทำให้ 文昌 เป็น 化科 (ชื่อเสียง) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 丙 ทำให้ 廉貞 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -4.5
+  [vedic] Avoid -6.5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ นวมี นักษัตรภรณี โยคสาธยะ กรณะเกาลวะ
     + ย้ายเข้านักษัตรกฤตติกา เวลา 00:12
     + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! ศุกลปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! ดวงจันทร์อยู่นักษัตรภรณี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-18 wd1: Avoid score -0.5 (agree 2, against 4)
-  together: avoid -0.5, 2/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.67] firm: bazi, thai, flyingstars
+2027-01-18 wd1: Avoid score -1 (agree 1, against 5)
+  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 13:00–15:00 (ยาม 丁未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 丁酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -3892,7 +3925,7 @@
     + ก้านวัน 丁 ทำให้ 天同 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     ! ก้านวัน 丁 ทำให้ 巨門 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักสุขภาพ (疾厄)
     ! โดยรวมเป็นวันที่ต้องระวัง: 化忌 (อุปสรรค) ของวันตกที่ 巨門 ในตำหนักของวันเอง · มีดาวช่วย (左輔) อยู่ในตำหนักของวัน · มีดาวร้าย (火星 地空) อยู่ในตำหนักของวัน
-  [vedic] Excellent 6.5 best 15:19–18:10 ไม่ตรงกับราหูกาล 08:11–09:36
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ทศมี นักษัตรกฤตติกา โยคศุภะ กรณะครชะ
     + ศุกลปักษ์ ทศมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรกฤตติกา กลุ่มผสม (มิศระ)
@@ -3901,8 +3934,9 @@
     + โยคศุภะ: โยคมงคล
     + ตาราพละ: ปรมมิตระ (มิตรแท้) นับจากนักษัตรเกิดโรหิณีของคุณ ดีมาก
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 1 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-2027-01-19 wd2: Avoid score -0.5 (agree 3, against 3)
-  together: avoid -0.47, 2/5 agree [chinese -1×2, japanese 0, korean 0×2, thaiIndian -0.5×2, western 0.67] firm: bazi, thai, flyingstars
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
+2027-01-19 wd2: Fair score 9.7 (agree 3, against 3)
+  together: mixed -0.27, 3/5 agree [chinese -1×2, japanese 0, korean 0×2, thaiIndian 0×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99
     + เสาวัน 戊戌
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
@@ -3936,12 +3970,12 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃 และไท้ส่วย 太歲) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞, 歲破 และเดือน 二黑) · ทิศตะวันออกเฉียงใต้ (เดือน 五黃) · ทิศตะวันตกเฉียงใต้ (月破)
   [ziwei] Good 3 best 13:00–15:00 (ยาม 己未: 貪狼 化權, 天梁 化科 และยามนี้อยู่ที่ตำหนักบ้านที่ดิน)
     + ก้านวัน 戊 ทำให้ 貪狼 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Good 5 best 11:02–12:28 ไม่ตรงกับราหูกาล 15:20–16:45 และภัทรา
+  [vedic] Excellent 6 best 11:02–12:28 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 15:20–16:45 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ เอกาทศี นักษัตรโรหิณี โยคศุกละ กรณะวิษฏิ
-    + ศุกลปักษ์ เอกาทศี: ดิถีดี
+    + ศุกลปักษ์ ทวาทศี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรโรหิณี กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรมฤคศิรา เวลา 20:24
-    + โยคศุกละ: โยคมงคล
+    + โยคพรหมะ: โยคมงคล
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 1 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:19: อย่าจัดงานมงคลช่วงนั้น
@@ -3987,14 +4021,13 @@
     + ก้านวัน 己 ทำให้ 貪狼 เป็น 化權 (อำนาจ) ในตำหนักเดินทาง (遷移)ของคุณ
     + ก้านวัน 己 ทำให้ 天梁 เป็น 化科 (ชื่อเสียง) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化科 (ชื่อเสียง) ที่ 天梁 อยู่ในตำหนักของวัน · มีดาวช่วย (右弼) อยู่ในตำหนักของวัน
-  [vedic] Excellent 8.5 best 07:00–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
+  [vedic] Excellent 7.5 best 07:00–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ตรโยทศี นักษัตรมฤคศิรา โยคอินทระ กรณะเกาลวะ
     + ศุกลปักษ์ ตรโยทศี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรมฤคศิรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอารทรา เวลา 17:47
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
-    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 1 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
 2027-01-21 wd4: Avoid score -1 (agree 1, against 5)
   together: avoid -1, 4/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian -1×2, western 0.67] firm: bazi, ninestar, flyingstars, flyingstars, vedic
   [bazi] Avoid -99 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน)
@@ -4042,8 +4075,8 @@
     ! ดวงจันทร์อยู่นักษัตรอารทรา กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! โยคไวธฤติ: หนึ่งในสองโยคร้ายใหญ่ (มหาปาตะ) ไม่ใช้หาฤกษ์เลย
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-2027-01-22 wd5: Avoid score -0.7 (agree 2, against 3)
-  together: avoid -0.71, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 0.5×2, western 0.67] firm: bazi, bazi, saju, flyingstars
+2027-01-22 wd5: Avoid score -1 (agree 1, against 4)
+  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian -0.5×2, western 0.67] firm: bazi, bazi, saju, flyingstars
   [bazi] Avoid -99
     + เสาวัน 辛丑
     + ดาวฤกษ์ประจำวัน 娄 เป็นดาวดี
@@ -4085,7 +4118,7 @@
     + ก้านวัน 辛 ทำให้ 巨門 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันที่ 巨門 หนุนตำหนักของวัน · 化權 (อำนาจ) ที่ 太陽 อยู่ในตำหนักของวัน
     ! ก้านวัน 辛 ทำให้ 文昌 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Good 3 best 09:37–11:03 ไม่ตรงกับราหูกาล 11:03–12:29 และภัทรา
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ปูรณิมา นักษัตรปุนัพสุ โยควิษกัมภะ กรณะวิษฏิ
     + ศุกลปักษ์ ปูรณิมา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรปุนัพสุ กลุ่มเคลื่อนไหว (จร)
@@ -4093,7 +4126,8 @@
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! โยควิษกัมภะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
+    ! โยควิษกัมภะในช่วงนั้น นับเป็นโยคไม่ดี
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:08: อย่าจัดงานมงคลช่วงนั้น
 2027-01-23 wd6: Fair score 20 (agree 2, against 3)
   together: split -0.05, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
@@ -4132,11 +4166,12 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃 และไท้ส่วย 太歲) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞, 歲破 และเดือน 二黑) · ทิศตะวันออกเฉียงใต้ (เดือน 五黃) · ทิศตะวันตกเฉียงใต้ (月破)
   [ziwei] Fair 2 best 15:00–17:00 (ยาม 戊申: 貪狼 化祿)
     + ก้านวัน 壬 ทำให้ 天梁 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -2 best 08:11–09:01 ไม่ตรงกับราหูกาล 09:37–11:03
+  [vedic] Avoid -4
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ ประติปทา นักษัตรปุษยะ โยคปรีติ กรณะเกาลวะ
     + ดวงจันทร์อยู่นักษัตรปุษยะ กลุ่มว่องไว (กษิประ)
     + ย้ายเข้านักษัตรอาศเลษา เวลา 09:01
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-24 wd0: Avoid score -1.4 (agree 0, against 7)
@@ -4184,8 +4219,8 @@
     ! ดวงจันทร์อยู่นักษัตรมาฆะ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-25 wd1: Avoid score -0.6 (agree 2, against 4)
-  together: avoid -0.62, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1×2, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
+  together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
   [bazi] Avoid -5.5 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
@@ -4224,17 +4259,18 @@
     + ก้านวัน 甲 ทำให้ 廉貞 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันที่ 廉貞 หนุนตำหนักของวัน · 化權 (อำนาจ) ที่ 破軍 อยู่ในตำหนักของวัน · มีดาวช่วย (天魁) อยู่ในตำหนักของวัน
     ! ก้านวัน 甲 ทำให้ 太陽 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักพี่น้อง (兄弟)
-  [vedic] Fair 0.5
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ ตฤตียา นักษัตรปุรพผลคุนี โยคโศภนะ กรณะวิษฏิ
     + กฤษณปักษ์ ตฤตียา: ดิถีดี
     + ย้ายเข้านักษัตรอุตรผลคุนี เวลา 02:33
     + วันจันทร์ (โสมวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! ดวงจันทร์อยู่นักษัตรปุรพผลคุนี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:41: อย่าจัดงานมงคลช่วงนั้น
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-26 wd2: Excellent score 40.7 (agree 4, against 2)
-  together: veryGood 0.72, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -1.5×2, western 0] firm: thai
+2027-01-26 wd2: Excellent score 41.1 (agree 5, against 1)
+  together: veryGood 1.06, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
   [bazi] Good 5.5 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 乙巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
@@ -4270,15 +4306,14 @@
     + วันนี้ตกในตำหนักบ้านที่ดิน (田宅)ของคุณ (流日) ซึ่งเป็นตำหนักของเรื่องนี้
     + ก้านวัน 乙 ทำให้ 天梁 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化權 (อำนาจ) ที่ 天梁 อยู่ในตำหนักของวัน · มีดาวช่วย (祿存) อยู่ในตำหนักของวัน
-  [vedic] Avoid -2 best 11:04–12:30 ไม่ตรงกับราหูกาล 15:22–16:48
+  [vedic] Good 4 best 11:04–12:30 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 15:22–16:48
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ จตุรถี นักษัตรอุตรผลคุนี โยคอติคัณฑะ กรณะพาลวะ
+    + กฤษณปักษ์ ปัญจมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรอุตรผลคุนี กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรหัสตะ เวลา 01:36
     + ตาราพละ: ปรมมิตระ (มิตรแท้) นับจากนักษัตรเกิดโรหิณีของคุณ ดีมาก
-    ! กฤษณปักษ์ จตุรถี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
-    ! โยคอติคัณฑะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
+    ! โยคอติคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
 2027-01-27 wd3: Fair score 10 (agree 2, against 2)
   together: mixed 0, 2/5 agree [chinese -0.33×2, japanese -1, korean 0×2, thaiIndian 0.5×2, western 0.67]
   [bazi] Avoid -2.7 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน)
@@ -4320,15 +4355,16 @@
     + ก้านวัน 丙 ทำให้ 天同 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + ก้านวัน 丙 ทำให้ 文昌 เป็น 化科 (ชื่อเสียง) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 丙 ทำให้ 廉貞 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Fair 0 best 16:49–18:15 ไม่ตรงกับราหูกาล 12:30–13:56
+  [vedic] Fair 0
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ ษัษฐี นักษัตรหัสตะ โยคสุกรรมา กรณะครชะ
-    + ดวงจันทร์อยู่นักษัตรหัสตะ กลุ่มว่องไว (กษิประ)
-    + ย้ายเข้านักษัตรจิตรา เวลา 01:26
+    + ดวงจันทร์อยู่นักษัตรจิตรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
+    + อยู่ตรงนี้ตั้งแต่ 01:26
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
+    + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
+    ! ฤกษ์ดีมีแค่ตั้งแต่ 01:26 น. ของเช้าวันถัดไป เลือกวันอื่นสะดวกกว่า
     ! กฤษณปักษ์ ษัษฐี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
-    ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
-2027-01-28 wd4: Avoid score -0.9 (agree 1, against 3)
-  together: avoid -0.94, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 0.5×2, western 0] firm: bazi, saju, flyingstars
+2027-01-28 wd4: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 1×2, western 0] firm: bazi, saju, flyingstars
   [bazi] Avoid -99 best 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 丁未
     + ดาวฤกษ์ประจำวัน 井 เป็นดาวดี
@@ -4370,13 +4406,14 @@
     + ก้านวัน 丁 ทำให้ 天同 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันตกที่ 太陰 ในตำหนักของวันเอง
     ! ก้านวัน 丁 ทำให้ 巨門 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักสุขภาพ (疾厄)
-  [vedic] Good 3.5 best 17:22–19:49 ไม่ตรงกับราหูกาล 13:57–15:23 และภัทรา
+  [vedic] Excellent 7.5 best 17:22–18:16 ไม่ตรงกับราหูกาล 13:57–15:23 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ สัปตมี นักษัตรจิตรา โยคธฤติ กรณะวิษฏิ
     + กฤษณปักษ์ สัปตมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรจิตรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรสวาตี เวลา 02:03
     + วันพฤหัสบดี (คุรุวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
+    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! กฤษณปักษ์ สัปตมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! กรณะวิษฏิ (ภัทรา) 00:00–17:22: อย่าจัดงานมงคลช่วงนั้น
 2027-01-29 wd5: Avoid score -0.6 (agree 2, against 4)
@@ -4423,14 +4460,15 @@
     + วันนี้ตกในตำหนักเดินทาง (遷移)ของคุณ (流日) ซึ่งเป็นตำหนักของเรื่องนี้
     + ก้านวัน 戊 ทำให้ 貪狼 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันตกที่ 貪狼 ในตำหนักของวันเอง · มีดาวช่วย (文昌) อยู่ในตำหนักของวัน
-  [vedic] Avoid -2.5 best 09:38–11:04 ไม่ตรงกับราหูกาล 11:04–12:31
+  [vedic] Avoid -4.5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ อัษฏมี นักษัตรสวาตี โยคศูละ กรณะพาลวะ
     + ดวงจันทร์อยู่นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรวิสาขา เวลา 03:24
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! กฤษณปักษ์ อัษฏมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
-    ! โยคศูละตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
+    ! โยคศูละในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
 2027-01-30 wd6: Avoid score -1 (agree 1, against 5)
   together: avoid -1, 3/5 agree [chinese -1×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
@@ -4475,18 +4513,19 @@
     + วันนี้ตกในตำหนักสุขภาพ (疾厄)ของคุณ ซึ่งหันหน้าเข้าหาหรือหนุนตำหนักบ้านที่ดิน (田宅)
     + ก้านวัน 己 ทำให้ 貪狼 เป็น 化權 (อำนาจ) ในตำหนักเดินทาง (遷移)ของคุณ
     + ก้านวัน 己 ทำให้ 天梁 เป็น 化科 (ชื่อเสียง) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -4
+  [vedic] Avoid -6
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ นวมี นักษัตรวิสาขา โยคคัณฑะ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรวิสาขา กลุ่มผสม (มิศระ)
     + ย้ายเข้านักษัตรอนุราธา เวลา 05:25
     + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! กฤษณปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! กฤษณปักษ์ นวมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
-    ! โยคคัณฑะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-2027-01-31 wd0: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
+2027-01-31 wd0: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Avoid -4.5 best 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚戌
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
@@ -4519,31 +4558,31 @@
   [ziwei] Fair -1 best 11:00–13:00 (ยาม 壬午: 天梁 化祿)
     + ก้านวัน 庚 ทำให้ 太陽 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 庚 ทำให้ 天同 เป็น 化忌 (อุปสรรค) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -2 best 09:38–12:31 ไม่ตรงกับราหูกาล 16:50–18:17
+  [vedic] Fair 1 best 09:38–12:31 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 16:50–18:17
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ นวมี นักษัตรอนุราธา โยควฤทธิ กรณะครชะ
     + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! กฤษณปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
-    ! กฤษณปักษ์ นวมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
+    ! กฤษณปักษ์ ทศมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 
 ==================== th, daytime only true: ranked ====================
 
-2027-01-26 Excellent 40.7
+2027-01-26 Excellent 41.1
 2027-01-17 Excellent 40.5
+2027-01-08 Good 30.4
+2027-01-14 Good 30.3
 2027-01-20 Good 30.1
-2027-01-14 Fair 20.1
 2027-01-23 Fair 20
-2027-01-08 Fair 19.9
 2027-01-27 Fair 10
 2027-01-06 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
+2027-01-19 Fair 9.7
 
 ==================== th, daytime only false ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 3)
-  together: avoid -0.5, 2/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian -0.5×2, western 0]
+2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
+  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
   [bazi] Avoid -4 best 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
@@ -4588,17 +4627,16 @@
     + วันนี้ตกในตำหนักสุขภาพ (疾厄)ของคุณ ซึ่งหันหน้าเข้าหาหรือหนุนตำหนักบ้านที่ดิน (田宅)
     + ก้านวัน 庚 ทำให้ 太陽 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 庚 ทำให้ 天同 เป็น 化忌 (อุปสรรค) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -3
+  [vedic] Fair 0
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:41): กฤษณปักษ์ นวมี นักษัตรจิตรา โยคอติคัณฑะ กรณะครชะ
     + ดวงจันทร์อยู่นักษัตรจิตรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรสวาตี เวลา 19:00
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! กฤษณปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
-    ! กฤษณปักษ์ นวมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
-    ! โยคอติคัณฑะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! นักษัตรและดิถีเหมาะกับเรื่องนี้ แต่ช่วงที่ใช้ได้ของวันไม่มีฤกษ์ดีเลย
+    ! กฤษณปักษ์ ทศมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
   [bazi] Fair 1.5 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
@@ -4639,18 +4677,19 @@
   [ziwei] Fair -1 best 19:00–21:00 (ยาม 戊戌: 貪狼 化祿 และยามนี้อยู่ที่ตำหนักเดินทาง)
     + ก้านวัน 辛 ทำให้ 巨門 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 辛 ทำให้ 文昌 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -10 best 15:54–16:36 ไม่ตรงกับราหูกาล 09:31–10:56 และภัทรา
+  [vedic] Avoid -8
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:41): กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ
     + ดวงจันทร์อยู่นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรวิสาขา เวลา 20:50
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! กฤษณปักษ์ ทศมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–15:54: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-03 wd0: Avoid score -1.4 (agree 1, against 6)
-  together: avoid -1.43, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
+2027-01-03 wd0: Avoid score -1.3 (agree 1, against 5)
+  together: avoid -1.29, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
   [bazi] Avoid -99 best 05:00–07:00 (ยาม 癸卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุไม้ช่วยคุณ) · 15:00–17:00 (ยาม 戊申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่) · 17:00–19:00 (ยาม 己酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
     + เสาวัน 壬午
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
@@ -4689,16 +4728,18 @@
     + วันนี้ตกในตำหนักลูก (子女)ของคุณ ซึ่งหันหน้าเข้าหาหรือหนุนตำหนักบ้านที่ดิน (田宅)
     + ก้านวัน 壬 ทำให้ 天梁 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันตกที่ 天梁 ในตำหนักของวันเอง · มีดาวช่วย (右弼) อยู่ในตำหนักของวัน
-  [vedic] Avoid -2.5 best 09:32–12:22 ไม่ตรงกับราหูกาล 16:37–18:02
+  [vedic] Fair -0.5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ เอกาทศี นักษัตรวิสาขา โยคธฤติ กรณะพาลวะ
-    + ดวงจันทร์อยู่นักษัตรวิสาขา กลุ่มผสม (มิศระ)
-    + ย้ายเข้านักษัตรอนุราธา เวลา 23:07
-    + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
-    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! กฤษณปักษ์ เอกาทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
+    + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
+    + อยู่ตรงนี้ตั้งแต่ 23:07
+    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-04 wd1: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! นักษัตรและดิถีเหมาะกับเรื่องนี้ แต่ช่วงที่ใช้ได้ของวันไม่มีฤกษ์ดีเลย
+    ! กฤษณปักษ์ ทวาทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
+    ! โยคศูละในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
+2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Fair -1.2 best 05:00–07:00 (ยาม 乙卯: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 03:00–05:00 (ยาม 甲寅: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุไม้ช่วยคุณ) · 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 癸未
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
@@ -4733,16 +4774,16 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃, ไท้ส่วย 太歲, เดือน 二黑 และ 月破) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞 และ 歲破) · ทิศตะวันออก (เดือน 五黃)
   [ziwei] Avoid -2 best 00:00–01:00 (ยาม 壬子: 天梁 化祿)
     ! ก้านวัน 癸 ทำให้ 貪狼 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -3.5 best 15:12–18:03 ไม่ตรงกับราหูกาล 08:07–09:32
+  [vedic] Fair 0 best 15:46–18:03 ไม่ตรงกับราหูกาล 08:07–09:32
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรเชษฐา เวลา 01:45
     + วันจันทร์ (โสมวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! กฤษณปักษ์ ทวาทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
-    ! โยคศูละตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! กฤษณปักษ์ ทวาทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
+    ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 5.5 best 23:00–24:00 (ยาม 丙子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
@@ -4779,16 +4820,17 @@
     + ก้านวัน 甲 ทำให้ 廉貞 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 甲 ทำให้ 太陽 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักพี่น้อง (兄弟)
     ! โดยรวมเป็นวันที่ต้องระวัง: 化忌 (อุปสรรค) ของวันตกที่ 太陽 ในตำหนักของวันเอง
-  [vedic] Avoid -7
+  [vedic] Avoid -5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:42): กฤษณปักษ์ ตรโยทศี นักษัตรเชษฐา โยคคัณฑะ กรณะครชะ
     + ย้ายเข้านักษัตรมูละ เวลา 04:37
     + ตาราพละ: สาธนะ (ความสำเร็จ) นับจากนักษัตรเกิดโรหิณีของคุณ ทำอะไรก็ได้ผล
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! กฤษณปักษ์ ตรโยทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! ดวงจันทร์อยู่นักษัตรเชษฐา กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
-    ! โยคคัณฑะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
 2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
   together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
   [bazi] Avoid -2.2 best 00:00–01:00 (ยาม 丙子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุไม้ช่วยคุณ) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน)
@@ -4830,13 +4872,13 @@
   [vedic] Avoid -99
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:43): กฤษณปักษ์ จตุรทศี นักษัตรมูละ โยควฤทธิ กรณะวิษฏิ
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! กฤษณปักษ์ จตุรทศี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! กฤษณปักษ์ จตุรทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–11:26: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-07 wd4: Avoid score -0.8 (agree 1, against 5)
   together: avoid -0.81, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -2×2, western 0] firm: bazi, thai, flyingstars, flyingstars, flyingstars, vedic, vedic
   [bazi] Avoid -99 best 21:00–23:00 (ยาม 己亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (明堂 (หอสว่าง)))
@@ -4881,20 +4923,20 @@
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:43): กฤษณปักษ์ อมาวสยา นักษัตรมูละ โยคธรุวะ กรณะจตุษปาท
     + ย้ายเข้านักษัตรปุรพาษาฒ เวลา 07:38
     + วันพฤหัสบดี (คุรุวาร) วันของดาวศุภเคราะห์
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! อมาวสยา (วันจันทร์ดับ) ไม่เริ่มเรื่องใหม่
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-08 wd5: Fair score 19.9 (agree 3, against 3)
-  together: split -0.11, 3/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.67] firm: vedic
+2027-01-08 wd5: Good score 30.4 (agree 3, against 2)
+  together: good 0.39, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 1×2, western -0.67]
   [bazi] Good 5 best 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
     + เสาวัน 丁亥
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษ, กิ่งดินธาตุน้ำให้คุณ และชงกับกิ่งยามของคุณ (六冲)
-  [thai] Good 4
+  [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
     ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
@@ -4924,15 +4966,15 @@
     + ก้านวัน 丁 ทำให้ 天同 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันที่ 太陰 หนุนตำหนักของวัน · 化權 (อำนาจ) ที่ 天同 อยู่ในตำหนักของวัน · มีดาวช่วย (右弼) อยู่ในตำหนักของวัน
     ! ก้านวัน 丁 ทำให้ 巨門 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักสุขภาพ (疾厄)
-  [vedic] Avoid -99
+  [vedic] Fair 0 best 21:14–22:49 ไม่ตรงกับราหูกาล 10:59–12:24
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:43): ศุกลปักษ์ ประติปทา นักษัตรปุรพาษาฒ โยควยาฆาตะ กรณะกิมสตุฆนะ
-    + ย้ายเข้านักษัตรอุตราษาฒ เวลา 10:43
+    + ดวงจันทร์อยู่นักษัตรอุตราษาฒ กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
+    + อยู่ตรงนี้ตั้งแต่ 10:43
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
-    + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
-    ! ดวงจันทร์อยู่นักษัตรปุรพาษาฒ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
-    ! โยควยาฆาตะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
+    + ตาราพละ: ปรมมิตระ (มิตรแท้) นับจากนักษัตรเกิดโรหิณีของคุณ ดีมาก
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! จันทราษฏมะถึง 17:29 น. ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิด เริ่มหลังเวลานั้น
+    ! ฤกษ์ดีมีแค่ตั้งแต่ 21:14 น. เลือกวันอื่นสะดวกกว่า
 2027-01-09 wd6: Avoid score -0.8 (agree 2, against 4)
   together: avoid -0.76, 3/5 agree [chinese -1×2, japanese 0, korean -1×2, thaiIndian -1×2, western 0.67] firm: bazi, thai, flyingstars, flyingstars
   [bazi] Avoid -99 best 05:00–07:00 (ยาม 乙卯: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 辛酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
@@ -4972,14 +5014,14 @@
   [ziwei] Good 4 best 00:00–01:00 (ยาม 壬子: 天梁 化祿)
     + ก้านวัน 戊 ทำให้ 貪狼 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันที่ 貪狼 หนุนตำหนักของวัน · มีดาวช่วย (文曲) อยู่ในตำหนักของวัน
-  [vedic] Fair 1.5 best 12:02–12:47 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 09:34–10:59
+  [vedic] Fair 0 best 12:02–12:47 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 09:34–10:59
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:43): ศุกลปักษ์ ทวิตียา นักษัตรอุตราษาฒ โยคหรรษณะ กรณะพาลวะ
     + ศุกลปักษ์ ทวิตียา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรอุตราษาฒ กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรศรวณะ เวลา 13:46
     + ตาราพละ: ปรมมิตระ (มิตรแท้) นับจากนักษัตรเกิดโรหิณีของคุณ ดีมาก
-    ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
 2027-01-10 wd0: Avoid score -0.9 (agree 3, against 4)
   together: avoid -0.9, 2/5 agree [chinese 0×2, japanese 0, korean -2×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, saju
   [bazi] Avoid -99 best 21:00–23:00 (ยาม 乙亥: ยามทางเหลือง (明堂 (หอสว่าง)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุไม้ช่วยคุณ) · 05:00–07:00 (ยาม 丁卯: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และยามธาตุไม้ช่วยคุณ)
@@ -5018,16 +5060,17 @@
     + วันนี้ตกในตำหนักพี่น้อง (兄弟)ของคุณ ซึ่งหันหน้าเข้าหาหรือหนุนตำหนักบ้านที่ดิน (田宅)
     + ก้านวัน 己 ทำให้ 貪狼 เป็น 化權 (อำนาจ) ในตำหนักเดินทาง (遷移)ของคุณ
     + ก้านวัน 己 ทำให้ 天梁 เป็น 化科 (ชื่อเสียง) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -3.5 best 09:34–12:25 ไม่ตรงกับราหูกาล 16:41–18:06
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:44): ศุกลปักษ์ ทวิตียา นักษัตรศรวณะ โยควัชระ กรณะเกาลวะ
     + ศุกลปักษ์ ทวิตียา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรศรวณะ กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรธนิษฐา เวลา 16:42
-    ! โยควัชระตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-11 wd1: Avoid score -0.7 (agree 2, against 4)
-  together: avoid -0.72, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1×2, western 1.33] firm: bazi, thai, thai, flyingstars
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
+    ! โยควัชระในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
+2027-01-11 wd1: Avoid score -0.9 (agree 2, against 5)
+  together: avoid -0.89, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 1.33] firm: bazi, thai, thai, flyingstars
   [bazi] Avoid -99 best 00:00–01:00 (ยาม 丙子: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุน้ำช่วยคุณ) · 23:00–24:00 (ยาม 戊子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 庚寅
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
@@ -5066,7 +5109,7 @@
   [ziwei] Fair -1 best 05:00–07:00 (ยาม 己卯: 貪狼 化權, 天梁 化科 และยามนี้อยู่ที่ตำหนักบ้านที่ดิน)
     + ก้านวัน 庚 ทำให้ 太陽 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 庚 ทำให้ 天同 เป็น 化忌 (อุปสรรค) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Fair 2.5 best 06:44–08:09 ไม่ตรงกับราหูกาล 08:09–09:35
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:44): ศุกลปักษ์ ตฤตียา นักษัตรธนิษฐา โยคสิทธิ กรณะครชะ
     + ศุกลปักษ์ ตฤตียา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรธนิษฐา กลุ่มเคลื่อนไหว (จร)
@@ -5076,6 +5119,7 @@
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 10 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
 2027-01-12 wd2: Avoid score -1.1 (agree 0, against 4)
   together: avoid -1.13, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars, vedic
   [bazi] Avoid -99 best 05:00–07:00 (ยาม 辛卯: ยามทางเหลือง (明堂 (หอสว่าง)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุไม้ช่วยคุณ) · 00:00–01:00 (ยาม 戊子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 庚寅: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุไม้ช่วยคุณ)
@@ -5117,12 +5161,12 @@
     + ดวงจันทร์อยู่นักษัตรศตภิษัช กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรปุรพภัทรบท เวลา 21:44
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 10 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! ศุกลปักษ์ จตุรถี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! โยควยตีปาตะ: หนึ่งในสองโยคร้ายใหญ่ (มหาปาตะ) ไม่ใช้หาฤกษ์เลย
     ! กรณะวิษฏิ (ภัทรา) 00:00–12:59: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-    ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-13 wd3: Avoid score -1.3 (agree 0, against 4)
   together: avoid -1.33, 3/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -99 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับย้ายบ้าน)
@@ -5167,17 +5211,18 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃 และไท้ส่วย 太歲) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞, 歲破 และเดือน 二黑) · ทิศตะวันออกเฉียงใต้ (เดือน 五黃) · ทิศตะวันตกเฉียงใต้ (月破)
   [ziwei] Fair 2 best 23:00–24:00 (ยาม 壬子: 天梁 化祿 และยามนี้อยู่ที่ตำหนักบ้านที่ดิน)
     + ก้านวัน 壬 ทำให้ 天梁 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Fair -0.5
+  [vedic] Fair 0
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:44): ศุกลปักษ์ ปัญจมี นักษัตรปุรพภัทรบท โยควรียาน กรณะพาลวะ
-    + ศุกลปักษ์ ปัญจมี: ดิถีดี
-    + ย้ายเข้านักษัตรอุตรภัทรบท เวลา 23:35
+    + ดวงจันทร์อยู่นักษัตรอุตรภัทรบท กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
+    + อยู่ตรงนี้ตั้งแต่ 23:35
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
-    + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
-    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 10 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! ดวงจันทร์อยู่นักษัตรปุรพภัทรบท กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
+    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 11 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
-2027-01-14 wd4: Fair score 20.1 (agree 3, against 3)
-  together: split 0.06, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western 0.33]
+    ! นักษัตรและดิถีเหมาะกับเรื่องนี้ แต่ช่วงที่ใช้ได้ของวันไม่มีฤกษ์ดีเลย
+    ! โยคปริฆะในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
+2027-01-14 wd4: Good score 30.3 (agree 3, against 2)
+  together: good 0.33, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.33]
   [bazi] Excellent 7.3 best 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 癸巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
@@ -5211,16 +5256,16 @@
   [ziwei] Fair 1 best 00:00–01:00 (ยาม 壬子: 天梁 化祿 และยามนี้อยู่ที่ตำหนักบ้านที่ดิน)
     + วันนี้ตกในตำหนักบ้านที่ดิน (田宅)ของคุณ (流日) ซึ่งเป็นตำหนักของเรื่องนี้
     ! ก้านวัน 癸 ทำให้ 貪狼 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -4.5 best 12:04–13:52 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 13:52–15:17
+  [vedic] Fair -0.5 best 12:04–13:52 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 13:52–15:17
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ษัษฐี นักษัตรอุตรภัทรบท โยคปริฆะ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรอุตรภัทรบท กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรเรวดี เวลา 00:49
     + วันพฤหัสบดี (คุรุวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 11 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! สงกรานต์ (ดวงอาทิตย์ย้ายราศีวันนี้) ตำราเลี่ยงในการหาฤกษ์
-    ! โยคปริฆะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
+    ! สงกรานต์ (ดวงอาทิตย์ย้ายราศีวันนี้) ตำราเลี่ยงในการหาฤกษ์
+    ! โยคปริฆะในช่วงนั้น นับเป็นโยคไม่ดี
+    ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-15 wd5: Fair score 9.8 (agree 3, against 4)
   together: mixed -0.25, 1/5 agree [chinese 0.33×2, japanese -1, korean -1×2, thaiIndian 0×2, western 0.33] firm: thai
   [bazi] Fair 2.8 best 05:00–07:00 (ยาม 丁卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว))) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)))
@@ -5261,7 +5306,7 @@
   [ziwei] Fair 2 best 21:00–23:00 (ยาม 乙亥: 天梁 化權 และยามนี้อยู่ที่ตำหนักบ้านที่ดิน)
     + ก้านวัน 甲 ทำให้ 廉貞 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 甲 ทำให้ 太陽 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักพี่น้อง (兄弟)
-  [vedic] Excellent 7.5 best 09:36–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
+  [vedic] Excellent 8.5 best 09:47–11:01 ไม่ตรงกับราหูกาล 11:01–12:27 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ สัปตมี นักษัตรเรวดี โยคศิวะ กรณะวณิชะ
     + ศุกลปักษ์ สัปตมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรเรวดี กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
@@ -5310,7 +5355,7 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃 และไท้ส่วย 太歲) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞, 歲破 และเดือน 二黑) · ทิศตะวันออกเฉียงใต้ (เดือน 五黃) · ทิศตะวันตกเฉียงใต้ (月破)
   [ziwei] Fair 1 best 23:00–24:00 (ยาม 戊子: 貪狼 化祿 และยามนี้อยู่ที่ตำหนักเดินทาง)
     + ก้านวัน 乙 ทำให้ 天梁 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -99 best 12:04–12:50 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 09:36–11:02
+  [vedic] Avoid -99
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ อัษฏมี นักษัตรอัศวินี โยคสิทธะ กรณะพวะ
     + ดวงจันทร์อยู่นักษัตรอัศวินี กลุ่มว่องไว (กษิประ)
     + ย้ายเข้านักษัตรภรณี เวลา 01:09
@@ -5357,15 +5402,16 @@
     + ก้านวัน 丙 ทำให้ 天同 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + ก้านวัน 丙 ทำให้ 文昌 เป็น 化科 (ชื่อเสียง) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 丙 ทำให้ 廉貞 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Avoid -4.5
+  [vedic] Avoid -6.5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ นวมี นักษัตรภรณี โยคสาธยะ กรณะเกาลวะ
     + ย้ายเข้านักษัตรกฤตติกา เวลา 00:12
     + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! ศุกลปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! ดวงจันทร์อยู่นักษัตรภรณี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-18 wd1: Avoid score -0.5 (agree 2, against 4)
-  together: avoid -0.5, 2/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian 0×2, western 0.67] firm: bazi, thai, flyingstars
+2027-01-18 wd1: Avoid score -1 (agree 1, against 5)
+  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 13:00–15:00 (ยาม 丁未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 丁酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -5405,7 +5451,7 @@
     + ก้านวัน 丁 ทำให้ 天同 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     ! ก้านวัน 丁 ทำให้ 巨門 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักสุขภาพ (疾厄)
     ! โดยรวมเป็นวันที่ต้องระวัง: 化忌 (อุปสรรค) ของวันตกที่ 巨門 ในตำหนักของวันเอง · มีดาวช่วย (左輔) อยู่ในตำหนักของวัน · มีดาวร้าย (火星 地空) อยู่ในตำหนักของวัน
-  [vedic] Excellent 6.5 best 15:19–18:10 ไม่ตรงกับราหูกาล 08:11–09:36
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ทศมี นักษัตรกฤตติกา โยคศุภะ กรณะครชะ
     + ศุกลปักษ์ ทศมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรกฤตติกา กลุ่มผสม (มิศระ)
@@ -5414,8 +5460,9 @@
     + โยคศุภะ: โยคมงคล
     + ตาราพละ: ปรมมิตระ (มิตรแท้) นับจากนักษัตรเกิดโรหิณีของคุณ ดีมาก
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 1 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-2027-01-19 wd2: Avoid score -0.5 (agree 3, against 3)
-  together: avoid -0.47, 2/5 agree [chinese -1×2, japanese 0, korean 0×2, thaiIndian -0.5×2, western 0.67] firm: bazi, thai, flyingstars
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
+2027-01-19 wd2: Fair score 9.7 (agree 3, against 3)
+  together: mixed -0.27, 3/5 agree [chinese -1×2, japanese 0, korean 0×2, thaiIndian 0×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 21:00–23:00 (ยาม 癸亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ)
     + เสาวัน 戊戌
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
@@ -5449,12 +5496,12 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃 และไท้ส่วย 太歲) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞, 歲破 และเดือน 二黑) · ทิศตะวันออกเฉียงใต้ (เดือน 五黃) · ทิศตะวันตกเฉียงใต้ (月破)
   [ziwei] Good 3 best 13:00–15:00 (ยาม 己未: 貪狼 化權, 天梁 化科 และยามนี้อยู่ที่ตำหนักบ้านที่ดิน)
     + ก้านวัน 戊 ทำให้ 貪狼 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Good 5 best 11:02–12:28 ไม่ตรงกับราหูกาล 15:20–16:45 และภัทรา
+  [vedic] Excellent 6 best 11:02–12:28 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 15:20–16:45 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ เอกาทศี นักษัตรโรหิณี โยคศุกละ กรณะวิษฏิ
-    + ศุกลปักษ์ เอกาทศี: ดิถีดี
+    + ศุกลปักษ์ ทวาทศี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรโรหิณี กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรมฤคศิรา เวลา 20:24
-    + โยคศุกละ: โยคมงคล
+    + โยคพรหมะ: โยคมงคล
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 1 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:19: อย่าจัดงานมงคลช่วงนั้น
@@ -5500,14 +5547,13 @@
     + ก้านวัน 己 ทำให้ 貪狼 เป็น 化權 (อำนาจ) ในตำหนักเดินทาง (遷移)ของคุณ
     + ก้านวัน 己 ทำให้ 天梁 เป็น 化科 (ชื่อเสียง) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化科 (ชื่อเสียง) ที่ 天梁 อยู่ในตำหนักของวัน · มีดาวช่วย (右弼) อยู่ในตำหนักของวัน
-  [vedic] Excellent 8.5 best 06:45–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
+  [vedic] Excellent 7.5 best 06:45–08:11 ไม่ตรงกับราหูกาล 12:28–13:54
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ตรโยทศี นักษัตรมฤคศิรา โยคอินทระ กรณะเกาลวะ
     + ศุกลปักษ์ ตรโยทศี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรมฤคศิรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรอารทรา เวลา 17:47
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
-    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 1 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
 2027-01-21 wd4: Avoid score -1 (agree 1, against 5)
   together: avoid -1, 4/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian -1×2, western 0.67] firm: bazi, ninestar, flyingstars, flyingstars, vedic
   [bazi] Avoid -99 best 05:00–07:00 (ยาม 己卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุไม้ช่วยคุณ) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับขึ้นบ้านใหม่) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน)
@@ -5555,8 +5601,8 @@
     ! ดวงจันทร์อยู่นักษัตรอารทรา กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! โยคไวธฤติ: หนึ่งในสองโยคร้ายใหญ่ (มหาปาตะ) ไม่ใช้หาฤกษ์เลย
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-2027-01-22 wd5: Avoid score -0.7 (agree 2, against 3)
-  together: avoid -0.71, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 0.5×2, western 0.67] firm: bazi, bazi, saju, flyingstars
+2027-01-22 wd5: Avoid score -1 (agree 1, against 4)
+  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian -0.5×2, western 0.67] firm: bazi, bazi, saju, flyingstars
   [bazi] Avoid -99 best 05:00–07:00 (ยาม 辛卯: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุไม้ช่วยคุณ) · 03:00–05:00 (ยาม 庚寅: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 己亥: ยามทางเหลือง (明堂 (หอสว่าง)) และยามธาตุน้ำช่วยคุณ)
     + เสาวัน 辛丑
     + ดาวฤกษ์ประจำวัน 娄 เป็นดาวดี
@@ -5598,7 +5644,7 @@
     + ก้านวัน 辛 ทำให้ 巨門 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันที่ 巨門 หนุนตำหนักของวัน · 化權 (อำนาจ) ที่ 太陽 อยู่ในตำหนักของวัน
     ! ก้านวัน 辛 ทำให้ 文昌 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Good 3 best 09:37–11:03 ไม่ตรงกับราหูกาล 11:03–12:29 และภัทรา
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): ศุกลปักษ์ ปูรณิมา นักษัตรปุนัพสุ โยควิษกัมภะ กรณะวิษฏิ
     + ศุกลปักษ์ ปูรณิมา: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรปุนัพสุ กลุ่มเคลื่อนไหว (จร)
@@ -5606,7 +5652,8 @@
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! โยควิษกัมภะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
+    ! โยควิษกัมภะในช่วงนั้น นับเป็นโยคไม่ดี
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:08: อย่าจัดงานมงคลช่วงนั้น
 2027-01-23 wd6: Fair score 20 (agree 2, against 3)
   together: split -0.05, 2/5 agree [chinese 1×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
@@ -5645,11 +5692,12 @@
     ! อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ทิศใต้ (ปี 五黃 และไท้ส่วย 太歲) · ทิศตะวันตกเฉียงเหนือ (ปี 二黑) · ทิศเหนือ (ปี 三煞, 歲破 และเดือน 二黑) · ทิศตะวันออกเฉียงใต้ (เดือน 五黃) · ทิศตะวันตกเฉียงใต้ (月破)
   [ziwei] Fair 2 best 03:00–05:00 (ยาม 壬寅: 天梁 化祿)
     + ก้านวัน 壬 ทำให้ 天梁 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -2 best 08:11–09:01 ไม่ตรงกับราหูกาล 09:37–11:03
+  [vedic] Avoid -4
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ ประติปทา นักษัตรปุษยะ โยคปรีติ กรณะเกาลวะ
     + ดวงจันทร์อยู่นักษัตรปุษยะ กลุ่มว่องไว (กษิประ)
     + ย้ายเข้านักษัตรอาศเลษา เวลา 09:01
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-24 wd0: Avoid score -1.4 (agree 0, against 7)
@@ -5697,8 +5745,8 @@
     ! ดวงจันทร์อยู่นักษัตรมาฆะ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-25 wd1: Avoid score -0.6 (agree 2, against 4)
-  together: avoid -0.62, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1×2, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
+  together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
   [bazi] Avoid -5.5 best 21:00–23:00 (ยาม 乙亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
@@ -5737,17 +5785,18 @@
     + ก้านวัน 甲 ทำให้ 廉貞 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันที่ 廉貞 หนุนตำหนักของวัน · 化權 (อำนาจ) ที่ 破軍 อยู่ในตำหนักของวัน · มีดาวช่วย (天魁) อยู่ในตำหนักของวัน
     ! ก้านวัน 甲 ทำให้ 太陽 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักพี่น้อง (兄弟)
-  [vedic] Fair 0.5
+  [vedic] Avoid -2
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ ตฤตียา นักษัตรปุรพผลคุนี โยคโศภนะ กรณะวิษฏิ
     + กฤษณปักษ์ ตฤตียา: ดิถีดี
     + ย้ายเข้านักษัตรอุตรผลคุนี เวลา 02:33
     + วันจันทร์ (โสมวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! ดวงจันทร์อยู่นักษัตรปุรพผลคุนี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:41: อย่าจัดงานมงคลช่วงนั้น
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-26 wd2: Excellent score 40.7 (agree 4, against 2)
-  together: veryGood 0.72, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -1.5×2, western 0] firm: thai
+2027-01-26 wd2: Excellent score 41.1 (agree 5, against 1)
+  together: veryGood 1.06, 2/5 agree [chinese 1.67×2, japanese 0, korean 2×2, thaiIndian -0.5×2, western 0] firm: thai
   [bazi] Good 5.5 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 乙巳
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
@@ -5783,15 +5832,14 @@
     + วันนี้ตกในตำหนักบ้านที่ดิน (田宅)ของคุณ (流日) ซึ่งเป็นตำหนักของเรื่องนี้
     + ก้านวัน 乙 ทำให้ 天梁 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化權 (อำนาจ) ที่ 天梁 อยู่ในตำหนักของวัน · มีดาวช่วย (祿存) อยู่ในตำหนักของวัน
-  [vedic] Avoid -2 best 11:04–12:30 ไม่ตรงกับราหูกาล 15:22–16:48
+  [vedic] Good 4 best 11:04–12:30 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 15:22–16:48
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ จตุรถี นักษัตรอุตรผลคุนี โยคอติคัณฑะ กรณะพาลวะ
+    + กฤษณปักษ์ ปัญจมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรอุตรผลคุนี กลุ่มคงที่ (ธรุวะ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรหัสตะ เวลา 01:36
     + ตาราพละ: ปรมมิตระ (มิตรแท้) นับจากนักษัตรเกิดโรหิณีของคุณ ดีมาก
-    ! กฤษณปักษ์ จตุรถี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
-    ! โยคอติคัณฑะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
+    ! โยคอติคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
 2027-01-27 wd3: Fair score 10 (agree 2, against 2)
   together: mixed 0, 2/5 agree [chinese -0.33×2, japanese -1, korean 0×2, thaiIndian 0.5×2, western 0.67]
   [bazi] Avoid -2.7 best 05:00–07:00 (ยาม 辛卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับย้ายบ้าน)
@@ -5833,15 +5881,16 @@
     + ก้านวัน 丙 ทำให้ 天同 เป็น 化祿 (ลาภ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + ก้านวัน 丙 ทำให้ 文昌 เป็น 化科 (ชื่อเสียง) ในตำหนักเดินทาง (遷移)ของคุณ
     ! ก้านวัน 丙 ทำให้ 廉貞 เป็น 化忌 (อุปสรรค) ในตำหนักเดินทาง (遷移)ของคุณ
-  [vedic] Fair 0 best 06:45–08:12 ไม่ตรงกับราหูกาล 12:30–13:56
+  [vedic] Fair 0
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ ษัษฐี นักษัตรหัสตะ โยคสุกรรมา กรณะครชะ
-    + ดวงจันทร์อยู่นักษัตรหัสตะ กลุ่มว่องไว (กษิประ)
-    + ย้ายเข้านักษัตรจิตรา เวลา 01:26
+    + ดวงจันทร์อยู่นักษัตรจิตรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
+    + อยู่ตรงนี้ตั้งแต่ 01:26
     + วันพุธ (พุธวาร) วันของดาวศุภเคราะห์
+    + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
+    ! ฤกษ์ดีมีแค่ตั้งแต่ 01:26 น. ของเช้าวันถัดไป เลือกวันอื่นสะดวกกว่า
     ! กฤษณปักษ์ ษัษฐี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
-    ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
-2027-01-28 wd4: Avoid score -0.9 (agree 1, against 3)
-  together: avoid -0.94, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 0.5×2, western 0] firm: bazi, saju, flyingstars
+2027-01-28 wd4: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -1.33×2, japanese 0, korean -2×2, thaiIndian 1×2, western 0] firm: bazi, saju, flyingstars
   [bazi] Avoid -99 best 05:00–07:00 (ยาม 癸卯: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุไม้ช่วยคุณ) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 丁未
     + ดาวฤกษ์ประจำวัน 井 เป็นดาวดี
@@ -5883,13 +5932,14 @@
     + ก้านวัน 丁 ทำให้ 天同 เป็น 化權 (อำนาจ) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันตกที่ 太陰 ในตำหนักของวันเอง
     ! ก้านวัน 丁 ทำให้ 巨門 เป็น 化忌 (อุปสรรค) กระทบตำหนักบ้านที่ดิน (田宅)จากตำหนักสุขภาพ (疾厄)
-  [vedic] Good 3.5 best 17:22–18:16 ไม่ตรงกับราหูกาล 13:57–15:23 และภัทรา
+  [vedic] Excellent 7.5 best 17:22–18:16 ไม่ตรงกับราหูกาล 13:57–15:23 และภัทรา
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ สัปตมี นักษัตรจิตรา โยคธฤติ กรณะวิษฏิ
     + กฤษณปักษ์ สัปตมี: ดิถีดี
     + ดวงจันทร์อยู่นักษัตรจิตรา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + ย้ายเข้านักษัตรสวาตี เวลา 02:03
     + วันพฤหัสบดี (คุรุวาร) วันของดาวศุภเคราะห์
     + ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี
+    + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! กฤษณปักษ์ สัปตมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! กรณะวิษฏิ (ภัทรา) 00:00–17:22: อย่าจัดงานมงคลช่วงนั้น
 2027-01-29 wd5: Avoid score -0.6 (agree 2, against 4)
@@ -5936,14 +5986,15 @@
     + วันนี้ตกในตำหนักเดินทาง (遷移)ของคุณ (流日) ซึ่งเป็นตำหนักของเรื่องนี้
     + ก้านวัน 戊 ทำให้ 貪狼 เป็น 化祿 (ลาภ) ในตำหนักเดินทาง (遷移)ของคุณ
     + โดยรวมเป็นวันดี: 化祿 (ลาภ) ของวันตกที่ 貪狼 ในตำหนักของวันเอง · มีดาวช่วย (文昌) อยู่ในตำหนักของวัน
-  [vedic] Avoid -2.5 best 09:38–11:04 ไม่ตรงกับราหูกาล 11:04–12:31
+  [vedic] Avoid -4.5
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ อัษฏมี นักษัตรสวาตี โยคศูละ กรณะพาลวะ
     + ดวงจันทร์อยู่นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)
     + ย้ายเข้านักษัตรวิสาขา เวลา 03:24
     + วันศุกร์ (ศุกรวาร) วันของดาวศุภเคราะห์
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! กฤษณปักษ์ อัษฏมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
-    ! โยคศูละตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
+    ! โยคศูละในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
 2027-01-30 wd6: Avoid score -1 (agree 1, against 5)
   together: avoid -1, 3/5 agree [chinese -1×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
@@ -5988,18 +6039,19 @@
     + วันนี้ตกในตำหนักสุขภาพ (疾厄)ของคุณ ซึ่งหันหน้าเข้าหาหรือหนุนตำหนักบ้านที่ดิน (田宅)
     + ก้านวัน 己 ทำให้ 貪狼 เป็น 化權 (อำนาจ) ในตำหนักเดินทาง (遷移)ของคุณ
     + ก้านวัน 己 ทำให้ 天梁 เป็น 化科 (ชื่อเสียง) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -4
+  [vedic] Avoid -6
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ นวมี นักษัตรวิสาขา โยคคัณฑะ กรณะไตติละ
     + ดวงจันทร์อยู่นักษัตรวิสาขา กลุ่มผสม (มิศระ)
     + ย้ายเข้านักษัตรอนุราธา เวลา 05:25
     + ตาราพละ: เกษมะ (ความผาสุก) นับจากนักษัตรเกิดโรหิณีของคุณ ราบรื่นและสบายใจ
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
+    ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! กฤษณปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! กฤษณปักษ์ นวมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
-    ! โยคคัณฑะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-2027-01-31 wd0: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
+2027-01-31 wd0: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Avoid -4.5 best 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับย้ายบ้าน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚戌
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
@@ -6032,23 +6084,23 @@
   [ziwei] Fair -1 best 03:00–05:00 (ยาม 戊寅: 貪狼 化祿)
     + ก้านวัน 庚 ทำให้ 太陽 เป็น 化祿 (ลาภ) หนุนตำหนักบ้านที่ดิน (田宅)
     ! ก้านวัน 庚 ทำให้ 天同 เป็น 化忌 (อุปสรรค) ในตำหนักลูก (子女)ของคุณ ให้ตำหนักบ้านที่ดิน (田宅)ที่ว่างอยู่ยืมดาว (借星)
-  [vedic] Avoid -2 best 09:38–12:31 ไม่ตรงกับราหูกาล 16:50–18:17
+  [vedic] Fair 1 best 09:38–12:31 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 16:50–18:17
     + ปัญจางค์ตอนอาทิตย์ขึ้น (06:45): กฤษณปักษ์ นวมี นักษัตรอนุราธา โยควฤทธิ กรณะครชะ
     + ดวงจันทร์อยู่นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ) ตำราว่าเหมาะกับเรื่องนี้
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 7 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
-    ! กฤษณปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
-    ! กฤษณปักษ์ นวมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
+    ! กฤษณปักษ์ ทศมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 
 ==================== th, daytime only false: ranked ====================
 
-2027-01-26 Excellent 40.7
+2027-01-26 Excellent 41.1
 2027-01-17 Excellent 40.5
+2027-01-08 Good 30.4
+2027-01-14 Good 30.3
 2027-01-20 Good 30.1
-2027-01-14 Fair 20.1
 2027-01-23 Fair 20
-2027-01-08 Fair 19.9
 2027-01-27 Fair 10
 2027-01-06 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
+2027-01-19 Fair 9.7

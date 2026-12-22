@@ -1701,7 +1701,7 @@ arts:
   },
   {
     "art": "vedic",
-    "best": "19:27–21:00, clear of Rahu Kalam 15:02–16:27",
+    "best": "10:48–12:12, taking in Abhijit muhurta, clear of Rahu Kalam 15:02–16:27",
     "grade": "Good",
     "reasons": [
       "Panchang at sunrise (06:33): Shukla Shashthi, Dhanishtha, Harshana yoga, Kaulava karana.",
@@ -1783,14 +1783,36 @@ arts:
         "label": "Udveg choghadiya (anxiety)",
         "note": "anxiety: avoided for new work",
         "rating": "poor",
-        "to": 563,
+        "to": 529,
         "use": {
           "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
           "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
         }
       },
       {
+        "from": 529,
+        "label": "Dur Muhurta",
+        "note": "an unlucky fifteenth of the daylight: no new starts",
+        "rating": "poor",
+        "to": 563,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
         "from": 563,
+        "label": "Yamaganda + Dur Muhurta",
+        "note": "Yama's period: no new starts",
+        "rating": "poor",
+        "to": 574,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 574,
         "label": "Yamaganda",
         "note": "Yama's period: no new starts",
         "rating": "poor",
@@ -1911,7 +1933,7 @@ arts:
         }
       }
     ],
-    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
+    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
     "warnings": [
       "Tuesday (Mars): a harsh weekday for auspicious starts."
     ]
@@ -2349,12 +2371,13 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 to 6
  –13:00 (戊午 hour: 貪狼 化祿) A good day in general: the day's 化
  祿 (gain) lands on 破軍 in the day's own palace\; the day's 化忌 (obs
  tacle) on 貪狼 presses on the day's palace\; helpful stars (天魁) sit 
- in the day's palace.\nIndian: Good. Best time 19:27–21:00\, clear of Rah
- u Kalam 15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhan
- ishtha\, Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a mov
- able (Chara) nakshatra\, classically suited to this. It moves into Shatabh
- isha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious start
- s.\n\nA tradition to reflect on\, not a promise of how things will go.
+ in the day's palace.\nIndian: Good. Best time 10:48–12:12\, taking in Ab
+ hijit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06
+ :33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The M
+ oon is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to
+  this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh 
+ weekday for auspicious starts.\n\nA tradition to reflect on\, not a promis
+ e of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-1136@destiny-atlas
@@ -2388,12 +2411,13 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 to 8
  –13:00 (戊午 hour: 貪狼 化祿) A good day in general: the day's 化
  祿 (gain) lands on 破軍 in the day's own palace\; the day's 化忌 (obs
  tacle) on 貪狼 presses on the day's palace\; helpful stars (天魁) sit 
- in the day's palace.\nIndian: Good. Best time 19:27–21:00\, clear of Rah
- u Kalam 15:02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhan
- ishtha\, Harshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a mov
- able (Chara) nakshatra\, classically suited to this. It moves into Shatabh
- isha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious start
- s.\n\nA tradition to reflect on\, not a promise of how things will go.
+ in the day's palace.\nIndian: Good. Best time 10:48–12:12\, taking in Ab
+ hijit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06
+ :33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The M
+ oon is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to
+  this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh 
+ weekday for auspicious starts.\n\nA tradition to reflect on\, not a promis
+ e of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -4100,7 +4124,7 @@ arts:
   },
   {
     "art": "vedic",
-    "best": "19:27–21:00 ไม่ตรงกับราหูกาล 15:02–16:27",
+    "best": "10:48–12:12 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 15:02–16:27",
     "grade": "Good",
     "reasons": [
       "ปัญจางค์ตอนอาทิตย์ขึ้น (06:33): ศุกลปักษ์ ษัษฐี นักษัตรธนิษฐา โยคหรรษณะ กรณะเกาลวะ",
@@ -4182,14 +4206,36 @@ arts:
         "label": "โจฆฑิยะอุทเวค (ความกังวล)",
         "note": "อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่",
         "rating": "poor",
-        "to": 563,
+        "to": 529,
         "use": {
           "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
           "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
         }
       },
       {
+        "from": 529,
+        "label": "ทุรมุหูรตะ",
+        "note": "ช่วงไม่ดีหนึ่งในสิบห้าส่วนของกลางวัน ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
+        "to": 563,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
         "from": 563,
+        "label": "ยมคัณฑะ + ทุรมุหูรตะ",
+        "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
+        "to": 574,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 574,
         "label": "ยมคัณฑะ",
         "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
@@ -4310,7 +4356,7 @@ arts:
         }
       }
     ],
-    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
+    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
     "warnings": [
       "วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล"
     ]
@@ -4723,26 +4769,24 @@ now: {
   "weekday": 2
 }
 verdict: {
-  "against": 2,
+  "against": 3,
   "agree": 3,
   "grade": "Good",
-  "score": 30.3
+  "score": 30.2
 }
 combined slots:
-  00:00-00:12 fair 2 of 8 arts say good, 3 say it needs care good 2-2 poor 3-3
-  00:12-01:16 poor 1 of 8 arts say good, 3 say it needs care good 1-1 poor 3-3
+  00:00-01:16 poor 1 of 8 arts say good, 3 say it needs care good 1-1 poor 3-3
   01:16-01:47 fair 2 of 8 arts say good, 3 say it needs care good 2-2 poor 3-3
-  01:47-02:19 good 3 of 8 arts say good, 2 say it needs care good 3-3 poor 2-2
-  02:19-03:00 fair 2 of 8 arts say good, 2 say it needs care good 2-2 poor 2-2
-  03:00-04:58 good 5 to 6 of 8 arts say good, 1 to 2 say it needs care good 5-6 poor 1-2
-  04:58-05:20 fair 3 to 4 of 8 arts say good, 2 say it needs care good 3-4 poor 2-2
+  01:47-02:19 good 2 of 8 arts say good, 2 say it needs care good 2-2 poor 2-2
+  02:19-03:00 fair 1 of 8 arts say good, 2 say it needs care good 1-1 poor 2-2
+  03:00-04:26 good 4 to 5 of 8 arts say good, 1 say it needs care good 4-5 poor 1-1
+  04:26-05:20 fair 3 to 4 of 8 arts say good, 2 say it needs care good 3-4 poor 2-2
   05:20-07:00 good 3 to 4 of 8 arts say good, 0 to 2 say it needs care good 3-4 poor 0-2
   07:00-09:20 fair 2 of 8 arts say good, 3 to 4 say it needs care good 2-2 poor 3-4
-  09:20-10:48 poor 2 of 8 arts say good, 5 say it needs care good 2-2 poor 5-5
-  10:48-11:00 fair 3 of 8 arts say good, 4 say it needs care good 3-3 poor 4-4
+  09:20-11:00 poor 2 of 8 arts say good, 4 to 5 say it needs care good 2-2 poor 4-5
   11:00-17:52 good 3 to 7 of 8 arts say good, 1 to 4 say it needs care good 3-7 poor 1-4
   17:52-18:56 poor 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
-  18:56-00:00 good 3 to 8 of 8 arts say good, 0 to 3 say it needs care good 3-8 poor 0-3
+  18:56-00:00 good 3 to 7 of 8 arts say good, 0 to 3 say it needs care good 3-7 poor 0-3
 here: 11:00-17:52 good
 next good: 11:00-17:52 3 to 7 of 8 arts say good, 1 to 4 say it needs care
 arts:
@@ -6421,8 +6465,7 @@ arts:
   },
   {
     "art": "vedic",
-    "best": "10:48–12:12, clear of Rahu Kalam 15:02–16:27",
-    "grade": "Fair",
+    "grade": "Avoid",
     "reasons": [
       "Panchang at sunrise (06:33): Shukla Shashthi, Dhanishtha, Harshana yoga, Kaulava karana.",
       "The Moon is in Dhanishtha, a movable (Chara) nakshatra.",
@@ -6430,17 +6473,17 @@ arts:
       "Tara Bala: Sampat (wealth) from your birth star Rohini, favours gains and good news.",
       "Chandra Bala: the Moon is 10th from your Moon, a strong Moon for you."
     ],
-    "score": 1.5,
+    "score": -2,
     "slots": [
       {
         "from": 0,
         "label": "Labh choghadiya (gain), Monday's night",
-        "note": "gain, good for business and study",
-        "rating": "good",
+        "note": "a good period, but the Moon's nakshatra is not one for this",
+        "rating": "fair",
         "to": 12,
         "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -6457,23 +6500,23 @@ arts:
       {
         "from": 107,
         "label": "Shubh choghadiya (auspicious), Monday's night",
-        "note": "auspicious, good for ceremonies and starts",
-        "rating": "good",
+        "note": "a good period, but the Moon's nakshatra is not one for this",
+        "rating": "fair",
         "to": 203,
         "use": {
-          "en": "A lucky period: good for weddings, ceremonies and starting good work.",
-          "th": "ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
         "from": 203,
         "label": "Amrit choghadiya (nectar), Monday's night",
-        "note": "the best choghadiya, good for all work",
-        "rating": "good",
+        "note": "a good period, but the Moon's nakshatra is not one for this",
+        "rating": "fair",
         "to": 298,
         "use": {
-          "en": "The best kind of period: good for everything.",
-          "th": "ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -6503,14 +6546,36 @@ arts:
         "label": "Udveg choghadiya (anxiety)",
         "note": "anxiety: avoided for new work",
         "rating": "poor",
-        "to": 563,
+        "to": 529,
         "use": {
           "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
           "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
         }
       },
       {
+        "from": 529,
+        "label": "Dur Muhurta",
+        "note": "an unlucky fifteenth of the daylight: no new starts",
+        "rating": "poor",
+        "to": 563,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
         "from": 563,
+        "label": "Yamaganda + Dur Muhurta",
+        "note": "Yama's period: no new starts",
+        "rating": "poor",
+        "to": 574,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 574,
         "label": "Yamaganda",
         "note": "Yama's period: no new starts",
         "rating": "poor",
@@ -6523,23 +6588,23 @@ arts:
       {
         "from": 648,
         "label": "Labh choghadiya (gain)",
-        "note": "gain, good for business and study",
-        "rating": "good",
+        "note": "a good period, but the Moon's nakshatra is not one for this",
+        "rating": "fair",
         "to": 710,
         "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
         "from": 710,
         "label": "Abhijit muhurta",
-        "note": "the victorious midday muhurta, good for any start",
-        "rating": "good",
+        "note": "a good period, but the Moon's nakshatra is not one for this",
+        "rating": "fair",
         "to": 732,
         "use": {
-          "en": "The winning hour around local noon: good for starting almost anything.",
-          "th": "ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -6600,12 +6665,12 @@ arts:
       {
         "from": 1167,
         "label": "Labh choghadiya (gain), night",
-        "note": "gain, good for business and study",
-        "rating": "good",
+        "note": "a good period, but in a yoga not used for weddings",
+        "rating": "fair",
         "to": 1262,
         "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -6622,17 +6687,18 @@ arts:
       {
         "from": 1358,
         "label": "Shubh choghadiya (auspicious), night",
-        "note": "auspicious, good for ceremonies and starts",
-        "rating": "good",
+        "note": "a good period, but in a yoga not used for weddings",
+        "rating": "fair",
         "to": 1440,
         "use": {
-          "en": "A lucky period: good for weddings, ceremonies and starting good work.",
-          "th": "ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       }
     ],
-    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
+    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
     "warnings": [
+      "At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.",
       "Tuesday (Mars): a harsh weekday for auspicious starts."
     ]
   }
@@ -7077,12 +7143,12 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 to 7 of 8 arts say
  ds on 破軍 in the day's own palace\; the day's 化忌 (obstacle) on 貪
  狼 presses on the day's palace\; helpful stars (天魁) sit in the day's 
  palace. Watch: the day stem 癸 turns 貪狼 化忌 (obstacle)\, pressing 
- on the 夫妻 Spouse palace from 遷移 Travel.\nIndian: Mixed. Best time 
- 10:48–12:12\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06
- :33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The M
- oon is in Dhanishtha\, a movable (Chara) nakshatra. It moves into Shatabhi
- sha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious starts
- .\n\nA tradition to reflect on\, not a promise of how things will go.
+ on the 夫妻 Spouse palace from 遷移 Travel.\nIndian: Needs care. Panch
+ ang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kau
+ lava karana. The Moon is in Dhanishtha\, a movable (Chara) nakshatra. It m
+ oves into Shatabhisha at 13:23. Watch: At no time of the day do the naksha
+ tra\, tithi\, yoga and karana all allow this for a full hour.\n\nA traditi
+ on to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-wedding-today-1136@destiny-atlas
@@ -7090,7 +7156,7 @@ DTSTAMP:20261215T050000Z
 DTSTART:20261215T115600Z
 DTEND:20261215T170000Z
 SUMMARY:Wedding: good time
-DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 to 8 of 8 arts say
+DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 to 7 of 8 arts say
   good\, 0 to 3 say it needs care. Times are for Bangkok.\n\nChinese: Needs
   care. Best time 21:00–23:00 (癸亥 hour: Yellow Path hour (天德)\, s
  uits Wedding\, Water hour helps you)\; 23:00–24:00 (甲子 hour: Yellow 
@@ -7124,12 +7190,12 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 to 8 of 8 arts say
  ds on 破軍 in the day's own palace\; the day's 化忌 (obstacle) on 貪
  狼 presses on the day's palace\; helpful stars (天魁) sit in the day's 
  palace. Watch: the day stem 癸 turns 貪狼 化忌 (obstacle)\, pressing 
- on the 夫妻 Spouse palace from 遷移 Travel.\nIndian: Mixed. Best time 
- 10:48–12:12\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06
- :33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The M
- oon is in Dhanishtha\, a movable (Chara) nakshatra. It moves into Shatabhi
- sha at 13:23. Watch: Tuesday (Mars): a harsh weekday for auspicious starts
- .\n\nA tradition to reflect on\, not a promise of how things will go.
+ on the 夫妻 Spouse palace from 遷移 Travel.\nIndian: Needs care. Panch
+ ang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kau
+ lava karana. The Moon is in Dhanishtha\, a movable (Chara) nakshatra. It m
+ oves into Shatabhisha at 13:23. Watch: At no time of the day do the naksha
+ tra\, tithi\, yoga and karana all allow this for a full hour.\n\nA traditi
+ on to reflect on\, not a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -7147,26 +7213,24 @@ now: {
   "weekday": 2
 }
 verdict: {
-  "against": 2,
+  "against": 3,
   "agree": 3,
   "grade": "Good",
-  "score": 30.3
+  "score": 30.2
 }
 combined slots:
-  00:00-00:12 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
-  00:12-01:16 poor 1 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 1-1 poor 3-3
+  00:00-01:16 poor 1 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 1-1 poor 3-3
   01:16-01:47 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
-  01:47-02:19 good 3 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 3-3 poor 2-2
-  02:19-03:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
-  03:00-04:58 good 5 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าต้องระวัง good 5-6 poor 1-2
-  04:58-05:20 fair 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 3-4 poor 2-2
+  01:47-02:19 good 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  02:19-03:00 fair 1 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 1-1 poor 2-2
+  03:00-04:26 good 4 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ศาสตร์ว่าต้องระวัง good 4-5 poor 1-1
+  04:26-05:20 fair 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 3-4 poor 2-2
   05:20-07:00 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าต้องระวัง good 3-4 poor 0-2
   07:00-09:20 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-4
-  09:20-10:48 poor 2 จาก 8 ศาสตร์ว่าดี อีก 5 ศาสตร์ว่าต้องระวัง good 2-2 poor 5-5
-  10:48-11:00 fair 3 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 3-3 poor 4-4
+  09:20-11:00 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ถึง 5 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-5
   11:00-17:52 good 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 4 ศาสตร์ว่าต้องระวัง good 3-7 poor 1-4
   17:52-18:56 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
-  18:56-00:00 good 3 ถึง 8 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-8 poor 0-3
+  18:56-00:00 good 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-7 poor 0-3
 here: 11:00-17:52 good
 next good: 11:00-17:52 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 4 ศาสตร์ว่าต้องระวัง
 arts:
@@ -8845,8 +8909,7 @@ arts:
   },
   {
     "art": "vedic",
-    "best": "10:48–12:12 ไม่ตรงกับราหูกาล 15:02–16:27",
-    "grade": "Fair",
+    "grade": "Avoid",
     "reasons": [
       "ปัญจางค์ตอนอาทิตย์ขึ้น (06:33): ศุกลปักษ์ ษัษฐี นักษัตรธนิษฐา โยคหรรษณะ กรณะเกาลวะ",
       "ดวงจันทร์อยู่นักษัตรธนิษฐา กลุ่มเคลื่อนไหว (จร)",
@@ -8854,17 +8917,17 @@ arts:
       "ตาราพละ: สัมปัต (ทรัพย์) นับจากนักษัตรเกิดโรหิณีของคุณ ดีเรื่องเงินและข่าวดี",
       "จันทรพละ: ดวงจันทร์อยู่ราศีที่ 10 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ"
     ],
-    "score": 1.5,
+    "score": -2,
     "slots": [
       {
         "from": 0,
         "label": "โจฆฑิยะลาภ (ได้ลาภ) กลางคืนของวันจันทร์",
-        "note": "ได้ผลดีเรื่องธุรกิจและการเรียน",
-        "rating": "good",
+        "note": "ช่วงเวลาดี แต่นักษัตรไม่ใช่กลุ่มที่ใช้กับเรื่องนี้",
+        "rating": "fair",
         "to": 12,
         "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -8881,23 +8944,23 @@ arts:
       {
         "from": 107,
         "label": "โจฆฑิยะศุภ (มงคล) กลางคืนของวันจันทร์",
-        "note": "เหมาะกับงานพิธีและการเริ่มเรื่องใหม่",
-        "rating": "good",
+        "note": "ช่วงเวลาดี แต่นักษัตรไม่ใช่กลุ่มที่ใช้กับเรื่องนี้",
+        "rating": "fair",
         "to": 203,
         "use": {
-          "en": "A lucky period: good for weddings, ceremonies and starting good work.",
-          "th": "ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
         "from": 203,
         "label": "โจฆฑิยะอมฤต (น้ำอมฤต) กลางคืนของวันจันทร์",
-        "note": "โจฆฑิยะที่ดีที่สุด ทำได้ทุกงาน",
-        "rating": "good",
+        "note": "ช่วงเวลาดี แต่นักษัตรไม่ใช่กลุ่มที่ใช้กับเรื่องนี้",
+        "rating": "fair",
         "to": 298,
         "use": {
-          "en": "The best kind of period: good for everything.",
-          "th": "ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -8927,14 +8990,36 @@ arts:
         "label": "โจฆฑิยะอุทเวค (ความกังวล)",
         "note": "อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่",
         "rating": "poor",
-        "to": 563,
+        "to": 529,
         "use": {
           "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
           "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
         }
       },
       {
+        "from": 529,
+        "label": "ทุรมุหูรตะ",
+        "note": "ช่วงไม่ดีหนึ่งในสิบห้าส่วนของกลางวัน ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
+        "to": 563,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
         "from": 563,
+        "label": "ยมคัณฑะ + ทุรมุหูรตะ",
+        "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
+        "to": 574,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 574,
         "label": "ยมคัณฑะ",
         "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
@@ -8947,23 +9032,23 @@ arts:
       {
         "from": 648,
         "label": "โจฆฑิยะลาภ (ได้ลาภ)",
-        "note": "ได้ผลดีเรื่องธุรกิจและการเรียน",
-        "rating": "good",
+        "note": "ช่วงเวลาดี แต่นักษัตรไม่ใช่กลุ่มที่ใช้กับเรื่องนี้",
+        "rating": "fair",
         "to": 710,
         "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
         "from": 710,
         "label": "อภิชิตมุหูรตะ",
-        "note": "มุหูรตะแห่งชัยชนะตอนเที่ยงวัน เริ่มอะไรก็ดี",
-        "rating": "good",
+        "note": "ช่วงเวลาดี แต่นักษัตรไม่ใช่กลุ่มที่ใช้กับเรื่องนี้",
+        "rating": "fair",
         "to": 732,
         "use": {
-          "en": "The winning hour around local noon: good for starting almost anything.",
-          "th": "ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -9024,12 +9109,12 @@ arts:
       {
         "from": 1167,
         "label": "โจฆฑิยะลาภ (ได้ลาภ) กลางคืน",
-        "note": "ได้ผลดีเรื่องธุรกิจและการเรียน",
-        "rating": "good",
+        "note": "ช่วงเวลาดี แต่อยู่ในโยคที่ไม่ใช้กับงานแต่ง",
+        "rating": "fair",
         "to": 1262,
         "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -9046,17 +9131,18 @@ arts:
       {
         "from": 1358,
         "label": "โจฆฑิยะศุภ (มงคล) กลางคืน",
-        "note": "เหมาะกับงานพิธีและการเริ่มเรื่องใหม่",
-        "rating": "good",
+        "note": "ช่วงเวลาดี แต่อยู่ในโยคที่ไม่ใช้กับงานแต่ง",
+        "rating": "fair",
         "to": 1440,
         "use": {
-          "en": "A lucky period: good for weddings, ceremonies and starting good work.",
-          "th": "ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       }
     ],
-    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
+    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
     "warnings": [
+      "ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง",
       "วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล"
     ]
   }
@@ -9475,24 +9561,26 @@ verdict: {
 }
 combined slots:
   00:00-01:00 poor 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
-  01:00-04:30 good 3 to 5 of 8 arts say good, 1 to 3 say it needs care good 3-5 poor 1-3
-  04:30-04:36 fair 4 of 8 arts say good, 4 say it needs care good 4-4 poor 4-4
-  04:36-05:58 good 3 to 5 of 8 arts say good, 1 to 3 say it needs care good 3-5 poor 1-3
-  05:58-06:00 fair 2 of 8 arts say good, 2 say it needs care good 2-2 poor 2-2
-  06:00-09:00 good 3 to 6 of 8 arts say good, 0 to 2 say it needs care good 3-6 poor 0-2
+  01:00-03:00 good 3 to 4 of 8 arts say good, 1 to 2 say it needs care good 3-4 poor 1-2
+  03:00-04:30 fair 4 of 8 arts say good, 3 say it needs care good 4-4 poor 3-3
+  04:30-04:36 poor 3 of 8 arts say good, 4 say it needs care good 3-3 poor 4-4
+  04:36-05:18 good 3 to 4 of 8 arts say good, 1 to 3 say it needs care good 3-4 poor 1-3
+  05:18-06:00 fair 2 of 8 arts say good, 2 say it needs care good 2-2 poor 2-2
+  06:00-09:00 good 3 to 6 of 8 arts say good, 1 to 2 say it needs care good 3-6 poor 1-2
   09:00-09:18 poor 1 of 8 arts say good, 4 say it needs care good 1-1 poor 4-4
   09:18-09:57 fair 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
   09:57-10:36 poor 1 of 8 arts say good, 4 say it needs care good 1-1 poor 4-4
-  10:36-10:56 fair 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
-  10:56-15:00 good 3 to 7 of 8 arts say good, 0 to 4 say it needs care good 3-7 poor 0-4
+  10:36-11:00 fair 2 of 8 arts say good, 4 say it needs care good 2-2 poor 4-4
+  11:00-15:00 good 4 to 6 of 8 arts say good, 1 to 4 say it needs care good 4-6 poor 1-4
   15:00-15:12 fair 2 of 8 arts say good, 3 say it needs care good 2-2 poor 3-3
   15:12-15:51 good 3 of 8 arts say good, 3 say it needs care good 3-3 poor 3-3
   15:51-17:12 poor 2 of 8 arts say good, 4 to 5 say it needs care good 2-2 poor 4-5
-  17:12-18:33 good 3 to 4 of 8 arts say good, 3 to 4 say it needs care good 3-4 poor 3-4
-  18:33-21:00 fair 3 to 4 of 8 arts say good, 3 to 4 say it needs care good 3-4 poor 3-4
-  21:00-00:00 good 4 to 7 of 8 arts say good, 1 to 2 say it needs care good 4-7 poor 1-2
-here: 04:36-05:58 good
-next good: 04:36-05:58 3 to 5 of 8 arts say good, 1 to 3 say it needs care
+  17:12-18:33 good 3 of 8 arts say good, 4 say it needs care good 3-3 poor 4-4
+  18:33-19:53 poor 2 to 3 of 8 arts say good, 4 to 5 say it needs care good 2-3 poor 4-5
+  19:53-21:00 fair 3 of 8 arts say good, 3 say it needs care good 3-3 poor 3-3
+  21:00-00:00 good 4 to 6 of 8 arts say good, 2 say it needs care good 4-6 poor 2-2
+here: 04:36-05:18 good
+next good: 04:36-05:18 3 to 4 of 8 arts say good, 1 to 3 say it needs care
 arts:
 [
   {
@@ -11172,7 +11260,6 @@ arts:
     "bans": [
       "Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks."
     ],
-    "best": "17:52–19:53, clear of Rahu Kalam 13:53–14:52",
     "grade": "Avoid",
     "reasons": [
       "Panchang at sunrise (07:59): Shukla Shashthi, Shatabhisha, Harshana yoga, Taitila karana.",
@@ -11194,23 +11281,23 @@ arts:
       {
         "from": 116,
         "label": "Shubh choghadiya (auspicious), Monday's night",
-        "note": "auspicious, good for ceremonies and starts",
-        "rating": "good",
+        "note": "a good period, but the Moon's nakshatra is not one for this",
+        "rating": "fair",
         "to": 237,
         "use": {
-          "en": "A lucky period: good for weddings, ceremonies and starting good work.",
-          "th": "ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
         "from": 237,
         "label": "Amrit choghadiya (nectar), Monday's night",
-        "note": "the best choghadiya, good for all work",
-        "rating": "good",
+        "note": "a good period, but the Moon's nakshatra is not one for this",
+        "rating": "fair",
         "to": 358,
         "use": {
-          "en": "The best kind of period: good for everything.",
-          "th": "ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -11218,37 +11305,48 @@ arts:
         "label": "Chal choghadiya (moving), Monday's night",
         "note": "moving: neutral, best for travel",
         "rating": "fair",
-        "to": 479,
+        "to": 383,
         "use": {
           "en": "A moving period: good for travel; so-so for other things.",
           "th": "ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้"
         }
       },
       {
-        "from": 479,
-        "label": "Rog choghadiya (illness)",
-        "note": "illness: avoided for new work",
+        "from": 383,
+        "label": "Naidhana tara",
+        "note": "the Moon is in the 7th star from yours: no new starts",
         "rating": "poor",
-        "to": 538,
+        "to": 573,
         "use": {
-          "en": "A period of illness: avoid new starts, and treatment that can wait.",
-          "th": "ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้"
+          "en": "The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.",
+          "th": "ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ"
         }
       },
       {
-        "from": 538,
-        "label": "Udveg choghadiya (anxiety)",
-        "note": "anxiety: avoided for new work",
+        "from": 573,
+        "label": "Dur Muhurta + Naidhana tara",
+        "note": "an unlucky fifteenth of the daylight: no new starts",
         "rating": "poor",
         "to": 597,
         "use": {
-          "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
-          "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
       {
         "from": 597,
-        "label": "Yamaganda",
+        "label": "Yamaganda + Dur Muhurta + Naidhana tara",
+        "note": "Yama's period: no new starts",
+        "rating": "poor",
+        "to": 605,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 605,
+        "label": "Yamaganda + Naidhana tara",
         "note": "Yama's period: no new starts",
         "rating": "poor",
         "to": 656,
@@ -11259,29 +11357,18 @@ arts:
       },
       {
         "from": 656,
-        "label": "Labh choghadiya (gain)",
-        "note": "gain, good for business and study",
-        "rating": "good",
-        "to": 699,
-        "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
-        }
-      },
-      {
-        "from": 699,
-        "label": "Abhijit muhurta",
-        "note": "the victorious midday muhurta, good for any start",
-        "rating": "good",
+        "label": "Naidhana tara",
+        "note": "the Moon is in the 7th star from yours: no new starts",
+        "rating": "poor",
         "to": 715,
         "use": {
-          "en": "The winning hour around local noon: good for starting almost anything.",
-          "th": "ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง"
+          "en": "The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.",
+          "th": "ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ"
         }
       },
       {
         "from": 715,
-        "label": "Gulika Kalam",
+        "label": "Gulika Kalam + Naidhana tara",
         "note": "Gulika's period (Saturn's son): avoided for new starts",
         "rating": "poor",
         "to": 774,
@@ -11292,18 +11379,18 @@ arts:
       },
       {
         "from": 774,
-        "label": "Kaal choghadiya (loss)",
-        "note": "loss: avoided for new work",
+        "label": "Naidhana tara",
+        "note": "the Moon is in the 7th star from yours: no new starts",
         "rating": "poor",
         "to": 833,
         "use": {
-          "en": "A period of loss: avoid new starts and spending.",
-          "th": "ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน"
+          "en": "The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.",
+          "th": "ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ"
         }
       },
       {
         "from": 833,
-        "label": "Rahu Kalam",
+        "label": "Rahu Kalam + Naidhana tara",
         "note": "Rahu's period: no new starts",
         "rating": "poor",
         "to": 892,
@@ -11314,72 +11401,17 @@ arts:
       },
       {
         "from": 892,
-        "label": "Rog choghadiya (illness)",
-        "note": "illness: avoided for new work",
+        "label": "Naidhana tara",
+        "note": "the Moon is in the 7th star from yours: no new starts",
         "rating": "poor",
-        "to": 951,
-        "use": {
-          "en": "A period of illness: avoid new starts, and treatment that can wait.",
-          "th": "ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้"
-        }
-      },
-      {
-        "from": 951,
-        "label": "Kaal choghadiya (loss), night",
-        "note": "loss: avoided for new work",
-        "rating": "poor",
-        "to": 1072,
-        "use": {
-          "en": "A period of loss: avoid new starts and spending.",
-          "th": "ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน"
-        }
-      },
-      {
-        "from": 1072,
-        "label": "Labh choghadiya (gain), night",
-        "note": "gain, good for business and study",
-        "rating": "good",
-        "to": 1193,
-        "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
-        }
-      },
-      {
-        "from": 1193,
-        "label": "Udveg choghadiya (anxiety), night",
-        "note": "anxiety: avoided for new work",
-        "rating": "poor",
-        "to": 1314,
-        "use": {
-          "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
-          "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
-        }
-      },
-      {
-        "from": 1314,
-        "label": "Shubh choghadiya (auspicious), night",
-        "note": "auspicious, good for ceremonies and starts",
-        "rating": "good",
-        "to": 1435,
-        "use": {
-          "en": "A lucky period: good for weddings, ceremonies and starting good work.",
-          "th": "ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ"
-        }
-      },
-      {
-        "from": 1435,
-        "label": "Amrit choghadiya (nectar), night",
-        "note": "the best choghadiya, good for all work",
-        "rating": "good",
         "to": 1440,
         "use": {
-          "en": "The best kind of period: good for everything.",
-          "th": "ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง"
+          "en": "The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.",
+          "th": "ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ"
         }
       }
     ],
-    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
+    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
     "warnings": [
       "Sankranti (the Sun changes sign today): avoided for muhurta.",
       "Tuesday (Mars): a harsh weekday for auspicious starts.",
@@ -11788,7 +11820,7 @@ DTSTART:20261215T070000Z
 DTEND:20261215T090000Z
 SUMMARY:Moving house: good time
 DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 to 6
-  of 8 arts say good\, 0 to 2 say it needs care. Times are for London.\n\nC
+  of 8 arts say good\, 1 to 2 say it needs care. Times are for London.\n\nC
  hinese: Needs care. Best time 11:00–13:00 (戊午 hour: Yellow Path hour
   (青龙)\, suits Moving into a new home\, Moving house\, Fire hour helps 
  you)\; 13:00–15:00 (己未 hour: Yellow Path hour (明堂)\, suits Movin
@@ -11821,21 +11853,20 @@ DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 to 6
  1:00–13:00 (戊午 hour: 貪狼 化祿\, 右弼 化科) the day stem 癸
   turns 破軍 化祿 (gain)\, supporting the 田宅 Property palace. Watch
  : the day stem 癸 turns 貪狼 化忌 (obstacle) in your 田宅 Property 
- palace: an obstacle falls right on this matter.\nIndian: Needs care. Best 
- time 17:52–19:53\, clear of Rahu Kalam 13:53–14:52. Panchang at sunris
- e (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila karana.
-  The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankrant
- i (the Sun changes sign today): avoided for muhurta.\n\nA tradition to ref
- lect on\, not a promise of how things will go.
+ palace: an obstacle falls right on this matter.\nIndian: Needs care. Panch
+ ang at sunrise (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Ta
+ itila karana. The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Wa
+ tch: Sankranti (the Sun changes sign today): avoided for muhurta.\n\nA tra
+ dition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261215-move-today-656@destiny-atlas
+UID:20261215-move-today-660@destiny-atlas
 DTSTAMP:20261215T050000Z
-DTSTART:20261215T105600Z
+DTSTART:20261215T110000Z
 DTEND:20261215T150000Z
 SUMMARY:Moving house: good time
-DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 to 7
-  of 8 arts say good\, 0 to 4 say it needs care. Times are for London.\n\nC
+DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n4 to 6
+  of 8 arts say good\, 1 to 4 say it needs care. Times are for London.\n\nC
  hinese: Needs care. Best time 11:00–13:00 (戊午 hour: Yellow Path hour
   (青龙)\, suits Moving into a new home\, Moving house\, Fire hour helps 
  you)\; 13:00–15:00 (己未 hour: Yellow Path hour (明堂)\, suits Movin
@@ -11868,12 +11899,11 @@ DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 to 7
  1:00–13:00 (戊午 hour: 貪狼 化祿\, 右弼 化科) the day stem 癸
   turns 破軍 化祿 (gain)\, supporting the 田宅 Property palace. Watch
  : the day stem 癸 turns 貪狼 化忌 (obstacle) in your 田宅 Property 
- palace: an obstacle falls right on this matter.\nIndian: Needs care. Best 
- time 17:52–19:53\, clear of Rahu Kalam 13:53–14:52. Panchang at sunris
- e (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila karana.
-  The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankrant
- i (the Sun changes sign today): avoided for muhurta.\n\nA tradition to ref
- lect on\, not a promise of how things will go.
+ palace: an obstacle falls right on this matter.\nIndian: Needs care. Panch
+ ang at sunrise (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Ta
+ itila karana. The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Wa
+ tch: Sankranti (the Sun changes sign today): avoided for muhurta.\n\nA tra
+ dition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-move-today-912@destiny-atlas
@@ -11915,12 +11945,11 @@ DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 of 8
   (戊午 hour: 貪狼 化祿\, 右弼 化科) the day stem 癸 turns 破
  軍 化祿 (gain)\, supporting the 田宅 Property palace. Watch: the day 
  stem 癸 turns 貪狼 化忌 (obstacle) in your 田宅 Property palace: an
-  obstacle falls right on this matter.\nIndian: Needs care. Best time 17:52
- –19:53\, clear of Rahu Kalam 13:53–14:52. Panchang at sunrise (07:59):
-  Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila karana. The Moon 
- is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankranti (the Sun
-  changes sign today): avoided for muhurta.\n\nA tradition to reflect on\, 
- not a promise of how things will go.
+  obstacle falls right on this matter.\nIndian: Needs care. Panchang at sun
+ rise (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila kara
+ na. The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankr
+ anti (the Sun changes sign today): avoided for muhurta.\n\nA tradition to 
+ reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-move-today-1032@destiny-atlas
@@ -11928,46 +11957,45 @@ DTSTAMP:20261215T050000Z
 DTSTART:20261215T171200Z
 DTEND:20261215T183300Z
 SUMMARY:Moving house: good time
-DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 to 4
-  of 8 arts say good\, 3 to 4 say it needs care. Times are for London.\n\nC
- hinese: Needs care. Best time 11:00–13:00 (戊午 hour: Yellow Path hour
-  (青龙)\, suits Moving into a new home\, Moving house\, Fire hour helps 
- you)\; 13:00–15:00 (己未 hour: Yellow Path hour (明堂)\, suits Movin
- g house)\; 07:00–09:00 (丙辰 hour: Yellow Path hour (司命)) Day pill
- ar 癸亥. Lucky mansion 尾. Watch: Almanac says avoid Moving into a new 
- home\, Moving house.\nThai: Mixed. Best time 15:00–16:30 (day watch 7\, 
- ruled by พฤหัสบดี Jupiter: your ศรี planet) Tuesday 
- is your บริวาร day (People around you: family\, partner\, staf
- f and followers)\, which serves this purpose. In the morning the Moon give
- s เทวีฤกษ์ (the goddess's star: charm\, beauty\, arts and 
- the favour of women). Watch: Unlucky lunar-day names: วินาศ.\nWe
- stern: Mixed. Best time 10:36–11:16 (hour of Moon) The Moon is waxing (3
- 9% of the way to full): good for things that should grow. Transiting Satur
- n trine your natal Ascendant: a helpful link to you. Watch: Transiting Ven
- us square your natal Ascendant: a touch of friction.\nJapanese: Good. Best
-  time any time of day (大安 is good all day) 大安 Great peace: the bes
- t of the six days\, good for everything. 一粒万倍日 One grain\, ten-t
- housandfold: what starts today multiplies (also true of debts\, so do not 
- borrow). The day star 一白水星 supports your main star 四緑木星. W
- atch: No direction is lucky for you in both this year and this month: a mo
- ve now goes against Nine Star Ki.\nKorean: Needs care. Watch: Not a 손 
- 없는 날: on lunar day 7 the spirit 손 is in the north\, so do not move
-  or work towards the north.\nNumerology: Good. Personal Day 6: home\, fami
- ly\, caring\, beauty\, fixing relationships\, hosting. The best number for
-  this.\nFeng shui: Needs care. Day star 一白 One White: one of the three
-  white stars\, auspicious for most matters. Your good Ming Gua 2 direction
- s that are clear this month: north-east (生氣 Life energy)\, west (天
- 醫 Heavenly doctor)\, south-west (伏位 Stability). Watch: 闭 Close day
- : the almanac says avoid 移徙\, 入宅.\nZi Wei: Needs care. Best time 1
- 1:00–13:00 (戊午 hour: 貪狼 化祿\, 右弼 化科) the day stem 癸
-  turns 破軍 化祿 (gain)\, supporting the 田宅 Property palace. Watch
- : the day stem 癸 turns 貪狼 化忌 (obstacle) in your 田宅 Property 
- palace: an obstacle falls right on this matter.\nIndian: Needs care. Best 
- time 17:52–19:53\, clear of Rahu Kalam 13:53–14:52. Panchang at sunris
- e (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila karana.
-  The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankrant
- i (the Sun changes sign today): avoided for muhurta.\n\nA tradition to ref
- lect on\, not a promise of how things will go.
+DESCRIPTION:Picked by Holy Moo for London 1987\, for: Moving house.\n3 of 8
+  arts say good\, 4 say it needs care. Times are for London.\n\nChinese: Ne
+ eds care. Best time 11:00–13:00 (戊午 hour: Yellow Path hour (青龙)\
+ , suits Moving into a new home\, Moving house\, Fire hour helps you)\; 13:
+ 00–15:00 (己未 hour: Yellow Path hour (明堂)\, suits Moving house)\;
+  07:00–09:00 (丙辰 hour: Yellow Path hour (司命)) Day pillar 癸亥.
+  Lucky mansion 尾. Watch: Almanac says avoid Moving into a new home\, Mov
+ ing house.\nThai: Mixed. Best time 15:00–16:30 (day watch 7\, ruled by 
+ พฤหัสบดี Jupiter: your ศรี planet) Tuesday is your 
+ บริวาร day (People around you: family\, partner\, staff and fo
+ llowers)\, which serves this purpose. In the morning the Moon gives เท
+ วีฤกษ์ (the goddess's star: charm\, beauty\, arts and the favo
+ ur of women). Watch: Unlucky lunar-day names: วินาศ.\nWestern: M
+ ixed. Best time 10:36–11:16 (hour of Moon) The Moon is waxing (39% of th
+ e way to full): good for things that should grow. Transiting Saturn trine 
+ your natal Ascendant: a helpful link to you. Watch: Transiting Venus squar
+ e your natal Ascendant: a touch of friction.\nJapanese: Good. Best time an
+ y time of day (大安 is good all day) 大安 Great peace: the best of the
+  six days\, good for everything. 一粒万倍日 One grain\, ten-thousandf
+ old: what starts today multiplies (also true of debts\, so do not borrow).
+  The day star 一白水星 supports your main star 四緑木星. Watch: No
+  direction is lucky for you in both this year and this month: a move now g
+ oes against Nine Star Ki.\nKorean: Needs care. Watch: Not a 손 없는 날
+ : on lunar day 7 the spirit 손 is in the north\, so do not move or work t
+ owards the north.\nNumerology: Good. Personal Day 6: home\, family\, carin
+ g\, beauty\, fixing relationships\, hosting. The best number for this.\nFe
+ ng shui: Needs care. Day star 一白 One White: one of the three white sta
+ rs\, auspicious for most matters. Your good Ming Gua 2 directions that are
+  clear this month: north-east (生氣 Life energy)\, west (天醫 Heavenly
+  doctor)\, south-west (伏位 Stability). Watch: 闭 Close day: the almana
+ c says avoid 移徙\, 入宅.\nZi Wei: Needs care. Best time 11:00–13:00
+  (戊午 hour: 貪狼 化祿\, 右弼 化科) the day stem 癸 turns 破
+ 軍 化祿 (gain)\, supporting the 田宅 Property palace. Watch: the day 
+ stem 癸 turns 貪狼 化忌 (obstacle) in your 田宅 Property palace: an
+  obstacle falls right on this matter.\nIndian: Needs care. Panchang at sun
+ rise (07:59): Shukla Shashthi\, Shatabhisha\, Harshana yoga\, Taitila kara
+ na. The Moon is in Shatabhisha\, a movable (Chara) nakshatra. Watch: Sankr
+ anti (the Sun changes sign today): avoided for muhurta.\n\nA tradition to 
+ reflect on\, not a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -11992,24 +12020,26 @@ verdict: {
 }
 combined slots:
   00:00-01:00 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
-  01:00-04:30 good 3 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-5 poor 1-3
-  04:30-04:36 fair 4 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 4-4 poor 4-4
-  04:36-05:58 good 3 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-5 poor 1-3
-  05:58-06:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
-  06:00-09:00 good 3 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 2 ศาสตร์ว่าต้องระวัง good 3-6 poor 0-2
+  01:00-03:00 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าต้องระวัง good 3-4 poor 1-2
+  03:00-04:30 fair 4 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 4-4 poor 3-3
+  04:30-04:36 poor 3 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 3-3 poor 4-4
+  04:36-05:18 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง good 3-4 poor 1-3
+  05:18-06:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 2-2 poor 2-2
+  06:00-09:00 good 3 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าต้องระวัง good 3-6 poor 1-2
   09:00-09:18 poor 1 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 1-1 poor 4-4
   09:18-09:57 fair 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
   09:57-10:36 poor 1 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 1-1 poor 4-4
-  10:36-10:56 fair 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
-  10:56-15:00 good 3 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 0 ถึง 4 ศาสตร์ว่าต้องระวัง good 3-7 poor 0-4
+  10:36-11:00 fair 2 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-4
+  11:00-15:00 good 4 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 4 ศาสตร์ว่าต้องระวัง good 4-6 poor 1-4
   15:00-15:12 fair 2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 2-2 poor 3-3
   15:12-15:51 good 3 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 3-3 poor 3-3
   15:51-17:12 poor 2 จาก 8 ศาสตร์ว่าดี อีก 4 ถึง 5 ศาสตร์ว่าต้องระวัง good 2-2 poor 4-5
-  17:12-18:33 good 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าต้องระวัง good 3-4 poor 3-4
-  18:33-21:00 fair 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 3 ถึง 4 ศาสตร์ว่าต้องระวัง good 3-4 poor 3-4
-  21:00-00:00 good 4 ถึง 7 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 2 ศาสตร์ว่าต้องระวัง good 4-7 poor 1-2
-here: 04:36-05:58 good
-next good: 04:36-05:58 3 ถึง 5 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง
+  17:12-18:33 good 3 จาก 8 ศาสตร์ว่าดี อีก 4 ศาสตร์ว่าต้องระวัง good 3-3 poor 4-4
+  18:33-19:53 poor 2 ถึง 3 จาก 8 ศาสตร์ว่าดี อีก 4 ถึง 5 ศาสตร์ว่าต้องระวัง good 2-3 poor 4-5
+  19:53-21:00 fair 3 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าต้องระวัง good 3-3 poor 3-3
+  21:00-00:00 good 4 ถึง 6 จาก 8 ศาสตร์ว่าดี อีก 2 ศาสตร์ว่าต้องระวัง good 4-6 poor 2-2
+here: 04:36-05:18 good
+next good: 04:36-05:18 3 ถึง 4 จาก 8 ศาสตร์ว่าดี อีก 1 ถึง 3 ศาสตร์ว่าต้องระวัง
 arts:
 [
   {
@@ -13689,7 +13719,6 @@ arts:
     "bans": [
       "ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง"
     ],
-    "best": "17:52–19:53 ไม่ตรงกับราหูกาล 13:53–14:52",
     "grade": "Avoid",
     "reasons": [
       "ปัญจางค์ตอนอาทิตย์ขึ้น (07:59): ศุกลปักษ์ ษัษฐี นักษัตรศตภิษัช โยคหรรษณะ กรณะไตติละ",
@@ -13711,23 +13740,23 @@ arts:
       {
         "from": 116,
         "label": "โจฆฑิยะศุภ (มงคล) กลางคืนของวันจันทร์",
-        "note": "เหมาะกับงานพิธีและการเริ่มเรื่องใหม่",
-        "rating": "good",
+        "note": "ช่วงเวลาดี แต่นักษัตรไม่ใช่กลุ่มที่ใช้กับเรื่องนี้",
+        "rating": "fair",
         "to": 237,
         "use": {
-          "en": "A lucky period: good for weddings, ceremonies and starting good work.",
-          "th": "ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
         "from": 237,
         "label": "โจฆฑิยะอมฤต (น้ำอมฤต) กลางคืนของวันจันทร์",
-        "note": "โจฆฑิยะที่ดีที่สุด ทำได้ทุกงาน",
-        "rating": "good",
+        "note": "ช่วงเวลาดี แต่นักษัตรไม่ใช่กลุ่มที่ใช้กับเรื่องนี้",
+        "rating": "fair",
         "to": 358,
         "use": {
-          "en": "The best kind of period: good for everything.",
-          "th": "ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง"
+          "en": "The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.",
+          "th": "ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น"
         }
       },
       {
@@ -13735,37 +13764,48 @@ arts:
         "label": "โจฆฑิยะจร (เคลื่อนไหว) กลางคืนของวันจันทร์",
         "note": "ไม่ดีไม่ร้าย เหมาะกับการเดินทาง",
         "rating": "fair",
-        "to": 479,
+        "to": 383,
         "use": {
           "en": "A moving period: good for travel; so-so for other things.",
           "th": "ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้"
         }
       },
       {
-        "from": 479,
-        "label": "โจฆฑิยะโรค (เจ็บป่วย)",
-        "note": "ไม่ควรเริ่มเรื่องใหม่",
+        "from": 383,
+        "label": "ตาราไนธนะ",
+        "note": "ดวงจันทร์อยู่กลุ่มดาวที่ 7 จากนักษัตรเกิดของคุณ ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
-        "to": 538,
+        "to": 573,
         "use": {
-          "en": "A period of illness: avoid new starts, and treatment that can wait.",
-          "th": "ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้"
+          "en": "The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.",
+          "th": "ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ"
         }
       },
       {
-        "from": 538,
-        "label": "โจฆฑิยะอุทเวค (ความกังวล)",
-        "note": "อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่",
+        "from": 573,
+        "label": "ทุรมุหูรตะ + ตาราไนธนะ",
+        "note": "ช่วงไม่ดีหนึ่งในสิบห้าส่วนของกลางวัน ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
         "to": 597,
         "use": {
-          "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
-          "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
         }
       },
       {
         "from": 597,
-        "label": "ยมคัณฑะ",
+        "label": "ยมคัณฑะ + ทุรมุหูรตะ + ตาราไนธนะ",
+        "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
+        "to": 605,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 605,
+        "label": "ยมคัณฑะ + ตาราไนธนะ",
         "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
         "to": 656,
@@ -13776,29 +13816,18 @@ arts:
       },
       {
         "from": 656,
-        "label": "โจฆฑิยะลาภ (ได้ลาภ)",
-        "note": "ได้ผลดีเรื่องธุรกิจและการเรียน",
-        "rating": "good",
-        "to": 699,
-        "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
-        }
-      },
-      {
-        "from": 699,
-        "label": "อภิชิตมุหูรตะ",
-        "note": "มุหูรตะแห่งชัยชนะตอนเที่ยงวัน เริ่มอะไรก็ดี",
-        "rating": "good",
+        "label": "ตาราไนธนะ",
+        "note": "ดวงจันทร์อยู่กลุ่มดาวที่ 7 จากนักษัตรเกิดของคุณ ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
         "to": 715,
         "use": {
-          "en": "The winning hour around local noon: good for starting almost anything.",
-          "th": "ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง"
+          "en": "The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.",
+          "th": "ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ"
         }
       },
       {
         "from": 715,
-        "label": "คุลิกกาล",
+        "label": "คุลิกกาล + ตาราไนธนะ",
         "note": "ช่วงของคุลิกะ (โอรสของดาวเสาร์) เลี่ยงการเริ่มเรื่องใหม่",
         "rating": "poor",
         "to": 774,
@@ -13809,18 +13838,18 @@ arts:
       },
       {
         "from": 774,
-        "label": "โจฆฑิยะกาล (สูญเสีย)",
-        "note": "ไม่ควรเริ่มเรื่องใหม่",
+        "label": "ตาราไนธนะ",
+        "note": "ดวงจันทร์อยู่กลุ่มดาวที่ 7 จากนักษัตรเกิดของคุณ ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
         "to": 833,
         "use": {
-          "en": "A period of loss: avoid new starts and spending.",
-          "th": "ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน"
+          "en": "The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.",
+          "th": "ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ"
         }
       },
       {
         "from": 833,
-        "label": "ราหูกาล",
+        "label": "ราหูกาล + ตาราไนธนะ",
         "note": "ช่วงของราหู ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
         "to": 892,
@@ -13831,72 +13860,17 @@ arts:
       },
       {
         "from": 892,
-        "label": "โจฆฑิยะโรค (เจ็บป่วย)",
-        "note": "ไม่ควรเริ่มเรื่องใหม่",
+        "label": "ตาราไนธนะ",
+        "note": "ดวงจันทร์อยู่กลุ่มดาวที่ 7 จากนักษัตรเกิดของคุณ ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
-        "to": 951,
-        "use": {
-          "en": "A period of illness: avoid new starts, and treatment that can wait.",
-          "th": "ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้"
-        }
-      },
-      {
-        "from": 951,
-        "label": "โจฆฑิยะกาล (สูญเสีย) กลางคืน",
-        "note": "ไม่ควรเริ่มเรื่องใหม่",
-        "rating": "poor",
-        "to": 1072,
-        "use": {
-          "en": "A period of loss: avoid new starts and spending.",
-          "th": "ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน"
-        }
-      },
-      {
-        "from": 1072,
-        "label": "โจฆฑิยะลาภ (ได้ลาภ) กลางคืน",
-        "note": "ได้ผลดีเรื่องธุรกิจและการเรียน",
-        "rating": "good",
-        "to": 1193,
-        "use": {
-          "en": "A period of gain: good for business, buying and study.",
-          "th": "ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน"
-        }
-      },
-      {
-        "from": 1193,
-        "label": "โจฆฑิยะอุทเวค (ความกังวล) กลางคืน",
-        "note": "อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่",
-        "rating": "poor",
-        "to": 1314,
-        "use": {
-          "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
-          "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
-        }
-      },
-      {
-        "from": 1314,
-        "label": "โจฆฑิยะศุภ (มงคล) กลางคืน",
-        "note": "เหมาะกับงานพิธีและการเริ่มเรื่องใหม่",
-        "rating": "good",
-        "to": 1435,
-        "use": {
-          "en": "A lucky period: good for weddings, ceremonies and starting good work.",
-          "th": "ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ"
-        }
-      },
-      {
-        "from": 1435,
-        "label": "โจฆฑิยะอมฤต (น้ำอมฤต) กลางคืน",
-        "note": "โจฆฑิยะที่ดีที่สุด ทำได้ทุกงาน",
-        "rating": "good",
         "to": 1440,
         "use": {
-          "en": "The best kind of period: good for everything.",
-          "th": "ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง"
+          "en": "The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.",
+          "th": "ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ"
         }
       }
     ],
-    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
+    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
     "warnings": [
       "สงกรานต์ (ดวงอาทิตย์ย้ายราศีวันนี้) ตำราเลี่ยงในการหาฤกษ์",
       "วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล",
@@ -15853,7 +15827,7 @@ arts:
   },
   {
     "art": "vedic",
-    "best": "19:27–21:00, clear of Rahu Kalam 15:02–16:27",
+    "best": "10:48–12:12, taking in Abhijit muhurta, clear of Rahu Kalam 15:02–16:27",
     "grade": "Fair",
     "reasons": [
       "Panchang at sunrise (06:33): Shukla Shashthi, Dhanishtha, Harshana yoga, Kaulava karana.",
@@ -15934,14 +15908,36 @@ arts:
         "label": "Udveg choghadiya (anxiety)",
         "note": "anxiety: avoided for new work",
         "rating": "poor",
-        "to": 563,
+        "to": 529,
         "use": {
           "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
           "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
         }
       },
       {
+        "from": 529,
+        "label": "Dur Muhurta",
+        "note": "an unlucky fifteenth of the daylight: no new starts",
+        "rating": "poor",
+        "to": 563,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
         "from": 563,
+        "label": "Yamaganda + Dur Muhurta",
+        "note": "Yama's period: no new starts",
+        "rating": "poor",
+        "to": 574,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 574,
         "label": "Yamaganda",
         "note": "Yama's period: no new starts",
         "rating": "poor",
@@ -16062,7 +16058,7 @@ arts:
         }
       }
     ],
-    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
+    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
     "warnings": [
       "Tuesday (Mars): a harsh weekday for auspicious starts.",
       "Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays."
@@ -16464,12 +16460,12 @@ DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
  ng the lead\, working alone. The best number for this.\nFeng shui: Mixed. 
  Day star 一白 One White: one of the three white stars\, auspicious for m
  ost matters. Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Be
- st time 19:27–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sun
- rise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karan
- a. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\, classically s
- uited to this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): 
- a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not 
- a promise of how things will go.
+ st time 10:48–12:12\, taking in Abhijit muhurta\, clear of Rahu Kalam 15
+ :02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, H
+ arshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a movable (Char
+ a) nakshatra\, classically suited to this. It moves into Shatabhisha at 13
+ :23. Watch: Tuesday (Mars): a harsh weekday for auspicious starts.\n\nA tr
+ adition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-810@destiny-atlas
@@ -16504,12 +16500,12 @@ DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
  ng the lead\, working alone. The best number for this.\nFeng shui: Mixed. 
  Day star 一白 One White: one of the three white stars\, auspicious for m
  ost matters. Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Be
- st time 19:27–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sun
- rise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karan
- a. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\, classically s
- uited to this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): 
- a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not 
- a promise of how things will go.
+ st time 10:48–12:12\, taking in Abhijit muhurta\, clear of Rahu Kalam 15
+ :02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, H
+ arshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a movable (Char
+ a) nakshatra\, classically suited to this. It moves into Shatabhisha at 13
+ :23. Watch: Tuesday (Mars): a harsh weekday for auspicious starts.\n\nA tr
+ adition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-1136@destiny-atlas
@@ -16544,12 +16540,12 @@ DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
  ng the lead\, working alone. The best number for this.\nFeng shui: Mixed. 
  Day star 一白 One White: one of the three white stars\, auspicious for m
  ost matters. Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Be
- st time 19:27–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sun
- rise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karan
- a. The Moon is in Dhanishtha\, a movable (Chara) nakshatra\, classically s
- uited to this. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): 
- a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not 
- a promise of how things will go.
+ st time 10:48–12:12\, taking in Abhijit muhurta\, clear of Rahu Kalam 15
+ :02–16:27. Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, H
+ arshana yoga\, Kaulava karana. The Moon is in Dhanishtha\, a movable (Char
+ a) nakshatra\, classically suited to this. It moves into Shatabhisha at 13
+ :23. Watch: Tuesday (Mars): a harsh weekday for auspicious starts.\n\nA tr
+ adition to reflect on\, not a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -18115,7 +18111,7 @@ arts:
   },
   {
     "art": "vedic",
-    "best": "19:27–21:00 ไม่ตรงกับราหูกาล 15:02–16:27",
+    "best": "10:48–12:12 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 15:02–16:27",
     "grade": "Fair",
     "reasons": [
       "ปัญจางค์ตอนอาทิตย์ขึ้น (06:33): ศุกลปักษ์ ษัษฐี นักษัตรธนิษฐา โยคหรรษณะ กรณะเกาลวะ",
@@ -18196,14 +18192,36 @@ arts:
         "label": "โจฆฑิยะอุทเวค (ความกังวล)",
         "note": "อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่",
         "rating": "poor",
-        "to": 563,
+        "to": 529,
         "use": {
           "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
           "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
         }
       },
       {
+        "from": 529,
+        "label": "ทุรมุหูรตะ",
+        "note": "ช่วงไม่ดีหนึ่งในสิบห้าส่วนของกลางวัน ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
+        "to": 563,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
         "from": 563,
+        "label": "ยมคัณฑะ + ทุรมุหูรตะ",
+        "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
+        "to": 574,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 574,
         "label": "ยมคัณฑะ",
         "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
@@ -18324,7 +18342,7 @@ arts:
         }
       }
     ],
-    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
+    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
     "warnings": [
       "วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล",
       "ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า"
@@ -20233,7 +20251,7 @@ arts:
   },
   {
     "art": "vedic",
-    "best": "19:27–21:00, clear of Rahu Kalam 15:02–16:27",
+    "best": "10:48–12:12, taking in Abhijit muhurta, clear of Rahu Kalam 15:02–16:27",
     "grade": "Fair",
     "reasons": [
       "Panchang at sunrise (06:33): Shukla Shashthi, Dhanishtha, Harshana yoga, Kaulava karana.",
@@ -20313,14 +20331,36 @@ arts:
         "label": "Udveg choghadiya (anxiety)",
         "note": "anxiety: avoided for new work",
         "rating": "poor",
-        "to": 563,
+        "to": 529,
         "use": {
           "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
           "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
         }
       },
       {
+        "from": 529,
+        "label": "Dur Muhurta",
+        "note": "an unlucky fifteenth of the daylight: no new starts",
+        "rating": "poor",
+        "to": 563,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
         "from": 563,
+        "label": "Yamaganda + Dur Muhurta",
+        "note": "Yama's period: no new starts",
+        "rating": "poor",
+        "to": 574,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 574,
         "label": "Yamaganda",
         "note": "Yama's period: no new starts",
         "rating": "poor",
@@ -20441,7 +20481,7 @@ arts:
         }
       }
     ],
-    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
+    "slotsNote": "The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika, Dur Muhurta and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.",
     "warnings": [
       "Tuesday (Mars): a harsh weekday for auspicious starts."
     ]
@@ -20730,13 +20770,13 @@ DESCRIPTION:Picked by Holy Moo\, for: Any important matter.\n3 to 6 of 7 ar
  Universal Day 1: starting things\, applying\, launching\, taking the lead\
  , working alone. The best number for this.\nFeng shui: Mixed. Day star 一
  白 One White: one of the three white stars\, auspicious for most matters.
-  Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Best time 19:2
- 7–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:33)
- : Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moon 
- is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to thi
- s. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh week
- day for auspicious starts.\n\nA tradition to reflect on\, not a promise of
-  how things will go.
+  Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Best time 10:4
+ 8–12:12\, taking in Abhijit muhurta\, clear of Rahu Kalam 15:02–16:27.
+  Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga
+ \, Kaulava karana. The Moon is in Dhanishtha\, a movable (Chara) nakshatra
+ \, classically suited to this. It moves into Shatabhisha at 13:23. Watch: 
+ Tuesday (Mars): a harsh weekday for auspicious starts.\n\nA tradition to r
+ eflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-1136@destiny-atlas
@@ -20765,13 +20805,13 @@ DESCRIPTION:Picked by Holy Moo\, for: Any important matter.\n3 to 7 of 7 ar
  Universal Day 1: starting things\, applying\, launching\, taking the lead\
  , working alone. The best number for this.\nFeng shui: Mixed. Day star 一
  白 One White: one of the three white stars\, auspicious for most matters.
-  Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Best time 19:2
- 7–21:00\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:33)
- : Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moon 
- is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to thi
- s. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh week
- day for auspicious starts.\n\nA tradition to reflect on\, not a promise of
-  how things will go.
+  Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Best time 10:4
+ 8–12:12\, taking in Abhijit muhurta\, clear of Rahu Kalam 15:02–16:27.
+  Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga
+ \, Kaulava karana. The Moon is in Dhanishtha\, a movable (Chara) nakshatra
+ \, classically suited to this. It moves into Shatabhisha at 13:23. Watch: 
+ Tuesday (Mars): a harsh weekday for auspicious starts.\n\nA tradition to r
+ eflect on\, not a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -22322,7 +22362,7 @@ arts:
   },
   {
     "art": "vedic",
-    "best": "19:27–21:00 ไม่ตรงกับราหูกาล 15:02–16:27",
+    "best": "10:48–12:12 รวมช่วงอภิชิตมุหูรตะ ไม่ตรงกับราหูกาล 15:02–16:27",
     "grade": "Fair",
     "reasons": [
       "ปัญจางค์ตอนอาทิตย์ขึ้น (06:33): ศุกลปักษ์ ษัษฐี นักษัตรธนิษฐา โยคหรรษณะ กรณะเกาลวะ",
@@ -22402,14 +22442,36 @@ arts:
         "label": "โจฆฑิยะอุทเวค (ความกังวล)",
         "note": "อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่",
         "rating": "poor",
-        "to": 563,
+        "to": 529,
         "use": {
           "en": "A period of unease: avoid new starts, though dealings with government can go ahead.",
           "th": "ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้"
         }
       },
       {
+        "from": 529,
+        "label": "ทุรมุหูรตะ",
+        "note": "ช่วงไม่ดีหนึ่งในสิบห้าส่วนของกลางวัน ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
+        "to": 563,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
         "from": 563,
+        "label": "ยมคัณฑะ + ทุรมุหูรตะ",
+        "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
+        "rating": "poor",
+        "to": 574,
+        "use": {
+          "en": "A bad period every Indian almanac marks: don’t start anything important now.",
+          "th": "ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้"
+        }
+      },
+      {
+        "from": 574,
         "label": "ยมคัณฑะ",
         "note": "ช่วงของพระยม ไม่เริ่มเรื่องใหม่",
         "rating": "poor",
@@ -22530,7 +22592,7 @@ arts:
         }
       }
     ],
-    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
+    "slotsNote": "โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน",
     "warnings": [
       "วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล"
     ]

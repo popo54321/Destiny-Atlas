@@ -46,21 +46,38 @@ export function areaLine(c: ZiweiChart, p: ZiweiPalace, w: ZiweiWords): string {
   const s = speaking(c, p).find(isMain)
   return s ? w.plainIn(s.name, p.name) : w.areaNone
 }
-/** A rough score for how easy an area of life is, from the same stars the detailed text lists. */
-export function areaScore(p: ZiweiPalace): number {
+/** How strong the main star of a palace makes it, by its brightness. */
+const mainScore = (m?: StarPlacement) => (strong(m) ? 1 : weak(m) ? -1 : 0)
+/** What a birth-year change adds. */
+const huaScore = (s: StarPlacement) => (s.hua === '祿' ? 2 : s.hua === '忌' ? -2 : s.hua ? 1 : 0)
+/**
+ * A rough score for how easy an area of life is, from the same stars the detailed text lists. An empty
+ * palace borrows the main stars opposite. They count for half, since the text says borrowed stars "act
+ * more softly"; the half is the app's own rule (J70).
+ */
+export function areaScore(c: ZiweiChart, p: ZiweiPalace): number {
   let n = 0
   for (const s of p.stars) {
     if (s.kind === 'lucky' || s.kind === 'lu' || s.kind === 'horse') n++
     // A harsh star does harm where it is weak (陷) and behaves where it is at home (廟): 紫微斗數全書, "火星鈴星入廟加吉無刑，陷地刑剋".
     if (s.kind === 'malefic') n -= weak(s) ? 2 : strong(s) ? 0 : 1
-    if (s.hua === '祿') n += 2
-    if (s.hua === '權' || s.hua === '科') n++
-    if (s.hua === '忌') n -= 2
+    n += huaScore(s)
   }
-  const m = mains(p)[0]
-  if (strong(m)) n++
-  if (weak(m)) n--
-  return n
+  if (mains(p).length) return n + mainScore(mains(p)[0])
+  const lent = mains(c.palaces[mod(p.pos + 6)])
+  return n + (mainScore(lent[0]) + lent.reduce((t, s) => t + huaScore(s), 0)) / 2
+}
+
+/** The palace of the birth-year 化忌: the main life lesson, and so the area that asks for most care. */
+export const careArea = (c: ZiweiChart): ZiweiPalace => c.palaces.find((p) => p.stars.some((s) => s.hua === '忌'))!
+/** A bright main star and two or more helping stars in an area. */
+const helped = (p: ZiweiPalace) => mains(p).some(strong) && p.stars.filter((s) => s.kind === 'lucky' || s.kind === 'lu').length >= 2
+/** Why an area is under strain, from the harshest star that is there, else from its weak main star. */
+function strainOf(p: ZiweiPalace, w: ZiweiWords): string {
+  if (p.name === '疾厄') return w.palaces.strainHealth
+  const harsh = p.stars.filter((s) => s.kind === 'malefic' && !strong(s))
+  const worst = harsh.find(weak) ?? harsh[0]
+  return worst ? w.palaces.strain[worst.name] : w.palaces.weakMain
 }
 
 function pairKey(ms: MainStar[], w: ZiweiWords): string | undefined {
@@ -152,7 +169,7 @@ function huaSection(c: ZiweiChart, w: ZiweiWords): ReadingSection {
     plain: [
       H.plain1(area(placed[0].p, w), w.plainGood(placed[0].p.name)),
       H.plain2(area(placed[1].p, w), area(placed[2].p, w)),
-      H.plain3(area(placed[3].p, w), w.plainCare(placed[3].p.name)),
+      placed[0].p === placed[3].p ? H.plainBoth(w.plainCare(placed[3].p.name)) : H.plain3(area(placed[3].p, w), w.plainCare(placed[3].p.name)),
     ],
   }
 }
@@ -266,9 +283,11 @@ export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang
     plain: [w.body.plain1(w.plainBody[body.name] ?? w.body.plainFallback(area(body, w))), bodyLine],
   })
 
-  const ranked = c.palaces.filter((p) => p.name !== '命宮').map((p) => ({ p, n: areaScore(p) })).sort((a, b) => b.n - a.n)
+  // The snag's own palace is the one that needs most care, whatever else is in it, and never a strong one too.
+  const care = careArea(c)
+  const ranked = c.palaces.filter((p) => p.name !== '命宮' && p !== care).map((p) => ({ p, n: areaScore(c, p) })).sort((a, b) => b.n - a.n)
   const good = ranked.filter((x) => x.n > 0).slice(0, 2).map((x) => x.p)
-  const hard = ranked.filter((x) => x.n < 0).slice(-1).map((x) => x.p)
+  const second = ranked.filter((x) => x.n < 0 && !x.p.stars.some((s) => s.hua === '祿')).at(-1)?.p
   const spouse = c.palaces.find((p) => p.name === '夫妻')!
   const career = c.palaces.find((p) => p.name === '官祿')!
   sections.push({
@@ -279,7 +298,7 @@ export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang
     plainTitle: w.palaces.plainTitle,
     plain: [
       good.length ? w.palaces.strong(area(good[0], w), good[1] ? area(good[1], w) : undefined, areaLine(c, good[0], w)) : w.palaces.noStrong,
-      hard.length ? w.palaces.hard(area(hard[0], w), w.plainCare(hard[0].name)) : w.palaces.noHard,
+      [w.palaces.hard(care.name === '命宮' ? w.palaces.self : area(care, w), w.plainCare(care.name), helped(care)), second ? w.palaces.second(area(second, w), strainOf(second, w)) : ''].filter(Boolean).join(' '),
       w.palaces.loveWork(areaLine(c, spouse, w), areaLine(c, career, w)),
     ],
   })
@@ -331,7 +350,7 @@ export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang
 
   const A = w.advice
   const lu = c.palaces.find((p) => p.stars.some((s) => s.hua === '祿'))!
-  const ji = c.palaces.find((p) => p.stars.some((s) => s.hua === '忌'))!
+  const ji = care
   const cs = core.map((s) => w.plainStar[s.name])
   sections.push({
     id: 'advice',
@@ -339,7 +358,7 @@ export function ziweiReading(c: ZiweiChart, today: Date = new Date(), lang: Lang
     native: '建議',
     paragraphs: [A.build(core.map((s) => A.buildItem(s.name, w.strengthBrief[s.name]))), A.luck(lu.name, w.palace[lu.name].theme), A.lesson(ji.name, w.palace[ji.name].theme), A.note],
     plainTitle: A.plainTitle,
-    plain: [A.plain1(gifts(core, w)), A.plain2(area(lu, w), area(ji, w)), A.plain3(cs[0]?.tip)],
+    plain: [A.plain1(gifts(core, w)), lu === ji ? A.plainBoth(area(lu, w)) : A.plain2(area(lu, w), area(ji, w)), A.plain3(cs[0]?.tip)],
   })
 
   const borrowed = !mains(ming).length

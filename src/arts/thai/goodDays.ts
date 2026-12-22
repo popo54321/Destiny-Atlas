@@ -46,18 +46,26 @@ const FIT: Record<string, { places: Place[]; reuk: Reuk[]; auspicious?: boolean 
   challenge: { places: ['อุตสาหะ', 'เดช'], reuk: ['racha'] },
   firstdate: { places: ['ศรี', 'บริวาร', 'มนตรี'], reuk: ['thewi', 'mahatthano'] },
 }
+/**
+ * What each lucky lunar day (ดิถี) counts for, as hora.in.th publishes it (hora.in.th/reuk): อำมฤตโชค is
+ * the best of the five. Counting them all as one point left January and February 2027 without a day
+ * for a new car (ROADMAP J69).
+ */
+const DITHI_POINTS: Record<S.GoodDithi, number> = { amrit: 3, mahasitthi: 2, sitthi: 2, chai: 1, racha: 1 }
 const BAD_REUK: Reuk[] = ['thalittho', 'choro', 'phetchakhat']
 /**
  * What the three harsh groups are used for, so they count for these matters and not against them:
  * ทลิทโท for asking (a hand in marriage, a loan, a job, money owed, a complaint), โจโร for a short
  * contest, เพชฌฆาต for rulings and for consecrating amulets. Sources: komchadluek.net/amulet/518448,
- * atime.live/chillon/templeandmutelu/2565.
+ * atime.live/chillon/templeandmutelu/2565. A new car: ทลิทโท is the ฤกษ์ for buying on instalments
+ * (ซื้อของเงินผ่อน; พลูหลวง, การให้ฤกษ์ฉบับง่าย, p. 6), and its own line says it is for that.
  */
 const HARSH_FOR: Record<string, Reuk[]> = {
   proposal: ['thalittho'],
   engagement: ['thalittho'],
   collect: ['thalittho'],
   loan: ['thalittho'],
+  car: ['thalittho'],
   interview: ['thalittho'],
   lawsuit: ['thalittho', 'phetchakhat'],
   court: ['phetchakhat'],
@@ -125,7 +133,7 @@ export function thaiDay(ctx: DayCtx): ArtDay {
     }
   }
   // Lunar-day (ดิถี) rules of the standard textbook.
-  if (rules.good.length) t.good(rules.good.length, w.goodDithi(rules.good.map((g) => S.GOOD_DITHI[g].th)))
+  if (rules.good.length) t.good(rules.good.reduce((n, g) => n + DITHI_POINTS[g], 0), w.goodDithi(rules.good.map((g) => S.GOOD_DITHI[g].th)))
   if (rules.bans.length) {
     if (auspicious) t.block(w.banBlock(rules.bans.map((b) => b.th)))
     else t.bad(1, w.ban(rules.bans.map((b) => b.th)))
@@ -173,7 +181,7 @@ export function thaiDay(ctx: DayCtx): ArtDay {
   const spans = S.moonNakshatras(d)
   const r = reukAt(spans, 9 * 60)
   if (r) {
-    if (fit.reuk.includes(r)) t.good(2, w.reukSuits(r))
+    if (fit.reuk.includes(r)) t.good(2, ctx.purpose.id === 'car' && r === 'thalittho' ? w.reukInstalments : w.reukSuits(r))
     else if (BAD_REUK.includes(r)) t.bad(1, w.reukHarsh(r))
     else t.good(0.5, w.reukPlain(r))
   }
@@ -181,6 +189,8 @@ export function thaiDay(ctx: DayCtx): ArtDay {
   // Best watch (ยามอัฐกาล): a planet good for the person, inside a good ฤกษ์.
   let best: string | undefined
   let bestScore = 1
+  /** Every watch by waking hours that the person can use, in case none stands out. */
+  const usable: { from: number; to: number; s: number; harsh: boolean }[] = []
   for (const y of yamAttakan(d)) {
     const from = toMin(y.from)
     const to = from + 90
@@ -188,14 +198,33 @@ export function thaiDay(ctx: DayCtx): ArtDay {
     if (ctx.daytimeOnly && (from < WAKING.from || to > WAKING.to)) continue
     const ws = watchScore(ctx, fit, y.planet as DayPlanet, reukAt(spans, from + 45), w, isRahuNight(wd, y.night))
     if (ws.kalakini) continue
+    if (from >= WAKING.from && to <= WAKING.to) usable.push({ from, to, s: ws.s, harsh: ws.harsh })
     if (ws.s > bestScore) {
       bestScore = ws.s
       best = w.best({ from: y.from, to: hm(to), night: y.night, index: y.index, planet: y.planet as DayPlanet, why: ws.why })
     }
   }
   const day = t.done('thai', [6, 3, -1.5], { best, slots: watchSlots(ctx, fit, spans, words), slotsNote: w.slotsNote })
+  // A day that may be used always gets a time (ROADMAP J69): with no watch above the rest, the longest
+  // stretch of the best ones, saying that they are all alike.
+  if (!day.best && day.grade !== 'Avoid') {
+    const s = longestBest(usable)
+    if (s) day.anyTime = w.anyTime({ from: hm(s.from), to: hm(s.to), harsh: s.harsh })
+  }
   const notes = [isan, setOutNote(ctx, day)].filter((x) => x !== null)
   return notes.length ? { ...day, notes } : day
+}
+
+/** The longest run of watches side by side that share the day's top score; the earliest of two alike. */
+function longestBest(watches: { from: number; to: number; s: number; harsh: boolean }[]) {
+  const top = Math.max(...watches.map((x) => x.s))
+  const runs: typeof watches = []
+  for (const x of watches.filter((y) => y.s === top)) {
+    const last = runs[runs.length - 1]
+    if (last && last.to === x.from && last.harsh === x.harsh) last.to = x.to
+    else runs.push({ ...x })
+  }
+  return runs.sort((a, b) => b.to - b.from - (a.to - a.from) || a.from - b.from)[0]
 }
 
 /** One watch's score, as the best-watch search counts it. */

@@ -108,6 +108,8 @@ export interface NineStarWords {
     trip: (dir: string | null) => string
     moving: string
     measure: string
+    /** The next months when the year and the month agree on a direction for a move. */
+    moveMonths: (months: { start: string; dirs: string[] }[]) => string
     plainColour: (colour: string, spot: string) => string
     plainTrip: (dir: string | null) => string
     plainMoving: string

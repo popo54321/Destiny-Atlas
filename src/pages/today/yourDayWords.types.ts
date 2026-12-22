@@ -29,7 +29,12 @@ export interface YourDayWords {
   stretch: (from: string, to: string) => string
   thenJoin: string
   noHours: string
-  noneLeft: string
+  /** No good hour is left: today's have gone by, or it had none. */
+  hoursOver: string
+  hoursNone: string
+  hoursLooking: string
+  /** `day` is null for tomorrow. */
+  hoursNext: (day: string | null, hours: string) => string
   /** One small thing to do for each topic, two of each so the card is not the same every day. */
   act: Record<DayTopic, readonly [string, string]>
   /** What to leave for another day, topic by topic. */

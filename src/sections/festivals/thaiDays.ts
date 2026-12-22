@@ -9,7 +9,7 @@ export const THAI_DAYS: Festival[] = [
   {
     id: 'wai-khru',
     names: { en: 'Wai Khru, the day to thank teachers', th: 'วันไหว้ครู' },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('A Thursday, the day of teachers. Most schools use the second Thursday of June, but each school sets its own day. Dance, music, boxing and other crafts hold theirs on a Thursday too.', 'วันพฤหัสบดี ซึ่งถือเป็นวันครู โรงเรียนส่วนใหญ่จัดพฤหัสบดีที่ 2 ของเดือนมิถุนายน แต่ละโรงเรียนกำหนดวันเอง ครูนาฏศิลป์ ดนตรีไทย และวิชาอื่นๆ ก็ไหว้วันพฤหัสบดีเหมือนกัน'),
     whatFor: b('Students thank the people who taught them and ask for a good year of study. People who dance, play music or practise a craft also honour the teachers who came before theirs.', 'นักเรียนไหว้ขอบคุณครูและขอพรให้เรียนได้ดี คนที่เรียนรำ ดนตรี หรือวิชาชีพต่างๆ ก็ไหว้ครูบาอาจารย์ที่สอนต่อกันมา'),
     offerings: [
@@ -22,7 +22,7 @@ export const THAI_DAYS: Festival[] = [
   {
     id: 'atthami-bucha',
     names: { en: 'Atthami Bucha, the Buddha’s cremation', th: 'วันอัฏฐมีบูชา', local: [{ lang: b('Pali', 'บาลี'), text: 'Aṭṭhamī Pūjā' }] },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('Eight days after Visakha Bucha, on the eighth day of the waning Moon. It is not a public holiday.', 'หลังวันวิสาขบูชา 8 วัน ตรงกับแรม 8 ค่ำ เดือน 6 (ปีที่มีเดือน 8 สองหน เลื่อนเป็นเดือน 7) ไม่ใช่วันหยุดราชการ'),
     whatFor: b('It remembers the day the Buddha’s body was cremated, eight days after he passed away. A temple in Uttaradit, Wat Phra Boromathat Thung Yang, acts out the ceremony every year.', 'วันถวายพระเพลิงพระพุทธสรีระ หลังพระพุทธเจ้าเสด็จดับขันธปรินิพพาน 8 วัน วัดพระบรมธาตุทุ่งยั้ง จังหวัดอุตรดิตถ์ จัดพิธีจำลองทุกปี'),
     offerings: [ALMS],
@@ -32,7 +32,7 @@ export const THAI_DAYS: Festival[] = [
   {
     id: 'sart-tenth-month',
     names: { en: 'Tenth-month merit of the South', th: 'สารทเดือนสิบ (ภาคใต้)' },
-    culture: 'thai',
+    origins: ['thai'],
     when: b('The 15 days of the waning Moon in the tenth Thai lunar month, in September or October. The last day counts most. Nakhon Si Thammarat is known for it.', 'แรม 1 ค่ำ ถึงแรม 15 ค่ำ เดือน 10 (เดือนขาดคือแรม 14 ค่ำ) ตรงกับกันยายนหรือตุลาคม วันสุดท้ายสำคัญที่สุด งานใหญ่อยู่ที่นครศรีธรรมราช'),
     whatFor: b('People in the South believe relatives who have died come home for these two weeks. Families give to the monks on their behalf (making merit), and those who live far away travel home.', 'ทางใต้เชื่อกันว่าญาติที่ล่วงลับได้กลับมาหาลูกหลานช่วง 15 วันนี้ ครอบครัวจึงทำบุญอุทิศส่วนกุศลให้ คนที่อยู่ไกลก็กลับบ้านมารวมญาติ'),
     offerings: [
@@ -48,7 +48,7 @@ export const THAI_DAYS: Festival[] = [
   {
     id: 'wan-phra',
     names: { en: 'Buddhist holy day (Wan Phra)', th: 'วันพระ' },
-    culture: 'thai',
+    origins: ['thai'],
     kind: 'monthly',
     when: b('Four days in each lunar month: the full moon, the new moon and the two half moons between.', 'เดือนละ 4 วันตามจันทรคติ คือขึ้น 8 ค่ำ ขึ้น 15 ค่ำ แรม 8 ค่ำ และแรม 15 ค่ำ (เดือนขาดเป็นแรม 14 ค่ำ)'),
     whatFor: b('The regular day for going to the temple, giving food to the monks and hearing a sermon. The day before is called wan kon (วันโกน), “shaving day”, because monks shave their heads before the full moon.', 'วันประจำสำหรับไปวัด ถวายภัตตาหาร และฟังเทศน์ วันก่อนวันพระเรียกว่าวันโกน ซึ่งพระปลงผมก่อนวันเพ็ญ'),

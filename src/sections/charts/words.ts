@@ -11,6 +11,8 @@ const EN: ChartsSectionWords = {
   readingsNote: 'What each tradition says about you, in plain English',
   yearAhead: 'Year ahead',
   theNextTwelveMonths: 'Which months look good and which need care',
+  shortReadings: 'Short readings',
+  shortReadingsNote: 'Small arts that each answer one question, such as your Maya day',
   compatibility: 'Compatibility',
   compareTwoSavedPeople: 'How two people get on: partners, friends or people you work with',
   goodDays: 'Good days',

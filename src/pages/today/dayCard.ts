@@ -4,7 +4,7 @@
 // results choose the lines, and what the arts do not say is left out.
 import type { ArtId } from '../../arts/types.ts'
 import { purposeById, PURPOSES, type Purpose } from '../../calendar/purposes.ts'
-import type { TimeSlot } from '../../calendar/gooddays/types.ts'
+import { wakingSlots, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import { DAY_TOPICS, hasPurpose, type DayTopic, type RowResult, type TraditionId } from '../../core/agree/index.ts'
 import { DAY_TOPIC_PURPOSE } from '../../core/agree/purposes.ts'
 import type { Tr } from '../../i18n/lang.ts'
@@ -60,23 +60,37 @@ export interface DayHours {
   read: boolean
   /** The good stretch on now, if any, and the next ones: two in all. */
   good: { slot: TimeSlot; now: boolean }[]
+  /** Whether today had good hours at all while people are up, gone by or still to come. */
+  had: boolean
 }
+
+/** Whether any of these arts reads single hours. */
+export const readsHours = (arts: DayAnswer['arts']): boolean => arts.some((x) => (x.slots?.length ?? 0) > 1)
 
 /** Minutes between two good stretches that are told as one. */
 const SMALL_GAP = 10
 
-/** The good hours still to come today, the same stretches the Today page counts. */
-export function dayHours(a: DayAnswer, own: TraditionId | null, minute: number): DayHours {
-  const slots = combinedSlots(a.arts, a.ctx.lang ?? 'en', { person: a.ctx.person, purpose: a.ctx.purpose, own })
-  // Stretches a few minutes apart (where two arts' hours change) read as one.
+const slotsOf = (a: Pick<DayAnswer, 'arts' | 'ctx'>, own: TraditionId | null) => combinedSlots(a.arts, a.ctx.lang ?? 'en', { person: a.ctx.person, purpose: a.ctx.purpose, own })
+
+/** A day's good stretches. Those a few minutes apart (where two arts' hours change) read as one. */
+export function goodStretches(a: Pick<DayAnswer, 'arts' | 'ctx'>, own: TraditionId | null, slots: TimeSlot[] = slotsOf(a, own)): TimeSlot[] {
   const good: TimeSlot[] = []
   for (const s of slots.filter((x) => x.rating === 'good')) {
     const last = good[good.length - 1]
     if (last && s.from - last.to < SMALL_GAP) good[good.length - 1] = { ...last, to: s.to }
     else good.push(s)
   }
+  return good
+}
+
+/** The good hours still to come today, the same stretches the Today page counts. */
+export function dayHours(a: DayAnswer, own: TraditionId | null, minute: number): DayHours {
+  const slots = slotsOf(a, own)
+  const good = goodStretches(a, own, slots)
   return {
-    read: slots.length > 1,
+    // A day whose hours are all alike is one long stretch when put together, and was still read by the hour.
+    read: readsHours(a.arts),
+    had: wakingSlots(good).length > 0,
     good: good
       .filter((s) => s.to > minute)
       .slice(0, 2)

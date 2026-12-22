@@ -10,6 +10,8 @@ export interface ChartsSectionWords {
   readingsNote: string
   yearAhead: string
   theNextTwelveMonths: string
+  shortReadings: string
+  shortReadingsNote: string
   compatibility: string
   compareTwoSavedPeople: string
   goodDays: string

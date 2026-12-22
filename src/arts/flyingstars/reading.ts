@@ -183,8 +183,8 @@ function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): R
   const money = outer.filter((s) => s.facingState === 'prosperous').map((s) => s.palace)
   const people = outer.filter((s) => s.mountainState === 'prosperous').map((s) => s.palace)
   const fit = houseFit(k, c)
-  const mine = (s: Sector) => GOOD_MANSIONS.some((m) => k.dirs[m] === s.palace)
-  const bed = outer.filter((s) => (s.mountainState === 'prosperous' || s.mountainState === 'growing') && mine(s)).map((s) => s.palace)
+  const isMine = (p: Palace) => GOOD_MANSIONS.some((m) => k.dirs[m] === p)
+  const mine = (s: Sector) => isMine(s.palace)
   const desk = outer.filter((s) => (s.facingState === 'prosperous' || s.facingState === 'growing') && mine(s)).map((s) => s.palace)
   // One sentence for a part that is both good for money and touchy, never "busy" and "quiet" both.
   const touchy = outer.filter((s) => touchyMoney(s) && (money.includes(s.palace) || desk.includes(s.palace))).map((s) => s.palace)
@@ -196,15 +196,15 @@ function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): R
     native: '佈局',
     paragraphs: [
       w.layout.money(running, money),
-      w.layout.people(running, people),
+      w.layout.people(running, people, advice.sleep),
       ...(touchy.length ? [w.layout.touchy(touchy)] : []),
       ...(quiet.length || !touchy.length ? [w.layout.quiet(quiet)] : []),
       w.layout.overall(best.slice(0, 3).map((s) => s.palace), best.slice(-2).map((s) => s.palace)),
       w.layout.house({ sitting: c.sitting.palace, houseGroup: fit.houseGroup, houseGua: fit.houseGua, group: k.group, fits: fit.fits, back: fit.sittingMansion, front: fit.facingMansion }),
-      w.layout.both(bed, desk),
+      w.layout.both({ sleep: advice.sleep, work: advice.work, sleepMine: isMine(advice.sleep), workMine: isMine(advice.work) }),
     ],
     plainTitle: w.layout.plainTitle(h.name),
-    plain: w.layout.plain({ money: busy, desk, people, bed, quiet, touchy, fits: fit.fits }),
+    plain: w.layout.plain({ money: busy, people, advice, quiet, touchy, fits: fit.fits }),
   })
 
   const mo = monthOverlay(now.year, now.month)

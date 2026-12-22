@@ -1,6 +1,7 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
-import type { BadDreamCustom, DreamTheme, OtherTradition } from '../../sections/dreams/types.ts'
+import type { DreamTheme } from '../../sections/dreams/types.ts'
+import type { OriginId } from '../../systems/regions.ts'
 
 export interface DreamsWords {
   title: string
@@ -24,9 +25,9 @@ export interface DreamsWords {
   chinese: string
   western: string
   /** Short names of the traditions, for the tags on a card. */
-  short: Record<BadDreamCustom['tradition'], string>
+  short: Record<OriginId, string>
   /** The headings of the other countries' readings. */
-  countries: Record<OtherTradition, string>
+  countries: Record<OriginId, string>
   /** The choices inside a dream. */
   happened: string
   happenedHint: string

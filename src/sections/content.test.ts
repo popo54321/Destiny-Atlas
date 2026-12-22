@@ -8,13 +8,13 @@ import { CHARMS } from './charms/charmList.ts'
 import { PLACES } from './pray/data.ts'
 import { PRAY_WISHES } from './pray/types.ts'
 import { TIPS } from './house/data.ts'
-import { HOUSE_TOPICS, HOUSE_TRADITIONS } from './house/types.ts'
+import { HOUSE_TOPICS } from './house/types.ts'
 import { purposeById } from '../calendar/purposes.ts'
 import { DREAMS, DREAM_TIMING } from './dreams/data.ts'
 import { DREAM_THEMES } from './dreams/types.ts'
 import { MILLER, ZHOU } from './dreams/sources.ts'
 import { SIGNS, UNDO_WAYS } from './signs/data.ts'
-import { SIGN_TOPICS, TRADITIONS } from './signs/types.ts'
+import { SIGN_TOPICS } from './signs/types.ts'
 import type { Entry } from './content.types.ts'
 
 /** Places people visit to pay respects; nobody goes there to ask for one thing. */
@@ -41,6 +41,11 @@ function pairs(v: unknown, out: { en: string; th: string }[] = []): { en: string
   }
   return out
 }
+
+/** The traditions the app began with, which every topic must cover. A people that comes later may have a single entry. */
+const SIX = ['thai', 'chinese', 'japanese', 'korean', 'indian', 'western'] as const
+/** The four with home beliefs, in the order the tips stand in. */
+const HOUSE_ORDER: readonly string[] = ['thai', 'chinese', 'indian', 'japanese']
 
 describe('list section data', () => {
   it.each(ENTRIES)('%s: ids are unique, lower case, with sources', (_, list) => {
@@ -137,10 +142,10 @@ describe('list section data', () => {
   it('fills Lucky home: every tradition, every part of the home, something to do and a source to check', () => {
     expect(TIPS.length).toBeGreaterThanOrEqual(20)
     // Indian Vastu and Japanese home lore (J42) are smaller, and shown only when chosen.
-    for (const x of HOUSE_TRADITIONS) expect(TIPS.filter((t) => t.tradition === x).length, x).toBeGreaterThanOrEqual(x === 'thai' || x === 'chinese' ? 8 : 3)
+    for (const x of HOUSE_ORDER) expect(TIPS.filter((t) => t.tradition === x).length, x).toBeGreaterThanOrEqual(x === 'thai' || x === 'chinese' ? 8 : 3)
     for (const x of HOUSE_TOPICS) expect(TIPS.some((t) => t.topic === x), x).toBe(true)
     // Tradition by tradition, in the order of the filter.
-    expect(TIPS.map((t) => HOUSE_TRADITIONS.indexOf(t.tradition))).toEqual(TIPS.map((t) => HOUSE_TRADITIONS.indexOf(t.tradition)).sort())
+    expect(TIPS.map((t) => HOUSE_ORDER.indexOf(t.tradition))).toEqual(TIPS.map((t) => HOUSE_ORDER.indexOf(t.tradition)).sort())
     for (const t of TIPS) {
       expect(t.doThis.length, t.id).toBeGreaterThan(0)
       expect(t.sources.some((s) => s.url?.startsWith('https://')), t.id).toBe(true)
@@ -161,12 +166,12 @@ describe('list section data', () => {
     expect(SIGNS.filter((s) => new Set(s.readings.map((r) => r.tradition)).size > 1).length).toBeGreaterThanOrEqual(SIGNS.length / 2)
     // Every tradition reads at least three signs, and Thai the most.
     const by = (t: string) => SIGNS.filter((s) => s.readings.some((r) => r.tradition === t)).length
-    for (const t of TRADITIONS) expect(by(t), t).toBeGreaterThanOrEqual(3)
-    expect(Math.max(...TRADITIONS.map(by))).toBe(by('thai'))
+    for (const t of SIX) expect(by(t), t).toBeGreaterThanOrEqual(3)
+    expect(Math.max(...SIX.map(by))).toBe(by('thai'))
   })
 
   it('gives ways to undo bad luck for every tradition, each with steps and a linked source', () => {
-    for (const t of TRADITIONS) expect(UNDO_WAYS.some((u) => u.tradition === t), t).toBe(true)
+    for (const t of SIX) expect(UNDO_WAYS.some((u) => u.tradition === t), t).toBe(true)
     for (const u of UNDO_WAYS) {
       expect(u.how.length, u.id).toBeGreaterThan(0)
       expect(u.sources.some((x) => x.url?.startsWith('https://')), u.id).toBe(true)

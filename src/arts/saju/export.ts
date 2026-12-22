@@ -23,7 +23,7 @@ const clashes = (a: Branch, b: Branch) => SIX_CLASH.has(pairKey(a, b))
 export const sajuExport: ArtExport = {
   id: 'saju',
   title: 'Korean Saju 사주팔자 with the Korean almanac 만세력',
-  school: () => 'Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.',
+  school: () => 'Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds less than the weight of one full character (10 points) of Fire, or a 巳午未 month chart of Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.',
   timing: () => 'Korean lunar dates, 절기 times and the 12직 month are in Korean time (KST, UTC+09:00); day lines follow the calendar date.',
   profile: (p, today) => sajuText(sj(p), p.name, today),
   reading: (p, today) => sajuReading(sj(p), today),

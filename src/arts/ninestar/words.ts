@@ -115,6 +115,10 @@ export const EN: NineStarWords = {
         ? `For a lucky trip this year (吉方位旅行), go ${dir} and stay at least one night; the further and longer, the stronger the effect, according to the tradition.`
         : 'This year has no fully lucky direction for you, so keep trips short and avoid moving house if you can.',
     moving: 'Before moving house, check both the year and the month directions on the calendar. A move against the year direction is said to last for years, against the month direction for months.',
+    moveMonths: (ms) =>
+      ms.length
+        ? ms.map((m) => `For about a month from ${m.start}, both are good towards the ${list(m.dirs)}.`).join(' ')
+        : 'In the next twelve months the two never agree on a good direction, so wait if you can.',
     measure: 'Nine Star Ki directions are measured from where you sleep: 30° each for north, south, east and west, and 60° each for the four corners.',
     plainColour: (colour, spot) => `Your lucky colour is ${colour}. Wearing it, or keeping it in ${spot}, is the traditional way to strengthen your luck.`,
     plainTrip: (dir) => (dir ? `For a lucky trip this year, head ${dir} and stay at least one night.` : 'No direction is fully lucky for you this year, so keep trips short and avoid moving house if you can.'),

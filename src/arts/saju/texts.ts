@@ -69,7 +69,7 @@ const GOD_TEXT: Record<TenGod, string> = {
 const SPOUSE_TAIL: Partial<Record<TenGod, { male?: string; female?: string }>> = {
   偏财: { male: 'romance' },
   正财: { male: 'the wife' },
-  七杀: { female: 'a lover' },
+  七杀: { female: 'someone intense or unexpected' },
   正官: { female: 'the husband' },
 }
 export function godText(g: TenGod, gender: string): string {
@@ -115,7 +115,7 @@ export const SHINSAL_TEXT: Record<string, string> = {
   천을귀인: 'the greatest of the noble stars: helpers appear in time of need and trouble tends to turn out well',
   문창귀인: 'a scholar star: quick learning, writing and success in exams',
   양인살: 'the blade: courage, drive and a fierce temper; suits medicine, law, the armed forces or other precise, surgical work, and is a reason to drive carefully',
-  백호살: 'the white tiger: strong energy that can bring sudden accidents or blood-related events to the relative of that pillar; channel it into demanding, precise work',
+  백호살: 'the tiger star: drive and focus, well used in demanding, exact work; the thing to watch is rushing',
   괴강살: 'a commanding star: strong will, intelligence and leadership; extremes of fortune, and a need for give and take in marriage',
   귀문관살: 'the ghost gate: sharp intuition, sensitivity and nervous energy; sleep, rest and a steady routine keep it in balance',
   원진살: 'resentment: irritation and grudges between the people of those pillars, often with a partner or family; patience and space help',
@@ -166,7 +166,7 @@ export const ELEMENT_HEALTH: Record<Element, string> = {
 export const ELEMENT_LUCK: Record<Element, { colour: string; direction: string; numbers: string; season: string; habit: string }> = {
   Wood: { colour: 'green and blue-green (청색)', direction: 'east', numbers: '3 and 8', season: 'spring', habit: 'walks among trees, plants at home, morning routines, learning something new' },
   Fire: { colour: 'red, pink and purple (적색)', direction: 'south', numbers: '2 and 7', season: 'summer', habit: 'sunlight, warm food, lively company, speaking and showing your work' },
-  Earth: { colour: 'yellow, beige and brown (황색)', direction: 'the centre, north-east and south-west', numbers: '5 and 10', season: 'the turn of each season', habit: 'regular meals, gardening, keeping promises and a steady home base' },
+  Earth: { colour: 'yellow, beige and brown (황색)', direction: 'the centre, north-east and south-west', numbers: '5 and 10', season: 'when the seasons change, around late January, April, July and October', habit: 'regular meals, gardening, keeping promises and a steady home base' },
   Metal: { colour: 'white, silver and gold (백색)', direction: 'west', numbers: '4 and 9', season: 'autumn', habit: 'decluttering, clear rules, breathing exercise and finishing what you start' },
   Water: { colour: 'black, navy and deep blue (흑색)', direction: 'north', numbers: '1 and 6', season: 'winter', habit: 'swimming, enough sleep, reading and quiet reflection, being near water' },
 }

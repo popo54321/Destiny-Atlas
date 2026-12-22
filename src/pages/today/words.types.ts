@@ -13,6 +13,7 @@ export interface TodayPageWords {
   thisIsAGood: (end: string | number) => string
   nextGoodStretch: (hm: string | number, end: string | number) => string
   noStretchLaterToday: string
+  noStretchToday: string
   downloadsACalendarFile: string
   allArtsTogetherThrough: string
   stretchHelp: string

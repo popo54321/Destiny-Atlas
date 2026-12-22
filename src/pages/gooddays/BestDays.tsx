@@ -27,7 +27,7 @@ export default function BestDays({ days, searched, lang, people }: { days: DayRe
       ) : (
         <ol className="gd-best-list">
           {best.map((d) => {
-            const only = d.arts.length === 1 ? { reasons: d.arts[0].reasons.slice(0, 1), best: d.arts[0].best } : null
+            const only = d.arts.length === 1 ? { reasons: d.arts[0].reasons.slice(0, 1), best: d.arts[0].best, anyTime: d.arts[0].anyTime } : null
             const one = only && d.iso !== todayIso() ? thatDay(only) : only
             return (
               <li key={d.iso} className={`grade-${d.grade.toLowerCase()}`}>
@@ -53,6 +53,7 @@ export default function BestDays({ days, searched, lang, people }: { days: DayRe
                     <TermText s={one.best} />
                   </span>
                 )}
+                {one?.anyTime && <span className="small gd-best-time">{one.anyTime}</span>}
                 <DayNotes notes={d.arts.flatMap((a) => a.notes ?? [])} />
               </li>
             )

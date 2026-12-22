@@ -10,7 +10,7 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { SIGNS, UNDO_WAYS } from '../../sections/signs/data.ts'
-import { SIGN_TOPICS, TRADITIONS, type Sign, type SignReading, type SignTable, type SignTopic, type Tradition } from '../../sections/signs/types.ts'
+import { SIGN_TOPICS, type Sign, type SignReading, type SignTable, type SignTopic } from '../../sections/signs/types.ts'
 import type { Both } from '../../sections/content.types.ts'
 import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources, Topics } from '../shelf/Shelf.tsx'
 import { SHELF_WORDS } from '../shelf/words.ts'
@@ -18,6 +18,7 @@ import { filterSigns, orderedReadings, searchSigns, signTraditions, topicCounts 
 import { Moles } from './Moles.tsx'
 import { SIGNS_WORDS } from './words.ts'
 import './signs.css'
+import { originsIn, shownWith, type OriginId } from '../../systems/regions.ts'
 
 /** The signs people look up most, offered when a search finds nothing. */
 const COMMON_SIGNS = ['eye-twitch', 'lizard-call', 'black-cat', 'itchy-palm', 'broken-mirror', 'owl']
@@ -95,7 +96,7 @@ function Table({ table }: { table: SignTable }) {
   )
 }
 
-function SignDetail({ s, first, onBack }: { s: Sign; first: CultureFilter<Tradition>; onBack: () => void }) {
+function SignDetail({ s, first, onBack }: { s: Sign; first: CultureFilter<OriginId>; onBack: () => void }) {
   const [lang] = useLang()
   const w = useWords(SIGNS_WORDS)
   const t = useText()
@@ -134,16 +135,15 @@ function SignDetail({ s, first, onBack }: { s: Sign; first: CultureFilter<Tradit
 }
 
 /** The ways to undo bad luck, tradition by tradition. */
-function UndoWays({ tradition }: { tradition: CultureFilter<Tradition> }) {
+function UndoWays({ tradition }: { tradition: CultureFilter<OriginId> }) {
   const w = useWords(SIGNS_WORDS)
   const t = useText()
-  const ways = UNDO_WAYS.filter((u) => inFilter(tradition, u.tradition))
+  const ways = UNDO_WAYS.filter((u) => inFilter(tradition, shownWith({ origins: [u.tradition] })))
   return (
     <>
       <p>{w.undoIntro}</p>
-      {TRADITIONS.map((tr) => {
+      {originsIn(ways.map((u) => u.tradition)).map((tr) => {
         const own = ways.filter((u) => u.tradition === tr)
-        if (!own.length) return null
         return (
           <section key={tr} className="sign-undo-group">
             <h3>{w.traditions[tr]}</h3>
@@ -235,7 +235,7 @@ export default function SignsPage() {
         <Moles />
       ) : shelf === 'undoWays' ? (
         <>
-          <ShelfAdjust shown={UNDO_WAYS.filter((u) => inFilter(tradition, u.tradition)).length} total={UNDO_WAYS.length} on={tradition ? [filterLabel(tradition, w.traditions, lang)!] : []} onClear={() => setTradition(null)}>
+          <ShelfAdjust shown={UNDO_WAYS.filter((u) => inFilter(tradition, shownWith({ origins: [u.tradition] }))).length} total={UNDO_WAYS.length} on={tradition ? [filterLabel(tradition, w.traditions, lang)!] : []} onClear={() => setTradition(null)}>
             <div className="shelf-filters">{picker}</div>
           </ShelfAdjust>
           <UndoWays tradition={tradition} />

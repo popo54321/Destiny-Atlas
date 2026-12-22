@@ -4,14 +4,14 @@ import type { ChartResult } from '../../chart/engine/chart.ts'
 import { BRANCH_INFO, CONTROLS, ELEMENTS, ELEMENT_CN, GENERATES, STEM_INFO, tenGod, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import { johuStems } from './climate.ts'
-import { type StrengthResult } from './strength.ts'
+import { STRUCTURE_OF, type StrengthResult, type Structure } from './strength.ts'
 import type { ChartAnalysis } from './analysis.ts'
 import type { PillarKey, SimplePillar } from './pillars.ts'
 import { patternKey } from './pattern.ts'
 import { assessPillar, yearGanZhi, type FlowAssessment } from './flow.ts'
 import { stretchNow } from './luckNow.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
-import { BAZI_WORDS, type BaziWords, type FlowNoteFacts, type PatternFacts, type RelFacts, type StrengthFacts } from './words.ts'
+import { BAZI_WORDS, type BaziWords, type FlowNoteFacts, type LoveStep, type PatternFacts, type RelFacts, type StrengthFacts } from './words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 
 // Natal interactions are named in Chinese; map them to the calendar's kinds.
@@ -37,6 +37,17 @@ export function relFacts(r: { type?: string; zh: string; detail: string; with?: 
 
 const generatorOf = (e: Element) => ELEMENTS.find((x) => GENERATES[x] === e)!
 const controllerOf = (e: Element) => ELEMENTS.find((x) => CONTROLS[x] === e)!
+
+/**
+ * Which of the five sides of life the chart's own balance backs: false when the side's element is on the
+ * list to go easy on. No advice in the reading may point at a side that is false here (J70).
+ */
+export function sidesThatHelp(dm: Element, s: StrengthResult): Record<Structure, boolean> {
+  const ok = (e: Element) => !s.unfavourable.includes(e)
+  return { Companion: ok(dm), Output: ok(GENERATES[dm]), Wealth: ok(CONTROLS[dm]), Influence: ok(controllerOf(dm)), Resource: ok(generatorOf(dm)) }
+}
+
+const loveStepOf = (pct: number, helps: boolean): LoveStep => (pct === 0 ? 'none' : pct >= 20 ? 'strong' : pct < 5 ? 'faint' : helps ? 'steady' : 'costs')
 
 /** The day in February when 立春 falls (China time), which starts the solar year. */
 function lichunDay(year: number): number {
@@ -132,6 +143,7 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   const weakSide = s.label === 'Weak' || s.label === 'Very weak'
   const side = strongSide ? 'strong' : weakSide ? 'weak' : 'even'
   const extreme = s.label === 'Very strong' || s.label === 'Very weak'
+  const helps = sidesThatHelp(dm.element, s)
   const elCn = (e: Element) => `${w.element[e]} ${ELEMENT_CN[e]}`
 
   // 1. Day Master
@@ -179,13 +191,14 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
 
   // 3. Pattern
   const pf = patternFacts(a, simple)
+  const patternCosts = a.pattern.tenGod && !helps[STRUCTURE_OF[a.pattern.tenGod]] ? w.patternCosts[STRUCTURE_OF[a.pattern.tenGod]] : undefined
   sections.push({
     id: 'pattern',
     title: w.pattern.title,
     native: a.pattern.zh,
-    paragraphs: [w.pattern.p1(w.patternName(patternKey(a.pattern), a.pattern.en), pf ? w.patternDetail(pf) : a.pattern.detail), a.pattern.tenGod ? w.patternText[patternKey(a.pattern)!] : ''].filter(Boolean),
+    paragraphs: [w.pattern.p1(w.patternName(patternKey(a.pattern), a.pattern.en), pf ? w.patternDetail(pf) : a.pattern.detail), a.pattern.tenGod ? (patternCosts ? [w.patternPlain[patternKey(a.pattern)!][0], patternCosts].join(' ') : w.patternText[patternKey(a.pattern)!]) : ''].filter(Boolean),
     plainTitle: w.pattern.plainTitle,
-    plain: a.pattern.tenGod ? [w.patternPlain[patternKey(a.pattern)!].join(' ')] : [w.pattern.plainNone],
+    plain: a.pattern.tenGod ? [patternCosts ? [w.patternPlain[patternKey(a.pattern)!][0], patternCosts].join(' ') : w.patternPlain[patternKey(a.pattern)!].join(' ')] : [w.pattern.plainNone],
   })
 
   // 4. Ten Gods profile
@@ -196,12 +209,12 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
     id: 'tengods',
     title: w.tenGods.title,
     native: '十神',
-    paragraphs: [w.tenGods.intro, ...(absentStructures.length ? [w.tenGods.absent(absentStructures)] : [])],
+    paragraphs: [w.tenGods.intro, ...(absentStructures.length ? [w.tenGods.absent(absentStructures, helps)] : [])],
     bullets: top.map((g) => w.tenGods.bullet(g.key, g.percent)),
     plainTitle: w.tenGods.plainTitle,
     plain: [
       ...(top.length ? top : ranked).slice(0, 2).map((g) => w.rolePlain[g.key].trait),
-      ...(absentStructures.length ? [absentStructures.slice(0, 2).map((k) => w.missingRole[k]).join(' ')] : []),
+      ...(absentStructures.length ? [absentStructures.slice(0, 2).map((k) => (helps[k] && w.missingHelps[k]) || w.missingRole[k]).join(' ')] : []),
     ],
   })
 
@@ -209,19 +222,21 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   const struct = (k: string) => a.structures.find((x) => x.key === k)?.percent ?? 0
   const workEls = s.favourable.slice(0, 2)
   const strongWork = (['Influence', 'Output', 'Wealth', 'Resource', 'Companion'] as const).filter((k) => struct(k) >= ({ Influence: 20, Output: 20, Wealth: 20, Resource: 25, Companion: 30 } as const)[k])
-  const wealthUseful = s.favourable.includes(CONTROLS[dm.element])
+  const suits = strongWork.filter((k) => helps[k])
+  const moneyRank = { money: helps.Wealth, rank: helps.Influence }
   sections.push({
     id: 'career',
     title: w.career.title,
     native: '事業 · 財運',
-    paragraphs: [...strongWork.map((k) => w.career.line[k]), w.career.industries(workEls), w.career.money(dm.element, CONTROLS[dm.element], wealthUseful)].filter(Boolean),
+    paragraphs: [...strongWork.map((k) => (helps[k] ? w.career.line[k] : w.career.lineCosts(k))), w.career.industries(workEls), w.career.money(dm.element, CONTROLS[dm.element], moneyRank)].filter(Boolean),
     plainTitle: w.career.plainTitle,
-    plain: [strongWork.length ? w.career.plainWork(strongWork.slice(0, 2)) : w.career.plainNone, w.career.plainFields(workEls[0], workEls[1]), w.career.plainMoney(wealthUseful)],
+    plain: [suits.length ? w.career.plainWork(suits.slice(0, 2)) : strongWork.length ? w.career.plainWorkCosts[strongWork[0]] : w.career.plainNone, w.career.plainFields(workEls[0], workEls[1]), w.career.plainMoney(moneyRank)],
   })
 
   // 6. Relationships
   const spouseGods: TenGod[] = female ? ['正官', '七杀'] : ['正财', '偏财']
   const spousePct = a.tenGods.filter((g) => spouseGods.includes(g.key)).reduce((t, g) => t + g.percent, 0)
+  const loveStep = loveStepOf(spousePct, female ? helps.Influence : helps.Wealth)
   const loveStars = a.stars.filter((x) => ['桃花', '紅艷', '紅鸞', '天喜', '孤鸞', '孤辰', '寡宿', '陰差陽錯', '金輿'].includes(x.zh))
   const dayRels = a.interactions.filter((r) => r.pillars.includes('day'))
   const palaceEl = BRANCH_INFO[dayP.branch].element
@@ -232,14 +247,14 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
     title: w.love.title,
     native: '婚姻 · 感情',
     paragraphs: [
-      w.love.spouse(spouseGods, spousePct),
+      w.love.spouse(spouseGods, spousePct, loveStep),
       w.love.palace({ branch: dayP.branch, animal: w.animal[dayP.branch], element: w.element[palaceEl], tone: palaceTone }),
       dayRels.length ? w.love.dayRels(dayRels.map((r) => `${w.relName(r.zh, r.en)} ${r.zh} (${w.relDetail(relFacts(r))})`), dayTension) : '',
     ].filter(Boolean),
     bullets: loveStars.map((x) => w.love.star({ zh: x.zh, pillar: x.pillar })),
     plainTitle: w.love.plainTitle,
     plain: [
-      w.love.plainSpouse(spousePct),
+      w.love.plainSpouse(loveStep),
       [w.love.plainPalace(palaceTone), dayRels.length ? w.love.plainHome(dayTension) : ''].filter(Boolean).join(' '),
       [
         loveStars.some((x) => ['桃花', '紅艷', '紅鸞', '天喜', '金輿'].includes(x.zh)) ? w.love.plainCharm : '',
@@ -288,12 +303,13 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
   })
 
   // 9. Stars
-  const caution = new Set(['羊刃', '劫煞', '亡神', '災煞', '天羅地網', '十惡大敗', '孤辰', '寡宿', '孤鸞', '陰差陽錯'])
+  const caution = new Set(['羊刃', '劫煞', '亡神', '災煞', '十惡大敗', '孤辰', '寡宿', '孤鸞', '陰差陽錯'])
   const good = a.stars.filter((x) => !caution.has(x.zh))
   const bad = a.stars.filter((x) => caution.has(x.zh))
   const starPhrase = (x: { zh: string; meaning: string }) => w.starPhrase(x.zh, x.meaning)
-  const goodPhrases = [...new Set(good.map(starPhrase))].slice(0, 2)
-  const badPhrases = [...new Set(bad.map(starPhrase))].slice(0, 2)
+  // The ones that matter most: the person's own day first, then the month, the hour and the year.
+  const named = (xs: typeof good, n: number) => [...new Set((['day', 'month', 'hour', 'year'] as const).flatMap((k) => xs.filter((x) => x.pillar === k)).map(starPhrase))].slice(0, n)
+  const [watch] = named(bad, 1)
   const voidAreas = [...new Set(a.kongWang.hits.map((h) => w.areaShort[h.pillar]))]
   sections.push({
     id: 'stars',
@@ -303,8 +319,8 @@ export function baziReading(chart: ChartResult, today = new Date(), lang: Lang =
     bullets: [...good, ...bad].map((x) => w.stars.bullet({ zh: x.zh, pillar: x.pillar, branch: x.branch })),
     plainTitle: w.stars.plainTitle,
     plain: [
-      w.stars.plainCount(good.length, bad.length, goodPhrases),
-      ...(badPhrases.length ? [w.stars.plainWatch(badPhrases)] : []),
+      w.stars.plainGood(named(good, 2)),
+      ...(watch ? [w.stars.plainWatch(watch)] : []),
       ...(voidAreas.length ? [w.stars.plainVoid(voidAreas)] : []),
     ],
   })

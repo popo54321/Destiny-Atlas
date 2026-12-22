@@ -13,7 +13,8 @@ import { KEYS } from '../../core/store/keys.ts'
 import { readJson, writeJson } from '../../core/store/storage.ts'
 import { getLang, type Lang } from '../../i18n/lang.ts'
 import { FAMILIES, GROUPS, familyInfo, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
-import { OLD_FAMILIES } from '../../systems/regions.ts'
+import { answerNewArts } from './newArts.ts'
+import { OLD_FAMILIES, ORIGINS, type RegionId } from '../../systems/regions.ts'
 
 /**
  * One part of a mix: a whole culture, or one art of a culture that has several. The arts carry
@@ -61,7 +62,20 @@ export const CULTURE_EXTRA: Partial<Record<CultureId, ArtId[]>> = { thai: ['nume
 
 const isArt = (v: string): v is ArtId => (ORDER.culture as readonly string[]).includes(v)
 const isCulture = (v: string): v is CultureId => GROUPS.some((g) => g.id === v)
-const artsIn = (c: CultureId): ArtId[] => GROUPS.find((g) => g.id === c)!.arts
+/** Every art of a culture, later ones too. */
+const allArtsIn = (c: CultureId): ArtId[] => GROUPS.find((g) => g.id === c)!.arts
+/**
+ * What a chosen culture holds. For the six the app began with that is their arts among the first
+ * nine, for good, as with 'all': an art that comes later is ticked beside its culture
+ * ("mix:japanese+art.sukuyo"), so it never joins a choice made before it came (J99). A culture that
+ * comes later holds all its arts.
+ */
+const artsIn = (c: CultureId): ArtId[] => {
+  const first = firstNine(allArtsIn(c))
+  return first.length ? first : allArtsIn(c)
+}
+/** The arts a tap ticks beside a chosen culture, one by one: those that came after it. */
+export const laterArtsIn = (c: CultureId): ArtId[] => allArtsIn(c).filter((a) => !artsIn(c).includes(a))
 const isPart = (v: string): v is MixPart => (v.startsWith('art.') ? isArt(v.slice(4)) : isCulture(v))
 
 /** The parts of a mix, in the order they were ticked. */
@@ -119,6 +133,7 @@ export function lensCultures(lens: Lens): CultureId[] {
 export function lensArts(lens: Lens): ArtId[] {
   if (lens.startsWith('art:')) return [lens.slice(4) as ArtId]
   if (lens === 'all') return firstNine(ORDER.culture)
+  if (lens === 'world') return [...ORDER.culture]
   const wanted = new Set<ArtId>(lens.startsWith('mix:') ? mixParts(lens).flatMap(partArts) : lensCultures(lens).flatMap(artsIn))
   return ORDER.culture.filter((a) => wanted.has(a))
 }
@@ -138,13 +153,27 @@ export function lensOf(arts: readonly ArtId[]): Lens | null {
   const has = new Set(arts)
   if (!has.size) return null
   if (has.size === FIRST_NINE.length && FIRST_NINE.every((a) => has.has(a))) return 'all'
-  if (ORDER.culture.every((a) => has.has(a))) return 'world'
+  return ORDER.culture.every((a) => has.has(a)) ? 'world' : mixLens(arts)
+}
+
+/** The arts as cultures and single arts, however many: only the Everything button chooses arts still to come. */
+function mixLens(arts: readonly ArtId[]): Lens {
+  const has = new Set(arts)
   const cultures = [...new Set([...has].map(groupOfArt))]
-  const parts = cultures.flatMap((c): MixPart[] => (artsIn(c).every((a) => has.has(a)) ? [c] : artsIn(c).filter((a) => has.has(a)).map((a) => `art.${a}` as const)))
+  const parts = cultures.flatMap((c): MixPart[] => {
+    const whole = artsIn(c).every((a) => has.has(a))
+    return [...(whole ? [c] : []), ...(whole ? laterArtsIn(c) : allArtsIn(c)).filter((a) => has.has(a)).map((a) => `art.${a}` as const)]
+  })
   if (parts.length === 1) return parts[0].startsWith('art.') ? `art:${parts[0].slice(4) as ArtId}` : `culture:${parts[0] as CultureId}`
   const mix: Lens = `mix:${parts.join('+')}`
   const family = wholeFamily(mix)
   return family ? familyLens(family) : mix
+}
+
+/** The choice after ticking by hand: 'all' for the first nine, never 'world', which would sign the person up for later arts. */
+const tickedLens = (arts: readonly ArtId[]): Lens | null => {
+  const lens = lensOf(arts)
+  return lens === 'world' ? mixLens(arts) : lens
 }
 
 /** The chosen arts in the order they were ticked, culture by culture. */
@@ -153,23 +182,36 @@ const tickedArts = (lens: Lens): ArtId[] => {
   return lensCultures(lens).flatMap((c) => arts.filter((a) => groupOfArt(a) === c))
 }
 
+/** The cultures of a region that can be chosen, in reading order. */
+export const regionCultures = (id: RegionId): CultureId[] => Object.keys(ORIGINS).filter((c): c is CultureId => isCulture(c) && ORIGINS[c].region === id)
+
 /**
- * The choice after a tap on a culture, a whole family or one art in the panel. A tap adds it, and
- * a tap on something already ticked takes it off. Two taps narrow instead: with everything chosen,
+ * The choice after a tap on a culture, a whole region or one art in the panel. A tap adds it, and
+ * a tap on something already ticked takes it off. A culture is added with its later arts, which then
+ * show as ticked beside it. Two taps narrow instead: with everything chosen,
  * a tap starts again from just that; and with a whole culture chosen, a tap on one of its arts
  * keeps only that art of it. The last thing ticked stays, so the choice is never empty.
  */
-export function toggled(lens: Lens, tap: `family:${FamilyId}` | `culture:${CultureId}` | `art:${ArtId}`): Lens {
-  const arts = lensArts(tap.startsWith('family:') ? familyLens(tap.slice(7) as FamilyId) : (tap as Lens))
-  if (isWide(lens)) return lensOf(arts)!
+export function toggled(lens: Lens, tap: `region:${RegionId}` | `culture:${CultureId}` | `art:${ArtId}`): Lens {
+  const cultures = tap.startsWith('region:') ? regionCultures(tap.slice(7) as RegionId) : tap.startsWith('culture:') ? [tap.slice(8) as CultureId] : []
+  const arts = cultures.length ? cultures.flatMap(allArtsIn) : [tap.slice(4) as ArtId]
+  if (isWide(lens)) return tickedLens(arts)!
   const now = tickedArts(lens)
   if (tap.startsWith('art:')) {
     const c = groupOfArt(arts[0])
-    if (artsIn(c).length > 1 && wholeCultures(lens).includes(c)) return lensOf(now.filter((a) => groupOfArt(a) !== c || a === arts[0]))!
+    // An art that came later stands beside the whole culture, so it is only ticked or taken off.
+    const narrows = artsIn(c).length > 1 && artsIn(c).includes(arts[0])
+    if (narrows && wholeCultures(lens).includes(c)) return tickedLens(now.filter((a) => groupOfArt(a) !== c || a === arts[0] || !artsIn(c).includes(a)))!
   }
-  const next = arts.every((a) => now.includes(a)) ? now.filter((a) => !arts.includes(a)) : [...now, ...arts.filter((a) => !now.includes(a))]
-  return lensOf(next) ?? lens
+  const on = cultures.length ? cultures.every((c) => artsIn(c).every((a) => now.includes(a))) : now.includes(arts[0])
+  const next = on ? now.filter((a) => !arts.includes(a)) : [...now, ...arts.filter((a) => !now.includes(a))]
+  return tickedLens(next) ?? lens
 }
+
+/** The choice with one more art in it, for "Add it" on the card for a new art. */
+export const withArt = (lens: Lens, art: ArtId): Lens => tickedLens([...tickedArts(lens), art]) ?? lens
+/** The choice without an art, for "Leave it out". The last art stays. */
+export const withoutArt = (lens: Lens, art: ArtId): Lens => tickedLens(tickedArts(lens).filter((a) => a !== art)) ?? lens
 
 /** The one culture a choice points at (a culture, or an art's culture), else null. */
 export function lensCulture(lens: Lens): CultureId | null {
@@ -214,7 +256,11 @@ function save(next: LensState): void {
   store.notify()
 }
 
-export const setLens = (lens: Lens): void => save({ ...getLensState(), lens, chosen: true })
+export function setLens(lens: Lens): void {
+  // A later art somebody chose for themselves needs no card to offer it.
+  answerNewArts(lensArts(lens).filter((a) => !(FIRST_NINE as readonly ArtId[]).includes(a)), 'added')
+  save({ ...getLensState(), lens, chosen: true })
+}
 export const setCombine = (combine: boolean): void => save({ ...getLensState(), combine })
 
 /** Forgets the cached choice, so the next read comes from storage (tests). */
@@ -265,7 +311,8 @@ export type CultureFilter<T extends string> = T | 'mine' | null
 export function startFilter<T extends string>(options: readonly T[], lens: Lens = getLensState().lens): CultureFilter<T> {
   const mine = isWide(lens) ? [] : options.filter((o) => (lensCultures(lens) as readonly string[]).includes(o))
   if (mine.length === 1) return mine[0]
-  return mine.length && mine.length < options.length ? 'mine' : null
+  // Only a culture can be chosen, so with all of those in the choice there is nothing to narrow.
+  return mine.length && mine.length < options.filter(isCulture).length ? 'mine' : null
 }
 
 /** Whether something held by these cultures passes a page's culture filter. */

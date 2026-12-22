@@ -101,12 +101,12 @@ describe('ticking and unticking', () => {
   it('starts again from one thing when everything was chosen', () => {
     expect(tap('all', 'culture:indian')).toBe('culture:indian')
     expect(tap('all', 'art:ziwei')).toBe('art:ziwei')
-    expect(tap('all', 'family:east')).toBe(EAST)
+    expect(tap('all', 'region:east')).toBe(EAST)
   })
   it('never leaves nothing chosen', () => {
     expect(tap('culture:thai', 'culture:thai')).toBe('culture:thai')
     expect(tap('art:bazi', 'art:bazi')).toBe('art:bazi')
-    expect(tap(EAST, 'family:east')).toBe(EAST)
+    expect(tap(EAST, 'region:east')).toBe(EAST)
   })
   it('mixes single arts with cultures, and narrows a whole culture to one art', () => {
     expect(tap('culture:thai', 'art:bazi')).toBe('mix:thai+art.bazi')
@@ -119,7 +119,7 @@ describe('ticking and unticking', () => {
   it('takes the simplest name for a family or for everything', () => {
     expect(tap('culture:chinese', 'culture:japanese', 'culture:korean')).toBe(EAST)
     expect(tap(EAST, 'culture:korean')).toBe('mix:chinese+japanese')
-    expect(tap(EAST, 'family:south', 'culture:western')).toBe('all')
+    expect(tap(EAST, 'region:southseasia', 'culture:western')).toBe('all')
   })
   it('gives every set of arts a choice that holds exactly those arts', () => {
     const arts = [...ORDER.culture]

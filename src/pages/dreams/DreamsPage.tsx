@@ -18,7 +18,7 @@ import type { Both } from '../../sections/content.types.ts'
 import { Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, ShelfNote, ShelfNotFound, ShelfSearch, Sources } from '../shelf/Shelf.tsx'
 import { SHELF_WORDS } from '../shelf/words.ts'
 import { AfterBadDream } from './AfterBadDream.tsx'
-import { allSources, FLAG, sortBooks } from './books.tsx'
+import { allSources, flagged, sortBooks } from './books.tsx'
 import { Care } from './Care.tsx'
 import { Diary, DiaryDoor } from './Diary.tsx'
 import { searchDreams } from './filters.ts'
@@ -41,7 +41,7 @@ function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: s
   const books: Parameters<typeof sortBooks>[0] = []
   if (d.thai)
     books.push({ id: 'thai', key: 'thai', node: (
-      <Part title={`${FLAG.thai} ${w.thai}`}>
+      <Part title={flagged('thai', w.thai)}>
         <p>{t(d.thai.says)}</p>
         {d.thai.numbers.length > 0 && (
           <div className="dream-numbers">
@@ -67,14 +67,14 @@ function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: s
     ) })
   if (d.chinese)
     books.push({ id: 'chinese', key: 'chinese', node: (
-      <Part title={`${FLAG.chinese} ${w.chinese}`}>
+      <Part title={flagged('chinese', w.chinese)}>
         <p>{t(d.chinese.says)}</p>
         <OwnLines lines={d.chinese.lines} />
       </Part>
     ) })
-  if (d.western) books.push({ id: 'western', key: 'western', node: <Part title={`${FLAG.western} ${w.western}`}><p>{t(d.western.says)}</p></Part> })
+  if (d.western) books.push({ id: 'western', key: 'western', node: <Part title={flagged('western', w.western)}><p>{t(d.western.says)}</p></Part> })
   for (const c of COUNTRY_READINGS[d.id] ?? [])
-    books.push({ id: c.tradition, key: c.tradition, node: <Part title={`${FLAG[c.tradition]} ${w.countries[c.tradition]}`}><p>{t(c.says)}</p></Part> })
+    books.push({ id: c.tradition, key: c.tradition, node: <Part title={flagged(c.tradition, w.countries[c.tradition])}><p>{t(c.says)}</p></Part> })
   return (
     <ShelfDetail title={`${d.icon} ${t(d.names)}`} sub={`${w.themes[d.theme]} · ${[other, ...local].join(' · ')}`} back={back} onBack={onBack} ask>
       <Part title={w.inPlainWords}>

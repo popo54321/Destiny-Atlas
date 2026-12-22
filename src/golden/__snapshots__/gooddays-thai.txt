@@ -155,8 +155,8 @@
     19:30-21:00 good ยามกลางคืน Night watch 2 (จันทร์ Moon) | your เดช planet, มหัทธโนฤกษ์ | Moon watch: good for gentle requests, love and family.
     21:00-22:30 good ยามกลางคืน Night watch 3 (ศุกร์ Venus) | มหัทธโนฤกษ์ | Venus watch: good for love, art, beauty, money and buying nice things.
     22:30-00:00 good ยามกลางคืน Night watch 4 (อังคาร Mars) | your ศรี planet, มหัทธโนฤกษ์ | Mars watch: good for bold action, sport and competing; poor for making peace.
-2027-01-08 wd5: Fair score 2 (agree 0, against 0)
-  [thai] Fair 2
+2027-01-08 wd5: Good score 4 (agree 1, against 0)
+  [thai] Good 4
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -688,11 +688,11 @@
 ==================== any, en, daytime only true: ranked ====================
 
 2027-01-12 Good 4.5
+2027-01-08 Good 4
 2027-01-21 Good 4
 2027-01-05 Good 3.5
 2027-01-14 Good 3.5
 2027-01-23 Good 3
-2027-01-08 Fair 2
 2027-01-28 Fair 1.5
 2027-01-29 Fair 1
 2027-01-20 Fair 0.5
@@ -859,8 +859,8 @@
     19:30-21:00 good ยามกลางคืน Night watch 2 (จันทร์ Moon) | your เดช planet, มหัทธโนฤกษ์ | Moon watch: good for gentle requests, love and family.
     21:00-22:30 good ยามกลางคืน Night watch 3 (ศุกร์ Venus) | มหัทธโนฤกษ์ | Venus watch: good for love, art, beauty, money and buying nice things.
     22:30-00:00 good ยามกลางคืน Night watch 4 (อังคาร Mars) | your ศรี planet, มหัทธโนฤกษ์ | Mars watch: good for bold action, sport and competing; poor for making peace.
-2027-01-08 wd5: Fair score 2 (agree 0, against 0)
-  [thai] Fair 2
+2027-01-08 wd5: Good score 4 (agree 1, against 0)
+  [thai] Good 4
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -1392,11 +1392,11 @@
 ==================== any, en, daytime only false: ranked ====================
 
 2027-01-12 Good 4.5
+2027-01-08 Good 4
 2027-01-21 Good 4
 2027-01-05 Good 3.5
 2027-01-14 Good 3.5
 2027-01-23 Good 3
-2027-01-08 Fair 2
 2027-01-28 Fair 1.5
 2027-01-29 Fair 1
 2027-01-20 Fair 0.5
@@ -1563,8 +1563,8 @@
     19:30-21:00 good ยามกลางคืนที่ 2 (ดาวจันทร์) | ดาวเดชของคุณและมหัทธโนฤกษ์ | ยามจันทร์: เหมาะกับการขอความช่วยเหลือ ความรัก และครอบครัว
     21:00-22:30 good ยามกลางคืนที่ 3 (ดาวศุกร์) | มหัทธโนฤกษ์ | ยามศุกร์: เหมาะกับความรัก ศิลปะ ความงาม เรื่องเงิน และซื้อของดี
     22:30-00:00 good ยามกลางคืนที่ 4 (ดาวอังคาร) | ดาวศรีของคุณและมหัทธโนฤกษ์ | ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน
-2027-01-08 wd5: Fair score 2 (agree 0, against 0)
-  [thai] Fair 2
+2027-01-08 wd5: Good score 4 (agree 1, against 0)
+  [thai] Good 4
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
     slots note: ยามอัฐกาล กลางวันแปดยามเริ่ม 06:00 กลางคืนแปดยามเริ่ม 18:00 ยามละชั่วโมงครึ่ง แต่ละยามมีดาวเป็นเจ้ายาม ยามไหนเข้ากับทักษาของคุณและฤกษ์ของดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นยามกลางคืนของวันก่อนตามแบบไทย
@@ -2096,11 +2096,11 @@
 ==================== any, th, daytime only true: ranked ====================
 
 2027-01-12 Good 4.5
+2027-01-08 Good 4
 2027-01-21 Good 4
 2027-01-05 Good 3.5
 2027-01-14 Good 3.5
 2027-01-23 Good 3
-2027-01-08 Fair 2
 2027-01-28 Fair 1.5
 2027-01-29 Fair 1
 2027-01-20 Fair 0.5
@@ -2171,8 +2171,8 @@
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
-2027-01-08 wd5: Good score 4 (agree 1, against 0)
-  [thai] Good 4
+2027-01-08 wd5: Excellent score 6 (agree 1, against 0)
+  [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
@@ -2364,8 +2364,8 @@
 
 ==================== wedding, en, daytime only true: ranked ====================
 
+2027-01-08 Excellent 6
 2027-01-12 Good 4.5
-2027-01-08 Good 4
 2027-01-21 Good 4
 2027-01-01 Fair 1.5
 2027-01-05 Fair 1.5
@@ -2435,8 +2435,8 @@
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
     slots note: ยามอัฐกาล กลางวันแปดยามเริ่ม 06:00 กลางคืนแปดยามเริ่ม 18:00 ยามละชั่วโมงครึ่ง แต่ละยามมีดาวเป็นเจ้ายาม ยามไหนเข้ากับทักษาของคุณและฤกษ์ของดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นยามกลางคืนของวันก่อนตามแบบไทย
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
-2027-01-08 wd5: Good score 4 (agree 1, against 0)
-  [thai] Good 4
+2027-01-08 wd5: Excellent score 6 (agree 1, against 0)
+  [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
     ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
@@ -2628,8 +2628,8 @@
 
 ==================== wedding, th, daytime only true: ranked ====================
 
+2027-01-08 Excellent 6
 2027-01-12 Good 4.5
-2027-01-08 Good 4
 2027-01-21 Good 4
 2027-01-01 Fair 1.5
 2027-01-05 Fair 1.5
@@ -2695,8 +2695,8 @@
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
-2027-01-08 wd5: Good score 4 (agree 1, against 0)
-  [thai] Good 4
+2027-01-08 wd5: Excellent score 6 (agree 1, against 0)
+  [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
@@ -2883,8 +2883,8 @@
 
 ==================== move, en, daytime only true: ranked ====================
 
+2027-01-08 Excellent 6
 2027-01-27 Good 4.5
-2027-01-08 Good 4
 2027-01-20 Good 3.5
 2027-01-05 Fair 2.5
 2027-01-06 Fair 2
@@ -2954,8 +2954,8 @@
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
     slots note: ยามอัฐกาล กลางวันแปดยามเริ่ม 06:00 กลางคืนแปดยามเริ่ม 18:00 ยามละชั่วโมงครึ่ง แต่ละยามมีดาวเป็นเจ้ายาม ยามไหนเข้ากับทักษาของคุณและฤกษ์ของดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นยามกลางคืนของวันก่อนตามแบบไทย
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
-2027-01-08 wd5: Good score 4 (agree 1, against 0)
-  [thai] Good 4
+2027-01-08 wd5: Excellent score 6 (agree 1, against 0)
+  [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
     ! ช่วงเช้าดวงจันทร์อยู่โจโรฤกษ์ (ฤกษ์ของโจร หัวไว ทำอะไรเร็ว และกล้าเสี่ยง) เป็นฤกษ์ที่ตำราให้เลี่ยง
@@ -3142,8 +3142,8 @@
 
 ==================== move, th, daytime only true: ranked ====================
 
+2027-01-08 Excellent 6
 2027-01-27 Good 4.5
-2027-01-08 Good 4
 2027-01-20 Good 3.5
 2027-01-05 Fair 2.5
 2027-01-06 Fair 2

@@ -16,6 +16,7 @@ import {
   periodAt,
   periodOfYear,
   periodStart,
+  yearOverlay,
   type FormationId,
   type MansionStar,
   type Mountain,
@@ -23,7 +24,7 @@ import {
   type Palace,
   type Star,
 } from '../../arts/flyingstars/flyingstars.ts'
-import { chartYears, houseFit, loadHomes, newHomeId, readSectors, saveHomes, touchyMoney, type Home, type Sector } from '../../arts/flyingstars/home.ts'
+import { chartYears, homeAdvice, houseFit, loadHomes, newHomeId, readSectors, saveHomes, touchyMoney, type Home, type Sector } from '../../arts/flyingstars/home.ts'
 import { flyingStarsReading } from '../../arts/flyingstars/reading.ts'
 import { FLYINGSTARS_WORDS } from '../../arts/flyingstars/words.ts'
 import { PLAIN_FS_VIEW, cellKind } from '../../arts/flyingstars/plainView.ts'
@@ -110,7 +111,7 @@ export interface HouseAnswer {
   sectors: Sector[]
   /** Where the facing star of the period running now sits: the place for the front door, a desk, a busy room. */
   money: Palace[]
-  /** Where its mountain star sits: the place for bedrooms and rest. */
+  /** The part for bedrooms and rest, chosen as the home reading does; none when its mountain star sits in the middle. */
   rest: Palace[]
   /** The money places with a 5 or a sickness star beside them: use them, but no drilling. */
   touchy: Palace[]
@@ -155,7 +156,7 @@ export function houseAnswer(facingDeg: number, period: Star, lang: Lang, person?
     sectors,
     money: money.map((s) => s.palace),
     touchy,
-    rest: outer.filter((s) => s.mountainState === 'prosperous').map((s) => s.palace),
+    rest: outer.some((s) => s.mountainState === 'prosperous') ? [homeAdvice(sectors, k, yearOverlay(solarYearMonth(today.getTime()).year).afflictions, now).sleep] : [],
     quiet: outer.filter((s) => (s.mountain === 5 || s.facing === 5) && !touchy.includes(s.palace)).map((s) => s.palace),
     formations: c.formations.map((id) => {
       const past = isPastFormation(id, c.period, now)

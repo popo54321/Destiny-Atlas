@@ -1,6 +1,6 @@
 import type { Purpose } from '../../calendar/purposes.ts'
 import type { ArtId } from '../../arts/types.ts'
-import { hm, type DayCtx, type TimeSlot } from '../../calendar/gooddays/types.ts'
+import { hm, wakingSlots, type DayCtx, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import type { Grade } from '../../calendar/gooddays/types.ts'
 import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
@@ -69,7 +69,9 @@ export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, 
             ? next.from <= nowMinute
               ? pickWords(W).thisIsAGood(end(next.to))
               : pickWords(W).nextGoodStretch(hm(next.from), end(next.to))
-            : pickWords(W).noStretchLaterToday}
+            : wakingSlots(goodStretches).length
+              ? pickWords(W).noStretchLaterToday
+              : pickWords(W).noStretchToday}
         </div>}
         {(grade === 'Fair' || grade === 'Avoid' || (live ? !next : !goodStretches.length)) && (
           <NextGoodDay className="today-better" ctx={ctx} purpose={purpose} arts={arts} own={own} lang={lang} />

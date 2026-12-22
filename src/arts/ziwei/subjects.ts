@@ -25,7 +25,7 @@ const read: Read = (x, s, w) => {
     ...ps.flatMap((p) => p.stars.flatMap((q): Line[] => (q.hua === '忌' ? [{ t: w.sentence(z.plainCare(p.name)), tone: 'care' }] : q.hua === '祿' ? [{ t: w.sentence(z.plainGood(p.name)), tone: 'easy' }] : []))),
   ]
   return {
-    ...settle(easeOf(ps.reduce((n, p) => n + Math.sign(areaScore(p)), 0)), lines, (e) => w.house(s, e)),
+    ...settle(easeOf(ps.reduce((n, p) => n + Math.sign(areaScore(c, p)), 0)), lines, (e) => w.house(s, e)),
     todo: w.ziweiDo[s],
     term: PALACES[s].join(' · '),
     why: ps.map((p) => palaceParagraph(c, p, z)),

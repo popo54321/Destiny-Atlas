@@ -4,16 +4,17 @@
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
-import { cultureName, filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
+import { filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
 import type { CultureFilter } from '../../shared/lens/lens.ts'
-import { CHARMS } from '../../sections/charms/charmList.ts'
-import { CHARM_USES, FINDER_TRADITIONS, type Charm, type CharmUse, type FinderTradition } from '../../sections/charms/charmTypes.ts'
+import { CHARMS, CHARM_ORIGINS } from '../../sections/charms/charmList.ts'
+import { CHARM_USES, type Charm, type CharmUse } from '../../sections/charms/charmTypes.ts'
 import { BUY_SAFELY, BUY_SOURCES } from '../../sections/charms/buySafely.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { Lines, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { Lines, Part, Picker, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { openGoodDay } from '../house/links.ts'
 import { FINDER_START, filterCharms, type FinderFilters } from './finder.ts'
 import { CHARMS_WORDS } from './words.ts'
+import { ORIGIN_NAMES, type OriginId } from '../../systems/regions.ts'
 
 export function CharmDetail({ c, onBack, onGuide, go }: { c: Charm; onBack: () => void; onGuide: () => void; go?: (tab: string) => void }) {
   const [lang] = useLang()
@@ -27,7 +28,7 @@ export function CharmDetail({ c, onBack, onGuide, go }: { c: Charm; onBack: () =
     [w.retire, c.retire],
   ]
   return (
-    <ShelfDetail title={t(c.names)} sub={[c.names.local?.map((x) => `${x.text} (${t(x.lang)})`).join(', '), w.list(c.traditions.map((x) => cultureName(x, lang))), w.kept[c.kept]].filter(Boolean).join(' · ')} onBack={onBack}>
+    <ShelfDetail title={t(c.names)} sub={[c.names.local?.map((x) => `${x.text} (${t(x.lang)})`).join(', '), w.list(c.origins.map((x) => ORIGIN_NAMES[lang][x])), w.kept[c.kept]].filter(Boolean).join(' · ')} onBack={onBack}>
       <Part title={w.whatCharm}>
         <p>{t(c.what)}</p>
       </Part>
@@ -85,8 +86,8 @@ interface FinderProps {
   filters: FinderFilters
   onFilters: (f: FinderFilters) => void
   /** Whose charms: starts on the choice of what to see (ROADMAP J22). */
-  tradition: CultureFilter<FinderTradition>
-  onTradition: (t: CultureFilter<FinderTradition>) => void
+  tradition: CultureFilter<OriginId>
+  onTradition: (t: CultureFilter<OriginId>) => void
   onOpen: (id: string) => void
   onGuide: () => void
 }
@@ -95,7 +96,7 @@ export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen
   const [lang] = useLang()
   const w = useWords(CHARMS_WORDS)
   const t = (b: Both) => pick(b, lang)
-  const names = Object.fromEntries(FINDER_TRADITIONS.map((c) => [c, cultureName(c, lang)])) as Record<FinderTradition, string>
+  const names = ORIGIN_NAMES[lang]
   const clear = () => {
     onFilters(FINDER_START)
     onTradition(null)
@@ -109,14 +110,14 @@ export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen
       <ShelfAdjust shown={list.length} total={CHARMS.length} on={[filterLabel(tradition, names, lang), filters.use && w.use[filters.use], filters.kept && w.kept[filters.kept]].filter((x): x is string => !!x)} onClear={clear}>
         <div className="shelf-filters">
           <Pills<CharmUse> label={w.forWhat} options={CHARM_USES.map((id) => ({ id, label: w.use[id] }))} value={filters.use} onChange={(use) => onFilters({ ...filters, use })} />
-          <Pills label={w.tradition} options={[...mineOption(lang), ...FINDER_TRADITIONS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={onTradition} />
+          <Picker label={w.tradition} options={[...mineOption(lang), ...CHARM_ORIGINS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={onTradition} />
           <Pills<'worn' | 'home'> label={w.whereKept} options={(['worn', 'home'] as const).map((id) => ({ id, label: w.kept[id] }))} value={filters.kept} onChange={(kept) => onFilters({ ...filters, kept })} />
         </div>
       </ShelfAdjust>
-      <LensNote options={FINDER_TRADITIONS} filter={tradition} names={names} onAll={() => onTradition(null)} lang={lang} />
+      <LensNote options={CHARM_ORIGINS} filter={tradition} names={names} onAll={() => onTradition(null)} lang={lang} />
       <ShelfList pose="bracelet" total={CHARMS.length} shown={list.length} onReset={clear}>
         {list.map((c) => (
-          <ShelfCard key={c.id} title={t(c.names)} sub={[c.traditions.map((x) => names[x]).join(', '), w.kept[c.kept]].join(' · ')} text={t(c.what)} tags={c.uses.map((x) => w.use[x])} onOpen={() => onOpen(c.id)} />
+          <ShelfCard key={c.id} title={t(c.names)} sub={[c.origins.map((x) => names[x]).join(', '), w.kept[c.kept]].join(' · ')} text={t(c.what)} tags={c.uses.map((x) => w.use[x])} onOpen={() => onOpen(c.id)} />
         ))}
       </ShelfList>
     </>

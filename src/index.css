@@ -206,3 +206,4 @@ fieldset { min-width: 0; }
 @media print {
   .to-top { display: none !important; }
 }
+.copy-hint { margin-top: 0.6rem; }

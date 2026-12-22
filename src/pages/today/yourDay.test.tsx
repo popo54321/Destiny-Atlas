@@ -25,6 +25,7 @@ import { dayActs, dayHours, dayLucky } from './dayCard.ts'
 import type { Saved } from './dayParts.ts'
 import { holyToday } from './holyToday.ts'
 import { nextGoodDaySteps } from './nextGoodDay.ts'
+import { nextGoodHoursSteps } from './nextGoodHours.ts'
 import YourDay from './YourDay.tsx'
 import { YOUR_DAY_WORDS } from './yourDayWords.ts'
 
@@ -54,8 +55,8 @@ afterEach(() => {
   _resetLensCache()
   _resetPeopleCache()
 })
-async function show(lens: Lens, combine = false, lang = 'en', today = '2026-12-22') {
-  vi.setSystemTime(new Date(`${today}T03:00:00Z`))
+async function show(lens: Lens, combine = false, lang = 'en', today = '2026-12-22', clock = '03:00') {
+  vi.setSystemTime(new Date(`${today}T${clock}:00Z`))
   localStorage.setItem('bazi.lang.v1', lang)
   localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine, chosen: true }))
   localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'p0', form: FORM, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'p0', meId: 'p0' }))
@@ -156,6 +157,22 @@ describe('the hours', () => {
     // Numerology reads the day as a whole and has no hours.
     expect(dayHours(ask('art:numerology'), null, 600).read).toBe(false)
   })
+  it('tells a day with no good hour from one whose good hours are over (J69)', () => {
+    const had = days(30).map((iso) => dayHours(ask('art:thai', iso), null, 1440))
+    for (const h of had) expect(h.good).toEqual([])
+    expect(new Set(had.map((h) => h.had))).toEqual(new Set([true, false]))
+  })
+  it('looks for the next ones from tomorrow, in waking hours and never on a day to avoid', () => {
+    for (const iso of days(10)) {
+      const next = all(nextGoodHoursSteps(ask('art:thai', iso).ctx, ['thai'], null))!
+      expect(next.days).toBeGreaterThan(0)
+      expect(next.from).toBeGreaterThanOrEqual(420)
+      expect(next.to).toBeLessThanOrEqual(1260)
+      const a = ask('art:thai', next.iso)
+      expect(a.grade).not.toBe('Avoid')
+      expect(dayHours(a, null, next.from).good[0].slot.from).toBeLessThanOrEqual(next.from)
+    }
+  })
 })
 
 describe('the card', () => {
@@ -174,6 +191,17 @@ describe('the card', () => {
     act(() => link.click())
     expect(peekGoodDaysAsk()).toEqual({ purpose: 'any', from: bad, days: 31 })
     expect(box.querySelector('a[href="#pray"]')).toBeTruthy()
+  })
+  it('at 09:20 on a day with no good hour says so, and gives the next ones (J69)', async () => {
+    const plain = days(60).find((iso) => !dayHours(ask('art:thai', iso), null, 0).had)!
+    await show('art:thai', false, 'en', plain, '02:20')
+    expect(box.textContent).toContain('No hour stands out today.')
+    expect(box.textContent).toMatch(/Next good hours: .+, \d\d:\d\d–\d\d:\d\d\./)
+    act(() => root!.unmount())
+    root = null
+    const had = days(60).find((iso) => dayHours(ask('art:thai', iso), null, 0).had)!
+    await show('art:thai', false, 'th', had, '16:59')
+    expect(box.textContent).toMatch(/ช่วงดีของวันนี้ผ่านไปแล้วช่วงดีถัดไปคือ.+ \d\d:\d\d–\d\d:\d\d น\./)
   })
   it('says when to set out next, only when the card reads Thai (J66)', async () => {
     const rows = () => [...box.querySelectorAll('.yd-row')].filter((r) => r.querySelector('dt')!.textContent!.includes('Set out'))

@@ -32,8 +32,6 @@ const uniq = <T,>(xs: T[]) => [...new Set(xs)]
 const P = PALACE_EN
 /** "the south and the north-west": parts of a home in plain words. */
 const spots = (ps: Palace[]) => list(uniq(ps).map((p) => `the ${P[p]}`))
-/** "is the best place" or "are the best places". */
-const bestPlace = (ps: Palace[]) => (uniq(ps).length > 1 ? 'are the best places' : 'is the best place')
 const MONTH_FULL: Record<string, string> = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June', Jul: 'July', Aug: 'August', Sep: 'September', Oct: 'October', Nov: 'November', Dec: 'December' }
 const fullDate = (d: string) => d.replace(/[A-Z][a-z]{2}$/, (m) => MONTH_FULL[m] ?? m)
 const GOOD_FOR: Record<GoodFor, string> = { both: 'work or a busy living area, and also for sleep', work: 'work or a busy living area', rest: 'sleep or quiet study', everyday: 'everyday living' }
@@ -216,25 +214,31 @@ export const EN: FlyingStarsWords = {
     plainTitle: (name) => `${name}: how to use the rooms`,
     money: (period, at) =>
       `Money and activity: the facing star of the period now running, ${period}, sits in the ${list(at.map((p) => P[p])) || 'centre'}. ${at.length ? 'A door, a busy living room, a desk or anything that moves (people walking through, a fan, running water) there wakes it up.' : 'It is locked in the centre, so keep the centre open and use the next best sector.'}`,
-    people: (period, at) =>
-      `Health and relationships: the mountain star of the period now running, ${period}, sits in the ${list(at.map((p) => P[p])) || 'centre'}. ${at.length ? 'A bedroom there, or something solid and still (a tall cupboard, a wall, a bookcase), supports it.' : 'It is locked in the centre, so use the next best sector for sleep.'}`,
+    people: (period, at, sleep) =>
+      `Health and relationships: the mountain star of the period now running, ${period}, sits in the ${list(at.map((p) => P[p])) || 'centre'}. ${at.length && !at.includes(sleep) ? `The Five Yellow is there too, so keep it calm and use the ${P[sleep]} for the bedroom.` : at.length ? 'A bedroom there, or something solid and still (a tall cupboard, a wall, a bookcase), supports it.' : `It is locked in the centre, so use the next best sector for sleep, the ${P[sleep]}.`}`,
     quiet: (at) => `Keep quiet: ${list(at.map((p) => P[p])) || 'no sector'} ${at.length > 1 ? 'hold' : 'holds'} the natal Five Yellow. Avoid noisy work there and keep it tidy and calm.`,
     touchy: (at) =>
       `Use, but gently: the ${list(at.map((p) => P[p]))} ${at.length > 1 ? 'have' : 'has'} a money star in season with a 5 or a sickness star beside it. A desk, a door or a sitting room there is fine; drilling and building are not. Keep something metal there.`,
     overall: (best, weakest) => `Overall the strongest sectors are ${list(best.map((p) => P[p]))}; the weakest are ${list(weakest.map((p) => P[p]))}.`,
     house: (o) =>
       `Eight Mansions check: the house sits in ${P[o.sitting]}, so it is ${o.houseGroup === 'East' ? 'an' : 'a'} ${o.houseGroup} house (宅卦 ${o.houseGua}). You are ${o.group} group, so it ${o.fits ? 'suits you' : 'is not your group; it still works, but lean on your good directions inside it'}. Its back is your ${mz(o.back)} side and its front your ${mz(o.front)} side.`,
-    both: (bed, desk) =>
-      `Rooms that suit both your Gua and the stars: for sleep, ${list(bed.map((p) => P[p])) || 'none fully, so pick the best mountain star and point the bed head to your 天醫'}; for work, ${list(desk.map((p) => P[p])) || 'none fully, so pick the best facing star and face your 生氣'}.`,
+    both: (o) =>
+      `The stars and your Gua together: sleep in the ${P[o.sleep]}${o.sleepMine ? ', which is also one of your good directions' : ' and point the bed head to your 天醫, as it is not one of your good directions'}. Work in the ${P[o.work]}${o.workMine ? ', which is also one of your good directions' : ' and face your 生氣, as it is not one of your good directions'}.`,
     plain: (o) => [
       [
-        o.money.length ? `For money and activity, keep ${spots(o.money)} busy: a door, a desk or people passing through all help.` : o.touchy.length ? '' : 'The best money luck sits in the middle of the home, so keep the middle open and work in the next best spot.',
-        o.touchy.length ? `${cap(spots(o.touchy))} ${uniq(o.touchy).length > 1 ? 'are' : 'is'} good for work and money but touchy: a desk or a door there is fine, drilling and building are not, and something metal helps.` : '',
-        o.desk.length ? `For you personally, ${spots(o.desk)} ${bestPlace(o.desk)} to work.` : '',
+        o.money.length ? `For money and activity, keep ${spots(o.money)} busy: a door, a desk or people passing through all help.` : o.touchy.length ? '' : 'The best money luck sits in the middle of the home, so keep the middle open.',
+        o.touchy.length ? `${cap(spots(o.touchy))} ${uniq(o.touchy).length > 1 ? 'are' : 'is'} good for money but touchy: a desk or a door there is fine, drilling and building are not, and something metal helps.` : '',
+        o.money.includes(o.advice.work) ? '' : `The ${P[o.advice.work]} is the best place to work.`,
       ].filter(Boolean).join(' '),
       [
-        o.people.length ? `For rest and relationships, ${spots(o.people)} is best for a bedroom, or for something solid and still like a tall bookcase.` : 'The best luck for rest sits in the middle of the home, so sleep in the next best spot.',
-        o.bed.length ? `For you personally, ${spots(o.bed)} ${bestPlace(o.bed)} to sleep.` : '',
+        !o.people.length
+          ? `The best luck for rest sits in the middle of the home, so the ${P[o.advice.sleep]} is the best bedroom.`
+          : o.people.includes(o.advice.sleep)
+            ? `For rest and relationships, ${spots(o.people)} is best for a bedroom, or for something solid and still like a tall bookcase.`
+            : `${cap(spots(o.people))} has the best luck for rest, but trouble sits there too, so the ${P[o.advice.sleep]} is the better bedroom.`,
+        o.advice.careful.sleep
+          ? o.advice.sleepAlt ? `This year, sleep in the ${P[o.advice.sleepAlt]} instead if you can.` : 'This year, keep that room calm.'
+          : o.advice.sleepAlt ? `If you use that room for work, the ${P[o.advice.sleepAlt]} is the next best bedroom.` : '',
       ].filter(Boolean).join(' '),
       [
         o.quiet.length ? `Keep ${spots(o.quiet)} calm and quiet, with no noisy work there.` : '',

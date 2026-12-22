@@ -3,6 +3,7 @@
 import type { MonthGridWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 import { LUNAR_MONTHS } from '../../arts/vedic/panchang.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 const ord = (n: number) => {
   const s = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] ?? 'th'
@@ -10,7 +11,7 @@ const ord = (n: number) => {
 }
 
 const EN: MonthGridWords = {
-  culture: { thai: 'Thai', chinese: 'Chinese', japanese: 'Japanese', korean: 'Korean', indian: 'Indian', western: 'Western' },
+  culture: ORIGIN_NAMES.en,
   smallDate: {
     thai: 'the Thai lunar date: waxing while the Moon grows, waning while it shrinks',
     chinese: 'the Chinese lunar date (month.day, so 11.5 is day 5 of the 11th month)',

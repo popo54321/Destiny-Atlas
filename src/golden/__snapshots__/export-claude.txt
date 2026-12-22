@@ -40,7 +40,7 @@ Ten Gods share: Direct Resource 32.22%, Friend 14.44%, Eating God 13.33%, Direct
 Day Master strength: Strong (56.67% support; month 辰 Earth, 相)
 Favourable elements: Wood, Water. Unfavourable: Earth, Metal, Fire
 Pattern: 正印格 Direct Resource pattern
-Symbolic stars: 天乙貴人 Nobleman in day; 文昌 Intelligence in hour; 羊刃 Sword (Goat Blade) in year; 亡神 Death God in hour; 驛馬 Travelling Horse in hour; 國印貴人 National Seal in hour; 福星貴人 Fortune Star in hour; 國印貴人 National Seal in year; 紅鸞 Red Phoenix in hour; 天羅地網 Heaven and Earth Net in month; 天羅地網 Heaven and Earth Net in hour; 寡宿 Lonesome in day
+Symbolic stars: 天乙貴人 Nobleman in day; 文昌 Intelligence in hour; 羊刃 Sword (Goat Blade) in year; 亡神 Death God in hour; 驛馬 Travelling Horse in hour; 國印貴人 National Seal in hour; 福星貴人 Fortune Star in hour; 國印貴人 National Seal in year; 紅鸞 Red Phoenix in hour; 寡宿 Lonesome in day
 Void branches (空亡): by day 戌亥, by year 申酉
 Interactions inside the chart: 六沖 戌辰 clash (year+month); 六破 戌未 destruction (year+day); 刑 戌未 punishment (bullying) (year+day); 天干合 戊癸 combine (Fire) (month+hour)
 Palaces: 胎元 己未 天上火; 胎息 丙午 天河水; 命宮 壬申 剑锋金; 身宮 甲戌 山头火
@@ -207,7 +207,7 @@ Ten Gods share: Direct Resource 32.22%, Friend 14.44%, Eating God 13.33%, Direct
 Day Master strength: Strong (56.67% support; month 辰 Earth, 相)
 Favourable elements: Wood, Water. Unfavourable: Earth, Metal, Fire
 Pattern: 正印格 Direct Resource pattern
-Symbolic stars: 天乙貴人 Nobleman in day; 文昌 Intelligence in hour; 羊刃 Sword (Goat Blade) in year; 亡神 Death God in hour; 驛馬 Travelling Horse in hour; 國印貴人 National Seal in hour; 福星貴人 Fortune Star in hour; 國印貴人 National Seal in year; 紅鸞 Red Phoenix in hour; 天羅地網 Heaven and Earth Net in month; 天羅地網 Heaven and Earth Net in hour; 寡宿 Lonesome in day
+Symbolic stars: 天乙貴人 Nobleman in day; 文昌 Intelligence in hour; 羊刃 Sword (Goat Blade) in year; 亡神 Death God in hour; 驛馬 Travelling Horse in hour; 國印貴人 National Seal in hour; 福星貴人 Fortune Star in hour; 國印貴人 National Seal in year; 紅鸞 Red Phoenix in hour; 寡宿 Lonesome in day
 Void branches (空亡): by day 戌亥, by year 申酉
 Interactions inside the chart: 六沖 戌辰 clash (year+month); 六破 戌未 destruction (year+day); 刑 戌未 punishment (bullying) (year+day); 天干合 戊癸 combine (Fire) (month+hour)
 Palaces: 胎元 己未 天上火; 胎息 丙午 天河水; 命宮 壬申 剑锋金; 身宮 甲戌 山头火
@@ -374,7 +374,7 @@ Ten Gods share: Eating God 20%, Direct Resource 14.44%, Rob Wealth 13.33%, Frien
 Day Master strength: Weak (42.22% support; month 戌 Earth, 休)
 Favourable elements: Wood, Fire. Unfavourable: Earth, Metal, Water
 Pattern: 食神格 Eating God pattern
-Symbolic stars: 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 亡神 Death God in hour; 福星貴人 Fortune Star in month; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in day; 天羅地網 Heaven and Earth Net in month; 天羅地網 Heaven and Earth Net in hour; 日德 Day Virtue in day
+Symbolic stars: 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 亡神 Death God in hour; 福星貴人 Fortune Star in month; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in day; 日德 Day Virtue in day
 Void branches (空亡): by day 子丑, by year 戌亥
 Interactions inside the chart: 六合 卯戌 combine (Fire) (year+month); 六害 卯辰 harm (year+day); 六沖 戌辰 clash (month+day); 半合 亥卯 half Wood frame (hour+year)
 Palaces: 胎元 辛丑 壁上土; 胎息 辛酉 石榴木; 命宮 戊申 大驿土; 身宮 庚戌 钗钏金
@@ -541,7 +541,7 @@ Ten Gods share: Eating God 20%, Direct Resource 14.44%, Rob Wealth 13.33%, Frien
 Day Master strength: Weak (42.22% support; month 戌 Earth, 休)
 Favourable elements: Wood, Fire. Unfavourable: Earth, Metal, Water
 Pattern: 食神格 Eating God pattern
-Symbolic stars: 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 亡神 Death God in hour; 福星貴人 Fortune Star in month; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in day; 天羅地網 Heaven and Earth Net in month; 天羅地網 Heaven and Earth Net in hour; 日德 Day Virtue in day
+Symbolic stars: 天乙貴人 Nobleman in hour; 太極貴人 Tai Ji Nobleman in year; 亡神 Death God in hour; 福星貴人 Fortune Star in month; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in day; 日德 Day Virtue in day
 Void branches (空亡): by day 子丑, by year 戌亥
 Interactions inside the chart: 六合 卯戌 combine (Fire) (year+month); 六害 卯辰 harm (year+day); 六沖 戌辰 clash (month+day); 半合 亥卯 half Wood frame (hour+year)
 Palaces: 胎元 辛丑 壁上土; 胎息 辛酉 石榴木; 命宮 戊申 大驿土; 身宮 庚戌 钗钏金
@@ -708,7 +708,7 @@ Ten Gods share: Rob Wealth 24.44%, Hurting Officer 21.11%, Friend 18.89%, Direct
 Day Master strength: Strong (60% support; month 寅 Wood, 相)
 Favourable elements: Water, Earth, Metal. Unfavourable: Fire, Wood
 Pattern: 傷官格 Hurting Officer pattern
-Symbolic stars: 太極貴人 Tai Ji Nobleman in month; 祿神 Prosperity in hour; 驛馬 Travelling Horse in month; 劫煞 Robbing in day; 桃花 Peach Blossom in hour; 劫煞 Robbing in month; 國印貴人 National Seal in month; 國印貴人 National Seal in year; 福星貴人 Fortune Star in hour; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in hour; 天喜 Heavenly Happiness in day; 災煞 Disaster in hour; 天羅地網 Heaven and Earth Net in year; 天羅地網 Heaven and Earth Net in day; 孤鸞 Lonely Phoenix in day; 孤辰 Solitary in day
+Symbolic stars: 太極貴人 Tai Ji Nobleman in month; 祿神 Prosperity in hour; 驛馬 Travelling Horse in month; 劫煞 Robbing in day; 桃花 Peach Blossom in hour; 劫煞 Robbing in month; 國印貴人 National Seal in month; 國印貴人 National Seal in year; 福星貴人 Fortune Star in hour; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in hour; 天喜 Heavenly Happiness in day; 災煞 Disaster in hour; 孤鸞 Lonely Phoenix in day; 孤辰 Solitary in day
 Void branches (空亡): by day 子丑, by year 申酉
 Interactions inside the chart: 六害 寅巳 harm (month+day); 刑 寅巳 punishment (ungrateful) (month+day); 半合 寅午 half Fire frame (month+hour)
 Palaces: 胎元 己巳 大林木; 胎息 壬申 剑锋金; 命宮 乙酉 泉中水; 身宮 乙酉 泉中水
@@ -873,7 +873,7 @@ Ten Gods share: Rob Wealth 24.44%, Hurting Officer 21.11%, Friend 18.89%, Direct
 Day Master strength: Strong (60% support; month 寅 Wood, 相)
 Favourable elements: Water, Earth, Metal. Unfavourable: Fire, Wood
 Pattern: 傷官格 Hurting Officer pattern
-Symbolic stars: 太極貴人 Tai Ji Nobleman in month; 祿神 Prosperity in hour; 驛馬 Travelling Horse in month; 劫煞 Robbing in day; 桃花 Peach Blossom in hour; 劫煞 Robbing in month; 國印貴人 National Seal in month; 國印貴人 National Seal in year; 福星貴人 Fortune Star in hour; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in hour; 天喜 Heavenly Happiness in day; 災煞 Disaster in hour; 天羅地網 Heaven and Earth Net in year; 天羅地網 Heaven and Earth Net in day; 孤鸞 Lonely Phoenix in day; 孤辰 Solitary in day
+Symbolic stars: 太極貴人 Tai Ji Nobleman in month; 祿神 Prosperity in hour; 驛馬 Travelling Horse in month; 劫煞 Robbing in day; 桃花 Peach Blossom in hour; 劫煞 Robbing in month; 國印貴人 National Seal in month; 國印貴人 National Seal in year; 福星貴人 Fortune Star in hour; 天德貴人 Heavenly Virtue in day; 月德貴人 Monthly Virtue in hour; 天喜 Heavenly Happiness in day; 災煞 Disaster in hour; 孤鸞 Lonely Phoenix in day; 孤辰 Solitary in day
 Void branches (空亡): by day 子丑, by year 申酉
 Interactions inside the chart: 六害 寅巳 harm (month+day); 刑 寅巳 punishment (ungrateful) (month+day); 半合 寅午 half Fire frame (month+hour)
 Palaces: 胎元 己巳 大林木; 胎息 壬申 剑锋金; 命宮 乙酉 泉中水; 身宮 乙酉 泉中水

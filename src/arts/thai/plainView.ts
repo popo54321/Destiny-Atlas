@@ -17,6 +17,8 @@ export interface ThaiViewWords {
   wellPlanet: Labelled
   /** Between that planet's name and the side of you it stands for. */
   wellMeans: string
+  /** When a birth certificate can name the next animal. */
+  certificate: (animal: string) => string
   noTime: string
   noPlace: string
   bangkok: string
@@ -56,6 +58,7 @@ const EN: ThaiViewWords = {
   rising: ['How you come across', 'rising sign, ลัคนา'],
   wellPlanet: ['Who you are deep down', 'ตนุเศษ'],
   wellMeans: ', which stands for your ',
+  certificate: (animal) => `Your birth certificate may say ${animal}, because official records change the animal in late November or December. Thai astrologers change it in the fifth lunar month, between mid-March and mid-April.`,
   noTime: 'No birth time, so how you come across (the rising sign) and the parts of life (the houses) are left out.',
   noPlace: 'Add your birth place to work out how you come across (the rising sign).',
   bangkok: 'How you come across was worked out from sunrise in Bangkok.',
@@ -130,6 +133,7 @@ const TH: ThaiViewWords = {
   rising: ['คนอื่นมองคุณแบบไหน', 'ลัคนา'],
   wellPlanet: ['ใจจริงของคุณ', 'ตนุเศษ'],
   wellMeans: ' หมายถึง',
+  certificate: (animal) => `ในสูติบัตรอาจเขียนว่าปี${animal} เพราะทางราชการเปลี่ยนปีนักษัตรตั้งแต่เดือนอ้าย (ปลาย พ.ย. ถึง ธ.ค.) ส่วนโหรไทยเปลี่ยนที่เดือน 5 (กลาง มี.ค. ถึงกลาง เม.ย.)`,
   noTime: 'ถ้าใส่เวลาเกิด จะเห็นเพิ่มว่าคนอื่นมองคุณแบบไหน (ลัคนา) และดวงแต่ละเรื่องในชีวิต (ภพ)',
   noPlace: 'ถ้าใส่สถานที่เกิด จะเห็นเพิ่มว่าคนอื่นมองคุณแบบไหน (ลัคนา)',
   bangkok: 'ผูกลัคนาจากเวลาดวงอาทิตย์ขึ้นที่กรุงเทพฯ',

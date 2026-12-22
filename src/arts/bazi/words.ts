@@ -11,14 +11,14 @@ import { STRENGTH_NOTE } from './strength.ts'
 import type { PillarKey } from './pillars.ts'
 import { DAY_MASTER, ELEMENT_LIFE, PATTERN_TEXT, TEN_GOD_THEME, VERDICT_TEXT } from './texts.ts'
 import {
-  AREA_PLAIN, AREA_SHORT, ELEMENT_PLAIN, MISSING_ROLE_PLAIN, PATTERN_PLAIN, POLARITY_PLAIN, ROLE_PLAIN, STAR_PLAIN, PALACE_PLAIN, STEM_TIP, VERDICT_PLAIN, WORK_PLAIN,
-  alsoList, cap, flatList, plural, selfNature,
+  AREA_PLAIN, AREA_SHORT, ELEMENT_PLAIN, MISSING_HELPS_PLAIN, MISSING_ROLE_PLAIN, PATTERN_COSTS, PATTERN_PLAIN, POLARITY_PLAIN, ROLE_PLAIN, STAR_PLAIN, PALACE_PLAIN, STEM_TIP, VERDICT_PLAIN, WORK_COSTS, WORK_PLAIN,
+  alsoList, cap, flatList, selfNature,
 } from './plain.ts'
 import { andList as list } from '../../core/text/index.ts'
 import { TH } from './words.th.ts'
 import type { SeasonState, BaziWords, YearTurn } from './words.types.ts'
 
-export type { StrengthFacts, PatternFacts, RelFacts, FlowNoteFacts, BaziWords } from './words.types.ts'
+export type { StrengthFacts, PatternFacts, RelFacts, FlowNoteFacts, LoveStep, BaziWords } from './words.types.ts'
 
 const semi = (xs: string[]) => xs.join('; ')
 /** The solar year turns in early February, so January names the day the running year ends. */
@@ -92,8 +92,10 @@ export const EN: BaziWords = {
   stemTip: STEM_TIP,
   polarityPlain: POLARITY_PLAIN,
   patternPlain: PATTERN_PLAIN,
+  patternCosts: PATTERN_COSTS,
   rolePlain: ROLE_PLAIN,
   missingRole: MISSING_ROLE_PLAIN,
+  missingHelps: MISSING_HELPS_PLAIN,
   areaShort: AREA_SHORT,
   starPhrase: (zh, meaning) => STAR_PLAIN[zh] ?? meaning.replace(/[.\s]+$/, '').toLowerCase(),
   palacePhrase: (zh, fallback) => PALACE_PLAIN[zh] ?? fallback.toLowerCase(),
@@ -139,8 +141,8 @@ export const EN: BaziWords = {
     title: 'Your Ten Gods profile',
     plainTitle: 'What drives you',
     intro: 'The Ten Gods describe the roles in your life: friends, output, money, authority and support. The strongest ones shape your character most.',
-    absent: (xs) =>
-      `Absent in your chart: ${list(xs)}. ${xs.includes('Wealth') ? 'Wealth that is not in the chart is earned through effort and timing rather than coming easily. ' : ''}${xs.includes('Influence') ? 'Without Influence, you prefer freedom to hierarchy and must build your own discipline. ' : ''}${xs.includes('Output') ? 'Without Output, put ideas into concrete form on purpose. ' : ''}${xs.includes('Resource') ? 'Without Resource, you learn by doing and rely on yourself more than on mentors. ' : ''}${xs.includes('Companion') ? 'Without Companions, you work best with a few trusted partners. ' : ''}`.trim(),
+    absent: (xs, helps) =>
+      `Absent in your chart: ${list(xs)}. ${xs.includes('Wealth') ? helps.Wealth ? 'Wealth is not in the chart but its element is useful to you, so the years and luck pillars that bring it count most. ' : 'Wealth that is not in the chart is earned through effort and timing rather than coming easily. ' : ''}${xs.includes('Influence') ? helps.Influence ? 'Without Influence, you prefer freedom to hierarchy, but its element is useful to you, so a role with clear duties does you good. ' : 'Without Influence, you prefer freedom to hierarchy and must build your own discipline. ' : ''}${xs.includes('Output') ? 'Without Output, put ideas into concrete form on purpose. ' : ''}${xs.includes('Resource') ? 'Without Resource, you learn by doing and rely on yourself more than on mentors. ' : ''}${xs.includes('Companion') ? 'Without Companions, you work best with a few trusted partners. ' : ''}`.trim(),
     bullet: (g, pct) => `${god(g)}, ${pct}%: ${TEN_GOD_THEME[g].natal}`,
   },
   career: {
@@ -154,32 +156,50 @@ export const EN: BaziWords = {
       Companion: 'Strong Companion: partnerships, self-employment and peer networks, though shared money needs clear rules.',
     },
     industries: (es) => `Industries that carry your useful elements: ${es.map((e) => `${e}: ${ELEMENT_LIFE[e].work}`).join('. ')}.`,
-    money: (dm, wealth, useful) =>
-      `Money is ${dm} controlling ${wealth}. ${useful ? 'Wealth is a useful element for you, so chasing money and responsibility tends to go well.' : 'Wealth is not your useful element, so build skills and support first and let money follow; do not over-reach.'}`,
+    lineCosts: (k) => `Strong ${k}, but its element is one to go easy on. ${WORK_COSTS[k]}`,
+    money: (dm, wealth, helps) =>
+      `Money is ${dm} controlling ${wealth}. ${
+        helps.money && helps.rank
+          ? 'Wealth and Influence (rank) are both useful elements for you, so money and position both suit you.'
+          : helps.money
+            ? 'Wealth is a useful element for you and Influence (rank) is not, so your own work, such as sales, trade or a skill people pay for, suits you better than a title.'
+            : helps.rank
+              ? 'Influence (rank) is a useful element for you and Wealth is not, so a clear position suits you better than chasing deals.'
+              : 'Wealth is not your useful element, so build skills and support first and let money follow; do not over-reach.'
+      }`,
     plainWork: (ks) => `Work that suits you: ${alsoList(ks.map((k) => WORK_PLAIN[k]), ', or ')}.`,
+    plainWorkCosts: WORK_COSTS,
     plainNone: 'No single kind of work dominates your chart, so you can choose by interest.',
     plainFields: (a, b) => `Fields that carry the energy you need include ${firstItems(ELEMENT_LIFE[a].work, 3)}${b ? `, or ${firstItems(ELEMENT_LIFE[b].work, 2)}` : ''}.`,
-    plainMoney: (useful) =>
-      useful
-        ? 'Chasing money and responsibility tends to go well for you, so aim for the bigger role when it comes.'
-        : 'Money comes best as a result of skill, so build your skills and support first and let the pay follow.',
+    plainMoney: (helps) =>
+      helps.money && helps.rank
+        ? 'Money and position both suit you, so take the bigger role when it comes.'
+        : helps.money
+          ? 'Money comes best from your own work: sales, trade or a skill people pay for. A title with many rules may tire you more than it pays.'
+          : helps.rank
+            ? 'A clear position suits you better than chasing deals, so let your pay grow with the job.'
+            : 'Money comes best as a result of skill, so build your skills and support first and let the pay follow.',
   },
   love: {
     title: 'Love and relationships',
     plainTitle: 'Love and partners',
-    spouse: (gods, pct) =>
-      `Your spouse star is ${list(gods.map(god))}, which makes up ${Math.round(pct)}% of the chart. ${pct === 0 ? 'It is hidden from view, so relationships often come through timing: watch the years and luck pillars that bring it.' : pct >= 20 ? 'It is prominent, so partners play a big part in your life and you may meet several strong candidates.' : 'It is present in moderate amounts, which suits a steady partnership.'}`,
+    spouse: (gods, pct, step) =>
+      `Your spouse star is ${list(gods.map(god))}, which makes up ${Math.round(pct)}% of the chart. ${step === 'none' ? 'It is hidden from view, so relationships often come through timing: watch the years and luck pillars that bring it.' : step === 'strong' ? 'It is prominent, so partners play a big part in your life and you may meet several strong candidates.' : step === 'faint' ? 'It is faint, so relationships show most in the years and luck pillars that bring it.' : step === 'costs' ? 'It is present in moderate amounts, but its element is one to go easy on, so choose a partner who supports you in return.' : 'It is present in moderate amounts, which suits a steady partnership.'}`,
     palace: (o) =>
       `Your spouse palace is ${o.branch} ${o.animal}, ${o.element}. ${o.tone === 'good' ? 'Its element is useful to you, a sign of a supportive partner.' : o.tone === 'bad' ? 'Its element is not one of your useful elements, so give and take in the relationship matters.' : ''}`,
     dayRels: (items, tension) =>
       `Your day branch is involved in: ${list(items)}. ${tension ? 'Tension on the spouse palace asks for patience and clear communication at home.' : 'Harmony on the spouse palace is a good sign for partnership.'}`,
     star: (o) => `${STAR_INFO[o.zh].en} ${o.zh} in the ${o.pillar} pillar: ${STAR_INFO[o.zh].meaning}`,
-    plainSpouse: (pct) =>
-      pct === 0
+    plainSpouse: (step) =>
+      step === 'none'
         ? 'Love often comes with the right timing, so stay open in the years that bring it.'
-        : pct >= 20
+        : step === 'strong'
           ? 'Partners play a big part in your life, and you may meet several strong matches.'
-          : 'Your chart suits a steady, settled partnership.',
+          : step === 'faint'
+            ? 'Love runs quietly through your chart and shows most in the years that bring it.'
+            : step === 'costs'
+              ? 'Love takes a lot of your energy, so choose someone who supports you in return.'
+              : 'Your chart suits a steady, settled partnership.',
     plainPalace: (tone) => (tone === 'good' ? 'Your closest relationship tends to back you up.' : tone === 'bad' ? 'Your closest relationship works best with real give and take.' : ''),
     plainHome: (tension) => (tension ? 'Home life asks for patience and clear, calm talk.' : 'There is natural harmony at home.'),
     plainCharm: 'You also have natural charm, which draws people to you.',
@@ -223,9 +243,11 @@ export const EN: BaziWords = {
     void: (hits) => `Void (空亡) falls on your ${list(hits.map((h) => `${h.pillar} pillar (${h.branch})`))}. What that pillar stands for can feel empty or delayed until a year or luck pillar fills it.`,
     noVoid: (byDay) => `No natal pillar falls in the Void (空亡 ${byDay}).`,
     bullet: (o) => `${STAR_INFO[o.zh].en} ${o.zh}, ${o.pillar} pillar (${o.branch}): ${STAR_INFO[o.zh].meaning}`,
-    plainCount: (good, bad, phrases) =>
-      `You have ${plural(good, 'helpful sign', 'helpful signs')} and ${bad} to handle with care.${phrases.length ? ` The helpful ones point to ${alsoList(phrases, ', plus ')}.` : ''} These add detail, but they never outweigh the big picture.`,
-    plainWatch: (phrases) => `To watch: ${alsoList(phrases, ', plus ')}.`,
+    plainGood: (phrases) =>
+      phrases.length
+        ? `The best signs in your chart point to ${alsoList(phrases, ', plus ')}. They add detail, but they never outweigh the big picture.`
+        : 'No helpful sign stands out in your chart, but signs like these only add detail. The big picture counts for more.',
+    plainWatch: (phrase) => `One thing to watch: ${phrase}.`,
     plainVoid: (areas) => `${cap(list(areas))} may feel slow or empty for a while, until the right year fills the gap.`,
   },
   interactions: {

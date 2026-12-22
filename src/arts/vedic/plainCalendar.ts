@@ -8,10 +8,6 @@ export interface VedicCalendarWords {
   art: string
   cell: { good: string; avoid: string; moon8: string }
   lunarShort: (waxing: boolean, day: number) => string
-  avoidTime: string
-  bestTime: string
-  /** Wednesday, when the midday stretch isn't used. */
-  noMidday: string
   plain: string
   moon: { good: string; bad: string; neutral: string; eighth: string }
   /** The same for a part of the day, when the Moon moves on before it ends. */
@@ -24,9 +20,6 @@ const EN: VedicCalendarWords = {
   art: 'Indian calendar',
   cell: { good: 'Good to start', avoid: 'No new starts', moon8: 'Touchy day' },
   lunarShort: (w, d) => `${w ? 'waxing' : 'waning'} ${d}`,
-  avoidTime: 'Don’t start anything important',
-  bestTime: 'Best time to start things',
-  noMidday: 'The lucky midday stretch isn’t used on Wednesdays',
   plain: 'An ordinary day for new starts.',
   moon: {
     good: 'Your mood and energy are strong today.',
@@ -47,9 +40,6 @@ const TH: VedicCalendarWords = {
   art: 'ปฏิทินอินเดีย',
   cell: { good: 'เริ่มได้ดี', avoid: 'อย่าเริ่มใหม่', moon8: 'วันที่ควรใจเย็น' },
   lunarShort: (w, d) => `${w ? 'ขึ้น' : 'แรม'} ${d} ค่ำ`,
-  avoidTime: 'ไม่ควรเริ่มเรื่องสำคัญ',
-  bestTime: 'ช่วงเริ่มเรื่องใหม่ได้ดี',
-  noMidday: 'วันพุธไม่ใช้ช่วงเที่ยงเป็นฤกษ์ดี',
   plain: 'วันธรรมดาสำหรับการเริ่มเรื่องใหม่',
   moon: {
     good: 'วันนี้คุณน่าจะสดชื่นและอารมณ์ดี',

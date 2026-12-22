@@ -6,7 +6,8 @@ import { THAI_COLOUR } from '../../arts/thai/lucky.ts'
 import { PLACES } from '../pray/data.ts'
 import { BIRTH_DAYS, DAY_BUDDHAS, itipisoColumn } from './birthday.ts'
 import { BIRTH_CHEDIS } from './chedis.ts'
-import { animalOfYear, chineseList, chineseNewYear, chineseYearOf, friendsOf, nextThaiClashes, springYearOf, startOfSpring, startYear, thaiList, thaiYearOf } from './chong.ts'
+import { animalOfYear, certificateYearOf, chineseList, chineseNewYear, chineseYearOf, friendsOf, nextThaiClashes, songkranYearOf, springYearOf, startOfSpring, startYear, thaiList, thaiYearOf } from './chong.ts'
+import { S } from '../../arts/thai/thai.ts'
 import * as text from './chongText.ts'
 import { CHEDI_SOURCES, CHONG_SOURCES, DAY_SOURCES } from './sources.ts'
 
@@ -40,11 +41,29 @@ describe('the clash year', () => {
     expect(springYearOf(d(2027, 2, 5))).toBe(2027)
     expect(chineseYearOf(d(2027, 2, 6))).toBe(2027)
     expect(chineseYearOf(d(1990, 1, 15))).toBe(1989)
-    expect(thaiYearOf(d(1994, 4, 12))).toBe(1993)
-    expect(thaiYearOf(d(1994, 4, 13))).toBe(1994)
+    expect(songkranYearOf(d(1994, 4, 12))).toBe(1993)
+    expect(songkranYearOf(d(1994, 4, 13))).toBe(1994)
     // New Year after the start of spring, and before it.
     expect([chineseYearOf(d(1985, 2, 10)), springYearOf(d(1985, 2, 10))]).toEqual([1984, 1985])
     expect([chineseYearOf(d(1987, 1, 30)), springYearOf(d(1987, 1, 30))]).toEqual([1987, 1986])
+  })
+  it('changes the Thai animal on the first waxing day of month 5, as the Thai chart does (J69)', () => {
+    expect(thaiYearOf(d(1994, 4, 10))).toBe(1993)
+    expect(thaiYearOf(d(1994, 4, 11))).toBe(1994)
+    // Every day of 60 years, against the library the chart uses.
+    for (let t = Date.UTC(1950, 0, 1); t < Date.UTC(2010, 0, 1); t += 86_400_000) {
+      const x = new Date(t)
+      const day = d(x.getUTCFullYear(), x.getUTCMonth() + 1, x.getUTCDate())
+      if (BRANCHES.indexOf(animalOfYear(thaiYearOf(day))) !== S.yearAnimal(day).index) expect.fail(x.toISOString())
+    }
+  })
+  it('changes the animal on a birth certificate at the first month (เดือนอ้าย)', () => {
+    // เดือนอ้าย began on 14 December 1993.
+    expect(certificateYearOf(d(1993, 12, 13))).toBe(1993)
+    expect(certificateYearOf(d(1993, 12, 14))).toBe(1994)
+    expect(certificateYearOf(d(1994, 1, 1))).toBe(1994)
+    expect(certificateYearOf(d(1994, 4, 11))).toBe(1994)
+    expect(certificateYearOf(d(1994, 8, 1))).toBe(1994)
   })
   it('opens on the coming year once it is 60 days away or less', () => {
     expect(startYear(d(2026, 6, 1))).toBe(2026)

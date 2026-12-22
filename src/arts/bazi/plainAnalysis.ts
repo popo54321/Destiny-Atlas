@@ -19,7 +19,7 @@ export interface PlainAnalysisWords {
   structure: Record<Structure, string>
   points: (n: number) => string
   starCols: [string, string, string]
-  countedFrom: (pillar: string) => string
+  countedFrom: (pillars: string[]) => string
   noVoid: string
   void: (areas: string) => string
   together: (areas: string) => string
@@ -50,7 +50,7 @@ const EN: PlainAnalysisWords = {
   structure: { Companion: 'yourself and friends', Output: 'talent and ideas', Wealth: 'money and results', Influence: 'duty and pressure', Resource: 'learning and support' },
   points: (n) => `${n} points`,
   starCols: ['Sign', 'Area of life', 'What it means'],
-  countedFrom: (pillar) => `counted from the ${pillar.toLowerCase()} pillar`,
+  countedFrom: (ps) => `counted from the ${ps.join(' and ').toLowerCase()} ${ps.length > 1 ? 'pillars' : 'pillar'}`,
   noVoid: 'No part of your chart sits in an empty spot.',
   void: (areas) => `${areas} may feel empty or slow for a while, until the right year fills the gap.`,
   together: (areas) => `${areas} pull together.`,
@@ -80,7 +80,7 @@ const TH: PlainAnalysisWords = {
   structure: { Companion: 'ตัวเองและเพื่อน', Output: 'ฝีมือและไอเดีย', Wealth: 'เงินและผลงาน', Influence: 'หน้าที่และแรงกดดัน', Resource: 'ความรู้และคนช่วย' },
   points: (n) => `${n} แต้ม`,
   starCols: ['สัญลักษณ์', 'เรื่องในชีวิต', 'ความหมาย'],
-  countedFrom: (pillar) => `นับจากเสา${pillar}`,
+  countedFrom: (ps) => `นับจากเสา${ps.join('และ')}`,
   noVoid: 'ดวงคุณไม่มีส่วนไหนตกจุดว่าง',
   void: (areas) => `เรื่อง${areas}อาจช้ากว่าคนอื่น แต่จะดีขึ้นเมื่อถึงปีที่ช่วยเรื่องนี้`,
   together: (areas) => `เรื่อง${areas}ไปด้วยกันได้ดี`,

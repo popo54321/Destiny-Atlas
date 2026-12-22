@@ -4,7 +4,7 @@
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
-import { MOLES, MOLE_DOCTOR, MOLE_SOURCES, moleById, nearestMole, type MolePlace, type MoleReading } from '../../sections/signs/moles.ts'
+import { MOLES, MOLE_BOOKS, MOLE_DOCTOR, MOLE_SOURCES, moleById, nearestMole, type MolePlace, type MoleReading } from '../../sections/signs/moles.ts'
 import { inFilter } from '../../shared/lens/lens.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
@@ -13,7 +13,6 @@ import { Part, Sources } from '../shelf/Shelf.tsx'
 import { SHELF_WORDS } from '../shelf/words.ts'
 import { SIGNS_WORDS } from './words.ts'
 
-const TRADITIONS = ['thai', 'chinese'] as const
 const HEIGHT = { face: 280, body: 420 } as const
 
 function Outline({ part }: { part: MolePlace['part'] }) {
@@ -65,9 +64,9 @@ export function Moles() {
   const { sources } = useWords(SHELF_WORDS)
   const [part, setPart] = useState<MolePlace['part']>('face')
   const [id, setId] = useState<string | null>(null)
-  const [tradition, setTradition] = useCultureFilter(TRADITIONS)
+  const [tradition, setTradition] = useCultureFilter(MOLE_BOOKS)
   const place = id ? moleById(id) : undefined
-  const shown = TRADITIONS.filter((t) => inFilter(tradition, t))
+  const shown = MOLE_BOOKS.filter((t) => inFilter(tradition, t))
 
   // The answer sits between the drawing and the buttons, so a tap on either brings it into view.
   const answer = useRef<HTMLDivElement>(null)
@@ -84,7 +83,7 @@ export function Moles() {
   return (
     <div className="moles">
       <p>{w.intro}</p>
-      <LensNote options={TRADITIONS} filter={tradition} names={words.traditions} onAll={() => setTradition(null)} lang={lang} />
+      <LensNote options={MOLE_BOOKS} filter={tradition} names={words.traditions} onAll={() => setTradition(null)} lang={lang} />
       <div className="shelf-switch" role="group" aria-label={w.pick}>
         {(['face', 'body'] as const).map((p) => (
           <button key={p} type="button" className={`person-chip${part === p ? ' active' : ''}`} aria-pressed={part === p} onClick={() => { setPart(p); setId(null) }}>

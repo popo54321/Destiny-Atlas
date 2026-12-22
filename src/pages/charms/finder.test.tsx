@@ -6,8 +6,9 @@ import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import CharmsPage from './CharmsPage.tsx'
 import { FINDER_START, filterCharms, type FinderFilters } from './finder.ts'
-import { CHARMS } from '../../sections/charms/charmList.ts'
-import { CHARM_USES, FINDER_TRADITIONS, type FinderTradition } from '../../sections/charms/charmTypes.ts'
+import { CHARMS, CHARM_ORIGINS } from '../../sections/charms/charmList.ts'
+import { CHARM_USES } from '../../sections/charms/charmTypes.ts'
+import type { OriginId } from '../../systems/regions.ts'
 import { BUY_SAFELY, BUY_SOURCES } from '../../sections/charms/buySafely.ts'
 import { purposeById } from '../../calendar/purposes.ts'
 import { _resetLensCache, setLens, startFilter, type CultureFilter } from '../../shared/lens/lens.ts'
@@ -42,11 +43,13 @@ const click = (text: string) => {
 const cards = () => [...box.querySelectorAll('.shelf-card strong')].map((x) => x.textContent)
 const byId = (id: string) => CHARMS.find((c) => c.id === id)!
 
+const SIX = ['thai', 'chinese', 'japanese', 'korean', 'indian', 'western'] as const
+
 describe('the charm list', () => {
   it('holds 35 to 40 charms, some for every wish and tradition', () => {
     expect(CHARMS.length).toBeGreaterThanOrEqual(35)
     expect(CHARMS.length).toBeLessThanOrEqual(40)
-    for (const t of FINDER_TRADITIONS) expect(CHARMS.filter((c) => c.traditions.includes(t)).length, t).toBeGreaterThanOrEqual(4)
+    for (const t of SIX) expect(filterCharms(CHARMS, FINDER_START, t).length, t).toBeGreaterThanOrEqual(4)
     for (const u of CHARM_USES) expect(CHARMS.filter((c) => c.uses.includes(u)).length, u).toBeGreaterThanOrEqual(2)
   })
   it('gives each charm its meaning, first use, care and an opened source', () => {
@@ -83,13 +86,13 @@ describe('the charm list', () => {
 
 describe('the filters', () => {
   it('starts on the traditions of the choice of what to see', () => {
-    expect(startFilter(FINDER_TRADITIONS, 'all')).toBeNull()
-    for (const t of FINDER_TRADITIONS) expect(startFilter(FINDER_TRADITIONS, `culture:${t}`)).toBe(t)
-    expect(startFilter(FINDER_TRADITIONS, 'mix:thai+chinese')).toBe('mine')
+    expect(startFilter(CHARM_ORIGINS, 'all')).toBeNull()
+    for (const t of SIX) expect(startFilter(CHARM_ORIGINS, `culture:${t}`)).toBe(t)
+    expect(startFilter(CHARM_ORIGINS, 'mix:thai+chinese')).toBe('mine')
   })
   it('matches the wish, the tradition and where it is kept', () => {
     setLens('mix:chinese+korean+japanese')
-    const ids = (f: Partial<FinderFilters>, t: CultureFilter<FinderTradition> = null) => filterCharms(CHARMS, { ...FINDER_START, ...f }, t).map((c) => c.id)
+    const ids = (f: Partial<FinderFilters>, t: CultureFilter<OriginId> = null) => filterCharms(CHARMS, { ...FINDER_START, ...f }, t).map((c) => c.id)
     expect(ids({ use: 'love' }, 'chinese')).toEqual(['yue-lao-thread'])
     expect(ids({}, 'mine')).toEqual(expect.arrayContaining(['omamori', 'bujeok']))
     expect(ids({}, 'mine')).not.toContain('takrut')
@@ -99,17 +102,32 @@ describe('the filters', () => {
   })
 })
 
+describe('the blue eye bead', () => {
+  it('is credited to Turks, Greeks and Iranians, and someone who follows the West keeps it', () => {
+    expect(byId('nazar').origins).toEqual(['turkish', 'greek', 'iranian'])
+    expect(CHARM_ORIGINS).toEqual([...SIX, 'turkish', 'greek', 'iranian'])
+    expect(startFilter(CHARM_ORIGINS, 'mix:thai+chinese+japanese+korean+indian+western')).toBeNull()
+    show('culture:western')
+    expect(cards()).toContain('Blue eye bead (Nazar)')
+    click('Blue eye bead (Nazar)')
+    expect(box.querySelector('.shelf-detail header')!.textContent).toContain('Turkish, Greek and Iranian')
+    expect(box.querySelector('.shelf-detail header')!.textContent).not.toContain('Western')
+    for (const t of ['turkish', 'greek', 'iranian', 'western'] as const) expect(filterCharms(CHARMS, FINDER_START, t).map((c) => c.id)).toContain('nazar')
+    expect(filterCharms(CHARMS, FINDER_START, 'thai').map((c) => c.id)).not.toContain('nazar')
+  })
+})
+
 describe('the page', () => {
   it('opens on the charms of the chosen tradition, says so, and shows every one on request', () => {
     show('culture:korean')
-    expect(cards()).toEqual(CHARMS.filter((c) => c.traditions.includes('korean')).map((c) => c.names.en))
+    expect(cards()).toEqual(CHARMS.filter((c) => c.origins.includes('korean')).map((c) => c.names.en))
     expect(box.textContent).toContain('Showing Korean only, as you chose under “What to see” (the 👁️ button at the top).')
     click('Show all')
     expect(cards()).toHaveLength(CHARMS.length)
   })
   it('keeps a mix to its own traditions, and follows a new choice while the page is open', () => {
     show('mix:thai+chinese')
-    const of = (...ts: FinderTradition[]) => CHARMS.filter((c) => c.traditions.some((t) => ts.includes(t))).map((c) => c.names.en)
+    const of = (...ts: OriginId[]) => CHARMS.filter((c) => c.origins.some((t) => ts.includes(t))).map((c) => c.names.en)
     expect(cards()).toEqual(of('thai', 'chinese'))
     act(() => setLens('culture:japanese'))
     expect(cards()).toEqual(of('japanese'))

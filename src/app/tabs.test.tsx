@@ -16,7 +16,7 @@ import { ATLAS_LOOK } from '../systems/pageTheme.ts'
 import { placeOf } from './places.ts'
 
 /** Every tab, in TAB_ORDER, then the tabs it doesn't list, section by section. */
-const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'reminders', 'wallpaper', 'more', 'festivals', 'names', 'compass', 'chong', 'birthday', 'chants', 'vows']
+const IDS = ['home', 'today', 'read', 'year', 'short', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'reminders', 'wallpaper', 'more', 'festivals', 'names', 'compass', 'chong', 'birthday', 'chants', 'vows']
 const BAR_EN = ['Today', 'Me', 'Calendar', 'Together', 'More']
 const BAR_TH = ['วันนี้', 'ดวงของฉัน', 'ปฏิทิน', 'ดวงคู่', 'เพิ่มเติม']
 /** Which bar button each address marks (none for the home page). */
@@ -26,6 +26,7 @@ const PLACE_OF: Record<string, string | undefined> = {
   read: 'Me',
   chart: 'Me',
   year: 'Me',
+  short: 'More',
   calendar: 'Calendar',
   gooddays: 'Calendar',
   match: 'Together',
@@ -56,7 +57,7 @@ const PLACE_OF: Record<string, string | undefined> = {
 
 describe('tabs from the registry', () => {
   it('keeps the order', () => {
-    expect([...TAB_ORDER]).toEqual(IDS.slice(0, 15))
+    expect([...TAB_ORDER]).toEqual(IDS.slice(0, 16))
     expect(TABS.map((t) => t.id)).toEqual(IDS)
   })
   it('gives every tab an id once, with a label, note and icon in both languages', () => {
@@ -210,8 +211,8 @@ describe('the shell', () => {
     show('more')
     await until(() => box.querySelectorAll('.more-row').length > 0)
     const rows = [...box.querySelectorAll<HTMLButtonElement>('.more-row')]
-    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Charms', 'Places to pray', 'Chants', 'My vows', 'Clash year (ปีชง)', 'Your birthday', 'Dream meanings', 'Signs', 'Lucky home', 'Feng shui compass', 'Festivals and offerings', 'Lucky numbers', 'Reminders', 'Lucky wallpaper', 'About the arts', 'Birth details', 'Export', 'Settings'])
-    act(() => rows[11].click())
+    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Short readings', 'Charms', 'Places to pray', 'Chants', 'My vows', 'Clash year (ปีชง)', 'Your birthday', 'Dream meanings', 'Signs', 'Lucky home', 'Feng shui compass', 'Festivals and offerings', 'Lucky numbers', 'Reminders', 'Lucky wallpaper', 'About the arts', 'Birth details', 'Export', 'Settings'])
+    act(() => rows[12].click())
     expect(location.hash).toBe('#names')
     expect(here()).toBe('More')
     await until(() => !!box.textContent?.includes('Car plate'))

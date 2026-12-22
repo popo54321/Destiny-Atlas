@@ -6,8 +6,9 @@ import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
 import type { PillarKey } from '../bazi/pillars.ts'
 import { stretchIndex, stretchNow } from '../bazi/luckNow.ts'
-import { BRANCH_INFO, STEM_INFO, tenGod, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
-import { dayNumber, termsAround } from './almanac.ts'
+import { BRANCH_INFO, BRANCHES, STEM_INFO, tenGod, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
+import { dayNumber, lunarDate, termsAround } from './almanac.ts'
+import { fromDayNumber } from '../../core/lunisolar/index.ts'
 import { BRANCH_TTI, JIJANGGAN, TEN_GOD_KO, STAGE_KO, charKo, elKo, godKo, gzKo } from './korean.ts'
 import { PILLAR_KO, type SajuChart } from './chart.ts'
 import { seun, type SeunYear } from './daeun.ts'
@@ -21,8 +22,24 @@ const mainQi = (b: Branch): Stem => JIJANGGAN[b][JIJANGGAN[b].length - 1].stem
 /** The saju year (from 입춘 in Korean time) that a moment falls in. */
 export function sajuYearOf(d: Date): number {
   const y = d.getUTCFullYear()
-  const ipchun = termsAround(y).find((t) => t.hanja === '立春' && t.day >= dayNumber(y, 1, 1))
-  return ipchun && d.getTime() < ipchun.utcMs ? y - 1 : y
+  const start = ipchun(y)
+  return start && d.getTime() < start.utcMs ? y - 1 : y
+}
+const ipchun = (y: number) => termsAround(y).find((t) => t.hanja === '立春' && t.day >= dayNumber(y, 1, 1))
+
+/** With this many days or fewer to the next 입춘, the running year is too short to plan by. */
+const YEAR_NEARLY_OVER = 90
+/** The last day of the running Saju year (Korean time), when fewer than 90 days of it are left. */
+function yearEnding(year: number, today: Date): { year: number; month: number; day: number } | null {
+  const next = ipchun(year + 1)
+  return next && next.utcMs - today.getTime() < YEAR_NEARLY_OVER * 86_400_000 ? fromDayNumber(next.day - 1) : null
+}
+
+/** The birth animal counted from lunar New Year, when that is not the one from 입춘. */
+function everydayAnimal(c: SajuChart, saju: Branch): Branch | null {
+  const { year, month, day } = c.base.input.date
+  const b = BRANCHES[(((lunarDate(year, month, day).year - 4) % 12) + 12) % 12]
+  return b === saju ? null : b
 }
 
 function shinsalLine(h: ShinsalHit, lang: Lang = 'en'): string {
@@ -60,6 +77,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
   const weak = c.strength.ko === '신약' || c.strength.ko === '극신약'
 
   // 1. The eight characters
+  const everyday = everydayAnimal(c, year.branch)
   sections.push({
     id: 'pillars',
     title: w.pillars.title,
@@ -68,11 +86,12 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
       w.pillars.p1(list(c.pillars.map((p) => `${PILLAR_KO[p.key].ko} ${gzKo(p.stem, p.branch)}`))),
       w.pillars.p2({ char: charKo(dm), ko: il.ko, yang: dmInfo.polarity === 'Yang', el: dmInfo.element, image: il.image, nature: dmText.nature }),
       w.pillars.p3({ branch: year.branch, tti: BRANCH_TTI[year.branch] }),
+      ...(everyday ? [w.pillars.everyday(everyday)] : []),
     ],
     plainTitle: w.pillars.plainTitle,
     plain: [
       w.pillars.plain1(sp.image, dmText.nature),
-      w.pillars.plain2(year.branch),
+      [w.pillars.plain2(year.branch), ...(everyday ? [w.pillars.everyday(everyday)] : [])].join(' '),
       ...(c.pillars.some((p) => p.key === 'hour') ? [] : [w.pillars.noTime]),
     ],
   })
@@ -258,7 +277,8 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
   // 9. Love and marriage
   const spouseStarGods: TenGod[] = male ? ['正财', '偏财'] : ['正官', '七杀']
   const spouseStarAt = c.pillars.filter((p) => (p.stemGod && spouseStarGods.includes(p.stemGod)) || p.hidden.some((h) => spouseStarGods.includes(h.god)))
-  const close = spouseStarAt.some((p) => p.key === 'day' || p.key === 'month')
+  // Central only when the partner star is in the day seat, or both signs of one pillar carry it.
+  const central = c.pillars.some((p) => spouseStarGods.includes(p.branchGod) && (p.key === 'day' || (!!p.stemGod && spouseStarGods.includes(p.stemGod))))
   const dayRel = c.relations.filter((r) => r.pillars.includes('day'))
   const dayTension = dayRel.some((r) => r.tone === 'tension')
   const peach = c.pillars.some((p) => p.byYear === '연살' || p.byDay === '연살') || c.shinsal.some((s) => s.ko === '홍염살')
@@ -268,13 +288,13 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
     native: '연애 · 결혼 · 배우자궁',
     paragraphs: [
       w.love.p1({ char: charKo(day.branch), god: day.branchGod }),
-      w.love.p2({ male, at: spouseStarAt.map((p) => pk(p.key)), close }),
+      w.love.p2({ male, at: spouseStarAt.map((p) => pk(p.key)), central }),
       dayRel.length ? w.love.dayRel(dayRel.map((r) => `${r.ko} (${w.relDetail(r)})`), dayTension) : w.love.noDayRel,
       peach ? w.love.peach : w.love.noPeach,
     ],
     plainTitle: w.love.plainTitle,
     plain: [
-      w.love.plain1({ god: day.branchGod, close, none: !spouseStarAt.length }),
+      w.love.plain1({ god: day.branchGod, central, none: !spouseStarAt.length }),
       dayRel.length ? (dayTension ? w.love.plainFriction : w.love.plainHarmony) : w.love.plainSettled,
       peach ? w.love.plainCharm : w.love.plainTrust,
     ],
@@ -319,9 +339,11 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
   // 12. This year and next
   const years = seun(c, yNow, 6)
   const sam = c.samjaeBranches
+  const ending = yearEnding(yNow, today)
   for (const i of [0, 1] as const) {
     const s = years[i]
     const why = yearWhy(s, y)
+    const ends = i === 0 && ending ? [w.year.ending(s.year, ending)] : []
     sections.push({
       id: i === 0 ? 'year' : 'nextyear',
       title: w.year.title(i === 0, s.year),
@@ -332,10 +354,11 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
         w.year.p2(s),
         w.year.p3(w.flowRels(s.relations, s.links)),
         w.year.p4({ stem: why.stem, branch: why.branch, clash: why.clash, verdict: s.verdict }),
+        ...ends,
         ...(s.samjae ? [w.year.samjae(s.samjae)] : []),
       ],
       plainTitle: w.year.plainTitle(i === 0, s.year),
-      plain: [w.year.plain1(s), w.year.plain2(s.verdict, why), ...(s.samjae ? [w.year.plainSamjae] : [])],
+      plain: [[w.year.plain1(s), ...ends].join(' '), w.year.plain2(s.verdict, why), ...(s.samjae ? [w.year.plainSamjae] : [])],
     })
   }
   sections.push({
@@ -348,7 +371,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
     ],
     bullets: years.map((x) => seunLine(x, c.gender, lang)),
     plainTitle: w.years.plainTitle,
-    plain: yearsPlain(years, nextSamjae(c, yNow), w),
+    plain: yearsPlain(ending ? years.slice(1) : years, nextSamjae(c, yNow), w),
   })
 
   // 13. Advice
@@ -447,6 +470,7 @@ export function yearWhy(s: SeunYear, y: SajuChart['yongsin']): YearWhy {
   return { stem, branch, good: pick(['yong', 'hui']), bad: pick(['gi', 'gu']), clash: [...new Set(s.links.filter((l) => l.zh === '六冲').flatMap((l) => l.with))] }
 }
 
+/** Plain words for the next few years; a year that is nearly over is left out by the caller. */
 function yearsPlain(years: SeunYear[], careful: { year: number }[], w: SajuWords): string[] {
   const good = years.filter((x) => x.verdict === 'favourable').map((x) => String(x.year))
   const hard = years.filter((x) => x.verdict === 'challenging').map((x) => String(x.year))

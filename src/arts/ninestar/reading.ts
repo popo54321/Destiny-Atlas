@@ -12,9 +12,15 @@ import {
   type DirectionInfo,
   type NineStarChart,
   type Palace,
+  type Period,
   type Star,
+  type YMD,
 } from './ninestar.ts'
 import { PALACE_TONE } from './texts.ts'
+import { lowerTone, periodEnd, starHits, visitor } from './hits.ts'
+import { HIT_WORDS } from './hitWords.ts'
+import { moveMonths } from './trip/plan.ts'
+import { MONTHS_EN } from '../../i18n/dates.ts'
 import { EN, NINESTAR_WORDS, type NineStarWords, type PeriodDirs } from './words.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 
@@ -40,6 +46,8 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
   const ht = w.starText[c.honmei]
   const g = STARS[c.getsumei]
   const name = (s: Star) => starName(s, w)
+  const hw = pick(HIT_WORDS, lang)
+  const dateOf = (d: YMD) => w.monthStart(`${d.day} ${MONTHS_EN[d.month - 1].slice(0, 3)}`, d.year)
 
   sections.push({
     id: 'core',
@@ -110,14 +118,17 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
     const p = yearPeriod(c, y)
     const d = dirSummary(p.dirs, w)
     const thisYear = y === now.year
+    const hits = starHits(p)
+    const visit = visitor(p, c)
+    const hit = { hits, month: false, end: dateOf(periodEnd(p)) }
     sections.push({
       id: thisYear ? 'year' : 'nextyear',
       title: w.year.title(thisYear, y),
       native: `${y}年 · ${STARS[p.center].ja}年`,
-      tone: PALACE_TONE[p.mine],
-      paragraphs: [w.year.p1({ y, centre: name(p.center), palaceName: w.palaceTheme[p.mine].name, palaceText: w.palaceTheme[p.mine].text }), w.year.dirs(d)],
+      tone: lowerTone(PALACE_TONE[p.mine], hits),
+      paragraphs: [w.year.p1({ y, centre: name(p.center), palaceName: w.palaceTheme[p.mine].name, palaceText: w.palaceTheme[p.mine].text }), ...(hits.length ? [hw.detail(hit)] : []), ...(visit ? [hw.visitDetail(visit, name(visit))] : []), w.year.dirs(d)],
       plainTitle: w.year.plainTitle(thisYear),
-      plain: [w.year.plain1({ y, short: w.periodPlain[p.mine].short, text: w.periodPlain[p.mine].text }), w.year.plain2(d)],
+      plain: [w.year.plain1({ y, short: w.periodPlain[p.mine].short, text: w.periodPlain[p.mine].text }), ...(hits.length || visit ? [[hits.length ? hw.plain(hit) : '', visit ? hw.visit(visit) : ''].filter(Boolean).join(' ')] : []), w.year.plain2(d)],
     })
   }
 
@@ -130,6 +141,7 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
     const d = dirSummary(p.dirs, w)
     const gy = m === 12 ? y + 1 : y
     tones.push({ start: w.monthStart(SOLAR_MONTH_START[m - 1], gy), palace: p.mine })
+    const hits = starHits(p)
     months.push(
       w.months.bullet({
         start: w.monthStartShort(SOLAR_MONTH_START[m - 1], gy),
@@ -139,7 +151,7 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
         text: w.palaceBrief(p.mine),
         best: d.best,
         good: d.good,
-      }),
+      }) + (hits.length ? ` ${hw.brief(hits)}` : ''),
     )
   }
   const at = (f: (pl: Palace) => boolean) => tones.filter((t) => f(t.palace)).map((t) => t.start)
@@ -159,13 +171,15 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
   const yp = yearPeriod(c, now.year)
   const bestDir = yp.dirs.find((d) => d.status === 'best') ?? yp.dirs.find((d) => d.status === 'good')
   const dir = bestDir ? w.palace[bestDir.palace] : null
+  const move = moveMonths(c, now, 2)
+  const moves = w.advice.moveMonths(move.map((m) => ({ start: w.monthStart(SOLAR_MONTH_START[m.month - 1], m.month === 12 ? m.year + 1 : m.year), dirs: m.sides.map((s) => w.palace[s]) })))
   sections.push({
     id: 'advice',
     title: w.advice.title,
     native: '開運',
-    paragraphs: [w.advice.colour(w.colour[c.honmei], w.palace[h.home]), w.advice.trip(dir), w.advice.moving, w.advice.measure],
+    paragraphs: [w.advice.colour(w.colour[c.honmei], w.palace[h.home]), w.advice.trip(dir), `${w.advice.moving} ${moves}`, w.advice.measure],
     plainTitle: w.advice.plainTitle,
-    plain: [w.advice.plainColour(w.colour[c.honmei], w.homeSpot(w.palace[h.home])), w.advice.plainTrip(dir), w.advice.plainMoving],
+    plain: [w.advice.plainColour(w.colour[c.honmei], w.homeSpot(w.palace[h.home])), w.advice.plainTrip(dir), `${w.advice.plainMoving} ${moves}`],
   })
 
   const headline = w.headline({ ja: h.ja, en: w.starEn[c.honmei], month: g.ja, tilt: c.keisha ? PALACE_JA[c.keisha] : null, palace: w.palaceShort(yp.mine) })
@@ -175,6 +189,12 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
 
 /** The lighter bad marks, for the copied text. */
 const doubtful = (d: PeriodDirs) => (d.mild.length ? `; not so good, teachers differ: ${list(d.mild)}` : '')
+
+/** What lands on the person's own star, for the copied text. */
+const hitText = (p: Period) => {
+  const hits = starHits(p)
+  return hits.length ? `; my star is under ${hits.map((h) => (h === 'outside' ? '暗剣殺' : p.solarMonth ? '月破' : '歳破')).join(' and ')}` : ''
+}
 
 export function nineStarText(c: NineStarChart, name?: string, today: Date = new Date()): string {
   const now = boardsAt(today.getTime())
@@ -187,14 +207,14 @@ export function nineStarText(c: NineStarChart, name?: string, today: Date = new 
   for (const y of [now.year, now.year + 1]) {
     const p = yearPeriod(c, y)
     const d = dirSummary(p.dirs)
-    lines.push(`Year from 4 Feb ${y}: centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; good ${list(d.good) || 'none'}; avoid ${list(d.bad)}${doubtful(d)}`)
+    lines.push(`Year from 4 Feb ${y}: centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; good ${list(d.good) || 'none'}; avoid ${list(d.bad)}${doubtful(d)}${hitText(p)}`)
   }
   for (let i = 0; i < 6; i++) {
     const m = ((now.month - 1 + i) % 12) + 1
     const y = now.year + Math.floor((now.month - 1 + i) / 12)
     const p = monthPeriod(c, y, m)
     const d = dirSummary(p.dirs)
-    lines.push(`Month ${p.branch} (from ${SOLAR_MONTH_START[m - 1]}): centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; avoid ${list(d.bad)}${doubtful(d)}`)
+    lines.push(`Month ${p.branch} (from ${SOLAR_MONTH_START[m - 1]}): centre ${STARS[p.center].ja}, my star in ${PALACE_EN[p.mine]}; best ${list(d.best) || 'none'}; avoid ${list(d.bad)}${doubtful(d)}${hitText(p)}`)
   }
   return lines.join('\n')
 }

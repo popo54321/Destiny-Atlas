@@ -1,6 +1,7 @@
 // The Thai words of the Home page. The English is in words.ts.
 import { thaiYear } from '../../i18n/thai.ts'
 import type { HouseWords } from './words.types.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 const THAI_VIEW = { favours: 'ตำราไทยก็นิยมทิศนี้', accepts: 'ตำราไทยก็ใช้ทิศนี้ได้', silent: 'ตำราไทยไม่ได้ห้ามทิศนี้' }
 
@@ -15,7 +16,8 @@ export const TH: HouseWords = {
   cowAlt: 'น้องวัวกอดบ้านหลังเล็ก',
   tradition: 'ความเชื่อของใคร',
   topic: 'ส่วนไหนของบ้าน',
-  traditions: { thai: 'ไทย', chinese: 'ฮวงจุ้ยจีน', indian: 'วาสตุอินเดีย', japanese: 'ความเชื่อญี่ปุ่น' },
+  noneYet: (name) => `ยังไม่มีความเชื่อเรื่องบ้านของตำรา${name} เลยแสดงของไทยและจีนให้ดูแทน`,
+  traditions: { ...ORIGIN_NAMES.th, chinese: 'ฮวงจุ้ยจีน', indian: 'วาสตุอินเดีย', japanese: 'ความเชื่อญี่ปุ่น' },
   topics: {
     'spirit-house': 'ศาลพระภูมิ',
     shrine: 'หิ้งพระ',

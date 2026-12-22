@@ -1,22 +1,23 @@
 // The Places to pray page's filters, the countries to offer, and the map link.
 import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
-import { traditionsOfPlace, type PrayTradition } from '../../sections/pray/traditions.ts'
+import { traditionsOfPlace } from '../../sections/pray/traditions.ts'
 import { deitiesOf, type DeityId } from '../../sections/pray/deities.ts'
 import { COUNTRIES, PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sections/pray/types.ts'
+import { shownWith, type OriginId } from '../../systems/regions.ts'
 
 /**
  * The places that match the filters (null means any). With a wish chosen, the
  * places where it is the main reason come first; otherwise the list keeps its order.
  */
-export function filterPlaces(list: readonly Place[], country: Country | null, wish: PrayWish | null, tradition: CultureFilter<PrayTradition> = null, deity: DeityId | null = null): Place[] {
-  const found = list.filter((p) => (!deity || deitiesOf(p.id).includes(deity)) && (!country || p.country === country) && (!wish || p.askFor.includes(wish)) && inFilter(tradition, traditionsOfPlace(p)))
+export function filterPlaces(list: readonly Place[], country: Country | null, wish: PrayWish | null, tradition: CultureFilter<OriginId> = null, deity: DeityId | null = null): Place[] {
+  const found = list.filter((p) => (!deity || deitiesOf(p.id).includes(deity)) && (!country || p.country === country) && (!wish || p.askFor.includes(wish)) && inFilter(tradition, shownWith({ origins: traditionsOfPlace(p) })))
   if (!wish) return found
   const rank = (p: Place) => Math.min(p.askFor.indexOf(wish), 2)
   return found.map((p, i) => ({ p, i })).sort((a, b) => rank(a.p) - rank(b.p) || a.i - b.i).map((x) => x.p)
 }
 
 /** How many places there are for each wish, within a country, a tradition and a god if chosen. */
-export function wishCounts(list: readonly Place[], country: Country | null, tradition: CultureFilter<PrayTradition> = null, deity: DeityId | null = null): Record<PrayWish, number> {
+export function wishCounts(list: readonly Place[], country: Country | null, tradition: CultureFilter<OriginId> = null, deity: DeityId | null = null): Record<PrayWish, number> {
   const out = Object.fromEntries(PRAY_WISHES.map((w) => [w, 0])) as Record<PrayWish, number>
   for (const p of filterPlaces(list, country, null, tradition, deity)) for (const w of p.askFor) out[w]++
   return out

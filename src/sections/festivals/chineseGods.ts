@@ -12,7 +12,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'god-of-wealth',
     names: { en: 'Days of the God of Wealth', th: 'วันไหว้ไฉ่ซิงเอี๊ย', local: [zh('接財神')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     kind: 'shrine',
     when: b('Twice around Chinese New Year. In Thailand families set a table on New Year’s night, from about 23:00 to 01:00. In China the day is the fifth of the first lunar month, when shops open again.', 'ช่วงตรุษจีนมี 2 วัน ในไทยนิยมตั้งโต๊ะไหว้คืนก่อนวันตรุษจีน ประมาณ 23:00–01:00 น. ส่วนในจีนไหว้วันที่ 5 เดือน 1 ซึ่งเป็นวันที่ร้านค้าเปิดทำการ'),
     whatFor: b(
@@ -33,7 +33,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'gods-return',
     names: { en: 'Welcoming the gods back', th: 'วันไหว้รับเจ้ากลับ', local: [zh('接神')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     kind: 'shrine',
     when: b('The fourth day of the first Chinese lunar month, three days after New Year’s Day.', 'วันที่ 4 เดือน 1 ตามปฏิทินจีน หลังวันตรุษจีน 3 วัน'),
     whatFor: b(
@@ -47,7 +47,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'jade-emperor',
     names: { en: 'Birthday of the Jade Emperor, god of heaven', th: 'วันไหว้ทีกง (วันประสูติเง็กเซียนฮ่องเต้)', local: [zh('天公誕')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     kind: 'shrine',
     when: b('The ninth day of the first Chinese lunar month, eight days after New Year’s Day.', 'วันที่ 9 เดือน 1 ตามปฏิทินจีน หลังวันตรุษจีน 8 วัน'),
     whatFor: b(
@@ -66,7 +66,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'earth-god',
     names: { en: 'Birthday of the Earth God', th: 'วันประสูติเจ้าที่จีน (แป๊ะกง)', local: [zh('土地公誕')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     kind: 'shrine',
     when: b('The second day of the second Chinese lunar month. Some shrines hold a second festival at the full moon of the eighth month.', 'วันที่ 2 เดือน 2 ตามปฏิทินจีน บางศาลเจ้าจัดงานอีกครั้งวันเพ็ญเดือน 8'),
     whatFor: b(
@@ -81,7 +81,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'guanyin',
     names: { en: 'Guanyin’s days', th: 'วันสำคัญของเจ้าแม่กวนอิม', local: [zh('觀音誕')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     kind: 'shrine',
     when: b('The 19th day of the second, sixth and ninth Chinese lunar months: her birth, her enlightenment and the day she took vows.', 'วันที่ 19 เดือน 2 เดือน 6 และเดือน 9 ตามปฏิทินจีน คือวันประสูติ วันบรรลุธรรม และวันออกบวช'),
     whatFor: b(
@@ -96,7 +96,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'mazu',
     names: { en: 'Birthday of Mazu, goddess of the sea', th: 'วันประสูติเจ้าแม่ทับทิม', local: [zh('媽祖誕')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     kind: 'shrine',
     when: b('The 23rd day of the third Chinese lunar month, in April or May.', 'วันที่ 23 เดือน 3 ตามปฏิทินจีน ตรงกับเมษายนหรือพฤษภาคม'),
     whatFor: b(
@@ -110,7 +110,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'guan-yu',
     names: { en: 'Guan Yu’s days', th: 'วันสำคัญของเทพเจ้ากวนอู', local: [zh('關公誕')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     kind: 'shrine',
     when: b('The 24th day of the sixth Chinese lunar month is his birthday in legend. Taiwan keeps the 13th day of the fifth month.', 'วันที่ 24 เดือน 6 ตามปฏิทินจีน เป็นวันประสูติตามตำนาน ส่วนไต้หวันถือวันที่ 13 เดือน 5'),
     whatFor: b(
@@ -124,7 +124,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'qixi',
     names: { en: 'Qixi, the night of the two lovers', th: 'วันแห่งความรักจีน (ชีซี)', local: [zh('七夕')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The seventh day of the seventh Chinese lunar month, in August.', 'วันที่ 7 เดือน 7 ตามปฏิทินจีน มักตรงกับเดือนสิงหาคม'),
     whatFor: b(
       'The weaver girl and the cowherd, two stars kept apart by the Milky Way, meet on this one night. Today it is the Chinese day of love. In the past girls prayed for skilful hands and a good match.',
@@ -137,7 +137,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'double-ninth',
     names: { en: 'Double Ninth Festival', th: 'เทศกาลฉงหยาง (วันที่ 9 เดือน 9)', local: [zh('重陽節')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     when: b('The ninth day of the ninth Chinese lunar month, in October. In Thailand it falls at the end of the vegetarian festival.', 'วันที่ 9 เดือน 9 ตามปฏิทินจีน มักตรงกับเดือนตุลาคม ในไทยตรงกับช่วงท้ายเทศกาลกินเจ'),
     whatFor: b(
       'An old day for climbing a hill to leave bad luck behind. Families visit graves, and in China and Taiwan it is also a day to spend with grandparents.',
@@ -150,7 +150,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
   {
     id: 'first-and-fifteenth',
     names: { en: 'The 1st and 15th of the Chinese month', th: 'วันพระจีน (ชิวอิกและจับโหงว)', local: [zh('初一、十五')] },
-    culture: 'chinese',
+    origins: ['chinese'],
     kind: 'monthly',
     when: b('The first and the 15th day of every Chinese lunar month: about the new moon and the full moon.', 'วันที่ 1 และวันที่ 15 ของทุกเดือนตามปฏิทินจีน ใกล้กับวันเดือนดับและวันเพ็ญ'),
     whatFor: b('The two days of the month when families refresh the offerings to the gods of the house, above all the Earth God who looks after the home.', 'เดือนละ 2 วันที่คนนิยมเปลี่ยนของไหว้เทพเจ้าในบ้าน โดยเฉพาะเจ้าที่จีนที่คอยดูแลบ้าน'),

@@ -109,10 +109,12 @@ describe('with Isan chosen', () => {
       const on = read(id, 365)
       return [on.filter((d, i) => d.grade !== off[i].grade).length, off.filter(good).length, on.filter(good).length, on.filter((d, i) => d.grade === 'Avoid' && good(off[i])).length]
     })
+    // Counted again when the lucky lunar days got their own weights (ROADMAP J69): more days are good, and
+    // Isan customs still change about as many. The research's own numbers were for one point each.
     expect(got).toEqual([
-      [28, 67, 65, 7],
-      [28, 54, 53, 6],
-      [30, 70, 73, 6],
+      [28, 73, 70, 7],
+      [27, 64, 62, 7],
+      [29, 76, 77, 7],
     ])
   })
   it('says how to choose when the central books and Isan differ', () => {

@@ -28,12 +28,14 @@ import { noneHas } from '../../arts/registry.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { FAMILIES, familyOf, groupOfArt } from '../../systems/groups.ts'
 import { combinedSlots, nextGood, slotAt } from './today.ts'
+import { readsHours } from './dayCard.ts'
 import { todayAt } from '../../core/time/index.ts'
 import { todayEvents } from '../gooddays/calendarFile.ts'
 import { tr, useLang, type Tr } from '../../i18n/lang.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { KEYS, writeJson } from '../../core/store/index.ts'
+import { useHomeTown } from '../../shared/homeTown/homeTown.ts'
 import { dayAnswer, placeOfSaved, purposeOfSaved } from './dayAnswer.ts'
 import { artName, load, placeName, weekdayOf, type Saved } from './dayParts.ts'
 import { useClock } from './useClock.ts'
@@ -70,6 +72,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
     setSaved(next)
     writeJson(KEYS.today, next) // storage blocked: the choice still holds for this visit
   }
+  useHomeTown() // placeOfSaved reads the town itself
   const place = placeOfSaved(saved, who)
   const purpose = purposeOfSaved(saved)
   const aim: Tr = { en: purpose.en, th: purpose.th }
@@ -136,7 +139,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
           next={next}
           nowMinute={nowMinute}
           goodStretches={goodStretches}
-          hasHours={together.length > 1}
+          hasHours={readsHours(arts)}
           events={events}
           iso={iso}
           purpose={purpose}

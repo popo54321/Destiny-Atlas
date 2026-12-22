@@ -5,11 +5,11 @@
   together: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
     work: avoid -1, 2/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
     money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -1.06, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -0.5, western 0] firm: bazi, ninestar
+    love: avoid -1.33, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0] firm: bazi, ninestar
     health: mixed -0.17, 3/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0.5, western 0]
     travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian 0, western 0]
     study: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: avoid -0.5, 2/5 agree [chinese 0, japanese 0, korean -1, thaiIndian -0.5, western 0]
+    home: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
   [bazi] Avoid -8.5 best 15:00–17:00: a lucky hour; 17:00–19:00: a lucky hour ⟨甲申 hour · 黃道 金匮 · 乙酉 hour · 黃道 天德⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 定 Stable⟩
     ! An unlucky day in the Chinese almanac. ⟨黑道 Black Path, 天牢 Heavenly Prison⟩
@@ -156,42 +156,44 @@
     19:00-21:00 poor Dog hour, on friends and helpers ⟨交友宮 · 丙戌⟩ | an obstacle for travel and life away from home ⟨廉貞 化忌⟩ | The hour brings trouble and delay (化忌) to this matter: don’t start it now.
     21:00-23:00 fair Pig hour, on travel and life away from home ⟨遷移宮 · 丁亥⟩ | nothing in this hour touches this matter ⟨四化⟩ | The hour’s stars leave this matter alone: fine for everyday things.
     23:00-00:00 good Rat hour, late part, the next day's first hour, on money ⟨財帛宮 · 戊子⟩ | brings gain ⟨貪狼 化祿⟩ | The hour’s stars help the part of your chart that rules this matter: a good time to act on it.
-  [vedic] Fair 2
+  [vedic] Fair 0
     + Sunrise at 06:41. ⟨panchang: Krishna Navami, Chitra, Atiganda yoga, Garaja karana⟩
-    + The Moon is in a gentle star group, which suits this in the old books. ⟨Chitra nakshatra, soft (Mridu)⟩
-    + The Moon moves into the next star group at 19:00. ⟨Swati nakshatra⟩
+    + The Moon is in a moving star group, which suits this in the old books. ⟨Swati nakshatra, movable (Chara)⟩
+    + It is there from 19:00.
     + Friday is a kindly weekday for happy starts. ⟨Venus, benefic⟩
-    + Today's star is good for you, counted from your birth star: favours gains and good news. ⟨Tara Bala: Sampat (wealth) from Rohini⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
-    ! The 9th day of the waning moon is an “empty” day of the moon: avoided for happy starts. ⟨Krishna Navami · Rikta tithi⟩
-    ! The pairing of Sun and Moon at sunrise is an unlucky one. ⟨Atiganda yoga⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
+    ! Good only from 21:11, so most people would pick another day. ⟨muhurta⟩
+    ! Today's star is poor for you, counted from your birth star: obstacles and losses; avoid new starts. ⟨Tara Bala: Vipat (danger)⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
     00:00-00:21 poor Loss time, Thursday's night ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     00:21-01:56 fair Gain time, Thursday's night ⟨Labh choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     01:56-03:31 poor Anxiety time, Thursday's night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     03:31-05:06 fair Auspicious time, Thursday's night ⟨Shubh choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     05:06-06:41 fair Nectar time, Thursday's night ⟨Amrit choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     06:41-08:06 fair Moving time ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
-    08:06-09:31 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    09:31-10:56 fair Nectar time ⟨Amrit choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
+    08:06-08:57 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:57-09:31 poor Unlucky stretch ⟨Gulika Kalam · Dur Muhurta⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:31-09:42 poor Unlucky stretch ⟨Dur Muhurta⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:42-10:56 fair Nectar time ⟨Amrit choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     10:56-12:21 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:21-12:43 fair Lucky midday stretch ⟨Abhijit muhurta⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    12:43-13:46 fair Auspicious time ⟨Shubh choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    13:46-15:11 poor Illness time ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
+    12:43-13:29 poor Unlucky stretch ⟨Dur Muhurta⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    13:29-13:46 fair Auspicious time ⟨Shubh choghadiya⟩ | a lucky stretch, but on an “empty” day of the moon ⟨Rikta tithi⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
+    13:46-15:11 poor Rest time ⟨Rog choghadiya⟩ | better for resting: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
     15:11-16:36 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:36-18:01 fair Moving time ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
-    18:01-19:36 poor Illness time, night ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
+    18:01-19:36 poor Rest time, night ⟨Rog choghadiya⟩ | better for resting: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
     19:36-21:11 poor Loss time, night ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     21:11-22:46 good Gain time, night ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
     22:46-00:00 poor Anxiety time, night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-2027-01-02 wd6: Avoid score -0.7 (agree 1, against 3)
-  together: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
+2027-01-02 wd6: Avoid score -0.5 (agree 1, against 2)
+  together: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     work: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
     money: split -0.29, 2/5 agree [chinese 0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    love: avoid -0.58, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
+    love: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     health: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     travel: avoid -1.25, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
-    study: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
+    study: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Avoid -2.5 best 07:00–09:00: a lucky hour; 11:00–13:00: a lucky hour; 13:00–15:00: a lucky hour ⟨壬辰 hour · 黃道 司命 · 甲午 hour · 黃道 青龙 · 乙未 hour · 黃道 明堂⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 执 Initiate⟩
@@ -334,7 +336,7 @@
     19:00-21:00 good Dog hour, on travel and life away from home ⟨遷移宮 · 戊戌⟩ | brings gain ⟨貪狼 化祿⟩ | The hour’s stars help the part of your chart that rules this matter: a good time to act on it.
     21:00-23:00 fair Pig hour, on health ⟨疾厄宮 · 己亥⟩ | brings power ⟨貪狼 化權⟩ | The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.
     23:00-00:00 fair Rat hour, late part, the next day's first hour, on children ⟨子女宮 · 庚子⟩ | nothing in this hour touches this matter ⟨四化⟩ | The hour’s stars leave this matter alone: fine for everyday things.
-  [vedic] Avoid -2 best 18:01–19:36, clear of the unlucky stretch 09:31–10:56 and the unlucky half-day ⟨Rahu Kalam · Bhadra⟩
+  [vedic] Fair 1 best 15:54–16:36, clear of the unlucky stretch 09:31–10:56 and the unlucky half-day ⟨Rahu Kalam · Bhadra⟩
     + Sunrise at 06:41. ⟨panchang: Krishna Dashami, Swati, Sukarma yoga, Vishti karana⟩
     + The Moon is in a moving star group, which suits this in the old books. ⟨Swati nakshatra, movable (Chara)⟩
     + The Moon moves into the next star group at 20:50. ⟨Vishakha nakshatra⟩
@@ -342,13 +344,15 @@
     ! Saturday is a harsh weekday for happy starts. ⟨Saturn, malefic⟩
     ! Don't hold happy events 00:00–15:54: an unlucky stretch. ⟨Vishti (Bhadra) karana⟩
     ! Today's star is poor for you, counted from your birth star: obstacles and losses; avoid new starts. ⟨Tara Bala: Vipat (danger)⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
     00:00-00:21 poor Anxiety time, Friday's night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     00:21-01:56 good Auspicious time, Friday's night ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     01:56-03:13 good Nectar time, Friday's night ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
     03:13-06:41 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
     06:41-08:06 poor Unlucky stretch + Unlucky half-day ⟨Gulika Kalam · Vishti (Bhadra)⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    08:06-09:31 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    08:06-08:12 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    08:12-08:57 poor Unlucky half-day + Unlucky stretch ⟨Vishti (Bhadra) · Dur Muhurta⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    08:57-09:31 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
     09:31-10:56 poor Unlucky stretch + Unlucky half-day ⟨Rahu Kalam · Vishti (Bhadra)⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     10:56-13:46 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
     13:46-15:11 poor Unlucky stretch + Unlucky half-day ⟨Yamaganda · Vishti (Bhadra)⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
@@ -357,17 +361,17 @@
     16:36-18:01 poor Loss time ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     18:01-19:36 good Gain time, night ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
     19:36-21:11 poor Anxiety time, night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    21:11-22:46 good Auspicious time, night ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    22:46-00:00 good Nectar time, night ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
+    21:11-22:46 fair Auspicious time, night ⟨Shubh choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
+    22:46-00:00 fair Nectar time, night ⟨Amrit choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
 2027-01-03 wd0: Avoid score -1.2 (agree 1, against 5)
   together: avoid -1.17, 4/5 agree [chinese -1, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: bazi, thai, saju, flyingstars
     work: avoid -1.25, 4/5 agree [chinese -1.33, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: bazi, thai, saju, flyingstars
     money: avoid -1.25, 4/5 agree [chinese -1.33, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: bazi, thai, saju, flyingstars
-    love: avoid -1.54, 4/5 agree [chinese -2, japanese 0, korean -2, thaiIndian -1.5, western -0.67] firm: bazi, thai, saju, flyingstars, ziwei
+    love: avoid -1.42, 4/5 agree [chinese -2, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: bazi, thai, saju, flyingstars, ziwei
     health: avoid -1.22, 3/5 agree [chinese -0.67, japanese 0, korean -2, thaiIndian -1, western 0] firm: thai, saju, flyingstars
     travel: avoid -1.44, 3/5 agree [chinese -1.33, japanese 0, korean -2, thaiIndian -1, western 0] firm: bazi, bazi, thai, saju, flyingstars
     study: avoid -1, 3/5 agree [chinese -0.33, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: thai, saju, flyingstars
-    home: avoid -1.37, 4/5 agree [chinese -1, japanese -1, korean -2, thaiIndian -1.5, western 0] firm: bazi, bazi, thai, saju, flyingstars
+    home: avoid -1.25, 4/5 agree [chinese -1, japanese -1, korean -2, thaiIndian -1, western 0] firm: bazi, bazi, thai, saju, flyingstars
   [bazi] Avoid -99
     + A lucky day in the Chinese almanac. ⟨黃道 Yellow Path, 司命 Life Keeper⟩
     + Today gets on well with your own birth day. ⟨六合⟩
@@ -512,40 +516,44 @@
     19:00-21:00 fair Dog hour, on health ⟨疾厄宮 · 庚戌⟩ | nothing in this hour touches this matter ⟨四化⟩ | The hour’s stars leave this matter alone: fine for everyday things.
     21:00-23:00 poor Pig hour, on money ⟨財帛宮 · 辛亥⟩ | a snag nearby, in travel and life away from home ⟨文昌 化忌, 三方四正⟩ | The hour brings trouble and delay (化忌) to this matter: don’t start it now.
     23:00-00:00 fair Rat hour, late part, the next day's first hour, on love and marriage ⟨夫妻宮 · 壬子⟩ | nothing in this hour touches this matter ⟨四化⟩ | The hour’s stars leave this matter alone: fine for everyday things.
-  [vedic] Fair 2.5 best 18:02–21:00, clear of the unlucky stretch 16:37–18:02 ⟨Rahu Kalam⟩
+  [vedic] Fair 0
     + Sunrise at 06:42. ⟨panchang: Krishna Ekadashi, Vishakha, Dhriti yoga, Balava karana⟩
-    + The Moon is in a mixed star group. ⟨Vishakha nakshatra, mixed (Mishra)⟩
-    + The Moon moves into the next star group at 23:07. ⟨Anuradha nakshatra⟩
-    + Today's star is good for you, counted from your birth star: safe and comfortable. ⟨Tara Bala: Kshema (well-being) from Rohini⟩
-    + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    00:00-00:21 good Nectar time, Saturday's night ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
+    + The Moon is in a gentle star group, which suits this in the old books. ⟨Anuradha nakshatra, soft (Mridu)⟩
+    + It is there from 23:07.
+    + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
+    ! The Moon is right for this today, but none of its hours is a good one. ⟨muhurta⟩
+    ! The pairing of Sun and Moon at that time is an unlucky one. ⟨Shula yoga⟩
+    ! Today's star is poor for you, counted from your birth star: opposition and delays. ⟨Tara Bala: Pratyak (obstruction)⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    00:00-00:21 fair Nectar time, Saturday's night ⟨Amrit choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     00:21-01:57 fair Moving time, Saturday's night ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
-    01:57-03:32 poor Illness time, Saturday's night ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
+    01:57-03:32 poor Rest time, Saturday's night ⟨Rog choghadiya⟩ | better for resting: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
     03:32-05:07 poor Loss time, Saturday's night ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
-    05:07-06:42 good Gain time, Saturday's night ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
+    05:07-06:42 fair Gain time, Saturday's night ⟨Labh choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     06:42-08:07 poor Anxiety time ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     08:07-09:32 fair Moving time ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
-    09:32-10:57 good Gain time ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
-    10:57-11:59 good Nectar time ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
-    11:59-12:22 good Lucky midday stretch ⟨Abhijit muhurta⟩ | the winning stretch around midday, good for any start | The winning hour around local noon: good for starting almost anything.
+    09:32-10:57 fair Gain time ⟨Labh choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
+    10:57-11:59 fair Nectar time ⟨Amrit choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
+    11:59-12:22 fair Lucky midday stretch ⟨Abhijit muhurta⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:22-13:47 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    13:47-15:12 good Auspicious time ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    15:12-16:37 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    16:37-18:02 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    18:02-19:37 good Auspicious time, night ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    19:37-21:12 good Nectar time, night ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
+    13:47-15:12 fair Auspicious time ⟨Shubh choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
+    15:12-16:31 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:31-16:37 poor Unlucky stretch ⟨Gulika Kalam · Dur Muhurta⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:37-17:17 poor Unlucky stretch ⟨Rahu Kalam · Dur Muhurta⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    17:17-18:02 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    18:02-19:37 fair Auspicious time, night ⟨Shubh choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
+    19:37-21:12 fair Nectar time, night ⟨Amrit choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:12-22:47 fair Moving time, night ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
-    22:47-00:00 poor Illness time, night ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
+    22:47-00:00 poor Rest time, night ⟨Rog choghadiya⟩ | better for resting: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
 2027-01-04 wd1: Fair score 9.7 (agree 1, against 1)
   together: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     work: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     money: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
-    love: avoid -0.39, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.33] firm: thai, thai
+    love: mixed -0.22, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     health: split -0.11, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 1] firm: thai, thai
     travel: avoid -0.42, 3/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian -1, western 1] firm: thai, thai, ziwei
     study: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
-    home: avoid -0.58, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.33] firm: thai, thai
+    home: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
   [bazi] Fair -0.7 best 19:00–21:00: a lucky hour ⟨壬戌 hour · 黃道 青龙⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 危 Danger⟩
     + The star group that rules today is a lucky one. ⟨二十八宿 张⟩
@@ -693,16 +701,16 @@
     19:00-21:00 fair Dog hour, on money ⟨財帛宮 · 壬戌⟩ | nothing in this hour touches this matter ⟨四化⟩ | The hour’s stars leave this matter alone: fine for everyday things.
     21:00-23:00 poor Pig hour, on children ⟨子女宮 · 癸亥⟩ | an obstacle for travel and life away from home ⟨貪狼 化忌⟩ | The hour brings trouble and delay (化忌) to this matter: don’t start it now.
     23:00-00:00 good Rat hour, late part, the next day's first hour, on brothers, sisters and peers ⟨兄弟宮 · 甲子⟩ | brings gain ⟨廉貞 化祿⟩ | The hour’s stars help the part of your chart that rules this matter: a good time to act on it.
-  [vedic] Fair 1.5 best 15:12–18:03, clear of the unlucky stretch 08:07–09:32 ⟨Rahu Kalam⟩
+  [vedic] Fair 1.5 best 15:46–18:03, clear of the unlucky stretch 08:07–09:32 ⟨Rahu Kalam⟩
     + Sunrise at 06:42. ⟨panchang: Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana⟩
     + The Moon is in a gentle star group, which suits this in the old books. ⟨Anuradha nakshatra, soft (Mridu)⟩
     + The Moon moves into the next star group at 01:45. ⟨Jyeshtha nakshatra⟩
     + Monday is a kindly weekday for happy starts. ⟨Moon, benefic⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
-    ! The pairing of Sun and Moon at sunrise is an unlucky one. ⟨Shula yoga⟩
+    ! The pairing of Sun and Moon at that time is an unlucky one. ⟨Ganda yoga⟩
     ! Today's star is poor for you, counted from your birth star: opposition and delays. ⟨Tara Bala: Pratyak (obstruction)⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    00:00-00:22 poor Illness time, Sunday's night ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    00:00-00:22 poor Rest time, Sunday's night ⟨Rog choghadiya⟩ | better for resting: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
     00:22-01:57 poor Loss time, Sunday's night ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     01:57-03:32 good Gain time, Sunday's night ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
     03:32-05:07 poor Anxiety time, Sunday's night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
@@ -712,12 +720,15 @@
     09:32-10:57 good Auspicious time ⟨Shubh choghadiya⟩ | lucky, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     10:57-12:22 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:22-12:45 good Lucky midday stretch ⟨Abhijit muhurta⟩ | the winning stretch around midday, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:45-13:47 poor Anxiety time ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:47-15:12 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    15:12-16:37 good Gain time ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
+    12:45-13:30 poor Unlucky stretch ⟨Dur Muhurta⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    13:30-13:47 poor Anxiety time ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
+    13:47-15:01 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:01-15:12 poor Unlucky stretch ⟨Gulika Kalam · Dur Muhurta⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:12-15:46 poor Unlucky stretch ⟨Dur Muhurta⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:46-16:37 good Gain time ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
     16:37-18:03 good Nectar time ⟨Amrit choghadiya⟩ | the best stretch, good for all work | The best kind of period: good for everything.
     18:03-19:38 fair Moving time, night ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
-    19:38-21:12 poor Illness time, night ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
+    19:38-21:12 poor Rest time, night ⟨Rog choghadiya⟩ | better for resting: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
     21:12-22:47 poor Loss time, night ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     22:47-00:00 good Gain time, night ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
 2027-01-05 wd2: Fair score 9.8 (agree 1, against 2)
@@ -873,24 +884,27 @@
     + The Moon moves into the next star group at 04:37. ⟨Mula nakshatra⟩
     + Today's star is good for you, counted from your birth star: efforts succeed. ⟨Tara Bala: Sadhana (achievement) from Rohini⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
+    ! At no time today is the Moon right for this for a full hour. ⟨nakshatra, tithi, yoga and karana⟩
     ! The Moon is in a sharp star group, avoided for gentle and happy work. ⟨Jyeshtha nakshatra, sharp (Tikshna)⟩
     ! Tuesday is a harsh weekday for happy starts. ⟨Mars, malefic⟩
-    ! The pairing of Sun and Moon at sunrise is an unlucky one. ⟨Ganda yoga⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
+    ! The pairing of Sun and Moon at that time is an unlucky one. ⟨Ganda yoga⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
     00:00-00:22 good Gain time, Monday's night ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
     00:22-01:57 poor Anxiety time, Monday's night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     01:57-03:32 fair Auspicious time, Monday's night ⟨Shubh choghadiya⟩ | a lucky stretch, but the Moon is in a harsh star group ⟨fierce or sharp nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     03:32-05:07 fair Nectar time, Monday's night ⟨Amrit choghadiya⟩ | a lucky stretch, but the Moon is in a harsh star group ⟨fierce or sharp nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     05:07-06:42 fair Moving time, Monday's night ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
-    06:42-08:07 poor Illness time ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
-    08:07-09:32 poor Anxiety time ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    09:32-10:58 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    06:42-08:07 poor Rest time ⟨Rog choghadiya⟩ | better for resting: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
+    08:07-08:58 poor Anxiety time ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
+    08:58-09:32 poor Unlucky stretch ⟨Dur Muhurta⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:32-09:44 poor Unlucky stretch ⟨Yamaganda · Dur Muhurta⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:44-10:58 poor Unlucky stretch ⟨Yamaganda⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     10:58-12:00 fair Gain time ⟨Labh choghadiya⟩ | a lucky stretch, but the Moon is in a harsh star group ⟨fierce or sharp nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:00-12:23 fair Lucky midday stretch ⟨Abhijit muhurta⟩ | a lucky stretch, but the Moon is in a harsh star group ⟨fierce or sharp nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:23-13:48 poor Unlucky stretch ⟨Gulika Kalam⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:48-15:13 poor Loss time ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     15:13-16:38 poor Unlucky stretch ⟨Rahu Kalam⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    16:38-18:03 poor Illness time ⟨Rog choghadiya⟩ | illness: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
+    16:38-18:03 poor Rest time ⟨Rog choghadiya⟩ | better for resting: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
     18:03-19:38 poor Loss time, night ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     19:38-21:13 fair Gain time, night ⟨Labh choghadiya⟩ | a lucky stretch, but the Moon is in a harsh star group ⟨fierce or sharp nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:13-22:09 poor Anxiety time, night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
@@ -1061,15 +1075,17 @@
     ! Don't hold happy events 00:00–11:26: an unlucky stretch. ⟨Vishti (Bhadra) karana⟩
     ! Today's star is poor for you, counted from your birth star: the most difficult star; rest and avoid risks. ⟨Tara Bala: Naidhana (destruction)⟩
     ! The Moon is in its hardest place for you: the most sensitive days of your month. ⟨Chandrashtama, the 8th sign from your Moon⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
     00:00-04:37 poor Unlucky half-day ⟨Vishti (Bhadra)⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
-    04:37-08:08 poor Unlucky half-day + Sensitive stretch for you ⟨Vishti (Bhadra) · Chandrashtama⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
-    08:08-09:33 poor Unlucky stretch + Unlucky half-day + Sensitive stretch for you ⟨Yamaganda · Vishti (Bhadra) · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    09:33-10:58 poor Unlucky half-day + Sensitive stretch for you ⟨Vishti (Bhadra) · Chandrashtama⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
-    10:58-11:26 poor Unlucky stretch + Unlucky half-day + Sensitive stretch for you ⟨Gulika Kalam · Vishti (Bhadra) · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    11:26-12:23 poor Unlucky stretch + Sensitive stretch for you ⟨Gulika Kalam · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    12:23-13:48 poor Unlucky stretch + Sensitive stretch for you ⟨Rahu Kalam · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    13:48-00:00 poor Sensitive stretch for you ⟨Chandrashtama⟩ | the Moon is in its hardest place for you | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
+    04:37-08:08 poor Unlucky half-day + Stretch to leave alone + Sensitive stretch for you ⟨Vishti (Bhadra) · Naidhana tara · Chandrashtama⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    08:08-09:33 poor Unlucky stretch + Unlucky half-day + Stretch to leave alone + Sensitive stretch for you ⟨Yamaganda · Vishti (Bhadra) · Naidhana tara · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:33-10:58 poor Unlucky half-day + Stretch to leave alone + Sensitive stretch for you ⟨Vishti (Bhadra) · Naidhana tara · Chandrashtama⟩ | no happy events | A bad period every Indian almanac marks: don’t start anything important now.
+    10:58-11:26 poor Unlucky stretch + Unlucky half-day + Stretch to leave alone + Sensitive stretch for you ⟨Gulika Kalam · Vishti (Bhadra) · Naidhana tara · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:26-12:00 poor Unlucky stretch + Stretch to leave alone + Sensitive stretch for you ⟨Gulika Kalam · Naidhana tara · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:00-12:23 poor Unlucky stretch + Stretch to leave alone + Sensitive stretch for you ⟨Gulika Kalam · Dur Muhurta · Naidhana tara · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:23-12:46 poor Unlucky stretch + Stretch to leave alone + Sensitive stretch for you ⟨Rahu Kalam · Dur Muhurta · Naidhana tara · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:46-13:48 poor Unlucky stretch + Stretch to leave alone + Sensitive stretch for you ⟨Rahu Kalam · Naidhana tara · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    13:48-00:00 poor Stretch to leave alone + Sensitive stretch for you ⟨Naidhana tara · Chandrashtama⟩ | the hardest star of the month for you | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
 2027-01-07 wd4: Avoid score -1.5 (agree 1, against 4)
   together: avoid -1.5, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -2, western 0] firm: bazi, thai, flyingstars, vedic, vedic
     work: avoid -1.66, 2/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian -2, western 0] firm: bazi, thai, flyingstars, flyingstars, vedic, vedic
@@ -1229,15 +1245,20 @@
     ! The Moon is in a sharp star group, avoided for gentle and happy work. ⟨Mula nakshatra, sharp (Tikshna)⟩
     ! Today's star is poor for you, counted from your birth star: the most difficult star; rest and avoid risks. ⟨Tara Bala: Naidhana (destruction)⟩
     ! The Moon is in its hardest place for you: the most sensitive days of your month. ⟨Chandrashtama, the 8th sign from your Moon⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    00:00-00:44 poor Sensitive stretch for you ⟨Chandrashtama⟩ | the Moon is in its hardest place for you | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    00:44-06:43 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    06:43-08:08 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Yamaganda · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    00:00-00:44 poor Stretch to leave alone + Sensitive stretch for you ⟨Naidhana tara · Chandrashtama⟩ | the hardest star of the month for you | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
+    00:44-06:43 poor New moon + Stretch to leave alone + Sensitive stretch for you ⟨Amavasya · Naidhana tara · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    06:43-07:38 poor Unlucky stretch + New moon + Stretch to leave alone + Sensitive stretch for you ⟨Yamaganda · Amavasya · Naidhana tara · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    07:38-08:08 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Yamaganda · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:08-09:33 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    09:33-10:58 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Gulika Kalam · Amavasya · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    10:58-13:49 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    13:49-15:14 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Rahu Kalam · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
-    15:14-00:00 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:33-10:30 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Gulika Kalam · Amavasya · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    10:30-10:58 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Gulika Kalam · Dur Muhurta · Amavasya · Chandrashtama⟩ | avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    10:58-11:15 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Dur Muhurta · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:15-13:49 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    13:49-15:03 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Rahu Kalam · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:03-15:14 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Rahu Kalam · Dur Muhurta · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:14-15:48 poor Unlucky stretch + New moon + Sensitive stretch for you ⟨Dur Muhurta · Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:48-00:00 poor New moon + Sensitive stretch for you ⟨Amavasya · Chandrashtama⟩ | no new starts | A bad period every Indian almanac marks: don’t start anything important now.
 
 ==================== any, th ====================
 
@@ -1245,11 +1266,11 @@
   together: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
     work: avoid -1, 2/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
     money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -1.06, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -0.5, western 0] firm: bazi, ninestar
+    love: avoid -1.33, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0] firm: bazi, ninestar
     health: mixed -0.17, 3/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0.5, western 0]
     travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian 0, western 0]
     study: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: avoid -0.5, 2/5 agree [chinese 0, japanese 0, korean -1, thaiIndian -0.5, western 0]
+    home: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
   [bazi] Avoid -8.5 best 15:00–17:00: ยามดี · 17:00–19:00: ยามดี ⟨ยาม 甲申 · 黃道 金匮 (หีบทอง) · ยาม 乙酉 · 黃道 天德 (คุณธรรมสวรรค์)⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 定 (มั่น)⟩
     ! วันไม่ดีตามปฏิทินจีน ⟨黑道 ทางดำ 天牢 (คุกสวรรค์)⟩
@@ -1396,27 +1417,29 @@
     19:00-21:00 poor ยามจอ เด่นเรื่องเพื่อนและคนช่วยงาน ⟨交友宮 · 丙戌⟩ | มักติดขัดเรื่องการเดินทางและชีวิตนอกบ้าน ⟨廉貞 化忌⟩ | ยามนี้เรื่องนี้มักติดขัดและล่าช้า (化忌) อย่าเพิ่งเริ่มตอนนี้
     21:00-23:00 fair ยามกุน เด่นเรื่องการเดินทางและชีวิตนอกบ้าน ⟨遷移宮 · 丁亥⟩ | ช่วงเวลานี้ไม่ดีไม่ร้ายสำหรับเรื่องนี้ ⟨四化⟩ | ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้
     23:00-00:00 good ยามชวด ช่วงดึก เป็นยามแรกของวันถัดไป เด่นเรื่องเงิน ⟨財帛宮 · 戊子⟩ | มีโชค ⟨貪狼 化祿⟩ | ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ
-  [vedic] Fair 2
+  [vedic] Fair 0
     + อาทิตย์ขึ้นเวลา 06:41 ⟨ปัญจางค์: กฤษณปักษ์ นวมี นักษัตรจิตรา โยคอติคัณฑะ กรณะครชะ⟩
-    + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรจิตรา กลุ่มอ่อนโยน (มฤทุ)⟩
-    + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 19:00 ⟨นักษัตรสวาตี⟩
+    + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับการเดินทาง ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)⟩
+    + อยู่ตรงนี้ตั้งแต่ 19:00
     + วันศุกร์เหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
-    + วันนี้ดีกับดวงของคุณ ดีเรื่องเงินและข่าวดี ⟨ตาราพละ: สัมปัต (ทรัพย์) จากนักษัตรโรหิณี⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
-    ! แรม 9 ค่ำ ตำราอินเดียให้เลี่ยงการเริ่มงานมงคล ⟨กฤษณปักษ์ นวมี · ดิถีริกตา⟩
-    ! ตอนเช้าดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคอติคัณฑะ⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
+    ! ช่วงดีมีแค่ตั้งแต่ 21:11 น. เลือกวันอื่นสะดวกกว่า ⟨มุหูรตะ⟩
+    ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่ ⟨ตาราพละ: วิปัต (อุปสรรค)⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
     00:00-00:21 poor ช่วงที่ต้องระวัง กลางคืนของวันพฤหัสบดี ⟨โจฆฑิยะกาล⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน
     00:21-01:56 fair ช่วงโชคลาภ กลางคืนของวันพฤหัสบดี ⟨โจฆฑิยะลาภ⟩ | ช่วงนี้ดี แต่เป็นวันที่ตำราให้เลี่ยงงานมงคล ⟨ดิถีริกตา⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     01:56-03:31 poor ช่วงที่ใจไม่ค่อยสงบ กลางคืนของวันพฤหัสบดี ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
     03:31-05:06 fair ช่วงมงคล กลางคืนของวันพฤหัสบดี ⟨โจฆฑิยะศุภ⟩ | ช่วงนี้ดี แต่เป็นวันที่ตำราให้เลี่ยงงานมงคล ⟨ดิถีริกตา⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     05:06-06:41 fair ช่วงที่ดีที่สุด กลางคืนของวันพฤหัสบดี ⟨โจฆฑิยะอมฤต⟩ | ช่วงนี้ดี แต่เป็นวันที่ตำราให้เลี่ยงงานมงคล ⟨ดิถีริกตา⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     06:41-08:06 fair ช่วงเดินทาง ⟨โจฆฑิยะจร⟩ | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
-    08:06-09:31 poor ช่วงไม่ดี ⟨คุลิกกาล⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    09:31-10:56 fair ช่วงที่ดีที่สุด ⟨โจฆฑิยะอมฤต⟩ | ช่วงนี้ดี แต่เป็นวันที่ตำราให้เลี่ยงงานมงคล ⟨ดิถีริกตา⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
+    08:06-08:57 poor ช่วงไม่ดี ⟨คุลิกกาล⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    08:57-09:31 poor ช่วงไม่ดี ⟨คุลิกกาล · ทุรมุหูรตะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    09:31-09:42 poor ช่วงไม่ดี ⟨ทุรมุหูรตะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    09:42-10:56 fair ช่วงที่ดีที่สุด ⟨โจฆฑิยะอมฤต⟩ | ช่วงนี้ดี แต่เป็นวันที่ตำราให้เลี่ยงงานมงคล ⟨ดิถีริกตา⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     10:56-12:21 poor ช่วงไม่ดี ⟨ราหูกาล⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     12:21-12:43 fair ช่วงเที่ยงที่ดี ⟨อภิชิตมุหูรตะ⟩ | ช่วงนี้ดี แต่เป็นวันที่ตำราให้เลี่ยงงานมงคล ⟨ดิถีริกตา⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
-    12:43-13:46 fair ช่วงมงคล ⟨โจฆฑิยะศุภ⟩ | ช่วงนี้ดี แต่เป็นวันที่ตำราให้เลี่ยงงานมงคล ⟨ดิถีริกตา⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
+    12:43-13:29 poor ช่วงไม่ดี ⟨ทุรมุหูรตะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    13:29-13:46 fair ช่วงมงคล ⟨โจฆฑิยะศุภ⟩ | ช่วงนี้ดี แต่เป็นวันที่ตำราให้เลี่ยงงานมงคล ⟨ดิถีริกตา⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     13:46-15:11 poor ช่วงที่ควรพัก ⟨โจฆฑิยะโรค⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
     15:11-16:36 poor ช่วงไม่ดี ⟨ยมคัณฑะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     16:36-18:01 fair ช่วงเดินทาง ⟨โจฆฑิยะจร⟩ | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
@@ -1424,14 +1447,14 @@
     19:36-21:11 poor ช่วงที่ต้องระวัง กลางคืน ⟨โจฆฑิยะกาล⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน
     21:11-22:46 good ช่วงโชคลาภ กลางคืน ⟨โจฆฑิยะลาภ⟩ | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
     22:46-00:00 poor ช่วงที่ใจไม่ค่อยสงบ กลางคืน ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
-2027-01-02 wd6: Avoid score -0.7 (agree 1, against 3)
-  together: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
+2027-01-02 wd6: Avoid score -0.5 (agree 1, against 2)
+  together: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     work: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
     money: split -0.29, 2/5 agree [chinese 0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    love: avoid -0.58, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
+    love: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     health: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     travel: avoid -1.25, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
-    study: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
+    study: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Avoid -2.5 best 07:00–09:00: ยามดี · 11:00–13:00: ยามดี · 13:00–15:00: ยามดี ⟨ยาม 壬辰 · 黃道 司命 (ผู้คุมชะตา) · ยาม 甲午 · 黃道 青龙 (มังกรเขียว) · ยาม 乙未 · 黃道 明堂 (หอสว่าง)⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 执 (ยึด)⟩
@@ -1574,7 +1597,7 @@
     19:00-21:00 good ยามจอ เด่นเรื่องการเดินทางและชีวิตนอกบ้าน ⟨遷移宮 · 戊戌⟩ | มีโชค ⟨貪狼 化祿⟩ | ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ
     21:00-23:00 fair ยามกุน เด่นเรื่องสุขภาพ ⟨疾厄宮 · 己亥⟩ | ช่วยให้คนเชื่อฟัง ⟨貪狼 化權⟩ | ยามนี้อาจช่วยเรื่องนี้หรือติดขัดบ้าง แต่แค่นิดหน่อย ทำธุระประจำวันได้
     23:00-00:00 fair ยามชวด ช่วงดึก เป็นยามแรกของวันถัดไป เด่นเรื่องลูก ⟨子女宮 · 庚子⟩ | ช่วงเวลานี้ไม่ดีไม่ร้ายสำหรับเรื่องนี้ ⟨四化⟩ | ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้
-  [vedic] Avoid -2 best 18:01–19:36 ไม่ตรงกับช่วงไม่ดี 09:31–10:56 และช่วงไม่ดีครึ่งวัน ⟨ราหูกาล · ภัทรา⟩
+  [vedic] Fair 1 best 15:54–16:36 ไม่ตรงกับช่วงไม่ดี 09:31–10:56 และช่วงไม่ดีครึ่งวัน ⟨ราหูกาล · ภัทรา⟩
     + อาทิตย์ขึ้นเวลา 06:41 ⟨ปัญจางค์: กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับการเดินทาง ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 20:50 ⟨นักษัตรวิสาขา⟩
@@ -1582,13 +1605,15 @@
     ! วันเสาร์ไม่เหมาะจะเริ่มงานมงคล ⟨วันของดาวบาปเคราะห์⟩
     ! อย่าจัดงานมงคลช่วง 00:00–15:54 ⟨กรณะวิษฏิ (ภัทรา)⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่ ⟨ตาราพละ: วิปัต (อุปสรรค)⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
     00:00-00:21 poor ช่วงที่ใจไม่ค่อยสงบ กลางคืนของวันศุกร์ ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
     00:21-01:56 good ช่วงมงคล กลางคืนของวันศุกร์ ⟨โจฆฑิยะศุภ⟩ | เหมาะกับงานพิธีและการเริ่มเรื่องใหม่ | ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ
     01:56-03:13 good ช่วงที่ดีที่สุด กลางคืนของวันศุกร์ ⟨โจฆฑิยะอมฤต⟩ | ทำได้ทุกเรื่อง | ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง
     03:13-06:41 poor ช่วงไม่ดีครึ่งวัน ⟨วิษฏิ (ภัทรา)⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     06:41-08:06 poor ช่วงไม่ดี + ช่วงไม่ดีครึ่งวัน ⟨คุลิกกาล · วิษฏิ (ภัทรา)⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    08:06-09:31 poor ช่วงไม่ดีครึ่งวัน ⟨วิษฏิ (ภัทรา)⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    08:06-08:12 poor ช่วงไม่ดีครึ่งวัน ⟨วิษฏิ (ภัทรา)⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    08:12-08:57 poor ช่วงไม่ดีครึ่งวัน + ช่วงไม่ดี ⟨วิษฏิ (ภัทรา) · ทุรมุหูรตะ⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    08:57-09:31 poor ช่วงไม่ดีครึ่งวัน ⟨วิษฏิ (ภัทรา)⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     09:31-10:56 poor ช่วงไม่ดี + ช่วงไม่ดีครึ่งวัน ⟨ราหูกาล · วิษฏิ (ภัทรา)⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     10:56-13:46 poor ช่วงไม่ดีครึ่งวัน ⟨วิษฏิ (ภัทรา)⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     13:46-15:11 poor ช่วงไม่ดี + ช่วงไม่ดีครึ่งวัน ⟨ยมคัณฑะ · วิษฏิ (ภัทรา)⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
@@ -1597,17 +1622,17 @@
     16:36-18:01 poor ช่วงที่ต้องระวัง ⟨โจฆฑิยะกาล⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน
     18:01-19:36 good ช่วงโชคลาภ กลางคืน ⟨โจฆฑิยะลาภ⟩ | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
     19:36-21:11 poor ช่วงที่ใจไม่ค่อยสงบ กลางคืน ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
-    21:11-22:46 good ช่วงมงคล กลางคืน ⟨โจฆฑิยะศุภ⟩ | เหมาะกับงานพิธีและการเริ่มเรื่องใหม่ | ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ
-    22:46-00:00 good ช่วงที่ดีที่สุด กลางคืน ⟨โจฆฑิยะอมฤต⟩ | ทำได้ทุกเรื่อง | ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง
+    21:11-22:46 fair ช่วงมงคล กลางคืน ⟨โจฆฑิยะศุภ⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
+    22:46-00:00 fair ช่วงที่ดีที่สุด กลางคืน ⟨โจฆฑิยะอมฤต⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
 2027-01-03 wd0: Avoid score -1.2 (agree 1, against 5)
   together: avoid -1.17, 4/5 agree [chinese -1, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: bazi, thai, saju, flyingstars
     work: avoid -1.25, 4/5 agree [chinese -1.33, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: bazi, thai, saju, flyingstars
     money: avoid -1.25, 4/5 agree [chinese -1.33, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: bazi, thai, saju, flyingstars
-    love: avoid -1.54, 4/5 agree [chinese -2, japanese 0, korean -2, thaiIndian -1.5, western -0.67] firm: bazi, thai, saju, flyingstars, ziwei
+    love: avoid -1.42, 4/5 agree [chinese -2, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: bazi, thai, saju, flyingstars, ziwei
     health: avoid -1.22, 3/5 agree [chinese -0.67, japanese 0, korean -2, thaiIndian -1, western 0] firm: thai, saju, flyingstars
     travel: avoid -1.44, 3/5 agree [chinese -1.33, japanese 0, korean -2, thaiIndian -1, western 0] firm: bazi, bazi, thai, saju, flyingstars
     study: avoid -1, 3/5 agree [chinese -0.33, japanese 0, korean -2, thaiIndian -1, western -0.67] firm: thai, saju, flyingstars
-    home: avoid -1.37, 4/5 agree [chinese -1, japanese -1, korean -2, thaiIndian -1.5, western 0] firm: bazi, bazi, thai, saju, flyingstars
+    home: avoid -1.25, 4/5 agree [chinese -1, japanese -1, korean -2, thaiIndian -1, western 0] firm: bazi, bazi, thai, saju, flyingstars
   [bazi] Avoid -99
     + วันดีตามปฏิทินจีน ⟨黃道 ทางเหลือง 司命 (ผู้คุมชะตา)⟩
     + วันนี้เข้ากันได้ดีกับวันเกิดของคุณ ⟨六合⟩
@@ -1752,40 +1777,44 @@
     19:00-21:00 fair ยามจอ เด่นเรื่องสุขภาพ ⟨疾厄宮 · 庚戌⟩ | ช่วงเวลานี้ไม่ดีไม่ร้ายสำหรับเรื่องนี้ ⟨四化⟩ | ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้
     21:00-23:00 poor ยามกุน เด่นเรื่องเงิน ⟨財帛宮 · 辛亥⟩ | อาจติดขัดบ้างจากเรื่องการเดินทางและชีวิตนอกบ้าน ⟨文昌 化忌 三方四正⟩ | ยามนี้เรื่องนี้มักติดขัดและล่าช้า (化忌) อย่าเพิ่งเริ่มตอนนี้
     23:00-00:00 fair ยามชวด ช่วงดึก เป็นยามแรกของวันถัดไป เด่นเรื่องความรักและชีวิตคู่ ⟨夫妻宮 · 壬子⟩ | ช่วงเวลานี้ไม่ดีไม่ร้ายสำหรับเรื่องนี้ ⟨四化⟩ | ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้
-  [vedic] Fair 2.5 best 18:02–21:00 ไม่ตรงกับช่วงไม่ดี 16:37–18:02 ⟨ราหูกาล⟩
+  [vedic] Fair 0
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ เอกาทศี นักษัตรวิสาขา โยคธฤติ กรณะพาลวะ⟩
-    + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับเรื่องทั่วไป ⟨นักษัตรวิสาขา กลุ่มผสม (มิศระ)⟩
-    + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 23:07 ⟨นักษัตรอนุราธา⟩
-    + วันนี้ดีกับดวงของคุณ ราบรื่นและสบายใจ ⟨ตาราพละ: เกษมะ (ความผาสุก) จากนักษัตรโรหิณี⟩
-    + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    00:00-00:21 good ช่วงที่ดีที่สุด กลางคืนของวันเสาร์ ⟨โจฆฑิยะอมฤต⟩ | ทำได้ทุกเรื่อง | ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง
+    + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ)⟩
+    + อยู่ตรงนี้ตั้งแต่ 23:07
+    + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
+    ! ดวงจันทร์วันนี้เหมาะกับเรื่องนี้ แต่ไม่มีช่วงเวลาไหนดีพอ ⟨มุหูรตะ⟩
+    ! ช่วงนั้นดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคศูละ⟩
+    ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจติดขัดหรือล่าช้า ⟨ตาราพละ: ประตยัก (การขัดขวาง)⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    00:00-00:21 fair ช่วงที่ดีที่สุด กลางคืนของวันเสาร์ ⟨โจฆฑิยะอมฤต⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     00:21-01:57 fair ช่วงเดินทาง กลางคืนของวันเสาร์ ⟨โจฆฑิยะจร⟩ | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
     01:57-03:32 poor ช่วงที่ควรพัก กลางคืนของวันเสาร์ ⟨โจฆฑิยะโรค⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
     03:32-05:07 poor ช่วงที่ต้องระวัง กลางคืนของวันเสาร์ ⟨โจฆฑิยะกาล⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน
-    05:07-06:42 good ช่วงโชคลาภ กลางคืนของวันเสาร์ ⟨โจฆฑิยะลาภ⟩ | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
+    05:07-06:42 fair ช่วงโชคลาภ กลางคืนของวันเสาร์ ⟨โจฆฑิยะลาภ⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     06:42-08:07 poor ช่วงที่ใจไม่ค่อยสงบ ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
     08:07-09:32 fair ช่วงเดินทาง ⟨โจฆฑิยะจร⟩ | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
-    09:32-10:57 good ช่วงโชคลาภ ⟨โจฆฑิยะลาภ⟩ | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
-    10:57-11:59 good ช่วงที่ดีที่สุด ⟨โจฆฑิยะอมฤต⟩ | ทำได้ทุกเรื่อง | ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง
-    11:59-12:22 good ช่วงเที่ยงที่ดี ⟨อภิชิตมุหูรตะ⟩ | เริ่มอะไรช่วงนี้ก็ดี | ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง
+    09:32-10:57 fair ช่วงโชคลาภ ⟨โจฆฑิยะลาภ⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
+    10:57-11:59 fair ช่วงที่ดีที่สุด ⟨โจฆฑิยะอมฤต⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
+    11:59-12:22 fair ช่วงเที่ยงที่ดี ⟨อภิชิตมุหูรตะ⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     12:22-13:47 poor ช่วงไม่ดี ⟨ยมคัณฑะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    13:47-15:12 good ช่วงมงคล ⟨โจฆฑิยะศุภ⟩ | เหมาะกับงานพิธีและการเริ่มเรื่องใหม่ | ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ
-    15:12-16:37 poor ช่วงไม่ดี ⟨คุลิกกาล⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    16:37-18:02 poor ช่วงไม่ดี ⟨ราหูกาล⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    18:02-19:37 good ช่วงมงคล กลางคืน ⟨โจฆฑิยะศุภ⟩ | เหมาะกับงานพิธีและการเริ่มเรื่องใหม่ | ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ
-    19:37-21:12 good ช่วงที่ดีที่สุด กลางคืน ⟨โจฆฑิยะอมฤต⟩ | ทำได้ทุกเรื่อง | ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง
+    13:47-15:12 fair ช่วงมงคล ⟨โจฆฑิยะศุภ⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
+    15:12-16:31 poor ช่วงไม่ดี ⟨คุลิกกาล⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    16:31-16:37 poor ช่วงไม่ดี ⟨คุลิกกาล · ทุรมุหูรตะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    16:37-17:17 poor ช่วงไม่ดี ⟨ราหูกาล · ทุรมุหูรตะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    17:17-18:02 poor ช่วงไม่ดี ⟨ราหูกาล⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    18:02-19:37 fair ช่วงมงคล กลางคืน ⟨โจฆฑิยะศุภ⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
+    19:37-21:12 fair ช่วงที่ดีที่สุด กลางคืน ⟨โจฆฑิยะอมฤต⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     21:12-22:47 fair ช่วงเดินทาง กลางคืน ⟨โจฆฑิยะจร⟩ | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
     22:47-00:00 poor ช่วงที่ควรพัก กลางคืน ⟨โจฆฑิยะโรค⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
 2027-01-04 wd1: Fair score 9.7 (agree 1, against 1)
   together: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     work: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     money: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
-    love: avoid -0.39, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.33] firm: thai, thai
+    love: mixed -0.22, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     health: split -0.11, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 1] firm: thai, thai
     travel: avoid -0.42, 3/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian -1, western 1] firm: thai, thai, ziwei
     study: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
-    home: avoid -0.58, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.33] firm: thai, thai
+    home: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
   [bazi] Fair -0.7 best 19:00–21:00: ยามดี ⟨ยาม 壬戌 · 黃道 青龙 (มังกรเขียว)⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 危 (ภัย)⟩
     + กลุ่มดาวประจำวันนี้เป็นกลุ่มดี ⟨二十八宿 张⟩
@@ -1933,15 +1962,15 @@
     19:00-21:00 fair ยามจอ เด่นเรื่องเงิน ⟨財帛宮 · 壬戌⟩ | ช่วงเวลานี้ไม่ดีไม่ร้ายสำหรับเรื่องนี้ ⟨四化⟩ | ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้
     21:00-23:00 poor ยามกุน เด่นเรื่องลูก ⟨子女宮 · 癸亥⟩ | มักติดขัดเรื่องการเดินทางและชีวิตนอกบ้าน ⟨貪狼 化忌⟩ | ยามนี้เรื่องนี้มักติดขัดและล่าช้า (化忌) อย่าเพิ่งเริ่มตอนนี้
     23:00-00:00 good ยามชวด ช่วงดึก เป็นยามแรกของวันถัดไป เด่นเรื่องพี่น้องและเพื่อนร่วมงาน ⟨兄弟宮 · 甲子⟩ | มีโชค ⟨廉貞 化祿⟩ | ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ
-  [vedic] Fair 1.5 best 15:12–18:03 ไม่ตรงกับช่วงไม่ดี 08:07–09:32 ⟨ราหูกาล⟩
+  [vedic] Fair 1.5 best 15:46–18:03 ไม่ตรงกับช่วงไม่ดี 08:07–09:32 ⟨ราหูกาล⟩
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 01:45 ⟨นักษัตรเชษฐา⟩
     + วันจันทร์เหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
-    ! ตอนเช้าดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคศูละ⟩
+    ! ช่วงนั้นดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคคัณฑะ⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจติดขัดหรือล่าช้า ⟨ตาราพละ: ประตยัก (การขัดขวาง)⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
     00:00-00:22 poor ช่วงที่ควรพัก กลางคืนของวันอาทิตย์ ⟨โจฆฑิยะโรค⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
     00:22-01:57 poor ช่วงที่ต้องระวัง กลางคืนของวันอาทิตย์ ⟨โจฆฑิยะกาล⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน
     01:57-03:32 good ช่วงโชคลาภ กลางคืนของวันอาทิตย์ ⟨โจฆฑิยะลาภ⟩ | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
@@ -1952,9 +1981,12 @@
     09:32-10:57 good ช่วงมงคล ⟨โจฆฑิยะศุภ⟩ | เหมาะกับงานพิธีและการเริ่มเรื่องใหม่ | ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ
     10:57-12:22 poor ช่วงไม่ดี ⟨ยมคัณฑะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     12:22-12:45 good ช่วงเที่ยงที่ดี ⟨อภิชิตมุหูรตะ⟩ | เริ่มอะไรช่วงนี้ก็ดี | ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง
-    12:45-13:47 poor ช่วงที่ใจไม่ค่อยสงบ ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
-    13:47-15:12 poor ช่วงไม่ดี ⟨คุลิกกาล⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    15:12-16:37 good ช่วงโชคลาภ ⟨โจฆฑิยะลาภ⟩ | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
+    12:45-13:30 poor ช่วงไม่ดี ⟨ทุรมุหูรตะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    13:30-13:47 poor ช่วงที่ใจไม่ค่อยสงบ ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
+    13:47-15:01 poor ช่วงไม่ดี ⟨คุลิกกาล⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    15:01-15:12 poor ช่วงไม่ดี ⟨คุลิกกาล · ทุรมุหูรตะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    15:12-15:46 poor ช่วงไม่ดี ⟨ทุรมุหูรตะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    15:46-16:37 good ช่วงโชคลาภ ⟨โจฆฑิยะลาภ⟩ | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
     16:37-18:03 good ช่วงที่ดีที่สุด ⟨โจฆฑิยะอมฤต⟩ | ทำได้ทุกเรื่อง | ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง
     18:03-19:38 fair ช่วงเดินทาง กลางคืน ⟨โจฆฑิยะจร⟩ | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
     19:38-21:12 poor ช่วงที่ควรพัก กลางคืน ⟨โจฆฑิยะโรค⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
@@ -2113,18 +2145,21 @@
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 04:37 ⟨นักษัตรมูละ⟩
     + วันนี้ดีกับดวงของคุณ ทำอะไรก็ได้ผล ⟨ตาราพละ: สาธนะ (ความสำเร็จ) จากนักษัตรโรหิณี⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
+    ! วันนี้ดวงจันทร์ไม่เหมาะกับเรื่องนี้นานถึง 1 ชั่วโมงเลยสักช่วง ⟨นักษัตร ดิถี โยค และกรณะ⟩
     ! ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับงานยากที่ต้องเด็ดขาด ตำราว่าไม่เหมาะกับงานมงคล ⟨นักษัตรเชษฐา กลุ่มแหลมคม (ตีกษณะ)⟩
     ! วันอังคารไม่เหมาะจะเริ่มงานมงคล ⟨วันของดาวบาปเคราะห์⟩
-    ! ตอนเช้าดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคคัณฑะ⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
+    ! ช่วงนั้นดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคคัณฑะ⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
     00:00-00:22 good ช่วงโชคลาภ กลางคืนของวันจันทร์ ⟨โจฆฑิยะลาภ⟩ | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
     00:22-01:57 poor ช่วงที่ใจไม่ค่อยสงบ กลางคืนของวันจันทร์ ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
     01:57-03:32 fair ช่วงมงคล กลางคืนของวันจันทร์ ⟨โจฆฑิยะศุภ⟩ | ช่วงนี้ดี แต่กลุ่มดาวของวันเหมาะกับเรื่องที่ต้องเด็ดขาดมากกว่า ⟨นักษัตรดุหรือแข็งกร้าว⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     03:32-05:07 fair ช่วงที่ดีที่สุด กลางคืนของวันจันทร์ ⟨โจฆฑิยะอมฤต⟩ | ช่วงนี้ดี แต่กลุ่มดาวของวันเหมาะกับเรื่องที่ต้องเด็ดขาดมากกว่า ⟨นักษัตรดุหรือแข็งกร้าว⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     05:07-06:42 fair ช่วงเดินทาง กลางคืนของวันจันทร์ ⟨โจฆฑิยะจร⟩ | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
     06:42-08:07 poor ช่วงที่ควรพัก ⟨โจฆฑิยะโรค⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
-    08:07-09:32 poor ช่วงที่ใจไม่ค่อยสงบ ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
-    09:32-10:58 poor ช่วงไม่ดี ⟨ยมคัณฑะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    08:07-08:58 poor ช่วงที่ใจไม่ค่อยสงบ ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
+    08:58-09:32 poor ช่วงไม่ดี ⟨ทุรมุหูรตะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    09:32-09:44 poor ช่วงไม่ดี ⟨ยมคัณฑะ · ทุรมุหูรตะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    09:44-10:58 poor ช่วงไม่ดี ⟨ยมคัณฑะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     10:58-12:00 fair ช่วงโชคลาภ ⟨โจฆฑิยะลาภ⟩ | ช่วงนี้ดี แต่กลุ่มดาวของวันเหมาะกับเรื่องที่ต้องเด็ดขาดมากกว่า ⟨นักษัตรดุหรือแข็งกร้าว⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     12:00-12:23 fair ช่วงเที่ยงที่ดี ⟨อภิชิตมุหูรตะ⟩ | ช่วงนี้ดี แต่กลุ่มดาวของวันเหมาะกับเรื่องที่ต้องเด็ดขาดมากกว่า ⟨นักษัตรดุหรือแข็งกร้าว⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     12:23-13:48 poor ช่วงไม่ดี ⟨คุลิกกาล⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
@@ -2301,15 +2336,17 @@
     ! อย่าจัดงานมงคลช่วง 00:00–11:26 ⟨กรณะวิษฏิ (ภัทรา)⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง ⟨ตาราพละ: ไนธนะ (การสิ้นสุด)⟩
     ! วันนี้คุณอาจเหนื่อยหรือหงุดหงิดง่าย เลื่อนเรื่องใหญ่ไปก่อน เป็นช่วงที่อ่อนไหวที่สุดของเดือน ⟨จันทราษฏมะ ราศีที่ 8 จากดวงจันทร์กำเนิด⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
     00:00-04:37 poor ช่วงไม่ดีครึ่งวัน ⟨วิษฏิ (ภัทรา)⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    04:37-08:08 poor ช่วงไม่ดีครึ่งวัน + ช่วงที่คุณต้องระวัง ⟨วิษฏิ (ภัทรา) · จันทราษฏมะ⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    08:08-09:33 poor ช่วงไม่ดี + ช่วงไม่ดีครึ่งวัน + ช่วงที่คุณต้องระวัง ⟨ยมคัณฑะ · วิษฏิ (ภัทรา) · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    09:33-10:58 poor ช่วงไม่ดีครึ่งวัน + ช่วงที่คุณต้องระวัง ⟨วิษฏิ (ภัทรา) · จันทราษฏมะ⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    10:58-11:26 poor ช่วงไม่ดี + ช่วงไม่ดีครึ่งวัน + ช่วงที่คุณต้องระวัง ⟨คุลิกกาล · วิษฏิ (ภัทรา) · จันทราษฏมะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    11:26-12:23 poor ช่วงไม่ดี + ช่วงที่คุณต้องระวัง ⟨คุลิกกาล · จันทราษฏมะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    12:23-13:48 poor ช่วงไม่ดี + ช่วงที่คุณต้องระวัง ⟨ราหูกาล · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    13:48-00:00 poor ช่วงที่คุณต้องระวัง ⟨จันทราษฏมะ⟩ | อาจเหนื่อยหรือหงุดหงิดง่าย เลื่อนเรื่องใหญ่ไปก่อน | ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ
+    04:37-08:08 poor ช่วงไม่ดีครึ่งวัน + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨วิษฏิ (ภัทรา) · ตาราไนธนะ · จันทราษฏมะ⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    08:08-09:33 poor ช่วงไม่ดี + ช่วงไม่ดีครึ่งวัน + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨ยมคัณฑะ · วิษฏิ (ภัทรา) · ตาราไนธนะ · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    09:33-10:58 poor ช่วงไม่ดีครึ่งวัน + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨วิษฏิ (ภัทรา) · ตาราไนธนะ · จันทราษฏมะ⟩ | ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    10:58-11:26 poor ช่วงไม่ดี + ช่วงไม่ดีครึ่งวัน + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨คุลิกกาล · วิษฏิ (ภัทรา) · ตาราไนธนะ · จันทราษฏมะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    11:26-12:00 poor ช่วงไม่ดี + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨คุลิกกาล · ตาราไนธนะ · จันทราษฏมะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    12:00-12:23 poor ช่วงไม่ดี + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨คุลิกกาล · ทุรมุหูรตะ · ตาราไนธนะ · จันทราษฏมะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    12:23-12:46 poor ช่วงไม่ดี + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨ราหูกาล · ทุรมุหูรตะ · ตาราไนธนะ · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    12:46-13:48 poor ช่วงไม่ดี + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨ราหูกาล · ตาราไนธนะ · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    13:48-00:00 poor ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨ตาราไนธนะ · จันทราษฏมะ⟩ | กลุ่มดาวที่ไม่ถูกกับดวงคุณที่สุดของเดือน | ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ
 2027-01-07 wd4: Avoid score -1.5 (agree 1, against 4)
   together: avoid -1.5, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -2, western 0] firm: bazi, thai, flyingstars, vedic, vedic
     work: avoid -1.66, 2/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian -2, western 0] firm: bazi, thai, flyingstars, flyingstars, vedic, vedic
@@ -2469,20 +2506,25 @@
     ! ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับงานยากที่ต้องเด็ดขาด ตำราว่าไม่เหมาะกับงานมงคล ⟨นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ)⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง ⟨ตาราพละ: ไนธนะ (การสิ้นสุด)⟩
     ! วันนี้คุณอาจเหนื่อยหรือหงุดหงิดง่าย เลื่อนเรื่องใหญ่ไปก่อน เป็นช่วงที่อ่อนไหวที่สุดของเดือน ⟨จันทราษฏมะ ราศีที่ 8 จากดวงจันทร์กำเนิด⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    00:00-00:44 poor ช่วงที่คุณต้องระวัง ⟨จันทราษฏมะ⟩ | อาจเหนื่อยหรือหงุดหงิดง่าย เลื่อนเรื่องใหญ่ไปก่อน | ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ
-    00:44-06:43 poor จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    06:43-08:08 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨ยมคัณฑะ · อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    00:00-00:44 poor ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨ตาราไนธนะ · จันทราษฏมะ⟩ | กลุ่มดาวที่ไม่ถูกกับดวงคุณที่สุดของเดือน | ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ
+    00:44-06:43 poor จันทร์ดับ + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨อมาวสยา · ตาราไนธนะ · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    06:43-07:38 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณควรพัก + ช่วงที่คุณต้องระวัง ⟨ยมคัณฑะ · อมาวสยา · ตาราไนธนะ · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    07:38-08:08 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨ยมคัณฑะ · อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     08:08-09:33 poor จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    09:33-10:58 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨คุลิกกาล · อมาวสยา · จันทราษฏมะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    10:58-13:49 poor จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    13:49-15:14 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨ราหูกาล · อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
-    15:14-00:00 poor จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    09:33-10:30 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨คุลิกกาล · อมาวสยา · จันทราษฏมะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    10:30-10:58 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨คุลิกกาล · ทุรมุหูรตะ · อมาวสยา · จันทราษฏมะ⟩ | เลี่ยงการเริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    10:58-11:15 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨ทุรมุหูรตะ · อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    11:15-13:49 poor จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    13:49-15:03 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨ราหูกาล · อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    15:03-15:14 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨ราหูกาล · ทุรมุหูรตะ · อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    15:14-15:48 poor ช่วงไม่ดี + จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨ทุรมุหูรตะ · อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
+    15:48-00:00 poor จันทร์ดับ + ช่วงที่คุณต้องระวัง ⟨อมาวสยา · จันทราษฏมะ⟩ | ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
 
 ==================== wedding, en ====================
 
-2027-01-01 wd5: Avoid score -0.9 (agree 0, against 4)
-  together: avoid -0.86, 2/5 agree [chinese -0.33×2, japanese -2×2, korean 0, thaiIndian -0.5×2, western -0.33] firm: ninestar
+2027-01-01 wd5: Avoid score -1 (agree 0, against 3)
+  together: avoid -1, 1/5 agree [chinese -0.33×2, japanese -2×2, korean 0, thaiIndian 0×2, western -0.33] firm: ninestar
   [bazi] Avoid -4.5 best 15:00–17:00: a lucky hour, good for wedding; 17:00–19:00: a lucky hour, good for wedding; 09:00–11:00: a lucky hour, good for wedding ⟨甲申 hour · 黃道 金匮 · 乙酉 hour · 黃道 天德 · 辛巳 hour · 黃道 明堂⟩
     + The almanac marks today good for wedding. ⟨宜 嫁娶⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 定 Stable⟩
@@ -2534,21 +2576,20 @@
     + The day brings power to the love and marriage part of your chart. ⟨day stem 庚: 武曲 化權 · 夫妻宮⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the love and marriage part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 poor, 01:00-03:00 fair, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 fair, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 good
-  [vedic] Avoid -6
+  [vedic] Fair 0
     + Sunrise at 06:41. ⟨panchang: Krishna Navami, Chitra, Atiganda yoga, Garaja karana⟩
-    + The Moon is in a gentle star group. ⟨Chitra nakshatra, soft (Mridu)⟩
-    + The Moon moves into the next star group at 19:00. ⟨Swati nakshatra⟩
+    + The Moon is in a moving star group, which suits this in the old books. ⟨Swati nakshatra, movable (Chara)⟩
+    + It is there from 19:00.
     + Friday is a kindly weekday for happy starts. ⟨Venus, benefic⟩
-    + Today's star is good for you, counted from your birth star: favours gains and good news. ⟨Tara Bala: Sampat (wealth) from Rohini⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
-    ! The 9th day of the waning moon is an “empty” day of the moon: avoided for happy starts. ⟨Krishna Navami · Rikta tithi⟩
-    ! The 9th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Navami · tithi⟩
-    ! The pairing of Sun and Moon at sunrise is an unlucky one. ⟨Atiganda yoga⟩
     ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-09:31 poor, 09:31-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 poor
-2027-01-02 wd6: Avoid score -0.4 (agree 2, against 2)
-  together: avoid -0.4, 1/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 0.33] firm: thai
+    ! Good only from 21:11, so most people would pick another day. ⟨muhurta⟩
+    ! The 10th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Dashami · tithi⟩
+    ! Today's star is poor for you, counted from your birth star: obstacles and losses; avoid new starts. ⟨Tara Bala: Vipat (danger)⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-08:57 poor, 08:57-09:31 poor, 09:31-09:42 poor, 09:42-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:29 poor, 13:29-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 poor
+2027-01-02 wd6: Fair score 9.8 (agree 2, against 1)
+  together: mixed -0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -1×2, western 0.33] firm: thai
   [bazi] Fair 2 best 07:00–09:00: a lucky hour, good for wedding; 13:00–15:00: a lucky hour, good for wedding; 19:00–21:00: a lucky hour, good for wedding ⟨壬辰 hour · 黃道 司命 · 乙未 hour · 黃道 明堂 · 戊戌 hour · 黃道 金匮⟩
     + The almanac marks today good for wedding. ⟨宜 嫁娶⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 执 Initiate⟩
@@ -2598,18 +2639,18 @@
     ! The day brings an obstacle to the travel and life away from home part of your chart, which presses on the love and marriage part. ⟨day stem 辛: 文昌 化忌 · 遷移宮 · 夫妻宮⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the love and marriage part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 fair
-  [vedic] Avoid -7 best 18:01–19:36, clear of the unlucky stretch 09:31–10:56 and the unlucky half-day ⟨Rahu Kalam · Bhadra⟩
+  [vedic] Fair 0 best 15:54–16:36, clear of the unlucky stretch 09:31–10:56 and the unlucky half-day ⟨Rahu Kalam · Bhadra⟩
     + Sunrise at 06:41. ⟨panchang: Krishna Dashami, Swati, Sukarma yoga, Vishti karana⟩
     + The Moon is in a moving star group, which suits this in the old books. ⟨Swati nakshatra, movable (Chara)⟩
     + The Moon moves into the next star group at 20:50. ⟨Vishakha nakshatra⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
-    ! The 10th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Dashami · tithi⟩
+    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
+    ! The 11th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Ekadashi · tithi⟩
     ! Saturday is a harsh weekday for happy starts. ⟨Saturn, malefic⟩
     ! Don't hold happy events 00:00–15:54: an unlucky stretch. ⟨Vishti (Bhadra) karana⟩
     ! Today's star is poor for you, counted from your birth star: obstacles and losses; avoid new starts. ⟨Tara Bala: Vipat (danger)⟩
-    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:21 poor, 00:21-01:56 good, 01:56-03:13 good, 03:13-06:41 poor, 06:41-08:06 poor, 08:06-09:31 poor, 09:31-10:56 poor, 10:56-13:46 poor, 13:46-15:11 poor, 15:11-15:54 poor, 15:54-16:36 good, 16:36-18:01 poor, 18:01-19:36 good, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 good
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:21 poor, 00:21-01:56 good, 01:56-03:13 good, 03:13-06:41 poor, 06:41-08:06 poor, 08:06-08:12 poor, 08:12-08:57 poor, 08:57-09:31 poor, 09:31-10:56 poor, 10:56-13:46 poor, 13:46-15:11 poor, 15:11-15:54 poor, 15:54-16:36 good, 16:36-18:01 poor, 18:01-19:36 good, 19:36-21:11 poor, 21:11-22:46 fair, 22:46-00:00 fair
 2027-01-03 wd0: Avoid score -1.8 (agree 0, against 6)
   together: avoid -1.8, 3/5 agree [chinese -2×2, japanese 0×2, korean -2, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai, saju, flyingstars, ziwei
   [bazi] Avoid -99 best 15:00–17:00: a lucky hour, good for wedding; 17:00–19:00: a lucky hour, good for wedding ⟨戊申 hour · 黃道 青龙 · 己酉 hour · 黃道 明堂⟩
@@ -2662,16 +2703,17 @@
     ! The day brings an obstacle to the love and marriage part of your chart: trouble lands right on this matter. ⟨day stem 壬: 武曲 化忌 · 夫妻宮⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the love and marriage part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 fair, 01:00-03:00 good, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 poor
-  [vedic] Avoid -2.5 best 18:02–21:00, clear of the unlucky stretch 16:37–18:02 ⟨Rahu Kalam⟩
+  [vedic] Avoid -2
     + Sunrise at 06:42. ⟨panchang: Krishna Ekadashi, Vishakha, Dhriti yoga, Balava karana⟩
     + The Moon is in a mixed star group. ⟨Vishakha nakshatra, mixed (Mishra)⟩
     + The Moon moves into the next star group at 23:07. ⟨Anuradha nakshatra⟩
     + Today's star is good for you, counted from your birth star: safe and comfortable. ⟨Tara Bala: Kshema (well-being) from Rohini⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
-    ! The 11th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Ekadashi · tithi⟩
     ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:21 good, 00:21-01:57 fair, 01:57-03:32 poor, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 poor, 08:07-09:32 fair, 09:32-10:57 good, 10:57-11:59 good, 11:59-12:22 good, 12:22-13:47 poor, 13:47-15:12 good, 15:12-16:37 poor, 16:37-18:02 poor, 18:02-19:37 good, 19:37-21:12 good, 21:12-22:47 fair, 22:47-00:00 poor
+    ! At no time today is the Moon right for this for a full hour. ⟨nakshatra, tithi, yoga and karana⟩
+    ! The 11th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Ekadashi · tithi⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:21 fair, 00:21-01:57 fair, 01:57-03:32 poor, 03:32-05:07 poor, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-09:32 fair, 09:32-10:57 fair, 10:57-11:59 fair, 11:59-12:22 fair, 12:22-13:47 poor, 13:47-15:12 fair, 15:12-16:31 poor, 16:31-16:37 poor, 16:37-17:17 poor, 17:17-18:02 poor, 18:02-19:37 fair, 19:37-21:12 fair, 21:12-22:47 fair, 22:47-00:00 poor
 2027-01-04 wd1: Avoid score -0.7 (agree 1, against 3)
   together: avoid -0.75, 1/5 agree [chinese 0×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 0] firm: thai, thai
   [bazi] Avoid -2.7 best 19:00–21:00: a lucky hour, good for wedding; 09:00–11:00: a lucky hour, good for wedding; 15:00–17:00: a lucky hour, good for wedding ⟨壬戌 hour · 黃道 青龙 · 丁巳 hour · 黃道 玉堂 · 庚申 hour · 黃道 司命⟩
@@ -2720,18 +2762,19 @@
     ! The day brings an obstacle to the travel and life away from home part of your chart, which presses on the love and marriage part. ⟨day stem 癸: 貪狼 化忌 · 遷移宮 · 夫妻宮⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the love and marriage part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 poor, 01:00-03:00 fair, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 good
-  [vedic] Avoid -3.5 best 15:12–18:03, clear of the unlucky stretch 08:07–09:32 ⟨Rahu Kalam⟩
+  [vedic] Avoid -2
     + Sunrise at 06:42. ⟨panchang: Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana⟩
     + The Moon is in a gentle star group, which suits this in the old books. ⟨Anuradha nakshatra, soft (Mridu)⟩
     + The Moon moves into the next star group at 01:45. ⟨Jyeshtha nakshatra⟩
     + Monday is a kindly weekday for happy starts. ⟨Moon, benefic⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
-    ! The 12th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Dwadashi · tithi⟩
-    ! The pairing of Sun and Moon at sunrise is an unlucky one. ⟨Shula yoga⟩
-    ! Today's star is poor for you, counted from your birth star: opposition and delays. ⟨Tara Bala: Pratyak (obstruction)⟩
     ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 good, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 good, 08:07-09:32 poor, 09:32-10:57 good, 10:57-12:22 poor, 12:22-12:45 good, 12:45-13:47 poor, 13:47-15:12 poor, 15:12-16:37 good, 16:37-18:03 good, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 good
+    ! At no time today is the Moon right for this for a full hour. ⟨nakshatra, tithi, yoga and karana⟩
+    ! The 12th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Dwadashi · tithi⟩
+    ! The pairing of Sun and Moon at that time is an unlucky one. ⟨Shula yoga⟩
+    ! Today's star is poor for you, counted from your birth star: opposition and delays. ⟨Tara Bala: Pratyak (obstruction)⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 poor, 05:07-06:42 fair, 06:42-08:07 fair, 08:07-09:32 poor, 09:32-10:57 fair, 10:57-12:22 poor, 12:22-12:45 fair, 12:45-13:30 poor, 13:30-13:47 poor, 13:47-15:01 poor, 15:01-15:12 poor, 15:12-15:46 poor, 15:46-16:37 fair, 16:37-18:03 fair, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 fair
 2027-01-05 wd2: Fair score 9.9 (agree 1, against 2)
   together: mixed -0.13, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 6 best 19:00–21:00: a lucky hour, good for wedding; 07:00–09:00: a lucky hour, good for wedding; 13:00–15:00: a lucky hour, good for wedding ⟨甲戌 hour · 黃道 司命 · 戊辰 hour · 黃道 金匮 · 辛未 hour · 黃道 玉堂⟩
@@ -2778,18 +2821,19 @@
     ! A day to take care in general. ⟨the day's 化忌 (obstacle) lands on 太陽 in the day's own palace⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the love and marriage part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 fair, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 poor
-  [vedic] Avoid -7
+  [vedic] Avoid -5
     + Sunrise at 06:42. ⟨panchang: Krishna Trayodashi, Jyeshtha, Ganda yoga, Garaja karana⟩
     + The Moon moves into the next star group at 04:37. ⟨Mula nakshatra⟩
     + Today's star is good for you, counted from your birth star: efforts succeed. ⟨Tara Bala: Sadhana (achievement) from Rohini⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
+    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
+    ! At no time today is the Moon right for this for a full hour. ⟨nakshatra, tithi, yoga and karana⟩
     ! The 13th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Trayodashi · tithi⟩
     ! The Moon is in a sharp star group, avoided for gentle and happy work. ⟨Jyeshtha nakshatra, sharp (Tikshna)⟩
     ! Tuesday is a harsh weekday for happy starts. ⟨Mars, malefic⟩
-    ! The pairing of Sun and Moon at sunrise is an unlucky one. ⟨Ganda yoga⟩
-    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:22 good, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 fair, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-09:32 poor, 09:32-10:58 poor, 10:58-12:00 fair, 12:00-12:23 fair, 12:23-13:48 poor, 13:48-15:13 poor, 15:13-16:38 poor, 16:38-18:03 poor, 18:03-19:38 poor, 19:38-21:13 fair, 21:13-22:09 poor, 22:09-00:00 poor
+    ! The pairing of Sun and Moon at that time is an unlucky one. ⟨Ganda yoga⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:22 fair, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 fair, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-08:58 poor, 08:58-09:32 poor, 09:32-09:44 poor, 09:44-10:58 poor, 10:58-12:00 fair, 12:00-12:23 fair, 12:23-13:48 poor, 13:48-15:13 poor, 15:13-16:38 poor, 16:38-18:03 poor, 18:03-19:38 poor, 19:38-21:13 fair, 21:13-22:09 poor, 22:09-00:00 poor
 2027-01-06 wd3: Avoid score -0.7 (agree 2, against 4)
   together: avoid -0.71, 2/5 agree [chinese 0.33×2, japanese -2×2, korean 1, thaiIndian -1.5×2, western -0.33] firm: ninestar, vedic, vedic
   [bazi] Fair -1.7 best 11:00–13:00: a lucky hour, good for wedding; 13:00–15:00: a lucky hour, good for wedding; 17:00–19:00: a lucky hour ⟨壬午 hour · 黃道 金匮 · 癸未 hour · 黃道 天德 · 乙酉 hour · 黃道 玉堂⟩
@@ -2844,14 +2888,13 @@
     + Sunrise at 06:43. ⟨panchang: Krishna Chaturdashi, Mula, Vriddhi yoga, Vishti karana⟩
     + The Moon is in a sharp star group, which suits this in the old books. ⟨Mula nakshatra, sharp (Tikshna)⟩
     + Wednesday is a kindly weekday for happy starts. ⟨Mercury, benefic⟩
-    ! The 14th day of the waning moon is an “empty” day of the moon: avoided for happy starts. ⟨Krishna Chaturdashi · Rikta tithi⟩
+    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
     ! The 14th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Chaturdashi · tithi⟩
     ! Don't hold happy events 00:00–11:26: an unlucky stretch. ⟨Vishti (Bhadra) karana⟩
     ! Today's star is poor for you, counted from your birth star: the most difficult star; rest and avoid risks. ⟨Tara Bala: Naidhana (destruction)⟩
     ! The Moon is in its hardest place for you: the most sensitive days of your month. ⟨Chandrashtama, the 8th sign from your Moon⟩
-    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:23 poor, 12:23-13:48 poor, 13:48-00:00 poor
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:00 poor, 12:00-12:23 poor, 12:23-12:46 poor, 12:46-13:48 poor, 13:48-00:00 poor
 2027-01-07 wd4: Avoid score -1.8 (agree 0, against 5)
   together: avoid -1.78, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western 0] firm: bazi, thai, ninestar, flyingstars, vedic, vedic
   [bazi] Avoid -99 best 09:00–11:00: a lucky hour, good for wedding; 15:00–17:00: a lucky hour, good for wedding ⟨癸巳 hour · 黃道 明堂 · 丙申 hour · 黃道 金匮⟩
@@ -2908,17 +2951,17 @@
     + The Moon is in a sharp star group, which suits this in the old books. ⟨Mula nakshatra, sharp (Tikshna)⟩
     + The Moon moves into the next star group at 07:38. ⟨Purva Ashadha nakshatra⟩
     + Thursday is a kindly weekday for happy starts. ⟨Jupiter, benefic⟩
+    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
     ! New moon: no new starts. ⟨Amavasya⟩
     ! Today's star is poor for you, counted from your birth star: the most difficult star; rest and avoid risks. ⟨Tara Bala: Naidhana (destruction)⟩
     ! The Moon is in its hardest place for you: the most sensitive days of your month. ⟨Chandrashtama, the 8th sign from your Moon⟩
-    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-13:49 poor, 13:49-15:14 poor, 15:14-00:00 poor
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-07:38 poor, 07:38-08:08 poor, 08:08-09:33 poor, 09:33-10:30 poor, 10:30-10:58 poor, 10:58-11:15 poor, 11:15-13:49 poor, 13:49-15:03 poor, 15:03-15:14 poor, 15:14-15:48 poor, 15:48-00:00 poor
 
 ==================== wedding, th ====================
 
-2027-01-01 wd5: Avoid score -0.9 (agree 0, against 4)
-  together: avoid -0.86, 2/5 agree [chinese -0.33×2, japanese -2×2, korean 0, thaiIndian -0.5×2, western -0.33] firm: ninestar
+2027-01-01 wd5: Avoid score -1 (agree 0, against 3)
+  together: avoid -1, 1/5 agree [chinese -0.33×2, japanese -2×2, korean 0, thaiIndian 0×2, western -0.33] firm: ninestar
   [bazi] Avoid -4.5 best 15:00–17:00: ยามดีและเหมาะกับแต่งงาน · 17:00–19:00: ยามดีและเหมาะกับแต่งงาน · 09:00–11:00: ยามดีและเหมาะกับแต่งงาน ⟨ยาม 甲申 · 黃道 金匮 (หีบทอง) · ยาม 乙酉 · 黃道 天德 (คุณธรรมสวรรค์) · ยาม 辛巳 · 黃道 明堂 (หอสว่าง)⟩
     + ปฏิทินจีนว่าวันนี้เหมาะกับแต่งงาน ⟨宜 嫁娶⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 定 (มั่น)⟩
@@ -2970,21 +3013,20 @@
     + วันนี้ช่วยให้คนเชื่อฟัง โดยเฉพาะเรื่องความรักและชีวิตคู่ ⟨ก้านวัน 庚: 武曲 化權 · 夫妻宮⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องความรักและชีวิตคู่ได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 poor, 01:00-03:00 fair, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 fair, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 good
-  [vedic] Avoid -6
+  [vedic] Fair 0
     + อาทิตย์ขึ้นเวลา 06:41 ⟨ปัญจางค์: กฤษณปักษ์ นวมี นักษัตรจิตรา โยคอติคัณฑะ กรณะครชะ⟩
-    + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ⟨นักษัตรจิตรา กลุ่มอ่อนโยน (มฤทุ)⟩
-    + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 19:00 ⟨นักษัตรสวาตี⟩
+    + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับการเดินทาง ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)⟩
+    + อยู่ตรงนี้ตั้งแต่ 19:00
     + วันศุกร์เหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
-    + วันนี้ดีกับดวงของคุณ ดีเรื่องเงินและข่าวดี ⟨ตาราพละ: สัมปัต (ทรัพย์) จากนักษัตรโรหิณี⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
-    ! แรม 9 ค่ำ ตำราอินเดียให้เลี่ยงการเริ่มงานมงคล ⟨กฤษณปักษ์ นวมี · ดิถีริกตา⟩
-    ! แรม 9 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ นวมี · ดิถี⟩
-    ! ตอนเช้าดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคอติคัณฑะ⟩
     ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-09:31 poor, 09:31-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 poor
-2027-01-02 wd6: Avoid score -0.4 (agree 2, against 2)
-  together: avoid -0.4, 1/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 0.33] firm: thai
+    ! ช่วงดีมีแค่ตั้งแต่ 21:11 น. เลือกวันอื่นสะดวกกว่า ⟨มุหูรตะ⟩
+    ! แรม 10 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ทศมี · ดิถี⟩
+    ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่ ⟨ตาราพละ: วิปัต (อุปสรรค)⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-08:57 poor, 08:57-09:31 poor, 09:31-09:42 poor, 09:42-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:29 poor, 13:29-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 poor
+2027-01-02 wd6: Fair score 9.8 (agree 2, against 1)
+  together: mixed -0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -1×2, western 0.33] firm: thai
   [bazi] Fair 2 best 07:00–09:00: ยามดีและเหมาะกับแต่งงาน · 13:00–15:00: ยามดีและเหมาะกับแต่งงาน · 19:00–21:00: ยามดีและเหมาะกับแต่งงาน ⟨ยาม 壬辰 · 黃道 司命 (ผู้คุมชะตา) · ยาม 乙未 · 黃道 明堂 (หอสว่าง) · ยาม 戊戌 · 黃道 金匮 (หีบทอง)⟩
     + ปฏิทินจีนว่าวันนี้เหมาะกับแต่งงาน ⟨宜 嫁娶⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 执 (ยึด)⟩
@@ -3034,18 +3076,18 @@
     ! วันนี้มักติดขัดเรื่องการเดินทางและชีวิตนอกบ้าน ซึ่งกระทบเรื่องความรักและชีวิตคู่ ⟨ก้านวัน 辛: 文昌 化忌 · 遷移宮 · 夫妻宮⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องความรักและชีวิตคู่ได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 fair
-  [vedic] Avoid -7 best 18:01–19:36 ไม่ตรงกับช่วงไม่ดี 09:31–10:56 และช่วงไม่ดีครึ่งวัน ⟨ราหูกาล · ภัทรา⟩
+  [vedic] Fair 0 best 15:54–16:36 ไม่ตรงกับช่วงไม่ดี 09:31–10:56 และช่วงไม่ดีครึ่งวัน ⟨ราหูกาล · ภัทรา⟩
     + อาทิตย์ขึ้นเวลา 06:41 ⟨ปัญจางค์: กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับการเดินทาง ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 20:50 ⟨นักษัตรวิสาขา⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
-    ! แรม 10 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ทศมี · ดิถี⟩
+    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
+    ! แรม 11 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ เอกาทศี · ดิถี⟩
     ! วันเสาร์ไม่เหมาะจะเริ่มงานมงคล ⟨วันของดาวบาปเคราะห์⟩
     ! อย่าจัดงานมงคลช่วง 00:00–15:54 ⟨กรณะวิษฏิ (ภัทรา)⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่ ⟨ตาราพละ: วิปัต (อุปสรรค)⟩
-    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:21 poor, 00:21-01:56 good, 01:56-03:13 good, 03:13-06:41 poor, 06:41-08:06 poor, 08:06-09:31 poor, 09:31-10:56 poor, 10:56-13:46 poor, 13:46-15:11 poor, 15:11-15:54 poor, 15:54-16:36 good, 16:36-18:01 poor, 18:01-19:36 good, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 good
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:21 poor, 00:21-01:56 good, 01:56-03:13 good, 03:13-06:41 poor, 06:41-08:06 poor, 08:06-08:12 poor, 08:12-08:57 poor, 08:57-09:31 poor, 09:31-10:56 poor, 10:56-13:46 poor, 13:46-15:11 poor, 15:11-15:54 poor, 15:54-16:36 good, 16:36-18:01 poor, 18:01-19:36 good, 19:36-21:11 poor, 21:11-22:46 fair, 22:46-00:00 fair
 2027-01-03 wd0: Avoid score -1.8 (agree 0, against 6)
   together: avoid -1.8, 3/5 agree [chinese -2×2, japanese 0×2, korean -2, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai, saju, flyingstars, ziwei
   [bazi] Avoid -99 best 15:00–17:00: ยามดีและเหมาะกับแต่งงาน · 17:00–19:00: ยามดีและเหมาะกับแต่งงาน ⟨ยาม 戊申 · 黃道 青龙 (มังกรเขียว) · ยาม 己酉 · 黃道 明堂 (หอสว่าง)⟩
@@ -3098,16 +3140,17 @@
     ! วันนี้มักติดขัดเรื่องความรักและชีวิตคู่ ซึ่งเป็นเรื่องที่จะทำพอดี ⟨ก้านวัน 壬: 武曲 化忌 · 夫妻宮⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องความรักและชีวิตคู่ได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 fair, 01:00-03:00 good, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 poor
-  [vedic] Avoid -2.5 best 18:02–21:00 ไม่ตรงกับช่วงไม่ดี 16:37–18:02 ⟨ราหูกาล⟩
+  [vedic] Avoid -2
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ เอกาทศี นักษัตรวิสาขา โยคธฤติ กรณะพาลวะ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับเรื่องทั่วไป ⟨นักษัตรวิสาขา กลุ่มผสม (มิศระ)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 23:07 ⟨นักษัตรอนุราธา⟩
     + วันนี้ดีกับดวงของคุณ ราบรื่นและสบายใจ ⟨ตาราพละ: เกษมะ (ความผาสุก) จากนักษัตรโรหิณี⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
-    ! แรม 11 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ เอกาทศี · ดิถี⟩
     ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:21 good, 00:21-01:57 fair, 01:57-03:32 poor, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 poor, 08:07-09:32 fair, 09:32-10:57 good, 10:57-11:59 good, 11:59-12:22 good, 12:22-13:47 poor, 13:47-15:12 good, 15:12-16:37 poor, 16:37-18:02 poor, 18:02-19:37 good, 19:37-21:12 good, 21:12-22:47 fair, 22:47-00:00 poor
+    ! วันนี้ดวงจันทร์ไม่เหมาะกับเรื่องนี้นานถึง 1 ชั่วโมงเลยสักช่วง ⟨นักษัตร ดิถี โยค และกรณะ⟩
+    ! แรม 11 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ เอกาทศี · ดิถี⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:21 fair, 00:21-01:57 fair, 01:57-03:32 poor, 03:32-05:07 poor, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-09:32 fair, 09:32-10:57 fair, 10:57-11:59 fair, 11:59-12:22 fair, 12:22-13:47 poor, 13:47-15:12 fair, 15:12-16:31 poor, 16:31-16:37 poor, 16:37-17:17 poor, 17:17-18:02 poor, 18:02-19:37 fair, 19:37-21:12 fair, 21:12-22:47 fair, 22:47-00:00 poor
 2027-01-04 wd1: Avoid score -0.7 (agree 1, against 3)
   together: avoid -0.75, 1/5 agree [chinese 0×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 0] firm: thai, thai
   [bazi] Avoid -2.7 best 19:00–21:00: ยามดีและเหมาะกับแต่งงาน · 09:00–11:00: ยามดีและเหมาะกับแต่งงาน · 15:00–17:00: ยามดีและเหมาะกับแต่งงาน ⟨ยาม 壬戌 · 黃道 青龙 (มังกรเขียว) · ยาม 丁巳 · 黃道 玉堂 (หอหยก) · ยาม 庚申 · 黃道 司命 (ผู้คุมชะตา)⟩
@@ -3156,18 +3199,19 @@
     ! วันนี้มักติดขัดเรื่องการเดินทางและชีวิตนอกบ้าน ซึ่งกระทบเรื่องความรักและชีวิตคู่ ⟨ก้านวัน 癸: 貪狼 化忌 · 遷移宮 · 夫妻宮⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องความรักและชีวิตคู่ได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 poor, 01:00-03:00 fair, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 poor, 21:00-23:00 fair, 23:00-00:00 good
-  [vedic] Avoid -3.5 best 15:12–18:03 ไม่ตรงกับช่วงไม่ดี 08:07–09:32 ⟨ราหูกาล⟩
+  [vedic] Avoid -2
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 01:45 ⟨นักษัตรเชษฐา⟩
     + วันจันทร์เหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
-    ! แรม 12 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ทวาทศี · ดิถี⟩
-    ! ตอนเช้าดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคศูละ⟩
-    ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจติดขัดหรือล่าช้า ⟨ตาราพละ: ประตยัก (การขัดขวาง)⟩
     ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 good, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 good, 08:07-09:32 poor, 09:32-10:57 good, 10:57-12:22 poor, 12:22-12:45 good, 12:45-13:47 poor, 13:47-15:12 poor, 15:12-16:37 good, 16:37-18:03 good, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 good
+    ! วันนี้ดวงจันทร์ไม่เหมาะกับเรื่องนี้นานถึง 1 ชั่วโมงเลยสักช่วง ⟨นักษัตร ดิถี โยค และกรณะ⟩
+    ! แรม 12 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ทวาทศี · ดิถี⟩
+    ! ช่วงนั้นดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคศูละ⟩
+    ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจติดขัดหรือล่าช้า ⟨ตาราพละ: ประตยัก (การขัดขวาง)⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 poor, 05:07-06:42 fair, 06:42-08:07 fair, 08:07-09:32 poor, 09:32-10:57 fair, 10:57-12:22 poor, 12:22-12:45 fair, 12:45-13:30 poor, 13:30-13:47 poor, 13:47-15:01 poor, 15:01-15:12 poor, 15:12-15:46 poor, 15:46-16:37 fair, 16:37-18:03 fair, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 fair
 2027-01-05 wd2: Fair score 9.9 (agree 1, against 2)
   together: mixed -0.13, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 6 best 19:00–21:00: ยามดีและเหมาะกับแต่งงาน · 07:00–09:00: ยามดีและเหมาะกับแต่งงาน · 13:00–15:00: ยามดีและเหมาะกับแต่งงาน ⟨ยาม 甲戌 · 黃道 司命 (ผู้คุมชะตา) · ยาม 戊辰 · 黃道 金匮 (หีบทอง) · ยาม 辛未 · 黃道 玉堂 (หอหยก)⟩
@@ -3214,18 +3258,19 @@
     ! โดยรวมเป็นวันที่ต้องระวัง ⟨化忌 (อุปสรรค) ของวันตกที่ 太陽 ในตำหนักของวันเอง⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องความรักและชีวิตคู่ได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 夫妻宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 fair, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 poor
-  [vedic] Avoid -7
+  [vedic] Avoid -5
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ ตรโยทศี นักษัตรเชษฐา โยคคัณฑะ กรณะครชะ⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 04:37 ⟨นักษัตรมูละ⟩
     + วันนี้ดีกับดวงของคุณ ทำอะไรก็ได้ผล ⟨ตาราพละ: สาธนะ (ความสำเร็จ) จากนักษัตรโรหิณี⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
+    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
+    ! วันนี้ดวงจันทร์ไม่เหมาะกับเรื่องนี้นานถึง 1 ชั่วโมงเลยสักช่วง ⟨นักษัตร ดิถี โยค และกรณะ⟩
     ! แรม 13 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ตรโยทศี · ดิถี⟩
     ! ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับงานยากที่ต้องเด็ดขาด ตำราว่าไม่เหมาะกับงานมงคล ⟨นักษัตรเชษฐา กลุ่มแหลมคม (ตีกษณะ)⟩
     ! วันอังคารไม่เหมาะจะเริ่มงานมงคล ⟨วันของดาวบาปเคราะห์⟩
-    ! ตอนเช้าดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคคัณฑะ⟩
-    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:22 good, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 fair, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-09:32 poor, 09:32-10:58 poor, 10:58-12:00 fair, 12:00-12:23 fair, 12:23-13:48 poor, 13:48-15:13 poor, 15:13-16:38 poor, 16:38-18:03 poor, 18:03-19:38 poor, 19:38-21:13 fair, 21:13-22:09 poor, 22:09-00:00 poor
+    ! ช่วงนั้นดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคคัณฑะ⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:22 fair, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 fair, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-08:58 poor, 08:58-09:32 poor, 09:32-09:44 poor, 09:44-10:58 poor, 10:58-12:00 fair, 12:00-12:23 fair, 12:23-13:48 poor, 13:48-15:13 poor, 15:13-16:38 poor, 16:38-18:03 poor, 18:03-19:38 poor, 19:38-21:13 fair, 21:13-22:09 poor, 22:09-00:00 poor
 2027-01-06 wd3: Avoid score -0.7 (agree 2, against 4)
   together: avoid -0.71, 2/5 agree [chinese 0.33×2, japanese -2×2, korean 1, thaiIndian -1.5×2, western -0.33] firm: ninestar, vedic, vedic
   [bazi] Fair -1.7 best 11:00–13:00: ยามดีและเหมาะกับแต่งงาน · 13:00–15:00: ยามดีและเหมาะกับแต่งงาน · 17:00–19:00: ยามดี ⟨ยาม 壬午 · 黃道 金匮 (หีบทอง) · ยาม 癸未 · 黃道 天德 (คุณธรรมสวรรค์) · ยาม 乙酉 · 黃道 玉堂 (หอหยก)⟩
@@ -3280,14 +3325,13 @@
     + อาทิตย์ขึ้นเวลา 06:43 ⟨ปัญจางค์: กฤษณปักษ์ จตุรทศี นักษัตรมูละ โยควฤทธิ กรณะวิษฏิ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับงานยากที่ต้องเด็ดขาด ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ)⟩
     + วันพุธเหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
-    ! แรม 14 ค่ำ ตำราอินเดียให้เลี่ยงการเริ่มงานมงคล ⟨กฤษณปักษ์ จตุรทศี · ดิถีริกตา⟩
+    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
     ! แรม 14 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ จตุรทศี · ดิถี⟩
     ! อย่าจัดงานมงคลช่วง 00:00–11:26 ⟨กรณะวิษฏิ (ภัทรา)⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง ⟨ตาราพละ: ไนธนะ (การสิ้นสุด)⟩
     ! วันนี้คุณอาจเหนื่อยหรือหงุดหงิดง่าย เลื่อนเรื่องใหญ่ไปก่อน เป็นช่วงที่อ่อนไหวที่สุดของเดือน ⟨จันทราษฏมะ ราศีที่ 8 จากดวงจันทร์กำเนิด⟩
-    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:23 poor, 12:23-13:48 poor, 13:48-00:00 poor
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:00 poor, 12:00-12:23 poor, 12:23-12:46 poor, 12:46-13:48 poor, 13:48-00:00 poor
 2027-01-07 wd4: Avoid score -1.8 (agree 0, against 5)
   together: avoid -1.78, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western 0] firm: bazi, thai, ninestar, flyingstars, vedic, vedic
   [bazi] Avoid -99 best 09:00–11:00: ยามดีและเหมาะกับแต่งงาน · 15:00–17:00: ยามดีและเหมาะกับแต่งงาน ⟨ยาม 癸巳 · 黃道 明堂 (หอสว่าง) · ยาม 丙申 · 黃道 金匮 (หีบทอง)⟩
@@ -3344,17 +3388,17 @@
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับงานยากที่ต้องเด็ดขาด ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 07:38 ⟨นักษัตรปุรพาษาฒ⟩
     + วันพฤหัสบดีเหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
+    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
     ! วันเดือนดับ ไม่เริ่มเรื่องใหม่ ⟨อมาวสยา⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง ⟨ตาราพละ: ไนธนะ (การสิ้นสุด)⟩
     ! วันนี้คุณอาจเหนื่อยหรือหงุดหงิดง่าย เลื่อนเรื่องใหญ่ไปก่อน เป็นช่วงที่อ่อนไหวที่สุดของเดือน ⟨จันทราษฏมะ ราศีที่ 8 จากดวงจันทร์กำเนิด⟩
-    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-13:49 poor, 13:49-15:14 poor, 15:14-00:00 poor
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-07:38 poor, 07:38-08:08 poor, 08:08-09:33 poor, 09:33-10:30 poor, 10:30-10:58 poor, 10:58-11:15 poor, 11:15-13:49 poor, 13:49-15:03 poor, 15:03-15:14 poor, 15:14-15:48 poor, 15:48-00:00 poor
 
 ==================== move, en ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 3)
-  together: avoid -0.5, 2/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian -0.5×2, western 0]
+2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
+  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
   [bazi] Avoid -4 best 17:00–19:00: a lucky hour, good for moving into a new home, moving house; 09:00–11:00: a lucky hour, good for moving into a new home, moving house; 15:00–17:00: a lucky hour ⟨乙酉 hour · 黃道 天德 · 辛巳 hour · 黃道 明堂 · 甲申 hour · 黃道 金匮⟩
     + The almanac marks today good for moving into a new home, moving house. ⟨宜 入宅 移徙⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 定 Stable⟩
@@ -3414,19 +3458,18 @@
     ! The day brings an obstacle to the children part of your chart, which lends its stars to the home and property part. ⟨day stem 庚: 天同 化忌 · 子女宮 · 田宅宮 · 借星⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the home and property and travel and life away from home part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 fair, 01:00-03:00 fair, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 good
-  [vedic] Avoid -3
+  [vedic] Fair 0
     + Sunrise at 06:41. ⟨panchang: Krishna Navami, Chitra, Atiganda yoga, Garaja karana⟩
     + The Moon is in a gentle star group, which suits this in the old books. ⟨Chitra nakshatra, soft (Mridu)⟩
     + The Moon moves into the next star group at 19:00. ⟨Swati nakshatra⟩
     + Friday is a kindly weekday for happy starts. ⟨Venus, benefic⟩
     + Today's star is good for you, counted from your birth star: favours gains and good news. ⟨Tara Bala: Sampat (wealth) from Rohini⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
-    ! The 9th day of the waning moon is an “empty” day of the moon: avoided for happy starts. ⟨Krishna Navami · Rikta tithi⟩
-    ! The 9th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Navami · tithi⟩
-    ! The pairing of Sun and Moon at sunrise is an unlucky one. ⟨Atiganda yoga⟩
     ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-09:31 poor, 09:31-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 poor
+    ! The Moon is right for this today, but none of its hours is a good one. ⟨muhurta⟩
+    ! The 10th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Dashami · tithi⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-08:57 poor, 08:57-09:31 poor, 09:31-09:42 poor, 09:42-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:29 poor, 13:29-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 fair, 22:46-00:00 poor
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
   [bazi] Fair 1.5 best 07:00–09:00: a lucky hour, good for moving house; 13:00–15:00: a lucky hour, good for moving house; 11:00–13:00: a lucky hour ⟨壬辰 hour · 黃道 司命 · 乙未 hour · 黃道 明堂 · 甲午 hour · 黃道 青龙⟩
@@ -3482,20 +3525,21 @@
     ! The day brings an obstacle to the travel and life away from home part of your chart. ⟨day stem 辛: 文昌 化忌 · 遷移宮⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the home and property and travel and life away from home part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 poor
-  [vedic] Avoid -10 best 18:01–19:36, clear of the unlucky stretch 09:31–10:56 and the unlucky half-day ⟨Rahu Kalam · Bhadra⟩
+  [vedic] Avoid -8
     + Sunrise at 06:41. ⟨panchang: Krishna Dashami, Swati, Sukarma yoga, Vishti karana⟩
     + The Moon is in a moving star group. ⟨Swati nakshatra, movable (Chara)⟩
     + The Moon moves into the next star group at 20:50. ⟨Vishakha nakshatra⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
+    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
+    ! At no time today is the Moon right for this for a full hour. ⟨nakshatra, tithi, yoga and karana⟩
     ! The 10th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Dashami · tithi⟩
     ! Saturday is a harsh weekday for happy starts. ⟨Saturn, malefic⟩
     ! Don't hold happy events 00:00–15:54: an unlucky stretch. ⟨Vishti (Bhadra) karana⟩
     ! Today's star is poor for you, counted from your birth star: obstacles and losses; avoid new starts. ⟨Tara Bala: Vipat (danger)⟩
-    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:21 poor, 00:21-01:56 good, 01:56-03:13 good, 03:13-06:41 poor, 06:41-08:06 poor, 08:06-09:31 poor, 09:31-10:56 poor, 10:56-13:46 poor, 13:46-15:11 poor, 15:11-15:54 poor, 15:54-16:36 good, 16:36-18:01 poor, 18:01-19:36 good, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 good
-2027-01-03 wd0: Avoid score -1.4 (agree 1, against 6)
-  together: avoid -1.43, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:13 fair, 03:13-06:41 poor, 06:41-08:06 poor, 08:06-08:12 poor, 08:12-08:57 poor, 08:57-09:31 poor, 09:31-10:56 poor, 10:56-13:46 poor, 13:46-15:11 poor, 15:11-15:54 poor, 15:54-16:36 fair, 16:36-18:01 poor, 18:01-19:36 fair, 19:36-21:11 poor, 21:11-22:46 fair, 22:46-00:00 fair
+2027-01-03 wd0: Avoid score -1.3 (agree 1, against 5)
+  together: avoid -1.29, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
   [bazi] Avoid -99 best 15:00–17:00: a lucky hour, good for moving into a new home; 17:00–19:00: a lucky hour, good for moving into a new home, moving house ⟨戊申 hour · 黃道 青龙 · 己酉 hour · 黃道 明堂⟩
     + A lucky day in the Chinese almanac. ⟨黃道 Yellow Path, 司命 Life Keeper⟩
     + Today gets on well with your own birth day. ⟨六合⟩
@@ -3550,18 +3594,20 @@
     + A good day for you in general. ⟨the day's 化祿 (gain) lands on 天梁 in the day's own palace; helpful stars (右弼) sit in the day's palace⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the home and property and travel and life away from home part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 poor, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 good
-  [vedic] Avoid -2.5 best 18:02–21:00, clear of the unlucky stretch 16:37–18:02 ⟨Rahu Kalam⟩
+  [vedic] Fair -0.5
     + Sunrise at 06:42. ⟨panchang: Krishna Ekadashi, Vishakha, Dhriti yoga, Balava karana⟩
-    + The Moon is in a mixed star group. ⟨Vishakha nakshatra, mixed (Mishra)⟩
-    + The Moon moves into the next star group at 23:07. ⟨Anuradha nakshatra⟩
-    + Today's star is good for you, counted from your birth star: safe and comfortable. ⟨Tara Bala: Kshema (well-being) from Rohini⟩
-    + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
-    ! The 11th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Ekadashi · tithi⟩
+    + The Moon is in a gentle star group, which suits this in the old books. ⟨Anuradha nakshatra, soft (Mridu)⟩
+    + It is there from 23:07.
+    + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
     ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:21 good, 00:21-01:57 fair, 01:57-03:32 poor, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 poor, 08:07-09:32 fair, 09:32-10:57 good, 10:57-11:59 good, 11:59-12:22 good, 12:22-13:47 poor, 13:47-15:12 good, 15:12-16:37 poor, 16:37-18:02 poor, 18:02-19:37 good, 19:37-21:12 good, 21:12-22:47 fair, 22:47-00:00 poor
-2027-01-04 wd1: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! The Moon is right for this today, but none of its hours is a good one. ⟨muhurta⟩
+    ! The 12th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Dwadashi · tithi⟩
+    ! The pairing of Sun and Moon at that time is an unlucky one. ⟨Shula yoga⟩
+    ! Today's star is poor for you, counted from your birth star: opposition and delays. ⟨Tara Bala: Pratyak (obstruction)⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:21 fair, 00:21-01:57 fair, 01:57-03:32 poor, 03:32-05:07 poor, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-09:32 fair, 09:32-10:57 fair, 10:57-11:59 fair, 11:59-12:22 fair, 12:22-13:47 poor, 13:47-15:12 fair, 15:12-16:31 poor, 16:31-16:37 poor, 16:37-17:17 poor, 17:17-18:02 poor, 18:02-19:37 fair, 19:37-21:12 fair, 21:12-22:47 fair, 22:47-00:00 poor
+2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Fair -1.2 best 09:00–11:00: a lucky hour, good for moving into a new home; 19:00–21:00: a lucky hour ⟨丁巳 hour · 黃道 玉堂 · 壬戌 hour · 黃道 青龙⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 危 Danger⟩
     + The star group that rules today is a lucky one. ⟨二十八宿 张⟩
@@ -3611,18 +3657,18 @@
     ! The day brings an obstacle to the travel and life away from home part of your chart. ⟨day stem 癸: 貪狼 化忌 · 遷移宮⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the home and property and travel and life away from home part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 fair
-  [vedic] Avoid -3.5 best 15:12–18:03, clear of the unlucky stretch 08:07–09:32 ⟨Rahu Kalam⟩
+  [vedic] Fair 0 best 15:46–18:03, clear of the unlucky stretch 08:07–09:32 ⟨Rahu Kalam⟩
     + Sunrise at 06:42. ⟨panchang: Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana⟩
     + The Moon is in a gentle star group, which suits this in the old books. ⟨Anuradha nakshatra, soft (Mridu)⟩
     + The Moon moves into the next star group at 01:45. ⟨Jyeshtha nakshatra⟩
     + Monday is a kindly weekday for happy starts. ⟨Moon, benefic⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
-    ! The 12th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Dwadashi · tithi⟩
-    ! The pairing of Sun and Moon at sunrise is an unlucky one. ⟨Shula yoga⟩
-    ! Today's star is poor for you, counted from your birth star: opposition and delays. ⟨Tara Bala: Pratyak (obstruction)⟩
     ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 good, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 good, 08:07-09:32 poor, 09:32-10:57 good, 10:57-12:22 poor, 12:22-12:45 good, 12:45-13:47 poor, 13:47-15:12 poor, 15:12-16:37 good, 16:37-18:03 good, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 good
+    ! The 12th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Dwadashi · tithi⟩
+    ! The pairing of Sun and Moon at that time is an unlucky one. ⟨Ganda yoga⟩
+    ! Today's star is poor for you, counted from your birth star: opposition and delays. ⟨Tara Bala: Pratyak (obstruction)⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 good, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 good, 08:07-09:32 poor, 09:32-10:57 good, 10:57-12:22 poor, 12:22-12:45 good, 12:45-13:30 poor, 13:30-13:47 poor, 13:47-15:01 poor, 15:01-15:12 poor, 15:12-15:46 poor, 15:46-16:37 good, 16:37-18:03 good, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 good
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 5.5 best 19:00–21:00: a lucky hour ⟨甲戌 hour · 黃道 司命⟩
@@ -3674,18 +3720,19 @@
     ! A day to take care in general. ⟨the day's 化忌 (obstacle) lands on 太陽 in the day's own palace⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the home and property and travel and life away from home part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 fair, 01:00-03:00 fair, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-  [vedic] Avoid -7
+  [vedic] Avoid -5
     + Sunrise at 06:42. ⟨panchang: Krishna Trayodashi, Jyeshtha, Ganda yoga, Garaja karana⟩
     + The Moon moves into the next star group at 04:37. ⟨Mula nakshatra⟩
     + Today's star is good for you, counted from your birth star: efforts succeed. ⟨Tara Bala: Sadhana (achievement) from Rohini⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
+    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
+    ! At no time today is the Moon right for this for a full hour. ⟨nakshatra, tithi, yoga and karana⟩
     ! The 13th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Trayodashi · tithi⟩
     ! The Moon is in a sharp star group, avoided for gentle and happy work. ⟨Jyeshtha nakshatra, sharp (Tikshna)⟩
     ! Tuesday is a harsh weekday for happy starts. ⟨Mars, malefic⟩
-    ! The pairing of Sun and Moon at sunrise is an unlucky one. ⟨Ganda yoga⟩
-    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:22 good, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 fair, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-09:32 poor, 09:32-10:58 poor, 10:58-12:00 fair, 12:00-12:23 fair, 12:23-13:48 poor, 13:48-15:13 poor, 15:13-16:38 poor, 16:38-18:03 poor, 18:03-19:38 poor, 19:38-21:13 fair, 21:13-22:09 poor, 22:09-00:00 poor
+    ! The pairing of Sun and Moon at that time is an unlucky one. ⟨Ganda yoga⟩
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:22 good, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 fair, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-08:58 poor, 08:58-09:32 poor, 09:32-09:44 poor, 09:44-10:58 poor, 10:58-12:00 fair, 12:00-12:23 fair, 12:23-13:48 poor, 13:48-15:13 poor, 15:13-16:38 poor, 16:38-18:03 poor, 18:03-19:38 poor, 19:38-21:13 fair, 21:13-22:09 poor, 22:09-00:00 poor
 2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
   together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
   [bazi] Avoid -2.2 best 13:00–15:00: a lucky hour, good for moving house; 11:00–13:00: a lucky hour; 17:00–19:00: a lucky hour ⟨癸未 hour · 黃道 天德 · 壬午 hour · 黃道 金匮 · 乙酉 hour · 黃道 玉堂⟩
@@ -3742,15 +3789,15 @@
   [vedic] Avoid -99
     + Sunrise at 06:43. ⟨panchang: Krishna Chaturdashi, Mula, Vriddhi yoga, Vishti karana⟩
     + Wednesday is a kindly weekday for happy starts. ⟨Mercury, benefic⟩
+    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
     ! The 14th day of the waning moon is an “empty” day of the moon: avoided for happy starts. ⟨Krishna Chaturdashi · Rikta tithi⟩
     ! The 14th day of the waning moon: late in the waning moon, weaker for weddings and house-warming. ⟨Krishna Chaturdashi · tithi⟩
     ! The Moon is in a sharp star group, avoided for gentle and happy work. ⟨Mula nakshatra, sharp (Tikshna)⟩
     ! Don't hold happy events 00:00–11:26: an unlucky stretch. ⟨Vishti (Bhadra) karana⟩
     ! Today's star is poor for you, counted from your birth star: the most difficult star; rest and avoid risks. ⟨Tara Bala: Naidhana (destruction)⟩
     ! The Moon is in its hardest place for you: the most sensitive days of your month. ⟨Chandrashtama, the 8th sign from your Moon⟩
-    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:23 poor, 12:23-13:48 poor, 13:48-00:00 poor
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:00 poor, 12:00-12:23 poor, 12:23-12:46 poor, 12:46-13:48 poor, 13:48-00:00 poor
 2027-01-07 wd4: Avoid score -0.8 (agree 1, against 5)
   together: avoid -0.81, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -2×2, western 0] firm: bazi, thai, flyingstars, flyingstars, flyingstars, vedic, vedic
   [bazi] Avoid -99 best 09:00–11:00: a lucky hour ⟨癸巳 hour · 黃道 明堂⟩
@@ -3810,18 +3857,18 @@
     + Sunrise at 06:43. ⟨panchang: Krishna Amavasya, Mula, Dhruva yoga, Chatushpada karana⟩
     + The Moon moves into the next star group at 07:38. ⟨Purva Ashadha nakshatra⟩
     + Thursday is a kindly weekday for happy starts. ⟨Jupiter, benefic⟩
+    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
     ! New moon: no new starts. ⟨Amavasya⟩
     ! The Moon is in a sharp star group, avoided for gentle and happy work. ⟨Mula nakshatra, sharp (Tikshna)⟩
     ! Today's star is poor for you, counted from your birth star: the most difficult star; rest and avoid risks. ⟨Tara Bala: Naidhana (destruction)⟩
     ! The Moon is in its hardest place for you: the most sensitive days of your month. ⟨Chandrashtama, the 8th sign from your Moon⟩
-    ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
-    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
-    slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-13:49 poor, 13:49-15:14 poor, 15:14-00:00 poor
+    slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Dur Muhurta, Vishti (Bhadra), Abhijit muhurta⟩
+    slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-07:38 poor, 07:38-08:08 poor, 08:08-09:33 poor, 09:33-10:30 poor, 10:30-10:58 poor, 10:58-11:15 poor, 11:15-13:49 poor, 13:49-15:03 poor, 15:03-15:14 poor, 15:14-15:48 poor, 15:48-00:00 poor
 
 ==================== move, th ====================
 
-2027-01-01 wd5: Avoid score -0.5 (agree 1, against 3)
-  together: avoid -0.5, 2/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian -0.5×2, western 0]
+2027-01-01 wd5: Avoid score -0.5 (agree 1, against 2)
+  together: avoid -0.5, 1/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
   [bazi] Avoid -4 best 17:00–19:00: ยามดี และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน · 09:00–11:00: ยามดี และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน · 15:00–17:00: ยามดี ⟨ยาม 乙酉 · 黃道 天德 (คุณธรรมสวรรค์) · ยาม 辛巳 · 黃道 明堂 (หอสว่าง) · ยาม 甲申 · 黃道 金匮 (หีบทอง)⟩
     + ปฏิทินจีนว่าวันนี้เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน ⟨宜 入宅 移徙⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 定 (มั่น)⟩
@@ -3881,19 +3928,18 @@
     ! วันนี้มักติดขัดเรื่องลูก ซึ่งมีผลถึงเรื่องบ้านและที่ดินด้วย ⟨ก้านวัน 庚: 天同 化忌 · 子女宮 · 田宅宮 · 借星⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องบ้านและที่ดิน และการเดินทางและชีวิตนอกบ้านได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 fair, 01:00-03:00 fair, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 good
-  [vedic] Avoid -3
+  [vedic] Fair 0
     + อาทิตย์ขึ้นเวลา 06:41 ⟨ปัญจางค์: กฤษณปักษ์ นวมี นักษัตรจิตรา โยคอติคัณฑะ กรณะครชะ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรจิตรา กลุ่มอ่อนโยน (มฤทุ)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 19:00 ⟨นักษัตรสวาตี⟩
     + วันศุกร์เหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
     + วันนี้ดีกับดวงของคุณ ดีเรื่องเงินและข่าวดี ⟨ตาราพละ: สัมปัต (ทรัพย์) จากนักษัตรโรหิณี⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
-    ! แรม 9 ค่ำ ตำราอินเดียให้เลี่ยงการเริ่มงานมงคล ⟨กฤษณปักษ์ นวมี · ดิถีริกตา⟩
-    ! แรม 9 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ นวมี · ดิถี⟩
-    ! ตอนเช้าดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคอติคัณฑะ⟩
     ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-09:31 poor, 09:31-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 poor
+    ! ดวงจันทร์วันนี้เหมาะกับเรื่องนี้ แต่ไม่มีช่วงเวลาไหนดีพอ ⟨มุหูรตะ⟩
+    ! แรม 10 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ทศมี · ดิถี⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:31 poor, 03:31-05:06 fair, 05:06-06:41 fair, 06:41-08:06 fair, 08:06-08:57 poor, 08:57-09:31 poor, 09:31-09:42 poor, 09:42-10:56 fair, 10:56-12:21 poor, 12:21-12:43 fair, 12:43-13:29 poor, 13:29-13:46 fair, 13:46-15:11 poor, 15:11-16:36 poor, 16:36-18:01 fair, 18:01-19:36 poor, 19:36-21:11 poor, 21:11-22:46 fair, 22:46-00:00 poor
 2027-01-02 wd6: Avoid score -0.4 (agree 2, against 3)
   together: avoid -0.43, 2/5 agree [chinese 0.67×2, japanese 0, korean -1×2, thaiIndian -1.5×2, western 0.67] firm: thai
   [bazi] Fair 1.5 best 07:00–09:00: ยามดีและเหมาะกับย้ายบ้าน · 13:00–15:00: ยามดีและเหมาะกับย้ายบ้าน · 11:00–13:00: ยามดี ⟨ยาม 壬辰 · 黃道 司命 (ผู้คุมชะตา) · ยาม 乙未 · 黃道 明堂 (หอสว่าง) · ยาม 甲午 · 黃道 青龙 (มังกรเขียว)⟩
@@ -3949,20 +3995,21 @@
     ! วันนี้มักติดขัดเรื่องการเดินทางและชีวิตนอกบ้าน ⟨ก้านวัน 辛: 文昌 化忌 · 遷移宮⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องบ้านและที่ดิน และการเดินทางและชีวิตนอกบ้านได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 poor
-  [vedic] Avoid -10 best 18:01–19:36 ไม่ตรงกับช่วงไม่ดี 09:31–10:56 และช่วงไม่ดีครึ่งวัน ⟨ราหูกาล · ภัทรา⟩
+  [vedic] Avoid -8
     + อาทิตย์ขึ้นเวลา 06:41 ⟨ปัญจางค์: กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับการเดินทาง ⟨นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 20:50 ⟨นักษัตรวิสาขา⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
+    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
+    ! วันนี้ดวงจันทร์ไม่เหมาะกับเรื่องนี้นานถึง 1 ชั่วโมงเลยสักช่วง ⟨นักษัตร ดิถี โยค และกรณะ⟩
     ! แรม 10 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ทศมี · ดิถี⟩
     ! วันเสาร์ไม่เหมาะจะเริ่มงานมงคล ⟨วันของดาวบาปเคราะห์⟩
     ! อย่าจัดงานมงคลช่วง 00:00–15:54 ⟨กรณะวิษฏิ (ภัทรา)⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่ ⟨ตาราพละ: วิปัต (อุปสรรค)⟩
-    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:21 poor, 00:21-01:56 good, 01:56-03:13 good, 03:13-06:41 poor, 06:41-08:06 poor, 08:06-09:31 poor, 09:31-10:56 poor, 10:56-13:46 poor, 13:46-15:11 poor, 15:11-15:54 poor, 15:54-16:36 good, 16:36-18:01 poor, 18:01-19:36 good, 19:36-21:11 poor, 21:11-22:46 good, 22:46-00:00 good
-2027-01-03 wd0: Avoid score -1.4 (agree 1, against 6)
-  together: avoid -1.43, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:21 poor, 00:21-01:56 fair, 01:56-03:13 fair, 03:13-06:41 poor, 06:41-08:06 poor, 08:06-08:12 poor, 08:12-08:57 poor, 08:57-09:31 poor, 09:31-10:56 poor, 10:56-13:46 poor, 13:46-15:11 poor, 15:11-15:54 poor, 15:54-16:36 fair, 16:36-18:01 poor, 18:01-19:36 fair, 19:36-21:11 poor, 21:11-22:46 fair, 22:46-00:00 fair
+2027-01-03 wd0: Avoid score -1.3 (agree 1, against 5)
+  together: avoid -1.29, 4/5 agree [chinese -1×2, japanese -1, korean -2×2, thaiIndian -1×2, western 0] firm: bazi, bazi, thai, saju, flyingstars
   [bazi] Avoid -99 best 15:00–17:00: ยามดีและเหมาะกับขึ้นบ้านใหม่ · 17:00–19:00: ยามดี และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน ⟨ยาม 戊申 · 黃道 青龙 (มังกรเขียว) · ยาม 己酉 · 黃道 明堂 (หอสว่าง)⟩
     + วันดีตามปฏิทินจีน ⟨黃道 ทางเหลือง 司命 (ผู้คุมชะตา)⟩
     + วันนี้เข้ากันได้ดีกับวันเกิดของคุณ ⟨六合⟩
@@ -4017,18 +4064,20 @@
     + โดยรวมเป็นวันดีของคุณ ⟨化祿 (ลาภ) ของวันตกที่ 天梁 ในตำหนักของวันเอง · มีดาวช่วย (右弼) อยู่ในตำหนักของวัน⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องบ้านและที่ดิน และการเดินทางและชีวิตนอกบ้านได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 poor, 07:00-09:00 fair, 09:00-11:00 fair, 11:00-13:00 good, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 good
-  [vedic] Avoid -2.5 best 18:02–21:00 ไม่ตรงกับช่วงไม่ดี 16:37–18:02 ⟨ราหูกาล⟩
+  [vedic] Fair -0.5
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ เอกาทศี นักษัตรวิสาขา โยคธฤติ กรณะพาลวะ⟩
-    + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับเรื่องทั่วไป ⟨นักษัตรวิสาขา กลุ่มผสม (มิศระ)⟩
-    + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 23:07 ⟨นักษัตรอนุราธา⟩
-    + วันนี้ดีกับดวงของคุณ ราบรื่นและสบายใจ ⟨ตาราพละ: เกษมะ (ความผาสุก) จากนักษัตรโรหิณี⟩
-    + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
-    ! แรม 11 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ เอกาทศี · ดิถี⟩
+    + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ)⟩
+    + อยู่ตรงนี้ตั้งแต่ 23:07
+    + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
     ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:21 good, 00:21-01:57 fair, 01:57-03:32 poor, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 poor, 08:07-09:32 fair, 09:32-10:57 good, 10:57-11:59 good, 11:59-12:22 good, 12:22-13:47 poor, 13:47-15:12 good, 15:12-16:37 poor, 16:37-18:02 poor, 18:02-19:37 good, 19:37-21:12 good, 21:12-22:47 fair, 22:47-00:00 poor
-2027-01-04 wd1: Avoid score -0.9 (agree 0, against 3)
-  together: avoid -0.91, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, thai
+    ! ดวงจันทร์วันนี้เหมาะกับเรื่องนี้ แต่ไม่มีช่วงเวลาไหนดีพอ ⟨มุหูรตะ⟩
+    ! แรม 12 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ทวาทศี · ดิถี⟩
+    ! ช่วงนั้นดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคศูละ⟩
+    ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจติดขัดหรือล่าช้า ⟨ตาราพละ: ประตยัก (การขัดขวาง)⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:21 fair, 00:21-01:57 fair, 01:57-03:32 poor, 03:32-05:07 poor, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-09:32 fair, 09:32-10:57 fair, 10:57-11:59 fair, 11:59-12:22 fair, 12:22-13:47 poor, 13:47-15:12 fair, 15:12-16:31 poor, 16:31-16:37 poor, 16:37-17:17 poor, 17:17-18:02 poor, 18:02-19:37 fair, 19:37-21:12 fair, 21:12-22:47 fair, 22:47-00:00 poor
+2027-01-04 wd1: Avoid score -0.7 (agree 0, against 2)
+  together: avoid -0.66, 1/5 agree [chinese -0.33×2, japanese 0, korean 0×2, thaiIndian -1×2, western 0] firm: thai, thai
   [bazi] Fair -1.2 best 09:00–11:00: ยามดีและเหมาะกับขึ้นบ้านใหม่ · 19:00–21:00: ยามดี ⟨ยาม 丁巳 · 黃道 玉堂 (หอหยก) · ยาม 壬戌 · 黃道 青龙 (มังกรเขียว)⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 危 (ภัย)⟩
     + กลุ่มดาวประจำวันนี้เป็นกลุ่มดี ⟨二十八宿 张⟩
@@ -4078,18 +4127,18 @@
     ! วันนี้มักติดขัดเรื่องการเดินทางและชีวิตนอกบ้าน ⟨ก้านวัน 癸: 貪狼 化忌 · 遷移宮⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องบ้านและที่ดิน และการเดินทางและชีวิตนอกบ้านได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 fair, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 fair
-  [vedic] Avoid -3.5 best 15:12–18:03 ไม่ตรงกับช่วงไม่ดี 08:07–09:32 ⟨ราหูกาล⟩
+  [vedic] Fair 0 best 15:46–18:03 ไม่ตรงกับช่วงไม่ดี 08:07–09:32 ⟨ราหูกาล⟩
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 01:45 ⟨นักษัตรเชษฐา⟩
     + วันจันทร์เหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
-    ! แรม 12 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ทวาทศี · ดิถี⟩
-    ! ตอนเช้าดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคศูละ⟩
-    ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจติดขัดหรือล่าช้า ⟨ตาราพละ: ประตยัก (การขัดขวาง)⟩
     ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 good, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 good, 08:07-09:32 poor, 09:32-10:57 good, 10:57-12:22 poor, 12:22-12:45 good, 12:45-13:47 poor, 13:47-15:12 poor, 15:12-16:37 good, 16:37-18:03 good, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 good
+    ! แรม 12 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ทวาทศี · ดิถี⟩
+    ! ช่วงนั้นดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคคัณฑะ⟩
+    ! วันนี้ไม่ค่อยดีกับดวงของคุณ อาจติดขัดหรือล่าช้า ⟨ตาราพละ: ประตยัก (การขัดขวาง)⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 good, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 good, 08:07-09:32 poor, 09:32-10:57 good, 10:57-12:22 poor, 12:22-12:45 good, 12:45-13:30 poor, 13:30-13:47 poor, 13:47-15:01 poor, 15:01-15:12 poor, 15:12-15:46 poor, 15:46-16:37 good, 16:37-18:03 good, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 good
 2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
   together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 5.5 best 19:00–21:00: ยามดี ⟨ยาม 甲戌 · 黃道 司命 (ผู้คุมชะตา)⟩
@@ -4141,18 +4190,19 @@
     ! โดยรวมเป็นวันที่ต้องระวัง ⟨化忌 (อุปสรรค) ของวันตกที่ 太陽 ในตำหนักของวันเอง⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องบ้านและที่ดิน และการเดินทางและชีวิตนอกบ้านได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 fair, 01:00-03:00 fair, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-  [vedic] Avoid -7
+  [vedic] Avoid -5
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ ตรโยทศี นักษัตรเชษฐา โยคคัณฑะ กรณะครชะ⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 04:37 ⟨นักษัตรมูละ⟩
     + วันนี้ดีกับดวงของคุณ ทำอะไรก็ได้ผล ⟨ตาราพละ: สาธนะ (ความสำเร็จ) จากนักษัตรโรหิณี⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
+    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
+    ! วันนี้ดวงจันทร์ไม่เหมาะกับเรื่องนี้นานถึง 1 ชั่วโมงเลยสักช่วง ⟨นักษัตร ดิถี โยค และกรณะ⟩
     ! แรม 13 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ ตรโยทศี · ดิถี⟩
     ! ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับงานยากที่ต้องเด็ดขาด ตำราว่าไม่เหมาะกับงานมงคล ⟨นักษัตรเชษฐา กลุ่มแหลมคม (ตีกษณะ)⟩
     ! วันอังคารไม่เหมาะจะเริ่มงานมงคล ⟨วันของดาวบาปเคราะห์⟩
-    ! ตอนเช้าดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคคัณฑะ⟩
-    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:22 good, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 fair, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-09:32 poor, 09:32-10:58 poor, 10:58-12:00 fair, 12:00-12:23 fair, 12:23-13:48 poor, 13:48-15:13 poor, 15:13-16:38 poor, 16:38-18:03 poor, 18:03-19:38 poor, 19:38-21:13 fair, 21:13-22:09 poor, 22:09-00:00 poor
+    ! ช่วงนั้นดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคคัณฑะ⟩
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:22 good, 00:22-01:57 poor, 01:57-03:32 fair, 03:32-05:07 fair, 05:07-06:42 fair, 06:42-08:07 poor, 08:07-08:58 poor, 08:58-09:32 poor, 09:32-09:44 poor, 09:44-10:58 poor, 10:58-12:00 fair, 12:00-12:23 fair, 12:23-13:48 poor, 13:48-15:13 poor, 15:13-16:38 poor, 16:38-18:03 poor, 18:03-19:38 poor, 19:38-21:13 fair, 21:13-22:09 poor, 22:09-00:00 poor
 2027-01-06 wd3: Fair score 9.9 (agree 1, against 4)
   together: mixed (was split) -0.12, 2/5 agree [chinese -0.33×2, japanese -2, korean 2×2, thaiIndian -1×2, western -0.33] firm: ninestar, vedic, vedic
   [bazi] Avoid -2.2 best 13:00–15:00: ยามดีและเหมาะกับย้ายบ้าน · 11:00–13:00: ยามดี · 17:00–19:00: ยามดี ⟨ยาม 癸未 · 黃道 天德 (คุณธรรมสวรรค์) · ยาม 壬午 · 黃道 金匮 (หีบทอง) · ยาม 乙酉 · 黃道 玉堂 (หอหยก)⟩
@@ -4209,15 +4259,15 @@
   [vedic] Avoid -99
     + อาทิตย์ขึ้นเวลา 06:43 ⟨ปัญจางค์: กฤษณปักษ์ จตุรทศี นักษัตรมูละ โยควฤทธิ กรณะวิษฏิ⟩
     + วันพุธเหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
+    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
     ! แรม 14 ค่ำ ตำราอินเดียให้เลี่ยงการเริ่มงานมงคล ⟨กฤษณปักษ์ จตุรทศี · ดิถีริกตา⟩
     ! แรม 14 ค่ำ: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่ ⟨กฤษณปักษ์ จตุรทศี · ดิถี⟩
     ! ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับงานยากที่ต้องเด็ดขาด ตำราว่าไม่เหมาะกับงานมงคล ⟨นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ)⟩
     ! อย่าจัดงานมงคลช่วง 00:00–11:26 ⟨กรณะวิษฏิ (ภัทรา)⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง ⟨ตาราพละ: ไนธนะ (การสิ้นสุด)⟩
     ! วันนี้คุณอาจเหนื่อยหรือหงุดหงิดง่าย เลื่อนเรื่องใหญ่ไปก่อน เป็นช่วงที่อ่อนไหวที่สุดของเดือน ⟨จันทราษฏมะ ราศีที่ 8 จากดวงจันทร์กำเนิด⟩
-    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:23 poor, 12:23-13:48 poor, 13:48-00:00 poor
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:00 poor, 12:00-12:23 poor, 12:23-12:46 poor, 12:46-13:48 poor, 13:48-00:00 poor
 2027-01-07 wd4: Avoid score -0.8 (agree 1, against 5)
   together: avoid -0.81, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -2×2, western 0] firm: bazi, thai, flyingstars, flyingstars, flyingstars, vedic, vedic
   [bazi] Avoid -99 best 09:00–11:00: ยามดี ⟨ยาม 癸巳 · 黃道 明堂 (หอสว่าง)⟩
@@ -4277,10 +4327,10 @@
     + อาทิตย์ขึ้นเวลา 06:43 ⟨ปัญจางค์: กฤษณปักษ์ อมาวสยา นักษัตรมูละ โยคธรุวะ กรณะจตุษปาท⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 07:38 ⟨นักษัตรปุรพาษาฒ⟩
     + วันพฤหัสบดีเหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
+    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
     ! วันเดือนดับ ไม่เริ่มเรื่องใหม่ ⟨อมาวสยา⟩
     ! ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับงานยากที่ต้องเด็ดขาด ตำราว่าไม่เหมาะกับงานมงคล ⟨นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ)⟩
     ! วันนี้ไม่ค่อยดีกับดวงของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง ⟨ตาราพละ: ไนธนะ (การสิ้นสุด)⟩
     ! วันนี้คุณอาจเหนื่อยหรือหงุดหงิดง่าย เลื่อนเรื่องใหญ่ไปก่อน เป็นช่วงที่อ่อนไหวที่สุดของเดือน ⟨จันทราษฏมะ ราศีที่ 8 จากดวงจันทร์กำเนิด⟩
-    ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
-    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
-    slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-13:49 poor, 13:49-15:14 poor, 15:14-00:00 poor
+    slots note: แบ่งกลางวันและกลางคืนเป็นอย่างละ 8 ช่วง นับจากพระอาทิตย์ขึ้นและตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ แต่ละช่วงบอกว่าดีหรือไม่ดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล ทุรมุหูรตะ วิษฏิ อภิชิตมุหูรตะ⟩
+    slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-07:38 poor, 07:38-08:08 poor, 08:08-09:33 poor, 09:33-10:30 poor, 10:30-10:58 poor, 10:58-11:15 poor, 11:15-13:49 poor, 13:49-15:03 poor, 15:03-15:14 poor, 15:14-15:48 poor, 15:48-00:00 poor

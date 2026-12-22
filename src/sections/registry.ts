@@ -26,7 +26,7 @@ export const SECTIONS: readonly SectionModule[] = [charts, charms, pray, dreams,
 
 /**
  * The order of the tabs (Po, 16 December 2026), which the home page's links follow:
- * home first, then today, then you (readings, year ahead, compatibility), then planning
+ * home first, then today, then you (readings, year ahead, short readings, compatibility), then planning
  * (good days, calendar), then the other sections in their home-page order (charms,
  * places to pray, dream meanings, signs, Lucky home), then learning, and last the setup
  * and tools (birth details, export). It mixes the shell's own tabs (home, learn, people)
@@ -34,4 +34,4 @@ export const SECTIONS: readonly SectionModule[] = [charts, charms, pray, dreams,
  * December 2026) the header has no row of tabs: the bottom bar groups them into five
  * places, and the More page has its own order (src/app/places.ts).
  */
-export const TAB_ORDER: readonly string[] = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export']
+export const TAB_ORDER: readonly string[] = ['home', 'today', 'read', 'year', 'short', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export']

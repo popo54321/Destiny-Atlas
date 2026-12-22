@@ -1,6 +1,7 @@
 // The Thai words of the Festivals and offerings page. The English is in words.ts.
 import type { FestivalWords } from './words.types.ts'
 import { thaiYear } from '../../i18n/thai.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
 
 export const TH: FestivalWords = {
   title: 'เทศกาลและของไหว้',
@@ -8,7 +9,7 @@ export const TH: FestivalWords = {
   notice: 'แต่ละวัดและแต่ละบ้านถือปฏิบัติต่างกันไป วันตามจันทรคติอาจต่างกันหนึ่งวันในแต่ละที่ ถ้าต้องไหว้ให้ตรงวัน ถามวัดหรือศาลเจ้าอีกที',
   cowAlt: 'น้องวัวถือโคมแดง',
   culture: 'ตำรา',
-  cultures: { thai: 'ไทย', chinese: 'จีน', indian: 'อินเดีย', japanese: 'ญี่ปุ่น', korean: 'เกาหลี', western: 'ตะวันตก' },
+  cultures: ORIGIN_NAMES.th,
   kind: 'วันแบบไหน',
   kinds: { festival: 'เทศกาล', shrine: 'วันไหว้เจ้า', monthly: 'มีทุกเดือน' },
   monthlyTitle: 'วันสำคัญที่มีทุกเดือน',

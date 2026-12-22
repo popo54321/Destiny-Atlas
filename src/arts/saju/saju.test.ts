@@ -9,6 +9,7 @@ import { sajuChart } from './chart.ts'
 import { seun } from './daeun.ts'
 import { samjaeBranches, shinsal12, SHINSAL12 } from './sinsal.ts'
 import { nextSamjae, sajuReading, sajuText, yearWhy } from './reading.ts'
+import { SAJU_WORDS } from './words.ts'
 
 const po = computeChart({
   date: { year: 1994, month: 4, day: 15 },
@@ -226,5 +227,49 @@ describe('the balance of good and hard years (audit E2)', () => {
     const c = sajuChart(computeChart({ ...po.input, date: { year: 2000, month: 2, day: 29 }, time: null, timeZone: 'Asia/Tokyo', longitude: 139.7, latitude: 35.7, gender: 'female' }))
     const m = sajuReading(c, new Date('2026-12-22T05:00:00Z')).sections.find((s) => s.id === 'money')!
     expect(new Set(m.plain).size).toBe(m.plain!.length)
+  })
+})
+
+describe('small wrong answers put right (J73)', () => {
+  const seoul = (year: number, month: number, day: number, time: { hour: number; minute: number } | null, gender: 'male' | 'female') =>
+    sajuChart(computeChart({ date: { year, month, day }, time, timeZone: 'Asia/Seoul', longitude: 126.98, latitude: 37.57, gender, useTrueSolarTime: true, ziHourRule: 'next-day' }))
+  const plain = (c: ReturnType<typeof sajuChart>, id: string, on: string, lang: 'en' | 'th' = 'en') =>
+    sajuReading(c, new Date(on), lang).sections.find((s) => s.id === id)!.plain!.join(' ')
+
+  it('never saves big plans for a year with under three months to run', () => {
+    const c = seoul(1990, 5, 5, { hour: 14, minute: 10 }, 'female')
+    expect(plain(c, 'years', '2026-06-01T03:00:00Z')).toContain('2026')
+    expect(plain(c, 'year', '2026-06-01T03:00:00Z')).not.toContain('ends on')
+    for (const on of ['2026-12-22T03:00:00Z', '2027-02-03T03:00:00Z']) {
+      expect(plain(c, 'years', on)).not.toContain('2026')
+      expect(plain(c, 'year', on)).toContain('In the Korean count 2026 ends on 3 February 2027, so for new plans go by 2027.')
+      expect(plain(c, 'year', on, 'th')).toContain('3 กุมภาพันธ์ 2570')
+    }
+    // The new Korean year has begun.
+    expect(plain(c, 'year', '2027-02-05T03:00:00Z')).not.toContain('ends on')
+  })
+
+  it('judges heat and cold by the same weight with and without a birth hour', () => {
+    // Fire is 7 points in both: 10% of a chart of 70 points, 7.8% of one of 90.
+    for (const time of [null, { hour: 18, minute: 10 }])
+      expect(seoul(1978, 12, 3, time, 'male').yongsin).toMatchObject({ method: '조후', yongsin: 'Fire' })
+  })
+
+  it('names the other animal to people born between 입춘 and lunar New Year, either way round', () => {
+    const line = (c: ReturnType<typeof sajuChart>) => plain(c, 'pillars', '2026-12-22T03:00:00Z').match(/may call you (.+?)\./)?.[1]
+    expect(line(seoul(1999, 2, 10, null, 'male'))).toBe('a tiger') // 설날 1999: 16 February
+    expect(line(seoul(2023, 1, 26, null, 'male'))).toBe('a rabbit') // 설날 2023: 22 January
+    expect(line(seoul(1990, 5, 5, null, 'male'))).toBeUndefined()
+  })
+
+  it('calls partnership central only for some charts', () => {
+    const n = Array.from({ length: 200 }, (_, i) => plain(seoul(1950 + (i % 60), 1 + ((i * 5) % 12), 1 + ((i * 11) % 28), { hour: (i * 7) % 24, minute: 10 }, i % 2 ? 'male' : 'female'), 'love', '2026-12-22T03:00:00Z')).filter((t) => t.includes('central theme')).length
+    expect(n).toBeGreaterThan(10)
+    expect(n).toBeLessThan(100)
+  })
+
+  it('says nothing that threatens a family or accuses a partner', () => {
+    expect(JSON.stringify([SAJU_WORDS.en.shinsalText, SAJU_WORDS.th.shinsalText, SAJU_WORDS.th.specialPlain])).not.toMatch(/blood|accident|อุบัติเหตุ/)
+    expect(SAJU_WORDS.en.godText('七杀', 'female')).not.toContain('lover')
   })
 })

@@ -13,7 +13,7 @@ import { BANGKOK, addDays, isoOf, type YMD } from '../core/time/index.ts'
 import { longDate, shortDate } from '../i18n/dates.ts'
 import { pick, tr, type Lang } from '../i18n/lang.ts'
 import { dayLuck } from '../lucky/forPerson.ts'
-import type { Culture } from '../sections/festivals/types.ts'
+import type { OriginId } from '../systems/regions.ts'
 import { kindOf, nameOn, startingOn } from '../sections/festivals/upcoming.ts'
 import type { ReminderKind, ReminderSettings } from './settings.ts'
 import { REMINDER_LINES } from './lines.ts'
@@ -68,7 +68,7 @@ function lines(day: YMD, p: PlanInput, purpose: Purpose, good: ReadonlyMap<strin
     for (const n of [3, 1, 0]) {
       const at = addDays(day, n)
       // Not the monthly days: วันพระ has its own reminder, and the rest come too often to be news.
-      for (const { f, date } of startingOn(at, p.cultures as readonly Culture[])) {
+      for (const { f, date } of startingOn(at, p.cultures as readonly OriginId[])) {
         const kind = kindOf(f)
         if (kind === 'monthly' || !(kind === 'shrine' ? SHRINE_AHEAD : FESTIVAL_AHEAD).includes(n)) continue
         const first = isoOf(date.start) === isoOf(at)

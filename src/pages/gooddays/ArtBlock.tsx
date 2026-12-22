@@ -49,6 +49,7 @@ export default function ArtBlock({ a: day, iso, showName, waking, lang, notes = 
           {good.map((g) => `${hm(g.from)}–${g.to >= 1440 ? '24:00' : hm(g.to)}`).join(lang === 'th' ? ' ' : ', ')}
         </div>
       )}
+      {!good.length && a.anyTime && <div className="small">{a.anyTime}</div>}
       <ul className="small">
         {a.reasons.map((r) => (
           <li key={r} className="harmony">
