@@ -1,4 +1,5 @@
 // Words for the compatibility advice: topic titles, what to do for each kind of bond, and roles.
+import type { MatchTopic } from '../core/agree/types.ts'
 import type { Bond, Topic } from './kinds.ts'
 import type { Role } from './advice.types.ts'
 
@@ -10,6 +11,9 @@ export interface AdviceWords {
   seenIn: string
   topic: Record<Topic, string>
   tip: Record<Topic, Record<Bond, string>>
+  /** How to use what goes well, by what it is about; 'all' when an art gives one overall mood. */
+  use: Record<MatchTopic | 'all', Record<Bond, string>>
+  useHead: string
   role: Record<Role, Record<Bond, string>>
   equal: string
   /** A role both people hold, as one line about the two of them. */
@@ -91,7 +95,7 @@ const EN: AdviceWords = {
       kin: 'Before family events or trips together, use the Good days page to find dates that suit you both.',
     },
     health: {
-      love: 'Tradition takes this seriously for marriage and children, and many couples ask an astrologer about remedies before marrying.',
+      love: 'This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.',
       work: 'Watch each other’s stress and make sure both of you rest.',
       kin: 'Keep an eye on each other’s health and rest.',
     },
@@ -104,6 +108,34 @@ const EN: AdviceWords = {
       love: 'You show care in different ways. Ask how the other likes to be looked after, and do that.',
       work: 'Keep personal moods out of decisions, and ask now and then how the other is doing.',
       kin: 'Show care in a way the other notices, not only in the way that comes naturally to you.',
+    },
+  },
+  useHead: 'Make the most of it:',
+  use: {
+    talking: {
+      love: 'Talking comes easily, so settle plans and worries together while they are small.',
+      work: 'You understand each other quickly, so take the planning and the difficult meetings together.',
+      kin: 'You talk easily, so call or meet often, even without a reason.',
+    },
+    money: {
+      love: 'You do well with practical things, so save for one shared goal and check on it together each month.',
+      work: 'You are stronger earning together than apart, so set one shared target and split the result fairly.',
+      kin: 'You help each other in practical ways, so ask for advice on work and money, and offer it back.',
+    },
+    family: {
+      love: 'Home life suits you, so keep a small routine that belongs to the two of you, such as one meal a day together.',
+      work: 'You look after each other well, so back each other up when one of you is busy.',
+      kin: 'The bond is steady, so keep one regular thing you do together, such as a monthly meal.',
+    },
+    passion: {
+      love: 'The attraction is strong, so keep making time for just the two of you when life gets busy.',
+      work: 'You bring energy to each other, so start new things together and let someone else check the details.',
+      kin: 'You are fond of each other, so say it now and then instead of assuming it is known.',
+    },
+    all: {
+      love: 'You are in tune in general, so make big decisions together rather than one after the other.',
+      work: 'You work in a similar way, so share a task from start to finish instead of handing it over.',
+      kin: 'You are in tune in general, so make time for each other and share your news first-hand.',
     },
   },
   role: {
@@ -198,7 +230,7 @@ const TH: AdviceWords = {
       kin: 'ก่อนงานครอบครัวหรือเดินทางด้วยกัน เปิดหน้าหาฤกษ์ดูวันที่ดีกับทั้งคู่',
     },
     health: {
-      love: 'ตำราถือเรื่องนี้หนักสำหรับการแต่งงานและการมีลูก หลายคู่จึงไปถามโหรเรื่องการแก้ก่อนแต่งงาน',
+      love: 'ข้อนี้เป็นกฎเก่าเรื่องดาวเกิด ไม่ใช่เรื่องทางการแพทย์ คอยดูแลสุขภาพของกันและกัน และถามหมอเรื่องสุขภาพหรือการมีลูก',
       work: 'คอยดูความเครียดของกันและกัน และให้ทั้งคู่ได้พักบ้าง',
       kin: 'คอยดูแลสุขภาพและการพักผ่อนของกันและกัน',
     },
@@ -211,6 +243,34 @@ const TH: AdviceWords = {
       love: 'สองคนแสดงความใส่ใจคนละแบบ ถามอีกฝ่ายว่าชอบให้ดูแลแบบไหน แล้วทำแบบนั้น',
       work: 'อย่าให้อารมณ์ส่วนตัวมีผลกับการตัดสินใจ และถามไถ่กันบ้างว่าเป็นอย่างไร',
       kin: 'แสดงความใส่ใจในแบบที่อีกฝ่ายรับรู้ได้ ไม่ใช่แค่แบบที่คุณถนัด',
+    },
+  },
+  useHead: 'วิธีใช้ข้อดีนี้',
+  use: {
+    talking: {
+      love: 'คุยกันง่าย มีแผนหรือเรื่องกังวลก็คุยกันตั้งแต่ยังเป็นเรื่องเล็ก',
+      work: 'เข้าใจกันเร็ว งานวางแผนและประชุมยากๆ ให้ทำด้วยกัน',
+      kin: 'คุยกันง่าย โทรหาหรือนัดเจอกันบ่อยๆ ไม่ต้องรอให้มีธุระ',
+    },
+    money: {
+      love: 'เรื่องเงินและงานบ้านไปด้วยกันได้ดี ตั้งเป้าเก็บเงินร่วมกันสักเรื่อง แล้วดูด้วยกันทุกเดือน',
+      work: 'หาเงินด้วยกันได้ดีกว่าแยกกันทำ ตั้งเป้าร่วมกันแล้วแบ่งผลให้ยุติธรรม',
+      kin: 'ช่วยกันได้จริงในเรื่องงานและเงิน ขอคำแนะนำจากอีกฝ่ายได้ และช่วยกลับบ้าง',
+    },
+    family: {
+      love: 'ใช้ชีวิตในบ้านด้วยกันได้ดี หาเรื่องเล็กๆ ที่ทำด้วยกันทุกวัน เช่น กินข้าวด้วยกันวันละมื้อ',
+      work: 'ดูแลกันดี วันไหนคนหนึ่งงานเยอะ อีกคนช่วยรับไว้ก่อน',
+      kin: 'ผูกพันกันมั่นคง หาเรื่องที่ทำด้วยกันเป็นประจำ เช่น กินข้าวด้วยกันเดือนละครั้ง',
+    },
+    passion: {
+      love: 'ดึงดูดกันมาก ช่วงที่ยุ่งก็อย่าลืมหาเวลาอยู่กันแค่สองคน',
+      work: 'อยู่ด้วยกันแล้วกระตือรือร้น เริ่มเรื่องใหม่ด้วยกันได้ดี แล้วให้คนอื่นช่วยตรวจรายละเอียด',
+      kin: 'รักและเอ็นดูกันมาก บอกให้อีกฝ่ายรู้บ้าง อย่าคิดว่ารู้อยู่แล้ว',
+    },
+    all: {
+      love: 'โดยรวมเข้ากันได้ดี เรื่องใหญ่ให้ตัดสินใจพร้อมกัน',
+      work: 'ทำงานคล้ายกัน ทำงานชิ้นเดียวกันตั้งแต่ต้นจนจบได้ ไม่ต้องส่งต่อกันเป็นช่วง',
+      kin: 'โดยรวมเข้ากันได้ดี หาเวลาเจอกัน และเล่าเรื่องสำคัญให้กันฟังเอง',
     },
   },
   role: {

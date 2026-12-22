@@ -3,7 +3,7 @@
 // sit in the fold below.
 // The parts are in this folder: ArtPicker, SearchControls, SearchNotes, DayCard
 // (with ArtBlock and AlmanacDetails), CalendarFileCard and SchoolsNote.
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useLens } from '../../shared/lens/lens.ts'
 import { LENS_WORDS } from '../../shared/lens/words.ts'
 import { shortDate } from '../../i18n/dates.ts'
@@ -14,6 +14,7 @@ import '../../people/people.css'
 import { PURPOSES, purposeById } from '../../calendar/purposes.ts'
 import { BANGKOK } from '../../core/time/index.ts'
 import type { Place } from '../../chart/engine/places.ts'
+import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { findDays, rankDays, type DayResult } from '../../calendar/gooddays/finder.ts'
 import { ART_ORDER, type DayCtx } from '../../calendar/gooddays/types.ts'
 import { useTradition } from '../../shared/tradition.ts'
@@ -23,9 +24,17 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { familyInfo, type FamilyId } from '../../systems/groups.ts'
 import { useLang } from '../../i18n/lang.ts'
 import { GROUP_THEME } from '../../systems/themes.ts'
-import { usePerson } from '../../people/usePerson.ts'
+import { personFor, usePersonChart } from '../../people/usePerson.ts'
+import { personLabel } from '../../people/people.ts'
+import PersonSelect from '../../people/PersonSelect.tsx'
+import { useZiHourRule } from '../../shared/settings.ts'
+import { byPair, pairDays, rankPairs, type PairDay } from '../../calendar/gooddays/pair.ts'
+import { PairBest, PairDayCard } from './PairDays.tsx'
+import { PAIR_WORDS } from './pairWords.ts'
+import { FOR_TWO, WEDDING, bestForBoth, hoursForBoth } from './pairView.ts'
+import WeddingCustoms from './WeddingCustoms.tsx'
 import { timesPlace, type TimesChoice } from './timesPlace.ts'
-import { dayEvents, type EventShape } from './calendarFile.ts'
+import { dayEvents, pairEvents, type EventShape } from './calendarFile.ts'
 import { downloadIcs, toIcs } from './ics.ts'
 import { KEYS, write } from '../../core/store/index.ts'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from './handoff.ts'
@@ -46,7 +55,8 @@ import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
 export default function GoodDaysView() {
-  const who = usePerson()
+  const chart = usePersonChart()
+  const who = chart.view
   const [lang] = useLang()
   const w = pickWords(W, lang)
   const [savedArt, setArtState] = useState<Choice>(loadArt)
@@ -87,16 +97,27 @@ export default function GoodDaysView() {
   const span = Math.min(Math.max(days || 1, 1), max)
   const person = useChart && who ? who.views : null
   const [own] = useTradition()
+  // A second person (ROADMAP J38): every day is then read for both. Kept for this visit only, so a
+  // later search for one person never quietly reads two.
+  const people = chart.people
+  const [zi] = useZiHourRule()
+  const [secondId, setSecondId] = useState(ask?.with ?? '')
+  const second = secondId && secondId !== chart.person.id ? people.people.find((x) => x.id === secondId) : undefined
+  const whoB = useMemo(() => (second ? personFor(people, second, zi).view : null), [people, second, zi])
+  const personB = person && whoB ? whoB.views : null
+  const two = person && personB ? { a: person, b: personB } : null
+  const names = { a: personLabel(chart.person, people.people.indexOf(chart.person), lang), b: second ? personLabel(second, people.people.indexOf(second), lang) : '' }
+  const p2 = pickWords(PAIR_WORDS, lang)
   const [hideSplit, setHideSplit] = useState(false)
 
-  const results = useMemo(() => {
+  const read = useCallback((forWhom: GdPerson | null) => {
     const [y, m, d] = from.split('-').map(Number)
     if (!y || !m || !d) return []
     return findDays(chosenArts(art, wide, lensId), {
       purpose,
       from: { year: y, month: m, day: d },
       days: span,
-      person,
+      person: forWhom,
       place,
       weekdaysOnly: when === 'weekdays',
       weekendsOnly: when === 'weekends',
@@ -105,7 +126,9 @@ export default function GoodDaysView() {
       plain: true,
       own,
     })
-  }, [art, wide, lensId, purpose, from, span, person, when, daytime, place, lang, own])
+  }, [art, wide, lensId, purpose, from, span, when, daytime, place, lang, own])
+  const results = useMemo(() => read(person), [read, person])
+  const pairs = useMemo(() => (personB ? pairDays(results, read(personB)) : []), [read, results, personB])
 
   /** A split day: the headline result is Split (the traditions disagree, and the user's tradition has not settled it). */
   const isSplit = (d: DayResult) => d.together?.head.verdict === 'split'
@@ -116,6 +139,10 @@ export default function GoodDaysView() {
   const byDate = (list: DayResult[]) => [...list].sort((a, b) => a.iso.localeCompare(b.iso))
   const everyDay = sortBy === 'score' ? [...kept].sort((a, b) => b.score - a.score || a.iso.localeCompare(b.iso)) : kept
   const shown = showAll ? everyDay : sortBy === 'score' ? ranked.slice(0, 10) : byDate(ranked.slice(0, 10))
+  const keptPairs = hideSplit ? pairs.filter((d) => !isSplit(d.a) && !isSplit(d.b)) : pairs
+  const rankedPairs = rankPairs(keptPairs)
+  const shownPairs = (showAll ? keptPairs : rankedPairs.slice(0, 10)).slice().sort(sortBy === 'score' ? byPair : (a, b) => a.iso.localeCompare(b.iso))
+  const hours = (d: PairDay) => (two ? hoursForBoth(d, two, purpose, own) : null)
   const noZiwei = !!person && !person.ziwei
   const [picked, setPicked] = useState<Set<string>>(() => new Set())
   const [shape, setShape] = useState<EventShape>('best')
@@ -126,6 +153,18 @@ export default function GoodDaysView() {
       else next.add(iso)
       return next
     })
+  const tickedPairs = pairs.filter((d) => picked.has(d.iso))
+  const savePairs = (list: PairDay[]) => {
+    if (!list.length || !two) return
+    // English, like the file for one person.
+    const inEnglish = list.map((x) => {
+      const opts = { purpose, from: x.a.date, days: 1, place, daytimeOnly: daytime, own }
+      const d = pairDays(findDays(arts, { ...opts, person: two.a }), findDays(arts, { ...opts, person: two.b }))[0] ?? x
+      return { d, best: shape === 'best' ? bestForBoth(hoursForBoth(d, two, purpose, own)) : undefined }
+    })
+    const events = pairEvents(inEnglish, names, { purpose, place, key: `${art.replace(':', '-')}-pair` })
+    downloadIcs(`good-days-${purpose.id}-for-two.ics`, toIcs(events, `Good days: ${purpose.en}`))
+  }
   const tickedDays = results.filter((d) => picked.has(d.iso))
   const save = (list: DayResult[]) => {
     if (!list.length) return
@@ -157,6 +196,15 @@ export default function GoodDaysView() {
       </div>
     )
   )
+  /** The choice of a second person: in Adjust for every purpose, and next to the answer for a wedding or a move. */
+  const secondChoice =
+    who && useChart && people.people.length > 1 ? (
+      <label className="gd-with">
+        {p2.alsoFor}
+        <PersonSelect value={second?.id ?? ''} onChange={setSecondId} lang={lang} exclude={chart.person.id} none={p2.justOne(names.a)} showDate />
+      </label>
+    ) : null
+  const forTwo = FOR_TWO.has(purpose.id)
   // The line beside Adjust names the art when the page reads one art at a time.
   const artLine = arts.length === 1 && inLens.length > 1 ? ` · ${artInGroup(arts[0], lang)}` : ''
 
@@ -164,7 +212,7 @@ export default function GoodDaysView() {
     <div className="calendar good-days">
       <h2>{w.goodDayFinder}</h2>
       {/* Answer first (ROADMAP J20): the search behind Adjust, one card with the best days, the rest folded. */}
-      <AdjustRow className="gd-adjust" title={w.adjustTitle} summary={`${w.searchLine(lang === 'th' ? purpose.th : purpose.en, span, shortDate(from, lang))}${artLine}`}>
+      <AdjustRow className="gd-adjust" title={w.adjustTitle} summary={`${w.searchLine(lang === 'th' ? purpose.th : purpose.en, span, shortDate(from, lang))}${two ? ` · ${p2.searchFor(names.a, names.b)}` : ''}${artLine}`}>
         {artChoice}
         <SearchControls
           purposeId={purposeId}
@@ -189,6 +237,7 @@ export default function GoodDaysView() {
           useChart={useChart}
           setUseChart={setUseChart}
           who={who}
+          second={secondChoice}
           lang={lang}
         />
         {all && (
@@ -201,13 +250,32 @@ export default function GoodDaysView() {
         )}
       </AdjustRow>
       <SearchNotes days={days} max={max} all={all} who={who} useChart={useChart} person={person} noZiwei={noZiwei} arts={arts} lang={lang} />
-      <BestDays days={ranked} searched={span} lang={lang} />
+      {forTwo && secondChoice}
+      {forTwo && who && people.people.length < 2 && (
+        <p className="small">
+          {p2.addOther} <a href="#people">{p2.addOtherButton}</a>
+        </p>
+      )}
+      {second && !whoB && (
+        <p className="small">
+          {p2.missing(names.b)} <a href="#people">{w.addBirthDetails}</a>
+        </p>
+      )}
+      {two ? (
+        <>
+          <PairBest days={keptPairs} names={names} hours={hours} searched={span} lang={lang} />
+          <p className="small muted">{p2.howItWorks}</p>
+        </>
+      ) : (
+        <BestDays days={ranked} searched={span} lang={lang} />
+      )}
+      {WEDDING.has(purpose.id) && <WeddingCustoms arts={arts} lang={lang} />}
       <Fold main className="gd-every" title={w.everyDay} note={w.everyDayNote} openTitle={w.hideEveryDay}>
         {!wide && <ArtMethods arts={arts} lang={lang} />}
         <PurposeNote purpose={purpose} lang={lang} arts={arts} />
         {art === 'ziwei' && <ZiweiNote purpose={purpose} lang={lang} />}
         <p>
-          {w.goodOrFairDays(ranked.length, results.length)}{' '}
+          {two ? p2.found(keptPairs.filter((d) => d.fit === 'both').length, pairs.length) : w.goodOrFairDays(ranked.length, results.length)}{' '}
           <button className="link-btn" onClick={() => setShowAll(!showAll)}>
             {showAll
               ? w.showBest10
@@ -216,10 +284,18 @@ export default function GoodDaysView() {
                 : w.showEveryDay}
           </button>
         </p>
-        <CalendarFileCard shape={shape} setShape={setShape} tickedDays={tickedDays} ranked={ranked} save={save} all={all} lang={lang} />
-        {all && <p className="small muted gd-legend">{w.marksKey}</p>}
+        {two ? (
+          <CalendarFileCard shape={shape} setShape={setShape} tickedDays={tickedPairs} ranked={rankedPairs} save={savePairs} all={all} lang={lang} />
+        ) : (
+          <CalendarFileCard shape={shape} setShape={setShape} tickedDays={tickedDays} ranked={ranked} save={save} all={all} lang={lang} />
+        )}
+        {all && !two && <p className="small muted gd-legend">{w.marksKey}</p>}
         <div className="good-list">
-          {shown.map((d) => (
+          {two
+            ? shownPairs.map((d) => (
+                <PairDayCard key={`${art}-${d.iso}-${second?.id}`} d={d} names={names} hours={hours(d)} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} />
+              ))
+            : shown.map((d) => (
             <DayCard key={`${art}-${d.iso}`} d={d} all={all} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} ctx={ctxOf(d)} own={own} />
           ))}
         </div>

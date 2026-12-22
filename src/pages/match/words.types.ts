@@ -61,4 +61,18 @@ export interface MatchPageWords {
   addAPerson: string
   toBirthDetails: string
   hideWhy: string
+  /** The parts of an art's card (ROADMAP J38). */
+  goesWell: string
+  whereYouRub: string
+  goodToKnow: string
+  nothingGoes: string
+  nothingRubs: string
+  tipAbove: (topic: string) => string
+  /** Links to Good days for the two of them. */
+  findWedding: string
+  findMove: string
+  findSign: string
+  findOpen: string
+  findStart: string
+  findTrip: string
 }

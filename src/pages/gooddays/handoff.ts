@@ -1,5 +1,6 @@
 // A search another page asks Good days to open with (a festival's "find a good
-// day" link): the purpose, the first day and how many days. Held in memory for
+// day" link, or Compatibility's "find a day for both"): the purpose, the first day, how many days and, for two
+// people, the second person. Held in memory for
 // the next time Good days opens, then cleared once it has, so it never sticks.
 
 export interface GoodDaysAsk {
@@ -9,6 +10,8 @@ export interface GoodDaysAsk {
   from: string
   /** How many days to search. */
   days: number
+  /** The id of a second saved person, to check each day for both people. */
+  with?: string
 }
 
 let pending: GoodDaysAsk | null = null

@@ -29,7 +29,7 @@ const BRANCH_FRAG: Record<BranchKind, string> = {
   punish: 'the same friction keeps coming back unless you talk it through',
   destroy: 'plans can come undone unless you agree the details',
   wonjin: 'you can irritate each other for no clear reason',
-  none: 'there is neither help nor harm',
+  none: 'you neither help nor get in each other’s way, so habits are yours to make',
 }
 const ELEMENT_SIGN: Record<string, string> = { Fire: 'Fire', Earth: 'Earth', Air: 'Air', Water: 'Water' }
 
@@ -71,6 +71,8 @@ const EN: MatchPlainWords = {
   ...VEDIC_MATCH_PLAIN_EN,
 
   ...NINESTAR_MATCH_PLAIN_EN,
+  sunHouse: (me, other, h) => SUN_HOUSE[h - 1](me, other),
+  sunHouseTerm: (other, h) => `the Sun in ${other}'s house ${h}`,
   noTimes: 'One of you has no birth time, so that person’s feelings (the Moon) and first impression (the rising sign) are left out of the score.',
 
   point: {
@@ -100,5 +102,21 @@ const EN: MatchPlainWords = {
 
   ...NUMEROLOGY_MATCH_PLAIN_EN,
 }
+
+/** What one person's Sun lights up for the other, house by house (after Cafe Astrology's list, in our own words). */
+const SUN_HOUSE: readonly ((me: string, other: string) => string)[] = [
+  (me, other) => `${other} notices ${me} at once and feels more like themselves with ${me} around.`,
+  (me, other) => `${me} touches ${other}'s sense of security. Money and practical help matter between you.`,
+  (me, other) => `${me} keeps ${other} talking. Everyday life runs easily; deeper feelings may need to be asked about.`,
+  (me, other) => `${me} feels like home to ${other}, who may lean on ${me} a lot.`,
+  (me, other) => `${me} brings out ${other}'s playful side: fun, romance and creative things.`,
+  (me, other) => `${me} gets involved in ${other}'s daily routine. It helps, as long as advice doesn't turn into criticism.`,
+  (me, other) => `${other} sees ${me} as a natural partner. Keep some things of your own as well.`,
+  (me, other) => `${me} stirs deep feelings in ${other}. Go slowly and be open about what each of you wants.`,
+  (me, other) => `${me} widens ${other}'s world: travel, study and new ideas go well together.`,
+  (me, other) => `${me} takes an interest in ${other}'s work and standing. Keep it even, so neither of you is the boss.`,
+  (me, other) => `${me} is a friend to ${other} first: shared plans, free time and easy acceptance.`,
+  (me, other) => `${me} is hard for ${other} to read. Say plainly what you mean, so a misunderstanding doesn't grow.`,
+]
 
 export const MATCH_PLAIN: Record<Lang, MatchPlainWords> = { en: EN, th: TH }

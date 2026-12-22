@@ -15,10 +15,13 @@ import { tr, useLang, type Lang, getLang, pick } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { compare, MATCH_ROWS, matchText, type Match } from '../../match/match.ts'
 import { adviceText, matchAdvice, type Advice } from '../../match/advice.ts'
+import { artCard, tipsTold } from '../../match/card.ts'
+import { today } from '../gooddays/choices.ts'
+import { askGoodDays } from '../gooddays/handoff.ts'
 import { ADVICE_WORDS } from '../../match/advice.words.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
-import { bondOf, isPurpose, PURPOSES, type ArtMatch, type MatchPerson, type MatchTone, type Purpose } from '../../match/types.ts'
+import { bondOf, isPurpose, PURPOSES, type ArtMatch, type MatchPerson, type MatchPoint, type MatchTone, type Purpose, type Topic } from '../../match/types.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 import { MATCH_TONE_WORD } from '../../core/tone/index.ts'
 import { MATCH_PAGE_WORDS as W } from './words.ts'
@@ -36,6 +39,23 @@ const PURPOSE_LABEL: Record<Purpose, { en: string; th: string }> = {
   friend: { en: W.en.friends, th: W.th.friends },
   parent: { en: W.en.parentAndChild, th: W.th.parentAndChild },
   siblings: { en: W.en.brothersAndSisters, th: W.th.brothersAndSisters },
+}
+
+type DayLink = { purpose: string; days: number; label: 'findWedding' | 'findMove' | 'findSign' | 'findOpen' | 'findStart' | 'findTrip' }
+const TRIP: DayLink[] = [{ purpose: 'travel', days: 60, label: 'findTrip' }]
+const DAYS_FOR: Record<Purpose, DayLink[]> = {
+  love: [
+    { purpose: 'wedding', days: 120, label: 'findWedding' },
+    { purpose: 'move', days: 60, label: 'findMove' },
+  ],
+  business: [
+    { purpose: 'contract', days: 60, label: 'findSign' },
+    { purpose: 'business', days: 60, label: 'findOpen' },
+  ],
+  coworker: [{ purpose: 'project', days: 60, label: 'findStart' }],
+  friend: TRIP,
+  parent: TRIP,
+  siblings: TRIP,
 }
 
 interface Saved {
@@ -78,7 +98,32 @@ function toMatchPerson(v: PersonView | null | undefined, names: MatchPerson['nam
   return v ? { ...v.views, names } : null
 }
 
-function ArtCard({ m, purpose, lang }: { m: ArtMatch; purpose: Purpose; lang: Lang }) {
+/** Points of one kind, in everyday words, with the art's own term small under each. */
+function Points({ points, lang }: { points: MatchPoint[]; lang: Lang }) {
+  const ui = pick(W, lang)
+  return (
+    <ul className="mt-points">
+      {points.map((p, k) => (
+        <li key={k} className={p.tone}>
+          <span className="mt-mark" aria-label={p.tone === 'good' ? ui.helps : p.tone === 'hard' ? ui.strains : ui.note}>
+            {p.tone === 'good' ? '+' : p.tone === 'hard' ? '−' : '·'}
+          </span>
+          <span className="small">
+            {p.plain ?? p.text}
+            {p.term && <span className="muted mt-term">{p.term}</span>}
+          </span>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+/**
+ * One art: what goes well and how to use it, where the two will rub and what to do, then what is
+ * good to know (ROADMAP J38). `tipAbove` holds the topics whose advice an earlier card already gave.
+ */
+function ArtCard({ m, purpose, lang, tipAbove }: { m: ArtMatch; purpose: Purpose; lang: Lang; tipAbove: ReadonlySet<Topic> }) {
+  const c = artCard(m)
   const aw = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
   const pw = MATCH_PLAIN[lang === 'th' ? 'th' : 'en']
   const ui = pick(W, lang)
@@ -100,27 +145,36 @@ function ArtCard({ m, purpose, lang }: { m: ArtMatch; purpose: Purpose; lang: La
         </b>
         {head !== m.headline && <span className="small muted"> {lang === 'th' ? m.headline : `${m.headline}.`}</span>} <span className="small muted mt-looks">{pw.looksAt(pw.method[methodKey])}</span>
       </p>
-      <ul className="mt-points">
-        {m.points.map((p, k) => {
-          const tip = p.topic && m.points.findIndex((q) => q.topic === p.topic) === k ? aw.tip[p.topic][bond] : null
-          return (
-            <li key={k} className={p.tone}>
-              <span className="mt-mark" aria-label={p.tone === 'good' ? ui.helps : p.tone === 'hard' ? ui.strains : ui.note}>
-                {p.tone === 'good' ? '+' : p.tone === 'hard' ? '−' : '·'}
-              </span>
-              <span className="small">
-                {p.plain ?? p.text}
-                {p.term && <span className="muted mt-term">{p.term}</span>}
-                {tip && (
-                  <span className="mt-tip">
-                    <b>{aw.whatToDo}</b> {tip}
-                  </span>
-                )}
-              </span>
-            </li>
-          )
-        })}
-      </ul>
+      <section>
+        <h4 className="mt-sub">{ui.goesWell}</h4>
+        {c.goes.length ? <Points points={c.goes} lang={lang} /> : <p className="small">{ui.nothingGoes}</p>}
+        {c.use && (
+          <p className="small mt-tip">
+            <b>{aw.useHead}</b> {aw.use[c.use][bond]}
+          </p>
+        )}
+      </section>
+      <section>
+        <h4 className="mt-sub">{ui.whereYouRub}</h4>
+        {c.rubs.length === 0 && <p className="small">{ui.nothingRubs}</p>}
+        {c.rubs.map((r) => (
+          <div key={r.topic ?? 'other'} className="mt-rub">
+            {r.topic && <p className="small mt-rub-title">{aw.topic[r.topic]}</p>}
+            <Points points={r.points} lang={lang} />
+            {r.topic && (
+              <p className="small mt-tip">
+                <b>{aw.whatToDo}</b> {tipAbove.has(r.topic) ? ui.tipAbove(aw.topic[r.topic]) : aw.tip[r.topic][bond]}
+              </p>
+            )}
+          </div>
+        ))}
+      </section>
+      {c.notes.length > 0 && (
+        <section>
+          <h4 className="mt-sub">{ui.goodToKnow}</h4>
+          <Points points={c.notes} lang={lang} />
+        </section>
+      )}
       <details className="small muted mt-tech">
         <summary>{pw.details(m.name)}</summary>
         <p>{pw.compared(m.method)}</p>
@@ -134,12 +188,12 @@ function ArtCard({ m, purpose, lang }: { m: ArtMatch; purpose: Purpose; lang: La
   )
 }
 
-function AdviceBlock({ v, lang }: { v: Advice; lang: Lang }) {
+function AdviceBlock({ v, lang, full }: { v: Advice; lang: Lang; full: boolean }) {
   const w = ADVICE_WORDS[lang === 'th' ? 'th' : 'en']
   const roles = v.roles.flatMap((r) => r.roles.map((x) => ({ name: r.name, ...x })))
   return (
     <>
-      {v.works.length > 0 && (
+      {full && v.works.length > 0 && (
         <>
           <p className="mt-sub">{w.works}</p>
           <ul className="small">
@@ -151,7 +205,7 @@ function AdviceBlock({ v, lang }: { v: Advice; lang: Lang }) {
           </ul>
         </>
       )}
-      {v.watch.length > 0 && (
+      {full && v.watch.length > 0 && (
         <>
           <p className="mt-sub">{w.watch}</p>
           <ul className="small mt-watch">
@@ -227,15 +281,33 @@ function AnswerCard({ m, v, a, b, lang, one }: { m: Match; v: Advice; a: string;
 /** Under "Why?": where the arts agree (combined), what works, what to watch, the roles and what was left out. */
 function WhyBlock({ m, v, lang, one }: { m: Match; v: Advice; lang: Lang; one: boolean }) {
   const rows = matchRows(m.together, MATCH_ROWS, lang)
+  // Read together, the arts' points are drawn up here once. One art, or each art on its own, says them in its card.
+  const together = one && m.arts.length > 1
+  if (!together && !v.roleNotes.length && !v.roles.some((r) => r.roles.length) && !m.skipped.length) return null
   return (
     <div className="card mt-why-card">
-      {one && m.arts.length > 1 && <AgreeRows rows={rows} lang={lang} follow={false} note={rows.some((r) => r.result.verdict === 'split') ? <p className="small agree-split-note">{pick(AGREE_WORDS, lang).matchSplit}</p> : null} />}
-      <AdviceBlock v={v} lang={lang} />
+      {together && <AgreeRows rows={rows} lang={lang} follow={false} note={rows.some((r) => r.result.verdict === 'split') ? <p className="small agree-split-note">{pick(AGREE_WORDS, lang).matchSplit}</p> : null} />}
+      <AdviceBlock v={v} lang={lang} full={together} />
       {m.skipped.length > 0 && (
         <p className="small muted">
           {lang === 'th' ? `ไม่ได้นำมาคิด: ${thaiList(m.skipped.map((s) => `${s.name} (${s.why})`))}` : `Left out: ${m.skipped.map((s) => `${s.name} (${s.why})`).join('; ')}.`}
         </p>
       )}
+    </div>
+  )
+}
+
+/** Links to Good days with this pair already chosen: the days the two of them would look for, by bond. */
+function FindDays({ purpose, withId, lang }: { purpose: Purpose; withId: string; lang: Lang }) {
+  const ui = pick(W, lang)
+  const from = today()
+  return (
+    <div className="mt-days">
+      {DAYS_FOR[purpose].map((d) => (
+        <a key={d.purpose} className="btn secondary mt-link" href="#gooddays" onClick={() => askGoodDays({ purpose: d.purpose, from, days: d.days, with: withId })}>
+          {ui[d.label]}
+        </a>
+      ))}
     </div>
   )
 }
@@ -287,6 +359,8 @@ export default function MatchPage() {
     return { a, b, m, en, v: matchAdvice(m, a, b, lang), vEn: matchAdvice(en, a, b, 'en') }
   }, [who.view, whoB, purpose, nA, nB, lang, own, lens.arts])
   const one = !!result && (lens.combined || result.m.arts.length === 1)
+  // Each topic's advice is given once: in the summary when the arts are read together, otherwise in the first card that raises it.
+  const told = result ? tipsTold(result.m.arts, one && result.m.arts.length > 1 ? result.v.watch.map((x) => x.topic) : []) : []
 
   return (
     <div className="calendar match-page">
@@ -332,10 +406,11 @@ export default function MatchPage() {
             <>
               {result.m.arts.length > 1 && !lens.combined && <EachOnItsOwn lang={lang} />}
               <AnswerCard m={result.m} v={result.v} a={result.a.name} b={result.b.name} lang={lang} one={one} />
+              <FindDays purpose={purpose} withId={pb.id} lang={lang} />
               <Fold main eager className="mt-why" title={ui.why} note={ui.whyMore} openTitle={ui.hideWhy}>
                 <WhyBlock m={result.m} v={result.v} lang={lang} one={one} />
-                {result.m.arts.map((x) => (
-                  <ArtCard key={x.art} m={x} purpose={purpose} lang={lang} />
+                {result.m.arts.map((x, k) => (
+                  <ArtCard key={x.art} m={x} purpose={purpose} lang={lang} tipAbove={told[k]} />
                 ))}
                 <CopyText text={matchText(result.en, result.a, result.b, adviceText(result.vEn))} label={ui.copyTheComparison} />
               </Fold>
