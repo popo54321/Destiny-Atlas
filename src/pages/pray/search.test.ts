@@ -82,6 +82,13 @@ describe('the fuller entries', () => {
     }
   })
 
+  it('does not say the same rule twice', () => {
+    const khaek = PLACES.find((p) => p.id === 'wat-khaek-silom')!
+    const all = [...khaek.offerings, ...khaek.etiquette, ...khaek.dont!].map((x) => x.en).join(' ')
+    expect(all.match(/meat/gi)?.length).toBe(1)
+    expect(all.match(/photo/gi)?.length).toBe(1)
+  })
+
   it('tells every place’s visitors what to do when the wish comes true', () => {
     for (const p of PLACES) {
       const { lines } = thanksOf(p)

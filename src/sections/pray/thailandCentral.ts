@@ -458,7 +458,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     howToPray: [THREE_INCENSE, b('Pay respect to Luang Pho Ruay’s body in the glass coffin, then ask for one thing.', 'กราบสรีรสังขารหลวงพ่อรวยในโลงแก้ว แล้วขอเรื่องเดียว')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('In Ayutthaya province. We don’t have the exact address, so ask the temple or a local first.', 'อยู่ จ.พระนครศรีอยุธยา เรายังไม่มีที่อยู่แน่ชัด ลองถามคนในพื้นที่ก่อน'),
+    visitNote: b('In Ayutthaya province. The exact address is not known, so ask the temple or a local first.', 'อยู่ จ.พระนครศรีอยุธยา ยังไม่ทราบที่อยู่แน่ชัด ลองถามคนในพื้นที่ก่อน'),
     sources: [SRC.poTararomestHome],
   },
   {

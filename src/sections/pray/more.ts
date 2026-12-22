@@ -137,7 +137,7 @@ export const MORE: Record<string, More> = {
     hours: b('Every day, 10:00–18:00.', 'ทุกวัน 10:00–18:00 น.'),
     fee: FREE,
     getThere: b('BTS Chit Lom, exit 6. Follow the skywalk into Gaysorn Village and take the lift to the fourth floor.', 'ลง BTS ชิดลม ทางออก 6 เดินตามสกายวอล์กเข้าเกษรวิลเลจ แล้วขึ้นลิฟต์ไปชั้น 4'),
-    dont: [NO_MEAT, b('Don’t promise her a gift in return. The guide we read says to ask only.', 'ไม่ต้องบน คำแนะนำที่เราอ่านบอกให้ขออย่างเดียว')],
+    dont: [NO_MEAT, b('Don’t promise her a gift in return. The advice is only to ask.', 'ไม่ต้องบน แนะนำกันว่าให้ขออย่างเดียว')],
     thanks: [b('Make merit, pray, meditate or eat vegetarian for one to three months, and tell her it is for her.', 'ทำบุญ สวดมนต์ นั่งสมาธิ หรือกินมังสวิรัติ 1–3 เดือน แล้วบอกว่าถวายพระแม่')],
     visitNote: undefined,
   },
@@ -230,8 +230,8 @@ export const MORE: Record<string, More> = {
     hours: b('Every day, about 6:00 to 22:00.', 'ทุกวัน ราว 06:00–22:00 น.'),
     fee: FREE,
     getThere: b('MRT Longshan Temple, exit 1.', 'ลงสถานีรถไฟฟ้าวัดหลงซาน ทางออก 1'),
-    dont: [b('For a red thread from Yue Lao, ask with the moon blocks first. Take one only if the answer is yes three times in a row.', 'ด้ายแดงของเทพเฒ่าจันทราไม่ใช่หยิบได้เลย ต้องโยนไม้เสี่ยงทายถามก่อน ได้คำตอบว่าใช่สามครั้งติดกันจึงหยิบได้')],
-    thanks: [b('Go back to Yue Lao with sweets and thank him. If you lose the thread, you can ask for another.', 'กลับไปไหว้ขอบคุณเทพเฒ่าจันทราด้วยขนมหวาน ถ้าด้ายแดงหายก็ขอใหม่ได้')],
+    dont: [b('For a red thread from Yue Lao, ask with the moon blocks first. Take one only if the answer is yes three times in a row.', 'ด้ายแดงของเทพเย่ว์เหล่าไม่ใช่หยิบได้เลย ต้องโยนไม้เสี่ยงทายถามก่อน ได้คำตอบว่าใช่สามครั้งติดกันจึงหยิบได้')],
+    thanks: [b('Go back to Yue Lao with sweets and thank him. If you lose the thread, you can ask for another.', 'กลับไปไหว้ขอบคุณเทพเย่ว์เหล่าด้วยขนมหวาน ถ้าด้ายแดงหายก็ขอใหม่ได้')],
     visitNote: undefined,
     sources: [MORE_SRC.ktcTaipei, MORE_SRC.yuelaoThanks],
   },
@@ -309,5 +309,10 @@ export const MORE: Record<string, More> = {
 export function fuller(p: Place): Place {
   const m = Object.hasOwn(MORE, p.id) ? MORE[p.id] : undefined
   if (!m) return p
-  return { ...p, ...m, sources: [...p.sources, ...(m.sources ?? [])] }
+  const out = { ...p, ...m, sources: [...p.sources, ...(m.sources ?? [])] }
+  if (!m.dont) return out
+  // What "What not to do" now says is not said again among the offerings and manners.
+  const said = m.dont.map((x) => x.en).join(' ')
+  const again = (x: Both) => (/^(?:no|bring no) meat/i.test(x.en) && /meat/i.test(said)) || (/^(?:no photos|photos are not)/i.test(x.en) && /photo/i.test(said))
+  return { ...out, offerings: out.offerings.filter((x) => !again(x)), etiquette: out.etiquette.filter((x) => !again(x)) }
 }

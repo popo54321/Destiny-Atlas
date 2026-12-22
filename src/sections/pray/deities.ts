@@ -25,7 +25,7 @@ export const DEITIES = {
   vishnu: d('Vishnu and Krishna', 'พระวิษณุและพระกฤษณะ', 'vishnu, narayana, venkateswara, balaji, krishna, พระวิษณุ, วิษณุ, พระนารายณ์, นารายณ์, พระกฤษณะ, กฤษณะ, บาลาจี'),
   murugan: d('Murugan (Skanda)', 'พระขันธกุมาร', 'murugan, skanda, kartikeya, kataragama, ขันธกุมาร, พระมุรุกัน, มุรุกัน'),
   mazu: d('Mazu, goddess of the sea', 'เจ้าแม่ทับทิม', 'mazu, matsu, tin hau, tian hou, thean hou, a-ma, chao mae thapthim, tuptim, sea goddess, ทับทิม, หม่าโจ้ว, หมาจู่, ม่าโจ้ว'),
-  'yue-lao': d('Yue Lao, the matchmaker', 'เทพเฒ่าจันทรา', 'yue lao, yuelao, matchmaker, red thread, old man under the moon, เย่ว์เหล่า, เย่วเหล่า, เหย่วเหล่า, ผู้เฒ่าจันทรา, ด้ายแดง'),
+  'yue-lao': d('Yue Lao, the matchmaker', 'เทพเย่ว์เหล่า', 'เฒ่าจันทรา, เทพเฒ่าจันทรา, yue lao, yuelao, matchmaker, red thread, old man under the moon, เย่ว์เหล่า, เย่วเหล่า, เหย่วเหล่า, ผู้เฒ่าจันทรา, ด้ายแดง'),
   'guan-yu': d('Guan Yu', 'เทพเจ้ากวนอู', 'guan yu, kwan tai, guan gong, kwan yu, กวนอู, เจ้าพ่อกวนอู'),
   caishen: d('Chinese god of wealth', 'ไฉ่ซิงเอี๊ย', 'caishen, cai shen, tsai shen yeh, god of wealth, god of fortune, เทพเจ้าโชคลาภ, ไฉซิงเอี๊ย, ไฉ่สิ่งเอี๊ย'),
   'tai-sui': d('Tai Sui, god of the year', 'ไท้ส่วยเอี๊ย', 'tai sui, god of the year, ไท้ส่วย, ไท่ส่วย, ไท้ส่วยเอี๋ย'),

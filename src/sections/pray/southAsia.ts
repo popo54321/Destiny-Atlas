@@ -320,7 +320,7 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     askFor: ['luck', 'protection'],
     why: b(
       'The most important Hindu temple in Nepal. An old Hindu scripture says the Shiva here can grant any wish. Families also bring their dead to be cremated beside the river.',
-      'วัดฮินดูที่สำคัญที่สุดของเนปาล คัมภีร์ฮินดูเล่าว่าพระศิวะที่นี่ประทานพรได้ทุกอย่าง ริมแม่น้ำเป็นที่ที่ครอบครัวนำผู้ตายมาเผาด้วย',
+      'วัดฮินดูที่สำคัญที่สุดของเนปาล คัมภีร์ฮินดูเล่าว่าพระศิวะที่นี่ประทานพรได้ทุกอย่าง ริมแม่น้ำเป็นที่ที่ครอบครัวนำร่างผู้เสียชีวิตมาเผาด้วย',
     ),
     howToPray: [
       b('Only Hindus may enter the main temple. Everyone else can pray from the east bank of the river, which looks straight at it.', 'เฉพาะชาวฮินดูเข้าวิหารหลักได้ คนอื่นไหว้จากฝั่งตะวันออกของแม่น้ำ ซึ่งมองเห็นวิหารเต็มตา'),
@@ -330,7 +330,7 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     etiquette: [DRESS],
     hours: b('The grounds are open from early morning to evening, about 4:00 to 21:00. The main temple closes for part of the day.', 'บริเวณวัดเปิดตั้งแต่เช้ามืดถึงค่ำ ราว 04:00–21:00 น. วิหารหลักปิดพักบางช่วงของวัน'),
     fee: b('1,000 Nepali rupees for visitors from abroad (rate on the tourism board’s page in December 2026).', 'ชาวต่างชาติ 1,000 รูปีเนปาล (ราคาบนเว็บไซต์การท่องเที่ยวเนปาลเมื่อเดือนธันวาคม 2569)'),
-    dont: [b('Don’t photograph a funeral or the family.', 'ไม่ถ่ายรูปพิธีศพหรือครอบครัวผู้ตาย'), b('Don’t wear or carry leather near the main temple.', 'ไม่ใส่หรือถือเครื่องหนังเข้าใกล้วิหารหลัก')],
+    dont: [b('Don’t photograph a funeral or the family.', 'ไม่ถ่ายรูปพิธีศพหรือครอบครัวผู้เสียชีวิต'), b('Don’t wear or carry leather near the main temple.', 'ไม่ใส่หรือถือเครื่องหนังเข้าใกล้วิหารหลัก')],
     sources: [S.pashupatinathWiki, S.pashupatinath, S.nepalFees],
   },
   {
@@ -339,7 +339,7 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'nepal',
     region: b('Kathmandu', 'กาฐมาณฑุ'),
-    deity: b('A great white stupa with the Buddha’s eyes painted on four sides, believed to hold relics', 'เจดีย์ขาวองค์ใหญ่ มีดวงตาพระพุทธเจ้าวาดไว้สี่ด้าน เชื่อกันว่าบรรจุพระบรมสารีริกธาตุ'),
+    deity: b('A great white stupa with the Buddha’s eyes painted on four sides, believed to hold relics', 'เจดีย์ขาวองค์ใหญ่ มีภาพพระเนตรของพระพุทธเจ้าวาดไว้สี่ด้าน เชื่อกันว่าบรรจุพระบรมสารีริกธาตุ'),
     askFor: [],
     why: b('The heart of Tibetan Buddhism in Nepal. In the morning and evening hundreds of people walk round it, praying as they go.', 'ศูนย์รวมของชาวพุทธทิเบตในเนปาล ช่วงเช้าและเย็นมีคนหลายร้อยเดินเวียนรอบเจดีย์และสวดมนต์ไปด้วย'),
     howToPray: [b('Join the crowd walking clockwise, and turn the prayer wheels with your right hand as you pass.', 'เดินเวียนขวาไปกับคนอื่น ใช้มือขวาหมุนกงล้อมนต์ไปตามทาง'), b('As you walk, think of the people you are praying for.', 'ระหว่างเดินให้นึกถึงคนที่อยากอธิษฐานให้')],
