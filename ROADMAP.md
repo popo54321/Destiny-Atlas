@@ -68,6 +68,8 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J50 | World expansion, stage 1: a research team finds which arts to add, going west round the globe | `main` | The open Holy Moo work: J40, J46 to J48 and the phone bug hunt | Waiting for J40, J46 to J48 and the bug hunt |
 | J51 | World expansion, stage 2: Po picks the arts and the order | Po | J50 | Waiting for J50 |
 | J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 | Waiting for J51 |
+| J53 | The year setting: พ.ศ. or ค.ศ., apart from the language, with AD and BE in English ([docs/year-setting.md](docs/year-setting.md)) | `claude/year-setting` | J48 merged (#183) | Half built, handed over 22 December 2026 |
+| J54 | The last check of the live app, on every page, phone and computer (steps in [docs/year-setting.md](docs/year-setting.md)) | `main` | J48, J53 and the clarity check | Waiting for those |
 
 **World expansion (J50–J52).** Po asked on 22 December 2026 to take Holy Moo west from Asia until it covers the whole globe, once the work open that day is done, with a research team first and then a team of experts for each art. The full plan, with Po's words, the briefs to paste and the list of what a finished art needs, is in `docs/world-expansion.md`. Read that file before taking any of these three jobs. Po has since decided that arts where something is drawn or cast (tarot, runes) stay out, as do arts that judge a person's name, and that English years are AD, never CE (22 December 2026, #182).
 
