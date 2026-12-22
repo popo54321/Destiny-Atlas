@@ -1,5 +1,7 @@
 # Closing the gaps
 
+> **Po's rule, 22 December 2026: nothing from the Abrahamic religions** (Christianity, Judaism, Islam and the faiths that grew from them). It overrides anything in these files that suggests otherwise. The exact words and what is out are in [world-expansion.md](../../world-expansion.md).
+
 Po, 22 December 2026: "keep researching on the art to see if we can close the gap, push any art to be use, or update anything too in the mean time".
 
 These files go back over what stage 1 left open: arts on hold, the second group, peoples who got only a light search, and section entries nobody had checked. Research only; no app code changes.
