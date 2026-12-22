@@ -24,11 +24,17 @@ export interface SearchResult {
   ids: string[]
   /** Set when nothing matched as typed and the ids come from a close spelling: the words we think were meant. */
   meant?: string[]
+  /** The ids are a guess from an unfinished or misspelt word. */
+  guess?: true
+  /** The query is only "I dreamt that", ฝันว่า and the like so far: nothing to search for yet. */
+  empty?: true
 }
 
 export interface SearchOptions {
   /** Cuts Thai into words. Tests pass null to try the fallback; left out, the browser's own is used. */
   segment?: ((text: string) => string[]) | null
+  /** More Thai words to know when cutting, so that a shorter word is not seen inside them. */
+  known?: readonly string[]
 }
 
 interface Phrase {
@@ -59,11 +65,24 @@ const FILLER = new Set(
     'is am are was were be been being do does did done doing have has had having will would can could should may might must cant couldnt dont didnt wont ' +
     'and or but so if then than as at by for from in into of off on onto out over to up down with without about around through while when where who whom which what why how ' +
     'dream dreamt dreamed dreaming dreams dreamd had see saw seen seeing sees look looked looking watch watched get got getting gets go went goes going gone come came coming ' +
-    'last night tonight again always keep kept keeps very really just some any many lot lots of one two three big small huge little large something someone somebody somewhere ' +
+    'last night tonight again always keep kept keeps very really just some any many lot lots of one two three big small huge little large something someone somebody somewhere else ' +
     'mean means meaning meant sign signs omen interpretation interpret symbol symbolize good bad luck lucky unlucky please tell says say said think feel feels felt like ' +
     'thing things people person man woman guy girl boy red white green blue yellow old new too also not no yes suddenly happen happens happened first time'
   ).split(' '),
 )
+
+/** Filler in a query that still counts inside an entry's phrase: "old boyfriend" must not answer to every boyfriend. */
+const COUNTS = new Set('no old new first have having has had big small red white green blue yellow'.split(' '))
+
+/** Verbs that mean something else with their little word, joined into one. */
+const TOGETHER: [RegExp, string][] = [
+  [/\b(?:break|breaks|breaking|broke|broken)[ -]?up\b/g, 'breakup'],
+  [/\b(?:break|breaks|breaking|broke|broken)[ -]?in(?:to)?\b/g, 'breakin'],
+  [/\b(?:run|running|ran|runs)[ -]?over\b/g, 'runover'],
+  [/\blate (?=(?:grand)?(?:mother|father|mum|mom|dad|ma|pa|parents|husband|wife|uncle|aunt|brother|sister|friend|son|daughter)\b)/g, 'deceased '],
+  [/\b(?:throw|throws|throwing|threw|thrown)[ -]?up\b/g, 'throwup'],
+  [/\b(?:cant|cannot|couldnt|could not|can not|unable to) (move|breathe)\b/g, 'cant$1'],
+]
 
 /** Words whose plain form is not their beginning. */
 const IRREGULAR: Record<string, string> = {
@@ -101,7 +120,7 @@ const RUNS = /[a-z0-9]+|[\u0e00-\u0e7f]+|[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7a
 
 /** Lower case, one way to write each letter, apostrophes gone ("can't" is "cant"). */
 export function normalise(text: string): string {
-  return text
+  const clean = text
     .normalize('NFC')
     .toLowerCase()
     .replace(/\u0e4d\u0e32/g, '\u0e33')
@@ -109,6 +128,7 @@ export function normalise(text: string): string {
     .replace(/[’'`]/g, '')
     .replace(/([\u0e00-\u0e7f])\1{2,}/g, '$1')
     .replace(/ๆ/g, ' ')
+  return TOGETHER.reduce((out, [from, to]) => out.replace(from, to), clean)
 }
 
 /** The plain form of an English word: "chasing", "chased" and "chases" are all "chas". */
@@ -126,7 +146,9 @@ export function plain(word: string): string {
 }
 
 /** Where a Thai word may start or end: never just before a vowel or tone mark that hangs on the letter before it, nor after a leading vowel. */
-const fits = (text: string, at: number) => at === 0 || at >= text.length || (!/[\u0e30-\u0e3a\u0e45\u0e47-\u0e4e]/.test(text[at]) && !/[\u0e40-\u0e44]/.test(text[at - 1]))
+const HANGS = 'ะ \u0e31 า ำ \u0e34 \u0e35 \u0e36 \u0e37 \u0e38 \u0e39 \u0e3a ๅ \u0e47 \u0e48 \u0e49 \u0e4a \u0e4b \u0e4c \u0e4d \u0e4e'.split(' ')
+const LEADS = ['เ', 'แ', 'โ', 'ใ', 'ไ']
+const fits = (text: string, at: number) => at === 0 || at >= text.length || (!HANGS.includes(text[at]) && !LEADS.includes(text[at - 1]))
 
 /** The browser's own word cutter for Thai, or null where it has none. */
 function browserSegment(): ((text: string) => string[]) | null {
@@ -177,8 +199,10 @@ const weight = (word: string) => (isLatin(word) ? 4 : Math.min(word.length, 12))
 
 /** Everything to search in, made ready once. */
 export function searchIndex(entries: readonly SearchEntry[], options: SearchOptions = {}): SearchIndex {
-  const own = entries.flatMap((e) => e.words.flatMap((w) => normalise(w).match(RUNS) ?? [])).filter((w) => !isLatin(w))
-  const thai = new Set([...own, ...THAI_FILLER, ...THAI_GUARD])
+  // An entry's own ฝันว่า... goes too, or ฝันว่าแม่ would cut ฝันว่าแม่ตาย (my mother died) in the wrong place.
+  const runsOf = (text: string) => (normalise(text).match(RUNS) ?? []).map((r) => r.replace(/^ฝัน(ว่า|เห็น|ถึง)(?=.)/, ''))
+  const own = entries.flatMap((e) => e.words.flatMap(runsOf)).filter((w) => !isLatin(w))
+  const thai = new Set([...own, ...THAI_FILLER, ...THAI_GUARD, ...(options.known ?? [])])
   const index: SearchIndex = {
     entries,
     phrases: [],
@@ -190,8 +214,8 @@ export function searchIndex(entries: readonly SearchEntry[], options: SearchOpti
   entries.forEach((e, entry) => {
     const seen = new Set<string>()
     for (const text of e.words) {
-      const runs = normalise(text).match(RUNS) ?? []
-      const useful = runs.filter((r) => !FILLER.has(r))
+      const runs = runsOf(text)
+      const useful = runs.filter((r) => !FILLER.has(r) || COUNTS.has(r))
       const raw = useful.length ? useful : runs
       const parts = [...new Set(raw.map(plain))]
       const key = [...parts].sort().join(' ')
@@ -205,28 +229,31 @@ export function searchIndex(entries: readonly SearchEntry[], options: SearchOpti
 }
 
 /** The words of a query, filler out. If there is nothing but filler, the filler is kept. */
-function wordsOf(query: string, index: SearchIndex): { raw: string[]; parts: string[] } {
+function wordsOf(query: string, index: SearchIndex): { parts: string[]; all: string[] } {
   const runs = (normalise(query).match(RUNS) ?? []).flatMap((run) => (isLatin(run) ? [run] : cut(run, index)))
   const useful = runs.filter((r) => !FILLER.has(r) && !THAI_FILLER_SET.has(r))
   // A filler word can still be a whole entry.
   const raw = useful.length ? useful : runs.filter((r) => index.words.has(plain(r)))
-  return { raw, parts: raw.map(plain) }
+  return { parts: raw.map(plain), all: runs.filter((r) => raw.includes(r) || COUNTS.has(r)) }
 }
 
 const idsOf = (index: SearchIndex, phrases: Phrase[]) => [...new Set(phrases.map((p) => index.entries[p.entry].id))]
 
 /** The entries whose phrases are all in the query, longest phrase first; a phrase uses up its words. */
-function whole(index: SearchIndex, parts: string[], raw: string[]): string[] {
-  const rank = (p: Phrase) => p.size * 10 + (p.raw.every((x) => raw.includes(x)) ? 3 : 0)
+function whole(index: SearchIndex, raw: string[]): string[] {
+  const parts = raw.map(plain)
+  const exact = (p: Phrase) => p.raw.every((x) => raw.includes(x))
+  const rank = (p: Phrase) => p.size * 10 + (exact(p) ? 3 : 0)
   const firstAt = (p: Phrase) => Math.min(...p.parts.map((x) => parts.indexOf(x)))
   const hits = index.phrases.filter((p) => p.parts.every((x) => parts.includes(x))).sort((a, b) => rank(b) - rank(a) || firstAt(a) - firstAt(b) || a.entry - b.entry)
   const used = new Map<string, number>()
   const found: Phrase[] = []
   for (const p of hits) {
     // Words a longer phrase has used up no longer point anywhere else.
-    if (p.parts.every((x) => (used.get(x) ?? 0) > p.size)) continue
+    // Nor does a word in another form, once the word as typed has an entry ("flying" is not "flies").
+    if (p.parts.every((x) => (used.get(x) ?? 0) >= p.size + (exact(p) ? 0.5 : 0))) continue
     found.push(p)
-    for (const x of p.parts) used.set(x, Math.max(used.get(x) ?? 0, p.size))
+    for (const x of p.parts) used.set(x, Math.max(used.get(x) ?? 0, p.size - (exact(p) ? 0 : 0.1)))
   }
   return idsOf(index, found)
 }
@@ -239,8 +266,9 @@ function inside(index: SearchIndex, parts: string[]): string[] {
 
 /** The entries with a word that starts with the last word typed, for someone still typing. */
 function starting(index: SearchIndex, query: string): string[] {
-  const last = normalise(query).match(RUNS)?.at(-1) ?? ''
-  if (last.length < 3 || FILLER.has(last) || THAI_FILLER_SET.has(last)) return []
+  const run = normalise(query).match(RUNS)?.at(-1) ?? ''
+  const last = THAI.test(run) ? stripThai(run) : run
+  if (!last || FILLER.has(last) || THAI_FILLER_SET.has(last)) return []
   return idsOf(index, index.phrases.filter((p) => p.raw.some((x) => x.startsWith(last))).sort((a, b) => a.text.length - b.text.length || a.entry - b.entry))
 }
 
@@ -274,13 +302,20 @@ function closest(index: SearchIndex, word: string): string | null {
 /** Takes ฝันว่า, ฝันเห็น and the like off the front, and "what does it mean" off the end. */
 const stripThai = (text: string) => text.replace(/^(เมื่อคืน)?(ผม|หนู|ฉัน|เรา)?ฝัน(ว่า|เห็น|ถึง)?(ได้|โดน|ถูก|เจอ)?/, '').replace(/(หมายถึง|หมายความว่า|แปลว่า|คือ)(อะไร|อย่างไร|ยังไง)?$/, '')
 
+/** Whether the query holds nothing but filler. */
+const onlyFiller = (query: string, index: SearchIndex) =>
+  (normalise(query).match(RUNS) ?? []).every((r) => (isLatin(r) ? FILLER.has(r) : cut(r, index).join('') === r && cut(r, index).every((x) => THAI_FILLER_SET.has(x))))
+
 /** Finds the entries a query is about. An empty query finds nothing: the page shows the whole list itself. */
 export function search(index: SearchIndex, query: string): SearchResult {
-  const { raw, parts } = wordsOf(query, index)
-  for (const ids of [whole(index, parts, raw), inside(index, parts), starting(index, query)]) if (ids.length) return { ids }
+  const { parts, all } = wordsOf(query, index)
+  for (const ids of [whole(index, all), inside(index, parts)]) if (ids.length) return { ids }
+  if (!all.length && onlyFiller(query, index)) return { ids: [], empty: true }
+  const begun = starting(index, query)
+  if (begun.length) return { ids: begun, guess: true }
   // Nothing as typed: try each word's closest spelling. Thai is taken whole, as an unknown word cannot be cut.
   const tried = (normalise(query).match(RUNS) ?? []).filter((r) => !FILLER.has(r)).map((r) => (THAI.test(r) ? stripThai(r) : r))
   const meant = tried.map((r) => closest(index, r)).filter((x): x is string => !!x)
-  const ids = meant.length ? whole(index, meant.map(plain), meant) : []
-  return ids.length ? { ids, meant: [...new Set(meant)] } : { ids: [] }
+  const ids = meant.length ? whole(index, meant) : []
+  return ids.length ? { ids, meant: [...new Set(meant)], guess: true } : { ids: [] }
 }

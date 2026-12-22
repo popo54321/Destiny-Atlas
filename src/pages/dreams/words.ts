@@ -28,7 +28,7 @@ const EN: DreamsWords = {
   numbersNote: 'Each set comes from a different page, which is why they don’t match. Nobody can promise a number will win.',
   from: 'From',
   originalLines: 'The book’s own lines',
-  notInBook: 'This book says nothing about this dream.',
+  notInBook: (books) => `We found nothing on this dream in: ${books}.`,
   care: {
     title: 'No fortune is told from this dream',
     text: 'A dream like this can shake you, and it says nothing about what will happen. If it touches something real, or it stays with you, please talk to someone you trust or to a person who is there to listen.',

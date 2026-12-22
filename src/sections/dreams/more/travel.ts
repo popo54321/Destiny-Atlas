@@ -9,7 +9,7 @@ export const TRAVEL_DREAMS: Dream[] = [
     theme: 'travel',
     icon: '🚗',
     names: { en: 'A car, or driving', th: 'รถ หรือขับรถ' },
-    keywords: ['car', 'cars', 'drive', 'driving', 'truck', 'bus', 'taxi', 'new car', 'brakes', 'รถ', 'รถยนต์', 'ขับรถ', 'นั่งรถ', 'ซื้อรถ', 'รถใหม่', 'รถเมล์', 'รถตู้', 'รถบรรทุก', 'แท็กซี่', 'เบรกไม่อยู่', 'เบรกแตก'],
+    keywords: ['car', 'cars', 'drive', 'driving', 'truck', 'bus', 'taxi', 'new car', 'brakes', 'รถ', 'รถยนต์', 'ขับรถ', 'นั่งรถ', 'ซื้อรถ', 'รถใหม่', 'รถเมล์', 'รถตู้', 'รถบรรทุก', 'แท็กซี่', 'เบรกไม่อยู่', 'เบรกแตก', 'รถหาย', 'lost my car'],
     thai: {
       says: { en: 'Seeing a car means luck on the road or good news from close family. Driving one means a move or a change at work that is not very lucky.', th: 'เห็นรถว่าจะมีโชคในการเดินทางหรือได้ข่าวดีจากญาติสนิท ขับรถเองว่าจะได้โยกย้ายหรือเปลี่ยนงาน และไม่ค่อยเป็นมงคล' },
       numbers: [nums('wongnai', '407 447 449')],

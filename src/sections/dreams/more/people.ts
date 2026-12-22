@@ -22,7 +22,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     theme: 'people',
     icon: '🫢',
     names: { en: 'A partner cheating', th: 'แฟนนอกใจ' },
-    keywords: ['cheat', 'cheating', 'cheated on me', 'affair', 'unfaithful', 'infidelity', 'mistress', 'betrayed', 'another woman', 'another man', 'มีชู้', 'ชู้', 'นอกใจ', 'มีกิ๊ก', 'กิ๊ก', 'เมียน้อย', 'มือที่สาม', 'มีคนอื่น', 'มีเมียน้อย', 'หักหลัง', 'แฟนนอกใจ', 'แฟนมีชู้', 'เจ้าชู้'],
+    keywords: ['cheat', 'cheating', 'cheated on me', 'affair', 'unfaithful', 'infidelity', 'mistress', 'betrayed', 'other woman', 'another man', 'มีชู้', 'ชู้', 'นอกใจ', 'มีกิ๊ก', 'กิ๊ก', 'เมียน้อย', 'มือที่สาม', 'มีคนอื่น', 'มีเมียน้อย', 'หักหลัง', 'แฟนนอกใจ', 'แฟนมีชู้', 'เจ้าชู้'],
     thai: {
       says: { en: 'Mixed. Thairath says problems with family or strangers may come up, while work goes well if you keep at it. An older-style list on Wongnai is blunter: a partner’s heart may wander.', th: 'มีทั้งดีและร้าย ไทยรัฐว่าอาจมีปัญหากับครอบครัวหรือคนแปลกหน้า แต่งานจะผ่านไปได้ถ้าอดทน ส่วนวงในว่าตรงๆ ว่าคนรักจะปันใจให้คนอื่น' },
       numbers: [nums('thairath', '14 37 460 660 732 922'), nums('wongnai', '22 24 28')],
@@ -36,7 +36,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     theme: 'people',
     icon: '🥀',
     names: { en: 'Breaking up', th: 'เลิกกับแฟน' },
-    keywords: ['break up', 'broke up', 'breakup', 'split up', 'dumped', 'divorce', 'divorced', 'separated', 'left me', 'leaving me', 'เลิกกับแฟน', 'เลิกกัน', 'เลิกแฟน', 'โดนบอกเลิก', 'บอกเลิก', 'หย่า', 'หย่าร้าง', 'อกหัก', 'แฟนทิ้ง', 'โดนเท', 'ถูกทิ้ง'],
+    keywords: ['break up', 'broke up', 'breakup', 'split up', 'dumped', 'divorce', 'divorced', 'separated', 'girlfriend left me', 'boyfriend left me', 'wife left me', 'husband left me', 'partner left me', 'left me for someone else', 'เลิกกับแฟน', 'เลิกกัน', 'เลิกแฟน', 'โดนบอกเลิก', 'บอกเลิก', 'หย่า', 'หย่าร้าง', 'อกหัก', 'แฟนทิ้ง', 'โดนเท', 'ถูกทิ้ง'],
     thai: {
       says: { en: 'Better than it sounds. Someone senior will support you, and tiring work ends well. If you were the one dumped, watch your words at work.', th: 'ดีกว่าที่คิด จะมีผู้ใหญ่คอยหนุน งานเหนื่อยแต่สำเร็จ ถ้าฝันว่าถูกบอกเลิก ให้ระวังคำพูดในที่ทำงาน' },
       numbers: [nums('sanook', '1 135 156 817')],
@@ -86,7 +86,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     theme: 'people',
     icon: '🛏️',
     names: { en: 'Having sex', th: 'มีเพศสัมพันธ์' },
-    keywords: ['sex', 'sexual', 'make love', 'making love', 'sleeping with someone', 'slept with', 'wet dream', 'erotic', 'มีเพศสัมพันธ์', 'เพศสัมพันธ์', 'มีเซ็กส์', 'เซ็กส์', 'เซ็กซ์', 'ร่วมเพศ', 'มีอะไรกัน', 'มีอะไรกับ', 'นอนกับ', 'ฝันเปียก', 'ได้กัน'],
+    keywords: ['sex', 'sexual', 'make love', 'making love', 'sleeping together', 'slept together', 'slept with', 'erotic', 'มีเพศสัมพันธ์', 'เพศสัมพันธ์', 'มีเซ็กส์', 'เซ็กส์', 'เซ็กซ์', 'ร่วมเพศ', 'มีอะไรกัน', 'มีอะไรกับ', 'นอนกับ', 'ฝันเปียก', 'ได้กัน'],
     thai: { says: { en: 'The page gives numbers for this dream but no meaning.', th: 'หน้านี้ให้แต่เลข ไม่ได้บอกความหมาย' }, numbers: [nums('thairath', '25 52 55 22')] },
     chinese: {
       says: { en: 'Holding your husband means money and happy news. For a man, sleeping with a woman in a dream is blamed on a mischievous spirit.', th: 'กอดสามีว่าจะได้เงินและมีเรื่องน่ายินดี ส่วนผู้ชายที่ฝันว่ามีอะไรกับผู้หญิง ตำราโทษว่าผีมากวน' },
@@ -223,7 +223,7 @@ export const PEOPLE_DREAMS: Dream[] = [
     theme: 'people',
     icon: '⏰',
     names: { en: 'Being late or missing your ride', th: 'ไปสายหรือตกรถ' },
-    keywords: ['late', 'being late', 'late for school', 'late for work', 'late for exam', 'running late', 'miss flight', 'missed my flight', 'miss train', 'missed the bus', 'overslept', 'delay', 'สาย', 'ไปสาย', 'มาสาย', 'ตื่นสาย', 'เข้างานสาย', 'ไม่ทัน', 'ไปไม่ทัน', 'ขึ้นเครื่องบินไม่ทัน', 'ตกเครื่อง', 'ตกรถ', 'ตกรถไฟ'],
+    keywords: ['late', 'being late', 'late for school', 'late for work', 'late for exam', 'ไปโรงเรียนสาย', 'โรงเรียนสาย', 'เรียนสาย', 'running late', 'miss flight', 'missed my flight', 'miss train', 'missed the bus', 'overslept', 'delay', 'สาย', 'ไปสาย', 'มาสาย', 'ตื่นสาย', 'เข้างานสาย', 'ไม่ทัน', 'ไปไม่ทัน', 'ขึ้นเครื่องบินไม่ทัน', 'ตกเครื่อง', 'ตกรถ', 'ตกรถไฟ'],
     thai: { says: { en: 'For missing a plane: be careful of being tricked out of money, and think twice before you invest or lend.', th: 'ฝันว่าขึ้นเครื่องบินไม่ทัน ให้ระวังถูกหลอกเอาเงิน คิดให้ดีก่อนลงทุนหรือให้ใครยืม' }, numbers: [] },
     western: { says: { en: 'Being delayed means someone may try to slow you down.', th: 'ฝันว่าล่าช้า ว่าอาจมีคนคอยขัดขวางไม่ให้ก้าวหน้า' } },
     calm: { en: 'Both books say slow down and look before you act. Lay out tomorrow’s things tonight and let the rest go.', th: 'ทั้งสองตำราเตือนให้ช้าลงและดูให้ดีก่อน เตรียมของไว้ตั้งแต่คืนนี้ แล้วไม่ต้องคิดมาก' },

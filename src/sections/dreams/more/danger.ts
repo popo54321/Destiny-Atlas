@@ -24,7 +24,7 @@ export const DANGER_DREAMS: Dream[] = [
     theme: 'danger',
     icon: '💥',
     names: { en: 'A car crash', th: 'รถชน' },
-    keywords: ['crash', 'car crash', 'car accident', 'accident', 'collision', 'run over', 'hit by a car', 'motorbike accident', 'motorcycle accident', 'รถชน', 'โดนรถชน', 'รถคว่ำ', 'อุบัติเหตุ', 'รถล้ม', 'มอเตอร์ไซค์ล้ม', 'รถเฉี่ยว', 'ขับรถชน'],
+    keywords: ['crash', 'car crash', 'car accident', 'accident', 'collision', 'run over by a car', 'hit by a car', 'motorbike accident', 'motorcycle accident', 'รถชน', 'โดนรถชน', 'รถคว่ำ', 'อุบัติเหตุ', 'รถล้ม', 'มอเตอร์ไซค์ล้ม', 'รถเฉี่ยว', 'ขับรถชน'],
     thai: {
       says: { en: 'Something may trouble you, so plan carefully. If nobody was hurt, good news about money and work is coming. An older-style list says someone you argued with will come to make up.', th: 'อาจมีเรื่องให้หนักใจ ให้วางแผนให้รอบคอบ ถ้าชนแล้วไม่เป็นอะไรว่าจะมีข่าวดีเรื่องเงินและงาน อีกหน้าหนึ่งว่าคนที่ทะเลาะกันอยู่จะมาขอคืนดี' },
       numbers: [nums('thairath', '24 38 82 284 387 938'), nums('wongnai', '37 38 387')],

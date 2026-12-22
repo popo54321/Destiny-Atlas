@@ -25,6 +25,9 @@ const NEAR: { words: string; ids: string[] }[] = [
   { words: 'crush stranger neighbour neighbor uncle aunt คนแปลกหน้า คนที่ชอบ คนแอบชอบ แอบชอบ เพื่อนบ้าน ลุง ป้า', ids: ['friend', 'parents', 'kiss'] },
 ]
 
+/** Those of the words that are Thai, for the search to know: แมลงสาบ is then never read as แมลง. */
+export const NEAR_THAI = NEAR.flatMap((n) => n.words.split(' ')).filter((w) => /[\u0e00-\u0e7f]/.test(w))
+
 /** Being raped or abused, wanting to die or harm oneself, losing a baby: no fortune is told from these. */
 const CARE_EN = ['rape', 'raped', 'raping', 'molested', 'molest', 'suicide', 'suicidal', 'miscarriage', 'miscarried', 'stillborn', 'sexually assaulted', 'sexual assault', 'sexual abuse', 'killing myself', 'kill myself', 'killed myself', 'hanging myself', 'hang myself', 'hanged myself', 'hurting myself', 'hurt myself', 'cut my wrists', 'self harm']
 const CARE_TH = ['ข่มขืน', 'ลวนลาม', 'อนาจาร', 'ฆ่าตัวตาย', 'ผูกคอ', 'กระโดดตึก', 'ทำร้ายตัวเอง', 'แท้ง']

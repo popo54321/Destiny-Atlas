@@ -13,7 +13,8 @@ let made: { list: readonly Sign[]; index: SearchIndex } | null = null
 export function searchSigns(list: readonly Sign[], query: string): { found: Sign[]; meant?: string[] } {
   if (!query.trim()) return { found: [...list] }
   if (made?.list !== list) made = { list, index: signIndex(list) }
-  const { ids, meant } = search(made.index, query)
+  const { ids, meant, empty } = search(made.index, query)
+  if (empty) return { found: [...list] }
   return { found: ids.flatMap((id) => list.filter((s) => s.id === id)), meant }
 }
 

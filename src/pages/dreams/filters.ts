@@ -2,7 +2,7 @@
 // here is what a dream answers to, and what to offer when no dream matches.
 import { search, searchIndex, type SearchIndex, type SearchOptions } from '../../core/text/search.ts'
 import type { Dream, DreamTheme } from '../../sections/dreams/types.ts'
-import { careWords, nearTopics } from './near.ts'
+import { careWords, NEAR_THAI, nearTopics } from './near.ts'
 
 /** Every word a dream answers to: its names in both languages ("Rat or mouse" is two), its local names and its keywords. */
 export const dreamWords = (d: Dream): string[] => [
@@ -12,7 +12,7 @@ export const dreamWords = (d: Dream): string[] => [
   ...d.keywords,
 ]
 
-export const dreamIndex = (list: readonly Dream[], options?: SearchOptions): SearchIndex => searchIndex(list.map((d) => ({ id: d.id, words: dreamWords(d) })), options)
+export const dreamIndex = (list: readonly Dream[], options?: SearchOptions): SearchIndex => searchIndex(list.map((d) => ({ id: d.id, words: dreamWords(d) })), { known: NEAR_THAI, ...options })
 
 const made = new WeakMap<readonly Dream[], SearchIndex>()
 function indexOf(list: readonly Dream[]): SearchIndex {
@@ -38,9 +38,10 @@ export function searchDreams(list: readonly Dream[], query: string, index = inde
   if (careWords(query)) return { found: [], near: [], care: true }
   const byId = (ids: readonly string[]) => ids.flatMap((id) => list.filter((d) => d.id === id))
   const near = byId(nearTopics(query))
-  const { ids, meant } = search(index, query)
-  // A subject we know is not in the books goes before a guess at the spelling.
-  if (ids.length && !(meant && near.length)) return { found: byId(ids), meant, near: [], care: false }
+  const { ids, meant, guess, empty } = search(index, query)
+  if (empty) return { found: [...list], near: [], care: false }
+  // A subject we know is not in the books goes before a guess at the word.
+  if (ids.length && !(guess && near.length)) return { found: byId(ids), meant, near: [], care: false }
   return { found: [], near, care: false }
 }
 

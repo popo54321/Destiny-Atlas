@@ -24,6 +24,8 @@ function DreamDetail({ d, onBack }: { d: Dream; onBack: () => void }) {
   const w = useWords(DREAMS_WORDS)
   const t = (b: Both) => pick(b, lang)
   const other = lang === 'th' ? d.names.en : d.names.th
+  /** Books with nothing on this dream: named in one line, with no card of their own. */
+  const missing = (['thai', 'chinese', 'western'] as const).filter((c) => !d[c])
   const local = d.names.local?.map((n) => n.text) ?? []
   return (
     <ShelfDetail title={`${d.icon} ${t(d.names)}`} sub={`${w.themes[d.theme]} · ${[other, ...local].join(' · ')}`} onBack={onBack}>
@@ -31,9 +33,9 @@ function DreamDetail({ d, onBack }: { d: Dream; onBack: () => void }) {
         <p>{t(d.calm)}</p>
         <p className="small muted">{w.beliefNote}</p>
       </Part>
-      {sortBooks([
+      {sortBooks(([
       { culture: 'thai', node: <Part key="thai" title={`🇹🇭 ${w.thai}`}>
-        {d.thai ? (
+        {d.thai && (
           <>
             <p>{t(d.thai.says)}</p>
             {d.thai.numbers.length > 0 && (
@@ -57,12 +59,10 @@ function DreamDetail({ d, onBack }: { d: Dream; onBack: () => void }) {
               </div>
             )}
           </>
-        ) : (
-          <p className="muted">{w.notInBook}</p>
         )}
       </Part> },
       { culture: 'chinese', node: <Part key="chinese" title={`🇨🇳 ${w.chinese}`}>
-        {d.chinese ? (
+        {d.chinese && (
           <>
             <p>{t(d.chinese.says)}</p>
             <details className="dream-lines">
@@ -74,12 +74,11 @@ function DreamDetail({ d, onBack }: { d: Dream; onBack: () => void }) {
               </ul>
             </details>
           </>
-        ) : (
-          <p className="muted">{w.notInBook}</p>
         )}
       </Part> },
-      { culture: 'western', node: <Part key="western" title={`📖 ${w.western}`}>{d.western ? <p>{t(d.western.says)}</p> : <p className="muted">{w.notInBook}</p>}</Part> },
-      ], lang)}
+      { culture: 'western', node: <Part key="western" title={`📖 ${w.western}`}>{d.western && <p>{t(d.western.says)}</p>}</Part> },
+      ] satisfies Parameters<typeof sortBooks>[0]).filter((b) => !missing.some((c) => c === b.culture)), lang)}
+      {missing.length > 0 && <p className="small muted">{w.notInBook(missing.map((c) => w[c]).join(' · '))}</p>}
       <Sources sources={d.sources} />
     </ShelfDetail>
   )

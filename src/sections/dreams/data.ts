@@ -543,7 +543,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     id: 'dead-person',
     theme: 'spirit',
     icon: '🕯️',
-    names: { en: 'Someone who has died', th: 'คนตาย หรือญาติที่ล่วงลับ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '死人' }] },
+    names: { en: 'Someone who has died', th: 'คนที่เสียชีวิตแล้ว หรือญาติที่ล่วงลับ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '死人' }] },
     keywords: ['dead', 'dead relative', 'corpse', 'dead body', 'passed away', 'deceased', 'late mother', 'late father', 'late husband', 'late wife', 'late grandmother', 'someone who died', 'dead mother', 'dead father', 'dead grandmother', 'dead grandfather', 'ญาติที่ตาย', 'ศพ', 'คนตาย', 'dead person', 'เสียไปแล้ว', 'ที่เสียไปแล้ว', 'เสียแล้ว', 'ที่เสีย', 'ที่ตาย', 'ตายไปแล้ว', 'ที่ตายไปแล้ว', 'ตายแล้ว', 'คนที่เสียชีวิต', 'ที่เสียชีวิต', 'เสียชีวิตไปแล้ว', 'ล่วงลับ', 'ผู้ล่วงลับ', 'จากไปแล้ว', 'คนตายแล้วฟื้น'],
     thai: {
       says: { en: 'Surprisingly lucky in Thai belief: a stranger’s body means a windfall or good news from far away. A relative who has died, smiling, comes to bring luck; looking sad, they may want you to make merit for them.', th: 'ตามความเชื่อไทยกลับเป็นฝันดี เห็นศพหรือคนตายที่ไม่รู้จักว่าจะได้ลาภก้อนโตหรือข่าวดีจากทางไกล ญาติที่ล่วงลับยิ้มแย้มว่ามาให้โชค ถ้าหน้าเศร้าอาจอยากให้ทำบุญไปให้' },

@@ -30,7 +30,8 @@ export interface DreamsWords {
   from: string
   originalLines: string
   /** When a book has nothing on this dream. */
-  notInBook: string
+  /** Named in one line: the books that have nothing on this dream. */
+  notInBook: (books: string) => string
   beliefNote: string
   /** Shown in place of a reading when the dream is about being hurt or wanting to die. */
   care: { title: string; text: string; mind: string; abuse: string; elsewhere: string }
