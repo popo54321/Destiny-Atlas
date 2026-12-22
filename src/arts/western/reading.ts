@@ -1,7 +1,7 @@
 import { type Point, type Sign } from '../../astro/ephemeris.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import { progressed, returns, transits, type ElementW, type Modality, type WesternChart } from './western.ts'
+import { moonSigns, progressed, returns, transits, type ElementW, type Modality, type WesternChart } from './western.ts'
 import { WESTERN_WORDS, type AspectFacts, type Key, type WesternWords } from './words.ts'
 
 const SIGN_ORDER = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces'] as const
@@ -13,6 +13,7 @@ export function westernReading(c: WesternChart, today = new Date(), lang: Lang =
   const w = pick(WESTERN_WORDS, lang)
   const sun = c.planets[0]
   const moon = c.planets[1]
+  const moonIn = moonSigns(c)
   const sections: ReadingSection[] = []
 
   sections.push({
@@ -20,13 +21,13 @@ export function westernReading(c: WesternChart, today = new Date(), lang: Lang =
     title: w.core.title,
     native: w.core.native,
     paragraphs: [
-      w.core.sun(sun.sign, sun.house),
-      w.core.moon(moon.sign, c.timeKnown),
+      w.core.sun(sun.sign, sun.house, sun.dignity),
+      w.core.moon(moonIn, c.timeKnown, moon.dignity),
       c.asc ? w.core.asc(c.asc, c.chartRuler) : w.core.noAsc,
       w.core.phase(c.moonPhase.name, c.moonPhase.illumination),
     ],
     plainTitle: w.core.plainTitle,
-    plain: [w.core.plainSun(sun.sign), w.core.plainMoon(moon.sign, c.timeKnown), w.core.plainAsc(c.asc?.sign ?? null, c.moonPhase.name)],
+    plain: [w.core.plainSun(sun.sign), w.core.plainMoon(moonIn, c.timeKnown), w.core.plainAsc(c.asc?.sign ?? null, c.moonPhase.name)],
   })
 
   sections.push({
@@ -47,7 +48,11 @@ export function westernReading(c: WesternChart, today = new Date(), lang: Lang =
   const mods = Object.entries(c.modalities).sort((a, b) => b[1] - a[1]) as [Modality, number][]
   const low = els[3][1] / total < 0.12 ? els[3][0] : null
   const pct = <T,>(rows: [T, number][]) => rows.map(([k, v]) => [k, Math.round((v / total) * 100)] as [T, number])
-  const hemi = c.hemispheres ? { above: c.hemispheres.above > c.hemispheres.below, east: c.hemispheres.east > c.hemispheres.west } : null
+  // An even split leans neither way, so it says nothing.
+  const lean = (a: number, b: number) => (a === b ? null : a > b)
+  const h = c.hemispheres
+  const sides = h ? { above: lean(h.above, h.below), east: lean(h.east, h.west) } : null
+  const hemi = sides && (sides.above !== null || sides.east !== null) ? sides : null
   sections.push({
     id: 'balance',
     title: w.balance.title,
@@ -122,8 +127,8 @@ export function westernReading(c: WesternChart, today = new Date(), lang: Lang =
 
   return {
     system: 'western',
-    headline: w.headline({ sun: sun.sign, moon: moon.sign, asc: c.asc?.sign ?? null, element: els[0][0] }),
-    plainHeadline: w.plainHeadline({ sun: sun.sign, moon: moon.sign, element: els[0][0] }),
+    headline: w.headline({ sun: sun.sign, moon: moonIn, asc: c.asc?.sign ?? null, element: els[0][0] }),
+    plainHeadline: w.plainHeadline({ sun: sun.sign, moon: moonIn, element: els[0][0] }),
     sections,
   }
 }
@@ -131,8 +136,10 @@ export function westernReading(c: WesternChart, today = new Date(), lang: Lang =
 function planetsPlain(c: WesternChart, w: WesternWords): string[] {
   const ps = c.planets.filter((p) => (MINOR as string[]).includes(p.key))
   const mercury = ps.find((p) => p.key === 'Mercury')!
-  const easy = ps.filter((p) => p.dignity === 'domicile' || p.dignity === 'exaltation').map((p) => p.key as Key)
-  const hard = ps.filter((p) => p.dignity === 'detriment' || p.dignity === 'fall').map((p) => p.key as Key)
+  // The Sun and Moon carry the most weight, so their strength is read first.
+  const withLights = c.planets.filter((p) => p.key === 'Sun' || p.key === 'Moon' || (MINOR as string[]).includes(p.key))
+  const easy = withLights.filter((p) => p.dignity === 'domicile' || p.dignity === 'exaltation').map((p) => p.key as Key)
+  const hard = withLights.filter((p) => p.dignity === 'detriment' || p.dignity === 'fall').map((p) => p.key as Key)
   const back = ps.filter((p) => p.retrograde).map((p) => p.key as Key)
   const out = [w.planets.plainMercury(mercury.sign)]
   const dig: string[] = []

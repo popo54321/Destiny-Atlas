@@ -25,7 +25,7 @@ import { thaiReading } from '../arts/thai/reading.ts'
 import { cheiroPlanet, TOGETHER_WORDS, type DirEl, type TogetherWords, type WesternLink } from './togetherWords.ts'
 import type { ZwMains } from '../arts/ziwei/togetherWords.ts'
 import { vedicExtras, vedicFromChart, vedicReading } from '../arts/vedic/reading.ts'
-import { westernChart, type ElementW } from '../arts/western/western.ts'
+import { moonSigns, westernChart, type ElementW } from '../arts/western/western.ts'
 import { westernReading } from '../arts/western/reading.ts'
 import { MAIN_STAR_TEXT } from '../arts/ziwei/texts.ts'
 import { ziweiReading } from '../arts/ziwei/reading.ts'
@@ -250,7 +250,7 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
       const p = (k: string) => c.planets.find((q) => q.key === k)!
       const facts: Fact[] = [
         { label: ww.sun, value: ww.sign(p('Sun').sign) },
-        { label: ww.moon, value: ww.sign(p('Moon').sign) },
+        { label: ww.moon, value: moonSigns(c).map(ww.sign).join(' / ') },
       ]
       if (c.asc) facts.push({ label: ww.rising, value: ww.sign(c.asc.sign) })
       if (c.chartRuler) facts.push({ label: ww.ruler, value: ww.point(c.chartRuler) })

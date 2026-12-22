@@ -1,6 +1,7 @@
 // Western (tropical) natal chart: planets, angles, houses, aspects, dignities,
 // balances, progressions and current transits.
-import { angles, houseOf, houses, moonPhase, norm, place, placePoint, BODIES, SIGNS, type HouseSystem, type Placed, type Point, type Sign } from '../../astro/ephemeris.ts'
+import { angles, houseOf, houses, moonPhase, norm, place, placePoint, pointLon, BODIES, SIGNS, type HouseSystem, type Placed, type Point, type Sign } from '../../astro/ephemeris.ts'
+import { bisect } from './westernDays.ts'
 
 const POINTS: Point[] = [...BODIES, 'Node', 'Lilith']
 
@@ -100,7 +101,10 @@ export interface WesternChart {
   hemispheres: { above: number; below: number; east: number; west: number } | null
   chartRuler: Point | null
   fortune: Placed | null
+  /** Born with the Sun above the horizon, whatever the house system. */
   dayChart: boolean | null
+  /** With no birth time: where the Moon stood at the start and at the end of the birth day. Its links are left out. */
+  moonRange?: { from: Placed; to: Placed }
   moonPhase: { angle: number; name: string; illumination: number }
 }
 
@@ -116,12 +120,17 @@ export function westernChart(utcMillis: number, opts: { timeKnown: boolean; lati
     const p = placePoint(key, d)
     return { key, ...p, house: hs ? houseOf(p.lon, hs.cusps) : null, dignity: dignity(key, p.sign) }
   })
-  const items: Item[] = planets.filter((p) => opts.timeKnown || p.key !== 'Moon' || true).map((p) => ({ key: p.key, lon: p.lon, speed: p.speed }))
+  // The Moon covers about 13° in a day. With no birth time `utcMillis` is noon, so it may be half that out either way.
+  const half = 12 * 3600_000
+  const moonRange = opts.timeKnown ? undefined : { from: placePoint('Moon', new Date(utcMillis - half)), to: placePoint('Moon', new Date(utcMillis + half)) }
+  const moonSure = !moonRange || moonRange.from.sign === moonRange.to.sign
+  if (!moonSure) planets[1].dignity = null
+  const items: Item[] = planets.filter((p) => opts.timeKnown || p.key !== 'Moon').map((p) => ({ key: p.key, lon: p.lon, speed: p.speed }))
   if (ang) items.push({ key: 'Ascendant', lon: ang.asc, speed: 0 }, { key: 'Midheaven', lon: ang.mc, speed: 0 })
   const elements: Record<ElementW, number> = { Fire: 0, Earth: 0, Air: 0, Water: 0 }
   const modalities: Record<Modality, number> = { Cardinal: 0, Fixed: 0, Mutable: 0 }
   for (const p of planets) {
-    const w = WEIGHT[p.key] ?? 0
+    const w = p.key === 'Moon' && !moonSure ? 0 : (WEIGHT[p.key] ?? 0)
     elements[SIGN_ELEMENT[p.sign]] += w
     modalities[SIGN_MODALITY[p.sign]] += w
   }
@@ -136,15 +145,15 @@ export function westernChart(utcMillis: number, opts: { timeKnown: boolean; lati
   if (hs && ang) {
     hemispheres = { above: 0, below: 0, east: 0, west: 0 }
     for (const p of planets.filter((x) => BODIES.includes(x.key as never))) {
-      const h = p.house!
-      if (h >= 7) hemispheres.above++
+      // By the horizon and the meridian themselves, so the house system makes no difference.
+      if (norm(p.lon - ang.asc) >= 180) hemispheres.above++
       else hemispheres.below++
-      if (h >= 10 || h <= 3) hemispheres.east++
+      if (norm(p.lon - ang.mc) < 180) hemispheres.east++
       else hemispheres.west++
     }
     const sun = planets[0]
     const moon = planets[1]
-    dayChart = sun.house! >= 7
+    dayChart = norm(sun.lon - ang.asc) >= 180
     fortune = place(dayChart ? ang.asc + moon.lon - sun.lon : ang.asc + sun.lon - moon.lon)
   }
   const ascP = ang ? place(ang.asc) : null
@@ -164,6 +173,7 @@ export function westernChart(utcMillis: number, opts: { timeKnown: boolean; lati
     chartRuler: ascP ? RULER[ascP.sign].traditional : null,
     fortune,
     dayChart,
+    ...(moonRange ? { moonRange } : {}),
     moonPhase: moonPhase(d),
   }
 }
@@ -174,7 +184,7 @@ export function transits(natal: WesternChart, at: Date): Aspect[] {
     const p = placePoint(k, at)
     return { key: k, lon: p.lon, speed: p.speed }
   })
-  const base: Item[] = natal.planets.filter((p) => p.key !== 'Lilith').map((p) => ({ key: p.key, lon: p.lon, speed: 0 }))
+  const base: Item[] = natal.planets.filter((p) => p.key !== 'Lilith' && (natal.timeKnown || p.key !== 'Moon')).map((p) => ({ key: p.key, lon: p.lon, speed: 0 }))
   if (natal.asc) base.push({ key: 'Ascendant', lon: natal.asc.lon, speed: 0 }, { key: 'Midheaven', lon: natal.mc!.lon, speed: 0 })
   return findAspects(now, base, 0.25).filter((a) => a.name !== 'Quincunx')
 }
@@ -186,7 +196,7 @@ export function progressed(natal: WesternChart, at: Date): { sun: Placed; moon: 
   return { sun: placePoint('Sun', d), moon: placePoint('Moon', d), age }
 }
 
-/** Dates of Saturn and Jupiter returning to their natal places (to within a day). */
+/** Dates of Saturn and Jupiter returning to their natal places (to the minute). A planet that turns back near the place crosses it three times.. */
 export function returns(natal: WesternChart, body: 'Saturn' | 'Jupiter', fromYear: number, toYear: number): Date[] {
   const target = natal.planets.find((p) => p.key === body)!.lon
   const out: Date[] = []
@@ -196,8 +206,22 @@ export function returns(natal: WesternChart, body: 'Saturn' | 'Jupiter', fromYea
   let prev = norm(placePoint(body, new Date(t)).lon - target + 180) - 180
   for (t += step; t < end; t += step) {
     const cur = norm(placePoint(body, new Date(t)).lon - target + 180) - 180
-    if (Math.sign(cur) !== Math.sign(prev) && Math.abs(cur - prev) < 20) out.push(new Date(t))
+    if (Math.sign(cur) !== Math.sign(prev) && Math.abs(cur - prev) < 20) out.push(new Date(bisect(t - step, t, (x) => norm(pointLon(body, new Date(x)) - target + 180) >= 180)))
     prev = cur
   }
   return out
+}
+
+/** The solar return of a year: the moment the Sun comes back to its place at birth, within two days of the birthday. */
+export function solarReturn(natal: WesternChart, year: number): Date {
+  const target = natal.planets[0].lon
+  const near = Date.UTC(year, natal.utc.getUTCMonth(), natal.utc.getUTCDate(), natal.utc.getUTCHours())
+  const span = 3 * 86400000
+  return new Date(bisect(near - span, near + span, (x) => norm(pointLon('Sun', new Date(x)) - target + 180) >= 180))
+}
+
+/** The Moon's sign or, with no birth time on a day it changed sign, the two it may be. */
+export function moonSigns(c: WesternChart): Sign[] {
+  if (!c.moonRange || c.moonRange.from.sign === c.moonRange.to.sign) return [c.planets[1].sign]
+  return [c.moonRange.from.sign, c.moonRange.to.sign]
 }
