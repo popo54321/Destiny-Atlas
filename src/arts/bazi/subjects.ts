@@ -2,6 +2,8 @@
 // love, work, money, health and family.
 import { BRANCH_INFO, CONTROLS } from '../../core/ganzhi/index.ts'
 import { pick } from '../../i18n/lang.ts'
+import { peopleOf } from './people.ts'
+import { PEOPLE_WORDS } from './peopleWords.ts'
 import { BAZI_WORDS } from './words.ts'
 import { afterColon, easeOf, elementEase, reasons, section, termOf, two } from '../../systems/subjectRead.ts'
 import { settle, together } from '../../systems/subjectTone.ts'
@@ -39,15 +41,12 @@ const read: Read = (x, s, w) => {
     const uneven = c.analysis.elements.some((e) => e.percent < 8 || e.percent >= 30)
     return of('health', section(r, 'health').plain!.slice(0, -1), uneven ? 'mixed' : 'easy', w.habits(afterColon(b.advice.plainHabits([st.favourable[0]]))))
   }
-  const parts = (['month', 'hour'] as const).flatMap((key) => {
-    const p = c.pillars.find((q) => q.key === key)
-    if (!p?.stemTenGod) return []
-    const ease = elementEase(p.stemElement, st.favourable, st.unfavourable)
-    const line = key === 'month' ? w.parents : w.children
-    return [{ ease, say: line(ease, b.rolePlain[p.stemTenGod].theme), why: w.why.pillar(`${p.stem}${p.branch}`, p.stemTenGod, b.element[p.stemElement], ease) }]
-  })
-  const ease = together(parts.map((p) => p.ease))
-  return { say: parts.map((p) => p.say), ease, todo: ease === 'mixed' ? w.todo.family.mixed : w.baziDo.family[ease], term: '六親 · 宮位', why: [...parts.map((p) => p.why), ...reasons(section(r, 'family'))] }
+  // The people of the reading's family part (people.ts), so the two pages can't disagree. A partner is under love.
+  const pw = pick(PEOPLE_WORDS, x.lang)
+  const all = peopleOf(c, x.today)
+  const people = (['mother', 'father', 'children', 'siblings'] as const).flatMap((k) => all.filter((p) => p.key === k && p.tone !== 'none')).slice(0, 3)
+  const ease = together(people.map((p) => (p.tone === 'helps' ? 'easy' : p.tone === 'costs' ? 'care' : 'mixed')))
+  return { say: people.length ? people.map((p) => pw.brings(p)!) : [pw.quiet(['mother', 'father', 'siblings'])], ease, todo: ease === 'mixed' ? w.todo.family.mixed : w.baziDo.family[ease], term: '六親 · 宮位', why: reasons(section(r, 'family')) }
 }
 
 export const baziSubjects: ArtSubjects = { read }

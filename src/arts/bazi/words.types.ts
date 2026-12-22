@@ -214,7 +214,6 @@ export interface BaziWords {
     intro: string
     life: Record<PillarKey, string>
     bullet: (o: { key: PillarKey; stem: string; branch: string; god: TenGod; fromBranch: boolean; tone: 'supportive' | 'demanding' | 'neutral' }) => string
-    plainSplit: (areas: PillarKey[]) => string
     plainSupportive: (areas: PillarKey[]) => string
     plainDemanding: (areas: PillarKey[]) => string
   }

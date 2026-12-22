@@ -68,8 +68,8 @@ describe('the Short readings page', () => {
     const graph = 'Thai life graph'
     const weekdays = 'The Thai year’s lucky and unlucky weekdays'
     expect(folds().map((f) => f.querySelector('.fold-title')?.textContent)).toEqual([
-      'Thai seven numbers', ...(thai ? [graph] : []), 'Maya day count (Cholq’ij)', ...(thai ? [] : [graph]), 'The medieval moon book', 'The Moon when you were born', 'The Turkic animal year', 'The Akan birth weekday',
-      'Today in the medieval moon book', 'Good days in an old Greek poem', 'Medieval Europe’s unlucky dates', 'Today in the Maya day count', 'Today’s name in the Zoroastrian calendar', 'First sight of the new moon', 'The nine-day count of Bénin', 'The nights of the moon in Hawaiʻi', 'The old Chechen and Ingush week',
+      'Thai seven numbers', ...(thai ? [graph] : []), 'Maya day count (Cholq’ij)', ...(thai ? [] : [graph]), 'The medieval moon book', 'The Moon when you were born', 'The Turkic animal year', 'The Akan birth weekday', 'Your day in the Aztec day count',
+      'Today in the medieval moon book', 'Good days in an old Greek poem', 'Medieval Europe’s unlucky dates', 'Today in the Maya day count', 'Today’s name in the Zoroastrian calendar', 'First sight of the new moon', 'The nine-day count of Bénin', 'The nights of the moon in Hawaiʻi', 'The old Chechen and Ingush week', 'The ancient Egyptian book of days', 'Babylonian lucky days', 'The Eight Stars',
       ...(thai ? [weekdays] : []), 'Korea’s New Year fortune book', 'The Maya year, the same for everyone', 'Korea’s three careful years', ...(thai ? [] : [weekdays]),
     ])
     expect(folds()).toHaveLength(SMALL_ARTS.length)

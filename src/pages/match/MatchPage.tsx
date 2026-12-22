@@ -203,7 +203,8 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
   )
 }
 
-/** What the year holds for the two of them, in the art's own card (Nine Star Ki, ROADMAP J91). */
+const TONE_CLASS = { favourable: 'good', mixed: 'mixed', challenging: 'hard' } as const
+/** What the year, or the years ahead, hold for the two of them, in the art's own card (Nine Star Ki, ROADMAP J91; Bazi, J83). */
 function NowPart({ now }: { now: MatchNow }) {
   return (
     <section>
@@ -219,6 +220,32 @@ function NowPart({ now }: { now: MatchNow }) {
           ))}
         </div>
       ))}
+      {now.table && (
+        <details className="small mt-tech">
+          <summary>{now.table.title}</summary>
+          <table className="table mt-years-two">
+            <thead>
+              <tr>
+                {now.table.head.map((h, i) => (
+                  <th key={i} scope="col">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {now.table.rows.map((r) => (
+                <tr key={r.year}>
+                  <th scope="row">{r.year}</th>
+                  {r.marks.map((x, i) => (
+                    <td key={i}>
+                      <span className={`mt-tone ${TONE_CLASS[x.tone]}`}>{x.text}</span>
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </details>
+      )}
       <p className="small muted">
         {now.basis} ({now.term})
       </p>

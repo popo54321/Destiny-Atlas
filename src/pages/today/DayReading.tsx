@@ -24,7 +24,7 @@ import { dayCard } from './shareCard.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { useLens } from '../../shared/lens/lens.ts'
 import NoSlot from '../../shared/lens/NoSlot.tsx'
-import { ARTS, noneHas } from '../../arts/registry.ts'
+import { noneHas } from '../../arts/registry.ts'
 import { EachOnItsOwn } from '../../shared/lens/LensSwitch.tsx'
 import { FAMILIES, familyOf, groupOfArt } from '../../systems/groups.ts'
 import { combinedSlots, nextGood, slotAt } from './today.ts'
@@ -42,7 +42,7 @@ import { useClock } from './useClock.ts'
 import DayControls from './DayControls.tsx'
 import DayVerdict from './DayVerdict.tsx'
 import DayOwn from './DayOwn.tsx'
-import { dailyOf } from './daily.ts'
+import { dailyArt, dailyOf } from './daily.ts'
 import DayLuck from './DayLuck.tsx'
 import SetOut from './SetOut.tsx'
 import MoonRhyme from './MoonRhyme.tsx'
@@ -124,9 +124,9 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
   const fileFrom = minute ?? (iso > now.placeIso ? -1 : 1440)
   const events = todayEvents(date, combinedSlots(fileArts, 'en', hourOpts), fileFrom, fileArts, { purpose, place, name: who && person ? who.name : undefined, waking })
 
-  // The person's own day (ROADMAP J75), as on Home. With several arts apart, the first that has a daily reading of its own gives it.
+  // The person's own day (ROADMAP J75), as on Home. With several arts apart, one of those with a daily reading of its own gives it.
   const when = live ? 'today' : iso === isoOf(addDays(now.date, 1)) ? 'tomorrow' : 'other'
-  const personal = arts.find((a) => ARTS[a.art].daily)?.art
+  const personal = dailyArt(arts.map((a) => a.art))
   const ownDay = (named: boolean) => {
     const daily = oneAnswer ? dailyOf(whole) : personal && person ? dailyOf(answerOfOne(whole, personal, own)) : null
     return daily && <DayOwn daily={daily} iso={iso} when={when} lang={lang} named={named} best={oneAnswer ? solo : true} />

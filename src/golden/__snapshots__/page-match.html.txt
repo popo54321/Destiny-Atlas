@@ -281,11 +281,162 @@
 </div>
 </section>
 <section>
+<h4 class="mt-sub">The next twelve years for the two of you</h4>
+<p class="small">Each year is read in both birth charts. Use the good ones for big plans. None of it is a promise, and the score above doesn’t change.</p>
+<div class="mt-now">
+<b class="small">Good for both</b>
+<p class="small">2035: a good year to marry, buy a home or start something together.</p>
+<p class="small">You needn’t wait: 2031 is easy enough for both, and a well chosen day helps too.</p>
+</div>
+<div class="mt-now">
+<b class="small">Love comes up for both</b>
+<p class="small">2031 and 2034: make time for a trip or a big step together.</p>
+</div>
+<div class="mt-now">
+<b class="small">Go easy together</b>
+<p class="small">2029 asks care of you both. Leave big loans until 2031, which is lighter.</p>
+</div>
+<div class="mt-now">
+<b class="small">If you are choosing a wedding date</b>
+<p class="small">London 1987, born in the year of the Rabbit: month 1 (23 Jan 2031 to 20 Feb 2031), or month 7 (18 Aug 2031 to 16 Sep 2031).</p>
+<p class="small">These months are a Chinese family custom. The Qing court’s own scholars called it baseless, so don’t let it stop you.</p>
+<p class="small">The button “Find a wedding day for both of you” on this page checks each day and hour against both charts.</p>
+</div>
+<details class="small mt-tech">
+<summary>See all twelve years</summary>
+<table class="table mt-years-two">
+<thead>
+<tr>
+<th scope="col">Year</th>
+<th scope="col">Po</th>
+<th scope="col">London 1987</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">2027</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2028</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2029</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2030</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2031</th>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2032</th>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2033</th>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2034</th>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2035</th>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2036</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2037</th>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2038</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+</tbody>
+</table>
+</details>
+<p class="small muted">A year runs from about 4 February to the next, and is read with the ten years each of you is in. Which years to call good is worked out by this app’s own points.<!-- --> (<!-- -->流年 · 大運<!-- -->)</p>
+</section>
+<section>
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
 <span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">At home and in private, you neither help nor get in each other’s way, so habits are yours to make.<span class="muted mt-term">day branches 未 + 辰: no link, spouse palace 夫妻宮</span>
+</span>
+</li>
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">You may have noticed each other quickly.<span class="muted mt-term">One’s birth day or year is the other’s Peach Blossom (桃花).</span>
 </span>
 </li>
 </ul>
@@ -301,6 +452,7 @@
 <li>Po&#x27;s chart is rich in Earth 土, which London 1987&#x27;s chart already has too much of: London 1987 can feel crowded or drained.</li>
 <li>Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.</li>
 <li>Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.</li>
+<li>Peach Blossom 桃花 across the two charts: a quick attraction. It adds no points.</li>
 </ul>
 </details>
 <div class="ask-ai">
@@ -1265,11 +1417,162 @@
 </div>
 </section>
 <section>
+<h4 class="mt-sub">The next twelve years for the two of you</h4>
+<p class="small">Each year is read in both birth charts. Use the good ones for big plans. None of it is a promise, and the score above doesn’t change.</p>
+<div class="mt-now">
+<b class="small">Good for both</b>
+<p class="small">2035: a good year to marry, buy a home or start something together.</p>
+<p class="small">You needn’t wait: 2031 is easy enough for both, and a well chosen day helps too.</p>
+</div>
+<div class="mt-now">
+<b class="small">Love comes up for both</b>
+<p class="small">2031 and 2034: make time for a trip or a big step together.</p>
+</div>
+<div class="mt-now">
+<b class="small">Go easy together</b>
+<p class="small">2029 asks care of you both. Leave big loans until 2031, which is lighter.</p>
+</div>
+<div class="mt-now">
+<b class="small">If you are choosing a wedding date</b>
+<p class="small">London 1987, born in the year of the Rabbit: month 1 (23 Jan 2031 to 20 Feb 2031), or month 7 (18 Aug 2031 to 16 Sep 2031).</p>
+<p class="small">These months are a Chinese family custom. The Qing court’s own scholars called it baseless, so don’t let it stop you.</p>
+<p class="small">The button “Find a wedding day for both of you” on this page checks each day and hour against both charts.</p>
+</div>
+<details class="small mt-tech">
+<summary>See all twelve years</summary>
+<table class="table mt-years-two">
+<thead>
+<tr>
+<th scope="col">Year</th>
+<th scope="col">Po</th>
+<th scope="col">London 1987</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">2027</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2028</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2029</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2030</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2031</th>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2032</th>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2033</th>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2034</th>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2035</th>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2036</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2037</th>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+<td>
+<span class="mt-tone good">good</span>
+</td>
+</tr>
+<tr>
+<th scope="row">2038</th>
+<td>
+<span class="mt-tone hard">needs care</span>
+</td>
+<td>
+<span class="mt-tone mixed">mixed</span>
+</td>
+</tr>
+</tbody>
+</table>
+</details>
+<p class="small muted">A year runs from about 4 February to the next, and is read with the ten years each of you is in. Which years to call good is worked out by this app’s own points.<!-- --> (<!-- -->流年 · 大運<!-- -->)</p>
+</section>
+<section>
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
 <span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">At home and in private, you neither help nor get in each other’s way, so habits are yours to make.<span class="muted mt-term">day branches 未 + 辰: no link, spouse palace 夫妻宮</span>
+</span>
+</li>
+<li class="note">
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
+<span class="small">You may have noticed each other quickly.<span class="muted mt-term">One’s birth day or year is the other’s Peach Blossom (桃花).</span>
 </span>
 </li>
 </ul>
@@ -1285,6 +1588,7 @@
 <li>Po&#x27;s chart is rich in Earth 土, which London 1987&#x27;s chart already has too much of: London 1987 can feel crowded or drained.</li>
 <li>Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.</li>
 <li>Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.</li>
+<li>Peach Blossom 桃花 across the two charts: a quick attraction. It adds no points.</li>
 </ul>
 </details>
 <div class="ask-ai">

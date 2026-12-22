@@ -751,13 +751,12 @@ export const TH: BaziWords = {
     plainNote: 'นี่เป็นความเชื่อตามตำรา ไม่ใช่คำแนะนำทางการแพทย์ กินนอนให้เป็นเวลาและตรวจสุขภาพเป็นประจำสำคัญที่สุด',
   },
   family: {
-    title: 'ครอบครัวและช่วงวัยของชีวิต',
-    plainTitle: 'ครอบครัวและช่วงวัยของชีวิต',
+    title: 'คนในครอบครัวและช่วงวัยของชีวิต',
+    plainTitle: 'คนในครอบครัวและช่วงวัยของชีวิต',
     intro: 'แต่ละเสาคือช่วงหนึ่งของชีวิต เทพบนเสานั้นบอกว่าช่วงนั้นเป็นอย่างไร',
     life: FAMILY_LIFE,
     bullet: (o) =>
       `เสา${P[o.key]} ${o.stem}${o.branch} (${FAMILY_LIFE[o.key]}): ${god(o.god)}${o.fromBranch ? ' (จากกิ่งดิน)' : ''} ${o.tone === 'supportive' ? 'ดี' : o.tone === 'demanding' ? 'ต้องระวัง' : 'เป็นกลาง'} เรื่อง${THEME[o.god].short}เด่นในช่วงนี้`,
-    plainSplit: (areas) => `คำทำนายแบ่งชีวิตเป็น ${areas.length} ช่วง คือ ${list(areas.map((k) => AREA_PLAIN[k]))}`,
     plainSupportive: (areas) => (areas.length ? `ช่วงที่หนุนคุณมากที่สุด: ${list(areas.map((k) => AREA_PLAIN[k]))}` : 'ทุกช่วงต้องขยันแล้วจะได้ผล'),
     plainDemanding: (areas) => (areas.length ? `ช่วงที่ต้องใช้ความอดทนมากกว่าช่วงอื่น: ${list(areas.map((k) => AREA_PLAIN[k]))} แต่ก็เป็นช่วงที่ได้เรียนรู้มากที่สุด` : 'ไม่มีช่วงไหนต้องเหนื่อยเป็นพิเศษ'),
   },

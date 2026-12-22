@@ -12,6 +12,48 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Four old arts rebuilt from their books',
+      notes: [
+        'Short readings now has the ancient Egyptian book of days, which says whether the morning, midday and evening are good, and the Babylonian list of lucky days with the work each month suits.',
+        'The Eight Stars, from the old Turkic astrologers, tell you which direction to keep behind you when you set out.',
+        'The Aztec day count tells you if you were born on a lucky day, and which day families waited for if not.',
+      ],
+    },
+    th: {
+      title: 'ศาสตร์โบราณอีก 4 เรื่องจากตำราเก่า',
+      notes: [
+        'หน้าคำทำนายสั้นๆ มีตำราวันดีของอียิปต์โบราณที่บอกว่าช่วงเช้า กลางวัน หรือเย็นดี และรายชื่อวันดีของชาวบาบิโลน พร้อมงานที่เหมาะกับแต่ละเดือน',
+        'ดาวแปดดวงของชาวเติร์กบอกว่าเวลาออกเดินทางวันนี้ควรหันหลังให้ทิศไหน',
+        'การนับวันของชาวแอซเท็กบอกว่าคุณเกิดในวันดีไหม และถ้าไม่ใช่ พ่อแม่สมัยนั้นจะรอวันไหน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Chinese astrology: which years, the people around you, and couples',
+      notes: [
+        'Your Chinese reading now says which of the next twelve years suit love, money, work, study and moving, why, and what to do in them.',
+        'It has a few lines on your mother, father, brothers and sisters, partner and children: what each tie brings and how to get on.',
+        'With Chinese astrology chosen, Home and Today give a sentence of your own for the day, its best use, and the reasons for money, work and love. Some of those three marks may differ from before; the mark for the whole day is the same.',
+        'Compatibility for couples shows your next twelve years side by side, the years good for both, and the months a Chinese family picks for the bride. The score hasn’t changed.',
+        'Under Readings by subject, the Chinese line on family is new, so its mark may change for some people.',
+      ],
+    },
+    th: {
+      title: 'ดวงจีน: ปีไหนเด่นเรื่องอะไร คนรอบตัว และดวงคู่',
+      notes: [
+        'ดวงจีนบอกแล้วว่าใน 12 ปีข้างหน้า ปีไหนเด่นเรื่องความรัก เงิน งาน การเรียน และการย้ายที่ เพราะอะไร และน่าทำอะไร',
+        'มีเรื่องแม่ พ่อ พี่น้อง แฟน และลูก บอกว่าแต่ละคนช่วยคุณเรื่องไหน และอยู่ด้วยกันอย่างไรให้ดี',
+        'ถ้าเลือกดวงจีน หน้าแรกและหน้าวันนี้จะมีคำทำนายของคุณเอง พร้อมสิ่งที่เหมาะจะทำ และเหตุผลเรื่องเงิน งาน และความรัก ผลของ 3 เรื่องนี้อาจต่างจากเดิม ส่วนผลของทั้งวันยังเหมือนเดิม',
+        'ดวงคู่ของแฟนหรือคู่ชีวิต ดู 12 ปีข้างหน้าของทั้งสองคนเทียบกันได้ มีปีที่ดีกับทั้งคู่ และเดือนแต่งงานตามธรรมเนียมจีน คะแนนยังเท่าเดิม',
+        'หน้าดูทีละเรื่อง ส่วนครอบครัวของดวงจีนเขียนใหม่ ผลของบางคนจึงอาจเปลี่ยน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Thai readings made to share',
       notes: [
         'Thai seven numbers now has all nine rows, with what each box and total means.',

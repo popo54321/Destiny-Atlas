@@ -2038,3 +2038,37 @@ Rules: `docs/world-2026/core/thai.md`, part 6, rules 8, 9 and 10.
 - **Registry:** `life-graph` and `year-weekdays` stand after the first three entries, so with everything chosen Readings and Year ahead show the same small arts as before.
 
 Nothing here needs a new Android version.
+
+## Bazi: when, the people in the chart, and couples (J83, added 22 December 2026)
+
+Research: `docs/world-2026/core/bazi.md`, section 10, jobs 6, 9 and 10. The signs are from the books; counting them, and every threshold, is our own setting.
+
+**When (`src/arts/bazi/when.ts`, words in `whenWords.ts`).** `whenAll(chart, today)` reads the next twelve years with `meetYear` (J81) and looks for the signs of each subject. Two signs in a year that isn't hard are `strong`, one is `open`, and any in a hard year is `slow`. A `slow` year is shown only when a subject has nothing better, with words for going slowly; the details list every year. Under 90 days from 立春, the count starts with the next year (`firstYear`). Money, work and study signs ask first whether that side helps the chart, so the advice can't argue with J70. The exceptions are the lookup stars (祿, 將星, 文昌), as in the research. Under 18: study only.
+- Children are left out of "when" on purpose. The research offers "a good time for family plans", but a year for it is too close to saying whether someone will have a child.
+- `starBranches` in `stars.ts` gives the branches of a star for a birth, for any coming year or day. Use it for nobleman, 桃花, 驛馬 and the rest; don't copy the tables.
+
+**The people (`people.ts`, `peopleWords.ts`).** Each has a place (a pillar) and a star. Three facts: is the star there (a visible stem before a hidden one), does its element help, does the place clash or link (both together count as calm). People whose star isn't in the chart share one line that says it means nothing about them. The sentences must also hold for someone whose parent has died or who has no partner or children. `when.test.ts` reads 300 charts in both languages for words about illness, death, parting and numbers of children. Partner and children are left out under 18.
+- They are the rows of the reading's `family` part. The line "your reading splits life into 4 parts" is gone, and the stages of life leave out the day pillar, since the partner has a line of their own.
+- Readings by subject, Family, uses the same people (up to three), so the two pages agree. Its mark can differ from before for some people.
+- Grandparents have a place and no star, so they have no row; the year pillar's line in the details speaks of them.
+
+**The day (`daily.ts`, `dailyTexts.ts`).** Bazi fills the J75 frame: the sentence comes from the day's stem as a side of life that helps or costs this chart, the best use from the person's own stars on the day's branch (or a clash with the birth day), and the rows from both. The month's pillar only breaks a tie. It never moves the day's grade. No text says "today".
+- `dailyArt` in `src/pages/today/daily.ts` picks who gives the sentence when several arts answer together: Thai when it is there, as before, or else the first that can. Without it Bazi would have taken over from Thai, because it stands first in the order.
+
+**Couples (`couple.ts`, `coupleWords.ts`).** For "partner or marriage" and two people of 18 or over, `baziMatch` fills `ArtMatch.now` (J91's place), with the new optional `table` for all twelve years. It moves no score. When the best year is some way off, it names a sooner one that isn't hard for either. The wedding months are `brideMonths` (J82), told as a custom. For the day and hours it points to Good days for two, whose shared hours already leave out those that clash with either person's birth day or year. 桃花 across the charts is a note with no weight.
+- The other person's helping elements and the link between birth days (job 10, rule 2) were already points of the match, so they aren't said twice.
+
+**Shared with J88:** `rows` in `ReadingSection`, with its drawing, its style and its check, is the same change line for line in both branches.
+
+## Four old arts rebuilt from their books (J109, added 22 December 2026)
+
+Research: `docs/world-2026/arts/egypt/`, `aztec/`, `babylon/` and `eightstars/`, one `rules.md` each. They override the gap files where they differ. Each art is one rules file in `src/sections/small/`, one card in `src/pages/small/` that holds its own words, and one entry at the end of `SMALL_ARTS`. None joins Good days or the combined answer. Card tests are in `src/pages/small/j109.test.tsx`.
+
+| Entry | Rules file | Watch for |
+|---|---|---|
+| `egypt-days` (today) | `egypt.ts` | Two papyri. Nine days on which they are opposite have no verdict, 21 are lost, 34 come from the second papyrus alone. The year starts on 11 or 12 September: our choice, and the card says so. `LINES` leaves out births, death, illness, women to avoid and gods at war. A test holds every line to the day's marks. Never mention a church in connection with the calendar |
+| `aztec-day` (birth) | `aztec.ts` | Uses `mayaDay` for the arithmetic, since Caso's match falls on the same days; the meanings are never shared. A poor day always comes with the day families waited for, or with the book's own answer when its group has none. Miquiztli ("death") never shows without the line that it is only a name. No couple's match: it isn't Nahua |
+| `babylon-days` (today) | `babylon.ts` | A day off the list is "not listed", never bad. The month starts when the young moon could be seen from Babylon; the year at the first month to begin on or after the March equinox (both our choice). The thirteenth month gets no verdict. `A.Seasons` misreads years 0 to 99, so don't use the file for those |
+| `eight-stars` (today) | `eightStars.ts` | An imagined star, one direction a day. Never "don't travel": the card always gives another way to set off. Days 9 and 10 of the round have no direction but keep their own advice (no digging or planting; no climbing or building). Day 1 is the new moon's own day only if it falls before midday by the device's clock |
+
+`abrahamic.test.ts` reads source titles too: Christian Leitz had to be written "C. Leitz".

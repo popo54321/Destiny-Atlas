@@ -176,3 +176,18 @@ export function kongWang(stem: Stem, branch: Branch): [Branch, Branch] {
   const xunStart = (b - s + 12) % 12 // branch paired with 甲 in this decade
   return [BRANCHES[(xunStart + 10) % 12], BRANCHES[(xunStart + 11) % 12]]
 }
+
+// ---------- The same stars in a coming year or day (J83) ----------
+
+/** The branches that carry a star for this birth. Looked up from the same pillars as at birth. */
+export function starBranches(zh: '桃花' | '驛馬' | '將星' | '紅鸞' | '天喜' | '文昌' | '天乙貴人' | '祿神', pillars: SimplePillar[]): Branch[] {
+  const day = pillars.find((p) => p.key === 'day')!
+  const year = pillars.find((p) => p.key === 'year')!
+  if (zh === '祿神') return [LU[day.stem] as Branch]
+  if (zh === '文昌' || zh === '天乙貴人') return [...new Set([day, year].flatMap((p) => [...(zh === '文昌' ? WENCHANG : NOBLEMAN)[p.stem]]))] as Branch[]
+  if (zh === '紅鸞' || zh === '天喜') {
+    const phoenix = (15 - BRANCHES.indexOf(year.branch)) % 12
+    return [BRANCHES[(phoenix + (zh === '天喜' ? 6 : 0)) % 12]]
+  }
+  return [...new Set([year, day].map((p) => BY_TRINE[zh][TRINE[p.branch]]))]
+}
