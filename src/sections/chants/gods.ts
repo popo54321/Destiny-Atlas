@@ -20,7 +20,7 @@ export const GOD_CHANTS: Chant[] = [
     names: b('Thao Wessuwan, king of the giants', 'ท้าวเวสสุวรรณ'),
     about: b('For protection from bad things, and for work and money.', 'ขอให้คุ้มครองจากสิ่งไม่ดี และขอเรื่องการงานการเงิน'),
     namo: true,
-    rounds: b('3, 7 or 9 times. Nine is the usual number.', '3, 7 หรือ 9 จบ ปกติสวด 9 จบ'),
+    rounds: b('3, 7 or 9 times. Nine is the usual number.', '3 7 หรือ 9 จบ ปกติสวด 9 จบ'),
     when: b('In front of his image, at a temple or at home.', 'ต่อหน้าองค์ท่าน ที่วัดหรือที่บ้าน'),
     prepare: [b('9 sticks of incense and 9 roses. Red roses are the usual choice.', 'ธูป 9 ดอก กุหลาบ 9 ดอก ปกติใช้สีแดง')],
     parts: [
@@ -45,7 +45,7 @@ export const GOD_CHANTS: Chant[] = [
     names: b('Ganesha', 'พระพิฆเนศ'),
     about: b('For a new start, work, study and the arts.', 'ขอเรื่องเริ่มต้นสิ่งใหม่ การงาน การเรียน และงานศิลปะ'),
     namo: false,
-    rounds: b('3, 5, 7 or 9 times.', '3, 5, 7 หรือ 9 จบ'),
+    rounds: b('3, 5, 7 or 9 times.', '3 5 7 หรือ 9 จบ'),
     when: b('Any day. Many people begin on a Tuesday or a Thursday. Hindus greet Ganesha before the other gods.', 'วันไหนก็ได้ หลายคนเริ่มวันอังคารหรือวันพฤหัสบดี ถ้าไหว้เทพหลายองค์ ให้ไหว้ท่านก่อน'),
     prepare: [b('Flowers, fruit such as banana, sugar cane or mango, milk or water, and sweets. Incense: any number, 9 is common.', 'ดอกไม้ ผลไม้ เช่น กล้วย อ้อย มะม่วง นมหรือน้ำ และขนมหวาน ธูปกี่ดอกก็ได้ ปกติใช้ 9 ดอก'), NO_MEAT],
     parts: [
@@ -77,7 +77,7 @@ export const GOD_CHANTS: Chant[] = [
         title: THAI_VERSION,
         text: 'โอม พระลักษมี อิตถีเทวะ เมตตัญจะ มหาลาโภ\nทุติยัมปิ พระลักษมี อิตถีเทวะ เมตตัญจะ มหาลาโภ\nตะติยัมปิ พระลักษมี อิตถีเทวะ เมตตัญจะ มหาลาโภ',
         sound: 'om phra lak-sa-mi it-thi-the-wa met-tan-ja ma-ha-la-pho\nthu-ti-yam-pi phra lak-sa-mi it-thi-the-wa met-tan-ja ma-ha-la-pho\nta-ti-yam-pi phra lak-sa-mi it-thi-the-wa met-tan-ja ma-ha-la-pho',
-        means: b('Goddess Lakshmi, may I have kindness and great good fortune. Said a second and a third time.', 'พระแม่ลักษมีผู้เป็นเทวี ขอประทานเมตตาและลาภใหญ่ ว่าซ้ำเป็นครั้งที่ 2 และครั้งที่ 3'),
+        means: b('Goddess Lakshmi, may I have kindness and great good fortune. Said a second and a third time.', 'ขอพระแม่ลักษมีประทานเมตตาและลาภใหญ่ ว่าซ้ำเป็นครั้งที่ 2 และครั้งที่ 3'),
       },
     ],
     places: ['lakshmi-shrine-gaysorn-village', 'lakshmi-shrine-central-ladprao', 'wat-phai-ngoen-chotanaram'],
@@ -169,7 +169,7 @@ export const GOD_CHANTS: Chant[] = [
     how: [
       b('Face north-west.', 'หันหน้าไปทางทิศตะวันตกเฉียงเหนือ'),
       b('Light the incense, say the Namo three times, then the prayer.', 'จุดธูปเทียน ตั้งนะโม 3 จบ แล้วสวด'),
-      b('When the incense is nearly out, ask for the food back and eat it.', 'พอธูปใกล้หมด ลาของไหว้มารับประทานได้'),
+      b('When the incense is nearly out, ask for the food back and eat it.', 'พอธูปใกล้หมด ลาของไหว้มากินได้'),
     ],
     parts: [
       {
@@ -203,7 +203,7 @@ export const GOD_CHANTS: Chant[] = [
     names: b('Cai Shen, Chinese god of wealth', 'ไฉ่ซิงเอี๊ย เทพเจ้าแห่งโชคลาภ'),
     about: b('For money and good luck, above all on Chinese New Year’s Eve night.', 'ขอเรื่องเงินทองและโชคลาภ โดยเฉพาะคืนก่อนวันตรุษจีน'),
     namo: true,
-    rounds: b('3, 5, 9, 12 or 13 times, as you like.', '3, 5, 9, 12 หรือ 13 จบ ตามสะดวก'),
+    rounds: b('3, 5, 9, 12 or 13 times, as you like.', '3 5 9 12 หรือ 13 จบ ตามสะดวก'),
     when: b('The night Chinese New Year begins. The best hour and direction change every year; in 2026 it was 11 pm to 1 am.', 'คืนเข้าวันตรุษจีน เวลาและทิศเปลี่ยนไปทุกปี ปี พ.ศ. 2569 คือ 23:00 ถึง 01:00 น.'),
     prepare: [b('3 sticks of incense, a pair of red candles, a pair of vases of fresh flowers, water, fruit and vegetarian food.', 'ธูป 3 ดอก เทียนแดง 1 คู่ แจกันดอกไม้สด 1 คู่ น้ำ ผลไม้ และอาหารเจ')],
     parts: [
@@ -221,12 +221,12 @@ export const GOD_CHANTS: Chant[] = [
     icon: '🍊',
     group: 'steps',
     names: b('Asking to take the offerings back', 'ลาของไหว้'),
-    about: b('Said before you take the food home and eat it.', 'กล่าวก่อนนำของไหว้กลับมารับประทาน'),
+    about: b('Said before you take the food home and eat it.', 'กล่าวก่อนนำของไหว้กลับมากิน'),
     namo: true,
     rounds: b('Once.', '1 จบ'),
     when: b('When the incense is nearly out.', 'ตอนธูปใกล้หมด'),
     parts: [{ text: 'เสสัง มังคะลัง ยาจามิ', means: b('I ask for what is left, as a blessing.', 'ขอของที่เหลือนี้เพื่อเป็นมงคล') }],
-    notes: [b('Food given to keep a vow is different: by old custom you don’t eat it yourself.', 'ของแก้บนต่างออกไป โบราณถือว่าไม่ควรรับประทานเอง')],
+    notes: [b('Food given to keep a vow is different: by old custom you don’t eat it yourself.', 'ของแก้บนต่างออกไป โบราณถือว่าไม่ควรกินเอง')],
     places: [],
     sources: [SRC.aiKhaiWongnai, SRC.rahuThairath],
   },

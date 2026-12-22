@@ -18,7 +18,7 @@ export const ART_PLAIN: Record<ArtId, Tr> = {
   },
   ninestar: {
     en: 'The Japanese almanac: the six-day cycle of lucky and unlucky days printed on Japanese calendars, and its special lucky days and days to avoid. With your birth details it also checks how the day’s energy meets yours and which directions are lucky for you.',
-    th: 'ใช้ปฏิทินญี่ปุ่น ดูรอบหกวันที่พิมพ์ไว้ในปฏิทินญี่ปุ่น วันดีพิเศษ และวันที่ควรเลี่ยง ถ้ามีข้อมูลวันเกิด จะดูว่าพลังของวันเข้ากับคุณไหม และทิศไหนดีกับคุณ',
+    th: 'ใช้ปฏิทินญี่ปุ่น ดูรอบหกวันที่พิมพ์ไว้ในปฏิทินญี่ปุ่น วันดีพิเศษ และวันที่ควรเลี่ยง ถ้ามีข้อมูลวันเกิด จะดูว่าวันนั้นเข้ากับคุณไหม และทิศไหนดีกับคุณ',
   },
   saju: {
     en: 'The Korean almanac: days free of the wandering spirit (the classic moving days), the 12-day cycle of what each day is good for, clashes with your birth day and year, leap-month customs, your three hard years and Korean holidays.',
@@ -26,7 +26,7 @@ export const ART_PLAIN: Record<ArtId, Tr> = {
   },
   numerology: {
     en: 'Adds up the date and your birth date to give your number for the day, and checks it against what you plan (1 starts, 2 partnerships, 3 launches, 4 contracts and steady work, 5 travel and change, 6 home, marriage and moving, 7 study and healing, 8 money and business, 9 endings). Everyone’s number for the day counts for half. Numerology has no hours.',
-    th: 'บวกเลขวันที่กับวันเกิดของคุณเป็นเลขประจำวันของคุณ แล้วเทียบกับเรื่องที่จะทำ (1 เริ่มต้น 2 หุ้นส่วนและคู่ 3 เปิดตัว 4 สัญญาและงานที่ต้องสม่ำเสมอ 5 เดินทางและเปลี่ยนแปลง 6 บ้าน แต่งงาน และย้ายบ้าน 7 เรียนและรักษาตัว 8 เงินและธุรกิจ 9 ปิดเรื่องเก่า) เลขประจำวันของทุกคนนับครึ่งเดียว ศาสตร์ตัวเลขไม่แบ่งชั่วโมง',
+    th: 'บวกเลขวันที่กับวันเกิดของคุณเป็นเลขประจำวันของคุณ แล้วเทียบกับเรื่องที่จะทำ (1 เริ่มต้น 2 หุ้นส่วนและคู่ 3 เปิดตัว 4 สัญญาและงานที่ต้องสม่ำเสมอ 5 เดินทางและเปลี่ยนแปลง 6 บ้าน แต่งงาน และย้ายบ้าน 7 เรียนและรักษาตัว 8 เงินและธุรกิจ 9 ปิดเรื่องเก่า) เลขประจำวันของทุกคนนับครึ่งเดียว เลขศาสตร์ไม่แบ่งชั่วโมง',
   },
   flyingstars: {
     en: 'Feng shui day choosing: the day’s star, the 12-day cycle, days that clash with the year or month, and the directions with bad stars this year and month, which matter most when you move or build.',
@@ -65,6 +65,6 @@ const ART_METHOD_TH: Record<ArtId, string> = {
   numerology: 'ดูเลขวันส่วนตัวของคุณเทียบกับเรื่องที่จะทำ (1 เริ่มต้น 2 หุ้นส่วนและคู่ 3 เปิดตัว 4 สัญญาและงานที่ต้องสม่ำเสมอ 5 เดินทางและเปลี่ยนแปลง 6 บ้าน แต่งงาน และย้ายบ้าน 7 เรียนและรักษาตัว 8 เงินและธุรกิจ 9 ปิดฉากเรื่องเก่า) แล้วดูเลขวันสากล โดยมีเลขปีและเลขเดือนส่วนตัวเป็นพื้นหลัง เลขศาสตร์ไม่แบ่งชั่วโมงของวัน',
   flyingstars: 'เลือกวันแบบฮวงจุ้ย: ดาวเหินประจำวัน เจ้าวัน วันปะทะปีและปะทะเดือน และทิศที่ 五黃 (ห้าเหลือง) 二黑 (สองดำ) 三煞 (สามสังหาร) และทิศปะทะของปีกับเดือนนี้อยู่ ซึ่งสำคัญที่สุดเวลาย้ายบ้านและก่อสร้าง',
   ziwei: 'จื่อเวยโต้วซู่: ดูตำหนักที่วันนั้นตกอยู่ (流日) และ 四化 ของก้านวัน เทียบกับตำหนักที่ดูแลเรื่องนั้น แล้วหายาม (流時) ที่ส่องตำหนักนั้นได้ดีที่สุด ต้องมีเวลาเกิด',
-  vedic: 'มุหูรตะแบบฮินดู: ดิถี (วันทางจันทรคติ) นักษัตรที่เหมาะกับเรื่องนั้น วันในสัปดาห์ โยคะและกรณะ (เลี่ยงวิษฏิ หรือภัทรา) ตาราพละและจันทรพละเทียบกับดวงจันทร์ตอนเกิดของคุณ ช่วงฤดูที่ห้ามแต่งงานและขึ้นบ้านใหม่ และช่วงเวลาที่พ้นราหูกาล',
+  vedic: 'มุหูรตะแบบอินเดีย: ดิถี (วันทางจันทรคติ) นักษัตรที่เหมาะกับเรื่องนั้น วันในสัปดาห์ โยคะและกรณะ (เลี่ยงวิษฏิ หรือภัทรา) ตาราพละและจันทรพละเทียบกับดวงจันทร์ตอนเกิดของคุณ ช่วงฤดูที่ห้ามแต่งงานและขึ้นบ้านใหม่ และช่วงเวลาที่พ้นราหูกาล',
 }
 export const artMethod = (a: ArtId, lang: Lang) => (lang === 'th' ? ART_METHOD_TH[a] : ART_METHOD[a])

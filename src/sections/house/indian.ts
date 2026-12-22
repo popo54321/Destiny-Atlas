@@ -13,7 +13,7 @@ export const INDIAN_TIPS: readonly HouseTip[] = [
     summary: b('Kitchen south-east, main bedroom south-west, prayer corner north-east. Few homes fit it all, and its teachers say that is no reason to leave one.', 'ห้องครัวทางตะวันออกเฉียงใต้ ห้องนอนใหญ่ทางตะวันตกเฉียงใต้ มุมไหว้พระทางตะวันออกเฉียงเหนือ บ้านที่ครบทุกข้อหายาก และอาจารย์วาสตุเองก็บอกว่าไม่ต้องย้ายหนี'),
     belief: b(
       'Vastu is India’s old art of building. Seen from the middle of the home, it gives the south-east to fire and cooking, the south-west to rest and heavy things, and the north-east to light, water and prayer. The middle is kept open. Vastu guides agree on these, and disagree on the rest, such as a door or a toilet in the south.',
-      'วาสตุเป็นศาสตร์สร้างบ้านเก่าแก่ของอินเดีย เมื่อมองจากกลางบ้าน ทางตะวันออกเฉียงใต้เป็นของไฟและการทำอาหาร ทางตะวันตกเฉียงใต้เป็นที่พักผ่อนและวางของหนัก ทางตะวันออกเฉียงเหนือเป็นที่ของแสง น้ำ และการไหว้พระ ส่วนกลางบ้านเว้นให้โล่ง ตำราวาสตุเห็นตรงกันในข้อเหล่านี้ แต่เรื่องอื่นยังเห็นต่างกัน เช่น ประตูหรือห้องน้ำทางทิศใต้',
+      'วาสตุเป็นศาสตร์สร้างบ้านเก่าแก่ของอินเดีย เมื่อมองจากกลางบ้าน ทางตะวันออกเฉียงใต้เป็นด้านของไฟและการทำอาหาร ทางตะวันตกเฉียงใต้เป็นที่พักผ่อนและวางของหนัก ทางตะวันออกเฉียงเหนือเป็นที่ของแสง น้ำ และการไหว้พระ ส่วนกลางบ้านเว้นให้โล่ง ตำราวาสตุเห็นตรงกันในข้อเหล่านี้ แต่เรื่องอื่นยังเห็นต่างกัน เช่น ประตูหรือห้องน้ำทางทิศใต้',
     ),
     doThis: [
       b('If you can choose a bedroom, try the south-west one.', 'ถ้าเลือกห้องนอนได้ ลองห้องทางตะวันตกเฉียงใต้'),
@@ -30,7 +30,7 @@ export const INDIAN_TIPS: readonly HouseTip[] = [
     tradition: 'indian',
     topic: 'kitchen',
     summary: b('South-east is the fire side, so the kitchen goes there. North-west is the usual second choice.', 'ทางตะวันออกเฉียงใต้เป็นด้านของไฟ จึงเหมาะกับห้องครัว รองลงมาคือทางตะวันตกเฉียงเหนือ'),
-    belief: b('Fire belongs to the south-east. In the north-east it meets water, which the guides like least. Wherever the kitchen is, they ask the cook to face east.', 'ไฟเป็นของทางตะวันออกเฉียงใต้ ถ้าครัวอยู่ทางตะวันออกเฉียงเหนือ ไฟจะไปเจอน้ำ ตำราจึงไม่ค่อยชอบ แต่ครัวอยู่ตรงไหนก็แนะให้ยืนทำกับข้าวหันหน้าไปทางตะวันออก'),
+    belief: b('Fire belongs to the south-east. In the north-east it meets water, which the guides like least. Wherever the kitchen is, they ask the cook to face east.', 'ทางตะวันออกเฉียงใต้เป็นด้านของไฟ ถ้าครัวอยู่ทางตะวันออกเฉียงเหนือ ไฟจะไปเจอน้ำ ตำราจึงไม่ค่อยชอบ แต่ครัวอยู่ตรงไหนก็แนะนำให้ยืนทำกับข้าวหันหน้าไปทางตะวันออก'),
     doThis: [
       b('If the hob can turn, face east while you cook.', 'ถ้าเตาหันได้ ให้ยืนทำกับข้าวหันหน้าไปทางตะวันออก'),
       b('Put the stove and the sink at opposite ends of the counter.', 'วางเตากับอ่างล้างจานคนละฝั่งของเคาน์เตอร์'),
@@ -59,7 +59,7 @@ export const INDIAN_TIPS: readonly HouseTip[] = [
     tradition: 'indian',
     topic: 'toilet',
     summary: b('North-west is the usual choice. Anywhere else, a shut door and a dry floor are the fix.', 'ปกติให้ห้องน้ำอยู่ทางตะวันตกเฉียงเหนือ ถ้าอยู่ทางอื่น แค่ปิดประตูและดูแลให้แห้งก็พอ'),
-    belief: b('Vastu guides like a toilet least in the north-east, the middle and the south-west of a home. They also say it can’t be moved in most flats, and give small daily habits instead.', 'วาสตุไม่ค่อยชอบให้ห้องน้ำอยู่ทางตะวันออกเฉียงเหนือ กลางบ้าน หรือทางตะวันตกเฉียงใต้ แต่ตำราก็รู้ว่าคอนโดส่วนใหญ่ย้ายห้องน้ำไม่ได้ จึงแนะเรื่องเล็กๆ ที่ทำได้ทุกวันแทน'),
+    belief: b('Vastu guides like a toilet least in the north-east, the middle and the south-west of a home. They also say it can’t be moved in most flats, and give small daily habits instead.', 'วาสตุว่าห้องน้ำไม่ค่อยเหมาะจะอยู่ทางตะวันออกเฉียงเหนือ กลางบ้าน หรือทางตะวันตกเฉียงใต้ แต่ตำราก็รู้ว่าคอนโดส่วนใหญ่ย้ายห้องน้ำไม่ได้ จึงแนะนำเรื่องเล็กๆ ที่ทำได้ทุกวันแทน'),
     doThis: [
       b('Keep the door shut and the lid down, and run the fan.', 'ปิดประตู ปิดฝาชักโครก และเปิดพัดลมดูดอากาศ'),
       b('Fix leaks and keep it dry, bright and clean.', 'ซ่อมจุดที่น้ำรั่ว ดูแลให้แห้ง สว่าง และสะอาด'),

@@ -68,7 +68,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`Open every day, 6:00 to 18:00, on the Chiang Mai–Lampang Superhighway.`, 'เปิดทุกวัน 06:00–18:00 น. อยู่ริมถนนซุปเปอร์ไฮเวย์เชียงใหม่-ลำปาง'),
+    visitNote: b(`Open every day, 6:00 to 18:00, on the Chiang Mai–Lampang Superhighway.`, 'เปิดทุกวัน 06:00–18:00 น. อยู่ริมถนนซูเปอร์ไฮเวย์เชียงใหม่-ลำปาง'),
     sources: [SRC.poTraveloka37026],
   },
   {

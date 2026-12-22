@@ -98,7 +98,7 @@ export const PROTECT_CHANTS: Chant[] = [
     icon: '🏯',
     group: 'protect',
     names: b('Chinabanchon (the Buddha’s shelter)', 'พระคาถาชินบัญชร'),
-    about: b('Asks the Buddhas and their great disciples to stand round you like armour. It is tied to the monk Somdet To of Wat Rakhang.', 'อัญเชิญพระพุทธเจ้าและพระสาวกมาคุ้มครองรอบตัว ผูกพันกับสมเด็จพระพุฒาจารย์ (โต พรหมรังสี) วัดระฆัง'),
+    about: b('Asks the Buddhas and their great disciples to stand round you like armour. It is tied to the monk Somdet To of Wat Rakhang.', 'อัญเชิญพระพุทธเจ้าและพระสาวกมาคุ้มครองรอบตัว คนนึกถึงคู่กับสมเด็จพระพุฒาจารย์ (โต พรหมรังสี) วัดระฆัง'),
     namo: true,
     rounds: b('The full chant once. The short one 10 times (some people say it 9 times).', 'แบบเต็ม 1 จบ แบบย่อ 10 จบ (บางคนสวด 9 จบ)'),
     when: b('Usually before sleep. Prince Damrong, a son of King Rama IV, said it every morning.', 'ส่วนใหญ่สวดก่อนนอน ส่วนสมเด็จฯ กรมพระยาดำรงราชานุภาพทรงสวดทุกเช้า'),

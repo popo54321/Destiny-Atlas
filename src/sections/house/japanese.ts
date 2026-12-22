@@ -31,7 +31,7 @@ export const JAPANESE_TIPS: readonly HouseTip[] = [
     topic: 'toilet',
     terms: '鬼門のトイレ',
     summary: b('Clean it daily, air it and keep it warm. There is no need to rebuild.', 'ทำความสะอาดทุกวัน เปิดให้อากาศถ่ายเท และอย่าให้เย็นเกินไป ไม่ต้องรื้อหรือสร้างใหม่'),
-    belief: b('A toilet or bath on the north-east or south-west side is counted as unlucky. One builder who writes about it says they have never seen a family come to harm because of it, and tells people to choose what is handy to live with.', 'คนญี่ปุ่นถือว่าห้องน้ำทางตะวันออกเฉียงเหนือหรือตะวันตกเฉียงใต้ไม่ค่อยดี แต่คนทำบ้านที่เขียนเรื่องนี้บอกว่าไม่เคยเห็นบ้านไหนเจอเรื่องร้ายเพราะห้องน้ำ และแนะให้เลือกแบบที่อยู่แล้วสะดวก'),
+    belief: b('A toilet or bath on the north-east or south-west side is counted as unlucky. One builder who writes about it says they have never seen a family come to harm because of it, and tells people to choose what is handy to live with.', 'คนญี่ปุ่นถือว่าห้องน้ำทางตะวันออกเฉียงเหนือหรือตะวันตกเฉียงใต้ไม่ค่อยดี แต่คนทำบ้านที่เขียนเรื่องนี้บอกว่าไม่เคยเห็นบ้านไหนเจอเรื่องร้ายเพราะห้องน้ำ และแนะนำให้เลือกแบบที่อยู่แล้วสะดวก'),
     doThis: [b('Clean it every day and run the fan.', 'ทำความสะอาดทุกวันและเปิดพัดลมดูดอากาศ'), b('Keep the floor dry and the light good.', 'ดูแลพื้นให้แห้งและไฟให้สว่าง')],
     avoid: [b('Paying for building work only because of this.', 'เสียเงินรีโนเวตเพราะเรื่องนี้เรื่องเดียว')],
     sources: [SRC.kimonPolaris, SRC.kimonLivable, SRC.kimonConcierge],

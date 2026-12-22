@@ -8,7 +8,7 @@ import type { SectionModule } from '../types.ts'
 export const dreams: SectionModule = {
   id: 'dreams',
   name: { en: 'Dream meanings', th: 'ทำนายฝัน' },
-  note: { en: 'What a dream means in Thai, Chinese and Western dream books, and its lucky numbers', th: 'ฝันแบบนี้ ตำราไทย จีน และฝรั่งว่าหมายถึงอะไร พร้อมเลขมงคลจากความฝัน' },
+  note: { en: 'What a dream means in Thai, Chinese and Western dream books, and its lucky numbers', th: 'ฝันแบบนี้ ตำราไทย จีน และตะวันตกว่าหมายถึงอะไร พร้อมเลขมงคลจากความฝัน' },
   arts: [],
   look: ATLAS_LOOK,
   tabs: [

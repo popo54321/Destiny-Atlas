@@ -147,7 +147,7 @@ export const WRIST_WAYS: readonly WristWay[] = [
     detail: [
       b(
         'Crystals.com calls your non-dominant hand the receiving hand: wear the stones you want to absorb on the left, and the ones you want to radiate on the right. It adds that these are guidelines, so wear it wherever feels right.',
-        'Crystals.com เรียกมือข้างที่ไม่ถนัดว่ามือรับ หินที่อยากรับพลังใส่ซ้าย หินที่อยากส่งพลังออกใส่ขวา และบอกว่านี่เป็นแนวทาง ไม่ใช่กฎ ใส่ข้างที่รู้สึกว่าใช่ก็ได้',
+        'Crystals.com เรียกมือข้างที่ไม่ถนัดว่ามือรับ หินที่อยากรับพลังใส่ซ้าย หินที่อยากส่งพลังออกใส่ขวา และบอกว่านี่เป็นแนวทาง ไม่ใช่กฎ ใส่ข้างที่รู้สึกว่าเหมาะกับตัวเองก็ได้',
       ),
     ],
     when: [

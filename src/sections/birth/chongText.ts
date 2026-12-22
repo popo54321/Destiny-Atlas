@@ -26,7 +26,7 @@ export const THAI_CLASH: Record<ThaiClash, ClashText> = {
   },
   part: {
     name: b('Part clash', 'ชงร่วม'),
-    term: 'ปีเฮ้ง, ปีผั่ว',
+    term: 'ปีเฮ้ง ปีผั่ว',
     means: b('Your animal shares in the clash from the side, so it counts as milder than a full clash. People say to watch for tiredness, small friction with others and extra work.', 'ปีเกิดชงจากด้านข้าง ถือว่าเบากว่าชงโดยตรง เชื่อกันว่าให้ระวังเรื่องเหนื่อยสะสม กระทบกระทั่งกับคน และงานที่เพิ่มขึ้น'),
   },
 }

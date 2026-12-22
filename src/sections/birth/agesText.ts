@@ -7,7 +7,7 @@ const b = (en: string, th: string): Both => ({ en, th })
 export const THAI_AGE_DO: readonly Both[] = [
   b('Make merit at a temple and pray, for your own peace of mind.', 'ไปวัด ทำบุญ สวดมนต์ ให้สบายใจ'),
   b('Give blood, if you are well enough.', 'บริจาคเลือด ถ้าสุขภาพพร้อม'),
-  b('Give to a hospital, or towards coffins for people who have no family to bury them.', 'บริจาคเงินให้โรงพยาบาล หรือร่วมทำบุญโลงศพให้ศพไร้ญาติ'),
+  b('Give to a hospital, or towards coffins for people who have no family to bury them.', 'บริจาคเงินให้โรงพยาบาล หรือร่วมทำบุญโลงศพให้ผู้ล่วงลับที่ไร้ญาติ'),
   b('Drive carefully, and don’t rush the big decisions.', 'ขับรถระวังๆ เรื่องใหญ่ไม่ต้องรีบตัดสินใจ'),
 ]
 export const JAPAN_AGE_DO: readonly Both[] = [

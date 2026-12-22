@@ -12,7 +12,7 @@ export const NINE_GEMS: Stone[] = [
     wishes: ['love', 'work', 'luck'],
     saidToHelp: b(
       'The gem of the Sun, the first of the nine gems. Thai birthday-gem guides give it to people born on Sunday, for love and energy. Crystal sellers in the West say much the same: courage, passion and get-up-and-go.',
-      'พลอยของดวงอาทิตย์ เม็ดแรกในนพรัตน์ ตำราพลอยประจำวันเกิดให้คนเกิดวันอาทิตย์ใส่ เสริมความรักและพลังชีวิต ฝั่งตะวันตกก็เชื่อคล้ายกัน ว่าช่วยให้กล้าและมีไฟ',
+      'พลอยของดวงอาทิตย์ เม็ดแรกในนพรัตน์ ตำราพลอยประจำวันเกิดให้คนเกิดวันอาทิตย์ใส่ เสริมความรักและความกระปรี้กระเปร่า ฝั่งตะวันตกก็เชื่อคล้ายกัน ว่าช่วยให้กล้าและมีไฟ',
     ),
     whatItIs: b(
       'Red corundum, the same mineral as sapphire. A trace of chromium makes it red. Very hard: 9 on the 1 to 10 hardness scale.',
@@ -60,11 +60,11 @@ export const NINE_GEMS: Stone[] = [
     wishes: ['work', 'protection', 'love'],
     saidToHelp: b(
       'The gem of Rahu in the nine gems. Thai lucky-stone lists call it a stone of winning and power that keeps travellers safe and gives the courage to face change. Western crystal sellers say strength, staying power and passion.',
-      'พลอยของราหูในนพรัตน์ บทความหินมงคลของไทยว่าเป็นหินแห่งชัยชนะและอำนาจ คุ้มครองคนเดินทาง และให้กล้าเผชิญความเปลี่ยนแปลง คนขายคริสตัลฝั่งตะวันตกว่าช่วยเรื่องความแข็งแกร่ง ความอดทน และความหลงใหล',
+      'พลอยของราหูในนพรัตน์ บทความหินมงคลของไทยว่าเป็นหินแห่งชัยชนะและอำนาจ คุ้มครองคนเดินทาง และให้กล้าเผชิญความเปลี่ยนแปลง คนขายคริสตัลฝั่งตะวันตกว่าช่วยเรื่องความแข็งแกร่ง ความอดทน และความรักที่ร้อนแรง',
     ),
     whatItIs: b(
       'A family of related minerals, most often dark red. The Indian nine-gem list uses hessonite, an orange-brown garnet. Fairly hard: 6.5 to 7.5 out of 10.',
-      'แร่กลุ่มหนึ่งที่ใกล้ชิดกัน ที่เห็นบ่อยคือสีแดงเข้ม นพรัตน์แบบอินเดียใช้เฮสโซไนต์ ซึ่งเป็นโกเมนสีส้มอมน้ำตาล ค่อนข้างแข็ง 6.5 ถึง 7.5 จาก 10',
+      'แร่กลุ่มเดียวกันหลายชนิด ที่เห็นบ่อยคือสีแดงเข้ม นพรัตน์แบบอินเดียใช้เฮสโซไนต์ ซึ่งเป็นโกเมนสีส้มอมน้ำตาล ค่อนข้างแข็ง 6.5 ถึง 7.5 จาก 10',
     ),
     goesWith: [
       b('Rahu, the shadow planet.', 'ราหู ดาวเงา'),
@@ -82,7 +82,7 @@ export const NINE_GEMS: Stone[] = [
     wishes: ['money', 'luck', 'love'],
     saidToHelp: b(
       'The gem of Mercury in the nine gems. Thai birthday-gem guides give it to people born on Wednesday, for money, wealth and luck. Western crystal sellers add love and wisdom.',
-      'พลอยของดาวพุธในนพรัตน์ ตำราพลอยประจำวันเกิดให้คนเกิดวันพุธใส่ เสริมการเงิน ความมั่งคั่ง และโชค ฝั่งตะวันตกเพิ่มเรื่องความรักและปัญญา',
+      'พลอยของดาวพุธในนพรัตน์ ตำราพลอยประจำวันเกิดให้คนเกิดวันพุธใส่ เสริมการเงิน ความมั่งคั่ง และโชค ฝั่งตะวันตกว่าช่วยเรื่องความรักและปัญญาด้วย',
     ),
     whatItIs: b(
       'Green beryl, the same mineral as aquamarine. Hard (7.5 to 8 out of 10), but most stones have tiny cracks inside.',

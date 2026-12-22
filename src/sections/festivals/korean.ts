@@ -64,7 +64,7 @@ export const KOREAN_FESTIVALS: Festival[] = [
     culture: 'korean',
     when: b('Three days between mid July and mid August, 10 or 20 days apart, counted from the summer solstice and the start of autumn.', '3 วัน ระหว่างกลางกรกฎาคมถึงกลางสิงหาคม ห่างกัน 10 หรือ 20 วัน นับจากวันครีษมายันและวันเริ่มฤดูใบไม้ร่วง'),
     whatFor: b('In the worst of the heat Koreans eat hot, rich food to get their strength back.', 'ช่วงที่ร้อนที่สุด คนเกาหลีกินอาหารร้อนๆ ที่มีประโยชน์เพื่อฟื้นแรง'),
-    offerings: [b('No offering is needed. The food of the day is samgyetang, a whole young chicken in soup with ginseng and rice.', 'ไม่ต้องไหว้อะไร อาหารประจำวันคือซัมกเยทัง ไก่ตุ๋นโสมทั้งตัวยัดไส้ข้าว')],
+    offerings: [b('No offering is needed. The food of the day is samgyetang, a whole young chicken in soup with ginseng and rice.', 'ไม่ต้องไหว้อะไร วันนี้คนกินซัมกเยทัง ไก่ตุ๋นโสมทั้งตัวยัดไส้ข้าว')],
     whatToDo: [b('Eat something hot and filling, drink plenty of water, and rest at midday.', 'กินของร้อนให้อิ่ม ดื่มน้ำเยอะๆ และพักช่วงเที่ยง')],
     sources: [SRC.sambok, SRC.kasi],
   },

@@ -81,7 +81,7 @@ export const BAD_DREAM_CUSTOMS: readonly BadDreamCustom[] = [
       { en: 'At dawn, face east with a mouthful of water and spray it out.', th: 'ตอนเช้าหันหน้าไปทางทิศตะวันออก อมน้ำแล้วพ่นออก' },
       { en: 'Say the line below.', th: 'แล้วพูดประโยคข้างล่าง' },
     ],
-    why: { en: 'It is from a medical book by the physician Sun Simiao, about 1,400 years old. “Then no harm comes,” he writes.', th: 'มาจากตำราแพทย์ของหมอซุนซือเหมี่ยวเมื่อราว 1,400 ปีก่อน ในตำราเขียนว่าทำแล้วจะไม่มีอะไร' },
+    why: { en: 'It is from a medical book by the physician Sun Simiao, about 1,400 years old. “Then no harm comes,” he writes.', th: 'มาจากตำราแพทย์ของหมอซุนซือเหมี่ยวเมื่อราว 1,400 ปีก่อน ในตำราเขียนว่าทำแล้วจะไม่มีเรื่องร้าย' },
     quote: { text: '惡夢著草木好夢成寳玊', lang: 'zh-Hant', means: { en: 'Bad dreams, cling to the grass and trees. Good dreams, turn into jewels.', th: 'ฝันร้ายจงไปอยู่กับต้นไม้ใบหญ้า ฝันดีจงกลายเป็นแก้วแหวนเงินทอง' } },
     source: QIANJIN,
   },

@@ -94,7 +94,7 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     topic: 'animals',
     names: { en: 'A tokay gecko calls', th: 'ตุ๊กแกร้อง' },
     readings: [
-      { tradition: 'thai', tone: 'mixed', meaning: { en: 'Count the calls: fewer than 5 means little; 5, 6 or 7 are bad (illness, worry, losing money); 8 to 11 are good (money, a partner). A tokay calling inside the house in daytime warns of trouble for the family. Some say tokays are ancestors watching over the house.', th: 'นับเสียงร้อง ต่ำกว่า 5 ครั้งไม่มีอะไร 5 6 หรือ 7 ครั้งไม่ดี (เจ็บป่วย กลุ้มใจ เสียเงิน) 8 ถึง 11 ครั้งดี (ได้เงิน ได้คู่) ถ้าตุ๊กแกร้องในบ้านตอนกลางวันเป็นลางว่าคนในบ้านจะมีเรื่อง บางคนเชื่อว่าตุ๊กแกเป็นบรรพบุรุษที่มาดูแลบ้าน' } },
+      { tradition: 'thai', tone: 'mixed', meaning: { en: 'Count the calls: fewer than 5 means little; 5, 6 or 7 are bad (illness, worry, losing money); 8 to 11 are good (money, a partner). A tokay calling inside the house in daytime warns of trouble for the family. Some say tokays are ancestors watching over the house.', th: 'นับเสียงร้อง ไม่ถึง 5 ครั้งไม่มีอะไร ถ้าร้อง 5 6 หรือ 7 ครั้งไม่ดี (เจ็บป่วย กลุ้มใจ เสียเงิน) ถ้าร้อง 8 ถึง 11 ครั้งดี (ได้เงิน ได้คู่) ถ้าตุ๊กแกร้องในบ้านตอนกลางวันเป็นลางว่าคนในบ้านจะมีเรื่อง บางคนเชื่อว่าตุ๊กแกเป็นบรรพบุรุษที่มาดูแลบ้าน' } },
     ],
     undo: [{ tradition: 'thai', text: { en: 'After a count of 5, 6 or 7, chase the tokay out of the house.', th: 'ถ้าร้อง 5 6 หรือ 7 ครั้ง ให้ไล่ตุ๊กแกออกจากบ้าน' } }],
     known: { en: 'The loud call is the male calling for a mate, mostly at dusk and dawn.', th: 'เสียงร้องดังๆ คือตัวผู้ร้องหาคู่ ส่วนใหญ่ตอนพลบค่ำและเช้ามืด' },
@@ -106,10 +106,10 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     names: { en: 'A crow calls at the house', th: 'อีการ้องที่บ้าน', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '乌鸦' }, { lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: 'カラス' }] },
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'A black crow circling and calling by the house is taken as a sign of a death.', th: 'อีกาดำบินวนและร้องใกล้บ้าน ถือเป็นลางว่าจะมีคนเสียชีวิต' } },
-      { tradition: 'indian', tone: 'good', meaning: { en: 'A crow cawing at the house means guests are coming; to the east it means good fortune, to the south bad. Crows are tied to the ancestors: food is offered to them in the days for the dead (Shraddha).', th: 'อีการ้องที่บ้านแปลว่าจะมีแขกมา ร้องทางทิศตะวันออกดี ทางทิศใต้ไม่ดี อีกาผูกกับบรรพบุรุษ ช่วงทำบุญให้ผู้ล่วงลับ (ศราทธ์) คนจะให้อาหารอีกา' } },
+      { tradition: 'indian', tone: 'good', meaning: { en: 'A crow cawing at the house means guests are coming; to the east it means good fortune, to the south bad. Crows are tied to the ancestors: food is offered to them in the days for the dead (Shraddha).', th: 'อีการ้องที่บ้านแปลว่าจะมีแขกมา ร้องทางทิศตะวันออกดี ทางทิศใต้ไม่ดี เชื่อกันว่าอีกาเกี่ยวข้องกับบรรพบุรุษ ช่วงทำบุญให้ผู้ล่วงลับ (ศราทธ์) คนจะให้อาหารอีกา' } },
       { tradition: 'chinese', tone: 'mixed', meaning: { en: 'Since the Tang and Song dynasties the crow’s call has been a bad sign: a “crow’s mouth” (乌鸦嘴) is someone whose words bring bad luck. Before that, crows stood for children’s love for their parents.', th: 'ตั้งแต่สมัยถังและซ่ง เสียงอีกาถือเป็นลางร้าย คนปากเสีย พูดอะไรแล้วเกิดเรื่องไม่ดี เรียกว่า “ปากอีกา” (乌鸦嘴) แต่ก่อนหน้านั้นอีกาหมายถึงความกตัญญู' } },
-      { tradition: 'japanese', tone: 'mixed', meaning: { en: 'Crows were long a good sign (a three-legged crow guided the first emperor), but a crow calling in a strange way is said to mean someone will die.', th: 'อีกาเคยเป็นนกมงคลมานาน (อีกาสามขานำทางจักรพรรดิองค์แรก) แต่ถ้าอีการ้องแปลกๆ เชื่อว่าจะมีคนตาย' } },
-      { tradition: 'western', tone: 'bad', meaning: { en: 'Ravens and crows are birds of ill omen and death, for their black feathers and because they eat the dead.', th: 'กาและอีกาเป็นนกลางร้ายและความตาย เพราะขนสีดำและกินซากศพ' } },
+      { tradition: 'japanese', tone: 'mixed', meaning: { en: 'Crows were long a good sign (a three-legged crow guided the first emperor), but a crow calling in a strange way is said to mean someone will die.', th: 'อีกาเคยเป็นนกมงคลมานาน (อีกาสามขานำทางจักรพรรดิองค์แรก) แต่ถ้าอีการ้องแปลกๆ เชื่อว่าจะมีคนเสียชีวิต' } },
+      { tradition: 'western', tone: 'bad', meaning: { en: 'Ravens and crows are birds of ill omen and death, for their black feathers and because they eat the dead.', th: 'ถือว่ากาและอีกาเป็นนกแห่งลางร้ายและความตาย เพราะขนสีดำและกินซาก' } },
     ],
     sources: [S.sanookCrow, S.jagranCrow, S.india, S.crows, S.zhCrow, S.jaCrow, S.raven],
   },
@@ -122,8 +122,8 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
       { tradition: 'korean', tone: 'good', meaning: { en: 'A magpie calling in front of the house in the morning means a welcome guest is coming.', th: 'นกแม็กพายร้องหน้าบ้านตอนเช้า แปลว่าจะมีแขกที่รอคอยมาหา' } },
       { tradition: 'western', where: { en: 'Britain', th: 'อังกฤษ' }, tone: 'mixed', meaning: { en: 'The rhyme “one for sorrow, two for joy…”: one magpie on its own is bad luck, more birds bring other fortunes.', th: 'กลอน “ตัวเดียวเศร้า สองตัวสุข…” เห็นนกแม็กพายตัวเดียวโชคร้าย ถ้าเห็นหลายตัวความหมายจะเปลี่ยนไป' } },
     ],
-    undo: [{ tradition: 'western', text: { en: 'Greet the lone magpie politely: “Good morning, Mr Magpie, how is your wife?”', th: 'ทักนกแม็กพายตัวนั้นอย่างสุภาพ เช่น “อรุณสวัสดิ์ คุณนกแม็กพาย ภรรยาสบายดีไหม”' } }],
-    known: { en: 'In Britain the rhyme was first written down in 1780, but magpie beliefs go back to at least the early 1500s.', th: 'ในอังกฤษ กลอนนี้มีบันทึกครั้งแรกปี 1780 แต่ความเชื่อเรื่องนกแม็กพายมีมาอย่างน้อยตั้งแต่ต้นคริสต์ศตวรรษที่ 16' },
+    undo: [{ tradition: 'western', text: { en: 'Greet the lone magpie politely: “Good morning, Mr Magpie, how is your wife?”', th: 'ทักนกแม็กพายตัวนั้นอย่างสุภาพ เช่น “อรุณสวัสดิ์ คุณนกแม็กพาย คุณนายสบายดีไหม”' } }],
+    known: { en: 'In Britain the rhyme was first written down in 1780, but magpie beliefs go back to at least the early 1500s.', th: 'ในอังกฤษ กลอนนี้มีบันทึกครั้งแรกเมื่อ ค.ศ. 1780 แต่ความเชื่อเรื่องนกแม็กพายมีมาอย่างน้อยตั้งแต่ต้นคริสต์ศตวรรษที่ 16' },
     sources: [S.magpie, S.koMagpie, S.sorrow],
   },
   {
@@ -146,10 +146,10 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     names: { en: 'An owl lands on the house or hoots', th: 'นกแสกเกาะหลังคา', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: 'フクロウ' }] },
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'A barn owl (นกแสก) landing on the roof means someone in the house will fall ill or die.', th: 'นกแสกเกาะหลังคาบ้าน เชื่อว่าคนในบ้านจะเจ็บป่วยหรือเสียชีวิต' } },
-      { tradition: 'indian', tone: 'mixed', meaning: { en: 'Owls stand for wealth and wisdom (Lakshmi, goddess of wealth, is sometimes shown with one), yet an owl flying over a house is said to foretell death or ruin.', th: 'นกฮูกหมายถึงทรัพย์และปัญญา (บางภาพพระลักษมีมีนกฮูกอยู่ด้วย) แต่ถ้านกฮูกบินข้ามบ้าน เชื่อว่าจะมีคนตายหรือมีเรื่องร้าย' } },
+      { tradition: 'indian', tone: 'mixed', meaning: { en: 'Owls stand for wealth and wisdom (Lakshmi, goddess of wealth, is sometimes shown with one), yet an owl flying over a house is said to foretell death or ruin.', th: 'นกฮูกหมายถึงทรัพย์และปัญญา (บางภาพพระลักษมีมีนกฮูกอยู่ด้วย) แต่ถ้านกฮูกบินข้ามบ้าน เชื่อว่าจะมีคนเสียชีวิตหรือมีเรื่องร้าย' } },
       { tradition: 'japanese', tone: 'good', meaning: { en: 'Owl, fukurou, sounds like “no hardship” (不苦労), so owl figures are common lucky charms.', th: 'นกฮูก “ฟุคุโร” ออกเสียงเหมือน “ไม่ลำบาก” (不苦労) ตุ๊กตานกฮูกจึงเป็นของนำโชคที่พบบ่อย' } },
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'Owls are a sign of evil or misfortune.', th: 'นกฮูกเป็นลางร้ายหรือเคราะห์' } },
-      { tradition: 'western', tone: 'mixed', meaning: { en: 'The Roman writer Pliny called the owl a bird of ill omen and of funerals; today the West links it with wisdom.', th: 'พลินี นักเขียนชาวโรมัน เรียกนกฮูกว่านกลางร้ายและนกงานศพ แต่ทุกวันนี้ฝรั่งมองว่านกฮูกหมายถึงปัญญา' } },
+      { tradition: 'western', tone: 'mixed', meaning: { en: 'The Roman writer Pliny called the owl a bird of ill omen and of funerals; today the West links it with wisdom.', th: 'พลินี นักเขียนชาวโรมัน เรียกนกฮูกว่านกลางร้ายและนกงานศพ แต่ทุกวันนี้คนตะวันตกมองว่านกฮูกหมายถึงปัญญา' } },
     ],
     undo: [{ tradition: 'thai', text: { en: 'Offer flowers, incense, candles and liquor and ask for the bad to turn to good.', th: 'ถวายดอกไม้ ธูปเทียน และเหล้า ขอให้ร้ายกลายเป็นดี' } }],
     known: { en: 'Barn owls hunt rats at night, which makes them useful to farmers. Their flat, pale faces gather sound, and soft feathers make their flight almost silent.', th: 'นกแสกล่าหนูตอนกลางคืน จึงช่วยชาวนากำจัดหนู หน้าแบนสีขาวช่วยรวมเสียง และขนนุ่มทำให้บินแทบไม่มีเสียง' },
@@ -161,9 +161,9 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     names: { en: 'A dog howls at night', th: 'หมาหอนตอนกลางคืน' },
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'A dog howling at night for no clear reason is seeing a ghost.', th: 'หมาหอนตอนกลางคืนโดยไม่มีเหตุ เชื่อว่ามันเห็นผี' } },
-      { tradition: 'western', tone: 'bad', meaning: { en: 'In some places a howl is said to foretell a death.', th: 'บางที่เชื่อว่าหมาหอนเป็นลางว่าจะมีคนตาย' } },
+      { tradition: 'western', tone: 'bad', meaning: { en: 'In some places a howl is said to foretell a death.', th: 'บางที่เชื่อว่าหมาหอนเป็นลางว่าจะมีคนเสียชีวิต' } },
     ],
-    known: { en: 'Dogs howl to keep in touch, when lonely or in pain, or in answer to sirens and music. Nothing shows that a howl foretells a death.', th: 'หมาหอนเพื่อส่งเสียงหากัน เพราะเหงาหรือเจ็บ หรือหอนตามเสียงไซเรนและเพลง ไม่มีหลักฐานว่าหมาหอนบอกล่วงหน้าว่าจะมีคนตาย' },
+    known: { en: 'Dogs howl to keep in touch, when lonely or in pain, or in answer to sirens and music. Nothing shows that a howl foretells a death.', th: 'หมาหอนเพื่อส่งเสียงหากัน เพราะเหงาหรือเจ็บ หรือหอนตามเสียงไซเรนและเพลง ไม่มีหลักฐานว่าหมาหอนแล้วจะมีคนเสียชีวิต' },
     sources: [S.amarinDog, S.akc],
   },
   {
@@ -171,8 +171,8 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     topic: 'animals',
     names: { en: 'A bird poops on you', th: 'นกขี้ใส่' },
     readings: [
-      { tradition: 'thai', tone: 'mixed', meaning: { en: 'Old belief: a bird pooping on your head as you set out warns of an accident. Thairath gives both sides: on the head, take care with decisions, though some say sudden luck; on the shoulder, success at work.', th: 'ความเชื่อเก่า นกขี้ใส่หัวตอนกำลังออกเดินทาง เป็นลางเตือนว่าอาจเกิดอุบัติเหตุ ไทยรัฐให้ทั้งสองทาง ใส่หัวให้ระวังการตัดสินใจ แต่บางคนว่าจะมีโชค ใส่ไหล่งานจะสำเร็จ' } },
-      { tradition: 'indian', tone: 'good', meaning: { en: 'It brings good luck.', th: 'นำโชค' } },
+      { tradition: 'thai', tone: 'mixed', meaning: { en: 'Old belief: a bird pooping on your head as you set out warns of an accident. Thairath gives both sides: on the head, take care with decisions, though some say sudden luck; on the shoulder, success at work.', th: 'ความเชื่อเก่า นกขี้ใส่หัวตอนกำลังออกเดินทาง เป็นลางเตือนว่าอาจเกิดอุบัติเหตุ ส่วนไทยรัฐว่าไว้สองทาง ถ้าใส่หัวให้ระวังเรื่องตัดสินใจ แต่บางคนว่าจะมีโชค ถ้าใส่ไหล่งานจะสำเร็จ' } },
+      { tradition: 'indian', tone: 'good', meaning: { en: 'It brings good luck.', th: 'ถือว่าโชคดี' } },
       { tradition: 'western', where: RUSSIA, tone: 'good', meaning: { en: 'Good luck, perhaps money, whether it lands on you or your car.', th: 'โชคดี อาจได้เงิน ไม่ว่าจะใส่ตัวหรือใส่รถ' } },
     ],
     undo: [{ tradition: 'thai', text: { en: 'Wash it off quickly, say something lucky out loud and make merit; the old books say put off the trip until the next day.', th: 'ล้างออกเร็วๆ พูดคำมงคล และทำบุญ ตำราเก่าให้เลื่อนการเดินทางไปวันรุ่งขึ้น' } }],
@@ -183,7 +183,7 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     topic: 'animals',
     names: { en: 'A moth or butterfly comes into the house', th: 'ผีเสื้อเข้าบ้าน' },
     readings: [
-      { tradition: 'thai', tone: 'mixed', meaning: { en: 'By day it is a good sign: visitors, good news or luck. At night it is a warning, or a dead relative visiting to look after you. A white one brings good news, a yellow one money, a black one a warning.', th: 'ถ้าเข้ากลางวันเป็นลางดี จะมีแขก ข่าวดี หรือโชค ถ้าเข้ากลางคืนเป็นคำเตือน หรือญาติที่ล่วงลับมาเยี่ยมดูแล ผีเสื้อสีขาวมีข่าวดี สีเหลืองได้เงิน สีดำให้ระวัง' } },
+      { tradition: 'thai', tone: 'mixed', meaning: { en: 'By day it is a good sign: visitors, good news or luck. At night it is a warning, or a dead relative visiting to look after you. A white one brings good news, a yellow one money, a black one a warning.', th: 'ถ้าเข้ากลางวันเป็นลางดี จะมีแขก ข่าวดี หรือโชค ถ้าเข้ากลางคืนเป็นคำเตือน หรือญาติที่ล่วงลับมาเยี่ยมดูแล สีขาวจะมีข่าวดี สีเหลืองจะได้เงิน สีดำให้ระวัง' } },
       { tradition: 'chinese', where: { en: 'Taiwan', th: 'ไต้หวัน' }, tone: 'neutral', meaning: { en: 'On the seventh day after a death (頭七) the soul comes home to say goodbye, often as a butterfly, moth or dragonfly.', th: 'วันที่เจ็ดหลังเสียชีวิต (頭七) วิญญาณจะกลับบ้านมาลา มักมาเป็นผีเสื้อ ผีเสื้อกลางคืน หรือแมลงปอ' } },
       { tradition: 'japanese', tone: 'neutral', meaning: { en: 'Butterflies are thought of as people’s souls and treated with respect.', th: 'เชื่อว่าผีเสื้อคือวิญญาณคน จึงให้ความเคารพ' } },
     ],
@@ -220,8 +220,8 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     id: 'monitor-lizard',
     topic: 'animals',
     names: { en: 'A monitor lizard comes into the house', th: 'ตัวเงินตัวทองเข้าบ้าน' },
-    readings: [{ tradition: 'thai', tone: 'bad', meaning: { en: 'Bad luck, though the animal itself is usually harmless. Calling it by its rude name or chasing it is said to make things worse.', th: 'ถือว่าไม่เป็นมงคล แม้ตัวมันมักไม่ทำอันตราย ถ้าเรียกชื่อหยาบหรือไล่ เชื่อว่ายิ่งซวย' } }],
-    undo: [{ tradition: 'thai', text: { en: 'Say only good things and let it go; some offer flowers, incense and candles. This is why Thais call it “the silver-and-gold one” (ตัวเงินตัวทอง).', th: 'พูดแต่คำดีๆ แล้วปล่อยให้มันไป บางคนจุดธูปเทียนถวายดอกไม้ คนไทยจึงเรียกมันว่า “ตัวเงินตัวทอง”' } }],
+    readings: [{ tradition: 'thai', tone: 'bad', meaning: { en: 'Bad luck, though the animal itself is usually harmless. Calling it by its rude name or chasing it is said to make things worse.', th: 'ถือว่าไม่เป็นมงคล แม้ตัวมันมักไม่ทำอันตราย ถ้าเรียกชื่อหยาบหรือไล่ เชื่อว่ายิ่งโชคร้าย' } }],
+    undo: [{ tradition: 'thai', text: { en: 'Say only good things and let it go; some offer flowers, incense and candles. This is why Thais call it “the silver-and-gold one” (ตัวเงินตัวทอง).', th: 'พูดแต่คำดีๆ แล้วปล่อยให้มันไป บางคนจุดธูปเทียนถวายดอกไม้ จึงเรียกกันว่า “ตัวเงินตัวทอง”' } }],
     sources: [S.sanookOmens, S.mgr],
   },
   {
@@ -234,7 +234,7 @@ export const ANIMAL_SIGNS: readonly Sign[] = [
     ],
     undo: [
       { tradition: 'thai', text: { en: 'Don’t chase the bees off or break the hive, which is said to bring trouble; offer incense, candles and flowers instead.', th: 'อย่าไล่ผึ้งหรือทำลายรัง เชื่อว่าจะเกิดเรื่องร้าย ให้จุดธูปเทียนถวายดอกไม้แทน' } },
-      { tradition: 'western', text: { en: 'Let the bee out safely.', th: 'ปล่อยผึ้งออกไปอย่างปลอดภัย' } },
+      { tradition: 'western', text: { en: 'Let the bee out safely.', th: 'เปิดทางให้ผึ้งบินออกไป อย่าฆ่า' } },
     ],
     sources: [S.sanookOmens, S.mgr, S.almanacBees, S.insects],
   },

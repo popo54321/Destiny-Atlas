@@ -23,7 +23,7 @@ export const WESTERN_FESTIVALS: Festival[] = [
     names: { en: 'Candlemas', th: 'แคนเดิลมาส วันเสกเทียน' },
     culture: 'western',
     when: b('2 February, 40 days after Christmas.', '2 กุมภาพันธ์ หลังคริสต์มาส 40 วัน'),
-    whatFor: b('Christians remember the baby Jesus being brought to the Temple. Churches bless the candles for the year, halfway between the darkest day and spring.', 'ชาวคริสต์ระลึกถึงวันที่พระเยซูตอนเป็นทารกถูกพาไปที่พระวิหาร โบสถ์เสกเทียนสำหรับใช้ทั้งปี เป็นช่วงกลางระหว่างวันที่มืดที่สุดกับฤดูใบไม้ผลิ'),
+    whatFor: b('Christians remember the baby Jesus being brought to the Temple. Churches bless the candles for the year, halfway between the darkest day and spring.', 'ชาวคริสต์ระลึกถึงวันที่มีผู้พาพระกุมารเยซูไปที่พระวิหาร โบสถ์เสกเทียนสำหรับใช้ทั้งปี เป็นช่วงกลางระหว่างวันที่มืดที่สุดกับฤดูใบไม้ผลิ'),
     offerings: [b('Candles, taken to church to be blessed.', 'เทียน เอาไปให้โบสถ์เสก'), b('In France, crêpes.', 'ในฝรั่งเศสทำเครปกิน')],
     whatToDo: [b('Light a candle in the evening.', 'จุดเทียนตอนค่ำ'), b('The French way: flip a crêpe with a coin in your other hand, for a year with enough money.', 'แบบฝรั่งเศส มือหนึ่งถือเหรียญ อีกมือพลิกเครปในกระทะ ขอให้ปีนี้มีเงินใช้')],
     avoid: [FIRE],

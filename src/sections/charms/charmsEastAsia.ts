@@ -13,7 +13,7 @@ export const EAST_ASIAN_CHARMS: readonly Charm[] = [
     uses: ['money', 'protection', 'luck'],
     kept: 'both',
     what: b('A winged lion of Chinese legend with a big mouth, as a bracelet bead, a pendant or a statue.', 'สัตว์มงคลจีนคล้ายสิงโตมีปีก ปากกว้าง มีทั้งแบบกำไล จี้ และองค์ตั้ง'),
-    meaning: b('Legend says it eats gold and silver and lets none out, so people keep it to bring money in and hold on to it.', 'ตำนานว่ากินเงินกินทองแล้วไม่ปล่อยออก คนจึงบูชาเพื่อเรียกทรัพย์และเก็บเงินอยู่'),
+    meaning: b('Legend says it eats gold and silver and lets none out, so people keep it to bring money in and hold on to it.', 'ตำนานว่ากินเงินกินทองแล้วไม่ปล่อยออก คนจึงบูชาเพื่อเรียกทรัพย์และให้เก็บเงินอยู่'),
     place: [
       b('A bracelet for money goes on the left wrist, the head pointing out towards the hand.', 'กำไลเรียกทรัพย์ใส่ข้อมือซ้าย หันหัวออกไปทางปลายมือ'),
       b('At home, set the statue somewhere clean.', 'ถ้าเป็นองค์ตั้ง ให้วางในที่สะอาด'),

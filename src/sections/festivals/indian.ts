@@ -31,7 +31,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
     names: { en: 'Maha Shivaratri', th: 'มหาศิวราตรี', local: [hi('महाशिवरात्रि')] },
     culture: 'indian',
     when: b('The 14th night of the waning moon before the new moon of Phalguna (Magha in the South), in February or March. It goes by the night: the day whose midnight falls in that lunar day.', 'คืนแรม 14 ค่ำ ก่อนจันทร์ดับของเดือนผาลคุน (ทางใต้เรียกเดือนมาฆะ) ตรงกับกุมภาพันธ์หรือมีนาคม นับตามคืน คือคืนที่เที่ยงคืนตรงกับดิถีนี้'),
-    whatFor: b('The great night of Shiva. People fast, stay awake through the night and pray to Shiva for a good life, a good husband or wife, and freedom from past wrongs.', 'ราตรีใหญ่ของพระศิวะ คนถือศีลอด อยู่ไม่นอนตลอดคืน และขอพรพระศิวะเรื่องชีวิตที่ดี คู่ครองที่ดี และให้พ้นจากบาปที่ทำมา'),
+    whatFor: b('The great night of Shiva. People fast, stay awake through the night and pray to Shiva for a good life, a good husband or wife, and freedom from past wrongs.', 'ราตรีใหญ่ของพระศิวะ คนถือศีลอด อยู่ไม่นอนตลอดคืน และขอพรพระศิวะให้ชีวิตดี ได้คู่ที่ดี และพ้นจากบาปที่ทำมา'),
     offerings: [
       b('Water and milk poured over the Shiva lingam.', 'น้ำและนมรดศิวลึงค์'),
       b('Bael leaves (ใบมะตูม) in threes, Shiva’s favourite.', 'ใบมะตูม ใบละสามแฉก ซึ่งเป็นของโปรดของพระศิวะ'),
@@ -71,7 +71,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   },
   {
     id: 'janmashtami',
-    names: { en: 'Krishna Janmashtami', th: 'กฤษณชันมาษฏมี (วันเกิดพระกฤษณะ)', local: [hi('कृष्ण जन्माष्टमी')] },
+    names: { en: 'Krishna Janmashtami', th: 'กฤษณชันมาษฏมี (วันประสูติพระกฤษณะ)', local: [hi('कृष्ण जन्माष्टमी')] },
     culture: 'indian',
     when: b('The eighth day of the waning moon in Bhadrapada (Shravana in the South), in August or September; the day that lunar day holds at sunrise. Some keep the night before.', 'แรม 8 ค่ำ เดือนภาทรปท (ทางใต้เรียกเดือนศราวณะ) ตรงกับสิงหาคมหรือกันยายน ใช้วันที่ดิถีนี้ตรงกับตอนพระอาทิตย์ขึ้น บางที่ฉลองคืนก่อนหน้า'),
     whatFor: b('The birthday of Krishna, born at midnight. People fast until midnight, sing for him, rock a cradle with the baby Krishna in it, and break the fast once he is born.', 'วันประสูติของพระกฤษณะ ซึ่งประสูติตอนเที่ยงคืน คนถือศีลอดถึงเที่ยงคืน ร้องเพลงบูชา ไกวเปลพระกฤษณะวัยแบเบาะ แล้วจึงละศีลอด'),
@@ -82,7 +82,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
   },
   {
     id: 'ganesh-chaturthi',
-    names: { en: 'Ganesh Chaturthi', th: 'คเณศจตุรถี (วันเกิดพระพิฆเนศ)', local: [hi('गणेश चतुर्थी')] },
+    names: { en: 'Ganesh Chaturthi', th: 'คเณศจตุรถี (วันประสูติพระพิฆเนศ)', local: [hi('गणेश चतुर्थी')] },
     culture: 'indian',
     when: b('The fourth day of the waxing moon in Bhadrapada, in August or September; the day that lunar day holds at midday.', 'ขึ้น 4 ค่ำ เดือนภาทรปท ตรงกับสิงหาคมหรือกันยายน ใช้วันที่ดิถีนี้ตรงกับเวลาเที่ยงวัน'),
     whatFor: b(
@@ -123,7 +123,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
     when: b('The new moon at the end of Ashvin (Kartika in the North), in October or November: the evening the new moon is in force after sunset, when Lakshmi is worshipped. The festival runs five days around it.', 'คืนจันทร์ดับปลายเดือนอาศวิน (ทางเหนือเรียกเดือนการติกะ) ตรงกับตุลาคมหรือพฤศจิกายน คือค่ำวันที่จันทร์ดับหลังพระอาทิตย์ตก ซึ่งเป็นคืนบูชาพระแม่ลักษมี งานจริงมีห้าวันรอบวันนี้'),
     whatFor: b(
       'Lamps are lit to welcome Lakshmi, the goddess of wealth, and to remember Rama coming home to Ayodhya. Families clean and decorate the house, wear new clothes, share sweets, and business families open new account books. Two days before, on Dhanteras, people buy gold, silver or new pots.',
-      'จุดประทีปต้อนรับพระแม่ลักษมี เทพีแห่งความมั่งคั่ง และระลึกถึงวันที่พระรามกลับสู่กรุงอโยธยา ครอบครัวทำความสะอาดและตกแต่งบ้าน ใส่เสื้อผ้าใหม่ แจกขนม คนค้าขายเปิดบัญชีเล่มใหม่ สองวันก่อนหน้าเป็นวันธนเตรัส คนนิยมซื้อทอง เงิน หรือภาชนะใหม่',
+      'จุดประทีปต้อนรับพระแม่ลักษมี เทวีแห่งความมั่งคั่ง และระลึกถึงวันที่พระรามกลับสู่กรุงอโยธยา ครอบครัวทำความสะอาดและตกแต่งบ้าน ใส่เสื้อผ้าใหม่ แจกขนม คนค้าขายเปิดบัญชีเล่มใหม่ สองวันก่อนหน้าเป็นวันธนเตรัส คนนิยมซื้อทอง เงิน หรือภาชนะใหม่',
     ),
     offerings: [
       b('Clay lamps (diya) along doors and windows.', 'ประทีปดินเผา (ดียา) วางตามประตูหน้าต่าง'),

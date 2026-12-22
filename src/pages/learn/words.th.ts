@@ -6,8 +6,8 @@ export const TH: LearnPageWords = {
   onThisPage: 'ในหน้านี้',
   wordsToKnow: 'ศัพท์ที่ควรรู้',
   furtherReading: 'อ่านเพิ่มเติม',
-  aboutTheArts: 'เกี่ยวกับศาสตร์',
-  whereEachArtComes: 'แต่ละศาสตร์มาจากไหน คนใช้ดูเรื่องอะไร และทำงานอย่างไร เลือกศาสตร์ที่อยากอ่านได้เลย',
+  aboutTheArts: 'ที่มาของแต่ละศาสตร์',
+  whereEachArtComes: 'แต่ละศาสตร์มาจากไหน ใช้ดูเรื่องอะไร และดูอย่างไร อยากรู้เรื่องไหนก็เลือกอ่านได้เลย',
   arts: 'ศาสตร์',
   next: 'ถัดไป:',
 }

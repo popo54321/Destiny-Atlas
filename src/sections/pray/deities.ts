@@ -23,7 +23,7 @@ export const DEITIES = {
   uma: d('Uma Devi (Parvati, Durga)', 'พระแม่อุมาและพระแม่ทุรคา', 'uma, uma devi, parvati, durga, mariamman, meenakshi, bhagwati, พระแม่อุมา, พระอุมา, อุมาเทวี, พระแม่อุมาเทวี, พระแม่ทุรคา, ทุรคา, ปารวตี, มีนากษี, พระแม่กาลี'),
   shiva: d('Shiva', 'พระศิวะ', 'shiva, siva, mahadev, พระอิศวร, อิศวร, ศิวะ, ศิวลึงค์'),
   vishnu: d('Vishnu and Krishna', 'พระวิษณุและพระกฤษณะ', 'vishnu, narayana, venkateswara, balaji, krishna, พระวิษณุ, วิษณุ, พระนารายณ์, นารายณ์, พระกฤษณะ, กฤษณะ, บาลาจี'),
-  murugan: d('Murugan (Skanda)', 'พระขันธกุมาร', 'murugan, skanda, kartikeya, kataragama, ขันธกุมาร, พระมุรุกัน, มุรุกัน'),
+  murugan: d('Murugan (Skanda)', 'พระขันทกุมาร', 'murugan, skanda, kartikeya, kataragama, ขันทกุมาร, ขันธกุมาร, พระมุรุกัน, มุรุกัน'),
   mazu: d('Mazu, goddess of the sea', 'เจ้าแม่ทับทิม', 'mazu, matsu, tin hau, tian hou, thean hou, a-ma, chao mae thapthim, tuptim, sea goddess, ทับทิม, หม่าโจ้ว, หมาจู่, ม่าโจ้ว'),
   'yue-lao': d('Yue Lao, the matchmaker', 'เทพเย่ว์เหล่า', 'เฒ่าจันทรา, เทพเฒ่าจันทรา, yue lao, yuelao, matchmaker, red thread, old man under the moon, เย่ว์เหล่า, เย่วเหล่า, เหย่วเหล่า, ผู้เฒ่าจันทรา, ด้ายแดง'),
   'guan-yu': d('Guan Yu', 'เทพเจ้ากวนอู', 'guan yu, kwan tai, guan gong, kwan yu, กวนอู, เจ้าพ่อกวนอู'),

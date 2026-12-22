@@ -15,7 +15,7 @@ export const THAI_TIPS: HouseTip[] = [
     summary: b('Face it east or north, keep it out of the house’s shadow, and away from the toilet and the front door.', 'หันหน้าศาลไปทางตะวันออกหรือทิศเหนือ อย่าให้เงาบ้านทับ และให้ห่างห้องน้ำกับประตูหน้าบ้าน'),
     belief: b(
       'The spirit house is a home for the guardian spirit of the land, who looks after the house and the people in it. People say it should face north or east. Some lists rank north-east best, then east, then south-east, and say never west or south. The house’s shadow must never fall on it: people believe the guardian would then stop protecting the home, as if the family were living above it.',
-      'ศาลพระภูมิเป็นที่อยู่ของเทวดาผู้ดูแลที่ดิน ที่คอยคุ้มครองบ้านและคนในบ้าน คนนิยมให้ศาลหันหน้าไปทางทิศเหนือหรือทิศตะวันออก บางตำราว่าทิศตะวันออกเฉียงเหนือดีที่สุด รองลงมาคือตะวันออก แล้วตะวันออกเฉียงใต้ และห้ามหันไปทางทิศตะวันตกหรือทิศใต้ ที่สำคัญคืออย่าให้เงาบ้านทับศาล เพราะเชื่อว่าพระภูมิจะไม่คุ้มครอง เหมือนคนในบ้านอยู่สูงกว่าท่าน',
+      'ศาลพระภูมิเป็นที่สถิตของเทวดาผู้ดูแลที่ดิน ซึ่งคอยคุ้มครองบ้านและคนในบ้าน คนนิยมให้ศาลหันหน้าไปทางทิศเหนือหรือทิศตะวันออก บางตำราว่าทิศตะวันออกเฉียงเหนือดีที่สุด รองลงมาคือตะวันออก แล้วตะวันออกเฉียงใต้ และห้ามหันไปทางทิศตะวันตกหรือทิศใต้ ที่สำคัญคืออย่าให้เงาบ้านทับศาล เพราะเชื่อว่าพระภูมิจะไม่คุ้มครอง เหมือนคนในบ้านอยู่สูงกว่าท่าน',
     ),
     doThis: [
       b('Stand it on the ground, not inside the house, at least 1 metre from the fence.', 'ตั้งบนพื้นดิน ไม่ตั้งในตัวบ้าน และห่างรั้วอย่างน้อย 1 เมตร'),
@@ -118,10 +118,10 @@ export const THAI_TIPS: HouseTip[] = [
     tradition: 'thai',
     topic: 'facing',
     terms: 'ห้ามปลูกบ้านขวางตะวัน',
-    summary: b('North or east, with the long side running east to west. Most Thais avoid a house facing west.', 'ทิศเหนือหรือตะวันออก ให้ด้านยาวของบ้านวางตามแนวตะวันออก–ตะวันตก คนไทยส่วนใหญ่เลี่ยงบ้านหันทิศตะวันตก'),
+    summary: b('North or east, with the long side running east to west. Most Thais avoid a house facing west.', 'ทิศเหนือหรือตะวันออก ให้ด้านยาวของบ้านวางตามแนวตะวันออก–ตะวันตก คนส่วนใหญ่เลี่ยงบ้านที่หันไปทางตะวันตก'),
     belief: b(
       'Old Thai custom says not to build a house “across the sun” (ขวางตะวัน): its long side should run the same way as the sun’s path, east to west. Building across it was thought to disrespect the land spirits and bring trouble. Most Thais also think a house facing west is unlucky, although Chinese feng shui sees west-facing houses as good for money.',
-      'คนไทยโบราณถือว่าห้ามปลูกบ้านขวางตะวัน ด้านยาวของบ้านควรวางตามทางเดินของดวงอาทิตย์ คือตะวันออกไปตะวันตก ถ้าปลูกขวางถือว่าไม่เคารพเจ้าที่เจ้าทาง ทำให้อยู่ไม่เป็นสุข คนไทยส่วนใหญ่ยังถือว่าบ้านหันทิศตะวันตกไม่ดี แม้ฮวงจุ้ยจีนจะว่าบ้านหันทิศตะวันตกเป็นบ้านรวย',
+      'คนโบราณห้ามปลูกบ้านขวางตะวัน ด้านยาวของบ้านควรวางตามทางเดินของดวงอาทิตย์ คือตะวันออกไปตะวันตก ถ้าปลูกขวางถือว่าไม่เคารพเจ้าที่เจ้าทาง ทำให้อยู่ไม่เป็นสุข คนส่วนใหญ่ยังถือว่าบ้านที่หันไปทางตะวันตกไม่ดี แม้ฮวงจุ้ยจีนจะว่าเป็นบ้านที่เงินทองดี',
     ),
     doThis: [
       b('Choose a house that faces north or east if you can.', 'ถ้าเลือกได้ เลือกบ้านที่หันหน้าไปทางทิศเหนือหรือตะวันออก'),
@@ -130,7 +130,7 @@ export const THAI_TIPS: HouseTip[] = [
     avoid: [b('A west-facing front with no shade: give it deep eaves, trees or heat-reflecting glass.', 'หน้าบ้านทิศตะวันตกที่ไม่มีอะไรบังแดด ถ้าเลี่ยงไม่ได้ ให้ทำชายคายาว ปลูกต้นไม้ หรือใช้กระจกกันความร้อน')],
     sense: b(
       'This one has a clear practical side in Thailand. With the long walls running east to west, they get little direct sun and the house stays cooler. North gets the least sun, east gets gentle morning sun, and west gets the hottest afternoon sun, which Homeday says can push air-conditioning bills up by 20 to 30 per cent.',
-      'เรื่องนี้มีเหตุผลในทางปฏิบัติชัดเจนสำหรับเมืองไทย ถ้าผนังด้านยาววางตามแนวตะวันออก–ตะวันตก ผนังจะโดนแดดตรงน้อย บ้านจึงเย็นกว่า ทิศเหนือโดนแดดน้อยที่สุด ทิศตะวันออกได้แดดอ่อนตอนเช้า ส่วนทิศตะวันตกโดนแดดบ่ายที่ร้อนที่สุด Homeday บอกว่าอาจทำให้ค่าแอร์เพิ่มขึ้น 20–30%',
+      'เรื่องนี้มีเหตุผลในทางปฏิบัติชัดเจนสำหรับเมืองไทย ถ้าผนังด้านยาววางตามแนวตะวันออก–ตะวันตก ผนังจะโดนแดดตรงน้อย บ้านจึงเย็นกว่า ทิศเหนือโดนแดดน้อยที่สุด ทิศตะวันออกได้แดดอ่อนตอนเช้า ส่วนทิศตะวันตกโดนแดดบ่ายที่ร้อนที่สุด โฮมเดย์บอกว่าอาจทำให้ค่าแอร์เพิ่มขึ้น 20–30%',
     ),
     sources: [SRC.homeBeliefs, SRC.tfRuean, SRC.thairathFacing, SRC.homedaySun],
   },
@@ -200,10 +200,10 @@ export const THAI_TIPS: HouseTip[] = [
     summary: b('Invite an odd number of monks, finish their meal before noon, and carry rice and lucky things in first.', 'นิมนต์พระเป็นจำนวนคี่ ถวายเพลให้เสร็จก่อนเที่ยง และนำข้าวสารกับของมงคลเข้าบ้านก่อน'),
     belief: b(
       'Thais bless a new home with a merit-making ceremony. Monks chant, sprinkle holy water, and write a blessing above the front door. Saturday is the day most often avoided for moving in. Some sources match the day to your birth weekday instead: someone born on a Saturday, for example, avoids a Wednesday.',
-      'คนไทยทำบุญขึ้นบ้านใหม่เพื่อความเป็นสิริมงคล พระสงฆ์เจริญพระพุทธมนต์ ประพรมน้ำพระพุทธมนต์ และเจิมเหนือประตูหน้าบ้าน วันที่คนนิยมเลี่ยงที่สุดคือวันเสาร์ บางแหล่งให้ดูวันเกิดของเจ้าของบ้านด้วย เช่น คนเกิดวันเสาร์ให้เลี่ยงวันพุธ',
+      'คนนิยมทำบุญขึ้นบ้านใหม่เพื่อความเป็นสิริมงคล พระสงฆ์เจริญพระพุทธมนต์ ประพรมน้ำพระพุทธมนต์ และเจิมเหนือประตูหน้าบ้าน วันที่คนนิยมเลี่ยงที่สุดคือวันเสาร์ บางแหล่งให้ดูวันเกิดของเจ้าของบ้านด้วย เช่น คนเกิดวันเสาร์ให้เลี่ยงวันพุธ',
     ),
     doThis: [
-      b('Invite 5, 7 or 9 monks, about a week ahead.', 'นิมนต์พระ 5, 7 หรือ 9 รูป ล่วงหน้าราวหนึ่งสัปดาห์'),
+      b('Invite 5, 7 or 9 monks, about a week ahead.', 'นิมนต์พระ 5 7 หรือ 9 รูป ล่วงหน้าราวหนึ่งสัปดาห์'),
       b('Run holy thread from the Buddha image round the house clockwise and back to the bowl of holy water.', 'โยงสายสิญจน์จากพระพุทธรูป วนรอบบ้านตามเข็มนาฬิกา แล้วกลับมาที่บาตรน้ำมนต์'),
       b('Serve the monks’ meal so it ends before noon.', 'ถวายภัตตาหารให้เสร็จก่อนเที่ยง'),
       b('Carry in first a bag of rice with salt, sugar and other dry food, and set it in the middle of the house, so the home never runs short. Lucky sweets such as ทองหยิบ, ทองหยอด and ฝอยทอง are popular too.', 'นำข้าวสาร 1 ถุงกับอาหารแห้ง เช่น เกลือ น้ำตาล เข้าบ้านก่อน วางไว้กลางบ้าน ให้มีกินมีใช้ไม่ขาด ขนมมงคลอย่างทองหยิบ ทองหยอด ฝอยทอง ก็นิยม'),
@@ -221,7 +221,7 @@ export const THAI_TIPS: HouseTip[] = [
     summary: b('“Even stairs are for ghosts, odd stairs are for people.” Count the steps, not the landings.', '"เลขคู่บันไดผี เลขคี่บันไดคน" นับเฉพาะขั้นบันได ไม่นับชานพัก'),
     belief: b(
       'Traditional Thai houses have an odd number of steps, as even numbers are said to belong to spirits. HomePro says the saying came from Chinese belief and many Thai homes took it up. Other old rules: don’t sit on the stairs and don’t skip steps.',
-      'เรือนไทยแต่เดิมมีขั้นบันไดเป็นเลขคี่ เพราะเชื่อว่าเลขคู่เป็นของผี HomePro บอกว่าคำนี้มาจากความเชื่อจีน แล้วบ้านไทยหลายหลังรับมาใช้ ข้อห้ามเก่าอื่นๆ คือ ห้ามนั่งบนบันได และห้ามเดินข้ามขั้น',
+      'เรือนไทยแต่เดิมมีขั้นบันไดเป็นเลขคี่ เพราะเชื่อว่าเลขคู่เป็นของผี โฮมโปรบอกว่าคำนี้มาจากความเชื่อจีน แล้วบ้านไทยหลายหลังรับมาใช้ ข้อห้ามเก่าอื่นๆ คือ ห้ามนั่งบนบันได และห้ามเดินข้ามขั้น',
     ),
     doThis: [
       b('Count only the steps with a riser. Landings don’t count.', 'นับเฉพาะขั้นที่มีลูกตั้ง ไม่นับชานพัก'),
@@ -261,7 +261,7 @@ export const THAI_TIPS: HouseTip[] = [
     avoid: [b('Don’t plant trees taken from a temple at home.', 'ไม่นำต้นไม้จากวัดมาปลูกที่บ้าน')],
     sense: b(
       'Several have practical reasons: frangipani sap is irritating and its branches snap; ระกำ and bougainvillea have thorns; moringa branches break in the wind; โศก roots can harm foundations; and big branches can damage the roof or help a thief climb in.',
-      'หลายต้นมีเหตุผลในทางปฏิบัติ ยางลีลาวดีระคายเคืองและกิ่งเปราะ ระกำและเฟื่องฟ้ามีหนาม กิ่งมะรุมหักง่ายเมื่อลมแรง รากโศกทำลายฐานรากได้ และกิ่งไม้ใหญ่อาจทำหลังคาเสียหายหรือให้ขโมยปีนเข้าบ้าน',
+      'หลายต้นมีเหตุผลในทางปฏิบัติ ยางลีลาวดีทำให้ระคายเคืองและกิ่งเปราะ ระกำและเฟื่องฟ้ามีหนาม กิ่งมะรุมหักง่ายเมื่อลมแรง รากโศกดันฐานรากบ้านให้เสียหายได้ และกิ่งไม้ใหญ่อาจทำหลังคาเสียหายหรือให้ขโมยปีนเข้าบ้าน',
     ),
     sources: [SRC.thairathBadTrees, SRC.kapookBadTrees, SRC.kapookDont, SRC.homeBeliefs],
   },

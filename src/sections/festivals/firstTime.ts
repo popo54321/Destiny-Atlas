@@ -68,11 +68,11 @@ export const FIRST_TIME: Record<string, Both> = {
   shogatsu: b('Visit a shrine in the first three days, or eat one lucky dish such as sweet black beans.', 'ไปศาลเจ้าใน 3 วันแรก หรือกินอาหารมงคลสักอย่าง เช่น ถั่วดำหวาน'),
   setsubun: b('Throw a few roasted beans out of the door, then eat some for luck.', 'โปรยถั่วคั่วออกนอกประตูนิดหน่อย แล้วกินถั่วเพื่อความโชคดี'),
   hinamatsuri: b('Eat scattered sushi (chirashi) with the girls of the family.', 'กินชิราชิซูชิกับเด็กผู้หญิงในบ้าน'),
-  'spring-higan': b('Visit a family grave, or set flowers beside a photo.', 'ไปไหว้หลุมศพของครอบครัว หรือวางดอกไม้ข้างรูป'),
+  'spring-higan': b('Visit a family grave, or set flowers beside a photo.', 'ไปไหว้สุสานของครอบครัว หรือวางดอกไม้ข้างรูป'),
   'kodomo-no-hi': b('Fold or fly a paper carp with a child.', 'พับหรือแขวนปลาคาร์ปกระดาษกับเด็กๆ'),
   tanabata: b('Write a wish on a strip of paper and tie it to a branch.', 'เขียนคำอธิษฐานบนกระดาษแล้วผูกกับกิ่งไม้'),
   obon: b('Join a Bon dance. The steps repeat, so you can follow the person in front.', 'ไปร่วมเต้นบงโอโดริ ท่าเต้นซ้ำๆ กัน ทำตามคนข้างหน้าได้เลย'),
-  'autumn-higan': b('Visit a family grave, or set flowers beside a photo.', 'ไปไหว้หลุมศพของครอบครัว หรือวางดอกไม้ข้างรูป'),
+  'autumn-higan': b('Visit a family grave, or set flowers beside a photo.', 'ไปไหว้สุสานของครอบครัว หรือวางดอกไม้ข้างรูป'),
   'shichi-go-san': b('Take a photo of the children in their best clothes.', 'ถ่ายรูปเด็กๆ ในชุดที่สวยที่สุด'),
   omisoka: b('Eat a bowl of soba before midnight.', 'กินโซบะก่อนเที่ยงคืน'),
   // Korean

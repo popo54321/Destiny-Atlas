@@ -10,26 +10,32 @@ import { tr, type Tr } from '../../i18n/lang.ts'
  */
 const dayWord = (today: boolean) => (today ? { en: 'today', th: 'วันนี้' } : { en: 'on that day', th: 'วันนั้น' })
 
+/** A purpose's Thai name as it sits in a sentence: "เรื่องแต่งงาน", "เรื่องเซ็นสัญญาหรือตกลงธุรกิจ". */
+const aboutTh = (p: Tr) => {
+  const s = (p.th ?? p.en).replace(/ \/ /g, 'หรือ')
+  return s.startsWith('เรื่อง') ? s : `เรื่อง${s}`
+}
+
 /** The day as a whole, for the chosen purpose: what it means and what to do. */
 export function dayAdvice(grade: Grade, purpose: Tr, today = true, goodTimes = true): Tr {
   const en = purpose.en
-  const th = purpose.th ?? purpose.en
+  const th = aboutTh(purpose)
   const w = dayWord(today)
   // The good times are pointed to only when the card shows some.
   switch (grade) {
     case 'Excellent':
-      return { en: `A very good day for “${en}”. If you have something important to do, do it ${w.en}.`, th: `${w.th}ดีมากสำหรับ “${th}” ถ้ามีเรื่องสำคัญ ทำ${w.th}ได้เลย` }
+      return { en: `A very good day for “${en}”. If you have something important to do, do it ${w.en}.`, th: `${w.th}ดีมากสำหรับ${th} มีธุระสำคัญก็ทำ${w.th}ได้เลย` }
     case 'Good':
-      return { en: `A good day for “${en}”. Go ahead${goodTimes ? ', and use one of the good times below if you can' : ''}.`, th: `${w.th}ดีสำหรับ “${th}” ทำได้${goodTimes ? ' ถ้าเลือกเวลาได้ ให้ใช้ช่วงดีด้านล่าง' : 'เลย'}` }
+      return { en: `A good day for “${en}”. Go ahead${goodTimes ? ', and use one of the good times below if you can' : ''}.`, th: `${w.th}ดีสำหรับ${th} ทำได้${goodTimes ? ' ถ้าเลือกเวลาได้ ให้ใช้ช่วงดีด้านล่าง' : 'เลย'}` }
     case 'Fair':
       return {
         en: `An ordinary day for “${en}”. Everyday things are fine. For a big step, ${goodTimes ? 'use a good time below or choose' : 'choose'} a better day.`,
-        th: `${w.th}กลางๆ สำหรับ “${th}” เรื่องทั่วไปทำได้ ถ้าเป็นเรื่องใหญ่ ${goodTimes ? 'ให้ใช้ช่วงดีด้านล่าง หรือเลือกวันที่ดีกว่านี้' : 'ควรเลือกวันที่ดีกว่านี้'}`,
+        th: `${w.th}กลางๆ สำหรับ${th} เรื่องทั่วไปทำได้ ถ้าเป็นเรื่องใหญ่ ${goodTimes ? 'ให้ใช้ช่วงดีด้านล่าง หรือเลือกวันที่ดีกว่านี้' : 'ควรเลือกวันที่ดีกว่านี้'}`,
       }
     case 'Avoid':
       return {
         en: `Not a good day for “${en}”. Put it off if you can. Everyday things are still fine.`,
-        th: `${w.th}ไม่เหมาะกับ “${th}” ถ้าเลื่อนได้ควรเลื่อน ส่วนเรื่องทั่วไปยังทำได้ตามปกติ`,
+        th: `${w.th}ไม่เหมาะกับ${th} ถ้าเลื่อนได้ควรเลื่อน ส่วนเรื่องทั่วไปยังทำได้ตามปกติ`,
       }
   }
 }
@@ -37,17 +43,17 @@ export function dayAdvice(grade: Grade, purpose: Tr, today = true, goodTimes = t
 /** One art's view of the day, in a line. */
 export function artDayLine(grade: Grade, purpose: Tr, today = true): Tr {
   const en = purpose.en
-  const th = purpose.th ?? purpose.en
+  const th = aboutTh(purpose)
   const w = dayWord(today).th
   switch (grade) {
     case 'Excellent':
-      return { en: `A very good day for “${en}”.`, th: `${w}ดีมากสำหรับ “${th}”` }
+      return { en: `A very good day for “${en}”.`, th: `${w}ดีมากสำหรับ${th}` }
     case 'Good':
-      return { en: `A good day for “${en}”.`, th: `${w}ดีสำหรับ “${th}”` }
+      return { en: `A good day for “${en}”.`, th: `${w}ดีสำหรับ${th}` }
     case 'Fair':
-      return { en: `An ordinary day for “${en}”: fine for everyday things.`, th: `${w}กลางๆ สำหรับ “${th}” เรื่องทั่วไปทำได้` }
+      return { en: `An ordinary day for “${en}”: fine for everyday things.`, th: `${w}กลางๆ สำหรับ${th} เรื่องทั่วไปทำได้` }
     case 'Avoid':
-      return { en: `Not a day for “${en}”. Put it off if you can.`, th: `${w}ไม่เหมาะกับ “${th}” ถ้าเลื่อนได้ควรเลื่อน` }
+      return { en: `Not a day for “${en}”. Put it off if you can.`, th: `${w}ไม่เหมาะกับ${th} ถ้าเลื่อนได้ควรเลื่อน` }
   }
 }
 
@@ -105,7 +111,7 @@ const TERM_SCRIPT = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Scr
 /**
  * An hour's "good for" words with any art term taken out to the note: a
  * bracketed term such as "(化忌)" moves out, and กาลกิณี becomes "unlucky"
- * (ดาวอับ in Thai), with the word itself kept for the note. The words come
+ * ("doesn't suit you" in Thai), with the word itself kept for the note. The words come
  * from the Good days hour list, which this page shares and leaves as it is.
  */
 export function plainUse(text: string): { text: string; terms: string[] } {
@@ -117,7 +123,7 @@ export function plainUse(text: string): { text: string; terms: string[] } {
   })
   if (out.includes('กาลกิณี')) {
     terms.push('กาลกิณี')
-    out = out.replace(/your กาลกิณี, /g, '').replace(/กาลกิณี/g, 'ดาวอับ')
+    out = out.replace(/your กาลกิณี, /g, '').replace(/ ?\(กาลกิณี\)/g, '').replace(/กาลกิณี/g, 'สิ่งที่ไม่ถูกโฉลก')
   }
   return { text: out, terms }
 }

@@ -124,7 +124,7 @@ export const TABOO_SIGNS: readonly Sign[] = [
     topic: 'taboos',
     names: { en: 'Writing a living person’s name in red ink', th: 'เขียนชื่อคนที่ยังมีชีวิตด้วยหมึกแดง' },
     readings: [
-      { tradition: 'korean', tone: 'bad', meaning: { en: 'A name in red means that person will die, so it is very rude. Red was used for the names of the dead in family records.', th: 'เขียนชื่อด้วยสีแดงแปลว่าคนนั้นจะตาย จึงเป็นเรื่องไม่สุภาพมาก เพราะสมัยก่อนใช้สีแดงเขียนชื่อคนตายในบันทึกตระกูล' } },
+      { tradition: 'korean', tone: 'bad', meaning: { en: 'A name in red means that person will die, so it is very rude. Red was used for the names of the dead in family records.', th: 'เขียนชื่อด้วยสีแดงแปลว่าคนนั้นจะตาย จึงเป็นเรื่องไม่สุภาพมาก เพราะสมัยก่อนใช้สีแดงเขียนชื่อผู้ล่วงลับในบันทึกตระกูล' } },
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'It is said to shorten the person’s life: officials once wrote death sentences in red, and in folk belief the King of Hell marks the souls to be taken in red in his book of life and death.', th: 'เชื่อว่าจะทำให้อายุสั้น เพราะขุนนางสมัยก่อนใช้หมึกแดงเขียนโทษประหาร และตามความเชื่อพื้นบ้าน ยมบาลใช้สีแดงวงชื่อคนที่จะต้องตายในบัญชีเกิดตาย' } },
       { tradition: 'japanese', tone: 'bad', meaning: { en: 'A person’s name should not be written in red.', th: 'ไม่ควรเขียนชื่อคนด้วยสีแดง' } },
     ],
@@ -148,7 +148,7 @@ export const TABOO_SIGNS: readonly Sign[] = [
     names: { en: 'Leaving washing out overnight', th: 'ตากผ้าทิ้งไว้ตอนกลางคืน' },
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'A wandering spirit may try the clothes on; in another version the ghost Krasue uses them to wipe her mouth.', th: 'ผีเร่ร่อนอาจมาลองสวมเสื้อผ้า อีกเรื่องว่ากระสือจะมาเอาผ้าเช็ดปาก' } },
-      { tradition: 'japanese', tone: 'bad', meaning: { en: 'Washing hung out at night may draw the spirits of the dead.', th: 'ผ้าที่ตากไว้ตอนกลางคืนอาจเรียกวิญญาณคนตายมา' } },
+      { tradition: 'japanese', tone: 'bad', meaning: { en: 'Washing hung out at night may draw the spirits of the dead.', th: 'ผ้าที่ตากไว้ตอนกลางคืนอาจเรียกวิญญาณผู้ล่วงลับมา' } },
     ],
     known: { en: 'Damp night air keeps clothes damp and musty, and washing left out while you sleep can get rained on.', th: 'อากาศกลางคืนชื้น ผ้าจะไม่แห้งและมีกลิ่นอับ และถ้าทิ้งไว้ตอนนอนอาจโดนฝน' },
     sources: [S.timeout, S.smartLocal, S.liveJapan],
@@ -166,8 +166,8 @@ export const TABOO_SIGNS: readonly Sign[] = [
     topic: 'taboos',
     names: { en: 'Stepping on the doorsill', th: 'เหยียบธรณีประตู', local: [{ lang: { en: 'Korean', th: 'เกาหลี' }, text: '문지방' }] },
     readings: [
-      { tradition: 'thai', tone: 'bad', meaning: { en: 'A guardian spirit of the house lives in the raised sill, so stepping on it is rude and may bring bad luck. Step over it.', th: 'ธรณีประตูเป็นที่อยู่ของเทวดาหรือผีที่เฝ้าบ้าน เหยียบถือว่าลบหลู่ท่านและอาจโชคร้าย ให้ก้าวข้าม' } },
-      { tradition: 'chinese', tone: 'bad', meaning: { en: 'Inside the sill belongs to the family, or in a temple to its god, so stepping on it is disrespectful.', th: 'ด้านในธรณีประตูเป็นเขตของเจ้าของบ้าน หรือของเทพในศาลเจ้า เหยียบจึงไม่เคารพ' } },
+      { tradition: 'thai', tone: 'bad', meaning: { en: 'A guardian spirit of the house lives in the raised sill, so stepping on it is rude and may bring bad luck. Step over it.', th: 'ธรณีประตูเป็นที่สถิตของเทวดาหรือผีบ้านผีเรือนที่เฝ้าบ้าน เหยียบถือว่าลบหลู่ท่านและอาจโชคร้าย ให้ก้าวข้าม' } },
+      { tradition: 'chinese', tone: 'bad', meaning: { en: 'Inside the sill belongs to the family, or in a temple to its god, so stepping on it is disrespectful.', th: 'ด้านในธรณีประตูเป็นเขตของเจ้าของบ้าน หรือของเทพในศาลเจ้า เหยียบจึงถือว่าไม่เคารพ' } },
       { tradition: 'korean', tone: 'bad', meaning: { en: 'The sill of the front door is the line between this world and the next, and stepping on it can bring misfortune.', th: 'ธรณีประตูหน้าบ้านเป็นเส้นแบ่งโลกนี้กับโลกหน้า เหยียบแล้วอาจโชคร้าย' } },
     ],
     known: { en: 'A raised sill keeps out water, dust and crawling animals, and in a wooden house stepping on it wears it down or trips you up.', th: 'ธรณีประตูยกสูงช่วยกันน้ำ ฝุ่น และสัตว์เลื้อยคลาน ในบ้านไม้ การเหยียบทำให้สึกหรือสะดุดล้มได้' },
@@ -177,15 +177,15 @@ export const TABOO_SIGNS: readonly Sign[] = [
     id: 'fan-death',
     topic: 'taboos',
     names: { en: 'Sleeping with a fan on in a closed room', th: 'เปิดพัดลมนอนในห้องปิด', local: [{ lang: { en: 'Korean', th: 'เกาหลี' }, text: '선풍기 사망' }] },
-    readings: [{ tradition: 'korean', tone: 'bad', meaning: { en: 'A fan running all night in a closed room can kill you. The belief was widespread in South Korea until the mid-2010s, and some still hold it.', th: 'เปิดพัดลมทั้งคืนในห้องปิดอาจทำให้ตาย ความเชื่อนี้แพร่หลายในเกาหลีใต้จนถึงกลางทศวรรษ 2010 และยังมีคนเชื่ออยู่' } }],
-    known: { en: 'A fan only moves the air and uses up no oxygen. A doctor told Korea JoongAng Daily that no death caused by a fan has been reported anywhere.', th: 'พัดลมแค่พัดอากาศให้เคลื่อน ไม่ได้ใช้ออกซิเจน แพทย์คนหนึ่งบอกโคเรียจุงอังเดลีว่ายังไม่เคยมีรายงานคนตายเพราะพัดลมที่ไหนเลย' },
+    readings: [{ tradition: 'korean', tone: 'bad', meaning: { en: 'A fan running all night in a closed room can kill you. The belief was widespread in South Korea until the mid-2010s, and some still hold it.', th: 'เปิดพัดลมทั้งคืนในห้องปิดอาจทำให้เสียชีวิต ความเชื่อนี้แพร่หลายในเกาหลีใต้จนถึงราว ค.ศ. 2015 และยังมีคนเชื่ออยู่' } }],
+    known: { en: 'A fan only moves the air and uses up no oxygen. A doctor told Korea JoongAng Daily that no death caused by a fan has been reported anywhere.', th: 'พัดลมแค่พัดอากาศให้เคลื่อน ไม่ได้ใช้ออกซิเจน แพทย์คนหนึ่งบอกโคเรียจุงอังเดลีว่ายังไม่เคยมีรายงานว่าใครเสียชีวิตเพราะพัดลมที่ไหนเลย' },
     sources: [S.fanDeath, S.joongang, S.koreaNet],
   },
   {
     id: 'hearse-thumbs',
     topic: 'taboos',
     names: { en: 'A hearse goes by', th: 'รถศพแล่นผ่าน', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: '霊柩車を見たら親指を隠す' }] },
-    readings: [{ tradition: 'japanese', tone: 'bad', meaning: { en: 'Hide your thumbs in your fists. The thumb is the “parent finger” (親指), so hiding it protects your parents; another version says it stops the dead person’s spirit getting in under your thumbnail.', th: 'ให้กำนิ้วโป้งซ่อนไว้ในมือ นิ้วโป้งภาษาญี่ปุ่นแปลว่า “นิ้วพ่อแม่” (親指) การซ่อนไว้จึงปกป้องพ่อแม่ อีกเรื่องว่ากันไม่ให้วิญญาณคนตายเข้าทางเล็บโป้ง' } }],
+    readings: [{ tradition: 'japanese', tone: 'bad', meaning: { en: 'Hide your thumbs in your fists. The thumb is the “parent finger” (親指), so hiding it protects your parents; another version says it stops the dead person’s spirit getting in under your thumbnail.', th: 'ให้กำนิ้วโป้งซ่อนไว้ในมือ นิ้วโป้งภาษาญี่ปุ่นแปลว่า “นิ้วพ่อแม่” (親指) การซ่อนไว้จึงปกป้องพ่อแม่ อีกเรื่องว่ากันไม่ให้วิญญาณผู้ล่วงลับเข้าทางเล็บโป้ง' } }],
     sources: [S.liveJapan, S.japan],
   },
 ]

@@ -2,7 +2,7 @@
 import type { Festival } from './types.ts'
 import { b, SRC } from './sources.ts'
 
-const NO_ALCOHOL = b('Shops may not sell alcohol on this day under Thai law, and many people keep the five precepts.', 'วันนี้ร้านค้าส่วนใหญ่งดขายเหล้า และหลายคนถือศีล 5')
+const NO_ALCOHOL = b('Thai law bans selling alcohol on this day, except in some places such as hotels, licensed nightspots and international airports. Many people keep the five precepts.', 'วันนี้กฎหมายห้ามขายเหล้า ยกเว้นบางที่ เช่น โรงแรม สถานบันเทิงที่มีใบอนุญาต และสนามบินนานาชาติ หลายคนยังถือศีล 5 ในวันนี้ด้วย')
 const TEMPLE_DRESS = b('Wear white or plain, polite clothes that cover your shoulders and knees.', 'ใส่ชุดขาวหรือชุดสุภาพสีเรียบ ปิดไหล่และเข่า')
 const ALMS = b('Food for the monks in the morning: rice, savoury dishes, sweets, fruit and drinking water.', 'อาหารใส่บาตรตอนเช้า ข้าว กับข้าว ขนม ผลไม้ และน้ำดื่ม')
 const WIAN_TIAN = b('In the evening, walk three times round the ordination hall clockwise, holding a candle, three sticks of incense and flowers.', 'ตอนค่ำ เวียนเทียนรอบโบสถ์ 3 รอบ ตามเข็มนาฬิกา ถือเทียน ธูป 3 ดอก และดอกไม้')
@@ -114,7 +114,7 @@ export const THAI_FESTIVALS: Festival[] = [
     offerings: [
       b('Krayasart (กระยาสารท), a sweet of rice, beans, sesame and palm sugar, eaten with small Kluai Khai bananas.', 'กระยาสารท ทำจากข้าว ถั่ว งา และน้ำตาลปี๊บ กินคู่กับกล้วยไข่'),
       ALMS,
-      b('In the South, a decorated basket of food and household goods for the temple (หฺมฺรับ), with five kinds of sweets.', 'ทางใต้ จัดหฺมฺรับ สำรับอาหารและของใช้ใส่ขนม 5 อย่าง ยกไปถวายวัด'),
+      b('In the South, a decorated basket of food and household goods for the temple (หมฺรับ), with five kinds of sweets.', 'ทางใต้ จัดหมฺรับ สำรับอาหารและของใช้ใส่ขนม 5 อย่าง ยกไปถวายวัด'),
     ],
     whatToDo: [
       b('Give alms and pour water (กรวดน้ำ) to pass the merit to the dead.', 'ตักบาตรและกรวดน้ำอุทิศส่วนกุศลให้ผู้ล่วงลับ'),

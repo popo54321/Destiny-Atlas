@@ -63,7 +63,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
     when: b('The day of the Qingming solar term, 4 or 5 April. Families in Thailand go on a day near it, often in the ten days before.', 'วันเริ่มช่วงชิงหมิง (清明) หนึ่งใน 24 ช่วงฤดูของปฏิทินจีน คือ 4 หรือ 5 เมษายน ครอบครัวในไทยมักไปวันใกล้ๆ กัน ส่วนใหญ่ในช่วง 10 วันก่อน'),
     whatFor: b(
       'The day to visit the graves of parents and ancestors. Families clean the grave, repaint the writing, make offerings and eat together there, as a way of looking after the dead.',
-      'วันไปไหว้ฮวงซุ้ยพ่อแม่และบรรพบุรุษ ครอบครัวช่วยกันทำความสะอาดหลุมศพ ทาสีตัวหนังสือใหม่ เซ่นไหว้ และกินข้าวด้วยกันที่นั่น เป็นการดูแลผู้ล่วงลับ',
+      'วันไปไหว้ฮวงซุ้ยพ่อแม่และบรรพบุรุษ ครอบครัวช่วยกันทำความสะอาด ทาสีตัวหนังสือใหม่ เซ่นไหว้ และกินข้าวด้วยกันที่นั่น เป็นการดูแลผู้ล่วงลับ',
     ),
     offerings: [SAM_SAE, FRUIT, INCENSE, PAPER, b('Five-coloured paper strips laid on the grave mound, to show it has been looked after.', 'กระดาษห้าสี วางบนเนินฮวงซุ้ย บอกว่ามีลูกหลานมาดูแลแล้ว')],
     whatToDo: [
@@ -163,7 +163,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
       'เจ้าเตาไฟขึ้นสวรรค์ไปรายงานเรื่องของครอบครัวตลอดปีต่อเง็กเซียนฮ่องเต้ ครอบครัวไหว้ขนมหวานให้ท่านพูดแต่เรื่องดี แล้วทำความสะอาดบ้านระหว่างที่ท่านไม่อยู่',
     ),
     offerings: [b('Sticky sweets: malt candy, sesame sweets and sugar cane.', 'ขนมหวานเหนียวๆ ตังเม ขนมงา และอ้อย'), FRUIT, INCENSE, PAPER],
-    whatToDo: [b('Pray at the stove or kitchen and see the god off.', 'ไหว้ที่เตาหรือในครัว ส่งเจ้าขึ้นสวรรค์ (ไหว้เจ้าเตาไฟ)ขึ้นสวรรค์'), b('Start the big New Year clean.', 'เริ่มทำความสะอาดบ้านครั้งใหญ่รับตรุษจีน')],
+    whatToDo: [b('Pray at the stove or kitchen and see the god off.', 'ไหว้ที่เตาหรือในครัว ส่งเจ้าเตาไฟขึ้นสวรรค์'), b('Start the big New Year clean.', 'เริ่มทำความสะอาดบ้านครั้งใหญ่รับตรุษจีน')],
     goodDays: [{ purpose: 'cleaning', from: 0, days: 6, why: b('A good day for the big clean while the Kitchen God is away', 'วันดีทำความสะอาดบ้านช่วงที่เจ้าเตาไฟขึ้นสวรรค์') }],
     sources: [SRC.kitchenGod],
   },

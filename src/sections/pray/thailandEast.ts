@@ -25,10 +25,10 @@ export const THAI_EAST_PLACES: Place[] = [
       'People come here to ask to get out of debt and for luck with money. They pray to Luang Pho Plot Ni, who is believed to ease money troubles. The temple has a large Buddha image and a stupa that stands out in the open countryside.',
       'คนมาขอให้ปลดหนี้และขอโชคลาภเรื่องเงิน โดยไหว้หลวงพ่อปลดหนี้ ที่เชื่อกันว่าช่วยปลดทุกข์เรื่องเงินได้ ในวัดมีพระพุทธรูปองค์ใหญ่ และพระเจดีย์ตั้งอยู่กลางธรรมชาติ',
     ),
-    howToPray: [INCENSE, b('Pray to Luang Pho Plot Ni and say what debt you want to be free of.', 'ไหว้หลวงพ่อปลดหนี้ แล้วบอกว่าอยากปลดหนี้เรื่องไหน'), ONE_WISH],
+    howToPray: [INCENSE, b('Pray to Luang Pho Plot Ni and say what debt you want to be free of.', 'ไหว้หลวงพ่อปลดหนี้ แล้วบอกว่าอยากปลดหนี้ก้อนไหน'), ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Free to enter. Opening hours are not known.', 'เข้าฟรี ยังไม่ทราบเวลาเปิดปิด'),
+    visitNote: b('Free to enter. Opening hours are not known.', 'เข้าฟรี ยังไม่รู้เวลาเปิดปิด'),
     sources: [SRC.poOceanlife20sacred],
   },
   {
@@ -42,9 +42,9 @@ export const THAI_EAST_PLACES: Place[] = [
     askFor: ['work'],
     why: b(
       'The temple is on the Bang Pakong River and remembers a battle won here by the army of Phraya Tak (later King Taksin) against the Burmese. Its chapel is gold, said to be the only one like it in Thailand. People pray to the king’s statue for good luck and success at work.',
-      'วัดอยู่ริมแม่น้ำบางปะกง เป็นที่ระลึกถึงชัยชนะของกองทัพพระยาตากที่รบชนะพม่า พระอุโบสถเป็นสีทองทั้งหลัง ว่ากันว่ามีหลังเดียวในไทย คนนิยมมากราบพระบรมราชานุสาวรีย์ ขอให้โชคดีมีชัยเรื่องงาน',
+      'วัดอยู่ริมแม่น้ำบางปะกง เป็นที่ระลึกถึงชัยชนะของกองทัพพระยาตากที่รบชนะพม่า พระอุโบสถเป็นสีทองทั้งหลัง ว่ากันว่ามีหลังเดียวในไทย คนนิยมมาถวายสักการะพระบรมราชานุสาวรีย์ ขอให้โชคดีมีชัยเรื่องงาน',
     ),
-    howToPray: [INCENSE, b('Pay respect at King Taksin’s statue and ask for help at work.', 'กราบสักการะพระบรมราชานุสาวรีย์สมเด็จพระเจ้าตากสิน แล้วขอพรเรื่องงาน'), ONE_WISH],
+    howToPray: [INCENSE, b('Pay respect at King Taksin’s statue and ask for help at work.', 'ถวายสักการะพระบรมราชานุสาวรีย์สมเด็จพระเจ้าตากสิน แล้วขอพรเรื่องงาน'), ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
     visitNote: b('By the Bang Pakong River in Tambon Pak Nam, Bang Khla. Free to enter.', 'อยู่ริมแม่น้ำบางปะกง ต.ปากน้ำ อ.บางคล้า เข้าฟรี'),
@@ -85,7 +85,7 @@ export const THAI_EAST_PLACES: Place[] = [
     askFor: ['protection'],
     why: b(
       'People come to drive away bad luck. The temple holds a ceremony to ward off misfortune and lift your fortune (สะเดาะเคราะห์, บังสุกุลเป็น-ตาย), and gives out blessed water. The ceremony goes back to the time of Luang Pho Kan, who is still deeply respected in Chonburi.',
-      'คนมาสะเดาะเคราะห์ วัดมีพิธีสวดสะเดาะเคราะห์ บังสุกุลเป็น-ตาย เสริมดวงชะตา และรับน้ำพระพุทธมนต์ ตามความเชื่อ พิธีนี้สืบทอดมาตั้งแต่สมัยหลวงพ่อก้าน ซึ่งชาวชลบุรียังศรัทธามาก',
+      'คนมาสะเดาะเคราะห์กันที่นี่ วัดมีพิธีสวดสะเดาะเคราะห์ บังสุกุลเป็น-ตาย เสริมดวงชะตา และรับน้ำพระพุทธมนต์ พิธีนี้สืบทอดกันมาตั้งแต่สมัยหลวงพ่อก้าน ซึ่งชาวชลบุรียังศรัทธามาก',
     ),
     howToPray: [
       b('Pay respect to Luang Pho Kan in the chapel.', 'กราบสักการะหลวงพ่อก้านในพระอุโบสถ'),
@@ -192,12 +192,12 @@ export const THAI_EAST_PLACES: Place[] = [
     askFor: ['luck', 'money'],
     why: b(
       'This was overgrown, abandoned land. The story goes that someone found the Ganesha statues, cleaned the place up and made a wish, then won a six-figure sum. They posted about it online, the post spread, and now many people come here to ask for luck.',
-      'เดิมเป็นป่ารกร้าง เล่ากันว่ามีคนมาพบองค์พระพิฆเนศ ทำความสะอาด แล้วขอพร จากนั้นสมหวัง ได้โชคหลักแสน เขาเล่าลงโซเชียลมีเดียจนเป็นกระแส คนเลยมาขอโชคกันมาก',
+      'เดิมเป็นป่ารกร้าง เล่ากันว่ามีคนมาพบองค์พระพิฆเนศ ทำความสะอาด แล้วขอพร จากนั้นสมหวัง ได้โชคหลักแสน พอเล่าลงโซเชียลก็เป็นกระแส คนเลยมาขอโชคกันมาก',
     ),
     howToPray: [INCENSE, b('Pray to Ganesha and ask for one thing.', 'ไหว้พระพิฆเนศ แล้วขอเรื่องเดียว')],
     offerings: [b('Flowers, fruit and sweets.', 'ดอกไม้ ผลไม้ และขนมหวาน'), NO_MEAT],
     etiquette: [SHRINE_DRESS, b('The grounds are old and uneven, so watch your step.', 'พื้นที่เก่าและไม่เรียบ ระวังการเดิน')],
-    visitNote: b('Go in daylight. Free to enter. Opening hours are not known.', 'ควรไปตอนกลางวัน เข้าฟรี ยังไม่ทราบเวลาเปิดปิด'),
+    visitNote: b('Go in daylight. Free to enter. Opening hours are not known.', 'ควรไปตอนกลางวัน เข้าฟรี ยังไม่รู้เวลาเปิดปิด'),
     sources: [SRC.poNayooSaaymuut],
   },
   {
@@ -216,7 +216,7 @@ export const THAI_EAST_PLACES: Place[] = [
     howToPray: [INCENSE, b('Pray to Luang Pho Phuttha Chai Mongkhon and ask to stay safe, on land and at sea.', 'กราบหลวงพ่อพุทธชัยมงคล ขอให้แคล้วคลาดปลอดภัยทั้งทางบกและทางทะเล'), ONE_WISH],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('On South Pattaya Road. Open in the daytime; exact hours are not known.', 'อยู่ถนนพัทยาใต้ เปิดช่วงกลางวัน ยังไม่ทราบเวลาแน่นอน'),
+    visitNote: b('On South Pattaya Road. Open in the daytime; exact hours are not known.', 'อยู่ถนนพัทยาใต้ เปิดช่วงกลางวัน ยังไม่รู้เวลาแน่นอน'),
     sources: [SRC.poTrueidtravRplDl73X],
   },
   {
@@ -250,7 +250,7 @@ export const THAI_EAST_PLACES: Place[] = [
     askFor: ['protection'],
     why: b(
       'People who feel stuck come for the “life-turning chapel” (โบสถ์พลิกชีวิต). There they say sorry for past wrongs (ขอขมากรรม), take back old oaths and lift curses, and chant a prayer for wealth. Locals believe King Taksin camped here while breaking through the Burmese lines.',
-      'คนที่รู้สึกชีวิตติดขัด ดวงไม่ขึ้น นิยมมาที่ "โบสถ์พลิกชีวิต" ทำพิธีขอขมากรรม ถอนคำสาบาน ถอนคำสาปแช่ง และสวดคาถาเงินล้าน ชาวบ้านเชื่อว่าที่นี่เคยเป็นค่ายของพระเจ้าตากสินตอนนำทัพฝ่าวงล้อมพม่า',
+      'คนที่รู้สึกชีวิตติดขัด ดวงไม่ขึ้น นิยมมาที่ "โบสถ์พลิกชีวิต" ทำพิธีขอขมากรรม ถอนคำสาบาน ถอนคำสาปแช่ง และสวดคาถาเงินล้าน ชาวบ้านเชื่อว่าสมเด็จพระเจ้าตากสินมหาราชเคยทรงตั้งค่ายที่นี่ ตอนนำทัพฝ่าวงล้อมพม่า',
     ),
     howToPray: [
       b('Light incense and a candle, and say words of apology for past wrongs.', 'จุดธูปเทียน แล้วกล่าวคำขอขมา'),
@@ -281,7 +281,7 @@ export const THAI_EAST_PLACES: Place[] = [
     ],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('The temple is over 130 years old, with a reclining Buddha hall from King Taksin’s time. It also offers horoscope readings by birth date. The date of the yearly ceremony changes, so ask the temple.', 'วัดอายุกว่า 130 ปี มีวิหารพระนอนสมัยพระเจ้าตากสิน และมีตรวจดวงชะตาตามวันเกิด วันจัดพิธีประจำปีเปลี่ยนได้ ถามทางวัดก่อน'),
+    visitNote: b('The temple is over 130 years old, with a reclining Buddha hall from King Taksin’s time. It also offers horoscope readings by birth date. The date of the yearly ceremony changes, so ask the temple.', 'วัดอายุกว่า 130 ปี มีวิหารพระนอนสมัยสมเด็จพระเจ้าตากสินมหาราช และมีตรวจดวงชะตาตามวันเกิด วันจัดพิธีประจำปีเปลี่ยนได้ ถามทางวัดก่อน'),
     sources: [SRC.poKapook300557],
   },
   {
@@ -299,7 +299,7 @@ export const THAI_EAST_PLACES: Place[] = [
     howToPray: [b('Bow in front of the shrine, make your wish quietly, then bow again.', 'โค้งคำนับหน้าศาล อธิษฐานเงียบๆ แล้วโค้งอีกครั้ง'), ONE_WISH],
     offerings: [b('A small donation, if you wish.', 'ทำบุญตามกำลัง')],
     etiquette: [SHRINE_DRESS, QUIET],
-    visitNote: b('Free to enter. Opening hours are not known.', 'เข้าฟรี ยังไม่ทราบเวลาเปิดปิด'),
+    visitNote: b('Free to enter. Opening hours are not known.', 'เข้าฟรี ยังไม่รู้เวลาเปิดปิด'),
     sources: [SRC.poLemon875156363],
   },
   {
@@ -312,12 +312,12 @@ export const THAI_EAST_PLACES: Place[] = [
     askFor: ['protection'],
     why: b(
       'People come to ask Durga for her strength to clear the obstacles in their way.',
-      'คนมาขอพลังพระแม่ให้ช่วยขจัดอุปสรรคในชีวิต',
+      'คนมาขอให้พระแม่ช่วยขจัดอุปสรรคในชีวิต',
     ),
     howToPray: [INCENSE, b('Pray to Durga and name the obstacle you want cleared.', 'ไหว้พระแม่ทุรคา แล้วบอกอุปสรรคที่อยากให้หมดไป')],
     offerings: [b('Flowers, garlands, fruit and sweets.', 'ดอกไม้ พวงมาลัย ผลไม้ และขนมหวาน')],
     etiquette: [SHRINE_DRESS, NO_MEAT],
-    visitNote: b('Free to enter. Opening hours are not known.', 'เข้าฟรี ยังไม่ทราบเวลาเปิดปิด'),
+    visitNote: b('Free to enter. Opening hours are not known.', 'เข้าฟรี ยังไม่รู้เวลาเปิดปิด'),
     sources: [SRC.poLemon875156363],
   },
   {
@@ -344,7 +344,7 @@ export const THAI_EAST_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Bang Phra, Sriracha, Chonburi', 'บางพระ อ.ศรีราชา จ.ชลบุรี'),
-    deity: b('Phra Mae Thorani, the Earth goddess, and the temple’s abbots, Luang Pho Sanga and before him Luang Pho Yongyut', 'พระแม่ธรณี และเจ้าอาวาสของวัด หลวงพ่อสังข์ และหลวงพ่อยงยุทธ เจ้าอาวาสรูปก่อน'),
+    deity: b('Phra Mae Thorani, the Earth goddess, and the temple’s abbots, Luang Pho Sanga and before him Luang Pho Yongyut', 'พระแม่ธรณี หลวงพ่อสังข์ เจ้าอาวาสของวัด และหลวงพ่อยงยุทธ เจ้าอาวาสรูปก่อน'),
     askFor: ['house', 'money'],
     why: b(
       'People bring the deeds of a house or land they want to sell. In 2023 Pattaya Mail reported thousands of owners and estate agents at a ceremony here, where the abbot sprinkled holy water on more than 3,000 deeds so the land would sell easily and at a good price. Some said they sold within a week.',

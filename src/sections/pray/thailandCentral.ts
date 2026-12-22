@@ -59,7 +59,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     deity: b('The Trimurti: the Hindu gods Brahma, Vishnu and Shiva in one figure', 'พระตรีมูรติ คือพระพรหม พระวิษณุ และพระศิวะ รวมในองค์เดียว'),
     askFor: ['love', 'visa', 'work'],
     why: b(
-      'Thairath calls this the real Trimurti (ของจริง). Guides disagree about the better-known five-headed figure in front of CentralWorld: some call it the Trimurti, others say it is Sadashiva, a form of Shiva. People come here to ask for love and for success at work, and นิวสเต็ป, a work-and-travel agency, lists it among five places in Bangkok to pray before a US visa interview.',
+      'Thairath calls this the real Trimurti (ของจริง). Guides disagree about the better-known five-headed figure in front of CentralWorld: some call it the Trimurti, others say it is Sadashiva, a form of Shiva. People come here to ask for love and for success at work, and New Step, a work-and-travel agency, lists it among five places in Bangkok to pray before a US visa interview.',
       'ไทยรัฐระบุว่าองค์นี้คือพระตรีมูรติ “ของจริง” ส่วนเทวรูปห้าเศียรที่คนรู้จักมากกว่าที่ลานหน้าเซ็นทรัลเวิลด์ คู่มือพูดไม่ตรงกัน บ้างว่าเป็นพระตรีมูรติ บ้างว่าเป็นพระสทาศิวะ (พระศิวะห้าเศียร) คนมาขอเรื่องความรักและการงาน และบริษัทเวิร์กแอนด์ทราเวลชื่อนิวสเต็ป จัดให้เป็นหนึ่งในห้าที่ขอพรในกรุงเทพฯ ก่อนสัมภาษณ์วีซ่าอเมริกา',
     ),
     howToPray: [
@@ -87,7 +87,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['children', 'protection', 'work'],
     why: b(
       'People say Uma Devi brings a happy home and keeps the family safe from harm. They ask for a peaceful married life, good children and enough money to raise them, and pregnant women ask for an easy, safe birth. People in charge of others also ask that the people under them are well looked after.',
-      'เชื่อกันว่าพระแม่อุมาเทวีประทานความสุขให้ครอบครัว และคุ้มครองให้พ้นอันตรายทั้งปวง คนนิยมขอให้ครองเรือนอย่างผาสุก ขอลูกที่ดี และขอทรัพย์ไว้เลี้ยงลูก หญิงตั้งครรภ์มาขอให้คลอดง่ายปลอดภัย คนเป็นหัวหน้าก็มาขอให้ดูแลลูกน้องได้อย่างเป็นสุข',
+      'เชื่อกันว่าพระแม่อุมาเทวีประทานความสุขให้ครอบครัว และคุ้มครองให้พ้นอันตรายทั้งปวง คนนิยมขอให้ชีวิตคู่มีความสุข ขอลูกที่ดี และขอทรัพย์ไว้เลี้ยงลูก หญิงตั้งครรภ์มาขอให้คลอดง่ายปลอดภัย คนเป็นหัวหน้าก็มาขอให้ดูแลลูกน้องได้อย่างเป็นสุข',
     ),
     howToPray: [
       b('Light 10 sticks of incense and offer flowers.', 'จุดธูป 10 ดอก และถวายดอกไม้'),
@@ -240,7 +240,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     ),
     howToPray: [
       b('For love, use the ordinary fortune-stick cup; for health, use the medicine cup.', 'ขอเรื่องความรักให้เสี่ยงเซียมซีกระบอกทั่วไป ขอเรื่องสุขภาพให้เสี่ยงกระบอกยา'),
-      b('Picture the partner you want, and keep it realistic: someone good, with the same values, who will help you grow.', 'ตั้งจิตขอคู่ตามสเปกที่อยากได้ แต่ให้อยู่บนความเป็นจริง ขอคู่ที่เป็นคนดี ศีลเสมอกัน และส่งเสริมกัน'),
+      b('Picture the partner you want, and keep it realistic: someone good, with the same values, who will help you grow.', 'ตั้งจิตขอคู่แบบที่อยากได้ แต่อย่าขอเกินจริง ขอคนดี ศีลเสมอกัน และส่งเสริมกัน'),
       ONE_WISH,
     ],
     offerings: [
@@ -300,7 +300,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['work', 'money'],
     why: b(
       'People come to ask King Rama V for a life that goes well, in business or at work, whether they work for a company or the government. The belief is that he grants what you ask as long as your heart is honest and you have no thought of cheating.',
-      'เป็นที่เลื่องลือเรื่องขอให้ชีวิตรุ่งเรือง ทั้งธุรกิจและการงาน ไม่ว่าจะทำงานเอกชนหรือรับราชการ เชื่อกันว่าขอแค่มีจิตบริสุทธิ์ ไม่คิดคดโกง พระองค์จะพระราชทานพรให้สมหวัง',
+      'เป็นที่เลื่องลือเรื่องขอให้ชีวิตรุ่งเรือง ทั้งธุรกิจและการงาน ไม่ว่าจะทำงานเอกชนหรือรับราชการ เชื่อกันว่าถ้าใจบริสุทธิ์ ไม่คิดคดโกง ขอแล้วจะสมหวัง',
     ),
     howToPray: [b('Offer flowers or a garland and pay respect to the statue.', 'ถวายดอกไม้หรือพวงมาลัย แล้วถวายความเคารพพระบรมรูป'), b('Ask with an honest heart, for one thing.', 'อธิษฐานด้วยใจบริสุทธิ์ ขอเรื่องเดียว')],
     offerings: [b('Flowers or a garland.', 'ดอกไม้หรือพวงมาลัย')],
@@ -319,7 +319,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['luck', 'work'],
     why: b(
       'People here call him Pho Pu Thepharak. About ten years before Thairath wrote about him, he was so famous for luck and success that people gave thanks with outdoor film shows and likay (Thai folk theatre), and stalls lined both sides of the road. Thairath reports that some even won the first prize in the lottery.',
-      'คนแถวนี้เรียกท่านว่า “พ่อปู่เทพารักษ์” ไทยรัฐเล่าว่าเมื่อราวสิบปีก่อน ท่านดังเรื่องให้โชคลาภและความสำเร็จมาก ถึงขั้นมีคนแก้บนด้วยการเปิดวิกฉายหนังและจ้างลิเกมาเล่น ร้านค้ามาตั้งเต็มสองฝั่งถนน ไทยรัฐบอกว่ามีคนถูกรางวัลที่ 1 ด้วย',
+      'คนแถวนี้เรียกท่านว่า “พ่อปู่เทพารักษ์” ตอนที่ไทยรัฐเขียนถึงท่าน เล่าย้อนไปว่าราวสิบปีก่อนหน้านั้น ท่านดังเรื่องให้โชคลาภและความสำเร็จมาก ถึงขั้นมีคนแก้บนด้วยการเปิดวิกฉายหนังและจ้างลิเกมาเล่น ร้านค้ามาตั้งเต็มสองฝั่งถนน ไทยรัฐบอกว่ามีคนถูกรางวัลที่ 1 ด้วย',
     ),
     howToPray: [LIGHT_INCENSE, ONE_WISH],
     offerings: [FLOWERS],
@@ -339,7 +339,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['health', 'protection'],
     why: b(
       'People come to pay respect to Luang Pu Tian and ask for good health, for bad luck to pass them by, and for a calm, smooth life. The temple’s buildings are more than 400 years old.',
-      'คนมาสักการะหลวงปู่เทียน ขอให้สุขภาพแข็งแรง ปัดเป่าเคราะห์ร้าย และให้ชีวิตราบรื่นร่มเย็น วัดนี้มีสถาปัตยกรรมเก่าแก่อายุกว่า 400 ปี',
+      'คนมาสักการะหลวงปู่เทียน ขอให้สุขภาพแข็งแรง ปัดเป่าเคราะห์ร้าย และให้ชีวิตราบรื่นร่มเย็น อาคารในวัดอายุกว่า 400 ปี',
     ),
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
@@ -358,7 +358,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['protection', 'work', 'luck', 'money'],
     why: b(
       'An old temple best known for its Phra Rahu. People believe praying to Rahu turns bad luck into good and brings success at work, luck and money. The temple also has old objects, a finely decorated chapel, and a long history of teaching astronomy, astrology and herbal medicine.',
-      'วัดเก่าแก่ที่ดังเรื่องพระราหู เชื่อกันว่าไหว้พระราหูแล้วท่านจะช่วยเปลี่ยนเรื่องร้ายให้กลายเป็นดี การงานก้าวหน้า มีโชคลาภ และร่ำรวย ในวัดยังมีโบราณวัตถุ อุโบสถลวดลายงดงาม และมีการศึกษาดาราศาสตร์ โหราศาสตร์ และสมุนไพรมาแต่โบราณ',
+      'วัดเก่าแก่ที่ดังเรื่องพระราหู เชื่อกันว่าไหว้พระราหูแล้วท่านจะช่วยเปลี่ยนเรื่องร้ายให้กลายเป็นดี การงานก้าวหน้า มีโชคลาภ และร่ำรวย ในวัดยังมีของเก่าและอุโบสถลวดลายงดงาม และสอนดาราศาสตร์ โหราศาสตร์ กับสมุนไพรกันมานาน',
     ),
     howToPray: [LIGHT_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
@@ -398,7 +398,7 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['work', 'study', 'charm', 'luck', 'health'],
     why: b(
       'Luang Pho To has been the most revered image in Suphan Buri for a very long time. People ask him for success at work and in study, for passing entrance exams, and for senior people to help and back them. Others ask for luck, good trade and good health.',
-      'หลวงพ่อโตเป็นพระคู่บ้านคู่เมืองสุพรรณมาช้านาน คนนิยมขอเรื่องการงาน การเรียน สอบเข้า และขอให้มีผู้ใหญ่ช่วยเหลืออุปถัมภ์ บางคนขอโชคลาภ ค้าขายดี และสุขภาพแข็งแรง',
+      'หลวงพ่อโตเป็นพระคู่บ้านคู่เมืองสุพรรณมาช้านาน คนนิยมขอเรื่องการงาน การเรียน สอบเข้า และขอให้มีผู้ใหญ่คอยช่วย บางคนขอโชคลาภ ค้าขายดี และสุขภาพแข็งแรง',
     ),
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [b('Flowers, garlands and boiled eggs.', 'ดอกไม้ พวงมาลัย และไข่ต้ม')],
@@ -413,11 +413,11 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     country: 'thailand',
     region: b('Amphawa, Samut Songkhram', 'อ.อัมพวา จ.สมุทรสงคราม'),
     address: '93 Moo 9, Bang Chang, Amphawa, Samut Songkhram',
-    deity: b('Thao Wessuwan, a guardian god who keeps evil away and owns great treasure; and the body of Luang Pho Nueang, a former abbot, which has not decayed', 'ท้าวเวสสุวรรณ เทพผู้ปกป้องคนจากสิ่งชั่วร้าย และเป็นเทพแห่งทรัพย์ และสรีรสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง อดีตเจ้าอาวาส'),
+    deity: b('Thao Wessuwan, a guardian god who keeps evil away and owns great treasure; and the body of Luang Pho Nueang, a former abbot, which has not decayed', 'ท้าวเวสสุวรรณ เทพผู้ปกป้องคนจากสิ่งชั่วร้ายและเป็นเทพแห่งทรัพย์ กับสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง อดีตเจ้าอาวาส'),
     askFor: ['money', 'luck', 'protection'],
     why: b(
       'An old temple on Khlong Amphawa, built late in the Ayutthaya period. Many come to pay respect to the body of Luang Pho Nueang Kowit, a former abbot, which has not decayed, and to see the marble chapel. People believe Thao Wessuwan protects people from evil and, because he owns great treasure, brings wealth to those who pray to him.',
-      'วัดเก่าแก่ริมคลองอัมพวา สร้างตั้งแต่สมัยอยุธยาตอนปลาย คนมากราบสรีรสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง โกวิท อดีตเจ้าอาวาส และชมโบสถ์จัตุรมุขหินอ่อน เชื่อกันว่าท้าวเวสสุวรรณคุ้มครองโลกและป้องกันสิ่งชั่วร้าย ท่านมีสมบัติมากมาย ใครได้กราบไหว้จะมีโชคลาภ ร่ำรวย',
+      'วัดเก่าแก่ริมคลองอัมพวา สร้างตั้งแต่สมัยอยุธยาตอนปลาย คนมากราบสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง โกวิท อดีตเจ้าอาวาส และชมโบสถ์จัตุรมุขหินอ่อน เชื่อกันว่าท้าวเวสสุวรรณคุ้มครองโลกและป้องกันสิ่งชั่วร้าย ท่านมีสมบัติมากมาย ใครได้กราบไหว้จะมีโชคลาภ ร่ำรวย',
     ),
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],
@@ -454,12 +454,12 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     askFor: ['money', 'work'],
     why: b(
       'Luang Pho Ruay, a monk many people revere, lived at this temple. People come to pay respect to his body in its glass coffin and ask to become rich and successful (ruay means rich), and many take home amulets for luck in return for a donation. His body rests in the Phra Mahathat Chedi Mongkhon Sitthachan, a two-level chedi open to visitors.',
-      'วัดนี้เป็นที่จำพรรษาของหลวงพ่อรวย เกจิอาจารย์ที่คนเคารพมาก คนมากราบสรีรสังขารของท่านที่บรรจุอยู่ในโลงแก้ว ขอให้ร่ำรวยและประสบความสำเร็จ แล้วเช่าวัตถุมงคลไปเสริมดวง ท่านประดิษฐานอยู่ในพระมหาธาตุเจดีย์มงคลสิทธาจารย์ เจดีย์ 2 ชั้นที่เปิดให้เข้าไปกราบได้',
+      'หลวงพ่อรวยเคยจำพรรษาที่วัดนี้ ท่านเป็นเกจิอาจารย์ที่คนเคารพมาก คนมากราบสรีรสังขารของท่านที่บรรจุอยู่ในโลงแก้ว ขอให้ร่ำรวยและประสบความสำเร็จ แล้วเช่าวัตถุมงคลไปเสริมดวง โลงแก้วอยู่ในพระมหาธาตุเจดีย์มงคลสิทธาจารย์ เจดีย์ 2 ชั้นที่เปิดให้เข้าไปกราบได้',
     ),
     howToPray: [THREE_INCENSE, b('Pay respect to Luang Pho Ruay’s body in the glass coffin, then ask for one thing.', 'กราบสรีรสังขารหลวงพ่อรวยในโลงแก้ว แล้วขอเรื่องเดียว')],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('In Ayutthaya province. The exact address is not known, so ask the temple or a local first.', 'อยู่ จ.พระนครศรีอยุธยา ยังไม่ทราบที่อยู่แน่ชัด ลองถามคนในพื้นที่ก่อน'),
+    visitNote: b('In Ayutthaya province. The exact address is not known, so ask the temple or a local first.', 'อยู่ จ.พระนครศรีอยุธยา ยังไม่รู้ที่อยู่แน่ชัด ลองถามคนในพื้นที่ก่อน'),
     sources: [SRC.poTararomestHome],
   },
   {
