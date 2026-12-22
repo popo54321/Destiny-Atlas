@@ -74,8 +74,8 @@ export const PLAIN_LINK: Record<string, string> = {
 
 /** The slow planets as passing seasons of life. */
 export const PLAIN_FORCE: Record<string, string> = {
-  Jupiter: 'A season of growth and luck',
-  Saturn: 'A season of hard work and responsibility',
+  Jupiter: 'A time of growth and luck',
+  Saturn: 'A time of hard work and responsibility',
   Uranus: 'A wave of sudden change',
   Neptune: 'A dreamy, uncertain spell',
   Pluto: 'A time of deep change',
@@ -83,9 +83,9 @@ export const PLAIN_FORCE: Record<string, string> = {
 }
 
 export const PLAIN_TRANSIT_VERB: Record<string, string> = {
-  Conjunction: 'is landing right on',
+  Conjunction: 'is touching',
   Opposition: 'is testing, often through other people,',
   Square: 'is putting pressure on',
   Trine: 'is easing and supporting',
-  Sextile: 'is opening chances for',
+  Sextile: 'is gently helping',
 }

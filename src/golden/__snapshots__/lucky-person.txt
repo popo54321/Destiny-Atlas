@@ -5,12 +5,12 @@
   {
     "art": "thai",
     "basis": {
-      "en": "Counted from your birth planet, Venus, around the eight planets of ทักษา. Each place has its planet’s colour and number (Sun 1 to Rahu 8).",
-      "th": "นับจากดาวประจำวันเกิดของคุณ คือดาวศุกร์ เวียนไปตามดาวแปดดวงของทักษา แต่ละตำแหน่งใช้สีและเลขของดาวที่อยู่ตรงนั้น (อาทิตย์ 1 ถึงราหู 8)"
+      "en": "You were born on a Friday. In Thai astrology, your birth day decides which planet looks after each part of your life. That planet’s colour and number are your lucky ones for it.",
+      "th": "คุณเกิดวันศุกร์ ตำราไทยดูจากวันเกิดว่าดาวดวงไหนดูแลเรื่องไหนให้คุณ สีและเลขของดาวดวงนั้นจึงเป็นสีและเลขมงคลของเรื่องนั้น"
     },
     "note": {
-      "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab, which sets your own ทักษา against that day’s planet.",
-      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น"
+      "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.",
+      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว"
     },
     "rows": [
       {
@@ -33,8 +33,8 @@
         },
         "term": "เดช",
         "why": {
-          "en": "Moon sits in เดช",
-          "th": "ดาวจันทร์อยู่ตำแหน่งเดช"
+          "en": "the colour of the Moon, your planet for this",
+          "th": "สีของดาวจันทร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -57,8 +57,8 @@
         },
         "term": "ศรี",
         "why": {
-          "en": "Mars sits in ศรี",
-          "th": "ดาวอังคารอยู่ตำแหน่งศรี"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -81,8 +81,8 @@
         },
         "term": "มนตรี",
         "why": {
-          "en": "Jupiter sits in มนตรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งมนตรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -105,8 +105,8 @@
         },
         "term": "อายุ",
         "why": {
-          "en": "Sun sits in อายุ",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งอายุ"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -129,8 +129,8 @@
         },
         "term": "บริวาร",
         "why": {
-          "en": "Venus sits in บริวาร",
-          "th": "ดาวศุกร์อยู่ตำแหน่งบริวาร"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -153,8 +153,8 @@
         },
         "term": "มูละ",
         "why": {
-          "en": "Mercury sits in มูละ",
-          "th": "ดาวพุธอยู่ตำแหน่งมูละ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -177,8 +177,8 @@
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Saturn sits in อุตสาหะ",
-          "th": "ดาวเสาร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -201,25 +201,26 @@
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Rahu sits in กาลกิณี",
-          "th": "ดาวราหูอยู่ตำแหน่งกาลกิณี"
+          "en": "the colour of Rahu, which is unlucky for people born on your day",
+          "th": "สีของดาวราหู ซึ่งไม่ถูกโฉลกกับคนเกิดวันเดียวกับคุณ"
         }
       }
     ],
+    "term": "ทักษา",
     "title": {
-      "en": "Thai ทักษา",
-      "th": "ทักษา"
+      "en": "Thai lucky colours",
+      "th": "สีมงคลแบบไทย"
     }
   },
   {
     "art": "bazi",
     "basis": {
-      "en": "Your Day Master is Metal. Colours follow the five elements, and numbers the 河圖 pairs (Water 1 and 6, Fire 2 and 7, Wood 3 and 8, Metal 4 and 9, Earth 5 and 0).",
-      "th": "ธาตุประจำตัวของคุณคือธาตุทอง สีเป็นไปตามห้าธาตุ ส่วนเลขเป็นไปตามคู่เลขในแผนภูมิ 河圖 (น้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 ดิน 5 กับ 0)"
+      "en": "Your own element is Metal. Each of the five elements has its colours and two numbers: Water 1 and 6, Fire 2 and 7, Wood 3 and 8, Metal 4 and 9, Earth 5 and 0. Your lucky ones belong to the elements that help you.",
+      "th": "ธาตุประจำตัวของคุณคือธาตุทอง ห้าธาตุมีสีและเลขของตัวเอง คือน้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 และดิน 5 กับ 0 สีและเลขมงคลของคุณมาจากธาตุที่ช่วยคุณ"
     },
     "note": {
-      "en": "The favourable elements come from a first reading of chart strength; a full Bazi reading may refine them. Korean Saju uses the same five elements.",
-      "th": "ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น ถ้าดูดวงจีนแบบเต็มอาจเปลี่ยนได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
+      "en": "The app uses a quick check of your chart to find the elements that help you. A full Bazi reading may choose differently. Korean astrology uses the same five elements.",
+      "th": "แอปหาธาตุที่ช่วยคุณจากการดูดวงแบบคร่าวๆ ถ้าดูดวงจีนแบบเต็มอาจได้ธาตุอื่น ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
     },
     "rows": [
       {
@@ -245,12 +246,12 @@
           8
         ],
         "occasion": {
-          "en": "Every day, all-round luck (用神)",
-          "th": "ทุกวัน เสริมดวงโดยรวม (用神)"
+          "en": "Every day, all-round luck",
+          "th": "ทุกวัน เสริมดวงโดยรวม"
         },
         "why": {
-          "en": "Wood balances your strong Day Master",
-          "th": "ธาตุไม้ช่วยปรับสมดุลธาตุประจำตัวของคุณ"
+          "en": "Wood is the element that helps you most",
+          "th": "ธาตุไม้ช่วยคุณมากที่สุด"
         }
       },
       {
@@ -280,8 +281,8 @@
           "th": "ทุกวัน ตัวเลือกรอง"
         },
         "why": {
-          "en": "Water balances your strong Day Master",
-          "th": "ธาตุน้ำช่วยปรับสมดุลธาตุประจำตัวของคุณ"
+          "en": "Water also helps you",
+          "th": "ธาตุน้ำก็ช่วยคุณได้"
         }
       },
       {
@@ -311,8 +312,8 @@
           "th": "การเงินและค้าขาย"
         },
         "why": {
-          "en": "Wood is your Wealth element (財), and it helps your chart",
-          "th": "ธาตุไม้คือธาตุทรัพย์ (財)ของคุณ และเป็นคุณกับดวง"
+          "en": "Wood is your element for money (財), and it suits you",
+          "th": "ธาตุไม้คือธาตุการเงิน (財) ของคุณ และเข้ากับคุณ"
         }
       },
       {
@@ -338,12 +339,12 @@
           8
         ],
         "occasion": {
-          "en": "Career, rank and exams of authority",
+          "en": "Work, promotion and exams",
           "th": "การงาน ตำแหน่ง และการสอบ"
         },
         "why": {
-          "en": "your Influence element (官) is Fire. Fire feeds the Earth you already have plenty of, so use Wood instead",
-          "th": "ธาตุอำนาจ (官) ของคุณเป็นธาตุไฟ ธาตุไฟไปเพิ่มธาตุดินที่มีมากอยู่แล้ว จึงใช้ธาตุไม้แทน"
+          "en": "your element for work and rank (官) is Fire. Fire feeds the Earth you already have plenty of, so use Wood instead",
+          "th": "ธาตุการงาน (官) ของคุณเป็นธาตุไฟ ธาตุไฟไปเพิ่มธาตุดินที่มีมากอยู่แล้ว จึงใช้ธาตุไม้แทน"
         }
       },
       {
@@ -373,8 +374,8 @@
           "th": "การเรียน คนคอยช่วย และสุขภาพ"
         },
         "why": {
-          "en": "your Resource element (印) is Earth. You already have plenty of Earth, so use Wood instead",
-          "th": "ธาตุอุปถัมภ์ (印) ของคุณเป็นธาตุดิน ในดวงมีธาตุดินมากอยู่แล้ว จึงใช้ธาตุไม้แทน"
+          "en": "your element for support (印) is Earth. You already have plenty of Earth, so use Wood instead",
+          "th": "ธาตุคนคอยช่วย (印) ของคุณเป็นธาตุดิน ในดวงมีธาตุดินมากอยู่แล้ว จึงใช้ธาตุไม้แทน"
         }
       },
       {
@@ -404,8 +405,8 @@
           "th": "การพูด การขาย และงานสร้างสรรค์"
         },
         "why": {
-          "en": "Water is your Output element (食傷), and it helps your chart",
-          "th": "ธาตุน้ำคือธาตุแสดงออก (食傷)ของคุณ และเป็นคุณกับดวง"
+          "en": "Water is your element for speaking and making things (食傷), and it suits you",
+          "th": "ธาตุน้ำคือธาตุการพูดและผลงาน (食傷) ของคุณ และเข้ากับคุณ"
         }
       },
       {
@@ -435,8 +436,8 @@
           "th": "ความรักและการแต่งงาน"
         },
         "why": {
-          "en": "Wood is your spouse star, Wealth (財), and it helps your chart",
-          "th": "ธาตุไม้คือดาวคู่ครอง คือธาตุทรัพย์ (財)ของคุณ และเป็นคุณกับดวง"
+          "en": "Wood is your element for love (財), and it suits you",
+          "th": "ธาตุไม้คือธาตุความรัก (財) ของคุณ และเข้ากับคุณ"
         }
       },
       {
@@ -469,25 +470,26 @@
           0
         ],
         "occasion": {
-          "en": "Avoid in large amounts",
+          "en": "Go easy on",
           "th": "ไม่ควรใช้มาก"
         },
         "why": {
-          "en": "Earth tips your chart further out of balance",
-          "th": "ธาตุดินทำให้ดวงเสียสมดุลยิ่งขึ้น"
+          "en": "Earth is the element that suits you least",
+          "th": "ธาตุดินเข้ากับคุณน้อยที่สุด"
         }
       }
     ],
+    "term": "五行",
     "title": {
-      "en": "Chinese 五行 colours",
-      "th": "สีตามธาตุจีน 五行"
+      "en": "Chinese lucky colours",
+      "th": "สีมงคลตามธาตุจีน"
     }
   },
   {
     "art": "vedic",
     "basis": {
-      "en": "From the lords of your houses, counted from the lagna. Numbers are the planets’ numbers in Indian numerology.",
-      "th": "มาจากดาวเจ้าของภพต่างๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
+      "en": "In a Hindu chart a planet looks after each part of your life, and you wear that planet’s colour for it. The numbers are the planets’ numbers in Indian numerology.",
+      "th": "ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
     },
     "rows": [
       {
@@ -516,8 +518,8 @@
           "th": "ทุกวัน เสริมดวงทั่วไป"
         },
         "why": {
-          "en": "Venus (Shukra) rules your first house",
-          "th": "ดาวศุกร์เป็นเจ้าลัคนา"
+          "en": "the colour of Venus (Shukra), your own planet",
+          "th": "สีของดาวศุกร์ ซึ่งเป็นดาวประจำตัวคุณ"
         }
       },
       {
@@ -554,8 +556,8 @@
           "th": "โชคและบุญบารมี"
         },
         "why": {
-          "en": "Mercury (Budha) and Saturn (Shani), lords of the 5th and 9th houses",
-          "th": "ดาวพุธและดาวเสาร์ เจ้าของภพที่ 5 และ 9"
+          "en": "from Mercury (Budha) and Saturn (Shani), which bring you luck (5th and 9th houses)",
+          "th": "สีของดาวพุธและดาวเสาร์ ซึ่งดูแลเรื่องโชคของคุณ (ภพที่ 5 และ 9)"
         }
       },
       {
@@ -584,8 +586,8 @@
           "th": "การงานและอาชีพ"
         },
         "why": {
-          "en": "Saturn (Shani) rules the 10th house",
-          "th": "ดาวเสาร์เป็นเจ้าของภพที่ 10"
+          "en": "from Saturn (Shani), your planet for work (10th house)",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องงานของคุณ (ภพที่ 10)"
         }
       },
       {
@@ -615,8 +617,8 @@
           "th": "การเงิน"
         },
         "why": {
-          "en": "Mercury (Budha) and Jupiter (Guru), lords of the 2nd and 11th houses. Keep yellow for money only, not every day: Jupiter also rules your 8th house",
-          "th": "ดาวพุธและดาวพฤหัสบดี เจ้าของภพที่ 2 และ 11 ใช้สีเหลืองเฉพาะเรื่องการเงิน ไม่ใช่ทุกวัน เพราะดาวพฤหัสบดีเป็นเจ้าของภพที่ 8 ด้วย"
+          "en": "from Mercury (Budha) and Jupiter (Guru), your planets for money (2nd and 11th houses). Keep yellow for money only, not every day, because Jupiter also stands for sudden trouble (your 8th house)",
+          "th": "สีของดาวพุธและดาวพฤหัสบดี ซึ่งดูแลเรื่องเงินของคุณ (ภพที่ 2 และ 11) ใช้สีเหลืองเฉพาะเรื่องการเงิน ไม่ใช่ทุกวัน เพราะดาวพฤหัสบดีคุมเรื่องเหตุไม่คาดคิด (ภพที่ 8 ของคุณ) ด้วย"
         }
       },
       {
@@ -653,8 +655,8 @@
           "th": "ความรักและการแต่งงาน"
         },
         "why": {
-          "en": "Mars (Mangala) rules the 7th house; Venus stands for love in every chart. Keep red for love only, not every day: Mars also rules your 12th house",
-          "th": "ดาวอังคารเป็นเจ้าของภพที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง ใช้สีแดงเฉพาะเรื่องความรัก ไม่ใช่ทุกวัน เพราะดาวอังคารเป็นเจ้าของภพที่ 12 ด้วย"
+          "en": "from Mars (Mangala), your planet for marriage (7th house), and Venus, the planet of love for everyone. Keep red for love only, not every day, because Mars also stands for spending (your 12th house)",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องคู่ของคุณ (ภพที่ 7) และดาวศุกร์ ซึ่งเป็นดาวความรักของทุกคน ใช้สีแดงเฉพาะเรื่องความรัก ไม่ใช่ทุกวัน เพราะดาวอังคารคุมเรื่องรายจ่าย (ภพที่ 12 ของคุณ) ด้วย"
         }
       }
     ],
@@ -666,8 +668,8 @@
   {
     "art": "western",
     "basis": {
-      "en": "From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.",
-      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้"
+      "en": "In Western astrology every sign has a planet, and every planet has its colours. Yours come from the planets of your signs, plus Venus for love and Jupiter for money. Most Western astrologers use no lucky numbers, so none are given.",
+      "th": "ในดวงตะวันตก แต่ละราศีมีดาวประจำราศี และดาวแต่ละดวงมีสีของตัวเอง สีของคุณมาจากดาวประจำราศีของคุณ รวมกับดาวศุกร์เรื่องความรักและดาวพฤหัสเรื่องการเงิน โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้"
     },
     "rows": [
       {
@@ -685,8 +687,8 @@
           "th": "ทุกวัน ตามราศีอาทิตย์"
         },
         "why": {
-          "en": "Aries is ruled by Mars",
-          "th": "ราศีเมษมีดาวอังคารเป็นเจ้าราศี"
+          "en": "your sign is Aries, and its planet is Mars",
+          "th": "คุณอยู่ราศีเมษ ดาวประจำราศีคือดาวอังคาร"
         }
       },
       {
@@ -711,8 +713,8 @@
           "th": "ความประทับใจแรก ตามลัคนา"
         },
         "why": {
-          "en": "Gemini rising is ruled by Mercury",
-          "th": "ลัคนาราศีเมถุนมีดาวพุธเป็นเจ้าราศี"
+          "en": "your rising sign is Gemini, and its planet is Mercury",
+          "th": "ลัคนาของคุณอยู่ราศีเมถุน ดาวประจำราศีคือดาวพุธ"
         }
       },
       {
@@ -770,8 +772,8 @@
           "th": "การเงินและความก้าวหน้า"
         },
         "why": {
-          "en": "Jupiter, the greater benefic, rules increase",
-          "th": "ดาวพฤหัสเป็นดาวดีดวงใหญ่ ดูแลเรื่องโชคลาภและความก้าวหน้า"
+          "en": "Jupiter is the planet of luck and growth",
+          "th": "ดาวพฤหัสดูแลเรื่องโชคลาภและความก้าวหน้า"
         }
       }
     ],
@@ -843,8 +845,8 @@
           "th": "ให้มีคนช่วยและฟื้นแรง"
         },
         "why": {
-          "en": "stars whose element feeds yours (相生)",
-          "th": "ดาวที่ธาตุหนุนธาตุของคุณ (相生)"
+          "en": "the colours of the stars that give yours strength (相生)",
+          "th": "สีของดาวที่หนุนดาวของคุณ (相生)"
         }
       }
     ],
@@ -856,8 +858,8 @@
   {
     "art": "numerology",
     "basis": {
-      "en": "Your Life Path and Birthday numbers are your lucky numbers. The colours are the ones most numerology books give for each number.",
-      "th": "เลขเส้นทางชีวิตและเลขวันเกิดคือเลขมงคลของคุณ ส่วนสีเป็นสีที่หนังสือเลขศาสตร์ส่วนใหญ่ให้ไว้กับแต่ละเลข"
+      "en": "Your lucky numbers come from your birth date. The colours are the ones most numerology books give for each number.",
+      "th": "เลขมงคลของคุณคิดจากวันเกิด ส่วนสีเป็นสีที่หนังสือเลขศาสตร์ส่วนใหญ่ให้ไว้กับแต่ละเลข"
     },
     "note": {
       "en": "Number colours are a modern custom and vary between books.",
@@ -882,8 +884,8 @@
           "th": "ทุกวัน เลขเส้นทางชีวิต"
         },
         "why": {
-          "en": "the number of your whole life",
-          "th": "เลขที่ใช้ได้ทั้งชีวิต"
+          "en": "added up from your whole birth date",
+          "th": "รวมจากวันเดือนปีเกิดทั้งหมด"
         }
       },
       {
@@ -904,8 +906,8 @@
           "th": "พรสวรรค์ เลขวันเกิด"
         },
         "why": {
-          "en": "the day of the month you were born",
-          "th": "วันที่ที่คุณเกิด"
+          "en": "from the day of the month you were born",
+          "th": "มาจากวันที่ที่คุณเกิด"
         }
       }
     ],
@@ -922,12 +924,12 @@
   {
     "art": "thai",
     "basis": {
-      "en": "Counted from your birth planet, Mars, around the eight planets of ทักษา. Each place has its planet’s colour and number (Sun 1 to Rahu 8).",
-      "th": "นับจากดาวประจำวันเกิดของคุณ คือดาวอังคาร เวียนไปตามดาวแปดดวงของทักษา แต่ละตำแหน่งใช้สีและเลขของดาวที่อยู่ตรงนั้น (อาทิตย์ 1 ถึงราหู 8)"
+      "en": "You were born on a Tuesday. In Thai astrology, your birth day decides which planet looks after each part of your life. That planet’s colour and number are your lucky ones for it.",
+      "th": "คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาวดวงไหนดูแลเรื่องไหนให้คุณ สีและเลขของดาวดวงนั้นจึงเป็นสีและเลขมงคลของเรื่องนั้น"
     },
     "note": {
-      "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab, which sets your own ทักษา against that day’s planet.",
-      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น"
+      "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.",
+      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว"
     },
     "rows": [
       {
@@ -950,8 +952,8 @@
         },
         "term": "เดช",
         "why": {
-          "en": "Saturn sits in เดช",
-          "th": "ดาวเสาร์อยู่ตำแหน่งเดช"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -974,8 +976,8 @@
         },
         "term": "ศรี",
         "why": {
-          "en": "Jupiter sits in ศรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งศรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -998,8 +1000,8 @@
         },
         "term": "มนตรี",
         "why": {
-          "en": "Sun sits in มนตรี",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งมนตรี"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1022,8 +1024,8 @@
         },
         "term": "อายุ",
         "why": {
-          "en": "Mercury sits in อายุ",
-          "th": "ดาวพุธอยู่ตำแหน่งอายุ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1046,8 +1048,8 @@
         },
         "term": "บริวาร",
         "why": {
-          "en": "Mars sits in บริวาร",
-          "th": "ดาวอังคารอยู่ตำแหน่งบริวาร"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1070,8 +1072,8 @@
         },
         "term": "มูละ",
         "why": {
-          "en": "Rahu sits in มูละ",
-          "th": "ดาวราหูอยู่ตำแหน่งมูละ"
+          "en": "the colour of Rahu, your planet for this",
+          "th": "สีของดาวราหู ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1094,8 +1096,8 @@
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Venus sits in อุตสาหะ",
-          "th": "ดาวศุกร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1118,25 +1120,26 @@
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Moon sits in กาลกิณี",
-          "th": "ดาวจันทร์อยู่ตำแหน่งกาลกิณี"
+          "en": "the colour of the Moon, which is unlucky for people born on your day",
+          "th": "สีของดาวจันทร์ ซึ่งไม่ถูกโฉลกกับคนเกิดวันเดียวกับคุณ"
         }
       }
     ],
+    "term": "ทักษา",
     "title": {
-      "en": "Thai ทักษา",
-      "th": "ทักษา"
+      "en": "Thai lucky colours",
+      "th": "สีมงคลแบบไทย"
     }
   },
   {
     "art": "bazi",
     "basis": {
-      "en": "Your Day Master is Fire. Colours follow the five elements, and numbers the 河圖 pairs (Water 1 and 6, Fire 2 and 7, Wood 3 and 8, Metal 4 and 9, Earth 5 and 0).",
-      "th": "ธาตุประจำตัวของคุณคือธาตุไฟ สีเป็นไปตามห้าธาตุ ส่วนเลขเป็นไปตามคู่เลขในแผนภูมิ 河圖 (น้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 ดิน 5 กับ 0)"
+      "en": "Your own element is Fire. Each of the five elements has its colours and two numbers: Water 1 and 6, Fire 2 and 7, Wood 3 and 8, Metal 4 and 9, Earth 5 and 0. Your lucky ones belong to the elements that help you.",
+      "th": "ธาตุประจำตัวของคุณคือธาตุไฟ ห้าธาตุมีสีและเลขของตัวเอง คือน้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 และดิน 5 กับ 0 สีและเลขมงคลของคุณมาจากธาตุที่ช่วยคุณ"
     },
     "note": {
-      "en": "The favourable elements come from a first reading of chart strength; a full Bazi reading may refine them. Korean Saju uses the same five elements.",
-      "th": "ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น ถ้าดูดวงจีนแบบเต็มอาจเปลี่ยนได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
+      "en": "The app uses a quick check of your chart to find the elements that help you. A full Bazi reading may choose differently. Korean astrology uses the same five elements.",
+      "th": "แอปหาธาตุที่ช่วยคุณจากการดูดวงแบบคร่าวๆ ถ้าดูดวงจีนแบบเต็มอาจได้ธาตุอื่น ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
     },
     "rows": [
       {
@@ -1162,12 +1165,12 @@
           8
         ],
         "occasion": {
-          "en": "Every day, all-round luck (用神)",
-          "th": "ทุกวัน เสริมดวงโดยรวม (用神)"
+          "en": "Every day, all-round luck",
+          "th": "ทุกวัน เสริมดวงโดยรวม"
         },
         "why": {
-          "en": "Wood balances your weak Day Master",
-          "th": "ธาตุไม้ช่วยปรับสมดุลธาตุประจำตัวของคุณ"
+          "en": "Wood is the element that helps you most",
+          "th": "ธาตุไม้ช่วยคุณมากที่สุด"
         }
       },
       {
@@ -1204,8 +1207,8 @@
           "th": "ทุกวัน ตัวเลือกรอง"
         },
         "why": {
-          "en": "Fire balances your weak Day Master",
-          "th": "ธาตุไฟช่วยปรับสมดุลธาตุประจำตัวของคุณ"
+          "en": "Fire also helps you",
+          "th": "ธาตุไฟก็ช่วยคุณได้"
         }
       },
       {
@@ -1235,8 +1238,8 @@
           "th": "การเงินและค้าขาย"
         },
         "why": {
-          "en": "your Wealth element (財) is Metal. Handling Metal takes strength from your own element, Fire, which is light in your chart, so use Wood instead",
-          "th": "ธาตุทรัพย์ (財) ของคุณเป็นธาตุทอง การคุมธาตุทองต้องดึงแรงจากธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
+          "en": "your element for money (財) is Metal. Handling Metal takes strength from your own element, Fire, which is already weak in your chart, so use Wood instead",
+          "th": "ธาตุการเงิน (財) ของคุณเป็นธาตุทอง การคุมธาตุทองต้องดึงแรงจากธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
         }
       },
       {
@@ -1262,12 +1265,12 @@
           8
         ],
         "occasion": {
-          "en": "Career, rank and exams of authority",
+          "en": "Work, promotion and exams",
           "th": "การงาน ตำแหน่ง และการสอบ"
         },
         "why": {
-          "en": "your Influence element (官) is Water. Water presses on your own element, Fire, which is light in your chart, so use Wood instead",
-          "th": "ธาตุอำนาจ (官) ของคุณเป็นธาตุน้ำ ธาตุน้ำกดธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
+          "en": "your element for work and rank (官) is Water. Water presses on your own element, Fire, which is already weak in your chart, so use Wood instead",
+          "th": "ธาตุการงาน (官) ของคุณเป็นธาตุน้ำ ธาตุน้ำกดธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
         }
       },
       {
@@ -1297,8 +1300,8 @@
           "th": "การเรียน คนคอยช่วย และสุขภาพ"
         },
         "why": {
-          "en": "Wood is your Resource element (印), and it helps your chart",
-          "th": "ธาตุไม้คือธาตุอุปถัมภ์ (印)ของคุณ และเป็นคุณกับดวง"
+          "en": "Wood is your element for support (印), and it suits you",
+          "th": "ธาตุไม้คือธาตุคนคอยช่วย (印) ของคุณ และเข้ากับคุณ"
         }
       },
       {
@@ -1328,8 +1331,8 @@
           "th": "การพูด การขาย และงานสร้างสรรค์"
         },
         "why": {
-          "en": "your Output element (食傷) is Earth. Earth draws strength out of your own element, Fire, which is light in your chart, so use Wood instead",
-          "th": "ธาตุแสดงออก (食傷) ของคุณเป็นธาตุดิน ธาตุดินดึงแรงไปจากธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
+          "en": "your element for speaking and making things (食傷) is Earth. Earth draws strength out of your own element, Fire, which is already weak in your chart, so use Wood instead",
+          "th": "ธาตุการพูดและผลงาน (食傷) ของคุณเป็นธาตุดิน ธาตุดินดึงแรงไปจากธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
         }
       },
       {
@@ -1359,8 +1362,8 @@
           "th": "ความรักและการแต่งงาน"
         },
         "why": {
-          "en": "your spouse star, Influence (官) is Water. Water presses on your own element, Fire, which is light in your chart, so use Wood instead",
-          "th": "ดาวคู่ครอง คือธาตุอำนาจ (官) ของคุณเป็นธาตุน้ำ ธาตุน้ำกดธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
+          "en": "your element for love (官) is Water. Water presses on your own element, Fire, which is already weak in your chart, so use Wood instead",
+          "th": "ธาตุความรัก (官) ของคุณเป็นธาตุน้ำ ธาตุน้ำกดธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
         }
       },
       {
@@ -1393,25 +1396,26 @@
           0
         ],
         "occasion": {
-          "en": "Avoid in large amounts",
+          "en": "Go easy on",
           "th": "ไม่ควรใช้มาก"
         },
         "why": {
-          "en": "Earth tips your chart further out of balance",
-          "th": "ธาตุดินทำให้ดวงเสียสมดุลยิ่งขึ้น"
+          "en": "Earth is the element that suits you least",
+          "th": "ธาตุดินเข้ากับคุณน้อยที่สุด"
         }
       }
     ],
+    "term": "五行",
     "title": {
-      "en": "Chinese 五行 colours",
-      "th": "สีตามธาตุจีน 五行"
+      "en": "Chinese lucky colours",
+      "th": "สีมงคลตามธาตุจีน"
     }
   },
   {
     "art": "vedic",
     "basis": {
-      "en": "From the lords of your houses, counted from the lagna. Numbers are the planets’ numbers in Indian numerology.",
-      "th": "มาจากดาวเจ้าของภพต่างๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
+      "en": "In a Hindu chart a planet looks after each part of your life, and you wear that planet’s colour for it. The numbers are the planets’ numbers in Indian numerology.",
+      "th": "ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
     },
     "rows": [
       {
@@ -1440,8 +1444,8 @@
           "th": "ทุกวัน เสริมดวงทั่วไป"
         },
         "why": {
-          "en": "Moon (Chandra) rules your first house",
-          "th": "ดาวจันทร์เป็นเจ้าลัคนา"
+          "en": "the colour of the Moon (Chandra), your own planet",
+          "th": "สีของดาวจันทร์ ซึ่งเป็นดาวประจำตัวคุณ"
         }
       },
       {
@@ -1471,8 +1475,8 @@
           "th": "โชคและบุญบารมี"
         },
         "why": {
-          "en": "Mars (Mangala) and Jupiter (Guru), lords of the 5th and 9th houses",
-          "th": "ดาวอังคารและดาวพฤหัสบดี เจ้าของภพที่ 5 และ 9"
+          "en": "from Mars (Mangala) and Jupiter (Guru), which bring you luck (5th and 9th houses)",
+          "th": "สีของดาวอังคารและดาวพฤหัสบดี ซึ่งดูแลเรื่องโชคของคุณ (ภพที่ 5 และ 9)"
         }
       },
       {
@@ -1494,8 +1498,8 @@
           "th": "การงานและอาชีพ"
         },
         "why": {
-          "en": "Mars (Mangala) rules the 10th house",
-          "th": "ดาวอังคารเป็นเจ้าของภพที่ 10"
+          "en": "from Mars (Mangala), your planet for work (10th house)",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องงานของคุณ (ภพที่ 10)"
         }
       },
       {
@@ -1539,8 +1543,8 @@
           "th": "การเงิน"
         },
         "why": {
-          "en": "Sun (Surya) and Venus (Shukra), lords of the 2nd and 11th houses",
-          "th": "ดาวอาทิตย์และดาวศุกร์ เจ้าของภพที่ 2 และ 11"
+          "en": "from the Sun (Surya) and Venus (Shukra), your planets for money (2nd and 11th houses)",
+          "th": "สีของดาวอาทิตย์และดาวศุกร์ ซึ่งดูแลเรื่องเงินของคุณ (ภพที่ 2 และ 11)"
         }
       },
       {
@@ -1584,8 +1588,8 @@
           "th": "ความรักและการแต่งงาน"
         },
         "why": {
-          "en": "Saturn (Shani) rules the 7th house; Venus stands for love in every chart. Keep black and dark blue for love only, not every day: Saturn also rules your 8th house",
-          "th": "ดาวเสาร์เป็นเจ้าของภพที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง ใช้สีดำและสีน้ำเงินเข้มเฉพาะเรื่องความรัก ไม่ใช่ทุกวัน เพราะดาวเสาร์เป็นเจ้าของภพที่ 8 ด้วย"
+          "en": "from Saturn (Shani), your planet for marriage (7th house), and Venus, the planet of love for everyone. Keep black and dark blue for love only, not every day, because Saturn also stands for sudden trouble (your 8th house)",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องคู่ของคุณ (ภพที่ 7) และดาวศุกร์ ซึ่งเป็นดาวความรักของทุกคน ใช้สีดำและสีน้ำเงินเข้มเฉพาะเรื่องความรัก ไม่ใช่ทุกวัน เพราะดาวเสาร์คุมเรื่องเหตุไม่คาดคิด (ภพที่ 8 ของคุณ) ด้วย"
         }
       },
       {
@@ -1607,8 +1611,8 @@
           "th": "ไม่ควรใช้"
         },
         "why": {
-          "en": "Mercury (Budha), lord of the 6th, 8th or 12th house",
-          "th": "ดาวพุธ เจ้าของภพที่ 6 8 หรือ 12"
+          "en": "from Mercury (Budha), your planet for illness, trouble or loss (6th, 8th or 12th house)",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องเจ็บป่วย เรื่องไม่คาดคิด หรือรายจ่ายของคุณ (ภพที่ 6 8 หรือ 12)"
         }
       }
     ],
@@ -1620,8 +1624,8 @@
   {
     "art": "western",
     "basis": {
-      "en": "From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.",
-      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้"
+      "en": "In Western astrology every sign has a planet, and every planet has its colours. Yours come from the planets of your signs, plus Venus for love and Jupiter for money. Most Western astrologers use no lucky numbers, so none are given.",
+      "th": "ในดวงตะวันตก แต่ละราศีมีดาวประจำราศี และดาวแต่ละดวงมีสีของตัวเอง สีของคุณมาจากดาวประจำราศีของคุณ รวมกับดาวศุกร์เรื่องความรักและดาวพฤหัสเรื่องการเงิน โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้"
     },
     "rows": [
       {
@@ -1639,8 +1643,8 @@
           "th": "ทุกวัน ตามราศีอาทิตย์"
         },
         "why": {
-          "en": "Scorpio is ruled by Mars",
-          "th": "ราศีพิจิกมีดาวอังคารเป็นเจ้าราศี"
+          "en": "your sign is Scorpio, and its planet is Mars",
+          "th": "คุณอยู่ราศีพิจิก ดาวประจำราศีคือดาวอังคาร"
         }
       },
       {
@@ -1665,8 +1669,8 @@
           "th": "ความประทับใจแรก ตามลัคนา"
         },
         "why": {
-          "en": "Leo rising is ruled by the Sun",
-          "th": "ลัคนาราศีสิงห์มีดาวอาทิตย์เป็นเจ้าราศี"
+          "en": "your rising sign is Leo, and its planet is the Sun",
+          "th": "ลัคนาของคุณอยู่ราศีสิงห์ ดาวประจำราศีคือดาวอาทิตย์"
         }
       },
       {
@@ -1724,8 +1728,8 @@
           "th": "การเงินและความก้าวหน้า"
         },
         "why": {
-          "en": "Jupiter, the greater benefic, rules increase",
-          "th": "ดาวพฤหัสเป็นดาวดีดวงใหญ่ ดูแลเรื่องโชคลาภและความก้าวหน้า"
+          "en": "Jupiter is the planet of luck and growth",
+          "th": "ดาวพฤหัสดูแลเรื่องโชคลาภและความก้าวหน้า"
         }
       }
     ],
@@ -1781,8 +1785,8 @@
           "th": "ให้มีคนช่วยและฟื้นแรง"
         },
         "why": {
-          "en": "stars whose element feeds yours (相生)",
-          "th": "ดาวที่ธาตุหนุนธาตุของคุณ (相生)"
+          "en": "the colours of the stars that give yours strength (相生)",
+          "th": "สีของดาวที่หนุนดาวของคุณ (相生)"
         }
       }
     ],
@@ -1794,8 +1798,8 @@
   {
     "art": "numerology",
     "basis": {
-      "en": "Your Life Path and Birthday numbers are your lucky numbers. The colours are the ones most numerology books give for each number.",
-      "th": "เลขเส้นทางชีวิตและเลขวันเกิดคือเลขมงคลของคุณ ส่วนสีเป็นสีที่หนังสือเลขศาสตร์ส่วนใหญ่ให้ไว้กับแต่ละเลข"
+      "en": "Your lucky numbers come from your birth date. The colours are the ones most numerology books give for each number.",
+      "th": "เลขมงคลของคุณคิดจากวันเกิด ส่วนสีเป็นสีที่หนังสือเลขศาสตร์ส่วนใหญ่ให้ไว้กับแต่ละเลข"
     },
     "note": {
       "en": "Number colours are a modern custom and vary between books.",
@@ -1820,8 +1824,8 @@
           "th": "ทุกวัน เลขเส้นทางชีวิต"
         },
         "why": {
-          "en": "the number of your whole life",
-          "th": "เลขที่ใช้ได้ทั้งชีวิต"
+          "en": "added up from your whole birth date",
+          "th": "รวมจากวันเดือนปีเกิดทั้งหมด"
         }
       },
       {
@@ -1842,8 +1846,8 @@
           "th": "พรสวรรค์ เลขวันเกิด"
         },
         "why": {
-          "en": "the day of the month you were born",
-          "th": "วันที่ที่คุณเกิด"
+          "en": "from the day of the month you were born",
+          "th": "มาจากวันที่ที่คุณเกิด"
         }
       }
     ],
@@ -1860,12 +1864,12 @@
   {
     "art": "thai",
     "basis": {
-      "en": "Counted from your birth planet, Mars, around the eight planets of ทักษา. Each place has its planet’s colour and number (Sun 1 to Rahu 8).",
-      "th": "นับจากดาวประจำวันเกิดของคุณ คือดาวอังคาร เวียนไปตามดาวแปดดวงของทักษา แต่ละตำแหน่งใช้สีและเลขของดาวที่อยู่ตรงนั้น (อาทิตย์ 1 ถึงราหู 8)"
+      "en": "You were born on a Tuesday. In Thai astrology, your birth day decides which planet looks after each part of your life. That planet’s colour and number are your lucky ones for it.",
+      "th": "คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาวดวงไหนดูแลเรื่องไหนให้คุณ สีและเลขของดาวดวงนั้นจึงเป็นสีและเลขมงคลของเรื่องนั้น"
     },
     "note": {
-      "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab, which sets your own ทักษา against that day’s planet.",
-      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น"
+      "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.",
+      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว"
     },
     "rows": [
       {
@@ -1888,8 +1892,8 @@
         },
         "term": "เดช",
         "why": {
-          "en": "Saturn sits in เดช",
-          "th": "ดาวเสาร์อยู่ตำแหน่งเดช"
+          "en": "the colour of Saturn, your planet for this",
+          "th": "สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1912,8 +1916,8 @@
         },
         "term": "ศรี",
         "why": {
-          "en": "Jupiter sits in ศรี",
-          "th": "ดาวพฤหัสบดีอยู่ตำแหน่งศรี"
+          "en": "the colour of Jupiter, your planet for this",
+          "th": "สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1936,8 +1940,8 @@
         },
         "term": "มนตรี",
         "why": {
-          "en": "Sun sits in มนตรี",
-          "th": "ดาวอาทิตย์อยู่ตำแหน่งมนตรี"
+          "en": "the colour of the Sun, your planet for this",
+          "th": "สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1960,8 +1964,8 @@
         },
         "term": "อายุ",
         "why": {
-          "en": "Mercury sits in อายุ",
-          "th": "ดาวพุธอยู่ตำแหน่งอายุ"
+          "en": "the colour of Mercury, your planet for this",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -1984,8 +1988,8 @@
         },
         "term": "บริวาร",
         "why": {
-          "en": "Mars sits in บริวาร",
-          "th": "ดาวอังคารอยู่ตำแหน่งบริวาร"
+          "en": "the colour of Mars, your planet for this",
+          "th": "สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -2008,8 +2012,8 @@
         },
         "term": "มูละ",
         "why": {
-          "en": "Rahu sits in มูละ",
-          "th": "ดาวราหูอยู่ตำแหน่งมูละ"
+          "en": "the colour of Rahu, your planet for this",
+          "th": "สีของดาวราหู ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -2032,8 +2036,8 @@
         },
         "term": "อุตสาหะ",
         "why": {
-          "en": "Venus sits in อุตสาหะ",
-          "th": "ดาวศุกร์อยู่ตำแหน่งอุตสาหะ"
+          "en": "the colour of Venus, your planet for this",
+          "th": "สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ"
         }
       },
       {
@@ -2056,25 +2060,26 @@
         },
         "term": "กาลกิณี",
         "why": {
-          "en": "Moon sits in กาลกิณี",
-          "th": "ดาวจันทร์อยู่ตำแหน่งกาลกิณี"
+          "en": "the colour of the Moon, which is unlucky for people born on your day",
+          "th": "สีของดาวจันทร์ ซึ่งไม่ถูกโฉลกกับคนเกิดวันเดียวกับคุณ"
         }
       }
     ],
+    "term": "ทักษา",
     "title": {
-      "en": "Thai ทักษา",
-      "th": "ทักษา"
+      "en": "Thai lucky colours",
+      "th": "สีมงคลแบบไทย"
     }
   },
   {
     "art": "bazi",
     "basis": {
-      "en": "Your Day Master is Fire. Colours follow the five elements, and numbers the 河圖 pairs (Water 1 and 6, Fire 2 and 7, Wood 3 and 8, Metal 4 and 9, Earth 5 and 0).",
-      "th": "ธาตุประจำตัวของคุณคือธาตุไฟ สีเป็นไปตามห้าธาตุ ส่วนเลขเป็นไปตามคู่เลขในแผนภูมิ 河圖 (น้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 ดิน 5 กับ 0)"
+      "en": "Your own element is Fire. Each of the five elements has its colours and two numbers: Water 1 and 6, Fire 2 and 7, Wood 3 and 8, Metal 4 and 9, Earth 5 and 0. Your lucky ones belong to the elements that help you.",
+      "th": "ธาตุประจำตัวของคุณคือธาตุไฟ ห้าธาตุมีสีและเลขของตัวเอง คือน้ำ 1 กับ 6 ไฟ 2 กับ 7 ไม้ 3 กับ 8 ทอง 4 กับ 9 และดิน 5 กับ 0 สีและเลขมงคลของคุณมาจากธาตุที่ช่วยคุณ"
     },
     "note": {
-      "en": "The favourable elements come from a first reading of chart strength; a full Bazi reading may refine them. Korean Saju uses the same five elements.",
-      "th": "ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น ถ้าดูดวงจีนแบบเต็มอาจเปลี่ยนได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
+      "en": "The app uses a quick check of your chart to find the elements that help you. A full Bazi reading may choose differently. Korean astrology uses the same five elements.",
+      "th": "แอปหาธาตุที่ช่วยคุณจากการดูดวงแบบคร่าวๆ ถ้าดูดวงจีนแบบเต็มอาจได้ธาตุอื่น ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
     },
     "rows": [
       {
@@ -2100,12 +2105,12 @@
           6
         ],
         "occasion": {
-          "en": "Every day, all-round luck (用神)",
-          "th": "ทุกวัน เสริมดวงโดยรวม (用神)"
+          "en": "Every day, all-round luck",
+          "th": "ทุกวัน เสริมดวงโดยรวม"
         },
         "why": {
-          "en": "Water balances your strong Day Master",
-          "th": "ธาตุน้ำช่วยปรับสมดุลธาตุประจำตัวของคุณ"
+          "en": "Water is the element that helps you most",
+          "th": "ธาตุน้ำช่วยคุณมากที่สุด"
         }
       },
       {
@@ -2142,8 +2147,8 @@
           "th": "ทุกวัน ตัวเลือกรอง"
         },
         "why": {
-          "en": "Earth balances your strong Day Master",
-          "th": "ธาตุดินช่วยปรับสมดุลธาตุประจำตัวของคุณ"
+          "en": "Earth also helps you",
+          "th": "ธาตุดินก็ช่วยคุณได้"
         }
       },
       {
@@ -2180,8 +2185,8 @@
           "th": "การเงินและค้าขาย"
         },
         "why": {
-          "en": "Metal is your Wealth element (財), and it helps your chart",
-          "th": "ธาตุทองคือธาตุทรัพย์ (財)ของคุณ และเป็นคุณกับดวง"
+          "en": "Metal is your element for money (財), and it suits you",
+          "th": "ธาตุทองคือธาตุการเงิน (財) ของคุณ และเข้ากับคุณ"
         }
       },
       {
@@ -2207,12 +2212,12 @@
           6
         ],
         "occasion": {
-          "en": "Career, rank and exams of authority",
+          "en": "Work, promotion and exams",
           "th": "การงาน ตำแหน่ง และการสอบ"
         },
         "why": {
-          "en": "Water is your Influence element (官), and it helps your chart",
-          "th": "ธาตุน้ำคือธาตุอำนาจ (官)ของคุณ และเป็นคุณกับดวง"
+          "en": "Water is your element for work and rank (官), and it suits you",
+          "th": "ธาตุน้ำคือธาตุการงาน (官) ของคุณ และเข้ากับคุณ"
         }
       },
       {
@@ -2242,8 +2247,8 @@
           "th": "การเรียน คนคอยช่วย และสุขภาพ"
         },
         "why": {
-          "en": "your Resource element (印) is Wood. Wood feeds the Fire you already have plenty of, so use Water instead",
-          "th": "ธาตุอุปถัมภ์ (印) ของคุณเป็นธาตุไม้ ธาตุไม้ไปเพิ่มธาตุไฟที่มีมากอยู่แล้ว จึงใช้ธาตุน้ำแทน"
+          "en": "your element for support (印) is Wood. Wood feeds the Fire you already have plenty of, so use Water instead",
+          "th": "ธาตุคนคอยช่วย (印) ของคุณเป็นธาตุไม้ ธาตุไม้ไปเพิ่มธาตุไฟที่มีมากอยู่แล้ว จึงใช้ธาตุน้ำแทน"
         }
       },
       {
@@ -2280,8 +2285,8 @@
           "th": "การพูด การขาย และงานสร้างสรรค์"
         },
         "why": {
-          "en": "Earth is your Output element (食傷), and it helps your chart",
-          "th": "ธาตุดินคือธาตุแสดงออก (食傷)ของคุณ และเป็นคุณกับดวง"
+          "en": "Earth is your element for speaking and making things (食傷), and it suits you",
+          "th": "ธาตุดินคือธาตุการพูดและผลงาน (食傷) ของคุณ และเข้ากับคุณ"
         }
       },
       {
@@ -2318,8 +2323,8 @@
           "th": "ความรักและการแต่งงาน"
         },
         "why": {
-          "en": "Metal is your spouse star, Wealth (財), and it helps your chart",
-          "th": "ธาตุทองคือดาวคู่ครอง คือธาตุทรัพย์ (財)ของคุณ และเป็นคุณกับดวง"
+          "en": "Metal is your element for love (財), and it suits you",
+          "th": "ธาตุทองคือธาตุความรัก (財) ของคุณ และเข้ากับคุณ"
         }
       },
       {
@@ -2352,25 +2357,26 @@
           7
         ],
         "occasion": {
-          "en": "Avoid in large amounts",
+          "en": "Go easy on",
           "th": "ไม่ควรใช้มาก"
         },
         "why": {
-          "en": "Fire tips your chart further out of balance",
-          "th": "ธาตุไฟทำให้ดวงเสียสมดุลยิ่งขึ้น"
+          "en": "Fire is the element that suits you least",
+          "th": "ธาตุไฟเข้ากับคุณน้อยที่สุด"
         }
       }
     ],
+    "term": "五行",
     "title": {
-      "en": "Chinese 五行 colours",
-      "th": "สีตามธาตุจีน 五行"
+      "en": "Chinese lucky colours",
+      "th": "สีมงคลตามธาตุจีน"
     }
   },
   {
     "art": "vedic",
     "basis": {
-      "en": "Birth time unknown, so the houses are counted from the Moon’s sign. Numbers are the planets’ numbers in Indian numerology.",
-      "th": "ไม่รู้เวลาเกิด จึงนับภพจากราศีที่ดวงจันทร์อยู่ ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
+      "en": "In a Hindu chart a planet looks after each part of your life, and you wear that planet’s colour for it. Your birth time isn’t known, so this is worked out from your Moon sign and may change if you add it. The numbers are the planets’ numbers in Indian numerology.",
+      "th": "ในดวงอินเดีย แต่ละเรื่องในชีวิตมีดาวดวงหนึ่งดูแล อยากให้เรื่องไหนดีก็ใส่สีของดาวดวงนั้น คุณยังไม่ได้ใส่เวลาเกิด จึงคิดจากราศีที่ดวงจันทร์อยู่ ถ้าใส่เวลาเกิดแล้วสีอาจเปลี่ยน ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
     },
     "rows": [
       {
@@ -2392,8 +2398,8 @@
           "th": "ทุกวัน เสริมดวงทั่วไป"
         },
         "why": {
-          "en": "Jupiter (Guru) rules your first house",
-          "th": "ดาวพฤหัสบดีเป็นเจ้าลัคนา"
+          "en": "the colour of Jupiter (Guru), your own planet",
+          "th": "สีของดาวพฤหัสบดี ซึ่งเป็นดาวประจำตัวคุณ"
         }
       },
       {
@@ -2423,8 +2429,8 @@
           "th": "โชคและบุญบารมี"
         },
         "why": {
-          "en": "Mars (Mangala) and Sun (Surya), lords of the 5th and 9th houses",
-          "th": "ดาวอังคารและดาวอาทิตย์ เจ้าของภพที่ 5 และ 9"
+          "en": "from Mars (Mangala) and the Sun (Surya), which bring you luck (5th and 9th houses)",
+          "th": "สีของดาวอังคารและดาวอาทิตย์ ซึ่งดูแลเรื่องโชคของคุณ (ภพที่ 5 และ 9)"
         }
       },
       {
@@ -2446,8 +2452,8 @@
           "th": "การงานและอาชีพ"
         },
         "why": {
-          "en": "Mercury (Budha) rules the 10th house",
-          "th": "ดาวพุธเป็นเจ้าของภพที่ 10"
+          "en": "from Mercury (Budha), your planet for work (10th house)",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องงานของคุณ (ภพที่ 10)"
         }
       },
       {
@@ -2491,8 +2497,8 @@
           "th": "การเงิน"
         },
         "why": {
-          "en": "Saturn (Shani) and Venus (Shukra), lords of the 2nd and 11th houses. Keep white and pale pink for money or love only, not every day: Venus also rules your 6th house",
-          "th": "ดาวเสาร์และดาวศุกร์ เจ้าของภพที่ 2 และ 11 ใช้สีขาวและสีชมพูอ่อนเฉพาะเรื่องการเงินหรือความรัก ไม่ใช่ทุกวัน เพราะดาวศุกร์เป็นเจ้าของภพที่ 6 ด้วย"
+          "en": "from Saturn (Shani) and Venus (Shukra), your planets for money (2nd and 11th houses). Keep white and pale pink for money or love only, not every day, because Venus also stands for illness, debts and rivals (your 6th house)",
+          "th": "สีของดาวเสาร์และดาวศุกร์ ซึ่งดูแลเรื่องเงินของคุณ (ภพที่ 2 และ 11) ใช้สีขาวและสีชมพูอ่อนเฉพาะเรื่องการเงินหรือความรัก ไม่ใช่ทุกวัน เพราะดาวศุกร์คุมเรื่องการเจ็บป่วย หนี้ และคู่แข่ง (ภพที่ 6 ของคุณ) ด้วย"
         }
       },
       {
@@ -2529,8 +2535,8 @@
           "th": "ความรักและการแต่งงาน"
         },
         "why": {
-          "en": "Mercury (Budha) rules the 7th house; Venus stands for love in every chart. Keep white and pale pink for money or love only, not every day: Venus also rules your 6th house",
-          "th": "ดาวพุธเป็นเจ้าของภพที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง ใช้สีขาวและสีชมพูอ่อนเฉพาะเรื่องการเงินหรือความรัก ไม่ใช่ทุกวัน เพราะดาวศุกร์เป็นเจ้าของภพที่ 6 ด้วย"
+          "en": "from Mercury (Budha), your planet for marriage (7th house), and Venus, the planet of love for everyone. Keep white and pale pink for money or love only, not every day, because Venus also stands for illness, debts and rivals (your 6th house)",
+          "th": "สีของดาวพุธ ซึ่งดูแลเรื่องคู่ของคุณ (ภพที่ 7) และดาวศุกร์ ซึ่งเป็นดาวความรักของทุกคน ใช้สีขาวและสีชมพูอ่อนเฉพาะเรื่องการเงินหรือความรัก ไม่ใช่ทุกวัน เพราะดาวศุกร์คุมเรื่องการเจ็บป่วย หนี้ และคู่แข่ง (ภพที่ 6 ของคุณ) ด้วย"
         }
       },
       {
@@ -2552,8 +2558,8 @@
           "th": "ไม่ควรใช้"
         },
         "why": {
-          "en": "Moon (Chandra), lord of the 6th, 8th or 12th house",
-          "th": "ดาวจันทร์ เจ้าของภพที่ 6 8 หรือ 12"
+          "en": "from the Moon (Chandra), your planet for illness, trouble or loss (6th, 8th or 12th house)",
+          "th": "สีของดาวจันทร์ ซึ่งดูแลเรื่องเจ็บป่วย เรื่องไม่คาดคิด หรือรายจ่ายของคุณ (ภพที่ 6 8 หรือ 12)"
         }
       }
     ],
@@ -2565,8 +2571,8 @@
   {
     "art": "western",
     "basis": {
-      "en": "From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.",
-      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้"
+      "en": "In Western astrology every sign has a planet, and every planet has its colours. Yours come from the planets of your signs, plus Venus for love and Jupiter for money. Most Western astrologers use no lucky numbers, so none are given.",
+      "th": "ในดวงตะวันตก แต่ละราศีมีดาวประจำราศี และดาวแต่ละดวงมีสีของตัวเอง สีของคุณมาจากดาวประจำราศีของคุณ รวมกับดาวศุกร์เรื่องความรักและดาวพฤหัสเรื่องการเงิน โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้"
     },
     "rows": [
       {
@@ -2591,8 +2597,8 @@
           "th": "ทุกวัน ตามราศีอาทิตย์"
         },
         "why": {
-          "en": "Pisces is ruled by Jupiter",
-          "th": "ราศีมีนมีดาวพฤหัสเป็นเจ้าราศี"
+          "en": "your sign is Pisces, and its planet is Jupiter",
+          "th": "คุณอยู่ราศีมีน ดาวประจำราศีคือดาวพฤหัส"
         }
       },
       {
@@ -2650,8 +2656,8 @@
           "th": "การเงินและความก้าวหน้า"
         },
         "why": {
-          "en": "Jupiter, the greater benefic, rules increase",
-          "th": "ดาวพฤหัสเป็นดาวดีดวงใหญ่ ดูแลเรื่องโชคลาภและความก้าวหน้า"
+          "en": "Jupiter is the planet of luck and growth",
+          "th": "ดาวพฤหัสดูแลเรื่องโชคลาภและความก้าวหน้า"
         }
       }
     ],
@@ -2715,8 +2721,8 @@
           "th": "ให้มีคนช่วยและฟื้นแรง"
         },
         "why": {
-          "en": "stars whose element feeds yours (相生)",
-          "th": "ดาวที่ธาตุหนุนธาตุของคุณ (相生)"
+          "en": "the colours of the stars that give yours strength (相生)",
+          "th": "สีของดาวที่หนุนดาวของคุณ (相生)"
         }
       }
     ],
@@ -2728,8 +2734,8 @@
   {
     "art": "numerology",
     "basis": {
-      "en": "Your Life Path and Birthday numbers are your lucky numbers. The colours are the ones most numerology books give for each number.",
-      "th": "เลขเส้นทางชีวิตและเลขวันเกิดคือเลขมงคลของคุณ ส่วนสีเป็นสีที่หนังสือเลขศาสตร์ส่วนใหญ่ให้ไว้กับแต่ละเลข"
+      "en": "Your lucky numbers come from your birth date. The colours are the ones most numerology books give for each number.",
+      "th": "เลขมงคลของคุณคิดจากวันเกิด ส่วนสีเป็นสีที่หนังสือเลขศาสตร์ส่วนใหญ่ให้ไว้กับแต่ละเลข"
     },
     "note": {
       "en": "Number colours are a modern custom and vary between books.",
@@ -2754,8 +2760,8 @@
           "th": "ทุกวัน เลขเส้นทางชีวิต"
         },
         "why": {
-          "en": "the number of your whole life",
-          "th": "เลขที่ใช้ได้ทั้งชีวิต"
+          "en": "added up from your whole birth date",
+          "th": "รวมจากวันเดือนปีเกิดทั้งหมด"
         }
       },
       {
@@ -2777,8 +2783,8 @@
           "th": "พรสวรรค์ เลขวันเกิด"
         },
         "why": {
-          "en": "the day of the month you were born",
-          "th": "วันที่ที่คุณเกิด"
+          "en": "from the day of the month you were born",
+          "th": "มาจากวันที่ที่คุณเกิด"
         }
       }
     ],

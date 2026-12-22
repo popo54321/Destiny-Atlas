@@ -14,14 +14,32 @@ const STRENGTH: Record<StrengthLabel, string> = { 'Very strong': 'แข็ง�
 /** A Bazi verdict in Thai. */
 export const VERDICT: Record<Verdict, string> = { favourable: 'เป็นคุณ', mixed: 'กลางๆ', challenging: 'ต้องระวัง' }
 
+const STRENGTH_PLAIN: Record<StrengthLabel, string> = {
+  'Very strong': 'ควรมีเรื่องให้ลงแรงเยอะๆ',
+  Strong: 'ควรมีเรื่องให้ลงแรง',
+  Balanced: 'รักษาความพอดีนี้ไว้',
+  Weak: 'จะไปได้ดีเมื่อมีคนช่วย',
+  'Very weak': 'จะไปได้ดีเมื่อมีคนช่วยเยอะๆ',
+}
+/** The same words as the Life periods card. */
+export const STRETCH: Record<Verdict, string> = { favourable: 'ไปได้ดี', mixed: 'มีทั้งดีและยาก', challenging: 'ต้องเหนื่อยกว่าปกติ' }
+const MEANS: Record<Element, string> = {
+  Wood: 'การเติบโตและการเรียนรู้',
+  Fire: 'ความอบอุ่นและการได้แสดงตัว',
+  Earth: 'ความมั่นคงและความสม่ำเสมอ',
+  Metal: 'ระเบียบและกติกาที่ชัดเจน',
+  Water: 'การพักผ่อน การทบทวนตัวเอง และการปรับตัว',
+}
+
 export const BAZI_TOGETHER_TH: BaziTogetherWords = {
-  dm: 'ธาตุประจำตัว 日主',
-  dmValue: (stem, polarity, el) => `${stem} ${E[el]}${polarity === 'Yang' ? 'หยาง' : 'หยิน'}`,
-  strength: 'กำลังของดวง 旺衰',
-  strengthValue: (label, percent) => `${STRENGTH[label]} (แรงหนุน ${Math.round(percent)}%)`,
-  useful: 'ธาตุที่เป็นคุณ 喜用',
-  unhelpful: 'ธาตุที่ควรเลี่ยง 忌',
+  dm: 'ธาตุประจำตัวของคุณ (日主)',
+  dmValue: (stem, polarity, el) => `ธาตุ${E[el]} (${polarity === 'Yang' ? 'หยาง' : 'หยิน'} ${stem})`,
+  strength: 'ธาตุประจำตัวแข็งแค่ไหน (旺衰)',
+  strengthValue: (label, percent) => `${STRENGTH[label]} ${STRENGTH_PLAIN[label]} (มีแรงหนุน ${Math.round(percent)}% ของดวง)`,
+  useful: 'ธาตุที่ช่วยคุณ (喜用)',
+  usefulValue: (xs) => xs.map((e) => `ธาตุ${E[e]} (${MEANS[e]})`).join(' และ'),
+  unhelpful: 'ธาตุที่ควรใช้แต่น้อย (忌)',
   elements: els,
-  luck: 'วัยจรตอนนี้ 大運',
-  luckValue: (o) => `${o.gz} ปี ${thaiYear(o.start)} ถึง ${thaiYear(o.end)}: ${VERDICT[o.verdict]}`,
+  luck: 'ช่วงสิบปีนี้ (大運)',
+  luckValue: (o) => `ปี ${thaiYear(o.start)} ถึง ${thaiYear(o.end)} ${STRETCH[o.verdict]} (${o.gz})`,
 }

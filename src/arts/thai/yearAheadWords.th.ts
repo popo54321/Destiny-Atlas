@@ -25,7 +25,7 @@ export const THAI_YA_TH: ThaiYaWords = {
   lifeTitle: (p) => `ชีวิตเข้าช่วงใหม่ เด่นเรื่อง${MAHA[p].theme}`,
   lifeText: (p, end) => `ช่วงนี้ไปจนถึง ${date(end)} ${MAHA[p].tip}`,
   lifeTerm: (p) => `${planet(p)}เข้าเสวยอายุ (มหาทักษา)`,
-  trigger: (t) => `${days(t)} ให้ใส่ใจเรื่อง${list(t.houses.map((h) => THAI_TH.houseLower(h))).replace(/^เรื่อง/, '')} อาจมีข่าวหรือมีอะไรเปลี่ยน`,
+  trigger: (t) => `${days(t)} ให้ใส่ใจ${t.houses.length > 4 ? 'หลายเรื่องในชีวิต เช่น ' : 'เรื่อง'}${list((t.houses.length > 4 ? t.houses.slice(0, 3) : t.houses).map((h) => THAI_TH.houseLower(h))).replace(/^เรื่อง/, '')} อาจมีข่าวหรือมีอะไรเปลี่ยน`,
   term: (t) => {
     const hits = [
       { verb: 'กุม', pts: t.joins.map(thaiPoint) },

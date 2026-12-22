@@ -124,10 +124,10 @@ export const EN: ThaiWords = {
     plainTitle: 'Your different sides',
     intro: 'Thai astrology uses the star-fixed zodiac, so signs here sit about 24° behind Western ones. Planets are numbered 1 to 9, with 0 for Uranus.',
     plainBusy: (areas) =>
-      `Thai astrology reads ten forces in your chart, each one a side of you. Many of them gather around ${andList(areas.map((h) => PLAIN_AREA[h - 1]))}, so ${areas.length > 1 ? 'these take' : 'this takes'} up much of your life.`,
-    plainNoTime: 'Thai astrology reads ten forces in your chart, each one a side of you. Add your birth time to see which parts of life each one works through.',
+      `Thai astrology looks at ten sides of you. Many of them gather around ${andList(areas.map((h) => PLAIN_AREA[h - 1]))}, so ${areas.length > 1 ? 'these take' : 'this takes'} up much of your life.`,
+    plainNoTime: 'Thai astrology looks at ten sides of you. Add your birth time to see which part of life each one shows in.',
     plainBack: (bodies) =>
-      `Your ${andList(bodies.map((b) => PLAIN_BODY[b].label))} ${bodies.length > 1 ? 'were' : 'was'} moving backwards in the sky at your birth. Thai astrologers read this as gifts that arrive late or in unusual ways, so be patient with them.`,
+      `The ${bodies.length > 1 ? 'parts' : 'part'} of the sky that ${bodies.length > 1 ? 'stand' : 'stands'} for your ${andList(bodies.map((b) => PLAIN_BODY[b].label))} seemed to run backwards when you were born. Thai astrologers say good results then come late or in unusual ways, so be patient with ${bodies.length > 1 ? 'these sides' : 'this side'} of yourself.`,
     plainNoBack: 'None of them was moving backwards at your birth, so their gifts tend to show up on time.',
   },
   strength: {
@@ -140,7 +140,7 @@ export const EN: ThaiWords = {
       `In the four pillar houses (1st, 4th, 7th and 10th, called เกณฑ์) you have ${list(ps.map((p) => BODY_EN[p.key]))}. ${ben.length ? `Gentle planets there (${list(ben.map((p) => BODY_EN[p.key]))}) give a protected life.` : 'With no gentle planet there, you earn your security by effort.'}`,
     plainStrong: (labels, first) => `Your strongest sides are your ${andList(labels.map((b) => PLAIN_BODY[b].label))}. Lean on them: they bring ${PLAIN_BODY[first].gift}.`,
     plainWeak: (labels, last) => `Go gently with your ${andList(labels.map((b) => PLAIN_BODY[b].label))}. Watch for ${PLAIN_BODY[last].watch}.`,
-    plainGentle: 'Gentle forces sit in the four main corners of your chart, which Thai tradition reads as a protected life.',
+    plainGentle: 'Kind influences sit in the main corners of your chart. Thai tradition says help tends to come when life gets hard.',
     plainEffort: 'Your security comes mainly through your own effort, so steady work pays off.',
   },
   relations: {

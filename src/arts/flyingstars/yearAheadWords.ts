@@ -66,7 +66,7 @@ export const FLYINGSTARS_YA_EN: FlyingStarsYaWords = {
       .join(' '),
   monthTerm: (f) =>
     `Month stars (流月) from about ${f.from.day} ${SHORT[f.from.month - 1]}: ${f.centre} in the middle, 五黃 (5) ${P[f.five]}, 二黑 (2) ${P[f.two]}${f.best ? `, ${f.best.star} ${P[f.best.palace]}` : ''}`,
-  yearTitle: (f) => `The feng shui year turns: keep the ${part(f.five)} quiet`,
+  yearTitle: (f) => `A new feng shui year begins: keep the ${part(f.five)} quiet`,
   yearText: (f) =>
     [
       `Until early February ${f.year + 1}, no drilling or building work ${at(f.five)}${f.noBuilding.length ? `, nor on the ${orList(f.noBuilding.map((p) => P[p]))} ${f.noBuilding.length > 1 ? 'sides' : 'side'}` : ''}. If something there must be mended, mend it, and keep the work short.`,

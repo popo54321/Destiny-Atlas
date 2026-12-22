@@ -117,6 +117,7 @@ function korean(year: number, month: number, lang: Lang): TradDay[] {
     const l = d.lunar
     const name = (ko: string, en: string) => (lang === 'th' ? (HOLIDAY_TH[ko] ?? EXTRA_HOLIDAY_TH[ko] ?? en) : en)
     const holidays = d.holidays.filter((h) => h.traditional || h.publicHoliday)
+    const day = holidays.find((h) => !d.terms.some((t) => t.ko === h.ko))
     const notes: Said[] = holidays.map((h) => ({ text: w.koHoliday(name(h.ko, h.en), h.publicHoliday), term: h.ko }))
     for (const t of d.terms) if (!holidays.some((h) => h.ko === t.ko)) notes.push({ text: w.koSeason(lang === 'th' ? (TERM_TH[t.ko] ?? t.en) : t.en), term: t.ko })
     if (d.sonEomneun) notes.push({ text: w.koMove, term: '손 없는 날' })
@@ -126,7 +127,7 @@ function korean(year: number, month: number, lang: Lang): TradDay[] {
       short: `${leap}${l.month}.${l.day}`,
       full: { text: w.koFull(l.month, l.day, l.leap), term: `음력 ${leap}${l.month}월 ${l.day}일` },
       mark: holidays.length || l.day === 1 || l.day === 15 ? 'key' : undefined,
-      label: holidays.find((h) => !d.terms.some((t) => t.ko === h.ko))?.ko ?? d.terms[0]?.ko,
+      label: (day ? name(day.ko, day.en) : d.terms[0] && (lang === 'th' ? (TERM_TH[d.terms[0].ko] ?? d.terms[0].en) : d.terms[0].en))?.split(/,| \(/)[0],
       notes,
     }
   })

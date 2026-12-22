@@ -40,8 +40,8 @@ export const EN: NineStarWords = {
   core: {
     title: 'Your stars',
     plainTitle: 'Your signs',
-    main: (o) => `Your main star (本命星, from your birth year ${o.year}) is ${o.star}, a ${o.element} star linked to the trigram ${o.trigram} and the ${o.home}. Its image is ${o.image}.`,
-    month: (o) => `Your month star (月命星) is ${o.star}, a ${o.element} star. The main star shows how you meet the world as an adult; the month star shows your inner temperament and how you were as a child.`,
+    main: (o) => `Your main star (本命星, from your birth year ${o.year}) is ${o.star}, ${o.element === 'Earth' ? 'an' : 'a'} ${o.element} star linked to the trigram ${o.trigram} and the ${o.home}. Its image is ${o.image}.`,
+    month: (o) => `Your month star (月命星) is ${o.star}, ${o.element === 'Earth' ? 'an' : 'a'} ${o.element} star. The main star shows how you meet the world as an adult; the month star shows your inner temperament and how you were as a child.`,
     day: (star) => `Your day star (日命星) is ${star}. Some Japanese schools use it for finer detail about daily habits.`,
     plainMain: (o) => `In this Japanese tradition everyone has a number from one to nine. Your birth-year number is ${o.number}, called ${o.name}, and its image is ${o.image}.`,
     plainMonth: (o) => `Your birth-month number is ${o.number}, called ${o.name}. It shows your inner side and how you were as a child.`,
@@ -77,7 +77,7 @@ export const EN: NineStarWords = {
     p1: (o) => `Compare your main star with another person's main star. Stars whose element feeds yours (${o.feeds}) are the classic best match (相生). Stars of the same element (${o.same}) feel easy and familiar.`,
     p2: (o) => `Stars you feed (${o.youFeed}) are good too, though you give more. Stars in a controlling relationship (${o.control}) bring friction or lessons; that does not rule a relationship out, but it takes more care.`,
     bullet: (star, text) => `${star}: ${text}.`,
-    plain1: (o) => `Compare your birth-year sign with another person's. People born under ${o.feeds} tend to support you best, and those under ${o.same} feel easy and familiar.`,
+    plain1: (o) => `Compare your birth-year sign with another person’s. If you add them to the app, their sign shows in their own reading. People born under ${o.feeds} tend to support you best, and those under ${o.same} feel easy and familiar.`,
     plain2: (o) => `You give more to people under ${o.youFeed}, which is good but can tire you. With people under ${o.control}, expect more friction, though it can still work with care.`,
   },
   year: {
@@ -121,7 +121,7 @@ export const EN: NineStarWords = {
     plainMoving: 'Before moving house, check the good and bad directions for both the year and the month, measured from where you sleep.',
   },
   headline: (o) => `${o.ja} ${o.en}, month star ${o.month}${o.tilt ? `, ${o.tilt}傾斜` : ''}; this year ${o.palace} palace`,
-  plainHeadline: (nature, short) => `At heart you are ${nature}, and this year is ${short} for you.`,
+  plainHeadline: (nature, short) => `You are ${nature}, and this year is ${short} for you.`,
 }
 
 export const NINESTAR_WORDS: Record<Lang, NineStarWords> = { en: EN, th: TH }

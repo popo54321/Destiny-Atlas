@@ -1,7 +1,7 @@
 // Plain words for the Thai chart card on the Readings page: everyday words
 // first, the Thai astrology term after them in small grey type. Same idea as
 // src/arts/bazi/plainChart.ts. The reading text itself lives in words.ts.
-import type { DignityKey, ReukGroup } from 'suriyayatra'
+import type { DignityKey, ReukGroup, TaksaPlace } from 'suriyayatra'
 import type { Lang } from '../../i18n/lang.ts'
 
 /** A label in everyday words and the art's own term for it ('' when there is none). */
@@ -15,6 +15,8 @@ export interface ThaiViewWords {
   buddhistYear: string
   rising: Labelled
   wellPlanet: Labelled
+  /** Between that planet's name and the side of you it stands for. */
+  wellMeans: string
   noTime: string
   noPlace: string
   bangkok: string
@@ -30,6 +32,8 @@ export interface ThaiViewWords {
   reuk: Record<ReukGroup, string>
   taksaTitle: Labelled
   taksaIntro: string
+  /** The eight parts of life on the wheel, in the words the lucky colours use. */
+  taksaPlace: Record<TaksaPlace, string>
   avoid: string
   /** The ดาวเสวยอายุ card: the life chapter now and the next one. */
   chapter: {
@@ -50,12 +54,13 @@ const EN: ThaiViewWords = {
   animalYear: 'Year of the',
   buddhistYear: 'Buddhist year',
   rising: ['How you come across', 'rising sign, ลัคนา'],
-  wellPlanet: ['What you want deep down', 'ตนุเศษ'],
+  wellPlanet: ['Who you are deep down', 'ตนุเศษ'],
+  wellMeans: ', which stands for your ',
   noTime: 'No birth time, so how you come across (the rising sign) and the parts of life (the houses) are left out.',
   noPlace: 'Add your birth place to work out how you come across (the rising sign).',
   bangkok: 'How you come across was worked out from sunrise in Bangkok.',
   legend:
-    'How to read the chart: ล marks your rising sign, the Thai numbers are the planets (๑ Sun to ๙ Ketu, ๐ Uranus), พ means the planet seems to move backwards, × marks the planet of what you want deep down, and the outer ring shows which planet rules each sign and which part of life it stands for.',
+    'How to read the chart: ล marks your rising sign, the Thai numbers are the planets (๑ Sun to ๙ Ketu, ๐ Uranus), พ means the planet seems to move backwards, × marks the planet of who you are deep down, and the outer ring shows which planet rules each sign and which part of life it stands for.',
   details: 'Details for Thai astrology readers',
   method: 'Worked out by the traditional Thai method (สุริยยาตร์), with the signs fixed to the stars (นิรายนะ).',
   col: {
@@ -94,6 +99,16 @@ const EN: ThaiViewWords = {
   taksaTitle: ['Your lucky colours for each part of life', 'ทักษา, the eight-planet wheel'],
   taksaIntro:
     'Thai tradition puts eight parts of life around a wheel, counted from the planet of the day you were born. Each part gets a planet and that planet’s colour. Wear the colour of a part you want more of, and keep away from the colour marked “avoid”.',
+  taksaPlace: {
+    บริวาร: 'Family and people around you',
+    อายุ: 'Health and long life',
+    เดช: 'Work and authority',
+    ศรี: 'Money, luck and charm',
+    มูละ: 'Property and savings',
+    อุตสาหะ: 'Hard work and persistence',
+    มนตรี: 'Help from elders and bosses',
+    กาลกิณี: 'Bad luck',
+  },
   avoid: 'avoid this colour',
   chapter: {
     title: ['Your life chapter now', 'ดาวเสวยอายุ, มหาทักษา'],
@@ -114,6 +129,7 @@ const TH: ThaiViewWords = {
   buddhistYear: 'พ.ศ.',
   rising: ['คนอื่นมองคุณแบบไหน', 'ลัคนา'],
   wellPlanet: ['ใจจริงของคุณ', 'ตนุเศษ'],
+  wellMeans: ' หมายถึง',
   noTime: 'ถ้าใส่เวลาเกิด จะเห็นเพิ่มว่าคนอื่นมองคุณแบบไหน (ลัคนา) และดวงแต่ละเรื่องในชีวิต (ภพ)',
   noPlace: 'ถ้าใส่สถานที่เกิด จะเห็นเพิ่มว่าคนอื่นมองคุณแบบไหน (ลัคนา)',
   bangkok: 'ผูกลัคนาจากเวลาดวงอาทิตย์ขึ้นที่กรุงเทพฯ',
@@ -157,6 +173,16 @@ const TH: ThaiViewWords = {
   taksaTitle: ['สีมงคลของคุณในแต่ละเรื่อง', 'ทักษา'],
   taksaIntro:
     'ตำราไทยแบ่งชีวิตเป็นแปดเรื่อง เริ่มนับจากดาวประจำวันเกิดของคุณ แต่ละเรื่องมีดาวและสีประจำ อยากให้เรื่องไหนดีขึ้นก็ใช้สีของเรื่องนั้น และเลี่ยงสีในช่องที่เขียนว่าเลี่ยง',
+  taksaPlace: {
+    บริวาร: 'ครอบครัวและคนรอบข้าง',
+    อายุ: 'สุขภาพและอายุยืน',
+    เดช: 'การงานและอำนาจ',
+    ศรี: 'การเงิน โชคลาภ และเสน่ห์',
+    มูละ: 'ทรัพย์สินและเงินเก็บ',
+    อุตสาหะ: 'ความขยันและความอดทน',
+    มนตรี: 'ผู้ใหญ่และคนคอยช่วย',
+    กาลกิณี: 'ไม่ถูกโฉลก',
+  },
   avoid: 'เลี่ยงสีนี้',
   chapter: {
     title: ['ช่วงชีวิตของคุณตอนนี้', 'ดาวเสวยอายุ มหาทักษา'],

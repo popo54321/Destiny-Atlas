@@ -75,7 +75,7 @@ describe('Feng shui months', () => {
   })
   it('mark the turn of the year', () => {
     expect(events('flyingstars')).toHaveLength(1)
-    expect(events('flyingstars')[0]).toMatchObject({ date: { year: 2027, month: 2, day: 4 }, title: 'The feng shui year turns: keep the north side quiet' })
+    expect(events('flyingstars')[0]).toMatchObject({ date: { year: 2027, month: 2, day: 4 }, title: 'A new feng shui year begins: keep the north side quiet' })
   })
 })
 

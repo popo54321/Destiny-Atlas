@@ -179,20 +179,16 @@ export function ShelfNotFound({ query, near, tip, offers, onOpen, onReset }: { q
 export function ShelfList({ pose, total, shown, onReset, children }: { pose: CowPose; total: number; shown: number; onReset: () => void; children: ReactNode }) {
   const w = useWords(SHELF_WORDS)
   if (!total) return <EmptyShelf pose={pose} />
-  return (
-    <>
-      <p className="small muted">{w.count(total)}</p>
-      {shown ? (
-        <div className="shelf-cards">{children}</div>
-      ) : (
-        <p className="shelf-none">
-          {w.noMatch}{' '}
-          <button className="btn secondary" onClick={onReset}>
-            {w.showAll}
-          </button>
-        </p>
-      )}
-    </>
+  // How many there are is said once, on the Adjust line over the list.
+  return shown ? (
+    <div className="shelf-cards">{children}</div>
+  ) : (
+    <p className="shelf-none">
+      {w.noMatch}{' '}
+      <button className="btn secondary" onClick={onReset}>
+        {w.showAll}
+      </button>
+    </p>
   )
 }
 

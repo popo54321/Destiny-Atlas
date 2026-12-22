@@ -35,6 +35,14 @@ function toneLabel(r: SignReading, topic: SignTopic, w: ReturnType<typeof useWor
   return topic === 'taboos' && r.tone === 'bad' ? w.taboo : w.tone[r.tone]
 }
 
+/** One tag a tradition on a card; one whose own readings differ (Britain says bad, Scotland good) is "good or bad". */
+function cardTags(readings: SignReading[], topic: SignTopic, w: ReturnType<typeof useWords<typeof SIGNS_WORDS.en>>): string[] {
+  return [...new Set(readings.map((r) => r.tradition))].map((tr) => {
+    const labels = [...new Set(readings.filter((r) => r.tradition === tr).map((r) => toneLabel(r, topic, w)))]
+    return `${w.traditions[tr]}: ${labels.length === 1 ? labels[0] : w.tone.mixed}`
+  })
+}
+
 function Reading({ r, topic }: { r: SignReading; topic: SignTopic }) {
   const w = useWords(SIGNS_WORDS)
   const t = useText()
@@ -276,8 +284,8 @@ export default function SignsPage() {
                   key={s.id}
                   title={t(s.names)}
                   sub={w.topic[s.topic]}
-                  text={t(readings[0].meaning)}
-                  tags={[...new Set(readings.map((r) => `${w.traditions[r.tradition]}: ${toneLabel(r, s.topic, w)}`))]}
+                  text={`${w.traditions[readings[0].tradition]}: ${t(readings[0].meaning)}`}
+                  tags={cardTags(readings, s.topic, w)}
                   onOpen={() => show(s.id)}
                 />
               )

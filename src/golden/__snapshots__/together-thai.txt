@@ -6,23 +6,23 @@
     {
       "facts": [
         {
-          "label": "Born on",
-          "value": "Friday (Venus), lucky colour light blue"
+          "label": "The day you were born",
+          "value": "Friday, lucky colour light blue"
         },
         {
-          "label": "ลัคนา Rising sign",
-          "value": "Taurus"
+          "label": "How you come across (rising sign, ลัคนา)",
+          "value": "Taurus: steady, patient and fond of comfort and good things"
         },
         {
-          "label": "Moon",
-          "value": "Taurus"
+          "label": "Your feelings and instincts (Moon sign)",
+          "value": "Taurus, with a feel for home, land and caring"
         },
         {
-          "label": "มหาทักษา Life period",
-          "value": "Moon period, 15 Apr 2021 to 15 Apr 2036"
+          "label": "Your life chapter now (มหาทักษา)",
+          "value": "15 Apr 2021 to 15 Apr 2036 (Moon period)"
         },
         {
-          "label": "Year animal",
+          "label": "The animal of your birth year",
           "value": "Dog (ปีจอ)"
         }
       ],
@@ -35,13 +35,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Thai astrology puts your ลัคนา in Taurus; Vedic astrology puts your lagna in Taurus. The Indian Vedic chart agrees.",
-      "title": "Across traditions: rising sign"
+      "text": "Your rising sign, which shows how you come across, is Taurus in both Thai astrology (ลัคนา) and Vedic astrology (lagna).",
+      "title": "Your rising sign in two arts"
     },
     {
       "kind": "agree",
-      "text": "Your Moon is in Taurus in the Thai chart and Taurus in the Vedic chart, so both read your feelings the same way.",
-      "title": "Across traditions: Moon sign"
+      "text": "Your Moon sign, which shows your feelings, is Taurus in both Thai and Vedic astrology, so both read your feelings the same way.",
+      "title": "Your Moon sign in two arts"
     }
   ]
 }
@@ -54,19 +54,19 @@
       "facts": [
         {
           "label": "วันเกิด",
-          "value": "วันศุกร์ (ดาวศุกร์ (๖)) สีประจำวันคือสีฟ้า"
+          "value": "วันศุกร์ สีประจำวันคือสีฟ้า"
         },
         {
-          "label": "ลัคนา",
-          "value": "ราศีพฤษภ"
+          "label": "คนอื่นมองคุณแบบไหน (ลัคนา)",
+          "value": "ราศีพฤษภ หนักแน่น อดทน และรักความสบาย"
         },
         {
-          "label": "ดาวจันทร์",
-          "value": "ราศีพฤษภ"
+          "label": "ความรู้สึกและเรื่องที่ถนัด (ดาวจันทร์)",
+          "value": "ราศีพฤษภ ถนัดเรื่องบ้าน ที่ดิน และการดูแลคน"
         },
         {
-          "label": "มหาทักษา",
-          "value": "ช่วงดาวจันทร์ (๒) 15 เม.ย. 2564 ถึง 15 เม.ย. 2579"
+          "label": "ช่วงชีวิตตอนนี้ (มหาทักษา)",
+          "value": "15 เม.ย. 2564 ถึง 15 เม.ย. 2579 (ดาวจันทร์เสวยอายุ)"
         },
         {
           "label": "ปีนักษัตร",
@@ -82,13 +82,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "โหราศาสตร์ไทยให้ลัคนาของคุณอยู่ราศีพฤษภ โหราศาสตร์อินเดียให้ลัคนาอยู่ราศีพฤษภ ดวงแบบอินเดียก็ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: ลัคนา"
+      "text": "ลัคนาบอกว่าคนอื่นมองคุณแบบไหน ของคุณอยู่ราศีพฤษภทั้งในดวงไทยและดวงอินเดีย",
+      "title": "ลัคนาของคุณ ตามตำราไทยและอินเดีย"
     },
     {
       "kind": "agree",
-      "text": "ดาวจันทร์ของคุณอยู่ราศีพฤษภในดวงแบบไทย และอยู่ราศีพฤษภในดวงแบบอินเดีย ทั้งสองแบบจึงอ่านเรื่องจิตใจของคุณเหมือนกัน",
-      "title": "เทียบกับศาสตร์อื่น: ราศีของดาวจันทร์"
+      "text": "ดาวจันทร์บอกเรื่องความรู้สึก ของคุณอยู่ราศีพฤษภทั้งในดวงไทยและดวงอินเดีย ทั้งสองตำราจึงดูเรื่องจิตใจของคุณเหมือนกัน",
+      "title": "ดาวจันทร์ของคุณ ตามตำราไทยและอินเดีย"
     }
   ]
 }
@@ -100,23 +100,23 @@
     {
       "facts": [
         {
-          "label": "Born on",
-          "value": "Tuesday (Mars), lucky colour pink"
+          "label": "The day you were born",
+          "value": "Tuesday, lucky colour pink"
         },
         {
-          "label": "ลัคนา Rising sign",
-          "value": "Cancer"
+          "label": "How you come across (rising sign, ลัคนา)",
+          "value": "Cancer: caring, sensitive and attached to home and family"
         },
         {
-          "label": "Moon",
-          "value": "Pisces"
+          "label": "Your feelings and instincts (Moon sign)",
+          "value": "Pisces, with a feel for peace and study"
         },
         {
-          "label": "มหาทักษา Life period",
-          "value": "Jupiter period, 3 Nov 2022 to 3 Nov 2041"
+          "label": "Your life chapter now (มหาทักษา)",
+          "value": "3 Nov 2022 to 3 Nov 2041 (Jupiter period)"
         },
         {
-          "label": "Year animal",
+          "label": "The animal of your birth year",
           "value": "Rabbit (ปีเถาะ)"
         }
       ],
@@ -129,13 +129,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Thai astrology puts your ลัคนา in Cancer; Vedic astrology puts your lagna in Cancer. The Indian Vedic chart agrees.",
-      "title": "Across traditions: rising sign"
+      "text": "Your rising sign, which shows how you come across, is Cancer in both Thai astrology (ลัคนา) and Vedic astrology (lagna).",
+      "title": "Your rising sign in two arts"
     },
     {
       "kind": "agree",
-      "text": "Your Moon is in Pisces in the Thai chart and Pisces in the Vedic chart, so both read your feelings the same way.",
-      "title": "Across traditions: Moon sign"
+      "text": "Your Moon sign, which shows your feelings, is Pisces in both Thai and Vedic astrology, so both read your feelings the same way.",
+      "title": "Your Moon sign in two arts"
     }
   ]
 }
@@ -148,19 +148,19 @@
       "facts": [
         {
           "label": "วันเกิด",
-          "value": "วันอังคาร (ดาวอังคาร (๓)) สีประจำวันคือสีชมพู"
+          "value": "วันอังคาร สีประจำวันคือสีชมพู"
         },
         {
-          "label": "ลัคนา",
-          "value": "ราศีกรกฎ"
+          "label": "คนอื่นมองคุณแบบไหน (ลัคนา)",
+          "value": "ราศีกรกฎ ห่วงใยคน อ่อนไหว และผูกพันกับบ้าน"
         },
         {
-          "label": "ดาวจันทร์",
-          "value": "ราศีมีน"
+          "label": "ความรู้สึกและเรื่องที่ถนัด (ดาวจันทร์)",
+          "value": "ราศีมีน ถนัดเรื่องความสงบและการเรียน"
         },
         {
-          "label": "มหาทักษา",
-          "value": "ช่วงดาวพฤหัสบดี (๕) 3 พ.ย. 2565 ถึง 3 พ.ย. 2584"
+          "label": "ช่วงชีวิตตอนนี้ (มหาทักษา)",
+          "value": "3 พ.ย. 2565 ถึง 3 พ.ย. 2584 (ดาวพฤหัสบดีเสวยอายุ)"
         },
         {
           "label": "ปีนักษัตร",
@@ -176,13 +176,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "โหราศาสตร์ไทยให้ลัคนาของคุณอยู่ราศีกรกฎ โหราศาสตร์อินเดียให้ลัคนาอยู่ราศีกรกฎ ดวงแบบอินเดียก็ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: ลัคนา"
+      "text": "ลัคนาบอกว่าคนอื่นมองคุณแบบไหน ของคุณอยู่ราศีกรกฎทั้งในดวงไทยและดวงอินเดีย",
+      "title": "ลัคนาของคุณ ตามตำราไทยและอินเดีย"
     },
     {
       "kind": "agree",
-      "text": "ดาวจันทร์ของคุณอยู่ราศีมีนในดวงแบบไทย และอยู่ราศีมีนในดวงแบบอินเดีย ทั้งสองแบบจึงอ่านเรื่องจิตใจของคุณเหมือนกัน",
-      "title": "เทียบกับศาสตร์อื่น: ราศีของดาวจันทร์"
+      "text": "ดาวจันทร์บอกเรื่องความรู้สึก ของคุณอยู่ราศีมีนทั้งในดวงไทยและดวงอินเดีย ทั้งสองตำราจึงดูเรื่องจิตใจของคุณเหมือนกัน",
+      "title": "ดาวจันทร์ของคุณ ตามตำราไทยและอินเดีย"
     }
   ]
 }
@@ -194,19 +194,19 @@
     {
       "facts": [
         {
-          "label": "Born on",
-          "value": "Tuesday (Mars), lucky colour pink"
+          "label": "The day you were born",
+          "value": "Tuesday, lucky colour pink"
         },
         {
-          "label": "Moon",
-          "value": "Sagittarius"
+          "label": "Your feelings and instincts (Moon sign)",
+          "value": "Sagittarius, with a feel for small starts and saving"
         },
         {
-          "label": "มหาทักษา Life period",
-          "value": "Saturn period, 28 Feb 2025 to 28 Feb 2035"
+          "label": "Your life chapter now (มหาทักษา)",
+          "value": "28 Feb 2025 to 28 Feb 2035 (Saturn period)"
         },
         {
-          "label": "Year animal",
+          "label": "The animal of your birth year",
           "value": "Rabbit (ปีเถาะ)"
         }
       ],
@@ -219,8 +219,8 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Your Moon is in Sagittarius in the Thai chart and Sagittarius in the Vedic chart, so both read your feelings the same way.",
-      "title": "Across traditions: Moon sign"
+      "text": "Your Moon sign, which shows your feelings, is Sagittarius in both Thai and Vedic astrology, so both read your feelings the same way.",
+      "title": "Your Moon sign in two arts"
     }
   ]
 }
@@ -233,15 +233,15 @@
       "facts": [
         {
           "label": "วันเกิด",
-          "value": "วันอังคาร (ดาวอังคาร (๓)) สีประจำวันคือสีชมพู"
+          "value": "วันอังคาร สีประจำวันคือสีชมพู"
         },
         {
-          "label": "ดาวจันทร์",
-          "value": "ราศีธนู"
+          "label": "ความรู้สึกและเรื่องที่ถนัด (ดาวจันทร์)",
+          "value": "ราศีธนู ถนัดเริ่มจากน้อยและรู้จักเก็บ"
         },
         {
-          "label": "มหาทักษา",
-          "value": "ช่วงดาวเสาร์ (๗) 28 ก.พ. 2568 ถึง 28 ก.พ. 2578"
+          "label": "ช่วงชีวิตตอนนี้ (มหาทักษา)",
+          "value": "28 ก.พ. 2568 ถึง 28 ก.พ. 2578 (ดาวเสาร์เสวยอายุ)"
         },
         {
           "label": "ปีนักษัตร",
@@ -257,8 +257,8 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "ดาวจันทร์ของคุณอยู่ราศีธนูในดวงแบบไทย และอยู่ราศีธนูในดวงแบบอินเดีย ทั้งสองแบบจึงอ่านเรื่องจิตใจของคุณเหมือนกัน",
-      "title": "เทียบกับศาสตร์อื่น: ราศีของดาวจันทร์"
+      "text": "ดาวจันทร์บอกเรื่องความรู้สึก ของคุณอยู่ราศีธนูทั้งในดวงไทยและดวงอินเดีย ทั้งสองตำราจึงดูเรื่องจิตใจของคุณเหมือนกัน",
+      "title": "ดาวจันทร์ของคุณ ตามตำราไทยและอินเดีย"
     }
   ]
 }

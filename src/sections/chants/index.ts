@@ -15,7 +15,7 @@ export const chants: SectionModule = {
       id: 'chants',
       label: { en: 'Chants', th: 'บทสวดมนต์' },
       icon: '📿',
-      note: { en: 'Itipiso, Chinabanchon, Pahung and the short prayers to the gods', th: 'อิติปิโส ชินบัญชร พาหุง แผ่เมตตา และบทบูชาเทพ' },
+      note: { en: 'Thai prayers in large letters, with how they sound and what they mean', th: 'อิติปิโส ชินบัญชร พาหุง แผ่เมตตา และบทบูชาเทพ' },
       Page: lazyPage(() => import('../../pages/chants/ChantsPage.tsx')),
     },
     {

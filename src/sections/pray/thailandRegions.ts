@@ -8,9 +8,9 @@ const SHRINE_DRESS = b('Dress politely. It is an open-air shrine, so shoes can s
 const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบาๆ และอย่ายืนบังคนที่กำลังไหว้')
 const ONE_WISH = b('Say your name, then ask for one thing, clearly.', 'บอกชื่อ นามสกุล แล้วขอเรื่องเดียวให้ชัด')
 const LIGHT = b('Light incense and a candle, and offer flowers.', 'จุดธูปเทียน แล้วถวายดอกไม้')
-const NAMO = b('Say Namo three times (นะโม ตัสสะ…), then make your wish.', 'ตั้งนะโม 3 จบ แล้วอธิษฐาน')
+const NAMO = b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”), then make your wish.', 'ตั้งนะโม 3 จบ แล้วอธิษฐาน')
 const BASIC_SET = b('Incense, candles and flowers.', 'ธูป เทียน และดอกไม้')
-const BIRTH_YEAR = b('Say Namo three times and the birth-year prayer if you know it, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุประจำปีเกิดถ้าสวดได้ แล้วอธิษฐาน')
+const BIRTH_YEAR = b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”). Add the prayer for the relic if you know it, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุประจำปีเกิดถ้าสวดได้ แล้วอธิษฐาน')
 
 export const THAI_REGION_PLACES: Place[] = [
   // North
@@ -24,11 +24,11 @@ export const THAI_REGION_PLACES: Place[] = [
     deity: b('Ganesha, the elephant-headed Hindu god who clears obstacles, in a black bronze form called Uttara Sri Ganapati', 'พระพิฆเนศ เทพผู้ขจัดอุปสรรค องค์นี้ชื่อ “อุตรศรีคณปติ” หล่อสำริดรมดำ'),
     askFor: ['work', 'charm', 'money'],
     why: b(
-      'An old temple first called Wat Don Kaeo, built in 2345 BE (1802). People come to its Ganesha, who has four arms and stands south of the main hall, for success at work and for things to go smoothly. The temple is also known for Lanna-style lucky charms that people keep to be liked and to make money.',
+      'An old temple first called Wat Don Kaeo, built in 2345 BE (1802). People come to its Ganesha, who has four arms and stands south of the main hall, for success at work and for things to go smoothly. The temple is also known for northern (Lanna) lucky charms that people keep to be liked and to make money.',
       'วัดเก่า เดิมชื่อวัดดอนแก้ว สร้างเมื่อ พ.ศ. 2345 คนนิยมมาขอพรพระพิฆเนศสี่กรที่อยู่ทางทิศใต้ของวิหารหลวง ให้งานก้าวหน้าและราบรื่น วัดนี้ยังขึ้นชื่อเรื่องเครื่องรางล้านนา อย่างตะกรุดมหาหวาน ตะกรุดสาริกาคู่ แมลงภู่คำ และต่อเงินต่อทอง ที่คนเช่าไปบูชาเสริมเสน่ห์และการค้าขาย',
     ),
     howToPray: [b('Go to the Ganesha south of the main hall.', 'ไปที่องค์พระพิฆเนศทางทิศใต้ของวิหารหลวง'), LIGHT, ONE_WISH],
-    offerings: [b('Flowers, candles and incense. Lanna yantra sheets (squares of sacred writing) and charms are sold at the temple.', 'ดอกไม้ ธูป เทียน ที่วัดมีแผ่นยันต์ล้านนาและเครื่องรางให้เช่า')],
+    offerings: [b('Flowers, candles and incense. Northern sheets of sacred writing (yantra) and charms are sold at the temple.', 'ดอกไม้ ธูป เทียน ที่วัดมีแผ่นยันต์ล้านนาและเครื่องรางให้เช่า')],
     etiquette: [TEMPLE_DRESS, QUIET],
     visitNote: b(`In Pa Daet, Mueang Chiang Mai.`, 'อยู่ ต.ป่าแดด อ.เมืองเชียงใหม่'),
     sources: [SRC.poKapook251282],
@@ -59,10 +59,10 @@ export const THAI_REGION_PLACES: Place[] = [
     country: 'thailand',
     region: b('Mueang Chiang Mai, Chiang Mai', 'อ.เมือง จ.เชียงใหม่'),
     address: '90 Superhighway Rd, Mueang Chiang Mai',
-    deity: b('A chedi (a tall Buddhist monument) with seven spires, built to look like the great temple at Bodh Gaya in India', 'เจดีย์เจ็ดยอด ทรงคล้ายมหาเจดีย์พุทธคยา ประเทศอินเดีย'),
+    deity: b('A chedi (relic tower) with seven spires, built to look like the great temple at Bodh Gaya in India', 'เจดีย์เจ็ดยอด ทรงคล้ายมหาเจดีย์พุทธคยา ประเทศอินเดีย'),
     askFor: ['luck'],
     why: b(
-      'It is the birth-year chedi for people born in the Year of the Snake, who come to make merit for luck in life. The 8th council to check the Buddhist scriptures (the Tipitaka) was held here.',
+      'It is the birth-year relic tower (chedi) for people born in the Year of the Snake, who come to do good deeds (make merit) for luck in life. The 8th council to check the Buddhist scriptures (the Tipitaka) was held here. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
       'เป็นวัดพระธาตุประจำปีเกิดของคนเกิดปีมะเส็ง ซึ่งนิยมมาไหว้พระทำบุญเสริมสิริมงคล ที่นี่ยังเคยเป็นที่สังคายนาพระไตรปิฎกครั้งที่ 8',
     ),
     howToPray: [LIGHT, BIRTH_YEAR],
@@ -77,10 +77,10 @@ export const THAI_REGION_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Lampang', 'จ.ลำปาง'),
-    deity: b('A large Lanna-style chedi covered in cut brass plates, said to hold a relic of the Buddha, and a Buddha image called Phra Chao Than Jai', 'พระธาตุเจดีย์ทรงล้านนาหุ้มแผ่นทองเหลืองฉลุลาย บรรจุพระบรมสารีริกธาตุ และพระเจ้าทันใจ'),
+    deity: b('A large northern-style (Lanna) chedi, or relic tower, covered in cut brass plates, said to hold a relic of the Buddha, and a Buddha image called Phra Chao Than Jai', 'พระธาตุเจดีย์ทรงล้านนาหุ้มแผ่นทองเหลืองฉลุลาย บรรจุพระบรมสารีริกธาตุ และพระเจ้าทันใจ'),
     askFor: ['luck'],
     why: b(
-      'It is the birth-year chedi for people born in the Year of the Ox. Behind the main hall is Phra Chao Than Jai, a Buddha image people believe grants wishes quickly. The main hall also has Phra Chao Lan Thong, the largest bronze Buddha in Lampang.',
+      'It is the birth-year relic tower (chedi) for people born in the Year of the Ox. Behind the main hall is Phra Chao Than Jai, a Buddha image people believe grants wishes quickly. The main hall also has Phra Chao Lan Thong, the largest bronze Buddha in Lampang. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
       'เป็นพระธาตุประจำปีเกิดของคนเกิดปีฉลู ด้านหลังวิหารหลวงมีพระเจ้าทันใจ เชื่อกันว่าขอแล้วจะสมหวังดังใจ ในวิหารหลวงมีพระเจ้าล้านทอง พระพุทธรูปทองสำริดที่ใหญ่ที่สุดในลำปาง',
     ),
     howToPray: [LIGHT, BIRTH_YEAR, b('Go behind the main hall to pray to Phra Chao Than Jai.', 'ไปไหว้ขอพรพระเจ้าทันใจด้านหลังวิหารหลวง')],
@@ -118,7 +118,7 @@ export const THAI_REGION_PLACES: Place[] = [
     deity: b('The naga, great serpent spirits of Thai and Lao belief (พญานาค)', 'พญานาค'),
     askFor: ['luck', 'money', 'protection'],
     why: b(
-      'People call it the second Kham Chanod, after the famous naga forest in Udon Thani. Believers come from all over Thailand to ask the naga for luck, money and protection. It is a quiet, shady place in the forest.',
+      'People call it the second Kham Chanod, after the famous serpent-spirit forest in Udon Thani. Believers come from all over Thailand to ask the nagas (great serpents) for luck, money and protection. It is a quiet, shady place in the forest.',
       'คนเรียกกันว่าป่าคำชะโนดแห่งที่สอง ผู้ศรัทธาจากทั่วประเทศมาขอพรพญานาคเรื่องโชคลาภ การเงิน และให้คุ้มครองปลอดภัย บรรยากาศร่มรื่นและเงียบสงบ',
     ),
     howToPray: [LIGHT, ONE_WISH],
@@ -133,7 +133,7 @@ export const THAI_REGION_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Mueang Khon Kaen, Khon Kaen', 'อ.เมือง จ.ขอนแก่น'),
-    deity: b('Phra Mahathat Kaen Nakhon, a nine-storey chedi with a relic of the Buddha on the top floor', 'พระมหาธาตุแก่นนคร (พระธาตุเก้าชั้น) ชั้นบนสุดบรรจุพระบรมสารีริกธาตุ'),
+    deity: b('Phra Mahathat Kaen Nakhon, a nine-storey chedi (relic tower) with a relic of the Buddha on the top floor', 'พระมหาธาตุแก่นนคร (พระธาตุเก้าชั้น) ชั้นบนสุดบรรจุพระบรมสารีริกธาตุ'),
     askFor: ['love', 'protection', 'health'],
     why: b(
       'People in Khon Kaen believe praying here can turn life around. They ask for love that lasts, for bad luck to turn good and for illness to go away.',
@@ -173,7 +173,7 @@ export const THAI_REGION_PLACES: Place[] = [
     deity: b('Luang Pho Phra Sai, the most important Buddha image of Nong Khai, also called Luang Pho Kwian Hak (the Buddha of the broken cart)', 'หลวงพ่อพระใส หรือหลวงพ่อเกวียนหัก พระพุทธรูปสำคัญคู่เมืองหนองคาย'),
     askFor: ['luck'],
     why: b(
-      'Luang Pho Phra Sai is a seated golden Buddha that people in Nong Khai hold dear. Visitors come to pay respect and ask for blessings. There is also a chedi with relics of five arahants (enlightened monks) where people make wishes.',
+      'Luang Pho Phra Sai is a seated golden Buddha that people in Nong Khai hold dear. Visitors come to pay respect and ask for blessings. There is also a relic tower (chedi) with relics of five enlightened monks (arahants) where people make wishes.',
       'หลวงพ่อพระใสเป็นพระพุทธรูปปางมารวิชัยหล่อด้วยทองสีสุก ชาวหนองคายนับถือมาก คนมากราบขอพรกันมาก ในวัดยังมีพระธาตุที่บรรจุพระธาตุพระอรหันต์ 5 องค์ให้ไหว้ขอพรด้วย',
     ),
     howToPray: [b('Press gold leaf on the copy of Luang Pho Phra Sai outside the ordination hall.', 'ปิดทององค์จำลองหลวงพ่อพระใสด้านนอกอุโบสถ'), b('Go inside to pay respect to the real image, then make your wish.', 'เข้าไปกราบองค์จริงในอุโบสถ แล้วอธิษฐาน')],
@@ -189,10 +189,10 @@ export const THAI_REGION_PLACES: Place[] = [
     country: 'thailand',
     region: b('Mekong riverside, Nong Khai', 'ริมแม่น้ำโขง จ.หนองคาย'),
     address: 'Mekong Riverbank, Mueang Nong Khai',
-    deity: b('An old chedi said to hold a relic of the Buddha’s foot. It sank into the Mekong, and parts of it were put in a new chedi on the bank', 'พระธาตุเก่าแก่ที่บรรจุพระบรมธาตุส่วนฝ่าพระบาท จมลงในแม่น้ำโขง ชาวบ้านนำชิ้นส่วนมาบรรจุในพระธาตุองค์ใหม่'),
+    deity: b('An old chedi (relic tower) said to hold a relic of the Buddha’s foot. It sank into the Mekong, and parts of it were put in a new chedi on the bank', 'พระธาตุเก่าแก่ที่บรรจุพระบรมธาตุส่วนฝ่าพระบาท จมลงในแม่น้ำโขง ชาวบ้านนำชิ้นส่วนมาบรรจุในพระธาตุองค์ใหม่'),
     askFor: ['work', 'protection', 'health'],
     why: b(
-      'The old chedi is several hundred years old. The river wore away its base and it sank, so only a ruin is left in the water. People believe that praying to it clears the mind, makes whatever you do go well, and keeps you safe from illness and harm.',
+      'The old relic tower (chedi) is several hundred years old. The river wore away its base and it sank, so only a ruin is left in the water. People believe that praying to it clears the mind, makes whatever you do go well, and keeps you safe from illness and harm.',
       'พระธาตุองค์เดิมมีอายุหลายร้อยปี น้ำกัดเซาะจนจมลง เหลือเพียงซากอยู่กลางน้ำ เชื่อกันว่าใครได้ไหว้แล้ว จิตใจจะผ่องใส ทำอะไรก็รุ่งเรือง และปลอดภัยจากโรคภัยและอันตราย',
     ),
     howToPray: [LIGHT, NAMO],
@@ -208,7 +208,7 @@ export const THAI_REGION_PLACES: Place[] = [
     country: 'thailand',
     region: b('Mueang Sakon Nakhon, Sakon Nakhon', 'อ.เมือง จ.สกลนคร'),
     address: 'Charoen Mueang / Rob Mueang Rd, That Choeng Chum, Mueang Sakon Nakhon',
-    deity: b('Phra That Choeng Chum, a chedi built over the footprints of four Buddhas, and Luang Pho Ong Saen, a Buddha image in the hall', 'พระธาตุเชิงชุม สร้างครอบรอยพระพุทธบาทของพระพุทธเจ้า 4 พระองค์ และหลวงพ่อองค์แสนในวิหาร'),
+    deity: b('Phra That Choeng Chum, a chedi (relic tower) built over the footprints of four Buddhas, and Luang Pho Ong Saen, a Buddha image in the hall', 'พระธาตุเชิงชุม สร้างครอบรอยพระพุทธบาทของพระพุทธเจ้า 4 พระองค์ และหลวงพ่อองค์แสนในวิหาร'),
     askFor: ['protection', 'luck', 'money'],
     why: b(
       'The holiest place in Sakon Nakhon. People believe praying here keeps them safe from all kinds of harm, and they also ask for luck and money.',
@@ -228,7 +228,7 @@ export const THAI_REGION_PLACES: Place[] = [
     country: 'thailand',
     region: b('Mueang Phuket, Phuket', 'อ.เมือง จ.ภูเก็ต'),
     address: '70 M.6 Chao Fa West Rd, Mueang Phuket',
-    deity: b('Luang Pho Chaem, a revered monk of Phuket, and a chedi holding relics of the Buddha brought from Sri Lanka', 'หลวงพ่อแช่ม พระเกจิที่ชาวภูเก็ตนับถือ และพระมหาธาตุเจดีย์ที่บรรจุพระบรมสารีริกธาตุจากศรีลังกา'),
+    deity: b('Luang Pho Chaem, a revered monk of Phuket, and a chedi (relic tower) holding relics of the Buddha brought from Sri Lanka', 'หลวงพ่อแช่ม พระเกจิที่ชาวภูเก็ตนับถือ และพระมหาธาตุเจดีย์ที่บรรจุพระบรมสารีริกธาตุจากศรีลังกา'),
     askFor: ['health'],
     why: b(
       'The best-known temple in Phuket. People say that if you come to Phuket you should pay respect to Luang Pho Chaem, who is revered for healing the sick.',
@@ -265,7 +265,7 @@ export const THAI_REGION_PLACES: Place[] = [
     kind: 'city-pillar',
     country: 'thailand',
     region: b('Mueang Nakhon Si Thammarat', 'อ.เมือง จ.นครศรีธรรมราช'),
-    deity: b('The city pillar of Nakhon Si Thammarat and the guardian spirits of the city', 'เสาหลักเมืองนครศรีธรรมราช และเทพารักษ์ผู้ดูแลเมือง'),
+    deity: b('The city pillar, a sacred post that guards the town, and its guardian spirits', 'เสาหลักเมืองนครศรีธรรมราช และเทพารักษ์ผู้ดูแลเมือง'),
     askFor: ['luck'],
     why: b(
       'People of Nakhon Si Thammarat, and visitors too, come here to pay respect and ask for blessings for good fortune.',

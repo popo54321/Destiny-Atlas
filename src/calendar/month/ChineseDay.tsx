@@ -35,8 +35,9 @@ export default function ChineseDay({ d }: { d: PlanDay }) {
         <span className="plan-colours" title={d.colours.map((c) => tr(c.name, lang)).join(', ')}>
           {w.wear}
           {d.colours.map((c) => (
-            <span key={c.hex} className="plan-dot" style={{ background: c.hex }} aria-label={tr(c.name, lang)} role="img" />
+            <span key={c.hex} className="plan-dot" style={{ background: c.hex }} aria-hidden="true" />
           ))}
+          {d.colours.map((c) => tr(c.name, lang)).join(lang === 'th' ? ' ' : ', ')}
         </span>
       </p>
       <p className="plan-term">

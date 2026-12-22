@@ -4,7 +4,7 @@ import { TH } from './words.th.ts'
 
 const EN: NamesWords = {
   title: 'Lucky numbers',
-  intro: 'Thai belief gives every digit a planet, and how that planet stands for you depends on the weekday you were born. Check a phone number, a car plate, a house number or a bank account here.',
+  intro: 'In Thai belief every digit has a planet, and some are lucky for you and some are not, depending on the weekday you were born. Check a phone number, a car plate, a house number or a bank account here.',
   notice: 'For fun and for belief. A number has never been shown to change anyone’s luck.',
   cowAlt: 'The cow, holding up a plate with the number 999',
   birthDay: 'Born on',
@@ -22,15 +22,15 @@ const EN: NamesWords = {
   compareTap: 'Tap one to see its full check.',
   compareUnread: (text) => `Could not read: ${text}`,
   compareKept: 'The list stays on this device until you clear it.',
-  rowPairs: (n) => `${n} of 6 pairs good`,
+  rowPairs: (n) => `${n} of 6 digit pairs good`,
   rowTotal: (n, grade) => (grade ? `total ${n} (${grade})` : `total ${n}`),
   rowDigitLast: (d) => `bad-luck digit ${d} in the last four`,
   rowDigitMiddle: (d) => `bad-luck digit ${d} in the middle`,
-  rowDigitPrefix: (d) => `${d} only in the network part`,
+  rowDigitPrefix: (d) => `${d} only in the first digits, which don’t count`,
   rowDigit: (d) => `bad-luck digit ${d}`,
   rowLetters: (letters) => `bad-luck letters: ${letters}`,
   rowCarPair: (pair) => `pair ${pair}, not for a car`,
-  rowHouse: (n) => `comes down to ${n}`,
+  rowHouse: (n) => `digits add down to ${n}`,
   goodDay: { phone: 'Find a good day to start a new number', plate: 'Find a good day for a new plate' },
 }
 

@@ -12,11 +12,11 @@ const ord = (n: number) => {
 const EN: MonthGridWords = {
   culture: { thai: 'Thai', chinese: 'Chinese', japanese: 'Japanese', korean: 'Korean', indian: 'Hindu', western: 'Western' },
   smallDate: {
-    thai: 'the Thai lunar date',
+    thai: 'the Thai lunar date: waxing while the Moon grows, waning while it shrinks',
     chinese: 'the Chinese lunar date',
     japanese: 'the lucky-day name Japanese wall calendars print, with a word on what it means',
     korean: 'the Korean lunar date (month.day)',
-    indian: 'the Hindu lunar day',
+    indian: 'the Hindu lunar day: waxing while the Moon grows, waning while it shrinks',
     western: 'the Moon’s shape that night',
   },
 
@@ -24,7 +24,7 @@ const EN: MonthGridWords = {
   thaiMonthStart: (m, second) => (second ? 'second 8th' : `month ${m}`),
   thaiFull: (w, d, m, second) => `Day ${d} of the ${w ? 'waxing' : 'waning'} moon, ${second ? 'second 8th' : ord(m)} Thai lunar month`,
   holyDay: 'Holy day',
-  holyNote: 'A Buddhist holy day. Many people go to the temple, give alms and keep the precepts.',
+  holyNote: 'A Buddhist holy day. Many people go to the temple, give food to monks and keep the Buddhist rules (precepts) for the day.',
 
   cnFull: (m, d, leap) => `Day ${d} of the ${ord(m)} month${leap ? ' (an extra, leap month)' : ''}, Chinese lunar calendar`,
   cnFirst: 'The 1st of the lunar month, at the new moon. Many Chinese families make offerings at home or at a shrine on the 1st and the 15th.',
@@ -41,7 +41,7 @@ const EN: MonthGridWords = {
   jaOfficer: (t) => `In the old almanac: ${t}`,
   jaKey: 'What the small words mean',
 
-  inShort: (w, d) => `${w ? 'Shukla' : 'Krishna'} ${d}`,
+  inShort: (w, d) => `${w ? 'waxing' : 'waning'} ${d}`,
   inFull: (w, d, m, extra) => `Day ${d} of the ${w ? 'waxing' : 'waning'} moon, in the Hindu month of ${m}${extra ? ' (an extra month)' : ''}`,
   inMonths: LUNAR_MONTHS,
   inSpecial: {

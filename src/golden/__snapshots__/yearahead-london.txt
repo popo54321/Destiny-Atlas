@@ -8,7 +8,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: big tests and chances to take charge, and it takes extra effort. Later: study, research and quiet time alone, and it goes your way. Take care with home life and future plans. Help comes through home life, family and future plans.",
+          "text": "Early in the month: big tests and chances to take charge, and it takes extra effort. Later: study, research and quiet time alone, and it goes your way. Help comes through family. Expect some friction and some help with home life and future plans.",
           "title": "Pressure first, then special skills",
           "tone": "mixed",
           "topics": {
@@ -38,8 +38,8 @@
         {
           "art": "western",
           "term": "Pluto opposition your rising sign and Uranus opposition your Venus (transits)",
-          "text": "A time of deep change is testing, often through other people, your first impression, and it is building. A wave of sudden change is testing, often through other people, your love life, though it is fading.",
-          "title": "Focus on your first impression and love life",
+          "text": "A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A wave of sudden change is testing, often through other people, your love life, but it is already easing off.",
+          "title": "Mostly about your first impression and love life",
           "tone": "hard",
           "topics": {
             "health": -1,
@@ -63,7 +63,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 兄弟, Siblings, by the lunar month",
-          "text": "1 good day and 3 days to take care.",
+          "text": "1 good day and 3 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings siblings, partners and cash flow to the fore",
           "tone": "mixed",
           "topics": {
@@ -102,7 +102,7 @@
         {
           "art": "thai",
           "term": "Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your ศรี (fortune). Jupiter in Cancer joins (กุม) your rising sign (ดาวจร)",
-          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. 5 to 13 Feb 2027: news or changes around self.",
+          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. 5 to 13 Feb 2027: there may be news or changes to do with you yourself.",
           "title": "A time for growth, learning, mentors and a good name",
           "tone": "good",
           "topics": {
@@ -189,8 +189,8 @@
         {
           "art": "western",
           "term": "Jupiter trine your Moon, Pluto opposition your rising sign and Neptune trine your rising sign (transits)",
-          "text": "A season of growth and luck is easing and supporting your feelings, and it is building. A time of deep change is testing, often through other people, your first impression, though it is fading. A dreamy, uncertain spell is easing and supporting your first impression, and it is building. You may feel it most around 17 May.",
-          "title": "Focus on your feelings and first impression",
+          "text": "A time of growth and luck is easing and supporting your feelings, and you may notice it more as the weeks go by. A time of deep change is testing, often through other people, your first impression, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, and you may notice it more as the weeks go by. You may feel it most around 17 May.",
+          "title": "Mostly about your feelings and first impression",
           "tone": "good",
           "topics": {
             "health": 1,
@@ -211,7 +211,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 福德, Wellbeing, by the lunar month: 太陰 化忌",
-          "text": "A snag lands right on it. 5 good days and 4 days to take care.",
+          "text": "Expect delays and worries there, so go slowly. 5 good days and 4 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings inner life, peace of mind and personal interests to the fore",
           "tone": "hard",
           "topics": {
@@ -250,7 +250,7 @@
         {
           "art": "thai",
           "term": "Venus (๖ ศุกร์) period of the year (อนุทักษา), your อุตสาหะ (effort). Jupiter in Cancer joins (กุม) your rising sign (ดาวจร). Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร). Rahu in Capricorn faces (เล็ง) your rising sign (ดาวจร). Ketu in Cancer joins (กุม) your rising sign (ดาวจร)",
-          "text": "It is an even spell. Enjoy it, but set yourself a spending limit. Until 14 May it is still about ambition, risk and sudden ups and downs. 11 to 19 May 2027: news or changes around self. 11 to 19 May 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis.",
+          "text": "It is neither easy nor hard. Enjoy it, but set yourself a spending limit. Until 14 May it is still about ambition, risk and sudden ups and downs. 11 to 19 May 2027: there may be news or changes to do with you yourself. 11 to 19 May 2027: there may be news or changes to do with many parts of your life, such as you yourself, children and work.",
           "title": "A time for love, money, art and comfort",
           "tone": "mixed",
           "topics": {
@@ -339,8 +339,8 @@
         {
           "art": "western",
           "term": "Uranus sextile your rising sign (transits)",
-          "text": "A wave of sudden change is opening chances for your first impression, and it is building.",
-          "title": "Focus on your first impression",
+          "text": "A wave of sudden change is gently helping your first impression, and you may notice it more as the weeks go by.",
+          "title": "Mostly about your first impression",
           "tone": "good",
           "topics": {
             "health": 1
@@ -362,7 +362,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 財帛, Wealth, by the lunar month: 巨門 化祿, 太陽 化權, 文昌 化忌, 化忌 命宮, 擎羊",
-          "text": "Some gain reaches it from nearby, it brings a chance to lead or be noticed, a snag nearby weighs on it, a snag touches you personally and harsh stars sit there. 4 good days and 5 days to take care.",
+          "text": "Other parts of your life help it along. You may get a chance to lead or be noticed. Worries from elsewhere may slow it down. You may feel more worried or tired than usual. Things there may not go smoothly, so be patient. 4 good days and 5 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings money and earning to the fore",
           "tone": "hard",
           "topics": {
@@ -401,7 +401,7 @@
         {
           "art": "thai",
           "term": "Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your ศรี (fortune). Jupiter in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu (ดาวจร). Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร). Rahu in Capricorn faces (เล็ง) your rising sign (ดาวจร). Ketu in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร)",
-          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. Until 3 Nov it is still about action, competition and courage. 13 to 21 Nov 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 13 to 21 Nov 2027: news or changes around self.",
+          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. Until 3 Nov it is still about action, competition and courage. 13 to 21 Nov 2027: there may be news or changes to do with many parts of your life, such as you yourself, children and work. 13 to 21 Nov 2027: there may be news or changes to do with you yourself.",
           "title": "A time for growth, learning, mentors and a good name",
           "tone": "good",
           "topics": {
@@ -469,7 +469,7 @@
       },
       "term": "Personal Year 7",
       "text": "A quieter year for study, reflection and the inner life. Outer results may be slow; that is the point. Learn, research, rest and look honestly at where you are going. Intuition is strong. It is not the best year for hard selling or forcing deals.",
-      "title": "From today: a year of reflection and inner growth",
+      "title": "A new year begins: a year of reflection and inner growth",
       "tone": "neutral"
     },
     {
@@ -493,7 +493,7 @@
       },
       "term": "丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar",
       "text": "First half: bold moves and rivalry, and it goes your way. Second half: fresh ideas and breaking out of old routines, and it takes extra effort. Take care with work (arguments or red tape, setbacks). Help comes through family and future plans.",
-      "title": "The Chinese year turns: on balance a mixed year for you",
+      "title": "A new Bazi year begins: on the whole, a mixed year for you",
       "tone": "mixed"
     },
     {
@@ -517,7 +517,7 @@
       },
       "term": "세운 (歲運) 丁未, from 입춘",
       "text": "This year is about competition, bold moves and money that comes and goes. It also brings speaking out, new ideas and breaking old habits. It is an even year, so pick one or two priorities and pace yourself.",
-      "title": "The Korean year turns: an even year for you",
+      "title": "A new Korean year begins: an even year for you",
       "tone": "mixed"
     },
     {
@@ -541,7 +541,7 @@
       },
       "term": "Year stars (流年) 2027, from 立春: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west",
       "text": "Until early February 2028, no drilling or building work on the north side, nor on the south-west, north-east or west sides. If something there must be mended, mend it, and keep the work short. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck all year, best for career moves, learning and meeting people, so spend more time there. It is also one of your own good directions.",
-      "title": "The feng shui year turns: keep the north side quiet",
+      "title": "A new feng shui year begins: keep the north side quiet",
       "tone": "neutral"
     },
     {
@@ -698,8 +698,8 @@
         {
           "art": "western",
           "term": "Saturn opposition your Mercury, Neptune trine your rising sign and Pluto opposition your rising sign (transits)",
-          "text": "A season of hard work and responsibility is testing, often through other people, your thinking, though it is fading. A dreamy, uncertain spell is easing and supporting your first impression, though it is fading. A time of deep change is testing, often through other people, your first impression, though it is fading.",
-          "title": "Focus on your thinking and first impression",
+          "text": "A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, but it is already easing off. A time of deep change is testing, often through other people, your first impression, but it is already easing off.",
+          "title": "Mostly about your thinking and first impression",
           "tone": "hard",
           "topics": {
             "health": 0,
@@ -724,7 +724,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 交友, Friends, by the lunar month",
-          "text": "3 good days and 4 days to take care.",
+          "text": "3 good days and 4 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings friends, teams and networks to the fore",
           "tone": "mixed",
           "topics": {
@@ -763,7 +763,7 @@
         {
           "art": "thai",
           "term": "Sun (๑ อาทิตย์) period of the year (อนุทักษา), your มนตรี (support). Mars in Libra joins (กุม) your Sun (ดาวจร)",
-          "text": "These things tend to go your way now. Keep your pride in check and share the credit. From 18 Aug it turns to feelings, home, family and the public. 18 to 26 Aug 2027: news or changes around wealth.",
+          "text": "These things tend to go your way now. Keep your pride in check and share the credit. From 18 Aug it turns to feelings, home, family and the public. 18 to 26 Aug 2027: there may be news or changes to do with money.",
           "title": "A time for recognition, standing and dealing with people in charge",
           "tone": "good",
           "topics": {
@@ -852,8 +852,8 @@
         {
           "art": "western",
           "term": "Jupiter sextile your Sun and Saturn opposition your Mercury (transits)",
-          "text": "A season of growth and luck is opening chances for your core self, and it is building. A season of hard work and responsibility is testing, often through other people, your thinking, though it is fading. You may feel it most around 15 Sep.",
-          "title": "Focus on your core self and thinking",
+          "text": "A time of growth and luck is gently helping your core self, and you may notice it more as the weeks go by. A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. You may feel it most around 15 Sep.",
+          "title": "Mostly about your core self and thinking",
           "tone": "mixed",
           "topics": {
             "study": -1,
@@ -877,7 +877,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 遷移, Travel, by the lunar month: 天梁 化科",
-          "text": "It brings a chance to lead or be noticed. 4 good days and 5 days to take care.",
+          "text": "You may get a chance to lead or be noticed. 4 good days and 5 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings travel, moves and outside chances to the fore",
           "tone": "mixed",
           "topics": {
@@ -916,7 +916,7 @@
         {
           "art": "thai",
           "term": "Moon (๒ จันทร์) period of the year (อนุทักษา), your กาลกิณี (misfortune). Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร). Rahu in Capricorn faces (เล็ง) your rising sign (ดาวจร). Ketu in Taurus faces (เล็ง) your Venus and Saturn (ดาวจร)",
-          "text": "These things take more care now, so go slowly and keep it simple. Look after your rest and your close bonds, and let ups and downs pass. 14 to 22 Sep 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 14 to 22 Sep 2027: news or changes around self. 14 to 22 Sep 2027: news or changes around home, gains, partner and crisis.",
+          "text": "These things take more care now, so go slowly and keep it simple. Look after your rest and your close bonds, and let ups and downs pass. 14 to 22 Sep 2027: there may be news or changes to do with many parts of your life, such as you yourself, children and work. 14 to 22 Sep 2027: there may be news or changes to do with you yourself. 14 to 22 Sep 2027: there may be news or changes to do with home, income, your partner and sudden trouble.",
           "title": "A time for feelings, home, family and the public",
           "tone": "hard",
           "topics": {
@@ -1009,8 +1009,8 @@
         {
           "art": "western",
           "term": "Saturn trine your rising sign and Uranus opposition your Venus (transits)",
-          "text": "A season of hard work and responsibility is easing and supporting your first impression, though it is fading. A wave of sudden change is testing, often through other people, your love life, and it is building.",
-          "title": "Focus on your first impression and love life",
+          "text": "A time of hard work and responsibility is easing and supporting your first impression, but it is already easing off. A wave of sudden change is testing, often through other people, your love life, and you may notice it more as the weeks go by.",
+          "title": "Mostly about your first impression and love life",
           "tone": "mixed",
           "topics": {
             "health": 1,
@@ -1033,7 +1033,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 子女, Children, by the lunar month: 化忌 命宮",
-          "text": "A snag touches you personally. 4 good days and 4 days to take care.",
+          "text": "You may feel more worried or tired than usual. 4 good days and 4 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings children, students, creativity and pleasure to the fore",
           "tone": "hard",
           "topics": {
@@ -1072,7 +1072,7 @@
         {
           "art": "thai",
           "term": "Saturn (๗ เสาร์) period of the year (อนุทักษา), your เดช (power). Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร). Rahu in Capricorn faces (เล็ง) your rising sign (ดาวจร). Ketu in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu (ดาวจร)",
-          "text": "These things tend to go your way now. Be patient, because what you build now lasts. 11 to 19 Jan 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 11 to 19 Jan 2027: news or changes around self.",
+          "text": "These things tend to go your way now. Be patient, because what you build now lasts. 11 to 19 Jan 2027: there may be news or changes to do with many parts of your life, such as you yourself, children and work. 11 to 19 Jan 2027: there may be news or changes to do with you yourself.",
           "title": "A time for hard work, responsibility and slow building",
           "tone": "good",
           "topics": {
@@ -1133,7 +1133,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 壬寅 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: big tests and chances to take charge, and it takes extra effort. Later: study, research and quiet time alone, and it goes your way. Take care with home life and future plans. Help comes through home life, family and future plans.",
+          "text": "Early in the month: big tests and chances to take charge, and it takes extra effort. Later: study, research and quiet time alone, and it goes your way. Help comes through family. Expect some friction and some help with home life and future plans.",
           "title": "Pressure first, then special skills",
           "tone": "mixed",
           "topics": {
@@ -1163,8 +1163,8 @@
         {
           "art": "western",
           "term": "Pluto opposition your rising sign and Uranus opposition your Venus (transits)",
-          "text": "A time of deep change is testing, often through other people, your first impression, and it is building. A wave of sudden change is testing, often through other people, your love life, though it is fading.",
-          "title": "Focus on your first impression and love life",
+          "text": "A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A wave of sudden change is testing, often through other people, your love life, but it is already easing off.",
+          "title": "Mostly about your first impression and love life",
           "tone": "hard",
           "topics": {
             "health": -1,
@@ -1188,7 +1188,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 兄弟, Siblings, by the lunar month",
-          "text": "1 good day and 3 days to take care.",
+          "text": "1 good day and 3 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings siblings, partners and cash flow to the fore",
           "tone": "mixed",
           "topics": {
@@ -1227,7 +1227,7 @@
         {
           "art": "thai",
           "term": "Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your ศรี (fortune). Jupiter in Cancer joins (กุม) your rising sign (ดาวจร)",
-          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. 5 to 13 Feb 2027: news or changes around self.",
+          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. 5 to 13 Feb 2027: there may be news or changes to do with you yourself.",
           "title": "A time for growth, learning, mentors and a good name",
           "tone": "good",
           "topics": {
@@ -1314,8 +1314,8 @@
         {
           "art": "western",
           "term": "Jupiter trine your Moon, Pluto opposition your rising sign and Saturn conjunction your Midheaven (career point) (transits)",
-          "text": "A season of growth and luck is easing and supporting your feelings, though it is fading. A time of deep change is testing, often through other people, your first impression, and it is building. A season of hard work and responsibility is landing right on your public image, and it is building. You may feel it most around 10 and 28 Mar.",
-          "title": "Focus on your feelings, first impression and public image",
+          "text": "A time of growth and luck is easing and supporting your feelings, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your public image, and you may notice it more as the weeks go by. You may feel it most around 10 and 28 Mar.",
+          "title": "Mostly about your feelings, first impression and public image",
           "tone": "hard",
           "topics": {
             "health": 0,
@@ -1338,7 +1338,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 命宮, Life, by the lunar month: 文昌 天魁",
-          "text": "Helpful stars sit there. 6 good days and 5 days to take care.",
+          "text": "People are ready to help. 6 good days and 5 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month puts you yourself at the centre: a time of personal direction and new starts",
           "tone": "mixed",
           "topics": {
@@ -1377,7 +1377,7 @@
         {
           "art": "thai",
           "term": "Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your ศรี (fortune). Jupiter in Cancer joins (กุม) your rising sign (ดาวจร). Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร). Rahu in Capricorn faces (เล็ง) your rising sign (ดาวจร). Mars in Cancer joins (กุม) your rising sign (ดาวจร). Ketu in Cancer joins (กุม) your rising sign (ดาวจร)",
-          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. 11 to 19 Mar 2027: news or changes around self. 11 to 19 Mar 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 15 to 23 Mar 2027: news or changes around self. 29 Mar 2027 to 6 Apr 2027: news or changes around self.",
+          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. 11 to 19 Mar 2027: there may be news or changes to do with you yourself. 11 to 19 Mar 2027: there may be news or changes to do with many parts of your life, such as you yourself, children and work. 15 to 23 Mar 2027: there may be news or changes to do with you yourself. 29 Mar 2027 to 6 Apr 2027: there may be news or changes to do with you yourself.",
           "title": "A time for growth, learning, mentors and a good name",
           "tone": "good",
           "topics": {
@@ -1464,8 +1464,8 @@
         {
           "art": "western",
           "term": "Saturn conjunction your Moon, Jupiter sextile your Mars and Pluto opposition your rising sign, plus 3 lighter contacts (transits)",
-          "text": "A season of hard work and responsibility is landing right on your feelings, and it is building. A season of growth and luck is opening chances for your drive, though it is fading. A time of deep change is testing, often through other people, your first impression, and it is building. Plus 3 smaller ones. You may feel it most around 16 Apr.",
-          "title": "Focus on your feelings, drive and first impression",
+          "text": "A time of hard work and responsibility is touching your feelings, and you may notice it more as the weeks go by. A time of growth and luck is gently helping your drive, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. Plus 3 smaller influences. You may feel it most around 16 Apr.",
+          "title": "Mostly about your feelings, drive and first impression",
           "tone": "mixed",
           "topics": {
             "health": -1,
@@ -1487,7 +1487,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 父母, Parents, by the lunar month: 廉貞 化祿, 武曲 化科, 左輔",
-          "text": "Some gain reaches it from nearby, it brings a chance to lead or be noticed and helpful stars sit there. 3 good days and 4 days to take care.",
+          "text": "Other parts of your life help it along. You may get a chance to lead or be noticed. People are ready to help. 3 good days and 4 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings parents, seniors, bosses and paperwork to the fore",
           "tone": "good",
           "topics": {
@@ -1526,7 +1526,7 @@
         {
           "art": "thai",
           "term": "Rahu (๘ ราหู) period of the year (อนุทักษา), your มูละ (foundation)",
-          "text": "It is an even spell. Think twice before a big gamble or a tempting shortcut. Until 3 Apr it is still about growth, learning, mentors and a good name.",
+          "text": "It is neither easy nor hard. Think twice before a big gamble or a tempting shortcut. Until 3 Apr it is still about growth, learning, mentors and a good name.",
           "title": "A time for ambition, risk and sudden ups and downs",
           "tone": "mixed",
           "topics": {
@@ -1615,8 +1615,8 @@
         {
           "art": "western",
           "term": "Jupiter trine your Moon, Pluto opposition your rising sign and Neptune trine your rising sign (transits)",
-          "text": "A season of growth and luck is easing and supporting your feelings, and it is building. A time of deep change is testing, often through other people, your first impression, though it is fading. A dreamy, uncertain spell is easing and supporting your first impression, and it is building. You may feel it most around 17 May.",
-          "title": "Focus on your feelings and first impression",
+          "text": "A time of growth and luck is easing and supporting your feelings, and you may notice it more as the weeks go by. A time of deep change is testing, often through other people, your first impression, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, and you may notice it more as the weeks go by. You may feel it most around 17 May.",
+          "title": "Mostly about your feelings and first impression",
           "tone": "good",
           "topics": {
             "health": 1,
@@ -1637,7 +1637,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 福德, Wellbeing, by the lunar month: 太陰 化忌",
-          "text": "A snag lands right on it. 5 good days and 4 days to take care.",
+          "text": "Expect delays and worries there, so go slowly. 5 good days and 4 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings inner life, peace of mind and personal interests to the fore",
           "tone": "hard",
           "topics": {
@@ -1676,7 +1676,7 @@
         {
           "art": "thai",
           "term": "Venus (๖ ศุกร์) period of the year (อนุทักษา), your อุตสาหะ (effort). Jupiter in Cancer joins (กุม) your rising sign (ดาวจร). Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร). Rahu in Capricorn faces (เล็ง) your rising sign (ดาวจร). Ketu in Cancer joins (กุม) your rising sign (ดาวจร)",
-          "text": "It is an even spell. Enjoy it, but set yourself a spending limit. Until 14 May it is still about ambition, risk and sudden ups and downs. 11 to 19 May 2027: news or changes around self. 11 to 19 May 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis.",
+          "text": "It is neither easy nor hard. Enjoy it, but set yourself a spending limit. Until 14 May it is still about ambition, risk and sudden ups and downs. 11 to 19 May 2027: there may be news or changes to do with you yourself. 11 to 19 May 2027: there may be news or changes to do with many parts of your life, such as you yourself, children and work.",
           "title": "A time for love, money, art and comfort",
           "tone": "mixed",
           "topics": {
@@ -1765,8 +1765,8 @@
         {
           "art": "western",
           "term": "Pluto opposition your rising sign, Uranus sextile your rising sign and Neptune trine your rising sign (transits)",
-          "text": "A time of deep change is testing, often through other people, your first impression, though it is fading. A wave of sudden change is opening chances for your first impression, and it is building. A dreamy, uncertain spell is easing and supporting your first impression, and it is building. You may feel it most around 24 Jun.",
-          "title": "Focus on your first impression",
+          "text": "A time of deep change is testing, often through other people, your first impression, but it is already easing off. A wave of sudden change is gently helping your first impression, and you may notice it more as the weeks go by. A dreamy, uncertain spell is easing and supporting your first impression, and you may notice it more as the weeks go by. You may feel it most around 24 Jun.",
+          "title": "Mostly about your first impression",
           "tone": "good",
           "topics": {
             "health": 1
@@ -1786,7 +1786,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 田宅, Property, by the lunar month: 廉貞 化忌, 右弼",
-          "text": "A snag nearby weighs on it and helpful stars sit there. 4 good days and 3 days to take care.",
+          "text": "Worries from elsewhere may slow it down. People are ready to help. 4 good days and 3 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings home, family and property to the fore",
           "tone": "mixed",
           "topics": {
@@ -1825,7 +1825,7 @@
         {
           "art": "thai",
           "term": "Venus (๖ ศุกร์) period of the year (อนุทักษา), your อุตสาหะ (effort)",
-          "text": "It is an even spell. Enjoy it, but set yourself a spending limit.",
+          "text": "It is neither easy nor hard. Enjoy it, but set yourself a spending limit.",
           "title": "A time for love, money, art and comfort",
           "tone": "mixed",
           "topics": {
@@ -1913,8 +1913,8 @@
         {
           "art": "western",
           "term": "Jupiter sextile your Mercury, Saturn opposition your Mercury and Neptune trine your rising sign, plus 2 lighter contacts (transits)",
-          "text": "A season of growth and luck is opening chances for your thinking, and it is building. A season of hard work and responsibility is testing, often through other people, your thinking, and it is building. A dreamy, uncertain spell is easing and supporting your first impression, though it is fading. Plus 2 smaller ones. You may feel it most around 16 Jul.",
-          "title": "Focus on your thinking and first impression",
+          "text": "A time of growth and luck is gently helping your thinking, and you may notice it more as the weeks go by. A time of hard work and responsibility is testing, often through other people, your thinking, and you may notice it more as the weeks go by. A dreamy, uncertain spell is easing and supporting your first impression, but it is already easing off. Plus 2 smaller influences. You may feel it most around 16 Jul.",
+          "title": "Mostly about your thinking and first impression",
           "tone": "good",
           "topics": {
             "health": 1,
@@ -1935,7 +1935,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 官祿, Career, by the lunar month: 天機 化科, 巨門 化忌, 文曲",
-          "text": "It brings a chance to lead or be noticed, a snag lands right on it and helpful stars sit there. 4 good days and 5 days to take care.",
+          "text": "You may get a chance to lead or be noticed. Expect delays and worries there, so go slowly. People are ready to help. 4 good days and 5 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings career and achievement to the fore",
           "tone": "mixed",
           "topics": {
@@ -1974,7 +1974,7 @@
         {
           "art": "thai",
           "term": "Venus (๖ ศุกร์) period of the year (อนุทักษา), your อุตสาหะ (effort). Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร). Rahu in Capricorn faces (เล็ง) your rising sign (ดาวจร). Mars in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu (ดาวจร). Ketu in Taurus faces (เล็ง) your Venus and Saturn (ดาวจร)",
-          "text": "It is an even spell. Enjoy it, but set yourself a spending limit. From 28 Jul it turns to recognition, standing and dealing with people in charge. 13 to 21 Jul 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 13 to 21 Jul 2027: news or changes around self. 20 to 28 Jul 2027: news or changes around home, gains, partner and crisis.",
+          "text": "It is neither easy nor hard. Enjoy it, but set yourself a spending limit. From 28 Jul it turns to recognition, standing and dealing with people in charge. 13 to 21 Jul 2027: there may be news or changes to do with many parts of your life, such as you yourself, children and work. 13 to 21 Jul 2027: there may be news or changes to do with you yourself. 20 to 28 Jul 2027: there may be news or changes to do with home, income, your partner and sudden trouble.",
           "title": "A time for love, money, art and comfort",
           "tone": "mixed",
           "topics": {
@@ -2063,8 +2063,8 @@
         {
           "art": "western",
           "term": "Saturn opposition your Mercury, Neptune trine your rising sign and Pluto opposition your rising sign (transits)",
-          "text": "A season of hard work and responsibility is testing, often through other people, your thinking, though it is fading. A dreamy, uncertain spell is easing and supporting your first impression, though it is fading. A time of deep change is testing, often through other people, your first impression, though it is fading.",
-          "title": "Focus on your thinking and first impression",
+          "text": "A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. A dreamy, uncertain spell is easing and supporting your first impression, but it is already easing off. A time of deep change is testing, often through other people, your first impression, but it is already easing off.",
+          "title": "Mostly about your thinking and first impression",
           "tone": "hard",
           "topics": {
             "health": 0,
@@ -2089,7 +2089,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 交友, Friends, by the lunar month",
-          "text": "3 good days and 4 days to take care.",
+          "text": "3 good days and 4 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings friends, teams and networks to the fore",
           "tone": "mixed",
           "topics": {
@@ -2128,7 +2128,7 @@
         {
           "art": "thai",
           "term": "Sun (๑ อาทิตย์) period of the year (อนุทักษา), your มนตรี (support). Mars in Libra joins (กุม) your Sun (ดาวจร)",
-          "text": "These things tend to go your way now. Keep your pride in check and share the credit. From 18 Aug it turns to feelings, home, family and the public. 18 to 26 Aug 2027: news or changes around wealth.",
+          "text": "These things tend to go your way now. Keep your pride in check and share the credit. From 18 Aug it turns to feelings, home, family and the public. 18 to 26 Aug 2027: there may be news or changes to do with money.",
           "title": "A time for recognition, standing and dealing with people in charge",
           "tone": "good",
           "topics": {
@@ -2217,8 +2217,8 @@
         {
           "art": "western",
           "term": "Jupiter sextile your Sun and Saturn opposition your Mercury (transits)",
-          "text": "A season of growth and luck is opening chances for your core self, and it is building. A season of hard work and responsibility is testing, often through other people, your thinking, though it is fading. You may feel it most around 15 Sep.",
-          "title": "Focus on your core self and thinking",
+          "text": "A time of growth and luck is gently helping your core self, and you may notice it more as the weeks go by. A time of hard work and responsibility is testing, often through other people, your thinking, but it is already easing off. You may feel it most around 15 Sep.",
+          "title": "Mostly about your core self and thinking",
           "tone": "mixed",
           "topics": {
             "study": -1,
@@ -2242,7 +2242,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 遷移, Travel, by the lunar month: 天梁 化科",
-          "text": "It brings a chance to lead or be noticed. 4 good days and 5 days to take care.",
+          "text": "You may get a chance to lead or be noticed. 4 good days and 5 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings travel, moves and outside chances to the fore",
           "tone": "mixed",
           "topics": {
@@ -2281,7 +2281,7 @@
         {
           "art": "thai",
           "term": "Moon (๒ จันทร์) period of the year (อนุทักษา), your กาลกิณี (misfortune). Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร). Rahu in Capricorn faces (เล็ง) your rising sign (ดาวจร). Ketu in Taurus faces (เล็ง) your Venus and Saturn (ดาวจร)",
-          "text": "These things take more care now, so go slowly and keep it simple. Look after your rest and your close bonds, and let ups and downs pass. 14 to 22 Sep 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 14 to 22 Sep 2027: news or changes around self. 14 to 22 Sep 2027: news or changes around home, gains, partner and crisis.",
+          "text": "These things take more care now, so go slowly and keep it simple. Look after your rest and your close bonds, and let ups and downs pass. 14 to 22 Sep 2027: there may be news or changes to do with many parts of your life, such as you yourself, children and work. 14 to 22 Sep 2027: there may be news or changes to do with you yourself. 14 to 22 Sep 2027: there may be news or changes to do with home, income, your partner and sudden trouble.",
           "title": "A time for feelings, home, family and the public",
           "tone": "hard",
           "topics": {
@@ -2369,7 +2369,7 @@
         {
           "art": "western",
           "term": "No close slow transits to your personal planets",
-          "text": "Nothing big pushes on you from outside, so the month runs on your own steam.",
+          "text": "Nothing big pushes on you from outside, so the month is what you make of it.",
           "title": "A quiet month",
           "tone": "neutral",
           "topics": {}
@@ -2389,7 +2389,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 疾厄, Health, by the lunar month: 化忌 命宮, 祿存",
-          "text": "A snag touches you personally and helpful stars sit there. 2 good days and 4 days to take care.",
+          "text": "You may feel more worried or tired than usual. People are ready to help. 2 good days and 4 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month puts body and energy in focus: a time to look after yourself",
           "tone": "mixed",
           "topics": {
@@ -2428,7 +2428,7 @@
         {
           "art": "thai",
           "term": "Mars (๓ อังคาร) period of the year (อนุทักษา), your บริวาร (people around you). Mars in Scorpio joins (กุม) your Venus and Saturn (ดาวจร). Ketu in Aries faces (เล็ง) your Sun (ดาวจร)",
-          "text": "It is an even spell. Take care on the road and count to ten before an argument. Until 7 Oct it is still about feelings, home, family and the public. 2 to 10 Oct 2027: news or changes around home, gains, partner and crisis. 14 to 22 Oct 2027: news or changes around wealth.",
+          "text": "It is neither easy nor hard. Take care on the road and count to ten before an argument. Until 7 Oct it is still about feelings, home, family and the public. 2 to 10 Oct 2027: there may be news or changes to do with home, income, your partner and sudden trouble. 14 to 22 Oct 2027: there may be news or changes to do with money.",
           "title": "A time for action, competition and courage",
           "tone": "mixed",
           "topics": {
@@ -2517,8 +2517,8 @@
         {
           "art": "western",
           "term": "Uranus sextile your rising sign (transits)",
-          "text": "A wave of sudden change is opening chances for your first impression, and it is building.",
-          "title": "Focus on your first impression",
+          "text": "A wave of sudden change is gently helping your first impression, and you may notice it more as the weeks go by.",
+          "title": "Mostly about your first impression",
           "tone": "good",
           "topics": {
             "health": 1
@@ -2540,7 +2540,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 財帛, Wealth, by the lunar month: 巨門 化祿, 太陽 化權, 文昌 化忌, 化忌 命宮, 擎羊",
-          "text": "Some gain reaches it from nearby, it brings a chance to lead or be noticed, a snag nearby weighs on it, a snag touches you personally and harsh stars sit there. 4 good days and 5 days to take care.",
+          "text": "Other parts of your life help it along. You may get a chance to lead or be noticed. Worries from elsewhere may slow it down. You may feel more worried or tired than usual. Things there may not go smoothly, so be patient. 4 good days and 5 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings money and earning to the fore",
           "tone": "hard",
           "topics": {
@@ -2579,7 +2579,7 @@
         {
           "art": "thai",
           "term": "Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your ศรี (fortune). Jupiter in Virgo joins (กุม) your Mars and Mercury and faces (เล็ง) your Moon, Jupiter and Rahu (ดาวจร). Saturn in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร). Rahu in Capricorn faces (เล็ง) your rising sign (ดาวจร). Ketu in Pisces joins (กุม) your Moon, Jupiter and Rahu and faces (เล็ง) your Mars and Mercury (ดาวจร)",
-          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. Until 3 Nov it is still about action, competition and courage. 13 to 21 Nov 2027: news or changes around self, children, work, siblings, loss, enemies, fortune and crisis. 13 to 21 Nov 2027: news or changes around self.",
+          "text": "These things tend to go your way now. Seek out people wiser than you and listen to them. Until 3 Nov it is still about action, competition and courage. 13 to 21 Nov 2027: there may be news or changes to do with many parts of your life, such as you yourself, children and work. 13 to 21 Nov 2027: there may be news or changes to do with you yourself.",
           "title": "A time for growth, learning, mentors and a good name",
           "tone": "good",
           "topics": {
@@ -2641,7 +2641,7 @@
         {
           "art": "bazi",
           "term": "Month pillar 壬子 (月柱). The Chinese month starts about the 6th.",
-          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both take extra effort. Take care with home life and family. Help comes through family.",
+          "text": "Early in the month: big tests and chances to take charge. Later: recognition, promotion and commitments. Both take extra effort. Take care with home life. Expect some friction and some help with family.",
           "title": "Pressure first, then position",
           "tone": "hard",
           "topics": {
@@ -2668,8 +2668,8 @@
         {
           "art": "western",
           "term": "Uranus sextile your rising sign, Pluto opposition your rising sign and Saturn conjunction your Moon (transits)",
-          "text": "A wave of sudden change is opening chances for your first impression, though it is fading. A time of deep change is testing, often through other people, your first impression, and it is building. A season of hard work and responsibility is landing right on your feelings, and it is building. You may feel it most around 14 Dec.",
-          "title": "Focus on your first impression and feelings",
+          "text": "A wave of sudden change is gently helping your first impression, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your feelings, and you may notice it more as the weeks go by. You may feel it most around 14 Dec.",
+          "title": "Mostly about your first impression and feelings",
           "tone": "hard",
           "topics": {
             "health": -1,
@@ -2691,7 +2691,7 @@
         {
           "art": "ziwei",
           "term": "Month palace (流月) 子女, Children, by the lunar month: 武曲 化忌",
-          "text": "A snag nearby weighs on it. 5 good days and 4 days to take care.",
+          "text": "Worries from elsewhere may slow it down. 5 good days and 4 days to be careful, marked in the Zi Wei calendar.",
           "title": "The month brings children, students, creativity and pleasure to the fore",
           "tone": "mixed",
           "topics": {
@@ -2802,7 +2802,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 壬寅 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องเหนื่อยกว่าปกติ ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี ระวังเรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้า มีคนช่วยเรื่องบ้านและชีวิตคู่ เรื่องครอบครัวและผู้ใหญ่ และเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องเหนื่อยกว่าปกติ ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ เรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้ามีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องแรงกดดัน ปลายเดือนเรื่องความรู้เฉพาะ",
           "tone": "mixed",
           "topics": {
@@ -2857,7 +2857,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 兄弟 ตำหนักพี่น้อง นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 1 วัน และมีวันที่ต้องระวัง 3 วัน",
+          "text": "มีวันดี 1 วัน และมีวันที่ต้องระวัง 3 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องพี่น้อง หุ้นส่วน และเงินหมุนเวียนเด่น",
           "tone": "mixed",
           "topics": {
@@ -3005,7 +3005,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 福德 ตำหนักความสุข นับตามเดือนจันทรคติ: 太陰 化忌",
-          "text": "เรื่องนี้อาจติดขัด · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน",
+          "text": "เรื่องนี้อาจติดขัด · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องความสงบใจและความสนใจส่วนตัวเด่น",
           "tone": "hard",
           "topics": {
@@ -3044,7 +3044,7 @@
         {
           "art": "thai",
           "term": "อนุทักษา: ช่วงของดาวศุกร์ (๖) ซึ่งเป็นอุตสาหะของคุณ ดาวจร: ดาวพฤหัสบดีในราศีกรกฎ กุมลัคนาของคุณ ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวจร: ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวจร: ดาวเกตุในราศีกรกฎ กุมลัคนาของคุณ",
-          "text": "ดวงช่วงนี้กลางๆ สนุกได้ แต่ตั้งงบไว้ด้วย จนถึงวันที่ 14 พฤษภาคม ยังเป็นเรื่องความฝันใหญ่ การเสี่ยง และเรื่องที่เปลี่ยนเร็ว 11 ถึง 19 พ.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 11 ถึง 19 พ.ค. 2570 ให้ใส่ใจเรื่องตัวเอง ลูก การงาน พี่น้อง รายจ่าย คู่แข่งและอุปสรรค โชคลาภ และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน",
+          "text": "ดวงช่วงนี้กลางๆ สนุกได้ แต่ตั้งงบไว้ด้วย จนถึงวันที่ 14 พฤษภาคม ยังเป็นเรื่องความฝันใหญ่ การเสี่ยง และเรื่องที่เปลี่ยนเร็ว 11 ถึง 19 พ.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 11 ถึง 19 พ.ค. 2570 ให้ใส่ใจหลายเรื่องในชีวิต เช่น ตัวเอง ลูก และการงาน อาจมีข่าวหรือมีอะไรเปลี่ยน",
           "title": "ช่วงนี้เด่นเรื่องความรัก เงินทอง ศิลปะ และความสบาย",
           "tone": "mixed",
           "topics": {
@@ -3156,7 +3156,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 財帛 ตำหนักทรัพย์ นับตามเดือนจันทรคติ: 巨門 化祿 · 太陽 化權 · 文昌 化忌 · 化忌 命宮 · 擎羊",
-          "text": "มีโชคจากเรื่องอื่นมาช่วย อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน อาจติดขัดเพราะเรื่องอื่น คุณอาจกังวลหรือเหนื่อยกว่าปกติ มีดาวที่ต้องระวัง · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
+          "text": "มีโชคจากเรื่องอื่นมาช่วย อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน อาจติดขัดเพราะเรื่องอื่น คุณอาจกังวลหรือเหนื่อยกว่าปกติ อาจไม่ค่อยราบรื่น ให้ใจเย็นๆ · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องเงินและการหารายได้เด่น",
           "tone": "hard",
           "topics": {
@@ -3195,7 +3195,7 @@
         {
           "art": "thai",
           "term": "อนุทักษา: ช่วงของดาวพฤหัสบดี (๕) ซึ่งเป็นศรีของคุณ ดาวจร: ดาวพฤหัสบดีในราศีกันย์ กุมดาวอังคารและดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวจร: ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวจร: ดาวเกตุในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ",
-          "text": "เรื่องพวกนี้มักไปได้ดี หาคนที่รู้มากกว่าไว้ปรึกษา จนถึงวันที่ 3 พฤศจิกายน ยังเป็นเรื่องการลงมือทำ การแข่งขัน และความกล้า 13 ถึง 21 พ.ย. 2570 ให้ใส่ใจเรื่องตัวเอง ลูก การงาน พี่น้อง รายจ่าย คู่แข่งและอุปสรรค โชคลาภ และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน 13 ถึง 21 พ.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน",
+          "text": "เรื่องพวกนี้มักไปได้ดี หาคนที่รู้มากกว่าไว้ปรึกษา จนถึงวันที่ 3 พฤศจิกายน ยังเป็นเรื่องการลงมือทำ การแข่งขัน และความกล้า 13 ถึง 21 พ.ย. 2570 ให้ใส่ใจหลายเรื่องในชีวิต เช่น ตัวเอง ลูก และการงาน อาจมีข่าวหรือมีอะไรเปลี่ยน 13 ถึง 21 พ.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน",
           "title": "ช่วงนี้เด่นเรื่องความเจริญ การเรียนรู้ ผู้ใหญ่ที่ช่วยเหลือ และชื่อเสียงดี",
           "tone": "good",
           "topics": {
@@ -3263,7 +3263,7 @@
       },
       "term": "เลขปีส่วนตัว 7",
       "text": "เป็นปีที่เงียบลง เหมาะจะเรียน ค้นคว้า และพัก งานอาจเห็นผลช้าแต่ไม่เป็นไร ใช้เวลานี้ทบทวนว่ากำลังไปทางไหน และเชื่อลางสังหรณ์ไว้ เรื่องซื้อขายหรือตกลงธุรกิจอย่าเพิ่งเร่ง",
-      "title": "ตั้งแต่วันนี้: ปีพักและเรียนรู้",
+      "title": "เริ่มปีใหม่: ปีพักและเรียนรู้",
       "tone": "neutral"
     },
     {
@@ -3518,7 +3518,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 交友 ตำหนักเพื่อน นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 3 วัน และมีวันที่ต้องระวัง 4 วัน",
+          "text": "มีวันดี 3 วัน และมีวันที่ต้องระวัง 4 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องเพื่อน ทีม และเครือข่ายเด่น",
           "tone": "mixed",
           "topics": {
@@ -3671,7 +3671,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 遷移 ตำหนักเดินทาง นับตามเดือนจันทรคติ: 天梁 化科",
-          "text": "อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
+          "text": "อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องการเดินทาง การย้ายที่ และโอกาสจากข้างนอกเด่น",
           "tone": "mixed",
           "topics": {
@@ -3710,7 +3710,7 @@
         {
           "art": "thai",
           "term": "อนุทักษา: ช่วงของดาวจันทร์ (๒) ซึ่งเป็นกาลกิณีของคุณ ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวจร: ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวจร: ดาวเกตุในราศีพฤษภ เล็งดาวศุกร์และดาวเสาร์ของคุณ",
-          "text": "เรื่องพวกนี้ต้องระวังกว่าปกติ ค่อยๆ ทำ อย่าทำให้ยุ่งยาก พักผ่อนให้พอ ดูแลคนใกล้ตัว อารมณ์ขึ้นลงเดี๋ยวก็ผ่านไป 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องตัวเอง ลูก การงาน พี่น้อง รายจ่าย คู่แข่งและอุปสรรค โชคลาภ และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องบ้าน ลาภผล คู่ชีวิต และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน",
+          "text": "เรื่องพวกนี้ต้องระวังกว่าปกติ ค่อยๆ ทำ อย่าทำให้ยุ่งยาก พักผ่อนให้พอ ดูแลคนใกล้ตัว อารมณ์ขึ้นลงเดี๋ยวก็ผ่านไป 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจหลายเรื่องในชีวิต เช่น ตัวเอง ลูก และการงาน อาจมีข่าวหรือมีอะไรเปลี่ยน 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องบ้าน ลาภผล คู่ชีวิต และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน",
           "title": "ช่วงนี้เด่นเรื่องความรู้สึก บ้าน ครอบครัว และคนรอบตัว",
           "tone": "hard",
           "topics": {
@@ -3827,7 +3827,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 子女 ตำหนักลูก นับตามเดือนจันทรคติ: 化忌 命宮",
-          "text": "คุณอาจกังวลหรือเหนื่อยกว่าปกติ · มีวันดี 4 วัน และมีวันที่ต้องระวัง 4 วัน",
+          "text": "คุณอาจกังวลหรือเหนื่อยกว่าปกติ · มีวันดี 4 วัน และมีวันที่ต้องระวัง 4 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องลูก ลูกศิษย์ งานสร้างสรรค์ และความสนุกเด่น",
           "tone": "hard",
           "topics": {
@@ -3866,7 +3866,7 @@
         {
           "art": "thai",
           "term": "อนุทักษา: ช่วงของดาวเสาร์ (๗) ซึ่งเป็นเดชของคุณ ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวจร: ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวจร: ดาวเกตุในราศีกันย์ กุมดาวอังคารและดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ",
-          "text": "เรื่องพวกนี้มักไปได้ดี ใจเย็นไว้ สิ่งที่ทำตอนนี้จะอยู่ได้นาน 11 ถึง 19 ม.ค. 2570 ให้ใส่ใจเรื่องตัวเอง ลูก การงาน พี่น้อง รายจ่าย คู่แข่งและอุปสรรค โชคลาภ และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน 11 ถึง 19 ม.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน",
+          "text": "เรื่องพวกนี้มักไปได้ดี ใจเย็นไว้ สิ่งที่ทำตอนนี้จะอยู่ได้นาน 11 ถึง 19 ม.ค. 2570 ให้ใส่ใจหลายเรื่องในชีวิต เช่น ตัวเอง ลูก และการงาน อาจมีข่าวหรือมีอะไรเปลี่ยน 11 ถึง 19 ม.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน",
           "title": "ช่วงนี้เด่นเรื่องงานหนัก ความรับผิดชอบ และการค่อยๆ สร้างตัว",
           "tone": "good",
           "topics": {
@@ -3927,7 +3927,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 壬寅 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องเหนื่อยกว่าปกติ ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี ระวังเรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้า มีคนช่วยเรื่องบ้านและชีวิตคู่ เรื่องครอบครัวและผู้ใหญ่ และเรื่องลูกและแผนข้างหน้า",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ แต่ต้องเหนื่อยกว่าปกติ ปลายเดือนเด่นเรื่องการเรียน การค้นคว้า และเวลาอยู่กับตัวเอง และไปได้ดี มีคนช่วยเรื่องครอบครัวและผู้ใหญ่ เรื่องบ้านและชีวิตคู่ และเรื่องลูกและแผนข้างหน้ามีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องแรงกดดัน ปลายเดือนเรื่องความรู้เฉพาะ",
           "tone": "mixed",
           "topics": {
@@ -3982,7 +3982,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 兄弟 ตำหนักพี่น้อง นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 1 วัน และมีวันที่ต้องระวัง 3 วัน",
+          "text": "มีวันดี 1 วัน และมีวันที่ต้องระวัง 3 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องพี่น้อง หุ้นส่วน และเงินหมุนเวียนเด่น",
           "tone": "mixed",
           "topics": {
@@ -4132,7 +4132,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 命宮 ตำหนักชีวิต นับตามเดือนจันทรคติ: 文昌 天魁",
-          "text": "มีดาวคอยช่วย · มีวันดี 6 วัน และมีวันที่ต้องระวัง 5 วัน",
+          "text": "มีคนพร้อมช่วย · มีวันดี 6 วัน และมีวันที่ต้องระวัง 5 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เป็นช่วงของตัวคุณเอง เหมาะจะตั้งเป้าหมายและเริ่มต้นใหม่",
           "tone": "mixed",
           "topics": {
@@ -4171,7 +4171,7 @@
         {
           "art": "thai",
           "term": "อนุทักษา: ช่วงของดาวพฤหัสบดี (๕) ซึ่งเป็นศรีของคุณ ดาวจร: ดาวพฤหัสบดีในราศีกรกฎ กุมลัคนาของคุณ ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวจร: ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวจร: ดาวอังคารในราศีกรกฎ กุมลัคนาของคุณ ดาวจร: ดาวเกตุในราศีกรกฎ กุมลัคนาของคุณ",
-          "text": "เรื่องพวกนี้มักไปได้ดี หาคนที่รู้มากกว่าไว้ปรึกษา 11 ถึง 19 มี.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 11 ถึง 19 มี.ค. 2570 ให้ใส่ใจเรื่องตัวเอง ลูก การงาน พี่น้อง รายจ่าย คู่แข่งและอุปสรรค โชคลาภ และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน 15 ถึง 23 มี.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 29 มี.ค. 2570 ถึง 6 เม.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน",
+          "text": "เรื่องพวกนี้มักไปได้ดี หาคนที่รู้มากกว่าไว้ปรึกษา 11 ถึง 19 มี.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 11 ถึง 19 มี.ค. 2570 ให้ใส่ใจหลายเรื่องในชีวิต เช่น ตัวเอง ลูก และการงาน อาจมีข่าวหรือมีอะไรเปลี่ยน 15 ถึง 23 มี.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 29 มี.ค. 2570 ถึง 6 เม.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน",
           "title": "ช่วงนี้เด่นเรื่องความเจริญ การเรียนรู้ ผู้ใหญ่ที่ช่วยเหลือ และชื่อเสียงดี",
           "tone": "good",
           "topics": {
@@ -4281,7 +4281,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 父母 ตำหนักพ่อแม่ นับตามเดือนจันทรคติ: 廉貞 化祿 · 武曲 化科 · 左輔",
-          "text": "มีโชคจากเรื่องอื่นมาช่วย อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน มีดาวคอยช่วย · มีวันดี 3 วัน และมีวันที่ต้องระวัง 4 วัน",
+          "text": "มีโชคจากเรื่องอื่นมาช่วย อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน มีคนพร้อมช่วย · มีวันดี 3 วัน และมีวันที่ต้องระวัง 4 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องพ่อแม่ ผู้ใหญ่ เจ้านาย และงานเอกสารเด่น",
           "tone": "good",
           "topics": {
@@ -4431,7 +4431,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 福德 ตำหนักความสุข นับตามเดือนจันทรคติ: 太陰 化忌",
-          "text": "เรื่องนี้อาจติดขัด · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน",
+          "text": "เรื่องนี้อาจติดขัด · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องความสงบใจและความสนใจส่วนตัวเด่น",
           "tone": "hard",
           "topics": {
@@ -4470,7 +4470,7 @@
         {
           "art": "thai",
           "term": "อนุทักษา: ช่วงของดาวศุกร์ (๖) ซึ่งเป็นอุตสาหะของคุณ ดาวจร: ดาวพฤหัสบดีในราศีกรกฎ กุมลัคนาของคุณ ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวจร: ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวจร: ดาวเกตุในราศีกรกฎ กุมลัคนาของคุณ",
-          "text": "ดวงช่วงนี้กลางๆ สนุกได้ แต่ตั้งงบไว้ด้วย จนถึงวันที่ 14 พฤษภาคม ยังเป็นเรื่องความฝันใหญ่ การเสี่ยง และเรื่องที่เปลี่ยนเร็ว 11 ถึง 19 พ.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 11 ถึง 19 พ.ค. 2570 ให้ใส่ใจเรื่องตัวเอง ลูก การงาน พี่น้อง รายจ่าย คู่แข่งและอุปสรรค โชคลาภ และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน",
+          "text": "ดวงช่วงนี้กลางๆ สนุกได้ แต่ตั้งงบไว้ด้วย จนถึงวันที่ 14 พฤษภาคม ยังเป็นเรื่องความฝันใหญ่ การเสี่ยง และเรื่องที่เปลี่ยนเร็ว 11 ถึง 19 พ.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 11 ถึง 19 พ.ค. 2570 ให้ใส่ใจหลายเรื่องในชีวิต เช่น ตัวเอง ลูก และการงาน อาจมีข่าวหรือมีอะไรเปลี่ยน",
           "title": "ช่วงนี้เด่นเรื่องความรัก เงินทอง ศิลปะ และความสบาย",
           "tone": "mixed",
           "topics": {
@@ -4580,7 +4580,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 田宅 ตำหนักบ้านที่ดิน นับตามเดือนจันทรคติ: 廉貞 化忌 · 右弼",
-          "text": "อาจติดขัดเพราะเรื่องอื่น มีดาวคอยช่วย · มีวันดี 4 วัน และมีวันที่ต้องระวัง 3 วัน",
+          "text": "อาจติดขัดเพราะเรื่องอื่น มีคนพร้อมช่วย · มีวันดี 4 วัน และมีวันที่ต้องระวัง 3 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องบ้าน ครอบครัว และที่ดินเด่น",
           "tone": "mixed",
           "topics": {
@@ -4729,7 +4729,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 官祿 ตำหนักการงาน นับตามเดือนจันทรคติ: 天機 化科 · 巨門 化忌 · 文曲",
-          "text": "อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน เรื่องนี้อาจติดขัด มีดาวคอยช่วย · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
+          "text": "อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน เรื่องนี้อาจติดขัด มีคนพร้อมช่วย · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องอาชีพและความสำเร็จเด่น",
           "tone": "mixed",
           "topics": {
@@ -4768,7 +4768,7 @@
         {
           "art": "thai",
           "term": "อนุทักษา: ช่วงของดาวศุกร์ (๖) ซึ่งเป็นอุตสาหะของคุณ ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวจร: ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวจร: ดาวอังคารในราศีกันย์ กุมดาวอังคารและดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ ดาวจร: ดาวเกตุในราศีพฤษภ เล็งดาวศุกร์และดาวเสาร์ของคุณ",
-          "text": "ดวงช่วงนี้กลางๆ สนุกได้ แต่ตั้งงบไว้ด้วย ตั้งแต่วันที่ 28 กรกฎาคม เปลี่ยนเป็นเรื่องชื่อเสียง ตำแหน่ง และการทำงานกับผู้ใหญ่ 13 ถึง 21 ก.ค. 2570 ให้ใส่ใจเรื่องตัวเอง ลูก การงาน พี่น้อง รายจ่าย คู่แข่งและอุปสรรค โชคลาภ และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน 13 ถึง 21 ก.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 20 ถึง 28 ก.ค. 2570 ให้ใส่ใจเรื่องบ้าน ลาภผล คู่ชีวิต และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน",
+          "text": "ดวงช่วงนี้กลางๆ สนุกได้ แต่ตั้งงบไว้ด้วย ตั้งแต่วันที่ 28 กรกฎาคม เปลี่ยนเป็นเรื่องชื่อเสียง ตำแหน่ง และการทำงานกับผู้ใหญ่ 13 ถึง 21 ก.ค. 2570 ให้ใส่ใจหลายเรื่องในชีวิต เช่น ตัวเอง ลูก และการงาน อาจมีข่าวหรือมีอะไรเปลี่ยน 13 ถึง 21 ก.ค. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 20 ถึง 28 ก.ค. 2570 ให้ใส่ใจเรื่องบ้าน ลาภผล คู่ชีวิต และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน",
           "title": "ช่วงนี้เด่นเรื่องความรัก เงินทอง ศิลปะ และความสบาย",
           "tone": "mixed",
           "topics": {
@@ -4883,7 +4883,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 交友 ตำหนักเพื่อน นับตามเดือนจันทรคติ",
-          "text": "มีวันดี 3 วัน และมีวันที่ต้องระวัง 4 วัน",
+          "text": "มีวันดี 3 วัน และมีวันที่ต้องระวัง 4 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องเพื่อน ทีม และเครือข่ายเด่น",
           "tone": "mixed",
           "topics": {
@@ -5036,7 +5036,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 遷移 ตำหนักเดินทาง นับตามเดือนจันทรคติ: 天梁 化科",
-          "text": "อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
+          "text": "อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องการเดินทาง การย้ายที่ และโอกาสจากข้างนอกเด่น",
           "tone": "mixed",
           "topics": {
@@ -5075,7 +5075,7 @@
         {
           "art": "thai",
           "term": "อนุทักษา: ช่วงของดาวจันทร์ (๒) ซึ่งเป็นกาลกิณีของคุณ ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวจร: ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวจร: ดาวเกตุในราศีพฤษภ เล็งดาวศุกร์และดาวเสาร์ของคุณ",
-          "text": "เรื่องพวกนี้ต้องระวังกว่าปกติ ค่อยๆ ทำ อย่าทำให้ยุ่งยาก พักผ่อนให้พอ ดูแลคนใกล้ตัว อารมณ์ขึ้นลงเดี๋ยวก็ผ่านไป 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องตัวเอง ลูก การงาน พี่น้อง รายจ่าย คู่แข่งและอุปสรรค โชคลาภ และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องบ้าน ลาภผล คู่ชีวิต และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน",
+          "text": "เรื่องพวกนี้ต้องระวังกว่าปกติ ค่อยๆ ทำ อย่าทำให้ยุ่งยาก พักผ่อนให้พอ ดูแลคนใกล้ตัว อารมณ์ขึ้นลงเดี๋ยวก็ผ่านไป 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจหลายเรื่องในชีวิต เช่น ตัวเอง ลูก และการงาน อาจมีข่าวหรือมีอะไรเปลี่ยน 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน 14 ถึง 22 ก.ย. 2570 ให้ใส่ใจเรื่องบ้าน ลาภผล คู่ชีวิต และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน",
           "title": "ช่วงนี้เด่นเรื่องความรู้สึก บ้าน ครอบครัว และคนรอบตัว",
           "tone": "hard",
           "topics": {
@@ -5183,7 +5183,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 疾厄 ตำหนักสุขภาพ นับตามเดือนจันทรคติ: 化忌 命宮 · 祿存",
-          "text": "คุณอาจกังวลหรือเหนื่อยกว่าปกติ มีดาวคอยช่วย · มีวันดี 2 วัน และมีวันที่ต้องระวัง 4 วัน",
+          "text": "คุณอาจกังวลหรือเหนื่อยกว่าปกติ มีคนพร้อมช่วย · มีวันดี 2 วัน และมีวันที่ต้องระวัง 4 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องสุขภาพเด่น เป็นช่วงที่ต้องดูแลตัวเอง",
           "tone": "mixed",
           "topics": {
@@ -5334,7 +5334,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 財帛 ตำหนักทรัพย์ นับตามเดือนจันทรคติ: 巨門 化祿 · 太陽 化權 · 文昌 化忌 · 化忌 命宮 · 擎羊",
-          "text": "มีโชคจากเรื่องอื่นมาช่วย อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน อาจติดขัดเพราะเรื่องอื่น คุณอาจกังวลหรือเหนื่อยกว่าปกติ มีดาวที่ต้องระวัง · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน",
+          "text": "มีโชคจากเรื่องอื่นมาช่วย อาจได้เป็นผู้นำหรือมีคนเห็นผลงาน อาจติดขัดเพราะเรื่องอื่น คุณอาจกังวลหรือเหนื่อยกว่าปกติ อาจไม่ค่อยราบรื่น ให้ใจเย็นๆ · มีวันดี 4 วัน และมีวันที่ต้องระวัง 5 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องเงินและการหารายได้เด่น",
           "tone": "hard",
           "topics": {
@@ -5373,7 +5373,7 @@
         {
           "art": "thai",
           "term": "อนุทักษา: ช่วงของดาวพฤหัสบดี (๕) ซึ่งเป็นศรีของคุณ ดาวจร: ดาวพฤหัสบดีในราศีกันย์ กุมดาวอังคารและดาวพุธของคุณ และเล็งดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ ดาวจร: ดาวเสาร์ในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ ดาวจร: ดาวราหูในราศีมังกร เล็งลัคนาของคุณ ดาวจร: ดาวเกตุในราศีมีน กุมดาวจันทร์ ดาวพฤหัสบดี และดาวราหูของคุณ และเล็งดาวอังคารและดาวพุธของคุณ",
-          "text": "เรื่องพวกนี้มักไปได้ดี หาคนที่รู้มากกว่าไว้ปรึกษา จนถึงวันที่ 3 พฤศจิกายน ยังเป็นเรื่องการลงมือทำ การแข่งขัน และความกล้า 13 ถึง 21 พ.ย. 2570 ให้ใส่ใจเรื่องตัวเอง ลูก การงาน พี่น้อง รายจ่าย คู่แข่งและอุปสรรค โชคลาภ และเรื่องไม่คาดคิด อาจมีข่าวหรือมีอะไรเปลี่ยน 13 ถึง 21 พ.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน",
+          "text": "เรื่องพวกนี้มักไปได้ดี หาคนที่รู้มากกว่าไว้ปรึกษา จนถึงวันที่ 3 พฤศจิกายน ยังเป็นเรื่องการลงมือทำ การแข่งขัน และความกล้า 13 ถึง 21 พ.ย. 2570 ให้ใส่ใจหลายเรื่องในชีวิต เช่น ตัวเอง ลูก และการงาน อาจมีข่าวหรือมีอะไรเปลี่ยน 13 ถึง 21 พ.ย. 2570 ให้ใส่ใจเรื่องตัวเอง อาจมีข่าวหรือมีอะไรเปลี่ยน",
           "title": "ช่วงนี้เด่นเรื่องความเจริญ การเรียนรู้ ผู้ใหญ่ที่ช่วยเหลือ และชื่อเสียงดี",
           "tone": "good",
           "topics": {
@@ -5435,7 +5435,7 @@
         {
           "art": "bazi",
           "term": "เสาเดือน 壬子 (月柱) เดือนจีนเริ่มราววันที่ 6",
-          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงต้องเหนื่อยกว่าปกติ ระวังเรื่องบ้านและชีวิตคู่ และเรื่องครอบครัวและผู้ใหญ่ มีคนช่วยเรื่องครอบครัวและผู้ใหญ่",
+          "text": "ต้นเดือนเด่นเรื่องบททดสอบใหญ่และโอกาสได้เป็นผู้นำ ปลายเดือนเด่นเรื่องการได้รับการยอมรับ การเลื่อนตำแหน่ง และพันธะต่างๆ ทั้งสองช่วงต้องเหนื่อยกว่าปกติ ระวังเรื่องบ้านและชีวิตคู่ เรื่องครอบครัวและผู้ใหญ่มีทั้งคนช่วยและเรื่องขัดใจ",
           "title": "ต้นเดือนเรื่องแรงกดดัน ปลายเดือนเรื่องตำแหน่ง",
           "tone": "hard",
           "topics": {
@@ -5485,7 +5485,7 @@
         {
           "art": "ziwei",
           "term": "ตำหนักประจำเดือน (流月) 子女 ตำหนักลูก นับตามเดือนจันทรคติ: 武曲 化忌",
-          "text": "อาจติดขัดเพราะเรื่องอื่น · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน",
+          "text": "อาจติดขัดเพราะเรื่องอื่น · มีวันดี 5 วัน และมีวันที่ต้องระวัง 4 วัน ดูวันได้ในปฏิทินจื่อเวย",
           "title": "เดือนนี้เรื่องลูก ลูกศิษย์ งานสร้างสรรค์ และความสนุกเด่น",
           "tone": "mixed",
           "topics": {

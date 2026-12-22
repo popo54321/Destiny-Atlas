@@ -6,16 +6,16 @@
     {
       "facts": [
         {
-          "label": "Your birth-day sign (일주)",
-          "value": "Yin Metal (신미(辛未))"
+          "label": "Your own element, from the day you were born (일주)",
+          "value": "Metal (yin, 신미(辛未))"
         },
         {
-          "label": "How strong your own element is (신강/신약)",
-          "value": "Strong (신강 身強)"
+          "label": "How strong that element is (신강/신약)",
+          "value": "Strong, so give that energy something to do (신강 身強)"
         },
         {
-          "label": "What helps you (용신)",
-          "value": "Wood first, then Water. Go easy on Metal and Earth (용신 목(木), by 억부)"
+          "label": "Elements that help you (용신)",
+          "value": "Wood first, then Water. Go easy on Metal and Earth (목(木))"
         },
         {
           "label": "These ten years (대운)",
@@ -35,13 +35,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Saju reads the same eight characters as Bazi. Its 용신 (useful element) is 목(木), found by 억부 (strengthen or weaken). Bazi's useful elements are Wood and Water. The two agree.",
-      "title": "Across traditions: Saju and Chinese Bazi"
+      "text": "Korean Saju and Chinese Bazi read the same birth chart. Saju says Wood helps you most (용신 목(木)). Bazi says Wood and Water. The two agree.",
+      "title": "Which element helps you, in Korea and in China"
     },
     {
       "kind": "agree",
-      "text": "The Korean 대운 신미(辛未) reads as 주의 (take care); the Chinese luck pillar 辛未 reads as challenging. They agree.",
-      "title": "Across traditions: luck now"
+      "text": "Saju calls these years demanding for you (신미(辛未)). For Bazi the same stretch takes extra effort (辛未). They agree.",
+      "title": "These ten years, in Korea and in China"
     }
   ]
 }
@@ -53,16 +53,16 @@
     {
       "facts": [
         {
-          "label": "ธาตุประจำวันเกิด (일주)",
-          "value": "ธาตุทองหยิน (신미(辛未))"
+          "label": "ธาตุประจำตัวของคุณ ดูจากวันเกิด (일주)",
+          "value": "ธาตุทอง (หยิน 신미(辛未))"
         },
         {
           "label": "ธาตุประจำตัวแข็งแค่ไหน (신강/신약)",
-          "value": "แข็ง (신강 身強)"
+          "value": "แข็ง ควรมีเรื่องให้ลงแรง (신강 身強)"
         },
         {
           "label": "ธาตุที่ช่วยคุณ (용신)",
-          "value": "ไม้ รองลงมาคือน้ำ ส่วนทองกับดินใช้แต่น้อย (용신 목(木) จาก 억부)"
+          "value": "ไม้ รองลงมาคือน้ำ ส่วนทองกับดินใช้แต่น้อย (목(木))"
         },
         {
           "label": "ช่วงสิบปีนี้ (대운)",
@@ -82,13 +82,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "ซาจูอ่านแปดตัวอักษรชุดเดียวกับดวงจีน 용신 (ธาตุที่เป็นคุณ) ของซาจูคือ 목(木) ได้จาก 억부 (เสริมหรือลดกำลัง) ส่วนธาตุที่เป็นคุณในดวงจีนคือไม้และน้ำ สองศาสตร์ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: ซาจูกับดวงจีน"
+      "text": "ซาจูของเกาหลีกับดวงจีนดูจากดวงเดียวกัน ซาจูบอกว่าธาตุไม้ช่วยคุณมากที่สุด (용신 목(木)) ดวงจีนบอกว่าธาตุที่ช่วยคุณคือไม้และน้ำ สองศาสตร์ตรงกัน",
+      "title": "ธาตุที่ช่วยคุณ ตามตำราเกาหลีและจีน"
     },
     {
       "kind": "agree",
-      "text": "대운 ของเกาหลี 신미(辛未) อ่านว่า 주의 (ระวัง) ส่วนวัยจรของจีน 辛未 อ่านว่าต้องระวัง สองศาสตร์ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: วัยจรตอนนี้"
+      "text": "ซาจูบอกว่าช่วงนี้ต้องระวังหน่อย (신미(辛未)) ดวงจีนบอกว่าต้องเหนื่อยกว่าปกติ (辛未) สองศาสตร์ตรงกัน",
+      "title": "ช่วงสิบปีนี้ ตามตำราเกาหลีและจีน"
     }
   ]
 }
@@ -100,16 +100,16 @@
     {
       "facts": [
         {
-          "label": "Your birth-day sign (일주)",
-          "value": "Yang Fire (병진(丙辰))"
+          "label": "Your own element, from the day you were born (일주)",
+          "value": "Fire (yang, 병진(丙辰))"
         },
         {
-          "label": "How strong your own element is (신강/신약)",
-          "value": "Weak (신약 身弱)"
+          "label": "How strong that element is (신강/신약)",
+          "value": "Weak, so you do best with support (신약 身弱)"
         },
         {
-          "label": "What helps you (용신)",
-          "value": "Wood first, then Water. Go easy on Metal and Earth (용신 목(木), by 억부)"
+          "label": "Elements that help you (용신)",
+          "value": "Wood first, then Water. Go easy on Metal and Earth (목(木))"
         },
         {
           "label": "These ten years (대운)",
@@ -129,13 +129,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Saju reads the same eight characters as Bazi. Its 용신 (useful element) is 목(木), found by 억부 (strengthen or weaken). Bazi's useful elements are Wood and Fire. The two agree.",
-      "title": "Across traditions: Saju and Chinese Bazi"
+      "text": "Korean Saju and Chinese Bazi read the same birth chart. Saju says Wood helps you most (용신 목(木)). Bazi says Wood and Fire. The two agree.",
+      "title": "Which element helps you, in Korea and in China"
     },
     {
       "kind": "agree",
-      "text": "The Korean 대운 갑인(甲寅) reads as 좋음 (helpful); the Chinese luck pillar 甲寅 reads as favourable. They agree.",
-      "title": "Across traditions: luck now"
+      "text": "Saju calls these years helpful for you (갑인(甲寅)). For Bazi the same stretch goes your way (甲寅). They agree.",
+      "title": "These ten years, in Korea and in China"
     }
   ]
 }
@@ -147,16 +147,16 @@
     {
       "facts": [
         {
-          "label": "ธาตุประจำวันเกิด (일주)",
-          "value": "ธาตุไฟหยาง (병진(丙辰))"
+          "label": "ธาตุประจำตัวของคุณ ดูจากวันเกิด (일주)",
+          "value": "ธาตุไฟ (หยาง 병진(丙辰))"
         },
         {
           "label": "ธาตุประจำตัวแข็งแค่ไหน (신강/신약)",
-          "value": "อ่อน (신약 身弱)"
+          "value": "อ่อน จะไปได้ดีเมื่อมีคนช่วย (신약 身弱)"
         },
         {
           "label": "ธาตุที่ช่วยคุณ (용신)",
-          "value": "ไม้ รองลงมาคือน้ำ ส่วนทองกับดินใช้แต่น้อย (용신 목(木) จาก 억부)"
+          "value": "ไม้ รองลงมาคือน้ำ ส่วนทองกับดินใช้แต่น้อย (목(木))"
         },
         {
           "label": "ช่วงสิบปีนี้ (대운)",
@@ -176,13 +176,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "ซาจูอ่านแปดตัวอักษรชุดเดียวกับดวงจีน 용신 (ธาตุที่เป็นคุณ) ของซาจูคือ 목(木) ได้จาก 억부 (เสริมหรือลดกำลัง) ส่วนธาตุที่เป็นคุณในดวงจีนคือไม้และไฟ สองศาสตร์ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: ซาจูกับดวงจีน"
+      "text": "ซาจูของเกาหลีกับดวงจีนดูจากดวงเดียวกัน ซาจูบอกว่าธาตุไม้ช่วยคุณมากที่สุด (용신 목(木)) ดวงจีนบอกว่าธาตุที่ช่วยคุณคือไม้และไฟ สองศาสตร์ตรงกัน",
+      "title": "ธาตุที่ช่วยคุณ ตามตำราเกาหลีและจีน"
     },
     {
       "kind": "agree",
-      "text": "대운 ของเกาหลี 갑인(甲寅) อ่านว่า 좋음 (ดี) ส่วนวัยจรของจีน 甲寅 อ่านว่าเป็นคุณ สองศาสตร์ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: วัยจรตอนนี้"
+      "text": "ซาจูบอกว่าช่วงนี้ดี (갑인(甲寅)) ดวงจีนบอกว่าไปได้ดี (甲寅) สองศาสตร์ตรงกัน",
+      "title": "ช่วงสิบปีนี้ ตามตำราเกาหลีและจีน"
     }
   ]
 }
@@ -194,16 +194,16 @@
     {
       "facts": [
         {
-          "label": "Your birth-day sign (일주)",
-          "value": "Yin Fire (정사(丁巳))"
+          "label": "Your own element, from the day you were born (일주)",
+          "value": "Fire (yin, 정사(丁巳))"
         },
         {
-          "label": "How strong your own element is (신강/신약)",
-          "value": "Strong (신강 身強)"
+          "label": "How strong that element is (신강/신약)",
+          "value": "Strong, so give that energy something to do (신강 身強)"
         },
         {
-          "label": "What helps you (용신)",
-          "value": "Water first, then Metal. Go easy on Earth and Fire (용신 수(水), by 억부)"
+          "label": "Elements that help you (용신)",
+          "value": "Water first, then Metal. Go easy on Earth and Fire (수(水))"
         },
         {
           "label": "These ten years (대운)",
@@ -223,13 +223,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "Saju reads the same eight characters as Bazi. Its 용신 (useful element) is 수(水), found by 억부 (strengthen or weaken). Bazi's useful elements are Water, Earth and Metal. The two agree.",
-      "title": "Across traditions: Saju and Chinese Bazi"
+      "text": "Korean Saju and Chinese Bazi read the same birth chart. Saju says Water helps you most (용신 수(水)). Bazi says Water, Earth and Metal. The two agree.",
+      "title": "Which element helps you, in Korea and in China"
     },
     {
       "kind": "agree",
-      "text": "The Korean 대운 신사(辛巳) reads as 보통 (mixed); the Chinese luck pillar 辛巳 reads as mixed. They agree.",
-      "title": "Across traditions: luck now"
+      "text": "Saju calls these years mixed for you (신사(辛巳)). For Bazi the same stretch is mixed (辛巳). They agree.",
+      "title": "These ten years, in Korea and in China"
     }
   ]
 }
@@ -241,16 +241,16 @@
     {
       "facts": [
         {
-          "label": "ธาตุประจำวันเกิด (일주)",
-          "value": "ธาตุไฟหยิน (정사(丁巳))"
+          "label": "ธาตุประจำตัวของคุณ ดูจากวันเกิด (일주)",
+          "value": "ธาตุไฟ (หยิน 정사(丁巳))"
         },
         {
           "label": "ธาตุประจำตัวแข็งแค่ไหน (신강/신약)",
-          "value": "แข็ง (신강 身強)"
+          "value": "แข็ง ควรมีเรื่องให้ลงแรง (신강 身強)"
         },
         {
           "label": "ธาตุที่ช่วยคุณ (용신)",
-          "value": "น้ำ รองลงมาคือทอง ส่วนดินกับไฟใช้แต่น้อย (용신 수(水) จาก 억부)"
+          "value": "น้ำ รองลงมาคือทอง ส่วนดินกับไฟใช้แต่น้อย (수(水))"
         },
         {
           "label": "ช่วงสิบปีนี้ (대운)",
@@ -270,13 +270,13 @@
   "notes": [
     {
       "kind": "agree",
-      "text": "ซาจูอ่านแปดตัวอักษรชุดเดียวกับดวงจีน 용신 (ธาตุที่เป็นคุณ) ของซาจูคือ 수(水) ได้จาก 억부 (เสริมหรือลดกำลัง) ส่วนธาตุที่เป็นคุณในดวงจีนคือน้ำ ดิน และทอง สองศาสตร์ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: ซาจูกับดวงจีน"
+      "text": "ซาจูของเกาหลีกับดวงจีนดูจากดวงเดียวกัน ซาจูบอกว่าธาตุน้ำช่วยคุณมากที่สุด (용신 수(水)) ดวงจีนบอกว่าธาตุที่ช่วยคุณคือน้ำ ดิน และทอง สองศาสตร์ตรงกัน",
+      "title": "ธาตุที่ช่วยคุณ ตามตำราเกาหลีและจีน"
     },
     {
       "kind": "agree",
-      "text": "대운 ของเกาหลี 신사(辛巳) อ่านว่า 보통 (กลางๆ) ส่วนวัยจรของจีน 辛巳 อ่านว่ากลางๆ สองศาสตร์ตรงกัน",
-      "title": "เทียบกับศาสตร์อื่น: วัยจรตอนนี้"
+      "text": "ซาจูบอกว่าช่วงนี้มีขึ้นมีลง (신사(辛巳)) ดวงจีนบอกว่ามีทั้งดีและยาก (辛巳) สองศาสตร์ตรงกัน",
+      "title": "ช่วงสิบปีนี้ ตามตำราเกาหลีและจีน"
     }
   ]
 }

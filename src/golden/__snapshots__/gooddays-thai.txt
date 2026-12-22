@@ -26,7 +26,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your มนตรี planet, เทวีฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (อาทิตย์ Sun), Friday's night | เทวีฤกษ์ | Sun watch: good for dealing with bosses and officials, and matters of rank.
@@ -47,7 +47,7 @@
     22:30-00:00 poor ยามกลางคืน Night watch 4 (พฤหัสบดี Jupiter) | your มนตรี planet, harsh เพชฌฆาตฤกษ์ | The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.
 2027-01-03 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: อายกรรมพลาย (ทุติยะ).
     ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -72,7 +72,7 @@
     + Monday is your เดช day (Power: authority, influence, reputation and winning), which serves this purpose.
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose.
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (อังคาร Mars), Sunday's night | your ศรี planet, ราชาฤกษ์ | Mars watch: good for bold action, sport and competing; poor for making peace.
@@ -137,7 +137,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet, มหัทธโนฤกษ์)
     + Thursday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose.
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันดับ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันดับ).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 poor ยามกลางคืน Night watch 5 (ศุกร์ Venus), Wednesday's night | Wednesday night, the time of your กาลกิณี planet Rahu, harsh ทลิทโทฤกษ์ | Wednesday night is your unlucky time of the week: leave anything important for another day.
     01:30-03:00 poor ยามกลางคืน Night watch 6 (อังคาร Mars), Wednesday's night | Wednesday night, the time of your กาลกิณี planet Rahu, your ศรี planet, harsh ทลิทโทฤกษ์ | Wednesday night is your unlucky time of the week: leave anything important for another day.
@@ -180,7 +180,7 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! Unlucky lunar-day names: กระทิงวัน.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 poor ยามกลางคืน Night watch 5 (อาทิตย์ Sun), Friday's night | harsh โจโรฤกษ์ | The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.
@@ -202,7 +202,7 @@
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by จันทร์ Moon: your เดช planet)
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (จันทร์ Moon), Saturday's night | your เดช planet, ภูมิปาโลฤกษ์ | Moon watch: good for gentle requests, love and family.
     01:30-03:00 fair ยามกลางคืน Night watch 6 (ศุกร์ Venus), Saturday's night | ภูมิปาโลฤกษ์ | Venus watch: good for love, art, beauty, money and buying nice things.
@@ -225,7 +225,7 @@
     + Monday is your เดช day (Power: authority, influence, reputation and winning), which serves this purpose.
     + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ทักทิน.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (อังคาร Mars), Sunday's night | your ศรี planet, เทศาตรีฤกษ์ | Mars watch: good for bold action, sport and competing; poor for making peace.
@@ -314,7 +314,7 @@
 2027-01-15 wd5: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by จันทร์ Moon: your เดช planet)
     + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
-    ! The textbook bans auspicious ceremonies today: วันศูนย์.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ทุติยะ).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 fair ยามกลางคืน Night watch 5 (เสาร์ Saturn), Thursday's night | สมโณฤกษ์ | Saturn watch: good for hard, slow work and finishing things; poor for celebrations.
@@ -336,7 +336,7 @@
 2027-01-16 wd6: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 18:00–19:30 (night watch 1, ruled by เสาร์ Saturn: มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -359,7 +359,7 @@
 2027-01-17 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by จันทร์ Moon: your เดช planet, มหัทธโนฤกษ์)
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (จันทร์ Moon), Saturday's night | your เดช planet, มหัทธโนฤกษ์ | Moon watch: good for gentle requests, love and family.
     01:30-03:00 good ยามกลางคืน Night watch 6 (ศุกร์ Venus), Saturday's night | มหัทธโนฤกษ์ | Venus watch: good for love, art, beauty, money and buying nice things.
@@ -404,7 +404,7 @@
   [thai] Avoid -99 best 12:00–13:30 (day watch 5, ruled by จันทร์ Moon: your เดช planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 fair ยามกลางคืน Night watch 5 (พุธ Mercury), Monday's night | ภูมิปาโลฤกษ์ | Mercury watch: good for talking, trade, letters and contracts.
     01:30-03:00 fair ยามกลางคืน Night watch 6 (อาทิตย์ Sun), Monday's night | ภูมิปาโลฤกษ์ | Sun watch: good for dealing with bosses and officials, and matters of rank.
@@ -508,7 +508,7 @@
     22:30-00:00 good ยามกลางคืน Night watch 4 (พฤหัสบดี Jupiter) | your มนตรี planet, สมโณฤกษ์ | Jupiter watch: good for study, ceremonies and asking teachers and elders.
 2027-01-24 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -554,7 +554,7 @@
 2027-01-26 wd2: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: บอด.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -664,8 +664,8 @@
 2027-01-31 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by จันทร์ Moon: your เดช planet, ราชาฤกษ์)
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: มฤตยู.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 poor ยามกลางคืน Night watch 5 (จันทร์ Moon), Saturday's night | your เดช planet, harsh เพชฌฆาตฤกษ์ | The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.
@@ -730,7 +730,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your มนตรี planet, เทวีฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (อาทิตย์ Sun), Friday's night | เทวีฤกษ์ | Sun watch: good for dealing with bosses and officials, and matters of rank.
@@ -751,7 +751,7 @@
     22:30-00:00 poor ยามกลางคืน Night watch 4 (พฤหัสบดี Jupiter) | your มนตรี planet, harsh เพชฌฆาตฤกษ์ | The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.
 2027-01-03 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 22:30–00:00 (night watch 4, ruled by ศุกร์ Venus: ราชาฤกษ์)
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: อายกรรมพลาย (ทุติยะ).
     ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -776,7 +776,7 @@
     + Monday is your เดช day (Power: authority, influence, reputation and winning), which serves this purpose.
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose.
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (อังคาร Mars), Sunday's night | your ศรี planet, ราชาฤกษ์ | Mars watch: good for bold action, sport and competing; poor for making peace.
@@ -841,7 +841,7 @@
   [thai] Avoid -99 best 06:00–07:30 (day watch 1, ruled by พฤหัสบดี Jupiter: your มนตรี planet, มหัทธโนฤกษ์)
     + Thursday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose.
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันดับ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันดับ).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 poor ยามกลางคืน Night watch 5 (ศุกร์ Venus), Wednesday's night | Wednesday night, the time of your กาลกิณี planet Rahu, harsh ทลิทโทฤกษ์ | Wednesday night is your unlucky time of the week: leave anything important for another day.
     01:30-03:00 poor ยามกลางคืน Night watch 6 (อังคาร Mars), Wednesday's night | Wednesday night, the time of your กาลกิณี planet Rahu, your ศรี planet, harsh ทลิทโทฤกษ์ | Wednesday night is your unlucky time of the week: leave anything important for another day.
@@ -884,7 +884,7 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! Unlucky lunar-day names: กระทิงวัน.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 poor ยามกลางคืน Night watch 5 (อาทิตย์ Sun), Friday's night | harsh โจโรฤกษ์ | The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.
@@ -906,7 +906,7 @@
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by จันทร์ Moon: your เดช planet)
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (จันทร์ Moon), Saturday's night | your เดช planet, ภูมิปาโลฤกษ์ | Moon watch: good for gentle requests, love and family.
     01:30-03:00 fair ยามกลางคืน Night watch 6 (ศุกร์ Venus), Saturday's night | ภูมิปาโลฤกษ์ | Venus watch: good for love, art, beauty, money and buying nice things.
@@ -929,7 +929,7 @@
     + Monday is your เดช day (Power: authority, influence, reputation and winning), which serves this purpose.
     + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ทักทิน.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (อังคาร Mars), Sunday's night | your ศรี planet, เทศาตรีฤกษ์ | Mars watch: good for bold action, sport and competing; poor for making peace.
@@ -1018,7 +1018,7 @@
 2027-01-15 wd5: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by จันทร์ Moon: your เดช planet)
     + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
-    ! The textbook bans auspicious ceremonies today: วันศูนย์.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ทุติยะ).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 fair ยามกลางคืน Night watch 5 (เสาร์ Saturn), Thursday's night | สมโณฤกษ์ | Saturn watch: good for hard, slow work and finishing things; poor for celebrations.
@@ -1040,7 +1040,7 @@
 2027-01-16 wd6: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 22:30–00:00 (night watch 4, ruled by พฤหัสบดี Jupiter: your มนตรี planet, มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -1063,7 +1063,7 @@
 2027-01-17 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by จันทร์ Moon: your เดช planet, มหัทธโนฤกษ์)
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 good ยามกลางคืน Night watch 5 (จันทร์ Moon), Saturday's night | your เดช planet, มหัทธโนฤกษ์ | Moon watch: good for gentle requests, love and family.
     01:30-03:00 good ยามกลางคืน Night watch 6 (ศุกร์ Venus), Saturday's night | มหัทธโนฤกษ์ | Venus watch: good for love, art, beauty, money and buying nice things.
@@ -1108,7 +1108,7 @@
   [thai] Avoid -99 best 06:00–07:30 (day watch 1, ruled by อังคาร Mars: your ศรี planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 fair ยามกลางคืน Night watch 5 (พุธ Mercury), Monday's night | ภูมิปาโลฤกษ์ | Mercury watch: good for talking, trade, letters and contracts.
     01:30-03:00 fair ยามกลางคืน Night watch 6 (อาทิตย์ Sun), Monday's night | ภูมิปาโลฤกษ์ | Sun watch: good for dealing with bosses and officials, and matters of rank.
@@ -1212,7 +1212,7 @@
     22:30-00:00 good ยามกลางคืน Night watch 4 (พฤหัสบดี Jupiter) | your มนตรี planet, สมโณฤกษ์ | Jupiter watch: good for study, ceremonies and asking teachers and elders.
 2027-01-24 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -1258,7 +1258,7 @@
 2027-01-26 wd2: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: บอด.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -1368,8 +1368,8 @@
 2027-01-31 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 10:30–12:00 (day watch 4, ruled by จันทร์ Moon: your เดช planet, ราชาฤกษ์)
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: มฤตยู.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     00:00-01:30 poor ยามกลางคืน Night watch 5 (จันทร์ Moon), Saturday's night | your เดช planet, harsh เพชฌฆาตฤกษ์ | The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.
@@ -2126,14 +2126,14 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your มนตรี planet, เทวีฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 good, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 poor, 22:30-00:00 poor
 2027-01-03 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
     + ดิถีเรียงหมอน: a traditional wedding day.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: อายกรรมพลาย (ทุติยะ).
     ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2143,7 +2143,7 @@
     + Monday is your เดช day (Power).
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 fair, 03:00-04:30 fair, 04:30-06:00 fair, 06:00-07:30 good, 07:30-09:00 fair, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 fair, 13:30-15:00 good, 15:00-16:30 fair, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 fair
@@ -2167,7 +2167,7 @@
     + Thursday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose.
     + ดิถีเรียงหมอน: a traditional wedding day.
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันดับ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันดับ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
@@ -2182,14 +2182,14 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! Unlucky lunar-day names: กระทิงวัน.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 poor, 07:30-09:00 poor, 09:00-10:30 good, 10:30-12:00 fair, 12:00-13:30 good, 13:30-15:00 fair, 15:00-16:30 good, 16:30-18:00 fair, 18:00-19:30 fair, 19:30-21:00 fair, 21:00-22:30 fair, 22:30-00:00 good
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 good, 03:00-04:30 good, 04:30-06:00 fair, 06:00-07:30 fair, 07:30-09:00 good, 09:00-10:30 fair, 10:30-12:00 good, 12:00-13:30 fair, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 fair, 18:00-19:30 fair, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
 2027-01-11 wd1: Avoid score -99 (agree 0, against 1)
@@ -2197,7 +2197,7 @@
     + Monday is your เดช day (Power).
     + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ทักทิน.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 fair, 03:00-04:30 fair, 04:30-06:00 fair, 06:00-07:30 good, 07:30-09:00 fair, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 fair, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
@@ -2231,7 +2231,7 @@
   [thai] Avoid -99 best 12:00–13:30 (day watch 5, ruled by พฤหัสบดี Jupiter: your มนตรี planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
     + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
-    ! The textbook bans auspicious ceremonies today: วันศูนย์.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ทุติยะ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2239,7 +2239,7 @@
 2027-01-16 wd6: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 18:00–19:30 (night watch 1, ruled by เสาร์ Saturn: มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2248,7 +2248,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, มหัทธโนฤกษ์)
     + ดิถีเรียงหมอน: a traditional wedding day.
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 good, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 poor
 2027-01-18 wd1: Avoid score -99 (agree 0, against 1)
@@ -2263,7 +2263,7 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! ดิถีอัคนิโรธ: today the textbook says avoid เรื่องคู่ครอง (matters of marriage).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 fair, 01:30-03:00 fair, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 fair, 09:00-10:30 good, 10:30-12:00 fair, 12:00-13:30 good, 13:30-15:00 fair, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 fair, 21:00-22:30 fair, 22:30-00:00 fair
@@ -2298,7 +2298,7 @@
     slots: 00:00-01:30 fair, 01:30-03:00 good, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 fair, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 fair, 12:00-13:30 good, 13:30-15:00 fair, 15:00-16:30 good, 16:30-18:00 fair, 18:00-19:30 fair, 19:30-21:00 fair, 21:00-22:30 fair, 22:30-00:00 good
 2027-01-24 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2315,7 +2315,7 @@
   [thai] Avoid -99
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + ดิถีเรียงหมอน: a traditional wedding day.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: บอด.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2356,8 +2356,8 @@
 2027-01-31 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: มฤตยู.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 fair, 07:30-09:00 good, 09:00-10:30 fair, 10:30-12:00 good, 12:00-13:30 fair, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 fair, 18:00-19:30 fair, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
@@ -2653,14 +2653,14 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women).
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม).
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 fair, 01:30-03:00 good, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 fair, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 fair, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 fair, 18:00-19:30 fair, 19:30-21:00 good, 21:00-22:30 poor, 22:30-00:00 poor
 2027-01-03 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: อายกรรมพลาย (ทุติยะ).
     ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2670,7 +2670,7 @@
     + Monday is your เดช day (Power).
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 fair, 03:00-04:30 good, 04:30-06:00 fair, 06:00-07:30 good, 07:30-09:00 fair, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 fair, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 fair
@@ -2691,7 +2691,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by อังคาร Mars: your ศรี planet, มหัทธโนฤกษ์)
     + Thursday is your มนตรี day (Support).
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันดับ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันดับ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
@@ -2706,7 +2706,7 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet, ภูมิปาโลฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! Unlucky lunar-day names: กระทิงวัน.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2714,7 +2714,7 @@
 2027-01-10 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, ภูมิปาโลฤกษ์)
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 good, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 fair, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 fair, 18:00-19:30 fair, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good
 2027-01-11 wd1: Avoid score -99 (agree 0, against 1)
@@ -2722,7 +2722,7 @@
     + Monday is your เดช day (Power).
     + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ทักทิน.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 fair, 03:00-04:30 good, 04:30-06:00 fair, 06:00-07:30 good, 07:30-09:00 fair, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 fair, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 fair
@@ -2754,7 +2754,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by พุธ Mercury: your มูละ planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
     + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
-    ! The textbook bans auspicious ceremonies today: วันศูนย์.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ทุติยะ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2762,7 +2762,7 @@
 2027-01-16 wd6: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 19:30–21:00 (night watch 2, ruled by พุธ Mercury: your มูละ planet, มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! Custom says do not move into a new house on a Saturday (ห้ามขึ้นบ้านใหม่วันเสาร์).
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
@@ -2771,7 +2771,7 @@
 2027-01-17 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, มหัทธโนฤกษ์)
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 good, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 poor
 2027-01-18 wd1: Avoid score -99 (agree 0, against 1)
@@ -2786,7 +2786,7 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet, ภูมิปาโลฤกษ์)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 good, 01:30-03:00 good, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 fair, 21:00-22:30 good, 22:30-00:00 fair
 2027-01-20 wd3: Good score 3.5 (agree 1, against 0)
@@ -2819,7 +2819,7 @@
     slots: 00:00-01:30 fair, 01:30-03:00 good, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 fair, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 fair, 12:00-13:30 good, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 fair, 18:00-19:30 fair, 19:30-21:00 good, 21:00-22:30 fair, 22:30-00:00 good
 2027-01-24 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2835,7 +2835,7 @@
 2027-01-26 wd2: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: บอด.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
@@ -2875,8 +2875,8 @@
 2027-01-31 wd0: Avoid score -99 (agree 0, against 1)
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: มฤตยู.
     slots note: The ยามอัฐกาล watches, eight by day from 06:00 and eight by night from 18:00, each 1.5 hours and ruled by a planet, rated by your ทักษา and the Moon's ฤกษ์; before 06:00 the watches are the previous Thai day's night.
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 fair, 07:30-09:00 good, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 fair, 13:30-15:00 good, 15:00-16:30 good, 16:30-18:00 fair, 18:00-19:30 fair, 19:30-21:00 good, 21:00-22:30 good, 22:30-00:00 good

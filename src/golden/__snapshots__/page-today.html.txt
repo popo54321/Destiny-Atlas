@@ -150,7 +150,7 @@
 </section>
 <h4>All arts together through the day</h4>
 <div class="gd-slots">
-<p class="small muted">Each stretch counts the arts that rate it good, less those that rate it poor.</p>
+<p class="small muted">This bar adds up all the arts you chose. A stretch is good when they lean towards good, and poor when they lean the other way.</p>
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair split" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 Fair: 2 of 8 arts good, 2 poor">
 </span>
@@ -1433,19 +1433,19 @@
 </span>
 <span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 Good: Jupiter hour: good for money, law, growth, asking favours and ceremonies.">
 </span>
-<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
 <span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 Poor: Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.">
 </span>
@@ -1534,49 +1534,49 @@
 <li class="poor">
 <span class="gd-slot-time">05:39<!-- -->–<!-- -->06:33</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Jupiter (night hour 12 of Monday)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:29</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Mars (day hour 1)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">07:29<!-- -->–<!-- -->08:26</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Sun (day hour 2)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">08:26<!-- -->–<!-- -->09:23</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Venus (day hour 3)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">09:23<!-- -->–<!-- -->10:19</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Mercury (day hour 4)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">10:19<!-- -->–<!-- -->11:16</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Moon (day hour 5)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">11:16<!-- -->–<!-- -->11:36</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
@@ -1695,12 +1695,12 @@
 <summary>
 <h3>Lucky colours and numbers today</h3>
 </summary>
-<p class="small">Worked out for Po: each art weighs today against this person’s own chart.</p>
+<p class="small">Worked out for Po, from the birth details saved and today’s date.</p>
 <section class="card luck-card">
 <h3>Thai colours for you today<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
 <p class="luck-lead">A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.</p>
-<p class="small muted">You were born on a Venus day. Today&#x27;s planet, Mars, sits in your ศรี. The colours below are your own ทักษา, with today&#x27;s กาลกิณี taken out.</p>
+<p class="small muted">You were born on a Friday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.</p>
 <table class="luck-table">
 <tbody>
 <tr class="avoid">
@@ -1713,7 +1713,7 @@
 </span>yellow</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->2</span>
-<span class="small muted luck-why">skip it today: Moon is the day&#x27;s unlucky planet (กาลกิณี)</span>
+<span class="small muted luck-why">skip yellow today: it is usually yours for this, but it is unlucky today</span>
 </td>
 </tr>
 <tr>
@@ -1726,7 +1726,7 @@
 </span>pink</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->3</span>
-<span class="small muted luck-why">Mars sits in ศรี</span>
+<span class="small muted luck-why">the colour of Mars, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -1739,7 +1739,7 @@
 </span>orange</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->5</span>
-<span class="small muted luck-why">Jupiter sits in มนตรี</span>
+<span class="small muted luck-why">the colour of Jupiter, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -1752,7 +1752,7 @@
 </span>red</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->1</span>
-<span class="small muted luck-why">Sun sits in อายุ</span>
+<span class="small muted luck-why">the colour of the Sun, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -1765,7 +1765,7 @@
 </span>light blue</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->6</span>
-<span class="small muted luck-why">Venus sits in บริวาร</span>
+<span class="small muted luck-why">the colour of Venus, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -1778,7 +1778,7 @@
 </span>green</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->4</span>
-<span class="small muted luck-why">Mercury sits in มูละ</span>
+<span class="small muted luck-why">the colour of Mercury, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -1791,7 +1791,7 @@
 </span>purple</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->7</span>
-<span class="small muted luck-why">Saturn sits in อุตสาหะ</span>
+<span class="small muted luck-why">the colour of Saturn, your planet for this</span>
 </td>
 </tr>
 <tr class="avoid">
@@ -1807,7 +1807,7 @@
 </span>yellow</span>
 </span>
 <span class="luck-numbers">Numbers<!-- --> <!-- -->8, 2</span>
-<span class="small muted luck-why">Rahu is your own unlucky planet (กาลกิณี); Moon is today&#x27;s</span>
+<span class="small muted luck-why">grey is unlucky for you every day; yellow is unlucky for everyone today</span>
 </td>
 </tr>
 </tbody>
@@ -1817,7 +1817,7 @@
 <h3>Chinese colour for today<span class="luck-term"> <!-- -->五行</span>
 </h3>
 <p class="luck-lead">Today&#x27;s element is Water, and it suits you, so the day is on your side. Wear its colours.</p>
-<p class="small muted">Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day&#x27;s element, which is weighed against the favourable elements (用神) of your Bazi chart.</p>
+<p class="small muted">The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today&#x27;s is one that helps you in your Bazi chart. (Today is 癸亥.)</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -1832,7 +1832,7 @@
 </span>navy blue</span>
 </span>
 <span class="luck-numbers">Numbers<!-- --> <!-- -->1, 6</span>
-<span class="small muted luck-why">goes with the day and with you</span>
+<span class="small muted luck-why">they suit both the day and you</span>
 </td>
 </tr>
 </tbody>
@@ -1841,7 +1841,7 @@
 <section class="card luck-card">
 <h3>Hindu colour for you today</h3>
 <p class="luck-lead">Today&#x27;s planet, Mars, helps you with love and nothing else. Wear its colour for that, and the colour of Venus for everything else.</p>
-<p class="small muted">Today is Mars (Mangala)&#x27;s day. Counted from your lagna, it rules your 7th and 12th houses, so its colour is for love only.</p>
+<p class="small muted">Today is the day of Mars (Mangala). In your Hindu chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -1856,7 +1856,7 @@
 </span>pale pink</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->6</span>
-<span class="small muted luck-why">Venus (Shukra), the lord of your lagna</span>
+<span class="small muted luck-why">the colour of Venus (Shukra), your own planet</span>
 </td>
 </tr>
 <tr>
@@ -1868,7 +1868,7 @@
 </span>red</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->9</span>
-<span class="small muted luck-why">Mars (Mangala), today&#x27;s planet, rules your 7th and 12th houses; the 12th is why it is not an everyday colour</span>
+<span class="small muted luck-why">the colour of Mars (Mangala), today&#x27;s planet. It also stands for spending (your 12th house), so keep it for this only</span>
 </td>
 </tr>
 </tbody>
@@ -1876,7 +1876,7 @@
 </section>
 <section class="card luck-card">
 <h3>Numerology for you today</h3>
-<p class="luck-lead">Today suits teamwork, negotiation, listening, detail work, quiet talks with a partner. It is less good for confrontation and rushing decisions.</p>
+<p class="luck-lead">Today suits teamwork, negotiation, listening, detail work and quiet talks with a partner. It is less good for confrontation and rushing decisions.</p>
 <p class="small muted">Your personal day number today is 2, worked out from your birth date and today&#x27;s date.</p>
 <table class="luck-table">
 <tbody>
@@ -1889,7 +1889,7 @@
 </span>orange</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->2</span>
-<span class="small muted luck-why">the colour of 2</span>
+<span class="small muted luck-why">the colour of the number 2</span>
 </td>
 </tr>
 </tbody>
@@ -2053,7 +2053,7 @@
 </section>
 <h4>ทุกศาสตร์รวมกันทั้งวัน</h4>
 <div class="gd-slots">
-<p class="small muted">แต่ละช่วงเอาจำนวนศาสตร์ที่ว่าดี ลบด้วยจำนวนที่ว่าไม่ดี</p>
+<p class="small muted">แถบนี้รวมทุกศาสตร์ที่เลือกไว้ ช่วงไหนส่วนใหญ่ว่าดี ช่วงนั้นก็เป็นช่วงดี</p>
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair split" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 พอใช้: 2 of 8 arts good, 2 poor">
 </span>
@@ -3336,19 +3336,19 @@
 </span>
 <span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี">
 </span>
-<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
 <span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
@@ -3437,49 +3437,49 @@
 <li class="poor">
 <span class="gd-slot-time">05:39<!-- -->–<!-- -->06:33</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Jupiter (night hour 12 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:29</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Mars (day hour 1)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">07:29<!-- -->–<!-- -->08:26</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Sun (day hour 2)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">08:26<!-- -->–<!-- -->09:23</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Venus (day hour 3)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">09:23<!-- -->–<!-- -->10:19</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Mercury (day hour 4)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">10:19<!-- -->–<!-- -->11:16</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Moon (day hour 5)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">11:16<!-- -->–<!-- -->11:36</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
@@ -3598,12 +3598,12 @@
 <summary>
 <h3>สีมงคลและเลขมงคลวันนี้</h3>
 </summary>
-<p class="small">คิดจากดวงของ Po โดยเฉพาะ</p>
+<p class="small">คิดจากวันเกิดของ Po และวันที่วันนี้</p>
 <section class="card luck-card">
 <h3>สีมงคลแบบไทยของคุณวันนี้<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
 <p class="luck-lead">วันนี้เด่นเรื่องเงิน โชคลาภ และเสน่ห์ ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง</p>
-<p class="small muted">คุณเกิดวันศุกร์ ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งศรีในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว</p>
+<p class="small muted">คุณเกิดวันศุกร์ ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้</p>
 <table class="luck-table">
 <tbody>
 <tr class="avoid">
@@ -3616,7 +3616,7 @@
 </span>เหลือง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->2</span>
-<span class="small muted luck-why">วันนี้งดไว้ก่อน ดาวจันทร์ไม่ถูกโฉลกกับวันนี้ (กาลกิณี)</span>
+<span class="small muted luck-why">วันนี้งดสีเหลืองไว้ก่อน ปกติใช้กับเรื่องนี้ได้ แต่สีนี้ไม่ถูกโฉลกกับวันนี้</span>
 </td>
 </tr>
 <tr>
@@ -3629,7 +3629,7 @@
 </span>ชมพู</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->3</span>
-<span class="small muted luck-why">ดาวอังคารอยู่ตำแหน่งศรี</span>
+<span class="small muted luck-why">สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -3642,7 +3642,7 @@
 </span>ส้ม</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->5</span>
-<span class="small muted luck-why">ดาวพฤหัสบดีอยู่ตำแหน่งมนตรี</span>
+<span class="small muted luck-why">สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -3655,7 +3655,7 @@
 </span>แดง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->1</span>
-<span class="small muted luck-why">ดาวอาทิตย์อยู่ตำแหน่งอายุ</span>
+<span class="small muted luck-why">สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -3668,7 +3668,7 @@
 </span>ฟ้า</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->6</span>
-<span class="small muted luck-why">ดาวศุกร์อยู่ตำแหน่งบริวาร</span>
+<span class="small muted luck-why">สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -3681,7 +3681,7 @@
 </span>เขียว</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->4</span>
-<span class="small muted luck-why">ดาวพุธอยู่ตำแหน่งมูละ</span>
+<span class="small muted luck-why">สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -3694,7 +3694,7 @@
 </span>ม่วง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->7</span>
-<span class="small muted luck-why">ดาวเสาร์อยู่ตำแหน่งอุตสาหะ</span>
+<span class="small muted luck-why">สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr class="avoid">
@@ -3710,7 +3710,7 @@
 </span>เหลือง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->8, 2</span>
-<span class="small muted luck-why">ดาวราหูไม่ถูกโฉลกกับคุณ (กาลกิณี) ส่วนดาวจันทร์ไม่ถูกโฉลกกับวันนี้</span>
+<span class="small muted luck-why">สีเทาไม่ถูกโฉลกกับคุณทุกวัน ส่วนสีเหลืองไม่ถูกโฉลกเฉพาะวันนี้</span>
 </td>
 </tr>
 </tbody>
@@ -3720,7 +3720,7 @@
 <h3>สีตามธาตุจีนวันนี้<span class="luck-term"> <!-- -->五行</span>
 </h3>
 <p class="luck-lead">ธาตุของวันนี้คือธาตุน้ำ ซึ่งเข้ากับคุณ วันนี้จึงหนุนคุณ ใส่สีของธาตุนี้ได้เลย</p>
-<p class="small muted">วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ</p>
+<p class="small muted">ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -3744,7 +3744,7 @@
 <section class="card luck-card">
 <h3>สีตามดาวแบบอินเดียของคุณวันนี้</h3>
 <p class="luck-lead">ดาวประจำวันนี้คือดาวอังคาร ช่วยคุณเฉพาะเรื่องความรัก จะทำเรื่องนั้นก็ใส่สีของดาวนี้ เรื่องอื่นใส่สีของดาวศุกร์</p>
-<p class="small muted">วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 7 และ 12 ของคุณ สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก</p>
+<p class="small muted">วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้คุมเรื่องคู่ชีวิตและหุ้นส่วน และเรื่องรายจ่าย (ภพที่ 7 และ 12 ของคุณ) สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -3759,7 +3759,7 @@
 </span>ชมพูอ่อน</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->6</span>
-<span class="small muted luck-why">ดาวศุกร์ เจ้าของลัคนาของคุณ</span>
+<span class="small muted luck-why">สีของดาวศุกร์ ซึ่งเป็นดาวประจำตัวคุณ</span>
 </td>
 </tr>
 <tr>
@@ -3771,7 +3771,7 @@
 </span>แดง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->9</span>
-<span class="small muted luck-why">ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 7 และ 12 ของคุณ ภพที่ 12 ทำให้ไม่เหมาะจะใช้ทุกเรื่อง</span>
+<span class="small muted luck-why">สีของดาวอังคาร ดาวประจำวันนี้ แต่ดาวนี้คุมเรื่องรายจ่าย (ภพที่ 12 ของคุณ) ด้วย จึงควรใช้เฉพาะเรื่องนี้</span>
 </td>
 </tr>
 </tbody>
@@ -3955,7 +3955,7 @@
 </section>
 <h4>All arts together through the day</h4>
 <div class="gd-slots">
-<p class="small muted">Each stretch counts the arts that rate it good, less those that rate it poor.</p>
+<p class="small muted">This bar adds up all the arts you chose. A stretch is good when they lean towards good, and poor when they lean the other way.</p>
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair split" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 Fair: 3 of 8 arts good, 3 poor">
 </span>
@@ -5268,19 +5268,19 @@
 </span>
 <span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 Good: Jupiter hour: good for money, law, growth, asking favours and ceremonies.">
 </span>
-<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
-<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 Poor: The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.">
+<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 Poor: The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.">
 </span>
 <span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 Poor: Saturn hour: slow and heavy, so wait for another hour. Tidying up and finishing old work is fine.">
 </span>
@@ -5369,49 +5369,49 @@
 <li class="poor">
 <span class="gd-slot-time">05:39<!-- -->–<!-- -->06:33</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Jupiter (night hour 12 of Monday)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:29</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Mars (day hour 1)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">07:29<!-- -->–<!-- -->08:26</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Sun (day hour 2)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">08:26<!-- -->–<!-- -->09:23</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Venus (day hour 3)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">09:23<!-- -->–<!-- -->10:19</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Mercury (day hour 4)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">10:19<!-- -->–<!-- -->11:16</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Moon (day hour 5)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">11:16<!-- -->–<!-- -->11:36</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">The Moon is void of course: what you start now tends to come to nothing. Fine for rest and routine.</span>
+<span class="gd-slot-label">The Moon is idle, waiting to move into the next sign (“void of course”): what you start now tends to come to nothing. Fine for rest and routine.</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
@@ -5530,12 +5530,12 @@
 <summary>
 <h3>Lucky colours and numbers today</h3>
 </summary>
-<p class="small">Worked out for London 1987: each art weighs today against this person’s own chart.</p>
+<p class="small">Worked out for London 1987, from the birth details saved and today’s date.</p>
 <section class="card luck-card">
 <h3>Thai colours for you today<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
 <p class="luck-lead">A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.</p>
-<p class="small muted">You were born on a Mars day. Today&#x27;s planet, Mars, sits in your บริวาร. The colours below are your own ทักษา, with today&#x27;s กาลกิณี taken out.</p>
+<p class="small muted">You were born on a Tuesday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -5548,7 +5548,7 @@
 </span>purple</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->7</span>
-<span class="small muted luck-why">Saturn sits in เดช</span>
+<span class="small muted luck-why">the colour of Saturn, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -5561,7 +5561,7 @@
 </span>orange</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->5</span>
-<span class="small muted luck-why">Jupiter sits in ศรี</span>
+<span class="small muted luck-why">the colour of Jupiter, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -5574,7 +5574,7 @@
 </span>red</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->1</span>
-<span class="small muted luck-why">Sun sits in มนตรี</span>
+<span class="small muted luck-why">the colour of the Sun, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -5587,7 +5587,7 @@
 </span>green</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->4</span>
-<span class="small muted luck-why">Mercury sits in อายุ</span>
+<span class="small muted luck-why">the colour of Mercury, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -5600,7 +5600,7 @@
 </span>pink</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->3</span>
-<span class="small muted luck-why">Mars sits in บริวาร</span>
+<span class="small muted luck-why">the colour of Mars, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -5613,7 +5613,7 @@
 </span>grey</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->8</span>
-<span class="small muted luck-why">Rahu sits in มูละ</span>
+<span class="small muted luck-why">the colour of Rahu, your planet for this</span>
 </td>
 </tr>
 <tr>
@@ -5626,7 +5626,7 @@
 </span>light blue</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->6</span>
-<span class="small muted luck-why">Venus sits in อุตสาหะ</span>
+<span class="small muted luck-why">the colour of Venus, your planet for this</span>
 </td>
 </tr>
 <tr class="avoid">
@@ -5639,7 +5639,7 @@
 </span>yellow</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->2</span>
-<span class="small muted luck-why">Moon is the unlucky planet (กาลกิณี) both for you and for today</span>
+<span class="small muted luck-why">yellow is unlucky for you every day, and for everyone today</span>
 </td>
 </tr>
 </tbody>
@@ -5649,7 +5649,7 @@
 <h3>Chinese colour for today<span class="luck-term"> <!-- -->五行</span>
 </h3>
 <p class="luck-lead">Today&#x27;s element is Water, and it works against you. Wear your own lucky colours to balance it, and go easy on the day&#x27;s colours.</p>
-<p class="small muted">Today in the Chinese calendar is 癸亥 (the day pillar, 日柱). Its first character, 癸, gives the day&#x27;s element, which is weighed against the favourable elements (用神) of your Bazi chart.</p>
+<p class="small muted">The Chinese calendar gives every day one of five elements: Wood, Fire, Earth, Metal or Water. The app checks whether today&#x27;s is one that helps you in your Bazi chart. (Today is 癸亥.)</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -5664,7 +5664,7 @@
 </span>teal</span>
 </span>
 <span class="luck-numbers">Numbers<!-- --> <!-- -->3, 8</span>
-<span class="small muted luck-why">your most helpful element</span>
+<span class="small muted luck-why">the colours of Wood, the element that helps you most</span>
 </td>
 </tr>
 <tr class="avoid">
@@ -5679,7 +5679,7 @@
 </span>navy blue</span>
 </span>
 <span class="luck-numbers">Numbers<!-- --> <!-- -->1, 6</span>
-<span class="small muted luck-why">the day’s element, already strong today</span>
+<span class="small muted luck-why">the colours of Water, which is already strong today and works against you</span>
 </td>
 </tr>
 </tbody>
@@ -5688,7 +5688,7 @@
 <section class="card luck-card">
 <h3>Hindu colour for you today</h3>
 <p class="luck-lead">Today&#x27;s planet, Mars, is on your side. Wear its colour.</p>
-<p class="small muted">Today is Mars (Mangala)&#x27;s day. Counted from your lagna, it rules your 5th and 10th houses, so the day is on your side.</p>
+<p class="small muted">Today is the day of Mars (Mangala). In your Hindu chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side.</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -5700,7 +5700,7 @@
 </span>red</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->9</span>
-<span class="small muted luck-why">Mars (Mangala), today&#x27;s planet, rules your 5th and 10th houses</span>
+<span class="small muted luck-why">the colour of Mars (Mangala), today&#x27;s planet</span>
 </td>
 </tr>
 </tbody>
@@ -5708,7 +5708,7 @@
 </section>
 <section class="card luck-card">
 <h3>Numerology for you today</h3>
-<p class="luck-lead">Today suits home, family, caring, beauty, fixing relationships, hosting. It is less good for interfering in other people’s business.</p>
+<p class="luck-lead">Today suits home, family, caring, beauty, fixing relationships and hosting. It is less good for interfering in other people’s business.</p>
 <p class="small muted">Your personal day number today is 6, worked out from your birth date and today&#x27;s date.</p>
 <table class="luck-table">
 <tbody>
@@ -5721,7 +5721,7 @@
 </span>indigo</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->6</span>
-<span class="small muted luck-why">the colour of 6</span>
+<span class="small muted luck-why">the colour of the number 6</span>
 </td>
 </tr>
 </tbody>
@@ -5884,7 +5884,7 @@
 </section>
 <h4>ทุกศาสตร์รวมกันทั้งวัน</h4>
 <div class="gd-slots">
-<p class="small muted">แต่ละช่วงเอาจำนวนศาสตร์ที่ว่าดี ลบด้วยจำนวนที่ว่าไม่ดี</p>
+<p class="small muted">แถบนี้รวมทุกศาสตร์ที่เลือกไว้ ช่วงไหนส่วนใหญ่ว่าดี ช่วงนั้นก็เป็นช่วงดี</p>
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair split" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 พอใช้: 3 of 8 arts good, 3 poor">
 </span>
@@ -7197,19 +7197,19 @@
 </span>
 <span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี">
 </span>
-<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
 <span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
@@ -7298,49 +7298,49 @@
 <li class="poor">
 <span class="gd-slot-time">05:39<!-- -->–<!-- -->06:33</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Jupiter (night hour 12 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:29</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Mars (day hour 1)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">07:29<!-- -->–<!-- -->08:26</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Sun (day hour 2)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">08:26<!-- -->–<!-- -->09:23</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Venus (day hour 3)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">09:23<!-- -->–<!-- -->10:19</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Mercury (day hour 4)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">10:19<!-- -->–<!-- -->11:16</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Moon (day hour 5)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">11:16<!-- -->–<!-- -->11:36</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ช่วงนี้ดวงจันทร์ว่าง รอย้ายราศี: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
@@ -7459,12 +7459,12 @@
 <summary>
 <h3>สีมงคลและเลขมงคลวันนี้</h3>
 </summary>
-<p class="small">คิดจากดวงของ London 1987 โดยเฉพาะ</p>
+<p class="small">คิดจากวันเกิดของ London 1987 และวันที่วันนี้</p>
 <section class="card luck-card">
 <h3>สีมงคลแบบไทยของคุณวันนี้<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
 <p class="luck-lead">วันนี้เด่นเรื่องครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง</p>
-<p class="small muted">คุณเกิดวันอังคาร ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งบริวารในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว</p>
+<p class="small muted">คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -7477,7 +7477,7 @@
 </span>ม่วง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->7</span>
-<span class="small muted luck-why">ดาวเสาร์อยู่ตำแหน่งเดช</span>
+<span class="small muted luck-why">สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -7490,7 +7490,7 @@
 </span>ส้ม</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->5</span>
-<span class="small muted luck-why">ดาวพฤหัสบดีอยู่ตำแหน่งศรี</span>
+<span class="small muted luck-why">สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -7503,7 +7503,7 @@
 </span>แดง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->1</span>
-<span class="small muted luck-why">ดาวอาทิตย์อยู่ตำแหน่งมนตรี</span>
+<span class="small muted luck-why">สีของดาวอาทิตย์ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -7516,7 +7516,7 @@
 </span>เขียว</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->4</span>
-<span class="small muted luck-why">ดาวพุธอยู่ตำแหน่งอายุ</span>
+<span class="small muted luck-why">สีของดาวพุธ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -7529,7 +7529,7 @@
 </span>ชมพู</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->3</span>
-<span class="small muted luck-why">ดาวอังคารอยู่ตำแหน่งบริวาร</span>
+<span class="small muted luck-why">สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -7542,7 +7542,7 @@
 </span>เทา</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->8</span>
-<span class="small muted luck-why">ดาวราหูอยู่ตำแหน่งมูละ</span>
+<span class="small muted luck-why">สีของดาวราหู ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr>
@@ -7555,7 +7555,7 @@
 </span>ฟ้า</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->6</span>
-<span class="small muted luck-why">ดาวศุกร์อยู่ตำแหน่งอุตสาหะ</span>
+<span class="small muted luck-why">สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
 </td>
 </tr>
 <tr class="avoid">
@@ -7568,7 +7568,7 @@
 </span>เหลือง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->2</span>
-<span class="small muted luck-why">ดาวจันทร์ไม่ถูกโฉลกทั้งกับคุณและกับวันนี้ (กาลกิณี)</span>
+<span class="small muted luck-why">สีเหลืองไม่ถูกโฉลกทั้งกับคุณและกับวันนี้</span>
 </td>
 </tr>
 </tbody>
@@ -7578,7 +7578,7 @@
 <h3>สีตามธาตุจีนวันนี้<span class="luck-term"> <!-- -->五行</span>
 </h3>
 <p class="luck-lead">ธาตุของวันนี้คือธาตุน้ำ ซึ่งไม่เข้ากับคุณ ใส่สีมงคลของคุณช่วยได้ และอย่าใส่สีของวันมากนัก</p>
-<p class="small muted">วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ</p>
+<p class="small muted">ปฏิทินจีนให้แต่ละวันมีธาตุประจำวัน คือไม้ ไฟ ดิน ทอง หรือน้ำ แอปดูว่าธาตุของวันนี้ช่วยคุณตามดวงจีนไหม (วันนี้คือวัน 癸亥)</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -7593,7 +7593,7 @@
 </span>เขียวอมฟ้า</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->3, 8</span>
-<span class="small muted luck-why">ธาตุที่เป็นคุณที่สุดของคุณ</span>
+<span class="small muted luck-why">สีของธาตุไม้ ซึ่งช่วยคุณมากที่สุด</span>
 </td>
 </tr>
 <tr class="avoid">
@@ -7608,7 +7608,7 @@
 </span>น้ำเงินเข้ม</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->1, 6</span>
-<span class="small muted luck-why">เป็นธาตุของวันนี้ ซึ่งแรงอยู่แล้ว</span>
+<span class="small muted luck-why">สีของธาตุน้ำ ซึ่งวันนี้แรงอยู่แล้วและไม่เข้ากับคุณ</span>
 </td>
 </tr>
 </tbody>
@@ -7617,7 +7617,7 @@
 <section class="card luck-card">
 <h3>สีตามดาวแบบอินเดียของคุณวันนี้</h3>
 <p class="luck-lead">ดาวประจำวันนี้คือดาวอังคาร ซึ่งช่วยคุณ ใส่สีของดาวนี้ได้เลย</p>
-<p class="small muted">วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 5 และ 10 ของคุณ วันนี้ดาวจึงช่วยคุณ</p>
+<p class="small muted">วันนี้เป็นวันของดาวอังคาร ในดวงอินเดียของคุณ ดาวนี้เป็นดาวดีของคุณ คุมเรื่องลูกและการเรียน (ภพที่ 5 ของคุณ) วันนี้ดาวจึงช่วยคุณ</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -7629,7 +7629,7 @@
 </span>แดง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->9</span>
-<span class="small muted luck-why">ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 5 และ 10 ของคุณ</span>
+<span class="small muted luck-why">สีของดาวอังคาร ดาวประจำวันนี้</span>
 </td>
 </tr>
 </tbody>

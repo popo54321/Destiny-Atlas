@@ -20,6 +20,8 @@ export interface CalendarPageWords {
   everyone: string
   monthIntro: (name: string, smallDate: string) => string
   legend: string
+  /** Added when several arts are combined, so a dot can be split. */
+  legendSplit: string
   dotsFrom: (art: string) => string
   dotsAll: string
   clashMark: string

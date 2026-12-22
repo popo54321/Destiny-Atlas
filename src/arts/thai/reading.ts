@@ -47,10 +47,11 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
   } else {
     core.push(c.lagnaPolar ? w.core.polar : c.timeKnown ? w.core.noPlace : w.core.noTime)
   }
+  const bornPlain = [w.core.plainBorn(birth), w.core.plainStrengths({ previous: c.weekday.previousDay ? w.start(c) : null, p: birth })]
+  // Three short paragraphs at most: a birth time near another rising sign takes the third.
   const corePlain = [
-    w.core.plainBorn(birth),
-    w.core.plainStrengths({ previous: c.weekday.previousDay ? w.start(c) : null, p: birth }),
-    lagnaSign != null ? [w.core.plainLagna(lagnaSign), ...(c.lagnaNear ? [w.core.plainNear(c.lagnaNear)] : [])].join(' ') : c.lagnaPolar ? w.core.polar : w.core.plainAdd(c.timeKnown),
+    ...(lagnaSign != null && c.lagnaNear ? [bornPlain.join(' ')] : bornPlain),
+    ...(lagnaSign != null ? [w.core.plainLagna(lagnaSign), ...(c.lagnaNear ? [w.core.plainNear(c.lagnaNear)] : [])] : [c.lagnaPolar ? w.core.polar : w.core.plainAdd(c.timeKnown)]),
   ]
   sections.push({ id: 'core', title: w.core.title, native: w.core.native, paragraphs: core, plainTitle: w.core.plainTitle, plain: corePlain })
 

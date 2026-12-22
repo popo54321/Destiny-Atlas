@@ -17,8 +17,8 @@ export const BUY_SAFELY: readonly GuidePart[] = [
     id: 'words',
     title: b('What to say at a Thai temple', 'ที่วัดใช้คำว่าอะไร'),
     lines: [
-      b('Sacred things are rented (เช่า) or worshipped (บูชา), never bought or sold. "I’d like to rent this one" is ขอเช่าองค์นี้.', 'ของศักดิ์สิทธิ์ใช้คำว่า "เช่า" หรือ "บูชา" เช่น "ขอเช่าองค์นี้"'),
-      b('The counting word for Buddha images and gods is องค์. Some temples set the amount to give; at others you give what you can.', 'พระพุทธรูปและเทพเจ้าเรียกเป็น "องค์" บางวัดกำหนดค่าบูชาไว้ บางวัดให้ทำบุญตามศรัทธา'),
+      b('Sacred things are rented (เช่า) or worshipped (บูชา), never bought or sold. To say “I’d like to rent this one”, say “kho chao ong nee” (ขอเช่าองค์นี้).', 'ของศักดิ์สิทธิ์ใช้คำว่า "เช่า" หรือ "บูชา" เช่น "ขอเช่าองค์นี้"'),
+      b('“Ong” (องค์) is the polite word for one Buddha image or god. Some temples set the amount to give; at others you give what you can.', 'พระพุทธรูปและเทพเจ้าเรียกเป็น "องค์" บางวัดกำหนดค่าบูชาไว้ บางวัดให้ทำบุญตามศรัทธา'),
       b('A cheap charm from a temple is as good a start as a famous one.', 'เริ่มจากองค์ที่ค่าบูชาไม่สูงของวัดใกล้บ้านก็ได้ ไม่ต้องตามหาองค์ที่มีชื่อเสียง'),
     ],
   },
