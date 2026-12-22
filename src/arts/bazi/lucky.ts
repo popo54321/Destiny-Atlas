@@ -46,10 +46,10 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
       if (el === plenty || GENERATES[el] !== plenty) return { en: `You already have plenty of ${n.en}`, th: `ในดวงมีธาตุ${n.th}มากอยู่แล้ว` }
       return { en: `${n.en} feeds the ${ELEMENT_NAME[plenty].en} you already have plenty of`, th: `ธาตุ${n.th}ไปเพิ่มธาตุ${ELEMENT_NAME[plenty].th}ที่มีมากอยู่แล้ว` }
     }
-    const light = { en: `your own element, ${own.en}, which is light in your chart`, th: `ธาตุประจำตัวของคุณคือธาตุ${own.th} ซึ่งยังมีกำลังน้อย` }
+    const light = { en: `your own element, ${own.en}, which is light in your chart`, th: `ธาตุ${own.th}ซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย` }
     if (el === output) return { en: `${n.en} draws strength out of ${light.en}`, th: `ธาตุ${n.th}ดึงแรงไปจาก${light.th}` }
     if (el === wealth) return { en: `Handling ${n.en} takes strength from ${light.en}`, th: `การคุมธาตุ${n.th}ต้องใช้แรงของ${light.th}` }
-    return { en: `${n.en} presses on ${light.en}`, th: `ธาตุ${n.th}กดทับ${light.th}` }
+    return { en: `${n.en} presses on ${light.en}`, th: `ธาตุ${n.th}กด${light.th}` }
   }
   /** An occasion's own element if it helps the chart; otherwise the chart's best element, which has to come first. */
   const occ = (occasion: Tr, el: Element, god: Tr) =>
@@ -57,7 +57,7 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
       ? elRow(occasion, el, { en: `${ELEMENT_NAME[el].en} is your ${god.en}, and it helps your chart`, th: `ธาตุ${ELEMENT_NAME[el].th}คือ${god.th}ของคุณ และเป็นคุณกับดวง` })
       : elRow(occasion, best, {
           en: `your ${god.en} is ${ELEMENT_NAME[el].en}. ${against(el).en}, so use ${ELEMENT_NAME[best].en} instead`,
-          th: `${god.th}ของคุณคือธาตุ${ELEMENT_NAME[el].th} ${against(el).th} จึงใช้ธาตุ${ELEMENT_NAME[best].th}แทน`,
+          th: `${god.th} ของคุณเป็นธาตุ${ELEMENT_NAME[el].th} ${against(el).th} จึงใช้ธาตุ${ELEMENT_NAME[best].th}แทน`,
         })
   const rows: LuckRow[] = [
     ...fav.slice(0, 2).map((el, i) =>

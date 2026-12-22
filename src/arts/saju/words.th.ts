@@ -343,7 +343,7 @@ const ELEMENT_PLAIN: Record<Element, { word: string; gist: string }> = {
   Metal: { word: 'ทอง', gist: 'ระเบียบ กฎที่ชัดเจน และการตัดสินใจเด็ดขาด' },
   Water: { word: 'น้ำ', gist: 'การพักผ่อน การทบทวนตัวเอง และการปล่อยไปตามจังหวะ' },
 }
-const energy = (e: Element) => `พลังธาตุ${ELEMENT_PLAIN[e].word} (${ELEMENT_PLAIN[e].gist})`
+const energy = (e: Element) => `ธาตุ${ELEMENT_PLAIN[e].word} (${ELEMENT_PLAIN[e].gist})`
 
 const BODY_PLAIN: Record<Element, string> = { Wood: 'ตับและตา', Fire: 'หัวใจและการไหลเวียนเลือด', Earth: 'กระเพาะและการย่อย', Metal: 'ปอดและผิว', Water: 'ไตและกระดูก' }
 
