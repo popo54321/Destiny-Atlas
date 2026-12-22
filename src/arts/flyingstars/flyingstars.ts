@@ -2,7 +2,7 @@
 // Pure functions: the 24 mountains, the natal chart of a home (下卦 and 替卦),
 // its formations, the annual and monthly overlay, the yearly afflictions, and
 // the personal Ming Gua (命卦).
-import { FLIGHT, STARS, board, monthStar, yearStar, type Board, type Element, type Palace, type Star } from '../../core/luoshu/index.ts'
+import { FLIGHT, STARS, board, monthStar, solarYearMonth, yearStar, type Board, type Element, type Palace, type Star } from '../../core/luoshu/index.ts'
 
 export { FLIGHT, type Palace, type Star }
 
@@ -97,6 +97,12 @@ export function periodStart(period: Star, nearYear: number): number {
   while (y > nearYear) y -= 180
   return y
 }
+
+/**
+ * The period running on a date: 8 until early February 2024, then 9, and 1 from February 2044. A
+ * home's chart keeps the period it was built in; how strong each star is follows this one.
+ */
+export const periodAt = (date: Date): Star => periodOfYear(solarYearMonth(date.getTime()).year)
 
 export type ChartMethod = 'normal' | 'replacement'
 
@@ -242,15 +248,25 @@ function formations(c: Pick<NatalChart, 'period' | 'sitting' | 'facing' | 'base'
 
 export type Timeliness = 'prosperous' | 'growing' | 'retreating' | 'dead' | 'killing'
 
-/** 當旺 is the period star; the next two are 生氣; the one before is 退氣; 5 is always 煞; the rest are 死氣. */
+/**
+ * 當旺 is the period star; the next two are 生氣; the one before is 退氣; 5 is always
+ * 煞; the rest are 死氣. The Sickness Star 2 counts as rising only right before its own period: teachers
+ * still read it as out of season in Period 9, though it is two steps ahead.
+ */
 export function timeliness(star: Star, period: Star): Timeliness {
   if (star === period) return 'prosperous'
   if (star === 5) return 'killing'
   const d = (((star - period) % 9) + 9) % 9
-  if (d === 1 || d === 2) return 'growing'
+  if (d === 1 || (d === 2 && star !== 2)) return 'growing'
   if (d === 8) return 'retreating'
   return 'dead'
 }
+
+/** The four patterns that are about where the building's own period star sits. They fade when that period ends. */
+const PERIOD_FORMATIONS: FormationId[] = ['wangShanWangXiang', 'shangShanXiaShui', 'shuangXingDaoXiang', 'shuangXingDaoZuo']
+/** The pattern belonged to an earlier period: the chart's period star no longer rules. */
+export const isPastFormation = (f: FormationId, chartPeriod: Star, now: Star) => chartPeriod !== now && PERIOD_FORMATIONS.includes(f)
+
 export const timely = (t: Timeliness) => t === 'prosperous' || t === 'growing'
 
 // ---------- Elements ----------

@@ -58,6 +58,8 @@ export interface CompassWords {
   answerBack: (back: string) => string
   moneyLine: (places: string) => string
   moneyNone: string
+  /** The money part has a troubled star beside it: use it, but no drilling. */
+  touchyLine: (places: string) => string
   restLine: (places: string) => string
   restNone: string
   quietLine: (places: string) => string

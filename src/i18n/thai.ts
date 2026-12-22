@@ -16,3 +16,13 @@ export function thaiList(xs: string[]): string {
   const last = xs[xs.length - 1]
   return `${xs.slice(0, -1).join(sep)}${sep === ', ' ? ' ' : ' '}และ${THAI_START.test(last) ? '' : ' '}${last}`
 }
+
+/** A year as Thai readers write it, พ.ศ.: 2027 is 2570. */
+export const thaiYear = (ce: number): number => ce + 543
+
+/** A four-figure year as typed, พ.ศ. or ค.ศ. (2558 and 2015 are the same), or null while it is not one yet. */
+export function typedYear(text: string): number | null {
+  const y = Number(text)
+  if (text.length !== 4 || !(y > 1000 && y < 3000)) return null
+  return y >= 2400 ? y - 543 : y
+}

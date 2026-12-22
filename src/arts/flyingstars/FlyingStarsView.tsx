@@ -4,16 +4,19 @@ import type { ChartResult } from '../../chart/engine/chart.ts'
 import { activePerson, usePeople } from '../../people/people.ts'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
+import { thaiYear, typedYear } from '../../i18n/thai.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import {
   BAD_MANSIONS,
   GOOD_MANSIONS,
   kuaProfile,
   monthOverlay,
+  isPastFormation,
   mountainAt,
   mountainLabel,
   natalChart,
   norm,
+  periodAt,
   periodOfYear,
   periodStart,
   ROWS,
@@ -25,7 +28,8 @@ import {
   type Star,
 } from './flyingstars.ts'
 import { MountainRing, NatalGrid } from './FsGrid.tsx'
-import { homeChart, loadHomes, newHomeId, readSectors, saveHomes, visitKinds, type Home, type Sector } from './home.ts'
+import { VisitList } from './VisitList.tsx'
+import { chartYears, homeAdvice, homeChart, loadHomes, newHomeId, readSectors, saveHomes, visitKinds, type Home, type Sector } from './home.ts'
 import { chartSummary, flyingStarsReading, flyingStarsText } from './reading.ts'
 import { PALACE_ZH } from './texts.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
@@ -182,7 +186,7 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
   const pv = PLAIN_FS_VIEW[lang]
   const th = lang === 'th'
   const [h, setH] = useState<Home>(home)
-  const [yearText, setYearText] = useState(home.year ? String(home.year) : '')
+  const [yearText, setYearText] = useState(home.year ? String(lang === 'th' ? thaiYear(home.year) : home.year) : '')
   const facing = norm(Number.isFinite(h.facing) ? h.facing : 0)
   const c = natalChart(h.period, facing)
   const fm = mountainAt(facing)
@@ -213,8 +217,8 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
             onChange={(e) => {
               const t = e.target.value.replace(/\D/g, '').slice(0, 4)
               setYearText(t)
-              const y = Number(t)
-              if (y > 1000 && y < 3000) setH({ ...h, year: y, period: periodOfYear(y) })
+              const y = typedYear(t)
+              if (y) setH({ ...h, year: y, period: periodOfYear(y) })
             }}
           />
         </label>
@@ -272,7 +276,8 @@ function HomeChart({ home, kua, today, onEdit, onDelete }: { home: Home; kua: Ku
   const pv = PLAIN_FS_VIEW[lang]
   const th = lang === 'th'
   const c = useMemo(() => homeChart(home), [home])
-  const sectors = useMemo(() => readSectors(c, lang), [c, lang])
+  const running = periodAt(today)
+  const sectors = useMemo(() => readSectors(c, running, lang), [c, running, lang])
   const now = solarYearMonth(today.getTime())
   const yo = yearOverlay(now.year)
   const mo = monthOverlay(now.year, now.month)
@@ -283,26 +288,39 @@ function HomeChart({ home, kua, today, onEdit, onDelete }: { home: Home; kua: Ku
   const mansion = Object.entries(kua.dirs).find(([, v]) => v === sel)?.[0] as MansionStar | undefined
   const said = (st: Star, state: Sector['mountainState']) => (timely(state) ? w.starFs[st].timely : w.starFs[st].untimely)
   const visits = (b: Star, a: typeof yo.afflictions, kind: 'year' | 'month') => {
-    const notes = visitKinds(c, sel, b, a, kind).map((k) => pv.visit[k](kind))
-    return notes.length ? (th ? notes.join(' · ') : notes.join('; ')) : pv.nothing
+    const notes = visitKinds(c, sel, b, running, a, kind).map((k) => pv.visit[k](kind))
+    return th ? notes.join(' · ') : notes.join('; ')
   }
   const dot = th ? '' : '.'
   const cell = pv.cellSentence[cellKind(s, sel)]
-  const start = periodStart(c.period, home.year ?? today.getFullYear())
+  const years = chartYears(c, running, home.year ?? today.getFullYear())
+  const nowFrom = periodStart(running, now.year)
+  const advice = homeAdvice(sectors, kua, yo.afflictions, running)
   return (
     <div className="fs-home">
       <p>
-        <b>{pv.summary({ back: w.palace[c.sitting.palace], front: w.palace[c.facing.palace], from: start, to: start + 19 })}</b>{' '}
+        <b>{pv.summary({ back: w.palace[c.sitting.palace], front: w.palace[c.facing.palace], from: years.from, to: years.to })}</b>{' '}
         <button className="link" onClick={onEdit}>{pick(W).edit}</button> · <button className="link" onClick={onDelete}>{pick(W).remove}</button>
         <span className="fs-term">{chartSummary(c, lang)}</span>
       </p>
+      <ul className="fs-three">
+        <li>{w.now.sleep(advice)}</li>
+        <li>{w.now.work(advice)}</li>
+        <li>{w.now.leave(advice, now.year)}</li>
+      </ul>
+      <p className="small muted">
+        {w.now.note} {pv.readNow(nowFrom, nowFrom + 19)}
+      </p>
       {c.formations.length > 0 && (
         <p className="fs-forms">
-          {c.formations.map((f) => (
-            <span key={f} className={`fs-form-tag ${w.formation[f].good === false ? 'bad' : 'good'}`} title={w.plainFormation[f]}>
-              {pv.formation[f]} <span className="cn fs-tag-zh">{w.formation[f].zh}</span>
+          {c.formations.map((f) => {
+            const past = isPastFormation(f, c.period, running)
+            return (
+            <span key={f} className={`fs-form-tag ${past ? 'past' : w.formation[f].good === false ? 'bad' : 'good'}`} title={past ? w.pastFormation(f, years.from, years.to) : w.plainFormation[f]}>
+              {past ? pv.past(pv.formation[f], years.from, years.to) : pv.formation[f]} <span className="cn fs-tag-zh">{w.formation[f].zh}</span>
             </span>
-          ))}
+            )
+          })}
         </p>
       )}
       <div className="fs-home-body">
@@ -353,6 +371,14 @@ function HomeChart({ home, kua, today, onEdit, onDelete }: { home: Home; kua: Ku
         </div>
       </div>
       <p className="small muted">{pv.gridNote}</p>
+      <details className="fs-brings">
+        <summary>{pv.bringsYear(now.year)}</summary>
+        <VisitList overlay={yo} now={running} chart={c} />
+      </details>
+      <details className="fs-brings">
+        <summary>{pv.bringsMonth}</summary>
+        <VisitList overlay={mo} now={running} chart={c} />
+      </details>
     </div>
   )
 }

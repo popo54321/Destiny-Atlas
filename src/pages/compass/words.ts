@@ -57,6 +57,7 @@ const EN: CompassWords = {
   answerTitle: (front, deg) => `Your house faces ${front} (${deg})`,
   answerBack: (back) => `Its back faces ${back}.`,
   moneyLine: (places) => `For the front door, a desk and busy rooms, the best part is the ${places}. Coming and going there helps money and work.`,
+  touchyLine: (places) => `The best part for work and money is the ${places}, but it is touchy. A desk or the front door there is fine; drilling and building work are not.`,
   moneyNone: 'The best luck for money sits in the middle of the house, so keep the middle open and use the next best part for work.',
   restLine: (places) => `For bedrooms and rest, the best part is the ${places}. Something solid and still there, like a tall cupboard, helps too.`,
   restNone: 'The best luck for rest sits in the middle of the house, so sleep in the next best part.',

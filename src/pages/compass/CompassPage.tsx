@@ -4,6 +4,7 @@
 // reading are behind "Why?", and how to hold the phone, front and back, the 24 directions and when
 // the compass reads wrong each fold up. Every reading comes from the Flying Stars art's own code
 // (src/sections/compass/reading.ts).
+import { typedYear } from '../../i18n/thai.ts'
 import { useId, useMemo, useState } from 'react'
 import { useLang, type Lang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
@@ -151,6 +152,7 @@ function FindCard({ stance, setStance, onUse, win }: { stance: Stance; setStance
 function AnswerCard({ a, w, lang, name, onAgain, onSave, saved, go }: { a: HouseAnswer; w: CompassWords; lang: Lang; name: string; onAgain: () => void; onSave: () => void; saved: string | null; go: (tab: string) => void }) {
   const titleId = useId()
   const places = (ps: Palace[]) => w.places(ps.map((p) => palaceName(p, lang)))
+  const busy = a.money.filter((p) => !a.touchy.includes(p))
   return (
     <section className="card compass-answer" aria-labelledby={titleId}>
       <h3 id={titleId}>🧭 {w.answerTitle(a.facing.dir, deg(a.facingDeg))}</h3>
@@ -161,7 +163,9 @@ function AnswerCard({ a, w, lang, name, onAgain, onSave, saved, go }: { a: House
         </span>
       </p>
       <ul className="compass-lines">
-        <li>{a.money.length ? w.moneyLine(places(a.money)) : w.moneyNone}</li>
+        {busy.length > 0 && <li>{w.moneyLine(places(busy))}</li>}
+        {a.touchy.length > 0 && <li>{w.touchyLine(places(a.touchy))}</li>}
+        {a.money.length === 0 && <li>{w.moneyNone}</li>}
         <li>{a.rest.length ? w.restLine(places(a.rest)) : w.restNone}</li>
         {a.quiet.length > 0 && <li>{w.quietLine(places(a.quiet))}</li>}
       </ul>
@@ -258,8 +262,7 @@ export default function CompassPage({ go, win }: TabProps & { win?: CompassWindo
   const [yearText, setYearText] = useState('')
   const [facing, setFacing] = useState<number | null>(null)
   const [saved, setSaved] = useState<string | null>(null)
-  const yearNum = Number(yearText)
-  const year = yearText.length === 4 && yearNum > 1000 && yearNum < 3000 ? yearNum : null
+  const year = typedYear(yearText)
   const per = periodFor(year)
   const answer = useMemo(() => (facing === null ? null : houseAnswer(facing, per.period, lang, chart ?? null, year)), [facing, per.period, lang, chart, year])
   const sections = useMemo(() => (answer ? houseSections(answer, w.homeName, lang, chart ?? null) : []), [answer, w.homeName, lang, chart])

@@ -32,7 +32,15 @@ export const PLAIN_FORMATION: Record<FormationId, string> = {
   heShiCouple: 'The home is linked as one, with its health side and money side working as partners.',
 }
 
+/** The same four patterns once their 20 years are over: what follows "From 2004 to 2023 ". */
+export const PLAIN_FORMATION_THEN: Partial<Record<FormationId, string>> = {
+  wangShanWangXiang: 'this was the best layout a home could have, good for both health and money',
+  shangShanXiaShui: 'this layout was the wrong way round, which was said to strain health and money',
+  shuangXingDaoXiang: 'money luck gathered at the front of this home',
+  shuangXingDaoZuo: 'luck for health and relationships gathered at the back of this home',
+}
+
 export const PLAIN_NOTES = [
-  'This follows the most widely taught modern method. Your personal directions never change, but the home’s yearly picture shifts on about 4 February, and the monthly one around the 4th to 8th of each month.',
+  'This follows the most widely taught modern method. Which rooms are strong depends on the building and on the 20 years we are in now. Your personal directions never change, but the home’s yearly picture shifts on about 4 February, and the monthly one around the 4th to 8th of each month.',
   'Nothing needs buying: moving a bed, a desk or a noisy appliance usually does more than any object.',
 ]
