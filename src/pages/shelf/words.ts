@@ -14,6 +14,12 @@ const EN: ShelfWords = {
   count: (n) => (n === 1 ? '1 entry so far' : `${n} entries so far`),
   cowAlt: 'The cow, waiting for this page to be filled in',
   filterTitle: 'Choose what to show',
+  didYouMean: (words) => `Did you mean “${words}”?`,
+  notFound: (query) => `Nothing here about “${query}”.`,
+  notFoundTip: 'Try one simple word, such as the animal or the thing you saw.',
+  closest: 'The closest we have',
+  common: 'People often look up',
+  outsideFilter: 'These match your search but not the filter you chose.',
 }
 
 export const SHELF_WORDS = { en: EN, th: TH }

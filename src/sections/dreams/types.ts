@@ -2,7 +2,7 @@
 import type { Both, Entry, Source } from '../content.types.ts'
 
 /** The groups a dream sits in, in the order of the filter. */
-export const DREAM_THEMES = ['animals', 'people', 'body', 'spirit', 'home', 'nature', 'money'] as const
+export const DREAM_THEMES = ['animals', 'people', 'danger', 'body', 'travel', 'spirit', 'home', 'nature', 'money'] as const
 export type DreamTheme = (typeof DREAM_THEMES)[number]
 
 /** The lucky numbers one Thai page gives for a dream, with where they come from. */
