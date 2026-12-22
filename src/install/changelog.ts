@@ -12,6 +12,25 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Reminders, pictures to share and a lucky wallpaper',
+      notes: [
+        'New: Reminders for Buddhist holy days, festivals, a good day coming up or the day’s colour, at the time you pick. All of them are off until you turn them on. The Android app reminds you by itself once you install its newest version; anywhere else, save a calendar file with alerts.',
+        'Share as a picture: today, your best days, a match or a dream. Names and birthdays stay off the picture unless you turn them on.',
+        'New: Lucky wallpaper draws a phone background in your own lucky colours.',
+      ],
+    },
+    th: {
+      title: 'แจ้งเตือน แชร์เป็นรูป และวอลเปเปอร์สีมงคล',
+      notes: [
+        'ใหม่: แจ้งเตือนวันพระ เทศกาล วันดีที่ใกล้ถึง หรือสีประจำวัน ตามเวลาที่เลือก ทุกข้อปิดไว้ก่อนจนกว่าจะเปิดเอง แอปบน Android เตือนได้เลยเมื่อติดตั้งเวอร์ชันล่าสุด ส่วนเครื่องอื่นให้บันทึกไฟล์ปฏิทินที่ตั้งเตือนไว้แล้ว',
+        'แชร์เป็นรูปได้ ทั้งดวงวันนี้ วันดี ดวงคู่ และความฝัน ในรูปจะไม่มีชื่อและวันเกิด ถ้าไม่ได้เปิดไว้',
+        'ใหม่: วอลเปเปอร์สีมงคล วาดภาพพื้นหลังมือถือตามสีมงคลของแต่ละคน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'One answer everywhere, and good days you can rely on',
       notes: [
         'Home, Today, Year ahead and Compatibility now give the same answer when you choose one tradition. What to see has a new choice: Thai and Chinese together.',
