@@ -57,7 +57,7 @@ function Timeline({ lp, w, lang }: { lp: LifePeriods; w: LpWords; lang: Lang }) 
         <div className="lp-track" style={{ width }}>
           <div className="lp-axis">
             {ticks.map((y) => (
-              <span key={y} style={{ left: x(y) }}>
+              <span key={y} className={x(y) < 24 ? 'lp-first' : undefined} style={{ left: x(y) }}>
                 {yearIn(y, lang)}
                 <small>{w.age(y - birthYear)}</small>
               </span>
