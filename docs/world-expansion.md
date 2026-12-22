@@ -42,6 +42,7 @@ Update this table in every pull request that belongs to the expansion.
   - Saints' name days get one festival entry. Naples dream numbers get one note. Adinkra signs stay out.
 - **No outside readers.** Po, the same day: "this is just me alone, we don't have any expert reader help checking on this." So the experts are sub-agents, and nobody is to be contacted. The Zoroastrian thirty days and Malagasy vintana, which the culture check would only pass with a reader from the culture, stay on hold. Every new art's page says in plain words where its rules come from.
 - **As many experts per art as possible**, and they also work out where each art goes in the app and in each of its functions.
+- **The look-things-up topics go west too.** Po, the same day, with a picture of the menu: "many of this stuff are only stuck into Asian too. Westward project need to touch these topics too okay?" This is J62, in `docs/world-2026/sections/`.
 - **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J47 and J54 are done.
 
 ## What the app has now
