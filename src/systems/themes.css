@@ -6,7 +6,8 @@
 .art-theme:not(.card) { background: var(--bg); }
 .art-theme h2, .art-theme h3, .art-theme h4 { color: var(--heading, var(--accent)); font-family: var(--heading-font, var(--serif)); }
 /* Gold used as small text needs a darker shade to stay readable. */
-.art-theme .verdict-tag.mixed { color: color-mix(in srgb, var(--gold) 70%, #000); }
+/* One gold for "mixed" in every art: some arts' own second colour is red, which here means hard. */
+.art-theme .verdict-tag.mixed { color: #76530f; }
 
 .group-page { display: grid; gap: 0; }
 .group-head { border-top: 5px solid var(--accent); background: linear-gradient(180deg, var(--bg), var(--card)); }

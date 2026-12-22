@@ -7,6 +7,8 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { BAZI_WORDS, type BaziWords } from './words.ts'
 import { flowNoteFacts, relFacts } from './reading.ts'
 import { stretchIndex } from './luckNow.ts'
+import PeriodCards from '../../core/ui/PeriodCards.tsx'
+import { usePickedInView } from '../../core/ui/pickedInView.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { PLAIN_LUCK, plainFacts } from './plainLuck.ts'
 import { PLAIN_CHART } from './plainChart.ts'
@@ -48,6 +50,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
     [chart, simple, a.strength],
   )
   const [picked, setPicked] = useState<number | null>(null)
+  const yearsRef = usePickedInView<HTMLHeadingElement>(picked)
   const [lang] = useLang()
   const w = pick(BAZI_WORDS, lang)
   const ui = pick(W, lang)
@@ -223,33 +226,38 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
               (The periods run {chart.luck.forward ? 'forward' : 'backward'} through the cycle.)
             </p>
           )}
-          <div className="luck">
-            {chart.luck.pillars.map((l, i) => {
-              const now = currentYear > 0 && i === nowIdx
+          <PeriodCards
+            count={chart.luck.pillars.length}
+            now={currentYear > 0 ? nowIdx : -1}
+            nowLabel={ui.now}
+            picked={picked}
+            onPick={setPicked}
+            hint={ui.showTheTenYears}
+            tone={(i) => `v-${luckAssess[i]?.verdict}`}
+          >
+            {(i) => {
+              const l = chart.luck.pillars[i]
+              const stage = lifeStage(chart.dayMaster.stem, l.branch)
               return (
-                <div
-                  key={l.index}
-                  className={`luck-col v-${luckAssess[i]?.verdict}${now ? ' now' : ''}${picked === i ? ' selected' : ''}`}
-                  onClick={() => setPicked(picked === i ? null : i)}
-                  title={ui.showTheTenYears}
-                >
-                  <div className="small muted">
+                <>
+                  <span className="period-note muted">
                     {l.startYear}–{l.endYear + 1}
-                  </div>
-                  <div className="small">
+                  </span>
+                  <span>
                     {ui.age} {l.startAge}
-                  </div>
-                  <div className="small" title={w.tenGod[l.stemTenGod]}>{pl.godShort[l.stemTenGod]}</div>
-                  <div className={`cn big el-${STEM_INFO[l.stem].element}`}>{l.stem}</div>
-                  <div className={`cn big el-${BRANCH_INFO[l.branch].element}`}>{l.branch}</div>
-                  <div className="small" title={w.tenGod[l.branchTenGod]}>{pl.godShort[l.branchTenGod]}</div>
-                  <div className={`verdict-tag ${luckAssess[i]?.verdict}`}>{luckAssess[i] && w.verdict[luckAssess[i].verdict]}</div>
-                  <div className="small muted" title={lifeStage(chart.dayMaster.stem, l.branch)}>{pl.phase[lifeStage(chart.dayMaster.stem, l.branch)]}</div>
-                  {now && <div className="small now-tag">{ui.now}</div>}
-                </div>
+                  </span>
+                  <span title={w.tenGod[l.stemTenGod]}>{pl.godShort[l.stemTenGod]}</span>
+                  <span className="gz">
+                    <span className={`el-${STEM_INFO[l.stem].element}`}>{l.stem}</span>
+                    <span className={`el-${BRANCH_INFO[l.branch].element}`}>{l.branch}</span>
+                  </span>
+                  <span title={w.tenGod[l.branchTenGod]}>{pl.godShort[l.branchTenGod]}</span>
+                  {luckAssess[i] && <span className={`verdict-tag ${luckAssess[i].verdict}`}>{w.verdict[luckAssess[i].verdict]}</span>}
+                  <span className="period-note muted" title={stage}>{pl.phase[stage]}</span>
+                </>
               )
-            })}
-          </div>
+            }}
+          </PeriodCards>
           <p className="small muted">
             {ui.periodTapHelp}
           </p>
@@ -260,7 +268,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
             const years = flowYears(l.startYear, l.endYear, chart.input.date.year, simple, a.strength)
             return (
               <>
-                <h3>
+                <h3 ref={yearsRef} className="period-years">
                   {ui.yearByYear(l.startYear, l.endYear)}{' '}
                   <span className="small muted">
                     ({ui.yearlyPillarsIn} <span className="cn">{l.stem + l.branch}</span>)

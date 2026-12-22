@@ -37,7 +37,7 @@ const text = (html: string) => html.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]
 /** Every table cell, row heading, strip box and board box in the page. */
 function cells(html: string): string[] {
   const out: string[] = []
-  for (const re of [/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/g, /<button class="zw-cell[^"]*"[^>]*>([\s\S]*?)<\/button>/g, /<div class="saju-cell[^"]*">([\s\S]*?)<\/div><\/div>/g, /<div class="luck-col[^"]*"[^>]*>([\s\S]*?)<\/div><\/div>/g])
+  for (const re of [/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/g, /<button class="zw-cell[^"]*"[^>]*>([\s\S]*?)<\/button>/g, /<button type="button" class="period [^"]*"[^>]*>([\s\S]*?)<\/button>/g])
     for (const m of html.matchAll(re)) out.push(text(m[1]))
   return out.filter(Boolean)
 }
