@@ -293,7 +293,7 @@ function AnswerCard({ m, v, a, b, lang, one, people }: { m: Match; v: Advice; a:
         </p>
       )}
       {/* The whole comparison, with each art's card. */}
-      <AskAi title={ui.compatibility} people={people} />
+      <AskAi whole="all" title={ui.compatibility} people={people} />
     </div>
   )
 }

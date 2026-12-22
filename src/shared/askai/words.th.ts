@@ -4,6 +4,7 @@ const GENDER: Record<string, string> = { male: 'ชาย', female: 'หญิ�
 
 export const TH: AskAiWords = {
   button: 'ถาม AI',
+  buttonWhole: { page: 'ถาม AI ทั้งหน้านี้', all: 'ถาม AI ทั้งหมดนี้' },
   about: (title) => `ถาม AI เรื่อง ${title}`,
   title: 'เอาส่วนนี้ไปถาม AI',
   close: 'ปิด',

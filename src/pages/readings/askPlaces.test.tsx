@@ -45,7 +45,7 @@ function asked(inside: Element = box): { name: string; text: string }[] {
     act(() => b.click())
     const text = document.querySelector('.ask-ai-text')!.textContent!
     act(() => document.querySelector<HTMLButtonElement>('.sheet-done')!.click())
-    return { name: b.getAttribute('aria-label')!.replace('Ask AI about: ', ''), text }
+    return { name: b.getAttribute('aria-label')!.replace(/^Ask AI about(?: the whole page| all of this)?: /, ''), text }
   })
 }
 const find = (all: { name: string; text: string }[], name: string) => {

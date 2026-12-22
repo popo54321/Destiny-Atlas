@@ -1,5 +1,7 @@
 export interface AskAiWords {
   button: string
+  /** For a button that takes several parts at once, each with a button of its own: the whole page, or everything in a list. */
+  buttonWhole: { page: string; all: string }
   /** For screen readers: which part of the page the button is about. */
   about: (title: string) => string
   title: string

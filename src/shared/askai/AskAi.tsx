@@ -21,6 +21,8 @@ interface Props {
   title: string
   /** Who it is about: the person in the header by default. Pass both for a couple, or none for a text about nobody. */
   people?: readonly Person[]
+  /** The button takes parts that have a button of their own too, so it says how much it takes; else two buttons look the same. */
+  whole?: 'page' | 'all'
 }
 
 function Panel({ title, body, within, people }: { title: string; body: string; within: readonly string[]; people: readonly string[] }) {
@@ -50,7 +52,7 @@ function Panel({ title, body, within, people }: { title: string; body: string; w
   )
 }
 
-export function AskAi({ title, people }: Props) {
+export function AskAi({ title, people, whole }: Props) {
   const w = useWords(ASK_AI_WORDS)
   const [lang] = useLang()
   const all = usePeople()
@@ -65,9 +67,9 @@ export function AskAi({ title, people }: Props) {
     setBody({ text: sectionText(part), within })
   }
   return (
-    <div className="ask-ai" ref={at}>
-      <button type="button" className="ask-ai-btn" aria-label={w.about(title)} onClick={open}>
-        <span aria-hidden="true">💬</span> {w.button}
+    <div className={`ask-ai${whole ? ' ask-whole' : ''}`} ref={at}>
+      <button type="button" className="ask-ai-btn" aria-label={whole ? `${w.buttonWhole[whole]}: ${title}` : w.about(title)} onClick={open}>
+        <span aria-hidden="true">💬</span> {whole ? w.buttonWhole[whole] : w.button}
       </button>
       {/* Drawn at the end of the page, so no card or column can cover it. */}
       {body !== null &&

@@ -1349,6 +1349,7 @@ Three roles worked on this: UX and communication together, page by page, then a 
 Po: "I want every page every section about reading have it own export to AI button... just what it is on that section." The code is in `src/shared/askai/`.
 
 - **To add one:** put `data-ask` on the element that is the section and `<AskAi title="…" />` inside it. The button turns that element into text as it stands on the screen (`sectionText.ts`), folded parts included, so the copy and the page never differ. It is in the reader's language. In lists and detail pages, `Part` and `ShelfDetail` (`src/pages/shelf/Shelf.tsx`) take `ask`.
+- **A button that takes parts with buttons of their own** needs `whole="page"` or `whole="all"`, so it says how much it takes and stands apart in the middle. Two buttons that look the same confused Po (#203).
 - **What the text doesn't say itself** (the art, date, purpose, animal, year) goes in `data-ask-in` on an element around it.
 - **Inside a card,** `AskPart` marks a part. A new art view puts its chart cards inside `ChartPart` (`src/reading/ChartPart.tsx`).
 - **To adjust a copy** (the full list is at the top of `sectionText.ts`): `data-no-ask` leaves something out, `data-ask-cols` turns a grid into a table, `data-ask-as="line"` puts a card on one line, `data-ask-keep` keeps a button or hidden part that holds reading text, and `data-ask-say="…"` puts given words in place of an element. Anything told only by a colour or a shape needs words this way.

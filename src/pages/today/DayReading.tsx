@@ -252,7 +252,7 @@ export function DayReading({ iso: day, head, after, wide = false, askAll = false
           {luck}
         </>
       )}
-      {arts.length > 0 && <AskAi title={live ? `${pickWords(W).today}: ${longDate(iso)}` : longDate(iso)} />}
+      {arts.length > 0 && <AskAi whole={askAll ? 'all' : 'page'} title={live ? `${pickWords(W).today}: ${longDate(iso)}` : longDate(iso)} />}
     </div>
   )
 }

@@ -285,7 +285,7 @@ export default function ChongPage({ go }: TabProps) {
       <Fold title={w.whichTitle} eager>
         <Lines items={[...w.which]} />
       </Fold>
-      <AskAi title={w.title} people={mine ? undefined : []} />
+      <AskAi whole="page" title={w.title} people={mine ? undefined : []} />
       <Fold title={words.sources}>
         <Sources sources={CHONG_SOURCES} />
       </Fold>

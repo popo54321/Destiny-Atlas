@@ -12,6 +12,23 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Tidier buttons',
+      notes: [
+        'Where a page had two “Ask AI” buttons that looked the same, the one that takes everything now says so.',
+        'On a phone, buttons that stand under each other are the same width, and lucky numbers line up with their colours.',
+      ],
+    },
+    th: {
+      title: 'จัดปุ่มให้ดูง่ายขึ้น',
+      notes: [
+        'หน้าที่มีปุ่ม “ถาม AI” หน้าตาเหมือนกันสองปุ่ม ตอนนี้ปุ่มที่เอาไปทั้งหน้าจะเขียนบอกไว้',
+        'บนมือถือ ปุ่มที่เรียงต่อกันกว้างเท่ากันแล้ว และเลขมงคลอยู่แนวเดียวกับชื่อสี',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'When to leave the house, and more old Thai customs',
       notes: [
         'Home and Today now say when to set out, from an old Thai table that goes by the weekday and the clock. Good days says it too for trips, a new car and meeting someone. It doesn’t change any rating.',

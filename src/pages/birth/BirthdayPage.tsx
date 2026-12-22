@@ -208,7 +208,7 @@ export default function BirthdayPage({ go }: TabProps) {
           {w.toChong}
         </button>
       </p>
-      <AskAi title={w.title} people={people} />
+      <AskAi whole="page" title={w.title} people={people} />
       <Fold title={words.sources}>
         <Sources sources={[...DAY_SOURCES, ...CHEDI_SOURCES, ...LADY_SOURCES]} />
       </Fold>
