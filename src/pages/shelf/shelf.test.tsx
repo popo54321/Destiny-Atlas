@@ -143,12 +143,22 @@ describe('Charms', () => {
   })
   it('says when the chosen tradition gives no colours or wrist custom', () => {
     savePeople()
-    localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:korean', combine: false, chosen: true }))
-    _resetLensCache()
-    show(<CharmsPage />)
-    click('Make a bracelet')
-    expect(box.textContent).toContain('None of the traditions you chose gives lucky colours')
-    expect(box.textContent).toContain('No source we could open says which wrist Korean custom prefers')
+    const open = (lens: string) => {
+      localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: false, chosen: true }))
+      _resetLensCache()
+      show(<CharmsPage />)
+      click('Make a bracelet')
+      return box.textContent
+    }
+    // Zi Wei has no colours of its own.
+    expect(open('art:ziwei')).toContain('None of the traditions you chose gives lucky colours')
+    expect(box.querySelectorAll('.bead-ring .bead').length).toBeGreaterThan(0)
+    act(() => root?.unmount())
+    box.remove()
+    // Korea has colours since J89, but still no custom for the wrist.
+    const korean = open('culture:korean')
+    expect(korean).not.toContain('None of the traditions you chose gives lucky colours')
+    expect(korean).toContain('No source we could open says which wrist Korean custom prefers')
     expect(box.querySelectorAll('.bead-ring .bead').length).toBeGreaterThan(0)
     _resetLensCache()
   })

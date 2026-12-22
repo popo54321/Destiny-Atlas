@@ -12,11 +12,11 @@ import { filterStones } from '../pages/charms/filters.ts'
 import { filterCharms } from '../pages/charms/finder.ts'
 import { BOOK_ORDER, sortBooks } from '../pages/dreams/books.tsx'
 import { festivalsOf } from '../pages/festivals/list.ts'
-import { filterTips, shownTraditions } from '../pages/house/filters.ts'
+import { filterTips, shownTraditions, startTraditions, thinFirst } from '../pages/house/filters.ts'
 import { filterPlaces } from '../pages/pray/filters.ts'
 import { filterSigns, orderedReadings, signTraditions } from '../pages/signs/filters.ts'
 import { holyToday } from '../pages/today/holyToday.ts'
-import { _resetLensCache, inFilter, lensCultures, setLens, startFilter, type Lens } from '../shared/lens/lens.ts'
+import { _resetLensCache, inFilter, isWide, lensCultures, setLens, startFilter, type Lens } from '../shared/lens/lens.ts'
 import { CHARMS, CHARM_ORIGINS } from './charms/charmList.ts'
 import { STONES } from './charms/data.ts'
 import { STONE_ORIGINS } from './charms/traditions.ts'
@@ -43,7 +43,7 @@ function shown(lens: Lens): string[] {
     `stones: ${ids(filterStones(STONES, null, null, startFilter(STONE_ORIGINS)))}`,
     `signs: ${signs.map((s) => `${s.id}(${orderedReadings(s, signFilter).map((r) => r.tradition).join(',')})`).join(' ')}`,
     `undo: ${ids(UNDO_WAYS.filter((u) => inFilter(signFilter, u.tradition)))}`,
-    `house: ${ids(filterTips(TIPS.filter((t) => house.includes(t.tradition)), startFilter(house), null))}`,
+    `house: ${ids(filterTips(thinFirst(TIPS.filter((t) => house.includes(t.tradition)), isWide(lens) ? [] : lensCultures(lens)), startFilter(startTraditions(house)), null))}`,
     `festivals: ${ids(festivalsOf(FESTIVALS, 2027, { culture: startFilter(FESTIVAL_ORIGINS) }).map((x) => x.f))}`,
     `dream books: ${renderToStaticMarkup(createElement(Fragment, null, books)).replace(/<details.*?<\/summary>/, ' [folded:').replace('</details>', ']').replace(/<\/i>/g, ' ').replace(/<i>/g, '')}`,
   ]

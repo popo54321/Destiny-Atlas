@@ -2,7 +2,8 @@
 // coming up, and the date labels. No React, so the tests can call it directly.
 import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
 import { datesOf, type FestivalDate } from '../../sections/festivals/dates.ts'
-import type { Festival, Kind } from '../../sections/festivals/types.ts'
+import type { Both } from '../../sections/content.types.ts'
+import type { AboutThen, Festival, Kind } from '../../sections/festivals/types.ts'
 import { daysBetween, kindOf, lastDay, mainDay } from '../../sections/festivals/upcoming.ts'
 import { addDays, isoOf, type YMD } from '../../core/time/date.ts'
 import { shownWith, type OriginId } from '../../systems/regions.ts'
@@ -13,8 +14,10 @@ export interface Dated {
   f: Festival
   /** The date the card shows: the first of the year, or the next one still to come. */
   date: FestivalDate
-  /** Every date in the year. */
+  /** Every date in the year. Empty for one that has only an "about" (J101): `date` then only gives its place in the list. */
   all: FestivalDate[]
+  /** What to print in place of the date: "About the start of October". */
+  about?: Both
 }
 
 /** True when the festival's last day is before `today`. */
@@ -30,7 +33,7 @@ export interface Pick {
  * `today`, a day that comes several times a year stands at the next one still to come.
  */
 export function festivalsOf(list: readonly Festival[], year: number, by: Pick = {}, today?: YMD): Dated[] {
-  return inOrder(list, by, (f) => datesOf(f, year), today)
+  return inOrder(list, by, (f) => datesOf(f, year), () => year, today)
 }
 
 /**
@@ -46,15 +49,19 @@ export function yearAhead(list: readonly Festival[], today: YMD, by: Pick = {}):
     const within = all.filter((d) => daysBetween(d.start, end) > 0)
     return within.length ? within : (all.length ? all : from([today.year + 2])).slice(0, 1)
   }
-  return inOrder(list, by, ahead, today)
+  // One with no exact day ahead stands at its time of year: this year's while that lasts, unless this year's day was known and is over.
+  const aboutYear = (f: Festival) => (isOver(aboutDate(f.about!, today.year), today) || datesOf(f, today.year).length ? today.year + 1 : today.year)
+  return inOrder(list, by, ahead, aboutYear, today)
 }
 
-function inOrder(list: readonly Festival[], { culture, kind }: Pick, dates: (f: Festival) => FestivalDate[], today?: YMD): Dated[] {
+const aboutDate = ({ from, to }: AboutThen, year: number): FestivalDate => ({ start: { year, month: from[0], day: from[1] }, end: { year, month: to[0], day: to[1] } })
+
+function inOrder(list: readonly Festival[], { culture, kind }: Pick, dates: (f: Festival) => FestivalDate[], aboutYear: (f: Festival) => number, today?: YMD): Dated[] {
   return list
     .filter((f) => inFilter(culture ?? null, shownWith(f)) && (!kind || kindOf(f) === kind))
     .map((f) => ({ f, all: dates(f) }))
-    .filter((x) => x.all.length > 0)
-    .map(({ f, all }) => ({ f, all, date: (today && all.find((d) => !isOver(d, today))) ?? all[0] }))
+    .filter((x) => x.all.length > 0 || x.f.about)
+    .map(({ f, all }) => (all.length ? { f, all, date: (today && all.find((d) => !isOver(d, today))) ?? all[0] } : { f, all, date: aboutDate(f.about!, aboutYear(f)), about: f.about!.says }))
     .sort((a, b) => isoOf(a.date.start).localeCompare(isoOf(b.date.start)) || list.indexOf(a.f) - list.indexOf(b.f))
 }
 

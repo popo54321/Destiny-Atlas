@@ -19,3 +19,16 @@ export const tipFor = (t: HouseTip, shown: readonly OriginId[]): boolean => show
 
 /** Whose tips the page can show: Thai custom and feng shui always, Indian Vastu and Japanese home lore only when the choice of what to see includes them. */
 export const shownTraditions = (cultures: readonly string[]): OriginId[] => HOUSE_ORIGINS.filter((t) => t === 'thai' || t === 'chinese' || cultures.includes(t))
+
+/** A people with fewer of the app's own tips than this is no page of its own: Korea has one (J103). */
+const ENOUGH = 3
+const THIN = HOUSE_ORIGINS.filter((o) => TIPS.filter((t) => t.tradition === o).length < ENOUGH)
+
+/** The traditions the page may open on. Someone who follows Korea opens on Thai custom and feng shui, as before, with the Korean tip on top. */
+export const startTraditions = (traditions: readonly OriginId[]): OriginId[] => traditions.filter((o) => !THIN.includes(o))
+
+/** Puts the tips of a people with few of them first, for someone who follows that people. */
+export const thinFirst = (tips: readonly HouseTip[], cultures: readonly string[]): HouseTip[] => {
+  const mine = (t: HouseTip) => THIN.includes(t.tradition) && cultures.includes(t.tradition)
+  return [...tips.filter(mine), ...tips.filter((t) => !mine(t))]
+}

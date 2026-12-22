@@ -3,6 +3,7 @@
 // Korean terms (손 없는 날, 12직, 삼재, 윤달, 시) stay in Hangul.
 import { ANIMAL, GOD_TH } from '../../calendar/gooddays/hours.th.ts'
 import { HOLIDAY_TH, OFFICER_TH } from './almanac.th.ts'
+import type { AgeDay } from './ageDays.ts'
 import { SI_KO, type SajuGdWords } from './goodDaysWords.ts'
 
 /** The twelve animals in branch order, as Thai names them. */
@@ -11,6 +12,14 @@ export const ANIMAL_LIST = Object.values(ANIMAL)
 export const SON_DIR: Record<string, string> = { east: 'ตะวันออก', south: 'ใต้', west: 'ตะวันตก', north: 'เหนือ', none: 'กลาง' }
 /** A 12직 officer: "12직 성 成 (สำเร็จ)". */
 export const ko = (o: { ko: string; hanja: string }) => `12직 ${o.ko} ${o.hanja} (${OFFICER_TH[o.ko]?.name ?? o.hanja})`
+const AGE_DAY: Partial<Record<AgeDay, string>> = {
+  생기: 'ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน',
+  천의: 'ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน',
+  복덕: 'ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง',
+  화해: 'ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น',
+  절명: 'ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน',
+}
+export const ageDayText = (k: AgeDay): string => AGE_DAY[k] ?? ''
 const holiday = (h: { ko: string }) => (HOLIDAY_TH[h.ko] ? `${h.ko} ${HOLIDAY_TH[h.ko]}` : h.ko)
 
 export const SAJU_GD_TH: SajuGdWords = {
@@ -35,6 +44,7 @@ export const SAJU_GD_TH: SajuGdWords = {
   holidayClosed: (h) => `${holiday(h)}: วันหยุดราชการของเกาหลี หน่วยงานปิด`,
   holidayFamily: (h) => `${holiday(h)}: วันรวมญาติ ไม่ใช้จัดงานแต่งหรือย้ายบ้าน`,
   holidayRite: (h) => `${holiday(h)}: วันประกอบพิธีตามประเพณี`,
+  ageDay: (k) => `생기복덕 (วันดีตามอายุ) ${k}일 ${ageDayText(k)}`,
   slotsNote: (shift, person) =>
     `시 (ยาม) ทั้งสิบสองของวันนับตามเวลาสุริยะของที่นี่${shift ? ` จึงเริ่ม${shift > 0 ? 'ช้า' : 'เร็ว'}กว่าปกติ ${Math.abs(shift)} นาที` : ''} (ที่โซลเลื่อน 30 นาที) ดูจาก 황도시 (ยามดี) 흑도시 (ยามไม่ดี) 귀인시 ของก้านวัน และการชง${person ? 'กับวันและดวงของคุณ' : 'กับวัน'}`,
   god: (g) => `${g.yellow ? '황도시' : '흑도시'} ${g.ko} ${g.hanja}${GOD_TH[g.hanja] ? ` (${GOD_TH[g.hanja]})` : ''}`,

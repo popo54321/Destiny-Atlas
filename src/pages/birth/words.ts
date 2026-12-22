@@ -74,7 +74,7 @@ const EN: BirthWords = {
     toChong: 'Clash year',
     toAges: 'Unlucky ages',
     title: 'Unlucky ages',
-    intro: 'Thailand and Japan both have ages when people slow down, make merit or visit a shrine, and get a check-up.',
+    intro: 'Thailand, Japan and many other places have ages when people slow down, make merit or visit a shrine, and get a check-up.',
     calm: 'It is a reminder to look after yourself. Nothing has to happen, and plenty of people have a good year at these ages.',
     noBirth: 'Add your birth date to see which years are yours.',
     thaiTitle: 'Thailand: going on 25',
@@ -104,7 +104,7 @@ const EN: BirthWords = {
     varies: 'Shrines differ on the ages, so go by the list at the one you visit.',
     whichAges: 'All the ages',
     doTitle: 'What people do',
-    notInChoice: 'Unlucky ages are a Thai and Japanese custom, so they are outside what you chose to see.',
+    notInChoice: 'The Thai and Japanese ages are outside what you chose to see.',
     showBoth: 'Show them',
   },
   day: {

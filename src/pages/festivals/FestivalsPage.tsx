@@ -121,7 +121,13 @@ function Dates({ f, dates, year }: { f: Festival; dates: readonly FestivalDate[]
         })}
       </ul>
     )
-  return dates.length ? <ul className="festival-dates">{dates.map(line)}</ul> : <p>{w.noDate}</p>
+  return dates.length ? <ul className="festival-dates">{dates.map(line)}</ul> : f.about ? (
+    <p>
+      <strong>{pick(f.about.says, lang)}</strong>
+    </p>
+  ) : (
+    <p>{w.noDate}</p>
+  )
 }
 
 function FestivalDetail({ f, year, onBack, go }: { f: Festival; year: number; onBack: () => void; go: (tab: string) => void }) {
@@ -141,6 +147,7 @@ function FestivalDetail({ f, year, onBack, go }: { f: Festival; year: number; on
       <Part title={w.when}>
         <Dates f={f} dates={dates} year={year} />
         <p>{t(f.when)}</p>
+        {!dates.length && f.about && <p className="small muted">{w.aboutNote}</p>}
         {later.length > 0 && (
           <p className="small muted">
             {w.laterYears}: {later.map((x) => `${w.yearName(x.y)}: ${x.d.map((d) => dateLabel(d, w)).join(', ')}`).join(' · ')}
@@ -237,14 +244,14 @@ export default function FestivalsPage({ go }: TabProps) {
   // What is still to come first, then the monthly days, then what is over, folded up.
   const yearly = list.filter((x) => kindOf(x.f) !== 'monthly')
   const monthly = list.filter((x) => kindOf(x.f) === 'monthly')
-  const past = thisYear ? festivalsOf(all, year, { culture, kind }).filter((x) => kindOf(x.f) !== 'monthly' && x.all.every((d) => isOver(d, today))) : []
-  const card = ({ f, date }: Dated) => (
+  const past = thisYear ? festivalsOf(all, year, { culture, kind }).filter((x) => kindOf(x.f) !== 'monthly' && !x.about && x.all.every((d) => isOver(d, today))) : []
+  const card = ({ f, date, about }: Dated) => (
     <ShelfCard
       key={f.id}
       title={`${iconOf(f.origins[0])} ${t(f.names)}`}
-      sub={dateLabel(date, w, true)}
+      sub={about ? t(about) : dateLabel(date, w, true)}
       text={t(f.whatFor)}
-      tags={[...f.origins.map((o) => w.cultures[o]), ...(kindOf(f) === 'festival' ? [] : [w.kinds[kindOf(f)]]), ...(isOver(date, today) ? [w.passed] : [])]}
+      tags={[...f.origins.map((o) => w.cultures[o]), ...(kindOf(f) === 'festival' ? [] : [w.kinds[kindOf(f)]]), ...(!about && isOver(date, today) ? [w.passed] : [])]}
       onOpen={() => {
         // A card from the start of next year opens on that year.
         setYear(date.start.year)

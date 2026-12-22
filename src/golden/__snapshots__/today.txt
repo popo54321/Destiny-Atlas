@@ -2210,6 +2210,54 @@ colours:
     }
   },
   {
+    "art": "saju",
+    "basis": {
+      "en": "The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.",
+      "th": "ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู"
+    },
+    "lead": {
+      "en": "Today already brings Water. Add Wood, which helps you most, with what you wear.",
+      "th": "วันนี้มีธาตุน้ำอยู่แล้ว ใส่สีของธาตุไม้ซึ่งช่วยคุณมากที่สุดเพิ่มเข้าไป"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          {
+            "hex": "#2c7a7b",
+            "name": {
+              "en": "teal",
+              "th": "เขียวอมฟ้า"
+            }
+          }
+        ],
+        "numbers": [
+          3,
+          8
+        ],
+        "occasion": {
+          "en": "Wear today",
+          "th": "ควรใส่วันนี้"
+        },
+        "why": {
+          "en": "the colours of Wood",
+          "th": "สีของธาตุไม้"
+        }
+      }
+    ],
+    "term": "일진",
+    "title": {
+      "en": "Korean colour for today",
+      "th": "สีแบบเกาหลีวันนี้"
+    }
+  },
+  {
     "art": "vedic",
     "basis": {
       "en": "Today is the day of Mars (Mangala). In your Indian chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
@@ -4636,6 +4684,54 @@ colours:
     }
   },
   {
+    "art": "saju",
+    "basis": {
+      "en": "The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.",
+      "th": "ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู"
+    },
+    "lead": {
+      "en": "Today already brings Water. Add Wood, which helps you most, with what you wear.",
+      "th": "วันนี้มีธาตุน้ำอยู่แล้ว ใส่สีของธาตุไม้ซึ่งช่วยคุณมากที่สุดเพิ่มเข้าไป"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          {
+            "hex": "#2c7a7b",
+            "name": {
+              "en": "teal",
+              "th": "เขียวอมฟ้า"
+            }
+          }
+        ],
+        "numbers": [
+          3,
+          8
+        ],
+        "occasion": {
+          "en": "Wear today",
+          "th": "ควรใส่วันนี้"
+        },
+        "why": {
+          "en": "the colours of Wood",
+          "th": "สีของธาตุไม้"
+        }
+      }
+    ],
+    "term": "일진",
+    "title": {
+      "en": "Korean colour for today",
+      "th": "สีแบบเกาหลีวันนี้"
+    }
+  },
+  {
     "art": "vedic",
     "basis": {
       "en": "Today is the day of Mars (Mangala). In your Indian chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
@@ -6975,6 +7071,54 @@ colours:
     "title": {
       "en": "Chinese colour for today",
       "th": "สีตามธาตุจีนวันนี้"
+    }
+  },
+  {
+    "art": "saju",
+    "basis": {
+      "en": "The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.",
+      "th": "ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู"
+    },
+    "lead": {
+      "en": "Today already brings Water. Add Wood, which helps you most, with what you wear.",
+      "th": "วันนี้มีธาตุน้ำอยู่แล้ว ใส่สีของธาตุไม้ซึ่งช่วยคุณมากที่สุดเพิ่มเข้าไป"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          {
+            "hex": "#2c7a7b",
+            "name": {
+              "en": "teal",
+              "th": "เขียวอมฟ้า"
+            }
+          }
+        ],
+        "numbers": [
+          3,
+          8
+        ],
+        "occasion": {
+          "en": "Wear today",
+          "th": "ควรใส่วันนี้"
+        },
+        "why": {
+          "en": "the colours of Wood",
+          "th": "สีของธาตุไม้"
+        }
+      }
+    ],
+    "term": "일진",
+    "title": {
+      "en": "Korean colour for today",
+      "th": "สีแบบเกาหลีวันนี้"
     }
   },
   {
@@ -9425,6 +9569,54 @@ colours:
     }
   },
   {
+    "art": "saju",
+    "basis": {
+      "en": "The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.",
+      "th": "ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู"
+    },
+    "lead": {
+      "en": "Today already brings Water. Add Wood, which helps you most, with what you wear.",
+      "th": "วันนี้มีธาตุน้ำอยู่แล้ว ใส่สีของธาตุไม้ซึ่งช่วยคุณมากที่สุดเพิ่มเข้าไป"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          {
+            "hex": "#2c7a7b",
+            "name": {
+              "en": "teal",
+              "th": "เขียวอมฟ้า"
+            }
+          }
+        ],
+        "numbers": [
+          3,
+          8
+        ],
+        "occasion": {
+          "en": "Wear today",
+          "th": "ควรใส่วันนี้"
+        },
+        "why": {
+          "en": "the colours of Wood",
+          "th": "สีของธาตุไม้"
+        }
+      }
+    ],
+    "term": "일진",
+    "title": {
+      "en": "Korean colour for today",
+      "th": "สีแบบเกาหลีวันนี้"
+    }
+  },
+  {
     "art": "vedic",
     "basis": {
       "en": "Today is the day of Mars (Mangala). In your Indian chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.",
@@ -11718,6 +11910,54 @@ colours:
     "title": {
       "en": "Chinese colour for today",
       "th": "สีตามธาตุจีนวันนี้"
+    }
+  },
+  {
+    "art": "saju",
+    "basis": {
+      "en": "The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.",
+      "th": "ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู"
+    },
+    "lead": {
+      "en": "Today already brings Water. Add Wood, which helps you most, with what you wear.",
+      "th": "วันนี้มีธาตุน้ำอยู่แล้ว ใส่สีของธาตุไม้ซึ่งช่วยคุณมากที่สุดเพิ่มเข้าไป"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          {
+            "hex": "#2c7a7b",
+            "name": {
+              "en": "teal",
+              "th": "เขียวอมฟ้า"
+            }
+          }
+        ],
+        "numbers": [
+          3,
+          8
+        ],
+        "occasion": {
+          "en": "Wear today",
+          "th": "ควรใส่วันนี้"
+        },
+        "why": {
+          "en": "the colours of Wood",
+          "th": "สีของธาตุไม้"
+        }
+      }
+    ],
+    "term": "일진",
+    "title": {
+      "en": "Korean colour for today",
+      "th": "สีแบบเกาหลีวันนี้"
     }
   },
   {
@@ -14180,6 +14420,54 @@ colours:
     }
   },
   {
+    "art": "saju",
+    "basis": {
+      "en": "The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.",
+      "th": "ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู"
+    },
+    "lead": {
+      "en": "Today already brings Water. Add Wood, which helps you most, with what you wear.",
+      "th": "วันนี้มีธาตุน้ำอยู่แล้ว ใส่สีของธาตุไม้ซึ่งช่วยคุณมากที่สุดเพิ่มเข้าไป"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          {
+            "hex": "#2c7a7b",
+            "name": {
+              "en": "teal",
+              "th": "เขียวอมฟ้า"
+            }
+          }
+        ],
+        "numbers": [
+          3,
+          8
+        ],
+        "occasion": {
+          "en": "Wear today",
+          "th": "ควรใส่วันนี้"
+        },
+        "why": {
+          "en": "the colours of Wood",
+          "th": "สีของธาตุไม้"
+        }
+      }
+    ],
+    "term": "일진",
+    "title": {
+      "en": "Korean colour for today",
+      "th": "สีแบบเกาหลีวันนี้"
+    }
+  },
+  {
     "art": "vedic",
     "basis": {
       "en": "Today is the day of Mars (Mangala). In your Indian chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side.",
@@ -16332,6 +16620,61 @@ colours:
     "title": {
       "en": "Chinese colour for today",
       "th": "สีตามธาตุจีนวันนี้"
+    }
+  },
+  {
+    "art": "saju",
+    "basis": {
+      "en": "The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.",
+      "th": "ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู"
+    },
+    "lead": {
+      "en": "Today already brings Water, which helps you most. Add Metal with what you wear.",
+      "th": "วันนี้มีธาตุน้ำซึ่งช่วยคุณมากที่สุดอยู่แล้ว ใส่สีของธาตุทองเพิ่มเข้าไป"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#f4f1ea",
+            "name": {
+              "en": "white",
+              "th": "ขาว"
+            }
+          },
+          {
+            "hex": "#c9a43b",
+            "name": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          {
+            "hex": "#b8bcc4",
+            "name": {
+              "en": "silver",
+              "th": "เงิน"
+            }
+          }
+        ],
+        "numbers": [
+          4,
+          9
+        ],
+        "occasion": {
+          "en": "Wear today",
+          "th": "ควรใส่วันนี้"
+        },
+        "why": {
+          "en": "the colours of Metal",
+          "th": "สีของธาตุทอง"
+        }
+      }
+    ],
+    "term": "일진",
+    "title": {
+      "en": "Korean colour for today",
+      "th": "สีแบบเกาหลีวันนี้"
     }
   },
   {
@@ -18619,6 +18962,61 @@ colours:
     "title": {
       "en": "Chinese colour for today",
       "th": "สีตามธาตุจีนวันนี้"
+    }
+  },
+  {
+    "art": "saju",
+    "basis": {
+      "en": "The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.",
+      "th": "ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู"
+    },
+    "lead": {
+      "en": "Today already brings Water, which helps you most. Add Metal with what you wear.",
+      "th": "วันนี้มีธาตุน้ำซึ่งช่วยคุณมากที่สุดอยู่แล้ว ใส่สีของธาตุทองเพิ่มเข้าไป"
+    },
+    "rows": [
+      {
+        "colours": [
+          {
+            "hex": "#f4f1ea",
+            "name": {
+              "en": "white",
+              "th": "ขาว"
+            }
+          },
+          {
+            "hex": "#c9a43b",
+            "name": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          {
+            "hex": "#b8bcc4",
+            "name": {
+              "en": "silver",
+              "th": "เงิน"
+            }
+          }
+        ],
+        "numbers": [
+          4,
+          9
+        ],
+        "occasion": {
+          "en": "Wear today",
+          "th": "ควรใส่วันนี้"
+        },
+        "why": {
+          "en": "the colours of Metal",
+          "th": "สีของธาตุทอง"
+        }
+      }
+    ],
+    "term": "일진",
+    "title": {
+      "en": "Korean colour for today",
+      "th": "สีแบบเกาหลีวันนี้"
     }
   },
   {

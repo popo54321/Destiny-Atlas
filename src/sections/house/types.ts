@@ -7,9 +7,9 @@ import type { OriginId } from '../../systems/regions.ts'
  * Thai topics first (the spirit house, the Buddha shelf, which way the house
  * faces, sleeping, building, moving in, stairs, trees), then the three things
  * Chinese books call the heart of a home (門 the door, 主 the bedroom, 灶 the
- * stove), then the toilet and the plot. A topic can hold tips from several traditions.
+ * stove), then the toilet and the plot, and last welcoming guests (J103). A topic can hold tips from several traditions.
  */
-export const HOUSE_TOPICS = ['spirit-house', 'shrine', 'facing', 'sleeping', 'building', 'moving', 'stairs', 'trees', 'door', 'bedroom', 'kitchen', 'toilet', 'plot'] as const
+export const HOUSE_TOPICS = ['spirit-house', 'shrine', 'facing', 'sleeping', 'building', 'moving', 'stairs', 'trees', 'door', 'bedroom', 'kitchen', 'toilet', 'plot', 'guests'] as const
 export type HouseTopic = (typeof HOUSE_TOPICS)[number]
 
 /** One belief about the home, with what to do about it. */

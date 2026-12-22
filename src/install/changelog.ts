@@ -12,6 +12,105 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Your birthday and your age around the world',
+      notes: [
+        'Your birthday now shows what goes with your day or month elsewhere: your animal in Burma, your birthstone, your birth flower and the flower of your month in China.',
+        'The clash-year page has ages to take care in China, Korea, Vietnam, Tibet, Kazakhstan, Rome and Greece. They are in a fold, so your own answer still comes first.',
+        'At the bottom of that page are ages people celebrate, such as 60 and 77, with the date of your next one.',
+        'Seen the Japanese ranking of 366 birthdays? Your birthday explains where it comes from.',
+      ],
+    },
+    th: {
+      title: 'วันเกิดและอายุของคุณ ที่อื่นเชื่อว่าอย่างไร',
+      notes: [
+        'หน้าพระประจำวันเกิดมีความเชื่อของที่อื่นแล้ว ทั้งสัตว์ประจำวันเกิดแบบพม่า อัญมณีและดอกไม้ประจำเดือนเกิด และดอกไม้ประจำเดือนของจีน',
+        'หน้าปีชงและเบญจเพสมีอายุที่ควรดูแลตัวเองของจีน เกาหลี เวียดนาม ทิเบต คาซัคสถาน โรมัน และกรีก พับเก็บไว้ คำตอบของคุณยังขึ้นก่อนเหมือนเดิม',
+        'ท้ายหน้านั้นมีอายุที่ฉลองกันทั่วโลก เช่น 60 และ 77 พร้อมบอกว่าอายุต่อไปของคุณคือวันไหน',
+        'เคยเห็นอันดับวันเกิดดวงดีของญี่ปุ่นทั้ง 366 วันไหม หน้าพระประจำวันเกิดบอกไว้ว่ามาจากไหน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Festivals from around the world',
+      notes: [
+        'Festivals and offerings has 69 more festivals, from the Burmese New Year to Mexico’s Day of the Dead. They are folded by region at the end of the list. Each says what it is for, what people do and an easy way to join in.',
+        'Want one people’s festivals on your Today page and in your reminders? Open a festival and press the button at the end to always show its customs.',
+        'Some festivals have no exact day yet. They say “about” when, and stay out of reminders.',
+      ],
+    },
+    th: {
+      title: 'เทศกาลจากทั่วโลก',
+      notes: [
+        'หน้าเทศกาลและของไหว้มีเทศกาลเพิ่มอีก 69 งาน ตั้งแต่สงกรานต์พม่าไปจนถึงวันแห่งคนตายของเม็กซิโก พับไว้ตามภูมิภาคท้ายรายการ แต่ละงานบอกว่าเป็นวันอะไร ทำอะไรกัน และเริ่มแบบง่ายๆ ได้ยังไง',
+        'อยากเห็นเทศกาลของชาติไหนในหน้าวันนี้และในการเตือน เปิดเทศกาลนั้นแล้วกดปุ่มท้ายหน้าเพื่อให้แสดงเสมอ',
+        'บางเทศกาลยังไม่มีวันที่แน่นอน จะบอกว่าราวช่วงไหน และไม่อยู่ในการเตือน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Korean lucky days, couples and careful years',
+      notes: [
+        'Korea has lucky days that go by your age. They now count in the Korean answer on Good days and Today, and the Korean calendar marks them, so some days get a better or a lower mark than before.',
+        'Together says what each of you is to the other, and what one has that the other is short of. Korean scores move by a few points.',
+        'Korean astrology has its own lucky colours, numbers and direction.',
+        'A new card tells you when your three careful years are, what to do in them, and what this year and next are for your birth animal. It is under Short readings and in Year ahead.',
+      ],
+    },
+    th: {
+      title: 'วันดีแบบเกาหลี ดวงคู่ และสามปีที่ต้องระวัง',
+      notes: [
+        'เกาหลีมีวันดีที่ดูตามอายุ ตอนนี้ใช้ในคำตอบของดวงเกาหลีทั้งหน้าหาฤกษ์และหน้าวันนี้ และปฏิทินเกาหลีมีป้ายบอก บางวันจึงดีขึ้นหรือลดลงจากเดิม',
+        'ดวงคู่บอกว่าแต่ละคนเป็นอะไรให้อีกฝ่าย และใครมีอะไรที่อีกคนขาด คะแนนฝั่งเกาหลีขยับเล็กน้อย',
+        'ดวงเกาหลีมีสีมงคล เลข และทิศของตัวเองแล้ว',
+        'มีการ์ดใหม่บอกว่าสามปีที่ต้องระวังของคุณคือปีไหน ควรทำอะไร และปีนี้กับปีหน้าเป็นอย่างไรสำหรับปีนักษัตรของคุณ อยู่ในหน้าคำทำนายสั้นๆ และหน้าดวง 12 เดือน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Places to ask for something, round the world',
+      notes: [
+        'Places to pray has 32 new places, from a temple in Vietnam where traders “borrow” money from a goddess to a wishing mountain in Mongolia. Most wait in the closed line at the end of the list.',
+        'Statues, stones and streets that people touch for luck have a heading of their own, “Lucky spots”. The Trevi Fountain and the Wall Street bull are there.',
+        'A new topic, “Ask for anything”, shows the places known for granting any wish.',
+      ],
+    },
+    th: {
+      title: 'ที่ขอพรจากทั่วโลก',
+      notes: [
+        'หน้าที่ขอพรมีที่ใหม่ 32 แห่ง เช่น ศาลเจ้าแม่ในเวียดนามที่คนค้าขายไป “ยืมเงิน” และภูเขาขอพรในมองโกเลีย ส่วนใหญ่อยู่ในแถบที่พับไว้ท้ายรายการ',
+        'รูปปั้น ก้อนหิน และถนนที่คนไปจับเอาโชค แยกไว้ใต้หัวข้อ “จุดเสริมดวง” มีทั้งน้ำพุเทรวีและกระทิงวอลล์สตรีต',
+        'มีเรื่องใหม่ให้เลือกคือ “ขอได้ทุกเรื่อง” รวมที่ที่เชื่อกันว่าขออะไรก็ได้',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Charms and home customs from around the world',
+      notes: [
+        'At the end of Charms, open “From the rest of the world”: Tibetan wind horse flags, a Chilean pig with three legs, worry dolls from Guatemala and more. Lucky home has new customs too, such as bread and salt for a new home.',
+        'Charms has a search box. Type a thing, a wish or a country, such as cat, exam or Norway.',
+        'Lucky home now says that your good directions come from Chinese feng shui.',
+      ],
+    },
+    th: {
+      title: 'เครื่องรางและความเชื่อเรื่องบ้านจากทั่วโลก',
+      notes: [
+        'ท้ายหน้าเครื่องราง กดเปิด “ดูความเชื่อจากที่อื่นในโลก” มีธงม้าลมทิเบต หมูดินเผาสามขาจากชิลี ตุ๊กตาฝากกังวลจากกัวเตมาลา และอื่นๆ หน้าบ้านมงคลก็มีเพิ่ม เช่น ขนมปังกับเกลือสำหรับบ้านใหม่',
+        'หน้าเครื่องรางมีช่องค้นหาแล้ว พิมพ์สิ่งของ เรื่องที่อยากขอ หรือชื่อประเทศได้ เช่น แมว สอบ นอร์เวย์',
+        'หน้าบ้านมงคลบอกชัดแล้วว่าทิศดีของคุณมาจากฮวงจุ้ยจีน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Dreams and signs from around the world',
       notes: [
         'Open the closed line on a dream, a sign or a mole to read what ancient Greeks, Hawaiians, Vietnamese, Russians and many other peoples say, and where it was written down.',

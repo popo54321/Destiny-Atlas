@@ -3,13 +3,13 @@
 
 2027-01-01 wd5: Fair score 9.7 (agree 0, against 1)
   together: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-    work: avoid -1, 2/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
+    work: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
     money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -1.33, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0] firm: bazi, ninestar
-    health: mixed -0.17, 3/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0.5, western 0]
+    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, ninestar
+    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
     travel: avoid -1, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
     study: mixed 0, 5/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean -1, thaiIndian 0, western 0]
+    home: good 0.33, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0]
   [bazi] Avoid -5.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚辰.
     + Officer 定 Stable is a good officer.
@@ -31,8 +31,9 @@
     + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + The day star 八白土星 supports your main star 六白金星.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Fair -1
+  [saju] Fair 1
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair 0.8
     + Universal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
@@ -50,14 +51,14 @@
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
     ! The only good muhurta starts at 21:11, so most people would pick another day.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-2027-01-02 wd6: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    work: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
-    money: split -0.29, 2/5 agree [chinese 0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    love: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    health: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -1.25, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
-    study: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
+2027-01-02 wd6: Good score 30.1 (agree 2, against 1)
+  together: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    work: split -0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: thai
+    money: split -0.06, 2/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
+    love: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    health: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
+    study: split 0, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Fair -1.7 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命)); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
     + Day pillar 辛巳.
@@ -78,8 +79,9 @@
   [ninestar] Fair 2 best any time of day (大安 is good all day)
     + 大安 Great peace: the best of the six days, good for everything.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 집 執 (Hold) is a good officer (good for building work, planting, catching pests, firming up plans).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
   [numerology] Fair 2.5
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     + The Personal Day equals your Life Path 6: a day that feels like your own.
@@ -232,14 +234,14 @@
     ! The Moon is in Jyeshtha, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Ganda yoga at that time: counted inauspicious.
-2027-01-06 wd3: Avoid score -0.4 (agree 2, against 2)
-  together: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    work: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    money: avoid -0.89, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    love: avoid -0.37, 2/5 agree [chinese 0.33, japanese -2, korean 1, thaiIndian -1.5, western 0.33] firm: ninestar, vedic, vedic
-    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 1]
-    travel: avoid -0.67, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -1, western 1] firm: ninestar, vedic, vedic
-    study: mixed (was split) -0.27, 0/5 agree [chinese 0.33, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+2027-01-06 wd3: Fair score 19.9 (agree 2, against 2)
+  together: split -0.11, 2/5 agree [chinese 0.09, japanese -1.71, korean 1.57, thaiIndian -1, western 0.52]
+    work: mixed (was split) -0.17, 1/5 agree [chinese 0, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+    money: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+    love: mixed (was split) -0.17, 0/5 agree [chinese 0.33, japanese -2, korean 2, thaiIndian -1.5, western 0.33] firm: ninestar, vedic, vedic
+    health: veryGood 0.5, 2/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 1]
+    travel: mixed (was split) -0.25, 1/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 1] firm: ninestar, vedic, vedic
+    study: mixed (was split) -0.07, 0/5 agree [chinese 0.33, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
     home: mixed (was split) -0.17, 1/5 agree [chinese 0, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
   [bazi] Fair -0.2 best 11:00–13:00 (壬午 hour: Yellow Path hour (金匮)); 13:00–15:00 (癸未 hour: Yellow Path hour (天德)); 17:00–19:00 (乙酉 hour: Yellow Path hour (玉堂))
     + Day pillar 乙酉.
@@ -262,8 +264,9 @@
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
   [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
@@ -375,7 +378,7 @@
 2027-01-09 wd6: Fair score 10.1 (agree 4, against 3)
   together: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     work: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
-    money: mixed (was good) 0.43, 0/5 agree [chinese -1, japanese 2, korean 1, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
+    money: mixed (was good) 0.29, 1/5 agree [chinese -1, japanese 2, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     love: mixed (was split) 0.09, 2/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars
     health: avoid -0.94, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -0.5, western 0] firm: bazi, thai, flyingstars
     travel: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -0.5, western 0] firm: bazi, thai, flyingstars
@@ -399,8 +402,9 @@
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 七赤金星 is the same element as your main star.
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
   [numerology] Fair 2.3
     + Personal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
     + Universal Day 3: socialising, writing, presenting, creative work, celebrations.
@@ -447,6 +451,7 @@
     + 友引 Pull a friend: good in the morning and evening.
   [saju] Avoid -99
     + 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip.
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 己丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
   [numerology] Fair 0.8
     + Universal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
@@ -461,14 +466,14 @@
     + It moves into Dhanishtha at 16:42.
     ! Vajra yoga at that time: counted inauspicious.
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
-2027-01-11 wd1: Good score 30.3 (agree 3, against 1)
-  together: good 0.33, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: thai, thai
-    work: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    money: split 0, 2/5 agree [chinese 1.33, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: thai, thai
-    love: split -0.21, 2/5 agree [chinese 1, japanese 0, korean -1, thaiIndian -1.5, western 0.67] firm: thai, thai
-    health: good 0.17, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western -0.67] firm: thai, thai
-    travel: good 0.17, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: thai, thai
-    study: good 0.33, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: thai, thai
+2027-01-11 wd1: Excellent score 40.5 (agree 4, against 1)
+  together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
+    work: veryGood 0.5, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -1, western 0.67] firm: thai, thai
+    money: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
+    love: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
+    health: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67] firm: thai, thai
+    travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0] firm: thai, thai
+    study: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
     home: avoid -0.79, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1.5, western 0.67] firm: bazi, thai, thai, flyingstars
   [bazi] Fair 3 best 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂))
     + Day pillar 庚寅.
@@ -490,8 +495,9 @@
   [ninestar] Fair -1 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
   [numerology] Fair 2.5
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     + The Personal Day equals your Life Path 6: a day that feels like your own.
@@ -511,7 +517,7 @@
 2027-01-12 wd2: Excellent score 41 (agree 2, against 0)
   together: veryGood 1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 1, western 0]
     work: split -0.22, 2/5 agree [chinese 1.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: vedic
-    money: veryGood 0.63, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -0.5, western 0.67] firm: vedic
+    money: veryGood 0.5, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -0.5, western 0.67] firm: vedic
     love: avoid -0.61, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, vedic
     health: avoid -0.45, 2/5 agree [chinese 0.33, japanese -1, korean 0, thaiIndian 0, western -0.67]
     travel: mixed -0.08, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: ziwei, vedic
@@ -535,7 +541,8 @@
   [ninestar] Fair -1
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Fair 0
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
   [numerology] Fair -1.2
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -552,15 +559,15 @@
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Vishti (Bhadra) karana 00:00–12:59: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-2027-01-13 wd3: Avoid score -0.8 (agree 1, against 4)
-  together: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    work: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    money: avoid -0.67, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 1] firm: ninestar
-    love: avoid -0.77, 4/5 agree [chinese -1.33, japanese -2, korean -1, thaiIndian -0.5, western 1] firm: ninestar, ziwei
-    health: split -0.33, 2/5 agree [chinese -1, japanese 1, korean -1, thaiIndian 0, western -0.33] firm: bazi
-    travel: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    study: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    home: avoid -1, 3/5 agree [chinese -1.33, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
+2027-01-13 wd3: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    work: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    money: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 1] firm: ninestar
+    love: avoid -0.71, 3/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian -0.5, western 1] firm: ninestar, ziwei
+    health: split -0.11, 1/5 agree [chinese -1, japanese 1, korean 0, thaiIndian 0, western -0.33] firm: bazi
+    travel: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    study: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    home: avoid -1, 2/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -3.2 best 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙)); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂))
     + Day pillar 壬辰.
     + Lucky mansion 箕.
@@ -583,7 +590,8 @@
     + 大安 Great peace: the best of the six days, good for everything.
     + The day star 二黒土星 supports your main star 六白金星.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
-  [saju] Avoid -2
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
@@ -602,14 +610,14 @@
     ! The day has the right nakshatra and tithi, but none of its usable hours holds a good muhurta.
     ! Parigha yoga at that time: counted inauspicious.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
-2027-01-14 wd4: Excellent score 40.5 (agree 3, against 0)
-  together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
-    work: good 0.39, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0.5, western 1.33] firm: flyingstars
-    money: mixed 0, 3/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: flyingstars
-    love: veryGood 0.72, 3/5 agree [chinese 0, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
-    health: avoid -0.67, 1/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
-    travel: avoid -0.55, 2/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian 0, western 0.67] firm: bazi, ziwei
-    study: veryGood 0.59, 2/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
+2027-01-14 wd4: Excellent score 40.6 (agree 4, against 0)
+  together: veryGood 0.63, 4/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
+    work: veryGood 0.54, 3/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0.5, western 1.33] firm: flyingstars
+    money: good 0.33, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: flyingstars
+    love: veryGood 1.06, 3/5 agree [chinese 0, japanese 0, korean 2, thaiIndian 0.5, western 0.67]
+    health: good 0.16, 1/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0, western 0] firm: bazi
+    travel: mixed -0.33, 3/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: bazi, ziwei
+    study: veryGood 0.72, 3/5 agree [chinese 0, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
     home: good 0.33, 2/5 agree [chinese 1.33, japanese -1, korean 0, thaiIndian 0, western 0.67]
   [bazi] Good 4 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮))
     + Day pillar 癸巳.
@@ -628,8 +636,9 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -1 best only 11:00–13:00 (赤口 is good at noon alone)
     ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
   [numerology] Fair -0.5
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -788,14 +797,14 @@
     ! The Moon is in Bharani, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Chandra Bala: weak Moon (12th from your Moon).
 2027-01-18 wd1: Fair score 19.8 (agree 2, against 4)
-  together: split -0.2, 3/5 agree [chinese -0.67, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
-    work: split -0.13, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
-    money: avoid -0.5, 3/5 agree [chinese -0.67, japanese -1, korean 0, thaiIndian -1, western 0.67] firm: thai
-    love: avoid -0.5, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -1.5, western 0.67] firm: bazi, thai, ninestar
-    health: avoid -0.83, 3/5 agree [chinese -1, japanese -1, korean 0, thaiIndian -0.5, western 0] firm: thai, ziwei
-    travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    study: split -0.33, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.79, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1.5, western 0.67] firm: bazi, thai, flyingstars
+  together: split -0.19, 3/5 agree [chinese -0.67, japanese -1, korean 1.43, thaiIndian -1.07, western 0.38]
+    work: split 0.07, 2/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian -1, western 0.67] firm: thai
+    money: split -0.2, 3/5 agree [chinese -0.67, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
+    love: mixed (was split) -0.3, 0/5 agree [chinese -0.67, japanese -2, korean 2, thaiIndian -1.5, western 0.67] firm: bazi, thai, ninestar
+    health: avoid -0.37, 3/5 agree [chinese -1, japanese -1, korean 1, thaiIndian -0.5, western 0] firm: thai, ziwei
+    travel: split -0.11, 1/5 agree [chinese -0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    study: split -0.08, 2/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian -1, western 0] firm: thai
+    home: avoid -0.43, 3/5 agree [chinese -1.33, japanese -1, korean 1, thaiIndian -1.5, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -2.7
     + Day pillar 丁酉.
     + Officer 成 Success is a good officer.
@@ -817,8 +826,9 @@
   [ninestar] Avoid -2
     + The day star 七赤金星 is the same element as your main star.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
   [numerology] Fair 2.3
     + Personal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
     + Universal Day 3: socialising, writing, presenting, creative work, celebrations.
@@ -928,7 +938,7 @@
 2027-01-21 wd4: Avoid score -0.6 (agree 3, against 4)
   together: avoid -0.62, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, flyingstars, vedic
     work: avoid -1.22, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -1, western 0] firm: ninestar, flyingstars, flyingstars, vedic
-    money: avoid -0.4, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -1, western 0.67] firm: ninestar, flyingstars, flyingstars, vedic
+    money: avoid -0.75, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -1, western 0.67] firm: ninestar, flyingstars, flyingstars, vedic
     love: avoid -0.54, 2/5 agree [chinese -0.33, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, flyingstars, vedic
     health: avoid -0.54, 3/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0.5, western -0.67] firm: flyingstars
     travel: avoid -1.25, 4/5 agree [chinese -1, japanese -2, korean -1, thaiIndian -1, western 0] firm: ninestar, flyingstars, vedic
@@ -953,8 +963,9 @@
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     + 先勝 Win first: good in the morning, poor in the afternoon.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
   [numerology] Fair -1.2
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -1004,6 +1015,7 @@
     + 友引 Pull a friend: good in the morning and evening.
   [saju] Avoid -99
     + 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip.
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 辛丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
   [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
@@ -1022,14 +1034,14 @@
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
     ! Vishkambha yoga at that time: counted inauspicious.
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
-2027-01-23 wd6: Good score 30.4 (agree 2, against 0)
-  together: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    work: good 0.45, 2/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 1, western 0.67] firm: flyingstars
-    money: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -0.94, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -0.5, western 0] firm: bazi, ziwei
-    health: good 0.22, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western -0.67]
-    travel: good 0.16, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian 0, western 0] firm: bazi
-    study: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
+2027-01-23 wd6: Excellent score 40.6 (agree 3, against 0)
+  together: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
+    work: veryGood 0.59, 3/5 agree [chinese -0.33, japanese 0, korean 1, thaiIndian 1, western 0.67] firm: flyingstars
+    money: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
+    love: avoid -0.91, 2/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: bazi, ziwei
+    health: veryGood 0.55, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67]
+    travel: good 0.44, 2/5 agree [chinese -0.67, japanese 1, korean 1, thaiIndian 0, western 0] firm: bazi
+    study: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
     home: split -0.17, 2/5 agree [chinese 1, japanese -1, korean 0, thaiIndian -0.5, western 0]
   [bazi] Good 6 best 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德))
     + Day pillar 壬寅.
@@ -1051,8 +1063,9 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair 0 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
   [numerology] Fair -0.5
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -1071,7 +1084,7 @@
 2027-01-24 wd0: Avoid score -0.4 (agree 2, against 2)
   together: avoid -0.45, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, vedic
     work: avoid -0.42, 2/5 agree [chinese 1, japanese 0, korean -1, thaiIndian -2, western 0.33] firm: thai, vedic
-    money: split 0.08, 3/5 agree [chinese 1, japanese 0, korean 1, thaiIndian -2, western 0.33] firm: thai, vedic
+    money: split -0.22, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, vedic
     love: avoid -1.22, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -2, western 0.33] firm: thai, ninestar, vedic
     health: avoid -0.72, 2/5 agree [chinese 0, japanese -1, korean 0, thaiIndian -1.5, western 0.33] firm: thai
     travel: avoid -0.56, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, ziwei, vedic
@@ -1098,7 +1111,8 @@
   [ninestar] Fair -1
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Fair 0
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
   [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
@@ -1114,15 +1128,15 @@
     ! The Moon is in Magha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-25 wd1: Fair score 19.7 (agree 2, against 4)
-  together: split -0.33, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    work: avoid -0.5, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai, flyingstars
-    money: avoid -0.5, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai, flyingstars
-    love: avoid -0.46, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    health: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    travel: split 0, 2/5 agree [chinese 0, japanese 2, korean -1, thaiIndian -1, western 0] firm: thai
-    study: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.62, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Fair score 19.8 (agree 2, against 3)
+  together: split -0.22, 2/5 agree [chinese -0.67, japanese 1.14, korean 0, thaiIndian -1.14, western 0]
+    work: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
+    money: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
+    love: split -0.28, 1/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
+    health: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
+    travel: good 0.33, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian -1, western 0] firm: thai
+    study: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
+    home: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai, flyingstars
   [bazi] Avoid -3.2 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
     + Day pillar 甲辰.
     + Lucky mansion 毕.
@@ -1144,7 +1158,8 @@
   [ninestar] Good 4.5 best any time of day (大安 is good all day)
     + 大安 Great peace: the best of the six days, good for everything.
     + The day star 五黄土星 supports your main star 六白金星.
-  [saju] Avoid -2
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair 1.5
     + Universal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
@@ -1163,14 +1178,14 @@
     ! The Moon is in Purva Phalguni, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–09:41: no auspicious work in that time.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-26 wd2: Fair score 10.1 (agree 3, against 1)
-  together: mixed 0.09, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai
-    work: avoid -0.58, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai, flyingstars
-    money: avoid -0.58, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai, flyingstars
-    love: veryGood 0.5, 2/5 agree [chinese 1, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
-    health: mixed -0.16, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.78, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: bazi, thai
-    study: mixed -0.16, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
+2027-01-26 wd2: Good score 30.4 (agree 4, against 1)
+  together: good 0.39, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
+    work: mixed -0.06, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai, flyingstars
+    money: mixed -0.06, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai, flyingstars
+    love: veryGood 0.83, 2/5 agree [chinese 1, japanese 0, korean 2, thaiIndian -0.5, western 0] firm: thai
+    health: good 0.22, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    study: good 0.22, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     home: veryGood 1.17, 2/5 agree [chinese 2, japanese 0, korean 2, thaiIndian -0.5, western 0] firm: thai
   [bazi] Fair 3 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
     + Day pillar 乙巳.
@@ -1190,8 +1205,9 @@
   [ninestar] Fair 0 best only 11:00–13:00 (赤口 is good at noon alone)
     + The day star 六白金星 is the same element as your main star.
     ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
   [numerology] Fair 1.5
     + Personal Day 3: socialising, writing, presenting, creative work, celebrations.
   [flyingstars] Good 3
@@ -1350,14 +1366,14 @@
     ! Shula yoga at that time: counted inauspicious.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
 2027-01-30 wd6: Fair score 19.9 (agree 2, against 3)
-  together: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
-    work: split -0.08, 1/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian 0, western 0]
-    money: avoid -0.61, 2/5 agree [chinese -0.33, japanese -1, korean 0, thaiIndian -0.5, western 0]
-    love: avoid -0.54, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -0.5, western 0] firm: ninestar, ziwei
-    health: mixed -0.33, 3/5 agree [chinese 0.33, japanese -1, korean 0, thaiIndian 0, western 0]
-    travel: avoid -0.5, 2/5 agree [chinese 0, japanese -1, korean 0, thaiIndian -0.5, western 0]
-    study: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
-    home: avoid -1.11, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1, western 0] firm: bazi, flyingstars
+  together: split -0.12, 2/5 agree [chinese -0.33, japanese -1.14, korean 1.43, thaiIndian -0.43, western 0]
+    work: good 0.17, 1/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian 0, western 0]
+    money: split -0.21, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -0.5, western 0]
+    love: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese -2, korean 2, thaiIndian -0.5, western 0] firm: ninestar, ziwei
+    health: good 0.11, 2/5 agree [chinese 0.33, japanese -1, korean 1, thaiIndian 0, western 0]
+    travel: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
+    study: good 0.13, 1/5 agree [chinese 0, japanese -1, korean 2, thaiIndian -0.5, western 0]
+    home: avoid -0.58, 3/5 agree [chinese -1.33, japanese -1, korean 1, thaiIndian -1, western 0] firm: bazi, flyingstars
   [bazi] Avoid -3.2 best 17:00–19:00 (癸酉 hour: Yellow Path hour (玉堂))
     + Day pillar 己酉.
     + Officer 成 Success is a good officer.
@@ -1377,8 +1393,9 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -3
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
   [numerology] Fair -1.2
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -1443,38 +1460,39 @@
 ==================== en, daytime only true: ranked ====================
 
 2027-01-12 Excellent 41
+2027-01-14 Excellent 40.6
 2027-01-19 Excellent 40.6
+2027-01-23 Excellent 40.6
 2027-01-27 Excellent 40.6
-2027-01-14 Excellent 40.5
+2027-01-11 Excellent 40.5
 2027-01-15 Excellent 40.5
 2027-01-20 Excellent 40.5
 2027-01-08 Good 30.5
-2027-01-23 Good 30.4
-2027-01-11 Good 30.3
+2027-01-26 Good 30.4
+2027-01-02 Good 30.1
 2027-01-31 Good 30.1
+2027-01-06 Fair 19.9
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-18 Fair 19.8
-2027-01-25 Fair 19.7
+2027-01-25 Fair 19.8
 2027-01-09 Fair 10.1
-2027-01-26 Fair 10.1
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-01 Fair 9.7
-2027-01-02 Fair 9.7
 2027-01-04 Fair 9.7
 
 ==================== en, daytime only false ====================
 
 2027-01-01 wd5: Fair score 10.1 (agree 1, against 1)
   together: mixed 0.09, 4/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    work: avoid -1, 2/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
+    work: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
     money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -1.33, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0] firm: bazi, ninestar
-    health: mixed -0.17, 3/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0.5, western 0]
+    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, ninestar
+    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
     travel: avoid -1, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
     study: veryGood 0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    home: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean -1, thaiIndian 0, western 0]
+    home: good 0.33, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0]
   [bazi] Avoid -5.5 best 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
     + Day pillar 庚辰.
     + Officer 定 Stable is a good officer.
@@ -1496,8 +1514,9 @@
     + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + The day star 八白土星 supports your main star 六白金星.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Fair -1
+  [saju] Fair 1
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair 0.8
     + Universal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
@@ -1515,14 +1534,14 @@
     + Chandra Bala: the Moon is 6th from your Moon, a strong Moon for you.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
     ! The only good muhurta starts at 21:11, so most people would pick another day.
-2027-01-02 wd6: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    work: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
-    money: split -0.29, 2/5 agree [chinese 0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    love: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    health: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -1.25, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
-    study: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
+2027-01-02 wd6: Good score 30.1 (agree 2, against 1)
+  together: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    work: split -0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: thai
+    money: split -0.06, 2/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
+    love: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    health: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
+    study: split 0, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Fair -1.7 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命)); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
     + Day pillar 辛巳.
@@ -1543,8 +1562,9 @@
   [ninestar] Fair 2 best any time of day (大安 is good all day)
     + 大安 Great peace: the best of the six days, good for everything.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 집 執 (Hold) is a good officer (good for building work, planting, catching pests, firming up plans).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
   [numerology] Fair 2.5
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     + The Personal Day equals your Life Path 6: a day that feels like your own.
@@ -1696,14 +1716,14 @@
     ! The Moon is in Jyeshtha, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Ganda yoga at that time: counted inauspicious.
-2027-01-06 wd3: Avoid score -0.4 (agree 2, against 2)
-  together: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    work: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    money: avoid -0.89, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    love: avoid -0.37, 2/5 agree [chinese 0.33, japanese -2, korean 1, thaiIndian -1.5, western 0.33] firm: ninestar, vedic, vedic
-    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 1]
-    travel: avoid -0.67, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -1, western 1] firm: ninestar, vedic, vedic
-    study: mixed (was split) -0.27, 0/5 agree [chinese 0.33, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+2027-01-06 wd3: Fair score 19.9 (agree 2, against 2)
+  together: split -0.11, 2/5 agree [chinese 0.09, japanese -1.71, korean 1.57, thaiIndian -1, western 0.52]
+    work: mixed (was split) -0.17, 1/5 agree [chinese 0, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+    money: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+    love: mixed (was split) -0.17, 0/5 agree [chinese 0.33, japanese -2, korean 2, thaiIndian -1.5, western 0.33] firm: ninestar, vedic, vedic
+    health: veryGood 0.5, 2/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 1]
+    travel: mixed (was split) -0.25, 1/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 1] firm: ninestar, vedic, vedic
+    study: mixed (was split) -0.07, 0/5 agree [chinese 0.33, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
     home: mixed (was split) -0.17, 1/5 agree [chinese 0, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
   [bazi] Fair -0.2 best 00:00–01:00 (丙子 hour: Yellow Path hour (司命), Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (青龙), Wood hour helps you); 11:00–13:00 (壬午 hour: Yellow Path hour (金匮))
     + Day pillar 乙酉.
@@ -1726,8 +1746,9 @@
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
   [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
@@ -1839,7 +1860,7 @@
 2027-01-09 wd6: Fair score 10.1 (agree 4, against 3)
   together: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     work: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
-    money: mixed (was good) 0.43, 0/5 agree [chinese -1, japanese 2, korean 1, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
+    money: mixed (was good) 0.29, 1/5 agree [chinese -1, japanese 2, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     love: mixed (was split) 0.09, 2/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars
     health: avoid -0.94, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -0.5, western 0] firm: bazi, thai, flyingstars
     travel: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -0.5, western 0] firm: bazi, thai, flyingstars
@@ -1863,8 +1884,9 @@
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 七赤金星 is the same element as your main star.
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
   [numerology] Fair 2.3
     + Personal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
     + Universal Day 3: socialising, writing, presenting, creative work, celebrations.
@@ -1911,6 +1933,7 @@
     + 友引 Pull a friend: good in the morning and evening.
   [saju] Avoid -99
     + 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip.
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 己丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
   [numerology] Fair 0.8
     + Universal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
@@ -1925,14 +1948,14 @@
     + It moves into Dhanishtha at 16:42.
     ! Vajra yoga at that time: counted inauspicious.
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
-2027-01-11 wd1: Good score 30.3 (agree 3, against 1)
-  together: good 0.33, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: thai, thai
-    work: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    money: split 0, 2/5 agree [chinese 1.33, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: thai, thai
-    love: split -0.21, 2/5 agree [chinese 1, japanese 0, korean -1, thaiIndian -1.5, western 0.67] firm: thai, thai
-    health: good 0.17, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western -0.67] firm: thai, thai
-    travel: good 0.17, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: thai, thai
-    study: good 0.33, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: thai, thai
+2027-01-11 wd1: Excellent score 40.5 (agree 4, against 1)
+  together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
+    work: veryGood 0.5, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -1, western 0.67] firm: thai, thai
+    money: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
+    love: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
+    health: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67] firm: thai, thai
+    travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0] firm: thai, thai
+    study: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
     home: avoid -0.79, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1.5, western 0.67] firm: bazi, thai, thai, flyingstars
   [bazi] Fair 3 best 00:00–01:00 (丙子 hour: Yellow Path hour (青龙), Water hour helps you); 23:00–24:00 (戊子 hour: Yellow Path hour (司命), Water hour helps you); 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂))
     + Day pillar 庚寅.
@@ -1954,8 +1977,9 @@
   [ninestar] Fair -1 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
   [numerology] Fair 2.5
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     + The Personal Day equals your Life Path 6: a day that feels like your own.
@@ -1975,7 +1999,7 @@
 2027-01-12 wd2: Excellent score 41 (agree 2, against 0)
   together: veryGood 1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 1, western 0]
     work: split -0.22, 2/5 agree [chinese 1.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: vedic
-    money: veryGood 0.63, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -0.5, western 0.67] firm: vedic
+    money: veryGood 0.5, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -0.5, western 0.67] firm: vedic
     love: avoid -0.61, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, vedic
     health: avoid -0.45, 2/5 agree [chinese 0.33, japanese -1, korean 0, thaiIndian 0, western -0.67]
     travel: mixed -0.08, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: ziwei, vedic
@@ -1999,7 +2023,8 @@
   [ninestar] Fair -1
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Fair 0
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
   [numerology] Fair -1.2
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -2016,15 +2041,15 @@
     ! Tuesday (Mars): a harsh weekday for auspicious starts.
     ! Vishti (Bhadra) karana 00:00–12:59: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-2027-01-13 wd3: Avoid score -0.8 (agree 1, against 4)
-  together: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    work: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    money: avoid -0.67, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 1] firm: ninestar
-    love: avoid -0.77, 4/5 agree [chinese -1.33, japanese -2, korean -1, thaiIndian -0.5, western 1] firm: ninestar, ziwei
-    health: split -0.33, 2/5 agree [chinese -1, japanese 1, korean -1, thaiIndian 0, western -0.33] firm: bazi
-    travel: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    study: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    home: avoid -1, 3/5 agree [chinese -1.33, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
+2027-01-13 wd3: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    work: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    money: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 1] firm: ninestar
+    love: avoid -0.71, 3/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian -0.5, western 1] firm: ninestar, ziwei
+    health: split -0.11, 1/5 agree [chinese -1, japanese 1, korean 0, thaiIndian 0, western -0.33] firm: bazi
+    travel: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    study: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    home: avoid -1, 2/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -3.2 best 03:00–05:00 (壬寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (玉堂), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙))
     + Day pillar 壬辰.
     + Lucky mansion 箕.
@@ -2047,7 +2072,8 @@
     + 大安 Great peace: the best of the six days, good for everything.
     + The day star 二黒土星 supports your main star 六白金星.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
-  [saju] Avoid -2
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
@@ -2066,14 +2092,14 @@
     ! The day has the right nakshatra and tithi, but none of its usable hours holds a good muhurta.
     ! Parigha yoga at that time: counted inauspicious.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
-2027-01-14 wd4: Excellent score 40.5 (agree 3, against 0)
-  together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
-    work: good 0.39, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0.5, western 1.33] firm: flyingstars
-    money: mixed 0, 3/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: flyingstars
-    love: veryGood 0.72, 3/5 agree [chinese 0, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
-    health: avoid -0.67, 1/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
-    travel: avoid -0.55, 2/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian 0, western 0.67] firm: bazi, ziwei
-    study: veryGood 0.59, 2/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
+2027-01-14 wd4: Excellent score 40.6 (agree 4, against 0)
+  together: veryGood 0.63, 4/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
+    work: veryGood 0.54, 3/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0.5, western 1.33] firm: flyingstars
+    money: good 0.33, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: flyingstars
+    love: veryGood 1.06, 3/5 agree [chinese 0, japanese 0, korean 2, thaiIndian 0.5, western 0.67]
+    health: good 0.16, 1/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0, western 0] firm: bazi
+    travel: mixed -0.33, 3/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: bazi, ziwei
+    study: veryGood 0.72, 3/5 agree [chinese 0, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
     home: good 0.33, 2/5 agree [chinese 1.33, japanese -1, korean 0, thaiIndian 0, western 0.67]
   [bazi] Good 4 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮))
     + Day pillar 癸巳.
@@ -2092,8 +2118,9 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -1 best only 11:00–13:00 (赤口 is good at noon alone)
     ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
   [numerology] Fair -0.5
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -2252,14 +2279,14 @@
     ! The Moon is in Bharani, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Chandra Bala: weak Moon (12th from your Moon).
 2027-01-18 wd1: Fair score 19.8 (agree 2, against 4)
-  together: split -0.2, 3/5 agree [chinese -0.67, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
-    work: split -0.13, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
-    money: avoid -0.5, 3/5 agree [chinese -0.67, japanese -1, korean 0, thaiIndian -1, western 0.67] firm: thai
-    love: avoid -0.5, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -1.5, western 0.67] firm: bazi, thai, ninestar
-    health: avoid -0.83, 3/5 agree [chinese -1, japanese -1, korean 0, thaiIndian -0.5, western 0] firm: thai, ziwei
-    travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    study: split -0.33, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.79, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1.5, western 0.67] firm: bazi, thai, flyingstars
+  together: split -0.19, 3/5 agree [chinese -0.67, japanese -1, korean 1.43, thaiIndian -1.07, western 0.38]
+    work: split 0.07, 2/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian -1, western 0.67] firm: thai
+    money: split -0.2, 3/5 agree [chinese -0.67, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
+    love: mixed (was split) -0.3, 0/5 agree [chinese -0.67, japanese -2, korean 2, thaiIndian -1.5, western 0.67] firm: bazi, thai, ninestar
+    health: avoid -0.37, 3/5 agree [chinese -1, japanese -1, korean 1, thaiIndian -0.5, western 0] firm: thai, ziwei
+    travel: split -0.11, 1/5 agree [chinese -0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    study: split -0.08, 2/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian -1, western 0] firm: thai
+    home: avoid -0.43, 3/5 agree [chinese -1.33, japanese -1, korean 1, thaiIndian -1.5, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -2.7 best 03:00–05:00 (壬寅 hour: Yellow Path hour (青龙), Wood hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you)
     + Day pillar 丁酉.
     + Officer 成 Success is a good officer.
@@ -2281,8 +2308,9 @@
   [ninestar] Avoid -2
     + The day star 七赤金星 is the same element as your main star.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
   [numerology] Fair 2.3
     + Personal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
     + Universal Day 3: socialising, writing, presenting, creative work, celebrations.
@@ -2392,7 +2420,7 @@
 2027-01-21 wd4: Avoid score -0.6 (agree 3, against 4)
   together: avoid -0.62, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, flyingstars, vedic
     work: avoid -1.22, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -1, western 0] firm: ninestar, flyingstars, flyingstars, vedic
-    money: avoid -0.4, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -1, western 0.67] firm: ninestar, flyingstars, flyingstars, vedic
+    money: avoid -0.75, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -1, western 0.67] firm: ninestar, flyingstars, flyingstars, vedic
     love: avoid -0.54, 2/5 agree [chinese -0.33, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, flyingstars, vedic
     health: avoid -0.54, 3/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0.5, western -0.67] firm: flyingstars
     travel: avoid -1.25, 4/5 agree [chinese -1, japanese -2, korean -1, thaiIndian -1, western 0] firm: ninestar, flyingstars, vedic
@@ -2417,8 +2445,9 @@
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     + 先勝 Win first: good in the morning, poor in the afternoon.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! 12직 폐 閉 (Close) is a closing officer (avoid openings, travel and starting treatment).
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
   [numerology] Fair -1.2
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -2468,6 +2497,7 @@
     + 友引 Pull a friend: good in the morning and evening.
   [saju] Avoid -99
     + 12직 건 建 (Establish): good for starting things, applying, meeting superiors, setting out on a trip.
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! The day 辛丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
   [numerology] Good 3
     + Personal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
@@ -2486,14 +2516,14 @@
     + Chandra Bala: the Moon is 3rd from your Moon, a strong Moon for you.
     ! Vishkambha yoga at that time: counted inauspicious.
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
-2027-01-23 wd6: Good score 30.4 (agree 2, against 0)
-  together: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    work: good 0.45, 2/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 1, western 0.67] firm: flyingstars
-    money: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -0.94, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -0.5, western 0] firm: bazi, ziwei
-    health: good 0.22, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western -0.67]
-    travel: good 0.16, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian 0, western 0] firm: bazi
-    study: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
+2027-01-23 wd6: Excellent score 40.6 (agree 3, against 0)
+  together: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
+    work: veryGood 0.59, 3/5 agree [chinese -0.33, japanese 0, korean 1, thaiIndian 1, western 0.67] firm: flyingstars
+    money: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
+    love: avoid -0.91, 2/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: bazi, ziwei
+    health: veryGood 0.55, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67]
+    travel: good 0.44, 2/5 agree [chinese -0.67, japanese 1, korean 1, thaiIndian 0, western 0] firm: bazi
+    study: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
     home: split -0.17, 2/5 agree [chinese 1, japanese -1, korean 0, thaiIndian -0.5, western 0]
   [bazi] Good 6 best 23:00–24:00 (壬子 hour: Yellow Path hour (司命), Water hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (青龙), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮))
     + Day pillar 壬寅.
@@ -2515,8 +2545,9 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair 0 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
   [numerology] Fair -0.5
     + Universal Day 8: business, money matters, negotiating, decisions, dealing with authority. The best number for this.
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -2535,7 +2566,7 @@
 2027-01-24 wd0: Avoid score -0.4 (agree 2, against 2)
   together: avoid -0.45, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, vedic
     work: avoid -0.42, 2/5 agree [chinese 1, japanese 0, korean -1, thaiIndian -2, western 0.33] firm: thai, vedic
-    money: split 0.08, 3/5 agree [chinese 1, japanese 0, korean 1, thaiIndian -2, western 0.33] firm: thai, vedic
+    money: split -0.22, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, vedic
     love: avoid -1.22, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -2, western 0.33] firm: thai, ninestar, vedic
     health: avoid -0.72, 2/5 agree [chinese 0, japanese -1, korean 0, thaiIndian -1.5, western 0.33] firm: thai
     travel: avoid -0.56, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, ziwei, vedic
@@ -2562,7 +2593,8 @@
   [ninestar] Fair -1
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Fair 0
+  [saju] Fair -1.5
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
   [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
@@ -2578,15 +2610,15 @@
     ! The Moon is in Magha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-25 wd1: Fair score 19.7 (agree 2, against 4)
-  together: split -0.33, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    work: avoid -0.5, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai, flyingstars
-    money: avoid -0.5, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai, flyingstars
-    love: avoid -0.46, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    health: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    travel: split 0, 2/5 agree [chinese 0, japanese 2, korean -1, thaiIndian -1, western 0] firm: thai
-    study: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.62, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Fair score 19.8 (agree 2, against 3)
+  together: split -0.22, 2/5 agree [chinese -0.67, japanese 1.14, korean 0, thaiIndian -1.14, western 0]
+    work: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
+    money: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
+    love: split -0.28, 1/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
+    health: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
+    travel: good 0.33, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian -1, western 0] firm: thai
+    study: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
+    home: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai, flyingstars
   [bazi] Avoid -3.2 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
     + Day pillar 甲辰.
     + Lucky mansion 毕.
@@ -2608,7 +2640,8 @@
   [ninestar] Good 4.5 best any time of day (大安 is good all day)
     + 大安 Great peace: the best of the six days, good for everything.
     + The day star 五黄土星 supports your main star 六白金星.
-  [saju] Avoid -2
+  [saju] Fair 0
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair 1.5
     + Universal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
@@ -2627,14 +2660,14 @@
     ! The Moon is in Purva Phalguni, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–09:41: no auspicious work in that time.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-26 wd2: Fair score 10.1 (agree 3, against 1)
-  together: mixed 0.09, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai
-    work: avoid -0.58, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai, flyingstars
-    money: avoid -0.58, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai, flyingstars
-    love: veryGood 0.5, 2/5 agree [chinese 1, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
-    health: mixed -0.16, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.78, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: bazi, thai
-    study: mixed -0.16, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
+2027-01-26 wd2: Good score 30.4 (agree 4, against 1)
+  together: good 0.39, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
+    work: mixed -0.06, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai, flyingstars
+    money: mixed -0.06, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai, flyingstars
+    love: veryGood 0.83, 2/5 agree [chinese 1, japanese 0, korean 2, thaiIndian -0.5, western 0] firm: thai
+    health: good 0.22, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    study: good 0.22, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     home: veryGood 1.17, 2/5 agree [chinese 2, japanese 0, korean 2, thaiIndian -0.5, western 0] firm: thai
   [bazi] Fair 3 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙)); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂))
     + Day pillar 乙巳.
@@ -2654,8 +2687,9 @@
   [ninestar] Fair 0 best only 11:00–13:00 (赤口 is good at noon alone)
     + The day star 六白金星 is the same element as your main star.
     ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
   [numerology] Fair 1.5
     + Personal Day 3: socialising, writing, presenting, creative work, celebrations.
   [flyingstars] Good 3
@@ -2814,14 +2848,14 @@
     ! Shula yoga at that time: counted inauspicious.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
 2027-01-30 wd6: Fair score 19.9 (agree 2, against 3)
-  together: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
-    work: split -0.08, 1/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian 0, western 0]
-    money: avoid -0.61, 2/5 agree [chinese -0.33, japanese -1, korean 0, thaiIndian -0.5, western 0]
-    love: avoid -0.54, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -0.5, western 0] firm: ninestar, ziwei
-    health: mixed -0.33, 3/5 agree [chinese 0.33, japanese -1, korean 0, thaiIndian 0, western 0]
-    travel: avoid -0.5, 2/5 agree [chinese 0, japanese -1, korean 0, thaiIndian -0.5, western 0]
-    study: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
-    home: avoid -1.11, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1, western 0] firm: bazi, flyingstars
+  together: split -0.12, 2/5 agree [chinese -0.33, japanese -1.14, korean 1.43, thaiIndian -0.43, western 0]
+    work: good 0.17, 1/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian 0, western 0]
+    money: split -0.21, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -0.5, western 0]
+    love: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese -2, korean 2, thaiIndian -0.5, western 0] firm: ninestar, ziwei
+    health: good 0.11, 2/5 agree [chinese 0.33, japanese -1, korean 1, thaiIndian 0, western 0]
+    travel: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
+    study: good 0.13, 1/5 agree [chinese 0, japanese -1, korean 2, thaiIndian -0.5, western 0]
+    home: avoid -0.58, 3/5 agree [chinese -1.33, japanese -1, korean 1, thaiIndian -1, western 0] firm: bazi, flyingstars
   [bazi] Avoid -3.2 best 00:00–01:00 (甲子 hour: Yellow Path hour (司命), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (青龙), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (玉堂))
     + Day pillar 己酉.
     + Officer 成 Success is a good officer.
@@ -2841,8 +2875,9 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -3
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
   [numerology] Fair -1.2
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -2908,37 +2943,38 @@
 
 2027-01-12 Excellent 41
 2027-01-08 Excellent 40.6
+2027-01-14 Excellent 40.6
 2027-01-19 Excellent 40.6
+2027-01-23 Excellent 40.6
 2027-01-27 Excellent 40.6
-2027-01-14 Excellent 40.5
+2027-01-11 Excellent 40.5
 2027-01-15 Excellent 40.5
 2027-01-20 Excellent 40.5
-2027-01-23 Good 30.4
-2027-01-11 Good 30.3
+2027-01-26 Good 30.4
+2027-01-02 Good 30.1
 2027-01-31 Good 30.1
+2027-01-06 Fair 19.9
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-18 Fair 19.8
-2027-01-25 Fair 19.7
+2027-01-25 Fair 19.8
 2027-01-01 Fair 10.1
 2027-01-09 Fair 10.1
-2027-01-26 Fair 10.1
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
-2027-01-02 Fair 9.7
 2027-01-04 Fair 9.7
 
 ==================== th, daytime only true ====================
 
 2027-01-01 wd5: Fair score 9.7 (agree 0, against 1)
   together: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-    work: avoid -1, 2/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
+    work: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
     money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -1.33, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0] firm: bazi, ninestar
-    health: mixed -0.17, 3/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0.5, western 0]
+    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, ninestar
+    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
     travel: avoid -1, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
     study: mixed 0, 5/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean -1, thaiIndian 0, western 0]
+    home: good 0.33, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0]
   [bazi] Avoid -5.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚辰
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
@@ -2960,8 +2996,9 @@
     + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Fair -1
+  [saju] Fair 1
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair 0.8
     + เลขวันสากล 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
@@ -2979,14 +3016,14 @@
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ฤกษ์ดีมีแค่ตั้งแต่ 21:11 น. เลือกวันอื่นสะดวกกว่า
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-2027-01-02 wd6: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    work: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
-    money: split -0.29, 2/5 agree [chinese 0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    love: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    health: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -1.25, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
-    study: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
+2027-01-02 wd6: Good score 30.1 (agree 2, against 1)
+  together: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    work: split -0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: thai
+    money: split -0.06, 2/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
+    love: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    health: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
+    study: split 0, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Fair -1.7 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา))) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 辛巳
@@ -3007,8 +3044,9 @@
   [ninestar] Fair 2 best ได้ทั้งวัน (大安 ดีตลอดวัน)
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในรอบหกวัน ทำได้ทุกเรื่อง
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 집 執 (ยึด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับงานก่อสร้าง ปลูกพืช กำจัดศัตรูพืช และวางแผน)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
   [numerology] Fair 2.5
     + เลขวันส่วนตัว 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     + เลขวันส่วนตัวตรงกับเลขเส้นทางชีวิต 6 ของคุณ วันนี้เป็นวันของคุณ ทำอะไรก็คล่อง
@@ -3161,14 +3199,14 @@
     ! ดวงจันทร์อยู่นักษัตรเชษฐา กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
-2027-01-06 wd3: Avoid score -0.4 (agree 2, against 2)
-  together: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    work: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    money: avoid -0.89, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    love: avoid -0.37, 2/5 agree [chinese 0.33, japanese -2, korean 1, thaiIndian -1.5, western 0.33] firm: ninestar, vedic, vedic
-    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 1]
-    travel: avoid -0.67, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -1, western 1] firm: ninestar, vedic, vedic
-    study: mixed (was split) -0.27, 0/5 agree [chinese 0.33, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+2027-01-06 wd3: Fair score 19.9 (agree 2, against 2)
+  together: split -0.11, 2/5 agree [chinese 0.09, japanese -1.71, korean 1.57, thaiIndian -1, western 0.52]
+    work: mixed (was split) -0.17, 1/5 agree [chinese 0, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+    money: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+    love: mixed (was split) -0.17, 0/5 agree [chinese 0.33, japanese -2, korean 2, thaiIndian -1.5, western 0.33] firm: ninestar, vedic, vedic
+    health: veryGood 0.5, 2/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 1]
+    travel: mixed (was split) -0.25, 1/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 1] firm: ninestar, vedic, vedic
+    study: mixed (was split) -0.07, 0/5 agree [chinese 0.33, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
     home: mixed (was split) -0.17, 1/5 agree [chinese 0, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
   [bazi] Fair -0.2 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 乙酉
@@ -3191,8 +3229,9 @@
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
   [numerology] Good 3
     + เลขวันส่วนตัว 1: เหมาะจะเริ่มเรื่องใหม่ สมัครงาน เปิดตัว นำทีม หรือทำงานคนเดียว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ในช่วงนี้ของคุณ วันนี้อาจเจอเรื่องที่ต้องฝึก
@@ -3304,7 +3343,7 @@
 2027-01-09 wd6: Fair score 10.1 (agree 4, against 3)
   together: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     work: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
-    money: mixed (was good) 0.43, 0/5 agree [chinese -1, japanese 2, korean 1, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
+    money: mixed (was good) 0.29, 1/5 agree [chinese -1, japanese 2, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     love: mixed (was split) 0.09, 2/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars
     health: avoid -0.94, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -0.5, western 0] firm: bazi, thai, flyingstars
     travel: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -0.5, western 0] firm: bazi, thai, flyingstars
@@ -3328,8 +3367,9 @@
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้เงิน)
     + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! 12직 폐 閉 (ปิด) เป็นเทพประจำวันฝ่ายปิด (เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค)
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
   [numerology] Fair 2.3
     + เลขวันส่วนตัว 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
     + เลขวันสากล 3: เหมาะจะพบปะผู้คน เขียน นำเสนองาน คิดงานสร้างสรรค์ หรือฉลอง
@@ -3376,6 +3416,7 @@
     + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
   [saju] Avoid -99
     + 12직 건 建 (ตั้ง): ดีสำหรับเริ่มงาน ยื่นเรื่อง พบผู้ใหญ่ และออกเดินทาง
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! วัน 己丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
   [numerology] Fair 0.8
     + เลขวันสากล 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
@@ -3390,14 +3431,14 @@
     + ย้ายเข้านักษัตรธนิษฐา เวลา 16:42
     ! โยควัชระในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
-2027-01-11 wd1: Good score 30.3 (agree 3, against 1)
-  together: good 0.33, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: thai, thai
-    work: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    money: split 0, 2/5 agree [chinese 1.33, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: thai, thai
-    love: split -0.21, 2/5 agree [chinese 1, japanese 0, korean -1, thaiIndian -1.5, western 0.67] firm: thai, thai
-    health: good 0.17, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western -0.67] firm: thai, thai
-    travel: good 0.17, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: thai, thai
-    study: good 0.33, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: thai, thai
+2027-01-11 wd1: Excellent score 40.5 (agree 4, against 1)
+  together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
+    work: veryGood 0.5, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -1, western 0.67] firm: thai, thai
+    money: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
+    love: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
+    health: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67] firm: thai, thai
+    travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0] firm: thai, thai
+    study: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
     home: avoid -0.79, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1.5, western 0.67] firm: bazi, thai, thai, flyingstars
   [bazi] Fair 3 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 庚寅
@@ -3419,8 +3460,9 @@
   [ninestar] Fair -1 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
   [numerology] Fair 2.5
     + เลขวันส่วนตัว 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     + เลขวันส่วนตัวตรงกับเลขเส้นทางชีวิต 6 ของคุณ วันนี้เป็นวันของคุณ ทำอะไรก็คล่อง
@@ -3440,7 +3482,7 @@
 2027-01-12 wd2: Excellent score 41 (agree 2, against 0)
   together: veryGood 1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 1, western 0]
     work: split -0.22, 2/5 agree [chinese 1.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: vedic
-    money: veryGood 0.63, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -0.5, western 0.67] firm: vedic
+    money: veryGood 0.5, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -0.5, western 0.67] firm: vedic
     love: avoid -0.61, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, vedic
     health: avoid -0.45, 2/5 agree [chinese 0.33, japanese -1, korean 0, thaiIndian 0, western -0.67]
     travel: mixed -0.08, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: ziwei, vedic
@@ -3464,7 +3506,8 @@
   [ninestar] Fair -1
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้เงิน)
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Fair 0
+  [saju] Fair -1.5
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
   [numerology] Fair -1.2
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -3481,15 +3524,15 @@
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–12:59: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-2027-01-13 wd3: Avoid score -0.8 (agree 1, against 4)
-  together: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    work: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    money: avoid -0.67, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 1] firm: ninestar
-    love: avoid -0.77, 4/5 agree [chinese -1.33, japanese -2, korean -1, thaiIndian -0.5, western 1] firm: ninestar, ziwei
-    health: split -0.33, 2/5 agree [chinese -1, japanese 1, korean -1, thaiIndian 0, western -0.33] firm: bazi
-    travel: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    study: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    home: avoid -1, 3/5 agree [chinese -1.33, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
+2027-01-13 wd3: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    work: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    money: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 1] firm: ninestar
+    love: avoid -0.71, 3/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian -0.5, western 1] firm: ninestar, ziwei
+    health: split -0.11, 1/5 agree [chinese -1, japanese 1, korean 0, thaiIndian 0, western -0.33] firm: bazi
+    travel: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    study: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    home: avoid -1, 2/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -3.2 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว))) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
@@ -3512,7 +3555,8 @@
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในรอบหกวัน ทำได้ทุกเรื่อง
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
-  [saju] Avoid -2
+  [saju] Fair 0
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Good 3
     + เลขวันส่วนตัว 8: เหมาะจะทำธุรกิจ จัดการเงิน เจรจา ตัดสินใจ หรือติดต่อผู้ใหญ่ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -3531,14 +3575,14 @@
     ! นักษัตรและดิถีเหมาะกับเรื่องนี้ แต่ช่วงที่ใช้ได้ของวันไม่มีฤกษ์ดีเลย
     ! โยคปริฆะในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
-2027-01-14 wd4: Excellent score 40.5 (agree 3, against 0)
-  together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
-    work: good 0.39, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0.5, western 1.33] firm: flyingstars
-    money: mixed 0, 3/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: flyingstars
-    love: veryGood 0.72, 3/5 agree [chinese 0, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
-    health: avoid -0.67, 1/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
-    travel: avoid -0.55, 2/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian 0, western 0.67] firm: bazi, ziwei
-    study: veryGood 0.59, 2/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
+2027-01-14 wd4: Excellent score 40.6 (agree 4, against 0)
+  together: veryGood 0.63, 4/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
+    work: veryGood 0.54, 3/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0.5, western 1.33] firm: flyingstars
+    money: good 0.33, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: flyingstars
+    love: veryGood 1.06, 3/5 agree [chinese 0, japanese 0, korean 2, thaiIndian 0.5, western 0.67]
+    health: good 0.16, 1/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0, western 0] firm: bazi
+    travel: mixed -0.33, 3/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: bazi, ziwei
+    study: veryGood 0.72, 3/5 agree [chinese 0, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
     home: good 0.33, 2/5 agree [chinese 1.33, japanese -1, korean 0, thaiIndian 0, western 0.67]
   [bazi] Good 4 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 癸巳
@@ -3557,8 +3601,9 @@
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Fair -1 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
     ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
   [numerology] Fair -0.5
     + เลขวันสากล 8: เหมาะจะทำธุรกิจ จัดการเงิน เจรจา ตัดสินใจ หรือติดต่อผู้ใหญ่ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -3717,14 +3762,14 @@
     ! ดวงจันทร์อยู่นักษัตรภรณี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-18 wd1: Fair score 19.8 (agree 2, against 4)
-  together: split -0.2, 3/5 agree [chinese -0.67, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
-    work: split -0.13, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
-    money: avoid -0.5, 3/5 agree [chinese -0.67, japanese -1, korean 0, thaiIndian -1, western 0.67] firm: thai
-    love: avoid -0.5, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -1.5, western 0.67] firm: bazi, thai, ninestar
-    health: avoid -0.83, 3/5 agree [chinese -1, japanese -1, korean 0, thaiIndian -0.5, western 0] firm: thai, ziwei
-    travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    study: split -0.33, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.79, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1.5, western 0.67] firm: bazi, thai, flyingstars
+  together: split -0.19, 3/5 agree [chinese -0.67, japanese -1, korean 1.43, thaiIndian -1.07, western 0.38]
+    work: split 0.07, 2/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian -1, western 0.67] firm: thai
+    money: split -0.2, 3/5 agree [chinese -0.67, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
+    love: mixed (was split) -0.3, 0/5 agree [chinese -0.67, japanese -2, korean 2, thaiIndian -1.5, western 0.67] firm: bazi, thai, ninestar
+    health: avoid -0.37, 3/5 agree [chinese -1, japanese -1, korean 1, thaiIndian -0.5, western 0] firm: thai, ziwei
+    travel: split -0.11, 1/5 agree [chinese -0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    study: split -0.08, 2/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian -1, western 0] firm: thai
+    home: avoid -0.43, 3/5 agree [chinese -1.33, japanese -1, korean 1, thaiIndian -1.5, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -2.7
     + เสาวัน 丁酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -3746,8 +3791,9 @@
   [ninestar] Avoid -2
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
   [numerology] Fair 2.3
     + เลขวันส่วนตัว 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
     + เลขวันสากล 3: เหมาะจะพบปะผู้คน เขียน นำเสนองาน คิดงานสร้างสรรค์ หรือฉลอง
@@ -3857,7 +3903,7 @@
 2027-01-21 wd4: Avoid score -0.6 (agree 3, against 4)
   together: avoid -0.62, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, flyingstars, vedic
     work: avoid -1.22, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -1, western 0] firm: ninestar, flyingstars, flyingstars, vedic
-    money: avoid -0.4, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -1, western 0.67] firm: ninestar, flyingstars, flyingstars, vedic
+    money: avoid -0.75, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -1, western 0.67] firm: ninestar, flyingstars, flyingstars, vedic
     love: avoid -0.54, 2/5 agree [chinese -0.33, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, flyingstars, vedic
     health: avoid -0.54, 3/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0.5, western -0.67] firm: flyingstars
     travel: avoid -1.25, 4/5 agree [chinese -1, japanese -2, korean -1, thaiIndian -1, western 0] firm: ninestar, flyingstars, vedic
@@ -3882,8 +3928,9 @@
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้เงิน)
     + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! 12직 폐 閉 (ปิด) เป็นเทพประจำวันฝ่ายปิด (เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค)
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
   [numerology] Fair -1.2
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -3933,6 +3980,7 @@
     + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
   [saju] Avoid -99
     + 12직 건 建 (ตั้ง): ดีสำหรับเริ่มงาน ยื่นเรื่อง พบผู้ใหญ่ และออกเดินทาง
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! วัน 辛丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
   [numerology] Good 3
     + เลขวันส่วนตัว 8: เหมาะจะทำธุรกิจ จัดการเงิน เจรจา ตัดสินใจ หรือติดต่อผู้ใหญ่ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -3951,14 +3999,14 @@
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! โยควิษกัมภะในช่วงนั้น นับเป็นโยคไม่ดี
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:08: อย่าจัดงานมงคลช่วงนั้น
-2027-01-23 wd6: Good score 30.4 (agree 2, against 0)
-  together: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    work: good 0.45, 2/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 1, western 0.67] firm: flyingstars
-    money: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -0.94, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -0.5, western 0] firm: bazi, ziwei
-    health: good 0.22, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western -0.67]
-    travel: good 0.16, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian 0, western 0] firm: bazi
-    study: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
+2027-01-23 wd6: Excellent score 40.6 (agree 3, against 0)
+  together: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
+    work: veryGood 0.59, 3/5 agree [chinese -0.33, japanese 0, korean 1, thaiIndian 1, western 0.67] firm: flyingstars
+    money: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
+    love: avoid -0.91, 2/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: bazi, ziwei
+    health: veryGood 0.55, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67]
+    travel: good 0.44, 2/5 agree [chinese -0.67, japanese 1, korean 1, thaiIndian 0, western 0] firm: bazi
+    study: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
     home: split -0.17, 2/5 agree [chinese 1, japanese -1, korean 0, thaiIndian -0.5, western 0]
   [bazi] Good 6 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 壬寅
@@ -3980,8 +4028,9 @@
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Fair 0 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
   [numerology] Fair -0.5
     + เลขวันสากล 8: เหมาะจะทำธุรกิจ จัดการเงิน เจรจา ตัดสินใจ หรือติดต่อผู้ใหญ่ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -4000,7 +4049,7 @@
 2027-01-24 wd0: Avoid score -0.4 (agree 2, against 2)
   together: avoid -0.45, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, vedic
     work: avoid -0.42, 2/5 agree [chinese 1, japanese 0, korean -1, thaiIndian -2, western 0.33] firm: thai, vedic
-    money: split 0.08, 3/5 agree [chinese 1, japanese 0, korean 1, thaiIndian -2, western 0.33] firm: thai, vedic
+    money: split -0.22, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, vedic
     love: avoid -1.22, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -2, western 0.33] firm: thai, ninestar, vedic
     health: avoid -0.72, 2/5 agree [chinese 0, japanese -1, korean 0, thaiIndian -1.5, western 0.33] firm: thai
     travel: avoid -0.56, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, ziwei, vedic
@@ -4027,7 +4076,8 @@
   [ninestar] Fair -1
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้เงิน)
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Fair 0
+  [saju] Fair -1.5
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
   [numerology] Good 3
     + เลขวันส่วนตัว 1: เหมาะจะเริ่มเรื่องใหม่ สมัครงาน เปิดตัว นำทีม หรือทำงานคนเดียว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ในช่วงนี้ของคุณ วันนี้อาจเจอเรื่องที่ต้องฝึก
@@ -4043,15 +4093,15 @@
     ! ดวงจันทร์อยู่นักษัตรมาฆะ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-25 wd1: Fair score 19.7 (agree 2, against 4)
-  together: split -0.33, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    work: avoid -0.5, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai, flyingstars
-    money: avoid -0.5, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai, flyingstars
-    love: avoid -0.46, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    health: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    travel: split 0, 2/5 agree [chinese 0, japanese 2, korean -1, thaiIndian -1, western 0] firm: thai
-    study: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.62, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Fair score 19.8 (agree 2, against 3)
+  together: split -0.22, 2/5 agree [chinese -0.67, japanese 1.14, korean 0, thaiIndian -1.14, western 0]
+    work: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
+    money: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
+    love: split -0.28, 1/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
+    health: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
+    travel: good 0.33, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian -1, western 0] firm: thai
+    study: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
+    home: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai, flyingstars
   [bazi] Avoid -3.2 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
@@ -4073,7 +4123,8 @@
   [ninestar] Good 4.5 best ได้ทั้งวัน (大安 ดีตลอดวัน)
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในรอบหกวัน ทำได้ทุกเรื่อง
     + ดาวประจำวัน 五黄土星 หนุนดาวประจำตัว 六白金星 ของคุณ
-  [saju] Avoid -2
+  [saju] Fair 0
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair 1.5
     + เลขวันสากล 1: เหมาะจะเริ่มเรื่องใหม่ สมัครงาน เปิดตัว นำทีม หรือทำงานคนเดียว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -4092,14 +4143,14 @@
     ! ดวงจันทร์อยู่นักษัตรปุรพผลคุนี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:41: อย่าจัดงานมงคลช่วงนั้น
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-26 wd2: Fair score 10.1 (agree 3, against 1)
-  together: mixed 0.09, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai
-    work: avoid -0.58, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai, flyingstars
-    money: avoid -0.58, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai, flyingstars
-    love: veryGood 0.5, 2/5 agree [chinese 1, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
-    health: mixed -0.16, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.78, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: bazi, thai
-    study: mixed -0.16, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
+2027-01-26 wd2: Good score 30.4 (agree 4, against 1)
+  together: good 0.39, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
+    work: mixed -0.06, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai, flyingstars
+    money: mixed -0.06, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai, flyingstars
+    love: veryGood 0.83, 2/5 agree [chinese 1, japanese 0, korean 2, thaiIndian -0.5, western 0] firm: thai
+    health: good 0.22, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    study: good 0.22, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     home: veryGood 1.17, 2/5 agree [chinese 2, japanese 0, korean 2, thaiIndian -0.5, western 0] firm: thai
   [bazi] Fair 3 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 乙巳
@@ -4119,8 +4170,9 @@
   [ninestar] Fair 0 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
   [numerology] Fair 1.5
     + เลขวันส่วนตัว 3: เหมาะจะพบปะผู้คน เขียน นำเสนองาน คิดงานสร้างสรรค์ หรือฉลอง
   [flyingstars] Good 3
@@ -4279,14 +4331,14 @@
     ! โยคศูละในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
 2027-01-30 wd6: Fair score 19.9 (agree 2, against 3)
-  together: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
-    work: split -0.08, 1/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian 0, western 0]
-    money: avoid -0.61, 2/5 agree [chinese -0.33, japanese -1, korean 0, thaiIndian -0.5, western 0]
-    love: avoid -0.54, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -0.5, western 0] firm: ninestar, ziwei
-    health: mixed -0.33, 3/5 agree [chinese 0.33, japanese -1, korean 0, thaiIndian 0, western 0]
-    travel: avoid -0.5, 2/5 agree [chinese 0, japanese -1, korean 0, thaiIndian -0.5, western 0]
-    study: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
-    home: avoid -1.11, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1, western 0] firm: bazi, flyingstars
+  together: split -0.12, 2/5 agree [chinese -0.33, japanese -1.14, korean 1.43, thaiIndian -0.43, western 0]
+    work: good 0.17, 1/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian 0, western 0]
+    money: split -0.21, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -0.5, western 0]
+    love: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese -2, korean 2, thaiIndian -0.5, western 0] firm: ninestar, ziwei
+    health: good 0.11, 2/5 agree [chinese 0.33, japanese -1, korean 1, thaiIndian 0, western 0]
+    travel: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
+    study: good 0.13, 1/5 agree [chinese 0, japanese -1, korean 2, thaiIndian -0.5, western 0]
+    home: avoid -0.58, 3/5 agree [chinese -1.33, japanese -1, korean 1, thaiIndian -1, western 0] firm: bazi, flyingstars
   [bazi] Avoid -3.2 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 己酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -4306,8 +4358,9 @@
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Avoid -3
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
   [numerology] Fair -1.2
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -4372,38 +4425,39 @@
 ==================== th, daytime only true: ranked ====================
 
 2027-01-12 Excellent 41
+2027-01-14 Excellent 40.6
 2027-01-19 Excellent 40.6
+2027-01-23 Excellent 40.6
 2027-01-27 Excellent 40.6
-2027-01-14 Excellent 40.5
+2027-01-11 Excellent 40.5
 2027-01-15 Excellent 40.5
 2027-01-20 Excellent 40.5
 2027-01-08 Good 30.5
-2027-01-23 Good 30.4
-2027-01-11 Good 30.3
+2027-01-26 Good 30.4
+2027-01-02 Good 30.1
 2027-01-31 Good 30.1
+2027-01-06 Fair 19.9
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-18 Fair 19.8
-2027-01-25 Fair 19.7
+2027-01-25 Fair 19.8
 2027-01-09 Fair 10.1
-2027-01-26 Fair 10.1
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
 2027-01-01 Fair 9.7
-2027-01-02 Fair 9.7
 2027-01-04 Fair 9.7
 
 ==================== th, daytime only false ====================
 
 2027-01-01 wd5: Fair score 10.1 (agree 1, against 1)
   together: mixed 0.09, 4/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    work: avoid -1, 2/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
+    work: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
     money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -1.33, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0] firm: bazi, ninestar
-    health: mixed -0.17, 3/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0.5, western 0]
+    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, ninestar
+    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
     travel: avoid -1, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
     study: veryGood 0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    home: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean -1, thaiIndian 0, western 0]
+    home: good 0.33, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0]
   [bazi] Avoid -5.5 best 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 庚辰
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
@@ -4425,8 +4479,9 @@
     + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Fair -1
+  [saju] Fair 1
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair 0.8
     + เลขวันสากล 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
@@ -4444,14 +4499,14 @@
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 6 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
     ! ฤกษ์ดีมีแค่ตั้งแต่ 21:11 น. เลือกวันอื่นสะดวกกว่า
-2027-01-02 wd6: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    work: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
-    money: split -0.29, 2/5 agree [chinese 0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    love: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    health: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -1.25, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
-    study: avoid -0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
+2027-01-02 wd6: Good score 30.1 (agree 2, against 1)
+  together: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    work: split -0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: thai
+    money: split -0.06, 2/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
+    love: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    health: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
+    study: split 0, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Fair -1.7 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา))) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 辛巳
@@ -4472,8 +4527,9 @@
   [ninestar] Fair 2 best ได้ทั้งวัน (大安 ดีตลอดวัน)
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในรอบหกวัน ทำได้ทุกเรื่อง
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 집 執 (ยึด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับงานก่อสร้าง ปลูกพืช กำจัดศัตรูพืช และวางแผน)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
   [numerology] Fair 2.5
     + เลขวันส่วนตัว 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     + เลขวันส่วนตัวตรงกับเลขเส้นทางชีวิต 6 ของคุณ วันนี้เป็นวันของคุณ ทำอะไรก็คล่อง
@@ -4625,14 +4681,14 @@
     ! ดวงจันทร์อยู่นักษัตรเชษฐา กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! โยคคัณฑะในช่วงนั้น นับเป็นโยคไม่ดี
-2027-01-06 wd3: Avoid score -0.4 (agree 2, against 2)
-  together: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    work: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    money: avoid -0.89, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
-    love: avoid -0.37, 2/5 agree [chinese 0.33, japanese -2, korean 1, thaiIndian -1.5, western 0.33] firm: ninestar, vedic, vedic
-    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 1]
-    travel: avoid -0.67, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -1, western 1] firm: ninestar, vedic, vedic
-    study: mixed (was split) -0.27, 0/5 agree [chinese 0.33, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+2027-01-06 wd3: Fair score 19.9 (agree 2, against 2)
+  together: split -0.11, 2/5 agree [chinese 0.09, japanese -1.71, korean 1.57, thaiIndian -1, western 0.52]
+    work: mixed (was split) -0.17, 1/5 agree [chinese 0, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+    money: avoid -0.42, 2/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
+    love: mixed (was split) -0.17, 0/5 agree [chinese 0.33, japanese -2, korean 2, thaiIndian -1.5, western 0.33] firm: ninestar, vedic, vedic
+    health: veryGood 0.5, 2/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 1]
+    travel: mixed (was split) -0.25, 1/5 agree [chinese 0, japanese -2, korean 1, thaiIndian -1, western 1] firm: ninestar, vedic, vedic
+    study: mixed (was split) -0.07, 0/5 agree [chinese 0.33, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
     home: mixed (was split) -0.17, 1/5 agree [chinese 0, japanese -2, korean 2, thaiIndian -1, western 0.33] firm: ninestar, vedic, vedic
   [bazi] Fair -0.2 best 00:00–01:00 (ยาม 丙子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุไม้ช่วยคุณ) · 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 乙酉
@@ -4655,8 +4711,9 @@
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
   [numerology] Good 3
     + เลขวันส่วนตัว 1: เหมาะจะเริ่มเรื่องใหม่ สมัครงาน เปิดตัว นำทีม หรือทำงานคนเดียว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ในช่วงนี้ของคุณ วันนี้อาจเจอเรื่องที่ต้องฝึก
@@ -4768,7 +4825,7 @@
 2027-01-09 wd6: Fair score 10.1 (agree 4, against 3)
   together: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     work: mixed (was good) 0.13, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
-    money: mixed (was good) 0.43, 0/5 agree [chinese -1, japanese 2, korean 1, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
+    money: mixed (was good) 0.29, 1/5 agree [chinese -1, japanese 2, korean 0, thaiIndian -0.5, western 0.67] firm: thai, flyingstars
     love: mixed (was split) 0.09, 2/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1, western 0.67] firm: thai, flyingstars
     health: avoid -0.94, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -0.5, western 0] firm: bazi, thai, flyingstars
     travel: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -0.5, western 0] firm: bazi, thai, flyingstars
@@ -4792,8 +4849,9 @@
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้เงิน)
     + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! 12직 폐 閉 (ปิด) เป็นเทพประจำวันฝ่ายปิด (เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค)
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
   [numerology] Fair 2.3
     + เลขวันส่วนตัว 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
     + เลขวันสากล 3: เหมาะจะพบปะผู้คน เขียน นำเสนองาน คิดงานสร้างสรรค์ หรือฉลอง
@@ -4840,6 +4898,7 @@
     + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
   [saju] Avoid -99
     + 12직 건 建 (ตั้ง): ดีสำหรับเริ่มงาน ยื่นเรื่อง พบผู้ใหญ่ และออกเดินทาง
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! วัน 己丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
   [numerology] Fair 0.8
     + เลขวันสากล 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
@@ -4854,14 +4913,14 @@
     + ย้ายเข้านักษัตรธนิษฐา เวลา 16:42
     ! โยควัชระในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
-2027-01-11 wd1: Good score 30.3 (agree 3, against 1)
-  together: good 0.33, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: thai, thai
-    work: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    money: split 0, 2/5 agree [chinese 1.33, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: thai, thai
-    love: split -0.21, 2/5 agree [chinese 1, japanese 0, korean -1, thaiIndian -1.5, western 0.67] firm: thai, thai
-    health: good 0.17, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western -0.67] firm: thai, thai
-    travel: good 0.17, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: thai, thai
-    study: good 0.33, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: thai, thai
+2027-01-11 wd1: Excellent score 40.5 (agree 4, against 1)
+  together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
+    work: veryGood 0.5, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -1, western 0.67] firm: thai, thai
+    money: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
+    love: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
+    health: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67] firm: thai, thai
+    travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0] firm: thai, thai
+    study: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
     home: avoid -0.79, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1.5, western 0.67] firm: bazi, thai, thai, flyingstars
   [bazi] Fair 3 best 00:00–01:00 (ยาม 丙子: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุน้ำช่วยคุณ) · 23:00–24:00 (ยาม 戊子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 庚寅
@@ -4883,8 +4942,9 @@
   [ninestar] Fair -1 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
   [numerology] Fair 2.5
     + เลขวันส่วนตัว 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     + เลขวันส่วนตัวตรงกับเลขเส้นทางชีวิต 6 ของคุณ วันนี้เป็นวันของคุณ ทำอะไรก็คล่อง
@@ -4904,7 +4964,7 @@
 2027-01-12 wd2: Excellent score 41 (agree 2, against 0)
   together: veryGood 1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 1, western 0]
     work: split -0.22, 2/5 agree [chinese 1.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: vedic
-    money: veryGood 0.63, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -0.5, western 0.67] firm: vedic
+    money: veryGood 0.5, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -0.5, western 0.67] firm: vedic
     love: avoid -0.61, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, vedic
     health: avoid -0.45, 2/5 agree [chinese 0.33, japanese -1, korean 0, thaiIndian 0, western -0.67]
     travel: mixed -0.08, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: ziwei, vedic
@@ -4928,7 +4988,8 @@
   [ninestar] Fair -1
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้เงิน)
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Fair 0
+  [saju] Fair -1.5
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
   [numerology] Fair -1.2
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -4945,15 +5006,15 @@
     ! วันอังคาร (มังคลวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–12:59: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-2027-01-13 wd3: Avoid score -0.8 (agree 1, against 4)
-  together: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    work: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    money: avoid -0.67, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 1] firm: ninestar
-    love: avoid -0.77, 4/5 agree [chinese -1.33, japanese -2, korean -1, thaiIndian -0.5, western 1] firm: ninestar, ziwei
-    health: split -0.33, 2/5 agree [chinese -1, japanese 1, korean -1, thaiIndian 0, western -0.33] firm: bazi
-    travel: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    study: avoid -0.83, 3/5 agree [chinese -0.67, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: ninestar
-    home: avoid -1, 3/5 agree [chinese -1.33, japanese -2, korean -1, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
+2027-01-13 wd3: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    work: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    money: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 1] firm: ninestar
+    love: avoid -0.71, 3/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian -0.5, western 1] firm: ninestar, ziwei
+    health: split -0.11, 1/5 agree [chinese -1, japanese 1, korean 0, thaiIndian 0, western -0.33] firm: bazi
+    travel: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    study: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
+    home: avoid -1, 2/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -3.2 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
@@ -4976,7 +5037,8 @@
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในรอบหกวัน ทำได้ทุกเรื่อง
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
-  [saju] Avoid -2
+  [saju] Fair 0
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Good 3
     + เลขวันส่วนตัว 8: เหมาะจะทำธุรกิจ จัดการเงิน เจรจา ตัดสินใจ หรือติดต่อผู้ใหญ่ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -4995,14 +5057,14 @@
     ! นักษัตรและดิถีเหมาะกับเรื่องนี้ แต่ช่วงที่ใช้ได้ของวันไม่มีฤกษ์ดีเลย
     ! โยคปริฆะในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
-2027-01-14 wd4: Excellent score 40.5 (agree 3, against 0)
-  together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
-    work: good 0.39, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0.5, western 1.33] firm: flyingstars
-    money: mixed 0, 3/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: flyingstars
-    love: veryGood 0.72, 3/5 agree [chinese 0, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
-    health: avoid -0.67, 1/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
-    travel: avoid -0.55, 2/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian 0, western 0.67] firm: bazi, ziwei
-    study: veryGood 0.59, 2/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
+2027-01-14 wd4: Excellent score 40.6 (agree 4, against 0)
+  together: veryGood 0.63, 4/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
+    work: veryGood 0.54, 3/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0.5, western 1.33] firm: flyingstars
+    money: good 0.33, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: flyingstars
+    love: veryGood 1.06, 3/5 agree [chinese 0, japanese 0, korean 2, thaiIndian 0.5, western 0.67]
+    health: good 0.16, 1/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian 0, western 0] firm: bazi
+    travel: mixed -0.33, 3/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0.67] firm: bazi, ziwei
+    study: veryGood 0.72, 3/5 agree [chinese 0, japanese 0, korean 1, thaiIndian 0.5, western 0.67]
     home: good 0.33, 2/5 agree [chinese 1.33, japanese -1, korean 0, thaiIndian 0, western 0.67]
   [bazi] Good 4 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 癸巳
@@ -5021,8 +5083,9 @@
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Fair -1 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
     ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
   [numerology] Fair -0.5
     + เลขวันสากล 8: เหมาะจะทำธุรกิจ จัดการเงิน เจรจา ตัดสินใจ หรือติดต่อผู้ใหญ่ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -5181,14 +5244,14 @@
     ! ดวงจันทร์อยู่นักษัตรภรณี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-18 wd1: Fair score 19.8 (agree 2, against 4)
-  together: split -0.2, 3/5 agree [chinese -0.67, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
-    work: split -0.13, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
-    money: avoid -0.5, 3/5 agree [chinese -0.67, japanese -1, korean 0, thaiIndian -1, western 0.67] firm: thai
-    love: avoid -0.5, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -1.5, western 0.67] firm: bazi, thai, ninestar
-    health: avoid -0.83, 3/5 agree [chinese -1, japanese -1, korean 0, thaiIndian -0.5, western 0] firm: thai, ziwei
-    travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    study: split -0.33, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.79, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1.5, western 0.67] firm: bazi, thai, flyingstars
+  together: split -0.19, 3/5 agree [chinese -0.67, japanese -1, korean 1.43, thaiIndian -1.07, western 0.38]
+    work: split 0.07, 2/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian -1, western 0.67] firm: thai
+    money: split -0.2, 3/5 agree [chinese -0.67, japanese -1, korean 1, thaiIndian -1, western 0.67] firm: thai
+    love: mixed (was split) -0.3, 0/5 agree [chinese -0.67, japanese -2, korean 2, thaiIndian -1.5, western 0.67] firm: bazi, thai, ninestar
+    health: avoid -0.37, 3/5 agree [chinese -1, japanese -1, korean 1, thaiIndian -0.5, western 0] firm: thai, ziwei
+    travel: split -0.11, 1/5 agree [chinese -0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    study: split -0.08, 2/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian -1, western 0] firm: thai
+    home: avoid -0.43, 3/5 agree [chinese -1.33, japanese -1, korean 1, thaiIndian -1.5, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -2.7 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุไม้ช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ)
     + เสาวัน 丁酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -5210,8 +5273,9 @@
   [ninestar] Avoid -2
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
   [numerology] Fair 2.3
     + เลขวันส่วนตัว 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
     + เลขวันสากล 3: เหมาะจะพบปะผู้คน เขียน นำเสนองาน คิดงานสร้างสรรค์ หรือฉลอง
@@ -5321,7 +5385,7 @@
 2027-01-21 wd4: Avoid score -0.6 (agree 3, against 4)
   together: avoid -0.62, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, flyingstars, vedic
     work: avoid -1.22, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -1, western 0] firm: ninestar, flyingstars, flyingstars, vedic
-    money: avoid -0.4, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -1, western 0.67] firm: ninestar, flyingstars, flyingstars, vedic
+    money: avoid -0.75, 3/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian -1, western 0.67] firm: ninestar, flyingstars, flyingstars, vedic
     love: avoid -0.54, 2/5 agree [chinese -0.33, japanese -2, korean 0, thaiIndian -0.5, western 0.67] firm: ninestar, flyingstars, vedic
     health: avoid -0.54, 3/5 agree [chinese -1, japanese 0, korean -1, thaiIndian 0.5, western -0.67] firm: flyingstars
     travel: avoid -1.25, 4/5 agree [chinese -1, japanese -2, korean -1, thaiIndian -1, western 0] firm: ninestar, flyingstars, vedic
@@ -5346,8 +5410,9 @@
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้เงิน)
     + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! 12직 폐 閉 (ปิด) เป็นเทพประจำวันฝ่ายปิด (เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค)
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
   [numerology] Fair -1.2
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -5397,6 +5462,7 @@
     + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
   [saju] Avoid -99
     + 12직 건 建 (ตั้ง): ดีสำหรับเริ่มงาน ยื่นเรื่อง พบผู้ใหญ่ และออกเดินทาง
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! วัน 辛丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
   [numerology] Good 3
     + เลขวันส่วนตัว 8: เหมาะจะทำธุรกิจ จัดการเงิน เจรจา ตัดสินใจ หรือติดต่อผู้ใหญ่ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -5415,14 +5481,14 @@
     + จันทรพละ: ดวงจันทร์อยู่ราศีที่ 3 จากดวงจันทร์กำเนิดของคุณ เป็นดวงจันทร์ที่มีกำลังสำหรับคุณ
     ! โยควิษกัมภะในช่วงนั้น นับเป็นโยคไม่ดี
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:08: อย่าจัดงานมงคลช่วงนั้น
-2027-01-23 wd6: Good score 30.4 (agree 2, against 0)
-  together: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    work: good 0.45, 2/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 1, western 0.67] firm: flyingstars
-    money: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -0.94, 3/5 agree [chinese -1.33, japanese 0, korean -1, thaiIndian -0.5, western 0] firm: bazi, ziwei
-    health: good 0.22, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western -0.67]
-    travel: good 0.16, 1/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian 0, western 0] firm: bazi
-    study: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
+2027-01-23 wd6: Excellent score 40.6 (agree 3, against 0)
+  together: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
+    work: veryGood 0.59, 3/5 agree [chinese -0.33, japanese 0, korean 1, thaiIndian 1, western 0.67] firm: flyingstars
+    money: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
+    love: avoid -0.91, 2/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: bazi, ziwei
+    health: veryGood 0.55, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67]
+    travel: good 0.44, 2/5 agree [chinese -0.67, japanese 1, korean 1, thaiIndian 0, western 0] firm: bazi
+    study: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
     home: split -0.17, 2/5 agree [chinese 1, japanese -1, korean 0, thaiIndian -0.5, western 0]
   [bazi] Good 6 best 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 壬寅
@@ -5444,8 +5510,9 @@
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Fair 0 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
   [numerology] Fair -0.5
     + เลขวันสากล 8: เหมาะจะทำธุรกิจ จัดการเงิน เจรจา ตัดสินใจ หรือติดต่อผู้ใหญ่ เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -5464,7 +5531,7 @@
 2027-01-24 wd0: Avoid score -0.4 (agree 2, against 2)
   together: avoid -0.45, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, vedic
     work: avoid -0.42, 2/5 agree [chinese 1, japanese 0, korean -1, thaiIndian -2, western 0.33] firm: thai, vedic
-    money: split 0.08, 3/5 agree [chinese 1, japanese 0, korean 1, thaiIndian -2, western 0.33] firm: thai, vedic
+    money: split -0.22, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, vedic
     love: avoid -1.22, 2/5 agree [chinese 0, japanese -2, korean 0, thaiIndian -2, western 0.33] firm: thai, ninestar, vedic
     health: avoid -0.72, 2/5 agree [chinese 0, japanese -1, korean 0, thaiIndian -1.5, western 0.33] firm: thai
     travel: avoid -0.56, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -2, western 0.33] firm: thai, ziwei, vedic
@@ -5491,7 +5558,8 @@
   [ninestar] Fair -1
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้เงิน)
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Fair 0
+  [saju] Fair -1.5
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
   [numerology] Good 3
     + เลขวันส่วนตัว 1: เหมาะจะเริ่มเรื่องใหม่ สมัครงาน เปิดตัว นำทีม หรือทำงานคนเดียว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ในช่วงนี้ของคุณ วันนี้อาจเจอเรื่องที่ต้องฝึก
@@ -5507,15 +5575,15 @@
     ! ดวงจันทร์อยู่นักษัตรมาฆะ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-25 wd1: Fair score 19.7 (agree 2, against 4)
-  together: split -0.33, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    work: avoid -0.5, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai, flyingstars
-    money: avoid -0.5, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai, flyingstars
-    love: avoid -0.46, 2/5 agree [chinese -0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
-    health: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    travel: split 0, 2/5 agree [chinese 0, japanese 2, korean -1, thaiIndian -1, western 0] firm: thai
-    study: avoid -0.42, 3/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.62, 3/5 agree [chinese -1, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Fair score 19.8 (agree 2, against 3)
+  together: split -0.22, 2/5 agree [chinese -0.67, japanese 1.14, korean 0, thaiIndian -1.14, western 0]
+    work: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
+    money: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
+    love: split -0.28, 1/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
+    health: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
+    travel: good 0.33, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian -1, western 0] firm: thai
+    study: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
+    home: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai, flyingstars
   [bazi] Avoid -3.2 best 21:00–23:00 (ยาม 乙亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
@@ -5537,7 +5605,8 @@
   [ninestar] Good 4.5 best ได้ทั้งวัน (大安 ดีตลอดวัน)
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในรอบหกวัน ทำได้ทุกเรื่อง
     + ดาวประจำวัน 五黄土星 หนุนดาวประจำตัว 六白金星 ของคุณ
-  [saju] Avoid -2
+  [saju] Fair 0
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair 1.5
     + เลขวันสากล 1: เหมาะจะเริ่มเรื่องใหม่ สมัครงาน เปิดตัว นำทีม หรือทำงานคนเดียว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -5556,14 +5625,14 @@
     ! ดวงจันทร์อยู่นักษัตรปุรพผลคุนี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:41: อย่าจัดงานมงคลช่วงนั้น
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-26 wd2: Fair score 10.1 (agree 3, against 1)
-  together: mixed 0.09, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai
-    work: avoid -0.58, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai, flyingstars
-    money: avoid -0.58, 2/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian -0.5, western 0] firm: thai, flyingstars
-    love: veryGood 0.5, 2/5 agree [chinese 1, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
-    health: mixed -0.16, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.78, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1, western 0] firm: bazi, thai
-    study: mixed -0.16, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
+2027-01-26 wd2: Good score 30.4 (agree 4, against 1)
+  together: good 0.39, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
+    work: mixed -0.06, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai, flyingstars
+    money: mixed -0.06, 2/5 agree [chinese -0.67, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai, flyingstars
+    love: veryGood 0.83, 2/5 agree [chinese 1, japanese 0, korean 2, thaiIndian -0.5, western 0] firm: thai
+    health: good 0.22, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    study: good 0.22, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     home: veryGood 1.17, 2/5 agree [chinese 2, japanese 0, korean 2, thaiIndian -0.5, western 0] firm: thai
   [bazi] Fair 3 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 乙巳
@@ -5583,8 +5652,9 @@
   [ninestar] Fair 0 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
-  [saju] Fair 1
+  [saju] Good 3
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
   [numerology] Fair 1.5
     + เลขวันส่วนตัว 3: เหมาะจะพบปะผู้คน เขียน นำเสนองาน คิดงานสร้างสรรค์ หรือฉลอง
   [flyingstars] Good 3
@@ -5743,14 +5813,14 @@
     ! โยคศูละในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
 2027-01-30 wd6: Fair score 19.9 (agree 2, against 3)
-  together: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
-    work: split -0.08, 1/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian 0, western 0]
-    money: avoid -0.61, 2/5 agree [chinese -0.33, japanese -1, korean 0, thaiIndian -0.5, western 0]
-    love: avoid -0.54, 3/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian -0.5, western 0] firm: ninestar, ziwei
-    health: mixed -0.33, 3/5 agree [chinese 0.33, japanese -1, korean 0, thaiIndian 0, western 0]
-    travel: avoid -0.5, 2/5 agree [chinese 0, japanese -1, korean 0, thaiIndian -0.5, western 0]
-    study: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
-    home: avoid -1.11, 3/5 agree [chinese -1.33, japanese -1, korean 0, thaiIndian -1, western 0] firm: bazi, flyingstars
+  together: split -0.12, 2/5 agree [chinese -0.33, japanese -1.14, korean 1.43, thaiIndian -0.43, western 0]
+    work: good 0.17, 1/5 agree [chinese -0.33, japanese -1, korean 2, thaiIndian 0, western 0]
+    money: split -0.21, 2/5 agree [chinese -0.33, japanese -1, korean 1, thaiIndian -0.5, western 0]
+    love: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese -2, korean 2, thaiIndian -0.5, western 0] firm: ninestar, ziwei
+    health: good 0.11, 2/5 agree [chinese 0.33, japanese -1, korean 1, thaiIndian 0, western 0]
+    travel: split -0.12, 2/5 agree [chinese 0, japanese -1, korean 1, thaiIndian -0.5, western 0]
+    study: good 0.13, 1/5 agree [chinese 0, japanese -1, korean 2, thaiIndian -0.5, western 0]
+    home: avoid -0.58, 3/5 agree [chinese -1.33, japanese -1, korean 1, thaiIndian -1, western 0] firm: bazi, flyingstars
   [bazi] Avoid -3.2 best 00:00–01:00 (ยาม 甲子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 己酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -5770,8 +5840,9 @@
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Avoid -3
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
-  [saju] Good 3
+  [saju] Excellent 5
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
   [numerology] Fair -1.2
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -5837,22 +5908,23 @@
 
 2027-01-12 Excellent 41
 2027-01-08 Excellent 40.6
+2027-01-14 Excellent 40.6
 2027-01-19 Excellent 40.6
+2027-01-23 Excellent 40.6
 2027-01-27 Excellent 40.6
-2027-01-14 Excellent 40.5
+2027-01-11 Excellent 40.5
 2027-01-15 Excellent 40.5
 2027-01-20 Excellent 40.5
-2027-01-23 Good 30.4
-2027-01-11 Good 30.3
+2027-01-26 Good 30.4
+2027-01-02 Good 30.1
 2027-01-31 Good 30.1
+2027-01-06 Fair 19.9
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-18 Fair 19.8
-2027-01-25 Fair 19.7
+2027-01-25 Fair 19.8
 2027-01-01 Fair 10.1
 2027-01-09 Fair 10.1
-2027-01-26 Fair 10.1
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
-2027-01-02 Fair 9.7
 2027-01-04 Fair 9.7

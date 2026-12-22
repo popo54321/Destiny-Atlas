@@ -5,7 +5,10 @@ import NumberInput from '../../shared/NumberInput.tsx'
 import { lifeStage, naYinOf } from '../../chart/engine/chart.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { pairKey, SIX_CLASH, tenGod, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { AGE_DAY_POINTS, ageDay } from './ageDays.ts'
 import { koreanMonth, type KoreanDay } from './almanac.ts'
+import { ageDayText } from './goodDaysWords.ts'
+import { ageDayText as ageDayTextTh } from './goodDaysWords.th.ts'
 import { BRANCH_KO, BRANCH_TTI, STAGE_KO, STEM_KO, TEN_GOD_KO, gzKo } from './korean.ts'
 import { yearIn } from '../../i18n/dates.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
@@ -18,7 +21,7 @@ import { BAZI_WORDS } from '../bazi/words.ts'
 import '../../calendar/calendar.css'
 import './saju.css'
 import type { CalendarDayHook } from '../types.ts'
-import { isoOf } from '../../core/time/index.ts'
+import { isoOf, type YMD } from '../../core/time/index.ts'
 import { SAJU_CALENDAR_WORDS as W } from './calendarWords.ts'
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
@@ -34,6 +37,8 @@ interface Me {
   dayStem: Stem
   dayBranch: Branch
   yearBranch: Branch
+  birth?: YMD
+  sex?: string
 }
 
 function useMe(): Me | null {
@@ -44,10 +49,16 @@ function useMe(): Me | null {
     const { person: p, chart } = who
     const day = chart.pillars.find((x) => x.key === 'day')!
     const year = chart.pillars.find((x) => x.key === 'year')!
-    return { name: p.form.name.trim() || 'you', dayStem: day.stem, dayBranch: day.branch, yearBranch: year.branch }
+    return { name: p.form.name.trim() || 'you', dayStem: day.stem, dayBranch: day.branch, yearBranch: year.branch, birth: chart.input.date, sex: chart.input.gender }
   }, [who])
 }
 
+/** The day by the person's age (생기복덕), when it is a lucky or a quiet one. */
+function ageOf(d: KoreanDay, me: Me | null, lang: Lang) {
+  const kind = me?.birth && ageDay(me.birth, me.sex, d.lunar.year, d.ilJin.branch)
+  const word = kind && SAJU_CAL[lang].age[kind]
+  return word ? { kind, word, good: AGE_DAY_POINTS[kind] > 0, text: (lang === 'th' ? ageDayTextTh : ageDayText)(kind) } : null
+}
 const clashes = (a: Branch, b: Branch) => SIX_CLASH.has(pairKey(a, b))
 const lunarText = (d: KoreanDay) => `${d.lunar.leap ? '윤' : ''}${d.lunar.month}.${d.lunar.day}`
 
@@ -107,6 +118,8 @@ export default function SajuCalendar({ day: hook }: { day?: CalendarDayHook }) {
         <span><span className="tag term">{pc.termName}</span> {pc.legendTerm} <span className="cal-term">(절기)</span></span>
         <span><span className="tag hol">{pc.holidayName}</span> {pc.legendHoliday}</span>
         {me && <span><span className="tag clash">{pc.clash}</span> {pc.legendClash} <span className="cal-term">(충)</span></span>}
+        {me?.sex && <span><span className="tag age-good">{pc.age.생기}</span> <span className="tag age-good">{pc.age.천의}</span> <span className="tag age-good">{pc.age.복덕}</span> {pc.legendAgeGood} <span className="cal-term">(생기복덕)</span></span>}
+        {me?.sex && <span><span className="tag age-care">{pc.age.화해}</span> <span className="tag age-care">{pc.age.절명}</span> {pc.legendAgeCare}</span>}
         <span><span className="sw" style={{ outline: '2px solid var(--gold)' }} /> {ui.today}</span>
       </div>
       <div className="grid">
@@ -116,6 +129,7 @@ export default function SajuCalendar({ day: hook }: { day?: CalendarDayHook }) {
         {Array.from({ length: days[0]?.weekday ?? 0 }, (_, k) => <div key={`x${k}`} />)}
         {days.map((d) => {
           const tone = d.officer.tone === 'good' ? 'off-good' : d.officer.tone === 'bad' ? 'off-bad' : ''
+          const age = ageOf(d, me, lang)
           const pub = d.holidays.some((h) => h.publicHoliday)
           return (
             <button
@@ -129,6 +143,7 @@ export default function SajuCalendar({ day: hook }: { day?: CalendarDayHook }) {
               {d.holidays.filter((h) => !d.terms.some((x) => x.ko === h.ko)).slice(0, 1).map((h) => <span key={h.ko} className="tag hol" title={h.ko}>{lang === 'th' ? (HOLIDAY_TH[h.ko] ?? EXTRA_HOLIDAY_TH[h.ko] ?? h.en) : h.en}</span>)}
               {d.sonEomneun && <span className="tag son" title="손 없는 날">{pc.move}</span>}
               {me && clashes(d.ilJin.branch, me.dayBranch) && <span className="tag clash" title="충">{pc.clash}</span>}
+              {age && <span className={`tag age-${age.good ? 'good' : 'care'}`} title={`생기복덕 ${age.kind}`}>{age.word}</span>}
               <span className="cal-term" title={`음력 ${lunarText(d)} · 일진 ${STEM_KO[d.ilJin.stem]}${BRANCH_KO[d.ilJin.branch]}일`}>음 {lunarText(d)} {d.ilJin.stem}{d.ilJin.branch}</span>
             </button>
           )
@@ -174,6 +189,7 @@ export function DayDetail({ d, me, lang }: { d: KoreanDay; me: Me | null; lang: 
   const months = th ? MONTHS_TH : MONTHS
   const forWho = me ? (me.name === 'you' ? (th ? 'คุณ' : 'you') : me.name) : ''
   const dayClash = me ? clashes(d.ilJin.branch, me.dayBranch) : false
+  const age = ageOf(d, me, lang)
   const yearClash = me ? clashes(d.ilJin.branch, me.yearBranch) : false
   return (
     <section className="detail">
@@ -214,6 +230,11 @@ export function DayDetail({ d, me, lang }: { d: KoreanDay; me: Me | null; lang: 
               {yearClash && <> <span className="bad-text">It also clashes with your birth year (the {BAZI_WORDS.en.animal[me.yearBranch]}), which Korean almanacs warn about.</span></>}
             </>
           )}
+        </p>
+      )}
+      {age && (
+        <p className={age.good ? 'good-text' : ''}>
+          {age.text} <span className="cal-term">생기복덕 {age.kind}</span>
         </p>
       )}
       <Tech art={pc.art}>

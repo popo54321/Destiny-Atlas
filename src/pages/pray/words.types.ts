@@ -32,6 +32,15 @@ export interface PrayWords {
   countries: Record<Country, string>
   wish: Record<PrayWish, string>
   kind: Record<PlaceKind, string>
+  /** The heading over statues, stones and streets with a lucky custom, and the line under it. */
+  luckySpots: string
+  luckySpotsNote: string
+  /** On a lucky spot's page, in place of the notice about temples. */
+  spotNotice: string
+  /** On a lucky spot's page, in place of who is worshipped, how to pray and what to offer. */
+  story: string
+  whatToDo: string
+  toBring: string
   whoIsThere: string
   why: string
   howToPray: string

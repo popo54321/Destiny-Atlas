@@ -66,7 +66,7 @@ describe('the Short readings page', () => {
     expect(folds().map((f) => f.querySelector('.fold-title')?.textContent)).toEqual([
       'Thai seven numbers', 'Maya day count (Cholq’ij)', 'The medieval moon book', 'The Moon when you were born',
       'Today in the medieval moon book', 'Good days in an old Greek poem', 'Medieval Europe’s unlucky dates', 'Today in the Maya day count',
-      'Korea’s New Year fortune book', 'The Maya year, the same for everyone',
+      'Korea’s New Year fortune book', 'The Maya year, the same for everyone', 'Korea’s three careful years',
     ])
     expect(folds()).toHaveLength(SMALL_ARTS.length)
     expect(headings()).toEqual(['Your birth', 'Today', 'Your year'])

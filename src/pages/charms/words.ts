@@ -13,6 +13,13 @@ const EN: CharmsWords = {
   stones: 'Stones',
   maker: 'Make a bracelet',
   stonesIntro: 'Stones and gems: what each is believed to bring, how to wear it and how to look after it.',
+  search: 'Search',
+  searchHint: { charms: 'For example: cat, evil eye, Norway', stones: 'For example: purple stone, calm' },
+  searchTip: 'Try what it looks like, what you want it for, or where it comes from.',
+  inOther: {
+    charms: (n) => `See ${n === 1 ? '1 charm' : `${n} charms`} for this search`,
+    stones: (n) => `See ${n === 1 ? '1 stone' : `${n} stones`} for this search`,
+  },
   use: { love: 'Love', money: 'Money', work: 'Work', health: 'Health', calm: 'Calm', protection: 'Protection', study: 'Study', luck: 'Luck', travel: 'Travel' },
   kept: { worn: 'Worn or carried', home: 'Kept at home or in a shop', both: 'Worn, or kept at home', shrine: 'Left at the shrine' },
   placeOf: { worn: 'Where to wear it', home: 'Where to put it', both: 'Where to wear it or put it', shrine: 'Where it goes' },

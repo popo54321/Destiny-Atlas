@@ -11,6 +11,9 @@
 .pray-first li + li { margin-top: 0.4rem; }
 .pray-first p { margin: 0.6rem 0 0; }
 .shelf-part .pray-wishes { margin-top: 0.6rem; }
+.pray-spots { margin-top: 1.2rem; }
+.pray-spots > h3 { margin: 0; }
+.pray-spots > p { margin: 0.2rem 0 0.7rem; }
 .pray-birth-year { min-height: 2.75rem; }
 .pray-chosen { scroll-margin-block: 5rem 40vh; }
 

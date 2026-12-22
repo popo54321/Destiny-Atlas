@@ -3,7 +3,7 @@
 // (src/calendar/gooddays/term.ts). Entries left as SAJU_GD_EN were plain already.
 import { BRANCH_INFO } from '../../core/ganzhi/index.ts'
 import { withTerm } from '../../calendar/gooddays/term.ts'
-import { SAJU_GD_EN, SI_KO, type SajuGdWords } from './goodDaysWords.ts'
+import { SAJU_GD_EN, SI_KO, ageDayText, type SajuGdWords } from './goodDaysWords.ts'
 
 export const SAJU_GD_PLAIN_EN: SajuGdWords = {
   ...SAJU_GD_EN,
@@ -27,6 +27,7 @@ export const SAJU_GD_PLAIN_EN: SajuGdWords = {
   holidayClosed: (h) => withTerm(`${h.en}: a public holiday in Korea, so offices are closed.`, h.ko),
   holidayFamily: (h) => withTerm(`${h.en}: a family holiday, not used for weddings or moves.`, h.ko),
   holidayRite: (h) => withTerm(`${h.en}: a traditional day for rites.`, h.ko),
+  ageDay: (k) => withTerm(ageDayText(k), `생기복덕, ${k}일`),
   slotsNote: (shift, person) =>
     withTerm(
       `The day in two-hour blocks by local sun time, so each starts ${Math.abs(shift)} minutes ${shift >= 0 ? 'after' : 'before'} the odd hour on the clock here. Each block is rated by the lucky and unlucky hours, the day's helper hour and clashes${person ? ' with the day and your chart' : ' with the day'}.`,

@@ -78,6 +78,9 @@ export function termsAround(year: number): TermMoment[] {
   return out
 }
 
+/** 입춘 (about 4 February), when the Saju year begins. */
+export const ipchun = (y: number): TermMoment | undefined => termsAround(y).find((t) => t.hanja === '立春' && t.day >= dayNumber(y, 1, 1))
+
 /** Saju month branch in force on a Korean civil day: set by the last 절 term on or before it. */
 function monthBranchOn(dayNum: number, terms: TermMoment[]): Branch {
   let b: Branch = '子'

@@ -6,7 +6,6 @@ import type { YMD } from '../../core/time/date.ts'
 import { BRANCHES, type Branch } from '../../core/ganzhi/index.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
-import { ThaiWay } from '../../shared/lens/LensNote.tsx'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import type { TabProps } from '../../sections/types.ts'
 import type { Both } from '../../sections/content.types.ts'
@@ -27,6 +26,9 @@ import { LADY_SOURCES } from '../../sections/festivals/songkranLady.ts'
 import { LadyOfBirth } from './SongkranLady.tsx'
 import { YEAR_BUDDHA_SOURCES } from '../../sections/birth/yearBuddha.ts'
 import { YearBuddha } from './YearBuddha.tsx'
+import { BirthdayElsewhere, BirthdayRanking } from './Customs.tsx'
+import { CUSTOM_WORDS } from './customWords.ts'
+import { shownOrigins, useLens } from '../../shared/lens/lens.ts'
 import { thaiBirth } from './lady.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './birth.css'
@@ -62,12 +64,16 @@ export default function BirthdayPage({ go }: TabProps) {
   const w = words.day
   const t = (x: Both) => pick(x, lang)
   const person = useBirthPerson()
+  const { lens } = useLens()
   const [pickedDay, setPickedDay] = useState<BirthDay | null>(null)
   const [pickedAnimal, setPickedAnimal] = useState<Branch | null>(null)
   const ownDay = (person?.views.thaiPlanet ?? (person ? weekdayOf(person.birth) + 1 : null)) as BirthDay | null
   const day = pickedDay ?? ownDay
   const thaiAnimal = person && animalOfYear(thaiYearOf(person.thaiDay))
   const animal = pickedAnimal ?? thaiAnimal
+  // Somebody who didn't choose Thailand finds their own people's customs first (docs/world-2026/sections/fit.md).
+  const elsewhereFirst = !shownOrigins(lens).includes('thai')
+  const elsewhere = <BirthdayElsewhere born={person && !pickedDay && !pickedAnimal ? person : null} go={go} />
   const show = (d: BirthDay) => {
     setPickedDay(d)
     window.scrollTo({ top: 0 })
@@ -76,7 +82,7 @@ export default function BirthdayPage({ go }: TabProps) {
   const intro = (
     <ShelfIntro pose="lotus" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
       <p>{w.intro}</p>
-      <ThaiWay />
+      {elsewhereFirst && <p className="small muted lens-only">{pick(CUSTOM_WORDS, lang).thaiPart}</p>}
     </ShelfIntro>
   )
   const dayButtons = (
@@ -104,6 +110,8 @@ export default function BirthdayPage({ go }: TabProps) {
           </p>
         </section>
         <LadyOfBirth birth={null} />
+        {elsewhere}
+        <BirthdayRanking chart={null} />
       </div>
     )
 
@@ -147,6 +155,7 @@ export default function BirthdayPage({ go }: TabProps) {
         </div>
       </AdjustRow>
 
+      {elsewhereFirst && elsewhere}
       <section className="card birth-answer" style={{ borderColor: d.colour.hex }} data-ask>
         <p className="birth-lead">{w.born(t(d.name))}</p>
         <h3>{t(d.image)}</h3>
@@ -222,6 +231,8 @@ export default function BirthdayPage({ go }: TabProps) {
       )}
       <LadyOfBirth birth={mineDay ? thaiBirth(person!.views, person!.birth) : null} />
       <YearBuddha birth={person?.birth ?? null} picked={pickedAnimal} />
+      <BirthdayRanking chart={person && !pickedDay && !pickedAnimal ? person.views.chart : null} />
+      {!elsewhereFirst && elsewhere}
       <Fold title={w.allChedis}>
         <div className="birth-places">
           {BRANCHES.map((b) => (

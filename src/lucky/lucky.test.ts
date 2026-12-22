@@ -65,7 +65,7 @@ describe('lucky colours', () => {
   it('builds every art for a person and for a day without gaps', () => {
     const chart = computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' } as ChartInput)
     const list = personLuck(chart)
-    expect(list.map((l) => l.art)).toEqual(['thai', 'bazi', 'vedic', 'western', 'ninestar', 'numerology'])
+    expect(list.map((l) => l.art)).toEqual(['thai', 'bazi', 'saju', 'vedic', 'western', 'ninestar', 'numerology'])
     for (const l of list) for (const r of l.rows) {
       expect(r.colours.length, `${l.art} ${r.occasion.en}`).toBeGreaterThan(0)
       for (const t of [r.occasion, ...r.colours.map((c) => c.name), ...(r.why ? [r.why] : [])]) {
@@ -74,7 +74,7 @@ describe('lucky colours', () => {
       }
     }
     const day = dayLuck({ year: 2026, month: 12, day: 16 }, 3, gdPerson(chart))
-    expect(day.map((l) => l.art)).toEqual(['thai', 'bazi', 'vedic', 'numerology'])
+    expect(day.map((l) => l.art)).toEqual(['thai', 'bazi', 'saju', 'vedic', 'numerology'])
     for (const l of day) for (const r of l.rows) {
       expect(r.colours.length, `${l.art} ${r.occasion.en}`).toBeGreaterThan(0)
       for (const t of [l.basis, r.occasion, ...r.colours.map((c) => c.name), ...(r.why ? [r.why] : [])]) {

@@ -33,6 +33,8 @@ export interface FestivalWords {
   months: readonly string[]
   /** "every year" note under a date that has no day in the chosen year. */
   noDate: string
+  /** Under "About the start of October", for a festival with no exact day that year (J101). */
+  aboutNote: string
   when: string
   thisYear: string
   laterYears: string

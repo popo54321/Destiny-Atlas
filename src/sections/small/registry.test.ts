@@ -40,7 +40,7 @@ describe('beside Readings and Year ahead', () => {
     expect(ids(smallArtsBeside('birth', ['thai'], false))).toEqual(['seven'])
     expect(ids(smallArtsBeside('birth', ['chinese'], false))).toEqual([])
     expect(ids(smallArtsBeside('birth', ['thai', 'chinese'], true))).toEqual(['seven', 'maya'])
-    expect(ids(smallArtsBeside('year', ['korean'], false))).toEqual(['korean'])
+    expect(ids(smallArtsBeside('year', ['korean'], false))).toEqual(['korean', 'careful-years'])
     expect(ids(smallArtsBeside('year', ['thai'], false))).toEqual([])
   })
   it('follows a people shown with a culture, and stops after two', () => {

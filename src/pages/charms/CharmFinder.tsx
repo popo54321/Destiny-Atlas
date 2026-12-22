@@ -1,6 +1,7 @@
 // The charm finder (ROADMAP J34): real charms and amulets, by what they are for, whose they are and
 // where they are kept, and the guide to getting one safely. The data is in
 // src/sections/charms/charmList.ts. The tradition starts on the choice of what to see.
+import type { ReactNode } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
@@ -15,6 +16,8 @@ import { CHARM_USES, type Charm, type CharmUse } from '../../sections/charms/cha
 import { BUY_SAFELY, BUY_SOURCES } from '../../sections/charms/buySafely.ts'
 import type { Both } from '../../sections/content.types.ts'
 import { Lines, OriginPicker, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfList, Sources } from '../shelf/Shelf.tsx'
+import { Results, SearchBox } from './SearchBox.tsx'
+import { searchBoth } from './search.ts'
 import { openGoodDay } from '../house/links.ts'
 import { FINDER_START, filterCharms, type FinderFilters } from './finder.ts'
 import { CHARMS_WORDS } from './words.ts'
@@ -97,9 +100,17 @@ interface FinderProps {
   folds: Folds
   /** Whose charms there are, the world's too. */
   origins: readonly OriginId[]
+  query: string
+  onQuery: (q: string) => void
+  /** The way to the stones, when the search finds some. */
+  other?: ReactNode
 }
 
-export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen, onGuide, folds, origins }: FinderProps) {
+const peopleOf = (c: Charm) => c.origins
+/** Offered when a search finds nothing. */
+const COMMON = ['buddha-amulet', 'pixiu', 'yue-lao-thread', 'maneki-neko', 'omamori', 'nazar']
+
+export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen, onGuide, folds, origins, query, onQuery, other }: FinderProps) {
   const [lang] = useLang()
   const w = useWords(CHARMS_WORDS)
   const t = (b: Both) => pick(b, lang)
@@ -108,13 +119,22 @@ export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen
     onFilters(FINDER_START)
     onTradition(null)
   }
+  const reset = () => {
+    clear()
+    onQuery('')
+  }
   const { charms: world } = useWorld(CHARMS_WORLD)
-  const { shown: list, rest } = sortWorld(CHARMS, world, tradition, (l, of) => filterCharms(l, filters, of), (c) => c.origins)
+  const found = searchBoth(CHARMS, world, query, peopleOf)
+  const { shown: matching, rest } = sortWorld(found.own, found.world, tradition, (l, of) => filterCharms(l, filters, of), peopleOf)
+  // A filter left on must not hide the one charm someone typed the name of.
+  const outside = !matching.length && found.own.length > 0 && !!query.trim()
+  const list = outside ? found.own : matching
   const card = (c: Charm) => (
     <ShelfCard key={c.id} title={t(c.names)} sub={[c.origins.map((x) => names[x]).join(', '), w.kept[c.kept]].join(' · ')} text={t(c.what)} tags={c.uses.map((x) => w.use[x])} onOpen={() => onOpen(c.id)} />
   )
   return (
     <>
+      <SearchBox shelf="charms" query={query} onQuery={onQuery} />
       <button type="button" className="btn secondary charm-guide" onClick={onGuide}>
         🛡️ {w.openGuide}
       </button>
@@ -126,12 +146,16 @@ export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen
         </div>
       </ShelfAdjust>
       <LensNote options={origins} filter={tradition} names={names} onAll={() => onTradition(null)} lang={lang} />
-      <ShelfList pose="bracelet" total={CHARMS.length} shown={list.length} onReset={clear}>
-        {list.map(card)}
-      </ShelfList>
-      <WorldFold entries={rest} peopleOf={(c) => c.origins} folds={folds}>
-        {(l) => <div className="shelf-cards">{l.map(card)}</div>}
-      </WorldFold>
+      <Results query={query} meant={found.meant} outside={outside} found={list.length} more={rest.length} offers={COMMON.flatMap((id) => CHARMS.filter((c) => c.id === id)).map((c) => ({ id: c.id, label: t(c.names) }))} onOpen={onOpen} onReset={reset} other={other}>
+        {(list.length > 0 || !rest.length || !query.trim()) && (
+          <ShelfList pose="bracelet" total={CHARMS.length} shown={list.length} onReset={reset}>
+            {list.map(card)}
+          </ShelfList>
+        )}
+        <WorldFold entries={rest} peopleOf={peopleOf} folds={folds} startOpen={!!query.trim() && !list.length}>
+          {(l) => <div className="shelf-cards">{l.map(card)}</div>}
+        </WorldFold>
+      </Results>
     </>
   )
 }

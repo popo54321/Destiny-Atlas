@@ -6,6 +6,7 @@ import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import FestivalsPage from './FestivalsPage.tsx'
 import { dateLabel, festivalsOf, nextFestivals, yearAhead } from './list.ts'
+import { FESTIVALS_WORLD } from '../../sections/world.ts'
 import { festivalEvents } from './calendarFile.ts'
 import { askFestival, clearFestivalAsk, peekFestivalAsk } from './handoff.ts'
 import { toIcs } from '../gooddays/ics.ts'
@@ -35,6 +36,8 @@ async function show(lang: 'en' | 'th' = 'en') {
   box = document.createElement('div')
   document.body.append(box)
   root = createRoot(box)
+  // The rest of the world comes once the page has drawn; here it is always in.
+  await FESTIVALS_WORLD.load()
   await act(async () => root!.render(<FestivalsPage go={(t) => went.push(t)} tabs={[]} />))
 }
 const click = (text: string) => {
@@ -54,6 +57,20 @@ describe('festival list', () => {
     const starts = list.map((x) => x.date.start.month * 100 + x.date.start.day)
     expect([...starts].sort((a, b) => a - b)).toEqual(starts)
     expect(festivalsOf(FESTIVALS, 2026, { culture: 'thai' }).every((x) => x.f.origins.includes('thai'))).toBe(true)
+  })
+
+  it('puts a festival with no exact day at its time of year, and never calls it next or over (J101)', () => {
+    const says = { en: 'About August', th: 'ราวเดือนสิงหาคม' }
+    const f = { ...FESTIVALS[0], id: 'pretend-yams', origins: ['igbo' as const], dates: (y: number) => (y === 2026 ? [{ start: { year: 2026, month: 8, day: 8 } }] : []), about: { from: [8, 1] as const, to: [8, 31] as const, says } }
+    // The announced day is used; once it is over the next one is "about", a year on.
+    expect(yearAhead([f], { year: 2026, month: 7, day: 1 })[0]).toMatchObject({ date: { start: { month: 8, day: 8 } } })
+    expect(yearAhead([f], { year: 2026, month: 8, day: 20 })[0]).toMatchObject({ all: [], about: says, date: { start: { year: 2027, month: 8, day: 1 } } })
+    // In a year with no known day it stays this year's until its time is over.
+    expect(yearAhead([f], { year: 2027, month: 8, day: 20 })[0].date.start.year).toBe(2027)
+    expect(yearAhead([f], { year: 2027, month: 9, day: 1 })[0].date.start.year).toBe(2028)
+    expect(festivalsOf([FESTIVALS[0], f], 2027).map((x) => x.f.id)).toEqual(['songkran', 'pretend-yams'])
+    expect(nextFestivals([f], { year: 2027, month: 8, day: 1 }, null)).toEqual([])
+    expect(festivalEvents([{ f, dates: yearAhead([f], { year: 2027, month: 1, day: 1 })[0].all }], 'en')).toEqual([])
   })
 
   it('finds the next festival, into next year after the last one', () => {
@@ -128,7 +145,12 @@ describe('festivals page', () => {
     expect(box.querySelector('.shelf-adjust')!.textContent).toContain(`${FESTIVALS.length} festivals and holy days, counting from today`)
     expect(box.querySelector('.festival-year')).toBeNull()
     click('Adjust')
-    click('Japanese')
+    // With the rest of the world's peoples in it, whose festival to show is a drop-down (J100, J101).
+    const whose = box.querySelector<HTMLSelectElement>('.shelf-picker select')!
+    act(() => {
+      whose.value = 'japanese'
+      whose.dispatchEvent(new Event('change', { bubbles: true }))
+    })
     click('Done')
     expect(open()).toBe(FESTIVALS.filter((f) => f.origins.includes('japanese')).length)
     expect(box.querySelector('.shelf-adjust')!.textContent).toContain('Japanese')

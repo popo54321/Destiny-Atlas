@@ -29,8 +29,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['purple'],
     wishes: ['calm', 'study', 'protection'],
     saidToHelp: b(
-      'Worn for a calm mind, better sleep and less stress; Thai lists say to put it under your pillow. The ancient Greeks believed it kept you from getting drunk. Thai birthday-gem guides give it to people born on Saturday, whose colour is purple.',
-      'ใส่เพื่อให้ใจสงบ หลับง่าย และเครียดน้อยลง บทความไทยแนะนำให้วางไว้ใต้หมอน ชาวกรีกโบราณเชื่อว่าช่วยไม่ให้เมา ตำราพลอยประจำวันเกิดให้คนเกิดวันเสาร์ ซึ่งมีสีประจำวันเป็นสีม่วง',
+      'Worn for a calm mind, better sleep and less stress; Thai lists say to put it under your pillow. Its Greek name means “not drunk”, and some people wore it to stay sober. The Roman writer Pliny already said it didn’t work. Thai birthday-gem guides give it to people born on Saturday, whose colour is purple.',
+      'ใส่เพื่อให้ใจสงบ หลับง่าย และเครียดน้อยลง บทความไทยแนะนำให้วางไว้ใต้หมอน ชื่อนี้มาจากภาษากรีกแปลว่าไม่เมา สมัยก่อนบางคนจึงใส่กันเมา แต่พลินี นักเขียนชาวโรมัน บอกไว้แล้วว่าไม่จริง ตำราพลอยประจำวันเกิดให้คนเกิดวันเสาร์ ซึ่งมีสีประจำวันเป็นสีม่วง',
     ),
     whatItIs: b('Purple quartz. Hard: 7 out of 10.', 'ควอตซ์สีม่วง แข็ง 7 จาก 10'),
     goesWith: [
@@ -40,7 +40,7 @@ export const CRYSTALS: Stone[] = [
     wear: [LINE.beads, b('Under the pillow at night, for sleep.', 'วางใต้หมอนตอนนอน ช่วยให้หลับ')],
     care: [LINE.noSun, b('Rinse it briefly and clean it with a soft cloth.', 'ล้างน้ำผ่านๆ แล้วเช็ดด้วยผ้านุ่ม')],
     cleanse: [LINE.cleanseWet, LINE.moonNotSun, LINE.saltOk],
-    sources: [SRC.healthline, SRC.cc25, SRC.ccAmethyst, SRC.sanookStones, SRC.wongnaiStones, SRC.centralWeekday, SRC.giaAmethyst, SRC.birthstone],
+    sources: [SRC.healthline, SRC.cc25, SRC.ccAmethyst, SRC.sanookStones, SRC.wongnaiStones, SRC.centralWeekday, SRC.giaAmethyst, SRC.birthstone, SRC.pliny37],
   },
   {
     id: 'citrine',
@@ -120,8 +120,8 @@ export const CRYSTALS: Stone[] = [
     colours: ['blue'],
     wishes: ['study', 'work', 'protection'],
     saidToHelp: b(
-      'A stone of wisdom and truth since ancient Egypt. Thai lists call it a stone of the gods that brings power, honour and protection, and helps you speak with confidence. Thai birthday-gem guides give it to people born on Friday.',
-      'หินแห่งปัญญาและความจริงตั้งแต่สมัยอียิปต์โบราณ บทความไทยว่าเป็นหินของเทพเจ้า ให้อำนาจ เกียรติ และความคุ้มครอง และช่วยให้พูดจาได้มั่นใจ ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่',
+      'A stone of truth in ancient Egypt, where the chief judge wore an image of Truth carved from it. Crystal sellers today add wisdom. Thai lists call it a stone of the gods that brings power, honour and protection, and helps you speak with confidence. Thai birthday-gem guides give it to people born on Friday.',
+      'สมัยอียิปต์โบราณเป็นหินแห่งความจริง หัวหน้าผู้พิพากษาห้อยรูปเทพีแห่งความจริงที่แกะจากหินนี้ ส่วนคนขายคริสตัลสมัยนี้ว่าช่วยเรื่องปัญญาด้วย บทความไทยว่าเป็นหินของเทพเจ้า ให้อำนาจ เกียรติ และความคุ้มครอง และช่วยให้พูดจาได้มั่นใจ ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่',
     ),
     whatItIs: b(
       'A deep-blue rock, not a single mineral: blue lazurite with white calcite and gold flecks of pyrite. Medium hard: 5 to 6 out of 10.',
@@ -132,7 +132,7 @@ export const CRYSTALS: Stone[] = [
     care: [b('Wipe it with a damp cloth; do not soak it, as water harms the calcite and pyrite in it.', 'เช็ดด้วยผ้าหมาดๆ อย่าแช่น้ำ เพราะน้ำทำให้แคลไซต์และไพไรต์ในเนื้อหินเสื่อม'), LINE.noHeat],
     cleanse: [LINE.cleanseDry, LINE.noSalt],
     caution: b('Lapis is often dyed or filled with wax or plastic.', 'ลาพิสมักผ่านการย้อมสีหรืออุดด้วยขี้ผึ้งหรือพลาสติก'),
-    sources: [SRC.ccAZ, SRC.ccLapis, SRC.sanookStones, SRC.wongnaiStones, SRC.shopeeWeekday, SRC.giaLapis, SRC.giaTreatment, SRC.ccWater],
+    sources: [SRC.ccAZ, SRC.ccLapis, SRC.sanookStones, SRC.wongnaiStones, SRC.shopeeWeekday, SRC.giaLapis, SRC.giaTreatment, SRC.ccWater, SRC.kunz],
   },
   {
     id: 'turquoise',

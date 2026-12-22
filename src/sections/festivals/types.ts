@@ -26,6 +26,15 @@ export interface GoodDaysLink {
   why: Both
 }
 
+/** When a festival with no exact day falls, for a year whose day is not announced or that has no single day (J101). */
+export interface AboutThen {
+  /** The first and last day it could be, as [month, day], in one year. They only put it in its place in the list. */
+  from: readonly [number, number]
+  to: readonly [number, number]
+  /** What the reader sees in place of a date: "About the start of October". */
+  says: Both
+}
+
 export interface Festival extends Entry, Owned {
   /** A festival when left out. */
   kind?: Kind
@@ -46,6 +55,8 @@ export interface Festival extends Entry, Owned {
    * empty list for a year whose date is not known: such a day never reaches Today, a reminder or a calendar file.
    */
   dates?: (year: number) => FestivalDate[]
+  /** "About this time of year", shown in the list and on its page for a year that `dates` has no day for. Never in a notice, the Calendar or a calendar file. */
+  about?: AboutThen
   /** Good days searches that fit the festival. */
   goodDays?: GoodDaysLink[]
 }

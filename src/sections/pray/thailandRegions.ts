@@ -153,7 +153,7 @@ export const THAI_REGION_PLACES: Place[] = [
     region: b('Mak Khaeng, Udon Thani', 'ต.หมากแข้ง จ.อุดรธานี'),
     address: 'Mak Khaeng, Mueang Udon Thani',
     deity: b('Phra Phuttharatsami, a bronze Buddha about 600 years old, known locally as “Phra Kho” (the Buddha you ask)', 'พระพุทธรัศมี พระพุทธรูปสำริดปางมารวิชัย อายุราว 600 ปี ชาวอุดรฯ เรียกว่า “พระขอ”'),
-    askFor: ['luck'],
+    askFor: ['luck', 'anything'],
     why: b(
       'An old forest-meditation temple from the late reign of King Rama V. People in Udon Thani call its Buddha “Phra Kho” because they say whatever you ask for, you get.',
       'วัดสายกัมมัฏฐานที่สร้างตั้งแต่ปลายรัชกาลที่ 5 ชาวอุดรธานีเรียกพระพุทธรัศมีว่า “พระขอ” เพราะเชื่อว่าขออะไรก็ได้อย่างนั้น',

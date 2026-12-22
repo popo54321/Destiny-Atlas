@@ -1,8 +1,8 @@
 
 ==================== en, daytime only true ====================
 
-2027-01-01 wd5: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0.33×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
+2027-01-01 wd5: Good score 30.3 (agree 1, against 0)
+  together: good 0.33, 1/5 agree [chinese 0.33×2, japanese 0, korean 0×2, thaiIndian 0×2, western 0]
   [bazi] Fair -1 best 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
     + Day pillar 庚辰.
     + Almanac says suitable for Moving into a new home, Moving house.
@@ -30,8 +30,9 @@
     + 十二直 定 Settle: The old almanac calls this a good day to move house.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Avoid -2
+  [saju] Fair 0
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 24 the spirit 손 is in the south, so do not move or work towards the south.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair 2.3
@@ -82,7 +83,8 @@
     + 大安 Great peace: the best of the six days, good for everything.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
-  [saju] Avoid -4
+  [saju] Avoid -2
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 25 the spirit 손 is in the west, so do not move or work towards the west.
     ! 12직 집 執 (Hold): avoid moving house, opening a shop and taking money out.
   [numerology] Excellent 4.8
@@ -276,9 +278,10 @@
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Excellent 7
+  [saju] Excellent 9
     + 손 없는 날 (lunar day 29): the wandering spirit 손 is away, the day Koreans choose for moving (expect moving firms to be busy and dearer).
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
   [numerology] Avoid -2
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -423,6 +426,7 @@
   [saju] Avoid -4
     ! Not a 손 없는 날: on lunar day 2 the spirit 손 is in the east, so do not move or work towards the east.
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
   [numerology] Fair 1.5
     + Personal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
   [flyingstars] Avoid -99
@@ -467,6 +471,7 @@
     + 友引 Pull a friend: good in the morning and evening.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Avoid -99
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 3 the spirit 손 is in the south, so do not move or work towards the south.
     ! The day 己丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
   [numerology] Fair 2.3
@@ -514,8 +519,9 @@
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 4 the spirit 손 is in the south, so do not move or work towards the south.
   [numerology] Excellent 4.8
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
@@ -563,8 +569,9 @@
     + 十二直 満 Full: The old almanac calls this a good day to move house.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! Not a 손 없는 날: on lunar day 5 the spirit 손 is in the west, so do not move or work towards the west.
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
   [numerology] Fair -0.5
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -587,8 +594,8 @@
     ! Vyatipata yoga: one of the two great evil yogas (Mahapata), never used for muhurta.
     ! Vishti (Bhadra) karana 00:00–12:59: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-2027-01-13 wd3: Avoid score -1.3 (agree 0, against 4)
-  together: avoid -1.33, 3/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
+2027-01-13 wd3: Avoid score -1.5 (agree 0, against 3)
+  together: avoid -1.55, 2/5 agree [chinese -1.33×2, japanese -2, korean 0×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -99 best 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙), suits Moving house); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂), suits Moving into a new home, Moving house); 17:00–19:00 (己酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
     + Day pillar 壬辰.
     + Lucky mansion 箕.
@@ -617,7 +624,8 @@
     + 十二直 平 Level: The old almanac calls this a good day to move house.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Avoid -3
+  [saju] Fair -1
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 6 the spirit 손 is in the west, so do not move or work towards the west.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair -1
@@ -662,8 +670,9 @@
     + 十二直 定 Settle: The old almanac calls this a good day to move house.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 7 the spirit 손 is in the north, so do not move or work towards the north.
   [numerology] Avoid -2
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -828,8 +837,8 @@
     ! Shukla Navami is a Rikta (empty) tithi: avoided for auspicious starts.
     ! The Moon is in Bharani, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Chandra Bala: weak Moon (12th from your Moon).
-2027-01-18 wd1: Avoid score -1 (agree 1, against 5)
-  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
+2027-01-18 wd1: Avoid score -0.5 (agree 2, against 5)
+  together: avoid -0.5, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 13:00–15:00 (丁未 hour: Yellow Path hour (天德), suits Moving house)
     + Day pillar 丁酉.
     + Officer 成 Success is a good officer.
@@ -854,8 +863,9 @@
     + The day star 七赤金星 is the same element as your main star.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair 2
+  [saju] Good 4
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     ! Not a 손 없는 날: on lunar day 11 the spirit 손 is in the east, so do not move or work towards the east.
   [numerology] Fair 1.5
     + Personal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
@@ -998,6 +1008,7 @@
   [saju] Avoid -4
     ! Not a 손 없는 날: on lunar day 14 the spirit 손 is in the south, so do not move or work towards the south.
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
   [numerology] Fair -0.5
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -1048,6 +1059,7 @@
     + 友引 Pull a friend: good in the morning and evening.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Avoid -99
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 15 the spirit 손 is in the west, so do not move or work towards the west.
     ! The day 辛丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
   [numerology] Fair -1
@@ -1098,8 +1110,9 @@
   [ninestar] Avoid -2 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 16 the spirit 손 is in the west, so do not move or work towards the west.
   [numerology] Avoid -2
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -1144,8 +1157,9 @@
     + 十二直 満 Full: The old almanac calls this a good day to move house.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! Not a 손 없는 날: on lunar day 17 the spirit 손 is in the north, so do not move or work towards the north.
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
   [numerology] Avoid -2
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -1163,8 +1177,8 @@
     ! The Moon is in Magha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
-  together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Avoid score -0.7 (agree 2, against 4)
+  together: avoid -0.67, 2/5 agree [chinese -0.67×2, japanese 1, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
   [bazi] Avoid -3.7 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
     + Day pillar 甲辰.
     + Lucky mansion 毕.
@@ -1189,7 +1203,8 @@
     + The day star 五黄土星 supports your main star 六白金星.
     + 十二直 平 Level: The old almanac calls this a good day to move house.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Avoid -3
+  [saju] Fair -1
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 18 the spirit 손 is in the north, so do not move or work towards the north.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair 0
@@ -1235,9 +1250,10 @@
     + The day star 六白金星 is the same element as your main star.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
-  [saju] Excellent 5
+  [saju] Excellent 7
     + 손 없는 날 (lunar day 19): the wandering spirit 손 is away, the day Koreans choose for moving (expect moving firms to be busy and dearer).
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
   [numerology] Fair 0
   [flyingstars] Excellent 6
     + Day star 六白 Six White: one of the three white stars, auspicious for most matters.
@@ -1412,8 +1428,8 @@
     ! Krishna Ashtami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Shula yoga at that time: counted inauspicious.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-2027-01-30 wd6: Avoid score -1 (agree 1, against 5)
-  together: avoid -1, 3/5 agree [chinese -1×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
+2027-01-30 wd6: Avoid score -0.4 (agree 2, against 5)
+  together: avoid -0.43, 3/5 agree [chinese -1×2, japanese -1, korean 1×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
   [bazi] Avoid -99 best 13:00–15:00 (辛未 hour: Yellow Path hour (天德), suits Moving house); 17:00–19:00 (癸酉 hour: Yellow Path hour (玉堂))
     + Day pillar 己酉.
     + Officer 成 Success is a good officer.
@@ -1440,8 +1456,9 @@
     + 十二直 成 Complete: The old almanac calls this a good day to move house.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair 2
+  [saju] Good 4
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     ! Not a 손 없는 날: on lunar day 23 the spirit 손 is in the south, so do not move or work towards the south.
   [numerology] Fair -0.5
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
@@ -1512,6 +1529,7 @@
 2027-01-26 Excellent 41.2
 2027-01-08 Excellent 40.5
 2027-01-17 Excellent 40.5
+2027-01-01 Good 30.3
 2027-01-14 Good 30.3
 2027-01-20 Good 30.1
 2027-01-23 Fair 20
@@ -1519,13 +1537,12 @@
 2027-01-27 Fair 10
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
-2027-01-01 Fair 9.7
 2027-01-19 Fair 9.7
 
 ==================== en, daytime only false ====================
 
-2027-01-01 wd5: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0.33×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
+2027-01-01 wd5: Good score 30.3 (agree 1, against 0)
+  together: good 0.33, 1/5 agree [chinese 0.33×2, japanese 0, korean 0×2, thaiIndian 0×2, western 0]
   [bazi] Fair -1 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Moving house, Water hour helps you); 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Moving into a new home, Moving house)
     + Day pillar 庚辰.
     + Almanac says suitable for Moving into a new home, Moving house.
@@ -1553,8 +1570,9 @@
     + 十二直 定 Settle: The old almanac calls this a good day to move house.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Avoid -2
+  [saju] Fair 0
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 24 the spirit 손 is in the south, so do not move or work towards the south.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair 2.3
@@ -1605,7 +1623,8 @@
     + 大安 Great peace: the best of the six days, good for everything.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
-  [saju] Avoid -4
+  [saju] Avoid -2
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 25 the spirit 손 is in the west, so do not move or work towards the west.
     ! 12직 집 執 (Hold): avoid moving house, opening a shop and taking money out.
   [numerology] Excellent 4.8
@@ -1798,9 +1817,10 @@
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Excellent 7
+  [saju] Excellent 9
     + 손 없는 날 (lunar day 29): the wandering spirit 손 is away, the day Koreans choose for moving (expect moving firms to be busy and dearer).
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
   [numerology] Avoid -2
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -1945,6 +1965,7 @@
   [saju] Avoid -4
     ! Not a 손 없는 날: on lunar day 2 the spirit 손 is in the east, so do not move or work towards the east.
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
   [numerology] Fair 1.5
     + Personal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
   [flyingstars] Avoid -99
@@ -1989,6 +2010,7 @@
     + 友引 Pull a friend: good in the morning and evening.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Avoid -99
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 3 the spirit 손 is in the south, so do not move or work towards the south.
     ! The day 己丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
   [numerology] Fair 2.3
@@ -2036,8 +2058,9 @@
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 4 the spirit 손 is in the south, so do not move or work towards the south.
   [numerology] Excellent 4.8
     + Personal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
@@ -2085,8 +2108,9 @@
     + 十二直 満 Full: The old almanac calls this a good day to move house.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! Not a 손 없는 날: on lunar day 5 the spirit 손 is in the west, so do not move or work towards the west.
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
   [numerology] Fair -0.5
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -2109,8 +2133,8 @@
     ! Vyatipata yoga: one of the two great evil yogas (Mahapata), never used for muhurta.
     ! Vishti (Bhadra) karana 00:00–12:59: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-2027-01-13 wd3: Avoid score -1.3 (agree 0, against 4)
-  together: avoid -1.33, 3/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
+2027-01-13 wd3: Avoid score -1.5 (agree 0, against 3)
+  together: avoid -1.55, 2/5 agree [chinese -1.33×2, japanese -2, korean 0×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -99 best 03:00–05:00 (壬寅 hour: Yellow Path hour (司命), suits Moving into a new home, Moving house, Wood hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (玉堂), suits Moving into a new home, Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙), suits Moving house)
     + Day pillar 壬辰.
     + Lucky mansion 箕.
@@ -2139,7 +2163,8 @@
     + 十二直 平 Level: The old almanac calls this a good day to move house.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Avoid -3
+  [saju] Fair -1
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 6 the spirit 손 is in the west, so do not move or work towards the west.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair -1
@@ -2184,8 +2209,9 @@
     + 十二直 定 Settle: The old almanac calls this a good day to move house.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 7 the spirit 손 is in the north, so do not move or work towards the north.
   [numerology] Avoid -2
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -2350,8 +2376,8 @@
     ! Shukla Navami is a Rikta (empty) tithi: avoided for auspicious starts.
     ! The Moon is in Bharani, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Chandra Bala: weak Moon (12th from your Moon).
-2027-01-18 wd1: Avoid score -1 (agree 1, against 5)
-  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
+2027-01-18 wd1: Avoid score -0.5 (agree 2, against 5)
+  together: avoid -0.5, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 03:00–05:00 (壬寅 hour: Yellow Path hour (青龙), suits Moving into a new home, Moving house, Wood hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you); 13:00–15:00 (丁未 hour: Yellow Path hour (天德), suits Moving house)
     + Day pillar 丁酉.
     + Officer 成 Success is a good officer.
@@ -2376,8 +2402,9 @@
     + The day star 七赤金星 is the same element as your main star.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair 2
+  [saju] Good 4
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     ! Not a 손 없는 날: on lunar day 11 the spirit 손 is in the east, so do not move or work towards the east.
   [numerology] Fair 1.5
     + Personal Day 4: hard work, paperwork, budgets, repairs, planning, exercise routines.
@@ -2520,6 +2547,7 @@
   [saju] Avoid -4
     ! Not a 손 없는 날: on lunar day 14 the spirit 손 is in the south, so do not move or work towards the south.
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
+    ! 생기복덕 (lucky days by age), 절명일. A rest day for your age: leave big starts for another day.
   [numerology] Fair -0.5
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
     ! Personal Day 7: a poor fit; this number is better for rest, study, research, reflection, spiritual practice, time alone, and warns against hard selling and pushing for decisions.
@@ -2570,6 +2598,7 @@
     + 友引 Pull a friend: good in the morning and evening.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
   [saju] Avoid -99
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 15 the spirit 손 is in the west, so do not move or work towards the west.
     ! The day 辛丑 clashes (충) with your day branch 未: avoid big personal decisions, signing or moving.
   [numerology] Fair -1
@@ -2620,8 +2649,9 @@
   [ninestar] Avoid -2 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 제 除 (Remove) is a good officer (good for cleaning out, clearing debts and clutter, medical treatment, ancestral rites).
+    + 생기복덕 (lucky days by age), 생기일. A lively day for your age: good for starting things, moving and weddings.
     ! Not a 손 없는 날: on lunar day 16 the spirit 손 is in the west, so do not move or work towards the west.
   [numerology] Avoid -2
     ! Personal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -2666,8 +2696,9 @@
     + 十二直 満 Full: The old almanac calls this a good day to move house.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! Not a 손 없는 날: on lunar day 17 the spirit 손 is in the north, so do not move or work towards the north.
+    ! 생기복덕 (lucky days by age), 화해일. A friction day for your age: leave arguments and big signings for another day.
   [numerology] Avoid -2
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
     ! Universal Day 9: a poor fit; this number is better for finishing, clearing out, giving, forgiving, ending what is done, and warns against starting major new ventures.
@@ -2685,8 +2716,8 @@
     ! The Moon is in Magha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
-  together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Avoid score -0.7 (agree 2, against 4)
+  together: avoid -0.67, 2/5 agree [chinese -0.67×2, japanese 1, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
   [bazi] Avoid -3.7 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Moving into a new home)
     + Day pillar 甲辰.
     + Lucky mansion 毕.
@@ -2711,7 +2742,8 @@
     + The day star 五黄土星 supports your main star 六白金星.
     + 十二直 平 Level: The old almanac calls this a good day to move house.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Avoid -3
+  [saju] Fair -1
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
     ! Not a 손 없는 날: on lunar day 18 the spirit 손 is in the north, so do not move or work towards the north.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
   [numerology] Fair 0
@@ -2757,9 +2789,10 @@
     + The day star 六白金星 is the same element as your main star.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
-  [saju] Excellent 5
+  [saju] Excellent 7
     + 손 없는 날 (lunar day 19): the wandering spirit 손 is away, the day Koreans choose for moving (expect moving firms to be busy and dearer).
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
+    + 생기복덕 (lucky days by age), 천의일. A mending day for your age: good for exams, seeing a doctor and making up.
   [numerology] Fair 0
   [flyingstars] Excellent 6
     + Day star 六白 Six White: one of the three white stars, auspicious for most matters.
@@ -2934,8 +2967,8 @@
     ! Krishna Ashtami: late in the waning fortnight, weaker for weddings and house-warming.
     ! Shula yoga at that time: counted inauspicious.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
-2027-01-30 wd6: Avoid score -1 (agree 1, against 5)
-  together: avoid -1, 3/5 agree [chinese -1×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
+2027-01-30 wd6: Avoid score -0.4 (agree 2, against 5)
+  together: avoid -0.43, 3/5 agree [chinese -1×2, japanese -1, korean 1×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
   [bazi] Avoid -99 best 00:00–01:00 (甲子 hour: Yellow Path hour (司命), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (青龙), Wood hour helps you); 13:00–15:00 (辛未 hour: Yellow Path hour (天德), suits Moving house)
     + Day pillar 己酉.
     + Officer 成 Success is a good officer.
@@ -2962,8 +2995,9 @@
     + 十二直 成 Complete: The old almanac calls this a good day to move house.
     ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
-  [saju] Fair 2
+  [saju] Good 4
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
+    + 생기복덕 (lucky days by age), 복덕일. A blessing day for your age: good for weddings, signing and celebrating.
     ! Not a 손 없는 날: on lunar day 23 the spirit 손 is in the south, so do not move or work towards the south.
   [numerology] Fair -0.5
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
@@ -3034,6 +3068,7 @@
 2027-01-26 Excellent 41.2
 2027-01-08 Excellent 40.5
 2027-01-17 Excellent 40.5
+2027-01-01 Good 30.3
 2027-01-14 Good 30.3
 2027-01-20 Good 30.1
 2027-01-23 Fair 20
@@ -3041,13 +3076,12 @@
 2027-01-27 Fair 10
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
-2027-01-01 Fair 9.7
 2027-01-19 Fair 9.7
 
 ==================== th, daytime only true ====================
 
-2027-01-01 wd5: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0.33×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
+2027-01-01 wd5: Good score 30.3 (agree 1, against 0)
+  together: good 0.33, 1/5 agree [chinese 0.33×2, japanese 0, korean 0×2, thaiIndian 0×2, western 0]
   [bazi] Fair -1 best 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
@@ -3075,8 +3109,9 @@
     + 十二直 定 (ลงตัว): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Avoid -2
+  [saju] Fair 0
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 24 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair 2.3
@@ -3127,7 +3162,8 @@
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในรอบหกวัน ทำได้ทุกเรื่อง
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน
-  [saju] Avoid -4
+  [saju] Avoid -2
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 25 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     ! 12직 집 執 (ยึด): เลี่ยงย้ายบ้าน เปิดร้าน และถอนเงิน
   [numerology] Excellent 4.8
@@ -3321,9 +3357,10 @@
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Excellent 7
+  [saju] Excellent 9
     + 손 없는 날 (วันที่ 29 ทางจันทรคติ) ผีเร่ร่อน 손 ไม่อยู่ คนเกาหลีเลือกวันนี้ย้ายบ้าน (บริษัทขนย้ายจะคิวแน่นและแพงขึ้น)
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
   [numerology] Avoid -2
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ในช่วงนี้ของคุณ วันนี้อาจเจอเรื่องที่ต้องฝึก
     ! เลขวันสากล 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -3468,6 +3505,7 @@
   [saju] Avoid -4
     ! ไม่ใช่ 손 없는 날: วันที่ 2 ทางจันทรคติ 손 อยู่ทิศตะวันออก อย่าย้ายหรือทำงานไปทางทิศตะวันออก
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
   [numerology] Fair 1.5
     + เลขวันส่วนตัว 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
   [flyingstars] Avoid -99
@@ -3512,6 +3550,7 @@
     + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
   [saju] Avoid -99
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 3 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     ! วัน 己丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
   [numerology] Fair 2.3
@@ -3559,8 +3598,9 @@
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 4 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
   [numerology] Excellent 4.8
     + เลขวันส่วนตัว 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -3608,8 +3648,9 @@
     + 十二直 満 (เต็ม): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! ไม่ใช่ 손 없는 날: วันที่ 5 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
   [numerology] Fair -0.5
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -3632,8 +3673,8 @@
     ! โยควยตีปาตะ: หนึ่งในสองโยคร้ายใหญ่ (มหาปาตะ) ไม่ใช้หาฤกษ์เลย
     ! กรณะวิษฏิ (ภัทรา) 00:00–12:59: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-2027-01-13 wd3: Avoid score -1.3 (agree 0, against 4)
-  together: avoid -1.33, 3/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
+2027-01-13 wd3: Avoid score -1.5 (agree 0, against 3)
+  together: avoid -1.55, 2/5 agree [chinese -1.33×2, japanese -2, korean 0×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -99 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับย้ายบ้าน) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน) · 17:00–19:00 (ยาม 己酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
@@ -3662,7 +3703,8 @@
     + 十二直 平 (ราบ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Avoid -3
+  [saju] Fair -1
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 6 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair -1
@@ -3707,8 +3749,9 @@
     + 十二直 定 (ลงตัว): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 7 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
   [numerology] Avoid -2
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -3873,8 +3916,8 @@
     ! ศุกลปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! ดวงจันทร์อยู่นักษัตรภรณี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-18 wd1: Avoid score -1 (agree 1, against 5)
-  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
+2027-01-18 wd1: Avoid score -0.5 (agree 2, against 5)
+  together: avoid -0.5, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 13:00–15:00 (ยาม 丁未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 丁酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -3899,8 +3942,9 @@
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair 2
+  [saju] Good 4
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     ! ไม่ใช่ 손 없는 날: วันที่ 11 ทางจันทรคติ 손 อยู่ทิศตะวันออก อย่าย้ายหรือทำงานไปทางทิศตะวันออก
   [numerology] Fair 1.5
     + เลขวันส่วนตัว 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
@@ -4043,6 +4087,7 @@
   [saju] Avoid -4
     ! ไม่ใช่ 손 없는 날: วันที่ 14 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
   [numerology] Fair -0.5
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -4093,6 +4138,7 @@
     + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
   [saju] Avoid -99
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 15 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     ! วัน 辛丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
   [numerology] Fair -1
@@ -4143,8 +4189,9 @@
   [ninestar] Avoid -2 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 16 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
   [numerology] Avoid -2
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -4189,8 +4236,9 @@
     + 十二直 満 (เต็ม): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! ไม่ใช่ 손 없는 날: วันที่ 17 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
   [numerology] Avoid -2
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ในช่วงนี้ของคุณ วันนี้อาจเจอเรื่องที่ต้องฝึก
     ! เลขวันสากล 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -4208,8 +4256,8 @@
     ! ดวงจันทร์อยู่นักษัตรมาฆะ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
-  together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Avoid score -0.7 (agree 2, against 4)
+  together: avoid -0.67, 2/5 agree [chinese -0.67×2, japanese 1, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
   [bazi] Avoid -3.7 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
@@ -4234,7 +4282,8 @@
     + ดาวประจำวัน 五黄土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     + 十二直 平 (ราบ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Avoid -3
+  [saju] Fair -1
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 18 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair 0
@@ -4280,9 +4329,10 @@
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
-  [saju] Excellent 5
+  [saju] Excellent 7
     + 손 없는 날 (วันที่ 19 ทางจันทรคติ) ผีเร่ร่อน 손 ไม่อยู่ คนเกาหลีเลือกวันนี้ย้ายบ้าน (บริษัทขนย้ายจะคิวแน่นและแพงขึ้น)
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
   [numerology] Fair 0
   [flyingstars] Excellent 6
     + ดาวประจำวัน 六白 (หกขาว): หนึ่งในสามดาวขาว ดีกับเรื่องส่วนใหญ่
@@ -4457,8 +4507,8 @@
     ! กฤษณปักษ์ อัษฏมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! โยคศูละในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-2027-01-30 wd6: Avoid score -1 (agree 1, against 5)
-  together: avoid -1, 3/5 agree [chinese -1×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
+2027-01-30 wd6: Avoid score -0.4 (agree 2, against 5)
+  together: avoid -0.43, 3/5 agree [chinese -1×2, japanese -1, korean 1×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
   [bazi] Avoid -99 best 13:00–15:00 (ยาม 辛未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 己酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -4485,8 +4535,9 @@
     + 十二直 成 (สำเร็จ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair 2
+  [saju] Good 4
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     ! ไม่ใช่ 손 없는 날: วันที่ 23 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
   [numerology] Fair -0.5
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -4557,6 +4608,7 @@
 2027-01-26 Excellent 41.2
 2027-01-08 Excellent 40.5
 2027-01-17 Excellent 40.5
+2027-01-01 Good 30.3
 2027-01-14 Good 30.3
 2027-01-20 Good 30.1
 2027-01-23 Fair 20
@@ -4564,13 +4616,12 @@
 2027-01-27 Fair 10
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
-2027-01-01 Fair 9.7
 2027-01-19 Fair 9.7
 
 ==================== th, daytime only false ====================
 
-2027-01-01 wd5: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0.33×2, japanese 0, korean -1×2, thaiIndian 0×2, western 0]
+2027-01-01 wd5: Good score 30.3 (agree 1, against 0)
+  together: good 0.33, 1/5 agree [chinese 0.33×2, japanese 0, korean 0×2, thaiIndian 0×2, western 0]
   [bazi] Fair -1 best 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน)
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับขึ้นบ้านใหม่และย้ายบ้าน
@@ -4598,8 +4649,9 @@
     + 十二直 定 (ลงตัว): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Avoid -2
+  [saju] Fair 0
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 24 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair 2.3
@@ -4650,7 +4702,8 @@
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในรอบหกวัน ทำได้ทุกเรื่อง
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน
-  [saju] Avoid -4
+  [saju] Avoid -2
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 25 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     ! 12직 집 執 (ยึด): เลี่ยงย้ายบ้าน เปิดร้าน และถอนเงิน
   [numerology] Excellent 4.8
@@ -4843,9 +4896,10 @@
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Excellent 7
+  [saju] Excellent 9
     + 손 없는 날 (วันที่ 29 ทางจันทรคติ) ผีเร่ร่อน 손 ไม่อยู่ คนเกาหลีเลือกวันนี้ย้ายบ้าน (บริษัทขนย้ายจะคิวแน่นและแพงขึ้น)
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
   [numerology] Avoid -2
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ในช่วงนี้ของคุณ วันนี้อาจเจอเรื่องที่ต้องฝึก
     ! เลขวันสากล 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -4990,6 +5044,7 @@
   [saju] Avoid -4
     ! ไม่ใช่ 손 없는 날: วันที่ 2 ทางจันทรคติ 손 อยู่ทิศตะวันออก อย่าย้ายหรือทำงานไปทางทิศตะวันออก
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
   [numerology] Fair 1.5
     + เลขวันส่วนตัว 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
   [flyingstars] Avoid -99
@@ -5034,6 +5089,7 @@
     + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
   [saju] Avoid -99
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 3 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     ! วัน 己丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
   [numerology] Fair 2.3
@@ -5081,8 +5137,9 @@
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 4 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
   [numerology] Excellent 4.8
     + เลขวันส่วนตัว 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -5130,8 +5187,9 @@
     + 十二直 満 (เต็ม): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! ไม่ใช่ 손 없는 날: วันที่ 5 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
   [numerology] Fair -0.5
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -5154,8 +5212,8 @@
     ! โยควยตีปาตะ: หนึ่งในสองโยคร้ายใหญ่ (มหาปาตะ) ไม่ใช้หาฤกษ์เลย
     ! กรณะวิษฏิ (ภัทรา) 00:00–12:59: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-2027-01-13 wd3: Avoid score -1.3 (agree 0, against 4)
-  together: avoid -1.33, 3/5 agree [chinese -1.33×2, japanese -2, korean -1×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
+2027-01-13 wd3: Avoid score -1.5 (agree 0, against 3)
+  together: avoid -1.55, 2/5 agree [chinese -1.33×2, japanese -2, korean 0×2, thaiIndian 0×2, western 0] firm: bazi, ninestar, flyingstars
   [bazi] Avoid -99 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับขึ้นบ้านใหม่ และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
@@ -5184,7 +5242,8 @@
     + 十二直 平 (ราบ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Avoid -3
+  [saju] Fair -1
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 6 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair -1
@@ -5229,8 +5288,9 @@
     + 十二直 定 (ลงตัว): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 7 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
   [numerology] Avoid -2
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -5395,8 +5455,8 @@
     ! ศุกลปักษ์ นวมี เป็นดิถีริกตา (ดิถีว่าง) เลี่ยงการเริ่มงานมงคล
     ! ดวงจันทร์อยู่นักษัตรภรณี กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-18 wd1: Avoid score -1 (agree 1, against 5)
-  together: avoid -1, 3/5 agree [chinese -1.33×2, japanese -1, korean 0×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
+2027-01-18 wd1: Avoid score -0.5 (agree 2, against 5)
+  together: avoid -0.5, 3/5 agree [chinese -1.33×2, japanese -1, korean 1×2, thaiIndian -1.5×2, western 0.67] firm: bazi, thai, flyingstars
   [bazi] Avoid -99 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับขึ้นบ้านใหม่และย้ายบ้าน และยามธาตุไม้ช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 13:00–15:00 (ยาม 丁未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 丁酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -5421,8 +5481,9 @@
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair 2
+  [saju] Good 4
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     ! ไม่ใช่ 손 없는 날: วันที่ 11 ทางจันทรคติ 손 อยู่ทิศตะวันออก อย่าย้ายหรือทำงานไปทางทิศตะวันออก
   [numerology] Fair 1.5
     + เลขวันส่วนตัว 4: เหมาะจะทำงานหนัก ทำเอกสาร ตั้งงบ ซ่อมแซม วางแผน หรือออกกำลังกาย
@@ -5565,6 +5626,7 @@
   [saju] Avoid -4
     ! ไม่ใช่ 손 없는 날: วันที่ 14 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
+    ! 생기복덕 (วันดีตามอายุ) 절명일 ดูตามอายุ วันนี้เป็นวันพักของคุณ เรื่องใหญ่ที่จะเริ่มรอวันอื่นก่อน
   [numerology] Fair -0.5
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
     ! เลขวันส่วนตัว 7: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะพัก เรียน ค้นคว้า ทบทวนตัวเอง ปฏิบัติธรรม หรืออยู่คนเดียวมากกว่า และต้องระวังการเร่งขายและการเร่งให้ใครตัดสินใจ
@@ -5615,6 +5677,7 @@
     + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
   [saju] Avoid -99
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 15 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
     ! วัน 辛丑 ชง (충) กับกิ่งวันของคุณ 未 เลี่ยงการตัดสินใจเรื่องใหญ่ของตัวเอง การเซ็นสัญญา และการย้าย
   [numerology] Fair -1
@@ -5665,8 +5728,9 @@
   [ninestar] Avoid -2 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair 0
+  [saju] Fair 2
     + 12직 제 除 (ขจัด) เป็นเทพประจำวันฝ่ายดี (เหมาะกับเก็บกวาด ล้างหนี้และของรก รักษาโรค และไหว้บรรพบุรุษ)
+    + 생기복덕 (วันดีตามอายุ) 생기일 ดูตามอายุ วันนี้เป็นวันสดใสของคุณ เหมาะจะเริ่มเรื่องใหม่ ย้ายบ้าน และแต่งงาน
     ! ไม่ใช่ 손 없는 날: วันที่ 16 ทางจันทรคติ 손 อยู่ทิศตะวันตก อย่าย้ายหรือทำงานไปทางทิศตะวันตก
   [numerology] Avoid -2
     ! เลขวันส่วนตัว 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -5711,8 +5775,9 @@
     + 十二直 満 (เต็ม): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair -1
+  [saju] Fair -1.5
     ! ไม่ใช่ 손 없는 날: วันที่ 17 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
+    ! 생기복덕 (วันดีตามอายุ) 화해일 ดูตามอายุ วันนี้เป็นวันที่คุณควรใจเย็น อย่าเพิ่งเถียงกัน และเลื่อนเซ็นสัญญาใหญ่ไปวันอื่น
   [numerology] Avoid -2
     ! เลขวันส่วนตัวตรงกับเลขบททดสอบ 1 ในช่วงนี้ของคุณ วันนี้อาจเจอเรื่องที่ต้องฝึก
     ! เลขวันสากล 9: ไม่ค่อยเข้ากับเรื่องนี้ เลขนี้เหมาะจะปิดงาน เก็บบ้าน แบ่งปัน ให้อภัย หรือจบเรื่องที่ควรจบมากกว่า และต้องระวังการเริ่มกิจการใหญ่
@@ -5730,8 +5795,8 @@
     ! ดวงจันทร์อยู่นักษัตรมาฆะ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-25 wd1: Avoid score -0.8 (agree 2, against 5)
-  together: avoid -0.76, 3/5 agree [chinese -0.67×2, japanese 1, korean -1×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
+2027-01-25 wd1: Avoid score -0.7 (agree 2, against 4)
+  together: avoid -0.67, 2/5 agree [chinese -0.67×2, japanese 1, korean 0×2, thaiIndian -1.5×2, western 0] firm: thai, flyingstars
   [bazi] Avoid -3.7 best 21:00–23:00 (ยาม 乙亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับขึ้นบ้านใหม่)
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
@@ -5756,7 +5821,8 @@
     + ดาวประจำวัน 五黄土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     + 十二直 平 (ราบ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Avoid -3
+  [saju] Fair -1
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
     ! ไม่ใช่ 손 없는 날: วันที่ 18 ทางจันทรคติ 손 อยู่ทิศเหนือ อย่าย้ายหรือทำงานไปทางทิศเหนือ
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [numerology] Fair 0
@@ -5802,9 +5868,10 @@
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
-  [saju] Excellent 5
+  [saju] Excellent 7
     + 손 없는 날 (วันที่ 19 ทางจันทรคติ) ผีเร่ร่อน 손 ไม่อยู่ คนเกาหลีเลือกวันนี้ย้ายบ้าน (บริษัทขนย้ายจะคิวแน่นและแพงขึ้น)
     + 12직 정 定 (มั่น) เป็นเทพประจำวันฝ่ายดี (เหมาะกับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์)
+    + 생기복덕 (วันดีตามอายุ) 천의일 ดูตามอายุ วันนี้เป็นวันฟื้นตัวของคุณ เหมาะจะสอบ ไปหาหมอ และคืนดีกัน
   [numerology] Fair 0
   [flyingstars] Excellent 6
     + ดาวประจำวัน 六白 (หกขาว): หนึ่งในสามดาวขาว ดีกับเรื่องส่วนใหญ่
@@ -5979,8 +6046,8 @@
     ! กฤษณปักษ์ อัษฏมี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! โยคศูละในช่วงนั้น นับเป็นโยคไม่ดี
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
-2027-01-30 wd6: Avoid score -1 (agree 1, against 5)
-  together: avoid -1, 3/5 agree [chinese -1×2, japanese -1, korean 0×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
+2027-01-30 wd6: Avoid score -0.4 (agree 2, against 5)
+  together: avoid -0.43, 3/5 agree [chinese -1×2, japanese -1, korean 1×2, thaiIndian -1×2, western 0] firm: bazi, flyingstars
   [bazi] Avoid -99 best 00:00–01:00 (ยาม 甲子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุไม้ช่วยคุณ) · 13:00–15:00 (ยาม 辛未: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับย้ายบ้าน)
     + เสาวัน 己酉
     + เทพประจำวัน 成 (สำเร็จ) เป็นฝ่ายดี
@@ -6007,8 +6074,9 @@
     + 十二直 成 (สำเร็จ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณพร้อมกัน ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
-  [saju] Fair 2
+  [saju] Good 4
     + 12직 성 成 (สำเร็จ): ดีสำหรับเกือบทุกเรื่อง ทั้งแต่งงาน ย้ายบ้าน เปิดกิจการ และเริ่มเรียน
+    + 생기복덕 (วันดีตามอายุ) 복덕일 ดูตามอายุ วันนี้เป็นวันมีโชคของคุณ เหมาะจะแต่งงาน เซ็นสัญญา และเลี้ยงฉลอง
     ! ไม่ใช่ 손 없는 날: วันที่ 23 ทางจันทรคติ 손 อยู่ทิศใต้ อย่าย้ายหรือทำงานไปทางทิศใต้
   [numerology] Fair -0.5
     + เลขวันสากล 6: เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว เป็นเลขที่ดีที่สุดสำหรับเรื่องนี้
@@ -6079,6 +6147,7 @@
 2027-01-26 Excellent 41.2
 2027-01-08 Excellent 40.5
 2027-01-17 Excellent 40.5
+2027-01-01 Good 30.3
 2027-01-14 Good 30.3
 2027-01-20 Good 30.1
 2027-01-23 Fair 20
@@ -6086,5 +6155,4 @@
 2027-01-27 Fair 10
 2027-01-05 Fair 9.8
 2027-01-15 Fair 9.8
-2027-01-01 Fair 9.7
 2027-01-19 Fair 9.7

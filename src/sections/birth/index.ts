@@ -16,14 +16,14 @@ export const birth: SectionModule = {
       id: 'chong',
       label: { en: 'Clash year (ปีชง)', th: 'ปีชงและเบญจเพส' },
       icon: '🐲',
-      note: { en: 'Does your animal clash this year, and the unlucky ages of Thailand and Japan', th: 'ปีนี้ชงไหม แก้ชงยังไง และเข้าเบญจเพสหรือยัง' },
+      note: { en: 'Does your animal clash this year, the unlucky ages, and the ages people celebrate', th: 'ปีนี้ชงไหม แก้ชงยังไง เข้าเบญจเพสหรือยัง และอายุไหนที่ฉลองกัน' },
       Page: lazyPage(() => import('../../pages/birth/ChongPage.tsx')),
     },
     {
       id: 'birthday',
       label: { en: 'Your birthday', th: 'พระประจำวันเกิด' },
       icon: '🪷',
-      note: { en: 'The Buddha image, prayer, colour and temple of your birth day and year', th: 'พระพุทธรูป บทสวด สี และพระธาตุประจำปีเกิด' },
+      note: { en: 'The Buddha image, prayer, colour and temple of your birth day, and what other countries say of it', th: 'พระพุทธรูป บทสวด สี พระธาตุประจำปีเกิด และความเชื่อของที่อื่น' },
       Page: lazyPage(() => import('../../pages/birth/BirthdayPage.tsx')),
     },
     {

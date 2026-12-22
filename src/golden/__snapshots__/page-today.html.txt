@@ -2262,6 +2262,31 @@
 </table>
 </section>
 <section class="card luck-card">
+<h3>Korean colour for today<span class="luck-term"> <!-- -->일진</span>
+</h3>
+<p class="luck-lead">Today already brings Water. Add Wood, which helps you most, with what you wear.</p>
+<p class="small muted">The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.</p>
+<table class="luck-table">
+<tbody>
+<tr>
+<th scope="row">Wear today</th>
+<td>
+<span class="luck-swatches">
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>green</span>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2c7a7b" aria-hidden="true">
+</span>teal</span>
+</span>
+<span class="luck-numbers">Numbers<!-- --> <!-- -->3, 8</span>
+<span class="small muted luck-why">the colours of Wood</span>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="card luck-card">
 <h3>Indian colour for you today</h3>
 <p class="luck-lead">Today&#x27;s planet, Mars, helps you with love and nothing else. Wear its colour for that, and the colour of Venus for everything else.</p>
 <p class="small muted">Today is the day of Mars (Mangala). In your Indian chart this planet stands for marriage and partners, and spending (your 7th and 12th houses), so its colour is for love only.</p>
@@ -4590,6 +4615,31 @@
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->1, 6</span>
 <span class="small muted luck-why">เข้ากับวันและเข้ากับคุณ</span>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="card luck-card">
+<h3>สีแบบเกาหลีวันนี้<span class="luck-term"> <!-- -->일진</span>
+</h3>
+<p class="luck-lead">วันนี้มีธาตุน้ำอยู่แล้ว ใส่สีของธาตุไม้ซึ่งช่วยคุณมากที่สุดเพิ่มเข้าไป</p>
+<p class="small muted">ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู</p>
+<table class="luck-table">
+<tbody>
+<tr>
+<th scope="row">ควรใส่วันนี้</th>
+<td>
+<span class="luck-swatches">
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>เขียว</span>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2c7a7b" aria-hidden="true">
+</span>เขียวอมฟ้า</span>
+</span>
+<span class="luck-numbers">เลข<!-- --> <!-- -->3, 8</span>
+<span class="small muted luck-why">สีของธาตุไม้</span>
 </td>
 </tr>
 </tbody>
@@ -6960,6 +7010,31 @@
 </table>
 </section>
 <section class="card luck-card">
+<h3>Korean colour for today<span class="luck-term"> <!-- -->일진</span>
+</h3>
+<p class="luck-lead">Today already brings Water. Add Wood, which helps you most, with what you wear.</p>
+<p class="small muted">The Korean calendar gives every day two signs, each with its element. Today is 계해(癸亥): Water. The app compares them with the elements that help you in your Saju chart.</p>
+<table class="luck-table">
+<tbody>
+<tr>
+<th scope="row">Wear today</th>
+<td>
+<span class="luck-swatches">
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>green</span>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2c7a7b" aria-hidden="true">
+</span>teal</span>
+</span>
+<span class="luck-numbers">Numbers<!-- --> <!-- -->3, 8</span>
+<span class="small muted luck-why">the colours of Wood</span>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="card luck-card">
 <h3>Indian colour for you today</h3>
 <p class="luck-lead">Today&#x27;s planet, Mars, is on your side. Wear its colour.</p>
 <p class="small muted">Today is the day of Mars (Mangala). In your Indian chart this planet is one of your lucky planets: it stands for children and learning (your 5th house), so the day is on your side.</p>
@@ -9303,6 +9378,31 @@
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->1, 6</span>
 <span class="small muted luck-why">สีของธาตุน้ำ ซึ่งวันนี้แรงอยู่แล้วและไม่เข้ากับคุณ</span>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="card luck-card">
+<h3>สีแบบเกาหลีวันนี้<span class="luck-term"> <!-- -->일진</span>
+</h3>
+<p class="luck-lead">วันนี้มีธาตุน้ำอยู่แล้ว ใส่สีของธาตุไม้ซึ่งช่วยคุณมากที่สุดเพิ่มเข้าไป</p>
+<p class="small muted">ปฏิทินเกาหลีให้แต่ละวันมีอักษรสองตัว แต่ละตัวมีธาตุของตัวเอง วันนี้คือ 계해(癸亥) ได้ธาตุน้ำ แอปเทียบกับธาตุที่ช่วยคุณในดวงซาจู</p>
+<table class="luck-table">
+<tbody>
+<tr>
+<th scope="row">ควรใส่วันนี้</th>
+<td>
+<span class="luck-swatches">
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>เขียว</span>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2c7a7b" aria-hidden="true">
+</span>เขียวอมฟ้า</span>
+</span>
+<span class="luck-numbers">เลข<!-- --> <!-- -->3, 8</span>
+<span class="small muted luck-why">สีของธาตุไม้</span>
 </td>
 </tr>
 </tbody>

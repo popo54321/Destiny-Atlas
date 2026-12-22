@@ -26,7 +26,7 @@ export const ORDER = {
   /** Year ahead: the months' arts and the turning dates. */
   yearAhead: ['bazi', 'vedic', 'western', 'ninestar', 'ziwei', 'numerology', 'saju', 'thai', 'flyingstars'],
   /** Lucky colours and numbers. */
-  lucky: ['thai', 'bazi', 'vedic', 'western', 'ninestar', 'numerology'],
+  lucky: ['thai', 'bazi', 'saju', 'vedic', 'western', 'ninestar', 'numerology'],
   /** About the arts. */
   articles: ['bazi', 'saju', 'ziwei', 'ninestar', 'flyingstars', 'thai', 'vedic', 'western', 'numerology'],
   /** Life periods: the rows, for the arts that mark long stretches of a life. */

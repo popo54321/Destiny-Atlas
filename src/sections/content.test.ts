@@ -8,6 +8,7 @@ import { CHARMS } from './charms/charmList.ts'
 import { PLACES } from './pray/data.ts'
 import { PRAY_WISHES } from './pray/types.ts'
 import { TIPS } from './house/data.ts'
+import houseWorld from './house/world.ts'
 import { HOUSE_TOPICS } from './house/types.ts'
 import { purposeById } from '../calendar/purposes.ts'
 import { DREAMS, DREAM_TIMING } from './dreams/data.ts'
@@ -45,7 +46,7 @@ function pairs(v: unknown, out: { en: string; th: string }[] = []): { en: string
 /** The traditions the app began with, which every topic must cover. A people that comes later may have a single entry. */
 const SIX = ['thai', 'chinese', 'japanese', 'korean', 'indian', 'western'] as const
 /** The four with home beliefs, in the order the tips stand in. */
-const HOUSE_ORDER: readonly string[] = ['thai', 'chinese', 'indian', 'japanese']
+const HOUSE_ORDER: readonly string[] = ['thai', 'chinese', 'indian', 'japanese', 'korean']
 
 describe('list section data', () => {
   it.each(ENTRIES)('%s: ids are unique, lower case, with sources', (_, list) => {
@@ -142,8 +143,8 @@ describe('list section data', () => {
   it('fills Lucky home: every tradition, every part of the home, something to do and a source to check', () => {
     expect(TIPS.length).toBeGreaterThanOrEqual(20)
     // Indian Vastu and Japanese home lore (J42) are smaller, and shown only when chosen.
-    for (const x of HOUSE_ORDER) expect(TIPS.filter((t) => t.tradition === x).length, x).toBeGreaterThanOrEqual(x === 'thai' || x === 'chinese' ? 8 : 3)
-    for (const x of HOUSE_TOPICS) expect(TIPS.some((t) => t.topic === x), x).toBe(true)
+    for (const x of HOUSE_ORDER) expect(TIPS.filter((t) => t.tradition === x).length, x).toBeGreaterThanOrEqual(x === 'thai' || x === 'chinese' ? 8 : x === 'korean' ? 1 : 3)
+    for (const x of HOUSE_TOPICS) expect([...TIPS, ...houseWorld.tips].some((t) => t.topic === x), x).toBe(true)
     // Tradition by tradition, in the order of the filter.
     expect(TIPS.map((t) => HOUSE_ORDER.indexOf(t.tradition))).toEqual(TIPS.map((t) => HOUSE_ORDER.indexOf(t.tradition)).sort())
     for (const t of TIPS) {

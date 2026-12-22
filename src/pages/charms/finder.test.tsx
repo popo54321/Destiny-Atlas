@@ -75,7 +75,7 @@ describe('the charm list', () => {
     expect(text('bia-kae')).toMatch(/mercury.*poisonous/s)
     expect(text('bujeok')).toMatch(/drink the ash. Don’t/)
     expect(byId('palad-khik').buying![0].en).toContain('ivory')
-    expect(BUY_SAFELY.map((p) => p.id)).toEqual(['words', 'fakes', 'scams', 'wildlife', 'remains', 'poison'])
+    expect(BUY_SAFELY.map((p) => p.id)).toEqual(['words', 'fakes', 'scams', 'abroad', 'wildlife', 'remains', 'poison'])
     expect(BUY_SOURCES.length).toBeGreaterThan(4)
   })
   it('has no English word in its Thai lines', () => {

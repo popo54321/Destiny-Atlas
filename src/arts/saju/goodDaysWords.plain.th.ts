@@ -4,7 +4,7 @@
 import { withTerm } from '../../calendar/gooddays/term.ts'
 import { HOLIDAY_TH, OFFICER_TH } from './almanac.th.ts'
 import type { SajuGdWords } from './goodDaysWords.ts'
-import { ANIMAL_LIST, SAJU_GD_TH, SON_DIR, ko } from './goodDaysWords.th.ts'
+import { ANIMAL_LIST, SAJU_GD_TH, SON_DIR, ageDayText, ko } from './goodDaysWords.th.ts'
 
 /** Korean holidays that HOLIDAY_TH does not name. */
 const HOLIDAY_MORE: Record<string, string> = { 섣달그믐: 'วันสิ้นปีตามจันทรคติ (วันหยุด)', 동지: 'วันเหมายัน (กินโจ๊กถั่วแดง)', 한식: 'วันฮันชิก (กินอาหารเย็น ไปไหว้หลุมศพ)' }
@@ -38,6 +38,7 @@ export const SAJU_GD_PLAIN_TH: SajuGdWords = {
   holidayClosed: (h) => withTerm(`${holidayName(h)}: วันหยุดราชการของเกาหลี หน่วยงานปิด`, h.ko),
   holidayFamily: (h) => withTerm(`${holidayName(h)}: วันรวมญาติ ไม่ใช้จัดงานแต่งหรือย้ายบ้าน`, h.ko),
   holidayRite: (h) => withTerm(`${holidayName(h)}: วันประกอบพิธีตามประเพณี`, h.ko),
+  ageDay: (k) => withTerm(ageDayText(k), `생기복덕 ${k}일`),
   slotsNote: (shift, person) =>
     withTerm(
       `แบ่งวันเป็นช่วงละสองชั่วโมง${shift ? ` ยามที่นี่เริ่ม${shift > 0 ? 'ช้า' : 'เร็ว'}กว่าปกติ ${Math.abs(shift)} นาที เช่น ${firstSi(shift)}` : ''} ช่วงที่เป็นยามดีและไม่ขัดกับ${person ? 'วันและดวงของคุณ' : 'วันนั้น'}ได้คะแนนมาก`,

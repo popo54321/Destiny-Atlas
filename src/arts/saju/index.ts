@@ -11,6 +11,7 @@ import { saju as articleTh } from './article.th.ts'
 import { sajuBase } from './base.ts'
 import { sajuExport } from './export.ts'
 import { koreanDay } from './goodDays.ts'
+import { sajuLucky } from './lucky.ts'
 import { sajuMatch } from './match.ts'
 import { yearEvents, yearMonth } from './yearAhead.ts'
 import { sajuTopics } from './topics.ts'
@@ -21,6 +22,7 @@ export const saju: ArtModule = {
   goodDays: koreanDay,
   goodDaysMethod: sajuMethod,
   match: { names: sajuMatchNames, read: (a, b, purpose, { lang }) => sajuMatch(a, b, purpose, lang), skip: 'unread' },
+  lucky: sajuLucky,
   export: sajuExport,
   exportSize: { perDay: 210, profile: 2200, msPerDay: 0.06 },
   yearAhead: { month: yearMonth, keyDates: yearEvents },

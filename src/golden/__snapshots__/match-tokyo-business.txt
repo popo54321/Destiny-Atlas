@@ -228,7 +228,7 @@
     {
       "art": "saju",
       "headline": "A working match that needs care",
-      "method": "겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신",
+      "method": "겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성)",
       "name": "Korean",
       "native": "궁합",
       "points": [
@@ -254,9 +254,41 @@
           "tone": "hard",
           "topic": "space",
           "weight": -8
+        },
+        {
+          "about": [
+            "family"
+          ],
+          "plain": "With other people around you, your birth years pull against each other: Fire holds Metal back.",
+          "term": "겉궁합 (outer match), 납음 of the year pillars",
+          "text": "납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 금(金), 상극 (the first controls the second).",
+          "tone": "hard",
+          "topic": "pace",
+          "weight": -2
+        },
+        {
+          "plain": "When it is just the two of you, your birth days carry the same element, Earth: you are alike here.",
+          "term": "속궁합 (inner match), 납음 of the day pillars",
+          "text": "납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "To Po: Tokyo 2000, no time is someone who pushes you. That gets you moving and can be tiring, so say when it is too much.",
+          "term": "편관(偏官)",
+          "text": "Tokyo 2000, no time's day stem is Po's 편관(偏官).",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "To Tokyo 2000, no time: Po is someone to go out and do things with.",
+          "term": "편재(偏財)",
+          "text": "Po's day stem is Tokyo 2000, no time's 편재(偏財).",
+          "tone": "note",
+          "weight": 0
         }
       ],
-      "score": 32,
+      "score": 30,
       "tone": "hard",
       "topics": {
         "family": -2,
@@ -695,9 +727,13 @@ Nine Star Ki 相性: A working match that needs care (needs care, 33 of 100). Co
 - From 4 Feb 2027: For Po it is a time for groundwork. For Tokyo 2000, no time it is a turning point. Keep plans small. Tokyo 2000, no time has to tread carefully, and Po has little energy to spare. Good directions for you both on a long trip: west and south-east.
 - Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.
 
-Korean 궁합: A working match that needs care (needs care, 32 of 100). Compared: 겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신.
+Korean 궁합: A working match that needs care (needs care, 30 of 100). Compared: 겉궁합 by the year animals, 속궁합 by the day pillars (both with 납음), each person’s 용신, the elements each lacks, and what each day stem is to the other (십성).
 - − 겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 진(辰) 용띠 are 충(沖).
 - − Po's chart is strongest in 토(土), Tokyo 2000, no time's 기신 (the element that works against): Tokyo 2000, no time can feel worn down.
+- − 납음 (the sound element of each pillar), 겉궁합 by the year pillars: 화(火) and 금(金), 상극 (the first controls the second).
+- · 납음 (the sound element of each pillar), 속궁합 by the day pillars: 토(土) and 토(土), the same element.
+- · Tokyo 2000, no time's day stem is Po's 편관(偏官).
+- · Po's day stem is Tokyo 2000, no time's 편재(偏財).
 
 Thai ดวงคู่: A good working match (good, 75 of 100). Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.
 - + Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.
@@ -961,7 +997,7 @@ Numerology 1–9: Workable with clear roles (mixed, 57 of 100). Compared: Life P
     {
       "art": "saju",
       "headline": "ทำงานด้วยกันแล้วขัดกันง่าย",
-      "method": "겉궁합 จากนักษัตรปีเกิด 속궁합 จากเสาวัน และ 용신 ของแต่ละคน",
+      "method": "겉궁합 จากนักษัตรปีเกิด 속궁합 จากเสาวัน (ทั้งสองแบบดู 납음 ด้วย) 용신 ของแต่ละคน ธาตุที่แต่ละคนขาด และก้านวันของแต่ละฝ่ายเป็นอะไรกับอีกฝ่าย (십성)",
       "name": "ดวงเกาหลี",
       "native": "궁합",
       "points": [
@@ -987,9 +1023,41 @@ Numerology 1–9: Workable with clear roles (mixed, 57 of 100). Compared: Life P
           "tone": "hard",
           "topic": "space",
           "weight": -8
+        },
+        {
+          "about": [
+            "family"
+          ],
+          "plain": "เวลาอยู่กับคนอื่นด้วย ปีเกิดของทั้งคู่ดึงกันไปคนละทาง ธาตุไฟข่มธาตุทอง",
+          "term": "겉궁합 (ดวงคู่ภายนอก) 납음 ของเสาปี",
+          "text": "납음 (ธาตุตามเสียงของเสา) 겉궁합 จากเสาปี ธาตุไฟ 화(火) กับธาตุทอง 금(金) 상극 ตัวแรกข่มตัวหลัง",
+          "tone": "hard",
+          "topic": "pace",
+          "weight": -2
+        },
+        {
+          "plain": "เวลาอยู่กันสองคน วันเกิดของทั้งคู่เป็นธาตุดินเหมือนกัน เรื่องนี้คล้ายกันมาก",
+          "term": "속궁합 (ดวงคู่ภายใน) 납음 ของเสาวัน",
+          "text": "납음 (ธาตุตามเสียงของเสา) 속궁합 จากเสาวัน ธาตุดิน 토(土) กับธาตุดิน 토(土) ธาตุเดียวกัน",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "สำหรับ Po แล้ว Tokyo 2000, no time เป็นคนที่คอยผลักดัน ทำให้กล้าลงมือแต่บางทีก็เหนื่อย ถ้ามากไปให้บอกกัน",
+          "term": "편관 ดูจากก้านวัน",
+          "text": "ก้านวันของ Tokyo 2000, no time เป็น 편관 ของ Po",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "สำหรับ Tokyo 2000, no time แล้ว Po เป็นคนที่อยากชวนออกไปทำอะไรด้วยกัน",
+          "term": "편재 ดูจากก้านวัน",
+          "text": "ก้านวันของ Po เป็น 편재 ของ Tokyo 2000, no time",
+          "tone": "note",
+          "weight": 0
         }
       ],
-      "score": 32,
+      "score": 30,
       "tone": "hard",
       "topics": {
         "family": -2,

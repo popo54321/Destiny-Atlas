@@ -79,4 +79,17 @@ export const INDIAN_TIPS: readonly HouseTip[] = [
     avoid: [b('A mirror straight across from the door.', 'กระจกที่อยู่ตรงข้ามประตูพอดี')],
     sources: [SRC.vastuDharma, SRC.vastuRent, SRC.vastuFlats, SRC.vastuPanchang],
   },
+  {
+    id: 'milk-boils-over',
+    names: { en: 'Let the milk boil over', th: 'ต้มนมให้ล้นหม้อ' },
+    tradition: 'indian',
+    topic: 'moving',
+    terms: 'Griha Pravesh · गृह प्रवेश',
+    summary: b('One of the first things a Hindu family does in a new kitchen is boil milk, and it is meant to spill over.', 'เรื่องแรกๆ ที่ครอบครัวฮินดูทำในครัวใหม่คือต้มนม และตั้งใจให้ล้นหม้อ'),
+    belief: b('Milk that runs over is a wish that the home will always have more than enough. It honours the fire, and Annapurna, the goddess of food.', 'นมที่ล้นคือการขอให้บ้านมีกินเหลือเฟือเสมอ ถือเป็นการไหว้ไฟและพระแม่อันนปุรณะ เทวีแห่งอาหาร'),
+    doThis: [b('Let a little spill, then turn the heat off.', 'ให้ล้นนิดเดียวแล้วปิดไฟ'), b('Cook the rest with rice and sugar into a sweet pudding, and share it.', 'นมที่เหลือต้มกับข้าวและน้ำตาลเป็นขนมหวาน แล้วแบ่งกันกิน')],
+    avoid: [b('Walking away from the pan. Milk can put out a gas flame while the gas is still on.', 'เดินหนีจากเตา นมอาจดับไฟทั้งที่แก๊สยังเปิดอยู่')],
+    goodDay: 'housewarming',
+    sources: [SRC.jagranMilk, SRC.livingetcWarm],
+  },
 ]

@@ -1,4 +1,9 @@
-import { beforeAll, describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it, vi } from 'vitest'
+// Noon in Bangkok, the same date in UTC: with the real clock these failed from 00:00 to 07:00 in Bangkok, when a computer on UTC is still on the day before.
+vi.hoisted(() => {
+  vi.useFakeTimers({ toFake: ['Date'] })
+  vi.setSystemTime(new Date('2026-12-22T05:00:00Z'))
+})
 import { renderToString } from 'react-dom/server'
 import type { ArtDay, TimeSlot } from '../../calendar/gooddays/types.ts'
 import TodayPage from './TodayPage.tsx'

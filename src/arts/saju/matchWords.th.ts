@@ -1,9 +1,25 @@
 // Korean Saju's Compatibility words in Thai (see matchWords.ts). Elements are named in Thai with
 // the Korean after them, as in the Bazi word set.
-import type { Element } from '../../core/ganzhi/index.ts'
+import type { Element, TenGod } from '../../core/ganzhi/index.ts'
 import { ELEMENT as E } from '../bazi/words.th.ts'
-import { elKo } from './korean.ts'
-import type { SajuMatchPlainWords, SajuMatchWords } from './matchWords.ts'
+import { TEN_GOD_KO, elKo } from './korean.ts'
+import type { SajuMatchPlainWords, SajuMatchWords, SoundLayer } from './matchWords.ts'
+
+const TO_ME: Record<TenGod, [love: string, other: string]> = {
+  比肩: ['คนที่เสมอกัน เข้าใจกันง่าย และแข่งกันง่ายด้วย', 'คนที่เสมอกัน เข้าใจกันง่าย และแข่งกันง่ายด้วย'],
+  劫财: ['คนที่อยู่ด้วยแล้วตื่นเต้น และชอบแข่งกัน เรื่องเงินให้แยกกันชัดๆ', 'คู่แข่งที่ทำให้เก่งขึ้น เรื่องเงินให้แยกกันชัดๆ'],
+  食神: ['คนที่อยู่ด้วยแล้วสบายใจ อยากทำของอร่อยให้กิน', 'คนที่อยู่ด้วยแล้วสบายใจ และอยากดูแล'],
+  伤官: ['คนที่ชวนให้พูดได้ไม่หยุด บางทีก็เถียงกัน', 'คนที่ชวนให้พูดได้ไม่หยุด บางทีก็เถียงกัน'],
+  偏财: ['คนที่อยากชวนออกไปเที่ยวและทำอะไรด้วยกัน', 'คนที่อยากชวนออกไปทำอะไรด้วยกัน'],
+  正财: ['คนที่มั่นคง แบ่งกันดูแลบ้านและวางแผนด้วยกันได้', 'คนที่มั่นคง วางแผนด้วยกันได้'],
+  七杀: ['คนที่คอยผลักดัน ดึงดูดกันมากแต่บางทีก็เหนื่อย ถ้ามากไปให้บอกกัน', 'คนที่คอยผลักดัน ทำให้กล้าลงมือแต่บางทีก็เหนื่อย ถ้ามากไปให้บอกกัน'],
+  正官: ['คนที่นับถือ และอยากทำดีด้วย', 'คนที่นับถือ และอยากทำดีด้วย'],
+  偏印: ['คนที่คิดไม่เหมือนกัน และสอนเรื่องใหม่ๆ ให้ได้', 'คนที่คิดไม่เหมือนกัน และสอนเรื่องใหม่ๆ ให้ได้'],
+  正印: ['คนที่คอยดูแล', 'คนที่คอยดูแล'],
+}
+const LAYER: Record<SoundLayer, string> = { outer: 'เวลาอยู่กับคนอื่นด้วย ปีเกิดของทั้งคู่', inner: 'เวลาอยู่กันสองคน วันเกิดของทั้งคู่' }
+/** What each element stands for, short enough for one line. */
+const MEANS: Record<Element, string> = { Wood: 'การเรียนรู้และการเริ่มใหม่', Fire: 'ความอบอุ่นและความกระตือรือร้น', Earth: 'ความมั่นคงและการรักษาคำพูด', Metal: 'ความมีระเบียบและการตัดสินใจ', Water: 'การพักผ่อนและการคิดทบทวน' }
 
 const sajuEl = (e: Element) => `ธาตุ${E[e]} ${elKo(e)}`
 
@@ -15,6 +31,9 @@ export const SAJU_MATCH_TH: SajuMatchWords = {
   outer: (x, y, g) => `겉궁합 (ดวงคู่ภายนอก ดูจากนักษัตรปีเกิด) ${x} กับ ${y} ${g === null ? 'ไม่มีความสัมพันธ์พิเศษ' : `เป็น ${g}`}`,
   innerStem: (x, y) => `속궁합 (ดวงคู่ภายใน ดูจากเสาวัน) ก้านวัน ${x} กับ ${y} เป็น 천간합 (天干合) ผูกพันกันง่าย`,
   innerBranch: (love, x, y, g) => `속궁합 กิ่งวัน (${love ? 'ตำแหน่งคู่ชีวิต 배우자궁' : 'ตัวตนส่วนตัว'}) ${x} กับ ${y} เป็น ${g}`,
+  isToMe: (o, me, god) => `ก้านวันของ ${o} เป็น ${TEN_GOD_KO[god].ko} ของ ${me}`,
+  sound: (l, k, x, y) => `납음 (ธาตุตามเสียงของเสา) ${l === 'outer' ? '겉궁합 จากเสาปี' : '속궁합 จากเสาวัน'} ${sajuEl(x)} กับ${sajuEl(y)} ${k === 'feeds' ? '상생 ตัวแรกหนุนตัวหลัง' : k === 'controls' ? '상극 ตัวแรกข่มตัวหลัง' : 'ธาตุเดียวกัน'}`,
+  fills: (o, me, e, mine, theirs) => `ดวงของ ${me} มี${sajuEl(e)} ${mine}% ส่วนดวงของ ${o} มี ${theirs}% ช่วยเติมส่วนที่ขาดได้`,
 }
 
 export const SAJU_MATCH_PLAIN_TH: SajuMatchPlainWords = {
@@ -29,4 +48,12 @@ export const SAJU_MATCH_PLAIN_TH: SajuMatchPlainWords = {
   innerStem: 'ธาตุหลักของทั้งคู่เข้ากันพอดี จึงสนิทกันง่าย',
   innerStemTerm: (x, y) => `속궁합 (ดวงคู่ภายใน) ก้านวัน ${x} กับ ${y} เป็น 천간합 (天干合)`,
   innerBranchTerm: (x, y, love, g) => `속궁합 (ดวงคู่ภายใน) กิ่งวัน ${x} กับ ${y} เป็น ${g}${love ? ' (배우자궁)' : ''}`,
+  isToMe: (o, me, god, love) => `สำหรับ ${me} แล้ว ${o} เป็น${TO_ME[god][love ? 0 : 1]}`,
+  isToEach: (god, love) => `ต่างคนต่างเป็น${TO_ME[god][love ? 0 : 1]}`,
+  isToMeTerm: (god) => `${TEN_GOD_KO[god].ko} ดูจากก้านวัน`,
+  sound: (l, k, x, y) => `${LAYER[l]}${k === 'same' ? `เป็นธาตุ${E[x]}เหมือนกัน เรื่องนี้คล้ายกันมาก` : k === 'feeds' ? `ช่วยหนุนกัน ธาตุ${E[x]}หนุนธาตุ${E[y]}` : `ดึงกันไปคนละทาง ธาตุ${E[x]}ข่มธาตุ${E[y]}`}`,
+  soundTerm: (l) => (l === 'outer' ? '겉궁합 (ดวงคู่ภายนอก) 납음 ของเสาปี' : '속궁합 (ดวงคู่ภายใน) 납음 ของเสาวัน'),
+  fills: (o, me, e) => `${o} มีธาตุ${E[e]}มาก (${MEANS[e]}) เติมส่วนที่ ${me} มีน้อยได้พอดี`,
+  fillsTerm: (e, mine, theirs) => `오행 ${elKo(e)} ${mine}% กับ ${theirs}%`,
+  alike: 'สองคนนิสัยคล้ายกันมาก เลยทำให้อีกฝ่ายเหนื่อยแบบเดียวกัน ผลัดกันยอมบ้าง',
 }
