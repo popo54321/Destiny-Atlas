@@ -44,6 +44,7 @@ Update this table in every pull request that belongs to the expansion.
 - **As many experts per art as possible**, and they also work out where each art goes in the app and in each of its functions.
 - **The look-things-up topics go west too.** Po, the same day, with a picture of the menu: "many of this stuff are only stuck into Asian too. Westward project need to touch these topics too okay?" This is J62, in `docs/world-2026/sections/`.
 - **The arts Thai people use most get the deepest research.** Po, the same day: "ดวงจีน, ดวงเกาหลี, ดวงญี่ปุ่น, ดวงอินเดีย, ดวงไทย are what Thai people probably using the most so I want even more extensive research to make sure we cover everything and our app is the best of the best". This is J63, in `docs/world-2026/core/`.
+- **Korean Saju counts the birth hour the Korean way.** Po, the same day, "Yes", knowing that some people's results will change (J63, `docs/world-2026/core/korean.md`).
 - **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J54 is done (J47 was done the same day, #192).
 
 ## What the app has now
