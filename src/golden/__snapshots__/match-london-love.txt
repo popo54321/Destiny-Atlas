@@ -324,15 +324,14 @@
             "talking",
             "passion"
           ],
-          "plain": "In how you come across, you have little in common.",
-          "term": "ลัคนา rising signs: Taurus พฤษภ + Gemini มิถุน, 2/12",
-          "text": "Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Gemini (มิถุน), next to each other (two and twelve): little in common.",
-          "tone": "hard",
-          "topic": "pace",
-          "weight": -3
+          "plain": "In how you come across, you are friendly and helpful to each other.",
+          "term": "ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค",
+          "text": "Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.",
+          "tone": "good",
+          "weight": 5
         }
       ],
-      "score": 75,
+      "score": 83,
       "tone": "good",
       "topics": {
         "money": 2,
@@ -646,7 +645,7 @@
   "good": 6,
   "hard": 0,
   "purpose": "love",
-  "score": 67,
+  "score": 68,
   "skipped": [],
   "strengths": [
     {
@@ -708,7 +707,7 @@
 Compatibility (partner): Po and London 1987
 Po: born 1994-04-15 09:31, male
 London 1987: born 1987-11-03 22:10, female
-Overall: good (6 of 9 arts say good, 0 hard; average score 67 of 100)
+Overall: good (6 of 9 arts say good, 0 hard; average score 68 of 100)
 
 Bazi 合婚: A good match (good, 62 of 100). Compared: day masters, the useful elements each brings the other, and the day and year branches.
 - + The day masters 辛 and 丙 combine (天干五合, making Water): a natural pull towards each other.
@@ -740,11 +739,11 @@ Korean 궁합: A good match (good, 64 of 100). Compared: 겉궁합 by the year a
 - − London 1987's chart is strongest in 토(土), Po's 구신 (feeds what works against).
 - − Po's chart is strongest in 토(土), London 1987's 구신 (feeds what works against).
 
-Thai ดวงคู่: A good match (good, 75 of 100). Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.
+Thai ดวงคู่: A good match (good, 83 of 100). Compared: the birth-day planets as a Thai pair, each one’s place in the other’s ทักษา, and the rising signs.
 - + Born on Venus (ศุกร์) and Mars (อังคาร): คู่มิตร, the two planets are friends.
 - + In Po's ทักษา, London 1987's birth day falls on ศรี (luck and charm): London 1987 brings luck and good fortune.
 - + In London 1987's ทักษา, Po's birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.
-- − Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Gemini (มิถุน), next to each other (two and twelve): little in common.
+- + Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.
 
 Hindu गुण मिलान: 19 of 36 gunas: middling (mixed, 53 of 100). Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.
 - · Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).
@@ -1102,15 +1101,14 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
             "talking",
             "passion"
           ],
-          "plain": "ในเรื่องบุคลิกที่คนอื่นเห็น มีอะไรเหมือนกันน้อย",
-          "term": "ลัคนา ราศีพฤษภกับราศีมิถุน ราศีติดกัน",
-          "text": "ลัคนา Po ราศีพฤษภ London 1987 ราศีมิถุน อยู่ติดกัน (ราศีที่สองและสิบสอง) มีอะไรเหมือนกันน้อย",
-          "tone": "hard",
-          "topic": "pace",
-          "weight": -3
+          "plain": "ในเรื่องบุคลิกที่คนอื่นเห็น เป็นมิตรและช่วยเหลือกัน",
+          "term": "ลัคนา ราศีพฤษภกับราศีกรกฎ โยค",
+          "text": "ลัคนา Po ราศีพฤษภ London 1987 ราศีกรกฎ เป็นโยคกัน (ห่างกันสามราศี) ช่วยเหลือและเป็นมิตร",
+          "tone": "good",
+          "weight": 5
         }
       ],
-      "score": 75,
+      "score": 83,
       "tone": "good",
       "topics": {
         "money": 2,
@@ -1424,7 +1422,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
   "good": 6,
   "hard": 0,
   "purpose": "love",
-  "score": 67,
+  "score": 68,
   "skipped": [],
   "strengths": [
     {

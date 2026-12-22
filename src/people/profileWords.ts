@@ -11,6 +11,8 @@ const EN: ProfileWords = {
   lock: (label) => `🔒 Lock ${label}`,
   removeFromThisBrowser: (label) => `Remove ${label} from this browser?`,
   remove: (label) => `Remove ${label}`,
+  exampleNote: 'The date, time and place below are only an example. Change them to your own and your readings appear.',
+  exampleIsRight: 'They are right as they are',
   storageNote: 'Everything stays in this browser; nothing is sent anywhere. Download a file to keep a backup or to move your people to another device.',
   lockedNote: (label) => `${label} is locked, so these birth details cannot be changed or removed by accident. Tap Unlock above to edit them.`,
   yourChineseBirthChart: 'Your Chinese birth chart in short: one column each for the year, month, day and hour you were born, with its element and animal underneath. Open the reading to see what they mean for you.',

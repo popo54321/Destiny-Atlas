@@ -89,11 +89,13 @@ const JIE_NAME: Record<number, string> = {
 
 // ---------- 용신 ----------
 
+/** Under this share of the weighted points, a chart has less than one full character (10 of 90) of an element. */
+const CLIMATE_LACK = 10
+
 function yongsinOf(pillars: SimplePillar[], base: ChartResult): Yongsin {
   const s = base.analysis.strength
   const dm = pillars.find((p) => p.key === 'day')!.stem
   const month = pillars.find((p) => p.key === 'month')!.branch
-  const dmEl = STEM_INFO[dm].element
   const eokbu = s.favourable[0]
   const strong = s.label === 'Strong' || s.label === 'Very strong'
   const eokbuWhy = strong
@@ -104,21 +106,35 @@ function yongsinOf(pillars: SimplePillar[], base: ChartResult): Yongsin {
   const cold = ['亥', '子', '丑'].includes(month)
   const season = hot ? 'summer, when the chart runs hot and dry' : cold ? 'winter, when the chart runs cold and wet' : ['寅', '卯', '辰'].includes(month) ? 'spring' : 'autumn'
   const johuWhy = `궁통보감 (窮通寶鑑) gives ${johu.join(', ')} for a ${dm} day master born in a ${month} month (${season}). ${johu[0]} (${STEM_INFO[johu[0]].element}) is the first choice${johu[1] ? ` and ${johu[1]} (${STEM_INFO[johu[1]].element}) the helper` : ''}.`
-  const johuEl = STEM_INFO[johu[0]].element
-  const method: Yongsin['method'] = (hot || cold) && johuEl !== dmEl ? '조후' : '억부'
-  const yongsin = method === '조후' ? johuEl : eokbu
-  const huisin = generatorOf(yongsin)
+  // Strength comes first. Climate leads only when the season is extreme and the chart really lacks what
+  // would balance it: fire for a cold month or water for a hot one, asked for by the book's list for this
+  // stem and month, and holding less than one of the eight characters' weight.
+  const need: Element | null = cold ? 'Fire' : hot ? 'Water' : null
+  const needPercent = need ? base.analysis.elements.find((e) => e.key === need)!.percent : 0
+  const onList = !!need && johu.some((x) => STEM_INFO[x].element === need)
+  const climateLeads = !!need && onList && needPercent < CLIMATE_LACK
+  const method: Yongsin['method'] = climateLeads ? '조후' : '억부'
+  const johuEl = climateLeads ? need! : STEM_INFO[johu[0]].element
+  const yongsin = climateLeads ? need! : eokbu
+  // The helper is the element that feeds the 용신, unless that is the very one the chart is flooded with:
+  // then it is the strength method's second choice, which the flood attacks (so the flood is the 구신).
+  const feeder = generatorOf(yongsin)
+  const flooded = !climateLeads && s.unfavourable.includes(feeder) && base.analysis.elements.find((e) => e.key === feeder)!.percent >= 30
+  const huisin = flooded ? s.favourable[1] : feeder
   const gisin = controllerOf(yongsin)
-  const gusin = generatorOf(gisin)
+  const gusin = controllerOf(huisin)
   const hansin = ELEMENTS.find((e) => ![yongsin, huisin, gisin, gusin].includes(e))!
   const reasoning: string[] = []
-  if (method === '조후') reasoning.push(`Born in ${season}, climate comes first: Korean practice puts 조후 (調候, balancing heat and cold) ahead of 억부 when the season is extreme. So the 용신 is ${johuEl}.`)
+  if (climateLeads) reasoning.push(`Born in ${season}, and ${need} is only ${needPercent}% of the chart. Without ${need} the chart cannot ${cold ? 'warm up' : 'cool down'}, so 조후 (調候, balancing heat and cold) comes ahead of 억부 here, and the 용신 is ${need}.`)
+  else if (need && onList) reasoning.push(`Born in ${season}, but the chart already holds ${needPercent}% ${need} to ${cold ? 'warm' : 'cool'} it, so 억부 decides the 용신 (${eokbu}); 조후 is kept as a check.`)
+  else if (need) reasoning.push(`Born in ${season}, but 궁통보감 does not ask for ${need} for this day master and month, so 억부 decides the 용신 (${eokbu}); 조후 is kept as a check.`)
   else reasoning.push(`Born in ${season}, the climate is mild, so 억부 decides the 용신 (${eokbu}); 조후 is kept as a check.`)
   if (eokbu === johuEl) reasoning.push(`Both methods point to ${eokbu}, so it is a safe choice of 용신.`)
   else if (johu.some((x) => STEM_INFO[x].element === eokbu)) reasoning.push(`The 조후 list also contains ${eokbu}, so the two methods agree in substance.`)
   else reasoning.push(`The two methods differ (억부 ${eokbu}, 조후 ${johuEl}); a reader weighs which need is more urgent. This app follows the rule above.`)
-  reasoning.push(`From the 용신 follow the other four: 희신 (喜神, helper) is the element that feeds it, 기신 (忌神, the harmful one) is the element that attacks it, 구신 (仇神, enemy) feeds the 기신, and 한신 (閑神, idle) is what is left.`)
-  return { eokbu, eokbuWhy, johu, johuWhy, method, yongsin, huisin, gisin, gusin, hansin, reasoning }
+  if (flooded) reasoning.push(`${feeder} would normally be the 희신 (喜神, helper), because it feeds ${yongsin}. The chart is already flooded with it, so ${huisin} takes that place and ${feeder} is the 구신 (仇神, enemy). ${gisin} attacks the 용신, so it is the 기신 (忌神, the harmful one), and ${hansin} is the 한신 (閑神, idle).`)
+  else reasoning.push(`From the 용신 follow the other four: 희신 (喜神, helper) is the element that feeds it, 기신 (忌神, the harmful one) is the element that attacks it, 구신 (仇神, enemy) feeds the 기신, and 한신 (閑神, idle) is what is left.`)
+  return { eokbu, eokbuWhy, johu, johuWhy, method, yongsin, huisin, gisin, gusin, hansin, reasoning, flooded: flooded ? feeder : null, climate: { element: need, percent: needPercent, onList } }
 }
 
 // ---------- Main ----------

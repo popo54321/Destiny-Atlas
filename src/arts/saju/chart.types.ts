@@ -50,6 +50,10 @@ export interface Yongsin {
   gusin: Element
   hansin: Element
   reasoning: string[]
+  /** The element that would have been the helper, when the chart already has far too much of it. */
+  flooded: Element | null
+  /** What an extreme season calls for (fire in winter, water in summer), how much the chart holds, and whether 궁통보감 lists it. */
+  climate: { element: Element | null; percent: number; onList: boolean }
 }
 
 export interface SajuChart {

@@ -16,6 +16,8 @@ export interface CalendarPageWords {
   close: string
   /** The month grid (ROADMAP J19). */
   datesFrom: string
+  /** Whose month it is when no birth details are filled in. */
+  everyone: string
   monthIntro: (name: string, smallDate: string) => string
   legend: string
   dotsFrom: (art: string) => string

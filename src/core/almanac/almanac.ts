@@ -124,7 +124,10 @@ export interface Almanac {
   shaDirection: string
   directions: { joy: string; wealth: string; nobleman: string }
   pengZu: string[]
+  /** The day's own twelve hours; its 子 hour is the early one, 00:00–01:00. */
   hours: AlmanacHour[]
+  /** The late 子 hour, 23:00–24:00: already the next day's, so its stem, god and clash are the next day's. */
+  lateHour: AlmanacHour
 }
 
 const DIR_EN: Record<string, string> = { 震: 'East', 兑: 'West', 离: 'South', 坎: 'North', 巽: 'South-east', 坤: 'South-west', 乾: 'North-west', 艮: 'North-east', 中: 'Centre' }
@@ -132,25 +135,19 @@ const DIR_EN: Record<string, string> = { 震: 'East', 兑: 'West', 离: 'South',
 export function almanacFor(year: number, month: number, day: number): Almanac {
   const l = Solar.fromYmd(year, month, day).getLunar()
   const off = l.getZhiXing()
+  // The library lists thirteen: early 子 (00:00) first, late 子 (23:00) last.
+  const hour = (t: ReturnType<typeof l.getTimes>[number], range: string): AlmanacHour => ({
+    stem: t.getGan() as Stem,
+    branch: t.getZhi() as Branch,
+    range,
+    lucky: t.getTianShenLuck() === '吉',
+    god: t.getTianShen(),
+    clashes: t.getChong() as Branch,
+    yi: t.getYi(),
+    ji: t.getJi(),
+  })
   const times = l.getTimes()
-  const seen = new Set<string>()
-  const hours: AlmanacHour[] = []
-  // The library lists early 子 (00:00) and late 子 (23:00); keep one 子 entry, the early one.
-  for (const t of times) {
-    const z = t.getZhi() as Branch
-    if (seen.has(z)) continue
-    seen.add(z)
-    hours.push({
-      stem: t.getGan() as Stem,
-      branch: z,
-      range: HOUR_RANGES[z],
-      lucky: t.getTianShenLuck() === '吉',
-      god: t.getTianShen(),
-      clashes: t.getChong() as Branch,
-      yi: t.getYi(),
-      ji: t.getJi(),
-    })
-  }
+  const hours = times.slice(0, 12).map((t, i) => hour(t, i === 0 ? '00:00–01:00' : HOUR_RANGES[t.getZhi() as Branch]))
   const dir = (s: string) => DIR_EN[s] ?? s
   return {
     date: `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`,
@@ -171,5 +168,6 @@ export function almanacFor(year: number, month: number, day: number): Almanac {
     directions: { joy: dir(l.getDayPositionXi()), wealth: dir(l.getDayPositionCai()), nobleman: dir(l.getDayPositionYangGui()) },
     pengZu: [l.getPengZuGan(), l.getPengZuZhi()],
     hours,
+    lateHour: hour(times[12], '23:00–24:00'),
   }
 }

@@ -36,6 +36,9 @@ export interface YaOptions {
 /** A combined result as a month mark: Very good and Good are good, Avoid hard, Split and Mixed mixed, no view neutral. */
 const TONE_OF: Record<Verdict, Tone> = { veryGood: 'good', good: 'good', split: 'mixed', mixed: 'mixed', avoid: 'hard' }
 
+/** One art's own mark as a result; an art that names the month's theme without rating it has none. */
+const VERDICT_OF: Record<Tone, Verdict | null> = { good: 'good', mixed: 'mixed', hard: 'avoid', neutral: null }
+
 /** The month read topic by topic from each art's topic scores, and combined by tradition (core/agree). */
 export function monthTogether(arts: ArtMonth[], opts: YaOptions = {}): MonthTogether {
   const topics: Partial<Record<DayTopic, RowResult>> = {}
@@ -47,9 +50,13 @@ export function monthTogether(arts: ArtMonth[], opts: YaOptions = {}): MonthToge
       const half = ARTS[a.art].topics.hour && opts.timeKnown === false
       scores.push({ art: a.art, tradition: ART_BASE[a.art].tradition, score: v, weight: half ? 0.5 : 1, ...(half ? { half: 'hour' as const } : {}), why: a.title })
     }
-    topics[t] = combineRow(scores, { own: opts.own })
+    topics[t] = combineRow(scores, { own: opts.own, solo: arts.length === 1 })
   }
-  return { topics, overall: overall(topics, DAY_TOPICS, { own: opts.own }) }
+  // One art on its own: the month's result is the art's own mark, not a second sum over its topics.
+  const all = overall(topics, DAY_TOPICS, { own: opts.own, solo: arts.length === 1 })
+  if (arts.length !== 1) return { topics, overall: all }
+  const verdict = VERDICT_OF[arts[0].tone]
+  return { topics, overall: { ...all, result: { ...all.result, verdict, raw: verdict, solo: true } } }
 }
 
 /** The month's mark from the topics, and how many arts call it good and hard. */
@@ -115,14 +122,18 @@ const rankOf = (m: YaMonth) => {
 }
 
 function withRanks(months: YaMonth[], events: YearAhead['events'], opts: YaOptions): YearAhead {
-  const score = rankOf
-  const ranked = [...months].sort((a, b) => score(b) - score(a) || a.year - b.year || a.month - b.month)
+  // Three months, or more when several share third place: leaving one of them out would say it is
+  // better or worse than its equals. Shown in calendar order.
+  const top = (tone: Tone, dir: 1 | -1) => {
+    const all = months.filter((m) => m.tone === tone).sort((a, b) => dir * (rankOf(b) - rankOf(a)))
+    return months.filter((m) => all.includes(m) && (all.length <= 3 || dir * (rankOf(m) - rankOf(all[2])) >= 0))
+  }
   return {
     months,
     events,
     opts,
-    best: ranked.filter((m) => m.tone === 'good').slice(0, 3),
-    hardest: ranked.reverse().filter((m) => m.tone === 'hard').slice(0, 3),
+    best: top('good', 1),
+    hardest: top('hard', -1),
   }
 }
 

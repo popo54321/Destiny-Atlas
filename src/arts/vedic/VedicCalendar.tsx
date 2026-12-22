@@ -1,3 +1,4 @@
+import { SIGN_TH } from '../../core/text/index.ts'
 import { useMemo, useState } from 'react'
 import MonthStep from '../../calendar/MonthStep.tsx'
 import { KEYS, read, useMonthState, write } from '../../core/store/index.ts'
@@ -8,7 +9,7 @@ import { BANGKOK, LUNAR_MONTHS, TARAS, panchangMonth, personalDay, type Limb, ty
 import { vedicFromChart } from './reading.ts'
 import { KARANA_GLOSS, SPECIAL_TEXT, YOGA_GLOSS } from './texts.ts'
 import { KARANA_GLOSS_TH, KARANA_NAME_TH, LUNAR_MONTH_TH, SPECIAL_NAME_TH, SPECIAL_TH, TARA_TH, VARA_TH, WEEKDAY_TH, YOGA_GLOSS_TH, YOGA_NAME_TH, tithiNameTh } from './texts.th.ts'
-import { NAKSHATRA_TH, SIGN_TH } from 'suriyayatra'
+import { NAKSHATRA_TH } from 'suriyayatra'
 import { useLang, getLang, pick } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { VD_CAL } from './plainCalendar.ts'

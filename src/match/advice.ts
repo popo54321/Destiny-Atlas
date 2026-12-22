@@ -49,7 +49,12 @@ const TAKSA_ROLES: Partial<Record<TaksaPlace, [Role | null, Role | null]>> = {
 
 const dayStem = (p: MatchPerson) => p.pillars.find((x) => x.key === 'day')!.stem as Stem
 
-function roleVotes(a: MatchPerson, b: MatchPerson, art: (k: 'bazi' | 'ninestar' | 'thai') => string) {
+/** The arts whose rules say who suits which role. */
+export const ROLE_ARTS = ['bazi', 'ninestar', 'thai'] as const
+type RoleArt = (typeof ROLE_ARTS)[number]
+
+/** The roles each art points to; only the arts that were compared (the choice of what to see) get a vote. */
+function roleVotes(a: MatchPerson, b: MatchPerson, arts: readonly RoleArt[], art: (k: RoleArt) => string) {
   const votes: (Vote & { art: string })[] = []
   const equal = new Set<string>()
   const add = (m: [Role | null, Role | null] | 'equal' | undefined, me: 0 | 1, name: string) => {
@@ -60,10 +65,12 @@ function roleVotes(a: MatchPerson, b: MatchPerson, art: (k: 'bazi' | 'ninestar' 
   }
   const da = dayStem(a)
   const db = dayStem(b)
-  add(GOD_ROLES[tenGod(da, db)], 0, art('bazi'))
-  add(GOD_ROLES[tenGod(db, da)], 1, art('bazi'))
-  if (a.nineStar && b.nineStar) add(STAR_ROLES[relation(a.nineStar.honmei, b.nineStar.honmei)], 0, art('ninestar'))
-  try {
+  if (arts.includes('bazi')) {
+    add(GOD_ROLES[tenGod(da, db)], 0, art('bazi'))
+    add(GOD_ROLES[tenGod(db, da)], 1, art('bazi'))
+  }
+  if (arts.includes('ninestar') && a.nineStar && b.nineStar) add(STAR_ROLES[relation(a.nineStar.honmei, b.nineStar.honmei)], 0, art('ninestar'))
+  if (arts.includes('thai')) try {
     const pa = thaiChart(a.chart).weekday.planet
     const pb = thaiChart(b.chart).weekday.planet
     if (pa !== pb) {
@@ -101,8 +108,9 @@ export function matchAdvice(m: Match, a: MatchPerson, b: MatchPerson, lang: Lang
     .map(([topic, t]) => ({ topic, title: w.topic[topic], arts: [...t.arts], tip: w.tip[topic][bond] }))
 
   const names = [a.name, b.name]
-  const artName = (k: 'bazi' | 'ninestar' | 'thai') => m.arts.find((x) => x.art === k)?.name ?? w.art[k]
-  const { votes, equal } = roleVotes(a, b, artName)
+  const roleArts = ROLE_ARTS.filter((k) => m.arts.some((x) => x.art === k))
+  const artName = (k: RoleArt) => m.arts.find((x) => x.art === k)?.name ?? w.art[k]
+  const { votes, equal } = roleVotes(a, b, roleArts, artName)
   const roles = ([0, 1] as const).map((who) => {
     const mine = new Map<Role, Set<string>>()
     for (const v of votes.filter((v) => v.who === who)) mine.set(v.role, (mine.get(v.role) ?? new Set()).add(v.art))
@@ -116,8 +124,13 @@ export function matchAdvice(m: Match, a: MatchPerson, b: MatchPerson, lang: Lang
   })
   const roleNotes: string[] = []
   if (equal.size >= 2 || (equal.size && !votes.length)) roleNotes.push(w.equal)
-  if (roles.every((r) => r.roles.some((x) => x.role === 'lead'))) roleNotes.push(w.bothLead)
-  if (!votes.length && !roleNotes.length) roleNotes.push(w.noRoles)
+  // A role both people hold becomes one line about the two of them.
+  for (const role of roles[0].roles.map((x) => x.role).filter((r) => roles[1].roles.some((x) => x.role === r))) {
+    roleNotes.push(w.bothRole[role])
+    for (const r of roles) r.roles = r.roles.filter((x) => x.role !== role)
+  }
+  // An art with no rule about roles says nothing here, rather than "no clear roles".
+  if (roleArts.length && !votes.length && !roleNotes.length) roleNotes.push(w.noRoles)
   return { works, watch, roles, roleNotes }
 }
 

@@ -15,6 +15,8 @@ import type { BaziYaWords } from '../arts/bazi/yearAheadWords.ts'
  * Every month row and date on the page has a title and text in everyday words,
  * and a term: the art's own words for it, shown after them in small grey type.
  */
+export type SunBack = { on: YMD; time: string; sameDay: boolean } | null
+
 export interface YaWords {
   /** Month names, January first. */
   months: string[]
@@ -38,8 +40,9 @@ export interface YaWords {
     returnText: (body: 'Saturn' | 'Jupiter') => string
     returnTerm: (body: 'Saturn' | 'Jupiter') => string
     birthdayTitle: string
-    birthdayText: string
-    birthdayTerm: string
+    /** `sun` is when the Sun comes back to its birth place; null when the birth time is unknown. */
+    birthdayText: (sun: SunBack) => string
+    birthdayTerm: (sun: SunBack) => string
     retroTitle: string
     retroText: (until: YMD) => string
     retroTerm: string

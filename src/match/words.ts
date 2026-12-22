@@ -63,7 +63,7 @@ export const EN: MatchWords = {
   sameElement: (body, el) => `Both ${body}s are in ${el} signs: the same ${body === 'Sun' ? 'drive' : 'emotional needs'}.`,
   complement: (body, x, y) => `${body}s in ${x} and ${y} signs, elements that feed each other.`,
   fewContacts: 'Few close contacts between the two charts: the bond depends more on shared aims than on chemistry.',
-  noTimes: 'Without both birth times the Moon can be a few degrees out and the rising sign is left out.',
+  noTimes: 'The Moon’s links and the rising sign are left out, and not scored, for anyone without a birth time.',
 
   ...NUMEROLOGY_MATCH_EN,
 }

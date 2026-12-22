@@ -144,7 +144,7 @@ describe('Compatibility, answer first', () => {
 describe('Good days, answer first', () => {
   it('opens on the best days, with the search behind Adjust and every day folded', () => {
     show(<GoodDaysView />, 'en', { lens: 'art:thai', combine: false, chosen: true })
-    expect(box.querySelector('.gd-adjust')!.textContent).toContain('What for: Signing a contract or deal · 30 days from 2026-12-15')
+    expect(box.querySelector('.gd-adjust')!.textContent).toContain('What for: Signing a contract or deal · 30 days from 15 Dec 2026')
     expect(box.querySelectorAll('select')).toHaveLength(0)
     const best = box.querySelector('.gd-best')!
     expect(best.textContent).toContain('The best days')

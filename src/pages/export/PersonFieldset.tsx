@@ -1,5 +1,6 @@
 import { personLabel, type Person } from '../../people/people.ts'
 import PersonSelect from '../../people/PersonSelect.tsx'
+import { shortDate } from '../../i18n/dates.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { EXPORT_PAGE_WORDS as W } from './words.ts'
 import { pick } from '../../i18n/lang.ts'
@@ -11,7 +12,7 @@ export default function PersonFieldset({ mainP, mainIndex, secondP, setSecondId,
     <fieldset className="export-fs">
       <legend>{w.person}</legend>
       <p className="small">
-        {w.whoseCalendar}<b>{personLabel(mainP, mainIndex, lang)}</b> · {mainP.form.date}
+        {w.whoseCalendar}<b>{personLabel(mainP, mainIndex, lang)}</b> · {shortDate(mainP.form.date, lang)}
         {mainP.form.timeUnknown ? '' : ` ${mainP.form.time}`} <span className="muted">{w.changePersonHint}</span>
       </p>
       <label className="small">

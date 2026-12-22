@@ -8,6 +8,7 @@ import { useState, type ReactNode } from 'react'
 import { ART_BASE } from '../../arts/base.ts'
 import type { ArtId } from '../../arts/ids.ts'
 import { AGREE_WORDS, CUT, followChoices, TRADITIONS, type AgreeWords, type RowResult, type TraditionId, type TraditionView, type Verdict } from '../../core/agree/index.ts'
+import { SOLO_WORD } from './soloWord.ts'
 import { pick, tr, type Lang } from '../../i18n/lang.ts'
 import { useTradition } from '../tradition.ts'
 import './agree.css'
@@ -31,8 +32,10 @@ const artNative = (a: string) => (a in ART_BASE ? ART_BASE[a as ArtId].names.nat
 const markOf = (score: number) => (score >= CUT.good ? '👍' : score <= CUT.avoid ? '👎' : '—')
 
 /** The result as a small coloured label; a split is drawn in two colours. */
-export function VerdictBadge({ v, lang }: { v: Verdict | null; lang: Lang }) {
+export function VerdictBadge({ v, lang, solo }: { v: Verdict | null; lang: Lang; solo?: boolean }) {
   const w = words(lang)
+  // One art on its own: the word its own card uses for the same grade.
+  if (solo && v) return <span className={`agree-badge ${v}`}>{tr(SOLO_WORD[v], lang)}</span>
   return <span className={`agree-badge ${v ?? 'none'}`}>{v ? w.verdict[v] : w.noView}</span>
 }
 
@@ -50,7 +53,7 @@ function FirmWarnings({ r, lang }: { r: RowResult; lang: Lang }) {
           </li>
         ))}
       </ul>
-      <span className="agree-term">{r.capped ? w.firmNote : w.firmSoft}</span>
+      {!r.solo && <span className="agree-term">{r.capped ? w.firmNote : w.firmSoft}</span>}
     </div>
   )
 }
@@ -109,8 +112,8 @@ export function AgreeHeadline({ r, sentence, lang, nearest, rowKey = 'purpose', 
     <div className={`agree-head${r.verdict === 'split' ? ' is-split' : ''}`}>
       <p className="agree-head-line">
         {lead}
-        <VerdictBadge v={r.verdict} lang={lang} /> <span className="agree-sentence">{sentence}</span>{' '}
-        {r.total > 0 && r.verdict !== 'split' && <span className="small muted">{w.agreeCount(r.agree, r.total)}</span>}
+        <VerdictBadge v={r.verdict} lang={lang} solo={r.solo} /> <span className="agree-sentence">{sentence}</span>{' '}
+        {r.total > 0 && r.verdict !== 'split' && !r.solo && <span className="small muted">{w.agreeCount(r.agree, r.total)}</span>}
       </p>
       {r.sides && (r.verdict === 'split' || r.settledBy) && <SplitNote r={r} lang={lang} nearest={nearest} rowKey={rowKey} follow={follow} />}
       <FirmWarnings r={r} lang={lang} />
@@ -163,7 +166,7 @@ function RowDetail({ r, rowKey, lang, own, nearest, follow }: { r: RowResult; ro
   const w = words(lang)
   return (
     <div className="agree-detail small">
-      {r.total > 0 && r.verdict !== 'split' && <p className="muted">{w.agreeCount(r.agree, r.total)}</p>}
+      {r.total > 0 && r.verdict !== 'split' && !r.solo && <p className="muted">{w.agreeCount(r.agree, r.total)}</p>}
       {r.sides && (r.verdict === 'split' || r.settledBy) && <SplitNote r={r} lang={lang} nearest={nearest} rowKey={rowKey} follow={follow} />}
       <FirmWarnings r={r} lang={lang} />
       {r.traditions.map((v) => (

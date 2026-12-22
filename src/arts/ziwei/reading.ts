@@ -48,7 +48,8 @@ function areaScore(p: ZiweiPalace): number {
   let n = 0
   for (const s of p.stars) {
     if (s.kind === 'lucky' || s.kind === 'lu' || s.kind === 'horse') n++
-    if (s.kind === 'malefic') n--
+    // A harsh star does harm where it is weak (陷) and behaves where it is at home (廟): 紫微斗數全書, "火星鈴星入廟加吉無刑，陷地刑剋".
+    if (s.kind === 'malefic') n -= weak(s) ? 2 : strong(s) ? 0 : 1
     if (s.hua === '祿') n += 2
     if (s.hua === '權' || s.hua === '科') n++
     if (s.hua === '忌') n -= 2
@@ -81,7 +82,7 @@ export function palaceParagraph(c: ZiweiChart, p: ZiweiPalace, w: ZiweiWords = E
   const lucky = p.stars.filter((s) => s.kind === 'lucky' || s.kind === 'lu' || s.kind === 'horse')
   if (lucky.length) parts.push(P.helpful(lucky.map(aux)))
   const harsh = p.stars.filter((s) => s.kind === 'malefic')
-  if (harsh.length) parts.push(P.testing(harsh.map(aux)))
+  if (harsh.length) parts.push(P.testing(harsh.map((s) => `${aux(s)}${strong(s) ? w.harshNote.tame : weak(s) ? w.harshNote.rough : ''}`)))
   for (const s of p.stars.filter((x) => x.hua)) parts.push(P.hua(s.name, s.hua!, w.hua[s.hua!].en, w.palace[p.name].hua[s.hua!]))
   const minor = p.stars.filter((s) => s.kind === 'minor' && NOTABLE_MINOR.has(s.name))
   if (minor.length) parts.push(P.minor(minor.map((s) => P.minorItem(s.name, w.minor[s.name]))))

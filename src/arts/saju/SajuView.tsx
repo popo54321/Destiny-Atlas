@@ -10,6 +10,7 @@ import { seun, type SeunYear } from './daeun.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { SAJU_WORDS } from './words.ts'
 import { SAJU_VIEW } from './plainView.ts'
+import { stretchIndex } from '../bazi/luckNow.ts'
 import { PLAIN_LUCK } from '../bazi/plainLuck.ts'
 import { PLAIN_CHART } from '../bazi/plainChart.ts'
 import './saju.css'
@@ -205,8 +206,8 @@ function SajuChartCard({ c, years, yNow, lang }: { c: SajuChart; years: SeunYear
           {v.daeunTitle} <Term>대운</Term>
         </h3>
         <div className="saju-strip">
-          {c.daeun.pillars.map((p) => {
-            const cur = p.startYear <= yNow && yNow <= p.endYear
+          {c.daeun.pillars.map((p, i) => {
+            const cur = yNow > 0 && i === stretchIndex(c.daeun, new Date())
             return (
               <div key={p.index} className={`saju-cell v-${p.verdict}${cur ? ' current' : ''}`}>
                 <div className="small">{v.age(p.ageMan)}</div>
@@ -280,11 +281,11 @@ function SajuChartCard({ c, years, yNow, lang }: { c: SajuChart; years: SeunYear
         <p className="small muted">
           {lang === 'th' ? (
             <>
-              <b>สำนักที่เลือก:</b> แอปนี้ตามสำนัก 자평 (子平) ซึ่งเป็นสายหลักของเกาหลี คือ 양순음역 (ก้านหยินเดินช่วงชีวิตถอยหลัง) ก้านแฝงแบบ 월률분야 หา 용신 ด้วย 억부 เว้นแต่ฤดูสุดขั้ว จึงให้ 조후 ตาม 궁통보감 นำ และแสดง 12신살 ทั้งจากกิ่งปีและกิ่งวัน
+              <b>สำนักที่เลือก:</b> แอปนี้ตามสำนัก 자평 (子平) ซึ่งเป็นสายหลักของเกาหลี คือ 양순음역 (ก้านหยินเดินช่วงชีวิตถอยหลัง) ก้านแฝงแบบ 월률분야 หา 용신 ด้วย 억부 (ชั่งกำลัง) ก่อน จะให้ 조후 (ปรับร้อนหนาว) นำก็ต่อเมื่อเกิดหน้าหนาวแล้วแทบไม่มีไฟ หรือเกิดหน้าร้อนแล้วแทบไม่มีน้ำ และแสดง 12신살 ทั้งจากกิ่งปีและกิ่งวัน
             </>
           ) : (
             <>
-              <b>School choices:</b> this follows the mainstream Korean 자평 (子平) school: 양순음역 (yin stems run their life stages backwards), 월률분야 hidden stems, 용신 by 억부 unless the season is extreme, when 조후 from 궁통보감 leads, and 12신살 shown from both year and day branch.
+              <b>School choices:</b> this follows the mainstream Korean 자평 (子平) school: 양순음역 (yin stems run their life stages backwards), 월률분야 hidden stems, 용신 by 억부 (strength), with 조후 (climate) leading only when a winter chart has almost no fire or a summer chart almost no water, and 12신살 shown from both year and day branch.
             </>
           )}
         </p>

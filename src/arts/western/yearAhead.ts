@@ -3,10 +3,11 @@
 // retrograde. yearAhead.ts reads these through the registry (ARTS.western.yearAhead).
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import type { Tone } from '../../core/tone/index.ts'
+import { dateAtOffset, hhmm } from '../../core/time/index.ts'
 import { msOf, ymdOf } from '../../yearahead/dates.ts'
 import type { ArtMonth, YaEvent } from '../../yearahead/types.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
-import { returns, transits, type Aspect } from './western.ts'
+import { returns, solarReturn, transits, type Aspect } from './western.ts'
 import { retroPeriods } from './westernDays.ts'
 import type { DayTopic } from '../../core/agree/types.ts'
 
@@ -76,7 +77,12 @@ export function yearEvents(p: GdPerson, from: number, to: number, w: YaWords): Y
   const bd = p.birth
   for (let y = y0; y <= y1; y++) {
     const t = msOf({ year: y, month: bd.month, day: bd.day })
-    if (t >= from && t < to) out.push({ art: 'western', date: { year: y, month: bd.month, day: bd.day }, tone: 'neutral', title: w.western.birthdayTitle, text: w.western.birthdayText, term: w.western.birthdayTerm })
+    if (t < from || t >= to) continue
+    // The Sun comes back to its birth place on the birthday or a day either side of it.
+    const back = solarReturn(wc, y).getTime()
+    const at = dateAtOffset(back, 7)
+    const sun = wc.timeKnown ? { on: ymdOf(back), time: hhmm(at.getUTCHours() * 60 + at.getUTCMinutes()), sameDay: ymdOf(back).day === ymdOf(t).day } : null
+    out.push({ art: 'western', date: ymdOf(t), tone: 'neutral', title: w.western.birthdayTitle, text: w.western.birthdayText(sun), term: w.western.birthdayTerm(sun) })
   }
   for (let y = y0; y <= y1; y++)
     for (const r of retroPeriods(y).filter((x) => x.body === 'Mercury')) {

@@ -19,6 +19,7 @@ const EN: LpWords = {
   title: ['Life periods', 'every art’s long periods side by side'],
   intro:
     'Most arts split a life into long stretches, each with its own theme. Here they are side by side, from your birth onwards, with the stretch you are in now marked. The arts count in different ways, so their stretches start and end in different years.',
+  introOne: 'This art splits a life into long stretches, each with its own theme. Here they are from your birth onwards, with the stretch you are in now marked.',
   art: {
     bazi: { name: 'Bazi', kind: 'ten-year stretches', term: '大運' },
     saju: { name: 'Korean Saju', kind: 'ten-year stretches', term: '대운 大運' },

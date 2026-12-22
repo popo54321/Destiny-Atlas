@@ -7,6 +7,7 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { andList } from '../../core/text/index.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { BAZI_WORDS } from './words.ts'
+import { patternKey } from './pattern.ts'
 import { patternFacts, relFacts, strengthFacts } from './reading.ts'
 import { PLAIN_CHART } from './plainChart.ts'
 import { PLAIN_LUCK } from './plainLuck.ts'
@@ -62,7 +63,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
     return th ? joined : joined.charAt(0).toUpperCase() + joined.slice(1)
   }
   const pf = patternFacts(a, chart.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch })))
-  const patternGod = a.pattern.tenGod
+  const patternGod = patternKey(a.pattern)
   return (
     <>
       <section className="card">
@@ -94,6 +95,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
             <ElChip key={e} e={e} name={w.element[e]} means={pa.elementMeans[e]} />
           ))}
         </div>
+        {(s.label === 'Very strong' || s.label === 'Very weak') && <p className="small">{w.balance.plainTwoWays(s.label === 'Very strong' ? 'strong' : 'weak', s.unfavourable.slice(0, 2))}</p>}
         <details className="tech">
           <summary>{pa.details}</summary>
           <ul className="small">

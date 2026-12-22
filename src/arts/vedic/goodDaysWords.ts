@@ -7,7 +7,9 @@ import { LUNAR_MONTHS, TARAS } from './panchang.ts'
 import { NAKSHATRAS, YOGAS, karanaName, tithiName } from './vedic.ts'
 
 export type NakClass = 'fixed' | 'movable' | 'fierce' | 'mixed' | 'swift' | 'soft' | 'sharp'
-export type VedicBar = 'rahu' | 'yama' | 'gulika' | 'vishti'
+export type VedicBar = 'rahu' | 'yama' | 'gulika' | 'vishti' | 'newmoon' | 'mahapata' | 'moon8'
+/** A limb that keeps an hour from being a good one for a start: a fierce or sharp star, an empty lunar day. */
+export type WeakLimb = 'star' | 'rikta'
 export type ChogNote = 'amrit' | 'shubh' | 'labh' | 'chalGood' | 'chal' | 'udvegGov' | 'udveg' | 'kaal' | 'rog'
 
 export interface VedicGdWords {
@@ -40,6 +42,10 @@ export interface VedicGdWords {
   taraNeutral: (tara: number) => string
   chandrashtamaBlock: string
   chandrashtama: string
+  /** The Moon enters the 8th sign from the natal one during the day. */
+  moon8From: (time: string) => string
+  /** Good at sunrise, but no usable hour of the day is good for a start. */
+  noHour: string
   cbGood: (house: number) => string
   cbBad: (house: number, label: string) => string
   kharmas: (dhanu: boolean) => string
@@ -58,6 +64,7 @@ export interface VedicGdWords {
   whose: (vara: number | null, night: boolean) => string
   bar: Record<VedicBar, { name: string; note: string }>
   barJoin: (names: string[]) => string
+  weakLimb: Record<WeakLimb, string>
   abhijit: string
   abhijitNote: string
 }
@@ -92,6 +99,8 @@ export const VEDIC_GD_EN: VedicGdWords = {
   taraNeutral: (tara) => `Tara Bala: ${TARAS[tara].name} (${TARAS[tara].en}), ${TARAS[tara].text}.`,
   chandrashtamaBlock: `Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.`,
   chandrashtama: 'Chandrashtama: the Moon is in the 8th sign from your Moon.',
+  moon8From: (time) => `Chandrashtama from ${time}: the Moon enters the 8th sign from your Moon, so finish before then.`,
+  noHour: 'The day opens well, but none of its usable hours holds a good muhurta.',
   cbGood: (house) => `Chandra Bala: the Moon is ${house}${['', 'st', 'nd', 'rd'][house] ?? 'th'} from your Moon, a strong Moon for you.`,
   cbBad: (house, label) => `Chandra Bala: ${label} (${house}th from your Moon).`,
   kharmas: (dhanu) => `Kharmas: the Sun is in ${dhanu ? 'Dhanu (Sagittarius)' : 'Meena (Pisces)'}, a month when weddings and house-warming are not held.`,
@@ -124,8 +133,12 @@ export const VEDIC_GD_EN: VedicGdWords = {
     yama: { name: 'Yamaganda', note: "Yama's period: no new starts" },
     gulika: { name: 'Gulika Kalam', note: "Gulika's period (Saturn's son): avoided for new starts" },
     vishti: { name: 'Vishti (Bhadra)', note: 'Vishti karana: no auspicious work' },
+    newmoon: { name: 'Amavasya', note: 'the new-moon tithi: no new starts' },
+    mahapata: { name: 'Vyatipata or Vaidhriti', note: 'a Mahapata yoga: never used for muhurta' },
+    moon8: { name: 'Chandrashtama', note: 'the Moon is in the 8th sign from yours: no new starts' },
   },
   barJoin: (names) => names.join(' + '),
+  weakLimb: { star: 'a good period, but the Moon is in a fierce or sharp nakshatra', rikta: 'a good period, but in a Rikta (empty) tithi' },
   abhijit: 'Abhijit muhurta',
   abhijitNote: 'the victorious midday muhurta, good for any start',
 }

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { computeChart, type ChartInput } from '../chart/engine/chart.ts'
 import { chineseLuck } from '../arts/bazi/lucky.ts'
 import { thaiDayLuck, thaiPersonLuck } from '../arts/thai/lucky.ts'
-import { vedicLuck } from '../arts/vedic/lucky.ts'
+import { vedicLuck, vedicLuckDay, vedicRole } from '../arts/vedic/lucky.ts'
 import { dayLuck, personLuck } from './forPerson.ts'
 import { gdPerson } from '../calendar/gooddays/person.ts'
 
@@ -38,6 +38,28 @@ describe('lucky colours', () => {
     expect(aries.rows[0].numbers).toEqual([9]) // Mars
     const avoid = aries.rows.find((r) => r.avoid)
     expect(avoid?.numbers).not.toContain(9)
+  })
+
+  it('never gives one Hindu colour as both lucky and to avoid', () => {
+    for (let lagna = 0; lagna < 12; lagna++) {
+      const rows = vedicLuck(lagna, true).rows
+      const lucky = new Set(rows.filter((r) => !r.avoid).flatMap((r) => r.colours.map((c) => c.hex)))
+      for (const c of rows.filter((r) => r.avoid).flatMap((r) => r.colours)) expect(lucky.has(c.hex), `lagna ${lagna}: ${c.name.en}`).toBe(false)
+    }
+    // Taurus: Jupiter rules the 8th and 11th, Mars the 7th and 12th.
+    const taurus = vedicLuck(1, true).rows
+    expect(taurus.find((r) => r.occasion.en === 'Money')!.why!.en).toContain('Keep yellow for money only')
+    expect(taurus.find((r) => r.occasion.en.startsWith('Love'))!.why!.en).toContain('Keep red for love only')
+    expect(taurus.find((r) => r.occasion.en.startsWith('Love'))!.why!.th).toContain('ใช้สีแดงเฉพาะเรื่องความรัก')
+  })
+
+  it("judges the day's Hindu planet by the same rule as the lifelong list", () => {
+    const chart = computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' } as ChartInput)
+    expect(vedicRole('Mars', 1)).toMatchObject({ role: 'only', hard: [12] })
+    const tue = vedicLuckDay({ year: 2026, month: 12, day: 22 }, 2, gdPerson(chart))
+    expect(tue.lead!.en).toContain('helps you with love and nothing else')
+    expect(row(tue.rows, 'Only for love')).toEqual(['red'])
+    expect(tue.rows.some((r) => r.avoid)).toBe(false)
   })
 
   it('builds every art for a person and for a day without gaps', () => {

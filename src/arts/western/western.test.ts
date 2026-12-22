@@ -1,7 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { westernChart } from './western.ts'
+import { computeChart } from '../../chart/engine/chart.ts'
+import { gdPerson } from '../../calendar/gooddays/person.ts'
+import { westernMatch } from './match.ts'
+import { westernText } from './text.ts'
+import { moonSigns, returns, solarReturn, transits, westernChart } from './western.ts'
 import { westernReading } from './reading.ts'
-import { angles } from '../../astro/ephemeris.ts'
+import { SIGNS, angles, place, pointLon } from '../../astro/ephemeris.ts'
 
 const po = westernChart(Date.UTC(1994, 3, 15, 2, 31), { timeKnown: true, latitude: 13.75, longitude: 100.5 })
 
@@ -37,5 +41,79 @@ describe('western chart', () => {
     const c = westernChart(Date.UTC(1994, 3, 15, 5), { timeKnown: false })
     expect(c.asc).toBeNull()
     expect(westernReading(c).sections.length).toBeGreaterThan(5)
+  })
+})
+
+describe('points and dates that were wrong', () => {
+  const at = (y: number, m: number, d: number) => pointLon('Lilith', new Date(Date.UTC(y, m - 1, d, 12)))
+  const signAt = (y: number, m: number, d: number) => SIGNS[Math.floor(at(y, m, d) / 30)]
+  it('puts Black Moon Lilith at the far point of the Moon’s path', () => {
+    // Published spans: Libra to 27 Mar 2025, Scorpio to 20 Dec 2025, Sagittarius to 14 Sep 2026.
+    expect(signAt(2024, 10, 1)).toBe('Libra')
+    expect(signAt(2025, 6, 1)).toBe('Scorpio')
+    expect(signAt(2026, 3, 1)).toBe('Sagittarius')
+  })
+  it('never prints 30 degrees', () => {
+    const p = place(29.9999)
+    expect([p.sign, p.degree, p.minute]).toEqual(['Aries', 29, 59])
+  })
+  it('gives the moment Jupiter and Saturn come back, not the end of a five-day step', () => {
+    for (const body of ['Jupiter', 'Saturn'] as const) {
+      const target = po.planets.find((p) => p.key === body)!.lon
+      const back = returns(po, body, 2000, 2060)
+      expect(back.length).toBeGreaterThan(1)
+      for (const d of back) expect(Math.abs(((pointLon(body, d) - target + 540) % 360) - 180)).toBeLessThan(0.001)
+    }
+  })
+  it('dates the solar return by the Sun', () => {
+    expect(solarReturn(po, 2028).toISOString().slice(0, 10)).toBe('2028-04-14')
+    for (let y = 1990; y < 2060; y++) expect(Math.abs(pointLon('Sun', solarReturn(po, y)) - po.planets[0].lon)).toBeLessThan(0.002)
+  })
+  it('calls it a day birth by the horizon in every house system', () => {
+    for (let m = 0; m < 1440; m += 5) {
+      const t = Date.UTC(1994, 3, 14, 17, m)
+      const all = (['placidus', 'whole', 'equal'] as const).map((houseSystem) => westernChart(t, { timeKnown: true, latitude: 13.75, longitude: 100.5, houseSystem }))
+      expect(new Set(all.map((c) => c.dayChart)).size).toBe(1)
+      expect(new Set(all.map((c) => c.fortune!.lon)).size).toBe(1)
+      expect(new Set(all.map((c) => JSON.stringify(c.hemispheres))).size).toBe(1)
+    }
+  })
+  it('says an even split is even', () => {
+    expect(po.hemispheres).toMatchObject({ east: 5, west: 5 })
+    const plain = westernReading(po).sections.find((s) => s.id === 'balance')!.plain!.join(' ')
+    expect(plain).not.toContain('You grow most through other people')
+    expect(plain).toContain('about half and half')
+  })
+  it('reads the strength of the Sun and the Moon', () => {
+    const r = westernReading(po)
+    expect(r.sections.find((s) => s.id === 'core')!.paragraphs[0]).toContain('exalted')
+    expect(r.sections.find((s) => s.id === 'planets')!.plain!.join(' ')).toContain('core self')
+  })
+})
+
+describe('a chart with no birth time', () => {
+  const c = westernChart(Date.UTC(1994, 3, 15, 5), { timeKnown: false })
+  it('leaves the Moon’s links out', () => {
+    expect(c.aspects.some((a) => a.a === 'Moon' || a.b === 'Moon')).toBe(false)
+    expect(transits(c, new Date('2027-08-07')).some((a) => a.b === 'Moon')).toBe(false)
+  })
+  it('gives the Moon as a range', () => {
+    expect(moonSigns(c)).toEqual(['Gemini'])
+    expect(c.moonRange!.from.degree).toBeLessThan(6)
+    expect(c.moonRange!.to.degree).toBeGreaterThan(15)
+    expect(westernText(c)).toContain('Moon: between')
+  })
+  it('names both signs on a day the Moon changes sign', () => {
+    const two = westernChart(Date.UTC(1994, 3, 17, 5), { timeKnown: false })
+    expect(moonSigns(two)).toEqual(['Gemini', 'Cancer'])
+    expect(westernReading(two).headline).toContain('Moon in Gemini or Cancer')
+    expect(westernReading(two, new Date(), 'th').headline).toContain('หรือ')
+    expect(two.planets[1].dignity).toBeNull()
+  })
+  it('keeps the Moon out of the match score', () => {
+    const chart = computeChart({ date: { year: 1994, month: 4, day: 15 }, time: null, timeZone: 'Asia/Bangkok', gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
+    const known = computeChart({ date: { year: 1987, month: 11, day: 3 }, time: { hour: 22, minute: 10 }, timeZone: 'Europe/London', latitude: 51.5, longitude: -0.13, gender: 'female', useTrueSolarTime: false, ziHourRule: 'next-day' })
+    const m = westernMatch(gdPerson(chart, 'A'), gdPerson(known, 'B'), 'love')!
+    expect(m.points.filter((p) => /A[’']s Moon/.test(p.text))).toEqual([])
   })
 })

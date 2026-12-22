@@ -1,5 +1,5 @@
 // Compatibility in Western astrology: synastry, the planets of one chart against the other.
-import { findAspects, SIGN_ELEMENT, type Aspect, type WesternChart } from './western.ts'
+import { findAspects, moonSigns, SIGN_ELEMENT, type Aspect, type WesternChart } from './western.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { MATCH_WORDS } from '../../match/words.ts'
 import { MATCH_PLAIN } from '../../match/plainView.ts'
@@ -80,7 +80,7 @@ const BODY_ABOUT: Partial<Record<string, MatchTopic[]>> = { Mercury: ['talking']
 const contactAbout = (x: Aspect): MatchTopic[] => [...new Set([x.a, x.b].flatMap((k) => BODY_ABOUT[k] ?? []))]
 
 function items(c: WesternChart) {
-  const out = c.planets.filter((p) => PERSONAL.includes(p.key)).map((p) => ({ key: p.key as Key, lon: p.lon, speed: 0 }))
+  const out = c.planets.filter((p) => PERSONAL.includes(p.key) && (c.timeKnown || p.key !== 'Moon')).map((p) => ({ key: p.key as Key, lon: p.lon, speed: 0 }))
   if (c.asc) out.push({ key: 'Ascendant', lon: c.asc.lon, speed: 0 })
   if (c.mc) out.push({ key: 'Midheaven', lon: c.mc.lon, speed: 0 })
   return out
@@ -110,6 +110,8 @@ export function westernMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, l
   if (contacts.length > 8)
     points.push(say({ tone: rest >= 0 ? 'good' : 'hard', text: w.lighter(contacts.length - 8, rest >= 0), weight: Math.round(rest * 0.6) }, pw.lighter(contacts.length - 8, rest >= 0), pw.lighterTerm))
   for (const body of ['Sun', 'Moon'] as const) {
+    // A Moon that may be in either of two signs has no element to compare.
+    if (body === 'Moon' && (moonSigns(a.western).length > 1 || moonSigns(b.western).length > 1)) continue
     const ea = SIGN_ELEMENT[a.western.planets.find((p) => p.key === body)!.sign]
     const eb = SIGN_ELEMENT[b.western.planets.find((p) => p.key === body)!.sign]
     // Sun and Moon elements: temperament, so how the two talk.

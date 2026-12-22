@@ -33,7 +33,12 @@ export interface ReadingsPageWords {
   elementsTitle: string
   lifePeriods: string
   fixTheBirthDetails: string
-  luckyNote: string
+  /** Above the colours, for one art or several. */
+  luckyNote: (arts: number) => string
+  /** The arts shown that have no lucky colours or numbers. */
+  noLuckyIn: (names: string, one: boolean) => string
+  needsBirthDetails: string
+  enterBirthDetails: string
   /** The heading of the Adjust panel. */
   adjustTitle: string
   familyLabel: string

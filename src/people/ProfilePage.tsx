@@ -3,7 +3,7 @@ import ChartForm from '../chart/ChartForm.tsx'
 import type { FormState } from '../chart/formState.ts'
 import { useZiHourRule } from '../shared/settings.ts'
 import { BRANCH_INFO, STEM_INFO } from '../core/ganzhi/index.ts'
-import { addPerson, downloadPeople, importPeople, personLabel, removePerson, setActive, setLocked, setMe, updatePerson } from './people.ts'
+import { addPerson, confirmPerson, downloadPeople, importPeople, isUnfilled, personLabel, removePerson, setActive, setLocked, setMe, updatePerson } from './people.ts'
 import { timeNotes } from './personChart.ts'
 import { usePersonChart } from './usePerson.ts'
 import PersonSelect from './PersonSelect.tsx'
@@ -78,6 +78,14 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
         <p className="card small lock-note">
           {w.lockedNote(label)}
         </p>
+      )}
+      {isUnfilled(person) && (
+        <div className="card small example-note">
+          <p>{w.exampleNote}</p>
+          <button className="btn secondary" onClick={() => confirmPerson(person.id)}>
+            {w.exampleIsRight}
+          </button>
+        </div>
       )}
       <ChartForm value={form} onChange={onChange} timeNotes={notes} locked={locked} />
 

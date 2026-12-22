@@ -60,7 +60,7 @@ describe('Good days times for any town', () => {
     expect(th).toContain('เมืองอื่น…')
     expect(inLang('en', () => renderToString(controls('en')))).toContain('Another town…')
     const page = inLang('en', () => renderToString(<GoodDaysView />))
-    expect(page).toContain('What for: Signing a contract or deal · 30 days from 2026-12-15')
+    expect(page).toContain('What for: Signing a contract or deal · 30 days from 15 Dec 2026')
     expect(page).toContain('aria-haspopup="dialog"')
     expect(page).toContain('The best days')
   })

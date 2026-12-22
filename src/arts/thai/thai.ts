@@ -2,6 +2,8 @@ import * as S from 'suriyayatra'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { artTimeOf, type ThaiDayStart } from '../../chart/engine/artTime.ts'
 import { zoneOffsetMinutes } from '../../chart/engine/time.ts'
+import { angles, norm, pointLon } from '../../astro/ephemeris.ts'
+import { SIGN_TH } from '../../core/text/index.ts'
 import { addDays, dateAtOffset, pad2, type YMD } from '../../core/time/index.ts'
 
 export type Body = S.Body
@@ -57,6 +59,15 @@ export interface ThaiChart {
   timeKnown: boolean
   /** 'place' when worked out from the birth place, 'bangkok' when Bangkok sunrise was assumed */
   lagnaFrom?: 'place' | 'bangkok'
+  /**
+   * Which rising times were used: the book's own table (อันโตนาทีสามัญ, made for Thailand's
+   * latitudes) or one worked out for the latitude of the birth place.
+   */
+  lagnaTimes?: 'book' | 'latitude'
+  /** The sign next door when a birth time ten minutes earlier or later gives a different rising sign. */
+  lagnaNear?: { sign: number; when: 'earlier' | 'later'; minutes: number }
+  /** True when the place is too near a pole for the signs to rise in turn. */
+  lagnaPolar?: boolean
   lagna?: { sign: number; degree: number; minute: number; longitude: number; nakshatra: S.Nakshatra; navamsa: number }
   planets: ThaiPlanet[]
   natal?: S.NatalChart
@@ -81,7 +92,7 @@ export interface ThaiChart {
   today: YMD
 }
 
-export const fmtThaiDeg = (p: { sign: number; degree: number; minute: number }) => `${p.degree}°${pad2(p.minute)}′ ${SIGN_EN[p.sign]} (${S.SIGN_TH[p.sign]})`
+export const fmtThaiDeg = (p: { sign: number; degree: number; minute: number }) => `${p.degree}°${pad2(p.minute)}′ ${SIGN_EN[p.sign]} (${SIGN_TH[p.sign]})`
 
 /** Thai calendar date (UTC+7) of a moment in time. */
 function thaiDateOf(ms: number): YMD & { hour: number; minute: number } {
@@ -112,6 +123,62 @@ export function thaiDayStart(base: ChartResult): ThaiChart['dayStart'] {
   return { rule, minute: 360 }
 }
 
+/** Thailand runs from 5°37′ to 20°28′ north. The book's rising times hold at these latitudes. */
+const inBookLatitudes = (lat: number) => lat >= 5.5 && lat <= 20.5
+/** A birth time is seldom noted more closely than this, so a sign change inside it earns a warning. */
+const NEAR_MINUTES = 10
+const rad = Math.PI / 180
+
+/**
+ * อันโตนาที for any latitude: how many minutes each star-fixed sign takes to pass the eastern
+ * horizon there, from the spherical astronomy of rising (oblique ascension). `at` sets where the
+ * Thai zodiac starts: the Sun's real place less its สุริยยาตร์ place. Null beyond the polar
+ * circles, where some signs never rise.
+ */
+export function risingTable(latitude: number, utcMs: number, at: S.Moment): number[] | null {
+  const d = new Date(utcMs)
+  const eps = angles(d, 0, 0).obliquity * rad
+  const zero = norm(pointLon('Sun', d) - S.longitude('sun', at) / 60)
+  const rises: number[] = []
+  for (let i = 0; i < 12; i++) {
+    const lon = (zero + i * 30) * rad
+    const x = Math.tan(latitude * rad) * Math.tan(Math.asin(Math.sin(eps) * Math.sin(lon)))
+    if (Math.abs(x) >= 1) return null
+    rises.push(Math.atan2(Math.sin(lon) * Math.cos(eps), Math.cos(lon)) / rad - Math.asin(x) / rad)
+  }
+  const table = rises.map((r, i) => norm(rises[(i + 1) % 12] - r) * 4)
+  return Math.abs(table.reduce((a, b) => a + b, 0) - 1440) < 1e-6 ? table : null
+}
+
+/**
+ * Sunrise as seen is the Sun's upper edge, lifted 0.833° by the air. The rising count starts from
+ * the Sun itself on the horizon, a few minutes later: a small step in Thailand, which the book's
+ * method ignores, but enough to change a sign where the signs rise fast.
+ */
+function trueSunrise(seen: number, latitude: number, utcMs: number): number {
+  const d = new Date(utcMs)
+  const dec = Math.asin(Math.sin(angles(d, 0, 0).obliquity * rad) * Math.sin(pointLon('Sun', d) * rad))
+  const cosH = Math.max(-0.99, Math.min(0.99, -Math.tan(latitude * rad) * Math.tan(dec)))
+  return seen + (0.833 * 4) / (Math.cos(latitude * rad) * Math.cos(dec) * Math.sqrt(1 - cosH * cosH))
+}
+
+/** The neighbouring rising sign, if the birth time is within ten minutes of it. */
+function nearSign(input: S.AscendantInput, sunriseOn: (d: YMD) => number | null): ThaiChart['lagnaNear'] {
+  const signAt = (shift: number): number => {
+    const total = input.at.minute + shift
+    const at = { jdn: input.at.jdn + Math.floor(total / 1440), minute: ((total % 1440) + 1440) % 1440 }
+    const { year, month, day } = S.fromJdn(at.jdn)
+    return Math.floor(S.ascendant({ ...input, at, sunrise: sunriseOn({ year, month, day }) ?? input.sunrise }) / 1800)
+  }
+  const now = signAt(0)
+  for (let m = 1; m <= NEAR_MINUTES; m++)
+    for (const [when, k] of [['earlier', -1], ['later', 1]] as const) {
+      const sign = signAt(k * m)
+      if (sign !== now) return { sign, when, minutes: m }
+    }
+  return undefined
+}
+
 export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChart {
   const { input } = base
   const timeKnown = !!input.time
@@ -124,19 +191,37 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
 
   let natal: S.NatalChart | undefined
   let lagnaFrom: ThaiChart['lagnaFrom']
+  let lagnaTimes: ThaiChart['lagnaTimes']
+  let lagnaNear: ThaiChart['lagnaNear']
+  let lagnaPolar = false
   if (timeKnown) {
     const day = S.momentDate(at)
     const ymd = { year: day.year, month: day.month, day: day.day }
-    let sunrise: number | null = null
-    if (input.latitude != null && input.longitude != null) {
-      sunrise = S.sunriseMinute(ymd, input.latitude, input.longitude)
-      if (sunrise != null) lagnaFrom = 'place'
+    const { latitude, longitude } = input
+    let sunriseOn: ((d: YMD) => number | null) | undefined
+    if (latitude != null && longitude != null) {
+      sunriseOn = (d) => {
+        const seen = S.sunriseMinute(d, latitude, longitude)
+        return seen == null || inBookLatitudes(latitude) ? seen : Math.min(1439, trueSunrise(seen, latitude, base.utcMillis))
+      }
+      lagnaFrom = 'place'
     } else if (input.timeZone === 'Asia/Bangkok') {
-      sunrise = S.provinceSunrise(10, ymd)
+      sunriseOn = (d) => S.provinceSunrise(10, d)
       lagnaFrom = 'bangkok'
     }
-    if (sunrise != null && sunrise >= 0 && sunrise < 1440) natal = S.natalChart({ at, sunrise })
-    else lagnaFrom = undefined
+    const sunrise = sunriseOn?.(ymd) ?? null
+    const book = latitude == null || inBookLatitudes(latitude)
+    const table = book ? undefined : risingTable(latitude, base.utcMillis, at)
+    if (sunriseOn && sunrise != null && sunrise >= 0 && sunrise < 1440 && table !== null) {
+      // Away from Thailand the Sun is followed to the birth itself, so a whole day's drift never builds up.
+      const how: S.AscendantInput = book ? { at, sunrise } : { at, sunrise, table, sun: 'birth' }
+      natal = S.natalChart(how)
+      lagnaTimes = book ? 'book' : 'latitude'
+      lagnaNear = nearSign(how, sunriseOn)
+    } else {
+      lagnaPolar = lagnaFrom === 'place'
+      lagnaFrom = undefined
+    }
   }
 
   const pos = natal ? null : S.positions(at)
@@ -192,6 +277,9 @@ export function thaiChart(base: ChartResult, today: Date = new Date()): ThaiChar
   return {
     timeKnown,
     lagnaFrom,
+    lagnaTimes,
+    lagnaNear,
+    ...(lagnaPolar ? { lagnaPolar } : {}),
     lagna: natal
       ? {
           sign: natal.ascendant.sign,

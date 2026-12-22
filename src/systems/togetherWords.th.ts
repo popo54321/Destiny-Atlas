@@ -2,7 +2,7 @@
 // art's own terms come from that art's Thai word set, so the summary names a
 // palace, star or sign exactly as the art's own section does. Chinese, Korean
 // and Japanese terms stay in their script, as in English.
-import { SIGN_TH } from 'suriyayatra'
+import { SIGN_TH } from '../core/text/index.ts'
 import type { Point, Sign } from '../astro/ephemeris.ts'
 import { thaiList } from '../i18n/thai.ts'
 import type { Palace } from '../arts/flyingstars/flyingstars.ts'
@@ -87,7 +87,7 @@ export const TH: TogetherWords = {
         : `ทิศของเก้าดาวปีนี้ไม่ตรงกับทิศของกั้ว ${o.kua} ในฮวงจุ้ยจีนเลย เก้าดาวใช้กับการเดินทางและย้ายบ้านในปีนี้ ส่วนทิศของกั้วใช้กับทางที่หันหน้าและที่นอนไปตลอดชีวิต`,
     sajuTitle: 'เทียบกับสายอื่น: ซาจูกับดวงจีน',
     saju: (o) =>
-      `ซาจูอ่านแปดตัวอักษรชุดเดียวกับดวงจีน 용신 (ธาตุที่เป็นคุณ) ของซาจูคือ ${elKo(o.yongsin)} ได้จาก${o.method === '조후' ? ' 조후 (ปรับร้อนหนาว)' : ' 억부 (เสริมหรือลดกำลัง)'} ส่วนธาตุที่เป็นคุณในดวงจีนคือ${els(o.fav)} ${o.agree ? 'สองศาสตร์ตรงกัน' : 'ที่ต่างกันเพราะซาจูให้ฤดูเป็นตัวตัดสินในเดือนหน้าร้อนและหน้าหนาว ทั้งสองแบบเป็นวิธีตามตำราดั้งเดิม'}`,
+      `ซาจูอ่านแปดตัวอักษรชุดเดียวกับดวงจีน 용신 (ธาตุที่เป็นคุณ) ของซาจูคือ ${elKo(o.yongsin)} ได้จาก${o.method === '조후' ? ' 조후 (ปรับร้อนหนาว)' : ' 억부 (เสริมหรือลดกำลัง)'} ส่วนธาตุที่เป็นคุณในดวงจีนคือ${els(o.fav)} ${o.agree ? 'สองศาสตร์ตรงกัน' : 'ที่ต่างกันเพราะซาจูดูเรื่องร้อนหนาวก่อน ถ้าเกิดหน้าหนาวแล้วแทบไม่มีไฟ หรือเกิดหน้าร้อนแล้วแทบไม่มีน้ำ ทั้งสองแบบเป็นวิธีตามตำราดั้งเดิม'}`,
     sajuLuckTitle: 'เทียบกับสายอื่น: วัยจรตอนนี้',
     sajuLuck: (o) =>
       `대운 ของเกาหลี ${o.gzKo} อ่านว่า ${SJ.verdictKo[o.verdictKo]} ส่วนวัยจรของจีน ${o.gz} อ่านว่า${VERDICT[o.verdict]} ${o.verdictKo === o.verdict ? 'สองศาสตร์ตรงกัน' : 'ที่ให้น้ำหนักต่างกันเพราะซาจูวัดเทียบกับ 용신 ของตัวเอง'}`,
