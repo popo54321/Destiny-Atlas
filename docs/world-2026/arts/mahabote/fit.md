@@ -506,4 +506,4 @@ These are mine and not from any source.
 - The half voice, the vote of −0.5 for "patience", the good-day points and the list of purposes are our choices.
 - The combined run didn't cover Compatibility.
 - The chart was drawn in a test browser. No real phone, no Android app.
-- **Job numbers clash:** `main` used J57 for "Ask AI", while this branch has J57 for northern วันเสีย. Whoever merges has to renumber.
+- **Job numbers:** settled. The board now has Mahabote as J59 and northern วันเสีย as J57.
