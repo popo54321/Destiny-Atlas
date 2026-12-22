@@ -117,7 +117,7 @@ Workflow: one branch per change (`claude/<name>`) made from `main`, a pull reque
 
 ## 6. Future plan
 
-Every job on the board in `ROADMAP.md` is done (21 December 2026): the lucky bracelet maker (J2), the feng shui compass (J9) and faster long exports (J10) were the last. On 22 December 2026 a master of each art went through the app: their reports are in `docs/audit-2026-12/`, and the jobs that came out of them (J22 to J44) are on the board as Proposed, waiting for Po to pick. The Thai translation is done (see "Languages: English and Thai"), Po scrapped the Chinese translation on 15 December 2026, and Holy Moo went live on 17 December 2026. How Holy Moo was first planned is under "History".
+Every job on the board in `ROADMAP.md` is done (21 December 2026): the lucky bracelet maker (J2), the feng shui compass (J9) and faster long exports (J10) were the last. On 22 December 2026 a master of each art went through the app: their reports are in `docs/audit-2026-12/`, and the jobs that came out of them (J22 to J45) are on the board. Po gave the word to do them all the same day. The Thai translation is done (see "Languages: English and Thai"), Po scrapped the Chinese translation on 15 December 2026, and Holy Moo went live on 17 December 2026. How Holy Moo was first planned is under "History".
 
 ## 6b. Ideas for more arts (for Po to choose)
 
