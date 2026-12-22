@@ -1,6 +1,6 @@
 # World expansion: arts from the rest of the world
 
-Written 22 December 2026. This is the whole plan for jobs J50 to J52 on the job board in `ROADMAP.md`. It is written so that a chat with no other history can carry on from it. The research started the same day; nothing has been built yet.
+Written 22 December 2026. This is the whole plan for jobs J50 to J52 on the job board in `ROADMAP.md`. It is written so that a chat with no other history can carry on from it. The research was done the same day; nothing has been built yet.
 
 **To carry on, say this in a new Claude Code chat with this repository attached:** "Read ROADMAP.md, HANDOVER.md and docs/world-expansion.md, then carry on with the world expansion from the first stage that isn't done."
 
@@ -25,9 +25,9 @@ Update this table in every pull request that belongs to the expansion.
 
 | Stage | What | Status |
 |---|---|---|
-| 1 | Research team: which arts, region by region (J50) | Started 22 December 2026, before J46, J47 and J54, because Po said the research can go first. Reports go to `docs/world-2026/` |
-| 2 | Po picks the arts and the order from the list (J51) | Waiting for stage 1 |
-| 3 | For each art: expert team, build, test, publish (J52, then one new job per art) | Waiting for stage 2 |
+| 1 | Research team: which arts, region by region (J50) | Done, 22 December 2026 (#189). Start with `docs/world-2026/README.md` |
+| 2 | Po picks the arts and the order from the list (J51) | Done, 22 December 2026: the first group, J57 to J63 |
+| 3 | For each art: expert team, build, test, publish (J52, then J57 to J63) | Expert research under way. Building waits for the research to finish |
 
 ## Already decided by Po
 
@@ -36,11 +36,19 @@ Update this table in every pull request that belongs to the expansion.
 - **Years in English are AD and BC, never CE and BCE.** Po, 22 December 2026: "Since we all about spiritual and believe I don't think using CE is appropriate it is too academic." Reports and app text both follow this. Many sources use CE, so change it when you write.
 - **No herbs, remedies or healing recipes.** Scrapped on 17 December 2026: "I want it to be 100% สายมู".
 
-## Question for Po
-
-Ask this when stage 1 is reported, unless Po has already answered. Write the answer above with the date.
-
-- **Arts that many followers of the local religion object to**, such as the Arabic lunar mansions. The audit said to leave these out (`docs/audit-2026-12/whole-app.md`). It was written before Po asked for the whole globe, so put the question to Po again with what the research found.
+- **The first group is approved** (22 December 2026, "Approve as you say"): northern Thai วันเสีย, the year lord in Western astrology, Burmese Mahabote, Tibetan elements, Java and Bali, the medieval moon book, and the larger Maya day count. The recommendations in `docs/world-2026/README.md` went with it:
+  - Arts that speak in the name of God, a prophet or an Imam stay out, so no Shia thirty days and no lunar mansions. A few Turkish weekday customs can go in Signs.
+  - The Akan birth weekday may be built later, with the traits only and no name given to the person.
+  - Saints' name days get one festival entry. Naples dream numbers get one note. Adinkra signs stay out.
+- **No outside readers.** Po, the same day: "this is just me alone, we don't have any expert reader help checking on this." So the experts are sub-agents, and nobody is to be contacted. The Zoroastrian thirty days and Malagasy vintana, which the culture check would only pass with a reader from the culture, stay on hold. Every new art's page says in plain words where its rules come from.
+- **As many experts per art as possible**, and they also work out where each art goes in the app and in each of its functions.
+- **The look-things-up topics go west too.** Po, the same day, with a picture of the menu: "many of this stuff are only stuck into Asian too. Westward project need to touch these topics too okay?" This is J64, in `docs/world-2026/sections/`.
+- **The arts Thai people use most get the deepest research.** Po, the same day: "ดวงจีน, ดวงเกาหลี, ดวงญี่ปุ่น, ดวงอินเดีย, ดวงไทย are what Thai people probably using the most so I want even more extensive research to make sure we cover everything and our app is the best of the best". This is J65, in `docs/world-2026/core/`.
+- **Korean Saju counts the birth hour the Korean way.** Po, the same day, "Yes", knowing that some people's results will change (J65, `docs/world-2026/core/korean.md`).
+- **The Korean health text that names parts of the body stays.** Po, the same day: "For korean body part = Keep". The same kind of text in Bazi, Zi Wei, Nine Star Ki, Indian astrology and feng shui is left as it is too, since Po has not asked for a change there. New arts still leave illness out.
+- **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J54 is done (J47 was done the same day, #192).
+- **What happens after the research.** Po, the same day: "Just do your research first. After everything is done here we will split all research into job as usual and then started to clear all the job." So nothing from J57 to J65 is built until the research is finished and split into jobs on the board.
+- **Birth time is being fixed in another chat.** Po, the same day: "When we hit the birth time job then you can cross check to the new version again." It was merged the same day (J56 on the board, #195). Leave birth-time code alone here. When that job comes up, compare the new version with what the research found: summer time (`docs/world-2026/core/bazi.md` has the table of countries and years, `korean.md` and `ziwei-fengshui.md` have failing examples), the Korean way of counting the hour, and Thai years before พ.ศ. 2484 for January to March births.
 
 ## What the app has now
 
@@ -114,7 +122,7 @@ Save each report as `docs/world-2026/<region>.md`.
 
 ## Stage 2: Po picks (J51)
 
-Send Po the list in plain words, best first, with one line on what each art would tell a person. Ask which ones to build and in what order, and put the open question above. Then add one job per chosen art to the board, starting at J53, and write Po's answers in this file. Don't build an art Po hasn't picked.
+Send Po the list in plain words, best first, with one line on what each art would tell a person. Ask which ones to build and in what order, and put the open question above. Then add one job per chosen art to the board, starting at J57, and write Po's answers in this file. Don't build an art Po hasn't picked.
 
 ## Stage 3: one art at a time (J52 and the jobs added after it)
 
