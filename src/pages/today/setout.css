@@ -1,0 +1,13 @@
+/* "When to set out" on Today and in the Calendar's day panel (ROADMAP J66). */
+.set-out { display: grid; gap: 0.5rem; }
+.set-out h3, .set-out p { margin: 0; }
+.set-out-list { margin: 0; }
+.set-out-list li { grid-template-columns: 6.6rem minmax(0, 1fr) auto; }
+.set-out-more > summary { cursor: pointer; padding: 0.6rem 0; }
+.set-out-more p { margin: 0.4rem 0; }
+
+/* The elephant rhyme: one closed row, like the lucky colours under it (ROADMAP J66). */
+.moon-rhyme { margin: 1rem 0; }
+.moon-rhyme > summary { cursor: pointer; list-style: revert; padding: 0.6rem 0; }
+.moon-rhyme > summary h3 { display: inline; }
+.moon-rhyme p { margin: 0.4rem 0; }

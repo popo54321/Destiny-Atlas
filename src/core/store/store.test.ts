@@ -38,6 +38,7 @@ const TODAY = [
   'bazi.shared.v1',
   'bazi.system.v1',
   'bazi.thaiCalendar',
+  'bazi.thaiRegion.v1',
   'bazi.today.v1',
   'bazi.tradition.v1',
   'bazi.vedicCalendar',

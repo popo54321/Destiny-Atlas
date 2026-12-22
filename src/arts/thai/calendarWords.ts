@@ -18,6 +18,8 @@ const EN: ThaiCalendarWords = {
   forThisLunarMonth: 'ดิถีมหาสูญ for this lunar month (a mild warning in some books).',
   moonMansion: "Moon's mansion ฤกษ์ (Thai time)",
   planetsChangingSign: 'Planets changing sign',
+  rhyme: 'The old elephant rhyme for this day of the moon',
+  isanCell: 'Isan: no events',
 }
 
 export const THAI_CALENDAR_WORDS = { en: EN, th: TH }

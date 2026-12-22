@@ -5,6 +5,7 @@ import { todayIso } from '../../calendar/monthShift.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import AlmanacDetails from './AlmanacDetails.tsx'
 import { artInGroup, gradeWord } from './choices.ts'
+import { DayNotes } from './DayNotes.tsx'
 import HoursFold from './HoursFold.tsx'
 import SlotTimeline from './SlotTimeline.tsx'
 import TermText from './TermText.tsx'
@@ -22,7 +23,7 @@ function goodTimes(slots: TimeSlot[], waking: boolean): { from: number; to: numb
 }
 
 /** One art's verdict on a day: best time, its reasons, the hours (folded) and, for the almanac, its full details. */
-export default function ArtBlock({ a: day, iso, showName, waking, lang }: { a: ArtDay; iso: string; showName: boolean; waking: boolean; lang: Lang }) {
+export default function ArtBlock({ a: day, iso, showName, waking, lang, notes = true }: { /** Off where the page says the day's notes once for two people. */ notes?: boolean; a: ArtDay; iso: string; showName: boolean; waking: boolean; lang: Lang }) {
   const [open, setOpen] = useState(false)
   const a = iso === todayIso() ? day : { ...thatDay(day), almanac: day.almanac }
   const al = a.almanac
@@ -62,6 +63,7 @@ export default function ArtBlock({ a: day, iso, showName, waking, lang }: { a: A
           </li>
         ))}
       </ul>
+      {notes && <DayNotes notes={a.notes} full />}
       {!!a.slots?.length && <HoursFold slots={a.slots} note={a.slotsNote} waking={waking} lang={lang} />}
       {al && (
         <>

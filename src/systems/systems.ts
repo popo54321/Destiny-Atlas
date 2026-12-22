@@ -57,6 +57,7 @@ export const SYSTEMS: SystemInfo[] = [
       'What drives you, how you feel and how you relate to people',
       'Exact planet positions, including the outer planets',
       'Timing, from where the planets are now compared with your chart',
+      'What each year of your life is about, from one birthday to the next',
       'Far more modern writing in English than any other art here',
     ],
     limits: [

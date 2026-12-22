@@ -5,10 +5,11 @@ import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import type { Tone } from '../../core/tone/index.ts'
 import { dateAtOffset, hhmm } from '../../core/time/index.ts'
 import { msOf, ymdOf } from '../../yearahead/dates.ts'
-import type { ArtMonth, YaEvent } from '../../yearahead/types.ts'
+import type { ArtMonth, ArtYear, YaEvent } from '../../yearahead/types.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
 import { exactTransits, returns, solarReturn, transits, type Aspect } from './western.ts'
 import { retroPeriods } from './westernDays.ts'
+import { themeOn, yearCards } from './yearLordText.ts'
 import type { DayTopic } from '../../core/agree/types.ts'
 
 /**
@@ -50,11 +51,14 @@ export function yearMonth(p: GdPerson, { year, month, mid: t }: { year: number; 
   const from = msOf({ year, month, day: 1 }, 0)
   const to = msOf(month === 12 ? { year: year + 1, month: 1, day: 1 } : { year, month: month + 1, day: 1 }, 0)
   const exact = top.flatMap((h) => exactTransits(p.western!, h, from, to).map((d) => ymdOf(d.getTime()))).sort((a, b) => a.day - b.day).filter((d, i, all) => !i || d.day !== all[i - 1].day)
+  // A contact with the planet of the year is only pointed out: it moves no mark, topic or order.
+  const lord = themeOn(p.western, ymdOf(t), w.western.lord)?.lord
+  const touched = top.some((a) => a.b === lord) ? `${w.western.lord.month} ` : ''
   return {
     art: 'western',
     tone,
     title: hits.length ? w.western.title(top) : w.western.noneTitle,
-    text: hits.length ? `${w.western.text(top, more, exact)} ${w.western.advice(lead.a, aspectTone(lead) === 'good')}` : w.western.noneText,
+    text: hits.length ? `${w.western.text(top, more, exact)} ${touched}${w.western.advice(lead.a, aspectTone(lead) === 'good')}` : w.western.noneText,
     term: hits.length ? w.western.term(top, more) : w.western.noneTerm,
     topics: westernMonthTopics(hits.map((h) => ({ b: h.b, tone: aspectTone(h) }))),
   }
@@ -88,7 +92,8 @@ export function yearEvents(p: GdPerson, from: number, to: number, w: YaWords): Y
     const back = solarReturn(wc, y).getTime()
     const at = dateAtOffset(back, 7)
     const sun = wc.timeKnown ? { on: ymdOf(back), time: hhmm(at.getUTCHours() * 60 + at.getUTCMinutes()), sameDay: ymdOf(back).day === ymdOf(t).day } : null
-    out.push({ art: 'western', date: ymdOf(t), tone: 'neutral', title: w.western.birthdayTitle, text: w.western.birthdayText(sun), term: w.western.birthdayTerm(sun) })
+    const theme = themeOn(wc, ymdOf(t), w.western.lord)
+    out.push({ art: 'western', date: ymdOf(t), tone: 'neutral', title: w.western.birthdayTitle, text: theme ? w.western.lord.birthday(theme.name) : w.western.birthdayText(sun), term: w.western.birthdayTerm(sun) })
   }
   for (let y = y0; y <= y1; y++)
     for (const r of retroPeriods(y).filter((x) => x.body === 'Mercury')) {
@@ -97,3 +102,6 @@ export function yearEvents(p: GdPerson, from: number, to: number, w: YaWords): Y
     }
   return out
 }
+
+/** What each birthday year in the window is about: the year lord (yearLord.ts). */
+export const yearThemes = (p: GdPerson, from: number, to: number, w: YaWords): ArtYear[] => (p.western ? yearCards(p.western, ymdOf(from), ymdOf(to - 1), w.western.lord) : [])

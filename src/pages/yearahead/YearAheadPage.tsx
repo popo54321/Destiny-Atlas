@@ -31,6 +31,7 @@ import { AgreeHeadline, AgreeRows, TraditionPicker, type FindNearest } from '../
 import { monthRows, overallSentence } from '../../shared/agree/rows.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import PrintYear from './PrintYear.tsx'
+import { ArtYearFold } from './ArtYears.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { SMALL_WORDS } from '../small/words.ts'
@@ -477,6 +478,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
 
       {!one && shownCount > 1 && <EachOnItsOwn lang={lang} />}
       {shownCount > 0 && <YearCard ya={ya} one={one} arts={shownArts} lang={lang} onPrint={() => setPrinting(true)} />}
+      <ArtYearFold ya={ya} alone={lensCultures(lens.lens).length === 1} thai={shownArts.includes('thai')} lang={lang} />
       <KoreanBookFold birth={who.chart.input.date} />
       <ClashYearLink go={go} />
 
@@ -523,6 +525,11 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
               {lang === 'th' ? '' : '.'}
             </li>
           ))}
+          {lens.has('western') && !full?.years?.length && (
+            <li>
+              <b>{artName('western')}</b> {pick(W).yearNeedsTime}
+            </li>
+          )}
           {lens.has('flyingstars') && (
             <li>
               <b>{pick(W).fengShui}</b> {pick(W).fengShuiParts}

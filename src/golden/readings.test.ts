@@ -27,7 +27,7 @@ import { thaiChart } from '../arts/thai/thai.ts'
 import { readTogether } from '../systems/together.ts'
 import { vedicExtras, vedicFromChart, vedicReading } from '../arts/vedic/reading.ts'
 import { westernReading } from '../arts/western/reading.ts'
-import { westernChart } from '../arts/western/western.ts'
+import { westernFromChart } from '../arts/western/western.ts'
 import { ziweiReading } from '../arts/ziwei/reading.ts'
 import { ziweiChart } from '../arts/ziwei/chart.ts'
 import { LANGS, PEOPLE, TODAY, chartOf, head, inLang, readingText, stable, type GoldenPerson } from './fixtures.ts'
@@ -48,7 +48,7 @@ function readingsFor(p: GoldenPerson, lang: Lang): Reading[] {
   out.push(thaiReading(thaiChart(base), lang))
   const vc = vedicFromChart(base)
   out.push(vedicReading(vc, { gender, today, extras: vedicExtras(vc, today, lang) }, lang))
-  out.push(westernReading(westernChart(base.utcMillis, { timeKnown: !!p.input.time, latitude: p.input.latitude, longitude: p.input.longitude }), today, lang))
+  out.push(westernReading(westernFromChart(base), today, lang))
   out.push(numerologyReading(numerologyChart(base, { birth: p.birthName }, today), lang))
   return out
 }

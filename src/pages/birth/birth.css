@@ -34,3 +34,7 @@
 .age-years { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; }
 .age-years .mine { padding: 0 0.5rem; border-radius: 8px; background: var(--moo-gold-soft); color: #5a4100; font-weight: 600; }
 .birth-page .fold-summary { flex-wrap: nowrap; }
+/* The Songkran lady (ROADMAP J66). */
+.lady-name strong { font-size: 1.15rem; color: var(--heading); }
+.lady-year { display: grid; gap: 0.3rem; justify-items: start; margin: 0.5rem 0; }
+.lady-year input { min-height: 2.75rem; font: inherit; }

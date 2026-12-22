@@ -155,7 +155,6 @@ export const EN: WesternWords = {
     mc: (s) => (s ? `Your Midheaven is in ${s}: your public path calls for being ${kw(s)}.` : 'Add a birth time for the Midheaven, the point of career and reputation.'),
     saturn: (s, h) => `Saturn in ${s}${h ? ` in the ${ordinal(h)} house` : ''}: mastery comes slowly through ${SIGN_TEXT[s].gift}${h ? `, in the area of ${HOUSE_TEXT[h - 1]}` : ''}.`,
     jupiter: (s, h) => `Jupiter in ${s}${h ? ` in the ${ordinal(h)} house` : ''}: luck and growth come through ${SIGN_TEXT[s].gift}.`,
-    fortune: (d) => `Your Part of Fortune is at ${fmtDeg(d)}, pointing to where wellbeing and material luck come most easily.`,
     plainTitle: 'Work and calling',
     plainMc: (s) => (s ? `Your working life goes best when you can be ${kw(s)}.` : 'Add your birth time to see more about the work that suits you.'),
     plainSaturn: (s, h) => `Success comes slowly through ${SIGN_TEXT[s].gift}${h ? `, especially in matters of ${HOUSE_TEXT[h - 1]}` : ''}. Stick with it, because it builds over the years.`,
@@ -172,7 +171,7 @@ export const EN: WesternWords = {
   now: {
     title: 'Now: transits and progressions',
     native: 'Timing',
-    plainTitle: 'This year for you',
+    plainTitle: 'What this time is like for you',
     prog: (o) =>
       `Progressed Sun in ${o.sun} and progressed Moon in ${o.moon} at age ${o.age}. The progressed Moon changes sign about every two and a half years; in ${o.moon} your emotional focus is on being ${kw(o.moon)}.`,
     saturnReturn: (ds) =>

@@ -38,6 +38,66 @@
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
 </div>
+<div data-ask="true" data-ask-in="Year ahead › Western">
+<details class="fold ya-art-years">
+<summary class="fold-summary">
+<span class="fold-title">What this birthday year is about</span>
+<span class="fold-note">Western: travel and study</span>
+</summary>
+<div class="fold-body">
+<div class="card">
+<p class="ya-theme-when">Until 14 Apr 2027</p>
+<p class="ya-theme">
+<b>Going further: travel, study, people from elsewhere, and what you believe.</b>
+</p>
+<p class="small">In this old method, each year from birthday to birthday has one main theme and one planet that goes with it.</p>
+<ul class="ya-theme-rows">
+<li>
+<b>Planet of the year: Saturn</b>
+<span>Slow work lasts. Build, save, and look after what you own.</span>
+<span class="muted ya-term">Lord of the year (annual profections), Western astrology: Aquarius</span>
+</li>
+<li>
+<b>This comes into it too</b>
+<span>Your work and your name</span>
+</li>
+</ul>
+<p class="small muted">Everyone your age has the same theme. The planet is what makes it yours.</p>
+<p class="small muted">This isn’t counted in the marks on the months.</p>
+<p class="small muted">Thai and Western astrology count in different ways, so they can name different planets. Neither replaces the other.</p>
+<details class="fold">
+<summary class="fold-summary">
+<span class="fold-title">From 15 Apr 2027: your work and your name</span>
+</summary>
+<div class="fold-body">
+<p class="ya-theme">
+<b>Your work and your name: what you are known for, and the people above you.</b>
+</p>
+<ul class="ya-theme-rows">
+<li>
+<b>Planet of the year: Jupiter</b>
+<span>Doors open. Ask, apply, teach, be generous. Money can slip away in small amounts. Check what you spend, and promise only what you can keep.</span>
+<span class="muted ya-term">Lord of the year (annual profections), Western astrology: Pisces</span>
+</li>
+<li>
+<b>This comes into it too</b>
+<span>Daily work and habits</span>
+</li>
+<li>
+<b>Saturn was in this area too when you were born</b>
+<span>Steady effort counts, and what you build can last.</span>
+</li>
+</ul>
+</div>
+</details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: What this birthday year is about">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+</div>
+</details>
+</div>
 <details class="fold ya-korean">
 <summary class="fold-summary">
 <span class="fold-title">Korea’s New Year fortune book</span>
@@ -2264,7 +2324,7 @@
 <span class="ya-date">15 Apr 2027</span>
 <span class="ya-art-name">Western</span>
 <span class="small">
-<b>Your birthday<!-- -->.</b> A new year of your life starts. A good day to set your aims for the months ahead.<span class="muted ya-term">Solar return: the Sun is back where it was when you were born on 15 Apr 2027 at 09:12, Bangkok time</span>
+<b>Your birthday<!-- -->.</b> A new year of your life starts. The main theme from today: your work and your name.<span class="muted ya-term">Solar return: the Sun is back where it was when you were born on 15 Apr 2027 at 09:12, Bangkok time</span>
 </span>
 </li>
 <li>
@@ -2347,7 +2407,7 @@
 <li>
 <b>Indian<!-- -->:</b> <!-- -->follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)<!-- -->.</li>
 <li>
-<b>Western<!-- -->:</b> <!-- -->watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits)<!-- -->.</li>
+<b>Western<!-- -->:</b> <!-- -->watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits) and, from your birth time and place, names what each birthday year is about<!-- -->.</li>
 <li>
 <b>Nine Star Ki<!-- -->:</b> <!-- -->looks at which square of the month’s board your own star sits in<!-- -->.</li>
 <li>
@@ -2405,6 +2465,66 @@
 <button type="button" class="ask-ai-btn" aria-label="Ask AI about: Year ahead">
 <span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
+</div>
+<div data-ask="true" data-ask-in="Year ahead › Western">
+<details class="fold ya-art-years">
+<summary class="fold-summary">
+<span class="fold-title">What this birthday year is about</span>
+<span class="fold-note">Western: travel and study</span>
+</summary>
+<div class="fold-body">
+<div class="card">
+<p class="ya-theme-when">Until 14 Apr 2027</p>
+<p class="ya-theme">
+<b>Going further: travel, study, people from elsewhere, and what you believe.</b>
+</p>
+<p class="small">In this old method, each year from birthday to birthday has one main theme and one planet that goes with it.</p>
+<ul class="ya-theme-rows">
+<li>
+<b>Planet of the year: Saturn</b>
+<span>Slow work lasts. Build, save, and look after what you own.</span>
+<span class="muted ya-term">Lord of the year (annual profections), Western astrology: Aquarius</span>
+</li>
+<li>
+<b>This comes into it too</b>
+<span>Your work and your name</span>
+</li>
+</ul>
+<p class="small muted">Everyone your age has the same theme. The planet is what makes it yours.</p>
+<p class="small muted">This isn’t counted in the marks on the months.</p>
+<p class="small muted">Thai and Western astrology count in different ways, so they can name different planets. Neither replaces the other.</p>
+<details class="fold">
+<summary class="fold-summary">
+<span class="fold-title">From 15 Apr 2027: your work and your name</span>
+</summary>
+<div class="fold-body">
+<p class="ya-theme">
+<b>Your work and your name: what you are known for, and the people above you.</b>
+</p>
+<ul class="ya-theme-rows">
+<li>
+<b>Planet of the year: Jupiter</b>
+<span>Doors open. Ask, apply, teach, be generous. Money can slip away in small amounts. Check what you spend, and promise only what you can keep.</span>
+<span class="muted ya-term">Lord of the year (annual profections), Western astrology: Pisces</span>
+</li>
+<li>
+<b>This comes into it too</b>
+<span>Daily work and habits</span>
+</li>
+<li>
+<b>Saturn was in this area too when you were born</b>
+<span>Steady effort counts, and what you build can last.</span>
+</li>
+</ul>
+</div>
+</details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: What this birthday year is about">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+</div>
+</details>
 </div>
 <details class="fold ya-korean">
 <summary class="fold-summary">
@@ -4632,7 +4752,7 @@
 <span class="ya-date">15 Apr 2027</span>
 <span class="ya-art-name">Western</span>
 <span class="small">
-<b>Your birthday<!-- -->.</b> A new year of your life starts. A good day to set your aims for the months ahead.<span class="muted ya-term">Solar return: the Sun is back where it was when you were born on 15 Apr 2027 at 09:12, Bangkok time</span>
+<b>Your birthday<!-- -->.</b> A new year of your life starts. The main theme from today: your work and your name.<span class="muted ya-term">Solar return: the Sun is back where it was when you were born on 15 Apr 2027 at 09:12, Bangkok time</span>
 </span>
 </li>
 <li>
@@ -4715,7 +4835,7 @@
 <li>
 <b>Indian<!-- -->:</b> <!-- -->follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)<!-- -->.</li>
 <li>
-<b>Western<!-- -->:</b> <!-- -->watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits)<!-- -->.</li>
+<b>Western<!-- -->:</b> <!-- -->watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits) and, from your birth time and place, names what each birthday year is about<!-- -->.</li>
 <li>
 <b>Nine Star Ki<!-- -->:</b> <!-- -->looks at which square of the month’s board your own star sits in<!-- -->.</li>
 <li>

@@ -51,6 +51,10 @@ const EN: YearaheadPageWords = {
   noneStandsOut: 'No month stands out as good or in need of care.',
   notRated: 'Says what each month is about, without rating it good or bad.',
   nextDate: 'Next date to note:',
+  yearUntil: (d) => `Until ${d}`,
+  yearFrom: (d) => `From ${d}`,
+  yearTwoCounts: 'Thai and Western astrology count in different ways, so they can name different planets. Neither replaces the other.',
+  yearNeedsTime: 'can also say what this year is about if you add your birth time and place.',
   tapMonth: 'Tap a month to see what each art says.',
 }
 

@@ -57,7 +57,9 @@ export default function SubjectView({ chart, person, arts: given, name, personId
     return lang === 'th' ? thaiList(list) : andList(list)
   }
   const needTime = said.silent.filter((s) => s.needsTime).map((s) => s.art)
-  const none = said.silent.filter((s) => !s.needsTime).map((s) => s.art)
+  // An art with no answer of its own may still have a line to add; then it isn't called silent.
+  const extra = (id: ArtId) => (said.arts.some((a) => a.art === id) ? null : said.also?.[id])
+  const none = said.silent.filter((s) => !s.needsTime && !extra(s.art)).map((s) => s.art)
   const purpose = purposeById(SUBJECT_PURPOSE[subject])!
   const from = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`
 
@@ -74,7 +76,7 @@ export default function SubjectView({ chart, person, arts: given, name, personId
           )}
         </>
       )}
-      {said.arts.length === 0 && <p>{w.page.nothing}</p>}
+      {said.arts.length === 0 && !said.also && <p>{w.page.nothing}</p>}
       {one && said.arts.length > 0 && (
         <>
           <h3>{w.page.when}</h3>
@@ -121,8 +123,12 @@ export default function SubjectView({ chart, person, arts: given, name, personId
 
       {said.arts.length > 1 && <h3>{w.page.each}</h3>}
       {said.arts.map((a) => (
-        <ArtCard key={`${subject}-${a.art}`} said={a} w={w} months={!one && ya ? subjectMonths(ya, subject, a.art) : null} />
+        <ArtCard key={`${subject}-${a.art}`} said={a} w={w} also={said.also?.[a.art]} months={!one && ya ? subjectMonths(ya, subject, a.art) : null} />
       ))}
+      {said.silent.map(({ art }) => {
+        const lines = extra(art)
+        return lines && <AlsoCard key={`${subject}-${art}-also`} art={art} lines={lines} />
+      })}
 
       {!one && answer}
       {needTime.length > 0 && <p className="small muted">{w.page.needsTime(names(needTime), needTime.length === 1)}</p>}
@@ -174,7 +180,20 @@ function Months({ months, w, empty }: { months: SubjectMonths; w: SubjectWords; 
   )
 }
 
-function ArtCard({ said: words, w, months }: { said: ArtSaid; w: SubjectWords; months: SubjectMonths | null }) {
+/** An art with no answer on the subject, only a line or two beside it. */
+function AlsoCard({ art, lines }: { art: ArtId; lines: string[] }) {
+  const [lang] = useLang()
+  const name = systemText(art, lang).name
+  return (
+    <article className="card art-theme subject-art" data-art={art} style={themeStyle(art)} data-ask>
+      <h4>{name}</h4>
+      <p>{lines.join(' ')}</p>
+      <AskAi title={name} />
+    </article>
+  )
+}
+
+function ArtCard({ said: words, w, also, months }: { said: ArtSaid; w: SubjectWords; also?: string[]; months: SubjectMonths | null }) {
   const [lang] = useLang()
   const said = yearsFor(words, lang)
   return (
@@ -184,6 +203,7 @@ function ArtCard({ said: words, w, months }: { said: ArtSaid; w: SubjectWords; m
         {said.ease && <span className={`subject-ease ease-${said.ease}`}>{w.ease[said.ease]}</span>}
       </h4>
       <p>{said.say.join(' ')}</p>
+      {also && <p>{also.join(' ')}</p>}
       {said.todo && (
         <p>
           <b>{w.page.toDo}:</b> {said.todo}

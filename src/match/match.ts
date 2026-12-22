@@ -119,6 +119,7 @@ export function matchText(m: Match, a: MatchPerson, b: MatchPerson, advice: stri
   for (const art of m.arts) {
     lines.push('', `${art.name} ${art.native}: ${art.headline} (${toneText(art.tone)}, ${art.score} of 100). Compared: ${art.method}.`)
     for (const p of art.points) lines.push(`- ${p.tone === 'good' ? '+' : p.tone === 'hard' ? '−' : '·'} ${p.text}`)
+    if (art.years) lines.push(`- Birth years: ${[`${art.years.pair}. ${art.years.line}`, ...art.years.others].join(' ')} Not counted in the score.`)
   }
   for (const s of m.skipped) lines.push('', `${s.name}: left out (${s.why}).`)
   return lines.join('\n')

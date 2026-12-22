@@ -909,6 +909,14 @@ Your birth colour is pink. Your Fortune planet is Jupiter, so its day (Thursday)
 - มหาทักษา on 2026-12-15: ruling Saturn เสาร์ 2025-02-28 to 2035-02-28, within it Jupiter พฤหัสบดี 2026-02-01 to 2027-11-04
 - ทักษาจร for running age 27: the count lands on Moon จันทร์; places this year: บริวาร Moon, อายุ Mars, เดช Mercury, ศรี Saturn, มูละ Jupiter, อุตสาหะ Rahu, มนตรี Venus, กาลกิณี Sun
 - กาลโยค for CS 1388 (from 2026-12-15 in this range): วันธงชัย Victory day = Mon, วันอธิบดี Lordship day = Sat, วันอุบาทว์ Misfortune day = Sun, วันโลกาวินาศ Ruin day = Mon
+- ยามอุบากอง, good times to set out, the same every week and not counted in any grade. Each weekday runs from 06:00 to 06:00. Its five marks below are for 06:00–08:24, 08:24–10:48, 10:48–13:12, 13:12–15:36 and 15:36–18:00, and again in the same order for 18:00–20:24, 20:24–22:48, 22:48–01:12, 01:12–03:36 and 03:36–06:00
+- ยามอุบากอง Sun: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Mon: wait if you can, best, skip if you can, ordinary, good
+- ยามอุบากอง Tue: good, wait if you can, best, skip if you can, ordinary
+- ยามอุบากอง Wed: ordinary, good, wait if you can, best, skip if you can
+- ยามอุบากอง Thu: skip if you can, ordinary, good, wait if you can, best
+- ยามอุบากอง Fri: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Sat: wait if you can, best, skip if you can, ordinary, good
 
 ### Day by day
 
@@ -2428,6 +2436,14 @@ Your birth colour is pink. Your Fortune planet is Jupiter, so its day (Thursday)
 - มหาทักษา on 2026-12-15: ruling Saturn เสาร์ 2025-02-28 to 2035-02-28, within it Jupiter พฤหัสบดี 2026-02-01 to 2027-11-04
 - ทักษาจร for running age 27: the count lands on Moon จันทร์; places this year: บริวาร Moon, อายุ Mars, เดช Mercury, ศรี Saturn, มูละ Jupiter, อุตสาหะ Rahu, มนตรี Venus, กาลกิณี Sun
 - กาลโยค for CS 1388 (from 2026-12-15 in this range): วันธงชัย Victory day = Mon, วันอธิบดี Lordship day = Sat, วันอุบาทว์ Misfortune day = Sun, วันโลกาวินาศ Ruin day = Mon
+- ยามอุบากอง, good times to set out, the same every week and not counted in any grade. Each weekday runs from 06:00 to 06:00. Its five marks below are for 06:00–08:24, 08:24–10:48, 10:48–13:12, 13:12–15:36 and 15:36–18:00, and again in the same order for 18:00–20:24, 20:24–22:48, 22:48–01:12, 01:12–03:36 and 03:36–06:00
+- ยามอุบากอง Sun: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Mon: wait if you can, best, skip if you can, ordinary, good
+- ยามอุบากอง Tue: good, wait if you can, best, skip if you can, ordinary
+- ยามอุบากอง Wed: ordinary, good, wait if you can, best, skip if you can
+- ยามอุบากอง Thu: skip if you can, ordinary, good, wait if you can, best
+- ยามอุบากอง Fri: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Sat: wait if you can, best, skip if you can, ordinary, good
 
 ### Day by day
 

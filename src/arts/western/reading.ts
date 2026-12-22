@@ -2,6 +2,8 @@ import { type Point, type Sign } from '../../astro/ephemeris.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { moonSigns, progressed, returns, transits, type ElementW, type Modality, type WesternChart } from './western.ts'
+import { helpersSection, yearSection } from './yearLordText.ts'
+import { YEAR_LORD_WORDS } from './yearLordWords.ts'
 import { WESTERN_WORDS, type AspectFacts, type Key, type WesternWords } from './words.ts'
 
 const SIGN_ORDER = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces'] as const
@@ -9,7 +11,8 @@ export const signOf = (lon: number) => SIGN_ORDER[Math.floor((((lon % 360) + 360
 const opposite = (s: string) => SIGN_ORDER[(SIGN_ORDER.indexOf(s as (typeof SIGN_ORDER)[number]) + 6) % 12]
 const MINOR: Point[] = ['Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto']
 
-export function westernReading(c: WesternChart, today = new Date(), lang: Lang = 'en'): Reading {
+/** `other`: about someone else than the reader (an export's second person), so the planet that teaches patience is left out. */
+export function westernReading(c: WesternChart, today = new Date(), lang: Lang = 'en', other = false): Reading {
   const w = pick(WESTERN_WORDS, lang)
   const sun = c.planets[0]
   const moon = c.planets[1]
@@ -77,6 +80,10 @@ export function westernReading(c: WesternChart, today = new Date(), lang: Lang =
     bullets: strong.map((a) => w.aspects.bullet(a)),
   })
 
+  const yl = pick(YEAR_LORD_WORDS, lang)
+  const helped = helpersSection(c, today, yl, w.deg, other)
+  if (helped) sections.push(helped)
+
   // Life areas
   const venus = c.planets.find((p) => p.key === 'Venus')!
   const mars = c.planets.find((p) => p.key === 'Mars')!
@@ -96,7 +103,7 @@ export function westernReading(c: WesternChart, today = new Date(), lang: Lang =
     id: 'career',
     title: w.career.title,
     native: w.career.native,
-    paragraphs: [w.career.mc(c.mc?.sign ?? null), w.career.saturn(saturn.sign, saturn.house), w.career.jupiter(jupiter.sign, jupiter.house), c.fortune ? w.career.fortune(c.fortune) : ''].filter(Boolean),
+    paragraphs: [w.career.mc(c.mc?.sign ?? null), w.career.saturn(saturn.sign, saturn.house), w.career.jupiter(jupiter.sign, jupiter.house)],
     plainTitle: w.career.plainTitle,
     plain: [w.career.plainMc(c.mc?.sign ?? null), w.career.plainSaturn(saturn.sign, saturn.house), w.career.plainJupiter(jupiter.sign, jupiter.house)],
   })
@@ -110,6 +117,8 @@ export function westernReading(c: WesternChart, today = new Date(), lang: Lang =
   })
 
   // Timing
+  const year = yearSection(c, today, yl)
+  if (year) sections.push(year)
   const prog = progressed(c, today)
   const tr = transits(c, today)
   const sat = returns(c, 'Saturn', c.utc.getUTCFullYear() + 25, c.utc.getUTCFullYear() + 62)

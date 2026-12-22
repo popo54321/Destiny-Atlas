@@ -13,7 +13,7 @@ export const COMBINE_EN: Article = {
       paras: [
         'For a day, the app asks every art about seven topics: work, money, love, health, travel, study, and home and family. For a match it asks about talking, money, family and passion, and about the match as a whole. With no purpose chosen, a day’s result is every art’s general reading of it, and the topics make the sentence under it.',
         'Each art answers each topic on a scale from −2 (strongly no) to +2 (strongly yes), or says nothing when the topic is outside what it reads. An art that leaves a topic out is not counted as a no.',
-        'Some arts give one mood for the whole day, such as numerology. Their answer counts half. Arts that need your birth hour also count half when the hour is not known.',
+        'Some arts give one mood for the whole day, such as numerology. Their answer counts half. Arts that need your birth hour also count half when the hour is not known. What Western astrology says a whole birthday year is about is a theme with no score, so it isn’t counted.',
       ],
     },
     {

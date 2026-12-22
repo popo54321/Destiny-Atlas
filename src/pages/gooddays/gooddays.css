@@ -94,3 +94,5 @@
 .gd-customs > summary::before { content: '▸'; margin-right: 0.4rem; color: var(--accent); }
 .gd-customs[open] > summary::before { content: '▾'; }
 .gd-pair-progress { width: 100%; height: 0.75rem; accent-color: var(--accent); }
+/* What an art tells about a day without counting it (ROADMAP J66). */
+.gd-day-note { display: block; margin: 0.3rem 0; overflow-wrap: anywhere; }

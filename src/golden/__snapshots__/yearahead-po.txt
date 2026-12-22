@@ -559,7 +559,7 @@
         "year": 2027
       },
       "term": "Solar return: the Sun is back where it was when you were born on 15 Apr 2027 at 09:12, Bangkok time",
-      "text": "A new year of your life starts. A good day to set your aims for the months ahead.",
+      "text": "A new year of your life starts. The main theme from today: your work and your name.",
       "title": "Your birthday",
       "tone": "neutral"
     },
@@ -2965,7 +2965,77 @@
   "opts": {
     "own": null,
     "timeKnown": true
-  }
+  },
+  "years": [
+    {
+      "art": "western",
+      "from": {
+        "day": 15,
+        "month": 4,
+        "year": 2026
+      },
+      "heading": "What this birthday year is about",
+      "intro": "In this old method, each year from birthday to birthday has one main theme and one planet that goes with it.",
+      "notes": [
+        "Everyone your age has the same theme. The planet is what makes it yours.",
+        "This isn’t counted in the marks on the months."
+      ],
+      "rows": [
+        {
+          "name": "Planet of the year: Saturn",
+          "term": "Lord of the year (annual profections), Western astrology: Aquarius",
+          "text": "Slow work lasts. Build, save, and look after what you own."
+        },
+        {
+          "name": "This comes into it too",
+          "text": "Your work and your name"
+        }
+      ],
+      "summary": "Going further: travel, study, people from elsewhere, and what you believe.",
+      "title": "travel and study",
+      "to": {
+        "day": 14,
+        "month": 4,
+        "year": 2027
+      }
+    },
+    {
+      "art": "western",
+      "from": {
+        "day": 15,
+        "month": 4,
+        "year": 2027
+      },
+      "heading": "What this birthday year is about",
+      "intro": "In this old method, each year from birthday to birthday has one main theme and one planet that goes with it.",
+      "notes": [
+        "Everyone your age has the same theme. The planet is what makes it yours.",
+        "This isn’t counted in the marks on the months."
+      ],
+      "rows": [
+        {
+          "name": "Planet of the year: Jupiter",
+          "term": "Lord of the year (annual profections), Western astrology: Pisces",
+          "text": "Doors open. Ask, apply, teach, be generous. Money can slip away in small amounts. Check what you spend, and promise only what you can keep."
+        },
+        {
+          "name": "This comes into it too",
+          "text": "Daily work and habits"
+        },
+        {
+          "name": "Saturn was in this area too when you were born",
+          "text": "Steady effort counts, and what you build can last."
+        }
+      ],
+      "summary": "Your work and your name: what you are known for, and the people above you.",
+      "title": "your work and your name",
+      "to": {
+        "day": 14,
+        "month": 4,
+        "year": 2028
+      }
+    }
+  ]
 }
 
 ==================== th ====================
@@ -3528,7 +3598,7 @@
         "year": 2027
       },
       "term": "ดาวอาทิตย์กลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิด วันที่ 15 เม.ย. 2570 เวลา 09:12 น. ตามเวลาไทย",
-      "text": "ปีใหม่ของชีวิตคุณเริ่มขึ้น เป็นวันที่ดีสำหรับตั้งเป้าของปีข้างหน้า",
+      "text": "ปีใหม่ของชีวิตคุณเริ่มขึ้น เรื่องเด่นตั้งแต่วันนี้คืองานและชื่อเสียง",
       "title": "วันเกิดของคุณ",
       "tone": "neutral"
     },
@@ -5934,5 +6004,75 @@
   "opts": {
     "own": null,
     "timeKnown": true
-  }
+  },
+  "years": [
+    {
+      "art": "western",
+      "from": {
+        "day": 15,
+        "month": 4,
+        "year": 2026
+      },
+      "heading": "ปีนี้เรื่องไหนเด่น",
+      "intro": "วิธีดูดวงแบบเก่านี้นับปีจากวันเกิดถึงวันเกิด แต่ละปีมีเรื่องเด่นหนึ่งเรื่อง และมีดาวหนึ่งดวงที่คู่กัน",
+      "notes": [
+        "คนอายุเท่ากันมีเรื่องเด่นของปีเหมือนกัน ต่างกันที่ดาวของแต่ละคน",
+        "ส่วนนี้ไม่ได้นับรวมในผลของแต่ละเดือน"
+      ],
+      "rows": [
+        {
+          "name": "ดาวเด่นของปี: ดาวเสาร์",
+          "term": "ดาวเจ้าเรือนของปี นับเรือนตามอายุ แบบโหราศาสตร์ตะวันตก: ราศีกุมภ์",
+          "text": "สิ่งที่ค่อยๆ ทำจะอยู่ได้นาน เหมาะกับการสร้างฐาน เก็บเงิน และดูแลของที่มี"
+        },
+        {
+          "name": "อีกเรื่องที่เกี่ยวด้วย",
+          "text": "งานและชื่อเสียง"
+        }
+      ],
+      "summary": "เรื่องที่พาไปไกลกว่าเดิม การเดินทาง การเรียน คนต่างถิ่น และสิ่งที่เชื่อ",
+      "title": "การเดินทางและการเรียน",
+      "to": {
+        "day": 14,
+        "month": 4,
+        "year": 2027
+      }
+    },
+    {
+      "art": "western",
+      "from": {
+        "day": 15,
+        "month": 4,
+        "year": 2027
+      },
+      "heading": "ปีนี้เรื่องไหนเด่น",
+      "intro": "วิธีดูดวงแบบเก่านี้นับปีจากวันเกิดถึงวันเกิด แต่ละปีมีเรื่องเด่นหนึ่งเรื่อง และมีดาวหนึ่งดวงที่คู่กัน",
+      "notes": [
+        "คนอายุเท่ากันมีเรื่องเด่นของปีเหมือนกัน ต่างกันที่ดาวของแต่ละคน",
+        "ส่วนนี้ไม่ได้นับรวมในผลของแต่ละเดือน"
+      ],
+      "rows": [
+        {
+          "name": "ดาวเด่นของปี: ดาวพฤหัสบดี",
+          "term": "ดาวเจ้าเรือนของปี นับเรือนตามอายุ แบบโหราศาสตร์ตะวันตก: ราศีมีน",
+          "text": "มีคนเปิดทางให้ อยากได้อะไรก็ลองขอ ลองสมัคร และแบ่งปันให้คนอื่นด้วย เงินอาจออกทีละนิดโดยไม่ทันรู้ตัว คอยดูรายจ่าย และรับปากเฉพาะเรื่องที่ทำได้จริง"
+        },
+        {
+          "name": "อีกเรื่องที่เกี่ยวด้วย",
+          "text": "งานประจำวันและกิจวัตร"
+        },
+        {
+          "name": "ตอนคุณเกิด ดาวเสาร์ก็อยู่ในเรื่องนี้ด้วย",
+          "text": "ทำสม่ำเสมอจะเห็นผล และสิ่งที่สร้างไว้อยู่ได้นาน"
+        }
+      ],
+      "summary": "งานและชื่อเสียง คนรู้จักคุณจากเรื่องอะไร รวมถึงหัวหน้าและผู้ใหญ่ในงาน",
+      "title": "งานและชื่อเสียง",
+      "to": {
+        "day": 14,
+        "month": 4,
+        "year": 2028
+      }
+    }
+  ]
 }

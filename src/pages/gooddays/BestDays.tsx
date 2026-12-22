@@ -9,6 +9,7 @@ import { pick, type Lang } from '../../i18n/lang.ts'
 import { bestOf, gradeWord } from './choices.ts'
 import { todayIso } from '../../calendar/monthShift.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
+import { DayNotes } from './DayNotes.tsx'
 import TermText from './TermText.tsx'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import type { Person } from '../../people/people.ts'
@@ -52,6 +53,7 @@ export default function BestDays({ days, searched, lang, people }: { days: DayRe
                     <TermText s={one.best} />
                   </span>
                 )}
+                <DayNotes notes={d.arts.flatMap((a) => a.notes ?? [])} />
               </li>
             )
           })}

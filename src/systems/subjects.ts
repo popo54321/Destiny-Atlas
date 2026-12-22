@@ -31,6 +31,8 @@ import { strength, vedicReading } from '../arts/vedic/reading.ts'
 import { VEDIC_WORDS } from '../arts/vedic/words.ts'
 import { signOf, westernReading } from '../arts/western/reading.ts'
 import { WESTERN_WORDS } from '../arts/western/words.ts'
+import { subjectLines } from '../arts/western/yearLordText.ts'
+import { YEAR_LORD_WORDS } from '../arts/western/yearLordWords.ts'
 import { areaLine, areaScore, palaceParagraph, speakingMain } from '../arts/ziwei/reading.ts'
 import type { PalaceName } from '../arts/ziwei/chart.ts'
 import { ZIWEI_WORDS } from '../arts/ziwei/words.ts'
@@ -382,9 +384,11 @@ export function subjectReader(chart: ChartResult, opts: TogetherOptions = {}, la
   return (subject, arts) => {
     const mine = read(mineX, subject, arts)
     const english = lang === 'en' ? mine : read(englishX, subject, arts)
+    const western = arts.includes('western') ? subjectLines(mineX.western(), today, subject, pick(YEAR_LORD_WORDS, lang)) : []
     return {
       subject,
       arts: mine,
+      ...(western.length ? { also: { western } } : {}),
       silent: arts.filter((id) => !mine.some((a) => a.art === id)).map((art) => ({ art, needsTime: !chart.input.time && !!NEEDS_TIME[art]?.includes(subject) })),
       meet: meetOf(subject, mine, english, pick(SUBJECT_WORDS, lang), lang),
     }

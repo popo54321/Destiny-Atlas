@@ -20,6 +20,7 @@ import { ElementGuideCard } from '../../planner/ElementGuide.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { APP_WORDS } from '../../app/words.ts'
 import { YEARAHEAD_PAGE_WORDS as W } from './words.ts'
+import { PrintArtYears } from './ArtYears.tsx'
 
 /** What a month holds in a line: the combined sentence, or with one art that art's own words. */
 const monthLine = (m: YaMonth, lang: Lang): string => (m.arts.length > 1 ? overallSentence(m.together.overall, lang) : m.arts.length ? `${m.arts[0].title}${m.arts[0].text ? `: ${m.arts[0].text}` : ''}` : pick(W, lang).quietMonth)
@@ -103,6 +104,8 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
           ))}
         </ul>
       </section>
+
+      <PrintArtYears ya={ya} thai={ya.months.some((m) => m.arts.some((a) => a.art === 'thai'))} lang={lang} />
 
       {chinese && (
         <div className="print-section">

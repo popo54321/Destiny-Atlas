@@ -21,6 +21,9 @@ import { Part, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { AnimalButtons, PlaceButton } from './Buttons.tsx'
 import { animalName, longDate, placeById, useBirthPerson, weekdayOf } from './helpers.ts'
 import { BIRTH_WORDS } from './words.ts'
+import { LADY_SOURCES } from '../../sections/festivals/songkranLady.ts'
+import { LadyOfBirth } from './SongkranLady.tsx'
+import { thaiBirth } from './lady.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './birth.css'
 
@@ -72,6 +75,7 @@ export default function BirthdayPage({ go }: TabProps) {
             </button>
           </p>
         </section>
+        <LadyOfBirth birth={null} />
       </div>
     )
 
@@ -190,6 +194,7 @@ export default function BirthdayPage({ go }: TabProps) {
           <AnimalButtons value={null} onPick={setPickedAnimal} />
         </Part>
       )}
+      <LadyOfBirth birth={mineDay ? thaiBirth(person!.views, person!.birth) : null} />
       <Fold title={w.allChedis}>
         <div className="birth-places">
           {BRANCHES.map((b) => (
@@ -205,7 +210,7 @@ export default function BirthdayPage({ go }: TabProps) {
       </p>
       <AskAi title={w.title} people={people} />
       <Fold title={words.sources}>
-        <Sources sources={[...DAY_SOURCES, ...CHEDI_SOURCES]} />
+        <Sources sources={[...DAY_SOURCES, ...CHEDI_SOURCES, ...LADY_SOURCES]} />
       </Fold>
     </div>
   )

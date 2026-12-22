@@ -9,6 +9,9 @@ import { eraYear, yearIn } from '../../i18n/years.ts'
 import { DAY_PLANET_EN, DAY_PLANET_TH, S, SIGN_EN, THAI_DIGIT, lunarEn, thaiChart, type DayPlanet } from './thai.ts'
 import { dayScore, kalaClash, rahuNight, taksaFeel, thaiMonth, thaiTime, yamAttakan, type ThaiDay } from './thaiDays.ts'
 import { KALA_TEXT, TAKSA_TEXT } from './texts.ts'
+import { useThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
+import { isanDay, ISAN_WORDS } from './isanDays.ts'
+import { moonRhyme } from './moonRhyme.ts'
 import { THAI_WORDS } from './words.ts'
 import { THAI_CAL } from './plainCalendar.ts'
 import { CAL_WORDS } from '../../calendar/plainDay.ts'
@@ -67,6 +70,7 @@ function shortLunar(d: ThaiDay) {
 }
 
 export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
+  const [region] = useThaiRegion()
   const [ym, setYm] = useMonthState(KEYS.thaiCalendar)
   const [selected, setSelected] = useState<string>()
   const me = useMe()
@@ -154,6 +158,7 @@ export default function ThaiCalendar({ day: hook }: { day?: CalendarDayHook }) {
               {feel !== 'neutral' && <span className={`plain-word ${feel}`}>{feel === 'good' ? CAL_WORDS[lang].cellYou.good : CAL_WORDS[lang].cellYou.bad}</span>}
               {nightCare && <span className="plain-word bad">{pc.cell.night}</span>}
               {d.lunar.holyDay && <span className="term jie" title="วันพระ">{pc.cell.holy}</span>}
+              {region === 'isan' && isanDay(d.date) === 'chom' && <span className="cal-term">{pick(W).isanCell}</span>}
               {d.rules.kala.map((k) => (
                 <span key={k} className="cal-term" title={w.kala[k].text}>{th ? S.KALA_TH[k] : w.kala[k].en}</span>
               ))}
@@ -187,6 +192,9 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
   const pc = THAI_CAL[lang]
   const { MONTHS, WEEK } = names(lang)
   const r = d.rules
+  const [region] = useThaiRegion()
+  const isan = region === 'isan' ? isanDay(d.date) : null
+  const rhyme = moonRhyme(d.date)
   const nak = S.moonNakshatras(d.date)
   const changes = S.signChanges(d.date)
   const yams = yamAttakan(d.date)
@@ -211,6 +219,11 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
         <p>
           {lunarEn(d.lunar)} <span className="cal-term">{d.lunar.label}</span>
           {d.lunar.holyDay && <> · <b>a Buddhist holy day</b> <span className="cal-term">วันพระ</span></>}
+        </p>
+      )}
+      {isan && (
+        <p className="small">
+          {ISAN_WORDS[lang].day[isan]} <span className="cal-term">{ISAN_WORDS[lang].term[isan]}</span>
         </p>
       )}
       {kalaClash(r.kala) && (
@@ -274,6 +287,11 @@ export function ThaiDayDetail({ d, mePlanet, lang }: { d: ThaiDay; mePlanet?: Da
       <Tech art={pc.art}>
         <p>{th ? `จ.ศ. ${d.lunar.cs} ปี${S.yearAnimal(d.date).th}` : `Thai minor era (จ.ศ.) ${d.lunar.cs}, ปี${S.yearAnimal(d.date).th}`}</p>
         {r.bad.length > 0 && <p>{th ? `ดิถีร้ายตามตำรา ${r.bad.join(', ')}` : `Unlucky lunar-day names by the textbook: ${r.bad.join(', ')}.`}</p>}
+        {rhyme.picture && (
+          <p>
+            {pick(W).rhyme}: {tr(rhyme.picture, lang)} {rhyme.old && <span className="cal-term">{rhyme.old}</span>}
+          </p>
+        )}
         {r.mahasunMonth && <p>{pick(W).forThisLunarMonth}</p>}
         <p>{pick(W).moonMansion}</p>
         <ul className="small">

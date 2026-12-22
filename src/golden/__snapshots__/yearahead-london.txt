@@ -636,7 +636,7 @@
         "year": 2027
       },
       "term": "Solar return: the Sun is back where it was when you were born on 3 Nov 2027 at 21:43, Bangkok time",
-      "text": "A new year of your life starts. A good day to set your aims for the months ahead.",
+      "text": "A new year of your life starts. The main theme from today: joy and affection.",
       "title": "Your birthday",
       "tone": "neutral"
     },
@@ -1464,7 +1464,7 @@
         {
           "art": "western",
           "term": "Saturn conjunction your Moon, Jupiter sextile your Mars and Pluto opposition your rising sign, plus 3 lighter contacts (transits)",
-          "text": "A time of hard work and responsibility is touching your feelings, and you may notice it more as the weeks go by. A time of growth and luck is gently helping your drive, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. Plus 3 smaller influences. You may feel it most around 16 Apr. What to do: finish what you have promised before you take on more.",
+          "text": "A time of hard work and responsibility is touching your feelings, and you may notice it more as the weeks go by. A time of growth and luck is gently helping your drive, but it is already easing off. A time of deep change is testing, often through other people, your first impression, and you may notice it more as the weeks go by. Plus 3 smaller influences. You may feel it most around 16 Apr. This touches the planet of your year, so you may notice it more. What to do: finish what you have promised before you take on more.",
           "title": "Mostly about your feelings, drive and first impression",
           "tone": "mixed",
           "topics": {
@@ -2790,7 +2790,85 @@
   "opts": {
     "own": null,
     "timeKnown": true
-  }
+  },
+  "years": [
+    {
+      "art": "western",
+      "from": {
+        "day": 3,
+        "month": 11,
+        "year": 2026
+      },
+      "heading": "What this birthday year is about",
+      "intro": "In this old method, each year from birthday to birthday has one main theme and one planet that goes with it.",
+      "notes": [
+        "Everyone your age has the same theme. The planet is what makes it yours.",
+        "This isn’t counted in the marks on the months."
+      ],
+      "rows": [
+        {
+          "name": "Planet of the year: Mars",
+          "term": "Lord of the year (annual profections), Western astrology: Scorpio",
+          "text": "You have drive. Take on one hard job and finish it. Give yourself time before you answer or decide."
+        },
+        {
+          "name": "This comes into it too",
+          "text": "The people around you and learning"
+        },
+        {
+          "name": "The Sun was in this area too when you were born",
+          "text": "This area is in full view."
+        },
+        {
+          "name": "Venus was in this area too when you were born",
+          "text": "It brings warmth and agreement."
+        }
+      ],
+      "summary": "Home: where you live, the people you call family, and where you come from.",
+      "title": "home",
+      "to": {
+        "day": 2,
+        "month": 11,
+        "year": 2027
+      }
+    },
+    {
+      "art": "western",
+      "from": {
+        "day": 3,
+        "month": 11,
+        "year": 2027
+      },
+      "heading": "What this birthday year is about",
+      "intro": "In this old method, each year from birthday to birthday has one main theme and one planet that goes with it.",
+      "notes": [
+        "Everyone your age has the same theme. The planet is what makes it yours.",
+        "This isn’t counted in the marks on the months."
+      ],
+      "rows": [
+        {
+          "name": "Planet of the year: Jupiter",
+          "term": "Lord of the year (annual profections), Western astrology: Sagittarius",
+          "text": "Doors open. Ask, apply, teach, be generous. Money can slip away in small amounts. Check what you spend, and promise only what you can keep."
+        },
+        {
+          "name": "This comes into it too",
+          "text": "Travel and study"
+        },
+        {
+          "name": "Saturn was in this area too when you were born",
+          "text": "Steady effort counts, and what you build can last."
+        }
+      ],
+      "summary": "Joy: affection, play, the children in your life if there are any, and good things you finish or give.",
+      "title": "joy and affection",
+      "to": {
+        "day": 2,
+        "month": 11,
+        "year": 2028
+      }
+    }
+  ]
 }
 
 ==================== th ====================
@@ -3430,7 +3508,7 @@
         "year": 2027
       },
       "term": "ดาวอาทิตย์กลับมาอยู่ตรงที่เคยอยู่ตอนคุณเกิด วันที่ 3 พ.ย. 2570 เวลา 21:43 น. ตามเวลาไทย",
-      "text": "ปีใหม่ของชีวิตคุณเริ่มขึ้น เป็นวันที่ดีสำหรับตั้งเป้าของปีข้างหน้า",
+      "text": "ปีใหม่ของชีวิตคุณเริ่มขึ้น เรื่องเด่นตั้งแต่วันนี้คือความสุขและความรัก",
       "title": "วันเกิดของคุณ",
       "tone": "neutral"
     },
@@ -4258,7 +4336,7 @@
         {
           "art": "western",
           "term": "ดาวเสาร์จรกุมดาวจันทร์ของคุณ ดาวพฤหัสบดีจรทำมุมโยคกับดาวอังคารของคุณ และดาวพลูโตจรเล็งลัคนาของคุณ และมุมที่เบากว่านี้อีก 3 มุม (ดาวจร)",
-          "text": "ช่วงงานหนักและความรับผิดชอบ ส่งผลกับเรื่องความรู้สึกของคุณโดยตรง และจะเห็นชัดขึ้นเรื่อยๆ ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องความมุ่งมั่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ และยังมีเรื่องเล็กกว่านี้อีก 3 เรื่อง น่าจะรู้สึกชัดสุดราววันที่ 16 เมษายน สิ่งที่ควรทำ: ทำเรื่องที่รับปากไว้ให้เสร็จก่อน ค่อยรับเรื่องใหม่",
+          "text": "ช่วงงานหนักและความรับผิดชอบ ส่งผลกับเรื่องความรู้สึกของคุณโดยตรง และจะเห็นชัดขึ้นเรื่อยๆ ช่วงเติบโตและมีโชค มีโอกาสดีๆ เรื่องความมุ่งมั่น แต่ใกล้ผ่านไปแล้ว ช่วงเปลี่ยนแปลงครั้งใหญ่ มีเรื่องให้คิดเกี่ยวกับความประทับใจแรกของคุณ มักมาจากคนรอบตัว และจะเห็นชัดขึ้นเรื่อยๆ และยังมีเรื่องเล็กกว่านี้อีก 3 เรื่อง น่าจะรู้สึกชัดสุดราววันที่ 16 เมษายน เรื่องนี้เกี่ยวกับดาวเด่นของปีนี้ด้วย จึงอาจรู้สึกชัดกว่าเรื่องอื่น สิ่งที่ควรทำ: ทำเรื่องที่รับปากไว้ให้เสร็จก่อน ค่อยรับเรื่องใหม่",
           "title": "เรื่องที่เด่น: ความรู้สึก ความมุ่งมั่น และความประทับใจแรก",
           "tone": "mixed",
           "topics": {
@@ -5584,5 +5662,83 @@
   "opts": {
     "own": null,
     "timeKnown": true
-  }
+  },
+  "years": [
+    {
+      "art": "western",
+      "from": {
+        "day": 3,
+        "month": 11,
+        "year": 2026
+      },
+      "heading": "ปีนี้เรื่องไหนเด่น",
+      "intro": "วิธีดูดวงแบบเก่านี้นับปีจากวันเกิดถึงวันเกิด แต่ละปีมีเรื่องเด่นหนึ่งเรื่อง และมีดาวหนึ่งดวงที่คู่กัน",
+      "notes": [
+        "คนอายุเท่ากันมีเรื่องเด่นของปีเหมือนกัน ต่างกันที่ดาวของแต่ละคน",
+        "ส่วนนี้ไม่ได้นับรวมในผลของแต่ละเดือน"
+      ],
+      "rows": [
+        {
+          "name": "ดาวเด่นของปี: ดาวอังคาร",
+          "term": "ดาวเจ้าเรือนของปี นับเรือนตามอายุ แบบโหราศาสตร์ตะวันตก: ราศีพิจิก",
+          "text": "มีแรงทำเรื่องยาก เลือกมาหนึ่งเรื่องแล้วทำให้จบ ก่อนตอบหรือตัดสินใจ ให้เวลาตัวเองคิดก่อน"
+        },
+        {
+          "name": "อีกเรื่องที่เกี่ยวด้วย",
+          "text": "คนรอบตัวและการเรียนรู้"
+        },
+        {
+          "name": "ตอนคุณเกิด ดาวอาทิตย์ก็อยู่ในเรื่องนี้ด้วย",
+          "text": "เรื่องนี้จะเด่นจนใครๆ ก็เห็น"
+        },
+        {
+          "name": "ตอนคุณเกิด ดาวศุกร์ก็อยู่ในเรื่องนี้ด้วย",
+          "text": "เรื่องนี้จะอบอุ่นและตกลงกันได้ง่าย"
+        }
+      ],
+      "summary": "เรื่องบ้าน ที่ที่อยู่ตอนนี้ คนที่นับเป็นครอบครัว และที่ที่จากมา",
+      "title": "บ้าน",
+      "to": {
+        "day": 2,
+        "month": 11,
+        "year": 2027
+      }
+    },
+    {
+      "art": "western",
+      "from": {
+        "day": 3,
+        "month": 11,
+        "year": 2027
+      },
+      "heading": "ปีนี้เรื่องไหนเด่น",
+      "intro": "วิธีดูดวงแบบเก่านี้นับปีจากวันเกิดถึงวันเกิด แต่ละปีมีเรื่องเด่นหนึ่งเรื่อง และมีดาวหนึ่งดวงที่คู่กัน",
+      "notes": [
+        "คนอายุเท่ากันมีเรื่องเด่นของปีเหมือนกัน ต่างกันที่ดาวของแต่ละคน",
+        "ส่วนนี้ไม่ได้นับรวมในผลของแต่ละเดือน"
+      ],
+      "rows": [
+        {
+          "name": "ดาวเด่นของปี: ดาวพฤหัสบดี",
+          "term": "ดาวเจ้าเรือนของปี นับเรือนตามอายุ แบบโหราศาสตร์ตะวันตก: ราศีธนู",
+          "text": "มีคนเปิดทางให้ อยากได้อะไรก็ลองขอ ลองสมัคร และแบ่งปันให้คนอื่นด้วย เงินอาจออกทีละนิดโดยไม่ทันรู้ตัว คอยดูรายจ่าย และรับปากเฉพาะเรื่องที่ทำได้จริง"
+        },
+        {
+          "name": "อีกเรื่องที่เกี่ยวด้วย",
+          "text": "การเดินทางและการเรียน"
+        },
+        {
+          "name": "ตอนคุณเกิด ดาวเสาร์ก็อยู่ในเรื่องนี้ด้วย",
+          "text": "ทำสม่ำเสมอจะเห็นผล และสิ่งที่สร้างไว้อยู่ได้นาน"
+        }
+      ],
+      "summary": "เรื่องที่ทำแล้วมีความสุข ความรัก การเล่นสนุก เด็กๆ รอบตัวถ้ามี และเรื่องดีๆ ที่ทำสำเร็จหรือให้คนอื่น",
+      "title": "ความสุขและความรัก",
+      "to": {
+        "day": 2,
+        "month": 11,
+        "year": 2028
+      }
+    }
+  ]
 }

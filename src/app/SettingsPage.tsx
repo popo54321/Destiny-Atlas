@@ -2,6 +2,8 @@
 // (the same choices as the header's pill) and the "App and updates" card.
 import { LANGS, pick, useLang } from '../i18n/lang.ts'
 import { eraYear, useYears } from '../i18n/years.ts'
+import { useLens } from '../shared/lens/lens.ts'
+import { RegionCard } from '../shared/thaiRegion/RegionChoice.tsx'
 import { LensChoices } from '../shared/lens/LensSwitch.tsx'
 import { LENS_WORDS } from '../shared/lens/words.ts'
 import AppCard from '../install/AppCard.tsx'
@@ -9,6 +11,7 @@ import { APP_WORDS } from './words.ts'
 
 export default function SettingsPage() {
   const [lang, setLang] = useLang()
+  const lens = useLens()
   const [years, setYears] = useYears()
   const w = pick(APP_WORDS, lang)
   const lw = pick(LENS_WORDS, lang)
@@ -43,6 +46,7 @@ export default function SettingsPage() {
         <p className="small muted">{lw.panelHelp}</p>
         <LensChoices lang={lang} />
       </section>
+      {lens.has('thai') && <RegionCard lang={lang} />}
       <AppCard />
     </div>
   )

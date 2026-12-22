@@ -8,6 +8,8 @@ import type { MatchPlainWords } from '../../match/plainView.types.ts'
 import type { MatchTopic } from '../../core/agree/types.ts'
 import { finish, good, hard, note, on, say, type ArtMatch, type MatchPerson, type MatchPoint } from '../../match/types.ts'
 import type { Purpose } from '../../match/kinds.ts'
+import { safeOr } from '../../core/text/index.ts'
+import { birthYears } from './birthYears.ts'
 import { thaiChart, S } from './thai.ts'
 import type { SignKind, TaksaPlace } from './matchWords.ts'
 
@@ -84,5 +86,6 @@ export function thaiMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang
     const mb = tb.planets.find((p) => p.key === 'moon')!.sign
     points.push(signPoint(words.moonSigns, a, ma, b, mb, words, pw, false))
   }
-  return finish({ art: 'thai', name: words.artName.thai, native: 'ดวงคู่', method: words.method.thai, points, purpose }, words)
+  const years = purpose === 'love' ? safeOr(() => birthYears({ animal: ta.animal, birth: a.birth }, { animal: tb.animal, birth: b.birth }, lang), undefined) : undefined
+  return finish({ ...(years ? { years } : {}), art: 'thai', name: words.artName.thai, native: 'ดวงคู่', method: words.method.thai, points, purpose }, words)
 }

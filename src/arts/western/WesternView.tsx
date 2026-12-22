@@ -5,7 +5,7 @@ import { POINT_GLYPH, SIGN_GLYPH, type HouseSystem, type Sign } from '../../astr
 import { westernText } from './text.ts'
 import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
-import { westernChart, type WesternChart } from './western.ts'
+import { westernFromChart, type WesternChart } from './western.ts'
 import { westernReading } from './reading.ts'
 import Wheel from './Wheel.tsx'
 import CopyText from '../../systems/CopyText.tsx'
@@ -20,10 +20,7 @@ import { WESTERN_VIEW_WORDS as W } from './viewWords.ts'
 
 export default function WesternView({ chart: base, name }: { chart: ChartResult; name?: string }) {
   const [hs, setHs] = useState<HouseSystem>(() => (read(KEYS.westernHouses) as HouseSystem) || 'placidus')
-  const chart = useMemo(
-    () => westernChart(base.utcMillis, { timeKnown: !!base.input.time, latitude: base.input.latitude, longitude: base.input.longitude, houseSystem: hs }),
-    [base, hs],
-  )
+  const chart = useMemo(() => westernFromChart(base, hs), [base, hs])
   const [lang] = useLang()
   const w = pickWords(WESTERN_WORDS, lang)
   const reading = useMemo(() => westernReading(chart, undefined, lang), [chart, lang])

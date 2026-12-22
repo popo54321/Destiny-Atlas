@@ -17,6 +17,9 @@ import type { Place } from '../../chart/engine/places.ts'
 import type { GdPerson } from '../../calendar/gooddays/person.ts'
 import { findDays, rankDays, type DayResult } from '../../calendar/gooddays/finder.ts'
 import { ART_ORDER, type DayCtx } from '../../calendar/gooddays/types.ts'
+import { useThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
+import { RegionFold } from '../../shared/thaiRegion/RegionChoice.tsx'
+import { ISAN_PURPOSES } from '../../arts/thaiRules.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { TraditionPicker } from '../../shared/agree/AgreeBlock.tsx'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
@@ -111,12 +114,15 @@ export default function GoodDaysView() {
   const two = useMemo(() => (person && personB ? { a: person, b: personB } : null), [person, personB])
   const names = { a: personLabel(chart.person, people.people.indexOf(chart.person), lang), b: second ? personLabel(second, people.people.indexOf(second), lang) : '' }
   const p2 = pickWords(PAIR_WORDS, lang)
+  // The region changes the Thai day rules (ROADMAP J66), so the search is read again when it does.
+  const [region] = useThaiRegion()
   const [hideSplit, setHideSplit] = useState(false)
 
   /** The search read for a person: all its days, or `n` of them starting `skip` days in. */
   const read = useCallback((forWhom: GdPerson | null, skip = 0, n = span) => {
     const [y, m, d] = from.split('-').map(Number)
     if (!y || !m || !d) return []
+    void region // thaiDay reads the setting itself
     return findDays(chosenArts(art, wide, lensId), {
       purpose,
       from: addDays({ year: y, month: m, day: d }, skip),
@@ -130,7 +136,7 @@ export default function GoodDaysView() {
       plain: true,
       own,
     })
-  }, [art, wide, lensId, purpose, from, span, when, daytime, place, lang, own])
+  }, [art, wide, lensId, purpose, from, span, when, daytime, place, lang, own, region])
   const results = useMemo(() => (two ? [] : read(person)), [read, person, two])
   // Two people are twice the work, so their days are read in slices and the page stays free.
   const forPair = usePairDays(two, read, span)
@@ -292,6 +298,7 @@ export default function GoodDaysView() {
           {shareCard && <SharePicture name="holy-moo-good-days" card={() => shareCard} people={useChart && who ? [cardPerson(who.person, who.index, lang)] : []} />}
         </>
       )}
+      {arts.includes('thai') && ISAN_PURPOSES.includes(purpose.id) && <RegionFold lang={lang} />}
       {WEDDING.has(purpose.id) && <WeddingCustoms arts={arts} lang={lang} />}
       <Fold main className="gd-every" title={w.everyDay} note={w.everyDayNote} openTitle={w.hideEveryDay}>
         {!wide && <ArtMethods arts={arts} lang={lang} />}

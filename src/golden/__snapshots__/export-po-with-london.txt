@@ -34,7 +34,7 @@ Included for compatibility questions: birth details, profiles and periods below.
 - Korean Saju 사주팔자 with the Korean almanac 만세력: Mainstream 자평 school: 지장간 by 월률분야 days; 용신 by 억부, with 조후 (궁통보감) deciding only when a 亥子丑 month chart holds under 10% Fire or a 巳午未 month chart under 10% Water; 12신살 from the year and day branch; 삼재 counted from 입춘; Korean lunar dates computed in KST; 손 없는 날 on lunar days ending in 9 or 0.
 - Thai astrology โหราศาสตร์ไทย with the Thai calendar ปฏิทินไทย: Thai traditional astronomy (สุริยยาตร์, sidereal) as the suriyayatra library codes it; day rules (กาลโยค, ดิถี, bans, อัคนิโรธ, เรียงหมอน) from the standard textbook of Luang Wisan Darunkorn; ทักษา from the birth weekday, Wednesday after 18:00 counting as Rahu; มหาทักษา in 360-day years.
 - Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग: Parashari Jyotish: Lahiri ayanamsa, mean nodes, whole-sign houses, Vimshottari dasha with a 365.25-day year; panchang days run from sunrise to sunrise with the limbs read at sunrise; amanta lunar months (new moon to new moon); Ekadashi by the sunrise (Smarta) rule.
-- Western astrology: Tropical zodiac; Placidus houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points.
+- Western astrology: Tropical zodiac; Placidus houses; traditional and modern rulers; the Moon is void of course from its last Ptolemaic aspect (conjunction, sextile, square, trine or opposition) to any body from the Sun to Pluto until it leaves the sign; transits listed are Jupiter to Pluto and the North Node within 0.25° of your natal points. Annual profections (one sign for each birthday, from the rising sign) and lots use whole-sign houses, whatever the choice above.
 - Numerology: Pythagorean numerology by Hans Decoz's method: month, day and year reduced separately; masters 11, 22 and 33 kept; karmic debts 13, 14, 16 and 19; the Personal Year runs 1 January to 31 December; Chaldean numbers by Cheiro's table; Thai เลขศาสตร์ by the common letter table.
 
 
@@ -416,6 +416,14 @@ Born 15 Apr 1994, ศุกร์ (Friday), ขึ้น 5 ค่ำ เดื�
 - มหาทักษา on 2026-12-15: ruling Moon จันทร์ 2021-04-15 to 2036-04-15, within it Saturn เสาร์ 2026-11-04 to 2028-03-25
 - ทักษาจร for running age 33: the count lands on Mercury พุธ; places this year: บริวาร Mercury, อายุ Saturn, เดช Jupiter, ศรี Rahu, มูละ Venus, อุตสาหะ Sun, มนตรี Moon, กาลกิณี Mars
 - กาลโยค for CS 1388 (from 2026-12-15 in this range): วันธงชัย Victory day = Mon, วันอธิบดี Lordship day = Sat, วันอุบาทว์ Misfortune day = Sun, วันโลกาวินาศ Ruin day = Mon
+- ยามอุบากอง, good times to set out, the same every week and not counted in any grade. Each weekday runs from 06:00 to 06:00. Its five marks below are for 06:00–08:24, 08:24–10:48, 10:48–13:12, 13:12–15:36 and 15:36–18:00, and again in the same order for 18:00–20:24, 20:24–22:48, 22:48–01:12, 01:12–03:36 and 03:36–06:00
+- ยามอุบากอง Sun: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Mon: wait if you can, best, skip if you can, ordinary, good
+- ยามอุบากอง Tue: good, wait if you can, best, skip if you can, ordinary
+- ยามอุบากอง Wed: ordinary, good, wait if you can, best, skip if you can
+- ยามอุบากอง Thu: skip if you can, ordinary, good, wait if you can, best
+- ยามอุบากอง Fri: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Sat: wait if you can, best, skip if you can, ordinary, good
 
 ### Profile chart data (London 1987)
 
@@ -441,6 +449,14 @@ Born 3 Nov 1987, อังคาร (Tuesday), ขึ้น 13 ค่ำ เด�
 - มหาทักษา on 2026-12-15: ruling Jupiter พฤหัสบดี 2022-11-03 to 2041-11-03, within it Rahu ราหู 2026-03-06 to 2028-04-16
 - ทักษาจร for running age 40: the count lands on Jupiter พฤหัสบดี; places this year: บริวาร Jupiter, อายุ Rahu, เดช Venus, ศรี Sun, มูละ Moon, อุตสาหะ Mars, มนตรี Mercury, กาลกิณี Saturn
 - กาลโยค for CS 1388 (from 2026-12-15 in this range): วันธงชัย Victory day = Mon, วันอธิบดี Lordship day = Sat, วันอุบาทว์ Misfortune day = Sun, วันโลกาวินาศ Ruin day = Mon
+- ยามอุบากอง, good times to set out, the same every week and not counted in any grade. Each weekday runs from 06:00 to 06:00. Its five marks below are for 06:00–08:24, 08:24–10:48, 10:48–13:12, 13:12–15:36 and 15:36–18:00, and again in the same order for 18:00–20:24, 20:24–22:48, 22:48–01:12, 01:12–03:36 and 03:36–06:00
+- ยามอุบากอง Sun: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Mon: wait if you can, best, skip if you can, ordinary, good
+- ยามอุบากอง Tue: good, wait if you can, best, skip if you can, ordinary
+- ยามอุบากอง Wed: ordinary, good, wait if you can, best, skip if you can
+- ยามอุบากอง Thu: skip if you can, ordinary, good, wait if you can, best
+- ยามอุบากอง Fri: best, skip if you can, ordinary, good, wait if you can
+- ยามอุบากอง Sat: wait if you can, best, skip if you can, ordinary, good
 
 ## Vedic astrology ज्योतिष with the Hindu panchang पञ्चाङ्ग
 
@@ -531,10 +547,13 @@ Pluto: 27°32′ Scorpio R, house 6, domicile
 North Node: 25°35′ Scorpio, house 6
 Lilith: 0°49′ Taurus, house 11
 House cusps: 1 18° Gem, 2 13° Can, 3 10° Leo, 4 9° Vir, 5 12° Lib, 6 16° Sco, 7 18° Sag, 8 13° Cap, 9 10° Aqu, 10 9° Pis, 11 12° Ari, 12 16° Tau
+Born by day: Jupiter in Scorpio (whole-sign house 6) helps most easily, Mars in Aries (whole-sign house 11) teaches patience
+Part of Fortune: 2°37′ Leo, whole-sign house 3; Lot of Spirit: 3°52′ Taurus, whole-sign house 12
 Aspects: Moon Sextile Mercury (0.08°); Moon Square Midheaven (0.45°); Moon Square Saturn (0.51°); Uranus Sextile North Node (0.66°); Sun Quincunx North Node (0.68°); Saturn Conjunction Midheaven (0.95°); Uranus Sextile Pluto (1.3°); Sun Square Uranus (1.33°); Sun Square Neptune (1.58°); Jupiter Trine Midheaven (1.95°); Pluto Conjunction North Node (1.96°); Neptune Sextile North Node (2.26°); Mercury Quincunx Jupiter (2.32°); Moon Quincunx Jupiter (2.4°); Sun Quincunx Pluto (2.64°); Mars Trine Pluto (2.74°); Jupiter Trine Saturn (2.91°); Uranus Conjunction Neptune (2.92°); Mars Sextile Uranus (4.04°); Neptune Sextile Pluto (4.22°); Venus Opposition Jupiter (4.68°); Sun Sextile Ascendant (6.66°); Venus Trine Neptune (6.96°); Moon Conjunction Ascendant (8.96°)
 
 ### Periods in this range (Po)
 
+- Birthday year 2026-04-15 to 2027-04-14, age 32: whole-sign house 9, Aquarius; lord of the year Saturn, born in Pisces (whole-sign house 10)
 - Slow planets on 2026-12-15: Jupiter 27°01′ Leo R, Saturn 7°57′ Aries, Uranus 2°53′ Gemini R, Neptune 1°37′ Aries, Pluto 3°53′ Aquarius, North Node 23°44′ Aquarius
 
 ### Profile chart data (London 1987)
@@ -555,10 +574,13 @@ Pluto: 9°57′ Scorpio, house 4, domicile
 North Node: 0°15′ Aries, house 9
 Lilith: 8°33′ Leo, house 1
 House cusps: 1 7° Leo, 2 24° Leo, 3 16° Vir, 4 16° Lib, 5 26° Sco, 6 6° Cap, 7 7° Aqu, 8 24° Aqu, 9 16° Pis, 10 16° Ari, 11 26° Tau, 12 6° Can
+Born by night: Venus in Scorpio (whole-sign house 4) helps most easily
+Part of Fortune: 29°36′ Aquarius, whole-sign house 7; Lot of Spirit: 15°08′ Capricorn, whole-sign house 6
 Aspects: Moon Trine Saturn (0.13°); Venus Trine North Node (0.29°); Mars Opposition Midheaven (0.56°); Sun Conjunction Pluto (1.01°); Lilith Conjunction Ascendant (1.18°); Pluto Square Lilith (1.4°); Neptune Quincunx Ascendant (1.53°); Jupiter Trine Uranus (1.79°); Moon Opposition Mars (1.87°); Mars Sextile Saturn (2°); Mercury Quincunx North Node (2.29°); Sun Square Lilith (2.41°); Moon Conjunction Midheaven (2.43°); Saturn Trine Midheaven (2.56°); Pluto Square Ascendant (2.58°); Neptune Quincunx Lilith (2.71°); Sun Square Ascendant (3.59°); Mercury Sextile Uranus (3.61°); Jupiter Trine Saturn (3.7°); Moon Conjunction Jupiter (3.83°); Neptune Sextile Pluto (4.11°); Sun Sextile Neptune (5.11°); Mercury Opposition Jupiter (5.41°); Saturn Conjunction Uranus (5.49°); Moon Trine Uranus (5.62°); Mars Opposition Jupiter (5.7°); Jupiter Conjunction Midheaven (6.26°); Moon Opposition Mercury (9.23°)
 
 ### Periods in this range (London 1987)
 
+- Birthday year 2026-11-03 to 2027-11-02, age 39: whole-sign house 4, Scorpio; lord of the year Mars, born in Libra (whole-sign house 3); also born in Scorpio: Sun, Venus
 - Slow planets on 2026-12-15: Jupiter 27°01′ Leo R, Saturn 7°57′ Aries, Uranus 2°53′ Gemini R, Neptune 1°37′ Aries, Pluto 3°53′ Aquarius, North Node 23°44′ Aquarius
 
 ## Numerology

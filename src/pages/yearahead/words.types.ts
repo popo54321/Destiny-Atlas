@@ -54,6 +54,13 @@ export interface YearaheadPageWords {
   notRated: string
   /** The year card's line on the next date in the window. */
   nextDate: string
+  /** What an art says its own year is about (the Western year lord): the dates of the first and of a later one. */
+  yearUntil: (date: string) => string
+  yearFrom: (date: string) => string
+  /** Thai astrology names a planet for the same year by another count. */
+  yearTwoCounts: string
+  /** Western without a birth time or place. */
+  yearNeedsTime: string
   /** Under "Month by month". */
   tapMonth: string
 }

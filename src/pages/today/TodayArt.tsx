@@ -4,6 +4,7 @@ import { tr, type Tr, pick } from '../../i18n/lang.ts'
 import { GRADE_WORD } from '../../core/tone/index.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import TodayTimeline from './TodayTimeline.tsx'
+import { DayNotes } from '../gooddays/DayNotes.tsx'
 import TermText from '../gooddays/TermText.tsx'
 import { artDayLine, splitBest } from './plainToday.ts'
 import { artName } from './dayParts.ts'
@@ -61,6 +62,8 @@ export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDa
             </li>
           ))}
         </ul>
+        {/* When to set out has its own card on this page. */}
+        <DayNotes notes={a.notes?.filter((n) => n.kind !== 'setout')} full />
       </div>
     </div>
   )

@@ -9,6 +9,7 @@ import { allAgree, combineRow, DAY_TOPICS, hasPurpose, overall, purposeBoost, pu
 import { isoOf } from '../../core/time/index.ts'
 import { purposeById, type Purpose } from '../purposes.ts'
 import type { GdPerson } from './person.ts'
+import { getThaiRegion } from '../../shared/thaiRegion/thaiRegion.ts'
 import type { ArtDay, DayCtx, Grade } from './types.ts'
 
 /** An art's grade on the −2 to +2 scale. A ban is −2 and a firm don't. */
@@ -66,7 +67,7 @@ const runs = new WeakMap<object, Map<string, ArtDay | null>>()
 export function run(art: ArtId, ctx: DayCtx, purpose: Purpose): ArtDay | null {
   let m = runs.get(ctx.person ?? NOBODY)
   if (!m) runs.set(ctx.person ?? NOBODY, (m = new Map()))
-  const key = `${art}|${ctx.iso}|${purpose.id}|${ctx.place.timeZone}|${ctx.place.latitude}|${ctx.daytimeOnly}|${ctx.lang ?? 'en'}|${!!ctx.plain}`
+  const key = `${art}|${ctx.iso}|${purpose.id}|${ctx.place.timeZone}|${ctx.place.latitude}|${ctx.daytimeOnly}|${ctx.lang ?? 'en'}|${!!ctx.plain}|${getThaiRegion()}`
   if (m.has(key)) return m.get(key)!
   if (m.size > 20_000) m.clear()
   let out: ArtDay | null

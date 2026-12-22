@@ -11,7 +11,7 @@ import { westernExport } from './export.ts'
 import { westernDay } from './goodDays.ts'
 import { westernPerson } from './lucky.ts'
 import { westernMatch } from './match.ts'
-import { yearEvents, yearMonth } from './yearAhead.ts'
+import { yearEvents, yearMonth, yearThemes } from './yearAhead.ts'
 import { westernTopics } from './topics.ts'
 
 export const western: ArtModule = {
@@ -20,9 +20,9 @@ export const western: ArtModule = {
   goodDays: westernDay,
   match: { read: (a, b, purpose, { lang }) => westernMatch(a, b, purpose, lang), skip: 'unread' },
   export: westernExport,
-  exportSize: { perDay: 230, profile: 1700 },
+  exportSize: { perDay: 230, profile: 1950 },
   lucky: { person: westernPerson },
-  yearAhead: { month: yearMonth, keyDates: yearEvents },
+  yearAhead: { month: yearMonth, keyDates: yearEvents, year: yearThemes },
   topics: westernTopics,
   article: { en: articleEn, th: articleTh },
 }

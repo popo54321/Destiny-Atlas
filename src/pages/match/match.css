@@ -75,3 +75,7 @@
 .mt-art p.mt-tip { margin: 0.4rem 0 0; }
 .mt-days { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.6rem 0; }
 .mt-days .btn { min-height: 2.75rem; display: inline-flex; align-items: center; }
+
+/* A couple by birth year (ROADMAP J66). */
+[aria-live] > .mt-years-pair { margin-top: 0.9rem; }
+.mt-years-pair, .mt-art section > p.small, .mt-years p.small { margin: 0.2rem 0; }
