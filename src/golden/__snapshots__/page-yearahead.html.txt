@@ -48,12 +48,12 @@
 <span class="ya-month-name">
 <b>December 2026</b> <span class="ya-tone good">Good</span>
 </span>
-<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not a day for money and study.</span>
+<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not a day for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -223,12 +223,12 @@
 <span class="ya-month-name">
 <b>January 2027</b> <span class="ya-tone hard">Hard</span>
 </span>
-<span class="ya-month-line small">Not a day for work, money, love, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">1 of 7 say good, 3 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not a day for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -725,12 +725,12 @@
 <span class="ya-month-name">
 <b>April 2027</b> <span class="ya-tone good">Good</span>
 </span>
-<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not a day for money and study.</span>
+<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not a day for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -1063,12 +1063,12 @@
 <span class="ya-month-name">
 <b>June 2027</b> <span class="ya-tone mixed">Mixed</span>
 </span>
-<span class="ya-month-line small">Good for love, health, travel and study; not a day for work and money.</span>
+<span class="ya-month-line small">Good for love, health, travel and study; not good for work and money.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 4 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not a day for work and money.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not good for work and money.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -1234,12 +1234,12 @@
 <span class="ya-month-name">
 <b>July 2027</b> <span class="ya-tone hard">Hard</span>
 </span>
-<span class="ya-month-line small">Not a day for work, money, love, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">0 of 7 say good, 4 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not a day for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -1406,12 +1406,12 @@
 <span class="ya-month-name">
 <b>August 2027</b> <span class="ya-tone mixed">Mixed</span>
 </span>
-<span class="ya-month-line small">Good for work and travel; unclear for study; not a day for money, love, health and home and family.</span>
+<span class="ya-month-line small">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span>
 </summary>
 <p class="small muted ya-count">1 of 7 say good, 2 hard</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
-<span class="agree-badge split">Split</span> <span class="agree-sentence">Good for work and travel; unclear for study; not a day for money, love, health and home and family.</span> </p>
+<span class="agree-badge split">Split</span> <span class="agree-sentence">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span> </p>
 <div class="agree-split-note small">
 <p>Japanese and Western say yes; Korean and Chinese say no.</p>
 <ul class="agree-sides">
@@ -1591,12 +1591,12 @@
 <span class="ya-month-name">
 <b>September 2027</b> <span class="ya-tone mixed">Mixed</span>
 </span>
-<span class="ya-month-line small">Good for love and travel; unclear for work and money; not a day for health, study and home and family.</span>
+<span class="ya-month-line small">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 3 hard</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
-<span class="agree-badge split">Split</span> <span class="agree-sentence">Good for love and travel; unclear for work and money; not a day for health, study and home and family.</span> </p>
+<span class="agree-badge split">Split</span> <span class="agree-sentence">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span> </p>
 <div class="agree-split-note small">
 <p>Japanese says yes; Korean says no.</p>
 <ul class="agree-sides">
@@ -1778,12 +1778,12 @@
 <span class="ya-month-name">
 <b>October 2027</b> <span class="ya-tone hard">Hard</span>
 </span>
-<span class="ya-month-line small">Unclear for love; not a day for work, money, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Unclear for love; not good for work, money, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">0 of 7 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Unclear for love; not a day for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -2333,12 +2333,12 @@
 <span class="ya-month-name">
 <b>December 2026</b> <span class="ya-tone good">ดี</span>
 </span>
-<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not a day for money and study.</span>
+<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 1 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not a day for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -2508,12 +2508,12 @@
 <span class="ya-month-name">
 <b>January 2027</b> <span class="ya-tone hard">หนัก</span>
 </span>
-<span class="ya-month-line small">Not a day for work, money, love, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">1 of 7 say good, 3 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not a day for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3010,12 +3010,12 @@
 <span class="ya-month-name">
 <b>April 2027</b> <span class="ya-tone good">ดี</span>
 </span>
-<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not a day for money and study.</span>
+<span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not a day for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
@@ -3348,12 +3348,12 @@
 <span class="ya-month-name">
 <b>June 2027</b> <span class="ya-tone mixed">กลาง ๆ</span>
 </span>
-<span class="ya-month-line small">Good for love, health, travel and study; not a day for work and money.</span>
+<span class="ya-month-line small">Good for love, health, travel and study; not good for work and money.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 4 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not a day for work and money.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not good for work and money.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3519,12 +3519,12 @@
 <span class="ya-month-name">
 <b>July 2027</b> <span class="ya-tone hard">หนัก</span>
 </span>
-<span class="ya-month-line small">Not a day for work, money, love, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">0 of 7 say good, 4 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not a day for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3691,12 +3691,12 @@
 <span class="ya-month-name">
 <b>August 2027</b> <span class="ya-tone mixed">กลาง ๆ</span>
 </span>
-<span class="ya-month-line small">Good for work and travel; unclear for study; not a day for money, love, health and home and family.</span>
+<span class="ya-month-line small">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span>
 </summary>
 <p class="small muted ya-count">1 of 7 say good, 2 hard</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
-<span class="agree-badge split">Split</span> <span class="agree-sentence">Good for work and travel; unclear for study; not a day for money, love, health and home and family.</span> </p>
+<span class="agree-badge split">Split</span> <span class="agree-sentence">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span> </p>
 <div class="agree-split-note small">
 <p>Japanese and Western say yes; Korean and Chinese say no.</p>
 <ul class="agree-sides">
@@ -3876,12 +3876,12 @@
 <span class="ya-month-name">
 <b>September 2027</b> <span class="ya-tone mixed">กลาง ๆ</span>
 </span>
-<span class="ya-month-line small">Good for love and travel; unclear for work and money; not a day for health, study and home and family.</span>
+<span class="ya-month-line small">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">2 of 7 say good, 3 hard</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
-<span class="agree-badge split">Split</span> <span class="agree-sentence">Good for love and travel; unclear for work and money; not a day for health, study and home and family.</span> </p>
+<span class="agree-badge split">Split</span> <span class="agree-sentence">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span> </p>
 <div class="agree-split-note small">
 <p>Japanese says yes; Korean says no.</p>
 <ul class="agree-sides">
@@ -4063,12 +4063,12 @@
 <span class="ya-month-name">
 <b>October 2027</b> <span class="ya-tone hard">หนัก</span>
 </span>
-<span class="ya-month-line small">Unclear for love; not a day for work, money, health, travel, study and home and family.</span>
+<span class="ya-month-line small">Unclear for love; not good for work, money, health, travel, study and home and family.</span>
 </summary>
 <p class="small muted ya-count">0 of 7 say good, 2 hard</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Unclear for love; not a day for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">

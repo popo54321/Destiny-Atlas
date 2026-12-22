@@ -19,7 +19,7 @@
 .yd-every > summary { display: list-item; min-height: 2.75rem; padding: 0.6rem 0; cursor: pointer; }
 .next-good { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem; margin-top: 0.3rem; }
 .next-good-day { font-weight: 600; min-width: 0; flex: 0 1 auto; }
-.next-good-btn { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.next-good-btn { flex: 0 0 auto; max-width: 100%; display: inline-flex; align-items: center; min-height: 2.75rem; }
 /* On a phone the label column narrows, and the button to more good days takes the row's width
    instead of sticking out of the card. */
 @media (max-width: 480px) {

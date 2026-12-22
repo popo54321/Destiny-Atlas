@@ -5,7 +5,7 @@
 
 /* ---------- Tablets (700 to 1024 px): the phone layout. The cards already fill the width (the
    page is up to 1100 px wide); the More list puts two cards side by side. ---------- */
-.layout-tablet .more-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+:is(.layout-tablet, .layout-computer) .more-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 /* ---------- The computer layout: a sidebar on the left, the page on the right. ---------- */
 .app.layout-computer {
@@ -126,6 +126,10 @@
   .layout-computer :is(main.page-read, main.page-match) .page-body > div:not(.card):not([role]) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > div:not(.card):not([role]):has(> :is(.card, .art-section), > div:not(.card):not([role]) > :is(.card, .art-section)) > :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card)):has(~ :is(:is(div, section, article, aside).card, .art-section):not(header):not(:nth-child(1 of :is(div, section, article, aside).card))) {
     grid-column: auto;
   }
+  /* An art that is open is long: beside a closed one it would leave half the page empty, so it takes
+     the whole width. The last of an odd number does too. */
+  .layout-computer main.page-read .art-section:not(.closed),
+  .layout-computer main.page-read .art-section:nth-child(odd of .art-section):nth-last-child(1 of .art-section) { grid-column: 1 / -1 !important; }
 }
 
 @media print {

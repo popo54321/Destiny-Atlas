@@ -118,7 +118,7 @@ export default function GroupPage({
           <section key={id} id={`art-${id}`} className={`art-section art-theme${open ? '' : ' closed'}`} style={themeStyle(id)} data-art={id}>
             <div className="art-head">
               <h2>
-                {s.name} <span className="native">{s.native.split(' · ')[0]}</span>
+                {s.name} {s.native.split(' · ')[0] !== s.name && <span className="native">{s.native.split(' · ')[0]}</span>}
               </h2>
               <button className="btn secondary art-toggle" aria-expanded={open} aria-controls={`art-body-${id}`} onClick={() => setOpen(id, !open)}>
                 {open ? pick(W).hide : pick(W).readFull}

@@ -11,7 +11,8 @@
 .art-head { flex-wrap: wrap; }
 .art-head h2 { min-width: 0; overflow-wrap: anywhere; }
 .art-toggle { min-height: 2.75rem; }
-.art-section.closed .art-head { padding: 0.6rem 0 0.5rem; }
+/* Only top and bottom: each art keeps its own room at the sides (the Thai corners, the Hindu arch). */
+.art-section.closed .art-head { padding-block: 0.6rem 0.5rem; }
 .together-more { margin-top: 0.4rem; }
 .together-more > summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; margin: 0; }
 .together-jump { min-height: 2.75rem; }

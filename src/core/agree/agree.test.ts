@@ -276,9 +276,9 @@ describe('the overall result with no purpose', () => {
 
 describe('headline sentences', () => {
   it('builds the no-purpose sentence from the topics', () => {
-    expect(EN.fromTopics({ good: ['work', 'money'], split: ['travel'], avoid: ['love'], mixed: [] })).toBe('Good for work and money; unclear for travel; not a day for love.')
+    expect(EN.fromTopics({ good: ['work', 'money'], split: ['travel'], avoid: ['love'], mixed: [] })).toBe('Good for work and money; unclear for travel; not good for love.')
     expect(EN.fromTopics({ good: [], split: [], avoid: [], mixed: ['health'] })).toBe('An ordinary day: nothing stands out.')
-    expect(TH.fromTopics({ good: ['การงาน', 'การเงิน'], split: [], avoid: ['ความรัก'], mixed: [] })).toBe('ดีเรื่องการงานและการเงิน ไม่ใช่วันของความรัก')
+    expect(TH.fromTopics({ good: ['การงาน', 'การเงิน'], split: [], avoid: ['ความรัก'], mixed: [] })).toBe('ดีเรื่องการงานและการเงิน ไม่เหมาะกับความรัก')
   })
 
   it('names the purpose in the sentence', () => {

@@ -1,3 +1,4 @@
+import { shortDate } from '../../i18n/dates.ts'
 import { isoOf, type YMD } from '../../core/time/index.ts'
 import { MAX_YEARS, PRESETS } from '../../export/calendar/range.ts'
 import type { Lang } from '../../i18n/lang.ts'
@@ -37,7 +38,7 @@ export default function TimeFrameFieldset({ opts, update, range, days, noBirthPl
       ) : (
         range && (
           <p className="small">
-            {isoOf(range.from)} {w.to} {isoOf(range.to)}
+            {shortDate(isoOf(range.from))} {w.to} {shortDate(isoOf(range.to))}
           </p>
         )
       )}

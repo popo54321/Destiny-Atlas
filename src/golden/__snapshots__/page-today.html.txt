@@ -14,7 +14,7 @@
 <div class="today-now card grade-excellent">
 <div class="today-day">
 <div class="agree-head">
-<p class="agree-head-line">Today overall:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not a day for home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<p class="agree-head-line">Today overall:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not good for home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 </div>
@@ -1914,7 +1914,7 @@
 <div class="today-now card grade-excellent">
 <div class="today-day">
 <div class="agree-head">
-<p class="agree-head-line">ภาพรวมวันนี้:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not a day for home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<p class="agree-head-line">ภาพรวมวันนี้:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not good for home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 </div>
@@ -3814,7 +3814,7 @@
 <div class="today-now card grade-excellent">
 <div class="today-day">
 <div class="agree-head">
-<p class="agree-head-line">Today overall:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not a day for home and family.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<p class="agree-head-line">Today overall:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not good for home and family.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 </div>
@@ -5740,7 +5740,7 @@
 <div class="today-now card grade-excellent">
 <div class="today-day">
 <div class="agree-head">
-<p class="agree-head-line">ภาพรวมวันนี้:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not a day for home and family.</span> <span class="small muted">2 of 5 traditions agree.</span>
+<p class="agree-head-line">ภาพรวมวันนี้:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not good for home and family.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 </div>
