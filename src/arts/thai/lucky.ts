@@ -12,7 +12,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
 export type ThaiPlanet = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 
 /** The colour of each weekday planet, as Thai almanacs give it. */
-const THAI_COLOUR: Record<ThaiPlanet, Swatch> = {
+export const THAI_COLOUR: Record<ThaiPlanet, Swatch> = {
   1: sw('#c8312b', 'red', 'แดง'),
   2: sw('#e8c547', 'yellow', 'เหลือง'),
   3: sw('#e07fa8', 'pink', 'ชมพู'),
