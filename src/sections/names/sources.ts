@@ -16,6 +16,9 @@ export const NAME_SOURCES: readonly Source[] = [
   TOTALS,
 ]
 
+/** The name finder: every meaning is from the dictionary, the letters and numbers from the same guides as the name check. */
+export const FIND_SOURCES: readonly Source[] = [{ title: 'พจนานุกรม ฉบับราชบัณฑิตยสถาน พ.ศ. 2554', by: 'Office of the Royal Society, Thailand', year: 2011, url: 'https://dictionary.orst.go.th/' }, ...NAME_SOURCES]
+
 export const PHONE_SOURCES: readonly Source[] = [
   { title: 'เบอร์มงคล ผลรวมเบอร์โทรศัพท์แบบไหนเสริมพลังแห่งโชคลาภ', by: 'Thairath Online', year: 2021, url: 'https://www.thairath.co.th/horoscope/belief/2272055' },
   { title: 'เลขศาสตร์ไทย — คู่มือฉบับสมบูรณ์ เบอร์มงคล ชื่อมงคล', by: 'thaksa.ai', url: 'https://thaksa.ai/guide/thai-numerology' },

@@ -6,6 +6,7 @@ import { createRoot, type Root } from 'react-dom/client'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import NumberCheck from '../../arts/numerology/NumberCheck.tsx'
 import { KEYS, readJson } from '../../core/store/index.ts'
+import { setNameEntry } from '../../arts/personData.ts'
 import NamesPage from './NamesPage.tsx'
 import { openNames } from './handoff.ts'
 import { DEFAULT_FORM } from '../../chart/formState.ts'
@@ -92,5 +93,46 @@ describe('Lucky names and numbers', () => {
     })
     await type('input', '4กข 5900')
     expect(el('.names-result').textContent).toBe(onPage)
+  })
+
+  const pickOption = (nth: number, value: string) =>
+    act(async () => {
+      const s = host.querySelectorAll<HTMLSelectElement>('.names-choices select')[nth]
+      s.value = value
+      s.dispatchEvent(new Event('change', { bubbles: true }))
+    })
+
+  it('finds names for a wish, saves one with the surname, and opens it in the check and back', async () => {
+    await show(page)
+    await click(button('Find names that suit this birth day'))
+    expect(el('.shelf-switch [aria-pressed=true]').textContent).toBe('Find a name')
+    // Born on Friday: luck and money is จ to ญ.
+    await pickOption(0, 'money')
+    await type('.names-field input', 'ใจดี')
+    const first = el('.names-found')
+    expect(first.querySelector('.fits')!.textContent).toMatch(/^First letter [จฉชซฌญ]: Luck and money$/)
+    expect(first.textContent).toContain('With the surname:')
+    const name = `${first.querySelector('h3 [lang=th]')!.textContent} ใจดี`
+    await click(first.querySelector<HTMLElement>('.names-found-do button')!)
+    expect(readJson<Record<string, unknown>>(KEYS.numberLists, {})[id]).toEqual({ name })
+    expect(el('.names-found-do button').getAttribute('aria-pressed')).toBe('true')
+    expect(el('.names-ranked b').textContent).toBe(`1. ${name}`)
+    await click(host.querySelectorAll<HTMLElement>('.names-found-do button')[1])
+    expect((el('.names-field input') as HTMLInputElement).value).toBe(name)
+    // The choices are still there on the way back, and the name can be taken out of the list.
+    await click(button('Find a name'))
+    expect((el('.names-field input') as HTMLInputElement).value).toBe('ใจดี')
+    await click(el('.names-found-do button'))
+    expect(readJson<Record<string, unknown>>(KEYS.numberLists, {})[id]).toBeUndefined()
+  })
+
+  it('starts with the person’s own surname and leaves it off nicknames', async () => {
+    setNameEntry(id, { thai: 'นายพิพัฒน์ ใจดี' })
+    await show(page)
+    await click(button('Find a name'))
+    expect((el('.names-field input') as HTMLInputElement).value).toBe('ใจดี')
+    await pickOption(2, 'nick')
+    expect(host.querySelector('.names-page > .names-field input')).toBeNull()
+    expect(host.textContent).not.toContain('With the surname:')
   })
 })

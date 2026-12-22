@@ -33,3 +33,18 @@
 .names-ranked b { overflow-wrap: anywhere; }
 .names-ranked .names-v { align-self: start; }
 .names-ranked .small { grid-column: 1 / -1; }
+
+/* The name finder. */
+.names-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.7rem; }
+.names-how .names-choices { padding-bottom: 0.7rem; }
+.names-field select { min-height: 2.75rem; }
+.names-count { font-weight: 600; }
+.names-finds { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.7rem; }
+.names-found { display: flex; flex-direction: column; gap: 0.25rem; margin: 0; padding: 0.8rem; min-width: 0; border: 2px solid var(--moo-pink-mid); border-radius: 14px; background: var(--card); overflow-wrap: anywhere; }
+.names-found h3, .names-found p { margin: 0; }
+.names-found h3 { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.3rem; font-size: 1.35rem; }
+.names-found-means { font-weight: 600; }
+.names-why { margin: 0.2rem 0 0; padding-left: 1.1rem; }
+.names-why li + li { margin-top: 0.1rem; }
+.names-why .fits { color: #1f5a33; font-weight: 600; }
+.names-found-do { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; padding-top: 0.5rem; }
