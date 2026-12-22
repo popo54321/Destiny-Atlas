@@ -4,7 +4,7 @@ import type { Place } from './types.ts'
 import { b, SRC } from './sources.ts'
 
 const TEMPLE_DRESS = b('Cover your shoulders and knees, and take off your shoes where people do.', 'แต่งกายสุภาพ ปิดไหล่และเข่า ถอดรองเท้าตรงที่คนอื่นถอด')
-const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบา ๆ และอย่ายืนบังคนที่กำลังไหว้')
+const QUIET = b('Keep your voice down and don’t stand in front of people who are praying.', 'พูดเบาๆ และอย่ายืนบังคนที่กำลังไหว้')
 const SHINTO_BOW = b('At the main hall: drop a coin in the box, bow twice, clap twice, make your wish, then bow once more.', 'ที่หน้าศาลหลัก หยอดเหรียญลงกล่อง โค้ง 2 ครั้ง ตบมือ 2 ครั้ง อธิษฐาน แล้วโค้งอีก 1 ครั้ง')
 const SHINTO_WASH = b('Rinse your hands and mouth at the water basin (temizuya) by the entrance.', 'ล้างมือและบ้วนปากที่อ่างน้ำ (เทมิซึยะ) ตรงทางเข้า')
 const SHINTO_MANNERS = b('Walk at the side of the path, not the middle, which is said to be for the gods.', 'เดินชิดขอบทาง ไม่เดินกลางทาง ซึ่งเชื่อกันว่าเป็นทางของเทพเจ้า')
@@ -19,7 +19,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'myanmar',
     region: b('Yangon', 'ย่างกุ้ง'),
-    deity: b('A gilded stupa believed to hold eight hairs of the Buddha and relics of three earlier Buddhas', 'เจดีย์ทองที่เชื่อว่าบรรจุพระเกศาธาตุ 8 เส้น และสิ่งของของพระพุทธเจ้าสามพระองค์ก่อนหน้า'),
+    deity: b('A gilded stupa believed to hold eight hairs of the Buddha and relics of three earlier Buddhas', 'เจดีย์ทองที่เชื่อว่าบรรจุพระเกศาธาตุ 8 เส้น และบริขารของพระพุทธเจ้าสามพระองค์ก่อนหน้า'),
     askFor: ['luck', 'protection', 'health'],
     why: b(
       'The holiest pagoda in Myanmar. Round it are eight posts, one for each day of the week (Wednesday is split into morning and afternoon). People pour water over the Buddha at the post of their birth day to bring luck and lift bad fortune. For Thai people it is also the birth-year chedi of the Year of the Horse.',
@@ -28,7 +28,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Take off your shoes and socks at the foot of the stairs.', 'ถอดรองเท้าและถุงเท้าที่เชิงบันได'), b('Walk round the stupa clockwise, starting from the east.', 'เดินเวียนรอบเจดีย์ตามเข็มนาฬิกา เริ่มจากทิศตะวันออก'), b('At the post for the day of the week you were born, pour water over the Buddha image and make your wish.', 'ที่จุดประจำวันเกิดของตัวเอง สรงน้ำพระ แล้วอธิษฐาน')],
     offerings: [b('Flowers, candles and small flags, sold on the stairs.', 'ดอกไม้ เทียน และธงเล็ก มีขายตามทางขึ้น')],
     etiquette: [b('No shoes or socks anywhere on the pagoda platform.', 'ห้ามใส่รองเท้าและถุงเท้าบนลานเจดีย์'), b('Cover your shoulders and knees; a longyi (sarong) can be borrowed at the gate.', 'แต่งกายปิดไหล่และเข่า ยืมโสร่งได้ที่ทางเข้า')],
-    visitNote: b('Visitors pay an entrance fee. The stone floor gets very hot at midday, so early morning or evening is easier. Check the hours and the travel situation before you go.', 'นักท่องเที่ยวต่างชาติเสียค่าเข้า พื้นหินร้อนมากตอนเที่ยง ไปเช้าหรือเย็นจะสบายกว่า ควรเช็กเวลาและสถานการณ์การเดินทางก่อนไป'),
+    visitNote: b('Visitors pay an entrance fee. The stone floor gets very hot at midday, so early morning or evening is easier. Look up the travel advice for Myanmar first.', 'คนไทยต้องเสียค่าเข้า พื้นหินร้อนมากตอนเที่ยง ไปเช้าหรือเย็นจะสบายกว่า ดูประกาศเรื่องการเดินทางไปเมียนมาก่อน'),
     sources: [SRC.shwedagon, SRC.wongnaiRelics, SRC.poMushroomtrMakemeri],
   },
   {
@@ -46,7 +46,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Hold two banknotes and ask for one thing. Don’t change your mind afterwards.', 'ถือธนบัตร 2 ใบ อธิษฐานขอเรื่องเดียว และห้ามเปลี่ยนใจ'), b('Take one note back, and touch your forehead to the tip of the figure’s finger.', 'ดึงธนบัตรคืนมา 1 ใบ แล้วแตะหน้าผากที่ปลายนิ้วขององค์เทพ'), b('Walk round the figure three times.', 'เดินวนรอบองค์เทพ 3 รอบ')],
     offerings: [b('Flowers and fruit, such as bananas and coconuts.', 'ดอกไม้และผลไม้ เช่น กล้วยและมะพร้าว')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('By the river in central Yangon. Check the hours and the travel situation before you go.', 'อยู่ริมแม่น้ำ กลางเมืองย่างกุ้ง ควรเช็กเวลาและสถานการณ์การเดินทางก่อนไป'),
+    visitNote: b('By the river in central Yangon. Look up the travel advice for Myanmar first.', 'อยู่ริมแม่น้ำ กลางเมืองย่างกุ้ง ดูประกาศเรื่องการเดินทางไปเมียนมาก่อน'),
     sources: [SRC.ktcAsia, SRC.poWongnaiAsialoca, SRC.poInsurversePlacetra],
   },
   // Laos
@@ -63,9 +63,10 @@ export const ASIA_PLACES: Place[] = [
       'วัดสร้างเมื่อ พ.ศ. 2106 เป็นที่ตั้งเสาหลักเมือง คนมาขอพรได้ทุกเรื่อง และมาเสี่ยงทายด้วยการยกพระพุทธรูปองค์เล็กขึ้นจากหมอน',
     ),
     howToPray: [b('Ask a monk for a blessing in the front room if you like.', 'ถ้าต้องการ ขอให้พระในห้องด้านหน้าผูกแขนให้พร'), b('Think of your question or wish and lift the small Buddha off its cushion three times.', 'ตั้งคำถามหรือคำขอในใจ แล้วยกพระองค์เล็กขึ้นจากหมอน 3 ครั้ง'), b('People say that if it feels right, the wish will be granted.', 'เชื่อกันว่าถ้ารู้สึกว่าใช่ คำขอจะสมหวัง')],
-    offerings: [b('Bananas, coconuts, flowers, incense and candles, sold at the entrance.', 'กล้วย มะพร้าว ดอกไม้ ธูป และเทียน มีขายหน้าวัด'), b('When a wish comes true, people come back with more offerings to say thanks.', 'เมื่อสมหวัง คนจะกลับมาถวายของแก้บน')],
+    offerings: [b('Bananas, coconuts, flowers, incense and candles, sold at the entrance.', 'กล้วย มะพร้าว ดอกไม้ ธูป และเทียน มีขายหน้าวัด')],
+    thanks: [b('When a wish comes true, people come back with more offerings to say thanks.', 'เมื่อสมหวัง คนจะกลับมาถวายของแก้บน')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('About 1 km from the centre of Vientiane. Listed as open 6.00 to 19.00; check before you go.', 'ห่างใจกลางเวียงจันทน์ราว 1 กม. ข้อมูลระบุว่าเปิด 06.00–19.00 น. ควรเช็กก่อนไป'),
+    visitNote: b('About 1 km from the centre of Vientiane. Listed as open 6:00 to 19:00.', 'ห่างใจกลางเวียงจันทน์ราว 1 กม. ข้อมูลระบุว่าเปิด 06:00–19:00 น.'),
     sources: [SRC.siMuang, SRC.siMuangWiki],
   },
   // Cambodia
@@ -75,22 +76,22 @@ export const ASIA_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'cambodia',
     region: b('Daun Penh, Phnom Penh', 'เขตดูนเปญ พนมเปญ'),
-    deity: b('The Buddha images of the hilltop temple, and Lady Penh (Daun Penh), whose shrine stands beside it', 'พระพุทธรูปในวิหารบนเนิน และยายเปญ ที่มีศาลอยู่ข้างวิหาร'),
+    deity: b('The Buddha images of the hilltop temple, and Lady Penh (Daun Penh), whose shrine stands beside it', 'พระพุทธรูปในวิหารบนเนิน และยายเพ็ญ (ดอนเปญ) ที่มีศาลอยู่ข้างวิหาร'),
     askFor: ['luck', 'money', 'study'],
     why: b(
       'Legend says a rich old woman called Penh found Buddha images in a tree floating down the river, and had this hill built for them. The city is named after her. People crowd her shrine with prayers and food offerings.',
-      'ตำนานเล่าว่ายายเปญพบพระพุทธรูปในขอนไม้ที่ลอยมาตามแม่น้ำ จึงให้ชาวบ้านก่อเนินดินสร้างวัด เมืองพนมเปญได้ชื่อมาจากยายเปญ คนมาไหว้ที่ศาลยายเปญพร้อมของไหว้กันแน่น',
+      'ตำนานเล่าว่ายายเพ็ญพบพระพุทธรูปในขอนไม้ที่ลอยมาตามแม่น้ำ จึงให้ชาวบ้านก่อเนินดินสร้างวัด เมืองพนมเปญได้ชื่อมาจากยายเพ็ญ คนมาไหว้ที่ศาลยายเพ็ญพร้อมของไหว้กันแน่น',
     ),
-    howToPray: [b('Climb the stairs and pray in the temple on top.', 'เดินขึ้นบันไดไปไหว้พระในวิหารบนเนิน'), b('Then go to Lady Penh’s shrine at the south-west corner and make your wish.', 'แล้วไปที่ศาลยายเปญมุมตะวันตกเฉียงใต้ อธิษฐานขอพร')],
-    offerings: [b('Incense, flowers and food for Lady Penh, sold at the foot of the hill.', 'ธูป ดอกไม้ และอาหารไหว้ยายเปญ มีขายที่เชิงเนิน')],
+    howToPray: [b('Climb the stairs and pray in the temple on top.', 'เดินขึ้นบันไดไปไหว้พระในวิหารบนเนิน'), b('Then go to Lady Penh’s shrine at the south-west corner and make your wish.', 'แล้วไปที่ศาลยายเพ็ญมุมตะวันตกเฉียงใต้ อธิษฐานขอพร')],
+    offerings: [b('Incense, flowers and food for Lady Penh, sold at the foot of the hill.', 'ธูป ดอกไม้ และอาหารไหว้ยายเพ็ญ มีขายที่เชิงเนิน')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Visitors pay a small fee. Check the hours before you go.', 'นักท่องเที่ยวต่างชาติเสียค่าเข้าเล็กน้อย ควรเช็กเวลาก่อนไป'),
+    visitNote: b('Visitors pay a small fee.', 'คนไทยต้องเสียค่าเข้าเล็กน้อย'),
     sources: [SRC.watPhnom],
   },
   // Vietnam
   {
     id: 'jade-emperor-pagoda',
-    names: { en: 'Jade Emperor Pagoda', th: 'วัดเง็กฮว่าง (เจดีย์จักรพรรดิหยก)', local: [{ lang: b('Vietnamese', 'เวียดนาม'), text: 'Chùa Ngọc Hoàng (Phước Hải Tự)' }] },
+    names: { en: 'Jade Emperor Pagoda', th: 'วัดเง็กเซียนฮ่องเต้ (วัดจักรพรรดิหยก)', local: [{ lang: b('Vietnamese', 'เวียดนาม'), text: 'Chùa Ngọc Hoàng (Phước Hải Tự)' }] },
     kind: 'chinese-shrine',
     country: 'vietnam',
     region: b('District 1, Ho Chi Minh City', 'เขต 1 นครโฮจิมินห์'),
@@ -103,12 +104,12 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('First light incense and fill an oil lamp in the main hall for the Jade Emperor.', 'จุดธูปและเติมน้ำมันตะเกียงไหว้เง็กเซียนฮ่องเต้ในโถงหลักก่อน'), b('Go to the goddess’s room on the left. The caretaker gives you a red thread: tie it on the right for a boy, the left for a girl.', 'ไปห้องเทพีทางซ้าย ผู้ดูแลจะให้ด้ายแดง ผูกฝั่งขวาถ้าอยากได้ลูกชาย ฝั่งซ้ายถ้าอยากได้ลูกสาว'), b('Rub the midwife figure’s belly three times, then your own three times.', 'ลูบท้องรูปหมอตำแย 3 ครั้ง แล้วลูบท้องตัวเอง 3 ครั้ง')],
     offerings: [b('Flowers and fresh fruit, and a small donation.', 'ดอกไม้ ผลไม้สด และทำบุญเล็กน้อย')],
     etiquette: [TEMPLE_DRESS, QUIET, b('A monk there warns not to let belief turn into paying people who promise results.', 'พระที่วัดเตือนว่าอย่าให้ความเชื่อกลายเป็นช่องให้คนหลอกเอาเงิน')],
-    visitNote: b('At 73 Mai Thi Luu Street. Check the hours before you go.', 'อยู่ที่ 73 ถนนมายถิลือ ควรเช็กเวลาก่อนไป'),
+    visitNote: b('At 73 Mai Thi Luu Street.', 'อยู่ที่ 73 ถนนมายถิลือ'),
     sources: [SRC.jadeEmperor, SRC.jadeEmperorWiki],
   },
   {
     id: 'temple-of-literature-hanoi',
-    names: { en: 'Temple of Literature', th: 'วัดวรรณกรรม (วันเหมียว)', local: [{ lang: b('Vietnamese', 'เวียดนาม'), text: 'Văn Miếu – Quốc Tử Giám' }] },
+    names: { en: 'Temple of Literature', th: 'วิหารวรรณกรรม (วันเหมียว)', local: [{ lang: b('Vietnamese', 'เวียดนาม'), text: 'Văn Miếu – Quốc Tử Giám' }] },
     kind: 'chinese-shrine',
     country: 'vietnam',
     region: b('Dong Da, Hanoi', 'เขตด่งดา ฮานอย'),
@@ -121,7 +122,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Light incense and pray at the altar of Confucius.', 'จุดธูปไหว้ที่แท่นบูชาขงจื๊อ'), b('Ask to do well in your exam.', 'ขอให้สอบผ่านหรือได้คะแนนดี')],
     offerings: [b('Students leave notebooks, pens and green-bean cakes.', 'นักเรียนนิยมถวายสมุด ปากกา และขนมถั่วเขียว')],
     etiquette: [b('Don’t touch the stone turtles or the tablets: they are protected, and fenced off.', 'ห้ามจับเต่าหินและแผ่นศิลา เป็นโบราณสถาน มีรั้วกั้นไว้'), b('Don’t write on the walls, as some students have done.', 'อย่าเขียนข้อความบนกำแพง อย่างที่นักเรียนบางคนเคยทำ'), TEMPLE_DRESS],
-    visitNote: b('Visitors pay an entrance fee. Very crowded in exam season (around June). Check the hours before you go.', 'เสียค่าเข้า ช่วงสอบ (ราวเดือนมิถุนายน) คนแน่นมาก ควรเช็กเวลาก่อนไป'),
+    visitNote: b('Visitors pay an entrance fee. Very crowded in exam season (around June).', 'เสียค่าเข้า ช่วงสอบ (ราวเดือนมิถุนายน) คนแน่นมาก'),
     sources: [SRC.literature, SRC.literatureWiki],
   },
   {
@@ -139,7 +140,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Buy incense and flowers or fruit from the stalls outside.', 'ซื้อธูป ดอกไม้ หรือผลไม้จากร้านหน้าศาล'), b('Follow the line of pilgrims to the goddess and make your wish.', 'เดินตามแถวผู้แสวงบุญไปหน้าองค์เจ้าแม่ แล้วอธิษฐาน')],
     offerings: [b('Simple flowers, incense or fruit are enough.', 'ดอกไม้ ธูป หรือผลไม้ธรรมดาก็พอ'), b('Pilgrims who are thanking her bring whole roast pigs, chickens and money envelopes; big offerings can be hired outside.', 'คนที่มาแก้บนนำหมูหัน ไก่ และซองเงินมาถวาย ของชุดใหญ่มีให้เช่าหน้าศาล')],
     etiquette: [b('Cover your shoulders and knees and take off your hat in the halls.', 'แต่งกายปิดไหล่และเข่า ถอดหมวกในโถง'), b('No photos of the statue in the main hall; guards stop you.', 'ห้ามถ่ายรูปองค์เจ้าแม่ในโถงหลัก มีเจ้าหน้าที่คอยห้าม'), b('Put money only in the temple’s own boxes.', 'ใส่เงินในตู้ของศาลเท่านั้น')],
-    visitNote: b('Open dawn to dusk. The festival on days 23 to 27 of the fourth lunar month draws huge crowds. Check before you go.', 'เปิดตั้งแต่เช้าถึงพลบค่ำ งานเทศกาลวันที่ 23–27 เดือน 4 ตามจันทรคติคนแน่นมาก ควรเช็กก่อนไป'),
+    visitNote: b('Open dawn to dusk. The festival on days 23 to 27 of the fourth lunar month draws huge crowds.', 'เปิดตั้งแต่เช้าถึงพลบค่ำ งานเทศกาลวันที่ 23–27 เดือน 4 ตามจันทรคติคนแน่นมาก'),
     sources: [SRC.baChuaXu],
   },
   // Malaysia
@@ -149,7 +150,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'chinese-shrine',
     country: 'malaysia',
     region: b('Air Itam, Penang', 'แอร์อีตัม ปีนัง'),
-    deity: b('A 30-metre bronze Guanyin, goddess of mercy, and the Ten Thousand Buddhas Pagoda', 'เจ้าแม่กวนอิมสำริดสูง 30 เมตร และเจดีย์หมื่นพระพุทธรูป'),
+    deity: b('A 30-metre bronze Guanyin, goddess of mercy, and the Ten Thousand Buddhas Pagoda', 'เจ้าแม่กวนอิมสำริดสูง 30 เมตร และเจดีย์พระหมื่นองค์'),
     askFor: ['children', 'luck', 'health'],
     why: b(
       'The largest Buddhist temple in Malaysia. Women who hope to have children pray to Guanyin, and many come for luck, especially at Chinese New Year, when the temple is lit with thousands of lanterns.',
@@ -158,7 +159,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [CHINESE_ORDER, b('Take the incline lift up to the Guanyin statue and pray there.', 'นั่งรถรางขึ้นไปไหว้เจ้าแม่กวนอิมองค์ใหญ่'), b('Some people release turtles in the pond as merit.', 'บางคนปล่อยเต่าในบ่อเพื่อทำบุญ')],
     offerings: [b('Incense, flowers and a donation.', 'ธูป ดอกไม้ และทำบุญ'), b('No meat for Guanyin.', 'ไหว้เจ้าแม่กวนอิมห้ามของคาว')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Open late for about a month after Chinese New Year. The lift and pagoda have small fees. Check the hours before you go.', 'หลังตรุษจีนเปิดถึงดึกราวหนึ่งเดือน รถรางและเจดีย์เสียค่าเข้าเล็กน้อย ควรเช็กเวลาก่อนไป'),
+    visitNote: b('Open late for about a month after Chinese New Year. The lift and pagoda have small fees.', 'หลังตรุษจีนเปิดถึงดึกราวหนึ่งเดือน รถรางและเจดีย์เสียค่าเข้าเล็กน้อย'),
     sources: [SRC.kekLokSi],
   },
   {
@@ -177,7 +178,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Climb the steps and take off your shoes at the temple cave.', 'เดินขึ้นบันได แล้วถอดรองเท้าที่วัดในถ้ำ'), b('Give your offerings to the priest and pray to Murugan.', 'ส่งของถวายให้พราหมณ์ แล้วไหว้พระขันทกุมาร')],
     offerings: [b('Flowers, fruit, milk and coconuts.', 'ดอกไม้ ผลไม้ นม และมะพร้าว'), b('No meat.', 'ห้ามของคาว')],
     etiquette: [b('Cover your shoulders and legs; a sarong can be hired at the foot of the steps if needed.', 'แต่งกายปิดไหล่และขา ถ้าไม่ได้เตรียมมา มีผ้าให้เช่าที่เชิงบันได'), b('Watch your bags and food: monkeys grab them.', 'ระวังกระเป๋าและอาหาร ลิงชอบแย่ง')],
-    visitNote: b('Thaipusam (January or February) brings huge crowds. Check the hours before you go.', 'ช่วงไทปูซัม (มกราคมหรือกุมภาพันธ์) คนแน่นมาก ควรเช็กเวลาก่อนไป'),
+    visitNote: b('Thaipusam (January or February) brings huge crowds.', 'ช่วงไทปูซัม (มกราคมหรือกุมภาพันธ์) คนแน่นมาก'),
     sources: [SRC.batuCaves, SRC.poTraveloka470834, SRC.poWorldstrid9stunnin],
   },
   // Singapore
@@ -196,7 +197,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [CHINESE_ORDER, SAY_WHO],
     offerings: [b('Incense, flowers and fruit.', 'ธูป ดอกไม้ และผลไม้')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('A national monument near Telok Ayer MRT. Check the hours before you go.', 'เป็นโบราณสถานแห่งชาติ ใกล้ MRT เตล็อกอาเยอร์ ควรเช็กเวลาก่อนไป'),
+    visitNote: b('A national monument near Telok Ayer MRT.', 'เป็นโบราณสถานแห่งชาติ ใกล้ MRT เตล็อกอาเยอร์'),
     sources: [SRC.thianHockKeng, SRC.poTrueidtravRmO090vO],
   },
   {
@@ -209,12 +210,12 @@ export const ASIA_PLACES: Place[] = [
     askFor: ['luck', 'health', 'work'],
     why: b(
       'One of the busiest temples in Singapore. People believe a prayer to Guanyin here brings good luck. Many also stop at the Hindu Sri Krishnan Temple next door, a habit locals call cross-worship.',
-      'วัดที่คนไปไหว้มากที่สุดแห่งหนึ่งในสิงคโปร์ เชื่อกันว่าขอพรเจ้าแม่กวนอิมที่นี่แล้วจะมีโชค หลายคนแวะไหว้วัดฮินดูศรีกฤษณะข้าง ๆ ด้วย',
+      'วัดที่คนไปไหว้มากที่สุดแห่งหนึ่งในสิงคโปร์ เชื่อกันว่าขอพรเจ้าแม่กวนอิมที่นี่แล้วจะมีโชค หลายคนแวะไหว้วัดฮินดูศรีกฤษณะข้างๆ ด้วย',
     ),
     howToPray: [b('Light incense outside, then go in and pray to Guanyin.', 'จุดธูปด้านนอก แล้วเข้าไปไหว้เจ้าแม่กวนอิม'), SAY_WHO, b('Many people shake a cup of fortune sticks to ask a question.', 'หลายคนเสี่ยงเซียมซีถามเรื่องที่สงสัย')],
     offerings: [b('Flowers, fruit and incense. No meat.', 'ดอกไม้ ผลไม้ และธูป ห้ามของคาว')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Very crowded on the eve of Chinese New Year. Check the hours before you go.', 'คืนก่อนตรุษจีนคนแน่นมาก ควรเช็กเวลาก่อนไป'),
+    visitNote: b('Very crowded on the eve of Chinese New Year.', 'คืนก่อนตรุษจีนคนแน่นมาก'),
     sources: [SRC.kwanIm, SRC.poMushroomtrMakemeri],
   },
   {
@@ -232,7 +233,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Pay respect to the tooth relic on the fourth floor first.', 'ไหว้พระทันตธาตุที่ชั้น 4 ก่อน'), b('Go up to the roof and pray in front of the stupa.', 'ขึ้นไปดาดฟ้า ขอพรหน้าเจดีย์'), b('Walk round clockwise three times, turning the prayer wheel.', 'เดินรอบตามเข็มนาฬิกา 3 รอบ พร้อมหมุนกงล้อ')],
     offerings: [b('A donation, flowers or a lamp offering.', 'ทำบุญ ดอกไม้ หรือถวายประทีป')],
     etiquette: [b('Cover your shoulders and knees; shawls are lent at the door.', 'แต่งกายปิดไหล่และเข่า มีผ้าคลุมให้ยืมที่ประตู'), QUIET],
-    visitNote: b('Check the hours before you go; the relic room keeps shorter hours.', 'ควรเช็กเวลาก่อนไป ห้องพระทันตธาตุเปิดสั้นกว่าตัววัด'),
+    visitNote: b('The relic room closes earlier than the rest of the temple.', 'ห้องพระทันตธาตุปิดเร็วกว่าส่วนอื่นของวัด'),
     sources: [SRC.ktcAsia, SRC.poKtcMustvisi, SRC.poInsurversePlacetra],
   },
   // Indonesia
@@ -252,7 +253,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Go with a local guide or priest, who shows you where you may enter.', 'ไปกับไกด์หรือนักบวชท้องถิ่น ซึ่งจะบอกว่าเข้าตรงไหนได้'), b('Light 9 sticks of incense and say the prayer.', 'จุดธูป 9 ดอก แล้วสวดบูชา'), b('Make your wish last.', 'อธิษฐานเป็นอย่างสุดท้าย')],
     offerings: [b('Clean water, fresh milk, flowers, fruit, sweets and grains.', 'น้ำสะอาด นมสด ดอกไม้ ผลไม้ ขนมหวาน และธัญพืช'), b('No meat.', 'ห้ามของคาว')],
     etiquette: [b('Wear a sarong and a sash, which can be hired at the entrance.', 'ต้องนุ่งโสร่งและคาดผ้าที่เอว มีให้เช่าที่ทางเข้า'), b('Some inner courts are for worshippers only.', 'ลานชั้นในบางส่วนเข้าได้เฉพาะคนที่มาทำพิธี')],
-    visitNote: b('About two hours from the south coast. Visitors pay an entrance fee. Ceremonies can close parts of it. Check before you go.', 'ห่างจากชายฝั่งทางใต้ราวสองชั่วโมง เสียค่าเข้า บางวันมีพิธีและปิดบางส่วน ควรเช็กก่อนไป'),
+    visitNote: b('About two hours from the south coast. Visitors pay an entrance fee. Ceremonies can close parts of it.', 'ห่างจากชายฝั่งทางใต้ราวสองชั่วโมง เสียค่าเข้า บางวันมีพิธีและปิดบางส่วน'),
     sources: [SRC.ktcAsia, SRC.poKtcMustvisi, SRC.poPassionasiTop10mos],
   },
   // Philippines
@@ -268,10 +269,10 @@ export const ASIA_PLACES: Place[] = [
       'Many Filipinos believe the statue works miracles. Thousands come every Friday to pray for their needs, and millions join the procession on 9 January.',
       'ชาวฟิลิปปินส์จำนวนมากเชื่อว่ารูปพระเยซูดำศักดิ์สิทธิ์ ทุกวันศุกร์คนหลายพันมาสวดขอพร และวันที่ 9 มกราคม มีคนร่วมขบวนแห่หลายล้านคน',
     ),
-    howToPray: [b('Join the Friday service (novena) if you can.', 'ถ้าได้ ให้ร่วมพิธีมิสซาวันศุกร์ (โนวีนา)'), b('Climb the stairs behind the altar to touch or wipe the statue’s foot with a handkerchief, as devotees do.', 'ขึ้นบันไดหลังแท่นบูชา ไปแตะหรือเช็ดพระบาทด้วยผ้าเช็ดหน้า อย่างที่ผู้ศรัทธาทำ'), b('Pray quietly for what you need.', 'สวดขอพรเงียบ ๆ')],
+    howToPray: [b('Join the Friday service (novena) if you can.', 'ถ้าได้ ให้ร่วมพิธีมิสซาและนพวารวันศุกร์ (โนวีนา)'), b('Climb the stairs behind the altar to touch or wipe the statue’s foot with a handkerchief, as devotees do.', 'ขึ้นบันไดหลังแท่นบูชา ไปแตะหรือเช็ดพระบาทด้วยผ้าเช็ดหน้า อย่างที่ผู้ศรัทธาทำ'), b('Pray quietly for what you need.', 'สวดขอพรเงียบๆ')],
     offerings: [b('Candles, sold around the church, and a donation.', 'เทียน มีขายรอบโบสถ์ และทำบุญ')],
     etiquette: [b('Dress modestly: no sleeveless tops or short shorts.', 'แต่งกายสุภาพ ไม่ใส่เสื้อแขนกุดหรือกางเกงขาสั้นมาก'), b('Stay quiet during Mass and mind your bag in the crowd.', 'ระหว่างมิสซาให้เงียบ และระวังกระเป๋าในที่คนเยอะ')],
-    visitNote: b('Fridays and 9 January are very crowded. Check Mass times before you go.', 'วันศุกร์และวันที่ 9 มกราคม คนแน่นมาก ควรเช็กเวลามิสซาก่อนไป'),
+    visitNote: b('Fridays and 9 January are very crowded.', 'วันศุกร์และวันที่ 9 มกราคม คนแน่นมาก'),
     sources: [SRC.quiapo],
   },
   // China
@@ -290,7 +291,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Light incense only at the burners in the courtyards, and make your wish.', 'จุดธูปที่กระถางในลานเท่านั้น แล้วอธิษฐาน'), b('Walk on through the halls to the great Maitreya at the back.', 'เดินต่อไปจนถึงพระศรีอาริย์องค์ใหญ่ด้านหลัง')],
     offerings: [b('Incense and a donation.', 'ธูป และทำบุญ')],
     etiquette: [TEMPLE_DRESS, b('No incense inside the halls, and follow the signs on photos.', 'ห้ามจุดธูปในโถง และทำตามป้ายเรื่องถ่ายรูป')],
-    visitNote: b('Tickets are often booked online ahead, and visitor numbers can be capped. Check before you go.', 'มักต้องจองตั๋วออนไลน์ล่วงหน้า และอาจจำกัดจำนวนคนต่อวัน ควรเช็กก่อนไป'),
+    visitNote: b('Tickets are often booked online ahead, and visitor numbers can be capped.', 'มักต้องจองตั๋วออนไลน์ล่วงหน้า และอาจจำกัดจำนวนคนต่อวัน'),
     sources: [SRC.yongheJobs, SRC.yonghe],
   },
   // Hong Kong
@@ -300,7 +301,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'chinese-shrine',
     country: 'hong-kong',
     region: b('Wong Tai Sin, Kowloon', 'เขตหวังต้าเซียน เกาลูน'),
-    deity: b('Wong Tai Sin, the Great Immortal Wong, with Guanyin, Yue Lao (the god of matchmaking) and Confucius', 'หวังต้าเซียน เซียนหวัง กับเจ้าแม่กวนอิม เทพเย่ว์เหล่า (เทพแห่งคู่ครอง) และขงจื๊อ'),
+    deity: b('Wong Tai Sin, the Great Immortal Wong, with Guanyin, Yue Lao (the god of matchmaking) and Confucius', 'หวังต้าเซียน เซียนหวัง กับเจ้าแม่กวนอิม เทพเย่ว์เหล่า (เทพด้ายแดง) และขงจื๊อ'),
     askFor: ['luck', 'love', 'protection', 'health'],
     why: b(
       'The temple’s saying is “what you ask for, you get” (有求必應). It is the first stop for many Thai visitors to Hong Kong, who ask for luck and love and ward off a bad year with the 60 gods of the year (Tai Sui).',
@@ -309,7 +310,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Light 3 sticks of incense and pray at the main altar, kneeling if you like.', 'จุดธูป 3 ดอก ไหว้หน้าแท่นบูชาหลัก จะคุกเข่าก็ได้'), b('To ask a question, shake the cup of fortune sticks (kau cim) until one falls out, then take its number to a reader.', 'ถ้าอยากถาม ให้เขย่ากระบอกเซียมซีจนไม้หล่นออกมาหนึ่งอัน แล้วนำเลขไปให้คนแปล'), b('In the Tai Sui hall, write your name and birth date on paper, pray to the god of your year, and sweep the paper down from your head 13 times before dropping it in the box.', 'ที่โถงไท้ส่วย เขียนชื่อและวันเกิดลงกระดาษ ไหว้เทพประจำปีของตัวเอง แล้วปัดกระดาษจากศีรษะลงมา 13 ครั้ง ก่อนหย่อนลงตู้')],
     offerings: [b('3 sticks of incense, fruit and flowers.', 'ธูป 3 ดอก ผลไม้ และดอกไม้')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Open 7.00 to 17.00, and all night on Chinese New Year’s Eve. Next to Wong Tai Sin MTR. Check before you go.', 'เปิด 07.00–17.00 น. คืนก่อนตรุษจีนเปิดทั้งคืน ติดสถานี MTR หวังต้าเซียน ควรเช็กก่อนไป'),
+    visitNote: b('Open 7:00 to 17:00, and all night on Chinese New Year’s Eve. Next to Wong Tai Sin MTR.', 'เปิด 07:00–17:00 น. คืนก่อนตรุษจีนเปิดทั้งคืน ติดสถานี MTR หวังต้าเซียน'),
     sources: [SRC.wongTaiSin, SRC.ktcAsia, SRC.poTraveloka470834, SRC.poKtcMustvisi],
   },
   {
@@ -327,7 +328,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [CHINESE_ORDER, b('Pray to Man Cheong for study and to Kwan Tai for work and disputes.', 'ขอบุ๋นเชียงเรื่องเรียน ขอกวนอูเรื่องงานและข้อพิพาท')],
     offerings: [b('Incense (large incense coils hang from the ceiling), fruit and flowers.', 'ธูป (มีธูปขดใหญ่ห้อยจากเพดาน) ผลไม้ และดอกไม้')],
     etiquette: [TEMPLE_DRESS, QUIET, b('Ask before taking photos of people praying.', 'ถ้าจะถ่ายรูปคนที่กำลังไหว้ ควรขออนุญาตก่อน')],
-    visitNote: b('A short walk up from Sheung Wan MTR. Check the hours before you go.', 'เดินขึ้นเนินจาก MTR เซิงหว่านไม่ไกล ควรเช็กเวลาก่อนไป'),
+    visitNote: b('A short walk up from Sheung Wan MTR.', 'เดินขึ้นเนินจาก MTR เซิงหว่านไม่ไกล'),
     sources: [SRC.manMo],
   },
   {
@@ -345,7 +346,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Pray to Guanyin and ask for a baby.', 'ไหว้เจ้าแม่กวนอิม ขอลูก'), b('Then rub the Budai’s belly: left for a boy, right for a girl.', 'แล้วลูบท้องพระสังกัจจายน์ ซ้ายลูกชาย ขวาลูกสาว'), b('Some people promise to give up beef or meat if the wish comes true.', 'บางคนตั้งใจจะเลิกกินเนื้อวัวหรือเนื้อสัตว์ ถ้าสมหวัง')],
     offerings: [b('Incense, flowers and fruit. No meat for Guanyin.', 'ธูป ดอกไม้ และผลไม้ ไหว้เจ้าแม่กวนอิมห้ามของคาว')],
     etiquette: [b('It is next to a public beach: cover up before you go to the shrine.', 'อยู่ติดหาด ควรแต่งตัวให้เรียบร้อยก่อนเข้าไปไหว้'), QUIET],
-    visitNote: b('At the south end of the beach, by bus from Central. Check before you go.', 'อยู่สุดหาดด้านใต้ นั่งรถเมล์จากเซ็นทรัล ควรเช็กก่อนไป'),
+    visitNote: b('At the south end of the beach, by bus from Central.', 'อยู่สุดหาดด้านใต้ นั่งรถเมล์จากเซ็นทรัล'),
     sources: [SRC.wongnaiChildren, SRC.poTrueidtravRmO090vO],
   },
   // Taiwan
@@ -355,16 +356,16 @@ export const ASIA_PLACES: Place[] = [
     kind: 'chinese-shrine',
     country: 'taiwan',
     region: b('Wanhua, Taipei', 'เขตว่านฮวา ไทเป'),
-    deity: b('Guanyin, with Yue Lao (matchmaking), Wenchang (study and exams), Mazu, Guan Yu and Hua Tuo (medicine)', 'เจ้าแม่กวนอิม กับเทพเย่ว์เหล่า (คู่ครอง) เหวินชาง (การเรียนและสอบ) เจ้าแม่หม่าโจ้ว กวนอู และฮวาโต๋ (การแพทย์)'),
+    deity: b('Guanyin, with Yue Lao (matchmaking), Wenchang (study and exams), Mazu, Guan Yu and Hua Tuo (medicine)', 'เจ้าแม่กวนอิม เทพเย่ว์เหล่า (คู่ครอง) เทพบุ๋นเชียงหรือเหวินชาง (การเรียนและสอบ) เจ้าแม่ทับทิมหรือหม่าโจ้ว เทพเจ้ากวนอู และหมอฮูโต๋ (สุขภาพ)'),
     askFor: ['love', 'study', 'health', 'luck'],
     why: b(
       'Founded in 1738. You can ask almost anything here, because each god looks after something: Yue Lao for love, Wenchang for exams, Hua Tuo for health.',
-      'สร้างเมื่อ พ.ศ. 2281 ขอได้แทบทุกเรื่อง เพราะเทพแต่ละองค์ดูแลคนละด้าน เย่ว์เหล่าเรื่องรัก เหวินชางเรื่องสอบ ฮวาโต๋เรื่องสุขภาพ',
+      'สร้างเมื่อ ค.ศ. 1738 ขอได้แทบทุกเรื่อง เพราะเทพแต่ละองค์ดูแลคนละด้าน เย่ว์เหล่าเรื่องรัก บุ๋นเชียงเรื่องสอบ หมอฮูโต๋เรื่องสุขภาพ',
     ),
-    howToPray: [b('Pray in order: the front hall, the main hall, then the rear hall.', 'ไหว้ตามลำดับ โถงหน้า โถงกลาง แล้วโถงหลัง'), SAY_WHO, b('Throw the two moon blocks (jiaobei) to check the answer: one flat side up and one round side up means yes.', 'โยนไม้เสี่ยงทายรูปพระจันทร์ (โป้วปวย) เพื่อถามว่าได้ไหม ถ้าคว่ำหนึ่งหงายหนึ่งแปลว่าได้')],
+    howToPray: [b('Pray in order: the front hall, the main hall, then the rear hall.', 'ไหว้ตามลำดับ โถงหน้า โถงกลาง แล้วโถงหลัง'), SAY_WHO, b('Throw the two moon blocks (jiaobei) to check the answer: one flat side up and one round side up means yes.', 'โยนไม้ปวย ไม้เสี่ยงทายรูปพระจันทร์เสี้ยว เพื่อถามว่าได้ไหม ถ้าคว่ำหนึ่งหงายหนึ่งแปลว่าได้')],
     offerings: [b('Flowers, fruit and sweets. Follow the temple’s current rules on incense.', 'ดอกไม้ ผลไม้ และขนม เรื่องจุดธูปให้ทำตามที่วัดกำหนด')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('Near Longshan Temple MRT. Check the hours before you go.', 'ใกล้ MRT หลงซานซื่อ ควรเช็กเวลาก่อนไป'),
+    visitNote: b('Near Longshan Temple MRT.', 'ใกล้ MRT หลงซานซื่อ'),
     sources: [SRC.longshan, SRC.poTraveloka470834, SRC.poWongnaiAsialoca],
   },
   {
@@ -373,16 +374,16 @@ export const ASIA_PLACES: Place[] = [
     kind: 'chinese-shrine',
     country: 'taiwan',
     region: b('Dihua Street, Datong, Taipei', 'ถนนตี๋ฮว่า เขตต้าถง ไทเป'),
-    deity: b('The City God, his wife, and Yue Lao, the old man who ties lovers together with a red thread', 'เทพเฉิงหวง ภรรยาเทพเฉิงหวง และเทพเย่ว์เหล่า ผู้ผูกด้ายแดงให้คู่รัก'),
+    deity: b('The City God, his wife, and Yue Lao, the old man who ties lovers together with a red thread', 'เทพเฉิงหวง (เจ้าพ่อหลักเมืองแบบจีน) ฮูหยินของเทพเฉิงหวง และเทพเย่ว์เหล่า ผู้ผูกด้ายแดงให้คู่รัก'),
     askFor: ['love'],
     why: b(
       'The best-known place in Taiwan to ask Yue Lao for a partner or a happy marriage. Thai visitors also buy a pair of lucky shoes here for love.',
       'ที่ขอคู่ที่ดังที่สุดในไต้หวัน คนมาขอเทพเย่ว์เหล่าให้ได้เจอคู่หรือชีวิตคู่ราบรื่น คนไทยนิยมซื้อรองเท้านำโชคเรื่องความรักกลับไปด้วย',
     ),
-    howToPray: [b('Light 3 sticks of incense, say your name and age, and bow three times.', 'จุดธูป 3 ดอก บอกชื่อ นามสกุล และอายุ แล้วกราบ 3 ครั้ง'), b('Go in by the right-hand door and pray in order: the Jade Emperor (Tian Gong), the City God, Yue Lao, then the City God’s wife.', 'เข้าทางประตูขวา ไหว้ตามลำดับ เทพเทียนกง เทพเฉิงหวง เทพเย่ว์เหล่า แล้วภรรยาเทพเฉิงหวง'), b('Tell Yue Lao what kind of partner you hope for.', 'บอกเทพเย่ว์เหล่าว่าอยากได้คู่แบบไหน')],
+    howToPray: [b('Light 3 sticks of incense, say your name and age, and bow three times.', 'จุดธูป 3 ดอก บอกชื่อ นามสกุล และอายุ แล้วกราบ 3 ครั้ง'), b('Go in by the right-hand door and pray in order: the Jade Emperor (Tian Gong), the City God, Yue Lao, then the City God’s wife.', 'เข้าทางประตูขวา ไหว้ตามลำดับ ทีกง (เทพฟ้า) เทพเฉิงหวง เทพเย่ว์เหล่า แล้วฮูหยินของเทพเฉิงหวง'), b('Tell Yue Lao what kind of partner you hope for.', 'บอกเทพเย่ว์เหล่าว่าอยากได้คู่แบบไหน')],
     offerings: [b('3 sticks of incense and sweets.', 'ธูป 3 ดอก และขนมหวาน'), b('If you buy the lucky shoes, carry them round the incense burner three times and keep them in your bedroom wardrobe, toes pointing in.', 'ถ้าซื้อรองเท้านำโชค ให้ถือเดินวนกระถางธูป 3 รอบ แล้วเก็บไว้ในตู้เสื้อผ้าในห้องนอน หันหัวรองเท้าเข้าตู้')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('A small, busy temple; the staff hand out an English guide. Check the hours before you go.', 'วัดเล็กแต่คนเยอะ มีคู่มือภาษาอังกฤษให้ ควรเช็กเวลาก่อนไป'),
+    visitNote: b('A small, busy temple; the staff hand out an English guide.', 'วัดเล็กแต่คนเยอะ มีคู่มือภาษาอังกฤษให้'),
     sources: [SRC.ktcAsia, SRC.poDaysplustr9, SRC.poKtcMustvisi],
   },
   // Japan
@@ -401,7 +402,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [SHINTO_WASH, SHINTO_BOW, b('Walk up through the torii gates as far as you like; the full loop takes about two hours.', 'เดินลอดซุ้มโทริอิขึ้นเขาไปเท่าที่ไหว ถ้าเดินครบรอบใช้เวลาราวสองชั่วโมง')],
     offerings: [b('A coin in the offering box. Fox-shaped ema (wooden wish plaques) are sold to write your wish on.', 'หยอดเหรียญในกล่อง มีแผ่นไม้เอมะรูปหัวสุนัขจิ้งจอกให้เขียนคำขอ')],
     etiquette: [SHINTO_MANNERS, QUIET],
-    visitNote: b('Open 24 hours with no entrance fee. Next to JR Inari Station. Very crowded by day; check before you go.', 'เปิด 24 ชั่วโมง ไม่เสียค่าเข้า ติดสถานี JR อินาริ กลางวันคนเยอะมาก ควรเช็กก่อนไป'),
+    visitNote: b('Open 24 hours with no entrance fee. Next to JR Inari Station. Very crowded by day.', 'เปิด 24 ชั่วโมง ไม่เสียค่าเข้า ติดสถานี JR อินาริ กลางวันคนเยอะมาก'),
     sources: [SRC.fushimi, SRC.poMushroomtrMakemeri],
   },
   {
@@ -419,7 +420,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [SHINTO_WASH, SHINTO_BOW, b('Write your wish on an ema (wooden plaque) and hang it up.', 'เขียนคำขอบนแผ่นไม้เอมะ แล้วแขวนไว้')],
     offerings: [b('A coin in the offering box. Love charms (omamori) and English fortune slips are sold.', 'หยอดเหรียญในกล่อง มีเครื่องรางความรัก (โอมาโมริ) และใบเซียมซีภาษาอังกฤษขาย')],
     etiquette: [SHINTO_MANNERS, b('Weddings are held here often; keep out of the way of the party.', 'มีงานแต่งงานบ่อย อย่าเดินขวางขบวน')],
-    visitNote: b('About 5 minutes’ walk from Iidabashi Station. Check the hours before you go.', 'เดินจากสถานีอีดะบาชิราว 5 นาที ควรเช็กเวลาก่อนไป'),
+    visitNote: b('About 5 minutes’ walk from Iidabashi Station.', 'เดินจากสถานีอีดะบาชิราว 5 นาที'),
     sources: [SRC.tokyoDaijingu, SRC.tokyoDaijinguWiki, SRC.poWongnaiAsialoca],
   },
   {
@@ -437,7 +438,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [SHINTO_WASH, b('At this shrine people bow twice, clap four times, make the wish, then bow once.', 'ที่นี่โค้ง 2 ครั้ง ตบมือ 4 ครั้ง อธิษฐาน แล้วโค้งอีก 1 ครั้ง')],
     offerings: [b('A coin in the offering box; matchmaking charms are sold.', 'หยอดเหรียญในกล่อง มีเครื่องรางขอคู่ขาย')],
     etiquette: [SHINTO_MANNERS, QUIET],
-    visitNote: b('Far from Tokyo and Osaka; most people come by train or bus from Izumo city. Check before you go.', 'อยู่ไกลจากโตเกียวและโอซากะ ส่วนใหญ่ไปต่อรถไฟหรือรถเมล์จากตัวเมืองอิซูโมะ ควรเช็กก่อนไป'),
+    visitNote: b('Far from Tokyo and Osaka; most people come by train or bus from Izumo city.', 'อยู่ไกลจากโตเกียวและโอซากะ ส่วนใหญ่ไปต่อรถไฟหรือรถเมล์จากตัวเมืองอิซูโมะ'),
     sources: [SRC.izumo],
   },
   {
@@ -455,7 +456,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [SHINTO_BOW, b('Write your name and your partner’s (or the person you like) on wish plaques and tie them side by side.', 'เขียนชื่อตัวเองและชื่อคนรักหรือคนที่ชอบลงบนแผ่นขอพร แล้วผูกคู่กันบนกระดาน')],
     offerings: [b('A coin in the offering box.', 'หยอดเหรียญในกล่อง')],
     etiquette: [SHINTO_MANNERS, QUIET],
-    visitNote: b('The rope is changed on 5 May, 5 September and mid-December, which people say are good days to come. Check before you go.', 'มีพิธีเปลี่ยนเชือกวันที่ 5 พฤษภาคม 5 กันยายน และกลางเดือนธันวาคม ซึ่งคนนิยมมาไหว้ ควรเช็กก่อนไป'),
+    visitNote: b('The rope is changed on 5 May, 5 September and mid-December, which people say are good days to come.', 'มีพิธีเปลี่ยนเชือกวันที่ 5 พฤษภาคม 5 กันยายน และกลางเดือนธันวาคม ซึ่งคนนิยมมาไหว้'),
     sources: [SRC.ktcAsia, SRC.poKtcMustvisi],
   },
   {
@@ -473,7 +474,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [SHINTO_WASH, SHINTO_BOW, b('Write your exam and your wish on an ema (wooden plaque) and hang it up.', 'เขียนชื่อการสอบและคำขอบนแผ่นไม้เอมะ แล้วแขวนไว้')],
     offerings: [b('A coin in the offering box; study charms are sold.', 'หยอดเหรียญในกล่อง มีเครื่องรางเรื่องเรียนขาย')],
     etiquette: [SHINTO_MANNERS, QUIET],
-    visitNote: b('The plum festival is on 25 February. Check the hours before you go.', 'เทศกาลดอกบ๊วยวันที่ 25 กุมภาพันธ์ ควรเช็กเวลาก่อนไป'),
+    visitNote: b('The plum festival is on 25 February.', 'เทศกาลดอกบ๊วยวันที่ 25 กุมภาพันธ์'),
     sources: [SRC.kitano],
   },
   {
@@ -482,7 +483,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'japan',
     region: b('Narita, Chiba (near Narita Airport)', 'เมืองนาริตะ จังหวัดชิบะ (ใกล้สนามบินนาริตะ)'),
-    deity: b('Fudo Myoo, the fierce Buddhist guardian surrounded by flames', 'ฟุโดเมียวโอ (อจลนาถ) ผู้พิทักษ์ในศาสนาพุทธ ล้อมด้วยเปลวไฟ'),
+    deity: b('Fudo Myoo, the fierce Buddhist guardian surrounded by flames', 'พระอจลนาถ (ฟุโดเมียวโอ) ผู้พิทักษ์พุทธศาสนา ล้อมด้วยเปลวไฟ'),
     askFor: ['safety', 'protection'],
     why: b(
       'Japan’s best-known temple for road safety. It has a hall just for blessing cars, and new car owners and transport firms bring their vehicles. Over three million people visit in the first three days of the year.',
@@ -491,7 +492,7 @@ export const ASIA_PLACES: Place[] = [
     howToPray: [b('Write your wish on a wooden stick (gomagi), which the monks burn in the fire ritual (goma) held several times a day.', 'เขียนคำขอลงไม้โกมากิ ซึ่งพระจะเผาในพิธีไฟโกมะที่จัดหลายรอบต่อวัน'), b('Join the goma ritual in the Great Main Hall.', 'เข้าร่วมพิธีโกมะในโถงหลัก'), b('Buy a road-safety charm for your car.', 'ซื้อเครื่องรางเดินทางปลอดภัยไว้ติดรถ')],
     offerings: [b('A donation for the goma ritual or car blessing; road-safety charms are sold.', 'ค่าทำพิธีโกมะหรือพิธีให้รถ มีเครื่องรางเดินทางปลอดภัยขาย')],
     etiquette: [QUIET, b('Take off your hat inside the halls.', 'ถอดหมวกในโถง')],
-    visitNote: b('About 10 minutes by train from Narita Airport, a good stop on a long layover. Check ritual times before you go.', 'นั่งรถไฟจากสนามบินนาริตะราว 10 นาที แวะได้ถ้ารอต่อเครื่องนาน ควรเช็กเวลาพิธีก่อนไป'),
+    visitNote: b('About 10 minutes by train from Narita Airport, a good stop on a long layover.', 'นั่งรถไฟจากสนามบินนาริตะราว 10 นาที แวะได้ถ้ารอต่อเครื่องนาน'),
     sources: [SRC.narita, SRC.naritaWiki],
   },
   // Korea
@@ -505,12 +506,12 @@ export const ASIA_PLACES: Place[] = [
     askFor: ['study', 'health'],
     why: b(
       'People believe this Buddha answers one heartfelt prayer. Before Korea’s university entrance exam (수능), parents and students climb up to pray for a good result.',
-      'เชื่อกันว่าพระองค์นี้ตอบคำขอที่ขอด้วยใจจริงหนึ่งข้อ ก่อนสอบเข้ามหาวิทยาลัย (ซูนึง) พ่อแม่และนักเรียนจะเดินขึ้นเขามาขอให้สอบได้',
+      'เชื่อกันว่าถ้าขอด้วยใจจริงหนึ่งข้อ ท่านจะประทานให้ ก่อนสอบเข้ามหาวิทยาลัย (ซูนึง) พ่อแม่และนักเรียนจะเดินขึ้นเขามาขอให้สอบได้',
     ),
     howToPray: [b('Climb the mountain path to the statue.', 'เดินขึ้นเขาไปถึงองค์พระ'), b('Bow, and make one wish with all your heart.', 'กราบ แล้วขอเรื่องเดียวอย่างตั้งใจ')],
     offerings: [b('Candles or a donation.', 'เทียน หรือทำบุญ')],
     etiquette: [b('Wear good shoes for the steep stone steps.', 'ใส่รองเท้าที่เดินสะดวก ทางเป็นบันไดหินชัน'), QUIET],
-    visitNote: b('The path is long and steep. Check the weather and path before you go.', 'ทางเดินขึ้นยาวและชัน ควรเช็กอากาศและเส้นทางก่อนไป'),
+    visitNote: b('The path is long and steep. Go on a dry day if you can.', 'ทางเดินขึ้นยาวและชัน เลือกไปวันที่ฝนไม่ตกจะดีกว่า'),
     sources: [SRC.gatbawi],
   },
 ]

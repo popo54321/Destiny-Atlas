@@ -186,9 +186,11 @@ describe('Places to pray', () => {
     const love = filterPlaces(PLACES, null, 'love')
     expect(love.length).toBeGreaterThan(5)
     expect(love[0].askFor[0]).toBe('love')
-    expect(filterPlaces(PLACES, 'japan', 'study').map((p) => p.id)).toEqual(['kitano-tenmangu'])
+    expect(filterPlaces(PLACES, 'japan', 'study').map((p) => p.id)).toEqual(['kitano-tenmangu', 'dazaifu-tenmangu'])
     expect(placeCountries(PLACES)[0]).toBe('thailand')
-    expect(placeCountries(PLACES)).not.toContain('india')
+    // India had no place at all until J43.
+    for (const c of ['india', 'nepal', 'sri-lanka', 'bhutan'] as const) expect(placeCountries(PLACES)).toContain(c)
+    expect(filterPlaces(PLACES, null, null, null, 'rahu').map((p) => p.id)).toEqual(['wat-sisa-thong'])
     expect(wishCounts(PLACES, null).court).toBeGreaterThanOrEqual(3)
     expect(mapLink(PLACES[0])).toBe('https://www.google.com/maps/search/?api=1&query=13.7443,100.5404')
     // With a street address, the search uses it; without one, the name and region.
