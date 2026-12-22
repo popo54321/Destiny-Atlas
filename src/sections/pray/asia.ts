@@ -60,7 +60,7 @@ export const ASIA_PLACES: Place[] = [
     askFor: ['luck', 'protection', 'health'],
     why: b(
       'The temple dates from 1563 and holds the city pillar. People come for wishes of every kind, and to ask a question with a small Buddha image that is lifted from its cushion.',
-      'วัดสร้างเมื่อ พ.ศ. 2106 เป็นที่ตั้งเสาหลักเมือง คนมาขอพรได้ทุกเรื่อง และมาเสี่ยงทายกับพระองค์เล็กที่ยกขึ้นจากหมอน',
+      'วัดสร้างเมื่อ พ.ศ. 2106 เป็นที่ตั้งเสาหลักเมือง คนมาขอพรได้ทุกเรื่อง และมาเสี่ยงทายด้วยการยกพระพุทธรูปองค์เล็กขึ้นจากหมอน',
     ),
     howToPray: [b('Ask a monk for a blessing in the front room if you like.', 'ถ้าต้องการ ขอให้พระในห้องด้านหน้าผูกแขนให้พร'), b('Think of your question or wish and lift the small Buddha off its cushion three times.', 'ตั้งคำถามหรือคำขอในใจ แล้วยกพระองค์เล็กขึ้นจากหมอน 3 ครั้ง'), b('People say that if it feels right, the wish will be granted.', 'เชื่อกันว่าถ้ารู้สึกว่าใช่ คำขอจะสมหวัง')],
     offerings: [b('Bananas, coconuts, flowers, incense and candles, sold at the entrance.', 'กล้วย มะพร้าว ดอกไม้ ธูป และเทียน มีขายหน้าวัด'), b('When a wish comes true, people come back with more offerings to say thanks.', 'เมื่อสมหวัง คนจะกลับมาถวายของแก้บน')],
@@ -501,7 +501,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'korea',
     region: b('Gyeongsan, near Daegu', 'เมืองคยองซาน ใกล้แทกู'),
-    deity: b('A 4-metre stone Medicine Buddha on a mountain peak, wearing a flat stone like a hat', 'พระไภษัชยคุรุหินสูง 4 เมตร บนยอดเขา มีแผ่นหินแบนบนศีรษะเหมือนหมวก'),
+    deity: b('A 4-metre stone Medicine Buddha on a mountain peak, wearing a flat stone like a hat', 'พระไภษัชยคุรุหินสูง 4 เมตร บนยอดเขา มีแผ่นหินแบนบนพระเศียรเหมือนหมวก'),
     askFor: ['study', 'health'],
     why: b(
       'People believe this Buddha answers one heartfelt prayer. Before Korea’s university entrance exam (수능), parents and students climb up to pray for a good result.',
