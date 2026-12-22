@@ -17,6 +17,7 @@ import { chineseNewYear, startYear } from '../../sections/birth/chong.ts'
 import { FESTIVAL_YEARS } from '../../sections/festivals/dates.ts'
 import { birthLine } from '../../shared/askai/askText.ts'
 import { _resetLensCache, type Lens } from '../../shared/lens/lens.ts'
+import { exportPerson } from '../export/options.ts'
 import { peekFestivalAsk } from '../festivals/handoff.ts'
 import HomePage from './HomePage.tsx'
 import { seasonOn } from './season.ts'
@@ -151,6 +152,7 @@ describe('what a date alone rests on', () => {
     updatePerson(id, { ...activePerson().form, name: 'Bee' })
     expect(activePerson().dateOnly).toBe(true)
     const file = exportPeople()
+    expect(exportPerson(personFor(getPeople(), activePerson()), { birth: '', current: '' } as never).person!.dateOnly).toBe(true)
     expect(birthLine(activePerson(), 0, 'en')).toContain('not given')
     updatePerson(id, { ...activePerson().form, gender: 'female' })
     expect(activePerson().dateOnly).toBeFalsy()

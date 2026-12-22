@@ -78,6 +78,7 @@ function birthLine(p: ExportPerson): string {
     `- Name: ${p.name}`,
     `- Born: ${d} ${t}, ${i.timeZone} (${offsetLabel(i.timeZone, p.chart.utcMillis)})${place ? `, ${place}` : ''}`,
     `- Gender: ${i.gender}`,
+    ...(p.dateOnly ? ['- Only the birth date was given. The birthplace and gender above were assumed, so treat anything that depends on them as unsure.'] : []),
     `- Birth moment (UTC): ${new Date(p.chart.utcMillis).toISOString().slice(0, 16).replace('T', ' ')}`,
     `- Bazi pillars: ${pillars}; ${rules.join('; ')}`,
   ].join('\n')
