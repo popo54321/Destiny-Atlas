@@ -3,7 +3,7 @@
 // itself is DayReading, which the Calendar tab also shows for a tapped day. On a
 // computer the answer card sits beside the hours and the detail (ROADMAP J21).
 // Above it, only when there is one, a vow whose day of thanks is near (J35).
-import { Suspense, lazy } from 'react'
+import { Suspense, lazy, useEffect, useState } from 'react'
 import { DayReading } from './DayReading.tsx'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { pick } from '../../i18n/lang.ts'
@@ -20,15 +20,19 @@ export { DayReading }
 export default function TodayPage({ go }: Partial<TabProps>) {
   usePageArt(null)
   const wide = useLayout() === 'computer'
+  const [drawn, setDrawn] = useState(false)
+  useEffect(() => setDrawn(true), [])
   return (
     <>
       <VowsDue go={go} />
       <DayReading
         wide={wide}
         after={
-          <Suspense fallback={null}>
-            <HolyDays />
-          </Suspense>
+          drawn && (
+            <Suspense fallback={null}>
+              <HolyDays />
+            </Suspense>
+          )
         }
         head={
           <h2>

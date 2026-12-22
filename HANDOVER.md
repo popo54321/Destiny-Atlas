@@ -99,7 +99,7 @@ Po asked to read the arts of one tradition together, since many overlap, and for
 ```bash
 npm install
 npm run dev        # local dev server
-npm test           # Vitest, all tests (1,945 at the last count, 22 December 2026)
+npm test           # Vitest, all tests (1,980 at the last count, 22 December 2026)
 npm run lint       # oxlint, must show 0 warnings
 npm run build      # type check and production build
 npm run contrast   # opens every page in Chromium and lists any text too faint to read
@@ -1253,3 +1253,21 @@ A 10-year export with every art and Good days used to run in the page, one step 
 - Rules: upper = (counted age + year number) mod 8, middle = (days in the birth month that year + month number) mod 6, lower = (lunar birth day + day number) mod 3; 0 reads as 8, 6 or 3. Numbers from the tables of 만복가 (after 김중순) and Encykorea. Dates by the Korean lunar calendar (`UTC9`). Leap-month births read as the ordinary month; day 30 in a 29-day month reads as day 29.
 - Limits: editions differ in a few verses (221, 243, 331, 343, 353, 522). Text from nangwol.com/post/5332 (National Library manuscript beside a modern printing). Yi Ji-ham's authorship is doubtful and the page says so. A newspaper example (1975-03-15, 2006, 422) disagrees with the published tables and isn't used.
 - Tests: `tojeong.test.ts` (sources' worked numbers, all 144 verses, leap and short months), `koreanBook.test.tsx`.
+
+## Festivals and holy days, fuller (J39, added 22 December 2026)
+
+- **Data:** 88 entries: 23 Indian, 19 Chinese, 14 Western, 13 Thai, 10 Japanese, 9 Korean. New files in `src/sections/festivals/`: `korean.ts`, `western.ts`, `chineseGods.ts`, `hinduDays.ts`, `thaiDays.ts`, `dayNames.ts` (the names of each Ekadashi and so on) and `firstTime.ts` (one easy thing to do, required for every entry). `Festival.kind` is `festival` (the default), `shrine` (a god's day) or `monthly`.
+- **Dates:** `festivalDates(id, year)` gives every date in a year; `festivalDate` still gives the first. A date can carry `main` (the day that counts), `days` (a name for each day) and its own `name`. Tests hold them to published lists (`published.ts`: drikpanchang.com, timeanddate.com, KASI, Thairath, the Thai official holidays).
+- **One place for "what is on":** `upcoming.ts`. `holyDaysOn(day, cultures)`, `startingOn`, `nextWithin`, `nameOn`. Today (`pages/today/HolyDays.tsx`), Home's card (`holyToday.ts`), the Calendar and the Festivals page all use it. A festival longer than nine days is named only on its first, main and last day.
+- **Page:** the list runs for 12 months from today, with the monthly days and the ones already past in groups of their own. `handoff.ts` lets Today and the Calendar open one festival. Filters by tradition (including a mix, J49) and by kind.
+- **Calendar file:** `calendarFile.ts`, all-day events in the reader's language, no alarms (reminders are J40).
+- **Limits:** Hindu days are worked out for New Delhi, so a temple elsewhere can be a day apart, and the texts say so. Fasting days carry a health note. The Hindu monthly days take about 40 ms a year to work out, so only the years that matter are asked for.
+
+## Places to pray, fuller (J43, added 22 December 2026)
+
+- **Data:** 172 places in 19 countries (103 in Thailand). `southAsia.ts` is India, Nepal, Sri Lanka and Bhutan; `asiaNew.ts` is new places in Myanmar, Japan, Korea and others. `more.ts` holds hours, fee, getting there and what not to do for the places people ask about most, joined by id over the place's own fields, with sources in `sourcesMore.ts` (pages opened on 22 December 2026). Where sources disagree on hours, the entry says so.
+- **Giving thanks:** `thanksOf(place)` in `thanks.ts` gives the place's own custom, or the common one for that kind of place, marked as such.
+- **Gods:** `deities.ts`, 24 gods and holy figures with every name people use, and the places for each. A place's page links to the other places with the same god.
+- **Search:** `pages/pray/search.ts` on the shared search (`core/text/search.ts`). It reads whole sentences, Thai or English, and splits them into what to ask for, the god, the country or area and the kind of place; a place must fit each part named. If nothing fits all of them, the nearest show, with a line saying so.
+- **Prices and hours change.** Prices say the month they were read. Myanmar entries tell people to check travel advice first.
+- **Tests:** `pages/pray/search.test.ts`.
