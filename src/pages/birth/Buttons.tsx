@@ -5,6 +5,7 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { openPlace } from '../pray/handoff.ts'
 import { animalName, placeById } from './helpers.ts'
 import { BIRTH_WORDS } from './words.ts'
+import './birth.css'
 
 /** The twelve animals as buttons. */
 export function AnimalButtons({ value, onPick }: { value: Branch | null; onPick: (b: Branch) => void }) {

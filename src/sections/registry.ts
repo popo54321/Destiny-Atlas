@@ -11,6 +11,7 @@ import { festivals } from './festivals/index.ts'
 import { signs } from './signs/index.ts'
 import { compass } from './compass/index.ts'
 import { birth } from './birth/index.ts'
+import { chants } from './chants/index.ts'
 import type { SectionModule } from './types.ts'
 
 /**
@@ -21,7 +22,7 @@ import type { SectionModule } from './types.ts'
  * and numbers (J6) and Lucky home (J7) left the planned list and come after
  * Places to pray, in that order. The feng shui compass (J9) comes last.
  */
-export const SECTIONS: readonly SectionModule[] = [charts, charms, pray, dreams, festivals, signs, names, house, compass, birth]
+export const SECTIONS: readonly SectionModule[] = [charts, charms, pray, dreams, festivals, signs, names, house, compass, birth, chants]
 
 /**
  * The order of the tabs (Po, 16 December 2026), which the home page's links follow:

@@ -1,0 +1,189 @@
+// A private list of vows (บนไว้ / แก้บน, ROADMAP J35) for the person chosen in the header. Kept in
+// this browser (src/people/vows.ts) and in the people file. The words stay calm: a late vow is
+// still welcome, and nothing here says bad luck follows.
+import { useEffect, useState } from 'react'
+import { useWords } from '../../core/text/t.ts'
+import { useLang } from '../../i18n/lang.ts'
+import { activePerson, personLabel, usePeople } from '../../people/people.ts'
+import { EMPTY_VOW, addVow, daysLeft, inOrder, localToday, removeVow, setVowDone, updateVow, useVows, vowsOf, type Vow, type VowForm } from '../../people/vows.ts'
+import { SRC } from '../../sections/chants/sources.ts'
+import type { TabProps } from '../../sections/types.ts'
+import { Fold } from '../../shared/answer/Fold.tsx'
+import { usePageArt } from '../../systems/pageTheme.ts'
+import { askGoodDays } from '../gooddays/handoff.ts'
+import { Lines, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
+import { clearVowAsk, openChant, peekVowAsk } from './handoff.ts'
+import { dueLine } from './vowText.ts'
+import { VOW_WORDS } from './words.ts'
+import './chants.css'
+
+/** How far ahead "Find a good day to go" looks when the vow has no date, or its date has passed. */
+const LOOK_AHEAD = 30
+
+function VowEditor({ start, title, onSave, onClose }: { start: VowForm; title: string; onSave: (f: VowForm) => void; onClose: () => void }) {
+  const w = useWords(VOW_WORDS)
+  const [f, setF] = useState(start)
+  const [short, setShort] = useState(false)
+  const set = (k: keyof VowForm) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value })
+  return (
+    <form
+      className="card vow-form"
+      onSubmit={(e) => {
+        e.preventDefault()
+        if (f.to.trim() || f.promised.trim()) onSave(f)
+        else setShort(true)
+      }}
+    >
+      <h3>{title}</h3>
+      <label>
+        {w.to}
+        <input type="text" value={f.to} placeholder={w.toHint} maxLength={120} onChange={set('to')} />
+      </label>
+      <label>
+        {w.where}
+        <input type="text" value={f.where} placeholder={w.whereHint} maxLength={160} onChange={set('where')} />
+      </label>
+      <label>
+        {w.asked}
+        <textarea rows={2} value={f.asked} placeholder={w.askedHint} maxLength={600} onChange={set('asked')} />
+      </label>
+      <label>
+        {w.promised}
+        <textarea rows={2} value={f.promised} placeholder={w.promisedHint} maxLength={600} onChange={set('promised')} />
+      </label>
+      <label>
+        {w.made}
+        <input type="date" value={f.made} min="1900-01-01" max="2200-12-31" onChange={set('made')} />
+      </label>
+      <label>
+        {w.due}
+        <input type="date" value={f.due} min="1900-01-01" max="2200-12-31" onChange={set('due')} />
+      </label>
+      <p className="small muted">{w.dueNote}</p>
+      {short && (
+        <p className="small" role="alert">
+          {w.needOne}
+        </p>
+      )}
+      <div className="vow-actions">
+        <button type="submit" className="btn">
+          {w.save}
+        </button>
+        <button type="button" className="btn secondary" onClick={onClose}>
+          {w.cancel}
+        </button>
+      </div>
+    </form>
+  )
+}
+
+function VowCard({ v, today, onEdit, go }: { v: Vow; today: string; onEdit: () => void; go: TabProps['go'] }) {
+  const w = useWords(VOW_WORDS)
+  const left = daysLeft(v, today)
+  const findDay = () => {
+    askGoodDays({ purpose: 'vowthanks', from: today, days: left !== null && left > 0 ? Math.min(left + 1, 90) : LOOK_AHEAD })
+    go('gooddays')
+  }
+  const line = (label: string, text: string) =>
+    text && (
+      <div>
+        <dt>{label}</dt>
+        <dd>{text}</dd>
+      </div>
+    )
+  return (
+    <section className={`card vow-card${v.done ? ' done' : ''}`}>
+      <h3>{v.to || w.noName}</h3>
+      <p className="vow-due">{v.done ? w.doneOn(w.date(v.done)) : dueLine(v, today, w)}</p>
+      <dl className="chant-meanings">
+        {line(w.where, v.where)}
+        {line(w.asked, v.asked)}
+        {line(w.promised, v.promised)}
+      </dl>
+      {v.made && <p className="small muted">{w.madeOn(w.date(v.made))}</p>}
+      <div className="vow-actions">
+        <button type="button" className={`btn${v.done ? ' secondary' : ''}`} onClick={() => setVowDone(v.id, v.done ? null : today)}>
+          {v.done ? w.notDone : w.markDone}
+        </button>
+        {!v.done && (
+          <button type="button" className="btn secondary" onClick={findDay}>
+            {w.findDay}
+          </button>
+        )}
+        <button type="button" className="btn secondary" onClick={onEdit}>
+          {w.edit}
+        </button>
+        <button type="button" className="btn secondary" onClick={() => confirm(w.removeAsk(v.to || w.noName)) && removeVow(v.id)}>
+          {w.remove}
+        </button>
+      </div>
+    </section>
+  )
+}
+
+export default function VowsPage({ go }: TabProps) {
+  usePageArt(null)
+  const [lang] = useLang()
+  const w = useWords(VOW_WORDS)
+  const { people } = usePeople()
+  const person = activePerson()
+  const vows = inOrder(vowsOf(person.id, useVows()))
+  const today = localToday()
+  // A place in Places to pray can begin a vow made there. `edit` is a vow's id, or 'new'.
+  const [begun] = useState(peekVowAsk)
+  useEffect(clearVowAsk, [])
+  const [edit, setEdit] = useState<string | null>(begun ? 'new' : null)
+  const open = vows.filter((v) => !v.done)
+  const done = vows.filter((v) => v.done)
+  const card = (v: Vow) =>
+    edit === v.id ? (
+      <VowEditor key={v.id} start={v} title={w.editTitle} onClose={() => setEdit(null)} onSave={(f) => { updateVow(v.id, f); setEdit(null) }} />
+    ) : (
+      <VowCard key={v.id} v={v} today={today} go={go} onEdit={() => setEdit(v.id)} />
+    )
+  return (
+    <div className="shelf-page vows-page">
+      <ShelfIntro pose="wai" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+        <p>{w.intro}</p>
+      </ShelfIntro>
+      {(people.length > 1 || person.form.name.trim()) && <h3 className="vow-whose">{w.whose(personLabel(person, people.indexOf(person), lang))}</h3>}
+      {edit === 'new' ? (
+        <VowEditor start={begun ?? { ...EMPTY_VOW, made: today }} title={w.formTitle} onClose={() => setEdit(null)} onSave={(f) => { addVow(person.id, f); setEdit(null) }} />
+      ) : (
+        <p>
+          <button type="button" className="btn" onClick={() => setEdit('new')}>
+            {w.add}
+          </button>
+        </p>
+      )}
+      {!vows.length && edit !== 'new' && <p className="muted">{w.none}</p>}
+      {open.map(card)}
+      {done.length > 0 && <Fold title={w.doneTitle(done.length)}>{done.map(card)}</Fold>}
+      <Fold title={w.howTitle}>
+        <Lines items={w.how} />
+      </Fold>
+      <Fold title={w.lateTitle}>
+        <Lines items={w.late} />
+        <p className="vow-actions">
+          <button type="button" className="btn secondary" onClick={() => openChant(go, 'undo-vow')}>
+            {w.undo}
+          </button>
+          <button type="button" className="btn secondary" onClick={() => openChant(go, 'take-back')}>
+            {w.takeBack}
+          </button>
+        </p>
+      </Fold>
+      <p className="vow-actions">
+        <button type="button" className="btn secondary" onClick={() => go('chants')}>
+          {w.toChants}
+        </button>
+        <button type="button" className="btn secondary" onClick={() => go('pray')}>
+          {w.toPlaces}
+        </button>
+      </p>
+      <Fold title={w.sources}>
+        <Sources sources={[SRC.forgottenVow, SRC.vowHow]} />
+      </Fold>
+    </div>
+  )
+}

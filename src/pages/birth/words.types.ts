@@ -80,12 +80,9 @@ export interface BirthWords {
     story: string
     prayerTitle: string
     first: string
-    namo: string
     short: (n: number) => string
-    sounds: string
     soundKey: string
     means: string
-    namoMeans: string
     shortMeans: string
     full: string
     fullNote: (n: number) => string
@@ -98,6 +95,8 @@ export interface BirthWords {
     openPlace: string
     songkran: (date: string, thai: string, chinese: string, place: string) => string
     allChedis: string
+    toItipiso: string
+    toChants: string
     toChong: string
   }
   /** On Year ahead: the line and button that open the clash-year page. */

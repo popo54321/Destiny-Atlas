@@ -21,7 +21,6 @@ import { EmptyShelf } from './Shelf.tsx'
 import { STONES } from '../../sections/charms/data.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
 import { _resetDiaryCache } from '../../people/dreamDiary.ts'
-import { _resetPeopleCache } from '../../people/people.ts'
 import { PLACES } from '../../sections/pray/data.ts'
 
 let root: Root | null = null
