@@ -52,6 +52,7 @@ const EN: HouseWords = {
   compassButton: 'Use the compass',
   houseChart: 'Open my house chart',
   houseChartNote: 'Feng shui’s Flying Stars art reads the whole house from the way it faces and the year it was built, room by room.',
+  numberLink: 'Is my house number lucky?',
   movingTitle: 'Moving day',
   movingText: 'Thai and Chinese custom both pick the day to move in with care. Good days can look one up for you in every art.',
   movingButton: 'Find a day to move in',
