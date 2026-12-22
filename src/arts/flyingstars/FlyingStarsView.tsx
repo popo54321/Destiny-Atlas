@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import NumberInput from '../../shared/NumberInput.tsx'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { activePerson, usePeople } from '../../people/people.ts'
+import ChartHead from '../../reading/ChartHead.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import { typedYear, yearIn } from '../../i18n/years.ts'
@@ -69,6 +70,8 @@ export default function FlyingStarsView({ chart: base, name }: { chart: ChartRes
 
   return (
     <>
+      <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <ChartHead system="flyingstars" />
       <section className="card fs-chart">
         <h2>
           {pick(W).fengShuiFlyingStars} <span className="cn small muted">玄空飛星</span>
@@ -122,7 +125,6 @@ export default function FlyingStarsView({ chart: base, name }: { chart: ChartRes
         )}
       </section>
 
-      <ReadingView reading={reading} title={pick(W).profileReading} />
       <CopyText text={text} />
     </>
   )

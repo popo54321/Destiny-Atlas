@@ -12,19 +12,19 @@
 <p>
 <b>Best months:</b> <!-- -->February 2027, March 2027, May 2027.</p>
 <p>
-<b>Hardest months:</b> <!-- -->January 2027, July 2027, October 2027.</p>
+<b>Months that need the most care:</b> <!-- -->January 2027, July 2027, October 2027.</p>
 <div class="ya-strip" aria-label="Month by month">
 <span class="ya-cell good" title="December 2026: Good">Dec</span>
-<span class="ya-cell hard" title="January 2027: Hard">Jan</span>
+<span class="ya-cell hard" title="January 2027: Needs care">Jan</span>
 <span class="ya-cell good" title="February 2027: Good">Feb</span>
 <span class="ya-cell good" title="March 2027: Good">Mar</span>
 <span class="ya-cell good" title="April 2027: Good">Apr</span>
 <span class="ya-cell good" title="May 2027: Good">May</span>
 <span class="ya-cell mixed" title="June 2027: Mixed">Jun</span>
-<span class="ya-cell hard" title="July 2027: Hard">Jul</span>
+<span class="ya-cell hard" title="July 2027: Needs care">Jul</span>
 <span class="ya-cell mixed" title="August 2027: Mixed">Aug</span>
 <span class="ya-cell mixed" title="September 2027: Mixed">Sep</span>
-<span class="ya-cell hard" title="October 2027: Hard">Oct</span>
+<span class="ya-cell hard" title="October 2027: Needs care">Oct</span>
 <span class="ya-cell good" title="November 2027: Good">Nov</span>
 </div>
 <p class="ya-next">
@@ -50,14 +50,14 @@
 </span>
 <span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 1 hard</p>
+<p class="small muted ya-count">2 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
-<li>Home and family: Western sees a good month; Thai and Indian sees a hard one.</li>
+<li>Home and family: Western sees a good month; Thai and Indian says it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -79,7 +79,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
@@ -128,7 +128,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
@@ -156,21 +156,21 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Rivals first, then talent<!-- -->.</b> Early in the month: bold moves and rivalry, and it takes extra effort. Later: creativity, enjoyment and better health, and it goes your way. Take care with home life and family. Help comes through work.<span class="muted ya-term">Month pillar 庚子 (月柱). The Chinese month starts about the 6th.</span>
+<b>Rivals first, then talent<!-- -->.</b> Early in the month: bold moves and rivalry, and it needs care. Later: creativity, enjoyment and better health, and it goes your way. Take care with home life and family. Help comes through work.<span class="muted ya-term">Month pillar 庚子 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-art-name">Indian</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
+<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<!-- --> Every month up to April 2027 says the same.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Mostly about your feelings, drive and thinking<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A dreamy, uncertain spell is touching your drive, but it is already easing off. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. Plus 1 smaller influence.<span class="muted ya-term">Saturn sextile your Moon, Neptune conjunction your Mars and Saturn conjunction your Mercury, plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, drive and thinking<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A dreamy, uncertain spell is touching your drive, but it is already easing off. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. Plus 1 smaller influence. What to do: work steadily on something that takes time.<span class="muted ya-term">Saturn sextile your Moon, Neptune conjunction your Mars and Saturn conjunction your Mercury, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -199,7 +199,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings talent, enjoyment and steady creative work. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).<span class="muted ya-term">월운 (月運) 庚子, from about 7 Dec</span>
+<b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings talent, enjoyment and steady creative work. It is a mixed month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).<span class="muted ya-term">월운 (月運) 庚子, from about 7 Dec</span>
 </span>
 </li>
 <li>
@@ -221,14 +221,14 @@
 <details class="card ya-month ya-hard">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>January 2027</b> <span class="ya-tone hard">Hard</span>
+<b>January 2027</b> <span class="ya-tone hard">Needs care</span>
 </span>
 <span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">1 of 7 say good, 3 hard</p>
+<p class="small muted ya-count">1 of 7 say good, 3 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -238,7 +238,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -251,7 +251,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -263,7 +263,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Love</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -274,7 +274,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -286,7 +286,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -299,7 +299,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -311,7 +311,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -325,23 +325,26 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Friends first, then special skills<!-- -->.</b> Early in the month: friends, partners and some healthy competition. Later: study, research and quiet time alone. Both take extra effort. Take care with home life, work and family.<span class="muted ya-term">Month pillar 辛丑 (月柱). The Chinese month starts about the 6th.</span>
+<b>Friends first, then special skills<!-- -->.</b> Early in the month: friends, partners and some healthy competition. Later: study, research and quiet time alone. Both need care. Take care with home life, work and family.<span class="muted ya-term">Month pillar 辛丑 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">Hard</span>
-<span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
-</span>
+<span class="ya-art-name">Indian</span>
+<span class="ya-tone hard">Needs care</span>
+<div class="small ya-said">
+<b>Growth and learning</b>
+<details class="ya-same">
+<summary>The same as in December 2026</summary>Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Mostly about your feelings, thinking and core self<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. A time of growth and luck is easing and supporting your core self, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 19 and 20 Jan.<span class="muted ya-term">Saturn sextile your Moon, Saturn conjunction your Mercury and Jupiter trine your Sun, plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, thinking and core self<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. A time of growth and luck is easing and supporting your core self, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 19 and 20 Jan. What to do: work steadily on something that takes time.<span class="muted ya-term">Saturn sextile your Moon, Saturn conjunction your Mercury and Jupiter trine your Sun, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -368,9 +371,9 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Independence and standing on your own feet<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit. Go gently with your personal life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛丑, from about 5 Jan</span>
+<b>Independence and standing on your own feet<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. This month needs care, so keep plans simple, rest more and check details before you commit. Go gently with your personal life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛丑, from about 5 Jan</span>
 </span>
 </li>
 <li>
@@ -396,7 +399,7 @@
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">4 of 6 say good, 1 hard</p>
+<p class="small muted ya-count">4 of 6 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 4 traditions agree.</span>
@@ -496,17 +499,20 @@
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">Hard</span>
-<span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
-</span>
+<span class="ya-art-name">Indian</span>
+<span class="ya-tone hard">Needs care</span>
+<div class="small ya-said">
+<b>Growth and learning</b>
+<details class="ya-same">
+<summary>The same as in December 2026</summary>Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone neutral">Not rated</span>
 <span class="small">
-<b>A quiet month<!-- -->.</b> Nothing big pushes on you from outside, so the month is what you make of it.<span class="muted ya-term">No close slow transits to your personal planets</span>
+<b>A quiet month<!-- -->.</b> Nothing big pushes on you from outside, so carry on with your own plans.<span class="muted ya-term">No close slow transits to your personal planets</span>
 </span>
 </li>
 <li>
@@ -535,7 +541,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Speaking out, new ideas and breaking old habits<!-- -->.</b> It also brings steady pay, saving and careful planning. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 壬寅, from about 4 Feb</span>
+<b>Speaking out, new ideas and breaking old habits<!-- -->.</b> It also brings steady pay, saving and careful planning. It is a good month for you, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 壬寅, from about 4 Feb</span>
 </span>
 </li>
 <li>
@@ -561,7 +567,7 @@
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">5 of 7 say good, 2 hard</p>
+<p class="small muted ya-count">5 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
@@ -662,17 +668,20 @@
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">Hard</span>
-<span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
-</span>
+<span class="ya-art-name">Indian</span>
+<span class="ya-tone hard">Needs care</span>
+<div class="small ya-said">
+<b>Growth and learning</b>
+<details class="ya-same">
+<summary>The same as in December 2026</summary>Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Mostly about your first impression<!-- -->.</b> A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. You may feel it most around 16 Mar.<span class="muted ya-term">Jupiter sextile your rising sign (transits)</span>
+<b>Mostly about your first impression<!-- -->.</b> A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. You may feel it most around 16 Mar. What to do: say yes to a chance to learn or grow.<span class="muted ya-term">Jupiter sextile your rising sign (transits)</span>
 </span>
 </li>
 <li>
@@ -684,7 +693,7 @@
 </li>
 <li>
 <span class="ya-art-name">Zi Wei</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
 <b>The month puts you yourself at the centre: a time of personal direction and new starts<!-- -->.</b> Expect delays and worries there, so go slowly. 10 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 命宮, Life, by the lunar month: 貪狼 化忌</span>
 </span>
@@ -701,7 +710,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Talent, enjoyment and steady creative work<!-- -->.</b> It also brings business chances, deals and travel. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 癸卯, from about 6 Mar</span>
+<b>Talent, enjoyment and steady creative work<!-- -->.</b> It also brings business chances, deals and travel. It is a good month for you, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 癸卯, from about 6 Mar</span>
 </span>
 </li>
 <li>
@@ -727,14 +736,14 @@
 </span>
 <span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 2 hard</p>
+<p class="small muted ya-count">2 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
-<li>Home and family: Western sees a good month; Chinese and Thai and Indian see a hard one.</li>
+<li>Home and family: Western sees a good month; Chinese and Thai and Indian say it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -755,7 +764,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
@@ -802,7 +811,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
@@ -828,23 +837,26 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Steady money first, then support<!-- -->.</b> Early in the month: steady earnings and responsibility, and it goes your way. Later: help from mentors, learning and rest, and it takes extra effort. Take care with family.<span class="muted ya-term">Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.</span>
+<b>Steady money first, then support<!-- -->.</b> Early in the month: steady earnings and responsibility, and it goes your way. Later: help from mentors, learning and rest, and it needs care. Take care with family.<span class="muted ya-term">Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">Hard</span>
-<span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
-</span>
+<span class="ya-art-name">Indian</span>
+<span class="ya-tone hard">Needs care</span>
+<div class="small ya-said">
+<b>Growth and learning</b>
+<details class="ya-same">
+<summary>The same as in December 2026</summary>Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Mostly about your first impression and love life<!-- -->.</b> A time of hard work and responsibility is gently helping your first impression, but it is already easing off. A time of growth and luck is putting pressure on your love life, but it is already easing off. A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 12 Apr.<span class="muted ya-term">Saturn sextile your rising sign, Jupiter square your Venus and Jupiter sextile your rising sign, plus 1 lighter contact (transits)</span>
+<b>Mostly about your first impression and love life<!-- -->.</b> A time of hard work and responsibility is gently helping your first impression, but it is already easing off. A time of growth and luck is putting pressure on your love life, but it is already easing off. A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 12 Apr. What to do: work steadily on something that takes time.<span class="muted ya-term">Saturn sextile your rising sign, Jupiter square your Venus and Jupiter sextile your rising sign, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -873,7 +885,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Steady pay, saving and careful planning<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. It is an even month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your family background, where friction comes easily.<span class="muted ya-term">월운 (月運) 甲辰, from about 5 Apr</span>
+<b>Steady pay, saving and careful planning<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. It is a mixed month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your family background, where friction comes easily.<span class="muted ya-term">월운 (月運) 甲辰, from about 5 Apr</span>
 </span>
 </li>
 <li>
@@ -899,7 +911,7 @@
 </span>
 <span class="ya-month-line small">Good for work, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">3 of 7 say good, 1 hard</p>
+<p class="small muted ya-count">3 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
@@ -994,13 +1006,13 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Opportunity first, then position<!-- -->.</b> Early in the month: opportunities, side income and a busy social life, and it goes your way. Later: recognition, promotion and commitments, and it takes extra effort. Take care with home life.<span class="muted ya-term">Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.</span>
+<b>Opportunity first, then position<!-- -->.</b> Early in the month: opportunities, side income and a busy social life, and it goes your way. Later: recognition, promotion and commitments, and it needs care. Take care with home life.<span class="muted ya-term">Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
 <b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
@@ -1010,7 +1022,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Mostly about your first impression and feelings<!-- -->.</b> A time of growth and luck is gently helping your first impression, but it is already easing off. A time of deep change is easing and supporting your feelings, but it is already easing off. You may feel it most around 12 May.<span class="muted ya-term">Jupiter sextile your rising sign and Pluto trine your Moon (transits)</span>
+<b>Mostly about your first impression and feelings<!-- -->.</b> A time of growth and luck is gently helping your first impression, but it is already easing off. A time of deep change is easing and supporting your feelings, but it is already easing off. You may feel it most around 12 May. What to do: say yes to a chance to learn or grow.<span class="muted ya-term">Jupiter sextile your rising sign and Pluto trine your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -1039,7 +1051,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Business chances, deals and travel<!-- -->.</b> It also brings responsibility, titles, rules and reputation. It is an even month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 乙巳, from about 6 May</span>
+<b>Business chances, deals and travel<!-- -->.</b> It also brings responsibility, titles, rules and reputation. It is a mixed month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 乙巳, from about 6 May</span>
 </span>
 </li>
 <li>
@@ -1065,7 +1077,7 @@
 </span>
 <span class="ya-month-line small">Good for love, health, travel and study; not good for work and money.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 4 hard</p>
+<p class="small muted ya-count">2 of 7 say good, 4 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not good for work and money.</span> <span class="small muted">4 of 5 traditions agree.</span>
@@ -1078,7 +1090,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -1091,7 +1103,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -1165,28 +1177,28 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Position first, then pressure<!-- -->.</b> Early in the month: recognition, promotion and commitments. Later: big tests and chances to take charge. Both take extra effort. Help comes through home life.<span class="muted ya-term">Month pillar 丙午 (月柱). The Chinese month starts about the 6th.</span>
+<b>Position first, then pressure<!-- -->.</b> Early in the month: recognition, promotion and commitments. Later: big tests and chances to take charge. Both need care. Help comes through home life.<span class="muted ya-term">Month pillar 丙午 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-art-name">Indian</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 12th from your Moon</span>
+<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<!-- --> Every month up to November 2027 says the same.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 12th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Mostly about your core self and feelings<!-- -->.</b> A time of hard work and responsibility is touching your core self, but it is already easing off. A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. You may feel it most around 10 Jun.<span class="muted ya-term">Saturn conjunction your Sun and Uranus conjunction your Moon (transits)</span>
+<b>Mostly about your core self and feelings<!-- -->.</b> A time of hard work and responsibility is touching your core self, but it is already easing off. A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. You may feel it most around 10 Jun. What to do: finish what you have promised before you take on more.<span class="muted ya-term">Saturn conjunction your Sun and Uranus conjunction your Moon (transits)</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Nine Star Ki</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
 <b>A quiet, low-energy time<!-- -->.</b> Progress is slow, so rest, study and plan. It is good for quiet romance and inner work.<span class="muted ya-term">Your star sits in the north square of the month’s board</span>
 </span>
@@ -1210,7 +1222,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Responsibility, titles, rules and reputation<!-- -->.</b> It also brings pressure, challenge and tests of nerve. It is an even month, so pick one or two things and finish them.<span class="muted ya-term">월운 (月運) 丙午, from about 6 Jun</span>
+<b>Responsibility, titles, rules and reputation<!-- -->.</b> It also brings pressure, challenge and tests of nerve. It is a mixed month, so pick one or two things and finish them.<span class="muted ya-term">월운 (月運) 丙午, from about 6 Jun</span>
 </span>
 </li>
 <li>
@@ -1232,14 +1244,14 @@
 <details class="card ya-month ya-hard">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>July 2027</b> <span class="ya-tone hard">Hard</span>
+<b>July 2027</b> <span class="ya-tone hard">Needs care</span>
 </span>
 <span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">0 of 7 say good, 4 hard</p>
+<p class="small muted ya-count">0 of 7 say good, 4 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -1249,7 +1261,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
@@ -1262,7 +1274,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -1274,7 +1286,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Love</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1285,7 +1297,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
@@ -1298,7 +1310,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1310,7 +1322,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1322,7 +1334,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
@@ -1337,23 +1349,26 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Pressure first, then special skills<!-- -->.</b> Early in the month: big tests and chances to take charge. Later: study, research and quiet time alone. Both take extra effort. Take care with family and future plans.<span class="muted ya-term">Month pillar 丁未 (月柱). The Chinese month starts about the 6th.</span>
+<b>Pressure first, then special skills<!-- -->.</b> Early in the month: big tests and chances to take charge. Later: study, research and quiet time alone. Both need care. Take care with family and future plans.<span class="muted ya-term">Month pillar 丁未 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">Mixed</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. Plus 1 smaller influence.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point), plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. Plus 1 smaller influence. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point), plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -1380,14 +1395,14 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Pressure, challenge and tests of nerve<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 丁未, from about 7 Jul</span>
+<b>Pressure, challenge and tests of nerve<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. This month needs care, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 丁未, from about 7 Jul</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Thai</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
 <b>A time for ambition, risk and sudden ups and downs<!-- -->.</b> These things take more care now, so go slowly and keep it simple. Think twice before a big gamble or a tempting shortcut. 13 to 21 Jul 2027: there may be news or changes to do with your partner, spending, money and children. 20 to 28 Jul 2027: there may be news or changes to do with you yourself, brothers and sisters and work.<span class="muted ya-term">Rahu (๘ ราหู) period of the year (อนุทักษา), your กาลกิณี (misfortune). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Mars in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
 </span>
@@ -1408,7 +1423,7 @@
 </span>
 <span class="ya-month-line small">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span>
 </summary>
-<p class="small muted ya-count">1 of 7 say good, 2 hard</p>
+<p class="small muted ya-count">1 of 7 say good, 2 say it needs care</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
 <span class="agree-badge split">Split</span> <span class="agree-sentence">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span> </p>
@@ -1426,7 +1441,7 @@
 </div>
 </div>
 <ul class="agree-sides small">
-<li>Study: Japanese and Western see a good month; Korean, Chinese and Thai and Indian see a hard one.</li>
+<li>Study: Japanese and Western see a good month; Korean, Chinese and Thai and Indian say it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -1448,7 +1463,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1459,7 +1474,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Love</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1470,7 +1485,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1508,7 +1523,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1522,23 +1537,26 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Support first, then rivals<!-- -->.</b> Early in the month: help from mentors, learning and rest. Later: bold moves and rivalry. Both take extra effort. Expect some friction and some help with future plans.<span class="muted ya-term">Month pillar 戊申 (月柱). The Chinese month starts about the 6th.</span>
+<b>Support first, then rivals<!-- -->.</b> Early in the month: help from mentors, learning and rest. Later: bold moves and rivalry. Both need care. Expect some friction and some help with future plans.<span class="muted ya-term">Month pillar 戊申 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">Mixed</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. You may feel it most around 6, 8 and 23 Aug.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon (transits)</span>
+<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. You may feel it most around 6, 8 and 23 Aug. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -1565,9 +1583,9 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Study, paperwork, qualifications and support from others<!-- -->.</b> It also brings competition, bold moves and money that comes and goes. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 戊申, from about 8 Aug</span>
+<b>Study, paperwork, qualifications and support from others<!-- -->.</b> It also brings competition, bold moves and money that comes and goes. This month needs care, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 戊申, from about 8 Aug</span>
 </span>
 </li>
 <li>
@@ -1593,7 +1611,7 @@
 </span>
 <span class="ya-month-line small">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 3 hard</p>
+<p class="small muted ya-count">2 of 7 say good, 3 say it needs care</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
 <span class="agree-badge split">Split</span> <span class="agree-sentence">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span> </p>
@@ -1611,8 +1629,8 @@
 </div>
 </div>
 <ul class="agree-sides small">
-<li>Work: Japanese and Thai and Indian see a good month; Western and Korean see a hard one.</li>
-<li>Money: Japanese sees a good month; Korean and Thai and Indian see a hard one.</li>
+<li>Work: Japanese and Thai and Indian see a good month; Western and Korean say it needs care.</li>
+<li>Money: Japanese sees a good month; Korean and Thai and Indian say it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -1658,7 +1676,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1683,7 +1701,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1695,7 +1713,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1709,23 +1727,26 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Special skills first, then friends<!-- -->.</b> Early in the month: study, research and quiet time alone. Later: friends, partners and some healthy competition. Both take extra effort. Take care with family. Help comes through work.<span class="muted ya-term">Month pillar 己酉 (月柱). The Chinese month starts about the 6th.</span>
+<b>Special skills first, then friends<!-- -->.</b> Early in the month: study, research and quiet time alone. Later: friends, partners and some healthy competition. Both need care. Take care with family. Help comes through work.<span class="muted ya-term">Month pillar 己酉 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">Mixed</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. Plus 3 smaller influences.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon, plus 3 lighter contacts (transits)</span>
+<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. Plus 3 smaller influences. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon, plus 3 lighter contacts (transits)</span>
 </span>
 </li>
 <li>
@@ -1752,9 +1773,9 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Unusual knowledge, intuition and specialist skills<!-- -->.</b> It also brings independence and standing on your own feet. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 己酉, from about 8 Sep</span>
+<b>Unusual knowledge, intuition and specialist skills<!-- -->.</b> It also brings independence and standing on your own feet. This month needs care, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 己酉, from about 8 Sep</span>
 </span>
 </li>
 <li>
@@ -1776,18 +1797,18 @@
 <details class="card ya-month ya-hard">
 <summary class="ya-month-head">
 <span class="ya-month-name">
-<b>October 2027</b> <span class="ya-tone hard">Hard</span>
+<b>October 2027</b> <span class="ya-tone hard">Needs care</span>
 </span>
 <span class="ya-month-line small">Unclear for love; not good for work, money, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">0 of 7 say good, 2 hard</p>
+<p class="small muted ya-count">0 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
-<li>Love: Western sees a good month; Korean and Chinese see a hard one.</li>
+<li>Love: Western sees a good month; Korean and Chinese say it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -1796,7 +1817,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -1809,7 +1830,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -1834,7 +1855,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1846,7 +1867,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -1859,7 +1880,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1871,7 +1892,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -1885,23 +1906,26 @@
 <ul class="ya-arts">
 <li>
 <span class="ya-art-name">Bazi</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Rivals first, then support<!-- -->.</b> Early in the month: bold moves and rivalry. Later: help from mentors, learning and rest. Both take extra effort. Take care with home life, work and family.<span class="muted ya-term">Month pillar 庚戌 (月柱). The Chinese month starts about the 6th.</span>
+<b>Rivals first, then support<!-- -->.</b> Early in the month: bold moves and rivalry. Later: help from mentors, learning and rest. Both need care. Take care with home life, work and family.<span class="muted ya-term">Month pillar 庚戌 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">Mixed</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Mostly about your public image, thinking and core self<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your core self, but it is already easing off. Plus 3 smaller influences. You may feel it most around 9, 12 and 23 Oct.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Saturn conjunction your Sun, plus 3 lighter contacts (transits)</span>
+<b>Mostly about your public image, thinking and core self<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your core self, but it is already easing off. Plus 3 smaller influences. You may feel it most around 9, 12 and 23 Oct. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Saturn conjunction your Sun, plus 3 lighter contacts (transits)</span>
 </span>
 </li>
 <li>
@@ -1928,9 +1952,9 @@
 </li>
 <li>
 <span class="ya-art-name">Korean</span>
-<span class="ya-tone hard">Hard</span>
+<span class="ya-tone hard">Needs care</span>
 <span class="small">
-<b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. Expect more effort than usual, so keep plans simple, rest more and check details before you commit. Go gently with your working life, where friction comes easily.<span class="muted ya-term">월운 (月運) 庚戌, from about 8 Oct</span>
+<b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. This month needs care, so keep plans simple, rest more and check details before you commit. Go gently with your working life, where friction comes easily.<span class="muted ya-term">월운 (月運) 庚戌, from about 8 Oct</span>
 </span>
 </li>
 <li>
@@ -2057,21 +2081,24 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Friends first, then new ideas<!-- -->.</b> Early in the month: friends, partners and some healthy competition, and it takes extra effort. Later: fresh ideas and breaking out of old routines, and it goes your way. Take care with future plans.<span class="muted ya-term">Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.</span>
+<b>Friends first, then new ideas<!-- -->.</b> Early in the month: friends, partners and some healthy competition, and it needs care. Later: fresh ideas and breaking out of old routines, and it goes your way. Take care with future plans.<span class="muted ya-term">Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">Mixed</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is putting pressure on your public image, but it is already easing off.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point) (transits)</span>
+<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is putting pressure on your public image, but it is already easing off. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point) (transits)</span>
 </span>
 </li>
 <li>
@@ -2100,7 +2127,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Independence and standing on your own feet<!-- -->.</b> It also brings speaking out, new ideas and breaking old habits. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow). Go gently with your plans for later life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛亥, from about 7 Nov</span>
+<b>Independence and standing on your own feet<!-- -->.</b> It also brings speaking out, new ideas and breaking old habits. It is a mixed month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow). Go gently with your plans for later life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛亥, from about 7 Nov</span>
 </span>
 </li>
 <li>
@@ -2134,7 +2161,7 @@
 </li>
 <li>
 <span class="ya-date">25 Jan 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>Jupiter moves on, and luck turns quieter<!-- -->.</b> Count on yourself more than on luck for now, and take care with brothers, sisters and short trips.<span class="muted ya-term">Jupiter enters the 3rd sign from your Moon (gochar)</span>
 </span>
@@ -2143,7 +2170,7 @@
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Bazi</span>
 <span class="small">
-<b>A new Bazi year begins: on the whole, a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
+<b>A new Bazi year begins: on the whole, a year that needs care<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves need care. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
 </span>
 </li>
 <li>
@@ -2157,7 +2184,7 @@
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Korean</span>
 <span class="small">
-<b>A new Korean year begins: a year to go carefully<!-- -->.</b> This year is about pressure, challenge and tests of nerve. It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">세운 (歲運) 丁未, from 입춘</span>
+<b>A new Korean year begins: a year that needs care<!-- -->.</b> This year is about pressure, challenge and tests of nerve. It also brings unusual knowledge, intuition and specialist skills. This year needs care, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">세운 (歲運) 丁未, from 입춘</span>
 </span>
 </li>
 <li>
@@ -2197,14 +2224,14 @@
 </li>
 <li>
 <span class="ya-date">19 Apr 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>A new stretch inside your chapter: hard work that lasts<!-- -->.</b> For about 30 months, expect patience, steadiness and results that last.<span class="muted ya-term">Jupiter–Saturn antardasha</span>
 </span>
 </li>
 <li>
 <span class="ya-date">3 Jun 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>Seven slower years begin<!-- -->.</b> Money and sleep may feel tighter. Spend less, clear old debts and rest more. This part lasts until 8 Aug 2029. Many people come out of these years steadier, so there is nothing to fear.<span class="muted ya-term">Sade Sati: Saturn enters the 12th sign from your Moon. The whole stretch ends on 13 Jul 2034</span>
 </span>
@@ -2218,7 +2245,7 @@
 </li>
 <li>
 <span class="ya-date">26 Jun 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>Jupiter turns to your home and your peace of mind<!-- -->.</b> Jupiter is the planet of luck and growth. This part of your life comes forward, neither easy nor hard, so give it some time.<span class="muted ya-term">Jupiter enters the 4th sign from your Moon (gochar)</span>
 </span>
@@ -2232,7 +2259,7 @@
 </li>
 <li>
 <span class="ya-date">26 Nov 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>Jupiter begins to help learning, children and romance<!-- -->.</b> Jupiter is the planet of luck and growth. Say yes to chances in this part of your life.<span class="muted ya-term">Jupiter enters the 5th sign from your Moon (gochar)</span>
 </span>
@@ -2250,7 +2277,7 @@
 <li>
 <span class="ya-tone mixed">Mixed</span> <!-- -->the art sees help and trouble in about equal measure, or nothing strong either way.</li>
 <li>
-<span class="ya-tone hard">Hard</span> <!-- -->the art warns of trouble, so take more care.</li>
+<span class="ya-tone hard">Needs care</span> <!-- -->the art warns of trouble, so go slowly with big things.</li>
 <li>
 <span class="ya-tone neutral">Not rated</span> <!-- -->the art says what the month is about but does not call it good or bad. Numerology and Feng shui work this way, so they are left out of the count.</li>
 </ul>
@@ -2262,7 +2289,7 @@
 <li>
 <b>Bazi<!-- -->:</b> <!-- -->compares each Chinese month with your birth chart (month pillars, 月柱)<!-- -->.</li>
 <li>
-<b>Hindu<!-- -->:</b> <!-- -->follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)<!-- -->.</li>
+<b>Indian<!-- -->:</b> <!-- -->follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)<!-- -->.</li>
 <li>
 <b>Western<!-- -->:</b> <!-- -->watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits)<!-- -->.</li>
 <li>
@@ -2279,7 +2306,7 @@
 <b>Feng shui<!-- -->:</b> <!-- -->follows nine stars that change places in a home each month and each year (玄空飛星). It says which part of your home to use more and which to leave alone, for any home<!-- -->.</li>
 <li>
 <b>Feng shui</b> <!-- -->gives each part of a home its own luck, so it says where to spend more time and what to leave alone. With your home saved on the Lucky home page, the Feng shui calendar reads its own chart as well.</li>
-<li>Numerology and Feng shui say what the month is about without calling it good or hard, so they show as “Not rated” and do not count towards the month’s mark.</li>
+<li>Numerology and Feng shui say what the month is about without rating it good or bad, so they show as “Not rated” and do not count towards the month’s mark.</li>
 </ul>
 </details>
 </div>
@@ -2297,7 +2324,7 @@
 <p>
 <b>Best months:</b> <!-- -->February 2027, March 2027, May 2027.</p>
 <p>
-<b>Hardest months:</b> <!-- -->January 2027, July 2027, October 2027.</p>
+<b>Months that need the most care:</b> <!-- -->January 2027, July 2027, October 2027.</p>
 <div class="ya-strip" aria-label="Month by month">
 <span class="ya-cell good" title="December 2026: ดี">Dec</span>
 <span class="ya-cell hard" title="January 2027: ต้องระวัง">Jan</span>
@@ -2335,14 +2362,14 @@
 </span>
 <span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 1 hard</p>
+<p class="small muted ya-count">2 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
-<li>Home and family: Western sees a good month; Thai and Indian sees a hard one.</li>
+<li>Home and family: Western sees a good month; Thai and Indian says it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -2364,7 +2391,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
@@ -2413,7 +2440,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
@@ -2441,21 +2468,21 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Rivals first, then talent<!-- -->.</b> Early in the month: bold moves and rivalry, and it takes extra effort. Later: creativity, enjoyment and better health, and it goes your way. Take care with home life and family. Help comes through work.<span class="muted ya-term">Month pillar 庚子 (月柱). The Chinese month starts about the 6th.</span>
+<b>Rivals first, then talent<!-- -->.</b> Early in the month: bold moves and rivalry, and it needs care. Later: creativity, enjoyment and better health, and it goes your way. Take care with home life and family. Help comes through work.<span class="muted ya-term">Month pillar 庚子 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
+<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<!-- --> Every month up to April 2027 says the same.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Mostly about your feelings, drive and thinking<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A dreamy, uncertain spell is touching your drive, but it is already easing off. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. Plus 1 smaller influence.<span class="muted ya-term">Saturn sextile your Moon, Neptune conjunction your Mars and Saturn conjunction your Mercury, plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, drive and thinking<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A dreamy, uncertain spell is touching your drive, but it is already easing off. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. Plus 1 smaller influence. What to do: work steadily on something that takes time.<span class="muted ya-term">Saturn sextile your Moon, Neptune conjunction your Mars and Saturn conjunction your Mercury, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -2484,7 +2511,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings talent, enjoyment and steady creative work. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).<span class="muted ya-term">월운 (月運) 庚子, from about 7 Dec</span>
+<b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings talent, enjoyment and steady creative work. It is a mixed month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow).<span class="muted ya-term">월운 (月運) 庚子, from about 7 Dec</span>
 </span>
 </li>
 <li>
@@ -2510,10 +2537,10 @@
 </span>
 <span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">1 of 7 say good, 3 hard</p>
+<p class="small muted ya-count">1 of 7 say good, 3 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -2523,7 +2550,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -2536,7 +2563,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -2548,7 +2575,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Love</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -2559,7 +2586,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -2571,7 +2598,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -2584,7 +2611,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -2596,7 +2623,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -2612,21 +2639,24 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Friends first, then special skills<!-- -->.</b> Early in the month: friends, partners and some healthy competition. Later: study, research and quiet time alone. Both take extra effort. Take care with home life, work and family.<span class="muted ya-term">Month pillar 辛丑 (月柱). The Chinese month starts about the 6th.</span>
+<b>Friends first, then special skills<!-- -->.</b> Early in the month: friends, partners and some healthy competition. Later: study, research and quiet time alone. Both need care. Take care with home life, work and family.<span class="muted ya-term">Month pillar 辛丑 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone hard">ต้องระวัง</span>
-<span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning</b>
+<details class="ya-same">
+<summary>The same as in December 2026</summary>Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Mostly about your feelings, thinking and core self<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. A time of growth and luck is easing and supporting your core self, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 19 and 20 Jan.<span class="muted ya-term">Saturn sextile your Moon, Saturn conjunction your Mercury and Jupiter trine your Sun, plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, thinking and core self<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. A time of growth and luck is easing and supporting your core self, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 19 and 20 Jan. What to do: work steadily on something that takes time.<span class="muted ya-term">Saturn sextile your Moon, Saturn conjunction your Mercury and Jupiter trine your Sun, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -2655,7 +2685,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Independence and standing on your own feet<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit. Go gently with your personal life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛丑, from about 5 Jan</span>
+<b>Independence and standing on your own feet<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. This month needs care, so keep plans simple, rest more and check details before you commit. Go gently with your personal life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛丑, from about 5 Jan</span>
 </span>
 </li>
 <li>
@@ -2681,7 +2711,7 @@
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">4 of 6 say good, 1 hard</p>
+<p class="small muted ya-count">4 of 6 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 4 traditions agree.</span>
@@ -2781,17 +2811,20 @@
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone hard">ต้องระวัง</span>
-<span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning</b>
+<details class="ya-same">
+<summary>The same as in December 2026</summary>Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
-<b>A quiet month<!-- -->.</b> Nothing big pushes on you from outside, so the month is what you make of it.<span class="muted ya-term">No close slow transits to your personal planets</span>
+<b>A quiet month<!-- -->.</b> Nothing big pushes on you from outside, so carry on with your own plans.<span class="muted ya-term">No close slow transits to your personal planets</span>
 </span>
 </li>
 <li>
@@ -2820,7 +2853,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Speaking out, new ideas and breaking old habits<!-- -->.</b> It also brings steady pay, saving and careful planning. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 壬寅, from about 4 Feb</span>
+<b>Speaking out, new ideas and breaking old habits<!-- -->.</b> It also brings steady pay, saving and careful planning. It is a good month for you, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 壬寅, from about 4 Feb</span>
 </span>
 </li>
 <li>
@@ -2846,7 +2879,7 @@
 </span>
 <span class="ya-month-line small">Good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">5 of 7 say good, 2 hard</p>
+<p class="small muted ya-count">5 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">4 of 5 traditions agree.</span>
@@ -2947,17 +2980,20 @@
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone hard">ต้องระวัง</span>
-<span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning</b>
+<details class="ya-same">
+<summary>The same as in December 2026</summary>Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Mostly about your first impression<!-- -->.</b> A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. You may feel it most around 16 Mar.<span class="muted ya-term">Jupiter sextile your rising sign (transits)</span>
+<b>Mostly about your first impression<!-- -->.</b> A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. You may feel it most around 16 Mar. What to do: say yes to a chance to learn or grow.<span class="muted ya-term">Jupiter sextile your rising sign (transits)</span>
 </span>
 </li>
 <li>
@@ -2986,7 +3022,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Talent, enjoyment and steady creative work<!-- -->.</b> It also brings business chances, deals and travel. It works in your favour, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 癸卯, from about 6 Mar</span>
+<b>Talent, enjoyment and steady creative work<!-- -->.</b> It also brings business chances, deals and travel. It is a good month for you, so ask, launch or decide now. What helps you is water energy (rest, reflection and going with the flow) and wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 癸卯, from about 6 Mar</span>
 </span>
 </li>
 <li>
@@ -3012,14 +3048,14 @@
 </span>
 <span class="ya-month-line small">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 2 hard</p>
+<p class="small muted ya-count">2 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge good">Good</span> <span class="agree-sentence">Good for work, love, health and travel; unclear for home and family; not good for money and study.</span> <span class="small muted">2 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
-<li>Home and family: Western sees a good month; Chinese and Thai and Indian see a hard one.</li>
+<li>Home and family: Western sees a good month; Chinese and Thai and Indian say it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -3040,7 +3076,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
@@ -3087,7 +3123,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: neither yes nor no">Korean<!-- --> <!-- -->—</span>
@@ -3115,21 +3151,24 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Steady money first, then support<!-- -->.</b> Early in the month: steady earnings and responsibility, and it goes your way. Later: help from mentors, learning and rest, and it takes extra effort. Take care with family.<span class="muted ya-term">Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.</span>
+<b>Steady money first, then support<!-- -->.</b> Early in the month: steady earnings and responsibility, and it goes your way. Later: help from mentors, learning and rest, and it needs care. Take care with family.<span class="muted ya-term">Month pillar 甲辰 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone hard">ต้องระวัง</span>
-<span class="small">
-<b>Growth and learning<!-- -->.</b> Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning</b>
+<details class="ya-same">
+<summary>The same as in December 2026</summary>Until 19 Apr 2027, watch for poor advice or overconfidence. Find a good mentor, and be one for someone else. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, opening Jupiter antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Mostly about your first impression and love life<!-- -->.</b> A time of hard work and responsibility is gently helping your first impression, but it is already easing off. A time of growth and luck is putting pressure on your love life, but it is already easing off. A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 12 Apr.<span class="muted ya-term">Saturn sextile your rising sign, Jupiter square your Venus and Jupiter sextile your rising sign, plus 1 lighter contact (transits)</span>
+<b>Mostly about your first impression and love life<!-- -->.</b> A time of hard work and responsibility is gently helping your first impression, but it is already easing off. A time of growth and luck is putting pressure on your love life, but it is already easing off. A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 12 Apr. What to do: work steadily on something that takes time.<span class="muted ya-term">Saturn sextile your rising sign, Jupiter square your Venus and Jupiter sextile your rising sign, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -3158,7 +3197,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Steady pay, saving and careful planning<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. It is an even month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your family background, where friction comes easily.<span class="muted ya-term">월운 (月運) 甲辰, from about 5 Apr</span>
+<b>Steady pay, saving and careful planning<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. It is a mixed month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts). Go gently with your family background, where friction comes easily.<span class="muted ya-term">월운 (月運) 甲辰, from about 5 Apr</span>
 </span>
 </li>
 <li>
@@ -3184,7 +3223,7 @@
 </span>
 <span class="ya-month-line small">Good for work, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">3 of 7 say good, 1 hard</p>
+<p class="small muted ya-count">3 of 7 say good, 1 says it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
@@ -3281,11 +3320,11 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Opportunity first, then position<!-- -->.</b> Early in the month: opportunities, side income and a busy social life, and it goes your way. Later: recognition, promotion and commitments, and it takes extra effort. Take care with home life.<span class="muted ya-term">Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.</span>
+<b>Opportunity first, then position<!-- -->.</b> Early in the month: opportunities, side income and a busy social life, and it goes your way. Later: recognition, promotion and commitments, and it needs care. Take care with home life.<span class="muted ya-term">Month pillar 乙巳 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
 <b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn pays you back for steady work now, so keep going.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 11th from your Moon</span>
@@ -3295,7 +3334,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Mostly about your first impression and feelings<!-- -->.</b> A time of growth and luck is gently helping your first impression, but it is already easing off. A time of deep change is easing and supporting your feelings, but it is already easing off. You may feel it most around 12 May.<span class="muted ya-term">Jupiter sextile your rising sign and Pluto trine your Moon (transits)</span>
+<b>Mostly about your first impression and feelings<!-- -->.</b> A time of growth and luck is gently helping your first impression, but it is already easing off. A time of deep change is easing and supporting your feelings, but it is already easing off. You may feel it most around 12 May. What to do: say yes to a chance to learn or grow.<span class="muted ya-term">Jupiter sextile your rising sign and Pluto trine your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -3324,7 +3363,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Business chances, deals and travel<!-- -->.</b> It also brings responsibility, titles, rules and reputation. It is an even month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 乙巳, from about 6 May</span>
+<b>Business chances, deals and travel<!-- -->.</b> It also brings responsibility, titles, rules and reputation. It is a mixed month, so pick one or two things and finish them. What helps you is wood energy (growth, learning and fresh starts).<span class="muted ya-term">월운 (月運) 乙巳, from about 6 May</span>
 </span>
 </li>
 <li>
@@ -3350,7 +3389,7 @@
 </span>
 <span class="ya-month-line small">Good for love, health, travel and study; not good for work and money.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 4 hard</p>
+<p class="small muted ya-count">2 of 7 say good, 4 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
 <span class="agree-badge mixed">Mixed</span> <span class="agree-sentence">Good for love, health, travel and study; not good for work and money.</span> <span class="small muted">4 of 5 traditions agree.</span>
@@ -3363,7 +3402,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -3376,7 +3415,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: neither yes nor no">Chinese<!-- --> <!-- -->—</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -3452,21 +3491,21 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Position first, then pressure<!-- -->.</b> Early in the month: recognition, promotion and commitments. Later: big tests and chances to take charge. Both take extra effort. Help comes through home life.<span class="muted ya-term">Month pillar 丙午 (月柱). The Chinese month starts about the 6th.</span>
+<b>Position first, then pressure<!-- -->.</b> Early in the month: recognition, promotion and commitments. Later: big tests and chances to take charge. Both need care. Help comes through home life.<span class="muted ya-term">Month pillar 丙午 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 12th from your Moon</span>
+<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<!-- --> Every month up to November 2027 says the same.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 3rd and Saturn 12th from your Moon</span>
 </span>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Mostly about your core self and feelings<!-- -->.</b> A time of hard work and responsibility is touching your core self, but it is already easing off. A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. You may feel it most around 10 Jun.<span class="muted ya-term">Saturn conjunction your Sun and Uranus conjunction your Moon (transits)</span>
+<b>Mostly about your core self and feelings<!-- -->.</b> A time of hard work and responsibility is touching your core self, but it is already easing off. A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. You may feel it most around 10 Jun. What to do: finish what you have promised before you take on more.<span class="muted ya-term">Saturn conjunction your Sun and Uranus conjunction your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -3495,7 +3534,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Responsibility, titles, rules and reputation<!-- -->.</b> It also brings pressure, challenge and tests of nerve. It is an even month, so pick one or two things and finish them.<span class="muted ya-term">월운 (月運) 丙午, from about 6 Jun</span>
+<b>Responsibility, titles, rules and reputation<!-- -->.</b> It also brings pressure, challenge and tests of nerve. It is a mixed month, so pick one or two things and finish them.<span class="muted ya-term">월운 (月運) 丙午, from about 6 Jun</span>
 </span>
 </li>
 <li>
@@ -3521,10 +3560,10 @@
 </span>
 <span class="ya-month-line small">Not good for work, money, love, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">0 of 7 say good, 4 hard</p>
+<p class="small muted ya-count">0 of 7 say good, 4 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Not good for work, money, love, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
@@ -3534,7 +3573,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
@@ -3547,7 +3586,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -3559,7 +3598,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Love</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3570,7 +3609,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
@@ -3583,7 +3622,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3595,7 +3634,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3607,7 +3646,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly yes">Japanese<!-- --> <!-- -->👍</span>
@@ -3624,21 +3663,24 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Pressure first, then special skills<!-- -->.</b> Early in the month: big tests and chances to take charge. Later: study, research and quiet time alone. Both take extra effort. Take care with family and future plans.<span class="muted ya-term">Month pillar 丁未 (月柱). The Chinese month starts about the 6th.</span>
+<b>Pressure first, then special skills<!-- -->.</b> Early in the month: big tests and chances to take charge. Later: study, research and quiet time alone. Both need care. Take care with family and future plans.<span class="muted ya-term">Month pillar 丁未 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">กลางๆ</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. Plus 1 smaller influence.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point), plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. Plus 1 smaller influence. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point), plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -3667,7 +3709,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Pressure, challenge and tests of nerve<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 丁未, from about 7 Jul</span>
+<b>Pressure, challenge and tests of nerve<!-- -->.</b> It also brings unusual knowledge, intuition and specialist skills. This month needs care, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 丁未, from about 7 Jul</span>
 </span>
 </li>
 <li>
@@ -3693,7 +3735,7 @@
 </span>
 <span class="ya-month-line small">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span>
 </summary>
-<p class="small muted ya-count">1 of 7 say good, 2 hard</p>
+<p class="small muted ya-count">1 of 7 say good, 2 say it needs care</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
 <span class="agree-badge split">Split</span> <span class="agree-sentence">Good for work and travel; unclear for study; not good for money, love, health and home and family.</span> </p>
@@ -3711,7 +3753,7 @@
 </div>
 </div>
 <ul class="agree-sides small">
-<li>Study: Japanese and Western see a good month; Korean, Chinese and Thai and Indian see a hard one.</li>
+<li>Study: Japanese and Western see a good month; Korean, Chinese and Thai and Indian say it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -3733,7 +3775,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3744,7 +3786,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Love</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3755,7 +3797,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3793,7 +3835,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3809,21 +3851,24 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Support first, then rivals<!-- -->.</b> Early in the month: help from mentors, learning and rest. Later: bold moves and rivalry. Both take extra effort. Expect some friction and some help with future plans.<span class="muted ya-term">Month pillar 戊申 (月柱). The Chinese month starts about the 6th.</span>
+<b>Support first, then rivals<!-- -->.</b> Early in the month: help from mentors, learning and rest. Later: bold moves and rivalry. Both need care. Expect some friction and some help with future plans.<span class="muted ya-term">Month pillar 戊申 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">กลางๆ</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. You may feel it most around 6, 8 and 23 Aug.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon (transits)</span>
+<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. You may feel it most around 6, 8 and 23 Aug. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -3852,7 +3897,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Study, paperwork, qualifications and support from others<!-- -->.</b> It also brings competition, bold moves and money that comes and goes. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 戊申, from about 8 Aug</span>
+<b>Study, paperwork, qualifications and support from others<!-- -->.</b> It also brings competition, bold moves and money that comes and goes. This month needs care, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 戊申, from about 8 Aug</span>
 </span>
 </li>
 <li>
@@ -3878,7 +3923,7 @@
 </span>
 <span class="ya-month-line small">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">2 of 7 say good, 3 hard</p>
+<p class="small muted ya-count">2 of 7 say good, 3 say it needs care</p>
 <div class="agree-head is-split">
 <p class="agree-head-line">
 <span class="agree-badge split">Split</span> <span class="agree-sentence">Good for love and travel; unclear for work and money; not good for health, study and home and family.</span> </p>
@@ -3896,8 +3941,8 @@
 </div>
 </div>
 <ul class="agree-sides small">
-<li>Work: Japanese and Thai and Indian see a good month; Western and Korean see a hard one.</li>
-<li>Money: Japanese sees a good month; Korean and Thai and Indian see a hard one.</li>
+<li>Work: Japanese and Thai and Indian see a good month; Western and Korean say it needs care.</li>
+<li>Money: Japanese sees a good month; Korean and Thai and Indian say it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -3943,7 +3988,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3968,7 +4013,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3980,7 +4025,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -3996,21 +4041,24 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Special skills first, then friends<!-- -->.</b> Early in the month: study, research and quiet time alone. Later: friends, partners and some healthy competition. Both take extra effort. Take care with family. Help comes through work.<span class="muted ya-term">Month pillar 己酉 (月柱). The Chinese month starts about the 6th.</span>
+<b>Special skills first, then friends<!-- -->.</b> Early in the month: study, research and quiet time alone. Later: friends, partners and some healthy competition. Both need care. Take care with family. Help comes through work.<span class="muted ya-term">Month pillar 己酉 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">กลางๆ</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. Plus 3 smaller influences.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon, plus 3 lighter contacts (transits)</span>
+<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. Plus 3 smaller influences. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon, plus 3 lighter contacts (transits)</span>
 </span>
 </li>
 <li>
@@ -4039,7 +4087,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Unusual knowledge, intuition and specialist skills<!-- -->.</b> It also brings independence and standing on your own feet. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 己酉, from about 8 Sep</span>
+<b>Unusual knowledge, intuition and specialist skills<!-- -->.</b> It also brings independence and standing on your own feet. This month needs care, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">월운 (月運) 己酉, from about 8 Sep</span>
 </span>
 </li>
 <li>
@@ -4065,14 +4113,14 @@
 </span>
 <span class="ya-month-line small">Unclear for love; not good for work, money, health, travel, study and home and family.</span>
 </summary>
-<p class="small muted ya-count">0 of 7 say good, 2 hard</p>
+<p class="small muted ya-count">0 of 7 say good, 2 say it needs care</p>
 <div class="agree-head">
 <p class="agree-head-line">
-<span class="agree-badge avoid">Avoid</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
+<span class="agree-badge avoid">Needs care</span> <span class="agree-sentence">Unclear for love; not good for work, money, health, travel, study and home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
 </p>
 </div>
 <ul class="agree-sides small">
-<li>Love: Western sees a good month; Korean and Chinese see a hard one.</li>
+<li>Love: Western sees a good month; Korean and Chinese say it needs care.</li>
 </ul>
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
@@ -4081,7 +4129,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Work</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -4094,7 +4142,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Money</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -4119,7 +4167,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Health</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -4131,7 +4179,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Japanese: strongly no">Japanese<!-- --> <!-- -->👎</span>
@@ -4144,7 +4192,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Study</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -4156,7 +4204,7 @@
 <li class="agree-row v-avoid">
 <button class="agree-row-head" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
-<span class="agree-badge avoid">Avoid</span>
+<span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
 <span class="agree-mark" title="Chinese: strongly no">Chinese<!-- --> <!-- -->👎</span>
 <span class="agree-mark" title="Korean: strongly no">Korean<!-- --> <!-- -->👎</span>
@@ -4172,21 +4220,24 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Rivals first, then support<!-- -->.</b> Early in the month: bold moves and rivalry. Later: help from mentors, learning and rest. Both take extra effort. Take care with home life, work and family.<span class="muted ya-term">Month pillar 庚戌 (月柱). The Chinese month starts about the 6th.</span>
+<b>Rivals first, then support<!-- -->.</b> Early in the month: bold moves and rivalry. Later: help from mentors, learning and rest. Both need care. Take care with home life, work and family.<span class="muted ya-term">Month pillar 庚戌 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">กลางๆ</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 12th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Mostly about your public image, thinking and core self<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your core self, but it is already easing off. Plus 3 smaller influences. You may feel it most around 9, 12 and 23 Oct.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Saturn conjunction your Sun, plus 3 lighter contacts (transits)</span>
+<b>Mostly about your public image, thinking and core self<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your core self, but it is already easing off. Plus 3 smaller influences. You may feel it most around 9, 12 and 23 Oct. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Saturn conjunction your Sun, plus 3 lighter contacts (transits)</span>
 </span>
 </li>
 <li>
@@ -4215,7 +4266,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. Expect more effort than usual, so keep plans simple, rest more and check details before you commit. Go gently with your working life, where friction comes easily.<span class="muted ya-term">월운 (月運) 庚戌, from about 8 Oct</span>
+<b>Competition, bold moves and money that comes and goes<!-- -->.</b> It also brings study, paperwork, qualifications and support from others. This month needs care, so keep plans simple, rest more and check details before you commit. Go gently with your working life, where friction comes easily.<span class="muted ya-term">월운 (月運) 庚戌, from about 8 Oct</span>
 </span>
 </li>
 <li>
@@ -4342,21 +4393,24 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Friends first, then new ideas<!-- -->.</b> Early in the month: friends, partners and some healthy competition, and it takes extra effort. Later: fresh ideas and breaking out of old routines, and it goes your way. Take care with future plans.<span class="muted ya-term">Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.</span>
+<b>Friends first, then new ideas<!-- -->.</b> Early in the month: friends, partners and some healthy competition, and it needs care. Later: fresh ideas and breaking out of old routines, and it goes your way. Take care with future plans.<span class="muted ya-term">Month pillar 辛亥 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="ya-tone mixed">กลางๆ</span>
-<span class="small">
-<b>Growth and learning, with a turn of hard work that lasts<!-- -->.</b> Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
-</span>
+<div class="small ya-said">
+<b>Growth and learning, with a turn of hard work that lasts</b>
+<details class="ya-same">
+<summary>The same as in June 2027</summary>Until 30 Oct 2029, expect patience, steadiness and results that last. Choose long projects and keep showing up. Saturn’s seven slower years are running, so save a little more and take one step at a time.<span class="muted ya-term">Jupiter mahadasha, Saturn antardasha (Vimshottari). Gochar: Jupiter 4th and Saturn 11th from your Moon</span>
+</details>
+</div>
 </li>
 <li>
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is putting pressure on your public image, but it is already easing off.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point) (transits)</span>
+<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is putting pressure on your public image, but it is already easing off. What to do: leave room in your plans for surprises, and don’t decide in a hurry.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point) (transits)</span>
 </span>
 </li>
 <li>
@@ -4385,7 +4439,7 @@
 <span class="ya-art-name">Korean</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Independence and standing on your own feet<!-- -->.</b> It also brings speaking out, new ideas and breaking old habits. It is an even month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow). Go gently with your plans for later life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛亥, from about 7 Nov</span>
+<b>Independence and standing on your own feet<!-- -->.</b> It also brings speaking out, new ideas and breaking old habits. It is a mixed month, so pick one or two things and finish them. What helps you is water energy (rest, reflection and going with the flow). Go gently with your plans for later life, where friction comes easily.<span class="muted ya-term">월운 (月運) 辛亥, from about 7 Nov</span>
 </span>
 </li>
 <li>
@@ -4419,7 +4473,7 @@
 </li>
 <li>
 <span class="ya-date">25 Jan 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>Jupiter moves on, and luck turns quieter<!-- -->.</b> Count on yourself more than on luck for now, and take care with brothers, sisters and short trips.<span class="muted ya-term">Jupiter enters the 3rd sign from your Moon (gochar)</span>
 </span>
@@ -4428,7 +4482,7 @@
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Bazi</span>
 <span class="small">
-<b>A new Bazi year begins: on the whole, a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
+<b>A new Bazi year begins: on the whole, a year that needs care<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves need care. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
 </span>
 </li>
 <li>
@@ -4442,7 +4496,7 @@
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Korean</span>
 <span class="small">
-<b>A new Korean year begins: a year to go carefully<!-- -->.</b> This year is about pressure, challenge and tests of nerve. It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">세운 (歲運) 丁未, from 입춘</span>
+<b>A new Korean year begins: a year that needs care<!-- -->.</b> This year is about pressure, challenge and tests of nerve. It also brings unusual knowledge, intuition and specialist skills. This year needs care, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">세운 (歲運) 丁未, from 입춘</span>
 </span>
 </li>
 <li>
@@ -4482,14 +4536,14 @@
 </li>
 <li>
 <span class="ya-date">19 Apr 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>A new stretch inside your chapter: hard work that lasts<!-- -->.</b> For about 30 months, expect patience, steadiness and results that last.<span class="muted ya-term">Jupiter–Saturn antardasha</span>
 </span>
 </li>
 <li>
 <span class="ya-date">3 Jun 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>Seven slower years begin<!-- -->.</b> Money and sleep may feel tighter. Spend less, clear old debts and rest more. This part lasts until 8 Aug 2029. Many people come out of these years steadier, so there is nothing to fear.<span class="muted ya-term">Sade Sati: Saturn enters the 12th sign from your Moon. The whole stretch ends on 13 Jul 2034</span>
 </span>
@@ -4503,7 +4557,7 @@
 </li>
 <li>
 <span class="ya-date">26 Jun 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>Jupiter turns to your home and your peace of mind<!-- -->.</b> Jupiter is the planet of luck and growth. This part of your life comes forward, neither easy nor hard, so give it some time.<span class="muted ya-term">Jupiter enters the 4th sign from your Moon (gochar)</span>
 </span>
@@ -4517,7 +4571,7 @@
 </li>
 <li>
 <span class="ya-date">26 Nov 2027</span>
-<span class="ya-art-name">Hindu</span>
+<span class="ya-art-name">Indian</span>
 <span class="small">
 <b>Jupiter begins to help learning, children and romance<!-- -->.</b> Jupiter is the planet of luck and growth. Say yes to chances in this part of your life.<span class="muted ya-term">Jupiter enters the 5th sign from your Moon (gochar)</span>
 </span>
@@ -4547,7 +4601,7 @@
 <li>
 <b>Bazi<!-- -->:</b> <!-- -->compares each Chinese month with your birth chart (month pillars, 月柱)<!-- -->.</li>
 <li>
-<b>Hindu<!-- -->:</b> <!-- -->follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)<!-- -->.</li>
+<b>Indian<!-- -->:</b> <!-- -->follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)<!-- -->.</li>
 <li>
 <b>Western<!-- -->:</b> <!-- -->watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits)<!-- -->.</li>
 <li>

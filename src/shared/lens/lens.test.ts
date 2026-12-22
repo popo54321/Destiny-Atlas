@@ -54,6 +54,9 @@ describe('what each choice holds', () => {
     expect(shortLensLabel(mix, 'en')).toBe('Western + 2 more')
     expect(shortLensLabel(mix, 'th')).toBe('ตะวันตก + อีก 2')
     expect(shortLensLabel('mix:thai+chinese', 'en')).toBe('Thai + Chinese')
+    expect(shortLensLabel('art:flyingstars', 'en')).toBe('Feng shui')
+    expect(shortLensLabel('mix:thai+art.flyingstars', 'th')).toBe('ไทย + ฮวงจุ้ย')
+    expect(shortLensLabel('art:bazi', 'en')).toBe(lensLabel('art:bazi', 'en'))
   })
   it('one art holds only that art', () => {
     expect(lensArts('art:ziwei')).toEqual(['ziwei'])

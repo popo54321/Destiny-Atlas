@@ -15,13 +15,13 @@ import { SIGN_EN as THAI_SIGN_EN } from '../arts/thai/thai.ts'
 import { THAI_TOGETHER_EN } from '../arts/thai/togetherWords.ts'
 import { SIGN_EN as VEDIC_SIGN_EN } from '../arts/vedic/vedic.ts'
 import { VEDIC_TOGETHER_EN } from '../arts/vedic/togetherWords.ts'
-import { BAZI_TOGETHER_EN, STRETCH_EN } from '../arts/bazi/togetherWords.ts'
+import { BAZI_TOGETHER_EN } from '../arts/bazi/togetherWords.ts'
 import { ZIWEI_TOGETHER_EN, zwStars } from '../arts/ziwei/togetherWords.ts'
 import { MAIN_STAR_TEXT } from '../arts/ziwei/texts.ts'
 import type { MainStar } from '../arts/ziwei/stars.ts'
 import { HOUSE_TEXT, SIGN_TEXT } from '../arts/western/texts.ts'
 import { PLAIN_POINT } from '../arts/western/plainTexts.ts'
-import { VERDICT_PLAIN } from '../arts/saju/plainTexts.ts'
+import { VERDICT_LOOKS } from '../arts/saju/plainTexts.ts'
 import { PLAIN_AREA } from '../arts/ziwei/plainTexts.ts'
 import { TH } from './togetherWords.th.ts'
 import { andList as list } from '../core/text/index.ts'
@@ -84,7 +84,7 @@ const EN: TogetherWords = {
     },
     stageTitle: 'These ten years, seen two ways',
     stage: (o) =>
-      `Bazi says how easy the years are: ${o.start} to ${o.end} ${{ favourable: 'should go your way', mixed: 'are mixed', challenging: 'take extra effort' }[o.verdict]} (${o.gz}). Zi Wei says what they are about: ${PLAIN_AREA[o.palace].area} (${o.palace}, ${zwStars(o.m)}).${o.ji ? ` This year, take a little more care with ${PLAIN_AREA[o.ji].area} (化忌 in ${o.ji}).` : ''}`,
+      `Bazi says how easy the years are: ${o.start} to ${o.end} ${{ favourable: 'look good', mixed: 'are mixed', challenging: 'need care' }[o.verdict]} (${o.gz}). Zi Wei says what they are about: ${PLAIN_AREA[o.palace].area} (${o.palace}, ${zwStars(o.m)}).${o.ji ? ` This year, take a little more care with ${PLAIN_AREA[o.ji].area} (化忌 in ${o.ji}).` : ''}`,
     elementTitle: 'Your element in Nine Star Ki and in Bazi',
     element: (o) =>
       `Nine Star Ki gives you ${o.nsEl}, from your birth year (${o.ja}). Chinese Bazi gives you ${o.dm}, from your birth day (${o.stem}). ${o.nsEl === o.dm ? 'Both arts give you the same element, so its qualities are strong in you.' : 'Nine Star Ki speaks of the side others see and Bazi of your inner self, so both elements show in you.'}`,
@@ -98,17 +98,17 @@ const EN: TogetherWords = {
       `Korean Saju and Chinese Bazi read the same birth chart. Saju says ${o.yongsin} helps you most (용신 ${elKo(o.yongsin)}). Bazi says ${list(o.fav)}. ${o.agree ? 'The two agree.' : 'They differ because Saju puts heat and cold first when a winter chart has almost no fire, or a summer chart almost no water. Both views are classical.'}`,
     sajuLuckTitle: 'These ten years, in Korea and in China',
     sajuLuck: (o) =>
-      `Saju calls these years ${VERDICT_PLAIN[o.verdictKo]} for you (${o.gzKo}). For Bazi the same stretch ${o.verdict === 'mixed' ? 'is mixed' : STRETCH_EN[o.verdict]} (${o.gz}). ${o.verdictKo === o.verdict ? 'They agree.' : 'They differ because Saju measures the years against the element that helps you most.'}`,
+      `For Saju, this stretch ${VERDICT_LOOKS[o.verdictKo]} (${o.gzKo}). For Bazi it ${VERDICT_LOOKS[o.verdict]} (${o.gz}). ${o.verdictKo === o.verdict ? 'They agree.' : 'They differ because Saju measures the years against the element that helps you most.'}`,
     risingTitle: 'Your rising sign in two arts',
     rising: (o) =>
       o.thai === o.vedic
-        ? `Your rising sign, which shows how you come across, is ${THAI_SIGN_EN[o.thai]} in both Thai astrology (ลัคนา) and Vedic astrology (lagna).`
-        : `Your rising sign, which shows how you come across, is ${THAI_SIGN_EN[o.thai]} in Thai astrology (ลัคนา) and ${VEDIC_SIGN_EN[o.vedic]} in Vedic astrology (lagna). The two arts place the stars a few degrees apart, which matters when you were born near the edge of a sign.`,
+        ? `Your rising sign, which shows how you come across, is ${THAI_SIGN_EN[o.thai]} in both Thai astrology (ลัคนา) and Indian astrology (lagna).`
+        : `Your rising sign, which shows how you come across, is ${THAI_SIGN_EN[o.thai]} in Thai astrology (ลัคนา) and ${VEDIC_SIGN_EN[o.vedic]} in Indian astrology (lagna). The two arts place the stars a few degrees apart, which matters when you were born near the edge of a sign.`,
     moonTitle: 'Your Moon sign in two arts',
     moon: (o) =>
       o.thai === o.vedic
-        ? `Your Moon sign, which shows your feelings, is ${THAI_SIGN_EN[o.thai]} in both Thai and Vedic astrology, so both read your feelings the same way.`
-        : `Your Moon sign, which shows your feelings, is ${THAI_SIGN_EN[o.thai]} in Thai astrology and ${VEDIC_SIGN_EN[o.vedic]} in Vedic astrology.`,
+        ? `Your Moon sign, which shows your feelings, is ${THAI_SIGN_EN[o.thai]} in both Thai and Indian astrology, so both read your feelings the same way.`
+        : `Your Moon sign, which shows your feelings, is ${THAI_SIGN_EN[o.thai]} in Thai astrology and ${VEDIC_SIGN_EN[o.vedic]} in Indian astrology.`,
     westernTitle: (o) => `Your ${o.what === 'lifePath' ? 'main number' : 'birth number'} ${o.single} and ${inText(o.planet)}`,
     western: (o) => {
       const links = o.links.map((l) =>

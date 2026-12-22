@@ -67,7 +67,7 @@ const EN: VedicViewWords = {
   southNote: 'South Indian style: the signs stay in fixed places (Pisces top left, then clockwise), and the box marked Asc with a slanted line is how you come across (lagna).',
   legend:
     'Su Sun, Mo Moon, Ma Mars, Me Mercury, Ju Jupiter, Ve Venus, Sa Saturn, Ra Rahu, Ke Ketu. ᴿ means the planet seems to move backwards (retrograde), ᶜ that it is hidden by the Sun (combust). Green is strong, red at its weakest. The marriage chart shows marriage and inner strength; the career chart shows your work.',
-  details: 'Details for Vedic astrology readers',
+  details: 'Details for Indian astrology readers',
   method: (a) =>
     `Worked out the way most Indian astrologers and apps do by default: signs measured against the fixed stars (sidereal zodiac, Lahiri or Chitrapaksha ayanamsa ${a}), one whole sign for each part of life (whole-sign houses), and the average path of Rahu and Ketu (mean nodes).`,
   d9Line: 'Signs in the marriage chart (navamsa D9):',

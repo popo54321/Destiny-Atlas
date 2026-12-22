@@ -248,7 +248,7 @@ function summaryOf(m: Match, lang: Lang): string {
   const solo = m.arts.length === 1 ? m.arts[0] : null
   return solo
     ? `${MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[solo.tone][m.purpose]}${lang === 'th' ? '' : '.'} ${ui.oneArtGives(solo.name, solo.score)}`
-    : `${tr(OVERALL[m.tone][m.purpose], lang)} ${ui.ofArtsSayGood(m.good, m.arts.length, m.hard ? `, ${m.hard} hard` : '', m.score, m.hard ? ` บอกว่ายาก ${m.hard} ศาสตร์` : '')}`
+    : `${tr(OVERALL[m.tone][m.purpose], lang)} ${ui.ofArtsSayGood(m.good, m.arts.length, m.hard ? `, ${m.hard} ${m.hard === 1 ? 'says' : 'say'} it needs care` : '', m.score, m.hard ? ` บอกว่าต้องระวัง ${m.hard} ศาสตร์` : '')}`
 }
 
 /** The answer card: the overall verdict (when there is one answer), each art's score and the first thing to do. */

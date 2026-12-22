@@ -64,7 +64,7 @@
 <span class="small mt-num">83</span>
 </div>
 <div class="mt-bar-row">
-<span class="small">Hindu</span>
+<span class="small">Indian</span>
 <span class="mt-bar">
 <span class="mt-fill mixed" style="width:53%">
 </span>
@@ -88,7 +88,7 @@
 <span class="small mt-num">69</span>
 </div>
 </div>
-<p class="small muted">Scores are out of 100: 60 or more is good, 40 or less is hard.</p>
+<p class="small muted">Scores are out of 100: 60 or more is good, 40 or less needs care.</p>
 <p class="small mt-first">
 <b>What to watch<!-- -->: <!-- -->Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
 <span class="mt-tip">
@@ -197,7 +197,7 @@
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </li>
 <li>
-<b>Pressure and control</b> <span class="muted">(<!-- -->Nine Star Ki, Hindu<!-- -->)</span>
+<b>Pressure and control</b> <span class="muted">(<!-- -->Nine Star Ki, Indian<!-- -->)</span>
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.</span>
 </li>
@@ -207,7 +207,7 @@
 <b>What to do:</b> <!-- -->This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.</span>
 </li>
 <li>
-<b>Health and children</b> <span class="muted">(<!-- -->Hindu<!-- -->)</span>
+<b>Health and children</b> <span class="muted">(<!-- -->Indian<!-- -->)</span>
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.</span>
 </li>
@@ -554,12 +554,12 @@
 </details>
 </div>
 <div class="card mt-art mt-mixed">
-<h3>Hindu<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>
+<h3>Indian<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>
 <span class="mt-score small muted"> <!-- -->53 of 100</span>
 </h3>
 <p class="mt-headline">
 <b>Some ease, some effort<!-- -->.</b>
-<span class="small muted"> <!-- -->19 of 36 gunas: middling.</span> <span class="small muted mt-looks">Looks at eight checks on where your Moons were at birth, out of 36 points, and the Mars mark checked before marriage.</span>
+<span class="small muted"> <!-- -->19 of 36 gunas: mixed.</span> <span class="small muted mt-looks">Looks at eight checks on where your Moons were at birth, out of 36 points, and the Mars mark checked before marriage.</span>
 </p>
 <section>
 <h4 class="mt-sub">What goes well</h4>
@@ -595,7 +595,7 @@
 </li>
 <li class="hard">
 <span class="mt-mark" aria-label="strains">−</span>
-<span class="small">Health and children: weak (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>
+<span class="small">Health and children: needs care (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>
 </span>
 </li>
 </ul>
@@ -607,7 +607,7 @@
 <ul class="mt-points">
 <li class="hard">
 <span class="mt-mark" aria-label="strains">−</span>
-<span class="small">Outlook and values: weak (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>
+<span class="small">Outlook and values: needs care (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>
 </span>
 </li>
 </ul>
@@ -619,7 +619,7 @@
 <ul class="mt-points">
 <li class="hard">
 <span class="mt-mark" aria-label="strains">−</span>
-<span class="small">How your minds get on: weak (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>
+<span class="small">How your minds get on: needs care (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>
 </span>
 </li>
 </ul>
@@ -632,17 +632,17 @@
 <ul class="mt-points">
 <li class="note">
 <span class="mt-mark" aria-label="note">·</span>
-<span class="small">The Hindu match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>
+<span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>
 </span>
 </li>
 <li class="note">
 <span class="mt-mark" aria-label="note">·</span>
-<span class="small">Who draws whom: fair (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>
+<span class="small">Who draws whom: mixed (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>
 </span>
 </li>
 <li class="note">
 <span class="mt-mark" aria-label="note">·</span>
-<span class="small">The luck you bring each other: fair (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>
+<span class="small">The luck you bring each other: mixed (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>
 </span>
 </li>
 <li class="note">
@@ -653,7 +653,7 @@
 </ul>
 </section>
 <details class="small muted mt-tech">
-<summary>Details for Hindu readers</summary>
+<summary>Details for Indian readers</summary>
 <p>Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.</p>
 <ul>
 <li>Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</li>
@@ -837,11 +837,11 @@
 <details class="small muted mt-how">
 <summary>How the scores work</summary>
 <ul>
-<li>Each art starts at 50 of 100. What helps the match adds points and what strains it takes them away. An art scoring 60 or more says good, 40 or less says hard, and anything between is mixed.</li>
+<li>Each art starts at 50 of 100. What helps the match adds points and what strains it takes them away. An art scoring 60 or more says good, 40 or less says it needs care, and anything between is mixed.</li>
 <li>In each art’s list, + is something that helps the match, − is something that strains it, and · is background with no effect on the score. The small grey words after each line are the art’s own terms; open “Details” under a card for the full traditional reading.</li>
-<li>The Hindu score adds up eight checks on where your Moons were at birth, out of 36 points: 21 or more is good and 17 to 20 is middling. If both Moons fall in the same group, or only one of you has the Mars mark that the old rules check before marriage, a good result drops to mixed. When an old rule sets a check aside for the two of you, the card says so and the score stays as counted.<!-- --> <span class="muted">(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)</span>
+<li>The Indian score adds up eight checks on where your Moons were at birth, out of 36 points: 21 or more is good and 17 to 20 is mixed. If both Moons fall in the same group, or only one of you has the Mars mark that the old rules check before marriage, a good result drops to mixed. When an old rule sets a check aside for the two of you, the card says so and the score stays as counted.<!-- --> <span class="muted">(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)</span>
 </li>
-<li>Overall, the match is called good or hard when clearly more arts lean that way, by at least a third of them.</li>
+<li>Overall, the match is called good, or one that needs care, when clearly more arts lean that way, by at least a third of them.</li>
 <li>Zi Wei needs a birth time for at least one person. With no birth time, Western and Thai leave out how you come across (the rising sign).</li>
 <li>For two men, two women or any match other than a couple, the arts that read a bride and a groom put the first person on the groom’s side.</li>
 </ul>
@@ -913,7 +913,7 @@
 <span class="small mt-num">83</span>
 </div>
 <div class="mt-bar-row">
-<span class="small">Hindu</span>
+<span class="small">Indian</span>
 <span class="mt-bar">
 <span class="mt-fill mixed" style="width:53%">
 </span>
@@ -937,7 +937,7 @@
 <span class="small mt-num">69</span>
 </div>
 </div>
-<p class="small muted">Scores are out of 100: 60 or more is good, 40 or less is hard.</p>
+<p class="small muted">Scores are out of 100: 60 or more is good, 40 or less needs care.</p>
 <p class="small mt-first">
 <b>What to watch<!-- -->: <!-- -->Feeling crowded or drained</b> <span class="muted">(<!-- -->Bazi, Korean<!-- -->)</span>
 <span class="mt-tip">
@@ -1046,7 +1046,7 @@
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </li>
 <li>
-<b>Pressure and control</b> <span class="muted">(<!-- -->Nine Star Ki, Hindu<!-- -->)</span>
+<b>Pressure and control</b> <span class="muted">(<!-- -->Nine Star Ki, Indian<!-- -->)</span>
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.</span>
 </li>
@@ -1056,7 +1056,7 @@
 <b>What to do:</b> <!-- -->This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.</span>
 </li>
 <li>
-<b>Health and children</b> <span class="muted">(<!-- -->Hindu<!-- -->)</span>
+<b>Health and children</b> <span class="muted">(<!-- -->Indian<!-- -->)</span>
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.</span>
 </li>
@@ -1403,12 +1403,12 @@
 </details>
 </div>
 <div class="card mt-art mt-mixed">
-<h3>Hindu<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>
+<h3>Indian<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>
 <span class="mt-score small muted"> <!-- -->53 of 100</span>
 </h3>
 <p class="mt-headline">
 <b>Some ease, some effort<!-- -->.</b>
-<span class="small muted"> <!-- -->19 of 36 gunas: middling.</span> <span class="small muted mt-looks">Looks at eight checks on where your Moons were at birth, out of 36 points, and the Mars mark checked before marriage.</span>
+<span class="small muted"> <!-- -->19 of 36 gunas: mixed.</span> <span class="small muted mt-looks">Looks at eight checks on where your Moons were at birth, out of 36 points, and the Mars mark checked before marriage.</span>
 </p>
 <section>
 <h4 class="mt-sub">What goes well</h4>
@@ -1444,7 +1444,7 @@
 </li>
 <li class="hard">
 <span class="mt-mark" aria-label="strains">−</span>
-<span class="small">Health and children: weak (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>
+<span class="small">Health and children: needs care (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>
 </span>
 </li>
 </ul>
@@ -1456,7 +1456,7 @@
 <ul class="mt-points">
 <li class="hard">
 <span class="mt-mark" aria-label="strains">−</span>
-<span class="small">Outlook and values: weak (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>
+<span class="small">Outlook and values: needs care (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>
 </span>
 </li>
 </ul>
@@ -1468,7 +1468,7 @@
 <ul class="mt-points">
 <li class="hard">
 <span class="mt-mark" aria-label="strains">−</span>
-<span class="small">How your minds get on: weak (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>
+<span class="small">How your minds get on: needs care (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>
 </span>
 </li>
 </ul>
@@ -1481,17 +1481,17 @@
 <ul class="mt-points">
 <li class="note">
 <span class="mt-mark" aria-label="note">·</span>
-<span class="small">The Hindu match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>
+<span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>
 </span>
 </li>
 <li class="note">
 <span class="mt-mark" aria-label="note">·</span>
-<span class="small">Who draws whom: fair (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>
+<span class="small">Who draws whom: mixed (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>
 </span>
 </li>
 <li class="note">
 <span class="mt-mark" aria-label="note">·</span>
-<span class="small">The luck you bring each other: fair (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>
+<span class="small">The luck you bring each other: mixed (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>
 </span>
 </li>
 <li class="note">
@@ -1502,7 +1502,7 @@
 </ul>
 </section>
 <details class="small muted mt-tech">
-<summary>Details for Hindu readers</summary>
+<summary>Details for Indian readers</summary>
 <p>Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.</p>
 <ul>
 <li>Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</li>
@@ -1686,11 +1686,11 @@
 <details class="small muted mt-how">
 <summary>How the scores work</summary>
 <ul>
-<li>Each art starts at 50 of 100. What helps the match adds points and what strains it takes them away. An art scoring 60 or more says good, 40 or less says hard, and anything between is mixed.</li>
+<li>Each art starts at 50 of 100. What helps the match adds points and what strains it takes them away. An art scoring 60 or more says good, 40 or less says it needs care, and anything between is mixed.</li>
 <li>In each art’s list, + is something that helps the match, − is something that strains it, and · is background with no effect on the score. The small grey words after each line are the art’s own terms; open “Details” under a card for the full traditional reading.</li>
-<li>The Hindu score adds up eight checks on where your Moons were at birth, out of 36 points: 21 or more is good and 17 to 20 is middling. If both Moons fall in the same group, or only one of you has the Mars mark that the old rules check before marriage, a good result drops to mixed. When an old rule sets a check aside for the two of you, the card says so and the score stays as counted.<!-- --> <span class="muted">(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)</span>
+<li>The Indian score adds up eight checks on where your Moons were at birth, out of 36 points: 21 or more is good and 17 to 20 is mixed. If both Moons fall in the same group, or only one of you has the Mars mark that the old rules check before marriage, a good result drops to mixed. When an old rule sets a check aside for the two of you, the card says so and the score stays as counted.<!-- --> <span class="muted">(Ashtakoota on Drik Panchang’s scale; Nadi dosha; Mangal dosha)</span>
 </li>
-<li>Overall, the match is called good or hard when clearly more arts lean that way, by at least a third of them.</li>
+<li>Overall, the match is called good, or one that needs care, when clearly more arts lean that way, by at least a third of them.</li>
 <li>Zi Wei needs a birth time for at least one person. With no birth time, Western and Thai leave out how you come across (the rising sign).</li>
 <li>For two men, two women or any match other than a couple, the arts that read a bride and a groom put the first person on the groom’s side.</li>
 </ul>

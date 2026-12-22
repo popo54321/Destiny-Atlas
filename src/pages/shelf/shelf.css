@@ -76,3 +76,10 @@
 .shelf-notfound p, .shelf-notfound h3 { margin: 0; overflow-wrap: anywhere; }
 .shelf-offers { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .shelf-offers .btn, .shelf-notfound > .btn { min-height: 2.75rem; }
+
+/* One gap between the parts of a page: cards, folds and the Adjust row bring margins of their own. */
+.shelf-page.shelf-page > *, .shelf-detail.shelf-detail > * { margin: 0; }
+/* The sources: the link and who wrote it as one block, with no bullet hanging above a tall link. */
+.shelf-part ul:has(.source-link) { list-style: none; padding: 0; }
+.shelf-part ul:has(.source-link) > li + li { margin-top: 0; }
+.source-link + .source-by { margin-top: -0.6rem; }

@@ -15,7 +15,7 @@
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Hindu<!-- --> <span class="small">पञ्चाङ्ग</span>
+<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian<!-- --> <span class="small">पञ्चाङ्ग</span>
 </button>
 <button class="person-chip active" style="--accent:#1e5b3a;--gold:#a07a17;--accent3:#a07a17;--bg:#f3f0e2;--card:#fcfbf3;--border:#d4cdab;--heading:#184a2f;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif Thai&#x27;, &#x27;Sukhumvit Set&#x27;, &#x27;Leelawadee UI&#x27;, &#x27;Thonburi&#x27;, &#x27;Tahoma&#x27;, serif">Thai<!-- --> <span class="small">ปฏิทินไทย</span>
 </button>
@@ -97,13 +97,13 @@
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">6</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="avoid starting important things">Misfortune day</span>
 <span class="lunar thai" title="12th day of the waning moon, 12th month">waning 12</span>
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">7</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="the best weekday of the year for starting things">Victory day</span>
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="13th day of the waning moon, 12th month">waning 13</span>
@@ -138,13 +138,13 @@
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">13</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="avoid starting important things">Misfortune day</span>
 <span class="lunar thai" title="4th day of the waxing moon, 1st month">waxing 4</span>
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">14</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="the best weekday of the year for starting things">Victory day</span>
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="5th day of the waxing moon, 1st month">waxing 5</span>
@@ -184,7 +184,7 @@
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">21</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="the best weekday of the year for starting things">Victory day</span>
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="12th day of the waxing moon, 1st month">waxing 12</span>
@@ -219,13 +219,13 @@
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">27</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="avoid starting important things">Misfortune day</span>
 <span class="lunar thai" title="3rd day of the waning moon, 1st month">waning 3</span>
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">28</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="the best weekday of the year for starting things">Victory day</span>
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="4th day of the waning moon, 1st month">waning 4</span>
@@ -278,7 +278,7 @@
 </button>
 </div>
 <div class="cal-arts">
-<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Hindu<!-- --> <span class="small">पञ्चाङ्ग</span>
+<button class="person-chip" style="--accent:#7b1e2e;--gold:#c25e0a;--accent3:#c25e0a;--bg:#fbf2e4;--card:#fffaf1;--border:#e5cdab;--heading:#7b1e2e;--heading-font:&#x27;Palatino Linotype&#x27;, Palatino, &#x27;Book Antiqua&#x27;, &#x27;Noto Serif Devanagari&#x27;, &#x27;Kohinoor Devanagari&#x27;, &#x27;Nirmala UI&#x27;, &#x27;Mangal&#x27;, serif">Indian<!-- --> <span class="small">पञ्चाङ्ग</span>
 </button>
 <button class="person-chip active" style="--accent:#1e5b3a;--gold:#a07a17;--accent3:#a07a17;--bg:#f3f0e2;--card:#fcfbf3;--border:#d4cdab;--heading:#184a2f;--heading-font:&#x27;Noto Serif&#x27;, Georgia, &#x27;Noto Serif Thai&#x27;, &#x27;Sukhumvit Set&#x27;, &#x27;Leelawadee UI&#x27;, &#x27;Thonburi&#x27;, &#x27;Tahoma&#x27;, serif">Thai<!-- --> <span class="small">ปฏิทินไทย</span>
 </button>
@@ -360,13 +360,13 @@
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">6</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="avoid starting important things">Misfortune day</span>
 <span class="lunar thai" title="12th day of the waning moon, 12th month">waning 12</span>
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">7</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="the best weekday of the year for starting things">Victory day</span>
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="13th day of the waning moon, 12th month">waning 13</span>
@@ -401,13 +401,13 @@
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">13</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="avoid starting important things">Misfortune day</span>
 <span class="lunar thai" title="4th day of the waxing moon, 1st month">waxing 4</span>
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">14</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="the best weekday of the year for starting things">Victory day</span>
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="5th day of the waxing moon, 1st month">waxing 5</span>
@@ -447,7 +447,7 @@
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">21</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="the best weekday of the year for starting things">Victory day</span>
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="12th day of the waxing moon, 1st month">waxing 12</span>
@@ -482,13 +482,13 @@
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">27</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="avoid starting important things">Misfortune day</span>
 <span class="lunar thai" title="3rd day of the waning moon, 1st month">waning 3</span>
 </button>
 <button class="day thai-day feel-neutral v-challenging ">
 <span class="date">28</span>
-<span class="plain-word bad">Bad day</span>
+<span class="plain-word bad">Needs care</span>
 <span class="cal-term" title="the best weekday of the year for starting things">Victory day</span>
 <span class="cal-term" title="the worst weekday of the year for new beginnings">Ruin day</span>
 <span class="lunar thai" title="4th day of the waning moon, 1st month">waning 4</span>

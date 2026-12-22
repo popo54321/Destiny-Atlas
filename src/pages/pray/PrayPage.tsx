@@ -1,9 +1,10 @@
 // Places to pray (ROADMAP step 13): which temple or shrine to visit to ask for
 // what, and how to pray there; Thailand first, then the rest of Asia.
-// The search (search.ts) and the topic (what to ask for) are the main ways in; the god, the
-// tradition and the country are second filters.
+// The search (search.ts) and the topic (what to ask for) are the main ways in, both in view over the
+// list (ROADMAP J47); the god, the tradition and the country are second filters, behind Adjust.
+// A card shows the first line of why people go; a place's page has the rest.
 // The data is in src/sections/pray/data.ts.
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { CultureFilter } from '../../shared/lens/lens.ts'
 import LensNote from '../../shared/lens/LensNote.tsx'
 import { cultureName, filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
@@ -13,7 +14,11 @@ import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { DEITIES, DEITY_IDS, deitiesOf, type DeityId } from '../../sections/pray/deities.ts'
+import { FIRST_VISIT, visitKindOf } from '../../sections/pray/firstVisit.ts'
+import { firstLine } from '../../sections/pray/firstLine.ts'
 import { thanksOf } from '../../sections/pray/thanks.ts'
+import { BIRTH_CHEDIS } from '../../sections/birth/chedis.ts'
+import { Fold } from '../../shared/answer/Fold.tsx'
 import { PLACES } from '../../sections/pray/data.ts'
 import { PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sections/pray/types.ts'
 import type { Both } from '../../sections/content.types.ts'
@@ -44,6 +49,9 @@ const WISH_ICON: Record<PrayWish, string> = {
   charm: '✨',
 }
 
+/** The twelve birth-year relic towers. */
+const BIRTH_YEAR = new Set(Object.values(BIRTH_CHEDIS).map((c) => c.place))
+
 /** Offered when a search finds nothing. */
 const COMMON: DeityId[] = ['ganesha', 'guanyin', 'wessuwan', 'brahma', 'lakshmi']
 
@@ -53,6 +61,7 @@ function PlaceDetail({ p, onBack, onDeity, go }: { p: Place; onBack: () => void;
   const t = (b: Both) => pick(b, lang)
   const other = lang === 'th' ? p.names.en : p.names.th
   const thanks = thanksOf(p)
+  const visit = visitKindOf(p)
   const facts = ([['hours', p.hours], ['fee', p.fee], ['getThere', p.getThere]] as const).filter((x): x is readonly ['hours' | 'fee' | 'getThere', Both] => !!x[1])
   // The gods with other places to see as well.
   const shared = deitiesOf(p.id).filter((id) => PLACES.some((x) => x.id !== p.id && deitiesOf(x.id).includes(id)))
@@ -61,6 +70,18 @@ function PlaceDetail({ p, onBack, onDeity, go }: { p: Place; onBack: () => void;
     <ShelfDetail title={t(p.names)} sub={`${w.kind[p.kind]} · ${t(p.region)}, ${w.countries[p.country]} · ${w.alsoCalled}: ${[other, ...local].join(' · ')}`} onBack={onBack}>
       <Part title={w.why}>
         <p>{t(p.why)}</p>
+        {BIRTH_YEAR.has(p.id) && (
+          <>
+            <p>{w.birthYear}</p>
+            {go && (
+              <p>
+                <button type="button" className="btn secondary pray-birth-year" onClick={() => go('birthday')}>
+                  {w.findBirthYear}
+                </button>
+              </p>
+            )}
+          </>
+        )}
         {p.askFor.length > 0 && (
           <p className="pray-wishes">
             {p.askFor.map((x) => (
@@ -84,6 +105,18 @@ function PlaceDetail({ p, onBack, onDeity, go }: { p: Place; onBack: () => void;
           </div>
         )}
       </Part>
+      {visit && (
+        <Fold title={w.firstVisit[visit]}>
+          <div className="card pray-first">
+            <ol>
+              {FIRST_VISIT[visit].steps.map((s) => (
+                <li key={s.en}>{t(s)}</li>
+              ))}
+            </ol>
+            <p className="small muted">{w.firstVisitNote}</p>
+          </div>
+        </Fold>
+      )}
       <Part title={w.howToPray}>
         <ol>
           {p.howToPray.map((s) => (
@@ -126,7 +159,7 @@ function PlaceDetail({ p, onBack, onDeity, go }: { p: Place; onBack: () => void;
           </a>
         </p>
       </Part>
-      <Sources sources={[...p.sources, ...thanks.sources]} />
+      <Sources sources={[...p.sources, ...(visit ? FIRST_VISIT[visit].sources : []), ...thanks.sources]} />
     </ShelfDetail>
   )
 }
@@ -144,6 +177,13 @@ export default function PrayPage({ go }: Partial<TabProps>) {
   const names = Object.fromEntries(PRAY_TRADITIONS.map((c) => [c, cultureName(c, lang)])) as Record<PrayTradition, string>
   const [country, setCountry] = useState<Country | null>(null)
   const [wish, setWish] = useState<PrayWish | null>(null)
+  // The topic buttons fill most of a phone's screen, so choosing one brings its list into view.
+  const chosen = useRef<HTMLParagraphElement>(null)
+  const pickedWish = useRef(false)
+  useEffect(() => {
+    if (pickedWish.current && wish) chosen.current?.scrollIntoView?.({ block: 'nearest' })
+    pickedWish.current = false
+  }, [wish])
   // Another page (ปีชง, Your birthday) can ask for one place to be open.
   const [open, setOpen] = useState<string | null>(peekPlaceAsk)
   useEffect(clearPlaceAsk, [])
@@ -188,6 +228,10 @@ export default function PrayPage({ go }: Partial<TabProps>) {
     if (deity && !filterPlaces(PLACES, null, null, x, deity).length) setDeity(null)
     setTradition(x)
   }
+  const pickWish = (x: PrayWish | null) => {
+    pickedWish.current = true
+    setWish(x)
+  }
   const pickDeity = (x: DeityId | null) => {
     if (x && !filterPlaces(PLACES, country, null, tradition, x).length) {
       setCountry(null)
@@ -211,15 +255,15 @@ export default function PrayPage({ go }: Partial<TabProps>) {
       <div className="shelf-filters">
         <ShelfSearch label={w.search} hint={w.searchHint} value={query} onChange={setQuery} />
       </div>
-      {/* What to ask for, the god and the country sit behind Adjust (ROADMAP J20). */}
+      <Topics
+        id="pray-topics-title"
+        title={w.topicsTitle}
+        options={PRAY_WISHES.map((id) => ({ id, icon: WISH_ICON[id], label: w.wish[id], count: counts[id], countLabel: w.places(counts[id]) }))}
+        value={wish}
+        onChange={pickWish}
+      />
+      {/* The god, the tradition and the country sit behind Adjust (ROADMAP J20). */}
       <ShelfAdjust shown={places.length} total={PLACES.length} on={on} onClear={clear}>
-        <Topics
-          id="pray-topics-title"
-          title={w.topicsTitle}
-          options={PRAY_WISHES.map((id) => ({ id, icon: WISH_ICON[id], label: w.wish[id], count: counts[id], countLabel: w.places(counts[id]) }))}
-          value={wish}
-          onChange={setWish}
-        />
         <div className="shelf-filters">
           <Picker label={w.deity} options={deityCounts.map(({ id, n }) => ({ id, label: `${t(DEITIES[id].names)} (${n})` }))} value={deity} onChange={pickDeity} />
           <Picker label={w.tradition} options={[...mineOption(lang), ...PRAY_TRADITIONS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={pickTradition} />
@@ -228,7 +272,7 @@ export default function PrayPage({ go }: Partial<TabProps>) {
       </ShelfAdjust>
       <LensNote options={PRAY_TRADITIONS} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
       {wish && !outside && (
-        <p className="pray-chosen">
+        <p className="pray-chosen" ref={chosen}>
           <strong>
             {WISH_ICON[wish]} {w.wish[wish]}
           </strong>{' '}
@@ -245,7 +289,7 @@ export default function PrayPage({ go }: Partial<TabProps>) {
       ) : (
         <ShelfList pose="wai" total={PLACES.length} shown={places.length} onReset={reset}>
           {places.map((p) => (
-            <ShelfCard key={p.id} title={t(p.names)} sub={`${w.kind[p.kind]} · ${t(p.region)}, ${w.countries[p.country]}`} text={t(p.why)} tags={p.askFor.map((x) => w.wish[x])} onOpen={() => show(p.id)} />
+            <ShelfCard key={p.id} title={t(p.names)} sub={`${w.kind[p.kind]} · ${t(p.region)}, ${w.countries[p.country]}`} text={t(firstLine(p))} tags={p.askFor.map((x) => w.wish[x])} onOpen={() => show(p.id)} />
           ))}
         </ShelfList>
       )}

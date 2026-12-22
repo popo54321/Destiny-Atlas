@@ -266,9 +266,9 @@ export const EN: FlyingStarsWords = {
   },
   none: {
     title: 'Your home',
-    p: 'Add a home above (its facing direction and when it was built or moved into) to see its Flying Star chart, what each room suits, and this year\'s and month\'s changes.',
+    p: 'Add a home below, under “Your homes” (its facing direction and when it was built or moved into) to see its Flying Star chart, what each room suits, and this year\'s and month\'s changes.',
     plainTitle: 'Your home',
-    plain: 'Add your home above, with the direction its front faces and when you built it or moved in. You will then see which rooms suit what, and what changes this year.',
+    plain: 'Add your home below, under “Your homes”, with the direction its front faces and when you built it or moved in. You will then see which rooms suit what, and what changes this year.',
   },
   notes: {
     title: 'How this was worked out',

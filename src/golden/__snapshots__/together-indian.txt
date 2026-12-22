@@ -24,19 +24,19 @@
       ],
       "headline": "You come across as steady and patient, with a calm, loyal heart, and right now life is about growth and learning.",
       "id": "vedic",
-      "name": "Vedic astrology",
+      "name": "Indian astrology",
       "native": "ज्योतिष"
     }
   ],
   "notes": [
     {
       "kind": "agree",
-      "text": "Your rising sign, which shows how you come across, is Taurus in both Thai astrology (ลัคนา) and Vedic astrology (lagna).",
+      "text": "Your rising sign, which shows how you come across, is Taurus in both Thai astrology (ลัคนา) and Indian astrology (lagna).",
       "title": "Your rising sign in two arts"
     },
     {
       "kind": "agree",
-      "text": "Your Moon sign, which shows your feelings, is Taurus in both Thai and Vedic astrology, so both read your feelings the same way.",
+      "text": "Your Moon sign, which shows your feelings, is Taurus in both Thai and Indian astrology, so both read your feelings the same way.",
       "title": "Your Moon sign in two arts"
     }
   ]
@@ -110,19 +110,19 @@
       ],
       "headline": "You come across as caring and protective, with a dreamy, sensitive heart, and right now life is about stepping up and being seen.",
       "id": "vedic",
-      "name": "Vedic astrology",
+      "name": "Indian astrology",
       "native": "ज्योतिष"
     }
   ],
   "notes": [
     {
       "kind": "agree",
-      "text": "Your rising sign, which shows how you come across, is Cancer in both Thai astrology (ลัคนา) and Vedic astrology (lagna).",
+      "text": "Your rising sign, which shows how you come across, is Cancer in both Thai astrology (ลัคนา) and Indian astrology (lagna).",
       "title": "Your rising sign in two arts"
     },
     {
       "kind": "agree",
-      "text": "Your Moon sign, which shows your feelings, is Pisces in both Thai and Vedic astrology, so both read your feelings the same way.",
+      "text": "Your Moon sign, which shows your feelings, is Pisces in both Thai and Indian astrology, so both read your feelings the same way.",
       "title": "Your Moon sign in two arts"
     }
   ]
@@ -196,14 +196,14 @@
       ],
       "headline": "At heart you’re hopeful and frank, and right now life is about stepping up and being seen.",
       "id": "vedic",
-      "name": "Vedic astrology",
+      "name": "Indian astrology",
       "native": "ज्योतिष"
     }
   ],
   "notes": [
     {
       "kind": "agree",
-      "text": "Your Moon sign, which shows your feelings, is Sagittarius in both Thai and Vedic astrology, so both read your feelings the same way.",
+      "text": "Your Moon sign, which shows your feelings, is Sagittarius in both Thai and Indian astrology, so both read your feelings the same way.",
       "title": "Your Moon sign in two arts"
     }
   ]

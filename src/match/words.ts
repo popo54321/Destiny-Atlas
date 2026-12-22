@@ -18,7 +18,7 @@ export type { MatchWords } from './words.types.ts'
 
 export const EN: MatchWords = {
   list,
-  artName: { bazi: 'Bazi', ziwei: 'Zi Wei', flyingstars: 'Feng shui', ninestar: 'Nine Star Ki', saju: 'Korean', thai: 'Thai', vedic: 'Hindu', western: 'Western', numerology: 'Numerology' },
+  artName: { bazi: 'Bazi', ziwei: 'Zi Wei', flyingstars: 'Feng shui', ninestar: 'Nine Star Ki', saju: 'Korean', thai: 'Thai', vedic: 'Indian', western: 'Western', numerology: 'Numerology' },
   method: {
     bazi: 'day masters, the useful elements each brings the other, and the day and year branches',
     ziwei: 'each person’s birth-year 四化 flying into the other’s palaces',
@@ -37,7 +37,7 @@ export const EN: MatchWords = {
   headline: {
     good: { love: 'A good match', business: 'A good working match', coworker: 'Easy to work with', friend: 'Natural friends', parent: 'A warm parent and child bond', siblings: 'Close as siblings' },
     mixed: { love: 'Some ease, some effort', business: 'Workable with clear roles', coworker: 'Fine with clear roles', friend: 'Good friends with some give and take', parent: 'Loving, with some friction', siblings: 'Close, with the usual rivalry' },
-    hard: { love: 'A demanding match', business: 'A hard working match', coworker: 'Hard to work side by side', friend: 'A friendship that takes effort', parent: 'A bond that takes patience', siblings: 'Siblings who clash easily' },
+    hard: { love: 'A match that needs care', business: 'A working match that needs care', coworker: 'Working side by side needs care', friend: 'A friendship that needs care', parent: 'A bond that needs care', siblings: 'Siblings whose bond needs care' },
   },
   skip: { unread: 'could not be read', needsTime: 'needs at least one birth time' },
 

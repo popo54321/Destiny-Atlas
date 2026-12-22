@@ -14,6 +14,7 @@ import '../chart/chart.css'
 import './people.css'
 import { PROFILE_WORDS as W } from './profileWords.ts'
 import { TraditionPicker } from '../shared/agree/AgreeBlock.tsx'
+import { useLens } from '../shared/lens/lens.ts'
 
 const PILLAR_TH: Record<string, string> = { year: 'ปี', month: 'เดือน', day: 'วัน', hour: 'ยาม' }
 const ELEMENT_EN: Record<string, string> = { Wood: 'wood', Fire: 'fire', Earth: 'earth', Metal: 'metal', Water: 'water' }
@@ -24,6 +25,7 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
   const [lang] = useLang()
   const w = pick(W, lang)
   const [zi, setZi] = useZiHourRule()
+  const { combined } = useLens()
   const form = useMemo(() => ({ ...person.form, ziHourRule: zi }), [person.form, zi])
   const locked = !!person.locked
   const onChange = (f: FormState) => {
@@ -90,9 +92,12 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
       )}
       <ChartForm value={form} onChange={onChange} timeNotes={notes} locked={locked} />
 
-      <section className="card">
-        <TraditionPicker lang={lang} />
-      </section>
+      {/* It only counts in the combined answer, so it shows only while the arts are combined (J47). */}
+      {combined && (
+        <section className="card">
+          <TraditionPicker lang={lang} />
+        </section>
+      )}
 
       {result.error && <div className="card error">{result.error}</div>}
       {c && (

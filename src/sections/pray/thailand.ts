@@ -696,7 +696,7 @@ export const THAI_PLACES: Place[] = [
     deity: b('A golden chedi (relic tower) said to hold half of a shoulder-bone relic of the Buddha', 'พระธาตุเจดีย์สีทอง เชื่อกันว่าบรรจุพระบรมสารีริกธาตุส่วนพระอังสา (ไหล่)'),
     askFor: ['luck', 'health'],
     why: b(
-      'Legend says a white elephant carried the relic up the mountain, trumpeted three times and died, and the temple was built there. It is the birth-year relic tower (chedi) for people born in the Year of the Goat, who come to pay respect for luck in life. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'Legend says a white elephant carried the relic up the mountain, trumpeted three times and died, and the temple was built there. It is the birth-year relic tower (chedi) for people born in the Year of the Goat, who come to pay respect for luck in life.',
       'ตำนานเล่าว่าช้างเผือกอัญเชิญพระธาตุขึ้นดอย ร้องสามครั้งแล้วล้มลง จึงสร้างวัดตรงนั้น เป็นพระธาตุประจำปีเกิดของคนเกิดปีมะแม ซึ่งนิยมมาสักการะเสริมดวง',
     ),
     howToPray: [b('Climb the 309 steps (or take the tram) and take off your shoes.', 'เดินขึ้นบันได 309 ขั้น (หรือขึ้นรถราง) แล้วถอดรองเท้า'), b('Walk round the chedi clockwise three times with flowers, incense and candles.', 'ถือดอกไม้ธูปเทียน เดินเวียนรอบพระธาตุตามเข็มนาฬิกา 3 รอบ'), b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”). Add the prayer for the relic if you know it, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุประจำปีเกิดถ้าสวดได้ แล้วอธิษฐาน')],
@@ -715,7 +715,7 @@ export const THAI_PLACES: Place[] = [
     deity: b('Phra That Phanom, a tall chedi (relic tower) in the style of Laos and the north-east', 'องค์พระธาตุพนม เจดีย์ทรงอีสานและลาว'),
     askFor: ['luck', 'protection'],
     why: b(
-      'The most revered relic tower (chedi) of the north-east (Isan), for people on both banks of the Mekong. It fell in a storm in 1975 and was rebuilt. It is the birth-year relic tower (chedi) for people born in the Year of the Monkey. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'The most revered relic tower (chedi) of the north-east (Isan), for people on both banks of the Mekong. It fell in a storm in 1975 and was rebuilt. It is the birth-year relic tower (chedi) for people born in the Year of the Monkey.',
       'พระธาตุที่คนอีสานและคนลาวสองฝั่งโขงนับถือมากที่สุด ล้มลงเพราะพายุเมื่อ พ.ศ. 2518 แล้วสร้างขึ้นใหม่ เป็นพระธาตุประจำปีเกิดของคนเกิดปีวอก',
     ),
     howToPray: [b('Make your offerings on the platform east of the chedi.', 'ถวายเครื่องสักการะที่ลานด้านทิศตะวันออกขององค์พระธาตุ'), b('Say the short opening prayer, the Namo, three times (“Namo tassa bhagavato arahato samma sambuddhassa”). Add the prayer for the relic if you know it, then make a wish.', 'ตั้งนะโม 3 จบ สวดบทบูชาพระธาตุประจำปีเกิดถ้าสวดได้ แล้วอธิษฐาน')],

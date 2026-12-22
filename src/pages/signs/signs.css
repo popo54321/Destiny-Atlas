@@ -30,6 +30,10 @@
 .sign-undo-group h3 { margin: 0.4rem 0 0; }
 .sign-undo h4 { margin: 0 0 0.2rem; }
 .sign-undo-sources { padding-left: 1.1rem; }
+/* The way to the moles, over the list of signs. */
+.sign-to-moles { display: grid; gap: 0.15rem; min-height: 2.75rem; padding: 0.6rem 0.9rem; text-align: left; font: inherit; color: var(--text); border: 2px solid var(--moo-pink-mid); cursor: pointer; }
+.sign-to-moles:hover, .sign-to-moles:focus-visible { border-color: var(--accent); }
+.sign-to-moles strong { color: var(--heading); }
 /* Moles (J44): the drawing, its dots and the buttons for each place. */
 .moles { display: grid; gap: 0.8rem; min-width: 0; }
 .moles > * { margin: 0; }

@@ -21,7 +21,7 @@ export const SAJU_GD_PLAIN_EN: SajuGdWords = {
   clashDayRite: (gz, mine) => withTerm('Today clashes with your own birth day.', `${gz} 충 day branch ${mine}`),
   clashDayBlock: (gz, mine) => withTerm('Today clashes with your own birth day: avoid big personal decisions, signing or moving.', `${gz} 충 day branch ${mine}`),
   clashYear: (b, mine) => withTerm('Today clashes with your birth year (your zodiac animal).', `${b} 충 year branch ${mine}`),
-  samjae: (name) => withTerm('You are in your three hard years: keep big starts modest and well prepared.', `삼재, ${name}`),
+  samjae: (name) => withTerm('You are in your three careful years: keep big starts modest and well prepared.', `삼재, ${name}`),
   leapGood: withTerm('A leap month: custom says the spirits are not watching, so it is good for moving, repairs, graves and burial clothes.', '윤달'),
   leapWedding: withTerm('Custom avoids weddings in a leap month.', '윤달'),
   holidayClosed: (h) => withTerm(`${h.en}: a public holiday in Korea, so offices are closed.`, h.ko),

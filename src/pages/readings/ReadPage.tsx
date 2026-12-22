@@ -1,14 +1,16 @@
 // The Readings page, answer first (ROADMAP J20). From the top: whose chart, with an "Adjust" button
 // when the page has a choice to make (which family or culture, for "Everything"); then each culture's
-// card of main results, with each art's full reading one tap away; then lucky colours, the element
-// guide, life periods and the small arts (เลข ๗ ตัว, the Maya day), each folded up.
-import { useMemo, useState } from 'react'
+// card of main results, with each art's full reading one tap away; then lucky colours,
+// life periods and the small arts (เลข ๗ ตัว, the Maya day), each folded up. With several cultures
+// a row of links jumps to each; "Using your elements" sits under the Chinese card (ROADMAP J47).
+import { useMemo, useState, type ReactNode } from 'react'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
 import SubjectView from './SubjectView.tsx'
 import SystemsPage from './SystemsPage.tsx'
 import FamilyPage from './FamilyPage.tsx'
 import GroupPage from './GroupPage.tsx'
+import { groupHeadId } from '../../reading/headIds.ts'
 import { CULTURE_EXTRA, lensArts, lensCultures, lensFamily, useLens, wholeCultures } from '../../shared/lens/lens.ts'
 import { FAMILIES, familyArts, familyInfo, familyOf, groupInfo, groupOfArt, groupText, useGroupChoice, type FamilyId, type FamilyInfo, type GroupId } from '../../systems/groups.ts'
 import { GROUP_THEME } from '../../systems/themes.ts'
@@ -35,6 +37,15 @@ import { MayaDay } from '../small/MayaDay.tsx'
 import { SMALL_WORDS } from '../small/words.ts'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
 import { SUBJECT_WORDS } from '../../systems/subjectWords.ts'
+
+const MORE_ID = 'read-more-about'
+
+/** Scrolls to a part of the page and moves the focus there, so Tab carries on from it. */
+function goTo(id: string) {
+  const el = document.getElementById(id)
+  el?.focus({ preventScroll: true })
+  el?.scrollIntoView?.({ behavior: 'smooth', block: 'start' })
+}
 
 export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   const result = usePersonChart()
@@ -76,6 +87,15 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   const how = pick(SUBJECT_WORDS, lang).page
   const cultures: readonly GroupId[] = family ? (shownCulture === 'all' ? family.groups : [shownCulture]) : lensCultures(lens.lens)
   const small = pick(SMALL_WORDS, lang)
+
+  // Read from the Chinese chart's elements, so it sits right under the card that names them (ROADMAP J47).
+  const elements = result.view && (
+    <Fold title={w.elementsTitle} note={w.elementsNote} className="read-elements">
+      <ElementGuideCard person={result.view.views} lang={lang} />
+    </Fold>
+  )
+  // The parts of a long page, to jump to: each culture shown, then "More about you".
+  const jumps = [...cultures.map((g) => ({ id: groupHeadId(g), label: cultureName(g) })), { id: MORE_ID, label: w.moreAboutYou }]
 
   const who = (
     <>
@@ -164,10 +184,21 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
         />
       )}
 
+      {result.chart && !bySubject && cultures.length > 1 && (
+        <nav className="read-jump" aria-label={w.jumpTo}>
+          <span className="small muted">{w.jumpTo}</span>
+          {jumps.map((j) => (
+            <button key={j.id} type="button" className="link" onClick={() => goTo(j.id)}>
+              {j.label}
+            </button>
+          ))}
+        </nav>
+      )}
+
       {result.chart && !bySubject && wide && family === null && (
         <>
           {FAMILIES.map((f) => (
-            <FamilyPage key={f.id} family={f} group={f.groups[0]} only="all" chart={result.chart!} name={name} personId={person.id} />
+            <FamilyPage key={f.id} family={f} group={f.groups[0]} only="all" chart={result.chart!} name={name} personId={person.id} elements={elements} />
           ))}
           <Fold title={w.howEachArtWorks} note={w.howEachArtWorksNote} className="read-systems">
             <SystemsPage
@@ -185,22 +216,18 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
         </>
       )}
       {result.chart && !bySubject && wide && family && choice.group && (
-        <FamilyPage key={family.id} family={family} group={choice.group} only={shownCulture} chart={result.chart} name={name} personId={person.id} focus={choice.focus} onFocused={clearFocus} />
+        <FamilyPage key={family.id} family={family} group={choice.group} only={shownCulture} chart={result.chart} name={name} personId={person.id} focus={choice.focus} onFocused={clearFocus} elements={elements} />
       )}
-      {result.chart && !bySubject && !wide && <LensReadings lens={lens.lens} arts={lens.arts} culture={shownCulture} chart={result.chart} name={name} personId={person.id} />}
+      {result.chart && !bySubject && !wide && <LensReadings lens={lens.lens} arts={lens.arts} culture={shownCulture} chart={result.chart} name={name} personId={person.id} elements={elements} />}
 
       {result.chart && !bySubject && (
         <section className="read-more" aria-label={w.moreAboutYou}>
-          <h3>{w.moreAboutYou}</h3>
+          <h3 id={MORE_ID} tabIndex={-1}>
+            {w.moreAboutYou}
+          </h3>
           <Fold title={w.luckyTitle} className="read-lucky">
             <Lucky chart={result.chart} arts={arts} />
           </Fold>
-          {/* The guide is read from the Chinese chart's elements. */}
-          {result.view && arts.includes('bazi') && (
-            <Fold title={w.elementsTitle} className="read-elements">
-              <ElementGuideCard person={result.view.views} lang={lang} />
-            </Fold>
-          )}
           {hasLifePeriods(arts) && (
             <Fold title={w.lifePeriods} className="read-periods">
               <LifePeriodsView chart={result.chart} arts={arts} />
@@ -248,21 +275,21 @@ function Lucky({ chart, arts }: { chart: ChartResult; arts: readonly ArtId[] }) 
 }
 
 /** The readings for a chosen family, culture or single art. */
-function LensReadings({ lens, arts, culture, chart, name, personId }: { lens: Lens; arts: ArtId[]; culture: GroupId | 'all'; chart: ChartResult; name?: string; personId: string }) {
+function LensReadings({ lens, arts, culture, chart, name, personId, elements }: { elements: ReactNode; lens: Lens; arts: ArtId[]; culture: GroupId | 'all'; chart: ChartResult; name?: string; personId: string }) {
   const fam = lensFamily(lens)
   if (lens.startsWith('family:') && fam) {
     const f = familyInfo(fam)
-    return <FamilyPage key={f.id} family={f} group={f.groups[0]} only={culture} chart={chart} name={name} personId={personId} />
+    return <FamilyPage key={f.id} family={f} group={f.groups[0]} only={culture} chart={chart} name={name} personId={personId} elements={elements} />
   }
   // One culture, or each culture of a mix such as Thai and Western.
-  return lensCultures(lens).map((one) => <CultureReadings key={`${lens}:${one}`} lens={lens} one={one} arts={arts} chart={chart} name={name} personId={personId} />)
+  return lensCultures(lens).map((one) => <CultureReadings key={`${lens}:${one}`} lens={lens} one={one} arts={arts} chart={chart} name={name} personId={personId} elements={elements} />)
 }
 
-function CultureReadings({ lens, one, arts, chart, name, personId }: { lens: Lens; one: GroupId; arts: ArtId[]; chart: ChartResult; name?: string; personId: string }) {
+function CultureReadings({ lens, one, arts, chart, name, personId, elements }: { elements: ReactNode; lens: Lens; one: GroupId; arts: ArtId[]; chart: ChartResult; name?: string; personId: string }) {
   const own = arts.filter((a) => groupOfArt(a) === one)
   // An art read in this culture's way too, though it sits with another (numerology under Thai). A mix
   // that holds that art itself shows it once, under its own culture.
   const inChoice = lensArts(lens)
   const extra = lens.startsWith('art:') ? [] : (CULTURE_EXTRA[one] ?? []).filter((a) => !inChoice.includes(a))
-  return <GroupPage group={groupInfo(one)} only={own} extra={extra} chart={chart} name={name} personId={personId} />
+  return <GroupPage group={groupInfo(one)} only={own} extra={extra} chart={chart} name={name} personId={personId} elements={elements} />
 }

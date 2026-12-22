@@ -1,6 +1,6 @@
 // Korean 택일: 손 없는 날 for moving, the 12직 (建除十二神) good-for and avoid lists, the day's clash
 // (충) with the person's day and year branches, 윤달 (leap month) customs, 삼재 years and holidays.
-import { CLASH_USE, CLASH_YOU_USE, LUCKY_WEAK_USE, UNLUCKY_EASED_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
+import { CLASH_USE, CLASH_YEAR_GOOD_USE, CLASH_YOU_USE, LUCKY_WEAK_USE, UNLUCKY_EASED_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
 import { SIX_CLASH, pairKey, BRANCHES, STEMS, type Branch, type Stem } from '../../core/ganzhi/index.ts'
 import { koreanMonth, type KoreanDay } from './almanac.ts'
 import { samjaeOf } from './sinsal.ts'
@@ -181,7 +181,7 @@ function koreanSlots(ctx: DayCtx, stem: Stem, branch: Branch, shift: number, wor
     }
     const rating: SlotRating = poor || score < 0 ? 'poor' : score >= 2 ? 'good' : 'fair'
     // The advice agrees with the rating: a lucky hour god never speaks for an hour that clashes.
-    const use = clashDay ? CLASH_USE : rating === 'poor' && god.yellow ? CLASH_YOU_USE : rating === 'fair' ? (god.yellow ? LUCKY_WEAK_USE : UNLUCKY_EASED_USE) : godUse(god.hanja)
+    const use = clashDay ? CLASH_USE : rating === 'poor' && god.yellow ? CLASH_YOU_USE : rating === 'fair' ? (god.yellow ? (p && clash(h.branch, p.yearBranch) ? CLASH_YEAR_GOOD_USE : LUCKY_WEAK_USE) : UNLUCKY_EASED_USE) : godUse(god.hanja)
     const label = w.hourLabel(i, `${hs}${h.branch}`, h.branch, h.part)
     return { from: h.from, to: h.to, rating, label, note: words.semi(notes), use }
   })

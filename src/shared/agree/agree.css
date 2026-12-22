@@ -3,6 +3,8 @@
 .agree-badge.veryGood, .agree-badge.good { color: var(--wood); }
 .agree-badge.mixed, .agree-badge.none { color: var(--muted); }
 .agree-badge.avoid { color: var(--fire); }
+/* The headline's warning is filled, so it is seen before the text beside it. */
+.agree-head .agree-badge.avoid { background: var(--fire); border-color: var(--fire); color: #fff; }
 /* Split: dark text, a border green on the left and top, red on the right and bottom (no gradient
    behind the text, so it reads on the card's own colour). */
 .agree-badge.split { color: var(--ink); border-color: var(--wood) var(--fire) var(--fire) var(--wood); }

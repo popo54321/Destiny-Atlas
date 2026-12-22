@@ -3,6 +3,7 @@
 // ThaiCard (with NumberCheck).
 import { useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
+import ChartHead from '../../reading/ChartHead.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import { setNameEntry, useNameEntry } from './names.ts'
@@ -40,6 +41,8 @@ export default function NumerologyView({ chart: base, name, personId }: { chart:
     <>
       <NamesCard entry={entry} birthField={birthField} save={save} usingStored={usingStored} f={f} pv={pv} />
 
+      <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <ChartHead system="numerology" />
       <section className="card nu-chart">
         <h3>{pv.coreTitle}</h3>
         <div className="nu-tiles">
@@ -71,7 +74,6 @@ export default function NumerologyView({ chart: base, name, personId }: { chart:
 
       <ThaiCard c={c} w={w} />
 
-      <ReadingView reading={reading} title={pick(W).profileReading} />
       <CopyText text={numerologyText(c, name)} />
     </>
   )

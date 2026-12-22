@@ -2,6 +2,7 @@ import { yearsFor } from '../../i18n/yearText.ts'
 import { useMemo, useState } from 'react'
 import { KEYS, read, write } from '../../core/store/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
+import ChartHead from '../../reading/ChartHead.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import { NorthChart, SouthChart, type ChartMark } from './Charts.tsx'
@@ -91,6 +92,8 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
 
   return (
     <>
+      <ReadingView reading={shown} title={pick(W).yourReading} chartBelow />
+      <ChartHead system="vedic" />
       <section className="card vd-card">
         <h2>
           {v.title[0]} <Note>{v.title[1]}</Note>
@@ -286,7 +289,6 @@ export default function VedicView({ chart: base, name }: { chart: ChartResult; n
           </li>
         </ul>
       </section>
-      <ReadingView reading={shown} title={pick(W).yourReading} />
       <CopyText text={vedicText(chart, name, today, exEn)} />
     </>
   )

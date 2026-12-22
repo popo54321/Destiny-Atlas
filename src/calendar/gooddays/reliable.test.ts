@@ -245,7 +245,7 @@ describe('Korean: days and years that tell people apart', () => {
   it('mentions the three careful years without taking anything off the day', () => {
     // Born in a Dog year (1994): 삼재 runs from 2028 to 2030.
     const r = day('saju', '2028-03-15', 'any')
-    expect(r.warnings.join()).toContain('three hard years')
+    expect(r.warnings.join()).toContain('three careful years')
     const other = day('saju', '2028-03-15', 'any', null)
     expect(r.score).toBe(other.score)
   })
@@ -307,6 +307,19 @@ function hoursAgree(art: ArtId, purposes: string[], step: number) {
 }
 
 describe('the best time, the hour table and the advice agree', () => {
+  it('an hour held back by the clash with your birth year says so in its advice', () => {
+    let held = 0
+    for (const art of ['flyingstars', 'saju'] as const)
+      for (const person of PEOPLE)
+        for (const iso of year2027(9))
+          for (const s of day(art, iso, 'any', person).slots!)
+            if (s.rating === 'fair' && s.note?.includes('clashes') && s.note.includes('your birth year')) {
+              held++
+              expect(s.use!.en, `${art} ${iso} ${s.label}`).toContain('clashes with your birth year')
+              expect(s.use!.th, `${art} ${iso} ${s.label}`).toContain('ชงกับปีเกิดของคุณ')
+            }
+    expect(held).toBeGreaterThan(5)
+  })
   it('Chinese', () => hoursAgree('bazi', ['any', 'contract', 'wedding', 'surgery'], 9))
   it('Thai', () => hoursAgree('thai', ['any', 'contract', 'wedding', 'surgery'], 9))
   it('Korean', () => hoursAgree('saju', ['any', 'contract', 'wedding', 'surgery'], 9))

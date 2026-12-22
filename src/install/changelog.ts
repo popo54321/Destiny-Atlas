@@ -11,6 +11,29 @@ export interface ChangeEntry {
 export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
+    en: {
+      title: 'Pages that get to the point sooner',
+      notes: [
+        'Full readings start with the reading itself. The chart comes after it.',
+        'Places to pray: pick what you want to ask for at the top, and see one line about each place. A “First time at a temple?” box shows what to do from the gate on.',
+        'Good days, Year ahead and Birth details fold away what most people can skip.',
+        'Good and bad are called the same on every page: Very good, Good, Mixed and Needs care.',
+        'Dates in the Chinese calendar are now easy to read: 11.23 is day 23 of month 11.',
+      ],
+    },
+    th: {
+      title: 'เปิดแต่ละหน้าแล้วเจอเรื่องที่อยากรู้เร็วขึ้น',
+      notes: [
+        'หน้าดูดวงแบบเต็มขึ้นคำทำนายก่อน แล้วค่อยตามด้วยผังดวง',
+        'ที่ขอพรเลือกเรื่องที่อยากขอได้จากด้านบนเลย แต่ละที่มีคำแนะนำสั้นๆ หนึ่งบรรทัด และมีกล่องบอกคนที่เพิ่งไปครั้งแรกว่าเข้าไปแล้วต้องทำอะไรบ้าง',
+        'หาฤกษ์ ดวง 12 เดือน และข้อมูลวันเกิด พับส่วนที่คนส่วนใหญ่ข้ามได้ไว้ให้',
+        'ทุกหน้าใช้คำบอกดีไม่ดีชุดเดียวกัน คือ ดีมาก ดี กลางๆ และต้องระวัง',
+        'วันที่ในปฏิทินจีนอ่านง่ายขึ้น 11.23 คือวันที่ 23 เดือน 11',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
     en: { title: 'The list of people opens on top again', notes: ['On a computer, parts of some pages, such as Today and Export, covered the list of people and the “What to see” choices when you opened them from the menu. Both now open on top of the page.'] },
     th: { title: 'รายชื่อคนไม่โดนบังแล้ว', notes: ['ในคอมพิวเตอร์ พอกดเลือกคนหรือเลือกว่าจะดูดวงแบบไหนจากเมนู บางส่วนของหน้าวันนี้และหน้าอื่นเคยขึ้นมาบังอยู่ ตอนนี้เปิดแล้วอยู่ด้านบนสุดเสมอ'] },
   },

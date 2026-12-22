@@ -106,8 +106,8 @@ function enEvents(f: PlainFacts): string {
   return out.join(' ')
 }
 
-const enTone = (t: Tone) => (t === 'good' ? ', and it goes your way' : t === 'bad' ? ', and it takes extra effort' : '')
-const enBoth = (t: Tone) => (t === 'good' ? 'Both halves go your way.' : 'Both halves take extra effort.')
+const enTone = (t: Tone) => (t === 'good' ? ', and it goes your way' : t === 'bad' ? ', and it needs care' : '')
+const enBoth = (t: Tone) => (t === 'good' ? 'Both halves go your way.' : 'Both halves need care.')
 
 /** "First … Second …", saying the shared tone once when both halves agree. */
 function enHalves(a: string, b: string, ta: Tone, tb: Tone, first: string, second: string): string {

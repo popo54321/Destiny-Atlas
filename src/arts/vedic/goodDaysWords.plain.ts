@@ -51,7 +51,7 @@ export const VEDIC_GD_PLAIN_EN: VedicGdWords = {
   cbBad: (house) => withTerm('The Moon is weak for you today.', `Chandra Bala: ${ord(house)} from your Moon`),
   kharmas: (dhanu) => withTerm(`A month when weddings and house-warmings are not held (the Sun is in ${dhanu ? 'Sagittarius' : 'Pisces'}).`, 'Kharmas'),
   chaturmas: (m) => withTerm('The four months when the gods sleep: weddings and house-warmings wait.', `Chaturmas (${LUNAR_MONTHS[m]})`),
-  adhika: (m) => withTerm('An extra month in the Hindu calendar: avoided for ceremonies.', `Adhika ${LUNAR_MONTHS[m]}`),
+  adhika: (m) => withTerm('An extra month in the Indian calendar: avoided for ceremonies.', `Adhika ${LUNAR_MONTHS[m]}`),
   shukraAsta: withTerm('Venus is lost in the Sun’s glare: weddings and house-warmings are not held.', 'Shukra asta'),
   guruAsta: withTerm('Jupiter is lost in the Sun’s glare: weddings and house-warmings are not held.', 'Guru asta'),
   panchakaFuneral: withTerm('The Moon is in Aquarius or Pisces: a cremation now needs a special remedy (five effigies).', 'Panchaka'),

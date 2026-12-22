@@ -70,8 +70,8 @@ describe('Saju plain-English mode', () => {
     for (const r of [a, b, c])
       for (const id of ['year', 'nextyear']) {
         const s = r.sections.find((x) => x.id === id)!
-        const word = { favourable: 'helpful', mixed: 'mixed', challenging: 'demanding' }[s.tone!]
-        expect(s.plain!.join(' ')).toContain(`looks ${word}`)
+        const word = { favourable: 'looks good', mixed: 'looks mixed', challenging: 'needs care' }[s.tone!]
+        expect(s.plain!.join(' ')).toContain(word)
       }
   })
 })

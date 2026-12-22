@@ -89,6 +89,25 @@ describe('Readings, answer first', () => {
     expect(box.querySelector('details.read-periods')!.textContent).toContain('Life periods')
   })
 
+  it('jumps to each culture, and puts the element guide under the card that names the elements (J47)', () => {
+    show(<ReadPage onEdit={() => {}} />, 'en', { lens: 'all', combine: true, chosen: true })
+    const links = [...box.querySelectorAll<HTMLButtonElement>('.read-jump button')]
+    expect(links.map((b) => b.textContent)).toEqual(['Chinese', 'Japanese', 'Korean', 'Thai', 'Indian', 'Western', 'More about you'])
+    act(() => links[4].click())
+    expect(document.activeElement).toBe(box.querySelector('#group-indian'))
+    expect(box.querySelector('#together-chinese')!.nextElementSibling!.className).toContain('read-elements')
+    expect(box.querySelectorAll('.read-elements')).toHaveLength(1)
+  })
+
+  it('has no jump links with one culture, and puts the reading before the chart (J47)', () => {
+    show(<ReadPage onEdit={() => {}} />, 'en', { lens: 'art:bazi', combine: false, chosen: true })
+    expect(box.querySelector('.read-jump')).toBeNull()
+    act(() => box.querySelector<HTMLButtonElement>('#art-bazi .art-toggle')!.click())
+    const html = box.querySelector('#art-body-bazi')!.innerHTML
+    expect(html.indexOf('reading-head')).toBeLessThan(html.indexOf('id="chart-bazi"'))
+    expect(html.indexOf('id="chart-bazi"')).toBeLessThan(html.indexOf('Four pillars'))
+  })
+
   it('shows everything at a glance and narrows to a family or culture from the Adjust panel', () => {
     show(<ReadPage onEdit={() => {}} />, 'en', { lens: 'all', combine: true, chosen: true })
     expect(box.querySelector('.read-adjust')!.textContent).toContain('Showing: Everything')

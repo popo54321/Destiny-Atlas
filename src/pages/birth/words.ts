@@ -1,7 +1,11 @@
 // The English words of the clash-year page (ปีชง) and Your birthday. The Thai is in words.th.ts.
+import type { DayStart } from '../../sections/birth/dayStart.ts'
 import type { BirthWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 import { yearIn } from '../../i18n/years.ts'
+
+/** The time a Thai day starts, as it sits in a sentence. */
+const dayStartWord = (s: DayStart) => ({ six: '6 in the morning', sunrise: 'sunrise', midnight: 'midnight' })[s.rule]
 
 const EN: BirthWords = {
   year: (y) => String(yearIn(y, 'en')),
@@ -45,6 +49,7 @@ const EN: BirthWords = {
     thaiNote: 'The two part clashes have different names from one source to the next, so the app calls both a part clash.',
     careTitle: 'What to be careful with',
     doTitle: 'What people do in a clash year',
+    doForOthers: 'Is it a clash year for someone close to you?',
     when: (from, to) => `Most people go around Chinese New Year, which is ${from}. In Taiwan the custom is to do it by the 15th day of the first Chinese month, ${to}. Later in the year is fine too.`,
     steps: 'At the temple, step by step',
     merit: 'Good deeds people do as well',
@@ -128,10 +133,13 @@ const EN: BirthWords = {
     shortMeans: 'The seven sounds are picked out of an old chant in praise of the Buddha (อิติปิโส). They don’t make a sentence; saying them is a short way to honour him.',
     full: 'The full prayer',
     fullNote: (n) => `People who know it say this one in place of the short prayer, ${n} times too.`,
-    beforeDawn: (day) => `You were born after midnight and before sunrise. The Thai day starts at sunrise, so this counts as ${day}.`,
-    noTime: 'There is no birth time, so this is the day for a birth after sunrise. If you were born before sunrise, choose the day before under Adjust.',
-    wednesday: 'Wednesday is two days here: daytime, and night from about 6 pm until sunrise.',
-    wednesdayNoTime: 'Wednesday has two images: one for a birth in the daytime and one for a birth at night, from about 6 pm until sunrise. Ask your family which it was.',
+    beforeDawn: (day, s) =>
+      s.rule === 'sunrise'
+        ? `You were born after midnight and before sunrise, which was at ${s.at} that day. Your birth details start the Thai day at sunrise, so this counts as ${day}.`
+        : `You were born after midnight and before 6 in the morning. The Thai day usually starts at 06:00, so this counts as ${day}.`,
+    noTime: (s) => `There is no birth time, so this is the day for a birth after ${dayStartWord(s)}. If you were born after midnight but before ${dayStartWord(s)}, choose the day before under Adjust.`,
+    wednesday: (s) => `Wednesday is two days here: daytime, and night from 6 pm until ${dayStartWord(s)}.`,
+    wednesdayNoTime: (s) => `Wednesday has two images: one for a birth in the daytime and one for a birth at night, from 6 pm until ${dayStartWord(s)}. Ask your family which it was.`,
     see: (day) => `See ${day}`,
     chediTitle: (animalYear) => `Your birth-year chedi: ${animalYear}`,
     openPlace: 'How to pray there',

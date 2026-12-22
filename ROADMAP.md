@@ -10,15 +10,14 @@ Po moved the work from Claude Duet to Claude Code. This part is the one place to
 
 > Read "Start here" at the top of ROADMAP.md, then HANDOVER.md, and carry on with the first open job.
 
-**Live now** at https://popo54321.github.io/Destiny-Atlas/: everything up to J46 (the newcomer read, #190), J48 (all the Thai rewritten, #183), J49 and J53 (the year setting, #186). Today's additions: any mix of traditions (#174), the jobs from the masters' audit (J22 to J45, #171 to #177), reminders, pictures to share and the lucky wallpaper (#177), lucky names taken out (#177), and the bug hunt's fixes (#178, #179, #181). Android version 2.1.0 is out; a phone with an older version has to install it by hand once.
+**Live now** at https://popo54321.github.io/Destiny-Atlas/: everything up to J46 (the newcomer read, #190), J47 (its design fixes, #192), J48 (all the Thai rewritten, #183), J49 and J53 (the year setting, #186). Today's additions: any mix of traditions (#174), the jobs from the masters' audit (J22 to J45, #171 to #177), reminders, pictures to share and the lucky wallpaper (#177), lucky names taken out (#177), and the bug hunt's fixes (#178, #179, #181). Android version 2.1.0 is out; a phone with an older version has to install it by hand once.
 
 **What is left, in this order.** One at a time, each merged before the next:
 
 | Order | Job | State | Branch | Read first |
 |---|---|---|---|---|
-| 1 | J47: the design problems the newcomer read found | Listed, not started | none yet | `docs/clarity-check.md` |
-| 2 | J54: the last check of the live app | Not started | none | `docs/last-check.md` |
-| 3 | J50 to J52: the rest of the world's arts, going west | J50 (research only) taken on 22 December 2026; building waits for jobs 1 and 2 and Po's picks | `claude/happy-goldberg-437z5u` | `docs/world-expansion.md` |
+| 1 | J54: the last check of the live app | Not started | none | `docs/last-check.md` |
+| 2 | J50 to J52: the rest of the world's arts, going west | J50 (research only) taken on 22 December 2026; building waits for job 1 and Po's picks | `claude/happy-goldberg-437z5u` | `docs/world-expansion.md` |
 
 **Po's decisions on 22 December 2026, in Po's words:**
 
@@ -91,14 +90,14 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J44 | Small arts to add: moles, เลข ๗ ตัว, unlucky ages (เบญจเพส, 厄年), Mayan day sign | `main` | Po’s yes on moles | Done (#175) |
 | J45 | Korea’s New Year fortune book (토정비결), worked out from the birth date | `main` | Nothing | Done (#175) |
 | J46 | A communication expert checks that everyone can understand every page | `main` | J53 (done) | Done (#190) |
-| J47 | A user experience (UX) expert and a separate visual design (UI) expert work with the communication expert | `main` | J46 | Open: its list is ready ([docs/clarity-check.md](docs/clarity-check.md)) |
+| J47 | A user experience (UX) expert and a separate visual design (UI) expert work with the communication expert | `main` | J46 (done) | Done (#192) |
 | J48 | A Thai cultural expert, a modern Thai language expert, and Gen Z and late Gen Y readers go through all the Thai together, and it is all fixed | `main` | Review now; fixes after J22 to J45 | Done (#183) |
 | J49 | What to see: mix any traditions and single arts | `main` | Nothing | Done (#174) |
 | J50 | World expansion, stage 1: a research team finds which arts to add, going west round the globe | `main` | Nothing (Po, 22 December 2026: research can start before the building) | Taken, 22 December 2026 |
 | J51 | World expansion, stage 2: Po picks the arts and the order | Po | J50 | Waiting for J50 |
 | J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 | Waiting for J51 |
 | J53 | The year setting: พ.ศ. or ค.ศ., apart from the language, with AD and BE in English | `main` | J48 (done) | Done (#186) |
-| J54 | The last check of the live app, on every page, phone and computer (steps in [docs/last-check.md](docs/last-check.md)) | `main` | J46 and J47 | Waiting for those |
+| J54 | The last check of the live app, on every page, phone and computer (steps in [docs/last-check.md](docs/last-check.md)) | `main` | J46 and J47 (done) | Open |
 
 **World expansion (J50–J52).** Po asked on 22 December 2026 to take Holy Moo west from Asia until it covers the whole globe, once the work open that day is done, with a research team first and then a team of experts for each art. The full plan, with Po's words, the briefs to paste and the list of what a finished art needs, is in `docs/world-expansion.md`. Read that file before taking any of these three jobs. Po has since decided that arts where something is drawn or cast (tarot, runes) stay out, as do arts that judge a person's name, and that English years are AD, never CE (22 December 2026, #182).
 
@@ -318,7 +317,8 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 22 December 2026, Po: the research for the world expansion (J50) can start now, split among several agents, "since we just doing the research first before we build". One researcher per region is working, and reports go to `docs/world-2026/`. The app itself has not changed.
 - 22 December 2026 (#190): J46 is done. Every page in English and Thai has been read and rewritten as if by someone who knows none of the arts: about 1,300 lines. A second set of readers then compared every changed line with the old one, put back lost meaning and took out facts no source supports. In the saved example readings only the wording changed, not dates, times or scores. The buttons on Birth details are now "Save people to a file" and "Open people from a file".
 - 22 December 2026 (#191): a fault a user reported. On a computer, Today's left column covered the list of people opened from the menu, and a greyed-out box on the export page showed through the "What to see" panel (Po found that one). Whichever column has a panel open now goes on top (`src/app/wide.css`).
-- Left: J47, J54 and J50 (research, under way), then J51 and J52.
+- 22 December 2026 (#192): J47 is done, all twelve design problems and all five bugs on its list. Full readings open on the plain reading, with the chart below. Places to pray shows its topics straight away, one line per place, and a "First time at a temple?" box. Good days folds the hours, Year ahead says a repeated text once, the birth-time choices are folded, and the 👁️ button says What to see. Good and bad have the same four names on every page. The same art is now called Indian everywhere.
+- Left: J54 and J50 (research, under way), then J51 and J52.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.

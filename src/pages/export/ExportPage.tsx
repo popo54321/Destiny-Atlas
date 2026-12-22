@@ -194,7 +194,7 @@ export default function ExportPage() {
         <p className="small muted">
           {lang === 'th' ? (
             <>
-              ถ้าอยากถามเรื่องดวงจีนอย่างเดียว ไปที่ดวงจีนใน<a href="#read">หน้าดวงของฉัน</a> แล้วกด “<b>Copy for Claude</b>”
+              ถ้าอยากถามเรื่องดวงจีนอย่างเดียว ไปที่ดวงจีนใน<a href="#read">หน้าดวงของฉัน</a> แล้วกด “<b>คัดลอกดวงนี้ไปให้ Claude</b>”
             </>
           ) : (
             <>

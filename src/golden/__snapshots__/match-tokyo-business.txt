@@ -133,7 +133,7 @@
     },
     {
       "art": "flyingstars",
-      "headline": "A hard working match",
+      "headline": "A working match that needs care",
       "method": "the two Ming Gua numbers in the Eight Mansions",
       "name": "Feng shui",
       "native": "八宅",
@@ -175,7 +175,7 @@
     },
     {
       "art": "ninestar",
-      "headline": "A hard working match",
+      "headline": "A working match that needs care",
       "method": "the elements of the two main stars and the two month stars",
       "mood": true,
       "name": "Nine Star Ki",
@@ -203,7 +203,7 @@
     },
     {
       "art": "saju",
-      "headline": "A hard working match",
+      "headline": "A working match that needs care",
       "method": "겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신",
       "name": "Korean",
       "native": "궁합",
@@ -303,11 +303,11 @@
       "art": "vedic",
       "headline": "2 of 21 on the working kootas",
       "method": "the working kootas of the two Moons",
-      "name": "Hindu",
+      "name": "Indian",
       "native": "गुण मिलान",
       "points": [
         {
-          "plain": "The Hindu match compares your two Moons at birth: the star and the sign each one was in.",
+          "plain": "The Indian match compares your two Moons at birth: the star and the sign each one was in.",
           "term": "Moon stars: Po Rohini in Vrishabha (Taurus), Tokyo 2000, no time Mula in Dhanu (Sagittarius).",
           "text": "Moon stars: Po Rohini in Vrishabha (Taurus), Tokyo 2000, no time Mula in Dhanu (Sagittarius).",
           "tone": "note",
@@ -320,7 +320,7 @@
           "weight": 0
         },
         {
-          "plain": "The Hindu match is made for marriage. For people who work together, only four of its eight checks count: luck, how your minds get on, temperament and money together.",
+          "plain": "The Indian match is made for marriage. For people who work together, only four of its eight checks count: luck, how your minds get on, temperament and money together.",
           "term": "Ashtakoota: Tara, Graha Maitri, Gana, Bhakoot",
           "text": "Ashtakoota is made for marriage. For a working match, astrologers look mainly at Tara (luck), Graha Maitri (how minds get on), Gana (temperament) and Bhakoot (money together).",
           "tone": "note",
@@ -330,7 +330,7 @@
           "about": [
             "family"
           ],
-          "plain": "The luck you bring each other: fair (1.5 of 3).",
+          "plain": "The luck you bring each other: mixed (1.5 of 3).",
           "term": "Tara 1.5/3: Kshema + Naidhana",
           "text": "Tara 1.5 of 3: Kshema and Naidhana: the luck each star brings the other.",
           "tone": "note",
@@ -340,7 +340,7 @@
           "about": [
             "talking"
           ],
-          "plain": "How your minds get on: weak (0.5 of 5).",
+          "plain": "How your minds get on: needs care (0.5 of 5).",
           "term": "Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords",
           "text": "Graha Maitri 0.5 of 5: Venus and Jupiter, the Moon-sign lords: how your minds get on.",
           "tone": "hard",
@@ -351,7 +351,7 @@
           "about": [
             "talking"
           ],
-          "plain": "Temperament: weak (0 of 6).",
+          "plain": "Temperament: needs care (0 of 6).",
           "term": "Gana 0/6: Manushya + Rakshasa",
           "text": "Gana 0 of 6: Manushya (human) and Rakshasa (fierce): temperament.",
           "tone": "hard",
@@ -363,7 +363,7 @@
             "money",
             "family"
           ],
-          "plain": "Family life and money together: weak (0 of 7).",
+          "plain": "Family life and money together: needs care (0 of 7).",
           "term": "Bhakoot 0/7: Moon signs 6/8 apart",
           "text": "Bhakoot 0 of 7: Moon signs 6 and 8 from each other: family welfare and money.",
           "tone": "hard",
@@ -643,7 +643,7 @@
 Compatibility (business partners): Po and Tokyo 2000, no time
 Po: born 1994-04-15 09:31, male
 Tokyo 2000, no time: born 2000-02-29 (time unknown), male
-Overall: hard (1 of 9 arts say good, 4 hard; average score 44 of 100)
+Overall: needs care (1 of 9 arts say good, 4 hard; average score 44 of 100)
 
 Bazi 合婚: Workable with clear roles (mixed, 50 of 100). Compared: day masters, the useful elements each brings the other, and the day and year branches.
 - − To Po, Tokyo 2000, no time's day master is Seven Killings 七杀: Tokyo 2000, no time drives Po hard, with pressure and deadlines.
@@ -659,16 +659,16 @@ Zi Wei 合盤: Workable with clear roles (mixed, 55 of 100). Compared: each pers
 - − Tokyo 2000, no time's birth-year stem 庚 turns 天同 into 化忌 (trouble and worry) in Po's 子女 palace (children).
 - · Only Po's birth time is known, so the stars are read one way only.
 
-Feng shui 八宅: A hard working match (hard, 26 of 100). Compared: the two Ming Gua numbers in the Eight Mansions.
+Feng shui 八宅: A working match that needs care (needs care, 26 of 100). Compared: the two Ming Gua numbers in the Eight Mansions.
 - − Po is Gua 6 and Tokyo 2000, no time is Gua 9: they meet as 絕命 (Total Loss), the star of the worst direction, for loss, illness and broken plans.
 - − Po is in the West group and Tokyo 2000, no time in the East: what suits one direction-wise rarely suits the other.
 - · No direction is good for both of you, so give each person their own best direction to face.
 
-Nine Star Ki 相性: A hard working match (hard, 33 of 100). Compared: the elements of the two main stars and the two month stars.
+Nine Star Ki 相性: A working match that needs care (needs care, 33 of 100). Compared: the elements of the two main stars and the two month stars.
 - − Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 九紫火星 (Nine Purple Fire) are 相剋: Tokyo 2000, no time's element controls Po's, so Po can feel pressed.
 - − Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 五黄土星 (Five Yellow Earth) are 相剋: Po's element controls Tokyo 2000, no time's, so Po can dominate without meaning to.
 
-Korean 궁합: A hard working match (hard, 32 of 100). Compared: 겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신.
+Korean 궁합: A working match that needs care (needs care, 32 of 100). Compared: 겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신.
 - − 겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 진(辰) 용띠 are 충(沖).
 - − Po's chart is strongest in 토(土), Tokyo 2000, no time's 기신 (the element that works against): Tokyo 2000, no time can feel worn down.
 
@@ -678,7 +678,7 @@ Thai ดวงคู่: A good working match (good, 75 of 100). Compared: the b
 - + In Tokyo 2000, no time's ทักษา, Po's birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.
 - − Moon signs (the rising sign needs both birth times): Po Taurus (พฤษภ), Tokyo 2000, no time Sagittarius (ธนู), six and eight signs apart: a hard angle that brings friction.
 
-Hindu गुण मिलान: 2 of 21 on the working kootas (hard, 10 of 100). Compared: the working kootas of the two Moons.
+Indian गुण मिलान: 2 of 21 on the working kootas (needs care, 10 of 100). Compared: the working kootas of the two Moons.
 - · Moon stars: Po Rohini in Vrishabha (Taurus), Tokyo 2000, no time Mula in Dhanu (Sagittarius).
 - · The kootas are written for a bride and groom; Po is read on the groom's side here.
 - · Ashtakoota is made for marriage. For a working match, astrologers look mainly at Tara (luck), Graha Maitri (how minds get on), Gana (temperament) and Bhakoot (money together).
@@ -1036,7 +1036,7 @@ Numerology 1–9: Workable with clear roles (mixed, 57 of 100). Compared: Life P
           "about": [
             "family"
           ],
-          "plain": "เรื่องโชคที่ให้กัน พอใช้ (1.5 จาก 3 คะแนน)",
+          "plain": "เรื่องโชคที่ให้กัน กลางๆ (1.5 จาก 3 คะแนน)",
           "term": "ตารา 1.5/3 เกษมะกับไนธนะ",
           "text": "ตารา 1.5 จาก 3 คะแนน เกษมะกับไนธนะ ดูว่าแต่ละคนช่วยเสริมโชคให้อีกฝ่ายไหม",
           "tone": "note",
@@ -1046,7 +1046,7 @@ Numerology 1–9: Workable with clear roles (mixed, 57 of 100). Compared: Life P
           "about": [
             "talking"
           ],
-          "plain": "เรื่องความคิด ไม่ค่อยดี (0.5 จาก 5 คะแนน)",
+          "plain": "เรื่องความคิด ต้องระวัง (0.5 จาก 5 คะแนน)",
           "term": "เคราะห์ไมตรี 0.5/5 ดาวศุกร์กับดาวพฤหัสบดี เจ้าราศีของดาวจันทร์",
           "text": "เคราะห์ไมตรี 0.5 จาก 5 คะแนน ดาวศุกร์กับดาวพฤหัสบดี เจ้าราศีของดาวจันทร์ ดูว่าความคิดเข้ากันแค่ไหน",
           "tone": "hard",
@@ -1057,7 +1057,7 @@ Numerology 1–9: Workable with clear roles (mixed, 57 of 100). Compared: Life P
           "about": [
             "talking"
           ],
-          "plain": "เรื่องนิสัย ไม่ค่อยดี (0 จาก 6 คะแนน)",
+          "plain": "เรื่องนิสัย ต้องระวัง (0 จาก 6 คะแนน)",
           "term": "คณะ 0/6 มนุษยคณะ (นิสัยแบบมนุษย์) กับรากษสคณะ (นิสัยแบบยักษ์)",
           "text": "คณะ 0 จาก 6 คะแนน มนุษยคณะ (นิสัยแบบมนุษย์) กับรากษสคณะ (นิสัยแบบยักษ์) ดูนิสัย",
           "tone": "hard",
@@ -1069,7 +1069,7 @@ Numerology 1–9: Workable with clear roles (mixed, 57 of 100). Compared: Life P
             "money",
             "family"
           ],
-          "plain": "เรื่องครอบครัวและเงินทอง ไม่ค่อยดี (0 จาก 7 คะแนน)",
+          "plain": "เรื่องครอบครัวและเงินทอง ต้องระวัง (0 จาก 7 คะแนน)",
           "term": "ภกูฏ 0/7 ราศีของดาวจันทร์ห่างกัน 6 และ 8 ราศี",
           "text": "ภกูฏ 0 จาก 7 คะแนน ราศีของดาวจันทร์ห่างกัน 6 และ 8 ราศี ดูเรื่องครอบครัวและเรื่องเงิน",
           "tone": "hard",

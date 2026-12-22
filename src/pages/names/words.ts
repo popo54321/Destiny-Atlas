@@ -10,7 +10,7 @@ const EN: NamesWords = {
   birthDay: 'Born on',
   bornOn: (day) => `Born on ${day}`,
   fromPerson: (name, day) => `${name}: ${day} (from the birth details)`,
-  dayNote: 'In Thai reckoning a day starts at 06:00, so a birth before 06:00 counts as the day before. Wednesday is split in two: from about 18:00 it is Wednesday night.',
+  dayNote: 'Thai astrology usually starts a day at 06:00, so a birth before 06:00 counts as the day before. Wednesday is split in two: from 18:00 it is Wednesday night.',
   pickDay: 'Choose your birth day to check your bad-luck digit too',
 
   compareTitle: { phone: 'Compare several phone numbers', plate: 'Compare several plates', house: 'Compare several house numbers' },

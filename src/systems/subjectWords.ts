@@ -33,7 +33,7 @@ const EN: SubjectWords = {
     health: { easy: 'Keep the habits that already work: sleep, regular meals and movement.', mixed: 'Go to bed at the same time every night for a week and see how you feel.', care: 'Rest before you are worn out, and go for a regular check-up.' },
     family: { easy: 'Plan a meal together this month.', mixed: 'Call someone in the family you have not talked to for a while.', care: 'Keep talks short and kind, and leave old arguments alone.' },
   },
-  ease: { easy: 'Goes well', mixed: 'Easy and hard sides', care: 'Needs care' },
+  ease: { easy: 'Good', mixed: 'Mixed', care: 'Needs care' },
   house: (s, e) => rate(PART[s], e),
   planet: (s, e) => rate(PART[s], e),
   tied: (area) => `It is tied to ${area}, so the two go hand in hand.`,
@@ -83,11 +83,11 @@ const EN: SubjectWords = {
     rest: 'rest', stomach: 'your stomach and digestion', lungs: 'your lungs and breathing', heart: 'your heart and circulation', kidneys: 'your kidneys', overwork: 'not overworking',
     duty: 'responsibility', support: 'support from others',
   },
-  allEasy: (s, arts) => `${arts} agree that ${s.toLowerCase()} goes well.`,
-  allMixed: (s, arts) => `${arts} agree that ${s.toLowerCase()} has easy and hard sides.`,
+  allEasy: (s, arts) => `${arts} agree that ${s.toLowerCase()} is good.`,
+  allMixed: (s, arts) => `${arts} agree that ${s.toLowerCase()} is mixed: easy in some ways, hard in others.`,
   allCare: (s, arts) => `${arts} agree that ${s.toLowerCase()} needs care.`,
   differ: (o) => {
-    const parts = [o.easy && `it goes well: ${o.easy}`, o.mixed && `it has easy and hard sides: ${o.mixed}`, o.care && `it needs care: ${o.care}`].filter(Boolean)
+    const parts = [o.easy && `good: ${o.easy}`, o.mixed && `mixed: ${o.mixed}`, o.care && `needs care: ${o.care}`].filter(Boolean)
     return `Who says what: ${parts.join('; ')}.`
   },
   share: (theme, arts) => `${arts} all mention ${theme}.`.replace(/^([^,]+ and [^,]+) all /, '$1 both '),

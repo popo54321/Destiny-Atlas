@@ -8,6 +8,7 @@ const EN: BaziCalendarWords = {
   harmony: 'harmony',
   tension: 'tension',
   lunarDayDayPillar: (lunar, pillarText) => `Lunar day ${lunar}, day pillar ${pillarText}`,
+  leapShort: 'leap',
   defaultsChartCleared: (x) => `Back to the defaults. The chart you typed, ${x}, is cleared.`,
   defaultsRestored: 'Back to the defaults.',
   copiedAsMarkdownPaste: (x) => `Copied ${x} as Markdown. Paste it into Claude.`,

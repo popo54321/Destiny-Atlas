@@ -31,6 +31,7 @@ export interface ReadingsPageWords {
   allSystems: string
   luckyTitle: string
   elementsTitle: string
+  elementsNote: string
   lifePeriods: string
   fixTheBirthDetails: string
   /** Above the colours, for one art or several. */
@@ -53,4 +54,6 @@ export interface ReadingsPageWords {
   howEachArtWorks: string
   howEachArtWorksNote: string
   moreAboutYou: string
+  /** The row of links to each culture, on a page that shows several. */
+  jumpTo: string
 }

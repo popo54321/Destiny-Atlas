@@ -7,6 +7,8 @@ export interface BaziCalendarWords {
   harmony: string
   tension: string
   lunarDayDayPillar: (lunar: string | number, pillarText: string | number) => string
+  /** Before a small date in an extra month: "leap 6.5". */
+  leapShort: string
   defaultsChartCleared: (x: string | number) => string
   defaultsRestored: string
   copiedAsMarkdownPaste: (x: string | number, x2: string | number) => string

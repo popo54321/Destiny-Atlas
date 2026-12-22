@@ -407,7 +407,7 @@ const TENSION_PLAIN: Record<string, string> = {
   원진: 'ช่วงเดี๋ยวดีเดี๋ยวโกรธที่ต้องใจเย็น',
 }
 
-const VERDICT_PLAIN: Record<Verdict, string> = { favourable: 'ดี', mixed: 'มีขึ้นมีลง', challenging: 'ต้องระวังหน่อย' }
+const VERDICT_PLAIN: Record<Verdict, string> = { favourable: 'ดี', mixed: 'กลางๆ', challenging: 'ต้องระวัง' }
 const YEAR_TIP: Record<Verdict, string> = {
   favourable: 'วางแผนเรื่องใหญ่หรือเริ่มเรื่องใหม่ได้เลย',
   mixed: 'เลือกเรื่องสำคัญสักเรื่องสองเรื่องแล้วค่อยๆ ทำ',
@@ -418,7 +418,7 @@ const CHAPTER_TIP: Record<Verdict, string> = {
   mixed: 'ทำอะไรให้สม่ำเสมอ แล้วจะค่อยๆ เห็นผล',
   challenging: 'ค่อยๆ ทำ ดูแลตัวเอง และอย่าเสี่ยงเงินก้อนใหญ่',
 }
-const VERDICT_KO: Record<Verdict, string> = { favourable: '좋음 (ดี)', mixed: '보통 (กลางๆ)', challenging: '주의 (ระวัง)' }
+const VERDICT_KO: Record<Verdict, string> = { favourable: '좋음 (ดี)', mixed: '보통 (กลางๆ)', challenging: '주의 (ต้องระวัง)' }
 
 /** Drops a bracketed note, such as a Korean colour name. */
 const unbracket = (x: string) => x.replace(/\s*\([^)]*\)/g, '')
@@ -743,7 +743,7 @@ export const TH: SajuWords = {
     bullet: (p, gender) =>
       `ปี ${thaiYear(p.startYear)} ถึง ${thaiYear(p.endYear + 1)} 만 ${p.ageMan} / 세는나이 ${p.ageKorean}: ${gzKo(p.stem, p.branch)} ${godKo(p.stemGod)} บน ${godKo(p.branchGod)} ${stageKo(p.stage)} ก้านหมายถึง${godText(p.stemGod, gender)} กิ่งหมายถึง${godText(p.branchGod, gender)} ${VERDICT_KO[p.verdict]}${p.links.length ? ` ${flowRels(p.links).join(' ')}` : ''}`,
     plainIntro: 'ดวงเปลี่ยนทุกสิบปี แต่ละช่วงเด่นคนละเรื่อง',
-    plainCurrent: (p) => `ปี ${thaiYear(p.startYear)} ถึง ${thaiYear(p.endYear + 1)} เป็นช่วงที่${VERDICT_PLAIN[p.verdict]} เด่นเรื่อง${GOD_PLAIN[p.stemGod]} ${CHAPTER_TIP[p.verdict]}`,
+    plainCurrent: (p) => `ปี ${thaiYear(p.startYear)} ถึง ${thaiYear(p.endYear + 1)} ถือว่า${VERDICT_PLAIN[p.verdict]} เด่นเรื่อง${GOD_PLAIN[p.stemGod]} ${CHAPTER_TIP[p.verdict]}`,
     plainNext: (p, cur) => `ช่วง${cur ? 'ถัดไป' : 'แรก'}เริ่มปี ${thaiYear(p.startYear)} โดยรวม${VERDICT_PLAIN[p.verdict]} เด่นเรื่อง${GOD_PLAIN[p.stemGod]}`,
   },
   year: {

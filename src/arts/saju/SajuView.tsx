@@ -1,6 +1,7 @@
 import { yearIn } from '../../i18n/dates.ts'
 import { useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
+import ChartHead from '../../reading/ChartHead.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import { BRANCH_INFO, STEM_INFO, type Element } from '../../core/ganzhi/index.ts'
 import CopyText from '../../systems/CopyText.tsx'
@@ -325,8 +326,9 @@ export default function SajuView({ chart: base, name }: { chart: ChartResult; na
   const years = useMemo(() => seun(c, yNow, 5), [c, yNow])
   return (
     <>
+      <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <ChartHead system="saju" />
       <SajuChartCard c={c} years={years} now={now} yNow={yNow} lang={lang} />
-      <ReadingView reading={reading} title={pick(W).profileReading} />
       <CopyText text={sajuText(c, name, now)} />
     </>
   )

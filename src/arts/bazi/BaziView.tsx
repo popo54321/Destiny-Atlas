@@ -5,6 +5,7 @@ import { toExportChart } from '../../chart/engine/toExport.ts'
 import { CopyForClaudeButton } from './CopyForClaudeButton.tsx'
 import { baziReading } from './reading.ts'
 import { useLang, pick } from '../../i18n/lang.ts'
+import ChartHead from '../../reading/ChartHead.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import { BAZI_VIEW_WORDS as W } from './viewWords.ts'
 
@@ -14,8 +15,9 @@ export default function BaziView({ chart, name }: { chart: ChartResult; name?: s
   const reading = useMemo(() => baziReading(chart, undefined, lang), [chart, lang])
   return (
     <>
+      <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <ChartHead system="bazi" />
       <ChartView chart={chart} currentYear={currentYear} />
-      <ReadingView reading={reading} title={pick(W).profileReading} />
       <div className="card copy-for-claude">
         <CopyForClaudeButton chart={toExportChart(chart, { name })} />
       </div>

@@ -12,7 +12,7 @@ export const E: Record<Element, string> = { Wood: 'ไม้', Fire: 'ไฟ', E
 export const els = (xs: Element[]) => list(xs.map((e) => E[e]))
 const STRENGTH: Record<StrengthLabel, string> = { 'Very strong': 'แข็งมาก', Strong: 'แข็ง', Balanced: 'สมดุล', Weak: 'อ่อน', 'Very weak': 'อ่อนมาก' }
 /** A Bazi verdict in Thai. */
-export const VERDICT: Record<Verdict, string> = { favourable: 'เป็นคุณ', mixed: 'กลางๆ', challenging: 'ต้องระวัง' }
+export const VERDICT: Record<Verdict, string> = { favourable: 'ดี', mixed: 'กลางๆ', challenging: 'ต้องระวัง' }
 
 const STRENGTH_PLAIN: Record<StrengthLabel, string> = {
   'Very strong': 'ควรมีเรื่องให้ลงแรงเยอะๆ',
@@ -22,7 +22,7 @@ const STRENGTH_PLAIN: Record<StrengthLabel, string> = {
   'Very weak': 'จะไปได้ดีเมื่อมีคนช่วยเยอะๆ',
 }
 /** The same words as the Life periods card. */
-export const STRETCH: Record<Verdict, string> = { favourable: 'ไปได้ดี', mixed: 'มีทั้งดีและยาก', challenging: 'ต้องเหนื่อยกว่าปกติ' }
+export const STRETCH: Record<Verdict, string> = { favourable: 'ดี', mixed: 'กลางๆ', challenging: 'ต้องระวัง' }
 const MEANS: Record<Element, string> = {
   Wood: 'การเติบโตและการเรียนรู้',
   Fire: 'ความอบอุ่นและการได้แสดงตัว',

@@ -1,10 +1,35 @@
-/* Places to pray: the chosen topic's line and the list's short card text. The topic buttons are in shelf.css. */
+/* Places to pray: the topic buttons, the chosen topic's line and a place's page. The buttons themselves are in shelf.css. */
 .pray-chosen { padding: 0.5rem 0.8rem; border-left: 4px solid var(--accent); background: var(--card); border-radius: 8px; }
 .pray-wishes { display: flex; flex-wrap: wrap; gap: 0.3rem; }
-.pray-page .shelf-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+/* The topics under the search box: a little closer together than in a panel. */
+.pray-page .shelf-topics { gap: 0.4rem; }
+.pray-page .shelf-topic { min-height: 2.75rem; }
+.pray-page .shelf-detail > .fold { margin: 0; }
+.pray-page .fold-summary { flex-wrap: nowrap; }
+.pray-first { margin: 0; }
+.pray-first ol { margin: 0; padding-left: 1.4rem; }
+.pray-first li + li { margin-top: 0.4rem; }
+.pray-first p { margin: 0.6rem 0 0; }
+.shelf-part .pray-wishes { margin-top: 0.6rem; }
+.pray-birth-year { min-height: 2.75rem; }
+.pray-chosen { scroll-margin-block: 5rem 40vh; }
 
 /* Hours, fee and the way there: the name of each fact over its text. */
 .pray-facts { display: grid; gap: 0.6rem; margin: 0 0 0.8rem; }
 .pray-facts dt { font-weight: 600; }
 .pray-facts dd { margin: 0; }
 .pray-map { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+/* The topics take little room, so the places are near. On a computer the buttons fill their rows,
+   with no hole at the end; on a phone they stand in two rows that slide sideways. The columns are
+   sized from the screen so that the third is always cut, which shows there is more to see. */
+.pray-page > .shelf-topics-box .shelf-topics { display: flex; flex-wrap: wrap; }
+.pray-page > .shelf-topics-box .shelf-topic { flex: 1 1 auto; }
+.pray-page > .shelf-topics-box .shelf-topic-all { min-width: 6rem; text-align: center; }
+@media screen and (max-width: 700px) {
+  .pray-page > .shelf-topics-box .shelf-topics {
+    display: grid; grid-auto-flow: column; grid-template: repeat(2, minmax(3.4rem, auto)) / none; grid-auto-columns: min(38vw, 11rem);
+    margin-inline: -1rem; padding: 0.2rem 1rem 0.5rem; scroll-padding-inline: 1rem;
+    overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--moo-pink-mid) transparent;
+  }
+}

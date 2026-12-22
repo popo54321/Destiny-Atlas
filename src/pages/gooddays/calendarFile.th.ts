@@ -17,7 +17,7 @@ interface About {
 }
 
 const MAX_REASONS = 3
-const DAY: Record<Grade, string> = { Excellent: 'วันดีมาก', Good: 'วันดี', Fair: 'วันพอใช้', Avoid: 'วันที่ควรเลี่ยง' }
+const DAY: Record<Grade, string> = { Excellent: 'วันดีมาก', Good: 'วันดี', Fair: 'วันกลางๆ', Avoid: 'วันที่ต้องระวัง' }
 const BELIEF = 'เป็นความเชื่อส่วนบุคคล โปรดใช้วิจารณญาณ'
 
 const purposeTh = (p: About['purpose']) => p.th ?? p.en
@@ -44,7 +44,7 @@ export function notesTh(d: DayResult, c: About, slot?: Stretch): string {
   return [
     longDate(d.date, 'th'),
     `Holy Moo เลือกวันนี้${c.name ? `ให้ ${c.name} ` : ''}สำหรับ${purposeTh(c.purpose)}`,
-    ...(d.arts.length > 1 ? [`${d.agree} จาก ${d.arts.length} ศาสตร์บอกว่าดี${d.against ? ` และ ${d.against} ศาสตร์บอกว่าควรเลี่ยง` : ''}`] : []),
+    ...(d.arts.length > 1 ? [`${d.agree} จาก ${d.arts.length} ศาสตร์บอกว่าดี${d.against ? ` และ ${d.against} ศาสตร์บอกว่าต้องระวัง` : ''}`] : []),
     ...(slot ? [`${stretch(slot)} เป็นช่วงดีที่ยาวที่สุดของวัน ${placeTh(c.place)}`] : []),
     ...d.arts.flatMap(artLines),
     '',

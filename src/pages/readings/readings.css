@@ -19,3 +19,11 @@
 .read-more { margin-top: 1.4rem; }
 .read-more > h3 { margin: 0 0 0.6rem; }
 .read-systems { margin-top: 1rem; }
+
+/* "Jump to": a link for each culture on a page that shows several (ROADMAP J47). */
+.read-jump { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.9rem; margin: 0 0 0.8rem; }
+.read-jump .link { min-height: 2.75rem; }
+.group-head, .read-more > h3 { scroll-margin-top: 4.5rem; }
+.group-head:focus, .read-more > h3:focus { outline: none; }
+.read-elements { margin-bottom: 0.8rem; }
+@media print { .read-jump { display: none; } }

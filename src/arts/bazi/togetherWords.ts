@@ -29,7 +29,7 @@ const STRENGTH_PLAIN: Record<StrengthLabel, string> = {
   'Very weak': 'so you do best with plenty of support',
 }
 /** A ten-year stretch in the words the Life periods card uses. */
-export const STRETCH_EN: Record<Verdict, string> = { favourable: 'goes your way', mixed: 'mixed', challenging: 'takes extra effort' }
+export const STRETCH_EN: Record<Verdict, string> = { favourable: 'good', mixed: 'mixed', challenging: 'needs care' }
 
 export const BAZI_TOGETHER_EN: BaziTogetherWords = {
   dm: 'Your own element (日主)',

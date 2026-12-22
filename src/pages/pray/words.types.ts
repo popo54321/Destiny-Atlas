@@ -1,5 +1,6 @@
 // The shape of the words in words.ts and words.th.ts, as a type only, so the two files
 // need not import each other.
+import type { VisitKind } from '../../sections/pray/firstVisit.ts'
 import type { Country, PlaceKind, PrayWish } from '../../sections/pray/types.ts'
 
 export interface PrayWords {
@@ -35,6 +36,13 @@ export interface PrayWords {
   why: string
   howToPray: string
   offerings: string
+  /** The fold over the steps, for someone new to this kind of place. */
+  firstVisit: Record<VisitKind, string>
+  /** Under those steps: the place's own way comes first. */
+  firstVisitNote: string
+  /** On the page of a birth-year relic tower: what that is, and a button to find one's own. */
+  birthYear: string
+  findBirthYear: string
   etiquette: string
   dont: string
   thanks: string

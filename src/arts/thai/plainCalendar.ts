@@ -26,7 +26,7 @@ export interface ThaiCalendarWords {
 
 const EN: ThaiCalendarWords = {
   art: 'Thai astrology',
-  cell: { noCeremony: 'No ceremonies', good: 'Good day', bad: 'Bad day', holy: 'Holy day', night: 'Care after 18:00' },
+  cell: { noCeremony: 'No ceremonies', good: 'Good day', bad: 'Needs care', holy: 'Holy day', night: 'Care after 18:00' },
   kalaWhen: (date, side) => (date ? `${side === 'to' ? 'Until' : 'From'} ${date} (กาลโยค, the Thai year ${side === 'to' ? 'ending' : 'beginning on วันเถลิงศก'}):` : 'This Thai year’s weekdays (กาลโยค, counted from วันเถลิงศก, 16 April):'),
   kalaName: { thongchai: 'best day to start things (ธงชัย)', athibodi: 'good for bosses and new posts (อธิบดี)', ubat: 'unlucky day (อุบาทว์)', lokawinat: 'worst day (โลกาวินาศ)' },
   kalaBoth: 'The books call this weekday both lucky and unlucky this year. Take the bad side first and leave happy ceremonies for another day.',
@@ -54,7 +54,7 @@ const EN: ThaiCalendarWords = {
 
 const TH: ThaiCalendarWords = {
   art: 'โหราศาสตร์ไทย',
-  cell: { noCeremony: 'งดงานมงคล', good: 'วันดี', bad: 'วันไม่ดี', holy: 'วันพระ', night: 'ระวังตอนค่ำ' },
+  cell: { noCeremony: 'งดงานมงคล', good: 'วันดี', bad: 'ต้องระวัง', holy: 'วันพระ', night: 'ระวังตอนค่ำ' },
   kalaWhen: (date, side) => (date ? `กาลโยค ${side === 'to' ? 'ถึง' : 'ตั้งแต่'} ${date}${side === 'from' ? ' (วันเถลิงศก)' : ''}:` : 'กาลโยคของปีนี้ (นับจากวันเถลิงศก 16 เมษายน):'),
   kalaName: { thongchai: 'วันธงชัย', athibodi: 'วันอธิบดี', ubat: 'วันอุบาทว์', lokawinat: 'วันโลกาวินาศ' },
   kalaBoth: 'วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคลไว้ก่อนดีกว่า',

@@ -49,7 +49,7 @@ describe('Today maths', () => {
     // (good − poor) ÷ 3 arts: 1/3 counts as good.
     expect(c).toHaveLength(1) // good all day, so one stretch
     expect(c[0]).toMatchObject({ from: 0, to: 1440, rating: 'good', good: [2, 3], poor: [0, 1] })
-    expect(c[0].label).toBe('2 to 3 of 3 arts good, 0 to 1 poor')
+    expect(c[0].label).toBe('2 to 3 of 3 arts say good, 0 to 1 say it needs care')
     expect(combinedSlots([art('numerology')])).toEqual([])
   })
 

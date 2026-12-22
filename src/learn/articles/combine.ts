@@ -23,7 +23,7 @@ export const COMBINE_EN: Article = {
         { lead: 'Chinese', term: '中華', text: 'Bazi with the Chinese almanac, Zi Wei Dou Shu and feng shui.' },
         { lead: 'Japanese', term: '日本', text: 'Nine Star Ki with the 六曜 days. Both came to Japan from Chinese books, but Japan uses them in its own way, so it has its own voice.' },
         { lead: 'Korean', term: '한국', text: 'Saju.' },
-        { lead: 'Thai and Indian', term: 'ไทย · भारत', text: 'Thai astrology and Vedic astrology.' },
+        { lead: 'Thai and Indian', term: 'ไทย · भारत', text: 'Thai astrology and Indian astrology.' },
         { lead: 'Western', text: 'Western astrology and numerology.' },
       ],
     },
@@ -31,20 +31,20 @@ export const COMBINE_EN: Article = {
       heading: 'Some traditions count double',
       paras: [
         'When you pick a purpose, traditions known for it count double. Chinese and Thai and Indian count double for love and marriage, home and building, opening a business and funerals; Japanese counts double as well for love and marriage and for funerals; Korean counts double as well for moving house. Thai and Indian count double for faith and merit-making.',
-        'You can also say which tradition you follow most, under Birth details or on the Today page. Your tradition counts double too.',
+        'When “Combine the arts into one answer” is on, you can also say which tradition you follow most, under Birth details or on the Today page. Your tradition counts double too.',
       ],
     },
     {
       heading: 'How the result is worked out',
       paras: [
         'The traditions’ scores are averaged with these weights. A tradition whose arts all say "neither" is left out of the average, so a quiet tradition does not pull a clear yes or no back to the middle. The average gives the result:',
-        'On most days most arts say "neither", and their warnings outnumber their praise about two to one, so even a clearly good day averages well under 1. The cut-offs were set on every day of 2027 for two test people, so that a Very good day is uncommon but real and Avoid comes up about as often as it did before.',
+        'On most days most arts say "neither", and their warnings outnumber their praise about two to one, so even a clearly good day averages well under 1. The cut-offs were set on every day of 2027 for two test people, so that a Very good day is uncommon but real and Needs care comes up about as often as it did before.',
       ],
       list: [
         { lead: 'Very good', text: 'an average of 0.5 or more.' },
         { lead: 'Good', text: '0.1 or more.' },
         { lead: 'Mixed', text: 'between −0.35 and 0.1.' },
-        { lead: 'Avoid', text: '−0.35 or less.' },
+        { lead: 'Needs care', text: '−0.35 or less.' },
         { lead: 'Split', text: 'at least one tradition says yes (1 or more), at least one says no (−1 or less), and the average lands in the middle. The middle here means the traditions cancel out, not that they think the day is ordinary.' },
       ],
     },

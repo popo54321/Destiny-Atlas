@@ -1,4 +1,4 @@
-// Hindu (Vedic) astrology's light part for the registry: its culture, the names each page gives it
+// Indian (Vedic) astrology's light part for the registry: its culture, the names each page gives it
 // and its look. No art code, so arts/base.ts can read it without pulling in the art.
 import type { ArtBase } from '../base.types.ts'
 
@@ -7,12 +7,12 @@ export const vedicBase: ArtBase = {
   culture: 'indian',
   tradition: 'thaiIndian',
   names: {
-    short: { en: 'Hindu', th: 'อินเดีย' },
+    short: { en: 'Indian', th: 'อินเดีย' },
     native: 'मुहूर्त',
     method: 'muhurta from the panchang',
     seal: 'ज्यो',
-    calendar: { name: { en: 'Hindu', th: 'อินเดีย' }, native: 'पञ्चाङ्ग' },
-    exportLabel: ['Vedic', 'ज्योतिष'],
+    calendar: { name: { en: 'Indian', th: 'อินเดีย' }, native: 'पञ्चाङ्ग' },
+    exportLabel: ['Indian', 'ज्योतिष'],
     exportTh: 'ดวงอินเดีย',
   },
   theme: {

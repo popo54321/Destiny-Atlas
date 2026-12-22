@@ -23,7 +23,7 @@
         },
         {
           "label": "These ten years (大運)",
-          "value": "2021 to 2031: takes extra effort (辛未)"
+          "value": "2021 to 2031: needs care (辛未)"
         }
       ],
       "headline": "Like jewellery and fine metal, you are refined, sensitive and self-respecting, and life goes best with more growth and calm in it.",
@@ -102,7 +102,7 @@
     },
     {
       "kind": "note",
-      "text": "Bazi says how easy the years are: 2021 to 2031 take extra effort (辛未). Zi Wei says what they are about: happiness and peace of mind (福德, 紫微 破軍). This year, take a little more care with life away from home (化忌 in 遷移).",
+      "text": "Bazi says how easy the years are: 2021 to 2031 need care (辛未). Zi Wei says what they are about: happiness and peace of mind (福德, 紫微 破軍). This year, take a little more care with life away from home (化忌 in 遷移).",
       "title": "These ten years, seen two ways"
     }
   ]
@@ -132,7 +132,7 @@
         },
         {
           "label": "ช่วงสิบปีนี้ (大運)",
-          "value": "ปี 2564 ถึง 2574 ต้องเหนื่อยกว่าปกติ (辛未)"
+          "value": "ปี 2564 ถึง 2574 ต้องระวัง (辛未)"
         }
       ],
       "headline": "คุณเหมือนเครื่องประดับและโลหะมีค่า ประณีต อ่อนไหว และนับถือตัวเอง ถ้ามีการเติบโตและความสงบมากขึ้น ชีวิตจะไปได้ดี",
@@ -211,7 +211,7 @@
     },
     {
       "kind": "note",
-      "text": "ดวงจีนบอกว่าช่วงนี้ง่ายหรือยาก ปี 2021 ถึง 2031 ของคุณต้องเหนื่อยกว่าปกติ (辛未) จื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร ของคุณคือความสุขและความสงบในใจ (福德 紫微 破軍) ปีนี้ให้ใส่ใจเรื่องชีวิตนอกบ้านเป็นพิเศษ (化忌 ที่ 遷移)",
+      "text": "ดวงจีนบอกว่าช่วงนี้ง่ายหรือยาก ปี 2021 ถึง 2031 ของคุณถือว่าต้องระวัง (辛未) จื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร ของคุณคือความสุขและความสงบในใจ (福德 紫微 破軍) ปีนี้ให้ใส่ใจเรื่องชีวิตนอกบ้านเป็นพิเศษ (化忌 ที่ 遷移)",
       "title": "ช่วงสิบปีนี้ มองได้สองแบบ"
     }
   ]
@@ -241,7 +241,7 @@
         },
         {
           "label": "These ten years (大運)",
-          "value": "2019 to 2029: goes your way (甲寅)"
+          "value": "2019 to 2029: good (甲寅)"
         }
       ],
       "headline": "Like the sun, you are warm, open and generous, and life goes best with more growth and warmth in it.",
@@ -320,7 +320,7 @@
     },
     {
       "kind": "note",
-      "text": "Bazi says how easy the years are: 2019 to 2029 should go your way (甲寅). Zi Wei says what they are about: home and property (田宅, 貪狼). This year, take a little more care with children and the things you create (化忌 in 子女).",
+      "text": "Bazi says how easy the years are: 2019 to 2029 look good (甲寅). Zi Wei says what they are about: home and property (田宅, 貪狼). This year, take a little more care with children and the things you create (化忌 in 子女).",
       "title": "These ten years, seen two ways"
     }
   ]
@@ -350,7 +350,7 @@
         },
         {
           "label": "ช่วงสิบปีนี้ (大運)",
-          "value": "ปี 2562 ถึง 2572 ไปได้ดี (甲寅)"
+          "value": "ปี 2562 ถึง 2572 ดี (甲寅)"
         }
       ],
       "headline": "คุณเหมือนดวงอาทิตย์ อบอุ่น เปิดเผย และใจกว้าง ถ้ามีการเติบโตและความอบอุ่นมากขึ้น ชีวิตจะไปได้ดี",
@@ -429,7 +429,7 @@
     },
     {
       "kind": "note",
-      "text": "ดวงจีนบอกว่าช่วงนี้ง่ายหรือยาก ปี 2019 ถึง 2029 ของคุณไปได้ดี (甲寅) จื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร ของคุณคือบ้านและที่ดิน (田宅 貪狼) ปีนี้ให้ใส่ใจเรื่องลูกและสิ่งที่คุณสร้างขึ้นเป็นพิเศษ (化忌 ที่ 子女)",
+      "text": "ดวงจีนบอกว่าช่วงนี้ง่ายหรือยาก ปี 2019 ถึง 2029 ของคุณถือว่าดี (甲寅) จื่อเวยบอกว่าช่วงนี้เด่นเรื่องอะไร ของคุณคือบ้านและที่ดิน (田宅 貪狼) ปีนี้ให้ใส่ใจเรื่องลูกและสิ่งที่คุณสร้างขึ้นเป็นพิเศษ (化忌 ที่ 子女)",
       "title": "ช่วงสิบปีนี้ มองได้สองแบบ"
     }
   ]
@@ -537,7 +537,7 @@
         },
         {
           "label": "ช่วงสิบปีนี้ (大運)",
-          "value": "ปี 2564 ถึง 2574 มีทั้งดีและยาก (辛巳)"
+          "value": "ปี 2564 ถึง 2574 กลางๆ (辛巳)"
         }
       ],
       "headline": "คุณเหมือนเทียนหรือตะเกียง ช่างคิด ช่างสังเกต และใส่ใจคน ถ้ามีความสงบและความสม่ำเสมอมากขึ้น ชีวิตจะไปได้ดี",

@@ -27,6 +27,15 @@ const westernHit = (a: Aspect) => {
   return `${westernPoint(a.a)}จร${verb}${westernPoint(a.b)}ของคุณ`
 }
 
+/** What to do in a month a slow planet marks: when it helps, and when it presses. */
+const WESTERN_ADVICE: Record<string, [string, string]> = {
+  Jupiter: ['มีโอกาสได้เรียนหรือได้ขยับขยายก็รับไว้', 'โอกาสไหนชอบก็รับได้ แต่อย่ารับปากเกินที่ทำไหว'],
+  Saturn: ['ค่อยๆ ทำงานที่ต้องใช้เวลา', 'ทำเรื่องที่รับปากไว้ให้เสร็จก่อน ค่อยรับเรื่องใหม่'],
+  Uranus: ['ลองทำอะไรด้วยวิธีใหม่ๆ', 'เผื่อเปลี่ยนแผนไว้บ้าง และอย่ารีบตัดสินใจ'],
+  Neptune: ['ให้เวลากับไอเดียและงานสร้างสรรค์', 'เช็กข้อมูลให้ชัดก่อนตกลงอะไร เรื่องไหนยังไม่ชัดก็รอก่อน'],
+  Pluto: ['เริ่มเปลี่ยนเรื่องที่คิดไว้มานาน', 'เรื่องใหญ่ค่อยๆ เปลี่ยนทีละขั้น'],
+}
+
 export const TH: YaWords = {
   months: [...MONTHS_TH],
   date,
@@ -48,6 +57,7 @@ export const TH: YaWords = {
   western: {
     title: (hits) => `เรื่องที่เด่น: ${list([...new Set(hits.map((a) => WESTERN_TH.plainPoint[a.b]))])}`,
     text: (hits, more, exact) => `${hits.map((a) => WESTERN_TH.now.plainTransit(a)).join(' ')}${more > 0 ? ` และยังมีเรื่องเล็กกว่านี้อีก ${more} เรื่อง` : ''}${exact.length ? ` น่าจะรู้สึกชัดสุดราววันที่ ${list(exact.map((d) => String(d.day)))} ${MONTHS_TH[exact[0].month - 1]}` : ''}`,
+    advice: (body, easy) => `สิ่งที่ควรทำ: ${WESTERN_ADVICE[body][easy ? 0 : 1]}`,
     term: (hits, more) => `${list(hits.map(westernHit))}${more > 0 ? ` และมุมที่เบากว่านี้อีก ${more} มุม` : ''} (ดาวจร)`,
     noneTitle: 'เดือนเรียบๆ',
     noneText: 'ไม่มีเรื่องใหญ่มากวน ทำตามแผนที่วางไว้ได้',

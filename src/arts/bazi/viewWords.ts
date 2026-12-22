@@ -3,6 +3,9 @@ import type { BaziViewWords } from './viewWords.types.ts'
 import { TH } from './viewWords.th.ts'
 
 const EN: BaziViewWords = {
+  copyForClaude: 'Copy for Claude',
+  copiedForClaude: 'Copied. Paste it into Claude.',
+  copyFailed: 'Copy failed, try again',
   fourPillars: 'Four pillars',
   dayMaster: 'Day Master',
   dayAndHourPillars: '. Day and hour pillars use ',

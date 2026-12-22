@@ -1,7 +1,7 @@
 // One family of traditions on one page: the family's name, then each of its cultures with that
 // culture's own look, card of main results and arts (GroupPage). Which culture shows is chosen in
 // the Readings page's Adjust panel (ROADMAP J20); with no choice, every culture of the family shows.
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { tr, pick } from '../../i18n/lang.ts'
 import GroupPage from './GroupPage.tsx'
@@ -18,6 +18,7 @@ export default function FamilyPage({
   focus,
   onFocused,
   only: shownCulture,
+  elements,
 }: {
   family: FamilyInfo
   /** The culture asked for; when it is not the first, the page starts filtered to it. */
@@ -29,6 +30,8 @@ export default function FamilyPage({
   onFocused?: () => void
   /** The culture to show, or every culture of the family, when the page above chooses. */
   only?: GroupId | 'all'
+  /** What to do with your elements, shown under the Chinese card. */
+  elements?: ReactNode
 }) {
   const [own] = useState<GroupId | 'all'>(() => (group !== family.groups[0] && !focus ? group : 'all'))
   const only = shownCulture ?? own
@@ -46,8 +49,8 @@ export default function FamilyPage({
         </details>
       </header>
       {shown.map((g) => (
-        <div key={g.id} id={`group-${g.id}`} className="family-culture">
-          <GroupPage group={g} chart={chart} name={name} personId={personId} focus={focus} onFocused={onFocused} />
+        <div key={g.id} className="family-culture">
+          <GroupPage group={g} chart={chart} name={name} personId={personId} focus={focus} onFocused={onFocused} elements={elements} />
         </div>
       ))}
     </div>
