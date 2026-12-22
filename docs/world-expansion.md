@@ -14,7 +14,7 @@ And the same day: "Add it to Repo note first so even when you hit limit here I c
 
 So:
 
-- It starts **after the Holy Moo work that was open on 22 December 2026**: J40, J46, J47 and J48 on the board, and the phone bug hunt Po asked for that day. The bug hunt has no job number. If you can't tell whether it is finished, ask Po.
+- It starts **after the Holy Moo work that was open on 22 December 2026**. The bug hunt, J40 and J48 are done. What is left before it is the year setting (J53), the newcomer read and its design list (J46, J47) and the last live check (J54). "Start here" in `ROADMAP.md` has the order.
 - It goes west from East Asia until it has been all the way round.
 - Research comes first, by a team of sub-agents. Each art that gets chosen then has its own team of experts.
 - Quality comes before the number of arts. Three arts done properly are worth more to Po than ten thin ones.
@@ -48,7 +48,7 @@ Read `src/arts/ids.ts` and the `src/sections/` folder for the current state. On 
 
 - **Nine full arts in six cultures.** Chinese: Bazi, Zi Wei Dou Shu, Flying Stars feng shui. Japanese: Nine Star Ki. Korean: Saju. Thai: Thai astrology. Indian: Vedic astrology. Western: Western astrology, numerology.
 - **Small arts** (`src/sections/small/`, `src/pages/small/`): the Thai seven numbers, the Korean New Year fortune book and the Maya day sign. The clash year page also covers the Thai and Japanese unlucky ages.
-- **Sections to look things up in:** Charms, Places to pray, Dreams, Signs (with moles), Lucky home, Festivals, lucky phone and plate numbers (the lucky names part is being removed at Po's request), Chants, and a feng shui compass.
+- **Sections to look things up in:** Charms, Places to pray, Dreams, Signs (with moles), Lucky home, Festivals, lucky phone and plate numbers (lucky names was taken out at Po’s request, #177), Chants, and a feng shui compass.
 
 Almost everything outside Asia is Western astrology, numerology, a Western set of festivals, charms and signs, and the Maya day. There is nothing of its own from Africa, the Middle East, Persia or the Pacific beyond single entries.
 
