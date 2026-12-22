@@ -33,7 +33,7 @@ const EN: FestivalWords = {
   firstTime: 'New to it? Start here',
   allDates: (n, year) => `All ${n} dates in ${year}`,
   addOne: 'Add to my calendar',
-  addAll: (n) => `Add them to my calendar (${n} ${n === 1 ? 'date' : 'dates'})`,
+  addAll: 'Add them all to my calendar',
   addNote: 'Saves a calendar file with whole-day events and what to bring. It opens in Google Calendar, Apple Calendar and Outlook.',
   addNoteMonthly: 'The days that come every month are not in it. To add those, press Adjust and choose “Every month”, or open one of them.',
   fileName: 'Festivals and holy days',

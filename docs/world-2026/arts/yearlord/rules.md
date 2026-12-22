@@ -1,6 +1,6 @@
 # Year lord, day and night charts, Lot of Spirit: the rules
 
-Three additions to Western astrology (job J56). They are not a new art. Steps, edge cases and tests are in `calculation.md`.
+Three additions to Western astrology (job J58). They are not a new art. Steps, edge cases and tests are in `calculation.md`.
 
 **How to read the marks.** *Sourced*: an opened source says it. *Combined*: two sourced meanings put side by side by us. *Our choice*: no source decides it, or sources differ. Suggested plain lines are ours, written from the source beside them. They need the writing skills, and a Thai version, before they go in the app. † marks a Thai name we propose and nobody has checked.
 

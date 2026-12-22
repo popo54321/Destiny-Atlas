@@ -1,6 +1,6 @@
 # Thai astrology (โหราศาสตร์ไทย, ดวงไทย): how to make it the best there is
 
-Research for J63, 22 December 2026. No app code was changed. The earlier audit is `docs/audit-2026-12/thai.md`; most of its list has been built, so this file starts from the code as it is today. Northern วันเสีย, ยามอุบากอง, couples by birth-year group, วันจม and นางสงกรานต์ belong to other experts and are left out.
+Research for J65, 22 December 2026. No app code was changed. The earlier audit is `docs/audit-2026-12/thai.md`; most of its list has been built, so this file starts from the code as it is today. Northern วันเสีย, ยามอุบากอง, couples by birth-year group, วันจม and นางสงกรานต์ belong to other experts and are left out.
 
 **In short.** The sums under the art are excellent. The planets, the dates when they change sign, the lunar calendar and the year's lucky weekdays match every published Thai source opened. Four things around them are wrong or missing. A person born between midnight and 06:00 gets the right weekday beside the wrong lunar day. The app counts the year animal in two ways on two pages. A Thai who has seen another chart on a site using the other calendar isn't told why it differs. And the moves of Jupiter, Saturn and Rahu, which fill Thai news, are never read as "it now moves into your house of work".
 

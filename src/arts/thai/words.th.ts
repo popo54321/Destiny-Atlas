@@ -8,7 +8,6 @@ import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import type { Body, DayPlanet, YMD } from './thai.ts'
 import { DAY_PLANET_BODY, DAY_PLANET_TH, S, THAI_DIGIT } from './thai.ts'
 import type { ThaiWords, WeekdayWords } from './words.types.ts'
-import { hhmm } from '../../core/time/index.ts'
 
 const list = thaiList
 const MONTH_SHORT = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.']
@@ -334,7 +333,7 @@ export const TH: ThaiWords = {
   plainMaha: PLAIN_MAHA_TH,
   plainReuk: PLAIN_REUK,
 
-  start: (c) => (c.dayStart.rule === 'sunrise' ? `ดวงอาทิตย์ขึ้น (วันนั้นขึ้นเวลา ${hhmm(c.dayStart.minute)} น.)` : 'หกโมงเช้า'),
+  start: 'หกโมงเช้า',
 
   planet: {
     head: (p) => `${bodyName(p.key)} อยู่${sign(p.sign)} ${p.degree}° ดูแลเรื่อง${PLANET_TEXT[p.key].rules}`,

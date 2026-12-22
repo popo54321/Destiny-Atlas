@@ -250,14 +250,14 @@ A first guess. The art's own `fit.md` decides.
 
 | Art | Kind | Main place | Also | Not |
 |---|---|---|---|---|
-| Northern Thai วันเสีย (J55) | Addition to Thai | Good days, a line on the day card for a wedding or a move | The day panel in Calendar; the wedding customs fold | The Thai score, unless the switch is on. Compatibility |
-| Year lord, day and night charts, Lot of Spirit (J56) | Addition to Western | Year ahead: "What this birthday year is about", from birthday to birthday | Western reading (day or night birth, Lot of Spirit); Export; a turning date on the birthday | Month marks, combined answer. Needs a birth time and place for most of it |
-| Burmese Mahabote (J57) | Full art, `burmese` | Readings | Today, Good days, Calendar | Compatibility and life periods, unless the master finds a sourced rule. The house named for death never shows as a bare name |
-| Tibetan elements (J58) | Full art, `tibetan` | Year ahead, since the five forces are compared with the year, and Readings | Good days (weekdays), Tibetan date on the grid, Losar in Festivals | Life span, illness. Asking for sex when the part shown doesn't need it |
+| Northern Thai วันเสีย (J57) | Addition to Thai | Good days, a line on the day card for a wedding or a move | The day panel in Calendar; the wedding customs fold | The Thai score, unless the switch is on. Compatibility |
+| Year lord, day and night charts, Lot of Spirit (J58) | Addition to Western | Year ahead: "What this birthday year is about", from birthday to birthday | Western reading (day or night birth, Lot of Spirit); Export; a turning date on the birthday | Month marks, combined answer. Needs a birth time and place for most of it |
+| Burmese Mahabote (J59) | Full art, `burmese` | Readings | Today, Good days, Calendar | Compatibility and life periods, unless the master finds a sourced rule. The house named for death never shows as a bare name |
+| Tibetan elements (J60) | Full art, `tibetan` | Year ahead, since the five forces are compared with the year, and Readings | Good days (weekdays), Tibetan date on the grid, Losar in Festivals | Life span, illness. Asking for sex when the part shown doesn't need it |
 | Mongolian seat of the year | Short reading | Short readings, "Your year" | A link from Tibetan in Year ahead | The combined answer. It is labelled Mongolian |
-| Java and Bali (J59) | Full art, `javabali` | Calendar, since it is a day count, and Readings | Today, Good days, Compatibility in gentle words | Any verdict that a couple should part. Mixing the two peoples' customs without saying whose is whose |
-| Medieval moon book, with Lithuania and Latvia, Hesiod and the unlucky dates (J60) | Short reading | Short readings, "Your birth" and "Today" | A small mark in Calendar for the 24 dates, with a switch that starts off | Today's answer, Good days. Each people keeps its own name on the page |
-| Larger Maya count (J61) | Short reading, the biggest | Short readings, "Your birth" and "Today" | Festivals (8 B'atz'), a link from the Today page | "What to see" and the combined answer, until it has enough to be a full art |
+| Java and Bali (J61) | Full art, `javabali` | Calendar, since it is a day count, and Readings | Today, Good days, Compatibility in gentle words | Any verdict that a couple should part. Mixing the two peoples' customs without saying whose is whose |
+| Medieval moon book, with Lithuania and Latvia, Hesiod and the unlucky dates (J62) | Short reading | Short readings, "Your birth" and "Today" | A small mark in Calendar for the 24 dates, with a switch that starts off | Today's answer, Good days. Each people keeps its own name on the page |
+| Larger Maya count (J63) | Short reading, the biggest | Short readings, "Your birth" and "Today" | Festivals (8 B'atz'), a link from the Today page | "What to see" and the combined answer, until it has enough to be a full art |
 
 ### A home for short readings
 
@@ -285,13 +285,13 @@ Nothing starts before J47 and J54 are merged. Every row leaves the app working a
 | A6 | **Short readings:** `SMALL_ARTS`, the page, the three existing ones moved into the list | A3 | A new page |
 | A7 | **"What to see" as folded rows,** and the card for new arts | A3, A4 | Yes: the panel |
 | A8 | **Sections read `OriginId`:** Festivals, Charms, Signs, Dreams, Places to pray; nazar and hamsa credited properly | A3 | Two charms |
-| B1 | J55 northern วันเสีย | – | Yes |
-| B2 | J56 year lord | – | Yes |
-| B3 | J57 Mahabote, then a run of the combined answer | A1 to A5, A7, A8 | Yes, once added |
-| B4 | J58 Tibetan, with the Mongolian card | B3, A6 | Yes, once added |
-| B5 | J59 Java and Bali, then the second run | B4 | Yes, once added |
-| B6 | J60 moon book | A6 | Yes |
-| B7 | J61 larger Maya count | A6 | Yes |
+| B1 | J57 northern วันเสีย | – | Yes |
+| B2 | J58 year lord | – | Yes |
+| B3 | J59 Mahabote, then a run of the combined answer | A1 to A5, A7, A8 | Yes, once added |
+| B4 | J60 Tibetan, with the Mongolian card | B3, A6 | Yes, once added |
+| B5 | J61 Java and Bali, then the second run | B4 | Yes, once added |
+| B6 | J62 moon book | A6 | Yes |
+| B7 | J63 larger Maya count | A6 | Yes |
 
 The groundwork before Mahabote is A1 to A5, A7 and A8. A6 can come later, but it is needed for the Mongolian card, the moon book and the Maya count.
 
@@ -305,7 +305,7 @@ The groundwork before Mahabote is A1 to A5, A7 and A8. A6 can come later, but it
 
 `world-expansion.md` says to finish and publish one art before the next starts. This keeps that rule for publishing. Only the writing overlaps.
 
-ROADMAP lists J55 first. B1 and B2 need none of the groundwork, so they still go first and give Po something new to look at while it is being built.
+ROADMAP lists J57 first. B1 and B2 need none of the groundwork, so they still go first and give Po something new to look at while it is being built.
 
 ## 7. Risks
 
@@ -332,7 +332,7 @@ Two cautions. `ART_VIEWS` and `ART_CALENDARS` import every view, so new arts nee
 
 There are 54 of them, about 15 MB. They read `ORDER`, `ART_ORDER`, `EXPORT_ARTS` and the default choice, so one new art would rewrite most of the "all together" files and hide a real mistake among thousands of changed lines.
 
-- **Tie today's files to `FIRST_NINE`** in A4. From then on they must stay the same, letter for letter, when an art joins. That is the proof that existing users keep their answers. (J55 and J56 add lines to Thai and Western on purpose, so those two do change some files. Grades and scores in them must not move.)
+- **Tie today's files to `FIRST_NINE`** in A4. From then on they must stay the same, letter for letter, when an art joins. That is the proof that existing users keep their answers. (J57 and J58 add lines to Thai and Western on purpose, so those two do change some files. Grades and scores in them must not move.)
 - **Add for each new art:** alone, in Good days, Readings, Calendar and Export, in both languages.
 - **Add one small file for `world`:** 14 days, one person, any matter and a wedding.
 - With no browser, pages draw with `SERVER` in `lens.ts`, which is `all`. That stays on the first nine too.

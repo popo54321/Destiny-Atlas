@@ -1,6 +1,6 @@
 # Indian astrology (ज्योतिष, ดวงอินเดีย): how to make it the best there is
 
-Research for J63, 22 December 2026. No app code was changed. The earlier audit is `docs/audit-2026-12/vedic.md`; most of its list has since been built, so this file starts from the code as it is today.
+Research for J65, 22 December 2026. No app code was changed. The earlier audit is `docs/audit-2026-12/vedic.md`; most of its list has since been built, so this file starts from the code as it is today.
 
 **In short.** The sums are very good: planets agree with the Swiss Ephemeris to 10 seconds of arc, and lunar days and stars end within one minute of a published almanac. The weak parts are what the app does with them. Good days judges a whole day by the moment of sunrise. The calendar offers a "best time" that sits inside the time to avoid, on every Wednesday and Friday. Two people with quite different charts can open on the same headline.
 

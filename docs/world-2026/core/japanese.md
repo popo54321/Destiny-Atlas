@@ -1,6 +1,6 @@
 # Japanese fortune arts by birth date
 
-Research for job J63, 22 December 2026. No app code was changed.
+Research for job J65, 22 December 2026. No app code was changed.
 
 The app was run from a private copy for five births: Bangkok 15 April 1994 (male), Tokyo 20 August 1988 (female), London 4 February 1985 (female, on the turn of the year), Tokyo 8 August 1950 (summer time) and New York 25 December 1985. The first two readings were read in Thai and English, the third in Thai.
 

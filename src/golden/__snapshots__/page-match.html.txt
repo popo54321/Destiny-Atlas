@@ -10,12 +10,13 @@
 <b>Po and London 1987</b> · <!-- -->Partner or marriage</span>
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
+<div data-ask="true" data-ask-in="Po and London 1987 · Partner or marriage">
 <div class="card mt-summary mt-good">
 <h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
 </h3>
 <p>On the whole, the arts favour this match. 6 of 9 arts say good; the average score is 64 of 100.</p>
 <div class="mt-bars" aria-label="Score in each art">
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Bazi</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:62%">
@@ -23,7 +24,7 @@
 </span>
 <span class="small mt-num">62</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Zi Wei</span>
 <span class="mt-bar">
 <span class="mt-fill mixed" style="width:57%">
@@ -31,7 +32,7 @@
 </span>
 <span class="small mt-num">57</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Feng shui</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:74%">
@@ -39,7 +40,7 @@
 </span>
 <span class="small mt-num">74</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Nine Star Ki</span>
 <span class="mt-bar">
 <span class="mt-fill mixed" style="width:47%">
@@ -47,7 +48,7 @@
 </span>
 <span class="small mt-num">47</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Korean</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:64%">
@@ -55,7 +56,7 @@
 </span>
 <span class="small mt-num">64</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Thai</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:83%">
@@ -63,7 +64,7 @@
 </span>
 <span class="small mt-num">83</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Indian</span>
 <span class="mt-bar">
 <span class="mt-fill mixed" style="width:53%">
@@ -71,7 +72,7 @@
 </span>
 <span class="small mt-num">53</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Western</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:70%">
@@ -79,7 +80,7 @@
 </span>
 <span class="small mt-num">70</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Numerology</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:69%">
@@ -94,16 +95,20 @@
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Compatibility">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </div>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
-<div class="mt-days">
+<div class="mt-days" data-no-ask="true">
 <a class="btn secondary mt-link" href="#gooddays">Find a wedding day for both of you</a>
 <a class="btn secondary mt-link" href="#gooddays">Find a day to move in together</a>
 </div>
 <details class="fold fold-main mt-why">
-<summary class="btn fold-main-btn">
+<summary class="btn fold-main-btn" data-no-ask="true">
 <span class="fold-title">Why?</span>
 <span class="fold-note">What works, what to watch, and each art</span>
 </summary>
@@ -114,7 +119,7 @@
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
 <ul>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Overall</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -127,7 +132,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Talking</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -140,7 +145,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Money</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -153,7 +158,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Family</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -166,7 +171,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Passion</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -220,7 +225,7 @@
 <li>Both of you want to lead, so agree who leads in which area.</li>
 </ul>
 </div>
-<div class="card mt-art mt-good">
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Bazi<!-- --> <span class="muted">合婚</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->62 of 100</span>
 </h3>
@@ -231,22 +236,22 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">You are naturally drawn to each other: your core elements fit together.<span class="muted mt-term">day masters 辛 + 丙: 天干五合, making Water</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">year branches 戌 + 卯: 六合</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 brings order to Po&#x27;s life.<span class="muted mt-term">Ten Gods: London 1987 is Po&#x27;s Direct Officer 正官</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 feels responsible for Po.<span class="muted mt-term">Ten Gods: Po is London 1987&#x27;s Direct Wealth 正财</span>
 </span>
 </li>
@@ -260,25 +265,26 @@
 <p class="small mt-rub-title">Feeling crowded or drained</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">London 1987 brings more of what Po already has too much of, so Po can feel crowded or drained.<span class="muted mt-term">London 1987&#x27;s strongest element, Earth 土, is too much for Po (忌神)</span>
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Po brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.<span class="muted mt-term">Po&#x27;s strongest element, Earth 土, is too much for London 1987 (忌神)</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Feeling crowded or drained”.</p>
+<b>What to do:</b> <span data-ask-say="Give each other time alone and interests of your own. Time apart keeps your time together good.">see the advice above under “Feeling crowded or drained”.</span>
+</p>
 </div>
 </section>
 <section>
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">At home and in private, you neither help nor get in each other’s way, so habits are yours to make.<span class="muted mt-term">day branches 未 + 辰: no link, spouse palace 夫妻宮</span>
 </span>
 </li>
@@ -297,8 +303,12 @@
 <li>Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Bazi">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-mixed">
+</div>
+<div class="card mt-art mt-mixed" data-ask="true">
 <h3>Zi Wei<!-- --> <span class="muted">合盤</span> <span class="mt-tone mixed">Mixed</span>
 <span class="mt-score small muted"> <!-- -->57 of 100</span>
 </h3>
@@ -309,17 +319,17 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 gives Po more drive and more say when it comes to children.<span class="muted mt-term">丁 turns 天同 into 化權, in Po&#x27;s 子女 palace</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 brings Po luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>
 </span>
 </li>
@@ -333,18 +343,19 @@
 <p class="small mt-rub-title">A source of worry</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Po can be a source of worry for London 1987 when it comes to peace of mind.<span class="muted mt-term">甲 turns 太陽 into 化忌, in London 1987&#x27;s 福德 palace</span>
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">London 1987 can be a source of worry for Po when it comes to health.<span class="muted mt-term">丁 turns 巨門 into 化忌, in Po&#x27;s 疾厄 palace</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “A source of worry”.</p>
+<b>What to do:</b> <span data-ask-say="This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.">see the advice above under “A source of worry”.</span>
+</p>
 </div>
 </section>
 <details class="small muted mt-tech">
@@ -358,8 +369,12 @@
 <li>Po&#x27;s birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987&#x27;s 福德 palace (wellbeing).</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Zi Wei">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Feng shui<!-- --> <span class="muted">八宅</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->74 of 100</span>
 </h3>
@@ -370,12 +385,12 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.<span class="muted mt-term">Gua 6 + 2: 延年 Long Life, 八宅</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">The same directions suit you both, so a shared home or desk is easy to set up.<span class="muted mt-term">both West group, 西四命</span>
 </span>
 </li>
@@ -391,7 +406,7 @@
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</span>
 </li>
 </ul>
@@ -405,8 +420,12 @@
 <li>Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Feng shui">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-mixed">
+</div>
+<div class="card mt-art mt-mixed" data-ask="true">
 <h3>Nine Star Ki<!-- --> <span class="muted">相性</span> <span class="mt-tone mixed">Mixed</span>
 <span class="mt-score small muted"> <!-- -->47 of 100</span>
 </h3>
@@ -417,7 +436,7 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">In your inner natures, Po feeds and supports London 1987.<span class="muted mt-term">月命星 month stars: 三碧木星 (Three Jade Wood) + 九紫火星 (Nine Purple Fire), 相生</span>
 </span>
 </li>
@@ -431,13 +450,14 @@
 <p class="small mt-rub-title">Pressure and control</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">In how you meet the world, Po can dominate London 1987 without meaning to.<span class="muted mt-term">本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Pressure and control”.</p>
+<b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>
+</p>
 </div>
 </section>
 <details class="small muted mt-tech">
@@ -448,8 +468,12 @@
 <li>Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Po&#x27;s element feeds London 1987&#x27;s.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Nine Star Ki">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Korean<!-- --> <span class="muted">궁합</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->64 of 100</span>
 </h3>
@@ -460,12 +484,12 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Deep down you are naturally close: your core elements fit together.<span class="muted mt-term">속궁합 (inner match): day stems 신(辛) + 병(丙), 천간합 (天干合)</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">겉궁합 (outer match): 술(戌) 개띠 + 묘(卯) 토끼띠, 육합(六合)</span>
 </span>
 </li>
@@ -479,18 +503,19 @@
 <p class="small mt-rub-title">Feeling crowded or drained</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">London 1987 feeds what wears Po down.<span class="muted mt-term">London 1987&#x27;s strongest element 토(土) is Po&#x27;s 구신</span>
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Po feeds what wears London 1987 down.<span class="muted mt-term">Po&#x27;s strongest element 토(土) is London 1987&#x27;s 구신</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Feeling crowded or drained”.</p>
+<b>What to do:</b> <span data-ask-say="Give each other time alone and interests of your own. Time apart keeps your time together good.">see the advice above under “Feeling crowded or drained”.</span>
+</p>
 </div>
 </section>
 <details class="small muted mt-tech">
@@ -503,8 +528,12 @@
 <li>Po&#x27;s chart is strongest in 토(土), London 1987&#x27;s 구신 (feeds what works against).</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Korean">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Thai<!-- --> <span class="muted">ดวงคู่</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->83 of 100</span>
 </h3>
@@ -515,22 +544,22 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your birth days make a friendly pair: you help each other.<span class="muted mt-term">คู่มิตร: Friday ศุกร์, Tuesday อังคาร</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 brings Po luck and good fortune.<span class="muted mt-term">ทักษา: London 1987&#x27;s birth day is Po&#x27;s ศรี</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">In how you come across, you are friendly and helpful to each other.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po and London 1987 work hard together.<span class="muted mt-term">ทักษา: Po&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>
 </span>
 </li>
@@ -552,8 +581,12 @@
 <li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Thai">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-mixed">
+</div>
+<div class="card mt-art mt-mixed" data-ask="true">
 <h3>Indian<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>
 <span class="mt-score small muted"> <!-- -->53 of 100</span>
 </h3>
@@ -565,17 +598,17 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Physical and instinctive match: good (3 of 4).<span class="muted mt-term">Yoni 3/4: Serpent + Elephant</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Temperament: good (6 of 6).<span class="muted mt-term">Gana 6/6: Manushya + Deva</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Family life and money together: good (7 of 7).<span class="muted mt-term">Bhakoot 7/7: Moon signs 3/11 apart</span>
 </span>
 </li>
@@ -589,64 +622,67 @@
 <p class="small mt-rub-title">Health and children</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.<span class="muted mt-term">Nadi dosha</span>
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Health and children: needs care (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Health and children”.</p>
+<b>What to do:</b> <span data-ask-say="This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.">see the advice above under “Health and children”.</span>
+</p>
 </div>
 <div class="mt-rub">
 <p class="small mt-rub-title">Pressure and control</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Outlook and values: needs care (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Pressure and control”.</p>
+<b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>
+</p>
 </div>
 <div class="mt-rub">
 <p class="small mt-rub-title">How you talk to each other</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">How your minds get on: needs care (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.</p>
+<b>What to do:</b> <span data-ask-say="Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.">Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.</span>
+</p>
 </div>
 </section>
 <section>
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">Who draws whom: mixed (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">The luck you bring each other: mixed (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">Neither of you has the Mars mark that the old rules check before marriage, so there is nothing to watch here.<span class="muted mt-term">Mangal dosha</span>
 </span>
 </li>
@@ -669,8 +705,12 @@
 <li>Neither has Mangal (Mars) dosha, so there is nothing to weigh here.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Indian">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Western<!-- --> <span class="muted">☉ ☽</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->70 of 100</span>
 </h3>
@@ -681,47 +721,47 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s drive flows easily with London 1987&#x27;s way of loving.<span class="muted mt-term">Mars trine Venus, 0.3°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s outward manner gets on well with London 1987&#x27;s emotional side.<span class="muted mt-term">rising sign sextile Moon, 0.5°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s emotional side.<span class="muted mt-term">Sun conjunction Moon, 6.2°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s emotional side gets on well with London 1987&#x27;s outward manner.<span class="muted mt-term">Moon sextile rising sign, 1.9°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s sense of duty flows easily with London 1987&#x27;s core self.<span class="muted mt-term">Saturn trine Sun, 2.2°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s core self flows easily with London 1987&#x27;s sense of duty.<span class="muted mt-term">Sun trine Saturn, 6.1°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s generosity is bound up with London 1987&#x27;s core self.<span class="muted mt-term">Jupiter conjunction Sun, 0.7°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s generosity.<span class="muted mt-term">Sun conjunction Jupiter, 2.4°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your emotional needs suit each other.<span class="muted mt-term">Moon signs: Air and Fire</span>
 </span>
 </li>
@@ -734,7 +774,7 @@
 <div class="mt-rub">
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">9 smaller links between your charts, mostly tense.<span class="muted mt-term">minor aspects</span>
 </span>
 </li>
@@ -745,12 +785,12 @@
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">Po takes an interest in London 1987&#x27;s work and standing. Keep it even, so neither of you is the boss.<span class="muted mt-term">the Sun in London 1987&#x27;s house 10</span>
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">London 1987 brings out Po&#x27;s playful side: fun, romance and creative things.<span class="muted mt-term">the Sun in Po&#x27;s house 5</span>
 </span>
 </li>
@@ -774,8 +814,12 @@
 <li>London 1987&#x27;s Sun falls in Po&#x27;s house 5.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Western">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Numerology<!-- --> <span class="muted">1–9</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->69 of 100</span>
 </h3>
@@ -786,12 +830,12 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your paths in life: a natural fit.<span class="muted mt-term">Life Path 15/6 + 21/3, 3-6-9 family</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your birthdays: a natural fit.<span class="muted mt-term">Birthday number 15/6 + 3, 3-6-9 family</span>
 </span>
 </li>
@@ -807,11 +851,11 @@
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">This year Po is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.<span class="muted mt-term">Personal Year 2 and 6 in 2026</span>
 </span>
 </li>
@@ -827,13 +871,18 @@
 <li>In 2026, Po is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Numerology">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card copy-for-claude">
-<button class="btn">Copy the comparison</button>
+</div>
+<div class="card copy-for-claude" data-no-ask="true">
+<button class="btn" aria-live="polite">Copy the comparison</button>
 <span class="small muted"> <!-- -->Paste it into any AI chat to ask follow-up questions.</span>
 </div>
 </div>
 </details>
+</div>
 <details class="small muted mt-how">
 <summary>How the scores work</summary>
 <ul>
@@ -859,12 +908,13 @@
 <b>Po and London 1987</b> · <!-- -->Partner or marriage</span>
 <button type="button" class="btn secondary adjust-btn" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
+<div data-ask="true" data-ask-in="Po and London 1987 · Partner or marriage">
 <div class="card mt-summary mt-good">
 <h3>Po and London 1987:<!-- --> <span class="mt-tone good">Good</span>
 </h3>
 <p>On the whole, the arts favour this match. 6 of 9 arts say good; the average score is 64 of 100.</p>
 <div class="mt-bars" aria-label="Score in each art">
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Bazi</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:62%">
@@ -872,7 +922,7 @@
 </span>
 <span class="small mt-num">62</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Zi Wei</span>
 <span class="mt-bar">
 <span class="mt-fill mixed" style="width:57%">
@@ -880,7 +930,7 @@
 </span>
 <span class="small mt-num">57</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Feng shui</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:74%">
@@ -888,7 +938,7 @@
 </span>
 <span class="small mt-num">74</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Nine Star Ki</span>
 <span class="mt-bar">
 <span class="mt-fill mixed" style="width:47%">
@@ -896,7 +946,7 @@
 </span>
 <span class="small mt-num">47</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Korean</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:64%">
@@ -904,7 +954,7 @@
 </span>
 <span class="small mt-num">64</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Thai</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:83%">
@@ -912,7 +962,7 @@
 </span>
 <span class="small mt-num">83</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Indian</span>
 <span class="mt-bar">
 <span class="mt-fill mixed" style="width:53%">
@@ -920,7 +970,7 @@
 </span>
 <span class="small mt-num">53</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Western</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:70%">
@@ -928,7 +978,7 @@
 </span>
 <span class="small mt-num">70</span>
 </div>
-<div class="mt-bar-row">
+<div class="mt-bar-row" data-ask-as="line">
 <span class="small">Numerology</span>
 <span class="mt-bar">
 <span class="mt-fill good" style="width:69%">
@@ -943,16 +993,20 @@
 <span class="mt-tip">
 <b>What to do:</b> <!-- -->Give each other time alone and interests of your own. Time apart keeps your time together good.</span>
 </p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Compatibility">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </div>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
-<div class="mt-days">
+<div class="mt-days" data-no-ask="true">
 <a class="btn secondary mt-link" href="#gooddays">Find a wedding day for both of you</a>
 <a class="btn secondary mt-link" href="#gooddays">Find a day to move in together</a>
 </div>
 <details class="fold fold-main mt-why">
-<summary class="btn fold-main-btn">
+<summary class="btn fold-main-btn" data-no-ask="true">
 <span class="fold-title">Why?</span>
 <span class="fold-note">What works, what to watch, and each art</span>
 </summary>
@@ -963,7 +1017,7 @@
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
 <ul>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Overall</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -976,7 +1030,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Talking</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -989,7 +1043,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Money</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -1002,7 +1056,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Family</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -1015,7 +1069,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Passion</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -1069,7 +1123,7 @@
 <li>Both of you want to lead, so agree who leads in which area.</li>
 </ul>
 </div>
-<div class="card mt-art mt-good">
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Bazi<!-- --> <span class="muted">合婚</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->62 of 100</span>
 </h3>
@@ -1080,22 +1134,22 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">You are naturally drawn to each other: your core elements fit together.<span class="muted mt-term">day masters 辛 + 丙: 天干五合, making Water</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">year branches 戌 + 卯: 六合</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 brings order to Po&#x27;s life.<span class="muted mt-term">Ten Gods: London 1987 is Po&#x27;s Direct Officer 正官</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 feels responsible for Po.<span class="muted mt-term">Ten Gods: Po is London 1987&#x27;s Direct Wealth 正财</span>
 </span>
 </li>
@@ -1109,25 +1163,26 @@
 <p class="small mt-rub-title">Feeling crowded or drained</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">London 1987 brings more of what Po already has too much of, so Po can feel crowded or drained.<span class="muted mt-term">London 1987&#x27;s strongest element, Earth 土, is too much for Po (忌神)</span>
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Po brings more of what London 1987 already has too much of, so London 1987 can feel crowded or drained.<span class="muted mt-term">Po&#x27;s strongest element, Earth 土, is too much for London 1987 (忌神)</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Feeling crowded or drained”.</p>
+<b>What to do:</b> <span data-ask-say="Give each other time alone and interests of your own. Time apart keeps your time together good.">see the advice above under “Feeling crowded or drained”.</span>
+</p>
 </div>
 </section>
 <section>
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">At home and in private, you neither help nor get in each other’s way, so habits are yours to make.<span class="muted mt-term">day branches 未 + 辰: no link, spouse palace 夫妻宮</span>
 </span>
 </li>
@@ -1146,8 +1201,12 @@
 <li>Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Bazi">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-mixed">
+</div>
+<div class="card mt-art mt-mixed" data-ask="true">
 <h3>Zi Wei<!-- --> <span class="muted">合盤</span> <span class="mt-tone mixed">Mixed</span>
 <span class="mt-score small muted"> <!-- -->57 of 100</span>
 </h3>
@@ -1158,17 +1217,17 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po brings London 1987 luck when it comes to children. This is where it counts for this bond.<span class="muted mt-term">甲 turns 廉貞 into 化祿, in London 1987&#x27;s 子女 palace</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 gives Po more drive and more say when it comes to children.<span class="muted mt-term">丁 turns 天同 into 化權, in Po&#x27;s 子女 palace</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 brings Po luck when it comes to friendships.<span class="muted mt-term">丁 turns 太陰 into 化祿, in Po&#x27;s 交友 palace</span>
 </span>
 </li>
@@ -1182,18 +1241,19 @@
 <p class="small mt-rub-title">A source of worry</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Po can be a source of worry for London 1987 when it comes to peace of mind.<span class="muted mt-term">甲 turns 太陽 into 化忌, in London 1987&#x27;s 福德 palace</span>
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">London 1987 can be a source of worry for Po when it comes to health.<span class="muted mt-term">丁 turns 巨門 into 化忌, in Po&#x27;s 疾厄 palace</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “A source of worry”.</p>
+<b>What to do:</b> <span data-ask-say="This shows where worries in the relationship tend to start. Talk about that part of life early, before it grows.">see the advice above under “A source of worry”.</span>
+</p>
 </div>
 </section>
 <details class="small muted mt-tech">
@@ -1207,8 +1267,12 @@
 <li>Po&#x27;s birth-year stem 甲 turns 太陽 into 化忌 (trouble and worry) in London 1987&#x27;s 福德 palace (wellbeing).</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Zi Wei">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Feng shui<!-- --> <span class="muted">八宅</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->74 of 100</span>
 </h3>
@@ -1219,12 +1283,12 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your personal feng shui numbers make a good pair for love, harmony at home and a long life together.<span class="muted mt-term">Gua 6 + 2: 延年 Long Life, 八宅</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">The same directions suit you both, so a shared home or desk is easy to set up.<span class="muted mt-term">both West group, 西四命</span>
 </span>
 </li>
@@ -1240,7 +1304,7 @@
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</span>
 </li>
 </ul>
@@ -1254,8 +1318,12 @@
 <li>Directions good for both of you (for a shared bed head or sofa): west, north-east, south-west and north-west.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Feng shui">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-mixed">
+</div>
+<div class="card mt-art mt-mixed" data-ask="true">
 <h3>Nine Star Ki<!-- --> <span class="muted">相性</span> <span class="mt-tone mixed">Mixed</span>
 <span class="mt-score small muted"> <!-- -->47 of 100</span>
 </h3>
@@ -1266,7 +1334,7 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">In your inner natures, Po feeds and supports London 1987.<span class="muted mt-term">月命星 month stars: 三碧木星 (Three Jade Wood) + 九紫火星 (Nine Purple Fire), 相生</span>
 </span>
 </li>
@@ -1280,13 +1348,14 @@
 <p class="small mt-rub-title">Pressure and control</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">In how you meet the world, Po can dominate London 1987 without meaning to.<span class="muted mt-term">本命星 main stars: 六白金星 (Six White Metal) + 四緑木星 (Four Green Wood), 相剋</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Pressure and control”.</p>
+<b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>
+</p>
 </div>
 </section>
 <details class="small muted mt-tech">
@@ -1297,8 +1366,12 @@
 <li>Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Po&#x27;s element feeds London 1987&#x27;s.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Nine Star Ki">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Korean<!-- --> <span class="muted">궁합</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->64 of 100</span>
 </h3>
@@ -1309,12 +1382,12 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Deep down you are naturally close: your core elements fit together.<span class="muted mt-term">속궁합 (inner match): day stems 신(辛) + 병(丙), 천간합 (天干合)</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">By your birth-year animals, the Dog and the Rabbit, you bond very closely.<span class="muted mt-term">겉궁합 (outer match): 술(戌) 개띠 + 묘(卯) 토끼띠, 육합(六合)</span>
 </span>
 </li>
@@ -1328,18 +1401,19 @@
 <p class="small mt-rub-title">Feeling crowded or drained</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">London 1987 feeds what wears Po down.<span class="muted mt-term">London 1987&#x27;s strongest element 토(土) is Po&#x27;s 구신</span>
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Po feeds what wears London 1987 down.<span class="muted mt-term">Po&#x27;s strongest element 토(土) is London 1987&#x27;s 구신</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Feeling crowded or drained”.</p>
+<b>What to do:</b> <span data-ask-say="Give each other time alone and interests of your own. Time apart keeps your time together good.">see the advice above under “Feeling crowded or drained”.</span>
+</p>
 </div>
 </section>
 <details class="small muted mt-tech">
@@ -1352,8 +1426,12 @@
 <li>Po&#x27;s chart is strongest in 토(土), London 1987&#x27;s 구신 (feeds what works against).</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Korean">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Thai<!-- --> <span class="muted">ดวงคู่</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->83 of 100</span>
 </h3>
@@ -1364,22 +1442,22 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your birth days make a friendly pair: you help each other.<span class="muted mt-term">คู่มิตร: Friday ศุกร์, Tuesday อังคาร</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">London 1987 brings Po luck and good fortune.<span class="muted mt-term">ทักษา: London 1987&#x27;s birth day is Po&#x27;s ศรี</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">In how you come across, you are friendly and helpful to each other.<span class="muted mt-term">ลัคนา rising signs: Taurus พฤษภ + Cancer กรกฎ, โยค</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po and London 1987 work hard together.<span class="muted mt-term">ทักษา: Po&#x27;s birth day is London 1987&#x27;s อุตสาหะ</span>
 </span>
 </li>
@@ -1401,8 +1479,12 @@
 <li>Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Thai">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-mixed">
+</div>
+<div class="card mt-art mt-mixed" data-ask="true">
 <h3>Indian<!-- --> <span class="muted">गुण मिलान</span> <span class="mt-tone mixed">Mixed</span>
 <span class="mt-score small muted"> <!-- -->53 of 100</span>
 </h3>
@@ -1414,17 +1496,17 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Physical and instinctive match: good (3 of 4).<span class="muted mt-term">Yoni 3/4: Serpent + Elephant</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Temperament: good (6 of 6).<span class="muted mt-term">Gana 6/6: Manushya + Deva</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Family life and money together: good (7 of 7).<span class="muted mt-term">Bhakoot 7/7: Moon signs 3/11 apart</span>
 </span>
 </li>
@@ -1438,64 +1520,67 @@
 <p class="small mt-rub-title">Health and children</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.<span class="muted mt-term">Nadi dosha</span>
 </span>
 </li>
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Health and children: needs care (0 of 8).<span class="muted mt-term">Nadi 0/8: Antya + Antya</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Health and children”.</p>
+<b>What to do:</b> <span data-ask-say="This is an old rule about birth stars, not a medical one. Look after each other’s health, and ask a doctor about health or having children.">see the advice above under “Health and children”.</span>
+</p>
 </div>
 <div class="mt-rub">
 <p class="small mt-rub-title">Pressure and control</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">Outlook and values: needs care (0 of 1).<span class="muted mt-term">Varna 0/1: Vaishya + Brahmin</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->see the advice above under “Pressure and control”.</p>
+<b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>
+</p>
 </div>
 <div class="mt-rub">
 <p class="small mt-rub-title">How you talk to each other</p>
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">How your minds get on: needs care (0.5 of 5).<span class="muted mt-term">Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords</span>
 </span>
 </li>
 </ul>
 <p class="small mt-tip">
-<b>What to do:</b> <!-- -->Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.</p>
+<b>What to do:</b> <span data-ask-say="Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.">Say what you need plainly and early, and criticise the problem, not the person. Save hard talks for a calm moment, not the middle of an argument.</span>
+</p>
 </div>
 </section>
 <section>
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">The Indian match compares your two Moons at birth: the star and the sign each one was in.<span class="muted mt-term">Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).</span>
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">Who draws whom: mixed (1 of 2).<span class="muted mt-term">Vashya 1/2: Chatushpada + Jalachara</span>
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">The luck you bring each other: mixed (1.5 of 3).<span class="muted mt-term">Tara 1.5/3: Pratyak + Sadhana</span>
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">Neither of you has the Mars mark that the old rules check before marriage, so there is nothing to watch here.<span class="muted mt-term">Mangal dosha</span>
 </span>
 </li>
@@ -1518,8 +1603,12 @@
 <li>Neither has Mangal (Mars) dosha, so there is nothing to weigh here.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Indian">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Western<!-- --> <span class="muted">☉ ☽</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->70 of 100</span>
 </h3>
@@ -1530,47 +1619,47 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s drive flows easily with London 1987&#x27;s way of loving.<span class="muted mt-term">Mars trine Venus, 0.3°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s outward manner gets on well with London 1987&#x27;s emotional side.<span class="muted mt-term">rising sign sextile Moon, 0.5°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s emotional side.<span class="muted mt-term">Sun conjunction Moon, 6.2°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s emotional side gets on well with London 1987&#x27;s outward manner.<span class="muted mt-term">Moon sextile rising sign, 1.9°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s sense of duty flows easily with London 1987&#x27;s core self.<span class="muted mt-term">Saturn trine Sun, 2.2°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s core self flows easily with London 1987&#x27;s sense of duty.<span class="muted mt-term">Sun trine Saturn, 6.1°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s generosity is bound up with London 1987&#x27;s core self.<span class="muted mt-term">Jupiter conjunction Sun, 0.7°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Po&#x27;s core self is bound up with London 1987&#x27;s generosity.<span class="muted mt-term">Sun conjunction Jupiter, 2.4°</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your emotional needs suit each other.<span class="muted mt-term">Moon signs: Air and Fire</span>
 </span>
 </li>
@@ -1583,7 +1672,7 @@
 <div class="mt-rub">
 <ul class="mt-points">
 <li class="hard">
-<span class="mt-mark" aria-label="strains">−</span>
+<span class="mt-mark" aria-label="strains" data-ask-say="strains:">−</span>
 <span class="small">9 smaller links between your charts, mostly tense.<span class="muted mt-term">minor aspects</span>
 </span>
 </li>
@@ -1594,12 +1683,12 @@
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">Po takes an interest in London 1987&#x27;s work and standing. Keep it even, so neither of you is the boss.<span class="muted mt-term">the Sun in London 1987&#x27;s house 10</span>
 </span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">London 1987 brings out Po&#x27;s playful side: fun, romance and creative things.<span class="muted mt-term">the Sun in Po&#x27;s house 5</span>
 </span>
 </li>
@@ -1623,8 +1712,12 @@
 <li>London 1987&#x27;s Sun falls in Po&#x27;s house 5.</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Western">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card mt-art mt-good">
+</div>
+<div class="card mt-art mt-good" data-ask="true">
 <h3>Numerology<!-- --> <span class="muted">1–9</span> <span class="mt-tone good">Good</span>
 <span class="mt-score small muted"> <!-- -->69 of 100</span>
 </h3>
@@ -1635,12 +1728,12 @@
 <h4 class="mt-sub">What goes well</h4>
 <ul class="mt-points">
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your paths in life: a natural fit.<span class="muted mt-term">Life Path 15/6 + 21/3, 3-6-9 family</span>
 </span>
 </li>
 <li class="good">
-<span class="mt-mark" aria-label="helps">+</span>
+<span class="mt-mark" aria-label="helps" data-ask-say="helps:">+</span>
 <span class="small">Your birthdays: a natural fit.<span class="muted mt-term">Birthday number 15/6 + 3, 3-6-9 family</span>
 </span>
 </li>
@@ -1656,11 +1749,11 @@
 <h4 class="mt-sub">Good to know</h4>
 <ul class="mt-points">
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">To compare name numbers too, add the full birth name of Po and London 1987 on the Numerology page.</span>
 </li>
 <li class="note">
-<span class="mt-mark" aria-label="note">·</span>
+<span class="mt-mark" aria-label="note" data-ask-say="note:">·</span>
 <span class="small">This year Po is in a time of patience, partnership and co-operation, and London 1987 in a time of home, family, responsibility and love.<span class="muted mt-term">Personal Year 2 and 6 in 2026</span>
 </span>
 </li>
@@ -1676,13 +1769,18 @@
 <li>In 2026, Po is in Personal Year 2 (patience, partnership and co-operation) and London 1987 in 6 (home, family, responsibility and love).</li>
 </ul>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Numerology">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="card copy-for-claude">
-<button class="btn">Copy the comparison</button>
+</div>
+<div class="card copy-for-claude" data-no-ask="true">
+<button class="btn" aria-live="polite">Copy the comparison</button>
 <span class="small muted"> <!-- -->วางในแชต AI ไหนก็ได้ เพื่อถามต่อ</span>
 </div>
 </div>
 </details>
+</div>
 <details class="small muted mt-how">
 <summary>How the scores work</summary>
 <ul>

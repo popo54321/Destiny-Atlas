@@ -22,7 +22,7 @@ export default function NameNumbers({ c, f, w, pv }: { c: NumerologyChart; f: No
       <div className="nu-letters">
         {f.parts.map((p, pi) => (
           <div key={pi} className="nu-word">
-            <div className="nu-word-row">
+            <div className="nu-word-row" data-ask-say={[...p.part].map((ch) => `${ch} ${pythValue(ch)}`).join(' · ')}>
               {[...p.part].map((ch, i) => (
                 <span key={i} className={`nu-letter${isVowelAt(p.part, i, c.y) ? ' vowel' : ''}`}>
                   <b>{ch}</b>
@@ -45,9 +45,9 @@ export default function NameNumbers({ c, f, w, pv }: { c: NumerologyChart; f: No
           <h3>
             {pv.gridTitle[0]} <span className="nu-term">{pv.gridTitle[1]}</span>
           </h3>
-          <div className="nu-grid">
+          <div className="nu-grid" data-ask-cols={3}>
             {GRID.flat().map((n) => (
-              <div key={n} className={`nu-cell${f.counts[n] === 0 ? ' empty' : ''}${f.hiddenPassion.includes(n) ? ' passion' : ''}`}>
+              <div key={n} className={`nu-cell${f.counts[n] === 0 ? ' empty' : ''}${f.hiddenPassion.includes(n) ? ' passion' : ''}`} data-ask-say={`${n}: ×${f.counts[n]}`}>
                 <span className="nu-cell-n">{n}</span>
                 <span className="nu-cell-c">{f.counts[n] || '–'}</span>
               </div>

@@ -8,6 +8,8 @@
 .fs-sgrid { display: grid; grid-template-columns: repeat(3, 4rem); grid-template-rows: repeat(3, 4rem); border: 2px solid var(--board-line); background: var(--card); }
 .fs-scell { border: 1px solid var(--border); display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; font-size: 1.05rem; }
 .fs-scell .fs-dir { position: absolute; top: 2px; left: 3px; font-size: 0.58rem; color: #665846; }
+/* Your directions: a long Thai name (ตะวันออกเฉียงเหนือ) takes two lines, so it stands over the word, not behind it. */
+.fs-kgrid .fs-dir { position: static; text-align: center; line-height: 1.15; }
 .fs-scell.good { background: #e3f1df; }
 .fs-scell.bad { background: #f8e1dd; }
 .fs-scell.five { background: #f7e9b5; }

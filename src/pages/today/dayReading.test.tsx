@@ -25,7 +25,7 @@ const BEFORE = new Date('2026-12-16T03:00:00Z')
 function steady(html: string) {
   const grade = /<div class="today-day">[\s\S]*?(<span class="agree-badge[\s\S]*?)<\/p>/.exec(html)?.[1]
   const bar = /<div class="gd-slots">[\s\S]*?<\/ul><\/div>/.exec(html)?.[0]
-  const luck = /<details class="today-luck"[^>]*><summary>[\s\S]*?<\/summary><p class="small">[\s\S]*?<\/p>([\s\S]*?)<p class="small"><a href="#read">/.exec(html)?.[1]
+  const luck = /<details class="today-luck"[^>]*><summary>[\s\S]*?<\/summary><p class="small">[\s\S]*?<\/p>([\s\S]*?)<p class="small"[^>]*><a href="#read">/.exec(html)?.[1]
   const arts = html.slice(html.indexOf('<div class="gd-culture">'), html.indexOf('<details class="today-details'))
   return { grade, bar, luck, arts }
 }
@@ -64,8 +64,9 @@ describe('a day read ahead', () => {
 
   it('says what the Today tab says on that day, in Thai', () => {
     const { today, ahead } = both('th')
-    const a = steady(today)
-    const b = steady(ahead)
+    // The folded reasons are in the page too, and say วันนั้น on another day.
+    const a = thatDay(steady(today))
+    const b = thatDay(steady(ahead))
     for (const part of ['grade', 'bar', 'luck', 'arts'] as const) {
       expect(a[part], part).toBeTruthy()
       expect(b[part], part).toBe(a[part])
@@ -83,6 +84,16 @@ describe('a day read ahead', () => {
     const th = html(<DayReading iso="2026-12-20" />, 'th')
     for (const t of ['ภาพรวมของวัน', 'เวลาของกรุงเทพฯ', 'สีมงคลและเลขมงคลของวันนั้น']) expect(th).toContain(t)
     for (const t of ['ภาพรวมวันนี้', 'ตอนนี้ในแต่ละศาสตร์', 'The day overall']) expect(th).not.toContain(t)
+  })
+
+  it('never calls another day today, in the verdict, the firm rules or an art (J54)', () => {
+    vi.setSystemTime(BEFORE)
+    // 28 December 2026 breaks a rule in several arts, whose words speak of "today".
+    for (const iso of ['2026-12-10', '2026-12-28']) {
+      const words = (lang: 'en' | 'th') => html(<DayReading iso={iso} />, lang).replace(/<[^>]*>/g, ' ')
+      expect(words('en')).not.toMatch(/\btoday\b/i)
+      expect(words('th')).not.toContain('วันนี้')
+    }
   })
 
   it('reads today as the Today tab does, "right now" included', () => {

@@ -36,6 +36,7 @@ import { SMALL_WORDS } from '../small/words.ts'
 import type { YMD } from '../../core/time/date.ts'
 import { monthYear, shortDate } from '../../i18n/dates.ts'
 import { yearsFor } from '../../i18n/yearText.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 /** Korea's New Year fortune book, with its 144 verses, fetched when it is opened. */
 const KoreanYearBook = lazy(() => import('../small/KoreanYearBook.tsx'))
@@ -153,7 +154,7 @@ function MonthCard({ m, months, lang, one, runs }: { m: YaMonth; months: YaMonth
   const nearest = nearestMonth(months, m, lang)
   const line = !one ? null : m.arts.length > 1 ? overallSentence(m.together.overall, lang) : m.arts[0]?.title
   return (
-    <details className={`card ya-month ya-${one ? m.tone : 'neutral'}`}>
+    <details className={`card ya-month ya-${one ? m.tone : 'neutral'}`} data-ask>
       <summary className="ya-month-head">
         <span className="ya-month-name">
           <b>{m.label}</b> {one && m.arts.length > 0 && <span className={`ya-tone ${m.tone}`}>{toneWord(m.tone)}</span>}
@@ -188,6 +189,7 @@ function MonthCard({ m, months, lang, one, runs }: { m: YaMonth; months: YaMonth
           </li>
         ))}
       </ul>
+      {m.arts.length > 0 && <AskAi title={m.label} />}
     </details>
   )
 }
@@ -278,7 +280,7 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
           </p>}
           {rated && <div className="ya-strip" aria-label={p.monthByMonth}>
             {ya.months.map((m) => (
-              <span key={m.label} className={`ya-cell ${m.tone}`} title={`${m.label}: ${toneWord(m.tone)}`}>
+              <span key={m.label} className={`ya-cell ${m.tone}`} data-ask-as="line" data-ask-say={`${m.label}: ${toneWord(m.tone)}`} title={`${m.label}: ${toneWord(m.tone)}`}>
                 {STRIP[lang][m.month - 1]}
               </span>
             ))}
@@ -328,12 +330,14 @@ function YearCard({ ya, one, arts, lang, onPrint }: { ya: YearAhead; one: boolea
           <b>{p.nextDate}</b> {shortDate(next.date, lang)} · {w.art[next.art]?.name ?? next.art}: {next.title}
         </p>
       )}
-      <div className="print-offer">
+      <div className="print-offer" data-no-ask>
         <button type="button" className="btn ya-print" onClick={onPrint}>
           {pick(PLANNER_WORDS, lang).printButton}
         </button>
         <span className="small muted">{lens.has('bazi') ? pick(PLANNER_WORDS, lang).printHelp : pick(PLANNER_WORDS, lang).printHelpShort}</span>
       </div>
+      {/* The whole page: the year, its months and its dates. */}
+      <AskAi title={p.yearAhead} />
     </div>
   )
 }
@@ -343,7 +347,7 @@ function ClashYearLink({ go }: { go?: (tab: string) => void }) {
   const w = pick(BIRTH_WORDS).fromYearAhead
   if (!go) return null
   return (
-    <p className="card ya-chong">
+    <p className="card ya-chong" data-no-ask>
       <span>{w.text}</span>{' '}
       <button type="button" className="btn secondary" onClick={() => go('chong')}>
         {w.button}
@@ -423,7 +427,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
 
   const shown = Object.entries(w.art).filter(([id]) => lens.has(id as ArtId)).filter(([id]) => id !== 'ziwei' || (person.timeKnown && person.ziwei))
   return (
-    <div className="calendar year-ahead">
+    <div className="calendar year-ahead" data-ask>
       <h2>{title}</h2>
       {/* Answer first (ROADMAP J18): the choices behind one button. */}
       <div className="ya-adjust-row">
@@ -481,8 +485,8 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
       {hasMonths && (
         <>
       <h3>{pick(W).monthByMonth}</h3>
-      <p className="small muted ya-tap">{pick(W).tapMonth}</p>
-      <div className="ya-months">
+      <p className="small muted ya-tap" data-no-ask>{pick(W).tapMonth}</p>
+      <div className="ya-months" data-ask-in={pick(W).yearAhead}>
         {ya.months.map((m, k) => (
           <MonthCard key={m.label} m={m} months={ya.months} lang={lang} one={one} runs={runs[k]} />
         ))}
@@ -492,7 +496,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
       {silent.length > 0 && hasMonths && <Silent arts={silent} timeKnown={person.timeKnown} lang={lang} />}
 
       {ya.events.length > 0 && (
-        <details className="card ya-dates">
+        <details className="card ya-dates" data-ask data-ask-in={pick(W).yearAhead}>
           <summary>
             <b>{pick(W).datesToNote}</b> <span className="small muted">({ya.events.length})</span>
           </summary>
@@ -505,6 +509,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
               </li>
             ))}
           </ul>
+          <AskAi title={pick(W).datesToNote} />
         </details>
       )}
       {one && hasMonths && <ToneKey />}

@@ -1,7 +1,7 @@
 
 ==================== Po (en) ====================
 
-<div class="calendar good-days today-page">
+<div class="calendar good-days today-page" data-ask="" data-ask-in="Tuesday 15 December 2026 · What for: Any important matter · times are for Bangkok">
 <h2>Today<!-- --> <span class="today-term">今日</span>
 </h2>
 <p class="today-when">
@@ -11,7 +11,7 @@
 <span class="small">What for: Any important matter</span>
 <button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
-<div class="today-now card grade-excellent">
+<div class="today-now card grade-excellent" data-ask="true">
 <div class="today-day">
 <div class="agree-head">
 <p class="agree-head-line">Today overall:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not good for home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
@@ -24,15 +24,19 @@
 <span class="small today-use">A good time to get on with it.</span>
 </div>
 <div class="today-best">This is a good stretch, until 15:59.</div>
-<div class="small today-ics">
+<div class="small today-ics" data-no-ask="true">
 <button class="btn secondary">Add today’s 2 good stretches to my calendar</button> <span class="muted">Downloads a calendar file (.ics) that a phone calendar can open.</span>
+</div>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Today overall">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
 </div>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
 <details class="today-why">
-<summary class="btn today-why-btn">
+<summary class="btn today-why-btn" data-no-ask="true">
 <span class="today-why-closed">Why?<!-- --> <span class="today-why-more">Every art, hour by hour</span>
 </span>
 <span class="today-why-open">Hide the details</span>
@@ -40,7 +44,7 @@
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
-<div class="agree-picker compact">
+<div class="agree-picker compact" data-no-ask="true">
 <label>
 <span>Which tradition do you follow most?</span> <select>
 <option value="" selected="">None: weigh them all the same</option>
@@ -54,7 +58,7 @@
 </div>
 <ul>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Work</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -67,7 +71,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Money</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -80,7 +84,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -93,7 +97,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Health</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -106,7 +110,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -120,7 +124,7 @@
 <span class="agree-row-firm small">⚠ <!-- -->A rule says no</span>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -133,7 +137,7 @@
 </button>
 </li>
 <li class="agree-row v-avoid">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
 <span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
@@ -350,11 +354,11 @@
 </ul>
 <p class="small muted">Numerology judges the whole day only, so it is left out of the hour-by-hour bar.</p>
 <h3>Each art through the day</h3>
-<p class="small muted">The bars rate each art’s hours for “Any important matter”. Tap Adjust at the top to rate them for something else. Each hour says what it is good for and why it got its rating.</p>
+<p class="small muted" data-no-ask="true">The bars rate each art’s hours for “Any important matter”. Tap Adjust at the top to rate them for something else. Each hour says what it is good for and why it got its rating.</p>
 <div class="gd-culture">
 <h4 class="gd-culture-name">East Asian<!-- --> <span class="today-term">中 · 한 · 日</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Almanac and Bazi</b> <span class="today-term">擇日</span> <span class="grade fair">Mixed</span>
 </div>
@@ -505,9 +509,30 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Almanac and Bazi">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks. Each block is rated by the Chinese almanac&#x27;s lucky and unlucky hours and by your birth chart.<span class="gd-term">時辰, 黃道 and 黑道 hours</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term">二十八宿 尾</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>An unlucky day in the Chinese almanac.<span class="gd-term">黑道 Black Path, 朱雀 Red Bird</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>Today is a weak day in the almanac’s 12-day cycle: poor for new starts.<span class="gd-term">建除 闭 Close</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Japanese</b> <span class="today-term">六曜 九星</span> <span class="grade excellent">Very good</span>
 </div>
@@ -658,9 +683,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Japanese">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle.<span class="gd-term">刻, 六曜 大安 Great peace</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The luckiest day of the six-day cycle: good for everything.<span class="gd-term">大安 Great peace</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>What starts today grows many times over (debts too, so don’t borrow).<span class="gd-term">一粒万倍日 One grain, ten-thousandfold</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Korean</b> <span class="today-term">택일</span> <span class="grade fair">Mixed</span>
 </div>
@@ -809,9 +852,24 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Korean">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks by local sun time, so each starts 20 minutes after the odd hour on the clock here. Each block is rated by the lucky and unlucky hours, the day&#x27;s helper hour and clashes with the day and your chart.<span class="gd-term">시, 황도시 and 흑도시, 귀인시</span>
+</p>
+<ul>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>A “closing” day in the Korean almanac’s 12-day cycle (avoid openings, travel and starting treatment).<span class="gd-term">12직 폐 閉 (Close)</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Feng shui</b> <span class="today-term">玄空飛星</span> <span class="grade fair">Mixed</span>
 </div>
@@ -960,9 +1018,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Feng shui">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks, each with its own star. Each block is rated by what its star means for this, by whether the hour clashes with the day and by any clash with your birth year.<span class="gd-term">時家紫白 hourly flying stars</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The day’s star is one of the three lucky white stars: good for most things.<span class="gd-term">day star 一白 One White</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>A “closing” day in the almanac’s 12-day cycle: poor for new starts.<span class="gd-term">闭 Close day</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Zi Wei</b> <span class="today-term">紫微</span> <span class="grade good">Good</span>
 </div>
@@ -1113,13 +1189,28 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Zi Wei">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the self part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there.<span class="gd-term">流時, 化祿 化權 化科 化忌 · 命宮</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>A good day for you in general.<span class="gd-term">the day&#x27;s 化祿 (gain) lands on 破軍 in the day&#x27;s own palace; the day&#x27;s 化忌 (obstacle) on 貪狼 presses on the day&#x27;s palace; helpful stars (天魁) sit in the day&#x27;s palace</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <div class="gd-culture">
 <h4 class="gd-culture-name">Indian and Thai<!-- --> <span class="today-term">भा · ไทย</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Thai</b> <span class="today-term">ฤกษ์</span> <span class="grade good">Good</span>
 </div>
@@ -1300,9 +1391,30 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Thai">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it.<span class="gd-term">ยามอัฐกาล, ทักษา, ฤกษ์</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Tuesday brings you luck, money, charm and blessings, which helps with this.<span class="gd-term">วันศรี, ทักษา</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The Moon this morning suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Indian</b> <span class="today-term">मुहूर्त</span> <span class="grade good">Good</span>
 </div>
@@ -1485,13 +1597,43 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Indian">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Sunrise at 06:33.<span class="gd-term">panchang: Shukla Shashthi, Dhanishtha, Harshana yoga, Kaulava karana</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The Moon is in a moving star group, which suits this in the old books.<span class="gd-term">Dhanishtha nakshatra, movable (Chara)</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The Moon moves into the next star group at 13:23.<span class="gd-term">Shatabhisha nakshatra</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Today&#x27;s star is good for you, counted from your birth star: favours gains and good news.<span class="gd-term">Tara Bala: Sampat (wealth) from Rohini</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The Moon is strong for you today.<span class="gd-term">Chandra Bala: 10th from your Moon</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>Tuesday is a harsh weekday for happy starts.<span class="gd-term">Mars, malefic</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <div class="gd-culture">
 <h4 class="gd-culture-name">Western<!-- --> <span class="today-term">☉ · 1–9</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Western</b> <span class="today-term">☉ ☽</span> <span class="grade fair">Mixed</span>
 </div>
@@ -1768,15 +1910,50 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Western">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle.<span class="gd-term">planetary hours, Moon void of course</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The Moon is waxing (37% of the way to full): good for things that should grow.</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Today Saturn works well with your birth Moon: a helpful day for you.<span class="gd-term">transiting Saturn sextile natal Moon</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>Don&#x27;t start anything 05:39–11:36: the Moon is idle then.<span class="gd-term">Moon void of course</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Numerology</b> <span class="today-term">1–9</span> <span class="grade fair">Mixed</span>
 </div>
 <div class="small">An ordinary day for “Any important matter”: fine for everyday things.</div>
 <p class="small muted gd-noslots">This art reads the whole day, not single hours.</p>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Numerology">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Numerology rates whole days, not hours: the day&#x27;s numbers hold from midnight to midnight.<span class="gd-term">Personal and Universal Day</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Everyone&#x27;s number for the day, 1: starting things, applying, launching, taking the lead, working alone. The best number for this.<span class="gd-term">Universal Day</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <p class="small muted">Each art rates the hours in its own way. Treat it as a tradition to think about, not a promise of how things will go.</p>
@@ -1785,7 +1962,7 @@
 <p class="today-term">The twelve double hours in Chinese and Korean, the Thai ยามอัฐกาล watches, Indian muhurta periods and Rahu Kalam, Western planetary hours, Japanese 六曜 time windows and Zi Wei 流時.</p>
 </details>
 </details>
-<details class="today-luck">
+<details class="today-luck" data-ask="true">
 <summary>
 <h3>Lucky colours and numbers today</h3>
 </summary>
@@ -1990,15 +2167,23 @@
 </table>
 <p class="small muted">Number colours are a modern custom and vary between books.</p>
 </section>
-<p class="small">
+<p class="small" data-no-ask="true">
 <a href="#read">See your lifelong lucky colours under Me</a>
 </p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Lucky colours and numbers today">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Today: Tuesday 15 December 2026">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </div>
 
 ==================== Po (th) ====================
 
-<div class="calendar good-days today-page">
+<div class="calendar good-days today-page" data-ask="" data-ask-in="วันอังคารที่ 15 ธันวาคม 2569 · ดูวันสำหรับ: เรื่องสำคัญ · เวลาของกรุงเทพฯ">
 <h2>วันนี้<!-- --> <span class="today-term">今日</span>
 </h2>
 <p class="today-when">
@@ -2008,7 +2193,7 @@
 <span class="small">ดูวันสำหรับ: เรื่องสำคัญ</span>
 <button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
-<div class="today-now card grade-excellent">
+<div class="today-now card grade-excellent" data-ask="true">
 <div class="today-day">
 <div class="agree-head">
 <p class="agree-head-line">ภาพรวมวันนี้:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not good for home and family.</span> <span class="small muted">3 of 5 traditions agree.</span>
@@ -2021,15 +2206,19 @@
 <span class="small today-use">ช่วงนี้เหมาะจะลงมือ</span>
 </div>
 <div class="today-best">ตอนนี้อยู่ในช่วงดี ไปจนถึง 15:59 น.</div>
-<div class="small today-ics">
+<div class="small today-ics" data-no-ask="true">
 <button class="btn secondary">เพิ่มช่วงดี 2 ช่วงของวันนี้ลงปฏิทิน</button> <span class="muted">ดาวน์โหลดไฟล์ปฏิทิน (.ics) ที่เปิดในปฏิทินมือถือได้</span>
+</div>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ภาพรวมวันนี้">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
 </div>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
 <details class="today-why">
-<summary class="btn today-why-btn">
+<summary class="btn today-why-btn" data-no-ask="true">
 <span class="today-why-closed">ทำไม<!-- --> <span class="today-why-more">ดูทุกศาสตร์ทีละชั่วโมง</span>
 </span>
 <span class="today-why-open">ซ่อนรายละเอียด</span>
@@ -2037,7 +2226,7 @@
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
-<div class="agree-picker compact">
+<div class="agree-picker compact" data-no-ask="true">
 <label>
 <span>Which tradition do you follow most?</span> <select>
 <option value="" selected="">None: weigh them all the same</option>
@@ -2051,7 +2240,7 @@
 </div>
 <ul>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Work</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -2064,7 +2253,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Money</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -2077,7 +2266,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -2090,7 +2279,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Health</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -2103,7 +2292,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -2117,7 +2306,7 @@
 <span class="agree-row-firm small">⚠ <!-- -->A rule says no</span>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -2130,7 +2319,7 @@
 </button>
 </li>
 <li class="agree-row v-avoid">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
 <span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
@@ -2347,11 +2536,11 @@
 </ul>
 <p class="small muted">เลขศาสตร์ ดูทั้งวันอย่างเดียว จึงไม่อยู่ในแถบนี้</p>
 <h3>แต่ละศาสตร์ทั้งวัน</h3>
-<p class="small muted">แถบสีบอกว่าแต่ละช่วงดีแค่ไหนสำหรับ “เรื่องสำคัญ” อยากดูเรื่องอื่น กด “เปลี่ยนตัวเลือก” ด้านบน</p>
+<p class="small muted" data-no-ask="true">แถบสีบอกว่าแต่ละช่วงดีแค่ไหนสำหรับ “เรื่องสำคัญ” อยากดูเรื่องอื่น กด “เปลี่ยนตัวเลือก” ด้านบน</p>
 <div class="gd-culture">
 <h4 class="gd-culture-name">เอเชียตะวันออก<!-- --> <span class="today-term">中 · 한 · 日</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ปฏิทินจีนและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -2502,9 +2691,30 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ปฏิทินจีนและดวงจีน">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks. Each block is rated by the Chinese almanac&#x27;s lucky and unlucky hours and by your birth chart.<span class="gd-term">時辰, 黃道 and 黑道 hours</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term">二十八宿 尾</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>An unlucky day in the Chinese almanac.<span class="gd-term">黑道 Black Path, 朱雀 Red Bird</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>Today is a weak day in the almanac’s 12-day cycle: poor for new starts.<span class="gd-term">建除 闭 Close</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ญี่ปุ่น</b> <span class="today-term">六曜 九星</span> <span class="grade excellent">ดีมาก</span>
 </div>
@@ -2655,9 +2865,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ญี่ปุ่น">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle.<span class="gd-term">刻, 六曜 大安 Great peace</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The luckiest day of the six-day cycle: good for everything.<span class="gd-term">大安 Great peace</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>What starts today grows many times over (debts too, so don’t borrow).<span class="gd-term">一粒万倍日 One grain, ten-thousandfold</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>เกาหลี</b> <span class="today-term">택일</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -2806,9 +3034,24 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: เกาหลี">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks by local sun time, so each starts 20 minutes after the odd hour on the clock here. Each block is rated by the lucky and unlucky hours, the day&#x27;s helper hour and clashes with the day and your chart.<span class="gd-term">시, 황도시 and 흑도시, 귀인시</span>
+</p>
+<ul>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>A “closing” day in the Korean almanac’s 12-day cycle (avoid openings, travel and starting treatment).<span class="gd-term">12직 폐 閉 (Close)</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ฮวงจุ้ย</b> <span class="today-term">玄空飛星</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -2957,9 +3200,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ฮวงจุ้ย">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks, each with its own star. Each block is rated by what its star means for this, by whether the hour clashes with the day and by any clash with your birth year.<span class="gd-term">時家紫白 hourly flying stars</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The day’s star is one of the three lucky white stars: good for most things.<span class="gd-term">day star 一白 One White</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>A “closing” day in the almanac’s 12-day cycle: poor for new starts.<span class="gd-term">闭 Close day</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>จื่อเวย</b> <span class="today-term">紫微</span> <span class="grade good">ดี</span>
 </div>
@@ -3110,13 +3371,28 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: จื่อเวย">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the self part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there.<span class="gd-term">流時, 化祿 化權 化科 化忌 · 命宮</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>A good day for you in general.<span class="gd-term">the day&#x27;s 化祿 (gain) lands on 破軍 in the day&#x27;s own palace; the day&#x27;s 化忌 (obstacle) on 貪狼 presses on the day&#x27;s palace; helpful stars (天魁) sit in the day&#x27;s palace</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <div class="gd-culture">
 <h4 class="gd-culture-name">อินเดียและไทย<!-- --> <span class="today-term">भा · ไทย</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ไทย</b> <span class="today-term">ฤกษ์</span> <span class="grade good">ดี</span>
 </div>
@@ -3297,9 +3573,30 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ไทย">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it.<span class="gd-term">ยามอัฐกาล, ทักษา, ฤกษ์</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Tuesday brings you luck, money, charm and blessings, which helps with this.<span class="gd-term">วันศรี, ทักษา</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The Moon this morning suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>อินเดีย</b> <span class="today-term">मुहूर्त</span> <span class="grade good">ดี</span>
 </div>
@@ -3482,13 +3779,43 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: อินเดีย">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Sunrise at 06:33.<span class="gd-term">panchang: Shukla Shashthi, Dhanishtha, Harshana yoga, Kaulava karana</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The Moon is in a moving star group, which suits this in the old books.<span class="gd-term">Dhanishtha nakshatra, movable (Chara)</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The Moon moves into the next star group at 13:23.<span class="gd-term">Shatabhisha nakshatra</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Today&#x27;s star is good for you, counted from your birth star: favours gains and good news.<span class="gd-term">Tara Bala: Sampat (wealth) from Rohini</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The Moon is strong for you today.<span class="gd-term">Chandra Bala: 10th from your Moon</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>Tuesday is a harsh weekday for happy starts.<span class="gd-term">Mars, malefic</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <div class="gd-culture">
 <h4 class="gd-culture-name">ตะวันตก<!-- --> <span class="today-term">☉ · 1–9</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ตะวันตก</b> <span class="today-term">☉ ☽</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -3765,15 +4092,50 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ตะวันตก">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle.<span class="gd-term">planetary hours, Moon void of course</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The Moon is waxing (37% of the way to full): good for things that should grow.</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Today Saturn works well with your birth Moon: a helpful day for you.<span class="gd-term">transiting Saturn sextile natal Moon</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>Don&#x27;t start anything 05:39–11:36: the Moon is idle then.<span class="gd-term">Moon void of course</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>เลขศาสตร์</b> <span class="today-term">1–9</span> <span class="grade fair">กลางๆ</span>
 </div>
 <div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <p class="small muted gd-noslots">ศาสตร์นี้ดูทั้งวัน ไม่แยกเป็นชั่วโมง</p>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: เลขศาสตร์">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Numerology rates whole days, not hours: the day&#x27;s numbers hold from midnight to midnight.<span class="gd-term">Personal and Universal Day</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Everyone&#x27;s number for the day, 1: starting things, applying, launching, taking the lead, working alone. The best number for this.<span class="gd-term">Universal Day</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <p class="small muted">แต่ละศาสตร์มีวิธีให้คะแนนของตัวเอง เป็นความเชื่อส่วนบุคคล โปรดใช้วิจารณญาณ</p>
@@ -3782,7 +4144,7 @@
 <p class="today-term">จีนและเกาหลีแบ่งวันเป็น 12 ยาม ไทยใช้ยามอัฐกาล อินเดียใช้มุหูรตะและราหูกาล ตะวันตกใช้ชั่วโมงดาว ญี่ปุ่นใช้ช่วงเวลาของ 六曜 และจื่อเวยใช้ 流時</p>
 </details>
 </details>
-<details class="today-luck">
+<details class="today-luck" data-ask="true">
 <summary>
 <h3>สีมงคลและเลขมงคลวันนี้</h3>
 </summary>
@@ -3987,15 +4349,23 @@
 </table>
 <p class="small muted">สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
-<p class="small">
+<p class="small" data-no-ask="true">
 <a href="#read">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
 </p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: สีมงคลและเลขมงคลวันนี้">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: วันนี้: วันอังคารที่ 15 ธันวาคม 2569">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </div>
 
 ==================== London 1987 (en) ====================
 
-<div class="calendar good-days today-page">
+<div class="calendar good-days today-page" data-ask="" data-ask-in="Tuesday 15 December 2026 · What for: Any important matter · times are for Bangkok">
 <h2>Today<!-- --> <span class="today-term">今日</span>
 </h2>
 <p class="today-when">
@@ -4005,7 +4375,7 @@
 <span class="small">What for: Any important matter</span>
 <button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">Adjust</button>
 </div>
-<div class="today-now card grade-excellent">
+<div class="today-now card grade-excellent" data-ask="true">
 <div class="today-day">
 <div class="agree-head">
 <p class="agree-head-line">Today overall:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not good for home and family.</span> <span class="small muted">2 of 5 traditions agree.</span>
@@ -4018,15 +4388,19 @@
 <span class="small today-use">A good time to get on with it.</span>
 </div>
 <div class="today-best">This is a good stretch, until 13:09.</div>
-<div class="small today-ics">
+<div class="small today-ics" data-no-ask="true">
 <button class="btn secondary">Add today’s 4 good stretches to my calendar</button> <span class="muted">Downloads a calendar file (.ics) that a phone calendar can open.</span>
+</div>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Today overall">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
 </div>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
 <details class="today-why">
-<summary class="btn today-why-btn">
+<summary class="btn today-why-btn" data-no-ask="true">
 <span class="today-why-closed">Why?<!-- --> <span class="today-why-more">Every art, hour by hour</span>
 </span>
 <span class="today-why-open">Hide the details</span>
@@ -4034,7 +4408,7 @@
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
-<div class="agree-picker compact">
+<div class="agree-picker compact" data-no-ask="true">
 <label>
 <span>Which tradition do you follow most?</span> <select>
 <option value="" selected="">None: weigh them all the same</option>
@@ -4048,7 +4422,7 @@
 </div>
 <ul>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Work</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -4061,7 +4435,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Money</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -4074,7 +4448,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -4087,7 +4461,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Health</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -4100,7 +4474,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -4113,7 +4487,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -4126,7 +4500,7 @@
 </button>
 </li>
 <li class="agree-row v-avoid">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
 <span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
@@ -4373,11 +4747,11 @@
 </ul>
 <p class="small muted">Numerology judges the whole day only, so it is left out of the hour-by-hour bar.</p>
 <h3>Each art through the day</h3>
-<p class="small muted">The bars rate each art’s hours for “Any important matter”. Tap Adjust at the top to rate them for something else. Each hour says what it is good for and why it got its rating.</p>
+<p class="small muted" data-no-ask="true">The bars rate each art’s hours for “Any important matter”. Tap Adjust at the top to rate them for something else. Each hour says what it is good for and why it got its rating.</p>
 <div class="gd-culture">
 <h4 class="gd-culture-name">East Asian<!-- --> <span class="today-term">中 · 한 · 日</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Almanac and Bazi</b> <span class="today-term">擇日</span> <span class="grade avoid">Needs care</span>
 </div>
@@ -4528,9 +4902,33 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Almanac and Bazi">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks. Each block is rated by the Chinese almanac&#x27;s lucky and unlucky hours and by your birth chart.<span class="gd-term">時辰, 黃道 and 黑道 hours</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term">二十八宿 尾</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>An unlucky day in the Chinese almanac.<span class="gd-term">黑道 Black Path, 朱雀 Red Bird</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>Today is a weak day in the almanac’s 12-day cycle: poor for new starts.<span class="gd-term">建除 闭 Close</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>Today does not sit well with your birth chart: the day&#x27;s water element works against you, the day&#x27;s water element works against you.<span class="gd-term">day stem · day branch</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Japanese</b> <span class="today-term">六曜 九星</span> <span class="grade excellent">Very good</span>
 </div>
@@ -4681,9 +5079,30 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Japanese">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle.<span class="gd-term">刻, 六曜 大安 Great peace</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The luckiest day of the six-day cycle: good for everything.<span class="gd-term">大安 Great peace</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>What starts today grows many times over (debts too, so don’t borrow).<span class="gd-term">一粒万倍日 One grain, ten-thousandfold</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The day&#x27;s energy supports you.<span class="gd-term">day star 一白水星, your main star 四緑木星 (九星 Nine Star Ki)</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Korean</b> <span class="today-term">택일</span> <span class="grade fair">Mixed</span>
 </div>
@@ -4832,9 +5251,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Korean">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks by local sun time, so each starts 20 minutes after the odd hour on the clock here. Each block is rated by the lucky and unlucky hours, the day&#x27;s helper hour and clashes with the day and your chart.<span class="gd-term">시, 황도시 and 흑도시, 귀인시</span>
+</p>
+<ul>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>A “closing” day in the Korean almanac’s 12-day cycle (avoid openings, travel and starting treatment).<span class="gd-term">12직 폐 閉 (Close)</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>You are in your three careful years: keep big starts modest and well prepared.<span class="gd-term">삼재, 눌삼재</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Feng shui</b> <span class="today-term">玄空飛星</span> <span class="grade fair">Mixed</span>
 </div>
@@ -4983,9 +5420,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Feng shui">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks, each with its own star. Each block is rated by what its star means for this, by whether the hour clashes with the day and by any clash with your birth year.<span class="gd-term">時家紫白 hourly flying stars</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The day’s star is one of the three lucky white stars: good for most things.<span class="gd-term">day star 一白 One White</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>A “closing” day in the almanac’s 12-day cycle: poor for new starts.<span class="gd-term">闭 Close day</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Zi Wei</b> <span class="today-term">紫微</span> <span class="grade fair">Mixed</span>
 </div>
@@ -5136,13 +5591,28 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Zi Wei">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the self part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there.<span class="gd-term">流時, 化祿 化權 化科 化忌 · 命宮</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>An ordinary day. It falls on the peace of mind part of your chart.<span class="gd-term">福德宮 · 流日 · 化科 (recognition) on 太陰 sits in the day&#x27;s palace</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <div class="gd-culture">
 <h4 class="gd-culture-name">Indian and Thai<!-- --> <span class="today-term">भा · ไทย</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Thai</b> <span class="today-term">ฤกษ์</span> <span class="grade fair">Mixed</span>
 </div>
@@ -5323,9 +5793,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Thai">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it.<span class="gd-term">ยามอัฐกาล, ทักษา, ฤกษ์</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The Moon this morning suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Indian</b> <span class="today-term">मुहूर्त</span> <span class="grade fair">Mixed</span>
 </div>
@@ -5508,13 +5996,43 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Indian">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Sunrise at 06:33.<span class="gd-term">panchang: Shukla Shashthi, Dhanishtha, Harshana yoga, Kaulava karana</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The Moon is in a moving star group, which suits this in the old books.<span class="gd-term">Dhanishtha nakshatra, movable (Chara)</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The Moon moves into the next star group at 13:23.<span class="gd-term">Shatabhisha nakshatra</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Today&#x27;s star is good for you, counted from your birth star: efforts succeed.<span class="gd-term">Tara Bala: Sadhana (achievement) from Revati</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>Tuesday is a harsh weekday for happy starts.<span class="gd-term">Mars, malefic</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>The Moon is weak for you today.<span class="gd-term">Chandra Bala: 12th from your Moon</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <div class="gd-culture">
 <h4 class="gd-culture-name">Western<!-- --> <span class="today-term">☉ · 1–9</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Western</b> <span class="today-term">☉ ☽</span> <span class="grade fair">Mixed</span>
 </div>
@@ -5791,15 +6309,56 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Western">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle.<span class="gd-term">planetary hours, Moon void of course</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>The Moon is waxing (37% of the way to full): good for things that should grow.</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Today Saturn works well with your birth rising sign: a helpful day for you.<span class="gd-term">transiting Saturn trine natal Ascendant</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>Don&#x27;t start anything 05:39–11:36: the Moon is idle then.<span class="gd-term">Moon void of course</span>
+</li>
+<li class="tension">
+<span class="ask-lead">Needs care<!-- -->: </span>Today Venus rubs a little against your birth rising sign.<span class="gd-term">transiting Venus square natal Ascendant</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>Numerology</b> <span class="today-term">1–9</span> <span class="grade good">Good</span>
 </div>
 <div class="small">A good day for “Any important matter”.</div>
 <p class="small muted gd-noslots">This art reads the whole day, not single hours.</p>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">Why this rating?</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Numerology">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Numerology rates whole days, not hours: the day&#x27;s numbers hold from midnight to midnight.<span class="gd-term">Personal and Universal Day</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Your number for the day, 6: home, family, caring, beauty, fixing relationships, hosting.<span class="gd-term">Personal Day</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">Good<!-- -->: </span>Everyone&#x27;s number for the day, 1: starting things, applying, launching, taking the lead, working alone. The best number for this.<span class="gd-term">Universal Day</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <p class="small muted">Each art rates the hours in its own way. Treat it as a tradition to think about, not a promise of how things will go.</p>
@@ -5808,7 +6367,7 @@
 <p class="today-term">The twelve double hours in Chinese and Korean, the Thai ยามอัฐกาล watches, Indian muhurta periods and Rahu Kalam, Western planetary hours, Japanese 六曜 time windows and Zi Wei 流時.</p>
 </details>
 </details>
-<details class="today-luck">
+<details class="today-luck" data-ask="true">
 <summary>
 <h3>Lucky colours and numbers today</h3>
 </summary>
@@ -6010,15 +6569,23 @@
 </table>
 <p class="small muted">Number colours are a modern custom and vary between books.</p>
 </section>
-<p class="small">
+<p class="small" data-no-ask="true">
 <a href="#read">See your lifelong lucky colours under Me</a>
 </p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Lucky colours and numbers today">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: Today: Tuesday 15 December 2026">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </div>
 
 ==================== London 1987 (th) ====================
 
-<div class="calendar good-days today-page">
+<div class="calendar good-days today-page" data-ask="" data-ask-in="วันอังคารที่ 15 ธันวาคม 2569 · ดูวันสำหรับ: เรื่องสำคัญ · เวลาของกรุงเทพฯ">
 <h2>วันนี้<!-- --> <span class="today-term">今日</span>
 </h2>
 <p class="today-when">
@@ -6028,7 +6595,7 @@
 <span class="small">ดูวันสำหรับ: เรื่องสำคัญ</span>
 <button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
-<div class="today-now card grade-excellent">
+<div class="today-now card grade-excellent" data-ask="true">
 <div class="today-day">
 <div class="agree-head">
 <p class="agree-head-line">ภาพรวมวันนี้:<!-- --> <span class="agree-badge veryGood">Very good</span> <span class="agree-sentence">Good for work, money, love, health, travel and study; not good for home and family.</span> <span class="small muted">2 of 5 traditions agree.</span>
@@ -6041,15 +6608,19 @@
 <span class="small today-use">ช่วงนี้เหมาะจะลงมือ</span>
 </div>
 <div class="today-best">ตอนนี้อยู่ในช่วงดี ไปจนถึง 13:09 น.</div>
-<div class="small today-ics">
+<div class="small today-ics" data-no-ask="true">
 <button class="btn secondary">เพิ่มช่วงดี 4 ช่วงของวันนี้ลงปฏิทิน</button> <span class="muted">ดาวน์โหลดไฟล์ปฏิทิน (.ics) ที่เปิดในปฏิทินมือถือได้</span>
+</div>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ภาพรวมวันนี้">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
 </div>
 <p class="pic-open">
 <button type="button" class="btn secondary">🖼️ <!-- -->Share as a picture</button>
 </p>
 <details class="today-why">
-<summary class="btn today-why-btn">
+<summary class="btn today-why-btn" data-no-ask="true">
 <span class="today-why-closed">ทำไม<!-- --> <span class="today-why-more">ดูทุกศาสตร์ทีละชั่วโมง</span>
 </span>
 <span class="today-why-open">ซ่อนรายละเอียด</span>
@@ -6057,7 +6628,7 @@
 <section class="agree-rows" aria-label="Where they agree, where they differ">
 <h4>Where they agree, where they differ</h4>
 <p class="small muted">👍 says yes, 👎 says no, — neither. Tap a row to see each tradition and each art.</p>
-<div class="agree-picker compact">
+<div class="agree-picker compact" data-no-ask="true">
 <label>
 <span>Which tradition do you follow most?</span> <select>
 <option value="" selected="">None: weigh them all the same</option>
@@ -6071,7 +6642,7 @@
 </div>
 <ul>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Work</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -6084,7 +6655,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Money</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -6097,7 +6668,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Love</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -6110,7 +6681,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Health</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -6123,7 +6694,7 @@
 </button>
 </li>
 <li class="agree-row v-good">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Travel</span>
 <span class="agree-badge good">Good</span>
 <span class="agree-marks small">
@@ -6136,7 +6707,7 @@
 </button>
 </li>
 <li class="agree-row v-veryGood">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Study</span>
 <span class="agree-badge veryGood">Very good</span>
 <span class="agree-marks small">
@@ -6149,7 +6720,7 @@
 </button>
 </li>
 <li class="agree-row v-avoid">
-<button class="agree-row-head" aria-expanded="false">
+<button class="agree-row-head" data-ask-keep="true" aria-expanded="false">
 <span class="agree-row-label">Home and family</span>
 <span class="agree-badge avoid">Needs care</span>
 <span class="agree-marks small">
@@ -6396,11 +6967,11 @@
 </ul>
 <p class="small muted">เลขศาสตร์ ดูทั้งวันอย่างเดียว จึงไม่อยู่ในแถบนี้</p>
 <h3>แต่ละศาสตร์ทั้งวัน</h3>
-<p class="small muted">แถบสีบอกว่าแต่ละช่วงดีแค่ไหนสำหรับ “เรื่องสำคัญ” อยากดูเรื่องอื่น กด “เปลี่ยนตัวเลือก” ด้านบน</p>
+<p class="small muted" data-no-ask="true">แถบสีบอกว่าแต่ละช่วงดีแค่ไหนสำหรับ “เรื่องสำคัญ” อยากดูเรื่องอื่น กด “เปลี่ยนตัวเลือก” ด้านบน</p>
 <div class="gd-culture">
 <h4 class="gd-culture-name">เอเชียตะวันออก<!-- --> <span class="today-term">中 · 한 · 日</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ปฏิทินจีนและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade avoid">ต้องระวัง</span>
 </div>
@@ -6551,9 +7122,33 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ปฏิทินจีนและดวงจีน">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks. Each block is rated by the Chinese almanac&#x27;s lucky and unlucky hours and by your birth chart.<span class="gd-term">時辰, 黃道 and 黑道 hours</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The star group that rules today is a lucky one.<span class="gd-term">二十八宿 尾</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>An unlucky day in the Chinese almanac.<span class="gd-term">黑道 Black Path, 朱雀 Red Bird</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>Today is a weak day in the almanac’s 12-day cycle: poor for new starts.<span class="gd-term">建除 闭 Close</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>Today does not sit well with your birth chart: the day&#x27;s water element works against you, the day&#x27;s water element works against you.<span class="gd-term">day stem · day branch</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ญี่ปุ่น</b> <span class="today-term">六曜 九星</span> <span class="grade excellent">ดีมาก</span>
 </div>
@@ -6704,9 +7299,30 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ญี่ปุ่น">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle.<span class="gd-term">刻, 六曜 大安 Great peace</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The luckiest day of the six-day cycle: good for everything.<span class="gd-term">大安 Great peace</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>What starts today grows many times over (debts too, so don’t borrow).<span class="gd-term">一粒万倍日 One grain, ten-thousandfold</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The day&#x27;s energy supports you.<span class="gd-term">day star 一白水星, your main star 四緑木星 (九星 Nine Star Ki)</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>เกาหลี</b> <span class="today-term">택일</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -6855,9 +7471,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: เกาหลี">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks by local sun time, so each starts 20 minutes after the odd hour on the clock here. Each block is rated by the lucky and unlucky hours, the day&#x27;s helper hour and clashes with the day and your chart.<span class="gd-term">시, 황도시 and 흑도시, 귀인시</span>
+</p>
+<ul>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>A “closing” day in the Korean almanac’s 12-day cycle (avoid openings, travel and starting treatment).<span class="gd-term">12직 폐 閉 (Close)</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>You are in your three careful years: keep big starts modest and well prepared.<span class="gd-term">삼재, 눌삼재</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ฮวงจุ้ย</b> <span class="today-term">玄空飛星</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -7006,9 +7640,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ฮวงจุ้ย">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks, each with its own star. Each block is rated by what its star means for this, by whether the hour clashes with the day and by any clash with your birth year.<span class="gd-term">時家紫白 hourly flying stars</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The day’s star is one of the three lucky white stars: good for most things.<span class="gd-term">day star 一白 One White</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>A “closing” day in the almanac’s 12-day cycle: poor for new starts.<span class="gd-term">闭 Close day</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>จื่อเวย</b> <span class="today-term">紫微</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -7159,13 +7811,28 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: จื่อเวย">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the self part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there.<span class="gd-term">流時, 化祿 化權 化科 化忌 · 命宮</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>An ordinary day. It falls on the peace of mind part of your chart.<span class="gd-term">福德宮 · 流日 · 化科 (recognition) on 太陰 sits in the day&#x27;s palace</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <div class="gd-culture">
 <h4 class="gd-culture-name">อินเดียและไทย<!-- --> <span class="today-term">भा · ไทย</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ไทย</b> <span class="today-term">ฤกษ์</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -7346,9 +8013,27 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ไทย">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it.<span class="gd-term">ยามอัฐกาล, ทักษา, ฤกษ์</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The Moon this morning suits this: charm, beauty, arts and the favour of women.<span class="gd-term">เทวีฤกษ์</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>An unlucky day of the lunar month.<span class="gd-term">ดิถี วินาศ</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>อินเดีย</b> <span class="today-term">मुहूर्त</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -7531,13 +8216,43 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: อินเดีย">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before.<span class="gd-term">choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Sunrise at 06:33.<span class="gd-term">panchang: Shukla Shashthi, Dhanishtha, Harshana yoga, Kaulava karana</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The Moon is in a moving star group, which suits this in the old books.<span class="gd-term">Dhanishtha nakshatra, movable (Chara)</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The Moon moves into the next star group at 13:23.<span class="gd-term">Shatabhisha nakshatra</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Today&#x27;s star is good for you, counted from your birth star: efforts succeed.<span class="gd-term">Tara Bala: Sadhana (achievement) from Revati</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>Tuesday is a harsh weekday for happy starts.<span class="gd-term">Mars, malefic</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>The Moon is weak for you today.<span class="gd-term">Chandra Bala: 12th from your Moon</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <div class="gd-culture">
 <h4 class="gd-culture-name">ตะวันตก<!-- --> <span class="today-term">☉ · 1–9</span>
 </h4>
-<div class="gd-art">
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>ตะวันตก</b> <span class="today-term">☉ ☽</span> <span class="grade fair">กลางๆ</span>
 </div>
@@ -7814,15 +8529,56 @@
 </li>
 </ul>
 </div>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: ตะวันตก">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
 </div>
-<div class="gd-art">
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle.<span class="gd-term">planetary hours, Moon void of course</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>The Moon is waxing (37% of the way to full): good for things that should grow.</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Today Saturn works well with your birth rising sign: a helpful day for you.<span class="gd-term">transiting Saturn trine natal Ascendant</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>Don&#x27;t start anything 05:39–11:36: the Moon is idle then.<span class="gd-term">Moon void of course</span>
+</li>
+<li class="tension">
+<span class="ask-lead">ต้องระวัง<!-- -->: </span>Today Venus rubs a little against your birth rising sign.<span class="gd-term">transiting Venus square natal Ascendant</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="gd-art" data-ask="true">
 <div class="gd-art-head">
 <b>เลขศาสตร์</b> <span class="today-term">1–9</span> <span class="grade good">ดี</span>
 </div>
 <div class="small">วันนี้ดีสำหรับเรื่องสำคัญ</div>
 <p class="small muted gd-noslots">ศาสตร์นี้ดูทั้งวัน ไม่แยกเป็นชั่วโมง</p>
+<div class="ask-row">
 <button class="link-btn small" aria-expanded="false">ทำไมได้คะแนนนี้</button>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: เลขศาสตร์">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
+</div>
+<div class="small" hidden="" data-ask-keep="true">
+<p>Numerology rates whole days, not hours: the day&#x27;s numbers hold from midnight to midnight.<span class="gd-term">Personal and Universal Day</span>
+</p>
+<ul>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Your number for the day, 6: home, family, caring, beauty, fixing relationships, hosting.<span class="gd-term">Personal Day</span>
+</li>
+<li class="harmony">
+<span class="ask-lead">ดี<!-- -->: </span>Everyone&#x27;s number for the day, 1: starting things, applying, launching, taking the lead, working alone. The best number for this.<span class="gd-term">Universal Day</span>
+</li>
+</ul>
+</div>
 </div>
 </div>
 <p class="small muted">แต่ละศาสตร์มีวิธีให้คะแนนของตัวเอง เป็นความเชื่อส่วนบุคคล โปรดใช้วิจารณญาณ</p>
@@ -7831,7 +8587,7 @@
 <p class="today-term">จีนและเกาหลีแบ่งวันเป็น 12 ยาม ไทยใช้ยามอัฐกาล อินเดียใช้มุหูรตะและราหูกาล ตะวันตกใช้ชั่วโมงดาว ญี่ปุ่นใช้ช่วงเวลาของ 六曜 และจื่อเวยใช้ 流時</p>
 </details>
 </details>
-<details class="today-luck">
+<details class="today-luck" data-ask="true">
 <summary>
 <h3>สีมงคลและเลขมงคลวันนี้</h3>
 </summary>
@@ -8033,8 +8789,16 @@
 </table>
 <p class="small muted">สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
-<p class="small">
+<p class="small" data-no-ask="true">
 <a href="#read">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
 </p>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: สีมงคลและเลขมงคลวันนี้">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </details>
+<div class="ask-ai">
+<button type="button" class="ask-ai-btn" aria-label="Ask AI about: วันนี้: วันอังคารที่ 15 ธันวาคม 2569">
+<span aria-hidden="true">💬</span> <!-- -->Ask AI</button>
+</div>
 </div>

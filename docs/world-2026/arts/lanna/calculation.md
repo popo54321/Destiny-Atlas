@@ -1,6 +1,6 @@
 # Lanna days: from a date to the month and day
 
-Written 22 December 2026 for J52 and J55. The day tables are in [rules.md](rules.md), which also lists the sources by their short marks (CMU25, CMU26, RL22, RL25, WTK, ML).
+Written 22 December 2026 for J52 and J57. The day tables are in [rules.md](rules.md), which also lists the sources by their short marks (CMU25, CMU26, RL22, RL25, WTK, ML).
 
 **In short**
 

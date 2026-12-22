@@ -120,7 +120,7 @@ function yongsinOf(pillars: SimplePillar[], base: ChartResult): Yongsin {
 // ---------- Main ----------
 
 export function sajuChart(bazi: ChartResult): SajuChart {
-  // Korean practice can count sun time and the 23:00 hour differently from Bazi (Birth details).
+  // Korean practice keeps a birth from 23:00 to midnight on the same day (chart/engine/artTime.ts).
   const base = chartForArt(bazi, 'saju')
   const simple: SimplePillar[] = base.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
   const dm = base.dayMaster.stem

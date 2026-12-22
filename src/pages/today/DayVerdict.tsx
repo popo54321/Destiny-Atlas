@@ -10,6 +10,7 @@ import { downloadIcs, toIcs, type IcsEvent } from '../gooddays/ics.ts'
 import { HOUR_ADVICE, dayAdvice } from './plainToday.ts'
 import { WORD, end } from './dayParts.ts'
 import NextGoodDay from './NextGoodDay.tsx'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
@@ -44,7 +45,7 @@ interface Props {
  */
 export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, hasHours, events, iso, purpose, ctx, arts, own }: Props) {
   return (
-      <div className={`today-now card grade-${grade.toLowerCase()}`}>
+      <div className={`today-now card grade-${grade.toLowerCase()}`} data-ask>
         <div className="today-day">
           <AgreeHeadline r={head} sentence={sentence} lang={lang} nearest={nearest} lead={<>{pick({ en: W.en.todayOverall, th: W.th.todayOverall }, { en: W.en.theDayOverall, th: W.th.theDayOverall })} </>} />
         </div>
@@ -74,7 +75,7 @@ export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, 
           <NextGoodDay className="today-better" ctx={ctx} purpose={purpose} arts={arts} own={own} lang={lang} />
         )}
         {events.length > 0 && (
-          <div className="small today-ics">
+          <div className="small today-ics" data-no-ask>
             <button className="btn secondary" onClick={() => downloadIcs(`good-times-${iso}.ics`, toIcs(events, `Good times: ${purpose.en}`))}>
               {pick(
                 {
@@ -90,6 +91,7 @@ export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, 
             <span className="muted">{pickWords(W).downloadsACalendarFile}</span>
           </div>
         )}
+        <AskAi title={pick({ en: W.en.todayOverall, th: W.th.todayOverall }, { en: W.en.theDayOverall, th: W.th.theDayOverall }).replace(/:$/, '')} />
       </div>
   )
 }

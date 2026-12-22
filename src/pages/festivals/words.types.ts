@@ -43,7 +43,7 @@ export interface FestivalWords {
   allDates: (n: number, year: string) => string
   /** Calendar files (J39). */
   addOne: string
-  addAll: (n: number) => string
+  addAll: string
   addNote: string
   addNoteMonthly: string
   fileName: string

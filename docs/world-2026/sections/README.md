@@ -1,4 +1,4 @@
-# The look-things-up sections go west too (J62)
+# The look-things-up sections go west too (J64)
 
 Po, 22 December 2026, with a picture of the menu: "many of this stuff are only stuck into Asian too. Westward project need to touch these topics too okay?"
 

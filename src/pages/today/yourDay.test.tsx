@@ -177,7 +177,8 @@ describe('the card', () => {
   })
   it('in Thai has no English letters and no art’s term on its own', async () => {
     await show('art:thai', false, 'th')
-    expect(box.textContent).not.toMatch(/[A-Za-z]/)
+    // "AI" is always written so, on the button that copies the card.
+    expect(box.textContent!.replace('ถาม AI', '')).not.toMatch(/[A-Za-z]/)
     expect(box.textContent).not.toMatch(/กาลกิณี|ทักษา/)
   })
 })

@@ -1,6 +1,6 @@
 # Mahabote: the rules and tables
 
-Written 22 December 2026 for J57 by the master of the art. The dates, time zones and test cases are in `calculation.md`. That file also works out the planet of the year and gives Yan Naing Aye's good days in full. For what goes on screen, follow this one: no planet of the year (section 6), and only the good days that two sources share (section 8). Research only; nothing in the app has changed.
+Written 22 December 2026 for J59 by the master of the art. The dates, time zones and test cases are in `calculation.md`. That file also works out the planet of the year and gives Yan Naing Aye's good days in full. For what goes on screen, follow this one: no planet of the year (section 6), and only the good days that two sources share (section 8). Research only; nothing in the app has changed.
 
 "Opened" means I read the page or scan itself. The Burmese was read by me and has had no native reader. The Thai labels marked † are suggestions for the Thai writer. All English readings below are summaries in our own words, because the Burmese pages and Sage Asita's lessons are copyright. **Don't paste or translate the originals into the app.**
 

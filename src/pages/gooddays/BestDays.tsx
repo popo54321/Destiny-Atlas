@@ -10,14 +10,16 @@ import { bestOf, gradeWord } from './choices.ts'
 import { todayIso } from '../../calendar/monthShift.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import TermText from './TermText.tsx'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
+import type { Person } from '../../people/people.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 
-export default function BestDays({ days, searched, lang }: { days: DayResult[]; searched: number; lang: Lang }) {
+export default function BestDays({ days, searched, lang, people }: { days: DayResult[]; searched: number; lang: Lang; /** Who the days are read for, for "Ask AI". */ people: readonly Person[] }) {
   const w = pick(W, lang)
   const aw = pick(AGREE_WORDS, lang)
   const best = bestOf(days)
   return (
-    <section className="card gd-best" aria-labelledby="gd-best-title">
+    <section className="card gd-best" aria-labelledby="gd-best-title" data-ask>
       <h3 id="gd-best-title">{w.bestDays}</h3>
       {best.length === 0 ? (
         <p className="small">{w.noGoodDay(searched)}</p>
@@ -55,6 +57,7 @@ export default function BestDays({ days, searched, lang }: { days: DayResult[]; 
           })}
         </ol>
       )}
+      {best.length > 0 && <AskAi title={w.bestDays} people={people} />}
     </section>
   )
 }

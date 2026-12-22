@@ -22,7 +22,7 @@ export type SignTone = 'good' | 'bad' | 'mixed' | 'neutral'
 /** What one tradition says a sign means. */
 export interface SignReading {
   tradition: Tradition
-  /** A country or people within the tradition, when the belief is not the whole tradition's: "Britain", "South India". */
+  /** A country or people within the tradition, when the belief is not the whole tradition's ("Britain"), or what the reading goes by ("by direction"). Needed when a tradition has several readings, so their tags don't seem to disagree. */
   where?: Both
   tone: SignTone
   meaning: Both

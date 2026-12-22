@@ -1,6 +1,6 @@
 # The moon book: where it goes in the app
 
-Written 22 December 2026 by the app expert, for J60 (step B6 in `app-fit.md`), from the code at `f478fcf`. This is a design: no app code was changed. J47 is changing the interface at the same time, so trust the function names over the line numbers.
+Written 22 December 2026 by the app expert, for J62 (step B6 in `app-fit.md`), from the code at `f478fcf`. This is a design: no app code was changed. J47 is changing the interface at the same time, so trust the function names over the line numbers.
 
 **What was measured.** The clash figures come from a script run on a copy of the code, using `calculation.md`'s formula and the app's own calendars. The page and the calendar mark were drawn as mock-ups inside that copy at 360 × 740 px, in English and Thai. The words in the mock-ups are drafts.
 
@@ -316,7 +316,7 @@ Start after J47, J54 and A6. Look up the functions named here again first.
 7. **Checks** at 360 px, on a computer and in the Android app, in both languages.
 8. **Notes in the same pull request:** ROADMAP, HANDOVER (Small arts, and how each art counts the birth time), the table in `docs/world-expansion.md`, and the update history.
 
-It fits in one pull request. If it has to be split, steps 2 to 4 can go live first, with the switch left out until step 5. J61 (the Maya count) can be written at the same time, but both add an entry to `registry.ts`, so merge them one after the other.
+It fits in one pull request. If it has to be split, steps 2 to 4 can go live first, with the switch left out until step 5. J63 (the Maya count) can be written at the same time, but both add an entry to `registry.ts`, so merge them one after the other.
 
 **Size:** seven new code files plus tests, about nine files edited, about 2,200 English words and 9,900 Thai characters. The text is the larger part. No answers, golden files or saved choices change.
 

@@ -1,6 +1,6 @@
 # Lanna good and bad days: the rules
 
-Written 22 December 2026 for J52 and J55. Turning a date into a Lanna month and day is in [calculation.md](calculation.md).
+Written 22 December 2026 for J52 and J57. Turning a date into a Lanna month and day is in [calculation.md](calculation.md).
 
 **In short**
 

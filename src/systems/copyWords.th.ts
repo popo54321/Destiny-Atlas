@@ -5,4 +5,5 @@ export const TH: CopyWords = {
   copied: 'คัดลอกแล้ว',
   copyChartData: 'คัดลอกข้อมูลดวง',
   pasteHint: 'วางในแชต AI ไหนก็ได้ เพื่อถามต่อ',
+  copyFailed: 'คัดลอกไม่สำเร็จ ลองใหม่อีกครั้ง',
 }

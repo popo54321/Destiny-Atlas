@@ -1,6 +1,6 @@
 # Maya day count: calculation
 
-Written 22 December 2026 for J61. This file covers dates only. What a day, a number or a year means is in `rules.md`.
+Written 22 December 2026 for J63. This file covers dates only. What a day, a number or a year means is in `rules.md`.
 
 ## The short answer
 

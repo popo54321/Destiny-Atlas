@@ -1,6 +1,6 @@
 # Moon book: calendar and calculation
 
-Written 22 December 2026 for J60, by the calendar and calculation expert. This file says how to get from a date to a moon day, a phase or an unlucky date. What each day means is in `rules.md`.
+Written 22 December 2026 for J62, by the calendar and calculation expert. This file says how to get from a date to a moon day, a phase or an unlucky date. What each day means is in `rules.md`.
 
 "Opened" means I read the page or file for this report. "Our choice" means no source settles it.
 

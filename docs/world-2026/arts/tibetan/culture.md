@@ -1,6 +1,6 @@
 # Tibetan elements and the Mongolian seat: culture and wording check
 
-Written 22 December 2026 for J58 by the culture reader, who had no part in `rules.md` or `calculation.md`. I'm not Tibetan or Mongolian and don't speak for either people. This check uses what they and their teachers have published. A Tibetan or Mongolian reader may still disagree with it.
+Written 22 December 2026 for J60 by the culture reader, who had no part in `rules.md` or `calculation.md`. I'm not Tibetan or Mongolian and don't speak for either people. This check uses what they and their teachers have published. A Tibetan or Mongolian reader may still disagree with it.
 
 **Verdict: fine to build once the changes in section 1 are made.** The rules already leave out death, illness, spirits and parents. What is left is mostly wording, plus one problem that wording alone can't fix: how a very low year looks on the screen.
 

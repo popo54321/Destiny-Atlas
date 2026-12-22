@@ -1,6 +1,6 @@
 # Maya day count (Cholq'ij): the rules
 
-Written 22 December 2026 for J52 and J61. This is a scholar's account of what daykeepers have said and published. It is not written by a daykeeper, and the app must not sound like one. Turning a calendar date into a Maya day is in `calculation.md`.
+Written 22 December 2026 for J52 and J63. This is a scholar's account of what daykeepers have said and published. It is not written by a daykeeper, and the app must not sound like one. Turning a calendar date into a Maya day is in `calculation.md`.
 
 **In short**
 

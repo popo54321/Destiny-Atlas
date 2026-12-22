@@ -1,7 +1,7 @@
 import { yearIn } from '../../i18n/dates.ts'
 import { useMemo, useState, type ReactNode } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import ChartHead from '../../reading/ChartHead.tsx'
+import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import Board from './Board.tsx'
@@ -12,6 +12,7 @@ import { NINESTAR_WORDS } from './words.ts'
 import { PLAIN_NS_VIEW, plainWhy } from './plainView.ts'
 import './ninestar.css'
 import { NINESTAR_VIEW_WORDS as W } from './viewWords.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 export default function NineStarView({ chart: base, name }: { chart: ChartResult; name?: string }) {
   const chart = useMemo(() => nineStarChart(base), [base])
@@ -28,49 +29,52 @@ export default function NineStarView({ chart: base, name }: { chart: ChartResult
   return (
     <>
       <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
-      <ChartHead system="ninestar" />
-      <section className="card ns-chart">
-        <h2>
-          {pick(W).nineStarKi} <span className="cn small muted">九星気学</span>
-        </h2>
-        <p className="small">{pv.intro}</p>
-        <ul className="ns-facts">
-          <Fact label={pv.main}>
-            <b style={{ color: h.hex }}>{chart.honmei}</b> {w.starEn[chart.honmei]}: {w.natureBrief(chart.honmei)}
-            <Term>{pv.main[1]} {STARS[chart.honmei].ja}</Term>
-          </Fact>
-          <Fact label={pv.month}>
-            <b>{chart.getsumei}</b> {w.starEn[chart.getsumei]}: {w.natureBrief(chart.getsumei)}
-            <Term>{pv.month[1]} {STARS[chart.getsumei].ja}</Term>
-          </Fact>
-          <Fact label={pv.day}>
-            <b>{chart.nichimei}</b> {w.starEn[chart.nichimei]}
-            <Term>{pv.day[1]} {STARS[chart.nichimei].ja}</Term>
-          </Fact>
-          {chart.keisha && (
-            <Fact label={pv.tilt}>
-              {w.character.keishaPlain(w.keisha[chart.keisha]).split('.')[0]}
-              <Term>
-                {pv.tilt[1]} {PALACE_JA[chart.keisha]} ({w.palace[chart.keisha]})
-              </Term>
+      <ChartPart system="ninestar">
+        <section className="card ns-chart">
+          <h2>
+            {pick(W).nineStarKi} <span className="cn small muted">九星気学</span>
+          </h2>
+          <p className="small">{pv.intro}</p>
+          <ul className="ns-facts">
+            <Fact label={pv.main}>
+              <b style={{ color: h.hex }}>{chart.honmei}</b> {w.starEn[chart.honmei]}: {w.natureBrief(chart.honmei)}
+              <Term>{pv.main[1]} {STARS[chart.honmei].ja}</Term>
             </Fact>
-          )}
-        </ul>
-        <p className="small muted">{pv.boards}</p>
-        <div className="ns-boards">
-          <Board plain lang={lang} board={chart.birthBoard} title={pv.birthYear(chart.solarYear)} mine={chart.honmei} />
-          <Board plain lang={lang} board={chart.monthBoard} title={pv.birthMonth} mine={chart.honmei} />
-          <div>
-            <Board plain lang={lang} board={yp.board} title={pv.thisYear(yp.solarYear)} mine={chart.honmei} dirs={yp.dirs} />
-            <Dirs dirs={yp.dirs} />
+            <Fact label={pv.month}>
+              <b>{chart.getsumei}</b> {w.starEn[chart.getsumei]}: {w.natureBrief(chart.getsumei)}
+              <Term>{pv.month[1]} {STARS[chart.getsumei].ja}</Term>
+            </Fact>
+            <Fact label={pv.day}>
+              <b>{chart.nichimei}</b> {w.starEn[chart.nichimei]}
+              <Term>{pv.day[1]} {STARS[chart.nichimei].ja}</Term>
+            </Fact>
+            {chart.keisha && (
+              <Fact label={pv.tilt}>
+                {w.character.keishaPlain(w.keisha[chart.keisha]).split('.')[0]}
+                <Term>
+                  {pv.tilt[1]} {PALACE_JA[chart.keisha]} ({w.palace[chart.keisha]})
+                </Term>
+              </Fact>
+            )}
+          </ul>
+          <p className="small muted">{pv.boards}</p>
+          <div className="ns-boards">
+            <Board plain lang={lang} board={chart.birthBoard} title={pv.birthYear(chart.solarYear)} mine={chart.honmei} />
+            <Board plain lang={lang} board={chart.monthBoard} title={pv.birthMonth} mine={chart.honmei} />
+            <div data-ask>
+              <Board plain lang={lang} board={yp.board} title={pv.thisYear(yp.solarYear)} mine={chart.honmei} dirs={yp.dirs} />
+              <Dirs dirs={yp.dirs} />
+              <AskAi title={pv.thisYear(yp.solarYear)} />
+            </div>
+            <div data-ask>
+              <Board plain lang={lang} board={mp.board} title={pv.thisMonth} mine={chart.honmei} dirs={mp.dirs} />
+              <Dirs dirs={mp.dirs} />
+              <AskAi title={pv.thisMonth} />
+            </div>
           </div>
-          <div>
-            <Board plain lang={lang} board={mp.board} title={pv.thisMonth} mine={chart.honmei} dirs={mp.dirs} />
-            <Dirs dirs={mp.dirs} />
-          </div>
-        </div>
-        <NineYearStrip chart={chart} solarYear={yp.solarYear} />
-      </section>
+          <NineYearStrip chart={chart} solarYear={yp.solarYear} />
+        </section>
+      </ChartPart>
       <CopyText text={nineStarText(chart, name)} />
     </>
   )
@@ -118,7 +122,7 @@ export function NineYearStrip({ chart, solarYear }: { chart: NineStarChart; sola
   const at = years.findIndex((y) => y.now)
   const here = years[at]
   return (
-    <div className="ns-cycle">
+    <div className="ns-cycle" data-ask>
       <h3>
         {v.title[0]} <Term>{v.title[1]}</Term>
       </h3>
@@ -148,6 +152,7 @@ export function NineYearStrip({ chart, solarYear }: { chart: NineStarChart; sola
           </span>
         ))}
       </p>
+      <AskAi title={v.title[0]} />
     </div>
   )
 }

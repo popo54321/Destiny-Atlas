@@ -91,7 +91,7 @@ export const thai: Article = {
       heading: 'In Holy Moo',
       paras: [
         'The app casts the birth chart with the Thai almanac method (สุริยยาตร), using the open-source suriyayatra library: the ten bodies with their numbers, standings, lunar mansions and navamsa, the rising sign (ลัคนา) and the twelve houses with their lords and directions, aspects and the hidden key planet (ตนุเศษ). Without a birth time it shows the planets but not the rising sign or houses.',
-        'From the birth weekday it gives the eight-role wheel (ทักษา) with colours, the life periods (มหาทักษา) with their dates, and a written reading. Under Birth details you can choose when the Thai day starts: 06:00 (the textbook, and the default), sunrise at the birth place, or midnight. Wednesday after 18:00 counts as Rahu’s day under every rule.',
+        'From the birth weekday it gives the eight-role wheel (ทักษา) with colours, the life periods (มหาทักษา) with their dates, and a written reading. The Thai day starts at 06:00, by the textbook, so a birth before that counts as the day before. Wednesday after 18:00 counts as Rahu’s day.',
         'The Thai calendar shows lunar dates, Buddhist holy days (วันพระ), the year’s good and bad weekdays (กาลโยค), the day’s ฤกษ์ and eight watches (ยามอัฐกาล), planets changing sign, and your own days in the wheel. The Good days page scores days by the textbook lunar-date rules, the year’s weekdays, your misfortune day and the folk customs. Compatibility compares two people’s birth planets as a Thai pair, each one’s birth day in the other’s wheel, and the two rising signs. Year ahead lists the planets moving over your chart month by month.',
       ],
     },

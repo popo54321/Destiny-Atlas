@@ -12,6 +12,63 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Your birth time now adjusts itself to each art',
+      notes: [
+        'There is nothing to set any more. From your birth place and time, the app works out the time each art needs: Chinese and Korean astrology go by the sun where you were born, for example.',
+        'If you were born near the end of a two-hour slot (close to an odd hour, such as 09:00 or 11:00) or around 23:00, some of your readings may change.',
+        'To see what it makes of your birth, open “How does each art count it?” on Birth details.',
+      ],
+    },
+    th: {
+      title: 'เวลาเกิดปรับให้เข้ากับแต่ละศาสตร์เองแล้ว',
+      notes: [
+        'ไม่ต้องตั้งค่าอะไรอีก แอปดูจากสถานที่เกิดและเวลาเกิด แล้วใช้เวลาที่เหมาะกับศาสตร์นั้นให้เอง เช่น ดวงจีนและดวงเกาหลีนับตามดวงอาทิตย์ที่สถานที่เกิด',
+        'ถ้าเกิดใกล้เวลาเปลี่ยนยาม (ใกล้ชั่วโมงคี่ เช่น 09:00 หรือ 11:00) หรือช่วง 23:00 น. คำทำนายบางส่วนอาจเปลี่ยน',
+        'อยากรู้ว่าของตัวเองเป็นยังไง เปิด “แต่ละศาสตร์นับยังไง” ในหน้าข้อมูลวันเกิด',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Ask AI about any part of a reading',
+      notes: [
+        'Look for “Ask AI” under each part of a reading. It copies only that part, ready to paste into Claude, ChatGPT or Gemini.',
+        'You can type your own question first, and leave out the name and birth details. Nothing leaves your device until you paste or send it yourself.',
+        'Want everything in one file? The Export page still makes it.',
+      ],
+    },
+    th: {
+      title: 'ถาม AI ได้ทีละเรื่อง',
+      notes: [
+        'ใต้คำทำนายแต่ละส่วนมีปุ่ม “ถาม AI” กดแล้วคัดลอกเฉพาะส่วนนั้น เอาไปวางใน Claude, ChatGPT หรือ Gemini ได้เลย',
+        'พิมพ์คำถามของตัวเองก่อนได้ และเลือกไม่ใส่ชื่อกับวันเกิดก็ได้ ข้อมูลอยู่ในเครื่องจนกว่าจะเอาไปวางหรือส่งเอง',
+        'ถ้าอยากได้ทั้งหมดในไฟล์เดียว ใช้หน้า “เอาดวงไปถาม AI” ได้เหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Small faults fixed on many pages',
+      notes: [
+        'On Birth details, tapping the words beside a tick box now ticks it.',
+        'In the calendar, readings for another day no longer say “today”.',
+        'Small lines are easier to tap, and if copying does not work the app says so.',
+      ],
+    },
+    th: {
+      title: 'แก้จุดเล็กๆ ในหลายหน้า',
+      notes: [
+        'หน้าข้อมูลวันเกิด แตะที่ข้อความข้างช่องติ๊กได้แล้ว ไม่ต้องกดให้ตรงช่อง',
+        'ดูวันอื่นในปฏิทินแล้วไม่ขึ้นคำว่า “วันนี้” อีก',
+        'ข้อความเล็กๆ กดง่ายขึ้น และถ้าคัดลอกไม่ได้ แอปจะบอก',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Pages that get to the point sooner',
       notes: [
         'Full readings start with the reading itself. The chart comes after it.',

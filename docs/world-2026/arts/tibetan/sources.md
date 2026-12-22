@@ -1,6 +1,6 @@
 # Tibetan elements and the Mongolian seat: source check
 
-Written 22 December 2026 for J58 by the historian, who had no part in `rules.md` or `calculation.md`. Source letters are those of `rules.md`. New ones are listed at the end.
+Written 22 December 2026 for J60 by the historian, who had no part in `rules.md` or `calculation.md`. Source letters are those of `rules.md`. New ones are listed at the end.
 
 ## What has to change before it is built
 

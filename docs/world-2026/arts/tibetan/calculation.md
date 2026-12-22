@@ -1,6 +1,6 @@
 # Tibetan elements and the Mongolian seat: calculation
 
-Written 22 December 2026 for J58. This file covers dates and arithmetic. The meanings are in `rules.md`. "Tested" means a script in the scratchpad gave the same answer as the source.
+Written 22 December 2026 for J60. This file covers dates and arithmetic. The meanings are in `rules.md`. "Tested" means a script in the scratchpad gave the same answer as the source.
 
 ## Decisions
 

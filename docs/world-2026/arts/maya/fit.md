@@ -1,6 +1,6 @@
 # Maya day count: where it goes in the app
 
-Written 22 December 2026 for J61 (build row B7 in [`../app-fit.md`](../app-fit.md)), from the code on that day. Design only: no code was changed. J47 is changing the interface, so find things by function name, and check the names again before building. `sources.md` and `culture.md` for this art weren't written yet, so their corrections win over the texts here.
+Written 22 December 2026 for J63 (build row B7 in [`../app-fit.md`](../app-fit.md)), from the code on that day. Design only: no code was changed. J47 is changing the interface, so find things by function name, and check the names again before building. `sources.md` and `culture.md` for this art weren't written yet, so their corrections win over the texts here.
 
 ## The answer
 

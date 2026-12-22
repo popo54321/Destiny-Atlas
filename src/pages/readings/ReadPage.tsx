@@ -37,6 +37,7 @@ import { MayaDay } from '../small/MayaDay.tsx'
 import { SMALL_WORDS } from '../small/words.ts'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
 import { SUBJECT_WORDS } from '../../systems/subjectWords.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 const MORE_ID = 'read-more-about'
 
@@ -91,7 +92,7 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   // Read from the Chinese chart's elements, so it sits right under the card that names them (ROADMAP J47).
   const elements = result.view && (
     <Fold title={w.elementsTitle} note={w.elementsNote} className="read-elements">
-      <ElementGuideCard person={result.view.views} lang={lang} />
+      <ElementGuideCard person={result.view.views} lang={lang} ask />
     </Fold>
   )
   // The parts of a long page, to jump to: each culture shown, then "More about you".
@@ -266,10 +267,11 @@ function Lucky({ chart, arts }: { chart: ChartResult; arts: readonly ArtId[] }) 
   // The arts shown that have no such colours, by name.
   const without = arts.filter((a) => !luckyArts(arts).includes(a)).map((a) => systemText(a, lang).name)
   return (
-    <div className="lucky-page">
+    <div className="lucky-page" data-ask data-ask-in={w.luckyTitle}>
       {list.length > 0 && <p className="small muted">{w.luckyNote(list.length)}</p>}
-      <LuckList list={list} />
+      <LuckList list={list} ask />
       {without.length > 0 && <p className="small muted">{w.noLuckyIn(lang === 'th' ? thaiList(without) : without.join(', '), without.length === 1)}</p>}
+      {list.length > 1 && <AskAi title={w.luckyTitle} />}
     </div>
   )
 }

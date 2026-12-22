@@ -111,7 +111,7 @@ describe('the clash year', () => {
     chong()
     expect(box.querySelector('.birth-answer h3')!.textContent).toBe('ปี 2570 คนปีจอชงร่วม')
     expect(box.textContent).toContain('วันเสาร์ที่ 6 ก.พ. 2570')
-    expect(box.textContent!.replace('Nid', '')).not.toMatch(/[A-Za-z]{2,}|\b20[2-4]\d\b/)
+    expect(box.textContent!.replace('Nid', '').replaceAll('ถาม AI', '')).not.toMatch(/[A-Za-z]{2,}|\b20[2-4]\d\b/)
   })
   it('opens a temple in Places to pray, once', () => {
     born('1994-04-15')
@@ -140,18 +140,8 @@ describe('the birthday', () => {
     born('1994-04-15', '03:00')
     birthday()
     expect(box.textContent).toContain('Born on Thursday')
-    expect(box.textContent).toContain('The Thai day usually starts at 06:00')
+    expect(box.textContent).toContain('The Thai day starts at 06:00')
     expect(box.textContent).not.toContain('sunrise')
-  })
-  it('follows the day start chosen in Birth details', () => {
-    const with_ = (thaiDayStart: 'sunrise' | 'midnight', time: string) => setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date: '1994-04-15', time, timeUnknown: !time, artTime: { thaiDayStart } }))
-    with_('sunrise', '03:00')
-    birthday()
-    expect(box.textContent).toMatch(/before sunrise, which was at 0[56]:\d\d that day/)
-    with_('midnight', '03:00')
-    birthday()
-    expect(box.textContent).toContain('Born on Friday')
-    expect(box.textContent).not.toContain('You were born after midnight')
   })
   it('tells Wednesday day from night, and shows both without a time', () => {
     born('1994-04-13', '21:00')
@@ -174,7 +164,7 @@ describe('the birthday', () => {
     setLang('th')
     birthday()
     for (const x of ['คนเกิดวันศุกร์', 'ปางรำพึง', 'สวด 21 จบ', 'พระธาตุประจำปีจอ']) expect(box.textContent).toContain(x)
-    expect(box.textContent!.replace('Nid', '')).not.toMatch(/[A-Za-z]{2,}/)
+    expect(box.textContent!.replace('Nid', '').replaceAll('ถาม AI', '')).not.toMatch(/[A-Za-z]{2,}/)
   })
 })
 

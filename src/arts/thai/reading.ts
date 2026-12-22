@@ -38,7 +38,7 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
 
   // 1. Birth day and rising sign
   const core: string[] = [w.core.born(c)]
-  if (c.weekday.previousDay) core.push(w.core.previousDay(w.start(c)))
+  if (c.weekday.previousDay) core.push(w.core.previousDay(w.start))
   if (lagnaSign != null) {
     core.push(w.core.lagna(lagnaSign))
     core.push(w.core.lagnaStar(c))
@@ -47,7 +47,7 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
   } else {
     core.push(c.lagnaPolar ? w.core.polar : c.timeKnown ? w.core.noPlace : w.core.noTime)
   }
-  const bornPlain = [w.core.plainBorn(birth), w.core.plainStrengths({ previous: c.weekday.previousDay ? w.start(c) : null, p: birth })]
+  const bornPlain = [w.core.plainBorn(birth), w.core.plainStrengths({ previous: c.weekday.previousDay ? w.start : null, p: birth })]
   // Three short paragraphs at most: a birth time near another rising sign takes the third.
   const corePlain = [
     ...(lagnaSign != null && c.lagnaNear ? [bornPlain.join(' ')] : bornPlain),

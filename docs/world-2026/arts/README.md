@@ -4,13 +4,13 @@ Each approved art has its own folder here. The files are written by a team of ex
 
 | Folder | Art | Job |
 |---|---|---|
-| `lanna/` | Northern Thai วันเสีย, in Thai Good days | J55 |
-| `yearlord/` | Year lord, day and night charts, Lot of Spirit, in Western astrology | J56 |
-| `mahabote/` | Burmese Mahabote | J57 |
-| `tibetan/` | Tibetan elements, with the Mongolian seat of the year | J58 |
-| `javabali/` | Java and Bali day counts | J59 |
-| `moonbook/` | Medieval moon book, Lithuanian and Latvian moon, Hesiod, unlucky dates | J60 |
-| `maya/` | The larger Maya day count | J61 |
+| `lanna/` | Northern Thai วันเสีย, in Thai Good days | J57 |
+| `yearlord/` | Year lord, day and night charts, Lot of Spirit, in Western astrology | J58 |
+| `mahabote/` | Burmese Mahabote | J59 |
+| `tibetan/` | Tibetan elements, with the Mongolian seat of the year | J60 |
+| `javabali/` | Java and Bali day counts | J61 |
+| `moonbook/` | Medieval moon book, Lithuanian and Latvian moon, Hesiod, unlucky dates | J62 |
+| `maya/` | The larger Maya day count | J63 |
 | `thaimore/` | More Thai rules the gap search found: ยามอุบากอง, couples by birth-year group, Isan วันจม and วันฟู, the elephant moon rhyme, นางสงกรานต์. Research only; Po has not picked these yet | none yet |
 
 | File in the folder | Written by | What it holds |

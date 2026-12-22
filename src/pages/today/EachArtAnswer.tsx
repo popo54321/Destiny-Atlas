@@ -5,12 +5,13 @@ import { GRADE_WORD } from '../../core/tone/index.ts'
 import { pick, tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { artDayLine, splitBest } from './plainToday.ts'
 import { artName } from './dayParts.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 
 export default function EachArtAnswer({ arts, aim, live, lang }: { arts: ArtDay[]; aim: Tr; live: boolean; lang: Lang }) {
   const w = pick(W, lang)
   return (
-    <div className="card today-each">
+    <div className="card today-each" data-ask>
       <h3>{live ? w.eachArtSaysToday : w.eachArtSaysDay}</h3>
       <ul>
         {arts.map((a) => {
@@ -30,6 +31,7 @@ export default function EachArtAnswer({ arts, aim, live, lang }: { arts: ArtDay[
           )
         })}
       </ul>
+      <AskAi title={live ? w.eachArtSaysToday : w.eachArtSaysDay} />
     </div>
   )
 }

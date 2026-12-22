@@ -1,6 +1,6 @@
 # Mahabote: names, respect and wording
 
-Written 22 December 2026 for J57 by the culture reader, who had no part in `rules.md`. Research only.
+Written 22 December 2026 for J59 by the culture reader, who had no part in `rules.md`. Research only.
 
 I don't speak for Burmese people, and no Burmese reader has seen this. I worked from what Burmese authors have published. I read all seven birth-house readings by Nyein Aye Lu in Burmese again, both Burmese pages on couples, Burmese Wikipedia, the two Thai pages, and the love, marriage and family paragraphs of his forecasts for 1388. I didn't reopen his forecasts for 1386 and 1387.
 

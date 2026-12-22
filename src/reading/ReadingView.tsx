@@ -3,6 +3,7 @@ import type { Reading, ReadingSection } from './types.ts'
 import { useReadingMode } from './readingMode.ts'
 import { pick, useLang } from '../i18n/lang.ts'
 import { yearsFor } from '../i18n/yearText.ts'
+import { AskAi } from '../shared/askai/AskAi.tsx'
 import './reading.css'
 import { chartHeadId } from './headIds.ts'
 import { READING_VIEW_WORDS as W } from './viewWords.ts'
@@ -38,14 +39,14 @@ function ModeSwitch() {
   )
 }
 
-export default function ReadingView({ reading: said, title, chartBelow }: { reading: Reading; title?: string; /** The page shows the chart after the reading, under a ChartHead. */ chartBelow?: boolean }) {
+export default function ReadingView({ reading: said, title, chartBelow }: { reading: Reading; title?: string; /** The page shows the chart after the reading, in a ChartPart. */ chartBelow?: boolean }) {
   const [lang] = useLang()
   const reading = useMemo(() => yearsFor(said, lang), [said, lang])
   const [mode] = useReadingMode()
   const plain = mode === 'plain'
   const titleOf = (s: ReadingSection) => (plain && s.plainTitle) || s.title
   return (
-    <section className={`reading${plain ? ' plain' : ''}`}>
+    <section className={`reading${plain ? ' plain' : ''}`} data-ask>
       <div className="card reading-head">
         <div className="reading-head-top">
           <h2>{title ?? pick(W).yourReading}</h2>
@@ -54,7 +55,7 @@ export default function ReadingView({ reading: said, title, chartBelow }: { read
         <p className="reading-headline">{reading.plainHeadline || reading.headline}</p>
         {!plain && reading.plainHeadline && reading.headline !== reading.plainHeadline && <p className="small muted">{reading.headline}</p>}
         {plain && (
-          <p className="small muted">
+          <p className="small muted" data-no-ask>
             {pick(W).everydayWordsFirstTap}
           </p>
         )}
@@ -76,9 +77,10 @@ export default function ReadingView({ reading: said, title, chartBelow }: { read
             </a>
           )}
         </nav>
+        <AskAi title={title ?? pick(W).yourReading} />
       </div>
       {reading.sections.map((s) => (
-        <article key={s.id} id={`r-${reading.system}-${s.id}`} className={`card reading-section${s.tone ? ` v-${s.tone}` : ''}`}>
+        <article key={s.id} id={`r-${reading.system}-${s.id}`} className={`card reading-section${s.tone ? ` v-${s.tone}` : ''}`} data-ask>
           <h3>
             {titleOf(s)}
             {!plain && s.native && <span className="native">{s.native}</span>}
@@ -101,9 +103,10 @@ export default function ReadingView({ reading: said, title, chartBelow }: { read
           ) : (
             <Detail s={s} />
           )}
+          <AskAi title={titleOf(s)} />
         </article>
       ))}
-      <p className="muted small reading-note">
+      <p className="muted small reading-note" data-no-ask>
         {pick(W).thisReadingIsGenerated}
       </p>
     </section>

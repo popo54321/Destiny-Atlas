@@ -46,13 +46,12 @@ describe('Which tradition do you follow most?', () => {
   })
 })
 
-describe('the closed birth-time choices, in Thai', () => {
-  it('say what a saved person has changed', () => {
-    setActive(addPerson({ ...DEFAULT_FORM, name: 'Po', useTrueSolarTime: true, artTime: { ziweiZi: 'next-day', thaiDayStart: 'midnight' } }))
+describe('the birth time, in Thai', () => {
+  it('says the app adjusts it by itself', () => {
+    setActive(addPerson({ ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31' }))
     show(<ProfilePage onRead={() => {}} />, 'th')
-    const fold = box.querySelector<HTMLDetailsElement>('.time-fold')!
-    expect(fold.open).toBe(false)
-    expect(fold.querySelector('summary')!.textContent).toBe('วิธีนับเวลาเกิดเปลี่ยนไว้: นับตามดวงอาทิตย์ · จื่อเวยตั้งแยกไว้ · ดวงไทยขึ้นวันใหม่ตอนเที่ยงคืน')
+    expect(box.querySelector('.time-auto')!.textContent).toContain('แอปปรับวันและเวลาเกิดให้เข้ากับแต่ละศาสตร์เอง')
+    expect(box.querySelector('.time-auto li')!.textContent).toContain('เวลา 09:31 น. ตามนาฬิกา ตรงกับ 09:12 น. ตามดวงอาทิตย์')
   })
 })
 

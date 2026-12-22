@@ -7,6 +7,7 @@ import { getLang, type Tr } from '../../i18n/lang.ts'
 import { dayLuck, luckyArts } from '../../lucky/forPerson.ts'
 import { LuckList } from '../../lucky/LuckView.tsx'
 import { artName } from './dayParts.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
@@ -17,7 +18,7 @@ export default function DayLuck({ pick, person, whoName, date, weekday, arts, to
   const luck = dayLuck(date, weekday, person, arts)
   const listed = (ids: readonly ArtId[]) => (getLang() === 'th' ? thaiList(ids.map((a) => artName(a))) : ids.map((a) => artName(a)).join(', '))
   return (
-    <details className="today-luck">
+    <details className="today-luck" data-ask>
       <summary>
         <h3>{pick({ en: W.en.luckyToday, th: W.th.luckyToday }, { en: W.en.luckyForDay, th: W.th.luckyForDay })}</h3>
       </summary>
@@ -36,10 +37,11 @@ export default function DayLuck({ pick, person, whoName, date, weekday, arts, to
       </p>}
       {luck.length > 0 && <LuckList list={today ? luck : thatDay(luck)} />}
       {colourArts.length > 0 && person && (
-        <p className="small">
+        <p className="small" data-no-ask>
           <a href="#read">{pickWords(W).yourLifelongLuckyColours}</a>
         </p>
       )}
+      {luck.length > 0 && <AskAi title={pick({ en: W.en.luckyToday, th: W.th.luckyToday }, { en: W.en.luckyForDay, th: W.th.luckyForDay })} />}
     </details>
   )
 }

@@ -1,7 +1,7 @@
 import { yearIn } from '../../i18n/dates.ts'
 import { useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import ChartHead from '../../reading/ChartHead.tsx'
+import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import { BRANCH_INFO, STEM_INFO, type Element } from '../../core/ganzhi/index.ts'
 import CopyText from '../../systems/CopyText.tsx'
@@ -19,6 +19,7 @@ import { PLAIN_LUCK } from '../bazi/plainLuck.ts'
 import { PLAIN_CHART } from '../bazi/plainChart.ts'
 import './saju.css'
 import { SAJU_VIEW_WORDS as W } from './viewWords.ts'
+import { AskPart } from '../../shared/askai/AskPart.tsx'
 
 const EL_CLASS: Record<Element, string> = { Wood: 'wood', Fire: 'fire', Earth: 'earth', Metal: 'metal', Water: 'water' }
 
@@ -185,117 +186,119 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
           </p>
         </details>
 
-        <h3>
-          {v.elementsTitle} <Term>오행</Term>
-        </h3>
-        <div className="saju-elements">
-          {c.elements.map((e) => (
-            <div key={e.element} className="saju-el">
-              <span className={`el-${EL_CLASS[e.element]}`}>
-                {el(e.element)} <span className="term-note small muted">{ELEMENT_KO[e.element]} {ELEMENT_HANJA[e.element]}</span>
-              </span>
-              <span className="bar"><span className={`fill bg-${EL_CLASS[e.element]}`} style={{ width: `${Math.min(100, e.percent * 2)}%` }} /></span>
-              <span className="small">{v.seen(e.count)} · {e.percent}%</span>
-            </div>
-          ))}
-        </div>
-        <p className="small">
-          {v.tests.season}: {c.strength.deukryeong ? v.tests.yes : v.tests.no} · {v.tests.seat}: {c.strength.deukji ? v.tests.yes : v.tests.no} · {v.tests.numbers}:{' '}
-          {c.strength.deukse.yes ? v.tests.yes : v.tests.no}
-          {c.strength.deuksi !== null && <> · {v.tests.hour}: {c.strength.deuksi ? v.tests.yes : v.tests.no}</>} · {v.support(c.strength.supportPercent)}
-          {v.stop} {v.johu}: {v.list(Array.from(new Set(y.johu.map((s) => el(STEM_INFO[s].element)))))}
-          {v.stop}{' '}
-          <Term>
-            득령 {c.strength.deukryeong ? '○' : '×'} · 득지 {c.strength.deukji ? '○' : '×'} · 득세 {c.strength.deukse.yes ? '○' : '×'}
-            {c.strength.deuksi !== null && <> · 득시 {c.strength.deuksi ? '○' : '×'}</>} → {c.strength.ko} · 조후 {y.johu.map((s) => `${STEM_KO[s]}${s}`).join(' ')}
-          </Term>
-        </p>
-
-        <h3>
-          {v.daeunTitle} <Term>대운</Term>
-        </h3>
-        <PeriodCards
-          count={c.daeun.pillars.length}
-          now={stretchIndex(c.daeun, now)}
-          nowLabel={v.now}
-          picked={picked}
-          onPick={setPicked}
-          hint={v.showYears}
-          tone={(i) => `v-${c.daeun.pillars[i].verdict}`}
-        >
-          {(i) => {
-            const p = c.daeun.pillars[i]
-            return (
-              <>
-                <span className="period-note muted">
-                  {yearIn(p.startYear, lang)}–{yearIn(p.endYear + 1, lang)}
+        <AskPart title={v.elementsTitle}>
+          <h3>
+            {v.elementsTitle} <Term>오행</Term>
+          </h3>
+          <div className="saju-elements">
+            {c.elements.map((e) => (
+              <div key={e.element} className="saju-el" data-ask-as="line">
+                <span className={`el-${EL_CLASS[e.element]}`}>
+                  {el(e.element)} <span className="term-note small muted">{ELEMENT_KO[e.element]} {ELEMENT_HANJA[e.element]}</span>
                 </span>
-                <span>{v.age(p.ageMan)}</span>
-                <span className="period-note muted">만 {p.ageMan} · 세는 {p.ageKorean}</span>
-                <span title={TEN_GOD_KO[p.stemGod].ko}>{pl.godShort[p.stemGod]}</span>
-                <span className="gz">
-                  <span className={`el-${EL_CLASS[STEM_INFO[p.stem].element]}`}>{p.stem}</span>
-                  <span className={`el-${EL_CLASS[BRANCH_INFO[p.branch].element]}`}>{p.branch}</span>
-                </span>
-                <span className="period-note muted">{STEM_KO[p.stem]}{BRANCH_KO[p.branch]}</span>
-                <span title={TEN_GOD_KO[p.branchGod].ko}>{pl.godShort[p.branchGod]}</span>
-                <span className={`verdict-tag ${p.verdict}`}>{w.verdictPlain[p.verdict]}</span>
-                <span className="period-note muted" title={STAGE_KO[p.stage].ko}>{pl.phase[p.stage]}</span>
-              </>
-            )
-          }}
-        </PeriodCards>
-        <p className="small muted">
-          {v.daeunNote}{' '}
-          {lang === 'th'
-            ? `(대운 ${c.daeun.forward ? '순행 เดินหน้า' : '역행 ถอยหลัง'} 대운수 ${c.daeun.daeunsu})`
-            : `(대운 ${c.daeun.forward ? '순행, forwards' : '역행, backwards'}; 대운수 ${c.daeun.daeunsu}.)`}
-        </p>
-
-        <h3 ref={yearsRef} className="period-years">
-          {open ? v.yearByYear(yearIn(open.startYear, lang), yearIn(open.endYear, lang)) : v.seunTitle} <Term>세운</Term>
-        </h3>
-        <table className="saju-years">
-          <thead>
-            <tr className="small">
-              {v.seunCols.map((h) => (
-                <th key={h}>{h}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {shown.map((s) => (
-              <tr key={s.year} className={`v-${s.verdict}${s.year === yNow ? ' this-year' : ''}`}>
-                <td>{yearIn(s.year, lang)}</td>
-                <td>
-                  {v.sign(el(STEM_INFO[s.stem].element), w.animal[s.branch])} <span className="saju-term">{gzKo(s.stem, s.branch)}</span>
-                </td>
-                <td className="small">
-                  {v.then(pl.godShort[s.stemGod], pl.godShort[s.branchGod])} · {pl.phase[s.stage]} · {v.shinsal[s.byYear]}
-                  {s.samjae && <div>{v.samjae[s.samjae]}</div>}
-                  <span className="saju-term">
-                    {TEN_GOD_KO[s.stemGod].ko} / {TEN_GOD_KO[s.branchGod].ko} · {STAGE_KO[s.stage].ko} · {s.byYear}
-                    {s.samjae ? ` · ${s.samjae}` : ''}
-                  </span>
-                </td>
-                <td className="small">
-                  {w.verdictPlain[s.verdict]} <span className="saju-term">{koOnly(w.verdictKo[s.verdict])}</span>
-                </td>
-              </tr>
+                <span className="bar"><span className={`fill bg-${EL_CLASS[e.element]}`} style={{ width: `${Math.min(100, e.percent * 2)}%` }} /></span>
+                <span className="small">{v.seen(e.count)} · {e.percent}%</span>
+              </div>
             ))}
-          </tbody>
-        </table>
+          </div>
+          <p className="small">
+            {v.tests.season}: {c.strength.deukryeong ? v.tests.yes : v.tests.no} · {v.tests.seat}: {c.strength.deukji ? v.tests.yes : v.tests.no} · {v.tests.numbers}:{' '}
+            {c.strength.deukse.yes ? v.tests.yes : v.tests.no}
+            {c.strength.deuksi !== null && <> · {v.tests.hour}: {c.strength.deuksi ? v.tests.yes : v.tests.no}</>} · {v.support(c.strength.supportPercent)}
+            {v.stop} {v.johu}: {v.list(Array.from(new Set(y.johu.map((s) => el(STEM_INFO[s].element)))))}
+            {v.stop}{' '}
+            <Term>
+              득령 {c.strength.deukryeong ? '○' : '×'} · 득지 {c.strength.deukji ? '○' : '×'} · 득세 {c.strength.deukse.yes ? '○' : '×'}
+              {c.strength.deuksi !== null && <> · 득시 {c.strength.deuksi ? '○' : '×'}</>} → {c.strength.ko} · 조후 {y.johu.map((s) => `${STEM_KO[s]}${s}`).join(' ')}
+            </Term>
+          </p>
+        </AskPart>
+        <AskPart title={v.daeunTitle}>
+          <h3>
+            {v.daeunTitle} <Term>대운</Term>
+          </h3>
+          <PeriodCards
+            count={c.daeun.pillars.length}
+            now={stretchIndex(c.daeun, now)}
+            nowLabel={v.now}
+            picked={picked}
+            onPick={setPicked}
+            hint={v.showYears}
+            tone={(i) => `v-${c.daeun.pillars[i].verdict}`}
+          >
+            {(i) => {
+              const p = c.daeun.pillars[i]
+              return (
+                <>
+                  <span className="period-note muted">
+                    {yearIn(p.startYear, lang)}–{yearIn(p.endYear + 1, lang)}
+                  </span>
+                  <span>{v.age(p.ageMan)}</span>
+                  <span className="period-note muted">만 {p.ageMan} · 세는 {p.ageKorean}</span>
+                  <span title={TEN_GOD_KO[p.stemGod].ko}>{pl.godShort[p.stemGod]}</span>
+                  <span className="gz" data-ask-say={p.stem + p.branch}>
+                    <span className={`el-${EL_CLASS[STEM_INFO[p.stem].element]}`}>{p.stem}</span>
+                    <span className={`el-${EL_CLASS[BRANCH_INFO[p.branch].element]}`}>{p.branch}</span>
+                  </span>
+                  <span className="period-note muted">{STEM_KO[p.stem]}{BRANCH_KO[p.branch]}</span>
+                  <span title={TEN_GOD_KO[p.branchGod].ko}>{pl.godShort[p.branchGod]}</span>
+                  <span className={`verdict-tag ${p.verdict}`}>{w.verdictPlain[p.verdict]}</span>
+                  <span className="period-note muted" title={STAGE_KO[p.stage].ko}>{pl.phase[p.stage]}</span>
+                </>
+              )
+            }}
+          </PeriodCards>
+          <p className="small muted">
+            {v.daeunNote}{' '}
+            {lang === 'th'
+              ? `(대운 ${c.daeun.forward ? '순행 เดินหน้า' : '역행 ถอยหลัง'} 대운수 ${c.daeun.daeunsu})`
+              : `(대운 ${c.daeun.forward ? '순행, forwards' : '역행, backwards'}; 대운수 ${c.daeun.daeunsu}.)`}
+          </p>
 
+          <h3 ref={yearsRef} className="period-years">
+            {open ? v.yearByYear(yearIn(open.startYear, lang), yearIn(open.endYear, lang)) : v.seunTitle} <Term>세운</Term>
+          </h3>
+          <table className="saju-years">
+            <thead>
+              <tr className="small">
+                {v.seunCols.map((h) => (
+                  <th key={h}>{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {shown.map((s) => (
+                <tr key={s.year} className={`v-${s.verdict}${s.year === yNow ? ' this-year' : ''}`}>
+                  <td>{yearIn(s.year, lang)}</td>
+                  <td>
+                    {v.sign(el(STEM_INFO[s.stem].element), w.animal[s.branch])} <span className="saju-term">{gzKo(s.stem, s.branch)}</span>
+                  </td>
+                  <td className="small">
+                    {v.then(pl.godShort[s.stemGod], pl.godShort[s.branchGod])} · {pl.phase[s.stage]} · {v.shinsal[s.byYear]}
+                    {s.samjae && <div>{v.samjae[s.samjae]}</div>}
+                    <span className="saju-term">
+                      {TEN_GOD_KO[s.stemGod].ko} / {TEN_GOD_KO[s.branchGod].ko} · {STAGE_KO[s.stage].ko} · {s.byYear}
+                      {s.samjae ? ` · ${s.samjae}` : ''}
+                    </span>
+                  </td>
+                  <td className="small">
+                    {w.verdictPlain[s.verdict]} <span className="saju-term">{koOnly(w.verdictKo[s.verdict])}</span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </AskPart>
         <p className="small muted">
           {lang === 'th' ? (
             <>
-              <b>เวลา:</b> หมอดูเกาหลีดูยามเกิดตามเวลาสุริยะจริง (진태양시) นาฬิกาเกาหลีตั้งตามเส้นแวง 135°E แต่โซลอยู่ราว 127°E ดวงอาทิตย์ที่โซลจึงช้ากว่านาฬิกาประมาณ 32 นาที แอป 만세력 ของเกาหลีจึงให้แต่ละยามเริ่มช้าลงราว 30 นาที (23:30 น. 01:30 น. ไปเรื่อยๆ) แอปนี้แก้ให้แบบเดียวกันกับทุกสถานที่เกิด เมื่อเปิดเวลาสุริยะของดวงซาจูเกาหลีไว้ในข้อมูลวันเกิด (ถ้าไม่ได้ตั้งแยก จะใช้ค่าเดียวกับดวงจีน){' '}
-              {i.useTrueSolarTime && i.time ? <>ดวงนี้เปิดไว้: {corr < 0 ? 'ช้ากว่า' : 'เร็วกว่า'}นาฬิกา {Math.abs(corr)} นาที</> : <>ดวงนี้ปิดไว้ จึงใช้เวลาตามนาฬิกา</>}
+              <b>เวลา:</b> หมอดูเกาหลีดูยามเกิดตามเวลาสุริยะจริง (진태양시) นาฬิกาเกาหลีตั้งตามเส้นแวง 135°E แต่โซลอยู่ราว 127°E ดวงอาทิตย์ที่โซลจึงช้ากว่านาฬิกาประมาณ 32 นาที แอป 만세력 ของเกาหลีจึงให้แต่ละยามเริ่มช้าลงราว 30 นาที (23:30 น. 01:30 น. ไปเรื่อยๆ) แอปนี้แก้ให้แบบเดียวกันกับทุกสถานที่เกิด{' '}
+              {i.useTrueSolarTime && i.time && i.longitude !== undefined ? <>ดวงนี้ดวงอาทิตย์{corr < 0 ? 'ช้ากว่า' : 'เร็วกว่า'}นาฬิกา {Math.abs(corr)} นาที</> : <>ดวงนี้ใช้เวลาตามนาฬิกา เพราะยังไม่รู้เวลาเกิดหรือตำแหน่งของที่เกิด</>}
             </>
           ) : (
             <>
-              <b>Time:</b> Korean practice reads the hour by true solar time (진태양시). Korea's clocks follow 135°E, but Seoul lies near 127°E, so the sun in Seoul runs about 32 minutes behind the clock. For this reason Korean 만세력 apps move the hour boundaries about 30 minutes later (23:30, 01:30 and so on). This app applies the same correction for any birth place when sun time is on for Korean Saju in Birth details (it follows the Bazi choice unless you set it separately).{' '}
-              {i.useTrueSolarTime && i.time ? <>For this chart it is on: {Math.abs(corr)} minutes {corr < 0 ? 'behind' : 'ahead of'} the clock.</> : <>For this chart it is off, so clock time is used.</>}
+              <b>Time:</b> Korean practice reads the hour by true solar time (진태양시). Korea's clocks follow 135°E, but Seoul lies near 127°E, so the sun in Seoul runs about 32 minutes behind the clock. For this reason Korean 만세력 apps move the hour boundaries about 30 minutes later (23:30, 01:30 and so on). This app makes the same correction for any birth place.{' '}
+              {i.useTrueSolarTime && i.time && i.longitude !== undefined ? <>For this chart the sun is {Math.abs(corr)} minutes {corr < 0 ? 'behind' : 'ahead of'} the clock.</> : <>For this chart clock time is used, because the birth time or how far east or west the birth place lies is not known.</>}
             </>
           )}
         </p>
@@ -327,8 +330,9 @@ export default function SajuView({ chart: base, name }: { chart: ChartResult; na
   return (
     <>
       <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
-      <ChartHead system="saju" />
-      <SajuChartCard c={c} years={years} now={now} yNow={yNow} lang={lang} />
+      <ChartPart system="saju">
+        <SajuChartCard c={c} years={years} now={now} yNow={yNow} lang={lang} />
+      </ChartPart>
       <CopyText text={sajuText(c, name, now)} />
     </>
   )

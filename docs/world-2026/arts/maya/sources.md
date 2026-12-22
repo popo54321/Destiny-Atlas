@@ -1,6 +1,6 @@
 # Maya day count: source check
 
-Written 22 December 2026 for J61 by the historian, who had no part in `rules.md` or `calculation.md`. Marks and page letters (KT, VA, T, B, E, PL, MC, IX, H) are those of `rules.md`.
+Written 22 December 2026 for J63 by the historian, who had no part in `rules.md` or `calculation.md`. Marks and page letters (KT, VA, T, B, E, PL, MC, IX, H) are those of `rules.md`.
 
 ## What has to change before it is built
 

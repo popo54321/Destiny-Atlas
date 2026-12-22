@@ -13,6 +13,7 @@ import { PLAIN_CHART } from './plainChart.ts'
 import { PLAIN_LUCK } from './plainLuck.ts'
 import { PLAIN_ANALYSIS } from './plainAnalysis.ts'
 import { BAZI_VIEW_WORDS as W } from './viewWords.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 /** A grey note after the plain words: the art's own term. */
 function Term({ children }: { children: React.ReactNode }) {
@@ -32,7 +33,7 @@ function Bars({ rows }: { rows: { label: React.ReactNode; percent: number; cls?:
   return (
     <div className="elements">
       {rows.map((r, i) => (
-        <div key={i} className="el-row">
+        <div key={i} className="el-row" data-ask-as="line">
           <span className="el-name">{r.label}</span>
           <div className="bar">
             <div className={`fill ${r.cls ?? 'bg-accent'}`} style={{ width: `${(r.percent / max) * 100}%` }} />
@@ -66,7 +67,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
   const patternGod = patternKey(a.pattern)
   return (
     <>
-      <section className="card">
+      <section className="card" data-ask>
         <h2>
           {pa.strengthTitle} <Term>身強弱 · 喜用神</Term>
         </h2>
@@ -79,7 +80,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
             <span className="cn">{a.pattern.zh}</span> {w.patternName(patternGod, a.pattern.en)}
           </Term>
         </p>
-        <div className="chips-row">
+        <div className="chips-row" data-ask-as="line">
           <span className="small">
             <b>{pa.helps}</b> <Term>喜用</Term>
           </span>
@@ -87,7 +88,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
             <ElChip key={e} e={e} name={w.element[e]} means={pa.elementMeans[e]} />
           ))}
         </div>
-        <div className="chips-row">
+        <div className="chips-row" data-ask-as="line">
           <span className="small">
             <b>{pa.goEasy}</b> <Term>忌</Term>
           </span>
@@ -106,10 +107,11 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
           </ul>
           <p className="small muted">{w.strengthNote}</p>
         </details>
+        <AskAi title={pa.strengthTitle} />
       </section>
 
       <section className="card two-col">
-        <div>
+        <div data-ask>
           <h3>
             {w.tenGods.plainTitle} <Term>十神</Term>
           </h3>
@@ -127,8 +129,9 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
               extra: pa.points(g.points),
             }))}
           />
+          <AskAi title={w.tenGods.plainTitle} />
         </div>
-        <div>
+        <div data-ask>
           <h3>
             {pa.structuresTitle} <Term>五行結構</Term>
           </h3>
@@ -146,10 +149,11 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
               extra: pa.points(x.points),
             }))}
           />
+          <AskAi title={pa.structuresTitle} />
         </div>
       </section>
 
-      <section className="card">
+      <section className="card" data-ask>
         <h2>
           {w.stars.plainTitle} <Term>神煞</Term>
         </h2>
@@ -201,9 +205,10 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
             </p>
           )}
         </details>
+        <AskAi title={w.stars.plainTitle} />
       </section>
 
-      <section className="card">
+      <section className="card" data-ask>
         <h2>
           {w.interactions.plainTitle} <Term>刑沖合害</Term>
         </h2>
@@ -224,9 +229,10 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
             })}
           </ul>
         )}
+        <AskAi title={w.interactions.plainTitle} />
       </section>
 
-      <section className="card">
+      <section className="card" data-ask>
         <h2>
           {w.palaces.plainTitle} <Term>宮位 · 命卦</Term>
         </h2>
@@ -282,6 +288,7 @@ export default function ChartAnalysisView({ chart }: { chart: ChartResult }) {
             )}
           </tbody>
         </table>
+        <AskAi title={w.palaces.plainTitle} />
       </section>
     </>
   )

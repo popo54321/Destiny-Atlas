@@ -8,7 +8,7 @@ import { chartFor } from '../../people/personChart.ts'
 import { colourChoices, lightness, mix, paintOf } from './colours.ts'
 import { USUAL, scatter, wallpaperSize } from './draw.ts'
 
-const chart = chartFor({ ...DEFAULT_FORM, date: '1988-05-17', time: '09:30' }, 'next-day').chart!
+const chart = chartFor({ ...DEFAULT_FORM, date: '1988-05-17', time: '09:30' }).chart!
 
 describe('the colours', () => {
   it('are the lucky ones, never one that art says to avoid', () => {

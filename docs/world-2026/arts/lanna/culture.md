@@ -1,6 +1,6 @@
 # Lanna days: culture and wording check
 
-Written 22 December 2026 for J52 and J55 by the culture reader, who had no part in [rules.md](rules.md) or [calculation.md](calculation.md). I'm not from the north and don't speak for northern people. This check uses what Chiang Mai University, Rajamangala University of Technology Lanna (RMUTL), Wat That Kham and มรดกล้านนา have published; the links are in [sources.md](sources.md).
+Written 22 December 2026 for J52 and J57 by the culture reader, who had no part in [rules.md](rules.md) or [calculation.md](calculation.md). I'm not from the north and don't speak for northern people. This check uses what Chiang Mai University, Rajamangala University of Technology Lanna (RMUTL), Wat That Kham and มรดกล้านนา have published; the links are in [sources.md](sources.md).
 
 **Verdict: fine to build once section 1 is done.** Where the wording here differs from `rules.md`, use this file.
 

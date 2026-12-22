@@ -149,7 +149,7 @@ export function AgreeRows({ rows, lang, nearest, follow = true, note }: { rows: 
           const isOpen = open === row.key
           return (
             <li key={row.key} className={`agree-row v-${r.verdict ?? 'none'}${r.raw === 'split' ? ' was-split' : ''}`}>
-              <button className="agree-row-head" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : row.key)}>
+              <button className="agree-row-head" data-ask-keep aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : row.key)}>
                 <span className="agree-row-label">{row.label}</span>
                 <VerdictBadge v={r.verdict} lang={lang} />
                 <span className="agree-marks small">
@@ -220,7 +220,7 @@ export function TraditionPicker({ lang, compact = false }: { lang: Lang; compact
   const w = words(lang)
   const [own, setOwn] = useTradition()
   return (
-    <div className={`agree-picker${compact ? ' compact' : ''}`}>
+    <div className={`agree-picker${compact ? ' compact' : ''}`} data-no-ask>
       <label>
         <span>{w.pickerLabel}</span>{' '}
         <select value={own ?? ''} onChange={(e) => setOwn((e.target.value || null) as TraditionId | null)}>

@@ -1,6 +1,6 @@
 # Tibetan elements and the Mongolian seat: where they go in the app
 
-Written 22 December 2026 by the app expert for J58, from the code at `8e2b11f`. The rules are in `rules.md`, the dates in `calculation.md`, and what all new arts share is in `../app-fit.md`. No code was changed. `sources.md` and `culture.md` for this art weren't written yet, so check this file against them. J47 is changing the interface, so trace every function name again before building.
+Written 22 December 2026 by the app expert for J60, from the code at `8e2b11f`. The rules are in `rules.md`, the dates in `calculation.md`, and what all new arts share is in `../app-fit.md`. No code was changed. `sources.md` and `culture.md` for this art weren't written yet, so check this file against them. J47 is changing the interface, so trace every function name again before building.
 
 ## The answer in short
 
@@ -226,7 +226,7 @@ Today and Good days work unchanged, with grade words and no colour row. Compatib
 
 They belong with A1 and change nothing for the nine arts.
 
-1. **A yearly reading.** `yearAhead.year?: (p, from, to, w) => ArtYear[]`, where `ArtYear` has the art, first and last date, title, summary and rows (`name`, `mark`, `text`, `term`). `YearAhead` in `src/yearahead/types.ts` gets `years`; `yearArts` and `filterYear` include them; the engine never reads them. The year lord (J56) can use the same slot.
+1. **A yearly reading.** `yearAhead.year?: (p, from, to, w) => ArtYear[]`, where `ArtYear` has the art, first and last date, title, summary and rows (`name`, `mark`, `text`, `term`). `YearAhead` in `src/yearahead/types.ts` gets `years`; `yearArts` and `filterYear` include them; the engine never reads them. The year lord (J58) can use the same slot.
 2. **A match with no score.** `score` and `tone` on `ArtMatch` may be null. `compare`, `matchTogether`, `overallTone`, `matchText`, `MatchPage` and `matchCard` skip it in averages, counts and bars. Returning 50 isn't enough: the picture would print "50".
 3. **A topic with no view.** `ArtTopics.day` allows missing topics. `topicRow` and `readInSteps` in `src/calendar/gooddays/agree.ts` must skip them. Today a missing topic falls back to the day's own purpose and would be counted.
 

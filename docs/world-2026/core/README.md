@@ -1,4 +1,4 @@
-# The five arts Thai people use most (J63)
+# The five arts Thai people use most (J65)
 
 Po, 22 December 2026: "ดวงจีน, ดวงเกาหลี, ดวงญี่ปุ่น, ดวงอินเดีย, ดวงไทย are what Thai people probably using the most so I want even more extensive research to make sure we cover everything and our app is the best of the best of the best of the best on these topics."
 

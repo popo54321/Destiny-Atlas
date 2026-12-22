@@ -5,7 +5,6 @@ import { useMemo } from 'react'
 import type { ChartResult } from '../chart/engine/chart.ts'
 import { gdPerson, type GdPerson } from '../calendar/gooddays/person.ts'
 import type { Place } from '../core/time/index.ts'
-import { useZiHourRule, type ZiHourRule } from '../shared/settings.ts'
 import { activePerson, isUnfilled, personLabel, usePeople, type PeopleState, type Person } from './people.ts'
 import { birthPlace, chartFor } from './personChart.ts'
 
@@ -80,8 +79,8 @@ const resultFor = (s: PeopleState, p: Person, result: { chart?: ChartResult; err
   result ? personResult(s, p, result) : { ...personResult(s, p, {}), unfilled: true }
 
 /** Any saved person with their chart: the second person on Compatibility and Export. */
-export function personFor(s: PeopleState, p: Person, zi: ZiHourRule): PersonResult {
-  return resultFor(s, p, isUnfilled(p) ? null : chartFor(p.form, zi))
+export function personFor(s: PeopleState, p: Person): PersonResult {
+  return resultFor(s, p, isUnfilled(p) ? null : chartFor(p.form))
 }
 
 /** The person chosen in the header, without working out a chart: for pages that only need the birth details. */
@@ -93,8 +92,7 @@ export function useActivePerson(): { people: PeopleState; person: Person } {
 /** The person chosen in the header, with their chart or the reason there is none. */
 export function usePersonChart(): PersonResult {
   const { people: s, person: p } = useActivePerson()
-  const [zi] = useZiHourRule()
-  const result = useMemo(() => (isUnfilled(p) ? null : chartFor(p.form, zi)), [p, zi])
+  const result = useMemo(() => (isUnfilled(p) ? null : chartFor(p.form)), [p])
   return useMemo(() => resultFor(s, p, result), [s, p, result])
 }
 

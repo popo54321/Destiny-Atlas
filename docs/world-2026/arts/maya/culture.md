@@ -1,6 +1,6 @@
 # Maya day count: culture and respect
 
-Written 22 December 2026 for J52 and J61. I'm not Maya and don't speak for Maya people. No Maya person has read this file, `rules.md` or the present page. What follows comes from what Maya groups have published, and from studies that name the daykeepers they worked with.
+Written 22 December 2026 for J52 and J63. I'm not Maya and don't speak for Maya people. No Maya person has read this file, `rules.md` or the present page. What follows comes from what Maya groups have published, and from studies that name the daykeepers they worked with.
 
 **Verdict: fine to build, once the changes below are made.** `rules.md` already leaves out most of what could hurt a reader. The present page needs correcting even if the larger art is never built.
 

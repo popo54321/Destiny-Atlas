@@ -1,6 +1,6 @@
 # Bazi and Chinese date choosing: what a full practitioner gives that the app doesn't yet
 
-Written by the Bazi master for job J63, 22 December 2026. The code read was `src/arts/bazi/`, `src/calendar/`, `src/chart/engine/`, `src/core/almanac/`, `src/core/ganzhi/` and `src/sections/birth/`. Everything was run from a private copy. No app code was changed.
+Written by the Bazi master for job J65, 22 December 2026. The code read was `src/arts/bazi/`, `src/calendar/`, `src/chart/engine/`, `src/core/almanac/`, `src/core/ganzhi/` and `src/sections/birth/`. Everything was run from a private copy. No app code was changed.
 
 "Sample" means charts made by the app for Bangkok births from 1950 to 2009 at evenly spread dates and hours (6,000 charts unless a smaller number is given). It is not a survey of real people.
 

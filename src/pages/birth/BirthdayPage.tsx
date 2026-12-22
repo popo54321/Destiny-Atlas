@@ -11,7 +11,6 @@ import type { Both } from '../../sections/content.types.ts'
 import { BIRTH_DAYS, DAY_BUDDHAS, type BirthDay } from '../../sections/birth/birthday.ts'
 import { BIRTH_CHEDIS } from '../../sections/birth/chedis.ts'
 import { animalOfYear, chineseYearOf, thaiYearOf } from '../../sections/birth/chong.ts'
-import { USUAL_DAY_START } from '../../sections/birth/dayStart.ts'
 import { CHEDI_SOURCES, DAY_SOURCES } from '../../sections/birth/sources.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
@@ -22,6 +21,7 @@ import { Part, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { AnimalButtons, PlaceButton } from './Buttons.tsx'
 import { animalName, longDate, placeById, useBirthPerson, weekdayOf } from './helpers.ts'
 import { BIRTH_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './birth.css'
 
 export default function BirthdayPage({ go }: TabProps) {
@@ -78,17 +78,20 @@ export default function BirthdayPage({ go }: TabProps) {
   const d = DAY_BUDDHAS[day]
   const mineDay = !!person && !pickedDay
   const timeKnown = !!person?.views.timeKnown
-  // When the Thai day starts, as Birth details has it (06:00 unless changed): a birth before that belongs to the day before.
-  const start = person?.dayStart ?? USUAL_DAY_START
+  // The Thai day starts at 06:00: a birth before that belongs to the day before.
   const beforeDawn = mineDay && timeKnown && (day === 8 ? 4 : day) !== weekdayOf(person!.birth) + 1
   const wednesday = day === 4 || day === 8
+  // A weekday or animal picked by hand is not the person's own, so their birth date stays out.
+  const people = mineDay ? undefined : []
+  const askPart = mineDay ? 'person' : 'nobody'
+  const summary = animal ? w.summary(t(d.name), words.animalYear(animalName(animal, lang))) : t(d.name)
   const chedi = animal && BIRTH_CHEDIS[animal]
   const place = chedi && placeById(chedi.place)
 
   return (
-    <div className="shelf-page birth-page">
+    <div className="shelf-page birth-page" data-ask data-ask-in={`${w.title} · ${summary}`}>
       {intro}
-      <AdjustRow className="shelf-adjust" title={words.adjust} summary={animal ? w.summary(t(d.name), words.animalYear(animalName(animal, lang))) : t(d.name)}>
+      <AdjustRow className="shelf-adjust" title={words.adjust} summary={summary}>
         {person && (
           <button
             type="button"
@@ -112,7 +115,7 @@ export default function BirthdayPage({ go }: TabProps) {
         </div>
       </AdjustRow>
 
-      <section className="card birth-answer" style={{ borderColor: d.colour.hex }}>
+      <section className="card birth-answer" style={{ borderColor: d.colour.hex }} data-ask>
         <p className="birth-lead">{w.born(t(d.name))}</p>
         <h3>{t(d.image)}</h3>
         <p className="small muted">{t(d.pang)}</p>
@@ -123,26 +126,27 @@ export default function BirthdayPage({ go }: TabProps) {
           <span className="birth-swatch" style={{ background: d.colour.hex }} aria-hidden="true" />
           {w.colour}: <strong>{t(d.colour)}</strong>
         </p>
-        {beforeDawn && <p className="shelf-notice small">{w.beforeDawn(t(d.name), start)}</p>}
-        {mineDay && !timeKnown && !wednesday && start.rule !== 'midnight' && <p className="shelf-notice small">{w.noTime(start)}</p>}
+        {beforeDawn && <p className="shelf-notice small">{w.beforeDawn(t(d.name))}</p>}
+        {mineDay && !timeKnown && !wednesday && <p className="shelf-notice small">{w.noTime}</p>}
         {wednesday && (
           <p className="shelf-notice small">
-            {mineDay && !timeKnown ? w.wednesdayNoTime(start) : w.wednesday(start)}{' '}
+            {mineDay && !timeKnown ? w.wednesdayNoTime : w.wednesday}{' '}
             <button type="button" className="btn secondary birth-inline" onClick={() => show(day === 4 ? 8 : 4)}>
               {w.see(t(DAY_BUDDHAS[day === 4 ? 8 : 4].name))}
             </button>
           </p>
         )}
+        <AskAi title={w.born(t(d.name))} people={people} />
       </section>
 
-      <Part title={w.story}>
+      <Part title={w.story} ask="nobody">
         <p>{t(d.story)}</p>
         <p>
           <strong>{w.look}</strong>: {t(d.look)}
         </p>
       </Part>
 
-      <Part title={w.prayerTitle}>
+      <Part title={w.prayerTitle} ask={askPart}>
         <ChantSizeButtons />
         <h4>{w.first}</h4>
         <ChantText text={NAMO.text} />
@@ -155,7 +159,7 @@ export default function BirthdayPage({ go }: TabProps) {
           <strong>{w.means}</strong>: {w.shortMeans}
         </p>
         {w.soundKey && <p className="small muted">{w.soundKey}</p>}
-        <Fold title={w.full}>
+        <Fold title={w.full} eager>
           <p>{w.fullNote(d.rounds)}</p>
           <ChantText text={d.full.text} sound={d.full.sound} />
           <p>
@@ -173,8 +177,8 @@ export default function BirthdayPage({ go }: TabProps) {
       </Part>
 
       {animal && chedi && place ? (
-        <Part title={w.chediTitle(words.animalYear(animalName(animal, lang)))}>
-          <PlaceButton id={chedi.place} go={go} lead={w.openPlace} />
+        <Part title={w.chediTitle(words.animalYear(animalName(animal, lang)))} ask={person && !pickedAnimal ? 'person' : 'nobody'}>
+          <PlaceButton id={chedi.place} go={go} hint={w.openPlace} />
           <p>{t(place.why)}</p>
           {chedi.nearer && <p>{t(chedi.nearer)}</p>}
           {!pickedAnimal && thaiAnimal !== newYearAnimal && (
@@ -199,6 +203,7 @@ export default function BirthdayPage({ go }: TabProps) {
           {w.toChong}
         </button>
       </p>
+      <AskAi title={w.title} people={people} />
       <Fold title={words.sources}>
         <Sources sources={[...DAY_SOURCES, ...CHEDI_SOURCES]} />
       </Fold>

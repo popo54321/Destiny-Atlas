@@ -1,6 +1,6 @@
 # The moon book: source check
 
-Written 22 December 2026 by the historian and source checker, for J60. I had no part in `rules.md`, `calculation.md` or `culture.md`. I downloaded the sources again and compared the rules with the originals.
+Written 22 December 2026 by the historian and source checker, for J62. I had no part in `rules.md`, `calculation.md` or `culture.md`. I downloaded the sources again and compared the rules with the originals.
 
 **Marks.** *Sourced*: an opened source says it. *Partly*: a source says something close, or only part of it. *Ours*: the app's own choice. "Texts" counts copies. The medieval copies are one family, so however many agree, they are **one independent voice**.
 

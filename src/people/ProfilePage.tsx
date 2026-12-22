@@ -1,11 +1,10 @@
 import { useMemo, useRef, useState } from 'react'
 import ChartForm from '../chart/ChartForm.tsx'
 import type { FormState } from '../chart/formState.ts'
-import { useZiHourRule } from '../shared/settings.ts'
 import { BRANCH_INFO, STEM_INFO } from '../core/ganzhi/index.ts'
 import { addPerson, confirmPerson, downloadPeople, importPeople, isUnfilled, personLabel, removePerson, setActive, setLocked, setMe, updatePerson } from './people.ts'
 import { vowsOf } from './vows.ts'
-import { timeNotes } from './personChart.ts'
+import { birthCount } from './personChart.ts'
 import { usePersonChart } from './usePerson.ts'
 import PersonSelect from './PersonSelect.tsx'
 import { useLang, pick } from '../i18n/lang.ts'
@@ -24,16 +23,13 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
   const { people: s, person } = result
   const [lang] = useLang()
   const w = pick(W, lang)
-  const [zi, setZi] = useZiHourRule()
   const { combined } = useLens()
-  const form = useMemo(() => ({ ...person.form, ziHourRule: zi }), [person.form, zi])
   const locked = !!person.locked
   const onChange = (f: FormState) => {
     if (locked) return
-    if (f.ziHourRule !== zi) setZi(f.ziHourRule)
     updatePerson(person.id, f)
   }
-  const notes = useMemo(() => timeNotes(person.form, zi, lang), [person.form, zi, lang])
+  const count = useMemo(() => birthCount(person.form, lang), [person.form, lang])
   const label = personLabel(person, undefined, lang)
   const fileRef = useRef<HTMLInputElement>(null)
   const [msg, setMsg] = useState('')
@@ -90,7 +86,7 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
           </button>
         </div>
       )}
-      <ChartForm value={form} onChange={onChange} timeNotes={notes} locked={locked} />
+      <ChartForm value={person.form} onChange={onChange} count={count} locked={locked} />
 
       {/* It only counts in the combined answer, so it shows only while the arts are combined (J47). */}
       {combined && (

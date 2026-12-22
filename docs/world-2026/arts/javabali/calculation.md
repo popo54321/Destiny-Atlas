@@ -1,6 +1,6 @@
 # Java and Bali: how to calculate
 
-Written 22 December 2026 by the calendar and calculation expert for J59. It covers the arithmetic only. Meanings, and the wording of unkind results, are in `rules.md` and `culture.md`. Result names such as Pati (death) appear here because the code needs them. They are not text for the app.
+Written 22 December 2026 by the calendar and calculation expert for J61. It covers the arithmetic only. Meanings, and the wording of unkind results, are in `rules.md` and `culture.md`. Result names such as Pati (death) appear here because the code needs them. They are not text for the app.
 
 ## Decisions in brief
 

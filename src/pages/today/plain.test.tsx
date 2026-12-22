@@ -18,7 +18,7 @@ import type { Lang } from '../../i18n/lang.ts'
 const NOTE = /\b(today-term|luck-term|muted)\b/
 const VOID = new Set(['input', 'br', 'img', 'hr', 'meta', 'link'])
 
-/** The text a reader sees outside the small grey notes (attributes such as tooltips left out). */
+/** The text a reader sees at first (folded reasons left out) outside the small grey notes (attributes such as tooltips left out). */
 function mainText(html: string): string[] {
   const out: string[] = []
   const stack: boolean[] = []
@@ -30,7 +30,7 @@ function mainText(html: string): string[] {
       continue
     }
     if (close) stack.pop()
-    else if (!self && !VOID.has(tag.toLowerCase())) stack.push(NOTE.test(/class="([^"]*)"/.exec(attrs)?.[1] ?? ''))
+    else if (!self && !VOID.has(tag.toLowerCase())) stack.push(/ hidden=/.test(attrs) || NOTE.test(/class="([^"]*)"/.exec(attrs)?.[1] ?? ''))
   }
   return out
 }

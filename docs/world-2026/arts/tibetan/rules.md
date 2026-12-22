@@ -1,6 +1,6 @@
 # Tibetan elements: the rules
 
-Written 22 December 2026 by the master for J58. Year boundaries, time zones and test cases are in `calculation.md`. This file has the rules, the tables and what each result means.
+Written 22 December 2026 by the master for J60. Year boundaries, time zones and test cases are in `calculation.md`. This file has the rules, the tables and what each result means.
 
 **How to read it.** "Rule" means an opened source gives it. "Our wording" means the rule is sourced and the kind English sentence is ours. "Our choice" means the sources left something open. Source letters are listed at the end.
 

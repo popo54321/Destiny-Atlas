@@ -4,7 +4,7 @@
 // กร๊าฟชีวิตและหมอดูเลข 7 ตัว; when each row changes (06:00, ขึ้น 1 ค่ำ, and ขึ้น 1 ค่ำ เดือน 5) follows
 // หมอชิต บางบำหรุ. Both are in SEVEN_SOURCES. The day starts as the Thai chart's does, 06:00 unless
 // the person chose sunrise or midnight.
-import { S, thaiDayStart } from '../../arts/thai/thai.ts'
+import { S, THAI_DAY_START } from '../../arts/thai/thai.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { addDays } from '../../core/time/date.ts'
 import { PLACES, type SevenPlace } from './sevenText.ts'
@@ -58,7 +58,7 @@ export interface SevenPerson {
 }
 export function sevenOf(chart: ChartResult): SevenPerson {
   const { date, time } = chart.input
-  const dayBefore = !!time && time.hour * 60 + time.minute < thaiDayStart(chart).minute
+  const dayBefore = !!time && time.hour * 60 + time.minute < THAI_DAY_START
   const d = dayBefore ? addDays(date, -1) : date
   const weekday = S.weekday(d) + 1
   const lunar = S.toThaiLunar(d)

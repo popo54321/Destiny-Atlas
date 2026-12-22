@@ -1,6 +1,6 @@
 # Java and Bali: the rules and what they mean
 
-Written by the master for job J59, 22 December 2026. Day boundaries, the day number and test cases are in `calculation.md`. Everything here was read in an Indonesian, Javanese or English source and put into my own words. "Our wording" marks a kind version of a harsh line. Names marked † are our own Thai spelling.
+Written by the master for job J61, 22 December 2026. Day boundaries, the day number and test cases are in `calculation.md`. Everything here was read in an Indonesian, Javanese or English source and put into my own words. "Our wording" marks a kind version of a harsh line. Names marked † are our own Thai spelling.
 
 **How to read the marks.** Every table says **Java** or **Bali**. The two are shown side by side in the app and never mixed into one sentence without saying so.
 

@@ -82,8 +82,8 @@ export const noteText = (n: ZiweiNote): string =>
   n.kind === 'leap'
     ? `Born in a leap month (閏${n.month}月): ${n.first ? 'days 1 to 15 count as that month' : 'days 16 onward count as the next month'}.`
     : n.nextDay
-      ? 'Born after 23:00: counted as the 子 hour of the next lunar day (the app setting).'
-      : 'Born after 23:00: counted as the 子 hour of the same lunar day (the app setting).'
+      ? 'Born after 23:00: counted as the 子 hour of the next lunar day.'
+      : 'Born after 23:00: counted as the 子 hour of the same lunar day.'
 
 const B = (b: Branch) => BRANCHES.indexOf(b)
 const S = (s: Stem) => STEMS.indexOf(s)
@@ -216,7 +216,7 @@ export const lunarText = (l: LunarDate) => `${l.yearStem}${l.yearBranch} year, $
 /** Builds the chart from the app's birth chart. Null when the birth time is unknown. */
 export function ziweiChart(bazi: ChartResult): ZiweiChart | null {
   if (!bazi.input.time) return null
-  // Zi Wei can count sun time and the 23:00 hour differently from Bazi (Birth details).
+  // Zi Wei's own way of counting the birth time (chart/engine/artTime.ts).
   const chart = chartForArt(bazi, 'ziwei')
   const u = chart.usedLocalTime
   // The hour from 23:00 is 子; with the next-day rule it also moves the date on (as for the Bazi day pillar).

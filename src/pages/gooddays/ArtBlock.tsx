@@ -51,11 +51,13 @@ export default function ArtBlock({ a: day, iso, showName, waking, lang }: { a: A
       <ul className="small">
         {a.reasons.map((r) => (
           <li key={r} className="harmony">
+            <span className="ask-lead">{gradeWord('Good', lang)}: </span>
             <TermText s={r} />
           </li>
         ))}
         {a.warnings.map((r) => (
           <li key={r} className="tension">
+            <span className="ask-lead">{gradeWord('Avoid', lang)}: </span>
             <TermText s={r} />
           </li>
         ))}

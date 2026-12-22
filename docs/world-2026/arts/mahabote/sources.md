@@ -1,6 +1,6 @@
 # Mahabote: source check
 
-Written 22 December 2026 for J57 by the historian, who had no part in writing the rules. It checks `rules.md` and `calculation.md`. The Burmese was read by me and has had no native reader.
+Written 22 December 2026 for J59 by the historian, who had no part in writing the rules. It checks `rules.md` and `calculation.md`. The Burmese was read by me and has had no native reader.
 
 **Result: still a full art, after the changes in section 1.** The birth-house rule is solid. The readings no longer have to rest on one man: a second Burmese astrologer has published all seven. The largest weak point is now the seven kinds of year.
 

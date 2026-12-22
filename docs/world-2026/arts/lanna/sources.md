@@ -1,6 +1,6 @@
 # Lanna days: source check
 
-Written 22 December 2026 for J52 and J55 by the historian, who had no part in [rules.md](rules.md) or [calculation.md](calculation.md). Where this file differs from them, use this one.
+Written 22 December 2026 for J52 and J57 by the historian, who had no part in [rules.md](rules.md) or [calculation.md](calculation.md). Where this file differs from them, use this one.
 
 **In short**
 

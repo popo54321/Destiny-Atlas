@@ -14,6 +14,7 @@ import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
 import { AgreeRows, TraditionPicker } from '../../shared/agree/AgreeBlock.tsx'
+import { thatDay } from '../../i18n/thatDay.ts'
 import { dayRows, daySentence } from '../../shared/agree/rows.ts'
 import { personLabel } from '../../people/people.ts'
 import { dayLuck } from '../../lucky/forPerson.ts'
@@ -40,6 +41,7 @@ import RightNowList from './RightNowList.tsx'
 import TodayArt from './TodayArt.tsx'
 import TodayTimeline from './TodayTimeline.tsx'
 import EachArtAnswer from './EachArtAnswer.tsx'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
@@ -51,9 +53,10 @@ import { pick as pickWords } from '../../i18n/lang.ts'
  * any other day the parts about the present moment are left out. With `wide`
  * (the Today tab on a computer, ROADMAP J21) the answer card and the lucky
  * colours sit in a column beside "Why?", which starts open. `after` is shown right
- * under the answer (the Today tab's festivals, J39).
+ * under the answer (the Today tab's festivals, J39). With `askAll`, the "Ask AI" at the end takes the
+ * whole panel around the reading (the Calendar's day panel), not the reading alone.
  */
-export function DayReading({ iso: day, head, after, wide = false }: { iso?: string; head?: ReactNode; after?: ReactNode; wide?: boolean }) {
+export function DayReading({ iso: day, head, after, wide = false, askAll = false }: { iso?: string; head?: ReactNode; after?: ReactNode; wide?: boolean; askAll?: boolean }) {
   const who = usePerson()
   const [lang] = useLang()
   const [saved, setSaved] = useState(load)
@@ -76,6 +79,8 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
   /** The minute of the day for the "now" marks: none on any day but today. */
   const minute = live ? now.minute : undefined
   const pick = (today: Tr, other: Tr) => tr(live ? today : other)
+  /** The arts' words speak of today; on another day they speak of that day. */
+  const about = <T,>(x: T): T => (live ? x : thatDay(x))
   const { waking } = saved
   const person = who?.views ?? null
 
@@ -114,7 +119,7 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
       {grade && ag && (
         <DayVerdict
           grade={grade}
-          head={ag.head}
+          head={about(ag.head)}
           sentence={daySentence(ag, lang)}
           nearest={nearest}
           lang={lang}
@@ -150,13 +155,13 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
     <>
       {arts.length > 0 && (
         <details className="today-why" open={wide || undefined}>
-          <summary className="btn today-why-btn">
+          <summary className="btn today-why-btn" data-no-ask>
             <span className="today-why-closed">
               {pickWords(W).why} <span className="today-why-more">{pickWords(W).whyMore}</span>
             </span>
             <span className="today-why-open">{pickWords(W).hideWhy}</span>
           </summary>
-          {lens.combined && ag && <AgreeRows rows={dayRows(ag, lang)} lang={lang} nearest={nearest} note={<TraditionPicker lang={lang} compact />} />}
+          {lens.combined && ag && <AgreeRows rows={about(dayRows(ag, lang))} lang={lang} nearest={nearest} note={<TraditionPicker lang={lang} compact />} />}
           {grade && !solo && (
             <>
               <h4>{pickWords(W).allArtsTogetherThrough}</h4>
@@ -172,7 +177,7 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
           )}
 
           <h3>{solo ? pickWords(W).theDayHourByHour : pickWords(W).eachArtThroughDay}</h3>
-          <p className="small muted">{pickWords(W).barsHelp(purpose.en, purpose.th)}</p>
+          <p className="small muted" data-no-ask>{pickWords(W).barsHelp(purpose.en, purpose.th)}</p>
           {byGroup.map(({ g, arts: list }) => (
             <div key={g.id} className="gd-culture">
               <h4 className="gd-culture-name">
@@ -195,7 +200,7 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
   const luck = <DayLuck pick={pick} person={person} whoName={who ? personLabel(who.person, who.index, lang) : undefined} date={date} weekday={weekday} arts={lens.arts} today={live} />
 
   return (
-    <div className="calendar good-days today-page">
+    <div className="calendar good-days today-page" data-ask={askAll ? undefined : ''} data-ask-in={[longDate(iso), pickWords(W).readFor(tr(aim)), pickWords(W).timesAreFor(place.name, placeName(place))].join(' · ')}>
       {head}
       <p className="today-when">
         <b>{longDate(iso)}</b>{' '}
@@ -233,6 +238,7 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
           {luck}
         </>
       )}
+      {arts.length > 0 && <AskAi title={live ? `${pickWords(W).today}: ${longDate(iso)}` : longDate(iso)} />}
     </div>
   )
 }

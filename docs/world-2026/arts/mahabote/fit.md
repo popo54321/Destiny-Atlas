@@ -1,6 +1,6 @@
 # Mahabote: where it goes in the app
 
-Written 22 December 2026 by the app expert for J57. A design only; no code was changed. It comes after the other files here and follows them in this order: `sources.md` decides what may be said, `culture.md` how it is said, `calculation.md` the dates and `rules.md` the rest. What all new arts share is in [`../app-fit.md`](../app-fit.md), and the shared code changes are described in [`../tibetan/fit.md`](../tibetan/fit.md).
+Written 22 December 2026 by the app expert for J59. A design only; no code was changed. It comes after the other files here and follows them in this order: `sources.md` decides what may be said, `culture.md` how it is said, `calculation.md` the dates and `rules.md` the rest. What all new arts share is in [`../app-fit.md`](../app-fit.md), and the shared code changes are described in [`../tibetan/fit.md`](../tibetan/fit.md).
 
 Functions were read on the research branch. `main` has since taken J47, J54 and "Ask AI" (#194), so trace each name again before building.
 
@@ -379,7 +379,7 @@ Every day of 2027, the app's three test people, the real Mahabote day table and 
 | Charms | The coconut hung for the house nat: describe it, offer nothing | Needs a source check |
 | Dreams, lucky home | Nothing. The "nothing yet" note, with entries folded | |
 
-Unlucky ages: nothing. J62 is planning these sections for the whole world, so fit in with it.
+Unlucky ages: nothing. J64 is planning these sections for the whole world, so fit in with it.
 
 ### A look of its own
 
@@ -506,4 +506,4 @@ These are mine and not from any source.
 - The half voice, the vote of −0.5 for "patience", the good-day points and the list of purposes are our choices.
 - The combined run didn't cover Compatibility.
 - The chart was drawn in a test browser. No real phone, no Android app.
-- **Job numbers clash:** `main` used J55 for "Ask AI", while this branch has J55 for northern วันเสีย. Whoever merges has to renumber.
+- **Job numbers clash:** `main` used J57 for "Ask AI", while this branch has J57 for northern วันเสีย. Whoever merges has to renumber.

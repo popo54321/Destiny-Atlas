@@ -12,6 +12,7 @@ import { Fold } from '../../shared/answer/Fold.tsx'
 import { Lines, Sources } from '../shelf/Shelf.tsx'
 import { todayYmd } from '../birth/helpers.ts'
 import { SMALL_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import './small.css'
 
 export default function KoreanYearBook({ birth }: { birth: YMD }) {
@@ -24,9 +25,9 @@ export default function KoreanYearBook({ birth }: { birth: YMD }) {
   if (!r) return null
   const verse = VERSES[r.code]
   return (
-    <div className="small-art">
+    <div className="small-art" data-ask>
       <p>{w.intro}</p>
-      <div className="year-pick" role="group" aria-label={w.pickYear}>
+      <div className="year-pick" data-no-ask role="group" aria-label={w.pickYear}>
         <button type="button" className="btn secondary" onClick={() => setYear(year - 1)} disabled={r.age <= 1 || year <= now - 1}>
           ‹ {yearIn(year - 1, lang)}
         </button>
@@ -45,7 +46,7 @@ export default function KoreanYearBook({ birth }: { birth: YMD }) {
       </div>
       <p className="small muted">{w.from(longDate(seollal(year), lang))}</p>
       <p className="small muted">{w.belief}</p>
-      <Fold title={w.howTitle}>
+      <Fold title={w.howTitle} eager>
         <p className="small muted">{w.verse}</p>
         <blockquote className="old-verse">
           <p lang="zh-Hant">{verse.hanja}</p>
@@ -60,6 +61,7 @@ export default function KoreanYearBook({ birth }: { birth: YMD }) {
         <Lines items={[...w.about]} />
         <Sources sources={TOJEONG_SOURCES} />
       </Fold>
+      <AskAi title={w.title} />
     </div>
   )
 }

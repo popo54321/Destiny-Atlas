@@ -17,7 +17,7 @@ import { FIRST_TIME } from '../../sections/festivals/firstTime.ts'
 import { nameOn } from '../../sections/festivals/upcoming.ts'
 import { askFestival } from '../festivals/handoff.ts'
 import { isoOf } from '../../core/time/index.ts'
-import { useBackCloses } from '../../app/back.ts'
+import { openPanels, useBackCloses } from '../../app/back.ts'
 import { DayReading } from '../today/TodayPage.tsx'
 import { CALENDAR_PAGE_WORDS } from './words.ts'
 import { dayMonth, longDate } from './longDate.ts'
@@ -62,7 +62,8 @@ export default function DaySheet({ iso, culture, cultures, fests, plan, onClose,
   useEffect(() => {
     if (beside) return
     const esc = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') close.current()
+      // A panel over this one (Adjust, Ask AI) closes first; this sheet counts as one itself.
+      if (e.key === 'Escape' && openPanels() < 2) close.current()
     }
     document.addEventListener('keydown', esc)
     return () => document.removeEventListener('keydown', esc)
@@ -100,26 +101,26 @@ export default function DaySheet({ iso, culture, cultures, fests, plan, onClose,
               </li>
             ))}
           </ul>
-          <p className="small muted">{dw.festivalMore}</p>
+          <p className="small muted" data-no-ask>{dw.festivalMore}</p>
         </section>
       )}
       {plan && <ChineseDay d={plan} />}
       <section className="mg-sheet-part">
         <h4>{dw.yourDay}</h4>
-        <DayReading iso={iso} />
+        <DayReading iso={iso} askAll />
       </section>
     </>
   )
   if (beside)
     return (
-      <section className="mg-sheet mg-beside-panel" aria-label={dw.yourDayWhen(when)}>
+      <section className="mg-sheet mg-beside-panel" data-ask aria-label={dw.yourDayWhen(when)}>
         {body}
       </section>
     )
   return (
     <div className="mg-sheet-wrap">
       <div className="mg-sheet-back" onClick={onClose} aria-hidden="true" />
-      <section className="mg-sheet" role="dialog" aria-modal="true" aria-label={dw.yourDayWhen(when)} tabIndex={-1} ref={box}>
+      <section className="mg-sheet" data-ask role="dialog" aria-modal="true" aria-label={dw.yourDayWhen(when)} tabIndex={-1} ref={box}>
         {body}
       </section>
     </div>

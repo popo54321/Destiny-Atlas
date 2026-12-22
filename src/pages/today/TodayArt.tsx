@@ -7,6 +7,7 @@ import TodayTimeline from './TodayTimeline.tsx'
 import TermText from '../gooddays/TermText.tsx'
 import { artDayLine, splitBest } from './plainToday.ts'
 import { artName } from './dayParts.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 
 /** One art through the day: its verdict, best time, hours and, opened, its reasons. */
@@ -16,7 +17,7 @@ export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDa
   const best = a.best ? splitBest(a.best) : null
   const hasSlots = !!a.slots?.length
   return (
-    <div className="gd-art">
+    <div className="gd-art" data-ask>
       <div className="gd-art-head">
         <b>{artName(a.art)}</b> <span className="today-term">{ART_NAMES[a.art].native}</span>{' '}
         <span className={`grade ${a.grade.toLowerCase()}`}>{tr(GRADE_WORD[a.grade])}</span>
@@ -33,30 +34,34 @@ export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDa
       ) : (
         <p className="small muted gd-noslots">{pick(W).wholeDayOnly}</p>
       )}
-      <button className="link-btn small" aria-expanded={open} onClick={() => setOpen(!open)}>
-        {open ? pick(W).hideTheReasons : pick(W).whyThisRating}
-      </button>
-      {open && (
-        <div className="small">
-          {a.slotsNote && (
-            <p>
-              <TermText s={a.slotsNote} />
-            </p>
-          )}
-          <ul>
-            {a.reasons.map((r) => (
-              <li key={r} className="harmony">
-                <TermText s={r} />
-              </li>
-            ))}
-            {a.warnings.map((r) => (
-              <li key={r} className="tension">
-                <TermText s={r} />
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
+      <div className="ask-row">
+        <button className="link-btn small" aria-expanded={open} onClick={() => setOpen(!open)}>
+          {open ? pick(W).hideTheReasons : pick(W).whyThisRating}
+        </button>
+        <AskAi title={artName(a.art)} />
+      </div>
+      {/* Folded, the reasons are still in what "Ask AI" copies. */}
+      <div className="small" hidden={!open} data-ask-keep>
+        {a.slotsNote && (
+          <p>
+            <TermText s={a.slotsNote} />
+          </p>
+        )}
+        <ul>
+          {a.reasons.map((r) => (
+            <li key={r} className="harmony">
+              <span className="ask-lead">{pick(W).good}: </span>
+              <TermText s={r} />
+            </li>
+          ))}
+          {a.warnings.map((r) => (
+            <li key={r} className="tension">
+              <span className="ask-lead">{pick(W).poor}: </span>
+              <TermText s={r} />
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   )
 }

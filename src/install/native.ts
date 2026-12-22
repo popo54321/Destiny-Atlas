@@ -34,6 +34,14 @@ export async function shareTextFile(filename: string, text: string): Promise<voi
   })
 }
 
+/** Offers a text through Android's share sheet, so it can go straight into a chat app. */
+export async function shareText(text: string): Promise<void> {
+  const { Share } = await import('@capacitor/share')
+  await Share.share({ text }).catch(() => {
+    // The person closed the share sheet.
+  })
+}
+
 /** The same for a file that isn't text, such as a picture. */
 export async function shareFile(filename: string, blob: Blob): Promise<void> {
   const { Filesystem, Directory } = await import('@capacitor/filesystem')

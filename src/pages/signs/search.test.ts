@@ -28,3 +28,14 @@ describe('sign search', () => {
     expect(searchSigns(SIGNS, '').found).toHaveLength(SIGNS.length)
   })
 })
+
+describe('sign readings', () => {
+  // Two tags beside the same tradition, "a warning" and "good or bad", read as a mistake (J54).
+  it('say what each is about when one tradition has several that differ', () => {
+    for (const s of SIGNS)
+      for (const r of s.readings) {
+        const same = s.readings.filter((x) => x.tradition === r.tradition)
+        if (new Set(same.map((x) => x.tone)).size > 1) expect(r.where, `${s.id} ${r.tradition}`).toBeTruthy()
+      }
+  })
+})

@@ -13,7 +13,7 @@ This document was made by Po's divination app (Holy Moo), which works out each a
 - Born: 1994-04-15 09:31, Asia/Bangkok (UTC+07:00), lat 13.75, long 100.50
 - Gender: male
 - Birth moment (UTC): 1994-04-15 02:31
-- Bazi pillars: year 甲戌, month 戊辰, day 辛未, hour 癸巳; clock time used for the pillars; the day changes at 23:00
+- Bazi pillars: year 甲戌, month 戊辰, day 辛未, hour 癸巳; true solar time used for the pillars (-18 minutes from clock time); the day changes at 23:00
 
 ## Second person: London 1987
 
@@ -23,11 +23,11 @@ Included for compatibility questions: birth details, profiles and periods below.
 - Born: 1987-11-03 22:10, Europe/London (UTC+00:00), lat 51.50, long -0.13
 - Gender: female
 - Birth moment (UTC): 1987-11-03 22:10
-- Bazi pillars: year 丁卯, month 庚戌, day 丙辰, hour 己亥; clock time used for the pillars; the day changes at 23:00
+- Bazi pillars: year 丁卯, month 庚戌, day 丙辰, hour 己亥; true solar time used for the pillars (16 minutes from clock time); the day changes at 23:00
 
 ## School choices
 
-- Bazi 八字 with the Chinese almanac 通勝: Ziping (子平) school; the year starts at 立春 (Start of Spring) and each month at its exact 節 solar term; the day changes at 23:00 (the 子 hour starts the next day); birth pillars from clock time; almanac (宜/忌, officers, gods, mansions) as lunar-typescript gives it.
+- Bazi 八字 with the Chinese almanac 通勝: Ziping (子平) school; the year starts at 立春 (Start of Spring) and each month at its exact 節 solar term; the day changes at 23:00 (the 子 hour starts the next day); birth pillars from true solar time; almanac (宜/忌, officers, gods, mansions) as lunar-typescript gives it.
 - Zi Wei Dou Shu 紫微斗數: This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead). Ages are nominal (虛歲); 流月 by the 斗君 rule; 流日 counted from the month palace.
 - Feng shui Flying Stars 玄空飛星: Shen school (沈氏玄空) for the stars, with replacement charts (替卦) past 4.5° from a mountain's middle; Eight Mansions (八宅) for the Gua number (Gua 5 counts as 2 for men, 8 for women); years from 立春, months from the 節 solar terms; the daily star (日家紫白) switches at the 甲子 day nearest each solstice.
 - Nine Star Ki 九星気学 with the Japanese almanac 暦: Modern Nine Star Ki (九星気学, as set by Sonoda Shinjirō): years from 立春 and months from the 節 solar terms; day stars switch at the 甲子 day nearest each solstice (no special rule for the rare 240-day gap); 六曜 and 不成就日 from the Japanese lunar date; 天赦日, 一粒万倍日, 三隣亡 and 十二直 by the solar month, counting the whole day a solar term falls on as the new month; 甲子の日, 鬼宿日, 寅の日 and 巳の日 by their own cycles; 天一天上, 大犯土, 小犯土 and 土用 as spells (土用 without its 間日).
@@ -46,7 +46,7 @@ Timing: Day pillars and the almanac follow the calendar date. Solar-term times a
 
 Name: Po
 Gender: male
-Birth: 1994-04-15T09:31 (Asia/Bangkok)
+Birth: 1994-04-15T09:31 (Asia/Bangkok), true solar time applied
 Day Master: 辛 Xin (Yin Metal)
 
 | | Hour | Day | Month | Year |
@@ -85,6 +85,7 @@ Current year 2026 (Bazi year from 立春 Start of Spring): 丙午 Bing Wu, stem 
 App's outlook: current luck pillar challenging, current year challenging
 
 Calculation notes:
+- Day and hour pillars use true solar time (-18 minutes from clock time).
 - Day pillar changes at 23:00 (early/late Zi hour not split).
 
 ### Periods in this range (Po)
@@ -97,7 +98,7 @@ Calculation notes:
 
 Name: London 1987
 Gender: female
-Birth: 1987-11-03T22:10 (Europe/London)
+Birth: 1987-11-03T22:10 (Europe/London), true solar time applied
 Day Master: 丙 Bing (Yang Fire)
 
 | | Hour | Day | Month | Year |
@@ -136,6 +137,7 @@ Current year 2026 (Bazi year from 立春 Start of Spring): 丙午 Bing Wu, stem 
 App's outlook: current luck pillar favourable, current year favourable
 
 Calculation notes:
+- Day and hour pillars use true solar time (16 minutes from clock time).
 - Day pillar changes at 23:00 (early/late Zi hour not split).
 
 ### Periods in this range (London 1987)
@@ -151,7 +153,7 @@ Timing: Day lines follow the calendar date and the Chinese lunar date (lunar-typ
 ### Profile chart data (Po)
 
 Zi Wei Dou Shu (紫微斗數) chart for Po, 三合 school
-Birth: 1994-04-15 09:31; lunar 甲戌 year, month 3, day 5; hour 巳; male
+Birth: 1994-04-15 09:31 (sun time 09:12); lunar 甲戌 year, month 3, day 5; hour 巳; male
 命宮 Life palace: 乙亥; 身宮 Body palace: 酉 (夫妻); 五行局: 火六局; 命主 巨門; 身主 文昌
 Birth 四化 (stem 甲): 廉貞化祿 in 遷移, 破軍化權 in 福德, 武曲化科 in 夫妻, 太陽化忌 in 兄弟
 命宮 乙亥 大限 6-15 絕: 天喜 天刑 台輔 孤辰 天空
@@ -178,7 +180,7 @@ Lunar year 2027 丁未 (nominal age 34): 流年 palace 財帛 (未); 大限 in �
 ### Profile chart data (London 1987)
 
 Zi Wei Dou Shu (紫微斗數) chart for London 1987, 三合 school
-Birth: 1987-11-03 22:10; lunar 丁卯 year, month 9, day 12; hour 亥; female
+Birth: 1987-11-03 22:10 (sun time 22:25); lunar 丁卯 year, month 9, day 12; hour 亥; female
 命宮 Life palace: 辛亥; 身宮 Body palace: 酉 (夫妻); 五行局: 金四局; 命主 巨門; 身主 天同
 Birth 四化 (stem 丁): 太陰化祿 in 福德, 天同化權 in 命宮, 天機化科 in 官祿, 巨門化忌 in 官祿
 命宮 辛亥 大限 4-13 病: 天同廟化權 文昌利 天魁 三台 天福 旬空
@@ -317,7 +319,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 ### Profile chart data (Po)
 
 Korean Saju (사주팔자) chart for Po
-Birth: 1994-04-15 09:31 Asia/Bangkok, male, clock time
+Birth: 1994-04-15 09:31 Asia/Bangkok, male, true solar time (-18 min)
 시주 계사(癸巳): 천간 식신, 지지 정관; 지장간 여기 무(戊) 7일 정인, 중기 경(庚) 7일 겁재, 정기 병(丙) 16일 정관; 12운성 사 (자좌 태); 12신살 망신살 (년지) / 역마살 (일지); 납음 长流水
 일주 신미(辛未): 천간 일간, 지지 편인; 지장간 여기 정(丁) 9일 편관, 중기 을(乙) 3일 편재, 정기 기(己) 18일 편인; 12운성 쇠 (자좌 쇠); 12신살 반안살 (년지) / 화개살 (일지); 납음 路旁土
 월주 무진(戊辰): 천간 정인, 지지 정인; 지장간 여기 을(乙) 9일 편재, 중기 계(癸) 3일 식신, 정기 무(戊) 18일 정인; 12운성 묘 (자좌 관대); 12신살 월살 (년지) / 반안살 (일지); 납음 大林木
@@ -353,7 +355,7 @@ Birth: 1994-04-15 09:31 Asia/Bangkok, male, clock time
 ### Profile chart data (London 1987)
 
 Korean Saju (사주팔자) chart for London 1987
-Birth: 1987-11-03 22:10 Europe/London, female, clock time
+Birth: 1987-11-03 22:10 Europe/London, female, true solar time (16 min)
 시주 기해(己亥): 천간 상관, 지지 편관; 지장간 여기 무(戊) 7일 식신, 중기 갑(甲) 7일 편인, 정기 임(壬) 16일 편관; 12운성 절 (자좌 태); 12신살 지살 (년지) / 망신살 (일지); 납음 平地木
 일주 병진(丙辰): 천간 일간, 지지 식신; 지장간 여기 을(乙) 9일 정인, 중기 계(癸) 3일 정관, 정기 무(戊) 18일 식신; 12운성 관대 (자좌 관대); 12신살 반안살 (년지) / 화개살 (일지); 납음 沙中土
 월주 경술(庚戌): 천간 편재, 지지 식신; 지장간 여기 신(辛) 9일 정재, 중기 정(丁) 3일 겁재, 정기 무(戊) 18일 식신; 12운성 묘 (자좌 쇠); 12신살 천살 (년지) / 월살 (일지); 납음 钗钏金

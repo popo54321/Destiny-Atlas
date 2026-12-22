@@ -31,64 +31,20 @@ export interface FormWords {
   northSouthLabel: string
   latitudeHint: string
   summerTimeDaylightSaving: string
-  birthTimeRules: string
-  rulesHelp: string
-  /** Beside the closed fold, when nothing is changed and nothing depends on it. */
-  mostCanSkip: string
-  /** Beside the closed fold, when a choice gives this birth a different reading. */
-  worthALook: string
-  /** Beside the closed fold, before the list of choices this person has changed. */
-  changedLead: string
-  changedSun: string
-  changedLate: string
-  changedOwn: (art: string) => string
-  changedThaiSunrise: string
-  changedThaiMidnight: string
-  countByTheSun: string
-  movesTheBirthTime: string
-  trueSolarTime: string
-  whatIsThis: string
-  clocksFollowATime: string
-  chineseAstrologyWasBuilt: string
-  itOnlyMattersWhen: string
-  lateBirths: string
-  countAs: string
-  nextDayRule: string
-  sameDayRule: string
-  lateBirthHelp: string
-  ratHourRuleEarly: string
-  whyAChoice: string
-  theChineseDayStarts: string
-  theSun: string
-  theClock: string
-  theNextDay: string
-  theSameDay: string
-  usualInKorea: string
-  usualInKoreaYaja: string
-  usualForZiWei: string
-  usualForZiWeiClassical: string
-  countTheBirthTime: string
-  localSunTime: string
-  sameAsBoxAbove: (solarWord: string | number) => string
-  lateBirthCountsAs: string
-  sameAsChoiceAbove: (ziWord: string | number) => string
-  nowCountsTheBirth: (short: string | number, solarWord: string | number, ziWord: string | number) => string
-  usualWayForArt: (solarWord: string | number, ziWord: string | number) => string
-  whyDoTheArts: string
-  eachArtsOwnWay: string
-  koreanSajuZiWei: string
-  koreanSaju: string
-  mostKoreanCalendarApps: string
-  ziWei: string
-  ziWeiUsesOnly: string
-  thaiAstrology: string
-  aNewDayStarts: string
-  n0600TheTextbook: string
-  sunriseAtTheBirth: string
-  midnightTheCalendarDate: string
-  decidesWhichWeekdayYou: string
-  birthWeekday: string
-  whyDoesThisMatter: string
-  thaiNote: string
-  othersNote: string
+  // The birth time, adjusted for each art by itself.
+  adjustsItself: string
+  seeHow: string
+  whyItDiffers: string
+  artsBySun: string
+  bySun: (clock: string, sun: string) => string
+  lateNight: string
+  noLongitude: string
+  thaiArt: string
+  thaiDay: (day: string) => string
+  artsByMoment: string
+  byMoment: string
+  artsByDate: string
+  byDate: string
+  everyArt: string
+  noTimeToAdjust: string
 }

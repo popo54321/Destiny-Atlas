@@ -26,6 +26,7 @@ export default function PeriodCards({ count, now, nowLabel, picked, onPick, hint
         <button
           type="button"
           key={i}
+          data-ask-as="line"
           className={`period ${tone(i)}${i === now ? ' now' : ''}${i === picked ? ' selected' : ''}`}
           aria-pressed={i === picked}
           title={hint}

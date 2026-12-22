@@ -1,6 +1,6 @@
 # The moon book: culture and wording
 
-Written 22 December 2026 by the culture reader, for J60. I had no part in `rules.md`. Every line was checked against part 2 and the Europe part of `check-culture.md`, and went through the two writing skills.
+Written 22 December 2026 by the culture reader, for J62. I had no part in `rules.md`. Every line was checked against part 2 and the Europe part of `check-culture.md`, and went through the two writing skills.
 
 I opened these again and compared the birth lines with them: Chardonnens' [text edition](https://scholarlypublications.universiteitleiden.nl/download/1887/4439/6?col=81522199220002711) (O and S in full, the short lists B, and the to-do list A), [Romero Barranco](https://reunido.uniovi.es/index.php/SELIM/article/download/13304/12039/28096) (W, G and Metham's ending), [Egan](https://lunarybooks.omeka.net/items/show/29) (F), [Vaiškūnas](https://www.folklore.ee/folklore/vol32/moon.pdf) (birth tables and pp. 173 to 174), [Evelyn-White's Hesiod](https://www.theoi.com/Text/HesiodWorksDays.html) and [Bosworth and Toller](https://bosworthtoller.com/search?q=gehealdsum). I didn't open text T, Paplauskas-Ramunas, Šmits, Mair or Nagy; for those I rely on `rules.md`. The letter codes are those of `rules.md`.
 

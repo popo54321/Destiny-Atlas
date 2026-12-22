@@ -1,6 +1,6 @@
 # Java and Bali: names, respect and wording
 
-Written 22 December 2026 for J59 by the culture reader, who had no part in `rules.md`. Research only.
+Written 22 December 2026 for J61 by the culture reader, who had no part in `rules.md`. Research only.
 
 I'm not Javanese or Balinese and don't speak for either people. Nobody from Java or Bali has read this file. I worked from what Javanese, Balinese and Indonesian writers have published.
 

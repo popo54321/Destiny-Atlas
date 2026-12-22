@@ -1,6 +1,6 @@
 # The moon book: rules
 
-Written 22 December 2026 by the master, for J60. Research only. How the moon day and the moon's phase are worked out is in `calculation.md`.
+Written 22 December 2026 by the master, for J62. Research only. How the moon day and the moon's phase are worked out is in `calculation.md`.
 
 One small art on one page, with four parts that stay apart. Each part gives its own answer under its own name. No score mixes them.
 

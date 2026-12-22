@@ -1,6 +1,6 @@
 # What Thai people look for, and how Holy Moo compares
 
-Written 22 December 2026 for J63. Research only; no app code was changed.
+Written 22 December 2026 for J65. Research only; no app code was changed.
 
 **In one paragraph.** Thai people mostly ask about today, money, work and love, and they ask more at New Year and when a big planet moves. Holy Moo has more tools than any Thai app opened for this report, takes no money and frightens nobody. Its weak spot is the thing people open first. The daily card says almost the same words on most days, and the birth form stands between a newcomer and their own answer. Nobody will find the app through a Thai search or in an app store either. Fix those before adding more arts.
 

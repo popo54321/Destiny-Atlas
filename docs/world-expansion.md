@@ -26,8 +26,8 @@ Update this table in every pull request that belongs to the expansion.
 | Stage | What | Status |
 |---|---|---|
 | 1 | Research team: which arts, region by region (J50) | Done, 22 December 2026 (#189). Start with `docs/world-2026/README.md` |
-| 2 | Po picks the arts and the order from the list (J51) | Done, 22 December 2026: the first group, J55 to J61 |
-| 3 | For each art: expert team, build, test, publish (J52, then J55 to J61) | Expert research under way. Building waits for J54 |
+| 2 | Po picks the arts and the order from the list (J51) | Done, 22 December 2026: the first group, J57 to J63 |
+| 3 | For each art: expert team, build, test, publish (J52, then J57 to J63) | Expert research under way. Building waits for the research to finish |
 
 ## Already decided by Po
 
@@ -42,13 +42,13 @@ Update this table in every pull request that belongs to the expansion.
   - Saints' name days get one festival entry. Naples dream numbers get one note. Adinkra signs stay out.
 - **No outside readers.** Po, the same day: "this is just me alone, we don't have any expert reader help checking on this." So the experts are sub-agents, and nobody is to be contacted. The Zoroastrian thirty days and Malagasy vintana, which the culture check would only pass with a reader from the culture, stay on hold. Every new art's page says in plain words where its rules come from.
 - **As many experts per art as possible**, and they also work out where each art goes in the app and in each of its functions.
-- **The look-things-up topics go west too.** Po, the same day, with a picture of the menu: "many of this stuff are only stuck into Asian too. Westward project need to touch these topics too okay?" This is J62, in `docs/world-2026/sections/`.
-- **The arts Thai people use most get the deepest research.** Po, the same day: "ดวงจีน, ดวงเกาหลี, ดวงญี่ปุ่น, ดวงอินเดีย, ดวงไทย are what Thai people probably using the most so I want even more extensive research to make sure we cover everything and our app is the best of the best". This is J63, in `docs/world-2026/core/`.
-- **Korean Saju counts the birth hour the Korean way.** Po, the same day, "Yes", knowing that some people's results will change (J63, `docs/world-2026/core/korean.md`).
+- **The look-things-up topics go west too.** Po, the same day, with a picture of the menu: "many of this stuff are only stuck into Asian too. Westward project need to touch these topics too okay?" This is J64, in `docs/world-2026/sections/`.
+- **The arts Thai people use most get the deepest research.** Po, the same day: "ดวงจีน, ดวงเกาหลี, ดวงญี่ปุ่น, ดวงอินเดีย, ดวงไทย are what Thai people probably using the most so I want even more extensive research to make sure we cover everything and our app is the best of the best". This is J65, in `docs/world-2026/core/`.
+- **Korean Saju counts the birth hour the Korean way.** Po, the same day, "Yes", knowing that some people's results will change (J65, `docs/world-2026/core/korean.md`).
 - **The Korean health text that names parts of the body stays.** Po, the same day: "For korean body part = Keep". The same kind of text in Bazi, Zi Wei, Nine Star Ki, Indian astrology and feng shui is left as it is too, since Po has not asked for a change there. New arts still leave illness out.
 - **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J54 is done (J47 was done the same day, #192).
-- **What happens after the research.** Po, the same day: "Just do your research first. After everything is done here we will split all research into job as usual and then started to clear all the job." So nothing from J55 to J63 is built until the research is finished and split into jobs on the board.
-- **Birth time is being fixed in another chat.** Po, the same day: "When we hit the birth time job then you can cross check to the new version again." Leave birth-time code alone here. When that job comes up, compare the new version with what the research found: summer time (`docs/world-2026/core/bazi.md` has the table of countries and years, `korean.md` and `ziwei-fengshui.md` have failing examples), the Korean way of counting the hour, and Thai years before พ.ศ. 2484 for January to March births.
+- **What happens after the research.** Po, the same day: "Just do your research first. After everything is done here we will split all research into job as usual and then started to clear all the job." So nothing from J57 to J65 is built until the research is finished and split into jobs on the board.
+- **Birth time is being fixed in another chat.** Po, the same day: "When we hit the birth time job then you can cross check to the new version again." It was merged the same day (J56 on the board, #195). Leave birth-time code alone here. When that job comes up, compare the new version with what the research found: summer time (`docs/world-2026/core/bazi.md` has the table of countries and years, `korean.md` and `ziwei-fengshui.md` have failing examples), the Korean way of counting the hour, and Thai years before พ.ศ. 2484 for January to March births.
 
 ## What the app has now
 
@@ -122,7 +122,7 @@ Save each report as `docs/world-2026/<region>.md`.
 
 ## Stage 2: Po picks (J51)
 
-Send Po the list in plain words, best first, with one line on what each art would tell a person. Ask which ones to build and in what order, and put the open question above. Then add one job per chosen art to the board, starting at J55, and write Po's answers in this file. Don't build an art Po hasn't picked.
+Send Po the list in plain words, best first, with one line on what each art would tell a person. Ask which ones to build and in what order, and put the open question above. Then add one job per chosen art to the board, starting at J57, and write Po's answers in this file. Don't build an art Po hasn't picked.
 
 ## Stage 3: one art at a time (J52 and the jobs added after it)
 

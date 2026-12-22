@@ -114,7 +114,7 @@ describe('calendar day details in plain words', () => {
   const DAYS = [1, 7, 13, 15, 16, 22, 28]
 
   const details = (lang: Lang): ReactElement[] => [
-    ...getCalendar(2026, { utcOffset: 7, month: 12 }).filter((_, i) => DAYS.includes(i + 1)).flatMap((d) => [<BaziDetail key={`b${d.date}`} d={d} chart={natal} personal={personal} rule="next-day" lang={lang} />, <BaziDetail key={`c${d.date}`} d={d} rule="next-day" lang={lang} />]),
+    ...getCalendar(2026, { utcOffset: 7, month: 12 }).filter((_, i) => DAYS.includes(i + 1)).flatMap((d) => [<BaziDetail key={`b${d.date}`} d={d} chart={natal} personal={personal} lang={lang} />, <BaziDetail key={`c${d.date}`} d={d} lang={lang} />]),
     ...thaiMonth(2026, 12).filter((d) => DAYS.includes(d.date.day)).map((d) => <ThaiDayDetail key={`t${d.iso}`} d={d} mePlanet={5} lang={lang} />),
     ...westernMonth(2026, 12).filter((d) => DAYS.includes(d.date.getDate())).map((d) => <WesternDayDetail key={`w${d.iso}`} d={d} me={null} w={pick(WESTERN_WORDS, lang)} />),
     ...nineStarMonth(2026, 12).filter((d) => DAYS.includes(d.date.day)).map((d) => <NineStarDetail key={`n${d.date.day}`} d={d} me={nineStarChart(chart)} w={pick(NINESTAR_WORDS, lang)} lang={lang} />),

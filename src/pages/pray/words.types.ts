@@ -28,7 +28,7 @@ export interface PrayWords {
   /** "12 places" on a topic button. */
   places: (n: number) => string
   /** The line over a topic's list. */
-  shownFor: (n: number, wish: string) => string
+  mainFirst: string
   countries: Record<Country, string>
   wish: Record<PrayWish, string>
   kind: Record<PlaceKind, string>
