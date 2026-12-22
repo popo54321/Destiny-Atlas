@@ -36,6 +36,8 @@ export default function NamesPage({ go }: TabProps) {
   const [pick, setPick] = useState<'person' | DayPlanet | null>(null)
   const choice = pick ?? (personDay ? 'person' : null)
   const birth: DayPlanet | null = choice === 'person' ? personDay : choice
+  // A day picked by hand is not the person's own, so their birth date stays out of "Ask AI".
+  const people = choice === 'person' ? undefined : []
   const day = birth ? n.day[birth] : ''
   const personId = who?.person.id ?? ''
   // What is typed in each part, so switching parts loses nothing.
@@ -70,13 +72,14 @@ export default function NamesPage({ go }: TabProps) {
           <span className="small muted">{w.dayNote}</span>
         </label>
       </AdjustRow>
-      <NumberChecker kind={part} value={value} onChange={setValue} birth={birth} />
+      <NumberChecker kind={part} value={value} onChange={setValue} birth={birth} people={people} />
       {part !== 'bank' && (
         <CompareList
           key={`${personId} ${part}`}
           kind={part}
           personId={personId}
           birth={birth}
+          people={people}
           current={value}
           onOpen={(text) => {
             setValue(text)

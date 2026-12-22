@@ -33,3 +33,5 @@
 /* The numerology pages number their headings (artStyles.css); the checker's own parts are not steps. */
 .art-theme[data-art] .num-part h3 { counter-increment: none; }
 .art-theme[data-art] .num-part h3::before { content: none; }
+/* Holds the box and its reading for "Ask AI"; the page still spaces them itself. */
+.num-check { display: contents; }

@@ -21,7 +21,7 @@ export default function Board({ board, title, mine, dirs, plain, lang }: { board
   return (
     <figure className="ns-board">
       <figcaption>{title}</figcaption>
-      <div className={`ns-grid${plain ? ' plain' : ''}`}>
+      <div className={`ns-grid${plain ? ' plain' : ''}`} data-ask-cols={3}>
         {ROWS.flat().map((p) => {
           const s = board[p]
           const d = dirs?.find((x) => x.palace === p)

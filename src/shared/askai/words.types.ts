@@ -1,0 +1,26 @@
+export interface AskAiWords {
+  button: string
+  /** For screen readers: which part of the page the button is about. */
+  about: (title: string) => string
+  title: string
+  close: string
+  intro: (title: string) => string
+  addPeople: (many: boolean) => string
+  addPeopleNote: string
+  question: string
+  usualQuestion: string
+  copy: string
+  copied: string
+  copyFailed: string
+  share: string
+  save: string
+  see: string
+  // In the copied text:
+  from: string
+  copiedOn: (day: string) => string
+  /** Where on the page it sits, such as the art. */
+  within: (places: string) => string
+  born: (name: string, date: string, time: string, place: string, gender: string) => string
+  timeUnknown: string
+  yearsNote: string
+}

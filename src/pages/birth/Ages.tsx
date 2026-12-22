@@ -24,7 +24,7 @@ function ThaiAges({ born }: { born: Born }) {
   const span = (a: { from: YMD; to: YMD }) => w.span(shortDate(a.from, lang), shortDate(a.to, lang))
   const full = born && goingOn(born.birth, 26)
   return (
-    <Part title={w.thaiTitle}>
+    <Part title={w.thaiTitle} ask={born ? 'person' : 'nobody'}>
       {born && at && (
         <>
           <p className="birth-lead">
@@ -36,10 +36,10 @@ function ThaiAges({ born }: { born: Born }) {
       )}
       <p>{w.thaiCount}</p>
       <p className="small muted">{w.thaiTerm}</p>
-      <Fold title={w.doTitle}>
+      <Fold title={w.doTitle} eager>
         <Lines items={THAI_AGE_DO.map((x) => pick(x, lang))} />
       </Fold>
-      <Fold title={w.whichAges}>
+      <Fold title={w.whichAges} eager>
         <p>{w.thaiOthers}</p>
         <ul>
           {(born ? thaiAgeSpans(born.birth) : BENJAPHET_AGES.map((age) => ({ age, from: null, to: null }))).map((a) => (
@@ -65,7 +65,7 @@ function JapanAges({ born }: { born: Born }) {
   const at = born && yakuNow(born.birth, sex, year)
   const list = born ? yakuYears(born.birth, sex) : YAKUDOSHI[sex].map((x) => ({ age: x.age, great: !!x.great, some: !!x.some, before: 0, main: 0, after: 0 }))
   return (
-    <Part title={w.japanTitle}>
+    <Part title={w.japanTitle} ask={born ? 'person' : 'nobody'} askIn={`${w.japanTitle} · ${w.sex[sex]}`}>
       {at && (
         <>
           <p className="birth-lead">{at.part && at.now ? w.japanNow(at.part, at.now.age, y(year)) : w.japanClear(at.counted, y(year))}</p>
@@ -74,7 +74,7 @@ function JapanAges({ born }: { born: Born }) {
       )}
       <p>{w.japanCount}</p>
       <p className="small muted">{w.japanTerm}</p>
-      <p className="small">{w.sexLabel}</p>
+      <p className="small" data-no-ask>{w.sexLabel}</p>
       <div className="shelf-switch" role="group" aria-label={w.sexLabel}>
         {(['male', 'female'] as const).map((s) => (
           <button key={s} type="button" className={`person-chip${s === sex ? ' active' : ''}`} aria-pressed={s === sex} onClick={() => setPicked(s)}>
@@ -82,10 +82,10 @@ function JapanAges({ born }: { born: Born }) {
           </button>
         ))}
       </div>
-      <Fold title={w.doTitle}>
+      <Fold title={w.doTitle} eager>
         <Lines items={JAPAN_AGE_DO.map((x) => pick(x, lang))} />
       </Fold>
-      <Fold title={w.whichAges}>
+      <Fold title={w.whichAges} eager>
         <ul className="age-list">
           {list.map((a) => (
             <li key={a.age}>

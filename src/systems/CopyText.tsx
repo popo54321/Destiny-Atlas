@@ -7,7 +7,7 @@ import { COPY_WORDS as W } from './copyWords.ts'
 export default function CopyText({ text, label }: { text: string; label?: string }) {
   const [status, setStatus] = useState<'idle' | 'copied' | 'error'>('idle')
   return (
-    <div className="card copy-for-claude">
+    <div className="card copy-for-claude" data-no-ask>
       <button
         className="btn"
         aria-live="polite"

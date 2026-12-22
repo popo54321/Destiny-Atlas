@@ -12,6 +12,8 @@ import { longDate } from '../../i18n/dates.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import { todayIso } from '../../calendar/monthShift.ts'
 import ArtBlock from './ArtBlock.tsx'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
+import type { Person } from '../../people/people.ts'
 import { GD_GROUPS, artInGroup, artName, gradeWord } from './choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
@@ -19,7 +21,7 @@ import { pick as pickWords } from '../../i18n/lang.ts'
 const MARK: Record<string, string> = { Excellent: '★', Good: '✓', Fair: '·', Avoid: '✗' }
 
 /** One day in the list: its grade, each art's mark and, opened, each art's reasons and hours. */
-export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own }: { d: DayResult; all: boolean; waking: boolean; picked: boolean; onPick: () => void; lang: Lang; ctx: DayCtx; own: TraditionId | null }) {
+export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own, people }: { d: DayResult; all: boolean; waking: boolean; picked: boolean; onPick: () => void; lang: Lang; ctx: DayCtx; own: TraditionId | null; /** Who the day is read for, for "Ask AI". */ people: readonly Person[] }) {
   const byGroup = GD_GROUPS.map((g) => ({ g, arts: d.arts.filter((a) => familyOf(groupOfArt(a.art)).id === g.id) })).filter((x) => x.arts.length)
   const [open, setOpen] = useState(false)
   // The topics the purpose does not cover, for the "split on love" line: read once per shown day.
@@ -29,7 +31,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
   const splitOn = ag && ag.purpose ? splitTopics(ag) : []
   const aw = AGREE_WORDS[lang === 'th' ? 'th' : 'en']
   return (
-    <div className={`good-day grade-${d.grade.toLowerCase()}`}>
+    <div className={`good-day grade-${d.grade.toLowerCase()}`} data-ask>
       <div className="gd-head" onClick={() => all && setOpen(!open)}>
         <label className="gd-pick" title={pickWords(W, lang).tickToAdd} onClick={(e) => e.stopPropagation()}>
           <input type="checkbox" checked={picked} onChange={onPick} aria-label={pickWords(W, lang).addToTheCalendar(longDate(d.iso, lang))} />
@@ -71,7 +73,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
                 {ag.head.firm.length > 0 && <span className="agree-row-firm-inline"> ⚠ {aw.firmHead}</span>}
               </p>
             ))}
-          <div className="gd-chips">
+          <div className="gd-chips" data-no-ask>
             {byGroup.map(({ g, arts }) => (
               <span key={g.id} className="gd-chip-group">
                 {arts.length > 1 && <span className="gd-chip-culture small muted">{tr(g.name, lang)}</span>}
@@ -106,6 +108,7 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
       ) : (
         <ArtBlock a={d.arts[0]} iso={d.iso} showName={false} waking={waking} lang={lang} />
       )}
+      {(!all || open) && <AskAi title={longDate(d.iso, lang)} people={people} />}
     </div>
   )
 }

@@ -6,8 +6,10 @@ import { Grade } from '../../shared/numbers/NumberChecker.tsx'
 import { NUMBER_WORDS } from '../../shared/numbers/words.ts'
 import { setNumberList, useNumberList } from './lists.ts'
 import { NAMES_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
+import type { Person } from '../../people/people.ts'
 
-export function CompareList({ kind, personId, birth, current, onOpen }: { kind: CompareKind; personId: string; birth: DayPlanet | null; current: string; onOpen: (text: string) => void }) {
+export function CompareList({ kind, personId, birth, people, current, onOpen }: { people?: readonly Person[]; kind: CompareKind; personId: string; birth: DayPlanet | null; current: string; onOpen: (text: string) => void }) {
   const w = useWords(NAMES_WORDS)
   const n = useWords(NUMBER_WORDS)
   const text = useNumberList(personId, kind)
@@ -35,10 +37,10 @@ export function CompareList({ kind, personId, birth, current, onOpen }: { kind: 
   }
 
   return (
-    <details className="names-compare-box card" open={open} onToggle={(e) => setOpen(e.currentTarget.open)}>
+    <details className="names-compare-box card" data-ask data-ask-in={birth ? w.bornOn(n.day[birth]) : undefined} open={open} onToggle={(e) => setOpen(e.currentTarget.open)}>
       <summary>{w.compareTitle[kind]}</summary>
       <div className="names-compare">
-        <p>{w.compareIntro(COMPARE_MAX)}</p>
+        <p data-no-ask>{w.compareIntro(COMPARE_MAX)}</p>
         {canAdd && (
           <p>
             <button type="button" className="btn secondary" onClick={() => save([...lines, now].join('\n'))}>
@@ -46,7 +48,7 @@ export function CompareList({ kind, personId, birth, current, onOpen }: { kind: 
             </button>
           </p>
         )}
-        <label className="names-field">
+        <label className="names-field" data-no-ask>
           <span className="small muted">{w.compareLabel}</span>
           <textarea lang={kind === 'phone' || kind === 'house' ? undefined : 'th'} rows={4} value={text} placeholder={w.comparePlaceholder[kind]} onChange={(e) => save(e.target.value)} />
         </label>
@@ -54,7 +56,7 @@ export function CompareList({ kind, personId, birth, current, onOpen }: { kind: 
           <ol className="names-ranked" aria-label={w.compareResult}>
             {rows.map((r, i) => (
               <li key={r.text}>
-                <button type="button" onClick={() => onOpen(r.text)}>
+                <button type="button" data-ask-keep onClick={() => onOpen(r.text)}>
                   <b>
                     {i + 1}. {r.text}
                   </b>
@@ -65,9 +67,10 @@ export function CompareList({ kind, personId, birth, current, onOpen }: { kind: 
             ))}
           </ol>
         )}
-        {rows.length > 0 && <p className="small muted">{w.compareTap}</p>}
+        {rows.length > 0 && <p className="small muted" data-no-ask>{w.compareTap}</p>}
         {unread.length > 0 && <p className="small muted">{w.compareUnread(unread.join(', '))}</p>}
-        <p className="small muted">{w.compareKept}</p>
+        <p className="small muted" data-no-ask>{w.compareKept}</p>
+        {rows.length > 0 && <AskAi title={w.compareTitle[kind]} people={birth ? people : []} />}
       </div>
     </details>
   )

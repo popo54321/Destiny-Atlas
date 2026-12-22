@@ -18,10 +18,10 @@ const GRID: { pos: number; row: number; col: number }[] = [
 function Star({ s, plain, hua, bright }: { s: StarPlacement; plain: string; hua?: string; bright?: string }) {
   const mark = brightMark(s.brightness, s.kind === 'malefic')
   return (
-    <span className={`zw-star zw-${s.kind}`} title={[s.name, s.brightness && `${s.brightness} ${bright ?? ''}`, s.hua && `化${s.hua}`].filter(Boolean).join(' · ')}>
+    <span className={`zw-star zw-${s.kind}`} data-ask-as="line" title={[s.name, s.brightness && `${s.brightness} ${bright ?? ''}`, s.hua && `化${s.hua}`].filter(Boolean).join(' · ')}>
       {plain}
       {mark && <sup className="zw-bright">{mark}</sup>}
-      {s.hua && <span className={`zw-hua zw-hua-${s.hua}`}>{hua}</span>} <span className="zw-cn">{s.name}</span>
+      {s.hua && <span className={`zw-hua zw-hua-${s.hua}`} data-ask-say={` ${hua}`}>{hua}</span>} <span className="zw-cn">{s.name}</span>
     </span>
   )
 }
@@ -41,7 +41,7 @@ export default function Board({ chart, marks = {}, selected, onSelect, centre }:
   const star = (st: StarPlacement) => <Star key={st.name} s={st} plain={starPlain(st.name, w, v, lang)} hua={st.hua && v.hua[st.hua]} bright={brightWord(st, v)} />
   return (
     <>
-    <p className="small muted zw-slide">{v.slide}</p>
+    <p className="small muted zw-slide" data-no-ask>{v.slide}</p>
     <div className="zw-board-wrap" role="region" aria-label={v.board} tabIndex={0}>
       <div className="zw-board">
         {GRID.map(({ pos, row, col }) => {
@@ -51,7 +51,7 @@ export default function Board({ chart, marks = {}, selected, onSelect, centre }:
           const aux = p.stars.filter((s) => s.kind !== 'main' && s.kind !== 'minor')
           const minor = p.stars.filter((s) => s.kind === 'minor')
           return (
-            <button key={pos} className={cls} style={{ gridRow: row, gridColumn: col }} onClick={() => onSelect?.(pos)} title={w.palace[p.name].theme}>
+            <button key={pos} data-ask-as="line" className={cls} style={{ gridRow: row, gridColumn: col }} onClick={() => onSelect?.(pos)} title={w.palace[p.name].theme}>
               <div className="zw-stars">
                 <div className="zw-mains">{main.length ? main.map(star) : <span className="zw-empty">{pick(W).noMainStar}</span>}</div>
                 <div className="zw-auxs">{aux.map(star)}</div>

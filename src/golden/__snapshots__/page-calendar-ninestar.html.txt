@@ -278,7 +278,7 @@
 <div class="ns-month">
 <figure class="ns-board">
 <figcaption>亥 month, 八白土星 centre</figcaption>
-<div class="ns-grid">
+<div class="ns-grid" data-ask-cols="3">
 <div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal)">
 <span class="ns-dir">south-east</span>
 <b style="color:#c0352b">七赤</b>
@@ -332,7 +332,7 @@
 <div class="ns-month">
 <figure class="ns-board">
 <figcaption>子 month, 七赤金星 centre</figcaption>
-<div class="ns-grid">
+<div class="ns-grid" data-ask-cols="3">
 <div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself)">
 <span class="ns-dir">south-east</span>
 <b style="color:#7d7f86">六白</b>
@@ -667,7 +667,7 @@
 <div class="ns-month">
 <figure class="ns-board">
 <figcaption>亥 month, 八白土星 centre</figcaption>
-<div class="ns-grid">
+<div class="ns-grid" data-ask-cols="3">
 <div class="ns-cell bad" title="月破 (the direction broken by this period&#x27;s animal)">
 <span class="ns-dir">ตะวันออกเฉียงใต้</span>
 <b style="color:#c0352b">七赤</b>
@@ -721,7 +721,7 @@
 <div class="ns-month">
 <figure class="ns-board">
 <figcaption>子 month, 七赤金星 centre</figcaption>
-<div class="ns-grid">
+<div class="ns-grid" data-ask-cols="3">
 <div class="ns-cell mine bad" title="本命殺 (your own star: trouble through yourself)">
 <span class="ns-dir">ตะวันออกเฉียงใต้</span>
 <b style="color:#7d7f86">六白</b>

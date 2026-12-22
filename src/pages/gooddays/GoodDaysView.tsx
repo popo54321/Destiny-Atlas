@@ -217,13 +217,17 @@ export default function GoodDaysView() {
   // The line beside Adjust names the art when the page reads one art at a time.
   const artLine = arts.length === 1 && inLens.length > 1 ? ` · ${artInGroup(arts[0], lang)}` : ''
 
+  /** What was searched for, beside Adjust and in what "Ask AI" copies. */
+  const search = `${w.searchLine(lang === 'th' ? purpose.th : purpose.en, span, shortDate(from, lang))}${two ? ` · ${p2.searchFor(names.a, names.b)}` : ''}${artLine}`
+  const askPeople = !useChart || !who ? [] : two && second ? [who.person, second] : [who.person]
+
   const shareCard = goodDaysCard(ranked, purpose, lang)
 
   return (
-    <div className="calendar good-days">
+    <div className="calendar good-days" data-ask-in={`${w.goodDayFinder} · ${search} · ${placeName}`}>
       <h2>{w.goodDayFinder}</h2>
       {/* Answer first (ROADMAP J20): the search behind Adjust, one card with the best days, the rest folded. */}
-      <AdjustRow className="gd-adjust" title={w.adjustTitle} summary={`${w.searchLine(lang === 'th' ? purpose.th : purpose.en, span, shortDate(from, lang))}${two ? ` · ${p2.searchFor(names.a, names.b)}` : ''}${artLine}`}>
+      <AdjustRow className="gd-adjust" title={w.adjustTitle} summary={search}>
         {artChoice}
         <SearchControls
           purposeId={purposeId}
@@ -275,7 +279,7 @@ export default function GoodDaysView() {
       {two ? (
         <>
           {forPair.ready ? (
-            <PairBest days={keptPairs} names={names} hours={hours} searched={span} lang={lang} />
+            <PairBest days={keptPairs} names={names} hours={hours} searched={span} lang={lang} people={askPeople} />
           ) : (
             <section className="card gd-best">
               <p role="status">{p2.working(span)}</p>
@@ -286,7 +290,7 @@ export default function GoodDaysView() {
         </>
       ) : (
         <>
-          <BestDays days={ranked} searched={span} lang={lang} />
+          <BestDays days={ranked} searched={span} lang={lang} people={askPeople} />
           {shareCard && <SharePicture name="holy-moo-good-days" card={() => shareCard} people={useChart && who ? [cardPerson(who.person, who.index, lang)] : []} />}
         </>
       )}
@@ -314,10 +318,10 @@ export default function GoodDaysView() {
         <div className="good-list">
           {two
             ? shownPairs.map((d) => (
-                <PairDayCard key={`${art}-${d.iso}-${second?.id}`} d={d} names={names} hours={hours(d)} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} />
+                <PairDayCard key={`${art}-${d.iso}-${second?.id}`} d={d} names={names} hours={hours(d)} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} people={askPeople} />
               ))
             : shown.map((d) => (
-            <DayCard key={`${art}-${d.iso}`} d={d} all={all} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} ctx={ctxOf(d)} own={own} />
+            <DayCard key={`${art}-${d.iso}`} d={d} all={all} waking={daytime} picked={picked.has(d.iso)} onPick={() => pick(d.iso)} lang={lang} ctx={ctxOf(d)} own={own} people={askPeople} />
           ))}
         </div>
         <SchoolsNote lang={lang} />

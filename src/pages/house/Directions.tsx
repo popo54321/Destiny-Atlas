@@ -9,6 +9,7 @@ import { usePersonChart } from '../../people/usePerson.ts'
 import { agree, disturbedNow, personDirections, type DirectionRow, type PersonDirections } from '../../sections/house/directions.ts'
 import { openGoodDay, openHouseChart } from './links.ts'
 import { HOUSE_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 /** What this year (and, near its end, next year) leaves disturbed in any home. */
 function Disturbed({ mine }: { mine: string[] }) {
@@ -65,7 +66,7 @@ export function Directions({ go }: { go: (tab: string) => void }) {
     </li>
   )
   return (
-    <section className="card house-dirs" aria-labelledby="house-dirs-title">
+    <section className="card house-dirs" aria-labelledby="house-dirs-title" data-ask>
       <h3 id="house-dirs-title">🧭 {w.dirTitle}</h3>
       <p className="small">{w.dirIntro}</p>
       {dirs ? (
@@ -84,7 +85,7 @@ export function Directions({ go }: { go: (tab: string) => void }) {
           {lensCultures(lens).includes('thai') && <BedAndDoor dirs={dirs} />}
         </>
       ) : (
-        <p>
+        <p data-no-ask>
           {w.dirNoChart}{' '}
           <button className="btn secondary" onClick={() => go('people')}>
             {w.dirAddDetails}
@@ -94,18 +95,19 @@ export function Directions({ go }: { go: (tab: string) => void }) {
       <h4>{w.partTitle}</h4>
       <p className="small">{w.partText}</p>
       <Disturbed mine={dirs ? dirs.good.map((r) => r.palace) : []} />
-      <p className="house-actions">
+      <p className="house-actions" data-no-ask>
         <span className="small muted">{w.dirHowToFace}</span>
         <button className="btn secondary" onClick={() => go('compass')}>
           🧭 {w.compassButton}
         </button>
       </p>
-      <p className="house-actions">
+      <p className="house-actions" data-no-ask>
         <button className="btn" onClick={() => openHouseChart(go)}>
           {w.houseChart}
         </button>
         <span className="small muted">{w.houseChartNote}</span>
       </p>
+      <AskAi title={w.dirTitle} people={dirs ? undefined : []} />
     </section>
   )
 }

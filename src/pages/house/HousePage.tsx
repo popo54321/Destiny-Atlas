@@ -27,7 +27,7 @@ function TipDetail({ tip, onBack, go }: { tip: HouseTip; onBack: () => void; go:
   const t = (b: Both) => pick(b, lang)
   const sub = [w.traditions[tip.tradition], w.topics[tip.topic], tip.terms].filter(Boolean).join(' · ')
   return (
-    <ShelfDetail title={t(tip.names)} sub={sub} onBack={onBack}>
+    <ShelfDetail title={t(tip.names)} sub={sub} onBack={onBack} ask>
       <Part title={w.belief}>
         <p>{t(tip.belief)}</p>
         <p className="small muted">{w.beliefNote}</p>

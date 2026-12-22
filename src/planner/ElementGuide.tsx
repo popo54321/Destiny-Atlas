@@ -2,6 +2,7 @@
 import type { GdPerson } from '../calendar/gooddays/person.ts'
 import { tr, type Lang, type Tr } from '../i18n/lang.ts'
 import { elementGuide, type ElementUse } from './elements.ts'
+import { AskAi } from '../shared/askai/AskAi.tsx'
 import './planner.css'
 
 const W = {
@@ -79,10 +80,10 @@ function Helps({ u, face, head, lang }: { u: ElementUse; face: Tr | null; head: 
   )
 }
 
-export function ElementGuideCard({ person, lang }: { person: GdPerson; lang: Lang }) {
+export function ElementGuideCard({ person, lang, ask }: { person: GdPerson; lang: Lang; /** With an "Ask AI" button; not on the pages to print. */ ask?: boolean }) {
   const g = elementGuide(person)
   return (
-    <section className="card el-guide">
+    <section className="card el-guide" data-ask={ask || undefined}>
       <h3>
         {tr(W.title, lang)} <span className="luck-term">{W.term}</span>
       </h3>
@@ -124,6 +125,7 @@ export function ElementGuideCard({ person, lang }: { person: GdPerson; lang: Lan
         </div>
       )}
       <p className="small muted">{tr(W.note, lang)}</p>
+      {ask && <AskAi title={tr(W.title, lang)} />}
     </section>
   )
 }

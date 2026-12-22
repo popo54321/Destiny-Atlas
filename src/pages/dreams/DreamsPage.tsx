@@ -76,7 +76,7 @@ function DreamDetail({ d, back, onBack, onDiary, onAfter }: { d: Dream; back?: s
   for (const c of COUNTRY_READINGS[d.id] ?? [])
     books.push({ id: c.tradition, key: c.tradition, node: <Part title={`${FLAG[c.tradition]} ${w.countries[c.tradition]}`}><p>{t(c.says)}</p></Part> })
   return (
-    <ShelfDetail title={`${d.icon} ${t(d.names)}`} sub={`${w.themes[d.theme]} · ${[other, ...local].join(' · ')}`} back={back} onBack={onBack}>
+    <ShelfDetail title={`${d.icon} ${t(d.names)}`} sub={`${w.themes[d.theme]} · ${[other, ...local].join(' · ')}`} back={back} onBack={onBack} ask>
       <Part title={w.inPlainWords}>
         <p>{t(d.calm)}</p>
         <p className="small muted">{w.beliefNote}</p>

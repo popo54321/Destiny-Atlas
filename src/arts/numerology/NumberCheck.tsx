@@ -15,7 +15,7 @@ export default function NumberCheck({ birth }: { birth: DayPlanet }) {
   const [kind, setKind] = useState<NumberKind>('phone')
   const [value, setValue] = useState('')
   return (
-    <div className="nu-number">
+    <div className="nu-number" data-no-ask>
       <h3>{pick(W).checkANumber}</h3>
       <label className="names-field">
         <span className="small muted">{w.kind}</span>

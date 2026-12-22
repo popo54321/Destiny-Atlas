@@ -22,12 +22,13 @@ export function AnimalButtons({ value, onPick }: { value: Branch | null; onPick:
 }
 
 /** A place's name and where it is, as a button that opens it in Places to pray. */
-export function PlaceButton({ id, go, lead }: { id: string; go: (tab: string) => void; lead?: string }) {
+export function PlaceButton({ id, go, lead, hint }: { id: string; go: (tab: string) => void; lead?: string; /** What a tap does, over the name. */ hint?: string }) {
   const [lang] = useLang()
   const p = placeById(id)
   return (
-    <button type="button" className="birth-place" onClick={() => openPlace(go, id)}>
+    <button type="button" className="birth-place" data-ask-keep onClick={() => openPlace(go, id)}>
       {lead && <span className="small muted">{lead}</span>}
+      {hint && <span className="small muted" data-no-ask>{hint}</span>}
       <strong>{pick(p.names, lang)}</strong>
       <span className="small muted">{pick(p.region, lang)}</span>
     </button>

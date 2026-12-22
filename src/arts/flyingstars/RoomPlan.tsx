@@ -10,6 +10,7 @@ import { PLAIN_FS_VIEW } from './plainView.ts'
 import { kimonView, roomFacts, toggleRoom, vastuView, type RoomFacts } from './rooms.ts'
 import { ROOM_WORDS } from './roomWords.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 const ICON: Record<RoomKind, string> = { door: '🚪', bedroom: '🛏️', kitchen: '🍳', toilet: '🚽', desk: '💻', living: '🛋️', shelf: '🙏', storage: '📦' }
 
@@ -32,9 +33,9 @@ export function RoomPlan({ home, chart, kua, today, onChange }: { home: Home; ch
   }
   const facts = roomFacts(home, kua, today)
   return (
-    <section className="fs-rooms" aria-label={w.title}>
+    <section className="fs-rooms" aria-label={w.title} data-ask>
       <h4>{w.title}</h4>
-      <p className="small">{w.how}</p>
+      <p className="small" data-no-ask>{w.how}</p>
       <div className="fs-room-picks" role="group" aria-label={w.pick}>
         {ROOM_KINDS.map((k) => (
           <button key={k} type="button" className={`person-chip${k === kind ? ' active' : ''}`} aria-pressed={k === kind} onClick={() => setKind(k)}>
@@ -58,8 +59,8 @@ export function RoomPlan({ home, chart, kua, today, onChange }: { home: Home; ch
           )
         })}
       </div>
-      <p className="small fs-said" role="status">{said}</p>
-      <p className="small muted">{w.where}</p>
+      <p className="small fs-said" role="status" data-no-ask>{said}</p>
+      <p className="small muted" data-no-ask>{w.where}</p>
       {facts.length === 0 ? (
         <p className="small">{w.empty}</p>
       ) : (
@@ -71,6 +72,7 @@ export function RoomPlan({ home, chart, kua, today, onChange }: { home: Home; ch
             ))}
           </ul>
           <OtherNote facts={facts} />
+          <AskAi title={w.title} />
         </>
       )}
     </section>

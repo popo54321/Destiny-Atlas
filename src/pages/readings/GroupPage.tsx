@@ -120,7 +120,7 @@ export default function GroupPage({
         const s = systemText(id, lang)
         const open = opened.includes(id)
         return (
-          <section key={id} id={`art-${id}`} className={`art-section art-theme${open ? '' : ' closed'}`} style={themeStyle(id)} data-art={id}>
+          <section key={id} id={`art-${id}`} className={`art-section art-theme${open ? '' : ' closed'}`} style={themeStyle(id)} data-art={id} data-ask-in={s.name}>
             <div className="art-head">
               <h2>
                 {s.name} {s.native.split(' · ')[0] !== s.name && <span className="native">{s.native.split(' · ')[0]}</span>}

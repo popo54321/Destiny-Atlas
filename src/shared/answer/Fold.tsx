@@ -25,7 +25,7 @@ export function Fold({ title, note, openTitle, children, main, startOpen, eager,
   const [open, setOpen] = useState(!!startOpen)
   return (
     <details id={id} className={`fold${main ? ' fold-main' : ''}${className ? ` ${className}` : ''}`} open={open} onToggle={(e) => setOpen(e.currentTarget.open)}>
-      <summary className={main ? 'btn fold-main-btn' : 'fold-summary'}>
+      <summary className={main ? 'btn fold-main-btn' : 'fold-summary'} data-no-ask={main || undefined}>
         {open && openTitle ? (
           <span className="fold-title">{openTitle}</span>
         ) : (

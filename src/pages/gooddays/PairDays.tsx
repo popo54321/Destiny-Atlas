@@ -12,6 +12,8 @@ import { artInGroup, gradeWord } from './choices.ts'
 import { PAIR_WORDS } from './pairWords.ts'
 import { hoursText } from './pairView.ts'
 import TermText from './TermText.tsx'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
+import type { Person } from '../../people/people.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 
 const SHOWN = 3
@@ -88,7 +90,7 @@ function PairItem({ d, names, hours, lang }: { d: PairDay; names: Names; hours: 
 }
 
 /** The answer: up to three days good for both, or the nearest there is, and days good for one of them only. */
-export function PairBest({ days, names, hours, searched, lang }: { days: PairDay[]; names: Names; hours: (d: PairDay) => Stretch[] | null; searched: number; lang: Lang }) {
+export function PairBest({ days, names, hours, searched, lang, people }: { /** Both people, for "Ask AI". */ people: readonly Person[]; days: PairDay[]; names: Names; hours: (d: PairDay) => Stretch[] | null; searched: number; lang: Lang }) {
   const p = pick(PAIR_WORDS, lang)
   const ranked = rankPairs(days)
   const both = ranked.filter((d) => d.fit === 'both').slice(0, SHOWN)
@@ -104,7 +106,7 @@ export function PairBest({ days, names, hours, searched, lang }: { days: PairDay
     </ol>
   )
   return (
-    <section className="card gd-best gd-pair" aria-labelledby="gd-best-title">
+    <section className="card gd-best gd-pair" aria-labelledby="gd-best-title" data-ask>
       <h3 id="gd-best-title">{p.title(names.a, names.b)}</h3>
       {both.length ? list(both) : <p className="small">{near.length ? p.noneButNear(searched) : p.none(searched)}</p>}
       {near.length > 0 && list(near)}
@@ -114,18 +116,19 @@ export function PairBest({ days, names, hours, searched, lang }: { days: PairDay
           {list(one)}
         </>
       )}
+      {ranked.length > 0 && <AskAi title={p.title(names.a, names.b)} people={people} />}
     </section>
   )
 }
 
 /** One day in the full list, with each person's reasons and hours behind a button. */
-export function PairDayCard({ d, names, hours, waking, picked, onPick, lang }: { d: PairDay; names: Names; hours: Stretch[] | null; waking: boolean; picked: boolean; onPick: () => void; lang: Lang }) {
+export function PairDayCard({ d, names, hours, waking, picked, onPick, lang, people }: { people: readonly Person[]; d: PairDay; names: Names; hours: Stretch[] | null; waking: boolean; picked: boolean; onPick: () => void; lang: Lang }) {
   const [open, setOpen] = useState(false)
   const w = pick(W, lang)
   const p = pick(PAIR_WORDS, lang)
   const many = d.a.arts.length > 1
   return (
-    <div className={`good-day grade-${d.grade.toLowerCase()}`}>
+    <div className={`good-day grade-${d.grade.toLowerCase()}`} data-ask>
       <div className="gd-head">
         <label className="gd-pick" title={w.tickToAdd}>
           <input type="checkbox" checked={picked} onChange={onPick} aria-label={w.addToTheCalendar(longDate(d.iso, lang))} />
@@ -154,6 +157,7 @@ export function PairDayCard({ d, names, hours, waking, picked, onPick, lang }: {
             ))}
           </div>
         ))}
+      {open && <AskAi title={longDate(d.iso, lang)} people={people} />}
     </div>
   )
 }

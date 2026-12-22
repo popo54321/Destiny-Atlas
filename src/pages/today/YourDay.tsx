@@ -30,6 +30,8 @@ import { useClock } from './useClock.ts'
 import { TODAY_PAGE_WORDS } from './words.ts'
 import { YOUR_DAY_WORDS } from './yourDayWords.ts'
 import './yourday.css'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
+import { longDate } from '../../i18n/dates.ts'
 
 const GRADES: readonly Grade[] = ['Excellent', 'Good', 'Fair', 'Avoid']
 
@@ -139,9 +141,9 @@ export default function YourDay() {
   }
 
   return (
-    <div className={`your-day grade-${grade.toLowerCase()}`}>
+    <div className={`your-day grade-${grade.toLowerCase()}`} data-ask data-ask-in={[longDate(iso, lang), each && artName(art)].filter(Boolean).join(' · ')}>
       {each && (
-        <label className="yd-by">
+        <label className="yd-by" data-no-ask>
           <span>{w.readBy}</span>{' '}
           <select value={art} onChange={(e) => pickArt(e.target.value as ArtId)}>
             {names.map((a) => (
@@ -212,7 +214,7 @@ export default function YourDay() {
       </dl>
 
       {careful && (
-        <p className="small yd-ease">
+        <p className="small yd-ease" data-no-ask>
           {w.ease}{' '}
           <a className="yd-link" href="#pray">
             {w.pray}
@@ -238,6 +240,7 @@ export default function YourDay() {
           </ul>
         </details>
       )}
+      <AskAi title={`${pick(TODAY_PAGE_WORDS, lang).today}: ${longDate(iso, lang)}`} />
     </div>
   )
 }

@@ -105,7 +105,7 @@ export function Moles() {
       </div>
       <div aria-live="polite" ref={answer}>
         {place && (
-          <Part title={w.head(pick(place.names, lang))}>
+          <Part title={w.head(pick(place.names, lang))} ask="nobody">
             <ul className="sign-readings">
               {shown.map((t) => (
                 <Reading key={t} id={t} title={w[t]} r={place[t]} />

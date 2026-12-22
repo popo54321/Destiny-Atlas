@@ -25,7 +25,7 @@ export default function HoursFold({ slots, note, waking, lang }: { slots: TimeSl
   const shown = waking ? wakingSlots(slots) : slots
   const count = (r: TimeSlot['rating']) => shown.filter((s) => s.rating === r).length
   return (
-    <details className="fold gd-hours" open={open || printing} onToggle={(e) => !printing && setOpen(e.currentTarget.open)}>
+    <details className="fold gd-hours" data-ask-keep open={open || printing} onToggle={(e) => !printing && setOpen(e.currentTarget.open)}>
       <summary className="fold-summary">
         <span className="fold-title">{w.everyHour}</span>
         <span className="fold-note">{w.hourCount(count('good'), shown.length)}</span>

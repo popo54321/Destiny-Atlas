@@ -4,6 +4,7 @@ import { tr, useLang, pick } from '../../i18n/lang.ts'
 import { GROUP_THEME, groupThemeStyle, themeStyle } from '../../systems/themes.ts'
 import type { NoteKind, Together } from '../../systems/together.ts'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 const TAG: Record<NoteKind, { en: string; th: string }> = {
   agree: { en: W.en.agree, th: W.th.agree },
@@ -19,9 +20,9 @@ export default function TogetherCard({ group, together: said, onJump }: { group:
   const together = yearsFor(said, lang)
   const single = together.arts.length === 1
   return (
-    <section className="card together art-theme" id={`together-${group.id}`} style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
+    <section className="card together art-theme" id={`together-${group.id}`} style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]} data-ask>
       <h2>{single ? pick(W).atAGlance : pick(W).readTogetherTitle}</h2>
-      <p className="muted small">
+      <p className="muted small" data-no-ask>
         {single
           ? pick(W).allSystemsNote
           : pick(W).groupNote(group.name)}
@@ -30,7 +31,7 @@ export default function TogetherCard({ group, together: said, onJump }: { group:
         {together.arts.map((a) => (
           <article key={a.id} className="together-art" style={themeStyle(a.id)}>
             <h3>
-              <button className="link together-jump" onClick={() => onJump(a.id)}>
+              <button className="link together-jump" data-ask-keep onClick={() => onJump(a.id)}>
                 {a.name}
               </button>{' '}
               {a.native !== a.name && <span className="native">{a.native}</span>}
@@ -61,6 +62,7 @@ export default function TogetherCard({ group, together: said, onJump }: { group:
           </ul>
         </details>
       )}
+      <AskAi title={`${pick(W).tradition(group.name)}: ${single ? pick(W).atAGlance : pick(W).readTogetherTitle}`} />
     </section>
   )
 }

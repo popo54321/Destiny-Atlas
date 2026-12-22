@@ -7,6 +7,7 @@ import { readSectors, type Home } from './home.ts'
 import { twoFronts } from './rooms.ts'
 import { ROOM_WORDS } from './roomWords.ts'
 import { chartSummary } from './reading.ts'
+import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 export function CondoFronts({ home, kua, today }: { home: Home; kua: KuaProfile; today: Date }) {
   const [lang] = useLang()
@@ -21,7 +22,7 @@ export function CondoFronts({ home, kua, today }: { home: Home; kua: KuaProfile;
   const agree = w.agree(t)
   const other = natalChart(home.period, norm(home.entrance!))
   return (
-    <section className="fs-fronts" aria-label={w.frontsTitle}>
+    <section className="fs-fronts" aria-label={w.frontsTitle} data-ask>
       <h4>{w.frontsTitle}</h4>
       {t.same ? (
         <p>{w.same}</p>
@@ -57,6 +58,7 @@ export function CondoFronts({ home, kua, today }: { home: Home; kua: KuaProfile;
           </details>
         </>
       )}
+      <AskAi title={w.frontsTitle} />
     </section>
   )
 }

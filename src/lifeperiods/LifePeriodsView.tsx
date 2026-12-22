@@ -9,6 +9,7 @@ import { pick, useLang, type Lang } from '../i18n/lang.ts'
 import { Note } from '../systems/PlainTerm.tsx'
 import { lifePeriods, type LifePeriods, type LpRow, type LpSpan } from './lifePeriods.ts'
 import { LP_WORDS, type LpWords } from './words.ts'
+import { AskAi } from '../shared/askai/AskAi.tsx'
 import './lifeperiods.css'
 
 /** Pixels per year on the timeline. */
@@ -21,7 +22,7 @@ export default function LifePeriodsView({ chart, today: at, arts }: { chart: Cha
   const only = arts?.join(',')
   const lp = useMemo(() => lifePeriods(chart, today, lang, 90, only === undefined ? undefined : (only.split(',') as ArtId[])), [chart, today, lang, only])
   return (
-    <section className="card life-periods">
+    <section className="card life-periods" data-ask>
       <h2>
         {w.title[0]} <Note>{w.title[1]}</Note>
       </h2>
@@ -32,6 +33,7 @@ export default function LifePeriodsView({ chart, today: at, arts }: { chart: Cha
           <NowLine key={r.art} row={r} w={w} today={lp.today} />
         ))}
       </ul>
+      <AskAi title={w.title[0]} />
     </section>
   )
 }
@@ -55,7 +57,7 @@ function Timeline({ lp, w, lang }: { lp: LifePeriods; w: LpWords; lang: Lang }) 
     <>
       <div className="lp-scroll" ref={box} role="region" aria-label={w.timeline} tabIndex={0}>
         <div className="lp-track" style={{ width }}>
-          <div className="lp-axis">
+          <div className="lp-axis" data-no-ask>
             {ticks.map((y) => (
               <span key={y} className={x(y) < 24 ? 'lp-first' : undefined} style={{ left: x(y) }}>
                 {yearIn(y, lang)}
@@ -68,12 +70,14 @@ function Timeline({ lp, w, lang }: { lp: LifePeriods; w: LpWords; lang: Lang }) 
               <div className="lp-name">
                 <b>{w.art[r.art].name}</b> <span className="muted">{w.art[r.art].kind}</span>
               </div>
-              <div className="lp-bars">
+              <div className="lp-bars" data-no-ask={r.art === 'ninestar' || undefined}>
                 {r.spans.map((s) => (
                   <div
                     key={s.from}
                     className={`lp-span ${s.tone}${s.now ? ' now' : ''}`}
                     style={{ left: x(s.from), width: Math.max(2, x(s.to) - x(s.from)) }}
+                    data-ask-as="line"
+                    data-ask-say={`${years(s, w)}: ${s.plain} (${s.term})`}
                     title={`${s.plain} · ${years(s, w)} · ${s.term}`}
                   >
                     {r.art === 'ninestar' ? null : <span>{s.plain}</span>}
@@ -83,12 +87,12 @@ function Timeline({ lp, w, lang }: { lp: LifePeriods; w: LpWords; lang: Lang }) 
               </div>
             </div>
           ))}
-          <div className="lp-now" style={{ left: x(lp.today) }}>
+          <div className="lp-now" data-no-ask style={{ left: x(lp.today) }}>
             <span>{w.nowMark}</span>
           </div>
         </div>
       </div>
-      <p className="small muted">{w.scroll}</p>
+      <p className="small muted" data-no-ask>{w.scroll}</p>
     </>
   )
 }
@@ -106,7 +110,7 @@ function NowLine({ row: r, w, today }: { row: LpRow; w: LpWords; today: number }
       {r.now ? (
         <div>
           {w.now(r.now.plain, ns ? w.inYear(floor(r.now.from)) : years(r.now, w))}
-          {r.now.tone !== 'neutral' ? <span className={`lp-tone ${r.now.tone}`}>{w.tone[r.now.tone]}</span> : null}
+          {r.now.tone !== 'neutral' ? <span className={`lp-tone ${r.now.tone}`} data-ask-say={` ${w.tone[r.now.tone]}`}>{w.tone[r.now.tone]}</span> : null}
           <Note>{r.now.term}</Note>
         </div>
       ) : first && first.from > today ? (

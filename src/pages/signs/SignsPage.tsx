@@ -102,7 +102,7 @@ function SignDetail({ s, first, onBack }: { s: Sign; first: CultureFilter<Tradit
   const other = lang === 'th' ? s.names.en : s.names.th
   const local = s.names.local?.map((n) => n.text) ?? []
   return (
-    <ShelfDetail title={t(s.names)} sub={`${w.topic[s.topic]} · ${[other, ...local].join(' · ')}`} onBack={onBack}>
+    <ShelfDetail title={t(s.names)} sub={`${w.topic[s.topic]} · ${[other, ...local].join(' · ')}`} onBack={onBack} ask>
       <Part title={w.whatTheySay}>
         <ul className="sign-readings">
           {orderedReadings(s, first).map((r, i) => (

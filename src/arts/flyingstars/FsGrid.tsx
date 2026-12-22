@@ -16,7 +16,7 @@ export function NatalGrid({ chart, sectors, year, month, selected, onPick }: { c
   const pv = PLAIN_FS_VIEW[lang]
   const th = lang === 'th'
   return (
-    <div className="fs-grid" role="grid" aria-label={pick(W, lang).flyingStarChartSouth}>
+    <div className="fs-grid" data-ask-cols={3} role="grid" aria-label={pick(W, lang).flyingStarChartSouth}>
       {ROWS.flat().map((p) => {
         const s = sectors?.find((x) => x.palace === p)
         const side = p === chart.facing.palace ? 'facing' : p === chart.sitting.palace ? 'sitting' : ''
@@ -24,8 +24,8 @@ export function NatalGrid({ chart, sectors, year, month, selected, onPick }: { c
           <button key={p} type="button" className={`fs-cell ${s ? `v-${s.tone}` : ''} ${side} ${selected === p ? 'selected' : ''}`} onClick={() => onPick?.(p)} title={s ? `${P[p]}: ${pv.cellSentence[cellKind(s, p)]}` : P[p]}>
             <span className="fs-dir">{p === 'C' ? pick(W, lang).centre : P[p]}{side === 'facing' ? ` · ${pv.front}` : side === 'sitting' ? ` · ${pv.back}` : ''}</span>
             <span className="fs-top">
-              <b className="fs-m" style={col(chart.mountainStars[p])} title={pick(W, lang).mountainStar}>{chart.mountainStars[p]}</b>
-              <b className="fs-f" style={col(chart.facingStars[p])} title={pick(W, lang).facingStar}>{chart.facingStars[p]}</b>
+              <b className="fs-m" style={col(chart.mountainStars[p])} title={pick(W, lang).mountainStar} data-ask-say={`${pick(W, lang).mountainStar} ${chart.mountainStars[p]}`}>{chart.mountainStars[p]}</b>
+              <b className="fs-f" style={col(chart.facingStars[p])} title={pick(W, lang).facingStar} data-ask-say={`${pick(W, lang).facingStar} ${chart.facingStars[p]}`}>{chart.facingStars[p]}</b>
             </span>
             {s && (
               <span className="fs-word">
@@ -34,11 +34,11 @@ export function NatalGrid({ chart, sectors, year, month, selected, onPick }: { c
                 {pv.cell[cellKind(s, p)][1]}
               </span>
             )}
-            <span className="fs-base" title={pick(W, lang).baseStar}>{chart.base[p]}</span>
+            <span className="fs-base" title={pick(W, lang).baseStar} data-ask-say={`${pick(W, lang).baseStar} ${chart.base[p]}`}>{chart.base[p]}</span>
             {(year || month) && (
               <span className="fs-visit">
-                {year && <span title={pick(W, lang).yearStar}>{th ? 'ปี ' : 'Y'}{year[p]}</span>}
-                {month && <span title={pick(W, lang).monthStar}>{th ? 'เดือน ' : 'M'}{month[p]}</span>}
+                {year && <span title={pick(W, lang).yearStar} data-ask-say={`${pick(W, lang).yearStar} ${year[p]}`}>{th ? 'ปี ' : 'Y'}{year[p]}</span>}
+                {month && <span title={pick(W, lang).monthStar} data-ask-say={`${pick(W, lang).monthStar} ${month[p]}`}>{th ? 'เดือน ' : 'M'}{month[p]}</span>}
               </span>
             )}
           </button>
