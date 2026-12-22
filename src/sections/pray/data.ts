@@ -8,7 +8,8 @@ import { THAI_PLACES } from './thailand.ts'
 import { THAI_CENTRAL_PLACES } from './thailandCentral.ts'
 import { THAI_EAST_PLACES } from './thailandEast.ts'
 import { THAI_REGION_PLACES } from './thailandRegions.ts'
+import { BIRTH_YEAR_PLACES } from './birthYear.ts'
 import { ASIA_PLACES } from './asia.ts'
 import { ASIA_MORE_PLACES } from './asiaMore.ts'
 
-export const PLACES: readonly Place[] = [...THAI_PLACES, ...THAI_CENTRAL_PLACES, ...THAI_EAST_PLACES, ...THAI_REGION_PLACES, ...ASIA_PLACES, ...ASIA_MORE_PLACES]
+export const PLACES: readonly Place[] = [...THAI_PLACES, ...THAI_CENTRAL_PLACES, ...THAI_EAST_PLACES, ...THAI_REGION_PLACES, ...BIRTH_YEAR_PLACES, ...ASIA_PLACES, ...ASIA_MORE_PLACES]
