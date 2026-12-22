@@ -829,7 +829,7 @@
 </details>
 </div>
 <div class="card copy-for-claude">
-<button class="btn">Copy the comparison</button>
+<button class="btn" aria-live="polite">Copy the comparison</button>
 <span class="small muted"> <!-- -->Paste it into any AI chat to ask follow-up questions.</span>
 </div>
 </div>
@@ -1678,7 +1678,7 @@
 </details>
 </div>
 <div class="card copy-for-claude">
-<button class="btn">Copy the comparison</button>
+<button class="btn" aria-live="polite">Copy the comparison</button>
 <span class="small muted"> <!-- -->วางในแชต AI ไหนก็ได้ เพื่อถามต่อ</span>
 </div>
 </div>

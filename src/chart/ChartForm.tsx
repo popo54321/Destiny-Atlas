@@ -88,21 +88,23 @@ export default function ChartForm({ value: f, onChange, timeNotes, locked = fals
           <input value={f.name} onChange={(e) => set('name', e.target.value)} placeholder={w.nameExample} />
         </label>
         <DateField label={w.birthDate} value={f.date} onChange={(date) => set('date', date)} />
-        <label>
-          {w.birthTime} <span className="muted small">{w.asOnTheClock}</span>
-          <input type="time" value={f.time} disabled={f.timeUnknown} onChange={(e) => set('time', e.target.value)} />
-          <span className="check small">
+        <div className="time-field">
+          <label>
+            {w.birthTime} <span className="muted small">{w.asOnTheClock}</span>
+            <input type="time" value={f.time} disabled={f.timeUnknown} onChange={(e) => set('time', e.target.value)} />
+          </label>
+          <label className="check small">
             <input type="checkbox" checked={f.timeUnknown} onChange={(e) => set('timeUnknown', e.target.checked)} /> {w.timeUnknown}
-          </span>
+          </label>
           {f.timeUnknown && <span className="small muted">{w.timeUnknownHelp}</span>}
-        </label>
+        </div>
         <fieldset className="gender">
           <legend>{w.gender}</legend>
           {(['male', 'female'] as Gender[]).map((g) => (
-            <span key={g} className="check">
+            <label key={g} className="check">
               <input type="radio" name="gender" checked={f.gender === g} onChange={() => set('gender', g)} />{' '}
               {g === 'male' ? w.male : w.female}
-            </span>
+            </label>
           ))}
           <details className="explain small">
             <summary>{w.whyDoWeAsk}</summary>
@@ -168,10 +170,10 @@ export default function ChartForm({ value: f, onChange, timeNotes, locked = fals
             {w.rulesHelp}
           </p>
           <div className="option-block">
-            <span className="check">
+            <label className="check">
               <input type="checkbox" checked={f.useTrueSolarTime} onChange={(e) => set('useTrueSolarTime', e.target.checked)} />{' '}
               <b>{w.countByTheSun}</b>
-            </span>
+            </label>
             <span className="small">
               {w.movesTheBirthTime}
               <Term>{w.trueSolarTime}</Term>

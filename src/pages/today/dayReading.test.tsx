@@ -85,6 +85,16 @@ describe('a day read ahead', () => {
     for (const t of ['ภาพรวมวันนี้', 'ตอนนี้ในแต่ละศาสตร์', 'The day overall']) expect(th).not.toContain(t)
   })
 
+  it('never calls another day today, in the verdict, the firm rules or an art (J54)', () => {
+    vi.setSystemTime(BEFORE)
+    // 28 December 2026 breaks a rule in several arts, whose words speak of "today".
+    for (const iso of ['2026-12-10', '2026-12-28']) {
+      const words = (lang: 'en' | 'th') => html(<DayReading iso={iso} />, lang).replace(/<[^>]*>/g, ' ')
+      expect(words('en')).not.toMatch(/\btoday\b/i)
+      expect(words('th')).not.toContain('วันนี้')
+    }
+  })
+
   it('reads today as the Today tab does, "right now" included', () => {
     vi.setSystemTime(BEFORE)
     const page = renderToString(<TodayPage />)

@@ -1336,3 +1336,9 @@ Three roles worked on this: UX and communication together, page by page, then a 
 - **Badges.** A filled red badge is only for the headline verdict (Home, Today). Lists use the outline.
 - **Places to pray.** The topics are above the list; on phones they are two rows that slide sideways, sized at 38vw so the third column is always cut and people see there is more. `sections/pray/firstLine.ts` makes the card's line; `THAI_END` holds the ends its rule gets wrong, and a test fails if a text no longer contains its end. `sections/pray/firstVisit.ts` holds the "First time at a…?" steps, with `visitKindOf` choosing the kind.
 - **Festivals:** `nextFestivals` returns every festival on the next day that has one. **Signs:** the order is Signs, Moles, Ways to undo bad luck. **Clash year:** the advice is open only when `thaiClash` is set.
+
+## From the last check (J54, added 22 December 2026)
+
+- **"Today" on another day.** On a day that isn't today, pass the arts' text through `thatDay` wherever it is shown, the agree rows and firm rules included.
+- **Signs.** A sign with several differing readings in one tradition needs `where` on each, saying what the reading goes by; a test checks it.
+- **Copying.** Use `copyText` (`src/core/text/copy.ts`), never `navigator.clipboard` directly: a phone can refuse, and then the old way is tried and the reader is told.

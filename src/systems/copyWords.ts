@@ -6,6 +6,7 @@ const EN: CopyWords = {
   copied: 'Copied',
   copyChartData: 'Copy chart data',
   pasteHint: 'Paste it into any AI chat to ask follow-up questions.',
+  copyFailed: 'Copy failed, try again',
 }
 
 export const COPY_WORDS = { en: EN, th: TH }
