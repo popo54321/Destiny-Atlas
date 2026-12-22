@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { CHARM_RECIPES, STONES } from './charms/data.ts'
 import { CHARM_WISHES, STONE_COLOURS } from './charms/types.ts'
 import { BRACELET_SRC, MAKING_SOURCES, WRIST_WAYS } from './charms/braceletGuide.ts'
+import { CHARMS } from './charms/charmList.ts'
 import { PLACES } from './pray/data.ts'
 import { PRAY_WISHES } from './pray/types.ts'
 import { TIPS } from './house/data.ts'
@@ -19,6 +20,7 @@ import type { Entry } from './content.types.ts'
 const THAI = /[฀-๿]/
 const ENTRIES: [string, readonly Entry[]][] = [
   ['stones', STONES],
+  ['charms', CHARMS],
   ['charm recipes', CHARM_RECIPES],
   ['places', PLACES],
   ['home tips', TIPS],

@@ -2,6 +2,7 @@
 // need not import each other.
 import type { CharmWish, StoneColour } from '../../sections/charms/types.ts'
 import type { Fit } from '../../sections/charms/braceletGuide.ts'
+import type { CharmPlace, CharmUse } from '../../sections/charms/charmTypes.ts'
 import type { BraceletSize } from './bracelet.ts'
 
 export interface CharmsWords {
@@ -9,8 +10,31 @@ export interface CharmsWords {
   intro: string
   notice: string
   cowAlt: string
+  charms: string
   stones: string
   maker: string
+  stonesIntro: string
+  /** The charm finder (ROADMAP J34). */
+  use: Record<CharmUse, string>
+  kept: Record<CharmPlace, string>
+  placeOf: Record<CharmPlace, string>
+  whose: string
+  whereKept: string
+  mine: string
+  onlyLens: (traditions: string) => string
+  allTraditions: string
+  whatCharm: string
+  meaning: string
+  firstUse: string
+  taboos: string
+  retire: string
+  safety: string
+  beforeRenting: string
+  beforeBuying: string
+  openGuide: string
+  guideTitle: string
+  guideNote: string
+  blessDay: string
   forWhat: string
   colour: string
   wish: Record<CharmWish, string>

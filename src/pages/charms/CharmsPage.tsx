@@ -1,5 +1,5 @@
-// Charms (ROADMAP step 13): lucky stones and gems, and a maker for your own
-// lucky bracelet (J2, BraceletMaker.tsx). The data is in src/sections/charms/data.ts.
+// Charms (ROADMAP step 13): real charms and amulets (J34, CharmFinder.tsx), lucky stones and gems,
+// and a maker for your own lucky bracelet (J2, BraceletMaker.tsx). The data is in src/sections/charms.
 import { useLayoutEffect, useRef, useState } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
@@ -7,10 +7,14 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { STONES } from '../../sections/charms/data.ts'
 import { CHARM_WISHES, STONE_COLOURS, type CharmWish, type Stone, type StoneColour } from '../../sections/charms/types.ts'
 import type { Both } from '../../sections/content.types.ts'
+import type { TabProps } from '../../sections/types.ts'
 import { Lines, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { PRECIOUS } from '../../sections/charms/braceletRules.ts'
 import { BraceletMaker } from './BraceletMaker.tsx'
 import { MAKER_START, type MakerChoices } from './makerChoices.ts'
+import { CHARMS } from '../../sections/charms/charmList.ts'
+import { BuyGuide, CharmDetail, CharmFinder } from './CharmFinder.tsx'
+import { FINDER_START, type FinderFilters } from './finder.ts'
 import { filterStones } from './filters.ts'
 import { CHARMS_WORDS } from './words.ts'
 
@@ -55,21 +59,27 @@ function StoneDetail({ s, onBack }: { s: Stone; onBack: () => void }) {
   )
 }
 
-export default function CharmsPage() {
+/** The guide to getting a charm safely, opened like an entry. */
+const GUIDE = 'guide'
+
+export default function CharmsPage({ go }: Partial<TabProps>) {
   usePageArt(null)
   const [lang] = useLang()
   const w = useWords(CHARMS_WORDS)
   const t = (b: Both) => pick(b, lang)
-  const [shelf, setShelf] = useState<'stones' | 'maker'>('stones')
+  const [shelf, setShelf] = useState<'charms' | 'stones' | 'maker'>('charms')
+  const [finder, setFinder] = useState<FinderFilters>(FINDER_START)
   const [wish, setWish] = useState<CharmWish | null>(null)
   const [colour, setColour] = useState<StoneColour | null>(null)
   const [open, setOpen] = useState<string | null>(null)
+  // The charm the buying guide was opened from, to go back to it.
+  const [guideFrom, setGuideFrom] = useState<string | null>(null)
   // The bracelet's choices live here, so opening a stone keeps them (J33).
   const [maker, setMaker] = useState<MakerChoices>(MAKER_START)
   // Where the page was when an entry was opened: going back returns there.
   const left = useRef(0)
   const show = (id: string | null) => {
-    if (id) left.current = window.scrollY
+    if (id && !open) left.current = window.scrollY
     setOpen(id)
   }
   useLayoutEffect(() => {
@@ -78,6 +88,10 @@ export default function CharmsPage() {
   const stone = open ? STONES.find((s) => s.id === open) : undefined
   if (stone) return <div className="shelf-page"><StoneDetail s={stone} onBack={() => show(null)} /></div>
 
+  const charm = open ? CHARMS.find((c) => c.id === open) : undefined
+  if (charm) return <div className="shelf-page"><CharmDetail c={charm} onBack={() => show(null)} onGuide={() => { setGuideFrom(charm.id); show(GUIDE) }} go={go} /></div>
+  if (open === GUIDE) return <div className="shelf-page"><BuyGuide onBack={() => { setGuideFrom(null); show(guideFrom) }} /></div>
+
   const stones = filterStones(STONES, wish, colour)
   return (
     <div className="shelf-page charms-page">
@@ -85,14 +99,17 @@ export default function CharmsPage() {
         <p>{w.intro}</p>
       </ShelfIntro>
       <div className="shelf-switch" role="group" aria-label={w.title}>
-        {(['stones', 'maker'] as const).map((s) => (
+        {(['charms', 'stones', 'maker'] as const).map((s) => (
           <button key={s} className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
             {w[s]}
           </button>
         ))}
       </div>
-      {shelf === 'stones' ? (
+      {shelf === 'charms' ? (
+        <CharmFinder filters={finder} onFilters={setFinder} onOpen={show} onGuide={() => show(GUIDE)} />
+      ) : shelf === 'stones' ? (
         <>
+          <p>{w.stonesIntro}</p>
           <ShelfAdjust shown={stones.length} total={STONES.length} on={[wish && w.wish[wish], colour && w.colours[colour]].filter((x): x is string => !!x)} onClear={() => { setWish(null); setColour(null) }}>
             <div className="shelf-filters">
               <Pills label={w.forWhat} options={CHARM_WISHES.map((id) => ({ id, label: w.wish[id] }))} value={wish} onChange={setWish} />

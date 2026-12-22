@@ -48,12 +48,14 @@ describe('Charms', () => {
   it('lists the stones and opens one', () => {
     show(<CharmsPage />)
     expect(box.querySelector('[data-pose="bracelet"]')).toBeTruthy()
+    click('Stones') // the page opens on the charms since J34
     click('Rose quartz')
     expect(box.textContent).toContain('How to look after it')
     expect(box.textContent).toContain('How believers cleanse it')
   })
   it('says what a gem goes with', () => {
     show(<CharmsPage />)
+    click('Stones')
     click('Ruby')
     expect(box.textContent).toContain('Goes with')
     expect(box.textContent).toContain('people born on Sunday')
