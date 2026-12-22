@@ -1,5 +1,5 @@
 // What dream books and customs of other countries say (ROADMAP J32, 22 December 2026): Korea,
-// Japan, India and Islam. Only what the page named beside it says, retold in plain words. The
+// Japan and India. Only what the page named beside it says, retold in plain words. The
 // Agni Purana's uneasy dreams come with its own advice, so that nobody is left with a bad sign.
 import type { Both, Source } from '../content.types.ts'
 import type { CountryReading, OtherTradition } from './types.ts'
@@ -11,8 +11,6 @@ export const JOONGANG: Source = { title: 'Sweet dreams ― and sour ones', by: '
 export const KHAN_PIG: Source = { title: '돼지꿈은 길몽? 맹신은 금물!', by: '스포츠경향 (Sports Kyunghyang)', year: 2007, url: 'https://sports.khan.co.kr/article/200711192147313' }
 export const KHAN_FIRE: Source = { title: '불+분뇨+은어 연속 꿈꾼 뒤 “심봤다”', by: '스포츠경향 (Sports Kyunghyang)', year: 2009, url: 'https://sports.khan.co.kr/article/200902172124566' }
 export const HATSUYUME: Source = { title: '初夢 (Hatsuyume, the first dream of the year)', by: 'Wikipedia (Japanese)', url: 'https://ja.wikipedia.org/wiki/%E5%88%9D%E5%A4%A2' }
-export const QURAN_COWS: Source = { title: 'Qur’an 12:43–49, translated by Mustafa Khattab', by: 'Quran.com', url: 'https://quran.com/12/43-49' }
-export const QURAN_JOSEPH: Source = { title: 'Qur’an 12:4–6 and 12:100, translated by Mustafa Khattab', by: 'Quran.com', url: 'https://quran.com/12/4' }
 
 const say = (tradition: OtherTradition, from: Source | Source[], en: string, th: string): CountryReading => ({ tradition, says: { en, th }, sources: Array.isArray(from) ? from : [from] })
 const korea = (source: Source | Source[], en: string, th: string) => say('korean', source, en, th)
@@ -67,10 +65,6 @@ export const COUNTRY_READINGS: Readonly<Record<string, CountryReading[]>> = {
   horse: [india('Lucky. Seeing or riding a horse means your family will do well.', 'ถือว่าดี เห็นม้าหรือได้ขี่ม้า ทายว่าครอบครัวจะเจริญ')],
   'cow-buffalo': [
     india('Lucky. Seeing a cow or a bull means your family will do well.', 'ถือว่าดี เห็นวัว ทายว่าครอบครัวจะเจริญ'),
-    say('islamic', QURAN_COWS, 'The Qur’an tells of a king who dreamt that seven thin cows ate seven fat ones. The Prophet Joseph read it as seven good harvests, then seven hard years, and told the king to store grain while there was plenty.', 'อัลกุรอานเล่าเรื่องกษัตริย์ที่ฝันเห็นวัวผอมเจ็ดตัวกินวัวอ้วนเจ็ดตัว นบียูซุฟทำนายว่าจะเก็บเกี่ยวได้ดีเจ็ดปี แล้วจะลำบากอีกเจ็ดปี จึงให้เก็บข้าวไว้ในปีที่มีมาก'),
-  ],
-  'sun-moon': [
-    say('islamic', QURAN_JOSEPH, 'The Qur’an tells how the young Joseph dreamt that the sun, the moon and eleven stars bowed to him. His father told him not to tell his brothers, and years later it came true.', 'อัลกุรอานเล่าว่าตอนเด็ก นบียูซุฟฝันเห็นดวงอาทิตย์ ดวงจันทร์ และดาวสิบเอ็ดดวงก้มคารวะ พ่อบอกว่าอย่าเล่าให้พี่น้องฟัง แล้วหลายปีต่อมาฝันก็เป็นจริง'),
   ],
   gold: [india('Seeing gold is lucky and means your family will do well.', 'เห็นทองถือว่าดี ครอบครัวจะเจริญ')],
   blood: [india('Seeing blood is, surprisingly, one of the lucky dreams.', 'ฝันเห็นเลือดกลับอยู่ในกลุ่มฝันดี')],

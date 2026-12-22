@@ -53,7 +53,7 @@ export interface DreamTiming {
 }
 
 /** The books and customs a dream can be read by, beside the first three. */
-export type OtherTradition = 'korean' | 'japanese' | 'indian' | 'islamic'
+export type OtherTradition = 'korean' | 'japanese' | 'indian'
 export type DreamTradition = 'thai' | 'chinese' | 'western' | OtherTradition
 
 /** What one tradition says about one thing that happened in the dream. */
@@ -88,7 +88,7 @@ export interface CountryReading {
 /** One thing people do after a bad dream. */
 export interface BadDreamCustom {
   id: string
-  tradition: DreamTradition | 'jewish'
+  tradition: DreamTradition
   names: Both
   /** What to do, a step a line. */
   how: Both[]

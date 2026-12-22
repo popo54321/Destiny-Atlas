@@ -38,7 +38,7 @@ describe('what happened in it?', () => {
     for (const [id, d] of Object.entries(DREAM_CHOICES)) {
       const dream = DREAMS.find((x) => x.id === id)!
       const by = [...dream.sources, ...(d.sources ?? []), ...(COUNTRY_READINGS[id]?.flatMap((c) => c.sources) ?? [])].map((s) => s.url ?? '')
-      const needs = { chinese: /wikisource/, western: /gutenberg/, thai: /thairath|sanook|amarin|wongnai|pptv|thethaiger|central/, korean: /korea|khan|encykorea/, indian: /wisdomlib/, islamic: /quran/, japanese: /wikipedia/ }
+      const needs = { chinese: /wikisource/, western: /gutenberg/, thai: /thairath|sanook|amarin|wongnai|pptv|thethaiger|central/, korean: /korea|khan|encykorea/, indian: /wisdomlib/, japanese: /wikipedia/ }
       for (const c of d.choices) for (const book of Object.keys(c.says) as (keyof typeof needs)[]) expect(by.some((u) => needs[book].test(u)), `${id} ${c.id} ${book}`).toBe(true)
     }
   })

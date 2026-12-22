@@ -63,7 +63,6 @@ const EN: PrayWords = {
     'spirit-shrine': 'Shrine to a local spirit',
     'city-pillar': 'City pillar shrine',
     'royal-shrine': 'Shrine or monument to a king, prince or national hero',
-    church: 'Catholic church',
     'sikh-temple': 'Sikh temple',
   },
   whoIsThere: 'Who is worshipped there',

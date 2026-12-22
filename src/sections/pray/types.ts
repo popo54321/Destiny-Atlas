@@ -16,7 +16,7 @@ export const PRAY_WISHES = ['love', 'work', 'money', 'luck', 'study', 'health', 
 export type PrayWish = (typeof PRAY_WISHES)[number]
 
 /** What kind of place it is. */
-export type PlaceKind = 'buddhist-temple' | 'hindu-shrine' | 'chinese-shrine' | 'shinto-shrine' | 'spirit-shrine' | 'city-pillar' | 'royal-shrine' | 'church' | 'sikh-temple'
+export type PlaceKind = 'buddhist-temple' | 'hindu-shrine' | 'chinese-shrine' | 'shinto-shrine' | 'spirit-shrine' | 'city-pillar' | 'royal-shrine' | 'sikh-temple'
 
 /** One temple or shrine. */
 export interface Place extends Entry {

@@ -73,7 +73,8 @@ describe('Calendar month grid', () => {
     expect(label(31)).toBe('Ōmisoka +1')
     act(() => button('Thai').click())
     expect(trad(14)).toBe('waxing 5')
-    expect(label(17)).toBe('Holy day')
+    // The 17th is a holy day too, but Saturnalia starts then, and a festival has the label first (J67).
+    expect(label(9)).toBe('Holy day')
     act(() => button('Western').click())
     expect(trad(24)).toBe('🌕')
     act(() => button('Korean').click())

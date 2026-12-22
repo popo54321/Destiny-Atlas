@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest'
 import { purposeById } from '../../calendar/purposes.ts'
 import { isoOf } from '../../core/time/date.ts'
-import { FESTIVALS } from './data.ts'
+import { FESTIVALS, MOVED_FESTIVALS, festivalById } from './data.ts'
 import { DATED_IDS, festivalDate, festivalDates, FESTIVAL_YEARS } from './dates.ts'
 import { FIRST_TIME } from './firstTime.ts'
 import { holyDaysOn, nameOn, nextWithin, startingOn } from './upcoming.ts'
@@ -63,6 +63,16 @@ describe('festival data', () => {
 
   it('gives every festival a date rule, and every rule a festival', () => {
     expect([...DATED_IDS].sort()).toEqual(FESTIVALS.map((f) => f.id).sort())
+  })
+
+  it('sends the id of a festival taken out to the one in its place, and never reuses it', () => {
+    const ids = FESTIVALS.map((f) => f.id)
+    for (const [old, now] of Object.entries(MOVED_FESTIVALS)) {
+      expect(ids).not.toContain(old)
+      expect(festivalById(old)?.id).toBe(now ?? undefined)
+    }
+    expect(festivalById('halloween')?.id).toBe('samhain')
+    expect(festivalById('songkran')?.id).toBe('songkran')
   })
 
   it('links only to purposes Good days has, within its longest search', () => {
@@ -208,9 +218,19 @@ describe('festival dates 2026 to 2028, against published calendars', () => {
     expect(Object.fromEntries(Object.keys(want).map((id) => [id, mains(id, 2027)[0]]))).toEqual(want)
   })
 
-  it('Western equinoxes, solstices and Easter in London (timeanddate.com)', () => {
-    expect(['spring-equinox', 'easter', 'summer-solstice', 'autumn-equinox', 'winter-solstice'].map((id) => mains(id, 2027)[0])).toEqual(['03-20', '03-28', '06-21', '09-23', '12-22'])
-    expect([2026, 2027, 2028].map((y) => mains('easter', y)[0])).toEqual(['04-05', '03-28', '04-16'])
+  it('Western equinoxes and solstices in London (timeanddate.com)', () => {
+    const sun = ['spring-equinox', 'summer-solstice', 'autumn-equinox', 'winter-solstice']
+    expect(sun.map((id) => mains(id, 2027)[0])).toEqual(['03-20', '06-21', '09-23', '12-22'])
+    expect(sun.map((id) => mains(id, 2028)[0])).toEqual(['03-20', '06-20', '09-22', '12-21'])
+  })
+
+  it('the old days of Ireland and Rome fall on the same dates every year (J67)', () => {
+    for (const y of [2026, 2027, 2028]) {
+      expect(['imbolc', 'beltane'].map((id) => mains(id, y)[0])).toEqual(['02-01', '05-01'])
+      expect([iso('samhain', y), isoEnd('samhain', y)]).toEqual([`${y}-10-31`, `${y}-11-01`])
+      expect([iso('parentalia', y), isoEnd('parentalia', y)]).toEqual([`${y}-02-13`, `${y}-02-22`])
+      expect([iso('saturnalia', y), isoEnd('saturnalia', y)]).toEqual([`${y}-12-17`, `${y}-12-23`])
+    }
   })
 
   // Kapook's วันพระ list, for 2569 and 2570.

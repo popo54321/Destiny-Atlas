@@ -21,3 +21,22 @@ export const FESTIVALS: readonly Festival[] = [
   ...KOREAN_FESTIVALS,
   ...WESTERN_FESTIVALS,
 ]
+
+/**
+ * Festivals taken out in J67, and the one that stands in their place now, if any. Never reuse
+ * these ids: an old link or note can still hold one.
+ */
+export const MOVED_FESTIVALS: Readonly<Record<string, string | null>> = {
+  halloween: 'samhain',
+  candlemas: 'imbolc',
+  'may-day': 'beltane',
+  midsummer: 'summer-solstice',
+  christmas: 'winter-solstice',
+  'all-souls': 'parentalia',
+  valentine: null,
+  easter: null,
+  'st-nicholas': null,
+}
+
+/** The festival an id stands for today; undefined opens the whole list. */
+export const festivalById = (id: string): Festival | undefined => FESTIVALS.find((f) => f.id === (MOVED_FESTIVALS[id] ?? id))

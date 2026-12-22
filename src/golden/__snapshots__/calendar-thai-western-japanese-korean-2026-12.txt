@@ -3522,8 +3522,8 @@
     },
     "holidays": [
       {
-        "en": "Christmas Day",
-        "ko": "성탄절",
+        "en": "Winter holiday",
+        "ko": "공휴일",
         "publicHoliday": true,
         "traditional": false
       }

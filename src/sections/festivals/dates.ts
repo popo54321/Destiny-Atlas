@@ -11,7 +11,7 @@ import { getSolarTerms } from '../../core/almanac/solarTerms.ts'
 import { UTC9, fromDayNumber, lunisolar, sexagenaryDay, type Lunisolar } from '../../core/lunisolar/index.ts'
 import { addDays, type YMD } from '../../core/time/date.ts'
 import type { Both } from '../content.types.ts'
-import { CHHATH_DAYS, CHUSEOK_DAYS, CNY_DAYS, EASTER_DAYS, EKADASHI_NAMES, EXTRA_EKADASHI, GUANYIN_NAMES, GUANYU_NAMES, MIDSUMMER_DAYS, PONGAL_DAYS, SAMBOK_NAMES, SEOLLAL_DAYS, WEALTH_NAMES, YEAR_END_DAYS, chineseDayName, pradoshName, sankashtiName, thaiHolyName } from './dayNames.ts'
+import { CHHATH_DAYS, CHUSEOK_DAYS, CNY_DAYS, EKADASHI_NAMES, EXTRA_EKADASHI, GUANYIN_NAMES, GUANYU_NAMES, PONGAL_DAYS, SAMBOK_NAMES, SAMHAIN_DAYS, SEOLLAL_DAYS, WEALTH_NAMES, YEAR_END_DAYS, chineseDayName, pradoshName, sankashtiName, thaiHolyName } from './dayNames.ts'
 import { hinduDate, hinduMonthly, type HinduRule } from './hindu.ts'
 
 /** When a festival falls: its first day and, for a festival of several days, its last. */
@@ -131,20 +131,6 @@ function sambok(year: number): FestivalDate[] {
   return [first, first + 10, gyeongFrom(termDay(14))].map((n, i) => ({ start: fromDayNumber(n), name: SAMBOK_NAMES[i] }))
 }
 
-// ---------- Western ----------
-
-/** Easter Sunday of the Western churches: the first Sunday after the church's full moon on or after 21 March. */
-function easter(year: number): YMD {
-  const a = year % 19
-  const b = Math.floor(year / 100)
-  const c = year % 100
-  const h = (19 * a + b - Math.floor(b / 4) - Math.floor((b - Math.floor((b + 8) / 25) + 1) / 3) + 15) % 30
-  const l = (32 + 2 * (b % 4) + 2 * Math.floor(c / 4) - h - (c % 4)) % 7
-  const m = Math.floor((a + 11 * h + 22 * l) / 451)
-  const n = h + l - 7 * m + 114
-  return ymd(year, Math.floor(n / 31), (n % 31) + 1)
-}
-
 // ---------- The rules ----------
 
 /** How each festival's date is found. The id is the festival's id in data.ts. */
@@ -261,19 +247,16 @@ const RULES: Record<string, (year: number) => FestivalDate | FestivalDate[] | nu
   'korean-dongji': (y) => ({ start: jaTerm(y, 23) }),
   // Western: the solstices and equinoxes by the clock in London, summer time included.
   'western-new-year': (y) => named(ymd(y, 12, 31), YEAR_END_DAYS, 0),
-  candlemas: (y) => ({ start: ymd(y, 2, 2) }),
-  valentine: (y) => ({ start: ymd(y, 2, 14) }),
+  imbolc: (y) => ({ start: ymd(y, 2, 1) }),
+  // Nine days for the family dead, and Caristia, the family meal, on the tenth.
+  parentalia: (y) => span(ymd(y, 2, 13), 10),
   'spring-equinox': (y) => ({ start: term(y, '春分', 0) }),
-  easter: (y) => named(addDays(easter(y), -2), EASTER_DAYS, 2),
-  'may-day': (y) => ({ start: ymd(y, 5, 1) }),
+  beltane: (y) => ({ start: ymd(y, 5, 1) }),
   'summer-solstice': (y) => ({ start: term(y, '夏至', 1) }),
-  midsummer: (y) => named(ymd(y, 6, 23), MIDSUMMER_DAYS, 1),
   'autumn-equinox': (y) => ({ start: term(y, '秋分', 1) }),
-  halloween: (y) => ({ start: ymd(y, 10, 31) }),
-  'all-souls': (y) => ({ start: ymd(y, 11, 2) }),
-  'st-nicholas': (y) => ({ start: ymd(y, 12, 6) }),
+  samhain: (y) => named(ymd(y, 10, 31), SAMHAIN_DAYS, 0),
+  saturnalia: (y) => span(ymd(y, 12, 17), 7),
   'winter-solstice': (y) => ({ start: term(y, '冬至', 0) }),
-  christmas: (y) => ({ start: ymd(y, 12, 25) }),
   // Japanese
   shogatsu: (y) => ({ start: ymd(y, 1, 1), end: ymd(y, 1, 3) }),
   setsubun: (y) => ({ start: addDays(jaTerm(y, 2), -1) }),

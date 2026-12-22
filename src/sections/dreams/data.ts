@@ -616,7 +616,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     theme: 'spirit',
     icon: '🛕',
     names: { en: 'Temple or Buddha image', th: 'วัด หรือพระพุทธรูป', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '佛' }] },
-    keywords: ['buddha', 'temple', 'shrine', 'pray', 'church', 'วัด', 'พระพุทธรูป', 'พระพุทธเจ้า', 'องค์พระ', 'ไหว้พระ', 'ศาลเจ้า', 'โบสถ์', 'เจดีย์', 'ทำบุญ'],
+    keywords: ['buddha', 'temple', 'shrine', 'pray', 'วัด', 'พระพุทธรูป', 'พระพุทธเจ้า', 'องค์พระ', 'ไหว้พระ', 'ศาลเจ้า', 'โบสถ์', 'เจดีย์', 'ทำบุญ'],
     thai: {
       says: { en: 'Good. Going to a temple means debts lighten and money gets better; a Buddha image means bad luck ends and luck comes.', th: 'ดี ไปวัด ทายว่าหนี้สินจะเบาลงและการเงินดีขึ้น เห็นพระพุทธรูปแปลว่าจะหมดเคราะห์และมีโชค' },
       numbers: [{ digits: ['97', '474', '907'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['27', '78', '88', '287', '288', '289'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
@@ -625,9 +625,8 @@ const FIRST_DREAMS: readonly Dream[] = [
       says: { en: 'Very good. Buddhas and bodhisattvas are lucky, praying to the Buddha brings wealth, the Buddha talking to you means blessings, and going into a temple means a son. Only an angry or broken image is bad.', th: 'ดีมาก เห็นพระพุทธเจ้าและพระโพธิสัตว์ถือว่าโชคดี ไหว้พระ ทายว่าจะร่ำรวย พระพุทธรูปพูดด้วยแปลว่าจะมีบุญช่วย เข้าวัด ทายว่าจะได้ลูกชาย ยกเว้นฝันเห็นพระพุทธรูปชำรุดหรือดูไม่พอพระทัย ถือว่าไม่ดี' },
       lines: ['諸佛菩薩大吉利', '拜佛欲動大有財', '佛共人言有福助', '入寺院中生男子', '神佛不成形大凶'],
     },
-    western: { says: { en: 'Miller has no temple, only a church: seen far away, it means a hoped-for treat falls through.', th: 'มิลเลอร์ไม่มีวัด มีแต่โบสถ์คริสต์ เห็นโบสถ์อยู่ไกลๆ ทายว่าเรื่องสนุกที่รอคอยจะไม่เป็นอย่างหวัง' } },
     calm: { en: 'A good dream in Thai and Chinese belief: blessings, money worries easing and bad luck ending.', th: 'ตำราไทยและจีนว่าดี จะมีบุญช่วย เรื่องเงินคลี่คลาย และหมดเคราะห์' },
-    sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: '"ฝันเห็นพระ" รวม 15 คำทำนายฝันเห็นพระสงฆ์ พระพุทธรูป พระเครื่อง พร้อมเลขนำโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/lifestyle/life/2045885' }, ZHOU, MILLER],
+    sources: [{ title: 'ทำนายฝันรวม 30 ความฝัน เตือนสติบอกเหตุลางร้ายหรือมีโชค พร้อมเลขเด็ด', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/horoscope/belief/2627380' }, { title: '"ฝันเห็นพระ" รวม 15 คำทำนายฝันเห็นพระสงฆ์ พระพุทธรูป พระเครื่อง พร้อมเลขนำโชค', by: 'Thairath (ไทยรัฐ)', url: 'https://www.thairath.co.th/lifestyle/life/2045885' }, ZHOU],
   },
   {
     id: 'coffin',
