@@ -53,10 +53,10 @@ describe('copying the live data once', () => {
       expect(mem.get(NEXT_PREFIX + k)).toBe(live[k])
       expect(mem.get(k)).toBe(live[k])
     }
-    expect(ALL_KEYS).toHaveLength(38)
+    expect(ALL_KEYS).toHaveLength(41)
     expect(mem.has(NEXT_COPIED)).toBe(true)
-    // 38 live keys, 38 copies and the marker.
-    expect(mem.size).toBe(77)
+    // 41 live keys, 41 copies and the marker.
+    expect(mem.size).toBe(83)
   })
 
   it('skips keys with nothing saved', () => {

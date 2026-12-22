@@ -3,20 +3,21 @@
 // can be narrowed by whose belief and which part of the home. The data is in
 // src/sections/house/data.ts.
 import { useState } from 'react'
+import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { filterLabel } from '../../shared/lens/lensLabel.ts'
 import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { TIPS } from '../../sections/house/data.ts'
-import { HOUSE_TRADITIONS, type HouseTip, type HouseTopic, type HouseTradition } from '../../sections/house/types.ts'
+import { type HouseTip, type HouseTopic, type HouseTradition } from '../../sections/house/types.ts'
 import type { Both } from '../../sections/content.types.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { Lines, Part, Picker, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { Directions, MovingDay } from './Directions.tsx'
 import { openGoodDay } from './links.ts'
 import { openNames } from '../names/handoff.ts'
-import { filterTips, tipTopics } from './filters.ts'
+import { filterTips, shownTraditions, tipTopics } from './filters.ts'
 import { HOUSE_WORDS } from './words.ts'
 import './house.css'
 
@@ -62,7 +63,11 @@ export default function HousePage({ go }: TabProps) {
   const w = useWords(HOUSE_WORDS)
   const t = (b: Both) => pick(b, lang)
   // Starts on the culture chosen in the header (ROADMAP J16).
-  const [tradition, setTradition] = useCultureFilter<HouseTradition>(HOUSE_TRADITIONS)
+  const { lens } = useLens()
+  // India and Japan show only when "What to see" includes them (J42).
+  const traditions = shownTraditions(lensCultures(lens))
+  const [tradition, setTradition] = useCultureFilter<HouseTradition>(traditions)
+  const all = TIPS.filter((x) => traditions.includes(x.tradition))
   const [topic, setTopic] = useState<HouseTopic | null>(null)
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {
@@ -77,14 +82,17 @@ export default function HousePage({ go }: TabProps) {
       </div>
     )
 
-  const topics = tipTopics(TIPS, tradition)
+  const topics = tipTopics(all, tradition)
   // A topic the chosen tradition has nothing for is dropped, so the list is never empty by accident.
   const shownTopic = topic && topics.includes(topic) ? topic : null
-  const tips = filterTips(TIPS, tradition, shownTopic)
+  const tips = filterTips(all, tradition, shownTopic)
   return (
     <div className="shelf-page house-page">
       <ShelfIntro pose="greet" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
-        <p>{w.intro}</p>
+        <p>
+          {w.intro}
+          {(['indian', 'japanese'] as const).filter((x) => traditions.includes(x)).map((x) => ` ${w.introMore[x]}`)}
+        </p>
       </ShelfIntro>
       <div className="house-cards">
         <Directions go={go} />
@@ -96,13 +104,13 @@ export default function HousePage({ go }: TabProps) {
         </button>
       </p>
       {/* Whose belief and which part of the home sit behind Adjust (ROADMAP J20). */}
-      <ShelfAdjust shown={tips.length} total={TIPS.length} on={[filterLabel(tradition, w.traditions, lang), shownTopic && w.topics[shownTopic]].filter((x): x is string => !!x)} onClear={() => { setTradition(null); setTopic(null) }}>
+      <ShelfAdjust shown={tips.length} total={all.length} on={[filterLabel(tradition, w.traditions, lang), shownTopic && w.topics[shownTopic]].filter((x): x is string => !!x)} onClear={() => { setTradition(null); setTopic(null) }}>
         <div className="shelf-filters">
-          <Pills label={w.tradition} options={HOUSE_TRADITIONS.map((id) => ({ id, label: w.traditions[id] }))} value={tradition} onChange={setTradition} />
+          <Pills label={w.tradition} options={traditions.map((id) => ({ id, label: w.traditions[id] }))} value={tradition} onChange={setTradition} />
           <Picker label={w.topic} options={topics.map((id) => ({ id, label: w.topics[id] }))} value={shownTopic} onChange={setTopic} />
         </div>
       </ShelfAdjust>
-      <ShelfList pose="greet" total={TIPS.length} shown={tips.length} onReset={() => { setTradition(null); setTopic(null) }}>
+      <ShelfList pose="greet" total={all.length} shown={tips.length} onReset={() => { setTradition(null); setTopic(null) }}>
         {tips.map((x) => (
           <ShelfCard key={x.id} title={t(x.names)} sub={`${w.traditions[x.tradition]} · ${w.topics[x.topic]}`} text={t(x.summary)} tags={[]} onOpen={() => show(x.id)} />
         ))}

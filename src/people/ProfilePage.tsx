@@ -4,6 +4,7 @@ import type { FormState } from '../chart/formState.ts'
 import { useZiHourRule } from '../shared/settings.ts'
 import { BRANCH_INFO, STEM_INFO } from '../core/ganzhi/index.ts'
 import { addPerson, confirmPerson, downloadPeople, importPeople, isUnfilled, personLabel, removePerson, setActive, setLocked, setMe, updatePerson } from './people.ts'
+import { vowsOf } from './vows.ts'
 import { timeNotes } from './personChart.ts'
 import { usePersonChart } from './usePerson.ts'
 import PersonSelect from './PersonSelect.tsx'
@@ -63,7 +64,7 @@ export default function ProfilePage({ onRead }: { onRead: () => void }) {
             {locked ? w.unlock(label) : w.lock(label)}
           </button>
           {s.people.length > 1 && !locked && (
-            <button className="btn secondary" onClick={() => confirm(w.removeFromThisBrowser(label)) && removePerson(person.id)}>
+            <button className="btn secondary" onClick={() => confirm(w.removeFromThisBrowser(label, vowsOf(person.id).length)) && removePerson(person.id)}>
               {w.remove(label)}
             </button>
           )}

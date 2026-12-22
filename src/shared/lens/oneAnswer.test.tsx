@@ -18,6 +18,7 @@ import { longDate, monthYear, shortDate } from '../../i18n/dates.ts'
 import { filterPlaces } from '../../pages/pray/filters.ts'
 import { filterStones } from '../../pages/charms/filters.ts'
 import CharmsPage from '../../pages/charms/CharmsPage.tsx'
+import { CHARMS } from '../../sections/charms/charmList.ts'
 import MatchPage from '../../pages/match/MatchPage.tsx'
 import ReadPage from '../../pages/readings/ReadPage.tsx'
 import PurposeNote from '../../pages/gooddays/PurposeNote.tsx'
@@ -148,7 +149,12 @@ describe('other arts stay out', () => {
   })
   it('stones follow the choice, with a way to show all, and change with it', () => {
     save('culture:indian')
-    const text = show(<CharmsPage />)
+    show(<CharmsPage />)
+    // The page opens on the charms since J34; they keep to the choice too (finder.test.tsx).
+    const charms = CHARMS.filter((c) => c.traditions.includes('indian')).length
+    expect(box.querySelectorAll('.shelf-card').length).toBe(charms)
+    act(() => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes('Stones'))!.click())
+    const text = box.textContent
     const n = filterStones(STONES, null, null, 'indian').length
     expect(box.querySelectorAll('.shelf-card').length).toBe(n)
     expect(text).toContain('Show all')

@@ -1,8 +1,11 @@
 // The shape of the Home section's data (data.ts). Types only.
 import type { Both, Entry } from '../content.types.ts'
 
-/** Whose belief a tip is: Thai custom, or Chinese feng shui (風水). */
-export const HOUSE_TRADITIONS = ['thai', 'chinese'] as const
+/**
+ * Whose belief a tip is: Thai custom, Chinese feng shui (風水), Indian Vastu (वास्तु) or Japanese
+ * home lore (家相). The last two show only when "What to see" includes them (J42).
+ */
+export const HOUSE_TRADITIONS = ['thai', 'chinese', 'indian', 'japanese'] as const
 export type HouseTradition = (typeof HOUSE_TRADITIONS)[number]
 
 /**
@@ -10,7 +13,7 @@ export type HouseTradition = (typeof HOUSE_TRADITIONS)[number]
  * Thai topics first (the spirit house, the Buddha shelf, which way the house
  * faces, sleeping, building, moving in, stairs, trees), then the three things
  * Chinese books call the heart of a home (門 the door, 主 the bedroom, 灶 the
- * stove), then the toilet and the plot. A topic can hold tips from both traditions.
+ * stove), then the toilet and the plot. A topic can hold tips from several traditions.
  */
 export const HOUSE_TOPICS = ['spirit-house', 'shrine', 'facing', 'sleeping', 'building', 'moving', 'stairs', 'trees', 'door', 'bedroom', 'kitchen', 'toilet', 'plot'] as const
 export type HouseTopic = (typeof HOUSE_TOPICS)[number]

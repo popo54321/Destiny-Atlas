@@ -2,19 +2,25 @@
 import type { Star } from '../../core/luoshu/index.ts'
 import { CTRL, FLIGHT, GEN, GOOD_MANSIONS, elementOf, houseGua, groupOf, natalChart, periodStart, timeliness, timely, isPastFormation, type Afflictions, type FormationId, type KuaProfile, type MansionStar, type NatalChart, type Palace, type Timeliness } from './flyingstars.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import type { HomeAdvice, LayoutMood, VisitKind } from './home.types.ts'
+import { ROOM_KINDS, type HomeAdvice, type LayoutMood, type RoomPlan, type VisitKind } from './home.types.ts'
 import { FLYINGSTARS_WORDS } from './words.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
 
 export interface Home {
   id: string
   name: string
-  /** Compass bearing the front faces, in degrees. */
+  /** Compass bearing the front faces, in degrees. A condo's front is its balcony or largest window. */
   facing: number
   /** Period (元運) when it was built or moved into. */
   period: Star
   /** Year built or moved into, if given. */
   year?: number
+  /** A condo or flat (J42); left out for a house, so homes saved before it still read as they did. */
+  kind?: 'condo'
+  /** A condo's second reading: the way the building's main entrance faces, in degrees. */
+  entrance?: number
+  /** Where the rooms are (J42). */
+  rooms?: RoomPlan
 }
 
 export interface Sector {
@@ -203,10 +209,30 @@ export function houseFit(k: KuaProfile, c: NatalChart): { houseGua: Star; houseG
 
 // ---------- Saved homes (per person) ----------
 
+const isBearing = (x: unknown): x is number => typeof x === 'number' && x >= 0 && x < 360
+
+/** A saved home with only the parts of J42 that can be read; everything older is left as it was saved. */
+function cleanHome(h: Home): Home {
+  const { kind, entrance, rooms, ...old } = h
+  const plan: RoomPlan = {}
+  if (rooms && typeof rooms === 'object')
+    for (const p of FLIGHT) {
+      const list: unknown = rooms[p]
+      const kinds = Array.isArray(list) ? ROOM_KINDS.filter((k) => list.includes(k)) : []
+      if (kinds.length) plan[p] = kinds
+    }
+  return {
+    ...old,
+    ...(kind === 'condo' ? { kind } : {}),
+    ...(kind === 'condo' && isBearing(entrance) ? { entrance } : {}),
+    ...(Object.keys(plan).length ? { rooms: plan } : {}),
+  }
+}
+
 export function loadHomes(personId: string): Home[] {
   try {
     const all = readJson<Record<string, Home[]>>(KEYS.flyingstarsHomes, {})
-    return (all[personId] ?? []).filter((h) => typeof h.facing === 'number' && h.period >= 1 && h.period <= 9)
+    return (all[personId] ?? []).filter((h) => typeof h.facing === 'number' && h.period >= 1 && h.period <= 9).map(cleanHome)
   } catch {
     return []
   }

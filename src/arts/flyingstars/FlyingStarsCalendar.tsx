@@ -138,7 +138,7 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
             {tr(
               {
                 en: 'Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.',
-                th: 'ห้าเหลือง (五黃 ช่องสีเหลือง) และดาวโรค (二黑 ช่องสีเทา) เป็นสองดาวที่ต้องปล่อยให้สงบ อย่าเริ่มรีโนเวตหรือเจาะผนังในมุมของสองดาวนี้ และในมุมที่ไท่ส่วย (太歲) ทิศปะทะปี (歲破) ทิศปะทะเดือน (月破) หรือสามสังหาร (三煞) ตกอยู่ ทุกมุมวัดจากกลางบ้าน ทิศใต้อยู่ด้านบน',
+                th: 'ห้าเหลือง (五黃 ช่องสีเหลือง) และดาวโรค (二黑 ช่องสีเทา) เป็นสองดาวที่ต้องปล่อยให้สงบ อย่าเริ่มรีโนเวตหรือเจาะผนังในมุมของสองดาวนี้ และในมุมที่ไท้ส่วย (太歲) ทิศปะทะปี (歲破) ทิศปะทะเดือน (月破) หรือสามสังหาร (三煞) ตกอยู่ ทุกมุมวัดจากกลางบ้าน ทิศใต้อยู่ด้านบน',
               },
               lang,
             )}
@@ -151,7 +151,7 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
                 {th ? (
                   <>
                     <p>
-                      <b>ปี {thaiYear(y.solarYear)}:</b> 五黃 อยู่{where(y.afflictions.five)} 二黑 อยู่{where(y.afflictions.two)} ไท่ส่วย 太歲 อยู่ที่ {y.afflictions.taiSui.zh} ({Math.round(y.afflictions.taiSui.centre)}°) ทิศปะทะปี 歲破 อยู่ที่ {y.afflictions.breaker.zh} สามสังหาร 三煞 อยู่{where(y.afflictions.sanSha.palace)} ({y.afflictions.sanSha.mountains}) ที่โต๊ะทำงาน อย่าหันหน้าเข้าหาไท่ส่วย และอย่านั่งหันหลังให้สามสังหาร
+                      <b>ปี {thaiYear(y.solarYear)}:</b> 五黃 อยู่{where(y.afflictions.five)} 二黑 อยู่{where(y.afflictions.two)} ไท้ส่วย 太歲 อยู่ที่ {y.afflictions.taiSui.zh} ({Math.round(y.afflictions.taiSui.centre)}°) ทิศปะทะปี 歲破 อยู่ที่ {y.afflictions.breaker.zh} สามสังหาร 三煞 อยู่{where(y.afflictions.sanSha.palace)} ({y.afflictions.sanSha.mountains}) ที่โต๊ะทำงาน อย่าหันหน้าเข้าหาไท้ส่วย และอย่านั่งหันหลังให้สามสังหาร
                     </p>
                     <p>
                       <b>เดือนนี้:</b> 五黃 อยู่{where(m.afflictions.five)} 二黑 อยู่{where(m.afflictions.two)} ทิศปะทะเดือน 月破 อยู่ที่ {m.afflictions.breaker.zh} 三煞 ประจำเดือนอยู่{where(m.afflictions.sanSha.palace)}

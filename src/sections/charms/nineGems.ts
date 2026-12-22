@@ -11,8 +11,8 @@ export const NINE_GEMS: Stone[] = [
     colours: ['red'],
     wishes: ['love', 'work', 'luck'],
     saidToHelp: b(
-      'The gem of the Sun, the first of the nine gems. Thai birthday-gem guides give it to people born on Sunday, for love and energy. Crystal sellers in the West say much the same: courage, passion and get-up-and-go. There is no scientific proof that stones do this.',
-      'พลอยของดวงอาทิตย์ เม็ดแรกในนพรัตน์ ตำราพลอยประจำวันเกิดให้คนเกิดวันอาทิตย์ใส่ เสริมความรักและพลังชีวิต ฝั่งตะวันตกก็เชื่อคล้ายกัน ว่าช่วยให้กล้าและมีไฟ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The gem of the Sun, the first of the nine gems. Thai birthday-gem guides give it to people born on Sunday, for love and energy. Crystal sellers in the West say much the same: courage, passion and get-up-and-go.',
+      'พลอยของดวงอาทิตย์ เม็ดแรกในนพรัตน์ ตำราพลอยประจำวันเกิดให้คนเกิดวันอาทิตย์ใส่ เสริมความรักและพลังชีวิต ฝั่งตะวันตกก็เชื่อคล้ายกัน ว่าช่วยให้กล้าและมีไฟ',
     ),
     whatItIs: b(
       'Red corundum, the same mineral as sapphire. A trace of chromium makes it red. Very hard: 9 on the 1 to 10 hardness scale.',
@@ -37,8 +37,8 @@ export const NINE_GEMS: Stone[] = [
     colours: ['white'],
     wishes: ['luck', 'calm', 'love'],
     saidToHelp: b(
-      'The gem of the Moon in the Thai nine gems (India uses a pearl there). Western crystal books call it a stone of new beginnings, gut feeling and good fortune. Thai guides suggest it to people born on Sunday for love. There is no scientific proof that stones do this.',
-      'พลอยของดวงจันทร์ในนพรัตน์แบบไทย (อินเดียใช้ไข่มุกแทน) ตำราคริสตัลฝั่งตะวันตกว่าเป็นหินของการเริ่มต้นใหม่ ช่วยเรื่องลางสังหรณ์และโชคดี ตำราไทยแนะนำให้คนเกิดวันอาทิตย์ใส่เสริมความรัก ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The gem of the Moon in the Thai nine gems (India uses a pearl there). Western crystal books call it a stone of new beginnings, gut feeling and good fortune. Thai guides suggest it to people born on Sunday for love.',
+      'พลอยของดวงจันทร์ในนพรัตน์แบบไทย (อินเดียใช้ไข่มุกแทน) ตำราคริสตัลฝั่งตะวันตกว่าเป็นหินของการเริ่มต้นใหม่ ช่วยเรื่องลางสังหรณ์และโชคดี ตำราไทยแนะนำให้คนเกิดวันอาทิตย์ใส่เสริมความรัก',
     ),
     whatItIs: b(
       'A kind of feldspar. Light bouncing between very thin layers inside gives it a soft, moving glow. Medium hard: 6 to 6.5 out of 10.',
@@ -59,8 +59,8 @@ export const NINE_GEMS: Stone[] = [
     colours: ['red', 'orange'],
     wishes: ['work', 'protection', 'love'],
     saidToHelp: b(
-      'The gem of Rahu in the nine gems. Thai lucky-stone lists call it a stone of winning and power that keeps travellers safe and gives the courage to face change. Western crystal sellers say strength, staying power and passion. There is no scientific proof that stones do this.',
-      'พลอยของราหูในนพรัตน์ บทความหินมงคลของไทยว่าเป็นหินแห่งชัยชนะและอำนาจ คุ้มครองคนเดินทาง และให้กล้าเผชิญความเปลี่ยนแปลง คนขายคริสตัลฝั่งตะวันตกว่าช่วยเรื่องความแข็งแกร่ง ความอดทน และความหลงใหล ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The gem of Rahu in the nine gems. Thai lucky-stone lists call it a stone of winning and power that keeps travellers safe and gives the courage to face change. Western crystal sellers say strength, staying power and passion.',
+      'พลอยของราหูในนพรัตน์ บทความหินมงคลของไทยว่าเป็นหินแห่งชัยชนะและอำนาจ คุ้มครองคนเดินทาง และให้กล้าเผชิญความเปลี่ยนแปลง คนขายคริสตัลฝั่งตะวันตกว่าช่วยเรื่องความแข็งแกร่ง ความอดทน และความหลงใหล',
     ),
     whatItIs: b(
       'A family of related minerals, most often dark red. The Indian nine-gem list uses hessonite, an orange-brown garnet. Fairly hard: 6.5 to 7.5 out of 10.',
@@ -81,8 +81,8 @@ export const NINE_GEMS: Stone[] = [
     colours: ['green'],
     wishes: ['money', 'luck', 'love'],
     saidToHelp: b(
-      'The gem of Mercury in the nine gems. Thai birthday-gem guides give it to people born on Wednesday, for money, wealth and luck. Western crystal sellers add love and wisdom. There is no scientific proof that stones do this.',
-      'พลอยของดาวพุธในนพรัตน์ ตำราพลอยประจำวันเกิดให้คนเกิดวันพุธใส่ เสริมการเงิน ความมั่งคั่ง และโชค ฝั่งตะวันตกเพิ่มเรื่องความรักและปัญญา ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The gem of Mercury in the nine gems. Thai birthday-gem guides give it to people born on Wednesday, for money, wealth and luck. Western crystal sellers add love and wisdom.',
+      'พลอยของดาวพุธในนพรัตน์ ตำราพลอยประจำวันเกิดให้คนเกิดวันพุธใส่ เสริมการเงิน ความมั่งคั่ง และโชค ฝั่งตะวันตกเพิ่มเรื่องความรักและปัญญา',
     ),
     whatItIs: b(
       'Green beryl, the same mineral as aquamarine. Hard (7.5 to 8 out of 10), but most stones have tiny cracks inside.',
@@ -111,8 +111,8 @@ export const NINE_GEMS: Stone[] = [
     colours: ['yellow'],
     wishes: ['work', 'luck', 'study'],
     saidToHelp: b(
-      'The gem of Jupiter in the nine gems. Because it is yellow, Thai birthday-gem guides give it to people born on Monday, for honesty and a steady life. Western sellers say sapphire helps you think clearly and stay focused. There is no scientific proof that stones do this.',
-      'พลอยของดาวพฤหัสบดีในนพรัตน์ เพราะเป็นสีเหลือง ตำราพลอยประจำวันเกิดจึงให้คนเกิดวันจันทร์ใส่ เสริมความซื่อตรงและความมั่นคง ฝั่งตะวันตกว่าไพลินช่วยให้คิดชัดและมีสมาธิ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The gem of Jupiter in the nine gems. Because it is yellow, Thai birthday-gem guides give it to people born on Monday, for honesty and a steady life. Western sellers say sapphire helps you think clearly and stay focused.',
+      'พลอยของดาวพฤหัสบดีในนพรัตน์ เพราะเป็นสีเหลือง ตำราพลอยประจำวันเกิดจึงให้คนเกิดวันจันทร์ใส่ เสริมความซื่อตรงและความมั่นคง ฝั่งตะวันตกว่าไพลินช่วยให้คิดชัดและมีสมาธิ',
     ),
     whatItIs: b(
       'Yellow corundum, the same mineral as ruby. Sapphire comes in every colour but red. Very hard: 9 out of 10.',
@@ -137,8 +137,8 @@ export const NINE_GEMS: Stone[] = [
     colours: ['clear'],
     wishes: ['love', 'money', 'luck'],
     saidToHelp: b(
-      'The gem of Venus and the first word of the Thai nine-gem verse ("เพชรดี มณีแดง..."). Thai birthday-gem guides pick a coloured diamond by your day: yellow for wealth and power, pink for love. There is no scientific proof that stones do this.',
-      'พลอยของดาวศุกร์ และคำแรกของกลอนนพรัตน์ ("เพชรดี มณีแดง...") ตำราพลอยประจำวันเกิดเลือกเพชรสีตามวันเกิด เพชรสีเหลืองเสริมความมั่งคั่งและอำนาจ เพชรสีชมพูเสริมความรัก ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The gem of Venus and the first word of the Thai nine-gem verse ("เพชรดี มณีแดง..."). Thai birthday-gem guides pick a coloured diamond by your day: yellow for wealth and power, pink for love.',
+      'พลอยของดาวศุกร์ และคำแรกของกลอนนพรัตน์ ("เพชรดี มณีแดง...") ตำราพลอยประจำวันเกิดเลือกเพชรสีตามวันเกิด เพชรสีเหลืองเสริมความมั่งคั่งและอำนาจ เพชรสีชมพูเสริมความรัก',
     ),
     whatItIs: b(
       'Almost pure carbon. The hardest natural mineral: 10 out of 10.',
@@ -163,8 +163,8 @@ export const NINE_GEMS: Stone[] = [
     colours: ['blue'],
     wishes: ['protection', 'luck', 'study'],
     saidToHelp: b(
-      'The gem of Saturn in the nine gems. Because it is blue, Thai birthday-gem guides give it to people born on Friday, for merit, good fortune and keeping bad things away. Western sellers say wisdom and focus. There is no scientific proof that stones do this.',
-      'พลอยของดาวเสาร์ในนพรัตน์ เพราะเป็นสีน้ำเงิน ตำราพลอยประจำวันเกิดจึงให้คนเกิดวันศุกร์ใส่ เสริมบารมี โชคลาภ และกันสิ่งไม่ดี ฝั่งตะวันตกว่าช่วยเรื่องปัญญาและสมาธิ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The gem of Saturn in the nine gems. Because it is blue, Thai birthday-gem guides give it to people born on Friday, for merit, good fortune and keeping bad things away. Western sellers say wisdom and focus.',
+      'พลอยของดาวเสาร์ในนพรัตน์ เพราะเป็นสีน้ำเงิน ตำราพลอยประจำวันเกิดจึงให้คนเกิดวันศุกร์ใส่ เสริมบารมี โชคลาภ และกันสิ่งไม่ดี ฝั่งตะวันตกว่าช่วยเรื่องปัญญาและสมาธิ',
     ),
     whatItIs: b(
       'Blue corundum, the same mineral as ruby. Very hard: 9 out of 10.',
@@ -189,8 +189,8 @@ export const NINE_GEMS: Stone[] = [
     colours: ['blue', 'yellow', 'brown', 'clear'],
     wishes: ['luck', 'money', 'study'],
     saidToHelp: b(
-      'The Thai nine-gem verse names it "แดงสลัวเพทาย" and puts it where the Indian list has red coral, the gem of Mars. Thai birthday-gem guides say yellow zircon brings wisdom and wealth, and blue zircon luck and honour. There is no scientific proof that stones do this.',
-      'กลอนนพรัตน์เรียกว่า "แดงสลัวเพทาย" และวางไว้ตรงที่นพรัตน์แบบอินเดียใช้ปะการังแดง พลอยของดาวอังคาร ตำราพลอยประจำวันเกิดว่าเพทายสีเหลืองเสริมปัญญาและความมั่งคั่ง เพทายสีฟ้าเสริมโชคและเกียรติ ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The Thai nine-gem verse names it "แดงสลัวเพทาย" and puts it where the Indian list has red coral, the gem of Mars. Thai birthday-gem guides say yellow zircon brings wisdom and wealth, and blue zircon luck and honour.',
+      'กลอนนพรัตน์เรียกว่า "แดงสลัวเพทาย" และวางไว้ตรงที่นพรัตน์แบบอินเดียใช้ปะการังแดง พลอยของดาวอังคาร ตำราพลอยประจำวันเกิดว่าเพทายสีเหลืองเสริมปัญญาและความมั่งคั่ง เพทายสีฟ้าเสริมโชคและเกียรติ',
     ),
     whatItIs: b(
       'A natural mineral that sparkles almost like diamond. It is not cubic zirconia, a man-made stone with a similar name. Medium to hard (6 to 7.5 out of 10) but brittle.',
@@ -215,8 +215,8 @@ export const NINE_GEMS: Stone[] = [
     colours: ['yellow', 'green'],
     wishes: ['luck'],
     saidToHelp: b(
-      'The gem of Ketu, the last of the nine gems, which the Thai verse calls "สังวาลย์สายไพฑูรย์". Thai and Indian belief wears it with the other eight to balance the planets and bring good fortune. There is no scientific proof that stones do this.',
-      'พลอยของเกตุ เม็ดสุดท้ายในนพรัตน์ กลอนเรียกว่า "สังวาลย์สายไพฑูรย์" ความเชื่อไทยและอินเดียใส่คู่กับอีกแปดเม็ด ให้ดาวสมดุลและเป็นสิริมงคล ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้',
+      'The gem of Ketu, the last of the nine gems, which the Thai verse calls "สังวาลย์สายไพฑูรย์". Thai and Indian belief wears it with the other eight to balance the planets and bring good fortune.',
+      'พลอยของเกตุ เม็ดสุดท้ายในนพรัตน์ กลอนเรียกว่า "สังวาลย์สายไพฑูรย์" ความเชื่อไทยและอินเดียใส่คู่กับอีกแปดเม็ด ให้ดาวสมดุลและเป็นสิริมงคล',
     ),
     whatItIs: b(
       'A honey-yellow to green chrysoberyl. Fine needles inside make a bright line of light across the stone, like a cat’s eye. Very hard (8.5 out of 10) but brittle.',

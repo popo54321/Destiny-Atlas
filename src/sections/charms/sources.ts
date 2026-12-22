@@ -109,7 +109,6 @@ export const SRC = {
 
 /** Lines several stones share. */
 export const LINE = {
-  noProof: b('There is no scientific proof that stones do this.', 'ยังไม่มีหลักฐานทางวิทยาศาสตร์ว่าหินช่วยเรื่องนี้ได้'),
   // The nine gems.
   askAstrologer: b('Old Thai belief says a gem can bring bad luck as well as good, so people ask an astrologer before wearing one.', 'ตำราโบราณว่าพลอยให้ได้ทั้งคุณและโทษ จึงนิยมถามโหรก่อนใส่'),
   wearNine: b('In a ring or pendant on its own, or with the other eight gems in a นพรัตน์ ring.', 'ใส่เป็นแหวนหรือจี้เม็ดเดียว หรือรวมกับพลอยอีกแปดชนิดเป็นแหวนนพรัตน์'),

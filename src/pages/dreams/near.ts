@@ -29,14 +29,24 @@ const NEAR: { words: string; ids: string[] }[] = [
 export const NEAR_THAI = NEAR.flatMap((n) => n.words.split(' ')).filter((w) => /[\u0e00-\u0e7f]/.test(w))
 
 /** Being raped or abused, wanting to die or harm oneself, losing a baby: no fortune is told from these. */
-const CARE_EN = ['rape', 'raped', 'raping', 'molested', 'molest', 'suicide', 'suicidal', 'miscarriage', 'miscarried', 'stillborn', 'sexually assaulted', 'sexual assault', 'sexual abuse', 'killing myself', 'kill myself', 'killed myself', 'hanging myself', 'hang myself', 'hanged myself', 'hurting myself', 'hurt myself', 'cut my wrists', 'self harm']
-const CARE_TH = ['ข่มขืน', 'ลวนลาม', 'อนาจาร', 'ฆ่าตัวตาย', 'ผูกคอ', 'กระโดดตึก', 'ทำร้ายตัวเอง', 'แท้ง']
+const CARE_EN = ['rape', 'raped', 'raping', 'molested', 'molest', 'suicide', 'suicidal', 'miscarriage', 'miscarried', 'stillborn', 'sexually assaulted', 'sexual assault', 'sexual abuse', 'killing myself', 'kill myself', 'killed myself', 'hanging myself', 'hang myself', 'hanged myself', 'hurting myself', 'hurt myself', 'cut my wrists', 'self harm', 'want to die', 'wanted to die', 'wanting to die', 'end my life', 'ending my life', 'taking my own life', 'took my own life']
+const CARE_TH = ['ข่มขืน', 'ลวนลาม', 'อนาจาร', 'ฆ่าตัวตาย', 'ผูกคอ', 'กระโดดตึก', 'ทำร้ายตัวเอง', 'แท้ง', 'อยากตาย', 'ไม่อยากมีชีวิต', 'จบชีวิต', 'กรีดข้อมือ', 'กรีดแขน', 'ล่วงละเมิด']
+
+/** Words that in a diary may be about real life: someone hits or hurts the writer. In the search box they still get a reading. */
+const DIARY_EN = ['abused', 'abuse', 'abusive', 'beats me', 'beat me up', 'hits me', 'hurts me', 'no reason to live', 'dont want to live', 'do not want to live']
+const DIARY_TH = ['ทุบตี', 'โดนตี', 'ถูกตี', 'ทำร้ายฉัน', 'ทำร้ายเรา', 'โดนทำร้าย', 'ถูกทำร้าย', 'ไม่อยากอยู่แล้ว']
 
 const spaced = (query: string) => ` ${normalise(query).replace(/[^a-z0-9\u0e00-\u0e7f]+/g, ' ').trim()} `
 
 export function careWords(query: string): boolean {
   const q = spaced(query)
   return CARE_EN.some((w) => q.includes(` ${w} `)) || CARE_TH.some((w) => q.includes(w))
+}
+
+/** The same for what someone writes in the diary, where a few more words may be about real life. */
+export function careInDiary(text: string): boolean {
+  const q = spaced(text)
+  return careWords(text) || DIARY_EN.some((w) => q.includes(` ${w} `)) || DIARY_TH.some((w) => q.includes(w))
 }
 
 /** The ids of the closest dreams to a subject we do not have, or none. The longest word wins: หมาป่า, not ป่า. */

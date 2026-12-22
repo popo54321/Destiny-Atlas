@@ -12,7 +12,17 @@ export interface CompassWords {
   // Adjust panel
   adjustTitle: string
   /** The line beside Adjust: where the reading is taken from and when the home was built. */
-  summary: (o: { stance: Stance; year: number | null; from: number; to: number }) => string
+  summary: (o: { condo: boolean; stance: Stance; year: number | null; from: number; to: number }) => string
+  homeType: string
+  house: string
+  condo: string
+  /** Where to stand in a condo: at the balcony, or with your back to it. */
+  stanceCondo: Record<Stance, string>
+  holdShortCondo: Record<Stance, string>
+  findTitleCondo: string
+  answerTitleCondo: (front: string, deg: string) => string
+  /** Under a condo's answer: the building's entrance is the other way to read it. */
+  condoNote: string
   stanceLabel: string
   /** Where the person stands with the phone. */
   stance: Record<Stance, string>

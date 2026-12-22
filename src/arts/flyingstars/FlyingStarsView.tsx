@@ -29,6 +29,10 @@ import {
 } from './flyingstars.ts'
 import { MountainRing, NatalGrid } from './FsGrid.tsx'
 import { VisitList } from './VisitList.tsx'
+import { CondoFronts, RenterList } from './CondoFronts.tsx'
+import { RoomPlan } from './RoomPlan.tsx'
+import { ROOM_WORDS } from './roomWords.ts'
+import { ChoiceList } from '../../shared/answer/AdjustRow.tsx'
 import { chartYears, homeAdvice, homeChart, loadHomes, newHomeId, readSectors, saveHomes, visitKinds, type Home, type Sector } from './home.ts'
 import { chartSummary, flyingStarsReading, flyingStarsText } from './reading.ts'
 import { PALACE_ZH } from './texts.ts'
@@ -108,6 +112,7 @@ export default function FlyingStarsView({ chart: base, name }: { chart: ChartRes
             kua={kua}
             today={today}
             onEdit={() => setEditing(open)}
+            onRooms={(rooms) => setHomes(homes.map((x) => (x.id === open.id ? { ...x, rooms } : x)))}
             onDelete={() => {
               if (!confirm(pick(W).removeConfirm(open.name))) return
               setHomes(homes.filter((h) => h.id !== open.id))
@@ -188,25 +193,41 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
   const [h, setH] = useState<Home>(home)
   const [yearText, setYearText] = useState(home.year ? String(lang === 'th' ? thaiYear(home.year) : home.year) : '')
   const facing = norm(Number.isFinite(h.facing) ? h.facing : 0)
+  const rw = ROOM_WORDS[lang]
+  const [entranceText, setEntranceText] = useState(home.entrance === undefined ? '' : String(home.entrance))
+  const save = () => {
+    const { kind, entrance: _, ...rest } = h
+    const n = Number(entranceText)
+    const entrance = entranceText.trim() !== '' && Number.isFinite(n) ? norm(n) : undefined
+    onSave({ ...rest, name: h.name.trim() || pick(W).home, facing, ...(kind === 'condo' ? { kind, ...(entrance === undefined ? {} : { entrance }) } : {}) })
+  }
   const c = natalChart(h.period, facing)
   const fm = mountainAt(facing)
   const off = Math.abs(Math.round(c.offset * 10) / 10)
   const label = (m: typeof fm) => (th ? `${w.palace[m.palace]} ${(m.index % 3) + 1}` : `${m.pinyin}, ${mountainLabel(m)}`)
   return (
     <div className="fs-form">
+      <ChoiceList label={rw.homeType} options={[{ id: 'house', label: rw.house }, { id: 'condo', label: rw.condo }]} value={h.kind ?? 'house'} onChange={(v) => setH({ ...h, kind: v === 'condo' ? 'condo' : undefined })} />
       <div className="controls">
         <label>
           {pick(W).name}
           <input value={h.name} onChange={(e) => setH({ ...h, name: e.target.value })} />
         </label>
         <label>
-          {pv.facingLabel}
+          {h.kind === 'condo' ? rw.condoFacing : pv.facingLabel}
           <NumberInput min={0} max={359.9} step={0.5} size={6} value={h.facing} onValue={(facing) => setH({ ...h, facing })} />
         </label>
         <label className="wide">
           &nbsp;
           <input type="range" min={0} max={359.5} step={0.5} value={facing} onChange={(e) => setH({ ...h, facing: Number(e.target.value) })} aria-label={pick(W).facingDegrees} />
         </label>
+        {h.kind === 'condo' && (
+          <label>
+            {rw.entranceLabel}
+            <input type="text" inputMode="decimal" size={6} value={entranceText} onChange={(e) => setEntranceText(e.target.value.replace(/[^\d.]/g, '').slice(0, 5))} />
+            <span className="small muted">{rw.entranceHelp}</span>
+          </label>
+        )}
         <label>
           {pick(W).yearBuiltOrMoved}
           <input
@@ -263,14 +284,14 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
         </div>
       </div>
       <div className="fs-form-buttons">
-        <button className="btn" onClick={() => onSave({ ...h, name: h.name.trim() || pick(W).home, facing })}>{pick(W).save}</button>{' '}
+        <button className="btn" onClick={save}>{pick(W).save}</button>{' '}
         <button className="btn secondary" onClick={onCancel}>{pick(W).cancel}</button>
       </div>
     </div>
   )
 }
 
-function HomeChart({ home, kua, today, onEdit, onDelete }: { home: Home; kua: KuaProfile; today: Date; onEdit: () => void; onDelete: () => void }) {
+function HomeChart({ home, kua, today, onEdit, onDelete, onRooms }: { home: Home; kua: KuaProfile; today: Date; onEdit: () => void; onDelete: () => void; onRooms: (rooms: Home['rooms']) => void }) {
   const [lang] = useLang()
   const w = pick(FLYINGSTARS_WORDS, lang)
   const pv = PLAIN_FS_VIEW[lang]
@@ -311,6 +332,9 @@ function HomeChart({ home, kua, today, onEdit, onDelete }: { home: Home; kua: Ku
       <p className="small muted">
         {w.now.note} {pv.readNow(nowFrom, nowFrom + 19)}
       </p>
+      {home.kind === 'condo' && <CondoFronts home={home} kua={kua} today={today} />}
+      <RoomPlan home={home} chart={c} kua={kua} today={today} onChange={onRooms} />
+      {home.kind === 'condo' && <RenterList />}
       {c.formations.length > 0 && (
         <p className="fs-forms">
           {c.formations.map((f) => {

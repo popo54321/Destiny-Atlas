@@ -1,0 +1,47 @@
+// The traditions a dream can be read by: their flags, their culture in the header's "What to see",
+// and the order they show in.
+import { Fragment, type ReactNode } from 'react'
+import type { CultureId } from '../../arts/ids.ts'
+import { getLensState, lensCultures } from '../../shared/lens/lens.ts'
+import { LENS_WORDS } from '../../shared/lens/words.ts'
+import { pick, type Lang } from '../../i18n/lang.ts'
+import type { Source } from '../../sections/content.types.ts'
+import { COUNTRY_READINGS } from '../../sections/dreams/countries.ts'
+import { DREAM_CHOICES } from '../../sections/dreams/choices/index.ts'
+import type { BadDreamCustom, Dream } from '../../sections/dreams/types.ts'
+
+export type BookId = BadDreamCustom['tradition']
+
+/** The order with nothing chosen in the header. Islam and Judaism have no culture of their own there, so they never lead. */
+export const BOOK_ORDER: readonly BookId[] = ['thai', 'chinese', 'western', 'korean', 'japanese', 'indian', 'islamic', 'jewish']
+export const FLAG: Record<BookId, string> = { thai: '🇹🇭', chinese: '🇨🇳', western: '📖', korean: '🇰🇷', japanese: '🇯🇵', indian: '🇮🇳', islamic: '🕌', jewish: '✡️' }
+const cultureOf = (b: BookId): CultureId | null => (b === 'islamic' || b === 'jewish' ? null : b)
+
+/**
+ * The books of the cultures chosen in the header come first; the others fold away
+ * under "What other traditions say" (ROADMAP J16). With no book from the choice, all show.
+ */
+export function sortBooks(books: { id: BookId; key: string; node: ReactNode }[], lang: Lang): ReactNode {
+  const cultures = lensCultures(getLensState().lens)
+  const show = (list: typeof books) => list.map((b) => <Fragment key={b.key}>{b.node}</Fragment>)
+  const mine = books.filter((b) => {
+    const c = cultureOf(b.id)
+    return c !== null && cultures.includes(c)
+  })
+  if (getLensState().lens === 'all' || !mine.length || mine.length === books.length) return show(books)
+  return (
+    <>
+      {show(mine)}
+      <details className="dream-others">
+        <summary>{pick(LENS_WORDS, lang).otherTraditions}</summary>
+        {show(books.filter((b) => !mine.includes(b)))}
+      </details>
+    </>
+  )
+}
+
+/** Every page behind a dream's reading, its choices and its other countries, each once. */
+export function allSources(d: Dream): Source[] {
+  const all = [...d.sources, ...(DREAM_CHOICES[d.id]?.sources ?? []), ...(COUNTRY_READINGS[d.id]?.flatMap((c) => c.sources) ?? [])]
+  return all.filter((s, i) => all.findIndex((x) => (x.url ?? x.title) === (s.url ?? s.title)) === i)
+}
