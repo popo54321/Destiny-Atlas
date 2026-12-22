@@ -102,6 +102,8 @@ The month branch 戌 is Earth, so the Day Master is 休 in its season (not suppo
 
 Earth is the heaviest drain, so Resource (Wood) to support the Day Master comes first, then Fire.
 
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 壬 (Water), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+
 Useful elements: Wood 木 and Fire 火. Elements to go easy on: Earth 土, Metal 金 and Water 水.
 
 Element mix: Wood 17.78%, Fire 24.44%, Earth 31.11%, Metal 17.78%, Water 8.89%. Earth dominates.
@@ -1441,7 +1443,7 @@ North Node in Aries (9th house): your growth lies in becoming more bold, direct 
 
 Progressed Sun in Sagittarius and progressed Moon in Virgo at age 39. The progressed Moon changes sign about every two and a half years; in Virgo your emotional focus is on being precise, helpful and analytical.
 
-Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. Each one is a turning point, when life asks you to grow up and take on more responsibility.
+Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. Each one is a turning point, when life asks you to grow up and take on more responsibility. Months close together belong to one return: Saturn passes the place, turns back over it, then passes it again.
 
 - Saturn △ your Ascendant (trine, fading): Saturn, discipline, limits and maturity, eases and supports your outer manner and first impression.
 - North Node ⚹ your Uranus (sextile, fading): North Node, your life direction (North Node), opens chances for freedom and sudden change.
@@ -1828,6 +1830,8 @@ Supporting points (Companion and Resource) are 42.22% of the chart.
 The month branch 戌 is Earth, so the Day Master is 休 in its season (not supported).
 
 Earth is the heaviest drain, so Resource (Wood) to support the Day Master comes first, then Fire.
+
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 壬 (Water), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
 
 Useful elements: Wood 木 and Fire 火. Elements to go easy on: Earth 土, Metal 金 and Water 水.
 
@@ -3168,7 +3172,7 @@ North Node in Aries (9th house): your growth lies in becoming more bold, direct 
 
 Progressed Sun in Sagittarius and progressed Moon in Virgo at age 39. The progressed Moon changes sign about every two and a half years; in Virgo your emotional focus is on being precise, helpful and analytical.
 
-Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. Each one is a turning point, when life asks you to grow up and take on more responsibility.
+Saturn returns to its birth place around 2016-12, 2046-01, 2046-06 and 2046-10. Each one is a turning point, when life asks you to grow up and take on more responsibility. Months close together belong to one return: Saturn passes the place, turns back over it, then passes it again.
 
 - Saturn △ your Ascendant (trine, fading): Saturn, discipline, limits and maturity, eases and supports your outer manner and first impression.
 - North Node ⚹ your Uranus (sextile, fading): North Node, your life direction (North Node), opens chances for freedom and sudden change.

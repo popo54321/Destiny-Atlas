@@ -63,6 +63,13 @@
           "weight": -6
         },
         {
+          "plain": "At home and in private, you neither help nor get in each other’s way, so habits are yours to make.",
+          "term": "day branches 未 + 辰: no link, spouse palace 夫妻宮",
+          "text": "Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.",
+          "tone": "note",
+          "weight": 0
+        },
+        {
           "about": [
             "family"
           ],
@@ -354,6 +361,9 @@
           "weight": 0
         },
         {
+          "about": [
+            "family"
+          ],
           "plain": "Outlook and values: weak (0 of 1).",
           "term": "Varna 0/1: Vaishya + Brahmin",
           "text": "Varna 0 of 1: Vaishya and Brahmin: spiritual outlook.",
@@ -362,6 +372,9 @@
           "weight": 0
         },
         {
+          "about": [
+            "passion"
+          ],
           "plain": "Who draws whom: fair (1 of 2).",
           "term": "Vashya 1/2: Chatushpada + Jalachara",
           "text": "Vashya 1 of 2: Chatushpada (four-footed) and Jalachara (water): who draws whom.",
@@ -369,6 +382,9 @@
           "weight": 0
         },
         {
+          "about": [
+            "family"
+          ],
           "plain": "The luck you bring each other: fair (1.5 of 3).",
           "term": "Tara 1.5/3: Pratyak + Sadhana",
           "text": "Tara 1.5 of 3: Pratyak and Sadhana: the luck each star brings the other.",
@@ -376,6 +392,9 @@
           "weight": 0
         },
         {
+          "about": [
+            "passion"
+          ],
           "plain": "Physical and instinctive match: good (3 of 4).",
           "term": "Yoni 3/4: Serpent + Elephant",
           "text": "Yoni 3 of 4: Serpent and Elephant: physical and instinctive match.",
@@ -383,6 +402,9 @@
           "weight": 0
         },
         {
+          "about": [
+            "talking"
+          ],
           "plain": "How your minds get on: weak (0.5 of 5).",
           "term": "Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords",
           "text": "Graha Maitri 0.5 of 5: Venus and Jupiter, the Moon-sign lords: how your minds get on.",
@@ -391,6 +413,9 @@
           "weight": 0
         },
         {
+          "about": [
+            "talking"
+          ],
           "plain": "Temperament: good (6 of 6).",
           "term": "Gana 6/6: Manushya + Deva",
           "text": "Gana 6 of 6: Manushya (human) and Deva (divine): temperament.",
@@ -398,6 +423,10 @@
           "weight": 0
         },
         {
+          "about": [
+            "money",
+            "family"
+          ],
           "plain": "Family life and money together: good (7 of 7).",
           "term": "Bhakoot 7/7: Moon signs 3/11 apart",
           "text": "Bhakoot 7 of 7: Moon signs 3 and 11 from each other: family welfare and money.",
@@ -405,6 +434,9 @@
           "weight": 0
         },
         {
+          "about": [
+            "family"
+          ],
           "plain": "Health and children: weak (0 of 8).",
           "term": "Nadi 0/8: Antya + Antya",
           "text": "Nadi 0 of 8: Antya and Antya: health and children.",
@@ -413,12 +445,19 @@
           "weight": 0
         },
         {
-          "plain": "Your two Moons fall in the same group, which the old rules link to health and children. An astrologer may find it cancelled.",
+          "plain": "Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.",
           "term": "Nadi dosha",
-          "text": "Nadi dosha: both Moons share one nadi. Tradition treats this seriously, though an astrologer may find it cancelled (for example when both share the same Moon sign and lord).",
+          "text": "Nadi dosha: both Moons share one nadi. The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.",
           "tone": "hard",
           "topic": "health",
           "weight": -8
+        },
+        {
+          "plain": "Neither of you has the Mars mark that the old rules check before marriage, so there is nothing to watch here.",
+          "term": "Mangal dosha",
+          "text": "Neither has Mangal (Mars) dosha, so there is nothing to weigh here.",
+          "tone": "note",
+          "weight": 0
         }
       ],
       "score": 53,
@@ -445,7 +484,7 @@
           "term": "Mars trine Venus, 0.3°",
           "text": "Po's Mars flows with London 1987's Venus (trine, 0.3° from exact).",
           "tone": "good",
-          "weight": 12
+          "weight": 6
         },
         {
           "about": [
@@ -456,7 +495,7 @@
           "term": "rising sign sextile Moon, 0.5°",
           "text": "Po's rising sign helps London 1987's Moon (sextile, 0.5° from exact).",
           "tone": "good",
-          "weight": 7
+          "weight": 3
         },
         {
           "about": [
@@ -467,7 +506,7 @@
           "term": "Sun conjunction Moon, 6.2°",
           "text": "Po's Sun meets London 1987's Moon (conjunction, 6.2° from exact).",
           "tone": "good",
-          "weight": 7
+          "weight": 3
         },
         {
           "about": [
@@ -478,7 +517,7 @@
           "term": "Moon sextile rising sign, 1.9°",
           "text": "Po's Moon helps London 1987's rising sign (sextile, 1.9° from exact).",
           "tone": "good",
-          "weight": 7
+          "weight": 3
         },
         {
           "about": [
@@ -488,7 +527,7 @@
           "term": "Saturn trine Sun, 2.2°",
           "text": "Po's Saturn flows with London 1987's Sun (trine, 2.2° from exact).",
           "tone": "good",
-          "weight": 6
+          "weight": 3
         },
         {
           "about": [
@@ -498,7 +537,7 @@
           "term": "Sun trine Saturn, 6.1°",
           "text": "Po's Sun flows with London 1987's Saturn (trine, 6.1° from exact).",
           "tone": "good",
-          "weight": 5
+          "weight": 2
         },
         {
           "about": [
@@ -509,7 +548,7 @@
           "term": "Jupiter conjunction Sun, 0.7°",
           "text": "Po's Jupiter meets London 1987's Sun (conjunction, 0.7° from exact).",
           "tone": "good",
-          "weight": 5
+          "weight": 2
         },
         {
           "about": [
@@ -520,14 +559,14 @@
           "term": "Sun conjunction Jupiter, 2.4°",
           "text": "Po's Sun meets London 1987's Jupiter (conjunction, 2.4° from exact).",
           "tone": "good",
-          "weight": 4
+          "weight": 2
         },
         {
           "plain": "9 smaller links between your charts, mostly tense.",
           "term": "minor aspects",
           "text": "9 lighter contacts, mostly tense on balance.",
           "tone": "hard",
-          "weight": -4
+          "weight": -5
         },
         {
           "about": [
@@ -537,16 +576,30 @@
           "term": "Moon signs: Air and Fire",
           "text": "Moons in Air and Fire signs, elements that feed each other.",
           "tone": "good",
-          "weight": 3
+          "weight": 1
+        },
+        {
+          "plain": "Po takes an interest in London 1987's work and standing. Keep it even, so neither of you is the boss.",
+          "term": "the Sun in London 1987's house 10",
+          "text": "Po's Sun falls in London 1987's house 10.",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "London 1987 brings out Po's playful side: fun, romance and creative things.",
+          "term": "the Sun in Po's house 5",
+          "text": "London 1987's Sun falls in Po's house 5.",
+          "tone": "note",
+          "weight": 0
         }
       ],
-      "score": 100,
+      "score": 70,
       "tone": "good",
       "topics": {
         "family": 2,
-        "money": 1.5,
+        "money": 0.5,
         "passion": 2,
-        "talking": 0.5
+        "talking": 0
       }
     },
     {
@@ -622,9 +675,9 @@
     },
     {
       "art": "Hindu",
-      "plain": "Your two Moons fall in the same group, which the old rules link to health and children. An astrologer may find it cancelled.",
+      "plain": "Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.",
       "term": "Nadi dosha",
-      "text": "Nadi dosha: both Moons share one nadi. Tradition treats this seriously, though an astrologer may find it cancelled (for example when both share the same Moon sign and lord).",
+      "text": "Nadi dosha: both Moons share one nadi. The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.",
       "tone": "hard",
       "topic": "health",
       "weight": -8
@@ -645,7 +698,7 @@
   "good": 6,
   "hard": 0,
   "purpose": "love",
-  "score": 68,
+  "score": 65,
   "skipped": [],
   "strengths": [
     {
@@ -694,10 +747,10 @@
   ],
   "together": {
     "family": "good 0.33, 3/5 agree [chinese 1.17, japanese -0.5, korean 0.5, thaiIndian -1.5, western 2]",
-    "money": "good 0.43, 3/5 agree [chinese 0.5, japanese -0.5, korean -1.5, thaiIndian 2, western 1.67]",
+    "money": "good 0.3, 3/5 agree [chinese 0.5, japanese -0.5, korean -1.5, thaiIndian 2, western 1]",
     "overall": "veryGood 1.08, 4/5 agree [chinese 1.17, japanese -0.5, korean 1.5, thaiIndian 1.25, western 2]",
     "passion": "veryGood 1.12, 4/5 agree [chinese 0.83, japanese -0.5, korean 2, thaiIndian 1.25, western 2]",
-    "talking": "veryGood 0.8, 4/5 agree [chinese 0.5, japanese -0.5, korean 2, thaiIndian 1, western 1]"
+    "talking": "veryGood 0.73, 4/5 agree [chinese 0.5, japanese -0.5, korean 2, thaiIndian 1, western 0.67]"
   },
   "tone": "good"
 }
@@ -707,7 +760,7 @@
 Compatibility (partner): Po and London 1987
 Po: born 1994-04-15 09:31, male
 London 1987: born 1987-11-03 22:10, female
-Overall: good (6 of 9 arts say good, 0 hard; average score 68 of 100)
+Overall: good (6 of 9 arts say good, 0 hard; average score 65 of 100)
 
 Bazi 合婚: A good match (good, 62 of 100). Compared: day masters, the useful elements each brings the other, and the day and year branches.
 - + The day masters 辛 and 丙 combine (天干五合, making Water): a natural pull towards each other.
@@ -715,6 +768,7 @@ Bazi 合婚: A good match (good, 62 of 100). Compared: day masters, the useful e
 - + To London 1987, Po's day master is Direct Wealth 正财: London 1987 feels responsible for Po.
 - − London 1987's chart is rich in Earth 土, which Po's chart already has too much of: Po can feel crowded or drained.
 - − Po's chart is rich in Earth 土, which London 1987's chart already has too much of: London 1987 can feel crowded or drained.
+- · Day branches 未 and 辰 (the spouse palace 夫妻宮, the most personal part of the chart) have no special link: neither help nor harm.
 - + Birth-year animals 戌 Dog and 卯 Rabbit combine (六合): the closest bond two branches can make.
 
 Zi Wei 合盤: Some ease, some effort (mixed, 57 of 100). Compared: each person’s birth-year 四化 flying into the other’s palaces.
@@ -755,9 +809,10 @@ Hindu गुण मिलान: 19 of 36 gunas: middling (mixed, 53 of 100). Co
 - + Gana 6 of 6: Manushya (human) and Deva (divine): temperament.
 - + Bhakoot 7 of 7: Moon signs 3 and 11 from each other: family welfare and money.
 - − Nadi 0 of 8: Antya and Antya: health and children.
-- − Nadi dosha: both Moons share one nadi. Tradition treats this seriously, though an astrologer may find it cancelled (for example when both share the same Moon sign and lord).
+- − Nadi dosha: both Moons share one nadi. The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.
+- · Neither has Mangal (Mars) dosha, so there is nothing to weigh here.
 
-Western ☉ ☽: A good match (good, 100 of 100). Compared: synastry: Sun, Moon, Venus, Mars and the rising sign across the two charts.
+Western ☉ ☽: A good match (good, 70 of 100). Compared: synastry: Sun, Moon, Venus, Mars and the rising sign across the two charts.
 - + Po's Mars flows with London 1987's Venus (trine, 0.3° from exact).
 - + Po's rising sign helps London 1987's Moon (sextile, 0.5° from exact).
 - + Po's Sun meets London 1987's Moon (conjunction, 6.2° from exact).
@@ -768,6 +823,8 @@ Western ☉ ☽: A good match (good, 100 of 100). Compared: synastry: Sun, Moon,
 - + Po's Sun meets London 1987's Jupiter (conjunction, 2.4° from exact).
 - − 9 lighter contacts, mostly tense on balance.
 - + Moons in Air and Fire signs, elements that feed each other.
+- · Po's Sun falls in London 1987's house 10.
+- · London 1987's Sun falls in Po's house 5.
 
 Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthday numbers, name numbers where saved, and this year’s Personal Years.
 - + Life Path: Po 15/6, London 1987 21/3. The same number family (3-6-9): a natural fit.
@@ -838,6 +895,13 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "tone": "hard",
           "topic": "space",
           "weight": -6
+        },
+        {
+          "plain": "ในชีวิตส่วนตัวด้วยกัน ไม่ส่งเสริมและไม่ขัดกัน จะไปกันแบบไหนอยู่ที่สองคนตกลงกันเอง",
+          "term": "กิ่งวัน 未 กับ 辰 ไม่มีความสัมพันธ์พิเศษ (ตำหนักคู่ครอง 夫妻宮)",
+          "text": "กิ่งวัน 未 กับ 辰 (ตำหนักคู่ครอง 夫妻宮 ส่วนที่เป็นเรื่องส่วนตัวที่สุดในดวง) ไม่มีความสัมพันธ์พิเศษ ไม่ส่งเสริมและไม่ขัดกัน",
+          "tone": "note",
+          "weight": 0
         },
         {
           "about": [
@@ -1131,6 +1195,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
+          "about": [
+            "family"
+          ],
           "plain": "เรื่องมุมมองชีวิต ไม่ค่อยดี (0 จาก 1 คะแนน)",
           "term": "วรรณะ 0/1 วรรณะแพศย์กับพราหมณ์",
           "text": "วรรณะ 0 จาก 1 คะแนน วรรณะแพศย์กับพราหมณ์ ดูความเชื่อและมุมมองทางธรรม",
@@ -1139,6 +1206,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
+          "about": [
+            "passion"
+          ],
           "plain": "เรื่องแรงดึงดูดระหว่างกัน พอใช้ (1 จาก 2 คะแนน)",
           "term": "วัศยะ 1/2 สัตว์สี่เท้ากับสัตว์น้ำ",
           "text": "วัศยะ 1 จาก 2 คะแนน สัตว์สี่เท้ากับสัตว์น้ำ ดูว่าใครดึงดูดใคร",
@@ -1146,6 +1216,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
+          "about": [
+            "family"
+          ],
           "plain": "เรื่องโชคที่ให้กัน พอใช้ (1.5 จาก 3 คะแนน)",
           "term": "ตารา 1.5/3 ประตยักกับสาธนะ",
           "text": "ตารา 1.5 จาก 3 คะแนน ประตยักกับสาธนะ ดูโชคที่ฤกษ์ของแต่ละคนนำมาให้อีกฝ่าย",
@@ -1153,6 +1226,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
+          "about": [
+            "passion"
+          ],
           "plain": "เรื่องความเข้ากันทางกาย ดี (3 จาก 4 คะแนน)",
           "term": "โยนิ 3/4 งูกับช้าง",
           "text": "โยนิ 3 จาก 4 คะแนน งูกับช้าง ดูความเข้ากันทางกายและสัญชาตญาณ",
@@ -1160,6 +1236,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
+          "about": [
+            "talking"
+          ],
           "plain": "เรื่องความคิด ไม่ค่อยดี (0.5 จาก 5 คะแนน)",
           "term": "เคราะห์ไมตรี 0.5/5 ดาวศุกร์กับดาวพฤหัสบดี เจ้าราศีของดาวจันทร์",
           "text": "เคราะห์ไมตรี 0.5 จาก 5 คะแนน ดาวศุกร์กับดาวพฤหัสบดี เจ้าราศีของดาวจันทร์ ดูว่าความคิดเข้ากันแค่ไหน",
@@ -1168,6 +1247,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
+          "about": [
+            "talking"
+          ],
           "plain": "เรื่องอุปนิสัย ดี (6 จาก 6 คะแนน)",
           "term": "คณะ 6/6 มนุษยคณะ (นิสัยแบบมนุษย์) กับเทวคณะ (นิสัยแบบเทวดา)",
           "text": "คณะ 6 จาก 6 คะแนน มนุษยคณะ (นิสัยแบบมนุษย์) กับเทวคณะ (นิสัยแบบเทวดา) ดูอุปนิสัย",
@@ -1175,6 +1257,10 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
+          "about": [
+            "money",
+            "family"
+          ],
           "plain": "เรื่องครอบครัวและเงินทอง ดี (7 จาก 7 คะแนน)",
           "term": "ภกูฏ 7/7 ราศีของดาวจันทร์ห่างกัน 3 และ 11 ราศี",
           "text": "ภกูฏ 7 จาก 7 คะแนน ราศีของดาวจันทร์ห่างกัน 3 และ 11 ราศี ดูความเป็นอยู่ของครอบครัวและเรื่องเงิน",
@@ -1182,6 +1268,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
+          "about": [
+            "family"
+          ],
           "plain": "เรื่องสุขภาพและลูก ไม่ค่อยดี (0 จาก 8 คะแนน)",
           "term": "นาฑี 0/8 นาฑีอันตยะกับอันตยะ",
           "text": "นาฑี 0 จาก 8 คะแนน นาฑีอันตยะกับอันตยะ ดูสุขภาพและลูก",
@@ -1190,12 +1279,19 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "weight": 0
         },
         {
-          "plain": "ดาวจันทร์ของทั้งคู่อยู่กลุ่มเดียวกัน ซึ่งตำราโยงกับสุขภาพและลูก แต่โหรอาจเห็นว่าหักล้างไปแล้ว",
+          "plain": "ดาวจันทร์ของทั้งคู่อยู่กลุ่มเดียวกัน ข้อนี้จึงได้ 0 คะแนน ตำราโยงข้อนี้กับสุขภาพและลูก แต่ไม่ได้บอกสุขภาพจริงของใคร บางตำรามีข้อยกเว้นมากกว่านี้ ถามโหรเพิ่มได้",
           "term": "นาฑีโทษ",
-          "text": "นาฑีโทษ ดาวจันทร์ทั้งสองอยู่นาฑีเดียวกัน ตำราถือเป็นเรื่องใหญ่ แต่โหรอาจเห็นว่าโทษนี้หักล้างไปแล้ว เช่น เมื่อดาวจันทร์อยู่ราศีเดียวกันและมีเจ้าราศีเดียวกัน",
+          "text": "นาฑีโทษ ดาวจันทร์ทั้งสองอยู่นาฑีเดียวกัน ข้อยกเว้นในตำรา Jyotirnibandha (ฤกษ์เดียวกันแต่คนละราศี หรือราศีเดียวกันแต่คนละฤกษ์) ไม่ตรงกับคู่นี้ ตำราอื่นมีข้อยกเว้นเพิ่มอีก",
           "tone": "hard",
           "topic": "health",
           "weight": -8
+        },
+        {
+          "plain": "ทั้งคู่ไม่มีโทษดาวอังคารที่ตำราดูก่อนแต่งงาน ข้อนี้จึงไม่มีอะไรต้องระวัง",
+          "term": "กุชโทษ (มังคลิกโทษ)",
+          "text": "ทั้งคู่ไม่มีกุชโทษ (มังคลิกโทษ) จึงไม่มีอะไรต้องดูในข้อนี้",
+          "tone": "note",
+          "weight": 0
         }
       ],
       "score": 53,
@@ -1222,7 +1318,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "term": "ดาวอังคาร ตรีโกณ ดาวศุกร์ 0.3°",
           "text": "ดาวอังคารของ Po ส่งเสริมดาวศุกร์ของ London 1987 (ตรีโกณ คลาดจากมุมตรง 0.3°)",
           "tone": "good",
-          "weight": 12
+          "weight": 6
         },
         {
           "about": [
@@ -1233,7 +1329,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "term": "ลัคนา โยค ดาวจันทร์ 0.5°",
           "text": "ลัคนาของ Po ช่วยดาวจันทร์ของ London 1987 (โยค คลาดจากมุมตรง 0.5°)",
           "tone": "good",
-          "weight": 7
+          "weight": 3
         },
         {
           "about": [
@@ -1244,7 +1340,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "term": "ดาวอาทิตย์ กุม ดาวจันทร์ 6.2°",
           "text": "ดาวอาทิตย์ของ Po อยู่ตรงกับดาวจันทร์ของ London 1987 (กุม คลาดจากมุมตรง 6.2°)",
           "tone": "good",
-          "weight": 7
+          "weight": 3
         },
         {
           "about": [
@@ -1255,7 +1351,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "term": "ดาวจันทร์ โยค ลัคนา 1.9°",
           "text": "ดาวจันทร์ของ Po ช่วยลัคนาของ London 1987 (โยค คลาดจากมุมตรง 1.9°)",
           "tone": "good",
-          "weight": 7
+          "weight": 3
         },
         {
           "about": [
@@ -1265,7 +1361,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "term": "ดาวเสาร์ ตรีโกณ ดาวอาทิตย์ 2.2°",
           "text": "ดาวเสาร์ของ Po ส่งเสริมดาวอาทิตย์ของ London 1987 (ตรีโกณ คลาดจากมุมตรง 2.2°)",
           "tone": "good",
-          "weight": 6
+          "weight": 3
         },
         {
           "about": [
@@ -1275,7 +1371,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "term": "ดาวอาทิตย์ ตรีโกณ ดาวเสาร์ 6.1°",
           "text": "ดาวอาทิตย์ของ Po ส่งเสริมดาวเสาร์ของ London 1987 (ตรีโกณ คลาดจากมุมตรง 6.1°)",
           "tone": "good",
-          "weight": 5
+          "weight": 2
         },
         {
           "about": [
@@ -1286,7 +1382,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "term": "ดาวพฤหัสบดี กุม ดาวอาทิตย์ 0.7°",
           "text": "ดาวพฤหัสบดีของ Po อยู่ตรงกับดาวอาทิตย์ของ London 1987 (กุม คลาดจากมุมตรง 0.7°)",
           "tone": "good",
-          "weight": 5
+          "weight": 2
         },
         {
           "about": [
@@ -1297,14 +1393,14 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "term": "ดาวอาทิตย์ กุม ดาวพฤหัสบดี 2.4°",
           "text": "ดาวอาทิตย์ของ Po อยู่ตรงกับดาวพฤหัสบดีของ London 1987 (กุม คลาดจากมุมตรง 2.4°)",
           "tone": "good",
-          "weight": 4
+          "weight": 2
         },
         {
           "plain": "ยังมีจุดเชื่อมเล็ก ๆ อีก 9 จุด ส่วนใหญ่ตึง",
           "term": "มุมดาวรอง",
           "text": "ยังมีมุมเบา ๆ อีก 9 มุม รวมแล้วส่วนใหญ่ตึง",
           "tone": "hard",
-          "weight": -4
+          "weight": -5
         },
         {
           "about": [
@@ -1314,16 +1410,30 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "term": "ดาวจันทร์อยู่ราศีธาตุลมกับธาตุไฟ",
           "text": "ดาวจันทร์ของคนหนึ่งอยู่ราศีธาตุลม อีกคนอยู่ธาตุไฟ เป็นธาตุที่หนุนกัน",
           "tone": "good",
-          "weight": 3
+          "weight": 1
+        },
+        {
+          "plain": "Po สนใจเรื่องงานและชื่อเสียงของ London 1987 ระวังอย่าให้ใครกลายเป็นเจ้านายของอีกคน",
+          "term": "ดาวอาทิตย์อยู่ในเรือนที่ 10 ของ London 1987",
+          "text": "ดาวอาทิตย์ของ Po อยู่ในเรือนที่ 10 ของ London 1987",
+          "tone": "note",
+          "weight": 0
+        },
+        {
+          "plain": "London 1987 ทำให้ Po ขี้เล่นขึ้น ทั้งเรื่องสนุก ความรัก และงานสร้างสรรค์",
+          "term": "ดาวอาทิตย์อยู่ในเรือนที่ 5 ของ Po",
+          "text": "ดาวอาทิตย์ของ London 1987 อยู่ในเรือนที่ 5 ของ Po",
+          "tone": "note",
+          "weight": 0
         }
       ],
-      "score": 100,
+      "score": 70,
       "tone": "good",
       "topics": {
         "family": 2,
-        "money": 1.5,
+        "money": 0.5,
         "passion": 2,
-        "talking": 0.5
+        "talking": 0
       }
     },
     {
@@ -1399,9 +1509,9 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
     },
     {
       "art": "ดวงฮินดู",
-      "plain": "ดาวจันทร์ของทั้งคู่อยู่กลุ่มเดียวกัน ซึ่งตำราโยงกับสุขภาพและลูก แต่โหรอาจเห็นว่าหักล้างไปแล้ว",
+      "plain": "ดาวจันทร์ของทั้งคู่อยู่กลุ่มเดียวกัน ข้อนี้จึงได้ 0 คะแนน ตำราโยงข้อนี้กับสุขภาพและลูก แต่ไม่ได้บอกสุขภาพจริงของใคร บางตำรามีข้อยกเว้นมากกว่านี้ ถามโหรเพิ่มได้",
       "term": "นาฑีโทษ",
-      "text": "นาฑีโทษ ดาวจันทร์ทั้งสองอยู่นาฑีเดียวกัน ตำราถือเป็นเรื่องใหญ่ แต่โหรอาจเห็นว่าโทษนี้หักล้างไปแล้ว เช่น เมื่อดาวจันทร์อยู่ราศีเดียวกันและมีเจ้าราศีเดียวกัน",
+      "text": "นาฑีโทษ ดาวจันทร์ทั้งสองอยู่นาฑีเดียวกัน ข้อยกเว้นในตำรา Jyotirnibandha (ฤกษ์เดียวกันแต่คนละราศี หรือราศีเดียวกันแต่คนละฤกษ์) ไม่ตรงกับคู่นี้ ตำราอื่นมีข้อยกเว้นเพิ่มอีก",
       "tone": "hard",
       "topic": "health",
       "weight": -8
@@ -1422,7 +1532,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
   "good": 6,
   "hard": 0,
   "purpose": "love",
-  "score": 68,
+  "score": 65,
   "skipped": [],
   "strengths": [
     {
@@ -1471,10 +1581,10 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
   ],
   "together": {
     "family": "good 0.33, 3/5 agree [chinese 1.17, japanese -0.5, korean 0.5, thaiIndian -1.5, western 2]",
-    "money": "good 0.43, 3/5 agree [chinese 0.5, japanese -0.5, korean -1.5, thaiIndian 2, western 1.67]",
+    "money": "good 0.3, 3/5 agree [chinese 0.5, japanese -0.5, korean -1.5, thaiIndian 2, western 1]",
     "overall": "veryGood 1.08, 4/5 agree [chinese 1.17, japanese -0.5, korean 1.5, thaiIndian 1.25, western 2]",
     "passion": "veryGood 1.12, 4/5 agree [chinese 0.83, japanese -0.5, korean 2, thaiIndian 1.25, western 2]",
-    "talking": "veryGood 0.8, 4/5 agree [chinese 0.5, japanese -0.5, korean 2, thaiIndian 1, western 1]"
+    "talking": "veryGood 0.73, 4/5 agree [chinese 0.5, japanese -0.5, korean 2, thaiIndian 1, western 0.67]"
   },
   "tone": "good"
 }

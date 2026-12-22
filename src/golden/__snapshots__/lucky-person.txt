@@ -666,8 +666,8 @@
   {
     "art": "western",
     "basis": {
-      "en": "From the traditional ruling planets and their colours. Western astrology has no fixed lucky numbers, so none are given.",
-      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหราศาสตร์ตะวันตกไม่มีเลขมงคลที่ตายตัว จึงไม่ได้ใส่เลขไว้"
+      "en": "From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.",
+      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล ตรงนี้จึงไม่มีเลข"
     },
     "rows": [
       {
@@ -718,17 +718,24 @@
       {
         "colours": [
           {
+            "hex": "#f4f1ea",
+            "name": {
+              "en": "white",
+              "th": "ขาว"
+            }
+          },
+          {
+            "hex": "#bcd9ea",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้าอ่อน"
+            }
+          },
+          {
             "hex": "#2f8a4f",
             "name": {
               "en": "green",
               "th": "เขียว"
-            }
-          },
-          {
-            "hex": "#e9c8d4",
-            "name": {
-              "en": "pale pink",
-              "th": "ชมพูอ่อน"
             }
           }
         ],
@@ -1613,8 +1620,8 @@
   {
     "art": "western",
     "basis": {
-      "en": "From the traditional ruling planets and their colours. Western astrology has no fixed lucky numbers, so none are given.",
-      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหราศาสตร์ตะวันตกไม่มีเลขมงคลที่ตายตัว จึงไม่ได้ใส่เลขไว้"
+      "en": "From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.",
+      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล ตรงนี้จึงไม่มีเลข"
     },
     "rows": [
       {
@@ -1665,17 +1672,24 @@
       {
         "colours": [
           {
+            "hex": "#f4f1ea",
+            "name": {
+              "en": "white",
+              "th": "ขาว"
+            }
+          },
+          {
+            "hex": "#bcd9ea",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้าอ่อน"
+            }
+          },
+          {
             "hex": "#2f8a4f",
             "name": {
               "en": "green",
               "th": "เขียว"
-            }
-          },
-          {
-            "hex": "#e9c8d4",
-            "name": {
-              "en": "pale pink",
-              "th": "ชมพูอ่อน"
             }
           }
         ],
@@ -2551,8 +2565,8 @@
   {
     "art": "western",
     "basis": {
-      "en": "From the traditional ruling planets and their colours. Western astrology has no fixed lucky numbers, so none are given.",
-      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหราศาสตร์ตะวันตกไม่มีเลขมงคลที่ตายตัว จึงไม่ได้ใส่เลขไว้"
+      "en": "From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.",
+      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล ตรงนี้จึงไม่มีเลข"
     },
     "rows": [
       {
@@ -2584,17 +2598,24 @@
       {
         "colours": [
           {
+            "hex": "#f4f1ea",
+            "name": {
+              "en": "white",
+              "th": "ขาว"
+            }
+          },
+          {
+            "hex": "#bcd9ea",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้าอ่อน"
+            }
+          },
+          {
             "hex": "#2f8a4f",
             "name": {
               "en": "green",
               "th": "เขียว"
-            }
-          },
-          {
-            "hex": "#e9c8d4",
-            "name": {
-              "en": "pale pink",
-              "th": "ชมพูอ่อน"
             }
           }
         ],

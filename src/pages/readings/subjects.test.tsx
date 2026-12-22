@@ -109,10 +109,18 @@ describe('Readings by subject', () => {
     show('en', { lens: 'art:thai', combine: false, chosen: true })
     click('By subject')
     months()
-    expect(answer()).toContain('do not rate the months')
+    // Thai rates every month since J36.
+    expect(answer()).toMatch(/Better months: \w+ 20\d\d/)
     click('Family')
     expect(box.querySelector('.subject-links a')!.getAttribute('href')).toBe('#year')
     click('Find a good day: visiting parents or relatives')
     expect(peekGoodDaysAsk()).toEqual({ purpose: 'visitfamily', from: '2026-12-22', days: 30 })
+  })
+
+  it('says so when the chosen art does not rate the months', () => {
+    show('en', { lens: 'art:flyingstars', combine: false, chosen: true })
+    click('By subject')
+    months()
+    expect(answer()).toContain('do not rate the months')
   })
 })

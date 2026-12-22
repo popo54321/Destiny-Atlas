@@ -102,6 +102,8 @@ The month branch 寅 is Wood, so the Day Master is 相 in its season (supported)
 
 Companions (Fire) are the main source of strength, so Water (Influence) to discipline them comes first, then Earth and Metal.
 
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 庚 (Metal), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+
 Useful elements: Water 水, Earth 土 and Metal 金. Elements to go easy on: Fire 火 and Wood 木.
 
 Element mix: Wood 16.67%, Fire 43.33%, Earth 24.44%, Metal 14.44%, Water 1.11%. Fire dominates.
@@ -706,7 +708,7 @@ No single path dominates, so build a career that combines your top two groups ra
 
 Money is shared with or contested by others, so keep finances separate from friendship and avoid lending or guaranteeing loans (보증).
 
-Money is shared with or contested by others, so keep finances separate from friendship and avoid lending or guaranteeing loans (보증).
+Keep a steady saving habit; your chart rewards patience more than speculation.
 
 #### Love and marriage 연애 · 결혼 · 배우자궁
 
@@ -1620,6 +1622,8 @@ The month branch 寅 is Wood, so the Day Master is 相 in its season (supported)
 
 Companions (Fire) are the main source of strength, so Water (Influence) to discipline them comes first, then Earth and Metal.
 
+The old climate table 窮通寶鑑, which looks at heat and cold, names 甲 (Wood) and 庚 (Metal), in that order, for this birth month. This app lets strength choose the order and gives the table as a second view.
+
 Useful elements: Water 水, Earth 土 and Metal 金. Elements to go easy on: Fire 火 and Wood 木.
 
 Element mix: Wood 16.67%, Fire 43.33%, Earth 24.44%, Metal 14.44%, Water 1.11%. Fire dominates.
@@ -2224,7 +2228,7 @@ No single path dominates, so build a career that combines your top two groups ra
 
 Money is shared with or contested by others, so keep finances separate from friendship and avoid lending or guaranteeing loans (보증).
 
-Money is shared with or contested by others, so keep finances separate from friendship and avoid lending or guaranteeing loans (보증).
+Keep a steady saving habit; your chart rewards patience more than speculation.
 
 #### Love and marriage 연애 · 결혼 · 배우자궁
 
