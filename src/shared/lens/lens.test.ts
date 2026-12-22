@@ -3,8 +3,8 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { ORDER } from '../../arts/base.ts'
 import { pageChoice } from '../../pages/gooddays/choices.ts'
-import { _resetLensCache, getLensState, inFilter, isLens, lensArts, lensCulture, lensFamily, lensView, setCombine, setLens, startFilter, startLens } from './lens.ts'
-import { lensLabel } from './lensLabel.ts'
+import { _resetLensCache, getLensState, inFilter, isLens, lensArts, lensCulture, lensCultures, lensFamily, lensOf, lensView, setCombine, setLens, startFilter, startLens, toggled, wholeCultures, THAI_CHINESE, type Lens } from './lens.ts'
+import { lensLabel, shortLensLabel } from './lensLabel.ts'
 
 const mem = new Map<string, string>()
 globalThis.localStorage = {
@@ -37,12 +37,23 @@ describe('what each choice holds', () => {
     expect(lensArts('culture:indian')).toEqual(['vedic'])
   })
   it('Thai and Chinese together hold the arts of both, across two families (J22)', () => {
-    expect(isLens('mix:thai-chinese')).toBe(true)
-    expect(isLens('mix:thai-martian')).toBe(false)
-    expect([...lensArts('mix:thai-chinese')].sort()).toEqual(['bazi', 'flyingstars', 'thai', 'ziwei'])
-    expect(lensFamily('mix:thai-chinese')).toBeNull()
-    expect(lensLabel('mix:thai-chinese', 'en')).toBe('Thai + Chinese')
-    expect(lensLabel('mix:thai-chinese', 'th')).toBe('ไทย + จีน')
+    expect(isLens('mix:thai+chinese')).toBe(true)
+    for (const bad of ['mix:', 'mix:thai', 'mix:thai+martian', 'mix:thai+thai', 'mix:thai+art.tarot', 'mix:thai-chinese']) expect(isLens(bad), bad).toBe(false)
+    expect([...lensArts('mix:thai+chinese')].sort()).toEqual(['bazi', 'flyingstars', 'thai', 'ziwei'])
+    expect(lensFamily('mix:thai+chinese')).toBeNull()
+    expect(lensLabel('mix:thai+chinese', 'en')).toBe('Thai + Chinese')
+    expect(lensLabel('mix:thai+chinese', 'th')).toBe('ไทย + จีน')
+  })
+  it('any cultures and single arts can be mixed, in the order they were ticked', () => {
+    const mix: Lens = 'mix:western+art.bazi+thai'
+    expect(isLens(mix)).toBe(true)
+    expect(lensArts(mix)).toEqual(ORDER.culture.filter((a) => ['western', 'numerology', 'bazi', 'thai'].includes(a)))
+    expect(lensCultures(mix)).toEqual(['western', 'chinese', 'thai'])
+    expect(wholeCultures(mix)).toEqual(['western', 'thai'])
+    expect(lensLabel(mix, 'en')).toMatch(/^Western \+ .+ \+ Thai$/)
+    expect(shortLensLabel(mix, 'en')).toBe('Western + 2 more')
+    expect(shortLensLabel(mix, 'th')).toBe('ตะวันตก + อีก 2')
+    expect(shortLensLabel('mix:thai+chinese', 'en')).toBe('Thai + Chinese')
   })
   it('one art holds only that art', () => {
     expect(lensArts('art:ziwei')).toEqual(['ziwei'])
@@ -54,6 +65,49 @@ describe('what each choice holds', () => {
     expect(isLens('culture:mars')).toBe(false)
     expect(isLens('art:tarot')).toBe(false)
     expect(isLens(42)).toBe(false)
+  })
+})
+
+describe('ticking and unticking', () => {
+  const tap = (from: Lens, ...taps: Parameters<typeof toggled>[1][]) => taps.reduce<Lens>((l, t) => toggled(l, t), from)
+  it('adds what is tapped, and takes it off on a second tap', () => {
+    expect(tap('culture:thai', 'culture:western')).toBe('mix:thai+western')
+    expect(tap('culture:thai', 'culture:western', 'culture:korean')).toBe('mix:thai+western+korean')
+    expect(tap('mix:thai+western+korean', 'culture:western')).toBe('mix:thai+korean')
+    expect(tap('mix:thai+korean', 'culture:korean')).toBe('culture:thai')
+  })
+  it('starts again from one thing when everything was chosen', () => {
+    expect(tap('all', 'culture:indian')).toBe('culture:indian')
+    expect(tap('all', 'art:ziwei')).toBe('art:ziwei')
+    expect(tap('all', 'family:east')).toBe('family:east')
+  })
+  it('never leaves nothing chosen', () => {
+    expect(tap('culture:thai', 'culture:thai')).toBe('culture:thai')
+    expect(tap('art:bazi', 'art:bazi')).toBe('art:bazi')
+    expect(tap('family:east', 'family:east')).toBe('family:east')
+  })
+  it('mixes single arts with cultures, and narrows a whole culture to one art', () => {
+    expect(tap('culture:thai', 'art:bazi')).toBe('mix:thai+art.bazi')
+    expect(tap('mix:thai+chinese', 'art:bazi')).toBe('mix:thai+art.bazi')
+    expect(tap('culture:chinese', 'art:bazi')).toBe('art:bazi')
+    expect(tap('culture:chinese', 'art:bazi', 'art:ziwei')).toBe('mix:art.bazi+art.ziwei')
+    expect(tap('art:bazi', 'art:ziwei', 'art:flyingstars')).toBe('culture:chinese')
+    expect(tap('mix:thai+art.bazi', 'culture:chinese')).toBe('mix:thai+chinese')
+  })
+  it('takes the simplest name for a family or for everything', () => {
+    expect(tap('culture:chinese', 'culture:japanese', 'culture:korean')).toBe('family:east')
+    expect(tap('family:east', 'culture:korean')).toBe('mix:chinese+japanese')
+    expect(tap('family:east', 'family:south', 'culture:western')).toBe('all')
+  })
+  it('gives every set of arts a choice that holds exactly those arts', () => {
+    const arts = [...ORDER.culture]
+    for (let bits = 1; bits < 1 << arts.length; bits++) {
+      const set = arts.filter((_, i) => bits & (1 << i))
+      const lens = lensOf(set)!
+      expect(isLens(lens), lens).toBe(true)
+      expect(lensArts(lens), lens).toEqual(set)
+    }
+    expect(lensOf([])).toBeNull()
   })
 })
 
@@ -82,6 +136,19 @@ describe('saving the choice', () => {
   })
 })
 
+describe('a Thai + Chinese choice saved before any mix could be ticked', () => {
+  it('still opens as Thai + Chinese', () => {
+    mem.set('bazi.lens.v1', JSON.stringify({ lens: 'mix:thai-chinese', combine: true, chosen: true }))
+    _resetLensCache()
+    expect(getLensState()).toEqual({ lens: THAI_CHINESE, combine: true, chosen: true })
+  })
+  it('keeps a ticked mix after a restart', () => {
+    setLens('mix:thai+western+art.bazi')
+    _resetLensCache()
+    expect(getLensState().lens).toBe('mix:thai+western+art.bazi')
+  })
+})
+
 describe('where a page’s own filter starts', () => {
   it('is the chosen culture when the page offers it, else no filter', () => {
     expect(startFilter(['thai', 'chinese'] as const, 'culture:thai')).toBe('thai')
@@ -93,11 +160,11 @@ describe('where a page’s own filter starts', () => {
     const six = ['thai', 'indian', 'chinese', 'japanese', 'korean', 'western'] as const
     expect(startFilter(['thai', 'chinese'] as const, 'family:east')).toBe('chinese')
     expect(startFilter(six, 'family:east')).toBe('mine')
-    expect(startFilter(six, 'mix:thai-chinese')).toBe('mine')
-    expect(startFilter(['thai', 'chinese'] as const, 'mix:thai-chinese')).toBeNull()
+    expect(startFilter(six, 'mix:thai+chinese')).toBe('mine')
+    expect(startFilter(['thai', 'chinese'] as const, 'mix:thai+chinese')).toBeNull()
     expect(inFilter('mine', 'japanese', 'family:east')).toBe(true)
     expect(inFilter('mine', 'thai', 'family:east')).toBe(false)
-    expect(inFilter('mine', ['western', 'chinese'], 'mix:thai-chinese')).toBe(true)
+    expect(inFilter('mine', ['western', 'chinese'], 'mix:thai+chinese')).toBe(true)
     expect(inFilter(null, 'thai', 'family:east')).toBe(true)
   })
 })

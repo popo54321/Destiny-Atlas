@@ -85,7 +85,7 @@ describe('the filters', () => {
   it('starts on the traditions of the choice of what to see', () => {
     expect(startFilter(FINDER_TRADITIONS, 'all')).toBeNull()
     for (const t of FINDER_TRADITIONS) expect(startFilter(FINDER_TRADITIONS, `culture:${t}`)).toBe(t)
-    expect(startFilter(FINDER_TRADITIONS, 'mix:thai-chinese')).toBe('mine')
+    expect(startFilter(FINDER_TRADITIONS, 'mix:thai+chinese')).toBe('mine')
   })
   it('matches the wish, the tradition and where it is kept', () => {
     setLens('family:east')
@@ -108,7 +108,7 @@ describe('the page', () => {
     expect(cards()).toHaveLength(CHARMS.length)
   })
   it('keeps a mix to its own traditions, and follows a new choice while the page is open', () => {
-    show('mix:thai-chinese')
+    show('mix:thai+chinese')
     const of = (...ts: FinderTradition[]) => CHARMS.filter((c) => c.traditions.some((t) => ts.includes(t))).map((c) => c.names.en)
     expect(cards()).toEqual(of('thai', 'chinese'))
     act(() => setLens('culture:japanese'))
