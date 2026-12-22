@@ -12,6 +12,25 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Fixes on every page, on phones and computers',
+      notes: [
+        'Tap a day in the Calendar, or look for a good day, and the notes now speak of that day. They used to say “today” whatever the date.',
+        'On a phone: the button back to the top leaves the screen once you stop scrolling, so it no longer covers the words. The two month buttons sit side by side, and the Zi Wei board says it can slide.',
+        'On a computer: a reading you open takes the whole width, and Lucky home, Birth details and More have no empty halves.',
+      ],
+    },
+    th: {
+      title: 'แก้จุดที่มีปัญหาทุกหน้า ทั้งในมือถือและคอมพิวเตอร์',
+      notes: [
+        'แตะวันในปฏิทินหรือหาวันดี คำอธิบายจะพูดถึงวันที่เลือกแล้ว จากเดิมที่เขียนว่า “วันนี้” ทุกวัน',
+        'ในมือถือ ปุ่มกลับขึ้นบนจะหายไปเองเมื่อหยุดเลื่อน ไม่บังตัวหนังสือแล้ว ปุ่มเดือนก่อนกับเดือนถัดไปอยู่คู่กัน และผังจื่อเวยบอกไว้ว่าปัดดูด้านข้างได้',
+        'ในคอมพิวเตอร์ ดวงที่เปิดอ่านกว้างเต็มหน้า ส่วนหน้าบ้านมงคล ข้อมูลเกิด และเพิ่มเติม ไม่มีที่ว่างครึ่งหน้าแล้ว',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'All your ten-year periods, and a tidier home page',
       notes: [
         'Chinese and Korean readings: every ten-year period now shows, from childhood on, with the one you are in marked “now”. Tap any of them to see its ten years.',

@@ -13,6 +13,7 @@ vi.hoisted(() => {
 import type { ReactNode } from 'react'
 import { renderToString } from 'react-dom/server'
 import { inLang, savePeople } from '../../golden/fixtures.ts'
+import { thatDay } from '../../i18n/thatDay.ts'
 import { KEYS } from '../../core/store/keys.ts'
 import TodayPage, { DayReading } from './TodayPage.tsx'
 
@@ -30,7 +31,7 @@ function steady(html: string) {
 }
 
 /** React's text-joining comments taken out, so a date reads as one string. */
-const html = (node: ReactNode, lang: 'en' | 'th') => inLang(lang, () => renderToString(node)).replaceAll('<!-- -->', '')
+const html = (node: ReactNode, lang: 'en' | 'th') => inLang(lang, () => renderToString(node)).replaceAll('<!-- -->', '').replaceAll('&#x27;', "'")
 
 function both(lang: 'en' | 'th') {
   vi.setSystemTime(ON_THE_DAY)
@@ -47,8 +48,10 @@ describe('a day read ahead', () => {
 
   it('says what the Today tab says on that day, in English', () => {
     const { today, ahead } = both('en')
-    const a = steady(today)
-    const b = steady(ahead)
+    // Read ahead, the notes say "that day" where the Today tab says "today" (src/i18n/thatDay.ts).
+    const a = thatDay(steady(today))
+    const b = thatDay(steady(ahead))
+    expect(steady(ahead).luck).not.toMatch(/\btoday\b/i)
     for (const part of ['grade', 'bar', 'luck', 'arts'] as const) {
       expect(a[part], part).toBeTruthy()
       expect(b[part], part).toBe(a[part])

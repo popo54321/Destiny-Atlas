@@ -1,0 +1,20 @@
+// The arts word a day's notes as if it were today ("Today brings money", "วันนี้..."). On another
+// day, such as one tapped in the Calendar or a date in the Good days list, "today" is wrong: a
+// person would read a note about 24 December as one about now (22 December 2026).
+
+const say = (s: string): string =>
+  s
+    .replace(/\bToday(?=['’]s\b)/g, 'The day')
+    .replace(/\btoday(?=['’]s\b)/g, 'the day')
+    .replace(/\bToday\b/g, 'This day')
+    .replace(/\bfor today\b/g, 'for that day')
+    .replace(/\btoday\b/g, 'that day')
+    .replaceAll('วันนี้', 'วันนั้น')
+
+/** Every piece of text in `x` (a string, or a list or an object holding them) said about another day. */
+export function thatDay<T>(x: T): T {
+  if (typeof x === 'string') return say(x) as T
+  if (Array.isArray(x)) return x.map(thatDay) as T
+  if (x && Object.getPrototypeOf(x) === Object.prototype) return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, thatDay(v)])) as T
+  return x
+}

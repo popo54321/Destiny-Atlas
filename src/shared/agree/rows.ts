@@ -5,7 +5,7 @@ import { AGREE_WORDS, DAY_TOPICS, type DayTopic, type MatchTopic, type Overall, 
 import { pick, type Lang } from '../../i18n/lang.ts'
 import type { AgreeRow } from './AgreeBlock.tsx'
 
-/** The no-purpose sentence: "Good for work and money; unclear for travel; not a day for love." */
+/** The no-purpose sentence: "Good for work and money; unclear for travel; not good for love." */
 export function overallSentence(o: Overall<DayTopic>, lang: Lang): string {
   const w = pick(AGREE_WORDS, lang)
   const seen = o.good.length + o.split.length + o.mixed.length + o.avoid.length

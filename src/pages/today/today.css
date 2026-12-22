@@ -40,7 +40,7 @@ h2 .today-term, h3 .today-term, .gd-culture-name .today-term, .gd-art-head .toda
 .today-choices label { display: grid; gap: 0.3rem; font-size: 0.9rem; color: var(--muted); }
 .today-choices .today-check { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; color: var(--text); }
 .today-best { font-weight: 600; }
-.today-better { justify-self: start; display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
+.today-better { justify-self: start; display: inline-flex; flex-wrap: wrap; align-items: center; min-height: 2.75rem; text-decoration: none; }
 .today-ics .btn { min-height: 2.75rem; }
 .today-each h3 { margin: 0 0 0.5rem; }
 .today-each ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
