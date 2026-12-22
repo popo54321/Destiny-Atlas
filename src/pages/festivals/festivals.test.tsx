@@ -5,7 +5,7 @@ import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import FestivalsPage from './FestivalsPage.tsx'
-import { dateLabel, festivalsOf, nextFestival, yearAhead } from './list.ts'
+import { dateLabel, festivalsOf, nextFestivals, yearAhead } from './list.ts'
 import { festivalEvents } from './calendarFile.ts'
 import { askFestival, clearFestivalAsk, peekFestivalAsk } from './handoff.ts'
 import { toIcs } from '../gooddays/ics.ts'
@@ -57,14 +57,26 @@ describe('festival list', () => {
   })
 
   it('finds the next festival, into next year after the last one', () => {
-    expect(nextFestival(FESTIVALS, { year: 2026, month: 11, day: 20 }, 'thai')).toMatchObject({ f: { id: 'kathin' }, days: 0 })
-    expect(nextFestival(FESTIVALS, { year: 2026, month: 11, day: 25 }, 'thai')?.f.id).toBe('makha-bucha')
-    expect(nextFestival(FESTIVALS, { year: 2026, month: 11, day: 22 }, 'indian')?.days).toBeGreaterThan(30)
+    expect(nextFestivals(FESTIVALS, { year: 2026, month: 11, day: 20 }, 'thai')[0]).toMatchObject({ f: { id: 'kathin' }, days: 0 })
+    expect(nextFestivals(FESTIVALS, { year: 2026, month: 11, day: 25 }, 'thai')[0]?.f.id).toBe('makha-bucha')
+    expect(nextFestivals(FESTIVALS, { year: 2026, month: 11, day: 22 }, 'indian')[0]?.days).toBeGreaterThan(30)
   })
 
   it('counts to New Year’s Day, not to the shopping day, and still has a festival that began last year', () => {
-    expect(nextFestival(FESTIVALS, { year: 2027, month: 2, day: 2 }, 'chinese')).toMatchObject({ f: { id: 'chinese-new-year' }, days: 4 })
-    expect(nextFestival(FESTIVALS, { year: 2027, month: 1, day: 1 }, 'western')).toMatchObject({ f: { id: 'western-new-year' }, days: 0 })
+    expect(nextFestivals(FESTIVALS, { year: 2027, month: 2, day: 2 }, 'chinese')[0]).toMatchObject({ f: { id: 'chinese-new-year' }, days: 4 })
+    expect(nextFestivals(FESTIVALS, { year: 2027, month: 1, day: 1 }, 'western')[0]).toMatchObject({ f: { id: 'western-new-year' }, days: 0 })
+  })
+
+  it('names every festival that is on today, not only the first', () => {
+    // Dongzhi, Korea's Dongji and the Western winter solstice.
+    const today = nextFestivals(FESTIVALS, { year: 2026, month: 12, day: 22 }, null)
+    expect(today.map((x) => x.f.id)).toEqual(expect.arrayContaining(['dongzhi', 'korean-dongji']))
+    expect(today.every((x) => x.days === 0)).toBe(true)
+    // Two on the same coming day are both named, and none of the monthly days.
+    const next = nextFestivals(FESTIVALS, { year: 2026, month: 12, day: 29 }, null)
+    expect(new Set(next.map((x) => x.days)).size).toBe(1)
+    expect(next.map((x) => x.f.id)).not.toContain('wan-phra')
+    expect(nextFestivals([], { year: 2026, month: 12, day: 22 }, null)).toEqual([])
   })
 
   it('shows every festival from today on, each at its next day', () => {

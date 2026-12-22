@@ -48,7 +48,7 @@ describe('chart cards in plain words (English)', () => {
       const html = renderToString(<VedicView chart={chart} name="Po" />)
       expect(jargonCells(html, TERMS_EN)).toEqual([])
       expect(html).toContain('Your life chapters')
-      expect(html).toContain('Details for Vedic astrology readers')
+      expect(html).toContain('Details for Indian astrology readers')
       expect(html).not.toContain('undefined')
     })
     it(`Western for ${k}`, () => {

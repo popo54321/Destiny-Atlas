@@ -28,6 +28,9 @@ export interface YearaheadPageWords {
   noArtIsChosen: string
   bestMonths: string
   hardestMonths: string
+  /** A text that runs for several months: on the first, how long; on the others, where it was said. */
+  sameUntil: (month: string) => string
+  sameSince: (month: string) => string
   monthByMonth: string
   datesToNote: string
   howEachArtReads: string

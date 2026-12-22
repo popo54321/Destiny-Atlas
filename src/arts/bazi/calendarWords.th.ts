@@ -8,6 +8,7 @@ export const TH: BaziCalendarWords = {
   harmony: 'เข้ากัน',
   tension: 'ขัดกัน',
   lunarDayDayPillar: (lunar, pillarText) => `วันจันทรคติ ${lunar} เสาวัน ${pillarText}`,
+  leapShort: 'แทรก',
   defaultsChartCleared: (x) => `กลับเป็นค่าเริ่มต้นแล้ว ลบดวงที่พิมพ์ไว้ (${x}) แล้ว`,
   defaultsRestored: 'กลับเป็นค่าเริ่มต้นแล้ว',
   copiedAsMarkdownPaste: (_x, x2) => `คัดลอก${x2}แล้ว เอาไปวางใน AI ได้เลย`,

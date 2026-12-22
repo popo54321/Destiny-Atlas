@@ -3,6 +3,7 @@ import { KEYS, read, write } from '../../core/store/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import { POINT_GLYPH, SIGN_GLYPH, type HouseSystem, type Sign } from '../../astro/ephemeris.ts'
 import { westernText } from './text.ts'
+import ChartHead from '../../reading/ChartHead.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
 import { westernChart, type WesternChart } from './western.ts'
 import { westernReading } from './reading.ts'
@@ -38,6 +39,8 @@ export default function WesternView({ chart: base, name }: { chart: ChartResult;
       : null
   return (
     <>
+      <ReadingView reading={shown} title={pickWords(W).yourReading} chartBelow />
+      <ChartHead system="western" />
       <section className="card western-chart">
         <div className="western-top">
           <Wheel chart={chart} />
@@ -119,7 +122,6 @@ export default function WesternView({ chart: base, name }: { chart: ChartResult;
           </tbody>
         </table>
       </section>
-      <ReadingView reading={shown} title={pickWords(W).yourReading} />
       <CopyText text={westernText(chart, name)} />
     </>
   )

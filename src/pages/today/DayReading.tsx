@@ -8,8 +8,8 @@ import type { ArtId } from '../../arts/types.ts'
 import '../../calendar/calendar.css'
 import '../gooddays/gooddays.css'
 import './today.css'
-import { nearestAgreedDay } from '../../calendar/gooddays/agree.ts'
-import { hm, wakingSlots } from '../../calendar/gooddays/types.ts'
+import { nearestAgreedDay, run } from '../../calendar/gooddays/agree.ts'
+import { hm, wakingSlots, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { useTradition } from '../../shared/tradition.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
@@ -31,7 +31,7 @@ import { longDate } from '../../i18n/dates.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import { KEYS, writeJson } from '../../core/store/index.ts'
 import { dayAnswer, placeOfSaved, purposeOfSaved } from './dayAnswer.ts'
-import { artName, artsFor, load, placeName, weekdayOf, type Saved } from './dayParts.ts'
+import { artName, load, placeName, weekdayOf, type Saved } from './dayParts.ts'
 import { useClock } from './useClock.ts'
 import DayControls from './DayControls.tsx'
 import DayVerdict from './DayVerdict.tsx'
@@ -76,7 +76,6 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
   /** The minute of the day for the "now" marks: none on any day but today. */
   const minute = live ? now.minute : undefined
   const pick = (today: Tr, other: Tr) => tr(live ? today : other)
-  const purposeId = purpose.id
   const { waking } = saved
   const person = who?.views ?? null
 
@@ -102,11 +101,11 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
   const goodStretches = (waking ? wakingSlots(together) : together).filter((s) => s.rating === 'good')
   const byGroup = FAMILIES.map((g) => ({ g, arts: arts.filter((a) => familyOf(groupOfArt(a.art)).id === g.id) })).filter((x) => x.arts.length)
   const noSlots = arts.filter((a) => !a.slots?.length)
-  // The calendar file stays in English, like Export, so it is built from an English run.
-  const fileArts = lang === 'en' ? arts : artsFor(iso, purposeId, place, waking, person, 'en', ids)
+  // The calendar file stays in English and in the ordinary wording, like Export, so it is built from a run of its own.
+  const fileArts = memoBy(arts, 'file', () => ids.map((a) => run(a, { ...ctx, lang: 'en', plain: false }, purpose)).filter((a): a is ArtDay => !!a))
   // A day already gone has no good times left to add; a day ahead keeps all of them.
   const fileFrom = live ? now.minute : iso > now.iso ? -1 : 1440
-  const events = todayEvents(date, lang === 'en' ? together : combinedSlots(fileArts, 'en', hourOpts), fileFrom, fileArts, { purpose, place, name: who && person ? who.name : undefined, waking })
+  const events = todayEvents(date, combinedSlots(fileArts, 'en', hourOpts), fileFrom, fileArts, { purpose, place, name: who && person ? who.name : undefined, waking })
 
   // Answer first (ROADMAP J18): one card with the verdict, the good hours and what to do.
   const answer = (

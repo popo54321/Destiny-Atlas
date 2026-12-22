@@ -151,6 +151,29 @@ export default function ChongPage({ go }: TabProps) {
   // The list of the culture chosen in the header comes first (ROADMAP J16).
   if (lensCulture(getLensState().lens) === 'chinese') lists.reverse()
 
+  const whatPeopleDo = (
+    <>
+      <p>{w.when(longDate(starts, lang), longDate(addDays(starts, 14), lang))}</p>
+      <Fold title={w.steps}>
+        <ol>
+          {TEMPLE_STEPS.map((s) => (
+            <li key={s.en}>{t(s)}</li>
+          ))}
+        </ol>
+      </Fold>
+      <Fold title={w.merit}>
+        <Lines items={MERIT.map(t)} />
+      </Fold>
+      <h4>{w.temples}</h4>
+      <div className="birth-places">
+        {CHONG_TEMPLES.map((id) => (
+          <PlaceButton key={id} id={id} go={go} />
+        ))}
+      </div>
+      <p className="small muted">{w.redThread}</p>
+    </>
+  )
+
   return (
     <div className="shelf-page birth-page">
       {intro}
@@ -211,26 +234,14 @@ export default function ChongPage({ go }: TabProps) {
         <p className="small muted">{w.thaiNote}</p>
       </Part>
 
-      <Part title={w.doTitle}>
-        <p>{w.when(longDate(starts, lang), longDate(addDays(starts, 14), lang))}</p>
-        <Fold title={w.steps}>
-          <ol>
-            {TEMPLE_STEPS.map((s) => (
-              <li key={s.en}>{t(s)}</li>
-            ))}
-          </ol>
+      {/* Advice for a clash year only for someone who has one (ROADMAP J47); for anyone else it is folded, for going with family. */}
+      {thai ? (
+        <Part title={w.doTitle}>{whatPeopleDo}</Part>
+      ) : (
+        <Fold title={w.doForOthers}>
+          <div className="shelf-part card">{whatPeopleDo}</div>
         </Fold>
-        <Fold title={w.merit}>
-          <Lines items={MERIT.map(t)} />
-        </Fold>
-        <h4>{w.temples}</h4>
-        <div className="birth-places">
-          {CHONG_TEMPLES.map((id) => (
-            <PlaceButton key={id} id={id} go={go} />
-          ))}
-        </div>
-        <p className="small muted">{w.redThread}</p>
-      </Part>
+      )}
 
       <Part title={w.friendsTitle(name(animal))}>
         <dl className="birth-friends">

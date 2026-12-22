@@ -87,7 +87,7 @@ export function LensChoices({ lang }: { lang: Lang }) {
   )
 }
 
-/** The header button: the current choice's name; it opens the panel of choices. */
+/** The header button: "What to see" in small type over the current choice's name; it opens the panel of choices. */
 export default function LensSwitch() {
   const [lang] = useLang()
   const w = pick(LENS_WORDS, lang)
@@ -111,8 +111,12 @@ export default function LensSwitch() {
   return (
     <div className="lens-switch">
       <button ref={button} type="button" className="lens-pill" aria-expanded={open} aria-haspopup="dialog" aria-label={`${w.whatToSee}: ${lensLabel(lens, lang)}`} onClick={() => setOpen(!open)}>
-        <span className="lens-eye" aria-hidden="true">👁️ </span>
-        {shortLensLabel(lens, lang)} <span aria-hidden="true">▾</span>
+        <span className="lens-pill-label">
+          <span aria-hidden="true">👁️ </span>
+          {w.whatToSee}
+          <span aria-hidden="true"> ▾</span>
+        </span>
+        <span className="lens-pill-name">{shortLensLabel(lens, lang)}</span>
       </button>
       {open && (
         <>

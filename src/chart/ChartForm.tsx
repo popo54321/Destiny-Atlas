@@ -2,16 +2,19 @@ import type { ReactNode } from 'react'
 import type { Gender, ZiHourRule } from './engine/chart.ts'
 import { BUILT_IN_PLACES } from './engine/places.ts'
 import PlaceSearch from './PlaceSearch.tsx'
-import type { FormState } from './formState.ts'
-import { artTimeOf, type ArtTime } from './engine/artTime.ts'
+import { DEFAULT_FORM, type FormState } from './formState.ts'
+import { artTimeOf, DEFAULT_ART_TIME, type ArtTime } from './engine/artTime.ts'
 import { useT, useWords } from '../core/text/index.ts'
 import DateField from '../core/ui/DateField.tsx'
+import { Fold } from '../shared/answer/Fold.tsx'
 import { FORM_WORDS as W } from './formWords.ts'
 
 /** One line on what a choice does to this birth: plain words, and the art's own terms for the small grey note. */
 export interface TimeNote {
   text: string
   term?: string
+  /** The choice gives this birth a different reading, so it is worth opening. */
+  matters?: boolean
 }
 
 export interface TimeNotes {
@@ -44,6 +47,27 @@ function NoteLine({ note }: { note?: TimeNote }) {
       {note.term && <Term>{note.term}</Term>}
     </div>
   )
+}
+
+/**
+ * Beside the closed fold: which choices this person has changed, else whether any of them can
+ * change this birth's reading, else that most people can skip them.
+ */
+function TimeSummary({ value: f, notes }: { value: FormState; notes?: TimeNotes }) {
+  const w = useWords(W)
+  const at = artTimeOf(f)
+  const own = (k: keyof ArtTime) => at[k] !== DEFAULT_ART_TIME[k]
+  const changed = [
+    f.useTrueSolarTime !== DEFAULT_FORM.useTrueSolarTime && w.changedSun,
+    f.ziHourRule !== DEFAULT_FORM.ziHourRule && w.changedLate,
+    (own('sajuSolar') || own('sajuZi')) && w.changedOwn(w.koreanSaju),
+    (own('ziweiSolar') || own('ziweiZi')) && w.changedOwn(w.ziWei),
+    at.thaiDayStart === 'sunrise' && w.changedThaiSunrise,
+    at.thaiDayStart === 'midnight' && w.changedThaiMidnight,
+  ].filter(Boolean)
+  if (changed.length) return <span className="time-fold-on">{w.changedLead} {changed.join(' · ')}</span>
+  if (notes?.solar?.matters || notes?.zi?.matters || notes?.thai?.matters) return <span className="time-fold-on">{w.worthALook}</span>
+  return w.mostCanSkip
 }
 
 export default function ChartForm({ value: f, onChange, timeNotes, locked = false }: Props) {
@@ -137,8 +161,9 @@ export default function ChartForm({ value: f, onChange, timeNotes, locked = fals
             {w.summerTimeDaylightSaving}
           </div>
         </div>
-        <fieldset className="time-options">
-          <legend>{w.birthTimeRules}</legend>
+      </div>
+      <Fold className="time-fold" eager title={w.birthTimeRules} note={<TimeSummary value={f} notes={timeNotes} />}>
+        <fieldset className="time-options" aria-label={w.birthTimeRules}>
           <p className="small form-intro">
             {w.rulesHelp}
           </p>
@@ -189,7 +214,7 @@ export default function ChartForm({ value: f, onChange, timeNotes, locked = fals
           </div>
           <ArtTimeChoices value={artTimeOf(f)} bazi={{ solar: f.useTrueSolarTime, zi: f.ziHourRule }} onChange={(k, v) => set('artTime', { ...f.artTime, [k]: v })} notes={timeNotes} />
         </fieldset>
-      </div>
+      </Fold>
       </fieldset>
     </form>
   )

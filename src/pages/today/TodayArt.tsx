@@ -4,6 +4,7 @@ import { tr, type Tr, pick } from '../../i18n/lang.ts'
 import { GRADE_WORD } from '../../core/tone/index.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import TodayTimeline from './TodayTimeline.tsx'
+import TermText from '../gooddays/TermText.tsx'
 import { artDayLine, splitBest } from './plainToday.ts'
 import { artName } from './dayParts.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
@@ -32,21 +33,25 @@ export default function TodayArt({ a: day, aim, waking, now, today }: { a: ArtDa
       ) : (
         <p className="small muted gd-noslots">{pick(W).wholeDayOnly}</p>
       )}
-      <button className="link-btn small" onClick={() => setOpen(!open)}>
+      <button className="link-btn small" aria-expanded={open} onClick={() => setOpen(!open)}>
         {open ? pick(W).hideTheReasons : pick(W).whyThisRating}
       </button>
       {open && (
-        <div className="today-term">
-          {a.slotsNote && <p>{a.slotsNote}</p>}
+        <div className="small">
+          {a.slotsNote && (
+            <p>
+              <TermText s={a.slotsNote} />
+            </p>
+          )}
           <ul>
             {a.reasons.map((r) => (
               <li key={r} className="harmony">
-                {r}
+                <TermText s={r} />
               </li>
             ))}
             {a.warnings.map((r) => (
               <li key={r} className="tension">
-                {r}
+                <TermText s={r} />
               </li>
             ))}
           </ul>

@@ -9,7 +9,7 @@ import type { SectionModule } from '../types.ts'
 export const signs: SectionModule = {
   id: 'signs',
   name: { en: 'Signs and everyday beliefs', th: 'ลางบอกเหตุ' },
-  note: { en: 'A twitching eye, a house lizard calling, things not to do, and how to undo a bad sign', th: 'ตากระตุก จิ้งจกทัก ข้อห้ามที่คนเชื่อกัน และวิธีแก้ลางร้าย' },
+  note: { en: 'A twitching eye, a house lizard calling, moles, things not to do, and how to undo a bad sign', th: 'ตากระตุก จิ้งจกทัก ไฝ ข้อห้ามที่คนเชื่อกัน และวิธีแก้ลางร้าย' },
   arts: [],
   look: ATLAS_LOOK,
   tabs: [

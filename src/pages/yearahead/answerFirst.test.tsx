@@ -46,7 +46,7 @@ describe('Year ahead, answer first', () => {
     show('en', { lens: 'all', combine: true, chosen: true })
     const year = box.querySelector('.ya-year')!
     expect(year.textContent).toContain('Best months')
-    expect(year.textContent).toContain('Hardest months')
+    expect(year.textContent).toContain('Months that need the most care')
     expect(year.querySelectorAll('.ya-cell')).toHaveLength(12)
     expect(year.textContent).toContain('Next date to note')
     expect(year.querySelector('button')!.textContent).toBe('Print my year')

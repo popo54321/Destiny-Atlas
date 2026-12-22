@@ -7,12 +7,12 @@ import { PLAIN_LUCK, type PlainFacts } from './plainLuck.ts'
 import { splitAreas, type BaziYaWords } from './yearAheadWords.ts'
 import { TH as BAZI_TH } from './words.th.ts'
 
-const VERDICT: Record<Verdict, string> = { favourable: 'ปีที่ดี', mixed: 'ปีกลางๆ มีทั้งดีและไม่ดี', challenging: 'ปีที่ต้องระวัง' }
+const VERDICT: Record<Verdict, string> = { favourable: 'ปีที่ดี', mixed: 'ปีกลางๆ', challenging: 'ปีที่ต้องระวัง' }
 
 /** A Bazi month in plain words: what each half brings, whether it helps, and where to take care. */
 function baziMonth(f: PlainFacts): string {
   const theme = BAZI_TH.rolePlain
-  const tone = (t: PlainFacts['stemTone']) => (t === 'good' ? ' และไปได้ดี' : t === 'bad' ? ' แต่ต้องเหนื่อยกว่าปกติ' : '')
+  const tone = (t: PlainFacts['stemTone']) => (t === 'good' ? ' และไปได้ดี' : t === 'bad' ? ' แต่ต้องระวัง' : '')
   const a = theme[f.stemGod].theme
   const b = theme[f.branchGod].theme
   const both = f.stemTone && f.stemTone === f.branchTone
@@ -20,7 +20,7 @@ function baziMonth(f: PlainFacts): string {
     a === b
       ? `ทั้งเดือนเด่นเรื่อง${a}${tone(f.stemTone ?? f.branchTone)}`
       : both
-        ? `ต้นเดือนเด่นเรื่อง${a} ปลายเดือนเด่นเรื่อง${b} ${f.stemTone === 'good' ? 'ทั้งสองช่วงไปได้ดี' : 'ทั้งสองช่วงต้องเหนื่อยกว่าปกติ'}`
+        ? `ต้นเดือนเด่นเรื่อง${a} ปลายเดือนเด่นเรื่อง${b} ${f.stemTone === 'good' ? 'ทั้งสองช่วงไปได้ดี' : 'ต้องระวังทั้งสองช่วง'}`
         : `ต้นเดือนเด่นเรื่อง${a}${tone(f.stemTone)} ปลายเดือนเด่นเรื่อง${b}${tone(f.branchTone)}`
   const { care, help, both: mixed } = splitAreas(areasOf(f))
   const area = PLAIN_LUCK.th.area
@@ -34,7 +34,7 @@ export const BAZI_YA_TH: BaziYaWords = {
   },
   monthText: baziMonth,
   monthTerm: (gz) => `เสาเดือน ${gz} (月柱) เดือนจีนเริ่มราววันที่ 6`,
-  yearTitle: (v) => `เปลี่ยนปีจีน: โดยรวมเป็น${VERDICT[v]}สำหรับคุณ`,
+  yearTitle: (v) => `เปลี่ยนปีจีน: โดยรวมเป็น${VERDICT[v]}`,
   yearTerm: (gz) => `ปี ${gz} (流年) นับจาก 立春 วันเริ่มฤดูใบไม้ผลิตามปฏิทินสุริยคติจีน`,
   luckTitle: 'เริ่มช่วงสิบปีใหม่ของชีวิต',
   luckTerm: (stem, branch) => `วัยจรสิบปี ${stem}${branch} (大運)`,

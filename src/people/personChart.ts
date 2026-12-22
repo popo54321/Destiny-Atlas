@@ -86,6 +86,7 @@ export function timeNotes(form: FormState, ziHourRule: ZiHourRule, lang: Lang = 
             `${base} เวลาเกิดจึง${where.join(' และ') || 'เลื่อนไป'} ดวงจึงเปลี่ยน ตำราดั้งเดิมนับตามดวงอาทิตย์`,
           ),
           term: t(`clock: ${dc} day, ${hc} hour · sun: ${ds} day, ${hs} hour`, `นาฬิกา: วัน ${dc} ยาม ${hc} · ดวงอาทิตย์: วัน ${ds} ยาม ${hs}`),
+          matters: true,
         }
       }
     }
@@ -100,6 +101,7 @@ export function timeNotes(form: FormState, ziHourRule: ZiHourRule, lang: Lang = 
           'ดวงนี้เกิดระหว่าง 23:00 ถึงเที่ยงคืน ตัวเลือกนี้จึงมีผล เพราะใช้ตัดสินว่าวันไหนคือตัวคุณ ดวงจึงเปลี่ยนตาม',
         ),
         term: t(`next day: ${next} day · same day: ${sameDay} day`, `วันถัดไป: วัน ${next} · วันเดียวกัน: วัน ${sameDay}`),
+        matters: true,
       }
     } else {
       out.zi = { text: t('This birth is not between 23:00 and midnight, so this choice does not affect it.', 'ดวงนี้ไม่ได้เกิดระหว่าง 23:00 ถึงเที่ยงคืน ตัวเลือกนี้จึงไม่มีผล') }
@@ -156,8 +158,8 @@ function thaiNote(c: ChartResult, lang: Lang): TimeNote | undefined {
       ? { text: `ทุกแบบให้วันเกิดตามดวงไทยตรงกัน คือวัน${rules[0].d.th}` }
       : { text: `Every rule gives the same Thai birth day for this birth: ${rules[0].d.en}.`, term: thaiNames }
   return lang === 'th'
-    ? { text: `ดวงนี้ ${rules.map((x) => `ถ้าขึ้นวันใหม่ตอน${THAI_RULE_TH[x.r]} เป็นวัน${x.d.th}`).join(' ')}` }
-    : { text: `For this birth: ${rules.map((x) => `${x.d.en} by ${THAI_RULE[x.r]}`).join(', ')}.`, term: thaiNames }
+    ? { text: `ดวงนี้ ${rules.map((x) => `ถ้าขึ้นวันใหม่ตอน${THAI_RULE_TH[x.r]} เป็นวัน${x.d.th}`).join(' ')}`, matters: true }
+    : { text: `For this birth: ${rules.map((x) => `${x.d.en} by ${THAI_RULE[x.r]}`).join(', ')}.`, term: thaiNames, matters: true }
 }
 
 import type { MyChart } from '../arts/bazi/myChart.ts'

@@ -58,13 +58,16 @@ export interface TopicOption<T extends string> {
   countLabel: string
 }
 
-/** The big topic buttons with an icon, a name and a count, and "All" last: the main way into a list. */
+/** The big topic buttons with an icon, a name and a count, and "All" first, as in every other filter: the main way into a list. */
 export function Topics<T extends string>({ id, title, options, value, onChange }: { id: string; title: string; options: readonly TopicOption<T>[]; value: T | null; onChange: (v: T | null) => void }) {
   const all = useWords(SHELF_WORDS).all
   return (
     <section className="shelf-topics-box" aria-labelledby={id}>
       <h3 id={id}>{title}</h3>
       <div className="shelf-topics" role="group" aria-labelledby={id}>
+        <button className={`shelf-topic shelf-topic-all${value === null ? ' active' : ''}`} aria-pressed={value === null} onClick={() => onChange(null)}>
+          <span className="shelf-topic-name">{all}</span>
+        </button>
         {options.map((o) => (
           <button key={o.id} className={`shelf-topic${value === o.id ? ' active' : ''}`} aria-pressed={value === o.id} disabled={!o.count} onClick={() => onChange(value === o.id ? null : o.id)}>
             <span className="shelf-topic-icon" aria-hidden="true">
@@ -74,9 +77,6 @@ export function Topics<T extends string>({ id, title, options, value, onChange }
             <span className="shelf-topic-count small">{o.countLabel}</span>
           </button>
         ))}
-        <button className={`shelf-topic shelf-topic-all${value === null ? ' active' : ''}`} aria-pressed={value === null} onClick={() => onChange(null)}>
-          <span className="shelf-topic-name">{all}</span>
-        </button>
       </div>
     </section>
   )

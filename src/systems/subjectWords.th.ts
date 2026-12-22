@@ -25,7 +25,7 @@ export const TH: SubjectWords = {
     health: { easy: 'นอน กิน และขยับตัวให้เป็นเวลาแบบที่ทำอยู่', mixed: 'ลองเข้านอนเวลาเดิมทุกคืนสักอาทิตย์ แล้วดูว่ารู้สึกอย่างไร', care: 'พักก่อนจะหมดแรง และไปตรวจสุขภาพตามกำหนด' },
     family: { easy: 'เดือนนี้นัดกินข้าวด้วยกันสักมื้อ', mixed: 'โทรหาญาติที่ไม่ได้คุยกันนานสักคน', care: 'คุยกันสั้นๆ ดีๆ เรื่องเก่าที่เคยเถียงกันก็ปล่อยไป' },
   },
-  ease: { easy: 'ค่อนข้างดี', mixed: 'มีทั้งง่ายและยาก', care: 'ต้องใส่ใจหน่อย' },
+  ease: { easy: 'ดี', mixed: 'กลางๆ', care: 'ต้องระวัง' },
   house: (s, e) => rate(PART[s], e),
   planet: (s, e) => rate(PART[s], e),
   tied: (area) => `เรื่องนี้เกี่ยวกับ${area}ด้วย สองเรื่องนี้มักไปด้วยกัน`,
@@ -78,7 +78,7 @@ export const TH: SubjectWords = {
   allEasy: (s, arts) => `${arts} เห็นตรงกันว่าเรื่อง${s}ค่อนข้างดี`,
   allMixed: (s, arts) => `${arts} เห็นตรงกันว่าเรื่อง${s}มีทั้งง่ายและยาก`,
   allCare: (s, arts) => `${arts} เห็นตรงกันว่าเรื่อง${s}ต้องใส่ใจหน่อย`,
-  differ: (o) => [o.easy && `ที่ว่าค่อนข้างดี: ${o.easy}`, o.mixed && `ที่ว่ามีทั้งง่ายและยาก: ${o.mixed}`, o.care && `ที่ว่าต้องใส่ใจ: ${o.care}`].filter(Boolean).join(' · '),
+  differ: (o) => [o.easy && `ที่ว่าดี: ${o.easy}`, o.mixed && `ที่ว่ากลางๆ: ${o.mixed}`, o.care && `ที่ว่าต้องระวัง: ${o.care}`].filter(Boolean).join(' · '),
   share: (theme, arts) => `${arts} ต่างพูดถึง${theme}`,
   page: {
     how: 'วิธีดู',

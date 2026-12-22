@@ -37,8 +37,9 @@ export interface SignsWords {
   /** The mole lookup (ROADMAP J44). */
   mole: {
     intro: string
-    /** Offered when someone types "mole" in the search box. */
+    /** The way in from the list of signs, with a line on what it does. */
     toMoles: string
+    toMolesNote: string
     /** The hint over the drawing. */
     tap: string
     face: string

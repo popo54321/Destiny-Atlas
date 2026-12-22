@@ -49,6 +49,8 @@ describe('Year ahead in plain words', () => {
             expect(t, `${r.art}: ${t}`).not.toMatch(JARGON[lang])
           }
           expect(r.title, r.art).toBeTruthy()
+          // A Western month says what to do, not only what is happening.
+          if (r.art === 'western' && ya.months.some((m) => m.arts.includes(r as never))) expect(r.text).toMatch(/What to do:|carry on with your own plans|สิ่งที่ควรทำ:|ทำตามแผนที่วางไว้ได้/)
           // The art's term is still there, as the note.
           expect(r.term, `${r.art}: ${r.title}`).toBeTruthy()
         }

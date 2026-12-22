@@ -57,6 +57,11 @@ export interface GooddaysPageWords {
   poor: string
   now: string
   whyThisRating: string
+  /** The folded hours on a card, and how many of them are good. */
+  everyHour: string
+  /** Leads the good hours of an art that names no single best time. */
+  goodTimes: string
+  hourCount: (good: number, all: number) => string
   bestTime: string
   hideTheAlmanacDetails: string
   detailsTheFullChinese: string

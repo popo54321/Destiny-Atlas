@@ -1,10 +1,12 @@
 // The day's hours on the Today page, as a coloured bar and a list. It draws
 // the same bar as the Good days SlotTimeline, but each hour leads with what it
 // is good for in plain words; the art's own name for the hour (戊午 Horse hour,
-// Abhijit muhurta and the like) and its reasons sit in small grey type.
+// Abhijit muhurta and the like) sits in small grey type, and the
+// reason for its rating is in the plain words Good days uses.
 import { tr, type Tr, pick } from '../../i18n/lang.ts'
 import { WAKING } from '../../core/time/index.ts'
 import { hm, wakingSlots, type SlotRating, type TimeSlot } from '../../calendar/gooddays/types.ts'
+import TermText from '../gooddays/TermText.tsx'
 import { slotWords } from './plainToday.ts'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
@@ -55,9 +57,9 @@ export default function TodayTimeline({ slots, note, waking, now, plainLabel = f
               </span>
               {w.term && <span className="today-term">{w.term}</span>}
               {s.note && (
-                <span className="gd-slot-why today-term">
+                <span className="gd-slot-why muted">
                   {pick(W).whyThisRatingLead}
-                  {s.note}
+                  <TermText s={s.note} />
                 </span>
               )}
             </li>

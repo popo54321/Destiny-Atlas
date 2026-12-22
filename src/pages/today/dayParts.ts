@@ -1,14 +1,11 @@
-// Shared parts of the day reading: weekday and rating words, the saved choices,
-// and every art's verdict on one day.
+// Shared parts of the day reading: weekday and rating words, and the saved choices.
 import type { ArtId } from '../../arts/types.ts'
 import { PURPOSES } from '../../calendar/purposes.ts'
-import { findDays } from '../../calendar/gooddays/finder.ts'
-import { ART_ORDER, artNameIn, hm, type ArtDay, type Place, type SlotRating } from '../../calendar/gooddays/types.ts'
-import type { GdPerson } from '../../calendar/gooddays/person.ts'
+import { ART_ORDER, artNameIn, hm, type Place } from '../../calendar/gooddays/types.ts'
 import { BANGKOK } from '../../core/time/index.ts'
-import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
+import { tr, type Tr } from '../../i18n/lang.ts'
 import { KEYS, readJson } from '../../core/store/index.ts'
-import { TODAY_IN_GROUP } from '../../core/tone/index.ts'
+import { SLOT_WORD, TODAY_IN_GROUP } from '../../core/tone/index.ts'
 
 export const WEEK: Tr[] = [
   { en: 'Sunday', th: 'วันอาทิตย์' },
@@ -19,7 +16,7 @@ export const WEEK: Tr[] = [
   { en: 'Friday', th: 'วันศุกร์' },
   { en: 'Saturday', th: 'วันเสาร์' },
 ]
-export const WORD: Record<SlotRating, Tr> = { good: { en: 'Good', th: 'ดี' }, fair: { en: 'Fair', th: 'พอใช้' }, poor: { en: 'Poor', th: 'ไม่ดี' } }
+export const WORD = SLOT_WORD
 const IN_GROUP: Partial<Record<ArtId, Tr>> = TODAY_IN_GROUP
 export const end = (m: number) => (m >= 1440 ? '24:00' : hm(m))
 
@@ -47,13 +44,6 @@ export function load(): Saved {
 
 export const artName = (a: ArtId) => (IN_GROUP[a] ? tr(IN_GROUP[a]) : artNameIn(a))
 export const placeName = (p: Place) => (p === BANGKOK ? tr({ en: p.name, th: 'กรุงเทพฯ' }) : p.name)
-
-/** The arts' verdicts (all of them by default) on one day (ISO date) at a place. */
-export function artsFor(iso: string, purposeId: string, place: Place, waking: boolean, person: GdPerson | null, lang: Lang = 'en', arts: ArtId[] = ART_ORDER): ArtDay[] {
-  const [year, month, day] = iso.split('-').map(Number)
-  const purpose = PURPOSES.find((p) => p.id === purposeId) ?? PURPOSES[0]
-  return findDays(arts, { purpose, from: { year, month, day }, days: 1, person, place, daytimeOnly: waking, lang })[0]?.arts ?? []
-}
 
 /** The weekday (0 = Sunday) of an ISO date. */
 export const weekdayOf = (d: { year: number; month: number; day: number }) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()

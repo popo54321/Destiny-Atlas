@@ -19,7 +19,7 @@
         },
         {
           "label": "These ten years (대운)",
-          "value": "2021 to 2031: demanding (신미(辛未))"
+          "value": "2021 to 2031: needs care (신미(辛未))"
         },
         {
           "label": "Three years to take care in (삼재)",
@@ -40,7 +40,7 @@
     },
     {
       "kind": "agree",
-      "text": "Saju calls these years demanding for you (신미(辛未)). For Bazi the same stretch takes extra effort (辛未). They agree.",
+      "text": "For Saju, this stretch needs care (신미(辛未)). For Bazi it needs care (辛未). They agree.",
       "title": "These ten years, in Korea and in China"
     }
   ]
@@ -66,7 +66,7 @@
         },
         {
           "label": "ช่วงสิบปีนี้ (대운)",
-          "value": "ปี 2564 ถึง 2574: ต้องระวังหน่อย (신미(辛未))"
+          "value": "ปี 2564 ถึง 2574: ต้องระวัง (신미(辛未))"
         },
         {
           "label": "สามปีที่ต้องระวัง (삼재)",
@@ -87,7 +87,7 @@
     },
     {
       "kind": "agree",
-      "text": "ซาจูบอกว่าช่วงนี้ต้องระวังหน่อย (신미(辛未)) ดวงจีนบอกว่าต้องเหนื่อยกว่าปกติ (辛未) สองศาสตร์ตรงกัน",
+      "text": "ซาจูว่าช่วงนี้ต้องระวัง (신미(辛未)) ดวงจีนว่าต้องระวัง (辛未) สองศาสตร์ตรงกัน",
       "title": "ช่วงสิบปีนี้ ตามตำราเกาหลีและจีน"
     }
   ]
@@ -113,7 +113,7 @@
         },
         {
           "label": "These ten years (대운)",
-          "value": "2019 to 2029: helpful (갑인(甲寅))"
+          "value": "2019 to 2029: good (갑인(甲寅))"
         },
         {
           "label": "Three years to take care in (삼재)",
@@ -134,7 +134,7 @@
     },
     {
       "kind": "agree",
-      "text": "Saju calls these years helpful for you (갑인(甲寅)). For Bazi the same stretch goes your way (甲寅). They agree.",
+      "text": "For Saju, this stretch looks good (갑인(甲寅)). For Bazi it looks good (甲寅). They agree.",
       "title": "These ten years, in Korea and in China"
     }
   ]
@@ -181,7 +181,7 @@
     },
     {
       "kind": "agree",
-      "text": "ซาจูบอกว่าช่วงนี้ดี (갑인(甲寅)) ดวงจีนบอกว่าไปได้ดี (甲寅) สองศาสตร์ตรงกัน",
+      "text": "ซาจูว่าช่วงนี้ดี (갑인(甲寅)) ดวงจีนว่าดี (甲寅) สองศาสตร์ตรงกัน",
       "title": "ช่วงสิบปีนี้ ตามตำราเกาหลีและจีน"
     }
   ]
@@ -228,7 +228,7 @@
     },
     {
       "kind": "agree",
-      "text": "Saju calls these years mixed for you (신사(辛巳)). For Bazi the same stretch is mixed (辛巳). They agree.",
+      "text": "For Saju, this stretch looks mixed (신사(辛巳)). For Bazi it looks mixed (辛巳). They agree.",
       "title": "These ten years, in Korea and in China"
     }
   ]
@@ -254,7 +254,7 @@
         },
         {
           "label": "ช่วงสิบปีนี้ (대운)",
-          "value": "ปี 2564 ถึง 2574: มีขึ้นมีลง (신사(辛巳))"
+          "value": "ปี 2564 ถึง 2574: กลางๆ (신사(辛巳))"
         },
         {
           "label": "สามปีที่ต้องระวัง (삼재)",
@@ -275,7 +275,7 @@
     },
     {
       "kind": "agree",
-      "text": "ซาจูบอกว่าช่วงนี้มีขึ้นมีลง (신사(辛巳)) ดวงจีนบอกว่ามีทั้งดีและยาก (辛巳) สองศาสตร์ตรงกัน",
+      "text": "ซาจูว่าช่วงนี้กลางๆ (신사(辛巳)) ดวงจีนว่ากลางๆ (辛巳) สองศาสตร์ตรงกัน",
       "title": "ช่วงสิบปีนี้ ตามตำราเกาหลีและจีน"
     }
   ]

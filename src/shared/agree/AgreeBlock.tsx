@@ -11,6 +11,7 @@ import { AGREE_WORDS, CUT, followChoices, TRADITIONS, type AgreeWords, type RowR
 import { SOLO_WORD } from './soloWord.ts'
 import { pick, tr, type Lang } from '../../i18n/lang.ts'
 import { useTradition } from '../tradition.ts'
+import { splitTerm, textOf } from '../../calendar/gooddays/term.ts'
 import './agree.css'
 
 /** One row of the table: a topic, the purpose or a match topic. */
@@ -39,6 +40,17 @@ export function VerdictBadge({ v, lang, solo }: { v: Verdict | null; lang: Lang;
   return <span className={`agree-badge ${v ?? 'none'}`}>{v ? w.verdict[v] : w.noView}</span>
 }
 
+/** An art's reason: its plain words, then its own term in small type (term.ts). */
+function Reason({ s }: { s: string }) {
+  const { text, term } = splitTerm(s)
+  return (
+    <>
+      {text}
+      {term && <span className="agree-term muted"> {term}</span>}
+    </>
+  )
+}
+
 /** The firm don'ts of a result, always shown. */
 function FirmWarnings({ r, lang }: { r: RowResult; lang: Lang }) {
   if (!r.firm.length) return null
@@ -49,7 +61,7 @@ function FirmWarnings({ r, lang }: { r: RowResult; lang: Lang }) {
       <ul>
         {r.firm.map((f, i) => (
           <li key={i}>
-            {w.firmBy(artName(f.art, lang))} <span className="agree-term muted">{f.text}</span>
+            {w.firmBy(artName(f.art, lang))} <Reason s={f.text} />
           </li>
         ))}
       </ul>
@@ -59,7 +71,7 @@ function FirmWarnings({ r, lang }: { r: RowResult; lang: Lang }) {
 }
 
 /** The strongest art's reason in a tradition, for the "who says what and why" line. */
-const whyOf = (v: TraditionView) => [...v.arts].sort((a, b) => Math.abs(b.score ?? 0) - Math.abs(a.score ?? 0))[0]?.why ?? ''
+const whyOf = (v: TraditionView) => textOf([...v.arts].sort((a, b) => Math.abs(b.score ?? 0) - Math.abs(a.score ?? 0))[0]?.why ?? '')
 
 /** A split: who says yes and no and why, or how the user's tradition settled it; the nearest agreed day; the Follow buttons. */
 export function SplitNote({ r, lang, nearest, rowKey, follow = true }: { r: RowResult; lang: Lang; nearest?: FindNearest; rowKey: string; follow?: boolean }) {
@@ -179,7 +191,7 @@ function RowDetail({ r, rowKey, lang, own, nearest, follow }: { r: RowResult; ro
             {v.arts.map((a) => (
               <li key={a.art}>
                 {artName(a.art, lang)}: {w.artSays(a.score)}
-                {a.why && <span className="agree-why"> · {a.why}</span>}
+                {a.why && <span className="agree-why"> · <Reason s={a.why} /></span>}
                 <span className="agree-term">
                   {' '}
                   {artNative(a.art)}

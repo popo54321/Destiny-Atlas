@@ -31,6 +31,7 @@ const EN: ReadingsPageWords = {
   allSystems: 'All systems',
   luckyTitle: 'Lucky colours and numbers',
   elementsTitle: 'Using your elements',
+  elementsNote: 'Colours, places and things for the elements that help you',
   lifePeriods: 'Life periods',
   fixTheBirthDetails: 'Fix the birth details',
   luckyNote: (n) => (n === 1 ? 'Lucky colours and numbers for this person.' : 'Lucky colours and numbers for this person, art by art. Each art uses its own tradition, so they can differ.'),
@@ -47,6 +48,7 @@ const EN: ReadingsPageWords = {
   howEachArtWorks: 'How each art works',
   howEachArtWorksNote: 'What each one is good at, and its limits',
   moreAboutYou: 'More about you',
+  jumpTo: 'Jump to:',
 }
 
 export const READINGS_PAGE_WORDS = { en: EN, th: TH }

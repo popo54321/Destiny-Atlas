@@ -33,3 +33,4 @@
 .birth-page .birth-lead { font-weight: 600; }
 .age-years { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; }
 .age-years .mine { padding: 0 0.5rem; border-radius: 8px; background: var(--moo-gold-soft); color: #5a4100; font-weight: 600; }
+.birth-page .fold-summary { flex-wrap: nowrap; }

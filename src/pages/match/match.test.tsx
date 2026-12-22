@@ -168,7 +168,7 @@ describe('Compatibility', () => {
   it('writes the comparison as text', () => {
     const t = matchText(love, po, qi)
     expect(t).toContain('Compatibility (partner): Po and Qi')
-    expect(t).toContain('Hindu गुण मिलान: 15 of 36 gunas')
+    expect(t).toContain('Indian गुण मिलान: 15 of 36 gunas')
   })
 })
 
@@ -197,6 +197,6 @@ describe('Compatibility page', () => {
     _resetPeopleCache()
     const html = renderToString(<MatchPage />)
     expect(html).toContain('Po and Qi')
-    for (const name of ['Bazi', 'Zi Wei', 'Feng shui', 'Nine Star Ki', 'Korean', 'Thai', 'Hindu', 'Western', 'Numerology']) expect(html).toContain(name)
+    for (const name of ['Bazi', 'Zi Wei', 'Feng shui', 'Nine Star Ki', 'Korean', 'Thai', 'Indian', 'Western', 'Numerology']) expect(html).toContain(name)
   })
 })

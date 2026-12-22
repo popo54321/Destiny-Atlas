@@ -27,7 +27,7 @@ Update this table in every pull request that belongs to the expansion.
 |---|---|---|
 | 1 | Research team: which arts, region by region (J50) | Done, 22 December 2026 (#189). Start with `docs/world-2026/README.md` |
 | 2 | Po picks the arts and the order from the list (J51) | Done, 22 December 2026: the first group, J55 to J61 |
-| 3 | For each art: expert team, build, test, publish (J52, then J55 to J61) | Expert research under way. Building waits for J47 and J54 |
+| 3 | For each art: expert team, build, test, publish (J52, then J55 to J61) | Expert research under way. Building waits for J54 |
 
 ## Already decided by Po
 
@@ -43,7 +43,8 @@ Update this table in every pull request that belongs to the expansion.
 - **No outside readers.** Po, the same day: "this is just me alone, we don't have any expert reader help checking on this." So the experts are sub-agents, and nobody is to be contacted. The Zoroastrian thirty days and Malagasy vintana, which the culture check would only pass with a reader from the culture, stay on hold. Every new art's page says in plain words where its rules come from.
 - **As many experts per art as possible**, and they also work out where each art goes in the app and in each of its functions.
 - **The look-things-up topics go west too.** Po, the same day, with a picture of the menu: "many of this stuff are only stuck into Asian too. Westward project need to touch these topics too okay?" This is J62, in `docs/world-2026/sections/`.
-- **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J47 and J54 are done.
+- **The arts Thai people use most get the deepest research.** Po, the same day: "ดวงจีน, ดวงเกาหลี, ดวงญี่ปุ่น, ดวงอินเดีย, ดวงไทย are what Thai people probably using the most so I want even more extensive research to make sure we cover everything and our app is the best of the best". This is J63, in `docs/world-2026/core/`.
+- **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J54 is done (J47 was done the same day, #192).
 
 ## What the app has now
 

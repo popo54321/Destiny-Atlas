@@ -348,13 +348,13 @@
     },
     {
       "art": "vedic",
-      "headline": "19 of 36 gunas: middling",
+      "headline": "19 of 36 gunas: mixed",
       "method": "Ashtakoota, the 36-point match of the two Moons, and Mangal dosha",
-      "name": "Hindu",
+      "name": "Indian",
       "native": "गुण मिलान",
       "points": [
         {
-          "plain": "The Hindu match compares your two Moons at birth: the star and the sign each one was in.",
+          "plain": "The Indian match compares your two Moons at birth: the star and the sign each one was in.",
           "term": "Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).",
           "text": "Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).",
           "tone": "note",
@@ -364,7 +364,7 @@
           "about": [
             "family"
           ],
-          "plain": "Outlook and values: weak (0 of 1).",
+          "plain": "Outlook and values: needs care (0 of 1).",
           "term": "Varna 0/1: Vaishya + Brahmin",
           "text": "Varna 0 of 1: Vaishya and Brahmin: spiritual outlook.",
           "tone": "hard",
@@ -375,7 +375,7 @@
           "about": [
             "passion"
           ],
-          "plain": "Who draws whom: fair (1 of 2).",
+          "plain": "Who draws whom: mixed (1 of 2).",
           "term": "Vashya 1/2: Chatushpada + Jalachara",
           "text": "Vashya 1 of 2: Chatushpada (four-footed) and Jalachara (water): who draws whom.",
           "tone": "note",
@@ -385,7 +385,7 @@
           "about": [
             "family"
           ],
-          "plain": "The luck you bring each other: fair (1.5 of 3).",
+          "plain": "The luck you bring each other: mixed (1.5 of 3).",
           "term": "Tara 1.5/3: Pratyak + Sadhana",
           "text": "Tara 1.5 of 3: Pratyak and Sadhana: the luck each star brings the other.",
           "tone": "note",
@@ -405,7 +405,7 @@
           "about": [
             "talking"
           ],
-          "plain": "How your minds get on: weak (0.5 of 5).",
+          "plain": "How your minds get on: needs care (0.5 of 5).",
           "term": "Graha Maitri 0.5/5: Venus + Jupiter, the Moon-sign lords",
           "text": "Graha Maitri 0.5 of 5: Venus and Jupiter, the Moon-sign lords: how your minds get on.",
           "tone": "hard",
@@ -437,7 +437,7 @@
           "about": [
             "family"
           ],
-          "plain": "Health and children: weak (0 of 8).",
+          "plain": "Health and children: needs care (0 of 8).",
           "term": "Nadi 0/8: Antya + Antya",
           "text": "Nadi 0 of 8: Antya and Antya: health and children.",
           "tone": "hard",
@@ -674,7 +674,7 @@
       "weight": -8
     },
     {
-      "art": "Hindu",
+      "art": "Indian",
       "plain": "Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.",
       "term": "Nadi dosha",
       "text": "Nadi dosha: both Moons share one nadi. The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.",
@@ -799,7 +799,7 @@ Thai ดวงคู่: A good match (good, 83 of 100). Compared: the birth-day
 - + In London 1987's ทักษา, Po's birth day falls on อุตสาหะ (effort and work): Po makes for hard work together.
 - + Rising signs (ลัคนา): Po Taurus (พฤษภ), London 1987 Cancer (กรกฎ), in โยค (three signs apart): helpful and friendly.
 
-Hindu गुण मिलान: 19 of 36 gunas: middling (mixed, 53 of 100). Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.
+Indian गुण मिलान: 19 of 36 gunas: mixed (mixed, 53 of 100). Compared: Ashtakoota, the 36-point match of the two Moons, and Mangal dosha.
 - · Moon stars: Po Rohini in Vrishabha (Taurus), London 1987 Revati in Meena (Pisces).
 - − Varna 0 of 1: Vaishya and Brahmin: spiritual outlook.
 - · Vashya 1 of 2: Chatushpada (four-footed) and Jalachara (water): who draws whom.
@@ -1182,7 +1182,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
     },
     {
       "art": "vedic",
-      "headline": "19 จาก 36 คะแนน พอใช้",
+      "headline": "19 จาก 36 คะแนน กลางๆ",
       "method": "คุณมิลาน (อัษฏกูฏ) การเทียบดาวจันทร์ของทั้งคู่แบบ 36 คะแนน และกุชโทษ (มังคลิกโทษ)",
       "name": "ดวงอินเดีย",
       "native": "गुण मिलान",
@@ -1198,7 +1198,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "เรื่องมุมมองชีวิต ไม่ค่อยดี (0 จาก 1 คะแนน)",
+          "plain": "เรื่องมุมมองชีวิต ต้องระวัง (0 จาก 1 คะแนน)",
           "term": "วรรณะ 0/1 วรรณะแพศย์กับพราหมณ์ (ชื่อกลุ่มในตำรา ไม่เกี่ยวกับฐานะจริง)",
           "text": "วรรณะ 0 จาก 1 คะแนน วรรณะแพศย์กับพราหมณ์ (ชื่อกลุ่มในตำรา ไม่เกี่ยวกับฐานะจริง) ดูความเชื่อและการมองชีวิต",
           "tone": "hard",
@@ -1209,7 +1209,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "passion"
           ],
-          "plain": "เรื่องความชอบพอกัน พอใช้ (1 จาก 2 คะแนน)",
+          "plain": "เรื่องความชอบพอกัน กลางๆ (1 จาก 2 คะแนน)",
           "term": "วัศยะ 1/2 สัตว์สี่เท้ากับสัตว์น้ำ",
           "text": "วัศยะ 1 จาก 2 คะแนน สัตว์สี่เท้ากับสัตว์น้ำ ดูว่าใครชอบใครมากกว่า",
           "tone": "note",
@@ -1219,7 +1219,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "เรื่องโชคที่ให้กัน พอใช้ (1.5 จาก 3 คะแนน)",
+          "plain": "เรื่องโชคที่ให้กัน กลางๆ (1.5 จาก 3 คะแนน)",
           "term": "ตารา 1.5/3 ประตยักกับสาธนะ",
           "text": "ตารา 1.5 จาก 3 คะแนน ประตยักกับสาธนะ ดูว่าแต่ละคนช่วยเสริมโชคให้อีกฝ่ายไหม",
           "tone": "note",
@@ -1239,7 +1239,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "talking"
           ],
-          "plain": "เรื่องความคิด ไม่ค่อยดี (0.5 จาก 5 คะแนน)",
+          "plain": "เรื่องความคิด ต้องระวัง (0.5 จาก 5 คะแนน)",
           "term": "เคราะห์ไมตรี 0.5/5 ดาวศุกร์กับดาวพฤหัสบดี เจ้าราศีของดาวจันทร์",
           "text": "เคราะห์ไมตรี 0.5 จาก 5 คะแนน ดาวศุกร์กับดาวพฤหัสบดี เจ้าราศีของดาวจันทร์ ดูว่าความคิดเข้ากันแค่ไหน",
           "tone": "hard",
@@ -1271,7 +1271,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
           "about": [
             "family"
           ],
-          "plain": "เรื่องสุขภาพและลูก ไม่ค่อยดี (0 จาก 8 คะแนน)",
+          "plain": "เรื่องสุขภาพและลูก ต้องระวัง (0 จาก 8 คะแนน)",
           "term": "นาฑี 0/8 นาฑีอันตยะกับอันตยะ",
           "text": "นาฑี 0 จาก 8 คะแนน นาฑีอันตยะกับอันตยะ ดูสุขภาพและลูก",
           "tone": "hard",

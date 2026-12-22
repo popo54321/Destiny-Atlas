@@ -64,8 +64,8 @@ describe('Calendar month grid', () => {
 
   it('offers "Dates from" with every culture for Everything, and changes the small dates', () => {
     show('en', 'all', true)
-    expect(pills()).toEqual(['Chinese', 'Japanese', 'Korean', 'Thai', 'Hindu', 'Western'])
-    expect(trad(13)).toBe('初五')
+    expect(pills()).toEqual(['Chinese', 'Japanese', 'Korean', 'Thai', 'Indian', 'Western'])
+    expect(trad(13)).toBe('11.5')
     expect(cell(13).getAttribute('aria-label')).toContain('Day 5 of the 11th month, Chinese lunar calendar')
     // The Chinese festival of the winter solstice, and Ōmisoka from Japan.
     // Korea's Dongji is the same day (J39), so the label says there is one more.

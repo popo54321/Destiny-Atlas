@@ -1,5 +1,6 @@
 // The names of the choices of what to see, in the reader's language (ROADMAP J16).
 import type { ArtId, CultureId } from '../../arts/ids.ts'
+import { ART_BASE } from '../../arts/base.ts'
 import { tr, pick, type Lang } from '../../i18n/lang.ts'
 import { familyInfo, groupInfo, groupText, type FamilyId } from '../../systems/groups.ts'
 import { systemText } from '../../systems/systems.ts'
@@ -12,10 +13,18 @@ export const cultureName = (c: CultureId, lang: Lang) => groupText(groupInfo(c),
 /** The name of each part of a mix: a culture, or one art. */
 const mixNames = (lens: Lens, lang: Lang): string[] => mixParts(lens).map((p) => (p.startsWith('art.') ? systemText(p.slice(4) as ArtId, lang).name : cultureName(p as CultureId, lang)))
 
-/** The choice's name for the header button, where a long mix has no room: "Thai + 2 more". */
+/** The arts whose full name is too long for the header button on a phone ("Feng shui Flying Stars"). */
+const LONG_NAME = new Set<string>(['ziwei', 'flyingstars', 'western'])
+
+/** One part's name for the header button: a long art's short name ("Feng shui"). */
+const shortPart = (art: string, lang: Lang): string => (LONG_NAME.has(art) ? pick(ART_BASE[art as ArtId].names.short, lang) : systemText(art as ArtId, lang).name)
+
+/** The choice's name for the header button, where a long name or mix has no room: "Feng shui", "Thai + 2 more". */
 export function shortLensLabel(lens: Lens, lang: Lang): string {
-  const names = mixNames(lens, lang)
-  return names.length > 2 ? pick(LENS_WORDS, lang).andMore(names[0], names.length - 1) : lensLabel(lens, lang)
+  if (lens.startsWith('art:')) return shortPart(lens.slice(4), lang)
+  const names = mixParts(lens).map((p) => (p.startsWith('art.') ? shortPart(p.slice(4), lang) : cultureName(p as CultureId, lang)))
+  if (names.length > 2) return pick(LENS_WORDS, lang).andMore(names[0], names.length - 1)
+  return names.length ? names.join(' + ') : lensLabel(lens, lang)
 }
 
 /** A choice's name in the reader's language: "Everything", "East Asian", "Thai", an art's name, or the parts of a mix ("Thai + Western"). */

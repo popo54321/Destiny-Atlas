@@ -7,6 +7,10 @@ export interface ReadingViewWords {
   fullDetail: string
   yourReading: string
   everydayWordsFirstTap: string
+  /** The heading over the chart and its tables, after the reading; what they are; the link down to them. */
+  chartTitle: string
+  chartNote: string
+  toChart: string
   showTheDetail: string
   thisReadingIsGenerated: string
 }

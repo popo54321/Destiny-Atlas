@@ -56,7 +56,7 @@ export const SAJU_GD_EN: SajuGdWords = {
   clashDayRite: (gz, mine) => `The day ${gz} clashes (충) with your day branch ${mine}.`,
   clashDayBlock: (gz, mine) => `The day ${gz} clashes (충) with your day branch ${mine}: avoid big personal decisions, signing or moving.`,
   clashYear: (b, mine) => `The day branch ${b} clashes (충) with your year branch ${mine} (your animal).`,
-  samjae: (name) => `${name}: you are in your 삼재 (three hard years); keep big starts modest and well prepared.`,
+  samjae: (name) => `${name}: you are in your 삼재 (three careful years); keep big starts modest and well prepared.`,
   leapGood: '윤달 (leap month): custom holds it free of spirits’ watch, good for moving, repairs, graves and preparing burial clothes.',
   leapWedding: '윤달 (leap month): custom avoids weddings in a leap month.',
   holidayClosed: (h) => `${h.ko} ${h.en}: a public holiday in Korea, offices are closed.`,

@@ -48,7 +48,7 @@ export const EN: BaziWords = {
   structure: id(['Companion', 'Output', 'Wealth', 'Influence', 'Resource'] as const),
   pillarCap: { year: 'Year', month: 'Month', day: 'Day', hour: 'Hour' },
   strength: id(['Very strong', 'Strong', 'Balanced', 'Weak', 'Very weak'] as const),
-  verdict: id(['favourable', 'mixed', 'challenging'] as const),
+  verdict: { favourable: 'good', mixed: 'mixed', challenging: 'needs care' },
   polEl: (p, e) => `${p} ${e}`,
   direction: (d) => d,
   guaGroup: { East: 'East', West: 'West' },
@@ -209,7 +209,7 @@ export const EN: BaziWords = {
     life: PILLAR_LIFE,
     bullet: (o) => {
       const short = TEN_GOD_THEME[o.god].short
-      return `${o.key[0].toUpperCase() + o.key.slice(1)} pillar ${o.stem}${o.branch}, ${PILLAR_LIFE[o.key]}: ${god(o.god)}${o.fromBranch ? ' (from the branch)' : ''}, ${o.tone}. ${short[0].toUpperCase() + short.slice(1)} mark this area.`
+      return `${o.key[0].toUpperCase() + o.key.slice(1)} pillar ${o.stem}${o.branch}, ${PILLAR_LIFE[o.key]}: ${god(o.god)}${o.fromBranch ? ' (from the branch)' : ''}, ${{ supportive: 'good', demanding: 'needs care', neutral: 'neutral' }[o.tone]}. ${short[0].toUpperCase() + short.slice(1)} mark this area.`
     },
     plainSplit: (areas) => `Your reading splits life into ${areas.length} parts: ${list(areas.map((k) => AREA_PLAIN[k]))}.`,
     plainSupportive: (areas) => (areas.length ? `The most supportive: ${list(areas.map((k) => AREA_PLAIN[k]))}.` : 'None of these parts is a free ride, but steady effort pays off in each.'),
@@ -258,8 +258,8 @@ export const EN: BaziWords = {
       const themes = alsoList(gods.map((g) => ROLE_PLAIN[g].theme))
       return romance ? `${themes}, and perhaps romance` : themes
     },
-    plainNow: (o) => `From ${o.start} to ${o.end} you are in a ${VERDICT_PLAIN[o.verdict].stretch} ten-year stretch. It brings ${o.themes}. ${VERDICT_PLAIN[o.verdict].tip}`,
-    plainNext: (o) => `${o.first ? 'Your first ten-year stretch' : 'The next stretch'}, from ${o.start}, looks ${VERDICT_PLAIN[o.verdict].stretch}, with ${o.themes}.`,
+    plainNow: (o) => `From ${o.start} to ${o.end} you are in ${VERDICT_PLAIN[o.verdict].stretch}. It brings ${o.themes}. ${VERDICT_PLAIN[o.verdict].tip}`,
+    plainNext: (o) => `${o.first ? 'Your first ten-year stretch' : 'The next stretch'}, from ${o.start}, ${VERDICT_PLAIN[o.verdict].looks}, with ${o.themes}.`,
     plainBest: (ranges) => `Your strongest stretches: ${list(ranges)}.`,
     plainNone: 'No single decade stands out as easy, so steady effort counts most.',
   },

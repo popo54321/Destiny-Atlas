@@ -225,7 +225,7 @@ export default function SignsPage() {
         <p>{w.intro}</p>
       </ShelfIntro>
       <div className="shelf-switch" role="group" aria-label={w.title}>
-        {(['signs', 'undoWays', 'moles'] as const).map((s) => (
+        {(['signs', 'moles', 'undoWays'] as const).map((s) => (
           <button key={s} className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
             {w[s]}
           </button>
@@ -245,6 +245,13 @@ export default function SignsPage() {
           <div className="shelf-filters">
             <ShelfSearch label={w.search} hint={w.searchHint} value={query} onChange={setQuery} />
           </div>
+          {/* Moles have a page of their own; the way in stays in view until a search is about something else (ROADMAP J47). */}
+          {(!query.trim() || /mole|ไฝ|ขี้แมลงวัน/i.test(query)) && (
+            <button type="button" className="card sign-to-moles" onClick={() => setShelf('moles')}>
+              <strong>{w.mole.toMoles}</strong>
+              <span className="muted">{w.mole.toMolesNote}</span>
+            </button>
+          )}
           {/* The topic and the tradition sit behind Adjust (ROADMAP J20). */}
           <ShelfAdjust shown={signs.length} total={SIGNS.length} on={[topic && `${TOPIC_ICON[topic]} ${w.topic[topic]}`, filterLabel(tradition, w.traditions, lang)].filter((x): x is string => !!x)} onClear={() => { setTopic(null); setTradition(null) }}>
             <Topics
@@ -262,13 +269,6 @@ export default function SignsPage() {
                 {TOPIC_ICON[topic]} {w.topic[topic]}
               </strong>{' '}
               <span className="muted">{w.topicNote[topic]}</span>
-            </p>
-          )}
-          {/mole|ไฝ|ขี้แมลงวัน/i.test(query) && (
-            <p>
-              <button type="button" className="btn secondary" onClick={() => setShelf('moles')}>
-                {w.mole.toMoles}
-              </button>
             </p>
           )}
           {meant && <ShelfNote>{sw.didYouMean(meant.join(' '))}</ShelfNote>}

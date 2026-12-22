@@ -13,7 +13,7 @@ export interface ZiweiCalendarWords {
 
 const EN: ZiweiCalendarWords = {
   art: 'Zi Wei',
-  feel: { good: 'Good day', caution: 'Take care', neutral: 'Ordinary day' },
+  feel: { good: 'Good day', caution: 'Needs care', neutral: 'Ordinary day' },
   focus: (t) => `Today’s focus: ${t}.`,
   why: 'Why, in Zi Wei terms:',
   newMonth: 'new lunar month',

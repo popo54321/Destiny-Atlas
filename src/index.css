@@ -78,11 +78,15 @@ a { color: var(--accent); }
 button { font: inherit; cursor: pointer; color: inherit; }
 .btn, .export button, .copy-for-claude button { padding: 0.6rem 1.2rem; border-radius: 999px; border: 2px solid var(--accent); background: var(--accent); color: #fff; font-weight: 600; }
 .btn:not(.secondary):not(:disabled) { box-shadow: 0 3px 0 color-mix(in srgb, var(--accent) 70%, #000); }
+/* A link drawn as a button looks like the other buttons. */
+a.btn { text-decoration: none; }
 .btn.secondary, .export button + button { background: transparent; color: var(--accent); }
 .btn:disabled { opacity: 0.45; cursor: default; }
 /* Grey notes inside a filled button or tag take the button's own light text colour. */
 .btn .muted, .person-chip.active .muted, .dm-tag .muted { color: inherit; }
 input, select, textarea { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 0.4rem 0.55rem; max-width: 100%; }
+/* Easy to tap: 44 px. */
+select, input:not([type='checkbox']):not([type='radio']) { min-height: 2.75rem; }
 input:focus, select:focus, textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
 label { display: block; }
 .muted { color: var(--muted); }
@@ -143,8 +147,10 @@ fieldset { min-width: 0; }
   .app-header h1 .brand small { display: none; }
 }
 @media (max-width: 420px) {
+  .app-header { gap: 0.35rem; padding-inline: 0.5rem; }
+  .app-header .header-tools { gap: 0.3rem; }
   .app-header .lens-pill { max-width: 100%; padding-inline: 0.6rem; }
-  .app-header .lens-eye { display: none; }
+  .app-header .lens-pill-name { font-size: 0.85rem; }
   .app-header h1 .brand { gap: 0.35rem; }
   .app-header h1 .brand-name { font-size: 1.2rem; }
   .app-header .moo-face { width: 2.3rem; }

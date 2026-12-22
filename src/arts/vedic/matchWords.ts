@@ -93,7 +93,7 @@ export const VEDIC_MATCH_EN: VedicMatchWords = {
   kootaLine: (name, got, max, text) => `${name} ${got} of ${max}: ${text}.`,
   nadiDosha: (x) => `Nadi dosha: both Moons share one nadi. ${x ? `The points stay as they are, but Jyotirnibandha sets it aside for ${x === 'same-star' ? 'one nakshatra in two rashis' : 'one rashi with two nakshatras'}, as here.` : 'The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.'}`,
   bhakootDosha: (x) => `Bhakoot dosha: the Moon signs sit at a hard distance. ${x ? `The points stay as they are, but it is counted as cancelled because ${x === 'same-lord' ? 'one planet rules both Moon signs' : 'the lords of the two Moon signs are friends'}.` : 'The usual exception (one lord for both Moon signs, or lords who are friends) does not fit this pair.'}`,
-  gunaHead: (total, level) => `${total} of 36 gunas: ${{ excellent: 'excellent', good: 'very good', mixed: 'middling', hard: 'below the usual mark' }[level]}`,
+  gunaHead: (total, level) => `${total} of 36 gunas: ${{ excellent: 'very good', good: 'good', mixed: 'mixed', hard: 'needs care' }[level]}`,
   workHead: (got) => `${got} of 21 on the working kootas`,
   workNote: 'Ashtakoota is made for marriage. For a working match, astrologers look mainly at Tara (luck), Graha Maitri (how minds get on), Gana (temperament) and Bhakoot (money together).',
   kinHead: (got) => `${got} of 21 on the kootas for goodwill and temperament`,
@@ -107,7 +107,7 @@ export const VEDIC_MATCH_EN: VedicMatchWords = {
 
 export const VEDIC_MATCH_PLAIN_EN: VedicMatchPlainWords = {
   groomSide: (boy) => `The old rules are written for a bride and groom, so ${boy} is read on the groom's side here.`,
-  moonStars: 'The Hindu match compares your two Moons at birth: the star and the sign each one was in.',
+  moonStars: 'The Indian match compares your two Moons at birth: the star and the sign each one was in.',
   koota: {
     Varna: 'Outlook and values',
     Vashya: 'Who draws whom',
@@ -118,7 +118,7 @@ export const VEDIC_MATCH_PLAIN_EN: VedicMatchPlainWords = {
     Bhakoot: 'Family life and money together',
     Nadi: 'Health and children',
   },
-  kootaLine: (area, got, max, gotText) => `${area}: ${got >= max * 0.75 ? 'good' : got <= max * 0.25 ? 'weak' : 'fair'} (${gotText} of ${max}).`,
+  kootaLine: (area, got, max, gotText) => `${area}: ${got >= max * 0.75 ? 'good' : got <= max * 0.25 ? 'needs care' : 'mixed'} (${gotText} of ${max}).`,
   kootaTerm: (name, gotText, max, detail) => `${name} ${gotText}/${max}: ${detail}`,
   kootaDetail: {
     varna: (b, g) => `${VARNA[b]} + ${VARNA[g]}`,
@@ -132,8 +132,8 @@ export const VEDIC_MATCH_PLAIN_EN: VedicMatchPlainWords = {
   },
   fourChecks: (work) =>
     work
-      ? 'The Hindu match is made for marriage. For people who work together, only four of its eight checks count: luck, how your minds get on, temperament and money together.'
-      : 'The Hindu match is made for marriage. For family and friends, only four of its eight checks count: luck, how your minds get on, temperament and how you prosper together.',
+      ? 'The Indian match is made for marriage. For people who work together, only four of its eight checks count: luck, how your minds get on, temperament and money together.'
+      : 'The Indian match is made for marriage. For family and friends, only four of its eight checks count: luck, how your minds get on, temperament and how you prosper together.',
   fourChecksTerm: 'Ashtakoota: Tara, Graha Maitri, Gana, Bhakoot',
   nadiDosha: (x) =>
     x

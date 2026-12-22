@@ -8,6 +8,9 @@ const EN: ReadingViewWords = {
   fullDetail: 'Full detail',
   yourReading: 'Your reading',
   everydayWordsFirstTap: 'Everyday words first. Tap “Show the detail” under any part for the full traditional reading.',
+  chartTitle: 'The chart behind this reading',
+  chartNote: 'The drawings and tables the reading comes from, for anyone who wants to look closer.',
+  toChart: 'See the chart',
   showTheDetail: 'Show the detail',
   thisReadingIsGenerated: 'This reading is generated in your browser from classical rules. It is for reflection, not a prediction of fate.',
 }

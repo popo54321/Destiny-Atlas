@@ -89,6 +89,9 @@ describe('the clash year', () => {
     tap(/2028/)
     expect(box.querySelector('.birth-answer h3')!.textContent).toBe('2028 is clear for the Dog')
     expect(box.textContent).not.toContain('What to be careful with')
+    // Clear of the clash: what people do is folded away, for someone else's sake (J47).
+    expect(box.textContent).toContain('Is it a clash year for someone close to you?')
+    expect(box.textContent).not.toContain('Temples people go to')
   })
   it('uses the animal before for a birth before Chinese New Year, and says so', () => {
     born('1990-01-15')
@@ -133,11 +136,22 @@ describe('the birthday', () => {
     birthday()
     for (const x of ['Born on Friday', 'Pang Ramphueng', 'Say the prayer 21 times', 'light blue', 'วา โธ โน อะ มะ มะ วา', 'wa · tho · no', 'Year of the Dog', 'Wat Ket Karam']) expect(box.textContent).toContain(x)
   })
-  it('counts a birth before sunrise as the day before', () => {
+  it('counts a birth before 06:00 as the day before, and says when the day starts', () => {
     born('1994-04-15', '03:00')
     birthday()
     expect(box.textContent).toContain('Born on Thursday')
-    expect(box.textContent).toContain('The Thai day starts at sunrise')
+    expect(box.textContent).toContain('The Thai day usually starts at 06:00')
+    expect(box.textContent).not.toContain('sunrise')
+  })
+  it('follows the day start chosen in Birth details', () => {
+    const with_ = (thaiDayStart: 'sunrise' | 'midnight', time: string) => setActive(addPerson({ ...DEFAULT_FORM, name: 'Nid', date: '1994-04-15', time, timeUnknown: !time, artTime: { thaiDayStart } }))
+    with_('sunrise', '03:00')
+    birthday()
+    expect(box.textContent).toMatch(/before sunrise, which was at 0[56]:\d\d that day/)
+    with_('midnight', '03:00')
+    birthday()
+    expect(box.textContent).toContain('Born on Friday')
+    expect(box.textContent).not.toContain('You were born after midnight')
   })
   it('tells Wednesday day from night, and shows both without a time', () => {
     born('1994-04-13', '21:00')

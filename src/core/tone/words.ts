@@ -1,6 +1,6 @@
-// The "good or bad" vocabularies and the words each page shows for them, in
-// English and Thai. Pages whose words differ keep their own table here, so no
-// page's wording changes (docs/architecture.md, PR 6).
+// The "good or bad" vocabularies and the words shown for them, in English and Thai. One set of
+// names for the whole app (ROADMAP J47): Very good, Good, Mixed, Needs care, with Split when the
+// traditions disagree and Not rated when an art gives no view. The keys in code keep their old names.
 import type { Lang, Tr } from '../../i18n/lang.ts'
 
 /** A day's grade on Good days and Today. */
@@ -16,19 +16,26 @@ export type ReadingTone = 'favourable' | 'mixed' | 'challenging'
 /** What the Flying Stars almanac says about an activity on a day. */
 export type AlmanacVerdict = 'good' | 'neutral' | 'bad'
 
-/** Grade words, the same on Today and Good days. */
-export const GRADE_WORD: Record<Grade, Tr> = {
-  Excellent: { en: 'Excellent', th: 'ดีมาก' },
-  Good: { en: 'Good', th: 'ดี' },
-  Fair: { en: 'Fair', th: 'พอใช้' },
-  Avoid: { en: 'Avoid', th: 'ควรเลี่ยง' },
+/** An hour's words on Today and Good days. */
+export const SLOT_WORD: Record<SlotRating, Tr> = {
+  good: { en: 'Good', th: 'ดี' },
+  fair: { en: 'Mixed', th: 'กลางๆ' },
+  poor: { en: 'Needs care', th: 'ต้องระวัง' },
 }
 
-/** Year ahead's month words. Its Thai for hard (ต้องระวัง, as for the days) differs from Compatibility's (ยาก). */
+/** Grade words, the same on Today and Good days. */
+export const GRADE_WORD: Record<Grade, Tr> = {
+  Excellent: { en: 'Very good', th: 'ดีมาก' },
+  Good: { en: 'Good', th: 'ดี' },
+  Fair: { en: 'Mixed', th: 'กลางๆ' },
+  Avoid: { en: 'Needs care', th: 'ต้องระวัง' },
+}
+
+/** Year ahead's month words. */
 export const YEAR_TONE_WORD: Record<Tone, Tr> = {
   good: { en: 'Good', th: 'ดี' },
   mixed: { en: 'Mixed', th: 'กลางๆ' },
-  hard: { en: 'Hard', th: 'ต้องระวัง' },
+  hard: { en: 'Needs care', th: 'ต้องระวัง' },
   neutral: { en: 'Not rated', th: 'ไม่ได้บอกว่าดีหรือร้าย' },
 }
 
@@ -36,7 +43,7 @@ export const YEAR_TONE_WORD: Record<Tone, Tr> = {
 export const MATCH_TONE_WORD: Record<MatchTone, Tr> = {
   good: { en: 'Good', th: 'ดี' },
   mixed: { en: 'Mixed', th: 'กลางๆ' },
-  hard: { en: 'Hard', th: 'ยาก' },
+  hard: { en: 'Needs care', th: 'ต้องระวัง' },
 }
 
 /**

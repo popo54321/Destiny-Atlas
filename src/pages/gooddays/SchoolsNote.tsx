@@ -21,7 +21,7 @@ export default function SchoolsNote({ lang }: { lang: Lang }) {
         <summary>Details: which school’s rules</summary>
         <p>
           Thai rules follow the standard textbook (ตำราพื้นฐาน); the Moon is void of course after its last aspect to any planet from the Sun to
-          Pluto; Hindu season bars (Kharmas, Chaturmas) follow North Indian practice.
+          Pluto; Indian season bars (Kharmas, Chaturmas) follow North Indian practice.
         </p>
       </details>
     </div>

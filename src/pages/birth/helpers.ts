@@ -8,6 +8,7 @@ import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { ANIMAL_TH } from '../../people/thaiNames.ts'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
+import { dayStartOf } from '../../sections/birth/dayStart.ts'
 import { PLACES } from '../../sections/pray/data.ts'
 import type { Place } from '../../sections/pray/types.ts'
 import { BIRTH_WORDS } from './words.ts'
@@ -19,7 +20,7 @@ export function useBirthPerson() {
   if (!view || JSON.stringify(view.person.form) === JSON.stringify(DEFAULT_FORM)) return null
   const [year, month, day] = view.person.form.date.split('-').map(Number)
   const birth: YMD = { year, month, day }
-  return { name: personLabel(view.person, index, lang), birth, sex: view.person.form.gender, views: view.views }
+  return { name: personLabel(view.person, index, lang), birth, sex: view.person.form.gender, views: view.views, dayStart: dayStartOf(view.chart) }
 }
 
 /** Today in Thai time, where the app's users mostly are. */

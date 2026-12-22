@@ -30,13 +30,22 @@ const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? o
 const pointName = (b: string) => (b === 'Ascendant' ? 'rising sign' : b === 'Midheaven' ? 'Midheaven (career point)' : b)
 const hit = (a: Aspect) => `${a.a} ${a.name.toLowerCase()} your ${pointName(a.b)}`
 
+/** What to do in a month a slow planet marks, from what the app says that planet brings (PLAIN_FORCE): when it helps, and when it presses. */
+const WESTERN_ADVICE: Record<string, [string, string]> = {
+  Jupiter: ['say yes to a chance to learn or grow.', 'take the chance if you like it, but don’t promise more than you can do.'],
+  Saturn: ['work steadily on something that takes time.', 'finish what you have promised before you take on more.'],
+  Uranus: ['try a new way of doing things.', 'leave room in your plans for surprises, and don’t decide in a hurry.'],
+  Neptune: ['give time to ideas and creative work.', 'check the facts before you agree to anything, and give unclear matters more time.'],
+  Pluto: ['make a change you have been thinking about.', 'take a big change one step at a time.'],
+}
+
 export const EN: YaWords = {
   months: MONTHS,
   date,
   monthLabel: (y, m) => `${MONTHS[m - 1]} ${y}`,
   art: {
     bazi: { name: 'Bazi', how: 'compares each Chinese month with your birth chart (month pillars, 月柱)' },
-    vedic: { name: 'Hindu', how: 'follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)' },
+    vedic: { name: 'Indian', how: 'follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)' },
     western: { name: 'Western', how: 'watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits)' },
     ninestar: { name: 'Nine Star Ki', how: 'looks at which square of the month’s board your own star sits in' },
     ziwei: { name: 'Zi Wei', how: 'finds which part of your life each lunar month is about, and counts its good days and days to take care (流月)' },
@@ -51,9 +60,10 @@ export const EN: YaWords = {
   western: {
     title: (hits) => `Mostly about your ${list([...new Set(hits.map((a) => WESTERN_WORDS.en.plainPoint[a.b]))])}`,
     text: (hits, more, exact) => `${hits.map((a) => WESTERN_WORDS.en.now.plainTransit(a)).join(' ')}${more > 0 ? ` Plus ${more} smaller ${more === 1 ? 'influence' : 'influences'}.` : ''}${exact.length ? ` You may feel it most around ${list(exact.map((d) => String(d.day)))} ${SHORT[exact[0].month - 1]}.` : ''}`,
+    advice: (body, easy) => `What to do: ${WESTERN_ADVICE[body][easy ? 0 : 1]}`,
     term: (hits, more) => `${cap(list(hits.map(hit)))}${more > 0 ? `, plus ${plural(more, 'lighter contact')}` : ''} (transits)`,
     noneTitle: 'A quiet month',
-    noneText: 'Nothing big pushes on you from outside, so the month is what you make of it.',
+    noneText: 'Nothing big pushes on you from outside, so carry on with your own plans.',
     noneTerm: 'No close slow transits to your personal planets',
     returnTitle: (body) => (body === 'Jupiter' ? 'A new round of growth begins' : 'A time to take stock and grow up'),
     returnText: (body) =>

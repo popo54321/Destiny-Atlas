@@ -34,15 +34,15 @@ const tallyTh = (t: Tally, n: number): string => {
   const good = range(t.good, 'ถึง')
   const poor = range(t.poor, 'ถึง')
   if (!t.good[1] && !t.poor[1]) return 'กลางๆ'
-  if (!t.good[1]) return `${poor} จาก ${n} ศาสตร์ว่าไม่ดี`
-  return `${good} จาก ${n} ศาสตร์ว่าดี${t.poor[1] ? ` อีก ${poor} ศาสตร์ว่าไม่ดี` : ''}`
+  if (!t.good[1]) return `${poor} จาก ${n} ศาสตร์ว่าต้องระวัง`
+  return `${good} จาก ${n} ศาสตร์ว่าดี${t.poor[1] ? ` อีก ${poor} ศาสตร์ว่าต้องระวัง` : ''}`
 }
 
-/** A stretch's count in words: "2 of 8 arts good, 3 poor". */
+/** A stretch's count in words: "2 of 8 arts say good, 3 say it needs care". */
 export const tallyLabel = (t: Tally, n: number, lang: Lang = 'en'): string =>
   tr(
     {
-      en: `${range(t.good, 'to')} of ${n} arts good, ${range(t.poor, 'to')} poor`,
+      en: `${range(t.good, 'to')} of ${n} arts say good, ${range(t.poor, 'to')} say it needs care`,
       th: tallyTh(t, n),
     },
     lang,

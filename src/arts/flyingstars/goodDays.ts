@@ -2,7 +2,7 @@
 // suitable and unsuitable lists, the year breaker (歲破日) and month breaker (月破日), and where
 // 五黃, 二黑, 三煞 and the breakers sit this year and month, which matters most for moving and
 // renovation. With a Ming Gua, it also names the person's good directions that are clear this month.
-import { CLASH_USE, STAR_USE } from '../../calendar/gooddays/hourUse.ts'
+import { CLASH_USE, CLASH_YEAR_GOOD_USE, CLASH_YEAR_USE, STAR_USE } from '../../calendar/gooddays/hourUse.ts'
 import type { Star } from '../../core/luoshu/index.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import { fsDay, type Activity } from './calendarDays.ts'
@@ -188,16 +188,20 @@ function hourSlots(ctx: DayCtx, dayBranch: string, words: GoodDaysWords, period:
     const star = hourStar(late ? next : ctx.date, db, i)
     const r = rateStar(star, pid, period)
     let rating = r.rating
+    let use = STAR_USE[star]
     const notes = [w.hourStar(star, r.why)]
     if (BRANCHES[(BRANCHES.indexOf(db) + 6) % 12] === p.branch) {
       rating = 'poor'
+      use = CLASH_USE
       notes.push(w.hourBreaker(db))
     }
     if (mine && BRANCHES[(BRANCHES.indexOf(mine) + 6) % 12] === p.branch) {
       rating = DOWN[rating]
+      // The star's own words would praise an hour the clash holds back, so the advice names the clash.
+      if (use !== CLASH_USE) use = rating === 'fair' ? CLASH_YEAR_GOOD_USE : CLASH_YEAR_USE
       notes.push(w.hourClashBirth(mine))
     }
     const label = w.hourLabel({ branch: p.branch as Branch, star, late })
-    return { from: p.from, to: p.to, rating, label, note: words.semi(notes), use: BRANCHES[(BRANCHES.indexOf(db) + 6) % 12] === p.branch ? CLASH_USE : STAR_USE[star] }
+    return { from: p.from, to: p.to, rating, label, note: words.semi(notes), use }
   })
 }

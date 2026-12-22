@@ -13,6 +13,7 @@ import type { TabProps } from '../../sections/types.ts'
 import { BIRTH_WORDS } from '../birth/words.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { filterYear, yearAhead, yearArts, type YaMonth } from '../../yearahead/yearAhead.ts'
+import { repeats, type Repeat } from '../../yearahead/repeats.ts'
 import type { YearAhead } from '../../yearahead/types.ts'
 import { Sheet } from '../../shared/sheet/Sheet.tsx'
 import { YA_WORDS } from '../../yearahead/words.ts'
@@ -73,7 +74,20 @@ function startChoices(lang: Lang, now = new Date()) {
 }
 
 /** What an art says: the everyday words first, the art's own term after them in small grey type. */
-function Said({ title, text, term, lang }: { title: string; text: string; term: string; lang: Lang }) {
+function Said({ title, text, term, lang, run }: { title: string; text: string; term: string; lang: Lang; run?: Repeat }) {
+  const w = pick(W, lang)
+  // Said in an earlier month already (ROADMAP J47): one line that points back, with the words a tap away.
+  if (run?.since)
+    return (
+      <div className="small ya-said">
+        <b>{title}</b>
+        <details className="ya-same">
+          <summary>{w.sameSince(run.since.label)}</summary>
+          {text}
+          {term ? <span className="muted ya-term">{term}</span> : null}
+        </details>
+      </div>
+    )
   return (
     <span className="small">
       <b>
@@ -81,6 +95,7 @@ function Said({ title, text, term, lang }: { title: string; text: string; term: 
         {lang === 'th' ? '' : '.'}
       </b>
       {text ? ` ${text}` : ''}
+      {run?.until ? ` ${w.sameUntil(run.until.label)}` : ''}
       {term ? <span className="muted ya-term">{term}</span> : null}
     </span>
   )
@@ -132,7 +147,7 @@ const shortMonths = (ms: YaMonth[], lang: Lang) => ms.map((m) => STRIP[lang][m.m
  * what it holds for each topic. Tapped open: the combined headline and topics (when combined), and
  * what each art says.
  */
-function MonthCard({ m, months, lang, one }: { m: YaMonth; months: YaMonth[]; lang: Lang; one: boolean }) {
+function MonthCard({ m, months, lang, one, runs }: { m: YaMonth; months: YaMonth[]; lang: Lang; one: boolean; runs: Partial<Record<ArtId, Repeat>> }) {
   const w = pick(YA_WORDS, lang)
   const rated = m.arts.filter((a) => a.tone !== 'neutral').length
   const nearest = nearestMonth(months, m, lang)
@@ -155,7 +170,7 @@ function MonthCard({ m, months, lang, one }: { m: YaMonth; months: YaMonth[]; la
         )}
       </summary>
       {one && m.tone !== 'neutral' && m.arts.length > 1 && (
-        <p className="small muted ya-count">{pick(W, lang).ofSayGood(m.good, rated, m.hard ? `, ${m.hard} hard` : '', m.hard ? ` หนัก ${m.hard}` : '')}</p>
+        <p className="small muted ya-count">{pick(W, lang).ofSayGood(m.good, rated, m.hard ? `, ${m.hard} ${m.hard === 1 ? 'says' : 'say'} it needs care` : '', m.hard ? ` ต้องระวัง ${m.hard}` : '')}</p>
       )}
       {one && m.arts.length > 1 && (
         <>
@@ -169,7 +184,7 @@ function MonthCard({ m, months, lang, one }: { m: YaMonth; months: YaMonth[]; la
           <li key={a.art}>
             <span className="ya-art-name">{w.art[a.art]?.name ?? a.art}</span>
             <span className={`ya-tone ${a.tone}`}>{toneWord(a.tone)}</span>
-            <Said title={a.title} text={a.text} term={a.term} lang={lang} />
+            <Said title={a.title} text={a.text} term={a.term} lang={lang} run={runs[a.art]} />
           </li>
         ))}
       </ul>
@@ -377,6 +392,7 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
   const ya = useMemo(() => (full ? filterYear(full, outKey ? (outKey.split(',') as ArtId[]) : []) : null), [full, outKey])
   /** Chosen arts with no months to show, and why (ROADMAP J22): with J36 every art has months, so this is a missing birth time. */
   const silent = lens.arts.filter((a) => !hidden.includes(a) && !full?.months.some((m) => m.arts.some((x) => x.art === a)))
+  const runs = useMemo(() => repeats(ya?.months ?? []), [ya])
   const hasMonths = !!ya?.months.some((m) => m.arts.length)
   const shownArts = allArts.filter((a) => !hidden.includes(a))
   const shownCount = shownArts.length
@@ -467,8 +483,8 @@ export default function YearAheadPage({ go }: Partial<TabProps>) {
       <h3>{pick(W).monthByMonth}</h3>
       <p className="small muted ya-tap">{pick(W).tapMonth}</p>
       <div className="ya-months">
-        {ya.months.map((m) => (
-          <MonthCard key={m.label} m={m} months={ya.months} lang={lang} one={one} />
+        {ya.months.map((m, k) => (
+          <MonthCard key={m.label} m={m} months={ya.months} lang={lang} one={one} runs={runs[k]} />
         ))}
       </div>
         </>

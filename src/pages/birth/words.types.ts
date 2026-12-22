@@ -1,5 +1,6 @@
 // The shape of the words in words.ts and words.th.ts, as a type only.
 import type { ThaiClash } from '../../sections/birth/chong.ts'
+import type { DayStart } from '../../sections/birth/dayStart.ts'
 
 export interface BirthWords {
   /** A year as people write it: 2027, or 2570 in Thai. */
@@ -43,6 +44,8 @@ export interface BirthWords {
     thaiNote: string
     careTitle: string
     doTitle: string
+    /** The same, folded, when the animal is clear of the clash. */
+    doForOthers: string
     when: (from: string, to: string) => string
     steps: string
     merit: string
@@ -124,10 +127,11 @@ export interface BirthWords {
     shortMeans: string
     full: string
     fullNote: (n: number) => string
-    beforeDawn: (day: string) => string
-    noTime: string
-    wednesday: string
-    wednesdayNoTime: string
+    /** `start` is when the Thai day starts for this person (Birth details). */
+    beforeDawn: (day: string, start: DayStart) => string
+    noTime: (start: DayStart) => string
+    wednesday: (start: DayStart) => string
+    wednesdayNoTime: (start: DayStart) => string
     see: (day: string) => string
     chediTitle: (animalYear: string) => string
     openPlace: string

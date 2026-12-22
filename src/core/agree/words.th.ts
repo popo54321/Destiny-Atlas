@@ -4,7 +4,7 @@ import { CUT } from './types.ts'
 import type { AgreeWords } from './words.types.ts'
 
 export const TH: AgreeWords = {
-  verdict: { veryGood: 'ดีมาก', good: 'ดี', split: 'เห็นต่าง', mixed: 'กลางๆ', avoid: 'ควรเลี่ยง' },
+  verdict: { veryGood: 'ดีมาก', good: 'ดี', split: 'เห็นต่าง', mixed: 'กลางๆ', avoid: 'ต้องระวัง' },
   noView: 'ไม่มีความเห็น',
   topic: { work: 'การงาน', money: 'การเงิน', love: 'ความรัก', health: 'สุขภาพ', travel: 'การเดินทาง', study: 'การเรียน', home: 'บ้านและครอบครัว' },
   topicIn: { work: 'การงาน', money: 'การเงิน', love: 'ความรัก', health: 'สุขภาพ', travel: 'การเดินทาง', study: 'การเรียน', home: 'บ้านและครอบครัว' },

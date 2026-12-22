@@ -30,6 +30,8 @@ export const TH: YearaheadPageWords = {
   noArtIsChosen: 'ปิดไว้ทุกศาสตร์ กด “เปลี่ยนตัวเลือก” เพื่อเปิดใหม่',
   bestMonths: 'เดือนที่ดีที่สุด:',
   hardestMonths: 'เดือนที่ต้องระวังที่สุด:',
+  sameUntil: (m) => `คำทำนายนี้เหมือนกันทุกเดือนไปจนถึงเดือน${m}`,
+  sameSince: (m) => `เหมือนที่บอกไว้ในเดือน${m}`,
   monthByMonth: 'ทีละเดือน',
   datesToNote: 'วันที่ควรจดไว้',
   howEachArtReads: 'แต่ละศาสตร์ดูดวงปีอย่างไร',

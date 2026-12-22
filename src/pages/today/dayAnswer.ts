@@ -42,9 +42,10 @@ export interface DayAsk {
   lang: Lang
 }
 
+/** The reasons are read in the same plain words as Good days, each art's term kept apart (term.ts). */
 const ctxOf = ({ iso, saved, who, lang }: DayAsk): DayCtx => {
   const date = ymdOfIso(iso)
-  return { date, iso, weekday: weekdayOf(date), purpose: purposeOfSaved(saved), person: who?.views ?? null, place: placeOfSaved(saved, who), daytimeOnly: saved.waking, lang }
+  return { date, iso, weekday: weekdayOf(date), purpose: purposeOfSaved(saved), person: who?.views ?? null, place: placeOfSaved(saved, who), daytimeOnly: saved.waking, lang, plain: true }
 }
 /** The arts to read: only the ones in the choice of what to see, so a small choice is quick. */
 const idsOf = (lens: LensView) => ART_ORDER.filter((a) => lens.has(a))

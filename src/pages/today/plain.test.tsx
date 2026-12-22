@@ -11,6 +11,7 @@ import { renderToString } from 'react-dom/server'
 import TodayPage from './TodayPage.tsx'
 import { HOUR_ADVICE, plainUse, slotWords, splitBest } from './plainToday.ts'
 import { PEOPLE, inLang, savePeople } from '../../golden/fixtures.ts'
+import { TERM } from '../../calendar/gooddays/term.ts'
 import type { Lang } from '../../i18n/lang.ts'
 
 /** Classes that mark a small grey note, where the arts' terms may sit. */
@@ -62,6 +63,17 @@ describe('Today in plain words', () => {
     expect(slotWords({ from: 0, to: 60, rating: 'good', label: '戊午 Horse hour', use: { en: 'Good for starting', th: 'เหมาะกับการเริ่ม' } })).toEqual({ lead: 'Good for starting', term: '戊午 Horse hour' })
     expect(slotWords({ from: 0, to: 60, rating: 'poor', label: 'Rahu Kalam' })).toEqual({ lead: HOUR_ADVICE.poor.en, term: 'Rahu Kalam' })
     expect(slotWords({ from: 0, to: 60, rating: 'good', label: '5 of 8 arts good' }, true)).toEqual({ lead: '5 of 8 arts good' })
+    expect(slotWords({ from: 0, to: 60, rating: 'good', label: `Horse hour${TERM}戊午`, use: { en: 'Good for starting', th: 'เหมาะกับการเริ่ม' } })).toEqual({ lead: 'Good for starting', term: 'Horse hour · 戊午' })
+  })
+
+  it('gives each hour’s reason in everyday words, the terms in a note of their own', () => {
+    savePeople([PEOPLE[0]])
+    for (const lang of ['th', 'en'] as const) {
+      const html = inLang(lang, () => renderToString(<TodayPage />))
+      const why = [...html.matchAll(/<span class="gd-slot-why muted">(.*?)<\/span><\/li>/g)].map((m) => m[1].replace(/<span class="gd-term">.*/, ''))
+      expect(why.length).toBeGreaterThan(50)
+      expect(why.filter((t) => SCRIPT.test(t))).toEqual([])
+    }
   })
 
   it('splits a best time into the clock and the art’s reasons', () => {
@@ -70,6 +82,8 @@ describe('Today in plain words', () => {
     expect(splitBest('10:48–12:12, clear of Rahu Kalam 15:02–16:27')).toEqual({ times: '10:48–12:12', detail: 'clear of Rahu Kalam 15:02–16:27' })
     expect(splitBest('10:48–12:12 พ้นราหูกาล 15:02–16:27')).toEqual({ times: '10:48–12:12', detail: 'พ้นราหูกาล 15:02–16:27' })
     expect(splitBest('ได้ทั้งวัน (大安 ดีตลอดวัน)')).toEqual({ times: 'ได้ทั้งวัน', detail: '大安 ดีตลอดวัน' })
+    // The plain words Good days uses: the reasons once each, then the terms.
+    expect(splitBest(`05:00–07:00: a lucky hour; 11:00–13:00: a lucky hour${TERM}己卯 hour`)).toEqual({ times: '05:00–07:00, 11:00–13:00', detail: 'a lucky hour · 己卯 hour' })
   })
 })
 

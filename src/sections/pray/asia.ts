@@ -22,7 +22,7 @@ export const ASIA_PLACES: Place[] = [
     deity: b('A gilded stupa (a domed relic tower) believed to hold eight hairs of the Buddha and relics of three earlier Buddhas', 'เจดีย์ทองที่เชื่อว่าบรรจุพระเกศาธาตุ 8 เส้น และบริขารของพระพุทธเจ้าสามพระองค์ก่อนหน้า'),
     askFor: ['luck', 'protection', 'health'],
     why: b(
-      'The holiest pagoda in Myanmar. Round it are eight posts, one for each day of the week (Wednesday is split into morning and afternoon). People pour water over the Buddha at the post of their birth day to bring luck and lift bad fortune. For Thai people it is also the birth-year relic tower (chedi) of the Year of the Horse. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
+      'The holiest pagoda in Myanmar. Round it are eight posts, one for each day of the week (Wednesday is split into morning and afternoon). People pour water over the Buddha at the post of their birth day to bring luck and lift bad fortune. For Thai people it is also the birth-year relic tower (chedi) of the Year of the Horse.',
       'เจดีย์ที่ศักดิ์สิทธิ์ที่สุดของเมียนมา รอบองค์เจดีย์มีจุดประจำวันเกิดแปดจุด (วันพุธแยกเป็นกลางวันกับกลางคืน) คนนิยมสรงน้ำพระประจำวันเกิดเพื่อเสริมดวงและปัดเคราะห์ คนไทยถือว่าเป็นพระธาตุประจำปีเกิดของคนเกิดปีมะเมียด้วย',
     ),
     howToPray: [b('Take off your shoes and socks at the foot of the stairs.', 'ถอดรองเท้าและถุงเท้าที่เชิงบันได'), b('Walk round the stupa clockwise, starting from the east.', 'เดินเวียนรอบเจดีย์ตามเข็มนาฬิกา เริ่มจากทิศตะวันออก'), b('At the post for the day of the week you were born, pour water over the Buddha image and make your wish.', 'ที่จุดประจำวันเกิดของตัวเอง สรงน้ำพระ แล้วอธิษฐาน')],

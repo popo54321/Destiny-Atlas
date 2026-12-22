@@ -18,10 +18,14 @@
 /* Plain English or full detail */
 .reading-head-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
 .mode-switch { display: inline-flex; border: 1px solid var(--accent); border-radius: 999px; overflow: hidden; }
-.mode-switch button { border: 0; background: var(--card); color: var(--accent); padding: 0.3rem 0.8rem; font-weight: 600; }
+.mode-switch button { border: 0; background: var(--card); color: var(--accent); padding: 0.3rem 0.8rem; min-height: 2.75rem; font-weight: 600; }
 .mode-switch button.on { background: var(--accent); color: #fbf3e4; }
 .plain-text p { font-size: 1.05rem; line-height: 1.6; margin: 0.35rem 0; }
 .plain-detail { margin-top: 0.5rem; border-top: 1px dashed var(--border); padding-top: 0.4rem; }
 .plain-detail summary { cursor: pointer; color: var(--accent); font-size: 0.88rem; font-weight: 600; }
 .plain-detail[open] summary { margin-bottom: 0.3rem; }
 .plain-detail p, .plain-detail li { font-size: 0.92rem; color: var(--muted); }
+
+/* The heading between a reading and the chart it comes from (ROADMAP J47). */
+.reading-chart-head { margin: 1.6rem 0 0.6rem; scroll-margin-top: 4.5rem; }
+.reading-chart-head h3, .reading-chart-head p { margin: 0 0 0.2rem; }

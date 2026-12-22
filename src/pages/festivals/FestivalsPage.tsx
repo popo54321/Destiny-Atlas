@@ -22,7 +22,7 @@ import { Lines, Part, Pills, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sour
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { festivalEvents } from './calendarFile.ts'
 import { clearFestivalAsk, peekFestivalAsk } from './handoff.ts'
-import { dateLabel, festivalsOf, goodDaysFrom, isOver, nextFestival, daysBetween, yearAhead, type Dated } from './list.ts'
+import { dateLabel, festivalsOf, goodDaysFrom, isOver, nextFestivals, daysBetween, yearAhead, type Dated } from './list.ts'
 import { FESTIVAL_WORDS } from './words.ts'
 import './festivals.css'
 
@@ -213,7 +213,7 @@ export default function FestivalsPage({ go }: TabProps) {
   // This year reads as the 12 months from today; any other year as its own calendar year.
   const thisYear = year === today.year
   const list = thisYear ? yearAhead(FESTIVALS, today, { culture, kind }) : festivalsOf(FESTIVALS, year, { culture, kind })
-  const next = nextFestival(FESTIVALS, today, culture)
+  const next = nextFestivals(FESTIVALS, today, culture)
   // What is still to come first, then the monthly days, then what is over, folded up.
   const yearly = list.filter((x) => kindOf(x.f) !== 'monthly')
   const monthly = list.filter((x) => kindOf(x.f) === 'monthly')
@@ -238,16 +238,21 @@ export default function FestivalsPage({ go }: TabProps) {
       <ShelfIntro pose="lantern" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
-      {next && (
-        <button
-          className="festival-next"
-          onClick={() => {
-            setYear((next.date.main ?? next.date.start).year)
-            show(next.f.id)
-          }}
-        >
-          {CULTURE_ICON[next.f.culture]} {w.nextUp(t(next.f.names), next.days)}
-        </button>
+      {next.length > 0 && (
+        <div className="festival-nexts">
+          {next.map((n) => (
+            <button
+              key={n.f.id}
+              className="festival-next"
+              onClick={() => {
+                setYear((n.date.main ?? n.date.start).year)
+                show(n.f.id)
+              }}
+            >
+              {CULTURE_ICON[n.f.culture]} {w.nextUp(t(n.f.names), n.days)}
+            </button>
+          ))}
+        </div>
       )}
       {/* The year, the culture and the kind of day sit behind Adjust (ROADMAP J20). */}
       <AdjustRow

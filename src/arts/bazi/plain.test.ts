@@ -68,12 +68,12 @@ describe('Bazi reading in plain English', () => {
   it('agrees with the detail on the verdicts for the decade and the years', () => {
     const r = baziReading(po, today)
     const luck = r.sections.find((s) => s.id === 'luck')!
-    const word = { favourable: 'supportive', mixed: 'mixed', challenging: 'demanding' } as const
-    if (luck.tone) expect(luck.plain![0]).toContain(`a ${word[luck.tone]} ten-year stretch`)
+    const word = { favourable: 'a good ten-year stretch', mixed: 'a mixed ten-year stretch', challenging: 'a ten-year stretch that needs care' } as const
+    if (luck.tone) expect(luck.plain![0]).toContain(word[luck.tone])
     const years = r.sections.find((s) => s.id === 'years')!
     expect(years.plain).toHaveLength(3)
     years.paragraphs.forEach((p, i) => {
-      const v = /brings the elements your chart needs/.test(p) ? 'a good year' : /brings a mix/.test(p) ? 'a mixed year' : 'a year to tread carefully'
+      const v = /brings the elements your chart needs/.test(p) ? 'a good year' : /brings a mix/.test(p) ? 'a mixed year' : 'a year that needs care'
       expect(years.plain![i]).toContain(v)
     })
   })

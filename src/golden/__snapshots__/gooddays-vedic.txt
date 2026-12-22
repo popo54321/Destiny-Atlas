@@ -18,13 +18,13 @@
     03:31-05:06 fair Shubh choghadiya (auspicious), Thursday's night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     05:06-06:41 fair Amrit choghadiya (nectar), Thursday's night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     06:41-08:06 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    08:06-09:31 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:06-09:31 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:31-10:56 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    10:56-12:21 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    10:56-12:21 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:21-12:43 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:43-13:46 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     13:46-15:11 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    15:11-16:36 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:11-16:36 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:36-18:01 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     18:01-19:36 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     19:36-21:11 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
@@ -43,13 +43,13 @@
     00:00-00:21 poor Udveg choghadiya (anxiety), Friday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     00:21-01:56 good Shubh choghadiya (auspicious), Friday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     01:56-03:13 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
-    03:13-06:41 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:41-08:06 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:06-09:31 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:31-10:56 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    10:56-13:46 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:46-15:11 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:11-15:54 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    03:13-06:41 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    06:41-08:06 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:06-09:31 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    09:31-10:56 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    10:56-13:46 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    13:46-15:11 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:11-15:54 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     15:54-16:36 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     16:36-18:01 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:01-19:36 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -74,10 +74,10 @@
     09:32-10:57 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     10:57-11:59 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     11:59-12:22 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:22-13:47 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:22-13:47 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:47-15:12 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    15:12-16:37 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:37-18:02 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:12-16:37 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:37-18:02 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:02-19:37 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     19:37-21:12 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
     21:12-22:47 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -98,12 +98,12 @@
     03:32-05:07 poor Udveg choghadiya (anxiety), Sunday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     05:07-06:42 good Shubh choghadiya (auspicious), Sunday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     06:42-08:07 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    08:07-09:32 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:07-09:32 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:32-10:57 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    10:57-12:22 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    10:57-12:22 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:22-12:45 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:45-13:47 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:47-15:12 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:47-15:12 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:12-16:37 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     16:37-18:03 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     18:03-19:38 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -127,17 +127,17 @@
     05:07-06:42 fair Chal choghadiya (moving), Monday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     06:42-08:07 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     08:07-09:32 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    09:32-10:58 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:32-10:58 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     10:58-12:00 fair Labh choghadiya (gain) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:00-12:23 fair Abhijit muhurta | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    12:23-13:48 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:23-13:48 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:48-15:13 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    15:13-16:38 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:13-16:38 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:38-18:03 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     18:03-19:38 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     19:38-21:13 fair Labh choghadiya (gain), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:13-22:09 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    22:09-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    22:09-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-06 wd3: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99
     + Panchang at sunrise (06:43): Krishna Chaturdashi, Mula, Vriddhi yoga, Vishti karana.
@@ -148,13 +148,13 @@
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-04:37 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    04:37-08:08 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:08-09:33 poor Yamaganda + Vishti (Bhadra) + Chandrashtama | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:33-10:58 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    10:58-11:26 poor Gulika Kalam + Vishti (Bhadra) + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    11:26-12:23 poor Gulika Kalam + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:23-13:48 poor Rahu Kalam + Chandrashtama | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-04:37 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    04:37-08:08 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    08:08-09:33 poor Yamaganda + Vishti (Bhadra) + Chandrashtama | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:33-10:58 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    10:58-11:26 poor Gulika Kalam + Vishti (Bhadra) + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:26-12:23 poor Gulika Kalam + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:23-13:48 poor Rahu Kalam + Chandrashtama | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:48-00:00 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
 2027-01-07 wd4: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99
@@ -167,13 +167,13 @@
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     00:00-00:44 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    00:44-06:43 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:43-08:08 poor Yamaganda + Amavasya + Chandrashtama | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:08-09:33 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:33-10:58 poor Gulika Kalam + Amavasya + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    10:58-13:49 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:49-15:14 poor Rahu Kalam + Amavasya + Chandrashtama | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:14-00:00 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:44-06:43 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    06:43-08:08 poor Yamaganda + Amavasya + Chandrashtama | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:08-09:33 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:33-10:58 poor Gulika Kalam + Amavasya + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    10:58-13:49 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    13:49-15:14 poor Rahu Kalam + Amavasya + Chandrashtama | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:14-00:00 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-08 wd5: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99
     + Panchang at sunrise (06:43): Shukla Pratipada, Purva Ashadha, Vyaghata yoga, Kimstughna karana.
@@ -184,13 +184,13 @@
     ! Vyaghata yoga at sunrise: counted inauspicious.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-03:24 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-03:24 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     03:24-08:08 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    08:08-09:34 poor Gulika Kalam + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:08-09:34 poor Gulika Kalam + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:34-10:59 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    10:59-12:24 poor Rahu Kalam + Chandrashtama | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    10:59-12:24 poor Rahu Kalam + Chandrashtama | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:24-15:14 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    15:14-16:40 poor Yamaganda + Chandrashtama | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:14-16:40 poor Yamaganda + Chandrashtama | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:40-17:29 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
     17:29-18:05 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     18:05-19:40 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
@@ -211,13 +211,13 @@
     01:59-03:34 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     03:34-05:09 fair Chal choghadiya (moving), Friday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     05:09-06:43 poor Rog choghadiya (illness), Friday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    06:43-08:09 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:43-08:09 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:09-09:34 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    09:34-10:59 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:34-10:59 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     10:59-12:02 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     12:02-12:47 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:47-13:50 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    13:50-15:15 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:50-15:15 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:15-16:40 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     16:40-18:05 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:05-19:40 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -243,10 +243,10 @@
     09:34-11:00 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     11:00-12:02 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     12:02-12:25 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:25-13:50 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:25-13:50 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:50-15:15 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    15:15-16:41 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:41-18:06 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:15-16:41 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:41-18:06 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:06-19:41 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     19:41-21:15 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
     21:15-22:50 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -268,17 +268,17 @@
     03:34-05:09 poor Udveg choghadiya (anxiety), Sunday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     05:09-06:44 good Shubh choghadiya (auspicious), Sunday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     06:44-08:09 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    08:09-09:35 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:09-09:35 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:35-10:58 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     10:58-11:00 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    11:00-12:25 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:00-12:25 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:25-12:48 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:48-13:51 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:51-15:16 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:51-15:16 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:16-16:41 fair Labh choghadiya (gain) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:41-18:07 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     18:07-19:08 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    19:08-00:00 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
+    19:08-00:00 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-12 wd2: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99 best 19:42–21:00, clear of Rahu Kalam 15:16–16:42 and Bhadra
     + Panchang at sunrise (06:44): Shukla Chaturthi, Shatabhisha, Vyatipata yoga, Vishti karana.
@@ -291,15 +291,15 @@
     ! Vishti (Bhadra) karana 00:00–12:59: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-00:02 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    00:02-09:35 poor Vishti (Bhadra) + Vyatipata or Vaidhriti | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:35-11:00 poor Yamaganda + Vishti (Bhadra) + Vyatipata or Vaidhriti | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    11:00-12:26 poor Vishti (Bhadra) + Vyatipata or Vaidhriti | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:26-12:59 poor Gulika Kalam + Vishti (Bhadra) + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:59-13:51 poor Gulika Kalam + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:51-15:16 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:16-16:42 poor Rahu Kalam + Vyatipata or Vaidhriti | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:42-19:27 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-00:02 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    00:02-09:35 poor Vishti (Bhadra) + Vyatipata or Vaidhriti | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    09:35-11:00 poor Yamaganda + Vishti (Bhadra) + Vyatipata or Vaidhriti | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:00-12:26 poor Vishti (Bhadra) + Vyatipata or Vaidhriti | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    12:26-12:59 poor Gulika Kalam + Vishti (Bhadra) + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:59-13:51 poor Gulika Kalam + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    13:51-15:16 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    15:16-16:42 poor Rahu Kalam + Vyatipata or Vaidhriti | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:42-19:27 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
     19:27-19:42 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     19:42-21:16 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
     21:16-22:51 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
@@ -321,10 +321,10 @@
     03:35-05:10 poor Rog choghadiya (illness), Tuesday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     05:10-06:44 poor Kaal choghadiya (loss), Tuesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     06:44-08:10 fair Labh choghadiya (gain) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    08:10-09:35 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:10-09:35 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:35-11:01 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    11:01-12:26 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:26-13:51 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:01-12:26 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:26-13:51 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:51-15:17 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     15:17-16:42 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     16:42-18:08 fair Labh choghadiya (gain) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
@@ -348,13 +348,13 @@
     02:01-03:35 poor Kaal choghadiya (loss), Wednesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     03:35-05:10 good Labh choghadiya (gain), Wednesday's night | gain, good for business and study | A period of gain: good for business, buying and study.
     05:10-06:45 poor Udveg choghadiya (anxiety), Wednesday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    06:45-08:10 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:45-08:10 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:10-09:35 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    09:35-11:01 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:35-11:01 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:01-12:04 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     12:04-12:49 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:49-13:52 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
-    13:52-15:17 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:52-15:17 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:17-16:43 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     16:43-18:08 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     18:08-19:43 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
@@ -378,15 +378,15 @@
     03:36-05:10 good Shubh choghadiya (auspicious), Thursday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     05:10-06:45 good Amrit choghadiya (nectar), Thursday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     06:45-08:10 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    08:10-09:36 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:10-09:36 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:36-11:01 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    11:01-12:27 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:01-12:27 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:27-12:50 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:50-13:52 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     13:52-15:18 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    15:18-15:44 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:44-16:43 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:43-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:18-15:44 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:44-16:43 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:43-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-16 wd6: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99 best 12:04–12:50, taking in Abhijit muhurta, clear of Rahu Kalam 09:36–11:02
     + Panchang at sunrise (06:45): Shukla Ashtami, Ashwini, Siddha yoga, Bava karana.
@@ -397,17 +397,17 @@
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (12th from your Moon).
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-03:34 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-03:34 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     03:34-03:36 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     03:36-05:10 fair Chal choghadiya (moving), Friday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     05:10-06:45 poor Rog choghadiya (illness), Friday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    06:45-08:10 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:45-08:10 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:10-09:36 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    09:36-11:02 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:36-11:02 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:02-12:04 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     12:04-12:50 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:50-13:53 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    13:53-15:18 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:53-15:18 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:18-16:44 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:44-18:09 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:09-19:44 fair Labh choghadiya (gain), night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
@@ -433,11 +433,11 @@
     09:36-11:02 fair Labh choghadiya (gain) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     11:02-12:05 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:05-12:27 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    12:27-13:53 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:27-13:53 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:53-13:57 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     13:57-15:19 fair Shubh choghadiya (auspicious) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    15:19-16:44 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:44-18:10 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:19-16:44 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:44-18:10 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:10-19:44 fair Shubh choghadiya (auspicious), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     19:44-21:19 fair Amrit choghadiya (nectar), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:19-22:53 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -459,18 +459,18 @@
     03:36-05:11 poor Udveg choghadiya (anxiety), Sunday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     05:11-06:45 good Shubh choghadiya (auspicious), Sunday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     06:45-08:11 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    08:11-09:36 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:11-09:36 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:36-11:02 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    11:02-12:28 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:02-12:28 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:28-12:51 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:51-13:53 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:53-15:19 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:53-15:19 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:19-16:45 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     16:45-18:10 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     18:10-19:45 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     19:45-21:19 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     21:19-22:43 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    22:43-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    22:43-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-19 wd2: Good score 5 (agree 1, against 0)
   [vedic] Good 5 best 11:02–12:28, clear of Rahu Kalam 15:20–16:45 and Bhadra
     + Panchang at sunrise (06:45): Shukla Ekadashi, Rohini, Shukla yoga, Vishti karana.
@@ -483,14 +483,14 @@
     ! Vishti (Bhadra) karana 00:00–09:19: no auspicious work in that time.
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-09:19 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-09:19 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     09:19-09:37 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    09:37-11:02 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:37-11:02 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:02-12:05 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     12:05-12:28 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:28-13:54 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:28-13:54 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:54-15:20 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    15:20-16:45 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:20-16:45 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:45-18:11 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     18:11-19:45 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     19:45-21:20 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -512,10 +512,10 @@
     03:37-05:11 poor Rog choghadiya (illness), Tuesday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     05:11-06:45 poor Kaal choghadiya (loss), Tuesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     06:45-08:11 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
-    08:11-09:37 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:11-09:37 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:37-11:03 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    11:03-12:28 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:28-13:54 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:03-12:28 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:28-13:54 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:54-15:20 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     15:20-16:46 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     16:46-17:47 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -524,7 +524,7 @@
     19:46-21:20 fair Shubh choghadiya (auspicious), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:20-22:54 fair Amrit choghadiya (nectar), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     22:54-23:53 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    23:53-00:00 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
+    23:53-00:00 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-21 wd4: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99
     + Panchang at sunrise (06:45): Shukla Chaturdashi, Ardra, Vaidhriti yoga, Garaja karana.
@@ -535,18 +535,18 @@
     ! Vaidhriti yoga: one of the two great evil yogas (Mahapata), never used for muhurta.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-06:45 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:45-08:11 poor Yamaganda + Vyatipata or Vaidhriti | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:11-09:37 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:37-11:03 poor Gulika Kalam + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    11:03-13:55 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:55-15:20 poor Rahu Kalam + Vyatipata or Vaidhriti | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:20-19:38 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-06:45 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    06:45-08:11 poor Yamaganda + Vyatipata or Vaidhriti | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:11-09:37 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    09:37-11:03 poor Gulika Kalam + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:03-13:55 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    13:55-15:20 poor Rahu Kalam + Vyatipata or Vaidhriti | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:20-19:38 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
     19:38-19:46 fair Amrit choghadiya (nectar), night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     19:46-21:20 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     21:20-22:55 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     22:55-23:00 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-22 wd5: Excellent score 6 (agree 1, against 0)
   [vedic] Excellent 6 best 09:37–11:03, clear of Rahu Kalam 11:03–12:29 and Bhadra
     + Panchang at sunrise (06:45): Shukla Purnima, Punarvasu, Vishkambha yoga, Vishti karana.
@@ -559,15 +559,15 @@
     ! Vishkambha yoga at sunrise: counted inauspicious.
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-08:11 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:11-09:08 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:08-09:37 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-08:11 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    08:11-09:08 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:08-09:37 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:37-11:03 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    11:03-12:29 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:03-12:29 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:29-12:52 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:52-13:55 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     13:55-15:21 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    15:21-16:47 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:21-16:47 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:47-18:13 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     18:13-19:47 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     19:47-21:21 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
@@ -587,14 +587,14 @@
     02:03-03:37 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     03:37-05:11 fair Chal choghadiya (moving), Friday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     05:11-06:45 poor Rog choghadiya (illness), Friday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    06:45-08:11 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:45-08:11 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:11-09:01 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     09:01-09:37 fair Shubh choghadiya (auspicious) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    09:37-11:03 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:37-11:03 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:03-12:06 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     12:06-12:52 fair Abhijit muhurta | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:52-13:55 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    13:55-15:21 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:55-15:21 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:21-16:47 fair Amrit choghadiya (nectar) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:47-18:13 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:13-19:47 fair Labh choghadiya (gain), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
@@ -620,15 +620,15 @@
     09:37-11:03 fair Labh choghadiya (gain) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     11:03-12:07 fair Amrit choghadiya (nectar) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:07-12:29 fair Abhijit muhurta | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    12:29-13:56 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:29-13:56 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:56-15:22 fair Shubh choghadiya (auspicious) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    15:22-16:48 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:48-18:14 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:22-16:48 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:48-18:14 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:14-19:48 fair Shubh choghadiya (auspicious), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     19:48-21:22 fair Amrit choghadiya (nectar), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:22-22:56 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     22:56-23:00 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-25 wd1: Fair score 0.5 (agree 0, against 0)
   [vedic] Fair 0.5
     + Panchang at sunrise (06:45): Krishna Tritiya, Purva Phalguni, Shobhana yoga, Vishti karana.
@@ -640,14 +640,14 @@
     ! Vishti (Bhadra) karana 00:00–09:41: no auspicious work in that time.
     ! Chandra Bala: weak Moon (4th from your Moon).
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-08:11 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:11-09:38 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:38-09:41 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-08:11 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    08:11-09:38 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:38-09:41 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     09:41-11:04 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    11:04-12:30 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:04-12:30 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:30-12:53 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:53-13:56 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:56-15:22 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:56-15:22 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:22-16:48 fair Labh choghadiya (gain) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:48-18:14 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     18:14-19:48 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -672,12 +672,12 @@
     05:11-06:45 fair Chal choghadiya (moving), Monday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     06:45-08:12 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     08:12-09:38 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    09:38-11:04 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:38-11:04 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:04-12:07 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     12:07-12:30 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:30-13:56 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:30-13:56 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:56-15:22 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    15:22-16:48 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:22-16:48 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:48-18:15 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     18:15-19:48 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     19:48-21:22 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -697,10 +697,10 @@
     03:38-05:11 poor Rog choghadiya (illness), Tuesday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     05:11-06:45 poor Kaal choghadiya (loss), Tuesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     06:45-08:12 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
-    08:12-09:38 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:12-09:38 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:38-11:04 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    11:04-12:30 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:30-13:56 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:04-12:30 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:30-13:56 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:56-15:23 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     15:23-16:49 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     16:49-18:15 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -723,13 +723,13 @@
     02:04-03:38 poor Kaal choghadiya (loss), Wednesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     03:38-05:11 good Labh choghadiya (gain), Wednesday's night | gain, good for business and study | A period of gain: good for business, buying and study.
     05:11-05:24 poor Udveg choghadiya (anxiety), Wednesday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    05:24-06:45 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:45-08:12 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:12-09:38 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:38-11:04 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    11:04-13:57 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:57-15:23 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:23-17:22 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    05:24-06:45 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    06:45-08:12 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:12-09:38 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    09:38-11:04 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:04-13:57 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    13:57-15:23 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:23-17:22 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     17:22-18:16 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     18:16-19:49 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
     19:49-21:23 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -751,13 +751,13 @@
     03:38-05:11 good Shubh choghadiya (auspicious), Thursday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     05:11-06:45 good Amrit choghadiya (nectar), Thursday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     06:45-08:11 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    08:11-09:38 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:11-09:38 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:38-11:04 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    11:04-12:31 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:04-12:31 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:31-12:54 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:54-13:57 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     13:57-15:23 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    15:23-16:50 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:23-16:50 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:50-18:16 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     18:16-19:50 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     19:50-21:23 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
@@ -779,13 +779,13 @@
     02:04-03:38 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     03:38-05:11 fair Chal choghadiya (moving), Friday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     05:11-06:45 poor Rog choghadiya (illness), Friday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    06:45-08:11 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:45-08:11 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:11-09:38 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    09:38-11:04 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:38-11:04 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:04-12:08 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     12:08-12:54 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:54-13:57 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    13:57-15:24 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:57-15:24 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:24-16:50 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:50-18:16 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:16-19:50 fair Labh choghadiya (gain), night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
@@ -810,13 +810,13 @@
     09:38-11:04 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     11:04-12:08 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     12:08-12:31 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:31-13:57 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:31-13:57 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:57-15:24 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    15:24-16:50 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:50-18:17 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:24-16:50 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:50-18:17 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:17-19:50 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     19:50-21:04 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
-    21:04-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    21:04-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 
 ==================== any, en, daytime only true: ranked ====================
 
@@ -859,13 +859,13 @@
     03:31-05:06 fair Shubh choghadiya (auspicious), Thursday's night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     05:06-06:41 fair Amrit choghadiya (nectar), Thursday's night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     06:41-08:06 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    08:06-09:31 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:06-09:31 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:31-10:56 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    10:56-12:21 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    10:56-12:21 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:21-12:43 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:43-13:46 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     13:46-15:11 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    15:11-16:36 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:11-16:36 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:36-18:01 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     18:01-19:36 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     19:36-21:11 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
@@ -884,13 +884,13 @@
     00:00-00:21 poor Udveg choghadiya (anxiety), Friday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     00:21-01:56 good Shubh choghadiya (auspicious), Friday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     01:56-03:13 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
-    03:13-06:41 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:41-08:06 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:06-09:31 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:31-10:56 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    10:56-13:46 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:46-15:11 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:11-15:54 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    03:13-06:41 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    06:41-08:06 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:06-09:31 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    09:31-10:56 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    10:56-13:46 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    13:46-15:11 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:11-15:54 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     15:54-16:36 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     16:36-18:01 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:01-19:36 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -915,10 +915,10 @@
     09:32-10:57 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     10:57-11:59 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     11:59-12:22 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:22-13:47 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:22-13:47 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:47-15:12 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    15:12-16:37 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:37-18:02 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:12-16:37 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:37-18:02 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:02-19:37 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     19:37-21:12 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
     21:12-22:47 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -939,12 +939,12 @@
     03:32-05:07 poor Udveg choghadiya (anxiety), Sunday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     05:07-06:42 good Shubh choghadiya (auspicious), Sunday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     06:42-08:07 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    08:07-09:32 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:07-09:32 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:32-10:57 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    10:57-12:22 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    10:57-12:22 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:22-12:45 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:45-13:47 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:47-15:12 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:47-15:12 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:12-16:37 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     16:37-18:03 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     18:03-19:38 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -968,17 +968,17 @@
     05:07-06:42 fair Chal choghadiya (moving), Monday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     06:42-08:07 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     08:07-09:32 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    09:32-10:58 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:32-10:58 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     10:58-12:00 fair Labh choghadiya (gain) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:00-12:23 fair Abhijit muhurta | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    12:23-13:48 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:23-13:48 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:48-15:13 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    15:13-16:38 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:13-16:38 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:38-18:03 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     18:03-19:38 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     19:38-21:13 fair Labh choghadiya (gain), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:13-22:09 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    22:09-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    22:09-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-06 wd3: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99
     + Panchang at sunrise (06:43): Krishna Chaturdashi, Mula, Vriddhi yoga, Vishti karana.
@@ -989,13 +989,13 @@
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-04:37 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    04:37-08:08 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:08-09:33 poor Yamaganda + Vishti (Bhadra) + Chandrashtama | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:33-10:58 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    10:58-11:26 poor Gulika Kalam + Vishti (Bhadra) + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    11:26-12:23 poor Gulika Kalam + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:23-13:48 poor Rahu Kalam + Chandrashtama | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-04:37 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    04:37-08:08 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    08:08-09:33 poor Yamaganda + Vishti (Bhadra) + Chandrashtama | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:33-10:58 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    10:58-11:26 poor Gulika Kalam + Vishti (Bhadra) + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:26-12:23 poor Gulika Kalam + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:23-13:48 poor Rahu Kalam + Chandrashtama | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:48-00:00 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
 2027-01-07 wd4: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99
@@ -1008,13 +1008,13 @@
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     00:00-00:44 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    00:44-06:43 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:43-08:08 poor Yamaganda + Amavasya + Chandrashtama | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:08-09:33 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:33-10:58 poor Gulika Kalam + Amavasya + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    10:58-13:49 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:49-15:14 poor Rahu Kalam + Amavasya + Chandrashtama | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:14-00:00 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:44-06:43 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    06:43-08:08 poor Yamaganda + Amavasya + Chandrashtama | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:08-09:33 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:33-10:58 poor Gulika Kalam + Amavasya + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    10:58-13:49 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    13:49-15:14 poor Rahu Kalam + Amavasya + Chandrashtama | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:14-00:00 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-08 wd5: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99
     + Panchang at sunrise (06:43): Shukla Pratipada, Purva Ashadha, Vyaghata yoga, Kimstughna karana.
@@ -1025,13 +1025,13 @@
     ! Vyaghata yoga at sunrise: counted inauspicious.
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-03:24 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-03:24 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     03:24-08:08 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    08:08-09:34 poor Gulika Kalam + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:08-09:34 poor Gulika Kalam + Chandrashtama | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:34-10:59 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    10:59-12:24 poor Rahu Kalam + Chandrashtama | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    10:59-12:24 poor Rahu Kalam + Chandrashtama | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:24-15:14 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
-    15:14-16:40 poor Yamaganda + Chandrashtama | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:14-16:40 poor Yamaganda + Chandrashtama | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:40-17:29 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
     17:29-18:05 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     18:05-19:40 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
@@ -1052,13 +1052,13 @@
     01:59-03:34 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     03:34-05:09 fair Chal choghadiya (moving), Friday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     05:09-06:43 poor Rog choghadiya (illness), Friday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    06:43-08:09 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:43-08:09 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:09-09:34 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    09:34-10:59 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:34-10:59 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     10:59-12:02 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     12:02-12:47 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:47-13:50 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    13:50-15:15 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:50-15:15 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:15-16:40 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     16:40-18:05 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:05-19:40 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -1084,10 +1084,10 @@
     09:34-11:00 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     11:00-12:02 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     12:02-12:25 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:25-13:50 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:25-13:50 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:50-15:15 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    15:15-16:41 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:41-18:06 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:15-16:41 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:41-18:06 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:06-19:41 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     19:41-21:15 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
     21:15-22:50 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -1109,17 +1109,17 @@
     03:34-05:09 poor Udveg choghadiya (anxiety), Sunday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     05:09-06:44 good Shubh choghadiya (auspicious), Sunday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     06:44-08:09 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    08:09-09:35 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:09-09:35 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:35-10:58 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     10:58-11:00 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    11:00-12:25 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:00-12:25 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:25-12:48 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:48-13:51 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:51-15:16 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:51-15:16 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:16-16:41 fair Labh choghadiya (gain) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:41-18:07 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     18:07-19:08 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    19:08-00:00 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
+    19:08-00:00 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-12 wd2: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99
     + Panchang at sunrise (06:44): Shukla Chaturthi, Shatabhisha, Vyatipata yoga, Vishti karana.
@@ -1132,15 +1132,15 @@
     ! Vishti (Bhadra) karana 00:00–12:59: no auspicious work in that time.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-00:02 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    00:02-09:35 poor Vishti (Bhadra) + Vyatipata or Vaidhriti | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:35-11:00 poor Yamaganda + Vishti (Bhadra) + Vyatipata or Vaidhriti | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    11:00-12:26 poor Vishti (Bhadra) + Vyatipata or Vaidhriti | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:26-12:59 poor Gulika Kalam + Vishti (Bhadra) + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:59-13:51 poor Gulika Kalam + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:51-15:16 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:16-16:42 poor Rahu Kalam + Vyatipata or Vaidhriti | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:42-19:27 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-00:02 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    00:02-09:35 poor Vishti (Bhadra) + Vyatipata or Vaidhriti | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    09:35-11:00 poor Yamaganda + Vishti (Bhadra) + Vyatipata or Vaidhriti | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:00-12:26 poor Vishti (Bhadra) + Vyatipata or Vaidhriti | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    12:26-12:59 poor Gulika Kalam + Vishti (Bhadra) + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:59-13:51 poor Gulika Kalam + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    13:51-15:16 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    15:16-16:42 poor Rahu Kalam + Vyatipata or Vaidhriti | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:42-19:27 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
     19:27-19:42 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     19:42-21:16 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
     21:16-22:51 poor Udveg choghadiya (anxiety), night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
@@ -1162,10 +1162,10 @@
     03:35-05:10 poor Rog choghadiya (illness), Tuesday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     05:10-06:44 poor Kaal choghadiya (loss), Tuesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     06:44-08:10 fair Labh choghadiya (gain) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    08:10-09:35 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:10-09:35 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:35-11:01 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    11:01-12:26 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:26-13:51 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:01-12:26 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:26-13:51 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:51-15:17 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     15:17-16:42 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     16:42-18:08 fair Labh choghadiya (gain) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
@@ -1189,13 +1189,13 @@
     02:01-03:35 poor Kaal choghadiya (loss), Wednesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     03:35-05:10 good Labh choghadiya (gain), Wednesday's night | gain, good for business and study | A period of gain: good for business, buying and study.
     05:10-06:45 poor Udveg choghadiya (anxiety), Wednesday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    06:45-08:10 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:45-08:10 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:10-09:35 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    09:35-11:01 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:35-11:01 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:01-12:04 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     12:04-12:49 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:49-13:52 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
-    13:52-15:17 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:52-15:17 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:17-16:43 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     16:43-18:08 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     18:08-19:43 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
@@ -1219,15 +1219,15 @@
     03:36-05:10 good Shubh choghadiya (auspicious), Thursday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     05:10-06:45 good Amrit choghadiya (nectar), Thursday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     06:45-08:10 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    08:10-09:36 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:10-09:36 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:36-11:01 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    11:01-12:27 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:01-12:27 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:27-12:50 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:50-13:52 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     13:52-15:18 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    15:18-15:44 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:44-16:43 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:43-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:18-15:44 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:44-16:43 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:43-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-16 wd6: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99 best 12:04–12:50, taking in Abhijit muhurta, clear of Rahu Kalam 09:36–11:02
     + Panchang at sunrise (06:45): Shukla Ashtami, Ashwini, Siddha yoga, Bava karana.
@@ -1238,17 +1238,17 @@
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (12th from your Moon).
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-03:34 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-03:34 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     03:34-03:36 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     03:36-05:10 fair Chal choghadiya (moving), Friday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     05:10-06:45 poor Rog choghadiya (illness), Friday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    06:45-08:10 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:45-08:10 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:10-09:36 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    09:36-11:02 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:36-11:02 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:02-12:04 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     12:04-12:50 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:50-13:53 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    13:53-15:18 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:53-15:18 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:18-16:44 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:44-18:09 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:09-19:44 fair Labh choghadiya (gain), night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
@@ -1274,11 +1274,11 @@
     09:36-11:02 fair Labh choghadiya (gain) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     11:02-12:05 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:05-12:27 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    12:27-13:53 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:27-13:53 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:53-13:57 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     13:57-15:19 fair Shubh choghadiya (auspicious) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    15:19-16:44 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:44-18:10 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:19-16:44 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:44-18:10 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:10-19:44 fair Shubh choghadiya (auspicious), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     19:44-21:19 fair Amrit choghadiya (nectar), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:19-22:53 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -1300,18 +1300,18 @@
     03:36-05:11 poor Udveg choghadiya (anxiety), Sunday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     05:11-06:45 good Shubh choghadiya (auspicious), Sunday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     06:45-08:11 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    08:11-09:36 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:11-09:36 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:36-11:02 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    11:02-12:28 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:02-12:28 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:28-12:51 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:51-13:53 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:53-15:19 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:53-15:19 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:19-16:45 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     16:45-18:10 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     18:10-19:45 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     19:45-21:19 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     21:19-22:43 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    22:43-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    22:43-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-19 wd2: Good score 5 (agree 1, against 0)
   [vedic] Good 5 best 11:02–12:28, clear of Rahu Kalam 15:20–16:45 and Bhadra
     + Panchang at sunrise (06:45): Shukla Ekadashi, Rohini, Shukla yoga, Vishti karana.
@@ -1324,14 +1324,14 @@
     ! Vishti (Bhadra) karana 00:00–09:19: no auspicious work in that time.
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-09:19 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-09:19 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     09:19-09:37 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    09:37-11:02 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:37-11:02 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:02-12:05 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     12:05-12:28 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:28-13:54 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:28-13:54 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:54-15:20 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    15:20-16:45 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:20-16:45 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:45-18:11 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     18:11-19:45 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     19:45-21:20 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -1353,10 +1353,10 @@
     03:37-05:11 poor Rog choghadiya (illness), Tuesday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     05:11-06:45 poor Kaal choghadiya (loss), Tuesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     06:45-08:11 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
-    08:11-09:37 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:11-09:37 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:37-11:03 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    11:03-12:28 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:28-13:54 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:03-12:28 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:28-13:54 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:54-15:20 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     15:20-16:46 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     16:46-17:47 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -1365,7 +1365,7 @@
     19:46-21:20 fair Shubh choghadiya (auspicious), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:20-22:54 fair Amrit choghadiya (nectar), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     22:54-23:53 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    23:53-00:00 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
+    23:53-00:00 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-21 wd4: Avoid score -99 (agree 0, against 1)
   [vedic] Avoid -99
     + Panchang at sunrise (06:45): Shukla Chaturdashi, Ardra, Vaidhriti yoga, Garaja karana.
@@ -1376,18 +1376,18 @@
     ! Vaidhriti yoga: one of the two great evil yogas (Mahapata), never used for muhurta.
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-06:45 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:45-08:11 poor Yamaganda + Vyatipata or Vaidhriti | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:11-09:37 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:37-11:03 poor Gulika Kalam + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    11:03-13:55 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:55-15:20 poor Rahu Kalam + Vyatipata or Vaidhriti | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:20-19:38 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-06:45 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    06:45-08:11 poor Yamaganda + Vyatipata or Vaidhriti | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:11-09:37 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    09:37-11:03 poor Gulika Kalam + Vyatipata or Vaidhriti | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:03-13:55 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
+    13:55-15:20 poor Rahu Kalam + Vyatipata or Vaidhriti | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:20-19:38 poor Vyatipata or Vaidhriti | a Mahapata yoga: never used for muhurta | A bad period every Indian almanac marks: don’t start anything important now.
     19:38-19:46 fair Amrit choghadiya (nectar), night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     19:46-21:20 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     21:20-22:55 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     22:55-23:00 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-22 wd5: Excellent score 6 (agree 1, against 0)
   [vedic] Excellent 6 best 09:37–11:03, clear of Rahu Kalam 11:03–12:29 and Bhadra
     + Panchang at sunrise (06:45): Shukla Purnima, Punarvasu, Vishkambha yoga, Vishti karana.
@@ -1400,15 +1400,15 @@
     ! Vishkambha yoga at sunrise: counted inauspicious.
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-08:11 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:11-09:08 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:08-09:37 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-08:11 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    08:11-09:08 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:08-09:37 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:37-11:03 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    11:03-12:29 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:03-12:29 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:29-12:52 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:52-13:55 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     13:55-15:21 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    15:21-16:47 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:21-16:47 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:47-18:13 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     18:13-19:47 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     19:47-21:21 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
@@ -1428,14 +1428,14 @@
     02:03-03:37 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     03:37-05:11 fair Chal choghadiya (moving), Friday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     05:11-06:45 poor Rog choghadiya (illness), Friday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    06:45-08:11 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:45-08:11 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:11-09:01 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     09:01-09:37 fair Shubh choghadiya (auspicious) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    09:37-11:03 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:37-11:03 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:03-12:06 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     12:06-12:52 fair Abhijit muhurta | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:52-13:55 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    13:55-15:21 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:55-15:21 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:21-16:47 fair Amrit choghadiya (nectar) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:47-18:13 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:13-19:47 fair Labh choghadiya (gain), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
@@ -1461,15 +1461,15 @@
     09:37-11:03 fair Labh choghadiya (gain) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     11:03-12:07 fair Amrit choghadiya (nectar) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:07-12:29 fair Abhijit muhurta | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    12:29-13:56 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:29-13:56 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:56-15:22 fair Shubh choghadiya (auspicious) | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    15:22-16:48 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:48-18:14 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:22-16:48 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:48-18:14 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:14-19:48 fair Shubh choghadiya (auspicious), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     19:48-21:22 fair Amrit choghadiya (nectar), night | a good period, but the Moon is in a fierce or sharp nakshatra | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:22-22:56 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     22:56-23:00 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    23:00-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 2027-01-25 wd1: Fair score 0.5 (agree 0, against 0)
   [vedic] Fair 0.5
     + Panchang at sunrise (06:45): Krishna Tritiya, Purva Phalguni, Shobhana yoga, Vishti karana.
@@ -1481,14 +1481,14 @@
     ! Vishti (Bhadra) karana 00:00–09:41: no auspicious work in that time.
     ! Chandra Bala: weak Moon (4th from your Moon).
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
-    00:00-08:11 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:11-09:38 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:38-09:41 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    00:00-08:11 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    08:11-09:38 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    09:38-09:41 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     09:41-11:04 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    11:04-12:30 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:04-12:30 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:30-12:53 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:53-13:56 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    13:56-15:22 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:56-15:22 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:22-16:48 fair Labh choghadiya (gain) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:48-18:14 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     18:14-19:48 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -1513,12 +1513,12 @@
     05:11-06:45 fair Chal choghadiya (moving), Monday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     06:45-08:12 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     08:12-09:38 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    09:38-11:04 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:38-11:04 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:04-12:07 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     12:07-12:30 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:30-13:56 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:30-13:56 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:56-15:22 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    15:22-16:48 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:22-16:48 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:48-18:15 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     18:15-19:48 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     19:48-21:22 good Labh choghadiya (gain), night | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -1538,10 +1538,10 @@
     03:38-05:11 poor Rog choghadiya (illness), Tuesday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     05:11-06:45 poor Kaal choghadiya (loss), Tuesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     06:45-08:12 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
-    08:12-09:38 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:12-09:38 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:38-11:04 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
-    11:04-12:30 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    12:30-13:56 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:04-12:30 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    12:30-13:56 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:56-15:23 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     15:23-16:49 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     16:49-18:15 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
@@ -1564,13 +1564,13 @@
     02:04-03:38 poor Kaal choghadiya (loss), Wednesday's night | loss: avoided for new work | A period of loss: avoid new starts and spending.
     03:38-05:11 good Labh choghadiya (gain), Wednesday's night | gain, good for business and study | A period of gain: good for business, buying and study.
     05:11-05:24 poor Udveg choghadiya (anxiety), Wednesday's night | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-    05:24-06:45 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    06:45-08:12 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    08:12-09:38 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    09:38-11:04 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    11:04-13:57 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
-    13:57-15:23 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    15:23-17:22 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    05:24-06:45 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    06:45-08:12 poor Yamaganda + Vishti (Bhadra) | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    08:12-09:38 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    09:38-11:04 poor Gulika Kalam + Vishti (Bhadra) | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    11:04-13:57 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
+    13:57-15:23 poor Rahu Kalam + Vishti (Bhadra) | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    15:23-17:22 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
     17:22-18:16 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     18:16-19:49 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
     19:49-21:23 fair Chal choghadiya (moving), night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
@@ -1592,13 +1592,13 @@
     03:38-05:11 good Shubh choghadiya (auspicious), Thursday's night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     05:11-06:45 good Amrit choghadiya (nectar), Thursday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     06:45-08:11 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    08:11-09:38 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    08:11-09:38 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     09:38-11:04 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
-    11:04-12:31 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    11:04-12:31 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     12:31-12:54 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
     12:54-13:57 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     13:57-15:23 poor Rog choghadiya (illness) | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    15:23-16:50 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:23-16:50 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     16:50-18:16 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     18:16-19:50 poor Rog choghadiya (illness), night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
     19:50-21:23 poor Kaal choghadiya (loss), night | loss: avoided for new work | A period of loss: avoid new starts and spending.
@@ -1620,13 +1620,13 @@
     02:04-03:38 good Amrit choghadiya (nectar), Friday's night | the best choghadiya, good for all work | The best kind of period: good for everything.
     03:38-05:11 fair Chal choghadiya (moving), Friday's night | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
     05:11-06:45 poor Rog choghadiya (illness), Friday's night | illness: avoided for new work | A period of illness: avoid new starts, and treatment that can wait.
-    06:45-08:11 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    06:45-08:11 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
     08:11-09:38 fair Shubh choghadiya (auspicious) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
-    09:38-11:04 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    09:38-11:04 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     11:04-12:08 poor Udveg choghadiya (anxiety) | anxiety: avoided for new work | A period of unease: avoid new starts, though dealings with government can go ahead.
     12:08-12:54 fair Abhijit muhurta | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     12:54-13:57 fair Chal choghadiya (moving) | moving: neutral, best for travel | A moving period: good for travel; so-so for other things.
-    13:57-15:24 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    13:57-15:24 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     15:24-16:50 fair Amrit choghadiya (nectar) | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     16:50-18:16 poor Kaal choghadiya (loss) | loss: avoided for new work | A period of loss: avoid new starts and spending.
     18:16-19:50 fair Labh choghadiya (gain), night | a good period, but in a Rikta (empty) tithi | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
@@ -1651,13 +1651,13 @@
     09:38-11:04 good Labh choghadiya (gain) | gain, good for business and study | A period of gain: good for business, buying and study.
     11:04-12:08 good Amrit choghadiya (nectar) | the best choghadiya, good for all work | The best kind of period: good for everything.
     12:08-12:31 good Abhijit muhurta | the victorious midday muhurta, good for any start | The winning hour around local noon: good for starting almost anything.
-    12:31-13:57 poor Yamaganda | Yama's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    12:31-13:57 poor Yamaganda | Yama's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     13:57-15:24 good Shubh choghadiya (auspicious) | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
-    15:24-16:50 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Hindu almanac marks: don’t start anything important now.
-    16:50-18:17 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
+    15:24-16:50 poor Gulika Kalam | Gulika's period (Saturn's son): avoided for new starts | A bad period every Indian almanac marks: don’t start anything important now.
+    16:50-18:17 poor Rahu Kalam | Rahu's period: no new starts | A bad period every Indian almanac marks: don’t start anything important now.
     18:17-19:50 good Shubh choghadiya (auspicious), night | auspicious, good for ceremonies and starts | A lucky period: good for weddings, ceremonies and starting good work.
     19:50-21:04 good Amrit choghadiya (nectar), night | the best choghadiya, good for all work | The best kind of period: good for everything.
-    21:04-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
+    21:04-00:00 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Indian almanac marks: don’t start anything important now.
 
 ==================== any, en, daytime only false: ranked ====================
 

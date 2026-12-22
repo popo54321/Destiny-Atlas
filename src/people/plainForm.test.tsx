@@ -51,7 +51,9 @@ function isBare({ tag, text }: Bit): boolean {
 
 /** The help paragraphs under "What is this?" may name a term after explaining it; only their summary line is checked. */
 function formBits(html: string): Bit[] {
-  const noDetails = html.replace(/<details[^>]*>\s*(<summary>[\s\S]*?<\/summary>)[\s\S]*?<\/details>/g, '$1')
+  // The fold over the birth-time choices is opened first: what is inside it is still checked.
+  const unfolded = html.replace(/<details class="fold time-fold">([\s\S]*)<\/details>/, (_m, inside: string) => inside.replace(/<\/?summary[^>]*>/, '').replace('</summary>', ''))
+  const noDetails = unfolded.replace(/<details[^>]*>\s*(<summary>[\s\S]*?<\/summary>)[\s\S]*?<\/details>/g, '$1')
   return mainText(noDetails)
 }
 
@@ -117,5 +119,34 @@ describe('Birth details in plain words', () => {
       expect(n.solar?.term).toMatch(SCRIPT)
     }
     expect(timeNotes({ ...DEFAULT_FORM, date: '1994-04-15', time: '03:00' }, 'next-day', 'en').thai?.text).toMatch(/Thursday by 06:00.*Friday by midnight/)
+  })
+
+  describe('the closed fold over the birth-time choices (J47)', () => {
+    const note = (form: Partial<typeof DEFAULT_FORM>) => {
+      const f = { ...DEFAULT_FORM, ...form }
+      const html = inLang('en', () => renderToString(<ChartForm value={f} onChange={() => {}} timeNotes={timeNotes(f, f.ziHourRule, 'en')} />)).replace(/<!-- -->/g, '')
+      expect(html).toMatch(/<details class="fold time-fold">/)
+      return /<details class="fold time-fold">.*?<span class="fold-note">(.*?)<\/summary>/s.exec(html)![1].replace(/<[^>]+>/g, '')
+    }
+    it('says most people can skip it when nothing depends on it', () => {
+      expect(note({ time: '12:00' })).toBe('Most people can skip this')
+      expect(note({ timeUnknown: true })).toBe('Most people can skip this')
+    })
+    it('says so when a choice would change this birth’s reading', () => {
+      for (const time of ['11:05', '23:30', '03:00']) expect(note({ time })).toMatch(/^Worth a look/)
+    })
+    it('names what a saved person has changed', () => {
+      expect(note({ useTrueSolarTime: true, artTime: { sajuSolar: 'on', thaiDayStart: 'sunrise' } })).toBe('Changed: counted by the sun · Korean Saju is set on its own · the Thai day starts at sunrise')
+      expect(note({ ziHourRule: 'same-day', artTime: { ziweiZi: 'next-day', thaiDayStart: 'midnight' } })).toBe('Changed: births after 23:00 stay on the same day · Zi Wei is set on its own · the Thai day starts at midnight')
+      // The arts' own starting values, saved as they are, are no change.
+      expect(note({ artTime: { sajuSolar: 'bazi', thaiDayStart: 'six' } })).toBe('Most people can skip this')
+    })
+  })
+
+  it('says how Korean Saju starts, and how to get the way usual in Korea', () => {
+    const html = inLang('en', () => renderToString(<ChartForm value={DEFAULT_FORM} onChange={() => {}} />)).replace(/<!-- -->/g, '')
+    expect(html).toContain('Korean Saju now counts the birth time by the clock')
+    expect(html).toContain('That is not this art’s usual way, which is to count by the sun')
+    expect(html).toContain('Those start with the clock, so Korean Saju does too')
   })
 })

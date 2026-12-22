@@ -33,6 +33,17 @@ export interface FormWords {
   summerTimeDaylightSaving: string
   birthTimeRules: string
   rulesHelp: string
+  /** Beside the closed fold, when nothing is changed and nothing depends on it. */
+  mostCanSkip: string
+  /** Beside the closed fold, when a choice gives this birth a different reading. */
+  worthALook: string
+  /** Beside the closed fold, before the list of choices this person has changed. */
+  changedLead: string
+  changedSun: string
+  changedLate: string
+  changedOwn: (art: string) => string
+  changedThaiSunrise: string
+  changedThaiMidnight: string
   countByTheSun: string
   movesTheBirthTime: string
   trueSolarTime: string

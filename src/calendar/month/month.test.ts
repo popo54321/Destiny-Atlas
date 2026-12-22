@@ -4,7 +4,8 @@ vi.hoisted(() => {
   // The Moon's phase is worked out for the device's day; Bangkok's, as for Po.
   ;(globalThis as unknown as { process: { env: Record<string, string | undefined> } }).process.env.TZ = 'Asia/Bangkok'
 })
-import { chineseDay, gridKey, tradMonth, DATE_CULTURES } from './dates.ts'
+import { chineseDay } from '../../core/lunisolar/chineseDate.ts'
+import { gridKey, tradMonth, DATE_CULTURES } from './dates.ts'
 import { festivalCultures, monthFestivals, shortName } from './festivals.ts'
 import { festivalDates } from '../../sections/festivals/dates.ts'
 import { isoOf } from '../../core/time/index.ts'
@@ -29,15 +30,18 @@ describe('traditional dates, December 2026', () => {
     expect(day('thai', 'en', 2026, 12, 17)).toMatchObject({ label: 'Holy day', mark: 'key' })
   })
 
-  it('Chinese: the lunar day, the month on 初一, and 初一, 十五 and the solar terms marked', () => {
-    expect(day('chinese', 'en', 2026, 12, 13).short).toBe('初五')
+  it('Chinese: the lunar month and day in numbers, and 初一, 十五 and the solar terms marked', () => {
+    expect(day('chinese', 'en', 2026, 12, 13).short).toBe('11.5')
     expect(day('chinese', 'en', 2026, 12, 13).full).toEqual({ text: 'Day 5 of the 11th month, Chinese lunar calendar', term: '冬月初五' })
     expect(day('chinese', 'th', 2026, 12, 13).full.text).toBe('วันที่ 5 เดือน 11 ตามปฏิทินจีน')
-    expect(day('chinese', 'en', 2026, 12, 9)).toMatchObject({ short: '冬月', mark: 'key' })
-    expect(day('chinese', 'en', 2026, 12, 23)).toMatchObject({ short: '十五', mark: 'key' })
+    expect(day('chinese', 'en', 2026, 12, 9)).toMatchObject({ short: '11.1', mark: 'key' })
+    expect(day('chinese', 'en', 2026, 12, 23)).toMatchObject({ short: '11.15', mark: 'key' })
     expect(day('chinese', 'en', 2026, 12, 22)).toMatchObject({ label: 'Winter Solstice', mark: 'key' })
     expect(day('chinese', 'th', 2026, 12, 22).label).toBe('เหมายัน')
     expect(day('chinese', 'en', 2026, 12, 14).mark).toBeUndefined()
+    // An extra month says so in words: 闰六月 of 2025.
+    expect(day('chinese', 'en', 2025, 7, 25).short).toBe('leap 6.1')
+    expect(day('korean', 'th', 2025, 7, 25).short).toBe('แทรก 6.1')
   })
 
   it('reads Chinese day numbers', () => {
@@ -75,10 +79,10 @@ describe('traditional dates, December 2026', () => {
     expect(gridKey('chinese', tradMonth('chinese', 2026, 12, 'en'), 'en')).toBeNull()
   })
 
-  it('Hindu: the lunar day at sunrise, with Ekadashi, full moon and new moon marked', () => {
+  it('Indian: the lunar day at sunrise, with Ekadashi, full moon and new moon marked', () => {
     expect(day('indian', 'en', 2026, 12, 14).short).toBe('waxing 5')
     expect(day('indian', 'th', 2026, 12, 14).short).toBe('ขึ้น 5')
-    expect(day('indian', 'en', 2026, 12, 14).full).toEqual({ text: 'Day 5 of the waxing moon, in the Hindu month of Margashirsha', term: 'Shukla Panchami' })
+    expect(day('indian', 'en', 2026, 12, 14).full).toEqual({ text: 'Day 5 of the waxing moon, in the Indian month of Margashirsha', term: 'Shukla Panchami' })
     expect(day('indian', 'en', 2026, 12, 20)).toMatchObject({ label: 'Ekadashi', mark: 'key' })
     expect(day('indian', 'en', 2026, 12, 24)).toMatchObject({ short: 'waxing 15', label: 'Full moon' })
     expect(day('indian', 'th', 2026, 12, 8).label).toBe('เดือนดับ')

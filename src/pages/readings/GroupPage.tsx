@@ -9,6 +9,7 @@ import { useLang, pick } from '../../i18n/lang.ts'
 import { useNameEntry } from '../../arts/personData.ts'
 import { systemText } from '../../systems/systems.ts'
 import { GROUP_THEME, groupThemeStyle, themeStyle } from '../../systems/themes.ts'
+import { groupHeadId } from '../../reading/headIds.ts'
 import TogetherCard from './TogetherCard.tsx'
 import { readTogether } from '../../systems/together.ts'
 import type { ArtId } from '../../arts/types.ts'
@@ -32,6 +33,7 @@ export default function GroupPage({
   only,
   extra,
   bare,
+  elements,
 }: {
   group: GroupInfo
   chart: ChartResult
@@ -46,6 +48,8 @@ export default function GroupPage({
   extra?: readonly ArtId[]
   /** Leave out the culture's header and the card of main results. */
   bare?: boolean
+  /** What to do with your elements: under the card that names them, for the culture that has Bazi. */
+  elements?: ReactNode
 }) {
   const [lang] = useLang()
   const g = groupText(group, lang)
@@ -98,7 +102,7 @@ export default function GroupPage({
   return (
     <div className="group-page">
       {!bare && (
-        <header className="card group-head art-theme" style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
+        <header id={groupHeadId(group.id)} tabIndex={-1} className="card group-head art-theme" style={groupThemeStyle(group.id)} data-art={GROUP_THEME[group.id]}>
           <h2>
             {pick(W).tradition(g.name)} {group.native !== group.name && <span className="native">{group.native}</span>}
           </h2>
@@ -110,6 +114,7 @@ export default function GroupPage({
       )}
 
       {together && <TogetherCard group={g} together={notes ? together : { ...together, notes: [] }} onJump={(id) => jump(id as ArtId)} />}
+      {arts.includes('bazi') && elements}
 
       {arts.map((id) => {
         const s = systemText(id, lang)

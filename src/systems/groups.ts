@@ -62,7 +62,7 @@ export const GROUPS: GroupInfo[] = [
     native: 'भारत',
     arts: artsOf('indian'),
     origin:
-      'Vedic astrology (ज्योतिष, Jyotish, "science of light") is one of six studies that go with the Vedas, India’s oldest scriptures. It measures the planets against the stars, gives the Moon and the 27 star groups it passes through (nakshatra) pride of place, and divides life into chapters ruled by planets (dasha). Thai astrology is its close cousin.',
+      'Indian astrology (ज्योतिष, Jyotish, often called Vedic astrology in English, "science of light") is one of six studies that go with the Vedas, India’s oldest scriptures. It measures the planets against the stars, gives the Moon and the 27 star groups it passes through (nakshatra) pride of place, and divides life into chapters ruled by planets (dasha). Thai astrology is its close cousin.',
   },
   {
     id: 'western',

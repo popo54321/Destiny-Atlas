@@ -2,6 +2,7 @@
 // for the person and what to do, in everyday English and Thai. The arts' own
 // terms stay as small grey notes beside these words.
 import type { Grade, SlotRating, TimeSlot } from '../../calendar/gooddays/types.ts'
+import { splitTerm } from '../../calendar/gooddays/term.ts'
 import { tr, type Tr } from '../../i18n/lang.ts'
 
 /**
@@ -68,17 +69,19 @@ export const HOUR_ADVICE: Record<SlotRating, Tr> = {
  * An art's best time split into the clock times, which lead, and the art's
  * reasons, which become a small note. "19:00–21:00 (壬戌 hour: Yellow Path
  * hour (金匮))" gives "19:00–21:00" and "壬戌 hour: Yellow Path hour (金匮)".
+ * An art's term after the plain words (term.ts) ends the note.
  * Several best times are joined by "; " (English) or " · " (Thai).
  */
 export function splitBest(best: string): { times: string; detail: string } {
-  const parts = best.split(/; | · /)
+  const { text, term } = splitTerm(best)
+  const parts = text.split(/; | · /)
   const times: string[] = []
   const detail: string[] = []
   for (const p of parts) {
     const m = /^(\d\d:\d\d–\d\d:\d\d)(.*)$/.exec(p)
     if (m) {
       times.push(m[1])
-      const rest = m[2].replace(/^,?\s*/, '').replace(/^\((.*)\)$/, '$1').trim()
+      const rest = m[2].replace(/^[,:]?\s*/, '').replace(/^\((.*)\)$/, '$1').trim()
       if (rest) detail.push(rest)
       continue
     }
@@ -88,21 +91,22 @@ export function splitBest(best: string): { times: string; detail: string } {
       detail.push(p.slice(open + 2, -1))
     } else times.push(p)
   }
-  return { times: times.join(', '), detail: detail.join(' · ') }
+  return { times: times.join(', '), detail: [...new Set(detail), term].filter(Boolean).join(' · ') }
 }
 
 /**
  * The plain words for a slot and the art's term beside them. A slot with its
  * own "good for" words leads with them and keeps its label as the term; the
- * combined bar's labels ("5 of 8 arts good, 1 poor") are already plain.
+ * combined bar's labels ("5 of 8 arts say good, 1 say it needs care") are already plain.
  */
 export function slotWords(s: TimeSlot, plainLabel = false): { lead: string; term?: string } {
   if (plainLabel) return { lead: s.label }
+  const { text, term } = splitTerm(s.label)
   if (s.use) {
     const u = plainUse(tr(s.use))
-    return { lead: u.text, term: [s.label, ...u.terms].filter(Boolean).join(' · ') || undefined }
+    return { lead: u.text, term: [text, term, ...u.terms].filter(Boolean).join(' · ') || undefined }
   }
-  return { lead: tr(HOUR_ADVICE[s.rating]), term: s.label || undefined }
+  return { lead: tr(HOUR_ADVICE[s.rating]), term: [text, term].filter(Boolean).join(' · ') || undefined }
 }
 
 /** Characters of the scripts the arts' own terms are written in (Chinese, Japanese, Korean, Devanagari). */

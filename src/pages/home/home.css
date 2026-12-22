@@ -21,6 +21,8 @@
 .moo-grade.excellent, .moo-grade.good { background: var(--moo-gold); color: #4a3405; box-shadow: 0 0 0 2px #e0a82e inset; }
 .moo-grade.fair { background: var(--moo-pink); color: #5a1d36; }
 .moo-grade.avoid { background: #fbe0da; color: #8a2219; }
+/* The day's own verdict stands out when it is a warning; the arts' answers under it stay soft. */
+.yd-head .moo-grade.avoid { background: var(--fire); color: #fff; }
 .moo-hero-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
 .moo-hero-actions .btn { font-size: 1.02rem; }
 @media (max-width: 560px) {
@@ -33,6 +35,8 @@
 .moo-fun { color: var(--muted); font-style: italic; text-align: center; }
 .moo-home > .moo-fun, .moo-home > .get-app-link { justify-self: center; }
 .moo-home > .install, .moo-home > .install-note { text-align: center; }
+.moo-home > .install > .muted { display: block; margin-top: 0.5rem; }
+.moo-home > .get-app-link { min-height: 2.75rem; padding: 0.6rem 0; }
 .moo-h { margin-top: 0.6rem; }
 
 /* No row on this page may leave a hole: the last row of cards or links grows to the full width,

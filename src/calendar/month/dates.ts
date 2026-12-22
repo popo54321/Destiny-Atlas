@@ -8,6 +8,7 @@
 //   (dayInfo in Nine Star Ki's almanac.ts, the one source for every page);
 // - Hindu: the lunar day at sunrise in Bangkok (panchangMonth), with Ekadashi on the Festivals section's day;
 // - Western: the Moon's phase, worked out with astronomy-engine in the device's time zone.
+import { chineseDay, chineseMonth } from '../../core/lunisolar/chineseDate.ts'
 import type { CultureId } from '../../arts/ids.ts'
 import { thaiMonth } from '../../arts/thai/thaiDays.ts'
 import { getCalendar } from '../../core/almanac/index.ts'
@@ -35,7 +36,7 @@ export interface Said {
 
 export interface TradDay {
   iso: string
-  /** The short date in the day's cell (๕ค่ำ, 初五, 11.5, 大安, Shukla 5, a moon). */
+  /** The short date in the day's cell (๕ค่ำ, 11.5, 大安, Shukla 5, a moon). */
   short: string
   /** A word under the short date saying what it means, where the short date is a sign most readers can't read (大安). */
   word?: string
@@ -57,7 +58,6 @@ export interface TradDay {
 export const DATE_CULTURES: readonly CultureId[] = ['chinese', 'japanese', 'korean', 'thai', 'indian', 'western']
 
 /** The Chinese month names lunar-typescript gives, by number. */
-const CN_MONTHS = ['正', '二', '三', '四', '五', '六', '七', '八', '九', '十', '冬', '腊']
 
 function thai(year: number, month: number, lang: Lang): TradDay[] {
   if (year < 1890 || year > 2235) return []
@@ -80,7 +80,7 @@ function thai(year: number, month: number, lang: Lang): TradDay[] {
 function chinese(year: number, month: number, lang: Lang): TradDay[] {
   const w = MONTH_GRID_WORDS[lang]
   return getCalendar(year, { utcOffset: 8, month }).map((d) => {
-    const m = CN_MONTHS.indexOf(d.lunar.month) + 1
+    const m = chineseMonth(d.lunar.month)
     const day = d.lunar.day
     const monthName = `${d.lunar.leap ? '闰' : ''}${d.lunar.month}月`
     const n = ['初一', '十五'].indexOf(day)
@@ -91,24 +91,13 @@ function chinese(year: number, month: number, lang: Lang): TradDay[] {
     for (const t of terms) notes.push({ text: w.season(t.name), term: t.zh })
     return {
       iso: d.date,
-      short: n === 0 ? monthName : day,
+      short: `${d.lunar.leap ? `${w.leapShort} ` : ''}${m}.${chineseDay(day)}`,
       full: { text: w.cnFull(m, chineseDay(day), d.lunar.leap), term: `${monthName}${day}` },
       mark: n >= 0 || terms.length ? 'key' : undefined,
       label: terms[0]?.name,
       notes,
     }
   })
-}
-
-/** 初五 → 5, 廿三 → 23. */
-export function chineseDay(day: string): number {
-  const digit = (c: string) => '一二三四五六七八九十'.indexOf(c) + 1
-  if (day.startsWith('初')) return digit(day[1])
-  if (day === '二十') return 20
-  if (day === '三十') return 30
-  if (day.startsWith('十')) return 10 + digit(day[1])
-  if (day.startsWith('廿')) return 20 + digit(day[1])
-  return digit(day[0])
 }
 
 function korean(year: number, month: number, lang: Lang): TradDay[] {
@@ -124,7 +113,7 @@ function korean(year: number, month: number, lang: Lang): TradDay[] {
     const leap = l.leap ? '윤' : ''
     return {
       iso: isoOf(d.date),
-      short: `${leap}${l.month}.${l.day}`,
+      short: `${l.leap ? `${w.leapShort} ` : ''}${l.month}.${l.day}`,
       full: { text: w.koFull(l.month, l.day, l.leap), term: `음력 ${leap}${l.month}월 ${l.day}일` },
       mark: holidays.length || l.day === 1 || l.day === 15 ? 'key' : undefined,
       label: (day ? name(day.ko, day.en) : d.terms[0] && (lang === 'th' ? (TERM_TH[d.terms[0].ko] ?? d.terms[0].en) : d.terms[0].en))?.split(/,| \(/)[0],

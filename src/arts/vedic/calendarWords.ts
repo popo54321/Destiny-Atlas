@@ -4,7 +4,7 @@ import { TH } from './calendarWords.th.ts'
 import { yearIn } from '../../i18n/years.ts'
 
 const EN: VedicCalendarWords = {
-  hinduCalendarPanchang: 'Hindu calendar पञ्चाङ्ग · Panchang',
+  hinduCalendarPanchang: 'Indian calendar पञ्चाङ्ग · Panchang',
   year: 'Year',
   month: 'Month',
   place: 'Place',
