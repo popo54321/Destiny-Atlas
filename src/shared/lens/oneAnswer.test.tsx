@@ -124,6 +124,8 @@ describe('other arts stay out', () => {
   it('Today’s colours are only the chosen art’s, and say so when it has none', () => {
     save('art:ziwei')
     const text = show(<TodayPage />)
+    // Zi Wei reads the day as a whole, so no hours are promised.
+    expect(text).not.toMatch(/good times? below|No good time is left/)
     expect(text).toContain('Zi Wei has no lucky colours here yet')
     expect(text).not.toContain('ทักษา')
   })

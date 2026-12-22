@@ -121,6 +121,7 @@ export function DayReading({ iso: day, head, wide = false }: { iso?: string; hea
           next={next}
           nowMinute={now.minute}
           goodStretches={goodStretches}
+          hasHours={together.length > 1}
           events={events}
           iso={iso}
           purpose={purpose}

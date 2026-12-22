@@ -16,6 +16,7 @@ const EN: CalendarPageWords = {
   yourDay: 'Your day',
   close: 'Close',
   datesFrom: 'Dates from:',
+  everyone: 'everyone',
   monthIntro: (n, s) => `Every day of the month for ${n}. Under each date, in small type, is ${s}. Tap a day to read it.`,
   legend: 'Green dot: a good day for you. Red dot: a hard day. Grey ring: some good, some bad. Green and red: the arts disagree.',
   dotsFrom: (a) => `The dots come from your ${a} reading, worked out as on the Today page.`,

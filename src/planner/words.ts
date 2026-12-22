@@ -29,7 +29,7 @@ const EN: PlannerWords = {
   title: (m, y) => `Your month: ${m} ${y}`,
   intro: (n) =>
     `Every day of the month for ${n}: what kind of day it is, what it brings you and what to do. Green days suit you and red days take more effort. The badge shows what all the traditions say about the day once it has been worked out.`,
-  noPerson: 'This month is read from your birth chart, so it needs your birth details first.',
+  noPerson: 'The dots are the same for everyone. A month of your own needs your birth details first.',
   enterBirthDetails: 'Enter birth details',
   prevMonth: 'Previous month',
   nextMonth: 'Next month',
