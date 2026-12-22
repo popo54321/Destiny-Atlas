@@ -55,6 +55,13 @@ Update this table in every pull request that belongs to the expansion.
   - Never explain the rule to users in a way that judges any religion.
   - **Use the older pagan day where there is one.** Po, the same day: "Something like Halloween where it have original pegan root you use the original one". So Halloween becomes Samhain, and Christmas becomes the midwinter feast (Yule, Saturnalia), told as the old custom without the Christian story. Do this only where a source shows the older day. Where the pagan root is a modern claim, as is often said of Easter and Valentine's Day, say so in the notes and leave the day out.
 - **Four more Thai rules are approved.** Po, the same day, "yes": ยามอุบากอง first, then couples by birth-year group, Isan วันจม and วันฟู, and นางสงกรานต์ (J66).
+- **Menu topics, Po's answers** (22 December 2026, all as recommended, J64):
+  - Lucky statues, stones and streets get their own heading in Places to pray, "จุดเสริมดวง" (lucky spots).
+  - Places to pray gets an "ask for anything" topic, ขอได้ทุกเรื่อง.
+  - The Persian poem's weekday colours: the colour table only, without the poem.
+  - The note on Germany's 88 and 18 stays, because Nazi groups use both as code.
+  - Festival colours go on the wallpaper page under their own heading.
+  - One reminder a year for a person's birthday year.
 - **Research only for now.** Po, the same day: "Actually keep doing the research since our previous task still running." Building starts when J54 is done (J47 was done the same day, #192).
 - **What happens after the research.** Po, the same day: "Just do your research first. After everything is done here we will split all research into job as usual and then started to clear all the job." So nothing from J57 to J65 is built until the research is finished and split into jobs on the board.
 - **Birth time is being fixed in another chat.** Po, the same day: "When we hit the birth time job then you can cross check to the new version again." It was merged the same day (J56 on the board, #195). Leave birth-time code alone here. When that job comes up, compare the new version with what the research found: summer time (`docs/world-2026/core/bazi.md` has the table of countries and years, `korean.md` and `ziwei-fengshui.md` have failing examples), the Korean way of counting the hour, and Thai years before พ.ศ. 2484 for January to March births.
