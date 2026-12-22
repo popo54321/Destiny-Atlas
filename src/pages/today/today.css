@@ -64,3 +64,5 @@ h2 .today-term, h3 .today-term, .gd-culture-name .today-term, .gd-art-head .toda
   .today-answer-col { position: sticky; top: 1rem; max-height: calc(100dvh - 2rem); overflow-y: auto; overscroll-behavior: contain; }
   .today-detail-col { min-width: 0; }
 }
+/* "Why this rating?" under each art: a finger-sized button. */
+.today-page .link-btn { min-height: 2.75rem; }
