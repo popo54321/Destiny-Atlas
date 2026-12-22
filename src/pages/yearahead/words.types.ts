@@ -18,8 +18,7 @@ export interface YearaheadPageWords {
   quietMonth: string
   /** Chosen arts with no months: the card's title, and the true reason for each. */
   notHereYet: string
-  why: { needsTime: (art: string) => string; fengshui: string; saju: string; other: (art: string) => string }
-  toLuckyHome: string
+  why: Record<'needsTime' | 'other', (art: string) => string>
   toReading: string
   starting: string
   artsToShow: string
@@ -33,10 +32,10 @@ export interface YearaheadPageWords {
   datesToNote: string
   howEachArtReads: string
   fengShui: string
-  isLeftOutIts: string
+  fengShuiParts: string
   ziWei: string
   isLeftOutBecause: string
-  numerologyAndThaiSay: string
+  notRatedArts: string
   /** Answer first (ROADMAP J18): the button that opens the choices, the panel's title and its close button. */
   adjust: string
   adjustTitle: string

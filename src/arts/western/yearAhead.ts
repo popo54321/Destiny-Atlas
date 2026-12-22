@@ -7,7 +7,7 @@ import { dateAtOffset, hhmm } from '../../core/time/index.ts'
 import { msOf, ymdOf } from '../../yearahead/dates.ts'
 import type { ArtMonth, YaEvent } from '../../yearahead/types.ts'
 import type { YaWords } from '../../yearahead/words.types.ts'
-import { returns, solarReturn, transits, type Aspect } from './western.ts'
+import { exactTransits, returns, solarReturn, transits, type Aspect } from './western.ts'
 import { retroPeriods } from './westernDays.ts'
 import type { DayTopic } from '../../core/agree/types.ts'
 
@@ -34,7 +34,7 @@ function aspectTone(a: Aspect): 'good' | 'hard' | 'mixed' {
 }
 
 /** The month's word: the slow planets touching the personal points at mid-month. */
-export function yearMonth(p: GdPerson, { mid: t }: { mid: number }, w: YaWords): ArtMonth | null {
+export function yearMonth(p: GdPerson, { year, month, mid: t }: { year: number; month: number; mid: number }, w: YaWords): ArtMonth | null {
   if (!p.western) return null
   const hits = transits(p.western, new Date(t))
     .filter((a) => SLOW.has(a.a) && PERSONAL.has(a.b))
@@ -44,11 +44,15 @@ export function yearMonth(p: GdPerson, { mid: t }: { mid: number }, w: YaWords):
   const tone: Tone = !hits.length ? 'neutral' : good > hard ? 'good' : hard > good ? 'hard' : 'mixed'
   const top = hits.slice(0, 3)
   const more = hits.length - top.length
+  // The days in this month when a named contact is exact, so the reader has a date and not only a month.
+  const from = msOf({ year, month, day: 1 }, 0)
+  const to = msOf(month === 12 ? { year: year + 1, month: 1, day: 1 } : { year, month: month + 1, day: 1 }, 0)
+  const exact = top.flatMap((h) => exactTransits(p.western!, h, from, to).map((d) => ymdOf(d.getTime()))).sort((a, b) => a.day - b.day).filter((d, i, all) => !i || d.day !== all[i - 1].day)
   return {
     art: 'western',
     tone,
     title: hits.length ? w.western.title(top) : w.western.noneTitle,
-    text: hits.length ? w.western.text(top, more) : w.western.noneText,
+    text: hits.length ? w.western.text(top, more, exact) : w.western.noneText,
     term: hits.length ? w.western.term(top, more) : w.western.noneTerm,
     topics: westernMonthTopics(hits.map((h) => ({ b: h.b, tone: aspectTone(h) }))),
   }

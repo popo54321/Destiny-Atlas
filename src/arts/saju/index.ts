@@ -10,7 +10,7 @@ import { sajuBase } from './base.ts'
 import { sajuExport } from './export.ts'
 import { koreanDay } from './goodDays.ts'
 import { sajuMatch } from './match.ts'
-import { yearEvents } from './yearAhead.ts'
+import { yearEvents, yearMonth } from './yearAhead.ts'
 import { sajuTopics } from './topics.ts'
 
 export const saju: ArtModule = {
@@ -20,7 +20,7 @@ export const saju: ArtModule = {
   match: { read: (a, b, purpose, { lang }) => sajuMatch(a, b, purpose, lang), skip: 'unread' },
   export: sajuExport,
   exportSize: { perDay: 210, profile: 2200 },
-  yearAhead: { keyDates: yearEvents },
+  yearAhead: { month: yearMonth, keyDates: yearEvents },
   topics: sajuTopics,
   article: { en: articleEn, th: articleTh },
 }

@@ -13,6 +13,7 @@ import { NUMEROLOGY_YA_EN } from '../arts/numerology/yearAheadWords.ts'
 import { THAI_YA_EN } from '../arts/thai/yearAheadWords.ts'
 import { VEDIC_YA_EN } from '../arts/vedic/yearAheadWords.ts'
 import { ZIWEI_YA_EN } from '../arts/ziwei/yearAheadWords.ts'
+import { FLYINGSTARS_YA_EN } from '../arts/flyingstars/yearAheadWords.ts'
 import { SAJU_YA_EN } from '../arts/saju/yearAheadWords.ts'
 import { TH } from './words.th.ts'
 import { andList as list } from '../core/text/index.ts'
@@ -35,20 +36,21 @@ export const EN: YaWords = {
   monthLabel: (y, m) => `${MONTHS[m - 1]} ${y}`,
   art: {
     bazi: { name: 'Bazi', how: 'compares each Chinese month with your birth chart (month pillars, 月柱)' },
-    vedic: { name: 'Hindu', how: 'follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha)' },
+    vedic: { name: 'Hindu', how: 'follows the chapter of life you are in and the shorter stretch inside it, each ruled by a planet (Vimshottari dasha), and where Jupiter and Saturn are now, counted from your Moon (gochar)' },
     western: { name: 'Western', how: 'watches the slow planets, Jupiter to Pluto, as they touch the main points of your birth chart (transits)' },
     ninestar: { name: 'Nine Star Ki', how: 'looks at which square of the month’s board your own star sits in' },
     ziwei: { name: 'Zi Wei', how: 'finds the part of your life each lunar month lights up, and counts its good days and days to take care (流月)' },
     numerology: { name: 'Numerology', how: 'works out a number for each month from your birth date (Personal Month)' },
-    thai: { name: 'Thai', how: 'looks for spells when the planets in the sky now set off your birth chart (ดาวจร)' },
-    saju: { name: 'Korean', how: 'marks the three careful years that come round every twelve years (삼재)' },
+    thai: { name: 'Thai', how: 'splits each year of your life into eight periods, one for each planet (อนุทักษา), and looks for days when the planets in the sky now set off your birth chart (ดาวจร)' },
+    saju: { name: 'Korean', how: 'compares each month and year with what balances your birth chart (월운, 세운), and marks the three careful years that come round every twelve (삼재)' },
+    flyingstars: { name: 'Feng shui', how: 'follows nine stars that change places in a home each month and each year (玄空飛星). It says which part of your home to use more and which to leave alone, for any home' },
   },
 
   bazi: BAZI_YA_EN,
   vedic: VEDIC_YA_EN,
   western: {
     title: (hits) => `Focus on your ${list([...new Set(hits.map((a) => WESTERN_WORDS.en.plainPoint[a.b]))])}`,
-    text: (hits, more) => `${hits.map((a) => WESTERN_WORDS.en.now.plainTransit(a)).join(' ')}${more > 0 ? ` Plus ${more} smaller ${more === 1 ? 'one' : 'ones'}.` : ''}`,
+    text: (hits, more, exact) => `${hits.map((a) => WESTERN_WORDS.en.now.plainTransit(a)).join(' ')}${more > 0 ? ` Plus ${more} smaller ${more === 1 ? 'one' : 'ones'}.` : ''}${exact.length ? ` You may feel it most around ${list(exact.map((d) => String(d.day)))} ${SHORT[exact[0].month - 1]}.` : ''}`,
     term: (hits, more) => `${cap(list(hits.map(hit)))}${more > 0 ? `, plus ${plural(more, 'lighter contact')}` : ''} (transits)`,
     noneTitle: 'A quiet month',
     noneText: 'Nothing big pushes on you from outside, so the month runs on your own steam.',
@@ -70,6 +72,7 @@ export const EN: YaWords = {
   ziwei: ZIWEI_YA_EN,
   numerology: NUMEROLOGY_YA_EN,
   saju: SAJU_YA_EN,
+  flyingstars: FLYINGSTARS_YA_EN,
   thai: THAI_YA_EN,
 }
 

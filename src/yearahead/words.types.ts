@@ -7,6 +7,7 @@ import type { NumerologyYaWords } from '../arts/numerology/yearAheadWords.ts'
 import type { ThaiYaWords } from '../arts/thai/yearAheadWords.ts'
 import type { VedicYaWords } from '../arts/vedic/yearAheadWords.ts'
 import type { ZiweiYaWords } from '../arts/ziwei/yearAheadWords.ts'
+import type { FlyingStarsYaWords } from '../arts/flyingstars/yearAheadWords.ts'
 import type { SajuYaWords } from '../arts/saju/yearAheadWords.ts'
 import type { ArtId } from '../arts/ids.ts'
 import type { BaziYaWords } from '../arts/bazi/yearAheadWords.ts'
@@ -31,7 +32,8 @@ export interface YaWords {
   vedic: VedicYaWords
   western: {
     title: (hits: Aspect[]) => string
-    text: (hits: Aspect[], more: number) => string
+    /** `exact` holds the days in the month when one of the contacts named is exact. */
+    text: (hits: Aspect[], more: number, exact: YMD[]) => string
     term: (hits: Aspect[], more: number) => string
     noneTitle: string
     noneText: string
@@ -51,5 +53,6 @@ export interface YaWords {
   ziwei: ZiweiYaWords
   numerology: NumerologyYaWords
   saju: SajuYaWords
+  flyingstars: FlyingStarsYaWords
   thai: ThaiYaWords
 }
