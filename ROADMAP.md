@@ -38,15 +38,15 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J14 | Check on a real phone | Po | Po's phone; best after J12 | Done (#152) |
 | J15 | Your year in plain words: month grid, element guide, Print my year | `main` | Nothing | Done (#125) |
 | J22 | One choice, one answer: Home, Today and every card agree, and only the chosen arts show | `main` | Nothing | Taken, 22 December 2026 |
-| J23 | Japanese lucky days on Japan’s own calendar (before 6 February 2027) | `main` | Nothing | Taken, 22 December 2026 |
+| J23 | Japanese lucky days on Japan’s own calendar (before 6 February 2027) | `main` | Nothing | Done (#171) |
 | J24 | Feng shui: read older homes by the period running now | `main` | Nothing | Taken, 22 December 2026 |
 | J25 | Good days you can rely on | `main` | Nothing | Taken, 22 December 2026 |
 | J26 | Smaller wrong answers in the arts | `main` | Po’s answers on rising signs abroad and the useful element | Taken, 22 December 2026 |
-| J27 | Names, phone numbers and plates: one correct checker | `main` | Po’s answer on the 08/06/09 prefix | Taken, 22 December 2026 |
-| J28 | ปีชง and your birth animal’s year (before 6 February 2027) | `main` | Nothing | Taken, 22 December 2026 |
-| J29 | Your birthday: Buddha image, prayer and birth-year pagoda | `main` | Nothing | Taken, 22 December 2026 |
+| J27 | Names, phone numbers and plates: one correct checker | `main` | Po’s answer on the 08/06/09 prefix | Done (#171) |
+| J28 | ปีชง and your birth animal’s year (before 6 February 2027) | `main` | Nothing | Done (#171) |
+| J29 | Your birthday: Buddha image, prayer and birth-year pagoda | `main` | Nothing | Done (#171) |
 | J30 | Home: a “Your day” card, and what to do when the app says avoid | `main` | J22 | Open |
-| J31 | Dreams: a search that understands people, and about 60 more dreams | `main` | Nothing | Taken, 22 December 2026 |
+| J31 | Dreams: a search that understands people, and about 60 more dreams | `main` | Nothing | Done (#171) |
 | J32 | Dreams: what happened in it, after a bad dream, and a private diary | `main` | J31 | Open |
 | J33 | Rebuild the bracelet maker | `main` | Po’s answer on precious gems | Open |
 | J34 | Charm finder: real เครื่องราง by wish and tradition | `main` | Po’s answer on กุมารทอง and ปลัดขิก | Open |
@@ -236,7 +236,12 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 22 December 2026, Po asked for a communication expert, with UX and UI experts if needed, once the content is in: J46 and J47.
 - 22 December 2026, Po asked: the Thai app now says เช็กอัปเดต and เวอร์ชัน where it said เช็กรุ่นใหม่ and รุ่น, which sounded like a new phone model (#169).
 - 22 December 2026, J48 begun (#170): Po's rules on Thai wording are in CLAUDE.md (English words in Thai letters, no slang at all). The Thai cultural expert's review is in, with 146 lines to change besides the repeated patterns. The 26 most disrespectful ones in Places to pray (kings, Buddha images, monks, gods, แม่นาค) are fixed now; the rest waits for the new content. Decided: one belief notice per page is enough, and the charms page keeps its name because real charms come with J34.
-- Left: 27 of 48 jobs.
+- 22 December 2026, first batch from the audit (#171): J23, J27, J28, J29 and J31 are done.
+  - J23, Japanese lucky days: they now follow Japan's own calendar, so 六曜 and the lucky days match what Japanese calendars print (checked for every day of 2025, 2026 and 2027). Added more almanac days, a warning when a trip's direction is bad for the month or year, the missing tilt reading for people whose birth year and month stars match, the main reason first in Good days, and plain words under the kanji on the month page.
+  - J27: Lucky names and numbers now gives the right answer for +66 numbers, plates and names with นาย or นางสาว in front, checks house numbers and bank accounts too, says what to change, and puts several names, numbers or plates in order. The numerology reading uses the same checker.
+  - J28 and J29: two new pages under More and on the home page. "Clash year (ปีชง)" says whether your birth animal clashes with any year, on the Thai list and the Chinese list side by side, what people do about it, which temples they go to and what to be careful with; it opens on the Year of the Goat, 2570 (2027), from 6 February. "Your birthday" gives the Buddha image of your weekday of birth, its story, the prayer with the sounds in English letters, how many times to say it, your colour and your birth-year chedi. Places to pray gained the seven missing birth-year chedis (all twelve are there now) and three more temples for a clash year.
+  - J31: **Dreams: a search that understands people, and 72 more dreams.** You can type a whole sentence, in English or Thai, with a spelling slip, and the right dream comes up. On the 180 searches from the audit it finds 98% (before: 37%). Forty new searches it had never seen: 93%. There are now 125 dreams: ex, being chased, car crash, exam, lost phone and so on. When we have nothing, the page says so and offers close dreams. Dreams of being hurt or wanting to die get a kind word and helpline numbers, with no reading. The Signs page has the same search box. Diary, remedies and other countries are J32.
+- Left: 22 of 48 jobs.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
 - 17 December 2026: herbs and remedies scrapped on `next` at Po's request ("I want it to be 100% สายมู"), so the test version is only about fortune and faith: Destiny, Charms, Places to pray and the five planned sections.

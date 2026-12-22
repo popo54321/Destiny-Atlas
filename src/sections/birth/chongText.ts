@@ -27,7 +27,7 @@ export const THAI_CLASH: Record<ThaiClash, ClashText> = {
   part: {
     name: b('Part clash', 'ชงร่วม'),
     term: 'ปีเฮ้ง, ปีผั่ว',
-    means: b('Your animal shares in the clash from the side, so it counts as milder than a full clash. People say to watch for tiredness, small friction with others and extra work.', 'ปีเกิดโดนชงจากด้านข้าง ถือว่าเบากว่าชงโดยตรง เชื่อกันว่าให้ระวังเรื่องเหนื่อยสะสม กระทบกระทั่งกับคน และงานที่งอกเพิ่ม'),
+    means: b('Your animal shares in the clash from the side, so it counts as milder than a full clash. People say to watch for tiredness, small friction with others and extra work.', 'ปีเกิดชงจากด้านข้าง ถือว่าเบากว่าชงโดยตรง เชื่อกันว่าให้ระวังเรื่องเหนื่อยสะสม กระทบกระทั่งกับคน และงานที่เพิ่มขึ้น'),
   },
 }
 
@@ -49,11 +49,11 @@ export const CARE: Both[] = [
 
 /** วิธีแก้ชง: what people do at the temple. */
 export const TEMPLE_STEPS: Both[] = [
-  b('Go to a Chinese temple that has Tai Sui, the god who looks after the year. One visit a year is enough.', 'ไปวัดจีนหรือศาลเจ้าที่มีองค์ไท่ส่วยเอี๊ยะ เทพผู้ดูแลปีนั้น ไปปีละครั้งก็พอ'),
+  b('Go to a Chinese temple that has Tai Sui, the god who looks after the year. One visit a year is enough.', 'ไปวัดจีนหรือศาลเจ้าที่มีองค์ไท้ส่วยเอี๊ย เทพผู้ดูแลปีนั้น ไปปีละครั้งก็พอ'),
   b('Ask for the temple’s offering set. It often has oranges, a bottle of lamp oil and sheets of offering paper, with a red slip to write on.', 'ขอชุดไหว้แก้ชงจากทางวัด ส่วนใหญ่มีส้ม น้ำมันตะเกียง กระดาษหงิ่งเตี๋ย และเทียบแดงให้เขียนชื่อ'),
   b('Write your name, surname and birth date on the red slip.', 'เขียนชื่อ นามสกุล และวันเดือนปีเกิดลงในเทียบแดง'),
   b('Light incense, pay respect and ask for a smooth year.', 'จุดธูปไหว้ ขอให้ปีนั้นผ่านไปอย่างราบรื่น'),
-  b('Some temples have you brush the paper down your body from head to foot, or pass it round you, 12 or 13 times before you leave it there. Follow the staff, as each temple has its own way.', 'บางวัดให้เอากระดาษปัดตัวจากหัวถึงเท้า หรือวนรอบตัว 12 หรือ 13 ครั้ง แล้วฝากไว้ที่วัด แต่ละที่ทำไม่เหมือนกัน ให้ทำตามที่เจ้าหน้าที่บอก'),
+  b('Some temples have you brush the paper down your body from head to foot, or pass it round you, 12 or 13 times before you leave it there. Follow the staff, as each temple has its own way.', 'บางวัดให้เอากระดาษปัดตัวจากศีรษะถึงเท้า หรือวนรอบตัว 12 หรือ 13 ครั้ง แล้วฝากไว้ที่วัด แต่ละที่ทำไม่เหมือนกัน ให้ทำตามที่เจ้าหน้าที่บอก'),
 ]
 
 /** Merit, for people who cannot get to a temple or would rather give. */

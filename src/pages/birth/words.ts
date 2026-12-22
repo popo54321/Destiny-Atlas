@@ -59,12 +59,12 @@ const EN: BirthWords = {
     which: [
       'For a clash year, Thai-Chinese families change the animal at Chinese New Year, which falls between late January and late February. If you were born before it, you belong to the animal of the year before.',
       'Chinese astrologers change it at the start of spring (立春), around 4 February. The two can differ for people born between those days.',
-      'The old Thai year changes at Songkran, 13 April, so a Thai birth certificate can show the animal before.',
+      'The Thai animal year usually changes at Songkran, 13 April, so a Thai birth certificate can show the animal before.',
     ],
     bornBefore: (date, animal) => `You were born before Chinese New Year, which was ${date} that year, so your animal is the one before: the ${animal}.`,
     spring: (animal) => `You were born between the start of spring (立春) and Chinese New Year, so Chinese astrologers count you as the ${animal}.`,
     showAs: (animal) => `See it for the ${animal}`,
-    certificate: (animal) => `Your birth certificate may say ${animal}, as the old Thai year changes at Songkran. For a clash year people go by Chinese New Year.`,
+    certificate: (animal) => `Your birth certificate may say ${animal}, as the Thai animal year usually changes at Songkran. For a clash year people go by Chinese New Year.`,
     redThread: 'More ways to turn bad luck away are in Signs, under ways to undo bad luck.',
   },
   day: {

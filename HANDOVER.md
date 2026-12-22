@@ -881,3 +881,85 @@ A 10-year export with every art and Good days used to run in the page, one step 
 - **Words.** English and Thai for every label, through the two writing skills. Stone and colour names come from the J1 words.
 - **Tests.** `src/pages/charms/bracelet.test.ts` (bead maths, the Perles & Co table, the wrist limits, sharing out the beads, every colour name the arts use is mapped, the wish rows, the avoid list across two traditions, never a Thai กาลกิณี colour for any birth day, the purpose alone with no colours); `src/pages/shelf/shelf.test.tsx` (the card, Adjust with a new wrist and bead size, opening a stone, Thai with the Thai choice, the Korean choice); `src/sections/content.test.ts` (every tradition in both languages with a linked source).
 - **Checks.** `npm run contrast` passed in the pull request's build check (it opens the "Make a bracelet" switch and one choice in its panel). The phone layout wasn't looked at in a real browser, because none could run where this was built; the new rows wrap and the ring shrinks with the card, so nothing should scroll sideways at 320 px.
+
+## Japanese lucky days (J23, added 22 December 2026)
+
+**One source.** `src/arts/ninestar/almanac.ts` (`dayInfo`, `nineStarMonth`) gives the 六曜, lunar date, special days, spells and day officer (十二直) of a date. The month grid, the art's calendar, Good days, Today and the export all read it. Don't work out a 六曜 anywhere else.
+
+**The calendar under it.** `src/core/lunisolar/index.ts` holds the lunar calendar for a time zone. `UTC9` is shared by Korea (`src/arts/saju/almanac.ts`) and Japan. The month with the winter solstice is the 11th; the first month without a principal term is the leap month.
+
+**Rules**
+- 六曜 is (lunar month + day) mod 6; a leap month counts by its own number.
+- Solar months for 天赦日, 一粒万倍日, 三隣亡 and 十二直, and the month and year boards of a day (`boardsOn`), start with the whole day the term falls on, in Japan. A birth still changes star at the exact moment (`solarYearMonth`).
+- 2033: the leap month is 閏11, from 22 December 2033. The Japanese calendar industry body recommends this; no office sets it by law.
+- 土用 leaves out its days off (間日).
+- Tilt (傾斜宮) for matching year and month stars: `CENTRE_TILT`. Double Five stays blank because schools disagree.
+- Travel: only directions clear on the day, month and year boards are offered. One that is good only on the day board is named as day-trip only.
+- 十二直 counts in Good days only for building, digging and moving, as the NDL page says it is hardly used for anything else now.
+- 鬼宿日 is good for almost everything, but not for weddings.
+- Reasons are ordered by points: `Tally.heaviestFirst()`. Only this art calls it.
+- Month grid: `ROKUYO_WORD` is the word under the kanji and `MARK_WORD` the one label, in the order they win. `gridKey` makes the list below the grid.
+
+**Sources.** NDL 日本の暦 (ndl.go.jp/koyomi/chapter3/s4 and s6), koyomi8.com (rekicyuu and doyou pages), bestcalendar.jp month pages 2025 to 2027, zatsuneta.com (天赦日), yakumoin.info (tilt; which board for which trip), zexy.net (鬼宿日 and weddings), NAO 暦Wiki (2033).
+
+**Left out.** 八専, 十方暮, 庚申, 三伏 and the lesser 下段 days. The month star's own direction is still called "best" (audit E5; not in this job).
+
+**Tests.** `almanac.test.ts` checks whole years against `almanac.published.ts` (made from koyomi8.com). Also `ninestar.test.ts` (tilt), `gooddays.test.ts` and `month.test.ts`.
+
+## Names, numbers and plates: one checker (J27, added 22 December 2026)
+
+**Where.** The working is in `src/sections/names/check.ts` (with `oneDigit.ts` for the 1–9 meanings and `src/arts/numerology/thaiNumbers.ts` for letters, digits, titles and pairs). The one number checker is `src/shared/numbers/NumberChecker.tsx` (phone, plate, house, bank) with its words beside it. The names page and the numerology reading's `NumberCheck.tsx` both show it, so they cannot give different answers. The name part is `src/pages/names/NameCheck.tsx`, the list to compare `CompareList.tsx`.
+
+**Rules.**
+- Phones: +66, 0066, a bare 66, (0), spaces, dashes and Thai digits are all read as 0. The six pairs of the last seven digits weigh 2, the total 1, the bad-luck digit 1. The first three digits belong to the network: the bad-luck digit is not counted there, and the page says so. It counts in full in the last four; in the middle it can only take a good number to mixed.
+- One grade: weak when the weak checks weigh more than half, good when nothing is weak and the good ones weigh more than half, else mixed.
+- Plates: the main total is the digits after the letters (Wongnai: 4กข 5900 = 14); the second adds letters and every digit (1กข 4567 = 26). The province is never counted. Pairs 13 31 37 73 35 53 00 03 30 07 70 and totals 13 31 37 are weak on a car.
+- Names: titles are dropped. Three totals (first name, surname, both). อายตนะ 6 on the first name, by thaibabyname.com's values, with a line when counting every vowel gives another digit. ◌ั is only a note on Monday names, because the sources disagree. A bad letter in the surname alone weighs less.
+- Total 32 is "hard start, better finish", as Sanook has it. Totals 35, 62, 81 and 94 are now weak: Sanook opens them with "not good", like the others already graded weak.
+- "What to change" names one weak part and one thing to do. Endings for phones come from `goodEndings` (three good pairs, no 0, no bad-luck digit, one helping digit, and the whole number must pass if it can).
+
+**Saved data.** New key `bazi.numberLists.v1` (`src/pages/names/lists.ts`): the lists to compare, per person, as typed. A bank account number is never saved. Saving a name uses the existing numerology names key.
+
+**Links.** Lucky home opens the house part through `src/pages/names/handoff.ts`. Good days has three new purposes, `rename`, `newphone` and `newplate`; no almanac entry is claimed for them.
+
+**Sources.** `src/sections/names/sources.ts`, all opened on 17 or 22 December 2026. For house number 4 Wongnai and Sanook disagree, and the text says so. Lists for bank accounts differ a lot; the page says to take them lightly.
+
+**Limits.** Not added: the plate rule about 1 at both ends (one source only), and ฤ for Friday births (not confirmed). The name finder is J41.
+
+**Tests.** `src/sections/names/check.test.ts` (over 20 names, numbers and plates worked by hand, the sources' own examples), `src/pages/names/names.test.tsx` (saving, comparing, bank privacy, same answer in both places). `scripts/contrast.ts` opens all five parts.
+
+## Clash year and Your birthday (J28 and J29, added 22 December 2026)
+
+**Where.** Section `src/sections/birth/` (id `birth`), two tabs under More: `#chong` (`src/pages/birth/ChongPage.tsx`) and `#birthday` (`BirthdayPage.tsx`). Year ahead has a button to `#chong`. Both pages link to a single place in Places to pray through `src/pages/pray/handoff.ts` (`openPlace(go, id)`), held in memory and cleared once the page opens. Nothing new is stored.
+
+**The clash year** (`chong.ts`, words in `chongText.ts`). The Thai list is the four animals a quarter turn apart: straight across (ชงตรง), the year's own animal (ปีคัก) and the two at the sides (ชงร่วม). The Chinese list (犯太歲) is read off the shared branch tables: 值 same, 沖 clash, 刑 punishment (self-punishment too), 害 harm, 破 destruction. The Thai list matches what the Thai press printed for 2024 to 2027; the Chinese one matches udn for 2026 (without its extra Rooster 破) and TVBS for 2027. Sources disagree on percentages and on which side animal is เฮ้ง or ผั่ว, so both are simply "part clash".
+
+**Which animal.** The clash-year page changes the animal at Chinese New Year, which the Thai custom goes by. It tells people born before it that they are the year before, offers the other animal to anyone born between 立春 and Chinese New Year, and warns that a birth certificate can show the Thai animal. The birth-year chedi goes by the Thai year, which changes at Songkran (13 April), and names the other chedi too when the two differ. (Older reckonings change it at the start of the fifth lunar month or on 15 to 16 April; not used.) 立春 is compared by day, not by the minute. The page opens on the coming year once Chinese New Year is 60 days away or less; years 1901 to 2099.
+
+**The birthday** (`birthday.ts`). The weekday is the Thai art's (`views.thaiPlanet`: the day starts at sunrise, 8 is Wednesday night), so it follows the Birth details setting. With no birth time it is the day for a birth after sunrise; Wednesday then offers both images. The short prayers are the 56 syllables of อิติปิโส read in eight columns; `itipisoColumn` builds them and the test holds the data to it, as web pages carry slips (PPTV has two). The full verses are the ones PPTV, Wongnai, Sanook and Thai Wikipedia give. The meanings are in our own words; the sounds were written for the app, and Thai readers don't see them. Day colours must equal `THAI_COLOUR` in `src/arts/thai/lucky.ts` (now exported for the test).
+
+**Chedis.** `chedis.ts` maps each animal to a place id. The seven new chedis and three clash-year temples are in `src/sections/pray/birthYear.ts`, each with its sources; opening hours are from KTC and Wongnai, so check them now and then.
+
+**Left out.** Drawings of the Buddha postures (words instead); percentages; a prayer for each chedi; the exact dates each temple holds its ceremony. Wongnai gives another Friday verse (ยัสสานุภาวะโต); schools differ.
+
+**Tests.** `src/sections/birth/birth.test.ts` and `src/pages/birth/birthPages.test.tsx`. `npm run contrast` now visits both pages.
+
+## The search on Dreams and Signs (J31, added 22 December 2026)
+
+**How it is built.** `src/core/text/search.ts` is the engine and knows nothing about dreams. `searchIndex(entries)` gets each entry's id and words; `search(index, query)` gives ids, best first. English is matched as whole words in a plain form (teeth/tooth, chased/chasing). Thai is cut with the entries' own words, a filler list and a list of everyday words that hold a shorter word (ทะเลาะ holds ทะเล), longest first. Where `Intl.Segmenter` exists, a short word beside unknown text must also fit its word edges; without it the cut decides alone, and the tests run both ways. The longest phrase uses up its words ("house on fire" is a fire). If nothing matches: part of a phrase, the start of a word, then a close spelling, which the page shows as "Did you mean".
+
+`src/pages/dreams/filters.ts` (`searchDreams`) adds what is special to dreams: `near.ts` lists subjects we have no source for, each with the closest dreams, and the words that bring the care line. `src/pages/signs/filters.ts` (`searchSigns`) uses `src/sections/signs/searchWords.ts`. The box, the "Did you mean" line and the "nothing here" card are shared parts in `src/pages/shelf/Shelf.tsx`.
+
+**Rules.**
+- To make a dream easier to find, add words to its `keywords`; a Thai keyword needs no ฝันว่า in front. Add a sign's words in `searchWords.ts`; every sign needs both languages (tested).
+- If you add a dream that `near.ts` lists as missing, take its words out of `near.ts`.
+- The rape, suicide and miscarriage words show helplines (1323, 1300, findahelpline.com) and never a reading.
+- An entry may have only one book since J31. The books with nothing are named in one line. Lucky numbers always name the page they come from.
+
+**The data.** The first 53 dreams are in `src/sections/dreams/data.ts`, the 72 new ones in `src/sections/dreams/more/`, with two new groups, `danger` and `travel`. `COMMON_DREAMS` lead the list and are the ones offered when nothing is found.
+
+**Sources.** 周公解夢 on Wikisource (lines copied exactly), Miller on Project Gutenberg, and the Thai pages named on each entry (Thairath, Sanook, Wongnai, Amarin TV, PPTV). Helplines: findahelpline.com pages for 1300 and 1323.
+
+**Limits.** No source found for cockroach, for a storm, an exam or being stabbed in Thai, or for scorpion in the Thai pages, so these are missing or have other books only. Miller's lines on women's virtue and the Chinese line on death in a storm are left out. A misspelt Thai word is only caught when it is the whole subject of the query.
+
+**Tests.** `src/pages/dreams/search.test.ts` keeps the 180 audit queries at 95% or more and the 40 later ones at 90% or more (`queries.fixture.ts`). Also `src/core/text/search.test.ts`, `src/pages/signs/search.test.ts` and the search box in `src/pages/shelf/shelf.test.tsx`.

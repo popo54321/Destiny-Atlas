@@ -21,7 +21,7 @@ export const BIRTH_CHEDIS: Record<Branch, BirthChedi> = {
     place: 'wat-chet-yot',
     nearer: {
       en: 'The chedi itself is the Mahabodhi at Bodh Gaya in India, where the Buddha became enlightened. Wat Chet Yot was built after its shape, so people in Thailand go there.',
-      th: 'องค์จริงคือเจดีย์พุทธคยาในอินเดีย ที่ที่พระพุทธเจ้าตรัสรู้ วัดเจ็ดยอดสร้างตามแบบเจดีย์นั้น เลยไปไหว้ที่นี่แทนได้',
+      th: 'องค์จริงคือเจดีย์พุทธคยาในอินเดีย สถานที่ที่พระพุทธเจ้าตรัสรู้ วัดเจ็ดยอดสร้างตามแบบเจดีย์นั้น จึงไปไหว้ที่นี่แทนได้',
     },
   },
   午: {

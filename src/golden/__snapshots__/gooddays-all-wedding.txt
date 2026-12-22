@@ -27,6 +27,7 @@
   [ninestar] Avoid -99
     + The day star 八白土星 supports your main star 六白金星.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.
   [saju] Fair 1
     + 12직 정 定 (Settle): good for contracts, engagements and weddings, hiring, buying animals.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
@@ -159,8 +160,8 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair 2.5 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 二黒土星 supports your main star 六白金星.
+    + 先勝 Win first: good in the morning, poor in the afternoon.
   [saju] Fair 1
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
   [numerology] Fair -1
@@ -369,8 +370,8 @@
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Good 4 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 七赤金星 is the same element as your main star.
   [saju] Avoid -3
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
@@ -719,8 +720,8 @@
     ! Transiting Venus opposite your natal Moon: a touch of friction.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair 1 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     + The day star 六白金星 is the same element as your main star.
+    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
   [saju] Fair 2
     + 손 없는 날 (lunar day 10).
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
@@ -885,8 +886,8 @@
     ! The Moon is void of course 07:45–after midnight: do not start then.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
   [saju] Avoid -3
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
@@ -1237,6 +1238,7 @@
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
+    ! 鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
   [saju] Fair 1
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
@@ -1385,6 +1387,7 @@
   [ninestar] Avoid -99
     + The day star 八白土星 supports your main star 六白金星.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.
   [saju] Fair 1
     + 12직 정 定 (Settle): good for contracts, engagements and weddings, hiring, buying animals.
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
@@ -1516,8 +1519,8 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair 2.5 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 二黒土星 supports your main star 六白金星.
+    + 先勝 Win first: good in the morning, poor in the afternoon.
   [saju] Fair 1
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
   [numerology] Fair -1
@@ -1726,8 +1729,8 @@
     + Transiting Saturn sextile your natal Moon: a helpful link to you.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Good 4 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 七赤金星 is the same element as your main star.
   [saju] Avoid -3
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
@@ -2076,8 +2079,8 @@
     ! Transiting Venus opposite your natal Moon: a touch of friction.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair 1 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     + The day star 六白金星 is the same element as your main star.
+    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
   [saju] Fair 2
     + 손 없는 날 (lunar day 10).
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
@@ -2242,8 +2245,8 @@
     ! The Moon is void of course 07:45–after midnight: do not start then.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
   [saju] Avoid -3
     ! 12직 폐 閉 (Close): avoid openings, travel and starting treatment.
@@ -2594,6 +2597,7 @@
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
+    ! 鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
   [saju] Fair 1
     + 12직 위 危 (Danger) is a good officer (good for rites and prayer, quiet careful work).
@@ -2742,6 +2746,7 @@
   [ninestar] Avoid -99
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 仏滅 (วันพระพุทธเจ้าดับ): วันที่โชคร้ายที่สุดในหกวัน ไม่จัดงานแต่งและงานหมั้น
+    ! 鬼宿日: ดีเกือบทุกเรื่อง แต่หลายคนเลี่ยงงานแต่งและงานหมั้นในวันนี้
   [saju] Fair 1
     + 12직 정 定 (มั่น): ดีสำหรับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
@@ -2874,8 +2879,8 @@
     ! ดวงจันทร์ข้างแรม เหมาะกับปิดงานมากกว่าเริ่มงาน
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้จะรู้สึกถูกกดดัน
   [ninestar] Fair 2.5 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
   [saju] Fair 1
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบ ๆ ที่ต้องระวัง)
   [numerology] Fair -1
@@ -3084,8 +3089,8 @@
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้จะรู้สึกถูกกดดัน
   [ninestar] Good 4 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
   [saju] Avoid -3
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
@@ -3434,8 +3439,8 @@
     ! ดาวศุกร์จรทำมุมเล็งกับดาวจันทร์กำเนิดของคุณ มีแรงเสียดทานเล็กน้อย
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้จะรู้สึกถูกกดดัน
   [ninestar] Fair 1 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
-    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
+    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
   [saju] Fair 2
     + 손 없는 날 (วันที่ 10 ทางจันทรคติ)
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบ ๆ ที่ต้องระวัง)
@@ -3600,8 +3605,8 @@
     ! ดวงจันทร์ว่างราศีช่วง 07:45–หลังเที่ยงคืน อย่าเริ่มเรื่องในช่วงนั้น
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้จะรู้สึกถูกกดดัน
   [ninestar] Avoid -99 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
   [saju] Avoid -3
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
@@ -3952,6 +3957,7 @@
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
+    ! 鬼宿日: ดีเกือบทุกเรื่อง แต่หลายคนเลี่ยงงานแต่งและงานหมั้นในวันนี้
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
   [saju] Fair 1
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบ ๆ ที่ต้องระวัง)
@@ -4100,6 +4106,7 @@
   [ninestar] Avoid -99
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 仏滅 (วันพระพุทธเจ้าดับ): วันที่โชคร้ายที่สุดในหกวัน ไม่จัดงานแต่งและงานหมั้น
+    ! 鬼宿日: ดีเกือบทุกเรื่อง แต่หลายคนเลี่ยงงานแต่งและงานหมั้นในวันนี้
   [saju] Fair 1
     + 12직 정 定 (มั่น): ดีสำหรับทำสัญญา หมั้น แต่งงาน รับคนเข้าทำงาน และซื้อสัตว์
     ! กิ่งของวัน 辰 ชง (충) กับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
@@ -4231,8 +4238,8 @@
     ! ดวงจันทร์ข้างแรม เหมาะกับปิดงานมากกว่าเริ่มงาน
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้จะรู้สึกถูกกดดัน
   [ninestar] Fair 2.5 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
   [saju] Fair 1
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบ ๆ ที่ต้องระวัง)
   [numerology] Fair -1
@@ -4441,8 +4448,8 @@
     + ดาวเสาร์จรทำมุมโยคกับดาวจันทร์กำเนิดของคุณ ส่งผลดีต่อคุณ
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้จะรู้สึกถูกกดดัน
   [ninestar] Good 4 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
   [saju] Avoid -3
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
@@ -4791,8 +4798,8 @@
     ! ดาวศุกร์จรทำมุมเล็งกับดาวจันทร์กำเนิดของคุณ มีแรงเสียดทานเล็กน้อย
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้จะรู้สึกถูกกดดัน
   [ninestar] Fair 1 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
-    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
+    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
   [saju] Fair 2
     + 손 없는 날 (วันที่ 10 ทางจันทรคติ)
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบ ๆ ที่ต้องระวัง)
@@ -4957,8 +4964,8 @@
     ! ดวงจันทร์ว่างราศีช่วง 07:45–หลังเที่ยงคืน อย่าเริ่มเรื่องในช่วงนั้น
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้จะรู้สึกถูกกดดัน
   [ninestar] Avoid -99 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
   [saju] Avoid -3
     ! 12직 폐 閉 (ปิด): เลี่ยงเปิดกิจการ เดินทาง และเริ่มรักษาโรค
@@ -5309,6 +5316,7 @@
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
+    ! 鬼宿日: ดีเกือบทุกเรื่อง แต่หลายคนเลี่ยงงานแต่งและงานหมั้นในวันนี้
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
   [saju] Fair 1
     + 12직 위 危 (ภัย) เป็นเทพประจำวันฝ่ายดี (เหมาะกับพิธีกรรม สวดมนต์ และงานเงียบ ๆ ที่ต้องระวัง)

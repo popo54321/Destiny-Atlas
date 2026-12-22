@@ -19,7 +19,7 @@ const hours = (en: string, th: string) => b(`Open about ${en}. Check before you 
 
 const CLASH_STEPS = [
   b('Ask the staff for the clash-year set, and write your name and birth date on the slip.', 'บอกเจ้าหน้าที่ว่ามาแก้ชง แล้วเขียนชื่อกับวันเดือนปีเกิดลงในใบที่ได้มา'),
-  b('Light incense and ask Tai Sui, the god who looks after the year, for a smooth one.', 'จุดธูปไหว้องค์ไท่ส่วยเอี๊ยะ เทพผู้ดูแลปีนั้น ขอให้ผ่านไปอย่างราบรื่น'),
+  b('Light incense and ask Tai Sui, the god who looks after the year, for a smooth one.', 'จุดธูปไหว้องค์ไท้ส่วยเอี๊ย เทพผู้ดูแลปีนั้น ขอให้ผ่านไปอย่างราบรื่น'),
   b('Follow the staff for the rest. Each temple does it in its own way.', 'ขั้นตอนที่เหลือทำตามที่เจ้าหน้าที่บอก แต่ละวัดทำไม่เหมือนกัน'),
 ]
 const CLASH_SET = b('The temple’s own offering set. Oranges, lamp oil and offering paper are usual.', 'ชุดไหว้ที่วัดจัดไว้ ส่วนใหญ่มีส้ม น้ำมันตะเกียง และกระดาษไหว้')
@@ -75,7 +75,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     askFor: ['luck'],
     why: b(
       'It is the birth-year chedi for people born in the Year of the Rabbit. It is more than 600 years old and recalls the friendship between Nan and Sukhothai. It is on a low hill about 3 km from Nan town, and you can see it from far away.',
-      'เป็นพระธาตุประจำปีเกิดของคนปีเถาะ อายุกว่า 600 ปี เป็นที่ระลึกว่าเมืองน่านกับสุโขทัยเคยรักใคร่กัน อยู่บนเนินห่างตัวเมืองน่านราว 3 กม. มองเห็นได้แต่ไกล',
+      'เป็นพระธาตุประจำปีเกิดของคนปีเถาะ อายุกว่า 600 ปี เป็นที่ระลึกว่าเมืองน่านกับสุโขทัยเคยเป็นไมตรีกัน อยู่บนเนินห่างตัวเมืองน่านราว 3 กม. มองเห็นได้แต่ไกล',
     ),
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
@@ -94,7 +94,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     askFor: ['luck'],
     why: b(
       'Its chedi is the birth-year chedi for people born in the Year of the Dragon. King Phayu of Chiang Mai built it in 1888 BE (1345) for his father’s ashes. The temple is inside the old city of Chiang Mai.',
-      'พระธาตุที่นี่เป็นพระธาตุประจำปีเกิดของคนปีมะโรง พญาผายูสร้างเมื่อ พ.ศ. 1888 เพื่อบรรจุพระอัฐิของพระราชบิดา วัดอยู่ในเขตคูเมืองเชียงใหม่',
+      'พระธาตุที่นี่เป็นพระธาตุประจำปีเกิดของคนปีมะโรง พญาผายูทรงสร้างเมื่อ พ.ศ. 1888 เพื่อบรรจุพระอัฐิของพระราชบิดา วัดอยู่ในเขตคูเมืองเชียงใหม่',
     ),
     howToPray: [b('Pay respect to Phra Singh in the hall, then go to the chedi.', 'ไหว้พระสิงห์ในวิหารก่อน แล้วค่อยไปที่พระธาตุ'), LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
@@ -190,7 +190,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     askFor: ['protection', 'luck'],
     why: b(
       'A Chinese temple in the old town that people visit in a clash year (ปีชง). People from Vietnam founded it around 2319 BE (1776), and a Chinese monk, Hai San, restored it from 2439 BE (1896).',
-      'วัดจีนในย่านเมืองเก่าที่คนนิยมมาแก้ชง ชาวญวนอพยพสร้างไว้ราว พ.ศ. 2319 ต่อมาพระอาจารย์ไหซัน พระจีนจากมณฑลหูหนาน มาบูรณะตั้งแต่ พ.ศ. 2439',
+      'วัดจีนในย่านเมืองเก่าที่คนนิยมมาแก้ชง ชาวญวนอพยพสร้างไว้ราว พ.ศ. 2319 ต่อมาพระอาจารย์ไหซัน พระภิกษุจีนจากมณฑลหูหนาน มาบูรณะตั้งแต่ พ.ศ. 2439',
     ),
     howToPray: CLASH_STEPS,
     offerings: [CLASH_SET],

@@ -9,7 +9,7 @@
     health: mixed -0.17, 3/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0.5, western 0]
     travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian 0, western 0]
     study: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: avoid -0.62, 3/5 agree [chinese 0, japanese -1, korean -1, thaiIndian -0.5, western 0]
+    home: avoid -0.5, 2/5 agree [chinese 0, japanese 0, korean -1, thaiIndian -0.5, western 0]
   [bazi] Avoid -8.5 best 15:00–17:00: a lucky hour; 17:00–19:00: a lucky hour ⟨甲申 hour · 黃道 金匮 · 乙酉 hour · 黃道 天德⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 定 Stable⟩
     ! An unlucky day in the Chinese almanac. ⟨黑道 Black Path, 天牢 Heavenly Prison⟩
@@ -84,7 +84,8 @@
     21:11-22:14 fair Mercury hour ⟨planetary hour, night hour 4⟩ | Mercury: writing, signing, trade, messages | Mercury hour: good for writing, signing, trade, messages and study.
     22:14-23:18 fair Moon hour ⟨planetary hour, night hour 5⟩ | Moon: journeys, the public, home matters | Moon hour: good for home, family, short trips and dealing with the public.
     23:18-00:00 poor Saturn hour, on past midnight ⟨planetary hour, night hour 6⟩ | Saturn is a harsh planet: delays, burdens, endings ⟨malefic⟩ | Saturn hour: good for discipline, property, long projects and endings; poor for new starts.
-  [ninestar] Fair -1.5
+  [ninestar] Fair 0.5
+    + The demon stays at home today and troubles nobody, so it is lucky for almost everything. ⟨鬼宿日⟩
     + The day's energy supports you. ⟨day star 八白土星, your main star 六白金星 (九星 Nine Star Ki)⟩
     ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Buddha’s death⟩
     slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Buddha’s death⟩
@@ -188,7 +189,7 @@
     money: split -0.29, 2/5 agree [chinese 0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
     love: avoid -0.58, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
     health: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
+    travel: avoid -1.25, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
     study: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Avoid -2.5 best 07:00–09:00: a lucky hour; 11:00–13:00: a lucky hour; 13:00–15:00: a lucky hour ⟨壬辰 hour · 黃道 司命 · 甲午 hour · 黃道 青龙 · 乙未 hour · 黃道 明堂⟩
@@ -541,7 +542,7 @@
     money: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai, thai
     love: avoid -0.58, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai, thai
     health: mixed -0.22, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    travel: mixed (was split) -0.2, 0/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0.67] firm: thai, thai, ziwei
+    travel: avoid -0.5, 3/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: thai, thai, ziwei
     study: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai, thai
     home: avoid -1.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai, thai
   [bazi] Fair -0.2 best 19:00–21:00: a lucky hour ⟨壬戌 hour · 黃道 青龙⟩
@@ -620,8 +621,8 @@
     22:16-23:19 good Jupiter hour ⟨planetary hour, night hour 5⟩ | Jupiter suits this: gain, law, good fortune | Jupiter hour: good for money, law, growth, asking favours and ceremonies.
     23:19-00:00 poor Mars hour, on past midnight ⟨planetary hour, night hour 6⟩ | Mars is a harsh planet: quarrels, cutting, haste ⟨malefic⟩ | Mars hour: good for sport and bold or physical work; poor for talks and making peace.
   [ninestar] Fair 2.5 best The morning, before noon ⟨先勝 Win first⟩
-    + Good in the morning, poor in the afternoon. ⟨先勝 Win first⟩
     + The day's energy supports you. ⟨day star 二黒土星, your main star 六白金星 (九星 Nine Star Ki)⟩
+    + Good in the morning, poor in the afternoon. ⟨先勝 Win first⟩
     slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 先勝 Win first⟩
     00:00-01:00 good Rat hour, from 23:00 the night before ⟨子の刻⟩ | Before noon is lucky ⟨先勝⟩ | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good Ox hour ⟨丑の刻⟩ | Before noon is lucky ⟨先勝⟩ | A lucky window: good for weddings, openings, moving and other starts.
@@ -726,7 +727,7 @@
     health: veryGood 0.59, 2/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
     travel: mixed -0.22, 3/5 agree [chinese 0.33, japanese 0, korean -1, thaiIndian 0, western 0]
     study: mixed 0, 5/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: mixed 0.09, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -0.5, western 0]
+    home: mixed -0.28, 2/5 agree [chinese 0.67, japanese -1, korean 0, thaiIndian -0.5, western 0]
   [bazi] Fair 1.8 best 19:00–21:00: a lucky hour ⟨甲戌 hour · 黃道 司命⟩
     + A lucky day in the Chinese almanac. ⟨黃道 Yellow Path, 司命 Life Keeper⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 危 Danger⟩
@@ -1259,7 +1260,7 @@
     health: mixed -0.17, 3/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0.5, western 0]
     travel: avoid -0.66, 1/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian 0, western 0]
     study: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: avoid -0.62, 3/5 agree [chinese 0, japanese -1, korean -1, thaiIndian -0.5, western 0]
+    home: avoid -0.5, 2/5 agree [chinese 0, japanese 0, korean -1, thaiIndian -0.5, western 0]
   [bazi] Avoid -8.5 best 15:00–17:00: ยามดี · 17:00–19:00: ยามดี ⟨ยาม 甲申 · 黃道 金匮 (หีบทอง) · ยาม 乙酉 · 黃道 天德 (คุณธรรมสวรรค์)⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 定 (มั่น)⟩
     ! วันไม่ดีตามปฏิทินจีน ⟨黑道 ทางดำ 天牢 (คุกสวรรค์)⟩
@@ -1334,7 +1335,8 @@
     21:11-22:14 fair ชั่วโมงของดาวพุธ ⟨ชั่วโมงดาว ชั่วโมงกลางคืนที่ 4⟩ | ดาวพุธ: การเขียน เซ็นเอกสาร ค้าขาย และส่งข่าว | ชั่วโมงพุธ: เหมาะกับการเขียน เซ็นเอกสาร ค้าขาย ส่งข่าว และเรียน
     22:14-23:18 fair ชั่วโมงของดาวจันทร์ ⟨ชั่วโมงดาว ชั่วโมงกลางคืนที่ 5⟩ | ดาวจันทร์: การเดินทาง มหาชน และเรื่องบ้าน | ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก
     23:18-00:00 poor ชั่วโมงของดาวเสาร์ ต่อเลยเที่ยงคืน ⟨ชั่วโมงดาว ชั่วโมงกลางคืนที่ 6⟩ | ดาวเสาร์ให้ผลแรง: ความล่าช้า ภาระ และการปิดฉาก ⟨บาปเคราะห์⟩ | ชั่วโมงเสาร์: เหมาะกับงานที่ต้องมีวินัย อสังหาริมทรัพย์ งานระยะยาว และงานปิดท้าย ไม่เหมาะกับการเริ่มใหม่
-  [ninestar] Fair -1.5
+  [ninestar] Fair 0.5
+    + วันนี้ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง ⟨鬼宿日⟩
     + พลังของวันหนุนคุณ ⟨ดาวประจำวัน 八白土星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
     ! วันที่ร้ายที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย ⟨仏滅 (วันพระพุทธเจ้าดับ)⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนตามช่วงดีช่วงร้ายของวันนี้ในรอบหกวัน ⟨刻 六曜 仏滅 (วันพระพุทธเจ้าดับ)⟩
@@ -1438,7 +1440,7 @@
     money: split -0.29, 2/5 agree [chinese 0.33, japanese 1, korean -1, thaiIndian -1.5, western 0] firm: thai
     love: avoid -0.58, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
     health: mixed -0.33, 3/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
+    travel: avoid -1.25, 2/5 agree [chinese -1, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
     study: avoid -0.75, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Avoid -2.5 best 07:00–09:00: ยามดี · 11:00–13:00: ยามดี · 13:00–15:00: ยามดี ⟨ยาม 壬辰 · 黃道 司命 (ผู้คุมชะตา) · ยาม 甲午 · 黃道 青龙 (มังกรเขียว) · ยาม 乙未 · 黃道 明堂 (หอสว่าง)⟩
@@ -1791,7 +1793,7 @@
     money: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai, thai
     love: avoid -0.58, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai, thai
     health: mixed -0.22, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    travel: mixed (was split) -0.2, 0/5 agree [chinese -0.67, japanese 1, korean -1, thaiIndian -1, western 0.67] firm: thai, thai, ziwei
+    travel: avoid -0.5, 3/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian -1, western 0.67] firm: thai, thai, ziwei
     study: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai, thai
     home: avoid -1.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0] firm: thai, thai
   [bazi] Fair -0.2 best 19:00–21:00: ยามดี ⟨ยาม 壬戌 · 黃道 青龙 (มังกรเขียว)⟩
@@ -1870,8 +1872,8 @@
     22:16-23:19 good ชั่วโมงของดาวพฤหัส ⟨ชั่วโมงดาว ชั่วโมงกลางคืนที่ 5⟩ | ดาวพฤหัสเหมาะกับเรื่องนี้: ผลได้ กฎหมาย และโชคดี | ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ
     23:19-00:00 poor ชั่วโมงของดาวอังคาร ต่อเลยเที่ยงคืน ⟨ชั่วโมงดาว ชั่วโมงกลางคืนที่ 6⟩ | ดาวอังคารให้ผลแรง: การทะเลาะ ของมีคม และความรีบร้อน ⟨บาปเคราะห์⟩ | ชั่วโมงอังคาร: เหมาะกับกีฬาและงานใช้แรงหรืองานที่ต้องกล้า ไม่เหมาะกับการเจรจา
   [ninestar] Fair 2.5 best ช่วงเช้าก่อนเที่ยง ⟨先勝 (ชนะก่อน)⟩
-    + ช่วงเช้าดี ช่วงบ่ายไม่ดี ⟨先勝 (ชนะก่อน)⟩
     + พลังของวันหนุนคุณ ⟨ดาวประจำวัน 二黒土星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
+    + ช่วงเช้าดี ช่วงบ่ายไม่ดี ⟨先勝 (ชนะก่อน)⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนตามช่วงดีช่วงร้ายของวันนี้ในรอบหกวัน ⟨刻 六曜 先勝 (ชนะก่อน)⟩
     00:00-01:00 good ยามชวด เริ่ม 23:00 ของคืนก่อน ⟨子の刻⟩ | ก่อนเที่ยงเป็นช่วงดี ⟨先勝⟩ | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
     01:00-03:00 good ยามฉลู ⟨丑の刻⟩ | ก่อนเที่ยงเป็นช่วงดี ⟨先勝⟩ | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
@@ -1976,7 +1978,7 @@
     health: veryGood 0.59, 2/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0.67]
     travel: mixed -0.22, 3/5 agree [chinese 0.33, japanese 0, korean -1, thaiIndian 0, western 0]
     study: mixed 0, 5/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: mixed 0.09, 3/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -0.5, western 0]
+    home: mixed -0.28, 2/5 agree [chinese 0.67, japanese -1, korean 0, thaiIndian -0.5, western 0]
   [bazi] Fair 1.8 best 19:00–21:00: ยามดี ⟨ยาม 甲戌 · 黃道 司命 (ผู้คุมชะตา)⟩
     + วันดีตามปฏิทินจีน ⟨黃道 ทางเหลือง 司命 (ผู้คุมชะตา)⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 危 (ภัย)⟩
@@ -2532,6 +2534,7 @@
   [ninestar] Avoid -99
     + The day's energy supports you. ⟨day star 八白土星, your main star 六白金星 (九星 Nine Star Ki)⟩
     ! The unluckiest day of the six-day cycle: no weddings or engagements. ⟨仏滅 Buddha’s death⟩
+    ! Lucky for almost everything else, but many people avoid weddings and engagements today. ⟨鬼宿日⟩
     slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Buddha’s death⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
   [saju] Fair 1
@@ -2715,8 +2718,8 @@
     slots note: Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle. ⟨planetary hours, Moon void of course⟩
     slots: 00:00-00:22 poor, 00:22-01:25 poor, 01:25-02:29 poor, 02:29-03:32 poor, 03:32-03:57 poor, 03:57-04:35 fair, 04:35-05:39 good, 05:39-06:42 fair, 06:42-07:39 good, 07:39-08:35 poor, 08:35-09:32 good, 09:32-10:29 poor, 10:29-11:26 fair, 11:26-12:22 good, 12:22-13:19 fair, 13:19-14:16 good, 14:16-15:12 poor, 15:12-16:09 good, 16:09-17:06 poor, 17:06-18:03 fair, 18:03-19:06 good, 19:06-20:09 fair, 20:09-21:12 good, 21:12-22:16 poor, 22:16-23:19 good, 23:19-00:00 poor
   [ninestar] Fair 2.5 best The morning, before noon ⟨先勝 Win first⟩
-    + Good in the morning, poor in the afternoon. ⟨先勝 Win first⟩
     + The day's energy supports you. ⟨day star 二黒土星, your main star 六白金星 (九星 Nine Star Ki)⟩
+    + Good in the morning, poor in the afternoon. ⟨先勝 Win first⟩
     slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 先勝 Win first⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
   [saju] Fair 1
@@ -2960,6 +2963,7 @@
   [ninestar] Avoid -99
     + พลังของวันหนุนคุณ ⟨ดาวประจำวัน 八白土星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
     ! วันที่ร้ายที่สุดในรอบหกวัน ไม่จัดงานแต่งและงานหมั้น ⟨仏滅 (วันพระพุทธเจ้าดับ)⟩
+    ! เรื่องอื่นดีเกือบหมด แต่หลายคนเลี่ยงงานแต่งและงานหมั้นวันนี้ ⟨鬼宿日⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนตามช่วงดีช่วงร้ายของวันนี้ในรอบหกวัน ⟨刻 六曜 仏滅 (วันพระพุทธเจ้าดับ)⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
   [saju] Fair 1
@@ -3143,8 +3147,8 @@
     slots note: กลางวันและกลางคืนแบ่งเป็นสิบสองชั่วโมงเท่ากัน นับจากดวงอาทิตย์ขึ้นและตก แต่ละชั่วโมงมีดาวประจำ ให้คะแนนจากสิ่งที่ดาวนั้นเหมาะ และดูว่าดวงจันทร์ไม่ทำมุมกับดาวใดอยู่หรือไม่ ⟨ชั่วโมงดาว ดวงจันทร์ว่างราศี⟩
     slots: 00:00-00:22 poor, 00:22-01:25 poor, 01:25-02:29 poor, 02:29-03:32 poor, 03:32-03:57 poor, 03:57-04:35 fair, 04:35-05:39 good, 05:39-06:42 fair, 06:42-07:39 good, 07:39-08:35 poor, 08:35-09:32 good, 09:32-10:29 poor, 10:29-11:26 fair, 11:26-12:22 good, 12:22-13:19 fair, 13:19-14:16 good, 14:16-15:12 poor, 15:12-16:09 good, 16:09-17:06 poor, 17:06-18:03 fair, 18:03-19:06 good, 19:06-20:09 fair, 20:09-21:12 good, 21:12-22:16 poor, 22:16-23:19 good, 23:19-00:00 poor
   [ninestar] Fair 2.5 best ช่วงเช้าก่อนเที่ยง ⟨先勝 (ชนะก่อน)⟩
-    + ช่วงเช้าดี ช่วงบ่ายไม่ดี ⟨先勝 (ชนะก่อน)⟩
     + พลังของวันหนุนคุณ ⟨ดาวประจำวัน 二黒土星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
+    + ช่วงเช้าดี ช่วงบ่ายไม่ดี ⟨先勝 (ชนะก่อน)⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนตามช่วงดีช่วงร้ายของวันนี้ในรอบหกวัน ⟨刻 六曜 先勝 (ชนะก่อน)⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
   [saju] Fair 1
@@ -3357,8 +3361,8 @@
 
 ==================== move, en ====================
 
-2027-01-01 wd5: Avoid score -0.6 (agree 1, against 4)
-  together: avoid -0.57, 3/5 agree [chinese 0×2, japanese -1, korean -1×2, thaiIndian -0.5×2, western 0]
+2027-01-01 wd5: Avoid score -0.5 (agree 1, against 3)
+  together: avoid -0.5, 2/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian -0.5×2, western 0]
   [bazi] Avoid -4 best 17:00–19:00: a lucky hour, good for moving into a new home, moving house; 09:00–11:00: a lucky hour, good for moving into a new home, moving house; 15:00–17:00: a lucky hour ⟨乙酉 hour · 黃道 天德 · 辛巳 hour · 黃道 明堂 · 甲申 hour · 黃道 金匮⟩
     + The almanac marks today good for moving into a new home, moving house. ⟨宜 入宅 移徙⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 定 Stable⟩
@@ -3385,8 +3389,10 @@
     ! Today Mars puts pressure on your birth Moon. ⟨transiting Mars square natal Moon⟩
     slots note: Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle. ⟨planetary hours, Moon void of course⟩
     slots: 00:00-00:21 good, 00:21-01:24 fair, 01:24-02:27 good, 02:27-03:31 poor, 03:31-04:34 good, 04:34-05:37 poor, 05:37-06:41 fair, 06:41-07:38 good, 07:38-08:34 fair, 08:34-09:31 good, 09:31-10:27 poor, 10:27-11:24 poor, 11:24-12:21 poor, 12:21-13:17 poor, 13:17-14:14 poor, 14:14-15:11 poor, 15:11-16:07 poor, 16:07-17:04 poor, 17:04-17:16 poor, 17:16-18:01 good, 18:01-19:04 poor, 19:04-20:08 fair, 20:08-21:11 good, 21:11-22:14 fair, 22:14-23:18 good, 23:18-00:00 poor
-  [ninestar] Avoid -3.5
+  [ninestar] Fair -0.5
+    + The demon stays at home today and troubles nobody, so it is lucky for almost everything. ⟨鬼宿日⟩
     + The day's energy supports you. ⟨day star 八白土星, your main star 六白金星 (九星 Nine Star Ki)⟩
+    + The old almanac calls this a good day to move house. ⟨十二直 定 Settle⟩
     ! The unluckiest day of the six-day cycle: most people avoid starting things or moving. ⟨仏滅 Buddha’s death⟩
     ! No direction is lucky for you both this year and this month, so a move now goes against your Japanese stars. ⟨九星 Nine Star Ki⟩
     slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 仏滅 Buddha’s death⟩
@@ -3457,8 +3463,8 @@
     slots: 00:00-00:21 poor, 00:21-01:24 good, 01:24-02:28 poor, 02:28-03:31 fair, 03:31-04:34 good, 04:34-05:38 fair, 05:38-06:41 good, 06:41-07:38 poor, 07:38-08:35 good, 08:35-09:31 poor, 09:31-10:28 fair, 10:28-11:25 good, 11:25-12:21 fair, 12:21-13:18 good, 13:18-14:15 poor, 14:15-15:11 good, 15:11-16:08 poor, 16:08-17:05 fair, 17:05-18:01 good, 18:01-19:05 fair, 19:05-20:08 good, 20:08-21:11 poor, 21:11-22:15 good, 22:15-23:18 poor, 23:18-00:00 fair
   [ninestar] Fair 0 best Any time of day ⟨大安 Great peace⟩
     + The luckiest day of the six-day cycle: good for everything. ⟨大安 Great peace⟩
-    ! The day's energy presses on you: a day of pressure. ⟨day star 九紫火星, your main star 六白金星 (九星 Nine Star Ki)⟩
     ! No direction is lucky for you both this year and this month, so a move now goes against your Japanese stars. ⟨九星 Nine Star Ki⟩
+    ! The day's energy presses on you: a day of pressure. ⟨day star 九紫火星, your main star 六白金星 (九星 Nine Star Ki)⟩
     slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 大安 Great peace⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
   [saju] Avoid -4
@@ -3522,9 +3528,10 @@
     ! Today Mars puts pressure on your birth Moon. ⟨transiting Mars square natal Moon⟩
     slots note: Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle. ⟨planetary hours, Moon void of course⟩
     slots: 00:00-00:21 fair, 00:21-01:25 good, 01:25-02:28 fair, 02:28-03:32 good, 03:32-04:35 poor, 04:35-05:38 good, 05:38-06:42 poor, 06:42-07:38 fair, 07:38-08:35 good, 08:35-09:32 fair, 09:32-10:28 good, 10:28-11:25 poor, 11:25-12:22 good, 12:22-13:18 poor, 13:18-14:15 fair, 14:15-15:12 good, 15:12-16:09 fair, 16:09-17:05 good, 17:05-18:02 poor, 18:02-19:05 good, 19:05-20:09 poor, 20:09-20:32 fair, 20:32-21:12 poor, 21:12-22:15 poor, 22:15-23:19 poor, 23:19-00:00 poor
-  [ninestar] Avoid -3 best Only 11:00–13:00 ⟨赤口 Red mouth⟩
-    ! Unlucky except around noon (11:00–13:00). ⟨赤口 Red mouth⟩
+  [ninestar] Avoid -4 best Only 11:00–13:00 ⟨赤口 Red mouth⟩
     ! No direction is lucky for you both this year and this month, so a move now goes against your Japanese stars. ⟨九星 Nine Star Ki⟩
+    ! Unlucky except around noon (11:00–13:00). ⟨赤口 Red mouth⟩
+    ! The old almanac says not to move house today. ⟨十二直 破 Break⟩
     slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 赤口 Red mouth⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
   [saju] Avoid -99
@@ -3585,10 +3592,11 @@
     ! Today Mars puts pressure on your birth Moon. ⟨transiting Mars square natal Moon⟩
     slots note: Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle. ⟨planetary hours, Moon void of course⟩
     slots: 00:00-00:22 poor, 00:22-01:25 poor, 01:25-02:29 poor, 02:29-03:32 poor, 03:32-03:57 poor, 03:57-04:35 fair, 04:35-05:39 good, 05:39-06:42 fair, 06:42-07:39 good, 07:39-08:35 poor, 08:35-09:32 good, 09:32-10:29 poor, 10:29-11:26 fair, 11:26-12:22 good, 12:22-13:19 fair, 13:19-14:16 good, 14:16-15:12 poor, 15:12-16:09 good, 16:09-17:06 poor, 17:06-18:03 fair, 18:03-19:06 good, 19:06-20:09 fair, 20:09-21:12 good, 21:12-22:16 poor, 22:16-23:19 good, 23:19-00:00 poor
-  [ninestar] Fair 0.5 best The morning, before noon ⟨先勝 Win first⟩
-    + Good in the morning, poor in the afternoon. ⟨先勝 Win first⟩
+  [ninestar] Fair -0.5 best The morning, before noon ⟨先勝 Win first⟩
     + The day's energy supports you. ⟨day star 二黒土星, your main star 六白金星 (九星 Nine Star Ki)⟩
+    + Good in the morning, poor in the afternoon. ⟨先勝 Win first⟩
     ! No direction is lucky for you both this year and this month, so a move now goes against your Japanese stars. ⟨九星 Nine Star Ki⟩
+    ! The old almanac says not to move house today. ⟨十二直 危 Danger⟩
     slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 先勝 Win first⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
   [saju] Fair 0
@@ -3622,8 +3630,8 @@
     ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
     slots note: Day and night are each cut into eight stretches, from sunrise and from sunset, as most North Indian almanacs give them. The unlucky stretches are marked poor and the lucky midday stretch good. Before sunrise it still counts as the night before. ⟨choghadiya, Rahu Kalam, Yamaganda, Gulika, Vishti (Bhadra), Abhijit muhurta⟩
     slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 good, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 good, 08:07-09:32 poor, 09:32-10:57 good, 10:57-12:22 poor, 12:22-12:45 good, 12:45-13:47 poor, 13:47-15:12 poor, 15:12-16:37 good, 16:37-18:03 good, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 good
-2027-01-05 wd2: Fair score 10 (agree 2, against 2)
-  together: mixed 0, 3/5 agree [chinese 0.67×2, japanese 0, korean 0×2, thaiIndian -0.5×2, western -0.33]
+2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
+  together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 5.8 best 19:00–21:00: a lucky hour ⟨甲戌 hour · 黃道 司命⟩
     + The almanac marks today good for moving into a new home, moving house. ⟨宜 入宅 移徙⟩
     + A lucky day in the Chinese almanac. ⟨黃道 Yellow Path, 司命 Life Keeper⟩
@@ -3643,9 +3651,10 @@
     ! Today Mars puts pressure on your birth Moon. ⟨transiting Mars square natal Moon⟩
     slots note: Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle. ⟨planetary hours, Moon void of course⟩
     slots: 00:00-00:22 poor, 00:22-01:26 fair, 01:26-02:29 good, 02:29-03:32 fair, 03:32-04:36 good, 04:36-05:39 poor, 05:39-06:42 good, 06:42-07:39 poor, 07:39-08:36 fair, 08:36-09:32 good, 09:32-10:29 fair, 10:29-11:26 good, 11:26-12:23 poor, 12:23-13:19 good, 13:19-14:16 poor, 14:16-15:13 fair, 15:13-16:10 good, 16:10-17:06 fair, 17:06-18:03 good, 18:03-19:06 poor, 19:06-20:10 good, 20:10-21:13 poor, 21:13-22:16 fair, 22:16-23:20 good, 23:20-00:00 fair
-  [ninestar] Fair -1 best Morning or evening; avoid 11:00–13:00 ⟨友引 Pull a friend⟩
+  [ninestar] Avoid -2 best Morning or evening; avoid 11:00–13:00 ⟨友引 Pull a friend⟩
     + Good in the morning and the evening. ⟨友引 Pull a friend⟩
     ! No direction is lucky for you both this year and this month, so a move now goes against your Japanese stars. ⟨九星 Nine Star Ki⟩
+    ! The old almanac says not to move house today. ⟨十二直 危 Danger⟩
     slots note: The day in two-hour blocks, rated by the good and bad times of today in the six-day cycle. ⟨刻, 六曜 友引 Pull a friend⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
   [saju] Fair 0
@@ -3707,6 +3716,7 @@
     slots note: Daylight and darkness are each cut into twelve equal hours, from sunrise and from sunset. Each hour belongs to a planet and is rated by what that planet is good for, and by whether the Moon is idle. ⟨planetary hours, Moon void of course⟩
     slots: 00:00-00:23 fair, 00:23-01:26 good, 01:26-02:29 poor, 02:29-03:33 good, 03:33-04:36 poor, 04:36-05:39 fair, 05:39-06:43 good, 06:43-07:39 fair, 07:39-08:22 good, 08:22-08:36 poor, 08:36-09:33 poor, 09:33-10:30 poor, 10:30-11:26 poor, 11:26-12:23 poor, 12:23-13:20 poor, 13:20-14:17 poor, 14:17-15:13 poor, 15:13-16:10 poor, 16:10-16:18 poor, 16:18-17:07 good, 17:07-18:04 poor, 18:04-19:07 fair, 19:07-20:10 good, 20:10-21:13 fair, 21:13-22:17 good, 22:17-23:20 poor, 23:20-00:00 good
   [ninestar] Avoid -99 best The afternoon, from 14:00 ⟨先負 Lose first⟩
+    + The old almanac calls this a good day to move house. ⟨十二直 成 Complete⟩
     + Keep the morning quiet; the afternoon is better. ⟨先負 Lose first⟩
     ! A day when whatever starts does not come to fruit. ⟨不成就日 Day of no success⟩
     ! No direction is lucky for you both this year and this month, so a move now goes against your Japanese stars. ⟨九星 Nine Star Ki⟩
@@ -3811,8 +3821,8 @@
 
 ==================== move, th ====================
 
-2027-01-01 wd5: Avoid score -0.6 (agree 1, against 4)
-  together: avoid -0.57, 3/5 agree [chinese 0×2, japanese -1, korean -1×2, thaiIndian -0.5×2, western 0]
+2027-01-01 wd5: Avoid score -0.5 (agree 1, against 3)
+  together: avoid -0.5, 2/5 agree [chinese 0×2, japanese 0, korean -1×2, thaiIndian -0.5×2, western 0]
   [bazi] Avoid -4 best 17:00–19:00: ยามดี และเหมาะกับขึ้นบ้านใหม่ และย้ายบ้าน · 09:00–11:00: ยามดี และเหมาะกับขึ้นบ้านใหม่ และย้ายบ้าน · 15:00–17:00: ยามดี ⟨ยาม 乙酉 · 黃道 天德 (คุณธรรมสวรรค์) · ยาม 辛巳 · 黃道 明堂 (หอสว่าง) · ยาม 甲申 · 黃道 金匮 (หีบทอง)⟩
     + ปฏิทินจีนว่าวันนี้เหมาะกับขึ้นบ้านใหม่ และย้ายบ้าน ⟨宜 入宅 移徙⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 定 (มั่น)⟩
@@ -3839,8 +3849,10 @@
     ! วันนี้ดาวอังคารกดดันดาวจันทร์กำเนิดของคุณ ⟨ดาวอังคารจรทำมุมจตุโกณ⟩
     slots note: กลางวันและกลางคืนแบ่งเป็นสิบสองชั่วโมงเท่ากัน นับจากดวงอาทิตย์ขึ้นและตก แต่ละชั่วโมงมีดาวประจำ ให้คะแนนจากสิ่งที่ดาวนั้นเหมาะ และดูว่าดวงจันทร์ไม่ทำมุมกับดาวใดอยู่หรือไม่ ⟨ชั่วโมงดาว ดวงจันทร์ว่างราศี⟩
     slots: 00:00-00:21 good, 00:21-01:24 fair, 01:24-02:27 good, 02:27-03:31 poor, 03:31-04:34 good, 04:34-05:37 poor, 05:37-06:41 fair, 06:41-07:38 good, 07:38-08:34 fair, 08:34-09:31 good, 09:31-10:27 poor, 10:27-11:24 poor, 11:24-12:21 poor, 12:21-13:17 poor, 13:17-14:14 poor, 14:14-15:11 poor, 15:11-16:07 poor, 16:07-17:04 poor, 17:04-17:16 poor, 17:16-18:01 good, 18:01-19:04 poor, 19:04-20:08 fair, 20:08-21:11 good, 21:11-22:14 fair, 22:14-23:18 good, 23:18-00:00 poor
-  [ninestar] Avoid -3.5
+  [ninestar] Fair -0.5
+    + วันนี้ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง ⟨鬼宿日⟩
     + พลังของวันหนุนคุณ ⟨ดาวประจำวัน 八白土星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
+    + ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน ⟨十二直 定 (ลงตัว)⟩
     ! วันที่ร้ายที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย ⟨仏滅 (วันพระพุทธเจ้าดับ)⟩
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับดาวของคุณ ⟨九星 เก้าดาว⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนตามช่วงดีช่วงร้ายของวันนี้ในรอบหกวัน ⟨刻 六曜 仏滅 (วันพระพุทธเจ้าดับ)⟩
@@ -3911,8 +3923,8 @@
     slots: 00:00-00:21 poor, 00:21-01:24 good, 01:24-02:28 poor, 02:28-03:31 fair, 03:31-04:34 good, 04:34-05:38 fair, 05:38-06:41 good, 06:41-07:38 poor, 07:38-08:35 good, 08:35-09:31 poor, 09:31-10:28 fair, 10:28-11:25 good, 11:25-12:21 fair, 12:21-13:18 good, 13:18-14:15 poor, 14:15-15:11 good, 15:11-16:08 poor, 16:08-17:05 fair, 17:05-18:01 good, 18:01-19:05 fair, 19:05-20:08 good, 20:08-21:11 poor, 21:11-22:15 good, 22:15-23:18 poor, 23:18-00:00 fair
   [ninestar] Fair 0 best ได้ทั้งวัน ⟨大安 (สงบสุขใหญ่)⟩
     + วันดีที่สุดในรอบหกวัน ทำได้ทุกเรื่อง ⟨大安 (สงบสุขใหญ่)⟩
-    ! พลังของวันกดคุณ วันนี้จะรู้สึกกดดัน ⟨ดาวประจำวัน 九紫火星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับดาวของคุณ ⟨九星 เก้าดาว⟩
+    ! พลังของวันกดคุณ วันนี้จะรู้สึกกดดัน ⟨ดาวประจำวัน 九紫火星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนตามช่วงดีช่วงร้ายของวันนี้ในรอบหกวัน ⟨刻 六曜 大安 (สงบสุขใหญ่)⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
   [saju] Avoid -4
@@ -3976,9 +3988,10 @@
     ! วันนี้ดาวอังคารกดดันดาวจันทร์กำเนิดของคุณ ⟨ดาวอังคารจรทำมุมจตุโกณ⟩
     slots note: กลางวันและกลางคืนแบ่งเป็นสิบสองชั่วโมงเท่ากัน นับจากดวงอาทิตย์ขึ้นและตก แต่ละชั่วโมงมีดาวประจำ ให้คะแนนจากสิ่งที่ดาวนั้นเหมาะ และดูว่าดวงจันทร์ไม่ทำมุมกับดาวใดอยู่หรือไม่ ⟨ชั่วโมงดาว ดวงจันทร์ว่างราศี⟩
     slots: 00:00-00:21 fair, 00:21-01:25 good, 01:25-02:28 fair, 02:28-03:32 good, 03:32-04:35 poor, 04:35-05:38 good, 05:38-06:42 poor, 06:42-07:38 fair, 07:38-08:35 good, 08:35-09:32 fair, 09:32-10:28 good, 10:28-11:25 poor, 11:25-12:22 good, 12:22-13:18 poor, 13:18-14:15 fair, 14:15-15:12 good, 15:12-16:09 fair, 16:09-17:05 good, 17:05-18:02 poor, 18:02-19:05 good, 19:05-20:09 poor, 20:09-20:32 fair, 20:32-21:12 poor, 21:12-22:15 poor, 22:15-23:19 poor, 23:19-00:00 poor
-  [ninestar] Avoid -3 best เฉพาะ 11:00–13:00 ⟨赤口 (ปากแดง)⟩
-    ! ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00) ⟨赤口 (ปากแดง)⟩
+  [ninestar] Avoid -4 best เฉพาะ 11:00–13:00 ⟨赤口 (ปากแดง)⟩
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับดาวของคุณ ⟨九星 เก้าดาว⟩
+    ! ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00) ⟨赤口 (ปากแดง)⟩
+    ! ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน ⟨十二直 破 (แตก)⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนตามช่วงดีช่วงร้ายของวันนี้ในรอบหกวัน ⟨刻 六曜 赤口 (ปากแดง)⟩
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
   [saju] Avoid -99
@@ -4039,10 +4052,11 @@
     ! วันนี้ดาวอังคารกดดันดาวจันทร์กำเนิดของคุณ ⟨ดาวอังคารจรทำมุมจตุโกณ⟩
     slots note: กลางวันและกลางคืนแบ่งเป็นสิบสองชั่วโมงเท่ากัน นับจากดวงอาทิตย์ขึ้นและตก แต่ละชั่วโมงมีดาวประจำ ให้คะแนนจากสิ่งที่ดาวนั้นเหมาะ และดูว่าดวงจันทร์ไม่ทำมุมกับดาวใดอยู่หรือไม่ ⟨ชั่วโมงดาว ดวงจันทร์ว่างราศี⟩
     slots: 00:00-00:22 poor, 00:22-01:25 poor, 01:25-02:29 poor, 02:29-03:32 poor, 03:32-03:57 poor, 03:57-04:35 fair, 04:35-05:39 good, 05:39-06:42 fair, 06:42-07:39 good, 07:39-08:35 poor, 08:35-09:32 good, 09:32-10:29 poor, 10:29-11:26 fair, 11:26-12:22 good, 12:22-13:19 fair, 13:19-14:16 good, 14:16-15:12 poor, 15:12-16:09 good, 16:09-17:06 poor, 17:06-18:03 fair, 18:03-19:06 good, 19:06-20:09 fair, 20:09-21:12 good, 21:12-22:16 poor, 22:16-23:19 good, 23:19-00:00 poor
-  [ninestar] Fair 0.5 best ช่วงเช้าก่อนเที่ยง ⟨先勝 (ชนะก่อน)⟩
-    + ช่วงเช้าดี ช่วงบ่ายไม่ดี ⟨先勝 (ชนะก่อน)⟩
+  [ninestar] Fair -0.5 best ช่วงเช้าก่อนเที่ยง ⟨先勝 (ชนะก่อน)⟩
     + พลังของวันหนุนคุณ ⟨ดาวประจำวัน 二黒土星 ดาวประจำตัว 六白金星 (九星 เก้าดาว)⟩
+    + ช่วงเช้าดี ช่วงบ่ายไม่ดี ⟨先勝 (ชนะก่อน)⟩
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับดาวของคุณ ⟨九星 เก้าดาว⟩
+    ! ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน ⟨十二直 危 (อันตราย)⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนตามช่วงดีช่วงร้ายของวันนี้ในรอบหกวัน ⟨刻 六曜 先勝 (ชนะก่อน)⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
   [saju] Fair 0
@@ -4076,8 +4090,8 @@
     ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
     slots note: กลางวันและกลางคืนแบ่งเป็นอย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปฏิทินอินเดียเหนือส่วนใหญ่ ช่วงร้ายขึ้นว่าไม่ดี ช่วงเที่ยงที่ดีขึ้นว่าดี ก่อนอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน ⟨โจฆฑิยะ ราหูกาล ยมคัณฑะ คุลิกกาล วิษฏิ อภิชิตมุหูรตะ⟩
     slots: 00:00-00:22 poor, 00:22-01:57 poor, 01:57-03:32 good, 03:32-05:07 poor, 05:07-06:42 good, 06:42-08:07 good, 08:07-09:32 poor, 09:32-10:57 good, 10:57-12:22 poor, 12:22-12:45 good, 12:45-13:47 poor, 13:47-15:12 poor, 15:12-16:37 good, 16:37-18:03 good, 18:03-19:38 fair, 19:38-21:12 poor, 21:12-22:47 poor, 22:47-00:00 good
-2027-01-05 wd2: Fair score 10 (agree 2, against 2)
-  together: mixed 0, 3/5 agree [chinese 0.67×2, japanese 0, korean 0×2, thaiIndian -0.5×2, western -0.33]
+2027-01-05 wd2: Fair score 9.8 (agree 2, against 3)
+  together: mixed -0.16, 2/5 agree [chinese 0.67×2, japanese -1, korean 0×2, thaiIndian -0.5×2, western -0.33]
   [bazi] Good 5.8 best 19:00–21:00: ยามดี ⟨ยาม 甲戌 · 黃道 司命 (ผู้คุมชะตา)⟩
     + ปฏิทินจีนว่าวันนี้เหมาะกับขึ้นบ้านใหม่ และย้ายบ้าน ⟨宜 入宅 移徙⟩
     + วันดีตามปฏิทินจีน ⟨黃道 ทางเหลือง 司命 (ผู้คุมชะตา)⟩
@@ -4097,9 +4111,10 @@
     ! วันนี้ดาวอังคารกดดันดาวจันทร์กำเนิดของคุณ ⟨ดาวอังคารจรทำมุมจตุโกณ⟩
     slots note: กลางวันและกลางคืนแบ่งเป็นสิบสองชั่วโมงเท่ากัน นับจากดวงอาทิตย์ขึ้นและตก แต่ละชั่วโมงมีดาวประจำ ให้คะแนนจากสิ่งที่ดาวนั้นเหมาะ และดูว่าดวงจันทร์ไม่ทำมุมกับดาวใดอยู่หรือไม่ ⟨ชั่วโมงดาว ดวงจันทร์ว่างราศี⟩
     slots: 00:00-00:22 poor, 00:22-01:26 fair, 01:26-02:29 good, 02:29-03:32 fair, 03:32-04:36 good, 04:36-05:39 poor, 05:39-06:42 good, 06:42-07:39 poor, 07:39-08:36 fair, 08:36-09:32 good, 09:32-10:29 fair, 10:29-11:26 good, 11:26-12:23 poor, 12:23-13:19 good, 13:19-14:16 poor, 14:16-15:13 fair, 15:13-16:10 good, 16:10-17:06 fair, 17:06-18:03 good, 18:03-19:06 poor, 19:06-20:10 good, 20:10-21:13 poor, 21:13-22:16 fair, 22:16-23:20 good, 23:20-00:00 fair
-  [ninestar] Fair -1 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 ⟨友引 (ดึงเพื่อน)⟩
+  [ninestar] Avoid -2 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 ⟨友引 (ดึงเพื่อน)⟩
     + ดีช่วงเช้าและช่วงเย็น ⟨友引 (ดึงเพื่อน)⟩
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับดาวของคุณ ⟨九星 เก้าดาว⟩
+    ! ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน ⟨十二直 危 (อันตราย)⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ให้คะแนนตามช่วงดีช่วงร้ายของวันนี้ในรอบหกวัน ⟨刻 六曜 友引 (ดึงเพื่อน)⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
   [saju] Fair 0
@@ -4161,6 +4176,7 @@
     slots note: กลางวันและกลางคืนแบ่งเป็นสิบสองชั่วโมงเท่ากัน นับจากดวงอาทิตย์ขึ้นและตก แต่ละชั่วโมงมีดาวประจำ ให้คะแนนจากสิ่งที่ดาวนั้นเหมาะ และดูว่าดวงจันทร์ไม่ทำมุมกับดาวใดอยู่หรือไม่ ⟨ชั่วโมงดาว ดวงจันทร์ว่างราศี⟩
     slots: 00:00-00:23 fair, 00:23-01:26 good, 01:26-02:29 poor, 02:29-03:33 good, 03:33-04:36 poor, 04:36-05:39 fair, 05:39-06:43 good, 06:43-07:39 fair, 07:39-08:22 good, 08:22-08:36 poor, 08:36-09:33 poor, 09:33-10:30 poor, 10:30-11:26 poor, 11:26-12:23 poor, 12:23-13:20 poor, 13:20-14:17 poor, 14:17-15:13 poor, 15:13-16:10 poor, 16:10-16:18 poor, 16:18-17:07 good, 17:07-18:04 poor, 18:04-19:07 fair, 19:07-20:10 good, 20:10-21:13 fair, 21:13-22:17 good, 22:17-23:20 poor, 23:20-00:00 good
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 ⟨先負 (แพ้ก่อน)⟩
+    + ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน ⟨十二直 成 (สำเร็จ)⟩
     + ช่วงเช้าอยู่นิ่ง ๆ ไว้ ช่วงบ่ายดีกว่า ⟨先負 (แพ้ก่อน)⟩
     ! วันที่เริ่มอะไรก็มักไม่ออกดอกออกผล ⟨不成就日 วันไม่สำเร็จ⟩
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับดาวของคุณ ⟨九星 เก้าดาว⟩
