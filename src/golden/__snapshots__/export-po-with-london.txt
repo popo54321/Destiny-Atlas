@@ -319,7 +319,7 @@ Timing: Korean lunar dates, 절기 times and the 12직 month are in Korean time 
 ### Profile chart data (Po)
 
 Korean Saju (사주팔자) chart for Po
-Birth: 1994-04-15 09:31 Asia/Bangkok, male, true solar time (-18 min)
+Birth: 1994-04-15 09:31 Asia/Bangkok, male, birth time counted the Korean way as 09:13 (-18 min from the clock)
 시주 계사(癸巳): 천간 식신, 지지 정관; 지장간 여기 무(戊) 7일 정인, 중기 경(庚) 7일 겁재, 정기 병(丙) 16일 정관; 12운성 사 (자좌 태); 12신살 망신살 (년지) / 역마살 (일지); 납음 长流水
 일주 신미(辛未): 천간 일간, 지지 편인; 지장간 여기 정(丁) 9일 편관, 중기 을(乙) 3일 편재, 정기 기(己) 18일 편인; 12운성 쇠 (자좌 쇠); 12신살 반안살 (년지) / 화개살 (일지); 납음 路旁土
 월주 무진(戊辰): 천간 정인, 지지 정인; 지장간 여기 을(乙) 9일 편재, 중기 계(癸) 3일 식신, 정기 무(戊) 18일 정인; 12운성 묘 (자좌 관대); 12신살 월살 (년지) / 반안살 (일지); 납음 大林木
@@ -355,7 +355,7 @@ Birth: 1994-04-15 09:31 Asia/Bangkok, male, true solar time (-18 min)
 ### Profile chart data (London 1987)
 
 Korean Saju (사주팔자) chart for London 1987
-Birth: 1987-11-03 22:10 Europe/London, female, true solar time (16 min)
+Birth: 1987-11-03 22:10 Europe/London, female, birth time counted the Korean way as 22:09 (-1 min from the clock)
 시주 기해(己亥): 천간 상관, 지지 편관; 지장간 여기 무(戊) 7일 식신, 중기 갑(甲) 7일 편인, 정기 임(壬) 16일 편관; 12운성 절 (자좌 태); 12신살 지살 (년지) / 망신살 (일지); 납음 平地木
 일주 병진(丙辰): 천간 일간, 지지 식신; 지장간 여기 을(乙) 9일 정인, 중기 계(癸) 3일 정관, 정기 무(戊) 18일 식신; 12운성 관대 (자좌 관대); 12신살 반안살 (년지) / 화개살 (일지); 납음 沙中土
 월주 경술(庚戌): 천간 편재, 지지 식신; 지장간 여기 신(辛) 9일 정재, 중기 정(丁) 3일 겁재, 정기 무(戊) 18일 식신; 12운성 묘 (자좌 쇠); 12신살 천살 (년지) / 월살 (일지); 납음 钗钏金

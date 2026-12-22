@@ -237,12 +237,13 @@ export function ziweiChart(bazi: ChartResult): ZiweiChart | null {
     lunarYear: l.year,
   })
   const t = bazi.input.time
+  const bySun = chart.input.useTrueSolarTime
   c.birth = {
     solar: `${chart.input.date.year}-${pad2(chart.input.date.month)}-${pad2(chart.input.date.day)}`,
-    clock: `${pad2(t.hour)}:${pad2(t.minute)}${chart.solarCorrectionMinutes ? ` (sun time ${pad2(u.hour)}:${pad2(u.minute)})` : ''}`,
+    clock: `${pad2(t.hour)}:${pad2(t.minute)}${chart.solarCorrectionMinutes ? ` (${bySun ? 'sun time' : 'without summer time'} ${pad2(u.hour)}:${pad2(u.minute)})` : ''}`,
     lunarText: lunarText(l),
     time: `${pad2(t.hour)}:${pad2(t.minute)}`,
-    sunTime: chart.solarCorrectionMinutes ? `${pad2(u.hour)}:${pad2(u.minute)}` : undefined,
+    sunTime: bySun && chart.solarCorrectionMinutes ? `${pad2(u.hour)}:${pad2(u.minute)}` : undefined,
   }
   if (u.hour === 23) {
     const n: ZiweiNote = { kind: 'zi', nextDay: chart.input.ziHourRule === 'next-day' }

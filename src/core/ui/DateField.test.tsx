@@ -82,3 +82,56 @@ test('a date set from outside fills the boxes', () => {
   act(() => box.querySelector('button')!.click())
   expect([...box.querySelectorAll('select')].map((s) => s.value).concat(year().value)).toEqual(['29', '02', '2000'])
 })
+
+// J68: a พ.ศ. year before 2484 with a month from January to March may be copied from an old certificate.
+function Birth({ start }: { start: string }) {
+  const [v, setV] = useState(start)
+  const [asked, setAsked] = useState(false)
+  return <DateField label="Birth date" value={v} onChange={(x) => { said.push(x); setV(x) }} onOldYear={asked ? undefined : (x) => { said.push(x); setV(x); setAsked(true) }} />
+}
+const birth = (start: string) => act(() => root.render(<Birth start={start} />))
+const answers = () => [...box.querySelectorAll<HTMLButtonElement>('.old-year button')]
+
+test('asks about an old Thai year, and changes nothing until it is answered', () => {
+  setLang('th')
+  birth('1990-02-10')
+  expect(answers()).toHaveLength(0)
+  type('2480')
+  expect(said.at(-1)).toBe('1937-02-10')
+  expect(answers().map((b) => b.textContent)).toEqual(['ใช่ นับเป็น พ.ศ. 2481 (ค.ศ. 1938)', 'ไม่ใช่ ปีนี้นับแบบปัจจุบันแล้ว'])
+  act(() => answers()[0].click())
+  expect([said.at(-1), year().value, answers().length]).toEqual(['1938-02-10', '2481', 0])
+})
+
+test('a saved date stays as it is, and "no" keeps it', () => {
+  setLang('th')
+  birth('1937-02-10')
+  expect(said).toEqual([])
+  act(() => answers()[1].click())
+  expect([said, answers().length]).toEqual([['1937-02-10'], 0])
+})
+
+test('does not ask about a year typed the Western way, a later month, or where it is no birth date', () => {
+  setLang('en')
+  birth('1937-02-10')
+  expect(answers()).toHaveLength(0) // English shows AD, so the year was read as AD
+  type('2480')
+  expect(answers()).toHaveLength(2)
+  type('1937')
+  expect(answers()).toHaveLength(0)
+  type('2480')
+  pickDay(1, '05')
+  expect(answers()).toHaveLength(0)
+  show('1937-02-10')
+  setLang('th')
+  expect(answers()).toHaveLength(0)
+})
+
+test('29 February goes with the year that has one', () => {
+  setLang('th')
+  birth('2000-02-29')
+  type('2482') // 1939 has no such day, 1940 has
+  expect(answers()).toHaveLength(1)
+  act(() => answers()[0].click())
+  expect(said.at(-1)).toBe('1940-02-29')
+})

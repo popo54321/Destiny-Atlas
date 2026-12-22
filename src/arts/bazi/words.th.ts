@@ -494,6 +494,7 @@ const FAMILY_LIFE: Record<PillarKey, string> = {
 const ENGINE_NOTE: Record<string, string> = {
   'Birth time unknown: hour pillar left out; noon used for the other pillars.': 'ไม่รู้เวลาเกิด จึงไม่มีเสายาม และใช้เวลาเที่ยงวันคำนวณเสาอื่น',
   'True solar time needs a longitude; clock time used instead.': 'เวลาสุริยะจริงต้องใช้ลองจิจูด จึงใช้เวลานาฬิกาแทน',
+  'The clocks were ahead for summer time at this birth. That is taken off before the day and hour are counted.': 'ตอนที่เกิด ที่นั่นปรับนาฬิกาให้เร็วขึ้นช่วงหน้าร้อน แอปหักส่วนนั้นออกก่อนนับวันและยาม',
   'Luck pillar start date is approximate because the birth time is unknown.': 'วันเริ่มวัยจรเป็นค่าประมาณ เพราะไม่รู้เวลาเกิด',
 }
 

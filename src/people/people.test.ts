@@ -98,15 +98,26 @@ describe('gender migration', () => {
 describe('how each art counts a birth', () => {
   const lines = (time: string, extra = {}) => birthCount({ ...DEFAULT_FORM, date: '1994-04-15', time, ...extra })!
   it('gives the time by the sun and the Thai day', () => {
-    const [sun, thai] = lines('09:31')
+    const [sun, , thai] = lines('09:31')
     expect(sun.text).toBe('by the sun at your birth place. 09:31 on the clock was 09:12 by the sun.')
     expect(thai.text).toContain('born on Friday')
-    expect(lines('03:00')[1].text).toContain('born on Thursday')
+    expect(lines('03:00')[2].text).toContain('born on Thursday')
   })
   it('explains a late-night birth, a missing map position and a missing time', () => {
-    expect(lines('23:40')[0].text).toContain('Korean Saju stays on the same day')
+    expect(lines('23:40')[0].text).toContain('already count the next day')
+    expect(lines('23:40')[1].text).toContain('stays on the same day')
     expect(lines('09:31', { place: null, manualZone: 'Asia/Bangkok' })[0].text).toContain('by the clock')
     expect(lines('09:31', { timeUnknown: true })[0].arts).toBe('Without a birth time')
+  })
+  it('says how Korean Saju counts, and when summer time was taken off (J68)', () => {
+    const seoul = { name: 'Seoul', country: 'South Korea', latitude: 37.57, longitude: 126.98, timeZone: 'Asia/Seoul' }
+    expect(lines('09:31')[1].text).toContain('09:31 on the clock counts as 09:13')
+    expect(lines('00:20', { date: '1990-05-06', place: seoul })[1].text).toContain('not midnight yet, so Korean Saju takes your day of birth as Saturday 5 May 1990')
+    const summer = lines('09:30', { date: '1988-07-15', place: seoul })
+    expect(summer[1].text).toContain('09:30 on the clock counts as 08:00')
+    for (const l of summer.slice(0, 2)) expect(l.text).toContain('an hour ahead for summer time')
+    expect(lines('09:30', { date: '1988-07-15', place: null, manualZone: 'Asia/Shanghai' })[0].text).toContain('09:30 on the clock counts as 08:30')
+    expect(lines('09:30', { date: '1990-07-15', place: seoul })[1].text).not.toContain('summer')
   })
 })
 

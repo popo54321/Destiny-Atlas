@@ -13,6 +13,8 @@ export interface FormState {
   manualLongitude: string
   manualLatitude: string
   gender: Gender
+  /** The person has said which count the พ.ศ. year of a birth in January to March before 2484 is in, so it is not asked again. */
+  thaiYearChecked?: boolean
 }
 
 export const DEFAULT_FORM: FormState = {
