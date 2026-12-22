@@ -99,8 +99,11 @@ export const EVERYDAY_CHANTS: Chant[] = [
         means: b('All living things share birth, old age, illness and death with us. May they bear no grudges, hurt no one, have no pain in body or mind, and keep themselves safe and happy.', 'สัตว์ทั้งหลายที่เป็นเพื่อนทุกข์ เกิด แก่ เจ็บ ตายด้วยกัน ขออย่าได้มีเวรต่อกัน อย่าได้เบียดเบียนกัน อย่าได้ทุกข์กายทุกข์ใจ ขอให้มีความสุขและพ้นจากภัย'),
       },
     ],
+    notes: [
+      b('Some books, a book of morning and evening chants among them, add one more line for yourself, just before the last: อะหัง อะนีโฆ โหมิ (a-hang a-ni-kho ho-mi), “may I have no pain in body or mind”. Many books leave it out. You can say it either way.', 'บางตำรา รวมทั้งหนังสือทำวัตรเช้าทำวัตรเย็นเล่มหนึ่ง มีบทแผ่เมตตาให้ตัวเองเพิ่มอีกหนึ่งบรรทัดก่อนบรรทัดสุดท้าย คือ อะหัง อะนีโฆ โหมิ แปลว่า ขอให้ข้าพเจ้าไม่มีทุกข์กายทุกข์ใจ หลายตำราไม่มีบรรทัดนี้ สวดแบบไหนก็ได้'),
+    ],
     places: [],
-    sources: [SRC.pahungWongnai, SRC.pahungSanook, SRC.pahungThairath],
+    sources: [SRC.pahungWongnai, SRC.pahungSanook, SRC.pahungThairath, SRC.templeBook, SRC.mettaShopee, SRC.mettaThairath],
   },
   {
     id: 'share-merit',
@@ -111,13 +114,18 @@ export const EVERYDAY_CHANTS: Chant[] = [
     namo: false,
     rounds: ONCE,
     when: b('After making merit, giving food to monks, or chanting.', 'หลังทำบุญ ใส่บาตร หรือสวดมนต์เสร็จ'),
+    prepare: [b('Clean water and a bowl to pour it into. With no water, put your hands together and share the merit in your mind.', 'น้ำสะอาดกับภาชนะรองน้ำ ถ้าไม่มีน้ำ พนมมือแล้วตั้งใจอุทิศบุญก็ได้')],
+    how: [
+      b('Pour the water slowly into the bowl while you say the words.', 'ค่อยๆ รินน้ำลงภาชนะระหว่างสวด'),
+      b('Afterwards, pour that water at the foot of a tree, or on any clean ground.', 'สวดจบแล้วนำน้ำไปรดโคนต้นไม้ ถ้าไม่มีต้นไม้ รดตรงที่สะอาดก็ได้'),
+    ],
     parts: [
       {
-        text: 'อิทัง เม มาตาปิตูนัง โหตุ สุขิตา โหนตุ มาตาปิตะโร\nอิทัง เม ญาตินัง โหตุ สุขิตา โหนตุ ญาตะโย\nอิทัง เม คุรูปัชฌายาจริยานัง โหตุ สุขิตา โหนตุ คุรูปัชฌายาจริยา\nอิทัง สัพพะ เทวะตานัง โหตุ สุขิตา โหนตุ สัพเพ เทวา\nอิทัง สัพพะเปตานัง โหตุ สุขิตา โหนตุ สัพเพ เปตา\nอิทัง สัพพะ เวรีนัง โหตุ สุขิตา โหนตุ สัพเพ เวรี\nอิทัง สัพพะสัตตานัง โหตุ สุขิตา โหนตุ สัพเพ สัตตา',
+        text: 'อิทัง เม มาตาปิตูนัง โหตุ สุขิตา โหนตุ มาตาปิตะโร\nอิทัง เม ญาตีนัง โหตุ สุขิตา โหนตุ ญาตะโย\nอิทัง เม คุรูปัชฌายาจริยานัง โหตุ สุขิตา โหนตุ คุรูปัชฌายาจริยา\nอิทัง สัพพะ เทวะตานัง โหตุ สุขิตา โหนตุ สัพเพ เทวา\nอิทัง สัพพะเปตานัง โหตุ สุขิตา โหนตุ สัพเพ เปตา\nอิทัง สัพพะ เวรีนัง โหตุ สุขิตา โหนตุ สัพเพ เวรี\nอิทัง สัพพะสัตตานัง โหตุ สุขิตา โหนตุ สัพเพ สัตตา',
         means: b('May this merit reach my parents, and may they be happy. The lines after it say the same for relatives, for teachers, for the gods, for hungry spirits, for those I have wronged, and for every living thing.', 'ขอบุญนี้ไปถึงพ่อแม่ ขอให้พ่อแม่มีความสุข บรรทัดต่อๆ ไปขอแบบเดียวกันให้ญาติ ครูอุปัชฌาย์อาจารย์ เทวดา เปรต เจ้ากรรมนายเวร และสัตว์ทั้งหลาย'),
       },
     ],
     places: [],
-    sources: [SRC.pahungWongnai, SRC.pahungSanook],
+    sources: [SRC.pahungWongnai, SRC.pahungSanook, SRC.waterSanook, SRC.waterThairath, SRC.tirokudda],
   },
 ]
