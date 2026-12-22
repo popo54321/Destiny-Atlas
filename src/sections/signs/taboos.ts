@@ -42,7 +42,7 @@ export const TABOO_SIGNS: readonly Sign[] = [
     topic: 'taboos',
     names: { en: 'Cutting your hair on a Wednesday', th: 'ตัดผมวันพุธ' },
     readings: [
-      { tradition: 'thai', tone: 'bad', meaning: { en: 'Wednesday is the one day not to have a haircut: it is the unlucky day (วันกาลกิณี) for it, and a cut is said to make your luck drain away. The story most often told is that Wednesday was the day the king had his hair cut, so the barbers were at the palace. Another says Wednesday is a day of growth, so nothing should be cut, not even trees.', th: 'วันพุธเป็นวันเดียวที่ห้ามตัดผม เพราะเป็นวันกาลกิณีของการตัดผม ตัดแล้วโชคจะไหลออก เรื่องที่เล่ากันมากที่สุดคือวันพุธเป็นวันที่พระเจ้าแผ่นดินทรงตัดพระเกศา ช่างตัดผมจึงต้องเข้าวัง อีกเรื่องว่าวันพุธเป็นวันแห่งการเจริญงอกงาม จึงไม่ควรตัดอะไร แม้แต่ต้นไม้' } },
+      { tradition: 'thai', tone: 'bad', meaning: { en: 'Wednesday is the one day not to have a haircut: it is the unlucky day (วันกาลกิณี) for it, and a cut is said to make your luck drain away. The story most often told is that Wednesday was the day the king had his hair cut, so the barbers were at the palace. Another says Wednesday is a day of growth, so nothing should be cut, not even trees.', th: 'วันพุธเป็นวันเดียวที่ห้ามตัดผม เพราะเป็นวันกาลกิณีของการตัดผม ตัดแล้วโชคจะไหลออก เรื่องที่เล่ากันมากที่สุดคือวันพุธเป็นวันที่พระเจ้าแผ่นดินทรงพระเครื่องใหญ่ (ตัดผม) ช่างตัดผมจึงต้องเข้าวัง อีกเรื่องว่าวันพุธเป็นวันแห่งการเจริญงอกงาม จึงไม่ควรตัดอะไร แม้แต่ต้นไม้' } },
     ],
     tables: [
       {
@@ -70,10 +70,10 @@ export const TABOO_SIGNS: readonly Sign[] = [
     names: { en: 'Cutting your nails at night', th: 'ตัดเล็บตอนกลางคืน', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: '夜爪' }] },
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'It disturbs the souls of your ancestors.', th: 'จะรบกวนวิญญาณบรรพบุรุษ' } },
-      { tradition: 'japanese', tone: 'bad', meaning: { en: 'If you cut your nails at night, you won’t be with your parents when they die. One reason: “night nails” (夜爪, yozume) sounds like a word for a shortened life (世詰め).', th: 'ถ้าตัดเล็บตอนกลางคืน จะไม่ได้อยู่ดูใจพ่อแม่ตอนท่านตาย เหตุผลหนึ่งคือ “เล็บกลางคืน” (夜爪 โยซุเมะ) ออกเสียงคล้ายคำที่แปลว่าชีวิตสั้น (世詰め)' } },
-      { tradition: 'korean', tone: 'bad', meaning: { en: 'A mouse eats the clippings and turns into a double of you, which does wicked things and in the end steals your soul.', th: 'หนูจะมากินเศษเล็บแล้วกลายร่างเป็นตัวเรา ไปทำเรื่องร้าย ๆ และสุดท้ายขโมยวิญญาณของเราไป' } },
+      { tradition: 'japanese', tone: 'bad', meaning: { en: 'If you cut your nails at night, you won’t be with your parents when they die. One reason: “night nails” (夜爪, yozume) sounds like a word for a shortened life (世詰め).', th: 'ถ้าตัดเล็บตอนกลางคืน จะไม่ได้อยู่ดูใจพ่อแม่ในวาระสุดท้าย เหตุผลหนึ่งคือ “เล็บกลางคืน” (夜爪 โยซุเมะ) ออกเสียงคล้ายคำที่แปลว่าชีวิตสั้น (世詰め)' } },
+      { tradition: 'korean', tone: 'bad', meaning: { en: 'A mouse eats the clippings and turns into a double of you, which does wicked things and in the end steals your soul.', th: 'หนูจะมากินเศษเล็บแล้วกลายร่างเป็นตัวเรา ไปทำเรื่องร้ายๆ และสุดท้ายขโมยวิญญาณของเราไป' } },
     ],
-    known: { en: 'Before electric light, people cut their nails with small knives in the dark and hurt themselves easily, so the rule kept them safe.', th: 'สมัยก่อนไม่มีไฟฟ้า คนตัดเล็บด้วยมีดเล็ก ๆ ในที่มืด บาดมือได้ง่าย ข้อห้ามนี้จึงช่วยให้ปลอดภัย' },
+    known: { en: 'Before electric light, people cut their nails with small knives in the dark and hurt themselves easily, so the rule kept them safe.', th: 'สมัยก่อนไม่มีไฟฟ้า คนตัดเล็บด้วยมีดเล็กๆ ในที่มืด บาดมือได้ง่าย ข้อห้ามนี้จึงช่วยให้ปลอดภัย' },
     sources: [S.smartLocal, S.liveJapan, S.getnavi, S.japan, S.joongang, S.koreaNet],
   },
   {
@@ -94,7 +94,7 @@ export const TABOO_SIGNS: readonly Sign[] = [
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'Point at a rainbow and your finger will become stunted (นิ้วกุด). Some legends make the rainbow the god Indra’s bow, so pointing at it is rude.', th: 'ชี้รุ้งแล้วนิ้วจะกุด บางตำนานว่ารุ้งคือคันศรของพระอินทร์ การชี้จึงไม่สุภาพ' } },
     ],
-    undo: [{ tradition: 'thai', text: { en: 'If you point by accident, wipe the finger on your bottom, a light-hearted folk fix.', th: 'ถ้าเผลอชี้ ให้เอานิ้วนั้นถูกับก้น เป็นวิธีแก้แบบขำ ๆ ที่เล่ากันมา' } }],
+    undo: [{ tradition: 'thai', text: { en: 'If you point by accident, wipe the finger on your bottom, a light-hearted folk fix.', th: 'ถ้าเผลอชี้ ให้เอานิ้วนั้นถูกับก้น เป็นวิธีแก้แบบขำๆ ที่เล่ากันมา' } }],
     known: { en: 'A rainbow is sunlight split by raindrops, and nothing happens to your finger. The rule may have kept children indoors in the rain, or watching their step on muddy ground instead of looking up.', th: 'รุ้งคือแสงแดดที่หักเหผ่านหยดน้ำ นิ้วไม่เป็นอะไร ข้อห้ามนี้อาจมีไว้ให้เด็กอยู่ในบ้านตอนฝนตก หรือให้ดูทางเวลาเดินบนพื้นโคลนแทนที่จะแหงนมองฟ้า' },
     sources: [S.thairathRainbow, S.timeout, S.smartLocal],
   },
@@ -103,7 +103,7 @@ export const TABOO_SIGNS: readonly Sign[] = [
     topic: 'taboos',
     names: { en: 'Sweeping the house at night', th: 'กวาดบ้านตอนกลางคืน' },
     readings: [
-      { tradition: 'thai', tone: 'bad', meaning: { en: 'Sweeping after dark sweeps your money and luck out of the house; night is also when the house spirits rest.', th: 'กวาดบ้านตอนค่ำจะกวาดเงินและโชคออกจากบ้าน และกลางคืนเป็นเวลาที่ผีบ้านพักผ่อน' } },
+      { tradition: 'thai', tone: 'bad', meaning: { en: 'Sweeping after dark sweeps your money and luck out of the house; night is also when the house spirits rest.', th: 'กวาดบ้านตอนค่ำจะกวาดเงินและโชคออกจากบ้าน และกลางคืนเป็นเวลาที่ผีบ้านผีเรือนพักผ่อน' } },
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'In feng shui, sweeping dust out of the front door at night sweeps away wealth and good energy (氣).', th: 'ตามฮวงจุ้ย กวาดฝุ่นออกประตูหน้าบ้านตอนกลางคืน จะกวาดทรัพย์และพลังดี (氣) ออกไป' } },
     ],
     known: { en: 'By lamp or candle light, rings and coins could be swept out without anyone noticing, and the dust and noise disturb people going to bed.', th: 'สมัยใช้ตะเกียงหรือเทียน แหวนหรือเหรียญอาจถูกกวาดทิ้งโดยไม่รู้ตัว ฝุ่นและเสียงยังรบกวนคนที่จะนอน' },
@@ -122,7 +122,7 @@ export const TABOO_SIGNS: readonly Sign[] = [
   {
     id: 'name-in-red-ink',
     topic: 'taboos',
-    names: { en: 'Writing a living person’s name in red ink', th: 'เขียนชื่อคนเป็นด้วยหมึกแดง' },
+    names: { en: 'Writing a living person’s name in red ink', th: 'เขียนชื่อคนที่ยังมีชีวิตด้วยหมึกแดง' },
     readings: [
       { tradition: 'korean', tone: 'bad', meaning: { en: 'A name in red means that person will die, so it is very rude. Red was used for the names of the dead in family records.', th: 'เขียนชื่อด้วยสีแดงแปลว่าคนนั้นจะตาย จึงเป็นเรื่องไม่สุภาพมาก เพราะสมัยก่อนใช้สีแดงเขียนชื่อคนตายในบันทึกตระกูล' } },
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'It is said to shorten the person’s life: officials once wrote death sentences in red, and in folk belief the King of Hell marks the souls to be taken in red in his book of life and death.', th: 'เชื่อว่าจะทำให้อายุสั้น เพราะขุนนางสมัยก่อนใช้หมึกแดงเขียนโทษประหาร และตามความเชื่อพื้นบ้าน ยมบาลใช้สีแดงวงชื่อคนที่จะต้องตายในบัญชีเกิดตาย' } },
@@ -136,8 +136,8 @@ export const TABOO_SIGNS: readonly Sign[] = [
     topic: 'taboos',
     names: { en: 'Praising a baby as beautiful', th: 'ชมเด็กว่าน่ารัก' },
     readings: [
-      { tradition: 'thai', tone: 'bad', meaning: { en: 'Calling a newborn beautiful may draw spirits, who like pretty babies and might take them, so people say “ugly” (น่าเกลียด) as a loving word instead. Not every family keeps to this.', th: 'ชมเด็กแรกเกิดว่าน่ารัก อาจเรียกผีมา เพราะผีชอบเด็กหน้าตาดีและอาจเอาตัวไป คนจึงพูดว่า “น่าเกลียด” แทนคำเอ็นดู แต่ไม่ใช่ทุกบ้านที่ถือ' } },
-      { tradition: 'indian', tone: 'neutral', meaning: { en: 'Children get a small black spot on the cheek to keep off the evil eye (nazar), the harm said to come from envious looks.', th: 'จะแต้มจุดดำเล็ก ๆ ที่แก้มเด็ก กันสายตาอิจฉาที่เชื่อว่าทำให้เกิดเรื่องร้าย (นาซาร์)' } },
+      { tradition: 'thai', tone: 'bad', meaning: { en: 'Calling a newborn beautiful may draw spirits, who like pretty babies and might take them, so people say “ugly” (น่าเกลียด) as a loving word instead. Not every family keeps to this.', th: 'ชมเด็กแรกเกิดว่าน่ารัก อาจเรียกผีมา เพราะผีชอบเด็กหน้าตาดีและอาจเอาตัวไป คนจึงพูดว่า “น่าเกลียดน่าชัง” แทนคำชม แต่ไม่ใช่ทุกบ้านที่ถือ' } },
+      { tradition: 'indian', tone: 'neutral', meaning: { en: 'Children get a small black spot on the cheek to keep off the evil eye (nazar), the harm said to come from envious looks.', th: 'จะแต้มจุดดำเล็กๆ ที่แก้มเด็ก กันสายตาอิจฉาที่เชื่อว่าทำให้เกิดเรื่องร้าย (นาซาร์)' } },
       { tradition: 'western', where: { en: 'Mexico and Central America', th: 'เม็กซิโกและอเมริกากลาง' }, tone: 'neutral', meaning: { en: 'Someone who admires a baby should touch the child, which is said to stop the evil eye.', th: 'ใครชมเด็กควรแตะตัวเด็กด้วย เชื่อว่าจะกันสายตาอิจฉาได้' } },
     ],
     sources: [S.timeout, S.nazar, S.evilEye],
@@ -157,7 +157,7 @@ export const TABOO_SIGNS: readonly Sign[] = [
     id: 'singing-while-cooking',
     topic: 'taboos',
     names: { en: 'Singing while you cook', th: 'ร้องเพลงในครัว' },
-    readings: [{ tradition: 'thai', tone: 'bad', meaning: { en: 'Sing while you cook and you will marry an old man (จะได้ผัวแก่).', th: 'ร้องเพลงตอนทำกับข้าวจะได้ผัวแก่' } }],
+    readings: [{ tradition: 'thai', tone: 'bad', meaning: { en: 'Sing while you cook and you will marry an old man (จะได้สามีแก่).', th: 'ร้องเพลงตอนทำกับข้าวจะได้สามีแก่' } }],
     known: { en: 'It keeps the cook’s mind on the job: a cook who isn’t paying attention burns the food or cuts a finger.', th: 'ช่วยให้คนทำครัวมีสมาธิ ถ้าใจลอยอาจทำอาหารไหม้หรือมีดบาดมือ' },
     sources: [S.timeout, S.sanookBeliefs],
   },
@@ -166,7 +166,7 @@ export const TABOO_SIGNS: readonly Sign[] = [
     topic: 'taboos',
     names: { en: 'Stepping on the doorsill', th: 'เหยียบธรณีประตู', local: [{ lang: { en: 'Korean', th: 'เกาหลี' }, text: '문지방' }] },
     readings: [
-      { tradition: 'thai', tone: 'bad', meaning: { en: 'A guardian spirit of the house lives in the raised sill, so stepping on it is rude and may bring bad luck. Step over it.', th: 'ธรณีประตูเป็นที่อยู่ของเทวดาหรือผีที่เฝ้าบ้าน เหยียบแล้วไม่เคารพและอาจโชคร้าย ให้ก้าวข้าม' } },
+      { tradition: 'thai', tone: 'bad', meaning: { en: 'A guardian spirit of the house lives in the raised sill, so stepping on it is rude and may bring bad luck. Step over it.', th: 'ธรณีประตูเป็นที่อยู่ของเทวดาหรือผีที่เฝ้าบ้าน เหยียบถือว่าลบหลู่ท่านและอาจโชคร้าย ให้ก้าวข้าม' } },
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'Inside the sill belongs to the family, or in a temple to its god, so stepping on it is disrespectful.', th: 'ด้านในธรณีประตูเป็นเขตของเจ้าของบ้าน หรือของเทพในศาลเจ้า เหยียบจึงไม่เคารพ' } },
       { tradition: 'korean', tone: 'bad', meaning: { en: 'The sill of the front door is the line between this world and the next, and stepping on it can bring misfortune.', th: 'ธรณีประตูหน้าบ้านเป็นเส้นแบ่งโลกนี้กับโลกหน้า เหยียบแล้วอาจโชคร้าย' } },
     ],

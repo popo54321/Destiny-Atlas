@@ -46,7 +46,7 @@ export const BAZI_GD_PLAIN_TH: BaziGdWords = {
     const off = `建除 ${officer(f.officer)}`
     if (f.officerGood === true) reasons.push(withTerm('ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี', off))
     else if (f.monthBreak === 'allowed') reasons.push(withTerm('วันนี้ขัดกับเดือน แต่เรื่องนี้อยู่ในไม่กี่อย่างที่ปฏิทินยังให้ทำ', '月破 建除 破'))
-    else if (f.officerGood === false && !f.monthBreak) warnings.push(withTerm('ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันอ่อน ไม่ดีกับการเริ่มเรื่องใหม่', off))
+    else if (f.officerGood === false && !f.monthBreak) warnings.push(withTerm('ในรอบสิบสองวันของปฏิทิน วันนี้ไม่เหมาะจะเริ่มเรื่องใหม่', off))
     if (f.mansion) reasons.push(withTerm('กลุ่มดาวประจำวันนี้เป็นกลุ่มดี', `二十八宿 ${f.mansion}`))
     const p = f.person
     if (p) {

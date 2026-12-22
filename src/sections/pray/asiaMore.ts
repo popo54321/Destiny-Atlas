@@ -240,11 +240,11 @@ export const ASIA_MORE_PLACES: Place[] = [
     howToPray: [
       b('Walk in through the Kaminarimon gate and along Nakamise Street to the main hall.', 'เดินผ่านประตูคามินาริมอน ตามถนนนากามิเซะ ไปที่วิหารหลัก'),
       b('Drop a coin in the box, put your hands together and make your wish.', 'หยอดเหรียญลงกล่อง พนมมือ แล้วอธิษฐาน'),
-      b('Draw a fortune slip (omikuji) for an answer to your question.', 'เสี่ยงเซียมซี (โอมิคุจิ) ถามคำถามในใจ'),
+      b('Draw a fortune slip (omikuji) for an answer to your question.', 'เสี่ยงเซียมซี (โอมิกุจิ) ถามคำถามในใจ'),
     ],
     offerings: [COINS, b('People also take home a lucky charm (omamori) for study, work or health.', 'คนนิยมเช่าเครื่องรางโอมาโมริกลับไป เสริมเรื่องเรียน งาน หรือสุขภาพ')],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b('About 5 minutes’ walk from Asakusa station on the Tokyo Metro Ginza Line. From Tokyo station, take the JR to Ueno and change to the Ginza Line.', 'เดินจากสถานีอาซากุสะ (โตเกียวเมโทร สายกินซะ) ไม่เกิน 5 นาที ถ้ามาจากสถานีโตเกียว นั่ง JR ไปสถานีอุเอโนะ แล้วต่อสายกินซะ'),
+    visitNote: b('About 5 minutes’ walk from Asakusa station on the โตเกียวเมโทร Ginza Line. From Tokyo station, take the JR to Ueno and change to the Ginza Line.', 'เดินจากสถานีอาซากุสะ (โตเกียวเมโทร สายกินซะ) ไม่เกิน 5 นาที ถ้ามาจากสถานีโตเกียว นั่ง JR ไปสถานีอุเอโนะ แล้วต่อสายกินซะ'),
     sources: [SRC.poTraveloka470834, SRC.poMushroomtrMakemeri],
   },
   // Korea

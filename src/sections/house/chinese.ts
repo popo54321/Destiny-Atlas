@@ -162,7 +162,7 @@ export const CHINESE_TIPS: HouseTip[] = [
       'คนจีนสมัยก่อนวางศพให้เท้าชี้ไปทางประตู เพื่อหามโลงออกโดยเอาเท้าออกก่อน เตียงที่ปลายเท้าชี้ตรงออกประตูห้องนอนจึงไม่นิยม หนังสือฝรั่งบางเล่มเรียกว่า "ท่าโลงศพ" ซินแสไต้หวันนับประตูห้องน้ำ ประตูระเบียง และหน้าต่างเป็นประตูด้วย',
     ),
     doThis: [b('Move the bed out of line with the door, or put a screen or a bench at its foot.', 'ขยับเตียงให้พ้นแนวประตู หรือวางฉากกั้นหรือม้านั่งไว้ปลายเตียง')],
-    avoid: [b('The bedroom door opening straight onto the head of the bed.', 'ประตูห้องนอนที่เปิดมาเจอหัวเตียงตรง ๆ')],
+    avoid: [b('The bedroom door opening straight onto the head of the bed.', 'ประตูห้องนอนที่เปิดมาเจอหัวเตียงตรงๆ')],
     sources: [SRC.bellaBedroom, SRC.livingetcBed, SRC.epochBedroom],
   },
   {
@@ -272,7 +272,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('Square and regular is best. Each missing corner is tied to a family member, and a house wider at the front than the back is a “dustpan”.', 'บ้านเหลี่ยมเรียบดีที่สุด มุมที่แหว่งแต่ละมุมโยงกับคนในบ้านแต่ละคน และบ้านหน้ากว้างหลังแคบเรียกว่าบ้านทรงบุ้งกี๋'),
     belief: b(
       'Feng shui likes a home that is square and regular (方正) and dislikes odd angles. A missing corner (缺角) is said to hurt the family member linked to that direction: north-west the father, south-west the mother, east the eldest son, south-east the eldest daughter, north the middle son, south the middle daughter, north-east the youngest son, west the youngest daughter. A house wider at the front than at the back is a “dustpan house” (畚箕厝): money is said to slide out of it.',
-      'ฮวงจุ้ยชอบบ้านที่เหลี่ยมเรียบ (方正) ไม่ชอบมุมแปลก ๆ มุมที่แหว่ง (缺角) เชื่อว่าส่งผลต่อคนในบ้านที่ผูกกับทิศนั้น ตะวันตกเฉียงเหนือคือพ่อ ตะวันตกเฉียงใต้คือแม่ ตะวันออกคือลูกชายคนโต ตะวันออกเฉียงใต้คือลูกสาวคนโต เหนือคือลูกชายคนกลาง ใต้คือลูกสาวคนกลาง ตะวันออกเฉียงเหนือคือลูกชายคนเล็ก ตะวันตกคือลูกสาวคนเล็ก บ้านที่ด้านหน้ากว้างกว่าด้านหลังเรียกว่าบ้านทรงบุ้งกี๋ (畚箕厝) เชื่อว่าเงินไหลออก',
+      'ฮวงจุ้ยชอบบ้านที่เหลี่ยมเรียบ (方正) ไม่ชอบมุมแปลกๆ มุมที่แหว่ง (缺角) เชื่อว่าส่งผลต่อคนในบ้านที่ผูกกับทิศนั้น ตะวันตกเฉียงเหนือคือพ่อ ตะวันตกเฉียงใต้คือแม่ ตะวันออกคือลูกชายคนโต ตะวันออกเฉียงใต้คือลูกสาวคนโต เหนือคือลูกชายคนกลาง ใต้คือลูกสาวคนกลาง ตะวันออกเฉียงเหนือคือลูกชายคนเล็ก ตะวันตกคือลูกสาวคนเล็ก บ้านที่ด้านหน้ากว้างกว่าด้านหลังเรียกว่าบ้านทรงบุ้งกี๋ (畚箕厝) เชื่อว่าเงินไหลออก',
     ),
     doThis: [b('When choosing a home, prefer a regular shape.', 'เวลาเลือกบ้าน เลือกรูปทรงเหลี่ยมเรียบ')],
     avoid: [b('A built-in cupboard in the gap doesn’t count as filling the corner, a Hong Kong columnist says.', 'นักเขียนฮ่องกงบอกว่าการทำตู้บิลต์อินอุดมุมที่แหว่งไม่ช่วยแก้')],
@@ -288,7 +288,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('A building corner aimed at your door or window, or a wall corner aimed at your bed or seat, is like a blade.', 'มุมตึกที่ชี้มาที่ประตูหรือหน้าต่าง หรือมุมผนังที่ชี้มาที่เตียงหรือที่นั่ง เหมือนมีดจ่อ'),
     belief: b(
       'Feng shui calls a sharp corner aimed at you a 尖角煞, or in English books a “poison arrow”: the corner of the next building aimed at your door or window, or a wall corner cutting towards your bed. Teachers say it is like having a blade pointed at you for a long time.',
-      'ฮวงจุ้ยเรียกมุมแหลมที่ชี้เข้าหาว่า 尖角煞 หนังสือฝรั่งเรียกว่า "ลูกศรพิษ" เช่น มุมตึกข้าง ๆ ที่ชี้มาที่ประตูหรือหน้าต่าง หรือมุมผนังที่ชี้มาที่เตียง ซินแสว่าเหมือนมีมีดจ่ออยู่ตลอดเวลา',
+      'ฮวงจุ้ยเรียกมุมแหลมที่ชี้เข้าหาว่า 尖角煞 หนังสือฝรั่งเรียกว่า "ลูกศรพิษ" เช่น มุมตึกข้างๆ ที่ชี้มาที่ประตูหรือหน้าต่าง หรือมุมผนังที่ชี้มาที่เตียง ซินแสว่าเหมือนมีมีดจ่ออยู่ตลอดเวลา',
     ),
     doThis: [b('Block the view with curtains, plants or a cabinet, and choose rounded furniture.', 'บังด้วยม่าน ต้นไม้ หรือตู้ และเลือกเฟอร์นิเจอร์ขอบมน')],
     avoid: [b('Knives left out on the worktop, pointing into the room.', 'วางมีดทิ้งไว้บนเคาน์เตอร์ ปลายชี้ออกมา')],

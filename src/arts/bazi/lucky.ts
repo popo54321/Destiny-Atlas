@@ -109,7 +109,7 @@ function chineseDayLuck(dayStemElement: Element, dayGanZhi: string, strength: St
       : bad
         ? {
             en: `Today's element is ${el.en}, and it works against you. Wear your own lucky colours to balance it, and go easy on the day's colours.`,
-            th: `ธาตุของวันนี้คือธาตุ${el.th} ซึ่งไม่เข้ากับคุณ ใส่สีมงคลของคุณเองช่วยถ่วง และอย่าใส่สีของวันมากนัก`,
+            th: `ธาตุของวันนี้คือธาตุ${el.th} ซึ่งไม่เข้ากับคุณ ใส่สีมงคลของคุณช่วยได้ และอย่าใส่สีของวันมากนัก`,
           }
         : { en: `Today's element is ${el.en}, neither good nor bad for you. Wear your own lucky colours.`, th: `ธาตุของวันนี้คือธาตุ${el.th} ไม่ดีไม่ร้ายกับคุณ ใส่สีมงคลของคุณเองได้` },
     basis: {

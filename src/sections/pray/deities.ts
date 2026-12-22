@@ -28,7 +28,7 @@ export const DEITIES = {
   'yue-lao': d('Yue Lao, the matchmaker', 'เทพเย่ว์เหล่า', 'เฒ่าจันทรา, เทพเฒ่าจันทรา, yue lao, yuelao, matchmaker, red thread, old man under the moon, เย่ว์เหล่า, เย่วเหล่า, เหย่วเหล่า, ผู้เฒ่าจันทรา, ด้ายแดง'),
   'guan-yu': d('Guan Yu', 'เทพเจ้ากวนอู', 'guan yu, kwan tai, guan gong, kwan yu, กวนอู, เจ้าพ่อกวนอู'),
   caishen: d('Chinese god of wealth', 'ไฉ่ซิงเอี๊ย', 'caishen, cai shen, tsai shen yeh, god of wealth, god of fortune, เทพเจ้าโชคลาภ, ไฉซิงเอี๊ย, ไฉ่สิ่งเอี๊ย'),
-  'tai-sui': d('Tai Sui, god of the year', 'ไท้ส่วยเอี๊ย', 'tai sui, god of the year, ไท้ส่วย, ไท่ส่วย, ไท้ส่วยเอี๋ย'),
+  'tai-sui': d('Tai Sui, god of the year', 'ไท้ส่วยเอี๊ย', 'tai sui, god of the year, ไท้ส่วย, ไท้ส่วย, ไท้ส่วยเอี๋ย'),
   wenchang: d('Gods of learning (Wenchang, Tenjin)', 'เทพแห่งการเรียน', 'wenchang, man cheong, tenjin, michizane, confucius, god of learning, เหวินชาง, บุ๋นเชียง, เท็นจิน, ขงจื๊อ, ขงจื้อ'),
   inari: d('Inari, the fox god', 'เทพอินาริ', 'inari, fox god, อินาริ, เทพจิ้งจอก, จิ้งจอก'),
   naga: d('Naga', 'พญานาค', 'naga, serpent king, ปู่ศรีสุทโธ, พญานาคราช, นาคราช, ย่าศรีปทุมมา, ศรีสุทโธ'),

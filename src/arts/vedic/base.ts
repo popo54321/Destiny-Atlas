@@ -13,7 +13,7 @@ export const vedicBase: ArtBase = {
     seal: 'ज्यो',
     calendar: { name: { en: 'Hindu', th: 'ฮินดู' }, native: 'पञ्चाङ्ग' },
     exportLabel: ['Vedic', 'ज्योतिष'],
-    exportTh: 'ดวงฮินดู',
+    exportTh: 'ดวงอินเดีย',
   },
   theme: {
     accent: '#7b1e2e',

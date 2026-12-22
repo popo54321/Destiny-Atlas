@@ -138,7 +138,7 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
             {tr(
               {
                 en: 'Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.',
-                th: 'ห้าเหลือง (五黃 ช่องสีเหลือง) และดาวโรค (二黑 ช่องสีเทา) เป็นสองดาวที่ต้องปล่อยให้สงบ อย่าเริ่มรีโนเวตหรือเจาะผนังในมุมของสองดาวนี้ และในมุมที่ไท้ส่วย (太歲) ทิศปะทะปี (歲破) ทิศปะทะเดือน (月破) หรือสามสังหาร (三煞) ตกอยู่ ทุกมุมวัดจากกลางบ้าน ทิศใต้อยู่ด้านบน',
+                th: 'ห้าเหลือง (五黃 ช่องสีเหลือง) และดาวโรค (二黑 ช่องสีเทา) เป็นสองดาวที่ต้องปล่อยให้สงบ อย่าเริ่มรีโนเวตหรือเจาะผนังในมุมของสองดาวนี้ และในมุมที่ไท้ส่วย (太歲) ทิศปะทะปี (歲破) ทิศปะทะเดือน (月破) หรือทิศที่ห้ามหันหลังให้ (三煞) ตกอยู่ ทุกมุมวัดจากกลางบ้าน ทิศใต้อยู่ด้านบน',
               },
               lang,
             )}
@@ -243,7 +243,7 @@ export function DayDetail({ d, clash, w, lang }: { d: FsDay; clash: boolean; w: 
       <p className="small">
         {th ? (
           <>
-            ดาวประจำวันเลข <b style={{ color: STARS[d.star].hex }}>{d.star}</b> อยู่กลางผัง ดาวประจำวันมีผลเบา ใช้กับงานเล็กและธุระใกล้ ๆ และมีผลมากที่สุดเมื่อเพิ่มเลข 5 หรือ 2 ให้มุมที่มีเลขนั้นอยู่แล้ว
+            ดาวประจำวันเลข <b style={{ color: STARS[d.star].hex }}>{d.star}</b> อยู่กลางผัง ดาวประจำวันมีผลเบา ใช้กับงานเล็กและธุระใกล้ๆ และมีผลมากขึ้นถ้าตรงกับมุมที่เป็นเลข 5 หรือ 2 อยู่แล้ว
           </>
         ) : (
           <>

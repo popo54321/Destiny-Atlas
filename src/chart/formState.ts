@@ -39,7 +39,7 @@ export function formToInput(f: FormState): ChartInput {
   let time: ChartInput['time'] = null
   if (!f.timeUnknown) {
     const [hour, minute] = f.time.split(':').map(Number)
-    if (Number.isNaN(hour) || Number.isNaN(minute)) throw new Error(tr({ en: 'Enter a birth time, or tick "Time unknown".', th: 'ใส่เวลาเกิด หรือติ๊ก "ไม่ทราบเวลาเกิด"' }))
+    if (Number.isNaN(hour) || Number.isNaN(minute)) throw new Error(tr({ en: 'Enter a birth time, or tick "Time unknown".', th: 'ใส่เวลาเกิด หรือติ๊ก "ไม่รู้เวลาเกิด"' }))
     time = { hour, minute }
   }
   let timeZone: string

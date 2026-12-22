@@ -24,7 +24,7 @@ export const TH: BaziCalendarWords = {
   yearOutOfRange: (MIN_YEAR, MAX_YEAR) => `ปีต้องอยู่ระหว่าง ${MIN_YEAR} ถึง ${MAX_YEAR}`,
   copyMonthForClaude: 'คัดลอกเดือนนี้ไปให้ Claude',
   copyYearForClaude: 'คัดลอกทั้งปีไปให้ Claude',
-  downloadYearAsCsv: 'ดาวน์โหลดทั้งปีเป็น CSV',
+  downloadYearAsCsv: 'ดาวน์โหลดทั้งปีดาวน์โหลดเป็นไฟล์ตาราง (CSV)',
   solarTerms: (year) => `ยี่สิบสี่สารท ปี ${year}`,
   startsMonth: (monthBranch) => `เริ่มเดือน ${monthBranch}`,
 }

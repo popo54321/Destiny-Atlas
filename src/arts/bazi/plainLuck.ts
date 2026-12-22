@@ -164,8 +164,8 @@ function thEvents(f: PlainFacts): string {
   return out.join(' ')
 }
 
-const thTone = (t: Tone) => (t === 'good' ? ' ช่วงนี้ไปได้ดี' : t === 'bad' ? ' ช่วงนี้ต้องออกแรงมากกว่าปกติ' : '')
-const thBoth = (t: Tone) => (t === 'good' ? 'ทั้งสองช่วงไปได้ดี' : 'ทั้งสองช่วงต้องออกแรงมากกว่าปกติ')
+const thTone = (t: Tone) => (t === 'good' ? ' ช่วงนี้ไปได้ดี' : t === 'bad' ? ' ช่วงนี้ต้องเหนื่อยกว่าปกติ' : '')
+const thBoth = (t: Tone) => (t === 'good' ? 'ทั้งสองช่วงไปได้ดี' : 'ทั้งสองช่วงต้องเหนื่อยกว่าปกติ')
 
 function thHalves(a: string, b: string, ta: Tone, tb: Tone, first: string, second: string): string {
   if (ta && ta === tb) return `${first}เด่นเรื่อง${a} ${second}เด่นเรื่อง${b} ${thBoth(ta)}`

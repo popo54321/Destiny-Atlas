@@ -27,15 +27,15 @@ export const GRADE_WORD: Record<Grade, Tr> = {
 /** Year ahead's month words. Its Thai for hard (หนัก) differs from Compatibility's (ยาก). */
 export const YEAR_TONE_WORD: Record<Tone, Tr> = {
   good: { en: 'Good', th: 'ดี' },
-  mixed: { en: 'Mixed', th: 'กลาง ๆ' },
+  mixed: { en: 'Mixed', th: 'กลางๆ' },
   hard: { en: 'Hard', th: 'หนัก' },
-  neutral: { en: 'Not rated', th: 'ไม่ให้คะแนน' },
+  neutral: { en: 'Not rated', th: 'ไม่ได้บอกว่าดีหรือร้าย' },
 }
 
 /** Compatibility's words; the copied text uses the English in lower case. */
 export const MATCH_TONE_WORD: Record<MatchTone, Tr> = {
   good: { en: 'Good', th: 'ดี' },
-  mixed: { en: 'Mixed', th: 'กลาง ๆ' },
+  mixed: { en: 'Mixed', th: 'กลางๆ' },
   hard: { en: 'Hard', th: 'ยาก' },
 }
 

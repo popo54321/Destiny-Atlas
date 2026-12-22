@@ -86,7 +86,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     topic: 'home',
     names: { en: 'You break a plate, bowl or glass', th: 'ทำจานชามแก้วแตก', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '碎碎平安' }] },
     readings: [
-      { tradition: 'chinese', tone: 'mixed', meaning: { en: 'Breaking a bowl or plate, above all at Chinese New Year, is said to break your luck for the year. Saying “broken pieces, peace” (碎碎平安), which sounds like “peace year after year” (岁岁平安), turns it into a good sign.', th: 'ทำถ้วยชามแตก โดยเฉพาะช่วงตรุษจีน ถือว่าโชคทั้งปีแตกไปด้วย แต่ถ้าพูดว่า “碎碎平安” (แตกเป็นชิ้น ๆ แต่ปลอดภัย) ซึ่งเสียงพ้องกับ “岁岁平安” (ปลอดภัยทุกปี) ก็กลายเป็นลางดี' } },
+      { tradition: 'chinese', tone: 'mixed', meaning: { en: 'Breaking a bowl or plate, above all at Chinese New Year, is said to break your luck for the year. Saying “broken pieces, peace” (碎碎平安), which sounds like “peace year after year” (岁岁平安), turns it into a good sign.', th: 'ทำถ้วยชามแตก โดยเฉพาะช่วงตรุษจีน ถือว่าโชคทั้งปีแตกไปด้วย แต่ถ้าพูดว่า “碎碎平安” (แตกเป็นชิ้นๆ แต่ปลอดภัย) ซึ่งเสียงพ้องกับ “岁岁平安” (ปลอดภัยทุกปี) ก็กลายเป็นลางดี' } },
       { tradition: 'western', where: { en: 'Germany', th: 'เยอรมนี' }, tone: 'good', meaning: { en: 'On the night before a wedding (Polterabend) guests smash china for the couple’s luck: “shards bring luck”. Glass and mirrors are not broken.', th: 'คืนก่อนแต่งงาน (โพลเทอร์อาเบนด์) แขกจะทุบเครื่องกระเบื้องให้คู่บ่าวสาวโชคดี “เศษแตกนำโชค” แต่ไม่ทุบแก้วหรือกระจก' } },
       { tradition: 'western', where: { en: 'Greece', th: 'กรีซ' }, tone: 'good', meaning: { en: 'Smashing plates was a party custom, at its height in the 1960s and 1970s; today it lives on mostly at weddings, often with plaster plates.', th: 'การทุบจานเป็นธรรมเนียมงานรื่นเริงที่นิยมที่สุดช่วงทศวรรษ 1960 ถึง 1970 ทุกวันนี้เหลือในงานแต่งงานเป็นหลัก และมักใช้จานปูนปลาสเตอร์' } },
       { tradition: 'western', where: { en: 'Jewish weddings', th: 'งานแต่งงานชาวยิว' }, tone: 'neutral', meaning: { en: 'The groom breaks a glass underfoot. It is not about luck: it recalls the destruction of the Temple in Jerusalem, so that joy is tempered.', th: 'เจ้าบ่าวเหยียบแก้วให้แตก ไม่ได้เกี่ยวกับโชค แต่เพื่อระลึกถึงพระวิหารในเยรูซาเลมที่ถูกทำลาย ให้ความยินดีมีความสำรวม' } },
@@ -98,7 +98,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     id: 'shoes-on-table',
     topic: 'home',
     names: { en: 'You put new shoes on the table', th: 'วางรองเท้าใหม่บนโต๊ะ' },
-    readings: [{ tradition: 'western', where: { en: 'Britain, above all the North of England', th: 'อังกฤษ โดยเฉพาะทางเหนือ' }, tone: 'bad', meaning: { en: 'Bad luck: a death, or a bad day, a quarrel or losing your job.', th: 'โชคร้าย อาจมีคนตาย หรือวันนั้นจะซวย มีเรื่องทะเลาะ หรือตกงาน' } }],
+    readings: [{ tradition: 'western', where: { en: 'Britain, above all the North of England', th: 'อังกฤษ โดยเฉพาะทางเหนือ' }, tone: 'bad', meaning: { en: 'Bad luck: a death, or a bad day, a quarrel or losing your job.', th: 'โชคร้าย อาจมีคนเสียชีวิต หรือวันนั้นจะเจอแต่เรื่องไม่ดี มีเรื่องทะเลาะ หรือตกงาน' } }],
     known: { en: 'One story says that when a miner died at work, his shoes were put on the table as a mark of respect, so doing it at other times seemed to tempt fate. Others say shoes are simply dirty. No story is proven.', th: 'เรื่องหนึ่งเล่าว่าเมื่อคนงานเหมืองตายจากอุบัติเหตุ จะวางรองเท้าของเขาไว้บนโต๊ะเพื่อไว้อาลัย การวางรองเท้าบนโต๊ะในเวลาอื่นจึงเหมือนท้าโชคชะตา บางคนว่าแค่เพราะรองเท้าสกปรก ยังไม่มีเรื่องไหนพิสูจน์ได้' },
     sources: [S.shoesTable],
   },
@@ -108,8 +108,8 @@ export const HOME_SIGNS: readonly Sign[] = [
     names: { en: 'You stand chopsticks upright in rice', th: 'ปักตะเกียบในชามข้าว', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: '立て箸' }] },
     readings: [
       { tradition: 'japanese', tone: 'bad', meaning: { en: 'It looks like the bowl of rice with chopsticks standing in it that is set beside the dead (枕飯). Passing food from chopsticks to chopsticks is avoided too, because mourners pass the bones after a cremation that way.', th: 'ดูเหมือนข้าวที่ปักตะเกียบไว้ตั้งข้างศพ (枕飯) การส่งอาหารจากตะเกียบถึงตะเกียบก็ห้ามเช่นกัน เพราะเป็นวิธีที่ญาติส่งต่อกระดูกหลังเผาศพ' } },
-      { tradition: 'chinese', tone: 'bad', meaning: { en: 'It looks like the incense burned to feed the dead.', th: 'ดูเหมือนธูปที่จุดเซ่นคนตาย' } },
-      { tradition: 'korean', tone: 'bad', meaning: { en: 'It looks like the food offered at an ancestor’s grave.', th: 'ดูเหมือนอาหารที่ตั้งเซ่นที่หลุมศพบรรพบุรุษ' } },
+      { tradition: 'chinese', tone: 'bad', meaning: { en: 'It looks like the incense burned to feed the dead.', th: 'ดูเหมือนธูปที่จุดไหว้ผู้ล่วงลับ' } },
+      { tradition: 'korean', tone: 'bad', meaning: { en: 'It looks like the food offered at an ancestor’s grave.', th: 'ดูเหมือนอาหารที่ตั้งไหว้บรรพบุรุษที่ฮวงซุ้ย' } },
     ],
     undo: [{ tradition: 'japanese', text: { en: 'Simply lay the chopsticks down across the bowl or on their rest.', th: 'วางตะเกียบลงพาดชามหรือบนที่วางตะเกียบ' } }],
     sources: [S.nippon, S.chopsticks],
@@ -120,7 +120,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     names: { en: 'Someone gives you a clock or a watch', th: 'ได้นาฬิกาเป็นของขวัญ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '送钟' }] },
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'A watch for a partner is avoided: if it stops or breaks, people fear the relationship will end.', th: 'ไม่นิยมให้นาฬิกาคนรัก เพราะกลัวว่าถ้านาฬิกาหยุดเดินหรือพัง ความรักจะจบลงด้วย' } },
-      { tradition: 'chinese', tone: 'bad', meaning: { en: '“Give a clock” (送钟) sounds the same as “see someone to their death” (送终), so a clock is a taboo gift, above all for older people.', th: '“ให้นาฬิกา” (送钟) ออกเสียงเหมือน “ส่งคนตาย” (送终) นาฬิกาจึงเป็นของขวัญต้องห้าม โดยเฉพาะกับผู้สูงอายุ' } },
+      { tradition: 'chinese', tone: 'bad', meaning: { en: '“Give a clock” (送钟) sounds the same as “see someone to their death” (送终), so a clock is a taboo gift, above all for older people.', th: '“ให้นาฬิกา” (送钟) ออกเสียงเหมือน “ส่งท่านในวาระสุดท้าย” (送终) นาฬิกาจึงเป็นของขวัญต้องห้าม โดยเฉพาะกับผู้สูงอายุ' } },
     ],
     undo: [PAY_TH, { tradition: 'chinese', text: { en: 'The person who receives it pays a small sum, so it is a purchase, not a gift.', th: 'ผู้รับจ่ายเงินเล็กน้อย ถือว่าซื้อ ไม่ใช่ได้เป็นของขวัญ' } }],
     sources: [S.thairathGifts, S.fauxPas, S.koreaTimes, S.chinaGuide],

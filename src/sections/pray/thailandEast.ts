@@ -65,7 +65,7 @@ export const THAI_EAST_PLACES: Place[] = [
     ),
     howToPray: [
       b('Say your full name and date of birth.', 'บอกชื่อ นามสกุล และวันเดือนปีเกิด'),
-      b('Say your goal plainly, for example a new job, a deal closed or a project passed.', 'บอกเป้าหมายให้ชัด เช่น อยากได้งานใหม่ ปิดดีลได้ หรือโปรเจกต์ผ่าน'),
+      b('Say your goal plainly, for example a new job, a deal closed or a project passed.', 'บอกเป้าหมายให้ชัด เช่น อยากได้งานใหม่ เจรจาสำเร็จ หรือโปรเจกต์ผ่าน'),
       b('Promise only what you can really give back.', 'บนด้วยของที่ทำได้จริง'),
     ],
     offerings: [BASIC_SET],

@@ -413,11 +413,11 @@ export const THAI_CENTRAL_PLACES: Place[] = [
     country: 'thailand',
     region: b('Amphawa, Samut Songkhram', 'อ.อัมพวา จ.สมุทรสงคราม'),
     address: '93 Moo 9, Bang Chang, Amphawa, Samut Songkhram',
-    deity: b('Thao Wessuwan, a guardian god who keeps evil away and owns great treasure; and the body of Luang Pho Nueang, a former abbot, which has not decayed', 'ท้าวเวสสุวรรณ เทพผู้ปกป้องคนจากสิ่งชั่วร้าย และเป็นเทพแห่งทรัพย์ และสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง อดีตเจ้าอาวาส'),
+    deity: b('Thao Wessuwan, a guardian god who keeps evil away and owns great treasure; and the body of Luang Pho Nueang, a former abbot, which has not decayed', 'ท้าวเวสสุวรรณ เทพผู้ปกป้องคนจากสิ่งชั่วร้าย และเป็นเทพแห่งทรัพย์ และสรีรสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง อดีตเจ้าอาวาส'),
     askFor: ['money', 'luck', 'protection'],
     why: b(
       'An old temple on Khlong Amphawa, built late in the Ayutthaya period. Many come to pay respect to the body of Luang Pho Nueang Kowit, a former abbot, which has not decayed, and to see the marble chapel. People believe Thao Wessuwan protects people from evil and, because he owns great treasure, brings wealth to those who pray to him.',
-      'วัดเก่าแก่ริมคลองอัมพวา สร้างตั้งแต่สมัยอยุธยาตอนปลาย คนมากราบสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง โกวิท อดีตเจ้าอาวาส และชมโบสถ์จัตุรมุขหินอ่อน เชื่อกันว่าท้าวเวสสุวรรณคุ้มครองโลกและป้องกันสิ่งชั่วร้าย ท่านมีสมบัติมากมาย ใครได้กราบไหว้จะมีโชคลาภ ร่ำรวย',
+      'วัดเก่าแก่ริมคลองอัมพวา สร้างตั้งแต่สมัยอยุธยาตอนปลาย คนมากราบสรีรสรีรสังขารที่ไม่เน่าเปื่อยของหลวงพ่อเนื่อง โกวิท อดีตเจ้าอาวาส และชมโบสถ์จัตุรมุขหินอ่อน เชื่อกันว่าท้าวเวสสุวรรณคุ้มครองโลกและป้องกันสิ่งชั่วร้าย ท่านมีสมบัติมากมาย ใครได้กราบไหว้จะมีโชคลาภ ร่ำรวย',
     ),
     howToPray: [THREE_INCENSE, ONE_WISH],
     offerings: [BASIC_SET],

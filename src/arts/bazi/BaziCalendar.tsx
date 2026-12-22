@@ -359,7 +359,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
           {tr(
             {
               en: `Using your chart ${myChartText(my!)}. Green days suit you, red days are harder; tap a day for the almanac and why.`,
-              th: `ใช้ดวงของคุณ ${myChartText(my!)} วันสีเขียวเข้ากับคุณ วันสีแดงจะหนักกว่า แตะที่วันเพื่อดูปฏิทินจีนและเหตุผล`,
+              th: `ใช้ดวงของคุณ ${myChartText(my!)} วันสีเขียวเข้ากับคุณ วันสีแดงจะหนักกว่า กดที่วันเพื่อดูปฏิทินจีนและเหตุผล`,
             },
             lang,
           )}

@@ -80,7 +80,7 @@ export default function ZiweiCalendar({ day: hook }: { day?: CalendarDayHook }) 
       {c && who && (
         <p className="small muted">
           {lang === 'th'
-            ? `ของ${who.name}${who.isMe ? '' : ' (คนที่เปิดอยู่ในหน้าคำทำนาย ถ้าตั้งใครเป็น "ฉัน" ไว้ ปฏิทินจะยึดคนนั้น)'} แต่ละวันตกอยู่ในตำหนักหนึ่งของดวง (流日) นับจากตำหนักของเดือน (流月) ก้านฟ้าของวันเปลี่ยนดาวสี่ดวงให้เป็นดาวแปร คือ 化祿 (ลาภ) 化權 (อำนาจ) 化科 (ชื่อเสียง) และ 化忌 (อุปสรรค) ขอบสีเขียวคือวันดี ที่ลาภมาถึงตำหนักของวันและไม่มีอุปสรรคทับ ขอบสีแดงคือวันที่ต้องระวัง ส่วนใหญ่เพราะอุปสรรคตกที่ตำหนักของวัน ปฏิทินนี้เป็นแนวทางง่าย ๆ ที่ใช้วิธีตามตำรา`
+            ? `ของ${who.name}${who.isMe ? '' : ' (คนที่เปิดอยู่ในหน้าคำทำนาย ถ้าตั้งใครเป็น "ฉัน" ไว้ ปฏิทินจะยึดคนนั้น)'} แต่ละวันตกอยู่ในตำหนักหนึ่งของดวง (流日) นับจากตำหนักของเดือน (流月) ก้านฟ้าของวันเปลี่ยนดาวสี่ดวงให้เป็นดาวแปร คือ 化祿 (ลาภ) 化權 (อำนาจ) 化科 (ชื่อเสียง) และ 化忌 (อุปสรรค) ขอบสีเขียวคือวันดี ที่ลาภมาถึงตำหนักของวันและไม่มีอุปสรรคทับ ขอบสีแดงคือวันที่ต้องระวัง ส่วนใหญ่เพราะอุปสรรคตกที่ตำหนักของวัน ปฏิทินนี้เป็นแนวทางง่ายๆ ที่ใช้วิธีตามตำรา`
             : `For ${who.name}${who.isMe ? '' : ' (the person on the reading page; mark someone as "me" to fix the calendar to them)'}. Each day falls in one palace of the chart (流日), counted from the month's palace (流月). The day's heavenly stem turns four stars into 化祿 (gain), 化權 (authority), 化科 (recognition) and 化忌 (obstacle). A green edge marks a good day, where gain reaches the day's palace and no obstacle sits on it; a red edge marks a day to take care, mainly where the obstacle lands on the day's palace. This is a simple guide built on the classical method.`}
         </p>
       )}

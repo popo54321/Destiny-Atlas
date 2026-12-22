@@ -16,7 +16,7 @@ export const compass: SectionModule = {
       id: 'compass',
       label: { en: 'Feng shui compass', th: 'เข็มทิศฮวงจุ้ย' },
       icon: '🧭',
-      note: { en: 'Point your phone out of the front door for a house reading', th: 'ถือโทรศัพท์ชี้ออกประตูหน้าบ้าน แล้วอ่านดวงบ้าน' },
+      note: { en: 'Point your phone out of the front door for a house reading', th: 'ถือโทรศัพท์ชี้ออกประตูหน้าบ้าน แล้วดูฮวงจุ้ยบ้าน' },
       Page: lazyPage(() => import('../../pages/compass/CompassPage.tsx')),
     },
   ],

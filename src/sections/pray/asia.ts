@@ -356,7 +356,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'chinese-shrine',
     country: 'taiwan',
     region: b('Wanhua, Taipei', 'เขตว่านฮวา ไทเป'),
-    deity: b('Guanyin, with Yue Lao (matchmaking), Wenchang (study and exams), Mazu, Guan Yu and Hua Tuo (medicine)', 'เจ้าแม่กวนอิม เทพเย่ว์เหล่า (คู่ครอง) เทพบุ๋นเชียงหรือเหวินชาง (การเรียนและสอบ) เจ้าแม่ทับทิมหรือหม่าโจ้ว เทพเจ้ากวนอู และหมอฮูโต๋ (สุขภาพ)'),
+    deity: b('Guanyin, with Yue Lao (matchmaking), Wenchang (study and exams), Mazu, Guan Yu and Hua Tuo (medicine)', 'เจ้าแม่กวนอิม เทพเย่ว์เหล่า (คู่ครอง) เทพบุ๋นเชียงหรือบุ๋นเชียง (เหวินชาง) (การเรียนและสอบ) เจ้าแม่ทับทิมหรือหม่าโจ้ว เทพเจ้ากวนอู และหมอฮูโต๋ (สุขภาพ)'),
     askFor: ['love', 'study', 'health', 'luck'],
     why: b(
       'Founded in 1738. You can ask almost anything here, because each god looks after something: Yue Lao for love, Wenchang for exams, Hua Tuo for health.',

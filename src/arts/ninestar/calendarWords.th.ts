@@ -10,6 +10,6 @@ export const TH: NinestarCalendarWords = {
   yearRange: 'ปฏิทินนี้ครอบคลุมปี 1901 ถึง 2099',
   yourDirectionsThisMonth: 'ทิศของคุณเดือนนี้',
   forYou: 'สำหรับคุณ:',
-  dayBoardForShort: 'ผังประจำวัน (สำหรับเดินทางใกล้ ๆ และธุระ)',
+  dayBoardForShort: 'ผังประจำวัน (สำหรับเดินทางใกล้ๆ และธุระ)',
   lunar: 'จันทรคติ',
 }

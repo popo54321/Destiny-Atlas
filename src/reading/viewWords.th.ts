@@ -3,10 +3,10 @@ import type { ReadingViewWords } from './viewWords.types.ts'
 
 export const TH: ReadingViewWords = {
   howToShow: 'รูปแบบการแสดงคำทำนาย',
-  plainEnglish: 'ภาษาง่าย',
-  fullDetail: 'ละเอียดเต็ม',
+  plainEnglish: 'แบบอ่านง่าย',
+  fullDetail: 'แบบละเอียด',
   yourReading: 'คำทำนายของคุณ',
-  everydayWordsFirstTap: 'ภาษาง่ายมาก่อน แตะ “ดูรายละเอียด” ใต้หัวข้อไหนก็ได้ เพื่ออ่านคำทำนายแบบดั้งเดิมฉบับเต็ม',
+  everydayWordsFirstTap: 'แบบอ่านง่ายมาก่อน กด “ดูรายละเอียด” ใต้หัวข้อไหนก็ได้ เพื่ออ่านคำทำนายแบบดั้งเดิมฉบับเต็ม',
   showTheDetail: 'ดูรายละเอียด',
   thisReadingIsGenerated: 'คำทำนายนี้สร้างขึ้นในเบราว์เซอร์ของคุณจากหลักในตำราโบราณ ใช้เพื่อทบทวนตัวเอง ไม่ใช่การบอกชะตาที่ตายตัว',
 }

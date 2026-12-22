@@ -5,8 +5,8 @@ import { TH as NS } from './words.th.ts'
 
 const REL: Record<Relation, (a: string, b: string) => string> = {
   same: () => 'ธาตุเดียวกัน (比和) เข้ากันง่ายและคุ้นเคย แต่มีจุดบอดเหมือนกัน',
-  'supports-you': (a, b) => `เป็น 相生 คู่ที่ดีที่สุดในดาวเก้าดวง ธาตุของ ${b} หนุนธาตุของ ${a}`,
-  'you-support': (a, b) => `เป็น 相生 คู่ที่ดีที่สุดในดาวเก้าดวง ธาตุของ ${a} หนุนธาตุของ ${b}`,
+  'supports-you': (a, b) => `เป็น 相生 คู่ที่ดีที่สุดในเก้าดาว ธาตุของ ${b} หนุนธาตุของ ${a}`,
+  'you-support': (a, b) => `เป็น 相生 คู่ที่ดีที่สุดในเก้าดาว ธาตุของ ${a} หนุนธาตุของ ${b}`,
   'you-control': (a, b) => `เป็น 相剋 ธาตุของ ${a} ข่มธาตุของ ${b} ${a} จึงอาจเผลอเป็นฝ่ายคุม`,
   'controls-you': (a, b) => `เป็น 相剋 ธาตุของ ${b} ข่มธาตุของ ${a} ${a} จึงอาจรู้สึกถูกกดดัน`,
 }
@@ -20,7 +20,7 @@ export const NINESTAR_MATCH_TH: NineStarMatchWords = {
 }
 
 export const NINESTAR_MATCH_PLAIN_TH: NineStarMatchPlainWords = {
-  starWhere: { main: 'ในท่าทีที่มีต่อโลก', month: 'ในนิสัยข้างใน' },
+  starWhere: { main: 'เวลาอยู่กับคนอื่น', month: 'ในนิสัยข้างใน' },
   rel: {
     same: () => 'คล้ายกัน เข้ากันง่ายและคุ้นเคย แต่มีจุดบอดเหมือนกัน',
     'supports-you': (a, b) => `${b} คอยหนุนและเติมแรงให้ ${a}`,

@@ -13,7 +13,7 @@ const letters: Splitter = segments('grapheme') ?? ((t) => t.match(/\P{M}\p{M}*/g
 const words: Splitter = segments('word') ?? ((t) => t.split(/(\s+)/).flatMap((x) => (/[฀-๿]/.test(x) ? letters(x) : [x])).filter(Boolean))
 
 /** Marks that never start a line: they stay with the word before. */
-const CLINGS = /^[\p{Pe}\p{Pf}.,!?;:…ๆฯ%]+$/u
+const CLINGS = /^[\p{Pe}\p{Pf}.,!?;:…ๆ ฯ%]+$/u
 
 /** `text` in lines no wider than `max`, by the width `measure` gives. */
 export function wrapText(text: string, max: number, measure: (s: string) => number): string[] {

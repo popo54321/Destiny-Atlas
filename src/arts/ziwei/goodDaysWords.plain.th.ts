@@ -24,7 +24,7 @@ export const ZIWEI_GD_PLAIN_TH: ZiweiGdWords = {
   dayIn: (p) => addTerm(pt`วันนี้ตกที่เรื่อง${p}ในดวงของคุณ ตรงกับเรื่องที่จะทำ`, '流日'),
   dayNear: (p, main) => addTerm(pt`วันนี้ตกที่เรื่อง${p}ในดวงของคุณ ซึ่งหนุนเรื่อง${main}`, '流日'),
   hua: (stem, star, h) => withTerm(`วันนี้นำ${HUA_PLAIN[h]}มา`, `ก้านวัน ${stem}: ${star} 化${h}`),
-  jiMain: (label, main) => pt`${label}ที่เรื่อง${main}ในดวงของคุณ อุปสรรคตกตรงเรื่องนี้พอดี`,
+  jiMain: (label, main) => pt`${label}ที่เรื่อง${main}ในดวงของคุณ เรื่องนี้มักติดขัดในวันนี้`,
   jiIn: (label, p) => pt`${label}ที่เรื่อง${p}ในดวงของคุณ`,
   jiNear: (label, main, from) => pt`${label}ที่เรื่อง${from}ในดวงของคุณ ซึ่งกดดันเรื่อง${main}`,
   huaIn: (label, p) => pt`${label}ที่เรื่อง${p}ในดวงของคุณ`,
@@ -39,7 +39,7 @@ export const ZIWEI_GD_PLAIN_TH: ZiweiGdWords = {
   hourHua: (star, h) => withTerm(`นำ${HUA_PLAIN[h]}มา`, `${star} 化${h}`),
   hourPalace: (palace) => withTerm(`ยามนี้ตกที่เรื่อง${PALACE_PLAIN_TH[palace]}`, palace),
   best: (range, gz, why) => withTerm(`${range}: ${list(why.map(textOf))}`, `ยาม ${gz}`, ...why.map(termOf)),
-  noTouch: withTerm('ยามนี้ไม่มีอะไรแตะเรื่องนี้', '四化'),
+  noTouch: withTerm('ช่วงเวลานี้ไม่ดีไม่ร้ายสำหรับเรื่องนี้', '四化'),
   hourLabel: (gz, branch, palace, part) => addTerm(pt`ยาม${ANIMAL[branch]}${ziPart(branch, part, 'ช่วงดึก เป็นยามแรกของวันถัดไป')} ตกที่เรื่อง${palace}`, gz),
   slotsNote: (palaces) =>
     withTerm(

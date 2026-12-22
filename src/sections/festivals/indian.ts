@@ -37,8 +37,8 @@ export const INDIAN_FESTIVALS: Festival[] = [
       b('Bael leaves (ใบมะตูม) in threes, Shiva’s favourite.', 'ใบมะตูม ใบละสามแฉก ซึ่งเป็นของโปรดของพระศิวะ'),
       b('White flowers, fruit, honey and sandalwood paste.', 'ดอกไม้สีขาว ผลไม้ น้ำผึ้ง และกระแจะจันทน์'),
     ],
-    whatToDo: [b('Fast for the day, or eat only fruit and milk.', 'ถือศีลอดทั้งวัน หรือกินแค่ผลไม้กับนม'), b('Go to a Shiva temple at night and pray through the four parts of the night.', 'ไปเทวาลัยพระศิวะตอนกลางคืน สวดบูชาครบสี่ยามของคืน'), b('Chant “Om Namah Shivaya”.', 'สวด “โอม นมัห์ ศิวายะ”')],
-    avoid: [b('Tulsi (holy basil) is not offered to Shiva.', 'ไม่ถวายใบกะเพราแก่พระศิวะ'), DELHI],
+    whatToDo: [b('Fast for the day, or eat only fruit and milk.', 'ถือศีลอดทั้งวัน หรือกินแค่ผลไม้กับนม'), b('Go to a Shiva temple at night and pray through the four parts of the night.', 'ไปเทวาลัยพระศิวะตอนกลางคืน สวดบูชาครบสี่ยามของคืน'), b('Chant “Om Namah Shivaya”.', 'สวด “โอม นมะ ศิวายะ”')],
+    avoid: [b('Tulsi (holy basil) is not offered to Shiva.', 'ไม่ถวายใบกะเพราแด่พระศิวะ'), DELHI],
     sources: [SRC.shivaratri],
   },
   {
@@ -74,9 +74,9 @@ export const INDIAN_FESTIVALS: Festival[] = [
     names: { en: 'Krishna Janmashtami', th: 'กฤษณชันมาษฏมี (วันเกิดพระกฤษณะ)', local: [hi('कृष्ण जन्माष्टमी')] },
     culture: 'indian',
     when: b('The eighth day of the waning moon in Bhadrapada (Shravana in the South), in August or September; the day that lunar day holds at sunrise. Some keep the night before.', 'แรม 8 ค่ำ เดือนภาทรปท (ทางใต้เรียกเดือนศราวณะ) ตรงกับสิงหาคมหรือกันยายน ใช้วันที่ดิถีนี้ตรงกับตอนพระอาทิตย์ขึ้น บางที่ฉลองคืนก่อนหน้า'),
-    whatFor: b('The birthday of Krishna, born at midnight. People fast until midnight, sing for him, rock a cradle with the baby Krishna in it, and break the fast once he is born.', 'วันประสูติของพระกฤษณะ ซึ่งประสูติตอนเที่ยงคืน คนถือศีลอดถึงเที่ยงคืน ร้องเพลงบูชา ไกวเปลพระกฤษณะตอนเป็นทารก แล้วจึงละศีลอด'),
-    offerings: [b('Butter, curd and milk sweets, which Krishna loved as a child.', 'เนย นมเปรี้ยว และขนมนม ซึ่งพระกฤษณะชอบตอนเด็ก'), b('Tulsi (holy basil) leaves, flowers and fruit.', 'ใบกะเพรา ดอกไม้ และผลไม้')],
-    whatToDo: [b('Fast through the day, and pray at midnight.', 'ถือศีลอดทั้งวัน และสวดบูชาตอนเที่ยงคืน'), b('Decorate a small cradle for Krishna.', 'ตกแต่งเปลเล็ก ๆ ให้พระกฤษณะ'), b('In Maharashtra, young men climb into a human pyramid to break a pot of curd (dahi handi) the next day.', 'ที่รัฐมหาราษฏระ วันรุ่งขึ้นหนุ่ม ๆ ต่อตัวเป็นพีระมิดขึ้นไปตีหม้อนมเปรี้ยว (ดหี หัณฑี)')],
+    whatFor: b('The birthday of Krishna, born at midnight. People fast until midnight, sing for him, rock a cradle with the baby Krishna in it, and break the fast once he is born.', 'วันประสูติของพระกฤษณะ ซึ่งประสูติตอนเที่ยงคืน คนถือศีลอดถึงเที่ยงคืน ร้องเพลงบูชา ไกวเปลพระกฤษณะวัยแบเบาะ แล้วจึงละศีลอด'),
+    offerings: [b('Butter, curd and milk sweets, which Krishna loved as a child.', 'เนย นมเปรี้ยว และขนมนม ซึ่งพระกฤษณะโปรดเมื่อทรงพระเยาว์'), b('Tulsi (holy basil) leaves, flowers and fruit.', 'ใบกะเพรา ดอกไม้ และผลไม้')],
+    whatToDo: [b('Fast through the day, and pray at midnight.', 'ถือศีลอดทั้งวัน และสวดบูชาตอนเที่ยงคืน'), b('Decorate a small cradle for Krishna.', 'ตกแต่งเปลเล็กๆ ให้พระกฤษณะ'), b('In Maharashtra, young men climb into a human pyramid to break a pot of curd (dahi handi) the next day.', 'ที่รัฐมหาราษฏระ วันรุ่งขึ้นหนุ่มๆ ต่อตัวเป็นพีระมิดขึ้นไปตีหม้อนมเปรี้ยว (ดหี หัณฑี)')],
     avoid: [DELHI],
     sources: [SRC.janmashtami, SRC.tadJanmashtami],
   },
@@ -105,7 +105,7 @@ export const INDIAN_FESTIVALS: Festival[] = [
     when: b('The first nine nights of the waxing moon in Ashvin, ending with Dussehra on the tenth day, in September or October.', 'เก้าคืนแรกของข้างขึ้นเดือนอาศวิน และวิชัยทศมีวันที่สิบ ตรงกับกันยายนหรือตุลาคม'),
     whatFor: b(
       'Nine nights for the Goddess, Durga, in her nine forms, ending with her victory over the buffalo demon. Dussehra also remembers Rama’s victory over Ravana. In Bangkok, the Sri Maha Mariamman temple on Silom Road holds a big procession on the tenth day.',
-      'เก้าคืนบูชาพระแม่ทุรคาทั้งเก้าปาง จบด้วยชัยชนะเหนืออสูรควาย วิชัยทศมียังระลึกถึงชัยชนะของพระรามเหนือทศกัณฐ์ ในกรุงเทพฯ วัดพระศรีมหาอุมาเทวี (วัดแขก) ถนนสีลม จัดขบวนแห่ใหญ่ในวันที่สิบ',
+      'เก้าคืนบูชาพระแม่ทุรคาทั้งเก้าปาง จบด้วยชัยชนะเหนือมหิษาสูร อสูรร่างควาย วิชัยทศมียังระลึกถึงชัยชนะของพระรามเหนือทศกัณฐ์ ในกรุงเทพฯ วัดพระศรีมหาอุมาเทวี (วัดแขก) ถนนสีลม จัดขบวนแห่ใหญ่ในวันที่สิบ',
     ),
     offerings: [PUJA_SET, b('Red cloth, red flowers, coconut and bangles for the Goddess.', 'ผ้าแดง ดอกไม้แดง มะพร้าว และกำไล ถวายพระแม่')],
     whatToDo: [

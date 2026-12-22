@@ -107,10 +107,10 @@ export function vedicLuck(firstSign: number, lagnaKnown: boolean): ArtLuck {
   if (avoid.colours.length) rows.push(avoid)
   return {
     art: 'vedic',
-    title: { en: 'Hindu planet colours', th: 'สีตามดาวแบบฮินดู' },
+    title: { en: 'Hindu planet colours', th: 'สีตามดาวแบบอินเดีย' },
     basis: lagnaKnown
-      ? { en: 'From the lords of your houses, counted from the lagna. Numbers are the planets’ numbers in Indian numerology.', th: 'มาจากดาวเจ้าเรือนต่าง ๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' }
-      : { en: 'Birth time unknown, so the houses are counted from the Moon’s sign. Numbers are the planets’ numbers in Indian numerology.', th: 'ไม่ทราบเวลาเกิด จึงนับเรือนจากราศีที่ดวงจันทร์อยู่ ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' },
+      ? { en: 'From the lords of your houses, counted from the lagna. Numbers are the planets’ numbers in Indian numerology.', th: 'มาจากดาวเจ้าเรือนต่างๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' }
+      : { en: 'Birth time unknown, so the houses are counted from the Moon’s sign. Numbers are the planets’ numbers in Indian numerology.', th: 'ไม่รู้เวลาเกิด จึงนับเรือนจากราศีที่ดวงจันทร์อยู่ ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' },
     rows,
   }
 }
@@ -120,7 +120,7 @@ function vedicDayLuck(weekday: number): ArtLuck {
   const p: Graha = (['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'] as Graha[])[weekday]
   return {
     art: 'vedic',
-    title: { en: 'Hindu colour of the day', th: 'สีประจำวันแบบฮินดู' },
+    title: { en: 'Hindu colour of the day', th: 'สีประจำวันแบบอินเดีย' },
     basis: { en: `Each weekday belongs to a planet; today is ${GRAHA_NAME[p].en}’s day.`, th: `แต่ละวันมีดาวเจ้าวัน วันนี้เป็นวันของดาว${GRAHA_NAME[p].th}` },
     rows: [grahaRow({ en: 'Wear today, for any purpose', th: 'ควรใส่วันนี้ ใช้ได้ทุกเรื่อง' }, [p], { en: `${GRAHA_NAME[p].en} rules the day`, th: `ดาว${GRAHA_NAME[p].th}เป็นเจ้าวัน` })],
   }
@@ -141,7 +141,7 @@ function vedicPersonDayLuck(weekday: number, firstSign: number, lagnaKnown: bool
   const bad = role === 'avoid'
   const only = role === 'only'
   const matter: Tr = { en: matters.map((m) => m.en).join(' or '), th: matters.map((m) => m.th).join('หรือ') }
-  const from = lagnaKnown ? { en: 'your lagna', th: 'ลัคนาของคุณ' } : { en: 'your Moon sign (birth time unknown)', th: 'ราศีจันทร์ของคุณ (ไม่ทราบเวลาเกิด)' }
+  const from = lagnaKnown ? { en: 'your lagna', th: 'ลัคนาของคุณ' } : { en: 'your Moon sign (birth time unknown)', th: 'ราศีจันทร์ของคุณ (ไม่รู้เวลาเกิด)' }
   const ruled: Tr = houses.length
     ? { en: `rules your ${ordinals(houses)} house${houses.length > 1 ? 's' : ''}`, th: `เป็นเจ้าเรือนที่ ${houses.join(' และ ')} ของคุณ` }
     : { en: 'rules none of your houses', th: 'ไม่ได้เป็นเจ้าเรือนใดของคุณ' }
@@ -162,7 +162,7 @@ function vedicPersonDayLuck(weekday: number, firstSign: number, lagnaKnown: bool
   const ln = { en: shortEn(l1), th: GRAHA_NAME[l1].th }
   return {
     art: 'vedic',
-    title: { en: 'Hindu colour for you today', th: 'สีตามดาวแบบฮินดูของคุณวันนี้' },
+    title: { en: 'Hindu colour for you today', th: 'สีตามดาวแบบอินเดียของคุณวันนี้' },
     lead: good
       ? { en: `Today's planet, ${pn.en}, is on your side. Wear its colour.`, th: `ดาวประจำวันนี้คือดาว${pn.th} ซึ่งหนุนคุณ ใส่สีของดาวนี้ได้เลย` }
       : bad

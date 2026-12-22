@@ -11,14 +11,14 @@ export const ROKUYO_SHORT: Record<string, { word: Tr; tone: 'good' | 'bad' | '' 
   先勝: { word: { en: 'Act early', th: 'ดีช่วงเช้า' }, tone: '' },
   友引: { word: { en: 'Good for parties', th: 'ดีกับงานฉลอง' }, tone: '' },
   先負: { word: { en: 'Best after noon', th: 'ดีช่วงบ่าย' }, tone: '' },
-  仏滅: { word: { en: 'Least lucky', th: 'โชคน้อยสุด' }, tone: 'bad' },
+  仏滅: { word: { en: 'Least lucky', th: 'ควรเลี่ยง' }, tone: 'bad' },
 }
 
 /** The special days as one or two words for a day cell. */
 export const MARK_SHORT: Record<string, Tr> = {
   天赦日: { en: 'Best day', th: 'ดีที่สุด' },
-  一粒万倍日: { en: 'Things grow', th: 'ทวีคูณ' },
-  寅の日: { en: 'Money returns', th: 'เงินวนกลับ' },
+  一粒万倍日: { en: 'Things grow', th: 'งอกเงยหลายเท่า' },
+  寅の日: { en: 'Money returns', th: 'เงินกลับมา' },
   巳の日: { en: 'Money, arts', th: 'เงิน ศิลปะ' },
   己巳の日: { en: 'Big money luck', th: 'โชคเงินแรง' },
   不成就日: { en: 'Plans fail', th: 'ไม่สำเร็จ' },
@@ -75,7 +75,7 @@ export const ROKUYO_TH: Record<string, { en: string; text: string }> = {
   赤口: { en: 'ปากแดง', text: 'ไม่ดี ยกเว้นช่วงเที่ยง (11 ถึง 13 นาฬิกา) ระวังไฟ ของมีคม และการทะเลาะ' },
   先勝: { en: 'ชนะก่อน', text: 'ดีช่วงเช้า ไม่ดีช่วงบ่าย ทำอะไรให้ทำแต่เช้า' },
   友引: { en: 'ดึงเพื่อน', text: 'ดีช่วงเช้าและเย็น ไม่ดีตอนเที่ยง เหมาะกับงานฉลอง คนมักเลี่ยงจัดงานศพ' },
-  先負: { en: 'แพ้ก่อน', text: 'ไม่ดีช่วงเช้า ช่วงบ่ายใช้ได้ อยู่เงียบ ๆ และรอจังหวะ' },
+  先負: { en: 'แพ้ก่อน', text: 'ไม่ดีช่วงเช้า ช่วงบ่ายใช้ได้ อยู่เงียบๆ และรอจังหวะ' },
   仏滅: { en: 'วันพระพุทธเจ้าดับขันธ์', text: 'วันที่โชคน้อยที่สุด เลี่ยงงานฉลองและการเริ่มเรื่องใหม่' },
 }
 /** Thai for the special days, same keys as MARK_TEXT. */

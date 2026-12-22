@@ -22,7 +22,7 @@ const FIRST_DREAMS: readonly Dream[] = [
     names: { en: 'Snake', th: 'งู', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '蛇' }] },
     keywords: ['snakes', 'serpent', 'python', 'cobra', 'viper', 'อสรพิษ', 'งูเหลือม', 'งูกัด', 'งูรัด', 'งูเห่า', 'งูจงอาง', 'งูไล่', 'งูเขียว', 'งูหลาม', 'งูเข้าบ้าน', 'snake bite', 'snake chasing'],
     thai: {
-      says: { en: 'The best-known Thai dream: a snake means you will meet your partner, and a snake coiling round you means love is close. A big snake means someone senior will back you. A bite is read as a warning to watch out for people who mean harm.', th: 'ฝันยอดนิยมของคนไทย ฝันเห็นงูว่าจะได้เจอเนื้อคู่ งูรัดหรืองูพันตัวว่าความรักใกล้เข้ามา งูใหญ่ว่าจะมีผู้ใหญ่อุปถัมภ์ ส่วนถูกงูกัดให้ระวังคนคิดร้าย' },
+      says: { en: 'The best-known Thai dream: a snake means you will meet your partner, and a snake coiling round you means love is close. A big snake means someone senior will back you. A bite is read as a warning to watch out for people who mean harm.', th: 'ฝันที่คนถามกันมากที่สุด ฝันเห็นงูว่าจะได้เจอเนื้อคู่ งูรัดหรืองูพันตัวว่าความรักใกล้เข้ามา งูใหญ่ว่าจะมีผู้ใหญ่อุปถัมภ์ ส่วนถูกงูกัดให้ระวังคนคิดร้าย' },
       numbers: [{ digits: ['5', '6', '45', '56', '65', '98', '459', '559', '566', '568', '658'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['5', '6', '9', '56', '66', '559', '569'], from: { en: 'PPTV', th: 'พีพีทีวี' } }],
     },
     chinese: {
@@ -442,7 +442,7 @@ const FIRST_DREAMS: readonly Dream[] = [
       numbers: [{ digits: ['01', '10', '20', '02'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['0', '1', '2', '4', '5', '9', '09', '490'], from: { en: 'Amarin TV', th: 'อมรินทร์ทีวี' } }],
     },
     chinese: {
-      says: { en: 'Mixed. Holding hands on a bridge, or carrying something up a hill, means a pregnancy; but dreaming your wife is pregnant is read as a secret affair.', th: 'มีทั้งดีและร้าย จูงมือกันขึ้นสะพานหรืออุ้มของขึ้นเขาว่าจะตั้งครรภ์ แต่ฝันว่าภรรยาท้องว่ามีเรื่องลับๆ' },
+      says: { en: 'Mixed. Holding hands on a bridge, or carrying something up a hill, means a pregnancy; but dreaming your wife is pregnant is read as a secret affair.', th: 'มีทั้งดีและร้าย จูงมือกันขึ้นสะพานหรืออุ้มของขึ้นเขาว่าจะตั้งครรภ์ แต่ถ้าฝันว่าภรรยาท้อง ทายว่ามีเรื่องที่ยังไม่ได้บอกกัน' },
       lines: ['攜手上橋妻有孕', '抱物上山孕貴子', '妻有孕主外私情'],
     },
     western: { says: { en: 'If you really are pregnant, it means a safe birth and a quick recovery. For anyone else Miller is gloomy: unhappiness at home, or gossip.', th: 'ถ้าตั้งท้องอยู่จริง ว่าจะคลอดปลอดภัยและฟื้นตัวเร็ว ถ้าไม่ได้ท้อง มิลเลอร์ออกไปทางร้าย ว่าจะไม่มีความสุขในบ้านหรือโดนนินทา' } },
@@ -622,7 +622,7 @@ const FIRST_DREAMS: readonly Dream[] = [
       numbers: [{ digits: ['97', '474', '907'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }, { digits: ['27', '78', '88', '287', '288', '289'], from: { en: 'Thairath', th: 'ไทยรัฐ' } }],
     },
     chinese: {
-      says: { en: 'Very good. Buddhas and bodhisattvas are lucky, praying to the Buddha brings wealth, the Buddha talking to you means blessings, and going into a temple means a son. Only an angry or broken image is bad.', th: 'ดีมาก เห็นพระพุทธเจ้าและพระโพธิสัตว์ว่าโชคดี ไหว้พระว่าจะร่ำรวย พระพุทธรูปพูดด้วยว่าจะมีบุญช่วย เข้าวัดว่าจะได้ลูกชาย มีแต่พระพุทธรูปที่โกรธหรือแตกหักที่ไม่ดี' },
+      says: { en: 'Very good. Buddhas and bodhisattvas are lucky, praying to the Buddha brings wealth, the Buddha talking to you means blessings, and going into a temple means a son. Only an angry or broken image is bad.', th: 'ดีมาก เห็นพระพุทธเจ้าและพระโพธิสัตว์ว่าโชคดี ไหว้พระว่าจะร่ำรวย พระพุทธรูปพูดด้วยว่าจะมีบุญช่วย เข้าวัดว่าจะได้ลูกชาย ยกเว้นฝันเห็นพระพุทธรูปชำรุดหรือดูไม่พอพระทัย ถือว่าไม่ดี' },
       lines: ['諸佛菩薩大吉利', '拜佛欲動大有財', '佛共人言有福助', '入寺院中生男子', '神佛不成形大凶'],
     },
     western: { says: { en: 'Miller has no temple, only a church: seen far away, it means a hoped-for treat falls through.', th: 'มิลเลอร์ไม่มีวัด มีแต่โบสถ์คริสต์ เห็นโบสถ์อยู่ไกลๆ ว่าเรื่องสนุกที่รอคอยจะไม่เป็นอย่างหวัง' } },

@@ -77,7 +77,7 @@ export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): Ar
   if (birthPlanet) {
     const bad = (S.taksa(birthPlanet) as Record<S.TaksaPlace, ThaiPlanet>)['กาลกิณี']
     rows.push({
-      occasion: { en: 'Your own colour to avoid, every day', th: 'สีอับของคุณเอง ห้ามใช้ทุกวัน' },
+      occasion: { en: 'Your own colour to avoid, every day', th: 'สีกาลกิณีของคุณเอง ห้ามใช้ทุกวัน' },
       term: 'กาลกิณี',
       colours: [THAI_COLOUR[bad]],
       numbers: [bad],
@@ -110,7 +110,7 @@ const PLACE_TODAY: Record<S.TaksaPlace, Tr> = {
   มูละ: { en: 'a day for property, savings and laying foundations', th: 'วันนี้เด่นเรื่องทรัพย์สิน เงินเก็บ และการวางรากฐาน' },
   อุตสาหะ: { en: 'a day that rewards hard work', th: 'วันนี้ความขยันจะได้ผล' },
   มนตรี: { en: 'a day when elders and bosses are on your side', th: 'วันนี้ผู้ใหญ่และหัวหน้าเมตตา' },
-  กาลกิณี: { en: 'your unlucky day: go carefully and put off big starts', th: 'วันนี้เป็นวันอับของคุณ ควรระวัง และเลื่อนการเริ่มเรื่องใหญ่ออกไป' },
+  กาลกิณี: { en: 'your unlucky day: go carefully and put off big starts', th: 'วันนี้เป็นวันกาลกิณีของคุณ ควรระวัง และเลื่อนการเริ่มเรื่องใหญ่ออกไป' },
 }
 
 /**

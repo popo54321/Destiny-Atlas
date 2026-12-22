@@ -7,12 +7,12 @@ import { PLAIN_LUCK, type PlainFacts } from './plainLuck.ts'
 import type { BaziYaWords } from './yearAheadWords.ts'
 import { TH as BAZI_TH } from './words.th.ts'
 
-const VERDICT: Record<Verdict, string> = { favourable: 'ปีที่ดี', mixed: 'ปีกลาง ๆ มีทั้งดีและไม่ดี', challenging: 'ปีที่ต้องระวัง' }
+const VERDICT: Record<Verdict, string> = { favourable: 'ปีที่ดี', mixed: 'ปีกลางๆ มีทั้งดีและไม่ดี', challenging: 'ปีที่ต้องระวัง' }
 
 /** A Bazi month in plain words: what each half brings, whether it helps, and where to take care. */
 function baziMonth(f: PlainFacts): string {
   const theme = BAZI_TH.rolePlain
-  const tone = (t: PlainFacts['stemTone']) => (t === 'good' ? ' ช่วงนี้ไปได้ดี' : t === 'bad' ? ' ช่วงนี้ต้องออกแรงมากกว่าปกติ' : '')
+  const tone = (t: PlainFacts['stemTone']) => (t === 'good' ? ' ช่วงนี้ไปได้ดี' : t === 'bad' ? ' ช่วงนี้ต้องเหนื่อยกว่าปกติ' : '')
   const a = theme[f.stemGod].theme
   const b = theme[f.branchGod].theme
   const both = f.stemTone && f.stemTone === f.branchTone
@@ -20,7 +20,7 @@ function baziMonth(f: PlainFacts): string {
     a === b
       ? `ทั้งเดือนเด่นเรื่อง${a}${tone(f.stemTone ?? f.branchTone)}`
       : both
-        ? `ต้นเดือนเด่นเรื่อง${a} ปลายเดือนเด่นเรื่อง${b} ${f.stemTone === 'good' ? 'ทั้งสองช่วงไปได้ดี' : 'ทั้งสองช่วงต้องออกแรงมากกว่าปกติ'}`
+        ? `ต้นเดือนเด่นเรื่อง${a} ปลายเดือนเด่นเรื่อง${b} ${f.stemTone === 'good' ? 'ทั้งสองช่วงไปได้ดี' : 'ทั้งสองช่วงต้องเหนื่อยกว่าปกติ'}`
         : `ต้นเดือนเด่นเรื่อง${a}${tone(f.stemTone)} ปลายเดือนเด่นเรื่อง${b}${tone(f.branchTone)}`
   const { care, help } = areasOf(f)
   const area = PLAIN_LUCK.th.area

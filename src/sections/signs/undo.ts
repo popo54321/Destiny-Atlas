@@ -100,7 +100,7 @@ export const UNDO_WAYS: readonly UndoWay[] = [
     names: { en: '“A child’s words don’t count”', th: '“คำเด็กไม่ถือสา”', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '童言无忌，大吉大利' }] },
     what: { en: 'A red paper strip put up at New Year to cancel any unlucky words a child says.', th: 'กระดาษแดงที่ติดช่วงปีใหม่ เพื่อแก้คำไม่เป็นมงคลที่เด็กเผลอพูด' },
     how: [
-      { en: 'Write 童言无忌，大吉大利 (“a child’s words don’t count; great luck”) on red paper.', th: 'เขียน “童言无忌，大吉大利” (คำเด็กไม่ถือสา โชคดีมาก ๆ) บนกระดาษแดง' },
+      { en: 'Write 童言无忌，大吉大利 (“a child’s words don’t count; great luck”) on red paper.', th: 'เขียน “童言无忌，大吉大利” (คำเด็กไม่ถือสา โชคดีมากๆ) บนกระดาษแดง' },
       { en: 'Stick it on a doorpost.', th: 'ติดไว้ที่วงกบประตู' },
     ],
     sources: [S.sinica],
@@ -128,10 +128,10 @@ export const UNDO_WAYS: readonly UndoWay[] = [
     id: 'japanese-salt',
     tradition: 'japanese',
     names: { en: 'Cleansing salt', th: 'เกลือชำระล้าง', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: '清め塩・盛り塩' }] },
-    what: { en: 'Shinto treats salt as cleansing. People sprinkle salt on themselves after a funeral, and small cones of salt by the door keep bad things away and draw customers.', th: 'ศาสนาชินโตถือว่าเกลือชำระสิ่งไม่บริสุทธิ์ หลังงานศพคนจะโรยเกลือที่ตัว และกองเกลือรูปกรวยเล็ก ๆ ข้างประตูช่วยกันสิ่งไม่ดีและเรียกลูกค้า' },
+    what: { en: 'Shinto treats salt as cleansing. People sprinkle salt on themselves after a funeral, and small cones of salt by the door keep bad things away and draw customers.', th: 'ศาสนาชินโตถือว่าเกลือชำระสิ่งไม่บริสุทธิ์ หลังงานศพคนจะโรยเกลือที่ตัว และกองเกลือรูปกรวยเล็กๆ ข้างประตูช่วยกันสิ่งไม่ดีและเรียกลูกค้า' },
     how: [
       { en: 'After a funeral, sprinkle a little salt on yourself before you go indoors.', th: 'กลับจากงานศพ โรยเกลือเล็กน้อยที่ตัวก่อนเข้าบ้าน' },
-      { en: 'Shape salt into a small cone on a dish by the entrance.', th: 'ปั้นเกลือเป็นกรวยเล็ก ๆ ใส่จานวางข้างทางเข้า' },
+      { en: 'Shape salt into a small cone on a dish by the entrance.', th: 'ปั้นเกลือเป็นกรวยเล็กๆ ใส่จานวางข้างทางเข้า' },
     ],
     sources: [S.morishio, S.harae, S.japan],
   },
@@ -210,7 +210,7 @@ export const UNDO_WAYS: readonly UndoWay[] = [
     what: { en: 'A scary face or a small flaw put on purpose on trucks and houses, and a black dot on a child’s cheek, to keep envious looks from doing harm. To lift the evil eye, chillies or a lemon are waved round the person and then burned or thrown away.', th: 'หน้ายักษ์หรือจุดตำหนิที่ตั้งใจทำไว้บนรถบรรทุกและบ้าน และจุดดำที่แก้มเด็ก เพื่อกันสายตาอิจฉา ถ้าจะแก้ ให้เอาพริกหรือมะนาววนรอบตัวคนนั้น แล้วเผาหรือทิ้ง' },
     how: [
       { en: 'Hang or paint a nazar battu face on the house or vehicle.', th: 'แขวนหรือวาดหน้านาซาร์บัตตูไว้ที่บ้านหรือรถ' },
-      { en: 'Put a small black dot on a child’s cheek.', th: 'แต้มจุดดำเล็ก ๆ ที่แก้มเด็ก' },
+      { en: 'Put a small black dot on a child’s cheek.', th: 'แต้มจุดดำเล็กๆ ที่แก้มเด็ก' },
       { en: 'To lift it, wave chillies or a lemon round the person, then burn or throw them away.', th: 'ถ้าจะแก้ เอาพริกหรือมะนาววนรอบตัว แล้วเผาหรือทิ้ง' },
     ],
     sources: [S.nazar, S.evilEye],
@@ -253,8 +253,8 @@ export const UNDO_WAYS: readonly UndoWay[] = [
   {
     id: 'western-magpie',
     tradition: 'western',
-    names: { en: 'Greeting a lone magpie', th: 'ทักนกแม็กพายตัวเดียว' },
-    what: { en: 'One magpie on its own means sorrow; greeting it turns the bad luck away.', th: 'เห็นนกแม็กพายตัวเดียวจะเศร้า ทักมันแล้วจะพ้นโชคร้าย' },
+    names: { en: 'Greeting a lone magpie', th: 'ทักนกสาลิกาปากดำ (แม็กพาย) ตัวเดียว' },
+    what: { en: 'One magpie on its own means sorrow; greeting it turns the bad luck away.', th: 'เห็นนกสาลิกาปากดำ (แม็กพาย) ตัวเดียวจะเศร้า ทักมันแล้วจะพ้นโชคร้าย' },
     how: [{ en: 'Say “Good morning, Mr Magpie, how is Mrs Magpie?”', th: 'พูดว่า “อรุณสวัสดิ์ คุณนกแม็กพาย คุณนายสบายดีไหม”' }],
     sources: [S.sorrow],
   },

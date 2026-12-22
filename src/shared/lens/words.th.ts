@@ -2,8 +2,8 @@
 import type { LensWords } from './words.types.ts'
 
 export const TH: LensWords = {
-  whatToSee: 'ดูศาสตร์ไหน',
-  panelHelp: 'ทุกหน้าจะแสดงแค่สิ่งที่เลือกตรงนี้ เลือกได้หลายอย่าง จะผสมชาติไหนกับศาสตร์ไหนก็ได้ แตะซ้ำเพื่อเอาออก',
+  whatToSee: 'ดูดวงแบบไหน',
+  panelHelp: 'ทุกหน้าจะแสดงแค่สิ่งที่เลือกตรงนี้ เลือกได้หลายอย่าง จะผสมชาติไหนกับศาสตร์ไหนก็ได้ กดซ้ำเพื่อเอาออก',
   everything: 'ทั้งหมด',
   everythingNote: 'ครบทั้ง 6 ชาติ 9 ศาสตร์',
   andMore: (first, more) => `${first} + อีก ${more}`,
@@ -20,7 +20,7 @@ export const TH: LensWords = {
   turnOnCombine: 'รวมเป็นคำตอบเดียว',
   allTogether: 'ทุกศาสตร์รวมกัน',
   otherTraditions: 'ตำราชาติอื่นว่าอย่างไร',
-  onlyFrom: (name) => `แสดงเฉพาะตำรา${name} ตามที่เลือกไว้ที่ปุ่ม “ดูศาสตร์ไหน” ด้านบน`,
+  onlyFrom: (name) => `แสดงเฉพาะตำรา${name} ตามที่เลือกไว้ที่ปุ่ม “ดูดวงแบบไหน” ด้านบน`,
   showAll: 'ดูทั้งหมด',
   noneYet: (name) => `ตรงนี้ยังไม่มีของตำรา${name} เลยแสดงให้ดูทั้งหมด`,
 }

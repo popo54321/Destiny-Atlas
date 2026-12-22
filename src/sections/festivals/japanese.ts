@@ -98,7 +98,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
     whatFor: b('The spirits of the ancestors come home for a few days. Families go back to their home towns, light a fire to welcome the spirits and another to send them off, and dance the Bon dance.', 'วิญญาณบรรพบุรุษกลับมาบ้านไม่กี่วัน ครอบครัวกลับบ้านเกิด จุดไฟต้อนรับวิญญาณ และจุดไฟอีกครั้งส่งกลับ แล้วร่วมเต้นรำบงโอโดริ'),
     offerings: [
       b('Fruit, vegetables, rice cakes and the dead person’s favourite food at the home altar.', 'ผลไม้ ผัก โมจิ และอาหารที่ผู้ล่วงลับชอบ วางที่หิ้งบูชา'),
-      b('A cucumber horse and an aubergine cow on legs of chopsticks: the horse brings the spirits home fast and the cow takes them back slowly.', 'ม้าแตงกวาและวัวมะเขือยาว ขาทำจากตะเกียบ ม้าพาวิญญาณกลับบ้านเร็ว วัวพากลับไปช้า ๆ'),
+      b('A cucumber horse and an aubergine cow on legs of chopsticks: the horse brings the spirits home fast and the cow takes them back slowly.', 'ม้าแตงกวาและวัวมะเขือยาว ขาทำจากตะเกียบ ม้าพาวิญญาณกลับบ้านเร็ว วัวพากลับไปช้าๆ'),
       b('Lanterns, incense and flowers.', 'โคมไฟ ธูป และดอกไม้'),
     ],
     whatToDo: [
@@ -135,7 +135,7 @@ export const JAPANESE_FESTIVALS: Festival[] = [
     names: { en: 'Ōmisoka, New Year’s Eve', th: 'โอมิโซกะ วันสิ้นปี', local: [ja('大晦日')] },
     culture: 'japanese',
     when: b('31 December.', '31 ธันวาคม'),
-    whatFor: b('The last day of the year: the house is clean, the debts of the year are settled, and people see the old year out quietly with family.', 'วันสุดท้ายของปี บ้านทำความสะอาดเสร็จ เรื่องค้างของปีจัดการให้จบ แล้วส่งท้ายปีเงียบ ๆ กับครอบครัว'),
+    whatFor: b('The last day of the year: the house is clean, the debts of the year are settled, and people see the old year out quietly with family.', 'วันสุดท้ายของปี บ้านทำความสะอาดเสร็จ เรื่องค้างของปีจัดการให้จบ แล้วส่งท้ายปีเงียบๆ กับครอบครัว'),
     offerings: [b('Kagami mochi and New Year decorations, put up by now (never on the 31st itself, which is thought too late).', 'คางามิโมจิและเครื่องประดับปีใหม่ ตั้งไว้ก่อนแล้ว (ไม่ตั้งวันที่ 31 เพราะถือว่าช้าไป)')],
     whatToDo: [
       b('Eat long buckwheat noodles (toshikoshi soba) for a long life and to cut off the troubles of the year.', 'กินโซบะส่งท้ายปี (โทชิโคชิโซบะ) ให้อายุยืน และตัดเรื่องร้ายของปีให้ขาด'),

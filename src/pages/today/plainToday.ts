@@ -24,7 +24,7 @@ export function dayAdvice(grade: Grade, purpose: Tr, today = true, goodTimes = t
     case 'Fair':
       return {
         en: `An ordinary day for “${en}”. Everyday things are fine. For a big step, ${goodTimes ? 'use a good time below or choose' : 'choose'} a better day.`,
-        th: `${w.th}กลาง ๆ สำหรับ “${th}” เรื่องทั่วไปทำได้ ถ้าเป็นเรื่องใหญ่ ${goodTimes ? 'ให้ใช้ช่วงดีด้านล่าง หรือเลือกวันที่ดีกว่านี้' : 'ควรเลือกวันที่ดีกว่านี้'}`,
+        th: `${w.th}กลางๆ สำหรับ “${th}” เรื่องทั่วไปทำได้ ถ้าเป็นเรื่องใหญ่ ${goodTimes ? 'ให้ใช้ช่วงดีด้านล่าง หรือเลือกวันที่ดีกว่านี้' : 'ควรเลือกวันที่ดีกว่านี้'}`,
       }
     case 'Avoid':
       return {
@@ -45,7 +45,7 @@ export function artDayLine(grade: Grade, purpose: Tr, today = true): Tr {
     case 'Good':
       return { en: `A good day for “${en}”.`, th: `${w}ดีสำหรับ “${th}”` }
     case 'Fair':
-      return { en: `An ordinary day for “${en}”: fine for everyday things.`, th: `${w}กลาง ๆ สำหรับ “${th}” เรื่องทั่วไปทำได้` }
+      return { en: `An ordinary day for “${en}”: fine for everyday things.`, th: `${w}กลางๆ สำหรับ “${th}” เรื่องทั่วไปทำได้` }
     case 'Avoid':
       return { en: `Not a day for “${en}”. Put it off if you can.`, th: `${w}ไม่เหมาะกับ “${th}” ถ้าเลื่อนได้ควรเลื่อน` }
   }

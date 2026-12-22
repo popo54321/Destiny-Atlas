@@ -13,7 +13,7 @@ export const ninestarBase: ArtBase = {
     seal: '九星',
     calendar: { name: { en: 'Japanese', th: 'ญี่ปุ่น' }, native: '九星 六曜' },
     exportLabel: ['Nine Star Ki', '九星'],
-    exportTh: 'ดาวเก้าดวง',
+    exportTh: 'เก้าดาว',
   },
   theme: {
     accent: '#2b3a6b',

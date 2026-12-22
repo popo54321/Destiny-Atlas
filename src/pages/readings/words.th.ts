@@ -21,7 +21,7 @@ export const TH: ReadingsPageWords = {
   allSystemsNote: 'ผลหลักแบบย่อ อยากอ่านละเอียดให้เปิดดวงเต็มด้านล่าง',
   groupNote: (name) => `ผลหลักของศาสตร์${name}แต่ละวิชาวางเทียบกัน อยากอ่านละเอียดให้เปิดศาสตร์นั้นด้านล่าง`,
   acrossTraditions: 'เทียบกับสายอื่น',
-  whereTheyMeet: 'จุดที่มาบรรจบกัน',
+  whereTheyMeet: 'ตรงไหนที่ตรงกัน',
   tradition: (name) => `ศาสตร์${name}`,
   arts: (name) => `ศาสตร์${name}`,
   hide: 'ซ่อน',

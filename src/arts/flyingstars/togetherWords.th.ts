@@ -9,7 +9,7 @@ import { TH as FS } from './words.th.ts'
 const dir = (p: Palace) => (p === 'C' ? 'ตรงกลาง' : `ทิศ${DIR_TH[p]}`)
 
 export const FLYINGSTARS_TOGETHER_TH: FlyingStarsTogetherWords = {
-  gua: '命卦 เลขกั้ว',
+  gua: '命卦 เลขกัว',
   guaValue: (kua, group) => `${kua} ลักษณ์ ${FS.kua[kua].trigram} กลุ่ม${FS.group[group]}`,
   good: 'ทิศดี',
   avoid: 'ทิศที่ควรเลี่ยง',

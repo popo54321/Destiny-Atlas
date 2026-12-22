@@ -60,11 +60,11 @@ export const BODY_SIGNS: readonly Sign[] = [
         rowLabel: TIME,
         columns: [LEFT, RIGHT],
         rows: [
-          { label: { en: 'Waking to 09:00', th: 'ตื่นนอนถึง 09:00' }, cells: [{ en: 'A quarrel, or words that cause trouble', th: 'อาจมีปากเสียง หรือพูดจาจนเกิดเรื่อง' }, { en: 'A relative or someone you know will visit soon', th: 'ญาติหรือคนรู้จักจะมาเยี่ยมเร็ว ๆ นี้' }] },
+          { label: { en: 'Waking to 09:00', th: 'ตื่นนอนถึง 09:00' }, cells: [{ en: 'A quarrel, or words that cause trouble', th: 'อาจมีปากเสียง หรือพูดจาจนเกิดเรื่อง' }, { en: 'A relative or someone you know will visit soon', th: 'ญาติหรือคนรู้จักจะมาเยี่ยมเร็วๆ นี้' }] },
           { label: { en: '09:01 to 12:00', th: '09:01 ถึง 12:00' }, cells: [{ en: 'Family trouble', th: 'มีเรื่องในครอบครัว' }, { en: 'A windfall or a gift from family or friends', th: 'ได้โชคลาภ หรือของจากญาติมิตร' }] },
-          { label: { en: '12:01 to 16:00', th: '12:01 ถึง 16:00' }, cells: [{ en: 'Someone of the opposite sex is thinking of you and may come to see you', th: 'เพศตรงข้ามกำลังคิดถึง และอาจมาหา' }, { en: 'What you hope for will come true soon', th: 'หวังอะไรไว้จะสำเร็จเร็ว ๆ นี้' }] },
+          { label: { en: '12:01 to 16:00', th: '12:01 ถึง 16:00' }, cells: [{ en: 'Someone of the opposite sex is thinking of you and may come to see you', th: 'เพศตรงข้ามกำลังคิดถึง และอาจมาหา' }, { en: 'What you hope for will come true soon', th: 'หวังอะไรไว้จะสำเร็จเร็วๆ นี้' }] },
           { label: { en: '16:01 to 19:00', th: '16:01 ถึง 19:00' }, cells: [{ en: 'A relative or close friend will come to see you', th: 'ญาติหรือเพื่อนสนิทจะมาหา' }, { en: 'You will meet a relative you lost touch with', th: 'จะได้เจอญาติที่ไม่ได้ติดต่อกันนาน' }] },
-          { label: { en: '19:01 to bedtime', th: '19:01 ถึงเข้านอน' }, cells: [{ en: 'Good news about work, soon', th: 'จะได้ข่าวดีเรื่องงานเร็ว ๆ นี้' }, { en: 'You may quarrel with someone at home', th: 'อาจทะเลาะกับคนในบ้าน' }] },
+          { label: { en: '19:01 to bedtime', th: '19:01 ถึงเข้านอน' }, cells: [{ en: 'Good news about work, soon', th: 'จะได้ข่าวดีเรื่องงานเร็วๆ นี้' }, { en: 'You may quarrel with someone at home', th: 'อาจทะเลาะกับคนในบ้าน' }] },
         ],
       },
       {
@@ -80,7 +80,7 @@ export const BODY_SIGNS: readonly Sign[] = [
           { label: { en: '07:00 to 08:59 (辰)', th: '07:00 ถึง 08:59 (辰)' }, cells: [{ en: 'A pleasant surprise visitor', th: 'มีคนที่ทำให้ประหลาดใจและดีใจมาหา' }, { en: 'You are spending a lot; watch your money', th: 'ช่วงนี้ใช้เงินเยอะ ระวังเรื่องเงิน' }] },
           { label: { en: '09:00 to 10:59 (巳)', th: '09:00 ถึง 10:59 (巳)' }, cells: [{ en: 'Happy news and meals out', th: 'มีเรื่องน่ายินดี มีนัดกินข้าวบ่อย' }, { en: 'Things may not go well; take care on the road', th: 'อาจไม่ค่อยราบรื่น ระวังเรื่องการเดินทาง' }] },
           { label: { en: '11:00 to 12:59 (午)', th: '11:00 ถึง 12:59 (午)' }, cells: [{ en: 'Hard work pays off, and a good meal', th: 'ความเหนื่อยจะได้ผล และได้กินของดี' }, { en: 'Something unplanned; take care when out', th: 'อาจมีเรื่องไม่คาดคิด ออกนอกบ้านให้ระวัง' }] },
-          { label: { en: '13:00 to 14:59 (未)', th: '13:00 ถึง 14:59 (未)' }, cells: [{ en: 'Something good: act now on what you want to do', th: 'มีเรื่องดี อยากทำอะไรให้รีบทำ' }, { en: 'A small, pleasant surprise', th: 'มีเรื่องดีเล็ก ๆ ให้ประหลาดใจ' }] },
+          { label: { en: '13:00 to 14:59 (未)', th: '13:00 ถึง 14:59 (未)' }, cells: [{ en: 'Something good: act now on what you want to do', th: 'มีเรื่องดี อยากทำอะไรให้รีบทำ' }, { en: 'A small, pleasant surprise', th: 'มีเรื่องดีเล็กๆ ให้ประหลาดใจ' }] },
           { label: { en: '15:00 to 16:59 (申)', th: '15:00 ถึง 16:59 (申)' }, cells: [{ en: 'A sudden cost or lost money; be careful', th: 'อาจเสียเงินกะทันหันหรือทำเงินหาย ระวังตัว' }, { en: 'Someone misses you', th: 'มีคนคิดถึง' }] },
           { label: { en: '17:00 to 18:59 (酉)', th: '17:00 ถึง 18:59 (酉)' }, cells: [{ en: 'An unexpected guest', th: 'มีแขกไม่ได้นัด' }, { en: 'A friend or relative you have not seen for long', th: 'เพื่อนหรือญาติที่ไม่ได้เจอนานมาหา' }] },
           { label: { en: '19:00 to 20:59 (戌)', th: '19:00 ถึง 20:59 (戌)' }, cells: [{ en: 'Someone sends you work by message; take it', th: 'มีคนส่งงานมาทางข้อความ รับไว้ได้' }, { en: 'New friends, but do not trust them too fast', th: 'ได้เพื่อนใหม่ แต่อย่าเพิ่งไว้ใจเร็วนัก' }] },
@@ -107,7 +107,7 @@ export const BODY_SIGNS: readonly Sign[] = [
       { tradition: 'western', text: { en: 'Rub the palm on wood to keep the luck in, or on a banknote to draw more money, or put the hand in your pocket. Folk rule says scratching it lets the luck go.', th: 'ถูฝ่ามือกับไม้เพื่อเก็บโชคไว้ ถูกับธนบัตรเพื่อเรียกเงินเพิ่ม หรือล้วงมือใส่กระเป๋า ตามความเชื่อ ถ้าเกาโชคจะหลุดไป' } },
       { tradition: 'indian', text: { en: 'Don’t scratch the itchy spot, so the money is not lost.', th: 'อย่าเกาตรงที่คัน เงินจะได้ไม่หาย' } },
     ],
-    known: { en: '“An itching palm” first meant a greed for money; Shakespeare used it in Julius Caesar around 1599. Itchy skin is usually nothing serious, often from dry skin. See a doctor if it keeps coming back or comes with a rash.', th: 'สำนวนอังกฤษ “an itching palm” เดิมแปลว่าโลภอยากได้เงิน เชกสเปียร์ใช้ในเรื่องจูเลียส ซีซาร์ ราวปี 1599 อาการคันผิวส่วนใหญ่ไม่ร้ายแรง มักมาจากผิวแห้ง ถ้าคันบ่อยหรือมีผื่นขึ้นควรไปหาหมอ' },
+    known: { en: '“An itching palm” first meant a greed for money; Shakespeare used it in Julius Caesar around 1599. Itchy skin is usually nothing serious, often from dry skin. See a doctor if it keeps coming back or comes with a rash.', th: 'สำนวนอังกฤษ “ฝ่ามือคัน” เดิมแปลว่าโลภอยากได้เงิน เชกสเปียร์ใช้ในเรื่องจูเลียส ซีซาร์ ราวปี 1599 อาการคันผิวส่วนใหญ่ไม่ร้ายแรง มักมาจากผิวแห้ง ถ้าคันบ่อยหรือมีผื่นขึ้นควรไปหาหมอ' },
     sources: [S.almanacPalm, S.jagranPalm, S.wordItch, S.nhsItch],
   },
   {
@@ -118,7 +118,7 @@ export const BODY_SIGNS: readonly Sign[] = [
       { tradition: 'western', tone: 'mixed', meaning: { en: 'Someone is talking about you behind your back. The Roman writer Pliny said so about ringing ears 2,000 years ago. One version: the right ear means praise, the left ear means criticism.', th: 'มีคนพูดถึงลับหลัง พลินี นักเขียนชาวโรมัน เขียนเรื่องหูอื้อไว้แบบนี้เมื่อราว 2,000 ปีก่อน บางตำราว่าหูขวาคือมีคนชม หูซ้ายคือมีคนติ' } },
       { tradition: 'chinese', tone: 'mixed', meaning: { en: 'Hot ears mean someone is thinking of you, or in some places that someone is scolding you. Left and right differ from place to place; one saying (左亲右情) has the left ear for family who miss you and the right ear for a lover.', th: 'หูร้อนแปลว่ามีคนคิดถึง บางที่ว่ามีคนด่าอยู่ ซ้ายขวาต่างกันไปตามท้องถิ่น คำหนึ่ง (左亲右情) ว่าหูซ้ายคือครอบครัวคิดถึง หูขวาคือคนรักคิดถึง' } },
     ],
-    known: { en: 'Ears go hot with strong feelings such as embarrassment or anger, in the sun, or when you come in from the cold, and cool down again. Ringing in the ears (tinnitus) is not usually serious; see a doctor if it keeps happening or beats in time with your pulse.', th: 'หูร้อนได้เวลารู้สึกแรง ๆ เช่น อายหรือโกรธ ตากแดด หรือเข้าห้องอุ่นหลังโดนอากาศเย็น แล้วก็หายเอง เสียงในหูมักไม่ร้ายแรง ถ้าเป็นบ่อยหรือเต้นตามจังหวะชีพจร ควรไปหาหมอ' },
+    known: { en: 'Ears go hot with strong feelings such as embarrassment or anger, in the sun, or when you come in from the cold, and cool down again. Ringing in the ears (tinnitus) is not usually serious; see a doctor if it keeps happening or beats in time with your pulse.', th: 'หูร้อนได้เวลารู้สึกแรงๆ เช่น อายหรือโกรธ ตากแดด หรือเข้าห้องอุ่นหลังโดนอากาศเย็น แล้วก็หายเอง เสียงในหูมักไม่ร้ายแรง ถ้าเป็นบ่อยหรือเต้นตามจังหวะชีพจร ควรไปหาหมอ' },
     sources: [S.grammarphobia, S.sohuEars, S.healthlineEars, S.nhsTinnitus],
   },
   {
@@ -148,7 +148,7 @@ export const BODY_SIGNS: readonly Sign[] = [
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'A well-known belief says that hiccuping 100 times in a row means death. PPTV’s health desk says it is not true.', th: 'มีความเชื่อว่าถ้าสะอึกครบ 100 ครั้งจะตาย PPTV ฝ่ายสุขภาพบอกว่าไม่เป็นความจริง' } },
       { tradition: 'japanese', tone: 'bad', meaning: { en: 'The same belief: 100 hiccups in a row means you will die.', th: 'เชื่อเหมือนกันว่าสะอึกติดกัน 100 ครั้งจะตาย' } },
-      { tradition: 'western', tone: 'neutral', meaning: { en: 'Someone misses you. In Russia you list names, and the name that stops the hiccups is the person thinking of you. In Hungary it means someone is gossiping about you. Old English blamed hiccups on elves.', th: 'มีคนคิดถึง ที่รัสเซียจะไล่ชื่อคนไปเรื่อย ๆ ชื่อที่ทำให้หยุดสะอึกคือคนที่คิดถึงเรา ที่ฮังการีแปลว่ามีคนนินทา ส่วนอังกฤษโบราณโทษว่าเอลฟ์ทำ' } },
+      { tradition: 'western', tone: 'neutral', meaning: { en: 'Someone misses you. In Russia you list names, and the name that stops the hiccups is the person thinking of you. In Hungary it means someone is gossiping about you. Old English blamed hiccups on elves.', th: 'มีคนคิดถึง ที่รัสเซียจะไล่ชื่อคนไปเรื่อยๆ ชื่อที่ทำให้หยุดสะอึกคือคนที่คิดถึงเรา ที่ฮังการีแปลว่ามีคนนินทา ส่วนอังกฤษโบราณโทษว่าเอลฟ์ทำ' } },
     ],
     undo: [
       { tradition: 'thai', text: { en: 'Old Thai cures: bend over and drink from the far side of the glass, have someone give you a fright, hold your breath, or say “soy milk is made from soybeans” (น้ำเต้าหู้ทำมาจากถั่วเหลือง), a trick that went round in 2020.', th: 'วิธีโบราณของไทย ก้มดื่มน้ำจากขอบแก้วฝั่งตรงข้าม ให้คนทำให้ตกใจ กลั้นหายใจ หรือพูดว่า “น้ำเต้าหู้ทำมาจากถั่วเหลือง” ที่ฮิตกันในปี 2020' } },
