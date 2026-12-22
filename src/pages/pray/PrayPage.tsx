@@ -1,10 +1,13 @@
 // Places to pray (ROADMAP step 13): which temple or shrine to visit to ask for
 // what, and how to pray there; Thailand first, then South-East and East Asia.
-// The topic (what to ask for) is the main way in; the country is a second filter.
+// The topic (what to ask for) is the main way in; the tradition and the country are second filters.
 // The data is in src/sections/pray/data.ts.
-import { useState } from 'react'
-import type { CultureId } from '../../arts/ids.ts'
-import { getLensState, lensCulture } from '../../shared/lens/lens.ts'
+import { useEffect, useState } from 'react'
+import type { CultureFilter } from '../../shared/lens/lens.ts'
+import LensNote from '../../shared/lens/LensNote.tsx'
+import { cultureName, filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
+import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
+import { PRAY_TRADITIONS, type PrayTradition } from '../../sections/pray/traditions.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -13,6 +16,7 @@ import { PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sect
 import type { Both } from '../../sections/content.types.ts'
 import { Lines, Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from './filters.ts'
+import { clearPlaceAsk, peekPlaceAsk } from './handoff.ts'
 import { PRAY_WORDS } from './words.ts'
 import './pray.css'
 
@@ -82,18 +86,19 @@ function PlaceDetail({ p, onBack }: { p: Place; onBack: () => void }) {
   )
 }
 
-/** The country a culture's places start on (Western has none, so it starts on every country). */
-const HOME_COUNTRY: Partial<Record<CultureId, Country>> = { thai: 'thailand', chinese: 'china', japanese: 'japan', korean: 'korea', indian: 'india' }
-
 export default function PrayPage() {
   usePageArt(null)
   const [lang] = useLang()
   const w = useWords(PRAY_WORDS)
   const t = (b: Both) => pick(b, lang)
-  // Starts on the home country of the culture chosen in the header (ROADMAP J16).
-  const [country, setCountry] = useState<Country | null>(() => HOME_COUNTRY[lensCulture(getLensState().lens) ?? 'western'] ?? null)
+  // Starts on the tradition chosen in the header, in whatever country its places stand (ROADMAP J22).
+  const [tradition, setTradition] = useCultureFilter<PrayTradition>(PRAY_TRADITIONS)
+  const names = Object.fromEntries(PRAY_TRADITIONS.map((c) => [c, cultureName(c, lang)])) as Record<PrayTradition, string>
+  const [country, setCountry] = useState<Country | null>(null)
   const [wish, setWish] = useState<PrayWish | null>(null)
-  const [open, setOpen] = useState<string | null>(null)
+  // Another page (ปีชง, Your birthday) can ask for one place to be open.
+  const [open, setOpen] = useState<string | null>(peekPlaceAsk)
+  useEffect(clearPlaceAsk, [])
   const show = (id: string | null) => {
     setOpen(id)
     window.scrollTo({ top: 0 })
@@ -106,15 +111,29 @@ export default function PrayPage() {
       </div>
     )
 
-  const places = filterPlaces(PLACES, country, wish)
-  const counts = wishCounts(PLACES, country)
+  // Every country is offered. Picking one where the tradition has no place shows all its places.
+  const pickCountry = (c: Country | null) => {
+    if (c && !filterPlaces(PLACES, c, null, tradition).length) setTradition(null)
+    setCountry(c)
+  }
+  const pickTradition = (x: CultureFilter<PrayTradition>) => {
+    if (country && !filterPlaces(PLACES, country, null, x).length) setCountry(null)
+    setTradition(x)
+  }
+  const places = filterPlaces(PLACES, country, wish, tradition)
+  const counts = wishCounts(PLACES, country, tradition)
+  const clear = () => {
+    setTradition(null)
+    setCountry(null)
+    setWish(null)
+  }
   return (
     <div className="shelf-page pray-page">
       <ShelfIntro pose="wai" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
         <p>{w.intro}</p>
       </ShelfIntro>
       {/* What to ask for and the country sit behind Adjust (ROADMAP J20). */}
-      <ShelfAdjust shown={places.length} total={PLACES.length} on={[wish && `${WISH_ICON[wish]} ${w.wish[wish]}`, country && w.countries[country]].filter((x): x is string => !!x)} onClear={() => { setCountry(null); setWish(null) }}>
+      <ShelfAdjust shown={places.length} total={PLACES.length} on={[filterLabel(tradition, names, lang), wish && `${WISH_ICON[wish]} ${w.wish[wish]}`, country && w.countries[country]].filter((x): x is string => !!x)} onClear={clear}>
         <Topics
           id="pray-topics-title"
           title={w.topicsTitle}
@@ -123,9 +142,11 @@ export default function PrayPage() {
           onChange={setWish}
         />
         <div className="shelf-filters">
-          <Picker label={w.country} options={placeCountries(PLACES).map((id) => ({ id, label: w.countries[id] }))} value={country} onChange={setCountry} />
+          <Picker label={w.tradition} options={[...mineOption(lang), ...PRAY_TRADITIONS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={pickTradition} />
+          <Picker label={w.country} options={placeCountries(PLACES).map((id) => ({ id, label: w.countries[id] }))} value={country} onChange={pickCountry} />
         </div>
       </ShelfAdjust>
+      <LensNote options={PRAY_TRADITIONS} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
       {wish && (
         <p className="pray-chosen">
           <strong>
@@ -136,7 +157,7 @@ export default function PrayPage() {
           <span className="small muted">{w.shownFor(places.length, w.wish[wish])}</span>
         </p>
       )}
-      <ShelfList pose="wai" total={PLACES.length} shown={places.length} onReset={() => { setCountry(null); setWish(null) }}>
+      <ShelfList pose="wai" total={PLACES.length} shown={places.length} onReset={clear}>
         {places.map((p) => (
           <ShelfCard key={p.id} title={t(p.names)} sub={`${w.kind[p.kind]} · ${t(p.region)}, ${w.countries[p.country]}`} text={t(p.why)} tags={p.askFor.map((x) => w.wish[x])} onOpen={() => show(p.id)} />
         ))}

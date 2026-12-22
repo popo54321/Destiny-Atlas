@@ -20,7 +20,14 @@ export interface ZiweiGdWords {
   luNear: (label: string, main: string) => string
   generalGood: (reasons: string[]) => string
   generalCaution: (reasons: string[]) => string
+  /** A day with nothing strong either way: the part of life it falls on, and any small reasons. */
+  generalPlain: (p: string, reasons: string[]) => string
+  /** A transformation on a star the matter's empty palace borrows from the palace opposite (借星). */
+  huaLent: (label: string, p: string, from: string) => string
   hourJi: (star: string, palace: PalaceName) => string
+  /** 化忌 or 化祿 in a palace that answers to the matter's own (三方四正). */
+  hourJiNear: (star: string, from: PalaceName) => string
+  hourLuNear: (star: string, from: PalaceName) => string
   hourHua: (star: string, h: Hua) => string
   hourPalace: (palace: PalaceName) => string
   best: (range: string, gz: string, why: string[]) => string
@@ -43,6 +50,10 @@ export const ZIWEI_GD_EN: ZiweiGdWords = {
   luNear: (label, main) => `${label}, supporting the ${main} palace.`,
   generalGood: (reasons) => `A good day in general: ${reasons.join('; ')}.`,
   generalCaution: (reasons) => `A day to take care in general: ${reasons.join('; ')}.`,
+  generalPlain: (p, reasons) => `An ordinary day, falling in your ${p} palace${reasons.length ? `: ${reasons.join('; ')}` : ''}.`,
+  huaLent: (label, p, from) => `${label} in your ${from} palace, whose stars your empty ${p} palace borrows (借星).`,
+  hourJiNear: (star, from) => `${star} 化忌 presses from ${from}`,
+  hourLuNear: (star, from) => `${star} 化祿 supports from ${from}`,
   hourJi: (star, palace) => `${star} 化忌 on your ${palace}`,
   hourHua: (star, h) => `${star} 化${h}`,
   hourPalace: (palace) => `hour palace ${palace}`,
@@ -53,5 +64,5 @@ export const ZIWEI_GD_EN: ZiweiGdWords = {
     return part === 1 ? `${name} (late 子, the next day's first hour)` : branch === '子' ? `${name} (early 子)` : name
   },
   slotsNote: (palaces) =>
-    `The day's twelve 流時 double hours (clock time), rated by whether the hour's stem brings 化祿, 化權 or 化科 to your ${palaces.join(' and ')} palace or 化忌 onto it, and whether the hour lights that palace.`,
+    `The day's twelve 流時 double hours (clock time), rated by whether the hour's stem brings 化祿, 化權 or 化科 to your ${palaces.join(' and ')} palace or 化忌 onto it, whether 化祿 or 化忌 reaches it from the palaces around it (三方四正), and whether the hour lights that palace.`,
 }

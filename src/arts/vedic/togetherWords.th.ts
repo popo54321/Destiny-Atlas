@@ -1,5 +1,6 @@
 // Hindu astrology's Read together words in Thai (see togetherWords.ts). Years stay in the Western count.
-import { NAKSHATRA_TH, SIGN_TH } from 'suriyayatra'
+import { SIGN_TH } from '../../core/text/index.ts'
+import { NAKSHATRA_TH } from 'suriyayatra'
 import type { Graha } from './vedic.ts'
 import type { VedicTogetherWords } from './togetherWords.ts'
 

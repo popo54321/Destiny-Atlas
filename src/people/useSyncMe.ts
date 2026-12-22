@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useZiHourRule } from '../shared/settings.ts'
 import { getMyChart, setMyChart } from '../arts/bazi/myChart.ts'
-import { activePerson, setMe, usePeople } from './people.ts'
+import { activePerson, isUnfilled, setMe, usePeople } from './people.ts'
 import { chartFor, toMyChart } from './personChart.ts'
 
 /** Keeps the calendar's "my chart" in step with the person chosen in the header. */
@@ -17,7 +17,12 @@ export function useSyncMe(): void {
       return
     }
     const p = activePerson(s)
+    // Details nobody has filled in are not a person's chart (ROADMAP J22).
     if (!p) return
+    if (isUnfilled(p)) {
+      if (s.meId) setMyChart(null)
+      return
+    }
     const { chart } = chartFor(p.form, zi)
     if (chart) setMyChart(toMyChart(chart, p.form.name.trim()))
   }, [s, zi])

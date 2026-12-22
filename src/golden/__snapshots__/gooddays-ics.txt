@@ -8,46 +8,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Good days: Any important matter
 BEGIN:VEVENT
-UID:20270111-any-all@destiny-atlas
-DTSTAMP:20261215T050000Z
-DTSTART:20270111T103600Z
-DTEND:20270111T140000Z
-SUMMARY:Any important matter: good time
-DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n4 of 9 
- arts say good\, 1 say avoid.\n17:36–21:00 is the longest stretch the art
- s rate good together. Times are for Bangkok.\n\nChinese: Fair. Best time 1
- 3:00–15:00 (癸未 hour: Yellow Path hour (玉堂)) Day pillar 庚寅. Y
- ellow Path day (金匮). Officer 除 Remove is a good officer.\nThai: Avoi
- d. Best time 16:30–18:00 (day watch 8\, ruled by จันทร์ Moon
- : your เดช planet\, เทวีฤกษ์) วันธงชั
- ย Victory day: this Thai year's best weekday for starting things. Monday
-  is your เดช day (Power: authority\, influence\, reputation and winn
- ing)\, which serves this purpose. In the morning the Moon gives เทศ
- าตรีฤกษ์ (the traveller's star: distant places\, trade abr
- oad and moving about). Watch: วันโลกาวินาศ Ruin da
- y: this Thai year's worst weekday for new beginnings.\nWestern: Good. Best
-  time 18:07–19:10 (hour of Venus) The Moon is waxing (20% of the way to 
- full): good for things that should grow. Transiting Moon sextile your nata
- l Sun: a helpful link to you. Transiting Jupiter trine your natal Sun: a h
- elpful link to you. Watch: The Moon is void of course 08:58–17:36: do no
- t start then.\nJapanese: Fair. Best time the afternoon\, from 14:00 (先
- 負: “haste loses”) 先負 Lose first: keep things quiet in the mornin
- g\; the afternoon is better. Watch: The day star 九紫火星 controls you
- r main star 六白金星: a day of pressure for you.\nKorean: Fair. 12직 
- 제 除 (Remove) is a good officer (good for cleaning out\, clearing debts
-  and clutter\, medical treatment\, ancestral rites).\nNumerology: Fair. Pe
- rsonal Day 6: home\, family\, caring\, beauty\, fixing relationships\, hos
- ting. The Personal Day equals your Life Path 6: a day that feels like your
-  own.\nFeng shui: Good. Day star 九紫 Nine Purple: the ruling star of Pe
- riod 9 (2024–2043)\, bright and celebratory.\nZi Wei: Good. The day fall
- s in your 命宮 Life palace (流日)\, the palace of this matter.\nHindu:
-  Excellent. Best time 15:16–18:07\, clear of Rahu Kalam 08:09–09:35. P
- anchang at sunrise (06:44): Shukla Tritiya\, Dhanishtha\, Siddhi yoga\, Ga
- raja karana. Shukla Tritiya: a favourable tithi. The Moon is in Dhanishtha
- \, a movable (Chara) nakshatra\, classically suited to this.\n\nA traditio
- n to reflect on\, not a promise of how things will go.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270114-any-all@destiny-atlas
 DTSTAMP:20261215T050000Z
 DTSTART:20270114T040000Z
@@ -78,15 +38,15 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9
  ishing\, clearing out\, giving\, forgiving\, ending what is done\, and war
  ns against starting major new ventures.\nFeng shui: Fair. 定 Stable day: 
  a good officer. Watch: Day star 三碧 Three Jade: the quarrel star\; disp
- utes and gossip come easily.\nZi Wei: Fair. Watch: the day stem 癸 turns 
- 貪狼 化忌 (obstacle)\, pressing on the 命宮 Life palace from 遷移 
- Travel.\nHindu: Fair. Best time 12:04–13:52\, taking in Abhijit muhurta\
- , clear of Rahu Kalam 13:52–15:17. Panchang at sunrise (06:45): Shukla S
- hashthi\, Uttara Bhadrapada\, Parigha yoga\, Taitila karana. The Moon is i
- n Uttara Bhadrapada\, a fixed (Dhruva) nakshatra\, classically suited to t
- his. It moves into Revati at 00:49. Watch: Sankranti (the Sun changes sign
-  today): avoided for muhurta.\n\nA tradition to reflect on\, not a promise
-  of how things will go.
+ utes and gossip come easily.\nZi Wei: Fair. Best time 11:00–13:00 (戊
+ 午 hour: 貪狼 化祿) An ordinary day\, falling in your 田宅 Property
+  palace: helpful stars (祿存) sit in the day's palace.\nHindu: Fair. Bes
+ t time 12:04–13:52\, taking in Abhijit muhurta\, clear of Rahu Kalam 13:
+ 52–15:17. Panchang at sunrise (06:45): Shukla Shashthi\, Uttara Bhadrapa
+ da\, Parigha yoga\, Taitila karana. The Moon is in Uttara Bhadrapada\, a f
+ ixed (Dhruva) nakshatra\, classically suited to this. It moves into Revati
+  at 00:49. Watch: Sankranti (the Sun changes sign today): avoided for muhu
+ rta.\n\nA tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-any-all@destiny-atlas
@@ -94,7 +54,7 @@ DTSTAMP:20261215T050000Z
 DTSTART:20270115T052700Z
 DTEND:20270115T070000Z
 SUMMARY:Any important matter: good time
-DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9 
+DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 of 9 
  arts say good\, 1 say avoid.\n12:27–14:00 is the longest stretch the art
  s rate good together. Times are for Bangkok.\n\nChinese: Fair. Best time 1
  5:00–17:00 (壬申 hour: Yellow Path hour (青龙))\; 17:00–19:00 (癸
@@ -113,18 +73,54 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9
  先勝: “the early one wins”) 先勝 Win first: good in the morning\, 
  poor in the afternoon.\nKorean: Fair. 12직 집 執 (Hold) is a good offic
  er (good for building work\, planting\, catching pests\, firming up plans)
- .\nNumerology: Fair. Personal Day 1: starting things\, applying\, launchin
+ .\nNumerology: Good. Personal Day 1: starting things\, applying\, launchin
  g\, taking the lead\, working alone. The best number for this. Watch: The 
  Personal Day equals your current Challenge number 1: that lesson tends to 
- show up today.\nFeng shui: Fair. Day star 四緑 Four Green: gentle\, favo
- urs study and romance.\nZi Wei: Fair. The day falls in your 官祿 Career 
- palace\, which faces or supports the 命宮 Life palace. the day stem 甲 
- turns 廉貞 化祿 (gain)\, supporting the 命宮 Life palace.\nHindu: Ex
- cellent. Best time 09:36–11:01\, clear of Rahu Kalam 11:01–12:27 and B
- hadra. Panchang at sunrise (06:45): Shukla Saptami\, Revati\, Shiva yoga\,
-  Vanija karana. Shukla Saptami: a favourable tithi. The Moon is in Revati\
- , a soft (Mridu) nakshatra\, classically suited to this. Watch: Vishti (Bh
- adra) karana 15:44–after midnight: no auspicious work in that time.\n\nA
+ show up today.\nFeng shui: Fair. Day star 四綠 Four Green: gentle\, favo
+ urs study and romance.\nZi Wei: Fair. Best time 07:00–09:00 (戊辰 hour
+ : 貪狼 化祿) An ordinary day\, falling in your 官祿 Career palace.\n
+ Hindu: Excellent. Best time 09:36–11:01\, clear of Rahu Kalam 11:01–12
+ :27 and Bhadra. Panchang at sunrise (06:45): Shukla Saptami\, Revati\, Shi
+ va yoga\, Vanija karana. Shukla Saptami: a favourable tithi. The Moon is i
+ n Revati\, a soft (Mridu) nakshatra\, classically suited to this. Watch: V
+ ishti (Bhadra) karana 15:44–after midnight: no auspicious work in that t
+ ime.\n\nA tradition to reflect on\, not a promise of how things will go.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-any-all@destiny-atlas
+DTSTAMP:20261215T050000Z
+DTSTART:20270120T042000Z
+DTEND:20270120T060000Z
+SUMMARY:Any important matter: good time
+DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n4 of 9 
+ arts say good\, 1 say avoid.\n11:20–13:00 is the longest stretch the art
+ s rate good together. Times are for Bangkok.\n\nChinese: Fair. Best time 1
+ 9:00–21:00 (甲戌 hour: Yellow Path hour (金匮)) Day pillar 己亥. Y
+ ellow Path day (明堂). Officer 开 Open is a good officer.\nThai: Fair. 
+ Best time 07:30–09:00 (day watch 2\, ruled by จันทร์ Moon: y
+ our เดช planet) In the morning the Moon gives เทศาตรี
+ ฤกษ์ (the traveller's star: distant places\, trade abroad and movi
+ ng about). Watch: From 18:00 it is Wednesday night\, the time of Rahu\, yo
+ ur กาลกิณี planet: finish anything important before then.\nW
+ estern: Fair. Best time 18:12–19:14 (hour of Sun) The Moon is waxing (82
+ % of the way to full): good for things that should grow. Transiting Moon s
+ extile your natal Sun: a helpful link to you. Transiting Jupiter trine you
+ r natal Sun: a helpful link to you. Watch: The Moon is void of course 08:0
+ 1–16:22: do not start then.\nJapanese: Avoid. Best time only 11:00–13:
+ 00 (赤口 is good at noon alone) Watch: 赤口 Red mouth: unlucky except 
+ at noon (11:00–13:00).\nKorean: Good. 12직 개 開 (Open): good for ope
+ nings\, weddings\, starting school or work\, moving in\, building.\nNumero
+ logy: Fair. Personal Day 6: home\, family\, caring\, beauty\, fixing relat
+ ionships\, hosting. The Personal Day equals your Life Path 6: a day that f
+ eels like your own.\nFeng shui: Good. Day star 九紫 Nine Purple: the rul
+ ing star of Period 9 (2024–2043)\, the best visitor there is now. 开 Op
+ en day: a good officer.\nZi Wei: Good. Best time 07:00–09:00 (戊辰 hou
+ r: 貪狼 化祿) A good day in general: 化科 (recognition) on 天梁 si
+ ts in the day's palace\; helpful stars (右弼) sit in the day's palace.\n
+ Hindu: Excellent. Best time 07:00–08:11\, clear of Rahu Kalam 12:28–13
+ :54. Panchang at sunrise (06:45): Shukla Trayodashi\, Mrigashira\, Indra y
+ oga\, Kaulava karana. Shukla Trayodashi: a favourable tithi. The Moon is i
+ n Mrigashira\, a soft (Mridu) nakshatra\, classically suited to this.\n\nA
   tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
@@ -133,7 +129,7 @@ DTSTAMP:20261215T050000Z
 DTSTART:20270123T120000Z
 DTEND:20270123T140000Z
 SUMMARY:Any important matter: good time
-DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 of 9 
+DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9 
  arts say good.\n19:00–21:00 is the longest stretch the arts rate good to
  gether. Times are for Bangkok.\n\nChinese: Good. Best time 07:00–09:00 (
  甲辰 hour: Yellow Path hour (金匮))\; 09:00–11:00 (乙巳 hour: Yell
@@ -159,13 +155,14 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 of 9
  is better for finishing\, clearing out\, giving\, forgiving\, ending what 
  is done\, and warns against starting major new ventures.\nFeng shui: Fair.
   Watch: Day star 三碧 Three Jade: the quarrel star\; disputes and gossip
-  come easily.\nZi Wei: Good. The day falls in your 命宮 Life palace (流
- 日)\, the palace of this matter.\nHindu: Fair. Best time 08:11–09:37\, 
- clear of Rahu Kalam 09:37–11:03. Panchang at sunrise (06:45): Krishna Pr
- atipada\, Pushya\, Priti yoga\, Kaulava karana. The Moon is in Pushya\, a 
- swift (Kshipra) nakshatra\, classically suited to this. It moves into Ashl
- esha at 09:01. Watch: Saturday (Saturn): a harsh weekday for auspicious st
- arts.\n\nA tradition to reflect on\, not a promise of how things will go.
+  come easily.\nZi Wei: Fair. Best time 07:00–09:00 (甲辰 hour: 廉貞 
+ 化祿) An ordinary day\, falling in your 命宮 Life palace.\nHindu: Fair
+ . Best time 08:11–09:01\, clear of Rahu Kalam 09:37–11:03. Panchang at
+  sunrise (06:45): Krishna Pratipada\, Pushya\, Priti yoga\, Kaulava karana
+ . The Moon is in Pushya\, a swift (Kshipra) nakshatra\, classically suited
+  to this. It moves into Ashlesha at 09:01. Watch: Saturday (Saturn): a har
+ sh weekday for auspicious starts.\n\nA tradition to reflect on\, not a pro
+ mise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270127-any-all@destiny-atlas
@@ -195,15 +192,14 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9
  , repairs\, planning\, exercise routines. Universal Day 3: socialising\, w
  riting\, presenting\, creative work\, celebrations.\nFeng shui: Fair. Watc
  h: Day star 七赤 Seven Red: the robbery star\; guard money and agreement
- s.\nZi Wei: Fair. The day falls in your 官祿 Career palace\, which faces
-  or supports the 命宮 Life palace. Watch: the day stem 丙 turns 廉貞 
- 化忌 (obstacle)\, pressing on the 命宮 Life palace from 遷移 Travel.
- \nHindu: Good. Best time 16:49–18:15\, clear of Rahu Kalam 12:30–13:56
- . Panchang at sunrise (06:45): Krishna Shashthi\, Hasta\, Sukarma yoga\, G
- araja karana. The Moon is in Hasta\, a swift (Kshipra) nakshatra\, classic
- ally suited to this. It moves into Chitra at 01:26. Watch: Tara Bala: Janm
- a (birth star)\, the star of your birth: sensitive\, keep the day steady.\
- n\nA tradition to reflect on\, not a promise of how things will go.
+ s.\nZi Wei: Fair. Best time 11:00–13:00 (甲午 hour: 廉貞 化祿) An 
+ ordinary day\, falling in your 官祿 Career palace.\nHindu: Good. Best ti
+ me 16:49–18:15\, clear of Rahu Kalam 12:30–13:56. Panchang at sunrise 
+ (06:45): Krishna Shashthi\, Hasta\, Sukarma yoga\, Garaja karana. The Moon
+  is in Hasta\, a swift (Kshipra) nakshatra\, classically suited to this. I
+ t moves into Chitra at 01:26. Watch: Tara Bala: Janma (birth star)\, the s
+ tar of your birth: sensitive\, keep the day steady.\n\nA tradition to refl
+ ect on\, not a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -216,46 +212,6 @@ PRODID:-//Holy Moo//Good days//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Good days: Any important matter
-BEGIN:VEVENT
-UID:20270111-any-all@destiny-atlas
-DTSTAMP:20261215T050000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-TRANSP:TRANSPARENT
-SUMMARY:Any important matter: good day
-DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n4 of 9 
- arts say good\, 1 say avoid.\n\nChinese: Fair. Best time 13:00–15:00 (
- 癸未 hour: Yellow Path hour (玉堂)) Day pillar 庚寅. Yellow Path day
-  (金匮). Officer 除 Remove is a good officer.\nThai: Avoid. Best time 1
- 6:30–18:00 (day watch 8\, ruled by จันทร์ Moon: your เด
- ช planet\, เทวีฤกษ์) วันธงชัย Victory da
- y: this Thai year's best weekday for starting things. Monday is your เ
- ดช day (Power: authority\, influence\, reputation and winning)\, which
-  serves this purpose. In the morning the Moon gives เทศาตรี
- ฤกษ์ (the traveller's star: distant places\, trade abroad and movi
- ng about). Watch: วันโลกาวินาศ Ruin day: this Thai
-  year's worst weekday for new beginnings.\nWestern: Good. Best time 18:07
- –19:10 (hour of Venus) The Moon is waxing (20% of the way to full): good
-  for things that should grow. Transiting Moon sextile your natal Sun: a he
- lpful link to you. Transiting Jupiter trine your natal Sun: a helpful link
-  to you. Watch: The Moon is void of course 08:58–17:36: do not start the
- n.\nJapanese: Fair. Best time the afternoon\, from 14:00 (先負: “haste
-  loses”) 先負 Lose first: keep things quiet in the morning\; the after
- noon is better. Watch: The day star 九紫火星 controls your main star 
- 六白金星: a day of pressure for you.\nKorean: Fair. 12직 제 除 (Rem
- ove) is a good officer (good for cleaning out\, clearing debts and clutter
- \, medical treatment\, ancestral rites).\nNumerology: Fair. Personal Day 6
- : home\, family\, caring\, beauty\, fixing relationships\, hosting. The Pe
- rsonal Day equals your Life Path 6: a day that feels like your own.\nFeng 
- shui: Good. Day star 九紫 Nine Purple: the ruling star of Period 9 (2024
- –2043)\, bright and celebratory.\nZi Wei: Good. The day falls in your 
- 命宮 Life palace (流日)\, the palace of this matter.\nHindu: Excellent
- . Best time 15:16–18:07\, clear of Rahu Kalam 08:09–09:35. Panchang at
-  sunrise (06:44): Shukla Tritiya\, Dhanishtha\, Siddhi yoga\, Garaja karan
- a. Shukla Tritiya: a favourable tithi. The Moon is in Dhanishtha\, a movab
- le (Chara) nakshatra\, classically suited to this.\n\nA tradition to refle
- ct on\, not a promise of how things will go.
-END:VEVENT
 BEGIN:VEVENT
 UID:20270114-any-all@destiny-atlas
 DTSTAMP:20261215T050000Z
@@ -287,15 +243,15 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9
  ing out\, giving\, forgiving\, ending what is done\, and warns against sta
  rting major new ventures.\nFeng shui: Fair. 定 Stable day: a good officer
  . Watch: Day star 三碧 Three Jade: the quarrel star\; disputes and gossi
- p come easily.\nZi Wei: Fair. Watch: the day stem 癸 turns 貪狼 化忌 
- (obstacle)\, pressing on the 命宮 Life palace from 遷移 Travel.\nHindu
- : Fair. Best time 12:04–13:52\, taking in Abhijit muhurta\, clear of Rah
- u Kalam 13:52–15:17. Panchang at sunrise (06:45): Shukla Shashthi\, Utta
- ra Bhadrapada\, Parigha yoga\, Taitila karana. The Moon is in Uttara Bhadr
- apada\, a fixed (Dhruva) nakshatra\, classically suited to this. It moves 
- into Revati at 00:49. Watch: Sankranti (the Sun changes sign today): avoid
- ed for muhurta.\n\nA tradition to reflect on\, not a promise of how things
-  will go.
+ p come easily.\nZi Wei: Fair. Best time 11:00–13:00 (戊午 hour: 貪狼
+  化祿) An ordinary day\, falling in your 田宅 Property palace: helpful
+  stars (祿存) sit in the day's palace.\nHindu: Fair. Best time 12:04–1
+ 3:52\, taking in Abhijit muhurta\, clear of Rahu Kalam 13:52–15:17. Panc
+ hang at sunrise (06:45): Shukla Shashthi\, Uttara Bhadrapada\, Parigha yog
+ a\, Taitila karana. The Moon is in Uttara Bhadrapada\, a fixed (Dhruva) na
+ kshatra\, classically suited to this. It moves into Revati at 00:49. Watch
+ : Sankranti (the Sun changes sign today): avoided for muhurta.\n\nA tradit
+ ion to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-any-all@destiny-atlas
@@ -303,8 +259,8 @@ DTSTAMP:20261215T050000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
-SUMMARY:Any important matter: good day
-DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9 
+SUMMARY:Any important matter: excellent day
+DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 of 9 
  arts say good\, 1 say avoid.\n\nChinese: Fair. Best time 15:00–17:00 (
  壬申 hour: Yellow Path hour (青龙))\; 17:00–19:00 (癸酉 hour: Yell
  ow Path hour (明堂)) Day pillar 甲午. Officer 执 Initiate is a good o
@@ -321,20 +277,56 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9
  on.\nJapanese: Fair. Best time the morning\, before noon (先勝: “the e
  arly one wins”) 先勝 Win first: good in the morning\, poor in the afte
  rnoon.\nKorean: Fair. 12직 집 執 (Hold) is a good officer (good for bui
- lding work\, planting\, catching pests\, firming up plans).\nNumerology: F
- air. Personal Day 1: starting things\, applying\, launching\, taking the l
+ lding work\, planting\, catching pests\, firming up plans).\nNumerology: G
+ ood. Personal Day 1: starting things\, applying\, launching\, taking the l
  ead\, working alone. The best number for this. Watch: The Personal Day equ
  als your current Challenge number 1: that lesson tends to show up today.\n
- Feng shui: Fair. Day star 四緑 Four Green: gentle\, favours study and ro
- mance.\nZi Wei: Fair. The day falls in your 官祿 Career palace\, which f
- aces or supports the 命宮 Life palace. the day stem 甲 turns 廉貞 化
- 祿 (gain)\, supporting the 命宮 Life palace.\nHindu: Excellent. Best ti
- me 09:36–11:01\, clear of Rahu Kalam 11:01–12:27 and Bhadra. Panchang 
- at sunrise (06:45): Shukla Saptami\, Revati\, Shiva yoga\, Vanija karana. 
- Shukla Saptami: a favourable tithi. The Moon is in Revati\, a soft (Mridu)
-  nakshatra\, classically suited to this. Watch: Vishti (Bhadra) karana 15:
- 44–after midnight: no auspicious work in that time.\n\nA tradition to re
- flect on\, not a promise of how things will go.
+ Feng shui: Fair. Day star 四綠 Four Green: gentle\, favours study and ro
+ mance.\nZi Wei: Fair. Best time 07:00–09:00 (戊辰 hour: 貪狼 化祿)
+  An ordinary day\, falling in your 官祿 Career palace.\nHindu: Excellent
+ . Best time 09:36–11:01\, clear of Rahu Kalam 11:01–12:27 and Bhadra. 
+ Panchang at sunrise (06:45): Shukla Saptami\, Revati\, Shiva yoga\, Vanija
+  karana. Shukla Saptami: a favourable tithi. The Moon is in Revati\, a sof
+ t (Mridu) nakshatra\, classically suited to this. Watch: Vishti (Bhadra) k
+ arana 15:44–after midnight: no auspicious work in that time.\n\nA tradit
+ ion to reflect on\, not a promise of how things will go.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-any-all@destiny-atlas
+DTSTAMP:20261215T050000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:Any important matter: good day
+DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n4 of 9 
+ arts say good\, 1 say avoid.\n\nChinese: Fair. Best time 19:00–21:00 (
+ 甲戌 hour: Yellow Path hour (金匮)) Day pillar 己亥. Yellow Path day
+  (明堂). Officer 开 Open is a good officer.\nThai: Fair. Best time 07:3
+ 0–09:00 (day watch 2\, ruled by จันทร์ Moon: your เดช 
+ planet) In the morning the Moon gives เทศาตรีฤกษ์ (t
+ he traveller's star: distant places\, trade abroad and moving about). Watc
+ h: From 18:00 it is Wednesday night\, the time of Rahu\, your กาลก
+ ิณี planet: finish anything important before then.\nWestern: Fair. B
+ est time 18:12–19:14 (hour of Sun) The Moon is waxing (82% of the way to
+  full): good for things that should grow. Transiting Moon sextile your nat
+ al Sun: a helpful link to you. Transiting Jupiter trine your natal Sun: a 
+ helpful link to you. Watch: The Moon is void of course 08:01–16:22: do n
+ ot start then.\nJapanese: Avoid. Best time only 11:00–13:00 (赤口 is g
+ ood at noon alone) Watch: 赤口 Red mouth: unlucky except at noon (11:00
+ –13:00).\nKorean: Good. 12직 개 開 (Open): good for openings\, weddin
+ gs\, starting school or work\, moving in\, building.\nNumerology: Fair. Pe
+ rsonal Day 6: home\, family\, caring\, beauty\, fixing relationships\, hos
+ ting. The Personal Day equals your Life Path 6: a day that feels like your
+  own.\nFeng shui: Good. Day star 九紫 Nine Purple: the ruling star of Pe
+ riod 9 (2024–2043)\, the best visitor there is now. 开 Open day: a good
+  officer.\nZi Wei: Good. Best time 07:00–09:00 (戊辰 hour: 貪狼 化
+ 祿) A good day in general: 化科 (recognition) on 天梁 sits in the day
+ 's palace\; helpful stars (右弼) sit in the day's palace.\nHindu: Excell
+ ent. Best time 07:00–08:11\, clear of Rahu Kalam 12:28–13:54. Panchang
+  at sunrise (06:45): Shukla Trayodashi\, Mrigashira\, Indra yoga\, Kaulava
+  karana. Shukla Trayodashi: a favourable tithi. The Moon is in Mrigashira\
+ , a soft (Mridu) nakshatra\, classically suited to this.\n\nA tradition to
+  reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-any-all@destiny-atlas
@@ -342,8 +334,8 @@ DTSTAMP:20261215T050000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
-SUMMARY:Any important matter: excellent day
-DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 of 9 
+SUMMARY:Any important matter: good day
+DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9 
  arts say good.\n\nChinese: Good. Best time 07:00–09:00 (甲辰 hour: Yel
  low Path hour (金匮))\; 09:00–11:00 (乙巳 hour: Yellow Path hour (
  天德)) Day pillar 壬寅. Yellow Path day (金匮). Officer 除 Remove i
@@ -368,13 +360,14 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n3 of 9
  or finishing\, clearing out\, giving\, forgiving\, ending what is done\, a
  nd warns against starting major new ventures.\nFeng shui: Fair. Watch: Day
   star 三碧 Three Jade: the quarrel star\; disputes and gossip come easil
- y.\nZi Wei: Good. The day falls in your 命宮 Life palace (流日)\, the 
- palace of this matter.\nHindu: Fair. Best time 08:11–09:37\, clear of Ra
- hu Kalam 09:37–11:03. Panchang at sunrise (06:45): Krishna Pratipada\, P
- ushya\, Priti yoga\, Kaulava karana. The Moon is in Pushya\, a swift (Kshi
- pra) nakshatra\, classically suited to this. It moves into Ashlesha at 09:
- 01. Watch: Saturday (Saturn): a harsh weekday for auspicious starts.\n\nA 
- tradition to reflect on\, not a promise of how things will go.
+ y.\nZi Wei: Fair. Best time 07:00–09:00 (甲辰 hour: 廉貞 化祿) An 
+ ordinary day\, falling in your 命宮 Life palace.\nHindu: Fair. Best time
+  08:11–09:01\, clear of Rahu Kalam 09:37–11:03. Panchang at sunrise (0
+ 6:45): Krishna Pratipada\, Pushya\, Priti yoga\, Kaulava karana. The Moon 
+ is in Pushya\, a swift (Kshipra) nakshatra\, classically suited to this. I
+ t moves into Ashlesha at 09:01. Watch: Saturday (Saturn): a harsh weekday 
+ for auspicious starts.\n\nA tradition to reflect on\, not a promise of how
+  things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270127-any-all@destiny-atlas
@@ -404,15 +397,14 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Any important matter.\n2 of 9
  ing\, exercise routines. Universal Day 3: socialising\, writing\, presenti
  ng\, creative work\, celebrations.\nFeng shui: Fair. Watch: Day star 七
  赤 Seven Red: the robbery star\; guard money and agreements.\nZi Wei: Fai
- r. The day falls in your 官祿 Career palace\, which faces or supports th
- e 命宮 Life palace. Watch: the day stem 丙 turns 廉貞 化忌 (obstacl
- e)\, pressing on the 命宮 Life palace from 遷移 Travel.\nHindu: Good. 
- Best time 16:49–18:15\, clear of Rahu Kalam 12:30–13:56. Panchang at s
- unrise (06:45): Krishna Shashthi\, Hasta\, Sukarma yoga\, Garaja karana. T
- he Moon is in Hasta\, a swift (Kshipra) nakshatra\, classically suited to 
- this. It moves into Chitra at 01:26. Watch: Tara Bala: Janma (birth star)\
- , the star of your birth: sensitive\, keep the day steady.\n\nA tradition 
- to reflect on\, not a promise of how things will go.
+ r. Best time 11:00–13:00 (甲午 hour: 廉貞 化祿) An ordinary day\, 
+ falling in your 官祿 Career palace.\nHindu: Good. Best time 16:49–18:1
+ 5\, clear of Rahu Kalam 12:30–13:56. Panchang at sunrise (06:45): Krishn
+ a Shashthi\, Hasta\, Sukarma yoga\, Garaja karana. The Moon is in Hasta\, 
+ a swift (Kshipra) nakshatra\, classically suited to this. It moves into Ch
+ itra at 01:26. Watch: Tara Bala: Janma (birth star)\, the star of your bir
+ th: sensitive\, keep the day steady.\n\nA tradition to reflect on\, not a 
+ promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -433,40 +425,42 @@ DTEND:20270114T060000Z
 SUMMARY:Wedding: good time
 DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 of 9 arts say good
  \, 3 say avoid.\n11:00–13:00 is the longest stretch the arts rate good t
- ogether. Times are for Bangkok.\n\nChinese: Excellent. Best time 19:00–2
- 1:00 (壬戌 hour: Yellow Path hour (金匮)\, suits Wedding)\; 07:00–09
- :00 (丙辰 hour: Yellow Path hour (司命)\, suits Wedding)\; 11:00–13:
- 00 (戊午 hour: Yellow Path hour (青龙)\, suits Wedding) Day pillar 癸
- 巳. Almanac says suitable for Wedding. Yellow Path day (玉堂).\nThai: F
- air. Best time 07:30–09:00 (day watch 2\, ruled by อังคาร Ma
- rs: your ศรี planet) Thursday is your มนตรี day (Support: 
- patrons\, advisers and protection from elders)\, which serves this purpose
- . ดิถีเรียงหมอน: a traditional wedding day. In t
- he morning the Moon gives ราชาฤกษ์ (the king's star: autho
- rity\, rank and command). Watch: Unlucky lunar-day names: อายกร
- รมพลาย (ปฐม).\nWestern: Good. Best time 09:35–10:32 (h
- our of Venus) The Moon is waxing (39% of the way to full): good for things
-  that should grow. Transiting Moon sextile your natal Moon: a helpful link
-  to you. Transiting Jupiter trine your natal Sun: a helpful link to you. W
- atch: Transiting Mars square your natal Moon: pressure on you today.\nJapa
- nese: Avoid. Best time only 11:00–13:00 (赤口 is good at noon alone) W
- atch: 赤口 Red mouth: unlucky except at noon (11:00–13:00).\nKorean: G
- ood. 12직 정 定 (Settle): good for contracts\, engagements and weddings
- \, hiring\, buying animals.\nNumerology: Avoid. Watch: Personal Day 9: a p
- oor fit\; this number is better for finishing\, clearing out\, giving\, fo
- rgiving\, ending what is done\, and warns against starting major new ventu
- res.\nFeng shui: Fair. 定 Stable day: a good officer. Watch: Day star 三
- 碧 Three Jade: the quarrel star\; disputes and gossip come easily.\nZi We
- i: Fair. the day stem 癸 turns 破軍 化祿 (gain)\, supporting the 夫
- 妻 Spouse palace. Watch: the day stem 癸 turns 貪狼 化忌 (obstacle)\
- , pressing on the 夫妻 Spouse palace from 遷移 Travel.\nHindu: Avoid. 
- Best time 12:04–13:52\, taking in Abhijit muhurta\, clear of Rahu Kalam 
- 13:52–15:17. Panchang at sunrise (06:45): Shukla Shashthi\, Uttara Bhadr
- apada\, Parigha yoga\, Taitila karana. The Moon is in Uttara Bhadrapada\, 
- a fixed (Dhruva) nakshatra\, classically suited to this. It moves into Rev
- ati at 00:49. Watch: Sankranti (the Sun changes sign today): avoided for m
- uhurta.\n\nA tradition to reflect on\, not a promise of how things will go
- .
+ ogether. Times are for Bangkok.\n\nChinese: Good. Best time 19:00–21:00 
+ (壬戌 hour: Yellow Path hour (金匮)\, suits Wedding)\; 07:00–09:00 (
+ 丙辰 hour: Yellow Path hour (司命)\, suits Wedding)\; 11:00–13:00 (
+ 戊午 hour: Yellow Path hour (青龙)\, suits Wedding) Day pillar 癸巳.
+  Almanac says suitable for Wedding. Yellow Path day (玉堂). Watch: Lunar
+  day 7\, a San Niang day (三娘煞): some families avoid it for weddings.
+ \nThai: Fair. Best time 07:30–09:00 (day watch 2\, ruled by อังค
+ าร Mars: your ศรี planet) Thursday is your มนตรี day (
+ Support: patrons\, advisers and protection from elders)\, which serves thi
+ s purpose. ดิถีเรียงหมอน: a traditional wedding 
+ day. In the morning the Moon gives ราชาฤกษ์ (the king's st
+ ar: authority\, rank and command). Watch: Unlucky lunar-day names: อา
+ ยกรรมพลาย (ปฐม).\nWestern: Good. Best time 09:35
+ –10:32 (hour of Venus) The Moon is waxing (39% of the way to full): good
+  for things that should grow. Transiting Moon sextile your natal Moon: a h
+ elpful link to you. Transiting Jupiter trine your natal Sun: a helpful lin
+ k to you. Watch: Transiting Mars square your natal Moon: pressure on you t
+ oday.\nJapanese: Avoid. Best time only 11:00–13:00 (赤口 is good at no
+ on alone) Watch: 赤口 Red mouth: unlucky except at noon (11:00–13:00).
+ \nKorean: Good. 12직 정 定 (Settle): good for contracts\, engagements a
+ nd weddings\, hiring\, buying animals.\nNumerology: Avoid. Watch: Personal
+  Day 9: a poor fit\; this number is better for finishing\, clearing out\, 
+ giving\, forgiving\, ending what is done\, and warns against starting majo
+ r new ventures.\nFeng shui: Fair. 定 Stable day: a good officer. Watch: D
+ ay star 三碧 Three Jade: the quarrel star\; disputes and gossip come eas
+ ily.\nZi Wei: Fair. Best time 11:00–13:00 (戊午 hour: 貪狼 化祿 su
+ pports from 遷移) the day stem 癸 turns 破軍 化祿 (gain)\, supporti
+ ng the 夫妻 Spouse palace. Watch: the day stem 癸 turns 貪狼 化忌 (
+ obstacle)\, pressing on the 夫妻 Spouse palace from 遷移 Travel.\nHind
+ u: Avoid. Best time 12:04–13:52\, taking in Abhijit muhurta\, clear of R
+ ahu Kalam 13:52–15:17. Panchang at sunrise (06:45): Shukla Shashthi\, Ut
+ tara Bhadrapada\, Parigha yoga\, Taitila karana. The Moon is in Uttara Bha
+ drapada\, a fixed (Dhruva) nakshatra\, classically suited to this. It move
+ s into Revati at 00:49. Watch: Sankranti (the Sun changes sign today): avo
+ ided for muhurta.\n\nA tradition to reflect on\, not a promise of how thin
+ gs will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-wedding-all@destiny-atlas
@@ -474,9 +468,9 @@ DTSTAMP:20261215T050000Z
 DTSTART:20270115T033300Z
 DTEND:20270115T070000Z
 SUMMARY:Wedding: good time
-DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n4 of 9 arts say good
+DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 of 9 arts say good
  \, 2 say avoid.\n10:33–14:00 is the longest stretch the arts rate good t
- ogether. Times are for Bangkok.\n\nChinese: Good. Best time 15:00–17:00 
+ ogether. Times are for Bangkok.\n\nChinese: Fair. Best time 15:00–17:00 
  (壬申 hour: Yellow Path hour (青龙)\, suits Wedding)\; 17:00–19:00 (
  癸酉 hour: Yellow Path hour (明堂)\, suits Wedding)\; 11:00–13:00 (
  庚午 hour: Yellow Path hour (司命)\, suits Wedding) Day pillar 甲午.
@@ -497,7 +491,7 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n4 of 9 arts say good
  noon.\nKorean: Fair. 12직 집 執 (Hold) is a good officer (good for buil
  ding work\, planting\, catching pests\, firming up plans).\nNumerology: Av
  oid. Watch: The Personal Day equals your current Challenge number 1: that 
- lesson tends to show up today.\nFeng shui: Fair. Day star 四緑 Four Gree
+ lesson tends to show up today.\nFeng shui: Fair. Day star 四綠 Four Gree
  n: the scholar and romance star\, good for this.\nZi Wei: Good. Best time 
  11:00–13:00 (庚午 hour: 武曲 化權\, hour palace 夫妻) The day fa
  lls in your 官祿 Career palace\, which faces or supports the 夫妻 Spou
@@ -537,23 +531,24 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n2 of 9 arts say good
  ruitful. The Moon is waxing (60% of the way to full): good for things that
   should grow. Watch: Transiting Venus opposite your natal Moon: a touch of
   friction.\nJapanese: Fair. Best time the afternoon\, from 14:00 (先負: 
- “haste loses”) 先負 Lose first: keep things quiet in the morning\; t
- he afternoon is better. The day star 六白金星 is the same element as y
- our main star.\nKorean: Fair. 손 없는 날 (lunar day 10). 12직 위 危
+ “haste loses”) The day star 六白金星 is the same element as your m
+ ain star. 先負 Lose first: keep things quiet in the morning\; the aftern
+ oon is better.\nKorean: Fair. 손 없는 날 (lunar day 10). 12직 위 危
   (Danger) is a good officer (good for rites and prayer\, quiet careful wor
  k).\nNumerology: Fair. Personal Day 3: socialising\, writing\, presenting\
  , creative work\, celebrations. Universal Day 11/2: teamwork\, negotiation
  \, listening\, detail work\, quiet talks with a partner.\nFeng shui: Fair.
   Day star 六白 Six White: one of the three white stars\, auspicious for 
- most matters.\nZi Wei: Fair. The day falls in your 遷移 Travel palace\, 
- which faces or supports the 夫妻 Spouse palace. Watch: the day stem 丙 
- turns 廉貞 化忌 (obstacle)\, pressing on the 夫妻 Spouse palace from
-  遷移 Travel.\nHindu: Avoid. Best time 09:36–12:27\, clear of Rahu Kal
- am 16:44–18:10. Panchang at sunrise (06:45): Shukla Navami\, Bharani\, S
- adhya yoga\, Kaulava karana. It moves into Krittika at 00:12. Tara Bala: M
- itra (friend) from your birth star Rohini\, friendly and helpful. Watch: S
- hukla Navami is a Rikta (empty) tithi: avoided for auspicious starts.\n\nA
-  tradition to reflect on\, not a promise of how things will go.
+ most matters.\nZi Wei: Fair. Best time 11:00–13:00 (甲午 hour: 廉貞 
+ 化祿 supports from 遷移\, 武曲 化科) The day falls in your 遷移 
+ Travel palace\, which faces or supports the 夫妻 Spouse palace. Watch: t
+ he day stem 丙 turns 廉貞 化忌 (obstacle)\, pressing on the 夫妻 Sp
+ ouse palace from 遷移 Travel.\nHindu: Avoid. Panchang at sunrise (06:45)
+ : Shukla Navami\, Bharani\, Sadhya yoga\, Kaulava karana. It moves into Kr
+ ittika at 00:12. Tara Bala: Mitra (friend) from your birth star Rohini\, f
+ riendly and helpful. Watch: Shukla Navami is a Rikta (empty) tithi: avoide
+ d for auspicious starts.\n\nA tradition to reflect on\, not a promise of h
+ ow things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270120-wedding-all@destiny-atlas
@@ -567,39 +562,41 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n4 of 9 arts say good
   (甲戌 hour: Yellow Path hour (金匮)\, suits Wedding)\; 07:00–09:00 
  (戊辰 hour: Yellow Path hour (司命)\, suits Wedding)\; 11:00–13:00 (
  庚午 hour: Yellow Path hour (青龙)\, suits Wedding) Day pillar 己亥.
-  Yellow Path day (明堂). Officer 开 Open is a good officer. Watch: Alma
- nac says avoid Wedding.\nThai: Avoid. Best time 15:00–16:30 (day watch 7
- \, ruled by ศุกร์ Venus: your บริวาร planet\, เท
- วีฤกษ์) ดิถีเรียงหมอน: a traditional
-  wedding day. In the morning the Moon gives เทศาตรีฤกษ
- ์ (the traveller's star: distant places\, trade abroad and moving about)
- . Watch: ดิถีอัคนิโรธ: today the textbook says avo
- id เรื่องคู่ครอง (matters of marriage).\nWestern
- : Fair. Best time 19:14–20:17 (hour of Venus) The Moon is waxing (82% of
-  the way to full): good for things that should grow. Transiting Moon sexti
- le your natal Sun: a helpful link to you. Transiting Jupiter trine your na
- tal Sun: a helpful link to you. Watch: The Moon is void of course 08:01–
- 16:22: do not start then.\nJapanese: Avoid. Best time only 11:00–13:00 (
- 赤口 is good at noon alone) Watch: 赤口 Red mouth: unlucky except at n
- oon (11:00–13:00).\nKorean: Good. 12직 개 開 (Open): good for opening
- s\, weddings\, starting school or work\, moving in\, building.\nNumerology
- : Good. Personal Day 6: home\, family\, caring\, beauty\, fixing relations
- hips\, hosting. The best number for this. The Personal Day equals your Lif
- e Path 6: a day that feels like your own. Watch: Universal Day 5: a poor f
- it\; this number is better for travel\, change\, marketing\, meeting new p
- eople\, trying something new\, and warns against signing long-term commitm
- ents on impulse.\nFeng shui: Good. Day star 九紫 Nine Purple: the ruling
-  star of Period 9 (2024–2043)\, bright and celebratory. 开 Open day: a 
- good officer.\nZi Wei: Avoid. the day stem 己 turns 武曲 化祿 (gain) 
- in your 夫妻 Spouse palace. A good day in general: 化科 (recognition) 
- on 天梁 sits in the day's palace\; helpful stars (右弼) sit in the day
- 's palace. Watch: the day stem 己 turns 文曲 化忌 (obstacle) in your 
- 夫妻 Spouse palace: an obstacle falls right on this matter.\nHindu: Exce
- llent. Best time 16:46–18:12\, clear of Rahu Kalam 12:28–13:54. Pancha
- ng at sunrise (06:45): Shukla Trayodashi\, Mrigashira\, Indra yoga\, Kaula
- va karana. Shukla Trayodashi: a favourable tithi. The Moon is in Mrigashir
- a\, a soft (Mridu) nakshatra\, classically suited to this.\n\nA tradition 
- to reflect on\, not a promise of how things will go.
+  Yellow Path day (明堂). Officer 开 Open is a good officer. Watch: Luna
+ r day 13\, a San Niang day (三娘煞): some families avoid it for wedding
+ s.\nThai: Avoid. Best time 15:00–16:30 (day watch 7\, ruled by ศุก
+ ร์ Venus: your บริวาร planet\, เทวีฤกษ์) 
+ ดิถีเรียงหมอน: a traditional wedding day. In the
+  morning the Moon gives เทศาตรีฤกษ์ (the traveller's
+  star: distant places\, trade abroad and moving about). Watch: ดิถ
+ ีอัคนิโรธ: today the textbook says avoid เรื่อ
+ งคู่ครอง (matters of marriage).\nWestern: Fair. Best time 
+ 19:14–20:17 (hour of Venus) The Moon is waxing (82% of the way to full):
+  good for things that should grow. Transiting Moon sextile your natal Sun:
+  a helpful link to you. Transiting Jupiter trine your natal Sun: a helpful
+  link to you. Watch: The Moon is void of course 08:01–16:22: do not star
+ t then.\nJapanese: Avoid. Best time only 11:00–13:00 (赤口 is good at 
+ noon alone) Watch: 赤口 Red mouth: unlucky except at noon (11:00–13:00
+ ).\nKorean: Good. 12직 개 開 (Open): good for openings\, weddings\, sta
+ rting school or work\, moving in\, building.\nNumerology: Good. Personal D
+ ay 6: home\, family\, caring\, beauty\, fixing relationships\, hosting. Th
+ e best number for this. The Personal Day equals your Life Path 6: a day th
+ at feels like your own. Watch: Universal Day 5: a poor fit\; this number i
+ s better for travel\, change\, marketing\, meeting new people\, trying som
+ ething new\, and warns against signing long-term commitments on impulse.\n
+ Feng shui: Good. Day star 九紫 Nine Purple: the ruling star of Period 9 
+ (2024–2043)\, the best visitor there is now. 开 Open day: a good office
+ r.\nZi Wei: Avoid. Best time 19:00–21:00 (甲戌 hour: 廉貞 化祿 sup
+ ports from 遷移\, 武曲 化科) the day stem 己 turns 武曲 化祿 (g
+ ain) in your 夫妻 Spouse palace. A good day in general: 化科 (recognit
+ ion) on 天梁 sits in the day's palace\; helpful stars (右弼) sit in th
+ e day's palace. Watch: the day stem 己 turns 文曲 化忌 (obstacle) in 
+ your 夫妻 Spouse palace: an obstacle falls right on this matter.\nHindu:
+  Excellent. Best time 07:00–08:11\, clear of Rahu Kalam 12:28–13:54. P
+ anchang at sunrise (06:45): Shukla Trayodashi\, Mrigashira\, Indra yoga\, 
+ Kaulava karana. Shukla Trayodashi: a favourable tithi. The Moon is in Mrig
+ ashira\, a soft (Mridu) nakshatra\, classically suited to this.\n\nA tradi
+ tion to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270126-wedding-all@destiny-atlas
@@ -631,13 +628,16 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 of 9 arts say good
  ebrations. Universal Day 11/2: teamwork\, negotiation\, listening\, detail
   work\, quiet talks with a partner.\nFeng shui: Good. Day star 六白 Six 
  White: one of the three white stars\, auspicious for most matters. 定 Sta
- ble day: a good officer.\nZi Wei: Fair.\nHindu: Avoid. Best time 11:04–1
- 2:30\, clear of Rahu Kalam 15:22–16:48. Panchang at sunrise (06:45): Kri
- shna Chaturthi\, Uttara Phalguni\, Atiganda yoga\, Balava karana. The Moon
-  is in Uttara Phalguni\, a fixed (Dhruva) nakshatra\, classically suited t
- o this. It moves into Hasta at 01:36. Watch: Krishna Chaturthi is a Rikta 
- (empty) tithi: avoided for auspicious starts.\n\nA tradition to reflect on
- \, not a promise of how things will go.
+ ble day: a good officer.\nZi Wei: Fair. Best time 15:00–17:00 (甲申 ho
+ ur: 廉貞 化祿 supports from 遷移\, 武曲 化科) A good day in gene
+ ral: 化權 (authority) on 天梁 sits in the day's palace\; helpful stars
+  (祿存) sit in the day's palace.\nHindu: Avoid. Best time 11:04–12:30\
+ , clear of Rahu Kalam 15:22–16:48. Panchang at sunrise (06:45): Krishna 
+ Chaturthi\, Uttara Phalguni\, Atiganda yoga\, Balava karana. The Moon is i
+ n Uttara Phalguni\, a fixed (Dhruva) nakshatra\, classically suited to thi
+ s. It moves into Hasta at 01:36. Watch: Krishna Chaturthi is a Rikta (empt
+ y) tithi: avoided for auspicious starts.\n\nA tradition to reflect on\, no
+ t a promise of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -658,39 +658,41 @@ DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
 SUMMARY:Wedding: fair day
 DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 of 9 arts say good
- \, 3 say avoid.\n\nChinese: Excellent. Best time 19:00–21:00 (壬戌 hou
- r: Yellow Path hour (金匮)\, suits Wedding)\; 07:00–09:00 (丙辰 hour
- : Yellow Path hour (司命)\, suits Wedding)\; 11:00–13:00 (戊午 hour:
-  Yellow Path hour (青龙)\, suits Wedding) Day pillar 癸巳. Almanac say
- s suitable for Wedding. Yellow Path day (玉堂).\nThai: Fair. Best time 0
- 7:30–09:00 (day watch 2\, ruled by อังคาร Mars: your ศร
- ี planet) Thursday is your มนตรี day (Support: patrons\, advis
- ers and protection from elders)\, which serves this purpose. ดิถี
- เรียงหมอน: a traditional wedding day. In the morning the
-  Moon gives ราชาฤกษ์ (the king's star: authority\, rank an
- d command). Watch: Unlucky lunar-day names: อายกรรมพลา
- ย (ปฐม).\nWestern: Good. Best time 09:35–10:32 (hour of Venus) T
- he Moon is waxing (39% of the way to full): good for things that should gr
- ow. Transiting Moon sextile your natal Moon: a helpful link to you. Transi
- ting Jupiter trine your natal Sun: a helpful link to you. Watch: Transitin
- g Mars square your natal Moon: pressure on you today.\nJapanese: Avoid. Be
- st time only 11:00–13:00 (赤口 is good at noon alone) Watch: 赤口 Re
- d mouth: unlucky except at noon (11:00–13:00).\nKorean: Good. 12직 정 
- 定 (Settle): good for contracts\, engagements and weddings\, hiring\, buy
- ing animals.\nNumerology: Avoid. Watch: Personal Day 9: a poor fit\; this 
- number is better for finishing\, clearing out\, giving\, forgiving\, endin
- g what is done\, and warns against starting major new ventures.\nFeng shui
- : Fair. 定 Stable day: a good officer. Watch: Day star 三碧 Three Jade:
-  the quarrel star\; disputes and gossip come easily.\nZi Wei: Fair. the da
- y stem 癸 turns 破軍 化祿 (gain)\, supporting the 夫妻 Spouse palac
- e. Watch: the day stem 癸 turns 貪狼 化忌 (obstacle)\, pressing on th
- e 夫妻 Spouse palace from 遷移 Travel.\nHindu: Avoid. Best time 12:04
- –13:52\, taking in Abhijit muhurta\, clear of Rahu Kalam 13:52–15:17. 
- Panchang at sunrise (06:45): Shukla Shashthi\, Uttara Bhadrapada\, Parigha
-  yoga\, Taitila karana. The Moon is in Uttara Bhadrapada\, a fixed (Dhruva
- ) nakshatra\, classically suited to this. It moves into Revati at 00:49. W
- atch: Sankranti (the Sun changes sign today): avoided for muhurta.\n\nA tr
- adition to reflect on\, not a promise of how things will go.
+ \, 3 say avoid.\n\nChinese: Good. Best time 19:00–21:00 (壬戌 hour: Ye
+ llow Path hour (金匮)\, suits Wedding)\; 07:00–09:00 (丙辰 hour: Yel
+ low Path hour (司命)\, suits Wedding)\; 11:00–13:00 (戊午 hour: Yell
+ ow Path hour (青龙)\, suits Wedding) Day pillar 癸巳. Almanac says sui
+ table for Wedding. Yellow Path day (玉堂). Watch: Lunar day 7\, a San Ni
+ ang day (三娘煞): some families avoid it for weddings.\nThai: Fair. Bes
+ t time 07:30–09:00 (day watch 2\, ruled by อังคาร Mars: your
+  ศรี planet) Thursday is your มนตรี day (Support: patrons\
+ , advisers and protection from elders)\, which serves this purpose. ดิ
+ ถีเรียงหมอน: a traditional wedding day. In the morni
+ ng the Moon gives ราชาฤกษ์ (the king's star: authority\, r
+ ank and command). Watch: Unlucky lunar-day names: อายกรรมพ
+ ลาย (ปฐม).\nWestern: Good. Best time 09:35–10:32 (hour of Ve
+ nus) The Moon is waxing (39% of the way to full): good for things that sho
+ uld grow. Transiting Moon sextile your natal Moon: a helpful link to you. 
+ Transiting Jupiter trine your natal Sun: a helpful link to you. Watch: Tra
+ nsiting Mars square your natal Moon: pressure on you today.\nJapanese: Avo
+ id. Best time only 11:00–13:00 (赤口 is good at noon alone) Watch: 赤
+ 口 Red mouth: unlucky except at noon (11:00–13:00).\nKorean: Good. 12
+ 직 정 定 (Settle): good for contracts\, engagements and weddings\, hiri
+ ng\, buying animals.\nNumerology: Avoid. Watch: Personal Day 9: a poor fit
+ \; this number is better for finishing\, clearing out\, giving\, forgiving
+ \, ending what is done\, and warns against starting major new ventures.\nF
+ eng shui: Fair. 定 Stable day: a good officer. Watch: Day star 三碧 Thr
+ ee Jade: the quarrel star\; disputes and gossip come easily.\nZi Wei: Fair
+ . Best time 11:00–13:00 (戊午 hour: 貪狼 化祿 supports from 遷移
+ ) the day stem 癸 turns 破軍 化祿 (gain)\, supporting the 夫妻 Spou
+ se palace. Watch: the day stem 癸 turns 貪狼 化忌 (obstacle)\, pressi
+ ng on the 夫妻 Spouse palace from 遷移 Travel.\nHindu: Avoid. Best tim
+ e 12:04–13:52\, taking in Abhijit muhurta\, clear of Rahu Kalam 13:52–
+ 15:17. Panchang at sunrise (06:45): Shukla Shashthi\, Uttara Bhadrapada\, 
+ Parigha yoga\, Taitila karana. The Moon is in Uttara Bhadrapada\, a fixed 
+ (Dhruva) nakshatra\, classically suited to this. It moves into Revati at 0
+ 0:49. Watch: Sankranti (the Sun changes sign today): avoided for muhurta.\
+ n\nA tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-wedding-all@destiny-atlas
@@ -699,8 +701,8 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
 SUMMARY:Wedding: good day
-DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n4 of 9 arts say good
- \, 2 say avoid.\n\nChinese: Good. Best time 15:00–17:00 (壬申 hour: Ye
+DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 of 9 arts say good
+ \, 2 say avoid.\n\nChinese: Fair. Best time 15:00–17:00 (壬申 hour: Ye
  llow Path hour (青龙)\, suits Wedding)\; 17:00–19:00 (癸酉 hour: Yel
  low Path hour (明堂)\, suits Wedding)\; 11:00–13:00 (庚午 hour: Yell
  ow Path hour (司命)\, suits Wedding) Day pillar 甲午. Almanac says sui
@@ -721,7 +723,7 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n4 of 9 arts say good
  ir. 12직 집 執 (Hold) is a good officer (good for building work\, plant
  ing\, catching pests\, firming up plans).\nNumerology: Avoid. Watch: The P
  ersonal Day equals your current Challenge number 1: that lesson tends to s
- how up today.\nFeng shui: Fair. Day star 四緑 Four Green: the scholar an
+ how up today.\nFeng shui: Fair. Day star 四綠 Four Green: the scholar an
  d romance star\, good for this.\nZi Wei: Good. Best time 11:00–13:00 (
  庚午 hour: 武曲 化權\, hour palace 夫妻) The day falls in your 官
  祿 Career palace\, which faces or supports the 夫妻 Spouse palace. the 
@@ -761,23 +763,24 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n2 of 9 arts say good
   Moon is waxing (60% of the way to full): good for things that should grow
  . Watch: Transiting Venus opposite your natal Moon: a touch of friction.\n
  Japanese: Fair. Best time the afternoon\, from 14:00 (先負: “haste los
- es”) 先負 Lose first: keep things quiet in the morning\; the afternoon
-  is better. The day star 六白金星 is the same element as your main sta
- r.\nKorean: Fair. 손 없는 날 (lunar day 10). 12직 위 危 (Danger) is
-  a good officer (good for rites and prayer\, quiet careful work).\nNumerol
- ogy: Fair. Personal Day 3: socialising\, writing\, presenting\, creative w
- ork\, celebrations. Universal Day 11/2: teamwork\, negotiation\, listening
- \, detail work\, quiet talks with a partner.\nFeng shui: Fair. Day star 
+ es”) The day star 六白金星 is the same element as your main star. 
+ 先負 Lose first: keep things quiet in the morning\; the afternoon is bet
+ ter.\nKorean: Fair. 손 없는 날 (lunar day 10). 12직 위 危 (Danger) 
+ is a good officer (good for rites and prayer\, quiet careful work).\nNumer
+ ology: Fair. Personal Day 3: socialising\, writing\, presenting\, creative
+  work\, celebrations. Universal Day 11/2: teamwork\, negotiation\, listeni
+ ng\, detail work\, quiet talks with a partner.\nFeng shui: Fair. Day star 
  六白 Six White: one of the three white stars\, auspicious for most matte
- rs.\nZi Wei: Fair. The day falls in your 遷移 Travel palace\, which face
- s or supports the 夫妻 Spouse palace. Watch: the day stem 丙 turns 廉
- 貞 化忌 (obstacle)\, pressing on the 夫妻 Spouse palace from 遷移 T
- ravel.\nHindu: Avoid. Best time 09:36–12:27\, clear of Rahu Kalam 16:44
- –18:10. Panchang at sunrise (06:45): Shukla Navami\, Bharani\, Sadhya yo
- ga\, Kaulava karana. It moves into Krittika at 00:12. Tara Bala: Mitra (fr
- iend) from your birth star Rohini\, friendly and helpful. Watch: Shukla Na
- vami is a Rikta (empty) tithi: avoided for auspicious starts.\n\nA traditi
- on to reflect on\, not a promise of how things will go.
+ rs.\nZi Wei: Fair. Best time 11:00–13:00 (甲午 hour: 廉貞 化祿 sup
+ ports from 遷移\, 武曲 化科) The day falls in your 遷移 Travel pal
+ ace\, which faces or supports the 夫妻 Spouse palace. Watch: the day ste
+ m 丙 turns 廉貞 化忌 (obstacle)\, pressing on the 夫妻 Spouse palac
+ e from 遷移 Travel.\nHindu: Avoid. Panchang at sunrise (06:45): Shukla N
+ avami\, Bharani\, Sadhya yoga\, Kaulava karana. It moves into Krittika at 
+ 00:12. Tara Bala: Mitra (friend) from your birth star Rohini\, friendly an
+ d helpful. Watch: Shukla Navami is a Rikta (empty) tithi: avoided for ausp
+ icious starts.\n\nA tradition to reflect on\, not a promise of how things 
+ will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270120-wedding-all@destiny-atlas
@@ -791,39 +794,41 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n4 of 9 arts say good
  ellow Path hour (金匮)\, suits Wedding)\; 07:00–09:00 (戊辰 hour: Ye
  llow Path hour (司命)\, suits Wedding)\; 11:00–13:00 (庚午 hour: Yel
  low Path hour (青龙)\, suits Wedding) Day pillar 己亥. Yellow Path day
-  (明堂). Officer 开 Open is a good officer. Watch: Almanac says avoid W
- edding.\nThai: Avoid. Best time 15:00–16:30 (day watch 7\, ruled by ศ
- ุกร์ Venus: your บริวาร planet\, เทวีฤกษ
- ์) ดิถีเรียงหมอน: a traditional wedding day. I
- n the morning the Moon gives เทศาตรีฤกษ์ (the travel
- ler's star: distant places\, trade abroad and moving about). Watch: ดิ
- ถีอัคนิโรธ: today the textbook says avoid เรื่
- องคู่ครอง (matters of marriage).\nWestern: Fair. Best ti
- me 19:14–20:17 (hour of Venus) The Moon is waxing (82% of the way to ful
- l): good for things that should grow. Transiting Moon sextile your natal S
- un: a helpful link to you. Transiting Jupiter trine your natal Sun: a help
- ful link to you. Watch: The Moon is void of course 08:01–16:22: do not s
- tart then.\nJapanese: Avoid. Best time only 11:00–13:00 (赤口 is good 
- at noon alone) Watch: 赤口 Red mouth: unlucky except at noon (11:00–13
- :00).\nKorean: Good. 12직 개 開 (Open): good for openings\, weddings\, 
- starting school or work\, moving in\, building.\nNumerology: Good. Persona
- l Day 6: home\, family\, caring\, beauty\, fixing relationships\, hosting.
-  The best number for this. The Personal Day equals your Life Path 6: a day
-  that feels like your own. Watch: Universal Day 5: a poor fit\; this numbe
- r is better for travel\, change\, marketing\, meeting new people\, trying 
- something new\, and warns against signing long-term commitments on impulse
- .\nFeng shui: Good. Day star 九紫 Nine Purple: the ruling star of Period
-  9 (2024–2043)\, bright and celebratory. 开 Open day: a good officer.\n
- Zi Wei: Avoid. the day stem 己 turns 武曲 化祿 (gain) in your 夫妻 
- Spouse palace. A good day in general: 化科 (recognition) on 天梁 sits 
- in the day's palace\; helpful stars (右弼) sit in the day's palace. Watc
- h: the day stem 己 turns 文曲 化忌 (obstacle) in your 夫妻 Spouse p
- alace: an obstacle falls right on this matter.\nHindu: Excellent. Best tim
- e 16:46–18:12\, clear of Rahu Kalam 12:28–13:54. Panchang at sunrise (
- 06:45): Shukla Trayodashi\, Mrigashira\, Indra yoga\, Kaulava karana. Shuk
- la Trayodashi: a favourable tithi. The Moon is in Mrigashira\, a soft (Mri
- du) nakshatra\, classically suited to this.\n\nA tradition to reflect on\,
-  not a promise of how things will go.
+  (明堂). Officer 开 Open is a good officer. Watch: Lunar day 13\, a San
+  Niang day (三娘煞): some families avoid it for weddings.\nThai: Avoid.
+  Best time 15:00–16:30 (day watch 7\, ruled by ศุกร์ Venus: yo
+ ur บริวาร planet\, เทวีฤกษ์) ดิถีเ
+ รียงหมอน: a traditional wedding day. In the morning the Mo
+ on gives เทศาตรีฤกษ์ (the traveller's star: distant 
+ places\, trade abroad and moving about). Watch: ดิถีอัคน
+ ิโรธ: today the textbook says avoid เรื่องคู่ค
+ รอง (matters of marriage).\nWestern: Fair. Best time 19:14–20:17 (
+ hour of Venus) The Moon is waxing (82% of the way to full): good for thing
+ s that should grow. Transiting Moon sextile your natal Sun: a helpful link
+  to you. Transiting Jupiter trine your natal Sun: a helpful link to you. W
+ atch: The Moon is void of course 08:01–16:22: do not start then.\nJapane
+ se: Avoid. Best time only 11:00–13:00 (赤口 is good at noon alone) Wat
+ ch: 赤口 Red mouth: unlucky except at noon (11:00–13:00).\nKorean: Goo
+ d. 12직 개 開 (Open): good for openings\, weddings\, starting school or
+  work\, moving in\, building.\nNumerology: Good. Personal Day 6: home\, fa
+ mily\, caring\, beauty\, fixing relationships\, hosting. The best number f
+ or this. The Personal Day equals your Life Path 6: a day that feels like y
+ our own. Watch: Universal Day 5: a poor fit\; this number is better for tr
+ avel\, change\, marketing\, meeting new people\, trying something new\, an
+ d warns against signing long-term commitments on impulse.\nFeng shui: Good
+ . Day star 九紫 Nine Purple: the ruling star of Period 9 (2024–2043)\,
+  the best visitor there is now. 开 Open day: a good officer.\nZi Wei: Avo
+ id. Best time 19:00–21:00 (甲戌 hour: 廉貞 化祿 supports from 遷
+ 移\, 武曲 化科) the day stem 己 turns 武曲 化祿 (gain) in your 
+ 夫妻 Spouse palace. A good day in general: 化科 (recognition) on 天
+ 梁 sits in the day's palace\; helpful stars (右弼) sit in the day's pal
+ ace. Watch: the day stem 己 turns 文曲 化忌 (obstacle) in your 夫妻
+  Spouse palace: an obstacle falls right on this matter.\nHindu: Excellent.
+  Best time 07:00–08:11\, clear of Rahu Kalam 12:28–13:54. Panchang at 
+ sunrise (06:45): Shukla Trayodashi\, Mrigashira\, Indra yoga\, Kaulava kar
+ ana. Shukla Trayodashi: a favourable tithi. The Moon is in Mrigashira\, a 
+ soft (Mridu) nakshatra\, classically suited to this.\n\nA tradition to ref
+ lect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270126-wedding-all@destiny-atlas
@@ -855,13 +860,16 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Wedding.\n3 of 9 arts say good
  al Day 11/2: teamwork\, negotiation\, listening\, detail work\, quiet talk
  s with a partner.\nFeng shui: Good. Day star 六白 Six White: one of the 
  three white stars\, auspicious for most matters. 定 Stable day: a good of
- ficer.\nZi Wei: Fair.\nHindu: Avoid. Best time 11:04–12:30\, clear of Ra
- hu Kalam 15:22–16:48. Panchang at sunrise (06:45): Krishna Chaturthi\, U
- ttara Phalguni\, Atiganda yoga\, Balava karana. The Moon is in Uttara Phal
- guni\, a fixed (Dhruva) nakshatra\, classically suited to this. It moves i
- nto Hasta at 01:36. Watch: Krishna Chaturthi is a Rikta (empty) tithi: avo
- ided for auspicious starts.\n\nA tradition to reflect on\, not a promise o
- f how things will go.
+ ficer.\nZi Wei: Fair. Best time 15:00–17:00 (甲申 hour: 廉貞 化祿 
+ supports from 遷移\, 武曲 化科) A good day in general: 化權 (autho
+ rity) on 天梁 sits in the day's palace\; helpful stars (祿存) sit in t
+ he day's palace.\nHindu: Avoid. Best time 11:04–12:30\, clear of Rahu Ka
+ lam 15:22–16:48. Panchang at sunrise (06:45): Krishna Chaturthi\, Uttara
+  Phalguni\, Atiganda yoga\, Balava karana. The Moon is in Uttara Phalguni\
+ , a fixed (Dhruva) nakshatra\, classically suited to this. It moves into H
+ asta at 01:36. Watch: Krishna Chaturthi is a Rikta (empty) tithi: avoided 
+ for auspicious starts.\n\nA tradition to reflect on\, not a promise of how
+  things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -878,10 +886,10 @@ BEGIN:VEVENT
 UID:20270114-move-all@destiny-atlas
 DTSTAMP:20261215T050000Z
 DTSTART:20270114T040000Z
-DTEND:20270114T060000Z
+DTEND:20270114T072000Z
 SUMMARY:Moving house: good time
 DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n3 of 9 arts say
-  good\, 3 say avoid.\n11:00–13:00 is the longest stretch the arts rate g
+  good\, 3 say avoid.\n11:00–14:20 is the longest stretch the arts rate g
  ood together. Times are for Bangkok.\n\nChinese: Excellent. Best time 13:0
  0–15:00 (己未 hour: Yellow Path hour (明堂)\, suits Moving into a ne
  w home) Day pillar 癸巳. Almanac says suitable for Moving into a new hom
@@ -895,37 +903,38 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n3 of 9 arts say
  w. Transiting Moon sextile your natal Moon: a helpful link to you. Transit
  ing Jupiter trine your natal Sun: a helpful link to you. Watch: Transiting
   Mars square your natal Moon: pressure on you today.\nJapanese: Avoid. Bes
- t time only 11:00–13:00 (赤口 is good at noon alone) Watch: 赤口 Red
-  mouth: unlucky except at noon (11:00–13:00).\nKorean: Fair. 12직 정 
- 定 (Settle) is a good officer (good for contracts\, engagements and weddi
- ngs\, hiring\, buying animals). Watch: Not a 손 없는 날: on lunar day 
- 7 the spirit 손 is in the north\, so do not move or work towards the nort
- h.\nNumerology: Avoid. Watch: Personal Day 9: a poor fit\; this number is 
- better for finishing\, clearing out\, giving\, forgiving\, ending what is 
- done\, and warns against starting major new ventures.\nFeng shui: Good. 
- 定 Stable day: the almanac lists 移徙\, 入宅 as suitable. Your good M
- ing Gua 6 directions that are clear this month: west (生氣 Life energy)\
- , north-east (天醫 Heavenly doctor). Watch: Day star 三碧 Three Jade: 
- the quarrel star\; disputes and gossip come easily.\nZi Wei: Fair. Best ti
- me 11:00–13:00 (戊午 hour: 貪狼 化祿) The day falls in your 田宅
-  Property palace (流日)\, the palace of this matter. Watch: the day stem
-  癸 turns 貪狼 化忌 (obstacle) in your 遷移 Travel palace.\nHindu: 
- Avoid. Best time 12:04–13:52\, taking in Abhijit muhurta\, clear of Rahu
-  Kalam 13:52–15:17. Panchang at sunrise (06:45): Shukla Shashthi\, Uttar
- a Bhadrapada\, Parigha yoga\, Taitila karana. The Moon is in Uttara Bhadra
- pada\, a fixed (Dhruva) nakshatra\, classically suited to this. It moves i
- nto Revati at 00:49. Watch: Sankranti (the Sun changes sign today): avoide
- d for muhurta.\n\nA tradition to reflect on\, not a promise of how things 
- will go.
+ t time only 11:00–13:00 (赤口 is good at noon alone) 十二直 定 Set
+ tle: The old almanac calls this a good day to move house. Watch: No direct
+ ion is lucky for you in both this year and this month: a move now goes aga
+ inst Nine Star Ki.\nKorean: Fair. 12직 정 定 (Settle) is a good officer
+  (good for contracts\, engagements and weddings\, hiring\, buying animals)
+ . Watch: Not a 손 없는 날: on lunar day 7 the spirit 손 is in the nor
+ th\, so do not move or work towards the north.\nNumerology: Avoid. Watch: 
+ Personal Day 9: a poor fit\; this number is better for finishing\, clearin
+ g out\, giving\, forgiving\, ending what is done\, and warns against start
+ ing major new ventures.\nFeng shui: Good. 定 Stable day: the almanac list
+ s 移徙\, 入宅 as suitable. Your good Ming Gua 6 directions that are cl
+ ear this month: west (生氣 Life energy)\, north-east (天醫 Heavenly do
+ ctor). Watch: Day star 三碧 Three Jade: the quarrel star\; disputes and 
+ gossip come easily.\nZi Wei: Fair. Best time 11:00–13:00 (戊午 hour: 
+ 貪狼 化祿) The day falls in your 田宅 Property palace (流日)\, the
+  palace of this matter. Watch: the day stem 癸 turns 貪狼 化忌 (obsta
+ cle) in your 遷移 Travel palace.\nHindu: Avoid. Best time 12:04–13:52\
+ , taking in Abhijit muhurta\, clear of Rahu Kalam 13:52–15:17. Panchang 
+ at sunrise (06:45): Shukla Shashthi\, Uttara Bhadrapada\, Parigha yoga\, T
+ aitila karana. The Moon is in Uttara Bhadrapada\, a fixed (Dhruva) nakshat
+ ra\, classically suited to this. It moves into Revati at 00:49. Watch: San
+ kranti (the Sun changes sign today): avoided for muhurta.\n\nA tradition t
+ o reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270117-move-all@destiny-atlas
 DTSTAMP:20261215T050000Z
-DTSTART:20270117T111000Z
-DTEND:20270117T140000Z
+DTSTART:20270117T062500Z
+DTEND:20270117T082000Z
 SUMMARY:Moving house: good time
-DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
-  good\, 2 say avoid.\n18:10–21:00 is the longest stretch the arts rate g
+DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n5 of 9 arts say
+  good\, 3 say avoid.\n13:25–15:20 is the longest stretch the arts rate g
  ood together. Times are for Bangkok.\n\nChinese: Good. Best time 09:00–1
  1:00 (癸巳 hour: Yellow Path hour (天德)\, suits Moving into a new hom
  e\, Moving house)\; 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
@@ -942,32 +951,32 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
  is purpose. The Moon is exalted in Taurus: steady and fruitful. The Moon i
  s waxing (60% of the way to full): good for things that should grow. Watch
  : Transiting Venus opposite your natal Moon: a touch of friction.\nJapanes
- e: Fair. Best time the afternoon\, from 14:00 (先負: “haste loses”) 
- 先負 Lose first: keep things quiet in the morning\; the afternoon is bet
- ter. The day star 六白金星 is the same element as your main star. Watc
- h: No direction is lucky for you in both this year and this month: a move 
- now goes against Nine Star Ki.\nKorean: Excellent. 손 없는 날 (lunar d
- ay 10): the wandering spirit 손 is away\, the day Koreans choose for movi
- ng (expect moving firms to be busy and dearer). 12직 위 危 (Danger) is 
- a good officer (good for rites and prayer\, quiet careful work).\nNumerolo
- gy: Fair.\nFeng shui: Excellent. Day star 六白 Six White: one of the thr
- ee white stars\, auspicious for most matters. 危 Danger day: the almanac 
- lists 移徙\, 入宅 as suitable. Your good Ming Gua 6 directions that ar
- e clear this month: west (生氣 Life energy)\, north-east (天醫 Heavenl
- y doctor). Watch: Do not break ground\, renovate or move towards: south (y
- ear 五黃)\; north-west (year 二黑)\; north (year 三煞\, 歲破\, mon
- th 二黑)\; south-east (month 五黃)\; south-west (月破).\nZi Wei: Fai
- r. Best time 11:00–13:00 (甲午 hour: 廉貞 化祿) The day falls in y
- our 遷移 Travel palace (流日)\, the palace of this matter. the day ste
- m 丙 turns 天同 化祿 (gain)\, supporting the 田宅 Property palace. 
- the day stem 丙 turns 文昌 化科 (recognition) in your 遷移 Travel p
- alace. Watch: the day stem 丙 turns 廉貞 化忌 (obstacle) in your 遷
- 移 Travel palace.\nHindu: Avoid. Best time 09:36–12:27\, clear of Rahu 
- Kalam 16:44–18:10. Panchang at sunrise (06:45): Shukla Navami\, Bharani\
- , Sadhya yoga\, Kaulava karana. It moves into Krittika at 00:12. Tara Bala
- : Mitra (friend) from your birth star Rohini\, friendly and helpful. Watch
- : Shukla Navami is a Rikta (empty) tithi: avoided for auspicious starts.\n
- \nA tradition to reflect on\, not a promise of how things will go.
+ e: Avoid. Best time the afternoon\, from 14:00 (先負: “haste loses”)
+  The day star 六白金星 is the same element as your main star. 先負 L
+ ose first: keep things quiet in the morning\; the afternoon is better. Wat
+ ch: No direction is lucky for you in both this year and this month: a move
+  now goes against Nine Star Ki.\nKorean: Excellent. 손 없는 날 (lunar 
+ day 10): the wandering spirit 손 is away\, the day Koreans choose for mov
+ ing (expect moving firms to be busy and dearer). 12직 위 危 (Danger) is
+  a good officer (good for rites and prayer\, quiet careful work).\nNumerol
+ ogy: Fair.\nFeng shui: Excellent. Day star 六白 Six White: one of the th
+ ree white stars\, auspicious for most matters. 危 Danger day: the almanac
+  lists 移徙\, 入宅 as suitable. Your good Ming Gua 6 directions that a
+ re clear this month: west (生氣 Life energy)\, north-east (天醫 Heaven
+ ly doctor). Watch: Do not break ground\, renovate or move towards: south (
+ year 五黃\, 太歲)\; north-west (year 二黑)\; north (year 三煞\, 
+ 歲破\, month 二黑)\; south-east (month 五黃)\; south-west (月破).\
+ nZi Wei: Good. Best time 07:00–09:00 (壬辰 hour: 天梁 化祿) The da
+ y falls in your 遷移 Travel palace (流日)\, the palace of this matter.
+  the day stem 丙 turns 天同 化祿 (gain) in your 子女 Children palac
+ e\, whose stars your empty 田宅 Property palace borrows (借星). the da
+ y stem 丙 turns 文昌 化科 (recognition) in your 遷移 Travel palace.
+  Watch: the day stem 丙 turns 廉貞 化忌 (obstacle) in your 遷移 Tra
+ vel palace.\nHindu: Avoid. Panchang at sunrise (06:45): Shukla Navami\, Bh
+ arani\, Sadhya yoga\, Kaulava karana. It moves into Krittika at 00:12. Tar
+ a Bala: Mitra (friend) from your birth star Rohini\, friendly and helpful.
+  Watch: Shukla Navami is a Rikta (empty) tithi: avoided for auspicious sta
+ rts.\n\nA tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270120-move-all@destiny-atlas
@@ -985,35 +994,82 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
  our ศรี planet) Wednesday is your มูละ day (Foundation: prop
  erty\, savings\, roots and stability)\, which serves this purpose. In the 
  morning the Moon gives เทศาตรีฤกษ์ (the traveller's 
- star: distant places\, trade abroad and moving about).\nWestern: Fair. Bes
- t time 19:14–20:17 (hour of Venus) The Moon is waxing (82% of the way to
-  full): good for things that should grow. Transiting Moon sextile your nat
- al Sun: a helpful link to you. Transiting Jupiter trine your natal Sun: a 
- helpful link to you. Watch: The Moon is void of course 08:01–16:22: do n
- ot start then.\nJapanese: Avoid. Best time only 11:00–13:00 (赤口 is g
- ood at noon alone) Watch: 赤口 Red mouth: unlucky except at noon (11:00
- –13:00).\nKorean: Fair. 12직 개 開 (Open): good for openings\, weddin
- gs\, starting school or work\, moving in\, building. Watch: Not a 손 없
- 는 날: on lunar day 13 the spirit 손 is in the south\, so do not move o
- r work towards the south.\nNumerology: Excellent. Personal Day 6: home\, f
- amily\, caring\, beauty\, fixing relationships\, hosting. The best number 
- for this. The Personal Day equals your Life Path 6: a day that feels like 
- your own. Universal Day 5: travel\, change\, marketing\, meeting new peopl
- e\, trying something new.\nFeng shui: Avoid. Day star 九紫 Nine Purple: 
- the ruling star of Period 9 (2024–2043)\, bright and celebratory. Your g
- ood Ming Gua 6 directions that are clear this month: west (生氣 Life ene
- rgy)\, north-east (天醫 Heavenly doctor). Watch: 开 Open day: the alman
- ac says avoid 入宅.\nZi Wei: Good. Best time 07:00–09:00 (戊辰 hour:
-  貪狼 化祿) The day falls in your 子女 Children palace\, which faces
-  or supports the 田宅 Property palace. the day stem 己 turns 貪狼 化
- 權 (authority) in your 遷移 Travel palace. A good day in general: 化
- 科 (recognition) on 天梁 sits in the day's palace\; helpful stars (右
- 弼) sit in the day's palace.\nHindu: Excellent. Best time 16:46–18:12\,
-  clear of Rahu Kalam 12:28–13:54. Panchang at sunrise (06:45): Shukla Tr
- ayodashi\, Mrigashira\, Indra yoga\, Kaulava karana. Shukla Trayodashi: a 
- favourable tithi. The Moon is in Mrigashira\, a soft (Mridu) nakshatra\, c
- lassically suited to this.\n\nA tradition to reflect on\, not a promise of
-  how things will go.
+ star: distant places\, trade abroad and moving about). Watch: From 18:00 i
+ t is Wednesday night\, the time of Rahu\, your กาลกิณี plane
+ t: finish anything important before then.\nWestern: Fair. Best time 19:14
+ –20:17 (hour of Venus) The Moon is waxing (82% of the way to full): good
+  for things that should grow. Transiting Moon sextile your natal Sun: a he
+ lpful link to you. Transiting Jupiter trine your natal Sun: a helpful link
+  to you. Watch: The Moon is void of course 08:01–16:22: do not start the
+ n.\nJapanese: Avoid. Best time only 11:00–13:00 (赤口 is good at noon 
+ alone) Watch: No direction is lucky for you in both this year and this mon
+ th: a move now goes against Nine Star Ki.\nKorean: Fair. 12직 개 開 (Op
+ en): good for openings\, weddings\, starting school or work\, moving in\, 
+ building. Watch: Not a 손 없는 날: on lunar day 13 the spirit 손 is i
+ n the south\, so do not move or work towards the south.\nNumerology: Excel
+ lent. Personal Day 6: home\, family\, caring\, beauty\, fixing relationshi
+ ps\, hosting. The best number for this. The Personal Day equals your Life 
+ Path 6: a day that feels like your own. Universal Day 5: travel\, change\,
+  marketing\, meeting new people\, trying something new.\nFeng shui: Avoid.
+  Day star 九紫 Nine Purple: the ruling star of Period 9 (2024–2043)\, 
+ the best visitor there is now. Your good Ming Gua 6 directions that are cl
+ ear this month: west (生氣 Life energy)\, north-east (天醫 Heavenly do
+ ctor). Watch: 开 Open day: the almanac says avoid 入宅.\nZi Wei: Good. 
+ Best time 07:00–09:00 (戊辰 hour: 貪狼 化祿) The day falls in your
+  子女 Children palace\, which faces or supports the 田宅 Property pala
+ ce. the day stem 己 turns 貪狼 化權 (authority) in your 遷移 Travel
+  palace. the day stem 己 turns 天梁 化科 (recognition) in your 子女
+  Children palace\, whose stars your empty 田宅 Property palace borrows (
+ 借星).\nHindu: Excellent. Best time 07:00–08:11\, clear of Rahu Kalam 
+ 12:28–13:54. Panchang at sunrise (06:45): Shukla Trayodashi\, Mrigashira
+ \, Indra yoga\, Kaulava karana. Shukla Trayodashi: a favourable tithi. The
+  Moon is in Mrigashira\, a soft (Mridu) nakshatra\, classically suited to 
+ this.\n\nA tradition to reflect on\, not a promise of how things will go.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-move-all@destiny-atlas
+DTSTAMP:20261215T050000Z
+DTSTART:20270123T121600Z
+DTEND:20270123T140000Z
+SUMMARY:Moving house: good time
+DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n2 of 9 arts say
+  good\, 3 say avoid.\n19:16–21:00 is the longest stretch the arts rate g
+ ood together. Times are for Bangkok.\n\nChinese: Excellent. Best time 09:0
+ 0–11:00 (乙巳 hour: Yellow Path hour (天德)\, suits Moving into a ne
+ w home\, Moving house) Day pillar 壬寅. Almanac says suitable for Moving
+  into a new home\, Moving house. Yellow Path day (金匮).\nThai: Fair. Be
+ st time 09:00–10:30 (day watch 3\, ruled by อังคาร Mars: you
+ r ศรี planet) วันอธิบดี Lordship day: good for tak
+ ing office and dealing with people above you. In the morning the Moon give
+ s ราชาฤกษ์ (the king's star: authority\, rank and command)
+ . Watch: Unlucky lunar-day names: ทรธึก\, อัคนิโร
+ ธ\, โลกาวินาศ.\nWestern: Fair. Best time 12:29–13:27
+  (hour of Moon) The Moon is in Leo at midday\, a sign that suits this purp
+ ose. Transiting Moon sextile your natal Moon: a helpful link to you. Trans
+ iting Jupiter trine your natal Sun: a helpful link to you. Watch: The Moon
+  is waning: better for finishing than for starting.\nJapanese: Avoid. Best
+  time the afternoon\, from 14:00 (先負: “haste loses”) 先負 Lose f
+ irst: keep things quiet in the morning\; the afternoon is better. Watch: N
+ o direction is lucky for you in both this year and this month: a move now 
+ goes against Nine Star Ki.\nKorean: Fair. 12직 제 除 (Remove) is a good
+  officer (good for cleaning out\, clearing debts and clutter\, medical tre
+ atment\, ancestral rites). Watch: Not a 손 없는 날: on lunar day 16 th
+ e spirit 손 is in the west\, so do not move or work towards the west.\nNu
+ merology: Avoid. Watch: Personal Day 9: a poor fit\; this number is better
+  for finishing\, clearing out\, giving\, forgiving\, ending what is done\,
+  and warns against starting major new ventures.\nFeng shui: Good. 除 Remo
+ ve day: the almanac lists 移徙\, 入宅 as suitable. Your good Ming Gua 
+ 6 directions that are clear this month: west (生氣 Life energy)\, north-
+ east (天醫 Heavenly doctor). Watch: Day star 三碧 Three Jade: the quar
+ rel star\; disputes and gossip come easily.\nZi Wei: Fair. Best time 15:00
+ –17:00 (戊申 hour: 貪狼 化祿) the day stem 壬 turns 天梁 化祿
+  (gain) in your 子女 Children palace\, whose stars your empty 田宅 Pro
+ perty palace borrows (借星).\nHindu: Avoid. Best time 08:11–09:01\, cl
+ ear of Rahu Kalam 09:37–11:03. Panchang at sunrise (06:45): Krishna Prat
+ ipada\, Pushya\, Priti yoga\, Kaulava karana. The Moon is in Pushya\, a sw
+ ift (Kshipra) nakshatra. It moves into Ashlesha at 09:01. Watch: Saturday 
+ (Saturn): a harsh weekday for auspicious starts.\n\nA tradition to reflect
+  on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270126-move-all@destiny-atlas
@@ -1022,7 +1078,7 @@ DTSTART:20270126T042000Z
 DTEND:20270126T060000Z
 SUMMARY:Moving house: good time
 DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
-  good\, 3 say avoid.\n11:20–13:00 is the longest stretch the arts rate g
+  good\, 2 say avoid.\n11:20–13:00 is the longest stretch the arts rate g
  ood together. Times are for Bangkok.\n\nChinese: Good. Best time 11:00–1
  3:00 (壬午 hour: Yellow Path hour (青龙))\; 13:00–15:00 (癸未 hour
  : Yellow Path hour (明堂)) Day pillar 乙巳. Almanac says suitable for 
@@ -1034,74 +1090,34 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
  me 19:17–20:20 (hour of Jupiter) Transiting Jupiter trine your natal Sun
  : a helpful link to you. Transiting Saturn sextile your natal Moon: a help
  ful link to you. Watch: The Moon is waning: better for finishing than for 
- starting.\nJapanese: Avoid. Best time only 11:00–13:00 (赤口 is good a
- t noon alone) The day star 六白金星 is the same element as your main s
- tar. Watch: 赤口 Red mouth: unlucky except at noon (11:00–13:00).\nKor
- ean: Excellent. 손 없는 날 (lunar day 19): the wandering spirit 손 is
-  away\, the day Koreans choose for moving (expect moving firms to be busy 
- and dearer). 12직 정 定 (Settle) is a good officer (good for contracts\
- , engagements and weddings\, hiring\, buying animals).\nNumerology: Fair.\
- nFeng shui: Excellent. Day star 六白 Six White: one of the three white s
- tars\, auspicious for most matters. 定 Stable day: the almanac lists 移
- 徙\, 入宅 as suitable. Your good Ming Gua 6 directions that are clear t
- his month: west (生氣 Life energy)\, north-east (天醫 Heavenly doctor)
- . Watch: Do not break ground\, renovate or move towards: south (year 五
- 黃)\; north-west (year 二黑)\; north (year 三煞\, 歲破\, month 二
- 黑)\; south-east (month 五黃)\; south-west (月破).\nZi Wei: Good. Bes
- t time 15:00–17:00 (甲申 hour: 廉貞 化祿) The day falls in your 
- 田宅 Property palace (流日)\, the palace of this matter.\nHindu: Avoid
- . Best time 11:04–12:30\, clear of Rahu Kalam 15:22–16:48. Panchang at
-  sunrise (06:45): Krishna Chaturthi\, Uttara Phalguni\, Atiganda yoga\, Ba
- lava karana. The Moon is in Uttara Phalguni\, a fixed (Dhruva) nakshatra\,
-  classically suited to this. It moves into Hasta at 01:36. Watch: Krishna 
- Chaturthi is a Rikta (empty) tithi: avoided for auspicious starts.\n\nA tr
- adition to reflect on\, not a promise of how things will go.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270127-move-all@destiny-atlas
-DTSTAMP:20261215T050000Z
-DTSTART:20270127T092000Z
-DTEND:20270127T122000Z
-SUMMARY:Moving house: good time
-DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n2 of 9 arts say
-  good\, 1 say avoid.\n16:20–19:20 is the longest stretch the arts rate g
- ood together. Times are for Bangkok.\n\nChinese: Fair. Best time 11:00–1
- 3:00 (甲午 hour: Yellow Path hour (司命)\, suits Moving house) Day pil
- lar 丙午. Officer 执 Initiate is a good officer. Lucky mansion 参. Wat
- ch: Black Path day (天牢).\nThai: Good. Best time 12:00–13:30 (day wat
- ch 5\, ruled by อังคาร Mars: your ศรี planet\, ภูม
- ิปาโลฤกษ์) Wednesday is your มูละ day (Foundatio
- n: property\, savings\, roots and stability)\, which serves this purpose. 
- In the morning the Moon gives ภูมิปาโลฤกษ์ (the la
- nd guardian's star: property\, stability and looking after others)\, which
-  suits this purpose. Watch: Unlucky lunar-day names: กาลสูร.\n
- Western: Good. Best time 07:43–08:40 (hour of Moon) The Moon is in Libra
-  at midday\, a sign that suits this purpose. Transiting Moon trine your na
- tal Moon: a helpful link to you. Transiting Jupiter trine your natal Sun: 
- a helpful link to you. Watch: The Moon is waning: better for finishing tha
- n for starting.\nJapanese: Avoid. Best time the morning\, before noon (先
- 勝: “the early one wins”) 先勝 Win first: good in the morning\, poo
- r in the afternoon. The day star 七赤金星 is the same element as your 
- main star. Watch: 三隣亡: a day builders avoid\; some extend it to movi
- ng in and buying a house.\nKorean: Fair. 손 없는 날 (lunar day 20): th
- e wandering spirit 손 is away\, the day Koreans choose for moving (expect
-  moving firms to be busy and dearer). Watch: 12직 집 執 (Hold): avoid m
- oving house\, opening a shop and taking money out.\nNumerology: Fair. Pers
- onal Day 4: hard work\, paperwork\, budgets\, repairs\, planning\, exercis
- e routines.\nFeng shui: Fair. Your good Ming Gua 6 directions that are cle
- ar this month: west (生氣 Life energy)\, north-east (天醫 Heavenly doc
- tor). Watch: Day star 七赤 Seven Red: the robbery star\; guard money and
-  agreements.\nZi Wei: Fair. Best time 11:00–13:00 (甲午 hour: 廉貞 
- 化祿) the day stem 丙 turns 天同 化祿 (gain)\, supporting the 田
- 宅 Property palace. the day stem 丙 turns 文昌 化科 (recognition) in
-  your 遷移 Travel palace. Watch: the day stem 丙 turns 廉貞 化忌 (o
- bstacle) in your 遷移 Travel palace.\nHindu: Fair. Best time 16:49–18:
- 15\, clear of Rahu Kalam 12:30–13:56. Panchang at sunrise (06:45): Krish
- na Shashthi\, Hasta\, Sukarma yoga\, Garaja karana. The Moon is in Hasta\,
-  a swift (Kshipra) nakshatra. It moves into Chitra at 01:26. Watch: Krishn
- a Shashthi: late in the waning fortnight\, weaker for weddings and house-w
- arming.\n\nA tradition to reflect on\, not a promise of how things will go
- .
+ starting.\nJapanese: Fair. Best time only 11:00–13:00 (赤口 is good at
+  noon alone) 十二直 定 Settle: The old almanac calls this a good day t
+ o move house. The day star 六白金星 is the same element as your main s
+ tar. Watch: No direction is lucky for you in both this year and this month
+ : a move now goes against Nine Star Ki.\nKorean: Excellent. 손 없는 날
+  (lunar day 19): the wandering spirit 손 is away\, the day Koreans choose
+  for moving (expect moving firms to be busy and dearer). 12직 정 定 (Se
+ ttle) is a good officer (good for contracts\, engagements and weddings\, h
+ iring\, buying animals).\nNumerology: Fair.\nFeng shui: Excellent. Day sta
+ r 六白 Six White: one of the three white stars\, auspicious for most mat
+ ters. 定 Stable day: the almanac lists 移徙\, 入宅 as suitable. Your 
+ good Ming Gua 6 directions that are clear this month: west (生氣 Life en
+ ergy)\, north-east (天醫 Heavenly doctor). Watch: Do not break ground\, 
+ renovate or move towards: south (year 五黃\, 太歲)\; north-west (year 
+ 二黑)\; north (year 三煞\, 歲破\, month 二黑)\; south-east (month 
+ 五黃)\; south-west (月破).\nZi Wei: Excellent. Best time 11:00–13:00
+  (壬午 hour: 天梁 化祿) The day falls in your 田宅 Property palace
+  (流日)\, the palace of this matter. the day stem 乙 turns 天梁 化
+ 權 (authority) in your 子女 Children palace\, whose stars your empty 
+ 田宅 Property palace borrows (借星). A good day in general: 化權 (au
+ thority) on 天梁 sits in the day's palace\; helpful stars (祿存) sit i
+ n the day's palace.\nHindu: Avoid. Best time 11:04–12:30\, clear of Rahu
+  Kalam 15:22–16:48. Panchang at sunrise (06:45): Krishna Chaturthi\, Utt
+ ara Phalguni\, Atiganda yoga\, Balava karana. The Moon is in Uttara Phalgu
+ ni\, a fixed (Dhruva) nakshatra\, classically suited to this. It moves int
+ o Hasta at 01:36. Watch: Krishna Chaturthi is a Rikta (empty) tithi: avoid
+ ed for auspicious starts.\n\nA tradition to reflect on\, not a promise of 
+ how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -1135,27 +1151,29 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n3 of 9 arts say
  oon sextile your natal Moon: a helpful link to you. Transiting Jupiter tri
  ne your natal Sun: a helpful link to you. Watch: Transiting Mars square yo
  ur natal Moon: pressure on you today.\nJapanese: Avoid. Best time only 11:
- 00–13:00 (赤口 is good at noon alone) Watch: 赤口 Red mouth: unlucky
-  except at noon (11:00–13:00).\nKorean: Fair. 12직 정 定 (Settle) is 
- a good officer (good for contracts\, engagements and weddings\, hiring\, b
- uying animals). Watch: Not a 손 없는 날: on lunar day 7 the spirit 손
-  is in the north\, so do not move or work towards the north.\nNumerology: 
- Avoid. Watch: Personal Day 9: a poor fit\; this number is better for finis
- hing\, clearing out\, giving\, forgiving\, ending what is done\, and warns
-  against starting major new ventures.\nFeng shui: Good. 定 Stable day: th
- e almanac lists 移徙\, 入宅 as suitable. Your good Ming Gua 6 directio
- ns that are clear this month: west (生氣 Life energy)\, north-east (天
- 醫 Heavenly doctor). Watch: Day star 三碧 Three Jade: the quarrel star\
- ; disputes and gossip come easily.\nZi Wei: Fair. Best time 11:00–13:00 
- (戊午 hour: 貪狼 化祿) The day falls in your 田宅 Property palace 
- (流日)\, the palace of this matter. Watch: the day stem 癸 turns 貪狼
-  化忌 (obstacle) in your 遷移 Travel palace.\nHindu: Avoid. Best time 
- 12:04–13:52\, taking in Abhijit muhurta\, clear of Rahu Kalam 13:52–15
- :17. Panchang at sunrise (06:45): Shukla Shashthi\, Uttara Bhadrapada\, Pa
- righa yoga\, Taitila karana. The Moon is in Uttara Bhadrapada\, a fixed (D
- hruva) nakshatra\, classically suited to this. It moves into Revati at 00:
- 49. Watch: Sankranti (the Sun changes sign today): avoided for muhurta.\n\
- nA tradition to reflect on\, not a promise of how things will go.
+ 00–13:00 (赤口 is good at noon alone) 十二直 定 Settle: The old al
+ manac calls this a good day to move house. Watch: No direction is lucky fo
+ r you in both this year and this month: a move now goes against Nine Star 
+ Ki.\nKorean: Fair. 12직 정 定 (Settle) is a good officer (good for cont
+ racts\, engagements and weddings\, hiring\, buying animals). Watch: Not a 
+ 손 없는 날: on lunar day 7 the spirit 손 is in the north\, so do not 
+ move or work towards the north.\nNumerology: Avoid. Watch: Personal Day 9:
+  a poor fit\; this number is better for finishing\, clearing out\, giving\
+ , forgiving\, ending what is done\, and warns against starting major new v
+ entures.\nFeng shui: Good. 定 Stable day: the almanac lists 移徙\, 入
+ 宅 as suitable. Your good Ming Gua 6 directions that are clear this month
+ : west (生氣 Life energy)\, north-east (天醫 Heavenly doctor). Watch: 
+ Day star 三碧 Three Jade: the quarrel star\; disputes and gossip come ea
+ sily.\nZi Wei: Fair. Best time 11:00–13:00 (戊午 hour: 貪狼 化祿) 
+ The day falls in your 田宅 Property palace (流日)\, the palace of this
+  matter. Watch: the day stem 癸 turns 貪狼 化忌 (obstacle) in your 
+ 遷移 Travel palace.\nHindu: Avoid. Best time 12:04–13:52\, taking in A
+ bhijit muhurta\, clear of Rahu Kalam 13:52–15:17. Panchang at sunrise (0
+ 6:45): Shukla Shashthi\, Uttara Bhadrapada\, Parigha yoga\, Taitila karana
+ . The Moon is in Uttara Bhadrapada\, a fixed (Dhruva) nakshatra\, classica
+ lly suited to this. It moves into Revati at 00:49. Watch: Sankranti (the S
+ un changes sign today): avoided for muhurta.\n\nA tradition to reflect on\
+ , not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270117-move-all@destiny-atlas
@@ -1164,8 +1182,8 @@ DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
 SUMMARY:Moving house: excellent day
-DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
-  good\, 2 say avoid.\n\nChinese: Good. Best time 09:00–11:00 (癸巳 hou
+DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n5 of 9 arts say
+  good\, 3 say avoid.\n\nChinese: Good. Best time 09:00–11:00 (癸巳 hou
  r: Yellow Path hour (天德)\, suits Moving into a new home\, Moving house
  )\; 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂)) Day pillar 丙
  申. Almanac says suitable for Moving into a new home\, Moving house. Yell
@@ -1180,33 +1198,33 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
  f Moon) The Moon is in Taurus at midday\, a sign that suits this purpose. 
  The Moon is exalted in Taurus: steady and fruitful. The Moon is waxing (60
  % of the way to full): good for things that should grow. Watch: Transiting
-  Venus opposite your natal Moon: a touch of friction.\nJapanese: Fair. Bes
- t time the afternoon\, from 14:00 (先負: “haste loses”) 先負 Lose 
- first: keep things quiet in the morning\; the afternoon is better. The day
-  star 六白金星 is the same element as your main star. Watch: No direct
- ion is lucky for you in both this year and this month: a move now goes aga
- inst Nine Star Ki.\nKorean: Excellent. 손 없는 날 (lunar day 10): the 
- wandering spirit 손 is away\, the day Koreans choose for moving (expect m
- oving firms to be busy and dearer). 12직 위 危 (Danger) is a good offic
- er (good for rites and prayer\, quiet careful work).\nNumerology: Fair.\nF
- eng shui: Excellent. Day star 六白 Six White: one of the three white sta
- rs\, auspicious for most matters. 危 Danger day: the almanac lists 移徙
- \, 入宅 as suitable. Your good Ming Gua 6 directions that are clear this
-  month: west (生氣 Life energy)\, north-east (天醫 Heavenly doctor). W
- atch: Do not break ground\, renovate or move towards: south (year 五黃)\
- ; north-west (year 二黑)\; north (year 三煞\, 歲破\, month 二黑)\;
-  south-east (month 五黃)\; south-west (月破).\nZi Wei: Fair. Best time
-  11:00–13:00 (甲午 hour: 廉貞 化祿) The day falls in your 遷移 T
- ravel palace (流日)\, the palace of this matter. the day stem 丙 turns 
- 天同 化祿 (gain)\, supporting the 田宅 Property palace. the day stem
-  丙 turns 文昌 化科 (recognition) in your 遷移 Travel palace. Watch
- : the day stem 丙 turns 廉貞 化忌 (obstacle) in your 遷移 Travel pa
- lace.\nHindu: Avoid. Best time 09:36–12:27\, clear of Rahu Kalam 16:44
- –18:10. Panchang at sunrise (06:45): Shukla Navami\, Bharani\, Sadhya yo
- ga\, Kaulava karana. It moves into Krittika at 00:12. Tara Bala: Mitra (fr
- iend) from your birth star Rohini\, friendly and helpful. Watch: Shukla Na
- vami is a Rikta (empty) tithi: avoided for auspicious starts.\n\nA traditi
- on to reflect on\, not a promise of how things will go.
+  Venus opposite your natal Moon: a touch of friction.\nJapanese: Avoid. Be
+ st time the afternoon\, from 14:00 (先負: “haste loses”) The day sta
+ r 六白金星 is the same element as your main star. 先負 Lose first: k
+ eep things quiet in the morning\; the afternoon is better. Watch: No direc
+ tion is lucky for you in both this year and this month: a move now goes ag
+ ainst Nine Star Ki.\nKorean: Excellent. 손 없는 날 (lunar day 10): the
+  wandering spirit 손 is away\, the day Koreans choose for moving (expect 
+ moving firms to be busy and dearer). 12직 위 危 (Danger) is a good offi
+ cer (good for rites and prayer\, quiet careful work).\nNumerology: Fair.\n
+ Feng shui: Excellent. Day star 六白 Six White: one of the three white st
+ ars\, auspicious for most matters. 危 Danger day: the almanac lists 移
+ 徙\, 入宅 as suitable. Your good Ming Gua 6 directions that are clear t
+ his month: west (生氣 Life energy)\, north-east (天醫 Heavenly doctor)
+ . Watch: Do not break ground\, renovate or move towards: south (year 五
+ 黃\, 太歲)\; north-west (year 二黑)\; north (year 三煞\, 歲破\, m
+ onth 二黑)\; south-east (month 五黃)\; south-west (月破).\nZi Wei: G
+ ood. Best time 07:00–09:00 (壬辰 hour: 天梁 化祿) The day falls in
+  your 遷移 Travel palace (流日)\, the palace of this matter. the day s
+ tem 丙 turns 天同 化祿 (gain) in your 子女 Children palace\, whose 
+ stars your empty 田宅 Property palace borrows (借星). the day stem 丙
+  turns 文昌 化科 (recognition) in your 遷移 Travel palace. Watch: th
+ e day stem 丙 turns 廉貞 化忌 (obstacle) in your 遷移 Travel palace
+ .\nHindu: Avoid. Panchang at sunrise (06:45): Shukla Navami\, Bharani\, Sa
+ dhya yoga\, Kaulava karana. It moves into Krittika at 00:12. Tara Bala: Mi
+ tra (friend) from your birth star Rohini\, friendly and helpful. Watch: Sh
+ ukla Navami is a Rikta (empty) tithi: avoided for auspicious starts.\n\nA 
+ tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270120-move-all@destiny-atlas
@@ -1224,34 +1242,82 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
  lanet) Wednesday is your มูละ day (Foundation: property\, savings\
  , roots and stability)\, which serves this purpose. In the morning the Moo
  n gives เทศาตรีฤกษ์ (the traveller's star: distant p
- laces\, trade abroad and moving about).\nWestern: Fair. Best time 19:14–
- 20:17 (hour of Venus) The Moon is waxing (82% of the way to full): good fo
- r things that should grow. Transiting Moon sextile your natal Sun: a helpf
- ul link to you. Transiting Jupiter trine your natal Sun: a helpful link to
-  you. Watch: The Moon is void of course 08:01–16:22: do not start then.\
- nJapanese: Avoid. Best time only 11:00–13:00 (赤口 is good at noon alo
- ne) Watch: 赤口 Red mouth: unlucky except at noon (11:00–13:00).\nKore
- an: Fair. 12직 개 開 (Open): good for openings\, weddings\, starting sc
- hool or work\, moving in\, building. Watch: Not a 손 없는 날: on lunar
-  day 13 the spirit 손 is in the south\, so do not move or work towards th
- e south.\nNumerology: Excellent. Personal Day 6: home\, family\, caring\, 
- beauty\, fixing relationships\, hosting. The best number for this. The Per
- sonal Day equals your Life Path 6: a day that feels like your own. Univers
- al Day 5: travel\, change\, marketing\, meeting new people\, trying someth
- ing new.\nFeng shui: Avoid. Day star 九紫 Nine Purple: the ruling star o
- f Period 9 (2024–2043)\, bright and celebratory. Your good Ming Gua 6 di
- rections that are clear this month: west (生氣 Life energy)\, north-east
-  (天醫 Heavenly doctor). Watch: 开 Open day: the almanac says avoid 入
- 宅.\nZi Wei: Good. Best time 07:00–09:00 (戊辰 hour: 貪狼 化祿) T
- he day falls in your 子女 Children palace\, which faces or supports the 
- 田宅 Property palace. the day stem 己 turns 貪狼 化權 (authority) i
- n your 遷移 Travel palace. A good day in general: 化科 (recognition) o
- n 天梁 sits in the day's palace\; helpful stars (右弼) sit in the day'
- s palace.\nHindu: Excellent. Best time 16:46–18:12\, clear of Rahu Kalam
-  12:28–13:54. Panchang at sunrise (06:45): Shukla Trayodashi\, Mrigashir
- a\, Indra yoga\, Kaulava karana. Shukla Trayodashi: a favourable tithi. Th
- e Moon is in Mrigashira\, a soft (Mridu) nakshatra\, classically suited to
-  this.\n\nA tradition to reflect on\, not a promise of how things will go.
+ laces\, trade abroad and moving about). Watch: From 18:00 it is Wednesday 
+ night\, the time of Rahu\, your กาลกิณี planet: finish anyth
+ ing important before then.\nWestern: Fair. Best time 19:14–20:17 (hour o
+ f Venus) The Moon is waxing (82% of the way to full): good for things that
+  should grow. Transiting Moon sextile your natal Sun: a helpful link to yo
+ u. Transiting Jupiter trine your natal Sun: a helpful link to you. Watch: 
+ The Moon is void of course 08:01–16:22: do not start then.\nJapanese: Av
+ oid. Best time only 11:00–13:00 (赤口 is good at noon alone) Watch: No
+  direction is lucky for you in both this year and this month: a move now g
+ oes against Nine Star Ki.\nKorean: Fair. 12직 개 開 (Open): good for op
+ enings\, weddings\, starting school or work\, moving in\, building. Watch:
+  Not a 손 없는 날: on lunar day 13 the spirit 손 is in the south\, so
+  do not move or work towards the south.\nNumerology: Excellent. Personal D
+ ay 6: home\, family\, caring\, beauty\, fixing relationships\, hosting. Th
+ e best number for this. The Personal Day equals your Life Path 6: a day th
+ at feels like your own. Universal Day 5: travel\, change\, marketing\, mee
+ ting new people\, trying something new.\nFeng shui: Avoid. Day star 九紫
+  Nine Purple: the ruling star of Period 9 (2024–2043)\, the best visitor
+  there is now. Your good Ming Gua 6 directions that are clear this month: 
+ west (生氣 Life energy)\, north-east (天醫 Heavenly doctor). Watch: 
+ 开 Open day: the almanac says avoid 入宅.\nZi Wei: Good. Best time 07:0
+ 0–09:00 (戊辰 hour: 貪狼 化祿) The day falls in your 子女 Childr
+ en palace\, which faces or supports the 田宅 Property palace. the day st
+ em 己 turns 貪狼 化權 (authority) in your 遷移 Travel palace. the d
+ ay stem 己 turns 天梁 化科 (recognition) in your 子女 Children pala
+ ce\, whose stars your empty 田宅 Property palace borrows (借星).\nHind
+ u: Excellent. Best time 07:00–08:11\, clear of Rahu Kalam 12:28–13:54.
+  Panchang at sunrise (06:45): Shukla Trayodashi\, Mrigashira\, Indra yoga\
+ , Kaulava karana. Shukla Trayodashi: a favourable tithi. The Moon is in Mr
+ igashira\, a soft (Mridu) nakshatra\, classically suited to this.\n\nA tra
+ dition to reflect on\, not a promise of how things will go.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-move-all@destiny-atlas
+DTSTAMP:20261215T050000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:Moving house: fair day
+DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n2 of 9 arts say
+  good\, 3 say avoid.\n\nChinese: Excellent. Best time 09:00–11:00 (乙
+ 巳 hour: Yellow Path hour (天德)\, suits Moving into a new home\, Movin
+ g house) Day pillar 壬寅. Almanac says suitable for Moving into a new ho
+ me\, Moving house. Yellow Path day (金匮).\nThai: Fair. Best time 09:00
+ –10:30 (day watch 3\, ruled by อังคาร Mars: your ศรี p
+ lanet) วันอธิบดี Lordship day: good for taking office an
+ d dealing with people above you. In the morning the Moon gives ราช
+ าฤกษ์ (the king's star: authority\, rank and command). Watch: Un
+ lucky lunar-day names: ทรธึก\, อัคนิโรธ\, โล
+ กาวินาศ.\nWestern: Fair. Best time 12:29–13:27 (hour of Mo
+ on) The Moon is in Leo at midday\, a sign that suits this purpose. Transit
+ ing Moon sextile your natal Moon: a helpful link to you. Transiting Jupite
+ r trine your natal Sun: a helpful link to you. Watch: The Moon is waning: 
+ better for finishing than for starting.\nJapanese: Avoid. Best time the af
+ ternoon\, from 14:00 (先負: “haste loses”) 先負 Lose first: keep t
+ hings quiet in the morning\; the afternoon is better. Watch: No direction 
+ is lucky for you in both this year and this month: a move now goes against
+  Nine Star Ki.\nKorean: Fair. 12직 제 除 (Remove) is a good officer (go
+ od for cleaning out\, clearing debts and clutter\, medical treatment\, anc
+ estral rites). Watch: Not a 손 없는 날: on lunar day 16 the spirit 손
+  is in the west\, so do not move or work towards the west.\nNumerology: Av
+ oid. Watch: Personal Day 9: a poor fit\; this number is better for finishi
+ ng\, clearing out\, giving\, forgiving\, ending what is done\, and warns a
+ gainst starting major new ventures.\nFeng shui: Good. 除 Remove day: the 
+ almanac lists 移徙\, 入宅 as suitable. Your good Ming Gua 6 directions
+  that are clear this month: west (生氣 Life energy)\, north-east (天醫
+  Heavenly doctor). Watch: Day star 三碧 Three Jade: the quarrel star\; d
+ isputes and gossip come easily.\nZi Wei: Fair. Best time 15:00–17:00 (
+ 戊申 hour: 貪狼 化祿) the day stem 壬 turns 天梁 化祿 (gain) in
+  your 子女 Children palace\, whose stars your empty 田宅 Property pala
+ ce borrows (借星).\nHindu: Avoid. Best time 08:11–09:01\, clear of Rah
+ u Kalam 09:37–11:03. Panchang at sunrise (06:45): Krishna Pratipada\, Pu
+ shya\, Priti yoga\, Kaulava karana. The Moon is in Pushya\, a swift (Kship
+ ra) nakshatra. It moves into Ashlesha at 09:01. Watch: Saturday (Saturn): 
+ a harsh weekday for auspicious starts.\n\nA tradition to reflect on\, not 
+ a promise of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270126-move-all@destiny-atlas
@@ -1259,9 +1325,9 @@ DTSTAMP:20261215T050000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 TRANSP:TRANSPARENT
-SUMMARY:Moving house: good day
+SUMMARY:Moving house: excellent day
 DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
-  good\, 3 say avoid.\n\nChinese: Good. Best time 11:00–13:00 (壬午 hou
+  good\, 2 say avoid.\n\nChinese: Good. Best time 11:00–13:00 (壬午 hou
  r: Yellow Path hour (青龙))\; 13:00–15:00 (癸未 hour: Yellow Path ho
  ur (明堂)) Day pillar 乙巳. Almanac says suitable for Moving into a ne
  w home\, Moving house. Yellow Path day (玉堂). Watch: Weak for your char
@@ -1272,72 +1338,32 @@ DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n4 of 9 arts say
   (hour of Jupiter) Transiting Jupiter trine your natal Sun: a helpful link
   to you. Transiting Saturn sextile your natal Moon: a helpful link to you.
   Watch: The Moon is waning: better for finishing than for starting.\nJapan
- ese: Avoid. Best time only 11:00–13:00 (赤口 is good at noon alone) Th
- e day star 六白金星 is the same element as your main star. Watch: 赤
- 口 Red mouth: unlucky except at noon (11:00–13:00).\nKorean: Excellent.
-  손 없는 날 (lunar day 19): the wandering spirit 손 is away\, the day
-  Koreans choose for moving (expect moving firms to be busy and dearer). 12
- 직 정 定 (Settle) is a good officer (good for contracts\, engagements a
- nd weddings\, hiring\, buying animals).\nNumerology: Fair.\nFeng shui: Exc
- ellent. Day star 六白 Six White: one of the three white stars\, auspicio
- us for most matters. 定 Stable day: the almanac lists 移徙\, 入宅 as 
- suitable. Your good Ming Gua 6 directions that are clear this month: west 
- (生氣 Life energy)\, north-east (天醫 Heavenly doctor). Watch: Do not 
- break ground\, renovate or move towards: south (year 五黃)\; north-west 
- (year 二黑)\; north (year 三煞\, 歲破\, month 二黑)\; south-east (
- month 五黃)\; south-west (月破).\nZi Wei: Good. Best time 15:00–17:0
- 0 (甲申 hour: 廉貞 化祿) The day falls in your 田宅 Property palac
- e (流日)\, the palace of this matter.\nHindu: Avoid. Best time 11:04–1
- 2:30\, clear of Rahu Kalam 15:22–16:48. Panchang at sunrise (06:45): Kri
- shna Chaturthi\, Uttara Phalguni\, Atiganda yoga\, Balava karana. The Moon
-  is in Uttara Phalguni\, a fixed (Dhruva) nakshatra\, classically suited t
- o this. It moves into Hasta at 01:36. Watch: Krishna Chaturthi is a Rikta 
- (empty) tithi: avoided for auspicious starts.\n\nA tradition to reflect on
- \, not a promise of how things will go.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270127-move-all@destiny-atlas
-DTSTAMP:20261215T050000Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-TRANSP:TRANSPARENT
-SUMMARY:Moving house: good day
-DESCRIPTION:Picked by Holy Moo for Po\, for: Moving house.\n2 of 9 arts say
-  good\, 1 say avoid.\n\nChinese: Fair. Best time 11:00–13:00 (甲午 hou
- r: Yellow Path hour (司命)\, suits Moving house) Day pillar 丙午. Offi
- cer 执 Initiate is a good officer. Lucky mansion 参. Watch: Black Path d
- ay (天牢).\nThai: Good. Best time 12:00–13:30 (day watch 5\, ruled by 
- อังคาร Mars: your ศรี planet\, ภูมิปาโล
- ฤกษ์) Wednesday is your มูละ day (Foundation: property\, s
- avings\, roots and stability)\, which serves this purpose. In the morning 
- the Moon gives ภูมิปาโลฤกษ์ (the land guardian's s
- tar: property\, stability and looking after others)\, which suits this pur
- pose. Watch: Unlucky lunar-day names: กาลสูร.\nWestern: Good. 
- Best time 07:43–08:40 (hour of Moon) The Moon is in Libra at midday\, a 
- sign that suits this purpose. Transiting Moon trine your natal Moon: a hel
- pful link to you. Transiting Jupiter trine your natal Sun: a helpful link 
- to you. Watch: The Moon is waning: better for finishing than for starting.
- \nJapanese: Avoid. Best time the morning\, before noon (先勝: “the ear
- ly one wins”) 先勝 Win first: good in the morning\, poor in the aftern
- oon. The day star 七赤金星 is the same element as your main star. Watc
- h: 三隣亡: a day builders avoid\; some extend it to moving in and buyin
- g a house.\nKorean: Fair. 손 없는 날 (lunar day 20): the wandering spi
- rit 손 is away\, the day Koreans choose for moving (expect moving firms t
- o be busy and dearer). Watch: 12직 집 執 (Hold): avoid moving house\, o
- pening a shop and taking money out.\nNumerology: Fair. Personal Day 4: har
- d work\, paperwork\, budgets\, repairs\, planning\, exercise routines.\nFe
- ng shui: Fair. Your good Ming Gua 6 directions that are clear this month: 
- west (生氣 Life energy)\, north-east (天醫 Heavenly doctor). Watch: Da
- y star 七赤 Seven Red: the robbery star\; guard money and agreements.\nZ
- i Wei: Fair. Best time 11:00–13:00 (甲午 hour: 廉貞 化祿) the day 
- stem 丙 turns 天同 化祿 (gain)\, supporting the 田宅 Property palac
- e. the day stem 丙 turns 文昌 化科 (recognition) in your 遷移 Trave
- l palace. Watch: the day stem 丙 turns 廉貞 化忌 (obstacle) in your 
- 遷移 Travel palace.\nHindu: Fair. Best time 16:49–18:15\, clear of Rah
- u Kalam 12:30–13:56. Panchang at sunrise (06:45): Krishna Shashthi\, Has
- ta\, Sukarma yoga\, Garaja karana. The Moon is in Hasta\, a swift (Kshipra
- ) nakshatra. It moves into Chitra at 01:26. Watch: Krishna Shashthi: late 
- in the waning fortnight\, weaker for weddings and house-warming.\n\nA trad
- ition to reflect on\, not a promise of how things will go.
+ ese: Fair. Best time only 11:00–13:00 (赤口 is good at noon alone) 十
+ 二直 定 Settle: The old almanac calls this a good day to move house. Th
+ e day star 六白金星 is the same element as your main star. Watch: No d
+ irection is lucky for you in both this year and this month: a move now goe
+ s against Nine Star Ki.\nKorean: Excellent. 손 없는 날 (lunar day 19):
+  the wandering spirit 손 is away\, the day Koreans choose for moving (exp
+ ect moving firms to be busy and dearer). 12직 정 定 (Settle) is a good 
+ officer (good for contracts\, engagements and weddings\, hiring\, buying a
+ nimals).\nNumerology: Fair.\nFeng shui: Excellent. Day star 六白 Six Whi
+ te: one of the three white stars\, auspicious for most matters. 定 Stable
+  day: the almanac lists 移徙\, 入宅 as suitable. Your good Ming Gua 6 
+ directions that are clear this month: west (生氣 Life energy)\, north-ea
+ st (天醫 Heavenly doctor). Watch: Do not break ground\, renovate or move
+  towards: south (year 五黃\, 太歲)\; north-west (year 二黑)\; north 
+ (year 三煞\, 歲破\, month 二黑)\; south-east (month 五黃)\; south-
+ west (月破).\nZi Wei: Excellent. Best time 11:00–13:00 (壬午 hour: 
+ 天梁 化祿) The day falls in your 田宅 Property palace (流日)\, the
+  palace of this matter. the day stem 乙 turns 天梁 化權 (authority) i
+ n your 子女 Children palace\, whose stars your empty 田宅 Property pal
+ ace borrows (借星). A good day in general: 化權 (authority) on 天梁 
+ sits in the day's palace\; helpful stars (祿存) sit in the day's palace.
+ \nHindu: Avoid. Best time 11:04–12:30\, clear of Rahu Kalam 15:22–16:4
+ 8. Panchang at sunrise (06:45): Krishna Chaturthi\, Uttara Phalguni\, Atig
+ anda yoga\, Balava karana. The Moon is in Uttara Phalguni\, a fixed (Dhruv
+ a) nakshatra\, classically suited to this. It moves into Hasta at 01:36. W
+ atch: Krishna Chaturthi is a Rikta (empty) tithi: avoided for auspicious s
+ tarts.\n\nA tradition to reflect on\, not a promise of how things will go.
 END:VEVENT
 END:VCALENDAR

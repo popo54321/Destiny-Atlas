@@ -192,9 +192,10 @@ describe('the sensor', () => {
 describe('the house reading is the Flying Stars chart', () => {
   it('matches the art’s own chart for any direction and period', () => {
     for (const [deg, period] of [[180, 9], [43, 8], [271.5, 7], [7, 9]] as const) {
-      const a = houseAnswer(deg, period, 'en')
+      const a = houseAnswer(deg, period, 'en', null, null, new Date('2026-12-22T00:00:00Z'))
       expect(a.chart).toEqual(natalChart(period, deg))
-      expect(a.sectors).toEqual(readSectors(natalChart(period, deg), 'en'))
+      // Read for the period running on the day, 9, whatever the building's own (J24).
+      expect(a.sectors).toEqual(readSectors(natalChart(period, deg), 9, 'en'))
     }
   })
   it('reads a south-facing house of period 9 (子山午向) as the published chart', () => {

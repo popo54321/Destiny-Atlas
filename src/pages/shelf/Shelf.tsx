@@ -134,6 +134,47 @@ export function ShelfAdjust({ shown, total, on, onClear, children }: { shown: nu
   )
 }
 
+/** The search box over a list (ROADMAP J31): always in view, with an example in it. */
+export function ShelfSearch({ label, hint, value, onChange }: { label: string; hint: string; value: string; onChange: (v: string) => void }) {
+  return (
+    <label className="shelf-filter shelf-search">
+      <span className="small muted">{label}</span>
+      <input type="search" enterKeyHint="search" autoComplete="off" value={value} placeholder={hint} onChange={(e) => onChange(e.target.value)} />
+    </label>
+  )
+}
+
+/** A line over the results that a screen reader speaks: "Did you mean ...?" */
+export const ShelfNote = ({ children }: { children: ReactNode }) => (
+  <p className="shelf-note" role="status">
+    {children}
+  </p>
+)
+
+/** A search that found nothing: says so, says what to try, and offers entries on a close subject or the common ones. */
+export function ShelfNotFound({ query, near, offers, onOpen, onReset }: { query: string; near: boolean; offers: { id: string; label: string }[]; onOpen: (id: string) => void; onReset: () => void }) {
+  const w = useWords(SHELF_WORDS)
+  return (
+    <section className="shelf-notfound card">
+      <p role="status">
+        <strong>{w.notFound(query.trim())}</strong>
+      </p>
+      {!near && <p>{w.notFoundTip}</p>}
+      <h3>{near ? w.closest : w.common}</h3>
+      <div className="shelf-offers">
+        {offers.map((o) => (
+          <button key={o.id} type="button" className="btn secondary" onClick={() => onOpen(o.id)}>
+            {o.label}
+          </button>
+        ))}
+      </div>
+      <button type="button" className="btn" onClick={onReset}>
+        {w.showAll}
+      </button>
+    </section>
+  )
+}
+
 /** A list of cards, or the empty state, or "nothing matches" with a way back to everything. */
 export function ShelfList({ pose, total, shown, onReset, children }: { pose: CowPose; total: number; shown: number; onReset: () => void; children: ReactNode }) {
   const w = useWords(SHELF_WORDS)

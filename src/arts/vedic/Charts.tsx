@@ -1,5 +1,5 @@
 // North Indian (diamond) and South Indian (grid) chart drawings.
-import { SIGN_TH } from 'suriyayatra'
+import { SIGN_TH } from '../../core/text/index.ts'
 import { useLang } from '../../i18n/lang.ts'
 import { RASHI, SIGN_EN } from './vedic.ts'
 import { AREA_SHORT } from './plainTexts.ts'

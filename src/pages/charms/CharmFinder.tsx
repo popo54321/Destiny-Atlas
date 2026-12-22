@@ -3,17 +3,17 @@
 // src/sections/charms/charmList.ts. The tradition starts on the choice of what to see.
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
-import { cultureName } from '../../shared/lens/lensLabel.ts'
-import { lensCultures, useLens } from '../../shared/lens/lens.ts'
+import LensNote from '../../shared/lens/LensNote.tsx'
+import { cultureName, filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
+import type { CultureFilter } from '../../shared/lens/lens.ts'
 import { CHARMS } from '../../sections/charms/charmList.ts'
 import { CHARM_USES, FINDER_TRADITIONS, type Charm, type CharmUse, type FinderTradition } from '../../sections/charms/charmTypes.ts'
 import { BUY_SAFELY, BUY_SOURCES } from '../../sections/charms/buySafely.ts'
 import type { Both } from '../../sections/content.types.ts'
 import { Lines, Part, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { openGoodDay } from '../house/links.ts'
-import { filterCharms, startTradition, type FinderFilters, type TraditionFilter } from './finder.ts'
+import { FINDER_START, filterCharms, type FinderFilters } from './finder.ts'
 import { CHARMS_WORDS } from './words.ts'
-
 
 export function CharmDetail({ c, onBack, onGuide, go }: { c: Charm; onBack: () => void; onGuide: () => void; go?: (tab: string) => void }) {
   const [lang] = useLang()
@@ -81,43 +81,42 @@ export function BuyGuide({ onBack }: { onBack: () => void }) {
   )
 }
 
-export function CharmFinder({ filters, onFilters, onOpen, onGuide }: { filters: FinderFilters; onFilters: (f: FinderFilters) => void; onOpen: (id: string) => void; onGuide: () => void }) {
+interface FinderProps {
+  filters: FinderFilters
+  onFilters: (f: FinderFilters) => void
+  /** Whose charms: starts on the choice of what to see (ROADMAP J22). */
+  tradition: CultureFilter<FinderTradition>
+  onTradition: (t: CultureFilter<FinderTradition>) => void
+  onOpen: (id: string) => void
+  onGuide: () => void
+}
+
+export function CharmFinder({ filters, onFilters, tradition, onTradition, onOpen, onGuide }: FinderProps) {
   const [lang] = useLang()
   const w = useWords(CHARMS_WORDS)
   const t = (b: Both) => pick(b, lang)
-  const { lens } = useLens()
-  const start = startTradition(lensCultures(lens))
-  // A new choice of what to see starts the tradition again (the wish and the place stay).
-  const tradition: TraditionFilter = filters.lens === lens ? filters.tradition : start
-  const set = (f: Partial<FinderFilters>) => onFilters({ ...filters, tradition, lens, ...f })
-  const all = () => onFilters({ lens, tradition: null, use: null, kept: null })
-  const list = filterCharms(CHARMS, { ...filters, tradition }, lensCultures(lens))
-  const names = (x: FinderTradition) => cultureName(x, lang)
-  const mine = tradition === 'mine' ? w.list(FINDER_TRADITIONS.filter((x) => (lensCultures(lens) as readonly string[]).includes(x)).map(names)) : null
-  const traditionLabel = tradition === 'mine' ? mine : tradition && names(tradition)
+  const names = Object.fromEntries(FINDER_TRADITIONS.map((c) => [c, cultureName(c, lang)])) as Record<FinderTradition, string>
+  const clear = () => {
+    onFilters(FINDER_START)
+    onTradition(null)
+  }
+  const list = filterCharms(CHARMS, filters, tradition)
   return (
     <>
       <button type="button" className="btn secondary charm-guide" onClick={onGuide}>
         🛡️ {w.openGuide}
       </button>
-      <ShelfAdjust shown={list.length} total={CHARMS.length} on={[traditionLabel, filters.use && w.use[filters.use], filters.kept && w.kept[filters.kept]].filter((x): x is string => !!x)} onClear={all}>
+      <ShelfAdjust shown={list.length} total={CHARMS.length} on={[filterLabel(tradition, names, lang), filters.use && w.use[filters.use], filters.kept && w.kept[filters.kept]].filter((x): x is string => !!x)} onClear={clear}>
         <div className="shelf-filters">
-          <Pills<CharmUse> label={w.forWhat} options={CHARM_USES.map((id) => ({ id, label: w.use[id] }))} value={filters.use} onChange={(use) => set({ use })} />
-          <Pills<Exclude<TraditionFilter, null>> label={w.whose} options={[...(start === 'mine' ? [{ id: 'mine' as const, label: w.mine }] : []), ...FINDER_TRADITIONS.map((id) => ({ id, label: names(id) }))]} value={tradition} onChange={(x) => set({ tradition: x })} />
-          <Pills<'worn' | 'home'> label={w.whereKept} options={(['worn', 'home'] as const).map((id) => ({ id, label: w.kept[id] }))} value={filters.kept} onChange={(kept) => set({ kept })} />
+          <Pills<CharmUse> label={w.forWhat} options={CHARM_USES.map((id) => ({ id, label: w.use[id] }))} value={filters.use} onChange={(use) => onFilters({ ...filters, use })} />
+          <Pills label={w.tradition} options={[...mineOption(lang), ...FINDER_TRADITIONS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={onTradition} />
+          <Pills<'worn' | 'home'> label={w.whereKept} options={(['worn', 'home'] as const).map((id) => ({ id, label: w.kept[id] }))} value={filters.kept} onChange={(kept) => onFilters({ ...filters, kept })} />
         </div>
       </ShelfAdjust>
-      {tradition !== null && tradition === start && (
-        <p className="small muted charm-lens">
-          {w.onlyLens(traditionLabel ?? '')}{' '}
-          <button type="button" className="btn secondary" onClick={() => set({ tradition: null })}>
-            {w.allTraditions}
-          </button>
-        </p>
-      )}
-      <ShelfList pose="bracelet" total={CHARMS.length} shown={list.length} onReset={all}>
+      <LensNote options={FINDER_TRADITIONS} filter={tradition} names={names} onAll={() => onTradition(null)} lang={lang} />
+      <ShelfList pose="bracelet" total={CHARMS.length} shown={list.length} onReset={clear}>
         {list.map((c) => (
-          <ShelfCard key={c.id} title={t(c.names)} sub={[c.traditions.map(names).join(', '), w.kept[c.kept]].join(' · ')} text={t(c.what)} tags={c.uses.map((x) => w.use[x])} onOpen={() => onOpen(c.id)} />
+          <ShelfCard key={c.id} title={t(c.names)} sub={[c.traditions.map((x) => names[x]).join(', '), w.kept[c.kept]].join(' · ')} text={t(c.what)} tags={c.uses.map((x) => w.use[x])} onOpen={() => onOpen(c.id)} />
         ))}
       </ShelfList>
     </>

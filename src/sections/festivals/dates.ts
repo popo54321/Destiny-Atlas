@@ -5,6 +5,7 @@
 import { Lunar } from 'lunar-typescript'
 import { buddhistHolyDays, fromThaiLunar, HOLY_DAYS_BE_RANGE, toThaiLunar } from 'suriyayatra'
 import { getSolarTerms } from '../../core/almanac/solarTerms.ts'
+import { UTC9, fromDayNumber } from '../../core/lunisolar/index.ts'
 import { addDays, type YMD } from '../../core/time/date.ts'
 import { hinduDate, type HinduRule } from './hindu.ts'
 
@@ -52,6 +53,9 @@ function term(year: number, zh: string, offset: number): YMD {
   const t = getSolarTerms(year, offset).find((x) => x.zh === zh)!
   return ymd(t.at.year, t.at.month, t.at.day)
 }
+
+/** The day a solar term falls on in Japan, from the calendar the Japanese lucky days use (core/lunisolar numbers the terms). */
+const jaTerm = (year: number, index: number): YMD => UTC9.terms(year).map((t) => ({ index: t.index, d: fromDayNumber(t.day) })).find((t) => t.index === index && t.d.year === year)!.d
 
 /** 除夕, the last day of the lunar year, before the Spring Festival of `year`. */
 const newYearsEve = (year: number): YMD => {
@@ -132,17 +136,17 @@ const RULES: Record<string, (year: number) => FestivalDate | null> = {
   },
   // Japanese
   shogatsu: (y) => ({ start: ymd(y, 1, 1), end: ymd(y, 1, 3) }),
-  setsubun: (y) => ({ start: addDays(term(y, '立春', 9), -1) }),
+  setsubun: (y) => ({ start: addDays(jaTerm(y, 2), -1) }),
   hinamatsuri: (y) => ({ start: ymd(y, 3, 3) }),
   'spring-higan': (y) => {
-    const eq = term(y, '春分', 9)
+    const eq = jaTerm(y, 5)
     return { start: addDays(eq, -3), end: addDays(eq, 3) }
   },
   'kodomo-no-hi': (y) => ({ start: ymd(y, 5, 5) }),
   tanabata: (y) => ({ start: ymd(y, 7, 7) }),
   obon: (y) => ({ start: ymd(y, 8, 13), end: ymd(y, 8, 16) }),
   'autumn-higan': (y) => {
-    const eq = term(y, '秋分', 9)
+    const eq = jaTerm(y, 17)
     return { start: addDays(eq, -3), end: addDays(eq, 3) }
   },
   'shichi-go-san': (y) => ({ start: ymd(y, 11, 15) }),

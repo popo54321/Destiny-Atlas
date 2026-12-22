@@ -3,7 +3,7 @@
 // same shape. The reading code picks one set with pick(FLYINGSTARS_WORDS, lang).
 import type { Lang } from '../../i18n/lang.ts'
 import { mountainLabel, type MansionStar, type Palace } from './flyingstars.ts'
-import { PLAIN_FORMATION, PLAIN_KUA, PLAIN_NOTES } from './plainTexts.ts'
+import { PLAIN_FORMATION, PLAIN_FORMATION_THEN, PLAIN_KUA, PLAIN_NOTES } from './plainTexts.ts'
 import {
   ELEMENT_CURE,
   FORMATION_TEXT,
@@ -21,7 +21,7 @@ import {
 } from './texts.ts'
 import { TH } from './words.th.ts'
 import { andList as list } from '../../core/text/index.ts'
-import type { GoodFor, FlyingStarsWords } from './words.types.ts'
+import type { GoodFor, FlyingStarsWords, VisitSummary } from './words.types.ts'
 
 export type { GoodFor, Activity, FlyingStarsWords } from './words.types.ts'
 
@@ -40,6 +40,13 @@ const GOOD_FOR: Record<GoodFor, string> = { both: 'work or a busy living area, a
 const ANIMAL = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig']
 const mz = (m: MansionStar) => `${MANSION_TEXT[m].zh} ${MANSION_TEXT[m].en}`
 
+const VISIT_USE: Record<VisitSummary['good'][number]['use'], string> = { one: 'career and new contacts', four: 'study and writing', six: 'promotion and help from above', eight: 'savings and property', nine: 'celebrations' }
+/** What the lighter visitors bring, where: at most two sentences. */
+const visitLines = (v: VisitSummary, when: string) => [
+  v.good.length ? `${when} favours ${list(v.good.map((g) => `${VISIT_USE[g.use]} in the ${P[g.p]}`))}.` : '',
+  v.quarrel || v.loss ? `Watch for ${[v.quarrel ? `quarrels in the ${P[v.quarrel]}` : '', v.loss ? `theft or breakages in the ${P[v.loss]}` : ''].filter(Boolean).join(' and ')}.` : '',
+]
+
 export const EN: FlyingStarsWords = {
   list,
   palace: PALACE_EN,
@@ -54,6 +61,7 @@ export const EN: FlyingStarsWords = {
   elementCure: ELEMENT_CURE,
   plainKua: PLAIN_KUA,
   plainFormation: PLAIN_FORMATION,
+  pastFormation: (f, from, to) => `From ${from} to ${to} ${PLAIN_FORMATION_THEN[f] ?? 'this layout had its best years'}. Those years are over, so go by the room notes below, which are read for today.`,
   plainNotes: PLAIN_NOTES,
   animal: ANIMAL,
   monthName: MONTHS_EN,
@@ -73,10 +81,20 @@ export const EN: FlyingStarsWords = {
     five: 'the visiting Five Yellow arrives: no renovation or drilling here, keep it quiet and use metal',
     twoOnFive: 'the visiting Sickness Star meets the natal 5: look after health, keep the area calm and use metal',
     two: 'the visiting Sickness Star arrives: keep the area bright, airy and calm, and use metal',
-    period: 'the period star visits: a good time to use this area more',
+    period: 'the star of the period now running visits: good luck, so use this area more',
+    twoOnThree: 'the visiting Sickness Star meets a 3: poor health and quarrels together; keep it calm and airy',
     threeOnTwo: 'the visiting 3 meets a 2: quarrels; calm it with fire colours',
     sevenOnThree: 'the visiting 7 meets a 3: watch for theft',
     nineOnEarth: 'the visiting 9 feeds the earth stars here: avoid red and heat',
+    oneFour: 'a visiting 1 or 4 completes the scholar pair (一四同宮): very good for study, writing and exams',
+    sixEight: 'a visiting 6 or 8 completes the rich pair: very good for money and promotion',
+    one: 'good for career moves, learning and meeting people',
+    three: 'quarrels and disputes come easily; calm it with warm light, red or purple',
+    four: 'good for study, writing, exams and romance',
+    six: 'good for authority, promotion and help from people above you',
+    seven: 'watch for theft, loss and breakages; check the locks and put valuables away',
+    eight: 'steady money: good for savings and property',
+    nine: 'good for celebrations, weddings and good news',
     taiSui: (zh) => `the Grand Duke (太歲) sits at ${zh}: do not dig there, and do not face it at work; having it behind you is fine (太歲可坐不可向)`,
     breaker: (kind, zh) => `the ${kind === 'year' ? 'Year Breaker (歲破)' : 'Month Breaker (月破)'} sits at ${zh}: no renovation there`,
     sanSha: 'the Three Killings (三煞) sit here: avoid starting building work here, and do not sit with your back to it; facing it is fine (三煞可向不可坐)',
@@ -121,7 +139,7 @@ export const EN: FlyingStarsWords = {
     const cure = s.cures.length ? ` ${s.cures.join(' ')}` : ''
     return `${head} ${s.pair}${s.bothNote ? ' (both stars are in season now, so the good side of the pair shows more than the warning)' : ''}. ${people} ${money}${suits}${cure}`
   },
-  overlayLine: (p, star, notes) => `${cap(P[p])}: visiting star ${star}${notes.length ? `; ${notes.join('; ')}` : ''}.`,
+  overlayLine: (p, star, notes) => `${cap(P[p])}: ${notes.join('; ')} (visiting star ${star}).`,
   affliction: (a) =>
     `${a.what === 'year' ? `Year of the ${ANIMAL[a.branchIndex]} (${a.branch})` : `${a.branch} month`}: ${a.centre} in the centre. Five Yellow (五黃) is in the ${P[a.five]}, the Sickness Star (二黑) in the ${P[a.two]}. ${a.what === 'year' ? `Grand Duke 太歲 at ${a.taiSui.zh} (${mountainLabel(a.taiSui)}, ${deg(a.taiSui.centre)}), ` : ''}${a.what === 'year' ? '歲破 Year Breaker' : '月破 Month Breaker'} at ${a.breaker.zh} (${mountainLabel(a.breaker)}), Three Killings 三煞 in the ${P[a.sanSha.palace]} (${a.sanSha.mountains}).`,
   chartSummary: (c) => {
@@ -142,12 +160,26 @@ export const EN: FlyingStarsWords = {
       o.avoid.length ? `Also avoid starting building work in ${spots(o.avoid)}.` : '',
       `At a desk, sit with your back to the ${P[o.taiSui]} rather than facing it, and face the ${P[o.sanSha]} rather than having it behind you.`,
     ].filter(Boolean).join(' '),
-    ...(o.lift.length ? [`${cap(spots(o.lift))} gets a lift this year, so it is a good time to use it more.`] : []),
+    [o.lift.length ? `${cap(spots(o.lift))} gets the year’s best luck, so use it more.` : '', ...visitLines(o.visits, 'This year')].filter(Boolean).join(' '),
   ],
   monthPlain: (o) => [
     `From ${fullDate(SOLAR_MONTH_START[o.start])}, this month’s touchiest spot is the ${P[o.five]}, and the ${P[o.two]} is low on energy. Monthly effects are light compared with the year’s.`,
     o.overlap.length ? `They land on this year’s touchy spots in ${spots(o.overlap)}, so take extra care to keep things calm there.` : 'They do not land on this year’s touchy spots, so this is an easy month for the home.',
+    [o.lift.length ? `${cap(spots(o.lift))} gets the month’s best luck.` : '', ...visitLines(o.visits, 'This month')].filter(Boolean).join(' '),
   ],
+
+  now: {
+    title: (name) => `${name}: where to sleep, work and leave alone`,
+    sleep: (o) => {
+      if (o.careful.sleep)
+        return `Sleep in the ${P[o.sleep]} of the home in most years. This year it is the part to leave alone, so ${o.sleepAlt ? `sleep in the ${P[o.sleepAlt]} if you can` : 'keep the room calm'}.`
+      return `Sleep in the ${P[o.sleep]} of the home${o.sleepAlt ? `, or in the ${P[o.sleepAlt]} if you use the ${P[o.sleep]} for work` : ''}.`
+    },
+    work: (o) => `Work in the ${P[o.work]}, or keep it for the front door or a busy room.${o.careful.work ? ' Use it, but do no drilling or building there.' : ''}`,
+    leave: (o, year) =>
+      `Until 4 February ${year + 1}, leave the ${P[o.leave]} alone: no drilling, building or loud work.${o.noBuilding.length ? ` Start no building work in ${spots(o.noBuilding)} either.` : ''}`,
+    note: 'These are parts of the home, seen from its middle. Which way to face at the desk or point your head in bed is a separate question: use your own good directions for that.',
+  },
 
   natal: {
     title: (name) => `${name}: the natal chart`,
@@ -161,28 +193,34 @@ export const EN: FlyingStarsWords = {
     voidLine: (c) =>
       `The facing is on the line between ${c.facing.zh} and ${c.leansTo.zh} (${c.voidLine === 'major' ? '大空亡, between two palaces' : '小空亡, between two mountains of one palace'}). Teachers read this as mixed, unsettled qi. Check the compass again from a few spots; if it really sits on the line, read both charts and favour the quieter one.`,
     forms: (forms) => (forms.length ? `Formations: ${forms.map((f) => `${FORMATION_TEXT[f].zh} (${FORMATION_TEXT[f].en})`).join(', ')}.` : 'No special formation, so read the sectors one by one.'),
-    formLine: (f) => `${FORMATION_TEXT[f].zh}: ${FORMATION_TEXT[f].text}`,
+    formLine: (f, past) =>
+      `${FORMATION_TEXT[f].zh}: ${past ? `This pattern belonged to Period ${past.period} (${past.from} to ${past.to}), which is over, so it counts for much less now. In its time: ` : ''}${FORMATION_TEXT[f].text}`,
     plain: (o) =>
       [
         `${o.name} faces ${P[o.facing]}.`,
         o.voidLine ? 'Its front sits right on a boundary line, so check the compass again from a few spots.' : '',
-        o.tone === 'favourable' ? 'Overall it is a supportive home.' : o.tone === 'challenging' ? 'Its layout has some weak spots, but simple changes help.' : 'It is an ordinary, workable home, so the room-by-room notes matter most.',
+        o.mood === 'favourable' ? 'Overall it is a supportive home.' : '',
+        o.mood === 'split' ? 'Its layout is mostly strong, with one thing to watch.' : '',
+        o.mood === 'challenging' ? 'Its layout has some weak spots, but simple changes help.' : '',
+        o.mood === 'mixed' ? 'It is an ordinary, workable home, so the room-by-room notes matter most.' : '',
       ].filter(Boolean).join(' '),
   },
   rooms: {
     title: (name) => `${name}: room by room`,
     intro:
-      'Each sector carries three stars: the base (運星) shows the period, the mountain star (山星) rules people, health and relationships, and the facing star (向星) rules money and activity. A star in season helps; one out of season shows the risks. Rooms are read from the centre of the home, on a compass grid.',
+      'The chart belongs to the building and does not change, but how strong each star is follows the 20-year period running now. Each sector carries three stars: the base (運星) shows the period, the mountain star (山星) rules people, health and relationships, and the facing star (向星) rules money and activity. A star in season helps; one out of season shows the risks. Rooms are read from the centre of the home, on a compass grid.',
     plainTitle: (name) => `${name}: room by room`,
   },
   layout: {
     title: (name) => `${name}: how to use the rooms`,
     plainTitle: (name) => `${name}: how to use the rooms`,
     money: (period, at) =>
-      `Money and activity: the period's facing star ${period} sits in the ${list(at.map((p) => P[p])) || 'centre'}. ${at.length ? 'A door, a busy living room, a desk or anything that moves (people walking through, a fan, running water) there wakes it up.' : 'It is locked in the centre, so keep the centre open and use the next best sector.'}`,
+      `Money and activity: the facing star of the period now running, ${period}, sits in the ${list(at.map((p) => P[p])) || 'centre'}. ${at.length ? 'A door, a busy living room, a desk or anything that moves (people walking through, a fan, running water) there wakes it up.' : 'It is locked in the centre, so keep the centre open and use the next best sector.'}`,
     people: (period, at) =>
-      `Health and relationships: the period's mountain star ${period} sits in the ${list(at.map((p) => P[p])) || 'centre'}. ${at.length ? 'A bedroom there, or something solid and still (a tall cupboard, a wall, a bookcase), supports it.' : 'It is locked in the centre, so use the next best sector for sleep.'}`,
+      `Health and relationships: the mountain star of the period now running, ${period}, sits in the ${list(at.map((p) => P[p])) || 'centre'}. ${at.length ? 'A bedroom there, or something solid and still (a tall cupboard, a wall, a bookcase), supports it.' : 'It is locked in the centre, so use the next best sector for sleep.'}`,
     quiet: (at) => `Keep quiet: ${list(at.map((p) => P[p])) || 'no sector'} ${at.length > 1 ? 'hold' : 'holds'} the natal Five Yellow. Avoid noisy work there and keep it tidy and calm.`,
+    touchy: (at) =>
+      `Use, but gently: the ${list(at.map((p) => P[p]))} ${at.length > 1 ? 'have' : 'has'} a money star in season with a 5 or a sickness star beside it. A desk, a door or a sitting room there is fine; drilling and building are not. Keep something metal there.`,
     overall: (best, weakest) => `Overall the strongest sectors are ${list(best.map((p) => P[p]))}; the weakest are ${list(weakest.map((p) => P[p]))}.`,
     house: (o) =>
       `Eight Mansions check: the house sits in ${P[o.sitting]}, so it is ${o.houseGroup === 'East' ? 'an' : 'a'} ${o.houseGroup} house (宅卦 ${o.houseGua}). You are ${o.group} group, so it ${o.fits ? 'suits you' : 'is not your group; it still works, but lean on your good directions inside it'}. Its back is your ${mz(o.back)} side and its front your ${mz(o.front)} side.`,
@@ -190,7 +228,8 @@ export const EN: FlyingStarsWords = {
       `Rooms that suit both your Gua and the stars: for sleep, ${list(bed.map((p) => P[p])) || 'none fully, so pick the best mountain star and point the bed head to your 天醫'}; for work, ${list(desk.map((p) => P[p])) || 'none fully, so pick the best facing star and face your 生氣'}.`,
     plain: (o) => [
       [
-        o.money.length ? `For money and activity, keep ${spots(o.money)} busy: a door, a desk or people passing through all help.` : 'The best money luck sits in the middle of the home, so keep the middle open and work in the next best spot.',
+        o.money.length ? `For money and activity, keep ${spots(o.money)} busy: a door, a desk or people passing through all help.` : o.touchy.length ? '' : 'The best money luck sits in the middle of the home, so keep the middle open and work in the next best spot.',
+        o.touchy.length ? `${cap(spots(o.touchy))} ${uniq(o.touchy).length > 1 ? 'are' : 'is'} good for work and money but touchy: a desk or a door there is fine, drilling and building are not, and something metal helps.` : '',
         o.desk.length ? `For you personally, ${spots(o.desk)} ${bestPlace(o.desk)} to work.` : '',
       ].filter(Boolean).join(' '),
       [
@@ -206,7 +245,7 @@ export const EN: FlyingStarsWords = {
   year: {
     title: (name, year) => `${name}: this year (from 4 February ${year})`,
     intro:
-      'The yearly stars visit each sector and change what it brings for the year. Do not start renovation in the sectors of the Five Yellow, the Year Breaker or the Three Killings, and at work do not face the Grand Duke (sit with it behind you) and do not sit with your back to the Three Killings (face them instead).',
+      'The yearly stars visit each sector and change what it brings for the year. Do not start renovation in the sectors of the Five Yellow, the Grand Duke, the Year Breaker or the Three Killings, and at work do not face the Grand Duke (sit with it behind you) and do not sit with your back to the Three Killings (face them instead).',
     plainTitle: (name) => `${name}: this year`,
   },
   month: {
@@ -218,11 +257,11 @@ export const EN: FlyingStarsWords = {
   next: {
     title: (name, year) => `${name}: next year (from 4 February ${year})`,
     p: (o) =>
-      `In the home that means the Five Yellow moves to the ${P[o.five]} sector (natal stars ${o.m5} and ${o.f5}) and the Sickness Star to the ${P[o.two]} (natal ${o.m2} and ${o.f2}). Plan any building work for sectors clear of both, and of the ${P[o.sanSha]} (三煞).`,
+      `In the home that means the Five Yellow moves to the ${P[o.five]} sector (natal stars ${o.m5} and ${o.f5}) and the Sickness Star to the ${P[o.two]} (natal ${o.m2} and ${o.f2}). Plan any building work for sectors clear of both${o.avoid.length ? `, and of ${spots(o.avoid)} (太歲, 歲破 and 三煞)` : ''}.`,
     plainTitle: (name) => `${name}: next year`,
     plain: (o) => [
       `From 4 February ${o.year}, the heaviest bad luck moves to the ${P[o.five]} of the home, and a low-energy influence to the ${P[o.two]}.`,
-      `Plan any building work for other parts of the home${o.sanShaCovered ? '' : `, and away from the ${P[o.sanSha]} too`}.`,
+      `Plan any building work for other parts of the home${o.avoid.length ? `, and away from ${spots(o.avoid)} too` : ''}.`,
     ],
   },
   none: {

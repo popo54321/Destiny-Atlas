@@ -13,6 +13,8 @@ export interface Person {
   updated: string
   /** Locked people cannot be edited or removed until unlocked. */
   locked?: boolean
+  /** The person said the details are right as they stand, though they equal the example the form opens with. */
+  confirmed?: boolean
 }
 
 export interface PeopleState {
@@ -88,6 +90,22 @@ export function personLabel(p: Person, i?: number, lang: Lang = 'en'): string {
   return p.form.name.trim() || (lang === 'th' ? (n ? `คนที่${n}` : 'ไม่มีชื่อ') : `Person${n}`)
 }
 
+/**
+ * True while nobody has filled this person in: the form still holds the example it opens with
+ * (a man born on 1 January 1990 at noon in Bangkok). Such a person is not read as real (ROADMAP J22).
+ */
+export function isUnfilled(p: Person): boolean {
+  const f = p.form
+  const d = DEFAULT_FORM
+  return !p.confirmed && !f.name.trim() && f.date === d.date && f.time === d.time && !f.timeUnknown && f.gender === d.gender && f.place?.name === d.place?.name
+}
+
+/** "Yes, these are the right details", for the few whose birth really equals the example. */
+export function confirmPerson(id: string): void {
+  const s = load()
+  save({ ...s, people: s.people.map((p) => (p.id === id ? { ...p, confirmed: true } : p)) })
+}
+
 export function updatePerson(id: string, form: FormState): void {
   const s = load()
   if (s.people.find((p) => p.id === id)?.locked) return
@@ -140,7 +158,7 @@ export function importPeople(text: string, mode: 'merge' | 'replace' = 'merge'):
   if (!data || data.kind !== FILE_KIND || !Array.isArray(data.people)) throw new Error(tr({ en: 'This is not a people file from this app.', th: 'ไฟล์นี้ไม่ใช่ไฟล์รายชื่อจากแอปนี้' }))
   const incoming: Person[] = data.people
     .filter((p: Person) => p && p.form && typeof p.form.date === 'string')
-    .map((p: Person) => ({ id: typeof p.id === 'string' ? p.id : newId(), form: normaliseForm(p.form), updated: p.updated ?? now(), ...(p.locked ? { locked: true } : {}) }))
+    .map((p: Person) => ({ id: typeof p.id === 'string' ? p.id : newId(), form: normaliseForm(p.form), updated: p.updated ?? now(), ...(p.locked ? { locked: true } : {}), ...(p.confirmed ? { confirmed: true } : {}) }))
   if (!incoming.length) throw new Error(tr({ en: 'The file has no people in it.', th: 'ในไฟล์ไม่มีรายชื่อใครเลย' }))
   const s = load()
   if (mode === 'replace') {

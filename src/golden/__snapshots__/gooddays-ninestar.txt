@@ -1,8 +1,9 @@
 
 ==================== any, en, daytime only true ====================
 
-2027-01-01 wd5: Fair score -1.5 (agree 0, against 0)
-  [ninestar] Fair -1.5
+2027-01-01 wd5: Fair score 0.5 (agree 0, against 0)
+  [ninestar] Fair 0.5
+    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + The day star 八白土星 supports your main star 六白金星.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 仏滅 Buddha’s death.
@@ -56,8 +57,8 @@
     23:00-00:00 poor 子の刻 (Rat hour), on to 01:00 | 赤口: unlucky outside noon | An unlucky window: put off celebrations and new starts.
 2027-01-04 wd1: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 二黒土星 supports your main star 六白金星.
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 先勝: before noon is lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 先勝: before noon is lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -150,8 +151,8 @@
     23:00-00:00 poor 子の刻 (Rat hour), on to 01:00 | 赤口: unlucky outside noon | An unlucky window: put off celebrations and new starts.
 2027-01-09 wd6: Good score 4 (agree 1, against 0)
   [ninestar] Good 4 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 七赤金星 is the same element as your main star.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 先勝: before noon is lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -172,8 +173,8 @@
     23:00-00:00 fair 子の刻 (Rat hour), on to 01:00 | 先勝: evening, after the bad stretch | In between: everyday matters are fine; save big starts for a lucky window.
 2027-01-10 wd0: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 八白土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -284,8 +285,8 @@
     23:00-00:00 fair 子の刻 (Rat hour), on to 01:00 | 先勝: evening, after the bad stretch | In between: everyday matters are fine; save big starts for a lucky window.
 2027-01-16 wd6: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 五黄土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -302,8 +303,8 @@
     23:00-00:00 good 子の刻 (Rat hour), on to 01:00 | 友引: evening and night are lucky | A lucky window: good for weddings, openings, moving and other starts.
 2027-01-17 wd0: Fair score 1 (agree 0, against 0)
   [ninestar] Fair 1 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     + The day star 六白金星 is the same element as your main star.
+    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先負 Lose first.
     00:00-01:00 poor 子の刻 (Rat hour), from 23:00 the night before | 先負: before noon is unlucky | An unlucky window: put off celebrations and new starts.
     01:00-03:00 poor 丑の刻 (Ox hour) | 先負: before noon is unlucky | An unlucky window: put off celebrations and new starts.
@@ -376,8 +377,8 @@
     23:00-00:00 poor 子の刻 (Rat hour), on to 01:00 | 赤口: unlucky outside noon | An unlucky window: put off celebrations and new starts.
 2027-01-21 wd4: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 先勝: before noon is lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -398,8 +399,8 @@
     23:00-00:00 fair 子の刻 (Rat hour), on to 01:00 | 先勝: evening, after the bad stretch | In between: everyday matters are fine; save big starts for a lucky window.
 2027-01-22 wd5: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 二黒土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -510,8 +511,8 @@
     23:00-00:00 fair 子の刻 (Rat hour), on to 01:00 | 先勝: evening, after the bad stretch | In between: everyday matters are fine; save big starts for a lucky window.
 2027-01-28 wd4: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 八白土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -528,6 +529,7 @@
     23:00-00:00 good 子の刻 (Rat hour), on to 01:00 | 友引: evening and night are lucky | A lucky window: good for weddings, openings, moving and other starts.
 2027-01-29 wd5: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
+    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
@@ -599,6 +601,7 @@
 2027-01-05 Fair 1
 2027-01-15 Fair 1
 2027-01-17 Fair 1
+2027-01-01 Fair 0.5
 2027-01-08 Fair 0
 2027-01-23 Fair 0
 2027-01-26 Fair 0
@@ -607,13 +610,13 @@
 2027-01-12 Fair -1
 2027-01-14 Fair -1
 2027-01-24 Fair -1
-2027-01-01 Fair -1.5
 2027-01-07 Fair -1.5
 
 ==================== any, en, daytime only false ====================
 
-2027-01-01 wd5: Fair score -1.5 (agree 0, against 0)
-  [ninestar] Fair -1.5
+2027-01-01 wd5: Fair score 0.5 (agree 0, against 0)
+  [ninestar] Fair 0.5
+    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + The day star 八白土星 supports your main star 六白金星.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 仏滅 Buddha’s death.
@@ -667,8 +670,8 @@
     23:00-00:00 poor 子の刻 (Rat hour), on to 01:00 | 赤口: unlucky outside noon | An unlucky window: put off celebrations and new starts.
 2027-01-04 wd1: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 二黒土星 supports your main star 六白金星.
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 先勝: before noon is lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 先勝: before noon is lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -761,8 +764,8 @@
     23:00-00:00 poor 子の刻 (Rat hour), on to 01:00 | 赤口: unlucky outside noon | An unlucky window: put off celebrations and new starts.
 2027-01-09 wd6: Good score 4 (agree 1, against 0)
   [ninestar] Good 4 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 七赤金星 is the same element as your main star.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 先勝: before noon is lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -783,8 +786,8 @@
     23:00-00:00 fair 子の刻 (Rat hour), on to 01:00 | 先勝: evening, after the bad stretch | In between: everyday matters are fine; save big starts for a lucky window.
 2027-01-10 wd0: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 八白土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -895,8 +898,8 @@
     23:00-00:00 fair 子の刻 (Rat hour), on to 01:00 | 先勝: evening, after the bad stretch | In between: everyday matters are fine; save big starts for a lucky window.
 2027-01-16 wd6: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 五黄土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -913,8 +916,8 @@
     23:00-00:00 good 子の刻 (Rat hour), on to 01:00 | 友引: evening and night are lucky | A lucky window: good for weddings, openings, moving and other starts.
 2027-01-17 wd0: Fair score 1 (agree 0, against 0)
   [ninestar] Fair 1 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     + The day star 六白金星 is the same element as your main star.
+    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先負 Lose first.
     00:00-01:00 poor 子の刻 (Rat hour), from 23:00 the night before | 先負: before noon is unlucky | An unlucky window: put off celebrations and new starts.
     01:00-03:00 poor 丑の刻 (Ox hour) | 先負: before noon is unlucky | An unlucky window: put off celebrations and new starts.
@@ -987,8 +990,8 @@
     23:00-00:00 poor 子の刻 (Rat hour), on to 01:00 | 赤口: unlucky outside noon | An unlucky window: put off celebrations and new starts.
 2027-01-21 wd4: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 先勝: before noon is lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -1009,8 +1012,8 @@
     23:00-00:00 fair 子の刻 (Rat hour), on to 01:00 | 先勝: evening, after the bad stretch | In between: everyday matters are fine; save big starts for a lucky window.
 2027-01-22 wd5: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 二黒土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -1121,8 +1124,8 @@
     23:00-00:00 fair 子の刻 (Rat hour), on to 01:00 | 先勝: evening, after the bad stretch | In between: everyday matters are fine; save big starts for a lucky window.
 2027-01-28 wd4: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 八白土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     00:00-01:00 good 子の刻 (Rat hour), from 23:00 the night before | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
     01:00-03:00 good 丑の刻 (Ox hour) | 友引: night and morning are lucky | A lucky window: good for weddings, openings, moving and other starts.
@@ -1139,6 +1142,7 @@
     23:00-00:00 good 子の刻 (Rat hour), on to 01:00 | 友引: evening and night are lucky | A lucky window: good for weddings, openings, moving and other starts.
 2027-01-29 wd5: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
+    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
@@ -1210,6 +1214,7 @@
 2027-01-05 Fair 1
 2027-01-15 Fair 1
 2027-01-17 Fair 1
+2027-01-01 Fair 0.5
 2027-01-08 Fair 0
 2027-01-23 Fair 0
 2027-01-26 Fair 0
@@ -1218,13 +1223,13 @@
 2027-01-12 Fair -1
 2027-01-14 Fair -1
 2027-01-24 Fair -1
-2027-01-01 Fair -1.5
 2027-01-07 Fair -1.5
 
 ==================== any, th, daytime only true ====================
 
-2027-01-01 wd5: Fair score -1.5 (agree 0, against 0)
-  [ninestar] Fair -1.5
+2027-01-01 wd5: Fair score 0.5 (agree 0, against 0)
+  [ninestar] Fair 0.5
+    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 仏滅 (วันพระพุทธเจ้าดับ): วันที่โชคร้ายที่สุดในหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 仏滅 (วันพระพุทธเจ้าดับ) ตามธรรมเนียม
@@ -1278,8 +1283,8 @@
     23:00-00:00 poor 子の刻 (ยามชวด) ถึง 01:00 | 赤口: ไม่ดี นอกจากช่วงเที่ยง | ช่วงไม่ดี: เลื่อนงานฉลองและการเริ่มเรื่องใหม่ไปก่อน
 2027-01-04 wd1: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     00:00-01:00 good 子の刻 (ยามชวด) เริ่ม 23:00 ของคืนก่อน | 先勝: ก่อนเที่ยงเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
     01:00-03:00 good 丑の刻 (ยามฉลู) | 先勝: ก่อนเที่ยงเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
@@ -1372,8 +1377,8 @@
     23:00-00:00 poor 子の刻 (ยามชวด) ถึง 01:00 | 赤口: ไม่ดี นอกจากช่วงเที่ยง | ช่วงไม่ดี: เลื่อนงานฉลองและการเริ่มเรื่องใหม่ไปก่อน
 2027-01-09 wd6: Good score 4 (agree 1, against 0)
   [ninestar] Good 4 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     00:00-01:00 good 子の刻 (ยามชวด) เริ่ม 23:00 ของคืนก่อน | 先勝: ก่อนเที่ยงเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
@@ -1394,8 +1399,8 @@
     23:00-00:00 fair 子の刻 (ยามชวด) ถึง 01:00 | 先勝: ช่วงเย็น พ้นช่วงร้ายแล้ว | ช่วงกลาง ๆ: ธุระประจำวันทำได้ เรื่องใหญ่รอช่วงดี
 2027-01-10 wd0: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
-    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 友引 (ดึงเพื่อน) ตามธรรมเนียม
     00:00-01:00 good 子の刻 (ยามชวด) เริ่ม 23:00 ของคืนก่อน | 友引: กลางคืนและช่วงเช้าเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
     01:00-03:00 good 丑の刻 (ยามฉลู) | 友引: กลางคืนและช่วงเช้าเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
@@ -1506,8 +1511,8 @@
     23:00-00:00 fair 子の刻 (ยามชวด) ถึง 01:00 | 先勝: ช่วงเย็น พ้นช่วงร้ายแล้ว | ช่วงกลาง ๆ: ธุระประจำวันทำได้ เรื่องใหญ่รอช่วงดี
 2027-01-16 wd6: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
-    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     + ดาวประจำวัน 五黄土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 友引 (ดึงเพื่อน) ตามธรรมเนียม
     00:00-01:00 good 子の刻 (ยามชวด) เริ่ม 23:00 ของคืนก่อน | 友引: กลางคืนและช่วงเช้าเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
     01:00-03:00 good 丑の刻 (ยามฉลู) | 友引: กลางคืนและช่วงเช้าเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
@@ -1524,8 +1529,8 @@
     23:00-00:00 good 子の刻 (ยามชวด) ถึง 01:00 | 友引: ช่วงเย็นและกลางคืนเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
 2027-01-17 wd0: Fair score 1 (agree 0, against 0)
   [ninestar] Fair 1 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
-    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
+    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先負 (แพ้ก่อน) ตามธรรมเนียม
     00:00-01:00 poor 子の刻 (ยามชวด) เริ่ม 23:00 ของคืนก่อน | 先負: ก่อนเที่ยงไม่ดี | ช่วงไม่ดี: เลื่อนงานฉลองและการเริ่มเรื่องใหม่ไปก่อน
     01:00-03:00 poor 丑の刻 (ยามฉลู) | 先負: ก่อนเที่ยงไม่ดี | ช่วงไม่ดี: เลื่อนงานฉลองและการเริ่มเรื่องใหม่ไปก่อน
@@ -1598,8 +1603,8 @@
     23:00-00:00 poor 子の刻 (ยามชวด) ถึง 01:00 | 赤口: ไม่ดี นอกจากช่วงเที่ยง | ช่วงไม่ดี: เลื่อนงานฉลองและการเริ่มเรื่องใหม่ไปก่อน
 2027-01-21 wd4: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     00:00-01:00 good 子の刻 (ยามชวด) เริ่ม 23:00 ของคืนก่อน | 先勝: ก่อนเที่ยงเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
@@ -1620,8 +1625,8 @@
     23:00-00:00 fair 子の刻 (ยามชวด) ถึง 01:00 | 先勝: ช่วงเย็น พ้นช่วงร้ายแล้ว | ช่วงกลาง ๆ: ธุระประจำวันทำได้ เรื่องใหญ่รอช่วงดี
 2027-01-22 wd5: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
-    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 友引 (ดึงเพื่อน) ตามธรรมเนียม
     00:00-01:00 good 子の刻 (ยามชวด) เริ่ม 23:00 ของคืนก่อน | 友引: กลางคืนและช่วงเช้าเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
     01:00-03:00 good 丑の刻 (ยามฉลู) | 友引: กลางคืนและช่วงเช้าเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
@@ -1732,8 +1737,8 @@
     23:00-00:00 fair 子の刻 (ยามชวด) ถึง 01:00 | 先勝: ช่วงเย็น พ้นช่วงร้ายแล้ว | ช่วงกลาง ๆ: ธุระประจำวันทำได้ เรื่องใหญ่รอช่วงดี
 2027-01-28 wd4: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
-    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 友引 (ดึงเพื่อน) ตามธรรมเนียม
     00:00-01:00 good 子の刻 (ยามชวด) เริ่ม 23:00 ของคืนก่อน | 友引: กลางคืนและช่วงเช้าเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
     01:00-03:00 good 丑の刻 (ยามฉลู) | 友引: กลางคืนและช่วงเช้าเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
@@ -1750,6 +1755,7 @@
     23:00-00:00 good 子の刻 (ยามชวด) ถึง 01:00 | 友引: ช่วงเย็นและกลางคืนเป็นช่วงดี | ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ
 2027-01-29 wd5: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
+    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
@@ -1821,6 +1827,7 @@
 2027-01-05 Fair 1
 2027-01-15 Fair 1
 2027-01-17 Fair 1
+2027-01-01 Fair 0.5
 2027-01-08 Fair 0
 2027-01-23 Fair 0
 2027-01-26 Fair 0
@@ -1829,7 +1836,6 @@
 2027-01-12 Fair -1
 2027-01-14 Fair -1
 2027-01-24 Fair -1
-2027-01-01 Fair -1.5
 2027-01-07 Fair -1.5
 
 ==================== wedding, en, daytime only true ====================
@@ -1838,6 +1844,7 @@
   [ninestar] Avoid -99
     + The day star 八白土星 supports your main star 六白金星.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 仏滅 Buddha’s death.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-02 wd6: Fair score 1 (agree 0, against 0)
@@ -1854,8 +1861,8 @@
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-04 wd1: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 二黒土星 supports your main star 六白金星.
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
 2027-01-05 wd2: Fair score 2 (agree 0, against 0)
@@ -1883,8 +1890,8 @@
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-09 wd6: Good score 4 (agree 1, against 0)
   [ninestar] Good 4 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 七赤金星 is the same element as your main star.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
@@ -1933,8 +1940,8 @@
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-17 wd0: Fair score 1 (agree 0, against 0)
   [ninestar] Fair 1 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     + The day star 六白金星 is the same element as your main star.
+    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先負 Lose first.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-18 wd1: Avoid score -99 (agree 0, against 1)
@@ -1957,8 +1964,8 @@
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-21 wd4: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
@@ -2009,6 +2016,7 @@
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
+    ! 鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先負 Lose first.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
@@ -2050,6 +2058,7 @@
   [ninestar] Avoid -99
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 仏滅 (วันพระพุทธเจ้าดับ): วันที่โชคร้ายที่สุดในหกวัน ไม่จัดงานแต่งและงานหมั้น
+    ! 鬼宿日: ดีเกือบทุกเรื่อง แต่หลายคนเลี่ยงงานแต่งและงานหมั้นในวันนี้
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 仏滅 (วันพระพุทธเจ้าดับ) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-02 wd6: Fair score 1 (agree 0, against 0)
@@ -2066,8 +2075,8 @@
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-04 wd1: Fair score 2.5 (agree 0, against 0)
   [ninestar] Fair 2.5 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
 2027-01-05 wd2: Fair score 2 (agree 0, against 0)
@@ -2095,8 +2104,8 @@
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-09 wd6: Good score 4 (agree 1, against 0)
   [ninestar] Good 4 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
@@ -2145,8 +2154,8 @@
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-17 wd0: Fair score 1 (agree 0, against 0)
   [ninestar] Fair 1 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
-    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
+    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先負 (แพ้ก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-18 wd1: Avoid score -99 (agree 0, against 1)
@@ -2169,8 +2178,8 @@
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-21 wd4: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
@@ -2221,6 +2230,7 @@
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
+    ! 鬼宿日: ดีเกือบทุกเรื่อง แต่หลายคนเลี่ยงงานแต่งและงานหมั้นในวันนี้
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先負 (แพ้ก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
@@ -2258,9 +2268,11 @@
 
 ==================== move, en, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -3.5 (agree 0, against 1)
-  [ninestar] Avoid -3.5
+2027-01-01 wd5: Fair score -0.5 (agree 0, against 0)
+  [ninestar] Fair -0.5
+    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + The day star 八白土星 supports your main star 六白金星.
+    + 十二直 定 Settle: The old almanac calls this a good day to move house.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 仏滅 Buddha’s death.
@@ -2268,31 +2280,35 @@
 2027-01-02 wd6: Fair score 0 (agree 0, against 0)
   [ninestar] Fair 0 best any time of day (大安 is good all day)
     + 大安 Great peace: the best of the six days, good for everything.
-    ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 大安 Great peace.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-03 wd0: Avoid score -3 (agree 0, against 1)
-  [ninestar] Avoid -3 best only 11:00–13:00 (赤口 is good at noon alone)
-    ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
+2027-01-03 wd0: Avoid score -4 (agree 0, against 1)
+  [ninestar] Avoid -4 best only 11:00–13:00 (赤口 is good at noon alone)
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
+    ! 十二直 破 Break: The old almanac says not to move house today.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 赤口 Red mouth.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-04 wd1: Fair score 0.5 (agree 0, against 0)
-  [ninestar] Fair 0.5 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
+2027-01-04 wd1: Fair score -0.5 (agree 0, against 0)
+  [ninestar] Fair -0.5 best the morning, before noon (先勝: “the early one wins”)
     + The day star 二黒土星 supports your main star 六白金星.
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 十二直 危 Danger: The old almanac says not to move house today.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-05 wd2: Fair score -1 (agree 0, against 0)
-  [ninestar] Fair -1 best morning or evening; avoid 11:00–13:00 (友引)
+2027-01-05 wd2: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2 best morning or evening; avoid 11:00–13:00 (友引)
     + 友引 Pull a friend: good in the morning and evening.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 十二直 危 Danger: The old almanac says not to move house today.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-06 wd3: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
+    + 十二直 成 Complete: The old almanac calls this a good day to move house.
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
@@ -2308,35 +2324,36 @@
 2027-01-08 wd5: Avoid score -2 (agree 0, against 1)
   [ninestar] Avoid -2 best only 11:00–13:00 (赤口 is good at noon alone)
     + The day star 六白金星 is the same element as your main star.
-    ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 赤口 Red mouth.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-09 wd6: Fair score 2 (agree 0, against 0)
   [ninestar] Fair 2 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     + The day star 七赤金星 is the same element as your main star.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
 2027-01-10 wd0: Fair score 0.5 (agree 0, against 0)
   [ninestar] Fair 0.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 八白土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-11 wd1: Avoid score -3 (agree 0, against 1)
   [ninestar] Avoid -3 best the afternoon, from 14:00 (先負: “haste loses”)
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
-    ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先負 Lose first.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-12 wd2: Avoid score -3 (agree 0, against 1)
-  [ninestar] Avoid -3
+2027-01-12 wd2: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 十二直 満 Full: The old almanac calls this a good day to move house.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 仏滅 Buddha’s death.
@@ -2345,14 +2362,16 @@
   [ninestar] Avoid -99 best any time of day (大安 is good all day)
     + 大安 Great peace: the best of the six days, good for everything.
     + The day star 二黒土星 supports your main star 六白金星.
+    + 十二直 平 Level: The old almanac calls this a good day to move house.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 大安 Great peace.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-14 wd4: Avoid score -3 (agree 0, against 1)
-  [ninestar] Avoid -3 best only 11:00–13:00 (赤口 is good at noon alone)
-    ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
+2027-01-14 wd4: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2 best only 11:00–13:00 (赤口 is good at noon alone)
+    + 十二直 定 Settle: The old almanac calls this a good day to move house.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 赤口 Red mouth.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-15 wd5: Avoid score -3 (agree 0, against 1)
@@ -2362,22 +2381,25 @@
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-16 wd6: Fair score 0.5 (agree 0, against 0)
-  [ninestar] Fair 0.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
+2027-01-16 wd6: Fair score -0.5 (agree 0, against 0)
+  [ninestar] Fair -0.5 best morning or evening; avoid 11:00–13:00 (友引)
     + The day star 五黄土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 十二直 破 Break: The old almanac says not to move house today.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-17 wd0: Fair score -1 (agree 0, against 0)
-  [ninestar] Fair -1 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
+2027-01-17 wd0: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2 best the afternoon, from 14:00 (先負: “haste loses”)
     + The day star 六白金星 is the same element as your main star.
+    + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 十二直 危 Danger: The old almanac says not to move house today.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先負 Lose first.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-18 wd1: Avoid score -4 (agree 0, against 1)
-  [ninestar] Avoid -4
+2027-01-18 wd1: Avoid score -3 (agree 0, against 1)
+  [ninestar] Avoid -3
+    + 十二直 成 Complete: The old almanac calls this a good day to move house.
     + The day star 七赤金星 is the same element as your main star.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
@@ -2392,23 +2414,23 @@
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-20 wd3: Avoid score -4 (agree 0, against 1)
   [ninestar] Avoid -4 best only 11:00–13:00 (赤口 is good at noon alone)
+    ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
-    ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 赤口 Red mouth.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-21 wd4: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best the morning, before noon (先勝: “the early one wins”)
-    + 先勝 Win first: good in the morning, poor in the afternoon.
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 先勝 Win first: good in the morning, poor in the afternoon.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
 2027-01-22 wd5: Fair score 0.5 (agree 0, against 0)
   [ninestar] Fair 0.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
     + The day star 二黒土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
@@ -2418,25 +2440,28 @@
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先負 Lose first.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-24 wd0: Avoid score -3 (agree 0, against 1)
-  [ninestar] Avoid -3
+2027-01-24 wd0: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
+    + 十二直 満 Full: The old almanac calls this a good day to move house.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 仏滅 Buddha’s death.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-25 wd1: Fair score 2.5 (agree 0, against 0)
-  [ninestar] Fair 2.5 best any time of day (大安 is good all day)
+2027-01-25 wd1: Good score 3.5 (agree 1, against 0)
+  [ninestar] Good 3.5 best any time of day (大安 is good all day)
     + 大安 Great peace: the best of the six days, good for everything.
     + The day star 五黄土星 supports your main star 六白金星.
+    + 十二直 平 Level: The old almanac calls this a good day to move house.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 大安 Great peace.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-26 wd2: Avoid score -2 (agree 0, against 1)
-  [ninestar] Avoid -2 best only 11:00–13:00 (赤口 is good at noon alone)
+2027-01-26 wd2: Fair score -1 (agree 0, against 0)
+  [ninestar] Fair -1 best only 11:00–13:00 (赤口 is good at noon alone)
+    + 十二直 定 Settle: The old almanac calls this a good day to move house.
     + The day star 六白金星 is the same element as your main star.
-    ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 赤口 Red mouth: unlucky except at noon (11:00–13:00).
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 赤口 Red mouth.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-27 wd3: Avoid score -2 (agree 0, against 1)
@@ -2447,23 +2472,27 @@
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先勝 Win first.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-28 wd4: Fair score 0.5 (agree 0, against 0)
-  [ninestar] Fair 0.5 best morning or evening; avoid 11:00–13:00 (友引)
-    + 友引 Pull a friend: good in the morning and evening.
+2027-01-28 wd4: Fair score -0.5 (agree 0, against 0)
+  [ninestar] Fair -0.5 best morning or evening; avoid 11:00–13:00 (友引)
     + The day star 八白土星 supports your main star 六白金星.
+    + 友引 Pull a friend: good in the morning and evening.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 十二直 破 Break: The old almanac says not to move house today.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 友引 Pull a friend.
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-29 wd5: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
+    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
-    ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
+    ! 十二直 危 Danger: The old almanac says not to move house today.
+    ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 先負 Lose first.
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-30 wd6: Avoid score -5 (agree 0, against 1)
-  [ninestar] Avoid -5
+2027-01-30 wd6: Avoid score -4 (agree 0, against 1)
+  [ninestar] Avoid -4
+    + 十二直 成 Complete: The old almanac calls this a good day to move house.
     ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
     ! No direction is lucky for you in both this year and this month: a move now goes against Nine Star Ki.
     slots note: The day's twelve 刻 (two-hour periods on the modern clock), rated by the traditional good and bad times of 仏滅 Buddha’s death.
@@ -2478,24 +2507,26 @@
 
 ==================== move, en, daytime only true: ranked ====================
 
+2027-01-25 Good 3.5
 2027-01-19 Fair 2.5
-2027-01-25 Fair 2.5
 2027-01-31 Fair 2.5
 2027-01-09 Fair 2
-2027-01-04 Fair 0.5
 2027-01-10 Fair 0.5
-2027-01-16 Fair 0.5
 2027-01-22 Fair 0.5
-2027-01-28 Fair 0.5
 2027-01-02 Fair 0
-2027-01-05 Fair -1
-2027-01-17 Fair -1
+2027-01-01 Fair -0.5
+2027-01-04 Fair -0.5
+2027-01-16 Fair -0.5
+2027-01-28 Fair -0.5
+2027-01-26 Fair -1
 
 ==================== move, th, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -3.5 (agree 0, against 1)
-  [ninestar] Avoid -3.5
+2027-01-01 wd5: Fair score -0.5 (agree 0, against 0)
+  [ninestar] Fair -0.5
+    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 十二直 定 (ลงตัว): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันพระพุทธเจ้าดับ): วันที่โชคร้ายที่สุดในหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 仏滅 (วันพระพุทธเจ้าดับ) ตามธรรมเนียม
@@ -2503,31 +2534,35 @@
 2027-01-02 wd6: Fair score 0 (agree 0, against 0)
   [ninestar] Fair 0 best ได้ทั้งวัน (大安 ดีตลอดวัน)
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในหกวัน ทำได้ทุกเรื่อง
-    ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 大安 (สงบสุขใหญ่) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-03 wd0: Avoid score -3 (agree 0, against 1)
-  [ninestar] Avoid -3 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
-    ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
+2027-01-03 wd0: Avoid score -4 (agree 0, against 1)
+  [ninestar] Avoid -4 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
+    ! 十二直 破 (แตก): ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 赤口 (ปากแดง) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-04 wd1: Fair score 0.5 (agree 0, against 0)
-  [ninestar] Fair 0.5 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
+2027-01-04 wd1: Fair score -0.5 (agree 0, against 0)
+  [ninestar] Fair -0.5 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 十二直 危 (อันตราย): ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-05 wd2: Fair score -1 (agree 0, against 0)
-  [ninestar] Fair -1 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
+2027-01-05 wd2: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
     + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 十二直 危 (อันตราย): ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 友引 (ดึงเพื่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-06 wd3: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
+    + 十二直 成 (สำเร็จ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
@@ -2543,35 +2578,36 @@
 2027-01-08 wd5: Avoid score -2 (agree 0, against 1)
   [ninestar] Avoid -2 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
-    ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 赤口 (ปากแดง) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-09 wd6: Fair score 2 (agree 0, against 0)
   [ninestar] Fair 2 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
 2027-01-10 wd0: Fair score 0.5 (agree 0, against 0)
   [ninestar] Fair 0.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
-    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 友引 (ดึงเพื่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-11 wd1: Avoid score -3 (agree 0, against 1)
   [ninestar] Avoid -3 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
-    ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先負 (แพ้ก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-12 wd2: Avoid score -3 (agree 0, against 1)
-  [ninestar] Avoid -3
+2027-01-12 wd2: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 十二直 満 (เต็ม): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันพระพุทธเจ้าดับ): วันที่โชคร้ายที่สุดในหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 仏滅 (วันพระพุทธเจ้าดับ) ตามธรรมเนียม
@@ -2580,14 +2616,16 @@
   [ninestar] Avoid -99 best ได้ทั้งวัน (大安 ดีตลอดวัน)
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในหกวัน ทำได้ทุกเรื่อง
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 十二直 平 (ราบ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 大安 (สงบสุขใหญ่) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-14 wd4: Avoid score -3 (agree 0, against 1)
-  [ninestar] Avoid -3 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
-    ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
+2027-01-14 wd4: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
+    + 十二直 定 (ลงตัว): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 赤口 (ปากแดง) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-15 wd5: Avoid score -3 (agree 0, against 1)
@@ -2597,22 +2635,25 @@
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-16 wd6: Fair score 0.5 (agree 0, against 0)
-  [ninestar] Fair 0.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
-    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
+2027-01-16 wd6: Fair score -0.5 (agree 0, against 0)
+  [ninestar] Fair -0.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
     + ดาวประจำวัน 五黄土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 十二直 破 (แตก): ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 友引 (ดึงเพื่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-17 wd0: Fair score -1 (agree 0, against 0)
-  [ninestar] Fair -1 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
-    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
+2027-01-17 wd0: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
+    + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 十二直 危 (อันตราย): ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先負 (แพ้ก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-18 wd1: Avoid score -4 (agree 0, against 1)
-  [ninestar] Avoid -4
+2027-01-18 wd1: Avoid score -3 (agree 0, against 1)
+  [ninestar] Avoid -3
+    + 十二直 成 (สำเร็จ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     + ดาวประจำวัน 七赤金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
     ! 仏滅 (วันพระพุทธเจ้าดับ): วันที่โชคร้ายที่สุดในหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
@@ -2627,23 +2668,23 @@
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-20 wd3: Avoid score -4 (agree 0, against 1)
   [ninestar] Avoid -4 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
+    ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
-    ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 赤口 (ปากแดง) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-21 wd4: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best ช่วงเช้าก่อนเที่ยง (先勝 "ใครเร็วคนนั้นชนะ")
-    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 先勝 (ชนะก่อน): ช่วงเช้าดี ช่วงบ่ายไม่ดี
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
 2027-01-22 wd5: Fair score 0.5 (agree 0, against 0)
   [ninestar] Fair 0.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
-    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     + ดาวประจำวัน 二黒土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 友引 (ดึงเพื่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
@@ -2653,25 +2694,28 @@
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先負 (แพ้ก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-24 wd0: Avoid score -3 (agree 0, against 1)
-  [ninestar] Avoid -3
+2027-01-24 wd0: Avoid score -2 (agree 0, against 1)
+  [ninestar] Avoid -2
     + 一粒万倍日 วันเมล็ดเดียวงอกหมื่นเท่า สิ่งที่เริ่มวันนี้จะงอกเงย (หนี้ก็เช่นกัน อย่ากู้ยืม)
+    + 十二直 満 (เต็ม): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันพระพุทธเจ้าดับ): วันที่โชคร้ายที่สุดในหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 仏滅 (วันพระพุทธเจ้าดับ) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
-2027-01-25 wd1: Fair score 2.5 (agree 0, against 0)
-  [ninestar] Fair 2.5 best ได้ทั้งวัน (大安 ดีตลอดวัน)
+2027-01-25 wd1: Good score 3.5 (agree 1, against 0)
+  [ninestar] Good 3.5 best ได้ทั้งวัน (大安 ดีตลอดวัน)
     + 大安 (สงบสุขใหญ่): วันดีที่สุดในหกวัน ทำได้ทุกเรื่อง
     + ดาวประจำวัน 五黄土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 十二直 平 (ราบ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 大安 (สงบสุขใหญ่) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-26 wd2: Avoid score -2 (agree 0, against 1)
-  [ninestar] Avoid -2 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
+2027-01-26 wd2: Fair score -1 (agree 0, against 0)
+  [ninestar] Fair -1 best เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)
+    + 十二直 定 (ลงตัว): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     + ดาวประจำวัน 六白金星 เป็นธาตุเดียวกับดาวประจำตัวของคุณ
-    ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 赤口 (ปากแดง): ไม่ดี ยกเว้นช่วงเที่ยง (11:00–13:00)
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 赤口 (ปากแดง) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 poor, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 poor, 21:00-23:00 poor, 23:00-00:00 poor
 2027-01-27 wd3: Avoid score -2 (agree 0, against 1)
@@ -2682,23 +2726,27 @@
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先勝 (ชนะก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-12:00 good, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 poor, 15:00-17:00 poor, 17:00-18:00 poor, 18:00-19:00 fair, 19:00-21:00 fair, 21:00-23:00 fair, 23:00-00:00 fair
-2027-01-28 wd4: Fair score 0.5 (agree 0, against 0)
-  [ninestar] Fair 0.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
-    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
+2027-01-28 wd4: Fair score -0.5 (agree 0, against 0)
+  [ninestar] Fair -0.5 best ช่วงเช้าหรือเย็น เลี่ยง 11:00–13:00 (友引)
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
+    + 友引 (ดึงเพื่อน): ดีช่วงเช้าและช่วงเย็น
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 十二直 破 (แตก): ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 友引 (ดึงเพื่อน) ตามธรรมเนียม
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 good, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
 2027-01-29 wd5: Avoid score -99 (agree 0, against 1)
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
+    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่ง ๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่ออกดอกออกผล
-    ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
+    ! 十二直 危 (อันตราย): ปฏิทินโบราณว่าวันนี้ไม่ควรย้ายบ้าน
+    ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้จะรู้สึกกดดัน
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 先負 (แพ้ก่อน) ตามธรรมเนียม
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 poor, 09:00-11:00 poor, 11:00-12:00 poor, 12:00-13:00 fair, 13:00-14:00 fair, 14:00-15:00 good, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 good
-2027-01-30 wd6: Avoid score -5 (agree 0, against 1)
-  [ninestar] Avoid -5
+2027-01-30 wd6: Avoid score -4 (agree 0, against 1)
+  [ninestar] Avoid -4
+    + 十二直 成 (สำเร็จ): ปฏิทินโบราณว่าวันนี้ดีสำหรับย้ายบ้าน
     ! 仏滅 (วันพระพุทธเจ้าดับ): วันที่โชคร้ายที่สุดในหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
     ! ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับเก้าดาว
     slots note: 刻 ทั้งสิบสองของวัน (ช่วงละสองชั่วโมงตามนาฬิกา) ให้คะแนนตามช่วงดีร้ายของ 仏滅 (วันพระพุทธเจ้าดับ) ตามธรรมเนียม
@@ -2713,15 +2761,15 @@
 
 ==================== move, th, daytime only true: ranked ====================
 
+2027-01-25 Good 3.5
 2027-01-19 Fair 2.5
-2027-01-25 Fair 2.5
 2027-01-31 Fair 2.5
 2027-01-09 Fair 2
-2027-01-04 Fair 0.5
 2027-01-10 Fair 0.5
-2027-01-16 Fair 0.5
 2027-01-22 Fair 0.5
-2027-01-28 Fair 0.5
 2027-01-02 Fair 0
-2027-01-05 Fair -1
-2027-01-17 Fair -1
+2027-01-01 Fair -0.5
+2027-01-04 Fair -0.5
+2027-01-16 Fair -0.5
+2027-01-28 Fair -0.5
+2027-01-26 Fair -1

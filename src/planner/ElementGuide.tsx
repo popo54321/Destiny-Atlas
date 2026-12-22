@@ -20,8 +20,10 @@ const W = {
   },
   colours: { en: 'Colours to wear', th: 'สีที่ควรใส่' },
   coloursLess: { en: 'Colours', th: 'สี' },
-  directions: { en: 'Direction to face or sit in', th: 'ทิศที่ควรหันหน้าหรือนั่ง' },
-  directionsLess: { en: 'Directions', th: 'ทิศ' },
+  directions: { en: 'Side of town or of a room to use', th: 'ฝั่งของเมืองหรือของห้องที่ควรใช้' },
+  directionsLess: { en: 'Sides to use less', th: 'ฝั่งที่ควรใช้ให้น้อย' },
+  faceToo: (d: Tr): Tr => ({ en: `Good for you to face as well: ${d.en}.`, th: `หันหน้าไปทาง${d.th}ก็ดีกับคุณด้วย` }),
+  faceStill: (d: Tr): Tr => ({ en: `Facing ${d.en} is still good for you: that is about which way you look, not where you are.`, th: `หันหน้าไปทาง${d.th}ยังดีกับคุณ ข้อนี้พูดถึงฝั่งที่อยู่ ส่วนหันหน้าไปทางไหนเป็นอีกเรื่อง` }),
   places: { en: 'Places that suit you', th: 'ที่ที่เหมาะกับคุณ' },
   objects: { en: 'Things to keep near you', th: 'ของที่ควรมีไว้ใกล้ตัว' },
   objectsLess: { en: 'Things', th: 'ของ' },
@@ -29,8 +31,8 @@ const W = {
   work: { en: 'Work that suits you (a modern custom)', th: 'งานที่เหมาะ (ความเชื่อสมัยใหม่)' },
   gua: (n: number): Tr => ({ en: `Your four good directions (Gua number ${n})`, th: `ทิศดีสี่ทิศของคุณ (เลขกัว ${n})` }),
   guaLead: {
-    en: 'From feng shui: face one of these when you work, sleep with your head towards one, or set your desk so you look that way.',
-    th: 'จากฮวงจุ้ย หันหน้าไปทางทิศเหล่านี้ตอนทำงาน นอนหันหัวไปทางนั้น หรือจัดโต๊ะให้มองไปทางนั้น',
+    en: 'Let these decide which way you face. From feng shui: face one of these when you work, sleep with your head towards one, or set your desk so you look that way. The sides above are only about where to go or which part of a room to use.',
+    th: 'จะหันไปทางไหนให้ใช้ทิศชุดนี้ จากฮวงจุ้ย ส่วนฝั่งที่บอกไว้ข้างบนใช้เลือกว่าจะไปที่ไหนหรือใช้ส่วนไหนของห้อง หันหน้าไปทางทิศเหล่านี้ตอนทำงาน นอนหันหัวไปทางนั้น หรือจัดโต๊ะให้มองไปทางนั้น',
   },
   guaRow: (dir: Tr, use: Tr): Tr => ({ en: `${dir.en}: for ${use.en}`, th: `ทิศ${dir.th}: เรื่อง${use.th}` }),
   note: {
@@ -52,7 +54,7 @@ function Swatches({ u, lang }: { u: ElementUse; lang: Lang }) {
   )
 }
 
-function Helps({ u, head, lang }: { u: ElementUse; head: Tr; lang: Lang }) {
+function Helps({ u, face, head, lang }: { u: ElementUse; face: Tr | null; head: Tr; lang: Lang }) {
   return (
     <div className="el-block helps">
       <h4>{tr(head, lang)}</h4>
@@ -60,7 +62,10 @@ function Helps({ u, head, lang }: { u: ElementUse; head: Tr; lang: Lang }) {
         <dt>{tr(W.colours, lang)}</dt>
         <dd><Swatches u={u} lang={lang} /></dd>
         <dt>{tr(W.directions, lang)}</dt>
-        <dd>{tr(u.directions, lang)}</dd>
+        <dd>
+          {tr(u.directions, lang)}
+          {face && <span className="small muted"> {tr(W.faceToo(face), lang)}</span>}
+        </dd>
         <dt>{tr(W.places, lang)}</dt>
         <dd>{tr(u.places, lang)}</dd>
         <dt>{tr(W.objects, lang)}</dt>
@@ -83,9 +88,11 @@ export function ElementGuideCard({ person, lang }: { person: GdPerson; lang: Lan
       </h3>
       <p className="luck-lead">{tr(W.lead(g.dayMaster.name, g.helps.map((h) => h.name)), lang)}</p>
       {g.helps.map((u, i) => (
-        <Helps key={u.element} u={u} head={i === 0 ? W.first(u.name) : W.second(u.name)} lang={lang} />
+        <Helps key={u.element} u={u} face={g.faceToo(u)} head={i === 0 ? W.first(u.name) : W.second(u.name)} lang={lang} />
       ))}
-      {g.less.map((u) => (
+      {g.less.map((u) => {
+        const still = g.faceToo(u)
+        return (
         <div key={u.element} className="el-block less">
           <h4>{tr(W.less(u.name), lang)}</h4>
           <p className="small">{tr(W.lessLead, lang)}</p>
@@ -93,12 +100,16 @@ export function ElementGuideCard({ person, lang }: { person: GdPerson; lang: Lan
             <dt>{tr(W.coloursLess, lang)}</dt>
             <dd><Swatches u={u} lang={lang} /></dd>
             <dt>{tr(W.directionsLess, lang)}</dt>
-            <dd>{tr(u.directions, lang)}</dd>
+            <dd>
+              {tr(u.directions, lang)}
+              {still && <span className="small muted"> {tr(W.faceStill(still), lang)}</span>}
+            </dd>
             <dt>{tr(W.objectsLess, lang)}</dt>
             <dd>{tr(u.objects, lang)}</dd>
           </dl>
         </div>
-      ))}
+      )
+      })}
       {g.gua && (
         <div className="el-block">
           <h4>{tr(W.gua(g.gua.number), lang)}</h4>

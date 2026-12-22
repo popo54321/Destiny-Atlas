@@ -68,22 +68,27 @@ export const EN: WesternWords = {
   plainLink: PLAIN_LINK,
   plainForce: PLAIN_FORCE,
 
-  headline: (o) => `${list([`Sun in ${o.sun}`, `Moon in ${o.moon}`, ...(o.asc ? [`${o.asc} rising`] : [])])}. Strongest element: ${o.element}.`,
+  headline: (o) => `${list([`Sun in ${o.sun}`, `Moon in ${o.moon.join(' or ')}`, ...(o.asc ? [`${o.asc} rising`] : [])])}. Strongest element: ${o.element}.`,
   plainHeadline: (o) =>
-    `You are ${kw(o.sun)} at heart (your star sign is ${o.sun}), and to feel at ease ${PLAIN_MOON_NEED[o.moon]}. You have a strong streak of ${PLAIN_ELEMENT[o.element].streak}.`,
+    `You are ${kw(o.sun)} at heart (your star sign is ${o.sun}), ${o.moon.length === 1 ? `and to feel at ease ${PLAIN_MOON_NEED[o.moon[0]]}` : 'and your birth time would show what helps you feel at ease'}. You have a strong streak of ${PLAIN_ELEMENT[o.element].streak}.`,
   core: {
     title: 'Your Big Three',
     native: '☉ ☽ ↑',
-    sun: (s, house) =>
-      `Sun in ${s}. ${SIGN_TEXT[s].profile} Your gifts are ${SIGN_TEXT[s].gift}; watch for ${SIGN_TEXT[s].shadow}.${house ? ` With the Sun in the ${ordinal(house)} house, you find yourself through ${HOUSE_TEXT[house - 1]}.` : ''}`,
-    moon: (s, timeKnown) =>
-      `Moon in ${s}. Emotionally you are ${kw(s)}. You feel safe through ${SIGN_TEXT[s].gift}, and under stress you may slip into ${SIGN_TEXT[s].shadow}.${!timeKnown ? ' The Moon moves about 13° a day, so without a birth time its sign may be uncertain near a sign boundary.' : ''}`,
+    sun: (s, house, d) =>
+      `Sun in ${s}. ${SIGN_TEXT[s].profile}${d ? ` The Sun is ${DIGNITY_TEXT[d]}.` : ''} Your gifts are ${SIGN_TEXT[s].gift}; watch for ${SIGN_TEXT[s].shadow}.${house ? ` With the Sun in the ${ordinal(house)} house, you find yourself through ${HOUSE_TEXT[house - 1]}.` : ''}`,
+    moon: ([s, other], timeKnown, d) =>
+      other
+        ? `The Moon left ${s} and entered ${other} on the day you were born, so only your birth time can settle its sign. In ${s} you would be ${kw(s)} emotionally; in ${other}, ${kw(other)}. Its links to the other planets are left out.`
+        : `Moon in ${s}. Emotionally you are ${kw(s)}.${d ? ` The Moon is ${DIGNITY_TEXT[d]}.` : ''} You feel safe through ${SIGN_TEXT[s].gift}, and under stress you may slip into ${SIGN_TEXT[s].shadow}.${!timeKnown ? ` The Moon was in ${s} all that day, so its sign holds without a birth time. Its exact degree does not, so its links to the other planets are left out.` : ''}`,
     asc: (asc, ruler) => `${asc.sign} rising (${fmtDeg(asc)}). People first meet you as ${kw(asc.sign)}. Your chart ruler is ${ruler}, so its placement colours your whole life path.`,
     noAsc: 'Rising sign: add an exact birth time and place to see your ascendant and houses.',
     phase: (n, ill) => `The Moon was a ${n} (${ill}% lit) when you were born. ${PHASE_TEXT[n] ?? ''}`,
     plainTitle: 'Who you are at heart',
     plainSun: (s) => `Your star sign is ${s}. ${SIGN_TEXT[s].profile} Watch out for ${SIGN_TEXT[s].shadow}.`,
-    plainMoon: (s, timeKnown) => `On the inside, ${PLAIN_MOON_NEED[s]}. Under stress you may slip into ${SIGN_TEXT[s].shadow}.${!timeKnown ? ' Without a birth time this part is a little less certain.' : ''}`,
+    plainMoon: ([s, other], timeKnown) =>
+      other
+        ? `On the inside it is one of two things: either ${PLAIN_MOON_NEED[s]}, or ${PLAIN_MOON_NEED[other]}. Your birth time would settle which.`
+        : `On the inside, ${PLAIN_MOON_NEED[s]}. Under stress you may slip into ${SIGN_TEXT[s].shadow}.${!timeKnown ? ' This part holds even without a birth time.' : ''}`,
     plainAsc: (asc, phase) =>
       `${asc ? `People meeting you for the first time see someone ${kw(asc)}.` : 'Add your exact birth time and place to see how you come across to others.'} ${PLAIN_PHASE[phase] ?? ''}`.trim(),
   },
@@ -110,11 +115,17 @@ export const EN: WesternWords = {
     elements: (rows, high, low) => `Elements: ${pct(rows)}. ${ELEMENT_TEXT[high].high} ${low ? ELEMENT_TEXT[low].low : ''}`.trim(),
     modes: (rows, top) => `Modes: ${pct(rows)}. ${MODALITY_TEXT[top]}`,
     hemi: (above, east) =>
-      `${above ? 'Most planets are above the horizon: you live a public, outward life and are shaped by the world around you.' : 'Most planets are below the horizon: your private life, home and inner world come first.'} ${east ? 'The eastern emphasis makes you self-directed: you create your own chances.' : 'The western emphasis makes you relationship-oriented: you grow through other people.'}`,
+      [
+        above === null ? 'Your planets are evenly split above and below the horizon, so public and private life weigh the same.' : above ? 'Most planets are above the horizon: you live a public, outward life and are shaped by the world around you.' : 'Most planets are below the horizon: your private life, home and inner world come first.',
+        east === null ? 'East and west are evenly split, so you make your own chances and grow through other people in equal measure.' : east ? 'The eastern emphasis makes you self-directed: you create your own chances.' : 'The western emphasis makes you relationship-oriented: you grow through other people.',
+      ].join(' '),
     plainTitle: 'Your natural mix',
     plainElements: (high, low) => `${PLAIN_ELEMENT[high].high}${low ? ` ${PLAIN_ELEMENT[low].low}` : ''}`,
     plainHemi: (above, east) =>
-      `${above ? 'You live a public, outward life and are shaped by the world around you.' : 'Your private life, home and inner world come first.'} ${east ? 'You tend to make your own chances.' : 'You grow most through other people.'}`,
+      [
+        above === null ? 'Your public and private life weigh about the same.' : above ? 'You live a public, outward life and are shaped by the world around you.' : 'Your private life, home and inner world come first.',
+        east === null ? 'You make your own chances and take those that come through other people, about half and half.' : east ? 'You tend to make your own chances.' : 'You grow most through other people.',
+      ].join(' '),
   },
   aspects: {
     title: 'Strongest aspects',

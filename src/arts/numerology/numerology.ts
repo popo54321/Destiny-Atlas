@@ -71,8 +71,9 @@ const CHALDEAN: Record<string, number> = {}
 const chaldeanValue = (ch: string): number => CHALDEAN[ch] ?? 0
 
 const SUFFIX = /^(JR|SR|II|III|IV)$/
+const TITLE = /^(MR|MRS|MS|MISS|DR)$/
 
-/** Upper-case Latin letters of each name, accents removed, suffixes such as Jr or III dropped. */
+/** Upper-case Latin letters of each name, accents removed, titles such as Mr and suffixes such as Jr or III dropped. */
 export function nameParts(name: string): string[] {
   const parts = name
     .normalize('NFD')
@@ -84,7 +85,7 @@ export function nameParts(name: string): string[] {
     .split(/\s+/)
     .map((p) => p.replace(/[^A-Z]/g, ''))
     .filter(Boolean)
-  return parts.filter((p, i) => i === 0 || !SUFFIX.test(p))
+  return parts.filter((p, i) => (i === 0 ? parts.length === 1 || !TITLE.test(p) : !SUFFIX.test(p)))
 }
 
 export const hasLatin = (s: string) => nameParts(s).length > 0

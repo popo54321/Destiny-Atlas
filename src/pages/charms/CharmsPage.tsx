@@ -15,6 +15,11 @@ import { MAKER_START, type MakerChoices } from './makerChoices.ts'
 import { CHARMS } from '../../sections/charms/charmList.ts'
 import { BuyGuide, CharmDetail, CharmFinder } from './CharmFinder.tsx'
 import { FINDER_START, type FinderFilters } from './finder.ts'
+import { FINDER_TRADITIONS, type FinderTradition } from '../../sections/charms/charmTypes.ts'
+import LensNote from '../../shared/lens/LensNote.tsx'
+import { cultureName, filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
+import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
+import { CHARM_TRADITIONS, type CharmTradition } from '../../sections/charms/traditions.ts'
 import { filterStones } from './filters.ts'
 import { CHARMS_WORDS } from './words.ts'
 
@@ -68,9 +73,19 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
   const w = useWords(CHARMS_WORDS)
   const t = (b: Both) => pick(b, lang)
   const [shelf, setShelf] = useState<'charms' | 'stones' | 'maker'>('charms')
+  // The charms' own filters live here, so opening a charm keeps them (J34).
   const [finder, setFinder] = useState<FinderFilters>(FINDER_START)
+  const [charmsOf, setCharmsOf] = useCultureFilter<FinderTradition>(FINDER_TRADITIONS)
   const [wish, setWish] = useState<CharmWish | null>(null)
   const [colour, setColour] = useState<StoneColour | null>(null)
+  // Whose belief: starts on the choice of what to see (ROADMAP J22).
+  const [tradition, setTradition] = useCultureFilter<CharmTradition>(CHARM_TRADITIONS)
+  const names = Object.fromEntries(CHARM_TRADITIONS.map((c) => [c, cultureName(c, lang)])) as Record<CharmTradition, string>
+  const clear = () => {
+    setTradition(null)
+    setWish(null)
+    setColour(null)
+  }
   const [open, setOpen] = useState<string | null>(null)
   // The charm the buying guide was opened from, to go back to it.
   const [guideFrom, setGuideFrom] = useState<string | null>(null)
@@ -92,7 +107,7 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
   if (charm) return <div className="shelf-page"><CharmDetail c={charm} onBack={() => show(null)} onGuide={() => { setGuideFrom(charm.id); show(GUIDE) }} go={go} /></div>
   if (open === GUIDE) return <div className="shelf-page"><BuyGuide onBack={() => { setGuideFrom(null); show(guideFrom) }} /></div>
 
-  const stones = filterStones(STONES, wish, colour)
+  const stones = filterStones(STONES, wish, colour, tradition)
   return (
     <div className="shelf-page charms-page">
       <ShelfIntro pose="bracelet" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
@@ -106,17 +121,19 @@ export default function CharmsPage({ go }: Partial<TabProps>) {
         ))}
       </div>
       {shelf === 'charms' ? (
-        <CharmFinder filters={finder} onFilters={setFinder} onOpen={show} onGuide={() => show(GUIDE)} />
+        <CharmFinder filters={finder} onFilters={setFinder} tradition={charmsOf} onTradition={setCharmsOf} onOpen={show} onGuide={() => show(GUIDE)} />
       ) : shelf === 'stones' ? (
         <>
           <p>{w.stonesIntro}</p>
-          <ShelfAdjust shown={stones.length} total={STONES.length} on={[wish && w.wish[wish], colour && w.colours[colour]].filter((x): x is string => !!x)} onClear={() => { setWish(null); setColour(null) }}>
+          <ShelfAdjust shown={stones.length} total={STONES.length} on={[filterLabel(tradition, names, lang), wish && w.wish[wish], colour && w.colours[colour]].filter((x): x is string => !!x)} onClear={clear}>
             <div className="shelf-filters">
+              <Pills label={w.tradition} options={[...mineOption(lang), ...CHARM_TRADITIONS.map((id) => ({ id, label: names[id] }))]} value={tradition} onChange={setTradition} />
               <Pills label={w.forWhat} options={CHARM_WISHES.map((id) => ({ id, label: w.wish[id] }))} value={wish} onChange={setWish} />
               <Pills label={w.colour} options={STONE_COLOURS.map((id) => ({ id, label: w.colours[id] }))} value={colour} onChange={setColour} />
             </div>
           </ShelfAdjust>
-          <ShelfList pose="bracelet" total={STONES.length} shown={stones.length} onReset={() => { setWish(null); setColour(null) }}>
+          <LensNote options={CHARM_TRADITIONS} filter={tradition} names={names} onAll={() => setTradition(null)} lang={lang} />
+          <ShelfList pose="bracelet" total={STONES.length} shown={stones.length} onReset={clear}>
             {stones.map((s) => (
               <ShelfCard key={s.id} title={t(s.names)} sub={s.colours.map((c) => w.colours[c]).join(', ')} text={t(s.saidToHelp)} tags={s.wishes.map((x) => w.wish[x])} onOpen={() => show(s.id)} />
             ))}

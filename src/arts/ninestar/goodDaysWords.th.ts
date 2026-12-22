@@ -2,8 +2,8 @@
 // Japanese; directions use the art's own Thai names.
 import { withTerm } from '../../calendar/gooddays/term.ts'
 import { thaiList as list } from '../../i18n/thai.ts'
-import type { Palace, Rokuyo } from './ninestar.ts'
-import type { NineStarGdWords } from './goodDaysWords.ts'
+import type { Choku, Palace, Rokuyo } from './ninestar.ts'
+import type { DayOnly, NineStarGdWords } from './goodDaysWords.ts'
 import { TH as NS } from './words.th.ts'
 
 const ROKUYO: Record<Rokuyo, string> = { 大安: 'สงบสุขใหญ่', 赤口: 'ปากแดง', 先勝: 'ชนะก่อน', 友引: 'ดึงเพื่อน', 先負: 'แพ้ก่อน', 仏滅: 'วันพระพุทธเจ้าดับ' }
@@ -20,6 +20,12 @@ const ROKUYO_TIME: Record<Rokuyo, string | undefined> = {
   赤口: 'เฉพาะ 11:00–13:00 (赤口 ดีแค่ช่วงเที่ยง)',
   仏滅: undefined,
 }
+
+const CHOKU_TH: Record<Choku, string> = { 建: 'ตั้ง', 除: 'ล้าง', 満: 'เต็ม', 平: 'ราบ', 定: 'ลงตัว', 執: 'ถือไว้', 破: 'แตก', 危: 'อันตราย', 成: 'สำเร็จ', 収: 'เก็บ', 開: 'เปิด', 閉: 'ปิด' }
+const chokuTerm = (c: Choku) => `十二直 ${c} (${CHOKU_TH[c]})`
+const chokuText = (good: boolean, move: boolean) => (good ? `ปฏิทินโบราณว่าวันนี้ดีสำหรับ${move ? 'ย้ายบ้าน' : 'สร้างบ้านหรือรีโนเวต'}` : `ปฏิทินโบราณว่าวันนี้ไม่ควร${move ? 'ย้ายบ้าน' : 'สร้างบ้านหรือรีโนเวต'}`)
+const DAY_ONLY = (ds: DayOnly[]) =>
+  `ไปเช้าเย็นกลับได้อย่างเดียว: ${list(ds.map((d) => `${dir(d.p)} (${d.month && d.year ? 'ไม่ดีทั้งเดือนนี้และปีนี้' : d.month ? 'เดือนนี้ไม่ดี' : 'ปีนี้ไม่ดี'})`))} วันนี้เป็นทิศดีก็จริง แต่อย่าไปค้างคืน`
 
 export const NINESTAR_GD_TH: NineStarGdWords = {
   taian: (r) => `${rk(r)}: วันดีที่สุดในหกวัน ทำได้ทุกเรื่อง`,
@@ -45,8 +51,17 @@ export const NINESTAR_GD_TH: NineStarGdWords = {
     toraWedding: '寅の日 วันเสือ เลี่ยงงานแต่ง (เจ้าสาวอาจ "กลับบ้าน")',
     toraFuneral: '寅の日 วันเสือ เลี่ยงงานศพ (ความตายอาจ "กลับมา")',
     miWedding: '巳の日: บางคนเลี่ยงงานแต่ง เพราะเทพีเบ็นไซเท็นขี้หึง',
+    kinoene: '甲子の日 วันชวดของไดโกกุเท็น เทพเจ้าแห่งโชคลาภ และเป็นวันแรกของรอบ 60 วัน ดีสำหรับเริ่มเรื่องใหม่',
+    kishuku: '鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง',
+    kishukuWedding: '鬼宿日: ดีเกือบทุกเรื่อง แต่หลายคนเลี่ยงงานแต่งและงานหมั้นในวันนี้',
+    tsuchi: '犯土 ช่วงงดขุดดิน ไม่ขุดดิน ไม่ขุดบ่อ ไม่ปลูกต้นไม้',
+    tsuchiMild: '犯土 ช่วงงดขุดดิน งานในบ้านทำได้ แต่งานที่ต้องขุดดินให้เลื่อนไปก่อน',
+    doyo: '土用 ช่วงของเทพเจ้าแห่งดิน ไม่ขุดดิน ไม่เทฐานราก ไม่ลงเสาแรก',
+    doyoMild: '土用 ช่วงของเทพเจ้าแห่งดิน งานในบ้านทำได้ แต่งานขุดดิน เทฐานราก และฉาบผนังให้เลื่อนไปก่อน',
+    tenichi: '天一天上: ช่วงที่เทพผู้เฝ้าทิศกลับขึ้นสวรรค์ จึงไม่มีทิศไหนต้องห้ามเพราะเทพองค์นี้',
   },
   mi: (strong) => `${strong ? '己巳の日' : '巳の日'} วันงูของเทพีเบ็นไซเท็น ดีสำหรับเรื่องเงินและศิลปะ${strong ? ' และเป็นวันที่แรงที่สุด (มาทุก 60 วัน)' : ''}`,
+  choku: (c, good, move) => `${chokuTerm(c)}: ${chokuText(good, move)}`,
   starSupports: (star, mine) => `ดาวประจำวัน ${star} หนุนดาวประจำตัว ${mine} ของคุณ`,
   starSame: (star) => `ดาวประจำวัน ${star} เป็นธาตุเดียวกับดาวประจำตัวของคุณ`,
   starControls: (star, mine) => `ดาวประจำวัน ${star} ข่มดาวประจำตัว ${mine} ของคุณ วันนี้จะรู้สึกกดดัน`,
@@ -54,8 +69,10 @@ export const NINESTAR_GD_TH: NineStarGdWords = {
   moveDirections: (ps) => `ทิศดีสำหรับย้ายไป (ปี เดือน และวันตรงกันหมด): ${dirs(ps)}`,
   yearMonthDirections: (ps) => `ทิศดีของปีนี้และเดือนนี้: ${dirs(ps)} (แต่ไม่ดีในวันนี้เอง)`,
   travelDirections: (ps) => `ทิศดีสำหรับเดินทางไปวันนี้: ${dirs(ps)}`,
+  travelDayOnly: DAY_ONLY,
   rokuyoTime: ROKUYO_TIME,
   best: (r, heads) => `${ROKUYO_TIME[r]}${heads ? ` มุ่งไป${dirs(heads)}` : ''}`,
+  bestNoon: (r, heads) => `ได้ทั้งวัน แต่ถ้าเลือกได้ให้เป็นช่วงเที่ยง 11:00–13:00 (${r})${heads ? ` มุ่งไป${dirs(heads)}` : ''}`,
   rokuyoHours: {
     大安: ['大安: ดีตลอดวัน'],
     先勝: ['先勝: ก่อนเที่ยงเป็นช่วงดี', '先勝: ต้นบ่าย ก่อนถึงช่วงร้าย', '先勝: ช่วงบ่ายที่ไม่ดี', '先勝: ช่วงเย็น พ้นช่วงร้ายแล้ว'],
@@ -106,14 +123,25 @@ export const NINESTAR_GD_PLAIN_TH: NineStarGdWords = {
     toraWedding: withTerm('วันเสือ เลี่ยงงานแต่ง (เจ้าสาวอาจ "กลับบ้าน")', '寅の日'),
     toraFuneral: withTerm('วันเสือ เลี่ยงงานศพ (ความตายอาจ "กลับมา")', '寅の日'),
     miWedding: withTerm('บางคนเลี่ยงงานแต่งวันนี้ เพราะเทพีเบ็นไซเท็นขี้หึง', '巳の日'),
+    kinoene: withTerm('วันของไดโกกุเท็น เทพเจ้าแห่งโชคลาภ และเป็นวันแรกของรอบ 60 วัน ดีสำหรับเริ่มเรื่องใหม่', '甲子の日 วันชวด'),
+    kishuku: withTerm('วันนี้ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง', '鬼宿日'),
+    kishukuWedding: withTerm('เรื่องอื่นดีเกือบหมด แต่หลายคนเลี่ยงงานแต่งและงานหมั้นวันนี้', '鬼宿日'),
+    tsuchi: withTerm('สัปดาห์ที่ปล่อยดินให้พัก ไม่ขุดดิน ไม่ขุดบ่อ ไม่ปลูกต้นไม้', '犯土'),
+    tsuchiMild: withTerm('สัปดาห์ที่ปล่อยดินให้พัก งานในบ้านทำได้ แต่งานที่ต้องขุดดินให้เลื่อนไปก่อน', '犯土'),
+    doyo: withTerm('ช่วงของเทพเจ้าแห่งดินก่อนเปลี่ยนฤดู ไม่ขุดดิน ไม่เทฐานราก ไม่ลงเสาแรก', '土用'),
+    doyoMild: withTerm('ช่วงของเทพเจ้าแห่งดินก่อนเปลี่ยนฤดู งานในบ้านทำได้ แต่งานขุดดิน เทฐานราก และฉาบผนังให้เลื่อนไปก่อน', '土用'),
+    tenichi: withTerm('ช่วงนี้เทพผู้เฝ้าทิศกลับขึ้นสวรรค์ จึงไม่มีทิศไหนต้องห้ามเพราะเทพองค์นี้', '天一天上'),
   },
   mi: (strong) => withTerm(`วันของเทพีเบ็นไซเท็น ดีกับเรื่องเงินและศิลปะ${strong ? ' และเป็นวันที่แรงที่สุด (มาทุก 60 วัน)' : ''}`, strong ? '己巳の日 วันงู' : '巳の日 วันงู'),
+  choku: (c, good, move) => withTerm(chokuText(good, move), chokuTerm(c)),
+  travelDayOnly: (ds) => withTerm(DAY_ONLY(ds), '月盤 年盤 ผังเดือนและผังปี'),
   starSupports: (star, mine) => withTerm('พลังของวันหนุนคุณ', `ดาวประจำวัน ${star} ดาวประจำตัว ${mine} (九星 เก้าดาว)`),
   starSame: (star) => withTerm('พลังของวันเข้ากับคุณ', `ดาวประจำวัน ${star} (九星 เก้าดาว)`),
   starControls: (star, mine) => withTerm('พลังของวันกดคุณ วันนี้จะรู้สึกกดดัน', `ดาวประจำวัน ${star} ดาวประจำตัว ${mine} (九星 เก้าดาว)`),
   noDirection: withTerm('ปีนี้และเดือนนี้ไม่มีทิศไหนดีกับคุณทั้งสองชั้น ถ้าย้ายตอนนี้จะขัดกับดาวของคุณ', '九星 เก้าดาว'),
   rokuyoTime: PLAIN_TIME,
   best: (r, heads) => withTerm(`${PLAIN_TIME[r] ?? ''}${heads ? ` มุ่งไป${dirs(heads)}` : ''}`, rk(r)),
+  bestNoon: (r, heads) => withTerm(`ได้ทั้งวัน แต่ถ้าเลือกได้ให้เป็นช่วงเที่ยง 11:00–13:00${heads ? ` มุ่งไป${dirs(heads)}` : ''}`, rk(r)),
   rokuyoHours: mapHours(NINESTAR_GD_TH.rokuyoHours),
   tomobikiFuneralHour: splitHead(NINESTAR_GD_TH.tomobikiFuneralHour),
   butsumetsuRitesHour: splitHead(NINESTAR_GD_TH.butsumetsuRitesHour),

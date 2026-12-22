@@ -123,6 +123,8 @@ export const EN: BaziWords = {
             : 'So keep a steady rhythm and avoid extremes.',
         missing.length ? `You have no ${list(missing.map(elx))} at all, so years that bring it can feel like big new chapters.` : '',
       ].filter(Boolean).join(' '),
+    plainTwoWays: (side, other) =>
+      `Almost everything in your chart leans one way, and old books read a chart like that in two ways. This app picks the one that ${side === 'weak' ? 'builds you up' : 'gives your strong side somewhere to go'}. If the colours and years here do not match your life, try the other way: ${list(other.map(elx))}.`,
   },
   pattern: {
     title: 'Chart structure',

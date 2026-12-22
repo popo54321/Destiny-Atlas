@@ -2,6 +2,8 @@
 import type { HouseWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 
+const THAI_VIEW = { favours: 'Thai custom favours it too', accepts: 'Thai custom accepts it too', silent: 'Thai custom does not warn against it' }
+
 const EN: HouseWords = {
   title: 'Lucky home',
   intro: 'What Thai custom and Chinese feng shui say about a lucky home: where the spirit house goes, which way to sleep, how to move in, and where to put the front door, the bed and the stove. Each tip says what people believe, what to do and what to avoid.',
@@ -46,12 +48,24 @@ const EN: HouseWords = {
     wuGui: 'Fine for a toilet or a storeroom. Keep the front door away.',
     jueMing: 'Keep the bed and front door away. A toilet or storeroom can go here.',
   },
+  partTitle: 'Which part of the home, and which way you face',
+  partText: 'These are two different things. The part is where a room sits, seen from the middle of the home: the north bedroom, say. The direction is which way you look or point your head once you are in it. Pick the room by the house chart, then turn the bed or the desk to one of your good directions.',
+  disturbedNow: (until) => `Sides of the home to leave alone until 4 February ${until}`,
+  disturbedNext: (year) => `From then until 4 February ${year + 1}`,
+  disturbedMine: 'It is still a good direction for you to face or sleep towards.',
+  disturbedNotDesk: 'It is one of your good directions, but turn the desk to another one that year.',
+  bothTitle: 'Bed and front door: where Thai custom and feng shui agree for you',
+  bothBed: (a, b) => `Head of the bed to the ${a.dir.toLowerCase()}: a good direction for you in feng shui, and ${THAI_VIEW[a.thai]}.${b ? ` Second choice: ${b.dir.toLowerCase()}.` : ''}`,
+  bothDoor: (a, b) => `Front door facing ${a.dir.toLowerCase()}: a good direction for you in feng shui, and ${THAI_VIEW[a.thai]}.${b ? ` Second choice: ${b.dir.toLowerCase()}.` : ''}`,
+  bothLanna: 'In northern Thailand (Lanna) people avoid north for the bed; use the second choice there.',
+  bothWest: 'West is where they disagree. Feng shui counts it as good for you, while Thai custom avoids it for the bed, as the direction of the dead, and for the front of a house. If your family keeps the Thai custom, use one of the directions above.',
   dirNoChart: 'Add your birth year to see your good directions.',
   dirAddDetails: 'Add birth details',
   dirHowToFace: 'To find which way your house faces, stand in the front doorway looking out and read the direction with the feng shui compass in this app, or with your phone’s own compass app.',
   compassButton: 'Use the compass',
   houseChart: 'Open my house chart',
   houseChartNote: 'Feng shui’s Flying Stars art reads the whole house from the way it faces and the year it was built, room by room.',
+  numberLink: 'Is my house number lucky?',
   movingTitle: 'Moving day',
   movingText: 'Thai and Chinese custom both pick the day to move in with care. Good days can look one up for you in every art.',
   movingButton: 'Find a day to move in',

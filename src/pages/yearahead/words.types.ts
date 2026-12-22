@@ -13,6 +13,14 @@ export interface YearaheadPageWords {
   marksHelp: string
   yearAhead: string
   needsChart: string
+  enterBirthDetails: string
+  /** A month the chosen arts say nothing about. */
+  quietMonth: string
+  /** Chosen arts with no months: the card's title, and the true reason for each. */
+  notHereYet: string
+  why: { needsTime: (art: string) => string; fengshui: string; saju: string; other: (art: string) => string }
+  toLuckyHome: string
+  toReading: string
   starting: string
   artsToShow: string
   show: string

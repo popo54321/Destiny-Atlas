@@ -9,7 +9,7 @@ import type { SectionModule } from '../types.ts'
 export const names: SectionModule = {
   id: 'names',
   name: { en: 'Lucky names and numbers', th: 'ชื่อมงคล เบอร์มงคล ทะเบียนรถ' },
-  note: { en: 'Check a name, a phone number or a car plate', th: 'เช็กชื่อ เบอร์โทร หรือทะเบียนรถ' },
+  note: { en: 'Check a name, a phone number, a plate or a house number', th: 'เช็กชื่อ เบอร์โทร ทะเบียนรถ หรือบ้านเลขที่' },
   arts: [],
   look: ATLAS_LOOK,
   tabs: [
@@ -17,7 +17,7 @@ export const names: SectionModule = {
       id: 'names',
       label: { en: 'Lucky names and numbers', th: 'ชื่อและเบอร์มงคล' },
       icon: '🔢',
-      note: { en: 'Name letters for your birth day, phone numbers and car plates', th: 'อักษรในชื่อตามวันเกิด เบอร์โทร และทะเบียนรถ' },
+      note: { en: 'Your name, phone number, car plate, house and bank account', th: 'ชื่อ เบอร์โทร ทะเบียนรถ บ้านเลขที่ และเลขบัญชี' },
       Page: lazyPage(() => import('../../pages/names/NamesPage.tsx')),
     },
   ],

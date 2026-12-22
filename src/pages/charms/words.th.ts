@@ -1,4 +1,5 @@
 // The Thai words of the Charms page. The English is in words.ts.
+import { thaiOf } from '../../i18n/thai.ts'
 import type { CharmsWords } from './words.types.ts'
 import { thaiList } from '../../i18n/thai.ts'
 
@@ -16,11 +17,7 @@ export const TH: CharmsWords = {
   use: { love: 'ความรัก', money: 'การเงิน', work: 'การงาน', health: 'สุขภาพ', calm: 'ใจสงบ', protection: 'คุ้มครอง', study: 'การเรียน', luck: 'โชคลาภ', travel: 'การเดินทาง' },
   kept: { worn: 'พกหรือสวมติดตัว', home: 'ตั้งในบ้านหรือร้าน', both: 'พกก็ได้ ตั้งก็ได้', shrine: 'แขวนไว้ที่ศาลเจ้า' },
   placeOf: { worn: 'พกหรือสวมตรงไหน', home: 'วางตรงไหน', both: 'พกหรือวางตรงไหน', shrine: 'แขวนที่ไหน' },
-  whose: 'ตำราไหน',
   whereKept: 'พกหรือตั้ง',
-  mine: 'ที่เลือกไว้',
-  onlyLens: (t) => `แสดงเฉพาะตำรา${t} ตามที่เลือกไว้ในปุ่ม "ดูอะไร"`,
-  allTraditions: 'ดูทุกตำรา',
   whatCharm: 'คืออะไร',
   meaning: 'เชื่อกันว่าช่วยเรื่องอะไร',
   firstUse: 'เริ่มใช้ครั้งแรก',
@@ -32,7 +29,8 @@ export const TH: CharmsWords = {
   openGuide: 'วิธีเลือกให้ปลอดภัย ไม่ถูกหลอก',
   guideTitle: 'เลือกเครื่องรางอย่างไรให้ปลอดภัย',
   guideNote: 'คำที่ใช้ในวัด ของปลอม คนโกงออนไลน์ สัตว์คุ้มครอง และของที่มีสารพิษ',
-  blessDay: 'หาฤกษ์ปลุกเสก',
+  blessDay: 'หาวันดีสำหรับพิธีปลุกเสกหรือเบิกเนตร',
+  tradition: 'ตำราไหน',
   forWhat: 'เสริมเรื่อง',
   colour: 'สี',
   wish: { love: 'ความรัก', money: 'การเงิน', work: 'การงาน', health: 'สุขภาพ', calm: 'ใจสงบ', protection: 'คุ้มครอง', study: 'การเรียน', luck: 'โชคลาภ' },
@@ -53,11 +51,11 @@ export const TH: CharmsWords = {
   fit: { close: 'พอดี (ข้อมือ + 1 ซม.)', loose: 'หลวม (ข้อมือ + 2 ซม.)' },
   anyWish: 'ทุกเรื่อง',
   makerSummary: (wish, wrist, mm) => `${wish ? `เรื่อง${wish}` : 'ทุกเรื่อง'} · ข้อมือ ${wrist} ซม. · หิน ${mm} มม.`,
-  braceletFor: (name) => `กำไลของ${name}`,
+  braceletFor: (name) => `กำไล${thaiOf(name)}`,
   fromArts: (t) => `เลือกจากสีมงคลในดวงของคุณตามตำรา${t}`,
   noArts: 'ศาสตร์ที่เลือกไว้ไม่มีเรื่องสีมงคล หินชุดนี้จึงดูจากเรื่องที่อยากเสริมอย่างเดียว',
   noChart: 'ใส่ข้อมูลวันเกิดก่อน แล้วจะเลือกหินจากดวงให้ ตอนนี้ดูจากเรื่องที่อยากเสริมอย่างเดียว',
-  noStone: 'ไม่มีหินในรายการที่มีสีเหล่านี้ ลองเปลี่ยนเรื่องที่อยากเสริม หรือเลือกศาสตร์เพิ่มที่ปุ่ม "ดูอะไร"',
+  noStone: 'ไม่มีหินในรายการที่มีสีเหล่านี้ ลองเปลี่ยนเรื่องที่อยากเสริม หรือเลือกศาสตร์เพิ่มที่ปุ่ม "ดูศาสตร์ไหน"',
   ringAlt: (n, parts) => `กำไล ${n} เม็ด: ${parts}`,
   beadsOf: (n, stone, colour) => `${stone} สี${colour} ${n} เม็ด`,
   luckyIn: (t) => `สีมงคลตามตำรา${t}`,
@@ -69,7 +67,7 @@ export const TH: CharmsWords = {
   swap: 'เปลี่ยน',
   swapOf: (stone) => `เปลี่ยน${stone}`,
   swapTitle: (stone) => `เปลี่ยน${stone}${stone.endsWith(')') ? ' ' : ''}เป็น`,
-  swapNone: 'ไม่มีหินอื่นในรายการที่เข้ากับกำไลนี้ ลองเปลี่ยนเรื่องที่อยากเสริม หรือเลือกศาสตร์เพิ่มที่ปุ่ม "ดูอะไร"',
+  swapNone: 'ไม่มีหินอื่นในรายการที่เข้ากับกำไลนี้ ลองเปลี่ยนเรื่องที่อยากเสริม หรือเลือกศาสตร์เพิ่มที่ปุ่ม "ดูศาสตร์ไหน"',
   swapBack: 'กลับไปใช้หินที่แนะนำ',
   sizeLine: (s) => `หิน ${s.beadMm} มม. ${s.beads} เม็ด ยาว ${s.lengthCm} ซม. สำหรับข้อมือ ${s.wristCm} ซม.`,
   wristHead: 'ใส่ข้อมือไหน',

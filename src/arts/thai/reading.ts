@@ -1,6 +1,6 @@
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import { DAY_PLANET_BODY, DAY_PLANET_TH, S, fmtThaiDeg, upcomingTransits, type Body, type DayPlanet, type ThaiChart, type ThaiPlanet, type YMD } from './thai.ts'
+import { DAY_PLANET_BODY, DAY_PLANET_TH, S, SIGN_EN, fmtThaiDeg, upcomingTransits, type Body, type DayPlanet, type ThaiChart, type ThaiPlanet, type YMD } from './thai.ts'
 import { DIGNITY_TEXT, WEEKDAY_TEXT } from './texts.ts'
 import { EN, THAI_WORDS, type PlainLink, type Point, type ThaiWords } from './words.ts'
 
@@ -42,13 +42,15 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
   if (lagnaSign != null) {
     core.push(w.core.lagna(lagnaSign))
     core.push(w.core.lagnaStar(c))
+    if (c.lagnaNear) core.push(w.core.lagnaNear(c.lagnaNear))
+    if (c.lagnaTimes === 'latitude') core.push(w.core.lagnaAbroad)
   } else {
-    core.push(c.timeKnown ? w.core.noPlace : w.core.noTime)
+    core.push(c.lagnaPolar ? w.core.polar : c.timeKnown ? w.core.noPlace : w.core.noTime)
   }
   const corePlain = [
     w.core.plainBorn(birth),
     w.core.plainStrengths({ previous: c.weekday.previousDay ? w.start(c) : null, p: birth }),
-    lagnaSign != null ? w.core.plainLagna(lagnaSign) : w.core.plainAdd(c.timeKnown),
+    lagnaSign != null ? [w.core.plainLagna(lagnaSign), ...(c.lagnaNear ? [w.core.plainNear(c.lagnaNear)] : [])].join(' ') : c.lagnaPolar ? w.core.polar : w.core.plainAdd(c.timeKnown),
   ]
   sections.push({ id: 'core', title: w.core.title, native: w.core.native, paragraphs: core, plainTitle: w.core.plainTitle, plain: corePlain })
 
@@ -191,7 +193,7 @@ export function thaiReading(c: ThaiChart, lang: Lang = 'en'): Reading {
 
   // 10. Life periods
   const m = c.maha
-  const yearLord = (c.taksaYear.landed === 9 ? 8 : c.taksaYear.landed) as DayPlanet
+  const yearLord = c.taksaYear.planet
   const P = w.periods
   sections.push({
     id: 'periods',
@@ -304,7 +306,7 @@ function transitsPlain(tr: ReturnType<typeof upcomingTransits>, w: ThaiWords): s
 export function thaiText(c: ThaiChart, name?: string): string {
   const lines = [`Thai astrology chart (สุริยยาตร์, sidereal)${name ? ` for ${name}` : ''}`]
   lines.push(`Born ${fmtDate(c.birth)}, ${c.weekday.dayTh} (${WEEKDAY_TEXT[c.weekday.planet].day}), ${c.lunar.label}, ปี${c.animal}, BE ${c.be}, CS ${c.cs}`)
-  if (c.lagna) lines.push(`ลัคนา (rising): ${fmtThaiDeg(c.lagna)}, ${c.lagna.nakshatra.th}`)
+  if (c.lagna) lines.push(`ลัคนา (rising): ${fmtThaiDeg(c.lagna)}, ${c.lagna.nakshatra.th}${c.lagnaTimes === 'latitude' ? ', rising times worked out for the birth latitude' : ''}${c.lagnaNear ? `; a birth ${c.lagnaNear.minutes} min ${c.lagnaNear.when} would give ${SIGN_EN[c.lagnaNear.sign]}` : ''}`)
   for (const p of c.planets)
     lines.push(
       `${p.num} ${p.th} (${p.en}): ${fmtThaiDeg(p)}${p.house ? `, house ${p.house} ${S.HOUSE_TH[p.house - 1]}` : ''}${p.dignities.length ? `, ${p.dignities.map((d) => S.DIGNITY_TH[d]).join('/')}` : ''}${p.retrograde ? ', พักร์' : ''}, ${p.nakshatra.th}`,

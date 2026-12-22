@@ -8,9 +8,9 @@ import { dayRows, daySentence } from '../../shared/agree/rows.ts'
 import { memoBy } from '../../shared/agree/memo.ts'
 import { familyOf, groupOfArt } from '../../systems/groups.ts'
 import { tr, type Lang } from '../../i18n/lang.ts'
-import { WEEKDAY_TH } from '../../calendar/words.th.ts'
+import { longDate } from '../../i18n/dates.ts'
 import ArtBlock from './ArtBlock.tsx'
-import { GD_GROUPS, WEEK, artInGroup, artName, gradeWord } from './choices.ts'
+import { GD_GROUPS, artInGroup, artName, gradeWord } from './choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
@@ -28,10 +28,10 @@ export default function DayCard({ d, all, waking, picked, onPick, lang, ctx, own
     <div className={`good-day grade-${d.grade.toLowerCase()}`}>
       <div className="gd-head" onClick={() => all && setOpen(!open)}>
         <label className="gd-pick" title={pickWords(W, lang).tickToAdd} onClick={(e) => e.stopPropagation()}>
-          <input type="checkbox" checked={picked} onChange={onPick} aria-label={pickWords(W, lang).addToTheCalendar(d.iso)} />
+          <input type="checkbox" checked={picked} onChange={onPick} aria-label={pickWords(W, lang).addToTheCalendar(longDate(d.iso, lang))} />
         </label>
         <span className="gd-date">
-          {d.iso} <span className="muted">{lang === 'th' ? WEEKDAY_TH[WEEK[d.weekday]] : WEEK[d.weekday]}</span>
+          {longDate(d.iso, lang)}
         </span>
         {ag ? <VerdictBadge v={ag.head.verdict} lang={lang} /> : <span className={`grade ${d.grade.toLowerCase()}`}>{gradeWord(d.grade, lang)}</span>}
         {ag ? (

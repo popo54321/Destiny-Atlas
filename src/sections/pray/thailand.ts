@@ -232,7 +232,7 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Charoen Krung Road, Chinatown, Bangkok', 'ถนนเจริญกรุง เยาวราช กรุงเทพฯ'),
     address: '423 Charoen Krung Rd, Pom Prap Sattru Phai, Bangkok',
-    deity: b('Guanyin and many other Chinese gods, including Tai Sui, the god of the year, and A-Pua, who protects small children', 'เจ้าแม่กวนอิม และเทพจีนอีกหลายองค์ เช่น ไท่ส่วยเอี๊ยะ (เทพประจำปี) และองค์อาพั้ว ผู้ดูแลเด็ก'),
+    deity: b('Guanyin and many other Chinese gods, including Tai Sui, the god of the year, and A-Pua, who protects small children', 'เจ้าแม่กวนอิม และเทพจีนอีกหลายองค์ เช่น ไท้ส่วยเอี๊ย (เทพประจำปี) และองค์อาพั้ว ผู้ดูแลเด็ก'),
     askFor: ['protection', 'money', 'children'],
     why: b(
       'The best-known place in Bangkok to ward off a bad year (แก้ชง) when your Chinese zodiac clashes with the year. Traders also come for business luck, especially at Chinese New Year, and couples ask A-Pua for a baby.',
@@ -240,7 +240,7 @@ export const THAI_PLACES: Place[] = [
     ),
     howToPray: [
       b('To ward off a bad year: write your name, age, birth date and time and zodiac year on the red form, and buy an offering set.', 'แก้ชง: เขียนชื่อ อายุ วันเดือนปีเวลาเกิด และปีนักษัตร ลงในใบสีแดง แล้วซื้อชุดของไหว้'),
-      b('Light three sticks of incense before Tai Sui and ask for protection.', 'จุดธูป 3 ดอก ไหว้ไท่ส่วยเอี๊ยะ ขอให้คุ้มครอง'),
+      b('Light three sticks of incense before Tai Sui and ask for protection.', 'จุดธูป 3 ดอก ไหว้ไท้ส่วยเอี๊ย ขอให้คุ้มครอง'),
       b('Pass the offering set round your body 12 times, then leave it in front of the god. It is burned at the end of the year.', 'วนชุดของไหว้รอบตัว 12 รอบ แล้ววางไว้หน้าองค์เทพ ทางวัดจะเผาตอนปลายปี'),
     ],
     offerings: [b('The temple’s own offering sets.', 'ชุดของไหว้ที่วัดจัดไว้'), b('For A-Pua: red-dyed boiled duck eggs, pomegranate twigs and baby clothes. People say she opens for this only on days 1 to 7 of the seventh Chinese month.', 'ของไหว้อาพั้ว ไข่เป็ดต้มย้อมแดง กิ่งทับทิม และเสื้อผ้าเด็ก ว่ากันว่าเปิดให้ขอลูกเฉพาะวันที่ 1–7 เดือน 7 ตามปฏิทินจีน')],

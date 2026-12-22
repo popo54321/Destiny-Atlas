@@ -10,7 +10,7 @@ import type { MainStar } from './stars.ts'
 import { periodFor } from './flow.ts'
 import { pick, tr, useLang } from '../../i18n/lang.ts'
 import { ZIWEI_WORDS } from './words.ts'
-import { starFull, starPlain, stagePlain, ZIWEI_VIEW } from './plainView.ts'
+import { brightWord, starFull, starPlain, stagePlain, ZIWEI_VIEW } from './plainView.ts'
 import './ziwei.css'
 import { ZIWEI_VIEW_WORDS as W } from './viewWords.ts'
 
@@ -108,7 +108,7 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
                   {s.brightness && (
                     <>
                       {' · '}
-                      {v.bright[s.brightness]} <span className="zw-cn">{s.brightness}</span>
+                      {brightWord(s, v)} <span className="zw-cn">{s.brightness}</span>
                     </>
                   )}
                   {s.hua && (

@@ -2,6 +2,7 @@
 // Written the way a Thai โหร writes: Thai planet, sign and house names
 // (ดาวศุกร์, ราศีพฤษภ, ภพกดุมภะ), years in พ.ศ., and plain mode in everyday Thai.
 // Planet names and colours match src/lucky/lucky.ts.
+import { SIGN_TH } from '../../core/text/index.ts'
 import type { AspectKind, DignityKey, Direction, KalaKey, PairKind, ReukGroup, TaksaPlace } from 'suriyayatra'
 import { thaiList } from '../../i18n/thai.ts'
 import type { Body, DayPlanet, YMD } from './thai.ts'
@@ -18,7 +19,7 @@ const body = (b: Body) => `ดาว${S.BODY_TH[b]}`
 const bodyName = (b: Body) => `ดาว${S.BODY_TH[b]} (${THAI_DIGIT[S.BODY_NUMBER[b]]})`
 const dayPlanet = (p: DayPlanet) => `ดาว${DAY_PLANET_TH[p]}`
 const dayPlanetName = (p: DayPlanet) => `ดาว${DAY_PLANET_TH[p]} (${THAI_DIGIT[p]})`
-const sign = (s: number) => `ราศี${S.SIGN_TH[s]}`
+const sign = (s: number) => `ราศี${SIGN_TH[s]}`
 const houseName = (h: number) => `ภพ${S.HOUSE_TH[h - 1]} (ภพที่ ${h})`
 
 const PLANET_TEXT: Record<Body, { rules: string; gift: string; risk: string }> = {
@@ -50,7 +51,7 @@ const PLANET_TEXT: Record<Body, { rules: string; gift: string; risk: string }> =
   venus: {
     rules: 'ความรัก ความงาม ศิลปะ เงินทอง ความหรูหรา ความสำราญ และภรรยาสำหรับผู้ชาย',
     gift: 'เสน่ห์ รสนิยม และพรสวรรค์ในการทำให้ชีวิตน่าอยู่',
-    risk: 'ขี้เกียจ ใช้เงินเกินตัว และตามใจกิเลส',
+    risk: 'ขี้เกียจ ใช้เงินเกินตัว และตามใจตัวเอง',
   },
   saturn: {
     rules: 'งานหนัก ความล่าช้า ความอดทน ที่ดิน แรงงาน วัยชรา และความลำบาก',
@@ -334,7 +335,7 @@ export const TH: ThaiWords = {
   start: (c) => (c.dayStart.rule === 'sunrise' ? `ดวงอาทิตย์ขึ้น (วันนั้นขึ้นเวลา ${hhmm(c.dayStart.minute)} น.)` : 'หกโมงเช้า'),
 
   planet: {
-    head: (p) => `${bodyName(p.key)} อยู่${sign(p.sign)} ${p.degree}° เป็นเจ้าการเรื่อง${PLANET_TEXT[p.key].rules}`,
+    head: (p) => `${bodyName(p.key)} อยู่${sign(p.sign)} ${p.degree}° เป็นตัวแทนเรื่อง${PLANET_TEXT[p.key].rules}`,
     inHouse: (h) => `อยู่${houseName(h)} จึงให้ผลผ่านเรื่อง${HOUSE_TEXT[h - 1].about}`,
     good: (gift) => `ด้านดีจะเด่น คือ${gift}`,
     weak: (risk) => `ระวังด้านอ่อน คือ${risk}`,
@@ -352,6 +353,10 @@ export const TH: ThaiWords = {
     previousDay: (start) => `เกิดก่อน${start} ตามคติไทยจึงนับวันเกิดเป็นวันก่อนหน้าวันที่ในปฏิทินหนึ่งวัน`,
     lagna: (s) => `ลัคนาสถิต${sign(s)} เป็นราศีธาตุ${SIGN_TEXT[s].element} และเป็น${SIGN_TEXT[s].quality} ${SIGN_TEXT[s].lagna}`,
     lagnaStar: (c) => `องศาลัคนาตกฤกษ์${c.lagna!.nakshatra.th} ในหมู่${S.REUK_TH[c.lagna!.nakshatra.reuk]} คือ${REUK[c.lagna!.nakshatra.reuk]}`,
+    lagnaNear: (o) => `เวลาเกิดอยู่ใกล้รอยต่อราศี ถ้าเกิด${o.when === 'earlier' ? 'เร็วกว่านี้' : 'ช้ากว่านี้'} ${o.minutes} นาที ลัคนาจะเป็น${sign(o.sign)} และภพทั้งหมดจะเลื่อนไปหนึ่งราศี ควรเช็กเวลาในสูติบัตร แล้วอ่านคำทำนายของ${sign(o.sign)}ประกอบด้วย`,
+    plainNear: (o) => `เช็กเวลาเกิดให้แน่อีกที ถ้าเกิด${o.when === 'earlier' ? 'เร็วกว่านี้' : 'ช้ากว่านี้'}แค่ ${o.minutes} นาที ข้อนี้จะเปลี่ยนเป็น ${SIGN_TEXT[o.sign].lagna} และเรื่องต่างๆ ในชีวิตข้างล่างก็จะเปลี่ยนตามไปด้วย`,
+    lagnaAbroad: 'คุณเกิดไกลจากละติจูดของไทย ราศีที่นั่นขึ้นช้าเร็วไม่เท่าที่ไทย แอปยังนับลัคนาจากเวลาอาทิตย์ขึ้นตามตำราไทย แต่คำนวณเวลาขึ้นของแต่ละราศี (อันโตนาที) ใหม่ตามละติจูดที่เกิด',
+    polar: 'ที่เกิดของคุณอยู่ใกล้ขั้วโลกมากจนบางราศีไม่ขึ้นเลย วิธีนี้จึงบอกบุคลิกที่คนอื่นเห็นไม่ได้',
     noPlace: 'การหาลัคนาต้องรู้ละติจูดของสถานที่เกิด จึงยังไม่ได้ผูกลัคนา',
     noTime: 'ไม่ทราบเวลาเกิด จึงไม่มีลัคนาและภพ แต่ตำแหน่งดาวในราศียังใช้ได้',
     plainBorn: (p) => `คุณเกิด${PLAIN_DAY[p].name} ตามความเชื่อไทย คนเกิด${PLAIN_DAY[p].name}มัก${PLAIN_DAY[p].traits}`,
@@ -362,12 +367,12 @@ export const TH: ThaiWords = {
   },
   lord: {
     title: 'เจ้าเรือนลัคนา',
-    plainTitle: 'พลังชีวิตไปทางไหน',
-    p1: (o) => `${dayPlanetName(o.lord)} เป็นเจ้าเรือนลัคนา จึงดูแลชีวิตโดยรวม ดาวนี้อยู่${sign(o.sign)} ใน${houseName(o.house)} พลังชีวิตจึงไหลไปทางเรื่อง${HOUSE_TEXT[o.house - 1].about}`,
+    plainTitle: 'ชีวิตผูกกับเรื่องไหน',
+    p1: (o) => `${dayPlanetName(o.lord)} เป็นเจ้าเรือนลัคนา จึงดูแลชีวิตโดยรวม ดาวนี้อยู่${sign(o.sign)} ใน${houseName(o.house)} ชีวิตจึงผูกกับเรื่อง${HOUSE_TEXT[o.house - 1].about}`,
     strong: (ds) => `ดาวนี้มีกำลังในที่ตั้ง (${dignityList(ds)}) ตำราว่าชีวิตจะยืนอยู่บนพื้นที่มั่นคง`,
     weak: (ds) => `ดาวนี้อ่อนกำลังในที่ตั้ง (${dignityList(ds)}) จะได้ผลดีที่สุดเมื่อค่อยๆ สร้างตัวและเลือกคบคนให้ดี`,
     even: 'ดาวนี้ไม่มีกำลังพิเศษหรือจุดอ่อนในราศีนั้น ดาวที่มาสัมพันธ์ด้วยจึงเป็นตัวกำหนดว่าจะออกมาทางไหน',
-    plain1: (h) => `พลังชีวิตส่วนใหญ่ของคุณไปอยู่ที่เรื่อง${PLAIN_HOUSE[h - 1]} เรื่องนี้จึงหล่อหลอมตัวคุณมากกว่าเรื่องอื่น`,
+    plain1: (h) => `ชีวิตคุณผูกกับเรื่อง${PLAIN_HOUSE[h - 1]} เรื่องนี้มีผลกับตัวคุณมากกว่าเรื่องอื่น`,
     plainStrong: 'ส่วนนี้ของดวงแข็งแรง ชีวิตคุณจึงมักมีหลักที่มั่นคง',
     plainWeak: 'ส่วนนี้ของดวงค่อนข้างอ่อน คุณจะไปได้ดีที่สุดถ้าค่อยๆ สร้างตัวและเลือกคบคนให้ดี',
     plainEven: 'ส่วนนี้ของดวงไม่แข็งไม่อ่อน คนและเหตุการณ์รอบตัวจึงมีส่วนกำหนดมาก',
@@ -377,7 +382,7 @@ export const TH: ThaiWords = {
     plainTitle: 'ด้านต่างๆ ของตัวคุณ',
     intro: 'โหราศาสตร์ไทยใช้จักรราศีแบบนิรายนะซึ่งยึดดาวฤกษ์ ราศีจึงช้ากว่าแบบตะวันตกราว 24° ดาวแต่ละดวงมีเลขประจำ ๑ ถึง ๙ ส่วนมฤตยูเป็น ๐',
     plainBusy: (areas) =>
-      `ดวงของคุณมีดาวสิบดวง แต่ละดวงคือด้านหนึ่งของตัวคุณ หลายดวงมารวมกันที่เรื่อง${list(areas.map((h) => PLAIN_AREA[h - 1]))} ${areas.length > 1 ? 'สองเรื่องนี้' : 'เรื่องนี้'}จึงกินพื้นที่ในชีวิตคุณมาก`,
+      `ดวงของคุณมีดาวสิบดวง แต่ละดวงคือด้านหนึ่งของตัวคุณ หลายดวงมารวมกันที่เรื่อง${list(areas.map((h) => PLAIN_AREA[h - 1]))} ${areas.length > 1 ? 'สองเรื่องนี้' : 'เรื่องนี้'}จึงมีผลกับชีวิตคุณมาก`,
     plainNoTime: 'ดวงของคุณมีดาวสิบดวง แต่ละดวงคือด้านหนึ่งของตัวคุณ ใส่เวลาเกิดเพิ่ม จะได้รู้ว่าแต่ละด้านส่งผลกับเรื่องไหนในชีวิต',
     plainBack: (bodies) =>
       `ตอนคุณเกิด ดาวที่ดูแล${list(bodies.map((b) => PLAIN_BODY[b].label))}กำลังเดินถอยหลังบนฟ้า โหรไทยถือว่าของดีจาก${bodies.length > 1 ? 'ด้านเหล่านี้' : 'ด้านนี้'}จะมาช้าหรือมาในแบบที่ไม่คาดคิด จึงต้องใจเย็น`,
@@ -397,14 +402,14 @@ export const TH: ThaiWords = {
   },
   relations: {
     title: 'ดาวกุม ดาวเล็ง และกระแสพิเศษ',
-    plainTitle: 'ด้านต่างๆ ของคุณทำงานร่วมกันอย่างไร',
+    plainTitle: 'นิสัยไหนหนุนกัน นิสัยไหนขัดกัน',
     intro: 'โหราศาสตร์ไทยถือว่าดาวที่อยู่ราศีเดียวกัน (กุม) หรืออยู่ตรงข้ามกัน (เล็ง) เป็นความสัมพันธ์ที่แรงที่สุดในดวง',
     bullet: (o) => `${point(o.from)}กับ${point(o.to)} ${ASPECT[o.kind]}${o.pairs.length ? ` และเป็น${list(o.pairs.map((k) => PAIR[k]))}` : ''}`,
     label: (x) => (x === 'ascendant' ? 'ภาพแรกที่คนเห็น' : PLAIN_BODY[x].label),
     plainFirst: (l) =>
       `ความเชื่อมโยงที่แน่นที่สุดในดวงผูก${l.a}กับ${l.b}ไว้ด้วยกัน${l.good === true ? ' และสองด้านนี้ช่วยกันดี' : l.good === false ? ' แต่สองด้านนี้ดึงกันไปคนละทาง' : ''} สองด้านนี้ของคุณแทบไม่ทำงานแยกกัน`,
     plainGood: (l) => `${l.a}กับ${l.b}ช่วยกันดี ใช้คู่นี้ให้เป็นประโยชน์`,
-    plainBad: (l) => `${l.a}กับ${l.b}ดึงกันไปคนละทาง ให้เวลาและพื้นที่กับแต่ละด้านแยกกัน`,
+    plainBad: (l) => `${l.a}กับ${l.b}ดึงกันไปคนละทาง อย่าเอาสองเรื่องนี้มาปนกัน`,
     plainNeutral: 'ความเชื่อมโยงเหล่านี้ไม่ได้ดีหรือร้ายชัดเจน จะออกมาแบบไหนขึ้นกับว่าคุณใช้มันอย่างไร',
   },
   houses: {
@@ -420,17 +425,17 @@ export const TH: ThaiWords = {
   },
   tanusesh: {
     title: 'ตนุเศษ',
-    plainTitle: 'อะไรช่วยให้คุณสบายดี',
+    plainTitle: 'ใจจริงของคุณ',
     p: (o) =>
-      `ตนุเศษของคุณคือ${dayPlanetName(o.planet)} ตำราถือเป็นเครื่องหมายของตัวเราอีกตัวหนึ่ง บอกว่าร่างกายและโชคตอบสนองอย่างไร ดาวนี้อยู่${sign(o.sign)}${o.house ? ` ใน${houseName(o.house)}` : ''} เรื่อง${HOUSE_TEXT[(o.house ?? 1) - 1].about}จึงมีผลต่อความเป็นอยู่ของคุณมากกว่าที่เห็น`,
-    plain1: (b) => `โหรไทยดูอีกจุดหนึ่งเพื่อบอกว่าอะไรช่วยให้ร่างกายและโชคของคุณอยู่ในสภาพดี สำหรับคุณ จุดนี้ผูกกับ${PLAIN_BODY[b].label}`,
-    plain2: (h) => `จุดนี้ชี้ไปที่เรื่อง${PLAIN_HOUSE[h - 1]} เรื่องนี้จึงสำคัญต่อความเป็นอยู่ของคุณมากกว่าที่คิด ดูแลเรื่องนี้ให้เรียบร้อยแล้วมักรู้สึกดีขึ้น`,
+      `ตนุเศษของคุณคือ${dayPlanetName(o.planet)} เป็นตัวแทนของตัวเราอีกดวงหนึ่ง บอกนิสัยข้างใน ความรู้สึก และสิ่งที่ใจต้องการ ดาวนี้อยู่${sign(o.sign)}${o.house ? ` ใน${houseName(o.house)}` : ''} ใจคุณจึงผูกอยู่กับเรื่อง${HOUSE_TEXT[(o.house ?? 1) - 1].about}มากกว่าที่คนอื่นเห็น`,
+    plain1: (b) => `โหรไทยมีดาวอีกดวงไว้ดูว่าข้างในคุณเป็นคนแบบไหน ของคุณคือดาวที่ดูแล${PLAIN_BODY[b].label} ด้านนี้จึงใกล้ตัวจริงของคุณที่สุด`,
+    plain2: (h) => `สิ่งที่ใจคุณต้องการจริงๆ เกี่ยวกับเรื่อง${PLAIN_HOUSE[h - 1]} เวลาต้องตัดสินใจเรื่องใหญ่ ลองถามตัวเองว่าทางเลือกนั้นดีกับเรื่องนี้แค่ไหน`,
   },
   moon: {
     title: 'ฤกษ์ประจำตัว',
     plainTitle: 'สัญชาตญาณและโชค',
     p: (n) =>
-      `ตอนเกิด ดวงจันทร์อยู่ฤกษ์${n.th} (ฤกษ์ที่ ${n.index + 1} ใน 27 ฤกษ์ บาทที่ ${n.quarter}) อยู่ในหมู่${S.REUK_TH[n.reuk]} คือ${REUK[n.reuk]} ฤกษ์นี้บอกสัญชาตญาณและโชคแบบที่คุณดึงดูดเข้ามา`,
+      `ตอนเกิด ดวงจันทร์อยู่ฤกษ์${n.th} (ฤกษ์ที่ ${n.index} ใน 27 ฤกษ์ บาทที่ ${n.quarter}) อยู่ในหมู่${S.REUK_TH[n.reuk]} คือ${REUK[n.reuk]} ฤกษ์นี้บอกสัญชาตญาณและโชคแบบที่คุณดึงดูดเข้ามา`,
     plain1: 'ตำแหน่งของดวงจันทร์ตอนคุณเกิดบอกสัญชาตญาณและโชคแบบที่คุณดึงดูดเข้ามา',
     plain2: (r) => PLAIN_REUK[r],
   },
@@ -457,7 +462,7 @@ export const TH: ThaiWords = {
     p3: (age, p) => `ปีนี้ (อายุย่าง ${age}) ทักษาจรตกที่${dayPlanetName(p)} คาดได้ว่าจะมีเรื่อง${MAHA[p]}`,
     plain1: (p, end) => `คติไทยแบ่งชีวิตเป็นแปดช่วงยาว ตอนนี้คุณอยู่ในช่วงที่เด่นเรื่อง${PLAIN_MAHA[p].theme} ไปจนถึง ${date(end)} ${PLAIN_MAHA[p].tip}`,
     plain2: (p, end) => `ในช่วงนี้มีช่วงสั้นกว่าซ้อนอยู่จนถึง ${date(end)} เพิ่มเรื่อง${PLAIN_MAHA[p].theme}`,
-    plain3: (p) => `ปีนี้เอนไปทางเรื่อง${PLAIN_MAHA[p].theme} ${PLAIN_MAHA[p].tip}`,
+    plain3: (p) => `ปีนี้เด่นเรื่อง${PLAIN_MAHA[p].theme} ${PLAIN_MAHA[p].tip}`,
     bullet: (r) => `${dayPlanetName(r.lord)} อายุ ${r.startAge} ปี (${date(r.start)} ถึง ${date(r.end)}) ${MAHA[r.lord]}`,
   },
   transits: {

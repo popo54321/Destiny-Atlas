@@ -82,7 +82,7 @@ export const CLINE = {
   noRite: b('No ceremony needed that we could find. Start whenever you like.', 'ไม่พบว่าต้องทำพิธีก่อน เริ่มใช้ได้เลย'),
   namo: b('Before you put it on, put your palms together, say นะโม three times and ask for its protection (อาราธนา).', 'ก่อนสวม พนมมือ ตั้งนะโม 3 จบ แล้วอาราธนาขอให้คุ้มครอง'),
   aboveWaist: b('Wear it on the neck or anywhere above the waist, not in a trouser pocket.', 'สวมคอหรือไว้เหนือเอว ไม่ใส่กระเป๋ากางเกง'),
-  precepts: b('Keep good conduct. Belief says it protects people who do.', 'ประพฤติตัวดี เชื่อกันว่าของจะคุ้มครองคนที่อยู่ในศีลธรรม'),
+  precepts: b('Keep good conduct. Belief says it protects people who do.', 'ประพฤติตัวดี เชื่อกันว่าสิ่งศักดิ์สิทธิ์คุ้มครองคนที่มีศีลธรรม'),
   returnShrine: b('Take it back to a shrine after about a year, often at New Year. The shrine burns it in a sacred fire.', 'ครบราวหนึ่งปีนำไปคืนศาลเจ้า นิยมไปช่วงปีใหม่ ศาลเจ้าจะเผาในกองไฟศักดิ์สิทธิ์'),
   binSalt: b('If you can’t get back to one, wrap it in white paper with a little salt before you throw it away.', 'ถ้ากลับไปคืนไม่ได้ ให้ห่อกระดาษขาวพร้อมเกลือเล็กน้อยก่อนทิ้ง'),
 } as const

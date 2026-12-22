@@ -27,7 +27,8 @@ const slotAt = (slots: TimeSlot[], m: number) => slots.find((s) => s.from <= m &
 
 function wellFormed(r: ArtDay) {
   const s = r.slots!
-  expect(s.length).toBeGreaterThan(8)
+  // A whole evening under one bar (new moon, the Moon in the 8th) is one slot, so a day can have as few as this.
+  expect(s.length).toBeGreaterThan(4)
   expect(r.slotsNote).toBeTruthy()
   expect(s[0].from).toBe(0)
   expect(s[s.length - 1].to).toBe(1440)
@@ -101,7 +102,8 @@ describe('Hindu choghadiya', () => {
     // shreekundli.com/choghadiya/bangkok/25-05-2026: sunrise 05:50, sunset 18:40; day Amrit 05:50, Kaal 07:26, Shubh 09:02,
     // Rog 10:39, Udveg 12:15, Char 13:51, Labh 15:27, Amrit 17:04; night Char 18:40, Rog 20:04, Kaal 21:27, Labh 22:51–00:15.
     // Rahu Kalam on Monday is the 2nd eighth of daylight, Yamaganda the 4th, Gulika the 6th.
-    const s = day('vedic', '2026-05-25', 'contract', null).slots!
+    // A prayer, so that the choghadiya show whole: for a start they are cut where the star or lunar day turns (J25).
+    const s = day('vedic', '2026-05-25', 'prayer', null).slots!
     const near = (label: RegExp, from: string, to: string, rating: TimeSlot['rating']) => {
       const x = s.find((y) => label.test(y.label) && Math.abs(y.from - min(from)) <= 2)
       expect(x, `${label} at ${from}`).toBeTruthy()
@@ -122,7 +124,7 @@ describe('Hindu choghadiya', () => {
     // Abhijit muhurta (noon ± 1/30 of daylight) is good where Yamaganda does not cover it.
     expect(s.some((x) => x.label === 'Abhijit muhurta' && x.rating === 'good' && Math.abs(x.from - min('12:15')) <= 2)).toBe(true)
     // The next day opens with the end of Monday night's Labh, then Udveg 00:15.
-    const t = day('vedic', '2026-05-26', 'contract', null).slots!
+    const t = day('vedic', '2026-05-26', 'prayer', null).slots!
     expect(t[0].label).toBe("Labh choghadiya (gain), Monday's night")
     expect(Math.abs(t[0].to - 15)).toBeLessThanOrEqual(2)
     expect(t[1].label).toMatch(/^Udveg choghadiya \(anxiety\), Monday's night/)

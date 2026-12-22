@@ -41,13 +41,19 @@ export const BAZI_GD_PLAIN_EN: BaziGdWords = {
     const reasons: string[] = []
     const warnings: string[] = []
     if (f.nothing) warnings.push(withTerm('The Chinese almanac says today is good for nothing important.', '诸事不宜'))
+    if (f.monthBreak === 'ban') warnings.push(withTerm('Today breaks with the month: the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.', '月破, 建除 破'))
+    if (f.onlyListed) warnings.push(withTerm(f.onlyListed.length ? `The almanac allows only ${lowerActs(f.onlyListed)} today, and nothing else.` : 'The almanac allows nothing beyond everyday business today.', '餘事勿取'))
+    if (f.wedding?.yearBreak) warnings.push(withTerm('Today clashes with the year itself. Many families avoid such a day for a wedding.', '歲破'))
+    if (f.wedding?.eve) warnings.push(f.wedding.eve === '四離' ? withTerm('Tomorrow is an equinox or solstice, and custom avoids weddings on the day before.', '四離') : withTerm('Tomorrow a new season begins, and custom avoids weddings on the day before.', '四絕'))
+    if (f.wedding?.sanNiang) warnings.push(withTerm(`Day ${f.wedding.sanNiang} of the Chinese lunar month: some families don't hold weddings on it.`, '三娘煞'))
     if (f.suits.length) reasons.push(withTerm(`The almanac marks today good for ${lowerActs(f.suits)}.`, `宜 ${f.suits.join(' ')}`))
     if (f.avoid.length) warnings.push(withTerm(`The almanac says avoid ${lowerActs(f.avoid)} today.`, `忌 ${f.avoid.join(' ')}`))
     if (f.yellow) reasons.push(withTerm('A lucky day in the Chinese almanac.', godTerm(true, f.god)))
     else warnings.push(withTerm('An unlucky day in the Chinese almanac.', godTerm(false, f.god)))
     const off = `建除 ${f.officer} ${f.officerEn}`
     if (f.officerGood === true) reasons.push(withTerm('Today is a good day in the almanac’s 12-day cycle.', off))
-    else if (f.officerGood === false) warnings.push(withTerm('Today is a weak day in the almanac’s 12-day cycle: poor for new starts.', off))
+    else if (f.monthBreak === 'allowed') reasons.push(withTerm('Today breaks with the month, but this is one of the few things the almanac still allows on it.', '月破, 建除 破'))
+    else if (f.officerGood === false && !f.monthBreak) warnings.push(withTerm('Today is a weak day in the almanac’s 12-day cycle: poor for new starts.', off))
     if (f.mansion) reasons.push(withTerm('The star group that rules today is a lucky one.', `二十八宿 ${f.mansion}`))
     const p = f.person
     if (p) {

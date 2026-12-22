@@ -56,6 +56,8 @@ export interface ZiweiWords {
   palaceRef: (p: PalaceName) => string
   brightNote: (kind: 'strong' | 'weak', bright: string) => string
   /** "a natural leader", or "a mix of a natural leader and a steady, reliable keeper". */
+  /** Added to a harsh star that behaves in its palace (廟, 旺) or does harm there (陷, 不). */
+  harshNote: { tame: string; rough: string }
   who: (likes: string[]) => string
   gifts: (g: string[]) => string
   areaNone: string

@@ -12,6 +12,50 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'One answer everywhere, and good days you can rely on',
+      notes: [
+        'Home, Today, Year ahead and Compatibility now give the same answer when you choose one tradition. What to see has a new choice: Thai and Chinese together.',
+        'Good days: the best time, the table of hours and the advice beside each hour always agree. Some days that looked good but break an old rule are now marked to avoid.',
+        'Feng shui reads an older home by the 20 years we are in now, and starts with where to sleep, where to work and which part to leave alone this year.',
+        'Many smaller fixes: the Thai rising sign for people born abroad, Korean and Chinese lucky elements, Hindu colours, and more.',
+      ],
+    },
+    th: {
+      title: 'ดูหน้าไหนก็ได้คำตอบเดียวกัน และหาฤกษ์แล้วข้อมูลไม่ขัดกัน',
+      notes: [
+        'เลือกดูศาสตร์เดียว แล้วหน้าแรก วันนี้ ปีข้างหน้า และสมพงษ์จะให้คำตอบตรงกัน และเลือกดูแบบไทยรวมกับจีนได้แล้ว',
+        'หาฤกษ์: เวลาที่ดีที่สุด ตารางเวลา และคำแนะนำของแต่ละช่วงตรงกันเสมอ บางวันที่เคยขึ้นว่าดีแต่ผิดหลักของตำรา ตอนนี้ขึ้นว่าควรเลี่ยง',
+        'ฮวงจุ้ย: บ้านเก่าอ่านตามยุค 20 ปีที่เราอยู่ตอนนี้ และบอกก่อนเลยว่าควรนอนตรงไหน ทำงานตรงไหน และปีนี้ไม่ควรยุ่งกับมุมไหน',
+        'แก้จุดเล็กๆ อีกหลายจุด เช่น ลัคนาของคนที่เกิดต่างประเทศ ธาตุที่ถูกกับดวงแบบเกาหลีและจีน และสีมงคลแบบอินเดีย',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Clash year, your birthday, and 72 more dreams',
+      notes: [
+        'New: Clash year (ปีชง) tells you if your animal clashes with 2027 or any other year, on the Thai and the Chinese list, and what people do about it.',
+        'New: Your birthday shows the Buddha image, prayer, colour and birth-year pagoda for the day you were born.',
+        'Dreams: type it the way you would tell a friend. There are 125 dreams now, and Signs has the same search.',
+        'Lucky names and numbers gives the right answer for +66 numbers, plates and names with a title. It also checks house numbers and bank accounts, says what to change, and compares up to ten.',
+        'Japanese lucky days now match the calendars printed in Japan.',
+      ],
+    },
+    th: {
+      title: 'ปีชง วันเกิดของคุณ และความฝันเพิ่มอีก 72 เรื่อง',
+      notes: [
+        'ใหม่: หน้าปีชง ดูได้ว่าปีนักษัตรของคุณชงกับปี 2570 หรือปีไหนๆ ไหม ทั้งแบบไทยและแบบจีน พร้อมวิธีแก้ชงที่คนนิยมทำ',
+        'ใหม่: หน้าวันเกิดของคุณ มีพระประจำวันเกิด บทสวด สีประจำวัน และพระธาตุประจำปีเกิด',
+        'ทำนายฝัน: พิมพ์เล่าเหมือนเล่าให้เพื่อนฟังได้เลย ตอนนี้มี 125 เรื่อง และหน้าลางก็ค้นแบบเดียวกันได้',
+        'ชื่อและเลขมงคล: เบอร์ที่ขึ้นต้นด้วย +66 ทะเบียนรถ และชื่อที่มีคำนำหน้า ได้ผลถูกต้องแล้ว เช็กบ้านเลขที่กับเลขบัญชีได้ บอกว่าควรเปลี่ยนตรงไหน และเทียบกันได้ถึง 10 รายการ',
+        'วันมงคลแบบญี่ปุ่นตรงกับปฏิทินที่พิมพ์ในญี่ปุ่นแล้ว',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'More respectful Thai in Places to pray',
       notes: [
         'In the Thai version, the texts about kings, Buddha images, monks and gods now use the proper respectful words.',

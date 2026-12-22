@@ -6,6 +6,7 @@ export const TH: LensWords = {
   panelHelp: 'ทุกหน้าจะแสดงแค่สิ่งที่เลือกตรงนี้ จะเลือกศาสตร์ของชาติเดียว หลายชาติรวมกัน ศาสตร์เดียว หรือดูทั้งหมดก็ได้',
   everything: 'ทั้งหมด',
   everythingNote: 'ครบทั้ง 6 ชาติ 9 ศาสตร์',
+  mixNote: 'ดูทั้งสองแบบ',
   family: (name) => name,
   allOfFamily: (name) => `${name} ทั้งหมด`,
   orOneArt: 'หรือเลือกศาสตร์เดียว:',
@@ -19,4 +20,7 @@ export const TH: LensWords = {
   turnOnCombine: 'รวมเป็นคำตอบเดียว',
   allTogether: 'ทุกศาสตร์รวมกัน',
   otherTraditions: 'ตำราชาติอื่นว่าอย่างไร',
+  onlyFrom: (name) => `แสดงเฉพาะตำรา${name} ตามที่เลือกไว้ที่ปุ่ม “ดูศาสตร์ไหน” ด้านบน`,
+  showAll: 'ดูทั้งหมด',
+  noneYet: (name) => `ตรงนี้ยังไม่มีของตำรา${name} เลยแสดงให้ดูทั้งหมด`,
 }

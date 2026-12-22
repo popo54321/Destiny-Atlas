@@ -16,7 +16,7 @@ import { bestDays, monthPlan, type PlanDay } from '../../planner/month.ts'
 import { BestDays, HowItWorks, type HeadOf } from '../../planner/MonthGrid.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { shiftMonth as shift, thisMonth, todayIso } from '../../calendar/monthShift.ts'
-import { tradMonth, type TradDay } from '../../calendar/month/dates.ts'
+import { gridKey, tradMonth, type TradDay } from '../../calendar/month/dates.ts'
 import { festivalCultures, monthFestivals, shortName, type DayFestival } from '../../calendar/month/festivals.ts'
 import { dotOf, type Dot } from '../../calendar/month/choice.ts'
 import { MONTH_GRID_WORDS } from '../../calendar/month/words.ts'
@@ -72,9 +72,10 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const best = useMemo(() => bestDays(plan, (o) => officerTone(o) !== 'bad'), [plan])
   const trad = useMemo(() => tradMonth(culture, ym.year, ym.month, lang), [culture, ym.year, ym.month, lang])
   const fests = useMemo(() => monthFestivals(ym.year, ym.month, festivalCultures(culture, cultures)), [culture, cultures, ym.year, ym.month])
+  const key = gridKey(culture, trad, lang)
   const now = thisMonth()
   const years = Array.from({ length: 11 }, (_, k) => now.year - 1 + k)
-  if (!who) return <p className="card small">{w.noPerson}</p>
+  const forWhom = who?.name ?? dw.everyone
   const n = daysInMonth(ym.year, ym.month)
   const isos = Array.from({ length: n }, (_, k) => isoOf({ year: ym.year, month: ym.month, day: k + 1 }))
   const lead = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()
@@ -115,7 +116,13 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const month = (
     <>
       <h3>{w.title(w.months[ym.month - 1], ym.year)}</h3>
-      <p className="small muted">{beside ? dw.monthIntroWide(who.name, mw.smallDate[culture]) : dw.monthIntro(who.name, mw.smallDate[culture])}</p>
+      <p className="small muted">{beside ? dw.monthIntroWide(forWhom, mw.smallDate[culture]) : dw.monthIntro(forWhom, mw.smallDate[culture])}</p>
+      {/* With no birth details the dates, festivals and general day dots still show (ROADMAP J22). */}
+      {!who && (
+        <p className="small">
+          {w.noPerson} <a href="#people">{w.enterBirthDetails}</a>
+        </p>
+      )}
       <div className="plan-nav">
         <button className="btn secondary" onClick={() => setYm(shift(ym, -1))} aria-label={w.prevMonth}>
           ‹ {w.prevMonth}
@@ -172,9 +179,21 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
       </div>
       <p className="small muted mg-legend">
         {dw.legend} {dotSource}
-        {chinese && ` ${dw.legendClash}`}
+        {chinese && views && ` ${dw.legendClash}`}
       </p>
-      {chinese ? (
+      {key && (
+        <section className="mg-key small">
+          <b>{key.title}</b>
+          <ul>
+            {key.items.map((k) => (
+              <li key={k.term}>
+                <b>{k.word}:</b> {k.text} <span className="cal-term">{k.term}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {chinese && views ? (
         <BestDays days={best} lang={lang} monthName={w.months[ym.month - 1]} />
       ) : (
         allIn && (
@@ -196,7 +215,7 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
           </section>
         )
       )}
-      {chinese && <HowItWorks lang={lang} />}
+      {chinese && views && <HowItWorks lang={lang} />}
     </>
   )
   if (beside)
@@ -259,6 +278,7 @@ function Cell({ iso, weekday, trad, fests, dot, plan, today, selected, lang, onO
     dayMonth(iso, lang),
     today ? dw.today : '',
     trad?.full.text ?? '',
+    trad?.labelSaid ?? '',
     ...fests.map((f) => f.festival.names[lang]),
     dot ? verdict[dot === 'bad' ? 'avoid' : dot] : '',
     clash ? dw.clashMark : '',
@@ -270,8 +290,9 @@ function Cell({ iso, weekday, trad, fests, dot, plan, today, selected, lang, onO
       {dot && <span className={`mg-dot ${dot}`} aria-hidden="true" />}
       <span className="mg-num">{day}</span>
       {trad && <span className="mg-trad">{trad.short}</span>}
+      {trad?.word && <span className="mg-word">{trad.word}</span>}
       {label && (
-        <span className={`mg-label${starting.length ? ' fest' : ''}`}>
+        <span className={`mg-label${starting.length ? ' fest' : trad?.labelBad ? ' bad' : ''}${!starting.length && trad?.word ? ' wrap' : ''}`}>
           {label}
           {starting.length > 1 && ` +${starting.length - 1}`}
         </span>

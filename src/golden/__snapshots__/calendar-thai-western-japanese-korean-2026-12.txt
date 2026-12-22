@@ -2094,6 +2094,7 @@
 
 [
   {
+    "choku": "開",
     "date": {
       "day": 1,
       "month": 12,
@@ -2102,6 +2103,7 @@
     "ganzhi": "己酉",
     "lunar": {
       "day": 23,
+      "leap": false,
       "month": 10
     },
     "marks": [
@@ -2109,9 +2111,11 @@
     ],
     "monthBranch": "亥",
     "rokuyo": "友引",
+    "spells": [],
     "star": 6
   },
   {
+    "choku": "閉",
     "date": {
       "day": 2,
       "month": 12,
@@ -2120,6 +2124,7 @@
     "ganzhi": "庚戌",
     "lunar": {
       "day": 24,
+      "leap": false,
       "month": 10
     },
     "marks": [
@@ -2127,9 +2132,11 @@
     ],
     "monthBranch": "亥",
     "rokuyo": "先負",
+    "spells": [],
     "star": 5
   },
   {
+    "choku": "建",
     "date": {
       "day": 3,
       "month": 12,
@@ -2138,6 +2145,7 @@
     "ganzhi": "辛亥",
     "lunar": {
       "day": 25,
+      "leap": false,
       "month": 10
     },
     "marks": [
@@ -2145,9 +2153,11 @@
     ],
     "monthBranch": "亥",
     "rokuyo": "仏滅",
+    "spells": [],
     "star": 4
   },
   {
+    "choku": "除",
     "date": {
       "day": 4,
       "month": 12,
@@ -2156,14 +2166,19 @@
     "ganzhi": "壬子",
     "lunar": {
       "day": 26,
+      "leap": false,
       "month": 10
     },
-    "marks": [],
+    "marks": [
+      "鬼宿日"
+    ],
     "monthBranch": "亥",
     "rokuyo": "大安",
+    "spells": [],
     "star": 3
   },
   {
+    "choku": "満",
     "date": {
       "day": 5,
       "month": 12,
@@ -2172,14 +2187,17 @@
     "ganzhi": "癸丑",
     "lunar": {
       "day": 27,
+      "leap": false,
       "month": 10
     },
     "marks": [],
     "monthBranch": "亥",
     "rokuyo": "赤口",
+    "spells": [],
     "star": 2
   },
   {
+    "choku": "平",
     "date": {
       "day": 6,
       "month": 12,
@@ -2188,17 +2206,20 @@
     "ganzhi": "甲寅",
     "lunar": {
       "day": 28,
+      "leap": false,
       "month": 10
     },
     "marks": [
-      "寅の日",
-      "不成就日"
+      "不成就日",
+      "寅の日"
     ],
     "monthBranch": "亥",
     "rokuyo": "先勝",
+    "spells": [],
     "star": 1
   },
   {
+    "choku": "平",
     "date": {
       "day": 7,
       "month": 12,
@@ -2207,14 +2228,17 @@
     "ganzhi": "乙卯",
     "lunar": {
       "day": 29,
+      "leap": false,
       "month": 10
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "友引",
+    "spells": [],
     "star": 9
   },
   {
+    "choku": "定",
     "date": {
       "day": 8,
       "month": 12,
@@ -2223,14 +2247,17 @@
     "ganzhi": "丙辰",
     "lunar": {
       "day": 30,
+      "leap": false,
       "month": 10
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "先負",
+    "spells": [],
     "star": 8
   },
   {
+    "choku": "執",
     "date": {
       "day": 9,
       "month": 12,
@@ -2239,6 +2266,7 @@
     "ganzhi": "丁巳",
     "lunar": {
       "day": 1,
+      "leap": false,
       "month": 11
     },
     "marks": [
@@ -2246,9 +2274,11 @@
     ],
     "monthBranch": "子",
     "rokuyo": "大安",
+    "spells": [],
     "star": 7
   },
   {
+    "choku": "破",
     "date": {
       "day": 10,
       "month": 12,
@@ -2257,14 +2287,17 @@
     "ganzhi": "戊午",
     "lunar": {
       "day": 2,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "赤口",
+    "spells": [],
     "star": 6
   },
   {
+    "choku": "危",
     "date": {
       "day": 11,
       "month": 12,
@@ -2273,14 +2306,17 @@
     "ganzhi": "己未",
     "lunar": {
       "day": 3,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "先勝",
+    "spells": [],
     "star": 5
   },
   {
+    "choku": "成",
     "date": {
       "day": 12,
       "month": 12,
@@ -2289,14 +2325,17 @@
     "ganzhi": "庚申",
     "lunar": {
       "day": 4,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "友引",
+    "spells": [],
     "star": 4
   },
   {
+    "choku": "収",
     "date": {
       "day": 13,
       "month": 12,
@@ -2305,6 +2344,7 @@
     "ganzhi": "辛酉",
     "lunar": {
       "day": 5,
+      "leap": false,
       "month": 11
     },
     "marks": [
@@ -2312,9 +2352,11 @@
     ],
     "monthBranch": "子",
     "rokuyo": "先負",
+    "spells": [],
     "star": 3
   },
   {
+    "choku": "開",
     "date": {
       "day": 14,
       "month": 12,
@@ -2323,14 +2365,17 @@
     "ganzhi": "壬戌",
     "lunar": {
       "day": 6,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "仏滅",
+    "spells": [],
     "star": 2
   },
   {
+    "choku": "閉",
     "date": {
       "day": 15,
       "month": 12,
@@ -2339,6 +2384,7 @@
     "ganzhi": "癸亥",
     "lunar": {
       "day": 7,
+      "leap": false,
       "month": 11
     },
     "marks": [
@@ -2346,9 +2392,11 @@
     ],
     "monthBranch": "子",
     "rokuyo": "大安",
+    "spells": [],
     "star": 1
   },
   {
+    "choku": "建",
     "date": {
       "day": 16,
       "month": 12,
@@ -2357,17 +2405,21 @@
     "ganzhi": "甲子",
     "lunar": {
       "day": 8,
+      "leap": false,
       "month": 11
     },
     "marks": [
       "天赦日",
-      "一粒万倍日"
+      "一粒万倍日",
+      "甲子の日"
     ],
     "monthBranch": "子",
     "rokuyo": "赤口",
+    "spells": [],
     "star": 1
   },
   {
+    "choku": "除",
     "date": {
       "day": 17,
       "month": 12,
@@ -2376,14 +2428,17 @@
     "ganzhi": "乙丑",
     "lunar": {
       "day": 9,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "先勝",
+    "spells": [],
     "star": 2
   },
   {
+    "choku": "満",
     "date": {
       "day": 18,
       "month": 12,
@@ -2392,17 +2447,20 @@
     "ganzhi": "丙寅",
     "lunar": {
       "day": 10,
+      "leap": false,
       "month": 11
     },
     "marks": [
-      "寅の日",
-      "三隣亡"
+      "三隣亡",
+      "寅の日"
     ],
     "monthBranch": "子",
     "rokuyo": "友引",
+    "spells": [],
     "star": 3
   },
   {
+    "choku": "平",
     "date": {
       "day": 19,
       "month": 12,
@@ -2411,14 +2469,17 @@
     "ganzhi": "丁卯",
     "lunar": {
       "day": 11,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "先負",
+    "spells": [],
     "star": 4
   },
   {
+    "choku": "定",
     "date": {
       "day": 20,
       "month": 12,
@@ -2427,14 +2488,17 @@
     "ganzhi": "戊辰",
     "lunar": {
       "day": 12,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "仏滅",
+    "spells": [],
     "star": 5
   },
   {
+    "choku": "執",
     "date": {
       "day": 21,
       "month": 12,
@@ -2443,17 +2507,20 @@
     "ganzhi": "己巳",
     "lunar": {
       "day": 13,
+      "leap": false,
       "month": 11
     },
     "marks": [
-      "己巳の日",
-      "不成就日"
+      "不成就日",
+      "己巳の日"
     ],
     "monthBranch": "子",
     "rokuyo": "大安",
+    "spells": [],
     "star": 6
   },
   {
+    "choku": "破",
     "date": {
       "day": 22,
       "month": 12,
@@ -2462,14 +2529,19 @@
     "ganzhi": "庚午",
     "lunar": {
       "day": 14,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "赤口",
+    "spells": [
+      "大犯土"
+    ],
     "star": 7
   },
   {
+    "choku": "危",
     "date": {
       "day": 23,
       "month": 12,
@@ -2478,14 +2550,19 @@
     "ganzhi": "辛未",
     "lunar": {
       "day": 15,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "先勝",
+    "spells": [
+      "大犯土"
+    ],
     "star": 8
   },
   {
+    "choku": "成",
     "date": {
       "day": 24,
       "month": 12,
@@ -2494,14 +2571,19 @@
     "ganzhi": "壬申",
     "lunar": {
       "day": 16,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "友引",
+    "spells": [
+      "大犯土"
+    ],
     "star": 9
   },
   {
+    "choku": "収",
     "date": {
       "day": 25,
       "month": 12,
@@ -2510,14 +2592,19 @@
     "ganzhi": "癸酉",
     "lunar": {
       "day": 17,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "先負",
+    "spells": [
+      "大犯土"
+    ],
     "star": 1
   },
   {
+    "choku": "開",
     "date": {
       "day": 26,
       "month": 12,
@@ -2526,14 +2613,19 @@
     "ganzhi": "甲戌",
     "lunar": {
       "day": 18,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "仏滅",
+    "spells": [
+      "大犯土"
+    ],
     "star": 2
   },
   {
+    "choku": "閉",
     "date": {
       "day": 27,
       "month": 12,
@@ -2542,6 +2634,7 @@
     "ganzhi": "乙亥",
     "lunar": {
       "day": 19,
+      "leap": false,
       "month": 11
     },
     "marks": [
@@ -2549,9 +2642,13 @@
     ],
     "monthBranch": "子",
     "rokuyo": "大安",
+    "spells": [
+      "大犯土"
+    ],
     "star": 3
   },
   {
+    "choku": "建",
     "date": {
       "day": 28,
       "month": 12,
@@ -2560,6 +2657,7 @@
     "ganzhi": "丙子",
     "lunar": {
       "day": 20,
+      "leap": false,
       "month": 11
     },
     "marks": [
@@ -2567,9 +2665,13 @@
     ],
     "monthBranch": "子",
     "rokuyo": "赤口",
+    "spells": [
+      "大犯土"
+    ],
     "star": 4
   },
   {
+    "choku": "除",
     "date": {
       "day": 29,
       "month": 12,
@@ -2578,6 +2680,7 @@
     "ganzhi": "丁丑",
     "lunar": {
       "day": 21,
+      "leap": false,
       "month": 11
     },
     "marks": [
@@ -2585,9 +2688,11 @@
     ],
     "monthBranch": "子",
     "rokuyo": "先勝",
+    "spells": [],
     "star": 5
   },
   {
+    "choku": "満",
     "date": {
       "day": 30,
       "month": 12,
@@ -2596,17 +2701,22 @@
     "ganzhi": "戊寅",
     "lunar": {
       "day": 22,
+      "leap": false,
       "month": 11
     },
     "marks": [
-      "寅の日",
-      "三隣亡"
+      "三隣亡",
+      "寅の日"
     ],
     "monthBranch": "子",
     "rokuyo": "友引",
+    "spells": [
+      "小犯土"
+    ],
     "star": 6
   },
   {
+    "choku": "平",
     "date": {
       "day": 31,
       "month": 12,
@@ -2615,11 +2725,15 @@
     "ganzhi": "己卯",
     "lunar": {
       "day": 23,
+      "leap": false,
       "month": 11
     },
     "marks": [],
     "monthBranch": "子",
     "rokuyo": "先負",
+    "spells": [
+      "小犯土"
+    ],
     "star": 7
   }
 ]

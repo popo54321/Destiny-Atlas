@@ -7,7 +7,7 @@ import {
   STARS,
   monthPeriod,
   relation,
-  solarYearMonth,
+  boardsAt,
   yearPeriod,
   type DirectionInfo,
   type NineStarChart,
@@ -101,7 +101,7 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
     ],
   })
 
-  const now = solarYearMonth(today.getTime())
+  const now = boardsAt(today.getTime())
   for (const y of [now.year, now.year + 1]) {
     const p = yearPeriod(c, y)
     const d = dirSummary(p.dirs, w)
@@ -170,7 +170,7 @@ export function nineStarReading(c: NineStarChart, today: Date = new Date(), lang
 }
 
 export function nineStarText(c: NineStarChart, name?: string, today: Date = new Date()): string {
-  const now = solarYearMonth(today.getTime())
+  const now = boardsAt(today.getTime())
   const lines = [`Nine Star Ki (九星気学) profile${name ? ` for ${name}` : ''}`]
   lines.push(`Main star 本命星: ${starName(c.honmei)} (birth solar year ${c.solarYear})`)
   lines.push(`Month star 月命星: ${starName(c.getsumei)}`)

@@ -1,4 +1,4 @@
-import type { Palace, Relation, Star } from './ninestar.ts'
+import type { Choku, Palace, Relation, Spell, Star } from './ninestar.ts'
 
 export interface StarText {
   nature: string
@@ -151,6 +151,32 @@ export const MARK_TEXT: Record<string, { en: string; good: boolean; text: string
   己巳の日: { en: 'earth-snake day', good: true, text: 'the strongest snake day, once every 60 days; very lucky for money' },
   不成就日: { en: 'day of no success', good: false, text: 'what you start does not come to anything; avoid new starts and contracts' },
   三隣亡: { en: 'ruin of three neighbours', good: false, text: 'avoided for building work and moving house' },
+  甲子の日: { en: 'rat day', good: true, text: 'day of Daikokuten, god of wealth, and the first of a new round of 60 days; good for starting something or visiting his shrine' },
+  鬼宿日: { en: 'the demon stays home', good: true, text: 'the demon stays in and troubles nobody, so it is lucky for almost everything; many people still avoid weddings' },
+}
+
+/** The spells of several days: one line for the day's panel. */
+export const SPELL_TEXT: Record<Spell, { en: string; good: boolean; text: string }> = {
+  天一天上: { en: 'direction god in heaven', good: true, text: 'for these 16 days the old direction god is away in heaven, so he closes no direction to you; old almanacs avoided weddings now' },
+  大犯土: { en: 'greater no-digging days', good: false, text: 'a week when the earth is left alone; put off digging, wells, graves and planting' },
+  小犯土: { en: 'lesser no-digging days', good: false, text: 'a second week when the earth is left alone; put off digging, wells, graves and planting' },
+  土用: { en: 'the earth god’s season', good: false, text: 'the 18 days or so before a new season; put off digging, foundations, first pillars and wall plastering' },
+}
+
+/** The twelve day officers (十二直): what the old almanac says each day is for (koyomi8.com/sub/rekicyuu_doc01.html). */
+export const CHOKU_TEXT: Record<Choku, { en: string; text: string }> = {
+  建: { en: 'Build', text: 'good for raising a house frame, starting a business, weddings and travel, but not for digging' },
+  除: { en: 'Clear out', text: 'good for sowing, digging a well and seeing a doctor, but not for weddings' },
+  満: { en: 'Full', text: 'good for moving house, travel, weddings and building' },
+  平: { en: 'Level', text: 'good for levelling ground, raising pillars, moving house and weddings' },
+  定: { en: 'Settle', text: 'good for moving house, weddings, buying and selling, but not for building work' },
+  執: { en: 'Hold', text: 'good for weddings, sowing and fitting out a house, but not for sorting out money' },
+  破: { en: 'Break', text: 'good only for arguing a case; not for building, moving house or weddings' },
+  危: { en: 'Danger', text: 'a day to do nothing bold; the old books allow only brewing sake' },
+  成: { en: 'Complete', text: 'good for engagements, weddings, opening a shop, building and moving house, but not for lawsuits' },
+  収: { en: 'Take in', text: 'good for harvest, buying and a new building, but not for weddings' },
+  開: { en: 'Open', text: 'good for weddings, wells and fitting out a house, but not for funerals' },
+  閉: { en: 'Shut', text: 'good for putting money away and building a grave, but not for travel or fitting out a house' },
 }
 
 export const ELEMENT_EN: Record<string, string> = { water: 'Water', earth: 'Earth', wood: 'Wood', metal: 'Metal', fire: 'Fire' }

@@ -10,6 +10,7 @@ const MOD_WORD = { cardinal: 'เหมาะกับเรื่องที�
 export const WESTERN_GD_PLAIN_TH: WesternGdWords = {
   ...WESTERN_GD_TH,
   moonMod: (s, mod) => withTerm(`ดวงจันทร์อยู่${SIGN[s]} ${MOD_WORD[mod]}`, MOD[mod]),
+  bodyPart: (signs) => withTerm(WESTERN_GD_TH.bodyPart(signs), 'ราศีกับร่างกาย'),
   exaltTaurus: withTerm('ดวงจันทร์มีกำลังมากที่สุดในราศีพฤษภ มั่นคงและให้ผลงอกงาม', 'อุจจ์'),
   homeCancer: withTerm('ดวงจันทร์อยู่ราศีกรกฎซึ่งเป็นบ้านของตัวเอง มีกำลังดี', 'เกษตร'),
   fallScorpio: withTerm('ดวงจันทร์อ่อนกำลังในราศีพิจิก อารมณ์ลึก เรื่องอาจกลายเป็นร้าย', 'นิจ'),

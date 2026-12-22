@@ -3,7 +3,8 @@
 // can be narrowed by whose belief and which part of the home. The data is in
 // src/sections/house/data.ts.
 import { useState } from 'react'
-import { startFilter } from '../../shared/lens/lens.ts'
+import { filterLabel } from '../../shared/lens/lensLabel.ts'
+import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -14,6 +15,7 @@ import type { TabProps } from '../../sections/types.ts'
 import { Lines, Part, Picker, Pills, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { Directions, MovingDay } from './Directions.tsx'
 import { openGoodDay } from './links.ts'
+import { openNames } from '../names/handoff.ts'
 import { filterTips, tipTopics } from './filters.ts'
 import { HOUSE_WORDS } from './words.ts'
 import './house.css'
@@ -60,7 +62,7 @@ export default function HousePage({ go }: TabProps) {
   const w = useWords(HOUSE_WORDS)
   const t = (b: Both) => pick(b, lang)
   // Starts on the culture chosen in the header (ROADMAP J16).
-  const [tradition, setTradition] = useState<HouseTradition | null>(() => startFilter(HOUSE_TRADITIONS))
+  const [tradition, setTradition] = useCultureFilter<HouseTradition>(HOUSE_TRADITIONS)
   const [topic, setTopic] = useState<HouseTopic | null>(null)
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {
@@ -88,8 +90,13 @@ export default function HousePage({ go }: TabProps) {
         <Directions go={go} />
         <MovingDay go={go} />
       </div>
+      <p className="house-number">
+        <button type="button" className="link-btn" onClick={() => openNames(go, 'house')}>
+          🔢 {w.numberLink}
+        </button>
+      </p>
       {/* Whose belief and which part of the home sit behind Adjust (ROADMAP J20). */}
-      <ShelfAdjust shown={tips.length} total={TIPS.length} on={[tradition && w.traditions[tradition], shownTopic && w.topics[shownTopic]].filter((x): x is string => !!x)} onClear={() => { setTradition(null); setTopic(null) }}>
+      <ShelfAdjust shown={tips.length} total={TIPS.length} on={[filterLabel(tradition, w.traditions, lang), shownTopic && w.topics[shownTopic]].filter((x): x is string => !!x)} onClear={() => { setTradition(null); setTopic(null) }}>
         <div className="shelf-filters">
           <Pills label={w.tradition} options={HOUSE_TRADITIONS.map((id) => ({ id, label: w.traditions[id] }))} value={tradition} onChange={setTradition} />
           <Picker label={w.topic} options={topics.map((id) => ({ id, label: w.topics[id] }))} value={shownTopic} onChange={setTopic} />

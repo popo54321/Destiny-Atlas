@@ -358,6 +358,11 @@ async function main() {
               await audit(`${tab}, first entry`)
             }
           }
+          // The clash year (J28) and Your birthday (J29), with their folds open.
+          for (const tab of ['chong', 'birthday']) {
+            await go(tab)
+            await audit(tab)
+          }
           // The feng shui compass (J9): the find card, the typing panel (a browser here has no compass),
           // the Adjust panel, then the answer with "Why?" opened (openAll opens the folds).
           await go('compass')
@@ -394,9 +399,15 @@ async function main() {
             await audit('names, Adjust panel')
             await closePanel()
           }
-          for (const [i, text] of [[1, 'สมศักดิ์ ใจดี'], [2, '081-234-5678'], [3, '1กข 4567']] as const) {
+          for (const [i, text] of [[1, 'สมศักดิ์ ใจดี'], [2, '081-234-5678'], [3, '1กข 4567'], [4, '122/19'], [5, '123-4-56789-0']] as const) {
             await page.locator('.shelf-switch button').nth(i - 1).click()
             await page.fill('.names-field input', text)
+            // The list to compare, opened and filled; a bank account has none.
+            const list = i === 1 ? 'พิพัฒน์\nกมล' : i === 2 ? '081 465 6545\n083 713 7071' : i === 3 ? '9กด 9999\nฮฮ 1335' : i === 4 ? '122/19\n7\n4' : ''
+            if (list) {
+              await page.locator('.names-compare-box').evaluate((d) => ((d as HTMLDetailsElement).open = true))
+              await page.fill('.names-compare textarea', list)
+            }
             await settle(page)
             await audit(`names, part ${i}`)
           }

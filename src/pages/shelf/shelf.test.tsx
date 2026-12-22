@@ -7,6 +7,7 @@ import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import { renderToStaticMarkup } from 'react-dom/server'
 import CharmsPage from '../charms/CharmsPage.tsx'
+import DreamsPage from '../dreams/DreamsPage.tsx'
 import PrayPage from '../pray/PrayPage.tsx'
 import SignsPage from '../signs/SignsPage.tsx'
 import { filterSigns, orderedReadings, signTraditions, topicCounts } from '../signs/filters.ts'
@@ -14,6 +15,8 @@ import { SIGNS } from '../../sections/signs/data.ts'
 import { filterStones } from '../charms/filters.ts'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from '../pray/filters.ts'
 import { suggestStones } from '../charms/bracelet.ts'
+import { DEFAULT_FORM } from '../../chart/formState.ts'
+import { _resetPeopleCache } from '../../people/people.ts'
 import { EmptyShelf } from './Shelf.tsx'
 import { STONES } from '../../sections/charms/data.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
@@ -30,7 +33,16 @@ afterEach(() => {
   root = null
   box?.remove()
   localStorage.clear()
+  _resetLensCache()
+  _resetPeopleCache()
 })
+/** A real person saved: birth details nobody has filled in are not read as a chart (ROADMAP J22). */
+function savePeople() {
+  const form = { ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31' }
+  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'po', form, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }))
+  _resetPeopleCache()
+}
+
 function show(el: React.ReactElement, lang: 'en' | 'th' = 'en') {
   localStorage.setItem('bazi.lang.v1', lang)
   box = document.createElement('div')
@@ -61,6 +73,7 @@ describe('Charms', () => {
     expect(box.textContent).toContain('people born on Sunday')
   })
   it('makes a bracelet from the chart: stones, a bead ring, the size and which wrist', () => {
+    savePeople()
     show(<CharmsPage />)
     click('Make a bracelet')
     const card = () => box.querySelector('.bracelet-card')!
@@ -114,6 +127,7 @@ describe('Charms', () => {
     expect(names()).toEqual(before)
   })
   it('makes the bracelet in Thai, from the Thai choice of what to see', () => {
+    savePeople()
     localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:thai', combine: false, chosen: true }))
     _resetLensCache()
     show(<CharmsPage />, 'th')
@@ -127,6 +141,7 @@ describe('Charms', () => {
     _resetLensCache()
   })
   it('says when the chosen tradition gives no colours or wrist custom', () => {
+    savePeople()
     localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:korean', combine: false, chosen: true }))
     _resetLensCache()
     show(<CharmsPage />)
@@ -153,7 +168,7 @@ describe('Places to pray', () => {
     expect(box.querySelectorAll('.shelf-card').length).toBeGreaterThan(5)
     click('ปรับ')
     expect(box.querySelector('.sheet')!.textContent).toContain('อยากขอเรื่องอะไร')
-    const countries = [...box.querySelectorAll('select option')].map((o) => o.textContent)
+    const countries = [...[...box.querySelectorAll('select')].at(-1)!.options].map((o) => o.textContent)
     expect(countries.slice(0, 3)).toEqual(['ทั้งหมด', 'ไทย', 'เมียนมา'])
     const topic = [...box.querySelectorAll<HTMLButtonElement>('.shelf-topic')].find((b) => b.textContent?.includes('ความรัก'))!
     act(() => topic.click())
@@ -212,6 +227,51 @@ describe('Signs and everyday beliefs', () => {
     const sneeze = SIGNS.find((s) => s.id === 'sneeze')!
     expect(orderedReadings(sneeze, 'japanese')[0].tradition).toBe('japanese')
     expect(orderedReadings(sneeze, null)[0].tradition).toBe('thai')
+  })
+})
+
+const type = (text: string) => {
+  const input = box.querySelector<HTMLInputElement>('.shelf-search input')!
+  act(() => {
+    Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value')!.set!.call(input, text)
+    input.dispatchEvent(new Event('input', { bubbles: true }))
+  })
+}
+const press = (label: string) => act(() => [...box.querySelectorAll('button')].find((b) => b.textContent?.includes(label))!.click())
+
+describe('the search box (J31)', () => {
+  it('finds a dream from a sentence, and names the books that have nothing in one line', () => {
+    show(<DreamsPage />)
+    type('I was on a train')
+    expect(box.querySelectorAll('.shelf-card')).toHaveLength(1)
+    act(() => box.querySelector<HTMLElement>('.shelf-card')!.click())
+    expect(box.textContent).toContain('We found nothing on this dream in: ')
+  })
+  it('says “Did you mean” over a close spelling', () => {
+    show(<DreamsPage />)
+    type('butterlfy')
+    expect(box.querySelector('.shelf-note')?.textContent).toBe('Did you mean “butterfly”?')
+  })
+  it('says when nothing is found, offers close dreams, opens one, and clears', () => {
+    show(<DreamsPage />, 'th')
+    type('ฝันเห็นแมลงสาบ')
+    expect(box.textContent).toContain('ยังไม่มีเรื่อง “ฝันเห็นแมลงสาบ”')
+    expect([...box.querySelectorAll('.shelf-offers button')].map((b) => b.textContent)).toEqual(['🦟 แมลงวันหรือยุง', '🐜 มด', '🐛 ตะขาบ'])
+    press('ดูทั้งหมด')
+    expect(box.querySelectorAll('.shelf-card').length).toBeGreaterThan(100)
+  })
+  it('gives the helplines and no reading for a dream of being hurt', () => {
+    show(<DreamsPage />)
+    type('I was raped')
+    expect([...box.querySelectorAll('.dream-calls a')].map((a) => a.getAttribute('href'))).toEqual(['tel:1323', 'tel:1300', 'https://findahelpline.com/'])
+    expect(box.querySelector('.shelf-card')).toBeNull()
+  })
+  it('is on the Signs page too', () => {
+    show(<SignsPage />, 'th')
+    type('ตาขวากระตุก')
+    expect(box.querySelectorAll('.shelf-card')).toHaveLength(1)
+    type('qqqq')
+    expect(box.querySelectorAll('.shelf-offers button').length).toBeGreaterThan(3)
   })
 })
 

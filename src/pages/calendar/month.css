@@ -1,3 +1,4 @@
+.mg-main p a, .mg-month > p a { color: var(--accent); }
 /* The Calendar's month grid (ROADMAP J19): seven columns on every screen, weeks from Sunday.
    Each day: the date, the traditional date in small type, a dot, a festival label. Fits a
    360 px phone in English and Thai with no sideways scrolling; each day is at least 44 px tall.
@@ -24,6 +25,15 @@
 .mg-day.mark-good .mg-trad { color: var(--wood); font-weight: 700; }
 .mg-day.mark-bad .mg-trad { color: var(--fire); font-weight: 700; }
 .mg-label { max-width: 100%; margin-top: auto; padding: 0 0.15rem; border-radius: 4px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--accent); font-weight: 600; }
+/* A word under a sign most readers can't read (大安 on the Japanese grid), and the list of them. */
+.mg-word { max-width: 100%; line-height: 1.15; white-space: nowrap; overflow: hidden; color: var(--muted); }
+.mg-day.mark-good .mg-word { color: var(--wood); }
+.mg-day.mark-bad .mg-word { color: var(--fire); }
+.mg-label.wrap { padding: 0; white-space: normal; line-height: 1.15; text-overflow: clip; }
+.mg-label.bad { color: var(--fire); }
+.mg-key { margin: 0.4rem 0 0.8rem; }
+.mg-key ul { list-style: none; margin: 0.25rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 0.15rem 1rem; }
+.mg-key .cal-term { color: var(--muted); }
 .mg-label.fest { background: var(--moo-gold-soft); color: var(--text); }
 /* The dot: green good, red hard, a grey ring for both, green and red when the arts disagree. */
 .mg-dot { position: absolute; top: 4px; right: 4px; width: 8px; height: 8px; border-radius: 50%; }
@@ -42,12 +52,14 @@
 .mg-day { padding: 0.4rem 0.3rem; }
 .mg-num { font-size: 1.25rem; }
 .mg-trad { font-size: 0.78rem; }
+.mg-word { font-size: 0.72rem; }
 .mg-label { font-size: 0.72rem; }
 @media (max-width: 699px) {
   .mg-grid { gap: 3px; }
   .mg-day,   .mg-day { padding: 0.3rem 0.15rem 0.25rem; }
   .mg-num { font-size: 1.05rem; }
   .mg-trad { font-size: 0.66rem; }
+  .mg-word { font-size: 0.62rem; }
   .mg-label { font-size: 0.6rem; }
 }
 

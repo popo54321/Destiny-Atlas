@@ -2,12 +2,14 @@
 // square of the home is good for, what each personal direction brings and
 // what the year's visiting stars mean, so the cards make sense without
 // knowing feng shui. The Chinese terms and star numbers stay as small notes.
+import { thaiYear } from '../../i18n/thai.ts'
 import type { Lang } from '../../i18n/lang.ts'
 import { timely, type FormationId, type MansionStar, type Palace } from './flyingstars.ts'
-import type { Sector, VisitKind } from './home.ts'
+import { touchyMoney, type Sector } from './home.ts'
+import type { VisitKind } from './home.types.ts'
 
 /** What a square of the home is good for, decided from its two stars. */
-export type CellKind = 'both' | 'money' | 'rest' | 'weak' | 'everyday' | 'centre'
+export type CellKind = 'both' | 'money' | 'touchy' | 'rest' | 'weak' | 'everyday' | 'centre'
 
 export interface PlainFlyingStarsView {
   intro: string
@@ -21,8 +23,15 @@ export interface PlainFlyingStarsView {
   mansionShort: Record<MansionStar, string>
   yourNumber: string
   formation: Record<FormationId, string>
+  /** A pattern whose 20 years are over. */
+  past: (name: string, from: number, to: number) => string
   /** The home in one plain line. */
   summary: (o: { back: string; front: string; from: number; to: number }) => string
+  /** Which 20 years decide how strong each part is. */
+  readNow: (from: number, to: number) => string
+  /** The heading of the list of what every part gets. */
+  bringsYear: (y: number) => string
+  bringsMonth: string
   facingLabel: string
   periodLabel: string
   periodOption: (from: number, to: number, p: number) => string
@@ -46,7 +55,6 @@ export interface PlainFlyingStarsView {
   stars: (o: { m: string; f: string; base: number }) => string
   thisYear: string
   thisMonth: string
-  nothing: string
   yearStar: (n: number) => string
   monthStar: (n: number) => string
   visit: Record<VisitKind, (kind: 'year' | 'month') => string>
@@ -86,6 +94,10 @@ const EN: PlainFlyingStarsView = {
     heShiFacing: 'Linked for money',
     heShiCouple: 'Health and money work together',
   },
+  past: (name, from, to) => `${name}, ${from} to ${to} only`,
+  readNow: (from, to) => `What each part is good for is read for the 20 years we are in, ${from} to ${to}, whatever year the home was built.`,
+  bringsYear: (y) => `What ${y} brings to each part of the home`,
+  bringsMonth: 'What this month brings to each part of the home',
   summary: (o) => `The back faces ${o.back} and the front faces ${o.front}. Read for a home built or moved into between ${o.from} and ${o.to}.`,
   facingLabel: 'Which way the front faces (compass degrees)',
   periodLabel: 'When it was built or moved into',
@@ -99,6 +111,7 @@ const EN: PlainFlyingStarsView = {
   cell: {
     both: ['good for money', 'and for rest'],
     money: ['good for money', 'keep it busy'],
+    touchy: ['good for money', 'but no drilling'],
     rest: ['good for rest', 'keep it calm'],
     weak: ['weak spot', 'keep it quiet'],
     everyday: ['everyday use', ''],
@@ -107,6 +120,7 @@ const EN: PlainFlyingStarsView = {
   cellSentence: {
     both: 'Good for money and for rest.',
     money: 'Good for money: keep it busy.',
+    touchy: 'Good for money but touchy: use it, with no drilling or loud work, and something metal there.',
     rest: 'Good for rest: keep it calm.',
     weak: 'A weak spot: keep it quiet.',
     everyday: 'Fine for everyday use.',
@@ -125,7 +139,6 @@ const EN: PlainFlyingStarsView = {
   stars: (o) => `Mountain star 山星 ${o.m} · facing star 向星 ${o.f} · base star 運星 ${o.base}`,
   thisYear: 'This year',
   thisMonth: 'This month',
-  nothing: 'nothing special',
   yearStar: (n) => `year star 年星 ${n}`,
   monthStar: (n) => `month star 月星 ${n}`,
   visit: {
@@ -133,10 +146,20 @@ const EN: PlainFlyingStarsView = {
     five: (k) => `the ${k}’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)`,
     twoOnFive: () => 'illness luck lands on a weak spot, so look after your health and keep it calm (二黑)',
     two: () => 'illness luck arrives, so keep it bright, airy and calm (二黑)',
-    period: () => 'good luck arrives, so it is a good time to use this part more',
+    period: (k) => `the ${k}’s best luck arrives, so use this part more`,
+    twoOnThree: () => 'illness luck and quarrels meet here, so keep it calm and airy and let arguments go (二黑)',
     threeOnTwo: () => 'quarrels are likely; warm lights or red and purple colours calm them',
     sevenOnThree: () => 'watch out for theft',
     nineOnEarth: () => 'it stirs up a weak spot, so avoid red and heat here',
+    oneFour: () => 'very good for study, writing and exams',
+    sixEight: () => 'very good for money and promotion',
+    one: () => 'good for career moves, learning and meeting people',
+    three: () => 'quarrels come easily; warm lights or red and purple colours calm them',
+    four: () => 'good for study, writing, exams and romance',
+    six: () => 'good for promotion, authority and help from people above you',
+    seven: () => 'watch for theft, loss and breakages; check the locks and put valuables away',
+    eight: () => 'steady money: good for savings and anything to do with property',
+    nine: () => 'good for celebrations, weddings and good news',
     taiSui: () => 'do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)',
     breaker: (k) => `no building work here (${k === 'year' ? '歲破' : '月破'})`,
     sanSha: () => 'do not start building work here, and do not sit with your back to it (三煞)',
@@ -148,7 +171,7 @@ const TH: PlainFlyingStarsView = {
     'ฮวงจุ้ยดูว่าทิศไหนเข้ากับคุณ และแต่ละมุมของบ้านดวงดีแค่ไหน ทิศประจำตัวคิดจากปีเกิดและไม่เปลี่ยน ส่วนดวงของบ้านคิดจากทิศที่หน้าบ้านหันไปและปีที่สร้างหรือย้ายเข้า แล้วขยับไปบ้างทุกปีทุกเดือน',
   number: ['เลขทิศประจำตัว', 'เลขกัว 命卦 จากสำนักแปดทิศ 八宅'],
   how: (o) =>
-    `คิดจากปีเกิด ${o.year} (ปีเริ่มราว 4 กุมภาพันธ์) นับแบบ${o.male ? 'ผู้ชาย' : 'ผู้หญิง'}${o.tie ? ' เลขของคุณออกมาเป็น 5 ก่อน และแต่ละอาจารย์เปลี่ยนเลข 5 ไม่เหมือนกัน ที่ใช้นี้เป็นแบบที่ใช้กันมากที่สุด' : ''}`,
+    `คิดจากปีเกิด ${thaiYear(o.year)} (ปีเริ่มราว 4 กุมภาพันธ์) นับแบบ${o.male ? 'ผู้ชาย' : 'ผู้หญิง'}${o.tie ? ' เลขของคุณออกมาเป็น 5 ก่อน และแต่ละอาจารย์เปลี่ยนเลข 5 ไม่เหมือนกัน ที่ใช้นี้เป็นแบบที่ใช้กันมากที่สุด' : ''}`,
   group: (east) => (east ? 'ทิศที่ดีของคุณคือ เหนือ ใต้ ตะวันออก และตะวันออกเฉียงใต้' : 'ทิศที่ดีของคุณคือ ตะวันตกเฉียงเหนือ ตะวันตก ตะวันออกเฉียงเหนือ และตะวันตกเฉียงใต้'),
   mansion: {
     shengQi: 'ความสำเร็จและเงิน (ดีที่สุด)',
@@ -177,10 +200,14 @@ const TH: PlainFlyingStarsView = {
     heShiFacing: 'ทั้งบ้านเชื่อมกันเรื่องเงิน',
     heShiCouple: 'สุขภาพกับเงินช่วยกัน',
   },
-  summary: (o) => `หลังบ้านหันไปทาง${o.back} หน้าบ้านหันไปทาง${o.front} อ่านแบบบ้านที่สร้างหรือย้ายเข้าช่วงปี ${o.from} ถึง ${o.to}`,
+  past: (name, from, to) => `${name} เฉพาะปี ${thaiYear(from)} ถึง ${thaiYear(to)}`,
+  readNow: (from, to) => `แต่ละมุมเหมาะกับอะไร อ่านตามช่วง 20 ปีที่เราอยู่ตอนนี้ คือ ${thaiYear(from)} ถึง ${thaiYear(to)} ไม่ว่าบ้านจะสร้างปีไหน`,
+  bringsYear: (y) => `ปี ${thaiYear(y)} แต่ละมุมของบ้านได้อะไร`,
+  bringsMonth: 'เดือนนี้แต่ละมุมของบ้านได้อะไร',
+  summary: (o) => `หลังบ้านหันไปทาง${o.back} หน้าบ้านหันไปทาง${o.front} อ่านแบบบ้านที่สร้างหรือย้ายเข้าช่วงปี ${thaiYear(o.from)} ถึง ${thaiYear(o.to)}`,
   facingLabel: 'หน้าบ้านหันไปทางไหน (องศาเข็มทิศ)',
   periodLabel: 'ช่วงที่สร้างหรือย้ายเข้า',
-  periodOption: (from, to, p) => `${from} ถึง ${to} (ยุค ${p})`,
+  periodOption: (from, to, p) => `${thaiYear(from)} ถึง ${thaiYear(to)} (ยุค ${p})`,
   faces: (dir, deg) => `หน้าบ้านหันไปทาง${dir} (${deg})`,
   usual: 'ชี้ใกล้กึ่งกลางของทิศนั้น จึงใช้ผังแบบปกติ',
   adjusted: (off) => `ชี้ห่างจากกึ่งกลางของทิศนั้น ${off}° จึงใช้ผังที่ปรับเล็กน้อย`,
@@ -190,6 +217,7 @@ const TH: PlainFlyingStarsView = {
   cell: {
     both: ['ดีเรื่องเงิน', 'และการพัก'],
     money: ['ดีเรื่องเงิน', 'ให้คึกคัก'],
+    touchy: ['ดีเรื่องเงิน', 'แต่อย่าเจาะ'],
     rest: ['ดีเรื่องพัก', 'ให้สงบ'],
     weak: ['จุดอ่อน', 'ให้เงียบไว้'],
     everyday: ['ใช้ทั่วไป', ''],
@@ -198,12 +226,13 @@ const TH: PlainFlyingStarsView = {
   cellSentence: {
     both: 'ดีทั้งเรื่องเงินและการพัก',
     money: 'ดีเรื่องเงิน ให้คึกคักไว้',
+    touchy: 'ดีเรื่องเงินแต่ต้องระวัง ใช้ได้ แต่อย่าเจาะผนังหรือทำเสียงดัง และมีของโลหะไว้ตรงนั้น',
     rest: 'ดีเรื่องพัก ให้สงบไว้',
     weak: 'เป็นจุดอ่อน ให้เงียบไว้',
     everyday: 'ใช้งานทั่วไปได้',
     centre: 'เปิดให้โล่งและเก็บให้เรียบร้อย',
   },
-  showYear: (y) => `แสดงสิ่งที่เปลี่ยนในปี ${y} (ป)`,
+  showYear: (y) => `แสดงสิ่งที่เปลี่ยนในปี ${thaiYear(y)} (ป)`,
   showMonth: 'แสดงสิ่งที่เปลี่ยนในเดือนนี้ (ด)',
   gridNote:
     'ทิศใต้อยู่ด้านบนเหมือนผังจีน แต่ละช่องคือส่วนหนึ่งของบ้านเมื่อมองจากกลางบ้าน คำในช่องบอกว่าส่วนนั้นเหมาะกับอะไร กดที่ช่องเพื่ออ่านต่อ ช่องสีเขียวดวงดีที่สุด ช่องสีแดงอ่อนที่สุด ตัวเลขเล็กๆ คือดาวที่อาจารย์ฮวงจุ้ยใช้อ่าน มุมซ้ายบนเรื่องคนและสุขภาพ (ดาวภูเขา 山星) มุมขวาบนเรื่องเงิน (ดาวหน้าบ้าน 向星) ด้านล่างคือยุคของบ้าน (ดาวยุค 運星)',
@@ -216,7 +245,6 @@ const TH: PlainFlyingStarsView = {
   stars: (o) => `ดาวภูเขา 山星 ${o.m} · ดาวหน้าบ้าน 向星 ${o.f} · ดาวยุค 運星 ${o.base}`,
   thisYear: 'ปีนี้',
   thisMonth: 'เดือนนี้',
-  nothing: 'ไม่มีอะไรพิเศษ',
   yearStar: (n) => `ดาวประจำปี 年星 ${n}`,
   monthStar: (n) => `ดาวประจำเดือน 月星 ${n}`,
   visit: {
@@ -224,10 +252,20 @@ const TH: PlainFlyingStarsView = {
     five: (k) => `เคราะห์หนักที่สุดของ${k === 'year' ? 'ปี' : 'เดือน'}มาตกที่นี่ ห้ามต่อเติมหรือเจาะ และให้เงียบไว้ (五黃)`,
     twoOnFive: () => 'ดวงเจ็บป่วยมาตกที่จุดอ่อน ดูแลสุขภาพและให้ที่นี่สงบ (二黑)',
     two: () => 'ดวงเจ็บป่วยมาตกที่นี่ ให้สว่าง อากาศถ่ายเท และสงบ (二黑)',
-    period: () => 'ดวงดีมาตกที่นี่ ช่วงนี้ใช้ส่วนนี้ให้มากขึ้นได้',
+    period: (k) => `ดวงดีที่สุดของ${k === 'year' ? 'ปี' : 'เดือน'}มาตกที่นี่ ใช้ส่วนนี้ให้มากขึ้นได้`,
+    twoOnThree: () => 'ดวงเจ็บป่วยกับเรื่องทะเลาะมาเจอกัน ให้ที่นี่สงบ อากาศถ่ายเท และอย่าต่อความยาว (二黑)',
     threeOnTwo: () => 'มักมีเรื่องทะเลาะ ไฟสีอุ่นหรือสีแดงสีม่วงช่วยให้เบาลง',
     sevenOnThree: () => 'ระวังขโมย',
     nineOnEarth: () => 'ไปกระตุ้นจุดอ่อน เลี่ยงสีแดงและของร้อนที่นี่',
+    oneFour: () => 'ดีมากกับการเรียน งานเขียน และการสอบ',
+    sixEight: () => 'ดีมากกับเรื่องเงินและการเลื่อนตำแหน่ง',
+    one: () => 'ดีกับงาน การเรียนรู้ และการเจอคนใหม่ๆ',
+    three: () => 'ทะเลาะกันง่าย ไฟสีอุ่นหรือสีแดงสีม่วงช่วยให้เบาลง',
+    four: () => 'ดีกับการเรียน งานเขียน การสอบ และความรัก',
+    six: () => 'ดีกับการเลื่อนตำแหน่ง อำนาจ และผู้ใหญ่ช่วยหนุน',
+    seven: () => 'ระวังขโมย ของหาย และของพัง เช็กกุญแจและเก็บของมีค่าให้ดี',
+    eight: () => 'เงินมั่นคง ดีกับการเก็บเงินและเรื่องบ้านที่ดิน',
+    nine: () => 'ดีกับงานฉลอง งานแต่ง และข่าวดี',
     taiSui: () => 'อย่าขุดดินที่นี่ และอย่านั่งทำงานหันหน้าไปทางนี้ ถ้าอยู่ด้านหลังไม่เป็นไร (太歲)',
     breaker: (k) => `ห้ามต่อเติมที่นี่ (${k === 'year' ? '歲破' : '月破'})`,
     sanSha: () => 'อย่าเริ่มงานก่อสร้างที่นี่ และอย่านั่งหันหลังให้ทางนี้ (三煞)',
@@ -244,7 +282,7 @@ export function cellKind(s: Sector, palace: Palace): CellKind {
   const money = timely(s.facingState)
   const rest = timely(s.mountainState)
   if (money && rest) return 'both'
-  if (money) return 'money'
+  if (money) return touchyMoney(s) ? 'touchy' : 'money'
   if (rest) return 'rest'
   if (s.tone === 'challenging' || hard(s)) return 'weak'
   return 'everyday'

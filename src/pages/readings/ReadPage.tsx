@@ -8,20 +8,24 @@ import { usePersonChart } from '../../people/usePerson.ts'
 import SystemsPage from './SystemsPage.tsx'
 import FamilyPage from './FamilyPage.tsx'
 import GroupPage from './GroupPage.tsx'
-import { CULTURE_EXTRA, lensCulture, lensFamily, useLens } from '../../shared/lens/lens.ts'
-import { FAMILIES, familyInfo, familyOf, groupInfo, groupOfArt, groupText, useGroupChoice, type FamilyId, type FamilyInfo, type GroupId } from '../../systems/groups.ts'
+import { CULTURE_EXTRA, lensCultures, lensFamily, useLens } from '../../shared/lens/lens.ts'
+import { FAMILIES, familyArts, familyInfo, familyOf, groupInfo, groupOfArt, groupText, useGroupChoice, type FamilyId, type FamilyInfo, type GroupId } from '../../systems/groups.ts'
 import { GROUP_THEME } from '../../systems/themes.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { tr, getLang, pick, useLang } from '../../i18n/lang.ts'
 import { ElementGuideCard } from '../../planner/ElementGuide.tsx'
-import { personLuck } from '../../lucky/forPerson.ts'
+import { luckyArts, personLuck } from '../../lucky/forPerson.ts'
 import { LuckList } from '../../lucky/LuckView.tsx'
+import { hasLifePeriods } from '../../lifeperiods/lifePeriods.ts'
+import { systemText } from '../../systems/systems.ts'
+import { shortDate } from '../../i18n/dates.ts'
+import { thaiList } from '../../i18n/thai.ts'
 import LifePeriodsView from '../../lifeperiods/LifePeriodsView.tsx'
 import { AdjustRow, ChoiceList } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import type { ArtId } from '../../arts/ids.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'
-import type { Lens } from '../../shared/lens/lens.ts'
+import type { Lens, LensView } from '../../shared/lens/lens.ts'
 import '../../chart/chart.css'
 import '../../people/people.css'
 import './readings.css'
@@ -60,15 +64,30 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   const showing = family ? (shownCulture === 'all' ? tr(family.name, lang) : cultureName(shownCulture)) : w.everything
   const hasChoice = wide || (family !== null && family.groups.length > 1)
 
+  // The arts on the page: lucky colours, the element guide and life periods follow them too (ROADMAP J22).
+  const arts = pageArts(lens, family, shownCulture)
+
   const who = (
     <>
-      <b>{personLabel(person, index, getLang())}</b> · {person.form.date}
+      <b>{personLabel(person, index, getLang())}</b> · {shortDate(person.form.date, lang)}
       {person.form.timeUnknown ? '' : ` ${person.form.time}`}{' '}
       <button className="link" onClick={onEdit}>
         {w.editDetails}
       </button>
     </>
   )
+
+  if (result.unfilled)
+    return (
+      <div className="read-page">
+        <div className="card">
+          <p>{w.needsBirthDetails}</p>
+          <button className="btn" onClick={onEdit}>
+            {w.enterBirthDetails}
+          </button>
+        </div>
+      </div>
+    )
 
   return (
     <div className="read-page">
@@ -141,29 +160,45 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
         <section className="read-more" aria-label={w.moreAboutYou}>
           <h3>{w.moreAboutYou}</h3>
           <Fold title={w.luckyTitle} className="read-lucky">
-            <Lucky chart={result.chart} note={w.luckyNote} />
+            <Lucky chart={result.chart} arts={arts} />
           </Fold>
-          {result.view && (
+          {/* The guide is read from the Chinese chart's elements. */}
+          {result.view && arts.includes('bazi') && (
             <Fold title={w.elementsTitle} className="read-elements">
               <ElementGuideCard person={result.view.views} lang={lang} />
             </Fold>
           )}
-          <Fold title={w.lifePeriods} className="read-periods">
-            <LifePeriodsView chart={result.chart} />
-          </Fold>
+          {hasLifePeriods(arts) && (
+            <Fold title={w.lifePeriods} className="read-periods">
+              <LifePeriodsView chart={result.chart} arts={arts} />
+            </Fold>
+          )}
         </section>
       )}
     </div>
   )
 }
 
+/** The arts the page reads: the page's own family and culture, else the choice of what to see with its extra readings. */
+function pageArts(lens: LensView, family: FamilyInfo | null, culture: GroupId | 'all'): ArtId[] {
+  if (family) return familyArts(family).filter((a) => culture === 'all' || groupOfArt(a) === culture)
+  const extra = lens.lens.startsWith('culture:') || lens.lens.startsWith('mix:') ? lensCultures(lens.lens).flatMap((c) => CULTURE_EXTRA[c] ?? []) : []
+  return [...new Set([...lens.arts, ...extra])]
+}
+
 /** Lucky colours and numbers, art by art, worked out only once the fold is opened. */
-function Lucky({ chart, note }: { chart: ChartResult; note: string }) {
-  const list = useMemo(() => personLuck(chart), [chart])
+function Lucky({ chart, arts }: { chart: ChartResult; arts: readonly ArtId[] }) {
+  const [lang] = useLang()
+  const w = pick(W, lang)
+  const key = arts.join(',')
+  const list = useMemo(() => personLuck(chart, key.split(',') as ArtId[]), [chart, key])
+  // The arts shown that have no such colours, by name.
+  const without = arts.filter((a) => !luckyArts(arts).includes(a)).map((a) => systemText(a, lang).name)
   return (
     <div className="lucky-page">
-      <p className="small muted">{note}</p>
+      {list.length > 0 && <p className="small muted">{w.luckyNote(list.length)}</p>}
       <LuckList list={list} />
+      {without.length > 0 && <p className="small muted">{w.noLuckyIn(lang === 'th' ? thaiList(without) : without.join(', '), without.length === 1)}</p>}
     </div>
   )
 }
@@ -175,9 +210,13 @@ function LensReadings({ lens, arts, culture, chart, name, personId }: { lens: Le
     const f = familyInfo(fam)
     return <FamilyPage key={f.id} family={f} group={f.groups[0]} only={culture} chart={chart} name={name} personId={personId} />
   }
-  const one = lensCulture(lens)!
+  // One culture, or each culture of a mix such as Thai and Chinese.
+  return lensCultures(lens).map((one) => <CultureReadings key={`${lens}:${one}`} lens={lens} one={one} arts={arts} chart={chart} name={name} personId={personId} />)
+}
+
+function CultureReadings({ lens, one, arts, chart, name, personId }: { lens: Lens; one: GroupId; arts: ArtId[]; chart: ChartResult; name?: string; personId: string }) {
   const own = arts.filter((a) => groupOfArt(a) === one)
   // An art read in this culture's way too, though it sits with another (numerology under Thai).
-  const extra = lens.startsWith('culture:') ? (CULTURE_EXTRA[one] ?? []) : []
-  return <GroupPage key={lens} group={groupInfo(one)} only={own} extra={extra} chart={chart} name={name} personId={personId} />
+  const extra = lens.startsWith('art:') ? [] : (CULTURE_EXTRA[one] ?? [])
+  return <GroupPage group={groupInfo(one)} only={own} extra={extra} chart={chart} name={name} personId={personId} />
 }

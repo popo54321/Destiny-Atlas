@@ -18,15 +18,15 @@ export const BUY_SAFELY: readonly GuidePart[] = [
     title: b('What to say at a Thai temple', 'ที่วัดใช้คำว่าอะไร'),
     lines: [
       b('Sacred things are rented (เช่า) or worshipped (บูชา), never bought or sold. "I’d like to rent this one" is ขอเช่าองค์นี้.', 'ของศักดิ์สิทธิ์ใช้คำว่า "เช่า" หรือ "บูชา" เช่น "ขอเช่าองค์นี้"'),
-      b('Count Buddha images and gods as องค์, and give what you can.', 'พระพุทธรูปและเทพเจ้าเรียกเป็น "องค์" ทำบุญตามศรัทธา'),
-      b('A cheap charm from a temple is as good a start as a famous one.', 'เริ่มจากองค์ราคาเบาๆ ของวัดใกล้บ้านก็ได้ ไม่ต้องตามหาองค์ดัง'),
+      b('The counting word for Buddha images and gods is องค์. Some temples set the amount to give; at others you give what you can.', 'พระพุทธรูปและเทพเจ้าเรียกเป็น "องค์" บางวัดกำหนดค่าบูชาไว้ บางวัดให้ทำบุญตามศรัทธา'),
+      b('A cheap charm from a temple is as good a start as a famous one.', 'เริ่มจากองค์ที่ค่าบูชาไม่สูงของวัดใกล้บ้านก็ได้ ไม่ต้องตามหาองค์ที่มีชื่อเสียง'),
     ],
   },
   {
     id: 'fakes',
     title: b('Spotting fakes', 'ดูของปลอมอย่างไร'),
     lines: [
-      b('Copies of famous amulets are everywhere, and even people who have collected for years get caught. If the price is far below others, ask why.', 'พระดังมีของปลอมเต็มไปหมด คนที่สะสมมานานยังพลาดได้ ถ้าราคาถูกกว่าที่อื่นมาก ให้สงสัยไว้ก่อน'),
+      b('Copies of famous amulets are everywhere, and even people who have collected for years get caught. If the price is far below others, ask why.', 'พระเครื่องที่มีชื่อเสียงมีของปลอมมาก คนที่สะสมมานานยังพลาดได้ ถ้าราคาถูกกว่าที่อื่นมาก ให้สงสัยไว้ก่อน'),
       b('The surest place is the temple or shrine that makes it.', 'รับจากวัดหรือศาลเจ้าที่จัดสร้างโดยตรงมั่นใจที่สุด'),
       b('For an old and costly one, have it checked before you pay, by someone who isn’t the seller. Agree on returns in writing.', 'ถ้าเป็นของเก่าราคาสูง ให้คนที่ไม่ใช่คนขายช่วยตรวจก่อนจ่าย และตกลงเรื่องคืนเงินเป็นข้อความไว้'),
       b('A certificate can be faked too. Check its number with whoever issued it.', 'บัตรรับรองก็ปลอมได้ ให้เช็กเลขบัตรกับผู้ออกบัตร'),
@@ -57,7 +57,7 @@ export const BUY_SAFELY: readonly GuidePart[] = [
     title: b('Nothing from a human body', 'ไม่รับของที่ทำจากร่างกายคน'),
     tone: 'care',
     lines: [
-      b('No good charm needs a person’s remains. If someone offers bones, oil from a body or anything from an unborn child, refuse and call the police on 191.', 'เครื่องรางที่ดีไม่ต้องใช้ร่างของใคร ถ้ามีคนเสนอกระดูก น้ำมันจากศพ หรือสิ่งที่มาจากทารก ให้ปฏิเสธและแจ้งตำรวจ 191'),
+      b('No good charm needs any part of a person’s body. If someone offers bones, oil from a body or any other part, refuse and call the police on 191.', 'เครื่องรางที่ดีไม่ต้องใช้ชิ้นส่วนร่างกายคน ถ้ามีคนเสนอกระดูก น้ำมันจากศพ หรือชิ้นส่วนร่างกายใดๆ ให้ปฏิเสธและแจ้งตำรวจ 191'),
       b('This app doesn’t cover charms or spells meant to control another person’s heart.', 'แอปนี้ไม่มีเครื่องรางหรือคาถาที่ใช้บังคับใจคนอื่น'),
     ],
   },

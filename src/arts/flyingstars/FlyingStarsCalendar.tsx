@@ -6,8 +6,11 @@ import { activityWord } from '../../core/almanac/almanac.ts'
 import { usePerson } from '../../people/usePerson.ts'
 import { STARS, board, solarYearMonth } from '../../core/luoshu/index.ts'
 import { avoidDay, clashesPerson, fsMonth, type Activity, type FsDay } from './calendarDays.ts'
-import { BRANCH_ANIMAL, BRANCHES, monthOverlay, yearBranchOf, yearOverlay, type Overlay, type Palace } from './flyingstars.ts'
+import { BRANCH_ANIMAL, BRANCHES, monthOverlay, periodOfYear, yearBranchOf, yearOverlay, type Overlay, type Palace } from './flyingstars.ts'
+import { thaiYear } from '../../i18n/thai.ts'
 import { SimpleGrid } from './FsGrid.tsx'
+import { VisitList } from './VisitList.tsx'
+import { PLAIN_FS_VIEW } from './plainView.ts'
 import { homeChart, loadHomes, type Home } from './home.ts'
 import { STAR_FS } from './texts.ts'
 import { FLYINGSTARS_WORDS, type FlyingStarsWords } from './words.ts'
@@ -134,21 +137,21 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
           <p className="small muted">
             {tr(
               {
-                en: 'Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.',
-                th: 'ห้าเหลือง (五黃 ช่องสีเหลือง) และดาวโรค (二黑 ช่องสีเทา) เป็นสองดาวที่ต้องปล่อยให้สงบ อย่าเริ่มรีโนเวตหรือเจาะผนังในมุมของสองดาวนี้ และในมุมที่ทิศปะทะปี (歲破) ทิศปะทะเดือน (月破) หรือสามสังหาร (三煞) ตกอยู่ ทุกมุมวัดจากกลางบ้าน ทิศใต้อยู่ด้านบน',
+                en: 'Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.',
+                th: 'ห้าเหลือง (五黃 ช่องสีเหลือง) และดาวโรค (二黑 ช่องสีเทา) เป็นสองดาวที่ต้องปล่อยให้สงบ อย่าเริ่มรีโนเวตหรือเจาะผนังในมุมของสองดาวนี้ และในมุมที่ไท่ส่วย (太歲) ทิศปะทะปี (歲破) ทิศปะทะเดือน (月破) หรือสามสังหาร (三煞) ตกอยู่ ทุกมุมวัดจากกลางบ้าน ทิศใต้อยู่ด้านบน',
               },
               lang,
             )}
           </p>
           {periods.map(({ y, m }) => (
             <div key={`${m.solarYear}-${m.solarMonth}`} className="fs-period">
-              <SimpleGrid board={y.board} title={th ? `ปีตั้งแต่ 4 ก.พ. ${y.solarYear}: ${y.afflictions.branch} (ปี${w.animal[BRANCHES.indexOf(y.afflictions.branch)]})` : `Year from 4 Feb ${y.solarYear}: ${y.afflictions.branch} (${BRANCH_ANIMAL[BRANCHES.indexOf(y.afflictions.branch)]})`} marks={marks(y)} />
+              <SimpleGrid board={y.board} title={th ? `ปีตั้งแต่ 4 ก.พ. ${thaiYear(y.solarYear)}: ${y.afflictions.branch} (ปี${w.animal[BRANCHES.indexOf(y.afflictions.branch)]})` : `Year from 4 Feb ${y.solarYear}: ${y.afflictions.branch} (${BRANCH_ANIMAL[BRANCHES.indexOf(y.afflictions.branch)]})`} marks={marks(y)} />
               <SimpleGrid board={m.board} title={th ? `เดือน ${m.afflictions.branch} ตั้งแต่ ${w.solarStart((m.solarMonth ?? 1) - 1)}` : `${m.afflictions.branch} month from ${w.solarStart((m.solarMonth ?? 1) - 1)}`} marks={marks(m, y)} />
               <div className="small fs-period-text">
                 {th ? (
                   <>
                     <p>
-                      <b>ปี {y.solarYear}:</b> 五黃 อยู่{where(y.afflictions.five)} 二黑 อยู่{where(y.afflictions.two)} ไท่ส่วย 太歲 อยู่ที่ {y.afflictions.taiSui.zh} ({Math.round(y.afflictions.taiSui.centre)}°) ทิศปะทะปี 歲破 อยู่ที่ {y.afflictions.breaker.zh} สามสังหาร 三煞 อยู่{where(y.afflictions.sanSha.palace)} ({y.afflictions.sanSha.mountains}) ที่โต๊ะทำงาน อย่าหันหน้าเข้าหาไท่ส่วย และอย่านั่งหันหลังให้สามสังหาร
+                      <b>ปี {thaiYear(y.solarYear)}:</b> 五黃 อยู่{where(y.afflictions.five)} 二黑 อยู่{where(y.afflictions.two)} ไท่ส่วย 太歲 อยู่ที่ {y.afflictions.taiSui.zh} ({Math.round(y.afflictions.taiSui.centre)}°) ทิศปะทะปี 歲破 อยู่ที่ {y.afflictions.breaker.zh} สามสังหาร 三煞 อยู่{where(y.afflictions.sanSha.palace)} ({y.afflictions.sanSha.mountains}) ที่โต๊ะทำงาน อย่าหันหน้าเข้าหาไท่ส่วย และอย่านั่งหันหลังให้สามสังหาร
                     </p>
                     <p>
                       <b>เดือนนี้:</b> 五黃 อยู่{where(m.afflictions.five)} 二黑 อยู่{where(m.afflictions.two)} ทิศปะทะเดือน 月破 อยู่ที่ {m.afflictions.breaker.zh} 三煞 ประจำเดือนอยู่{where(m.afflictions.sanSha.palace)}
@@ -168,6 +171,10 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
                     </p>
                   </>
                 )}
+                <h4>{PLAIN_FS_VIEW[lang].bringsYear(y.solarYear)}</h4>
+                <VisitList overlay={y} now={periodOfYear(y.solarYear)} />
+                <h4>{PLAIN_FS_VIEW[lang].bringsMonth}</h4>
+                <VisitList overlay={m} now={periodOfYear(m.solarYear)} />
                 {me?.homes.map((h) => <HomeNote key={h.id} h={h} y={y} m={m} w={w} lang={lang} />)}
               </div>
             </div>
@@ -181,19 +188,21 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
 function HomeNote({ h, y, m, w, lang }: { h: Home; y: Overlay; m: Overlay; w: FlyingStarsWords; lang: Lang }) {
   const c = homeChart(h)
   const P = w.palace
-  const visit = Object.entries(m.board).find(([, v]) => v === c.period)![0] as Palace
+  // The good star is the one of the period running in the month shown, not the building's.
+  const ruling = periodOfYear(y.solarYear)
+  const visit = Object.entries(m.board).find(([, v]) => v === ruling)![0] as Palace
   if (lang === 'th') {
     const at = (p: Palace) => (p === 'C' ? 'กลางบ้าน' : `ทิศ${P[p]} (ดาวกำเนิด ${c.mountainStars[p]}/${c.facingStars[p]})`)
     return (
       <p>
-        <b>{h.name}:</b> เลข 5 ประจำปีอยู่{at(y.afflictions.five)} เลข 5 ประจำเดือนอยู่{at(m.afflictions.five)} เลข 2 ประจำเดือนอยู่{at(m.afflictions.two)} เดือนนี้ดาวประจำยุค {c.period} จรไป{visit === 'C' ? 'กลางบ้าน' : `ทิศ${P[visit]}`}
+        <b>{h.name}:</b> เลข 5 ประจำปีอยู่{at(y.afflictions.five)} เลข 5 ประจำเดือนอยู่{at(m.afflictions.five)} เลข 2 ประจำเดือนอยู่{at(m.afflictions.two)} ดาวที่ดีที่สุดตอนนี้ (ดาวประจำยุค {ruling}) เดือนนี้จรไป{visit === 'C' ? 'กลางบ้าน' : `ทิศ${P[visit]}`}
       </p>
     )
   }
   const at = (p: Palace) => (p === 'C' ? 'centre' : `${P[p]} (natal ${c.mountainStars[p]}/${c.facingStars[p]})`)
   return (
     <p>
-      <b>{h.name}:</b> yearly 5 at {at(y.afflictions.five)}, monthly 5 at {at(m.afflictions.five)}, monthly 2 at {at(m.afflictions.two)}. The period star {c.period} visits the {P[visit]} this month.
+      <b>{h.name}:</b> yearly 5 at {at(y.afflictions.five)}, monthly 5 at {at(m.afflictions.five)}, monthly 2 at {at(m.afflictions.two)}. The luckiest star now, {ruling}, visits the {P[visit]} this month.
     </p>
   )
 }

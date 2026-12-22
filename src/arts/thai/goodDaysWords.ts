@@ -15,6 +15,8 @@ export interface ThaiGdWords {
   ubat: string
   lokaBlock: string
   loka: string
+  /** A good กาลโยค and a bad one on the same weekday. */
+  kalaBoth: (names: string[]) => string
   goodDithi: (names: string[]) => string
   banBlock: (names: string[]) => string
   ban: (names: string[]) => string
@@ -37,6 +39,11 @@ export interface ThaiGdWords {
   reukHarsh: (r: Reuk) => string
   reukPlain: (r: Reuk) => string
   best: (o: { from: string; to: string; night: boolean; index: number; planet: DayPlanet; why: string[] }) => string
+  rahuNightBad: string
+  rahuNightGood: (place: Taksa) => string
+  /** The same, as a note on a watch of that night. */
+  rahuTimeBad: string
+  rahuTime: (place: Taksa) => string
   yourPlanet: (place: Taksa) => string
   kalakiniPlanet: string
   reukName: (r: Reuk) => string
@@ -52,6 +59,7 @@ export const THAI_GD_EN: ThaiGdWords = {
   ubat: `วันอุบาทว์ Misfortune day of this Thai year.`,
   lokaBlock: `วันโลกาวินาศ Ruin day: this Thai year's worst weekday for new beginnings.`,
   loka: `วันโลกาวินาศ Ruin day of this Thai year.`,
+  kalaBoth: (names) => `${names.join(' and ')} fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.`,
   goodDithi: (names) => `Lucky lunar day: ${names.join(', ')}.`,
   banBlock: (names) => `The textbook bans auspicious ceremonies today: ${names.join(', ')}.`,
   ban: (names) => `Textbook ban day: ${names.join(', ')}.`,
@@ -74,6 +82,10 @@ export const THAI_GD_EN: ThaiGdWords = {
   reukHarsh: (r) => `In the morning the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}), one of the three harsh ฤกษ์.`,
   reukPlain: (r) => `In the morning the Moon gives ${S.REUK_TH[r]} (${REUK_TEXT[r]}).`,
   best: (o) => `${o.from}–${o.to} (${o.night ? 'night' : 'day'} watch ${o.index}, ruled by ${DAY_PLANET_TH[o.planet]} ${DAY_PLANET_EN[o.planet]}${o.why.length ? `: ${o.why.join(', ')}` : ''})`,
+  rahuNightBad: 'From 18:00 it is Wednesday night, the time of Rahu, your กาลกิณี planet: finish anything important before then.',
+  rahuNightGood: (place) => `From 18:00 it is Wednesday night, the time of Rahu, your ${place} planet: a good evening for you.`,
+  rahuTimeBad: "Wednesday night, the time of your กาลกิณี planet Rahu",
+  rahuTime: (place) => `Wednesday night, the time of your ${place} planet Rahu`,
   yourPlanet: (place) => `your ${place} planet`,
   kalakiniPlanet: 'your กาลกิณี planet',
   reukName: (r) => S.REUK_TH[r],
@@ -92,6 +104,7 @@ export const THAI_GD_PLAIN_EN: ThaiGdWords = {
   ubat: withTerm('An unlucky weekday this Thai year.', 'วันอุบาทว์'),
   lokaBlock: withTerm("This year's worst weekday in the Thai calendar for anything new.", 'วันโลกาวินาศ'),
   loka: withTerm('A bad weekday this Thai year.', 'วันโลกาวินาศ'),
+  kalaBoth: (names) => withTerm('This weekday is both lucky and unlucky in the Thai calendar this year. The bad side comes first, so leave happy ceremonies for another day.', names.join(' + ')),
   goodDithi: (names) => withTerm('A lucky day of the lunar month.', `ดิถี ${names.join(', ')}`),
   banBlock: (names) => withTerm('The old books ban happy ceremonies on this day of the lunar month.', names.join(', ')),
   ban: (names) => withTerm('A day of the lunar month the old books warn against.', names.join(', ')),
@@ -119,6 +132,10 @@ export const THAI_GD_PLAIN_EN: ThaiGdWords = {
       `ยามอัฐกาล, ${o.night ? 'night' : 'day'} watch ${o.index}, ${DAY_PLANET_TH[o.planet]} ${DAY_PLANET_EN[o.planet]}`,
       ...o.why.map(termOf),
     ),
+  rahuNightBad: withTerm('From 18:00 tonight is your unlucky time of the week, so finish anything important before then.', 'พุธกลางคืน, ราหู, กาลกิณี'),
+  rahuNightGood: (place) => withTerm('From 18:00 tonight is a good time of the week for you.', `พุธกลางคืน, ราหู, ${place}`),
+  rahuTimeBad: withTerm('your unlucky night of the week', 'พุธกลางคืน, ราหู, กาลกิณี'),
+  rahuTime: (place) => withTerm('a good night of the week for you', `พุธกลางคืน, ราหู, ${place}`),
   yourPlanet: (place) => withTerm(`its planet is good for you (${TAKSA_TEXT[place].en.toLowerCase()})`, `ดาว${place}`),
   kalakiniPlanet: withTerm('its planet is your unlucky one', 'ดาวกาลกิณี'),
   reukName: (r) => withTerm(`the Moon brings ${REUK_TEXT[r].split(': ')[1].split(',')[0]}`, S.REUK_TH[r]),

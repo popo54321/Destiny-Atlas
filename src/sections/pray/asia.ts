@@ -304,9 +304,9 @@ export const ASIA_PLACES: Place[] = [
     askFor: ['luck', 'love', 'protection', 'health'],
     why: b(
       'The temple’s saying is “what you ask for, you get” (有求必應). It is the first stop for many Thai visitors to Hong Kong, who ask for luck and love and ward off a bad year with the 60 gods of the year (Tai Sui).',
-      'คำขวัญของวัดคือ "ขออะไรได้อย่างนั้น" (有求必應) เป็นที่แรกที่คนไทยไปฮ่องกงต้องแวะ นิยมขอโชคลาภ ความรัก และแก้ชงกับเทพไท่ส่วย 60 องค์',
+      'คำขวัญของวัดคือ "ขออะไรได้อย่างนั้น" (有求必應) เป็นที่แรกที่คนไทยไปฮ่องกงต้องแวะ นิยมขอโชคลาภ ความรัก และแก้ชงกับเทพไท้ส่วย 60 องค์',
     ),
-    howToPray: [b('Light 3 sticks of incense and pray at the main altar, kneeling if you like.', 'จุดธูป 3 ดอก ไหว้หน้าแท่นบูชาหลัก จะคุกเข่าก็ได้'), b('To ask a question, shake the cup of fortune sticks (kau cim) until one falls out, then take its number to a reader.', 'ถ้าอยากถาม ให้เขย่ากระบอกเซียมซีจนไม้หล่นออกมาหนึ่งอัน แล้วนำเลขไปให้คนแปล'), b('In the Tai Sui hall, write your name and birth date on paper, pray to the god of your year, and sweep the paper down from your head 13 times before dropping it in the box.', 'ที่โถงไท่ส่วย เขียนชื่อและวันเกิดลงกระดาษ ไหว้เทพประจำปีของตัวเอง แล้วปัดกระดาษจากศีรษะลงมา 13 ครั้ง ก่อนหย่อนลงตู้')],
+    howToPray: [b('Light 3 sticks of incense and pray at the main altar, kneeling if you like.', 'จุดธูป 3 ดอก ไหว้หน้าแท่นบูชาหลัก จะคุกเข่าก็ได้'), b('To ask a question, shake the cup of fortune sticks (kau cim) until one falls out, then take its number to a reader.', 'ถ้าอยากถาม ให้เขย่ากระบอกเซียมซีจนไม้หล่นออกมาหนึ่งอัน แล้วนำเลขไปให้คนแปล'), b('In the Tai Sui hall, write your name and birth date on paper, pray to the god of your year, and sweep the paper down from your head 13 times before dropping it in the box.', 'ที่โถงไท้ส่วย เขียนชื่อและวันเกิดลงกระดาษ ไหว้เทพประจำปีของตัวเอง แล้วปัดกระดาษจากศีรษะลงมา 13 ครั้ง ก่อนหย่อนลงตู้')],
     offerings: [b('3 sticks of incense, fruit and flowers.', 'ธูป 3 ดอก ผลไม้ และดอกไม้')],
     etiquette: [TEMPLE_DRESS, QUIET],
     visitNote: b('Open 7.00 to 17.00, and all night on Chinese New Year’s Eve. Next to Wong Tai Sin MTR. Check before you go.', 'เปิด 07.00–17.00 น. คืนก่อนตรุษจีนเปิดทั้งคืน ติดสถานี MTR หวังต้าเซียน ควรเช็กก่อนไป'),

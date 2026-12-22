@@ -6,37 +6,20 @@
 // Korea Astronomy and Space Science Institute (KASI) publishes it. When a new moon falls
 // between 00:00 and 01:00 Korean time, the Korean month starts a day later than the Chinese
 // one (for example 설날 2027 is 7 February in Korea and 6 February in China). So the lunar
-// dates and terms here are computed directly with astronomy-engine rather than taken from
-// lunar-typescript, which works in Beijing time.
-import * as A from 'astronomy-engine'
-import { BRANCHES, STEMS, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+// dates and terms here come from core/lunisolar, worked out in UTC+9 with astronomy-engine,
+// rather than from lunar-typescript, which works in Beijing time.
+import { BRANCHES, type Branch, type Stem } from '../../core/ganzhi/index.ts'
+import { UTC9, dayNumber, dayPillar, fromDayNumber, type LunarDate } from '../../core/lunisolar/index.ts'
 import { daysInMonth } from '../../core/time/index.ts'
+
+export { dayNumber, dayPillar, type LunarDate } from '../../core/lunisolar/index.ts'
 
 const DAY = 86_400_000
 const KST = 9 * 3_600_000
 
-/** Day number of a civil date (days since 1970-01-01). */
-export const dayNumber = (y: number, m: number, d: number): number => {
-  const t = new Date(0)
-  t.setUTCFullYear(y, m - 1, d)
-  return Math.floor(t.getTime() / DAY)
-}
-const fromDayNumber = (n: number) => {
-  const t = new Date(n * DAY)
-  return { year: t.getUTCFullYear(), month: t.getUTCMonth() + 1, day: t.getUTCDate() }
-}
-/** Korean civil day number of an instant. */
-const kstDay = (t: A.AstroTime): number => Math.floor((t.date.getTime() + KST) / DAY)
-const kstClock = (t: A.AstroTime): string => {
-  const d = new Date(t.date.getTime() + KST + 30_000) // round to the nearest minute
+const kstClock = (utcMs: number): string => {
+  const d = new Date(utcMs + KST + 30_000) // round to the nearest minute
   return `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`
-}
-const at = (ms: number) => A.MakeTime(new Date(ms))
-
-/** 일진: the sexagenary day of a civil date. 1 January 2000 was 戊午. */
-export function dayPillar(y: number, m: number, d: number): { stem: Stem; branch: Branch } {
-  const i = (((dayNumber(y, m, d) + 17) % 60) + 60) % 60
-  return { stem: STEMS[i % 10], branch: BRANCHES[i % 12] }
 }
 
 // ---------- 24 solar terms (24절기) ----------
@@ -90,17 +73,7 @@ const termCache = new Map<number, TermMoment[]>()
 export function termsAround(year: number): TermMoment[] {
   const hit = termCache.get(year)
   if (hit) return hit
-  const out: TermMoment[] = []
-  // Start at 小雪 (240°) of the year before, so 大雪 and 冬至 of that year are included.
-  let t = at(Date.UTC(year - 1, 10, 15))
-  for (let k = 0; k < 28; k++) {
-    const i = (k + 21) % 24 // 21 = 소설
-    const lon = (285 + 15 * i) % 360
-    const found = A.SearchSunLongitude(lon, t, 40)
-    if (!found) break
-    out.push({ ...TERMS[i], day: kstDay(found), time: kstClock(found), utcMs: found.date.getTime() })
-    t = found.AddDays(10)
-  }
+  const out = UTC9.terms(year).map((t): TermMoment => ({ ...TERMS[t.index], day: t.day, time: kstClock(t.utcMs), utcMs: t.utcMs }))
   termCache.set(year, out)
   return out
 }
@@ -112,105 +85,13 @@ function monthBranchOn(dayNum: number, terms: TermMoment[]): Branch {
   return b
 }
 
-// ---------- Korean lunisolar months ----------
+// ---------- Korean lunar dates ----------
 
-interface LunarMonth {
-  /** Lunar year the month belongs to (changes at 설날). */
-  year: number
-  month: number
-  leap: boolean
-  start: number // Korean civil day number of the new moon
-  end: number // first day of the next month
-}
-
-function newMoonDays(fromMs: number, toDay: number): number[] {
-  const out: number[] = []
-  let t = at(fromMs)
-  for (;;) {
-    const nm = A.SearchMoonPhase(0, t, 40)
-    if (!nm) break
-    const d = kstDay(nm)
-    if (d > toDay) break
-    out.push(d)
-    t = nm.AddDays(20)
-  }
-  return out
-}
-
-/**
- * The months of one 歲 (sui): from the month holding the winter solstice of `year - 1`
- * to the month holding the winter solstice of `year`. With 13 months, the first month
- * that holds no 중기 (principal term) is the leap month (윤달).
- */
-function sui(year: number): LunarMonth[] {
-  const ws0 = A.SearchSunLongitude(270, at(Date.UTC(year - 1, 11, 1)), 40)!
-  const ws1 = A.SearchSunLongitude(270, at(Date.UTC(year, 11, 1)), 40)!
-  const d0 = kstDay(ws0)
-  const d1 = kstDay(ws1)
-  const moons = newMoonDays(ws0.date.getTime() - 35 * DAY, d1 + 1)
-  const m11a = Math.max(...moons.filter((m) => m <= d0))
-  const m11b = Math.max(...moons.filter((m) => m <= d1))
-  const starts = [...moons.filter((m) => m >= m11a && m < m11b), m11b]
-  // Principal terms (중기): sun at multiples of 30°.
-  const zhongqi: number[] = []
-  let t = ws0.AddDays(-2)
-  for (let k = 0; k <= 12; k++) {
-    const z = A.SearchSunLongitude((270 + 30 * k) % 360, t, 40)!
-    zhongqi.push(kstDay(z))
-    t = z.AddDays(20)
-  }
-  const n = starts.length - 1
-  let leapFound = n !== 13
-  let label = 10
-  const out: LunarMonth[] = []
-  for (let i = 0; i < n; i++) {
-    const s = starts[i]
-    const e = starts[i + 1]
-    const hasZhong = zhongqi.some((z) => z >= s && z < e)
-    let leap = false
-    if (!leapFound && !hasZhong && i > 0) {
-      leap = true
-      leapFound = true
-    } else label = (label % 12) + 1
-    out.push({ year: 0, month: label, leap, start: s, end: e })
-  }
-  // Lunar year: months before the first 1월 belong to the previous year.
-  let seenFirst = false
-  for (const m of out) {
-    if (m.month === 1 && !m.leap) seenFirst = true
-    m.year = seenFirst ? year : year - 1
-  }
-  return out
-}
-
-const monthCache = new Map<number, LunarMonth[]>()
-/** Lunar months covering the whole Gregorian `year` (and a little either side). */
-function lunarMonthsFor(year: number): LunarMonth[] {
-  const hit = monthCache.get(year)
-  if (hit) return hit
-  const ms = [...sui(year), ...sui(year + 1)]
-  monthCache.set(year, ms)
-  return ms
-}
-
-export interface LunarDate {
-  year: number
-  month: number
-  day: number
-  leap: boolean
-  /** 대월 (30 days) or 소월 (29 days). */
-  big: boolean
-}
-
-export function lunarDate(y: number, m: number, d: number): LunarDate {
-  const n = dayNumber(y, m, d)
-  const lm = lunarMonthsFor(y).find((x) => x.start <= n && n < x.end)!
-  return { year: lm.year, month: lm.month, day: n - lm.start + 1, leap: lm.leap, big: lm.end - lm.start === 30 }
-}
+export const lunarDate = (y: number, m: number, d: number): LunarDate => UTC9.lunarDate({ year: y, month: m, day: d })
 
 /** Gregorian date of a Korean lunar date (non-leap month), searching the given Gregorian year. */
 export function solarOfLunar(gYear: number, lMonth: number, lDay: number): { year: number; month: number; day: number } | null {
-  const lm = lunarMonthsFor(gYear).find((x) => x.year === gYear && x.month === lMonth && !x.leap)
+  const lm = UTC9.months(gYear).find((x) => x.year === gYear && x.month === lMonth && !x.leap)
   if (!lm || lDay > lm.end - lm.start) return null
   return fromDayNumber(lm.start + lDay - 1)
 }
@@ -272,11 +153,14 @@ const LUNAR_HOLIDAYS: { m: number; d: number; h: Holiday }[] = [
   { m: 8, d: 16, h: { ko: '추석 연휴', en: 'Chuseok holiday', publicHoliday: true, traditional: false } },
   { m: 9, d: 9, h: { ko: '중양절', hanja: '重陽節', en: 'Double Ninth', publicHoliday: false, traditional: true } },
 ]
-const SOLAR_HOLIDAYS: { m: number; d: number; h: Holiday }[] = [
+// 노동절 and 제헌절 are public holidays from 2026; 제헌절 had lost that place in 2008 (weekly.khan.co.kr/article/202604281408001).
+const SOLAR_HOLIDAYS: { m: number; d: number; h: Holiday; shown?: (y: number) => boolean; off?: (y: number) => boolean }[] = [
   { m: 1, d: 1, h: { ko: '신정', en: "New Year's Day", publicHoliday: true, traditional: false } },
   { m: 3, d: 1, h: { ko: '삼일절', en: 'Independence Movement Day', publicHoliday: true, traditional: false } },
+  { m: 5, d: 1, h: { ko: '노동절', en: 'Labour Day', publicHoliday: true, traditional: false }, shown: (y) => y >= 2026 },
   { m: 5, d: 5, h: { ko: '어린이날', en: "Children's Day", publicHoliday: true, traditional: false } },
   { m: 6, d: 6, h: { ko: '현충일', en: 'Memorial Day', publicHoliday: true, traditional: false } },
+  { m: 7, d: 17, h: { ko: '제헌절', en: 'Constitution Day', publicHoliday: true, traditional: false }, off: (y) => y < 2008 || y >= 2026 },
   { m: 8, d: 15, h: { ko: '광복절', en: 'Liberation Day', publicHoliday: true, traditional: false } },
   { m: 10, d: 3, h: { ko: '개천절', en: 'National Foundation Day', publicHoliday: true, traditional: false } },
   { m: 10, d: 9, h: { ko: '한글날', en: 'Hangul Day', publicHoliday: true, traditional: false } },
@@ -301,7 +185,7 @@ export interface KoreanDay {
 export function koreanMonth(year: number, month: number): KoreanDay[] {
   const seen = new Set<number>()
   const terms = [...termsAround(year - 1), ...termsAround(year), ...termsAround(year + 1)].filter((t) => !seen.has(t.day) && !!seen.add(t.day))
-  const months = lunarMonthsFor(year)
+  const months = UTC9.months(year)
   // 한식: the 105th day after the winter solstice of the year before.
   const ws = termsAround(year).find((t) => t.hanja === '冬至' && fromDayNumber(t.day).year === year - 1)
   const hansik = ws ? ws.day + 105 : NaN
@@ -318,7 +202,7 @@ export function koreanMonth(year: number, month: number): KoreanDay[] {
     // 섣달그믐: the last day of the year (the eve of 설날), part of the 설날 holiday.
     const next = months[months.indexOf(lm) + 1]
     if (next && next.month === 1 && !next.leap && n === lm.end - 1) holidays.push({ ko: '섣달그믐', en: 'Lunar New Year’s Eve (holiday)', publicHoliday: true, traditional: true })
-    for (const x of SOLAR_HOLIDAYS) if (x.m === month && x.d === d) holidays.push(x.h)
+    for (const x of SOLAR_HOLIDAYS) if (x.m === month && x.d === d && (x.shown?.(year) ?? true)) holidays.push(x.off && !x.off(year) ? { ...x.h, publicHoliday: false } : x.h)
     const todays = terms.filter((t) => t.day === n)
     if (todays.some((t) => t.hanja === '冬至')) holidays.push({ ko: '동지', hanja: '冬至', en: 'Winter solstice (red bean porridge day)', publicHoliday: false, traditional: true })
     if (n === hansik) holidays.push({ ko: '한식', hanja: '寒食', en: 'Hansik (cold food day, tomb visits)', publicHoliday: false, traditional: true })

@@ -3,7 +3,7 @@ import type { ChartResult } from '../../chart/engine/chart.ts'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import Board from './Board.tsx'
-import { CYCLE_JA, PALACE_JA, STARS, type DirectionInfo, type NineStarChart, monthPeriod, nextCycleYear, nineStarChart, nineYearCycle, solarYearMonth, yearPeriod } from './ninestar.ts'
+import { CYCLE_JA, PALACE_JA, STARS, type DirectionInfo, type NineStarChart, monthPeriod, nextCycleYear, nineStarChart, nineYearCycle, boardsAt, yearPeriod } from './ninestar.ts'
 import { nineStarReading, nineStarText } from './reading.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { NINESTAR_WORDS } from './words.ts'
@@ -19,7 +19,7 @@ export default function NineStarView({ chart: base, name }: { chart: ChartResult
   const [nowMs] = useState(() => Date.now())
   const reading = useMemo(() => nineStarReading(chart, new Date(nowMs), lang), [chart, nowMs, lang])
   const { yp, mp } = useMemo(() => {
-    const now = solarYearMonth(nowMs)
+    const now = boardsAt(nowMs)
     return { yp: yearPeriod(chart, now.year), mp: monthPeriod(chart, now.year, now.month) }
   }, [chart, nowMs])
   const h = STARS[chart.honmei]

@@ -18,11 +18,7 @@ export interface CharmsWords {
   use: Record<CharmUse, string>
   kept: Record<CharmPlace, string>
   placeOf: Record<CharmPlace, string>
-  whose: string
   whereKept: string
-  mine: string
-  onlyLens: (traditions: string) => string
-  allTraditions: string
   whatCharm: string
   meaning: string
   firstUse: string
@@ -35,6 +31,8 @@ export interface CharmsWords {
   guideTitle: string
   guideNote: string
   blessDay: string
+  /** The filter on charms and on stones: from which tradition. */
+  tradition: string
   forWhat: string
   colour: string
   wish: Record<CharmWish, string>

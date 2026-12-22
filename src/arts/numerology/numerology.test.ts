@@ -117,6 +117,9 @@ describe('the Y rule', () => {
   })
   it('handles accents and punctuation', () => {
     expect(nameParts("  José  O'Brien-Smith Jr. ")).toEqual(['JOSE', 'OBRIENSMITH'])
+    // A title is not part of the name; a name that is only "Miss" stays.
+    expect(nameParts('Mr. John Smith')).toEqual(['JOHN', 'SMITH'])
+    expect(nameParts('Miss')).toEqual(['MISS'])
   })
 })
 

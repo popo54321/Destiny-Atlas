@@ -71,7 +71,7 @@ const EN: MatchPlainWords = {
   ...VEDIC_MATCH_PLAIN_EN,
 
   ...NINESTAR_MATCH_PLAIN_EN,
-  noTimes: 'Without both birth times the Moon can be a few degrees out, and how you come across (the rising sign) is left out.',
+  noTimes: 'One of you has no birth time, so that person’s feelings (the Moon) and first impression (the rising sign) are left out of the score.',
 
   point: {
     Sun: 'core self',

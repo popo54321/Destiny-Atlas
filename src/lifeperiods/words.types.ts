@@ -11,6 +11,8 @@ export type LpTone = 'good' | 'mixed' | 'hard' | 'rest' | 'neutral'
 export interface LpWords {
   title: [string, string]
   intro: string
+  /** The intro when only one art shows. */
+  introOne: string
   /** The art's name, what its stretches are in plain words, and its own word for them. */
   art: Record<LpArt, { name: string; kind: string; term: string }>
   tone: Record<Exclude<LpTone, 'neutral'>, string>

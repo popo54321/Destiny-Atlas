@@ -10,6 +10,9 @@ export interface SignsWords {
   /** The switch between the signs and the ways to undo bad luck. */
   signs: string
   undoWays: string
+  /** The search box: its label and the example in it. */
+  search: string
+  searchHint: string
   topicsTitle: string
   topic: Record<SignTopic, string>
   /** One line under each topic: what it covers. */
