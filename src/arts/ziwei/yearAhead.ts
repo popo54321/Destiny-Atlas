@@ -12,6 +12,7 @@ import type { YaWords } from '../../yearahead/words.types.ts'
 import type { ZiweiChart } from './chart.ts'
 import { flowMonth, judgeMonth, periodFor } from './flow.ts'
 import type { PalaceName } from './chart.ts'
+import { judgeYear } from './layers.ts'
 import type { DayTopic } from '../../core/agree/types.ts'
 
 /** The topic of each palace; 命宮 (the self) stands for every topic. */
@@ -58,7 +59,7 @@ function ziweiEvents(c: ZiweiChart, from: number, to: number, w: YaWords): YaEve
     if (t < from || t >= to) continue
     const per = periodFor(c, ly)
     const name = c.palaces[per.year].name
-    out.push({ art: 'ziwei', date: d, tone: 'neutral', title: w.ziwei.yearTitle(name), text: w.ziwei.yearText(name), term: w.ziwei.yearTerm(name) })
+    out.push({ art: 'ziwei', date: d, tone: 'neutral', title: w.ziwei.yearTitle(name), text: w.ziwei.yearText(name, judgeYear(c, per).word), term: w.ziwei.yearTerm(name) })
   }
   return out
 }

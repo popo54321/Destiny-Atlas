@@ -10,6 +10,17 @@ const EN: ZiweiViewWords = {
   and: ' and ',
   profileReading: 'Profile reading',
   noMainStar: 'no main star',
+  yearLabel: (y) => `Year ${y}`,
+  yearBack: 'The year before',
+  yearNext: 'The year after',
+  monthLabel: (m) => `Chinese month ${m}`,
+  monthBack: 'The month before',
+  monthNext: 'The month after',
+  backToNow: 'Back to now',
+  yearList: (y) => `${y}, area by area`,
+  wholeYear: 'The whole year',
+  monthFeel: { good: 'Good', neutral: 'Ordinary', caution: 'Take care' },
+  monthText: (start, area) => `it starts on ${start}, and is mostly about ${area}`,
 }
 
 export const ZIWEI_VIEW_WORDS = { en: EN, th: TH }

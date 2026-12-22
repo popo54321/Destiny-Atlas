@@ -4,6 +4,11 @@
 <div class="calendar good-days today-page" data-ask="" data-ask-in="Tuesday 15 December 2026 · What for: Any important matter · times are for Bangkok">
 <h2>Today<!-- --> <span class="today-term">今日</span>
 </h2>
+<div class="day-tabs" role="group" aria-label="Which day" data-no-ask="true">
+<button class="person-chip active" aria-pressed="true">Today</button>
+<button class="person-chip" aria-pressed="false">Tomorrow</button>
+<button class="person-chip" aria-pressed="false">7 days</button>
+</div>
 <p class="today-when">
 <b>Tuesday 15 December 2026</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for Po</span>
 </p>
@@ -19,6 +24,36 @@
 </div>
 </div>
 <p class="today-advice">A very good day for “Any important matter”. If you have something important to do, do it today.</p>
+<div class="day-own">
+<p class="own-lead">Check important work twice.<!-- --> <span class="own-because">Because the Moon has reached the part of your chart about work.<span class="own-from"> (<!-- -->Thai<!-- -->)</span>
+</span>
+</p>
+<ul class="own-rows">
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">💰</span> <!-- -->Money</span>
+<span class="own-level">Good</span>
+<span class="own-line">Get your bills and accounts done, and have an easy mind for the week.</span>
+</li>
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">💼</span> <!-- -->Work</span>
+<span class="own-level">Good</span>
+<span class="own-line">Talk again about something that has been stuck.</span>
+</li>
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">❤️</span> <!-- -->Love</span>
+<span class="own-level">Good</span>
+<span class="own-line">Tell someone you love how you feel. A few words are enough.</span>
+</li>
+</ul>
+<details class="own-why small">
+<summary>Why it says this</summary>
+<p class="own-how">
+<b>How this is worked out</b> <!-- -->The Moon in house 10 (จันทร์จรภพที่ 10) · star day 3 (ฤกษ์ล่างที่ 3, โจโรฤกษ์) Money, work and love are what the arts you chose say together.</p>
+</details>
+</div>
 <div class="today-right-now">
 <span class="today-label">Right now</span> <span class="gd-slot-rate good">Good</span> <span class="small">11:00<!-- -->–<!-- -->15:59<!-- -->: 3 to 6 of 8 arts say good, 1 to 3 say it needs care</span>
 <span class="small today-use">A good time to get on with it.</span>
@@ -2300,6 +2335,11 @@
 <div class="calendar good-days today-page" data-ask="" data-ask-in="วันอังคารที่ 15 ธันวาคม 2569 · ดูวันสำหรับ: เรื่องสำคัญ · เวลาของกรุงเทพฯ">
 <h2>วันนี้<!-- --> <span class="today-term">今日</span>
 </h2>
+<div class="day-tabs" role="group" aria-label="Which day" data-no-ask="true">
+<button class="person-chip active" aria-pressed="true">Today</button>
+<button class="person-chip" aria-pressed="false">Tomorrow</button>
+<button class="person-chip" aria-pressed="false">7 days</button>
+</div>
 <p class="today-when">
 <b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ Po</span>
 </p>
@@ -2315,6 +2355,36 @@
 </div>
 </div>
 <p class="today-advice">วันนี้ดีมากสำหรับเรื่องสำคัญ มีธุระสำคัญก็ทำวันนี้ได้เลย</p>
+<div class="day-own">
+<p class="own-lead">Check important work twice.<!-- --> <span class="own-because">Because the Moon has reached the part of your chart about work.<span class="own-from"> (<!-- -->ไทย<!-- -->)</span>
+</span>
+</p>
+<ul class="own-rows">
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">💰</span> <!-- -->Money</span>
+<span class="own-level">Good</span>
+<span class="own-line">Get your bills and accounts done, and have an easy mind for the week.</span>
+</li>
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">💼</span> <!-- -->Work</span>
+<span class="own-level">Good</span>
+<span class="own-line">Talk again about something that has been stuck.</span>
+</li>
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">❤️</span> <!-- -->Love</span>
+<span class="own-level">Good</span>
+<span class="own-line">Tell someone you love how you feel. A few words are enough.</span>
+</li>
+</ul>
+<details class="own-why small">
+<summary>Why it says this</summary>
+<p class="own-how">
+<b>How this is worked out</b> <!-- -->The Moon in house 10 (จันทร์จรภพที่ 10) · star day 3 (ฤกษ์ล่างที่ 3, โจโรฤกษ์) Money, work and love are what the arts you chose say together.</p>
+</details>
+</div>
 <div class="today-right-now">
 <span class="today-label">ตอนนี้</span> <span class="gd-slot-rate good">ดี</span> <span class="small">11:00<!-- -->–<!-- -->15:59<!-- -->: 3 to 6 of 8 arts say good, 1 to 3 say it needs care</span>
 <span class="small today-use">ช่วงนี้เหมาะจะลงมือ</span>
@@ -4596,6 +4666,11 @@
 <div class="calendar good-days today-page" data-ask="" data-ask-in="Tuesday 15 December 2026 · What for: Any important matter · times are for Bangkok">
 <h2>Today<!-- --> <span class="today-term">今日</span>
 </h2>
+<div class="day-tabs" role="group" aria-label="Which day" data-no-ask="true">
+<button class="person-chip active" aria-pressed="true">Today</button>
+<button class="person-chip" aria-pressed="false">Tomorrow</button>
+<button class="person-chip" aria-pressed="false">7 days</button>
+</div>
 <p class="today-when">
 <b>Tuesday 15 December 2026</b> <!-- -->· <!-- -->12:00 in Bangkok<span class="muted"> · <!-- -->for London 1987</span>
 </p>
@@ -4611,6 +4686,36 @@
 </div>
 </div>
 <p class="today-advice">A very good day for “Any important matter”. If you have something important to do, do it today.</p>
+<div class="day-own">
+<p class="own-lead">Read everything before you sign or send money.<!-- --> <span class="own-because">Because the Moon has reached the part of your chart about unexpected things.<span class="own-from"> (<!-- -->Thai<!-- -->)</span>
+</span>
+</p>
+<ul class="own-rows">
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">💰</span> <!-- -->Money</span>
+<span class="own-level">Good</span>
+<span class="own-line">Get your bills and accounts done, and have an easy mind for the week.</span>
+</li>
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">💼</span> <!-- -->Work</span>
+<span class="own-level">Good</span>
+<span class="own-line">Talk again about something that has been stuck.</span>
+</li>
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">❤️</span> <!-- -->Love</span>
+<span class="own-level">Good</span>
+<span class="own-line">Tell someone you love how you feel. A few words are enough.</span>
+</li>
+</ul>
+<details class="own-why small">
+<summary>Why it says this</summary>
+<p class="own-how">
+<b>How this is worked out</b> <!-- -->The Moon in house 8 (จันทร์จรภพที่ 8) · star day 7 (ฤกษ์ล่างที่ 7, เพชฌฆาตฤกษ์) Money, work and love are what the arts you chose say together.</p>
+</details>
+</div>
 <div class="today-right-now">
 <span class="today-label">Right now</span> <span class="gd-slot-rate good">Good</span> <span class="small">11:00<!-- -->–<!-- -->13:09<!-- -->: 3 to 6 of 8 arts say good, 2 to 4 say it needs care</span>
 <span class="small today-use">A good time to get on with it.</span>
@@ -6910,6 +7015,11 @@
 <div class="calendar good-days today-page" data-ask="" data-ask-in="วันอังคารที่ 15 ธันวาคม 2569 · ดูวันสำหรับ: เรื่องสำคัญ · เวลาของกรุงเทพฯ">
 <h2>วันนี้<!-- --> <span class="today-term">今日</span>
 </h2>
+<div class="day-tabs" role="group" aria-label="Which day" data-no-ask="true">
+<button class="person-chip active" aria-pressed="true">Today</button>
+<button class="person-chip" aria-pressed="false">Tomorrow</button>
+<button class="person-chip" aria-pressed="false">7 days</button>
+</div>
 <p class="today-when">
 <b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ London 1987</span>
 </p>
@@ -6925,6 +7035,36 @@
 </div>
 </div>
 <p class="today-advice">วันนี้ดีมากสำหรับเรื่องสำคัญ มีธุระสำคัญก็ทำวันนี้ได้เลย</p>
+<div class="day-own">
+<p class="own-lead">Read everything before you sign or send money.<!-- --> <span class="own-because">Because the Moon has reached the part of your chart about unexpected things.<span class="own-from"> (<!-- -->ไทย<!-- -->)</span>
+</span>
+</p>
+<ul class="own-rows">
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">💰</span> <!-- -->Money</span>
+<span class="own-level">Good</span>
+<span class="own-line">Get your bills and accounts done, and have an easy mind for the week.</span>
+</li>
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">💼</span> <!-- -->Work</span>
+<span class="own-level">Good</span>
+<span class="own-line">Talk again about something that has been stuck.</span>
+</li>
+<li class="own-row own-good">
+<span class="own-area">
+<span aria-hidden="true">❤️</span> <!-- -->Love</span>
+<span class="own-level">Good</span>
+<span class="own-line">Tell someone you love how you feel. A few words are enough.</span>
+</li>
+</ul>
+<details class="own-why small">
+<summary>Why it says this</summary>
+<p class="own-how">
+<b>How this is worked out</b> <!-- -->The Moon in house 8 (จันทร์จรภพที่ 8) · star day 7 (ฤกษ์ล่างที่ 7, เพชฌฆาตฤกษ์) Money, work and love are what the arts you chose say together.</p>
+</details>
+</div>
 <div class="today-right-now">
 <span class="today-label">ตอนนี้</span> <span class="gd-slot-rate good">ดี</span> <span class="small">11:00<!-- -->–<!-- -->13:09<!-- -->: 3 to 6 of 8 arts say good, 2 to 4 say it needs care</span>
 <span class="small today-use">ช่วงนี้เหมาะจะลงมือ</span>

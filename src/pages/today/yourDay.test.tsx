@@ -177,7 +177,7 @@ describe('the hours', () => {
 
 describe('the card', () => {
   it('draws at once and reads the arts after', async () => {
-    expect(await show('all', true)).toBe(YOUR_DAY_WORDS.en.working)
+    expect(await show('all', true)).toBe(`TodayTomorrow7 days${YOUR_DAY_WORDS.en.working}`)
     expect(box.querySelectorAll('.yd-row').length).toBeGreaterThan(4)
   })
   it('on a day to be careful: safer hours, what is still fine, and a better day to go to', async () => {

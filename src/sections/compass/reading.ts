@@ -25,6 +25,8 @@ import {
   type Star,
 } from '../../arts/flyingstars/flyingstars.ts'
 import { chartYears, homeAdvice, houseFit, loadHomes, newHomeId, readSectors, saveHomes, touchyMoney, type Home, type Sector } from '../../arts/flyingstars/home.ts'
+import { restingLuck } from '../../arts/flyingstars/place.ts'
+import { PLACE_WORDS } from '../../arts/flyingstars/placeWords.ts'
 import { flyingStarsReading } from '../../arts/flyingstars/reading.ts'
 import { FLYINGSTARS_WORDS } from '../../arts/flyingstars/words.ts'
 import { PLAIN_FS_VIEW, cellKind } from '../../arts/flyingstars/plainView.ts'
@@ -111,8 +113,11 @@ export interface HouseAnswer {
   sectors: Sector[]
   /** Where the facing star of the period running now sits: the place for the front door, a desk, a busy room. */
   money: Palace[]
-  /** The part for bedrooms and rest, chosen as the home reading does; none when its mountain star sits in the middle. */
+  /** The part for bedrooms and rest, and the best part to work in, chosen as the home reading does. */
   rest: Palace[]
+  work: Palace
+  /** Luck that rests in the middle of the home for these 20 years, in a sentence each (J86). */
+  resting: string[]
   /** The money places with a 5 or a sickness star beside them: use them, but no drilling. */
   touchy: Palace[]
   /** Where the Five Yellow (五黃) sits in either star, without the touchy money places: keep it quiet. */
@@ -144,6 +149,7 @@ export function houseAnswer(facingDeg: number, period: Star, lang: Lang, person?
   const { from, to } = chartYears(c, now, year ?? solarYearMonth(today.getTime()).year)
   const money = outer.filter((s) => s.facingState === 'prosperous')
   const touchy = money.filter(touchyMoney).map((s) => s.palace)
+  const advice = homeAdvice(sectors, k, yearOverlay(solarYearMonth(today.getTime()).year).afflictions, now)
   const off = Math.abs(Math.round(c.offset * 10) / 10)
   return {
     facingDeg: c.facingDeg,
@@ -156,7 +162,9 @@ export function houseAnswer(facingDeg: number, period: Star, lang: Lang, person?
     sectors,
     money: money.map((s) => s.palace),
     touchy,
-    rest: outer.some((s) => s.mountainState === 'prosperous') ? [homeAdvice(sectors, k, yearOverlay(solarYearMonth(today.getTime()).year).afflictions, now).sleep] : [],
+    rest: [advice.sleep],
+    work: advice.work,
+    resting: restingLuck(c, now, solarYearMonth(today.getTime()).year).map((r) => PLACE_WORDS[lang].resting(r)),
     quiet: outer.filter((s) => (s.mountain === 5 || s.facing === 5) && !touchy.includes(s.palace)).map((s) => s.palace),
     formations: c.formations.map((id) => {
       const past = isPastFormation(id, c.period, now)
@@ -179,7 +187,7 @@ export function sectorWords(a: HouseAnswer, palace: Palace, lang: Lang): { sente
 export const mansionWords = (m: MansionStar, lang: Lang): string => PLAIN_FS_VIEW[lang].mansion[m]
 
 /** The art's own advice on measuring a home, worded for the Readings page's house form. */
-export const measureNote = (lang: Lang): string => PLAIN_FS_VIEW[lang].measure
+export const measureNote = (lang: Lang, condo = false): string => (condo ? `${PLAIN_FS_VIEW[lang].measure} ${PLACE_WORDS[lang].condoMeasure}` : PLAIN_FS_VIEW[lang].measure)
 
 const COMPASS_HOME = 'compass'
 

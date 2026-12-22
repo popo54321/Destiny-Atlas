@@ -1,0 +1,13 @@
+/* The year's lucky direction on the Setsubun page (ROADMAP J91). */
+.eho-answer { font-size: 1.25rem; margin-bottom: 0.2rem; }
+.eho-dial { display: block; width: min(100%, 15rem); margin: 0.6rem auto; }
+.eho-ring { fill: var(--moo-gold-soft); stroke: var(--moo-gold); stroke-width: 3; }
+.eho-side { font-size: 16px; font-weight: 600; fill: var(--muted); }
+.eho-north { fill: var(--text); }
+.eho-arrow { fill: var(--accent); }
+.eho-dial.on .eho-ring { stroke: var(--wood); stroke-width: 7; }
+.eho-dial.on .eho-arrow { fill: var(--wood); }
+.eho-go { text-align: center; margin-bottom: 0.3rem; }
+.eho-go .btn { min-height: 2.75rem; }
+.eho-go + p, .eho-turn { text-align: center; }
+.eho-turn { font-weight: 600; font-size: 1.1rem; }

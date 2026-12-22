@@ -53,13 +53,6 @@ const EN: SubjectWords = {
     love: 'Keep one small thing you do together every day, such as a meal or a walk.',
     family: { easy: 'Ask your parents or an older relative for advice on your next big step.', care: 'Visit often and keep it short.' },
   },
-  ziweiDo: {
-    love: 'Ask your partner, or someone you like, what would make this month easier for them.',
-    work: 'Volunteer for the tasks that use what you are best at.',
-    money: 'Keep the money you live on and the money you take risks with in separate accounts.',
-    health: 'Choose one healthy habit and keep it for a month.',
-    family: 'Thank the person at home who helps you most.',
-  },
   westernMoney: (gift) => `Money tends to come to you through ${gift}.`,
   westernFamily: (gift) => `Your family sees a side of you that others may miss: ${gift}.`,
   face: {

@@ -7,6 +7,7 @@ import { baziReading } from './reading.ts'
 import { useLang, pick } from '../../i18n/lang.ts'
 import ChartPart from '../../reading/ChartPart.tsx'
 import ReadingView from '../../reading/ReadingView.tsx'
+import { TWIN } from '../saju/twin.ts'
 import { BAZI_VIEW_WORDS as W } from './viewWords.ts'
 
 export default function BaziView({ chart, name }: { chart: ChartResult; name?: string }) {
@@ -15,7 +16,7 @@ export default function BaziView({ chart, name }: { chart: ChartResult; name?: s
   const reading = useMemo(() => baziReading(chart, undefined, lang), [chart, lang])
   return (
     <>
-      <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <ReadingView reading={reading} title={pick(W).profileReading} about={TWIN[lang]} chartBelow />
       <ChartPart system="bazi">
         <ChartView chart={chart} currentYear={currentYear} />
       </ChartPart>

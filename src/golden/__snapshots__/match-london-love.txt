@@ -205,6 +205,33 @@
       "mood": true,
       "name": "Nine Star Ki",
       "native": "相性",
+      "now": {
+        "basis": "Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.",
+        "first": "Your main stars press on each other but your month stars, which stand for feelings, agree. You may argue and still comfort each other.",
+        "parts": [
+          {
+            "head": "Until 3 Feb 2027",
+            "lines": [
+              "For Po it is a quiet, low-energy time. For London 1987 it is a time of change.",
+              "Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.",
+              "For Po: get promises in writing and keep a spare date.",
+              "No direction is good for you both on a long trip. For a short one, the month counts instead."
+            ]
+          },
+          {
+            "head": "From 4 Feb 2027",
+            "lines": [
+              "For Po it is a time for groundwork. For London 1987 it is a time in the spotlight.",
+              "Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.",
+              "For London 1987: get promises in writing.",
+              "Good directions for you both on a long trip: north-west.",
+              "For moving home, pick a month that agrees too."
+            ]
+          }
+        ],
+        "term": "年盤 · 吉方位",
+        "title": "The two of you this year"
+      },
       "points": [
         {
           "plain": "In how you meet the world, Po can dominate London 1987 without meaning to.",
@@ -792,6 +819,10 @@ Feng shui 八宅: A good match (good, 74 of 100). Compared: the two Ming Gua num
 Nine Star Ki 相性: Some ease, some effort (mixed, 47 of 100). Compared: the elements of the two main stars and the two month stars.
 - − Main stars (本命星, how you meet the world): 六白金星 (Six White Metal) and 四緑木星 (Four Green Wood) are 相剋: Po's element controls London 1987's, so Po can dominate without meaning to.
 - + Month stars (月命星, your inner nature): 三碧木星 (Three Jade Wood) and 九紫火星 (Nine Purple Fire) are 相生, the best match in Nine Star Ki: Po's element feeds London 1987's.
+- Your main stars press on each other but your month stars, which stand for feelings, agree. You may argue and still comfort each other.
+- Until 3 Feb 2027: For Po it is a quiet, low-energy time. For London 1987 it is a time of change. Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare. For Po: get promises in writing and keep a spare date. No direction is good for you both on a long trip. For a short one, the month counts instead.
+- From 4 Feb 2027: For Po it is a time for groundwork. For London 1987 it is a time in the spotlight. Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare. For London 1987: get promises in writing. Good directions for you both on a long trip: north-west. For moving home, pick a month that agrees too.
+- Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.
 
 Korean 궁합: A good match (good, 64 of 100). Compared: 겉궁합 by the year animals, 속궁합 by the day pillars, and each person’s 용신.
 - + 겉궁합 (the outer match, by birth-year animal): 술(戌) 개띠 and 묘(卯) 토끼띠 are 육합(六合).
@@ -1046,6 +1077,33 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
       "mood": true,
       "name": "เก้าดาว",
       "native": "相性",
+      "now": {
+        "basis": "ทิศนับจากบ้านของตัวเอง สำหรับเที่ยว 4 คืนขึ้นไป ดูวันของแต่ละคนได้ที่ \"เที่ยวเสริมดวงและย้ายบ้าน\" ในดวงเก้าดาว เรื่องพวกนี้ไม่คิดเป็นคะแนน",
+        "first": "ดาวประจำปีเกิดข่มกัน แต่ดาวประจำเดือนเกิดซึ่งบอกเรื่องความรู้สึกไปด้วยกันได้ อาจเถียงกันบ้างแต่ก็ปลอบใจกันได้",
+        "parts": [
+          {
+            "head": "ถึงวันที่ 3 ก.พ. 2570",
+            "lines": [
+              "ของ Po เป็นช่วงเงียบและแรงน้อย ของ London 1987 เป็นช่วงเปลี่ยนแปลง",
+              "ทำแผนเล็กๆ ไปก่อน London 1987 ต้องระวังหน่อย ส่วน Po ยังไม่ค่อยมีแรง",
+              "Po ควรระวัง: ตกลงอะไรให้เขียนไว้ และเผื่อวันสำรอง",
+              "เที่ยวหลายวันยังไม่มีทิศไหนดีกับทั้งคู่ ถ้าไปไม่กี่วันให้ดูเป็นรายเดือนแทน"
+            ]
+          },
+          {
+            "head": "ตั้งแต่วันที่ 4 ก.พ. 2570",
+            "lines": [
+              "ของ Po เป็นช่วงวางรากฐาน ของ London 1987 เป็นช่วงอยู่ในสายตาคน",
+              "ทำแผนเล็กๆ ไปก่อน London 1987 ต้องระวังหน่อย ส่วน Po ยังไม่ค่อยมีแรง",
+              "London 1987 ควรระวัง: ตกลงอะไรให้เขียนไว้",
+              "ทิศที่ดีกับทั้งคู่เวลาเที่ยวหลายวัน: ตะวันตกเฉียงเหนือ",
+              "ถ้าจะย้ายบ้าน ให้เลือกเดือนที่ดีด้วย"
+            ]
+          }
+        ],
+        "term": "年盤 · 吉方位",
+        "title": "ปีนี้ของทั้งคู่"
+      },
       "points": [
         {
           "plain": "เวลาอยู่กับคนอื่น Po อาจเผลอข่ม London 1987",

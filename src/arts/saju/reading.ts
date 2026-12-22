@@ -13,7 +13,7 @@ import { BRANCH_TTI, JIJANGGAN, TEN_GOD_KO, STAGE_KO, charKo, elKo, godKo, gzKo 
 import { PILLAR_KO, type SajuChart } from './chart.ts'
 import { seun, type SeunYear } from './daeun.ts'
 import { SHINSAL12_HANJA, type ShinsalHit } from './sinsal.ts'
-import { SPECIAL_ORDER } from './plainTexts.ts'
+import { daySection, starsPlain } from './day.ts'
 import { VERDICT_KO } from './texts.ts'
 import { SAJU_WORDS, type PatternFacts, type Season, type StrengthFacts, type SajuWords, type YearRole, type YearWhy, type YongsinFacts } from './words.ts'
 
@@ -54,6 +54,12 @@ export function seunLine(y: SeunYear, gender: string, lang: Lang = 'en'): string
 const seasonOf = (month: Branch): Season =>
   ['巳', '午', '未'].includes(month) ? 'hot' : ['亥', '子', '丑'].includes(month) ? 'cold' : ['寅', '卯', '辰'].includes(month) ? 'spring' : 'autumn'
 
+/**
+ * The Korean order (ROADMAP J87): the birth day, the marker stars, the years, then love, work and
+ * money. What Saju shares with Bazi (the characters, the balance, the helping element) comes last, folded.
+ */
+const ORDER = ['birthday', 'shinsal', 'year', 'nextyear', 'years', 'daeun', 'love', 'work', 'money', 'health', 'character', 'relations', 'advice', 'pillars', 'balance', 'yongsin']
+
 export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang = 'en'): Reading {
   const w = pick(SAJU_WORDS, lang)
   const list = w.list
@@ -76,6 +82,8 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
   const strong = c.strength.ko === '신강' || c.strength.ko === '극신강'
   const weak = c.strength.ko === '신약' || c.strength.ko === '극신약'
 
+  sections.push(daySection(c, w, lang))
+
   // 1. The eight characters
   const everyday = everydayAnimal(c, year.branch)
   sections.push({
@@ -89,8 +97,8 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
       ...(everyday ? [w.pillars.everyday(everyday)] : []),
     ],
     plainTitle: w.pillars.plainTitle,
+    fold: true,
     plain: [
-      w.pillars.plain1(sp.image, dmText.nature),
       [w.pillars.plain2(year.branch), ...(everyday ? [w.pillars.everyday(everyday)] : [])].join(' '),
       ...(c.pillars.some((p) => p.key === 'hour') ? [] : [w.pillars.noTime]),
     ],
@@ -108,7 +116,6 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
     native: '성격 性格',
     paragraphs: [
       w.character.strengths(dmText.strengths, dmText.cautions),
-      w.character.stage({ gz: gzKo(day.stem, day.branch), stage: day.stage, text: w.stageText[day.stage] }),
       w.character.groups({ first: sorted[0], firstPct: groups[sorted[0]], second: sorted[1], secondPct: groups[sorted[1]] }),
       ...heavy.slice(1).map((g) => w.sentence(w.groupText[g].heavy)),
       ...(absent.length ? [w.sentence(list(absent.map((g) => w.groupText[g].none)))] : []),
@@ -119,7 +126,6 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
     plain: [
       w.character.plainBest(dmText.strengths, sp.watch),
       `${w.groupPlain[sorted[0]].heavy}${absent.length ? ` ${w.groupPlain[absent[0]].none}` : ''}`,
-      w.stagePlain[day.stage],
     ],
   })
 
@@ -165,6 +171,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
         : []),
     ],
     plainTitle: w.balance.plainTitle,
+    fold: true,
     plain: [
       strong ? w.balance.plainStrong(c.strength.ko === '극신강') : weak ? w.balance.plainWeak(c.strength.ko === '극신약') : w.balance.plainBalanced,
       w.balance.plainMix(byPercent[0].element, byPercent[4].element),
@@ -196,6 +203,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
     paragraphs: [w.yongsin.intro, w.yongsin.eokbu(y, yFacts), w.yongsin.johu(y, yFacts), ...w.yongsin.reasoning(y, yFacts), w.yongsin.summary(y)],
     tone: 'favourable',
     plainTitle: w.yongsin.plainTitle,
+    fold: true,
     plain: [w.yongsin.plain1(y.yongsin, y.huisin), w.yongsin.plain2(w.elementLuck[y.yongsin].habit), w.yongsin.plain3(y.gisin)],
   })
 
@@ -236,7 +244,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
     ],
     bullets: [...c.shinsal.map((h) => shinsalLine(h, lang)), ...s12],
     plainTitle: w.shinsal.plainTitle,
-    plain: signsPlain(c, w),
+    plain: starsPlain(c, w, lang),
   })
 
   // 7. Work
@@ -290,13 +298,13 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
       w.love.p1({ char: charKo(day.branch), god: day.branchGod }),
       w.love.p2({ male, at: spouseStarAt.map((p) => pk(p.key)), central }),
       dayRel.length ? w.love.dayRel(dayRel.map((r) => `${r.ko} (${w.relDetail(r)})`), dayTension) : w.love.noDayRel,
-      peach ? w.love.peach : w.love.noPeach,
+      ...(peach ? [w.love.peach] : []),
     ],
     plainTitle: w.love.plainTitle,
     plain: [
       w.love.plain1({ god: day.branchGod, central, none: !spouseStarAt.length }),
       dayRel.length ? (dayTension ? w.love.plainFriction : w.love.plainHarmony) : w.love.plainSettled,
-      peach ? w.love.plainCharm : w.love.plainTrust,
+      ...(peach ? [w.love.plainCharm] : []),
     ],
   })
 
@@ -406,6 +414,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
     verdict: years[0].verdict,
   })
   const plainHeadline = w.plainHeadline({ image: sp.image, trait: sp.trait, core: strong ? 'strong' : weak ? 'weak' : 'balanced', gist: w.elementPlain[y.yongsin].gist })
+  sections.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id))
   return { system: 'saju', headline, plainHeadline, sections }
 }
 
@@ -430,21 +439,6 @@ function relationsPlain(rels: SajuChart['relations'], w: SajuWords): string[] {
     out.push(ks.length >= 4 ? w.relations.warmAll : ks.length >= 2 ? w.relations.warmSome(ks) : w.relations.warmOne(ks[0]))
   }
   return out
-}
-
-/** Plain words for the special signs and empty spots in a chart. */
-function signsPlain(c: SajuChart, w: SajuWords): string[] {
-  const found = SPECIAL_ORDER.filter((ko) => c.shinsal.some((s) => s.ko === ko))
-  const twelve = Object.keys(w.twelvePlain).filter((n) => c.pillars.some((p) => p.byYear === n || p.byDay === n))
-  const out: string[] = []
-  if (found.length) out.push(found.slice(0, 2).map((k) => w.specialPlain[k]).join(' '))
-  if (found.length > 2) out.push(found.slice(2, 4).map((k) => w.specialPlain[k]).join(' '))
-  const extra = twelve.slice(0, 2).map((n) => w.twelvePlain[n])
-  const hits = [...new Set(c.gongmang.hits.map((h) => h.pillar))]
-  if (hits.length) extra.push(w.shinsal.plainEmpty(hits))
-  if (extra.length) out.push(extra.slice(0, 3).join(' '))
-  if (!out.length) out.push(w.shinsal.plainNone)
-  return out.slice(0, 3)
 }
 
 /** Plain words for the current and next ten-year chapters. */

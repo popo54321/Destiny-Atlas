@@ -79,3 +79,5 @@
 /* A couple by birth year (ROADMAP J66). */
 [aria-live] > .mt-years-pair { margin-top: 0.9rem; }
 .mt-years-pair, .mt-art section > p.small, .mt-years p.small { margin: 0.2rem 0; }
+.mt-now { margin: 0.4rem 0 0.6rem; }
+.mt-now p.small { margin: 0.2rem 0; }

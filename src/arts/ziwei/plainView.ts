@@ -18,6 +18,8 @@ export interface ZiweiViewWords {
   /** The six harsh stars: 廟 means one behaves, 陷 that it does harm, so "strong" would say the opposite. */
   harsh: Record<Brightness, string>
   hua: Record<Hua, string>
+  /** A change that the chosen year brings, beside the one from birth. */
+  yearHua: (hua: string) => string
   tag: { decade: string; year: string; minor: string; month: string; day: string }
   laterLife: string
   more: (n: number) => string
@@ -52,12 +54,13 @@ const EN: ZiweiViewWords = {
   bright: { 廟: 'at its best', 旺: 'strong', 得: 'good', 利: 'fair', 平: 'neutral', 不: 'weak', 陷: 'at its weakest' },
   harsh: { 廟: 'well behaved', 旺: 'well behaved', 得: 'fairly well behaved', 利: 'neutral', 平: 'neutral', 不: 'harsh', 陷: 'at its harshest' },
   hua: { 祿: 'gain', 權: 'power', 科: 'fame', 忌: 'snag' },
+  yearHua: (h) => `year: ${h}`,
   tag: { decade: 'ten years', year: 'year', minor: 'this age', month: 'month', day: 'day' },
   laterLife: 'later life',
   more: (n) => `+${n} more`,
   ages: (a, b) => `age ${a}–${b}`,
   intro:
-    'The twelve boxes are twelve areas of your life. The gold outline is you, blue is what these ten years are about and green is what this year is about. “Later life” marks the area that matters more after about 30. Bold names are the main stars: ▲ is strong there, ▼ is weak. Stars that bring trouble have ✓ when they are mild and ! when they are harsh. The coloured badges mark gain, power, fame and a snag, set by the year you were born. Tap a box to read about it.',
+    'The twelve boxes are twelve areas of your life. The gold outline is you, blue is what the ten years are about and green is what the year is about. “Later life” marks the area that matters more after about 30. Bold names are the main stars: ▲ is strong there, ▼ is weak. Stars that bring trouble have ✓ when they are mild and ! when they are harsh. The coloured badges mark gain, power, fame and a snag, set by the year you were born, and the outlined ones show the same for the year you choose. Tap a box to read about it.',
   introTerms: '命宮 · 身宮 · 大限 · 流年 · 廟 to 陷 · 化祿 化權 化科 化忌',
   title: 'Zi Wei Dou Shu',
   centreTitle: 'Your Zi Wei chart',
@@ -85,13 +88,14 @@ const TH: ZiweiViewWords = {
   bright: { 廟: 'ดีที่สุด', 旺: 'แรง', 得: 'ดี', 利: 'พอใช้', 平: 'กลางๆ', 不: 'เบา', 陷: 'เบาที่สุด' },
   harsh: { 廟: 'ไม่ก่อเรื่อง', 旺: 'ไม่ก่อเรื่อง', 得: 'ค่อนข้างสงบ', 利: 'กลางๆ', 平: 'กลางๆ', 不: 'ต้องระวัง', 陷: 'ต้องระวังมาก' },
   hua: { 祿: 'ลาภ', 權: 'อำนาจ', 科: 'ชื่อเสียง', 忌: 'อุปสรรค' },
+  yearHua: (h) => `ปี: ${h}`,
   tag: { decade: 'สิบปี', year: 'ปี', minor: 'อายุนี้', month: 'เดือน', day: 'วัน' },
   laterLife: 'ช่วงหลัง',
   more: (n) => `อีก ${n} ดวง`,
   ages: (a, b) => `อายุ ${a}–${b}`,
   intro:
     'สิบสองช่องคือสิบสองเรื่องในชีวิต กรอบสีทองคือตัวคุณ กดที่ช่องเพื่ออ่านต่อ',
-  key: 'ช่องที่เขียนว่า “ช่วงหลัง” คือเรื่องที่จะสำคัญกับคุณมากขึ้นหลังอายุราว 30 สีฟ้าคือเรื่องของช่วงสิบปีนี้ สีเขียวคือเรื่องของปีจีนนี้ ชื่อตัวหนาคือดาวหลัก ▲ คือดาวแรงในช่องนั้น ▼ คือดาวเบา มีดาวหกดวงที่มักพาเรื่องยุ่งมา เช่น ใจร้อนกับความล่าช้า ถ้ามี ✓ คือไม่ค่อยก่อเรื่อง ถ้ามี ! คือต้องระวัง ป้ายสีบอกลาภ อำนาจ ชื่อเสียง และอุปสรรคตามปีเกิดของคุณ',
+  key: 'ช่องที่เขียนว่า “ช่วงหลัง” คือเรื่องที่จะสำคัญกับคุณมากขึ้นหลังอายุราว 30 สีฟ้าคือเรื่องของช่วงสิบปี สีเขียวคือเรื่องของปีที่เลือก ชื่อตัวหนาคือดาวหลัก ▲ คือดาวแรงในช่องนั้น ▼ คือดาวเบา มีดาวหกดวงที่มักพาเรื่องยุ่งมา เช่น ใจร้อนกับความล่าช้า ถ้ามี ✓ คือไม่ค่อยก่อเรื่อง ถ้ามี ! คือต้องระวัง ป้ายสีบอกลาภ อำนาจ ชื่อเสียง และอุปสรรคตามปีเกิดของคุณ ส่วนป้ายที่เป็นกรอบบอกเรื่องเดียวกันของปีที่เลือก',
   introTerms: '命宮 · 身宮 · 大限 · 流年 · 廟 ถึง 陷 · 化祿 化權 化科 化忌',
   title: 'จื่อเวยโต้วซู่',
   centreTitle: 'ผังจื่อเวยของคุณ',

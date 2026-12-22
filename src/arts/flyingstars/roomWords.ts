@@ -2,7 +2,7 @@
 import type { Lang } from '../../i18n/lang.ts'
 import type { Palace } from './flyingstars.ts'
 import type { RoomKind } from './home.types.ts'
-import { VASTU } from './rooms.ts'
+import { VASTU, type TwoFronts } from './rooms.ts'
 import type { RoomWords } from './roomWords.types.ts'
 import { TH } from './roomWords.th.ts'
 
@@ -11,6 +11,9 @@ const list = (xs: string[], word = 'and') => (xs.length < 2 ? xs.join('') : `${x
 const the = (ps: readonly Palace[], word = 'and') => `the ${list(ps.map((p) => P[p]), word)}`
 const NOUN: Record<RoomKind, string> = { door: 'front door', bedroom: 'bedroom', kitchen: 'kitchen', toilet: 'toilet', desk: 'desk', living: 'living room', shelf: 'prayer shelf', storage: 'storage' }
 const ROOM: Record<RoomKind, string> = { door: 'Front door', bedroom: 'Bedroom', kitchen: 'Kitchen', toilet: 'Toilet', desk: 'Desk', living: 'Living room', shelf: 'Buddha or prayer shelf', storage: 'Storage' }
+const main = (t: TwoFronts) => (t.by === 'door' ? 'your own door' : 'the balcony')
+/** "Both" for two readings, "All" for three. */
+const allOf = (t: TwoFronts) => (t.building && t.door ? 'All' : 'Both')
 const a = (kind: RoomKind) => (kind === 'storage' ? 'storage' : `a ${NOUN[kind]}`)
 
 const VASTU_TIP: Record<RoomKind, string> = {
@@ -40,33 +43,44 @@ const EN: RoomWords = {
   grade: { good: 'Good place', fine: 'Fine here', care: 'Needs a little care' },
   remove: 'Take off',
   removeRoom: (kind, place) => `Take off ${ROOM[kind].toLowerCase()}: ${place}`,
-  says: ({ kind, cell, grade }) => {
+  says: ({ kind, cell, grade, stove }) => {
     if (kind === 'toilet' && grade === 'good') return 'A good place for a toilet, as it uses up a weak part of the home.'
     if (kind === 'storage' && grade === 'good') return 'A good use of a weak part of the home.'
     if (kind === 'toilet' && ['money', 'both', 'touchy', 'rest'].includes(cell)) return 'Some teachers say a toilet uses up a good part of the home. Keeping it clean is enough.'
     if (kind === 'storage' && ['money', 'both', 'touchy', 'rest'].includes(cell)) return 'Fine for storage. This is one of the better parts of the home, so a room you use often would do well here too.'
     if (cell === 'centre' && grade === 'care') return `The middle of the home is best kept open. If ${kind === 'storage' ? 'storage has' : `the ${NOUN[kind]} has`} to be here, keep it tidy, dry and aired.`
+    if (stove && cell === 'weak') return stove.good ? 'A weaker part of the home, and for you a stove is a good use of it.' : 'A weaker part of the home for a kitchen. Keeping it clean and dry is enough.'
+    if (stove) return stove.good ? 'For you, this is a good part of the home for the stove.' : 'An ordinary place for the stove. Keep it clean and use it as you do now.'
     if (grade === 'care') return kind === 'door' ? 'A weaker part of the home. A door can’t move, and it doesn’t have to.' : `A weaker part of the home for ${a(kind)}. Small changes are enough.`
     if (kind === 'door') return grade === 'good' ? 'One of the best parts for money and work, so go in and out this way.' : 'An ordinary part of the home, and fine for the front door.'
-    if (kind === 'bedroom') return grade === 'good' ? 'One of the best parts for sleep.' : 'You can sleep well here.'
+    if (kind === 'bedroom') return grade === 'good' ? 'One of the best parts for sleep.' : cell === 'uneasy' ? 'You can sleep here. Another part of the home is better for rest.' : 'You can sleep well here.'
     if (kind === 'living' && cell === 'centre') return 'The middle of the home likes to stay open, so a living room suits it.'
     if (grade === 'good') return kind === 'desk' ? 'One of the best parts for work and money.' : 'A good part to keep busy, with people and talk.'
     if (kind === 'shelf') return 'Any part of the home will do. How the shelf is kept matters more.'
     return ''
   },
-  todo: ({ kind, turn, better, grade }, thai) => {
+  todo: ({ kind, turn, better, grade, stove, two, rent, studio }, thai) => {
     const second = turn[1] ? `, or to the ${P[turn[1]]}` : ''
     const out: Record<RoomKind, string[]> = {
       door: ['Keep the way in bright, clean and clear.'],
-      bedroom: [`Point the head of the bed to the ${P[turn[0]]}${second}, against a solid wall.`, 'If a mirror faces the bed, turn it or cover it.'],
-      kitchen: ['Leave some worktop between the stove and the sink.', 'Wipe up grease, fix drips and use the extractor.'],
+      bedroom: [
+        !two
+          ? `Point the head of the bed to the ${P[turn[0]]}${second}, against a solid wall.`
+          : `Point the head of the bed to the ${P[turn[0]]}, against a solid wall. ${two.goodFor === 'both' ? `It is a good direction for you and for ${two.name}.` : two.goodFor === 'me' ? `It is a good direction for you, and fine for ${two.name}.` : `It is a good direction for ${two.name}, and fine for you.`} If either of you sleeps badly that way, comfort comes first.`,
+        'If a mirror faces the bed, turn it or cover it.'],
+      kitchen: [
+        'Never leave the stove on with nobody there. With gas, close the valve on the cylinder after each use.',
+        `Wipe up grease, ${rent ? 'tell the owner about any drips' : 'fix drips'} and use the extractor.`,
+        rent ? 'If the stove and the sink are side by side, keep a metal or ceramic tray between them.' : 'Leave some worktop between the stove and the sink.',
+        ...(stove && !rent ? [`The stove can stay where it is. If you ever put in a new one, the best ways for its knobs to face are ${P[stove.knobs[0]]} or ${P[stove.knobs[1]]}. Have gas fitted by a qualified person.`] : []),
+      ],
       toilet: ['Keep the door shut, the lid down and the room dry and aired.'],
       desk: [`Sit facing ${P[turn[0]]}${turn[1] ? `, or ${P[turn[1]]}` : ''}, with a wall behind you.`],
       living: ['Keep it light and leave clear paths to walk.'],
       shelf: [thai ? 'Put it higher than your head, facing north, north-east or east.' : 'Put it higher than your head and keep it clean.', 'Keep it off a wall shared with the toilet.'],
       storage: ['Clear out what you don’t use, and keep the rest off the floor.'],
     }
-    const extra = !better ? [] : kind === 'bedroom' ? [`If you can choose a room, the ${P[better]} is better for sleep.`] : [`If the desk can move, the ${P[better]} is better for work.`]
+    const extra = !better ? [] : kind === 'bedroom' ? [studio ? `If the bed can move, the ${P[better]} side is better for sleep.` : `If you can choose a room, the ${P[better]} is better for sleep.`] : [`If the desk can move, the ${P[better]} is better for work.`]
     const calm = grade === 'care' && (kind === 'bedroom' || kind === 'living' || kind === 'desk') ? ['Keep it calm, bright and tidy.'] : []
     return [...out[kind], ...calm, ...extra]
   },
@@ -118,28 +132,29 @@ const EN: RoomWords = {
   entranceHelp: 'Leave it empty if you don’t know. You can add it later.',
   condoFront: 'The front of a condo here is its balcony or largest window.',
   addEntrance: 'Some teachers use the building’s main entrance instead. Press edit to add its direction and see both.',
-  frontsTitle: 'Two ways to read a condo',
-  frontsWhy: 'Teachers don’t agree on which side is the front of a condo. Start with what both readings share. Where they differ, go by the balcony.',
-  same: 'Both directions give the same answer, so there is nothing to choose between.',
+  frontsTitle: 'Different ways to read a condo',
+  frontsWhy: (t) => `Teachers don’t agree on which side is the front of a condo. Start with what the readings share. Where they differ, go by ${main(t)}.`,
+  same: 'Every side gives the same answer, so there is nothing to choose between.',
   agree: (t) =>
     [
-      t.sleep.length ? `Both say sleep: ${the(t.sleep)}.` : '',
-      t.work.length ? `Both say work or a busy room: ${the(t.work)}.` : '',
-      t.quiet.length ? `Both say keep it quiet: ${the(t.quiet)}.` : '',
+      t.sleep.length ? `${allOf(t)} say sleep: ${the(t.sleep)}.` : '',
+      t.work.length ? `${allOf(t)} say work or a busy room: ${the(t.work)}.` : '',
+      t.quiet.length ? `${allOf(t)} say keep it quiet: ${the(t.quiet)}.` : '',
     ].filter(Boolean),
-  noAgree: 'The two readings share no part of the home, so go by the balcony.',
+  noAgree: (t) => `The readings share no part of the home, so go by ${main(t)}.`,
   byBalcony: 'By the balcony',
   byBuilding: 'By the building’s entrance',
+  byDoor: 'By your own door',
   sleepRow: 'Best to sleep',
   workRow: 'Best to work',
   place: (p) => P[p],
-  condoReading: (name) => `${name}: read from the balcony and from the building`,
+  condoReading: (name) => `${name}: read from more than one side`,
   condoPlain: (t) => {
-    if (t.same) return ['The balcony and the building’s entrance give the same answer for this home.']
-    const both = [t.sleep.length ? `Both readings like ${the(t.sleep)} for sleep.` : '', t.work.length ? `Both like ${the(t.work)} for work.` : ''].filter(Boolean)
+    if (t.same) return ['Every side of this home gives the same answer.']
+    const both = [t.sleep.length ? `${allOf(t)} readings like ${the(t.sleep)} for sleep.` : '', t.work.length ? `${allOf(t)} like ${the(t.work)} for work.` : ''].filter(Boolean)
     return [
-      both.length ? both.join(' ') : 'The two readings share no part of the home for sleep or work, so go by the balcony.',
-      `By the balcony, sleep in the ${P[t.balcony.sleep]} and work in the ${P[t.balcony.work]}. By the building’s entrance, sleep in the ${P[t.building.sleep]} and work in the ${P[t.building.work]}.`,
+      both.length ? both.join(' ') : `The readings share no part of the home for sleep or work, so go by ${main(t)}.`,
+      ([['balcony', t.balcony], ['building’s entrance', t.building], ['door of your own home', t.door]] as const).flatMap(([side, a]) => (a ? [`By the ${side}, sleep in the ${P[a.sleep]} and work in the ${P[a.work]}.`] : [])).join(' '),
     ]
   },
   buildingChart: 'The chart by the building’s entrance',

@@ -460,6 +460,26 @@
 </p>
 </div>
 </section>
+<section>
+<h4 class="mt-sub">The two of you this year</h4>
+<p class="small">Your main stars press on each other but your month stars, which stand for feelings, agree. You may argue and still comfort each other.</p>
+<div class="mt-now">
+<b class="small">Until 3 Feb 2027</b>
+<p class="small">For Po it is a quiet, low-energy time. For London 1987 it is a time of change.</p>
+<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>
+<p class="small">For Po: get promises in writing and keep a spare date.</p>
+<p class="small">No direction is good for you both on a long trip. For a short one, the month counts instead.</p>
+</div>
+<div class="mt-now">
+<b class="small">From 4 Feb 2027</b>
+<p class="small">For Po it is a time for groundwork. For London 1987 it is a time in the spotlight.</p>
+<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>
+<p class="small">For London 1987: get promises in writing.</p>
+<p class="small">Good directions for you both on a long trip: north-west.</p>
+<p class="small">For moving home, pick a month that agrees too.</p>
+</div>
+<p class="small muted">Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.<!-- --> (<!-- -->年盤 · 吉方位<!-- -->)</p>
+</section>
 <details class="small muted mt-tech">
 <summary>Details for Nine Star Ki readers</summary>
 <p>Compared: the elements of the two main stars and the two month stars.</p>
@@ -1370,6 +1390,26 @@
 <b>What to do:</b> <span data-ask-say="The stronger one should ask before deciding for both of you. Give each of you areas where you have the final say.">see the advice above under “Pressure and control”.</span>
 </p>
 </div>
+</section>
+<section>
+<h4 class="mt-sub">The two of you this year</h4>
+<p class="small">Your main stars press on each other but your month stars, which stand for feelings, agree. You may argue and still comfort each other.</p>
+<div class="mt-now">
+<b class="small">Until 3 Feb 2027</b>
+<p class="small">For Po it is a quiet, low-energy time. For London 1987 it is a time of change.</p>
+<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>
+<p class="small">For Po: get promises in writing and keep a spare date.</p>
+<p class="small">No direction is good for you both on a long trip. For a short one, the month counts instead.</p>
+</div>
+<div class="mt-now">
+<b class="small">From 4 Feb 2027</b>
+<p class="small">For Po it is a time for groundwork. For London 1987 it is a time in the spotlight.</p>
+<p class="small">Keep plans small. London 1987 has to tread carefully, and Po has little energy to spare.</p>
+<p class="small">For London 1987: get promises in writing.</p>
+<p class="small">Good directions for you both on a long trip: north-west.</p>
+<p class="small">For moving home, pick a month that agrees too.</p>
+</div>
+<p class="small muted">Directions are from your own home, for a trip of four nights or more. “Lucky trips and moving house” in the Nine Star Ki reading gives each of you the dates. None of this counts in the score.<!-- --> (<!-- -->年盤 · 吉方位<!-- -->)</p>
 </section>
 <details class="small muted mt-tech">
 <summary>Details for Nine Star Ki readers</summary>

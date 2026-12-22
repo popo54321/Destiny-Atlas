@@ -7,7 +7,9 @@ import { purposeById, PURPOSES, type Purpose } from '../../calendar/purposes.ts'
 import { wakingSlots, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import { DAY_TOPICS, hasPurpose, type DayTopic, type RowResult, type TraditionId } from '../../core/agree/index.ts'
 import { DAY_TOPIC_PURPOSE } from '../../core/agree/purposes.ts'
-import type { Tr } from '../../i18n/lang.ts'
+import { ART_BASE } from '../../arts/registry.ts'
+import { KEYS, readJson } from '../../core/store/index.ts'
+import type { Lang, Tr } from '../../i18n/lang.ts'
 import type { DayDirection } from '../../lucky/direction.ts'
 import { dayDirections, dayLuck, personLuck } from '../../lucky/forPerson.ts'
 import type { ArtLuck, LuckRow, Swatch } from '../../lucky/lucky.ts'
@@ -123,3 +125,10 @@ export function dayLucky(a: DayAnswer, arts: readonly ArtId[]): DayLucky {
     suits: luck?.suits,
   }
 }
+
+/** Several arts, each on its own: which one a single card shows. The person's pick on Home, else Thai for Thai readers, else the first. */
+export const artShown = (names: readonly ArtId[], arts: readonly ArtId[], lang: Lang, picked = readJson<ArtId | null>(KEYS.homeArt, null)): ArtId =>
+  picked && names.includes(picked) ? picked : lang === 'th' && names.includes('thai') ? 'thai' : arts.find((a) => names.includes(a))!
+
+/** Colours come from the reader's own tradition first when the arts are put together. */
+export const luckOrder = (arts: readonly ArtId[], own: TraditionId | null): ArtId[] => [...arts].sort((a, b) => +(ART_BASE[b].tradition === own) - +(ART_BASE[a].tradition === own))

@@ -3,13 +3,16 @@
 import type { PalaceName } from './chart.ts'
 import type { DayReason } from './flow.ts'
 import { PALACE_TEXT } from './texts.ts'
+import type { YearWord } from './layers.ts'
+import { LAYER_EN } from './layerWords.ts'
 
 export interface ZiweiYaWords {
   monthTitle: (name: PalaceName) => string
   monthText: (good: number, caution: number, why: DayReason[]) => string
   monthTerm: (name: PalaceName, why: DayReason[]) => string
   yearTitle: (name: PalaceName) => string
-  yearText: (name: PalaceName) => string
+  /** `word` is the year's verdict on Readings, so the two pages say the same. */
+  yearText: (name: PalaceName, word: YearWord) => string
   yearTerm: (name: PalaceName) => string
 }
 
@@ -35,6 +38,6 @@ export const ZIWEI_YA_EN: ZiweiYaWords = {
   monthText: (good, caution, why) => `${why.length ? `${[...new Set(why.map((r) => WHY[r.kind]))].map((t) => `${cap(t)}.`).join(' ')} ` : ''}${good ? cap(plural(good, 'good day')) : 'No good days'} and ${caution ? plural(caution, 'day') : 'no days'} to be careful${good || caution ? ', marked in the Zi Wei calendar' : ''}.`,
   monthTerm: (name, why) => `Month palace (流月) ${name}, ${PALACE_TEXT[name].en}, by the lunar month${why.length ? `: ${monthStars(why).join(', ')}` : ''}`,
   yearTitle: (name) => `Lunar New Year: the year ${PALACE_TEXT[name].period}`,
-  yearText: (name) => `This part of your life covers ${PALACE_TEXT[name].theme}.`,
+  yearText: (name, word) => `This part of your life covers ${PALACE_TEXT[name].theme}. ${LAYER_EN.word[word]}`,
   yearTerm: (name) => `Year palace (流年) ${name}, ${PALACE_TEXT[name].en}`,
 }

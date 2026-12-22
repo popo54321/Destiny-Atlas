@@ -12,6 +12,7 @@ import {
   monthOverlay,
   timely,
   periodAt,
+  periodStart,
   ROWS,
   yearOverlay,
   type KuaProfile,
@@ -20,8 +21,10 @@ import {
   type Palace,
   type Star,
 } from './flyingstars.ts'
-import { chartYears, homeAdvice, homeChart, houseFit, layoutMood, mainFormations, readSectors, touchyMoney, visitNote, yearNoBuilding, type Home, type Sector } from './home.ts'
+import { chartYears, frontBy, homeAdvice, homeChart, houseFit, layoutMood, mainFormations, readSectors, touchyMoney, visitNote, yearNoBuilding, type Home, type Sector } from './home.ts'
 import { KUA_TEXT, MANSION_TEXT, FORMATION_TEXT, PALACE_EN, STAR_FS } from './texts.ts'
+import { outsideFacts, outsideWish, restingLuck } from './place.ts'
+import { PLACE_WORDS } from './placeWords.ts'
 import { placedRooms, roomFacts, twoFronts } from './rooms.ts'
 import { ROOM_WORDS } from './roomWords.ts'
 import type { VisitSummary } from './words.types.ts'
@@ -139,11 +142,14 @@ function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): R
   const now = solarYearMonth(today.getTime())
   const yo = yearOverlay(now.year)
   const advice = homeAdvice(sectors, k, yo.afflictions, running)
+  const pw = PLACE_WORDS[lang]
   const three = [w.now.sleep(advice), w.now.work(advice), w.now.leave(advice, now.year)]
   out.push({ id: `${id}-now`, title: w.now.title(h.name), native: `${running}運`, paragraphs: [...three, w.now.note], plainTitle: w.now.title(h.name), plain: three })
+  const resting = restingLuck(c, running, now.year).map((r) => pw.resting(r))
+  if (resting.length) out.push({ id: `${id}-resting`, title: pw.restingTitle(h.name), native: '入囚', paragraphs: resting, plainTitle: pw.restingTitle(h.name), plain: resting })
   const rw = ROOM_WORDS[lang]
   const fronts = twoFronts(h, k, today)
-  if (fronts) out.push({ id: `${id}-condo`, title: rw.condoReading(h.name), native: '坐向', paragraphs: [rw.frontsWhy, ...rw.condoPlain(fronts)], plainTitle: rw.condoReading(h.name), plain: rw.condoPlain(fronts) })
+  if (fronts) out.push({ id: `${id}-condo`, title: rw.condoReading(h.name), native: '坐向', paragraphs: [rw.frontsWhy(fronts), ...rw.condoPlain(fronts)], plainTitle: rw.condoReading(h.name), plain: rw.condoPlain(fronts) })
   const rooms = roomFacts(h, k, today)
   if (rooms.length)
     out.push({
@@ -155,6 +161,14 @@ function homeSections(h: Home, k: KuaProfile, today: Date, lang: Lang = 'en'): R
       plainTitle: rw.readingTitle(h.name),
       plain: rw.plain(rooms),
     })
+  const outside = outsideFacts(c, h.outside, running)
+  if (outside.length) {
+    const until = periodStart(running, now.year) + 19
+    const lines = outside.map((f) => `${pw.sideHas(f)}${lang === 'th' ? '' : '.'} ${pw.says(f, until).join(' ')}`)
+    // The plain card names the sides that say something, three at most; the full list has them all.
+    const telling = lines.filter((_, i) => outside[i].home !== 'none' || outside[i].area)
+    out.push({ id: `${id}-outside`, title: pw.outsideReading(h.name), native: '形勢', paragraphs: [pw.outsideWish(outsideWish(c, running)), pw.outsideNote], bullets: lines, plainTitle: pw.outsideReading(h.name), plain: telling.length ? telling.slice(0, 3) : [pw.outsideFine] })
+  }
   const overview: string[] = [w.natal.facing({ name: h.name, c, start }), w.natal.method(c), ...(c.voidLine ? [w.natal.voidLine(c)] : []), w.natal.forms(c.formations)]
   const mood = layoutMood(c, running)
   const natalTone: ReadingSection['tone'] = mood === 'challenging' || mood === 'favourable' ? mood : 'mixed'
@@ -291,8 +305,13 @@ export function flyingStarsText({ kua, homes, today = new Date() }: FlyingStarsR
     const c = homeChart(h)
     lines.push('')
     lines.push(`Home "${h.name}": facing ${deg(c.facingDeg)}, ${chartSummary(c)}`)
-    if (h.kind === 'condo') lines.push(`A condo or flat: the facing is the balcony or largest window${h.entrance === undefined ? '' : `; the building's main entrance faces ${deg(h.entrance)}, which gives ${chartSummary(natalChart(h.period, h.entrance))}`}`)
+    if (h.kind === 'condo') lines.push(`A condo or flat: the facing is ${frontBy(h) === 'door' ? `the home's own door, as the balcony stays shut (the balcony or largest window faces ${deg(h.facing)})` : 'the balcony or largest window'}${h.entrance === undefined ? '' : `; the building's main entrance faces ${deg(h.entrance)}, which gives ${chartSummary(natalChart(h.period, h.entrance))}`}`)
     if (h.rooms) lines.push(`Rooms: ${placedRooms(h.rooms).map((r) => `${r.kind === 'shelf' ? 'prayer shelf' : r.kind} ${PALACE_EN[r.at]}`).join(', ')}`)
+    if (h.kind === 'condo' && h.door !== undefined && frontBy(h) === 'balcony') lines.push(`The home's own door faces ${deg(h.door)}, which gives ${chartSummary(natalChart(h.period, h.door))}`)
+    if (h.rent || h.studio) lines.push([h.rent ? 'Rented: suggest nothing that needs drilling, painting, or moving a door or stove' : '', h.studio ? 'One room for everything (a studio)' : ''].filter(Boolean).join('. '))
+    for (const [p, b] of Object.entries(h.beds ?? {})) if (h.rooms?.[p as Palace]?.includes('bedroom')) lines.push(`Bed in the ${PALACE_EN[p as Palace]} shared with ${b.name}, Ming Gua ${b.kua}`)
+    if (h.outside) lines.push(`Outside: ${Object.entries(h.outside).map(([p, k]) => `${PALACE_EN[p as Palace]} ${k === 'high' ? 'tall building or hill' : k === 'water' ? 'water or wide road' : 'open'}`).join(', ')}`)
+    for (const r of restingLuck(c, running, now.year)) lines.push(`${r.kind === 'money' ? 'Facing' : 'Mountain'} star ${running} sits in the centre (入囚) until ${r.until}`)
     if (c.voidLine) lines.push(`On a void line (${c.voidLine === 'major' ? '大空亡' : '小空亡'})`)
     lines.push(`Formations: ${c.formations.map((f) => `${FORMATION_TEXT[f].zh} ${FORMATION_TEXT[f].en}${isPastFormation(f, c.period, running) ? ` (of Period ${c.period}, over)` : ''}`).join(', ') || 'none'}`)
     lines.push('Grid rows (south at top: SE S SW / E C W / NE N NW):')

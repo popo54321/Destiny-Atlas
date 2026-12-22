@@ -111,7 +111,7 @@ describe("Po's chart (15 April 1994, 09:31 Bangkok, male)", () => {
   })
   it('writes a reading and chart text', () => {
     const r = ziweiReading(po, today)
-    expect(r.sections.map((s) => s.id)).toEqual(['core', 'life', 'body', 'palaces', 'sihua', 'patterns', 'decade', 'year', 'nextyear', 'advice'])
+    expect(r.sections.map((s) => s.id)).toEqual(['core', 'life', 'body', 'palaces', 'areas', 'sihua', 'patterns', 'decade', 'year', 'nextyear', 'yearareas', 'advice'])
     expect(r.sections.find((s) => s.id === 'life')!.paragraphs[0]).toContain('no main star')
     expect(r.sections.find((s) => s.id === 'palaces')!.paragraphs).toHaveLength(12)
     expect(r.sections.find((s) => s.id === 'year')!.title).toContain('丙午')

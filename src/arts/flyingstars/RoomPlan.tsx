@@ -1,11 +1,12 @@
 // Your rooms on the plan (J42): choose a room, press the square it is in, read what to do there.
 // Two presses and no dragging, so it works the same by finger, mouse and keyboard.
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { ROWS, type KuaProfile, type NatalChart, type Palace } from './flyingstars.ts'
 import type { Home } from './home.ts'
-import { ROOM_KINDS, type RoomKind } from './home.types.ts'
+import { ROOM_KINDS, type BedMate, type RoomKind } from './home.types.ts'
+import { PLACE_WORDS } from './placeWords.ts'
 import { PLAIN_FS_VIEW } from './plainView.ts'
 import { kimonView, roomFacts, toggleRoom, vastuView, type RoomFacts } from './rooms.ts'
 import { ROOM_WORDS } from './roomWords.ts'
@@ -14,7 +15,7 @@ import { AskAi } from '../../shared/askai/AskAi.tsx'
 
 const ICON: Record<RoomKind, string> = { door: '🚪', bedroom: '🛏️', kitchen: '🍳', toilet: '🚽', desk: '💻', living: '🛋️', shelf: '🙏', storage: '📦' }
 
-export function RoomPlan({ home, chart, kua, today, onChange }: { home: Home; chart: NatalChart; kua: KuaProfile; today: Date; onChange: (rooms: Home['rooms']) => void }) {
+export function RoomPlan({ home, chart, kua, today, others = [], onChange, onBed }: { home: Home; chart: NatalChart; kua: KuaProfile; today: Date; others?: BedMate[]; onChange: (rooms: Home['rooms']) => void; onBed?: (at: Palace, mate: BedMate | undefined) => void }) {
   const [lang] = useLang()
   const w = ROOM_WORDS[lang]
   const pv = PLAIN_FS_VIEW[lang]
@@ -68,7 +69,9 @@ export function RoomPlan({ home, chart, kua, today, onChange }: { home: Home; ch
           <h4>{w.adviceTitle}</h4>
           <ul className="fs-room-list">
             {facts.map((f) => (
-              <RoomCard key={`${f.kind}-${f.at}`} f={f} onRemove={() => toggle(f.at, f.kind)} place={place(f.at)} />
+              <RoomCard key={`${f.kind}-${f.at}`} f={f} onRemove={() => toggle(f.at, f.kind)} place={place(f.at)}>
+                {f.kind === 'bedroom' && onBed && <WhoSleeps mate={home.beds?.[f.at]} others={others} onPick={(m) => onBed(f.at, m)} />}
+              </RoomCard>
             ))}
           </ul>
           <OtherNote facts={facts} />
@@ -92,7 +95,25 @@ function OtherNote({ facts }: { facts: RoomFacts[] }) {
   return shown ? <p className="small muted">{ROOM_WORDS[lang].otherNote}</p> : null
 }
 
-function RoomCard({ f, place, onRemove }: { f: RoomFacts; place: string; onRemove: () => void }) {
+/** Who else sleeps in the bed: one of the saved people, or a line on how to save them. */
+function WhoSleeps({ mate, others, onPick }: { mate: BedMate | undefined; others: BedMate[]; onPick: (m: BedMate | undefined) => void }) {
+  const [lang] = useLang()
+  const w = PLACE_WORDS[lang]
+  if (!others.length) return <p className="muted" data-no-ask>{w.bedNobody}</p>
+  return (
+    <label className="fs-bed" data-no-ask>
+      <span>{w.bedWho}</span>
+      <select value={mate?.id ?? ''} onChange={(e) => onPick(others.find((o) => o.id === e.target.value))}>
+        <option value="">{w.bedAlone}</option>
+        {others.map((o) => (
+          <option key={o.id} value={o.id}>{o.name}</option>
+        ))}
+      </select>
+    </label>
+  )
+}
+
+function RoomCard({ f, place, onRemove, children }: { f: RoomFacts; place: string; onRemove: () => void; children?: ReactNode }) {
   const [lang] = useLang()
   const w = ROOM_WORDS[lang]
   const { thai, indian, japanese } = useOthers()
@@ -112,6 +133,12 @@ function RoomCard({ f, place, onRemove }: { f: RoomFacts; place: string; onRemov
           <li key={x}>{x}</li>
         ))}
       </ul>
+      {f.stove && (
+        <p className="muted">
+          {PLACE_WORDS[lang].stoveNote} <span className="cn">(坐凶向吉)</span>
+        </p>
+      )}
+      {children}
       {year && <p>{year}</p>}
       {f.metal && <p className="muted">{w.metal}</p>}
       {indian && (

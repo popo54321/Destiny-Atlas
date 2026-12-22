@@ -1,6 +1,7 @@
 // Zi Wei Dou Shu's Year ahead words in Thai (see yearAheadWords.ts). Palaces are ตำหนัก, as in the
 // Zi Wei word set (texts.th.ts).
 import { PALACE_TH } from './texts.th.ts'
+import { LAYER_TH } from './layerWords.th.ts'
 import type { DayReason } from './flow.ts'
 import { monthStars, type ZiweiYaWords } from './yearAheadWords.ts'
 
@@ -20,6 +21,6 @@ export const ZIWEI_YA_TH: ZiweiYaWords = {
   monthText: (good, caution, why) => `${why.length ? `${[...new Set(why.map((r) => WHY[r.kind]))].join(' ')} · ` : ''}${good ? `มีวันดี ${good} วัน` : 'ไม่มีวันดี'} ${caution ? `และมีวันที่ต้องระวัง ${caution} วัน` : 'และไม่มีวันที่ต้องระวัง'}${good || caution ? ' ดูวันได้ในปฏิทินจื่อเวย' : ''}`,
   monthTerm: (name, why) => `ตำหนักประจำเดือน (流月) ${name} ตำหนัก${PALACE_TH[name].en} นับตามเดือนจันทรคติ${why.length ? `: ${monthStars(why).join(' · ')}` : ''}`,
   yearTitle: (name) => `ตรุษจีน: ปีนี้${PALACE_TH[name].period}`,
-  yearText: (name) => `เรื่องที่เด่นคือ${PALACE_TH[name].theme}`,
+  yearText: (name, word) => `เรื่องที่เด่นคือ${PALACE_TH[name].theme} ${LAYER_TH.word[word]}`,
   yearTerm: (name) => `ตำหนักประจำปี (流年) ${name} ตำหนัก${PALACE_TH[name].en}`,
 }

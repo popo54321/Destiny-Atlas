@@ -167,9 +167,12 @@ function AnswerCard({ a, condo, w, lang, name, onAgain, onSave, saved, go }: { a
       <ul className="compass-lines">
         {busy.length > 0 && <li>{w.moneyLine(places(busy))}</li>}
         {a.touchy.length > 0 && <li>{w.touchyLine(places(a.touchy))}</li>}
-        {a.money.length === 0 && <li>{w.moneyNone}</li>}
-        <li>{a.rest.length ? w.restLine(places(a.rest)) : w.restNone}</li>
+        {a.money.length === 0 && <li>{w.moneyNone(places([a.work]))}</li>}
+        <li>{w.restLine(places(a.rest))}</li>
         {a.quiet.length > 0 && <li>{w.quietLine(places(a.quiet))}</li>}
+        {a.resting.map((x) => (
+          <li key={x}>{x}</li>
+        ))}
       </ul>
       {a.formations.length > 0 && (
         <p>
@@ -315,7 +318,7 @@ export default function CompassPage({ go, win }: TabProps & { win?: CompassWindo
         {w.howHold.map((p) => (
           <p key={p}>{p}</p>
         ))}
-        <p className="small muted">{measureNote(lang)}</p>
+        <p className="small muted">{measureNote(lang, condo)}</p>
       </Fold>
       <Fold title={w.frontBackTitle}>
         {w.frontBack.map((p) => (

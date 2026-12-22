@@ -26,7 +26,7 @@ const read: Read = (x, s, w) => {
     const tension = rel.some((i) => i.tone === 'tension')
     const [partner, home, last] = section(r, 'love').plain!
     const god = c.pillars.find((p) => p.key === 'day')!.branchGod
-    const lines: Line[] = [{ t: partner, tone: SAJU_PARTNER_TONE[god] ?? undefined }, { t: home, tone: tension ? 'care' : 'easy' }, { t: last }]
+    const lines: Line[] = [{ t: partner, tone: SAJU_PARTNER_TONE[god] ?? undefined }, { t: home, tone: tension ? 'care' : 'easy' }, ...(last ? [{ t: last }] : [])]
     const { ease, say } = settle(tension ? 'care' : 'easy', lines, (e) => w.house('love', e))
     return of('love', ease, w.sajuDo.love, say)
   }

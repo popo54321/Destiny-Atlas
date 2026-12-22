@@ -3,6 +3,7 @@
 import type { ComponentType, ReactNode } from 'react'
 import type { ChartResult } from '../chart/engine/chart.ts'
 import type { ArtDay, DayCtx, YMD } from '../calendar/gooddays/types.ts'
+import type { ArtDaily } from './daily.types.ts'
 import type { Purpose as DayPurpose } from '../calendar/purposes.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
 import type { ArtExport } from '../export/calendar/arts/types.ts'
@@ -58,6 +59,12 @@ export interface ArtModule extends ArtBase {
   info: { en: SystemInfo; th: SystemText }
   /** Good days: the art's verdict on one day, or null outside its date range. */
   goodDays?: (ctx: DayCtx) => ArtDay | null
+  /**
+   * The day for one person in plain sentences: how it feels, what it suits, and money, work and love
+   * (Home, Today and the week; pages/today/daily.ts). It never moves the grade goodDays gives. Without
+   * it the pages fill the three rows from the art's topics alone. Null with no person to read.
+   */
+  daily?: (ctx: DayCtx) => ArtDaily | null
   /** Good days: what the art weighs, under the art buttons. */
   goodDaysMethod?: GoodDaysMethod
   /**

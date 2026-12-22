@@ -28,9 +28,9 @@
     ! Transiting Moon opposite your natal Sun: a touch of friction.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair 0.5
-    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
+    + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + The day star 八白土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Fair -1
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
@@ -311,7 +311,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -1.5
     + The day star 五黄土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Fair 0
   [numerology] Fair 1.5
     + Universal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
@@ -535,7 +535,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -1
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Fair 0
   [numerology] Fair -1.2
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
@@ -819,7 +819,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -2
     + The day star 七赤金星 is the same element as your main star.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Good 3
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
   [numerology] Fair 2.3
@@ -1100,7 +1100,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -1
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Fair 0
   [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
@@ -1333,7 +1333,7 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
+    + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
@@ -1381,7 +1381,7 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -3
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Good 3
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
   [numerology] Fair -1.2
@@ -1497,9 +1497,9 @@
     ! Transiting Moon opposite your natal Sun: a touch of friction.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair 0.5
-    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
+    + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + The day star 八白土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Fair -1
     + 12직 정 定 (Settle) is a good officer (good for contracts, engagements and weddings, hiring, buying animals).
     ! The day branch 辰 clashes (충) with your year branch 戌 (your animal).
@@ -1779,7 +1779,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -1.5
     + The day star 五黄土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Fair 0
   [numerology] Fair 1.5
     + Universal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
@@ -2003,7 +2003,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -1
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Fair 0
   [numerology] Fair -1.2
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting.
@@ -2287,7 +2287,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -2
     + The day star 七赤金星 is the same element as your main star.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Good 3
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
   [numerology] Fair 2.3
@@ -2568,7 +2568,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Fair -1
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Fair 0
   [numerology] Good 3
     + Personal Day 1: starting things, applying, launching, taking the lead, working alone. The best number for this.
@@ -2801,7 +2801,7 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99 best the afternoon, from 14:00 (先負: “haste loses”)
-    + 鬼宿日 Demon’s day at home: the demon stays in and troubles nobody, so it is lucky for almost everything.
+    + 鬼宿日 The 28-day lucky day: the demon stays in and troubles nobody, so it is lucky for almost everything.
     + 先負 Lose first: keep things quiet in the morning; the afternoon is better.
     ! 不成就日 Day of no success: whatever starts today does not come to fruit.
     ! The day star 九紫火星 controls your main star 六白金星: a day of pressure for you.
@@ -2849,7 +2849,7 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -3
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; most people avoid starts and moves.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; most people avoid starts and moves.
   [saju] Good 3
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
   [numerology] Fair -1.2
@@ -2965,7 +2965,7 @@
     ! ดาวจันทร์จรทำมุมเล็งกับดาวอาทิตย์กำเนิดของคุณ วันนี้อาจติดขัดเล็กน้อย
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Fair 0.5
-    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
+    + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
   [saju] Fair -1
@@ -4270,7 +4270,7 @@
     ! ดวงจันทร์ข้างแรม เหมาะกับปิดงานมากกว่าเริ่มงาน
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
-    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
+    + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน
@@ -4434,7 +4434,7 @@
     ! ดาวจันทร์จรทำมุมเล็งกับดาวอาทิตย์กำเนิดของคุณ วันนี้อาจติดขัดเล็กน้อย
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Fair 0.5
-    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
+    + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + ดาวประจำวัน 八白土星 หนุนดาวประจำตัว 六白金星 ของคุณ
     ! 仏滅 (วันบุทสึเมตสึ): วันที่ควรเลี่ยงที่สุดในรอบหกวัน คนส่วนใหญ่เลี่ยงการเริ่มเรื่องใหม่และการย้าย
   [saju] Fair -1
@@ -5738,7 +5738,7 @@
     ! ดวงจันทร์ข้างแรม เหมาะกับปิดงานมากกว่าเริ่มงาน
     ! ดาวอังคารจรทำมุมจตุโกณกับดาวจันทร์กำเนิดของคุณ วันนี้อาจรู้สึกกดดัน
   [ninestar] Avoid -99 best ช่วงบ่ายตั้งแต่ 14:00 (先負 "รีบแล้วแพ้")
-    + 鬼宿日 วันที่ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
+    + 鬼宿日 วันดีรอบ 28 วัน ยักษ์อยู่บ้าน ไม่ออกมารบกวนใคร ทำอะไรก็ดีเกือบทุกเรื่อง
     + 先負 (แพ้ก่อน): ช่วงเช้าให้อยู่นิ่งๆ ช่วงบ่ายดีกว่า
     ! 不成就日 วันไม่สำเร็จ สิ่งที่เริ่มวันนี้มักไม่สำเร็จ
     ! ดาวประจำวัน 九紫火星 ข่มดาวประจำตัว 六白金星 ของคุณ วันนี้อาจรู้สึกกดดัน

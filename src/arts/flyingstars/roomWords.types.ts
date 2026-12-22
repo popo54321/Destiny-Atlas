@@ -50,12 +50,13 @@ export interface RoomWords {
   condoFront: string
   addEntrance: string
   frontsTitle: string
-  frontsWhy: string
+  frontsWhy: (t: TwoFronts) => string
   same: string
   agree: (t: TwoFronts) => string[]
-  noAgree: string
+  noAgree: (t: TwoFronts) => string
   byBalcony: string
   byBuilding: string
+  byDoor: string
   sleepRow: string
   workRow: string
   place: (p: HomeAdvice['sleep']) => string

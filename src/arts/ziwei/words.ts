@@ -8,6 +8,8 @@ import { lunarText, noteText, type LunarDate } from './chart.ts'
 import type { MainStar } from './stars.ts'
 import { dayReasonText } from './flow.ts'
 import { TH } from './words.th.ts'
+import { AREA_EN } from './areaWords.ts'
+import { LAYER_EN } from './layerWords.ts'
 import { andList as list } from '../../core/text/index.ts'
 import type { ZiweiWords } from './words.types.ts'
 
@@ -64,6 +66,8 @@ export const EN: ZiweiWords = {
   years: (a, b) => `${a} to ${b}`,
   schoolNote:
     'This chart follows the 三合 (San He) method used by most modern software: the year starts at Chinese New Year, days 1 to 15 of a leap month count as that month and days 16 onward as the next, and the 庚 stem uses the common 陽武陰同 table (some schools put 化科 on 天府 or 天同 instead).',
+  layer: LAYER_EN,
+  areas: AREA_EN,
 
   palaceLabel: (p) => `${p} ${PALACE_TEXT[p].en} palace`,
   palaceRef: (p) => `${p} palace`,
@@ -141,7 +145,6 @@ export const EN: ZiweiWords = {
     },
     weakMain: 'good results there take more effort',
     strainHealth: 'enough rest and regular habits help most',
-    loveWork: (love, work) => `${love} At work, ${lc(work)}`,
   },
   sihua: {
     title: 'The four transformations',
@@ -173,11 +176,11 @@ export const EN: ZiweiWords = {
     childPlainTitle: 'Your early childhood years',
     next: 'Next:',
     tone: (items) => `The stars here set its tone: ${list(items)}.`,
-    toneEmpty: (opp) => `It has no main star, so it borrows from the opposite ${opp} palace and the decade is shaped by circumstances more than by one strong drive.`,
+    toneEmpty: (opp, stars) => `It has no main star, so it borrows ${list(stars)} from the opposite ${opp} palace, which set its tone more softly.`,
     outside: 'outside the chart',
     p1: (o) => `Nominal ages ${o.start} to ${o.end} (about ${o.years}): your ten-year period (大限) is in the ${o.label} (${o.gz}). This decade ${o.period}. ${o.tone}`,
     p2: (o) => `The decade's stem ${o.stem} sends 化祿 to ${o.luStar} in your ${o.luWhere} (${o.luText}) and 化忌 to ${o.jiStar} in your ${o.jiWhere} (${o.jiText}). Lean into the first and handle the second with patience.`,
-    plain1: (o) => `From about ${o.years}, this ten-year chapter ${o.period}. ${o.gift ? `It rewards ${o.gift}.` : 'It is shaped more by circumstances than by one strong drive, so stay flexible.'}`,
+    plain1: (o) => `From about ${o.years}, this ten-year chapter ${o.period}. ${o.lent ? 'In a quieter way, it' : 'It'} rewards ${o.gift}.`,
     plain2: (lu, ji) => [lu ? `Good things flow through ${lu}, so lean into it.` : '', ji ? `Go gently with ${ji}.` : ''].filter(Boolean).join(' ') || 'Take each year as it comes.',
     plainNext: (year, period) => `From about ${year}, the next chapter ${period}.`,
     child: (n, p) => `Before the first ten-year period starts at nominal age ${n}, the childhood rule (童限) uses the ${p} palace this year.`,
@@ -187,15 +190,14 @@ export const EN: ZiweiWords = {
     title: (thisYear, gz) => `${thisYear ? 'This year' : 'Next year'}: ${gz}`,
     plainTitle: (thisYear) => `${thisYear ? 'This year' : 'Next year'} for you`,
     p1: (o) =>
-      `The ${o.gz} year runs from ${o.start} to ${o.end} (Chinese New Year to New Year). You are ${o.age} by Chinese reckoning. The year's palace (流年命宮) is your ${o.label} in ${o.branch}, so this year ${o.period}. ${o.stars.length ? `Its stars, ${list(o.stars)}, colour the year: ${o.colour}` : 'It has no main star, so the year follows the opposite palace and outside events more than your own push.'}`,
+      `The ${o.gz} year runs from ${o.start} to ${o.end} (Chinese New Year to New Year). You are ${o.age} by Chinese reckoning. The year's palace (流年命宮) is your ${o.label} in ${o.branch}, so this year ${o.period}. ${o.stars.length ? `Its main star${o.stars.length > 1 ? 's are' : ' is'} ${list(o.stars)}.` : 'It has no main star, so the opposite palace speaks for it.'}`,
     huaItem: (h, star, p, text) => `化${h} on ${star} falls in your ${p} palace (${text})`,
     hua: (stem, items) => `The year's four transformations (流年四化) from the stem ${stem}: ${items.join('; ')}.`,
     minor: (label, period) => `Your one-year minor period (小限) is in the ${label}, which adds a second theme: it ${period}.`,
-    inDecade: (childhood, p) => `This year sits inside your ${childhood ? 'childhood period (童限)' : 'ten-year period'} in the ${p} palace, which sets the background mood.`,
+    inDecade: (childhood, p) => `This year sits inside your ${childhood ? 'childhood period (童限)' : 'ten-year period'} in the ${p} palace, and the two are read together.`,
     plain1: (o) =>
-      `From ${o.start} to ${o.end}, the year ${o.period}. ${o.tone === 'favourable' ? 'On balance it is a helpful year, so use it to push ahead.' : o.tone === 'challenging' ? 'It is a year to go steadily and protect what you have.' : 'It is a mixed year, with gains and pressures that roughly balance out.'}`,
-    plain2: (lu, ji, care) => `Good things flow through ${lu} this year. Go carefully with ${ji}. ${cap(care)}.`,
-    plainMinor: (area) => `A second theme running through the year is ${area}.`,
+      `From ${o.start} to ${o.end}, the year ${o.period}. ${o.word}`,
+    plainMinor: (area, half) => `A second theme of the year is ${area}${half ? `, mostly in the ${half} half` : ''}.`,
   },
   advice: {
     title: 'Practical advice',
@@ -203,11 +205,11 @@ export const EN: ZiweiWords = {
     buildItem: (name, brief) => `${name} gives ${brief}`,
     build: (items) => `Build on your Life stars: ${list(items)}. Choose work and roles where these are used every day.`,
     luck: (p, theme) => `Your natural luck runs through the ${p} palace (化祿): ${theme}. Invest time there.`,
-    lesson: (p, theme) => `Your lesson sits in the ${p} palace (化忌): ${theme}. Go slowly, keep things in writing and do not let worry run the show.`,
+    lesson: (p, theme, todo) => `Your lesson sits in the ${p} palace (化忌): ${theme}. ${todo}`,
     note: 'Zi Wei readings are tendencies, not fixed fate. The tradition itself says the chart shows the weather; how you sail is up to you.',
     plain1: (gifts) => `Lean on what you do best: ${gifts}. Choose work and roles that use these strengths every day.`,
-    plain2: (lu, ji) => `Put time into ${lu}, where luck comes most naturally. With ${ji}, go slowly, keep things in writing and do not let worry run the show.`,
-    plainBoth: (area) => `Your best luck and your main lesson are both in ${area}. Put time into it, but go slowly, keep things in writing and do not let worry run the show.`,
+    plain2: (lu, ji, todo) => `Put time into ${lu}, where luck comes most naturally. With ${ji}, go slowly: ${lc(todo)}`,
+    plainBoth: (area, todo) => `Your best luck and your main lesson are both in ${area}. Put time into it, but go slowly: ${lc(todo)}`,
     plain3: (tip) => `${tip ?? ''} Treat all of this as a weather forecast, not fixed fate: how you sail is up to you.`.trim(),
   },
   headline: (o) => `${o.branch} Life palace${!o.borrowed ? ` with ${o.stars}` : ` (empty, borrowing ${o.stars})`}, ${o.bureau}, Body palace in ${o.body}`,

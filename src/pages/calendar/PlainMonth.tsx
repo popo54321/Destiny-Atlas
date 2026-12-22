@@ -8,6 +8,7 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import type { ArtId, CultureId } from '../../arts/ids.ts'
 import { ART_BASE } from '../../arts/base.ts'
+import { LuckyDays } from '../../arts/japaneseDays.tsx'
 import { usePerson } from '../../people/usePerson.ts'
 import { pick, tr, useLang, type Lang } from '../../i18n/lang.ts'
 import { useLens } from '../../shared/lens/lens.ts'
@@ -197,6 +198,14 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
             ))}
           </ul>
         </section>
+      )}
+      {culture === 'japanese' && (
+        <LuckyDays
+          onPick={(iso) => {
+            setYm({ year: Number(iso.slice(0, 4)), month: Number(iso.slice(5, 7)) })
+            setOpen(iso)
+          }}
+        />
       )}
       {chinese && views ? (
         <BestDays days={best} lang={lang} monthName={w.months[ym.month - 1]} />

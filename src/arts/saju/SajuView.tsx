@@ -14,6 +14,7 @@ import PeriodCards from '../../core/ui/PeriodCards.tsx'
 import { usePickedInView } from '../../core/ui/pickedInView.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { SAJU_WORDS } from './words.ts'
+import { TWIN } from './twin.ts'
 import { SAJU_VIEW } from './plainView.ts'
 import { stretchIndex } from '../bazi/luckNow.ts'
 import { PLAIN_LUCK } from '../bazi/plainLuck.ts'
@@ -330,7 +331,7 @@ export default function SajuView({ chart: base, name }: { chart: ChartResult; na
   const years = useMemo(() => seun(c, yNow, 5), [c, yNow])
   return (
     <>
-      <ReadingView reading={reading} title={pick(W).profileReading} chartBelow />
+      <ReadingView reading={reading} title={pick(W).profileReading} about={TWIN[lang]} chartBelow />
       <ChartPart system="saju">
         <SajuChartCard c={c} years={years} now={now} yNow={yNow} lang={lang} />
       </ChartPart>

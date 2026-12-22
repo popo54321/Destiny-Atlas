@@ -7,9 +7,11 @@ import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
 import Board from './Board.tsx'
 import { palaceParagraph, ziweiReading, ziweiText } from './reading.ts'
-import { lunarOf, ziweiChart } from './chart.ts'
+import { reachText, readArea } from './areas.ts'
+import { YearList, YearSteps, type YearMonth } from './YearSteps.tsx'
+import { fixedMonth, lunarOf, ziweiChart, type ZiweiChart } from './chart.ts'
 import type { MainStar } from './stars.ts'
-import { periodFor } from './flow.ts'
+import { monthPalace, periodFor } from './flow.ts'
 import { pick, tr, useLang } from '../../i18n/lang.ts'
 import { ZIWEI_WORDS } from './words.ts'
 import { brightWord, starFull, starPlain, stagePlain, ZIWEI_VIEW } from './plainView.ts'
@@ -24,14 +26,18 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
   const [nowMs] = useState(() => Date.now())
   const today = useMemo(() => new Date(nowMs), [nowMs])
   const reading = useMemo(() => (chart ? ziweiReading(chart, today, lang) : null), [chart, today, lang])
-  const per = useMemo(() => {
-    if (!chart) return null
+  const now = useMemo((): YearMonth => {
     const l = lunarOf(today.getFullYear(), today.getMonth() + 1, today.getDate())
-    return periodFor(chart, l.year)
-  }, [chart, today])
+    return { year: l.year, month: fixedMonth(l.month, l.isLeap, l.day) }
+  }, [today])
+  const per = useMemo(() => (chart ? periodFor(chart, now.year) : null), [chart, now])
+  // The year and month on the board. A new chart starts at today again.
+  const [moved, setMoved] = useState<{ chart: ZiweiChart | null; at: YearMonth }>()
+  const at = moved && moved.chart === chart ? moved.at : now
+  const shown = useMemo(() => (chart ? periodFor(chart, at.year) : null), [chart, at])
   const [sel, setSel] = useState<number>()
 
-  if (!chart || !reading || !per) {
+  if (!chart || !reading || !per || !shown) {
     return (
       <section className="card">
         <h2>紫微斗數 · {pick(W).ziWeiDouShu}</h2>
@@ -43,6 +49,7 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
   }
   const ming = chart.palaces[chart.ming]
   const selP = sel !== undefined ? chart.palaces[sel] : undefined
+  const areaRead = selP && readArea(chart, selP, w)
   const v = ZIWEI_VIEW[lang]
   const yang = BRANCHES.indexOf(chart.input.yearBranch) % 2 === 0
   const body = chart.palaces[chart.body]
@@ -105,13 +112,20 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
               </p>
             </details>
           )}
-          <Board chart={chart} marks={{ decade: per.decade?.pos, year: per.year, minor: per.minor }} selected={sel} onSelect={(p) => setSel(p === sel ? undefined : p)} centre={centre} />
+          <YearSteps chart={chart} at={at} now={now} onChange={(to) => setMoved({ chart, at: to })} />
+          <Board chart={chart} marks={{ decade: shown.decade?.pos, year: shown.year, minor: shown.minor, month: monthPalace(chart, shown.yearBranch, at.month), yearHua: Object.fromEntries(shown.yearHua.map((h) => [h.star, h.hua])) }} selected={sel} onSelect={(p) => setSel(p === sel ? undefined : p)} centre={centre} />
           {selP && (
             <div className="zw-detail" data-ask>
               <h3>
                 {w.plainArea[selP.name].short} <span className="zw-cn">{selP.name}</span>
               </h3>
+              <p>{areaRead!.like}{areaRead!.lent ? ` ${w.areas.softly}` : ''}</p>
+              {areaRead!.weigh && <p>{areaRead!.weigh}</p>}
+              <p>{areaRead!.todo}</p>
+              <details className="tech">
+              <summary>{w.areas.more}</summary>
               <p>{palaceParagraph(chart, selP, w)}</p>
+              <p>{reachText(chart, selP, w)}</p>
               <ul className="small">
                 {selP.stars.map((s) => (
                   <li key={s.name}>
@@ -141,9 +155,11 @@ export default function ZiweiView({ chart: base, name }: { chart: ChartResult; n
                   </li>
                 )}
               </ul>
+              </details>
               <AskAi title={w.plainArea[selP.name].short} />
             </div>
           )}
+          <YearList chart={chart} per={shown} month={at.month} />
           <details className="tech">
             <summary>{v.details}</summary>
             <p className="small muted">{w.schoolNote}</p>

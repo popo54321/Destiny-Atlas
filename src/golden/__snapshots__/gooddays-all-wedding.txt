@@ -26,7 +26,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + The day star 八白土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
     ! 鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.
   [saju] Fair 1
     + 12직 정 定 (Settle): good for contracts, engagements and weddings, hiring, buying animals.
@@ -296,7 +296,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + The day star 五黄土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Fair 1
     + 손 없는 날 (lunar day 30).
   [numerology] Fair 1.5
@@ -512,7 +512,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Fair 0
   [numerology] Fair -0.5
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
@@ -780,7 +780,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + The day star 七赤金星 is the same element as your main star.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Good 3
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
   [numerology] Fair 0.8
@@ -1039,7 +1039,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Fair 0
   [numerology] Avoid -2
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
@@ -1313,7 +1313,7 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Good 3
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
   [numerology] Fair -0.5
@@ -1413,7 +1413,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + The day star 八白土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
     ! 鬼宿日: lucky for almost everything, but many people avoid weddings and engagements on it.
   [saju] Fair 1
     + 12직 정 定 (Settle): good for contracts, engagements and weddings, hiring, buying animals.
@@ -1682,7 +1682,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + The day star 五黄土星 supports your main star 六白金星.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Fair 1
     + 손 없는 날 (lunar day 30).
   [numerology] Fair 1.5
@@ -1898,7 +1898,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Fair 0
   [numerology] Fair -0.5
     + Universal Day 6: home, family, caring, beauty, fixing relationships, hosting. The best number for this.
@@ -2166,7 +2166,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + The day star 七赤金星 is the same element as your main star.
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Good 3
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
   [numerology] Fair 0.8
@@ -2425,7 +2425,7 @@
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
     + 一粒万倍日 One grain, ten-thousandfold: what starts today multiplies (also true of debts, so do not borrow).
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Fair 0
   [numerology] Avoid -2
     ! The Personal Day equals your current Challenge number 1: that lesson tends to show up today.
@@ -2699,7 +2699,7 @@
     ! The Moon is waning: better for finishing than for starting.
     ! Transiting Mars square your natal Moon: pressure on you today.
   [ninestar] Avoid -99
-    ! 仏滅 Buddha’s death: the unluckiest of the six days; weddings and engagements are not held.
+    ! 仏滅 Butsumetsu: the unluckiest of the six days; weddings and engagements are not held.
   [saju] Good 3
     + 12직 성 成 (Achieve): good for almost everything: weddings, moving, opening a business, starting school.
   [numerology] Fair -0.5

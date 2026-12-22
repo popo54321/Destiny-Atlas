@@ -21,6 +21,8 @@ import { addDays, todayYmd } from '../../core/time/index.ts'
 import { Lines, Part, Pills, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources } from '../shelf/Shelf.tsx'
 import { LADY_SOURCES } from '../../sections/festivals/songkranLady.ts'
 import { LadyOfYear } from '../birth/SongkranLady.tsx'
+import { EHO_SOURCE } from '../../sections/festivals/luckyDirection.ts'
+import { LuckyDirection } from './LuckyDirection.tsx'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { festivalEvents } from './calendarFile.ts'
 import { clearFestivalAsk, peekFestivalAsk } from './handoff.ts'
@@ -139,6 +141,7 @@ function FestivalDetail({ f, year, onBack, go }: { f: Festival; year: number; on
         <AddToCalendar list={[{ f, dates: toAdd }]} file={f.id} />
       </Part>
       {f.id === 'songkran' && <LadyOfYear year={year} go={go} />}
+      {f.id === 'setsubun' && <LuckyDirection year={year} />}
       <Part title={w.whatFor}>
         <p>{t(f.whatFor)}</p>
         <p className="small muted">{w.beliefNote}</p>
@@ -158,7 +161,7 @@ function FestivalDetail({ f, year, onBack, go }: { f: Festival; year: number; on
         </Part>
       )}
       {f.goodDays && f.goodDays.length > 0 && <GoodDaysLinks f={f} year={year} go={go} />}
-      <Sources sources={f.id === 'songkran' ? [...f.sources, ...LADY_SOURCES] : f.sources} />
+      <Sources sources={f.id === 'songkran' ? [...f.sources, ...LADY_SOURCES] : f.id === 'setsubun' ? [...f.sources, EHO_SOURCE] : f.sources} />
     </ShelfDetail>
   )
 }

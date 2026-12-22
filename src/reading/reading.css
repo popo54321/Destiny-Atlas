@@ -26,6 +26,11 @@
 .plain-detail[open] summary { margin-bottom: 0.3rem; }
 .plain-detail p, .plain-detail li { font-size: 0.92rem; color: var(--muted); }
 
+/* A part that starts closed: its title opens it. */
+.reading-fold > summary { cursor: pointer; min-height: 2.75rem; align-content: center; }
+.reading-fold > summary h3 { display: inline; margin: 0; }
+.reading-fold[open] > summary { margin-bottom: 0.3rem; }
+
 /* The heading between a reading and the chart it comes from (ROADMAP J47). */
 .reading-chart-head { margin: 1.6rem 0 0.6rem; scroll-margin-top: 4.5rem; }
 .reading-chart-head h3, .reading-chart-head p { margin: 0 0 0.2rem; }

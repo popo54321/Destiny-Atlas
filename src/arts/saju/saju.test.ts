@@ -9,6 +9,7 @@ import { sajuChart } from './chart.ts'
 import { seun } from './daeun.ts'
 import { samjaeBranches, shinsal12, SHINSAL12 } from './sinsal.ts'
 import { nextSamjae, sajuReading, sajuText, yearWhy } from './reading.ts'
+import { DAY_WORDS } from './dayWords.ts'
 import { SAJU_WORDS } from './words.ts'
 
 const po = computeChart({
@@ -128,7 +129,7 @@ describe("Po's saju", () => {
   })
   it('writes a full reading and copy text', () => {
     const r = sajuReading(c, today)
-    expect(r.sections.map((s) => s.id)).toEqual(['pillars', 'character', 'balance', 'yongsin', 'relations', 'shinsal', 'work', 'money', 'love', 'health', 'daeun', 'year', 'nextyear', 'years', 'advice'])
+    expect(r.sections.map((s) => s.id)).toEqual(['birthday', 'shinsal', 'year', 'nextyear', 'years', 'daeun', 'love', 'work', 'money', 'health', 'character', 'relations', 'advice', 'pillars', 'balance', 'yongsin'])
     const all = JSON.stringify(r)
     expect(all).not.toMatch(/undefined|NaN|\[object/)
     expect(all).not.toMatch(/for women/)
@@ -269,7 +270,7 @@ describe('small wrong answers put right (J73)', () => {
   })
 
   it('says nothing that threatens a family or accuses a partner', () => {
-    expect(JSON.stringify([SAJU_WORDS.en.shinsalText, SAJU_WORDS.th.shinsalText, SAJU_WORDS.th.specialPlain])).not.toMatch(/blood|accident|อุบัติเหตุ/)
+    expect(JSON.stringify([SAJU_WORDS.en.shinsalText, SAJU_WORDS.th.shinsalText, DAY_WORDS.en.stars, DAY_WORDS.th.stars])).not.toMatch(/blood|accident|อุบัติเหตุ/)
     expect(SAJU_WORDS.en.godText('七杀', 'female')).not.toContain('lover')
   })
 })

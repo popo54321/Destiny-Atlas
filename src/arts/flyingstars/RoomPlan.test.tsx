@@ -97,3 +97,33 @@ describe('your rooms on the plan', () => {
     expect(saved()).toEqual({ ...old, kind: 'condo', rooms: { S: ['desk'] } })
   })
 })
+
+describe('condos, rented rooms and what is outside (J86)', () => {
+  it('saves what is outside in two presses, and says what it means', () => {
+    show(old)
+    press([...box.querySelectorAll('button')].find((b) => b.textContent!.includes('Water or a wide road')))
+    press([...box.querySelectorAll('.fs-around button')].find((b) => b.getAttribute('aria-label')!.startsWith('North:')))
+    expect(saved().outside).toEqual({ N: 'water' })
+    expect(box.textContent).toContain('water to the north is welcome for any building')
+  })
+  it('asks who else sleeps in the bed, and saves the person', () => {
+    const people = JSON.parse(localStorage.getItem('bazi.people.v1')!)
+    const form = people.people[0].form
+    people.people.push({ id: 'qi', form: { ...form, name: 'Qi', date: '1995-03-03', gender: 'male', place: { name: 'Bangkok', latitude: 13.75, longitude: 100.5, timeZone: 'Asia/Bangkok' } }, updated: '2026-12-01T00:00:00.000Z' })
+    localStorage.setItem('bazi.people.v1', JSON.stringify(people))
+    show({ ...old, rooms: { S: ['bedroom'] } })
+    const select = box.querySelector('.fs-bed select') as HTMLSelectElement
+    act(() => {
+      Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value')!.set!.call(select, 'qi')
+      select.dispatchEvent(new Event('change', { bubbles: true }))
+    })
+    expect(saved().beds.S).toMatchObject({ id: 'qi', name: 'Qi' })
+    expect(plan().textContent).toMatch(/good direction for (you|Qi)/)
+  })
+  it('leaves out what needs the owner once the home is rented, and offers fixes for one room', () => {
+    show({ ...old, rent: true, studio: true })
+    expect(box.textContent).toContain('What a renter can change')
+    expect(box.textContent).not.toContain('Ask the owner first')
+    expect(box.textContent).toContain('Bed, desk and stove in one room')
+  })
+})

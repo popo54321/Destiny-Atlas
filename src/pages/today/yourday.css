@@ -27,3 +27,4 @@
   .next-good-day, .next-good-btn { flex: 1 1 100%; justify-content: center; text-align: center; }
   .next-good-day { text-align: left; }
 }
+.yd-date { margin: 0; font-weight: 600; color: var(--heading); }

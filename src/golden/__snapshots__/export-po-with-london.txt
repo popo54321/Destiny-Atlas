@@ -169,8 +169,8 @@ Birth 四化 (stem 甲): 廉貞化祿 in 遷移, 破軍化權 in 福德, 武曲�
 福德 丁丑 大限 26-35 養: 紫微廟 破軍旺化權 天魁 陀羅廟 破碎
 父母 丙子 大限 16-25 胎: 天機廟 天貴 鳳閣 蜚廉
 Patterns 格局: 府相朝垣
-Lunar year 2026 丙午 (nominal age 33): 流年 palace 疾厄 (午); 大限 in 福德; 小限 in 父母; 流年四化 天同化祿→子女, 天機化權→父母, 文昌化科→遷移, 廉貞化忌→遷移
-Lunar year 2027 丁未 (nominal age 34): 流年 palace 財帛 (未); 大限 in 福德; 小限 in 福德; 流年四化 太陰化祿→交友, 天同化權→子女, 天機化科→父母, 巨門化忌→疾厄
+Lunar year 2026 丙午 (nominal age 33): 流年 palace 疾厄 (午); 大限 in 福德; 小限 in 父母; 流年四化 天同化祿→子女, 天機化權→父母, 文昌化科→遷移, 廉貞化忌→遷移; birth good, ten years good, year good (大吉); later 化忌 on or opposite an earlier 化祿 in 遷移
+Lunar year 2027 丁未 (nominal age 34): 流年 palace 財帛 (未); 大限 in 福德; 小限 in 福德; 流年四化 太陰化祿→交友, 天同化權→子女, 天機化科→父母, 巨門化忌→疾厄; birth good, ten years good, year good (大吉); ten-year 化祿 and year 化祿 together in 交友; ten-year 化忌 and year 化忌 together in 疾厄
 
 ### Periods in this range (Po)
 
@@ -196,8 +196,8 @@ Birth 四化 (stem 丁): 太陰化祿 in 福德, 天同化權 in 命宮, 天機�
 福德 癸丑 大限 24-33 墓: 太陽不 太陰廟化祿 天貴 封誥 寡宿
 父母 壬子 大限 14-23 死: 武曲旺 天府廟 左輔 地空 紅鸞 咸池 天壽 天德
 Patterns 格局: 空劫夾命
-Lunar year 2026 丙午 (nominal age 40): 流年 palace 疾厄 (午); 大限 in 田宅; 小限 in 兄弟; 流年四化 天同化祿→命宮, 天機化權→官祿, 文昌化科→命宮, 廉貞化忌→子女
-Lunar year 2027 丁未 (nominal age 41): 流年 palace 財帛 (未); 大限 in 田宅; 小限 in 夫妻; 流年四化 太陰化祿→福德, 天同化權→命宮, 天機化科→官祿, 巨門化忌→官祿
+Lunar year 2026 丙午 (nominal age 40): 流年 palace 疾厄 (午); 大限 in 田宅; 小限 in 兄弟; 流年四化 天同化祿→命宮, 天機化權→官祿, 文昌化科→命宮, 廉貞化忌→子女; birth good, ten years good, year good (大吉)
+Lunar year 2027 丁未 (nominal age 41): 流年 palace 財帛 (未); 大限 in 田宅; 小限 in 夫妻; 流年四化 太陰化祿→福德, 天同化權→命宮, 天機化科→官祿, 巨門化忌→官祿; birth good, ten years good, year good (大吉); later 化忌 on the birth 化忌 in 官祿
 
 ### Periods in this range (London 1987)
 

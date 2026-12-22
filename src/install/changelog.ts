@@ -12,6 +12,111 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'More from Japan: lucky days, a lucky direction and couples',
+      notes: [
+        'The Calendar lists the next lucky days in Japan for a new wallet, a lottery ticket or opening a shop. Choose Japan’s dates to see it.',
+        'On the page for Setsubun, 3 February 2027, an arrow shows which way to face while you eat the lucky sushi roll. It can turn with your phone’s compass.',
+        'Your birthday now has the Buddha who looks after your birth year in Japan.',
+        'For couples, family and friends, Nine Star Ki shows what the year is like for each of you and which directions suit you both. Your scores stay the same.',
+      ],
+    },
+    th: {
+      title: 'เพิ่มเรื่องญี่ปุ่น: วันดี ทิศมงคล และดวงคู่',
+      notes: [
+        'ปฏิทินบอกวันดีแบบญี่ปุ่นที่ใกล้จะถึง สำหรับซื้อกระเป๋าเงิน ซื้อลอตเตอรี่ หรือเปิดร้าน เลือกดูวันที่แบบญี่ปุ่นแล้วจะเห็น',
+        'หน้าวันเซ็ตสึบุน 3 ก.พ. 2570 มีลูกศรบอกว่าต้องหันไปทางไหนตอนกินซูชิม้วนนำโชค ใช้เข็มทิศในโทรศัพท์ได้ด้วย',
+        'หน้าวันเกิดมีพระประจำปีเกิดแบบญี่ปุ่นแล้ว',
+        'ดวงคู่แบบเก้าดาวบอกว่าปีนี้ของแต่ละคนเป็นช่วงแบบไหน และทิศไหนดีกับทั้งคู่ คะแนนยังเท่าเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Korean Saju starts with your birth day',
+      notes: [
+        'Korea counts sixty kinds of birth day. Yours now has a portrait of its own: how people see you, what you are like at home, your gift, and one thing to try.',
+        'Your marker stars now say what each one is good for and what to watch.',
+        'The Saju reading is in a new order. Your chart and your easy and hard years are the same as before.',
+      ],
+    },
+    th: {
+      title: 'ซาจูเริ่มจากวันเกิดของคุณ',
+      notes: [
+        'เกาหลีแบ่งวันเกิดเป็นหกสิบแบบ วันของคุณมีคำบรรยายของตัวเองแล้ว บอกว่าคนมองคุณอย่างไร อยู่บ้านเป็นคนแบบไหน จุดเด่นคืออะไร และมีอะไรให้ลองทำ',
+        'ดาวประจำตัวบอกด้วยว่าเหมาะจะใช้กับเรื่องไหน และต้องระวังอะไร',
+        'คำทำนายซาจูเรียงลำดับใหม่ ส่วนผังดวง ปีที่ดี และปีที่ต้องระวังยังเหมือนเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'More help for your home, condos and rented rooms included',
+      notes: [
+        'Feng shui now gives one answer on where to sleep, on every page. For some older homes the bedroom it names has changed.',
+        'Put your kitchen on the plan to see how the stove suits you. It starts with safety, and a fitted stove can stay where it is.',
+        'Two people in one bed? Choose the other person on the bedroom card for one way to point the bed.',
+        'Tell the house chart if you rent, live in one room or keep the balcony shut. You then only see things you can really do.',
+        'Open “What is outside” to add the views, water and tall buildings around your home and read what they mean.',
+        'If your home’s luck is on pause, the house chart says until which year.',
+      ],
+    },
+    th: {
+      title: 'ฮวงจุ้ยบ้านละเอียดขึ้น คอนโดกับห้องเช่าก็ใช้ได้',
+      notes: [
+        'ฮวงจุ้ยบอกที่นอนตรงกันทุกหน้าแล้ว บ้านเก่าบางหลังห้องนอนที่แนะนำจะเปลี่ยนไป',
+        'ใส่ห้องครัวลงในผัง แล้วดูว่าเตาเข้ากับคุณไหม แอปบอกเรื่องความปลอดภัยก่อน เตาที่ติดตั้งแล้วไม่ต้องย้าย',
+        'ถ้านอนเตียงเดียวกันสองคน เลือกชื่ออีกคนในการ์ดห้องนอน แอปจะบอกทิศหัวเตียงที่ใช้ได้ทั้งคู่',
+        'บอกแอปได้ว่าเช่าอยู่ อยู่ห้องเดียว หรือแทบไม่เปิดระเบียง คำแนะนำจะเหลือแค่ข้อที่ทำได้จริง',
+        'เปิด "นอกบ้านมีอะไร" แล้วใส่วิว น้ำ และตึกสูงรอบบ้าน เพื่อดูว่าดีเรื่องอะไร',
+        'ถ้าเรื่องเงินหรือเรื่องการนอนของบ้านพักตัวอยู่ ผังบ้านจะบอกว่าถึงปีไหน',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Zi Wei reads your birth, ten years and year together',
+      notes: [
+        'Your year now says where the same luck, or the same snag, comes twice. The verdict on some years has changed.',
+        'Love, work and money each have a line for this year and next.',
+        'Above the board you can go back or forward to any year and month. Under it, the year you chose is told area by area.',
+        'Tap a box to see what helps there, what can get in the way and one thing to do.',
+      ],
+    },
+    th: {
+      title: 'จื่อเวยอ่านดวงเกิด ช่วงสิบปี และปีรวมกันแล้ว',
+      notes: [
+        'ดวงปีบอกแล้วว่าเรื่องไหนดีสองต่อ และเรื่องไหนอาจติดขัดสองต่อ คำทำนายของบางปีจะเปลี่ยนไป',
+        'ความรัก งาน และเงินมีคำทำนายของปีนี้และปีหน้าแยกกัน',
+        'กดปุ่มเหนือผังเพื่อย้อนหรือเลื่อนไปปีและเดือนอื่นได้ ใต้ผังมีคำทำนายของปีที่เลือกทีละเรื่อง',
+        'กดช่องในผังจะเห็นว่าอะไรช่วย อะไรอาจทำให้ติดขัด และควรทำอะไร',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'A daily reading that is your own, and tomorrow and the week',
+      notes: [
+        'Your day on Home and Today now has a line each for money, work and love, and the wording changes from day to day. The day’s mark is the same as before.',
+        'With Thai astrology and your birth time, the day is read from where the Moon is in your own chart. The card says why, and the full reasons are one tap away.',
+        'Tap Tomorrow or 7 days to look ahead. From 18:00, Home also shows tomorrow’s lucky colour.',
+      ],
+    },
+    th: {
+      title: 'ดวงรายวันของคุณเอง ดูของพรุ่งนี้และทั้งสัปดาห์ได้',
+      notes: [
+        'ดวงวันนี้ในหน้าแรกและหน้าวันนี้ แยกบอกเรื่องเงิน งาน และความรักแล้ว ข้อความเปลี่ยนไปตามวัน ส่วนผลว่าเป็นวันดีหรือวันที่ต้องระวังยังเหมือนเดิม',
+        'ถ้าดูแบบโหราศาสตร์ไทยและใส่เวลาเกิดไว้ จะดูจากตำแหน่งดวงจันทร์ในดวงของคุณเอง พร้อมบอกว่าทำไม กดดูเหตุผลเต็มๆ ได้',
+        'กด “พรุ่งนี้” หรือ “7 วัน” เพื่อดูล่วงหน้า ตั้งแต่ 18:00 น. หน้าแรกจะบอกสีมงคลของพรุ่งนี้ด้วย',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Better Indian good days, the day’s hours, and your own town',
       notes: [
         'Indian Good days now looks at the hour you would use, not only at sunrise. Some results you have seen will change, most of all for weddings, moving house and business.',

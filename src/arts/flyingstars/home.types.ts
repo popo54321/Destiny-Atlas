@@ -1,11 +1,23 @@
 // What a home's reading says, as kinds and places the words can carry (home.ts works them out).
-import type { Palace } from './flyingstars.ts'
+import type { Palace, Star } from './flyingstars.ts'
 
 /** What a person can put on the plan of their home (J42), in the order of the buttons. */
 export const ROOM_KINDS = ['door', 'bedroom', 'kitchen', 'toilet', 'desk', 'living', 'shelf', 'storage'] as const
 export type RoomKind = (typeof ROOM_KINDS)[number]
 /** The rooms in each part of the home. A room can be in more than one part, and a part can hold several. */
 export type RoomPlan = Partial<Record<Palace, RoomKind[]>>
+
+/** What a person can say about each side outside their home (J86), in the order of the buttons. */
+export const OUTSIDE_KINDS = ['open', 'water', 'high'] as const
+export type OutsideKind = (typeof OUTSIDE_KINDS)[number]
+export type OutsidePlan = Partial<Record<Palace, OutsideKind>>
+
+/** The other person who sleeps in a bed: their id in the saved people, their name and their Gua. */
+export interface BedMate {
+  id: string
+  name: string
+  kua: Star
+}
 
 export type VisitKind =
   | 'fiveOnHeavy' | 'five' | 'twoOnFive' | 'two' | 'period' | 'twoOnThree' | 'threeOnTwo' | 'sevenOnThree' | 'nineOnEarth'

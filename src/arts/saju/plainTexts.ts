@@ -103,51 +103,12 @@ export const PARTNER_PLAIN: Record<TenGod, string> = {
   正印: 'a nurturing, supportive partner who feels like family early on',
 }
 
-/** The person's energy style, from where they sit in the twelve-stage cycle. */
-export const STAGE_PLAIN: Record<string, string> = {
-  长生: 'You come across as fresh and curious, and people tend to welcome you.',
-  沐浴: 'You have a restless, attractive streak that loves new tastes and change, so build in some stability.',
-  冠带: 'You are ambitious and like to look the part, and recognition matters to you.',
-  临官: 'You stand on your own feet and work best when trusted to get on with it.',
-  帝旺: "You have a strong will and natural leadership, so watch that you don't push too hard.",
-  衰: 'You come across as mature and careful, better at advising than charging ahead.',
-  病: 'You are sensitive and caring, with a big imagination, so guard your energy.',
-  死: 'You are quiet and deep, at your best when you focus on one thing and do it well.',
-  墓: 'You are careful with what you have, with a talent for research and keeping things safe.',
-  绝: 'You can change direction suddenly and start afresh more easily than most.',
-  胎: 'You are full of plans and new ideas, and do best with some protection while they grow.',
-  养: 'You grow slowly and safely, and others tend to help you along.',
-}
-
 /** The part of life each of the four birth times stands for. */
 export const AREA_PLAIN: Record<PillarKey, string> = {
   year: 'your family background',
   month: 'your working life',
   day: 'your personal life',
   hour: 'your plans for later life',
-}
-
-/** Special signs, in everyday words. */
-export const SPECIAL_PLAIN: Record<string, string> = {
-  천을귀인: 'You have a helper sign: people tend to turn up when you need them, so do ask for help.',
-  문창귀인: 'You learn quickly and have a gift for writing and exams.',
-  양인살: 'You have real drive and courage, with a fierce temper at times, so take extra care on the road.',
-  백호살: 'You have drive and focus that suit demanding, exact work, as long as you don’t rush.',
-  괴강살: 'You have a commanding will and a sharp mind, so leave room for give and take with a partner.',
-  귀문관살: 'You have sharp intuition and nervous energy, so a steady routine and good sleep keep you balanced.',
-  원진살: 'Small irritations can build up with someone close, so patience and a little space help.',
-  홍염살: 'You have a warm charm that draws people in.',
-  현침살: 'You have a sharp mind and a sharp tongue, and a gift for fine, precise work.',
-}
-
-/** Which order to mention special signs in: helpful ones first. */
-export const SPECIAL_ORDER = ['천을귀인', '문창귀인', '홍염살', '현침살', '괴강살', '양인살', '백호살', '귀문관살', '원진살']
-
-/** Signs among the twelve yearly stars worth a plain mention. */
-export const TWELVE_PLAIN: Record<string, string> = {
-  역마살: 'You have a travelling streak: trips, moves and work with movement keep you fresh.',
-  화개살: 'You have a quiet artistic or spiritual side that enjoys study and time alone.',
-  연살: 'You have natural charm and style that draws people to you.',
 }
 
 /** What two parts of life meeting in tension tends to bring. */

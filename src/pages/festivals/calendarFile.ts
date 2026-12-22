@@ -12,6 +12,9 @@ import type { IcsEvent } from '../gooddays/ics.ts'
 import { songkranLady } from '../../sections/festivals/songkranLady.ts'
 import { LADY_WORDS } from '../birth/ladyWords.ts'
 import { ladyName } from '../birth/lady.ts'
+import { luckyDirection } from '../../sections/festivals/luckyDirection.ts'
+import { yearIn } from '../../i18n/years.ts'
+import { LUCKY_DIRECTION_WORDS } from './luckyDirectionWords.ts'
 import { FESTIVAL_WORDS } from './words.ts'
 
 /** A festival of this many days or more becomes its first, main and last day only. */
@@ -24,6 +27,8 @@ export function festivalEvents(list: readonly { f: Festival; dates: readonly Fes
     for (const date of dates) {
       // The Songkran lady of that year (ROADMAP J66), one line in the notes. The names and ids stay.
       const lady = f.id === 'songkran' ? songkranLady(date.start.year) : null
+      // The way to face on Setsubun (ROADMAP J91).
+      const face = f.id === 'setsubun' ? pick(LUCKY_DIRECTION_WORDS, lang).file(String(yearIn(date.start.year, lang)), pick(luckyDirection(date.start.year).name, lang)) : null
       const length = daysBetween(date.start, lastDay(date)) + 1
       const long = length >= LONG
       for (let n = 0; n < length; n++) {
@@ -38,7 +43,7 @@ export function festivalEvents(list: readonly { f: Festival; dates: readonly Fes
           date: day,
           timeZone: 'Asia/Bangkok',
           title,
-          description: [pick(FIRST_TIME[f.id], lang), `${w.offerings}: ${f.offerings.map((o) => pick(o, lang)).join(' ')}`, ...(lady ? [pick(LADY_WORDS, lang).file(ladyName(lady, lang))] : []), w.notice].join('\n\n'),
+          description: [pick(FIRST_TIME[f.id], lang), `${w.offerings}: ${f.offerings.map((o) => pick(o, lang)).join(' ')}`, ...(lady ? [pick(LADY_WORDS, lang).file(ladyName(lady, lang))] : []), ...(face ? [face] : []), w.notice].join('\n\n'),
         })
       }
     }
