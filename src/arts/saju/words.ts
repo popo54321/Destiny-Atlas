@@ -283,7 +283,7 @@ export const EN: SajuWords = {
     p1: (o) =>
       `삼재 (三災, "three disasters") is a folk belief, still widely checked in Korea, that every twelve years each zodiac group has three careful years. For your ${o.tti} year (${o.branch}) they are the ${list(o.sam.map((b) => `${b.tti} (${b.branch})`))} years: 들삼재 (entering), 눌삼재 (staying) and 날삼재 (leaving). Most Korean almanacs count them from 입춘; some count from 설날.`,
     p2: (next) => `Your next 삼재 years: ${list(next.map((x) => `${x.year} ${x.kind}`))}.`,
-    plainGood: (ys) => `Your brighter years ahead are ${list(ys)}, so save big plans for then.`,
+    plainGood: (ys) => `${ys.length === 1 ? 'Your brighter year ahead is' : 'Your brighter years ahead are'} ${list(ys)}, so save big plans for then.`,
     plainNone: (n) => `None of the next ${NUMBER_WORDS[n] ?? n} years stands out as easy, so steady effort pays more than big gambles.`,
     plainHard: (ys) => `Take more care in ${list(ys)}: rest well and check the details before you commit.`,
     plainCareful: (ys) => `Korean folk belief also marks ${list(ys)} as your three careful years. Treat them as a nudge to avoid big risks, not as a reason to worry.`,

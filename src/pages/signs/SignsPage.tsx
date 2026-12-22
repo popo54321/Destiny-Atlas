@@ -203,10 +203,10 @@ export default function SignsPage() {
     )
 
   const { found: all, meant } = searchSigns(SIGNS, query)
-  const inFilter = filterSigns(all, topic, tradition)
+  const matching = filterSigns(all, topic, tradition)
   // A filter left on must not hide the one sign someone typed the name of.
-  const outside = !inFilter.length && all.length > 0 && !!query.trim()
-  const signs = outside ? all : inFilter
+  const outside = !matching.length && all.length > 0 && !!query.trim()
+  const signs = outside ? all : matching
   const reset = () => { setQuery(''); setTopic(null); setTradition(null) }
   const counts = topicCounts(SIGNS, tradition)
   const picker = <Picker label={w.tradition} options={[...mineOption(lang), ...signTraditions(SIGNS).map((id) => ({ id, label: w.traditions[id] }))]} value={tradition} onChange={setTradition} />

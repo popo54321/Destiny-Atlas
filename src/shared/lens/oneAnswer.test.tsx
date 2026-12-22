@@ -124,10 +124,14 @@ describe('other arts stay out', () => {
   it('Today’s colours are only the chosen art’s, and say so when it has none', () => {
     save('art:ziwei')
     const text = show(<TodayPage />)
-    // Zi Wei reads the day as a whole, so no hours are promised.
-    expect(text).not.toMatch(/good times? below|No good time is left/)
     expect(text).toContain('Zi Wei has no lucky colours here yet')
     expect(text).not.toContain('ทักษา')
+  })
+  it.each(ORDER.culture)('%s: Today promises a good time only when it shows one', (art) => {
+    save(`art:${art}`)
+    const text = show(<TodayPage />)
+    const shown = /Right now (Good|Excellent)|Next good stretch|Add today’s/.test(text)
+    if (/good times? below/.test(text)) expect(shown).toBe(true)
   })
   it('Readings shows no element guide or other art’s colours for a Hindu choice', () => {
     save('art:vedic')

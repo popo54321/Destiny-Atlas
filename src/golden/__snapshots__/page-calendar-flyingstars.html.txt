@@ -347,7 +347,7 @@
 </div>
 <section>
 <h3>Where the bad stars sit this month</h3>
-<p class="small muted">Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.</p>
+<p class="small muted">Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.</p>
 <div class="fs-period">
 <figure class="fs-board">
 <figcaption>Year from 4 Feb 2026: 午 (Horse)</figcaption>
@@ -443,6 +443,84 @@
 <b>Year <!-- -->2026<!-- -->:</b> 五黃 in the <!-- -->south<!-- -->, 二黑 in the <!-- -->north-west<!-- -->. Grand Duke 太歲 at <!-- -->午<!-- --> (<!-- -->180<!-- -->°), Year Breaker 歲破 at <!-- -->子<!-- -->, Three Killings 三煞 in the <!-- -->north<!-- --> (<!-- -->亥子丑<!-- -->). At a desk, do not face the Grand Duke, and do not sit with your back to the Three Killings.</p>
 <p>
 <b>This month:</b> 五黃 in the <!-- -->south-west<!-- -->, 二黑 in the <!-- -->north-east<!-- -->, Month Breaker 月破 at <!-- -->巳<!-- -->, monthly 三煞 in the <!-- -->west<!-- -->.</p>
+<h4>What 2026 brings to each part of the home</h4>
+<ul class="fs-visits small">
+<li>
+<b>north</b>: <!-- -->good for promotion, authority and help from people above you; no building work here (歲破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">year star 年星 6<!-- --> <span class="cn">六白</span>
+</span>
+</li>
+<li>
+<b>north-east</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">year star 年星 4<!-- --> <span class="cn">四綠</span>
+</span>
+</li>
+<li>
+<b>east</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">year star 年星 8<!-- --> <span class="cn">八白</span>
+</span>
+</li>
+<li>
+<b>south-east</b>: <!-- -->the year’s best luck arrives, so use this part more<!-- --> <span class="fs-term">year star 年星 9<!-- --> <span class="cn">九紫</span>
+</span>
+</li>
+<li>
+<b>south</b>: <!-- -->the year’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃); do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)<!-- --> <span class="fs-term">year star 年星 5<!-- --> <span class="cn">五黃</span>
+</span>
+</li>
+<li>
+<b>south-west</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">year star 年星 7<!-- --> <span class="cn">七赤</span>
+</span>
+</li>
+<li>
+<b>west</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">year star 年星 3<!-- --> <span class="cn">三碧</span>
+</span>
+</li>
+<li>
+<b>north-west</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">year star 年星 2<!-- --> <span class="cn">二黑</span>
+</span>
+</li>
+<li>
+<b>Centre</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">year star 年星 1<!-- --> <span class="cn">一白</span>
+</span>
+</li>
+</ul>
+<h4>What this month brings to each part of the home</h4>
+<ul class="fs-visits small">
+<li>
+<b>north</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>
+</span>
+</li>
+<li>
+<b>north-east</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>
+</span>
+</li>
+<li>
+<b>east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>
+</span>
+</li>
+<li>
+<b>south-east</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away; no building work here (月破)<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>
+</span>
+</li>
+<li>
+<b>south</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>
+</span>
+</li>
+<li>
+<b>south-west</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>
+</span>
+</li>
+<li>
+<b>west</b>: <!-- -->good for career moves, learning and meeting people; do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>
+</span>
+</li>
+<li>
+<b>north-west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>
+</span>
+</li>
+<li>
+<b>Centre</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>
+</span>
+</li>
+</ul>
 </div>
 </div>
 <div class="fs-period">
@@ -540,6 +618,84 @@
 <b>Year <!-- -->2026<!-- -->:</b> 五黃 in the <!-- -->south<!-- -->, 二黑 in the <!-- -->north-west<!-- -->. Grand Duke 太歲 at <!-- -->午<!-- --> (<!-- -->180<!-- -->°), Year Breaker 歲破 at <!-- -->子<!-- -->, Three Killings 三煞 in the <!-- -->north<!-- --> (<!-- -->亥子丑<!-- -->). At a desk, do not face the Grand Duke, and do not sit with your back to the Three Killings.</p>
 <p>
 <b>This month:</b> 五黃 in the <!-- -->east<!-- -->, 二黑 in the <!-- -->south<!-- -->, Month Breaker 月破 at <!-- -->午<!-- -->, monthly 三煞 in the <!-- -->south<!-- -->.<!-- --> The south holds both a 5 and a 2 this month: the most sensitive spot.</p>
+<h4>What 2026 brings to each part of the home</h4>
+<ul class="fs-visits small">
+<li>
+<b>north</b>: <!-- -->good for promotion, authority and help from people above you; no building work here (歲破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">year star 年星 6<!-- --> <span class="cn">六白</span>
+</span>
+</li>
+<li>
+<b>north-east</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">year star 年星 4<!-- --> <span class="cn">四綠</span>
+</span>
+</li>
+<li>
+<b>east</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">year star 年星 8<!-- --> <span class="cn">八白</span>
+</span>
+</li>
+<li>
+<b>south-east</b>: <!-- -->the year’s best luck arrives, so use this part more<!-- --> <span class="fs-term">year star 年星 9<!-- --> <span class="cn">九紫</span>
+</span>
+</li>
+<li>
+<b>south</b>: <!-- -->the year’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃); do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)<!-- --> <span class="fs-term">year star 年星 5<!-- --> <span class="cn">五黃</span>
+</span>
+</li>
+<li>
+<b>south-west</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">year star 年星 7<!-- --> <span class="cn">七赤</span>
+</span>
+</li>
+<li>
+<b>west</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">year star 年星 3<!-- --> <span class="cn">三碧</span>
+</span>
+</li>
+<li>
+<b>north-west</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">year star 年星 2<!-- --> <span class="cn">二黑</span>
+</span>
+</li>
+<li>
+<b>Centre</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">year star 年星 1<!-- --> <span class="cn">一白</span>
+</span>
+</li>
+</ul>
+<h4>What this month brings to each part of the home</h4>
+<ul class="fs-visits small">
+<li>
+<b>north</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>
+</span>
+</li>
+<li>
+<b>north-east</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>
+</span>
+</li>
+<li>
+<b>east</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>
+</span>
+</li>
+<li>
+<b>south-east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>
+</span>
+</li>
+<li>
+<b>south</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑); no building work here (月破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>
+</span>
+</li>
+<li>
+<b>south-west</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>
+</span>
+</li>
+<li>
+<b>west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>
+</span>
+</li>
+<li>
+<b>north-west</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>
+</span>
+</li>
+<li>
+<b>Centre</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>
+</span>
+</li>
+</ul>
 </div>
 </div>
 </section>
@@ -895,7 +1051,7 @@
 </div>
 <section>
 <h3>Where the bad stars sit this month</h3>
-<p class="small muted">Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.</p>
+<p class="small muted">Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.</p>
 <div class="fs-period">
 <figure class="fs-board">
 <figcaption>Year from 4 Feb 2026: 午 (Horse)</figcaption>
@@ -991,6 +1147,84 @@
 <b>Year <!-- -->2026<!-- -->:</b> 五黃 in the <!-- -->south<!-- -->, 二黑 in the <!-- -->north-west<!-- -->. Grand Duke 太歲 at <!-- -->午<!-- --> (<!-- -->180<!-- -->°), Year Breaker 歲破 at <!-- -->子<!-- -->, Three Killings 三煞 in the <!-- -->north<!-- --> (<!-- -->亥子丑<!-- -->). At a desk, do not face the Grand Duke, and do not sit with your back to the Three Killings.</p>
 <p>
 <b>This month:</b> 五黃 in the <!-- -->south-west<!-- -->, 二黑 in the <!-- -->north-east<!-- -->, Month Breaker 月破 at <!-- -->巳<!-- -->, monthly 三煞 in the <!-- -->west<!-- -->.</p>
+<h4>What 2026 brings to each part of the home</h4>
+<ul class="fs-visits small">
+<li>
+<b>north</b>: <!-- -->good for promotion, authority and help from people above you; no building work here (歲破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">year star 年星 6<!-- --> <span class="cn">六白</span>
+</span>
+</li>
+<li>
+<b>north-east</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">year star 年星 4<!-- --> <span class="cn">四綠</span>
+</span>
+</li>
+<li>
+<b>east</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">year star 年星 8<!-- --> <span class="cn">八白</span>
+</span>
+</li>
+<li>
+<b>south-east</b>: <!-- -->the year’s best luck arrives, so use this part more<!-- --> <span class="fs-term">year star 年星 9<!-- --> <span class="cn">九紫</span>
+</span>
+</li>
+<li>
+<b>south</b>: <!-- -->the year’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃); do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)<!-- --> <span class="fs-term">year star 年星 5<!-- --> <span class="cn">五黃</span>
+</span>
+</li>
+<li>
+<b>south-west</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">year star 年星 7<!-- --> <span class="cn">七赤</span>
+</span>
+</li>
+<li>
+<b>west</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">year star 年星 3<!-- --> <span class="cn">三碧</span>
+</span>
+</li>
+<li>
+<b>north-west</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">year star 年星 2<!-- --> <span class="cn">二黑</span>
+</span>
+</li>
+<li>
+<b>Centre</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">year star 年星 1<!-- --> <span class="cn">一白</span>
+</span>
+</li>
+</ul>
+<h4>What this month brings to each part of the home</h4>
+<ul class="fs-visits small">
+<li>
+<b>north</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>
+</span>
+</li>
+<li>
+<b>north-east</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>
+</span>
+</li>
+<li>
+<b>east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>
+</span>
+</li>
+<li>
+<b>south-east</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away; no building work here (月破)<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>
+</span>
+</li>
+<li>
+<b>south</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>
+</span>
+</li>
+<li>
+<b>south-west</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>
+</span>
+</li>
+<li>
+<b>west</b>: <!-- -->good for career moves, learning and meeting people; do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>
+</span>
+</li>
+<li>
+<b>north-west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>
+</span>
+</li>
+<li>
+<b>Centre</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>
+</span>
+</li>
+</ul>
 </div>
 </div>
 <div class="fs-period">
@@ -1088,6 +1322,84 @@
 <b>Year <!-- -->2026<!-- -->:</b> 五黃 in the <!-- -->south<!-- -->, 二黑 in the <!-- -->north-west<!-- -->. Grand Duke 太歲 at <!-- -->午<!-- --> (<!-- -->180<!-- -->°), Year Breaker 歲破 at <!-- -->子<!-- -->, Three Killings 三煞 in the <!-- -->north<!-- --> (<!-- -->亥子丑<!-- -->). At a desk, do not face the Grand Duke, and do not sit with your back to the Three Killings.</p>
 <p>
 <b>This month:</b> 五黃 in the <!-- -->east<!-- -->, 二黑 in the <!-- -->south<!-- -->, Month Breaker 月破 at <!-- -->午<!-- -->, monthly 三煞 in the <!-- -->south<!-- -->.<!-- --> The south holds both a 5 and a 2 this month: the most sensitive spot.</p>
+<h4>What 2026 brings to each part of the home</h4>
+<ul class="fs-visits small">
+<li>
+<b>north</b>: <!-- -->good for promotion, authority and help from people above you; no building work here (歲破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">year star 年星 6<!-- --> <span class="cn">六白</span>
+</span>
+</li>
+<li>
+<b>north-east</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">year star 年星 4<!-- --> <span class="cn">四綠</span>
+</span>
+</li>
+<li>
+<b>east</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">year star 年星 8<!-- --> <span class="cn">八白</span>
+</span>
+</li>
+<li>
+<b>south-east</b>: <!-- -->the year’s best luck arrives, so use this part more<!-- --> <span class="fs-term">year star 年星 9<!-- --> <span class="cn">九紫</span>
+</span>
+</li>
+<li>
+<b>south</b>: <!-- -->the year’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃); do not dig here, and do not sit facing this way at work; having it behind you is fine (太歲)<!-- --> <span class="fs-term">year star 年星 5<!-- --> <span class="cn">五黃</span>
+</span>
+</li>
+<li>
+<b>south-west</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">year star 年星 7<!-- --> <span class="cn">七赤</span>
+</span>
+</li>
+<li>
+<b>west</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">year star 年星 3<!-- --> <span class="cn">三碧</span>
+</span>
+</li>
+<li>
+<b>north-west</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑)<!-- --> <span class="fs-term">year star 年星 2<!-- --> <span class="cn">二黑</span>
+</span>
+</li>
+<li>
+<b>Centre</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">year star 年星 1<!-- --> <span class="cn">一白</span>
+</span>
+</li>
+</ul>
+<h4>What this month brings to each part of the home</h4>
+<ul class="fs-visits small">
+<li>
+<b>north</b>: <!-- -->quarrels come easily; warm lights or red and purple colours calm them<!-- --> <span class="fs-term">month star 月星 3<!-- --> <span class="cn">三碧</span>
+</span>
+</li>
+<li>
+<b>north-east</b>: <!-- -->good for career moves, learning and meeting people<!-- --> <span class="fs-term">month star 月星 1<!-- --> <span class="cn">一白</span>
+</span>
+</li>
+<li>
+<b>east</b>: <!-- -->the month’s worst luck arrives, so do no building work or drilling and keep it quiet (五黃)<!-- --> <span class="fs-term">month star 月星 5<!-- --> <span class="cn">五黃</span>
+</span>
+</li>
+<li>
+<b>south-east</b>: <!-- -->good for promotion, authority and help from people above you<!-- --> <span class="fs-term">month star 月星 6<!-- --> <span class="cn">六白</span>
+</span>
+</li>
+<li>
+<b>south</b>: <!-- -->illness luck arrives, so keep it bright, airy and calm (二黑); no building work here (月破); do not start building work here, and do not sit with your back to it (三煞)<!-- --> <span class="fs-term">month star 月星 2<!-- --> <span class="cn">二黑</span>
+</span>
+</li>
+<li>
+<b>south-west</b>: <!-- -->good for study, writing, exams and romance<!-- --> <span class="fs-term">month star 月星 4<!-- --> <span class="cn">四綠</span>
+</span>
+</li>
+<li>
+<b>west</b>: <!-- -->the month’s best luck arrives, so use this part more<!-- --> <span class="fs-term">month star 月星 9<!-- --> <span class="cn">九紫</span>
+</span>
+</li>
+<li>
+<b>north-west</b>: <!-- -->steady money: good for savings and anything to do with property<!-- --> <span class="fs-term">month star 月星 8<!-- --> <span class="cn">八白</span>
+</span>
+</li>
+<li>
+<b>Centre</b>: <!-- -->watch for theft, loss and breakages; check the locks and put valuables away<!-- --> <span class="fs-term">month star 月星 7<!-- --> <span class="cn">七赤</span>
+</span>
+</li>
+</ul>
 </div>
 </div>
 </section>

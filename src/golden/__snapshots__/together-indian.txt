@@ -22,7 +22,7 @@
           "value": "next from 2027-06 to 2034-07"
         }
       ],
-      "headline": "Vrishabha lagna, Moon in Vrishabha in Rohini; Jupiter–Jupiter period now",
+      "headline": "You come across as steady and patient, with a calm, loyal heart, and right now life is about growth and learning.",
       "id": "vedic",
       "name": "Vedic astrology",
       "native": "ज्योतिष"
@@ -65,7 +65,7 @@
           "value": "รอบหน้า มิ.ย. 2027 ถึง ก.ค. 2034"
         }
       ],
-      "headline": "ลัคนาราศีพฤษภ · ดาวจันทร์ราศีพฤษภ ฤกษ์โรหิณี · ตอนนี้อยู่ในทศาดาวพฤหัสบดี–ดาวพฤหัสบดี",
+      "headline": "คนอื่นมองว่าคุณหนักแน่นและอดทน ส่วนข้างในคุณใจเย็น ซื่อสัตย์ และตอนนี้ชีวิตวนอยู่กับการเติบโตและการเรียนรู้",
       "id": "vedic",
       "name": "โหราศาสตร์ฮินดู",
       "native": "ज्योतिष"
@@ -108,7 +108,7 @@
           "value": "running until 2030-04-17"
         }
       ],
-      "headline": "Karka lagna, Moon in Meena in Revati; Sun–Venus period now; Sade Sati running",
+      "headline": "You come across as caring and protective, with a dreamy, sensitive heart, and right now life is about stepping up and being seen.",
       "id": "vedic",
       "name": "Vedic astrology",
       "native": "ज्योतिष"
@@ -116,8 +116,8 @@
   ],
   "notes": [
     {
-      "kind": "differ",
-      "text": "Thai astrology puts your ลัคนา in Gemini; Vedic astrology puts your lagna in Cancer. They differ because Thai astrology uses the สุริยยาตร์ star positions and Vedic the Lahiri ayanamsa, a few degrees apart, which matters near a sign edge.",
+      "kind": "agree",
+      "text": "Thai astrology puts your ลัคนา in Cancer; Vedic astrology puts your lagna in Cancer. The Thai chart agrees.",
       "title": "Across traditions: rising sign"
     },
     {
@@ -151,7 +151,7 @@
           "value": "กำลังเกิดอยู่ ถึง 17 เม.ย. 2030"
         }
       ],
-      "headline": "ลัคนาราศีกรกฎ · ดาวจันทร์ราศีมีน ฤกษ์เรวตี · ตอนนี้อยู่ในทศาดาวอาทิตย์–ดาวศุกร์ · อยู่ในสาเฑสาตี",
+      "headline": "คนอื่นมองว่าคุณห่วงใยและคอยปกป้อง ส่วนข้างในคุณช่างฝัน อ่อนไหว และตอนนี้ชีวิตวนอยู่กับการก้าวขึ้นมาให้คนเห็น",
       "id": "vedic",
       "name": "โหราศาสตร์ฮินดู",
       "native": "ज्योतिष"
@@ -159,8 +159,8 @@
   ],
   "notes": [
     {
-      "kind": "differ",
-      "text": "โหราศาสตร์ไทยให้ลัคนาของคุณอยู่ราศีมิถุน โหราศาสตร์ฮินดูให้ลัคนาอยู่ราศีกรกฎ ที่ต่างกันเพราะโหราศาสตร์ไทยใช้ตำแหน่งดาวแบบสุริยยาตร์ ส่วนโหราศาสตร์ฮินดูใช้อายนางศะลาหิรี ต่างกันไม่กี่องศา แต่มีผลเมื่อดาวอยู่ใกล้ขอบราศี",
+      "kind": "agree",
+      "text": "โหราศาสตร์ไทยให้ลัคนาของคุณอยู่ราศีกรกฎ โหราศาสตร์ฮินดูให้ลัคนาอยู่ราศีกรกฎ ดวงแบบไทยก็ตรงกัน",
       "title": "เทียบกับสายอื่น: ลัคนา"
     },
     {
@@ -194,7 +194,7 @@
           "value": "next from 2043-12 to 2052-02"
         }
       ],
-      "headline": "Dhanu Moon (no lagna), Moon in Dhanu in Mula; Sun–Saturn period now",
+      "headline": "At heart you’re hopeful and frank, and right now life is about stepping up and being seen.",
       "id": "vedic",
       "name": "Vedic astrology",
       "native": "ज्योतिष"
@@ -232,7 +232,7 @@
           "value": "รอบหน้า ธ.ค. 2043 ถึง ก.พ. 2052"
         }
       ],
-      "headline": "จันทรลัคนาราศีธนู · ดาวจันทร์ราศีธนู ฤกษ์มูละ · ตอนนี้อยู่ในทศาดาวอาทิตย์–ดาวเสาร์",
+      "headline": "ลึกๆ แล้วคุณมีความหวังและพูดตรง และตอนนี้ชีวิตวนอยู่กับการก้าวขึ้นมาให้คนเห็น",
       "id": "vedic",
       "name": "โหราศาสตร์ฮินดู",
       "native": "ज्योतिष"

@@ -102,8 +102,9 @@
 <span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
 <span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->乙<!-- -->卯</span>
 </button>
-<button class="day feel-neutral">
+<button class="day feel-bad">
 <span class="date">8</span>
+<span class="plain-word bad">Take care</span>
 <span class="zw-day-palace plain-word" title="命宮">Life</span>
 <span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->丙<!-- -->辰</span>
 </button>
@@ -190,8 +191,9 @@
 <span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
 <span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->壬<!-- -->申</span>
 </button>
-<button class="day feel-neutral">
+<button class="day feel-bad">
 <span class="date">25</span>
+<span class="plain-word bad">Take care</span>
 <span class="zw-day-palace plain-word" title="命宮">Life</span>
 <span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->癸<!-- -->酉</span>
 </button>
@@ -338,8 +340,9 @@
 <span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
 <span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->乙<!-- -->卯</span>
 </button>
-<button class="day feel-neutral">
+<button class="day feel-bad">
 <span class="date">8</span>
+<span class="plain-word bad">Take care</span>
 <span class="zw-day-palace plain-word" title="命宮">Life</span>
 <span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->丙<!-- -->辰</span>
 </button>
@@ -426,8 +429,9 @@
 <span class="zw-day-palace plain-word" title="兄弟">Siblings</span>
 <span class="zw-day-gz cal-term">兄弟<!-- --> <!-- -->壬<!-- -->申</span>
 </button>
-<button class="day feel-neutral">
+<button class="day feel-bad">
 <span class="date">25</span>
+<span class="plain-word bad">Take care</span>
 <span class="zw-day-palace plain-word" title="命宮">Life</span>
 <span class="zw-day-gz cal-term">命宮<!-- --> <!-- -->癸<!-- -->酉</span>
 </button>
