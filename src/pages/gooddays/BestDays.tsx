@@ -4,9 +4,9 @@ import type { DayResult } from '../../calendar/gooddays/finder.ts'
 import { VerdictBadge } from '../../shared/agree/AgreeBlock.tsx'
 import { daySentence } from '../../shared/agree/rows.ts'
 import { AGREE_WORDS } from '../../core/agree/index.ts'
-import { WEEKDAY_TH } from '../../calendar/words.th.ts'
+import { longDate } from '../../i18n/dates.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import { WEEK, gradeWord } from './choices.ts'
+import { gradeWord } from './choices.ts'
 import TermText from './TermText.tsx'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 
@@ -29,7 +29,7 @@ export default function BestDays({ days, searched, lang }: { days: DayResult[]; 
             return (
               <li key={d.iso} className={`grade-${d.grade.toLowerCase()}`}>
                 <span className="gd-best-head">
-                  <b>{d.iso}</b> <span className="muted">{lang === 'th' ? WEEKDAY_TH[WEEK[d.weekday]] : WEEK[d.weekday]}</span>{' '}
+                  <b>{longDate(d.iso, lang)}</b>{' '}
                   {d.together ? <VerdictBadge v={d.together.head.verdict} lang={lang} /> : <span className={`grade ${d.grade.toLowerCase()}`}>{gradeWord(d.grade, lang)}</span>}
                 </span>
                 {d.together ? (

@@ -1,4 +1,5 @@
 // The Thai words of the Today page. The English is in words.ts.
+import { thaiOf } from '../../i18n/thai.ts'
 import type { TodayPageWords } from './words.types.ts'
 
 export const TH: TodayPageWords = {
@@ -7,17 +8,18 @@ export const TH: TodayPageWords = {
   ofArtsSayGood: (agree, length, _x, x2) => `${agree} จาก ${length} ศาสตร์บอกว่าดี${x2}`,
   rightNow: 'ตอนนี้',
   goodSlot: (_x, _x2, thaiList) => `ช่วงดี: ${thaiList}`,
-  noGoodStretch: 'วันนั้นไม่มีช่วงไหนที่ศาสตร์ส่วนใหญ่ว่าดี หาวันที่ดีกว่าได้ที่แท็บวันดี',
+  noGoodStretch: 'วันนั้นไม่มีช่วงไหนดีเป็นพิเศษ',
   thisIsAGood: (end) => `ตอนนี้อยู่ในช่วงดี ไปจนถึง ${end} น.`,
   nextGoodStretch: (hm, end) => `ช่วงดีถัดไป: ${hm}–${end} น.`,
-  noStretchLaterToday: 'ที่เหลือของวันนี้ไม่มีช่วงไหนที่ศาสตร์ส่วนใหญ่ว่าดี ดูวันข้างหน้าได้ที่แท็บวันดี',
+  noStretchLaterToday: 'วันนี้ไม่มีช่วงดีเหลือแล้ว',
   downloadsACalendarFile: 'ดาวน์โหลดไฟล์ปฏิทิน (.ics) ที่เปิดในปฏิทินมือถือได้',
   allArtsTogetherThrough: 'ทุกศาสตร์รวมกันตลอดวัน',
   stretchHelp: 'แต่ละช่วงนับศาสตร์ที่ให้ดี แล้วหักศาสตร์ที่ให้ไม่ดีออก',
   in: (hm, _name, placeName) => `${hm} น. ที่${placeName}`,
   timesAreFor: (_name, placeName) => `เวลาตาม${placeName}`,
-  for: (name) => `ของ${name}`,
-  aGeneralReadingEnter: 'ดวงทั่วไป ถ้าอยากได้ดวงเฉพาะตัว กรอกข้อมูลเกิดที่แท็บข้อมูลเกิด',
+  for: (name) => thaiOf(name),
+  aGeneralReading: 'ดวงทั่วไป ใครดูก็เหมือนกัน',
+  addBirthDetails: 'ใส่ข้อมูลวันเกิดเพื่อดูดวงของตัวเอง',
   noArtIsChosen: 'ยังไม่ได้เลือกศาสตร์ แตะ “ปรับ” เพื่อเลือก',
   theWholeDayOnly: (_x, _x2, _x3, thaiList) => `${thaiList} ดูทั้งวันอย่างเดียว จึงไม่ได้อยู่ในแถบรายชั่วโมง`,
   eachArtThroughDay: 'แต่ละศาสตร์ตลอดวัน',
@@ -40,7 +42,8 @@ export const TH: TodayPageWords = {
   workedOutForDay: (_x, x2) => `คำนวณสำหรับ ${x2} โดยเฉพาะ ทุกศาสตร์เทียบวันนั้นกับดวงของคนนี้`,
   noOneChosenToday: 'ยังไม่ได้เลือกใคร จึงเป็นสีทั่วไปของวันนี้ ใส่ข้อมูลวันเกิดเพื่อให้เป็นของคุณเอง',
   noOneChosenDay: 'ยังไม่ได้เลือกใคร จึงเป็นสีทั่วไปของวันนั้น ใส่ข้อมูลวันเกิดเพื่อให้เป็นของคุณเอง',
-  yourLifelongLuckyColours: 'สีมงคลประจำตัวตลอดชีวิตของคุณ แยกตามศาสตร์ อยู่ในแท็บอ่านดวง หัวข้อ “สีมงคลและเลขมงคล”',
+  yourLifelongLuckyColours: 'ดูสีมงคลประจำตัวตลอดชีวิตในหน้าดวงฉัน',
+  noLuckyColours: (arts) => `แอปยังไม่มีสีมงคลของ${arts} ถ้าอยากดูสี เลือกสายอื่นที่ปุ่ม “ดูศาสตร์ไหน” ด้านบน`,
   good: 'ดี',
   fair: 'พอใช้',
   poor: 'ไม่ดี',
@@ -62,5 +65,8 @@ export const TH: TodayPageWords = {
   whyMore: 'ดูทุกศาสตร์ทีละชั่วโมง',
   hideWhy: 'ซ่อนรายละเอียด',
   eachArtSaysToday: 'แต่ละศาสตร์ว่าวันนี้เป็นอย่างไร',
+  artsDiffer: 'แต่ละศาสตร์ที่เลือกไว้มองวันนี้ไม่เหมือนกัน',
+  theDayHourByHour: 'ไล่ดูทีละช่วงทั้งวัน',
+  findABetterDay: 'หาวันดี',
   eachArtSaysDay: 'แต่ละศาสตร์ว่าวันนั้นเป็นอย่างไร',
 }

@@ -90,14 +90,14 @@ export function topicRow(topic: DayTopic, ctx: DayCtx, arts: readonly ArtId[], b
     const a = map === 'mood' ? base.find((x) => x.art === id) : run(id, ctx, purposeById(map[topic]) ?? ctx.purpose)
     if (a) scores.push(scoreOf(a, ctx.person))
   }
-  return combineRow(scores, { own: opts.own })
+  return combineRow(scores, { own: opts.own, solo: arts.length === 1 })
 }
 
 /** The purpose's row: every art's verdict for the purpose, the traditions known for it counting double. */
 export function purposeRow(arts: readonly ArtDay[], purpose: Purpose, person: GdPerson | null, opts: AgreeOptions = {}): RowResult {
   return combineRow(
     arts.map((a) => scoreOf(a, person)),
-    { own: opts.own, boost: purposeBoost(purpose) },
+    { own: opts.own, boost: purposeBoost(purpose), solo: arts.length === 1 },
   )
 }
 
@@ -111,11 +111,11 @@ export function dayAgree(ctx: DayCtx, arts: readonly ArtDay[], opts: AgreeOption
   if (!hasPurpose(ctx.purpose)) {
     const topics: Partial<Record<DayTopic, RowResult>> = {}
     for (const t of DAY_TOPICS) topics[t] = topicRow(t, ctx, ids, arts, opts)
-    const o = overall(topics, DAY_TOPICS, { own: opts.own })
+    const o = overall(topics, DAY_TOPICS, { own: opts.own, solo: arts.length === 1 })
     // The headline result is every art's general reading of the day ("Any important matter"); the
     // sentence comes from the topics. Averaging seven topics squeezes every day towards the middle,
     // so the topics alone would almost never give Good. A mostly split day stays Split.
-    const general = combineRow(arts.map((a) => scoreOf(a, ctx.person)), { own: opts.own })
+    const general = combineRow(arts.map((a) => scoreOf(a, ctx.person)), { own: opts.own, solo: arts.length === 1 })
     const head = o.result.raw === 'split' ? o.result : general
     return { purpose: null, purposeRow: null, purposeTopics: [], topics, overall: { ...o, result: head }, head }
   }

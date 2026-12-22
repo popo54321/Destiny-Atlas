@@ -150,7 +150,7 @@ describe('Calendar: For you, in plain words', () => {
     localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'x', form: { ...FORM, date: '' }, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'x', meId: 'x' }))
     _resetPeopleCache()
     show(<CalendarPage />, 'en', false)
-    expect(box.textContent).toContain('Enter your birth details on the Birth details tab to see your own month.')
+    expect(box.textContent).toContain('needs your birth details first')
   })
 
   it('fills in every day’s dot once worked out (all traditions together)', async () => {

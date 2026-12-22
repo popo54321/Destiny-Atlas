@@ -10,7 +10,7 @@ import { GROUPS, groupText, saveGroupChoice, type GroupId } from '../../systems/
 import { pick, useLang } from '../../i18n/lang.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import { useActivePerson } from '../../people/usePerson.ts'
-import { DEFAULT_FORM } from '../../chart/formState.ts'
+import { isUnfilled } from '../../people/people.ts'
 import { Cow } from '../../mascot/Cow.tsx'
 import { SectionPicture } from './pictures.tsx'
 import './home.css'
@@ -67,7 +67,7 @@ export default function HomePage({ sections, more, onGo }: Props) {
   const [lang] = useLang()
   const w = pick(W, lang)
   const { person } = useActivePerson()
-  const hasPerson = JSON.stringify(person.form) !== JSON.stringify(DEFAULT_FORM)
+  const hasPerson = !isUnfilled(person)
   const name = hasPerson ? person.form.name.trim() : ''
   const ready = sections.filter((s) => !s.placeholder)
   const planned = sections.filter((s) => s.placeholder)

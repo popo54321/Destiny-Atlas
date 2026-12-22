@@ -11,24 +11,25 @@ import { tr, type Tr } from '../../i18n/lang.ts'
 const dayWord = (today: boolean) => (today ? { en: 'today', th: 'วันนี้' } : { en: 'on that day', th: 'วันนั้น' })
 
 /** The day as a whole, for the chosen purpose: what it means and what to do. */
-export function dayAdvice(grade: Grade, purpose: Tr, today = true): Tr {
+export function dayAdvice(grade: Grade, purpose: Tr, today = true, goodTimes = true): Tr {
   const en = purpose.en
   const th = purpose.th ?? purpose.en
   const w = dayWord(today)
+  // The good times are pointed to only when the card shows some.
   switch (grade) {
     case 'Excellent':
       return { en: `A very good day for “${en}”. If you have something important to do, do it ${w.en}.`, th: `${w.th}ดีมากสำหรับ “${th}” ถ้ามีเรื่องสำคัญ ทำ${w.th}ได้เลย` }
     case 'Good':
-      return { en: `A good day for “${en}”. Go ahead, and use one of the good times below if you can.`, th: `${w.th}ดีสำหรับ “${th}” ทำได้ ถ้าเลือกเวลาได้ ให้ใช้ช่วงดีด้านล่าง` }
+      return { en: `A good day for “${en}”. Go ahead${goodTimes ? ', and use one of the good times below if you can' : ''}.`, th: `${w.th}ดีสำหรับ “${th}” ทำได้${goodTimes ? ' ถ้าเลือกเวลาได้ ให้ใช้ช่วงดีด้านล่าง' : 'เลย'}` }
     case 'Fair':
       return {
-        en: `An ordinary day for “${en}”. Everyday things are fine. For a big step, use a good time below or find a better day on the Good days tab.`,
-        th: `${w.th}กลาง ๆ สำหรับ “${th}” เรื่องทั่วไปทำได้ ถ้าเป็นเรื่องใหญ่ ให้ใช้ช่วงดีด้านล่าง หรือหาวันที่ดีกว่าในแท็บวันดี`,
+        en: `An ordinary day for “${en}”. Everyday things are fine. For a big step, ${goodTimes ? 'use a good time below or choose' : 'choose'} a better day.`,
+        th: `${w.th}กลาง ๆ สำหรับ “${th}” เรื่องทั่วไปทำได้ ถ้าเป็นเรื่องใหญ่ ${goodTimes ? 'ให้ใช้ช่วงดีด้านล่าง หรือเลือกวันที่ดีกว่านี้' : 'ควรเลือกวันที่ดีกว่านี้'}`,
       }
     case 'Avoid':
       return {
-        en: `Not a good day for “${en}”. Put it off if you can, or find a better day on the Good days tab.`,
-        th: `${w.th}ไม่เหมาะกับ “${th}” ถ้าเลื่อนได้ควรเลื่อน หรือหาวันที่ดีกว่าในแท็บวันดี`,
+        en: `Not a good day for “${en}”. Put it off if you can.`,
+        th: `${w.th}ไม่เหมาะกับ “${th}” ถ้าเลื่อนได้ควรเลื่อน`,
       }
   }
 }

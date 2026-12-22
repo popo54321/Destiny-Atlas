@@ -1,7 +1,10 @@
-// ภาษาไทยของหน้าช่วงชีวิต (Life periods) แบบเดียวกับ words.ts ปีใช้ ค.ศ. เหมือนหน้าอื่น
+// ภาษาไทยของหน้าช่วงชีวิต (Life periods) แบบเดียวกับ words.ts ปีเป็น พ.ศ. เหมือนหน้าอื่น (รับปี ค.ศ. มาแล้วบวก 543)
 // ศัพท์ของแต่ละศาสตร์อยู่ในหมายเหตุสีเทา
 import type { LpWords } from './words.types.ts'
 import { DAY_PLANET_TH } from '../arts/thai/thai.ts'
+import { yearIn } from '../i18n/dates.ts'
+
+const be = (y: number) => yearIn(y, 'th')
 
 const SIGN_TH: Record<string, string> = {
   Aries: 'เมษ', Taurus: 'พฤษภ', Gemini: 'เมถุน', Cancer: 'กรกฎ', Leo: 'สิงห์', Virgo: 'กันย์',
@@ -16,6 +19,7 @@ export const TH: LpWords = {
   title: ['ช่วงชีวิต', 'ช่วงยาวของทุกศาสตร์เทียบกัน'],
   intro:
     'ศาสตร์ส่วนใหญ่แบ่งชีวิตเป็นช่วงยาว แต่ละช่วงมีเรื่องเด่นของตัวเอง หน้านี้วางทุกศาสตร์เทียบกันตั้งแต่วันเกิด และทำเครื่องหมายช่วงที่คุณอยู่ตอนนี้ไว้ แต่ละศาสตร์นับไม่เหมือนกัน ช่วงจึงเริ่มและจบคนละปี',
+  introOne: 'ศาสตร์นี้แบ่งชีวิตเป็นช่วงยาว แต่ละช่วงมีธีมของตัวเอง ด้านล่างไล่ตั้งแต่เกิด และบอกไว้ว่าตอนนี้อยู่ช่วงไหน',
   art: {
     bazi: { name: 'ดวงจีน', kind: 'ช่วงละสิบปี', term: '大運' },
     saju: { name: 'ซาจู (เกาหลี)', kind: 'ช่วงละสิบปี', term: '대운 大運' },
@@ -44,12 +48,12 @@ export const TH: LpWords = {
     Scorpio: 'การเปลี่ยนแปลงลึกๆ', Sagittarius: 'การเดินทางและความคิดใหญ่', Capricorn: 'ความทะเยอทะยานและความรับผิดชอบ',
     Aquarius: 'อิสระและเพื่อนฝูง', Pisces: 'ความฝันและการดูแลคนอื่น',
   },
-  years: (from, to) => `ปี ${from} ถึง ${to}`,
+  years: (from, to) => `ปี ${be(from)} ถึง ${be(to)}`,
   now: (plain, years) => `ตอนนี้: ${plain} ${years}`,
-  next: (plain, from) => `ถัดไป: ${plain} ตั้งแต่ปี ${from}`,
-  inYear: (y) => `ปี ${y}`,
-  nextGood: (plain, y) => `ปีดีถัดไป: ปี ${y} ${plain}`,
-  notYet: (from) => `ช่วงแรกเริ่มปี ${from}`,
+  next: (plain, from) => `ถัดไป: ${plain} ตั้งแต่ปี ${be(from)}`,
+  inYear: (y) => `ปี ${be(y)}`,
+  nextGood: (plain, y) => `ปีดีถัดไป: ปี ${be(y)} ${plain}`,
+  notYet: (from) => `ช่วงแรกเริ่มปี ${be(from)}`,
   noTime: 'ต้องรู้เวลาเกิด',
   none: 'ไม่มีข้อมูลสำหรับคนนี้',
   timeline: 'เส้นเวลาช่วงชีวิตของทุกศาสตร์',

@@ -10,6 +10,8 @@ vi.hoisted(() => {
 })
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
+import { DEFAULT_FORM } from '../../chart/formState.ts'
+import { _resetPeopleCache } from '../../people/people.ts'
 import CalendarPage from './CalendarPage.tsx'
 import { ART_IDS } from '../../arts/registry.ts'
 
@@ -25,6 +27,13 @@ afterEach(() => {
   localStorage.clear()
 })
 
+/** A real person saved: birth details nobody has filled in are not read as a chart (ROADMAP J22). */
+function savePeople() {
+  const form = { ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31' }
+  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'po', form, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }))
+  _resetPeopleCache()
+}
+
 function show(art: string, lang: 'en' | 'th') {
   localStorage.setItem('bazi.lang.v1', lang)
   localStorage.setItem('bazi.calendarArt', art)
@@ -32,6 +41,7 @@ function show(art: string, lang: 'en' | 'th') {
   // Everything, combined: the view these tests were written for (ROADMAP J16).
   localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'all', combine: true, chosen: true }))
   _resetLensCache()
+  savePeople()
   box = document.createElement('div')
   document.body.append(box)
   root = createRoot(box)
@@ -55,7 +65,6 @@ describe('Calendar: tap a day to read it like Today', () => {
     const p = panel()!
     expect(p).not.toBeNull()
     expect(p.querySelector('h3')!.textContent).toBe('Your day Sunday 20 December 2026')
-    expect(p.textContent).toContain('Sunday 2026-12-20')
     expect(p.textContent).toContain('The day overall')
     expect(p.textContent).toContain('All arts together through the day')
     expect(p.textContent).toContain('Lucky colours and numbers for the day')
@@ -68,7 +77,7 @@ describe('Calendar: tap a day to read it like Today', () => {
     tap20()
     const p = panel()!
     expect(p).not.toBeNull()
-    expect(p.querySelector('h3')!.textContent).toBe('ดวงประจำวันของคุณ วันอาทิตย์ที่ 20 ธันวาคม พ.ศ. 2569')
+    expect(p.querySelector('h3')!.textContent).toBe('ดวงประจำวันของคุณ วันอาทิตย์ที่ 20 ธันวาคม 2569')
     expect(p.textContent).toContain('ภาพรวมของวัน')
     expect(p.textContent).toContain('ทุกศาสตร์รวมกันตลอดวัน')
     expect(p.textContent).toContain('สีมงคลและเลขมงคลของวันนั้น')

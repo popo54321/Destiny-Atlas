@@ -142,7 +142,7 @@ describe('Calendar month grid', () => {
     expect(pills()).toEqual(['ไทย', 'ฮินดู'])
     act(() => cell(24).click())
     const s = sheet()!
-    expect(s.querySelector('h3')!.textContent).toBe('วันพฤหัสบดีที่ 24 ธันวาคม พ.ศ. 2569')
+    expect(s.querySelector('h3')!.textContent).toBe('วันพฤหัสบดีที่ 24 ธันวาคม 2569')
     expect(s.textContent).toContain('ไทย: ขึ้น 15 ค่ำ เดือนอ้าย')
     expect(s.textContent).toContain('วันพระ หลายคนไปวัด')
     expect(s.textContent).toContain('ฮินดู: ขึ้น 15 ค่ำ เดือนมารคศีรษะ ตามปฏิทินฮินดู')

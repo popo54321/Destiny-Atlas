@@ -18,6 +18,7 @@ export interface PlannerWords {
   title: (month: string, year: number) => string
   intro: (name: string) => string
   noPerson: string
+  enterBirthDetails: string
   prevMonth: string
   nextMonth: string
   thisMonth: string
@@ -31,6 +32,8 @@ export interface PlannerWords {
   /** Print my year. */
   printButton: string
   printHelp: string
+  /** Without the Chinese almanac there are no day-by-day months to print. */
+  printHelpShort: string
   printNow: string
   back: string
   preparing: (done: number, all: number) => string

@@ -15,6 +15,8 @@ import { SIGNS } from '../../sections/signs/data.ts'
 import { filterStones } from '../charms/filters.ts'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from '../pray/filters.ts'
 import { suggestStones } from '../charms/bracelet.ts'
+import { DEFAULT_FORM } from '../../chart/formState.ts'
+import { _resetPeopleCache } from '../../people/people.ts'
 import { EmptyShelf } from './Shelf.tsx'
 import { STONES } from '../../sections/charms/data.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
@@ -31,7 +33,16 @@ afterEach(() => {
   root = null
   box?.remove()
   localStorage.clear()
+  _resetLensCache()
+  _resetPeopleCache()
 })
+/** A real person saved: birth details nobody has filled in are not read as a chart (ROADMAP J22). */
+function savePeople() {
+  const form = { ...DEFAULT_FORM, name: 'Po', date: '1994-04-15', time: '09:31' }
+  localStorage.setItem('bazi.people.v1', JSON.stringify({ people: [{ id: 'po', form, updated: '2026-12-01T00:00:00.000Z' }], activeId: 'po', meId: 'po' }))
+  _resetPeopleCache()
+}
+
 function show(el: React.ReactElement, lang: 'en' | 'th' = 'en') {
   localStorage.setItem('bazi.lang.v1', lang)
   box = document.createElement('div')
@@ -60,6 +71,7 @@ describe('Charms', () => {
     expect(box.textContent).toContain('people born on Sunday')
   })
   it('makes a bracelet from the chart: stones, a bead ring, the size and which wrist', () => {
+    savePeople()
     show(<CharmsPage />)
     click('Make a bracelet')
     const card = () => box.querySelector('.bracelet-card')!
@@ -90,6 +102,7 @@ describe('Charms', () => {
     expect(box.textContent).toContain('How to look after it')
   })
   it('makes the bracelet in Thai, from the Thai choice of what to see', () => {
+    savePeople()
     localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:thai', combine: false, chosen: true }))
     _resetLensCache()
     show(<CharmsPage />, 'th')
@@ -102,6 +115,7 @@ describe('Charms', () => {
     _resetLensCache()
   })
   it('says when the chosen tradition gives no colours or wrist custom', () => {
+    savePeople()
     localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens: 'culture:korean', combine: false, chosen: true }))
     _resetLensCache()
     show(<CharmsPage />)
@@ -128,7 +142,7 @@ describe('Places to pray', () => {
     expect(box.querySelectorAll('.shelf-card').length).toBeGreaterThan(5)
     click('ปรับ')
     expect(box.querySelector('.sheet')!.textContent).toContain('อยากขอเรื่องอะไร')
-    const countries = [...box.querySelectorAll('select option')].map((o) => o.textContent)
+    const countries = [...[...box.querySelectorAll('select')].at(-1)!.options].map((o) => o.textContent)
     expect(countries.slice(0, 3)).toEqual(['ทั้งหมด', 'ไทย', 'เมียนมา'])
     const topic = [...box.querySelectorAll<HTMLButtonElement>('.shelf-topic')].find((b) => b.textContent?.includes('ความรัก'))!
     act(() => topic.click())

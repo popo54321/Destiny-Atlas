@@ -3,7 +3,9 @@
 // The search box (ROADMAP J31) is the main way in; the topic and the tradition are filters. The data is in
 // src/sections/signs/data.ts.
 import { useState } from 'react'
-import { startFilter } from '../../shared/lens/lens.ts'
+import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
+import { filterLabel, mineOption } from '../../shared/lens/lensLabel.ts'
+import { useCultureFilter } from '../../shared/lens/useCultureFilter.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
@@ -84,7 +86,7 @@ function Table({ table }: { table: SignTable }) {
   )
 }
 
-function SignDetail({ s, first, onBack }: { s: Sign; first: Tradition | null; onBack: () => void }) {
+function SignDetail({ s, first, onBack }: { s: Sign; first: CultureFilter<Tradition>; onBack: () => void }) {
   const [lang] = useLang()
   const w = useWords(SIGNS_WORDS)
   const t = useText()
@@ -123,10 +125,10 @@ function SignDetail({ s, first, onBack }: { s: Sign; first: Tradition | null; on
 }
 
 /** The ways to undo bad luck, tradition by tradition. */
-function UndoWays({ tradition }: { tradition: Tradition | null }) {
+function UndoWays({ tradition }: { tradition: CultureFilter<Tradition> }) {
   const w = useWords(SIGNS_WORDS)
   const t = useText()
-  const ways = UNDO_WAYS.filter((u) => !tradition || u.tradition === tradition)
+  const ways = UNDO_WAYS.filter((u) => inFilter(tradition, u.tradition))
   return (
     <>
       <p>{w.undoIntro}</p>
@@ -177,6 +179,7 @@ function UndoWays({ tradition }: { tradition: Tradition | null }) {
 }
 
 export default function SignsPage() {
+  const [lang] = useLang()
   usePageArt(null)
   const w = useWords(SIGNS_WORDS)
   const t = useText()
@@ -185,7 +188,7 @@ export default function SignsPage() {
   const [shelf, setShelf] = useState<'signs' | 'undoWays'>('signs')
   const [topic, setTopic] = useState<SignTopic | null>(null)
   // Starts on the culture chosen in the header (ROADMAP J16).
-  const [tradition, setTradition] = useState<Tradition | null>(() => startFilter(signTraditions(SIGNS)))
+  const [tradition, setTradition] = useCultureFilter(signTraditions(SIGNS))
   const [open, setOpen] = useState<string | null>(null)
   const show = (id: string | null) => {
     setOpen(id)
@@ -206,7 +209,7 @@ export default function SignsPage() {
   const signs = outside ? all : inFilter
   const reset = () => { setQuery(''); setTopic(null); setTradition(null) }
   const counts = topicCounts(SIGNS, tradition)
-  const picker = <Picker label={w.tradition} options={signTraditions(SIGNS).map((id) => ({ id, label: w.traditions[id] }))} value={tradition} onChange={setTradition} />
+  const picker = <Picker label={w.tradition} options={[...mineOption(lang), ...signTraditions(SIGNS).map((id) => ({ id, label: w.traditions[id] }))]} value={tradition} onChange={setTradition} />
   return (
     <div className="shelf-page signs-page">
       <ShelfIntro pose="lizard" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
@@ -221,7 +224,7 @@ export default function SignsPage() {
       </div>
       {shelf === 'undoWays' ? (
         <>
-          <ShelfAdjust shown={UNDO_WAYS.filter((u) => !tradition || u.tradition === tradition).length} total={UNDO_WAYS.length} on={tradition ? [w.traditions[tradition]] : []} onClear={() => setTradition(null)}>
+          <ShelfAdjust shown={UNDO_WAYS.filter((u) => inFilter(tradition, u.tradition)).length} total={UNDO_WAYS.length} on={tradition ? [filterLabel(tradition, w.traditions, lang)!] : []} onClear={() => setTradition(null)}>
             <div className="shelf-filters">{picker}</div>
           </ShelfAdjust>
           <UndoWays tradition={tradition} />
@@ -232,7 +235,7 @@ export default function SignsPage() {
             <ShelfSearch label={w.search} hint={w.searchHint} value={query} onChange={setQuery} />
           </div>
           {/* The topic and the tradition sit behind Adjust (ROADMAP J20). */}
-          <ShelfAdjust shown={signs.length} total={SIGNS.length} on={[topic && `${TOPIC_ICON[topic]} ${w.topic[topic]}`, tradition && w.traditions[tradition]].filter((x): x is string => !!x)} onClear={() => { setTopic(null); setTradition(null) }}>
+          <ShelfAdjust shown={signs.length} total={SIGNS.length} on={[topic && `${TOPIC_ICON[topic]} ${w.topic[topic]}`, filterLabel(tradition, w.traditions, lang)].filter((x): x is string => !!x)} onClear={() => { setTopic(null); setTradition(null) }}>
             <Topics
               id="signs-topics-title"
               title={w.topicsTitle}

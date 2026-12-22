@@ -5,6 +5,7 @@ import { tr, type Lang, type Tr } from '../../i18n/lang.ts'
 import { thaiList } from '../../i18n/thai.ts'
 import type { RowResult } from '../../core/agree/index.ts'
 import { AgreeHeadline, type FindNearest } from '../../shared/agree/AgreeBlock.tsx'
+import { askGoodDays } from '../gooddays/handoff.ts'
 import { downloadIcs, toIcs, type IcsEvent } from '../gooddays/ics.ts'
 import { HOUR_ADVICE, dayAdvice } from './plainToday.ts'
 import { WORD, end } from './dayParts.ts'
@@ -12,7 +13,7 @@ import { TODAY_PAGE_WORDS as W } from './words.ts'
 import { pick as pickWords } from '../../i18n/lang.ts'
 
 interface Props {
-  verdict: { grade: Grade }
+  grade: Grade
   /** The combined headline (core/agree) and its sentence. */
   head: RowResult
   sentence: string
@@ -25,6 +26,8 @@ interface Props {
   next: TimeSlot | undefined
   nowMinute: number
   goodStretches: TimeSlot[]
+  /** The arts read hours, not only the day as a whole (Zi Wei, for one, reads just the day). */
+  hasHours: boolean
   events: IcsEvent[]
   iso: string
   purpose: Purpose
@@ -34,23 +37,24 @@ interface Props {
  * The answer card (ROADMAP J18): the verdict for the day, what to do, right now and the good
  * stretches, and the calendar file. The hours of all arts together are under "Why?" (DayWhy).
  */
-export default function DayVerdict({ verdict, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, events, iso, purpose }: Props) {
+export default function DayVerdict({ grade, head, sentence, nearest, lang, aim, live, pick, here, next, nowMinute, goodStretches, hasHours, events, iso, purpose }: Props) {
   return (
-      <div className={`today-now card grade-${verdict.grade.toLowerCase()}`}>
+      <div className={`today-now card grade-${grade.toLowerCase()}`}>
         <div className="today-day">
           <AgreeHeadline r={head} sentence={sentence} lang={lang} nearest={nearest} lead={<>{pick({ en: W.en.todayOverall, th: W.th.todayOverall }, { en: W.en.theDayOverall, th: W.th.theDayOverall })} </>} />
         </div>
-        <p className="today-advice">{tr(dayAdvice(verdict.grade, aim, live))}</p>
-        {here && (
+        <p className="today-advice">{tr(dayAdvice(grade, aim, live, live ? !!next : goodStretches.length > 0))}</p>
+        {here && hasHours && (
           <div className="today-right-now">
             <span className="today-label">{pickWords(W).rightNow}</span> <span className={`gd-slot-rate ${here.rating}`}>{tr(WORD[here.rating])}</span>{' '}
             <span className="small">
-              {hm(here.from)}–{end(here.to)}: {here.label}
+              {hm(here.from)}–{end(here.to)}
+              {here.label && `: ${here.label}`}
             </span>
             <span className="small today-use">{tr(HOUR_ADVICE[here.rating])}</span>
           </div>
         )}
-        <div className="today-best">
+        {hasHours && <div className="today-best">
           {!live
             ? goodStretches.length
               ? pickWords(W).goodSlot(goodStretches.length === 1 ? 'stretch' : 'stretches', goodStretches.map((s) => `${hm(s.from)}–${end(s.to)}`).join(', '), thaiList(goodStretches.map((s) => `${hm(s.from)}–${end(s.to)} น.`)))
@@ -60,7 +64,12 @@ export default function DayVerdict({ verdict, head, sentence, nearest, lang, aim
               ? pickWords(W).thisIsAGood(end(next.to))
               : pickWords(W).nextGoodStretch(hm(next.from), end(next.to))
             : pickWords(W).noStretchLaterToday}
-        </div>
+        </div>}
+        {(grade === 'Fair' || grade === 'Avoid' || (live ? !next : !goodStretches.length)) && (
+          <a className="btn secondary today-better" href="#gooddays" onClick={() => askGoodDays({ purpose: purpose.id, from: iso, days: 30 })}>
+            {pickWords(W).findABetterDay}
+          </a>
+        )}
         {events.length > 0 && (
           <div className="small today-ics">
             <button className="btn secondary" onClick={() => downloadIcs(`good-times-${iso}.ics`, toIcs(events, `Good times: ${purpose.en}`))}>

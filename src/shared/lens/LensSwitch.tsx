@@ -7,10 +7,12 @@ import { cultureName, lensLabel } from './lensLabel.ts'
 import { FAMILIES, groupInfo, readyArts } from '../../systems/groups.ts'
 import { systemText } from '../../systems/systems.ts'
 import { groupThemeStyle } from '../../systems/themes.ts'
-import { keepLens, lensArts, setCombine, setLens, useLens, type Lens } from './lens.ts'
+import { keepLens, lensArts, setCombine, setLens, useLens, MIXES, type Lens, type MixId } from './lens.ts'
 import { LENS_WORDS } from './words.ts'
 import { useBackCloses } from '../../app/back.ts'
 import './lens.css'
+
+const MIX_IDS = Object.keys(MIXES) as MixId[]
 
 /** One choice button in the panel. */
 function Choice({ lens, current, label, note, sub, culture }: { lens: Lens; current: Lens; label: string; note?: string; sub?: boolean; culture?: CultureId }) {
@@ -37,6 +39,9 @@ export function LensChoices({ lang }: { lang: Lang }) {
     <div className="lens-choices">
       <div className="lens-row">
         <Choice lens="all" current={lens} label={w.everything} note={w.everythingNote} />
+        {MIX_IDS.map((m) => (
+          <Choice key={m} lens={`mix:${m}`} current={lens} label={lensLabel(`mix:${m}`, lang)} note={w.mixNote} />
+        ))}
       </div>
       {FAMILIES.map((f) => (
         <section key={f.id} className="lens-family">
@@ -132,6 +137,11 @@ export function LensWelcome() {
         {FAMILIES.flatMap((f) => f.groups).map((c) => (
           <button key={c} type="button" className="person-chip" style={groupThemeStyle(c)} onClick={() => setLens(`culture:${c}`)}>
             {cultureName(c, lang)} {groupInfo(c).native !== cultureName(c, 'en') && <span className="small">{groupInfo(c).native}</span>}
+          </button>
+        ))}
+        {MIX_IDS.map((m) => (
+          <button key={m} type="button" className="person-chip" onClick={() => setLens(`mix:${m}`)}>
+            {lensLabel(`mix:${m}`, lang)}
           </button>
         ))}
       </div>

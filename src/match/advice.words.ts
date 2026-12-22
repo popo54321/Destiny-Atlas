@@ -12,7 +12,8 @@ export interface AdviceWords {
   tip: Record<Topic, Record<Bond, string>>
   role: Record<Role, Record<Bond, string>>
   equal: string
-  bothLead: string
+  /** A role both people hold, as one line about the two of them. */
+  bothRole: Record<Role, string>
   noRoles: string
   art: { bazi: string; ninestar: string; thai: string }
 }
@@ -113,7 +114,13 @@ const EN: AdviceWords = {
     advise: { love: 'is the one to talk things through with', work: 'advises and plans in the background', kin: 'is the one to ask for advice' },
   },
   equal: 'You meet as equals, so split tasks by strength and decide big things together.',
-  bothLead: 'Both of you want to lead, so agree who leads in which area.',
+  bothRole: {
+    lead: 'Both of you want to lead, so agree who leads in which area.',
+    care: 'You both look after the other, so let each other do it.',
+    manage: 'You both look after money and daily matters, so agree who does which.',
+    ideas: 'You both bring the ideas, so choose one at a time and see it through.',
+    advise: 'You both give good advice, so ask each other before a big decision.',
+  },
   noRoles: 'The arts don’t point to clear roles, so split tasks by what each of you does best.',
   art: { bazi: 'Bazi', ninestar: 'Nine Star Ki', thai: 'Thai' },
 }
@@ -214,7 +221,13 @@ const TH: AdviceWords = {
     advise: { love: 'เป็นคนที่ปรึกษาเรื่องต่าง ๆ ได้', work: 'เป็นที่ปรึกษาและวางแผนอยู่เบื้องหลัง', kin: 'เป็นคนที่ควรไปขอคำแนะนำ' },
   },
   equal: 'สองคนอยู่ในฐานะเท่ากัน แบ่งงานตามความถนัด และตัดสินใจเรื่องใหญ่ด้วยกัน',
-  bothLead: 'ทั้งคู่อยากเป็นฝ่ายนำ จึงควรตกลงกันว่าใครนำเรื่องไหน',
+  bothRole: {
+    lead: 'ทั้งคู่อยากเป็นฝ่ายนำ จึงควรตกลงกันว่าใครนำเรื่องไหน',
+    care: 'ทั้งคู่ชอบดูแลอีกฝ่าย ผลัดกันดูแลก็ได้',
+    manage: 'ทั้งคู่ดูแลเรื่องเงินและเรื่องในชีวิตประจำวันได้ ตกลงกันว่าใครดูแลส่วนไหน',
+    ideas: 'ทั้งคู่ไอเดียเยอะ เลือกทำทีละอย่างให้เสร็จ',
+    advise: 'ทั้งคู่ให้คำปรึกษาเก่ง มีเรื่องใหญ่ก็ถามกันก่อน',
+  },
   noRoles: 'ศาสตร์ต่าง ๆ ไม่ได้ชี้ชัดว่าใครควรทำหน้าที่ไหน แบ่งงานตามความถนัดของแต่ละคนได้เลย',
   art: { bazi: 'ดวงจีน', ninestar: 'ดาวเก้าดวง', thai: 'ดวงไทย' },
 }
