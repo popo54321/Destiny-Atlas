@@ -65,6 +65,11 @@ This is the project's pipeline: the remaining work, split into separate jobs, ea
 | J47 | A user experience (UX) expert and a separate visual design (UI) expert work with the communication expert | `main` | J46, if its expert finds the design in the way | Waiting for J46 |
 | J48 | A Thai cultural expert, a modern Thai language expert, and Gen Z and late Gen Y readers go through all the Thai together, and it is all fixed | `main` | Review now; fixes after J22 to J45 | Taken, 22 December 2026 |
 | J49 | What to see: mix any traditions and single arts | `main` | Nothing | Done (#174) |
+| J50 | World expansion, stage 1: a research team finds which arts to add, going west round the globe | `main` | The open Holy Moo work: J40, J46 to J48 and the phone bug hunt | Waiting for J40, J46 to J48 and the bug hunt |
+| J51 | World expansion, stage 2: Po picks the arts and the order | Po | J50 | Waiting for J50 |
+| J52 | World expansion, stage 3: an expert team for each art, then build and publish one at a time | `main` | J51 | Waiting for J51 |
+
+**World expansion (J50–J52).** Po asked on 22 December 2026 to take Holy Moo west from Asia until it covers the whole globe, once the work open that day is done, with a research team first and then a team of experts for each art. The full plan, with Po's words, the briefs to paste and the list of what a finished art needs, is in `docs/world-expansion.md`. Read that file before taking any of these three jobs.
 
 Po, 21 December 2026: the redesign comes first, so its jobs (J16–J21) sit at the top of the table and the other open jobs wait until it is done. The numbers stay as they were, because older pull requests and notes refer to them.
 
@@ -82,7 +87,7 @@ Status is one of: **Open** (anyone can take it), **Taken, <date>** (a chat is wo
    > **Done:** J<n>, <what it did in one line> (#<pull request>).
    > **Can start now:** the Open jobs, by number and name.
    > **Still waiting:** each Waiting job and what it waits for.
-   > **Left:** <how many> of 49 jobs not done.
+   > **Left:** <how many> of 52 jobs not done.
 
 Several chats can work at once. Two section jobs can both touch `src/sections/registry.ts`, `src/sections/planned/index.tsx` and the home page, so merge `main` into your branch just before you merge.
 
@@ -270,6 +275,7 @@ Measure each page's height on an iPhone 13 screen before and after, and put the 
 - 22 December 2026, Po on a computer, with two screenshots of the gaps: the home page no longer leaves holes: the charts go across the whole width, a section with one page is one card to tap (no inner box saying the same thing twice), the cards in a row are the same height, and a last row that is not full grows to the width. The app and updates card uses both halves of a wide screen. On phones: the "See more good days" button no longer makes the English home page wider than the screen, the header buttons no longer cover the name Holy Moo, and the Thai marks in the bottom bar (วันนี้, เพิ่มเติม) are no longer cut off.
   - **J39 Festivals and holy days:** 88 festivals and holy days, up from 37. Korean and Western ones are new, and so are the Chinese gods' days, the 1st and 15th of the Chinese month, more Hindu festivals with Ekadashi and the other monthly days, and Thai days such as ไหว้ครู and วันพระ. Each has one easy thing to do for someone new to it. Today names today's and tomorrow's, and any of them can be saved as a calendar file.
   - **J43 Places to pray:** 172 places in 19 countries, with India, Nepal, Sri Lanka and Bhutan new. Search by typing what you want in everyday words, or choose one of 24 gods. The places people ask about most now give opening hours, cost, how to get there and what not to do, and every place says what to do when a wish comes true.
+- 22 December 2026, at Po's request: the plan for the world expansion is written down (`docs/world-expansion.md`) and is on the board as J50 to J52, so any chat can carry it on. Notes only; nothing has been researched or built yet (#180).
 - Left: 13 of 48 jobs.
 - Repository renamed from `Bazi-and-I-Ching-Reading` to `Destiny-Atlas` by Po on 15 December 2026. The build uses relative paths (`base: './'`), so the new address works with no change. Saved people stay in the browser under keys that start with `bazi.`; never rename those keys.
 - 16 December 2026: every step up to 12 is done (last: #115). Step 7 and 11's Android app is out (`android-v1`), and step 12's rebuild is finished (#94–#113). Only step 13 is open, and it waits for Po to say go. On `next` (16 December 2026): fortune telling removed, three sections prepared and waiting for content (herbs and remedies, charms, places to pray), five more as placeholders. Herbs and remedies filled in on `next` the same day (44 herbs, 12 remedies; then 68 herbs and 22 remedies after the European folk herbs), then places to pray (65 places, by topic); charms still wait for content. `main`'s combined arts (step 8f) and its fortune-telling removal were merged into `next` the same day. Next: ask Po which stones come first.
