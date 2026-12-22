@@ -8,6 +8,9 @@ import type { Tr } from '../../i18n/lang.ts'
 import { generatedBy, sw, type ArtLuck, type LuckRow, type Swatch } from '../../lucky/lucky.ts'
 import type { HelpResult } from './helping.ts'
 import type { StrengthResult } from './strength.ts'
+import { hourUnknown } from './notSure.ts'
+import { NOT_SURE_EN } from './notSureWords.ts'
+import { NOT_SURE_TH } from './notSureWords.th.ts'
 import type { YMD } from '../../core/time/index.ts'
 
 // ---------- Chinese: the five elements ----------
@@ -149,7 +152,22 @@ function chineseDayLuck(dayStemElement: Element, dayGanZhi: string, strength: St
 export function baziPerson(p: GdPerson): ArtLuck {
   const dm = p.pillars.find((x) => x.key === 'day')!.stem
   const g = p.chart.input.gender === 'female' ? 'female' : 'male'
-  return chineseLuck(STEM_INFO[dm].element, p.strength, g)
+  return hourDecides(p, chineseLuck(STEM_INFO[dm].element, p.strength, g))
+}
+
+/**
+ * Without a birth time, and when the hours of the date don't agree on what helps (notSure.ts), the card says so
+ * first and gives each group of hours its own colours. The rows stay what the date alone gives, since the
+ * wallpaper, the bracelet and the reminders take their colours from them.
+ */
+function hourDecides(p: GdPerson, luck: ArtLuck): ArtLuck {
+  const u = hourUnknown(p.chart)
+  if (!u || u.settled) return luck
+  const best = p.strength.favourable[0]
+  const say = (w: typeof NOT_SURE_EN, k: 'en' | 'th', sep: string) =>
+    w.colours.note(u.groups.map((g) => ({ hours: w.list(g.spans.map((s) => w.span(s.from, s.to))), colours: ELEMENT_COLOURS[g.element].map((c) => c.name[k]).join(sep) })))
+  const why: Tr = { en: NOT_SURE_EN.colours.first(ELEMENT_NAME[best].en), th: NOT_SURE_TH.colours.first(ELEMENT_NAME[best].th!) }
+  return { ...luck, rows: luck.rows.map((r, i) => (i === 0 ? { ...r, why } : r)), note: { en: say(NOT_SURE_EN, 'en', ', ') + (luck.note?.en ?? ''), th: say(NOT_SURE_TH, 'th', ' ') + (luck.note?.th ?? '') } }
 }
 
 // ---------- For a day ----------

@@ -17,6 +17,9 @@ import { finish, good, hard, note, on, say, type ArtMatch, type MatchPerson, typ
 import type { Purpose } from '../../match/kinds.ts'
 import type { MatchTopic } from '../../core/agree/types.ts'
 import { sajuChart } from './chart.ts'
+import { todayYmd } from '../../core/time/index.ts'
+import { sajuYearOf, yearEnding } from './reading.ts'
+import { isAdult, loveYears } from './when.ts'
 import type { SajuChart } from './chart.types.ts'
 import { BRANCH_KO, BRANCH_TTI, STEM_KO } from './korean.ts'
 import type { SajuNeed, SoundLayer } from './matchWords.ts'
@@ -68,7 +71,23 @@ function fillPoint(me: MatchPerson, mine: SajuChart, other: MatchPerson, theirs:
 
 const tti = (b: Branch) => `${BRANCH_KO[b]}(${b}) ${BRANCH_TTI[b]}띠`
 
-export function sajuMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang: Lang = 'en'): ArtMatch {
+/** A couple's good years (rule 6): those of the next ten where love comes up for both, the best three in order. */
+function yearsPoint(a: MatchPerson, sa: SajuChart, b: MatchPerson, sb: SajuChart, today: Date, w: MatchWords, p: MatchPlainWords): MatchPoint | null {
+  const on = todayYmd(today)
+  if (!isAdult(sa, on) || !isAdult(sb, on)) return null
+  const now = sajuYearOf(today)
+  const from = yearEnding(now, today) ? now + 1 : now
+  const theirs = new Map(loveYears(sb, from).map((y) => [y.year, y]))
+  const both = loveYears(sa, from).flatMap((x) => {
+    const y = theirs.get(x.year)
+    return y ? [{ year: x.year, points: [x.points, y.points] as [number, number], care: [...(x.verdict === 'challenging' ? [a.name] : []), ...(y.verdict === 'challenging' ? [b.name] : [])] }] : []
+  })
+  if (!both.length) return null
+  const best = both.sort((x, y) => y.points[0] + y.points[1] - x.points[0] - x.points[1] || x.care.length - y.care.length || x.year - y.year).slice(0, 3).sort((x, y) => x.year - y.year)
+  return say(note(w.goodYears(a.name, b.name, best)), p.goodYears(best), p.goodYearsTerm)
+}
+
+export function sajuMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang: Lang = 'en', today: Date = new Date()): ArtMatch {
   const w = pick(MATCH_WORDS, lang)
   const pw = pick(MATCH_PLAIN, lang)
   const sa = sajuChart(a.chart)
@@ -116,6 +135,7 @@ export function sajuMatch(a: MatchPerson, b: MatchPerson, purpose: Purpose, lang
     if (mutual && me === b) continue // the same both ways, so it is said once
     pts.push(say(note(w.isToMe(other.name, me.name, god)), mutual ? pw.isToEach(god, purpose === 'love') : pw.isToMe(other.name, me.name, god, purpose === 'love'), pw.isToMeTerm(god)))
   }
+  if (purpose === 'love') pts.push(yearsPoint(a, sa, b, sb, today, w, pw))
   const points = pts.filter((p): p is MatchPoint => !!p)
   return finish({ art: 'saju', name: tr(sajuMatchNames.name, lang), native: '궁합', method: tr(sajuMatchNames.method, lang), points, purpose }, w)
 }

@@ -18,6 +18,17 @@ export interface SmallWords {
     noGood: string
     gridTitle: string
     rows: { day: string; month: string; year: string }
+    /** The nine rows (J79): the short name of each, for the table and the picture. */
+    nine: readonly string[]
+    columnsNote: string
+    placesTitle: string
+    sumsTitle: string
+    sumsNote: string
+    late: { eight: string; nine: string }
+    share: string
+    pictureOver: string
+    /** Before the parts of life that help each other, on the picture. */
+    shareGood: string
     gridNote: string
     born: (weekday: string, month: string, animal: string) => string
     weekdays: readonly string[]

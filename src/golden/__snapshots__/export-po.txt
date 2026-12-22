@@ -868,6 +868,28 @@ With your chart: 파: 未–戌 destruction with your 년주; 형: 未–戌 pun
 
 Its stem brings 화(火), your 한신 (neither good nor bad for you); its branch brings 토(土), your 구신 (it feeds the one that works against you). Overall: 주의 (needs care).
 
+#### When: love, money, work and study 연애운 · 재물운 · 직업운 · 학업운
+
+Each of the next ten years (세운) is scored for a subject: 2 points when its 천간 is the subject’s star, 2 when the main 지장간 of its 지지 is, and 1 when the 대운 running then carries the star. From 4 points it is called strong, from 2 an open door. Which star opens which subject is Korean practice; the points are this app’s own.
+
+For love, a year also gets 2 points when its 지지 joins the 일지 (육합, or a full or half 삼합), and 1 when its 천간 pairs with the 일간 (천간합).
+
+For money, 식신 and 상관 count only when the chart holds 10% or more of 재성.
+
+The months are those of the solar terms (월운), scored in the same way without the 대운.
+
+The books read a man’s partner from 재성 and a woman’s from 관성. If you would rather not have love read by sex, count both: 2027, 2034, 2035 and 2036.
+
+2031, 2032 and 2033 suit making things and time with the children in your life (식신, 상관).
+
+2033 계축(癸丑) clashes (충) with the 일지: a year to move, travel or talk things through.
+
+- Love (정재 편재): 2034 갑인(甲寅), 4 points, good; 2035 을묘(乙卯), 6 points, good.
+- Money (정재 편재 식신 상관): 2031 신해(辛亥), 3 points, mixed; 2032 임자(壬子), 5 points, good; 2033 계축(癸丑), 3 points, mixed; 2034 갑인(甲寅), 5 points, good; 2035 을묘(乙卯), 5 points, good.
+- Work and position (정관 편관): 2027 정미(丁未), 2 points, needs care; 2036 병진(丙辰), 2 points, needs care.
+- Study, exams and papers (정인 편인): 2027 정미(丁未), 3 points, needs care; 2028 무신(戊申), 3 points, needs care; 2029 기유(己酉), 3 points, needs care; 2030 경술(庚戌), 3 points, needs care; 2033 계축(癸丑), 2 points, mixed; 2036 병진(丙辰), 2 points, needs care.
+- Showing your own work (식신 상관): 2031 신해(辛亥), 3 points, mixed; 2032 임자(壬子), 5 points, good; 2033 계축(癸丑), 3 points, mixed.
+
 #### The next few years 세운 歲運 · 삼재 三災
 
 삼재 (三災, "three disasters") is a folk belief, still widely checked in Korea, that every twelve years each zodiac group has three careful years. For your 개 year (戌) they are the 원숭이 (申), 닭 (酉) and 개 (戌) years: 들삼재 (entering), 눌삼재 (staying) and 날삼재 (leaving). Most Korean almanacs count them from 입춘; some count from 설날.
@@ -1825,7 +1847,7 @@ Fields: date weekday | overall grade (arts for / against) | each art's grade | b
 - 2026-12-15 Tue | Excellent (4 for, 0 against) | Chinese Fair, Thai Good, Western Fair, Japanese Excellent, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Good, Indian Good | Chinese 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮)); Thai 12:00–13:30 (day watch 5, ruled by จันทร์ Moon: your เดช planet, เทวีฤกษ์); Western 12:12–13:09 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 11:00–13:00 (戊午 hour: 貪狼 化祿); Indian 10:48–12:12, taking in Abhijit muhurta, clear of Rahu Kalam 15:02–16:27
 - 2026-12-16 Wed | Fair (2 for, 2 against) | Chinese Good, Thai Avoid, Western Fair, Japanese Excellent, Korean Fair, Numerology Fair, Feng shui Avoid, Zi Wei Fair, Indian Fair | Chinese 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂)); Western 09:23–10:20 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Zi Wei 07:00–09:00 (戊辰 hour: 貪狼 化祿); Indian 07:00–07:58, clear of Rahu Kalam 12:13–13:38
 - 2026-12-17 Thu | Avoid (1 for, 2 against) | Chinese Avoid, Thai Good, Western Fair, Japanese Fair, Korean Avoid, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 15:00–17:00 (甲申 hour: Yellow Path hour (司命)); Thai 13:30–15:00 (day watch 6, ruled by จันทร์ Moon: your เดช planet, ราชาฤกษ์); Western 08:27–09:24 (hour of Sun); Japanese the morning, before noon (先勝: “the early one wins”); Zi Wei 15:00–17:00 (甲申 hour: 廉貞 化祿, hour palace 命宮)
-- 2026-12-18 Fri | Avoid (0 for, 1 against) | Chinese Fair, Thai Avoid, Western Fair, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂)); Thai 09:00–09:50 (day watch 3, ruled by จันทร์ Moon: your เดช planet, ราชาฤกษ์); Western 10:21–11:17 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引); Zi Wei 11:00–13:00 (甲午 hour: 廉貞 化祿)
+- 2026-12-18 Fri | Avoid (0 for, 1 against) | Chinese Fair, Thai Avoid, Western Fair, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂)); Thai 09:00–09:50 (day watch 3, ruled by จันทร์ Moon: your เดช planet, ราชาฤกษ์); Western 10:21–11:17 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引); Zi Wei 11:00–13:00 (甲午 hour: 廉貞 化祿)
 - 2026-12-19 Sat | Excellent (2 for, 0 against) | Chinese Fair, Thai Fair, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Good | Thai 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your มนตรี planet); Western 07:31–08:28 (hour of Jupiter); Japanese the afternoon, from 14:00 (先負: “haste loses”); Zi Wei 07:00–09:00 (甲辰 hour: 廉貞 化祿); Indian 11:52–12:37, taking in Abhijit muhurta, clear of Rahu Kalam 09:25–10:50
 - 2026-12-20 Sun | Avoid (1 for, 4 against) | Chinese Avoid, Thai Avoid, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Avoid, Zi Wei Fair, Indian Avoid | Thai 10:30–12:00 (day watch 4, ruled by จันทร์ Moon: your เดช planet, มหัทธโนฤกษ์); Western 11:18–12:15 (hour of Jupiter); Zi Wei 11:00–13:00 (戊午 hour: 貪狼 化祿)
 - 2026-12-21 Mon | Fair (3 for, 3 against) | Chinese Avoid, Thai Avoid, Western Good, Japanese Avoid, Korean Good, Numerology Good, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 19:00–21:00 (甲戌 hour: Yellow Path hour (金匮)); Thai 07:30–09:00 (day watch 2, ruled by เสาร์ Saturn: มหัทธโนฤกษ์); Western 08:29–09:26 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 07:00–09:00 (戊辰 hour: 貪狼 化祿, hour palace 命宮)
@@ -2721,6 +2743,28 @@ Your 일간 is at the 쇠(衰) stage this year: past the peak: mature, careful a
 With your chart: 파: 未–戌 destruction with your 년주; 형: 未–戌 punishment (bullying) with your 년주; 천간충: 丁–癸 clash with your 시주.
 
 Its stem brings 화(火), your 한신 (neither good nor bad for you); its branch brings 토(土), your 구신 (it feeds the one that works against you). Overall: 주의 (needs care).
+
+#### When: love, money, work and study 연애운 · 재물운 · 직업운 · 학업운
+
+Each of the next ten years (세운) is scored for a subject: 2 points when its 천간 is the subject’s star, 2 when the main 지장간 of its 지지 is, and 1 when the 대운 running then carries the star. From 4 points it is called strong, from 2 an open door. Which star opens which subject is Korean practice; the points are this app’s own.
+
+For love, a year also gets 2 points when its 지지 joins the 일지 (육합, or a full or half 삼합), and 1 when its 천간 pairs with the 일간 (천간합).
+
+For money, 식신 and 상관 count only when the chart holds 10% or more of 재성.
+
+The months are those of the solar terms (월운), scored in the same way without the 대운.
+
+The books read a man’s partner from 재성 and a woman’s from 관성. If you would rather not have love read by sex, count both: 2027, 2034, 2035 and 2036.
+
+2031, 2032 and 2033 suit making things and time with the children in your life (식신, 상관).
+
+2033 계축(癸丑) clashes (충) with the 일지: a year to move, travel or talk things through.
+
+- Love (정재 편재): 2034 갑인(甲寅), 4 points, good; 2035 을묘(乙卯), 6 points, good.
+- Money (정재 편재 식신 상관): 2031 신해(辛亥), 3 points, mixed; 2032 임자(壬子), 5 points, good; 2033 계축(癸丑), 3 points, mixed; 2034 갑인(甲寅), 5 points, good; 2035 을묘(乙卯), 5 points, good.
+- Work and position (정관 편관): 2027 정미(丁未), 2 points, needs care; 2036 병진(丙辰), 2 points, needs care.
+- Study, exams and papers (정인 편인): 2027 정미(丁未), 3 points, needs care; 2028 무신(戊申), 3 points, needs care; 2029 기유(己酉), 3 points, needs care; 2030 경술(庚戌), 3 points, needs care; 2033 계축(癸丑), 2 points, mixed; 2036 병진(丙辰), 2 points, needs care.
+- Showing your own work (식신 상관): 2031 신해(辛亥), 3 points, mixed; 2032 임자(壬子), 5 points, good; 2033 계축(癸丑), 3 points, mixed.
 
 #### The next few years 세운 歲運 · 삼재 三災
 
@@ -3679,7 +3723,7 @@ Fields: date weekday | overall grade (arts for / against) | each art's grade | b
 - 2026-12-15 Tue | Excellent (4 for, 0 against) | Chinese Fair, Thai Good, Western Fair, Japanese Excellent, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Good, Indian Good | Chinese 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮)); Thai 12:00–13:30 (day watch 5, ruled by จันทร์ Moon: your เดช planet, เทวีฤกษ์); Western 12:12–13:09 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 11:00–13:00 (戊午 hour: 貪狼 化祿); Indian 10:48–12:12, taking in Abhijit muhurta, clear of Rahu Kalam 15:02–16:27
 - 2026-12-16 Wed | Fair (2 for, 2 against) | Chinese Good, Thai Avoid, Western Fair, Japanese Excellent, Korean Fair, Numerology Fair, Feng shui Avoid, Zi Wei Fair, Indian Fair | Chinese 15:00–17:00 (壬申 hour: Yellow Path hour (青龙)); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂)); Western 09:23–10:20 (hour of Jupiter); Japanese any time, but around noon (11:00–13:00) if you can choose (赤口); Zi Wei 07:00–09:00 (戊辰 hour: 貪狼 化祿); Indian 07:00–07:58, clear of Rahu Kalam 12:13–13:38
 - 2026-12-17 Thu | Avoid (1 for, 2 against) | Chinese Avoid, Thai Good, Western Fair, Japanese Fair, Korean Avoid, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 15:00–17:00 (甲申 hour: Yellow Path hour (司命)); Thai 13:30–15:00 (day watch 6, ruled by จันทร์ Moon: your เดช planet, ราชาฤกษ์); Western 08:27–09:24 (hour of Sun); Japanese the morning, before noon (先勝: “the early one wins”); Zi Wei 15:00–17:00 (甲申 hour: 廉貞 化祿, hour palace 命宮)
-- 2026-12-18 Fri | Avoid (0 for, 1 against) | Chinese Fair, Thai Avoid, Western Fair, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂)); Thai 09:00–09:50 (day watch 3, ruled by จันทร์ Moon: your เดช planet, ราชาฤกษ์); Western 10:21–11:17 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引); Zi Wei 11:00–13:00 (甲午 hour: 廉貞 化祿)
+- 2026-12-18 Fri | Avoid (0 for, 1 against) | Chinese Fair, Thai Avoid, Western Fair, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂)); Thai 09:00–09:50 (day watch 3, ruled by จันทร์ Moon: your เดช planet, ราชาฤกษ์); Western 10:21–11:17 (hour of Jupiter); Japanese morning or evening; avoid 11:00–13:00 (友引); Zi Wei 11:00–13:00 (甲午 hour: 廉貞 化祿)
 - 2026-12-19 Sat | Excellent (2 for, 0 against) | Chinese Fair, Thai Fair, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Fair, Zi Wei Fair, Indian Good | Thai 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your มนตรี planet); Western 07:31–08:28 (hour of Jupiter); Japanese the afternoon, from 14:00 (先負: “haste loses”); Zi Wei 07:00–09:00 (甲辰 hour: 廉貞 化祿); Indian 11:52–12:37, taking in Abhijit muhurta, clear of Rahu Kalam 09:25–10:50
 - 2026-12-20 Sun | Avoid (1 for, 4 against) | Chinese Avoid, Thai Avoid, Western Good, Japanese Fair, Korean Fair, Numerology Fair, Feng shui Avoid, Zi Wei Fair, Indian Avoid | Thai 10:30–12:00 (day watch 4, ruled by จันทร์ Moon: your เดช planet, มหัทธโนฤกษ์); Western 11:18–12:15 (hour of Jupiter); Zi Wei 11:00–13:00 (戊午 hour: 貪狼 化祿)
 - 2026-12-21 Mon | Fair (3 for, 3 against) | Chinese Avoid, Thai Avoid, Western Good, Japanese Avoid, Korean Good, Numerology Good, Feng shui Fair, Zi Wei Fair, Indian Fair | Chinese 19:00–21:00 (甲戌 hour: Yellow Path hour (金匮)); Thai 07:30–09:00 (day watch 2, ruled by เสาร์ Saturn: มหัทธโนฤกษ์); Western 08:29–09:26 (hour of Jupiter); Japanese any time of day (大安 is good all day); Zi Wei 07:00–09:00 (戊辰 hour: 貪狼 化祿, hour palace 命宮)

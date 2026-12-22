@@ -98,3 +98,5 @@
 .gd-day-note { display: block; margin: 0.3rem 0; overflow-wrap: anywhere; }
 /* On a phone, big buttons under each other are all the full width, never a short one over a long one. */
 @media (max-width: 520px) { .gd-ics-row .btn { width: 100%; } }
+/* Parents' birth animals under the wedding customs (J82). */
+.gd-animals { display: grid; grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr)); gap: 0.4rem; margin: 0.4rem 0; }

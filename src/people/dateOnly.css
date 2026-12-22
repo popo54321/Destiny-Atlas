@@ -1,3 +1,5 @@
 /* What a reading rests on when only the birth date was given (ROADMAP J76). */
 .date-only { margin: 0.8rem 0; display: grid; justify-items: start; gap: 0.5rem; padding: 0.7rem 0.9rem; border-left: 4px solid var(--gold); border-radius: 12px; background: var(--moo-gold-soft); overflow-wrap: anywhere; }
 .date-only p { margin: 0; }
+.date-only-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; width: 100%; }
+.date-only-two > button { width: 100%; }

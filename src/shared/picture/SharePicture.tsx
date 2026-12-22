@@ -17,6 +17,8 @@ interface Props {
   titled?: (names: string[]) => string
   /** The file's name, without a person in it. */
   name: string
+  /** What the button says, where a page has another picture to share or the button should say which it is. */
+  label?: string
 }
 
 function Panel({ card, people = [], titled, name }: Props) {
@@ -65,7 +67,7 @@ export function SharePicture(props: Props) {
     <>
       <p className="pic-open">
         <button type="button" className="btn secondary" onClick={() => setOpen(true)}>
-          🖼️ {w.open}
+          🖼️ {props.label ?? w.open}
         </button>
       </p>
       <Sheet open={open} onClose={() => setOpen(false)} title={w.title} done={w.done}>

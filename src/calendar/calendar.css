@@ -88,3 +88,8 @@ tr.jie td:first-child { font-weight: 600; color: var(--accent); }
 .cal-reset-note { margin: 0 0 0.6rem; color: var(--wood); }
 .cal-reset-note:empty { margin: 0; }
 .month-step { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.6rem; }
+
+/* The Chinese day page (J82): folds for the whole list and the chart, and the directions as a short list. */
+.day-all { margin: 0.3rem 0 0.6rem; }
+.day-all summary { cursor: pointer; color: var(--accent); font-size: 0.9em; }
+.day-ways { margin: 0.2rem 0; padding-left: 1.2rem; }

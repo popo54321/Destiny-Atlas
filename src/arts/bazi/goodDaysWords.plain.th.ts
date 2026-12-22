@@ -39,6 +39,8 @@ export const BAZI_GD_PLAIN_TH: BaziGdWords = {
     if (f.wedding?.yearBreak) warnings.push(withTerm('วันนี้ขัดกับปีนี้ หลายบ้านเลี่ยงงานแต่งในวันแบบนี้', '歲破'))
     if (f.wedding?.eve) warnings.push(f.wedding.eve === '四離' ? withTerm('พรุ่งนี้เป็นวันที่กลางวันกับกลางคืนยาวเท่ากัน หรือเป็นวันที่กลางวันยาวสุดหรือสั้นสุดของปี ธรรมเนียมเลี่ยงงานแต่งในวันก่อนหน้า', '四離') : withTerm('พรุ่งนี้เริ่มฤดูใหม่ ธรรมเนียมเลี่ยงงานแต่งในวันก่อนหน้า', '四絕'))
     if (f.wedding?.sanNiang) warnings.push(withTerm(`วันที่ ${f.wedding.sanNiang} ของเดือนจีน บางบ้านไม่จัดงานแต่งวันนี้`, '三娘煞'))
+    if (f.wedding?.home) warnings.push(withTerm('ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้', f.wedding.home))
+    if (f.wedding?.mansion) warnings.push(withTerm('ดาวประจำวันนี้ในปฏิทินเก่าไม่ใช่ดาวสำหรับงานแต่ง', `二十八宿 ${f.star}`))
     if (f.suits.length) reasons.push(withTerm(`ปฏิทินจีนว่าวันนี้เหมาะกับ${acts(f.suits)}`, `宜 ${f.suits.join(' ')}`))
     if (f.avoid.length) warnings.push(withTerm(`ปฏิทินจีนให้เลี่ยง${acts(f.avoid)}วันนี้`, `忌 ${f.avoid.join(' ')}`))
     if (f.yellow) reasons.push(withTerm('วันดีตามปฏิทินจีน', godTerm(true, f.god)))
@@ -50,8 +52,9 @@ export const BAZI_GD_PLAIN_TH: BaziGdWords = {
     if (f.mansion) reasons.push(withTerm('กลุ่มดาวประจำวันนี้เป็นกลุ่มดี', `二十八宿 ${f.mansion}`))
     const p = f.person
     if (p) {
+      if (p.clashYear === 'animal') warnings.unshift(withTerm('วันนี้ขัดกับปีเกิดของคุณ เรื่องใหญ่เก็บไว้วันอื่นดีกว่า', `ชงกิ่งปี ${p.year}`))
+      else if (p.clashYear) warnings.unshift(withTerm('วันนี้ขัดกับปีเกิดของคุณแรงกว่าปกติ เรื่องสำคัญให้เลือกวันอื่น', `${p.clashYear === 'same' ? '天比地沖' : '天剋地沖'} ${p.yearPillar}`))
       if (p.clashDay) warnings.push(withTerm('วันนี้ขัดกับวันเกิดของคุณ ทำอะไรให้ระวังหน่อย', `ชงกิ่งวัน ${p.day} (破日 ของคุณ)`))
-      if (p.clashYear) warnings.push(withTerm('วันนี้ขัดกับปีเกิดของคุณ (ปีนักษัตรของคุณ)', `ชงกิ่งปี ${p.year}`))
       const note = (n: (typeof p.notes)[number]) =>
         n.kind === 'el'
           ? withTerm(`ธาตุ${EL[n.el]}ของวัน${n.good ? 'ช่วยคุณ' : 'ไม่ค่อยดีกับคุณ'}`, n.what === 'stem' ? 'ก้านฟ้าของวัน' : 'กิ่งดินของวัน')

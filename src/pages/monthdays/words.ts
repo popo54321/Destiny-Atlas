@@ -27,6 +27,7 @@ const EN: MonthdaysWords = {
     lokawinat: { name: 'วันโลกาวินาศ', what: 'Avoid most of all' },
   },
   clash: 'Some dates are in both a lucky and an unlucky row. Some websites call them good days, but many books say to avoid them, so the list above leaves them out.',
+  wholeYear: 'The whole year, with a picture to share',
   noDates: 'none',
 }
 

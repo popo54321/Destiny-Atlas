@@ -5,8 +5,8 @@ import { DEFAULT_FORM } from '../../chart/formState.ts'
 import { chartFor } from '../../people/personChart.ts'
 import { nextMayaDay, mayaDay, sameMayaDay, EIGHT_BATZ } from './tzolkin.ts'
 import { DAY_SIGNS, TZOLKIN_SOURCES } from './tzolkinText.ts'
-import { monthNumber, sevenGrid, sevenLines, sevenOf, yearNumber } from './sevenNumbers.ts'
-import { PLACES, SEVEN_SOURCES } from './sevenText.ts'
+import { monthNumber, nineRows, sevenGrid, sevenLines, sevenOf, yearNumber } from './sevenNumbers.ts'
+import { LATE_PLACES, PLACES, SEVEN_SOURCES, SUMS } from './sevenText.ts'
 
 const d = (year: number, month: number, day: number) => ({ year, month, day })
 const n = (s: string) => [...s].map(Number)
@@ -49,6 +49,22 @@ describe('เลข ๗ ตัว', () => {
     // The animal changes with ขึ้น 1 ค่ำ เดือน 5, 11 April in 1994, and not at Songkran.
     expect(at('1994-04-10').animal).toBe(10)
     expect(at('1994-04-11').animal).toBe(11)
+  })
+  it('sets all nine rows as the published example does (J79)', () => {
+    // 26 February 2520, 22:49: Saturday, month 4, มะโรง (7dara, "เลข 7 ตัว 9 ฐาน").
+    const me = sevenOf(chartFor({ ...DEFAULT_FORM, date: '1977-02-26', time: '22:49', timeUnknown: false }).chart!)
+    expect(nineRows(me.grid)).toEqual([n('7123456'), n('4567123'), n('5671234'), [16, 12, 15, 11, 7, 10, 13], n('2514736'), n('4321765'), n('1642753'), n('2753164'), n('5724613')])
+  })
+  it('has each number once in rows 8 and 9, and words for every total, for every birth', () => {
+    for (let w = 1; w <= 7; w++)
+      for (let m = 1; m <= 7; m++)
+        for (let a = 1; a <= 7; a++) {
+          const rows = nineRows(sevenGrid(w, m, a))
+          for (const i of [7, 8]) expect([...rows[i]].sort()).toEqual([1, 2, 3, 4, 5, 6, 7])
+          for (const s of rows[3]) expect(SUMS[s], String(s)).toBeTruthy()
+        }
+    expect(Object.entries(SUMS).filter(([, s]) => s.care).map(([k]) => Number(k))).toEqual([3, 7, 8, 10, 12, 20])
+    for (const x of [...Object.values(SUMS).map((s) => s.says.th), ...Object.values(LATE_PLACES).flat().map((p) => p.area.th)]) expect(x).not.toMatch(/[A-Za-z,—]|ตาย|เจ็บ|ป่วย|คดี|อุบัติเหตุ/)
   })
   it('has 21 places in both languages, four of them asking for care', () => {
     const all = Object.values(PLACES).flat()

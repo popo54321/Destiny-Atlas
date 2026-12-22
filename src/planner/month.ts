@@ -4,7 +4,8 @@
 // - the kind of day: the day officer (建除), as the Calendar's own plain word, with a tip from what the
 //   officer suits and what it rules out (the same lists the Korean almanac uses, 12직);
 // - what the day brings you: the day stem's Ten God against your Day Master (十神), as one word;
-// - how it sits with you: the Bazi day verdict (flow.ts), the same green and red the Calendar uses;
+// - how it sits with you: the Bazi day verdict, the same green and red the Calendar uses (personDay in
+//   arts/bazi/dayPage.ts: a day that clashes with the birth year or birth day is never a good one, J82);
 // - a clash or a friendly link with your birth year or birth day branch (六冲, 六合, 三合);
 // - a good direction: the almanac's joy god direction (喜神);
 // - colours to wear: the Chinese day colours for you (src/arts/bazi/lucky.ts).
@@ -13,7 +14,8 @@ import { getCalendar, type CalendarDay } from '../core/almanac/index.ts'
 import { almanacFor } from '../core/almanac/almanac.ts'
 import type { TenGod } from '../core/ganzhi/index.ts'
 import type { GdPerson } from '../calendar/gooddays/person.ts'
-import { meetPillar, type Verdict } from '../arts/bazi/flow.ts'
+import type { Verdict } from '../arts/bazi/flow.ts'
+import { personDay } from '../arts/bazi/dayPage.ts'
 import { baziDay } from '../arts/bazi/lucky.ts'
 import type { Swatch } from '../lucky/lucky.ts'
 
@@ -68,7 +70,7 @@ function linksOf(rels: { type: string; with: string[] }[]): PlanLink[] {
 /** One day for the person. */
 export function planDay(d: CalendarDay, person: GdPerson): PlanDay {
   const [year, month, day] = d.date.split('-').map(Number)
-  const f = meetPillar(d.day.stem, d.day.branch, person.pillars, person.strength)
+  const { flow: f, verdict } = personDay(d.day, person)
   const a = almanacFor(year, month, day)
   const colours = baziDay({ year, month, day }, 0, person)?.rows[0]?.colours ?? []
   return {
@@ -77,7 +79,7 @@ export function planDay(d: CalendarDay, person: GdPerson): PlanDay {
     weekday: WEEK.indexOf(d.weekday),
     officer: d.officer,
     god: f.stemTenGod,
-    verdict: f.verdict,
+    verdict,
     links: linksOf(f.relations),
     direction: a.directions.joy,
     colours,

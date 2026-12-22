@@ -12,6 +12,71 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Thai readings made to share',
+      notes: [
+        'Thai seven numbers now has all nine rows, with what each box and total means.',
+        'New: the Thai life graph. See which parts of life are strong, which need care, and what this year is about. No birth time needed.',
+        'Thai colours of the day show everyone’s colours beside yours, and say when a colour is lucky today but not for you. They name more shades too, such as gold, navy and black.',
+        'The Thai year’s lucky and unlucky weekdays are on one card, with their dates.',
+        'All four can be shared as a picture. Your name and birthday stay off it unless you tick them.',
+      ],
+    },
+    th: {
+      title: 'ดวงไทยแบบแชร์ง่าย',
+      notes: [
+        'เลข 7 ตัวมีครบทั้ง 9 แถวแล้ว พร้อมความหมายของแต่ละช่องและผลรวม',
+        'เพิ่มกราฟชีวิต ดูว่าเรื่องไหนเด่น เรื่องไหนต้องดูแล และปีนี้เป็นปีของเรื่องอะไร ไม่ต้องรู้เวลาเกิด',
+        'สีมงคลแบบไทยประจำวันวางสีของทุกคนคู่กับสีของคุณ และบอกด้วยว่าสีไหนดีวันนี้แต่ไม่ถูกโฉลกกับคุณ มีชื่อสีเพิ่มด้วย เช่น ทอง กรมท่า ดำ',
+        'วันธงชัยและวันโลกาวินาศของปีอยู่ในหน้าเดียว พร้อมช่วงวันที่ที่ใช้ได้',
+        'ทั้งสี่อย่างแชร์เป็นรูปได้ ชื่อและวันเกิดจะไม่อยู่ในรูป ถ้าไม่ได้ติ๊กไว้',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Korean astrology: your day, and when',
+      notes: [
+        'With Korean astrology chosen, Home and Today say what the day is about for you, what it suits, and why. Tomorrow and the week have it too.',
+        'Your Korean reading has a new part: the years and months in the next ten when love, money, work and study tend to come up, with something to try in each. They are times to try things, not promises.',
+        'In Together, the Korean card names good years for a couple to plan something, when the two of you share any.',
+        'The money, work and love lines on a Korean day now go by your own chart, so some of them have changed.',
+      ],
+    },
+    th: {
+      title: 'ดวงเกาหลีบอกดวงรายวัน และปีที่แต่ละเรื่องจะเด่น',
+      notes: [
+        'ถ้าเลือกดูดวงเกาหลี หน้าแรกและหน้าวันนี้จะบอกว่าวันนั้นเด่นเรื่องอะไรสำหรับคุณ เหมาะจะทำอะไร และเพราะอะไร ดูของพรุ่งนี้และทั้ง 7 วันได้ด้วย',
+        'ดวงเกาหลีแบบเต็มมีส่วนใหม่ บอกปีและเดือนในสิบปีข้างหน้าที่ความรัก เงิน งาน และการเรียนมักเด่นขึ้นมา พร้อมสิ่งที่น่าลองทำ แต่ไม่ได้รับรองว่าจะเกิดขึ้น',
+        'หน้าดวงคู่ การ์ดเกาหลีบอกปีที่เหมาะจะวางแผนอะไรด้วยกัน ถ้ามีปีที่ตรงกัน',
+        'เรื่องเงิน งาน และความรักของแต่ละวันแบบเกาหลี ตอนนี้ดูจากดวงของคุณเอง บางวันจึงเปลี่ยนไปจากเดิม',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
+      title: 'Chinese good days that go by your birth animal, and a full calendar page',
+      notes: [
+        'A day that clashes with the animal year you were born in is no longer called good on Chinese Good days, and the strongest clashes are marked “Needs care”. Some days and best times change.',
+        'For weddings, the app now asks whether the old almanac’s star of the day is one for marrying, so there are fewer good days. Under the wedding customs you can check your parents’ animals and see the months some families choose by the bride’s.',
+        'The Chinese calendar page now shows whose birth years a day clashes with, the hours in three grades, which way to face for money and love, the next season marker and what the Thai calendar says of the day.',
+        'Not sure of your birth time? Your Bazi reading now tells you what stays the same at any hour, and lets you try one as a guess. If you were born close to a change of hour, day or month, you can compare the two charts.',
+      ],
+    },
+    th: {
+      title: 'หาฤกษ์จีนดูตามปีเกิดของคุณ และปฏิทินจีนแบบเต็มวัน',
+      notes: [
+        'วันที่ชงกับปีเกิดของคุณจะไม่ขึ้นว่าเป็นวันดีในฤกษ์จีนแล้ว ถ้าชงแรงจะขึ้นว่าต้องระวัง บางวันและเวลาที่ดีที่สุดจึงเปลี่ยน',
+        'งานแต่งดูด้วยว่าดาวประจำวันในปฏิทินเก่าเหมาะกับงานแต่งไหม วันดีจึงน้อยลง ในส่วนธรรมเนียมแต่งงานเช็กปีเกิดของพ่อแม่ได้ และดูเดือนที่บางครอบครัวเลือกตามปีเกิดของเจ้าสาวได้',
+        'หน้าปฏิทินจีนบอกว่าวันไหนไม่เหมาะกับคนเกิดปีไหน แบ่งยามเป็นดี กลางๆ และควรเลี่ยง บอกทิศที่ควรหันหน้าเรื่องเงินและความรัก วันเปลี่ยนช่วงฤดูครั้งหน้า และปฏิทินไทยว่าวันนั้นเป็นอย่างไร',
+        'ถ้าไม่แน่ใจเวลาเกิด หน้าดวงจีนบอกว่าเรื่องไหนเหมือนกันไม่ว่าเกิดกี่โมง และลองเลือกช่วงเวลาที่เดาไว้ได้ ถ้าเกิดใกล้ช่วงเปลี่ยนยาม เปลี่ยนวัน หรือเปลี่ยนเดือน ก็เทียบดวงสองแบบได้',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Seven more short readings from around the world',
       notes: [
         'Short readings has your animal in the Turkic year, which begins in spring, and your nature by the day of the week you were born, as the Akan of Ghana tell it.',

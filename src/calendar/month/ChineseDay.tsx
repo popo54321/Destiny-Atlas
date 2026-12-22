@@ -1,12 +1,30 @@
 // The Chinese almanac's words for the person on one day (ROADMAP J15's day cell), shown in the
-// Calendar's day panel when Bazi is in the choice of what to see (J19).
+// Calendar's day panel when Bazi is in the choice of what to see (J19), with the day's full page folded under them (J82).
 import { pick, tr, useLang } from '../../i18n/lang.ts'
 import { officerTone, officerWord } from '../plainDay.ts'
 import { directionWord } from '../../core/almanac/almanac.ts'
 import { PLAIN_LUCK } from '../../arts/bazi/plainLuck.ts'
-import type { PlanDay } from '../../planner/month.ts'
+import { DayDetail } from '../../arts/bazi/DayPage.tsx'
+import { DAY_PAGE_WORDS } from '../../arts/bazi/dayPageWords.ts'
+import { getCalendar } from '../../core/almanac/index.ts'
+import { parseChart } from '../../core/ganzhi/index.ts'
+import { usePerson } from '../../people/usePerson.ts'
+import { deviceOffset, type PlanDay } from '../../planner/month.ts'
+import { Fold } from '../../shared/answer/Fold.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { MONTH_GRID_WORDS } from './words.ts'
+
+/** Everything a Thai-Chinese tear-off calendar prints for the day, drawn only when the fold is opened. */
+function FullDay({ iso }: { iso: string }) {
+  const [lang] = useLang()
+  const me = usePerson()?.views
+  const [year, month] = iso.split('-').map(Number)
+  const utcOffset = deviceOffset(year, month)
+  const d = getCalendar(year, { utcOffset, month }).find((x) => x.date === iso)
+  if (!d) return null
+  const chart = me && parseChart(Object.fromEntries(me.pillars.map((p) => [p.key, `${p.stem}${p.branch}`])))
+  return <DayDetail d={d} chart={chart} personal={me && { pillars: me.pillars, strength: me.strength }} lang={lang} utcOffset={utcOffset} title={false} />
+}
 
 /** The Chinese almanac's words for the person on the day (J15's day cell, now in the panel). */
 export default function ChineseDay({ d }: { d: PlanDay }) {
@@ -44,6 +62,9 @@ export default function ChineseDay({ d }: { d: PlanDay }) {
         {d.officer} · {d.pillar}
         {d.terms.length > 0 && ` · ${d.terms.join(' ')}`}
       </p>
+      <Fold title={pick(DAY_PAGE_WORDS, lang).full}>
+        <FullDay iso={d.iso} />
+      </Fold>
     </section>
   )
 }

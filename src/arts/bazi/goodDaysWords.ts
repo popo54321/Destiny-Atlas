@@ -6,6 +6,7 @@
 import { enActivity } from '../../core/almanac/almanac.ts'
 import { BRANCH_INFO, type Branch, type Element, type Stem, type PillarName } from '../../core/ganzhi/index.ts'
 import type { WeddingWarnings } from './dayTaboos.ts'
+import type { YearClash } from './yearClash.ts'
 import type { Role } from '../../calendar/purposes.ts'
 
 /** The Chinese almanac's verdict on a day, as facts, so each language can word it. */
@@ -25,11 +26,15 @@ export interface ChineseDayFacts {
   officerGood: boolean | null
   /** The lucky mansion, when the day has one. */
   mansion: string | null
+  /** The day's mansion, lucky or not. */
+  star: string
   person?: {
     day: Branch
     year: Branch
     clashDay: boolean
-    clashYear: boolean
+    /** The day against the birth year: the animals alone, or the stems too, which rules the day out. */
+    clashYear: YearClash | null
+    yearPillar: string
     verdict: 'favourable' | 'challenging' | 'mixed'
     notes: ({ kind: 'el'; what: 'stem' | 'branch'; el: Element; good: boolean } | { kind: 'clash'; with: PillarName[]; zh: string })[]
     harmony: { zh: string; detail: string }[]

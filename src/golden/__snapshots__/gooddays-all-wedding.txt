@@ -1,14 +1,15 @@
 
 ==================== en, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -0.8 (agree 1, against 2)
-  together: avoid -0.83, 1/5 agree [chinese 0×2, japanese -2×2, korean 1, thaiIndian 0×2, western -0.33] firm: ninestar
-  [bazi] Fair -1.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding)
+2027-01-01 wd5: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -0.67×2, japanese -2×2, korean 1, thaiIndian 0×2, western -0.33] firm: bazi, ninestar
+  [bazi] Avoid -99 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 庚辰.
     + Almanac says suitable for Wedding.
     + Officer 定 Stable is a good officer.
+    ! The day 庚辰 clashes your birth year 甲戌, stem and branch (天剋地沖).
+    ! The old almanac's star of the day (鬼) isn't one for weddings.
     ! Black Path day (天牢).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
   [thai] Fair 1.5 best 12:00–13:30 (day watch 5, ruled by พฤหัสบดี Jupiter: your มนตรี planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
@@ -52,7 +53,7 @@
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
 2027-01-02 wd6: Fair score 20 (agree 3, against 1)
   together: split 0, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 1, thaiIndian -1×2, western 0.33] firm: thai
-  [bazi] Fair 2.8 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Wedding); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Wedding); 19:00–21:00 (戊戌 hour: Yellow Path hour (金匮), suits Wedding)
+  [bazi] Fair 2.8 best 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Wedding); 19:00–21:00 (戊戌 hour: Yellow Path hour (金匮), suits Wedding); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
     + Day pillar 辛巳.
     + Almanac says suitable for Wedding.
     + Officer 执 Initiate is a good officer.
@@ -107,6 +108,7 @@
     + The day's Ten Gods bring Influence, which helps this purpose.
     ! Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.
     ! The almanac allows only Ancestor offerings, Ritual bathing, Demolishing a house, Pulling down walls today and nothing else (餘事勿取).
+    ! The old almanac's star of the day (星) isn't one for weddings.
     ! Almanac says avoid Wedding.
   [thai] Avoid -99
     + ดิถีเรียงหมอน: a traditional wedding day.
@@ -189,12 +191,13 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-05 wd2: Fair score 9.9 (agree 1, against 2)
   together: mixed -0.13, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -0.5×2, western -0.33]
-  [bazi] Good 6.5 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命), suits Wedding); 07:00–09:00 (戊辰 hour: Yellow Path hour (金匮), suits Wedding); 13:00–15:00 (辛未 hour: Yellow Path hour (玉堂), suits Wedding)
+  [bazi] Good 4.5 best 19:00–21:00 (甲戌 hour: Yellow Path hour (司命), suits Wedding); 13:00–15:00 (辛未 hour: Yellow Path hour (玉堂), suits Wedding)
     + Day pillar 甲申.
     + Almanac says suitable for Wedding.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
     + The day's Ten Gods bring Wealth, which helps this purpose.
+    ! The old almanac's star of the day (翼) isn't one for weddings.
   [thai] Fair 1.5 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + Today the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
@@ -320,12 +323,13 @@
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
 2027-01-08 wd5: Good score 30.3 (agree 3, against 2)
   together: good 0.28, 2/5 agree [chinese -0.33×2, japanese 0×2, korean 1, thaiIndian 1×2, western -0.67] firm: bazi
-  [bazi] Avoid -99 best 07:00–09:00 (甲辰 hour: Yellow Path hour (司命), suits Wedding); 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Wedding); 19:00–21:00 (庚戌 hour: Yellow Path hour (金匮), suits Wedding)
+  [bazi] Avoid -99 best 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Wedding); 19:00–21:00 (庚戌 hour: Yellow Path hour (金匮), suits Wedding)
     + Day pillar 丁亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
     + Good for you: Branch Water is favourable.
     + The day's Ten Gods bring Influence, which helps this purpose.
+    ! The old almanac's star of the day (亢) isn't one for weddings.
     ! Almanac says avoid Wedding.
   [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
@@ -366,6 +370,8 @@
   [bazi] Avoid -99 best 15:00–17:00 (庚申 hour: Yellow Path hour (青龙), suits Wedding); 17:00–19:00 (辛酉 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 戊子.
     ! The day clashes with the year (歲破), which many families avoid for a wedding.
+    ! A day old books keep free of weddings and long trips home (歸忌).
+    ! The old almanac's star of the day (氐) isn't one for weddings.
     ! Almanac says avoid Wedding.
     ! Black Path day (天刑).
     ! Officer 闭 Close is unfavourable for new starts.
@@ -413,6 +419,7 @@
     + Lucky mansion 房.
     ! The almanac allows only Ancestor offerings, Cleansing rites, Building animal pens, Training animals, Acupuncture today and nothing else (餘事勿取).
     ! Lunar day 3, a San Niang day (三娘煞): some families avoid it for weddings.
+    ! A day old books keep free of weddings and long trips home (往亡).
     ! Almanac says avoid Wedding.
     ! Black Path day (朱雀).
     ! The day branch 丑 clashes your day branch 未 (your own 破日).
@@ -451,11 +458,12 @@
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
 2027-01-11 wd1: Avoid score -0.5 (agree 3, against 3)
   together: avoid -0.48, 2/5 agree [chinese 0.33×2, japanese -1×2, korean 0, thaiIndian -1.5×2, western 1] firm: thai, thai
-  [bazi] Fair 2.5 best 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂), suits Wedding); 07:00–09:00 (庚辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (天德), suits Wedding)
+  [bazi] Fair 0.5 best 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (天德), suits Wedding); 19:00–21:00 (丙戌 hour: Yellow Path hour (司命), suits Wedding)
     + Day pillar 庚寅.
     + Yellow Path day (金匮).
     + Officer 除 Remove is a good officer.
     + The day's Ten Gods bring Wealth, which helps this purpose.
+    ! The old almanac's star of the day (心) isn't one for weddings.
   [thai] Avoid -99 best 13:30–15:00 (day watch 6, ruled by ศุกร์ Venus: your บริวาร planet, เทวีฤกษ์)
     + Monday is your เดช day (Power).
     + From 13:17 the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose.
@@ -542,12 +550,12 @@
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
 2027-01-13 wd3: Avoid score -1.1 (agree 1, against 6)
   together: avoid -1.14, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -1×2, western 0.67] firm: ninestar, ziwei
-  [bazi] Avoid -4.2 best 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙), suits Wedding); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂), suits Wedding); 17:00–19:00 (己酉 hour: Yellow Path hour (天德), suits Wedding)
+  [bazi] Avoid -4.2 best 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂), suits Wedding); 17:00–19:00 (己酉 hour: Yellow Path hour (天德), suits Wedding)
     + Day pillar 壬辰.
     + Lucky mansion 箕.
+    ! The day branch 辰 clashes your year branch 戌 (your animal).
     ! The almanac allows only Cleansing rites, Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
   [thai] Avoid -2
     + Lucky lunar day: ดิถีราชาโชค.
     + From 16:31 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
@@ -590,7 +598,7 @@
     ! The Moon is in Purva Bhadrapada, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
 2027-01-14 wd4: Good score 30.2 (agree 3, against 2)
   together: good 0.17, 3/5 agree [chinese 0.33×2, japanese -1×2, korean 2, thaiIndian 0×2, western 0.33]
-  [bazi] Good 7.5 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮), suits Wedding); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命), suits Wedding); 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), suits Wedding)
+  [bazi] Good 7.5 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮), suits Wedding); 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), suits Wedding); 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 癸巳.
     + Almanac says suitable for Wedding.
     + Yellow Path day (玉堂).
@@ -635,15 +643,16 @@
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! Sankranti (the Sun changes sign today): avoided for muhurta.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
-2027-01-15 wd5: Good score 30.3 (agree 4, against 2)
-  together: good 0.33, 2/5 agree [chinese 0.67×2, japanese 0×2, korean 0, thaiIndian 0×2, western 0.33] firm: thai
-  [bazi] Good 4 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), suits Wedding); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), suits Wedding); 11:00–13:00 (庚午 hour: Yellow Path hour (司命), suits Wedding)
+2027-01-15 wd5: Good score 30.2 (agree 3, against 2)
+  together: good 0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian 0×2, western 0.33] firm: thai
+  [bazi] Fair 2 best 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), suits Wedding); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), suits Wedding); 11:00–13:00 (庚午 hour: Yellow Path hour (司命), suits Wedding)
     + Day pillar 甲午.
     + Almanac says suitable for Wedding.
     + Officer 执 Initiate is a good officer.
     + 六合 with your day pillar (午–未 combine (Fire/Earth)).
     + 三会 with your day pillar (Completes 巳午未 Fire frame).
     + The day's Ten Gods bring Wealth and Influence, which helps this purpose.
+    ! The old almanac's star of the day (牛) isn't one for weddings.
     ! Black Path day (天牢).
   [thai] Avoid -99 best 12:00–13:30 (day watch 5, ruled by พฤหัสบดี Jupiter: your มนตรี planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
@@ -724,15 +733,16 @@
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (12th from your Moon).
-2027-01-17 wd0: Fair score 19.8 (agree 2, against 2)
-  together: split -0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 1.33] firm: thai
-  [bazi] Good 5.3 best 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂), suits Wedding)
+2027-01-17 wd0: Avoid score -0.6 (agree 1, against 2)
+  together: avoid -0.56, 1/5 agree [chinese 0×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 1.33] firm: thai
+  [bazi] Fair 3.3 best 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂), suits Wedding); 19:00–21:00 (戊戌 hour: Yellow Path hour (司命), suits Wedding)
     + Day pillar 丙申.
     + Almanac says suitable for Wedding.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
     + 天干合 with your day pillar (丙–辛 combine (Water)).
     + The day's Ten Gods bring Influence, which helps this purpose.
+    ! The old almanac's star of the day (虚) isn't one for weddings.
     ! Weak for your chart: Stem Fire is unfavourable, Branch Metal is unfavourable.
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, มหัทธโนฤกษ์)
     + ดิถีเรียงหมอน: a traditional wedding day.
@@ -855,7 +865,7 @@
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
 2027-01-20 wd3: Fair score 19.9 (agree 4, against 3)
   together: split -0.08, 3/5 agree [chinese -1×2, japanese -1×2, korean 1, thaiIndian 1×2, western 0.33] firm: bazi, ziwei
-  [bazi] Avoid -99 best 19:00–21:00 (甲戌 hour: Yellow Path hour (金匮), suits Wedding); 07:00–09:00 (戊辰 hour: Yellow Path hour (司命), suits Wedding); 11:00–13:00 (庚午 hour: Yellow Path hour (青龙), suits Wedding)
+  [bazi] Avoid -99 best 19:00–21:00 (甲戌 hour: Yellow Path hour (金匮), suits Wedding); 11:00–13:00 (庚午 hour: Yellow Path hour (青龙), suits Wedding); 13:00–15:00 (辛未 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 己亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
@@ -903,6 +913,7 @@
   [bazi] Avoid -99 best 15:00–17:00 (甲申 hour: Yellow Path hour (青龙), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 庚子.
     ! The day clashes with the year (歲破), which many families avoid for a wedding.
+    ! A day old books keep free of weddings and long trips home (歸忌).
     ! Almanac says avoid Wedding.
     ! Black Path day (天刑).
     ! Officer 闭 Close is unfavourable for new starts.
@@ -949,6 +960,7 @@
     + Day pillar 辛丑.
     + Lucky mansion 娄.
     ! The almanac allows only Ancestor offerings, Training animals, Building animal pens, Meeting friends and family, Cleansing rites today and nothing else (餘事勿取).
+    ! A day old books keep free of weddings and long trips home (往亡).
     ! Almanac says avoid Wedding.
     ! Black Path day (朱雀).
     ! The day branch 丑 clashes your day branch 未 (your own 破日).
@@ -994,7 +1006,7 @@
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
 2027-01-23 wd6: Avoid score -0.5 (agree 1, against 4)
   together: avoid -0.48, 2/5 agree [chinese 0×2, japanese -1×2, korean 0, thaiIndian -0.5×2, western -0.33] firm: ziwei
-  [bazi] Excellent 10.5 best 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (丁未 hour: Yellow Path hour (玉堂), suits Wedding)
+  [bazi] Excellent 10.5 best 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (丁未 hour: Yellow Path hour (玉堂), suits Wedding); 19:00–21:00 (庚戌 hour: Yellow Path hour (司命), suits Wedding)
     + Day pillar 壬寅.
     + Almanac says suitable for Wedding.
     + Yellow Path day (金匮).
@@ -1034,15 +1046,16 @@
     ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
-2027-01-24 wd0: Avoid score -1 (agree 1, against 4)
-  together: avoid -1, 2/5 agree [chinese 0.67×2, japanese -2×2, korean 0, thaiIndian -2×2, western -0.33] firm: thai, ninestar, vedic
-  [bazi] Excellent 8.8 best 11:00–13:00 (戊午 hour: Yellow Path hour (金匮), suits Wedding)
+2027-01-24 wd0: Avoid score -1.1 (agree 1, against 4)
+  together: avoid -1.1, 2/5 agree [chinese 0.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western -0.33] firm: thai, ninestar, vedic
+  [bazi] Good 6.8 best 11:00–13:00 (戊午 hour: Yellow Path hour (金匮), suits Wedding)
     + Day pillar 癸卯.
     + Almanac says suitable for Wedding.
     + Yellow Path day (天德).
     + Good for you: Stem Water is favourable, Branch Wood is favourable.
     + 半合 with your day pillar (卯未 half Wood frame).
     + The day's Ten Gods bring Wealth, which helps this purpose.
+    ! The old almanac's star of the day (昴) isn't one for weddings.
   [thai] Avoid -99
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
@@ -1077,16 +1090,16 @@
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
 2027-01-25 wd1: Avoid score -0.4 (agree 2, against 4)
-  together: avoid -0.39, 2/5 agree [chinese -0.67×2, japanese 1×2, korean 0, thaiIndian -1.5×2, western 0] firm: bazi, thai
-  [bazi] Avoid -99 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Wedding); 07:00–09:00 (戊辰 hour: Yellow Path hour (青龙), suits Wedding); 09:00–11:00 (己巳 hour: Yellow Path hour (明堂), suits Wedding)
+  together: avoid -0.39, 2/5 agree [chinese -0.67×2, japanese 1×2, korean 0, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai
+  [bazi] Avoid -99 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Wedding); 09:00–11:00 (己巳 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 甲辰.
     + Lucky mansion 毕.
     + The day's Ten Gods bring Wealth, which helps this purpose.
+    ! The day 甲辰 clashes your birth year 甲戌, stem and branch (天比地沖).
     ! The almanac allows only Road works today and nothing else (餘事勿取).
     ! Lunar day 18, a San Niang day (三娘煞): some families avoid it for weddings.
     ! Almanac says avoid Wedding.
     ! Black Path day (白虎).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by พฤหัสบดี Jupiter: your มนตรี planet, มหัทธโนฤกษ์)
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Monday is your เดช day (Power).
@@ -1127,7 +1140,7 @@
     ! Chandra Bala: weak Moon (4th from your Moon).
 2027-01-26 wd2: Good score 30.4 (agree 3, against 1)
   together: good 0.4, 2/5 agree [chinese 1×2, japanese 0×2, korean 2, thaiIndian -1×2, western 0] firm: thai
-  [bazi] Excellent 8 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙), suits Wedding); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂), suits Wedding); 07:00–09:00 (庚辰 hour: Yellow Path hour (司命), suits Wedding)
+  [bazi] Excellent 8 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙), suits Wedding); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂), suits Wedding); 19:00–21:00 (丙戌 hour: Yellow Path hour (金匮), suits Wedding)
     + Day pillar 乙巳.
     + Almanac says suitable for Wedding.
     + Yellow Path day (玉堂).
@@ -1174,11 +1187,11 @@
   [bazi] Avoid -99 best 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Wedding); 15:00–17:00 (丙申 hour: Yellow Path hour (青龙), suits Wedding); 17:00–19:00 (丁酉 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 丙午.
     + Officer 执 Initiate is a good officer.
-    + Lucky mansion 参.
     + 天干合 with your day pillar (丙–辛 combine (Water)).
     + 六合 with your day pillar (午–未 combine (Fire/Earth)).
     + 三会 with your day pillar (Completes 巳午未 Fire frame).
     + The day's Ten Gods bring Influence, which helps this purpose.
+    ! The old almanac's star of the day (参) isn't one for weddings.
     ! Almanac says avoid Wedding.
     ! Black Path day (天牢).
     ! Weak for your chart: Stem Fire is unfavourable, Branch Fire is unfavourable.
@@ -1261,11 +1274,12 @@
     ! Vishti (Bhadra) karana 00:00–17:22: no auspicious work in that time.
 2027-01-29 wd5: Avoid score -0.8 (agree 3, against 4)
   together: avoid -0.81, 2/5 agree [chinese 0×2, japanese -2×2, korean 0, thaiIndian -1×2, western 0.33] firm: bazi, ninestar
-  [bazi] Avoid -99 best 19:00–21:00 (壬戌 hour: Yellow Path hour (司命), suits Wedding); 07:00–09:00 (丙辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (丁巳 hour: Yellow Path hour (天德), suits Wedding)
+  [bazi] Avoid -99 best 19:00–21:00 (壬戌 hour: Yellow Path hour (司命), suits Wedding); 09:00–11:00 (丁巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (己未 hour: Yellow Path hour (玉堂), suits Wedding)
     + Day pillar 戊申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
     ! Lunar day 22, a San Niang day (三娘煞): some families avoid it for weddings.
+    ! The old almanac's star of the day (鬼) isn't one for weddings.
     ! Almanac says avoid Wedding.
     ! Weak for your chart: Stem Earth is unfavourable, Branch Metal is unfavourable.
   [thai] Avoid -2 best 12:00–13:30 (day watch 5, ruled by พฤหัสบดี Jupiter: your มนตรี planet, เทวีฤกษ์)
@@ -1357,10 +1371,11 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-31 wd0: Fair score 20 (agree 1, against 1)
   together: split 0, 1/5 agree [chinese 0×2, japanese 1×2, korean 0, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Fair 3.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
+  [bazi] Fair 1.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚戌.
     + Almanac says suitable for Wedding.
     + Yellow Path day (青龙).
+    ! The old almanac's star of the day (星) isn't one for weddings.
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
     + Today the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
@@ -1395,12 +1410,11 @@
 
 2027-01-26 Good 30.4
 2027-01-08 Good 30.3
-2027-01-15 Good 30.3
 2027-01-14 Good 30.2
+2027-01-15 Good 30.2
 2027-01-02 Fair 20
 2027-01-31 Fair 20
 2027-01-20 Fair 19.9
-2027-01-17 Fair 19.8
 2027-01-19 Fair 10.1
 2027-01-05 Fair 9.9
 2027-01-27 Fair 9.9
@@ -1409,14 +1423,15 @@
 
 ==================== en, daytime only false ====================
 
-2027-01-01 wd5: Avoid score -0.8 (agree 1, against 2)
-  together: avoid -0.83, 1/5 agree [chinese 0×2, japanese -2×2, korean 1, thaiIndian 0×2, western -0.33] firm: ninestar
-  [bazi] Fair -1.5 best 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), suits Wedding, Wood hour helps you); 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Wedding, Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding)
+2027-01-01 wd5: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -0.67×2, japanese -2×2, korean 1, thaiIndian 0×2, western -0.33] firm: bazi, ninestar
+  [bazi] Avoid -99 best 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), suits Wedding, Wood hour helps you); 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Wedding, Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding)
     + Day pillar 庚辰.
     + Almanac says suitable for Wedding.
     + Officer 定 Stable is a good officer.
+    ! The day 庚辰 clashes your birth year 甲戌, stem and branch (天剋地沖).
+    ! The old almanac's star of the day (鬼) isn't one for weddings.
     ! Black Path day (天牢).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
   [thai] Fair 1.5 best 12:00–13:30 (day watch 5, ruled by พฤหัสบดี Jupiter: your มนตรี planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
@@ -1460,7 +1475,7 @@
     ! The only good muhurta starts at 21:11, so most people would pick another day.
 2027-01-02 wd6: Fair score 20 (agree 3, against 1)
   together: split 0, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 1, thaiIndian -1×2, western 0.33] firm: thai
-  [bazi] Fair 2.8 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命), suits Wedding); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Wedding); 19:00–21:00 (戊戌 hour: Yellow Path hour (金匮), suits Wedding)
+  [bazi] Fair 2.8 best 13:00–15:00 (乙未 hour: Yellow Path hour (明堂), suits Wedding); 19:00–21:00 (戊戌 hour: Yellow Path hour (金匮), suits Wedding); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙))
     + Day pillar 辛巳.
     + Almanac says suitable for Wedding.
     + Officer 执 Initiate is a good officer.
@@ -1515,6 +1530,7 @@
     + The day's Ten Gods bring Influence, which helps this purpose.
     ! Month-breaking day (月破, officer 破): the almanac rules it out for all but clearing, demolition, medical treatment and a few rites.
     ! The almanac allows only Ancestor offerings, Ritual bathing, Demolishing a house, Pulling down walls today and nothing else (餘事勿取).
+    ! The old almanac's star of the day (星) isn't one for weddings.
     ! Almanac says avoid Wedding.
   [thai] Avoid -99
     + ดิถีเรียงหมอน: a traditional wedding day.
@@ -1596,12 +1612,13 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-05 wd2: Fair score 9.9 (agree 1, against 2)
   together: mixed -0.13, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -0.5×2, western -0.33]
-  [bazi] Good 6.5 best 23:00–24:00 (丙子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 19:00–21:00 (甲戌 hour: Yellow Path hour (司命), suits Wedding); 07:00–09:00 (戊辰 hour: Yellow Path hour (金匮), suits Wedding)
+  [bazi] Good 4.5 best 23:00–24:00 (丙子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 19:00–21:00 (甲戌 hour: Yellow Path hour (司命), suits Wedding); 13:00–15:00 (辛未 hour: Yellow Path hour (玉堂), suits Wedding)
     + Day pillar 甲申.
     + Almanac says suitable for Wedding.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
     + The day's Ten Gods bring Wealth, which helps this purpose.
+    ! The old almanac's star of the day (翼) isn't one for weddings.
   [thai] Fair 1.5 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + Today the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
@@ -1727,12 +1744,13 @@
     ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
 2027-01-08 wd5: Good score 30.3 (agree 3, against 2)
   together: good 0.28, 2/5 agree [chinese -0.33×2, japanese 0×2, korean 1, thaiIndian 1×2, western -0.67] firm: bazi
-  [bazi] Avoid -99 best 21:00–23:00 (辛亥 hour: Yellow Path hour (天德), suits Wedding, Water hour helps you); 23:00–24:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命), suits Wedding)
+  [bazi] Avoid -99 best 21:00–23:00 (辛亥 hour: Yellow Path hour (天德), suits Wedding, Water hour helps you); 23:00–24:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 11:00–13:00 (丙午 hour: Yellow Path hour (青龙), suits Wedding)
     + Day pillar 丁亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
     + Good for you: Branch Water is favourable.
     + The day's Ten Gods bring Influence, which helps this purpose.
+    ! The old almanac's star of the day (亢) isn't one for weddings.
     ! Almanac says avoid Wedding.
   [thai] Excellent 6
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
@@ -1773,6 +1791,8 @@
   [bazi] Avoid -99 best 05:00–07:00 (乙卯 hour: Yellow Path hour (玉堂), suits Wedding, Wood hour helps you); 00:00–01:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 15:00–17:00 (庚申 hour: Yellow Path hour (青龙), suits Wedding)
     + Day pillar 戊子.
     ! The day clashes with the year (歲破), which many families avoid for a wedding.
+    ! A day old books keep free of weddings and long trips home (歸忌).
+    ! The old almanac's star of the day (氐) isn't one for weddings.
     ! Almanac says avoid Wedding.
     ! Black Path day (天刑).
     ! Officer 闭 Close is unfavourable for new starts.
@@ -1820,6 +1840,7 @@
     + Lucky mansion 房.
     ! The almanac allows only Ancestor offerings, Cleansing rites, Building animal pens, Training animals, Acupuncture today and nothing else (餘事勿取).
     ! Lunar day 3, a San Niang day (三娘煞): some families avoid it for weddings.
+    ! A day old books keep free of weddings and long trips home (往亡).
     ! Almanac says avoid Wedding.
     ! Black Path day (朱雀).
     ! The day branch 丑 clashes your day branch 未 (your own 破日).
@@ -1858,11 +1879,12 @@
     ! Tara Bala: Janma (birth star), the star of your birth: sensitive, keep the day steady.
 2027-01-11 wd1: Avoid score -0.5 (agree 3, against 3)
   together: avoid -0.48, 2/5 agree [chinese 0.33×2, japanese -1×2, korean 0, thaiIndian -1.5×2, western 1] firm: thai, thai
-  [bazi] Fair 2.5 best 00:00–01:00 (丙子 hour: Yellow Path hour (青龙), suits Wedding, Water hour helps you); 23:00–24:00 (戊子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂), suits Wedding)
+  [bazi] Fair 0.5 best 00:00–01:00 (丙子 hour: Yellow Path hour (青龙), suits Wedding, Water hour helps you); 23:00–24:00 (戊子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 13:00–15:00 (癸未 hour: Yellow Path hour (玉堂), suits Wedding)
     + Day pillar 庚寅.
     + Yellow Path day (金匮).
     + Officer 除 Remove is a good officer.
     + The day's Ten Gods bring Wealth, which helps this purpose.
+    ! The old almanac's star of the day (心) isn't one for weddings.
   [thai] Avoid -99 best 13:30–15:00 (day watch 6, ruled by ศุกร์ Venus: your บริวาร planet, เทวีฤกษ์)
     + Monday is your เดช day (Power).
     + From 13:17 the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose.
@@ -1949,12 +1971,12 @@
     ! Tara Bala: Vipat (danger) from your birth star, obstacles and losses; avoid new starts.
 2027-01-13 wd3: Avoid score -1.1 (agree 1, against 6)
   together: avoid -1.14, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -1×2, western 0.67] firm: ninestar, ziwei
-  [bazi] Avoid -4.2 best 03:00–05:00 (壬寅 hour: Yellow Path hour (司命), suits Wedding, Wood hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (玉堂), suits Wedding, Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙), suits Wedding)
+  [bazi] Avoid -4.2 best 03:00–05:00 (壬寅 hour: Yellow Path hour (司命), suits Wedding, Wood hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (玉堂), suits Wedding, Water hour helps you); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 壬辰.
     + Lucky mansion 箕.
+    ! The day branch 辰 clashes your year branch 戌 (your animal).
     ! The almanac allows only Cleansing rites, Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
   [thai] Avoid -2
     + Lucky lunar day: ดิถีราชาโชค.
     + From 16:31 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
@@ -1997,7 +2019,7 @@
     ! The Moon is in Purva Bhadrapada, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
 2027-01-14 wd4: Good score 30.2 (agree 3, against 2)
   together: good 0.17, 3/5 agree [chinese 0.33×2, japanese -1×2, korean 2, thaiIndian 0×2, western 0.33]
-  [bazi] Good 7.5 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮), suits Wedding); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命), suits Wedding); 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), suits Wedding)
+  [bazi] Good 7.5 best 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮), suits Wedding); 11:00–13:00 (戊午 hour: Yellow Path hour (青龙), suits Wedding); 13:00–15:00 (己未 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 癸巳.
     + Almanac says suitable for Wedding.
     + Yellow Path day (玉堂).
@@ -2042,15 +2064,16 @@
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     ! Sankranti (the Sun changes sign today): avoided for muhurta.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
-2027-01-15 wd5: Good score 30.3 (agree 4, against 2)
-  together: good 0.33, 2/5 agree [chinese 0.67×2, japanese 0×2, korean 0, thaiIndian 0×2, western 0.33] firm: thai
-  [bazi] Good 4 best 05:00–07:00 (丁卯 hour: Yellow Path hour (玉堂), suits Wedding, Wood hour helps you); 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), suits Wedding); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), suits Wedding)
+2027-01-15 wd5: Good score 30.2 (agree 3, against 2)
+  together: good 0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian 0×2, western 0.33] firm: thai
+  [bazi] Fair 2 best 05:00–07:00 (丁卯 hour: Yellow Path hour (玉堂), suits Wedding, Wood hour helps you); 15:00–17:00 (壬申 hour: Yellow Path hour (青龙), suits Wedding); 17:00–19:00 (癸酉 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 甲午.
     + Almanac says suitable for Wedding.
     + Officer 执 Initiate is a good officer.
     + 六合 with your day pillar (午–未 combine (Fire/Earth)).
     + 三会 with your day pillar (Completes 巳午未 Fire frame).
     + The day's Ten Gods bring Wealth and Influence, which helps this purpose.
+    ! The old almanac's star of the day (牛) isn't one for weddings.
     ! Black Path day (天牢).
   [thai] Avoid -99 best 12:00–13:30 (day watch 5, ruled by พฤหัสบดี Jupiter: your มนตรี planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
@@ -2131,15 +2154,16 @@
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (12th from your Moon).
-2027-01-17 wd0: Fair score 19.8 (agree 2, against 2)
-  together: split -0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 1.33] firm: thai
-  [bazi] Good 5.3 best 23:00–24:00 (庚子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Wedding)
+2027-01-17 wd0: Avoid score -0.6 (agree 1, against 2)
+  together: avoid -0.56, 1/5 agree [chinese 0×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 1.33] firm: thai
+  [bazi] Fair 3.3 best 23:00–24:00 (庚子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德), suits Wedding); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂), suits Wedding)
     + Day pillar 丙申.
     + Almanac says suitable for Wedding.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
     + 天干合 with your day pillar (丙–辛 combine (Water)).
     + The day's Ten Gods bring Influence, which helps this purpose.
+    ! The old almanac's star of the day (虚) isn't one for weddings.
     ! Weak for your chart: Stem Fire is unfavourable, Branch Metal is unfavourable.
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, มหัทธโนฤกษ์)
     + ดิถีเรียงหมอน: a traditional wedding day.
@@ -2310,6 +2334,7 @@
   [bazi] Avoid -99 best 00:00–01:00 (丙子 hour: Yellow Path hour (金匮), suits Wedding, Water hour helps you); 05:00–07:00 (己卯 hour: Yellow Path hour (玉堂), suits Wedding, Wood hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (青龙), suits Wedding)
     + Day pillar 庚子.
     ! The day clashes with the year (歲破), which many families avoid for a wedding.
+    ! A day old books keep free of weddings and long trips home (歸忌).
     ! Almanac says avoid Wedding.
     ! Black Path day (天刑).
     ! Officer 闭 Close is unfavourable for new starts.
@@ -2356,6 +2381,7 @@
     + Day pillar 辛丑.
     + Lucky mansion 娄.
     ! The almanac allows only Ancestor offerings, Training animals, Building animal pens, Meeting friends and family, Cleansing rites today and nothing else (餘事勿取).
+    ! A day old books keep free of weddings and long trips home (往亡).
     ! Almanac says avoid Wedding.
     ! Black Path day (朱雀).
     ! The day branch 丑 clashes your day branch 未 (your own 破日).
@@ -2401,7 +2427,7 @@
     ! Vishti (Bhadra) karana 00:00–09:08: no auspicious work in that time.
 2027-01-23 wd6: Avoid score -0.5 (agree 1, against 4)
   together: avoid -0.48, 2/5 agree [chinese 0×2, japanese -1×2, korean 0, thaiIndian -0.5×2, western -0.33] firm: ziwei
-  [bazi] Excellent 10.5 best 23:00–24:00 (壬子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (青龙), suits Wedding, Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮), suits Wedding)
+  [bazi] Excellent 10.5 best 23:00–24:00 (壬子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (青龙), suits Wedding, Water hour helps you); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德), suits Wedding)
     + Day pillar 壬寅.
     + Almanac says suitable for Wedding.
     + Yellow Path day (金匮).
@@ -2441,15 +2467,16 @@
     ! At no time of the day do the nakshatra, tithi, yoga and karana all allow this for a full hour.
     ! Saturday (Saturn): a harsh weekday for auspicious starts.
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
-2027-01-24 wd0: Avoid score -1 (agree 1, against 4)
-  together: avoid -1, 2/5 agree [chinese 0.67×2, japanese -2×2, korean 0, thaiIndian -2×2, western -0.33] firm: thai, ninestar, vedic
-  [bazi] Excellent 8.8 best 00:00–01:00 (壬子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 03:00–05:00 (甲寅 hour: Yellow Path hour (青龙), suits Wedding, Wood hour helps you); 05:00–07:00 (乙卯 hour: Yellow Path hour (明堂), Wood hour helps you)
+2027-01-24 wd0: Avoid score -1.1 (agree 1, against 4)
+  together: avoid -1.1, 2/5 agree [chinese 0.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western -0.33] firm: thai, ninestar, vedic
+  [bazi] Good 6.8 best 00:00–01:00 (壬子 hour: Yellow Path hour (司命), suits Wedding, Water hour helps you); 03:00–05:00 (甲寅 hour: Yellow Path hour (青龙), suits Wedding, Wood hour helps you); 05:00–07:00 (乙卯 hour: Yellow Path hour (明堂), Wood hour helps you)
     + Day pillar 癸卯.
     + Almanac says suitable for Wedding.
     + Yellow Path day (天德).
     + Good for you: Stem Water is favourable, Branch Wood is favourable.
     + 半合 with your day pillar (卯未 half Wood frame).
     + The day's Ten Gods bring Wealth, which helps this purpose.
+    ! The old almanac's star of the day (昴) isn't one for weddings.
   [thai] Avoid -99
     ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
@@ -2484,16 +2511,16 @@
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
 2027-01-25 wd1: Avoid score -0.4 (agree 2, against 4)
-  together: avoid -0.39, 2/5 agree [chinese -0.67×2, japanese 1×2, korean 0, thaiIndian -1.5×2, western 0] firm: bazi, thai
+  together: avoid -0.39, 2/5 agree [chinese -0.67×2, japanese 1×2, korean 0, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai
   [bazi] Avoid -99 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), suits Wedding, Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德), suits Wedding)
     + Day pillar 甲辰.
     + Lucky mansion 毕.
     + The day's Ten Gods bring Wealth, which helps this purpose.
+    ! The day 甲辰 clashes your birth year 甲戌, stem and branch (天比地沖).
     ! The almanac allows only Road works today and nothing else (餘事勿取).
     ! Lunar day 18, a San Niang day (三娘煞): some families avoid it for weddings.
     ! Almanac says avoid Wedding.
     ! Black Path day (白虎).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by พฤหัสบดี Jupiter: your มนตรี planet, มหัทธโนฤกษ์)
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Monday is your เดช day (Power).
@@ -2534,7 +2561,7 @@
     ! Chandra Bala: weak Moon (4th from your Moon).
 2027-01-26 wd2: Excellent score 40.6 (agree 4, against 1)
   together: veryGood 0.6, 2/5 agree [chinese 1×2, japanese 0×2, korean 2, thaiIndian -0.5×2, western 0] firm: thai
-  [bazi] Excellent 8 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙), suits Wedding); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂), suits Wedding); 07:00–09:00 (庚辰 hour: Yellow Path hour (司命), suits Wedding)
+  [bazi] Excellent 8 best 11:00–13:00 (壬午 hour: Yellow Path hour (青龙), suits Wedding); 13:00–15:00 (癸未 hour: Yellow Path hour (明堂), suits Wedding); 19:00–21:00 (丙戌 hour: Yellow Path hour (金匮), suits Wedding)
     + Day pillar 乙巳.
     + Almanac says suitable for Wedding.
     + Yellow Path day (玉堂).
@@ -2581,11 +2608,11 @@
   [bazi] Avoid -99 best 05:00–07:00 (辛卯 hour: Yellow Path hour (玉堂), suits Wedding, Wood hour helps you); 11:00–13:00 (甲午 hour: Yellow Path hour (司命), suits Wedding); 15:00–17:00 (丙申 hour: Yellow Path hour (青龙), suits Wedding)
     + Day pillar 丙午.
     + Officer 执 Initiate is a good officer.
-    + Lucky mansion 参.
     + 天干合 with your day pillar (丙–辛 combine (Water)).
     + 六合 with your day pillar (午–未 combine (Fire/Earth)).
     + 三会 with your day pillar (Completes 巳午未 Fire frame).
     + The day's Ten Gods bring Influence, which helps this purpose.
+    ! The old almanac's star of the day (参) isn't one for weddings.
     ! Almanac says avoid Wedding.
     ! Black Path day (天牢).
     ! Weak for your chart: Stem Fire is unfavourable, Branch Fire is unfavourable.
@@ -2668,11 +2695,12 @@
     ! Vishti (Bhadra) karana 00:00–17:22: no auspicious work in that time.
 2027-01-29 wd5: Avoid score -0.8 (agree 3, against 4)
   together: avoid -0.81, 2/5 agree [chinese 0×2, japanese -2×2, korean 0, thaiIndian -1×2, western 0.33] firm: bazi, ninestar
-  [bazi] Avoid -99 best 23:00–24:00 (甲子 hour: Yellow Path hour (司命), Water hour helps you); 19:00–21:00 (壬戌 hour: Yellow Path hour (司命), suits Wedding); 07:00–09:00 (丙辰 hour: Yellow Path hour (金匮), suits Wedding)
+  [bazi] Avoid -99 best 23:00–24:00 (甲子 hour: Yellow Path hour (司命), Water hour helps you); 19:00–21:00 (壬戌 hour: Yellow Path hour (司命), suits Wedding); 09:00–11:00 (丁巳 hour: Yellow Path hour (天德), suits Wedding)
     + Day pillar 戊申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
     ! Lunar day 22, a San Niang day (三娘煞): some families avoid it for weddings.
+    ! The old almanac's star of the day (鬼) isn't one for weddings.
     ! Almanac says avoid Wedding.
     ! Weak for your chart: Stem Earth is unfavourable, Branch Metal is unfavourable.
   [thai] Avoid -2 best 12:00–13:30 (day watch 5, ruled by พฤหัสบดี Jupiter: your มนตรี planet, เทวีฤกษ์)
@@ -2764,10 +2792,11 @@
     ! Tara Bala: Pratyak (obstruction) from your birth star, opposition and delays.
 2027-01-31 wd0: Fair score 20 (agree 1, against 1)
   together: split 0, 1/5 agree [chinese 0×2, japanese 1×2, korean 0, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Fair 3.5 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Wedding, Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding)
+  [bazi] Fair 1.5 best 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), suits Wedding, Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮), suits Wedding); 09:00–11:00 (辛巳 hour: Yellow Path hour (明堂), suits Wedding)
     + Day pillar 庚戌.
     + Almanac says suitable for Wedding.
     + Yellow Path day (青龙).
+    ! The old almanac's star of the day (星) isn't one for weddings.
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
     + Today the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
@@ -2802,12 +2831,11 @@
 
 2027-01-26 Excellent 40.6
 2027-01-08 Good 30.3
-2027-01-15 Good 30.3
 2027-01-14 Good 30.2
+2027-01-15 Good 30.2
 2027-01-02 Fair 20
 2027-01-31 Fair 20
 2027-01-20 Fair 19.9
-2027-01-17 Fair 19.8
 2027-01-19 Fair 10.1
 2027-01-05 Fair 9.9
 2027-01-27 Fair 9.9
@@ -2816,14 +2844,15 @@
 
 ==================== th, daytime only true ====================
 
-2027-01-01 wd5: Avoid score -0.8 (agree 1, against 2)
-  together: avoid -0.83, 1/5 agree [chinese 0×2, japanese -2×2, korean 1, thaiIndian 0×2, western -0.33] firm: ninestar
-  [bazi] Fair -1.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
+2027-01-01 wd5: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -0.67×2, japanese -2×2, korean 1, thaiIndian 0×2, western -0.33] firm: bazi, ninestar
+  [bazi] Avoid -99 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
+    ! วันนี้ชงกับเสาปีเกิดของคุณ 甲戌 ทั้งก้านและกิ่ง (天剋地沖) เรื่องสำคัญให้เลือกวันอื่น
+    ! ดาวฤกษ์ประจำวัน 鬼 ไม่ใช่ดาวสำหรับงานแต่ง
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
   [thai] Fair 1.5 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
@@ -2867,7 +2896,7 @@
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
 2027-01-02 wd6: Fair score 20 (agree 3, against 1)
   together: split 0, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 1, thaiIndian -1×2, western 0.33] firm: thai
-  [bazi] Fair 2.8 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 戊戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
+  [bazi] Fair 2.8 best 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 戊戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 辛巳
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -2922,6 +2951,7 @@
     + สิบเทพของวันมีธาตุอำนาจ ซึ่งช่วยเรื่องนี้
     ! วันปะทะเดือน (月破) ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ อาบน้ำชำระกาย รื้อบ้าน และทุบกำแพง นอกนั้นไม่ควรทำ (餘事勿取)
+    ! ดาวฤกษ์ประจำวัน 星 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
   [thai] Avoid -99
     + ดิถีเรียงหมอน วันแต่งงานตามธรรมเนียม
@@ -3004,12 +3034,13 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-05 wd2: Fair score 9.9 (agree 1, against 2)
   together: mixed -0.13, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -0.5×2, western -0.33]
-  [bazi] Good 6.5 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 戊辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 辛未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
+  [bazi] Good 4.5 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 辛未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
     + เสาวัน 甲申
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 翼 ไม่ใช่ดาวสำหรับงานแต่ง
   [thai] Fair 1.5 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
     + วันนี้ดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
@@ -3135,12 +3166,13 @@
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
 2027-01-08 wd5: Good score 30.3 (agree 3, against 2)
   together: good 0.28, 2/5 agree [chinese -0.33×2, japanese 0×2, korean 1, thaiIndian 1×2, western -0.67] firm: bazi
-  [bazi] Avoid -99 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 庚戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
+  [bazi] Avoid -99 best 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 庚戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
     + เสาวัน 丁亥
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
     + ดีกับดวงคุณ: กิ่งดินธาตุน้ำให้คุณ
     + สิบเทพของวันมีธาตุอำนาจ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 亢 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
   [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
@@ -3181,6 +3213,8 @@
   [bazi] Avoid -99 best 15:00–17:00 (ยาม 庚申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 辛酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 戊子
     ! วันนี้ชงกับปี (歲破) หลายบ้านเลี่ยงงานแต่งวันนี้
+    ! ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้ (歸忌)
+    ! ดาวฤกษ์ประจำวัน 氐 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 天刑 (โทษสวรรค์)
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
@@ -3228,6 +3262,7 @@
     + ดาวฤกษ์ประจำวัน 房 เป็นดาวดี
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ สะเดาะเคราะห์ สร้างคอกสัตว์ ฝึกสัตว์ และฝังเข็ม นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันที่ 3 ตามจันทรคติจีน (三娘煞) บางบ้านไม่จัดงานแต่งวันนี้
+    ! ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้ (往亡)
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 朱雀 (หงส์แดง)
     ! กิ่งดินของวันชงกับกิ่งวันของคุณ 未 (เป็น 破日 ของคุณเอง)
@@ -3266,11 +3301,12 @@
     ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
 2027-01-11 wd1: Avoid score -0.5 (agree 3, against 3)
   together: avoid -0.48, 2/5 agree [chinese 0.33×2, japanese -1×2, korean 0, thaiIndian -1.5×2, western 1] firm: thai, thai
-  [bazi] Fair 2.5 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 庚辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
+  [bazi] Fair 0.5 best 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 丙戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
     + เสาวัน 庚寅
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
     + เทพประจำวัน 除 (ขจัด) เป็นฝ่ายดี
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 心 ไม่ใช่ดาวสำหรับงานแต่ง
   [thai] Avoid -99 best 13:30–15:00 (ยามกลางวันที่ 6 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและเทวีฤกษ์)
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
     + ตั้งแต่ 13:17 น. ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย) เหมาะกับเรื่องนี้
@@ -3357,12 +3393,12 @@
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
 2027-01-13 wd3: Avoid score -1.1 (agree 1, against 6)
   together: avoid -1.14, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -1×2, western 0.67] firm: ninestar, ziwei
-  [bazi] Avoid -4.2 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 己酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
+  [bazi] Avoid -4.2 best 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 己酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
+    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด) เรื่องใหญ่เก็บไว้วันอื่น
     ! วันนี้ปฏิทินให้ทำเฉพาะสะเดาะเคราะห์และซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [thai] Avoid -2
     + ดิถีดี: ดิถีราชาโชค
     + ตั้งแต่ 16:31 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
@@ -3405,7 +3441,7 @@
     ! ดวงจันทร์อยู่นักษัตรปุรพภัทรบท กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
 2027-01-14 wd4: Good score 30.2 (agree 3, against 2)
   together: good 0.17, 3/5 agree [chinese 0.33×2, japanese -1×2, korean 2, thaiIndian 0×2, western 0.33]
-  [bazi] Good 7.5 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 丙辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 戊午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
+  [bazi] Good 7.5 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 戊午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 癸巳
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
@@ -3450,15 +3486,16 @@
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! สงกรานต์ (ดวงอาทิตย์ย้ายราศีวันนี้) ตำราเลี่ยงในการหาฤกษ์
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
-2027-01-15 wd5: Good score 30.3 (agree 4, against 2)
-  together: good 0.33, 2/5 agree [chinese 0.67×2, japanese 0×2, korean 0, thaiIndian 0×2, western 0.33] firm: thai
-  [bazi] Good 4 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 庚午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
+2027-01-15 wd5: Good score 30.2 (agree 3, against 2)
+  together: good 0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian 0×2, western 0.33] firm: thai
+  [bazi] Fair 2 best 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 庚午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
     + เสาวัน 甲午
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     + 六合 กับเสาวันของคุณ
     + 三会 กับเสาวันของคุณ
     + สิบเทพของวันมีธาตุทรัพย์และธาตุอำนาจ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 牛 ไม่ใช่ดาวสำหรับงานแต่ง
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
   [thai] Avoid -99 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
@@ -3539,15 +3576,16 @@
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-17 wd0: Fair score 19.8 (agree 2, against 2)
-  together: split -0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 1.33] firm: thai
-  [bazi] Good 5.3 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
+2027-01-17 wd0: Avoid score -0.6 (agree 1, against 2)
+  together: avoid -0.56, 1/5 agree [chinese 0×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 1.33] firm: thai
+  [bazi] Fair 3.3 best 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 戊戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
     + เสาวัน 丙申
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + 天干合 กับเสาวันของคุณ
     + สิบเทพของวันมีธาตุอำนาจ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 虚 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุทองให้โทษ
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและมหัทธโนฤกษ์)
     + ดิถีเรียงหมอน วันแต่งงานตามธรรมเนียม
@@ -3670,7 +3708,7 @@
     ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
 2027-01-20 wd3: Fair score 19.9 (agree 4, against 3)
   together: split -0.08, 3/5 agree [chinese -1×2, japanese -1×2, korean 1, thaiIndian 1×2, western 0.33] firm: bazi, ziwei
-  [bazi] Avoid -99 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 戊辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 庚午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
+  [bazi] Avoid -99 best 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 庚午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 辛未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 己亥
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
@@ -3718,6 +3756,7 @@
   [bazi] Avoid -99 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 庚子
     ! วันนี้ชงกับปี (歲破) หลายบ้านเลี่ยงงานแต่งวันนี้
+    ! ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้ (歸忌)
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 天刑 (โทษสวรรค์)
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
@@ -3764,6 +3803,7 @@
     + เสาวัน 辛丑
     + ดาวฤกษ์ประจำวัน 娄 เป็นดาวดี
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ ฝึกสัตว์ สร้างคอกสัตว์ พบญาติมิตร และสะเดาะเคราะห์ นอกนั้นไม่ควรทำ (餘事勿取)
+    ! ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้ (往亡)
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 朱雀 (หงส์แดง)
     ! กิ่งดินของวันชงกับกิ่งวันของคุณ 未 (เป็น 破日 ของคุณเอง)
@@ -3809,7 +3849,7 @@
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:08: อย่าจัดงานมงคลช่วงนั้น
 2027-01-23 wd6: Avoid score -0.5 (agree 1, against 4)
   together: avoid -0.48, 2/5 agree [chinese 0×2, japanese -1×2, korean 0, thaiIndian -0.5×2, western -0.33] firm: ziwei
-  [bazi] Excellent 10.5 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 丁未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
+  [bazi] Excellent 10.5 best 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 丁未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 庚戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
     + เสาวัน 壬寅
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
@@ -3849,15 +3889,16 @@
     ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
-2027-01-24 wd0: Avoid score -1 (agree 1, against 4)
-  together: avoid -1, 2/5 agree [chinese 0.67×2, japanese -2×2, korean 0, thaiIndian -2×2, western -0.33] firm: thai, ninestar, vedic
-  [bazi] Excellent 8.8 best 11:00–13:00 (ยาม 戊午: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
+2027-01-24 wd0: Avoid score -1.1 (agree 1, against 4)
+  together: avoid -1.1, 2/5 agree [chinese 0.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western -0.33] firm: thai, ninestar, vedic
+  [bazi] Good 6.8 best 11:00–13:00 (ยาม 戊午: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
     + เสาวัน 癸卯
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 天德 (คุณธรรมสวรรค์)
     + ดีกับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณและกิ่งดินธาตุไม้ให้คุณ
     + 半合 กับเสาวันของคุณ
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 昴 ไม่ใช่ดาวสำหรับงานแต่ง
   [thai] Avoid -99
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
     ! ดิถีร้าย: กระทิงวัน
@@ -3892,16 +3933,16 @@
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-25 wd1: Avoid score -0.4 (agree 2, against 4)
-  together: avoid -0.39, 2/5 agree [chinese -0.67×2, japanese 1×2, korean 0, thaiIndian -1.5×2, western 0] firm: bazi, thai
-  [bazi] Avoid -99 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 戊辰: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 己巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
+  together: avoid -0.39, 2/5 agree [chinese -0.67×2, japanese 1×2, korean 0, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai
+  [bazi] Avoid -99 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 己巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
+    ! วันนี้ชงกับเสาปีเกิดของคุณ 甲戌 ทั้งก้านและกิ่ง (天比地沖) เรื่องสำคัญให้เลือกวันอื่น
     ! วันนี้ปฏิทินให้ทำเฉพาะซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันที่ 18 ตามจันทรคติจีน (三娘煞) บางบ้านไม่จัดงานแต่งวันนี้
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณและมหัทธโนฤกษ์)
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
@@ -3942,7 +3983,7 @@
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-26 wd2: Good score 30.4 (agree 3, against 1)
   together: good 0.4, 2/5 agree [chinese 1×2, japanese 0×2, korean 2, thaiIndian -1×2, western 0] firm: thai
-  [bazi] Excellent 8 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 庚辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
+  [bazi] Excellent 8 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 丙戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
     + เสาวัน 乙巳
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
@@ -3989,11 +4030,11 @@
   [bazi] Avoid -99 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 15:00–17:00 (ยาม 丙申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 丁酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 丙午
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
-    + ดาวฤกษ์ประจำวัน 参 เป็นดาวดี
     + 天干合 กับเสาวันของคุณ
     + 六合 กับเสาวันของคุณ
     + 三会 กับเสาวันของคุณ
     + สิบเทพของวันมีธาตุอำนาจ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 参 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุไฟให้โทษ
@@ -4076,11 +4117,12 @@
     ! กรณะวิษฏิ (ภัทรา) 00:00–17:22: อย่าจัดงานมงคลช่วงนั้น
 2027-01-29 wd5: Avoid score -0.8 (agree 3, against 4)
   together: avoid -0.81, 2/5 agree [chinese 0×2, japanese -2×2, korean 0, thaiIndian -1×2, western 0.33] firm: bazi, ninestar
-  [bazi] Avoid -99 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 丙辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
+  [bazi] Avoid -99 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 己未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
     + เสาวัน 戊申
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     ! วันที่ 22 ตามจันทรคติจีน (三娘煞) บางบ้านไม่จัดงานแต่งวันนี้
+    ! ดาวฤกษ์ประจำวัน 鬼 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษและกิ่งดินธาตุทองให้โทษ
   [thai] Avoid -2 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณและเทวีฤกษ์)
@@ -4172,10 +4214,11 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-31 wd0: Fair score 20 (agree 1, against 1)
   together: split 0, 1/5 agree [chinese 0×2, japanese 1×2, korean 0, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Fair 3.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+  [bazi] Fair 1.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚戌
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
+    ! ดาวฤกษ์ประจำวัน 星 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
     + วันนี้ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
@@ -4210,12 +4253,11 @@
 
 2027-01-26 Good 30.4
 2027-01-08 Good 30.3
-2027-01-15 Good 30.3
 2027-01-14 Good 30.2
+2027-01-15 Good 30.2
 2027-01-02 Fair 20
 2027-01-31 Fair 20
 2027-01-20 Fair 19.9
-2027-01-17 Fair 19.8
 2027-01-19 Fair 10.1
 2027-01-05 Fair 9.9
 2027-01-27 Fair 9.9
@@ -4224,14 +4266,15 @@
 
 ==================== th, daytime only false ====================
 
-2027-01-01 wd5: Avoid score -0.8 (agree 1, against 2)
-  together: avoid -0.83, 1/5 agree [chinese 0×2, japanese -2×2, korean 1, thaiIndian 0×2, western -0.33] firm: ninestar
-  [bazi] Fair -1.5 best 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
+2027-01-01 wd5: Avoid score -0.8 (agree 1, against 3)
+  together: avoid -0.78, 2/5 agree [chinese -0.67×2, japanese -2×2, korean 1, thaiIndian 0×2, western -0.33] firm: bazi, ninestar
+  [bazi] Avoid -99 best 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
     + เสาวัน 庚辰
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
+    ! วันนี้ชงกับเสาปีเกิดของคุณ 甲戌 ทั้งก้านและกิ่ง (天剋地沖) เรื่องสำคัญให้เลือกวันอื่น
+    ! ดาวฤกษ์ประจำวัน 鬼 ไม่ใช่ดาวสำหรับงานแต่ง
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
   [thai] Fair 1.5 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
@@ -4275,7 +4318,7 @@
     ! ฤกษ์ดีมีแค่ตั้งแต่ 21:11 น. เลือกวันอื่นสะดวกกว่า
 2027-01-02 wd6: Fair score 20 (agree 3, against 1)
   together: split 0, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 1, thaiIndian -1×2, western 0.33] firm: thai
-  [bazi] Fair 2.8 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 戊戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
+  [bazi] Fair 2.8 best 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 戊戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว)))
     + เสาวัน 辛巳
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
@@ -4330,6 +4373,7 @@
     + สิบเทพของวันมีธาตุอำนาจ ซึ่งช่วยเรื่องนี้
     ! วันปะทะเดือน (月破) ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ อาบน้ำชำระกาย รื้อบ้าน และทุบกำแพง นอกนั้นไม่ควรทำ (餘事勿取)
+    ! ดาวฤกษ์ประจำวัน 星 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
   [thai] Avoid -99
     + ดิถีเรียงหมอน วันแต่งงานตามธรรมเนียม
@@ -4411,12 +4455,13 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-05 wd2: Fair score 9.9 (agree 1, against 2)
   together: mixed -0.13, 3/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -0.5×2, western -0.33]
-  [bazi] Good 6.5 best 23:00–24:00 (ยาม 丙子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 戊辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
+  [bazi] Good 4.5 best 23:00–24:00 (ยาม 丙子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 19:00–21:00 (ยาม 甲戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 辛未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
     + เสาวัน 甲申
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 翼 ไม่ใช่ดาวสำหรับงานแต่ง
   [thai] Fair 1.5 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
     + วันอังคารเป็นวันศรีของคุณ (โชคลาภ: โชค เงินทอง เสน่ห์ และสิริมงคล) ช่วยเรื่องนี้ได้
     + วันนี้ดวงจันทร์อยู่สมโณฤกษ์ (ฤกษ์ของนักบวช เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ)
@@ -4542,12 +4587,13 @@
     ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
 2027-01-08 wd5: Good score 30.3 (agree 3, against 2)
   together: good 0.28, 2/5 agree [chinese -0.33×2, japanese 0×2, korean 1, thaiIndian 1×2, western -0.67] firm: bazi
-  [bazi] Avoid -99 best 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
+  [bazi] Avoid -99 best 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุน้ำช่วยคุณ) · 11:00–13:00 (ยาม 丙午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
     + เสาวัน 丁亥
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
     + ดีกับดวงคุณ: กิ่งดินธาตุน้ำให้คุณ
     + สิบเทพของวันมีธาตุอำนาจ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 亢 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
   [thai] Excellent 6
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
@@ -4588,6 +4634,8 @@
   [bazi] Avoid -99 best 05:00–07:00 (ยาม 乙卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 00:00–01:00 (ยาม 壬子: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุน้ำช่วยคุณ) · 15:00–17:00 (ยาม 庚申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
     + เสาวัน 戊子
     ! วันนี้ชงกับปี (歲破) หลายบ้านเลี่ยงงานแต่งวันนี้
+    ! ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้ (歸忌)
+    ! ดาวฤกษ์ประจำวัน 氐 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 天刑 (โทษสวรรค์)
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
@@ -4635,6 +4683,7 @@
     + ดาวฤกษ์ประจำวัน 房 เป็นดาวดี
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ สะเดาะเคราะห์ สร้างคอกสัตว์ ฝึกสัตว์ และฝังเข็ม นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันที่ 3 ตามจันทรคติจีน (三娘煞) บางบ้านไม่จัดงานแต่งวันนี้
+    ! ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้ (往亡)
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 朱雀 (หงส์แดง)
     ! กิ่งดินของวันชงกับกิ่งวันของคุณ 未 (เป็น 破日 ของคุณเอง)
@@ -4673,11 +4722,12 @@
     ! ตาราพละ: ชันมะ (ดาวเกิด) ตรงกับกลุ่มดาวเกิดของคุณ อารมณ์อ่อนไหวง่าย ทำเรื่องธรรมดาก็พอ
 2027-01-11 wd1: Avoid score -0.5 (agree 3, against 3)
   together: avoid -0.48, 2/5 agree [chinese 0.33×2, japanese -1×2, korean 0, thaiIndian -1.5×2, western 1] firm: thai, thai
-  [bazi] Fair 2.5 best 00:00–01:00 (ยาม 丙子: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 23:00–24:00 (ยาม 戊子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
+  [bazi] Fair 0.5 best 00:00–01:00 (ยาม 丙子: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 23:00–24:00 (ยาม 戊子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
     + เสาวัน 庚寅
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
     + เทพประจำวัน 除 (ขจัด) เป็นฝ่ายดี
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 心 ไม่ใช่ดาวสำหรับงานแต่ง
   [thai] Avoid -99 best 13:30–15:00 (ยามกลางวันที่ 6 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและเทวีฤกษ์)
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
     + ตั้งแต่ 13:17 น. ดวงจันทร์อยู่เทวีฤกษ์ (ฤกษ์ของเทพธิดา เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย) เหมาะกับเรื่องนี้
@@ -4764,12 +4814,12 @@
     ! ตาราพละ: วิปัต (อุปสรรค) นับจากนักษัตรเกิดของคุณ อาจมีอุปสรรค เลี่ยงการเริ่มเรื่องใหม่
 2027-01-13 wd3: Avoid score -1.1 (agree 1, against 6)
   together: avoid -1.14, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -1×2, western 0.67] firm: ninestar, ziwei
-  [bazi] Avoid -4.2 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
+  [bazi] Avoid -4.2 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
+    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด) เรื่องใหญ่เก็บไว้วันอื่น
     ! วันนี้ปฏิทินให้ทำเฉพาะสะเดาะเคราะห์และซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [thai] Avoid -2
     + ดิถีดี: ดิถีราชาโชค
     + ตั้งแต่ 16:31 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
@@ -4812,7 +4862,7 @@
     ! ดวงจันทร์อยู่นักษัตรปุรพภัทรบท กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
 2027-01-14 wd4: Good score 30.2 (agree 3, against 2)
   together: good 0.17, 3/5 agree [chinese 0.33×2, japanese -1×2, korean 2, thaiIndian 0×2, western 0.33]
-  [bazi] Good 7.5 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 丙辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 戊午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
+  [bazi] Good 7.5 best 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 11:00–13:00 (ยาม 戊午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 癸巳
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
@@ -4857,15 +4907,16 @@
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     ! สงกรานต์ (ดวงอาทิตย์ย้ายราศีวันนี้) ตำราเลี่ยงในการหาฤกษ์
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
-2027-01-15 wd5: Good score 30.3 (agree 4, against 2)
-  together: good 0.33, 2/5 agree [chinese 0.67×2, japanese 0×2, korean 0, thaiIndian 0×2, western 0.33] firm: thai
-  [bazi] Good 4 best 05:00–07:00 (ยาม 丁卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
+2027-01-15 wd5: Good score 30.2 (agree 3, against 2)
+  together: good 0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian 0×2, western 0.33] firm: thai
+  [bazi] Fair 2 best 05:00–07:00 (ยาม 丁卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 15:00–17:00 (ยาม 壬申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 甲午
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     + 六合 กับเสาวันของคุณ
     + 三会 กับเสาวันของคุณ
     + สิบเทพของวันมีธาตุทรัพย์และธาตุอำนาจ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 牛 ไม่ใช่ดาวสำหรับงานแต่ง
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
   [thai] Avoid -99 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณ)
     + วันศุกร์เป็นวันบริวารของคุณ (คนรอบตัว: ครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม) ช่วยเรื่องนี้ได้
@@ -4946,15 +4997,16 @@
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 12 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-17 wd0: Fair score 19.8 (agree 2, against 2)
-  together: split -0.2, 2/5 agree [chinese 0.33×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 1.33] firm: thai
-  [bazi] Good 5.3 best 23:00–24:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
+2027-01-17 wd0: Avoid score -0.6 (agree 1, against 2)
+  together: avoid -0.56, 1/5 agree [chinese 0×2, japanese 0×2, korean 0, thaiIndian -1.5×2, western 1.33] firm: thai
+  [bazi] Fair 3.3 best 23:00–24:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)) และเหมาะกับแต่งงาน)
     + เสาวัน 丙申
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     + 天干合 กับเสาวันของคุณ
     + สิบเทพของวันมีธาตุอำนาจ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 虚 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุทองให้โทษ
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณและมหัทธโนฤกษ์)
     + ดิถีเรียงหมอน วันแต่งงานตามธรรมเนียม
@@ -5125,6 +5177,7 @@
   [bazi] Avoid -99 best 00:00–01:00 (ยาม 丙子: ยามทางเหลือง (金匮 (หีบทอง)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 05:00–07:00 (ยาม 己卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
     + เสาวัน 庚子
     ! วันนี้ชงกับปี (歲破) หลายบ้านเลี่ยงงานแต่งวันนี้
+    ! ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้ (歸忌)
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 天刑 (โทษสวรรค์)
     ! เทพประจำวัน 闭 (ปิด) ไม่ดีสำหรับเริ่มเรื่องใหม่
@@ -5171,6 +5224,7 @@
     + เสาวัน 辛丑
     + ดาวฤกษ์ประจำวัน 娄 เป็นดาวดี
     ! วันนี้ปฏิทินให้ทำเฉพาะไหว้บรรพบุรุษ ฝึกสัตว์ สร้างคอกสัตว์ พบญาติมิตร และสะเดาะเคราะห์ นอกนั้นไม่ควรทำ (餘事勿取)
+    ! ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้ (往亡)
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 朱雀 (หงส์แดง)
     ! กิ่งดินของวันชงกับกิ่งวันของคุณ 未 (เป็น 破日 ของคุณเอง)
@@ -5216,7 +5270,7 @@
     ! กรณะวิษฏิ (ภัทรา) 00:00–09:08: อย่าจัดงานมงคลช่วงนั้น
 2027-01-23 wd6: Avoid score -0.5 (agree 1, against 4)
   together: avoid -0.48, 2/5 agree [chinese 0×2, japanese -1×2, korean 0, thaiIndian -0.5×2, western -0.33] firm: ziwei
-  [bazi] Excellent 10.5 best 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
+  [bazi] Excellent 10.5 best 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
     + เสาวัน 壬寅
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
@@ -5256,15 +5310,16 @@
     ! ทั้งวันไม่มีช่วงไหนที่นักษัตร ดิถี โยค และกรณะเหมาะกับเรื่องนี้พร้อมกันถึง 1 ชั่วโมง
     ! วันเสาร์ (ศนิวาร) วันของดาวบาปเคราะห์ ไม่เหมาะจะเริ่มงานมงคล
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
-2027-01-24 wd0: Avoid score -1 (agree 1, against 4)
-  together: avoid -1, 2/5 agree [chinese 0.67×2, japanese -2×2, korean 0, thaiIndian -2×2, western -0.33] firm: thai, ninestar, vedic
-  [bazi] Excellent 8.8 best 00:00–01:00 (ยาม 壬子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 甲寅: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 05:00–07:00 (ยาม 乙卯: ยามทางเหลือง (明堂 (หอสว่าง)) และยามธาตุไม้ช่วยคุณ)
+2027-01-24 wd0: Avoid score -1.1 (agree 1, against 4)
+  together: avoid -1.1, 2/5 agree [chinese 0.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western -0.33] firm: thai, ninestar, vedic
+  [bazi] Good 6.8 best 00:00–01:00 (ยาม 壬子: ยามทางเหลือง (司命 (ผู้คุมชะตา)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 甲寅: ยามทางเหลือง (青龙 (มังกรเขียว)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 05:00–07:00 (ยาม 乙卯: ยามทางเหลือง (明堂 (หอสว่าง)) และยามธาตุไม้ช่วยคุณ)
     + เสาวัน 癸卯
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 天德 (คุณธรรมสวรรค์)
     + ดีกับดวงคุณ: ก้านฟ้าธาตุน้ำให้คุณและกิ่งดินธาตุไม้ให้คุณ
     + 半合 กับเสาวันของคุณ
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 昴 ไม่ใช่ดาวสำหรับงานแต่ง
   [thai] Avoid -99
     ! วันอุบาทว์ของปีนี้ ตำราให้เลี่ยงงานมงคล
     ! ดิถีร้าย: กระทิงวัน
@@ -5299,16 +5354,16 @@
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-25 wd1: Avoid score -0.4 (agree 2, against 4)
-  together: avoid -0.39, 2/5 agree [chinese -0.67×2, japanese 1×2, korean 0, thaiIndian -1.5×2, western 0] firm: bazi, thai
+  together: avoid -0.39, 2/5 agree [chinese -0.67×2, japanese 1×2, korean 0, thaiIndian -1.5×2, western 0] firm: bazi, bazi, thai
   [bazi] Avoid -99 best 21:00–23:00 (ยาม 乙亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
     + สิบเทพของวันมีธาตุทรัพย์ ซึ่งช่วยเรื่องนี้
+    ! วันนี้ชงกับเสาปีเกิดของคุณ 甲戌 ทั้งก้านและกิ่ง (天比地沖) เรื่องสำคัญให้เลือกวันอื่น
     ! วันนี้ปฏิทินให้ทำเฉพาะซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันที่ 18 ตามจันทรคติจีน (三娘煞) บางบ้านไม่จัดงานแต่งวันนี้
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณและมหัทธโนฤกษ์)
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ)
@@ -5349,7 +5404,7 @@
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
 2027-01-26 wd2: Excellent score 40.6 (agree 4, against 1)
   together: veryGood 0.6, 2/5 agree [chinese 1×2, japanese 0×2, korean 2, thaiIndian -0.5×2, western 0] firm: thai
-  [bazi] Excellent 8 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 庚辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน)
+  [bazi] Excellent 8 best 11:00–13:00 (ยาม 壬午: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน) · 13:00–15:00 (ยาม 癸未: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน) · 19:00–21:00 (ยาม 丙戌: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
     + เสาวัน 乙巳
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 玉堂 (หอหยก)
@@ -5396,11 +5451,11 @@
   [bazi] Avoid -99 best 05:00–07:00 (ยาม 辛卯: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุไม้ช่วยคุณ) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 15:00–17:00 (ยาม 丙申: ยามทางเหลือง (青龙 (มังกรเขียว)) และเหมาะกับแต่งงาน)
     + เสาวัน 丙午
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
-    + ดาวฤกษ์ประจำวัน 参 เป็นดาวดี
     + 天干合 กับเสาวันของคุณ
     + 六合 กับเสาวันของคุณ
     + 三会 กับเสาวันของคุณ
     + สิบเทพของวันมีธาตุอำนาจ ซึ่งช่วยเรื่องนี้
+    ! ดาวฤกษ์ประจำวัน 参 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุไฟให้โทษและกิ่งดินธาตุไฟให้โทษ
@@ -5483,11 +5538,12 @@
     ! กรณะวิษฏิ (ภัทรา) 00:00–17:22: อย่าจัดงานมงคลช่วงนั้น
 2027-01-29 wd5: Avoid score -0.8 (agree 3, against 4)
   together: avoid -0.81, 2/5 agree [chinese 0×2, japanese -2×2, korean 0, thaiIndian -1×2, western 0.33] firm: bazi, ninestar
-  [bazi] Avoid -99 best 23:00–24:00 (ยาม 甲子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 07:00–09:00 (ยาม 丙辰: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน)
+  [bazi] Avoid -99 best 23:00–24:00 (ยาม 甲子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 丁巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และเหมาะกับแต่งงาน)
     + เสาวัน 戊申
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
     ! วันที่ 22 ตามจันทรคติจีน (三娘煞) บางบ้านไม่จัดงานแต่งวันนี้
+    ! ดาวฤกษ์ประจำวัน 鬼 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ปฏิทินจีนให้เลี่ยงแต่งงาน
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุดินให้โทษและกิ่งดินธาตุทองให้โทษ
   [thai] Avoid -2 best 12:00–13:30 (ยามกลางวันที่ 5 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณและเทวีฤกษ์)
@@ -5579,10 +5635,11 @@
     ! ตาราพละ: ประตยัก (การขัดขวาง) นับจากนักษัตรเกิดของคุณ อาจติดขัดหรือล่าช้า
 2027-01-31 wd0: Fair score 20 (agree 1, against 1)
   together: split 0, 1/5 agree [chinese 0×2, japanese 1×2, korean 0, thaiIndian -1×2, western 0] firm: thai, thai
-  [bazi] Fair 3.5 best 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
+  [bazi] Fair 1.5 best 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)), เหมาะกับแต่งงาน และยามธาตุน้ำช่วยคุณ) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)) และเหมาะกับแต่งงาน) · 09:00–11:00 (ยาม 辛巳: ยามทางเหลือง (明堂 (หอสว่าง)) และเหมาะกับแต่งงาน)
     + เสาวัน 庚戌
     + ปฏิทินจีนว่าเหมาะกับแต่งงาน
     + วันทางเหลือง (黃道) 青龙 (มังกรเขียว)
+    ! ดาวฤกษ์ประจำวัน 星 ไม่ใช่ดาวสำหรับงานแต่ง
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งเดือนของคุณ (六冲)
   [thai] Avoid -99 best 07:30–09:00 (ยามกลางวันที่ 2 ดาวศุกร์เป็นเจ้ายาม: ดาวบริวารของคุณ)
     + วันนี้ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ)
@@ -5617,12 +5674,11 @@
 
 2027-01-26 Excellent 40.6
 2027-01-08 Good 30.3
-2027-01-15 Good 30.3
 2027-01-14 Good 30.2
+2027-01-15 Good 30.2
 2027-01-02 Fair 20
 2027-01-31 Fair 20
 2027-01-20 Fair 19.9
-2027-01-17 Fair 19.8
 2027-01-19 Fair 10.1
 2027-01-05 Fair 9.9
 2027-01-27 Fair 9.9

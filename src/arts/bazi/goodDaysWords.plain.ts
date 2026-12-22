@@ -46,6 +46,8 @@ export const BAZI_GD_PLAIN_EN: BaziGdWords = {
     if (f.wedding?.yearBreak) warnings.push(withTerm('Today clashes with the year itself. Many families avoid such a day for a wedding.', '歲破'))
     if (f.wedding?.eve) warnings.push(f.wedding.eve === '四離' ? withTerm('Tomorrow is an equinox or solstice, and custom avoids weddings on the day before.', '四離') : withTerm('Tomorrow a new season begins, and custom avoids weddings on the day before.', '四絕'))
     if (f.wedding?.sanNiang) warnings.push(withTerm(`Day ${f.wedding.sanNiang} of the Chinese lunar month: some families don't hold weddings on it.`, '三娘煞'))
+    if (f.wedding?.home) warnings.push(withTerm('Old books keep today free of weddings and long trips home.', f.wedding.home))
+    if (f.wedding?.mansion) warnings.push(withTerm('The old almanac’s star of the day isn’t one for weddings.', `二十八宿 ${f.star}`))
     if (f.suits.length) reasons.push(withTerm(`The almanac marks today good for ${lowerActs(f.suits)}.`, `宜 ${f.suits.join(' ')}`))
     if (f.avoid.length) warnings.push(withTerm(`The almanac says avoid ${lowerActs(f.avoid)} today.`, `忌 ${f.avoid.join(' ')}`))
     if (f.yellow) reasons.push(withTerm('A lucky day in the Chinese almanac.', godTerm(true, f.god)))
@@ -57,8 +59,10 @@ export const BAZI_GD_PLAIN_EN: BaziGdWords = {
     if (f.mansion) reasons.push(withTerm('The star group that rules today is a lucky one.', `二十八宿 ${f.mansion}`))
     const p = f.person
     if (p) {
+      // The birth year first: it counts most, and the short cards show the first line.
+      if (p.clashYear === 'animal') warnings.unshift(withTerm('Today clashes with your birth year (your Chinese zodiac animal). Keep anything big for another day.', `冲 year branch ${p.year}`))
+      else if (p.clashYear) warnings.unshift(withTerm('Today is one of the strongest clashes with the year you were born in, so choose another day for anything important.', `${p.clashYear === 'same' ? '天比地沖' : '天剋地沖'} ${p.yearPillar}`))
       if (p.clashDay) warnings.push(withTerm('Today clashes with your own birth day: a poor day for you personally.', `冲 day branch ${p.day}, your 破日`))
-      if (p.clashYear) warnings.push(withTerm('Today clashes with your birth year (your Chinese zodiac animal).', `冲 year branch ${p.year}`))
       const note = (n: (typeof p.notes)[number]) =>
         n.kind === 'el'
           ? withTerm(`the day's ${elWord(n.el)} element ${n.good ? 'helps you' : 'works against you'}`, `day ${n.what}`)

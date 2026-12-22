@@ -10,6 +10,7 @@ import { almanacFor, enActivity, type Almanac, type AlmanacHour } from '../../co
 import type { Purpose } from '../../calendar/purposes.ts'
 import type { SlotRating } from '../../core/tone/index.ts'
 import { dayRules, type DayRules } from './dayTaboos.ts'
+import { yearClash } from './yearClash.ts'
 
 interface HourPick {
   hour: AlmanacHour
@@ -45,7 +46,7 @@ export interface FindOptions {
 
 const DAYTIME: Branch[] = ['辰', '巳', '午', '未', '申', '酉', '戌']
 /** Points a wedding day loses for each custom against it; any of them also keeps it from Excellent. */
-const WEDDING_COST = { yearBreak: 3, eve: 2, sanNiang: 1 }
+const WEDDING_COST = { yearBreak: 3, eve: 2, sanNiang: 1, home: 1, mansion: 2 }
 
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 
@@ -59,6 +60,7 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
   const reasons: string[] = []
   const warnings: string[] = []
   let blocked = false
+  let held = false
 
   const rules = dayRules(a, purpose)
   if (rules.nothing) {
@@ -71,7 +73,7 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
   }
   if (rules.onlyListed) warnings.push(rules.onlyListed.length ? `The almanac allows only ${rules.onlyListed.map(enActivity).join(', ')} today and nothing else (餘事勿取).` : 'The almanac allows nothing beyond everyday business today (餘事勿取).')
   if (rules.wedding) {
-    const { yearBreak, eve, sanNiang } = rules.wedding
+    const { yearBreak, eve, sanNiang, home, mansion } = rules.wedding
     if (yearBreak) {
       score -= WEDDING_COST.yearBreak
       warnings.push('The day clashes with the year (歲破), which many families avoid for a wedding.')
@@ -83,6 +85,14 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
     if (sanNiang) {
       score -= WEDDING_COST.sanNiang
       warnings.push(`Lunar day ${sanNiang}, a San Niang day (三娘煞): some families avoid it for weddings.`)
+    }
+    if (home) {
+      score -= WEDDING_COST.home
+      warnings.push(`A day old books keep free of weddings and long trips home (${home}).`)
+    }
+    if (mansion) {
+      score -= WEDDING_COST.mansion
+      warnings.push(`The old almanac's star of the day (${a.mansion}) isn't one for weddings.`)
     }
   }
   const hit = purpose.terms.filter((t) => a.yi.includes(t))
@@ -113,7 +123,7 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
     score -= 2
     warnings.push(`Officer ${a.officer} ${a.officerEn} is unfavourable for new starts.`)
   }
-  if (a.mansionLucky) {
+  if (rules.mansionGood) {
     score += 1
     reasons.push(`Lucky mansion ${a.mansion}.`)
   }
@@ -126,9 +136,15 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
       blocked = true
       warnings.push(`The day branch ${branch} clashes your day branch ${day.branch} (your own 破日).`)
     }
-    if (clashes(branch, year.branch)) {
+    // The birth year counts first (協紀辨方書 卷33): a clash of the stems too rules the day out, one of the animals alone holds it at Fair.
+    const byYear = yearClash({ stem, branch }, year)
+    if (byYear === 'animal') {
+      held = true
       score -= 3
-      warnings.push(`The day branch ${branch} clashes your year branch ${year.branch} (your animal).`)
+      warnings.unshift(`The day branch ${branch} clashes your year branch ${year.branch} (your animal).`)
+    } else if (byYear) {
+      blocked = true
+      warnings.unshift(`The day ${stem}${branch} clashes your birth year ${year.stem}${year.branch}, stem and branch (${byYear === 'same' ? '天比地沖' : '天剋地沖'}).`)
     }
     const f = meetPillar(stem, branch, chart.pillars, chart.strength)
     personal = f.verdict
@@ -149,14 +165,14 @@ export function rateDay(a: Almanac, stem: Stem, branch: Branch, opts: FindOption
   }
 
   const hours = bestHours(a, purpose, chart, opts.daytimeOnly ?? true)
-  return { stem, branch, score: blocked ? -99 : Math.round(score * 10) / 10, grade: blocked ? 'Avoid' : cap(gradeOf(score), rules), reasons, warnings, personal, hours, rules }
+  return { stem, branch, score: blocked ? -99 : Math.round(score * 10) / 10, grade: blocked ? 'Avoid' : cap(gradeOf(score), rules, held), reasons, warnings, personal, hours, rules }
 }
 
 const gradeOf = (score: number): GoodDay['grade'] => (score >= 7 ? 'Excellent' : score >= 4 ? 'Good' : score >= 1 ? 'Fair' : 'Avoid')
 
-/** "Nothing else" keeps a day at Fair, a wedding custom against it at Good, whatever its points. */
-function cap(g: GoodDay['grade'], rules: DayRules): GoodDay['grade'] {
-  if (rules.onlyListed && (g === 'Excellent' || g === 'Good')) return 'Fair'
+/** "Nothing else" and a clash with the person's birth animal keep a day at Fair, a wedding custom against it at Good, whatever its points. */
+function cap(g: GoodDay['grade'], rules: DayRules, held: boolean): GoodDay['grade'] {
+  if ((held || rules.onlyListed) && (g === 'Excellent' || g === 'Good')) return 'Fair'
   return rules.wedding && g === 'Excellent' ? 'Good' : g
 }
 
@@ -185,6 +201,7 @@ export function judgeHour(h: AlmanacHour, dayClash: Branch, purpose: Purpose, ch
   const element = chart?.strength.favourable.includes(el) ? true : chart?.strength.unfavourable.includes(el) ? false : null
   const mine = (key: string) => !!chart && clashes(h.branch, chart.pillars.find((p) => p.key === key)!.branch)
   const clashMyDay = mine('day')
+  const clashMyYear = mine('year')
   let score = h.lucky ? 2 : -1
   if (clashDay) score -= 2
   if (fits.length) score += 1
@@ -193,7 +210,8 @@ export function judgeHour(h: AlmanacHour, dayClash: Branch, purpose: Purpose, ch
   if (chart?.strength.favourable.includes(STEM_INFO[h.stem].element)) score += 0.5
   // A clash or a warning against this very matter outweighs a lucky hour god.
   const poor = clashDay || clashMyDay || against.length > 0 || score < 0 || (nothing && score < 2)
-  return { score, rating: poor ? 'poor' : score >= 2 && !nothing ? 'good' : 'fair', clashDay, fits, against, nothing, clashMyDay, clashMyYear: mine('year'), element }
+  // An hour against the birth year is fair at best (J82).
+  return { score, rating: poor ? 'poor' : score >= 2 && !nothing && !clashMyYear ? 'good' : 'fair', clashDay, fits, against, nothing, clashMyDay, clashMyYear, element }
 }
 
 function bestHours(a: Almanac, purpose: Purpose, chart?: FindOptions['chart'], daytimeOnly = true): HourPick[] {

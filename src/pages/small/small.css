@@ -8,11 +8,23 @@
 .seven-line.good { border-left-color: var(--moo-green); }
 .seven-line.care { border-left-color: var(--accent); }
 .seven-line p { margin: 0.2rem 0 0; }
-.seven-grid { display: grid; gap: 0.6rem; }
-.seven-grid h5 { margin: 0 0 0.2rem; font-size: 0.95rem; }
-.seven-grid ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(4rem, 1fr)); gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
-.seven-grid li { display: grid; justify-items: center; padding: 0.3rem 0.1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card); }
-.seven-grid li span { font-size: 0.8rem; color: var(--muted); }
+.nine-rows { width: 100%; border-collapse: collapse; table-layout: fixed; font-variant-numeric: tabular-nums; }
+.nine-rows th { width: 4.4rem; padding: 0.4rem 0.2rem 0.4rem 0.5rem; text-align: left; font-size: 0.85rem; font-weight: 400; color: var(--muted); }
+.nine-rows td { padding: 0.4rem 0; text-align: center; font-weight: 600; }
+.nine-rows tr:nth-child(odd) { background: var(--moo-gold-soft); }
+.nine-list { display: grid; gap: 0.3rem; margin: 0.3rem 0 0.8rem; padding: 0; list-style: none; }
+.nine-list li { display: grid; grid-template-columns: 1.8rem 1fr; }
+.nine-list small { color: var(--muted); }
+.small-art small { white-space: nowrap; }
+.small-art h5 { margin: 0.6rem 0 0.2rem; font-size: 0.95rem; }
+.life-bars { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.life-bars li { display: grid; grid-template-columns: minmax(0, 44%) minmax(0, 1fr); align-items: center; gap: 0.5rem; min-height: 1.9rem; }
+.life-bars li:hover { background: var(--moo-gold-soft); }
+.life-name { font-size: 0.9rem; line-height: 1.35; }
+.life-track { display: flex; align-items: center; gap: 0.4rem; font-variant-numeric: tabular-nums; }
+.life-track i { height: 0.85rem; border-radius: 0 4px 4px 0; background: var(--gold); }
+.life-bars .now .life-track i { background: var(--accent); }
+.life-bars .now .life-name { font-weight: 600; }
 .year-pick { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
 .year-pick .btn { min-height: 44px; }
 .old-verse { margin: 0; padding: 0.5rem 0.8rem; border-left: 4px solid var(--border); }

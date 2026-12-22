@@ -21,5 +21,7 @@ export interface MonthdaysWords {
   yearDaysNote: string
   kala: Record<Kala, { name: string; what: string }>
   clash: string
+  /** The way to the card with the whole year (J79). */
+  wholeYear: string
   noDates: string
 }

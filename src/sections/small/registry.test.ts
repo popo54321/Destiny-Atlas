@@ -37,11 +37,11 @@ describe('the list of small arts', () => {
 
 describe('beside Readings and Year ahead', () => {
   it('stands with its own culture, or with everything', () => {
-    expect(ids(smallArtsBeside('birth', ['thai'], false))).toEqual(['seven'])
+    expect(ids(smallArtsBeside('birth', ['thai'], false))).toEqual(['seven', 'life-graph'])
     expect(ids(smallArtsBeside('birth', ['chinese'], false))).toEqual([])
     expect(ids(smallArtsBeside('birth', ['thai', 'chinese'], true))).toEqual(['seven', 'maya'])
     expect(ids(smallArtsBeside('year', ['korean'], false))).toEqual(['korean', 'careful-years'])
-    expect(ids(smallArtsBeside('year', ['thai'], false))).toEqual([])
+    expect(ids(smallArtsBeside('year', ['thai'], false))).toEqual(['year-weekdays'])
   })
   it('follows a people shown with a culture, and stops after two', () => {
     const [seven, maya] = SMALL_ARTS

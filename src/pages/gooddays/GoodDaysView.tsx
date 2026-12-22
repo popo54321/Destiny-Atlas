@@ -243,6 +243,10 @@ function GoodDays() {
   const search = `${w.searchLine(lang === 'th' ? purpose.th : purpose.en, span, shortDate(from, lang))}${two ? ` · ${p2.searchFor(names.a, names.b)}` : ''}${artLine}`
   const askPeople = !useChart || !who ? [] : two && second ? [who.person, second] : [who.person]
 
+  /** For the wedding customs: the women the days are read for, and the good days found. */
+  const brides = [person && { name: names.a, p: person }, personB && { name: names.b, p: personB }].flatMap((x) => (x && x.p.chart.input.gender === 'female' ? [{ name: x.name, animal: x.p.yearBranch }] : []))
+  const goodIsos = (two ? keptPairs : kept).filter((d) => d.grade === 'Good' || d.grade === 'Excellent').map((d) => d.iso)
+
   const shareCard = goodDaysCard(ranked, purpose, lang)
 
   return (
@@ -317,7 +321,7 @@ function GoodDays() {
         </>
       )}
       {arts.includes('thai') && REGION_PURPOSES.includes(purpose.id) && <RegionFold lang={lang} />}
-      {WEDDING.has(purpose.id) && <WeddingCustoms arts={arts} north={region === 'chiangmai'} lang={lang} />}
+      {WEDDING.has(purpose.id) && <WeddingCustoms arts={arts} north={region === 'chiangmai'} brides={brides} from={from} days={goodIsos} lang={lang} />}
       <Fold main className="gd-every" title={w.everyDay} note={w.everyDayNote} openTitle={w.hideEveryDay}>
         {!wide && <ArtMethods arts={arts} lang={lang} />}
         <PurposeNote purpose={purpose} lang={lang} arts={arts} />
