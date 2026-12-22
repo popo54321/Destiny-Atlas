@@ -73,7 +73,7 @@ describe('Vedic plain-English mode', () => {
     // Tokyo, 2000: the Mars check is present in the detail, so the plain text flags it too.
     const t = readingFor(PEOPLE[2][1])
     expect(t.sections.find((s) => s.id === 'love')!.paragraphs.join(' ')).toContain('present')
-    expect(t.sections.find((s) => s.id === 'love')!.plain!.join(' ')).toContain('would flag')
+    expect(t.sections.find((s) => s.id === 'love')!.plain!.join(' ')).toContain('Yours has that fiery streak')
   })
 
   it('covers every branch across many random births', { timeout: 30000 }, () => {

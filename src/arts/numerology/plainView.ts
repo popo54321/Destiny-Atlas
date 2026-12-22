@@ -72,7 +72,7 @@ const EN: PlainNumerologyView = {
   master: 'rare double number',
   karmic: (n) => `a lesson to learn (${n})`,
   coreNote:
-    'Each number is worked out by adding digits until one is left, as Hans Decoz teaches. Gold tiles hold a rare double number (11, 22 or 33, called a master number), kept whole because it asks more of you. A red tag marks a habit to correct, found on the way to the number (13, 14, 16 or 19, called a karmic debt).',
+    'Each number is worked out by adding digits until one is left, as Hans Decoz teaches. 15/6 means the digits came to 15, and 1 + 5 makes 6: read it as a 6. Gold tiles hold a rare double number (11, 22 or 33, called a master number), kept whole because it asks more of you. A red tag marks a habit to correct, found on the way to the number (13, 14, 16 or 19, called a karmic debt).',
   allLetters: 'all letters',
   gridTitle: ['How often each number turns up in your name', 'inclusion grid'],
   gridNote: 'Each square counts the letters of one number in your name. Red squares are numbers your name lacks: things life asks you to learn. The outlined square is the number your name holds most: your strongest drive.',
@@ -129,7 +129,7 @@ const TH: PlainNumerologyView = {
   master: 'เลขคู่หายาก',
   karmic: (n) => `นิสัยที่ควรแก้ (${n})`,
   coreNote:
-    'แต่ละเลขได้จากการบวกตัวเลขไปเรื่อยๆ จนเหลือหลักเดียว ตามวิธีของฮันส์ เดโคซ ช่องสีทองคือเลขคู่หายาก (เลขมาสเตอร์ 11 22 หรือ 33) เก็บไว้ทั้งตัวเพราะเป็นเลขพิเศษ ป้ายสีแดงคือนิสัยที่ควรแก้ (เลขหนี้กรรม 13 14 16 หรือ 19)',
+    'แต่ละเลขได้จากการบวกตัวเลขไปเรื่อยๆ จนเหลือหลักเดียว ตามวิธีของฮันส์ เดโคซ 15/6 แปลว่าบวกได้ 15 แล้ว 1 + 5 เหลือ 6 ให้ดูที่เลข 6 ช่องสีทองคือเลขคู่หายาก (เลขมาสเตอร์ 11 22 หรือ 33) เก็บไว้ทั้งตัวเพราะเป็นเลขพิเศษ ป้ายสีแดงคือนิสัยที่ควรแก้ (เลขหนี้กรรม 13 14 16 หรือ 19)',
   allLetters: 'ทุกตัว',
   gridTitle: ['แต่ละเลขมีอยู่ในชื่อคุณกี่ตัว', 'ตารางนับเลขในชื่อ'],
   gridNote: 'แต่ละช่องนับตัวอักษรของเลขนั้นในชื่อคุณ ช่องสีแดงคือเลขที่ชื่อคุณไม่มี เป็นเรื่องที่ควรฝึก ช่องที่มีกรอบคือเลขที่มีมากที่สุด เป็นเรื่องที่คุณถนัดและชอบที่สุด',

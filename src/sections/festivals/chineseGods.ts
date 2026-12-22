@@ -59,7 +59,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
       b('Meats and rice wine only on the lower tables, for the gods under him.', 'เนื้อสัตว์และเหล้าวางโต๊ะชั้นล่าง สำหรับเทพเจ้าองค์อื่นที่ลดหลั่นลงมา'),
       b('A pair of tall sugar cane stalks beside the table.', 'ต้นอ้อย 1 คู่ตั้งข้างโต๊ะ'),
     ],
-    whatToDo: [b('Set the table outdoors in front of the house, early in the morning.', 'ตั้งโต๊ะกลางแจ้งหน้าบ้านตั้งแต่เช้า'), b('The full greeting is to kneel three times and bow nine times. A simple wai is fine too.', 'แบบเต็มพิธีคือคุกเข่า 3 ครั้ง คำนับ 9 ครั้ง ไหว้ธรรมดาก็ได้')],
+    whatToDo: [b('Set the table outdoors in front of the house, early in the morning.', 'ตั้งโต๊ะกลางแจ้งหน้าบ้านตั้งแต่เช้า'), b('The full greeting is to kneel three times and bow nine times. Simply pressing your palms together is fine too.', 'แบบเต็มพิธีคือคุกเข่า 3 ครั้ง คำนับ 9 ครั้ง ไหว้ธรรมดาก็ได้')],
     avoid: [SMOKE],
     sources: [SRC.jade, SRC.jadeTh, SRC.thairath2570],
   },
@@ -114,7 +114,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
     kind: 'shrine',
     when: b('The 24th day of the sixth Chinese lunar month is his birthday in legend. Taiwan keeps the 13th day of the fifth month.', 'วันที่ 24 เดือน 6 ตามปฏิทินจีน เป็นวันประสูติตามตำนาน ส่วนไต้หวันถือวันที่ 13 เดือน 5'),
     whatFor: b(
-      'Guan Yu was a general in the time of the Three Kingdoms, remembered for keeping his word. Shop owners, police officers and people starting a business pray to him for honest dealings and courage.',
+      'Guan Yu was a Chinese general about 1,800 years ago (the Three Kingdoms), remembered for keeping his word. Shop owners, police officers and people starting a business pray to him for honest dealings and courage.',
       'กวนอูเป็นแม่ทัพสมัยสามก๊ก ที่คนนับถือเพราะรักษาคำพูด เจ้าของร้าน ตำรวจ และคนทำธุรกิจนิยมไหว้ขอให้เจอคนซื่อตรงและมีความกล้า',
     ),
     offerings: [FRUIT_TEA],

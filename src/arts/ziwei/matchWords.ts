@@ -52,7 +52,7 @@ export const ZIWEI_MATCH_PLAIN_EN: ZiweiMatchPlainWords = {
     父母: 'parents',
   },
   hua: {
-    祿: (o, me, area) => `${o} brings ${me} luck and money when it comes to ${area}.`,
+    祿: (o, me, area) => `${o} brings ${me} luck when it comes to ${area}.`,
     權: (o, me, area) => `${o} gives ${me} more drive and more say when it comes to ${area}.`,
     科: (o, me, area) => `${o} helps ${me}'s good name when it comes to ${area}.`,
     忌: (o, me, area) => `${o} can be a source of worry for ${me} when it comes to ${area}.`,

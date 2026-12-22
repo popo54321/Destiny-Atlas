@@ -32,7 +32,7 @@ export const ASIAN_STONES: Stone[] = [
     colours: ['clear', 'yellow'],
     wishes: ['work', 'luck', 'protection'],
     saidToHelp: b(
-      'Thai sellers call it ไหมทอง, "gold silk", for the golden threads inside. Western crystal sellers say it makes your wishes stronger, clears your head, pushes away bad energy and builds confidence. The Romans and the Chinese both wore it for strength.',
+      'Thai sellers call it “gold silk” (ไหมทอง), for the golden threads inside. Western crystal sellers say it makes your wishes stronger, clears your head, pushes away bad energy and builds confidence. The Romans and the Chinese both wore it for strength.',
       'เรียกกันว่าไหมทองตามเส้นสีทองข้างใน คนขายคริสตัลฝั่งตะวันตกว่าช่วยหนุนให้สมหวังง่ายขึ้น คิดได้ชัด ไล่พลังไม่ดี และเพิ่มความมั่นใจ ชาวโรมันและชาวจีนเคยใส่เป็นเครื่องรางเสริมพลัง',
     ),
     whatItIs: b(

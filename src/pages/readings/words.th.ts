@@ -19,7 +19,7 @@ export const TH: ReadingsPageWords = {
   atAGlance: 'ดูสรุป',
   readTogetherTitle: 'อ่านรวมกัน',
   allSystemsNote: 'สรุปสั้นๆ ของแต่ละศาสตร์ อยากอ่านละเอียด เปิดดูดวงแบบเต็มด้านล่าง',
-  groupNote: (name) => `สรุปของแต่ละศาสตร์ใน${name}เทียบกัน อยากอ่านละเอียด เปิดศาสตร์นั้นด้านล่าง`,
+  groupNote: (name) => `สรุปของศาสตร์${name}แต่ละศาสตร์ วางเทียบกัน อยากอ่านละเอียด เปิดศาสตร์นั้นด้านล่าง`,
   acrossTraditions: 'เทียบกับตำราอื่น',
   whereTheyMeet: 'ตรงไหนที่ตรงกัน',
   tradition: (name) => `ศาสตร์${name}`,

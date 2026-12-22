@@ -25,6 +25,9 @@ export interface BaziYaWords {
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 const VERDICT_WORD: Record<Verdict, string> = { favourable: 'a good year', mixed: 'a mixed year', challenging: 'a demanding year' }
 
+/** Areas to take care of, areas that help, and the ones that are both. */
+export const splitAreas = <T>({ care, help }: { care: T[]; help: T[] }) => ({ care: care.filter((k) => !help.includes(k)), help: help.filter((k) => !care.includes(k)), both: care.filter((k) => help.includes(k)) })
+
 /** A Bazi month in plain words: what each half brings, whether it helps, and where to take care. */
 function baziMonth(f: PlainFacts): string {
   const theme = BAZI_WORDS.en.rolePlain
@@ -38,9 +41,10 @@ function baziMonth(f: PlainFacts): string {
       : both
         ? `Early in the month: ${a}. Later: ${b}. ${f.stemTone === 'good' ? 'Both go your way.' : 'Both take extra effort.'}`
         : `Early in the month: ${a}${tone(f.stemTone)}. Later: ${b}${tone(f.branchTone)}.`
-  const { care, help } = areasOf(f)
+  // An area that gets both friction and help is said once, not as a warning and a promise side by side.
+  const { care, help, both: mixed } = splitAreas(areasOf(f))
   const area = PLAIN_LUCK.en.area
-  return [head, care.length ? `Take care with ${list(care.map((k) => area[k]))}.` : '', help.length ? `Help comes through ${list(help.map((k) => area[k]))}.` : ''].filter(Boolean).join(' ')
+  return [head, care.length ? `Take care with ${list(care.map((k) => area[k]))}.` : '', help.length ? `Help comes through ${list(help.map((k) => area[k]))}.` : '', mixed.length ? `Expect some friction and some help with ${list(mixed.map((k) => area[k]))}.` : ''].filter(Boolean).join(' ')
 }
 
 export const BAZI_YA_EN: BaziYaWords = {
@@ -50,7 +54,7 @@ export const BAZI_YA_EN: BaziYaWords = {
   },
   monthText: baziMonth,
   monthTerm: (gz) => `Month pillar ${gz} (月柱). The Chinese month starts about the 6th.`,
-  yearTitle: (v) => `The Chinese year turns: on balance ${VERDICT_WORD[v]} for you`,
+  yearTitle: (v) => `A new Bazi year begins: on the whole, ${VERDICT_WORD[v]} for you`,
   yearTerm: (gz) => `${gz} year (流年), counted from 立春, the start of spring in the Chinese solar calendar`,
   luckTitle: 'A new ten-year stretch of your life begins',
   luckTerm: (stem, branch) => `Ten-year luck pillar ${stem}${branch} (大運)`,

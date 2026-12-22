@@ -12,6 +12,23 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Easier to read, even if you are new to all this',
+      notes: [
+        'Every page now says things in everyday words first. The arts’ own words come after, for people who know them.',
+        'On Birth details, “Download all” is now “Save people to a file”, and “Load from file” is “Open people from a file”.',
+      ],
+    },
+    th: {
+      title: 'อ่านง่ายขึ้น ไม่ต้องรู้เรื่องดวงมาก่อน',
+      notes: [
+        'ทุกหน้าอธิบายด้วยคำธรรมดาก่อน แล้วค่อยตามด้วยคำเฉพาะของแต่ละศาสตร์',
+        'ในหน้าข้อมูลวันเกิด ปุ่ม “ดาวน์โหลดทั้งหมด” เปลี่ยนเป็น “บันทึกรายชื่อเป็นไฟล์” และ “โหลดจากไฟล์” เปลี่ยนเป็น “เปิดรายชื่อจากไฟล์”',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'A cow for every topic',
       notes: ['Every topic on the home page now has the Holy Moo cow, each one holding something different: a lantern for festivals, a prayer book for chants, a number plate for lucky numbers. Charms and Year ahead also have new icons in the menu.'],
     },

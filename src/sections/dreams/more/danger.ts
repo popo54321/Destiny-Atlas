@@ -31,7 +31,7 @@ export const DANGER_DREAMS: Dream[] = [
     },
     chinese: { says: { en: 'Not good: a boat or carriage breaking apart is unlucky.', th: 'ไม่ดี เรือหรือรถพังถือว่าไม่เป็นมงคล' }, lines: ['船車破碎主不祥'] },
     western: { says: { en: 'Gloomy. Miller reads an accident as a warning to put off travelling for a little while.', th: 'ออกไปทางร้าย มิลเลอร์ว่าฝันถึงอุบัติเหตุเป็นการเตือนให้งดเดินทางสักพัก' } },
-    calm: { en: 'Two books are wary and the Thai pages find good news in it. It can’t foretell a crash. Belt or helmet on and no driving when sleepy, as on any day.', th: 'สองตำราไม่ค่อยดี แต่ฝั่งไทยว่ามีข่าวดี ฝันบอกล่วงหน้าไม่ได้ว่าจะเกิดอุบัติเหตุ คาดเข็มขัด ใส่หมวกกันน็อก ง่วงก็อย่าขับ เหมือนทุกวัน' },
+    calm: { en: 'Two books are wary and Thai belief finds good news in it. It can’t foretell a crash. Belt or helmet on and no driving when sleepy, as on any day.', th: 'สองตำราไม่ค่อยดี แต่ฝั่งไทยว่ามีข่าวดี ฝันบอกล่วงหน้าไม่ได้ว่าจะเกิดอุบัติเหตุ คาดเข็มขัด ใส่หมวกกันน็อก ง่วงก็อย่าขับ เหมือนทุกวัน' },
     sources: [thairath('dream/2898170', '10 คำทำนายฝันว่ารถชน หมายความว่าอย่างไร ดีหรือไม่ พร้อมเลขนำโชค'), WONGNAI, ZHOU, MILLER],
   },
   {
@@ -49,7 +49,7 @@ export const DANGER_DREAMS: Dream[] = [
       lines: ['與賊同行大吉利', '己身作賊所求得', '強賊入宅主家破'],
     },
     western: { says: { en: 'Catching or chasing a thief means you win. A break-in means your name may be questioned, and courage sees you through.', th: 'ไล่จับขโมยได้ ทายว่าจะชนะ ถ้าบ้านโดนงัดแปลว่าอาจมีคนพูดให้เสียชื่อ แต่ถ้ากล้าสู้ก็จะผ่านไปได้' } },
-    calm: { en: 'The books disagree, and the Thai page on stolen money is the cheerful one. Check the door is locked, then sleep.', th: 'ตำราว่าไม่ตรงกัน แต่ฝันว่าโดนขโมยเงินในตำราไทยเป็นฝันดี เช็กประตูให้ล็อกแล้วนอนต่อได้เลย' },
+    calm: { en: 'The books disagree, and the Thai reading for stolen money is the cheerful one. Check the door is locked, then sleep.', th: 'ตำราว่าไม่ตรงกัน แต่ฝันว่าโดนขโมยเงินในตำราไทยเป็นฝันดี เช็กประตูให้ล็อกแล้วนอนต่อได้เลย' },
     sources: [THAIRATH_30, sanook(337362, 'ฝันว่าโดนขโมยเงิน ทำนายฝันหมายถึงอะไร พร้อมเลขเด็ดตามความเชื่อ'), ZHOU, MILLER],
   },
   {
@@ -59,7 +59,7 @@ export const DANGER_DREAMS: Dream[] = [
     names: { en: 'Being shot, or a gun', th: 'โดนยิง หรือปืน' },
     keywords: ['shot', 'being shot', 'gun', 'shoot', 'shooting', 'gunshot', 'bullet', 'โดนยิง', 'ถูกยิง', 'ยิง', 'ปืน', 'ยิงกัน', 'ลูกปืน', 'กระสุน'],
     thai: {
-      says: { en: 'A hard spell that passes, because someone helps you. Shot and unhurt means a new start: a new job, new friends or a new love. Another page says what you are working on will succeed.', th: 'จะเจอเรื่องลำบากแต่ผ่านไปได้เพราะมีคนช่วย ถ้าโดนยิงแต่ไม่เป็นไร ทายว่าจะได้เริ่มสิ่งใหม่ ทั้งงาน เพื่อน และความรัก อีกหน้าหนึ่งว่าสิ่งที่ทำอยู่จะสำเร็จ' },
+      says: { en: 'A hard spell that passes, because someone helps you. Shot and unhurt means a new start: a new job, new friends or a new love. Another source says what you are working on will succeed.', th: 'จะเจอเรื่องลำบากแต่ผ่านไปได้เพราะมีคนช่วย ถ้าโดนยิงแต่ไม่เป็นไร ทายว่าจะได้เริ่มสิ่งใหม่ ทั้งงาน เพื่อน และความรัก อีกแหล่งหนึ่งว่าสิ่งที่ทำอยู่จะสำเร็จ' },
       numbers: [nums('thairath', '00 18 08 108 538 804 883 953'), nums('wongnai', '19 91 119')],
     },
     chinese: { says: { en: 'The old book has arrows instead of guns: someone shooting at you means a traveller is on the way to you, and shooting at someone means you will travel far.', th: 'ในตำราเก่ามีแต่ธนู มีคนยิงเรา ทายว่าจะมีคนเดินทางมาหา เรายิงคนอื่นแปลว่าจะได้เดินทางไกล' }, lines: ['人射己有行人至', '己射人必主遠行'] },
@@ -152,13 +152,13 @@ export const DANGER_DREAMS: Dream[] = [
     icon: '🌊',
     names: { en: 'Drowning', th: 'จมน้ำ' },
     keywords: ['drown', 'drowning', 'drowned', 'under water', 'cannot breathe', 'จมน้ำ', 'ตกน้ำ', 'สำลักน้ำ', 'จมทะเล', 'หายใจไม่ออก'],
-    thai: { says: { en: 'A bad sign in the Thai pages: a heavy spell of bad luck.', th: 'ตำราไทยว่าไม่ดี ช่วงนี้อาจมีเคราะห์ ให้ระวังตัว' }, numbers: [nums('thairath', '63 44 408')] },
+    thai: { says: { en: 'A bad sign in Thai belief: a heavy spell of bad luck.', th: 'ตำราไทยว่าไม่ดี ช่วงนี้อาจมีเคราะห์ ให้ระวังตัว' }, numbers: [nums('thairath', '63 44 408')] },
     chinese: {
       says: { en: 'Better. Being in water is very lucky, but falling in and not getting out is bad.', th: 'ดีกว่า อยู่ในน้ำถือว่าโชคดีมาก แต่ถ้าตกน้ำแล้วขึ้นไม่ได้ถือว่าไม่ดี' },
       lines: ['自在水中大吉利', '自跌水中不出凶'],
     },
     western: { says: { en: 'Loss, unless you are rescued: then you rise to wealth and honour. Going to help someone who is drowning brings you happiness you have earned.', th: 'จะเสียของ แต่ถ้ามีคนช่วยขึ้นมาได้ ทายว่าจะร่ำรวยมีเกียรติ ถ้าเราไปช่วยคนจมน้ำ จะได้ความสุขที่สมควรได้' } },
-    calm: { en: 'The Thai page is plain that it means bad luck, and many people make merit to feel better. Being pulled out turns it lucky. If everything feels like too much right now, ask for a hand early.', th: 'ตำราไทยว่าตรงๆ ว่าไม่ดี หลายคนจึงไปทำบุญให้สบายใจ ถ้ามีคนช่วยขึ้นมาได้กลับเป็นฝันดี ถ้าช่วงนี้รู้สึกว่าอะไรๆ หนักเกินไป บอกให้คนช่วยแต่เนิ่นๆ' },
+    calm: { en: 'Thai belief says plainly that it means bad luck, and many people do a good deed (make merit) to feel better. Being pulled out turns it lucky. If everything feels like too much right now, ask for a hand early.', th: 'ตำราไทยว่าตรงๆ ว่าไม่ดี หลายคนจึงไปทำบุญให้สบายใจ ถ้ามีคนช่วยขึ้นมาได้กลับเป็นฝันดี ถ้าช่วงนี้รู้สึกว่าอะไรๆ หนักเกินไป บอกให้คนช่วยแต่เนิ่นๆ' },
     sources: [THAIRATH_15, ZHOU, MILLER],
   },
 ]

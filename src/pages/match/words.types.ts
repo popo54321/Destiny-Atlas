@@ -33,6 +33,7 @@ export interface MatchPageWords {
   and: (a: string | number, b: string | number) => string
   ofArtsSayGood: (good: string | number, length: string | number, x: string | number, score: string | number, x2: string | number) => string
   scoreInEachArt: string
+  scoreScale: string
   compatibility: string
   twoSavedPeopleCompared: string
   compatibilityNeedsTwoPeople: string

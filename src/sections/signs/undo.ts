@@ -38,10 +38,10 @@ export const UNDO_WAYS: readonly UndoWay[] = [
   {
     id: 'thai-sadoh-khro',
     tradition: 'thai',
-    names: { en: 'Making merit to lift bad luck', th: 'ทำบุญสะเดาะเคราะห์' },
-    what: { en: 'Doing good to turn bad luck into good. Sanook says it mostly helps the mind feel at ease.', th: 'ทำความดีเพื่อเปลี่ยนร้ายให้เป็นดี สนุกบอกว่าช่วยเรื่องใจเป็นหลัก' },
+    names: { en: 'Doing good deeds (making merit) to lift bad luck', th: 'ทำบุญสะเดาะเคราะห์' },
+    what: { en: 'Doing good to turn bad luck into good. The Thai website Sanook says it mostly helps the mind feel at ease.', th: 'ทำความดีเพื่อเปลี่ยนร้ายให้เป็นดี สนุกบอกว่าช่วยเรื่องใจเป็นหลัก' },
     how: [
-      { en: 'Keep the five precepts.', th: 'ถือศีลห้า' },
+      { en: 'Keep the five Buddhist rules: no killing, stealing, cheating on a partner, lying or alcohol.', th: 'ถือศีลห้า' },
       { en: 'Offer flowers, incense, candles or lamp oil at a temple.', th: 'ถวายดอกไม้ ธูปเทียน หรือน้ำมันตะเกียงที่วัด' },
       { en: 'Give a set of everyday needs to monks (สังฆทาน).', th: 'ถวายสังฆทาน' },
       { en: 'Pay for a coffin for someone who has no one, or give to the poor.', th: 'บริจาคโลงศพให้ศพไร้ญาติ หรือบริจาคให้คนยากไร้' },
@@ -63,12 +63,12 @@ export const UNDO_WAYS: readonly UndoWay[] = [
     id: 'thai-suep-chata',
     tradition: 'thai',
     names: { en: 'The northern Thai rite to lengthen your fate', th: 'สืบชะตา' },
-    what: { en: 'A northern (Lanna) ceremony to get a stuck fate moving again. ฐานเศรษฐกิจ explains that สะเดาะเคราะห์ is for a fate already cut short, and สืบชะตา for one that is stuck.', th: 'พิธีของล้านนาเพื่อให้ชะตาที่ติดขัดเดินต่อได้ ฐานเศรษฐกิจอธิบายว่าสะเดาะเคราะห์ใช้กับชะตาที่ขาด ส่วนสืบชะตาใช้กับชะตาที่ติดขัด' },
+    what: { en: 'A northern (Lanna) ceremony to get a stuck fate moving again. The Thai newspaper Thansettakij says this rite (สืบชะตา) is for a fate that is stuck, while lifting bad luck (สะเดาะเคราะห์) is for one already cut short.', th: 'พิธีของล้านนาเพื่อให้ชะตาที่ติดขัดเดินต่อได้ หนังสือพิมพ์ฐานเศรษฐกิจอธิบายว่าสะเดาะเคราะห์ใช้กับชะตาที่ขาด ส่วนสืบชะตาใช้กับชะตาที่ติดขัด' },
     how: [
       { en: 'A ritual leader (ปู่จ๋าน) asks forgiveness, invites the gods and makes the offerings.', th: 'ปู่จ๋านนำกล่าวขอขมา อัญเชิญเทวดา และถวายเครื่องบูชา' },
-      { en: 'Monks give the precepts and chant.', th: 'พระสงฆ์ให้ศีลและสวดมนต์' },
+      { en: 'Monks give the five Buddhist rules to keep, and chant.', th: 'พระสงฆ์ให้ศีลและสวดมนต์' },
       { en: 'The person sits under a frame of wooden props (ไม้ค้ำ), with sacred thread (สายสิญจน์) round the head.', th: 'เจ้าของชะตานั่งใต้ซุ้มไม้ค้ำ มีสายสิญจน์วนรอบศีรษะ' },
-      { en: 'Holy water with ส้มป่อย leaves is sprinkled, then water is poured to share the merit.', th: 'ประพรมน้ำมนต์ส้มป่อย แล้วกรวดน้ำอุทิศส่วนกุศล' },
+      { en: 'Holy water with leaves of a climbing acacia (ส้มป่อย) is sprinkled, then water is poured to share the good deed (merit) with others.', th: 'ประพรมน้ำมนต์ส้มป่อย แล้วกรวดน้ำอุทิศส่วนกุศล' },
     ],
     sources: [S.thansettakij],
   },
@@ -79,7 +79,7 @@ export const UNDO_WAYS: readonly UndoWay[] = [
     what: { en: 'After an eclipse, the old advice was to bathe in holy water, or add salt to the bath if there is none, because salt is believed to soak up bad things.', th: 'คนโบราณแนะนำให้อาบน้ำมนต์หลังราหูอมจันทร์ ถ้าไม่มีให้ใส่เกลือในน้ำอาบ เพราะเชื่อว่าเกลือดูดสิ่งไม่ดี' },
     how: [
       { en: 'Bathe in holy water, or in water with salt in it.', th: 'อาบน้ำมนต์ หรือน้ำผสมเกลือ' },
-      { en: 'Pray, make merit and wear bright colours.', th: 'สวดมนต์ ทำบุญ และแต่งตัวสีสดใส' },
+      { en: 'Pray, do good deeds (make merit) and wear bright colours.', th: 'สวดมนต์ ทำบุญ และแต่งตัวสีสดใส' },
     ],
     sources: [S.thairathBath],
   },
@@ -89,7 +89,7 @@ export const UNDO_WAYS: readonly UndoWay[] = [
     names: { en: '“Broken pieces, peace”', th: 'พูดว่า “ซุ่ยซุ่ยผิงอัน”', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '碎碎平安' }] },
     what: { en: 'Said when something breaks. “Broken” (碎) sounds like “year” (歲), so the words become “peace year after year”.', th: 'พูดเมื่อของแตก “แตก” (碎) ออกเสียงเหมือน “ปี” (歲) คำนี้จึงกลายเป็น “ปลอดภัยทุกปี”' },
     how: [
-      { en: 'Say 碎碎平安 straight away.', th: 'พูด “碎碎平安” ทันที' },
+      { en: 'Say “suì suì píng ān” (碎碎平安) straight away.', th: 'พูด “碎碎平安” ทันที' },
       { en: 'At New Year, wrap the pieces in red paper and throw them out on the fifth day.', th: 'ถ้าเป็นช่วงปีใหม่ ห่อเศษด้วยกระดาษแดงแล้วทิ้งวันที่ห้า' },
     ],
     sources: [S.zhNewYear, S.supertaste],
@@ -100,7 +100,7 @@ export const UNDO_WAYS: readonly UndoWay[] = [
     names: { en: '“A child’s words don’t count”', th: '“คำเด็กไม่ถือสา”', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '童言无忌，大吉大利' }] },
     what: { en: 'A red paper strip put up at New Year to cancel any unlucky words a child says.', th: 'กระดาษแดงที่ติดช่วงปีใหม่ เพื่อแก้คำไม่เป็นมงคลที่เด็กเผลอพูด' },
     how: [
-      { en: 'Write 童言无忌，大吉大利 (“a child’s words don’t count; great luck”) on red paper.', th: 'เขียน “童言无忌，大吉大利” (คำเด็กไม่ถือสา โชคดีมากๆ) บนกระดาษแดง' },
+      { en: 'On red paper, write “a child’s words don’t count; great luck” (童言无忌，大吉大利).', th: 'เขียน “童言无忌，大吉大利” (คำเด็กไม่ถือสา โชคดีมากๆ) บนกระดาษแดง' },
       { en: 'Stick it on a doorpost.', th: 'ติดไว้ที่วงกบประตู' },
     ],
     sources: [S.sinica],

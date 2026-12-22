@@ -1,7 +1,7 @@
 // The dream diary (ROADMAP J32): what each person wrote about their dreams, kept in this browser.
 // PRIVATE: nothing here is sent anywhere, and nothing reads the text except the Dreams page, which
 // looks up dreams in the app's own list on the device. The only way out is the file people save
-// themselves with "Download all" on Birth details (exportPeople in people.ts).
+// themselves with "Save people to a file" on Birth details (exportPeople in people.ts).
 // people.ts imports this file, so this file must not import people.ts.
 import { KEYS, createStore, read, readJson, useStore, writeJson } from '../core/store/index.ts'
 

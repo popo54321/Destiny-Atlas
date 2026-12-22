@@ -15,7 +15,7 @@ const EN: InstallWords = {
   kindHomeScreen: 'an app on your home screen',
   kindWebsite: 'a website',
   updatesArriveByThemselves:
-    'New versions arrive by themselves. The website and the home screen app open the newest version whenever you are online. The Android app downloads it in the background and switches over when you next open the app or put it away. Your saved people stay on this device.',
+    'New versions arrive by themselves when you are online. The Android app downloads a new version first and shows it the next time you open the app. Your saved people stay on this device.',
   checkForNewVersion: 'Check for a new version',
   checking: 'Checking…',
   newVersionReady: 'A new version is ready.',
@@ -31,10 +31,10 @@ const EN: InstallWords = {
     'Android: tap “Download for Android” and open the file. Your phone will ask to let your browser “install unknown apps”: allow it for this download. The download page lists every version.',
   iphoneSteps: 'iPhone or iPad: open the iPhone web app in Safari, tap Share (the square with an arrow), then Add to Home Screen.',
   justUpdated: 'Holy Moo has just updated itself to the newest version.',
-  downloadingUpdate: (percent) => `Downloading the new version: ${percent}%. It switches over by itself when the app is next opened or put away.`,
+  downloadingUpdate: (percent) => `Downloading the new version: ${percent}%. You will have it the next time you open the app.`,
   newAndroidAppNeeded: 'This update needs the new Android app. Tap “Download for Android” below and install it over this one: your saved people stay.',
   get movingFromOldApp() {
-    return `Had the Android app before 17 December ${yearIn(2026, 'en')}? Your saved people stay in Chrome, not in the new app, so move them once: in the old app, go to Birth details and tap Download all, then install the new app and tap Load from file there.`
+    return `Had the Android app before 17 December ${yearIn(2026, 'en')}? The people you saved do not move to the new app by themselves. Move them once: in the old app, go to Birth details and tap “Save people to a file”. Then install the new app, go to Birth details there and tap “Open people from a file”.`
   },
   jumpToGetTheApp: 'Get the app for Android or iPhone',
 }

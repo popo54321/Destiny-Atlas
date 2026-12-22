@@ -151,7 +151,7 @@ export const THAI_UNDO: Readonly<Record<string, Both>> = {
   hair: { en: 'If it fell out in patches, tell it to a pregnant woman and let her say the good words.', th: 'ถ้าฝันว่าผมร่วงเป็นหย่อมๆ ให้เล่าให้คนท้องฟัง แล้วให้เขาช่วยพูดแก้ฝันให้' },
   dog: { en: 'If a dog bit you, tell it to a monk.', th: 'ถ้าฝันว่าโดนหมากัด ให้ไปเล่าให้พระฟัง' },
   fire: { en: 'Wash your face with water from a river or canal, and ask Phra Mae Khongkha, the goddess of rivers, to look after you.', th: 'เอาน้ำจากแม่น้ำลำคลองมาล้างหน้า แล้วขอให้พระแม่คงคาคุ้มครอง' },
-  toilet: { en: 'If you fell in, tell it in the middle of a bridge. The page adds that you will be well known.', th: 'ถ้าฝันว่าตกส้วม ให้ไปแก้ฝันที่กลางสะพาน ตำราว่าจะมีชื่อเสียง' },
+  toilet: { en: 'If you fell in, tell it in the middle of a bridge. It is also said to mean you will be well known.', th: 'ถ้าฝันว่าตกส้วม ให้ไปแก้ฝันที่กลางสะพาน ตำราว่าจะมีชื่อเสียง' },
   horse: { en: 'If you fell off, tell it where three roads meet, facing east.', th: 'ถ้าฝันว่าตกม้า ให้ไปแก้ฝันที่ทางสามแพร่ง หันหน้าไปทางทิศตะวันออก' },
   'cow-buffalo': { en: 'If you fell off, tell it where three roads meet.', th: 'ถ้าฝันว่าตกจากหลังวัวหรือควาย ให้ไปแก้ฝันที่ทางสามแพร่ง' },
   drowning: { en: 'If you couldn’t swim across, tell it in front of a Buddha image.', th: 'ถ้าฝันว่าว่ายน้ำข้ามไม่ไหว ให้ไปเล่าต่อหน้าพระพุทธรูป' },

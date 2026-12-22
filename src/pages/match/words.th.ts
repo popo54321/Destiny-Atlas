@@ -33,6 +33,7 @@ export const TH: MatchPageWords = {
   and: (a, b) => `${a} กับ ${b}`,
   ofArtsSayGood: (good, length, _x, score, x2) => `ศาสตร์ที่บอกว่าดีมี ${good} จาก ${length} ศาสตร์${x2} คะแนนเฉลี่ย ${score} จาก 100`,
   scoreInEachArt: 'คะแนนของแต่ละศาสตร์',
+  scoreScale: 'คะแนนเต็ม 100 ได้ 60 ขึ้นไปถือว่าดี 40 ลงมาถือว่าต้องใจเย็นกันหน่อย',
   compatibility: 'ดวงคู่',
   twoSavedPeopleCompared: 'เทียบดวงของสองคนที่บันทึกไว้ แต่ละศาสตร์มีวิธีดูของตัวเอง ผลจึงไม่ตรงกันเสมอไป',
   compatibilityNeedsTwoPeople: 'ดวงคู่ต้องมีสองคน เพิ่มข้อมูลวันเกิดของคนที่สองก่อน',

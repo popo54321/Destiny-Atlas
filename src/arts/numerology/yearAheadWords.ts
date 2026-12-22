@@ -12,7 +12,7 @@ export interface NumerologyYaWords {
 export const NUMEROLOGY_YA_EN: NumerologyYaWords = {
   monthTitle: (n) => `A month to ${PERSONAL_MONTH[n]}`,
   monthTerm: (shown) => `Personal Month ${shown}`,
-  yearTitle: (n) => `From today: ${PERSONAL_YEAR[n].theme.toLowerCase()}`,
+  yearTitle: (n) => `A new year begins: ${PERSONAL_YEAR[n].theme.toLowerCase()}`,
   yearText: (n) => PERSONAL_YEAR[n].text,
   yearTerm: (shown) => `Personal Year ${shown}`,
 }

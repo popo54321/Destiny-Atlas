@@ -67,7 +67,7 @@ export function LensChoices({ lang }: { lang: Lang }) {
               <div className="lens-row lens-arts">
                 <span className="small muted">{w.orOneArt}</span>
                 {severalArts.flatMap((c) => readyArts(groupInfo(c))).map((a) => (
-                  <Choice key={a} on={artOn(a)} onTap={() => setLens(toggled(lens, `art:${a}`))} label={systemText(a, lang).name} sub />
+                  <Choice key={a} on={artOn(a)} onTap={() => setLens(toggled(lens, `art:${a}`))} label={systemText(a, lang).name} note={w.artNote[a]} sub />
                 ))}
               </div>
             )}

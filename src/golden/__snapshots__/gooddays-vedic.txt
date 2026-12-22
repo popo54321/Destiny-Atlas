@@ -146,7 +146,7 @@
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–11:26: no auspicious work in that time.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     00:00-04:37 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
     04:37-08:08 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
@@ -164,7 +164,7 @@
     ! Amavasya (new moon): no new starts.
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     00:00-00:44 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
     00:44-06:43 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
@@ -182,7 +182,7 @@
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
     ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vyaghata yoga at sunrise: counted inauspicious.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     00:00-03:24 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
     03:24-08:08 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
@@ -987,7 +987,7 @@
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–11:26: no auspicious work in that time.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     00:00-04:37 poor Vishti (Bhadra) | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
     04:37-08:08 poor Vishti (Bhadra) + Chandrashtama | Vishti karana: no auspicious work | A bad period every Hindu almanac marks: don’t start anything important now.
@@ -1005,7 +1005,7 @@
     ! Amavasya (new moon): no new starts.
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     00:00-00:44 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
     00:44-06:43 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
@@ -1023,7 +1023,7 @@
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
     ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vyaghata yoga at sunrise: counted inauspicious.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     00:00-03:24 poor Amavasya + Chandrashtama | the new-moon tithi: no new starts | A bad period every Hindu almanac marks: don’t start anything important now.
     03:24-08:08 poor Chandrashtama | the Moon is in the 8th sign from yours: no new starts | The Moon is in its hardest place for you: rest, keep calm and don’t start anything important now.
@@ -1828,7 +1828,7 @@
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–11:26: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     00:00-04:37 poor วิษฏิ (ภัทรา) | กรณะวิษฏิ ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     04:37-08:08 poor วิษฏิ (ภัทรา) + จันทราษฏมะ | กรณะวิษฏิ ไม่ควรจัดงานมงคล | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
@@ -1846,7 +1846,7 @@
     ! อมาวสยา (วันจันทร์ดับ) ไม่เริ่มเรื่องใหม่
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     00:00-00:44 poor จันทราษฏมะ | ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิด ไม่เริ่มเรื่องใหม่ | ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ
     00:44-06:43 poor อมาวสยา + จันทราษฏมะ | ดิถีจันทร์ดับ ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
@@ -1864,7 +1864,7 @@
     + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
     ! ดวงจันทร์อยู่นักษัตรปุรพาษาฒ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! โยควยาฆาตะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     00:00-03:24 poor อมาวสยา + จันทราษฏมะ | ดิถีจันทร์ดับ ไม่เริ่มเรื่องใหม่ | ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้
     03:24-08:08 poor จันทราษฏมะ | ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิด ไม่เริ่มเรื่องใหม่ | ดวงจันทร์อยู่ตำแหน่งที่คุณต้องระวังที่สุด พักก่อน ใจเย็นๆ อย่าเพิ่งเริ่มเรื่องสำคัญ
@@ -2597,7 +2597,7 @@
     ! Krishna Chaturdashi: late in the waning fortnight, weaker for weddings and house-warming.
     ! Vishti (Bhadra) karana 00:00–11:26: no auspicious work in that time.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:23 poor, 12:23-13:48 poor, 13:48-00:00 poor
@@ -2609,7 +2609,7 @@
     + Thursday (Jupiter): a benefic weekday.
     ! Amavasya (new moon): no new starts.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-13:49 poor, 13:49-15:14 poor, 15:14-00:00 poor
@@ -2621,7 +2621,7 @@
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
     ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vyaghata yoga at sunrise: counted inauspicious.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     slots: 00:00-03:24 poor, 03:24-08:08 poor, 08:08-09:34 poor, 09:34-10:59 poor, 10:59-12:24 poor, 12:24-15:14 poor, 15:14-16:40 poor, 16:40-17:29 poor, 17:29-18:05 fair, 18:05-19:40 poor, 19:40-21:14 poor, 21:14-22:49 good, 22:49-00:00 poor
@@ -2984,7 +2984,7 @@
     ! กฤษณปักษ์ จตุรทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! กรณะวิษฏิ (ภัทรา) 00:00–11:26: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:23 poor, 12:23-13:48 poor, 13:48-00:00 poor
@@ -2996,7 +2996,7 @@
     + วันพฤหัสบดี (คุรุวาร) วันของดาวศุภเคราะห์
     ! อมาวสยา (วันจันทร์ดับ) ไม่เริ่มเรื่องใหม่
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-13:49 poor, 13:49-15:14 poor, 15:14-00:00 poor
@@ -3008,7 +3008,7 @@
     + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
     ! ดวงจันทร์อยู่นักษัตรปุรพาษาฒ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! โยควยาฆาตะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     slots: 00:00-03:24 poor, 03:24-08:08 poor, 08:08-09:34 poor, 09:34-10:59 poor, 10:59-12:24 poor, 12:24-15:14 poor, 15:14-16:40 poor, 16:40-17:29 poor, 17:29-18:05 fair, 18:05-19:40 poor, 19:40-21:14 poor, 21:14-22:49 good, 22:49-00:00 poor
@@ -3371,7 +3371,7 @@
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Vishti (Bhadra) karana 00:00–11:26: no auspicious work in that time.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:23 poor, 12:23-13:48 poor, 13:48-00:00 poor
@@ -3383,7 +3383,7 @@
     ! Amavasya (new moon): no new starts.
     ! The Moon is in Mula, a sharp (Tikshna) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-13:49 poor, 13:49-15:14 poor, 15:14-00:00 poor
@@ -3395,7 +3395,7 @@
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
     ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vyaghata yoga at sunrise: counted inauspicious.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
     slots note: The day and night choghadiya (eight each, from sunrise and from sunset, as most North Indian panchangs give them), with Rahu Kalam, Yamaganda, Gulika and Vishti (Bhadra) marked poor and Abhijit muhurta good; before sunrise it is still the previous Hindu day's night.
     slots: 00:00-03:24 poor, 03:24-08:08 poor, 08:08-09:34 poor, 09:34-10:59 poor, 10:59-12:24 poor, 12:24-15:14 poor, 15:14-16:40 poor, 16:40-17:29 poor, 17:29-18:05 fair, 18:05-19:40 poor, 19:40-21:14 poor, 21:14-22:49 good, 22:49-00:00 poor
@@ -3757,7 +3757,7 @@
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! กรณะวิษฏิ (ภัทรา) 00:00–11:26: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     slots: 00:00-04:37 poor, 04:37-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-11:26 poor, 11:26-12:23 poor, 12:23-13:48 poor, 13:48-00:00 poor
@@ -3769,7 +3769,7 @@
     ! อมาวสยา (วันจันทร์ดับ) ไม่เริ่มเรื่องใหม่
     ! ดวงจันทร์อยู่นักษัตรมูละ กลุ่มแหลมคม (ตีกษณะ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     slots: 00:00-00:44 poor, 00:44-06:43 poor, 06:43-08:08 poor, 08:08-09:33 poor, 09:33-10:58 poor, 10:58-13:49 poor, 13:49-15:14 poor, 15:14-00:00 poor
@@ -3781,7 +3781,7 @@
     + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
     ! ดวงจันทร์อยู่นักษัตรปุรพาษาฒ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! โยควยาฆาตะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
     slots note: โจฆฑิยะกลางวันและกลางคืน (อย่างละแปดช่วง นับจากอาทิตย์ขึ้นและอาทิตย์ตก ตามปัญจางค์อินเดียเหนือส่วนใหญ่) ราหูกาล ยมคัณฑะ คุลิกกาล และวิษฏิ (ภัทรา) ถือเป็นช่วงไม่ดี อภิชิตมุหูรตะเป็นช่วงดี ก่อนพระอาทิตย์ขึ้นยังนับเป็นคืนของวันก่อน
     slots: 00:00-03:24 poor, 03:24-08:08 poor, 08:08-09:34 poor, 09:34-10:59 poor, 10:59-12:24 poor, 12:24-15:14 poor, 15:14-16:40 poor, 16:40-17:29 poor, 17:29-18:05 fair, 18:05-19:40 poor, 19:40-21:14 poor, 21:14-22:49 good, 22:49-00:00 poor

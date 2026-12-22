@@ -9,8 +9,6 @@ export interface ShelfWords {
   showAll: string
   back: string
   sources: string
-  /** How many entries a list shows. */
-  count: (n: number) => string
   /** The spoken label of the cow on an empty list. */
   cowAlt: string
   /** The heading of the Adjust panel that holds a list's filters (ROADMAP J20). */

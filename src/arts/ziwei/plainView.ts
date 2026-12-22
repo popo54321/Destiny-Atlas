@@ -57,7 +57,7 @@ const EN: ZiweiViewWords = {
   more: (n) => `+${n} more`,
   ages: (a, b) => `age ${a}–${b}`,
   intro:
-    'The twelve boxes are twelve areas of your life. The gold outline is you, and “later life” marks the area life pulls you towards after about 30. Blue is the area for your current ten years and green the area for this Chinese year. Bold names are the main stars: ▲ means a star is strong in that box and ▼ that it is weak. Six stars, such as haste and delays, bring trouble: ✓ means one is well behaved there and ! that it is harsh. The coloured badges show gain, power, fame and a snag, set by the year you were born. Tap a box to read about it.',
+    'The twelve boxes are twelve areas of your life. The gold outline is you, blue is what these ten years are about and green is what this year is about. “Later life” marks the area that matters more after about 30. Bold names are the main stars: ▲ is strong there, ▼ is weak. Stars that bring trouble have ✓ when they are mild and ! when they are harsh. The coloured badges mark gain, power, fame and a snag, set by the year you were born. Tap a box to read about it.',
   introTerms: '命宮 · 身宮 · 大限 · 流年 · 廟 to 陷 · 化祿 化權 化科 化忌',
   title: 'Zi Wei Dou Shu',
   centreTitle: 'Your Zi Wei chart',

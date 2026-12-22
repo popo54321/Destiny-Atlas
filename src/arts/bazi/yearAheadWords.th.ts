@@ -4,7 +4,7 @@ import { thaiList as list } from '../../i18n/thai.ts'
 import { areasOf } from './areas.ts'
 import type { Verdict } from './flow.ts'
 import { PLAIN_LUCK, type PlainFacts } from './plainLuck.ts'
-import type { BaziYaWords } from './yearAheadWords.ts'
+import { splitAreas, type BaziYaWords } from './yearAheadWords.ts'
 import { TH as BAZI_TH } from './words.th.ts'
 
 const VERDICT: Record<Verdict, string> = { favourable: 'ปีที่ดี', mixed: 'ปีกลางๆ มีทั้งดีและไม่ดี', challenging: 'ปีที่ต้องระวัง' }
@@ -22,9 +22,9 @@ function baziMonth(f: PlainFacts): string {
       : both
         ? `ต้นเดือนเด่นเรื่อง${a} ปลายเดือนเด่นเรื่อง${b} ${f.stemTone === 'good' ? 'ทั้งสองช่วงไปได้ดี' : 'ทั้งสองช่วงต้องเหนื่อยกว่าปกติ'}`
         : `ต้นเดือนเด่นเรื่อง${a}${tone(f.stemTone)} ปลายเดือนเด่นเรื่อง${b}${tone(f.branchTone)}`
-  const { care, help } = areasOf(f)
+  const { care, help, both: mixed } = splitAreas(areasOf(f))
   const area = PLAIN_LUCK.th.area
-  return [head, care.length ? `ระวัง${list(care.map((k) => `เรื่อง${area[k]}`))}` : '', help.length ? `มีคนช่วย${list(help.map((k) => `เรื่อง${area[k]}`))}` : ''].filter(Boolean).join(' ')
+  return [head, care.length ? `ระวัง${list(care.map((k) => `เรื่อง${area[k]}`))}` : '', help.length ? `มีคนช่วย${list(help.map((k) => `เรื่อง${area[k]}`))}` : '', mixed.length ? `${list(mixed.map((k) => `เรื่อง${area[k]}`))}มีทั้งคนช่วยและเรื่องขัดใจ` : ''].filter(Boolean).join(' ')
 }
 
 export const BAZI_YA_TH: BaziYaWords = {

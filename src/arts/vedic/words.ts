@@ -326,7 +326,7 @@ export const EN: VedicWords = {
     sun: {
       title: 'Your sense of purpose',
       purpose: (o) => `${SIGN_PLAIN[o.sign].purpose}${o.dignity === 'exalted' ? ' Your Sun is at its strongest, so confidence and willpower come easily.' : o.dignity === 'debilitated' ? ' Your Sun is at its weakest here, so confidence is something you build, often with others beside you.' : ''}`,
-      area: (h) => `You’ll feel most on purpose through ${AREA_PLAIN[h - 1]}.`,
+      area: (h) => `It shows most in this part of life: ${AREA_PLAIN[h - 1]}.`,
       western: (o) =>
         o.western !== o.sign
           ? `Star-sign columns would call you ${SIGN_EN[o.western]}. Indian astrology measures against the stars themselves, which puts your Sun in ${SIGN_EN[o.sign]}.`
@@ -363,10 +363,10 @@ export const EN: VedicWords = {
         `${verdict(o.venus, 'Love and affection are a strong point for you.', 'Love asks for a little more care, so watch for overspending or taking people for granted.', 'Love and affection are steady, with ups and downs like anyone’s.')}${o.combust ? ' You may feel affection more than you show it, so say it out loud now and then.' : ''}${o.jupiter ? ` Traditional texts also read a woman’s partner from Jupiter, which is ${verdict(o.jupiter, 'well placed', 'under some strain', 'of middling strength')} in your chart.` : ''}`,
       kuja: (s) =>
         s === 'present'
-          ? 'Traditional matchmakers would flag a fiery streak for marriage. It’s usually matched with a partner who has the same streak, and many say it softens after your late twenties.'
+          ? 'Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours has that fiery streak. It’s usually matched with a partner who has the same streak, and many say it softens after your late twenties.'
           : s === 'cancelled'
-            ? 'The fiery streak that traditional matchmakers check for is there, but cancelled out, so it’s no concern.'
-            : 'The fiery streak that traditional matchmakers check for is not in your chart.',
+            ? 'Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours has a little of that, but other parts of the chart cancel it, so it’s no concern.'
+            : 'Before a wedding, Indian matchmakers check whether Mars makes a chart too fiery for marriage. Yours is clear.',
     },
     health: {
       title: 'Health and energy',

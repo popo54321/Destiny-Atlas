@@ -45,7 +45,7 @@ export const TH: GooddaysPageWords = {
   ziweiNeedsTime: 'จื่อเวยต้องใช้เวลาเกิด คนนี้ไม่มีเวลาเกิด จึงไม่ได้ดูจื่อเวยให้',
   tickToAdd: 'ติ๊กเพื่อใส่วันนี้ในไฟล์ปฏิทิน',
   addToTheCalendar: (iso) => `ใส่${iso} ในไฟล์ปฏิทิน`,
-  score: 'คะแนน',
+  score: 'คะแนน (ยิ่งมากยิ่งดี):',
   hideEachArtS: 'ซ่อนเหตุผลและเวลาของแต่ละศาสตร์',
   showEachArtS: 'ดูเหตุผลและเวลาดีของแต่ละศาสตร์',
   allCulturesTogether: 'ทุกตำรารวมกัน',

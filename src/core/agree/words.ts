@@ -60,7 +60,7 @@ const EN: AgreeWords = {
   ownWhy: 'your tradition',
   pickerLabel: 'Which tradition do you follow most?',
   pickerNone: 'None: weigh them all the same',
-  pickerHelp: 'Your tradition counts double. When the traditions split, it settles the question. Its firm rules hold the result at Mixed or below. A rule that says no always shows, whichever you pick.',
+  pickerHelp: 'This only counts where the app adds the traditions into one answer. Yours counts double, and decides when the others are split. If yours has a strict rule against something, the answer is never better than “Mixed”. A strict rule in any tradition is always shown.',
   pickerNote: (t) => `You follow ${t}: it counts double and settles a split.`,
   hideSplit: 'Hide split days',
   splitOn: (ts) => `Split on ${list(ts)}`,

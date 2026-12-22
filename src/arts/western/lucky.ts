@@ -34,18 +34,18 @@ const W_SIGN: Tr[] = [
 function westernLuck(sunSign: number, ascSign: number | null): ArtLuck {
   const sr = W_RULER[sunSign]
   const rows: LuckRow[] = [
-    { occasion: { en: 'Every day, your Sun sign', th: 'ทุกวัน ตามราศีอาทิตย์' }, colours: W_COLOURS[sr], why: { en: `${W_SIGN[sunSign].en} is ruled by ${W_NAME[sr].en}`, th: `ราศี${W_SIGN[sunSign].th}มีดาว${W_NAME[sr].th}เป็นเจ้าราศี` } },
+    { occasion: { en: 'Every day, your Sun sign', th: 'ทุกวัน ตามราศีอาทิตย์' }, colours: W_COLOURS[sr], why: { en: `your sign is ${W_SIGN[sunSign].en}, and its planet is ${W_NAME[sr].en}`, th: `คุณอยู่ราศี${W_SIGN[sunSign].th} ดาวประจำราศีคือดาว${W_NAME[sr].th}` } },
   ]
   if (ascSign !== null && W_RULER[ascSign] !== sr) {
     const ar = W_RULER[ascSign]
-    rows.push({ occasion: { en: 'First impressions, your rising sign', th: 'ความประทับใจแรก ตามลัคนา' }, colours: W_COLOURS[ar], why: { en: `${W_SIGN[ascSign].en} rising is ruled by ${W_NAME[ar].en}`, th: `ลัคนาราศี${W_SIGN[ascSign].th}มีดาว${W_NAME[ar].th}เป็นเจ้าราศี` } })
+    rows.push({ occasion: { en: 'First impressions, your rising sign', th: 'ความประทับใจแรก ตามลัคนา' }, colours: W_COLOURS[ar], why: { en: `your rising sign is ${W_SIGN[ascSign].en}, and its planet is ${W_NAME[ar].en}`, th: `ลัคนาของคุณอยู่ราศี${W_SIGN[ascSign].th} ดาวประจำราศีคือดาว${W_NAME[ar].th}` } })
   }
   rows.push({ occasion: { en: 'Love and charm', th: 'ความรักและเสน่ห์' }, colours: W_COLOURS.Venus, why: { en: 'Venus rules love in every chart', th: 'ดาวศุกร์ดูแลเรื่องความรักในทุกดวง' } })
-  rows.push({ occasion: { en: 'Money and growth', th: 'การเงินและความก้าวหน้า' }, colours: W_COLOURS.Jupiter, why: { en: 'Jupiter, the greater benefic, rules increase', th: 'ดาวพฤหัสเป็นดาวดีดวงใหญ่ ดูแลเรื่องโชคลาภและความก้าวหน้า' } })
+  rows.push({ occasion: { en: 'Money and growth', th: 'การเงินและความก้าวหน้า' }, colours: W_COLOURS.Jupiter, why: { en: 'Jupiter is the planet of luck and growth', th: 'ดาวพฤหัสดูแลเรื่องโชคลาภและความก้าวหน้า' } })
   return {
     art: 'western',
     title: { en: 'Western planet colours', th: 'สีตามดาวแบบตะวันตก' },
-    basis: { en: 'From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.', th: 'มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้' },
+    basis: { en: 'In Western astrology every sign has a planet, and every planet has its colours. Yours come from the planets of your signs, plus Venus for love and Jupiter for money. Most Western astrologers use no lucky numbers, so none are given.', th: 'ในดวงตะวันตก แต่ละราศีมีดาวประจำราศี และดาวแต่ละดวงมีสีของตัวเอง สีของคุณมาจากดาวประจำราศีของคุณ รวมกับดาวศุกร์เรื่องความรักและดาวพฤหัสเรื่องการเงิน โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้' },
     rows,
   }
 }

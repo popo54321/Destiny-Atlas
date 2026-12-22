@@ -218,7 +218,7 @@ export default function DreamsPage() {
             title={`${d.icon} ${t(d.names)}`}
             sub={w.themes[d.theme]}
             text={t(d.calm)}
-            tags={[d.thai && w.short.thai, d.chinese && w.short.chinese, d.western && w.short.western, ...(d.thai?.numbers[0]?.digits.slice(0, 3).map((x) => `🔢 ${x}`) ?? [])].filter((x): x is string => !!x)}
+            tags={[d.thai && w.short.thai, d.chinese && w.short.chinese, d.western && w.short.western, d.thai?.numbers[0] && `🔢 ${w.luckyNumbers} ${d.thai.numbers[0].digits.slice(0, 3).join(' · ')}`].filter((x): x is string => !!x)}
             onOpen={() => show(d.id)}
           />
         ))}

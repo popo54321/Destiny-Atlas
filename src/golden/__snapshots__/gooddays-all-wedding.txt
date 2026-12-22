@@ -62,7 +62,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your มนตรี planet, เทวีฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม).
   [western] Fair 0 best 10:28–11:25 (hour of Venus)
     + The Moon is in Scorpio, a fixed sign (for what should last).
@@ -109,7 +109,7 @@
     ! Almanac says avoid Wedding.
   [thai] Avoid -99
     + ดิถีเรียงหมอน: a traditional wedding day.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: อายกรรมพลาย (ทุติยะ).
     ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair -1 best 07:38–08:35 (hour of Venus)
@@ -154,7 +154,7 @@
     + Monday is your เดช day (Power).
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
   [western] Fair 0 best 11:26–12:22 (hour of Venus)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -268,7 +268,7 @@
     ! Krishna Chaturdashi: late in the waning fortnight, weaker for weddings and house-warming.
     ! Vishti (Bhadra) karana 00:00–11:26: no auspicious work in that time.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-07 wd4: Avoid score -1.8 (agree 0, against 5)
   together: avoid -1.78, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western 0] firm: bazi, thai, ninestar, flyingstars, vedic, vedic
@@ -285,7 +285,7 @@
     + Thursday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose.
     + ดิถีเรียงหมอน: a traditional wedding day.
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันดับ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันดับ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
   [western] Fair -1 best 09:33–10:30 (hour of Venus)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -313,7 +313,7 @@
     + Thursday (Jupiter): a benefic weekday.
     ! Amavasya (new moon): no new starts.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-08 wd5: Fair score 9.8 (agree 3, against 3)
   together: mixed -0.22, 2/5 agree [chinese -0.33×2, japanese 0×2, korean 1, thaiIndian -0.5×2, western -0.67] firm: bazi, vedic
@@ -356,7 +356,7 @@
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
     ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vyaghata yoga at sunrise: counted inauspicious.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-09 wd6: Fair score 9.8 (agree 3, against 4)
   together: mixed (was split) -0.21, 0/5 agree [chinese -0.67×2, japanese 1×2, korean -1, thaiIndian -1×2, western 0.67] firm: bazi, thai, flyingstars
@@ -369,7 +369,7 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! Unlucky lunar-day names: กระทิงวัน.
   [western] Good 4 best 10:31–11:28 (hour of Venus)
     + The Moon is in Aquarius, a fixed sign (for what should last).
@@ -414,7 +414,7 @@
     ! Weak for your chart: Stem Earth is unfavourable, Branch Earth is unfavourable, clashes your day branch (丑–未 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
   [western] Good 5 best 07:41–08:37 (hour of Venus)
     + The Moon is in Aquarius, a fixed sign (for what should last).
     + The Moon is waxing (14% of the way to full): good for things that should grow.
@@ -453,7 +453,7 @@
     + Monday is your เดช day (Power).
     + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ทักทิน.
   [western] Good 4 best 18:07–19:10 (hour of Venus)
     + The Moon is in Aquarius, a fixed sign (for what should last).
@@ -635,7 +635,7 @@
   [thai] Avoid -99 best 12:00–13:30 (day watch 5, ruled by พฤหัสบดี Jupiter: your มนตรี planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
     + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
-    ! The textbook bans auspicious ceremonies today: วันศูนย์.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ทุติยะ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
   [western] Good 3.5 best 13:24–14:21 (hour of Venus)
@@ -678,7 +678,7 @@
     ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.
   [thai] Avoid -99 best 18:00–19:30 (night watch 1, ruled by เสาร์ Saturn: มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Good 5.5 best 17:12–18:09 (hour of Venus)
@@ -723,7 +723,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, มหัทธโนฤกษ์)
     + ดิถีเรียงหมอน: a traditional wedding day.
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
   [western] Excellent 6.5 best 07:42–08:39 (hour of Venus)
     + The Moon is in Taurus at midday, a sign that suits this purpose.
     + The Moon is exalted in Taurus: steady and fruitful.
@@ -807,7 +807,7 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by ศุกร์ Venus: your บริวาร planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! ดิถีอัคนิโรธ: today the textbook says avoid เรื่องคู่ครอง (matters of marriage).
   [western] Good 3 best 08:40–09:37 (hour of Venus)
     + The Moon is waxing (74% of the way to full): good for things that should grow.
@@ -1021,7 +1021,7 @@
     + 半合 with your day pillar (卯未 half Wood frame).
     + The day's Ten Gods bring Wealth, which helps this purpose.
   [thai] Avoid -99
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Fair 1.5 best 18:14–19:16 (hour of Jupiter)
@@ -1112,7 +1112,7 @@
   [thai] Avoid -99
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + ดิถีเรียงหมอน: a traditional wedding day.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: บอด.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Fair -1 best 19:17–20:20 (hour of Jupiter)
@@ -1338,8 +1338,8 @@
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: มฤตยู.
   [western] Fair 0.5 best 14:26–15:24 (hour of Venus)
     + Transiting Venus trine your natal Sun: a helpful link to you.
@@ -1445,7 +1445,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by พฤหัสบดี Jupiter: your มนตรี planet, เทวีฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives เทวีฤกษ์ (the goddess's star: charm, beauty, arts and the favour of women), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม).
   [western] Fair 0 best 10:28–11:25 (hour of Venus)
     + The Moon is in Scorpio, a fixed sign (for what should last).
@@ -1492,7 +1492,7 @@
     ! Almanac says avoid Wedding.
   [thai] Avoid -99 best 22:30–00:00 (night watch 4, ruled by ศุกร์ Venus: your บริวาร planet)
     + ดิถีเรียงหมอน: a traditional wedding day.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: อายกรรมพลาย (ทุติยะ).
     ! In the morning the Moon gives เพชฌฆาตฤกษ์ (the executioner's star: hard, decisive action that cuts cleanly), one of the three harsh ฤกษ์.
   [western] Fair 0 best 07:38–08:35 (hour of Venus)
@@ -1536,7 +1536,7 @@
     + Monday is your เดช day (Power).
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต.
   [western] Fair 0 best 11:26–12:22 (hour of Venus)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -1650,7 +1650,7 @@
     ! Krishna Chaturdashi: late in the waning fortnight, weaker for weddings and house-warming.
     ! Vishti (Bhadra) karana 00:00–11:26: no auspicious work in that time.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-07 wd4: Avoid score -1.8 (agree 0, against 5)
   together: avoid -1.78, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western 0] firm: bazi, thai, ninestar, flyingstars, vedic, vedic
@@ -1667,7 +1667,7 @@
     + Thursday is your มนตรี day (Support: patrons, advisers and protection from elders), which serves this purpose.
     + ดิถีเรียงหมอน: a traditional wedding day.
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! The textbook bans auspicious ceremonies today: วันดับ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันดับ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
   [western] Fair -1 best 09:33–10:30 (hour of Venus)
     + Transiting Jupiter trine your natal Sun: a helpful link to you.
@@ -1695,7 +1695,7 @@
     + Thursday (Jupiter): a benefic weekday.
     ! Amavasya (new moon): no new starts.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-08 wd5: Fair score 9.8 (agree 3, against 3)
   together: mixed -0.22, 2/5 agree [chinese -0.33×2, japanese 0×2, korean 1, thaiIndian -0.5×2, western -0.67] firm: bazi, vedic
@@ -1738,7 +1738,7 @@
     + Tara Bala: Mitra (friend) from your birth star Rohini, friendly and helpful.
     ! The Moon is in Purva Ashadha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Vyaghata yoga at sunrise: counted inauspicious.
-    ! Chandrashtama: the Moon is in the 8th sign from your Moon, the most sensitive days of the month.
+    ! The Moon is in its hardest place for you, so these are your most sensitive days of the month. Rest, and leave big starts for later. (Chandrashtama: the 8th sign from your Moon.)
     ! Kharmas: the Sun is in Dhanu (Sagittarius), a month when weddings and house-warming are not held.
 2027-01-09 wd6: Fair score 9.8 (agree 3, against 4)
   together: mixed (was split) -0.21, 0/5 agree [chinese -0.67×2, japanese 1×2, korean -1, thaiIndian -1×2, western 0.67] firm: bazi, thai, flyingstars
@@ -1751,7 +1751,7 @@
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by อังคาร Mars: your ศรี planet)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! Unlucky lunar-day names: กระทิงวัน.
   [western] Good 4 best 10:31–11:28 (hour of Venus)
     + The Moon is in Aquarius, a fixed sign (for what should last).
@@ -1796,7 +1796,7 @@
     ! Weak for your chart: Stem Earth is unfavourable, Branch Earth is unfavourable, clashes your day branch (丑–未 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
   [western] Good 5 best 07:41–08:37 (hour of Venus)
     + The Moon is in Aquarius, a fixed sign (for what should last).
     + The Moon is waxing (14% of the way to full): good for things that should grow.
@@ -1835,7 +1835,7 @@
     + Monday is your เดช day (Power).
     + In the morning the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
     ! วันธงชัย and วันโลกาวินาศ fall on the same weekday this Thai year: the books give both, so the bad side comes first and happy ceremonies wait.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: ทักทิน.
   [western] Good 4 best 06:44–07:41 (hour of Moon)
     + The Moon is in Aquarius, a fixed sign (for what should last).
@@ -2017,7 +2017,7 @@
   [thai] Avoid -99 best 06:00–07:30 (day watch 1, ruled by ศุกร์ Venus: your บริวาร planet)
     + Friday is your บริวาร day (People around you: family, partner, staff and followers), which serves this purpose.
     + In the morning the Moon gives สมโณฤกษ์ (the monk's star: peace, learning and spiritual life).
-    ! The textbook bans auspicious ceremonies today: วันศูนย์.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันศูนย์).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ทุติยะ).
     ! วันพระ: custom avoids this on a holy day, when monks keep their own observances.
   [western] Good 3.5 best 06:45–07:42 (hour of Venus)
@@ -2060,7 +2060,7 @@
     ! Weak for your chart: Stem Wood is favourable, Branch Earth is unfavourable.
   [thai] Avoid -99 best 22:30–00:00 (night watch 4, ruled by พฤหัสบดี Jupiter: your มนตรี planet, มหัทธโนฤกษ์)
     + วันอธิบดี Lordship day: good for taking office and dealing with people above you.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: ยมขันธ์, วินาศ, พิฆาต.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Good 5.5 best 17:12–18:09 (hour of Venus)
@@ -2105,7 +2105,7 @@
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet, มหัทธโนฤกษ์)
     + ดิถีเรียงหมอน: a traditional wedding day.
     + In the morning the Moon gives มหัทธโนฤกษ์ (the rich man's star: wealth, trade and gathering resources), which suits this purpose.
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
   [western] Excellent 6.5 best 07:42–08:39 (hour of Venus)
     + The Moon is in Taurus at midday, a sign that suits this purpose.
     + The Moon is exalted in Taurus: steady and fruitful.
@@ -2189,7 +2189,7 @@
   [thai] Avoid -99 best 06:00–07:30 (day watch 1, ruled by อังคาร Mars: your ศรี planet)
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + In the morning the Moon gives ภูมิปาโลฤกษ์ (the land guardian's star: property, stability and looking after others).
-    ! The textbook bans auspicious ceremonies today: ดิถีมหาสูญ.
+    ! The textbook bans weddings, openings and other happy ceremonies today (ดิถีมหาสูญ).
     ! ดิถีอัคนิโรธ: today the textbook says avoid เรื่องคู่ครอง (matters of marriage).
   [western] Good 3 best 08:40–09:37 (hour of Venus)
     + The Moon is waxing (74% of the way to full): good for things that should grow.
@@ -2403,7 +2403,7 @@
     + 半合 with your day pillar (卯未 half Wood frame).
     + The day's Ten Gods bring Wealth, which helps this purpose.
   [thai] Avoid -99
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
     ! Unlucky lunar-day names: กระทิงวัน.
     ! In the morning the Moon gives ทลิทโทฤกษ์ (the poor man's star: humble starts and thrift, suited to work that grows from little), one of the three harsh ฤกษ์.
   [western] Fair 1.5 best 16:19–17:16 (hour of Moon)
@@ -2494,7 +2494,7 @@
   [thai] Avoid -99
     + Tuesday is your ศรี day (Fortune: luck, money, charm and blessings), which serves this purpose.
     + ดิถีเรียงหมอน: a traditional wedding day.
-    ! The textbook bans auspicious ceremonies today: วันทรธึก.
+    ! The textbook bans weddings, openings and other happy ceremonies today (วันทรธึก).
     ! Unlucky lunar-day names: บอด.
     ! In the morning the Moon gives โจโรฤกษ์ (the thief's star: cunning, quick moves and risk), one of the three harsh ฤกษ์.
   [western] Fair -1
@@ -2720,8 +2720,8 @@
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your month branch (戌–辰 clash).
   [thai] Avoid -99 best 07:30–09:00 (day watch 2, ruled by ศุกร์ Venus: your บริวาร planet)
     + In the morning the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command).
-    ! วันอุบาทว์ Misfortune day of this Thai year: the textbook says avoid auspicious undertakings.
-    ! The textbook bans auspicious ceremonies today: อายกรรมพลาย (ตติยะ).
+    ! An unlucky weekday this Thai year (วันอุบาทว์): the textbook says no weddings, openings or other happy events.
+    ! The textbook bans weddings, openings and other happy ceremonies today (อายกรรมพลาย (ตติยะ)).
     ! Unlucky lunar-day names: มฤตยู.
   [western] Fair 0.5 best 14:26–15:24 (hour of Venus)
     + Transiting Venus trine your natal Sun: a helpful link to you.
@@ -3033,7 +3033,7 @@
     ! กฤษณปักษ์ จตุรทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! กรณะวิษฏิ (ภัทรา) 00:00–11:26: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-07 wd4: Avoid score -1.8 (agree 0, against 5)
   together: avoid -1.78, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western 0] firm: bazi, thai, ninestar, flyingstars, vedic, vedic
@@ -3078,7 +3078,7 @@
     + วันพฤหัสบดี (คุรุวาร) วันของดาวศุภเคราะห์
     ! อมาวสยา (วันจันทร์ดับ) ไม่เริ่มเรื่องใหม่
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-08 wd5: Fair score 9.8 (agree 3, against 3)
   together: mixed -0.22, 2/5 agree [chinese -0.33×2, japanese 0×2, korean 1, thaiIndian -0.5×2, western -0.67] firm: bazi, vedic
@@ -3121,7 +3121,7 @@
     + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
     ! ดวงจันทร์อยู่นักษัตรปุรพาษาฒ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! โยควยาฆาตะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-09 wd6: Fair score 9.8 (agree 3, against 4)
   together: mixed (was split) -0.21, 0/5 agree [chinese -0.67×2, japanese 1×2, korean -1, thaiIndian -1×2, western 0.67] firm: bazi, thai, flyingstars
@@ -4415,7 +4415,7 @@
     ! กฤษณปักษ์ จตุรทศี: ปลายข้างแรม ไม่ค่อยเหมาะกับงานแต่งและขึ้นบ้านใหม่
     ! กรณะวิษฏิ (ภัทรา) 00:00–11:26: อย่าจัดงานมงคลช่วงนั้น
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-07 wd4: Avoid score -1.8 (agree 0, against 5)
   together: avoid -1.78, 3/5 agree [chinese -1.33×2, japanese -2×2, korean 0, thaiIndian -2×2, western 0] firm: bazi, thai, ninestar, flyingstars, vedic, vedic
@@ -4460,7 +4460,7 @@
     + วันพฤหัสบดี (คุรุวาร) วันของดาวศุภเคราะห์
     ! อมาวสยา (วันจันทร์ดับ) ไม่เริ่มเรื่องใหม่
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-08 wd5: Fair score 9.8 (agree 3, against 3)
   together: mixed -0.22, 2/5 agree [chinese -0.33×2, japanese 0×2, korean 1, thaiIndian -0.5×2, western -0.67] firm: bazi, vedic
@@ -4503,7 +4503,7 @@
     + ตาราพละ: มิตระ (มิตร) นับจากนักษัตรเกิดโรหิณีของคุณ มีคนช่วยเหลือ
     ! ดวงจันทร์อยู่นักษัตรปุรพาษาฒ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! โยควยาฆาตะตอนอาทิตย์ขึ้น นับเป็นโยคไม่ดี
-    ! จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน
+    ! ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)
     ! ขรมาส: ดวงอาทิตย์อยู่ราศีธนู เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่
 2027-01-09 wd6: Fair score 9.8 (agree 3, against 4)
   together: mixed (was split) -0.21, 0/5 agree [chinese -0.67×2, japanese 1×2, korean -1, thaiIndian -1×2, western 0.67] firm: bazi, thai, flyingstars

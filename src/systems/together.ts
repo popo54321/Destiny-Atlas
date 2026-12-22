@@ -10,12 +10,12 @@ import { assessPillar } from '../arts/bazi/flow.ts'
 import type { Element } from '../core/ganzhi/index.ts'
 import { BAD_MANSIONS, GOOD_MANSIONS, kuaProfile, type Palace } from '../arts/flyingstars/flyingstars.ts'
 import { homeChart, loadHomes } from '../arts/flyingstars/home.ts'
-import { chartSummary, flyingStarsReading } from '../arts/flyingstars/reading.ts'
+import { flyingStarsReading } from '../arts/flyingstars/reading.ts'
 import type { GroupId } from './groups.ts'
 import { STARS, boardsAt, nineStarChart, solarYearMonth, yearPeriod } from '../arts/ninestar/ninestar.ts'
 import { nineStarReading } from '../arts/ninestar/reading.ts'
 import type { NameEntry } from '../arts/numerology/names.ts'
-import { cycleLabel, label as numLabel } from '../arts/numerology/numerology.ts'
+import { cycleLabel, label as numLabel, single as numSingle } from '../arts/numerology/numerology.ts'
 import { numerologyChart, numerologyReading } from '../arts/numerology/reading.ts'
 import { gzKo } from '../arts/saju/korean.ts'
 import { nextSamjae, sajuReading, sajuYearOf } from '../arts/saju/reading.ts'
@@ -69,7 +69,7 @@ export interface TogetherOptions {
   names?: NameEntry
 }
 
-const capital = (s: string) => (s.charAt(0).toUpperCase() + s.slice(1)) as Element
+const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 // ---------- Elements and directions (shared by the Chinese arts) ----------
 
@@ -155,7 +155,7 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
       const facts: Fact[] = [
         { label: b.dm, value: b.dmValue(dm.stem, dm.polarity, dm.element) },
         { label: b.strength, value: b.strengthValue(s.label, s.supportPercent) },
-        { label: b.useful, value: b.elements(s.favourable) },
+        { label: b.useful, value: b.usefulValue(s.favourable) },
         { label: b.unhelpful, value: b.elements(s.unfavourable) },
       ]
       if (luck) facts.push({ label: b.luck, value: b.luckValue({ gz: `${luck.l.stem}${luck.l.branch}`, start: luck.l.startYear, end: luck.l.endYear + 1, verdict: luck.a.verdict }) })
@@ -185,9 +185,12 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
       const f = w.flyingstars
       const facts: Fact[] = []
       facts.push({ label: f.gua, value: f.guaValue(k.kua, k.group) })
-      facts.push({ label: f.good, value: f.mansions(GOOD_MANSIONS.map((m) => ({ dir: k.dirs[m], m }))) })
-      facts.push({ label: f.avoid, value: f.mansions(BAD_MANSIONS.map((m) => ({ dir: k.dirs[m], m }))) })
-      for (const h of homes.slice(0, 2)) facts.push({ label: h.name, value: chartSummary(homeChart(h), x.lang) })
+      facts.push({ label: f.good, value: f.goodValue(GOOD_MANSIONS.map((m) => ({ dir: k.dirs[m], m }))) })
+      facts.push({ label: f.avoid, value: f.avoidValue(BAD_MANSIONS.map((m) => ({ dir: k.dirs[m], m }))) })
+      for (const h of homes.slice(0, 2)) {
+        const chart = homeChart(h)
+        facts.push({ label: h.name, value: f.homeValue(chart.facing.palace, `${chart.sitting.zh}山${chart.facing.zh}向`) })
+      }
       if (!homes.length) facts.push({ label: f.home, value: f.noHome })
       return { headline: plainFirst(flyingStarsReading({ kua: k, homes, today: x.today }, x.lang)), facts }
     }
@@ -199,8 +202,8 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
       return {
         headline: plainFirst(nineStarReading(c, x.today, x.lang)),
         facts: [
-          { label: n.main, value: n.star(c.honmei) },
-          { label: n.month, value: n.star(c.getsumei) },
+          { label: n.main, value: n.starValue(c.honmei) },
+          { label: n.month, value: n.starValue(c.getsumei) },
           { label: n.tilt, value: n.tiltValue(c.keisha ? (c.keisha as Palace) : null) },
           { label: n.dirs(yp.solarYear), value: n.dirsValue(best) },
         ],
@@ -228,8 +231,8 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
       const t = w.thai
       const moon = c.planets.find((p) => p.key === 'moon')
       const facts: Fact[] = [{ label: t.born, value: t.bornValue(c.weekday.planet) }]
-      if (c.lagna) facts.push({ label: t.rising, value: t.sign(c.lagna.sign) })
-      if (moon) facts.push({ label: t.moon, value: t.sign(moon.sign) })
+      if (c.lagna) facts.push({ label: t.rising, value: t.risingValue(c.lagna.sign) })
+      if (moon) facts.push({ label: t.moon, value: t.moonValue(moon.sign, moon.nakshatra.reuk) })
       facts.push({ label: t.maha, value: t.mahaValue(c.maha.lord.planet, c.maha.lord.start, c.maha.lord.end) })
       facts.push({ label: t.animal, value: t.animalValue(c.animalEn, c.animal) })
       return { headline: plainFirst(thaiReading(c, x.lang)), facts }
@@ -255,10 +258,10 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
       const p = (k: string) => c.planets.find((q) => q.key === k)!
       const facts: Fact[] = [
         { label: ww.sun, value: ww.sign(p('Sun').sign) },
-        { label: ww.moon, value: moonSigns(c).map(ww.sign).join(' / ') },
+        { label: ww.moon, value: ww.moonValue(moonSigns(c)) },
       ]
-      if (c.asc) facts.push({ label: ww.rising, value: ww.sign(c.asc.sign) })
-      if (c.chartRuler) facts.push({ label: ww.ruler, value: ww.point(c.chartRuler) })
+      if (c.asc) facts.push({ label: ww.rising, value: ww.risingValue(c.asc.sign) })
+      if (c.chartRuler) facts.push({ label: ww.ruler, value: ww.rulerValue(c.chartRuler) })
       const els = (Object.entries(c.elements) as [ElementW, number][]).sort((a, b) => b[1] - a[1])
       facts.push({ label: ww.strongest, value: ww.element(els[0][0]) })
       return { headline: plainFirst(westernReading(c, undefined, x.lang)), facts }
@@ -266,10 +269,10 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
     case 'numerology': {
       const c = x.numerology()
       const n = w.numerology
-      const facts: Fact[] = [{ label: n.lifePath, value: numLabel(c.date.lifePath) }]
-      if (c.full) facts.push({ label: n.expression, value: numLabel(c.full.expression) })
-      facts.push({ label: n.birthday, value: numLabel(c.date.birthday) })
-      if (c.years[0]) facts.push({ label: n.year(c.years[0].year), value: cycleLabel(c.years[0].py) })
+      const facts: Fact[] = [{ label: n.lifePath, value: n.themed(numLabel(c.date.lifePath), numSingle(c.date.lifePath.value)) }]
+      if (c.full) facts.push({ label: n.expression, value: n.themed(numLabel(c.full.expression), numSingle(c.full.expression.value)) })
+      facts.push({ label: n.birthday, value: n.themed(numLabel(c.date.birthday), numSingle(c.date.birthday.value)) })
+      if (c.years[0]) facts.push({ label: n.year(c.years[0].year), value: n.yearValue(cycleLabel(c.years[0].py), c.years[0].py.value) })
       facts.push({ label: n.cheiro, value: n.cheiroValue(c.chaldean.birth.birthNumber) })
       return { headline: plainFirst(numerologyReading(c, x.lang)), facts }
     }
@@ -297,7 +300,7 @@ function chineseNotes(x: Context): TogetherNote[] {
       out.push({ kind: 'differ', title: w.dirDifferTitle, text: w.dirDiffer({ fav: s.favourable, clash, kua: k.kua, good: GOOD_MANSIONS.map((m) => k.dirs[m]) }) })
     }
     const fav = new Set(s.favourable)
-    const guaEl = capital(STARS[k.kua].element)
+    const guaEl = capital(STARS[k.kua].element) as Element
     const state = fav.has(guaEl) ? 'useful' : s.unfavourable.includes(guaEl) ? 'unhelpful' : 'neutral'
     out.push({
       kind: state === 'useful' ? 'agree' : state === 'unhelpful' ? 'differ' : 'note',
@@ -348,7 +351,7 @@ function japaneseNotes(x: Context): TogetherNote[] {
   const c = x.nineStar()
   const h = STARS[c.honmei]
   const dm = x.base.dayMaster.element
-  const nsEl = capital(h.element)
+  const nsEl = capital(h.element) as Element
   out.push({
     kind: nsEl === dm ? 'agree' : 'note',
     title: w.elementTitle,
@@ -450,7 +453,8 @@ export function readTogether(group: GroupId, arts: ArtId[], base: ChartResult, o
     const info = systemText(id, lang)
     const native = info.native.split(' · ')[0]
     try {
-      out.push({ id, name: info.name, native, ...summaryOf(id, x) })
+      const s = summaryOf(id, x)
+      out.push({ id, name: info.name, native, headline: s.headline, facts: s.facts.map((f) => ({ label: f.label, value: capital(f.value) })) })
     } catch (e) {
       out.push({ id, name: info.name, native, headline: x.w.couldNot((e as Error).message), facts: [] })
     }

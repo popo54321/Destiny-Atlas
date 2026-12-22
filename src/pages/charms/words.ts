@@ -23,7 +23,7 @@ const EN: CharmsWords = {
   taboos: 'What to avoid',
   retire: 'When its time is over',
   safety: 'Stay safe',
-  beforeRenting: 'Before you rent one (เช่า)',
+  beforeRenting: 'Before you get one from a temple (เช่า)',
   beforeBuying: 'Before you buy one',
   openGuide: 'How to get a charm safely',
   guideTitle: 'How to get a charm safely',

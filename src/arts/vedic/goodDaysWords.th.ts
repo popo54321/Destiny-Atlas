@@ -40,7 +40,7 @@ export const VEDIC_GD_TH: VedicGdWords = {
   taraGood: (tara, birthNak) => `ตาราพละ: ${TARA_TH[tara].name} (${TARA_TH[tara].en}) นับจากนักษัตรเกิด${NAK[birthNak]}ของคุณ ${TARA_TH[tara].text}`,
   taraBad: (tara) => `ตาราพละ: ${TARA_TH[tara].name} (${TARA_TH[tara].en}) นับจากนักษัตรเกิดของคุณ ${TARA_TH[tara].text}`,
   taraNeutral: (tara) => `ตาราพละ: ${TARA_TH[tara].name} (${TARA_TH[tara].en}) ${TARA_TH[tara].text}`,
-  chandrashtamaBlock: 'จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ ช่วงที่อ่อนไหวที่สุดของเดือน',
+  chandrashtamaBlock: 'ช่วงนี้ของเดือนคุณอ่อนไหวง่ายที่สุด พักผ่อนไว้ก่อน เรื่องใหญ่ค่อยเริ่มทีหลัง (จันทราษฏมะ ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์ตอนเกิดของคุณ)',
   chandrashtama: 'จันทราษฏมะ: ดวงจันทร์อยู่ราศีที่ 8 จากดวงจันทร์กำเนิดของคุณ',
   moon8From: (time) => `จันทราษฏมะตั้งแต่ ${time} น. ดวงจันทร์เข้าราศีที่ 8 จากดวงจันทร์กำเนิด ทำให้เสร็จก่อนเวลานั้น`,
   noHour: 'ตอนเช้าเป็นวันดี แต่ช่วงที่ใช้ได้ของวันไม่มีฤกษ์ดีเลย',

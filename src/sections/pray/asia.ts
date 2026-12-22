@@ -19,10 +19,10 @@ export const ASIA_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'myanmar',
     region: b('Yangon', 'ย่างกุ้ง'),
-    deity: b('A gilded stupa believed to hold eight hairs of the Buddha and relics of three earlier Buddhas', 'เจดีย์ทองที่เชื่อว่าบรรจุพระเกศาธาตุ 8 เส้น และบริขารของพระพุทธเจ้าสามพระองค์ก่อนหน้า'),
+    deity: b('A gilded stupa (a domed relic tower) believed to hold eight hairs of the Buddha and relics of three earlier Buddhas', 'เจดีย์ทองที่เชื่อว่าบรรจุพระเกศาธาตุ 8 เส้น และบริขารของพระพุทธเจ้าสามพระองค์ก่อนหน้า'),
     askFor: ['luck', 'protection', 'health'],
     why: b(
-      'The holiest pagoda in Myanmar. Round it are eight posts, one for each day of the week (Wednesday is split into morning and afternoon). People pour water over the Buddha at the post of their birth day to bring luck and lift bad fortune. For Thai people it is also the birth-year chedi of the Year of the Horse.',
+      'The holiest pagoda in Myanmar. Round it are eight posts, one for each day of the week (Wednesday is split into morning and afternoon). People pour water over the Buddha at the post of their birth day to bring luck and lift bad fortune. For Thai people it is also the birth-year relic tower (chedi) of the Year of the Horse. In Thai belief each of the 12 animal years has its own tower, and people like to visit theirs.',
       'เจดีย์ที่ศักดิ์สิทธิ์ที่สุดของเมียนมา รอบองค์เจดีย์มีจุดประจำวันเกิดแปดจุด (วันพุธแยกเป็นกลางวันกับกลางคืน) คนนิยมสรงน้ำพระประจำวันเกิดเพื่อเสริมดวงและปัดเคราะห์ คนไทยถือว่าเป็นพระธาตุประจำปีเกิดของคนเกิดปีมะเมียด้วย',
     ),
     howToPray: [b('Take off your shoes and socks at the foot of the stairs.', 'ถอดรองเท้าและถุงเท้าที่เชิงบันได'), b('Walk round the stupa clockwise, starting from the east.', 'เดินเวียนรอบเจดีย์ตามเข็มนาฬิกา เริ่มจากทิศตะวันออก'), b('At the post for the day of the week you were born, pour water over the Buddha image and make your wish.', 'ที่จุดประจำวันเกิดของตัวเอง สรงน้ำพระ แล้วอธิษฐาน')],
@@ -56,7 +56,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'city-pillar',
     country: 'laos',
     region: b('Vientiane', 'เวียงจันทน์'),
-    deity: b('The city pillar of Vientiane (lak muang), and Nang Si Muang, a woman of legend who gave her life when the pillar was set up', 'เสาหลักเมืองเวียงจันทน์ และนางสีเมือง หญิงในตำนานที่สละชีวิตตอนตั้งเสาหลักเมือง'),
+    deity: b('The city pillar of Vientiane (lak muang), a sacred post that guards the city, and Nang Si Muang, a woman of legend who gave her life when the pillar was set up', 'เสาหลักเมืองเวียงจันทน์ และนางสีเมือง หญิงในตำนานที่สละชีวิตตอนตั้งเสาหลักเมือง'),
     askFor: ['luck', 'protection', 'health'],
     why: b(
       'The temple dates from 1563 and holds the city pillar. People come for wishes of every kind, and to ask a question with a small Buddha image that is lifted from its cushion.',
@@ -282,7 +282,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'china',
     region: b('Dongcheng, Beijing', 'เขตตงเฉิง ปักกิ่ง'),
-    deity: b('Tibetan Buddhist images, including an 18-metre Maitreya carved from one piece of white sandalwood', 'พระพุทธรูปแบบทิเบต รวมถึงพระศรีอาริย์สูง 18 เมตร แกะจากไม้จันทน์ขาวท่อนเดียว'),
+    deity: b('Tibetan Buddhist images, including an 18-metre Maitreya (the Buddha who is to come) carved from one piece of white sandalwood', 'พระพุทธรูปแบบทิเบต รวมถึงพระศรีอาริย์สูง 18 เมตร แกะจากไม้จันทน์ขาวท่อนเดียว'),
     askFor: ['work', 'money', 'study'],
     why: b(
       'A Tibetan Buddhist temple that young Chinese flocked to after 2023, when jobs were hard to find. People come to ask for a job, a better career and money.',
@@ -337,7 +337,7 @@ export const ASIA_PLACES: Place[] = [
     kind: 'chinese-shrine',
     country: 'hong-kong',
     region: b('Repulse Bay, Hong Kong Island', 'อ่าวรีพัลส์เบย์ เกาะฮ่องกง'),
-    deity: b('Large statues of Guanyin (Kwun Yam) and Tin Hau on the beach, with a laughing Budai (พระสังกัจจายน์)', 'เจ้าแม่กวนอิมและเจ้าแม่ทินโหวองค์ใหญ่ริมหาด และพระสังกัจจายน์'),
+    deity: b('Large statues of Guanyin (Kwun Yam) and Tin Hau, the sea goddess, on the beach, with Budai, the plump “laughing Buddha”', 'เจ้าแม่กวนอิมและเจ้าแม่ทินโหวองค์ใหญ่ริมหาด และพระสังกัจจายน์'),
     askFor: ['children', 'love', 'luck'],
     why: b(
       'Thai visitors come here to ask Guanyin for a baby, then rub the belly of the laughing Budai: the left side for a boy, the right for a girl, so people say.',

@@ -90,7 +90,7 @@ export const THING_DREAMS: Dream[] = [
     icon: '📱',
     names: { en: 'Losing your phone', th: 'โทรศัพท์หาย' },
     keywords: ['phone', 'lose phone', 'losing my phone', 'mobile', 'cellphone', 'broken phone', 'cracked screen', 'phone call', 'telephone', 'โทรศัพท์หาย', 'มือถือหาย', 'โทรศัพท์', 'มือถือ', 'โทรศัพท์แตก', 'จอแตก', 'มือถือพัง', 'โทรศัพท์พัง'],
-    thai: { says: { en: 'Good for work, says Thairath: a move or a step up. Found again means money luck, but lost for good means spending or something breaking. Sanook says don’t lend anyone money for now.', th: 'ไทยรัฐว่าดีเรื่องงาน จะได้ย้ายงานหรือเลื่อนตำแหน่ง ถ้าได้คืน ทายว่ามีโชคเรื่องเงิน ถ้าไม่ได้คืนแปลว่าจะเสียเงินหรือของชำรุด ส่วนสนุกว่าช่วงนี้อย่าเพิ่งให้ใครยืมเงิน' }, numbers: [nums('thairath', '2 4 7 58 77 84 206 832 887')] },
+    thai: { says: { en: 'Good for work, says the newspaper Thairath: a move or a step up. Found again means money luck, but lost for good means spending or something breaking. The website Sanook says don’t lend anyone money for now.', th: 'ไทยรัฐว่าดีเรื่องงาน จะได้ย้ายงานหรือเลื่อนตำแหน่ง ถ้าได้คืน ทายว่ามีโชคเรื่องเงิน ถ้าไม่ได้คืนแปลว่าจะเสียเงินหรือของชำรุด ส่วนสนุกว่าช่วงนี้อย่าเพิ่งให้ใครยืมเงิน' }, numbers: [nums('thairath', '2 4 7 58 77 84 206 832 887')] },
     western: { says: { en: 'In 1901 a telephone was new, and Miller warns of strangers who confuse you. He has nothing on losing one.', th: 'สมัย ค.ศ. 1901 โทรศัพท์ยังเป็นของใหม่ มิลเลอร์ว่าจะเจอคนแปลกหน้ามาทำให้สับสน แต่ไม่ได้พูดถึงโทรศัพท์หาย' } },
     calm: { en: 'Look after your money and your things this week. A backup of your photos will not hurt either.', th: 'ช่วงนี้ดูแลเงินและข้าวของให้ดี สำรองรูปในเครื่องไว้ด้วยก็ดี' },
     sources: [thairath('belief/2701724', 'ทำนายฝันว่าโทรศัพท์หาย มือถือหายหาไม่เจอ พร้อมเลขเด็ดนำโชค'), sanook(330538, 'ฝันว่าโทรศัพท์จอแตก ฝันเกี่ยวกับโทรศัพท์ มีคำทำนายฝันว่าอะไร พร้อมเลขให้โชค'), MILLER],
@@ -242,7 +242,7 @@ export const THING_DREAMS: Dream[] = [
     keywords: ['fruit', 'fruits', 'mango', 'apple', 'banana', 'orange', 'durian', 'watermelon', 'grapes', 'pear', 'coconut', 'papaya', 'peach', 'picking fruit', 'ผลไม้', 'มะม่วง', 'กล้วย', 'ส้ม', 'ทุเรียน', 'แตงโม', 'มะพร้าว', 'มะละกอ', 'แอปเปิล', 'ขนุน', 'มังคุด', 'เงาะ', 'ลำไย', 'องุ่น', 'สับปะรด', 'เก็บผลไม้'],
     chinese: { says: { en: 'Good. Walking in an orchard brings money, and trees heavy with ripe fruit mean the family is well. Eating persimmons or peaches means two people part and come back together; eating pears loses money.', th: 'ดี เดินในสวนผลไม้ ทายว่าจะได้เงิน ต้นไม้ลูกดกสุกเต็มต้นแปลว่าลูกหลานสบายดี กินลูกพลับหรือลูกท้อ ทายว่าจะห่างกันแล้วกลับมาคืนดี กินลูกแพร์แปลว่าจะเสียเงิน' }, lines: ['果林中行主得財', '果樹多熟子孫安', '食柿桃離而復合', '食梨者主失財帛'] },
     western: { says: { en: 'Fruit ripening on the tree means a good future. Green fruit means you were in too much of a hurry.', th: 'ผลไม้สุกคาต้น ทายว่าอนาคตดี ผลไม้ดิบแปลว่ารีบร้อนเกินไป' } },
-    calm: { en: 'Ripe is lucky, green says wait. The Thai pages we opened have no reading for mangoes or other fruit.', th: 'สุกแล้วถือว่าดี ถ้ายังดิบให้รอก่อน หน้าเว็บไทยที่แอปใช้อ้างอิงไม่มีคำทำนายเรื่องมะม่วงหรือผลไม้อื่น' },
+    calm: { en: 'Ripe is lucky, green says wait. We found no Thai meaning for mangoes or other fruit.', th: 'สุกแล้วถือว่าดี ถ้ายังดิบให้รอก่อน ยังไม่เจอคำทำนายของไทยเรื่องมะม่วงหรือผลไม้อื่น' },
     sources: [ZHOU, MILLER],
   },
   // Spirits and other worlds

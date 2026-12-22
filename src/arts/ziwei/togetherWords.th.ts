@@ -4,25 +4,24 @@
 import type { PalaceName } from './chart.ts'
 import type { ZiweiTogetherWords, ZwMains } from './togetherWords.ts'
 import { TH as ZW } from './words.th.ts'
-import { thaiList } from '../../i18n/thai.ts'
+import { PLAIN_STAR_TH } from './plainTexts.th.ts'
 
 export const zwStars = (m: ZwMains) => (m.stars.length ? `${m.stars.join(' ')}${m.borrowed ? ' (ยืมจากตำหนักตรงข้าม)' : ''}` : 'ไม่มีดาวหลัก')
 export const tam = (p: PalaceName) => ZW.palaceLabel(p)
 
-const named = (m: ZwMains) => (m.stars.length ? `${thaiList(m.stars.map((s) => ZW.mainStar[s].en))}${m.borrowed ? ' ยืมจากช่องตรงข้าม' : ''}` : 'ไม่มีดาวหลัก')
 const area = (p: PalaceName) => ZW.plainArea[p].short
 
 export const ZIWEI_TOGETHER_TH: ZiweiTogetherWords = {
   noTime: 'จื่อเวยโต้วซู่ต้องใช้เวลาเกิด',
   stars: zwStars,
-  life: 'ตัวคุณ (命宮)',
-  lifeValue: (gz, m) => `${named(m)} (${m.stars.join(' ')} · ${gz})`,
+  life: 'ดาวที่แทนตัวคุณ (命宮)',
+  lifeValue: (_gz, m) => (m.stars.length ? `${m.stars.map((s) => `${ZW.mainStar[s].en} ดาวของ${PLAIN_STAR_TH[s].like}`).join(' และ')} (${m.stars.join(' ')}${m.borrowed ? ' ยืมจากช่องตรงข้าม' : ''})` : 'ไม่มีดาวหลัก'),
   body: 'ช่วงหลังของชีวิตเน้นเรื่อง (身宮)',
   palace: (p) => `${area(p)} (${p})`,
-  bureau: 'กลุ่มธาตุ (五行局)',
-  bureauValue: (b) => `ธาตุ${ZW.bureau[b.n]} (${b.name})`,
+  bureau: 'รอบสิบปีของคุณเริ่มนับตอน (五行局)',
+  bureauValue: (b) => `อายุ ${b.n} ปี (กลุ่มธาตุ${ZW.bureau[b.n]} ${b.name})`,
   decade: 'สิบปีนี้เด่นเรื่อง (大限)',
   decadeValue: (o) => `${area(o.palace)}${o.start ? ` ช่วงอายุ ${o.start} ถึง ${o.end}` : ' ช่วงวัยเด็ก'} (${o.palace} ${o.m.stars.join(' ')})`,
   year: 'ปีนี้เด่นเรื่อง (流年)',
-  yearValue: (gz, p) => `${area(p)} (${p} · ${gz})`,
+  yearValue: (_gz, p) => `${area(p)} (${p})`,
 }

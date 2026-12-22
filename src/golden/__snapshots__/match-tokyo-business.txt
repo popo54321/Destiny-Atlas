@@ -90,7 +90,7 @@
           "about": [
             "family"
           ],
-          "plain": "Tokyo 2000, no time brings Po luck and money when it comes to siblings and peers.",
+          "plain": "Tokyo 2000, no time brings Po luck when it comes to siblings and peers.",
           "term": "庚 turns 太陽 into 化祿, in Po's 兄弟 palace",
           "text": "Tokyo 2000, no time's birth-year stem 庚 turns 太陽 into 化祿 (blessing and money) in Po's 兄弟 palace (siblings).",
           "tone": "good",

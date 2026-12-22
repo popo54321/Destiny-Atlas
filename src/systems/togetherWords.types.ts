@@ -41,7 +41,10 @@ export interface TogetherWords {
     ruler: string
     strongest: string
     sign: (s: Sign) => string
-    point: (p: Point) => string
+    /** One Moon sign, or the two it could be without a birth time. */
+    moonValue: (ss: Sign[]) => string
+    risingValue: (s: Sign) => string
+    rulerValue: (p: Point) => string
     element: (e: ElementW) => string
   }
   numerology: NumerologyTogetherWords

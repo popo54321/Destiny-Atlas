@@ -28,7 +28,7 @@
 <span class="ya-cell good" title="November 2027: Good">Nov</span>
 </div>
 <p class="ya-next">
-<b>Next date to note:</b> <!-- -->1 Jan 2027<!-- --> · <!-- -->Numerology<!-- -->: <!-- -->From today: a year of expression and enjoyment</p>
+<b>Next date to note:</b> <!-- -->1 Jan 2027<!-- --> · <!-- -->Numerology<!-- -->: <!-- -->A new year begins: a year of expression and enjoyment</p>
 <div class="print-offer">
 <button type="button" class="btn ya-print">Print my year</button>
 <span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
@@ -170,7 +170,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Focus on your feelings, drive and thinking<!-- -->.</b> A season of hard work and responsibility is opening chances for your feelings, and it is building. A dreamy, uncertain spell is landing right on your drive, though it is fading. A season of hard work and responsibility is landing right on your thinking, and it is building. Plus 1 smaller one.<span class="muted ya-term">Saturn sextile your Moon, Neptune conjunction your Mars and Saturn conjunction your Mercury, plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, drive and thinking<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A dreamy, uncertain spell is touching your drive, but it is already easing off. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. Plus 1 smaller influence.<span class="muted ya-term">Saturn sextile your Moon, Neptune conjunction your Mars and Saturn conjunction your Mercury, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -184,7 +184,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>The month brings money and earning to the fore<!-- -->.</b> Helpful stars sit there. 7 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
+<b>The month brings money and earning to the fore<!-- -->.</b> People are ready to help. 7 good days and 2 days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
 </span>
 </li>
 <li>
@@ -206,7 +206,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>A time for love, money, art and comfort<!-- -->.</b> It is an even spell. Enjoy it, but set yourself a spending limit. 6 to 14 Dec 2026: news or changes around partner, loss, wealth and children. 12 to 20 Dec 2026: news or changes around fortune and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
+<b>A time for love, money, art and comfort<!-- -->.</b> It is neither easy nor hard. Enjoy it, but set yourself a spending limit. 6 to 14 Dec 2026: there may be news or changes to do with your partner, spending, money and children. 12 to 20 Dec 2026: there may be news or changes to do with luck and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -341,7 +341,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Focus on your feelings, thinking and core self<!-- -->.</b> A season of hard work and responsibility is opening chances for your feelings, and it is building. A season of hard work and responsibility is landing right on your thinking, and it is building. A season of growth and luck is easing and supporting your core self, and it is building. Plus 1 smaller one. You may feel it most around 19 and 20 Jan.<span class="muted ya-term">Saturn sextile your Moon, Saturn conjunction your Mercury and Jupiter trine your Sun, plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, thinking and core self<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. A time of growth and luck is easing and supporting your core self, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 19 and 20 Jan.<span class="muted ya-term">Saturn sextile your Moon, Saturn conjunction your Mercury and Jupiter trine your Sun, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -355,7 +355,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>The month brings children, students, creativity and pleasure to the fore<!-- -->.</b> Helpful stars sit there. 11 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 子女, Children, by the lunar month: 右弼</span>
+<b>The month brings children, students, creativity and pleasure to the fore<!-- -->.</b> People are ready to help. 11 good days and 2 days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 子女, Children, by the lunar month: 右弼</span>
 </span>
 </li>
 <li>
@@ -377,7 +377,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is an even spell. Keep your pride in check and share the credit. Until 8 Jan it is still about love, money, art and comfort. 11 to 19 Jan 2027: news or changes around partner, loss, wealth and children.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร)</span>
+<b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is neither easy nor hard. Keep your pride in check and share the credit. Until 8 Jan it is still about love, money, art and comfort. 11 to 19 Jan 2027: there may be news or changes to do with your partner, spending, money and children.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -506,7 +506,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone neutral">Not rated</span>
 <span class="small">
-<b>A quiet month<!-- -->.</b> Nothing big pushes on you from outside, so the month runs on your own steam.<span class="muted ya-term">No close slow transits to your personal planets</span>
+<b>A quiet month<!-- -->.</b> Nothing big pushes on you from outside, so the month is what you make of it.<span class="muted ya-term">No close slow transits to your personal planets</span>
 </span>
 </li>
 <li>
@@ -520,7 +520,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>The month brings siblings, partners and cash flow to the fore<!-- -->.</b> 3 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 兄弟, Siblings, by the lunar month</span>
+<b>The month brings siblings, partners and cash flow to the fore<!-- -->.</b> 3 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 兄弟, Siblings, by the lunar month</span>
 </span>
 </li>
 <li>
@@ -542,7 +542,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. 9 to 17 Feb 2027: news or changes around fortune and work.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Ketu in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
+<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. 9 to 17 Feb 2027: there may be news or changes to do with luck and work.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Ketu in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -672,7 +672,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Focus on your first impression<!-- -->.</b> A season of growth and luck is opening chances for your first impression, and it is building. You may feel it most around 16 Mar.<span class="muted ya-term">Jupiter sextile your rising sign (transits)</span>
+<b>Mostly about your first impression<!-- -->.</b> A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. You may feel it most around 16 Mar.<span class="muted ya-term">Jupiter sextile your rising sign (transits)</span>
 </span>
 </li>
 <li>
@@ -686,7 +686,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone hard">Hard</span>
 <span class="small">
-<b>The month puts you yourself at the centre: a time of personal direction and new starts<!-- -->.</b> A snag lands right on it. 10 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 命宮, Life, by the lunar month: 貪狼 化忌</span>
+<b>The month puts you yourself at the centre: a time of personal direction and new starts<!-- -->.</b> Expect delays and worries there, so go slowly. 10 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 命宮, Life, by the lunar month: 貪狼 化忌</span>
 </span>
 </li>
 <li>
@@ -708,7 +708,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. From 19 Mar it turns to action, competition and courage. 11 to 19 Mar 2027: news or changes around partner, loss, wealth and children.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
+<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. From 19 Mar it turns to action, competition and courage. 11 to 19 Mar 2027: there may be news or changes to do with your partner, spending, money and children.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -844,7 +844,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Focus on your first impression and love life<!-- -->.</b> A season of hard work and responsibility is opening chances for your first impression, though it is fading. A season of growth and luck is putting pressure on your love life, though it is fading. A season of growth and luck is opening chances for your first impression, and it is building. Plus 1 smaller one. You may feel it most around 12 Apr.<span class="muted ya-term">Saturn sextile your rising sign, Jupiter square your Venus and Jupiter sextile your rising sign, plus 1 lighter contact (transits)</span>
+<b>Mostly about your first impression and love life<!-- -->.</b> A time of hard work and responsibility is gently helping your first impression, but it is already easing off. A time of growth and luck is putting pressure on your love life, but it is already easing off. A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 12 Apr.<span class="muted ya-term">Saturn sextile your rising sign, Jupiter square your Venus and Jupiter sextile your rising sign, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -858,7 +858,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>The month brings parents, seniors, bosses and paperwork to the fore<!-- -->.</b> 3 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 父母, Parents, by the lunar month</span>
+<b>The month brings parents, seniors, bosses and paperwork to the fore<!-- -->.</b> 3 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 父母, Parents, by the lunar month</span>
 </span>
 </li>
 <li>
@@ -880,7 +880,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. Until 14 Apr it is still about action, competition and courage. 22 to 30 Apr 2027: news or changes around fortune and work.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
+<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. Until 14 Apr it is still about action, competition and courage. 22 to 30 Apr 2027: there may be news or changes to do with luck and work.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -1010,7 +1010,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>Focus on your first impression and feelings<!-- -->.</b> A season of growth and luck is opening chances for your first impression, though it is fading. A time of deep change is easing and supporting your feelings, though it is fading. You may feel it most around 12 May.<span class="muted ya-term">Jupiter sextile your rising sign and Pluto trine your Moon (transits)</span>
+<b>Mostly about your first impression and feelings<!-- -->.</b> A time of growth and luck is gently helping your first impression, but it is already easing off. A time of deep change is easing and supporting your feelings, but it is already easing off. You may feel it most around 12 May.<span class="muted ya-term">Jupiter sextile your rising sign and Pluto trine your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -1024,7 +1024,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>The month brings inner life, peace of mind and personal interests to the fore<!-- -->.</b> It brings a chance to lead or be noticed and helpful stars sit there. 7 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 福德, Wellbeing, by the lunar month: 紫微 化科, 天魁</span>
+<b>The month brings inner life, peace of mind and personal interests to the fore<!-- -->.</b> You may get a chance to lead or be noticed. People are ready to help. 7 good days and 2 days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 福德, Wellbeing, by the lunar month: 紫微 化科, 天魁</span>
 </span>
 </li>
 <li>
@@ -1046,7 +1046,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. 11 to 19 May 2027: news or changes around partner, loss, wealth and children.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
+<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. 11 to 19 May 2027: there may be news or changes to do with your partner, spending, money and children.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -1181,7 +1181,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone hard">Hard</span>
 <span class="small">
-<b>Focus on your core self and feelings<!-- -->.</b> A season of hard work and responsibility is landing right on your core self, though it is fading. A wave of sudden change is landing right on your feelings, and it is building. You may feel it most around 10 Jun.<span class="muted ya-term">Saturn conjunction your Sun and Uranus conjunction your Moon (transits)</span>
+<b>Mostly about your core self and feelings<!-- -->.</b> A time of hard work and responsibility is touching your core self, but it is already easing off. A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. You may feel it most around 10 Jun.<span class="muted ya-term">Saturn conjunction your Sun and Uranus conjunction your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -1195,7 +1195,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>The month brings home, family and property to the fore<!-- -->.</b> Luck and gain come straight to it and helpful stars sit there. 8 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 田宅, Property, by the lunar month: 天同 化祿, 祿存</span>
+<b>The month brings home, family and property to the fore<!-- -->.</b> Luck and gain come straight to this part of your life. People are ready to help. 8 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 田宅, Property, by the lunar month: 天同 化祿, 祿存</span>
 </span>
 </li>
 <li>
@@ -1217,7 +1217,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. From 20 Jun it turns to ambition, risk and sudden ups and downs. 11 to 19 Jun 2027: news or changes around fortune and work. 19 to 27 Jun 2027: news or changes around fortune and work.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Mars in Leo faces (เล็ง) your Saturn (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
+<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. From 20 Jun it turns to ambition, risk and sudden ups and downs. 11 to 19 Jun 2027: there may be news or changes to do with luck and work. 19 to 27 Jun 2027: there may be news or changes to do with luck and work.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Mars in Leo faces (เล็ง) your Saturn (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -1353,7 +1353,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone hard">Hard</span>
 <span class="small">
-<b>Focus on your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is landing right on your feelings, and it is building. A wave of sudden change is opening chances for your thinking, and it is building. A wave of sudden change is putting pressure on your public image, and it is building. Plus 1 smaller one.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point), plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. Plus 1 smaller influence.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point), plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -1367,7 +1367,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>The month brings career and achievement to the fore<!-- -->.</b> 9 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 官祿, Career, by the lunar month</span>
+<b>The month brings career and achievement to the fore<!-- -->.</b> 9 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 官祿, Career, by the lunar month</span>
 </span>
 </li>
 <li>
@@ -1389,7 +1389,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone hard">Hard</span>
 <span class="small">
-<b>A time for ambition, risk and sudden ups and downs<!-- -->.</b> These things take more care now, so go slowly and keep it simple. Think twice before a big gamble or a tempting shortcut. 13 to 21 Jul 2027: news or changes around partner, loss, wealth and children. 20 to 28 Jul 2027: news or changes around self, siblings and work.<span class="muted ya-term">Rahu (๘ ราหู) period of the year (อนุทักษา), your กาลกิณี (misfortune). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Mars in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
+<b>A time for ambition, risk and sudden ups and downs<!-- -->.</b> These things take more care now, so go slowly and keep it simple. Think twice before a big gamble or a tempting shortcut. 13 to 21 Jul 2027: there may be news or changes to do with your partner, spending, money and children. 20 to 28 Jul 2027: there may be news or changes to do with you yourself, brothers and sisters and work.<span class="muted ya-term">Rahu (๘ ราหู) period of the year (อนุทักษา), your กาลกิณี (misfortune). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Mars in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -1524,7 +1524,7 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">Hard</span>
 <span class="small">
-<b>Support first, then rivals<!-- -->.</b> Early in the month: help from mentors, learning and rest. Later: bold moves and rivalry. Both take extra effort. Take care with future plans. Help comes through future plans.<span class="muted ya-term">Month pillar 戊申 (月柱). The Chinese month starts about the 6th.</span>
+<b>Support first, then rivals<!-- -->.</b> Early in the month: help from mentors, learning and rest. Later: bold moves and rivalry. Both take extra effort. Expect some friction and some help with future plans.<span class="muted ya-term">Month pillar 戊申 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
@@ -1538,7 +1538,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Focus on your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, and it is building. A wave of sudden change is opening chances for your thinking, though it is fading. A wave of sudden change is landing right on your feelings, though it is fading. You may feel it most around 6, 8 and 23 Aug.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon (transits)</span>
+<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. You may feel it most around 6, 8 and 23 Aug.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -1552,7 +1552,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>The month brings friends, teams and networks to the fore<!-- -->.</b> It brings a chance to lead or be noticed and a snag nearby weighs on it. 10 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 交友, Friends, by the lunar month: 太陰 化權, 天機 化忌</span>
+<b>The month brings friends, teams and networks to the fore<!-- -->.</b> You may get a chance to lead or be noticed. Worries from elsewhere may slow it down. 10 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 交友, Friends, by the lunar month: 太陰 化權, 天機 化忌</span>
 </span>
 </li>
 <li>
@@ -1574,7 +1574,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>A time for love, money, art and comfort<!-- -->.</b> It is an even spell. Enjoy it, but set yourself a spending limit. 14 to 22 Aug 2027: news or changes around fortune and work. 18 to 26 Aug 2027: news or changes around home, crisis, gains, self and enemies.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Libra joins (กุม) your Jupiter and faces (เล็ง) your Sun and Venus (ดาวจร)</span>
+<b>A time for love, money, art and comfort<!-- -->.</b> It is neither easy nor hard. Enjoy it, but set yourself a spending limit. 14 to 22 Aug 2027: there may be news or changes to do with luck and work. 18 to 26 Aug 2027: there may be news or changes to do with many parts of your life, such as home, sudden trouble and income.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Libra joins (กุม) your Jupiter and faces (เล็ง) your Sun and Venus (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -1725,7 +1725,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone hard">Hard</span>
 <span class="small">
-<b>Focus on your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, though it is fading. A wave of sudden change is opening chances for your thinking, though it is fading. A wave of sudden change is landing right on your feelings, though it is fading. Plus 3 smaller ones.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon, plus 3 lighter contacts (transits)</span>
+<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. Plus 3 smaller influences.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon, plus 3 lighter contacts (transits)</span>
 </span>
 </li>
 <li>
@@ -1739,7 +1739,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>The month brings travel, moves and outside chances to the fore<!-- -->.</b> Some gain reaches it from nearby, it brings a chance to lead or be noticed, a snag nearby weighs on it and helpful stars sit there. 4 good days and no days to take care.<span class="muted ya-term">Month palace (流月) 遷移, Travel, by the lunar month: 武曲 化祿, 貪狼 化權, 文曲 化忌, 文昌</span>
+<b>The month brings travel, moves and outside chances to the fore<!-- -->.</b> Other parts of your life help it along. You may get a chance to lead or be noticed. Worries from elsewhere may slow it down. People are ready to help. 4 good days and no days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 遷移, Travel, by the lunar month: 武曲 化祿, 貪狼 化權, 文曲 化忌, 文昌</span>
 </span>
 </li>
 <li>
@@ -1761,7 +1761,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>A time for love, money, art and comfort<!-- -->.</b> It is an even spell. Enjoy it, but set yourself a spending limit. 14 to 22 Sep 2027: news or changes around partner, loss, wealth and children. 14 to 22 Sep 2027: news or changes around self, siblings and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
+<b>A time for love, money, art and comfort<!-- -->.</b> It is neither easy nor hard. Enjoy it, but set yourself a spending limit. 14 to 22 Sep 2027: there may be news or changes to do with your partner, spending, money and children. 14 to 22 Sep 2027: there may be news or changes to do with you yourself, brothers and sisters and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -1901,7 +1901,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Focus on your public image, thinking and core self<!-- -->.</b> A wave of sudden change is putting pressure on your public image, though it is fading. A wave of sudden change is opening chances for your thinking, and it is building. A season of hard work and responsibility is landing right on your core self, though it is fading. Plus 3 smaller ones. You may feel it most around 9, 12 and 23 Oct.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Saturn conjunction your Sun, plus 3 lighter contacts (transits)</span>
+<b>Mostly about your public image, thinking and core self<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your core self, but it is already easing off. Plus 3 smaller influences. You may feel it most around 9, 12 and 23 Oct.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Saturn conjunction your Sun, plus 3 lighter contacts (transits)</span>
 </span>
 </li>
 <li>
@@ -1915,7 +1915,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>The month puts body and energy in focus: a time to look after yourself<!-- -->.</b> Some gain reaches it from nearby, helpful stars sit there and harsh stars sit there. 5 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 疾厄, Health, by the lunar month: 太陽 化祿, 左輔, 火星 地空</span>
+<b>The month puts body and energy in focus: a time to look after yourself<!-- -->.</b> Other parts of your life help it along. People are ready to help. Things there may not go smoothly, so be patient. 5 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 疾厄, Health, by the lunar month: 太陽 化祿, 左輔, 火星 地空</span>
 </span>
 </li>
 <li>
@@ -1937,7 +1937,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is an even spell. Keep your pride in check and share the credit. Until 12 Oct it is still about love, money, art and comfort. 2 to 10 Oct 2027: news or changes around self, siblings and work. 14 to 22 Oct 2027: news or changes around fortune and work. 14 to 22 Oct 2027: news or changes around home, crisis, gains, self and enemies.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Mars in Scorpio joins (กุม) your Rahu and faces (เล็ง) your rising sign and Moon (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Ketu in Aries joins (กุม) your Sun and Venus and faces (เล็ง) your Jupiter (ดาวจร)</span>
+<b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is neither easy nor hard. Keep your pride in check and share the credit. Until 12 Oct it is still about love, money, art and comfort. 2 to 10 Oct 2027: there may be news or changes to do with you yourself, brothers and sisters and work. 14 to 22 Oct 2027: there may be news or changes to do with luck and work. 14 to 22 Oct 2027: there may be news or changes to do with many parts of your life, such as home, sudden trouble and income.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Mars in Scorpio joins (กุม) your Rahu and faces (เล็ง) your rising sign and Moon (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Ketu in Aries joins (กุม) your Sun and Venus and faces (เล็ง) your Jupiter (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -2071,7 +2071,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>Focus on your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is landing right on your feelings, though it is fading. A wave of sudden change is opening chances for your thinking, though it is fading. A wave of sudden change is putting pressure on your public image, though it is fading.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point) (transits)</span>
+<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is putting pressure on your public image, but it is already easing off.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point) (transits)</span>
 </span>
 </li>
 <li>
@@ -2085,7 +2085,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">Mixed</span>
 <span class="small">
-<b>The month brings money and earning to the fore<!-- -->.</b> Helpful stars sit there. 3 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
+<b>The month brings money and earning to the fore<!-- -->.</b> People are ready to help. 3 good days and 2 days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
 </span>
 </li>
 <li>
@@ -2107,7 +2107,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">Good</span>
 <span class="small">
-<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. 13 to 21 Nov 2027: news or changes around partner, loss, wealth and children.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Jupiter in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
+<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. 13 to 21 Nov 2027: there may be news or changes to do with your partner, spending, money and children.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Jupiter in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -2129,7 +2129,7 @@
 <span class="ya-date">1 Jan 2027</span>
 <span class="ya-art-name">Numerology</span>
 <span class="small">
-<b>From today: a year of expression and enjoyment<!-- -->.</b> Life opens up. This is a social, creative, expressive year: good for writing, speaking, socialising, travel for pleasure and anything that shows your talents. The trap is scattering yourself; keep an eye on money and commitments.<span class="muted ya-term">Personal Year 3</span>
+<b>A new year begins: a year of expression and enjoyment<!-- -->.</b> Life opens up. This is a social, creative, expressive year: good for writing, speaking, socialising, travel for pleasure and anything that shows your talents. The trap is scattering yourself; keep an eye on money and commitments.<span class="muted ya-term">Personal Year 3</span>
 </span>
 </li>
 <li>
@@ -2143,7 +2143,7 @@
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Bazi</span>
 <span class="small">
-<b>The Chinese year turns: on balance a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
+<b>A new Bazi year begins: on the whole, a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
 </span>
 </li>
 <li>
@@ -2157,14 +2157,14 @@
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Korean</span>
 <span class="small">
-<b>The Korean year turns: a year to go carefully<!-- -->.</b> This year is about pressure, challenge and tests of nerve. It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">세운 (歲運) 丁未, from 입춘</span>
+<b>A new Korean year begins: a year to go carefully<!-- -->.</b> This year is about pressure, challenge and tests of nerve. It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">세운 (歲運) 丁未, from 입춘</span>
 </span>
 </li>
 <li>
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Feng shui</span>
 <span class="small">
-<b>The feng shui year turns: keep the north side quiet<!-- -->.</b> Until early February 2028, no drilling or building work on the north side, nor on the south-west, north-east or west sides. If something there must be mended, mend it, and keep the work short. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck all year, best for career moves, learning and meeting people, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Year stars (流年) 2027, from 立春: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west</span>
+<b>A new feng shui year begins: keep the north side quiet<!-- -->.</b> Until early February 2028, no drilling or building work on the north side, nor on the south-west, north-east or west sides. If something there must be mended, mend it, and keep the work short. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck all year, best for career moves, learning and meeting people, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Year stars (流年) 2027, from 立春: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west</span>
 </span>
 </li>
 <li>
@@ -2268,7 +2268,7 @@
 <li>
 <b>Nine Star Ki<!-- -->:</b> <!-- -->looks at which square of the month’s board your own star sits in<!-- -->.</li>
 <li>
-<b>Zi Wei<!-- -->:</b> <!-- -->finds the part of your life each lunar month lights up, and counts its good days and days to take care (流月)<!-- -->.</li>
+<b>Zi Wei<!-- -->:</b> <!-- -->finds which part of your life each lunar month is about, and counts its good days and days to take care (流月)<!-- -->.</li>
 <li>
 <b>Numerology<!-- -->:</b> <!-- -->works out a number for each month from your birth date (Personal Month)<!-- -->.</li>
 <li>
@@ -2313,7 +2313,7 @@
 <span class="ya-cell good" title="November 2027: ดี">Nov</span>
 </div>
 <p class="ya-next">
-<b>Next date to note:</b> <!-- -->1 Jan 2027<!-- --> · <!-- -->Numerology<!-- -->: <!-- -->From today: a year of expression and enjoyment</p>
+<b>Next date to note:</b> <!-- -->1 Jan 2027<!-- --> · <!-- -->Numerology<!-- -->: <!-- -->A new year begins: a year of expression and enjoyment</p>
 <div class="print-offer">
 <button type="button" class="btn ya-print">Print my year</button>
 <span class="small muted">One page for the whole year to print or save as a PDF: the year at a glance, how to use your elements, and every month day by day.</span>
@@ -2455,7 +2455,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Focus on your feelings, drive and thinking<!-- -->.</b> A season of hard work and responsibility is opening chances for your feelings, and it is building. A dreamy, uncertain spell is landing right on your drive, though it is fading. A season of hard work and responsibility is landing right on your thinking, and it is building. Plus 1 smaller one.<span class="muted ya-term">Saturn sextile your Moon, Neptune conjunction your Mars and Saturn conjunction your Mercury, plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, drive and thinking<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A dreamy, uncertain spell is touching your drive, but it is already easing off. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. Plus 1 smaller influence.<span class="muted ya-term">Saturn sextile your Moon, Neptune conjunction your Mars and Saturn conjunction your Mercury, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -2469,7 +2469,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>The month brings money and earning to the fore<!-- -->.</b> Helpful stars sit there. 7 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
+<b>The month brings money and earning to the fore<!-- -->.</b> People are ready to help. 7 good days and 2 days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
 </span>
 </li>
 <li>
@@ -2491,7 +2491,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>A time for love, money, art and comfort<!-- -->.</b> It is an even spell. Enjoy it, but set yourself a spending limit. 6 to 14 Dec 2026: news or changes around partner, loss, wealth and children. 12 to 20 Dec 2026: news or changes around fortune and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
+<b>A time for love, money, art and comfort<!-- -->.</b> It is neither easy nor hard. Enjoy it, but set yourself a spending limit. 6 to 14 Dec 2026: there may be news or changes to do with your partner, spending, money and children. 12 to 20 Dec 2026: there may be news or changes to do with luck and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -2626,7 +2626,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Focus on your feelings, thinking and core self<!-- -->.</b> A season of hard work and responsibility is opening chances for your feelings, and it is building. A season of hard work and responsibility is landing right on your thinking, and it is building. A season of growth and luck is easing and supporting your core self, and it is building. Plus 1 smaller one. You may feel it most around 19 and 20 Jan.<span class="muted ya-term">Saturn sextile your Moon, Saturn conjunction your Mercury and Jupiter trine your Sun, plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, thinking and core self<!-- -->.</b> A time of hard work and responsibility is gently helping your feelings, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your thinking, and you may notice it more as the weeks go by. A time of growth and luck is easing and supporting your core self, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 19 and 20 Jan.<span class="muted ya-term">Saturn sextile your Moon, Saturn conjunction your Mercury and Jupiter trine your Sun, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -2640,7 +2640,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>The month brings children, students, creativity and pleasure to the fore<!-- -->.</b> Helpful stars sit there. 11 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 子女, Children, by the lunar month: 右弼</span>
+<b>The month brings children, students, creativity and pleasure to the fore<!-- -->.</b> People are ready to help. 11 good days and 2 days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 子女, Children, by the lunar month: 右弼</span>
 </span>
 </li>
 <li>
@@ -2662,7 +2662,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is an even spell. Keep your pride in check and share the credit. Until 8 Jan it is still about love, money, art and comfort. 11 to 19 Jan 2027: news or changes around partner, loss, wealth and children.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร)</span>
+<b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is neither easy nor hard. Keep your pride in check and share the credit. Until 8 Jan it is still about love, money, art and comfort. 11 to 19 Jan 2027: there may be news or changes to do with your partner, spending, money and children.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -2791,7 +2791,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone neutral">ไม่ได้บอกว่าดีหรือร้าย</span>
 <span class="small">
-<b>A quiet month<!-- -->.</b> Nothing big pushes on you from outside, so the month runs on your own steam.<span class="muted ya-term">No close slow transits to your personal planets</span>
+<b>A quiet month<!-- -->.</b> Nothing big pushes on you from outside, so the month is what you make of it.<span class="muted ya-term">No close slow transits to your personal planets</span>
 </span>
 </li>
 <li>
@@ -2805,7 +2805,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>The month brings siblings, partners and cash flow to the fore<!-- -->.</b> 3 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 兄弟, Siblings, by the lunar month</span>
+<b>The month brings siblings, partners and cash flow to the fore<!-- -->.</b> 3 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 兄弟, Siblings, by the lunar month</span>
 </span>
 </li>
 <li>
@@ -2827,7 +2827,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. 9 to 17 Feb 2027: news or changes around fortune and work.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Ketu in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
+<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. 9 to 17 Feb 2027: there may be news or changes to do with luck and work.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Ketu in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -2957,7 +2957,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Focus on your first impression<!-- -->.</b> A season of growth and luck is opening chances for your first impression, and it is building. You may feel it most around 16 Mar.<span class="muted ya-term">Jupiter sextile your rising sign (transits)</span>
+<b>Mostly about your first impression<!-- -->.</b> A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. You may feel it most around 16 Mar.<span class="muted ya-term">Jupiter sextile your rising sign (transits)</span>
 </span>
 </li>
 <li>
@@ -2971,7 +2971,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>The month puts you yourself at the centre: a time of personal direction and new starts<!-- -->.</b> A snag lands right on it. 10 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 命宮, Life, by the lunar month: 貪狼 化忌</span>
+<b>The month puts you yourself at the centre: a time of personal direction and new starts<!-- -->.</b> Expect delays and worries there, so go slowly. 10 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 命宮, Life, by the lunar month: 貪狼 化忌</span>
 </span>
 </li>
 <li>
@@ -2993,7 +2993,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. From 19 Mar it turns to action, competition and courage. 11 to 19 Mar 2027: news or changes around partner, loss, wealth and children.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
+<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. From 19 Mar it turns to action, competition and courage. 11 to 19 Mar 2027: there may be news or changes to do with your partner, spending, money and children.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -3129,7 +3129,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Focus on your first impression and love life<!-- -->.</b> A season of hard work and responsibility is opening chances for your first impression, though it is fading. A season of growth and luck is putting pressure on your love life, though it is fading. A season of growth and luck is opening chances for your first impression, and it is building. Plus 1 smaller one. You may feel it most around 12 Apr.<span class="muted ya-term">Saturn sextile your rising sign, Jupiter square your Venus and Jupiter sextile your rising sign, plus 1 lighter contact (transits)</span>
+<b>Mostly about your first impression and love life<!-- -->.</b> A time of hard work and responsibility is gently helping your first impression, but it is already easing off. A time of growth and luck is putting pressure on your love life, but it is already easing off. A time of growth and luck is gently helping your first impression, and you may notice it more as the weeks go by. Plus 1 smaller influence. You may feel it most around 12 Apr.<span class="muted ya-term">Saturn sextile your rising sign, Jupiter square your Venus and Jupiter sextile your rising sign, plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -3143,7 +3143,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>The month brings parents, seniors, bosses and paperwork to the fore<!-- -->.</b> 3 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 父母, Parents, by the lunar month</span>
+<b>The month brings parents, seniors, bosses and paperwork to the fore<!-- -->.</b> 3 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 父母, Parents, by the lunar month</span>
 </span>
 </li>
 <li>
@@ -3165,7 +3165,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. Until 14 Apr it is still about action, competition and courage. 22 to 30 Apr 2027: news or changes around fortune and work.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
+<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. Until 14 Apr it is still about action, competition and courage. 22 to 30 Apr 2027: there may be news or changes to do with luck and work.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Mars in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -3295,7 +3295,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>Focus on your first impression and feelings<!-- -->.</b> A season of growth and luck is opening chances for your first impression, though it is fading. A time of deep change is easing and supporting your feelings, though it is fading. You may feel it most around 12 May.<span class="muted ya-term">Jupiter sextile your rising sign and Pluto trine your Moon (transits)</span>
+<b>Mostly about your first impression and feelings<!-- -->.</b> A time of growth and luck is gently helping your first impression, but it is already easing off. A time of deep change is easing and supporting your feelings, but it is already easing off. You may feel it most around 12 May.<span class="muted ya-term">Jupiter sextile your rising sign and Pluto trine your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -3309,7 +3309,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>The month brings inner life, peace of mind and personal interests to the fore<!-- -->.</b> It brings a chance to lead or be noticed and helpful stars sit there. 7 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 福德, Wellbeing, by the lunar month: 紫微 化科, 天魁</span>
+<b>The month brings inner life, peace of mind and personal interests to the fore<!-- -->.</b> You may get a chance to lead or be noticed. People are ready to help. 7 good days and 2 days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 福德, Wellbeing, by the lunar month: 紫微 化科, 天魁</span>
 </span>
 </li>
 <li>
@@ -3331,7 +3331,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. 11 to 19 May 2027: news or changes around partner, loss, wealth and children.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
+<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. 11 to 19 May 2027: there may be news or changes to do with your partner, spending, money and children.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -3466,7 +3466,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Focus on your core self and feelings<!-- -->.</b> A season of hard work and responsibility is landing right on your core self, though it is fading. A wave of sudden change is landing right on your feelings, and it is building. You may feel it most around 10 Jun.<span class="muted ya-term">Saturn conjunction your Sun and Uranus conjunction your Moon (transits)</span>
+<b>Mostly about your core self and feelings<!-- -->.</b> A time of hard work and responsibility is touching your core self, but it is already easing off. A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. You may feel it most around 10 Jun.<span class="muted ya-term">Saturn conjunction your Sun and Uranus conjunction your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -3480,7 +3480,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>The month brings home, family and property to the fore<!-- -->.</b> Luck and gain come straight to it and helpful stars sit there. 8 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 田宅, Property, by the lunar month: 天同 化祿, 祿存</span>
+<b>The month brings home, family and property to the fore<!-- -->.</b> Luck and gain come straight to this part of your life. People are ready to help. 8 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 田宅, Property, by the lunar month: 天同 化祿, 祿存</span>
 </span>
 </li>
 <li>
@@ -3502,7 +3502,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. From 20 Jun it turns to ambition, risk and sudden ups and downs. 11 to 19 Jun 2027: news or changes around fortune and work. 19 to 27 Jun 2027: news or changes around fortune and work.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Mars in Leo faces (เล็ง) your Saturn (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
+<b>A time for growth, learning, mentors and a good name<!-- -->.</b> These things tend to go your way now. Seek out people wiser than you and listen to them. From 20 Jun it turns to ambition, risk and sudden ups and downs. 11 to 19 Jun 2027: there may be news or changes to do with luck and work. 19 to 27 Jun 2027: there may be news or changes to do with luck and work.<span class="muted ya-term">Jupiter (๕ พฤหัสบดี) period of the year (อนุทักษา), your มนตรี (support). Mars in Leo faces (เล็ง) your Saturn (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -3638,7 +3638,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Focus on your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is landing right on your feelings, and it is building. A wave of sudden change is opening chances for your thinking, and it is building. A wave of sudden change is putting pressure on your public image, and it is building. Plus 1 smaller one.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point), plus 1 lighter contact (transits)</span>
+<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. Plus 1 smaller influence.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point), plus 1 lighter contact (transits)</span>
 </span>
 </li>
 <li>
@@ -3652,7 +3652,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>The month brings career and achievement to the fore<!-- -->.</b> 9 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 官祿, Career, by the lunar month</span>
+<b>The month brings career and achievement to the fore<!-- -->.</b> 9 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 官祿, Career, by the lunar month</span>
 </span>
 </li>
 <li>
@@ -3674,7 +3674,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>A time for ambition, risk and sudden ups and downs<!-- -->.</b> These things take more care now, so go slowly and keep it simple. Think twice before a big gamble or a tempting shortcut. 13 to 21 Jul 2027: news or changes around partner, loss, wealth and children. 20 to 28 Jul 2027: news or changes around self, siblings and work.<span class="muted ya-term">Rahu (๘ ราหู) period of the year (อนุทักษา), your กาลกิณี (misfortune). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Mars in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
+<b>A time for ambition, risk and sudden ups and downs<!-- -->.</b> These things take more care now, so go slowly and keep it simple. Think twice before a big gamble or a tempting shortcut. 13 to 21 Jul 2027: there may be news or changes to do with your partner, spending, money and children. 20 to 28 Jul 2027: there may be news or changes to do with you yourself, brothers and sisters and work.<span class="muted ya-term">Rahu (๘ ราหู) period of the year (อนุทักษา), your กาลกิณี (misfortune). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Mars in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -3809,7 +3809,7 @@
 <span class="ya-art-name">Bazi</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Support first, then rivals<!-- -->.</b> Early in the month: help from mentors, learning and rest. Later: bold moves and rivalry. Both take extra effort. Take care with future plans. Help comes through future plans.<span class="muted ya-term">Month pillar 戊申 (月柱). The Chinese month starts about the 6th.</span>
+<b>Support first, then rivals<!-- -->.</b> Early in the month: help from mentors, learning and rest. Later: bold moves and rivalry. Both take extra effort. Expect some friction and some help with future plans.<span class="muted ya-term">Month pillar 戊申 (月柱). The Chinese month starts about the 6th.</span>
 </span>
 </li>
 <li>
@@ -3823,7 +3823,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Focus on your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, and it is building. A wave of sudden change is opening chances for your thinking, though it is fading. A wave of sudden change is landing right on your feelings, though it is fading. You may feel it most around 6, 8 and 23 Aug.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon (transits)</span>
+<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, and you may notice it more as the weeks go by. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. You may feel it most around 6, 8 and 23 Aug.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon (transits)</span>
 </span>
 </li>
 <li>
@@ -3837,7 +3837,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>The month brings friends, teams and networks to the fore<!-- -->.</b> It brings a chance to lead or be noticed and a snag nearby weighs on it. 10 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 交友, Friends, by the lunar month: 太陰 化權, 天機 化忌</span>
+<b>The month brings friends, teams and networks to the fore<!-- -->.</b> You may get a chance to lead or be noticed. Worries from elsewhere may slow it down. 10 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 交友, Friends, by the lunar month: 太陰 化權, 天機 化忌</span>
 </span>
 </li>
 <li>
@@ -3859,7 +3859,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>A time for love, money, art and comfort<!-- -->.</b> It is an even spell. Enjoy it, but set yourself a spending limit. 14 to 22 Aug 2027: news or changes around fortune and work. 18 to 26 Aug 2027: news or changes around home, crisis, gains, self and enemies.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Libra joins (กุม) your Jupiter and faces (เล็ง) your Sun and Venus (ดาวจร)</span>
+<b>A time for love, money, art and comfort<!-- -->.</b> It is neither easy nor hard. Enjoy it, but set yourself a spending limit. 14 to 22 Aug 2027: there may be news or changes to do with luck and work. 18 to 26 Aug 2027: there may be news or changes to do with many parts of your life, such as home, sudden trouble and income.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Mars in Libra joins (กุม) your Jupiter and faces (เล็ง) your Sun and Venus (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -4010,7 +4010,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone hard">ต้องระวัง</span>
 <span class="small">
-<b>Focus on your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, though it is fading. A wave of sudden change is opening chances for your thinking, though it is fading. A wave of sudden change is landing right on your feelings, though it is fading. Plus 3 smaller ones.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon, plus 3 lighter contacts (transits)</span>
+<b>Mostly about your public image, thinking and feelings<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is touching your feelings, but it is already easing off. Plus 3 smaller influences.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Uranus conjunction your Moon, plus 3 lighter contacts (transits)</span>
 </span>
 </li>
 <li>
@@ -4024,7 +4024,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>The month brings travel, moves and outside chances to the fore<!-- -->.</b> Some gain reaches it from nearby, it brings a chance to lead or be noticed, a snag nearby weighs on it and helpful stars sit there. 4 good days and no days to take care.<span class="muted ya-term">Month palace (流月) 遷移, Travel, by the lunar month: 武曲 化祿, 貪狼 化權, 文曲 化忌, 文昌</span>
+<b>The month brings travel, moves and outside chances to the fore<!-- -->.</b> Other parts of your life help it along. You may get a chance to lead or be noticed. Worries from elsewhere may slow it down. People are ready to help. 4 good days and no days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 遷移, Travel, by the lunar month: 武曲 化祿, 貪狼 化權, 文曲 化忌, 文昌</span>
 </span>
 </li>
 <li>
@@ -4046,7 +4046,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>A time for love, money, art and comfort<!-- -->.</b> It is an even spell. Enjoy it, but set yourself a spending limit. 14 to 22 Sep 2027: news or changes around partner, loss, wealth and children. 14 to 22 Sep 2027: news or changes around self, siblings and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
+<b>A time for love, money, art and comfort<!-- -->.</b> It is neither easy nor hard. Enjoy it, but set yourself a spending limit. 14 to 22 Sep 2027: there may be news or changes to do with your partner, spending, money and children. 14 to 22 Sep 2027: there may be news or changes to do with you yourself, brothers and sisters and work.<span class="muted ya-term">Venus (๖ ศุกร์) period of the year (อนุทักษา), your บริวาร (people around you). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Taurus joins (กุม) your rising sign and Moon and faces (เล็ง) your Rahu (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -4186,7 +4186,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Focus on your public image, thinking and core self<!-- -->.</b> A wave of sudden change is putting pressure on your public image, though it is fading. A wave of sudden change is opening chances for your thinking, and it is building. A season of hard work and responsibility is landing right on your core self, though it is fading. Plus 3 smaller ones. You may feel it most around 9, 12 and 23 Oct.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Saturn conjunction your Sun, plus 3 lighter contacts (transits)</span>
+<b>Mostly about your public image, thinking and core self<!-- -->.</b> A wave of sudden change is putting pressure on your public image, but it is already easing off. A wave of sudden change is gently helping your thinking, and you may notice it more as the weeks go by. A time of hard work and responsibility is touching your core self, but it is already easing off. Plus 3 smaller influences. You may feel it most around 9, 12 and 23 Oct.<span class="muted ya-term">Uranus square your Midheaven (career point), Uranus sextile your Mercury and Saturn conjunction your Sun, plus 3 lighter contacts (transits)</span>
 </span>
 </li>
 <li>
@@ -4200,7 +4200,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>The month puts body and energy in focus: a time to look after yourself<!-- -->.</b> Some gain reaches it from nearby, helpful stars sit there and harsh stars sit there. 5 good days and 1 day to take care.<span class="muted ya-term">Month palace (流月) 疾厄, Health, by the lunar month: 太陽 化祿, 左輔, 火星 地空</span>
+<b>The month puts body and energy in focus: a time to look after yourself<!-- -->.</b> Other parts of your life help it along. People are ready to help. Things there may not go smoothly, so be patient. 5 good days and 1 day to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 疾厄, Health, by the lunar month: 太陽 化祿, 左輔, 火星 地空</span>
 </span>
 </li>
 <li>
@@ -4222,7 +4222,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is an even spell. Keep your pride in check and share the credit. Until 12 Oct it is still about love, money, art and comfort. 2 to 10 Oct 2027: news or changes around self, siblings and work. 14 to 22 Oct 2027: news or changes around fortune and work. 14 to 22 Oct 2027: news or changes around home, crisis, gains, self and enemies.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Mars in Scorpio joins (กุม) your Rahu and faces (เล็ง) your rising sign and Moon (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Ketu in Aries joins (กุม) your Sun and Venus and faces (เล็ง) your Jupiter (ดาวจร)</span>
+<b>A time for recognition, standing and dealing with people in charge<!-- -->.</b> It is neither easy nor hard. Keep your pride in check and share the credit. Until 12 Oct it is still about love, money, art and comfort. 2 to 10 Oct 2027: there may be news or changes to do with you yourself, brothers and sisters and work. 14 to 22 Oct 2027: there may be news or changes to do with luck and work. 14 to 22 Oct 2027: there may be news or changes to do with many parts of your life, such as home, sudden trouble and income.<span class="muted ya-term">Sun (๑ อาทิตย์) period of the year (อนุทักษา), your อายุ (life and health). Mars in Scorpio joins (กุม) your Rahu and faces (เล็ง) your rising sign and Moon (ดาวจร). Jupiter in Leo faces (เล็ง) your Saturn (ดาวจร). Ketu in Aries joins (กุม) your Sun and Venus and faces (เล็ง) your Jupiter (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -4356,7 +4356,7 @@
 <span class="ya-art-name">Western</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>Focus on your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is landing right on your feelings, though it is fading. A wave of sudden change is opening chances for your thinking, though it is fading. A wave of sudden change is putting pressure on your public image, though it is fading.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point) (transits)</span>
+<b>Mostly about your feelings, thinking and public image<!-- -->.</b> A wave of sudden change is touching your feelings, but it is already easing off. A wave of sudden change is gently helping your thinking, but it is already easing off. A wave of sudden change is putting pressure on your public image, but it is already easing off.<span class="muted ya-term">Uranus conjunction your Moon, Uranus sextile your Mercury and Uranus square your Midheaven (career point) (transits)</span>
 </span>
 </li>
 <li>
@@ -4370,7 +4370,7 @@
 <span class="ya-art-name">Zi Wei</span>
 <span class="ya-tone mixed">กลางๆ</span>
 <span class="small">
-<b>The month brings money and earning to the fore<!-- -->.</b> Helpful stars sit there. 3 good days and 2 days to take care.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
+<b>The month brings money and earning to the fore<!-- -->.</b> People are ready to help. 3 good days and 2 days to be careful, marked in the Zi Wei calendar.<span class="muted ya-term">Month palace (流月) 財帛, Wealth, by the lunar month: 天鉞</span>
 </span>
 </li>
 <li>
@@ -4392,7 +4392,7 @@
 <span class="ya-art-name">Thai</span>
 <span class="ya-tone good">ดี</span>
 <span class="small">
-<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. 13 to 21 Nov 2027: news or changes around partner, loss, wealth and children.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Jupiter in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
+<b>A time for feelings, home, family and the public<!-- -->.</b> These things tend to go your way now. Look after your rest and your close bonds, and let ups and downs pass. 13 to 21 Nov 2027: there may be news or changes to do with your partner, spending, money and children.<span class="muted ya-term">Moon (๒ จันทร์) period of the year (อนุทักษา), your เดช (power). Jupiter in Virgo faces (เล็ง) your Mars and Mercury (ดาวจร). Saturn in Pisces joins (กุม) your Mars and Mercury (ดาวจร). Ketu in Pisces joins (กุม) your Mars and Mercury (ดาวจร)</span>
 </span>
 </li>
 <li>
@@ -4414,7 +4414,7 @@
 <span class="ya-date">1 Jan 2027</span>
 <span class="ya-art-name">Numerology</span>
 <span class="small">
-<b>From today: a year of expression and enjoyment<!-- -->.</b> Life opens up. This is a social, creative, expressive year: good for writing, speaking, socialising, travel for pleasure and anything that shows your talents. The trap is scattering yourself; keep an eye on money and commitments.<span class="muted ya-term">Personal Year 3</span>
+<b>A new year begins: a year of expression and enjoyment<!-- -->.</b> Life opens up. This is a social, creative, expressive year: good for writing, speaking, socialising, travel for pleasure and anything that shows your talents. The trap is scattering yourself; keep an eye on money and commitments.<span class="muted ya-term">Personal Year 3</span>
 </span>
 </li>
 <li>
@@ -4428,7 +4428,7 @@
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Bazi</span>
 <span class="small">
-<b>The Chinese year turns: on balance a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
+<b>A new Bazi year begins: on the whole, a demanding year for you<!-- -->.</b> First half: big tests and chances to take charge. Second half: study, research and quiet time alone. Both halves take extra effort. Take care with family (arguments or red tape, setbacks) and future plans (disagreements).<span class="muted ya-term">丁未 year (流年), counted from 立春, the start of spring in the Chinese solar calendar</span>
 </span>
 </li>
 <li>
@@ -4442,14 +4442,14 @@
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Korean</span>
 <span class="small">
-<b>The Korean year turns: a year to go carefully<!-- -->.</b> This year is about pressure, challenge and tests of nerve. It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">세운 (歲運) 丁未, from 입춘</span>
+<b>A new Korean year begins: a year to go carefully<!-- -->.</b> This year is about pressure, challenge and tests of nerve. It also brings unusual knowledge, intuition and specialist skills. Expect more effort than usual, so keep plans simple, rest more and check details before you commit.<span class="muted ya-term">세운 (歲運) 丁未, from 입춘</span>
 </span>
 </li>
 <li>
 <span class="ya-date">4 Feb 2027</span>
 <span class="ya-art-name">Feng shui</span>
 <span class="small">
-<b>The feng shui year turns: keep the north side quiet<!-- -->.</b> Until early February 2028, no drilling or building work on the north side, nor on the south-west, north-east or west sides. If something there must be mended, mend it, and keep the work short. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck all year, best for career moves, learning and meeting people, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Year stars (流年) 2027, from 立春: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west</span>
+<b>A new feng shui year begins: keep the north side quiet<!-- -->.</b> Until early February 2028, no drilling or building work on the north side, nor on the south-west, north-east or west sides. If something there must be mended, mend it, and keep the work short. Keep the west side bright, airy and tidy, for everyone’s health. The north-west side has good luck all year, best for career moves, learning and meeting people, so spend more time there. It is also one of your own good directions.<span class="muted ya-term">Year stars (流年) 2027, from 立春: 9 in the middle, 五黃 (5) north, 二黑 (2) west, 1 north-west</span>
 </span>
 </li>
 <li>
@@ -4553,7 +4553,7 @@
 <li>
 <b>Nine Star Ki<!-- -->:</b> <!-- -->looks at which square of the month’s board your own star sits in<!-- -->.</li>
 <li>
-<b>Zi Wei<!-- -->:</b> <!-- -->finds the part of your life each lunar month lights up, and counts its good days and days to take care (流月)<!-- -->.</li>
+<b>Zi Wei<!-- -->:</b> <!-- -->finds which part of your life each lunar month is about, and counts its good days and days to take care (流月)<!-- -->.</li>
 <li>
 <b>Numerology<!-- -->:</b> <!-- -->works out a number for each month from your birth date (Personal Month)<!-- -->.</li>
 <li>

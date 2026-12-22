@@ -1,29 +1,8 @@
-# Handover: the newcomer read of every page (J46, then J47)
+# The newcomer read of every page (J46, done), and the design problems it found (J47)
 
-Written 22 December 2026, about 15:00 Bangkok time, when Po moved the work to Claude Code. The rewriting is done, on the branch **`claude/clarity`**. None of it is live.
+J46 went live on 22 December 2026 (#190): every page rewritten so that someone who knows none of the arts can follow it. This file now holds what is left from it: J47's list.
 
-## What Po asked for
-
-A communication expert who makes sure everyone can understand every page, and a user experience (UX) and a visual design (UI) expert to work with them if the design turns out to be in the way (22 December 2026). The standing rule behind it, in Po's words: "Nothing will just be jargon, everything need to be able to understand for everyone who use it."
-
-## What is on the branch
-
-Four readers went through every page in English and Thai as someone who knows none of the arts, and rewrote what they couldn't follow: about 1,300 lines in 195 files. Examples:
-
-- "Mercury sits in เดช" is now "the colour of Mercury, your planet for this".
-- "Day Master: 甲, yang Wood / Strength: Weak (49% support)" is now "Your own element: Wood / How strong that element is: Weak, so you do best with support".
-- "Keep the five precepts" is now "Keep the five Buddhist rules (no killing, stealing, cheating on a partner, lying or alcohol)".
-- "Download all / Load from file" is now "Save people to a file / Open people from a file".
-
-It already holds everything in #183. The type check and the linter are clean. The full test run gave 30 failures out of 2,030, every one a saved copy of page or export text (`src/golden`, `src/reading/snapshot.test.ts`, `src/export/worker/worker.test.ts`). They fail because the words changed, but nobody has read those differences yet.
-
-## What is left, in order
-
-1. Merge `main` into the branch, with the year setting (J53) in it if that went first. Both touch `src/app/words.th.ts`, `src/arts/bazi/ChartView.tsx`, `src/arts/ninestar/plainView.ts`, `src/arts/numerology/words.th.ts` and `src/arts/ziwei/ZiweiView.tsx`. Keep the new words from this branch and the year helpers from the other.
-2. Read through the whole difference once (`git diff origin/main -- src ':!*.txt'`). Look for a changed meaning. The readers added a few explanations from general knowledge, such as the one-door "Maha-Ut" chapel and rooster and pig days being one day in twelve: check those or take them out.
-3. Update the saved texts: `npx vitest run src/golden src/reading --update` (put `--update` last), then read the difference. Text written for an AI chat (`src/golden/export.test.ts`) should change only where a shared sentence did.
-4. Delete `src/zz-dump.test.tsx`. It is a tool, not a test: it writes every page's text to a folder so that a reader can go through it. Keep it until J47 and J54 are done if it helps, but not on `main`.
-5. The usual: ROADMAP, an entry in `src/install/changelog.ts` in both languages, full tests, pull request, merge.
+The standing rule, in Po's words: "Nothing will just be jargon, everything need to be able to understand for everyone who use it."
 
 ## Design problems the readers found (this is J47's list)
 
