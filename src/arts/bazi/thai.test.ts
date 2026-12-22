@@ -48,9 +48,12 @@ describe('Bazi in Thai', () => {
     }
     for (const g of Object.keys(EN.patternText) as (keyof typeof EN.patternText)[]) {
       expect(TH.patternText[g]).toBeTruthy()
-      expect(TH.rolePlain[g].theme).toBeTruthy()
       expect(TH.patternPlain[g].length).toBe(2)
     }
+  })
+
+  it('words every ten god', () => {
+    for (const g of Object.keys(EN.rolePlain) as (keyof typeof EN.rolePlain)[]) expect(TH.rolePlain[g].theme).toBeTruthy()
   })
 
   it('reads many charts in Thai with plain Thai and no English left', () => {

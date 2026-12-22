@@ -50,12 +50,12 @@ const EN: ThaiViewWords = {
   animalYear: 'Year of the',
   buddhistYear: 'Buddhist year',
   rising: ['How you come across', 'rising sign, ลัคนา'],
-  wellPlanet: ['Planet that keeps you well', 'ตนุเศษ'],
+  wellPlanet: ['What you want deep down', 'ตนุเศษ'],
   noTime: 'No birth time, so how you come across (the rising sign) and the parts of life (the houses) are left out.',
   noPlace: 'Add your birth place to work out how you come across (the rising sign).',
   bangkok: 'How you come across was worked out from sunrise in Bangkok.',
   legend:
-    'How to read the chart: ล marks your rising sign, the Thai numbers are the planets (๑ Sun to ๙ Ketu, ๐ Uranus), พ means the planet seems to move backwards, × marks the planet that keeps you well, and the outer ring shows which planet rules each sign and which part of life it stands for.',
+    'How to read the chart: ล marks your rising sign, the Thai numbers are the planets (๑ Sun to ๙ Ketu, ๐ Uranus), พ means the planet seems to move backwards, × marks the planet of what you want deep down, and the outer ring shows which planet rules each sign and which part of life it stands for.',
   details: 'Details for Thai astrology readers',
   method: 'Worked out by the traditional Thai method (สุริยยาตร์), with the signs fixed to the stars (นิรายนะ).',
   col: {
@@ -113,12 +113,12 @@ const TH: ThaiViewWords = {
   animalYear: 'ปี',
   buddhistYear: 'พ.ศ.',
   rising: ['บุคลิกที่คนอื่นเห็น', 'ลัคนา'],
-  wellPlanet: ['ดาวที่ดูแลสุขภาพของคุณ', 'ตนุเศษ'],
+  wellPlanet: ['ใจจริงของคุณ', 'ตนุเศษ'],
   noTime: 'ไม่ทราบเวลาเกิด จึงไม่มีลัคนา (บุคลิกที่คนอื่นเห็น) และภพ (เรื่องต่างๆ ในชีวิต)',
   noPlace: 'ใส่สถานที่เกิด จะได้ผูกลัคนาได้',
   bangkok: 'ผูกลัคนาจากเวลาดวงอาทิตย์ขึ้นที่กรุงเทพฯ',
   legend:
-    'วิธีอ่านดวง ล คือลัคนา เลขไทยคือดาว (๑ อาทิตย์ ถึง ๙ เกตุ และ ๐ มฤตยู) พ คือดาวที่ดูเหมือนเดินถอยหลัง × คือตนุเศษ ดาวที่ดูแลสุขภาพ วงนอกบอกว่าดาวไหนเป็นเจ้าของราศีนั้น และราศีนั้นตรงกับเรื่องไหนในชีวิต',
+    'วิธีอ่านดวง ล คือลัคนา เลขไทยคือดาว (๑ อาทิตย์ ถึง ๙ เกตุ และ ๐ มฤตยู) พ คือดาวที่ดูเหมือนเดินถอยหลัง × คือตนุเศษ ดาวที่บอกใจจริงของคุณ วงนอกบอกว่าดาวไหนเป็นเจ้าของราศีนั้น และราศีนั้นตรงกับเรื่องไหนในชีวิต',
   details: 'รายละเอียดสำหรับคนที่อ่านดวงไทยเป็น',
   method: 'คำนวณตามคัมภีร์สุริยยาตร์ ใช้จักรราศีแบบนิรายนะ คือยึดราศีตามดาวฤกษ์บนฟ้า',
   col: {

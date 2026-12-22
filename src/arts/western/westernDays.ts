@@ -4,7 +4,7 @@ const HOUR = 3600_000
 const signIdx = (lon: number) => Math.floor((((lon % 360) + 360) % 360) / 30)
 
 /** Finds the moment in [a, b] where f changes value, to within a minute. */
-function bisect<T>(a: number, b: number, f: (t: number) => T): number {
+export function bisect<T>(a: number, b: number, f: (t: number) => T): number {
   const fa = f(a)
   while (b - a > 60_000) {
     const m = (a + b) / 2

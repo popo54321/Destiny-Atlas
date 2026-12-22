@@ -64,13 +64,24 @@ describe('read together for Po (15 April 1994, 09:31, Bangkok, male)', () => {
     const fact = (id: string, label: string) => t.arts.find((a) => a.id === id)!.facts.find((f) => f.label.startsWith(label))!.value
     expect(fact('bazi', 'Day Master')).toContain('辛')
     expect(fact('bazi', 'Useful')).toBe('Wood and Water')
-    expect(fact('ziwei', '命宮')).toContain('廉貞 貪狼')
-    expect(fact('ziwei', '大限')).toContain('福德')
+    expect(fact('ziwei', 'Who you are')).toContain('廉貞 貪狼')
+    expect(fact('ziwei', 'These ten years')).toContain('福德')
     expect(fact('flyingstars', '命卦')).toMatch(/^6,/)
     // Wood and Water point east, south-east and north: all weak directions for a West-group Gua 6.
     const dir = t.notes.find((n) => n.title.startsWith('Directions'))!
     expect(dir.kind).toBe('differ')
     expect(dir.text).toContain('north (Water)')
+  })
+  it('leads with everyday words for Zi Wei, Saju and Nine Star Ki, in both languages', () => {
+    const foreign = /[\u3131-\u318e\uac00-\ud7a3\u3400-\u9fff]/
+    for (const lang of ['en', 'th'] as const)
+      for (const id of ['ziwei', 'saju', 'ninestar'] as const) {
+        const g = GROUPS.find((x) => (x.arts as string[]).includes(id))!
+        const a = readTogether(g.id, g.arts, po, { today }, lang).arts.find((x) => x.id === id)!
+        expect(a.headline, `${lang} ${id}`).not.toMatch(foreign)
+        // A term may follow in brackets, never come first or stand alone.
+        for (const f of a.facts) for (const t of [f.label, f.value]) expect(t.replace(/\(.*\)/, ''), `${lang} ${id}: ${t}`).not.toMatch(foreign)
+      }
   })
   it('Korean: Saju 용신 agrees with Bazi', () => {
     const t = run(GROUPS.find((g) => g.id === 'korean')!)

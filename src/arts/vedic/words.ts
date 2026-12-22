@@ -288,7 +288,7 @@ export const EN: VedicWords = {
   remedies: {
     title: 'Gentle remedies',
     native: 'उपाय · Upaya',
-    intro: 'Remedies in Jyotish aim to steady the mind and align habits with a planet’s good side. The simple ones below are mantra (a short prayer to repeat, often 108 times), the planet’s day, its colour and charity. They are chosen for your current period lords, your lagna lord and any weak planet.',
+    intro: 'Remedies in Jyotish aim to steady the mind and align habits with a planet’s good side. The simple ones below are mantra (a short prayer to repeat, often 108 times), the planet’s day, its colour and charity. They are chosen for your current period lords, your lagna lord and any weak planet. A remedy colour honours the planet on its own day; it is a different thing from your lucky colours, so the two lists need not match.',
     gems: 'Gemstones are often sold as remedies; this app does not recommend buying any. The classics put mantra, charity and right action first, and a wrong stone is said to do harm.',
     bullet: (p) => `${p} (${GRAHA_SA[p]}): ${GRAHA_TEXT[p].mantra}; on ${GRAHA_TEXT[p].day}s; wear or keep ${GRAHA_TEXT[p].colour}; give ${GRAHA_TEXT[p].charity}.`,
   },
@@ -440,7 +440,7 @@ export const EN: VedicWords = {
     remedies: {
       title: 'Simple things that may help',
       intro: (ps) => `Traditional remedies are simple: a short prayer, a weekly day, a colour and giving to others. Yours are picked to support ${list(ps.map((p) => PLANET_PLAIN[p].word))}.`,
-      example: (p) => `For example, on ${GRAHA_TEXT[p].day}s you could wear ${GRAHA_TEXT[p].colour.replace(' and ', ' or ')}, and give ${PLANET_PLAIN[p].charity}.`,
+      example: (p) => `For example, on ${GRAHA_TEXT[p].day}s you could wear ${GRAHA_TEXT[p].colour.replace(' and ', ' or ')}, and give ${PLANET_PLAIN[p].charity}. This is for that one day, and separate from your lucky colours.`,
       gems: 'This app doesn’t recommend buying gemstones. Kindness, steady habits and giving come first.',
     },
   },

@@ -153,11 +153,14 @@ const LUNAR_HOLIDAYS: { m: number; d: number; h: Holiday }[] = [
   { m: 8, d: 16, h: { ko: '추석 연휴', en: 'Chuseok holiday', publicHoliday: true, traditional: false } },
   { m: 9, d: 9, h: { ko: '중양절', hanja: '重陽節', en: 'Double Ninth', publicHoliday: false, traditional: true } },
 ]
-const SOLAR_HOLIDAYS: { m: number; d: number; h: Holiday }[] = [
+// 노동절 and 제헌절 are public holidays from 2026; 제헌절 had lost that place in 2008 (weekly.khan.co.kr/article/202604281408001).
+const SOLAR_HOLIDAYS: { m: number; d: number; h: Holiday; shown?: (y: number) => boolean; off?: (y: number) => boolean }[] = [
   { m: 1, d: 1, h: { ko: '신정', en: "New Year's Day", publicHoliday: true, traditional: false } },
   { m: 3, d: 1, h: { ko: '삼일절', en: 'Independence Movement Day', publicHoliday: true, traditional: false } },
+  { m: 5, d: 1, h: { ko: '노동절', en: 'Labour Day', publicHoliday: true, traditional: false }, shown: (y) => y >= 2026 },
   { m: 5, d: 5, h: { ko: '어린이날', en: "Children's Day", publicHoliday: true, traditional: false } },
   { m: 6, d: 6, h: { ko: '현충일', en: 'Memorial Day', publicHoliday: true, traditional: false } },
+  { m: 7, d: 17, h: { ko: '제헌절', en: 'Constitution Day', publicHoliday: true, traditional: false }, off: (y) => y < 2008 || y >= 2026 },
   { m: 8, d: 15, h: { ko: '광복절', en: 'Liberation Day', publicHoliday: true, traditional: false } },
   { m: 10, d: 3, h: { ko: '개천절', en: 'National Foundation Day', publicHoliday: true, traditional: false } },
   { m: 10, d: 9, h: { ko: '한글날', en: 'Hangul Day', publicHoliday: true, traditional: false } },
@@ -199,7 +202,7 @@ export function koreanMonth(year: number, month: number): KoreanDay[] {
     // 섣달그믐: the last day of the year (the eve of 설날), part of the 설날 holiday.
     const next = months[months.indexOf(lm) + 1]
     if (next && next.month === 1 && !next.leap && n === lm.end - 1) holidays.push({ ko: '섣달그믐', en: 'Lunar New Year’s Eve (holiday)', publicHoliday: true, traditional: true })
-    for (const x of SOLAR_HOLIDAYS) if (x.m === month && x.d === d) holidays.push(x.h)
+    for (const x of SOLAR_HOLIDAYS) if (x.m === month && x.d === d && (x.shown?.(year) ?? true)) holidays.push(x.off && !x.off(year) ? { ...x.h, publicHoliday: false } : x.h)
     const todays = terms.filter((t) => t.day === n)
     if (todays.some((t) => t.hanja === '冬至')) holidays.push({ ko: '동지', hanja: '冬至', en: 'Winter solstice (red bean porridge day)', publicHoliday: false, traditional: true })
     if (n === hansik) holidays.push({ ko: '한식', hanja: '寒食', en: 'Hansik (cold food day, tomb visits)', publicHoliday: false, traditional: true })
