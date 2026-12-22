@@ -46,7 +46,7 @@ function Dial({ heading }: { heading: number }) {
   )
 }
 
-function FindCard({ stance, setStance, onUse, win }: { stance: Stance; setStance: (s: Stance) => void; onUse: (facing: number) => void; win?: CompassWindow }) {
+function FindCard({ stance, setStance, onUse, win, condo }: { condo: boolean; stance: Stance; setStance: (s: Stance) => void; onUse: (facing: number) => void; win?: CompassWindow }) {
   const [lang] = useLang()
   const w = useWords(COMPASS_WORDS)
   const c = useCompass(win)
@@ -68,8 +68,8 @@ function FindCard({ stance, setStance, onUse, win }: { stance: Stance; setStance
   const status = c.status === 'asking' ? w.asking : c.status === 'waiting' ? w.waiting : c.status === 'denied' ? w.denied : c.status === 'none' ? w.none : c.status === 'relative' ? w.relative : null
   return (
     <section className="card compass-card" aria-labelledby={titleId}>
-      <h3 id={titleId}>🧭 {w.findTitle}</h3>
-      <p className="small">{w.holdShort[stance]}</p>
+      <h3 id={titleId}>🧭 {condo ? w.findTitleCondo : w.findTitle}</h3>
+      <p className="small">{(condo ? w.holdShortCondo : w.holdShort)[stance]}</p>
       {live && c.heading !== null ? (
         <div className="compass-live">
           <Dial heading={c.heading} />
@@ -149,13 +149,13 @@ function FindCard({ stance, setStance, onUse, win }: { stance: Stance; setStance
   )
 }
 
-function AnswerCard({ a, w, lang, name, onAgain, onSave, saved, go }: { a: HouseAnswer; w: CompassWords; lang: Lang; name: string; onAgain: () => void; onSave: () => void; saved: string | null; go: (tab: string) => void }) {
+function AnswerCard({ a, condo, w, lang, name, onAgain, onSave, saved, go }: { a: HouseAnswer; condo: boolean; w: CompassWords; lang: Lang; name: string; onAgain: () => void; onSave: () => void; saved: string | null; go: (tab: string) => void }) {
   const titleId = useId()
   const places = (ps: Palace[]) => w.places(ps.map((p) => palaceName(p, lang)))
   const busy = a.money.filter((p) => !a.touchy.includes(p))
   return (
     <section className="card compass-answer" aria-labelledby={titleId}>
-      <h3 id={titleId}>🧭 {w.answerTitle(a.facing.dir, deg(a.facingDeg))}</h3>
+      <h3 id={titleId}>🧭 {(condo ? w.answerTitleCondo : w.answerTitle)(a.facing.dir, deg(a.facingDeg))}</h3>
       <p>
         {w.answerBack(a.sitting.dir)}{' '}
         <span className="compass-term">
@@ -193,6 +193,7 @@ function AnswerCard({ a, w, lang, name, onAgain, onSave, saved, go }: { a: House
           </button>
         </p>
       )}
+      {condo && <p className="small">{w.condoNote}</p>}
       {a.onLine && <p className="small compass-warn">{a.onLine}</p>}
       {saved && (
         <p className="small" role="status">
@@ -260,6 +261,7 @@ export default function CompassPage({ go, win }: TabProps & { win?: CompassWindo
   const { chart, name, person } = usePersonChart()
   const [stance, setStance] = useState<Stance>('front')
   const [yearText, setYearText] = useState('')
+  const [condo, setCondo] = useState(false)
   const [facing, setFacing] = useState<number | null>(null)
   const [saved, setSaved] = useState<string | null>(null)
   const year = typedYear(yearText)
@@ -272,8 +274,9 @@ export default function CompassPage({ go, win }: TabProps & { win?: CompassWindo
         <p>{w.intro}</p>
         {!lens.has('flyingstars') && <p className="small">{w.lensNote(lensLabel(lens.lens, lang))}</p>}
       </ShelfIntro>
-      <AdjustRow summary={w.summary({ stance, year, from: per.from, to: per.to })} title={w.adjustTitle}>
-        <ChoiceList label={w.stanceLabel} options={STANCES.map((id) => ({ id, label: w.stance[id] }))} value={stance} onChange={setStance} />
+      <AdjustRow summary={w.summary({ condo, stance, year, from: per.from, to: per.to })} title={w.adjustTitle}>
+        <ChoiceList label={w.homeType} options={[{ id: 'house', label: w.house }, { id: 'condo', label: w.condo }]} value={condo ? 'condo' : 'house'} onChange={(v) => { setCondo(v === 'condo'); setSaved(null) }} />
+        <ChoiceList label={w.stanceLabel} options={STANCES.map((id) => ({ id, label: (condo ? w.stanceCondo : w.stance)[id] }))} value={stance} onChange={setStance} />
         <label>
           {w.yearLabel}
           <input type="text" inputMode="numeric" placeholder={w.yearExample} value={yearText} onChange={(e) => setYearText(e.target.value.replace(/\D/g, '').slice(0, 4))} />
@@ -283,6 +286,7 @@ export default function CompassPage({ go, win }: TabProps & { win?: CompassWindo
       {answer ? (
         <AnswerCard
           a={answer}
+          condo={condo}
           w={w}
           lang={lang}
           name={name}
@@ -292,10 +296,10 @@ export default function CompassPage({ go, win }: TabProps & { win?: CompassWindo
             setFacing(null)
             setSaved(null)
           }}
-          onSave={() => setSaved(saveHouse(person.id, answer, w.homeName, year))}
+          onSave={() => setSaved(saveHouse(person.id, answer, w.homeName, year, condo))}
         />
       ) : (
-        <FindCard stance={stance} setStance={setStance} onUse={setFacing} win={win} />
+        <FindCard condo={condo} stance={stance} setStance={setStance} onUse={setFacing} win={win} />
       )}
       {answer && (
         <Fold main title={w.why} openTitle={w.whyOpen}>

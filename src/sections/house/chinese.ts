@@ -230,6 +230,25 @@ export const CHINESE_TIPS: HouseTip[] = [
     sources: [SRC.ifengBazhai, SRC.epochEight, SRC.lovetoknowDirs, SRC.pictureHealer, SRC.cnyesRules],
   },
   {
+    id: 'condo-front',
+    names: { en: 'Which side is the front of a condo?', th: 'คอนโดนับด้านไหนเป็นหน้าบ้าน' },
+    tradition: 'chinese',
+    topic: 'facing',
+    terms: '坐向',
+    summary: b('The balcony or largest window, for most modern flats. Some teachers use the building’s entrance or your own door, so check both.', 'คอนโดสมัยนี้มักนับด้านระเบียงหรือหน้าต่างบานใหญ่ที่สุด บางอาจารย์นับทางเข้าตึกหรือประตูห้อง จึงควรดูทั้งสองแบบ'),
+    belief: b(
+      'A house has its front where its door is. In a tower, the door opens on a corridor, so teachers disagree. One says the front is where light and air come in: the balcony or the big window. One says it is the entrance of the building, the same for every flat. One says it is your own door, where people come in. A Hong Kong guide goes by the living room. This app reads the balcony first and shows the building’s entrance beside it.',
+      'บ้านเดี่ยวนับด้านที่มีประตูเป็นหน้าบ้าน แต่ประตูคอนโดเปิดออกทางเดินในตึก อาจารย์จึงเห็นต่างกัน บางคนนับด้านที่แสงและลมเข้า คือระเบียงหรือหน้าต่างบานใหญ่ บางคนนับทางเข้าตึก ซึ่งเหมือนกันทุกห้อง บางคนนับประตูห้องเพราะเป็นทางที่คนเข้า ส่วนคู่มือจากฮ่องกงนับด้านห้องนั่งเล่น แอปนี้อ่านจากระเบียงก่อน แล้วแสดงทางเข้าตึกไว้ข้างกัน',
+    ),
+    doThis: [
+      b('Measure from the balcony with the feng shui compass, and choose Condo or flat.', 'วัดจากระเบียงด้วยเข็มทิศฮวงจุ้ย แล้วเลือกคอนโด'),
+      b('Add the building’s entrance to your house chart, and start with what both readings share.', 'ใส่ทิศของทางเข้าตึกในผังบ้าน แล้วเริ่มจากข้อที่สองแบบตรงกัน'),
+      b('Renting? Move what is yours: the bed, the desk, lamps, rugs, curtains and mirrors.', 'ถ้าเช่าอยู่ ให้ย้ายของที่เป็นของเรา เช่น เตียง โต๊ะ โคมไฟ พรม ม่าน และกระจก'),
+    ],
+    avoid: [b('Drilling or changing a rented room before you ask the owner.', 'เจาะผนังหรือเปลี่ยนห้องเช่าโดยยังไม่ได้ถามเจ้าของห้อง')],
+    sources: [SRC.condoBalcony, SRC.condoBuilding, SRC.condoDoor, SRC.condoLiving, SRC.vastuRent],
+  },
+  {
     id: 'flying-stars-home',
     names: { en: 'Your house’s chart changes with time', th: 'ผังดาวของบ้านเปลี่ยนไปตามเวลา' },
     tradition: 'chinese',

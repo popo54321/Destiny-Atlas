@@ -45,6 +45,9 @@
 .shelf-part li + li { margin-top: 0.25rem; }
 .shelf-care { border: 2px solid #ecd38a; background: #fffaf0; }
 .shelf-part a { overflow-wrap: anywhere; }
+/* A link to a source, tall enough to tap (44 px) without spreading its lines. */
+.source-link { display: inline-block; min-height: 2.75rem; padding: 0.7rem 0; box-sizing: border-box; overflow-wrap: anywhere; vertical-align: top; }
+.source-by { display: block; margin-bottom: 0.5rem; }
 
 .planned-card { display: grid; gap: 0.5rem; border: 2px dashed var(--moo-pink-mid); }
 .planned-card h3 { margin: 0; }

@@ -12,6 +12,29 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'Charms, chants, vows, a dream diary and your rooms',
+      notes: [
+        'New: 40 charms from Thailand, China, Japan, Korea, India and the West. Find one by wish or tradition, with how to use it, care for it and buy it safely.',
+        'The bracelet maker starts with your birth-weekday stone, uses affordable stones and lets you swap any of them.',
+        'New: Chants, 19 Thai prayers in large letters with their meaning. My vows is a private list of what you asked for and what you promised.',
+        'Dreams: say what happened in the dream, see what to do after a bad one, and keep a private diary.',
+        'My house chart: put your rooms on a simple plan and see what to do in each. Condos are read from the balcony.',
+      ],
+    },
+    th: {
+      title: 'เครื่องราง บทสวด เรื่องที่บนไว้ ไดอารี่ความฝัน และผังห้องในบ้าน',
+      notes: [
+        'ใหม่: เครื่องราง 40 แบบจากไทย จีน ญี่ปุ่น เกาหลี อินเดีย และตะวันตก เลือกตามเรื่องที่ขอหรือตามตำรา มีวิธีใช้ วิธีดูแล และวิธีเลือกไม่ให้ถูกหลอก',
+        'ร้อยกำไล: เริ่มจากหินประจำวันเกิด ใช้หินที่ราคาจับต้องได้ และเปลี่ยนเม็ดไหนก็ได้',
+        'ใหม่: บทสวดมนต์ 19 บท ตัวหนังสือใหญ่ มีความหมายทุกบท และหน้าบนไว้ แก้บน ไว้จดเรื่องที่ขอและสัญญาไว้ เห็นคนเดียวในเครื่องของคุณ',
+        'ทำนายฝัน: เลือกได้ว่าในฝันเกิดอะไรขึ้น มีวิธีทำใจหลังฝันร้าย และไดอารี่ความฝันส่วนตัว',
+        'ผังบ้านของฉัน: ใส่ห้องลงในผังง่ายๆ แล้วดูว่าแต่ละห้องควรทำอะไร คอนโดอ่านจากระเบียง',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'One answer everywhere, and good days you can rely on',
       notes: [
         'Home, Today, Year ahead and Compatibility now give the same answer when you choose one tradition. What to see has a new choice: Thai and Chinese together.',

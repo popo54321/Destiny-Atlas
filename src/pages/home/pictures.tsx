@@ -53,6 +53,21 @@ function BirthPicture() {
   )
 }
 
+/** Chants and vows: an open prayer book under a string of beads, on a pink round. */
+function ChantsPicture() {
+  return (
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="46" fill="#fde3ea" />
+      <path d="M50 78 C40 70 26 70 16 74 V42 C26 38 40 38 50 46 C60 38 74 38 84 42 V74 C74 70 60 70 50 78 Z" fill="#fffdf8" stroke={LINE} strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M50 46 V78" stroke={LINE} strokeWidth="2.5" strokeLinecap="round" />
+      <path d="M24 50 Q33 47 42 51 M24 58 Q33 55 42 59 M24 66 Q33 63 42 67 M58 51 Q67 47 76 50 M58 59 Q67 55 76 58 M58 67 Q67 63 76 66" fill="none" stroke="#e07fa8" strokeWidth="2.5" strokeLinecap="round" />
+      {Array.from({ length: 9 }, (_, i) => (
+        <circle key={i} cx={22 + i * 7} cy={20 + Math.sin((i / 8) * Math.PI) * 14} r="4" fill="#e0a82e" stroke={LINE} strokeWidth="1.5" />
+      ))}
+    </svg>
+  )
+}
+
 const PICTURES: Record<string, () => JSX.Element> = {
   charts: DestinyPicture,
   charms: () => <Cow pose="bracelet" size={88} />,
@@ -60,6 +75,7 @@ const PICTURES: Record<string, () => JSX.Element> = {
   dreams: () => <Cow pose="dream" size={88} />,
   festivals: FestivalsPicture,
   birth: BirthPicture,
+  chants: ChantsPicture,
   signs: () => <Cow pose="lizard" size={88} />,
 }
 

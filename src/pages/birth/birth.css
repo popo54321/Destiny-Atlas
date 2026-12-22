@@ -26,8 +26,6 @@
 .birth-friends dd { margin: 0; font-weight: 600; }
 .birth-colour { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
 .birth-swatch { width: 1.6rem; height: 1.6rem; border: 1px solid var(--text); border-radius: 50%; }
-.birth-chant { padding: 0.6rem 0.8rem; border-left: 4px solid var(--moo-gold); border-radius: 8px; background: var(--moo-gold-soft); overflow-wrap: anywhere; }
-.birth-chant p { margin: 0; line-height: 1.8; }
-.birth-chant .birth-chant-big { font-size: 1.3rem; font-weight: 600; }
-.birth-page .shelf-part > .birth-chant + p, .birth-page .fold-body > * { margin: 0.5rem 0 0; }
+.birth-page .shelf-part > .chant + p, .birth-page .fold-body > * { margin: 0.5rem 0 0; }
 .birth-page .shelf-part > .fold, .birth-page .shelf-part > .birth-places { margin-top: 0.6rem; }
+.birth-more { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.8rem; }

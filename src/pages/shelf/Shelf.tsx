@@ -217,12 +217,12 @@ export function ShelfCard({ title, sub, text, tags, onOpen }: { title: string; s
 }
 
 /** The frame of one entry's page: back, the title and the parts. */
-export function ShelfDetail({ title, sub, onBack, children }: { title: string; sub?: string; onBack: () => void; children: ReactNode }) {
+export function ShelfDetail({ title, sub, back, onBack, children }: { title: string; sub?: string; /** What the back button says, when it does not go to the list. */ back?: string; onBack: () => void; children: ReactNode }) {
   const w = useWords(SHELF_WORDS)
   return (
     <article className="shelf-detail">
       <button className="btn secondary" onClick={onBack}>
-        ← {w.back}
+        ← {back ?? w.back}
       </button>
       <header className="card">
         <h2>{title}</h2>
@@ -264,14 +264,13 @@ export function Sources({ sources }: { sources: readonly Source[] }) {
         {sources.map((s) => (
           <li key={s.title + (s.by ?? '')}>
             {s.url ? (
-              <a href={s.url} target="_blank" rel="noreferrer">
+              <a className="source-link" href={s.url} target="_blank" rel="noreferrer">
                 {s.title}
               </a>
             ) : (
               s.title
             )}
-            {s.by && `, ${s.by}`}
-            {s.year && ` (${s.year})`}
+            {(s.by || s.year) && <span className="source-by">{[s.by, s.year && `(${s.year})`].filter(Boolean).join(' ')}</span>}
           </li>
         ))}
       </ul>

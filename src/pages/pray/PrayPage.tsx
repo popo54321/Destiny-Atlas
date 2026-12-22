@@ -14,6 +14,8 @@ import { usePageArt } from '../../systems/pageTheme.ts'
 import { PLACES } from '../../sections/pray/data.ts'
 import { PRAY_WISHES, type Country, type Place, type PrayWish } from '../../sections/pray/types.ts'
 import type { Both } from '../../sections/content.types.ts'
+import type { TabProps } from '../../sections/types.ts'
+import { PlaceChants } from '../chants/PlaceChants.tsx'
 import { Lines, Part, Picker, ShelfAdjust, ShelfCard, ShelfDetail, ShelfIntro, ShelfList, Sources, Topics } from '../shelf/Shelf.tsx'
 import { filterPlaces, mapLink, placeCountries, wishCounts } from './filters.ts'
 import { clearPlaceAsk, peekPlaceAsk } from './handoff.ts'
@@ -37,7 +39,7 @@ const WISH_ICON: Record<PrayWish, string> = {
   charm: '✨',
 }
 
-function PlaceDetail({ p, onBack }: { p: Place; onBack: () => void }) {
+function PlaceDetail({ p, onBack, go }: { p: Place; onBack: () => void; go?: TabProps['go'] }) {
   const [lang] = useLang()
   const w = useWords(PRAY_WORDS)
   const t = (b: Both) => pick(b, lang)
@@ -66,6 +68,7 @@ function PlaceDetail({ p, onBack }: { p: Place; onBack: () => void }) {
           ))}
         </ol>
       </Part>
+      {go && <PlaceChants place={p} go={go} />}
       <Part title={w.offerings}>
         <Lines items={p.offerings.map(t)} />
       </Part>
@@ -86,7 +89,7 @@ function PlaceDetail({ p, onBack }: { p: Place; onBack: () => void }) {
   )
 }
 
-export default function PrayPage() {
+export default function PrayPage({ go }: Partial<TabProps>) {
   usePageArt(null)
   const [lang] = useLang()
   const w = useWords(PRAY_WORDS)
@@ -107,7 +110,7 @@ export default function PrayPage() {
   if (place)
     return (
       <div className="shelf-page pray-page">
-        <PlaceDetail p={place} onBack={() => show(null)} />
+        <PlaceDetail p={place} go={go} onBack={() => show(null)} />
       </div>
     )
 

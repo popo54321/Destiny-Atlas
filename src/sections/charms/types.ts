@@ -3,7 +3,7 @@
 import type { Both, Entry } from '../content.types.ts'
 
 /** A stone's colours, for the colour filter. */
-export const STONE_COLOURS = ['pink', 'red', 'orange', 'yellow', 'green', 'blue', 'purple', 'white', 'black', 'brown', 'clear'] as const
+export const STONE_COLOURS = ['pink', 'red', 'orange', 'yellow', 'green', 'blue', 'purple', 'white', 'grey', 'black', 'brown', 'clear'] as const
 export type StoneColour = (typeof STONE_COLOURS)[number]
 
 /** What people wear a charm for. */

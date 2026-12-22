@@ -12,7 +12,21 @@ const EN: CompassWords = {
   lensNote: (chosen) => `This compass reads Chinese feng shui, which is outside what you chose to see (${chosen}). It works the same either way.`,
 
   adjustTitle: 'Your house',
-  summary: (o) => `${o.stance === 'front' ? 'Reading from the front door' : 'Reading from inside, back to the door'} · ${o.year ? `built or moved in ${o.year}` : 'year not given'}, so read for ${o.from} to ${o.to}`,
+  summary: (o) => `${o.condo ? 'Condo, reading from the balcony' : o.stance === 'front' ? 'Reading from the front door' : 'Reading from inside, back to the door'} · ${o.year ? `built or moved in ${o.year}` : 'year not given'}, so read for ${o.from} to ${o.to}`,
+  homeType: 'Your home',
+  house: 'House',
+  condo: 'Condo or flat',
+  stanceCondo: {
+    front: 'On the balcony or at the largest window, looking out',
+    back: 'Back to the balcony, looking into the room',
+  },
+  holdShortCondo: {
+    front: 'Stand at the balcony or the largest window and look out. Hold the phone flat, screen up, with its top edge pointing straight out, away from the metal rail or frame.',
+    back: 'Stand with your back to the balcony or the largest window and look into the room. Hold the phone flat, screen up, with its top edge pointing straight ahead, away from metal.',
+  },
+  findTitleCondo: 'Which way does your condo face?',
+  answerTitleCondo: (front, deg) => `Your condo faces ${front} (${deg})`,
+  condoNote: 'This is read from the balcony or largest window. Some teachers use the building’s main entrance: save this home, open its chart and press edit to add the entrance, and you will see both.',
   stanceLabel: 'Where you stand with the phone',
   stance: {
     front: 'In the front doorway, looking out',
@@ -86,7 +100,7 @@ const EN: CompassWords = {
 
   howHoldTitle: 'How to hold the phone',
   howHold: [
-    'Feng shui reads a house from its front: usually the side with the main door, the street or the most light. In a flat, teachers use the balcony side, the biggest windows or the building’s main entrance; they don’t all agree.',
+    'Feng shui reads a house from its front: usually the side with the main door, the street or the most light. In a condo this page uses the balcony or the largest window. Some teachers use the building’s main entrance or the condo’s own door; they don’t all agree. Choose Condo or flat under Adjust.',
     'Stand just inside the front doorway, looking out. Hold the phone flat in your palm, screen up, like a tray, with its top edge pointing straight out of the door.',
     'Wait a few seconds for the number to settle, then tap Use this direction.',
     'Take two or three readings a step or two apart. If they differ by more than a few degrees, something nearby is pulling the needle (see “When the compass reads wrong”).',

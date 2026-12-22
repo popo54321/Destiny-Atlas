@@ -49,7 +49,7 @@ export const FLYINGSTARS_GD_TH: FlyingStarsGdWords = {
   nothing: 'ปฏิทินบอกว่าวันนี้ไม่เหมาะกับอะไรเลย',
   yearBreaker: (b, yb) => `歲破日 วันแตกของปี: กิ่งของวัน ${b} ชงกับ ${yb} ของปี เป็นวันร้ายที่สุดในรอบปี`,
   clashBirth: (b) => `วันนี้ชงกับกิ่งปีเกิดของคุณ ${b}`,
-  affliction: { y5: 'ปี 五黃', y2: 'ปี 二黑', ySanSha: 'ปี 三煞', yBreak: '歲破', yTaiSui: 'ไท่ส่วย 太歲', m5: 'เดือน 五黃', m2: 'เดือน 二黑', mBreak: '月破', mSanSha: 'เดือน 三煞' },
+  affliction: { y5: 'ปี 五黃', y2: 'ปี 二黑', ySanSha: 'ปี 三煞', yBreak: '歲破', yTaiSui: 'ไท้ส่วย 太歲', m5: 'เดือน 五黃', m2: 'เดือน 二黑', mBreak: '月破', mSanSha: 'เดือน 三煞' },
   afflicted: (p, what) => `${dir(p)} (${list(what)})`,
   travelAvoid: (xs) => `ทิศที่มีดาวร้าย อย่ามุ่งหน้าไป: ${semi(xs)}`,
   houseAvoid: (xs) => `อย่าเปิดหน้าดิน ซ่อมแซม หรือย้ายไปทาง: ${semi(xs)}`,

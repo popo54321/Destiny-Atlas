@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { CHARM_RECIPES, STONES } from './charms/data.ts'
 import { CHARM_WISHES, STONE_COLOURS } from './charms/types.ts'
 import { BRACELET_SRC, MAKING_SOURCES, WRIST_WAYS } from './charms/braceletGuide.ts'
+import { CHARMS } from './charms/charmList.ts'
 import { PLACES } from './pray/data.ts'
 import { PRAY_WISHES } from './pray/types.ts'
 import { TIPS } from './house/data.ts'
@@ -19,6 +20,7 @@ import type { Entry } from './content.types.ts'
 const THAI = /[฀-๿]/
 const ENTRIES: [string, readonly Entry[]][] = [
   ['stones', STONES],
+  ['charms', CHARMS],
   ['charm recipes', CHARM_RECIPES],
   ['places', PLACES],
   ['home tips', TIPS],
@@ -82,7 +84,8 @@ describe('list section data', () => {
       for (const c of s.colours) expect(STONE_COLOURS, s.id).toContain(c)
       expect(s.wishes.length, s.id).toBeGreaterThan(0)
       expect(new Set(s.wishes).size, s.id).toBe(s.wishes.length)
-      expect(s.saidToHelp.en, s.id).toMatch(/no scientific proof/i)
+      // One belief notice on the page, not one per stone (Po, 22 December 2026; it was the other way round).
+      expect(s.saidToHelp.en + s.saidToHelp.th, s.id).not.toMatch(/scientific proof|หลักฐานทางวิทยาศาสตร์/i)
       expect(s.whatItIs, s.id).toBeTruthy()
       expect(s.wear.length, s.id).toBeGreaterThan(0)
       expect(s.care.length, s.id).toBeGreaterThan(0)
@@ -123,13 +126,13 @@ describe('list section data', () => {
     for (const w of PRAY_WISHES) expect(PLACES.filter((p) => p.askFor.includes(w)).length, w).toBeGreaterThanOrEqual(3)
   })
 
-  it('fills Lucky home: both traditions, every part of the home, something to do and a source to check', () => {
+  it('fills Lucky home: every tradition, every part of the home, something to do and a source to check', () => {
     expect(TIPS.length).toBeGreaterThanOrEqual(20)
-    for (const x of HOUSE_TRADITIONS) expect(TIPS.filter((t) => t.tradition === x).length, x).toBeGreaterThanOrEqual(8)
+    // Indian Vastu and Japanese home lore (J42) are smaller, and shown only when chosen.
+    for (const x of HOUSE_TRADITIONS) expect(TIPS.filter((t) => t.tradition === x).length, x).toBeGreaterThanOrEqual(x === 'thai' || x === 'chinese' ? 8 : 3)
     for (const x of HOUSE_TOPICS) expect(TIPS.some((t) => t.topic === x), x).toBe(true)
-    // Thai first, then Chinese, as the list shows them.
-    const firstChinese = TIPS.findIndex((t) => t.tradition === 'chinese')
-    expect(TIPS.slice(firstChinese).every((t) => t.tradition === 'chinese')).toBe(true)
+    // Tradition by tradition, in the order of the filter.
+    expect(TIPS.map((t) => HOUSE_TRADITIONS.indexOf(t.tradition))).toEqual(TIPS.map((t) => HOUSE_TRADITIONS.indexOf(t.tradition)).sort())
     for (const t of TIPS) {
       expect(t.doThis.length, t.id).toBeGreaterThan(0)
       expect(t.sources.some((s) => s.url?.startsWith('https://')), t.id).toBe(true)

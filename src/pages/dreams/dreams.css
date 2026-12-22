@@ -18,3 +18,37 @@
 .dream-care p { margin: 0; }
 .dream-calls { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .dream-calls .btn { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
+
+/* "What happened in it?", after a bad dream and the diary (ROADMAP J32). */
+.dream-choices { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+.dream-choices .person-chip { min-height: 2.75rem; max-width: 100%; text-align: start; white-space: normal; }
+.dream-answer { display: grid; gap: 0.6rem; margin-top: 0.8rem; padding: 0.7rem 0.8rem; border-radius: 12px; background: var(--moo-green-soft); color: #2b2b2b; }
+.dream-says h4 { margin: 0; }
+.dream-says p { margin: 0.15rem 0 0; }
+.dream-answer .dream-others { display: grid; gap: 0.5rem; }
+.dream-lines > summary, .dream-others > summary, .dream-about details > summary { min-height: 2.75rem; padding: 0.6rem 0; box-sizing: border-box; cursor: pointer; }
+.dreams-page .dream-calls { margin-top: 0.5rem; }
+.dreams-page .dream-doors { margin-top: 0; }
+.dream-calls .btn, .dream-tall { min-height: 2.75rem; }
+.dreams-page .shelf-part > .dream-tall { margin-top: 0.6rem; }
+.dream-heading { margin: 0.4rem 0 0; }
+.dream-note { margin: 0; }
+.dream-custom { padding-block: 0.4rem; }
+.dream-custom > summary { min-height: 2.75rem; padding: 0.5rem 0; box-sizing: border-box; cursor: pointer; }
+.dream-custom > summary .small { margin-inline-start: 0.5rem; }
+.dream-custom ol { margin: 0.3rem 0 0; padding-inline-start: 1.3rem; }
+.dream-custom li + li { margin-top: 0.3rem; }
+.dream-custom p { margin: 0.5rem 0 0; }
+.dream-custom blockquote { margin: 0.6rem 0 0; padding: 0.5rem 0.8rem; border-inline-start: 4px solid var(--moo-gold); border-radius: 8px; background: var(--moo-gold-soft); color: #4a3600; }
+.dream-custom blockquote p { margin: 0; white-space: pre-line; }
+.dream-custom blockquote p + p { margin-top: 0.3rem; }
+.dream-others > .dream-custom + .dream-custom { margin-top: 0.6rem; }
+.dream-form { display: grid; gap: 0.8rem; }
+.dream-form label { display: grid; gap: 0.2rem; }
+.dream-form input, .dream-form select { min-height: 2.75rem; min-width: 0; max-width: 100%; box-sizing: border-box; }
+.dream-form textarea { width: 100%; box-sizing: border-box; resize: vertical; }
+.dream-links { display: grid; gap: 0.5rem; }
+.dream-links .dream-choices { margin-top: 0; }
+.dream-entry { display: grid; gap: 0.5rem; }
+.dream-entry h3 { margin: 0; }
+.dream-entry-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }

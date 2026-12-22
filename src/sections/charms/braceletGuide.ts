@@ -4,6 +4,7 @@
 // gives a Korean custom, a Japanese day to start, or a cord thickness.
 import type { CultureId } from '../../arts/ids.ts'
 import type { Both, Source } from '../content.types.ts'
+import type { CharmWish } from './types.ts'
 import { b } from './sources.ts'
 
 export const BRACELET_SRC = {
@@ -12,9 +13,9 @@ export const BRACELET_SRC = {
   fmgStretch: { title: 'How to make a stretch bracelet (video tutorial with instructions)', by: 'Fire Mountain Gems and Beads', url: 'https://www.firemountaingems.com/learn/categories/jewelry-medium/bead-stringing/how-tos-on-bead-stringing/A904-video-tutorial-with-instructions.html' },
   ccBracelets: { title: 'The Complete Guide to Crystal Bracelets: How to Choose, Wear & Stack', by: 'Crystals.com', year: 2026, url: 'https://www.crystals.com/blogs/news/the-complete-guide-to-crystal-bracelets-how-to-choose-wear-stack' },
   // Thai belief.
-  sanookWrist: { title: 'ใส่สร้อยข้อมือมงคลข้างไหนดี? ถึงจะเฮงและปัง', by: 'Sanook (อาจารย์ควีน มหาเลียบ)', year: 2022, url: 'https://www.sanook.com/horoscope/224877/' },
+  sanookWrist: { title: 'ใส่สร้อยข้อมือมงคลข้างไหนดี? ถึงจะเฮงและปัง', by: 'สนุก (อาจารย์ควีน มหาเลียบ)', year: 2022, url: 'https://www.sanook.com/horoscope/224877/' },
   lemon8Wrist: { title: 'กำไลหินควรใส่ข้างไหน? มือซ้ายรับพลังงาน มือขวาปล่อยพลังงาน', by: 'Lemon8, ดีญ่า กำไลจัดตามธาตุวันเกิด (a bracelet seller)', year: 2025, url: 'https://www.lemon8-app.com/@dhiya.stone/7524312994139357704?region=th' },
-  cheewajit: { title: 'หมอเอ้แนะนำสาวๆ เสริมดวงให้สดใส ด้วยกำไลหินนำโชคตามราศี', by: 'Cheewajit (อาจารย์เอ้ ศศิพร จันทร์ศิริ)', year: 2019, url: 'https://cheewajit.com/lifestyle/140778.html' },
+  cheewajit: { title: 'หมอเอ้แนะนำสาวๆ เสริมดวงให้สดใส ด้วยกำไลหินนำโชคตามราศี', by: 'ชีวจิต (อาจารย์เอ้ ศศิพร จันทร์ศิริ)', year: 2019, url: 'https://cheewajit.com/lifestyle/140778.html' },
   pptv: { title: '"กำไลหิน" เปิดทริคเลือกอย่างไรให้เข้ากับเรา ตามความหมาย-วันเกิด-ราศี', by: 'PPTV Online', year: 2023, url: 'https://www.pptvhd36.com/news/%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%AA%E0%B9%84%E0%B8%95%E0%B8%A5%E0%B9%8C/197423' },
   // Chinese belief.
   uptogoPixiu: { title: '貔貅要戴哪一邊？掌握神獸佩戴方向與招財禁忌密碼', by: 'UpToGo', url: 'https://uptogo.com.tw/%E5%91%BD%E7%90%86/%E9%A2%A8%E6%B0%B4/%E8%B2%94%E8%B2%85%E8%A6%81%E6%88%B4%E5%93%AA%E4%B8%80%E9%82%8A%EF%BC%9F/' },
@@ -50,6 +51,10 @@ export interface WristWay {
   culture: CultureId
   /** The answer in a few words. */
   wrist: Both
+  /** The wishes the source's rule is about, when it is not a rule for bracelets in general ([] for none of them). */
+  only?: readonly CharmWish[]
+  /** What that rule is about, for the card when nothing better fits. */
+  onlyNote?: Both
   /** More on the wrist, each line as belief, with who says it. */
   detail: Both[]
   /** When to put it on and take it off. Empty when no source says. */
@@ -64,6 +69,8 @@ export const WRIST_WAYS: readonly WristWay[] = [
   {
     culture: 'chinese',
     wrist: b('Left wrist, to draw money in', 'ข้อมือซ้าย เพื่อดึงเงินเข้า'),
+    only: ['money'],
+    onlyNote: b('The Chinese rule we found is for money bracelets, worn on the left. For anything else, wear it on the wrist that is comfortable.', 'กฎของจีนที่พบใช้กับกำไลเรียกเงิน ให้ใส่ข้อมือซ้าย ถ้าเป็นเรื่องอื่นใส่ข้างที่สะดวกได้เลย'),
     detail: [
       b(
         'Feng shui teaching holds that energy comes in on the left and goes out on the right (左進右出), so a pixiu (貔貅) bracelet worn for money goes on the left wrist, according to UpToGo.',
@@ -117,6 +124,8 @@ export const WRIST_WAYS: readonly WristWay[] = [
   {
     culture: 'indian',
     wrist: b('Right wrist for men and unmarried women, left for married women', 'ผู้ชายและผู้หญิงโสดใส่ข้อมือขวา ผู้หญิงแต่งงานแล้วใส่ข้อมือซ้าย'),
+    only: [],
+    onlyNote: b('The Indian rule we found is for the red temple thread, so wear a stone bracelet on the wrist that is comfortable.', 'กฎของอินเดียที่พบใช้กับด้ายแดงจากวัด ส่วนกำไลหินใส่ข้างที่สะดวกได้เลย'),
     detail: [
       b(
         'This is the custom for the sacred red thread (kalava) that a priest ties at a temple. The Daily Jagran gives it this way; Wikipedia says more simply that men wear it on the right and women on the left.',

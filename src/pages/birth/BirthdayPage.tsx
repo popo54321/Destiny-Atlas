@@ -14,33 +14,14 @@ import { animalOfYear, chineseYearOf, thaiYearOf } from '../../sections/birth/ch
 import { CHEDI_SOURCES, DAY_SOURCES } from '../../sections/birth/sources.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
+import { ChantSizeButtons, ChantText } from '../chants/ChantText.tsx'
+import { openChant } from '../chants/handoff.ts'
+import { NAMO } from '../../sections/chants/everyday.ts'
 import { Part, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { AnimalButtons, PlaceButton } from './Buttons.tsx'
 import { animalName, longDate, placeById, useBirthPerson, weekdayOf } from './helpers.ts'
 import { BIRTH_WORDS } from './words.ts'
 import './birth.css'
-
-/** The Namo, said three times before any prayer. */
-const NAMO = 'นะโม ตัสสะ ภะคะวะโต อะระหะโต สัมมาสัมพุทธัสสะ'
-
-/** A chant in Thai letters, with its sound in English letters for people who can't read Thai. */
-function Chant({ text, sound, big }: { text: string; sound: string; big?: boolean }) {
-  const [lang] = useLang()
-  const w = useWords(BIRTH_WORDS).day
-  return (
-    <div className="birth-chant">
-      <p lang="th" className={big ? 'birth-chant-big' : undefined}>
-        {text}
-      </p>
-      {lang === 'en' && (
-        <p className="birth-sound">
-          <span className="small muted">{w.sounds}: </span>
-          {sound}
-        </p>
-      )}
-    </div>
-  )
-}
 
 export default function BirthdayPage({ go }: TabProps) {
   usePageArt(null)
@@ -160,24 +141,33 @@ export default function BirthdayPage({ go }: TabProps) {
       </Part>
 
       <Part title={w.prayerTitle}>
+        <ChantSizeButtons />
         <h4>{w.first}</h4>
-        <Chant text={NAMO} sound={w.namo} />
+        <ChantText text={NAMO.text} />
         <p>
-          <strong>{w.means}</strong>: {w.namoMeans}
+          <strong>{w.means}</strong>: {t(NAMO.means)}
         </p>
         <h4>{w.short(d.rounds)}</h4>
-        <Chant text={d.short.text} sound={d.short.sound} big />
+        <ChantText text={d.short.text} sound={d.short.sound} />
         <p>
           <strong>{w.means}</strong>: {w.shortMeans}
         </p>
         {w.soundKey && <p className="small muted">{w.soundKey}</p>}
         <Fold title={w.full}>
           <p>{w.fullNote(d.rounds)}</p>
-          <Chant text={d.full.text} sound={d.full.sound} />
+          <ChantText text={d.full.text} sound={d.full.sound} />
           <p>
             <strong>{w.means}</strong>: {t(d.full.means)}
           </p>
         </Fold>
+        <div className="birth-more">
+          <button type="button" className="btn secondary" onClick={() => openChant(go, 'itipiso')}>
+            {w.toItipiso}
+          </button>
+          <button type="button" className="btn secondary" onClick={() => go('chants')}>
+            {w.toChants}
+          </button>
+        </div>
       </Part>
 
       {animal && chedi && place ? (
