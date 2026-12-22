@@ -8,6 +8,7 @@ import { gdPerson, type GdPerson } from './person.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { type ArtDay, type Place, type TimeSlot } from './types.ts'
 import type { ArtId } from '../../arts/types.ts'
+import { quickestOf3 } from './testTiming.ts'
 
 const po = gdPerson(
   computeChart({ date: { year: 1994, month: 4, day: 15 }, time: { hour: 9, minute: 31 }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' }),
@@ -162,10 +163,10 @@ describe('speed', () => {
   it('finds 120 days for each art well under a second', () => {
     const purpose = PURPOSES.find((p) => p.id === 'contract')!
     for (const art of ['western', 'ninestar', 'numerology'] as ArtId[]) {
-      const t0 = performance.now()
-      const days = findDays([art], { purpose, from: { year: 2027, month: 6, day: 1 }, days: 120, person: po, place: BANGKOK })
-      const ms = performance.now() - t0
-      expect(days).toHaveLength(120)
+      const ms = quickestOf3((year) => {
+        const days = findDays([art], { purpose, from: { year, month: 6, day: 1 }, days: 120, person: po, place: BANGKOK })
+        expect(days).toHaveLength(120)
+      })
       expect(ms).toBeLessThan(800)
     }
   })

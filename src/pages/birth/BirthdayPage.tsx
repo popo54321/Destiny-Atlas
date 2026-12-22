@@ -43,7 +43,7 @@ export default function BirthdayPage({ go }: TabProps) {
   }
 
   const intro = (
-    <ShelfIntro pose="wai" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+    <ShelfIntro pose="lotus" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
       <p>{w.intro}</p>
     </ShelfIntro>
   )

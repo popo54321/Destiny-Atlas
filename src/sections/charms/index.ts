@@ -14,7 +14,7 @@ export const charms: SectionModule = {
     {
       id: 'charms',
       label: { en: 'Charms', th: 'เครื่องราง' },
-      icon: '📿',
+      icon: '💎',
       note: { en: 'Charms by wish, stones and a bracelet maker', th: 'เครื่องรางตามเรื่องที่ขอ หินมงคล และร้อยกำไล' },
       Page: lazyPage<TabProps>(() => import('../../pages/charms/CharmsPage.tsx')),
     },

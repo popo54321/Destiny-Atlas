@@ -7,7 +7,7 @@ const list = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1
 
 const EN: CompassWords = {
   title: 'Feng shui compass',
-  cowAlt: 'The cow, saying hello',
+  cowAlt: 'The cow, holding a feng shui compass',
   intro: 'Point your phone out of the front door and this page tells you which way the house faces, then reads the house the way a feng shui teacher does with a luopan (羅盤): which parts suit the front door and a desk, which suit bedrooms, and which to keep quiet.',
   notice: 'Feng shui is a belief. Nobody can promise that a house will bring luck.',
   lensNote: (chosen) => `This compass reads Chinese feng shui, which is outside what you chose to see (${chosen}). It works the same either way.`,

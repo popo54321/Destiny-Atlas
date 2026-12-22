@@ -12,6 +12,17 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'A cow for every topic',
+      notes: ['Every topic on the home page now has the Holy Moo cow, each one holding something different: a lantern for festivals, a prayer book for chants, a number plate for lucky numbers. Charms and Year ahead also have new icons in the menu.'],
+    },
+    th: {
+      title: 'ทุกหัวข้อมีน้องวัวแล้ว',
+      notes: ['ทุกหัวข้อในหน้าแรกมีน้องวัว แต่ละตัวถือของไม่เหมือนกัน เช่น โคมแดงของเทศกาล หนังสือสวดมนต์ของบทสวด และป้ายเลขของเบอร์มงคล ส่วนเครื่องรางกับดวง 12 เดือนก็ได้ไอคอนใหม่ในเมนู'],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Choose how years are counted',
       notes: [
         'New in Settings: show years as AD or as Thai Buddhist years (BE), whichever language you use. Every page follows your choice.',

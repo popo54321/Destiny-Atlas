@@ -1,16 +1,23 @@
 // The Holy Moo cow: a round, friendly cartoon cow with a small gold halo, drawn
-// by hand as inline SVG (no image files). One body, five poses:
+// by hand as inline SVG (no image files). One body, twelve poses, no two alike:
 //   greet     waving hello (home, loading, empty pages)
 //   bracelet  showing off a beaded bracelet (the charms section, to come)
 //   wai       hooves joined in a ไหว้ (the places to pray section, to come)
 //   dream     a thought cloud with a moon and stars (the dream meanings section)
 //   lizard    a little house lizard on its raised hoof (the signs section, ลางบอกเหตุ)
+//   number    holding up a number plate that reads 999 (the lucky numbers section)
+//   house     hugging a little house with a red roof (the lucky home section)
+//   compass   holding a round feng shui compass (the compass section)
+//   lantern   carrying a red lantern on a stick (the festivals section)
+//   lotus     holding a pink lotus (the birth day and year section)
+//   book      reading an open prayer book with beads (the chants section)
+//   stars     holding up the sun and the moon (the Destiny section)
 // CowFace is the head alone, for the header; public/favicon.svg and the app
 // icons are drawn from the same shapes (scripts/make-icons.ts).
 import type { ReactNode } from 'react'
 import { COW } from './colours.ts'
 
-export type CowPose = 'greet' | 'bracelet' | 'wai' | 'dream' | 'lizard'
+export type CowPose = 'greet' | 'bracelet' | 'wai' | 'dream' | 'lizard' | 'number' | 'house' | 'compass' | 'lantern' | 'lotus' | 'book' | 'stars'
 
 const stroke = { stroke: COW.line, strokeWidth: 3, strokeLinejoin: 'round', strokeLinecap: 'round' } as const
 
@@ -82,14 +89,14 @@ function Body() {
   )
 }
 
-/** A bracelet of round beads around the raised wrist. */
+/** A big ring of coloured beads, hanging from the raised hoof. */
 function Bracelet() {
-  const colours = [COW.halo, COW.pinkDeep, COW.leafLight, '#9b7fd1', COW.halo, COW.pinkDeep, COW.leafLight]
+  const colours = [COW.halo, COW.pinkDeep, COW.leafLight, '#9b7fd1']
   return (
-    <g transform="rotate(20 165 124)">
-      {colours.map((c, i) => {
-        const t = (Math.PI * i) / (colours.length - 1)
-        return <circle key={i} cx={165 + 14 * Math.cos(t)} cy={124 + 6 * Math.sin(t)} r="5.5" fill={c} stroke={COW.line} strokeWidth="1.5" />
+    <g>
+      {Array.from({ length: 12 }, (_, i) => {
+        const t = (Math.PI * i) / 6
+        return <circle key={i} cx={170 + 20 * Math.cos(t)} cy={136 + 20 * Math.sin(t)} r="6.2" fill={colours[i % 4]} stroke={COW.line} strokeWidth="2" />
       })}
     </g>
   )
@@ -132,6 +139,102 @@ function DreamCloud() {
   )
 }
 
+/** A number plate with three nines, drawn as shapes so it needs no font. */
+function NumberPlate() {
+  return (
+    <g>
+      <rect x="42" y="150" width="116" height="46" rx="9" fill={COW.haloLight} {...stroke} />
+      <rect x="48" y="156" width="104" height="34" rx="5" fill={COW.white} stroke={COW.halo} strokeWidth="2.5" />
+      {[70, 100, 130].map((x) => (
+        <path key={x} d={`M${x + 7} 168 A7 7 0 1 0 ${x + 6} 172 M${x + 7} 168 Q${x + 8} 180 ${x - 3} 184`} fill="none" stroke={COW.berry} strokeWidth="5" strokeLinecap="round" />
+      ))}
+    </g>
+  )
+}
+
+/** A little house: cream walls, a red roof, a door and a round window. */
+function LittleHouse() {
+  return (
+    <g>
+      <rect x="66" y="170" width="68" height="40" rx="3" fill={COW.haloLight} {...stroke} />
+      <path d="M100 142 L146 173 L54 173 Z" fill={COW.roof} {...stroke} />
+      <circle cx="100" cy="162" r="5" fill={COW.white} stroke={COW.line} strokeWidth="2" />
+      <path d="M91 210 V189 Q100 179 109 189 V210 Z" fill={COW.roofDeep} stroke={COW.line} strokeWidth="2.5" strokeLinejoin="round" />
+      <rect x="72" y="183" width="13" height="12" rx="2" fill={COW.white} stroke={COW.line} strokeWidth="2" />
+      <rect x="115" y="183" width="13" height="12" rx="2" fill={COW.white} stroke={COW.line} strokeWidth="2" />
+    </g>
+  )
+}
+
+/** A round feng shui compass: a red rim, a gold ring with eight marks, and a needle. */
+function FengShuiCompass() {
+  return (
+    <g>
+      <circle cx="100" cy="178" r="36" fill={COW.roof} {...stroke} />
+      <circle cx="100" cy="178" r="28" fill={COW.haloLight} stroke={COW.halo} strokeWidth="2" />
+      {Array.from({ length: 8 }, (_, i) => (
+        <path key={i} d="M95.5 154 H104.5 M95.5 158 H104.5" transform={`rotate(${i * 45} 100 178)`} stroke={COW.line} strokeWidth="2" strokeLinecap="round" />
+      ))}
+      <circle cx="100" cy="178" r="16" fill={COW.white} stroke={COW.line} strokeWidth="2" />
+      <g transform="rotate(28 100 178)">
+        <path d="M100 164 L105 178 H95 Z" fill={COW.roof} />
+        <path d="M100 192 L105 178 H95 Z" fill={COW.patch} />
+      </g>
+    </g>
+  )
+}
+
+/** A red Chinese lantern with a gold tassel, hanging from a stick. */
+function Lantern() {
+  return (
+    <g>
+      <path d="M140 146 L178 100" {...stroke} strokeWidth={5} />
+      <path d="M176 102 V114" {...stroke} strokeWidth={2} />
+      <path d="M170 158 V172 M176 158 V176 M182 158 V172" stroke={COW.halo} strokeWidth="3" strokeLinecap="round" />
+      <ellipse cx="176" cy="136" rx="21" ry="19" fill={COW.roof} {...stroke} />
+      <path d="M176 117 C166 125 166 147 176 155 M176 117 C186 125 186 147 176 155" fill="none" stroke={COW.roofDeep} strokeWidth="2.5" />
+      <rect x="166" y="112" width="20" height="7" rx="2" fill={COW.halo} stroke={COW.line} strokeWidth="2" />
+      <rect x="166" y="153" width="20" height="7" rx="2" fill={COW.halo} stroke={COW.line} strokeWidth="2" />
+    </g>
+  )
+}
+
+/** A pink lotus in bloom on a green leaf. */
+function Lotus() {
+  return (
+    <g>
+      <ellipse cx="100" cy="202" rx="42" ry="8" fill={COW.leafLight} {...stroke} />
+      <path d="M100 202 C70 200 54 184 54 172 C74 170 92 182 100 202 C108 182 126 170 146 172 C146 184 130 200 100 202 Z" fill={COW.pinkDeep} {...stroke} />
+      <path d="M100 202 C78 192 72 172 78 160 C92 166 100 182 100 202 C100 182 108 166 122 160 C128 172 122 192 100 202 Z" fill={COW.pink} {...stroke} />
+      <path d="M100 202 C88 188 90 164 100 152 C110 164 112 188 100 202 Z" fill={COW.white} {...stroke} />
+    </g>
+  )
+}
+
+/** An open prayer book. */
+function Book() {
+  return (
+    <g>
+      <path d="M100 202 C86 192 68 192 50 197 V156 C68 151 86 151 100 161 C114 151 132 151 150 156 V197 C132 192 114 192 100 202 Z" fill={COW.haloLight} {...stroke} />
+      <path d="M100 161 V201" {...stroke} strokeWidth={2.5} />
+      <path d="M60 166 Q76 162 90 168 M60 175 Q76 171 90 177 M60 184 Q76 180 90 186 M110 168 Q124 162 140 166 M110 177 Q124 171 140 175 M110 186 Q124 180 140 184" fill="none" stroke={COW.berry} strokeWidth="3" strokeLinecap="round" />
+    </g>
+  )
+}
+
+/** The sun over one hoof and the moon over the other. */
+function SunAndMoon() {
+  return (
+    <g>
+      {Array.from({ length: 8 }, (_, i) => (
+        <path key={i} d="M24 113 V106" transform={`rotate(${i * 45} 24 132)`} stroke={COW.halo} strokeWidth="4" strokeLinecap="round" />
+      ))}
+      <circle cx="24" cy="132" r="14" fill={COW.haloLight} {...stroke} />
+      <path d="M182 114 A18 18 0 1 0 190 145 A15 15 0 0 1 182 114 Z" fill={COW.haloLight} {...stroke} />
+    </g>
+  )
+}
+
 /** What each pose adds: drawn before the head (behind it) and after it (in front). */
 const POSES: Record<CowPose, { behind?: ReactNode; front: ReactNode }> = {
   greet: {
@@ -147,9 +250,9 @@ const POSES: Record<CowPose, { behind?: ReactNode; front: ReactNode }> = {
     front: (
       <>
         <Arm x={56} y={178} angle={200} />
-        <Arm x={162} y={132} angle={20} />
         <Bracelet />
-        <Sparkle x={186} y={110} s={0.9} />
+        <Arm x={152} y={136} angle={45} />
+        <Sparkle x={190} y={104} s={0.9} />
       </>
     ),
   },
@@ -179,6 +282,75 @@ const POSES: Record<CowPose, { behind?: ReactNode; front: ReactNode }> = {
         <Arm x={56} y={178} angle={200} />
         <Arm x={144} y={178} angle={160} />
         <DreamCloud />
+      </>
+    ),
+  },
+  number: {
+    front: (
+      <>
+        <NumberPlate />
+        <Arm x={42} y={172} angle={70} />
+        <Arm x={158} y={172} angle={-70} />
+        <Sparkle x={24} y={140} s={0.9} />
+        <Sparkle x={178} y={142} s={0.8} />
+      </>
+    ),
+  },
+  house: {
+    front: (
+      <>
+        <LittleHouse />
+        <Arm x={58} y={192} angle={75} />
+        <Arm x={142} y={192} angle={-75} />
+      </>
+    ),
+  },
+  compass: {
+    front: (
+      <>
+        <FengShuiCompass />
+        <Arm x={60} y={184} angle={65} />
+        <Arm x={140} y={184} angle={-65} />
+        <Sparkle x={168} y={146} s={0.9} />
+      </>
+    ),
+  },
+  lantern: {
+    front: (
+      <>
+        <Arm x={56} y={178} angle={200} />
+        <Lantern />
+        <Arm x={138} y={158} angle={30} />
+        <Sparkle x={36} y={142} s={0.8} />
+      </>
+    ),
+  },
+  lotus: {
+    front: (
+      <>
+        <Lotus />
+        <Arm x={54} y={192} angle={80} />
+        <Arm x={146} y={192} angle={-80} />
+        <Sparkle x={34} y={152} s={0.8} />
+      </>
+    ),
+  },
+  book: {
+    front: (
+      <>
+        <Book />
+        <Arm x={46} y={186} angle={60} />
+        <Arm x={154} y={186} angle={-60} />
+      </>
+    ),
+  },
+  stars: {
+    front: (
+      <>
+        <SunAndMoon />
+        <Arm x={46} y={160} angle={-40} />
+        <Arm x={154} y={160} angle={40} />
+        <Sparkle x={184} y={128} s={0.7} />
       </>
     ),
   },

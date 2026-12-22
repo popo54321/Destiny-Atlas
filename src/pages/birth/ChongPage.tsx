@@ -42,7 +42,7 @@ export default function ChongPage({ go }: TabProps) {
   const ends = addDays(chineseNewYear(year + 1), -1)
 
   const intro = (
-    <ShelfIntro pose="greet" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
+    <ShelfIntro pose="lotus" cowAlt={w.cowAlt} title={w.title} notice={w.notice}>
       <p>{w.intro}</p>
     </ShelfIntro>
   )
@@ -59,7 +59,7 @@ export default function ChongPage({ go }: TabProps) {
   if (shelf === 'ages')
     return (
       <div className="shelf-page birth-page">
-        <ShelfIntro pose="greet" cowAlt={w.cowAlt} title={words.ages.title} notice={words.ages.calm}>
+        <ShelfIntro pose="lotus" cowAlt={w.cowAlt} title={words.ages.title} notice={words.ages.calm}>
           <p>{words.ages.intro}</p>
         </ShelfIntro>
         {shelfSwitch}
