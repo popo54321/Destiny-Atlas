@@ -91,6 +91,21 @@ describe('other arts', () => {
     expect(d.rows.map((r) => r.area)).toEqual([...DAILY_AREAS])
     expect(d.rows.every((r) => !r.signs)).toBe(true)
   })
+  it('Korean has a sentence and reasons of its own, on Today’s side of each topic (J88)', () => {
+    for (let n = 0; n < 6; n++)
+      for (const iso of days(12)) {
+        const a = answer(whoOf(n), iso, 'art:saju')
+        const d = dailyOf(a)!
+        expect(d.art).toBe('saju')
+        expect(d.own!.lead).toBeDefined()
+        for (const r of d.rows) {
+          expect(r.signs).toBeDefined()
+          const v = a.ag!.topics[r.area]!.verdict
+          if (v === 'avoid') expect(r.level).not.toBe('good')
+          if (v === 'good' || v === 'veryGood') expect(r.level).not.toBe('care')
+        }
+      }
+  })
   it('with one mood for the whole day have none', () => {
     expect(dailyOf(answer(whoOf(1), '2026-12-22', 'art:numerology'))!.rows).toEqual([])
   })

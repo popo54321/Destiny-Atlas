@@ -11,6 +11,7 @@ import { BRANCHES, DESTRUCTION, PUNISHMENT, SELF_PUNISH, SIX_CLASH, SIX_COMBINE,
 import { getSolarTerms } from '../../core/almanac/solarTerms.ts'
 import type { YMD } from '../../core/time/date.ts'
 import { S } from '../../arts/thai/thai.ts'
+import { clashYears, pillarOfYear, yearClash } from '../../arts/bazi/yearClash.ts'
 
 /** Years the page can show. */
 export const CHONG_YEARS = { from: 1901, to: 2099 } as const
@@ -108,6 +109,17 @@ export function chineseList(year: Branch): { animal: Branch; kinds: ChineseClash
     const kinds = chineseClash(animal, year)
     return kinds.length ? [{ animal, kinds }] : []
   }).sort((a, b) => rank(a.kinds) - rank(b.kinds))
+}
+
+/**
+ * The year's clash graded by birth year, as Chinese almanac books do for a day (協紀辨方書 卷33; J82): strongest
+ * when the year's stem controls the birth stem, then when both stems are the same, then by the animal alone.
+ */
+export function clashByBirthYear(year: number): { animal: Branch; strongest: number[]; next: number[]; rest: number[] } {
+  const p = pillarOfYear(year)
+  const { animal, years } = clashYears(p, year)
+  const of = (k: ReturnType<typeof yearClash>) => years.filter((y) => yearClash(p, pillarOfYear(y)) === k)
+  return { animal, strongest: of('controls'), next: of('same'), rest: of('animal') }
 }
 
 /** The next years on the Thai list for an animal, after `year`: one comes every three years. */

@@ -1,6 +1,7 @@
 // Korean Saju's Compatibility words in Thai (see matchWords.ts). Elements are named in Thai with
 // the Korean after them, as in the Bazi word set.
 import type { Element, TenGod } from '../../core/ganzhi/index.ts'
+import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import { ELEMENT as E } from '../bazi/words.th.ts'
 import { TEN_GOD_KO, elKo } from './korean.ts'
 import type { SajuMatchPlainWords, SajuMatchWords, SoundLayer } from './matchWords.ts'
@@ -34,6 +35,7 @@ export const SAJU_MATCH_TH: SajuMatchWords = {
   isToMe: (o, me, god) => `ก้านวันของ ${o} เป็น ${TEN_GOD_KO[god].ko} ของ ${me}`,
   sound: (l, k, x, y) => `납음 (ธาตุตามเสียงของเสา) ${l === 'outer' ? '겉궁합 จากเสาปี' : '속궁합 จากเสาวัน'} ${sajuEl(x)} กับ${sajuEl(y)} ${k === 'feeds' ? '상생 ตัวแรกหนุนตัวหลัง' : k === 'controls' ? '상극 ตัวแรกข่มตัวหลัง' : 'ธาตุเดียวกัน'}`,
   fills: (o, me, e, mine, theirs) => `ดวงของ ${me} มี${sajuEl(e)} ${mine}% ส่วนดวงของ ${o} มี ${theirs}% ช่วยเติมส่วนที่ขาดได้`,
+  goodYears: (a, b, ys) => `연애운 รายปี (세운) ของ ${a} กับ ${b}: ${ys.map((y) => `ปี ${thaiYear(y.year)} ได้ ${y.points[0]} กับ ${y.points[1]} คะแนน`).join(' / ')} (นับเฉพาะปีที่ได้ 2 คะแนนขึ้นไปทั้งคู่)`,
 }
 
 export const SAJU_MATCH_PLAIN_TH: SajuMatchPlainWords = {
@@ -56,4 +58,6 @@ export const SAJU_MATCH_PLAIN_TH: SajuMatchPlainWords = {
   fills: (o, me, e) => `${o} มีธาตุ${E[e]}มาก (${MEANS[e]}) เติมส่วนที่ ${me} มีน้อยได้พอดี`,
   fillsTerm: (e, mine, theirs) => `오행 ${elKo(e)} ${mine}% กับ ${theirs}%`,
   alike: 'สองคนนิสัยคล้ายกันมาก เลยทำให้อีกฝ่ายเหนื่อยแบบเดียวกัน ผลัดกันยอมบ้าง',
+  goodYears: (ys) => `ปีที่เหมาะจะวางแผนอะไรด้วยกัน เช่น ไปเที่ยวหรือหาบ้าน คือปี ${thaiList(ys.map((y) => String(thaiYear(y.year))))}${ys.filter((y) => y.care.length).map((y) => ` ปี ${thaiYear(y.year)} ${thaiList(y.care)} อาจเหนื่อยกว่าปกติ วางแผนเล็กๆ ไว้ก่อน`).join('')}`,
+  goodYearsTerm: '연애운 (ดวงความรัก) รายปีของทั้งสองคน',
 }

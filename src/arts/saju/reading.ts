@@ -5,6 +5,7 @@ import { pick, type Lang } from '../../i18n/lang.ts'
 import type { Reading, ReadingSection } from '../../reading/types.ts'
 import { STRUCTURE_OF, type Structure } from '../bazi/strength.ts'
 import type { PillarKey } from '../bazi/pillars.ts'
+import { yearGanZhi } from '../bazi/flow.ts'
 import { stretchIndex, stretchNow } from '../bazi/luckNow.ts'
 import { BRANCH_INFO, BRANCHES, STEM_INFO, tenGod, type Branch, type Element, type Stem, type TenGod } from '../../core/ganzhi/index.ts'
 import { ipchun, lunarDate } from './almanac.ts'
@@ -15,6 +16,8 @@ import { seun, type SeunYear } from './daeun.ts'
 import { SHINSAL12_HANJA, type ShinsalHit } from './sinsal.ts'
 import { daySection, starsPlain } from './day.ts'
 import { VERDICT_KO } from './texts.ts'
+import { STRONG, windowsOf } from './when.ts'
+import { WHEN_WORDS } from './whenWords.ts'
 import { SAJU_WORDS, type PatternFacts, type Season, type StrengthFacts, type SajuWords, type YearRole, type YearWhy, type YongsinFacts } from './words.ts'
 
 const STRUCTURES: Structure[] = ['Companion', 'Output', 'Wealth', 'Influence', 'Resource']
@@ -29,7 +32,7 @@ export function sajuYearOf(d: Date): number {
 /** With this many days or fewer to the next 입춘, the running year is too short to plan by. */
 const YEAR_NEARLY_OVER = 90
 /** The last day of the running Saju year (Korean time), when fewer than 90 days of it are left. */
-function yearEnding(year: number, today: Date): { year: number; month: number; day: number } | null {
+export function yearEnding(year: number, today: Date): { year: number; month: number; day: number } | null {
   const next = ipchun(year + 1)
   return next && next.utcMs - today.getTime() < YEAR_NEARLY_OVER * 86_400_000 ? fromDayNumber(next.day - 1) : null
 }
@@ -57,7 +60,7 @@ const seasonOf = (month: Branch): Season =>
  * The Korean order (ROADMAP J87): the birth day, the marker stars, the years, then love, work and
  * money. What Saju shares with Bazi (the characters, the balance, the helping element) comes last, folded.
  */
-const ORDER = ['birthday', 'shinsal', 'year', 'nextyear', 'years', 'daeun', 'love', 'work', 'money', 'health', 'character', 'relations', 'advice', 'pillars', 'balance', 'yongsin']
+const ORDER = ['birthday', 'shinsal', 'year', 'nextyear', 'when', 'years', 'daeun', 'love', 'work', 'money', 'health', 'character', 'relations', 'advice', 'pillars', 'balance', 'yongsin']
 
 export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang = 'en'): Reading {
   const w = pick(SAJU_WORDS, lang)
@@ -368,6 +371,7 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
       plain: [[w.year.plain1(s), ...ends].join(' '), w.year.plain2(s.verdict, why), ...(s.samjae ? [w.year.plainSamjae] : [])],
     })
   }
+  sections.push(whenSection(c, ending ? yNow + 1 : yNow, today, w, lang))
   sections.push({
     id: 'years',
     title: w.years.title,
@@ -415,6 +419,38 @@ export function sajuReading(c: SajuChart, today: Date = new Date(), lang: Lang =
   const plainHeadline = w.plainHeadline({ image: sp.image, trait: sp.trait, core: strong ? 'strong' : weak ? 'weak' : 'balanced', gist: w.elementPlain[y.yongsin].gist })
   sections.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id))
   return { system: 'saju', headline, plainHeadline, sections }
+}
+
+/** The years and months for love, money, work and study (when.ts), one row each. */
+function whenSection(c: SajuChart, from: number, today: Date, w: SajuWords, lang: Lang): ReadingSection {
+  const k = pick(WHEN_WORDS, lang)
+  const { adult, subjects, eitherWay, change } = windowsOf(c, from, today)
+  const gz = (y: number) => {
+    const p = yearGanZhi(y)
+    return gzKo(p.stem, p.branch)
+  }
+  const making = subjects.find((s) => s.subject === 'output')
+  return {
+    id: 'when',
+    title: adult ? k.title : k.young,
+    native: adult ? '연애운 · 재물운 · 직업운 · 학업운' : '학업운',
+    paragraphs: [
+      k.detail.how,
+      ...(adult ? [k.detail.love, k.detail.money] : []),
+      k.detail.month,
+      ...(eitherWay.length ? [k.detail.eitherWay(eitherWay.map((y) => y.year))] : []),
+      ...(adult && making ? [k.detail.children(making.best.map((y) => y.year).sort())] : []),
+      ...(change ? [k.detail.change(change.year, gz(change.year))] : []),
+    ],
+    bullets: subjects.map((s) => k.detail.line(s.subject, s.stars.map((g) => TEN_GOD_KO[g].ko).join(' '), s.all.map((y) => k.detail.year(y.year, gz(y.year), y.points, w.verdictPlain[y.verdict])))),
+    plainTitle: adult ? k.plainTitle : k.young,
+    plain: [k.intro],
+    rows: [
+      ...subjects.map((s) => ({ head: k.head[s.subject], text: k.row(s.subject, { best: s.best, strong: s.best[0].points >= STRONG, nearest: s.nearest, months: s.months }) })),
+      ...(change ? [{ head: k.changeHead, text: k.change(change.year) }] : []),
+    ],
+    note: k.note,
+  }
 }
 
 /** Plain words for the bonds and tensions between parts of life. */

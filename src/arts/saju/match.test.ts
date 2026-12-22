@@ -4,6 +4,7 @@ import { gdPerson } from '../../calendar/gooddays/person.ts'
 import { PURPOSES, type ArtMatch, type MatchPerson } from '../../match/types.ts'
 import { sajuChart } from './chart.ts'
 import { sajuMatch, soundOf } from './match.ts'
+import { loveYears } from './when.ts'
 
 const person = (name: string, year: number, month: number, day: number, hour: number, gender: 'male' | 'female'): MatchPerson =>
   gdPerson(computeChart({ date: { year, month, day }, time: { hour, minute: 10 }, timeZone: 'Asia/Seoul', longitude: 127, latitude: 37.5, gender, useTrueSolarTime: false, ziHourRule: 'next-day' } as ChartInput), name)
@@ -78,6 +79,28 @@ describe('Korean couples in full (궁합)', () => {
     const tones = COUPLES.map(([a, b]) => sajuMatch(a, b, 'love').tone)
     const share = (t: string) => tones.filter((x) => x === t).length / tones.length
     for (const t of ['good', 'mixed', 'hard']) expect(share(t), t).toBeGreaterThan(0.15)
+  })
+
+  it('names the years when love comes up for both, for a couple only and without moving the score', () => {
+    const today = new Date(2026, 11, 22)
+    const years = (m: ArtMatch) => m.points.find((p) => p.term?.startsWith('연애운'))
+    let found = 0
+    for (const [a, b] of COUPLES.slice(0, 40)) {
+      const p = years(sajuMatch(a, b, 'love', 'en', today))
+      expect(years(sajuMatch(a, b, 'friend', 'en', today))).toBeUndefined()
+      const [ya, yb] = [a, b].map((x) => loveYears(sajuChart(x.chart), 2027).map((y) => y.year))
+      const both = ya.filter((y) => yb.includes(y))
+      const said = [...new Set([...(p?.text.matchAll(/\b20\d\d\b/g) ?? [])].map((x) => Number(x[0])))]
+      expect(said.length).toBe(Math.min(3, both.length))
+      for (const y of said) expect(both).toContain(y)
+      if (p) {
+        found++
+        expect([p.tone, p.weight]).toEqual(['note', 0])
+      }
+    }
+    expect(found).toBeGreaterThan(20)
+    // Not for a couple with someone under 18.
+    expect(years(sajuMatch(person('Jun', 1990, 5, 1, 10, 'male'), person('Mina', 2010, 5, 1, 10, 'female'), 'love', 'en', today))).toBeUndefined()
   })
 
   it('never tells two people to part, to stay or to put up with things', () => {

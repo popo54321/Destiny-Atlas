@@ -3,6 +3,8 @@ import type { BirthWords } from './words.types.ts'
 import { TH } from './words.th.ts'
 import { yearIn } from '../../i18n/years.ts'
 
+const and = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`)
+
 const EN: BirthWords = {
   year: (y) => String(yearIn(y, 'en')),
   weekdays: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
@@ -39,6 +41,7 @@ const EN: BirthWords = {
     listsIntro: 'Both lists agree on two animals: the one opposite the year’s animal in the circle of twelve, and the year’s own animal. They differ on the milder clashes.',
     thaiList: 'The Thai list',
     chineseList: 'The Chinese list',
+    grades: (o) => `Chinese almanac books also grade the full clash by birth year. Among people born in the year of the ${o.animal}, they call it strongest for ${and(o.strongest)}, next for ${and(o.next)}, and lightest for ${o.rest.join(', ')}. The Thai lists treat them all alike.`,
     you: 'you',
     onlyThai: (names) => `Only on the Thai list: ${names}.`,
     onlyChinese: (names) => `Only on the Chinese list: ${names}.`,

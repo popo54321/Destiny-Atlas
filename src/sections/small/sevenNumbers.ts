@@ -30,6 +30,26 @@ export function sevenGrid(weekday: number, month: number, animal: number): Seven
   return { day, month: mon, year, sums: day.map((n, i) => n + mon[i] + year[i]) }
 }
 
+/** Seven taken away until 1 to 7 is left. */
+const under7 = (n: number) => ((n - 1) % 7) + 1
+/** The order of the day watches, which rows 8 and 9 walk through. */
+const WATCHES = [1, 6, 4, 2, 7, 5, 3] as const
+
+/**
+ * All nine rows (ROADMAP J79). Row 4 is the sums, 5 is row 4 with sevens taken away, 6 and 7 double
+ * the row before. Row 8 starts from the first number of row 5 and follows the day watches; row 9 is
+ * set from its last box, going left in the same order. Rules: the hora.in.th and 7dara pages in SEVEN_SOURCES.
+ */
+export function nineRows(g: SevenGrid): Row[] {
+  const five = g.sums.map(under7)
+  const six = five.map((n) => under7(n * 2))
+  const seven = six.map((n) => under7(n * 2))
+  const walk = (first: number) => WATCHES.map((_, i) => WATCHES[(WATCHES.indexOf(first as 1) + i) % 7])
+  const eight = walk(five[0])
+  const nine = walk(under7(five[6] + eight[6])).reverse()
+  return [g.day, g.month, g.year, g.sums, five, six, seven, eight, nine]
+}
+
 /** good: all three places help. mostly: one asks for care. care: two or more do. */
 export type SevenTone = 'good' | 'mostly' | 'care'
 export interface SevenLine {

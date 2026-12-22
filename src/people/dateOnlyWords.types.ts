@@ -11,4 +11,10 @@ export interface DateOnlyWords {
   /** What each missing detail is for. */
   uses: string
   right: string
+  /** A birth time that is only a guess, in a few words and in full (J82). */
+  guessShort: (time: string) => string
+  guess: (time: string) => string
+  guessAssumed: string
+  guessBack: string
+  guessRight: string
 }

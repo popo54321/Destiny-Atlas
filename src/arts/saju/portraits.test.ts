@@ -81,7 +81,7 @@ describe('the Korean order of the reading', () => {
   it('opens with the birth day and folds what it shares with Bazi', () => {
     const r = sajuReading(chart({ year: 1990, month: 5, day: 5 }, { hour: 14, minute: 10 }), today)
     expect(r.sections[0].plainTitle).toBe('Your birth day: Gyeongo, the metal horse')
-    expect(r.sections.map((s) => s.id)).toEqual(['birthday', 'shinsal', 'year', 'nextyear', 'years', 'daeun', 'love', 'work', 'money', 'health', 'character', 'relations', 'advice', 'pillars', 'balance', 'yongsin'])
+    expect(r.sections.map((s) => s.id)).toEqual(['birthday', 'shinsal', 'year', 'nextyear', 'when', 'years', 'daeun', 'love', 'work', 'money', 'health', 'character', 'relations', 'advice', 'pillars', 'balance', 'yongsin'])
     expect(r.sections.filter((s) => s.fold).map((s) => s.id)).toEqual(['pillars', 'balance', 'yongsin'])
   })
 

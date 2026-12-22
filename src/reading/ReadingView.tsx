@@ -97,6 +97,16 @@ export default function ReadingView({ reading: said, title, about, chartBelow }:
                     <p key={i}>{p}</p>
                   ))}
                 </div>
+                {s.rows && s.rows.length > 0 && (
+                  <dl className="plain-rows">
+                    {s.rows.map((r) => (
+                      <div key={r.head}>
+                        <dt>{r.head}</dt>
+                        <dd>{r.text}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
                 {s.note && <p className="small muted">{s.note}</p>}
                 <details className="plain-detail">
                   <summary>

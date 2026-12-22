@@ -130,6 +130,9 @@ export default function MonthDaysPage({ go }: Pick<TabProps, 'go'>) {
           ))}
         </dl>
         {clash && <p className="small">{w.clash}</p>}
+        <p>
+          <a href="#short">{w.wholeYear}</a>
+        </p>
       </Fold>
       {REGION_PURPOSES.includes(purpose) && <RegionFold lang={lang} />}
     </div>

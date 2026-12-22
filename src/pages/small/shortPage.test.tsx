@@ -63,10 +63,14 @@ describe('the Short readings page', () => {
     setLens(lens)
     show()
     // Every small art, in the order of the page: birth, today, then the year.
+    // The person's own cultures come first under each heading.
+    const thai = lens === 'culture:thai'
+    const graph = 'Thai life graph'
+    const weekdays = 'The Thai year’s lucky and unlucky weekdays'
     expect(folds().map((f) => f.querySelector('.fold-title')?.textContent)).toEqual([
-      'Thai seven numbers', 'Maya day count (Cholq’ij)', 'The medieval moon book', 'The Moon when you were born', 'The Turkic animal year', 'The Akan birth weekday',
+      'Thai seven numbers', ...(thai ? [graph] : []), 'Maya day count (Cholq’ij)', ...(thai ? [] : [graph]), 'The medieval moon book', 'The Moon when you were born', 'The Turkic animal year', 'The Akan birth weekday',
       'Today in the medieval moon book', 'Good days in an old Greek poem', 'Medieval Europe’s unlucky dates', 'Today in the Maya day count', 'Today’s name in the Zoroastrian calendar', 'First sight of the new moon', 'The nine-day count of Bénin', 'The nights of the moon in Hawaiʻi', 'The old Chechen and Ingush week',
-      'Korea’s New Year fortune book', 'The Maya year, the same for everyone', 'Korea’s three careful years',
+      ...(thai ? [weekdays] : []), 'Korea’s New Year fortune book', 'The Maya year, the same for everyone', 'Korea’s three careful years', ...(thai ? [] : [weekdays]),
     ])
     expect(folds()).toHaveLength(SMALL_ARTS.length)
     expect(headings()).toEqual(['Your birth', 'Today', 'Your year'])

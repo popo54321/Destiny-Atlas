@@ -16,6 +16,19 @@
   .luck-table th, .luck-table td { display: block; width: auto; padding: 0.15rem 0; }
   .luck-table th { padding-top: 0.5rem; }
 }
+/* The day's colours for everyone beside the person's own (J79). */
+.luck-day { width: 100%; margin: 0.4rem 0 0.6rem; border-collapse: collapse; table-layout: fixed; font-size: 0.9rem; }
+.luck-day th, .luck-day td { padding: 0.4rem 0.3rem 0.4rem 0; text-align: left; vertical-align: top; }
+.luck-day thead th { font-size: 0.8rem; font-weight: 400; color: var(--muted); }
+.luck-day tbody th { font-weight: 600; }
+.luck-day tbody tr { border-top: 1px solid var(--border); }
+.luck-day tr.avoid th { color: var(--fire); }
+.luck-day .luck-swatch { align-items: flex-start; }
+.luck-day .luck-dot { margin-top: 0.2rem; }
+.luck-shades { font-size: 0.8rem; color: var(--muted); }
+.luck-skip { color: var(--fire); font-size: 0.8rem; white-space: nowrap; }
+/* A paler dot, without making anything see-through (systems/readableColours.test.ts). */
+.luck-swatch.skip .luck-dot { filter: saturate(0.5) contrast(0.6) brightness(1.35); }
 /* The art's own word beside a plain label (ROADMAP 8e). */
 .luck-term { font-size: 0.78rem; font-weight: 400; color: var(--muted); }
 .luck-lead { margin: 0 0 0.4rem; }

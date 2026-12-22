@@ -54,6 +54,7 @@ function text(r: Reading): string {
     for (const b of s.bullets ?? []) out.push(`- ${b}`)
     out.push(`Plain: ${s.plainTitle ?? ''}`)
     for (const p of s.plain ?? []) out.push(`  ${p}`)
+    for (const x of s.rows ?? []) out.push(`  ${x.head}: ${x.text}`)
   }
   return out.join('\n')
 }

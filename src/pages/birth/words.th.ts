@@ -1,4 +1,5 @@
 // The Thai words of the clash-year page (ปีชง) and Your birthday.
+import { thaiList } from '../../i18n/thai.ts'
 import type { BirthWords } from './words.types.ts'
 import { thaiYear } from '../../i18n/thai.ts'
 
@@ -38,6 +39,7 @@ export const TH: BirthWords = {
     listsIntro: 'แบบไทยกับแบบจีนนับตรงกัน 2 ปี คือปีที่อยู่ตรงข้ามกันในวง 12 นักษัตร และปีนักษัตรเดียวกับปีนั้น ส่วนที่ชงเบาๆ นับไม่เหมือนกัน',
     thaiList: 'แบบไทย',
     chineseList: 'แบบจีน',
+    grades: (o) => `ตำราปฏิทินจีนยังแบ่งความแรงของชงโดยตรงตามปีเกิดด้วย คนเกิดปี${o.animal}ที่ชงแรงที่สุดคือปี ${thaiList(o.strongest)} รองลงมาคือปี ${thaiList(o.next)} ส่วนปี ${thaiList(o.rest)} เบาที่สุด แบบไทยนับเท่ากันหมด`,
     you: 'ปีของคุณ',
     onlyThai: (names) => `มีแต่ในแบบไทย: ${names}`,
     onlyChinese: (names) => `มีแต่ในแบบจีน: ${names}`,

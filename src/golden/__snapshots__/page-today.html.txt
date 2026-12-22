@@ -490,7 +490,7 @@
 </span>
 <span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 Mixed: Unlucky in the almanac, but something else in the hour helps: small things are fine.">
 </span>
-<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 Mixed: Lucky for most people but weaker for you: fine for everyday things.">
+<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 Mixed: This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.">
 </span>
 <span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 Needs care: The worst hour of the day: it clashes with the day itself, so put off anything important.">
 </span>
@@ -552,7 +552,7 @@
 <li class="fair">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
 <span class="gd-slot-rate fair">Mixed</span>
-<span class="gd-slot-label">Lucky for most people but weaker for you: fine for everyday things.</span>
+<span class="gd-slot-label">This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.</span>
 <span class="today-term">Dragon hour · 丙辰</span>
 <span class="gd-slot-why muted">Why this rating: <!-- -->a lucky hour in the Chinese almanac; the hour&#x27;s earth element works against you; clashes with your birth year<span class="gd-term">黃道 Yellow Path, 司命 Life Keeper · 冲 year branch 戌</span>
 </span>
@@ -2123,6 +2123,162 @@
 <h3>Thai colours for you today<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
 <p class="luck-lead">A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.</p>
+<table class="luck-day">
+<thead>
+<tr>
+<th scope="col">For</th>
+<th scope="col">Everyone</th>
+<th scope="col">By your birth day</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Work and authority</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
+</span>
+<span>purple<span class="luck-shades">, <!-- -->black</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch skip">
+<span class="luck-dot" style="background:#e8c547" aria-hidden="true">
+</span>
+<span>yellow<span class="luck-shades">, <!-- -->cream, white</span>
+<b class="luck-skip"> (<!-- -->avoid<!-- -->)</b>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Money and charm</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e0822b" aria-hidden="true">
+</span>
+<span>orange<span class="luck-shades">, <!-- -->gold</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
+</span>
+<span>pink<span class="luck-shades">, <!-- -->old rose</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Help from seniors</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>red</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e0822b" aria-hidden="true">
+</span>
+<span>orange<span class="luck-shades">, <!-- -->gold</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Health</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>green</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>red</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Family and partner</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
+</span>
+<span>pink<span class="luck-shades">, <!-- -->old rose</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
+</span>
+<span>light blue<span class="luck-shades">, <!-- -->blue, navy</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Savings</th>
+<td>
+<span class="luck-swatch skip">
+<span class="luck-dot" style="background:#55565c" aria-hidden="true">
+</span>
+<span>grey<span class="luck-shades">, <!-- -->brown, black</span>
+<b class="luck-skip"> (<!-- -->avoid<!-- -->)</b>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>green</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Hard work</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
+</span>
+<span>light blue<span class="luck-shades">, <!-- -->blue, navy</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
+</span>purple</span>
+</td>
+</tr>
+<tr class="avoid">
+<th scope="row">Avoid</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e8c547" aria-hidden="true">
+</span>
+<span>yellow<span class="luck-shades">, <!-- -->cream, white</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#55565c" aria-hidden="true">
+</span>
+<span>grey<span class="luck-shades">, <!-- -->brown, black</span>
+</span>
+</span>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Grey is a lucky colour for everyone today, but not for you. Choose another one.</p>
+<details class="fold">
+<summary class="fold-summary">
+<span class="fold-title">Why these colours, and the numbers</span>
+</summary>
+<div class="fold-body">
 <p class="small muted">You were born on a Friday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.</p>
 <table class="luck-table">
 <tbody>
@@ -2133,7 +2289,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e8c547" aria-hidden="true">
-</span>yellow</span>
+</span>
+<span>yellow<span class="luck-shades">, <!-- -->cream, white</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->2</span>
 <span class="small muted luck-why">skip yellow today: it is usually yours for this, but it is unlucky today</span>
@@ -2146,7 +2305,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
-</span>pink</span>
+</span>
+<span>pink<span class="luck-shades">, <!-- -->old rose</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->3</span>
 <span class="small muted luck-why">the colour of Mars, your planet for this</span>
@@ -2159,7 +2321,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e0822b" aria-hidden="true">
-</span>orange</span>
+</span>
+<span>orange<span class="luck-shades">, <!-- -->gold</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->5</span>
 <span class="small muted luck-why">the colour of Jupiter, your planet for this</span>
@@ -2185,7 +2350,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
-</span>light blue</span>
+</span>
+<span>light blue<span class="luck-shades">, <!-- -->blue, navy</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->6</span>
 <span class="small muted luck-why">the colour of Venus, your planet for this</span>
@@ -2224,10 +2392,16 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#55565c" aria-hidden="true">
-</span>grey</span>
+</span>
+<span>grey<span class="luck-shades">, <!-- -->brown, black</span>
+</span>
+</span>
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e8c547" aria-hidden="true">
-</span>yellow</span>
+</span>
+<span>yellow<span class="luck-shades">, <!-- -->cream, white</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Numbers<!-- --> <!-- -->8, 2</span>
 <span class="small muted luck-why">grey is unlucky for you every day; yellow is unlucky for everyone today</span>
@@ -2235,6 +2409,9 @@
 </tr>
 </tbody>
 </table>
+</div>
+</details>
+<p class="small muted">Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.</p>
 </section>
 <section class="card luck-card">
 <h3>Chinese colour for today<span class="luck-term"> <!-- -->五行</span>
@@ -2344,6 +2521,9 @@
 </table>
 <p class="small muted">Number colours are a modern custom and vary between books.</p>
 </section>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->Share the day’s colours</button>
+</p>
 <div class="ask-row">
 <a class="small" href="#read" data-no-ask="true">See your lifelong lucky colours under Me</a>
 <div class="ask-ai">
@@ -2849,7 +3029,7 @@
 </span>
 <span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 กลางๆ: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
-<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 กลางๆ: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 กลางๆ: ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า">
 </span>
 <span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ต้องระวัง: ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน">
 </span>
@@ -2911,7 +3091,7 @@
 <li class="fair">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
 <span class="gd-slot-rate fair">กลางๆ</span>
-<span class="gd-slot-label">ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า</span>
 <span class="today-term">Dragon hour · 丙辰</span>
 <span class="gd-slot-why muted">เหตุผล: <!-- -->a lucky hour in the Chinese almanac; the hour&#x27;s earth element works against you; clashes with your birth year<span class="gd-term">黃道 Yellow Path, 司命 Life Keeper · 冲 year branch 戌</span>
 </span>
@@ -4482,6 +4662,162 @@
 <h3>สีมงคลแบบไทยของคุณวันนี้<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
 <p class="luck-lead">วันนี้เด่นเรื่องเงิน โชคลาภ และเสน่ห์ ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง</p>
+<table class="luck-day">
+<thead>
+<tr>
+<th scope="col">เรื่อง</th>
+<th scope="col">ทุกคน</th>
+<th scope="col">ตามวันเกิดคุณ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">งานและอำนาจ</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
+</span>
+<span>ม่วง<span class="luck-shades"> <!-- -->ดำ</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch skip">
+<span class="luck-dot" style="background:#e8c547" aria-hidden="true">
+</span>
+<span>เหลือง<span class="luck-shades"> <!-- -->ครีม ขาว</span>
+<b class="luck-skip"> (<!-- -->เลี่ยง<!-- -->)</b>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">เงินและเสน่ห์</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e0822b" aria-hidden="true">
+</span>
+<span>ส้ม<span class="luck-shades"> <!-- -->ทอง</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
+</span>
+<span>ชมพู<span class="luck-shades"> <!-- -->โอรส</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">ผู้ใหญ่เมตตา</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>แดง</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e0822b" aria-hidden="true">
+</span>
+<span>ส้ม<span class="luck-shades"> <!-- -->ทอง</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">สุขภาพ</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>เขียว</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>แดง</span>
+</td>
+</tr>
+<tr>
+<th scope="row">ครอบครัวและแฟน</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
+</span>
+<span>ชมพู<span class="luck-shades"> <!-- -->โอรส</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
+</span>
+<span>ฟ้า<span class="luck-shades"> <!-- -->น้ำเงิน กรมท่า</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">เงินเก็บ</th>
+<td>
+<span class="luck-swatch skip">
+<span class="luck-dot" style="background:#55565c" aria-hidden="true">
+</span>
+<span>เทา<span class="luck-shades"> <!-- -->น้ำตาล ดำ</span>
+<b class="luck-skip"> (<!-- -->เลี่ยง<!-- -->)</b>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>เขียว</span>
+</td>
+</tr>
+<tr>
+<th scope="row">ความขยัน</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
+</span>
+<span>ฟ้า<span class="luck-shades"> <!-- -->น้ำเงิน กรมท่า</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
+</span>ม่วง</span>
+</td>
+</tr>
+<tr class="avoid">
+<th scope="row">สีที่ควรเลี่ยง</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e8c547" aria-hidden="true">
+</span>
+<span>เหลือง<span class="luck-shades"> <!-- -->ครีม ขาว</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#55565c" aria-hidden="true">
+</span>
+<span>เทา<span class="luck-shades"> <!-- -->น้ำตาล ดำ</span>
+</span>
+</span>
+</td>
+</tr>
+</tbody>
+</table>
+<p>สีเทาเป็นสีมงคลของวันนี้ แต่ไม่ถูกโฉลกกับคุณ เลือกสีอื่นดีกว่า</p>
+<details class="fold">
+<summary class="fold-summary">
+<span class="fold-title">ดูเหตุผลและเลขมงคล</span>
+</summary>
+<div class="fold-body">
 <p class="small muted">คุณเกิดวันศุกร์ ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้</p>
 <table class="luck-table">
 <tbody>
@@ -4492,7 +4828,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e8c547" aria-hidden="true">
-</span>เหลือง</span>
+</span>
+<span>เหลือง<span class="luck-shades"> <!-- -->ครีม ขาว</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->2</span>
 <span class="small muted luck-why">วันนี้งดสีเหลืองไว้ก่อน ปกติใช้กับเรื่องนี้ได้ แต่สีนี้ไม่ถูกโฉลกกับวันนี้</span>
@@ -4505,7 +4844,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
-</span>ชมพู</span>
+</span>
+<span>ชมพู<span class="luck-shades"> <!-- -->โอรส</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->3</span>
 <span class="small muted luck-why">สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ</span>
@@ -4518,7 +4860,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e0822b" aria-hidden="true">
-</span>ส้ม</span>
+</span>
+<span>ส้ม<span class="luck-shades"> <!-- -->ทอง</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->5</span>
 <span class="small muted luck-why">สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ</span>
@@ -4544,7 +4889,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
-</span>ฟ้า</span>
+</span>
+<span>ฟ้า<span class="luck-shades"> <!-- -->น้ำเงิน กรมท่า</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->6</span>
 <span class="small muted luck-why">สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
@@ -4583,10 +4931,16 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#55565c" aria-hidden="true">
-</span>เทา</span>
+</span>
+<span>เทา<span class="luck-shades"> <!-- -->น้ำตาล ดำ</span>
+</span>
+</span>
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e8c547" aria-hidden="true">
-</span>เหลือง</span>
+</span>
+<span>เหลือง<span class="luck-shades"> <!-- -->ครีม ขาว</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->8, 2</span>
 <span class="small muted luck-why">สีเทาไม่ถูกโฉลกกับคุณทุกวัน ส่วนสีเหลืองไม่ถูกโฉลกเฉพาะวันนี้</span>
@@ -4594,6 +4948,9 @@
 </tr>
 </tbody>
 </table>
+</div>
+</details>
+<p class="small muted">เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้</p>
 </section>
 <section class="card luck-card">
 <h3>สีตามธาตุจีนวันนี้<span class="luck-term"> <!-- -->五行</span>
@@ -4703,6 +5060,9 @@
 </table>
 <p class="small muted">สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->แชร์ตารางสีเป็นรูป</button>
+</p>
 <div class="ask-row">
 <a class="small" href="#read" data-no-ask="true">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
 <div class="ask-ai">
@@ -5254,7 +5614,7 @@
 </span>
 <span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 Needs care: An unlucky hour: keep to routine work; avoid legal matters and signing.">
 </span>
-<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 Needs care: An unlucky hour: quarrels and gossip come easily; avoid arguments and signing papers.">
+<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 Needs care: This hour clashes with your birth year, so put off anything important of your own.">
 </span>
 <span class="gd-seg poor" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 Needs care: This hour clashes with your birth day. It may suit other people, but put off anything important of your own.">
 </span>
@@ -5347,7 +5707,7 @@
 <li class="poor">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
 <span class="gd-slot-rate poor">Needs care</span>
-<span class="gd-slot-label">An unlucky hour: quarrels and gossip come easily; avoid arguments and signing papers.</span>
+<span class="gd-slot-label">This hour clashes with your birth year, so put off anything important of your own.</span>
 <span class="today-term">Rooster hour · 辛酉</span>
 <span class="gd-slot-why muted">Why this rating: <!-- -->an unlucky hour in the Chinese almanac; the hour&#x27;s metal element works against you; clashes with your birth year<span class="gd-term">黑道 Black Path, 朱雀 Red Bird · 冲 year branch 卯</span>
 </span>
@@ -6859,6 +7219,163 @@
 <h3>Thai colours for you today<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
 <p class="luck-lead">A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.</p>
+<table class="luck-day">
+<thead>
+<tr>
+<th scope="col">For</th>
+<th scope="col">Everyone</th>
+<th scope="col">By your birth day</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Work and authority</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
+</span>
+<span>purple<span class="luck-shades">, <!-- -->black</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
+</span>
+<span>purple<span class="luck-shades">, <!-- -->black</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Money and charm</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e0822b" aria-hidden="true">
+</span>
+<span>orange<span class="luck-shades">, <!-- -->gold</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e0822b" aria-hidden="true">
+</span>
+<span>orange<span class="luck-shades">, <!-- -->gold</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Help from seniors</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>red</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>red</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Health</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>green</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>green</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Family and partner</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
+</span>
+<span>pink<span class="luck-shades">, <!-- -->old rose</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
+</span>
+<span>pink<span class="luck-shades">, <!-- -->old rose</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Savings</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#55565c" aria-hidden="true">
+</span>
+<span>grey<span class="luck-shades">, <!-- -->brown, black</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#55565c" aria-hidden="true">
+</span>
+<span>grey<span class="luck-shades">, <!-- -->brown, black</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Hard work</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
+</span>
+<span>light blue<span class="luck-shades">, <!-- -->blue, navy</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
+</span>
+<span>light blue<span class="luck-shades">, <!-- -->blue, navy</span>
+</span>
+</span>
+</td>
+</tr>
+<tr class="avoid">
+<th scope="row">Avoid</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e8c547" aria-hidden="true">
+</span>
+<span>yellow<span class="luck-shades">, <!-- -->cream, white</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e8c547" aria-hidden="true">
+</span>
+<span>yellow<span class="luck-shades">, <!-- -->cream, white</span>
+</span>
+</span>
+</td>
+</tr>
+</tbody>
+</table>
+<p>You were born on this weekday, so today everyone’s colours are the same as yours.</p>
+<details class="fold">
+<summary class="fold-summary">
+<span class="fold-title">Why these colours, and the numbers</span>
+</summary>
+<div class="fold-body">
 <p class="small muted">You were born on a Tuesday. In Thai astrology, your birth day decides which planet, colour and number go with each part of your life. The table shows yours, and marks the colours that are unlucky today.</p>
 <table class="luck-table">
 <tbody>
@@ -6869,7 +7386,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
-</span>purple</span>
+</span>
+<span>purple<span class="luck-shades">, <!-- -->black</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->7</span>
 <span class="small muted luck-why">the colour of Saturn, your planet for this</span>
@@ -6882,7 +7402,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e0822b" aria-hidden="true">
-</span>orange</span>
+</span>
+<span>orange<span class="luck-shades">, <!-- -->gold</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->5</span>
 <span class="small muted luck-why">the colour of Jupiter, your planet for this</span>
@@ -6921,7 +7444,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
-</span>pink</span>
+</span>
+<span>pink<span class="luck-shades">, <!-- -->old rose</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->3</span>
 <span class="small muted luck-why">the colour of Mars, your planet for this</span>
@@ -6934,7 +7460,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#55565c" aria-hidden="true">
-</span>grey</span>
+</span>
+<span>grey<span class="luck-shades">, <!-- -->brown, black</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->8</span>
 <span class="small muted luck-why">the colour of Rahu, your planet for this</span>
@@ -6947,7 +7476,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
-</span>light blue</span>
+</span>
+<span>light blue<span class="luck-shades">, <!-- -->blue, navy</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->6</span>
 <span class="small muted luck-why">the colour of Venus, your planet for this</span>
@@ -6960,7 +7492,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e8c547" aria-hidden="true">
-</span>yellow</span>
+</span>
+<span>yellow<span class="luck-shades">, <!-- -->cream, white</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">Number<!-- --> <!-- -->2</span>
 <span class="small muted luck-why">yellow is unlucky for you every day, and for everyone today</span>
@@ -6968,6 +7503,9 @@
 </tr>
 </tbody>
 </table>
+</div>
+</details>
+<p class="small muted">Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.</p>
 </section>
 <section class="card luck-card">
 <h3>Chinese colour for today<span class="luck-term"> <!-- -->五行</span>
@@ -7077,6 +7615,9 @@
 </table>
 <p class="small muted">Number colours are a modern custom and vary between books.</p>
 </section>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->Share the day’s colours</button>
+</p>
 <div class="ask-row">
 <a class="small" href="#read" data-no-ask="true">See your lifelong lucky colours under Me</a>
 <div class="ask-ai">
@@ -7628,7 +8169,7 @@
 </span>
 <span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ต้องระวัง: ยามไม่ดี: ทำงานประจำไป เลี่ยงเรื่องกฎหมายและการเซ็นสัญญา">
 </span>
-<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ต้องระวัง: ยามไม่ดี: ทะเลาะกันง่าย มีเรื่องซุบซิบ เลี่ยงการโต้เถียงและการเซ็นเอกสาร">
+<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ต้องระวัง: ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน">
 </span>
 <span class="gd-seg poor" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ต้องระวัง: ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน">
 </span>
@@ -7721,7 +8262,7 @@
 <li class="poor">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
 <span class="gd-slot-rate poor">ต้องระวัง</span>
-<span class="gd-slot-label">ยามไม่ดี: ทะเลาะกันง่าย มีเรื่องซุบซิบ เลี่ยงการโต้เถียงและการเซ็นเอกสาร</span>
+<span class="gd-slot-label">ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน</span>
 <span class="today-term">Rooster hour · 辛酉</span>
 <span class="gd-slot-why muted">เหตุผล: <!-- -->an unlucky hour in the Chinese almanac; the hour&#x27;s metal element works against you; clashes with your birth year<span class="gd-term">黑道 Black Path, 朱雀 Red Bird · 冲 year branch 卯</span>
 </span>
@@ -9233,6 +9774,163 @@
 <h3>สีมงคลแบบไทยของคุณวันนี้<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
 <p class="luck-lead">วันนี้เด่นเรื่องครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง</p>
+<table class="luck-day">
+<thead>
+<tr>
+<th scope="col">เรื่อง</th>
+<th scope="col">ทุกคน</th>
+<th scope="col">ตามวันเกิดคุณ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">งานและอำนาจ</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
+</span>
+<span>ม่วง<span class="luck-shades"> <!-- -->ดำ</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
+</span>
+<span>ม่วง<span class="luck-shades"> <!-- -->ดำ</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">เงินและเสน่ห์</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e0822b" aria-hidden="true">
+</span>
+<span>ส้ม<span class="luck-shades"> <!-- -->ทอง</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e0822b" aria-hidden="true">
+</span>
+<span>ส้ม<span class="luck-shades"> <!-- -->ทอง</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">ผู้ใหญ่เมตตา</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>แดง</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#c8312b" aria-hidden="true">
+</span>แดง</span>
+</td>
+</tr>
+<tr>
+<th scope="row">สุขภาพ</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>เขียว</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#2f8a4f" aria-hidden="true">
+</span>เขียว</span>
+</td>
+</tr>
+<tr>
+<th scope="row">ครอบครัวและแฟน</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
+</span>
+<span>ชมพู<span class="luck-shades"> <!-- -->โอรส</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
+</span>
+<span>ชมพู<span class="luck-shades"> <!-- -->โอรส</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">เงินเก็บ</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#55565c" aria-hidden="true">
+</span>
+<span>เทา<span class="luck-shades"> <!-- -->น้ำตาล ดำ</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#55565c" aria-hidden="true">
+</span>
+<span>เทา<span class="luck-shades"> <!-- -->น้ำตาล ดำ</span>
+</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">ความขยัน</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
+</span>
+<span>ฟ้า<span class="luck-shades"> <!-- -->น้ำเงิน กรมท่า</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
+</span>
+<span>ฟ้า<span class="luck-shades"> <!-- -->น้ำเงิน กรมท่า</span>
+</span>
+</span>
+</td>
+</tr>
+<tr class="avoid">
+<th scope="row">สีที่ควรเลี่ยง</th>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e8c547" aria-hidden="true">
+</span>
+<span>เหลือง<span class="luck-shades"> <!-- -->ครีม ขาว</span>
+</span>
+</span>
+</td>
+<td>
+<span class="luck-swatch">
+<span class="luck-dot" style="background:#e8c547" aria-hidden="true">
+</span>
+<span>เหลือง<span class="luck-shades"> <!-- -->ครีม ขาว</span>
+</span>
+</span>
+</td>
+</tr>
+</tbody>
+</table>
+<p>คุณเกิดวันอังคารเหมือนวันนี้ สีทั้งสองช่องเลยเหมือนกัน</p>
+<details class="fold">
+<summary class="fold-summary">
+<span class="fold-title">ดูเหตุผลและเลขมงคล</span>
+</summary>
+<div class="fold-body">
 <p class="small muted">คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาว สี และเลขไหนเข้ากับเรื่องไหนของคุณ ตารางนี้เป็นของคุณเอง และบอกไว้ด้วยว่าสีไหนไม่ถูกโฉลกกับวันนี้</p>
 <table class="luck-table">
 <tbody>
@@ -9243,7 +9941,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#6b3fa0" aria-hidden="true">
-</span>ม่วง</span>
+</span>
+<span>ม่วง<span class="luck-shades"> <!-- -->ดำ</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->7</span>
 <span class="small muted luck-why">สีของดาวเสาร์ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
@@ -9256,7 +9957,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e0822b" aria-hidden="true">
-</span>ส้ม</span>
+</span>
+<span>ส้ม<span class="luck-shades"> <!-- -->ทอง</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->5</span>
 <span class="small muted luck-why">สีของดาวพฤหัสบดี ซึ่งดูแลเรื่องนี้ให้คุณ</span>
@@ -9295,7 +9999,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e07fa8" aria-hidden="true">
-</span>ชมพู</span>
+</span>
+<span>ชมพู<span class="luck-shades"> <!-- -->โอรส</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->3</span>
 <span class="small muted luck-why">สีของดาวอังคาร ซึ่งดูแลเรื่องนี้ให้คุณ</span>
@@ -9308,7 +10015,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#55565c" aria-hidden="true">
-</span>เทา</span>
+</span>
+<span>เทา<span class="luck-shades"> <!-- -->น้ำตาล ดำ</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->8</span>
 <span class="small muted luck-why">สีของดาวราหู ซึ่งดูแลเรื่องนี้ให้คุณ</span>
@@ -9321,7 +10031,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#5b9bd5" aria-hidden="true">
-</span>ฟ้า</span>
+</span>
+<span>ฟ้า<span class="luck-shades"> <!-- -->น้ำเงิน กรมท่า</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->6</span>
 <span class="small muted luck-why">สีของดาวศุกร์ ซึ่งดูแลเรื่องนี้ให้คุณ</span>
@@ -9334,7 +10047,10 @@
 <span class="luck-swatches">
 <span class="luck-swatch">
 <span class="luck-dot" style="background:#e8c547" aria-hidden="true">
-</span>เหลือง</span>
+</span>
+<span>เหลือง<span class="luck-shades"> <!-- -->ครีม ขาว</span>
+</span>
+</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->2</span>
 <span class="small muted luck-why">สีเหลืองไม่ถูกโฉลกทั้งกับคุณและกับวันนี้</span>
@@ -9342,6 +10058,9 @@
 </tr>
 </tbody>
 </table>
+</div>
+</details>
+<p class="small muted">เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้</p>
 </section>
 <section class="card luck-card">
 <h3>สีตามธาตุจีนวันนี้<span class="luck-term"> <!-- -->五行</span>
@@ -9451,6 +10170,9 @@
 </table>
 <p class="small muted">สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
+<p class="pic-open">
+<button type="button" class="btn secondary">🖼️ <!-- -->แชร์ตารางสีเป็นรูป</button>
+</p>
 <div class="ask-row">
 <a class="small" href="#read" data-no-ask="true">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
 <div class="ask-ai">

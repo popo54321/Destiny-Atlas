@@ -5,11 +5,12 @@ import { useState } from 'react'
 import type { Branch } from '../../core/ganzhi/index.ts'
 import { addDays } from '../../core/time/date.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
+import { yearIn } from '../../i18n/dates.ts'
 import { useWords } from '../../core/text/t.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
 import type { TabProps } from '../../sections/types.ts'
 import type { Both } from '../../sections/content.types.ts'
-import { CHONG_YEARS, animalOfYear, certificateYearOf, chineseClash, chineseList, chineseNewYear, chineseYearOf, friendsOf, nextThaiClashes, springYearOf, startYear, thaiClash, thaiList, thaiYearOf } from '../../sections/birth/chong.ts'
+import { CHONG_YEARS, animalOfYear, certificateYearOf, chineseClash, chineseList, chineseNewYear, chineseYearOf, clashByBirthYear, friendsOf, nextThaiClashes, springYearOf, startYear, thaiClash, thaiList, thaiYearOf } from '../../sections/birth/chong.ts'
 import { CARE, CHINESE_CLASH, CHONG_TEMPLES, MERIT, TEMPLE_STEPS, THAI_CLASH } from '../../sections/birth/chongText.ts'
 import { CHONG_SOURCES } from '../../sections/birth/sources.ts'
 import { getLensState, lensCulture } from '../../shared/lens/lens.ts'
@@ -109,6 +110,8 @@ export default function ChongPage({ go }: TabProps) {
   const onlyChinese = onChinese.filter((x) => !onThai.some((y) => y.animal === x.animal))
   const names = (xs: { animal: Branch }[]) => xs.map((x) => name(x.animal)).join(lang === 'th' ? ' ' : ', ')
   const friends = friendsOf(animal)
+  const grades = clashByBirthYear(year)
+  const yearText = (y: number) => String(yearIn(y, lang))
 
   // Births near the turn of the year, where the three ways of counting part.
   const notes = mine ? birthNotes() : []
@@ -238,6 +241,7 @@ export default function ChongPage({ go }: TabProps) {
         <div className="birth-lists">{lists}</div>
         {onlyThai.length > 0 && <p>{w.onlyThai(names(onlyThai))}</p>}
         {onlyChinese.length > 0 && <p>{w.onlyChinese(names(onlyChinese))}</p>}
+        <p>{w.grades({ animal: name(grades.animal), strongest: grades.strongest.map(yearText), next: grades.next.map(yearText), rest: grades.rest.map(yearText) })}</p>
         <p className="small muted">{w.thaiNote}</p>
       </Part>
 

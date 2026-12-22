@@ -12,6 +12,8 @@ import type { YMD } from '../../core/time/date.ts'
 import { SMALL_WORDS } from '../../pages/small/words.ts'
 import { ORIGINS, REGIONS, shownWith, type OriginId, type Region } from '../../systems/regions.ts'
 import { CAREFUL_YEARS_WORDS } from './carefulYearsWords.ts'
+import { LIFE_WORDS } from './lifeGraphText.ts'
+import { YEAR_WEEKDAYS_WORDS } from './yearWeekdaysWords.ts'
 import type { Both } from '../content.types.ts'
 
 /** What a person comes to ask, in the order of the page's headings. */
@@ -79,6 +81,15 @@ export const SMALL_ARTS: readonly SmallArt[] = [
     answers: 'year',
     needs: ['date'],
     load: () => import('../../pages/small/KoreanYearBook.tsx').then((m) => m.default),
+  },
+  {
+    id: 'life-graph',
+    origin: 'thai',
+    name: { en: LIFE_WORDS.en.title, th: LIFE_WORDS.th.title },
+    note: { en: LIFE_WORDS.en.note, th: LIFE_WORDS.th.note },
+    answers: 'birth',
+    needs: ['date'],
+    load: () => import('../../pages/small/LifeGraph.tsx').then((m) => m.LifeGraph),
   },
   // The old European beliefs (J62), kept together. Each is its own people's and has its own card.
   {
@@ -153,6 +164,15 @@ export const SMALL_ARTS: readonly SmallArt[] = [
     answers: 'year',
     needs: ['date'],
     load: () => import('../../pages/small/CarefulYears.tsx').then((m) => m.default),
+  },
+  {
+    id: 'year-weekdays',
+    origin: 'thai',
+    name: { en: YEAR_WEEKDAYS_WORDS.en.title, th: YEAR_WEEKDAYS_WORDS.th.title },
+    note: { en: YEAR_WEEKDAYS_WORDS.en.note, th: YEAR_WEEKDAYS_WORDS.th.note },
+    answers: 'year',
+    needs: [],
+    load: () => import('../../pages/small/YearWeekdays.tsx').then((m) => m.YearWeekdays),
   },
   // More small arts from around the world (J108). Each rests on its own file in this folder.
   {

@@ -44,6 +44,8 @@ export const BAZI_GD_TH: BaziGdWords = {
     if (f.wedding?.yearBreak) warnings.push('วันนี้ชงกับปี (歲破) หลายบ้านเลี่ยงงานแต่งวันนี้')
     if (f.wedding?.eve) warnings.push(f.wedding.eve === '四離' ? 'วันก่อนวันที่กลางวันกับกลางคืนยาวเท่ากัน หรือวันที่กลางวันยาวสุดหรือสั้นสุดของปี (四離) ธรรมเนียมเลี่ยงงานแต่ง' : 'วันก่อนขึ้นฤดูใหม่ (四絕) ธรรมเนียมเลี่ยงงานแต่ง')
     if (f.wedding?.sanNiang) warnings.push(`วันที่ ${f.wedding.sanNiang} ตามจันทรคติจีน (三娘煞) บางบ้านไม่จัดงานแต่งวันนี้`)
+    if (f.wedding?.home) warnings.push(`ตำราเก่าให้เลี่ยงงานแต่งและการเดินทางไกลกลับบ้านในวันนี้ (${f.wedding.home})`)
+    if (f.wedding?.mansion) warnings.push(`ดาวฤกษ์ประจำวัน ${f.star} ไม่ใช่ดาวสำหรับงานแต่ง`)
     if (f.suits.length) reasons.push(`ปฏิทินจีนว่าเหมาะกับ${acts(f.suits)}`)
     if (f.avoid.length) warnings.push(`ปฏิทินจีนให้เลี่ยง${acts(f.avoid)}`)
     if (f.yellow) reasons.push(`วันทางเหลือง (黃道) ${god(f.god)}`)
@@ -54,8 +56,9 @@ export const BAZI_GD_TH: BaziGdWords = {
     if (f.mansion) reasons.push(`ดาวฤกษ์ประจำวัน ${f.mansion} เป็นดาวดี`)
     const p = f.person
     if (p) {
+      if (p.clashYear === 'animal') warnings.unshift(`กิ่งดินของวันชงกับกิ่งปีของคุณ ${p.year} (นักษัตรปีเกิด) เรื่องใหญ่เก็บไว้วันอื่น`)
+      else if (p.clashYear) warnings.unshift(`วันนี้ชงกับเสาปีเกิดของคุณ ${p.yearPillar} ทั้งก้านและกิ่ง (${p.clashYear === 'same' ? '天比地沖' : '天剋地沖'}) เรื่องสำคัญให้เลือกวันอื่น`)
       if (p.clashDay) warnings.push(`กิ่งดินของวันชงกับกิ่งวันของคุณ ${p.day} (เป็น 破日 ของคุณเอง)`)
-      if (p.clashYear) warnings.push(`กิ่งดินของวันชงกับกิ่งปีของคุณ ${p.year} (นักษัตรปีเกิด)`)
       const note = (n: (typeof p.notes)[number]) =>
         n.kind === 'el'
           ? `${n.what === 'stem' ? 'ก้านฟ้า' : 'กิ่งดิน'}ธาตุ${EL[n.el]}${n.good ? 'ให้คุณ' : 'ให้โทษ'}`

@@ -13,6 +13,8 @@ const BODY = `'Noto Sans Thai', system-ui, 'Segoe UI', Roboto, sans-serif`
 const INK = '#2b2024'
 const HEADING = '#6b2440'
 const MUTED = '#665a4d'
+/** The bars of a chart: the app's lucky gold, over 3 to 1 on the card. */
+const CHART = '#9a6f24'
 /** Dark text on a light ground, 4.5 to 1 or more, as on the pages. */
 export const TONE_INK: Record<Tone, { bg: string; fg: string }> = {
   good: { bg: '#e3f3e4', fg: '#1f5c38' },
@@ -83,6 +85,13 @@ function pill(ctx: CanvasRenderingContext2D, s: string, tone: Tone, right: numbe
   return w
 }
 
+/** The font for a line that must stay on one line, smaller where the words are long. */
+function fitted(ctx: CanvasRenderingContext2D, s: string, size: number, room: number): string {
+  ctx.font = `400 ${size}px ${BODY}`
+  const w = ctx.measureText(s).width
+  return `400 ${w > room ? (size * room) / w : size}px ${BODY}`
+}
+
 /** Everything on the card, top to bottom, at a scale `k` for the text. */
 function layout(ctx: CanvasRenderingContext2D, c: ShareCard, k: number): Item[] {
   const px = (n: number) => Math.round(n * k)
@@ -95,10 +104,69 @@ function layout(ctx: CanvasRenderingContext2D, c: ShareCard, k: number): Item[] 
     items.push({ h: px(44) * 1.8, gap: px(16), draw: (y) => void pill(ctx, b.text, b.tone, null, y, px(44)) })
   }
   for (const l of c.lines) items.push(text(ctx, l, `400 ${px(42)}px ${BODY}`, px(42), INK, px(22)))
+  if (c.grid) {
+    const size = px(46)
+    const step = size * 1.7
+    const side = INNER * 0.23
+    const grid = c.grid
+    const cell = (INNER - side) / Math.max(...grid.map((r) => r.cells.length))
+    items.push({
+      h: grid.length * step,
+      gap: px(22),
+      draw: (y) =>
+        grid.forEach((r, i) => {
+          if (i % 2 === 0) {
+            ctx.fillStyle = '#fbeee4'
+            ctx.beginPath()
+            ctx.roundRect(PAD - 20, y + i * step, INNER + 40, step, 12)
+            ctx.fill()
+          }
+          const mid = y + step * (i + 0.5)
+          ctx.textBaseline = 'middle'
+          ctx.textAlign = 'left'
+          ctx.fillStyle = MUTED
+          ctx.font = fitted(ctx, r.label, size * 0.72, side - 10)
+          ctx.fillText(r.label, PAD, mid)
+          ctx.textAlign = 'center'
+          ctx.fillStyle = INK
+          ctx.font = `600 ${size}px ${BODY}`
+          r.cells.forEach((x, j) => ctx.fillText(String(x), PAD + side + cell * (j + 0.5), mid))
+        }),
+    })
+  }
+  if (c.chart) {
+    const { max, bars } = c.chart
+    const size = px(40)
+    const step = size * 1.7
+    const side = INNER * 0.42
+    const room = INNER - side - size * 1.8
+    items.push({
+      h: bars.length * step,
+      gap: px(22),
+      draw: (y) =>
+        bars.forEach((b, i) => {
+          const mid = y + step * (i + 0.5)
+          ctx.textBaseline = 'middle'
+          ctx.textAlign = 'left'
+          ctx.fillStyle = INK
+          ctx.font = fitted(ctx, b.label, size, side - 16)
+          ctx.fillText(b.label, PAD, mid)
+          const w = Math.max(size * 0.3, (room * b.value) / max)
+          ctx.fillStyle = CHART
+          ctx.beginPath()
+          ctx.roundRect(PAD + side, mid - size * 0.32, w, size * 0.64, [0, 8, 8, 0])
+          ctx.fill()
+          ctx.fillStyle = INK
+          ctx.font = `600 ${size}px ${BODY}`
+          ctx.fillText(String(b.value), PAD + side + w + size * 0.4, mid)
+        }),
+    })
+  }
   for (const r of c.rows ?? []) {
     const size = px(38)
     ctx.font = `600 ${size}px ${BODY}`
-    const room = INNER - ctx.measureText(r.value).width - size * 2.4
+    const wide = ctx.measureText(r.value).width + (r.dot ? size * 1.5 : 0)
+    const room = INNER - wide - size * 2.4
     ctx.font = `400 ${size}px ${BODY}`
     const lines = wrapText(r.text, room, (t) => ctx.measureText(t).width)
     const h = Math.max(lines.length * size * 1.45, size * 1.8) + (r.bar === undefined ? 0 : size * 0.7)
@@ -106,7 +174,20 @@ function layout(ctx: CanvasRenderingContext2D, c: ShareCard, k: number): Item[] 
       h,
       gap: px(16),
       draw: (y) => {
-        pill(ctx, r.value, r.tone ?? 'mixed', CARD_W - PAD, y, size)
+        if (r.dot) {
+          ctx.font = `600 ${size}px ${BODY}`
+          ctx.fillStyle = r.tone ? TONE_INK[r.tone].fg : INK
+          ctx.textAlign = 'left'
+          ctx.textBaseline = 'middle'
+          ctx.fillText(r.value, CARD_W - PAD - wide + size * 1.5, y + size * 0.95)
+          ctx.fillStyle = r.dot
+          ctx.strokeStyle = '#8a7b7b'
+          ctx.lineWidth = 3
+          ctx.beginPath()
+          ctx.arc(CARD_W - PAD - wide + size * 0.6, y + size * 0.95, size * 0.55, 0, Math.PI * 2)
+          ctx.fill()
+          ctx.stroke()
+        } else pill(ctx, r.value, r.tone ?? 'mixed', CARD_W - PAD, y, size)
         ctx.font = `400 ${size}px ${BODY}`
         ctx.fillStyle = INK
         ctx.textAlign = 'left'

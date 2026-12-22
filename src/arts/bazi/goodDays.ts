@@ -1,7 +1,7 @@
 // Bazi's Good days scorer, Chinese 擇日: the almanac finder (rateDay.ts) plus the Bazi chart, shaped as an ArtDay,
 // with the day broken into its twelve double hours (時辰), each rated by its hour god
 // (黃道 / 黑道), the almanac's hour lists and, with a chart, clashes and useful elements.
-import { CLASH_USE, CLASH_YOU_USE, LUCKY_WEAK_USE, NOTHING_USE, UNLUCKY_EASED_USE, WARNED_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
+import { CLASH_USE, CLASH_YEAR_GOOD_USE, CLASH_YEAR_USE, CLASH_YOU_USE, LUCKY_WEAK_USE, NOTHING_USE, UNLUCKY_EASED_USE, WARNED_USE, godUse } from '../../calendar/gooddays/hourUse.ts'
 import type { Tr } from '../../i18n/lang.ts'
 import { Solar } from 'lunar-typescript'
 import { almanacFor, type Almanac, type AlmanacHour } from '../../core/almanac/almanac.ts'
@@ -15,13 +15,16 @@ import { gdWords } from '../../calendar/gooddays/wordSet.ts'
 import type { GoodDaysWords } from '../../calendar/gooddays/words.types.ts'
 import type { ChineseDayFacts } from './goodDaysWords.ts'
 import type { DayRules } from './dayTaboos.ts'
+import { yearClash } from './yearClash.ts'
 
 const clashes = (a: Branch, b: Branch) => SIX_CLASH.has(pairKey(a, b))
 
 /** What the hour is good for, agreeing with its rating: a lucky hour god never speaks for an hour the day or the chart rules out. */
-function hourUse(h: AlmanacHour, v: HourVerdict): Tr | undefined {
+export function hourUse(h: AlmanacHour, v: HourVerdict): Tr | undefined {
   if (v.clashDay) return CLASH_USE
   if (v.clashMyDay) return CLASH_YOU_USE
+  if (v.clashMyYear && v.rating === 'poor') return CLASH_YEAR_USE
+  if (v.clashMyYear && h.lucky && !v.nothing) return CLASH_YEAR_GOOD_USE
   if (v.rating === 'poor' && h.lucky) return v.against.length ? WARNED_USE : NOTHING_USE
   if (v.rating === 'fair' && v.nothing) return NOTHING_USE
   if (v.rating === 'fair') return h.lucky ? LUCKY_WEAK_USE : UNLUCKY_EASED_USE
@@ -69,7 +72,8 @@ function dayFacts(a: Almanac, stem: Stem, branch: Branch, purpose: Purpose, char
     officer: a.officer,
     officerEn: a.officerEn,
     officerGood: a.officerGood,
-    mansion: a.mansionLucky ? a.mansion : null,
+    mansion: rules.mansionGood ? a.mansion : null,
+    star: a.mansion,
   }
   if (chart) {
     const day = chart.pillars.find((p) => p.key === 'day')!
@@ -87,7 +91,8 @@ function dayFacts(a: Almanac, stem: Stem, branch: Branch, purpose: Purpose, char
       day: day.branch,
       year: year.branch,
       clashDay: clashes(branch, day.branch),
-      clashYear: clashes(branch, year.branch),
+      clashYear: yearClash({ stem, branch }, year),
+      yearPillar: `${year.stem}${year.branch}`,
       verdict: pf.verdict,
       notes,
       harmony: pf.relations.filter((r) => r.tone === 'harmony' && r.with.includes('day')).map((r) => ({ zh: r.zh, detail: r.detail })),
@@ -123,8 +128,8 @@ export function chineseDay(ctx: DayCtx): ArtDay {
   const own = w.day(facts)
   // The bans among the warnings (the day is then Avoid): "nothing is suitable", a 破 day, the almanac's
   // 忌 for this purpose, and the person's own 破日. Worded by the same words, from those facts alone.
-  const banFacts: ChineseDayFacts = { ...facts, suits: [], onlyListed: null, wedding: null, yellow: true, officerGood: null, mansion: null, person: facts.person ? { ...facts.person, clashYear: false, verdict: 'mixed', harmony: [], helps: [] } : undefined }
-  const bans = r.score > -99 ? [] : (w.day(banFacts)?.warnings ?? r.warnings.filter((x) => /nothing is suitable|Month-breaking day|Almanac says avoid|your own 破日/.test(x)))
+  const banFacts: ChineseDayFacts = { ...facts, suits: [], onlyListed: null, wedding: null, yellow: true, officerGood: null, mansion: null, person: facts.person ? { ...facts.person, clashYear: facts.person.clashYear === 'animal' ? null : facts.person.clashYear, verdict: 'mixed', harmony: [], helps: [] } : undefined }
+  const bans = r.score > -99 ? [] : (w.day(banFacts)?.warnings ?? r.warnings.filter((x) => /nothing is suitable|Month-breaking day|Almanac says avoid|your own 破日|clashes your birth year/.test(x)))
   // The finder leaves out days scoring under 1; here only a day it rules out, or a clearly poor one, is Avoid.
   const grade = r.grade === 'Avoid' && r.score > -2 ? 'Fair' : r.grade
   return {

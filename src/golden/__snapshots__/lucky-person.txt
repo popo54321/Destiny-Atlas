@@ -9,8 +9,8 @@
       "th": "คุณเกิดวันศุกร์ ตำราไทยดูจากวันเกิดว่าดาวดวงไหนดูแลเรื่องไหนให้คุณ สีและเลขของดาวดวงนั้นจึงเป็นสีและเลขมงคลของเรื่องนั้น"
     },
     "note": {
-      "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.",
-      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว"
+      "en": "These hold every day of your life, so use them for things you keep, such as a car, a wallet or a phone. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.",
+      "th": "ชุดนี้ใช้ได้ตลอดชีวิต เหมาะกับของที่ใช้นานๆ เช่น รถ กระเป๋าสตางค์ และมือถือ ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว"
     },
     "rows": [
       {
@@ -21,6 +21,10 @@
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -45,6 +49,10 @@
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -69,6 +77,10 @@
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -117,6 +129,10 @@
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -189,6 +205,10 @@
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           }
         ],
@@ -1040,8 +1060,8 @@
       "th": "คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาวดวงไหนดูแลเรื่องไหนให้คุณ สีและเลขของดาวดวงนั้นจึงเป็นสีและเลขมงคลของเรื่องนั้น"
     },
     "note": {
-      "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.",
-      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว"
+      "en": "These hold every day of your life, so use them for things you keep, such as a car, a wallet or a phone. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.",
+      "th": "ชุดนี้ใช้ได้ตลอดชีวิต เหมาะกับของที่ใช้นานๆ เช่น รถ กระเป๋าสตางค์ และมือถือ ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว"
     },
     "rows": [
       {
@@ -1052,6 +1072,10 @@
             "name": {
               "en": "purple",
               "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
             }
           }
         ],
@@ -1076,6 +1100,10 @@
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -1148,6 +1176,10 @@
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -1172,6 +1204,10 @@
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           }
         ],
@@ -1196,6 +1232,10 @@
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -1220,6 +1260,10 @@
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -2092,8 +2136,8 @@
       "th": "คุณเกิดวันอังคาร ตำราไทยดูจากวันเกิดว่าดาวดวงไหนดูแลเรื่องไหนให้คุณ สีและเลขของดาวดวงนั้นจึงเป็นสีและเลขมงคลของเรื่องนั้น"
     },
     "note": {
-      "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.",
-      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว"
+      "en": "These hold every day of your life, so use them for things you keep, such as a car, a wallet or a phone. For the colour to wear on a given day, see the Today tab. It leaves out any colour that is unlucky that day.",
+      "th": "ชุดนี้ใช้ได้ตลอดชีวิต เหมาะกับของที่ใช้นานๆ เช่น รถ กระเป๋าสตางค์ และมือถือ ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งตัดสีที่ไม่ถูกโฉลกกับวันนั้นออกให้แล้ว"
     },
     "rows": [
       {
@@ -2104,6 +2148,10 @@
             "name": {
               "en": "purple",
               "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
             }
           }
         ],
@@ -2128,6 +2176,10 @@
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -2200,6 +2252,10 @@
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -2224,6 +2280,10 @@
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           }
         ],
@@ -2248,6 +2308,10 @@
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -2272,6 +2336,10 @@
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],

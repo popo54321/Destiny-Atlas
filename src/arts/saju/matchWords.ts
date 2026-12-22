@@ -1,6 +1,8 @@
 // Korean Saju's words on the Compatibility page (궁합). match/words.ts and match/plainView.ts take
 // these fields into their word sets (MatchWords, MatchPlainWords).
 import type { Element, TenGod } from '../../core/ganzhi/index.ts'
+import { andList } from '../../core/text/index.ts'
+import { yearIn } from '../../i18n/years.ts'
 import { elKo, godKo } from './korean.ts'
 import { ELEMENT_PLAIN } from './plainTexts.ts'
 
@@ -25,6 +27,14 @@ export interface SajuMatchWords {
   sound: (layer: SoundLayer, link: SoundLink, x: Element, y: Element) => string
   /** An element I have little of and the other has plenty of. */
   fills: (other: string, me: string, e: Element, mine: number, theirs: number) => string
+  goodYears: (a: string, b: string, years: CoupleYear[]) => string
+}
+
+/** A year when love comes up for both, each one's points for it, and who should go carefully in it. */
+export interface CoupleYear {
+  year: number
+  points: [number, number]
+  care: string[]
 }
 
 export interface SajuMatchPlainWords {
@@ -44,6 +54,8 @@ export interface SajuMatchPlainWords {
   fillsTerm: (e: Element, mine: number, theirs: number) => string
   /** Both were born on a day with the same sign, one that is said to rub against itself. */
   alike: string
+  goodYears: (years: CoupleYear[]) => string
+  goodYearsTerm: string
 }
 
 /** What each of the ten can be like to have beside you. Every one of them can be a good couple, so none is marked good or hard. */
@@ -72,6 +84,7 @@ export const SAJU_MATCH_EN: SajuMatchWords = {
   isToMe: (o, me, god) => `${o}'s day stem is ${me}'s ${godKo(god)}.`,
   sound: (l, k, x, y) => `납음 (the sound element of each pillar), ${l === 'outer' ? '겉궁합 by the year pillars' : '속궁합 by the day pillars'}: ${elKo(x)} and ${elKo(y)}, ${k === 'feeds' ? '상생 (the first feeds the second)' : k === 'controls' ? '상극 (the first controls the second)' : 'the same element'}.`,
   fills: (o, me, e, mine, theirs) => `${me}'s chart has ${mine}% ${elKo(e)} and ${o}'s has ${theirs}%: ${o} fills the gap.`,
+  goodYears: (a, b, ys) => `연애운 by year (세운), ${a} and ${b}: ${ys.map((y) => `${y.year} ${y.points[0]} and ${y.points[1]} points`).join('; ')}. A year is listed when both have 2 or more.`,
 }
 
 export const SAJU_MATCH_PLAIN_EN: SajuMatchPlainWords = {
@@ -99,4 +112,9 @@ export const SAJU_MATCH_PLAIN_EN: SajuMatchPlainWords = {
   fills: (o, me, e) => `${o} has plenty of ${ELEMENT_PLAIN[e].word} (${ELEMENT_PLAIN[e].gist}), which ${me} is short of.`,
   fillsTerm: (e, mine, theirs) => `오행 ${elKo(e)}, ${mine}% and ${theirs}%`,
   alike: 'You are very alike, so you tire each other in the same way. Take turns.',
+  goodYears: (ys) => {
+    const slow = ys.filter((y) => y.care.length)
+    return `Good years for the two of you to plan something together, such as a trip or a home: ${andList(ys.map((y) => String(yearIn(y.year, 'en'))))}.${slow.map((y) => ` ${yearIn(y.year, 'en')} is a heavier year for ${andList(y.care)}, so keep the plan small.`).join('')}`
+  },
+  goodYearsTerm: '연애운 (love luck) by year, for both charts',
 }

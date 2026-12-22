@@ -1,20 +1,20 @@
 
 ==================== en, daytime only true ====================
 
-2027-01-01 wd5: Fair score 9.7 (agree 0, against 1)
-  together: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-    work: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, ninestar
-    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    travel: avoid -1, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
-    study: mixed 0, 5/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: good 0.33, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-  [bazi] Avoid -5.5 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
+2027-01-01 wd5: Avoid score -0.7 (agree 0, against 1)
+  together: avoid -0.67, 1/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
+    work: avoid -1.33, 1/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi, flyingstars
+    money: avoid -1.33, 1/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi, flyingstars
+    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, bazi, ninestar
+    health: mixed 0.09, 4/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0.5, western 0] firm: bazi
+    travel: avoid -0.83, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 0] firm: bazi
+    study: avoid -0.67, 1/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
+    home: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
+  [bazi] Avoid -99 best 15:00–17:00 (甲申 hour: Yellow Path hour (金匮)); 17:00–19:00 (乙酉 hour: Yellow Path hour (天德))
     + Day pillar 庚辰.
     + Officer 定 Stable is a good officer.
+    ! The day 庚辰 clashes your birth year 甲戌, stem and branch (天剋地沖).
     ! Black Path day (天牢).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
   [thai] Fair -0.5 best 09:00–10:30 (day watch 3, ruled by จันทร์ Moon: your เดช planet)
     + Until 20:19 the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
@@ -60,7 +60,7 @@
     travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
     study: good 0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
-  [bazi] Fair -1.7 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命)); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
+  [bazi] Fair -1.7 best 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
     + Day pillar 辛巳.
     + Officer 执 Initiate is a good officer.
     ! Black Path day (玄武).
@@ -341,7 +341,7 @@
     travel: good 0.28, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: vedic
     study: good 0.12, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -0.5, western -0.67] firm: vedic
     home: good 0.17, 2/5 agree [chinese 1.33, japanese -1, korean 0, thaiIndian 1, western -0.67]
-  [bazi] Good 4.3 best 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
+  [bazi] Good 4.3
     + Day pillar 丁亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
@@ -473,7 +473,7 @@
   together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
     work: veryGood 0.5, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -1, western 0.67] firm: thai, thai
     money: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    love: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
+    love: mixed -0.05, 2/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
     health: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67] firm: thai, thai
     travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0] firm: thai, thai
     study: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
@@ -572,12 +572,12 @@
     travel: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
     study: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
     home: avoid -1, 2/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
-  [bazi] Avoid -3.2 best 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙)); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂))
+  [bazi] Avoid -3.2 best 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂))
     + Day pillar 壬辰.
     + Lucky mansion 箕.
+    ! The day branch 辰 clashes your year branch 戌 (your animal).
     ! The almanac allows only Cleansing rites, Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
   [thai] Fair 2.5 best 16:31–18:00 (day watch 8, ruled by พุธ Mercury: ราชาฤกษ์)
     + Lucky lunar day: ดิถีราชาโชค.
     + From 16:31 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose.
@@ -665,7 +665,7 @@
   together: veryGood 0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     work: mixed (was split) 0, 3/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 1] firm: bazi, thai, flyingstars
     money: mixed (was split) -0.17, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 1] firm: thai, flyingstars
-    love: veryGood 0.56, 2/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
+    love: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     health: mixed -0.17, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai
     travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     study: good 0.22, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
@@ -763,12 +763,12 @@
   together: split -0.08, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     work: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     money: good 0.28, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
-    love: split 0.05, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
+    love: split -0.08, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     health: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     travel: avoid -0.94, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
     study: avoid -0.41, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     home: good 0.37, 3/5 agree [chinese 1, japanese -1, korean 2, thaiIndian -1.5, western 1.33] firm: thai
-  [bazi] Fair 0.8 best 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
+  [bazi] Fair 0.8 best 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
     + Day pillar 丙申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
@@ -1057,7 +1057,7 @@
     travel: good 0.44, 2/5 agree [chinese -0.67, japanese 1, korean 1, thaiIndian 0, western 0] firm: bazi
     study: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
     home: split -0.17, 2/5 agree [chinese 1, japanese -1, korean 0, thaiIndian -0.5, western 0]
-  [bazi] Good 6 best 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德))
+  [bazi] Good 6 best 09:00–11:00 (乙巳 hour: Yellow Path hour (天德))
     + Day pillar 壬寅.
     + Yellow Path day (金匮).
     + Officer 除 Remove is a good officer.
@@ -1142,21 +1142,21 @@
     ! The Moon is in Magha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-25 wd1: Fair score 19.8 (agree 2, against 3)
-  together: split -0.22, 2/5 agree [chinese -0.67, japanese 1.14, korean 0, thaiIndian -1.14, western 0]
-    work: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
-    money: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
-    love: split -0.28, 1/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
-    health: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: good 0.33, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian -1, western 0] firm: thai
-    study: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai, flyingstars
-  [bazi] Avoid -3.2 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
+2027-01-25 wd1: Fair score 9.7 (agree 2, against 3)
+  together: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1.14, korean 0, thaiIndian -1.14, western 0] firm: bazi, thai, flyingstars, flyingstars
+    work: avoid -0.44, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    money: avoid -0.44, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    love: avoid -0.39, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai
+    health: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    travel: mixed (was good) 0.22, 3/5 agree [chinese -0.33, japanese 2, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    study: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    home: avoid -0.61, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, flyingstars
+  [bazi] Avoid -99 best 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
     + Day pillar 甲辰.
     + Lucky mansion 毕.
+    ! The day 甲辰 clashes your birth year 甲戌, stem and branch (天比地沖).
     ! The almanac allows only Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by พฤหัสบดี Jupiter: your มนตรี planet, มหัทธโนฤกษ์)
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Monday is your เดช day (Power: authority, influence, reputation and winning), which serves this purpose.
@@ -1490,29 +1490,28 @@
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-18 Fair 19.8
-2027-01-25 Fair 19.8
 2027-01-09 Fair 10.1
 2027-01-04 Fair 9.9
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
-2027-01-01 Fair 9.7
+2027-01-25 Fair 9.7
 
 ==================== en, daytime only false ====================
 
-2027-01-01 wd5: Fair score 10.1 (agree 1, against 1)
-  together: mixed 0.09, 4/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    work: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, ninestar
-    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    travel: avoid -1, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
-    study: veryGood 0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    home: good 0.33, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-  [bazi] Avoid -5.5 best 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
+2027-01-01 wd5: Fair score 9.9 (agree 1, against 1)
+  together: mixed -0.09, 3/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0.5, western 0] firm: bazi
+    work: avoid -1.33, 1/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi, flyingstars
+    money: avoid -1.33, 1/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi, flyingstars
+    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, bazi, ninestar
+    health: mixed 0.09, 4/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0.5, western 0] firm: bazi
+    travel: avoid -0.83, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 0] firm: bazi
+    study: mixed -0.09, 3/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0.5, western 0] firm: bazi
+    home: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
+  [bazi] Avoid -99 best 03:00–05:00 (戊寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (丁亥 hour: Yellow Path hour (玉堂), Water hour helps you); 15:00–17:00 (甲申 hour: Yellow Path hour (金匮))
     + Day pillar 庚辰.
     + Officer 定 Stable is a good officer.
+    ! The day 庚辰 clashes your birth year 甲戌, stem and branch (天剋地沖).
     ! Black Path day (天牢).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
     ! Weak for your chart: Stem Metal is unfavourable, Branch Earth is unfavourable, clashes your year branch (辰–戌 clash).
   [thai] Fair -0.5 best 09:00–10:30 (day watch 3, ruled by จันทร์ Moon: your เดช planet)
     + Until 20:19 the Moon gives เทศาตรีฤกษ์ (the traveller's star: distant places, trade abroad and moving about).
@@ -1558,7 +1557,7 @@
     travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
     study: good 0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
-  [bazi] Fair -1.7 best 07:00–09:00 (壬辰 hour: Yellow Path hour (司命)); 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
+  [bazi] Fair -1.7 best 11:00–13:00 (甲午 hour: Yellow Path hour (青龙)); 13:00–15:00 (乙未 hour: Yellow Path hour (明堂))
     + Day pillar 辛巳.
     + Officer 执 Initiate is a good officer.
     ! Black Path day (玄武).
@@ -1838,7 +1837,7 @@
     travel: good 0.28, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: vedic
     study: good 0.12, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -0.5, western -0.67] firm: vedic
     home: good 0.17, 2/5 agree [chinese 1.33, japanese -1, korean 0, thaiIndian 1, western -0.67]
-  [bazi] Good 4.3 best 23:00–24:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (天德), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (司命))
+  [bazi] Good 4.3 best 23:00–24:00 (壬子 hour: Yellow Path hour (金匮), Water hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (天德), Water hour helps you)
     + Day pillar 丁亥.
     + Yellow Path day (明堂).
     + Officer 开 Open is a good officer.
@@ -1970,7 +1969,7 @@
   together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
     work: veryGood 0.5, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -1, western 0.67] firm: thai, thai
     money: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    love: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
+    love: mixed -0.05, 2/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
     health: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67] firm: thai, thai
     travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0] firm: thai, thai
     study: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
@@ -2069,12 +2068,12 @@
     travel: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
     study: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
     home: avoid -1, 2/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
-  [bazi] Avoid -3.2 best 03:00–05:00 (壬寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (玉堂), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (青龙))
+  [bazi] Avoid -3.2 best 03:00–05:00 (壬寅 hour: Yellow Path hour (司命), Wood hour helps you); 21:00–23:00 (辛亥 hour: Yellow Path hour (玉堂), Water hour helps you); 09:00–11:00 (乙巳 hour: Yellow Path hour (明堂))
     + Day pillar 壬辰.
     + Lucky mansion 箕.
+    ! The day branch 辰 clashes your year branch 戌 (your animal).
     ! The almanac allows only Cleansing rites, Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
   [thai] Fair 2.5 best 16:31–18:00 (day watch 8, ruled by พุธ Mercury: ราชาฤกษ์)
     + Lucky lunar day: ดิถีราชาโชค.
     + From 16:31 the Moon gives ราชาฤกษ์ (the king's star: authority, rank and command), which suits this purpose.
@@ -2162,7 +2161,7 @@
   together: veryGood 0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     work: mixed (was split) 0, 3/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 1] firm: bazi, thai, flyingstars
     money: mixed (was split) -0.17, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 1] firm: thai, flyingstars
-    love: veryGood 0.56, 2/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
+    love: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     health: mixed -0.17, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai
     travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     study: good 0.22, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
@@ -2260,12 +2259,12 @@
   together: split -0.08, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     work: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     money: good 0.28, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
-    love: split 0.05, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
+    love: split -0.08, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     health: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     travel: avoid -0.94, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
     study: avoid -0.41, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     home: good 0.37, 3/5 agree [chinese 1, japanese -1, korean 2, thaiIndian -1.5, western 1.33] firm: thai
-  [bazi] Fair 0.8 best 23:00–24:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you); 07:00–09:00 (壬辰 hour: Yellow Path hour (金匮)); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德))
+  [bazi] Fair 0.8 best 23:00–24:00 (庚子 hour: Yellow Path hour (司命), Water hour helps you); 09:00–11:00 (癸巳 hour: Yellow Path hour (天德)); 13:00–15:00 (乙未 hour: Yellow Path hour (玉堂))
     + Day pillar 丙申.
     + Yellow Path day (司命).
     + Officer 危 Danger is a good officer.
@@ -2554,7 +2553,7 @@
     travel: good 0.44, 2/5 agree [chinese -0.67, japanese 1, korean 1, thaiIndian 0, western 0] firm: bazi
     study: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
     home: split -0.17, 2/5 agree [chinese 1, japanese -1, korean 0, thaiIndian -0.5, western 0]
-  [bazi] Good 6 best 23:00–24:00 (壬子 hour: Yellow Path hour (司命), Water hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (青龙), Water hour helps you); 07:00–09:00 (甲辰 hour: Yellow Path hour (金匮))
+  [bazi] Good 6 best 23:00–24:00 (壬子 hour: Yellow Path hour (司命), Water hour helps you); 00:00–01:00 (庚子 hour: Yellow Path hour (青龙), Water hour helps you); 09:00–11:00 (乙巳 hour: Yellow Path hour (天德))
     + Day pillar 壬寅.
     + Yellow Path day (金匮).
     + Officer 除 Remove is a good officer.
@@ -2639,21 +2638,21 @@
     ! The Moon is in Magha, a fierce (Ugra) nakshatra, avoided for gentle and auspicious work.
     ! Tara Bala: Naidhana (destruction) from your birth star, the most difficult star; rest and avoid risks.
     ! Chandra Bala: weak Moon (4th from your Moon).
-2027-01-25 wd1: Fair score 19.8 (agree 2, against 3)
-  together: split -0.22, 2/5 agree [chinese -0.67, japanese 1.14, korean 0, thaiIndian -1.14, western 0]
-    work: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
-    money: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
-    love: split -0.28, 1/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
-    health: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: good 0.33, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian -1, western 0] firm: thai
-    study: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai, flyingstars
-  [bazi] Avoid -3.2 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
+2027-01-25 wd1: Fair score 9.7 (agree 2, against 3)
+  together: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1.14, korean 0, thaiIndian -1.14, western 0] firm: bazi, thai, flyingstars, flyingstars
+    work: avoid -0.44, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    money: avoid -0.44, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    love: avoid -0.39, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai
+    health: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    travel: mixed (was good) 0.22, 3/5 agree [chinese -0.33, japanese 2, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    study: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    home: avoid -0.61, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, flyingstars
+  [bazi] Avoid -99 best 21:00–23:00 (乙亥 hour: Yellow Path hour (玉堂), Water hour helps you); 03:00–05:00 (丙寅 hour: Yellow Path hour (司命), Wood hour helps you); 17:00–19:00 (癸酉 hour: Yellow Path hour (天德))
     + Day pillar 甲辰.
     + Lucky mansion 毕.
+    ! The day 甲辰 clashes your birth year 甲戌, stem and branch (天比地沖).
     ! The almanac allows only Road works today and nothing else (餘事勿取).
     ! Black Path day (白虎).
-    ! The day branch 辰 clashes your year branch 戌 (your animal).
   [thai] Avoid -99 best 09:00–10:30 (day watch 3, ruled by พฤหัสบดี Jupiter: your มนตรี planet, มหัทธโนฤกษ์)
     + Lucky lunar day: ดิถีอำมฤตโชค, ดิถีชัยโชค, ดิถีราชาโชค.
     + Monday is your เดช day (Power: authority, influence, reputation and winning), which serves this purpose.
@@ -2987,29 +2986,29 @@
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-18 Fair 19.8
-2027-01-25 Fair 19.8
-2027-01-01 Fair 10.1
 2027-01-09 Fair 10.1
+2027-01-01 Fair 9.9
 2027-01-04 Fair 9.9
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
+2027-01-25 Fair 9.7
 
 ==================== th, daytime only true ====================
 
-2027-01-01 wd5: Fair score 9.7 (agree 0, against 1)
-  together: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-    work: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, ninestar
-    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    travel: avoid -1, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
-    study: mixed 0, 5/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 0]
-    home: good 0.33, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-  [bazi] Avoid -5.5 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-01 wd5: Avoid score -0.7 (agree 0, against 1)
+  together: avoid -0.67, 1/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
+    work: avoid -1.33, 1/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi, flyingstars
+    money: avoid -1.33, 1/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi, flyingstars
+    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, bazi, ninestar
+    health: mixed 0.09, 4/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0.5, western 0] firm: bazi
+    travel: avoid -0.83, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 0] firm: bazi
+    study: avoid -0.67, 1/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
+    home: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
+  [bazi] Avoid -99 best 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง))) · 17:00–19:00 (ยาม 乙酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 庚辰
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
+    ! วันนี้ชงกับเสาปีเกิดของคุณ 甲戌 ทั้งก้านและกิ่ง (天剋地沖) เรื่องสำคัญให้เลือกวันอื่น
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
   [thai] Fair -0.5 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวจันทร์เป็นเจ้ายาม: ดาวเดชของคุณ)
     + ก่อน 20:19 น. ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
@@ -3055,7 +3054,7 @@
     travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
     study: good 0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
-  [bazi] Fair -1.7 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา))) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)))
+  [bazi] Fair -1.7 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 辛巳
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
@@ -3336,7 +3335,7 @@
     travel: good 0.28, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: vedic
     study: good 0.12, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -0.5, western -0.67] firm: vedic
     home: good 0.17, 2/5 agree [chinese 1.33, japanese -1, korean 0, thaiIndian 1, western -0.67]
-  [bazi] Good 4.3 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+  [bazi] Good 4.3
     + เสาวัน 丁亥
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
@@ -3468,7 +3467,7 @@
   together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
     work: veryGood 0.5, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -1, western 0.67] firm: thai, thai
     money: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    love: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
+    love: mixed -0.05, 2/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
     health: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67] firm: thai, thai
     travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0] firm: thai, thai
     study: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
@@ -3567,12 +3566,12 @@
     travel: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
     study: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
     home: avoid -1, 2/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
-  [bazi] Avoid -3.2 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว))) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)))
+  [bazi] Avoid -3.2 best 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
+    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด) เรื่องใหญ่เก็บไว้วันอื่น
     ! วันนี้ปฏิทินให้ทำเฉพาะสะเดาะเคราะห์และซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [thai] Fair 2.5 best 16:31–18:00 (ยามกลางวันที่ 8 ดาวพุธเป็นเจ้ายาม: ราชาฤกษ์)
     + ดิถีดี: ดิถีราชาโชค
     + ตั้งแต่ 16:31 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ) เหมาะกับเรื่องนี้
@@ -3660,7 +3659,7 @@
   together: veryGood 0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     work: mixed (was split) 0, 3/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 1] firm: bazi, thai, flyingstars
     money: mixed (was split) -0.17, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 1] firm: thai, flyingstars
-    love: veryGood 0.56, 2/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
+    love: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     health: mixed -0.17, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai
     travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     study: good 0.22, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
@@ -3758,12 +3757,12 @@
   together: split -0.08, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     work: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     money: good 0.28, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
-    love: split 0.05, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
+    love: split -0.08, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     health: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     travel: avoid -0.94, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
     study: avoid -0.41, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     home: good 0.37, 3/5 agree [chinese 1, japanese -1, korean 2, thaiIndian -1.5, western 1.33] firm: thai
-  [bazi] Fair 0.8 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
+  [bazi] Fair 0.8 best 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 丙申
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
@@ -4052,7 +4051,7 @@
     travel: good 0.44, 2/5 agree [chinese -0.67, japanese 1, korean 1, thaiIndian 0, western 0] firm: bazi
     study: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
     home: split -0.17, 2/5 agree [chinese 1, japanese -1, korean 0, thaiIndian -0.5, western 0]
-  [bazi] Good 6 best 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+  [bazi] Good 6 best 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 壬寅
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
     + เทพประจำวัน 除 (ขจัด) เป็นฝ่ายดี
@@ -4137,21 +4136,21 @@
     ! ดวงจันทร์อยู่นักษัตรมาฆะ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-25 wd1: Fair score 19.8 (agree 2, against 3)
-  together: split -0.22, 2/5 agree [chinese -0.67, japanese 1.14, korean 0, thaiIndian -1.14, western 0]
-    work: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
-    money: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
-    love: split -0.28, 1/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
-    health: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: good 0.33, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian -1, western 0] firm: thai
-    study: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai, flyingstars
-  [bazi] Avoid -3.2 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-25 wd1: Fair score 9.7 (agree 2, against 3)
+  together: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1.14, korean 0, thaiIndian -1.14, western 0] firm: bazi, thai, flyingstars, flyingstars
+    work: avoid -0.44, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    money: avoid -0.44, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    love: avoid -0.39, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai
+    health: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    travel: mixed (was good) 0.22, 3/5 agree [chinese -0.33, japanese 2, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    study: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    home: avoid -0.61, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, flyingstars
+  [bazi] Avoid -99 best 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
+    ! วันนี้ชงกับเสาปีเกิดของคุณ 甲戌 ทั้งก้านและกิ่ง (天比地沖) เรื่องสำคัญให้เลือกวันอื่น
     ! วันนี้ปฏิทินให้ทำเฉพาะซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณและมหัทธโนฤกษ์)
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ: อำนาจ บารมี ชื่อเสียง และการชนะคู่แข่ง) ช่วยเรื่องนี้ได้
@@ -4485,29 +4484,28 @@
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-18 Fair 19.8
-2027-01-25 Fair 19.8
 2027-01-09 Fair 10.1
 2027-01-04 Fair 9.9
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
-2027-01-01 Fair 9.7
+2027-01-25 Fair 9.7
 
 ==================== th, daytime only false ====================
 
-2027-01-01 wd5: Fair score 10.1 (agree 1, against 1)
-  together: mixed 0.09, 4/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    work: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    money: avoid -1, 1/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 0] firm: flyingstars
-    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, ninestar
-    health: good 0.25, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    travel: avoid -1, 1/5 agree [chinese 0, japanese 0, korean -1, thaiIndian 0, western 0]
-    study: veryGood 0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0.5, western 0]
-    home: good 0.33, 1/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 0]
-  [bazi] Avoid -5.5 best 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)))
+2027-01-01 wd5: Fair score 9.9 (agree 1, against 1)
+  together: mixed -0.09, 3/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0.5, western 0] firm: bazi
+    work: avoid -1.33, 1/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi, flyingstars
+    money: avoid -1.33, 1/5 agree [chinese -1.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi, flyingstars
+    love: avoid -0.56, 2/5 agree [chinese -0.67, japanese -2, korean 1, thaiIndian 0, western 0] firm: bazi, bazi, ninestar
+    health: mixed 0.09, 4/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0.5, western 0] firm: bazi
+    travel: avoid -0.83, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 0] firm: bazi
+    study: mixed -0.09, 3/5 agree [chinese -0.67, japanese 0, korean 0, thaiIndian 0.5, western 0] firm: bazi
+    home: mixed -0.33, 5/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 0] firm: bazi
+  [bazi] Avoid -99 best 03:00–05:00 (ยาม 戊寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 丁亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 15:00–17:00 (ยาม 甲申: ยามทางเหลือง (金匮 (หีบทอง)))
     + เสาวัน 庚辰
     + เทพประจำวัน 定 (มั่น) เป็นฝ่ายดี
+    ! วันนี้ชงกับเสาปีเกิดของคุณ 甲戌 ทั้งก้านและกิ่ง (天剋地沖) เรื่องสำคัญให้เลือกวันอื่น
     ! วันทางดำ (黑道) 天牢 (คุกสวรรค์)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
     ! ไม่ค่อยเข้ากับดวงคุณ: ก้านฟ้าธาตุทองให้โทษ, กิ่งดินธาตุดินให้โทษ และชงกับกิ่งปีของคุณ (六冲)
   [thai] Fair -0.5 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวจันทร์เป็นเจ้ายาม: ดาวเดชของคุณ)
     + ก่อน 20:19 น. ดวงจันทร์อยู่เทศาตรีฤกษ์ (ฤกษ์ของนักเดินทาง เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่)
@@ -4553,7 +4551,7 @@
     travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
     study: good 0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
-  [bazi] Fair -1.7 best 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (司命 (ผู้คุมชะตา))) · 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)))
+  [bazi] Fair -1.7 best 11:00–13:00 (ยาม 甲午: ยามทางเหลือง (青龙 (มังกรเขียว))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 辛巳
     + เทพประจำวัน 执 (ยึด) เป็นฝ่ายดี
     ! วันทางดำ (黑道) 玄武 (เต่าดำ)
@@ -4833,7 +4831,7 @@
     travel: good 0.28, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: vedic
     study: good 0.12, 2/5 agree [chinese 0.67, japanese 0, korean 1, thaiIndian -0.5, western -0.67] firm: vedic
     home: good 0.17, 2/5 agree [chinese 1.33, japanese -1, korean 0, thaiIndian 1, western -0.67]
-  [bazi] Good 4.3 best 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุน้ำช่วยคุณ) · 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)))
+  [bazi] Good 4.3 best 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุน้ำช่วยคุณ) · 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)) และยามธาตุน้ำช่วยคุณ)
     + เสาวัน 丁亥
     + วันทางเหลือง (黃道) 明堂 (หอสว่าง)
     + เทพประจำวัน 开 (เปิด) เป็นฝ่ายดี
@@ -4965,7 +4963,7 @@
   together: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
     work: veryGood 0.5, 3/5 agree [chinese 1.33, japanese 0, korean 1, thaiIndian -1, western 0.67] firm: thai, thai
     money: good 0.33, 2/5 agree [chinese 1.33, japanese 0, korean 0, thaiIndian -1, western 0.67] firm: thai, thai
-    love: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
+    love: mixed -0.05, 2/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai, thai
     health: good 0.42, 2/5 agree [chinese 0.33, japanese 0, korean 2, thaiIndian 0, western -0.67] firm: thai, thai
     travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0] firm: thai, thai
     study: veryGood 0.5, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0, western 0.67] firm: thai, thai
@@ -5064,12 +5062,12 @@
     travel: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
     study: avoid -0.78, 2/5 agree [chinese -0.67, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: ninestar
     home: avoid -1, 2/5 agree [chinese -1.33, japanese -2, korean 0, thaiIndian 0, western 0.33] firm: bazi, ninestar, flyingstars
-  [bazi] Avoid -3.2 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (青龙 (มังกรเขียว)))
+  [bazi] Avoid -3.2 best 03:00–05:00 (ยาม 壬寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 21:00–23:00 (ยาม 辛亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (明堂 (หอสว่าง)))
     + เสาวัน 壬辰
     + ดาวฤกษ์ประจำวัน 箕 เป็นดาวดี
+    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด) เรื่องใหญ่เก็บไว้วันอื่น
     ! วันนี้ปฏิทินให้ทำเฉพาะสะเดาะเคราะห์และซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [thai] Fair 2.5 best 16:31–18:00 (ยามกลางวันที่ 8 ดาวพุธเป็นเจ้ายาม: ราชาฤกษ์)
     + ดิถีดี: ดิถีราชาโชค
     + ตั้งแต่ 16:31 น. ดวงจันทร์อยู่ราชาฤกษ์ (ฤกษ์ของพระราชา เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ) เหมาะกับเรื่องนี้
@@ -5157,7 +5155,7 @@
   together: veryGood 0.5, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     work: mixed (was split) 0, 3/5 agree [chinese -1, japanese 0, korean 0, thaiIndian 0, western 1] firm: bazi, thai, flyingstars
     money: mixed (was split) -0.17, 2/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian 0, western 1] firm: thai, flyingstars
-    love: veryGood 0.56, 2/5 agree [chinese 0.67, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
+    love: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     health: mixed -0.17, 3/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai
     travel: good 0.44, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
     study: good 0.22, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian 0, western 1] firm: thai
@@ -5255,12 +5253,12 @@
   together: split -0.08, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     work: split 0.06, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     money: good 0.28, 2/5 agree [chinese 1, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
-    love: split 0.05, 2/5 agree [chinese 0.33, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
+    love: split -0.08, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 1.33] firm: thai
     health: avoid -1, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0] firm: thai
     travel: avoid -0.94, 2/5 agree [chinese -0.33, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai, ziwei
     study: avoid -0.41, 1/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1.5, western 0.67] firm: thai
     home: good 0.37, 3/5 agree [chinese 1, japanese -1, korean 2, thaiIndian -1.5, western 1.33] firm: thai
-  [bazi] Fair 0.8 best 23:00–24:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 壬辰: ยามทางเหลือง (金匮 (หีบทอง))) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+  [bazi] Fair 0.8 best 23:00–24:00 (ยาม 庚子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 癸巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์))) · 13:00–15:00 (ยาม 乙未: ยามทางเหลือง (玉堂 (หอหยก)))
     + เสาวัน 丙申
     + วันทางเหลือง (黃道) 司命 (ผู้คุมชะตา)
     + เทพประจำวัน 危 (ภัย) เป็นฝ่ายดี
@@ -5549,7 +5547,7 @@
     travel: good 0.44, 2/5 agree [chinese -0.67, japanese 1, korean 1, thaiIndian 0, western 0] firm: bazi
     study: veryGood 0.61, 3/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian 0.5, western 0]
     home: split -0.17, 2/5 agree [chinese 1, japanese -1, korean 0, thaiIndian -0.5, western 0]
-  [bazi] Good 6 best 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุน้ำช่วยคุณ) · 07:00–09:00 (ยาม 甲辰: ยามทางเหลือง (金匮 (หีบทอง)))
+  [bazi] Good 6 best 23:00–24:00 (ยาม 壬子: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุน้ำช่วยคุณ) · 00:00–01:00 (ยาม 庚子: ยามทางเหลือง (青龙 (มังกรเขียว)) และยามธาตุน้ำช่วยคุณ) · 09:00–11:00 (ยาม 乙巳: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 壬寅
     + วันทางเหลือง (黃道) 金匮 (หีบทอง)
     + เทพประจำวัน 除 (ขจัด) เป็นฝ่ายดี
@@ -5634,21 +5632,21 @@
     ! ดวงจันทร์อยู่นักษัตรมาฆะ กลุ่มดุร้าย (อุคระ) ตำราให้เลี่ยงงานมงคล
     ! ตาราพละ: ไนธนะ (การสิ้นสุด) นับจากนักษัตรเกิดของคุณ ต้องระวังที่สุด ควรพักและเลี่ยงเรื่องเสี่ยง
     ! จันทรพละ: ดวงจันทร์อ่อนกำลัง (ราศีที่ 4 จากดวงจันทร์กำเนิดของคุณ)
-2027-01-25 wd1: Fair score 19.8 (agree 2, against 3)
-  together: split -0.22, 2/5 agree [chinese -0.67, japanese 1.14, korean 0, thaiIndian -1.14, western 0]
-    work: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
-    money: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai, flyingstars
-    love: split -0.28, 1/5 agree [chinese -0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
-    health: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
-    travel: good 0.33, 1/5 agree [chinese 0, japanese 2, korean 0, thaiIndian -1, western 0] firm: thai
-    study: split -0.22, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1, western 0] firm: thai
-    home: avoid -0.5, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai, flyingstars
-  [bazi] Avoid -3.2 best 21:00–23:00 (ยาม 乙亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
+2027-01-25 wd1: Fair score 9.7 (agree 2, against 3)
+  together: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1.14, korean 0, thaiIndian -1.14, western 0] firm: bazi, thai, flyingstars, flyingstars
+    work: avoid -0.44, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    money: avoid -0.44, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai, flyingstars
+    love: avoid -0.39, 2/5 agree [chinese -0.67, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai
+    health: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    travel: mixed (was good) 0.22, 3/5 agree [chinese -0.33, japanese 2, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    study: mixed (was split) -0.33, 2/5 agree [chinese -1, japanese 1, korean 0, thaiIndian -1, western 0] firm: bazi, thai
+    home: avoid -0.61, 2/5 agree [chinese -1.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: bazi, thai, flyingstars
+  [bazi] Avoid -99 best 21:00–23:00 (ยาม 乙亥: ยามทางเหลือง (玉堂 (หอหยก)) และยามธาตุน้ำช่วยคุณ) · 03:00–05:00 (ยาม 丙寅: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุไม้ช่วยคุณ) · 17:00–19:00 (ยาม 癸酉: ยามทางเหลือง (天德 (คุณธรรมสวรรค์)))
     + เสาวัน 甲辰
     + ดาวฤกษ์ประจำวัน 毕 เป็นดาวดี
+    ! วันนี้ชงกับเสาปีเกิดของคุณ 甲戌 ทั้งก้านและกิ่ง (天比地沖) เรื่องสำคัญให้เลือกวันอื่น
     ! วันนี้ปฏิทินให้ทำเฉพาะซ่อมถนน นอกนั้นไม่ควรทำ (餘事勿取)
     ! วันทางดำ (黑道) 白虎 (เสือขาว)
-    ! กิ่งดินของวันชงกับกิ่งปีของคุณ 戌 (นักษัตรปีเกิด)
   [thai] Avoid -99 best 09:00–10:30 (ยามกลางวันที่ 3 ดาวพฤหัสบดีเป็นเจ้ายาม: ดาวมนตรีของคุณและมหัทธโนฤกษ์)
     + ดิถีดี: ดิถีอำมฤตโชค ดิถีชัยโชค และดิถีราชาโชค
     + วันจันทร์เป็นวันเดชของคุณ (อำนาจ: อำนาจ บารมี ชื่อเสียง และการชนะคู่แข่ง) ช่วยเรื่องนี้ได้
@@ -5982,9 +5980,9 @@
 2027-01-17 Fair 19.9
 2027-01-30 Fair 19.9
 2027-01-18 Fair 19.8
-2027-01-25 Fair 19.8
-2027-01-01 Fair 10.1
 2027-01-09 Fair 10.1
+2027-01-01 Fair 9.9
 2027-01-04 Fair 9.9
 2027-01-22 Fair 9.9
 2027-01-05 Fair 9.8
+2027-01-25 Fair 9.7

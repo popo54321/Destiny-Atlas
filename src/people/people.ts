@@ -1,7 +1,7 @@
 // Saved people: birth details for one or more people, kept in this browser and
 // downloadable as a file. Every reading system works from the active person.
 import { normaliseGender } from '../chart/engine/chart.ts'
-import { DEFAULT_FORM, type FormState } from '../chart/formState.ts'
+import { DEFAULT_FORM, guessedTime, type FormState } from '../chart/formState.ts'
 import { tr, type Lang } from '../i18n/lang.ts'
 import { download } from '../core/text/index.ts'
 import { todayIso } from '../core/time/index.ts'
@@ -118,6 +118,25 @@ export function confirmPerson(id: string): void {
 export function chooseChart(id: string, pick: FormState['borderPick'] | null): void {
   const s = load()
   save({ ...s, people: s.people.map((p) => (p.id === id ? { ...p, form: { ...p.form, borderPick: pick ?? undefined }, updated: now() } : p)) })
+}
+
+/** Keeps an hour as the person's guess, for someone whose birth time is unknown (J82). A locked person stays as they are. */
+export function guessTime(id: string, time: string): void {
+  const s = load()
+  save({ ...s, people: s.people.map((p) => (p.id === id && !p.locked && p.form.timeUnknown ? { ...p, form: { ...p.form, time, timeUnknown: false, timeGuess: { time, ...(p.dateOnly ? { dateOnly: true } : {}) } }, dateOnly: undefined, updated: now() } : p)) })
+}
+
+/** What becomes of the guess: the time is right after all, or it is unknown again. */
+export function settleGuess(id: string, right: boolean): void {
+  const s = load()
+  save({
+    ...s,
+    people: s.people.map((p) => {
+      if (p.id !== id || p.locked || !guessedTime(p.form)) return p
+      const { timeGuess, ...form } = p.form
+      return right ? { ...p, form, updated: now() } : { ...p, form: { ...form, time: '', timeUnknown: true }, dateOnly: timeGuess?.dateOnly, updated: now() }
+    }),
+  })
 }
 
 export function updatePerson(id: string, form: FormState): void {

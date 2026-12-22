@@ -21,7 +21,7 @@ export function plainProblems(r: Reading, banned: string[] = [], lang: 'en' | 't
     }
     if (!s.plainTitle) out.push(`${s.id}: no plainTitle`)
     if (s.plain.length > 3) out.push(`${s.id}: more than three plain paragraphs`)
-    const texts = [r.plainHeadline ?? '', s.plainTitle ?? '', ...s.plain]
+    const texts = [r.plainHeadline ?? '', s.plainTitle ?? '', ...s.plain, ...(s.rows ?? []).flatMap((x) => [x.head, x.text])]
     for (const t of texts) {
       if (/undefined|NaN/.test(t)) out.push(`${s.id}: broken text in "${t}"`)
       if (foreign.test(t)) out.push(`${s.id}: foreign script in "${t}"`)

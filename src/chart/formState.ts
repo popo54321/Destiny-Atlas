@@ -18,7 +18,12 @@ export interface FormState {
   thaiYearChecked?: boolean
   /** Which of two charts the person chose for a birth on a border, and the birth it was chosen for (`bornAt`). A choice for another birth is not read. */
   borderPick?: BorderPick & { at: string }
+  /** The time is the person's guess (J82), and holds as one while `time` is still this. `dateOnly` is put back when the guess is taken back. */
+  timeGuess?: { time: string; dateOnly?: boolean }
 }
+
+/** The birth time, when it is only a guess. */
+export const guessedTime = (f: FormState): string | null => (!f.timeUnknown && f.timeGuess && f.timeGuess.time === f.time ? f.time : null)
 
 export const DEFAULT_FORM: FormState = {
   name: '',

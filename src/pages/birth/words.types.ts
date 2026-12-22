@@ -37,6 +37,8 @@ export interface BirthWords {
     listsIntro: string
     thaiList: string
     chineseList: string
+    /** The full clash graded by birth year, as Chinese almanac books do (J82). */
+    grades: (o: { animal: string; strongest: string[]; next: string[]; rest: string[] }) => string
     you: string
     onlyThai: (names: string) => string
     onlyChinese: (names: string) => string

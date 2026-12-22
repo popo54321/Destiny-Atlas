@@ -129,7 +129,7 @@ describe("Po's saju", () => {
   })
   it('writes a full reading and copy text', () => {
     const r = sajuReading(c, today)
-    expect(r.sections.map((s) => s.id)).toEqual(['birthday', 'shinsal', 'year', 'nextyear', 'years', 'daeun', 'love', 'work', 'money', 'health', 'character', 'relations', 'advice', 'pillars', 'balance', 'yongsin'])
+    expect(r.sections.map((s) => s.id)).toEqual(['birthday', 'shinsal', 'year', 'nextyear', 'when', 'years', 'daeun', 'love', 'work', 'money', 'health', 'character', 'relations', 'advice', 'pillars', 'balance', 'yongsin'])
     const all = JSON.stringify(r)
     expect(all).not.toMatch(/undefined|NaN|\[object/)
     expect(all).not.toMatch(/for women/)

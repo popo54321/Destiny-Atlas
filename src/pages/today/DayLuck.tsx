@@ -6,6 +6,9 @@ import { thaiList } from '../../i18n/thai.ts'
 import { getLang, type Tr } from '../../i18n/lang.ts'
 import { dayLuck, luckyArts } from '../../lucky/forPerson.ts'
 import { LuckList } from '../../lucky/LuckView.tsx'
+import { tableCard } from '../../lucky/tableCard.ts'
+import { LUCK_VIEW_WORDS } from '../../lucky/viewWords.ts'
+import { SharePicture } from '../../shared/picture/SharePicture.tsx'
 import { artName } from './dayParts.ts'
 import { AskAi } from '../../shared/askai/AskAi.tsx'
 import { TODAY_PAGE_WORDS as W } from './words.ts'
@@ -16,6 +19,7 @@ import { pick as pickWords } from '../../i18n/lang.ts'
 export default function DayLuck({ pick, person, whoName, date, weekday, arts, today }: { pick: (today: Tr, other: Tr) => string; person: GdPerson | null; whoName: string | undefined; date: YMD; weekday: number; arts: readonly ArtId[]; today: boolean }) {
   const colourArts = luckyArts(arts)
   const luck = dayLuck(date, weekday, person, arts)
+  const table = luck.find((l) => l.table)?.table
   const listed = (ids: readonly ArtId[]) => (getLang() === 'th' ? thaiList(ids.map((a) => artName(a))) : ids.map((a) => artName(a)).join(', '))
   return (
     <details className="today-luck" data-ask>
@@ -36,6 +40,7 @@ export default function DayLuck({ pick, person, whoName, date, weekday, arts, to
             )}
       </p>}
       {luck.length > 0 && <LuckList list={today ? luck : thatDay(luck)} />}
+      {table && <SharePicture name="holy-moo-colours" label={pickWords(LUCK_VIEW_WORDS).share} card={() => tableCard(table.rows, date, getLang())} />}
       <div className="ask-row">
         {colourArts.length > 0 && person && (
           <a className="small" href="#read" data-no-ask>

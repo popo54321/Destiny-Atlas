@@ -4,6 +4,7 @@ import { type Lang, pick } from '../../i18n/lang.ts'
 import { todayIso } from '../../calendar/monthShift.ts'
 import { thatDay } from '../../i18n/thatDay.ts'
 import AlmanacDetails from './AlmanacDetails.tsx'
+import ClashLine from '../../calendar/ClashLine.tsx'
 import { artInGroup, gradeWord } from './choices.ts'
 import { DayNotes } from './DayNotes.tsx'
 import HoursFold from './HoursFold.tsx'
@@ -68,6 +69,7 @@ export default function ArtBlock({ a: day, iso, showName, waking, lang, notes = 
       {!!a.slots?.length && <HoursFold slots={a.slots} note={a.slotsNote} waking={waking} lang={lang} />}
       {al && (
         <>
+          <ClashLine iso={iso} lang={lang} />
           <button className="link-btn small" aria-expanded={open} onClick={() => setOpen(!open)}>
             {open
               ? pick(W, lang).hideTheAlmanacDetails

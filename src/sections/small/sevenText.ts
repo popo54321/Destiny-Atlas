@@ -43,7 +43,66 @@ export const PLACES: Record<'day' | 'month' | 'year', readonly SevenPlace[]> = {
   ],
 }
 
+/** The places of rows 8 and 9 (ROADMAP J79). Their old lines on theft and wickedness are not repeated. */
+const q = (term: string, en: string, th: string) => ({ term, area: { en, th } })
+export const LATE_PLACES: Record<'eight' | 'nine', readonly { term: string; area: Both }[]> = {
+  eight: [
+    q('อาตมะ', 'yourself', 'ตัวเอง'),
+    q('ทาสา', 'people who depend on you', 'คนที่ต้องดูแล'),
+    q('สิทธิโชค', 'luck', 'โชค'),
+    q('โภคทรัพย์', 'property', 'บ้าน ที่ดิน ทรัพย์สิน'),
+    q('มหาโจร', 'sudden loss: look after your things', 'ของหายกะทันหัน เก็บของมีค่าให้ดี'),
+    q('อุบาทว์', 'muddle: go slowly', 'เรื่องวุ่นๆ ค่อยๆ ทำ'),
+    q('อุปถัมภ์', 'people who back you', 'คนที่คอยสนับสนุน'),
+  ],
+  nine: [
+    q('อัตตะ', 'yourself', 'ตัวเอง'),
+    q('สักกะ', 'friends', 'เพื่อน'),
+    q('ญาติ', 'family', 'ญาติพี่น้อง'),
+    q('ธนัง', 'money', 'เงิน'),
+    q('เคหัง', 'home', 'บ้าน'),
+    q('นาวัง', 'moving and travel', 'การย้ายที่และเดินทาง'),
+    q('ภริยัง', 'your partner', 'แฟนหรือคู่ชีวิต'),
+  ],
+}
+
+/**
+ * What a total in row 4 says, 3 to 21 (S17 and S6 in docs/world-2026/core/thai.md). A bigger one isn't
+ * better. The hard ones speak of courts, accidents and loss in the old lists; here they say one thing.
+ */
+export interface SumText {
+  term: string
+  says: Both
+  care?: boolean
+}
+const sum = (term: string, en: string, th: string): SumText => ({ term, says: { en, th } })
+const calm = (term: string): SumText => ({ term, says: { en: 'Be patient here.', th: 'ต้องใจเย็น' }, care: true })
+export const SUMS: Record<number, SumText> = {
+  3: calm('พระอังคารเล็ก'),
+  4: sum('พระพุธเล็ก', 'News, papers and talk.', 'ข่าวสาร เอกสาร และการพูดคุย'),
+  5: sum('พระพฤหัสบดีเล็ก', 'Study and doing good.', 'การเรียนและทำบุญ'),
+  6: sum('กำลังพระอาทิตย์', 'A good name.', 'ชื่อเสียงและเกียรติ'),
+  7: calm('พระเสาร์เล็ก'),
+  8: calm('กำลังพระอังคาร'),
+  9: sum('พระเกตุ', 'Quiet thought and intuition.', 'สมาธิและลางสังหรณ์'),
+  10: calm('กำลังพระเสาร์'),
+  11: sum('ราชาโชค', 'Good things come easily, and often twice.', 'ได้อะไรมาง่าย และมักได้ซ้ำ'),
+  12: calm('กำลังพระราหู'),
+  13: sum('มหาอุจจ์', 'A firm place at work.', 'หน้าที่การงานมั่นคง'),
+  14: sum('จักรพรรดิ', 'You succeed by your own effort.', 'สำเร็จได้ด้วยแรงของตัวเอง'),
+  15: sum('กำลังพระจันทร์', 'Charm, looking after people and travel.', 'เสน่ห์ งานบริการ และการเดินทาง'),
+  16: sum('โสฬส', 'Things come without much effort.', 'ได้มาโดยไม่ต้องลงแรงมาก'),
+  17: sum('กำลังพระพุธ', 'Buying, selling and talking with people.', 'ค้าขายและเจรจา'),
+  18: sum('มหาจักรพรรดิ', 'It takes a hard push, and then you get there.', 'ต้องสู้เหนื่อยหน่อยถึงจะได้'),
+  19: sum('กำลังพระพฤหัสบดี', 'Study, fairness and long projects.', 'การเรียน ความยุติธรรม และงานระยะยาว'),
+  20: calm('พระเสาร์กำลังสอง'),
+  21: sum('กำลังพระศุกร์', 'Money, art and beautiful things.', 'การเงิน ศิลปะ และของสวยงาม'),
+}
+
 export const SEVEN_SOURCES: readonly Source[] = [
   { title: 'เลข 7 ตัว (จากหนังสือ กร๊าฟชีวิตและหมอดูเลข 7 ตัว)', by: 'seehorasat', year: 2009, url: 'http://seehorasat.blogspot.com/2009/06/7.html' },
   { title: 'เลข 7 ตัว ทักษา และกาลโยค', by: 'หมอชิต บางบำหรุ, horawej.com', url: 'https://www.horawej.com/_m/article/content/content.php?aid=538960899' },
+  { title: 'เลข 7 ตัว 9 ฐาน', by: 'hora.in.th', url: 'https://www.hora.in.th/lek-chet-tua' },
+  { title: 'เลข 7 ตัว 9 ฐาน', by: 'ชายเทวดา, 7dara', year: 2010, url: 'http://7dara.blogspot.com/2010/08/7-9.html' },
+  { title: 'ความหมายภพทั้งหมด 35 ภพ', by: 'ชายเทวดา, 7dara', year: 2010, url: 'http://7dara.blogspot.com/2010/08/35.html' },
 ]

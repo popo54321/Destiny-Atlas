@@ -56,6 +56,15 @@ describe('the seven numbers', () => {
     expect(text).toContain('What to take care over')
     expect(box.querySelector('.read-maya')).toBeNull()
   })
+  it('holds the nine rows, and a picture without the name or birthday (J79)', async () => {
+    show('culture:thai')
+    await open('read-seven')
+    await open('read-seven .small-art > .fold')
+    expect([...box.querySelectorAll('.nine-rows tr')].map((r) => r.querySelectorAll('td').length)).toEqual(Array(9).fill(7))
+    act(() => [...box.querySelectorAll('button')].find((b) => b.textContent!.includes('Share the nine rows'))!.click())
+    const boxes = [...document.querySelectorAll<HTMLInputElement>('.pic-choices input')]
+    expect(boxes.map((b) => b.checked)).toEqual([false, false])
+  })
   it('stays away from a choice without Thai', () => {
     show('culture:chinese')
     expect(box.querySelector('.read-seven')).toBeNull()

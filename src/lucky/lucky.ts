@@ -11,6 +11,22 @@ import type { ArtId } from '../arts/ids.ts'
 export interface Swatch {
   hex: string
   name: Tr
+  /** Other colours that count as this one ("gold" beside orange), for a reader who has seen them on another list. */
+  shades?: Tr
+}
+
+/** One line of the table everyone shares: the day's colour, and the person's own beside it (ROADMAP J79). */
+export interface TableRow {
+  /** Two or three words: "Work". */
+  occasion: Tr
+  day: Swatch
+  mine?: Swatch
+  /** The day's colour is one this person avoids. */
+  skipDay?: boolean
+  /** The person's colour is one everybody avoids that day. */
+  skipMine?: boolean
+  /** The line of colours to avoid. */
+  avoid?: boolean
 }
 
 export interface LuckRow {
@@ -37,6 +53,8 @@ export interface ArtLuck {
   /** What the colours rest on, in one sentence. */
   basis: Tr
   rows: LuckRow[]
+  /** The day's colours as people pass them round, and the person's beside them. The card shows it when somebody is chosen. */
+  table?: { rows: TableRow[]; /** The colour that is lucky for the day but not for this person, or why the two columns are the same. */ says?: Tr }
   note?: Tr
 }
 

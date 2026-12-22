@@ -8,10 +8,8 @@ import {
   MIN_YEAR,
   type CalendarDay,
   type NatalChart,
-  TEN_GOD_EN,
   getCalendar,
   getSolarTerms,
-  hourPillars,
   interact,
   parseChart,
   pillarText,
@@ -22,26 +20,17 @@ import {
 } from '../../core/almanac/index.ts'
 import { atDefaults, defaultSettings, resetCalendar, resetLoses, type Settings } from './calendarSettings.ts'
 import { analyseMyChart, myChartText, useMyChart } from './myChart.ts'
-import { meetPillar, type Verdict } from './flow.ts'
-import type { PillarKey, SimplePillar } from './pillars.ts'
-import type { StrengthResult } from './strength.ts'
-import { activityWord, almanacFor, directionWord, OFFICER_TH } from '../../core/almanac/almanac.ts'
+import type { Verdict } from './flow.ts'
+import { personDay, type Personal } from './dayPage.ts'
+import { DayDetail } from './DayPage.tsx'
 import { tr, useLang, type Lang, pick } from '../../i18n/lang.ts'
-import { thaiList } from '../../i18n/thai.ts'
-import { TEN_GOD as TEN_GOD_TH, TH as BAZI_TH } from './words.th.ts'
-import type { Relation } from '../../core/ganzhi/index.ts'
+import { TH as BAZI_TH } from './words.th.ts'
 import { MONTHS_SHORT_TH, MONTHS_TH, SOLAR_TERM_TH, WEEKDAY_TH } from '../../calendar/words.th.ts'
 import { copyText, download } from '../../core/text/index.ts'
 import { KEYS, readJson, writeJson } from '../../core/store/index.ts'
-import { CAL_WORDS, CN_DAY, SHA_DIRECTION, officerTone, officerWord } from '../../calendar/plainDay.ts'
-import Tech from '../../calendar/Tech.tsx'
-import { PLAIN_LUCK, plainFacts } from './plainLuck.ts'
-import { PLAIN_CHART } from './plainChart.ts'
-import { BAZI_WORDS } from './words.ts'
+import { CAL_WORDS, officerTone, officerWord } from '../../calendar/plainDay.ts'
+import { PLAIN_LUCK } from './plainLuck.ts'
 import { chineseDay, chineseMonth } from '../../core/lunisolar/chineseDate.ts'
-import { godUse } from '../../calendar/gooddays/hourUse.ts'
-import { OFFICERS } from '../saju/almanac.ts'
-import { OFFICER_TH as OFFICER_TH_KO } from '../saju/almanac.th.ts'
 import type { CalendarDayHook } from '../types.ts'
 import { BAZI_CALENDAR_WORDS as W } from './calendarWords.ts'
 import { BAZI_VIEW_WORDS } from './viewWords.ts'
@@ -65,38 +54,11 @@ function parseChartText(text: string, lang: Lang): { chart?: NatalChart; error?:
   }
 }
 
-/** The Thai wording of a relation between the day and a natal pillar. */
-const relTh = (r: Relation) =>
-  BAZI_TH.relDetail({
-    kind: r.type,
-    chars: r.chars ?? '',
-    element: r.type === 'punishment' ? undefined : r.note,
-    sub: r.type === 'punishment' ? r.note : undefined,
-    outside: true,
-    detail: r.detail,
-  })
-const pillarsTh = (ks: string[]) => thaiList(ks.map((k) => `เสา${BAZI_TH.pillarCap[k as keyof typeof BAZI_TH.pillarCap]}`))
-
-/** Why a day suits the person or not, in Thai, from the same facts as the English notes in shared/flow. */
-function flowNotesTh(f: ReturnType<typeof meetPillar>, strength: StrengthResult): string[] {
-  const out: string[] = []
-  const weigh = (el: typeof f.stemElement, what: string) => {
-    if (strength.favourable.includes(el)) out.push(`${what}ธาตุ${BAZI_TH.element[el]}เป็นคุณ`)
-    else if (strength.unfavourable.includes(el)) out.push(`${what}ธาตุ${BAZI_TH.element[el]}เป็นโทษ`)
-  }
-  weigh(f.stemElement, 'ก้านฟ้า')
-  weigh(f.branchElement, 'กิ่งดิน')
-  for (const r of f.relations) if (r.type === 'clash') out.push(`ชงกิ่งดินของ${pillarsTh(r.with)}ของคุณ (${relTh(r)})`)
-  return out
-}
-
 const el = (s: Stem) => `el-${stemElement(s).toLowerCase()}`
-
-type Personal = { pillars: SimplePillar[]; strength: StrengthResult }
 
 function DayCell({ d, chart, personal, selected, onSelect, lang, mark }: { d: CalendarDay; chart?: NatalChart; personal?: Personal; selected: boolean; onSelect: () => void; lang: Lang; mark?: string }) {
   const i = chart ? interact(d.day, chart) : undefined
-  const v: Verdict | undefined = personal ? meetPillar(d.day.stem, d.day.branch, personal.pillars, personal.strength).verdict : undefined
+  const v: Verdict | undefined = personal ? personDay(d.day, personal).verdict : undefined
   const tension = i?.relations.some((r) => r.tone === 'tension')
   const harmony = i?.relations.some((r) => r.tone === 'harmony')
   const tone = officerTone(d.officer)
@@ -123,117 +85,6 @@ function DayCell({ d, chart, personal, selected, onSelect, lang, mark }: { d: Ca
         {lunar} <span className={el(d.day.stem)}>{pillarText(d.day)}</span>
       </span>
     </button>
-  )
-}
-
-const OFFICER_ORDER = '建除满平定执破危成收开闭'
-
-export function DayDetail({ d, chart, personal, lang }: { d: CalendarDay; chart?: NatalChart; personal?: Personal; lang: Lang }) {
-  const i = chart ? interact(d.day, chart) : undefined
-  const [y, m, dd] = d.date.split('-').map(Number)
-  const a = almanacFor(y, m, dd)
-  const f = personal ? meetPillar(d.day.stem, d.day.branch, personal.pillars, personal.strength) : undefined
-  const th = lang === 'th'
-  const w = CN_DAY[lang]
-  const join = (xs: string[]) => (th ? thaiList(xs) : xs.join(', '))
-  const acts = (xs: string[]) => (xs.length ? join(xs.map((x) => activityWord(x, lang))) : w.none)
-  const dir = (en: string) => (th ? directionWord(en, 'th') : en.toLowerCase())
-  const area = (ks: string[]) => join(ks.map((k) => PLAIN_LUCK[lang].area[k as PillarKey]))
-  const ko = OFFICERS[OFFICER_ORDER.indexOf(d.officer)]
-  const officer = ko && (th ? { g: OFFICER_TH_KO[ko.ko].goodFor, a: OFFICER_TH_KO[ko.ko].avoid } : { g: ko.goodFor, a: ko.avoid })
-  const sha = SHA_DIRECTION[a.shaDirection]
-  const animal = BAZI_WORDS[lang].animal[a.clashBranch] ?? a.clashBranch
-  const pf = f && personal ? plainFacts(f, personal.strength) : undefined
-  return (
-    <section className="detail">
-      <h3>
-        {d.date} ({th ? (WEEKDAY_TH[d.weekday] ?? d.weekday) : d.weekday})
-      </h3>
-      <p>
-        <b className={a.yellowPath ? 'good-word' : 'bad-word'}>{w.path(a.yellowPath)}</b> {officer && w.officerLine(officer.g, officer.a)}
-      </p>
-      <p>
-        <b>{w.goodFor}</b> {acts(a.yi)}
-      </p>
-      <p>
-        <b>{w.avoid}</b> {acts(a.ji)}
-      </p>
-      <p>
-        {w.clashWho(animal)} {w.directions({ joy: dir(a.directions.joy), wealth: dir(a.directions.wealth), nobleman: dir(a.directions.nobleman) })}
-        {sha && <> {w.badDirection(dir(sha))}</>}
-      </p>
-      {f && pf && (
-        <p className={`personal v-${f.verdict}`}>
-          <b>{w.you[f.verdict]}</b> {w.theme(BAZI_WORDS[lang].rolePlain[f.stemTenGod].theme, pf.stemTone)} {PLAIN_LUCK[lang].events(pf)}
-        </p>
-      )}
-      {d.day.branch === d.month.branch && d.month.branch === d.year.branch && <p>{pick(W, lang).sameAnimal(BAZI_WORDS[lang].animal[d.day.branch])}</p>}
-      {d.terms.map((t) => (
-        <p key={t.zh}>
-          {w.season(th ? (SOLAR_TERM_TH[t.zh] ?? t.en) : t.en, t.time, t.kind === 'jie')} <span className="cal-term">{t.zh}</span>
-        </p>
-      ))}
-      {i && (
-        <>
-          <h4>{w.meets}</h4>
-          {i.relations.length ? (
-            <ul>
-              {i.relations.map((r, k) => (
-                <li key={k} className={r.tone}>
-                  {w.rel[r.tone](area(r.with))} <span className="cal-term">{r.zh} · {th ? relTh(r) : r.detail}</span>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p>{w.noRel}</p>
-          )}
-        </>
-      )}
-      <h4>{w.hours}</h4>
-      <p className="small muted">{w.hoursHelp}</p>
-      <div className="hours">
-        {hourPillars(d.day.stem, 'next-day').map((h) => {
-          // From 23:00 the hour is already the next day's, with that day's luck.
-          const ah = h.nextDay ? a.lateHour : a.hours.find((x) => x.branch === h.pillar.branch)
-          const use = ah && godUse(ah.god)
-          return (
-            <span key={h.range} title={use ? tr(use, lang) : undefined}>
-              {h.range} <b className={ah?.lucky ? 'lucky' : 'muted'}>{ah?.lucky ? w.goodHour : w.weakHour}</b> <small className="cal-term">{pillarText(h.pillar)} {ah?.lucky ? '黃道' : '黑道'}</small>
-              {h.nextDay && <small>{w.nextDay}</small>}
-            </span>
-          )
-        })}
-      </div>
-      <Tech art={w.art}>
-        <p>
-          {w.tech.pillars}: {th ? 'ปี' : 'year'} {pillarText(d.year)} · {th ? 'เดือน' : 'month'} {pillarText(d.month)}
-          {d.monthChange && (
-            <> → {pillarText(d.monthChange.month)} {th ? 'ตั้งแต่' : 'from'} {d.monthChange.at}{pillarText(d.monthChange.year) !== pillarText(d.year) && <> ({th ? 'ปี' : 'year'} → {pillarText(d.monthChange.year)})</>}</>
-          )}{' '}
-          · {th ? 'วัน' : 'day'} <span className={el(d.day.stem)}>{pillarText(d.day)}</span>
-        </p>
-        <p>
-          {w.tech.lunar}: {d.lunar.leap ? '闰' : ''}{d.lunar.month}月{d.lunar.day} · {w.tech.officer}: {d.officer} {th ? (OFFICER_TH[d.officer] ?? '') : a.officerEn} · {w.tech.clash}: {d.clash}
-        </p>
-        <p>
-          {w.tech.naYin}: {d.naYin} ({PLAIN_CHART[lang].naYin[d.naYin] ?? d.naYin}) · {w.tech.god}: {a.god} ({a.yellowPath ? '黃道' : '黑道'}) · {w.tech.mansion(a.mansionLucky)}: {a.mansion} · 煞 {a.shaDirection}
-        </p>
-        <p>{w.tech.spirits(a.goodSpirits.join(' '), a.badSpirits.join(' '))}</p>
-        <p>
-          {w.tech.pengZu}: {a.pengZu.join(' ')}
-        </p>
-        <p>
-          {w.tech.lists}: {a.yi.join(' ')} / {a.ji.join(' ')}
-        </p>
-        {i && (
-          <p>
-            {w.tech.tenGods} ({th ? 'ธาตุประจำตัว' : 'Day Master'} {i.dayMaster}): {i.stemTenGod} {th ? TEN_GOD_TH[i.stemTenGod] : TEN_GOD_EN[i.stemTenGod]} · {th ? 'ก้านแฝง' : 'hidden'}{' '}
-            {join(i.branchTenGods.map((b) => `${b.stem} ${b.tenGod} ${th ? TEN_GOD_TH[b.tenGod] : TEN_GOD_EN[b.tenGod]}`))}
-          </p>
-        )}
-        {f && personal && <p>{th ? flowNotesTh(f, personal.strength).join(' ') : `${f.notes.join('; ')}.`}</p>}
-      </Tech>
-    </section>
   )
 }
 
@@ -375,7 +226,7 @@ export function CalendarView({ day: hook }: { day?: CalendarDayHook }) {
           <DayCell key={d.date} d={d} chart={chart} personal={personal} selected={d.date === selected} onSelect={() => { setSelected(d.date); hook?.onPick(d.date); }} lang={lang} mark={hook?.mark?.(d.date)} />
         ))}
       </div>
-      {sel && <DayDetail d={sel} chart={chart} personal={personal} lang={lang} />}
+      {sel && <DayDetail d={sel} chart={chart} personal={personal} lang={lang} utcOffset={s.utcOffset} />}
       {sel && hook?.panel(sel.date)}
 
       <div className="export">

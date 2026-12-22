@@ -10,6 +10,11 @@ const EN: DateOnlyWords = {
   add: 'Add time, place and sex',
   uses: 'The time gives the rising sign and the best hours that suit you. The place sets the clock right. The sex counts in a few arts, such as Chinese ten-year periods.',
   right: 'Bangkok and male are right, and I don’t know the time',
+  guessShort: (time) => `With a guessed birth time: ${time}`,
+  guess: (time) => `Your birth time is a guess (around ${time}). Anything that depends on the hour is only as sure as that guess.`,
+  guessAssumed: 'The app still uses Bangkok and male.',
+  guessBack: 'Take the guess back',
+  guessRight: 'The time is right',
 }
 
 export const DATE_ONLY_WORDS = { en: EN, th: TH }

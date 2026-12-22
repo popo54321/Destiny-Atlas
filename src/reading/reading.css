@@ -34,3 +34,9 @@
 /* The heading between a reading and the chart it comes from (ROADMAP J47). */
 .reading-chart-head { margin: 1.6rem 0 0.6rem; scroll-margin-top: 4.5rem; }
 .reading-chart-head h3, .reading-chart-head p { margin: 0 0 0.2rem; }
+
+/* A short list in a part's everyday words: each line under a heading of its own. */
+.plain-rows { margin: 0.6rem 0; }
+.plain-rows > div { padding: 0.5rem 0; border-top: 1px solid var(--border); }
+.plain-rows dt { font-weight: 600; }
+.plain-rows dd { margin: 0.1rem 0 0; line-height: 1.6; }

@@ -461,8 +461,8 @@ arts:
         "rating": "fair",
         "to": 540,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -1952,6 +1952,10 @@ colours:
       "en": "A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
       "th": "วันนี้เด่นเรื่องเงิน โชคลาภ และเสน่ห์ ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": true,
@@ -1961,6 +1965,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -1985,6 +1993,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -2009,6 +2021,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -2057,6 +2073,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -2129,6 +2149,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           },
           {
@@ -2136,6 +2160,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -2154,6 +2182,221 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          },
+          "skipMine": true
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "mine": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "mine": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "mine": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "mine": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          },
+          "skipDay": true
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "mine": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "mine": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ],
+      "says": {
+        "en": "Grey is a lucky colour for everyone today, but not for you. Choose another one.",
+        "th": "สีเทาเป็นสีมงคลของวันนี้ แต่ไม่ถูกโฉลกกับคุณ เลือกสีอื่นดีกว่า"
+      }
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours for you today",
@@ -2935,8 +3178,8 @@ arts:
         "rating": "fair",
         "to": 540,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -4426,6 +4669,10 @@ colours:
       "en": "A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
       "th": "วันนี้เด่นเรื่องเงิน โชคลาภ และเสน่ห์ ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": true,
@@ -4435,6 +4682,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -4459,6 +4710,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -4483,6 +4738,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -4531,6 +4790,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -4603,6 +4866,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           },
           {
@@ -4610,6 +4877,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -4628,6 +4899,221 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          },
+          "skipMine": true
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "mine": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "mine": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "mine": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "mine": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          },
+          "skipDay": true
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "mine": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "mine": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ],
+      "says": {
+        "en": "Grey is a lucky colour for everyone today, but not for you. Choose another one.",
+        "th": "สีเทาเป็นสีมงคลของวันนี้ แต่ไม่ถูกโฉลกกับคุณ เลือกสีอื่นดีกว่า"
+      }
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours for you today",
@@ -5318,8 +5804,8 @@ arts:
         "rating": "fair",
         "to": 540,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -6822,6 +7308,10 @@ colours:
       "en": "A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
       "th": "วันนี้เด่นเรื่องเงิน โชคลาภ และเสน่ห์ ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": true,
@@ -6831,6 +7321,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -6855,6 +7349,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -6879,6 +7377,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -6927,6 +7429,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -6999,6 +7505,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           },
           {
@@ -7006,6 +7516,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -7024,6 +7538,221 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          },
+          "skipMine": true
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "mine": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "mine": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "mine": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "mine": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          },
+          "skipDay": true
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "mine": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "mine": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ],
+      "says": {
+        "en": "Grey is a lucky colour for everyone today, but not for you. Choose another one.",
+        "th": "สีเทาเป็นสีมงคลของวันนี้ แต่ไม่ถูกโฉลกกับคุณ เลือกสีอื่นดีกว่า"
+      }
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours for you today",
@@ -7823,8 +8552,8 @@ arts:
         "rating": "fair",
         "to": 540,
         "use": {
-          "en": "Lucky for most people but weaker for you: fine for everyday things.",
-          "th": "ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -9327,6 +10056,10 @@ colours:
       "en": "A lucky day for money and charm. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
       "th": "วันนี้เด่นเรื่องเงิน โชคลาภ และเสน่ห์ ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": true,
@@ -9336,6 +10069,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -9360,6 +10097,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -9384,6 +10125,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -9432,6 +10177,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -9504,6 +10253,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           },
           {
@@ -9511,6 +10264,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -9529,6 +10286,221 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          },
+          "skipMine": true
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "mine": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "mine": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "mine": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "mine": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          },
+          "skipDay": true
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "mine": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "mine": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ],
+      "says": {
+        "en": "Grey is a lucky colour for everyone today, but not for you. Choose another one.",
+        "th": "สีเทาเป็นสีมงคลของวันนี้ แต่ไม่ถูกโฉลกกับคุณ เลือกสีอื่นดีกว่า"
+      }
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours for you today",
@@ -10280,8 +11252,8 @@ arts:
         "rating": "poor",
         "to": 1140,
         "use": {
-          "en": "An unlucky hour: quarrels and gossip come easily; avoid arguments and signing papers.",
-          "th": "ยามไม่ดี: ทะเลาะกันง่าย มีเรื่องซุบซิบ เลี่ยงการโต้เถียงและการเซ็นเอกสาร"
+          "en": "This hour clashes with your birth year, so put off anything important of your own.",
+          "th": "ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน"
         }
       },
       {
@@ -11654,6 +12626,10 @@ colours:
       "en": "A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
       "th": "วันนี้เด่นเรื่องครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": false,
@@ -11663,6 +12639,10 @@ colours:
             "name": {
               "en": "purple",
               "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
             }
           }
         ],
@@ -11687,6 +12667,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -11759,6 +12743,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -11783,6 +12771,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           }
         ],
@@ -11807,6 +12799,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -11831,6 +12827,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -11848,6 +12848,223 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "mine": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "mine": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "mine": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "mine": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "mine": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "mine": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ],
+      "says": {
+        "en": "You were born on this weekday, so today everyone’s colours are the same as yours.",
+        "th": "คุณเกิดวันอังคารเหมือนวันนี้ สีทั้งสองช่องเลยเหมือนกัน"
+      }
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours for you today",
@@ -12801,8 +14018,8 @@ arts:
         "rating": "poor",
         "to": 1140,
         "use": {
-          "en": "An unlucky hour: quarrels and gossip come easily; avoid arguments and signing papers.",
-          "th": "ยามไม่ดี: ทะเลาะกันง่าย มีเรื่องซุบซิบ เลี่ยงการโต้เถียงและการเซ็นเอกสาร"
+          "en": "This hour clashes with your birth year, so put off anything important of your own.",
+          "th": "ยามนี้ชงกับปีเกิดของคุณ เรื่องสำคัญของคุณเลื่อนไปยามอื่นก่อน"
         }
       },
       {
@@ -14175,6 +15392,10 @@ colours:
       "en": "A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
       "th": "วันนี้เด่นเรื่องครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": false,
@@ -14184,6 +15405,10 @@ colours:
             "name": {
               "en": "purple",
               "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
             }
           }
         ],
@@ -14208,6 +15433,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -14280,6 +15509,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -14304,6 +15537,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           }
         ],
@@ -14328,6 +15565,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -14352,6 +15593,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -14369,6 +15614,223 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "mine": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "mine": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "mine": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "mine": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "mine": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "mine": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ],
+      "says": {
+        "en": "You were born on this weekday, so today everyone’s colours are the same as yours.",
+        "th": "คุณเกิดวันอังคารเหมือนวันนี้ สีทั้งสองช่องเลยเหมือนกัน"
+      }
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours for you today",
@@ -15006,7 +16468,7 @@ arts:
     "bans": [
       "The day branch 亥 clashes your day branch 巳 (your own 破日)."
     ],
-    "best": "13:00–15:00 (己未 hour: Yellow Path hour (明堂), Earth hour helps you); 19:00–21:00 (壬戌 hour: Yellow Path hour (金匮), Earth hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命), Earth hour helps you)",
+    "best": "13:00–15:00 (己未 hour: Yellow Path hour (明堂), Earth hour helps you); 07:00–09:00 (丙辰 hour: Yellow Path hour (司命), Earth hour helps you); 11:00–13:00 (戊午 hour: Yellow Path hour (青龙))",
     "grade": "Avoid",
     "reasons": [
       "Day pillar 癸亥.",
@@ -15129,11 +16591,11 @@ arts:
         "from": 1140,
         "label": "壬戌 Dog hour",
         "note": "Yellow Path hour, 金匮 Golden Coffer; Earth hour helps you; clashes your year branch 辰",
-        "rating": "good",
+        "rating": "fair",
         "to": 1260,
         "use": {
-          "en": "A lucky hour: good for money matters, buying and weddings.",
-          "th": "ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -16409,6 +17871,10 @@ colours:
       "en": "A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
       "th": "วันนี้เด่นเรื่องครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": false,
@@ -16418,6 +17884,10 @@ colours:
             "name": {
               "en": "purple",
               "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
             }
           }
         ],
@@ -16442,6 +17912,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -16514,6 +17988,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -16538,6 +18016,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           }
         ],
@@ -16562,6 +18044,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -16586,6 +18072,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -16603,6 +18093,223 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "mine": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "mine": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "mine": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "mine": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "mine": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "mine": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ],
+      "says": {
+        "en": "You were born on this weekday, so today everyone’s colours are the same as yours.",
+        "th": "คุณเกิดวันอังคารเหมือนวันนี้ สีทั้งสองช่องเลยเหมือนกัน"
+      }
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours for you today",
@@ -16823,37 +18530,37 @@ SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
  t matter.\n4 to 6 of 7 arts say good\, 1 to 3 say it needs care. Times are
   for Bangkok.\n\nChinese: Needs care. Best time 13:00–15:00 (己未 hour
- : Yellow Path hour (明堂)\, Earth hour helps you)\; 19:00–21:00 (壬
- 戌 hour: Yellow Path hour (金匮)\, Earth hour helps you)\; 07:00–09:0
- 0 (丙辰 hour: Yellow Path hour (司命)\, Earth hour helps you) Day pill
- ar 癸亥. Lucky mansion 尾. Good for you: Stem Water is favourable\, Bra
- nch Water is favourable. Watch: Black Path day (朱雀).\nThai: Mixed. Bes
- t time 07:30–09:00 (day watch 2\, ruled by อาทิตย์ Sun: yo
- ur มนตรี planet\, เทวีฤกษ์) Today the Moon gives
-  เทวีฤกษ์ (the goddess's star: charm\, beauty\, arts and t
- he favour of women)\, which suits this purpose. Watch: Unlucky lunar-day n
- ames: วินาศ.\nWestern: Good. Best time 12:12–13:09 (hour of Ju
- piter) The Moon is waxing (37% of the way to full): good for things that s
- hould grow. Transiting Moon sextile your natal Moon: a helpful link to you
- . Transiting Venus trine your natal Sun: a helpful link to you. Watch: The
-  Moon is void of course 05:39–11:36: do not start then.\nJapanese: Good.
-  Best time any time of day (大安 is good all day) 大安 Great peace: th
- e best of the six days\, good for everything. 一粒万倍日 One grain\, 
- ten-thousandfold: what starts today multiplies (also true of debts\, so do
-  not borrow). Watch: The day star 一白水星 controls your main star 九
- 紫火星: a day of pressure for you.\nKorean: Needs care. Watch: 12직 
- 폐 閉 (Close) is a closing officer (avoid openings\, travel and starting
-  treatment).\nNumerology: Mixed. Your Personal Month 8 also suits this. Un
- iversal Day 1: starting things\, applying\, launching\, taking the lead\, 
- working alone. The best number for this.\nFeng shui: Mixed. Day star 一
- 白 One White: one of the three white stars\, auspicious for most matters.
-  Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Best time 10:4
- 8–12:12\, taking in Abhijit muhurta\, clear of Rahu Kalam 15:02–16:27.
-  Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga
- \, Kaulava karana. The Moon is in Dhanishtha\, a movable (Chara) nakshatra
- \, classically suited to this. It moves into Shatabhisha at 13:23. Watch: 
- Tuesday (Mars): a harsh weekday for auspicious starts.\n\nA tradition to r
- eflect on\, not a promise of how things will go.
+ : Yellow Path hour (明堂)\, Earth hour helps you)\; 07:00–09:00 (丙
+ 辰 hour: Yellow Path hour (司命)\, Earth hour helps you)\; 11:00–13:0
+ 0 (戊午 hour: Yellow Path hour (青龙)) Day pillar 癸亥. Lucky mansio
+ n 尾. Good for you: Stem Water is favourable\, Branch Water is favourable
+ . Watch: Black Path day (朱雀).\nThai: Mixed. Best time 07:30–09:00 (d
+ ay watch 2\, ruled by อาทิตย์ Sun: your มนตรี plan
+ et\, เทวีฤกษ์) Today the Moon gives เทวีฤกษ
+ ์ (the goddess's star: charm\, beauty\, arts and the favour of women)\, 
+ which suits this purpose. Watch: Unlucky lunar-day names: วินาศ.
+ \nWestern: Good. Best time 12:12–13:09 (hour of Jupiter) The Moon is wax
+ ing (37% of the way to full): good for things that should grow. Transiting
+  Moon sextile your natal Moon: a helpful link to you. Transiting Venus tri
+ ne your natal Sun: a helpful link to you. Watch: The Moon is void of cours
+ e 05:39–11:36: do not start then.\nJapanese: Good. Best time any time of
+  day (大安 is good all day) 大安 Great peace: the best of the six days
+ \, good for everything. 一粒万倍日 One grain\, ten-thousandfold: what
+  starts today multiplies (also true of debts\, so do not borrow). Watch: T
+ he day star 一白水星 controls your main star 九紫火星: a day of pr
+ essure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Close) is a clo
+ sing officer (avoid openings\, travel and starting treatment).\nNumerology
+ : Mixed. Your Personal Month 8 also suits this. Universal Day 1: starting 
+ things\, applying\, launching\, taking the lead\, working alone. The best 
+ number for this.\nFeng shui: Mixed. Day star 一白 One White: one of the 
+ three white stars\, auspicious for most matters. Watch: 闭 Close day: poo
+ r for new starts.\nIndian: Mixed. Best time 10:48–12:12\, taking in Abhi
+ jit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:3
+ 3): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moo
+ n is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to t
+ his. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh we
+ ekday for auspicious starts.\n\nA tradition to reflect on\, not a promise 
+ of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-810@destiny-atlas
@@ -16864,37 +18571,37 @@ SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
  t matter.\n3 to 5 of 7 arts say good\, 1 to 3 say it needs care. Times are
   for Bangkok.\n\nChinese: Needs care. Best time 13:00–15:00 (己未 hour
- : Yellow Path hour (明堂)\, Earth hour helps you)\; 19:00–21:00 (壬
- 戌 hour: Yellow Path hour (金匮)\, Earth hour helps you)\; 07:00–09:0
- 0 (丙辰 hour: Yellow Path hour (司命)\, Earth hour helps you) Day pill
- ar 癸亥. Lucky mansion 尾. Good for you: Stem Water is favourable\, Bra
- nch Water is favourable. Watch: Black Path day (朱雀).\nThai: Mixed. Bes
- t time 07:30–09:00 (day watch 2\, ruled by อาทิตย์ Sun: yo
- ur มนตรี planet\, เทวีฤกษ์) Today the Moon gives
-  เทวีฤกษ์ (the goddess's star: charm\, beauty\, arts and t
- he favour of women)\, which suits this purpose. Watch: Unlucky lunar-day n
- ames: วินาศ.\nWestern: Good. Best time 12:12–13:09 (hour of Ju
- piter) The Moon is waxing (37% of the way to full): good for things that s
- hould grow. Transiting Moon sextile your natal Moon: a helpful link to you
- . Transiting Venus trine your natal Sun: a helpful link to you. Watch: The
-  Moon is void of course 05:39–11:36: do not start then.\nJapanese: Good.
-  Best time any time of day (大安 is good all day) 大安 Great peace: th
- e best of the six days\, good for everything. 一粒万倍日 One grain\, 
- ten-thousandfold: what starts today multiplies (also true of debts\, so do
-  not borrow). Watch: The day star 一白水星 controls your main star 九
- 紫火星: a day of pressure for you.\nKorean: Needs care. Watch: 12직 
- 폐 閉 (Close) is a closing officer (avoid openings\, travel and starting
-  treatment).\nNumerology: Mixed. Your Personal Month 8 also suits this. Un
- iversal Day 1: starting things\, applying\, launching\, taking the lead\, 
- working alone. The best number for this.\nFeng shui: Mixed. Day star 一
- 白 One White: one of the three white stars\, auspicious for most matters.
-  Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Best time 10:4
- 8–12:12\, taking in Abhijit muhurta\, clear of Rahu Kalam 15:02–16:27.
-  Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga
- \, Kaulava karana. The Moon is in Dhanishtha\, a movable (Chara) nakshatra
- \, classically suited to this. It moves into Shatabhisha at 13:23. Watch: 
- Tuesday (Mars): a harsh weekday for auspicious starts.\n\nA tradition to r
- eflect on\, not a promise of how things will go.
+ : Yellow Path hour (明堂)\, Earth hour helps you)\; 07:00–09:00 (丙
+ 辰 hour: Yellow Path hour (司命)\, Earth hour helps you)\; 11:00–13:0
+ 0 (戊午 hour: Yellow Path hour (青龙)) Day pillar 癸亥. Lucky mansio
+ n 尾. Good for you: Stem Water is favourable\, Branch Water is favourable
+ . Watch: Black Path day (朱雀).\nThai: Mixed. Best time 07:30–09:00 (d
+ ay watch 2\, ruled by อาทิตย์ Sun: your มนตรี plan
+ et\, เทวีฤกษ์) Today the Moon gives เทวีฤกษ
+ ์ (the goddess's star: charm\, beauty\, arts and the favour of women)\, 
+ which suits this purpose. Watch: Unlucky lunar-day names: วินาศ.
+ \nWestern: Good. Best time 12:12–13:09 (hour of Jupiter) The Moon is wax
+ ing (37% of the way to full): good for things that should grow. Transiting
+  Moon sextile your natal Moon: a helpful link to you. Transiting Venus tri
+ ne your natal Sun: a helpful link to you. Watch: The Moon is void of cours
+ e 05:39–11:36: do not start then.\nJapanese: Good. Best time any time of
+  day (大安 is good all day) 大安 Great peace: the best of the six days
+ \, good for everything. 一粒万倍日 One grain\, ten-thousandfold: what
+  starts today multiplies (also true of debts\, so do not borrow). Watch: T
+ he day star 一白水星 controls your main star 九紫火星: a day of pr
+ essure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Close) is a clo
+ sing officer (avoid openings\, travel and starting treatment).\nNumerology
+ : Mixed. Your Personal Month 8 also suits this. Universal Day 1: starting 
+ things\, applying\, launching\, taking the lead\, working alone. The best 
+ number for this.\nFeng shui: Mixed. Day star 一白 One White: one of the 
+ three white stars\, auspicious for most matters. Watch: 闭 Close day: poo
+ r for new starts.\nIndian: Mixed. Best time 10:48–12:12\, taking in Abhi
+ jit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:3
+ 3): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moo
+ n is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to t
+ his. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh we
+ ekday for auspicious starts.\n\nA tradition to reflect on\, not a promise 
+ of how things will go.
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-any-today-1136@destiny-atlas
@@ -16905,37 +18612,37 @@ SUMMARY:Any important matter: good time
 DESCRIPTION:Picked by Holy Moo for Tokyo 2000\, no time\, for: Any importan
  t matter.\n3 to 6 of 7 arts say good\, 1 to 3 say it needs care. Times are
   for Bangkok.\n\nChinese: Needs care. Best time 13:00–15:00 (己未 hour
- : Yellow Path hour (明堂)\, Earth hour helps you)\; 19:00–21:00 (壬
- 戌 hour: Yellow Path hour (金匮)\, Earth hour helps you)\; 07:00–09:0
- 0 (丙辰 hour: Yellow Path hour (司命)\, Earth hour helps you) Day pill
- ar 癸亥. Lucky mansion 尾. Good for you: Stem Water is favourable\, Bra
- nch Water is favourable. Watch: Black Path day (朱雀).\nThai: Mixed. Bes
- t time 07:30–09:00 (day watch 2\, ruled by อาทิตย์ Sun: yo
- ur มนตรี planet\, เทวีฤกษ์) Today the Moon gives
-  เทวีฤกษ์ (the goddess's star: charm\, beauty\, arts and t
- he favour of women)\, which suits this purpose. Watch: Unlucky lunar-day n
- ames: วินาศ.\nWestern: Good. Best time 12:12–13:09 (hour of Ju
- piter) The Moon is waxing (37% of the way to full): good for things that s
- hould grow. Transiting Moon sextile your natal Moon: a helpful link to you
- . Transiting Venus trine your natal Sun: a helpful link to you. Watch: The
-  Moon is void of course 05:39–11:36: do not start then.\nJapanese: Good.
-  Best time any time of day (大安 is good all day) 大安 Great peace: th
- e best of the six days\, good for everything. 一粒万倍日 One grain\, 
- ten-thousandfold: what starts today multiplies (also true of debts\, so do
-  not borrow). Watch: The day star 一白水星 controls your main star 九
- 紫火星: a day of pressure for you.\nKorean: Needs care. Watch: 12직 
- 폐 閉 (Close) is a closing officer (avoid openings\, travel and starting
-  treatment).\nNumerology: Mixed. Your Personal Month 8 also suits this. Un
- iversal Day 1: starting things\, applying\, launching\, taking the lead\, 
- working alone. The best number for this.\nFeng shui: Mixed. Day star 一
- 白 One White: one of the three white stars\, auspicious for most matters.
-  Watch: 闭 Close day: poor for new starts.\nIndian: Mixed. Best time 10:4
- 8–12:12\, taking in Abhijit muhurta\, clear of Rahu Kalam 15:02–16:27.
-  Panchang at sunrise (06:33): Shukla Shashthi\, Dhanishtha\, Harshana yoga
- \, Kaulava karana. The Moon is in Dhanishtha\, a movable (Chara) nakshatra
- \, classically suited to this. It moves into Shatabhisha at 13:23. Watch: 
- Tuesday (Mars): a harsh weekday for auspicious starts.\n\nA tradition to r
- eflect on\, not a promise of how things will go.
+ : Yellow Path hour (明堂)\, Earth hour helps you)\; 07:00–09:00 (丙
+ 辰 hour: Yellow Path hour (司命)\, Earth hour helps you)\; 11:00–13:0
+ 0 (戊午 hour: Yellow Path hour (青龙)) Day pillar 癸亥. Lucky mansio
+ n 尾. Good for you: Stem Water is favourable\, Branch Water is favourable
+ . Watch: Black Path day (朱雀).\nThai: Mixed. Best time 07:30–09:00 (d
+ ay watch 2\, ruled by อาทิตย์ Sun: your มนตรี plan
+ et\, เทวีฤกษ์) Today the Moon gives เทวีฤกษ
+ ์ (the goddess's star: charm\, beauty\, arts and the favour of women)\, 
+ which suits this purpose. Watch: Unlucky lunar-day names: วินาศ.
+ \nWestern: Good. Best time 12:12–13:09 (hour of Jupiter) The Moon is wax
+ ing (37% of the way to full): good for things that should grow. Transiting
+  Moon sextile your natal Moon: a helpful link to you. Transiting Venus tri
+ ne your natal Sun: a helpful link to you. Watch: The Moon is void of cours
+ e 05:39–11:36: do not start then.\nJapanese: Good. Best time any time of
+  day (大安 is good all day) 大安 Great peace: the best of the six days
+ \, good for everything. 一粒万倍日 One grain\, ten-thousandfold: what
+  starts today multiplies (also true of debts\, so do not borrow). Watch: T
+ he day star 一白水星 controls your main star 九紫火星: a day of pr
+ essure for you.\nKorean: Needs care. Watch: 12직 폐 閉 (Close) is a clo
+ sing officer (avoid openings\, travel and starting treatment).\nNumerology
+ : Mixed. Your Personal Month 8 also suits this. Universal Day 1: starting 
+ things\, applying\, launching\, taking the lead\, working alone. The best 
+ number for this.\nFeng shui: Mixed. Day star 一白 One White: one of the 
+ three white stars\, auspicious for most matters. Watch: 闭 Close day: poo
+ r for new starts.\nIndian: Mixed. Best time 10:48–12:12\, taking in Abhi
+ jit muhurta\, clear of Rahu Kalam 15:02–16:27. Panchang at sunrise (06:3
+ 3): Shukla Shashthi\, Dhanishtha\, Harshana yoga\, Kaulava karana. The Moo
+ n is in Dhanishtha\, a movable (Chara) nakshatra\, classically suited to t
+ his. It moves into Shatabhisha at 13:23. Watch: Tuesday (Mars): a harsh we
+ ekday for auspicious starts.\n\nA tradition to reflect on\, not a promise 
+ of how things will go.
 END:VEVENT
 END:VCALENDAR
 
@@ -17348,7 +19055,7 @@ arts:
     "bans": [
       "กิ่งดินของวันชงกับกิ่งวันของคุณ 巳 (เป็น 破日 ของคุณเอง)"
     ],
-    "best": "13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และยามธาตุดินช่วยคุณ) · 19:00–21:00 (ยาม 壬戌: ยามทางเหลือง (金匮 (หีบทอง)) และยามธาตุดินช่วยคุณ) · 07:00–09:00 (ยาม 丙辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุดินช่วยคุณ)",
+    "best": "13:00–15:00 (ยาม 己未: ยามทางเหลือง (明堂 (หอสว่าง)) และยามธาตุดินช่วยคุณ) · 07:00–09:00 (ยาม 丙辰: ยามทางเหลือง (司命 (ผู้คุมชะตา)) และยามธาตุดินช่วยคุณ) · 11:00–13:00 (ยาม 戊午: ยามทางเหลือง (青龙 (มังกรเขียว)))",
     "grade": "Avoid",
     "reasons": [
       "เสาวัน 癸亥",
@@ -17471,11 +19178,11 @@ arts:
         "from": 1140,
         "label": "ยาม 壬戌 (จอ)",
         "note": "ยามทางเหลือง (黃道) 金匮 (หีบทอง) · ยามธาตุดินช่วยคุณ · ชงกับกิ่งปีของคุณ (辰)",
-        "rating": "good",
+        "rating": "fair",
         "to": 1260,
         "use": {
-          "en": "A lucky hour: good for money matters, buying and weddings.",
-          "th": "ยามดี: เหมาะกับเรื่องเงิน ซื้อของ และงานแต่ง"
+          "en": "This would be a good hour, but it clashes with your birth year: fine for everyday things. Keep anything big for another hour.",
+          "th": "ยามนี้ดีอยู่แล้ว แต่ชงกับปีเกิดของคุณ ทำธุระประจำวันได้ เรื่องใหญ่รอยามอื่นดีกว่า"
         }
       },
       {
@@ -18751,6 +20458,10 @@ colours:
       "en": "A day for family, your partner and the people around you. Wear the colour for what you want help with today, and skip the colours marked to avoid.",
       "th": "วันนี้เด่นเรื่องครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": false,
@@ -18760,6 +20471,10 @@ colours:
             "name": {
               "en": "purple",
               "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
             }
           }
         ],
@@ -18784,6 +20499,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -18856,6 +20575,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -18880,6 +20603,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           }
         ],
@@ -18904,6 +20631,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -18928,6 +20659,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -18945,6 +20680,223 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "mine": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "mine": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "mine": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "mine": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "mine": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "mine": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "mine": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ],
+      "says": {
+        "en": "You were born on this weekday, so today everyone’s colours are the same as yours.",
+        "th": "คุณเกิดวันอังคารเหมือนวันนี้ สีทั้งสองช่องเลยเหมือนกัน"
+      }
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours for you today",
@@ -20944,6 +22896,10 @@ colours:
       "en": "The colour to wear today for each kind of matter. Pick the row for what matters most to you today, and skip the colour to avoid.",
       "th": "สีที่ควรใส่วันนี้ แยกตามเรื่อง เลือกแถวของเรื่องที่สำคัญกับคุณที่สุดวันนี้ และเลี่ยงสีที่ไม่ถูกโฉลก"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": false,
@@ -20953,6 +22909,10 @@ colours:
             "name": {
               "en": "purple",
               "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
             }
           }
         ],
@@ -20977,6 +22937,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -21049,6 +23013,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -21073,6 +23041,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           }
         ],
@@ -21097,6 +23069,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -21121,6 +23097,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -21138,6 +23118,139 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ]
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours of the day",
@@ -23055,6 +25168,10 @@ colours:
       "en": "The colour to wear today for each kind of matter. Pick the row for what matters most to you today, and skip the colour to avoid.",
       "th": "สีที่ควรใส่วันนี้ แยกตามเรื่อง เลือกแถวของเรื่องที่สำคัญกับคุณที่สุดวันนี้ และเลี่ยงสีที่ไม่ถูกโฉลก"
     },
+    "note": {
+      "en": "Clothes go by the day you wear them. A car, wallet or phone goes by its owner’s birth day. Some pages share a list that one astrologer makes afresh each year, and lists also differ on which colour is for work, so theirs may not match this one.",
+      "th": "เสื้อผ้าให้ดูสีของวันที่ใส่ ส่วนรถ กระเป๋าสตางค์ และมือถือ ให้ดูสีตามวันเกิดเจ้าของ ตารางของบางเพจเป็นของหมอดูแต่ละคนที่ทำใหม่ทุกปี และแต่ละที่เลือกสีเรื่องงานไม่เหมือนกัน เลยอาจไม่ตรงกับตารางนี้"
+    },
     "rows": [
       {
         "avoid": false,
@@ -23064,6 +25181,10 @@ colours:
             "name": {
               "en": "purple",
               "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
             }
           }
         ],
@@ -23088,6 +25209,10 @@ colours:
             "name": {
               "en": "orange",
               "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
             }
           }
         ],
@@ -23160,6 +25285,10 @@ colours:
             "name": {
               "en": "pink",
               "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
             }
           }
         ],
@@ -23184,6 +25313,10 @@ colours:
             "name": {
               "en": "grey",
               "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
             }
           }
         ],
@@ -23208,6 +25341,10 @@ colours:
             "name": {
               "en": "light blue",
               "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
             }
           }
         ],
@@ -23232,6 +25369,10 @@ colours:
             "name": {
               "en": "yellow",
               "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
             }
           }
         ],
@@ -23249,6 +25390,139 @@ colours:
         }
       }
     ],
+    "table": {
+      "rows": [
+        {
+          "day": {
+            "hex": "#6b3fa0",
+            "name": {
+              "en": "purple",
+              "th": "ม่วง"
+            },
+            "shades": {
+              "en": "black",
+              "th": "ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Work and authority",
+            "th": "งานและอำนาจ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e0822b",
+            "name": {
+              "en": "orange",
+              "th": "ส้ม"
+            },
+            "shades": {
+              "en": "gold",
+              "th": "ทอง"
+            }
+          },
+          "occasion": {
+            "en": "Money and charm",
+            "th": "เงินและเสน่ห์"
+          }
+        },
+        {
+          "day": {
+            "hex": "#c8312b",
+            "name": {
+              "en": "red",
+              "th": "แดง"
+            }
+          },
+          "occasion": {
+            "en": "Help from seniors",
+            "th": "ผู้ใหญ่เมตตา"
+          }
+        },
+        {
+          "day": {
+            "hex": "#2f8a4f",
+            "name": {
+              "en": "green",
+              "th": "เขียว"
+            }
+          },
+          "occasion": {
+            "en": "Health",
+            "th": "สุขภาพ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#e07fa8",
+            "name": {
+              "en": "pink",
+              "th": "ชมพู"
+            },
+            "shades": {
+              "en": "old rose",
+              "th": "โอรส"
+            }
+          },
+          "occasion": {
+            "en": "Family and partner",
+            "th": "ครอบครัวและแฟน"
+          }
+        },
+        {
+          "day": {
+            "hex": "#55565c",
+            "name": {
+              "en": "grey",
+              "th": "เทา"
+            },
+            "shades": {
+              "en": "brown, black",
+              "th": "น้ำตาล ดำ"
+            }
+          },
+          "occasion": {
+            "en": "Savings",
+            "th": "เงินเก็บ"
+          }
+        },
+        {
+          "day": {
+            "hex": "#5b9bd5",
+            "name": {
+              "en": "light blue",
+              "th": "ฟ้า"
+            },
+            "shades": {
+              "en": "blue, navy",
+              "th": "น้ำเงิน กรมท่า"
+            }
+          },
+          "occasion": {
+            "en": "Hard work",
+            "th": "ความขยัน"
+          }
+        },
+        {
+          "avoid": true,
+          "day": {
+            "hex": "#e8c547",
+            "name": {
+              "en": "yellow",
+              "th": "เหลือง"
+            },
+            "shades": {
+              "en": "cream, white",
+              "th": "ครีม ขาว"
+            }
+          },
+          "occasion": {
+            "en": "Avoid",
+            "th": "สีที่ควรเลี่ยง"
+          }
+        }
+      ]
+    },
     "term": "ทักษา",
     "title": {
       "en": "Thai colours of the day",

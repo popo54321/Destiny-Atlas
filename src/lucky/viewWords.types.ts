@@ -4,4 +4,14 @@
 export interface LuckViewWords {
   number: string
   numbers: string
+  /** The table of the day's colours (J79): its three heads, the mark on a colour to leave, and the fold under it. */
+  forWhat: string
+  everyone: string
+  mine: string
+  skip: string
+  whyFold: string
+  /** On the picture and its button. */
+  tableTitle: (weekday: string) => string
+  share: string
+  skipRow: string
 }
