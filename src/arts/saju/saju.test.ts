@@ -7,7 +7,7 @@ import { JIJANGGAN } from './korean.ts'
 import { johuStems, sajuChart } from './chart.ts'
 import { seun } from './daeun.ts'
 import { samjaeBranches, shinsal12, SHINSAL12 } from './sinsal.ts'
-import { nextSamjae, sajuReading, sajuText } from './reading.ts'
+import { nextSamjae, sajuReading, sajuText, yearWhy } from './reading.ts'
 
 const po = computeChart({
   date: { year: 1994, month: 4, day: 15 },
@@ -145,5 +145,61 @@ describe('true solar time for a Seoul birth', () => {
     expect(seoul.solarCorrectionMinutes).toBeLessThanOrEqual(-31)
     const c = sajuChart(seoul)
     expect(c.daeun.forward).toBe(false) // 庚午 year: a woman born in a yang year runs backwards (역행)
+  })
+})
+
+describe('the useful element: strength first, climate only when the chart lacks it', () => {
+  const at = (year: number, month: number, day: number, hour: number, minute: number) =>
+    computeChart({ date: { year, month, day }, time: { hour, minute }, timeZone: 'Asia/Seoul', longitude: 126.98, latitude: 37.57, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' })
+
+  it('does not prescribe Water to a chart that is 70% Water', () => {
+    // 1992-12-26 10:15 Seoul, 壬申 壬子 丙子 癸巳: a very weak fire in midwinter.
+    const c = sajuChart(at(1992, 12, 26, 10, 15))
+    expect(c.pillars.map((p) => p.stem + p.branch).sort()).toEqual(['壬子', '壬申', '癸巳', '丙子'].sort())
+    expect(c.yongsin.method).toBe('억부')
+    expect(c.yongsin.yongsin).toBe('Wood')
+    // Water would feed the Wood, but there is far too much of it: it is an element to avoid, not a helper.
+    expect(c.yongsin).toMatchObject({ huisin: 'Fire', gisin: 'Metal', gusin: 'Water', hansin: 'Earth' })
+  })
+
+  it('lets climate lead only for fire in winter or water in summer, and only when that is nearly absent', () => {
+    let led = 0
+    for (let i = 0; i < 300; i++) {
+      const c = sajuChart(at(1940 + (i % 80), 1 + ((i * 5) % 12), 1 + ((i * 11) % 28), (i * 7) % 24, 20))
+      const m = c.pillars.find((p) => p.key === 'month')!.branch
+      const y = c.yongsin
+      if (y.method !== '조후') {
+        expect(y.yongsin).toBe(c.base.analysis.strength.favourable[0])
+        continue
+      }
+      led++
+      expect(y.yongsin).toBe('亥子丑'.includes(m) ? 'Fire' : 'Water')
+      expect('亥子丑巳午未').toContain(m)
+      expect(c.base.analysis.elements.find((e) => e.key === y.yongsin)!.percent).toBeLessThan(10)
+    }
+    expect(led).toBeGreaterThan(10)
+  })
+})
+
+describe('what the year text and the calendar say', () => {
+  it('names the element that makes 2027 hard, in both languages', () => {
+    // 2027 丁未: 未 is Earth, his 구신.
+    const c = sajuChart(po)
+    const [y] = seun(c, 2027, 1)
+    expect(yearWhy(y, c.yongsin)).toMatchObject({ branch: { element: 'Earth', role: 'gu' }, bad: ['Earth'] })
+    const next = (lang: 'en' | 'th') => sajuReading(c, new Date(2026, 11, 22), lang).sections.find((s) => s.id === 'nextyear')!
+    expect(next('en').paragraphs.join(' ')).toContain('구신')
+    expect(next('en').plain!.join(' ')).toContain('The hard part is earth energy (stability, routine and keeping promises), which works against you')
+    expect(next('th').plain!.join(' ')).toContain('ส่วนที่หนักคือพลังธาตุดิน')
+    expect(next('th').paragraphs[0]).toContain('ปีมะแม (양띠')
+  })
+  it('has the public holidays of the year shown', () => {
+    // Source: weekly.khan.co.kr/article/202604281408001: 노동절 and 제헌절 from 2026; 제헌절 left out from 2008.
+    const h = (y: number, m: number, d: number) => koreanMonth(y, m)[d - 1].holidays.map((x) => `${x.ko}:${x.publicHoliday}`)
+    expect(h(2026, 5, 1)).toEqual(['노동절:true'])
+    expect(h(2025, 5, 1)).toEqual([])
+    expect(h(2026, 7, 17)).toContain('제헌절:true')
+    expect(h(2025, 7, 17)).toContain('제헌절:false')
+    expect(h(2007, 7, 17)).toContain('제헌절:true')
   })
 })

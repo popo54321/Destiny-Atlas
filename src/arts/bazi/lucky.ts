@@ -36,13 +36,28 @@ export function chineseLuck(dayMaster: Element, strength: StrengthResult, gender
   const resource = generatedBy(dayMaster)
   const output = GENERATES[dayMaster]
   const best = fav[0]
+  const strong = strength.label === 'Strong' || strength.label === 'Very strong'
+  /** Why an element works against this chart, in the terms the strength call was made on. */
+  const against = (el: Element): Tr => {
+    const [n, own] = [ELEMENT_NAME[el], ELEMENT_NAME[dayMaster]]
+    if (strong) {
+      // The first element to avoid is what the chart has plenty of; the others feed it or are fed by it.
+      const plenty = unfav[0]
+      if (el === plenty || GENERATES[el] !== plenty) return { en: `You already have plenty of ${n.en}`, th: `ในดวงมีธาตุ${n.th}มากอยู่แล้ว` }
+      return { en: `${n.en} feeds the ${ELEMENT_NAME[plenty].en} you already have plenty of`, th: `ธาตุ${n.th}ไปเพิ่มธาตุ${ELEMENT_NAME[plenty].th}ที่มีมากอยู่แล้ว` }
+    }
+    const light = { en: `your own element, ${own.en}, which is light in your chart`, th: `ธาตุประจำตัวของคุณคือธาตุ${own.th} ซึ่งยังมีกำลังน้อย` }
+    if (el === output) return { en: `${n.en} draws strength out of ${light.en}`, th: `ธาตุ${n.th}ดึงแรงไปจาก${light.th}` }
+    if (el === wealth) return { en: `Handling ${n.en} takes strength from ${light.en}`, th: `การคุมธาตุ${n.th}ต้องใช้แรงของ${light.th}` }
+    return { en: `${n.en} presses on ${light.en}`, th: `ธาตุ${n.th}กดทับ${light.th}` }
+  }
   /** An occasion's own element if it helps the chart; otherwise the chart's best element, which has to come first. */
   const occ = (occasion: Tr, el: Element, god: Tr) =>
     fav.includes(el)
       ? elRow(occasion, el, { en: `${ELEMENT_NAME[el].en} is your ${god.en}, and it helps your chart`, th: `ธาตุ${ELEMENT_NAME[el].th}คือ${god.th}ของคุณ และเป็นคุณกับดวง` })
       : elRow(occasion, best, {
-          en: `your ${god.en} (${ELEMENT_NAME[el].en}) is too much for your chart now, so strengthen yourself first with ${ELEMENT_NAME[best].en}`,
-          th: `${god.th} (ธาตุ${ELEMENT_NAME[el].th}) ยังหนักเกินไปสำหรับดวงคุณ จึงควรเสริมตัวเองด้วยธาตุ${ELEMENT_NAME[best].th}ก่อน`,
+          en: `your ${god.en} is ${ELEMENT_NAME[el].en}. ${against(el).en}, so use ${ELEMENT_NAME[best].en} instead`,
+          th: `${god.th}ของคุณคือธาตุ${ELEMENT_NAME[el].th} ${against(el).th} จึงใช้ธาตุ${ELEMENT_NAME[best].th}แทน`,
         })
   const rows: LuckRow[] = [
     ...fav.slice(0, 2).map((el, i) =>

@@ -6,7 +6,12 @@ import { mingGua } from './mingGua.ts'
 import { palaces } from './palaces.ts'
 import type { SimplePillar } from './pillars.ts'
 import { splitGanZhi } from '../../core/ganzhi/index.ts'
-import { flowYears, yearGanZhi } from './flow.ts'
+import { assessPillar, flowYears, yearGanZhi } from './flow.ts'
+import { chartPattern } from './pattern.ts'
+import { stretchNow } from './luckNow.ts'
+import { chineseLuck } from './lucky.ts'
+import { baziReading } from './reading.ts'
+import { computeChart, type ChartInput } from '../../chart/engine/chart.ts'
 
 // Reference chart: 15 April 1994, 09:31, Bangkok, male. 甲戌 戊辰 辛未 癸巳.
 // The Ten Gods percentages, strength and useful elements below match bazi.fengshuix.com.
@@ -75,5 +80,70 @@ describe('chart analysis', () => {
     expect(ys).toHaveLength(5)
     // 2024 甲辰 clashes the year branch 戌
     expect(ys[0].relations.some((r) => r.type === 'clash')).toBe(true)
+  })
+})
+
+const four = (s: string): SimplePillar[] => s.split(' ').map((gz, i) => ({ key: (['year', 'month', 'day', 'hour'] as const)[i], ...splitGanZhi(gz) }))
+const born = (year: number, month: number, day: number, hour: number, minute: number) =>
+  computeChart({ date: { year, month, day }, time: { hour, minute }, timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, gender: 'male', useTrueSolarTime: false, ziHourRule: 'next-day' } as ChartInput)
+
+describe('patterns, stars and stretches checked against the books', () => {
+  it("names a month of one's own element by the 祿 and 刃 tables", () => {
+    // 乙 in 寅: 三命通會 puts 乙's blade in 辰, so 寅 is a rival month.
+    expect(chartPattern(four('甲子 丙寅 乙丑 丁亥'))).toMatchObject({ zh: '月劫格', own: 'jie' })
+    expect(chartPattern(four('甲子 丁卯 甲子 甲子'))).toMatchObject({ zh: '羊刃格', own: 'ren' })
+    expect(chartPattern(four('甲子 丙寅 甲子 甲子'))).toMatchObject({ zh: '建祿格', own: 'lu' })
+    expect(chartPattern(four('甲子 戊辰 戊子 壬子'))).toMatchObject({ zh: '月劫格' })
+  })
+
+  it('gives Kui Gang to four days only, and Golden God to three hours of a 甲 day', () => {
+    const has = (s: string, zh: string) => analyseChart(four(s)).stars.some((x) => x.zh === zh)
+    for (const d of ['庚辰', '庚戌', '壬辰', '戊戌']) expect(has(`甲子 丙寅 ${d} 甲子`, '魁罡')).toBe(true)
+    expect(has('甲子 丙寅 壬戌 甲子', '魁罡')).toBe(false)
+    for (const h of ['乙丑', '己巳', '癸酉']) expect(has(`甲子 丙寅 甲子 ${h}`, '金神')).toBe(true)
+    expect(has('甲子 丙寅 癸酉 壬子', '金神')).toBe(false)
+    expect(has('甲子 丙寅 丙子 癸巳', '金神')).toBe(false)
+  })
+
+  it('counts a frame by the element it builds', () => {
+    // 2026 completes 巳午未, a full Fire frame, and Fire is an element this chart should avoid.
+    const f = assessPillar('丙', '午', po, analyseChart(po).strength)
+    expect(f.relations.some((r) => r.type === 'directional' && r.note === 'Fire')).toBe(true)
+    expect(f.score).toBeLessThan(-2.5)
+    expect(f.verdict).toBe('challenging')
+  })
+
+  it('changes the ten-year stretch on its start date, in the reading too', () => {
+    const c = born(1994, 4, 15, 9, 31)
+    const { startDate, pillars } = c.luck
+    const second = pillars[1]
+    const day = new Date(second.startYear, startDate.month - 1, startDate.day)
+    const eve = new Date(second.startYear, startDate.month - 1, startDate.day - 1)
+    expect(stretchNow(c.luck, eve)).toBe(pillars[0])
+    expect(stretchNow(c.luck, day)).toBe(second)
+    expect(stretchNow(c.luck, new Date(startDate.year, startDate.month - 1, startDate.day - 1))).toBeUndefined()
+    const said = (d: Date) => baziReading(c, d).sections.find((s) => s.id === 'luck')!.plain![0]
+    expect(said(eve)).toContain(`${pillars[0].startYear} to ${second.startYear}`)
+    expect(said(day)).toContain(`${second.startYear} to ${second.startYear + 10}`)
+  })
+
+  it('gives a true reason for a colour that is not for its occasion', () => {
+    const s = analyseChart(po).strength
+    const career = chineseLuck('Metal', s, 'male').rows.find((r) => r.occasion.en.startsWith('Career'))!
+    expect(career.why!.en).toBe('your Influence element (官) is Fire. Fire feeds the Earth you already have plenty of, so use Wood instead')
+    for (const st of ['甲子 丙寅 乙丑 丁亥', '丁卯 丙午 癸卯 甲寅', '壬申 壬子 丙子 癸巳']) {
+      const a = analyseChart(four(st))
+      for (const r of chineseLuck('Wood', a.strength, 'female').rows) expect(r.why!.en).not.toContain('too much for your chart')
+    }
+  })
+
+  it('says in plain words when a chart can be read two ways', () => {
+    // 23 June 1987, 03:30: 丁卯 丙午 癸卯 甲寅, with 11% support.
+    const c = born(1987, 6, 23, 3, 30)
+    expect(c.pillars.map((p) => p.stem + p.branch).join(' ')).toBe('丁卯 丙午 癸卯 甲寅')
+    const plain = (x: typeof c) => baziReading(x).sections.find((s) => s.id === 'balance')!.plain!.join(' ')
+    expect(c.analysis.strength.label).toBe('Very weak')
+    expect(plain(c)).toContain('in two ways')
+    expect(plain(born(1994, 4, 15, 9, 31))).not.toContain('in two ways')
   })
 })

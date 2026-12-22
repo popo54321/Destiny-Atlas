@@ -6,6 +6,7 @@ import ChartAnalysisView from './ChartAnalysisView.tsx'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { BAZI_WORDS, type BaziWords } from './words.ts'
 import { flowNoteFacts, relFacts } from './reading.ts'
+import { stretchIndex } from './luckNow.ts'
 import { pad2 } from '../../core/time/index.ts'
 import { PLAIN_LUCK, plainFacts } from './plainLuck.ts'
 import { PLAIN_CHART } from './plainChart.ts'
@@ -221,13 +222,8 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
             </p>
           )}
           <div className="luck">
-            {chart.luck.pillars.map((l, i, all) => {
-              // Exact changeover: each pillar starts on the same day of the year, ten years apart.
-              const md = `${pad2(chart.luck.startDate.month)}-${pad2(chart.luck.startDate.day)}`
-              const today = new Date().toISOString().slice(0, 10)
-              const starts = (p: { startYear: number }) => `${p.startYear}-${md}`
-              const next = all[i + 1]
-              const now = currentYear > 0 && starts(l) <= today && (!next || today < starts(next))
+            {chart.luck.pillars.map((l, i) => {
+              const now = currentYear > 0 && i === stretchIndex(chart.luck, new Date())
               return (
                 <div
                   key={l.index}
@@ -236,7 +232,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
                   title={ui.showTheTenYears}
                 >
                   <div className="small muted">
-                    {l.startYear}–{l.endYear}
+                    {l.startYear}–{l.endYear + 1}
                   </div>
                   <div className="small">
                     {ui.age} {l.startAge}
@@ -256,7 +252,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
             {ui.periodTapHelp}
           </p>
           {(() => {
-            const idx = picked ?? chart.luck.pillars.findIndex((l) => l.startYear <= currentYear && currentYear <= l.endYear)
+            const idx = picked ?? stretchIndex(chart.luck, new Date())
             const l = chart.luck.pillars[idx]
             if (!l) return null
             const years = flowYears(l.startYear, l.endYear, chart.input.date.year, simple, a.strength)
@@ -269,7 +265,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
                   </span>
                 </h3>
                 {luckAssess[idx] && (
-                  <p className="plain-period">{pl.period(plainFacts(luckAssess[idx], a.strength), { from: l.startYear, to: l.endYear, mid: l.startYear + 5 })}</p>
+                  <p className="plain-period">{pl.period(plainFacts(luckAssess[idx], a.strength), { from: l.startYear, to: l.endYear + 1, mid: l.startYear + 5 })}</p>
                 )}
                 <table className="table small luck-years">
                   <thead>

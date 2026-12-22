@@ -5,6 +5,7 @@ import type { Point, Sign } from '../astro/ephemeris.ts'
 import type { ChartResult } from '../chart/engine/chart.ts'
 import { pick, type Lang } from '../i18n/lang.ts'
 import { baziReading } from '../arts/bazi/reading.ts'
+import { stretchNow } from '../arts/bazi/luckNow.ts'
 import { assessPillar } from '../arts/bazi/flow.ts'
 import type { Element } from '../core/ganzhi/index.ts'
 import { BAD_MANSIONS, GOOD_MANSIONS, kuaProfile, type Palace } from '../arts/flyingstars/flyingstars.ts'
@@ -103,8 +104,7 @@ class Context {
   strength = () => this.base.analysis.strength
   luckNow = () =>
     this.once('luck', () => {
-      const y = this.today.getFullYear()
-      const l = this.base.luck?.pillars.find((p) => y >= p.startYear && y <= p.endYear)
+      const l = this.base.luck && stretchNow(this.base.luck, this.today)
       if (!l) return null
       const simple = this.base.pillars.map((p) => ({ key: p.key, stem: p.stem, branch: p.branch }))
       return { l, a: assessPillar(l.stem, l.branch, simple, this.strength()) }
@@ -154,7 +154,7 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
         { label: b.useful, value: b.elements(s.favourable) },
         { label: b.unhelpful, value: b.elements(s.unfavourable) },
       ]
-      if (luck) facts.push({ label: b.luck, value: b.luckValue({ gz: `${luck.l.stem}${luck.l.branch}`, start: luck.l.startYear, end: luck.l.endYear, verdict: luck.a.verdict }) })
+      if (luck) facts.push({ label: b.luck, value: b.luckValue({ gz: `${luck.l.stem}${luck.l.branch}`, start: luck.l.startYear, end: luck.l.endYear + 1, verdict: luck.a.verdict }) })
       return { headline: x.bazi().headline, facts }
     }
     case 'ziwei': {
@@ -207,14 +207,14 @@ function summaryOf(id: ArtId, x: Context): Omit<ArtSummary, 'id' | 'name' | 'nat
       const k = w.saju
       const day = c.pillars.find((p) => p.key === 'day')!
       const year = sajuYearOf(x.today)
-      const cur = c.daeun?.pillars.find((p) => year >= p.startYear && year <= p.endYear)
+      const cur = c.daeun && stretchNow(c.daeun, x.today)
       const sam = nextSamjae(c, year)
       const facts: Fact[] = [
         { label: k.day, value: gzKo(day.stem, day.branch) },
         { label: k.strength, value: `${c.strength.ko} (${c.strength.hanja})` },
         { label: k.useful, value: k.usefulValue({ yongsin: c.yongsin.yongsin, method: c.yongsin.method, huisin: c.yongsin.huisin, gisin: c.yongsin.gisin }) },
       ]
-      if (cur) facts.push({ label: k.luck, value: k.luckValue({ gz: gzKo(cur.stem, cur.branch), start: cur.startYear, end: cur.endYear, verdict: cur.verdict }) })
+      if (cur) facts.push({ label: k.luck, value: k.luckValue({ gz: gzKo(cur.stem, cur.branch), start: cur.startYear, end: cur.endYear + 1, verdict: cur.verdict }) })
       if (sam.length) facts.push({ label: k.samjae, value: k.samjaeValue(sam[0].year, sam[sam.length - 1].year) })
       return { headline: sajuReading(c, x.today, x.lang).headline, facts }
     }
@@ -325,7 +325,7 @@ function chineseNotes(x: Context): TogetherNote[] {
         text: w.stage({
           gz: `${luck.l.stem}${luck.l.branch}`,
           start: luck.l.startYear,
-          end: luck.l.endYear,
+          end: luck.l.endYear + 1,
           verdict: luck.a.verdict,
           palace: p.name,
           m: zwMains(c, p.pos),
@@ -369,8 +369,7 @@ function koreanNotes(x: Context): TogetherNote[] {
   const out: TogetherNote[] = [
     { kind: agree ? 'agree' : 'differ', title: w.sajuTitle, text: w.saju({ yongsin: y, method: c.yongsin.method, fav: s.favourable, agree }) },
   ]
-  const year = sajuYearOf(x.today)
-  const cur = c.daeun?.pillars.find((p) => year >= p.startYear && year <= p.endYear)
+  const cur = c.daeun && stretchNow(c.daeun, x.today)
   const luck = x.luckNow()
   if (cur && luck) {
     out.push({
