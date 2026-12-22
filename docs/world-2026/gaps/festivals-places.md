@@ -1,5 +1,7 @@
 # Festivals and holy places: source check
 
+> **Changed by Po's rule of 22 December 2026: nothing from the Abrahamic religions** (the words are in `docs/world-expansion.md`). Every church, mosque, synagogue and Christian, Jewish or Muslim holy day in the tables is out.
+
 Checked 22 December 2026. These are the festival and place entries that the [culture check](../check-culture.md) passed as "fine" or "fine with conditions" and that the app doesn't have. Shwedagon, Kyaiktiyo and Besakih are in the app already (`src/sections/pray/asia.ts` and `asiaNew.ts`), so they are not here.
 
 | | Checked | Confirmed | Confirmed with changes | Not confirmed |

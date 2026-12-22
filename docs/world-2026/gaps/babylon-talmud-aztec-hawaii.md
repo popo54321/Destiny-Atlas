@@ -1,5 +1,7 @@
 # Closing the gaps: Babylon, the Talmud, the Aztec count and Hawaiʻi
 
+> **Changed by Po's rule of 22 December 2026: nothing from the Abrahamic religions** (the words are in `docs/world-expansion.md`). The Talmud part is out. The rest stands.
+
 Researched 22 December 2026. "Opened" means I read the page or file myself. Translations are other people's unless I say otherwise. Examples are marked **published** or **made up**. Nobody was contacted.
 
 ## Verdicts

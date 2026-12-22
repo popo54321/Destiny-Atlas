@@ -1,5 +1,7 @@
 # Charms, signs, moles, dreams, lucky home and unlucky ages: the source check
 
+> **Changed by Po's rule of 22 December 2026: nothing from the Abrahamic religions** (the words are in `docs/world-expansion.md`). Everything that rests on a saint, prophet, angel, holy book or church is out, the Turkish weekday customs and saints' name days included.
+
 Checked 22 December 2026. Research only; nothing in the app has changed.
 
 **Result.** 109 entries checked: **56 confirmed, 49 confirmed with changes, 4 not confirmed**. Four of the 49 (SG-20, SG-36, MO-10 and MO-12) are true to their source, but I advise leaving them out. DR-12 is replaced by another line from the same book.

@@ -1,5 +1,7 @@
 # Birthdays and careful years around the world
 
+> **Changed by Po's rule of 22 December 2026: nothing from the Abrahamic religions** (the words are in `docs/world-expansion.md`). The Catholic saints by date and the Orthodox weekdays are out. The rest stands.
+
 Written 22 December 2026. Research only; nothing in the app has changed. It covers two pages: **Your birthday** (`#birthday`) and the ages half of **Clash year** (`#chong`). It follows the names and places chosen in [`fit.md`](fit.md): a sister part called "Your birth day in other traditions", and an ages list called "Ages to take care".
 
 **How to read the evidence.** "Read" means I opened the page and read the words. "Search only" means I saw a search summary, and nothing here rests on it. Where a rule comes from another file in this folder, the link goes there. Examples marked *made up* were worked out by me; the others are printed in a source.

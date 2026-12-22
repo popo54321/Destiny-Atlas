@@ -1,5 +1,7 @@
 # Chants and vows from the rest of the world (J62)
 
+> **Changed by Po's rule of 22 December 2026: nothing from the Abrahamic religions** (the words are in `docs/world-expansion.md`). The Christian, Jewish, Muslim and Bahá'í prayers and blessings are out, and so are vows made to saints or in churches, mosques or synagogues. The Tibetan, Sri Lankan, Burmese, Japanese, Jain and Hindu ones stand.
+
 Research by the prayers and vows expert, 22 December 2026. For the pages "Chants" (`src/pages/chants/ChantsPage.tsx`) and "My vows" (`VowsPage.tsx`). No app code was changed.
 
 **In short:** 12 prayers are ready to build, 10 ways of making and keeping a promise are ready, and 9 prayers are left out with reasons. No reader from any of these faiths has seen the wording. In the prayers, the Thai-letter spellings are mine unless an entry says otherwise.
