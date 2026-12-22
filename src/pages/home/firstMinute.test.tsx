@@ -21,7 +21,7 @@ import { exportPerson } from '../export/options.ts'
 import { peekFestivalAsk } from '../festivals/handoff.ts'
 import HomePage from './HomePage.tsx'
 import { seasonOn } from './season.ts'
-import { weekdayColours } from './WeekdayColours.tsx'
+import { weekdayColours } from './weekdayRows.ts'
 
 const ANN = { id: 'p0', form: { ...DEFAULT_FORM, name: 'Ann', date: '1994-04-15', time: '09:31', gender: 'female' as const }, updated: '2026-12-01T00:00:00.000Z' }
 let root: Root | null = null
