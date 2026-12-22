@@ -10,6 +10,7 @@ import PrayPage from '../pray/PrayPage.tsx'
 import { peekPlaceAsk } from '../pray/handoff.ts'
 import YearAheadPage from '../yearahead/YearAheadPage.tsx'
 import { setLang } from '../../i18n/lang.ts'
+import { setLens } from '../../shared/lens/lens.ts'
 import BirthdayPage from './BirthdayPage.tsx'
 import ChongPage from './ChongPage.tsx'
 
@@ -63,6 +64,17 @@ describe('with nobody’s birth details', () => {
     expect(box.textContent).toContain('Pang Ramphueng')
     tap('Rat')
     expect(box.textContent).toContain('Wat Phra That Si Chom Thong')
+  })
+})
+
+describe('the unlucky ages, with nobody’s birth details (ROADMAP J44)', () => {
+  it('works with nobody’s birth date, and reads in Thai', () => {
+    setLens('all')
+    setLang('th')
+    chong()
+    tap('เบญจเพส')
+    expect(box.textContent).toContain('ใส่วันเกิดไว้')
+    expect(box.textContent).toContain('ยาคุโดชิ')
   })
 })
 
@@ -149,5 +161,39 @@ describe('the birthday', () => {
     birthday()
     for (const x of ['คนเกิดวันศุกร์', 'ปางรำพึง', 'สวด 21 จบ', 'พระธาตุประจำปีจอ']) expect(box.textContent).toContain(x)
     expect(box.textContent!.replace('Nid', '')).not.toMatch(/[A-Za-z]{2,}/)
+  })
+})
+
+describe('the unlucky ages (ROADMAP J44)', () => {
+  afterEach(() => act(() => setLens('all')))
+  it('gives the person’s own dates, Thai and Japanese', () => {
+    born('1994-04-15', '09:31')
+    act(() => setLens('all'))
+    chong()
+    tap('Unlucky ages')
+    expect(box.textContent).toContain('You are going on 33 now, which is not on the list')
+    expect(box.textContent).toContain('going on 37, 15 Apr 2030 to 14 Apr 2031')
+    expect(box.textContent).toContain('In 2026 you are 33 by the old count')
+    expect(box.textContent).toContain('at 42: 2034 to 2036')
+    tap('Women')
+    expect(box.textContent).toContain('2026 is your unlucky year at 33 by the old count')
+  })
+  it('follows the choice of what to see', () => {
+    born('1994-04-15', '09:31')
+    act(() => setLens('culture:thai'))
+    chong()
+    tap('Unlucky ages')
+    expect(box.textContent).toContain('Thailand: going on 25')
+    expect(box.textContent).not.toContain('Japan: yakudoshi')
+    act(() => setLens('culture:japanese'))
+    chong()
+    expect(box.textContent).toContain('Japan: yakudoshi')
+    expect(box.textContent).not.toContain('Thailand: going on 25')
+    act(() => setLens('culture:western'))
+    chong()
+    tap('Unlucky ages')
+    expect(box.textContent).toContain('outside what you chose to see')
+    tap('Show them')
+    expect(box.textContent).toContain('Japan: yakudoshi')
   })
 })

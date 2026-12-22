@@ -1,7 +1,7 @@
 // The Readings page, answer first (ROADMAP J20). From the top: whose chart, with an "Adjust" button
 // when the page has a choice to make (which family or culture, for "Everything"); then each culture's
 // card of main results, with each art's full reading one tap away; then lucky colours, the element
-// guide and life periods, each folded up.
+// guide, life periods and the small arts (เลข ๗ ตัว, the Maya day), each folded up.
 import { useMemo, useState } from 'react'
 import { personLabel } from '../../people/people.ts'
 import { usePersonChart } from '../../people/usePerson.ts'
@@ -30,6 +30,9 @@ import type { Lens, LensView } from '../../shared/lens/lens.ts'
 import '../../chart/chart.css'
 import '../../people/people.css'
 import './readings.css'
+import { SevenNumbers } from '../small/SevenNumbers.tsx'
+import { MayaDay } from '../small/MayaDay.tsx'
+import { SMALL_WORDS } from '../small/words.ts'
 import { READINGS_PAGE_WORDS as W } from './words.ts'
 import { SUBJECT_WORDS } from '../../systems/subjectWords.ts'
 
@@ -71,6 +74,8 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
   // The same arts read one by one, or subject by subject: love, work, money, health, family (ROADMAP J37).
   const [bySubject, setBySubject] = useState(false)
   const how = pick(SUBJECT_WORDS, lang).page
+  const cultures: readonly GroupId[] = family ? (shownCulture === 'all' ? family.groups : [shownCulture]) : lensCultures(lens.lens)
+  const small = pick(SMALL_WORDS, lang)
 
   const who = (
     <>
@@ -199,6 +204,17 @@ export default function ReadPage({ onEdit }: { onEdit: () => void }) {
           {hasLifePeriods(arts) && (
             <Fold title={w.lifePeriods} className="read-periods">
               <LifePeriodsView chart={result.chart} arts={arts} />
+            </Fold>
+          )}
+          {/* Small arts (ROADMAP J44): the seven numbers with Thai, the Maya day with everything. */}
+          {cultures.includes('thai') && (
+            <Fold title={small.seven.title} note={small.seven.note} className="read-seven">
+              <SevenNumbers chart={result.chart} />
+            </Fold>
+          )}
+          {wide && family === null && (
+            <Fold title={small.maya.title} note={small.maya.note} className="read-maya">
+              <MayaDay birth={result.chart.input.date} />
             </Fold>
           )}
         </section>

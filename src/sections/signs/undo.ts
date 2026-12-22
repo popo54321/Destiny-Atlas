@@ -146,10 +146,10 @@ export const UNDO_WAYS: readonly UndoWay[] = [
   {
     id: 'japanese-yakudoshi',
     tradition: 'japanese',
-    names: { en: 'Prayers in your unlucky years', th: 'ปีชงตามอายุของญี่ปุ่น', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: '厄年・厄除け' }] },
-    what: { en: 'Some ages are thought unlucky: 25, 42 and 61 for men, 19, 33 and 37 for women, by the old way of counting age. 42 for men and 33 for women are the worst, and the years before and after count too.', th: 'บางอายุถือว่าเป็นปีเคราะห์ ผู้ชาย 25 42 และ 61 ผู้หญิง 19 33 และ 37 (นับอายุแบบโบราณ) ผู้ชาย 42 กับผู้หญิง 33 หนักที่สุด และปีก่อนกับปีหลังก็นับด้วย' },
+    names: { en: 'Prayers in your unlucky years', th: 'ปีเคราะห์ตามอายุของญี่ปุ่น', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: '厄年・厄除け' }] },
+    what: { en: 'Some ages are thought unlucky: 25, 42 and 61 for men, 19, 33 and 37 for women, by the old way of counting age. 42 for men and 33 for women are the worst, and the years before and after count too.', th: 'บางอายุถือว่าเป็นปีเคราะห์ ผู้ชาย 25 42 และ 61 ผู้หญิง 19 33 และ 37 (นับอายุแบบเดิม) ผู้ชาย 42 กับผู้หญิง 33 ถือว่าสำคัญที่สุด และปีก่อนกับปีหลังก็นับด้วย' },
     how: [
-      { en: 'Work out your age the old way: one at birth, and a year older every New Year.', th: 'นับอายุแบบโบราณ เกิดมาได้ 1 ขวบ และเพิ่มขึ้นหนึ่งปีทุกวันปีใหม่' },
+      { en: 'The Clash year page works out which years are yours. It counts the old way: one at birth, and a year older every New Year.', th: 'หน้าปีชงและเบญจเพสบอกให้ว่าปีไหนเป็นปีเคราะห์ โดยนับอายุแบบเดิม เกิดมาก็นับเป็น 1 ขวบ แล้วเพิ่มทุกวันปีใหม่' },
       { en: 'In an unlucky year, go to a shrine or temple for a prayer against bad luck (厄除け).', th: 'ถ้าตรงปีเคราะห์ ไปศาลเจ้าหรือวัดเพื่อสวดปัดเคราะห์ (厄除け)' },
     ],
     sources: [S.yakudoshi, S.kokugakuin],

@@ -19,7 +19,7 @@ export function useBirthPerson() {
   if (!view || JSON.stringify(view.person.form) === JSON.stringify(DEFAULT_FORM)) return null
   const [year, month, day] = view.person.form.date.split('-').map(Number)
   const birth: YMD = { year, month, day }
-  return { name: personLabel(view.person, index, lang), birth, views: view.views }
+  return { name: personLabel(view.person, index, lang), birth, sex: view.person.form.gender, views: view.views }
 }
 
 /** Today in Thai time, where the app's users mostly are. */
