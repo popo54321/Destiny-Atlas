@@ -72,7 +72,7 @@ describe('life periods', () => {
     lang = 'th'
     const th = renderToString(<LifePeriodsView chart={po} today={today} />)
     expect(th).toContain('ช่วงชีวิต')
-    expect(th).toContain('ตอนนี้: บ้านและความรู้สึก ปี 2021 ถึง 2036')
+    expect(th).toContain('ตอนนี้: บ้านและความรู้สึก ปี 2564 ถึง 2579')
     const items = th.split('<li class="lp-item').slice(1)
     for (const li of items) {
       const bare = li.replace(/^[^>]*>/, '').replace(/<span class="small muted">.*?<\/span>/g, '').replace(/<[^>]*>/g, ' ')

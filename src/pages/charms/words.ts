@@ -9,6 +9,7 @@ const EN: CharmsWords = {
   cowAlt: 'The cow showing off a beaded bracelet',
   stones: 'Stones',
   maker: 'Make a bracelet',
+  tradition: 'Whose belief',
   forWhat: 'What for',
   colour: 'Colour',
   wish: { love: 'Love', money: 'Money', work: 'Work', health: 'Health', calm: 'Calm', protection: 'Protection', study: 'Study', luck: 'Luck' },

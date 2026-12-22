@@ -74,7 +74,14 @@ export default function PlainMonth({ head, culture, cultures, setCulture, dotArt
   const fests = useMemo(() => monthFestivals(ym.year, ym.month, festivalCultures(culture, cultures)), [culture, cultures, ym.year, ym.month])
   const now = thisMonth()
   const years = Array.from({ length: 11 }, (_, k) => now.year - 1 + k)
-  if (!who) return <p className="card small">{w.noPerson}</p>
+  if (!who) return (
+      <div className="card small">
+        <p>{w.noPerson}</p>
+        <a className="btn plan-link" href="#people">
+          {w.enterBirthDetails}
+        </a>
+      </div>
+    )
   const n = daysInMonth(ym.year, ym.month)
   const isos = Array.from({ length: n }, (_, k) => isoOf({ year: ym.year, month: ym.month, day: k + 1 }))
   const lead = new Date(Date.UTC(ym.year, ym.month - 1, 1)).getUTCDay()

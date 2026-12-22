@@ -91,6 +91,8 @@ export interface RowResult {
   sides?: { yes: TraditionView[]; no: TraditionView[] }
   /** The user's own tradition settled the split. */
   settledBy?: TraditionId
+  /** Only one art is shown, so this is its own answer: no counts and no "most agree". */
+  solo?: true
 }
 
 /** What one combine is asked to do. */
@@ -101,4 +103,9 @@ export interface CombineOptions {
   own?: TraditionId | null
   /** Let the own tradition settle a split (not on Compatibility). Default true. */
   settle?: boolean
+  /**
+   * Only one art is shown. Its own grade stands: the thresholds above are for averages of several
+   * traditions, and would turn one art's plain "Good" into "Very good" (ROADMAP J22).
+   */
+  solo?: boolean
 }

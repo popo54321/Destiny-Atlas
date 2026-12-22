@@ -13,8 +13,15 @@ import { readJson, writeJson } from '../../core/store/storage.ts'
 import { getLang, type Lang } from '../../i18n/lang.ts'
 import { FAMILIES, GROUPS, familyOf, groupOfArt, type FamilyId } from '../../systems/groups.ts'
 
-/** The choice: 'all', a family, a culture or one art. */
-export type Lens = 'all' | `family:${FamilyId}` | `culture:${CultureId}` | `art:${ArtId}`
+/**
+ * Ready-made mixes of cultures from different families. Thai and Chinese together is how many
+ * families in Thailand live: the weekday colours and the city pillar, ปีชง and Chinese New Year.
+ */
+export const MIXES = { 'thai-chinese': ['thai', 'chinese'] } as const satisfies Record<string, readonly CultureId[]>
+export type MixId = keyof typeof MIXES
+
+/** The choice: 'all', a family, a ready-made mix, a culture or one art. */
+export type Lens = 'all' | `family:${FamilyId}` | `mix:${MixId}` | `culture:${CultureId}` | `art:${ArtId}`
 
 export interface LensState {
   lens: Lens
@@ -41,6 +48,7 @@ export function isLens(v: unknown): v is Lens {
   if (typeof v !== 'string') return false
   const [kind, id] = v.split(':')
   if (kind === 'family') return isFamily(id)
+  if (kind === 'mix') return Object.hasOwn(MIXES, id)
   if (kind === 'culture') return isCulture(id)
   if (kind === 'art') return isArt(id)
   return false
@@ -51,6 +59,7 @@ export function lensCultures(lens: Lens): CultureId[] {
   if (lens === 'all') return GROUPS.map((g) => g.id)
   const [kind, id] = lens.split(':')
   if (kind === 'family') return FAMILIES.find((f) => f.id === id)!.groups
+  if (kind === 'mix') return [...MIXES[id as MixId]]
   if (kind === 'culture') return [id as CultureId]
   return [groupOfArt(id as ArtId)]
 }
@@ -140,10 +149,25 @@ export function useLens(): LensView {
 }
 
 /**
- * Where a page's own culture filter starts: the chosen culture, when the page has it as an
- * option, else no filter (everything). The page's "Show all" still clears it.
+ * A page's own culture filter: one culture, "mine" (every culture in the choice of what to see,
+ * when it holds several), or null for everything.
  */
-export function startFilter<T extends string>(options: readonly T[], lens: Lens = getLensState().lens): T | null {
-  const c = lensCulture(lens)
-  return c && (options as readonly string[]).includes(c) ? (c as T) : null
+export type CultureFilter<T extends string> = T | 'mine' | null
+
+/**
+ * Where a page's own culture filter starts: the cultures of the choice that the page has. One is
+ * chosen outright; several start as "mine"; none, or all of them, is no filter. The page's "Show
+ * all" still clears it.
+ */
+export function startFilter<T extends string>(options: readonly T[], lens: Lens = getLensState().lens): CultureFilter<T> {
+  const mine = lens === 'all' ? [] : options.filter((o) => (lensCultures(lens) as readonly string[]).includes(o))
+  if (mine.length === 1) return mine[0]
+  return mine.length && mine.length < options.length ? 'mine' : null
+}
+
+/** Whether something held by these cultures passes a page's culture filter. */
+export function inFilter(filter: CultureFilter<string>, of: string | readonly string[], lens: Lens = getLensState().lens): boolean {
+  if (!filter) return true
+  const held = typeof of === 'string' ? [of] : of
+  return filter === 'mine' ? held.some((c) => (lensCultures(lens) as readonly string[]).includes(c)) : held.includes(filter)
 }

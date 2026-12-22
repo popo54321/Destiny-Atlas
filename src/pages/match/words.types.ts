@@ -56,5 +56,9 @@ export interface MatchPageWords {
   pair: (a: string, b: string) => string
   why: string
   whyMore: string
+  /** One art chosen: its name and score. */
+  oneArtGives: (art: string, score: number) => string
+  addAPerson: string
+  toBirthDetails: string
   hideWhy: string
 }

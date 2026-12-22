@@ -29,14 +29,15 @@ const EN: PlannerWords = {
   title: (m, y) => `Your month: ${m} ${y}`,
   intro: (n) =>
     `Every day of the month for ${n}: what kind of day it is, what it brings you and what to do. Green days suit you and red days take more effort. The badge shows what all the traditions say about the day once it has been worked out.`,
-  noPerson: 'Enter your birth details on the Birth details tab to see your own month.',
+  noPerson: 'This month is read from your birth chart, so it needs your birth details first.',
+  enterBirthDetails: 'Enter birth details',
   prevMonth: 'Previous month',
   nextMonth: 'Next month',
   thisMonth: 'This month',
   best: 'Best days this month',
   noBest: 'No day this month is good for you without a clash or a no-new-starts day. Pick from the green days above.',
   key: 'Green: good for you. Red: hard for you. “Clashes” marks a day at odds with your birth year or birth day: go easy and leave big decisions for another day.',
-  keyBadge: 'The badge is every tradition together, worked out as on the Today tab. To see why, open the day in Each art’s calendar and tap it.',
+  keyBadge: 'The badge is every tradition together, worked out as on the Today page. To see why, open the day in Each art’s calendar and tap it.',
   howTitle: 'Where this comes from',
   how: [
     'The kind of day and its tip come from the twelve day officers of the Chinese almanac (建除十二神).',

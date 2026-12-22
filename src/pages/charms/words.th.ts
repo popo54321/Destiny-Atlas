@@ -9,6 +9,7 @@ export const TH: CharmsWords = {
   cowAlt: 'เจ้าวัวอวดกำไลลูกปัด',
   stones: 'หินมงคล',
   maker: 'ร้อยกำไล',
+  tradition: 'ความเชื่อของ',
   forWhat: 'เสริมเรื่อง',
   colour: 'สี',
   wish: { love: 'ความรัก', money: 'การเงิน', work: 'การงาน', health: 'สุขภาพ', calm: 'ใจสงบ', protection: 'คุ้มครอง', study: 'การเรียน', luck: 'โชคลาภ' },

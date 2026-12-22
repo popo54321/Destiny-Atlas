@@ -1,5 +1,6 @@
 // The Festivals page's list: the festivals of a year in date order, the next one
 // coming up, and the date labels. No React, so the tests can call it directly.
+import { inFilter, type CultureFilter } from '../../shared/lens/lens.ts'
 import { festivalDate, type FestivalDate } from '../../sections/festivals/dates.ts'
 import type { Culture, Festival } from '../../sections/festivals/types.ts'
 import { addDays, isoOf, type YMD } from '../../core/time/date.ts'
@@ -10,9 +11,9 @@ export interface Dated {
 }
 
 /** The festivals that have a day in `year`, of one tradition or all (null), in date order. */
-export function festivalsOf(list: readonly Festival[], year: number, culture: Culture | null): Dated[] {
+export function festivalsOf(list: readonly Festival[], year: number, culture: CultureFilter<Culture>): Dated[] {
   return list
-    .filter((f) => !culture || f.culture === culture)
+    .filter((f) => inFilter(culture, f.culture))
     .map((f) => ({ f, date: festivalDate(f.id, year) }))
     .filter((x): x is Dated => x.date !== null)
     .sort((a, b) => isoOf(a.date.start).localeCompare(isoOf(b.date.start)) || list.indexOf(a.f) - list.indexOf(b.f))
@@ -33,7 +34,7 @@ export const isOver = (d: FestivalDate, today: YMD) => daysBetween(today, lastDa
  * The festival on now or coming up next, looking into next year if this year's are all over,
  * with how many days until it starts (0 while it is on).
  */
-export function nextFestival(list: readonly Festival[], today: YMD, culture: Culture | null): { f: Festival; days: number } | null {
+export function nextFestival(list: readonly Festival[], today: YMD, culture: CultureFilter<Culture>): { f: Festival; days: number } | null {
   for (const year of [today.year, today.year + 1]) {
     const next = festivalsOf(list, year, culture).find((x) => !isOver(x.date, today))
     if (next) return { f: next.f, days: Math.max(0, daysBetween(today, next.date.start)) }

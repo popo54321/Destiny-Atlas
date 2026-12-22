@@ -22,13 +22,13 @@ export function dayAdvice(grade: Grade, purpose: Tr, today = true): Tr {
       return { en: `A good day for “${en}”. Go ahead, and use one of the good times below if you can.`, th: `${w.th}ดีสำหรับ “${th}” ทำได้ ถ้าเลือกเวลาได้ ให้ใช้ช่วงดีด้านล่าง` }
     case 'Fair':
       return {
-        en: `An ordinary day for “${en}”. Everyday things are fine. For a big step, use a good time below or find a better day on the Good days tab.`,
-        th: `${w.th}กลาง ๆ สำหรับ “${th}” เรื่องทั่วไปทำได้ ถ้าเป็นเรื่องใหญ่ ให้ใช้ช่วงดีด้านล่าง หรือหาวันที่ดีกว่าในแท็บวันดี`,
+        en: `An ordinary day for “${en}”. Everyday things are fine. For a big step, use a good time below or choose a better day.`,
+        th: `${w.th}กลาง ๆ สำหรับ “${th}” เรื่องทั่วไปทำได้ ถ้าเป็นเรื่องใหญ่ ให้ใช้ช่วงดีด้านล่าง หรือเลือกวันที่ดีกว่านี้`,
       }
     case 'Avoid':
       return {
-        en: `Not a good day for “${en}”. Put it off if you can, or find a better day on the Good days tab.`,
-        th: `${w.th}ไม่เหมาะกับ “${th}” ถ้าเลื่อนได้ควรเลื่อน หรือหาวันที่ดีกว่าในแท็บวันดี`,
+        en: `Not a good day for “${en}”. Put it off if you can.`,
+        th: `${w.th}ไม่เหมาะกับ “${th}” ถ้าเลื่อนได้ควรเลื่อน`,
       }
   }
 }

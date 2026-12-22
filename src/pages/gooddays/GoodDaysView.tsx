@@ -203,7 +203,7 @@ export default function GoodDaysView() {
       <BestDays days={ranked} searched={span} lang={lang} />
       <Fold main className="gd-every" title={w.everyDay} note={w.everyDayNote} openTitle={w.hideEveryDay}>
         {!wide && <ArtMethods arts={arts} lang={lang} />}
-        <PurposeNote purpose={purpose} lang={lang} />
+        <PurposeNote purpose={purpose} lang={lang} arts={arts} />
         {art === 'ziwei' && <ZiweiNote purpose={purpose} lang={lang} />}
         <p>
           {w.goodOrFairDays(ranked.length, results.length)}{' '}

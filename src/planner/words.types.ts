@@ -18,6 +18,7 @@ export interface PlannerWords {
   title: (month: string, year: number) => string
   intro: (name: string) => string
   noPerson: string
+  enterBirthDetails: string
   prevMonth: string
   nextMonth: string
   thisMonth: string

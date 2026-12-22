@@ -7,6 +7,8 @@ export interface PrayWords {
   intro: string
   notice: string
   cowAlt: string
+  /** The filter: whose tradition the place belongs to. */
+  tradition: string
   country: string
   askFor: string
   /** The heading over the topic buttons. */

@@ -18,6 +18,12 @@ export function verdictOf(score: number): Verdict {
   return score >= CUT.veryGood ? 'veryGood' : score >= CUT.good ? 'good' : score <= CUT.avoid ? 'avoid' : 'mixed'
 }
 
+/**
+ * The result of one art on its own, on the scale the arts report in: its Excellent (+2) is Very
+ * good, Good (+1) is Good, Fair (0) is Mixed, Avoid (−1) or a ban (−2) is Avoid.
+ */
+export const soloVerdict = (score: number): Verdict => (score >= 1.5 ? 'veryGood' : score >= 0.5 ? 'good' : score <= -0.5 ? 'avoid' : 'mixed')
+
 /** Strong views on both sides (+1 or more and −1 or less) that cancel out (score strictly between −0.5 and +0.5). */
 export function isSplit(views: TraditionView[], score: number): boolean {
   return views.some((v) => v.score >= CUT.strong) && views.some((v) => v.score <= -CUT.strong) && score > CUT.avoid && score < CUT.good
@@ -65,6 +71,10 @@ export function combineRow(arts: ArtScore[], opts: CombineOptions = {}): RowResu
 
 /** The result from the traditions' views: split check, thresholds, the firm-don't cap and the user's tradition. */
 export function resultOf(traditions: TraditionView[], firm: RowResult['firm'], opts: CombineOptions = {}): RowResult {
+  if (opts.solo && traditions.length) {
+    const verdict = soloVerdict(traditions[0].score)
+    return { verdict, raw: verdict, score: traditions[0].score, traditions, agree: 1, total: 1, firm, solo: true }
+  }
   const cap = capsOf(firm, opts)
   if (!traditions.length) return { verdict: firm.length ? 'mixed' : null, raw: null, score: 0, traditions, agree: 0, total: 0, firm, ...(cap ? { capped: true } : {}) }
   // Traditions whose arts all say "neither" are shown but left out of the average.

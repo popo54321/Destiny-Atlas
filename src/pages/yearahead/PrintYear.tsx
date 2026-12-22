@@ -5,9 +5,10 @@
 // The day grids use the Chinese reading only: the all-traditions verdict for every day of a year
 // takes minutes (about 9 seconds a month), so each month gets its all-traditions outlook instead.
 import { useEffect, useState } from 'react'
+import { shortDate } from '../../i18n/dates.ts'
 import type { PersonView } from '../../people/usePerson.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
-import type { YearAhead } from '../../yearahead/types.ts'
+import type { YaMonth, YearAhead } from '../../yearahead/types.ts'
 import { YEAR_TONE_WORD } from '../../core/tone/index.ts'
 import { tr } from '../../i18n/lang.ts'
 import { officerTone } from '../../calendar/plainDay.ts'
@@ -18,6 +19,9 @@ import { ElementGuideCard } from '../../planner/ElementGuide.tsx'
 import { PLANNER_WORDS } from '../../planner/words.ts'
 import { APP_WORDS } from '../../app/words.ts'
 import { YEARAHEAD_PAGE_WORDS as W } from './words.ts'
+
+/** What a month holds in a line: the combined sentence, or with one art that art's own words. */
+const monthLine = (m: YaMonth, lang: Lang): string => (m.arts.length > 1 ? overallSentence(m.together.overall, lang) : m.arts.length ? `${m.arts[0].title}${m.arts[0].text ? `: ${m.arts[0].text}` : ''}` : pick(W, lang).quietMonth)
 
 export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; ya: YearAhead; lang: Lang; onBack: () => void }) {
   const w = pick(PLANNER_WORDS, lang)
@@ -68,7 +72,7 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
 
       <section className="print-section print-cover">
         <h2>{w.printTitle(who.name)}</h2>
-        <p className="muted">{w.printFor(first.label, last.label, who.birth)}</p>
+        <p className="muted">{w.printFor(first.label, last.label, `${shortDate(who.person.form.date, lang)}${!who.person.form.timeUnknown ? ` ${who.person.form.time}` : ''}`)}</p>
         <p className="small">
           <b>{pick(APP_WORDS, lang).entertainmentOnly}</b>
         </p>
@@ -76,16 +80,20 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
 
       <section className="print-section card">
         <h3>{w.yearAtAGlance}</h3>
-        <p>
-          <b>{pick(W, lang).bestMonths}</b> {ya.best.length ? ya.best.map((m) => m.label).join(lang === 'th' ? ' ' : ', ') : '–'}
-        </p>
-        <p>
-          <b>{pick(W, lang).hardestMonths}</b> {ya.hardest.length ? ya.hardest.map((m) => m.label).join(lang === 'th' ? ' ' : ', ') : '–'}
-        </p>
+        {ya.best.length > 0 && (
+          <p>
+            <b>{pick(W, lang).bestMonths}</b> {ya.best.map((m) => m.label).join(lang === 'th' ? ' ' : ', ')}
+          </p>
+        )}
+        {ya.hardest.length > 0 && (
+          <p>
+            <b>{pick(W, lang).hardestMonths}</b> {ya.hardest.map((m) => m.label).join(lang === 'th' ? ' ' : ', ')}
+          </p>
+        )}
         <ul className="print-glance">
           {ya.months.map((m) => (
             <li key={m.label}>
-              <b>{m.label}</b> <span className={`ya-tone ${m.tone}`}>{tr(YEAR_TONE_WORD[m.tone], lang)}</span> {overallSentence(m.together.overall, lang)}
+              <b>{m.label}</b> <span className={`ya-tone ${m.tone}`}>{tr(YEAR_TONE_WORD[m.tone], lang)}</span> {monthLine(m, lang)}
             </li>
           ))}
         </ul>
@@ -103,7 +111,8 @@ export default function PrintYear({ who, ya, lang, onBack }: { who: PersonView; 
               {m.label} <span className={`ya-tone ${m.tone}`}>{tr(YEAR_TONE_WORD[m.tone], lang)}</span>
             </h3>
             <p className="print-month-out small">
-              {w.monthOutlook} {overallSentence(m.together.overall, lang)}
+              {m.arts.length > 1 ? `${w.monthOutlook} ` : ''}
+              {monthLine(m, lang)}
             </p>
             {days ? (
               <>

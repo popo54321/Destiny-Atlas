@@ -2,8 +2,10 @@
 // timeline that slides sideways inside its own box, then a list of where the person is now in
 // each art, plain words first and the art's terms in small grey type.
 import { useEffect, useMemo, useRef, useState } from 'react'
+import type { ArtId } from '../arts/ids.ts'
 import type { ChartResult } from '../chart/engine/chart.ts'
-import { pick, useLang } from '../i18n/lang.ts'
+import { yearIn } from '../i18n/dates.ts'
+import { pick, useLang, type Lang } from '../i18n/lang.ts'
 import { Note } from '../systems/PlainTerm.tsx'
 import { lifePeriods, type LifePeriods, type LpRow, type LpSpan } from './lifePeriods.ts'
 import { LP_WORDS, type LpWords } from './words.ts'
@@ -12,18 +14,19 @@ import './lifeperiods.css'
 /** Pixels per year on the timeline. */
 const PX = 10
 
-export default function LifePeriodsView({ chart, today: at }: { chart: ChartResult; today?: Date }) {
+export default function LifePeriodsView({ chart, today: at, arts }: { chart: ChartResult; today?: Date; arts?: readonly ArtId[] }) {
   const [lang] = useLang()
   const w = pick(LP_WORDS, lang)
   const [today] = useState(() => at ?? new Date())
-  const lp = useMemo(() => lifePeriods(chart, today, lang), [chart, today, lang])
+  const only = arts?.join(',')
+  const lp = useMemo(() => lifePeriods(chart, today, lang, 90, only === undefined ? undefined : (only.split(',') as ArtId[])), [chart, today, lang, only])
   return (
     <section className="card life-periods">
       <h2>
         {w.title[0]} <Note>{w.title[1]}</Note>
       </h2>
-      <p className="small">{w.intro}</p>
-      <Timeline lp={lp} w={w} />
+      <p className="small">{lp.rows.length === 1 ? w.introOne : w.intro}</p>
+      <Timeline lp={lp} w={w} lang={lang} />
       <ul className="lp-list">
         {lp.rows.map((r) => (
           <NowLine key={r.art} row={r} w={w} today={lp.today} />
@@ -36,7 +39,7 @@ export default function LifePeriodsView({ chart, today: at }: { chart: ChartResu
 const floor = Math.floor
 const years = (s: LpSpan, w: LpWords) => w.years(floor(s.from), floor(s.to))
 
-function Timeline({ lp, w }: { lp: LifePeriods; w: LpWords }) {
+function Timeline({ lp, w, lang }: { lp: LifePeriods; w: LpWords; lang: Lang }) {
   const box = useRef<HTMLDivElement>(null)
   const x = (y: number) => (y - lp.birth) * PX
   const width = x(lp.end)
@@ -55,7 +58,7 @@ function Timeline({ lp, w }: { lp: LifePeriods; w: LpWords }) {
           <div className="lp-axis">
             {ticks.map((y) => (
               <span key={y} style={{ left: x(y) }}>
-                {y}
+                {yearIn(y, lang)}
                 <small>{w.age(y - birthYear)}</small>
               </span>
             ))}
