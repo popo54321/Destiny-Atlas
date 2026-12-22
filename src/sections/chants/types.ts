@@ -40,7 +40,7 @@ export interface Chant extends Entry {
   places: string[]
 }
 
-/** A chant we only point to: a modern text, or one whose author or meaning we couldn't find. */
+/** A chant we only point to: one with no old source or known author that we could find. */
 export interface LinkedChant {
   id: string
   names: Both

@@ -97,7 +97,7 @@ export const GOD_CHANTS: Chant[] = [
       { title: b('Opening', 'บทขึ้นต้น'), text: 'โอม ตัสสัต', sound: 'Om Tat Sat', times: b('3 times', '3 จบ'), means: b('An old Hindu way to begin: a word for what is true and highest.', 'คำขึ้นต้นของฮินดู หมายถึงสิ่งสูงสุดที่เป็นความจริง') },
       { title: SHORT, ...UMA_LINE, means: b('Honour to the goddess Uma.', 'ขอนอบน้อมแด่พระแม่อุมาเทวี') },
     ],
-    notes: [b('The full prayer at Ratchaprasong goes on with her other names. It is on the Kapook page in the sources.', 'บทเต็มที่ศาลย่านราชประสงค์เอ่ยพระนามอื่นต่อไปอีก อ่านได้ในหน้าของกระปุกที่ที่มาด้านล่าง')],
+    notes: [b('The full prayer at Ratchaprasong goes on with her other names. It is on the Kapook page in the sources.', 'บทเต็มที่ศาลย่านราชประสงค์เอ่ยพระนามอื่นต่อไปอีก อ่านได้ที่เว็บกระปุก ลิงก์อยู่ในที่มาด้านล่าง')],
     places: ['uma-devi-shrine-big-c-ratchadamri', 'wat-khaek-silom'],
     sources: [SRC.kapook, SRC.omTatSat],
   },

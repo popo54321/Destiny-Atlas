@@ -1,4 +1,4 @@
-// On Today: the chosen person's vows whose day is within a week or has passed (ROADMAP J35).
+// On Today: the chosen person's vows whose day is within a week or has passed, three at most (ROADMAP J35).
 // Nothing at all when there are none.
 import { useWords } from '../../core/text/t.ts'
 import { activePerson, usePeople } from '../../people/people.ts'
@@ -17,7 +17,7 @@ export function VowsDue({ go }: { go?: (tab: string) => void }) {
     <section className="card vows-due">
       <h3>🙏 {w.todayTitle}</h3>
       <ul>
-        {due.map((v) => (
+        {due.slice(0, 3).map((v) => (
           <li key={v.id}>
             <strong>{v.to || w.noName}</strong>
             {v.promised && ` · ${v.promised}`}

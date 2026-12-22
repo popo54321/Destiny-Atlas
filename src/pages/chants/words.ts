@@ -15,7 +15,7 @@ const CHANT_EN: ChantWords = {
     steps: 'Small prayers around an offering or a vow',
   },
   otherTitle: 'Chants on other pages',
-  otherText: 'These were written in our own time, so we link to them and leave the words where they are.',
+  otherText: 'We couldn’t find an old book with these prayers, or who wrote them, so we link to a page that has the words.',
   readAt: (by) => `Read it at ${by}`,
   birthdayTitle: 'The prayer of your birth day',
   birthdayText: 'Each day of the week has its own Buddha image, prayer and number of times.',
@@ -101,7 +101,7 @@ const VOW_EN: VowWords = {
   toChants: 'All chants',
   toPlaces: 'Places to pray',
   sources: 'Where this comes from',
-  todayTitle: 'A vow to give thanks for',
+  todayTitle: 'A vow you made',
   todayButton: 'My vows',
 }
 
