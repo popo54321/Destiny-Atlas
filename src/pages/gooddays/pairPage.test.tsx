@@ -12,11 +12,15 @@ import { renderToString } from 'react-dom/server'
 import { inLang } from '../../golden/fixtures.ts'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { BANGKOK } from '../../core/time/index.ts'
-import type { PairDay } from '../../calendar/gooddays/pair.ts'
+import { pairDays, type PairDay } from '../../calendar/gooddays/pair.ts'
+import { findDays } from '../../calendar/gooddays/finder.ts'
+import { gdPerson, type GdPerson } from '../../calendar/gooddays/person.ts'
+import { purposeById } from '../../calendar/purposes.ts'
+import { computeChart } from '../../chart/engine/chart.ts'
 import GoodDaysView from './GoodDaysView.tsx'
 import MatchPage from '../match/MatchPage.tsx'
 import { askGoodDays, clearGoodDaysAsk } from './handoff.ts'
-import { pairEvents } from './calendarFile.ts'
+import { dayEvents, fileName, pairEvents } from './calendarFile.ts'
 import { toIcs } from './ics.ts'
 
 const mem = new Map<string, string>()
@@ -46,17 +50,11 @@ beforeEach(() => {
 
 describe('Good days for two', () => {
   it('opens with both people when another page asks for it', () => {
+    // The days themselves are read after the first render (pairSlices.test.tsx).
     askGoodDays({ purpose: 'wedding', from: '2027-01-01', days: 60, with: 'p2' })
-    const en = inLang('en', () => text(renderToString(<GoodDaysView />)))
-    expect(en).toContain('for Ann and Ben')
-    expect(en).toContain('The best days for Ann and Ben')
-    expect(en).toContain('Good for both of you.')
-    expect(en).toMatch(/Best hours for both: \d\d:\d\d–\d\d:\d\d|No daytime hours are good for both/)
-    expect(en).toContain('Good for one of you only')
+    expect(inLang('en', () => text(renderToString(<GoodDaysView />)))).toContain('for Ann and Ben')
     askGoodDays({ purpose: 'wedding', from: '2027-01-01', days: 60, with: 'p2' })
-    const th = inLang('th', () => text(renderToString(<GoodDaysView />)))
-    expect(th).toContain('วันที่ดีที่สุดของ Ann และ Ben')
-    expect(th).toContain('ดีกับทั้งคู่')
+    expect(inLang('th', () => text(renderToString(<GoodDaysView />)))).toContain('สำหรับ Ann และ Ben')
   })
 
   it('reads one person unless asked, and offers the second for a wedding', () => {
@@ -82,6 +80,32 @@ describe('Good days for two', () => {
     expect(file).toContain('DTEND:20270108T040000Z')
     expect(file).toContain('for Ann and Ben')
     expect(file).toContain('good time for both')
+  })
+
+  it('writes the file in Thai when the app is in Thai, with the same date and time fields', () => {
+    const born = (year: number, gender: 'male' | 'female') => gdPerson(computeChart({ timeZone: 'Asia/Bangkok', longitude: 100.5, latitude: 13.75, useTrueSolarTime: false, ziHourRule: 'next-day', date: { year, month: 3, day: 4 }, time: { hour: 9, minute: 0 }, gender }), 'x')
+    const purpose = purposeById('wedding')!
+    const read = (person: GdPerson, lang: 'en' | 'th') => findDays(['bazi', 'thai'], { purpose, from: { year: 2027, month: 1, day: 8 }, days: 4, person, place: BANGKOK, lang, plain: lang === 'th' })
+    const ann = born(1991, 'female')
+    const ben = born(1990, 'male')
+    const unfold = (t: string) => t.replace(/\r\n /g, '')
+    const fields = (t: string) => t.split('\r\n').filter((l) => /^(UID|DTSTART|DTEND|BEGIN|END|VERSION|PRODID)/.test(l))
+    const one = (lang: 'en' | 'th') => unfold(toIcs(dayEvents(read(ann, lang), { purpose, place: BANGKOK, name: 'Ann', waking: true, shape: 'best', key: 'all', lang }), fileName(purpose, lang)))
+    const two = (lang: 'en' | 'th') => unfold(toIcs(pairEvents(pairDays(read(ann, lang), read(ben, lang)).map((d) => ({ d, best: { from: 540, to: 660 } })), { a: 'Ann', b: 'Ben' }, { purpose, place: BANGKOK, key: 'x', lang }), fileName(purpose, lang)))
+    for (const file of [one, two]) {
+      const th = file('th')
+      expect(fields(th)).toEqual(fields(file('en')))
+      expect(th).toContain('X-WR-CALNAME:วันดีสำหรับแต่งงาน')
+      expect(th).toContain('วันศุกร์ที่ 8 มกราคม 2570')
+      expect(th).toContain('เวลาทั้งหมดเป็นเวลาที่กรุงเทพฯ')
+      expect(th).toContain('เป็นความเชื่อส่วนบุคคล')
+      expect(th).not.toContain('\u2063')
+      const said = th.split('\r\n').filter((l) => /^(SUMMARY|DESCRIPTION)/.test(l)).map((l) => l.slice(l.indexOf(':')).replaceAll('\\n', ' '))
+      expect([...new Set(said.join(' ').match(/[A-Za-z]{2,}/g))].filter((w) => !['Holy', 'Moo', 'Ann', 'Ben'].includes(w))).toEqual([])
+    }
+    expect(two('th')).not.toMatch(/(?<!ขอบ)คุณ(?!ธรรม)/)
+    expect(two('th')).toContain('SUMMARY:แต่งงาน เวลาที่ดีกับทั้งคู่')
+    expect(two('en')).toContain('SUMMARY:Wedding: good time for both')
   })
 })
 

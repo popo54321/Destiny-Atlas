@@ -92,3 +92,4 @@
 .gd-customs ul { margin: 0.2rem 0 0.4rem; padding-left: 1.2rem; }
 .gd-customs > summary::before { content: '▸'; margin-right: 0.4rem; color: var(--accent); }
 .gd-customs[open] > summary::before { content: '▾'; }
+.gd-pair-progress { width: 100%; height: 0.75rem; accent-color: var(--accent); }
