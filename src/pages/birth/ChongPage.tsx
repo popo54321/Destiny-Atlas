@@ -16,6 +16,7 @@ import { getLensState, lensCulture } from '../../shared/lens/lens.ts'
 import { AdjustRow } from '../../shared/answer/AdjustRow.tsx'
 import { Fold } from '../../shared/answer/Fold.tsx'
 import { Lines, Part, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
+import { Ages } from './Ages.tsx'
 import { AnimalButtons, PlaceButton } from './Buttons.tsx'
 import { animalName, longDate, todayYmd, useBirthPerson } from './helpers.ts'
 import { BIRTH_WORDS } from './words.ts'
@@ -31,6 +32,8 @@ export default function ChongPage({ go }: TabProps) {
   const person = useBirthPerson()
   const [year, setYear] = useState(() => startYear(todayYmd()))
   const [picked, setPicked] = useState<Branch | null>(null)
+  // Japan has the ages and no clash year of its own, so a Japanese choice opens on them.
+  const [shelf, setShelf] = useState<'chong' | 'ages'>(() => (lensCulture(getLensState().lens) === 'japanese' ? 'ages' : 'chong'))
   // The person's animal by Chinese New Year, the day the Thai-Chinese custom goes by.
   const own = person && animalOfYear(chineseYearOf(person.birth))
   const animal = picked ?? own
@@ -43,6 +46,26 @@ export default function ChongPage({ go }: TabProps) {
       <p>{w.intro}</p>
     </ShelfIntro>
   )
+  // The clash year, or the unlucky ages of Thailand and Japan (ROADMAP J44).
+  const shelfSwitch = (
+    <div className="shelf-switch" role="group" aria-label={w.title}>
+      {(['chong', 'ages'] as const).map((s) => (
+        <button key={s} type="button" className={`btn${shelf === s ? '' : ' secondary'}`} aria-pressed={shelf === s} onClick={() => setShelf(s)}>
+          {s === 'chong' ? words.ages.toChong : words.ages.toAges}
+        </button>
+      ))}
+    </div>
+  )
+  if (shelf === 'ages')
+    return (
+      <div className="shelf-page birth-page">
+        <ShelfIntro pose="greet" cowAlt={w.cowAlt} title={words.ages.title} notice={words.ages.calm}>
+          <p>{words.ages.intro}</p>
+        </ShelfIntro>
+        {shelfSwitch}
+        <Ages go={go} />
+      </div>
+    )
   const yearSwitch = (
     <div className="birth-year" role="group">
       <button type="button" className="btn secondary" onClick={() => setYear(year - 1)} disabled={year <= CHONG_YEARS.from} aria-label={`${w.prev}: ${words.year(year - 1)}`}>
@@ -59,6 +82,7 @@ export default function ChongPage({ go }: TabProps) {
     return (
       <div className="shelf-page birth-page">
         {intro}
+        {shelfSwitch}
         <section className="card">
           <h3>{w.pickTitle}</h3>
           <p>{w.pickText}</p>
@@ -130,6 +154,7 @@ export default function ChongPage({ go }: TabProps) {
   return (
     <div className="shelf-page birth-page">
       {intro}
+      {shelfSwitch}
       <AdjustRow className="shelf-adjust" title={words.adjust} summary={w.summary(name(animal), words.year(year))}>
         <div className="adjust-choices">
           <span className="small muted">{words.animalPick}</span>

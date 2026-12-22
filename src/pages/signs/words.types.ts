@@ -10,6 +10,7 @@ export interface SignsWords {
   /** The switch between the signs and the ways to undo bad luck. */
   signs: string
   undoWays: string
+  moles: string
   /** The search box: its label and the example in it. */
   search: string
   searchHint: string
@@ -33,4 +34,28 @@ export interface SignsWords {
   /** The intro of the ways to undo bad luck. */
   undoIntro: string
   howItIsDone: string
+  /** The mole lookup (ROADMAP J44). */
+  mole: {
+    intro: string
+    /** Offered when someone types "mole" in the search box. */
+    toMoles: string
+    /** The hint over the drawing. */
+    tap: string
+    face: string
+    body: string
+    drawing: (part: string) => string
+    /** "A mole on the cheek". */
+    head: (place: string) => string
+    pick: string
+    thai: string
+    chinese: string
+    tone: Record<'good' | 'care' | 'mixed', string>
+    /** The book's line is too harsh to be of use. */
+    harsh: string
+    /** This tradition says nothing on the place in the texts read. */
+    silent: string
+    oldText: string
+    doctorTitle: string
+    apart: string
+  }
 }
