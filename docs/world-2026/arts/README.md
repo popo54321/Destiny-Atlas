@@ -13,7 +13,7 @@ Each approved art has its own folder here. The files are written by a team of ex
 | `javabali/` | Java and Bali day counts | J61 |
 | `moonbook/` | Medieval moon book, Lithuanian and Latvian moon, Hesiod, unlucky dates | J62 |
 | `maya/` | The larger Maya day count | J63 |
-| `thaimore/` | More Thai rules the gap search found: ยามอุบากอง, couples by birth-year group, Isan วันจม and วันฟู, the elephant moon rhyme, นางสงกรานต์. Research only; Po has not picked these yet | none yet |
+| `thaimore/` | More Thai rules the gap search found: ยามอุบากอง, couples by birth-year group, Isan วันจม and วันฟู, the elephant moon rhyme, นางสงกรานต์. Po said yes on 22 December 2026 | J66 |
 
 | File in the folder | Written by | What it holds |
 |---|---|---|
