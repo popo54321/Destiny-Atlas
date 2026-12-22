@@ -39,12 +39,18 @@ export const BAZI_GD_TH: BaziGdWords = {
     const reasons: string[] = []
     const warnings: string[] = []
     if (f.nothing) warnings.push('ปฏิทินจีนว่าวันนี้ "ไม่เหมาะกับอะไรเลย"')
+    if (f.monthBreak === 'ban') warnings.push('วันแตกของเดือน (月破) ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง')
+    if (f.onlyListed) warnings.push(f.onlyListed.length ? `วันนี้ปฏิทินให้ทำเฉพาะ${acts(f.onlyListed)} นอกนั้นไม่ควรทำ (餘事勿取)` : 'วันนี้ปฏิทินให้ทำแค่ธุระประจำวัน (餘事勿取)')
+    if (f.wedding?.yearBreak) warnings.push('วันนี้ชงกับปี (歲破) หลายบ้านเลี่ยงงานแต่งวันนี้')
+    if (f.wedding?.eve) warnings.push(f.wedding.eve === '四離' ? 'วันก่อนวันที่กลางวันกับกลางคืนยาวเท่ากัน หรือวันที่กลางวันยาวสุดหรือสั้นสุดของปี (四離) ธรรมเนียมเลี่ยงงานแต่ง' : 'วันก่อนขึ้นฤดูใหม่ (四絕) ธรรมเนียมเลี่ยงงานแต่ง')
+    if (f.wedding?.sanNiang) warnings.push(`วันที่ ${f.wedding.sanNiang} ตามจันทรคติจีน (三娘煞) บางบ้านไม่จัดงานแต่งวันนี้`)
     if (f.suits.length) reasons.push(`ปฏิทินจีนว่าเหมาะกับ${acts(f.suits)}`)
     if (f.avoid.length) warnings.push(`ปฏิทินจีนให้เลี่ยง${acts(f.avoid)}`)
     if (f.yellow) reasons.push(`วันทางเหลือง (黃道) ${god(f.god)}`)
     else warnings.push(`วันทางดำ (黑道) ${god(f.god)}`)
     if (f.officerGood === true) reasons.push(`เทพประจำวัน ${officer(f.officer)} เป็นฝ่ายดี`)
-    else if (f.officerGood === false) warnings.push(`เทพประจำวัน ${officer(f.officer)} ไม่ดีสำหรับเริ่มเรื่องใหม่`)
+    else if (f.monthBreak === 'allowed') reasons.push('เป็นวันแตกของเดือน (月破) แต่เรื่องนี้อยู่ในไม่กี่อย่างที่ปฏิทินยังให้ทำ')
+    else if (f.officerGood === false && !f.monthBreak) warnings.push(`เทพประจำวัน ${officer(f.officer)} ไม่ดีสำหรับเริ่มเรื่องใหม่`)
     if (f.mansion) reasons.push(`ดาวฤกษ์ประจำวัน ${f.mansion} เป็นดาวดี`)
     const p = f.person
     if (p) {

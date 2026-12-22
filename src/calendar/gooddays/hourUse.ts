@@ -29,6 +29,35 @@ export const CLASH_USE: Tr = {
   th: 'ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน',
 }
 
+// The lines above speak for the hour god alone. When the day, the matter or the person's chart
+// changes the rating, one of these is shown in its place, so the advice and the rating agree.
+
+/** The hour clashes the person's own birth day. */
+export const CLASH_YOU_USE: Tr = {
+  en: 'This hour clashes with your birth day. It may suit other people, but put off anything important of your own.',
+  th: 'ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่เรื่องสำคัญของคุณให้เลื่อนไปก่อน',
+}
+/** The almanac's list for the hour names this very matter among the things to avoid. */
+export const WARNED_USE: Tr = {
+  en: 'Fine for other things, but the almanac warns against this matter in this hour.',
+  th: 'เรื่องอื่นทำได้ แต่ปฏิทินให้เลี่ยงเรื่องนี้ในยามนี้',
+}
+/** The almanac marks the hour bad for everything (諸事不宜). */
+export const NOTHING_USE: Tr = {
+  en: 'The almanac calls this hour bad for everything: keep to routine.',
+  th: 'ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ',
+}
+/** A lucky hour god held back by the chart or the day. */
+export const LUCKY_WEAK_USE: Tr = {
+  en: 'Lucky for most people but weaker for you: fine for everyday things.',
+  th: 'ดีกับคนทั่วไป แต่อ่อนสำหรับคุณ ทำธุระประจำวันได้',
+}
+/** An unlucky hour god eased by the chart or by the almanac's list. */
+export const UNLUCKY_EASED_USE: Tr = {
+  en: 'Unlucky in the almanac, but something else in the hour helps: small things are fine.',
+  th: 'ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็ก ๆ ได้',
+}
+
 /** Thai ยามอัฐกาล watch planets, by Thai day-planet number (1 Sun … 8 Rahu). */
 export const THAI_WATCH_USE: Record<number, Tr> = {
   1: { en: 'Sun watch: good for dealing with bosses and officials, and matters of rank.', th: 'ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง' },

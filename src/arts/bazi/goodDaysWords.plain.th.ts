@@ -34,13 +34,19 @@ export const BAZI_GD_PLAIN_TH: BaziGdWords = {
     const reasons: string[] = []
     const warnings: string[] = []
     if (f.nothing) warnings.push(withTerm('ปฏิทินจีนว่าวันนี้ไม่เหมาะกับเรื่องสำคัญเลย', '诸事不宜'))
+    if (f.monthBreak === 'ban') warnings.push(withTerm('วันนี้ขัดกับเดือน ปฏิทินให้งดเกือบทุกเรื่อง ยกเว้นรื้อถอน เก็บกวาด รักษาตัว และพิธีบางอย่าง', '月破 建除 破'))
+    if (f.onlyListed) warnings.push(withTerm(f.onlyListed.length ? `วันนี้ปฏิทินให้ทำเฉพาะ${acts(f.onlyListed)} นอกนั้นไม่ควรทำ` : 'วันนี้ปฏิทินให้ทำแค่ธุระประจำวัน', '餘事勿取'))
+    if (f.wedding?.yearBreak) warnings.push(withTerm('วันนี้ขัดกับปีนี้ หลายบ้านเลี่ยงงานแต่งในวันแบบนี้', '歲破'))
+    if (f.wedding?.eve) warnings.push(f.wedding.eve === '四離' ? withTerm('พรุ่งนี้เป็นวันที่กลางวันกับกลางคืนยาวเท่ากัน หรือเป็นวันที่กลางวันยาวสุดหรือสั้นสุดของปี ธรรมเนียมเลี่ยงงานแต่งในวันก่อนหน้า', '四離') : withTerm('พรุ่งนี้เริ่มฤดูใหม่ ธรรมเนียมเลี่ยงงานแต่งในวันก่อนหน้า', '四絕'))
+    if (f.wedding?.sanNiang) warnings.push(withTerm(`วันที่ ${f.wedding.sanNiang} ของเดือนจีน บางบ้านไม่จัดงานแต่งวันนี้`, '三娘煞'))
     if (f.suits.length) reasons.push(withTerm(`ปฏิทินจีนว่าวันนี้เหมาะกับ${acts(f.suits)}`, `宜 ${f.suits.join(' ')}`))
     if (f.avoid.length) warnings.push(withTerm(`ปฏิทินจีนให้เลี่ยง${acts(f.avoid)}วันนี้`, `忌 ${f.avoid.join(' ')}`))
     if (f.yellow) reasons.push(withTerm('วันดีตามปฏิทินจีน', godTerm(true, f.god)))
     else warnings.push(withTerm('วันไม่ดีตามปฏิทินจีน', godTerm(false, f.god)))
     const off = `建除 ${officer(f.officer)}`
     if (f.officerGood === true) reasons.push(withTerm('ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี', off))
-    else if (f.officerGood === false) warnings.push(withTerm('ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันอ่อน ไม่ดีกับการเริ่มเรื่องใหม่', off))
+    else if (f.monthBreak === 'allowed') reasons.push(withTerm('วันนี้ขัดกับเดือน แต่เรื่องนี้อยู่ในไม่กี่อย่างที่ปฏิทินยังให้ทำ', '月破 建除 破'))
+    else if (f.officerGood === false && !f.monthBreak) warnings.push(withTerm('ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันอ่อน ไม่ดีกับการเริ่มเรื่องใหม่', off))
     if (f.mansion) reasons.push(withTerm('กลุ่มดาวประจำวันนี้เป็นกลุ่มดี', `二十八宿 ${f.mansion}`))
     const p = f.person
     if (p) {
