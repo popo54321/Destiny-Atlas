@@ -16,7 +16,7 @@ import { ATLAS_LOOK } from '../systems/pageTheme.ts'
 import { placeOf } from './places.ts'
 
 /** Every tab, in TAB_ORDER, then the tabs it doesn't list, section by section. */
-const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'more', 'festivals', 'names', 'compass', 'chong', 'birthday']
+const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'reminders', 'wallpaper', 'more', 'festivals', 'names', 'compass', 'chong', 'birthday']
 const BAR_EN = ['Today', 'Me', 'Calendar', 'Together', 'More']
 const BAR_TH = ['วันนี้', 'ดวงฉัน', 'ปฏิทิน', 'สมพงษ์', 'เพิ่มเติม']
 /** Which bar button each address marks (none for the home page). */
@@ -43,6 +43,8 @@ const PLACE_OF: Record<string, string | undefined> = {
   people: 'More',
   export: 'More',
   settings: 'More',
+  reminders: 'More',
+  wallpaper: 'More',
   more: 'More',
   iching: undefined,
   fortune: undefined,
@@ -206,7 +208,7 @@ describe('the shell', () => {
     show('more')
     await until(() => box.querySelectorAll('.more-row').length > 0)
     const rows = [...box.querySelectorAll<HTMLButtonElement>('.more-row')]
-    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Charms', 'Places to pray', 'Clash year (ปีชง)', 'Your birthday', 'Dream meanings', 'Signs', 'Lucky home', 'Feng shui compass', 'Festivals and offerings', 'Lucky names and numbers', 'About the arts', 'Birth details', 'Export', 'Settings'])
+    expect(rows.map((r) => r.querySelector('b')?.textContent)).toEqual(['Charms', 'Places to pray', 'Clash year (ปีชง)', 'Your birthday', 'Dream meanings', 'Signs', 'Lucky home', 'Feng shui compass', 'Festivals and offerings', 'Lucky names and numbers', 'Reminders', 'Lucky wallpaper', 'About the arts', 'Birth details', 'Export', 'Settings'])
     act(() => rows[9].click())
     expect(location.hash).toBe('#names')
     expect(here()).toBe('More')

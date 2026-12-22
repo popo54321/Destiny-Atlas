@@ -14,6 +14,8 @@ if (isNative()) {
   // The Android app: its own links, files and printing, and its own updates (HANDOVER "Android app").
   setUpNative()
   void import('./install/androidUpdate.ts').then((m) => m.startNativeUpdates())
+  // Reminders (HANDOVER "Reminders"): none are planned until someone turns one on.
+  void import('./reminders/notify.ts').then((m) => m.startReminders())
 } else {
   setUpInstall()
 }

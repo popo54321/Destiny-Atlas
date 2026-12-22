@@ -18,7 +18,7 @@ export interface Place {
 }
 
 /** Every tab that sits under More, in the order the More page lists them. */
-export const MORE_ORDER: readonly string[] = ['charms', 'pray', 'chong', 'birthday', 'dreams', 'signs', 'house', 'compass', 'festivals', 'names', 'learn', 'people', 'export', 'settings']
+export const MORE_ORDER: readonly string[] = ['charms', 'pray', 'chong', 'birthday', 'dreams', 'signs', 'house', 'compass', 'festivals', 'names', 'reminders', 'wallpaper', 'learn', 'people', 'export', 'settings']
 
 export const PLACES: readonly Place[] = [
   { id: 'today', icon: '☀️', label: 'placeToday', tabs: ['today'] },

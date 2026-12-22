@@ -1,6 +1,7 @@
 // The worker's side of the protocol (protocol.ts), kept apart from the worker file so the
 // tests can drive it without a real worker.
 import type { DayResult } from '../../calendar/gooddays/finder.ts'
+import { planNotices } from '../../reminders/plan.ts'
 import { exportTasks, type ExportTask } from '../calendar/document.ts'
 import type { FromWorker, StorageCopy, ToWorker } from './protocol.ts'
 
@@ -66,6 +67,9 @@ export function createRunner(post: (m: FromWorker) => void, install: (copy: Stor
       } else if (m.type === 'run') {
         if (!tasks) throw new Error('The export worker got a job before its start message.')
         run(m.job, m.steps).catch(fail)
+      } else if (m.type === 'notices') {
+        install(m.storage)
+        post({ type: 'notices', notices: planNotices(m.input, m.from, m.days) })
       } else if (m.type === 'cancel') {
         cancelled = true
       }

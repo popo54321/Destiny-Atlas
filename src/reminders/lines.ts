@@ -1,0 +1,53 @@
+// The words of the notices themselves, in the reader's language when they were planned.
+interface Lines {
+  or: string
+  vowHead: string
+  /** Null: the day is the one the notice speaks of. */
+  vow: (on: string | null) => string
+  /** `long`: it lasts several days, and this is the first of them. */
+  festival: (name: string, on: string | null, long: boolean) => string
+  holyDayHead: string
+  holyDay: string
+  goodDayHead: string
+  goodDay: (on: string, purpose: string, very: boolean) => string
+  colourHead: string
+  /** With a single choice of colour, what it is for goes unsaid. */
+  colour: (wear: { colour: string; what: string }[], skip: string[]) => string
+  /** On the last notice planned: the app must be opened now and then to plan more. */
+  last: string
+  /** The name of the reminders in the phone's own settings. */
+  channel: string
+}
+
+const low = (s: string) => s.charAt(0).toLowerCase() + s.slice(1)
+
+export const REMINDER_LINES: { en: Lines; th: Lines } = {
+  en: {
+    or: ' or ',
+    vowHead: 'A vow to keep',
+    vow: (on) => (on ? `The day you set to give thanks for a vow is ${on}.` : 'This is the day you set to give thanks for a vow.'),
+    festival: (name, on, long) => (on ? `${name} ${long ? 'starts' : 'is'} on ${on}. There is still time to get things ready.` : `${name} ${long ? 'starts' : 'is'} on this day.`),
+    holyDayHead: 'Buddhist holy day',
+    holyDay: 'Buddhist holy day (wan phra): a good day to visit a temple or give alms.',
+    goodDayHead: 'A good day is coming',
+    goodDay: (on, purpose, very) => `${on} is a ${very ? 'very good' : 'good'} day for: ${low(purpose)}.`,
+    colourHead: 'Colours to wear',
+    colour: (wear, skip) => `Wear ${wear.map((x) => wear.length > 1 ? `${x.colour} (${low(x.what)})` : x.colour).join(', or ')}.${skip.length ? ` Skip ${skip.join(' and ')}.` : ''}`,
+    last: 'Open Holy Moo to plan the next reminders.',
+    channel: 'Reminders',
+  },
+  th: {
+    or: 'หรือ',
+    vowHead: 'ถึงเวลาแก้บน',
+    vow: (on) => (on ? `กำหนดแก้บนที่ตั้งไว้คือ${on}` : 'ครบกำหนดแก้บนที่ตั้งไว้'),
+    festival: (name, on, long) => (on ? `${name} ${long ? 'เริ่ม' : 'ตรงกับ'}${on} ยังมีเวลาเตรียมของ` : long ? `วันแรกของ${name}` : `ตรงกับ${name}`),
+    holyDayHead: 'วันพระ',
+    holyDay: 'ตรงกับวันพระ เหมาะกับการเข้าวัดหรือใส่บาตร',
+    goodDayHead: 'ใกล้ถึงวันดี',
+    goodDay: (on, purpose, very) => `${on} เป็นวัน${very ? 'ดีมาก' : 'ดี'}สำหรับ${purpose.startsWith('เรื่อง') ? '' : 'เรื่อง'}${purpose}`,
+    colourHead: 'สีที่ควรใส่',
+    colour: (wear, skip) => `ใส่สี${wear.map((x) => wear.length > 1 ? `${x.colour} (${x.what})` : x.colour).join(' หรือสี')}${skip.length ? ` เลี่ยงสี${skip.join('และสี')}` : ''}`,
+    last: 'เปิดแอป Holy Moo เพื่อให้แจ้งเตือนต่อ',
+    channel: 'แจ้งเตือน',
+  },
+}

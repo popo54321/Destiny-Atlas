@@ -1,0 +1,113 @@
+// What each day's notice says (ROADMAP J40), worked out on the phone from the same rules as the
+// pages: Today's colours, the Festivals page's dates and the Good days finder. One notice a day at
+// most, with a line for each thing that day has. No React, and nothing about the phone here:
+// notify.ts hands the notices to Android, calendar.ts writes them into a calendar file.
+import { holyDays } from 'suriyayatra'
+import type { ArtId } from '../arts/ids.ts'
+import { findDays, type DayResult } from '../calendar/gooddays/finder.ts'
+import type { GdPerson } from '../calendar/gooddays/person.ts'
+import { PURPOSES, purposeById, type Purpose } from '../calendar/purposes.ts'
+import type { TraditionId } from '../core/agree/index.ts'
+import { BANGKOK, addDays, isoOf, type YMD } from '../core/time/index.ts'
+import { longDate, shortDate } from '../i18n/dates.ts'
+import { pick, tr, type Lang } from '../i18n/lang.ts'
+import { dayLuck } from '../lucky/forPerson.ts'
+import { FESTIVALS } from '../sections/festivals/data.ts'
+import { festivalDate } from '../sections/festivals/dates.ts'
+import type { ReminderKind, ReminderSettings } from './settings.ts'
+import { REMINDER_LINES } from './lines.ts'
+
+export interface Notice {
+  /** The day it is shown. */
+  date: YMD
+  /** Minutes after midnight. */
+  minute: number
+  title: string
+  body: string
+  /** The page it opens. */
+  tab: string
+}
+
+export interface PlanInput {
+  settings: ReminderSettings
+  person: GdPerson | null
+  /** The arts and cultures in the header's "What to see". */
+  arts: readonly ArtId[]
+  cultures: readonly string[]
+  own: TraditionId | null
+  lang: Lang
+  /** The days of thanks still open. */
+  vows: readonly string[]
+}
+
+/** From this time on, a notice speaks of the next day: at eight in the evening, today's colour is no use. */
+export const EVENING = 17 * 60
+/** Days before a festival or a vow's day with a notice, besides the day itself: enough time to buy the offerings. */
+const FESTIVAL_AHEAD = [3, 0]
+const VOW_AHEAD = [7, 1, 0]
+
+export const minuteOf = (time: string): number => Number(time.slice(0, 2)) * 60 + Number(time.slice(3))
+const weekdayOf = (d: YMD) => new Date(Date.UTC(d.year, d.month - 1, d.day)).getUTCDay()
+
+/** Every line for one day, by kind; `day` is the day the notice speaks of, `good` the days found for it. */
+function lines(day: YMD, p: PlanInput, purpose: Purpose, good: ReadonlyMap<string, DayResult>): { kind: ReminderKind; head: string; text: string }[] {
+  const w = pick(REMINDER_LINES, p.lang)
+  const on = (k: ReminderKind) => p.settings.on.includes(k)
+  const out: { kind: ReminderKind; head: string; text: string }[] = []
+  if (on('vow'))
+    for (const n of VOW_AHEAD) {
+      const due = isoOf(addDays(day, n))
+      if (p.vows.includes(due)) out.push({ kind: 'vow', head: w.vowHead, text: w.vow(n === 0 ? null : longDate(due, p.lang)) })
+    }
+  if (on('festival'))
+    for (const n of FESTIVAL_AHEAD) {
+      const start = addDays(day, n)
+      for (const f of FESTIVALS) {
+        if (!p.cultures.includes(f.culture)) continue
+        const d = festivalDate(f.id, start.year)
+        if (d && isoOf(d.start) === isoOf(start)) out.push({ kind: 'festival', head: tr(f.names, p.lang), text: w.festival(tr(f.names, p.lang), n === 0 ? null : longDate(start, p.lang), !!d.end) })
+      }
+    }
+  if (on('holyDay') && holyDays(day, day).length) out.push({ kind: 'holyDay', head: w.holyDayHead, text: w.holyDay })
+  if (on('goodDay')) {
+    const next = addDays(day, 1)
+    const r = good.get(isoOf(next))
+    if (r && (r.grade === 'Good' || r.grade === 'Excellent'))
+      out.push({ kind: 'goodDay', head: w.goodDayHead, text: w.goodDay(longDate(next, p.lang), p.lang === 'th' ? purpose.th : purpose.en, r.grade === 'Excellent') })
+  }
+  if (on('colour')) {
+    const art = dayLuck(day, weekdayOf(day), p.person, p.arts).find((a) => a.rows.some((r) => !r.avoid && r.colours.length))
+    if (art) {
+      const names = (list: { name: { en: string; th?: string } }[]) => list.map((c) => tr(c.name, p.lang)).join(w.or)
+      const wear = art.rows.filter((r) => !r.avoid && r.colours.length).slice(0, 2)
+      const skip = [...new Set(art.rows.filter((r) => r.avoid).flatMap((r) => r.colours.map((c) => tr(c.name, p.lang))))]
+      out.push({ kind: 'colour', head: w.colourHead, text: w.colour(wear.map((r) => ({ colour: names(r.colours), what: tr(r.occasion, p.lang) })), skip) })
+    }
+  }
+  return out
+}
+
+const TAB: Record<ReminderKind, string> = { vow: 'today', festival: 'festivals', holyDay: 'pray', goodDay: 'gooddays', colour: 'today' }
+
+/** The notices for `days` days from `from`, in order. A day with nothing to say has none. */
+export function planNotices(p: PlanInput, from: YMD, days: number): Notice[] {
+  if (!p.settings.on.length) return []
+  const minute = minuteOf(p.settings.time)
+  const shift = minute >= EVENING ? 1 : 0
+  const purpose = purposeById(p.settings.purpose) ?? PURPOSES[0]
+  // The good days are the slow part, so they are looked up once for the whole stretch.
+  const good = p.settings.on.includes('goodDay') && p.arts.length
+    ? findDays([...p.arts], { purpose, from: addDays(from, shift + 1), days, person: p.person, place: BANGKOK, daytimeOnly: false, lang: p.lang, own: p.own })
+    : []
+  const byDay = new Map(good.map((d) => [d.iso, d]))
+  const out: Notice[] = []
+  for (let i = 0; i < days; i++) {
+    const date = addDays(from, i)
+    const day = addDays(date, shift)
+    const list = lines(day, p, purpose, byDay)
+    if (!list.length) continue
+    // The date, never "today": a phone that was off shows the notice late.
+    out.push({ date, minute, title: `${shortDate(day, p.lang)} · ${list[0].head}`, body: list.map((l) => l.text).join('\n'), tab: TAB[list[0].kind] })
+  }
+  return out
+}

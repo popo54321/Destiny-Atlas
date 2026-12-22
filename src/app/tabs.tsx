@@ -42,6 +42,8 @@ export const SHELL_TABS: readonly TabEntry[] = [
     ),
   },
   { id: 'settings', label: { en: W.en.settings, th: W.th.settings }, icon: '⚙️', note: { en: W.en.settingsNote, th: W.th.settingsNote }, Page: lazyPage(() => import('./SettingsPage.tsx')) },
+  { id: 'reminders', label: { en: W.en.reminders, th: W.th.reminders }, icon: '🔔', note: { en: W.en.remindersNote, th: W.th.remindersNote }, Page: lazyPage(() => import('../pages/reminders/RemindersPage.tsx')) },
+  { id: 'wallpaper', label: { en: W.en.wallpaper, th: W.th.wallpaper }, icon: '🖼️', note: { en: W.en.wallpaperNote, th: W.th.wallpaperNote }, Page: lazyPage(() => import('../pages/wallpaper/WallpaperPage.tsx')) },
   // The bottom bar's More button opens this list; the home page has its own links, so it is not one of them.
   { id: 'more', label: { en: W.en.more, th: W.th.more }, icon: '☰', note: { en: W.en.moreNote, th: W.th.moreNote }, onHome: false, Page: lazyPage(() => import('./MorePage.tsx')) },
 ]
