@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 // A new art starts switched off for everyone who already uses the app (J99): the card on Home that
-// offers it, and what each saved choice keeps meaning. No tenth art exists yet, so this uses the pretend
-// one of src/arts/pretend.test.tsx, here as an art of the Japanese tradition beside Nine Star Ki.
+// offers it, and what each saved choice keeps meaning. It uses the pretend art of
+// src/arts/pretend.test.tsx, here as an art of the Japanese tradition beside Nine Star Ki.
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 vi.hoisted(() => {
   vi.useFakeTimers({ toFake: ['Date'] })
@@ -9,11 +9,15 @@ vi.hoisted(() => {
 })
 vi.mock('../../arts/base.ts', async (load) => {
   const real = await load<typeof import('../../arts/base.ts')>()
-  const add = <T,>(xs: readonly T[]) => [...xs, 'pretend' as T]
+  // The app's own later arts are left out, so the pretend one is the only art that came after the first nine.
+  const own = (xs: readonly ArtId[]) => real.firstNine(xs)
+  const add = (xs: readonly ArtId[]) => [...own(xs), 'pretend' as ArtId]
   const base = { ...real.ART_BASE.ninestar, id: 'pretend', names: { ...real.ART_BASE.ninestar.names, short: { en: 'Pretend', th: 'สมมติ' } } }
-  const ORDER = { ...real.ORDER, info: add(real.ORDER.info), culture: add(real.ORDER.culture), articles: add(real.ORDER.articles) }
+  const ORDER = { ...Object.fromEntries(Object.entries(real.ORDER).map(([k, xs]) => [k, own(xs)])), info: add(real.ORDER.info), culture: add(real.ORDER.culture), articles: add(real.ORDER.articles) }
   return { ...real, ORDER, ART_IDS: ORDER.info, ART_BASE: { ...real.ART_BASE, pretend: base } }
 })
+vi.mock('../../arts/lateArts.ts', () => ({ LATE_ARTS: {} }))
+vi.mock('../../arts/lateParts.ts', () => ({ LATE_PARTS: {} }))
 vi.mock('../../arts/registry.ts', async (load) => {
   const real = await load<typeof import('../../arts/registry.ts')>()
   const { info, article } = real.ARTS.ninestar

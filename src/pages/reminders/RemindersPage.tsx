@@ -14,12 +14,15 @@ import { makeNotices } from '../../reminders/run.ts'
 import { KINDS, setReminders, useReminders, type ReminderKind } from '../../reminders/settings.ts'
 import { VOWS } from '../../reminders/vows.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
+import { ORIGIN_NAMES } from '../../systems/regions.ts'
+import { addDays } from '../../core/time/index.ts'
 import { useFollowed } from '../../shared/lens/customs.ts'
-import { useLens } from '../../shared/lens/lens.ts'
+import { lensCultures, useLens } from '../../shared/lens/lens.ts'
 import { downloadIcs } from '../gooddays/ics.ts'
 import { REMINDERS_WORDS } from './words.ts'
 import './reminders.css'
 
+const MONTH = 30
 const SPANS = [30, 90, 365] as const
 
 export default function RemindersPage() {
@@ -35,8 +38,10 @@ export default function RemindersPage() {
   const [state, setState] = useState<'idle' | 'working' | 'empty'>('idle')
   const [part, setPart] = useState(0)
   const [next, setNext] = useState<Notice | null | 'working'>('working')
+  const [count, setCount] = useState<number | null>(null)
   const lens = useLens()
   const followed = useFollowed()
+  const others = followed.filter((o) => !lensCultures(lens.lens).some((c) => c === o))
   const here = useRef(true)
   useEffect(() => {
     here.current = true
@@ -75,10 +80,19 @@ export default function RemindersPage() {
     const now = new Date()
     const minute = now.getHours() * 60 + now.getMinutes()
     const today = planStart(now)
-    const wait = setTimeout(() => setNext('working'), 0)
-    void makeNotices(planInput(), today, AHEAD).then((list) => {
+    const wait = setTimeout(() => {
+      setNext('working')
+      setCount(null)
+    }, 0)
+    const input = planInput()
+    void makeNotices(input, today, AHEAD).then(async (list) => {
       clearTimeout(wait)
-      if (live) setNext(list.find((n) => n.date.day !== today.day || n.date.month !== today.month || n.minute > minute) ?? null)
+      if (!live) return
+      setNext(list.find((n) => n.date.day !== today.day || n.date.month !== today.month || n.minute > minute) ?? null)
+      // How many a month, so nobody turns on more than they meant to. The day's colour comes every day anyway.
+      if (!input.settings.on.length || input.settings.on.includes('colour')) return
+      const rest = await makeNotices(input, addDays(today, AHEAD), MONTH - AHEAD)
+      if (live) setCount(list.length + rest.length)
     })
     return () => {
       live = false
@@ -121,6 +135,12 @@ export default function RemindersPage() {
                 </span>
                 <span className="rem-state small" aria-hidden="true">{on ? w.on : w.off}</span>
               </button>
+              {k === 'festival' && on && others.length > 0 && (
+                <label className="rem-also">
+                  <input type="checkbox" checked={!!s.followed} onChange={(e) => change({ followed: e.target.checked })} />
+                  <span>{w.followed(others.map((o) => ORIGIN_NAMES[lang][o]).join(lang === 'th' ? ' ' : ', '))}</span>
+                </label>
+              )}
               {k === 'goodDay' && on && (
                 <label className="rem-field">
                   <span className="small">{w.goodDayFor}</span>
@@ -158,6 +178,7 @@ export default function RemindersPage() {
         ) : (
           <p className="muted">{anyOn ? w.noneSoon : w.noneOn}</p>
         )}
+        {count !== null && <p className="small">{w.count(count)}</p>}
         <p className="small muted">{isUnfilled(person) ? w.noPerson : w.workedOutFor(personLabel(person, people.people.indexOf(person), lang))}</p>
         {way === 'app' && <p className="small muted">{w.late}</p>}
       </section>

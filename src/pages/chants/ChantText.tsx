@@ -3,12 +3,13 @@
 import type { CSSProperties } from 'react'
 import { useWords } from '../../core/text/t.ts'
 import { useLang } from '../../i18n/lang.ts'
+import type { ChantPart } from '../../sections/chants/types.ts'
 import { chantSound } from '../../sections/chants/sound.ts'
 import { CHANT_SIZES, SIZE_REM, setChantSize, useChantSize } from './chantSize.ts'
 import { CHANT_WORDS } from './words.ts'
 import './chants.css'
 
-export function ChantText({ text, sound }: { text: string; sound?: string }) {
+export function ChantText({ text, sound, original }: { text: string; sound?: string; original?: ChantPart['original'] }) {
   const [lang] = useLang()
   const size = useChantSize()
   const sounds = lang === 'en' ? (sound ?? chantSound(text)).split('\n') : []
@@ -28,6 +29,11 @@ export function ChantText({ text, sound }: { text: string; sound?: string }) {
           {sounds[i] && <p className="chant-sound">{sounds[i]}</p>}
         </div>
       ))}
+      {original && (
+        <p lang={original.lang} className="chant-original">
+          {original.text}
+        </p>
+      )}
     </div>
   )
 }

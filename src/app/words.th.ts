@@ -23,6 +23,7 @@ export const TH: AppWords = {
   placeMore: 'เพิ่มเติม',
   subCalendar: 'ปฏิทิน',
   subGoodDays: 'หาฤกษ์',
+  subMonthDays: 'ฤกษ์รายเดือน',
   reminders: 'แจ้งเตือน',
   remindersNote: 'วันพระ เทศกาล วันดี และสีประจำวัน',
   wallpaper: 'วอลเปเปอร์สีมงคล',

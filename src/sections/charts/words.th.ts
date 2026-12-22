@@ -18,6 +18,8 @@ export const TH: ChartsSectionWords = {
   findTheBestDays: 'หาวันและเวลาดี จะย้ายบ้าน เริ่มงาน หรือออกรถ',
   calendar: 'ปฏิทิน',
   calendarNote: 'วันดีและวันที่ต้องระวัง ตามปฏิทินของแต่ละศาสตร์',
+  monthDays: 'ฤกษ์รายเดือน',
+  monthDaysNote: 'ฤกษ์ออกรถ แต่งงาน ขึ้นบ้านใหม่ของแต่ละเดือน',
   export: 'เอาดวงไปถาม AI',
   exportNote: 'รวมดวงเป็นไฟล์เดียว เอาไปถาม AI ต่อได้',
 }

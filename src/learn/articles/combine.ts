@@ -6,7 +6,7 @@ export const COMBINE_EN: Article = {
   id: 'combine',
   name: 'How we combine the arts',
   native: '合參',
-  summary: 'Nine arts read each day, month and match. This is how the app turns their answers into one result, and what it shows when they disagree.',
+  summary: 'The arts you chose read each day, month and match. This is how the app turns their answers into one result, and what it shows when they disagree.',
   sections: [
     {
       heading: 'Each art answers topic by topic',
@@ -21,7 +21,7 @@ export const COMBINE_EN: Article = {
       paras: ['Arts from the same tradition often share their roots, so they are averaged together first. The three Chinese arts count as one voice, the same as the two Western ones or the single Korean one.'],
       list: [
         { lead: 'Chinese', term: '中華', text: 'Bazi with the Chinese almanac, Zi Wei Dou Shu and feng shui.' },
-        { lead: 'Japanese', term: '日本', text: 'Nine Star Ki with the 六曜 days. Both came to Japan from Chinese books, but Japan uses them in its own way, so it has its own voice.' },
+        { lead: 'Japanese', term: '日本', text: 'Nine Star Ki with the 六曜 days. Both came to Japan from Chinese books, but Japan uses them in its own way, so it has its own voice. Sukuyō, for those who add it, is counted here too, so Japan still has one voice.' },
         { lead: 'Korean', term: '한국', text: 'Saju.' },
         { lead: 'Thai and Indian', term: 'ไทย · भारत', text: 'Thai astrology and Indian astrology.' },
         { lead: 'Western', text: 'Western astrology and numerology.' },

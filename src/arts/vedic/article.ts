@@ -75,6 +75,14 @@ export const vedic: Article = {
       ],
     },
     {
+      heading: 'How it differs from Thai astrology',
+      paras: [
+        'The two share the same roots: the twelve signs, the nine planets with Rahu and Ketu, and the Moon’s 27 star groups all came to Thailand from India. Thailand then built rules of its own on the weekday of birth, and kept its own old way of working out the planets.',
+        'In this app, the Thai reading starts from the weekday (ทักษา) and uses the old Thai almanac’s sums (สุริยยาตร). Its day begins at 06:00. The Indian reading starts from the star group the Moon was in, and uses modern astronomy. Its day begins at sunrise. A planet near the edge of a sign can therefore stand in one sign in the Thai chart and in the next in the Indian one.',
+        'Thai astrology is handy for colours and for what a day is good for. Indian astrology is strong on when things happen in a life, on the hours of a day, and on matching couples. When the two disagree, neither one is wrong.',
+      ],
+    },
+    {
       heading: 'How it is used today',
       paras: [
         'Astrology is widely used across India and Nepal and in the Indian diaspora. Matrimonial adverts and websites often list the birth star station, the Moon sign or whether the person has the Mars fault, and online services print matching scores in seconds. Printed panchangs are still sold each year in many languages.',
@@ -91,9 +99,9 @@ export const vedic: Article = {
     {
       heading: 'In Holy Moo',
       paras: [
-        'The app casts the chart with the Lahiri gap (ayanamsa), mean nodes and whole-sign houses, and draws it in the North or South Indian style. It shows the main chart (rashi) with the ninths chart for marriage (navamsa, D9) and the tenths chart for career (dasamsa, D10), each planet’s star station, quarter and dignity, whether it is too close to the Sun (combust) or seems to move backwards (retrograde), and the almanac for the birth day. Without a birth time it leaves out the rising sign and houses.',
+        'The app casts the chart with the Lahiri gap (ayanamsa), mean nodes and whole-sign houses, and draws it in the North or South Indian style. It shows the main chart (rashi) with the ninths chart for marriage (navamsa, D9) and the tenths chart for career (dasamsa, D10), with more charts for home, children, parents and study (D4, D7, D12 and D24) folded under them, each planet’s star station, quarter and dignity, whether it is too close to the Sun (combust) or seems to move backwards (retrograde), and the almanac for the birth day. Without a birth time it leaves out the rising sign and houses.',
         'It works out the planet periods (Vimshottari dasha) to the third level, finds the main combinations (yogas: Gajakesari, Budhaditya, the Pancha Mahapurusha, raja and dhana yogas, the yogakaraka, Neecha Bhanga) and the faults (doshas: Kuja, Kemadruma, Kaal Sarp, with a note that the main old textbook leaves it out), says how rare each combination is, and gives the dates of Saturn’s seven and a half years (Sade Sati), weighed by the points Saturn has in your own chart (Ashtakavarga). It then writes a reading.',
-        'The Indian calendar shows the daily almanac (panchang) with ending times, Rahu’s period and the other stretches to avoid, holy days such as Ekadashi, and your own star and Moon strength for the day (Tara Bala, Chandra Bala). Good days choose times by the rules for choosing times (muhurta). Compatibility runs the 36-point marriage match (Ashtakoota Guna Milan) with the Mars fault (Mangal dosha), and Year ahead marks when your planet period (dasha) and sub-period change.',
+        'The Indian calendar shows the daily almanac (panchang) with ending times, Rahu’s period and the other stretches to avoid, holy days such as Ekadashi, special days such as Guru Pushya, when people buy gold, and your own star and Moon strength for the day (Tara Bala, Chandra Bala). Good days choose times by the rules for choosing times (muhurta). Compatibility runs the 36-point marriage match (Ashtakoota Guna Milan) with the Mars fault (Mangal dosha), and Year ahead marks when your planet period (dasha) and sub-period change.',
       ],
     },
   ],

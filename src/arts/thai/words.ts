@@ -113,9 +113,6 @@ export const EN: ThaiWords = {
     weak: (ds) => `It is weak where it stands (${dignityList(ds)}), so you gain most by building patiently and choosing your company with care.`,
     even: 'It holds no special strength or weakness in that sign, so the planets that touch it decide much of its tone.',
     plain1: (h) => `Much of your life energy goes into ${PLAIN_HOUSE[h - 1]}, so that part of life shapes you more than most.`,
-    plainStrong: 'This part of your chart is strong, so you tend to stand on firm ground in life.',
-    plainWeak: 'This part of your chart is weaker, so you do best by building patiently and choosing your company with care.',
-    plainEven: 'This part of your chart is neither strong nor weak, so the people and events around you shape much of how it plays out.',
   },
   planets: {
     title: 'The planets in your chart',
@@ -206,7 +203,6 @@ export const EN: ThaiWords = {
     p2: (o) => `Within it, the sub-period of ${dayPlanetName(o.planet)} runs from ${fmtDate(o.start)} to ${fmtDate(o.end)}, adding ${MAHA_TEXT[o.planet]}.`,
     p3: (age, p) => `This year (running age ${age}), the yearly wheel (ทักษาจร) lands on ${dayPlanetName(p)}: expect ${MAHA_TEXT[p]}.`,
     plain1: (p, end) => `Thai astrology splits life into eight long chapters. You are now in one about ${PLAIN_MAHA[p].theme}, which runs until ${fmtDate(end)}. ${PLAIN_MAHA[p].tip}`,
-    plain2: (p, end) => `Inside it, a shorter stretch until ${fmtDate(end)} adds ${PLAIN_MAHA[p].theme}.`,
     plain3: (p) => `This year leans towards ${PLAIN_MAHA[p].theme}. ${PLAIN_MAHA[p].tip}`,
     bullet: (r) => `${dayPlanetName(r.lord)}: age ${r.startAge} (${fmtDate(r.start)} to ${fmtDate(r.end)}), ${MAHA_TEXT[r.lord]}.`,
   },

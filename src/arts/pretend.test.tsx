@@ -9,11 +9,15 @@ vi.hoisted(() => {
 })
 vi.mock('./base.ts', async (load) => {
   const real = await load<typeof import('./base.ts')>()
-  const add = <T,>(xs: readonly T[]) => [...xs, 'pretend' as T]
+  // The app's own later arts are left out, so the pretend one is the only art that came after the first nine.
+  const own = (xs: readonly ArtId[]) => real.firstNine(xs)
+  const add = (xs: readonly ArtId[]) => [...own(xs), 'pretend' as ArtId]
   const base = { ...real.ART_BASE.ninestar, id: 'pretend', names: { ...real.ART_BASE.ninestar.names, short: { en: 'Pretend', th: 'สมมติ' } } }
-  const ORDER = { ...real.ORDER, info: add(real.ORDER.info), culture: add(real.ORDER.culture), articles: add(real.ORDER.articles) }
+  const ORDER = { ...Object.fromEntries(Object.entries(real.ORDER).map(([k, xs]) => [k, own(xs)])), info: add(real.ORDER.info), culture: add(real.ORDER.culture), articles: add(real.ORDER.articles) }
   return { ...real, ORDER, ART_IDS: ORDER.info, ART_BASE: { ...real.ART_BASE, pretend: base } }
 })
+vi.mock('./lateArts.ts', () => ({ LATE_ARTS: {} }))
+vi.mock('./lateParts.ts', () => ({ LATE_PARTS: {} }))
 vi.mock('./registry.ts', async (load) => {
   const real = await load<typeof import('./registry.ts')>()
   const { info, article } = real.ARTS.ninestar
@@ -25,6 +29,7 @@ vi.mock('./views.ts', async (load) => {
   return { ...real, ART_VIEWS: { ...real.ART_VIEWS, pretend: () => <p>The pretend reading</p> } }
 })
 import { act } from 'react'
+import type { ArtId } from './ids.ts'
 import { createRoot, type Root } from 'react-dom/client'
 import { DEFAULT_FORM } from '../chart/formState.ts'
 import { _resetPeopleCache } from '../people/people.ts'

@@ -3,7 +3,7 @@
 import { getTradition } from '../shared/tradition.ts'
 import type { ArtId } from '../arts/ids.ts'
 import { chosenArts, loadArt, pageChoice } from '../pages/gooddays/choices.ts'
-import { getLensState, lensArts, lensView, shownOrigins, type LensState } from '../shared/lens/lens.ts'
+import { getLensState, lensArts, lensCultures, lensView, shownOrigins, type LensState } from '../shared/lens/lens.ts'
 import { getLang } from '../i18n/lang.ts'
 import { activePerson, getPeople, type Person } from '../people/people.ts'
 import { personFor } from '../people/usePerson.ts'
@@ -29,12 +29,14 @@ export function planInput(): PlanInput {
   const p = reminderPerson(s)
   const state = getLensState()
   const { lens } = state
+  const settings = getReminders()
   return {
-    settings: getReminders(),
+    settings,
     person: personFor(s, p).view?.views ?? null,
+    ...(p.id !== s.meId && s.people.length > 1 && p.form.name.trim() && { who: p.form.name.trim() }),
     arts: lensArts(lens),
     goodDayArts: goodDayArts(state),
-    cultures: shownOrigins(lens),
+    cultures: settings.followed ? shownOrigins(lens) : lensCultures(lens),
     own: getTradition(),
     lang: getLang(),
     vows: VOWS?.(p.id) ?? [],

@@ -4,9 +4,12 @@ import { DAY_TH as DAY } from '../../calendar/gooddays/weekdays.ts'
 import { thaiList as list } from '../../i18n/thai.ts'
 import { DAY_PLANET_TH, S, type DayPlanet } from './thai.ts'
 import { TH as THAI } from './words.th.ts'
-import type { ThaiGdWords } from './goodDaysWords.ts'
+import type { MoonWhen, ThaiGdWords } from './goodDaysWords.ts'
 
 const reukText = (r: S.ReukGroup) => THAI.reuk[r].replace(/^ฤกษ์ของ\S+\s*/, '')
+
+const at = (o: MoonWhen) => (!o ? 'วันนี้' : o.from ? (o.to ? `ช่วง ${o.from}–${o.to} น. ` : `ตั้งแต่ ${o.from} น. `) : `ก่อน ${o.to} น. `)
+const CONTESTED = 'บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง'
 
 export const THAI_GD_TH: ThaiGdWords = {
   thongchai: 'วันธงชัย วันดีที่สุดของปีนี้สำหรับเริ่มงาน',
@@ -15,7 +18,7 @@ export const THAI_GD_TH: ThaiGdWords = {
   ubat: 'วันอุบาทว์ของปีนี้',
   lokaBlock: 'วันโลกาวินาศ วันที่ต้องเลี่ยงที่สุดของปีนี้ถ้าจะเริ่มเรื่องใหม่',
   loka: 'วันโลกาวินาศของปีนี้',
-  kalaBoth: (names) => `วันนี้เป็นทั้ง${names.join('และ')} งดงานมงคลไว้ก่อนดีกว่า`,
+  kalaBoth: (names) => `วันนี้เป็นทั้ง${names.join('และ')} งดงานมงคลไว้ก่อนดีกว่า ${CONTESTED}`,
   goodDithi: (names) => `ดิถีดี: ${list(names)}`,
   banBlock: (names) => `วันนี้ตำราให้เลี่ยงงานมงคล: ${list(names)}`,
   ban: (names) => `วันที่ตำราให้เลี่ยง: ${list(names)}`,
@@ -34,10 +37,10 @@ export const THAI_GD_TH: ThaiGdWords = {
   noHaircutWednesday: 'ธรรมเนียมให้เลี่ยงตัดผมวันพุธ',
   noCremationFriday: 'ธรรมเนียมให้เลี่ยงงานฌาปนกิจวันศุกร์',
   phaophi15: 'เผาผี 15: เลี่ยงงานฌาปนกิจวัน 15 ค่ำ',
-  reukSuits: (r) => `ช่วงเช้าดวงจันทร์อยู่${S.REUK_TH[r]} (${THAI.reuk[r]}) เหมาะกับเรื่องนี้`,
-  reukInstalments: `ช่วงเช้าดวงจันทร์อยู่${S.REUK_TH.thalittho} (${THAI.reuk.thalittho}) เหมาะกับรถที่ซื้อแบบผ่อน ถ้าจ่ายสดก็ไม่ได้ช่วยอะไรเพิ่ม`,
-  reukHarsh: (r) => `ช่วงเช้าดวงจันทร์อยู่${S.REUK_TH[r]} (${THAI.reuk[r]}) เป็นฤกษ์ที่ตำราให้เลี่ยง`,
-  reukPlain: (r) => `ช่วงเช้าดวงจันทร์อยู่${S.REUK_TH[r]} (${THAI.reuk[r]})`,
+  reukSuits: (r, o) => `${at(o)}ดวงจันทร์อยู่${S.REUK_TH[r]} (${THAI.reuk[r]}) เหมาะกับเรื่องนี้`,
+  reukInstalments: (o) => `${at(o)}ดวงจันทร์อยู่${S.REUK_TH.thalittho} (${THAI.reuk.thalittho}) เหมาะกับรถที่ซื้อแบบผ่อน ถ้าจ่ายสดก็ไม่ได้ช่วยอะไรเพิ่ม`,
+  reukHarsh: (r, o) => `${at(o)}ดวงจันทร์อยู่${S.REUK_TH[r]} (${THAI.reuk[r]}) เป็นฤกษ์ที่ตำราให้เลี่ยง`,
+  reukPlain: (r, o) => `${at(o)}ดวงจันทร์อยู่${S.REUK_TH[r]} (${THAI.reuk[r]})`,
   best: (o) => `${o.from}–${o.to} (ยาม${o.night ? 'กลางคืน' : 'กลางวัน'}ที่ ${o.index} ดาว${DAY_PLANET_TH[o.planet]}เป็นเจ้ายาม${o.why.length ? `: ${list(o.why)}` : ''})`,
   anyTime: (o) => (o.harsh ? `ดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีเกือบทั้งวัน ถ้าจะทำวันนี้ ช่วงที่ดีที่สุดคือ ${o.from}–${o.to} น.` : `ไม่มีช่วงไหนเด่นกว่ากัน ถ้าจะทำวันนี้ ช่วง ${o.from}–${o.to} น. ใช้ได้เท่ากันหมด`),
   rahuNightBad: 'ตั้งแต่ 18:00 น. เป็นวันพุธกลางคืน เวลาของราหู ดาวกาลกิณีของคุณ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น',
@@ -61,7 +64,7 @@ export const THAI_GD_PLAIN_TH: ThaiGdWords = {
   ubat: withTerm('วันที่ต้องเลี่ยงของปีนี้', 'วันอุบาทว์'),
   lokaBlock: withTerm('วันที่ต้องเลี่ยงที่สุดของปีนี้ถ้าจะเริ่มเรื่องใหม่', 'วันโลกาวินาศ'),
   loka: withTerm('วันไม่ดีประจำปีนี้', 'วันโลกาวินาศ'),
-  kalaBoth: (names) => withTerm('วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคลไว้ก่อนดีกว่า', names.join(' + ')),
+  kalaBoth: (names) => withTerm('วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคลไว้ก่อนดีกว่า ' + CONTESTED, names.join(' + ')),
   goodDithi: (names) => withTerm('ข้างขึ้นข้างแรมวันนี้ถือว่าดี', `ดิถี ${list(names)}`),
   banBlock: (names) => withTerm('ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล', list(names)),
   ban: (names) => withTerm('ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยง', list(names)),
@@ -74,10 +77,10 @@ export const THAI_GD_PLAIN_TH: ThaiGdWords = {
   samrot7: (friday) => withTerm(`เลี่ยงแต่งงานวันขึ้นหรือแรม 7 ค่ำ${friday ? ' โดยเฉพาะถ้าตรงกับวันศุกร์' : ''}`, 'สมรส 7'),
   riangmon: withTerm('วันแต่งงานตามธรรมเนียม', 'ดิถีเรียงหมอน'),
   phaophi15: withTerm('เลี่ยงงานฌาปนกิจวัน 15 ค่ำ', 'เผาผี 15'),
-  reukSuits: (r) => withTerm(`ดวงจันทร์ช่วงเช้าเหมาะกับเรื่องนี้ ${reukText(r)}`, S.REUK_TH[r]),
-  reukInstalments: withTerm('ดวงจันทร์ช่วงเช้าเหมาะกับรถที่ซื้อแบบผ่อน ถ้าจ่ายสดก็ไม่ได้ช่วยอะไรเพิ่ม', S.REUK_TH.thalittho),
-  reukHarsh: (r) => withTerm(`ช่วงเช้าดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ${reukText(r)}`, `${S.REUK_TH[r]} ฤกษ์ร้าย`),
-  reukPlain: (r) => withTerm(`ดวงจันทร์ช่วงเช้า ${reukText(r)}`, S.REUK_TH[r]),
+  reukSuits: (r, o) => withTerm(`${at(o)}ดวงจันทร์เหมาะกับเรื่องนี้ ${reukText(r)}`, S.REUK_TH[r]),
+  reukInstalments: (o) => withTerm(`${at(o)}ดวงจันทร์เหมาะกับรถที่ซื้อแบบผ่อน ถ้าจ่ายสดก็ไม่ได้ช่วยอะไรเพิ่ม`, S.REUK_TH.thalittho),
+  reukHarsh: (r, o) => withTerm(`${at(o)}ดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ${reukText(r)}`, `${S.REUK_TH[r]} ฤกษ์ร้าย`),
+  reukPlain: (r, o) => withTerm(`${at(o)}ดวงจันทร์${reukText(r)}`, S.REUK_TH[r]),
   best: (o) =>
     withTerm(`${o.from}–${o.to}${o.why.length ? `: ${list(o.why.map(textOf))}` : ''}`, `ยามอัฐกาล ยาม${o.night ? 'กลางคืน' : 'กลางวัน'}ที่ ${o.index} ดาว${DAY_PLANET_TH[o.planet]}`, ...o.why.map(termOf)),
   rahuNightBad: withTerm('ตั้งแต่ 18:00 น. คืนนี้เป็นช่วงที่คุณต้องระวังที่สุดของสัปดาห์ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น', 'พุธกลางคืน ราหู กาลกิณี'),

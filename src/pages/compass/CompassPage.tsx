@@ -23,6 +23,7 @@ import { facingFrom, roundHalf, sittingFrom, type Stance } from '../../sections/
 import { MountainRing, NatalGrid } from '../../sections/compass/chart.tsx'
 import { allMountains, houseAnswer, houseSections, mansionWords, measureNote, mountainOf, palaceName, periodFor, saveHouse, sectorWords, type HouseAnswer, type Palace } from '../../sections/compass/reading.ts'
 import type { CompassWindow } from '../../sections/compass/sensor.ts'
+import { Elsewhere } from './Elsewhere.tsx'
 import { useCompass } from './useCompass.ts'
 import { COMPASS_WORDS } from './words.ts'
 import type { CompassWords } from './words.types.ts'
@@ -312,6 +313,11 @@ export default function CompassPage({ go, win }: TabProps & { win?: CompassWindo
       {answer && (
         <Fold main title={w.why} openTitle={w.whyOpen}>
           <Why key={`${answer.facingDeg}-${answer.period}`} a={answer} w={w} lang={lang} sections={sections} />
+        </Fold>
+      )}
+      {answer && (
+        <Fold key={answer.facingDeg} title={w.elsewhereTitle} className="world-fold">
+          <Elsewhere facing={answer.facingDeg} />
         </Fold>
       )}
       <Fold title={w.howHoldTitle}>

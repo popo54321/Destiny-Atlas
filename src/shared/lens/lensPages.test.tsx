@@ -77,10 +77,10 @@ describe('the header button', () => {
   it('names the choice and changes it from its panel', () => {
     show(<LensSwitch />, { lens: 'all', combine: false, chosen: true })
     const pill = box.querySelector<HTMLButtonElement>('.lens-pill')!
-    expect(pill.textContent).toContain('Everything')
+    expect(pill.textContent).toContain('The first nine arts')
     // The label is on the button itself, not only in its accessible name (J47).
     expect(pill.querySelector('.lens-pill-label')!.textContent).toContain('What to see')
-    expect(pill.getAttribute('aria-label')).toBe('What to see: Everything')
+    expect(pill.getAttribute('aria-label')).toBe('What to see: The first nine arts')
     act(() => pill.click())
     expect(box.querySelector('[role="dialog"]')).not.toBeNull()
     expect(box.querySelectorAll('.lens-region ul')).toHaveLength(0)
@@ -95,20 +95,20 @@ describe('the header button', () => {
     expect(box.querySelector('.lens-mine')).toBeNull()
     expect(button('East Asia').textContent).toContain('1 of 3 on')
     act(() => row('All of East Asia').click())
-    expect(getLensState().lens).toBe('mix:chinese+korean+japanese')
+    expect(getLensState().lens).toBe('mix:korean+chinese+japanese+art.sukuyo')
     expect(box.querySelector('.lens-combine')).not.toBeNull()
     // Anything can be added to it, and a second tap takes it off.
     act(() => button('The West').click())
     act(() => row('Western').click())
-    expect(getLensState().lens).toBe('mix:chinese+korean+japanese+western')
-    expect(pill.textContent).toContain('+ 3 more')
+    expect(getLensState().lens).toBe('mix:korean+chinese+japanese+art.sukuyo+western')
+    expect(pill.textContent).toContain('+ 4 more')
     expect(row('Western').getAttribute('aria-pressed')).toBe('true')
     act(() => row('Western').click())
-    expect(getLensState().lens).toBe('mix:chinese+korean+japanese')
+    expect(getLensState().lens).toBe('mix:korean+chinese+japanese+art.sukuyo')
     expect(row('Western').getAttribute('aria-pressed')).toBe('false')
     // Korean comes off from "Your choice" too, with no hunting for its region.
     act(() => box.querySelector<HTMLButtonElement>('[aria-label="Take off Korean"]')!.click())
-    expect(getLensState().lens).toBe('mix:chinese+japanese')
+    expect(getLensState().lens).toBe('mix:chinese+japanese+art.sukuyo')
     act(() => button('Done').click())
     expect(box.querySelector('[role="dialog"]')).toBeNull()
   })
@@ -134,7 +134,8 @@ describe('the header button', () => {
     act(() => button('Done').click())
     expect(box.querySelector('[role="dialog"]')).toBeNull()
     act(() => button('Show me everything for now').click())
-    expect(getLensState()).toEqual({ lens: 'all', combine: false, chosen: true })
+    // Someone who starts now gets every art, and later ones as they come.
+    expect(getLensState()).toEqual({ lens: 'world', combine: false, chosen: true })
     expect(box.querySelector('.lens-welcome')).toBeNull()
   })
 })

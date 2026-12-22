@@ -1,7 +1,7 @@
 // The five places of the bottom bar (ROADMAP J17) and which tabs sit in each. The tabs
 // themselves and their addresses (#today, #read, #chart…) are unchanged; a place only
-// groups them. Today, Me (Readings and Year ahead), Calendar (the calendars and Good
-// days), Together (Compatibility) and More (everything else). The home page belongs to
+// groups them. Today, Me (Readings and Year ahead), Calendar (the calendars, Good
+// days and the month's Thai good days), Together (Compatibility) and More (everything else). The home page belongs to
 // no place.
 import type { AppWords } from './words.types.ts'
 
@@ -23,13 +23,13 @@ export const MORE_ORDER: readonly string[] = ['short', 'charms', 'pray', 'chants
 export const PLACES: readonly Place[] = [
   { id: 'today', icon: '☀️', label: 'placeToday', tabs: ['today'] },
   { id: 'me', icon: '📜', label: 'placeMe', tabs: ['read', 'year'] },
-  { id: 'calendar', icon: '📅', label: 'placeCalendar', tabs: ['calendar', 'gooddays'] },
+  { id: 'calendar', icon: '📅', label: 'placeCalendar', tabs: ['calendar', 'gooddays', 'monthdays'] },
   { id: 'together', icon: '🤝', label: 'placeTogether', tabs: ['match'] },
   { id: 'more', icon: '☰', label: 'placeMore', tabs: ['more', ...MORE_ORDER] },
 ]
 
 /** The labels of the tabs at the top of a place with more than one tab. Readings and Year ahead keep their own tab names. */
-export const SUB_LABELS: Readonly<Record<string, keyof AppWords>> = { calendar: 'subCalendar', gooddays: 'subGoodDays' }
+export const SUB_LABELS: Readonly<Record<string, keyof AppWords>> = { calendar: 'subCalendar', gooddays: 'subGoodDays', monthdays: 'subMonthDays' }
 
 /** The place a tab sits in: the home page has none, and a tab no place names (a new section's) goes under More. */
 export function placeOf(tab: string): Place | null {

@@ -54,6 +54,7 @@ export const TH: MatchPageWords = {
   twoPeople: 'คนสองคน',
   pair: (a, b) => `${a} กับ ${b}`,
   why: 'ทำไม',
+  oneArtTie: (art) => `${art}บอกว่าเป็นคู่แบบไหน ไม่ได้ให้คะแนน`,
   oneArtGives: (art, score) => `${art}ให้คู่นี้ ${score} จาก 100 คะแนน`,
   addAPerson: 'เพิ่มคน',
   toBirthDetails: 'ไปที่ข้อมูลวันเกิด',

@@ -15,4 +15,6 @@ export type FirstArt = (typeof FIRST_NINE)[number]
 /** An art that loads on its own. An id added to ArtId must have a line in this list, or the build fails. */
 export type LateArt = Exclude<ArtId, FirstArt>
 
-export const LATE_ARTS: Record<LateArt, () => Promise<ArtModule>> = {}
+export const LATE_ARTS: Record<LateArt, () => Promise<ArtModule>> = {
+  sukuyo: () => import('./sukuyo/index.ts').then((m) => m.sukuyo),
+}

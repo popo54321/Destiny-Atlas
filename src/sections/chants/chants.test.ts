@@ -4,6 +4,8 @@ import { DAY_BUDDHAS, itipisoColumn, type BirthDay } from '../birth/birthday.ts'
 import { PLACES } from '../pray/data.ts'
 import { CHANTS, LINKED_CHANTS, chantById, chantsForPlace } from './data.ts'
 import { NAMO } from './everyday.ts'
+import { OTHER_CHANTS, OTHER_VOWS } from './others.ts'
+import WORLD from './world.ts'
 import { GANESHA_LINE, LAKSHMI_LINE, UMA_LINE } from './lines.ts'
 import { chantSound } from './sound.ts'
 import { CHANT_GROUPS } from './types.ts'
@@ -71,6 +73,49 @@ describe('the chants', () => {
     const woven = Array.from({ length: 56 }, (_, i) => cols[i % 8][Math.floor(i / 8)]).join('')
     // The column text spells ปุริสะธัมมะ with ธ; the pages of the full chant print ท (ปุริสะทัมมะ), as Pali purisadamma.
     expect(bare(chantById('itipiso')!.parts[0].text)).toBe(woven.replace('ปุริสะธัมมะ', 'ปุริสะทัมมะ'))
+  })
+})
+
+describe('the prayers and vows of other peoples (J106)', () => {
+  const chants = [...OTHER_CHANTS, ...WORLD.chants]
+  const vows = [...OTHER_VOWS, ...WORLD.vows]
+  it('says whose each prayer is and who may say it, in Thai letters with a sound, and never starts with the Namo', () => {
+    expect(chants.length).toBeGreaterThanOrEqual(7)
+    for (const c of chants) {
+      expect(c.group, c.id).toBe('world')
+      expect(c.origins?.length, c.id).toBeGreaterThan(0)
+      expect(c.welcome?.en, c.id).toMatch(/^Yes\./)
+      expect(c.namo, c.id).toBe(false)
+      for (const p of c.parts) {
+        expect(p.text, c.id).toMatch(/^[฀-๿ \n]+$/)
+        const sound = p.sound ?? chantSound(p.text)
+        expect(sound, c.id).not.toMatch(THAI)
+        expect(sound.split('\n'), c.id).toHaveLength(p.text.split('\n').length)
+      }
+    }
+    expect(chantById('navkar')).toBeTruthy()
+  })
+  it('has sources, both languages and no English letters in the Thai', () => {
+    const all = [...chants, ...vows]
+    expect(new Set(all.map((x) => x.id)).size).toBe(all.length)
+    for (const x of all) {
+      for (const s of x.sources) expect(s.url, x.id).toMatch(/^https:\/\//)
+      for (const p of pairs(x)) {
+        expect(p.en.trim(), x.id).toBeTruthy()
+        expect(p.th, x.id).toMatch(THAI)
+        expect(p.th, x.id).not.toMatch(/[A-Za-z]|—|ๆ[ก-๙]/)
+      }
+    }
+  })
+  it('promises nothing and frightens nobody', () => {
+    for (const p of [...chants, ...vows].flatMap((x) => pairs(x))) {
+      expect(p.en).not.toMatch(/bad luck|punish|curse|die\b|death|illness|sick|\bsins?\b|will come true/i)
+      expect(p.th).not.toMatch(/โชคร้าย|ลงโทษ|สาปแช่ง|ความตาย|เสียชีวิต|ป่วย|โรค|บาป|เคราะห์/)
+    }
+  })
+  it('points only at places in Places to pray', () => {
+    const ids = PLACES.map((p) => p.id)
+    for (const v of vows) if (v.place) expect(ids, v.id).toContain(v.place)
   })
 })
 

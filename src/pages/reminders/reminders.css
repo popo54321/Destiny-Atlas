@@ -19,3 +19,5 @@
 .rem-notice { padding: 0.7rem 0.9rem; border-radius: 14px; background: var(--moo-gold-soft); color: #4a3600; }
 .rem-notice p { margin: 0.2rem 0 0; white-space: pre-line; }
 @media (prefers-reduced-motion: reduce) { .rem-switch, .rem-knob { transition: none; } }
+.rem-also { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
+.rem-also input { flex: none; width: 1.3rem; height: 1.3rem; }

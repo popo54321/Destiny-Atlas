@@ -100,6 +100,9 @@ const EN: CompassWords = {
   fullReading: 'The full house reading',
   details: 'Details for feng shui readers',
 
+  elsewhereTitle: 'This direction in other traditions',
+  elsewhereIntro: (dir) => `The front of your home faces ${dir}. Here is what other peoples connect with that side. Each one is a custom of its own, so don’t add them up, and none of them changes the reading above.`,
+  elsewhereNone: (dir) => `nothing about the ${dir}`,
   howHoldTitle: 'How to hold the phone',
   howHold: [
     'Feng shui reads a house from its front: usually the side with the main door, the street or the most light. In a condo this page uses the balcony or the largest window. Some teachers use the building’s main entrance or the condo’s own door; they don’t all agree. Choose Condo or flat under Adjust.',
@@ -121,7 +124,7 @@ const EN: CompassWords = {
     'A phone’s compass senses the Earth’s magnetism, so iron and magnets nearby throw it off: a steel door or frame, a car, railings, a fridge, speakers, a magnetic phone case or a wallet with magnets. Step away from them, or take the case off.',
     'In a building with a steel frame the reading can be 10° or more out. The doorway, or a step outside it, is better than the middle of a room.',
     'If the phone says it isn’t sure, move it slowly in a figure of eight a few times, then try again.',
-    'A phone points to magnetic north. In Thailand that is less than 1° from true north, so the difference doesn’t matter, and a luopan reads magnetic north too.',
+    'A phone points to magnetic north. In Thailand that is less than 1° from true north, so the difference doesn’t matter, and a luopan reads magnetic north too. In some countries it is more: about 16° in Maine, in the north-east of the United States. For the traditions that go by the Sun, a direction near an edge may then belong to the next side.',
     'No compass on this phone or computer? Use a hand compass, or a map app that shows north, and type the degrees in.',
   ],
 }

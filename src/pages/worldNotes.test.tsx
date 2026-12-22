@@ -48,10 +48,14 @@ function show(el: ReactElement, lens: string, lang = 'en'): string {
 const page = { go: () => {}, tabs: [] }
 
 describe('a page that has only the Thai way', () => {
-  it.each([['Chants', <ChantsPage key="p" {...page} />], ['Lucky numbers', <NamesPage key="p" {...page} />]])('%s says so to someone who didn’t choose Thai, and nothing to a Thai reader', (_, el) => {
-    expect(show(el, 'culture:western')).toContain('Everything on this page is the Thai way')
-    expect(show(el, 'mix:korean+japanese', 'th')).toContain('หน้านี้เป็นแบบไทยทั้งหมด')
-    for (const lens of ['culture:thai', 'mix:thai+western', 'all']) expect(show(el, lens)).not.toContain('Everything on this page is the Thai way')
+  // Chants and Lucky numbers have other peoples' entries too since J106, so they say which part is the Thai one.
+  it.each([
+    ['Chants', <ChantsPage key="p" {...page} />, 'The chants in these groups are the ones said in Thailand', 'บทในกลุ่มเหล่านี้เป็นบทที่สวดกันในไทย'],
+    ['Lucky numbers', <NamesPage key="p" {...page} />, 'The checks on this page are done the Thai way', 'การเช็กเลขในหน้านี้เป็นแบบไทย'],
+  ])('%s says so to someone who didn’t choose Thai, and nothing to a Thai reader', (_, el, en, th) => {
+    expect(show(el, 'culture:western')).toContain(en)
+    expect(show(el, 'mix:korean+japanese', 'th')).toContain(th)
+    for (const lens of ['culture:thai', 'mix:thai+western', 'all']) expect(show(el, lens)).not.toContain(en)
   })
 })
 

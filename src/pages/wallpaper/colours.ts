@@ -52,6 +52,6 @@ export function paintOf(hexes: readonly string[]): Paint {
   const inks = [...hexes]
   // A dark lucky colour gives a dark wallpaper; any other a soft, light one.
   if (lightness(main) < 0.25) return { sky: [mix(main, '#ffffff', 0.08), mix(main, '#ffffff', 0.28)], inks: inks.map((x) => mix(x, '#ffffff', 0.45)) }
-  // White on white would not show, so a very pale colour is drawn a shade deeper.
-  return { sky: [mix(main, '#ffffff', 0.78), mix(main, '#ffffff', 0.35)], inks: inks.map((x) => (lightness(x) > 0.85 ? mix(x, '#8a7b7b', 0.28) : x)) }
+  // White on white would not show, so a very pale colour is drawn a shade deeper. On a strong colour it stays white.
+  return { sky: [mix(main, '#ffffff', 0.78), mix(main, '#ffffff', 0.35)], inks: inks.map((x) => (lightness(x) > 0.85 && lightness(main) > 0.6 ? mix(x, '#8a7b7b', 0.28) : x)) }
 }

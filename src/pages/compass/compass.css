@@ -24,3 +24,9 @@
 .compass-sector { flex: 1 1 14rem; min-width: 0; }
 .compass-sector h4 { margin: 0 0 0.3rem; }
 .compass-why .fs-grid { max-width: 100%; }
+
+/* The sides in one people's custom; the side the front faces stands out. */
+.compass-sides { display: grid; gap: 0.2rem; margin: 0.5rem 0; }
+.compass-sides > div { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0.6rem; padding: 0.25rem 0.5rem; border-radius: 8px; }
+.compass-sides > .here { background: var(--moo-gold-soft); font-weight: 600; }
+.compass-sides dt, .compass-sides dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }

@@ -5,13 +5,14 @@ import type { Both } from '../content.types.ts'
 import type { PlaceKind } from '../pray/types.ts'
 import { EVERYDAY_CHANTS } from './everyday.ts'
 import { GOD_CHANTS } from './gods.ts'
+import { OTHER_CHANTS } from './others.ts'
 import { PROTECT_CHANTS } from './protect.ts'
 import type { Chant, LinkedChant } from './types.ts'
 
 const b = (en: string, th: string): Both => ({ en, th })
 
 export const CHANTS: readonly Chant[] = [...EVERYDAY_CHANTS, ...PROTECT_CHANTS, ...GOD_CHANTS]
-export const chantById = (id: string): Chant | undefined => CHANTS.find((c) => c.id === id)
+export const chantById = (id: string): Chant | undefined => [...CHANTS, ...OTHER_CHANTS].find((c) => c.id === id)
 
 const NO_OLD_SOURCE = b('We couldn’t find an old book with this prayer or who wrote it, so we only link to it.', 'ยังไม่พบตำราเก่าที่มีบทนี้หรือชื่อผู้แต่ง เลยใส่ลิงก์ไว้ให้แทน')
 

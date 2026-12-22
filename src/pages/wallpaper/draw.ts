@@ -1,9 +1,9 @@
 // Draws the lucky wallpaper on a canvas (ROADMAP J40). Holy Moo's own simple shapes: waves, clouds,
-// flowers, stars and the cow's spots. No gods, no Buddha images and no yantra (Po's rule), so the
+// flowers, stars, dots, clovers, swallows and the cow's spots. No gods, no Buddha images and no yantra (Po's rule), so the
 // picture can sit on a phone that gets put face down or in a back pocket.
 import { mix, type Paint } from './colours.ts'
 
-export const PATTERNS = ['clouds', 'waves', 'flowers', 'stars', 'spots'] as const
+export const PATTERNS = ['clouds', 'waves', 'flowers', 'stars', 'dots', 'clovers', 'swallows', 'spots'] as const
 export type Pattern = (typeof PATTERNS)[number]
 
 export interface Size {
@@ -56,6 +56,16 @@ export function scatter(size: Size, inks: number, seed: number, cols = 4): Spot[
   return out
 }
 
+/** Round dots in plain, even rows. `seed` changes how big they are and which colour comes first. */
+export function dotRows(size: Size, inks: number, seed: number): Spot[] {
+  const cols = 5 + (seed % 3)
+  const cell = size.width / cols
+  const out: Spot[] = []
+  for (let row = 0; row * cell < size.height; row++)
+    for (let c = 0; c < cols; c++) out.push({ x: cell * (c + 0.5), y: cell * (row + 0.5), r: cell * 0.24, turn: 0, ink: (row + c + seed) % inks })
+  return out
+}
+
 type Ctx = CanvasRenderingContext2D
 
 function cloud(ctx: Ctx, { x, y, r }: Spot) {
@@ -91,6 +101,54 @@ function star(ctx: Ctx, { x, y, r, turn }: Spot) {
   ctx.lineJoin = 'round'
   ctx.stroke()
   ctx.fill()
+}
+/** Always four leaves: each a heart with its point in the middle. */
+function clover(ctx: Ctx, { x, y, r, turn }: Spot) {
+  ctx.save()
+  ctx.translate(x, y)
+  ctx.rotate(turn)
+  ctx.lineWidth = r * 0.12
+  ctx.lineCap = 'round'
+  ctx.beginPath()
+  ctx.moveTo(0, 0)
+  ctx.quadraticCurveTo(r * 0.5, r * 0.35, r * 0.62, r * 0.95)
+  ctx.stroke()
+  for (let i = 0; i < 4; i++) {
+    ctx.beginPath()
+    ctx.moveTo(0, -r * 0.05)
+    ctx.bezierCurveTo(-r * 0.75, -r * 0.4, -r * 0.45, -r * 1.05, 0, -r * 0.74)
+    ctx.bezierCurveTo(r * 0.45, -r * 1.05, r * 0.75, -r * 0.4, 0, -r * 0.05)
+    ctx.fill()
+    ctx.rotate(Math.PI / 2)
+  }
+  ctx.restore()
+}
+/** A swallow seen from below: two long curved wings and a forked tail. */
+function swallow(ctx: Ctx, { x, y, r, turn }: Spot) {
+  ctx.save()
+  ctx.translate(x, y)
+  // All fly upwards, a little to one side or the other.
+  ctx.rotate((turn / Math.PI - 1) * 0.7)
+  ctx.beginPath()
+  ctx.moveTo(0, -r * 0.75)
+  for (const s of [1, -1]) {
+    const half: [number, number, number, number, number, number][] = [
+      [0.14, -0.72, 0.16, -0.55, 0.17, -0.42],
+      [0.55, -0.62, 0.95, -0.35, 1.05, 0.25],
+      [0.75, -0.08, 0.45, -0.05, 0.16, 0.08],
+      [0.14, 0.3, 0.2, 0.5, 0.36, 1],
+      [0.15, 0.75, 0.06, 0.6, 0, 0.5],
+    ]
+    if (s === 1) for (const [a, b, c, d, e, f] of half) ctx.bezierCurveTo(a * r, b * r, c * r, d * r, e * r, f * r)
+    else
+      for (let i = half.length - 1; i >= 0; i--) {
+        const [a, b, c, d] = half[i]
+        const [e, f] = i ? half[i - 1].slice(4) : [0, -0.75]
+        ctx.bezierCurveTo(-c * r, d * r, -a * r, b * r, -e * r, f * r)
+      }
+  }
+  ctx.fill()
+  ctx.restore()
 }
 function patch(ctx: Ctx, { x, y, r, turn }: Spot) {
   ctx.beginPath()
@@ -140,7 +198,7 @@ export function drawWallpaper({ size, paint, pattern, seed, cow }: WallpaperOpti
     ctx.globalAlpha = 0.28
     waves(ctx, size, paint.inks, seed)
   } else
-    for (const s of scatter(size, paint.inks.length, seed)) {
+    for (const s of pattern === 'dots' ? dotRows(size, paint.inks.length, seed) : scatter(size, paint.inks.length, seed)) {
       // Faint at the top, where the clock and the notices are, and stronger further down.
       // Mixed with the background here and not see-through, so a shape's own parts don't show where they meet.
       const down = Math.min(1, Math.max(0, s.y / size.height))
@@ -150,7 +208,13 @@ export function drawWallpaper({ size, paint, pattern, seed, cow }: WallpaperOpti
       if (pattern === 'clouds') cloud(ctx, s)
       else if (pattern === 'flowers') flower(ctx, s, paint.sky[0])
       else if (pattern === 'stars') star(ctx, s)
-      else patch(ctx, s)
+      else if (pattern === 'clovers') clover(ctx, s)
+      else if (pattern === 'swallows') swallow(ctx, s)
+      else if (pattern === 'dots') {
+        ctx.beginPath()
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2)
+        ctx.fill()
+      } else patch(ctx, s)
     }
   ctx.globalAlpha = 1
   if (cow) {

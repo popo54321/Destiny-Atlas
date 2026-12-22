@@ -12,6 +12,6 @@ export function matchCard(m: Match, purpose: Tr, summary: string | null, lang: L
     title: pick(W, lang).twoPeople,
     badge: summary ? { text: tr(MATCH_TONE_WORD[m.tone], lang), tone: m.tone } : undefined,
     lines: summary ? [summary] : [],
-    rows: m.arts.map((x) => ({ text: x.name, value: String(x.score), tone: x.tone, bar: x.score })),
+    rows: m.arts.map((x) => (x.tie ? { text: x.name, value: x.tie, tone: x.tone } : { text: x.name, value: String(x.score), tone: x.tone, bar: x.score })),
   }
 }

@@ -55,6 +55,7 @@ const EN: MatchPageWords = {
   twoPeople: 'Two people',
   pair: (a, b) => `${a} and ${b}`,
   why: 'Why?',
+  oneArtTie: (art) => `${art} names the kind of tie you have and gives no score.`,
   oneArtGives: (art, score) => `${art} gives this pair ${score} out of 100.`,
   addAPerson: 'Add a person',
   toBirthDetails: 'Open birth details',

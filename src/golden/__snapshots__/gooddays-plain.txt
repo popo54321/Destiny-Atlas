@@ -30,7 +30,7 @@
     21:00-23:00 good Pig hour ⟨丁亥⟩ | a lucky hour in the Chinese almanac; the hour's water element is good for you ⟨黃道 Yellow Path, 玉堂 Jade Hall⟩ | A lucky hour: good for study, office work and requests.
     23:00-00:00 fair Rat hour, late part, counted with the next day ⟨戊子⟩ | an unlucky hour in the Chinese almanac; the hour's water element is good for you ⟨黑道 Black Path, 白虎 White Tiger⟩ | Unlucky in the almanac, but something else in the hour helps: small things are fine.
   [thai] Fair -0.5 best 09:00–10:30: its planet is good for you (power) ⟨ยามอัฐกาล, day watch 3, จันทร์ Moon · ดาวเดช⟩
-    + The Moon this morning brings distant places, trade abroad and moving about. ⟨เทศาตรีฤกษ์⟩
+    + Until 20:19 the Moon brings distant places, trade abroad and moving about. ⟨เทศาตรีฤกษ์⟩
     ! An unlucky day of the lunar month. ⟨ดิถี ยมขันธ์, วินาศ, พิฆาต⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     00:00-01:30 fair Night block 5, Thursday night ⟨ยามกลางคืน, เสาร์ Saturn⟩ | the Moon brings distant places ⟨เทศาตรีฤกษ์⟩ | Saturn watch: good for hard, slow work and finishing things; poor for celebrations.
@@ -187,14 +187,14 @@
     19:36-21:11 poor Loss time, night ⟨Kaal choghadiya⟩ | loss: avoid new work | A period of loss: avoid new starts and spending.
     21:11-22:46 good Gain time, night ⟨Labh choghadiya⟩ | gain, good for business and study | A period of gain: good for business, buying and study.
     22:46-00:00 poor Anxiety time, night ⟨Udveg choghadiya⟩ | unsettled: avoid new work | A period of unease: avoid new starts, though dealings with government can go ahead.
-2027-01-02 wd6: Good score 30.1 (agree 2, against 1)
-  together: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+2027-01-02 wd6: Good score 30.3 (agree 3, against 1)
+  together: good 0.28, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
     work: split -0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: thai
     money: split -0.06, 2/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
     love: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     health: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
-    study: split 0, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    study: good 0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Fair -1.7 best 07:00–09:00: a lucky hour; 11:00–13:00: a lucky hour; 13:00–15:00: a lucky hour ⟨壬辰 hour · 黃道 司命 · 甲午 hour · 黃道 青龙 · 乙未 hour · 黃道 明堂⟩
     + Today is a good day in the almanac’s 12-day cycle. ⟨建除 执 Initiate⟩
@@ -216,7 +216,7 @@
     23:00-00:00 poor Rat hour, late part, counted with the next day ⟨庚子⟩ | a lucky hour in the Chinese almanac; clashes with the day itself; the hour's water element is good for you ⟨黃道 Yellow Path, 金匮 Golden Coffer · 日破⟩ | The worst hour of the day: it clashes with the day itself, so put off anything important.
   [thai] Avoid -99 best 07:30–09:00: its planet is good for you (support), the Moon brings charm ⟨ยามอัฐกาล, day watch 2, พฤหัสบดี Jupiter · ดาวมนตรี · เทวีฤกษ์⟩
     + Good for taking up a post and for dealing with bosses and officials. ⟨วันอธิบดี⟩
-    + The Moon this morning suits this: charm, beauty, arts and the favour of women. ⟨เทวีฤกษ์⟩
+    + Until 20:52 the Moon suits this: charm, beauty, arts and the favour of women. ⟨เทวีฤกษ์⟩
     ! The old books ban happy ceremonies on this day of the lunar month. ⟨วันทรธึก⟩
     ! An unlucky day of the lunar month. ⟨ดิถี ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม)⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
@@ -338,10 +338,11 @@
     19:00-21:00 good Dog hour, on travel and life away from home ⟨遷移宮 · 戊戌⟩ | brings gain ⟨貪狼 化祿⟩ | The hour’s stars help the part of your chart that rules this matter: a good time to act on it.
     21:00-23:00 fair Pig hour, on health ⟨疾厄宮 · 己亥⟩ | brings power ⟨貪狼 化權⟩ | The hour gives this matter a little help or a small snag, and nothing decisive: fine for everyday things.
     23:00-00:00 fair Rat hour, late part, the next day's first hour, on children ⟨子女宮 · 庚子⟩ | nothing in this hour touches this matter ⟨四化⟩ | The hour’s stars leave this matter alone: fine for everyday things.
-  [vedic] Fair 1 best 15:54–16:36, clear of the unlucky stretch 09:31–10:56 and the unlucky half-day ⟨Rahu Kalam · Bhadra⟩
+  [vedic] Good 4 best 15:54–16:36, clear of the unlucky stretch 09:31–10:56 and the unlucky half-day ⟨Rahu Kalam · Bhadra⟩
     + Sunrise at 06:41. ⟨panchang: Krishna Dashami, Swati, Sukarma yoga, Vishti karana⟩
     + The Moon is in a moving star group, which suits this in the old books. ⟨Swati nakshatra, movable (Chara)⟩
     + The Moon moves into the next star group at 20:50. ⟨Vishakha nakshatra⟩
+    + The weekday and the Moon’s star make this a good time for most things. ⟨Sarvartha Siddhi⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
     ! Saturday is a harsh weekday for happy starts. ⟨Saturn, malefic⟩
     ! Don't hold happy events 00:00–15:54: an unlucky stretch. ⟨Vishti (Bhadra) karana⟩
@@ -397,7 +398,7 @@
   [thai] Avoid -99
     ! An unlucky weekday this Thai year: the old books say don't hold weddings, openings or other happy events. ⟨วันอุบาทว์⟩
     ! An unlucky day of the lunar month. ⟨ดิถี อายกรรมพลาย (ทุติยะ)⟩
-    ! The Moon this morning is in a harsh spot: hard, decisive action that cuts cleanly. ⟨เพชฌฆาตฤกษ์, ฤกษ์ร้าย⟩
+    ! Today the Moon is in a harsh spot: hard, decisive action that cuts cleanly. ⟨เพชฌฆาตฤกษ์, ฤกษ์ร้าย⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     00:00-01:30 poor Night block 5, Saturday night ⟨ยามกลางคืน, จันทร์ Moon⟩ | its planet is good for you (power), the Moon is in a harsh spot ⟨ดาวเดช · เพชฌฆาตฤกษ์, ฤกษ์ร้าย⟩ | The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.
     01:30-03:00 poor Night block 6, Saturday night ⟨ยามกลางคืน, ศุกร์ Venus⟩ | the Moon is in a harsh spot ⟨เพชฌฆาตฤกษ์, ฤกษ์ร้าย⟩ | The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.
@@ -547,13 +548,13 @@
     19:37-21:12 fair Nectar time, night ⟨Amrit choghadiya⟩ | a lucky stretch, but the Moon’s star group isn’t one for this ⟨nakshatra⟩ | The hour itself is kind, but the Moon is not: everyday things are fine, save happy starts for another time.
     21:12-22:47 fair Moving time, night ⟨Chal choghadiya⟩ | moving: so-so, best for travel | A moving period: good for travel; so-so for other things.
     22:47-00:00 poor Rest time, night ⟨Rog choghadiya⟩ | better for resting: avoid new work | A period of illness: avoid new starts, and treatment that can wait.
-2027-01-04 wd1: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
-    work: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
-    money: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
+2027-01-04 wd1: Fair score 9.9 (agree 2, against 1)
+  together: mixed -0.08, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai, thai
+    work: mixed -0.08, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai, thai
+    money: mixed -0.08, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai, thai
     love: mixed -0.22, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     health: split -0.11, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 1] firm: thai, thai
-    travel: avoid -0.42, 3/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian -1, western 1] firm: thai, thai, ziwei
+    travel: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian -0.5, western 1] firm: thai, thai, ziwei
     study: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     home: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
   [bazi] Fair -0.2 best 19:00–21:00: a lucky hour ⟨壬戌 hour · 黃道 青龙⟩
@@ -577,8 +578,8 @@
     23:00-00:00 fair Rat hour, late part, counted with the next day ⟨甲子⟩ | a lucky hour in the Chinese almanac; the almanac rates this hour bad for everything; the hour's water element is good for you ⟨黃道 Yellow Path, 青龙 Green Dragon⟩ | The almanac calls this hour bad for everything: keep to routine.
   [thai] Avoid -99 best 09:00–10:30: its planet is good for you (support), the Moon brings authority ⟨ยามอัฐกาล, day watch 3, พฤหัสบดี Jupiter · ดาวมนตรี · ราชาฤกษ์⟩
     + Monday brings you authority, influence, reputation and winning, which helps with this. ⟨วันเดช, ทักษา⟩
-    + The Moon this morning suits this: authority, rank and command. ⟨ราชาฤกษ์⟩
-    ! This weekday is both lucky and unlucky in the Thai calendar this year. The bad side comes first, so leave happy ceremonies for another day. ⟨วันธงชัย + วันโลกาวินาศ⟩
+    + Today the Moon suits this: authority, rank and command. ⟨ราชาฤกษ์⟩
+    ! This weekday is both lucky and unlucky in the Thai calendar this year. The bad side comes first, so leave happy ceremonies for another day. Some websites call it a good day because of the lucky side, but many books say to avoid it. ⟨วันธงชัย + วันโลกาวินาศ⟩
     ! The old books ban happy ceremonies on this day of the lunar month. ⟨อายกรรมพลาย (ตติยะ)⟩
     ! An unlucky day of the lunar month. ⟨ดิถี ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
@@ -703,10 +704,11 @@
     19:00-21:00 fair Dog hour, on money ⟨財帛宮 · 壬戌⟩ | nothing in this hour touches this matter ⟨四化⟩ | The hour’s stars leave this matter alone: fine for everyday things.
     21:00-23:00 poor Pig hour, on children ⟨子女宮 · 癸亥⟩ | an obstacle for travel and life away from home ⟨貪狼 化忌⟩ | The hour brings trouble and delay (化忌) to this matter: don’t start it now.
     23:00-00:00 good Rat hour, late part, the next day's first hour, on brothers, sisters and peers ⟨兄弟宮 · 甲子⟩ | brings gain ⟨廉貞 化祿⟩ | The hour’s stars help the part of your chart that rules this matter: a good time to act on it.
-  [vedic] Fair 1.5 best 15:46–18:03, clear of the unlucky stretch 08:07–09:32 ⟨Rahu Kalam⟩
+  [vedic] Good 4.5 best 15:46–18:03, clear of the unlucky stretch 08:07–09:32 ⟨Rahu Kalam⟩
     + Sunrise at 06:42. ⟨panchang: Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana⟩
     + The Moon is in a gentle star group, which suits this in the old books. ⟨Anuradha nakshatra, soft (Mridu)⟩
     + The Moon moves into the next star group at 01:45. ⟨Jyeshtha nakshatra⟩
+    + The weekday and the Moon’s star make this a good time for most things. ⟨Sarvartha Siddhi⟩
     + Monday is a kindly weekday for happy starts. ⟨Moon, benefic⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
     ! The pairing of Sun and Moon at that time is an unlucky one. ⟨Ganda yoga⟩
@@ -761,7 +763,7 @@
     23:00-00:00 good Rat hour, late part, counted with the next day ⟨丙子⟩ | a lucky hour in the Chinese almanac; the hour's water element is good for you ⟨黃道 Yellow Path, 司命 Life Keeper⟩ | A lucky hour: good for everyday business, better by day than at night.
   [thai] Good 3.5 best 12:00–13:30: its planet is good for you (power) ⟨ยามอัฐกาล, day watch 5, จันทร์ Moon · ดาวเดช⟩
     + Tuesday brings you luck, money, charm and blessings, which helps with this. ⟨วันศรี, ทักษา⟩
-    + The Moon this morning brings peace, learning and spiritual life. ⟨สมโณฤกษ์⟩
+    + Today the Moon brings peace, learning and spiritual life. ⟨สมโณฤกษ์⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     00:00-01:30 fair Night block 5, Monday night ⟨ยามกลางคืน, พุธ Mercury⟩ | the Moon brings peace ⟨สมโณฤกษ์⟩ | Mercury watch: good for talking, trade, letters and contracts.
     01:30-03:00 fair Night block 6, Monday night ⟨ยามกลางคืน, อาทิตย์ Sun⟩ | the Moon brings peace ⟨สมโณฤกษ์⟩ | Sun watch: good for dealing with bosses and officials, and matters of rank.
@@ -941,7 +943,7 @@
     23:00-00:00 fair Rat hour, late part, counted with the next day ⟨戊子⟩ | an unlucky hour in the Chinese almanac; the hour's water element is good for you ⟨黑道 Black Path, 天牢 Heavenly Prison⟩ | Unlucky in the almanac, but something else in the hour helps: small things are fine.
   [thai] Fair -1
     ! From 18:00 tonight is your unlucky time of the week, so finish anything important before then. ⟨พุธกลางคืน, ราหู, กาลกิณี⟩
-    ! The Moon this morning is in a harsh spot: humble starts and thrift, suited to work that grows from little. ⟨ทลิทโทฤกษ์, ฤกษ์ร้าย⟩
+    ! Today the Moon is in a harsh spot: humble starts and thrift, suited to work that grows from little. ⟨ทลิทโทฤกษ์, ฤกษ์ร้าย⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     00:00-01:30 good Night block 5, Tuesday night ⟨ยามกลางคืน, พฤหัสบดี Jupiter⟩ | its planet is good for you (support), the Moon brings peace ⟨ดาวมนตรี · สมโณฤกษ์⟩ | Jupiter watch: good for study, ceremonies and asking teachers and elders.
     01:30-03:00 poor Night block 6, Tuesday night ⟨ยามกลางคืน, จันทร์ Moon⟩ | its planet is good for you (power), the Moon is in a harsh spot ⟨ดาวเดช · ทลิทโทฤกษ์, ฤกษ์ร้าย⟩ | The Moon is in a harsh spot now: keep to routine work and leave new starts for another time.
@@ -1120,7 +1122,7 @@
     23:00-00:00 fair Rat hour, late part, counted with the next day ⟨庚子⟩ | an unlucky hour in the Chinese almanac; the hour's water element is good for you ⟨黑道 Black Path, 白虎 White Tiger⟩ | Unlucky in the almanac, but something else in the hour helps: small things are fine.
   [thai] Avoid -99 best 07:30–09:00: its planet is good for you (fortune), the Moon brings wealth ⟨ยามอัฐกาล, day watch 2, อังคาร Mars · ดาวศรี · มหัทธโนฤกษ์⟩
     + Thursday brings you patrons, advisers and protection from elders, which helps with this. ⟨วันมนตรี, ทักษา⟩
-    + The Moon this morning suits this: wealth, trade and gathering resources. ⟨มหัทธโนฤกษ์⟩
+    + Today the Moon suits this: wealth, trade and gathering resources. ⟨มหัทธโนฤกษ์⟩
     ! The old books ban happy ceremonies on this day of the lunar month. ⟨วันดับ⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     00:00-01:30 poor Night block 5, Wednesday night ⟨ยามกลางคืน, ศุกร์ Venus⟩ | your unlucky night of the week, the Moon is in a harsh spot ⟨พุธกลางคืน, ราหู, กาลกิณี · ทลิทโทฤกษ์, ฤกษ์ร้าย⟩ | Wednesday night is your unlucky time of the week: leave anything important for another day.
@@ -1293,7 +1295,7 @@
     21:00-23:00 good ยามกุน ⟨丁亥⟩ | ยามดีตามปฏิทินจีน · ยามธาตุน้ำช่วยคุณ ⟨黃道 ทางเหลือง 玉堂 (หอหยก)⟩ | ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง
     23:00-00:00 fair ยามชวด ช่วงดึก นับเป็นของวันถัดไป ⟨戊子⟩ | ยามไม่ดีตามปฏิทินจีน · ยามธาตุน้ำช่วยคุณ ⟨黑道 ทางดำ 白虎 (เสือขาว)⟩ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
   [thai] Fair -0.5 best 09:00–10:30: ดาวประจำช่วงนี้ดีกับคุณ (อำนาจ) ⟨ยามอัฐกาล ยามกลางวันที่ 3 ดาวจันทร์ · ดาวเดช⟩
-    + ดวงจันทร์ช่วงเช้า เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่ ⟨เทศาตรีฤกษ์⟩
+    + ก่อน 20:19 น. ดวงจันทร์เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่ ⟨เทศาตรีฤกษ์⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี ยมขันธ์ วินาศ และพิฆาต⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     00:00-01:30 fair ช่วงกลางคืนที่ 5 ของคืนวันพฤหัสบดี ⟨ยามกลางคืน ดาวเสาร์⟩ | ดวงจันทร์เด่นเรื่องการไปไกลบ้าน ⟨เทศาตรีฤกษ์⟩ | ยามเสาร์: เหมาะกับงานหนักที่ต้องอดทนและงานปิดท้าย ไม่เหมาะกับงานฉลอง
@@ -1450,14 +1452,14 @@
     19:36-21:11 poor ช่วงที่ต้องระวัง กลางคืน ⟨โจฆฑิยะกาล⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน
     21:11-22:46 good ช่วงโชคลาภ กลางคืน ⟨โจฆฑิยะลาภ⟩ | ได้ผลดีเรื่องธุรกิจและการเรียน | ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน
     22:46-00:00 poor ช่วงที่ใจไม่ค่อยสงบ กลางคืน ⟨โจฆฑิยะอุทเวค⟩ | อาจกังวลใจ เลี่ยงการเริ่มเรื่องใหม่ | ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้
-2027-01-02 wd6: Good score 30.1 (agree 2, against 1)
-  together: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+2027-01-02 wd6: Good score 30.3 (agree 3, against 1)
+  together: good 0.28, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
     work: split -0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: thai
     money: split -0.06, 2/5 agree [chinese 0.33, japanese 1, korean 0, thaiIndian -1.5, western 0] firm: thai
     love: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     health: good 0.11, 2/5 agree [chinese 0.33, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
     travel: avoid -0.5, 2/5 agree [chinese -1, japanese 0, korean 1, thaiIndian -1.5, western 0] firm: bazi, thai, ziwei
-    study: split 0, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -1, western 0] firm: thai
+    study: good 0.17, 1/5 agree [chinese 0, japanese 0, korean 1, thaiIndian -0.5, western 0] firm: thai
     home: avoid -0.61, 2/5 agree [chinese 0.67, japanese 0, korean -1, thaiIndian -1.5, western 0] firm: thai
   [bazi] Fair -1.7 best 07:00–09:00: ยามดี · 11:00–13:00: ยามดี · 13:00–15:00: ยามดี ⟨ยาม 壬辰 · 黃道 司命 (ผู้คุมชะตา) · ยาม 甲午 · 黃道 青龙 (มังกรเขียว) · ยาม 乙未 · 黃道 明堂 (หอสว่าง)⟩
     + ในรอบสิบสองวันของปฏิทิน วันนี้เป็นวันดี ⟨建除 执 (ยึด)⟩
@@ -1479,7 +1481,7 @@
     23:00-00:00 poor ยามชวด ช่วงดึก นับเป็นของวันถัดไป ⟨庚子⟩ | ยามดีตามปฏิทินจีน · ช่วงเวลานี้ปะทะกับวัน · ยามธาตุน้ำช่วยคุณ ⟨黃道 ทางเหลือง 金匮 (หีบทอง) · 日破⟩ | ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน
   [thai] Avoid -99 best 07:30–09:00: ดาวประจำช่วงนี้ดีกับคุณ (คนคอยช่วย) และดวงจันทร์เด่นเรื่องเสน่ห์ ⟨ยามอัฐกาล ยามกลางวันที่ 2 ดาวพฤหัสบดี · ดาวมนตรี · เทวีฤกษ์⟩
     + เหมาะกับการรับตำแหน่ง และติดต่อหัวหน้าหรือผู้ใหญ่ ⟨วันอธิบดี⟩
-    + ดวงจันทร์ช่วงเช้าเหมาะกับเรื่องนี้ เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย ⟨เทวีฤกษ์⟩
+    + ก่อน 20:52 น. ดวงจันทร์เหมาะกับเรื่องนี้ เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย ⟨เทวีฤกษ์⟩
     ! ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล ⟨วันทรธึก⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี ยมขันธ์, วินาศ, พิฆาต และอายกรรมพลาย (ปฐม)⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
@@ -1601,10 +1603,11 @@
     19:00-21:00 good ยามจอ เด่นเรื่องการเดินทางและชีวิตนอกบ้าน ⟨遷移宮 · 戊戌⟩ | มีโชค ⟨貪狼 化祿⟩ | ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ
     21:00-23:00 fair ยามกุน เด่นเรื่องสุขภาพ ⟨疾厄宮 · 己亥⟩ | ช่วยให้คนเชื่อฟัง ⟨貪狼 化權⟩ | ยามนี้อาจช่วยเรื่องนี้หรือติดขัดบ้าง แต่แค่นิดหน่อย ทำธุระประจำวันได้
     23:00-00:00 fair ยามชวด ช่วงดึก เป็นยามแรกของวันถัดไป เด่นเรื่องลูก ⟨子女宮 · 庚子⟩ | ช่วงเวลานี้ไม่ดีไม่ร้ายสำหรับเรื่องนี้ ⟨四化⟩ | ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้
-  [vedic] Fair 1 best 15:54–16:36 ไม่ตรงกับช่วงไม่ดี 09:31–10:56 และช่วงไม่ดีครึ่งวัน ⟨ราหูกาล · ภัทรา⟩
+  [vedic] Good 4 best 15:54–16:36 ไม่ตรงกับช่วงไม่ดี 09:31–10:56 และช่วงไม่ดีครึ่งวัน ⟨ราหูกาล · ภัทรา⟩
     + อาทิตย์ขึ้นเวลา 06:41 ⟨ปัญจางค์: กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับการเดินทาง ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 20:50 ⟨นักษัตรวิสาขา⟩
+    + วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี ⟨สรวารถสิทธิโยค⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
     ! วันเสาร์ไม่เหมาะจะเริ่มงานมงคล ⟨วันของดาวบาปเคราะห์⟩
     ! อย่าจัดงานมงคลช่วง 00:00–15:54 ⟨กรณะวิษฏิ (ภัทรา)⟩
@@ -1660,7 +1663,7 @@
   [thai] Avoid -99
     ! วันที่ต้องเลี่ยงของปีนี้ อย่าจัดงานแต่ง เปิดกิจการ หรืองานมงคลอื่น ⟨วันอุบาทว์⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี อายกรรมพลาย (ทุติยะ)⟩
-    ! ช่วงเช้าดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ตัดสินใจเด็ดขาด ไม่ลังเล ⟨เพชฌฆาตฤกษ์ ฤกษ์ร้าย⟩
+    ! วันนี้ดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ตัดสินใจเด็ดขาด ไม่ลังเล ⟨เพชฌฆาตฤกษ์ ฤกษ์ร้าย⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     00:00-01:30 poor ช่วงกลางคืนที่ 5 ของคืนวันเสาร์ ⟨ยามกลางคืน ดาวจันทร์⟩ | ดาวประจำช่วงนี้ดีกับคุณ (อำนาจ) และดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ⟨ดาวเดช · เพชฌฆาตฤกษ์ ฤกษ์ร้าย⟩ | ช่วงนี้ดวงจันทร์อยู่ในฤกษ์ร้าย ทำงานประจำไปก่อน เรื่องใหม่รอช่วงอื่น
     01:30-03:00 poor ช่วงกลางคืนที่ 6 ของคืนวันเสาร์ ⟨ยามกลางคืน ดาวศุกร์⟩ | ดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ⟨เพชฌฆาตฤกษ์ ฤกษ์ร้าย⟩ | ช่วงนี้ดวงจันทร์อยู่ในฤกษ์ร้าย ทำงานประจำไปก่อน เรื่องใหม่รอช่วงอื่น
@@ -1810,13 +1813,13 @@
     19:37-21:12 fair ช่วงที่ดีที่สุด กลางคืน ⟨โจฆฑิยะอมฤต⟩ | ช่วงนี้ดี แต่กลุ่มดาวของดวงจันทร์ไม่ค่อยเหมาะกับเรื่องนี้ ⟨นักษัตร⟩ | ช่วงเวลาดี แต่ดวงจันทร์ไม่ช่วย ทำธุระประจำวันได้ งานมงคลรอช่วงอื่น
     21:12-22:47 fair ช่วงเดินทาง กลางคืน ⟨โจฆฑิยะจร⟩ | ไม่ดีไม่ร้าย เหมาะกับการเดินทาง | ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้
     22:47-00:00 poor ช่วงที่ควรพัก กลางคืน ⟨โจฆฑิยะโรค⟩ | ไม่ควรเริ่มเรื่องใหม่ | ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้
-2027-01-04 wd1: Fair score 9.7 (agree 1, against 1)
-  together: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
-    work: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
-    money: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
+2027-01-04 wd1: Fair score 9.9 (agree 2, against 1)
+  together: mixed -0.08, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai, thai
+    work: mixed -0.08, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai, thai
+    money: mixed -0.08, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -0.5, western 0.33] firm: thai, thai
     love: mixed -0.22, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     health: split -0.11, 1/5 agree [chinese -0.33, japanese 0, korean 0, thaiIndian -1, western 1] firm: thai, thai
-    travel: avoid -0.42, 3/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian -1, western 1] firm: thai, thai, ziwei
+    travel: mixed (was split) -0.29, 1/5 agree [chinese -0.67, japanese 0, korean -1, thaiIndian -0.5, western 1] firm: thai, thai, ziwei
     study: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
     home: mixed -0.33, 3/5 agree [chinese 0, japanese 0, korean 0, thaiIndian -1, western 0.33] firm: thai, thai
   [bazi] Fair -0.2 best 19:00–21:00: ยามดี ⟨ยาม 壬戌 · 黃道 青龙 (มังกรเขียว)⟩
@@ -1840,8 +1843,8 @@
     23:00-00:00 fair ยามชวด ช่วงดึก นับเป็นของวันถัดไป ⟨甲子⟩ | ยามดีตามปฏิทินจีน · ปฏิทินว่าไม่เหมาะกับอะไรเลย · ยามธาตุน้ำช่วยคุณ ⟨黃道 ทางเหลือง 青龙 (มังกรเขียว)⟩ | ปฏิทินว่ายามนี้ไม่เหมาะกับเรื่องใดเลย ทำแต่งานประจำก็พอ
   [thai] Avoid -99 best 09:00–10:30: ดาวประจำช่วงนี้ดีกับคุณ (คนคอยช่วย) และดวงจันทร์เด่นเรื่องอำนาจ ⟨ยามอัฐกาล ยามกลางวันที่ 3 ดาวพฤหัสบดี · ดาวมนตรี · ราชาฤกษ์⟩
     + วันจันทร์ดีกับคุณเรื่องอำนาจ บารมี ชื่อเสียง และการชนะคู่แข่ง ช่วยเรื่องนี้ได้ ⟨วันเดช ตามทักษา⟩
-    + ดวงจันทร์ช่วงเช้าเหมาะกับเรื่องนี้ เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ ⟨ราชาฤกษ์⟩
-    ! วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคลไว้ก่อนดีกว่า ⟨วันธงชัย + วันโลกาวินาศ⟩
+    + วันนี้ดวงจันทร์เหมาะกับเรื่องนี้ เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ ⟨ราชาฤกษ์⟩
+    ! วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง ⟨วันธงชัย + วันโลกาวินาศ⟩
     ! ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล ⟨อายกรรมพลาย (ตติยะ)⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี ยมขันธ์ ทัคธทิน กาลทัณฑ์ และพิฆาต⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
@@ -1966,10 +1969,11 @@
     19:00-21:00 fair ยามจอ เด่นเรื่องเงิน ⟨財帛宮 · 壬戌⟩ | ช่วงเวลานี้ไม่ดีไม่ร้ายสำหรับเรื่องนี้ ⟨四化⟩ | ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้
     21:00-23:00 poor ยามกุน เด่นเรื่องลูก ⟨子女宮 · 癸亥⟩ | มักติดขัดเรื่องการเดินทางและชีวิตนอกบ้าน ⟨貪狼 化忌⟩ | ยามนี้เรื่องนี้มักติดขัดและล่าช้า (化忌) อย่าเพิ่งเริ่มตอนนี้
     23:00-00:00 good ยามชวด ช่วงดึก เป็นยามแรกของวันถัดไป เด่นเรื่องพี่น้องและเพื่อนร่วมงาน ⟨兄弟宮 · 甲子⟩ | มีโชค ⟨廉貞 化祿⟩ | ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ
-  [vedic] Fair 1.5 best 15:46–18:03 ไม่ตรงกับช่วงไม่ดี 08:07–09:32 ⟨ราหูกาล⟩
+  [vedic] Good 4.5 best 15:46–18:03 ไม่ตรงกับช่วงไม่ดี 08:07–09:32 ⟨ราหูกาล⟩
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 01:45 ⟨นักษัตรเชษฐา⟩
+    + วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี ⟨สรวารถสิทธิโยค⟩
     + วันจันทร์เหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
     ! ช่วงนั้นดวงอาทิตย์กับดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดีต่อกัน ⟨โยคคัณฑะ⟩
@@ -2024,7 +2028,7 @@
     23:00-00:00 good ยามชวด ช่วงดึก นับเป็นของวันถัดไป ⟨丙子⟩ | ยามดีตามปฏิทินจีน · ยามธาตุน้ำช่วยคุณ ⟨黃道 ทางเหลือง 司命 (ผู้คุมชะตา)⟩ | ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน
   [thai] Good 3.5 best 12:00–13:30: ดาวประจำช่วงนี้ดีกับคุณ (อำนาจ) ⟨ยามอัฐกาล ยามกลางวันที่ 5 ดาวจันทร์ · ดาวเดช⟩
     + วันอังคารดีกับคุณเรื่องโชค เงินทอง เสน่ห์ และสิริมงคล ช่วยเรื่องนี้ได้ ⟨วันศรี ตามทักษา⟩
-    + ดวงจันทร์ช่วงเช้า เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ ⟨สมโณฤกษ์⟩
+    + วันนี้ดวงจันทร์เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ ⟨สมโณฤกษ์⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     00:00-01:30 fair ช่วงกลางคืนที่ 5 ของคืนวันจันทร์ ⟨ยามกลางคืน ดาวพุธ⟩ | ดวงจันทร์เด่นเรื่องความสงบ ⟨สมโณฤกษ์⟩ | ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา
     01:30-03:00 fair ช่วงกลางคืนที่ 6 ของคืนวันจันทร์ ⟨ยามกลางคืน ดาวอาทิตย์⟩ | ดวงจันทร์เด่นเรื่องความสงบ ⟨สมโณฤกษ์⟩ | ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง
@@ -2204,7 +2208,7 @@
     23:00-00:00 fair ยามชวด ช่วงดึก นับเป็นของวันถัดไป ⟨戊子⟩ | ยามไม่ดีตามปฏิทินจีน · ยามธาตุน้ำช่วยคุณ ⟨黑道 ทางดำ 天牢 (คุกสวรรค์)⟩ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
   [thai] Fair -1
     ! ตั้งแต่ 18:00 น. คืนนี้เป็นช่วงที่คุณต้องระวังที่สุดของสัปดาห์ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น ⟨พุธกลางคืน ราหู กาลกิณี⟩
-    ! ช่วงเช้าดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่ ⟨ทลิทโทฤกษ์ ฤกษ์ร้าย⟩
+    ! วันนี้ดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่ ⟨ทลิทโทฤกษ์ ฤกษ์ร้าย⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     00:00-01:30 good ช่วงกลางคืนที่ 5 ของคืนวันอังคาร ⟨ยามกลางคืน ดาวพฤหัสบดี⟩ | ดาวประจำช่วงนี้ดีกับคุณ (คนคอยช่วย) และดวงจันทร์เด่นเรื่องความสงบ ⟨ดาวมนตรี · สมโณฤกษ์⟩ | ยามพฤหัสบดี: เหมาะกับการเรียน ทำพิธี และขอพรครูบาอาจารย์หรือผู้ใหญ่
     01:30-03:00 poor ช่วงกลางคืนที่ 6 ของคืนวันอังคาร ⟨ยามกลางคืน ดาวจันทร์⟩ | ดาวประจำช่วงนี้ดีกับคุณ (อำนาจ) และดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ⟨ดาวเดช · ทลิทโทฤกษ์ ฤกษ์ร้าย⟩ | ช่วงนี้ดวงจันทร์อยู่ในฤกษ์ร้าย ทำงานประจำไปก่อน เรื่องใหม่รอช่วงอื่น
@@ -2383,7 +2387,7 @@
     23:00-00:00 fair ยามชวด ช่วงดึก นับเป็นของวันถัดไป ⟨庚子⟩ | ยามไม่ดีตามปฏิทินจีน · ยามธาตุน้ำช่วยคุณ ⟨黑道 ทางดำ 白虎 (เสือขาว)⟩ | ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้
   [thai] Avoid -99 best 07:30–09:00: ดาวประจำช่วงนี้ดีกับคุณ (โชคลาภ) และดวงจันทร์เด่นเรื่องเงิน ⟨ยามอัฐกาล ยามกลางวันที่ 2 ดาวอังคาร · ดาวศรี · มหัทธโนฤกษ์⟩
     + วันพฤหัสบดีดีกับคุณเรื่องผู้ใหญ่ ที่ปรึกษา และคนที่คอยปกป้อง ช่วยเรื่องนี้ได้ ⟨วันมนตรี ตามทักษา⟩
-    + ดวงจันทร์ช่วงเช้าเหมาะกับเรื่องนี้ เด่นเรื่องเงิน การค้า และการเก็บสะสม ⟨มหัทธโนฤกษ์⟩
+    + วันนี้ดวงจันทร์เหมาะกับเรื่องนี้ เด่นเรื่องเงิน การค้า และการเก็บสะสม ⟨มหัทธโนฤกษ์⟩
     ! ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล ⟨วันดับ⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     00:00-01:30 poor ช่วงกลางคืนที่ 5 ของคืนวันพุธ ⟨ยามกลางคืน ดาวศุกร์⟩ | คืนที่คุณต้องระวังที่สุดของสัปดาห์และดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ⟨พุธกลางคืน ราหู กาลกิณี · ทลิทโทฤกษ์ ฤกษ์ร้าย⟩ | คืนวันพุธไม่ถูกโฉลกกับคุณ (กาลกิณี) เรื่องสำคัญเก็บไว้ทำวันอื่น
@@ -2540,7 +2544,7 @@
   [thai] Fair 1.5 best 12:00–13:30: its planet is good for you (support) ⟨ยามอัฐกาล, day watch 5, พฤหัสบดี Jupiter · ดาวมนตรี⟩
     + Friday brings you family, partner, staff and followers, which helps with this. ⟨วันบริวาร, ทักษา⟩
     + A traditional wedding day. ⟨ดิถีเรียงหมอน⟩
-    + The Moon this morning brings distant places, trade abroad and moving about. ⟨เทศาตรีฤกษ์⟩
+    + Until 20:19 the Moon brings distant places, trade abroad and moving about. ⟨เทศาตรีฤกษ์⟩
     ! An unlucky day of the lunar month. ⟨ดิถี ยมขันธ์, วินาศ, พิฆาต⟩
     ! A Buddhist holy day: custom avoids this today, as monks keep their own observances. ⟨วันพระ⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
@@ -2605,7 +2609,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 poor
   [thai] Avoid -99 best 07:30–09:00: its planet is good for you (support), the Moon brings charm ⟨ยามอัฐกาล, day watch 2, พฤหัสบดี Jupiter · ดาวมนตรี · เทวีฤกษ์⟩
     + Good for taking up a post and for dealing with bosses and officials. ⟨วันอธิบดี⟩
-    + The Moon this morning suits this: charm, beauty, arts and the favour of women. ⟨เทวีฤกษ์⟩
+    + Until 20:52 the Moon suits this: charm, beauty, arts and the favour of women. ⟨เทวีฤกษ์⟩
     ! The old books ban happy ceremonies on this day of the lunar month. ⟨วันทรธึก⟩
     ! An unlucky day of the lunar month. ⟨ดิถี ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม)⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
@@ -2673,7 +2677,7 @@
     + A traditional wedding day. ⟨ดิถีเรียงหมอน⟩
     ! An unlucky weekday this Thai year: the old books say don't hold weddings, openings or other happy events. ⟨วันอุบาทว์⟩
     ! An unlucky day of the lunar month. ⟨ดิถี อายกรรมพลาย (ทุติยะ)⟩
-    ! The Moon this morning is in a harsh spot: hard, decisive action that cuts cleanly. ⟨เพชฌฆาตฤกษ์, ฤกษ์ร้าย⟩
+    ! Today the Moon is in a harsh spot: hard, decisive action that cuts cleanly. ⟨เพชฌฆาตฤกษ์, ฤกษ์ร้าย⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 poor, 07:30-09:00 poor, 09:00-10:30 poor, 10:30-12:00 poor, 12:00-13:30 poor, 13:30-15:00 poor, 15:00-16:30 poor, 16:30-18:00 poor, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 good
   [western] Fair -1 best 07:38–08:35: good for love, marriage, beauty, pleasure ⟨hour of Venus⟩
@@ -2732,8 +2736,8 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
   [thai] Avoid -99 best 09:00–10:30: its planet is good for you (support) ⟨ยามอัฐกาล, day watch 3, พฤหัสบดี Jupiter · ดาวมนตรี⟩
     + Monday is a good weekday for you (power). ⟨วันเดช, ทักษา⟩
-    + The Moon this morning brings authority, rank and command. ⟨ราชาฤกษ์⟩
-    ! This weekday is both lucky and unlucky in the Thai calendar this year. The bad side comes first, so leave happy ceremonies for another day. ⟨วันธงชัย + วันโลกาวินาศ⟩
+    + Today the Moon brings authority, rank and command. ⟨ราชาฤกษ์⟩
+    ! This weekday is both lucky and unlucky in the Thai calendar this year. The bad side comes first, so leave happy ceremonies for another day. Some websites call it a good day because of the lucky side, but many books say to avoid it. ⟨วันธงชัย + วันโลกาวินาศ⟩
     ! The old books ban happy ceremonies on this day of the lunar month. ⟨อายกรรมพลาย (ตติยะ)⟩
     ! An unlucky day of the lunar month. ⟨ดิถี ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
@@ -2792,7 +2796,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 good
   [thai] Fair 1.5 best 09:00–10:30: its planet is good for you (people around you) ⟨ยามอัฐกาล, day watch 3, ศุกร์ Venus · ดาวบริวาร⟩
     + Tuesday brings you luck, money, charm and blessings, which helps with this. ⟨วันศรี, ทักษา⟩
-    + The Moon this morning brings peace, learning and spiritual life. ⟨สมโณฤกษ์⟩
+    + Today the Moon brings peace, learning and spiritual life. ⟨สมโณฤกษ์⟩
     ! The old books say avoid matters of marriage today. ⟨ดิถีอัคนิโรธ⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     slots: 00:00-01:30 fair, 01:30-03:00 fair, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 fair, 09:00-10:30 good, 10:30-12:00 fair, 12:00-13:30 good, 13:30-15:00 fair, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 fair, 21:00-22:30 fair, 22:30-00:00 fair
@@ -2854,7 +2858,7 @@
     ! The old books say avoid matters of marriage today. ⟨ดิถีอัคนิโรธ⟩
     ! From 18:00 tonight is your unlucky time of the week, so finish anything important before then. ⟨พุธกลางคืน, ราหู, กาลกิณี⟩
     ! Thai custom says don’t marry on a Wednesday: Mercury is unsteady, and a marriage should last. ⟨ห้ามแต่งงานวันพุธ⟩
-    ! The Moon this morning is in a harsh spot: humble starts and thrift, suited to work that grows from little. ⟨ทลิทโทฤกษ์, ฤกษ์ร้าย⟩
+    ! Today the Moon is in a harsh spot: humble starts and thrift, suited to work that grows from little. ⟨ทลิทโทฤกษ์, ฤกษ์ร้าย⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     slots: 00:00-01:30 good, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 poor, 07:30-09:00 poor, 09:00-10:30 poor, 10:30-12:00 poor, 12:00-13:30 poor, 13:30-15:00 poor, 15:00-16:30 poor, 16:30-18:00 poor, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 poor
   [western] Fair 0 best 19:07–20:10: good for love, marriage, beauty, pleasure ⟨hour of Venus⟩
@@ -2916,7 +2920,7 @@
   [thai] Avoid -99 best 07:30–09:00: its planet is good for you (fortune), the Moon brings wealth ⟨ยามอัฐกาล, day watch 2, อังคาร Mars · ดาวศรี · มหัทธโนฤกษ์⟩
     + Thursday brings you patrons, advisers and protection from elders, which helps with this. ⟨วันมนตรี, ทักษา⟩
     + A traditional wedding day. ⟨ดิถีเรียงหมอน⟩
-    + The Moon this morning suits this: wealth, trade and gathering resources. ⟨มหัทธโนฤกษ์⟩
+    + Today the Moon suits this: wealth, trade and gathering resources. ⟨มหัทธโนฤกษ์⟩
     ! The old books ban happy ceremonies on this day of the lunar month. ⟨วันดับ⟩
     ! A Buddhist holy day: custom avoids this today, as monks keep their own observances. ⟨วันพระ⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
@@ -2979,7 +2983,7 @@
   [thai] Fair 1.5 best 12:00–13:30: ดาวประจำช่วงนี้ดีกับคุณ (คนคอยช่วย) ⟨ยามอัฐกาล ยามกลางวันที่ 5 ดาวพฤหัสบดี · ดาวมนตรี⟩
     + วันศุกร์ดีกับคุณเรื่องครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม ช่วยเรื่องนี้ได้ ⟨วันบริวาร ตามทักษา⟩
     + วันแต่งงานตามธรรมเนียม ⟨ดิถีเรียงหมอน⟩
-    + ดวงจันทร์ช่วงเช้า เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่ ⟨เทศาตรีฤกษ์⟩
+    + ก่อน 20:19 น. ดวงจันทร์เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่ ⟨เทศาตรีฤกษ์⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี ยมขันธ์ วินาศ และพิฆาต⟩
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
@@ -3044,7 +3048,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 poor, 23:00-00:00 poor
   [thai] Avoid -99 best 07:30–09:00: ดาวประจำช่วงนี้ดีกับคุณ (คนคอยช่วย) และดวงจันทร์เด่นเรื่องเสน่ห์ ⟨ยามอัฐกาล ยามกลางวันที่ 2 ดาวพฤหัสบดี · ดาวมนตรี · เทวีฤกษ์⟩
     + เหมาะกับการรับตำแหน่ง และติดต่อหัวหน้าหรือผู้ใหญ่ ⟨วันอธิบดี⟩
-    + ดวงจันทร์ช่วงเช้าเหมาะกับเรื่องนี้ เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย ⟨เทวีฤกษ์⟩
+    + ก่อน 20:52 น. ดวงจันทร์เหมาะกับเรื่องนี้ เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย ⟨เทวีฤกษ์⟩
     ! ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล ⟨วันทรธึก⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี ยมขันธ์, วินาศ, พิฆาต และอายกรรมพลาย (ปฐม)⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
@@ -3112,7 +3116,7 @@
     + วันแต่งงานตามธรรมเนียม ⟨ดิถีเรียงหมอน⟩
     ! วันที่ต้องเลี่ยงของปีนี้ อย่าจัดงานแต่ง เปิดกิจการ หรืองานมงคลอื่น ⟨วันอุบาทว์⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี อายกรรมพลาย (ทุติยะ)⟩
-    ! ช่วงเช้าดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ตัดสินใจเด็ดขาด ไม่ลังเล ⟨เพชฌฆาตฤกษ์ ฤกษ์ร้าย⟩
+    ! วันนี้ดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ตัดสินใจเด็ดขาด ไม่ลังเล ⟨เพชฌฆาตฤกษ์ ฤกษ์ร้าย⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 poor, 07:30-09:00 poor, 09:00-10:30 poor, 10:30-12:00 poor, 12:00-13:30 poor, 13:30-15:00 poor, 15:00-16:30 poor, 16:30-18:00 poor, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 good
   [western] Fair -1 best 07:38–08:35: เหมาะกับความรัก การแต่งงาน ความงาม และความสุขสบาย ⟨ชั่วโมงศุกร์⟩
@@ -3171,8 +3175,8 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
   [thai] Avoid -99 best 09:00–10:30: ดาวประจำช่วงนี้ดีกับคุณ (คนคอยช่วย) ⟨ยามอัฐกาล ยามกลางวันที่ 3 ดาวพฤหัสบดี · ดาวมนตรี⟩
     + วันจันทร์เป็นวันดีของคุณ (อำนาจ) ⟨วันเดช ตามทักษา⟩
-    + ดวงจันทร์ช่วงเช้า เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ ⟨ราชาฤกษ์⟩
-    ! วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคลไว้ก่อนดีกว่า ⟨วันธงชัย + วันโลกาวินาศ⟩
+    + วันนี้ดวงจันทร์เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ ⟨ราชาฤกษ์⟩
+    ! วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง ⟨วันธงชัย + วันโลกาวินาศ⟩
     ! ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล ⟨อายกรรมพลาย (ตติยะ)⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี ยมขันธ์ ทัคธทิน กาลทัณฑ์ และพิฆาต⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
@@ -3231,7 +3235,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 good
   [thai] Fair 1.5 best 09:00–10:30: ดาวประจำช่วงนี้ดีกับคุณ (คนรอบตัว) ⟨ยามอัฐกาล ยามกลางวันที่ 3 ดาวศุกร์ · ดาวบริวาร⟩
     + วันอังคารดีกับคุณเรื่องโชค เงินทอง เสน่ห์ และสิริมงคล ช่วยเรื่องนี้ได้ ⟨วันศรี ตามทักษา⟩
-    + ดวงจันทร์ช่วงเช้า เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ ⟨สมโณฤกษ์⟩
+    + วันนี้ดวงจันทร์เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ ⟨สมโณฤกษ์⟩
     ! วันนี้ตำราให้เลี่ยงเรื่องคู่ครอง ⟨ดิถีอัคนิโรธ⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     slots: 00:00-01:30 fair, 01:30-03:00 fair, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 fair, 09:00-10:30 good, 10:30-12:00 fair, 12:00-13:30 good, 13:30-15:00 fair, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 fair, 21:00-22:30 fair, 22:30-00:00 fair
@@ -3293,7 +3297,7 @@
     ! วันนี้ตำราให้เลี่ยงเรื่องคู่ครอง ⟨ดิถีอัคนิโรธ⟩
     ! ตั้งแต่ 18:00 น. คืนนี้เป็นช่วงที่คุณต้องระวังที่สุดของสัปดาห์ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น ⟨พุธกลางคืน ราหู กาลกิณี⟩
     ! ธรรมเนียมให้เลี่ยงแต่งงานวันพุธ เพราะถือว่าดาวพุธเปลี่ยนง่าย ไม่เหมาะกับชีวิตคู่ที่อยากให้ยืนยาว
-    ! ช่วงเช้าดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่ ⟨ทลิทโทฤกษ์ ฤกษ์ร้าย⟩
+    ! วันนี้ดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่ ⟨ทลิทโทฤกษ์ ฤกษ์ร้าย⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     slots: 00:00-01:30 good, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 poor, 07:30-09:00 poor, 09:00-10:30 poor, 10:30-12:00 poor, 12:00-13:30 poor, 13:30-15:00 poor, 15:00-16:30 poor, 16:30-18:00 poor, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 poor
   [western] Fair 0 best 19:07–20:10: เหมาะกับความรัก การแต่งงาน ความงาม และความสุขสบาย ⟨ชั่วโมงศุกร์⟩
@@ -3355,7 +3359,7 @@
   [thai] Avoid -99 best 07:30–09:00: ดาวประจำช่วงนี้ดีกับคุณ (โชคลาภ) และดวงจันทร์เด่นเรื่องเงิน ⟨ยามอัฐกาล ยามกลางวันที่ 2 ดาวอังคาร · ดาวศรี · มหัทธโนฤกษ์⟩
     + วันพฤหัสบดีดีกับคุณเรื่องผู้ใหญ่ ที่ปรึกษา และคนที่คอยปกป้อง ช่วยเรื่องนี้ได้ ⟨วันมนตรี ตามทักษา⟩
     + วันแต่งงานตามธรรมเนียม ⟨ดิถีเรียงหมอน⟩
-    + ดวงจันทร์ช่วงเช้าเหมาะกับเรื่องนี้ เด่นเรื่องเงิน การค้า และการเก็บสะสม ⟨มหัทธโนฤกษ์⟩
+    + วันนี้ดวงจันทร์เหมาะกับเรื่องนี้ เด่นเรื่องเงิน การค้า และการเก็บสะสม ⟨มหัทธโนฤกษ์⟩
     ! ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล ⟨วันดับ⟩
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
@@ -3418,7 +3422,7 @@
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
   [thai] Fair -0.5 best 07:30–09:00: its planet is good for you (foundation) ⟨ยามอัฐกาล, day watch 2, พุธ Mercury · ดาวมูละ⟩
     + Friday brings you family, partner, staff and followers, which helps with this. ⟨วันบริวาร, ทักษา⟩
-    + The Moon this morning brings distant places, trade abroad and moving about. ⟨เทศาตรีฤกษ์⟩
+    + Until 20:19 the Moon brings distant places, trade abroad and moving about. ⟨เทศาตรีฤกษ์⟩
     ! An unlucky day of the lunar month. ⟨ดิถี ยมขันธ์, วินาศ, พิฆาต⟩
     ! A Buddhist holy day: custom avoids this today, as monks keep their own observances. ⟨วันพระ⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
@@ -3490,7 +3494,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 poor, 23:00-00:00 poor
   [thai] Avoid -99 best 09:00–10:30: its planet is good for you (fortune) ⟨ยามอัฐกาล, day watch 3, อังคาร Mars · ดาวศรี⟩
     + Good for taking up a post and for dealing with bosses and officials. ⟨วันอธิบดี⟩
-    + The Moon this morning brings charm, beauty, arts and the favour of women. ⟨เทวีฤกษ์⟩
+    + Until 20:52 the Moon brings charm, beauty, arts and the favour of women. ⟨เทวีฤกษ์⟩
     ! The old books ban happy ceremonies on this day of the lunar month. ⟨วันทรธึก⟩
     ! An unlucky day of the lunar month. ⟨ดิถี ยมขันธ์, วินาศ, พิฆาต, อายกรรมพลาย (ปฐม)⟩
     ! Thai custom says don’t move into a new house on a Saturday. ⟨ห้ามขึ้นบ้านใหม่วันเสาร์⟩
@@ -3535,10 +3539,11 @@
     ! The day brings an obstacle to the travel and life away from home part of your chart. ⟨day stem 辛: 文昌 化忌 · 遷移宮⟩
     slots note: The day in two-hour blocks. Each block is rated by whether the hour brings gain, power or recognition to the home and property and travel and life away from home part of your chart or the parts that support it, or an obstacle onto them, and whether the hour falls there. ⟨流時, 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 poor
-  [vedic] Avoid -8
+  [vedic] Avoid -5
     + Sunrise at 06:41. ⟨panchang: Krishna Dashami, Swati, Sukarma yoga, Vishti karana⟩
     + The Moon is in a moving star group. ⟨Swati nakshatra, movable (Chara)⟩
     + The Moon moves into the next star group at 20:50. ⟨Vishakha nakshatra⟩
+    + The weekday and the Moon’s star make this a good time for most things. ⟨Sarvartha Siddhi⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 6th from your Moon⟩
     ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
     ! At no time today is the Moon right for this for a full hour. ⟨nakshatra, tithi, yoga and karana⟩
@@ -3562,7 +3567,7 @@
   [thai] Avoid -99
     ! An unlucky weekday this Thai year: the old books say don't hold weddings, openings or other happy events. ⟨วันอุบาทว์⟩
     ! An unlucky day of the lunar month. ⟨ดิถี อายกรรมพลาย (ทุติยะ)⟩
-    ! The Moon this morning is in a harsh spot: hard, decisive action that cuts cleanly. ⟨เพชฌฆาตฤกษ์, ฤกษ์ร้าย⟩
+    ! Today the Moon is in a harsh spot: hard, decisive action that cuts cleanly. ⟨เพชฌฆาตฤกษ์, ฤกษ์ร้าย⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 poor, 07:30-09:00 poor, 09:00-10:30 poor, 10:30-12:00 poor, 12:00-13:30 poor, 13:30-15:00 poor, 15:00-16:30 poor, 16:30-18:00 poor, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 good
   [western] Fair -1 best 09:32–10:28: good for journeys, the public, home matters ⟨hour of Moon⟩
@@ -3628,8 +3633,8 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
   [thai] Avoid -99 best 10:30–12:00: its planet is good for you (fortune) ⟨ยามอัฐกาล, day watch 4, อังคาร Mars · ดาวศรี⟩
     + Monday is a good weekday for you (power). ⟨วันเดช, ทักษา⟩
-    + The Moon this morning brings authority, rank and command. ⟨ราชาฤกษ์⟩
-    ! This weekday is both lucky and unlucky in the Thai calendar this year. The bad side comes first, so leave happy ceremonies for another day. ⟨วันธงชัย + วันโลกาวินาศ⟩
+    + Today the Moon brings authority, rank and command. ⟨ราชาฤกษ์⟩
+    ! This weekday is both lucky and unlucky in the Thai calendar this year. The bad side comes first, so leave happy ceremonies for another day. Some websites call it a good day because of the lucky side, but many books say to avoid it. ⟨วันธงชัย + วันโลกาวินาศ⟩
     ! The old books ban happy ceremonies on this day of the lunar month. ⟨อายกรรมพลาย (ตติยะ)⟩
     ! An unlucky day of the lunar month. ⟨ดิถี ยมขันธ์, ทัคธทิน, กาลทัณฑ์, พิฆาต⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
@@ -3671,6 +3676,7 @@
     + Sunrise at 06:42. ⟨panchang: Krishna Dwadashi, Anuradha, Shula yoga, Taitila karana⟩
     + The Moon is in a gentle star group, which suits this in the old books. ⟨Anuradha nakshatra, soft (Mridu)⟩
     + The Moon moves into the next star group at 01:45. ⟨Jyeshtha nakshatra⟩
+    + The weekday and the Moon’s star make this a good time for most things. ⟨Sarvartha Siddhi⟩
     + Monday is a kindly weekday for happy starts. ⟨Moon, benefic⟩
     + The Moon is strong for you today. ⟨Chandra Bala: 7th from your Moon⟩
     ! A month when weddings and house-warmings are not held (the Sun is in Sagittarius). ⟨Kharmas⟩
@@ -3689,7 +3695,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 good
   [thai] Fair 2.5 best 09:00–10:30: its planet is good for you (people around you) ⟨ยามอัฐกาล, day watch 3, ศุกร์ Venus · ดาวบริวาร⟩
     + Tuesday brings you luck, money, charm and blessings, which helps with this. ⟨วันศรี, ทักษา⟩
-    + The Moon this morning brings peace, learning and spiritual life. ⟨สมโณฤกษ์⟩
+    + Today the Moon brings peace, learning and spiritual life. ⟨สมโณฤกษ์⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     slots: 00:00-01:30 good, 01:30-03:00 fair, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 fair, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 fair, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 fair, 21:00-22:30 good, 22:30-00:00 fair
   [western] Fair -0.5 best 10:29–11:26: good for journeys, the public, home matters ⟨hour of Moon⟩
@@ -3755,7 +3761,7 @@
   [thai] Fair 2
     + Wednesday brings you property, savings, roots and stability, which helps with this. ⟨วันมูละ, ทักษา⟩
     ! From 18:00 tonight is your unlucky time of the week, so finish anything important before then. ⟨พุธกลางคืน, ราหู, กาลกิณี⟩
-    ! The Moon this morning is in a harsh spot: humble starts and thrift, suited to work that grows from little. ⟨ทลิทโทฤกษ์, ฤกษ์ร้าย⟩
+    ! Today the Moon is in a harsh spot: humble starts and thrift, suited to work that grows from little. ⟨ทลิทโทฤกษ์, ฤกษ์ร้าย⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
     slots: 00:00-01:30 good, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 poor, 07:30-09:00 poor, 09:00-10:30 poor, 10:30-12:00 poor, 12:00-13:30 poor, 13:30-15:00 poor, 15:00-16:30 poor, 16:30-18:00 poor, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 poor
   [western] Fair 0 best 19:07–20:10: good for love, marriage, beauty, pleasure ⟨hour of Venus⟩
@@ -3822,7 +3828,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 fair, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
   [thai] Avoid -99 best 07:30–09:00: its planet is good for you (fortune), the Moon brings wealth ⟨ยามอัฐกาล, day watch 2, อังคาร Mars · ดาวศรี · มหัทธโนฤกษ์⟩
     + Thursday is a good weekday for you (support). ⟨วันมนตรี, ทักษา⟩
-    + The Moon this morning suits this: wealth, trade and gathering resources. ⟨มหัทธโนฤกษ์⟩
+    + Today the Moon suits this: wealth, trade and gathering resources. ⟨มหัทธโนฤกษ์⟩
     ! The old books ban happy ceremonies on this day of the lunar month. ⟨วันดับ⟩
     ! A Buddhist holy day: custom avoids this today, as monks keep their own observances. ⟨วันพระ⟩
     slots note: The day in blocks of an hour and a half: eight by day from 06:00 and eight by night from 18:00. Each block is rated by the weekday you were born on and by the Moon. Before 06:00 it still counts as the night before, as Thai custom has it. ⟨ยามอัฐกาล, ทักษา, ฤกษ์⟩
@@ -3890,7 +3896,7 @@
     slots: 00:00-01:00 poor, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 good, 17:00-19:00 good, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
   [thai] Fair -0.5 best 07:30–09:00: ดาวประจำช่วงนี้ดีกับคุณ (ฐานะ) ⟨ยามอัฐกาล ยามกลางวันที่ 2 ดาวพุธ · ดาวมูละ⟩
     + วันศุกร์ดีกับคุณเรื่องครอบครัว แฟนหรือคู่ชีวิต ลูกน้อง และคนที่คอยตาม ช่วยเรื่องนี้ได้ ⟨วันบริวาร ตามทักษา⟩
-    + ดวงจันทร์ช่วงเช้า เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่ ⟨เทศาตรีฤกษ์⟩
+    + ก่อน 20:19 น. ดวงจันทร์เด่นเรื่องการไปไกลบ้าน การค้ากับต่างประเทศ และการย้ายที่ ⟨เทศาตรีฤกษ์⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี ยมขันธ์ วินาศ และพิฆาต⟩
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
@@ -3962,7 +3968,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 good, 13:00-15:00 good, 15:00-17:00 poor, 17:00-19:00 poor, 19:00-21:00 fair, 21:00-23:00 poor, 23:00-00:00 poor
   [thai] Avoid -99 best 09:00–10:30: ดาวประจำช่วงนี้ดีกับคุณ (โชคลาภ) ⟨ยามอัฐกาล ยามกลางวันที่ 3 ดาวอังคาร · ดาวศรี⟩
     + เหมาะกับการรับตำแหน่ง และติดต่อหัวหน้าหรือผู้ใหญ่ ⟨วันอธิบดี⟩
-    + ดวงจันทร์ช่วงเช้า เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย ⟨เทวีฤกษ์⟩
+    + ก่อน 20:52 น. ดวงจันทร์เด่นเรื่องเสน่ห์ ความงาม ศิลปะ และมักมีผู้หญิงคอยช่วย ⟨เทวีฤกษ์⟩
     ! ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล ⟨วันทรธึก⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี ยมขันธ์, วินาศ, พิฆาต และอายกรรมพลาย (ปฐม)⟩
     ! ธรรมเนียมให้เลี่ยงขึ้นบ้านใหม่วันเสาร์
@@ -4007,10 +4013,11 @@
     ! วันนี้มักติดขัดเรื่องการเดินทางและชีวิตนอกบ้าน ⟨ก้านวัน 辛: 文昌 化忌 · 遷移宮⟩
     slots note: แบ่งวันเป็นช่วงละสองชั่วโมง ช่วงไหนช่วยเรื่องบ้านและที่ดิน และการเดินทางและชีวิตนอกบ้านได้คะแนนมาก ช่วงไหนมักติดขัดได้คะแนนน้อย ⟨流時 化祿 化權 化科 化忌 · 田宅宮 · 遷移宮⟩
     slots: 00:00-01:00 good, 01:00-03:00 good, 03:00-05:00 poor, 05:00-07:00 poor, 07:00-09:00 good, 09:00-11:00 poor, 11:00-13:00 fair, 13:00-15:00 good, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 good, 23:00-00:00 poor
-  [vedic] Avoid -8
+  [vedic] Avoid -5
     + อาทิตย์ขึ้นเวลา 06:41 ⟨ปัญจางค์: กฤษณปักษ์ ทศมี นักษัตรสวาตี โยคสุกรรมา กรณะวิษฏิ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับการเดินทาง ⟨นักษัตรสวาตี กลุ่มเคลื่อนไหว (จร)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 20:50 ⟨นักษัตรวิสาขา⟩
+    + วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี ⟨สรวารถสิทธิโยค⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 6 จากดวงจันทร์กำเนิด⟩
     ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
     ! วันนี้ดวงจันทร์ไม่เหมาะกับเรื่องนี้นานถึง 1 ชั่วโมงเลยสักช่วง ⟨นักษัตร ดิถี โยค และกรณะ⟩
@@ -4034,7 +4041,7 @@
   [thai] Avoid -99
     ! วันที่ต้องเลี่ยงของปีนี้ อย่าจัดงานแต่ง เปิดกิจการ หรืองานมงคลอื่น ⟨วันอุบาทว์⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี อายกรรมพลาย (ทุติยะ)⟩
-    ! ช่วงเช้าดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ตัดสินใจเด็ดขาด ไม่ลังเล ⟨เพชฌฆาตฤกษ์ ฤกษ์ร้าย⟩
+    ! วันนี้ดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี ตัดสินใจเด็ดขาด ไม่ลังเล ⟨เพชฌฆาตฤกษ์ ฤกษ์ร้าย⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     slots: 00:00-01:30 poor, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 poor, 07:30-09:00 poor, 09:00-10:30 poor, 10:30-12:00 poor, 12:00-13:30 poor, 13:30-15:00 poor, 15:00-16:30 poor, 16:30-18:00 poor, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 good
   [western] Fair -1 best 09:32–10:28: เหมาะกับการเดินทาง การพบผู้คน และเรื่องบ้าน ⟨ชั่วโมงจันทร์⟩
@@ -4100,8 +4107,8 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 good, 05:00-07:00 good, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 poor, 13:00-15:00 poor, 15:00-17:00 fair, 17:00-19:00 poor, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 fair
   [thai] Avoid -99 best 10:30–12:00: ดาวประจำช่วงนี้ดีกับคุณ (โชคลาภ) ⟨ยามอัฐกาล ยามกลางวันที่ 4 ดาวอังคาร · ดาวศรี⟩
     + วันจันทร์เป็นวันดีของคุณ (อำนาจ) ⟨วันเดช ตามทักษา⟩
-    + ดวงจันทร์ช่วงเช้า เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ ⟨ราชาฤกษ์⟩
-    ! วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคลไว้ก่อนดีกว่า ⟨วันธงชัย + วันโลกาวินาศ⟩
+    + วันนี้ดวงจันทร์เด่นเรื่องอำนาจ ตำแหน่ง และการสั่งการ ⟨ราชาฤกษ์⟩
+    ! วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคลไว้ก่อนดีกว่า บางเว็บนับเป็นวันดีเพราะดูด้านดีก่อน แต่ตำราหลายเล่มให้เลี่ยง ⟨วันธงชัย + วันโลกาวินาศ⟩
     ! ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล ⟨อายกรรมพลาย (ตติยะ)⟩
     ! ข้างขึ้นข้างแรมวันนี้ไม่ค่อยดี ⟨ดิถี ยมขันธ์ ทัคธทิน กาลทัณฑ์ และพิฆาต⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
@@ -4143,6 +4150,7 @@
     + อาทิตย์ขึ้นเวลา 06:42 ⟨ปัญจางค์: กฤษณปักษ์ ทวาทศี นักษัตรอนุราธา โยคศูละ กรณะไตติละ⟩
     + ดวงจันทร์อยู่ในกลุ่มดาวที่เหมาะกับความรักและงานมงคล ใช้กับเรื่องนี้ได้ดี ⟨นักษัตรอนุราธา กลุ่มอ่อนโยน (มฤทุ)⟩
     + ดวงจันทร์ย้ายเข้ากลุ่มดาวถัดไปเวลา 01:45 ⟨นักษัตรเชษฐา⟩
+    + วันนี้เข้ากับกลุ่มดาวที่ดวงจันทร์อยู่ ทำเรื่องส่วนใหญ่ได้ดี ⟨สรวารถสิทธิโยค⟩
     + วันจันทร์เหมาะจะเริ่มงานมงคล ⟨วันของดาวศุภเคราะห์⟩
     + วันนี้คุณน่าจะสดชื่นและอารมณ์ดี ⟨จันทรพละ: ราศีที่ 7 จากดวงจันทร์กำเนิด⟩
     ! เดือนที่ไม่จัดงานแต่งและขึ้นบ้านใหม่ (ดวงอาทิตย์อยู่ราศีธนู) ⟨ขรมาส⟩
@@ -4161,7 +4169,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 poor, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 fair, 11:00-13:00 poor, 13:00-15:00 fair, 15:00-17:00 fair, 17:00-19:00 fair, 19:00-21:00 good, 21:00-23:00 fair, 23:00-00:00 good
   [thai] Fair 2.5 best 09:00–10:30: ดาวประจำช่วงนี้ดีกับคุณ (คนรอบตัว) ⟨ยามอัฐกาล ยามกลางวันที่ 3 ดาวศุกร์ · ดาวบริวาร⟩
     + วันอังคารดีกับคุณเรื่องโชค เงินทอง เสน่ห์ และสิริมงคล ช่วยเรื่องนี้ได้ ⟨วันศรี ตามทักษา⟩
-    + ดวงจันทร์ช่วงเช้า เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ ⟨สมโณฤกษ์⟩
+    + วันนี้ดวงจันทร์เด่นเรื่องความสงบ การเรียน และเรื่องธรรมะ ⟨สมโณฤกษ์⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     slots: 00:00-01:30 good, 01:30-03:00 fair, 03:00-04:30 good, 04:30-06:00 good, 06:00-07:30 good, 07:30-09:00 fair, 09:00-10:30 good, 10:30-12:00 good, 12:00-13:30 good, 13:30-15:00 fair, 15:00-16:30 good, 16:30-18:00 good, 18:00-19:30 good, 19:30-21:00 fair, 21:00-22:30 good, 22:30-00:00 fair
   [western] Fair -0.5 best 10:29–11:26: เหมาะกับการเดินทาง การพบผู้คน และเรื่องบ้าน ⟨ชั่วโมงจันทร์⟩
@@ -4227,7 +4235,7 @@
   [thai] Fair 2
     + วันพุธดีกับคุณเรื่องทรัพย์สิน เงินเก็บ พื้นฐานของชีวิต และความมั่นคง ช่วยเรื่องนี้ได้ ⟨วันมูละ ตามทักษา⟩
     ! ตั้งแต่ 18:00 น. คืนนี้เป็นช่วงที่คุณต้องระวังที่สุดของสัปดาห์ เรื่องสำคัญทำให้เสร็จก่อนเวลานั้น ⟨พุธกลางคืน ราหู กาลกิณี⟩
-    ! ช่วงเช้าดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่ ⟨ทลิทโทฤกษ์ ฤกษ์ร้าย⟩
+    ! วันนี้ดวงจันทร์อยู่ในตำแหน่งที่ไม่ค่อยดี เริ่มจากน้อยและรู้จักเก็บเงิน เหมาะกับงานที่ค่อยๆ โตจากเล็กไปใหญ่ ⟨ทลิทโทฤกษ์ ฤกษ์ร้าย⟩
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩
     slots: 00:00-01:30 good, 01:30-03:00 poor, 03:00-04:30 poor, 04:30-06:00 poor, 06:00-07:30 poor, 07:30-09:00 poor, 09:00-10:30 poor, 10:30-12:00 poor, 12:00-13:30 poor, 13:30-15:00 poor, 15:00-16:30 poor, 16:30-18:00 poor, 18:00-19:30 poor, 19:30-21:00 poor, 21:00-22:30 poor, 22:30-00:00 poor
   [western] Fair 0 best 19:07–20:10: เหมาะกับความรัก การแต่งงาน ความงาม และความสุขสบาย ⟨ชั่วโมงศุกร์⟩
@@ -4294,7 +4302,7 @@
     slots: 00:00-01:00 fair, 01:00-03:00 poor, 03:00-05:00 fair, 05:00-07:00 fair, 07:00-09:00 poor, 09:00-11:00 good, 11:00-13:00 fair, 13:00-15:00 fair, 15:00-17:00 poor, 17:00-19:00 fair, 19:00-21:00 poor, 21:00-23:00 good, 23:00-00:00 fair
   [thai] Avoid -99 best 07:30–09:00: ดาวประจำช่วงนี้ดีกับคุณ (โชคลาภ) และดวงจันทร์เด่นเรื่องเงิน ⟨ยามอัฐกาล ยามกลางวันที่ 2 ดาวอังคาร · ดาวศรี · มหัทธโนฤกษ์⟩
     + วันพฤหัสบดีเป็นวันดีของคุณ (คนคอยช่วย) ⟨วันมนตรี ตามทักษา⟩
-    + ดวงจันทร์ช่วงเช้าเหมาะกับเรื่องนี้ เด่นเรื่องเงิน การค้า และการเก็บสะสม ⟨มหัทธโนฤกษ์⟩
+    + วันนี้ดวงจันทร์เหมาะกับเรื่องนี้ เด่นเรื่องเงิน การค้า และการเก็บสะสม ⟨มหัทธโนฤกษ์⟩
     ! ข้างขึ้นข้างแรมวันนี้ ตำราให้เลี่ยงงานมงคล ⟨วันดับ⟩
     ! วันพระ ธรรมเนียมเลี่ยงเรื่องนี้ในวันพระ เพราะพระสงฆ์มีกิจที่ต้องทำ
     slots note: แบ่งวันเป็นช่วงละชั่วโมงครึ่ง กลางวันแปดช่วงเริ่ม 06:00 กลางคืนแปดช่วงเริ่ม 18:00 ช่วงไหนเข้ากับวันเกิดของคุณและดวงจันทร์จะได้คะแนนมาก ก่อน 06:00 ยังนับเป็นคืนของวันก่อนตามแบบไทย ⟨ยามอัฐกาล ทักษา ฤกษ์⟩

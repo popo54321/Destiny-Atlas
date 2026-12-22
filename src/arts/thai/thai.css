@@ -28,3 +28,10 @@
 .chapter-ages { display: flex; font-size: 0.62rem; }
 .chapter-ages span { flex-basis: 0; min-width: 0; white-space: nowrap; overflow: visible; padding-left: 2px; }
 .chapter-ages span.now { font-weight: 700; color: var(--ink, inherit); }
+.thai-sites { margin-top: 0.8rem; }
+.thai-both { width: 100%; border-collapse: collapse; }
+.thai-both th, .thai-both td { padding: 0.35rem 0.4rem 0.35rem 0; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; overflow-wrap: break-word; }
+.thai-both .differs td { font-weight: 700; }
+.thai-both .differs td .muted { font-weight: 400; }
+.thai-both .name::first-letter { text-transform: uppercase; }
+.thai-both td { width: 38%; }

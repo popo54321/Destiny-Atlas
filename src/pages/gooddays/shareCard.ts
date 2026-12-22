@@ -8,8 +8,8 @@ import { bestOf, gradeWord } from './choices.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 
 /** Null when the search found no good day: there is nothing to share. */
-export function goodDaysCard(ranked: DayResult[], purpose: Purpose, lang: Lang): ShareCard | null {
-  const best = bestOf(ranked)
+export function goodDaysCard(ranked: DayResult[], purpose: Purpose, lang: Lang, shown?: number): ShareCard | null {
+  const best = bestOf(ranked, shown)
   if (!best.length) return null
   return {
     over: pick(W, lang).bestDaysFor,

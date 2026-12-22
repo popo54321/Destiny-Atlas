@@ -83,6 +83,13 @@ export const isRahuNight = (startWeekday: number, night: boolean) => night && st
 /** What that night is for the person: กาลกิณี for Friday births, ศรี for Wednesday daytime ones. */
 export const rahuNight = (birthPlanet: DayPlanet) => taksaFeel(birthPlanet, 8)
 
+/**
+ * What each lucky lunar day (ดิถี) counts for, as hora.in.th publishes it (hora.in.th/reuk): อำมฤตโชค is
+ * the best of the five. Counting them all as one point left January and February 2027 without a day
+ * for a new car (ROADMAP J69). Good days and the Thai calendar both use it.
+ */
+export const DITHI_POINTS: Record<S.GoodDithi, number> = { amrit: 3, mahasitthi: 2, sitthi: 2, chai: 1, racha: 1 }
+
 export function dayScore(d: ThaiDay): number {
   let s = 0
   if (!kalaClash(d.rules.kala)) {
@@ -91,9 +98,10 @@ export function dayScore(d: ThaiDay): number {
   }
   if (d.rules.kala.includes('ubat')) s -= 2
   if (d.rules.kala.includes('lokawinat')) s -= 3
-  s += d.rules.good.length
+  s += d.rules.good.reduce((n, g) => n + DITHI_POINTS[g], 0)
   s -= d.rules.bans.length * 2
   s -= Math.min(d.rules.bad.length, 2) * 0.5
-  // The bad side comes first, so other good marks don't lift such a day out of "bad".
-  return kalaClash(d.rules.kala) ? Math.min(s, -2) : s
+  // The year's bad weekdays come first, so other good marks don't lift such a day out of "bad": Good
+  // days rules them out for any happy event.
+  return d.rules.kala.some((k) => k === 'ubat' || k === 'lokawinat') ? Math.min(s, -2) : s
 }

@@ -138,14 +138,15 @@ function ArtCard({ m, purpose, lang, tipAbove, people }: { m: ArtMatch; purpose:
   const ui = pick(W, lang)
   // Everyday words first: the usual verdict for this bond, and what the art looks at. The art's own
   // headline (the Hindu "15 of 36 gunas") and method follow in small grey type and under Details.
-  const head = MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[m.tone][purpose]
+  // An art that names a kind of tie (Sukuyō) leads with it and has no score.
+  const head = m.tie ? m.headline : MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[m.tone][purpose]
   const bond = bondOf(purpose)
   const names = ARTS[m.art].match!.names
   return (
     <div className={`card mt-art mt-${m.tone}`} data-ask>
       <h3>
         {m.name} <span className="muted">{m.native}</span> <span className={`mt-tone ${m.tone}`}>{tr(MATCH_TONE_WORD[m.tone], lang)}</span>
-        <span className="mt-score small muted"> {ui.of100(m.score)}</span>
+        {!m.tie && <span className="mt-score small muted"> {ui.of100(m.score)}</span>}
       </h3>
       <p className="mt-headline">
         <b>
@@ -280,6 +281,7 @@ function AdviceBlock({ v, lang, full }: { v: Advice; lang: Lang; full: boolean }
 function summaryOf(m: Match, lang: Lang): string {
   const ui = pick(W, lang)
   const solo = m.arts.length === 1 ? m.arts[0] : null
+  if (solo?.tie) return `${solo.headline}${lang === 'th' ? '' : '.'} ${ui.oneArtTie(solo.name)}`
   return solo
     ? `${MATCH_WORDS[lang === 'th' ? 'th' : 'en'].headline[solo.tone][m.purpose]}${lang === 'th' ? '' : '.'} ${ui.oneArtGives(solo.name, solo.score)}`
     : `${tr(OVERALL[m.tone][m.purpose], lang)} ${ui.ofArtsSayGood(m.good, m.arts.length, m.hard ? `, ${m.hard} ${m.hard === 1 ? 'says' : 'say'} it needs care` : '', m.score, m.hard ? ` บอกว่าต้องระวัง ${m.hard} ศาสตร์` : '')}`
@@ -300,14 +302,20 @@ function AnswerCard({ m, v, a, b, lang, one, people }: { m: Match; v: Advice; a:
         {m.arts.map((x) => (
           <div key={x.art} className="mt-bar-row" data-ask-as="line">
             <span className="small">{x.name}</span>
-            <span className="mt-bar">
-              <span className={`mt-fill ${x.tone}`} style={{ width: `${x.score}%` }} />
-            </span>
-            <span className="small mt-num">{x.score}</span>
+            {x.tie ? (
+              <span className="small mt-tie">{x.tie}</span>
+            ) : (
+              <>
+                <span className="mt-bar">
+                  <span className={`mt-fill ${x.tone}`} style={{ width: `${x.score}%` }} />
+                </span>
+                <span className="small mt-num">{x.score}</span>
+              </>
+            )}
           </div>
         ))}
       </div>
-      <p className="small muted">{ui.scoreScale}</p>
+      {m.arts.some((x) => !x.tie) && <p className="small muted">{ui.scoreScale}</p>}
       {first && (
         <p className="small mt-first">
           <b>
@@ -476,6 +484,9 @@ export default function MatchPage() {
                 <summary>{ui.howTheScoresWork}</summary>
                 <ul>
                   <li>{ui.scoreHelp}</li>
+                  {result.m.arts.filter((x) => x.tie).map((x) => (
+                    <li key={x.art}>{ui.oneArtTie(x.name)}</li>
+                  ))}
                   <li>{ui.inEachArtS}</li>
                   <li>
                     {ui.theHinduScoreAdds}{' '}

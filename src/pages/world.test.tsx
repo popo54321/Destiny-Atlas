@@ -11,6 +11,7 @@ import { _resetPeopleCache } from '../people/people.ts'
 import { planNotices } from '../reminders/plan.ts'
 import { planInput } from '../reminders/input.ts'
 import { makeNotices } from '../reminders/run.ts'
+import { setReminders } from '../reminders/settings.ts'
 import { CHARMS } from '../sections/charms/charmList.ts'
 import { STONES } from '../sections/charms/data.ts'
 import { FESTIVALS } from '../sections/festivals/data.ts'
@@ -283,6 +284,7 @@ describe('following a people for its customs only', () => {
 describe('a festival of a new people on Today, Home, the Calendar and in reminders', () => {
   const told = (lens: string, followed: OriginId[] = []) => {
     choose(lens, followed)
+    setReminders({ followed: true })
     const input = { ...planInput(), settings: { on: ['festival' as const], time: '07:00', purpose: 'any' } }
     return {
       home: holyToday(FAIR, getLensState().lens).festivals.map((f) => f.id),
@@ -304,13 +306,23 @@ describe('a festival of a new people on Today, Home, the Calendar and in reminde
     expect(t.reminders).toEqual(['Wed 10 March · Pretend dew'].map(() => expect.stringContaining('Pretend dew')))
     expect(holyDaysOn(FAIR, ['kurdish']).map((x) => x.f.id)).toEqual(['pretend-fair'])
   })
+  it('is not in the reminders until the reader asks for it there (J107)', () => {
+    choose('culture:thai', ['turkish', 'japanese'])
+    setReminders({ followed: false })
+    expect(planInput().cultures).toEqual(['thai'])
+    setReminders({ followed: true })
+    expect(planInput().cultures).toEqual(shownOrigins())
+    expect(shownOrigins()).toContain('turkish')
+  })
   it('is there when the reminders are planned in the page', async () => {
     choose('culture:thai', ['turkish'])
+    setReminders({ followed: true })
     const input = { ...planInput(), settings: { on: ['festival' as const], time: '07:00', purpose: 'any' } }
     expect((await makeNotices(input, FAIR, 1, { makeWorker: null })).map((n) => n.title).join()).toContain('Pretend fair')
   })
   it('is there when a worker plans them', async () => {
     choose('culture:thai', ['turkish'])
+    setReminders({ followed: true })
     const input = { ...planInput(), settings: { on: ['festival' as const], time: '07:00', purpose: 'any' } }
     const got = await new Promise<FromWorker>((done) => createRunner(done, () => {})({ type: 'notices', input, from: FAIR, days: 1, storage: [] }))
     expect(JSON.stringify(got)).toContain('Pretend fair')

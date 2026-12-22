@@ -18,6 +18,9 @@ interface ShortWords {
   editBirth: string
   fixBirth: string
   needsBirth: string
+  /** The choice of a part of the world. */
+  filter: string
+  anywhere: (n: number) => string
   /** The link from Readings and Year ahead. */
   seeAll: string
   notLoaded: string
@@ -41,6 +44,8 @@ const EN: ShortWords = {
   editBirth: 'edit details',
   fixBirth: 'Fix the birth details',
   needsBirth: 'Add your birth date to open the readings that use it.',
+  filter: 'Part of the world',
+  anywhere: (n) => `All (${n})`,
   seeAll: 'See all short readings',
   notLoaded: 'This device hasn’t downloaded this reading yet. Connect to the internet, then try again.',
   tryAgain: 'Try again',
@@ -58,6 +63,8 @@ const TH: ShortWords = {
   editBirth: 'แก้ข้อมูล',
   fixBirth: 'แก้ข้อมูลวันเกิด',
   needsBirth: 'ใส่วันเกิดก่อน แล้วจะอ่านคำทำนายที่ดูจากวันเกิดได้',
+  filter: 'มาจากแถบไหน',
+  anywhere: (n) => `ทั้งหมด (${n})`,
   seeAll: 'ดูคำทำนายสั้นๆ ทั้งหมด',
   notLoaded: 'เครื่องนี้ยังไม่ได้ดาวน์โหลดคำทำนายนี้ ต่อเน็ตแล้วลองอีกครั้ง',
   tryAgain: 'ลองอีกครั้ง',

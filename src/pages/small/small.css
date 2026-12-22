@@ -33,3 +33,8 @@
 .maya-pick select { width: 100%; min-height: 44px; }
 .maya-days .small { display: block; }
 .maya-names { display: grid; gap: 0.4rem; margin: 0; padding: 0; list-style: none; }
+/* The small arts of J108: a plain list of days. */
+.small-days { display: grid; gap: 0.4rem; margin: 0; padding: 0; list-style: none; }
+/* One part of the world on the Short readings page (J108). */
+.short-filter { display: grid; gap: 0.3rem; margin-top: 0.8rem; }
+.short-filter select { width: 100%; min-height: 44px; }

@@ -544,7 +544,7 @@
         {
           "plain": "Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.",
           "term": "Nadi dosha",
-          "text": "Nadi dosha: both Moons share one nadi. The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.",
+          "text": "Nadi dosha: both Moons share one nadi. None of the exceptions used here (Jyotirnibandha, Muhurta Ganapati, and the stars that both Narada Samhita and Piyushdhara exempt) fits this pair; other texts list more.",
           "tone": "hard",
           "topic": "health",
           "weight": -8
@@ -774,7 +774,7 @@
       "art": "Indian",
       "plain": "Your two Moons fall in the same group, so this check scores 0. The old rules link it to health and children. It says nothing about your actual health, and some texts have more exceptions that an astrologer can look up.",
       "term": "Nadi dosha",
-      "text": "Nadi dosha: both Moons share one nadi. The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.",
+      "text": "Nadi dosha: both Moons share one nadi. None of the exceptions used here (Jyotirnibandha, Muhurta Ganapati, and the stars that both Narada Samhita and Piyushdhara exempt) fits this pair; other texts list more.",
       "tone": "hard",
       "topic": "health",
       "weight": -8
@@ -917,7 +917,7 @@ Indian गुण मिलान: 19 of 36 gunas: mixed (mixed, 53 of 100). Comp
 - + Gana 6 of 6: Manushya (human) and Deva (divine): temperament.
 - + Bhakoot 7 of 7: Moon signs 3 and 11 from each other: family welfare and money.
 - − Nadi 0 of 8: Antya and Antya: health and children.
-- − Nadi dosha: both Moons share one nadi. The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.
+- − Nadi dosha: both Moons share one nadi. None of the exceptions used here (Jyotirnibandha, Muhurta Ganapati, and the stars that both Narada Samhita and Piyushdhara exempt) fits this pair; other texts list more.
 - · Neither has Mangal (Mars) dosha, so there is nothing to weigh here.
 
 Western ☉ ☽: A good match (good, 70 of 100). Compared: synastry: Sun, Moon, Venus, Mars and the rising sign across the two charts.
@@ -1486,7 +1486,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
         {
           "plain": "ดวงจันทร์ของทั้งคู่จัดอยู่กลุ่มเดียวกัน ข้อนี้จึงได้ 0 คะแนน ตำราให้ดูเรื่องสุขภาพและลูกเพิ่ม แต่ไม่ได้บอกสุขภาพจริงของใคร และหลายกรณีไม่ถือว่าเป็นปัญหา ถามโหรเพิ่มได้",
           "term": "นาฑีโทษ",
-          "text": "นาฑีโทษ ดาวจันทร์ทั้งสองอยู่นาฑีเดียวกัน ข้อยกเว้นในตำราโชยตินิพันธ์(นักษัตรเดียวกันแต่คนละราศี หรือราศีเดียวกันแต่คนละนักษัตร) ไม่ตรงกับคู่นี้ ตำราอื่นมีข้อยกเว้นเพิ่มอีก",
+          "text": "นาฑีโทษ ดาวจันทร์ทั้งสองอยู่นาฑีเดียวกัน ข้อยกเว้นที่ใช้ในแอปนี้ (โชยตินิพันธ์ มุหูรตคณปติ และนักษัตรที่นารทสังหิตากับปิยูษธาราละไว้ตรงกัน) ไม่ตรงกับคู่นี้ ตำราอื่นมีข้อยกเว้นมากกว่านี้",
           "tone": "hard",
           "topic": "health",
           "weight": -8
@@ -1716,7 +1716,7 @@ Numerology 1–9: A good match (good, 75 of 100). Compared: Life Path and birthd
       "art": "ดวงอินเดีย",
       "plain": "ดวงจันทร์ของทั้งคู่จัดอยู่กลุ่มเดียวกัน ข้อนี้จึงได้ 0 คะแนน ตำราให้ดูเรื่องสุขภาพและลูกเพิ่ม แต่ไม่ได้บอกสุขภาพจริงของใคร และหลายกรณีไม่ถือว่าเป็นปัญหา ถามโหรเพิ่มได้",
       "term": "นาฑีโทษ",
-      "text": "นาฑีโทษ ดาวจันทร์ทั้งสองอยู่นาฑีเดียวกัน ข้อยกเว้นในตำราโชยตินิพันธ์(นักษัตรเดียวกันแต่คนละราศี หรือราศีเดียวกันแต่คนละนักษัตร) ไม่ตรงกับคู่นี้ ตำราอื่นมีข้อยกเว้นเพิ่มอีก",
+      "text": "นาฑีโทษ ดาวจันทร์ทั้งสองอยู่นาฑีเดียวกัน ข้อยกเว้นที่ใช้ในแอปนี้ (โชยตินิพันธ์ มุหูรตคณปติ และนักษัตรที่นารทสังหิตากับปิยูษธาราละไว้ตรงกัน) ไม่ตรงกับคู่นี้ ตำราอื่นมีข้อยกเว้นมากกว่านี้",
       "tone": "hard",
       "topic": "health",
       "weight": -8

@@ -4,8 +4,11 @@ interface Lines {
   vowHead: string
   /** Null: the day is the one the notice speaks of. */
   vow: (on: string | null) => string
-  /** `long`: it lasts several days, and this is the first of them. */
-  festival: (name: string, on: string | null, long: boolean) => string
+  /** `long`: it lasts several days, and this is the first of them. `plain`: nothing to get ready. */
+  festival: (name: string, on: string | null, long: boolean, plain: boolean) => string
+  /** `who`: a name, when the person may not be the reader. */
+  birthYearHead: (who: string | null) => string
+  birthYear: (on: string, who: string | null) => string
   holyDayHead: string
   holyDay: string
   goodDayHead: string
@@ -27,7 +30,9 @@ export const REMINDER_LINES: { en: Lines; th: Lines } = {
     or: ' or ',
     vowHead: 'A vow to keep',
     vow: (on) => (on ? `The day you set to give thanks for a vow is ${on}.` : 'This is the day you set to give thanks for a vow.'),
-    festival: (name, on, long) => (on ? `${name} ${long ? 'starts' : 'is'} on ${on}. There is still time to get things ready.` : `${name} ${long ? 'starts' : 'is'} on this day.`),
+    festival: (name, on, long, plain) => (on ? `${name} ${long ? 'starts' : 'is'} on ${on}.${plain ? '' : ' There is still time to get things ready.'}` : `${name} ${long ? 'starts' : 'is'} on this day.`),
+    birthYearHead: (who) => `${who ? `${who}’s` : 'Your'} birthday is coming`,
+    birthYear: (on, who) => (who ? `${who}’s birthday is ${on}. A new year starts for ${who} then. See what it is about.` : `Your birthday is ${on}. A new year of your own starts then. See what it is about.`),
     holyDayHead: 'Buddhist holy day',
     holyDay: 'Buddhist holy day (wan phra): a good day to visit a temple or give alms.',
     goodDayHead: 'A good day is coming',
@@ -41,7 +46,9 @@ export const REMINDER_LINES: { en: Lines; th: Lines } = {
     or: 'หรือ',
     vowHead: 'ถึงเวลาแก้บน',
     vow: (on) => (on ? `กำหนดแก้บนที่ตั้งไว้คือ${on}` : 'ครบกำหนดแก้บนที่ตั้งไว้'),
-    festival: (name, on, long) => (on ? `${name} ${long ? 'เริ่ม' : 'ตรงกับ'}${on} ยังมีเวลาเตรียมของ` : long ? `วันแรกของ${name}` : `ตรงกับ${name}`),
+    festival: (name, on, long, plain) => (on ? `${name} ${long ? 'เริ่ม' : 'ตรงกับ'}${on}${plain ? '' : ' ยังมีเวลาเตรียมของ'}` : long ? `วันแรกของ${name}` : `ตรงกับ${name}`),
+    birthYearHead: (who) => (who ? `ใกล้วันเกิดของ ${who} แล้ว` : 'ใกล้วันเกิดคุณแล้ว'),
+    birthYear: (on, who) => `วันเกิด${who ? `ของ ${who} ` : 'คุณ'}คือ${on} ปีใหม่ของ${who ? ` ${who} ` : 'คุณ'}เริ่มวันนั้น มาดูกันว่าปีนี้เด่นเรื่องอะไร`,
     holyDayHead: 'วันพระ',
     holyDay: 'ตรงกับวันพระ เหมาะกับการเข้าวัดหรือใส่บาตร',
     goodDayHead: 'ใกล้ถึงวันดี',

@@ -2,7 +2,8 @@
 // love, work, money, health and family.
 import { pick } from '../../i18n/lang.ts'
 import { DAY_PLANET_BODY } from './thai.ts'
-import { dignityScore, thaiReading } from './reading.ts'
+import { thaiReading } from './reading.ts'
+import { dignityScore, weigh } from './weigh.ts'
 import { THAI_WORDS } from './words.ts'
 import { easeOf, readingOf, section } from '../../systems/subjectRead.ts'
 import type { ArtSubjects, Read } from '../../systems/subjectRead.ts'
@@ -24,7 +25,8 @@ const read: Read = (x, s, w) => {
   const lord = byHouse ? byHouse.lord : s === 'love' ? 6 : c.taksa[THAI_TAKSA[s]]
   const body = DAY_PLANET_BODY[lord]
   const at = c.planets.findIndex((p) => p.key === body)
-  const ease = easeOf(dignityScore(c.planets[at]))
+  // A strong owner in a house of effort (6 8 12) does well for more work: good and hard sides, as the reading says.
+  const ease = byHouse && weigh(c.planets[at]) === 'earned' ? 'mixed' : easeOf(dignityScore(c.planets[at]))
   const p = t.plainBody[body]
   const say = [byHouse ? w.house(s, ease) : w.planet(s, ease)]
   const why: string[] = []

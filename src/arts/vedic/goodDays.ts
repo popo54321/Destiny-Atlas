@@ -11,9 +11,11 @@ import { sunDay } from '../../calendar/gooddays/sun.ts'
 import { Tally, type ArtDay, type DayCtx, type Place, type SlotRating, type TimeSlot } from '../../calendar/gooddays/types.ts'
 import { forPurpose, ruleId } from '../../calendar/purposes.ts'
 import { gdWords } from '../../calendar/gooddays/wordSet.ts'
-import { appendText } from '../../calendar/gooddays/term.ts'
+import { appendText, withTerm } from '../../calendar/gooddays/term.ts'
 import type { ChogNote, NakClass, VedicBar, VedicGdWords, WeakLimb } from './goodDaysWords.ts'
 import { WAKING, addDays } from '../../core/time/index.ts'
+import { specialFor, specialRuns } from './specialDays.ts'
+import { SPECIAL_DAYS } from './specialDaysWords.ts'
 
 /** Days worked out in one go: a whole month at once would hold up a slow phone (usePairDays.ts). */
 const CHUNK = 4
@@ -172,7 +174,13 @@ export function judge(ctx: DayCtx): { day: ArtDay; window: Range | null } {
     }
     return null
   }
-  let got = find(mine, byDay) ?? (start ? find(mine, evening) : (find([whole], byDay) ?? (ctx.daytimeOnly ? find([whole], evening) : null)))
+  // The almanac's special times (specialDays.ts): the rare ones that help come first, the ones that harm come last.
+  // Sarvartha Siddhi is too common to move the best time: it counts only where that time falls inside it.
+  const special = specialRuns(d).map((run) => ({ run, says: specialFor(run, wd, ctx.purpose.id, pid, start) }))
+  const times = (says: 1 | -1): Range[] => special.filter((x) => x.says === says && x.run.kind !== 'sarvartha').map(({ run }): Range => [run.from, run.to])
+  const from0 = start ? mine : [whole]
+  const picked = [...times(1).map((run) => long(clip(from0, run))), ...(times(-1).length ? [long(from0.flatMap((r) => minus(r, times(-1))))] : [])]
+  let got = picked.reduce<ReturnType<typeof find>>((had, ranges) => had ?? find(ranges, byDay), null) ?? find(mine, byDay) ?? (start ? find(mine, evening) : (find([whole], byDay) ?? (ctx.daytimeOnly ? find([whole], evening) : null)))
   const late = got || !start || !mine.length ? null : find(mine, [d.sunrise, midnight])
   if (late && !ctx.daytimeOnly) got = late
   const longest = byLength(mine)[0] ?? byLength(open)[0]
@@ -206,6 +214,19 @@ export function judge(ctx: DayCtx): { day: ArtDay; window: Range | null } {
   const star = ns.findIndex((n) => when >= n.from && when < n.to)
   if (star > 0) t.reasons.push(w.nakSince(fmtTime(ns[star].from, tz)))
   if (star >= 0 && star < ns.length - 1) t.reasons.push(w.nakMoves(ns[star + 1].index, fmtTime(ns[star].to, tz)))
+
+  // A special time moves the day one step, three points: the distance from Good to Excellent, and never more than one grade.
+  const isIn = special.filter(({ run }) => when >= run.from && when < run.to)
+  const said = isIn.find((x) => x.says === -1) ?? isIn.find((x) => x.says === 1)
+  if (said) {
+    const sw = SPECIAL_DAYS[ctx.lang ?? 'en']
+    const { kind, also } = said.run
+    const text = said.says === 1 ? sw.helps(kind) : sw.harms(kind, pid === 'medical')
+    const terms = [kind, ...also].map((k) => sw.term[k])
+    const line = ctx.plain ? withTerm(text, ...terms) : `${terms.join(', ')}: ${text}`
+    if (said.says === 1) t.good(3, line)
+    else t.bad(3, line)
+  }
 
   // Weekday (vara).
   if (start && [1, 3, 4, 5].includes(wd)) t.good(1, w.beneficDay(wd))

@@ -27,6 +27,7 @@ export interface AppWords {
   /** The tabs at the top of the Calendar place: the month, and Good days. */
   subCalendar: string
   subGoodDays: string
+  subMonthDays: string
   /** The More page: its title and its line on the home page. */
   reminders: string
   remindersNote: string

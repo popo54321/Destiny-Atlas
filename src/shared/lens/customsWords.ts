@@ -8,7 +8,7 @@ const EN: CustomsWords = {
   always: (name) => `Always show ${name} customs`,
   alwaysNote: 'Adds this people’s festivals, charms, signs and the like to your pages. Your readings stay the same.',
   title: 'Customs only: festivals, charms, signs',
-  help: 'Tick a people to see its customs on your pages, without its fortune telling. Its festivals also come to Home, Today, the Calendar and your reminders. Your readings stay the same.',
+  help: 'Tick a people to see its customs on your pages, without its fortune telling. Its festivals also come to Home, Today and the Calendar, and you can turn on reminders for them on the Reminders page. Your readings stay the same.',
   sixNote: 'Festivals, charms and signs',
   loading: 'Loading…',
   failed: 'The list couldn’t be loaded. Try again when you are online.',

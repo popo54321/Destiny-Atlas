@@ -787,7 +787,7 @@
 <li>Gana 6 of 6: Manushya (human) and Deva (divine): temperament.</li>
 <li>Bhakoot 7 of 7: Moon signs 3 and 11 from each other: family welfare and money.</li>
 <li>Nadi 0 of 8: Antya and Antya: health and children.</li>
-<li>Nadi dosha: both Moons share one nadi. The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.</li>
+<li>Nadi dosha: both Moons share one nadi. None of the exceptions used here (Jyotirnibandha, Muhurta Ganapati, and the stars that both Narada Samhita and Piyushdhara exempt) fits this pair; other texts list more.</li>
 <li>Neither has Mangal (Mars) dosha, so there is nothing to weigh here.</li>
 </ul>
 </details>
@@ -1771,7 +1771,7 @@
 <li>Gana 6 of 6: Manushya (human) and Deva (divine): temperament.</li>
 <li>Bhakoot 7 of 7: Moon signs 3 and 11 from each other: family welfare and money.</li>
 <li>Nadi 0 of 8: Antya and Antya: health and children.</li>
-<li>Nadi dosha: both Moons share one nadi. The exception in Jyotirnibandha (one nakshatra in two rashis, or one rashi with two nakshatras) does not fit this pair; other texts list more exceptions.</li>
+<li>Nadi dosha: both Moons share one nadi. None of the exceptions used here (Jyotirnibandha, Muhurta Ganapati, and the stars that both Narada Samhita and Piyushdhara exempt) fits this pair; other texts list more.</li>
 <li>Neither has Mangal (Mars) dosha, so there is nothing to weigh here.</li>
 </ul>
 </details>

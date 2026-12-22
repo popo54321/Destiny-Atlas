@@ -34,6 +34,7 @@ import {
 } from './vedic.ts'
 import { pointsByHouse, pointsOf, weightOf } from './ashtakavarga.ts'
 import { borders, clockTwice } from './border.ts'
+import { MORE_CHARTS, moreSign } from './moreCharts.ts'
 import { chaptersOf, hasTime, ranked, shareOf } from './rarity.ts'
 import { saturnFacts, saturnPoints } from './saturn.ts'
 import { findYogas, kaalSarp, kemadruma, kujaDosha, saturnNow, saturnPhases, yogakaraka } from './yogas.ts'
@@ -429,6 +430,8 @@ export function vedicText(c: VedicChart, name?: string, today: Date = new Date()
     lines.push(`${p}: ${fmtPos(x.lon)} (${RASHI[x.sign]}), house ${x.house}, ${nakName(x.nak)} pada ${x.pada} (lord ${x.nakLord}), ${x.dignity}${f.length ? `, ${f.join(', ')}` : ''}; D9 ${SIGN_EN[x.d9]}, D10 ${SIGN_EN[x.d10]}`)
   }
   lines.push(`Houses: ${c.houses.map((h) => `${h.house} ${SIGN_EN[h.sign]} (lord ${h.lord} in ${h.lordHouse})`).join('; ')}`)
+  const topic = { d4: 'home and property', d7: 'how they get on with children; it says nothing about having any', d12: 'parents', d24: 'study' }
+  for (const k of MORE_CHARTS) lines.push(`${k.toUpperCase()} (${topic[k]}): ${[...(c.lagnaKnown ? [`Lagna ${SIGN_EN[moreSign(k, c.lagna.lon)]}`] : []), ...GRAHAS.map((p) => `${p} ${SIGN_EN[moreSign(k, g(c, p).lon)]}`)].join(', ')}`)
   const pc = c.panchang
   lines.push(`Birth panchang: ${pc.paksha} ${pc.tithiName}, ${VARA[pc.vara]}, ${nakName(pc.nakshatra)}, yoga ${YOGAS[pc.yoga]}, karana ${karanaName(pc.karana)}`)
   lines.push(`Dasha balance at birth: ${c.dasha.balance.lord} ${c.dasha.balance.years.toFixed(2)} years`)

@@ -1,6 +1,6 @@
 // The English words of the page on Rahu, Saturn and Jupiter changing sign. The Thai is in words.th.ts.
 import type { MovesWords } from './words.types.ts'
-import { SIGN_EN } from '../../arts/planetMoves.ts'
+import { SIGN_EN, TWO_WAYS } from '../../arts/planetMoves.ts'
 import { TH } from './words.th.ts'
 import { yearIn } from '../../i18n/years.ts'
 
@@ -56,9 +56,9 @@ const EN: MovesWords = {
 
   whyTitle: 'Why another site may give a different date',
   why: [
-    'There are two ways to work out where the planets are, and both are used in Thailand. This page uses the traditional Thai one (สุริยยาตร์), as the Thai news and almanac pages we checked it against do.',
-    'Some sites use the Indian one (ลาหิรี, Lahiri), which goes by the planets’ measured places in the sky. Its dates are usually between two days and three weeks apart from these. For Saturn it can be ten months.',
-    'Choose one and stay with it. Neither site is broken.',
+    TWO_WAYS.en.ours,
+    `${TWO_WAYS.en.indian} Its dates are usually between two days and three weeks apart from these. For Saturn it can be ten months.`,
+    TWO_WAYS.en.stay,
     'If only the time differs, by 18 minutes, the other site uses Bangkok’s old clock, which ran 18 minutes behind today’s Thai time.',
   ],
   bothTitle: 'The two sets of dates, this year and next',

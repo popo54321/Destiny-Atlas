@@ -118,9 +118,6 @@ export interface ThaiWords {
     weak: (ds: DignityKey[]) => string
     even: string
     plain1: (house: number) => string
-    plainStrong: string
-    plainWeak: string
-    plainEven: string
   }
   planets: {
     title: string
@@ -201,7 +198,6 @@ export interface ThaiWords {
     p2: (o: { planet: DayPlanet; start: YMD; end: YMD }) => string
     p3: (age: number, planet: DayPlanet) => string
     plain1: (planet: DayPlanet, end: YMD) => string
-    plain2: (planet: DayPlanet, end: YMD) => string
     plain3: (planet: DayPlanet) => string
     bullet: (r: { lord: DayPlanet; start: YMD; end: YMD; startAge: number }) => string
   }

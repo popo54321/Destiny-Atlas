@@ -78,6 +78,8 @@ const GANA_TABLE = [
   [1, 0, 6],
 ]
 
+/** Rohini, Ardra, Pushya, Shravana and Uttara Bhadrapada: the stars both lists of exceptions have. */
+const NADI_EXEMPT = [3, 5, 7, 21, 25]
 const NADI_OF = (nak: number) => [0, 1, 2, 2, 1, 0][nak % 6]
 
 interface Koota {
@@ -144,12 +146,15 @@ export function ashtakoota(boy: MoonFacts, girl: MoonFacts, lang: Lang = 'en'): 
   ks.push({ name: 'Nadi', max: 8, got: nb === ng ? 0 : 8, text: w.nadi(nb, ng), detail: d.nadi(nb, ng) })
   // Exceptions, both opened for J38. Nadi: Jyotirnibandha, one star with two signs or one sign with two stars
   // (onlinejyotish.com, nadi-kootam). Bhakoot: one lord for both signs, or lords who are mutual friends, which
-  // are the pairs with all 5 points in Graha Maitri (onlinejyotish.com, bhakoota-kootam). The lists of exempt
-  // stars differ from text to text, so none is used.
+  // are the pairs with all 5 points in Graha Maitri (onlinejyotish.com, bhakoota-kootam).
+  // Two more for Nadi (J95, the same nadi-kootam page): the lords of the two Moon signs are friends (Muhurta Ganapati), and
+  // both stars are among the five that Narada Samhita and Piyushdhara both exempt. The rest of those lists differ, so it isn't
+  // used, nor is the friendship of the D9 lords, which the page wants strong as well.
   const nadiDosha = nb === ng
   const bhakootDosha = bhakoot === 0
-  const nadiAside: NadiAside = !nadiDosha ? null : boy.nak === girl.nak && boy.sign !== girl.sign ? 'same-star' : boy.sign === girl.sign && boy.nak !== girl.nak ? 'same-sign' : null
-  const bhakootAside: BhakootAside = !bhakootDosha ? null : lb === lg ? 'same-lord' : MAITRI_TABLE[MAITRI_ORDER.indexOf(lg)][MAITRI_ORDER.indexOf(lb)] === 5 ? 'friends' : null
+  const friends = MAITRI_TABLE[MAITRI_ORDER.indexOf(lg)][MAITRI_ORDER.indexOf(lb)] === 5
+  const nadiAside: NadiAside = !nadiDosha ? null : boy.nak === girl.nak && boy.sign !== girl.sign ? 'same-star' : boy.sign === girl.sign && boy.nak !== girl.nak ? 'same-sign' : lb !== lg && friends ? 'friends' : NADI_EXEMPT.includes(boy.nak) && NADI_EXEMPT.includes(girl.nak) ? 'star' : null
+  const bhakootAside: BhakootAside = !bhakootDosha ? null : lb === lg ? 'same-lord' : friends ? 'friends' : null
   return { kootas: ks, total: ks.reduce((s, k) => s + k.got, 0), bhakootDosha, nadiDosha, bhakootAside, nadiAside }
 }
 

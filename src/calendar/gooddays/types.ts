@@ -34,7 +34,7 @@ export interface TimeSlot {
  */
 export interface DayNote {
   /** 'cremation' belongs to the Good days page alone: Today and calendar files leave it out (ROADMAP J57). */
-  kind: 'setout' | 'isan' | 'north' | 'cremation'
+  kind: 'setout' | 'isan' | 'north' | 'cremation' | 'weekday' | 'ryohan'
   /** The line itself, the same for everyone. */
   text: string
   /** One more sentence that depends on the person. */
@@ -74,6 +74,8 @@ export interface ArtDay {
   notes?: DayNote[]
   /** The Chinese almanac for the day (Chinese art only), for the detail view. */
   almanac?: Almanac
+  /** The art has no rule for this matter: the day is shown as Mixed with a line that says so, and is left out when the arts are combined. */
+  noView?: true
 }
 
 export interface DayCtx {

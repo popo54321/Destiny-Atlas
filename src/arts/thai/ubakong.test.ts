@@ -102,7 +102,7 @@ describe('on Good days', () => {
           const a = d.arts[0]
           const rest = JSON.stringify({ ...a, notes: undefined })
           expect(rest).not.toMatch(/อุบากอง|08:24|10:48/)
-          expect(a.notes!.map((n) => n.kind)).toEqual(['setout'])
+          expect(a.notes!.map((n) => n.kind).filter((k) => k !== 'weekday')).toEqual(['setout'])
         }
   })
   it('gives the times, and says "if you have to" on a day to avoid', () => {

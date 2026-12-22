@@ -3,6 +3,8 @@
 // people, the second person. Held in memory for
 // the next time Good days opens, then cleared once it has, so it never sticks.
 
+import type { ArtId } from '../../arts/ids.ts'
+
 export interface GoodDaysAsk {
   /** A purpose id from src/calendar/purposes.ts. */
   purpose: string
@@ -12,6 +14,8 @@ export interface GoodDaysAsk {
   days: number
   /** The id of a second saved person, to check each day for both people. */
   with?: string
+  /** The art to read, for this visit only: the page's saved choice stays as it was (ROADMAP J80). */
+  art?: ArtId
 }
 
 let pending: GoodDaysAsk | null = null

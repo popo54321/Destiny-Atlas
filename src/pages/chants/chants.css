@@ -4,6 +4,8 @@
 .chant { display: grid; gap: 0.5rem; padding: 0.7rem 0.9rem; border-left: 4px solid var(--moo-gold); border-radius: 8px; background: var(--moo-gold-soft); }
 .shelf-part .chant p { margin: 0; }
 .chant .chant-thai { font-size: var(--chant-size); line-height: 1.7; }
+/* The words in their own script, under the ones to read aloud. */
+.chant .chant-original { padding-top: 0.5rem; border-top: 1px solid var(--moo-gold); font-size: 1.15rem; line-height: 1.8; white-space: pre-line; overflow-wrap: anywhere; }
 /* A word longer than the line may break; any other moves to the next line whole. */
 .chant-word { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
 .chant .chant-sound { line-height: 1.5; overflow-wrap: anywhere; }

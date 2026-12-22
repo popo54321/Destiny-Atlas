@@ -49,8 +49,8 @@ describe('the time of a day', () => {
     expect(day('2027-05-21').anyTime).toBe('No hour stands out. If you go ahead, any time from 07:30 to 21:00 is equally fine.')
     expect(day('2027-01-08').anyTime).toBe('The Moon is in a harsh spot for most of the day. If you go ahead, 07:30–21:00 is the best there is.')
     expect(day('2027-05-21', { lang: 'th' }).anyTime).toContain('ช่วง 07:30–21:00 น. ใช้ได้เท่ากันหมด')
-    // The Moon leaves เพชฌฆาต at 12:30, so the watches before it are left out.
-    expect(day('2027-12-16').anyTime).toContain('from 12:00 to 21:00')
+    // The Moon leaves เพชฌฆาต at 12:30, so the time starts there (ROADMAP J80).
+    expect(day('2027-12-16').anyTime).toContain('from 12:30 to 21:00')
   })
   it('never falls in the person’s unlucky watches', () => {
     for (const iso of YEAR) {

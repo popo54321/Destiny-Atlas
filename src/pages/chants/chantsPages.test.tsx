@@ -8,6 +8,10 @@ import { setLang } from '../../i18n/lang.ts'
 import { _resetPeopleCache, activePerson, addPerson, setActive } from '../../people/people.ts'
 import { EMPTY_VOW, _resetVowsCache, addVow, getVows } from '../../people/vows.ts'
 import { CHANTS } from '../../sections/chants/data.ts'
+import { CHANTS_WORLD } from '../../sections/chants/handle.ts'
+import { OTHER_VOWS } from '../../sections/chants/others.ts'
+import { _resetFollowed } from '../../shared/lens/customs.ts'
+import { _resetLensCache } from '../../shared/lens/lens.ts'
 import BirthdayPage from '../birth/BirthdayPage.tsx'
 import { clearGoodDaysAsk, peekGoodDaysAsk } from '../gooddays/handoff.ts'
 import PrayPage from '../pray/PrayPage.tsx'
@@ -108,6 +112,48 @@ describe('the chants page', () => {
     expect(go).toHaveBeenLastCalledWith('chants')
     chantsPage()
     expect(box.querySelector('h2')!.textContent).toContain('Itipiso')
+  })
+})
+
+describe('prayers and vows of other peoples (J106)', () => {
+  const loaded = () => act(async () => void (await CHANTS_WORLD.load()))
+  const follow = (ids: string[], lens: string) => {
+    localStorage.setItem('bazi.customs.v1', JSON.stringify(ids))
+    localStorage.setItem('bazi.lens.v1', JSON.stringify({ lens, combine: true, chosen: true }))
+    _resetFollowed()
+    _resetLensCache()
+  }
+  afterEach(() => follow([], 'culture:thai'))
+  it('waits in the closed line for a Thai reader, and opens from there', async () => {
+    follow([], 'culture:thai')
+    chantsPage()
+    await loaded()
+    expect(box.querySelectorAll('.shelf-card')).toHaveLength(CHANTS.length + 1)
+    expect(box.querySelector('.world-fold')!.textContent).toBe('From the rest of the world (7)')
+    act(() => void openChant(go, 'om-mani'))
+    chantsPage()
+    expect(box.querySelector('.chant-original')!.getAttribute('lang')).toBe('bo')
+    expect(box.textContent).toContain('May anyone say it?')
+    expect(box.textContent).not.toContain('First, three times')
+    expect(box.textContent).toContain('Always show Tibetan customs')
+  })
+  it('come first for the people chosen or followed', async () => {
+    follow(['tibetan'], 'culture:indian')
+    chantsPage()
+    await loaded()
+    expect(box.querySelector('.chant-group')!.textContent).toContain('Navkar')
+    expect(box.querySelector('.chant-group')!.textContent).toContain('Om mani padme hum')
+    expect(box.querySelector('.world-fold')!.textContent).toBe('From the rest of the world (4)')
+  })
+  it('tells how others say thank you, a followed people’s first', async () => {
+    follow(['yoruba'], 'culture:thai')
+    vowsPage()
+    const fold = [...box.querySelectorAll('details')].find((d) => d.textContent!.includes('How other peoples say thank you'))!
+    act(() => fold.querySelector('summary')!.click())
+    await loaded()
+    const rows = [...fold.querySelectorAll('.custom-fold > summary')].map((s) => s.textContent)
+    expect(rows[0]).toContain('Nigeria')
+    expect(rows).toHaveLength(OTHER_VOWS.length + CHANTS_WORLD.now().vows.length)
   })
 })
 

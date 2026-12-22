@@ -3,14 +3,20 @@
 // still welcome, and nothing here says bad luck follows.
 import { useEffect, useState } from 'react'
 import { useWords } from '../../core/text/t.ts'
-import { useLang } from '../../i18n/lang.ts'
+import { pick, useLang } from '../../i18n/lang.ts'
 import { activePerson, personLabel, usePeople } from '../../people/people.ts'
 import { EMPTY_VOW, addVow, daysLeft, inOrder, localToday, removeVow, setVowDone, updateVow, useVows, vowsOf, type Vow, type VowForm } from '../../people/vows.ts'
 import { SRC } from '../../sections/chants/sources.ts'
+import { CHANTS_WORLD } from '../../sections/chants/handle.ts'
+import { OTHER_VOWS } from '../../sections/chants/others.ts'
+import type { VowCustom } from '../../sections/chants/types.ts'
 import type { TabProps } from '../../sections/types.ts'
 import { Fold } from '../../shared/answer/Fold.tsx'
+import { useSplit, useWorld } from '../../shared/lens/useWorld.ts'
 import { usePageArt } from '../../systems/pageTheme.ts'
+import { PlaceButton } from '../birth/Buttons.tsx'
 import { askGoodDays } from '../gooddays/handoff.ts'
+import { CustomFold } from '../shelf/CustomFold.tsx'
 import { Lines, ShelfIntro, Sources } from '../shelf/Shelf.tsx'
 import { clearVowAsk, openChant, peekVowAsk } from './handoff.ts'
 import { dueLine } from './vowText.ts'
@@ -116,6 +122,33 @@ function VowCard({ v, today, onEdit, go }: { v: Vow; today: string; onEdit: () =
   )
 }
 
+/** How other peoples ask, promise and say thank you (J106): one closed line each, a chosen or followed people's first. */
+function Elsewhere({ go }: { go: TabProps['go'] }) {
+  const [lang] = useLang()
+  const w = useWords(VOW_WORDS)
+  const { vows } = useWorld(CHANTS_WORLD)
+  const { near, rest } = useSplit<VowCustom>([...OTHER_VOWS, ...vows], (x) => x.origins)
+  return (
+    <>
+      <p>{w.elsewhereIntro}</p>
+      {[...near, ...rest].map((x) => (
+        <CustomFold key={x.id} title={pick(x.names, lang)} local={x.names.local} origins={x.origins} sources={x.sources}>
+          <p>{pick(x.says, lang)}</p>
+          <p>
+            <b>{w.thanksWith}:</b> {pick(x.thanks, lang)}
+          </p>
+          {x.ifNot && (
+            <p>
+              <b>{w.ifNot}:</b> {pick(x.ifNot, lang)}
+            </p>
+          )}
+          {x.place && <PlaceButton id={x.place} go={go} />}
+        </CustomFold>
+      ))}
+    </>
+  )
+}
+
 export default function VowsPage({ go }: TabProps) {
   usePageArt(null)
   const [lang] = useLang()
@@ -167,6 +200,9 @@ export default function VowsPage({ go }: TabProps) {
             {w.takeBack}
           </button>
         </p>
+      </Fold>
+      <Fold title={w.elsewhereTitle} className="world-fold">
+        <Elsewhere go={go} />
       </Fold>
       <p className="vow-actions">
         <button type="button" className="btn secondary" onClick={() => go('chants')}>

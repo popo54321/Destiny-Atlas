@@ -26,6 +26,8 @@ export default {
     },
     {
       id: 'akwasidae',
+      // A royal day in Kumasi, eight or nine times a year: nothing to do for a reader at home.
+      notice: 'none',
       names: { en: 'Akwasidae, the Asante day for ancestors', th: 'อักวาซิแด วันรำลึกบรรพบุรุษของชาวอาซันตี', local: [{ lang: b('Twi', 'ทวี'), text: 'Akwasidae' }] },
       origins: ['asante'],
       when: b('A Sunday every 42 days, so eight or nine times a year.', 'วันอาทิตย์ ทุก 42 วัน ปีหนึ่งมี 8 ถึง 9 ครั้ง'),

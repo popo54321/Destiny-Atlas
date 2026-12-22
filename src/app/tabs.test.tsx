@@ -16,7 +16,7 @@ import { ATLAS_LOOK } from '../systems/pageTheme.ts'
 import { placeOf } from './places.ts'
 
 /** Every tab, in TAB_ORDER, then the tabs it doesn't list, section by section. */
-const IDS = ['home', 'today', 'read', 'year', 'short', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'reminders', 'wallpaper', 'more', 'festivals', 'names', 'compass', 'chong', 'birthday', 'moves', 'chants', 'vows']
+const IDS = ['home', 'today', 'read', 'year', 'short', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'reminders', 'wallpaper', 'more', 'monthdays', 'festivals', 'names', 'compass', 'chong', 'birthday', 'moves', 'chants', 'vows']
 const BAR_EN = ['Today', 'Me', 'Calendar', 'Together', 'More']
 const BAR_TH = ['วันนี้', 'ดวงของฉัน', 'ปฏิทิน', 'ดวงคู่', 'เพิ่มเติม']
 /** Which bar button each address marks (none for the home page). */
@@ -29,6 +29,7 @@ const PLACE_OF: Record<string, string | undefined> = {
   short: 'More',
   calendar: 'Calendar',
   gooddays: 'Calendar',
+  monthdays: 'Calendar',
   match: 'Together',
   charms: 'More',
   pray: 'More',
@@ -156,8 +157,8 @@ describe('the shell', () => {
     ['read', ['Readings', 'Year ahead'], 'Readings'],
     ['chart', ['Readings', 'Year ahead'], 'Readings'],
     ['year', ['Readings', 'Year ahead'], 'Year ahead'],
-    ['calendar', ['Calendar', 'Find a good day for…'], 'Calendar'],
-    ['gooddays', ['Calendar', 'Find a good day for…'], 'Find a good day for…'],
+    ['calendar', ['Calendar', 'Find a good day for…', 'Best days by month'], 'Calendar'],
+    ['gooddays', ['Calendar', 'Find a good day for…', 'Best days by month'], 'Find a good day for…'],
     ['today', [], undefined],
     ['match', [], undefined],
     ['more', [], undefined],
@@ -169,7 +170,7 @@ describe('the shell', () => {
   })
   it('gives Thai names to the tabs at the top', () => {
     show('gooddays', 'th')
-    expect(sub().map((b) => b.textContent)).toEqual(['ปฏิทิน', 'หาฤกษ์'])
+    expect(sub().map((b) => b.textContent)).toEqual(['ปฏิทิน', 'หาฤกษ์', 'ฤกษ์รายเดือน'])
     act(() => root!.unmount())
     box.remove()
     show('year', 'th')

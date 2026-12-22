@@ -32,6 +32,7 @@
 .vd-cal .day.feel-bad { border-left: 4px solid var(--fire); }
 .vd-mark { display: inline-block; font-size: 0.65rem; padding: 0 0.25rem; border-radius: 3px; margin: 1px; }
 .vd-mark.holy { background: #f4e2a6; color: #5a4300; }
+.vd-mark.gold { background: var(--card); color: var(--text); border: 1px solid var(--gold); }
 .vd-mark.bad { background: #ecd0cb; color: #6d1f14; }
 .vd-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-size: 0.8rem; margin: 0.5rem 0; }
 .vd-legend span { display: inline-flex; align-items: center; gap: 0.3rem; }
@@ -65,3 +66,15 @@
 .vd-parts b.poor { color: var(--fire); }
 .vd-hora { display: inline-block; margin-right: 0.35rem; }
 .vd-maha-head b { white-space: nowrap; }
+.vd-month-special { margin: 0.8rem 0; }
+.vd-month-special summary { cursor: pointer; color: var(--accent); padding: 0.4rem 0; }
+.vd-month-special dl { display: grid; gap: 0.6rem; margin: 0.3rem 0; }
+.vd-month-special dd { margin: 0.1rem 0 0; }
+.vd-more { margin: 0.6rem 0; }
+.vd-more > summary, .vd-differs-box summary { cursor: pointer; color: var(--accent); padding: 0.5rem 0; }
+.vd-differs-fold > summary { cursor: pointer; color: var(--accent); }
+.vd-differs-box .person-chip { margin-top: 0.6rem; }
+.vd-differs { display: grid; gap: 0.7rem; margin: 0.4rem 0; }
+.vd-differs dt { font-weight: 600; }
+.vd-differs dd { margin: 0.15rem 0 0; display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0.5rem; }
+.vd-differs dd b { color: var(--muted); font-weight: 500; }

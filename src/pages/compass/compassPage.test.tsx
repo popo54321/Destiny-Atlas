@@ -10,6 +10,7 @@ vi.hoisted(() => {
 import { act, type ReactElement } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import CompassPage from './CompassPage.tsx'
+import { COMPASS_WORLD } from '../../sections/compass/handle.ts'
 import HousePage from '../house/HousePage.tsx'
 import { _resetPeopleCache } from '../../people/people.ts'
 import { _resetLensCache } from '../../shared/lens/lens.ts'
@@ -137,6 +138,26 @@ describe('the feng shui compass page', () => {
     const homes = JSON.parse(localStorage.getItem('bazi.flyingstars.homes.v1')!)
     expect(homes.po).toEqual([expect.objectContaining({ name: 'Home (compass)', facing: 180, period: 9 })])
     expect(button('Open my house chart')).toBeTruthy()
+  })
+
+  it('tells what other peoples say of the side the front faces, closed, and changes nothing above (J106)', async () => {
+    show(<CompassPage go={() => {}} tabs={[]} win={fakeWindow('none').win} />)
+    expect(text()).not.toContain('This direction in other traditions')
+    click('Type the direction in')
+    pick(13)
+    click('Use this direction')
+    const answer = box.querySelector('.compass-answer')!.textContent
+    const fold = box.querySelector<HTMLDetailsElement>('details.world-fold')!
+    expect(fold.textContent).toBe('This direction in other traditions')
+    act(() => fold.querySelector('summary')!.click())
+    await act(async () => void (await COMPASS_WORLD.load()))
+    const rows = [...fold.querySelectorAll('.custom-fold > summary')].map((s) => s.textContent)
+    expect(rows).toHaveLength(8)
+    expect(rows.join(' ')).toContain('South: Brahma, red')
+    expect(rows.join(' ')).toContain('South: Yama, god of justice')
+    act(() => fold.querySelector<HTMLElement>('.custom-fold > summary')!.click())
+    expect(fold.querySelector('.compass-sides')).not.toBeNull()
+    expect(box.querySelector('.compass-answer')!.textContent).toBe(answer)
   })
 
   it('says when the choice of what to see leaves out feng shui', () => {

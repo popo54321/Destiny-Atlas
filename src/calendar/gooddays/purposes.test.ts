@@ -1,6 +1,7 @@
 // The "What for" list: every purpose is well formed, every art judges every purpose, and the arts'
 // own rules for the narrower purposes fire on the right days.
 import { describe, expect, it } from 'vitest'
+import '../../arts/everyArt.ts'
 import { computeChart } from '../../chart/engine/chart.ts'
 import { ACTIVITY_EN } from '../../core/almanac/almanac.ts'
 import { PURPOSES, PURPOSE_GROUPS, forPurpose, purposeById, ruleId } from '../purposes.ts'
@@ -106,7 +107,8 @@ describe('the modern purposes (games, luck and online)', () => {
         for (const r of days.flatMap((t) => (art === 'ziwei' ? [po, mai] : [po]).map((who) => judge(art, t, id, who)))) {
           expect(r, `${art} ${id}`).not.toBeNull()
           expect(['Excellent', 'Good', 'Fair', 'Avoid'], `${art} ${id}`).toContain(r!.grade)
-          if (art === 'numerology') {
+          // Numerology and Sukuyō read the whole day.
+          if (art === 'numerology' || art === 'sukuyo') {
             expect(r!.slots, id).toBeUndefined()
             continue
           }
@@ -114,7 +116,7 @@ describe('the modern purposes (games, luck and online)', () => {
           if (r!.best) best++
           if (r!.slots!.some((s) => s.rating === 'good')) good++
         }
-        if (art === 'numerology') continue
+        if (art === 'numerology' || art === 'sukuyo') continue
         // Korean and Flying Stars rate every hour but name no single best time.
         if (art !== 'flyingstars' && art !== 'saju') expect(best, `${art} ${id} best time`).toBeGreaterThan(0)
         expect(good, `${art} ${id} good hours`).toBeGreaterThan(0)

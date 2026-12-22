@@ -480,6 +480,10 @@ Saturn: 14°59′ Aquarius (Kumbha), house 10, Shatabhisha pada 3 (lord Rahu), m
 Rahu: 1°48′ Scorpio (Vrishchika), house 7, Vishakha pada 4 (lord Jupiter), debilitated; D9 Cancer, D10 Cancer
 Ketu: 1°48′ Taurus (Vrishabha), house 1, Krittika pada 2 (lord Sun), debilitated; D9 Capricorn, D10 Capricorn
 Houses: 1 Taurus (lord Venus in 12); 2 Gemini (lord Mercury in 11); 3 Cancer (lord Moon in 1); 4 Leo (lord Sun in 12); 5 Virgo (lord Mercury in 11); 6 Libra (lord Venus in 12); 7 Scorpio (lord Mars in 11); 8 Sagittarius (lord Jupiter in 6); 9 Capricorn (lord Saturn in 10); 10 Aquarius (lord Saturn in 10); 11 Pisces (lord Jupiter in 6); 12 Aries (lord Mars in 11)
+D4 (home and property): Lagna Aquarius, Sun Aries, Moon Scorpio, Mars Pisces, Mercury Virgo, Jupiter Aries, Venus Capricorn, Saturn Taurus, Rahu Scorpio, Ketu Taurus
+D7 (how they get on with children; it says nothing about having any): Lagna Aries, Sun Aries, Moon Aquarius, Mars Libra, Mercury Sagittarius, Jupiter Aquarius, Venus Virgo, Saturn Taurus, Rahu Taurus, Ketu Scorpio
+D12 (parents): Lagna Aquarius, Sun Aries, Moon Scorpio, Mars Taurus, Mercury Virgo, Jupiter Taurus, Venus Capricorn, Saturn Cancer, Rahu Scorpio, Ketu Taurus
+D24 (study): Lagna Aquarius, Sun Leo, Moon Cancer, Mars Sagittarius, Mercury Cancer, Jupiter Libra, Venus Aquarius, Saturn Cancer, Rahu Leo, Ketu Leo
 Birth panchang: Shukla Chaturthi, Shukravara, Rohini, yoga Saubhagya, karana Vishti
 Dasha balance at birth: Moon 5.88 years
 Mahadashas: Moon 1 Mar 1990 to 29 Feb 2000; Mars 29 Feb 2000 to 1 Mar 2007; Rahu 1 Mar 2007 to 1 Mar 2025; Jupiter 1 Mar 2025 to 1 Mar 2041; Saturn 1 Mar 2041 to 29 Feb 2060; Mercury 29 Feb 2060 to 1 Mar 2077; Ketu 1 Mar 2077 to 29 Feb 2084; Venus 29 Feb 2084 to 1 Mar 2104; Sun 1 Mar 2104 to 2 Mar 2110
@@ -516,6 +520,10 @@ Saturn: 25°09′ Scorpio (Vrishchika), house 5, Jyeshtha pada 3 (lord Mercury),
 Rahu: 6°33′ Pisces (Meena), house 9, Uttara Bhadrapada pada 1 (lord Saturn), neutral; D9 Leo, D10 Capricorn
 Ketu: 6°33′ Virgo (Kanya), house 3, Uttara Phalguni pada 3 (lord Sun), neutral; D9 Aquarius, D10 Cancer
 Houses: 1 Cancer (lord Moon in 9); 2 Leo (lord Sun in 4); 3 Virgo (lord Mercury in 4); 4 Libra (lord Venus in 5); 5 Scorpio (lord Mars in 3); 6 Sagittarius (lord Jupiter in 9); 7 Capricorn (lord Saturn in 5); 8 Aquarius (lord Saturn in 5); 9 Pisces (lord Jupiter in 9); 10 Aries (lord Mars in 3); 11 Taurus (lord Venus in 5); 12 Gemini (lord Mercury in 4)
+D4 (home and property): Lagna Libra, Sun Aries, Moon Sagittarius, Mars Gemini, Mercury Libra, Jupiter Sagittarius, Venus Scorpio, Saturn Leo, Rahu Pisces, Ketu Virgo
+D7 (how they get on with children; it says nothing about having any): Lagna Aries, Sun Aquarius, Moon Aquarius, Mars Leo, Mercury Libra, Jupiter Pisces, Venus Gemini, Saturn Libra, Rahu Libra, Ketu Aries
+D12 (parents): Lagna Sagittarius, Sun Aries, Moon Capricorn, Mars Gemini, Mercury Scorpio, Jupiter Aquarius, Venus Capricorn, Saturn Virgo, Rahu Taurus, Ketu Scorpio
+D24 (study): Lagna Taurus, Sun Virgo, Moon Pisces, Mars Capricorn, Mercury Scorpio, Jupiter Gemini, Venus Sagittarius, Saturn Pisces, Rahu Sagittarius, Ketu Sagittarius
 Birth panchang: Shukla Chaturdashi, Mangalavara, Revati, yoga Vajra, karana Garaja
 Dasha balance at birth: Mercury 6.34 years
 Mahadashas: Mercury 6 Mar 1977 to 6 Mar 1994; Ketu 6 Mar 1994 to 6 Mar 2001; Venus 6 Mar 2001 to 6 Mar 2021; Sun 6 Mar 2021 to 6 Mar 2027; Moon 6 Mar 2027 to 6 Mar 2037; Mars 6 Mar 2037 to 5 Mar 2044; Rahu 5 Mar 2044 to 6 Mar 2062; Jupiter 6 Mar 2062 to 6 Mar 2078; Saturn 6 Mar 2078 to 6 Mar 2097

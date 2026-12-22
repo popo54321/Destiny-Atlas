@@ -1872,3 +1872,127 @@ Tests: `calendars.test.ts` holds the calendars and 22 festivals against printed 
 - **The birthday ranking** (`BirthdayRanking`): no rank is copied. It gives the person's Nine Star year in its place through `YearNow`, exported from `src/arts/japaneseDays.tsx`; from December it speaks of the coming year.
 - **New peoples:** `newar` and `danish` in `systems/regions.ts`.
 - **Tests:** `sections/birth/customs.test.ts` (published examples, and words that must never appear), `pages/birth/customs.test.tsx`.
+
+## Indian special days, more charts, and beside ดวงไทย (J95, added 22 December 2026)
+
+Rules and sources: `docs/world-2026/core/vedic.md`, 5.8 to 5.10. All in `src/arts/vedic/` unless said.
+
+- **Special days**: `specialDays.ts` has the tables (Prokerala's four pages) and `specialRuns(day)`, the stretches from sunrise to sunrise. A stretch has one name and `also` for the others that hold at the same time (a Thursday Pushya is three at once). `usableRuns` drops those under half an hour, for the calendar page.
+- **In Good days** `specialFor` says whether a stretch helps (+3 points, one grade step), harms (-3) or does nothing for a purpose. It counts only when the day is read inside the stretch. The rarer kinds may move the best time into themselves; Sarvartha Siddhi (about one day in five) may not. Nothing here undoes a ban or a closed season. Exceptions from Prokerala: no car on a Tuesday; with Amrita Siddhi, no moving in or building on a Tuesday and no travel on a Saturday. Weddings and engagements are left alone, so the check against the 96 published wedding dates still holds. That is our own choice.
+- **Twofold and threefold** help buying, investing, opening a business and merit, and count against loans, lawsuits and treatment that can wait. The treatment line always says not to delay anything urgent: keep that.
+- **More charts**: `moreCharts.ts` has D4, D7, D12 and D24 by Parashara; `MoreCharts.tsx` draws them folded. The sentence under each uses only the chart's rising sign (`signPlain`), our own short way of reading it, and is left out without a birth time. `moreBorder` gives the five-minutes note. **D7 never says whether or how many children someone will have**, on the page or in the AI text; a test guards it. No D30.
+- **How it differs from ดวงไทย**: `thaiDiffersWords.ts` holds the text and the six rows. Every row is what this app does, so change it when either art changes. The box stands above the Indian reading until "Got it" is pressed (new key `bazi.vedicVsThai.v1`), then folds to one line under the chart. The article has the same as a section.
+- **A day the two disagree on**: `src/calendar/gooddays/thaiIndian.ts` gives one line when one says good and the other says avoid. Shown on Today's list of each art and in an opened day on Good days.
+- **Couples**: same Nadi is also set aside when the lords of the two Moon signs are friends (Muhurta Ganapati), or when both birth stars are among the five on both lists of exempt stars. Points never change.
+
+## Thai Good days that agree with themselves, and the month's list (J80, added 22 December 2026)
+
+This replaces the "For J80" line in the J69 section.
+
+- **The time comes first** (`thaiDay` in `src/arts/thai/goodDays.ts`). The best watch is picked, and the day's ฤกษ์บน is the Moon's group at that time: 2 points if it suits, 0.5 if plain, 1 off if harsh. It used to be read at 09:00. On a day with no best watch, the group is the one at the start of `anyTime`. A harsh stretch at another hour is told as a warning worth 0 points.
+- **Times are cut where the Moon changes to a worse group**, so a best time can be 07:30–08:53. The hour table (`slots`) keeps whole watches, judged at their middle.
+- **Always waking hours.** The best time ignores "Waking hours only": with the box unticked, about 8 to 16 days a year for each purpose used to say 22:30. The hour table still covers the night.
+- **`moonParts` and `MoonWhen`** give the words their hours ("Until 12:30 the Moon…"). `null` means the whole waking day.
+- **More from พลูหลวง, การให้ฤกษ์ฉบับง่าย, pp. 6 and 7** (opened): ทลิทโท suits repairing a house (`renovation` by its own id), and โจโร going abroad (`emigrate`). He also gives ทลิทโท to a small food shop or grocery. "Opening a business or shop" can't tell which kind, so that isn't counted.
+- **Tuesdays and Saturdays** (`weekdayNote.ts`, note kind `weekday`): for `HAPPY_EVENTS`, never counted. พลูหลวง p. 2 and hora.in.th/reuk. วันธงชัย or วันอธิบดี cancels it, as on hora.in.th. hora.in.th takes a point off; we don't.
+- **When a lucky and an unlucky กาลโยค share a weekday,** the app stays on the careful side and says that some websites call the day good. hora.in.th does, in its own words "ถือวันดีเป็นหลัก".
+- **The Thai calendar's colours** (`dayScore` in `thaiDays.ts`) use the same `DITHI_POINTS`, and a weekday that is อุบาทว์ or โลกาวินาศ is never "good". A test holds that no day the calendar calls good is one Good days rules out.
+- **The month's list:** `src/pages/monthdays/`, tab `monthdays` in the Calendar place. `monthList` is `findDays` and `rankDays` with the Thai art alone and no person, so it can't say anything else than Good days. With fewer than three good days it adds mixed ones, under their own line. It leaves out the time to set out (`setout`), which Good days shows. The tab is hidden when Thai isn't in "What to see" (`SubTabs.tsx`).
+- **`GoodDaysAsk.art`** (`src/pages/gooddays/handoff.ts`) opens Good days on one art for that visit. The saved choice stays.
+- **To add a purpose to the list:** its id in `MONTH_PURPOSES` and its words in both files.
+
+## Prayers, vows, numbers and the compass from around the world (J106, added 22 December 2026)
+
+Three topics gained a `world.ts` and a handle: `chants` (lists `chants`, `vows`), `names` (`numbers`, `weekColours`) and `compass` (`directions`). To add an entry, write a file in the topic's `world/`; `sections/world.test.ts` checks it. Entries of Japan, India, China and Korea stand in the topic's own files: `chants/others.ts`, `names/elsewhere.ts`, `compass/elsewhere.ts`.
+
+- **What shows where.** These pages have no culture filter, so they use `useSplit(entries, peopleOf)` in `shared/lens/useWorld.ts`: the chosen or followed peoples' entries (`near`) and the rest. With everything chosen, only followed peoples count as near. On Chants, `near` is a group above the Thai ones and `rest` is the WorldFold. On vows, numbers and the compass everything sits in one closed fold, `near` first. `pages/shelf/CustomFold.tsx` draws one custom as a closed line with its sources and the "Always show" button.
+- **Chants.** A prayer of another people has `group: 'world'`, `origins`, `welcome` (what its own people say about others saying it), `namo: false`, and `original` for its own script. Only add one that its people publish for anyone, with no initiation. `text` stays in Thai letters. `chantSound` works for Pali only; give the rest a `sound`.
+- **Numbers.** `meets` matches exactly: 13 and 13/5, never 113; only the end of a phone number; never a bank account. A note never reaches the grade, the score, Compare or "What to change". `onlyNear` keeps Kabul's 39 for people who follow Afghanistan. The German 88 and 18 note has no `match` and is only in the list.
+- **Weekday colours.** `weekColours` holds the Khmer table and the Persian poem's (table only, by Po's decision). J107 can paint wallpapers from `NAMES_WORLD.now().weekColours` instead of typing them again. They are never "your lucky colour".
+- **Compass.** `at` is a table by side, or a function of today for Japan's yearly direction (from J91's `luckyDirection.ts`) and Korea's 손 (lunar day, `UTC9`; the same four sides as `SON_DIR` in `arts/saju/goodDays.ts`). Only words, no ring. Never add anything about which way to pray.
+- `ThaiWay` takes an optional `text`, since "Everything on this page is the Thai way" is no longer true of Chants and Numbers.
+- `yoruba` is new in `regions.ts`.
+- `abrahamic.test.ts` reads source titles too: the American Shin Buddhist body is credited as BCA because its full name holds the word "Churches".
+
+## Thai: weighed planets, the shorter stretch and other sites (J78, added 22 December 2026)
+
+Rules: `docs/world-2026/core/thai.md`, part 6, rules 3, 6 and 7. Words for all three, English and Thai, are in `src/arts/thai/deeperWords.ts`.
+
+- **Weighing** (`weigh.ts`): standing (`dignityScore`, moved here from `reading.ts`), then house: 1 4 5 7 9 10 11 help, 2 3 are middling, 6 8 12 are houses of effort. `verdictOf` gives one of eight conclusions. ประ with อุจจาภิมุข (only Venus in เมษ) is `climbs`. The research table has no line for a weak planet in house 2 or 3; ours is "needs practice or help", without "the chances are good". Ketu and Uranus have no standings, so no conclusion.
+- **Where it shows:** the rising sign's lord, the end of each planet's detail, the twelve areas, and the "In short" column of the planet table (without a birth time that column is still "How strong"). Houses 6, 8 and 12 are never listed as "well supported": a strong owner means "you handle it well". The lord's card is marked good only for `point`, hard for `practice` and `unhurried`, mixed for the rest.
+- **Readings by subject** (`subjects.ts`): a strong owner standing in house 6, 8 or 12 now counts as mixed, not good, so the two pages agree. Compatibility, Good days and the daily reading don't use the weighing.
+- **Life chapter** (`chapter.ts`): `stretches` gives ดาวเสวยอายุ and ดาวแทรก with their place in the birth ทักษา and its tone. `periodTone` and `placeOf` moved here from `yearAhead.ts`, so both use one rule. `changeSoon` counts down from 18 months before a change: the research says "from a year before" but its own example is 13 months. The number of chants is the planet's strength (`STRENGTH`), equal to its years; the link opens Your birthday, where the prayer of any day can be picked.
+- **Other sites** (`otherSites.ts`, `OtherSites.tsx`): rising sign and eight planets by ลาหิรี, from the Vedic art's `siderealAscendant` and `siderealLon`. Ketu is left out because Thai Ketu has its own rule. `sixRising` is the rising sign from a fixed 06:00 sunrise on Bangkok's old clock (suriyayatra's default, as in the research), for births in Thailand only, and shown only when the sign differs. Some sites use 06:00 on today's clock, 18 minutes apart; that is not shown.
+- **Said once:** why there are two ways is in `twoWays.ts`, used by the chart and by the moves page (J77). Change it there.
+- **No setting.** The research suggested one to switch the whole chart to ลาหิรี. Not built: the app's own answer stays the only one it reads from.
+- **For J79:** Year ahead's lines on slow planets still repeat (left from J77).
+
+## Colours of festivals and weekdays, and the birthday-year reminder (J107, added 22 December 2026)
+
+**Wallpaper.** `src/pages/wallpaper/sets.ts` holds the colours that are nobody's own luck; `colours.ts` still gives the person's own, unchanged. The page has two buttons at the top (Po: "under their own heading"), and opens on the festivals when the person has no lucky colours to show.
+- A new set is one entry in `SETS`: `kind: 'festival'` with `colours` and the `month` it is kept in, or `kind: 'week'` with seven colours, Sunday first. Each needs `origins`, a note saying whose it is, and a source. A shade not used before also needs a line in `THAI_FAMILY`, or the note for a Thai reader's colour to skip misses it.
+- Order: the reader's own and followed peoples first, then the festival that comes next. `only: 'navaratri'` offers a week list from 14 days before that festival until its end.
+- Never call these lucky for the reader. The Persian list is the colours only, without the poem (Po). Never say the Khmer or the Thai list was borrowed from the other. Navaratri's days eight and nine change each year: don't guess them.
+- Patterns are in `draw.ts`: `dots` in plain even rows (so nobody takes them for Aboriginal painting), `clovers` always with four leaves, `swallows`. `patternNotes` says whose luck a pattern is.
+- `paintOf`: white stays white on a strong colour; it is only deepened when the main colour is pale.
+
+**Reminders.** New kind `birthYear` in `settings.ts` and `plan.ts`: one notice, 7 days before the birthday, opening Year ahead. It is sent only when a chosen art reads the new year: Thai (birth date) or Western (needs a rising sign). `PlanInput.who` carries a name when several people are saved and none is marked "me", so the text never says "your" about somebody else.
+- `ReminderSettings.followed` (absent means no): festivals of followed peoples reach `planInput().cultures` only with it. This changes J100, where following was enough. Home, Today and the Calendar are as J100 left them.
+- `Festival.notice`: `'plain'` leaves out "time to get things ready" (Nyepi), `'none'` sends nothing (Akwasidae, a royal day every 42 days).
+- The count under "The next one will say" plans 30 days, after the next notice is shown; it is left out when the day's colour is on, since that comes daily.
+
+Nothing here needs a new Android version.
+
+## Sukuyō, the tenth art (J92, added 22 December 2026)
+
+Everything is in `src/arts/sukuyo/`. `sukuyo.ts` has the sums (station of a date, 三九の秘法, the seven kinds, the spells, what each station's day is for); `words.ts` and `words.th.ts` have every word.
+
+- **Counting.** Old Japanese date from `UTC9`, NAO's month table, one station a day. It uses the birth date as typed, with no time. `birthStation().other` is a second station when the old month turned within 20 minutes of midnight in Japan; the reading and Compatibility then name both.
+- **Source.** The sutra text (T1299) was read again for this job, from CBETA. Two things differ from `docs/world-2026/core/japanese.md`. It does give a line for a 栄 day (new post, meeting superiors, business, new clothes, "all lucky matters"), in its second part. And its two parts disagree about a 業 day, so the app calls that day ordinary. `DAY_LINES` comes from both parts; where they clash (a haircut on 昴, moving in on 氐) nothing is said.
+- **Points are our own.** The text has words, no numbers. 命 and 胎 days are to be avoided for anything new, but are not bans: `Tally.block` is never used.
+- **`ArtDay.noView`** (new, `calendar/gooddays/types.ts`): the art has no rule for this matter. Alone, the day shows as Mixed with a line that says so. Combined, it has no view and pulls nothing. Sukuyō uses it for treatment, funerals and court.
+- **`ArtMatch.tie`** (new, `match/types.ts`): an art that names a kind of tie. The page, the share picture and the copied text show it where others show a score, and the average leaves the art out. Its number is only for combining.
+- **Harsh words.** 壊, 危 and 衰 appear only as small terms. The Chinese names of the kinds are never translated. `pages.test.ts` checks both languages for words that must not show.
+- **凌犯期間** is a `DayNote` (`kind: 'ryohan'`), never counted.
+- **鬼宿 on two calendars.** Sukuyō's calendar says on a 鬼 day that the almanac's "28-day lucky day" falls on other dates. The label of 鬼宿日 inside Nine Star Ki was not changed (J91 was there); the research suggests "the 28-day lucky day".
+
+**Every place to touch to add an art** (J59 can follow this list):
+1. `src/arts/ids.ts`: the id in `ArtId` (and `CultureId` for a new culture). `tsc -b` then names the next four places.
+2. `src/arts/<id>/`: `base.ts`, `index.ts` (the `ArtModule`), `parts.ts` (exports `View`, and `Calendar` and `answers` if it has them), plus `goodDays.ts`, `goodDaysMethod.ts`, `match.ts`, `matchNames.ts`, `topics.ts`, `together.ts`, `export.ts`, `article.ts`, `article.th.ts`. Import its `.css` in its own view, not in `src/styles.ts`, so it loads with the art.
+3. `src/arts/base.ts`: the import, `ART_BASE`, and every list in `ORDER` it belongs to. Leave it out of the lists for what it can't do.
+4. `src/arts/lateArts.ts` and `src/arts/lateParts.ts`: one line each.
+5. `src/systems/systems.ts` (at the end, the order of `ORDER.info`) and `systems.th.ts`. The first three `goodAt` lines are the text of the card on Home.
+6. `src/core/store/keys.ts` for its calendar's month, with `store.test.ts` and the counts in `core/channel/channel.test.ts`.
+7. `src/shared/lens/words.ts` and `.th.ts`: `artNote`, the line under the art in "What to see".
+8. `src/learn/articles/combine.ts` and `.th.ts`: which tradition it counts in.
+9. `DayNote['kind']` if it adds a note of its own.
+10. Tests that list or count the arts: `arts/registry.test.ts`, `shared/lens/lens.test.ts`, `lensPages.test.tsx`, and `agree`, `gooddays` and `purposes` in `calendar/gooddays/`. An article needs 7 sections, 8 terms and 1,200 English words.
+11. A new culture also needs `GROUPS`, `cultureTells`, `TRADITIONS` and `GROUP_THEME`, which Sukuyō did not.
+
+**Tests.** `import '../arts/everyArt.ts'` first in a test that reads the whole registry: it loads the late arts. The three tests with the pretend art hide the app's own later arts, so there the pretend one is the only one.
+
+**Fixed on the way.** `ArtsReady` stopped calling React's `use` once a wait was over, and React complained the first time a real art loaded this way. It now keeps each wait's promise and asks for it again. The first nine still draw at once. "Where it comes from" on Readings adds a late art's own origin under the culture's text.
+
+**Changes to earlier HANDOVER text:** with a tenth art here, `EVERYTHING` is now `world`: "Show me everything" on a first visit saves `world`, and the choice `all` is labelled "The first nine arts".
+
+## Small arts from around the world (J108, added 22 December 2026)
+
+Research: `docs/world-2026/gaps/persia-turkic.md`, `africa-arts.md`, `babylon-talmud-aztec-hawaii.md`, `caucasus-central-asia.md`. The sources were opened again while building, except Göncöl's article (its site asks for proof of being a person), so its lines rest on the research.
+
+Each art is one rules file in `src/sections/small/` and one card in `src/pages/small/` that holds its own words. Seven entries at the end of `SMALL_ARTS`; none joins Readings or Year ahead when everything is chosen. Only the first two need a birth date. `SmallAbout.tsx` is the shared "Where the rules come from" fold.
+
+| Entry | Rules file | Watch for |
+|---|---|---|
+| `turkic-year` | `turkic.ts` | The year turns at the real March equinox. From 1 March until then the card also names the next animal, since some books start on 1 March. The dragon's line is Hakkı's for mid-year births, and the card says so |
+| `akan-weekday` | `akan.ts` | Never a day name, praise name or soul's title (Po). `akan.test.ts` checks it |
+| `zoroastrian-day` | `zoroastrian.ts` | Fasli first, Shahanshahi and Qadimi in a menu; the choice lasts while the app is open and is not saved. "Look up another date" only names a day: no birth reading, no "guardian", nothing drawn. The year's last five or six days get one line |
+| `new-moon-sight` | `crescent.ts` | First evening with the Moon at least 24 hours past new at sunset (our own margin). Uses "Where I live now" if it is on, else 18:00 by the device's clock |
+| `benin-days` | `benin.ts` | Day 1 is the new moon's date in Bénin (UTC+1), and every new moon restarts the count. `own` marks lines that are the app's: Maupoil gives a use for days 1 to 3 only |
+| `hawaiian-night` | `hawaii.ts` | Hawaiʻi island's names. A month begins on the first evening the Moon stands 8.3 degrees up at sunset in Honolulu; that number was fitted to 38 printed months, matches 36 and is a day late on two. The last night is always Muku, and a short month drops Mauli. Prayer nights follow Malo's section 23 (1 to 3, 27 and 28, 23 and 24). The night is that of the reader's own date. His Hua nights (12 and 13) are not shown, as he names no god for them |
+| `vainakh-week` | `vainakh.ts` | See below |
+
+**The week in the Caucasus is much smaller than the research proposed, because of Po's rule on the Abrahamic religions.** Madaeva herself puts the lucky Monday, Thursday and Sunday and the heavy Wednesday down to Islam; the Ossetian list is of saints; the Karachay one rests on St George and other saints. What is left is Dalgat's older list for the Chechens and Ingush: five days, with nothing for Friday and Sunday. Don't fill those two, and don't add the others back. For the same reason the new moon card doesn't mention what devout Muslims looked at.
+
+**The page.** `smallRegions` makes the menu's choices from `ORIGINS`; the menu is not shown when all the arts are from one region, and the choice is not saved. `yoursFirst` puts the arts of the chosen cultures and followed peoples first under each heading. With everything chosen only followed peoples move up, so the order stays the list's.
+
+**New peoples** in `systems/regions.ts`: `turkic`, `akan`, `vainakh` (Chechen and Ingush). The Caucasus stands under "The Middle East and Africa", as Georgian and Armenian already did.

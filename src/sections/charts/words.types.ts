@@ -18,6 +18,8 @@ export interface ChartsSectionWords {
   findTheBestDays: string
   calendar: string
   calendarNote: string
+  monthDays: string
+  monthDaysNote: string
   export: string
   exportNote: string
 }
