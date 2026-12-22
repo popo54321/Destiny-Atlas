@@ -1,4 +1,4 @@
-import { yearsFor } from '../../i18n/thaiYears.ts'
+import { yearsFor } from '../../i18n/yearText.ts'
 import type { GroupInfo } from '../../systems/groups.ts'
 import { tr, useLang, pick } from '../../i18n/lang.ts'
 import { GROUP_THEME, groupThemeStyle, themeStyle } from '../../systems/themes.ts'

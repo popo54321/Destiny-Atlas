@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest'
 import { BAD_MANSIONS, GOOD_MANSIONS, kuaProfile } from '../../arts/flyingstars/flyingstars.ts'
 import { SIGNS } from '../signs/data.ts'
-import { typedYear } from '../../i18n/thai.ts'
+import { typedYear } from '../../i18n/years.ts'
 import { agree, disturbedNow, disturbedSides, type PersonDirections } from './directions.ts'
 
 const at = (iso: string) => new Date(`${iso}T03:00:00Z`)

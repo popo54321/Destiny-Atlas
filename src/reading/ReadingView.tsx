@@ -2,7 +2,7 @@ import { useMemo } from 'react'
 import type { Reading, ReadingSection } from './types.ts'
 import { useReadingMode } from './readingMode.ts'
 import { pick, useLang } from '../i18n/lang.ts'
-import { yearsFor } from '../i18n/thaiYears.ts'
+import { yearsFor } from '../i18n/yearText.ts'
 import './reading.css'
 import { READING_VIEW_WORDS as W } from './viewWords.ts'
 

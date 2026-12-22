@@ -5,6 +5,7 @@ import PlaceSearch from './PlaceSearch.tsx'
 import type { FormState } from './formState.ts'
 import { artTimeOf, type ArtTime } from './engine/artTime.ts'
 import { useT, useWords } from '../core/text/index.ts'
+import DateField from '../core/ui/DateField.tsx'
 import { FORM_WORDS as W } from './formWords.ts'
 
 /** One line on what a choice does to this birth: plain words, and the art's own terms for the small grey note. */
@@ -62,10 +63,7 @@ export default function ChartForm({ value: f, onChange, timeNotes, locked = fals
           {w.name} <span className="muted small">{w.optional}</span>
           <input value={f.name} onChange={(e) => set('name', e.target.value)} placeholder={w.nameExample} />
         </label>
-        <label>
-          {w.birthDate}
-          <input type="date" value={f.date} min="1800-01-01" max="2200-12-31" onChange={(e) => set('date', e.target.value)} required />
-        </label>
+        <DateField label={w.birthDate} value={f.date} onChange={(date) => set('date', date)} />
         <label>
           {w.birthTime} <span className="muted small">{w.asOnTheClock}</span>
           <input type="time" value={f.time} disabled={f.timeUnknown} onChange={(e) => set('time', e.target.value)} />

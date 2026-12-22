@@ -49,7 +49,7 @@ describe('nine-year round', () => {
     lang = 'th'
     const th = renderToString(<NineYearStrip chart={po} solarYear={2026} />)
     expect(th).toContain('ปีนี้ (2569) เป็นช่วงเงียบและแรงน้อย')
-    expect(th).toContain('ปีดีถัดไปคือปี 2028')
+    expect(th).toContain('ปีดีถัดไปคือปี 2571')
     expect(th.replace(/<[^>]*>/g, ' ')).not.toMatch(/[A-Za-z]{3,}/)
   })
 })

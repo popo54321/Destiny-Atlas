@@ -5,6 +5,7 @@ import type { Lang } from '../../i18n/lang.ts'
 import { PRESET_TH, type Options } from './options.ts'
 import { EXPORT_PAGE_WORDS as W } from './words.ts'
 import { pick } from '../../i18n/lang.ts'
+import DateField from '../../core/ui/DateField.tsx'
 
 /** The time frame: a preset or two dates, and whose clock the calendar uses. */
 export default function TimeFrameFieldset({ opts, update, range, days, noBirthPlace, lang }: { opts: Options; update: (o: Partial<Options>) => void; range: { from: YMD; to: YMD } | null; days: number; noBirthPlace: boolean | undefined; lang: Lang }) {
@@ -28,12 +29,8 @@ export default function TimeFrameFieldset({ opts, update, range, days, noBirthPl
       </div>
       {opts.preset === 'custom' ? (
         <div className="export-dates">
-          <label className="small">
-            {w.from} <input type="date" value={opts.from} onChange={(e) => update({ from: e.target.value })} />
-          </label>
-          <label className="small">
-            {w.toLabel} <input type="date" value={opts.to} onChange={(e) => update({ to: e.target.value })} />
-          </label>
+          <DateField label={w.from} value={opts.from} onChange={(from) => update({ from })} />
+          <DateField label={w.toLabel} value={opts.to} onChange={(to) => update({ to })} />
         </div>
       ) : (
         range && (

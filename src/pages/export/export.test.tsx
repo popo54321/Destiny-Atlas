@@ -189,7 +189,8 @@ describe('Export page renders', () => {
     mem.set('bazi.calendarExport.v1', JSON.stringify({ arts: [], preset: 'custom', from: '2026-12-15', to: '2026-12-21' }))
     const html = renderToString(<ExportPage />)
     expect(html).toContain('Tick at least one art.')
-    expect(html).toContain('value="2026-12-15"')
+    expect(html).toContain('<option value="15" selected="">15</option>')
+    expect(html).toContain('value="2026"')
   })
 })
 

@@ -1,8 +1,11 @@
 // Dates as a person reads them, one way in each language (ROADMAP J22). English: "Tuesday 22 December
 // 2026" in full, "22 Dec 2026" short. Thai: "วันอังคารที่ 22 ธันวาคม 2569" in full, "22 ธ.ค. 2569"
-// short; Thai years are always พ.ศ. (the Western year plus 543), without the label. Text for an AI chat, calendar files and
+// short. The year is in the count the reader chose, พ.ศ. or ค.ศ. (years.ts), without the label. Text for an AI chat, calendar files and
 // saved dates keep the ISO form.
 import { getLang, type Lang } from './lang.ts'
+import { yearIn } from './years.ts'
+
+export { yearIn } from './years.ts'
 
 type YMD = { year: number; month: number; day: number }
 
@@ -17,22 +20,20 @@ const ymd = (d: string | YMD): YMD => {
   const [year, month, day] = d.split('-').map(Number)
   return { year, month, day }
 }
-/** The year as the language counts it: 2026, or 2569 in Thai. */
-export const yearIn = (year: number, lang: Lang = getLang()) => (lang === 'th' ? year + 543 : year)
 
 /** "Tuesday 22 December 2026", "วันอังคารที่ 22 ธันวาคม 2569". */
 export function longDate(date: string | YMD, lang: Lang = getLang()): string {
   const { year, month, day } = ymd(date)
   const wd = new Date(Date.UTC(year, month - 1, day)).getUTCDay()
-  return lang === 'th' ? `วัน${DAYS_TH[wd]}ที่ ${day} ${MONTHS_TH[month - 1]} ${year + 543}` : `${DAYS_EN[wd]} ${day} ${MONTHS_EN[month - 1]} ${year}`
+  return lang === 'th' ? `วัน${DAYS_TH[wd]}ที่ ${day} ${MONTHS_TH[month - 1]} ${yearIn(year, lang)}` : `${DAYS_EN[wd]} ${day} ${MONTHS_EN[month - 1]} ${yearIn(year, lang)}`
 }
 
 /** "22 Dec 2026", "22 ธ.ค. 2569". A date not filled in yet comes back as it was typed. */
 export function shortDate(date: string | YMD, lang: Lang = getLang()): string {
   const { year, month, day } = ymd(date)
   if (!year || !month || !day) return typeof date === 'string' ? date : ''
-  return lang === 'th' ? `${day} ${SHORT_MONTHS_TH[month - 1]} ${year + 543}` : `${day} ${MONTHS_EN[month - 1].slice(0, 3)} ${year}`
+  return lang === 'th' ? `${day} ${SHORT_MONTHS_TH[month - 1]} ${yearIn(year, lang)}` : `${day} ${MONTHS_EN[month - 1].slice(0, 3)} ${yearIn(year, lang)}`
 }
 
 /** "December 2026", "ธันวาคม 2569". */
-export const monthYear = (year: number, month: number, lang: Lang = getLang()): string => (lang === 'th' ? `${MONTHS_TH[month - 1]} ${year + 543}` : `${MONTHS_EN[month - 1]} ${year}`)
+export const monthYear = (year: number, month: number, lang: Lang = getLang()): string => (lang === 'th' ? `${MONTHS_TH[month - 1]} ${yearIn(year, lang)}` : `${MONTHS_EN[month - 1]} ${yearIn(year, lang)}`)

@@ -1,7 +1,7 @@
 // The Readings page by subject (ROADMAP J37): love, work, money, health or family, answer first. With
 // "Combine the arts" on (or one art chosen) one answer stands at the top; otherwise each art answers
 // on its own. The sentences come from src/systems/subjects.ts, with each art's reasons behind "Why".
-import { yearsFor } from '../../i18n/thaiYears.ts'
+import { yearsFor } from '../../i18n/yearText.ts'
 import { useEffect, useMemo, useState } from 'react'
 import type { ChartResult } from '../../chart/engine/chart.ts'
 import type { ArtId } from '../../arts/ids.ts'

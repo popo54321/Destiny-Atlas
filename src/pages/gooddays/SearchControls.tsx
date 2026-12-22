@@ -11,6 +11,7 @@ import { PurposeOptions } from './PurposeOptions.tsx'
 import type { TimesChoice } from './timesPlace.ts'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 import { pick } from '../../i18n/lang.ts'
+import DateField from '../../core/ui/DateField.tsx'
 
 interface Props {
   purposeId: string
@@ -52,9 +53,7 @@ export default function SearchControls(p: Props) {
           <PurposeOptions />
         </select>
       </label>
-      <label>
-        {w.from} <input type="date" value={from} onChange={(e) => setFrom(e.target.value)} />
-      </label>
+      <DateField label={w.from} value={from} onChange={setFrom} />
       <label>
         {w.daysToSearch} <input
           type="text"

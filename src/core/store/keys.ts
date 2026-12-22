@@ -18,6 +18,8 @@ export const KEYS = {
   dreamDiary: 'bazi.dreamDiary.v1',
   // How the app looks
   lang: 'bazi.lang.v1',
+  /** The years the app is shown in, พ.ศ. or ค.ศ. (src/i18n/years.ts); missing means the language's own. Added 22 December 2026. */
+  years: 'bazi.years.v1',
   readingMode: 'bazi.readingMode.v1',
   /** The older single-art choice on the Readings tab; still read by groups.ts. */
   system: 'bazi.system.v1',

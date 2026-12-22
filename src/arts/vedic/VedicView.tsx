@@ -1,4 +1,4 @@
-import { yearsFor } from '../../i18n/thaiYears.ts'
+import { yearsFor } from '../../i18n/yearText.ts'
 import { useMemo, useState } from 'react'
 import { KEYS, read, write } from '../../core/store/index.ts'
 import type { ChartResult } from '../../chart/engine/chart.ts'

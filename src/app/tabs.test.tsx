@@ -219,8 +219,9 @@ describe('the shell', () => {
   })
   it('changes the language on Settings', async () => {
     show('settings')
-    await until(() => box.querySelectorAll('.settings-langs button').length === 2)
-    const langs = [...box.querySelectorAll<HTMLButtonElement>('.settings-langs button')]
+    const chips = (id: string) => [...box.querySelectorAll<HTMLButtonElement>(`.settings-langs[aria-labelledby="settings-${id}"] button`)]
+    await until(() => chips('language').length === 2)
+    const langs = chips('language')
     expect(langs.map((b) => b.textContent)).toEqual(['English', 'ไทย'])
     expect(langs[0].getAttribute('aria-pressed')).toBe('true')
     act(() => langs[1].click())
@@ -229,5 +230,14 @@ describe('the shell', () => {
     await until(() => !!box.querySelector('.settings-page h2'))
     expect(box.querySelector('.settings-page h2')?.textContent).toBe('ตั้งค่า')
     expect(box.querySelector('.settings-page .lens-choices')).not.toBeNull()
+    // The years are a choice of their own: changing the language leaves a pick as it is.
+    const pressed = () => chips('years').find((b) => b.getAttribute('aria-pressed') === 'true')?.textContent
+    expect(pressed()).toMatch(/^พ\.ศ\. 25/)
+    act(() => chips('years')[1].click())
+    expect(pressed()).toMatch(/^ค\.ศ\. 20/)
+    act(() => chips('language')[0].click())
+    await until(() => box.querySelector('.settings-page h2')?.textContent === 'Settings')
+    expect(pressed()).toMatch(/^AD 20/)
+    localStorage.removeItem('bazi.years.v1')
   })
 })

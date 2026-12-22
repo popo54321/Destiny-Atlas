@@ -4,7 +4,7 @@ import type { ChartResult } from '../../chart/engine/chart.ts'
 import { activePerson, usePeople } from '../../people/people.ts'
 import ReadingView from '../../reading/ReadingView.tsx'
 import CopyText from '../../systems/CopyText.tsx'
-import { thaiYear, typedYear } from '../../i18n/thai.ts'
+import { typedYear, yearIn } from '../../i18n/years.ts'
 import { solarYearMonth } from '../../core/luoshu/index.ts'
 import {
   BAD_MANSIONS,
@@ -191,7 +191,7 @@ function HomeForm({ home, onSave, onCancel }: { home: Home; onSave: (h: Home) =>
   const pv = PLAIN_FS_VIEW[lang]
   const th = lang === 'th'
   const [h, setH] = useState<Home>(home)
-  const [yearText, setYearText] = useState(home.year ? String(lang === 'th' ? thaiYear(home.year) : home.year) : '')
+  const [yearText, setYearText] = useState(home.year ? String(yearIn(home.year, lang)) : '')
   const facing = norm(Number.isFinite(h.facing) ? h.facing : 0)
   const rw = ROOM_WORDS[lang]
   const [entranceText, setEntranceText] = useState(home.entrance === undefined ? '' : String(home.entrance))
