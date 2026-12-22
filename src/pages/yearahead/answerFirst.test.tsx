@@ -102,7 +102,7 @@ describe('Year ahead, answer first', () => {
   it('speaks Thai', () => {
     show('th', { lens: 'culture:thai', combine: false, chosen: true })
     expect(button('ปรับ')).toBeTruthy()
-    expect(box.querySelector('.ya-adjust-row')!.textContent).toContain('12 เดือนของPo')
+    expect(box.querySelector('.ya-adjust-row')!.textContent).toContain('12 เดือนของ Po')
     expect(button('พิมพ์ทั้งปี')).toBeTruthy()
     expect(box.querySelector('.ya-tap')!.textContent).toBe('แตะเดือนเพื่อดูว่าแต่ละศาสตร์ว่าอย่างไร')
   })
