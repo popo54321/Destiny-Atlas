@@ -7,13 +7,13 @@ export const vedicBase: ArtBase = {
   culture: 'indian',
   tradition: 'thaiIndian',
   names: {
-    short: { en: 'Hindu', th: 'ฮินดู' },
+    short: { en: 'Hindu', th: 'อินเดีย' },
     native: 'मुहूर्त',
     method: 'muhurta from the panchang',
     seal: 'ज्यो',
-    calendar: { name: { en: 'Hindu', th: 'ฮินดู' }, native: 'पञ्चाङ्ग' },
+    calendar: { name: { en: 'Hindu', th: 'อินเดีย' }, native: 'पञ्चाङ्ग' },
     exportLabel: ['Vedic', 'ज्योतिष'],
-    exportTh: 'ดวงฮินดู',
+    exportTh: 'ดวงอินเดีย',
   },
   theme: {
     accent: '#7b1e2e',

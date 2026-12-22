@@ -172,7 +172,7 @@ describe('Readings: Using your elements', () => {
     show(<ReadPage onEdit={() => {}} />, lang)
     // Since J20 the guide sits in a fold under "More about you", drawn when it is opened.
     const fold = box.querySelector<HTMLDetailsElement>('details.read-elements')!
-    expect(fold.querySelector('summary')!.textContent).toContain(lang === 'th' ? 'ใช้ธาตุของคุณ' : 'Using your elements')
+    expect(fold.querySelector('summary')!.textContent).toContain(lang === 'th' ? 'ธาตุของคุณเอาไปใช้อย่างไร' : 'Using your elements')
     expect(fold.querySelector('.el-guide')).toBeNull()
     act(() => {
       fold.open = true

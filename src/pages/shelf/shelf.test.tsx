@@ -164,10 +164,10 @@ describe('Places to pray', () => {
   it('lists the places by topic first, opens one with how to pray and a map link', () => {
     show(<PrayPage />, 'th')
     expect(box.querySelector('[data-pose="wai"]')).toBeTruthy()
-    // The topics and the country sit behind "ปรับ" (Adjust, J20); the list shows at once.
+    // The topics and the country sit behind "เปลี่ยนตัวเลือก" (Adjust, J20); the list shows at once.
     expect(box.textContent).not.toContain('อยากขอเรื่องอะไร')
     expect(box.querySelectorAll('.shelf-card').length).toBeGreaterThan(5)
-    click('ปรับ')
+    click('เปลี่ยนตัวเลือก')
     expect(box.querySelector('.sheet')!.textContent).toContain('อยากขอเรื่องอะไร')
     const countries = [...[...box.querySelectorAll('select')].at(-1)!.options].map((o) => o.textContent)
     expect(countries.slice(0, 3)).toEqual(['ทั้งหมด', 'ไทย', 'เมียนมา'])
@@ -203,7 +203,7 @@ describe('Signs and everyday beliefs', () => {
   it('lists the signs by topic, opens one with each tradition side by side, and shows the ways to undo bad luck', () => {
     show(<SignsPage />, 'th')
     expect(box.querySelector('[data-pose="lizard"]')).toBeTruthy()
-    click('ปรับ')
+    click('เปลี่ยนตัวเลือก')
     expect(box.querySelector('.sheet')!.textContent).toContain('ลางแบบไหน')
     const topic = [...box.querySelectorAll<HTMLButtonElement>('.shelf-topic')].find((b) => b.textContent?.includes('สัตว์'))!
     act(() => topic.click())

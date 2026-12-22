@@ -11,8 +11,8 @@ export const NINESTAR_TOGETHER_TH: NineStarTogetherWords = {
   main: 'ดาวประจำปีเกิด (本命星)',
   month: 'ดาวประจำเดือนเกิด (月命星)',
   star: (s) => `${NS.starEn[s]} (${STARS[s].ja})`,
-  tilt: 'มุมที่คนไม่ค่อยเห็น (傾斜)',
+  tilt: 'นิสัยข้างในที่คนไม่ค่อยเห็น (傾斜)',
   tiltValue: (p) => (p ? `${dir(p)} (${PALACE_JA[p]})` : 'ไม่มี เพราะดาวทั้งสองเป็นดาวเหลือง 5 (五黄)'),
   dirs: (y) => `ทิศดีสำหรับย้ายบ้านและเดินทางในปี ${y + 543}`,
-  dirsValue: (ps) => (ps.length ? list(ps.map(dir)) : 'ปีนี้ไม่มี ถ้าจะย้ายครั้งใหญ่ให้อยู่ใกล้บ้านไว้ก่อน'),
+  dirsValue: (ps) => (ps.length ? list(ps.map(dir)) : 'ปีนี้ไม่มี ถ้าจะย้ายบ้านให้ย้ายใกล้ๆ ไว้ก่อน'),
 }

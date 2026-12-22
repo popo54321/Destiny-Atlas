@@ -10,7 +10,7 @@ export const ASIAN_STONES: Stone[] = [
     wishes: ['money', 'health', 'protection', 'luck'],
     saidToHelp: b(
       'In Chinese belief jade protects the wearer and stands for long life; Thai lucky-stone lists add good health and a calm mind. Thai birthday-gem guides give green jade to people born on Wednesday, for wealth. Jade pendants are often carved as the pixiu (貔貅), a beast said to bring money in and stop it leaking away.',
-      'ความเชื่อจีนถือว่าหยกคุ้มครองคนใส่และเป็นสัญลักษณ์ของอายุยืน บทความหินมงคลของไทยเพิ่มเรื่องสุขภาพดีและใจสงบ ตำราพลอยประจำวันเกิดให้คนเกิดวันพุธใส่หยกเขียว เสริมความมั่งคั่ง จี้หยกมักแกะเป็นปี่เซียะ (貔貅) สัตว์ที่เชื่อว่าเรียกเงินเข้าและกันเงินรั่วไหล',
+      'ความเชื่อจีนถือว่าหยกคุ้มครองคนใส่และเป็นสัญลักษณ์ของอายุยืน บทความหินมงคลของไทยว่าช่วยให้สุขภาพดีและใจสงบด้วย ตำราพลอยประจำวันเกิดให้คนเกิดวันพุธใส่หยกเขียว เสริมความมั่งคั่ง จี้หยกมักแกะเป็นปี่เซียะ (貔貅) สัตว์ที่เชื่อว่าเรียกเงินเข้าและกันเงินรั่วไหล',
     ),
     whatItIs: b(
       'A name for two different minerals, jadeite and nephrite. Both are very tough, so jade rarely breaks. Hardness 6 to 7 out of 10.',
@@ -33,7 +33,7 @@ export const ASIAN_STONES: Stone[] = [
     wishes: ['work', 'luck', 'protection'],
     saidToHelp: b(
       'Thai sellers call it ไหมทอง, "gold silk", for the golden threads inside. Western crystal sellers say it makes your wishes stronger, clears your head, pushes away bad energy and builds confidence. The Romans and the Chinese both wore it for strength.',
-      'คนไทยเรียกว่าไหมทองตามเส้นสีทองข้างใน คนขายคริสตัลฝั่งตะวันตกว่าช่วยขยายพลังของสิ่งที่ตั้งใจ ทำให้คิดชัด ไล่พลังไม่ดี และเพิ่มความมั่นใจ ชาวโรมันและชาวจีนเคยใส่เป็นเครื่องรางเสริมพลัง',
+      'เรียกกันว่าไหมทองตามเส้นสีทองข้างใน คนขายคริสตัลฝั่งตะวันตกว่าช่วยหนุนให้สมหวังง่ายขึ้น คิดได้ชัด ไล่พลังไม่ดี และเพิ่มความมั่นใจ ชาวโรมันและชาวจีนเคยใส่เป็นเครื่องรางเสริมพลัง',
     ),
     whatItIs: b(
       'Clear quartz with fine needles of rutile, a titanium mineral, growing inside. The needles can be gold, silver, red or black. Hard: 7 out of 10, like all quartz.',
@@ -51,7 +51,7 @@ export const ASIAN_STONES: Stone[] = [
     wishes: ['protection', 'calm'],
     saidToHelp: b(
       'Western crystal sellers call it a shield against bad energy, and say it helps you see yourself honestly and let go of old hurt. Thai lucky-stone lists say snowflake obsidian brings truth, balance and the ability to accept change.',
-      'คนขายคริสตัลฝั่งตะวันตกว่าเป็นเกราะกันพลังไม่ดี ช่วยให้มองตัวเองตามจริงและปล่อยวางเรื่องที่ค้างใจ บทความหินมงคลของไทยว่าออบซิเดียนลายเกล็ดหิมะช่วยเรื่องความจริง ความสมดุล และการยอมรับความเปลี่ยนแปลง',
+      'คนขายคริสตัลฝั่งตะวันตกว่าเป็นเกราะกันพลังไม่ดี ช่วยให้มองตัวเองตามจริงและปล่อยวางเรื่องที่ค้างใจ บทความหินมงคลของไทยว่าออบซิเดียนลายเกล็ดหิมะช่วยให้อยู่กับความจริง ใจสมดุล และยอมรับความเปลี่ยนแปลงได้',
     ),
     whatItIs: b(
       'Natural glass, made when lava cools too fast to form crystals. Medium hard (5 to 6 out of 10) and brittle: it breaks with very sharp edges.',

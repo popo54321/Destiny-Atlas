@@ -15,7 +15,7 @@ export const THAI_TIPS: HouseTip[] = [
     summary: b('Face it east or north, keep it out of the house’s shadow, and away from the toilet and the front door.', 'หันหน้าศาลไปทางตะวันออกหรือทิศเหนือ อย่าให้เงาบ้านทับ และให้ห่างห้องน้ำกับประตูหน้าบ้าน'),
     belief: b(
       'The spirit house is a home for the guardian spirit of the land, who looks after the house and the people in it. People say it should face north or east. Some lists rank north-east best, then east, then south-east, and say never west or south. The house’s shadow must never fall on it: people believe the guardian would then stop protecting the home, as if the family were living above it.',
-      'ศาลพระภูมิเป็นที่อยู่ของเทวดาผู้ดูแลที่ดิน ที่คอยคุ้มครองบ้านและคนในบ้าน คนนิยมให้ศาลหันหน้าไปทางทิศเหนือหรือทิศตะวันออก บางตำราว่าทิศตะวันออกเฉียงเหนือดีที่สุด รองลงมาคือตะวันออก แล้วตะวันออกเฉียงใต้ และห้ามหันไปทางทิศตะวันตกหรือทิศใต้ ที่สำคัญคืออย่าให้เงาบ้านทับศาล เพราะเชื่อว่าพระภูมิจะไม่คุ้มครอง เหมือนคนในบ้านอยู่สูงกว่าท่าน',
+      'ศาลพระภูมิเป็นที่สถิตของเทวดาผู้ดูแลที่ดิน ซึ่งคอยคุ้มครองบ้านและคนในบ้าน คนนิยมให้ศาลหันหน้าไปทางทิศเหนือหรือทิศตะวันออก บางตำราว่าทิศตะวันออกเฉียงเหนือดีที่สุด รองลงมาคือตะวันออก แล้วตะวันออกเฉียงใต้ และห้ามหันไปทางทิศตะวันตกหรือทิศใต้ ที่สำคัญคืออย่าให้เงาบ้านทับศาล เพราะเชื่อว่าพระภูมิจะไม่คุ้มครอง เหมือนคนในบ้านอยู่สูงกว่าท่าน',
     ),
     doThis: [
       b('Stand it on the ground, not inside the house, at least 1 metre from the fence.', 'ตั้งบนพื้นดิน ไม่ตั้งในตัวบ้าน และห่างรั้วอย่างน้อย 1 เมตร'),
@@ -38,7 +38,7 @@ export const THAI_TIPS: HouseTip[] = [
     summary: b('Nine sticks of incense, fresh flowers and clean water, in the morning. How often is up to you.', 'ธูป 9 ดอก ดอกไม้สด และน้ำสะอาด ไหว้ช่วงเช้า ไหว้บ่อยแค่ไหนแล้วแต่สะดวก'),
     belief: b(
       'People light 9 sticks of incense for the spirit house, as 9 is a lucky number, and 5 for the shrine of the grandparent spirits beside it. Red drink took the place of the blood offered long ago, and red is a lucky colour for the Chinese too, but plain clean water is always fine. Sources don’t agree on how often: some say on every Buddhist holy day (วันพระ), others every 3 or 6 months, or at New Year and Songkran. None of the sources says it must be every day.',
-      'คนนิยมจุดธูป 9 ดอกไหว้ศาลพระภูมิ เพราะเลข 9 เป็นเลขมงคล และจุด 5 ดอกไหว้ศาลตายายที่อยู่ข้าง ๆ น้ำแดงใช้แทนเลือดที่สมัยก่อนใช้เซ่นไหว้ และสีแดงยังเป็นสีมงคลของคนจีนด้วย แต่น้ำเปล่าสะอาดก็ใช้ได้เสมอ ส่วนจะไหว้บ่อยแค่ไหน แต่ละแหล่งว่าไม่เหมือนกัน บางแหล่งว่าทุกวันพระ บางแหล่งว่าทุก 3 หรือ 6 เดือน หรือช่วงปีใหม่และสงกรานต์ ไม่มีแหล่งไหนบอกว่าต้องไหว้ทุกวัน',
+      'คนนิยมจุดธูป 9 ดอกไหว้ศาลพระภูมิ เพราะเลข 9 เป็นเลขมงคล และจุด 5 ดอกไหว้ศาลตายายที่อยู่ข้างๆ น้ำแดงใช้แทนเลือดที่สมัยก่อนใช้เซ่นไหว้ และสีแดงยังเป็นสีมงคลของคนจีนด้วย แต่น้ำเปล่าสะอาดก็ใช้ได้เสมอ ส่วนจะไหว้บ่อยแค่ไหน แต่ละแหล่งว่าไม่เหมือนกัน บางแหล่งว่าทุกวันพระ บางแหล่งว่าทุก 3 หรือ 6 เดือน หรือช่วงปีใหม่และสงกรานต์ ไม่มีแหล่งไหนบอกว่าต้องไหว้ทุกวัน',
     ),
     doThis: [
       b('The basic set: 9 sticks of incense, a pair of white candles, a fresh marigold or jasmine garland, and 1 to 3 glasses of water, red drink or tea.', 'ชุดพื้นฐาน: ธูป 9 ดอก เทียนขาว 1 คู่ พวงมาลัยดาวเรืองหรือมะลิสด และน้ำเปล่า น้ำแดง หรือชา 1–3 แก้ว'),
@@ -61,7 +61,7 @@ export const THAI_TIPS: HouseTip[] = [
     summary: b('A second, lower shrine beside the spirit house, for the spirits who were on the land first.', 'ศาลหลังที่สอง ตั้งต่ำกว่าข้างศาลพระภูมิ สำหรับเจ้าที่ที่อยู่บนที่ดินมาก่อน'),
     belief: b(
       'The spirit house on one post is for the guardian spirit. The shrine beside it, usually shaped like a small Thai wooden house on 4 or 6 posts, is for the spirits who were already living on the land, and some say for ancestors or the land’s earlier owners. A well-known monk, Luang Pho Ruesi of Wat Tha Sung, saw it the other way round: he called the land spirit the higher one, watching over many guardians.',
-      'ศาลพระภูมิเป็นศาลเสาเดียว สำหรับเทวดาผู้ดูแลที่ดิน ส่วนศาลที่ตั้งข้าง ๆ มักทำเป็นเรือนไทยหลังเล็กบนเสา 4 หรือ 6 ต้น สำหรับเจ้าที่เจ้าทางที่อยู่บนที่ดินมาก่อน บางแหล่งว่าเป็นที่อยู่ของบรรพบุรุษหรือเจ้าของที่ดินคนก่อน แต่หลวงพ่อฤๅษี วัดท่าซุง มองกลับกัน ท่านว่าเจ้าที่เป็นเทวดาชั้นสูงกว่า ดูแลพระภูมิหลายองค์',
+      'ศาลพระภูมิเป็นศาลเสาเดียว สำหรับเทวดาผู้ดูแลที่ดิน ส่วนศาลที่ตั้งข้างๆ มักทำเป็นเรือนไทยหลังเล็กบนเสา 4 หรือ 6 ต้น สำหรับเจ้าที่เจ้าทางที่อยู่บนที่ดินมาก่อน บางแหล่งว่าเป็นที่อยู่ของบรรพบุรุษหรือเจ้าของที่ดินคนก่อน แต่หลวงพ่อฤๅษี วัดท่าซุง มองกลับกัน ท่านว่าเจ้าที่เป็นเทวดาชั้นสูงกว่า ดูแลพระภูมิหลายองค์',
     ),
     doThis: [
       b('Put it beside the spirit house, a little lower.', 'ตั้งเคียงข้างศาลพระภูมิ ให้ต่ำกว่าเล็กน้อย'),
@@ -102,7 +102,7 @@ export const THAI_TIPS: HouseTip[] = [
     ),
     doThis: [
       b('Put the shelf higher than your head, never on the floor.', 'ตั้งหิ้งสูงกว่าศีรษะ ไม่วางกับพื้น'),
-      b('Place an odd number of images, with the Buddha highest.', 'วางพระเป็นจำนวนคี่ ให้พระพุทธรูปอยู่สูงสุด'),
+      b('Place an odd number of images, with the Buddha highest.', 'จัดพระพุทธรูปเป็นจำนวนคี่ ให้พระพุทธรูปอยู่สูงสุด'),
       b('Change the water and flowers often.', 'เปลี่ยนน้ำและดอกไม้สม่ำเสมอ'),
     ],
     avoid: [
@@ -118,10 +118,10 @@ export const THAI_TIPS: HouseTip[] = [
     tradition: 'thai',
     topic: 'facing',
     terms: 'ห้ามปลูกบ้านขวางตะวัน',
-    summary: b('North or east, with the long side running east to west. Most Thais avoid a house facing west.', 'ทิศเหนือหรือตะวันออก ให้ด้านยาวของบ้านวางตามแนวตะวันออก–ตะวันตก คนไทยส่วนใหญ่เลี่ยงบ้านหันทิศตะวันตก'),
+    summary: b('North or east, with the long side running east to west. Most Thais avoid a house facing west.', 'ทิศเหนือหรือตะวันออก ให้ด้านยาวของบ้านวางตามแนวตะวันออก–ตะวันตก คนส่วนใหญ่เลี่ยงบ้านที่หันไปทางตะวันตก'),
     belief: b(
       'Old Thai custom says not to build a house “across the sun” (ขวางตะวัน): its long side should run the same way as the sun’s path, east to west. Building across it was thought to disrespect the land spirits and bring trouble. Most Thais also think a house facing west is unlucky, although Chinese feng shui sees west-facing houses as good for money.',
-      'คนไทยโบราณถือว่าห้ามปลูกบ้านขวางตะวัน ด้านยาวของบ้านควรวางตามทางเดินของดวงอาทิตย์ คือตะวันออกไปตะวันตก ถ้าปลูกขวางถือว่าไม่เคารพเจ้าที่เจ้าทาง ทำให้อยู่ไม่เป็นสุข คนไทยส่วนใหญ่ยังถือว่าบ้านหันทิศตะวันตกไม่ดี แม้ฮวงจุ้ยจีนจะว่าบ้านหันทิศตะวันตกเป็นบ้านรวย',
+      'คนโบราณห้ามปลูกบ้านขวางตะวัน ด้านยาวของบ้านควรวางตามทางเดินของดวงอาทิตย์ คือตะวันออกไปตะวันตก ถ้าปลูกขวางถือว่าไม่เคารพเจ้าที่เจ้าทาง ทำให้อยู่ไม่เป็นสุข คนส่วนใหญ่ยังถือว่าบ้านที่หันไปทางตะวันตกไม่ดี แม้ฮวงจุ้ยจีนจะว่าเป็นบ้านที่เงินทองดี',
     ),
     doThis: [
       b('Choose a house that faces north or east if you can.', 'ถ้าเลือกได้ เลือกบ้านที่หันหน้าไปทางทิศเหนือหรือตะวันออก'),
@@ -130,7 +130,7 @@ export const THAI_TIPS: HouseTip[] = [
     avoid: [b('A west-facing front with no shade: give it deep eaves, trees or heat-reflecting glass.', 'หน้าบ้านทิศตะวันตกที่ไม่มีอะไรบังแดด ถ้าเลี่ยงไม่ได้ ให้ทำชายคายาว ปลูกต้นไม้ หรือใช้กระจกกันความร้อน')],
     sense: b(
       'This one has a clear practical side in Thailand. With the long walls running east to west, they get little direct sun and the house stays cooler. North gets the least sun, east gets gentle morning sun, and west gets the hottest afternoon sun, which Homeday says can push air-conditioning bills up by 20 to 30 per cent.',
-      'เรื่องนี้มีเหตุผลในทางปฏิบัติชัดเจนสำหรับเมืองไทย ถ้าผนังด้านยาววางตามแนวตะวันออก–ตะวันตก ผนังจะโดนแดดตรงน้อย บ้านจึงเย็นกว่า ทิศเหนือโดนแดดน้อยที่สุด ทิศตะวันออกได้แดดอ่อนตอนเช้า ส่วนทิศตะวันตกโดนแดดบ่ายที่ร้อนที่สุด Homeday บอกว่าอาจทำให้ค่าแอร์เพิ่มขึ้น 20–30%',
+      'เรื่องนี้มีเหตุผลในทางปฏิบัติชัดเจนสำหรับเมืองไทย ถ้าผนังด้านยาววางตามแนวตะวันออก–ตะวันตก ผนังจะโดนแดดตรงน้อย บ้านจึงเย็นกว่า ทิศเหนือโดนแดดน้อยที่สุด ทิศตะวันออกได้แดดอ่อนตอนเช้า ส่วนทิศตะวันตกโดนแดดบ่ายที่ร้อนที่สุด โฮมเดย์บอกว่าอาจทำให้ค่าแอร์เพิ่มขึ้น 20–30%',
     ),
     sources: [SRC.homeBeliefs, SRC.tfRuean, SRC.thairathFacing, SRC.homedaySun],
   },
@@ -140,7 +140,7 @@ export const THAI_TIPS: HouseTip[] = [
     tradition: 'thai',
     topic: 'sleeping',
     terms: 'ทิศหัวนอน',
-    summary: b('Head to the east, north or south. Not to the west, the direction of the dead.', 'หันหัวไปทางตะวันออก เหนือ หรือใต้ ไม่หันไปทางตะวันตก ซึ่งเป็นทิศของคนตาย'),
+    summary: b('Head to the east, north or south. Not to the west, the direction of the dead.', 'หันหัวไปทางตะวันออก เหนือ หรือใต้ ไม่หันไปทางตะวันตก ซึ่งเป็นทิศที่ใช้ในงานศพ'),
     belief: b(
       'East and north are the usual favourites for the head of the bed, and many people sleep with their head to the south too. West is called the direction of the sleeping dead (ทิศผีนอน), because a body is laid with its head to the west for cremation. Sleeping that way is said to bring illness and bad dreams. Customs differ by region: in the north (Lanna), people also avoid sleeping with the head to the north, as that is how the dead lie there, and in the south people sleep with the head to the south.',
       'ทิศที่นิยมหันหัวนอนคือทิศตะวันออกและทิศเหนือ หลายคนก็หันหัวไปทางทิศใต้ ส่วนทิศตะวันตกเรียกว่าทิศผีนอน เพราะเวลาเผาศพจะวางศพหันหัวไปทางตะวันตก เชื่อกันว่านอนทิศนี้แล้วจะเจ็บป่วยและฝันร้าย แต่ละภาคก็ถือต่างกัน ทางล้านนาเลี่ยงทิศเหนือด้วย เพราะเป็นทิศที่วางศพ ส่วนทางใต้นิยมหันหัวนอนไปทางทิศใต้',
@@ -166,7 +166,7 @@ export const THAI_TIPS: HouseTip[] = [
     ),
     doThis: [b('Move the bed or sofa so no beam runs over it.', 'ขยับเตียงหรือโซฟาให้พ้นแนวขื่อหรือคาน')],
     avoid: [b('Don’t put the bed or your usual seat right under a beam.', 'อย่าวางเตียงหรือที่นั่งประจำไว้ใต้ขื่อ')],
-    sense: b('Air from a fan or air conditioner bounces off a beam straight down onto the bed, which can leave you with a cold.', 'ลมจากพัดลมหรือแอร์กระทบคานแล้วตกลงบนเตียงตรง ๆ อาจทำให้เป็นหวัด'),
+    sense: b('Air from a fan or air conditioner bounces off a beam straight down onto the bed, which can leave you with a cold.', 'ลมจากพัดลมหรือแอร์กระทบคานแล้วตกลงบนเตียงตรงๆ อาจทำให้เป็นหวัด'),
     sources: [SRC.homeBeliefs, SRC.thairathSleep, SRC.posttodaySleep],
   },
   {
@@ -200,10 +200,10 @@ export const THAI_TIPS: HouseTip[] = [
     summary: b('Invite an odd number of monks, finish their meal before noon, and carry rice and lucky things in first.', 'นิมนต์พระเป็นจำนวนคี่ ถวายเพลให้เสร็จก่อนเที่ยง และนำข้าวสารกับของมงคลเข้าบ้านก่อน'),
     belief: b(
       'Thais bless a new home with a merit-making ceremony. Monks chant, sprinkle holy water, and write a blessing above the front door. Saturday is the day most often avoided for moving in. Some sources match the day to your birth weekday instead: someone born on a Saturday, for example, avoids a Wednesday.',
-      'คนไทยทำบุญขึ้นบ้านใหม่เพื่อความเป็นสิริมงคล พระสงฆ์สวดมนต์ ประพรมน้ำมนต์ และเจิมเหนือประตูหน้าบ้าน วันที่คนนิยมเลี่ยงที่สุดคือวันเสาร์ บางแหล่งให้ดูวันเกิดของเจ้าของบ้านด้วย เช่น คนเกิดวันเสาร์ให้เลี่ยงวันพุธ',
+      'คนนิยมทำบุญขึ้นบ้านใหม่เพื่อความเป็นสิริมงคล พระสงฆ์เจริญพระพุทธมนต์ ประพรมน้ำพระพุทธมนต์ และเจิมเหนือประตูหน้าบ้าน วันที่คนนิยมเลี่ยงที่สุดคือวันเสาร์ บางแหล่งให้ดูวันเกิดของเจ้าของบ้านด้วย เช่น คนเกิดวันเสาร์ให้เลี่ยงวันพุธ',
     ),
     doThis: [
-      b('Invite 5, 7 or 9 monks, about a week ahead.', 'นิมนต์พระ 5, 7 หรือ 9 รูป ล่วงหน้าราวหนึ่งสัปดาห์'),
+      b('Invite 5, 7 or 9 monks, about a week ahead.', 'นิมนต์พระ 5 7 หรือ 9 รูป ล่วงหน้าราวหนึ่งสัปดาห์'),
       b('Run holy thread from the Buddha image round the house clockwise and back to the bowl of holy water.', 'โยงสายสิญจน์จากพระพุทธรูป วนรอบบ้านตามเข็มนาฬิกา แล้วกลับมาที่บาตรน้ำมนต์'),
       b('Serve the monks’ meal so it ends before noon.', 'ถวายภัตตาหารให้เสร็จก่อนเที่ยง'),
       b('Carry in first a bag of rice with salt, sugar and other dry food, and set it in the middle of the house, so the home never runs short. Lucky sweets such as ทองหยิบ, ทองหยอด and ฝอยทอง are popular too.', 'นำข้าวสาร 1 ถุงกับอาหารแห้ง เช่น เกลือ น้ำตาล เข้าบ้านก่อน วางไว้กลางบ้าน ให้มีกินมีใช้ไม่ขาด ขนมมงคลอย่างทองหยิบ ทองหยอด ฝอยทอง ก็นิยม'),
@@ -221,7 +221,7 @@ export const THAI_TIPS: HouseTip[] = [
     summary: b('“Even stairs are for ghosts, odd stairs are for people.” Count the steps, not the landings.', '"เลขคู่บันไดผี เลขคี่บันไดคน" นับเฉพาะขั้นบันได ไม่นับชานพัก'),
     belief: b(
       'Traditional Thai houses have an odd number of steps, as even numbers are said to belong to spirits. HomePro says the saying came from Chinese belief and many Thai homes took it up. Other old rules: don’t sit on the stairs and don’t skip steps.',
-      'เรือนไทยแต่เดิมมีขั้นบันไดเป็นเลขคี่ เพราะเชื่อว่าเลขคู่เป็นของผี HomePro บอกว่าคำนี้มาจากความเชื่อจีน แล้วบ้านไทยหลายหลังรับมาใช้ ข้อห้ามเก่าอื่น ๆ คือ ห้ามนั่งบนบันได และห้ามเดินข้ามขั้น',
+      'เรือนไทยแต่เดิมมีขั้นบันไดเป็นเลขคี่ เพราะเชื่อว่าเลขคู่เป็นของผี โฮมโปรบอกว่าคำนี้มาจากความเชื่อจีน แล้วบ้านไทยหลายหลังรับมาใช้ ข้อห้ามเก่าอื่นๆ คือ ห้ามนั่งบนบันได และห้ามเดินข้ามขั้น',
     ),
     doThis: [
       b('Count only the steps with a riser. Landings don’t count.', 'นับเฉพาะขั้นที่มีลูกตั้ง ไม่นับชานพัก'),
@@ -251,17 +251,17 @@ export const THAI_TIPS: HouseTip[] = [
     names: { en: 'Trees people avoid near the house', th: 'ต้นไม้ที่ไม่นิยมปลูกในบ้าน' },
     tradition: 'thai',
     topic: 'trees',
-    terms: 'ต้นไม้ไม่มงคล',
-    summary: b('Frangipani (ลั่นทม sounds like sorrow), and big trees such as the bodhi and banyan, where spirits are said to live.', 'ลั่นทม (พ้องกับระทม) และต้นไม้ใหญ่อย่างโพธิ์ ไทร ที่เชื่อว่ามีผีสิง'),
+    terms: 'ต้นไม้ที่ไม่เป็นมงคล',
+    summary: b('Frangipani (ลั่นทม sounds like sorrow), and big trees such as the bodhi and banyan, where spirits are said to live.', 'ลั่นทม (พ้องกับระทม) และต้นไม้ใหญ่อย่างโพธิ์ ไทร ที่เชื่อว่ามีเทวดาหรือวิญญาณสถิตอยู่'),
     belief: b(
       'Some trees are avoided for their names: frangipani (ลั่นทม) sounds like ระทม, sorrow; มะรุม (moringa) sounds like being ganged up on; สน (pine) sounds like ขัดสน, being hard up. Big trees such as the bodhi, banyan, tamarind and sugar palm are kept away from the house because spirits are said to live in them, and people don’t plant trees taken from a temple. Frangipani is now a common garden tree, and some lists also name โศก, ระกำ and เฟื่องฟ้า (bougainvillea).',
-      'บางต้นไม่นิยมเพราะชื่อ เช่น ลั่นทม พ้องกับ "ระทม" มะรุม พ้องกับ "รุม" สน พ้องกับ "ขัดสน" ต้นไม้ใหญ่อย่างโพธิ์ ไทร มะขาม และตาล ไม่นิยมปลูกใกล้บ้าน เพราะเชื่อว่ามีผีสิงอยู่ และไม่นิยมนำต้นไม้จากวัดมาปลูก ทุกวันนี้ลั่นทมหรือลีลาวดีปลูกกันทั่วไป บางตำรายังรวมโศก ระกำ และเฟื่องฟ้าด้วย',
+      'บางต้นไม่นิยมเพราะชื่อ เช่น ลั่นทม พ้องกับ "ระทม" มะรุม พ้องกับ "รุม" สน พ้องกับ "ขัดสน" ต้นไม้ใหญ่อย่างโพธิ์ ไทร มะขาม และตาล ไม่นิยมปลูกใกล้บ้าน เพราะเชื่อว่ามีเทวดาหรือวิญญาณสถิตอยู่ และไม่นิยมนำต้นไม้จากวัดมาปลูก ทุกวันนี้ลั่นทมหรือลีลาวดีปลูกกันทั่วไป บางตำรายังรวมโศก ระกำ และเฟื่องฟ้าด้วย',
     ),
     doThis: [b('Keep big trees well away from the house walls and roof.', 'ปลูกต้นไม้ใหญ่ให้ห่างผนังและหลังคาบ้าน')],
     avoid: [b('Don’t plant trees taken from a temple at home.', 'ไม่นำต้นไม้จากวัดมาปลูกที่บ้าน')],
     sense: b(
       'Several have practical reasons: frangipani sap is irritating and its branches snap; ระกำ and bougainvillea have thorns; moringa branches break in the wind; โศก roots can harm foundations; and big branches can damage the roof or help a thief climb in.',
-      'หลายต้นมีเหตุผลในทางปฏิบัติ ยางลีลาวดีระคายเคืองและกิ่งเปราะ ระกำและเฟื่องฟ้ามีหนาม กิ่งมะรุมหักง่ายเมื่อลมแรง รากโศกทำลายฐานรากได้ และกิ่งไม้ใหญ่อาจทำหลังคาเสียหายหรือให้ขโมยปีนเข้าบ้าน',
+      'หลายต้นมีเหตุผลในทางปฏิบัติ ยางลีลาวดีทำให้ระคายเคืองและกิ่งเปราะ ระกำและเฟื่องฟ้ามีหนาม กิ่งมะรุมหักง่ายเมื่อลมแรง รากโศกดันฐานรากบ้านให้เสียหายได้ และกิ่งไม้ใหญ่อาจทำหลังคาเสียหายหรือให้ขโมยปีนเข้าบ้าน',
     ),
     sources: [SRC.thairathBadTrees, SRC.kapookBadTrees, SRC.kapookDont, SRC.homeBeliefs],
   },
@@ -276,7 +276,7 @@ export const THAI_TIPS: HouseTip[] = [
       'Old Thai belief says not to build where three roads meet (ทางสามแพร่ง), because wandering spirits pass through and bring illness. Thai home builders also warn against land on a bend, at a junction, or with a road running straight at the house. Chinese feng shui has the same warning (a road aimed at the door).',
       'คติไทยโบราณห้ามปลูกบ้านบนทางสามแพร่ง เพราะเชื่อว่าเป็นทางผ่านของวิญญาณเร่ร่อน ทำให้เจ็บป่วย ผู้ประกอบการสร้างบ้านก็เตือนให้เลี่ยงที่ดินตรงทางโค้ง ทางแยก หรือที่ถนนพุ่งตรงเข้าหาบ้าน ฮวงจุ้ยจีนก็เตือนเรื่องเดียวกัน (ถนนพุ่งชนประตู)',
     ),
-    doThis: [b('When choosing land, look at how the roads meet it.', 'เวลาเลือกที่ดิน ให้ดูว่าถนนรอบ ๆ วิ่งเข้าหาที่ดินอย่างไร')],
+    doThis: [b('When choosing land, look at how the roads meet it.', 'เวลาเลือกที่ดิน ให้ดูว่าถนนรอบๆ วิ่งเข้าหาที่ดินอย่างไร')],
     avoid: [b('Land at a junction, on a bend, or with a road aimed straight at it.', 'ที่ดินตรงทางแยก ทางโค้ง หรือถนนพุ่งเข้าหา')],
     sense: b('Cars that miss the turn end up in front of exactly these houses, and their headlights shine in at night.', 'รถที่เลี้ยวไม่ทันมักพุ่งเข้าบ้านแบบนี้ และไฟหน้ารถส่องเข้าบ้านตอนกลางคืน'),
     sources: [SRC.homeBeliefs, SRC.thansettakijLand],

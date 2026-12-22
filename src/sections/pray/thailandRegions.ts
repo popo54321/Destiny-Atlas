@@ -21,7 +21,7 @@ export const THAI_REGION_PLACES: Place[] = [
     country: 'thailand',
     region: b('Pa Daet, Chiang Mai', 'ต.ป่าแดด จ.เชียงใหม่'),
     address: '70 M.13 Pa Daet, Mueang Chiang Mai',
-    deity: b('Ganesha, the elephant-headed Hindu god who clears obstacles, in a black bronze form called Uttara Sri Ganapati', 'พระพิฆเนศ เทพผู้ขจัดอุปสรรค องค์นี้ชื่อ “อุตรศรีคณปติ” หล่อสัมฤทธิ์รมดำ'),
+    deity: b('Ganesha, the elephant-headed Hindu god who clears obstacles, in a black bronze form called Uttara Sri Ganapati', 'พระพิฆเนศ เทพผู้ขจัดอุปสรรค องค์นี้ชื่อ “อุตรศรีคณปติ” หล่อสำริดรมดำ'),
     askFor: ['work', 'charm', 'money'],
     why: b(
       'An old temple first called Wat Don Kaeo, built in 2345 BE (1802). People come to its Ganesha, who has four arms and stands south of the main hall, for success at work and for things to go smoothly. The temple is also known for Lanna-style lucky charms that people keep to be liked and to make money.',
@@ -68,7 +68,7 @@ export const THAI_REGION_PLACES: Place[] = [
     howToPray: [LIGHT, BIRTH_YEAR],
     offerings: [BASIC_SET],
     etiquette: [TEMPLE_DRESS, QUIET],
-    visitNote: b(`Open every day, 6:00 to 18:00, on the Chiang Mai–Lampang Superhighway.`, 'เปิดทุกวัน 06:00–18:00 น. อยู่ริมถนนซุปเปอร์ไฮเวย์เชียงใหม่-ลำปาง'),
+    visitNote: b(`Open every day, 6:00 to 18:00, on the Chiang Mai–Lampang Superhighway.`, 'เปิดทุกวัน 06:00–18:00 น. อยู่ริมถนนซูเปอร์ไฮเวย์เชียงใหม่-ลำปาง'),
     sources: [SRC.poTraveloka37026],
   },
   {
@@ -81,7 +81,7 @@ export const THAI_REGION_PLACES: Place[] = [
     askFor: ['luck'],
     why: b(
       'It is the birth-year chedi for people born in the Year of the Ox. Behind the main hall is Phra Chao Than Jai, a Buddha image people believe grants wishes quickly. The main hall also has Phra Chao Lan Thong, the largest bronze Buddha in Lampang.',
-      'เป็นพระธาตุประจำปีเกิดของคนเกิดปีฉลู ด้านหลังวิหารหลวงมีพระเจ้าทันใจ เชื่อกันว่าขอแล้วจะสมหวังดังใจ ในวิหารหลวงมีพระเจ้าล้านทอง พระพุทธรูปทองสัมฤทธิ์ที่ใหญ่ที่สุดในลำปาง',
+      'เป็นพระธาตุประจำปีเกิดของคนเกิดปีฉลู ด้านหลังวิหารหลวงมีพระเจ้าทันใจ เชื่อกันว่าขอแล้วจะสมหวังดังใจ ในวิหารหลวงมีพระเจ้าล้านทอง พระพุทธรูปทองสำริดที่ใหญ่ที่สุดในลำปาง',
     ),
     howToPray: [LIGHT, BIRTH_YEAR, b('Go behind the main hall to pray to Phra Chao Than Jai.', 'ไปไหว้ขอพรพระเจ้าทันใจด้านหลังวิหารหลวง')],
     offerings: [BASIC_SET],
@@ -152,7 +152,7 @@ export const THAI_REGION_PLACES: Place[] = [
     country: 'thailand',
     region: b('Mak Khaeng, Udon Thani', 'ต.หมากแข้ง จ.อุดรธานี'),
     address: 'Mak Khaeng, Mueang Udon Thani',
-    deity: b('Phra Phuttharatsami, a bronze Buddha about 600 years old, known locally as “Phra Kho” (the Buddha you ask)', 'พระพุทธรัศมี พระพุทธรูปสัมฤทธิ์ปางมารวิชัย อายุราว 600 ปี ชาวอุดรฯ เรียกว่า “พระขอ”'),
+    deity: b('Phra Phuttharatsami, a bronze Buddha about 600 years old, known locally as “Phra Kho” (the Buddha you ask)', 'พระพุทธรัศมี พระพุทธรูปสำริดปางมารวิชัย อายุราว 600 ปี ชาวอุดรฯ เรียกว่า “พระขอ”'),
     askFor: ['luck'],
     why: b(
       'An old forest-meditation temple from the late reign of King Rama V. People in Udon Thani call its Buddha “Phra Kho” because they say whatever you ask for, you get.',

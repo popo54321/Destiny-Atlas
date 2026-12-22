@@ -27,9 +27,9 @@ describe('Today in Thai', () => {
   it('counts the arts in Thai and keeps the English count', () => {
     const arts = [art('bazi', [slot(0, 720, 'good'), slot(720, 1440, 'poor')]), art('thai', [slot(0, 360, 'poor'), slot(360, 1440, 'good')]), art('western', [slot(0, 1440, 'good')])]
     expect(combinedSlots(arts)[0].label).toBe('2 to 3 of 3 arts good, 0 to 1 poor')
-    expect(combinedSlots(arts, 'th')[0].label).toBe('ดี 2 ถึง 3 จาก 3 ศาสตร์ ไม่ดี 0 ถึง 1')
+    expect(combinedSlots(arts, 'th')[0].label).toBe('2 ถึง 3 จาก 3 ศาสตร์ว่าดี อีก 0 ถึง 1 ศาสตร์ว่าไม่ดี')
     expect(tallyLabel({ good: [2, 2], poor: [3, 3] }, 8)).toBe('2 of 8 arts good, 3 poor')
-    expect(tallyLabel({ good: [2, 2], poor: [3, 3] }, 8, 'th')).toBe('ดี 2 จาก 8 ศาสตร์ ไม่ดี 3')
+    expect(tallyLabel({ good: [2, 2], poor: [3, 3] }, 8, 'th')).toBe('2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี')
   })
 
   it('names every art in Thai', () => {
@@ -43,7 +43,7 @@ describe('Today in Thai', () => {
     mem.set('bazi.lang.v1', 'th')
     const html = renderToString(<TodayPage />)
     mem.delete('bazi.lang.v1')
-    for (const t of ['วันนี้', '今日', 'ภาพรวมวันนี้', 'ตอนนี้ในแต่ละศาสตร์', 'แต่ละศาสตร์ตลอดวัน', 'ทำอะไร', 'ปรับ', 'ทำไม', 'สีมงคลและเลขมงคลวันนี้']) expect(html).toContain(t)
+    for (const t of ['วันนี้', '今日', 'ภาพรวมวันนี้', 'ตอนนี้ในแต่ละศาสตร์', 'แต่ละศาสตร์ทั้งวัน', 'ดูวันสำหรับ', 'เปลี่ยนตัวเลือก', 'ทำไม', 'สีมงคลและเลขมงคลวันนี้']) expect(html).toContain(t)
     for (const t of ['Today overall', 'Right now in each art', 'Each art through the day', 'What for', 'Times for', 'Waking hours', 'Why this rating?', 'Adjust', 'Hide the details']) expect(html).not.toContain(t)
   })
 })

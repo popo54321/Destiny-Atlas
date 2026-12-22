@@ -285,7 +285,7 @@ describe('headline sentences', () => {
     expect(EN.forPurpose('good', 'Signing a contract or deal')).toBe('Good for signing a contract or deal.')
     expect(EN.forPurpose('split', 'Wedding')).toBe('The traditions disagree on wedding.')
     expect(EN.agreeCount(3, 4)).toBe('3 of 4 traditions agree.')
-    expect(TH.agreeCount(3, 4)).toBe('3 ใน 4 สายเห็นตรงกัน')
+    expect(TH.agreeCount(3, 4)).toBe('3 ใน 4 ตำราเห็นตรงกัน')
   })
 
   it('has every word in both languages', () => {

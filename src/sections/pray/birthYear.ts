@@ -22,7 +22,7 @@ const CLASH_STEPS = [
   b('Light incense and ask Tai Sui, the god who looks after the year, for a smooth one.', 'จุดธูปไหว้องค์ไท้ส่วยเอี๊ย เทพผู้ดูแลปีนั้น ขอให้ผ่านไปอย่างราบรื่น'),
   b('Follow the staff for the rest. Each temple does it in its own way.', 'ขั้นตอนที่เหลือทำตามที่เจ้าหน้าที่บอก แต่ละวัดทำไม่เหมือนกัน'),
 ]
-const CLASH_SET = b('The temple’s own offering set. Oranges, lamp oil and offering paper are usual.', 'ชุดไหว้ที่วัดจัดไว้ ส่วนใหญ่มีส้ม น้ำมันตะเกียง และกระดาษไหว้')
+const CLASH_SET = b('The temple’s own offering set. Oranges, lamp oil and offering paper are usual.', 'ชุดไหว้ที่วัดจัดไว้ ส่วนใหญ่มีส้ม น้ำมันตะเกียง และกระดาษเงินกระดาษทอง')
 const CROWDS = b('Expect crowds around Chinese New Year.', 'ช่วงตรุษจีนคนเยอะ เผื่อเวลาไว้หน่อย')
 
 export const BIRTH_YEAR_PLACES: Place[] = [
@@ -33,7 +33,7 @@ export const BIRTH_YEAR_PLACES: Place[] = [
     country: 'thailand',
     region: b('Chom Thong, Chiang Mai', 'อ.จอมทอง จ.เชียงใหม่'),
     address: '157 M.2 Ban Luang, Chom Thong, Chiang Mai',
-    deity: b('A relic of the Buddha, kept in a small shrine inside the hall. Most relics are buried under a chedi; this one is not', 'พระบรมธาตุ อยู่ในกู่เล็กๆ ในวิหาร ไม่ได้ฝังไว้ใต้เจดีย์เหมือนที่อื่น'),
+    deity: b('A relic of the Buddha, kept in a small shrine inside the hall. Most relics are buried under a chedi; this one is not', 'พระบรมธาตุ อยู่ในกู่เล็กๆ ในวิหาร ไม่ได้บรรจุไว้ใต้เจดีย์เหมือนที่อื่น'),
     askFor: ['luck'],
     why: b(
       'It is the birth-year chedi for people born in the Year of the Rat, and there are rat figures around the temple. Two villagers began building it in 1995 BE (1452). It is about 58 km from Chiang Mai city.',

@@ -11,7 +11,7 @@ export const CRYSTALS: Stone[] = [
     wishes: ['love', 'calm'],
     saidToHelp: b(
       'The best-known love stone: people wear it to find love, keep it, and be kinder to themselves. Thai lucky-stone lists add charm, cooling anger and healing a broken heart.',
-      'หินแห่งความรักที่คนรู้จักมากที่สุด ใส่เพื่อหาคู่ รักษาความรัก และรักตัวเองมากขึ้น บทความหินมงคลของไทยเพิ่มเรื่องเสน่ห์ ช่วยให้ใจเย็น และเยียวยาใจที่อกหัก',
+      'หินแห่งความรักที่คนรู้จักมากที่สุด ใส่เพื่อหาคู่ รักษาความรัก และรักตัวเองมากขึ้น บทความหินมงคลของไทยว่าช่วยเรื่องเสน่ห์ ทำให้ใจเย็น และเยียวยาใจที่อกหัก',
     ),
     whatItIs: b(
       'A pink kind of quartz, a common and fairly hard mineral (7 out of 10).',
@@ -49,7 +49,7 @@ export const CRYSTALS: Stone[] = [
     wishes: ['money', 'work', 'luck'],
     saidToHelp: b(
       'The money stone: Thai lists say merchants carry it to draw in wealth. Western sellers add confidence, cheerfulness and new ideas. Thai birthday-gem guides give it to people born on Monday, for wisdom and success.',
-      'หินเรียกทรัพย์ บทความไทยว่าพ่อค้าแม่ค้าพกไว้เรียกเงิน ฝั่งตะวันตกเพิ่มเรื่องความมั่นใจ อารมณ์ดี และความคิดสร้างสรรค์ ตำราพลอยประจำวันเกิดให้คนเกิดวันจันทร์ใส่ เสริมปัญญาและความสำเร็จ',
+      'หินเรียกทรัพย์ บทความไทยว่าพ่อค้าแม่ค้าพกไว้เรียกเงิน ฝั่งตะวันตกว่าช่วยให้มั่นใจ อารมณ์ดี และมีความคิดใหม่ๆ ด้วย ตำราพลอยประจำวันเกิดให้คนเกิดวันจันทร์ใส่ เสริมปัญญาและความสำเร็จ',
     ),
     whatItIs: b('Yellow to orange quartz. Hard: 7 out of 10.', 'ควอตซ์สีเหลืองถึงส้ม แข็ง 7 จาก 10'),
     goesWith: [
@@ -69,7 +69,7 @@ export const CRYSTALS: Stone[] = [
     wishes: ['study', 'protection', 'luck'],
     saidToHelp: b(
       'Crystal healers call it the "master healer": they say it makes other stones stronger and helps you focus and remember. Thai lucky-stone lists say it clears bad energy from you and your home and brings good fortune.',
-      'สายคริสตัลเรียกว่า "หินรักษาสารพัด" เชื่อว่าช่วยขยายพลังของหินอื่น และช่วยเรื่องสมาธิกับความจำ บทความหินมงคลของไทยว่าช่วยล้างสิ่งไม่ดีออกจากตัวและบ้าน และนำโชค',
+      'คนที่ใช้คริสตัลบำบัดเรียกว่า "หินรักษาสารพัด" เชื่อว่าช่วยให้หินอื่นมีพลังมากขึ้น และช่วยเรื่องสมาธิกับความจำ บทความหินมงคลของไทยว่าช่วยล้างสิ่งไม่ดีออกจากตัวและบ้าน และนำโชค',
     ),
     whatItIs: b('Colourless quartz, also called rock crystal. Hard: 7 out of 10.', 'ควอตซ์ไม่มีสี หรือหินเขี้ยวหนุมาน แข็ง 7 จาก 10'),
     wear: [LINE.beads, b('A cluster at home, to cleanse other stones.', 'วางกลุ่มผลึกไว้ในบ้าน ใช้ล้างพลังหินอื่น')],
@@ -103,7 +103,7 @@ export const CRYSTALS: Stone[] = [
     wishes: ['protection', 'calm'],
     saidToHelp: b(
       'One of the most popular protection stones in Western crystal belief: people keep it to block bad energy and feel safe and steady. Some sellers say it shields you from phone and computer signals.',
-      'หินคุ้มครองยอดนิยมของสายคริสตัลฝั่งตะวันตก ใช้กันพลังไม่ดี ให้รู้สึกปลอดภัยและมั่นคง คนขายบางเจ้าว่ากันคลื่นจากมือถือและคอมพิวเตอร์ได้',
+      'หินคุ้มครองยอดนิยมของคนชอบคริสตัลฝั่งตะวันตก ใช้กันพลังไม่ดี ให้รู้สึกปลอดภัยและมั่นคง คนขายบางเจ้าว่ากันคลื่นจากมือถือและคอมพิวเตอร์ได้',
     ),
     whatItIs: b(
       'The commonest kind of tourmaline. Hard (7 to 7.5 out of 10), but brittle.',
@@ -164,7 +164,7 @@ export const CRYSTALS: Stone[] = [
     wishes: ['money', 'luck', 'calm'],
     saidToHelp: b(
       'A lucky stone: Thai lists say to keep one in your wallet to draw in money. Western sellers add new chances, growth and a calmer mind.',
-      'หินนำโชค บทความไทยแนะนำให้พกไว้ในกระเป๋าสตางค์เรียกเงิน ฝั่งตะวันตกเพิ่มเรื่องโอกาสใหม่ การเติบโต และใจที่สงบขึ้น',
+      'หินนำโชค บทความไทยแนะนำให้พกไว้ในกระเป๋าสตางค์เรียกเงิน ฝั่งตะวันตกว่าช่วยให้ได้โอกาสใหม่ๆ ก้าวหน้า และใจสงบขึ้นด้วย',
     ),
     whatItIs: b(
       'A quartz rock with tiny flakes of green mica that make it glitter. Hard: about 6.5 out of 10.',
@@ -288,7 +288,7 @@ export const CRYSTALS: Stone[] = [
     wishes: ['calm', 'health'],
     saidToHelp: b(
       'Western crystal sellers say it brings warmth, comfort and energy. Thai birthday-gem guides give it to people born on Monday, whose colour is yellow, for determination.',
-      'คนขายคริสตัลฝั่งตะวันตกว่าให้ความอบอุ่น ความสบายใจ และพลังชีวิต ตำราพลอยประจำวันเกิดให้คนเกิดวันจันทร์ ซึ่งมีสีประจำวันเป็นสีเหลือง เสริมความมุ่งมั่น',
+      'คนขายคริสตัลฝั่งตะวันตกว่าช่วยให้อบอุ่น สบายใจ และมีแรง ตำราพลอยประจำวันเกิดให้คนเกิดวันจันทร์ ซึ่งมีสีประจำวันเป็นสีเหลือง เสริมความมุ่งมั่น',
     ),
     whatItIs: b(
       'Not a stone: tree resin that hardened over millions of years. Very soft (2 to 2.5 out of 10) and light enough to float in salty water.',
@@ -311,7 +311,7 @@ export const CRYSTALS: Stone[] = [
     wishes: ['calm', 'protection', 'work'],
     saidToHelp: b(
       'Sailors once carried it for a safe voyage. Today it is worn for calm, courage and saying what you mean; Thai lists add that it helps in talks and deals. Thai birthday-gem guides give it to people born on Friday, for love and loyalty.',
-      'สมัยก่อนชาวเรือพกไว้ให้เดินทางปลอดภัย ทุกวันนี้ใส่เพื่อให้ใจสงบ กล้า และสื่อสารได้ตรงใจ บทความไทยเพิ่มว่าช่วยเรื่องการเจรจาต่อรอง ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่ เสริมความรักและความซื่อสัตย์',
+      'สมัยก่อนชาวเรือพกไว้ให้เดินทางปลอดภัย ทุกวันนี้ใส่เพื่อให้ใจสงบ กล้า และสื่อสารได้ตรงใจ บทความไทยว่าช่วยเรื่องเจรจาต่อรองด้วย ตำราพลอยประจำวันเกิดให้คนเกิดวันศุกร์ใส่ เสริมความรักและความซื่อสัตย์',
     ),
     whatItIs: b('Pale blue beryl, the same mineral as emerald. Hard: 7.5 to 8 out of 10.', 'เบริลสีฟ้าอ่อน แร่ชนิดเดียวกับมรกต แข็ง 7.5 ถึง 8 จาก 10'),
     goesWith: [
@@ -372,7 +372,7 @@ export const CRYSTALS: Stone[] = [
     wishes: ['study', 'calm'],
     saidToHelp: b(
       'The study stone: kept on desks for clear thinking, focus and better decisions. Thai lucky-stone lists say it helps you learn and brings people together.',
-      'หินสายเรียน วางไว้บนโต๊ะช่วยให้คิดชัด มีสมาธิ และตัดสินใจได้ดีขึ้น บทความหินมงคลของไทยว่าช่วยเรื่องการเรียนรู้และความสามัคคี',
+      'หินที่นิยมใช้เรื่องเรียน วางไว้บนโต๊ะช่วยให้คิดชัด มีสมาธิ และตัดสินใจได้ดีขึ้น บทความหินมงคลของไทยว่าช่วยเรื่องการเรียนรู้และความสามัคคี',
     ),
     whatItIs: b(
       'A colourful mineral, often purple and green in bands. Soft (4 out of 10) and splits easily.',

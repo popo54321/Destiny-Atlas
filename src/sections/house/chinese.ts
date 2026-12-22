@@ -67,7 +67,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('Stairs that start right at the front door, going up or down, are thought to let luck run out.', 'บันไดที่เริ่มตรงหน้าประตูบ้าน ไม่ว่าขึ้นหรือลง เชื่อว่าทำให้โชคไหลออก'),
     belief: b(
       'Feng shui says stairs lined up with the front door let energy rush in and out instead of settling in the home. It is worst when the stairs are steep, narrow and straight in line with the door. A Hong Kong talk adds that the front door shouldn’t face stairs going down or a lift door.',
-      'ฮวงจุ้ยว่าบันไดที่ตรงกับประตูหน้าทำให้พลังพุ่งเข้าออก ไม่อยู่ในบ้าน ยิ่งบันไดชัน แคบ และตรงกับประตูพอดี ยิ่งแย่ ในงานบรรยายที่ฮ่องกงยังบอกว่าประตูหน้าไม่ควรหันตรงบันไดลงหรือประตูลิฟต์',
+      'ฮวงจุ้ยว่าบันไดที่ตรงกับประตูหน้าทำให้พลังพุ่งเข้าออก ไม่อยู่ในบ้าน ยิ่งบันไดชัน แคบ และตรงกับประตูพอดี ยิ่งไม่ดี งานบรรยายที่ฮ่องกงยังบอกว่าประตูหน้าไม่ควรหันตรงบันไดลงหรือประตูลิฟต์',
     ),
     doThis: [b('Put a screen, a cabinet or a rug between the door and the bottom step, and keep the stairs well lit.', 'วางฉากกั้น ตู้ หรือพรมคั่นระหว่างประตูกับขั้นบันไดแรก และเปิดไฟบันไดให้สว่าง')],
     avoid: [b('Choosing a home where the door opens straight onto stairs going down.', 'เลือกบ้านที่เปิดประตูแล้วเจอบันไดลงทันที')],
@@ -83,7 +83,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('“Open the door and see the stove, and money drains away.” The stove is the family’s store of wealth.', '"เปิดประตูเห็นเตา เงินทองรั่วไหล" เพราะเตาคือคลังเงินของบ้าน'),
     belief: b(
       'The book 《陽宅三要》 says 開門見灶，錢財多耗: “open the door and see the stove, and money drains away”. The stove stands for the family’s wealth, which shouldn’t be on show. Teachers don’t all agree: one Taiwanese teacher says the rule came from wood-fired stoves blowing heat out of the door and matters little with a gas or induction hob; a Hong Kong columnist still treats it as fully in force.',
-      'ตำรา 《陽宅三要》 ว่า 開門見灶，錢財多耗 คือ "เปิดประตูเห็นเตา เงินทองรั่วไหล" เตาเป็นตัวแทนเงินทองของครอบครัว จึงไม่ควรโชว์ให้คนนอกเห็น ซินแสก็เห็นไม่ตรงกัน ซินแสไต้หวันคนหนึ่งบอกว่าข้อนี้มาจากสมัยเตาฟืนที่ไอร้อนพัดออกทางประตู ถ้าใช้เตาแก๊สหรือเตาไฟฟ้าก็ไม่ค่อยมีผล แต่นักเขียนฮ่องกงยังถือเคร่งอยู่',
+      'ตำรา 《陽宅三要》 ว่า 開門見灶，錢財多耗 คือ "เปิดประตูเห็นเตา เงินทองรั่วไหล" เตาเป็นตัวแทนเงินทองของครอบครัว จึงไม่ควรให้คนนอกเห็น แต่ซินแสแต่ละคนก็ว่าไม่ตรงกัน ซินแสไต้หวันคนหนึ่งบอกว่าข้อนี้มาจากสมัยเตาฟืนที่ไอร้อนพัดออกทางประตู ถ้าใช้เตาแก๊สหรือเตาไฟฟ้าก็ไม่ค่อยมีผล แต่นักเขียนฮ่องกงยังถือเคร่งอยู่',
     ),
     doThis: [b('Shut the kitchen door, or hang a light-coloured curtain to waist height, or put a screen or tall island in the line of sight.', 'ปิดประตูครัว หรือแขวนม่านสีอ่อนยาวถึงเอว หรือวางฉากกั้นหรือเคาน์เตอร์สูงบังสายตา')],
     avoid: [b('A stove you can see from the front door or the living room.', 'เตาที่มองเห็นได้จากประตูหน้าบ้านหรือห้องนั่งเล่น')],
@@ -100,7 +100,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('Back the stove onto a solid wall, not a window, and keep it out of the middle of the house and from under a beam.', 'ให้เตาชิดผนังทึบ ไม่ใช่หน้าต่าง ไม่ตั้งกลางบ้าน และไม่อยู่ใต้คาน'),
     belief: b(
       'Feng shui wants the stove backed by a solid wall, like a person with a wall behind them. A window behind the hob lets the family’s wealth blow away. A stove in the middle of the kitchen or the house is said to “burn the heart of the home” (火燒中堂), and one under a beam is said to weigh on the cook. One teacher says the beam only matters if it is over the cook’s head.',
-      'ฮวงจุ้ยอยากให้หลังเตามีผนังทึบ เหมือนคนที่มีกำแพงพิงหลัง หน้าต่างหลังเตาทำให้เงินทองปลิวหายไป เตาที่ตั้งกลางครัวหรือกลางบ้านเรียกว่า 火燒中堂 คือไฟเผากลางบ้าน และเตาใต้คานเชื่อว่ากดทับคนทำอาหาร ซินแสคนหนึ่งบอกว่าคานจะมีผลก็ต่อเมื่ออยู่เหนือศีรษะคนทำอาหารพอดี',
+      'ฮวงจุ้ยว่าหลังเตาควรมีผนังทึบ เหมือนคนที่มีกำแพงพิงหลัง หน้าต่างหลังเตาทำให้เงินทองปลิวหายไป เตาที่ตั้งกลางครัวหรือกลางบ้านเรียกว่า 火燒中堂 คือไฟเผากลางบ้าน และเตาใต้คานเชื่อว่ากดทับคนทำอาหาร ซินแสคนหนึ่งบอกว่าคานจะมีผลก็ต่อเมื่ออยู่เหนือศีรษะคนทำอาหารพอดี',
     ),
     doThis: [b('Put the hob against a solid wall.', 'วางเตาชิดผนังทึบ')],
     avoid: [
@@ -136,7 +136,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('A solid headboard against a solid wall, where you can see the door from bed without lying in line with it.', 'หัวเตียงทึบชิดผนังทึบ นอนแล้วมองเห็นประตู แต่ไม่ได้นอนตรงแนวประตู'),
     belief: b(
       'Feng shui wants the bed to have “a mountain behind it” (靠山): a solid headboard against a solid wall, not floating in the room or under a window. The best spot is the “commanding position”: from bed you can see the door, diagonally, without lying in line with it, which is said to help you feel safe.',
-      'ฮวงจุ้ยอยากให้เตียงมี "ภูเขาพิงหลัง" (靠山) คือหัวเตียงทึบชิดผนังทึบ ไม่ลอยกลางห้องหรืออยู่ใต้หน้าต่าง ตำแหน่งที่ดีที่สุดคือนอนแล้วมองเห็นประตูได้ในแนวทแยง โดยไม่ได้นอนตรงแนวประตู เชื่อว่าทำให้รู้สึกปลอดภัย',
+      'ฮวงจุ้ยว่าเตียงควรมี "ภูเขาพิงหลัง" (靠山) คือหัวเตียงทึบชิดผนังทึบ ไม่ลอยกลางห้องหรืออยู่ใต้หน้าต่าง ตำแหน่งที่ดีที่สุดคือนอนแล้วมองเห็นประตูได้ในแนวทแยง โดยไม่ได้นอนตรงแนวประตู เชื่อว่าทำให้รู้สึกปลอดภัย',
     ),
     doThis: [
       b('Put the bed head against a solid wall. If you can’t, put a cabinet behind it.', 'วางหัวเตียงชิดผนังทึบ ถ้าทำไม่ได้ ให้วางตู้ไว้ด้านหลัง'),
@@ -146,7 +146,7 @@ export const CHINESE_TIPS: HouseTip[] = [
       b('A bed head under a window or against the toilet wall.', 'หัวเตียงใต้หน้าต่าง หรือชิดผนังห้องน้ำ'),
       b('A bed directly between the door and the window.', 'เตียงที่อยู่ระหว่างประตูกับหน้าต่างพอดี'),
     ],
-    sense: b('A window behind your head means draughts, noise and early sun, and a wall gives a place for a lamp and a bedside table.', 'หน้าต่างหลังหัวเตียงทำให้โดนลม เสียง และแดดเช้า ส่วนผนังให้ที่วางโคมไฟและโต๊ะข้างเตียง'),
+    sense: b('A window behind your head means draughts, noise and early sun, and a wall gives a place for a lamp and a bedside table.', 'หน้าต่างหลังหัวเตียงมีทั้งลม เสียง และแดดเช้ากวน ส่วนผนังมีที่ให้วางโคมไฟกับโต๊ะข้างเตียง'),
     goodDay: 'bed',
     sources: [SRC.bellaBedroom, SRC.hgBedroom, SRC.livingetcBed, SRC.epochBedroom, SRC.hkieTalk],
   },
@@ -159,10 +159,10 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('Lying with your feet straight towards the door is how the dead were laid out. Thai custom says the same.', 'นอนเอาเท้าชี้ไปทางประตูเป็นท่าวางศพ คติไทยก็ถือเหมือนกัน'),
     belief: b(
       'Chinese custom laid the dead with their feet towards the door, so the coffin could be carried out feet first. So a bed with the feet pointing straight out of the bedroom door, which some English books call the “coffin position”, is avoided. Taiwanese teachers count a toilet door, a balcony door or a window as a door too.',
-      'คนจีนสมัยก่อนวางศพให้เท้าชี้ไปทางประตู เพื่อหามโลงออกโดยเอาเท้าออกก่อน เตียงที่ปลายเท้าชี้ตรงออกประตูห้องนอนจึงไม่นิยม หนังสือฝรั่งบางเล่มเรียกว่า "ท่าโลงศพ" ซินแสไต้หวันนับประตูห้องน้ำ ประตูระเบียง และหน้าต่างเป็นประตูด้วย',
+      'คนจีนสมัยก่อนวางศพให้เท้าชี้ไปทางประตู เพื่อหามโลงออกโดยเอาเท้าออกก่อน เตียงที่ปลายเท้าชี้ตรงออกประตูห้องนอนจึงไม่นิยม หนังสือตะวันตกบางเล่มเรียกว่า "ท่าโลงศพ" ซินแสไต้หวันนับประตูห้องน้ำ ประตูระเบียง และหน้าต่างเป็นประตูด้วย',
     ),
     doThis: [b('Move the bed out of line with the door, or put a screen or a bench at its foot.', 'ขยับเตียงให้พ้นแนวประตู หรือวางฉากกั้นหรือม้านั่งไว้ปลายเตียง')],
-    avoid: [b('The bedroom door opening straight onto the head of the bed.', 'ประตูห้องนอนที่เปิดมาเจอหัวเตียงตรง ๆ')],
+    avoid: [b('The bedroom door opening straight onto the head of the bed.', 'ประตูห้องนอนที่เปิดมาเจอหัวเตียงตรงๆ')],
     sources: [SRC.bellaBedroom, SRC.livingetcBed, SRC.epochBedroom],
   },
   {
@@ -187,7 +187,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('A toilet at the centre of the home is one of feng shui’s biggest worries. Keep it away from the front door and the stove too.', 'ห้องน้ำกลางบ้านเป็นเรื่องใหญ่ในฮวงจุ้ย และไม่ควรอยู่ตรงประตูหน้าบ้านหรือเตาด้วย'),
     belief: b(
       'Feng shui reads a home as a grid of nine squares, and the middle one (中宮) is its heart. A Hong Kong talk calls a toilet there one of the worst faults a house can have, said to harm health and flush luck away. A toilet should also not face the front door, the stove, the kitchen door or the bed. Some teachers say modern flats rarely have this problem.',
-      'ฮวงจุ้ยแบ่งบ้านเป็นตาราง 9 ช่อง ช่องกลาง (中宮) คือหัวใจของบ้าน งานบรรยายที่ฮ่องกงบอกว่าห้องน้ำกลางบ้านเป็นข้อห้ามใหญ่ที่สุดข้อหนึ่ง เชื่อว่าทำร้ายสุขภาพ และทำให้โชคไหลทิ้งไปกับน้ำ ห้องน้ำยังไม่ควรหันตรงประตูหน้าบ้าน เตา ประตูครัว หรือเตียง ซินแสบางคนบอกว่าคอนโดสมัยใหม่ไม่ค่อยมีปัญหานี้',
+      'ฮวงจุ้ยแบ่งบ้านเป็นตาราง 9 ช่อง ช่องกลาง (中宮) คือหัวใจของบ้าน งานบรรยายที่ฮ่องกงบอกว่าห้องน้ำกลางบ้านเป็นข้อห้ามใหญ่ที่สุดข้อหนึ่ง เชื่อว่าไม่ดีกับสุขภาพ และทำให้โชคไหลทิ้งไปกับน้ำ ห้องน้ำยังไม่ควรหันตรงประตูหน้าบ้าน เตา ประตูครัว หรือเตียง ซินแสบางคนบอกว่าคอนโดสมัยใหม่ไม่ค่อยมีปัญหานี้',
     ),
     doThis: [b('If the toilet can’t move, keep it clean, dry and aired, with the door shut.', 'ถ้าย้ายห้องน้ำไม่ได้ ให้ดูแลให้สะอาด แห้ง อากาศถ่ายเท และปิดประตูไว้')],
     avoid: [b('A toilet door facing the front door, the stove or the bed.', 'ประตูห้องน้ำหันตรงประตูหน้าบ้าน เตา หรือเตียง')],
@@ -219,14 +219,14 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('From your birth year you belong to the East or West group, and do best in a house of the same group. Your own directions are shown at the top of this page.', 'ปีเกิดบอกว่าคุณอยู่กลุ่มตะวันออกหรือตะวันตก และอยู่บ้านกลุ่มเดียวกันจะดีที่สุด ทิศของคุณอยู่ด้านบนของหน้านี้'),
     belief: b(
       'The Eight Mansions method (八宅) gives each person four good directions and four bad ones from their birth year. People in the East group do best in East-group houses, and West in West. The front door should open towards one of your good directions, best of all your “growth” direction (生氣). The bedroom goes in a good part of the house and the kitchen, toilet and storeroom in a bad one. If the room can’t change, the old advice is to move the bed.',
-      'วิธีแปดทิศ (八宅) ให้แต่ละคนมีทิศดี 4 ทิศ และทิศร้าย 4 ทิศ ตามปีเกิด คนกลุ่มตะวันออกอยู่บ้านกลุ่มตะวันออกจะดี คนกลุ่มตะวันตกก็อยู่บ้านกลุ่มตะวันตก ประตูหน้าบ้านควรหันไปทางทิศดีของคุณ ดีที่สุดคือทิศ "เซิงชี่" (生氣) ห้องนอนควรอยู่ในส่วนที่ดีของบ้าน ส่วนห้องครัว ห้องน้ำ และห้องเก็บของไว้ในส่วนที่ร้าย ถ้าย้ายห้องไม่ได้ ตำราเก่าแนะนำให้ย้ายเตียงแทน',
+      'วิธีแปดทิศ (八宅) ให้แต่ละคนมีทิศดี 4 ทิศ และทิศที่ควรเลี่ยง 4 ทิศ ตามปีเกิด คนกลุ่มตะวันออกอยู่บ้านกลุ่มตะวันออกจะดี คนกลุ่มตะวันตกก็อยู่บ้านกลุ่มตะวันตก ประตูหน้าบ้านควรหันไปทางทิศดีของคุณ ดีที่สุดคือทิศ "เซิงชี่" (生氣) ห้องนอนควรอยู่ในส่วนที่ดีของบ้าน ส่วนห้องครัว ห้องน้ำ และห้องเก็บของไว้ในส่วนที่ไม่ค่อยดี ถ้าย้ายห้องไม่ได้ ตำราเก่าแนะนำให้ย้ายเตียงแทน',
     ),
     doThis: [
       b('Face the front door or your desk towards your best direction.', 'หันประตูหน้าบ้านหรือโต๊ะทำงานไปทางทิศที่ดีที่สุดของคุณ'),
       b('Sleep with your head towards your health direction (天醫).', 'นอนหันหัวไปทางทิศสุขภาพ (天醫)'),
       b('Put the toilet and storeroom in one of your less good directions.', 'วางห้องน้ำและห้องเก็บของไว้ในทิศที่ไม่ค่อยดีกับคุณ'),
     ],
-    avoid: [b('A bed or front door in your worst direction (絕命).', 'เตียงหรือประตูหน้าบ้านในทิศที่แย่ที่สุดของคุณ (絕命)')],
+    avoid: [b('A bed or front door in your worst direction (絕命).', 'เตียงหรือประตูหน้าบ้านในทิศที่คุณควรเลี่ยงที่สุด (絕命)')],
     sources: [SRC.ifengBazhai, SRC.epochEight, SRC.lovetoknowDirs, SRC.pictureHealer, SRC.cnyesRules],
   },
   {
@@ -238,7 +238,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('The balcony or largest window, for most modern flats. Some teachers use the building’s entrance or your own door, so check both.', 'คอนโดสมัยนี้มักนับด้านระเบียงหรือหน้าต่างบานใหญ่ที่สุด บางอาจารย์นับทางเข้าตึกหรือประตูห้อง จึงควรดูทั้งสองแบบ'),
     belief: b(
       'A house has its front where its door is. In a tower, the door opens on a corridor, so teachers disagree. One says the front is where light and air come in: the balcony or the big window. One says it is the entrance of the building, the same for every flat. One says it is your own door, where people come in. A Hong Kong guide goes by the living room. This app reads the balcony first and shows the building’s entrance beside it.',
-      'บ้านเดี่ยวนับด้านที่มีประตูเป็นหน้าบ้าน แต่ประตูคอนโดเปิดออกทางเดินในตึก อาจารย์จึงเห็นต่างกัน บางคนนับด้านที่แสงและลมเข้า คือระเบียงหรือหน้าต่างบานใหญ่ บางคนนับทางเข้าตึก ซึ่งเหมือนกันทุกห้อง บางคนนับประตูห้องเพราะเป็นทางที่คนเข้า ส่วนคู่มือจากฮ่องกงนับด้านห้องนั่งเล่น แอปนี้อ่านจากระเบียงก่อน แล้วแสดงทางเข้าตึกไว้ข้างกัน',
+      'บ้านเดี่ยวนับด้านที่มีประตูเป็นหน้าบ้าน แต่ประตูคอนโดเปิดออกทางเดินในตึก อาจารย์จึงเห็นต่างกัน บางคนนับด้านที่แสงและลมเข้า คือระเบียงหรือหน้าต่างบานใหญ่ บางคนนับทางเข้าตึก ซึ่งเหมือนกันทุกห้อง บางคนนับประตูห้องเพราะเป็นทางที่คนเข้า ส่วนคู่มือจากฮ่องกงนับด้านห้องนั่งเล่น แอปนี้ดูจากระเบียงก่อน แล้วบอกแบบที่นับทางเข้าตึกไว้ข้างกัน',
     ),
     doThis: [
       b('Measure from the balcony with the feng shui compass, and choose Condo or flat.', 'วัดจากระเบียงด้วยเข็มทิศฮวงจุ้ย แล้วเลือกคอนโด'),
@@ -254,12 +254,12 @@ export const CHINESE_TIPS: HouseTip[] = [
     tradition: 'chinese',
     topic: 'facing',
     terms: '玄空飛星 · 九運',
-    summary: b('Flying Stars reads a house from the way it faces and when it was built. Luck moves round every 20 years; the current period began in 2024.', 'ดาวเหินอ่านบ้านจากทิศที่หันและปีที่สร้าง โชคเวียนทุก 20 ปี รอบปัจจุบันเริ่มปี ค.ศ. 2024'),
+    summary: b('Flying Stars reads a house from the way it faces and when it was built. Luck moves round every 20 years; the current period began in 2024.', 'ดาวเหินดูบ้านจากทิศที่บ้านหันไปและปีที่สร้าง โชคเปลี่ยนทุก 20 ปี รอบปัจจุบันเริ่มปี ค.ศ. 2024'),
     belief: b(
       'Flying Stars (玄空飛星) holds that a building’s luck depends on the way it faces and the 20-year period it was built in. Each of 24 facing directions gives a different chart of the house’s nine parts. Period 9 runs from 2024 to 2043, so a house that was lucky in the last period can change. The app works this out in the Flying Stars art: open your house chart from the top of this page.',
-      'ดาวเหิน (玄空飛星) ถือว่าโชคของบ้านขึ้นกับทิศที่บ้านหันไปและรอบ 20 ปีที่สร้าง ทิศหน้าบ้าน 24 ทิศให้ผังบ้าน 9 ช่องต่างกัน ยุค 9 คือปี ค.ศ. 2024 ถึง 2043 บ้านที่เคยดีในยุคก่อนจึงอาจเปลี่ยนไป แอปนี้คำนวณให้ในศาสตร์ดาวเหิน กดเปิดผังบ้านของคุณได้ที่ด้านบนของหน้านี้',
+      'ดาวเหิน (玄空飛星) ถือว่าโชคของบ้านขึ้นกับทิศที่บ้านหันไปและรอบ 20 ปีที่สร้าง ทิศหน้าบ้านมี 24 ทิศ แต่ละทิศได้ผังบ้าน 9 ช่องไม่เหมือนกัน ยุค 9 คือปี ค.ศ. 2024 ถึง 2043 บ้านที่เคยดีในยุคก่อนจึงอาจเปลี่ยนไป แอปนี้คำนวณให้ในศาสตร์ดาวเหิน กดเปิดผังบ้านของคุณได้ที่ด้านบนของหน้านี้',
     ),
-    doThis: [b('Find which way the front of the house faces and the year it was built or last renovated, then add the house in the Flying Stars art.', 'หาว่าหน้าบ้านหันไปทางไหน และปีที่สร้างหรือรีโนเวทครั้งล่าสุด แล้วเพิ่มบ้านในศาสตร์ดาวเหิน')],
+    doThis: [b('Find which way the front of the house faces and the year it was built or last renovated, then add the house in the Flying Stars art.', 'หาว่าหน้าบ้านหันไปทางไหน และปีที่สร้างหรือรีโนเวตครั้งล่าสุด แล้วเพิ่มบ้านในศาสตร์ดาวเหิน')],
     avoid: [],
     sources: [SRC.wikibooksFlying, SRC.hkieTalk],
   },
@@ -272,7 +272,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('Square and regular is best. Each missing corner is tied to a family member, and a house wider at the front than the back is a “dustpan”.', 'บ้านเหลี่ยมเรียบดีที่สุด มุมที่แหว่งแต่ละมุมโยงกับคนในบ้านแต่ละคน และบ้านหน้ากว้างหลังแคบเรียกว่าบ้านทรงบุ้งกี๋'),
     belief: b(
       'Feng shui likes a home that is square and regular (方正) and dislikes odd angles. A missing corner (缺角) is said to hurt the family member linked to that direction: north-west the father, south-west the mother, east the eldest son, south-east the eldest daughter, north the middle son, south the middle daughter, north-east the youngest son, west the youngest daughter. A house wider at the front than at the back is a “dustpan house” (畚箕厝): money is said to slide out of it.',
-      'ฮวงจุ้ยชอบบ้านที่เหลี่ยมเรียบ (方正) ไม่ชอบมุมแปลก ๆ มุมที่แหว่ง (缺角) เชื่อว่าส่งผลต่อคนในบ้านที่ผูกกับทิศนั้น ตะวันตกเฉียงเหนือคือพ่อ ตะวันตกเฉียงใต้คือแม่ ตะวันออกคือลูกชายคนโต ตะวันออกเฉียงใต้คือลูกสาวคนโต เหนือคือลูกชายคนกลาง ใต้คือลูกสาวคนกลาง ตะวันออกเฉียงเหนือคือลูกชายคนเล็ก ตะวันตกคือลูกสาวคนเล็ก บ้านที่ด้านหน้ากว้างกว่าด้านหลังเรียกว่าบ้านทรงบุ้งกี๋ (畚箕厝) เชื่อว่าเงินไหลออก',
+      'ฮวงจุ้ยชอบบ้านที่เหลี่ยมเรียบ (方正) ไม่ชอบมุมแปลกๆ มุมที่แหว่ง (缺角) เชื่อว่าส่งผลต่อคนในบ้านที่ผูกกับทิศนั้น ตะวันตกเฉียงเหนือคือพ่อ ตะวันตกเฉียงใต้คือแม่ ตะวันออกคือลูกชายคนโต ตะวันออกเฉียงใต้คือลูกสาวคนโต เหนือคือลูกชายคนกลาง ใต้คือลูกสาวคนกลาง ตะวันออกเฉียงเหนือคือลูกชายคนเล็ก ตะวันตกคือลูกสาวคนเล็ก บ้านที่ด้านหน้ากว้างกว่าด้านหลังเรียกว่าบ้านทรงบุ้งกี๋ (畚箕厝) เชื่อว่าเงินไหลออก',
     ),
     doThis: [b('When choosing a home, prefer a regular shape.', 'เวลาเลือกบ้าน เลือกรูปทรงเหลี่ยมเรียบ')],
     avoid: [b('A built-in cupboard in the gap doesn’t count as filling the corner, a Hong Kong columnist says.', 'นักเขียนฮ่องกงบอกว่าการทำตู้บิลต์อินอุดมุมที่แหว่งไม่ช่วยแก้')],
@@ -288,7 +288,7 @@ export const CHINESE_TIPS: HouseTip[] = [
     summary: b('A building corner aimed at your door or window, or a wall corner aimed at your bed or seat, is like a blade.', 'มุมตึกที่ชี้มาที่ประตูหรือหน้าต่าง หรือมุมผนังที่ชี้มาที่เตียงหรือที่นั่ง เหมือนมีดจ่อ'),
     belief: b(
       'Feng shui calls a sharp corner aimed at you a 尖角煞, or in English books a “poison arrow”: the corner of the next building aimed at your door or window, or a wall corner cutting towards your bed. Teachers say it is like having a blade pointed at you for a long time.',
-      'ฮวงจุ้ยเรียกมุมแหลมที่ชี้เข้าหาว่า 尖角煞 หนังสือฝรั่งเรียกว่า "ลูกศรพิษ" เช่น มุมตึกข้าง ๆ ที่ชี้มาที่ประตูหรือหน้าต่าง หรือมุมผนังที่ชี้มาที่เตียง ซินแสว่าเหมือนมีมีดจ่ออยู่ตลอดเวลา',
+      'ฮวงจุ้ยเรียกมุมแหลมที่ชี้เข้าหาว่า 尖角煞 หนังสือตะวันตกเรียกว่า "ลูกศรพิษ" เช่น มุมตึกข้างๆ ที่ชี้มาที่ประตูหรือหน้าต่าง หรือมุมผนังที่ชี้มาที่เตียง ซินแสว่าเหมือนมีมีดจ่ออยู่ตลอดเวลา',
     ),
     doThis: [b('Block the view with curtains, plants or a cabinet, and choose rounded furniture.', 'บังด้วยม่าน ต้นไม้ หรือตู้ และเลือกเฟอร์นิเจอร์ขอบมน')],
     avoid: [b('Knives left out on the worktop, pointing into the room.', 'วางมีดทิ้งไว้บนเคาน์เตอร์ ปลายชี้ออกมา')],

@@ -37,8 +37,8 @@ export function NatalGrid({ chart, sectors, year, month, selected, onPick }: { c
             <span className="fs-base" title={pick(W, lang).baseStar}>{chart.base[p]}</span>
             {(year || month) && (
               <span className="fs-visit">
-                {year && <span title={pick(W, lang).yearStar}>{th ? 'ป' : 'Y'}{year[p]}</span>}
-                {month && <span title={pick(W, lang).monthStar}>{th ? 'ด' : 'M'}{month[p]}</span>}
+                {year && <span title={pick(W, lang).yearStar}>{th ? 'ปี ' : 'Y'}{year[p]}</span>}
+                {month && <span title={pick(W, lang).monthStar}>{th ? 'เดือน ' : 'M'}{month[p]}</span>}
               </span>
             )}
           </button>

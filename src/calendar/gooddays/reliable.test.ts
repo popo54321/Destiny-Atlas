@@ -204,7 +204,7 @@ describe('Thai: when the books disagree, the bad side first', () => {
     expect(banned(r)).toBe(true)
     expect(r.warnings.join()).toContain('both lucky and unlucky')
     expect(r.reasons.join()).not.toContain('luckiest weekday')
-    expect(day('thai', '2027-01-11', 'business', null, { lang: 'th' }).warnings.join()).toContain('วันนี้ตำราให้ทั้งดีและร้าย ถือข้างร้ายไว้ก่อน งดงานมงคล')
+    expect(day('thai', '2027-01-11', 'business', null, { lang: 'th' }).warnings.join()).toContain('วันนี้ตำราว่ามีทั้งดีและไม่ดี งดงานมงคล')
     const d = thaiMonth(2027, 1)[10]
     expect(d.rules.kala).toEqual(['thongchai', 'lokawinat'])
     expect(dayScore({ ...d, rules: { ...d.rules, good: [], bad: [], bans: [] } })).toBe(-3)

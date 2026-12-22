@@ -38,7 +38,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
     ],
     goodDays: [
       { purpose: 'cleaning', from: -20, days: 18, why: b('A good day for the big clean before New Year', 'วันดีทำความสะอาดบ้านครั้งใหญ่ก่อนตรุษจีน') },
-      { purpose: 'haircut', from: -20, days: 18, why: b('A good day for a haircut before New Year (many avoid cutting hair in the first lunar month)', 'วันดีตัดผมก่อนตรุษจีน (หลายคนไม่ตัดผมในเดือนอ้าย)') },
+      { purpose: 'haircut', from: -20, days: 18, why: b('A good day for a haircut before New Year (many avoid cutting hair in the first lunar month)', 'วันดีตัดผมก่อนตรุษจีน (หลายคนไม่ตัดผมในเดือน 1 จีน)') },
       { purpose: 'business', from: 3, days: 20, why: b('A good day to open the shop again after the holiday', 'วันดีเปิดร้านหลังหยุดตรุษจีน') },
     ],
     sources: [SRC.newYear, SRC.trut],
@@ -60,10 +60,10 @@ export const CHINESE_FESTIVALS: Festival[] = [
     id: 'qingming',
     names: { en: 'Qingming, tomb-sweeping day', th: 'เช็งเม้ง', local: [zh('清明節')] },
     culture: 'chinese',
-    when: b('The day of the Qingming solar term, 4 or 5 April. Families in Thailand go on a day near it, often in the ten days before.', 'วันเริ่มช่วงชิงหมิง (清明) หนึ่งใน 24 ช่วงฤดูของปฏิทินจีน คือ 4 หรือ 5 เมษายน ครอบครัวในไทยมักไปวันใกล้ ๆ กัน ส่วนใหญ่ในช่วง 10 วันก่อน'),
+    when: b('The day of the Qingming solar term, 4 or 5 April. Families in Thailand go on a day near it, often in the ten days before.', 'วันเริ่มช่วงชิงหมิง (清明) หนึ่งใน 24 ช่วงฤดูของปฏิทินจีน คือ 4 หรือ 5 เมษายน ครอบครัวในไทยมักไปวันใกล้ๆ กัน ส่วนใหญ่ในช่วง 10 วันก่อน'),
     whatFor: b(
       'The day to visit the graves of parents and ancestors. Families clean the grave, repaint the writing, make offerings and eat together there, as a way of looking after the dead.',
-      'วันไปไหว้ฮวงซุ้ยพ่อแม่และบรรพบุรุษ ครอบครัวช่วยกันทำความสะอาดหลุมศพ ทาสีตัวหนังสือใหม่ เซ่นไหว้ และกินข้าวด้วยกันที่นั่น เป็นการดูแลผู้ล่วงลับ',
+      'วันไปไหว้ฮวงซุ้ยพ่อแม่และบรรพบุรุษ ครอบครัวช่วยกันทำความสะอาด ทาสีตัวหนังสือใหม่ เซ่นไหว้ และกินข้าวด้วยกันที่นั่น เป็นการดูแลผู้ล่วงลับ',
     ),
     offerings: [SAM_SAE, FRUIT, INCENSE, PAPER, b('Five-coloured paper strips laid on the grave mound, to show it has been looked after.', 'กระดาษห้าสี วางบนเนินฮวงซุ้ย บอกว่ามีลูกหลานมาดูแลแล้ว')],
     whatToDo: [
@@ -81,7 +81,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
     when: b('The fifth day of the fifth Chinese lunar month, in May or June.', 'ขึ้น 5 ค่ำ เดือน 5 ตามปฏิทินจีน ตรงกับพฤษภาคมหรือมิถุนายน'),
     whatFor: b(
       'It remembers Qu Yuan, a poet and official who drowned himself in a river; people threw rice into the water so the fish would leave his body alone. Families eat sticky rice dumplings wrapped in bamboo leaves, and dragon boats race in China.',
-      'ระลึกถึงชวีหยวน กวีและขุนนางที่กระโดดน้ำตาย ชาวบ้านโยนข้าวลงแม่น้ำให้ปลากินแทนร่างของเขา ครอบครัวกินบ๊ะจ่าง ข้าวเหนียวห่อใบไผ่ และในจีนมีการแข่งเรือมังกร',
+      'ระลึกถึงคุกง้วน (ชวีหยวน) กวีและขุนนางผู้ภักดีที่สละชีวิตในแม่น้ำ ชาวบ้านโยนข้าวลงแม่น้ำเพื่อไม่ให้ปลามากินร่างของท่าน ครอบครัวกินบ๊ะจ่าง ข้าวเหนียวห่อใบไผ่ และในจีนมีการแข่งเรือมังกร',
     ),
     offerings: [b('Rice dumplings (บ๊ะจ่าง, 粽子), offered to the household gods and ancestors.', 'บ๊ะจ่าง (粽子) ไหว้เจ้าที่และบรรพบุรุษ'), FRUIT, INCENSE],
     whatToDo: [b('Offer dumplings at home in the morning, then share them.', 'ไหว้บ๊ะจ่างที่บ้านตอนเช้า แล้วแบ่งกันกิน'), b('Hang mugwort or calamus at the door to keep illness away, as the old custom says.', 'แขวนใบโกฐจุฬาลัมพาหรือว่านน้ำที่ประตู กันโรคภัยตามธรรมเนียมเดิม')],
@@ -129,7 +129,7 @@ export const CHINESE_FESTIVALS: Festival[] = [
     when: b('The first nine days of the ninth Chinese lunar month, in September or October. Most shrines begin on the evening before the first day.', '9 วันแรกของเดือน 9 ตามปฏิทินจีน ตรงกับกันยายนหรือตุลาคม ศาลเจ้าส่วนใหญ่เริ่มตั้งแต่เย็นวันก่อน'),
     whatFor: b(
       'Nine days of eating no meat and keeping body and mind clean, in honour of the Nine Emperor Gods. People believe it brings merit, health and good luck. Phuket and Trang hold the best-known processions.',
-      'กินเจ 9 วัน ไม่กินเนื้อสัตว์ และรักษาทั้งกายใจให้สะอาด เพื่อบูชาเจ้าพ่อกิ้วอ๋องไต่เต่ เชื่อว่าได้บุญ สุขภาพดี และโชคดี งานที่ภูเก็ตและตรังมีขบวนแห่ที่ดังที่สุด',
+      'กินเจ 9 วัน ไม่กินเนื้อสัตว์ และรักษาทั้งกายใจให้สะอาด เพื่อบูชาเทพเจ้ากิ๋วอ๋องไต่เต่ (เทพเจ้า 9 พระองค์) เชื่อว่าได้บุญ สุขภาพดี และโชคดี งานที่ภูเก็ตและตรังมีขบวนแห่ที่ดังที่สุด',
     ),
     offerings: [b('Vegetarian food, fruit, tea and flowers at the shrine.', 'อาหารเจ ผลไม้ น้ำชา และดอกไม้ ไหว้ที่โรงเจ'), INCENSE],
     whatToDo: [
@@ -155,14 +155,14 @@ export const CHINESE_FESTIVALS: Festival[] = [
   },
   {
     id: 'kitchen-god',
-    names: { en: 'Seeing off the Kitchen God', th: 'ส่งเจ้าเตาไฟ', local: [zh('送灶')] },
+    names: { en: 'Seeing off the Kitchen God', th: 'ส่งเจ้าขึ้นสวรรค์ (ไหว้เจ้าเตาไฟ)', local: [zh('送灶')] },
     culture: 'chinese',
     when: b('The 24th day of the 12th Chinese lunar month in the south of China and in Thailand (the 23rd in the north), about a week before New Year.', 'วันที่ 24 เดือน 12 ตามปฏิทินจีน (ทางเหนือของจีนใช้วันที่ 23) ราวหนึ่งสัปดาห์ก่อนตรุษจีน'),
     whatFor: b(
       'The Kitchen God goes up to heaven to report on the family’s year to the Jade Emperor. Families give him sweets so that he says sweet things, then clean the house while he is away.',
       'เจ้าเตาไฟขึ้นสวรรค์ไปรายงานเรื่องของครอบครัวตลอดปีต่อเง็กเซียนฮ่องเต้ ครอบครัวไหว้ขนมหวานให้ท่านพูดแต่เรื่องดี แล้วทำความสะอาดบ้านระหว่างที่ท่านไม่อยู่',
     ),
-    offerings: [b('Sticky sweets: malt candy, sesame sweets and sugar cane.', 'ขนมหวานเหนียว ๆ ตังเม ขนมงา และอ้อย'), FRUIT, INCENSE, PAPER],
+    offerings: [b('Sticky sweets: malt candy, sesame sweets and sugar cane.', 'ขนมหวานเหนียวๆ ตังเม ขนมงา และอ้อย'), FRUIT, INCENSE, PAPER],
     whatToDo: [b('Pray at the stove or kitchen and see the god off.', 'ไหว้ที่เตาหรือในครัว ส่งเจ้าเตาไฟขึ้นสวรรค์'), b('Start the big New Year clean.', 'เริ่มทำความสะอาดบ้านครั้งใหญ่รับตรุษจีน')],
     goodDays: [{ purpose: 'cleaning', from: 0, days: 6, why: b('A good day for the big clean while the Kitchen God is away', 'วันดีทำความสะอาดบ้านช่วงที่เจ้าเตาไฟขึ้นสวรรค์') }],
     sources: [SRC.kitchenGod],

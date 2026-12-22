@@ -16,7 +16,7 @@ export default function PurposeNote({ purpose, lang, arts }: { purpose: Purpose;
         {purpose.note && <>{purpose.note.th} </>}
         {terms.length > 0 && (
           <>
-            ปฏิทินจีนดูว่าวันนั้นขึ้นว่าเหมาะกับ{thaiList(terms.map((t) => activityWord(t, lang)))}หรือไม่ <span className="gd-term-inline">{terms.join(' ')}</span>{' '}
+            ปฏิทินจีนดูว่าวันนั้นระบุว่าเหมาะกับ{thaiList(terms.map((t) => activityWord(t, lang)))}หรือไม่ <span className="gd-term-inline">{terms.join(' ')}</span>{' '}
           </>
         )}
         {base && <>ศาสตร์ที่ไม่มีหลักของตัวเองสำหรับเรื่องนี้ จะใช้หลักของเรื่อง “{base.th}”</>}

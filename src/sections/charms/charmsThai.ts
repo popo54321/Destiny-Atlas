@@ -168,7 +168,7 @@ export const THAI_CHARMS: readonly Charm[] = [
     kept: 'both',
     temple: true,
     goodDay: 'consecrate',
-    what: b('The god of eclipses holding the sun or the moon in his mouth, often carved from a one-eyed coconut shell.', 'เทพเจ้าแห่งคราส รูปอมพระอาทิตย์หรือพระจันทร์ นิยมแกะจากกะลาตาเดียว'),
+    what: b('The god of eclipses holding the sun or the moon in his mouth, often carved from a one-eyed coconut shell.', 'เทพเจ้าแห่งคราส เป็นรูปกำลังอมพระอาทิตย์หรือพระจันทร์ นิยมแกะจากกะลาตาเดียว'),
     meaning: b('People believe he can bring good or trouble, so they ask him to ease a hard spell and turn it to luck.', 'เชื่อกันว่าให้ได้ทั้งคุณและโทษ คนที่เจอช่วงติดขัดจึงบูชาให้เรื่องหนักเป็นเบาและมีโชค'),
     place: [b('Worn as a pendant, or on a shelf at home.', 'สวมคอ หรือตั้งบนหิ้งที่บ้าน')],
     firstUse: [b('Many go to Wat Sisa Thong in Nakhon Pathom, busiest on Wednesdays and Sundays, with eight black offerings.', 'หลายคนไปไหว้ที่วัดศีรษะทอง จ.นครปฐม วันพุธกับวันอาทิตย์คนเยอะที่สุด นิยมถวายของดำ 8 อย่าง')],

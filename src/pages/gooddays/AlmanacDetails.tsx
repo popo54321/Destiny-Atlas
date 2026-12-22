@@ -25,10 +25,10 @@ export default function AlmanacDetails({ al, iso, lang }: { al: NonNullable<ArtD
         </p>
         <p>เสาวัน {dayPillar(iso)}</p>
         <p>
-          เจ้าวัน {al.officer} {OFFICER_TH[al.officer] ?? ''} · {al.yellowPath ? 'วันทางเหลือง' : 'วันทางดำ'} เทพประจำวัน {al.god} · ดาวฤกษ์ {al.mansion} ({al.mansionLucky ? 'ดี' : 'ไม่ดี'}) · ชง {al.clashDesc} · ทิศอัปมงคล (煞) {al.shaDirection}
+          เจ้าวัน {al.officer} {OFFICER_TH[al.officer] ?? ''} · {al.yellowPath ? 'วันดี (ทางเหลือง 黃道)' : 'วันไม่ค่อยดี (ทางดำ 黑道)'} · เทพประจำวัน {al.god} · ดาวฤกษ์ {al.mansion} ({al.mansionLucky ? 'ดี' : 'ไม่ดี'}) · ชง {al.clashDesc} · ทิศที่ควรเลี่ยง (煞) {al.shaDirection}
         </p>
         <p>
-          เทพมงคลอยู่ทิศ{directionWord(al.directions.joy, lang)} · เทพโชคลาภอยู่ทิศ{directionWord(al.directions.wealth, lang)} · ผู้อุปถัมภ์อยู่ทิศ{directionWord(al.directions.nobleman, lang)}
+          เทพมงคลอยู่ทิศ{directionWord(al.directions.joy, lang)} · เทพโชคลาภอยู่ทิศ{directionWord(al.directions.wealth, lang)} · เทพที่คอยช่วยอยู่ทิศ{directionWord(al.directions.nobleman, lang)}
         </p>
         <p>
           ดาวมงคล: {al.goodSpirits.join(' ')} · ดาวร้าย: {al.badSpirits.join(' ')}

@@ -19,16 +19,16 @@ describe('tone words', () => {
   })
 
   it('keeps the pages whose words differ apart', () => {
-    expect(YEAR_TONE_WORD.hard.th).toBe('หนัก')
+    expect(YEAR_TONE_WORD.hard.th).toBe('ต้องระวัง')
     expect(MATCH_TONE_WORD.hard.th).toBe('ยาก')
     expect(GOOD_DAYS_IN_GROUP.bazi.th).toBe('ปฏิทินจีนและดวงจีน')
-    expect(TODAY_IN_GROUP.bazi.th).toBe('ปฏิทินและดวงจีน')
+    expect(TODAY_IN_GROUP.bazi.th).toBe('ปฏิทินจีนและดวงจีน')
     expect(GOOD_DAYS_IN_GROUP.bazi.en).toBe(TODAY_IN_GROUP.bazi.en)
   })
 
   it('gives one language of a table', () => {
     expect(wordsIn(MATCH_TONE_WORD, 'en')).toEqual({ good: 'Good', mixed: 'Mixed', hard: 'Hard' })
-    expect(wordsIn(YEAR_TONE_WORD, 'th')).toEqual({ good: 'ดี', mixed: 'กลาง ๆ', hard: 'หนัก', neutral: 'ไม่ให้คะแนน' })
+    expect(wordsIn(YEAR_TONE_WORD, 'th')).toEqual({ good: 'ดี', mixed: 'กลางๆ', hard: 'ต้องระวัง', neutral: 'ไม่ได้บอกว่าดีหรือร้าย' })
     expect(wordsIn({ a: { en: 'A' } }, 'th')).toEqual({ a: 'A' })
   })
 })

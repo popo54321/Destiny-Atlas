@@ -28,10 +28,10 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     askFor: ['children', 'work', 'money'],
     why: b(
       'Finished in 1801 and paid for by Deubai Patil, a woman with no children, so that other women might have them. People also come before they start a new job or business.',
-      'สร้างเสร็จปี ค.ศ. 1801 ผู้ออกเงินคือดิวไบ ปาติล หญิงที่ไม่มีลูก และหวังให้คนอื่นได้มีลูก คนมาไหว้ก่อนเริ่มงานใหม่หรือเปิดกิจการด้วย',
+      'สร้างเสร็จเมื่อ พ.ศ. 2344 ผู้ออกเงินคือดิวไบ ปาติล หญิงที่ไม่มีลูก และหวังให้คนอื่นได้มีลูก คนมาไหว้ก่อนเริ่มงานใหม่หรือเปิดกิจการด้วย',
     ),
     howToPray: [
-      b('Join the queue for darshan, which means seeing the god and being seen by him.', 'เข้าแถวรอทรรศนะ คือการเข้าไปเฝ้าองค์เทพต่อหน้า'),
+      b('Join the queue for darshan, which means seeing the god and being seen by him.', 'เข้าแถวรอดาร์ชัน คือเข้าไปเฝ้าองค์เทพต่อหน้า'),
       b('Hand your flowers and sweets to the priest, put your hands together and make your wish.', 'ส่งดอกไม้และขนมให้พราหมณ์ พนมมือ แล้วขอพร'),
       b('The priest gives part of the food back as a blessing. Eat it or take it home.', 'พราหมณ์จะคืนขนมบางส่วนให้เป็นของมงคล กินตรงนั้นหรือนำกลับบ้านก็ได้'),
     ],
@@ -82,7 +82,7 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     ),
     howToPray: [
       b('Buy a flower set in the lane and join the queue.', 'ซื้อชุดดอกไม้ตามทางเข้าแล้วต่อแถว'),
-      b('Give the flowers to the priest, look at the three goddesses and make your wish.', 'ส่งดอกไม้ให้พราหมณ์ มองพระแม่ทั้งสามองค์ แล้วขอพร'),
+      b('Give the flowers to the priest, look at the three goddesses and make your wish.', 'ส่งดอกไม้ให้พราหมณ์ ไหว้พระแม่ทั้งสามองค์ แล้วขอพร'),
     ],
     offerings: [b('Flowers and sweets.', 'ดอกไม้และขนมหวาน')],
     etiquette: [DRESS, RIGHT_HAND],
@@ -98,14 +98,14 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     kind: 'hindu-shrine',
     country: 'india',
     region: b('Shirdi, Maharashtra', 'เมืองชีร์ดี รัฐมหาราษฏระ'),
-    deity: b('Sai Baba of Shirdi, a holy man who lived here until 1918 and taught Hindus and Muslims alike. His tomb is inside.', 'ไสบาบาแห่งชีร์ดี นักบุญที่อยู่เมืองนี้จนถึงปี ค.ศ. 1918 สอนทั้งชาวฮินดูและมุสลิม ข้างในมีที่ฝังร่างของท่าน'),
+    deity: b('Sai Baba of Shirdi, a holy man who lived here until 1918 and taught Hindus and Muslims alike. His tomb is inside.', 'ไสบาบาแห่งชีร์ดี นักบุญที่อยู่เมืองนี้จนถึง พ.ศ. 2461 สอนทั้งชาวฮินดูและมุสลิม ข้างในมีที่ฝังร่างของท่าน'),
     askFor: ['health', 'protection'],
     why: b(
       'Sai Baba gave visitors ash from his fire, and people believed it healed and protected them. The ash is called udi.',
       'ตอนมีชีวิตอยู่ ไสบาบาให้เถ้าจากกองไฟแก่คนที่มาหา เรียกว่าอูดี คนเชื่อว่าช่วยให้หายป่วยและคุ้มครอง',
     ),
     howToPray: [
-      b('Join the queue for darshan, pass the marble statue and the tomb, and pray silently.', 'เข้าแถวทรรศนะ เดินผ่านรูปหินอ่อนและที่ฝังร่าง แล้วอธิษฐานในใจ'),
+      b('Join the queue for darshan, pass the marble statue and the tomb, and pray silently.', 'เข้าแถวรอเข้าเฝ้า (ดาร์ชัน) เดินผ่านรูปหินอ่อนและที่ฝังร่าง แล้วอธิษฐานในใจ'),
     ],
     offerings: [b('Flowers and sweets.', 'ดอกไม้และขนมหวาน')],
     etiquette: [DRESS, b('Expect to wait one to two hours, and longer on holidays. There is a procession every Thursday.', 'เผื่อเวลารอหนึ่งถึงสองชั่วโมง วันหยุดนานกว่านั้น ทุกวันพฤหัสบดีมีขบวนแห่')],
@@ -305,7 +305,7 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     howToPray: [b('Walk quietly through the temple to the birth spot, then bow.', 'เดินอย่างสงบเข้าไปถึงจุดประสูติ แล้วกราบ'), b('Sit and chant or meditate under the trees by the pool outside.', 'ออกมานั่งสวดมนต์หรือนั่งสมาธิใต้ต้นไม้ริมสระด้านนอก')],
     offerings: [b('Flowers. Follow the signs on candles and incense.', 'ดอกไม้ ส่วนธูปเทียนทำตามป้าย')],
     etiquette: [b('Wear modest clothes, and take off your shoes at the gate to the temple grounds.', 'แต่งกายสุภาพ และถอดรองเท้าก่อนเข้าเขตวิหาร')],
-    fee: b('1,000 Nepali rupees a day for most visitors from abroad, in cash or online (rate on the Lumbini trust’s page in December 2026).', 'ชาวต่างชาติรวมคนไทยเสียวันละ 1,000 รูปีเนปาล จ่ายเงินสดหรือซื้อทางเว็บไซต์ (ราคาบนเว็บไซต์ของลุมพินีเมื่อเดือนธันวาคม 2569)'),
+    fee: b('1,000 Nepali rupees a day for most visitors from abroad, in cash or online (rate on the Lumbini trust’s page in December 2026).', 'คนไทยและชาวต่างชาติอื่นเสียวันละ 1,000 รูปีเนปาล จ่ายเงินสดหรือซื้อทางเว็บไซต์ (ราคาบนเว็บไซต์ของลุมพินีเมื่อเดือนธันวาคม 2569)'),
     getThere: b('About half an hour by car from Bhairahawa airport (Gautam Buddha International).', 'ห่างจากสนามบินไภรวา (โคตมพุทธ) ขับรถราวครึ่งชั่วโมง'),
     dont: [b('No food or drink inside. Leave them at the entrance.', 'ไม่นำอาหารและเครื่องดื่มเข้าไป ฝากไว้ที่ทางเข้า')],
     sources: [S.lumbini, S.lumbiniGuide],
@@ -396,7 +396,7 @@ export const SOUTH_ASIA_PLACES: Place[] = [
     kind: 'hindu-shrine',
     country: 'sri-lanka',
     region: b('Kataragama, Uva Province', 'เมืองกตรคาม จังหวัดอูวา'),
-    deity: b('Kataragama Deviyo, known to Hindus as Murugan or Skanda, son of Shiva', 'เทพกตรคาม ที่ชาวฮินดูเรียกว่าพระขันธกุมาร (พระมุรุกัน) โอรสของพระศิวะ'),
+    deity: b('Kataragama Deviyo, known to Hindus as Murugan or Skanda, son of Shiva', 'เทพกตรคาม ที่ชาวฮินดูเรียกว่าพระขันทกุมาร (พระมุรุกัน) โอรสของพระศิวะ'),
     askFor: ['protection', 'health', 'safety'],
     why: b(
       'Buddhists, Hindus and Muslims all come here. People make a vow when they are ill or in trouble, and new car owners make this their first trip.',

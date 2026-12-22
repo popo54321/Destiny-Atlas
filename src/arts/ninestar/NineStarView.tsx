@@ -5,6 +5,7 @@ import CopyText from '../../systems/CopyText.tsx'
 import Board from './Board.tsx'
 import { CYCLE_JA, PALACE_JA, STARS, type DirectionInfo, type NineStarChart, monthPeriod, nextCycleYear, nineStarChart, nineYearCycle, boardsAt, yearPeriod } from './ninestar.ts'
 import { nineStarReading, nineStarText } from './reading.ts'
+import { yearIn } from '../../i18n/dates.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { NINESTAR_WORDS } from './words.ts'
 import { PLAIN_NS_VIEW, plainWhy } from './plainView.ts'
@@ -123,7 +124,7 @@ export function NineYearStrip({ chart, solarYear }: { chart: NineStarChart; sola
       <ol className="ns-strip">
         {years.map((y, i) => (
           <li key={y.solarYear} className={`ns-year ${y.kind}${y.now ? ' now' : ''}`} title={`${w.periodPlain[y.palace].short} · ${PALACE_JA[y.palace]} ${CYCLE_JA[y.palace]}`}>
-            <span className="ns-year-n">{y.solarYear}</span>
+            <span className="ns-year-n">{yearIn(y.solarYear, lang)}</span>
             <b>{v.kind[y.kind]}</b>
             <span className="ns-sr">{v.step(i + 1)}</span>
           </li>

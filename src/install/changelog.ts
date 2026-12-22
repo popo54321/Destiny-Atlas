@@ -12,6 +12,25 @@ export const CHANGELOG: ChangeEntry[] = [
   {
     date: '2026-12-22',
     en: {
+      title: 'All the Thai rewritten',
+      notes: [
+        'Every page in Thai now reads the way people speak, with no stiff or translated lines, and the same word for the same thing on every page.',
+        'Years in Thai are Buddhist-era years on every page, in calendars and readings alike.',
+        'In both languages, the note on alcohol on holy days now says where it can still be sold.',
+      ],
+    },
+    th: {
+      title: 'เขียนภาษาไทยใหม่ทั้งแอป',
+      notes: [
+        'ทุกหน้าอ่านง่ายขึ้น เขียนแบบที่คนพูดกันจริง เรื่องเดียวกันเรียกคำเดียวกันทุกหน้า',
+        'ปีในภาษาไทยเป็น พ.ศ. ทุกหน้า ทั้งปฏิทินและคำทำนาย',
+        'เรื่องห้ามขายเหล้าในวันพระใหญ่ บอกเพิ่มแล้วว่าที่ไหนยังขายได้',
+      ],
+    },
+  },
+  {
+    date: '2026-12-22',
+    en: {
       title: 'Lucky numbers on their own',
       notes: ['Checking and finding lucky names has been taken out. The page is now Lucky numbers, for phone numbers, car plates, house numbers and bank accounts. A Thai name you saved is still in the numerology reading.'],
     },

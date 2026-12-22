@@ -18,7 +18,7 @@ import { placeOf } from './places.ts'
 /** Every tab, in TAB_ORDER, then the tabs it doesn't list, section by section. */
 const IDS = ['home', 'today', 'read', 'year', 'match', 'gooddays', 'calendar', 'charms', 'pray', 'dreams', 'signs', 'house', 'learn', 'people', 'export', 'settings', 'reminders', 'wallpaper', 'more', 'festivals', 'names', 'compass', 'chong', 'birthday', 'chants', 'vows']
 const BAR_EN = ['Today', 'Me', 'Calendar', 'Together', 'More']
-const BAR_TH = ['วันนี้', 'ดวงฉัน', 'ปฏิทิน', 'สมพงษ์', 'เพิ่มเติม']
+const BAR_TH = ['วันนี้', 'ดวงของฉัน', 'ปฏิทิน', 'ดวงคู่', 'เพิ่มเติม']
 /** Which bar button each address marks (none for the home page). */
 const PLACE_OF: Record<string, string | undefined> = {
   home: undefined,
@@ -167,11 +167,11 @@ describe('the shell', () => {
   })
   it('gives Thai names to the tabs at the top', () => {
     show('gooddays', 'th')
-    expect(sub().map((b) => b.textContent)).toEqual(['ปฏิทิน', 'หาวันดีสำหรับ…'])
+    expect(sub().map((b) => b.textContent)).toEqual(['ปฏิทิน', 'หาฤกษ์'])
     act(() => root!.unmount())
     box.remove()
     show('year', 'th')
-    expect(sub().map((b) => b.textContent)).toEqual(['อ่านดวง', 'ปีข้างหน้า'])
+    expect(sub().map((b) => b.textContent)).toEqual(['ดูดวง', 'ดวง 12 เดือน'])
   })
   it('moves the address when a place or a tab at the top is chosen, one history entry each', () => {
     show('')

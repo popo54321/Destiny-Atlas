@@ -2,11 +2,11 @@
 import type { ReadingViewWords } from './viewWords.types.ts'
 
 export const TH: ReadingViewWords = {
-  howToShow: 'รูปแบบการแสดงคำทำนาย',
-  plainEnglish: 'ภาษาง่าย',
-  fullDetail: 'ละเอียดเต็ม',
+  howToShow: 'อ่านแบบไหน',
+  plainEnglish: 'แบบอ่านง่าย',
+  fullDetail: 'แบบละเอียด',
   yourReading: 'คำทำนายของคุณ',
-  everydayWordsFirstTap: 'ภาษาง่ายมาก่อน แตะ “ดูรายละเอียด” ใต้หัวข้อไหนก็ได้ เพื่ออ่านคำทำนายแบบดั้งเดิมฉบับเต็ม',
+  everydayWordsFirstTap: 'อยากอ่านแบบตำรา กด “ดูรายละเอียด” ใต้หัวข้อนั้น',
   showTheDetail: 'ดูรายละเอียด',
-  thisReadingIsGenerated: 'คำทำนายนี้สร้างขึ้นในเบราว์เซอร์ของคุณจากหลักในตำราโบราณ ใช้เพื่อทบทวนตัวเอง ไม่ใช่การบอกชะตาที่ตายตัว',
+  thisReadingIsGenerated: 'คำทำนายนี้คิดในเครื่องของคุณตามหลักในตำราเก่า เป็นความเชื่อส่วนบุคคล โปรดใช้วิจารณญาณ',
 }

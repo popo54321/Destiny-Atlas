@@ -29,12 +29,21 @@ export interface HourOptions {
 
 const range = ([lo, hi]: [number, number], to: string) => (lo === hi ? `${lo}` : `${lo} ${to} ${hi}`)
 
+/** The same count in Thai, saying only what someone voted for: "2 จาก 8 ศาสตร์ว่าดี อีก 3 ศาสตร์ว่าไม่ดี". */
+const tallyTh = (t: Tally, n: number): string => {
+  const good = range(t.good, 'ถึง')
+  const poor = range(t.poor, 'ถึง')
+  if (!t.good[1] && !t.poor[1]) return 'กลางๆ'
+  if (!t.good[1]) return `${poor} จาก ${n} ศาสตร์ว่าไม่ดี`
+  return `${good} จาก ${n} ศาสตร์ว่าดี${t.poor[1] ? ` อีก ${poor} ศาสตร์ว่าไม่ดี` : ''}`
+}
+
 /** A stretch's count in words: "2 of 8 arts good, 3 poor". */
 export const tallyLabel = (t: Tally, n: number, lang: Lang = 'en'): string =>
   tr(
     {
       en: `${range(t.good, 'to')} of ${n} arts good, ${range(t.poor, 'to')} poor`,
-      th: `ดี ${range(t.good, 'ถึง')} จาก ${n} ศาสตร์ ไม่ดี ${range(t.poor, 'ถึง')}`,
+      th: tallyTh(t, n),
     },
     lang,
   )

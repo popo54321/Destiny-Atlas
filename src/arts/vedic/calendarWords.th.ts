@@ -2,16 +2,16 @@
 import type { VedicCalendarWords } from './calendarWords.types.ts'
 
 export const TH: VedicCalendarWords = {
-  hinduCalendarPanchang: 'ปฏิทินฮินดู पञ्चाङ्ग · ปัญจางค์',
-  year: 'ปี (ค.ศ.)',
+  hinduCalendarPanchang: 'ปฏิทินอินเดีย पञ्चाङ्ग · ปัญจางค์',
+  year: 'ปี',
   month: 'เดือน',
   place: 'สถานที่',
   bangkok: 'กรุงเทพฯ',
-  yearRange: 'ปฏิทินนี้ใช้ได้ตั้งแต่ปี 1800 ถึง 2200 และใช้ไม่ได้ในเขตขั้วโลก',
+  yearRange: 'ปฏิทินนี้ใช้ได้ตั้งแต่ปี พ.ศ. 2343 ถึง 2743 และใช้ไม่ได้ในเขตขั้วโลก',
   today: 'วันนี้',
   generallyGoodForNew: 'โดยรวมเหมาะกับการเริ่มเรื่องใหม่',
-  avoidNewStartsEmpty: 'ไม่ควรเริ่มเรื่องใหม่ (ดิถีว่าง วันดับ ภัทรา หรือโยคร้าย)',
+  avoidNewStartsEmpty: 'ไม่ควรเริ่มเรื่องใหม่',
   ekadashi: 'เอกาทศี',
   fastingDayAndOther: 'วันถือศีลอดและวันศักดิ์สิทธิ์อื่นๆ',
-  moon8thChandrashtama: 'จันทร์ภพ 8 (จันทราษฏมะ)',
+  moon8thChandrashtama: 'วันที่ควรใจเย็น (จันทราษฏมะ)',
 }

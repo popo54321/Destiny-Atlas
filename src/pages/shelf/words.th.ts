@@ -10,7 +10,7 @@ export const TH: ShelfWords = {
   back: 'กลับไปที่รายการ',
   sources: 'ที่มาของข้อมูล',
   count: (n) => `ตอนนี้มี ${n} รายการ`,
-  cowAlt: 'เจ้าวัวรอให้หน้านี้มีข้อมูล',
+  cowAlt: 'น้องวัวรอให้หน้านี้มีข้อมูล',
   filterTitle: 'เลือกสิ่งที่จะแสดง',
   didYouMean: (words) => `หมายถึง “${words}” หรือเปล่า`,
   notFound: (query) => `ยังไม่มีเรื่อง “${query}”`,

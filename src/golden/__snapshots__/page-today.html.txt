@@ -1240,7 +1240,7 @@
 </span>
 <span class="gd-seg fair" style="left:20.694444444444443%;width:6.597222222222222%" title="04:58–06:33 Fair: A moving period: good for travel; so-so for other things.">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 Poor: A period of illness: avoid new starts and medical treatment.">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 Poor: A period of illness: avoid new starts, and treatment that can wait.">
 </span>
 <span class="gd-seg poor" style="left:33.19444444444444%;width:5.902777777777778%" title="07:58–09:23 Poor: A period of unease: avoid new starts, though dealings with government can go ahead.">
 </span>
@@ -1256,7 +1256,7 @@
 </span>
 <span class="gd-seg poor" style="left:62.638888888888886%;width:5.902777777777778%" title="15:02–16:27 Poor: A bad period every Hindu almanac marks: don’t start anything important now.">
 </span>
-<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 Poor: A period of illness: avoid new starts and medical treatment.">
+<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 Poor: A period of illness: avoid new starts, and treatment that can wait.">
 </span>
 <span class="gd-seg poor" style="left:74.44444444444444%;width:6.597222222222222%" title="17:52–19:27 Poor: A period of loss: avoid new starts and spending.">
 </span>
@@ -1313,7 +1313,7 @@
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:58</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">A period of illness: avoid new starts and medical treatment.</span>
+<span class="gd-slot-label">A period of illness: avoid new starts, and treatment that can wait.</span>
 <span class="today-term">Rog choghadiya (illness)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->illness: avoided for new work</span>
 </li>
@@ -1370,7 +1370,7 @@
 <li class="poor">
 <span class="gd-slot-time">16:27<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">A period of illness: avoid new starts and medical treatment.</span>
+<span class="gd-slot-label">A period of illness: avoid new starts, and treatment that can wait.</span>
 <span class="today-term">Rog choghadiya (illness)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->illness: avoided for new work</span>
 </li>
@@ -1911,8 +1911,8 @@
 <b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ Po</span>
 </p>
 <div class="today-adjust-row">
-<span class="small">ทำอะไร: เรื่องสำคัญทั่วไป</span>
-<button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">ปรับ</button>
+<span class="small">ดูวันสำหรับ: เรื่องสำคัญ</span>
+<button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
 <div class="today-now card grade-excellent">
 <div class="today-day">
@@ -1921,7 +1921,7 @@
 </p>
 </div>
 </div>
-<p class="today-advice">วันนี้ดีมากสำหรับ “เรื่องสำคัญทั่วไป” ถ้ามีเรื่องสำคัญ ทำวันนี้ได้เลย</p>
+<p class="today-advice">วันนี้ดีมากสำหรับเรื่องสำคัญ มีธุระสำคัญก็ทำวันนี้ได้เลย</p>
 <div class="today-right-now">
 <span class="today-label">ตอนนี้</span> <span class="gd-slot-rate good">ดี</span> <span class="small">11:00<!-- -->–<!-- -->15:59<!-- -->: 3 to 6 of 8 arts good, 1 to 3 poor</span>
 <span class="small today-use">ช่วงนี้เหมาะจะลงมือ</span>
@@ -2051,9 +2051,9 @@
 </li>
 </ul>
 </section>
-<h4>ทุกศาสตร์รวมกันตลอดวัน</h4>
+<h4>ทุกศาสตร์รวมกันทั้งวัน</h4>
 <div class="gd-slots">
-<p class="small muted">แต่ละช่วงนับศาสตร์ที่ให้ดี แล้วหักศาสตร์ที่ให้ไม่ดีออก</p>
+<p class="small muted">แต่ละช่วงเอาจำนวนศาสตร์ที่ว่าดี ลบด้วยจำนวนที่ว่าไม่ดี</p>
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair split" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 พอใช้: 2 of 8 arts good, 2 poor">
 </span>
@@ -2182,7 +2182,7 @@
 <h3>ตอนนี้ในแต่ละศาสตร์</h3>
 <ul class="today-arts">
 <li>
-<span class="today-art-name">ปฏิทินและดวงจีน</span>
+<span class="today-art-name">ปฏิทินจีนและดวงจีน</span>
 <span class="gd-slot-rate fair">พอใช้</span>
 <span class="small">
 <b>ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้</b>
@@ -2193,7 +2193,7 @@
 <span class="today-art-name">ไทย</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="small">
-<b>ยามจันทร์: เหมาะกับการขอร้องอย่างนุ่มนวล ความรัก และครอบครัว</b>
+<b>ยามจันทร์: เหมาะกับการขอความช่วยเหลือ ความรัก และครอบครัว</b>
 <span class="today-term">ยามกลางวัน Day watch 5 (จันทร์ Moon)</span>
 </span>
 </li>
@@ -2201,7 +2201,7 @@
 <span class="today-art-name">ตะวันตก</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="small">
-<b>ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</b>
+<b>ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</b>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 </span>
 </li>
@@ -2209,7 +2209,7 @@
 <span class="today-art-name">ญี่ปุ่น</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="small">
-<b>ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</b>
+<b>ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</b>
 <span class="today-term">午の刻 (Horse hour)</span>
 </span>
 </li>
@@ -2224,7 +2224,7 @@
 <li>
 <span class="today-art-name">เลขศาสตร์</span>
 <span class="grade fair">พอใช้</span>
-<span class="small muted">ทั้งวัน ศาสตร์นี้ไม่ได้แบ่งเป็นชั่วโมง</span>
+<span class="small muted">ทั้งวัน ศาสตร์นี้ไม่แยกเป็นชั่วโมง</span>
 </li>
 <li>
 <span class="today-art-name">ฮวงจุ้ย</span>
@@ -2238,30 +2238,30 @@
 <span class="today-art-name">จื่อเวย</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="small">
-<b>ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</b>
+<b>ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</b>
 <span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
 </span>
 </li>
 <li>
-<span class="today-art-name">ฮินดู</span>
+<span class="today-art-name">อินเดีย</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="small">
-<b>ช่วงชนะราวเที่ยงวันท้องถิ่น เริ่มได้แทบทุกเรื่อง</b>
+<b>ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง</b>
 <span class="today-term">Abhijit muhurta</span>
 </span>
 </li>
 </ul>
-<p class="small muted">เลขศาสตร์ ดูทั้งวันอย่างเดียว จึงไม่ได้อยู่ในแถบรายชั่วโมง</p>
-<h3>แต่ละศาสตร์ตลอดวัน</h3>
-<p class="small muted">แถบสีให้คะแนนชั่วโมงของแต่ละศาสตร์สำหรับเรื่อง “เรื่องสำคัญทั่วไป” แตะ “ปรับ” ด้านบนเพื่อดูคะแนนสำหรับเรื่องอื่น แต่ละช่วงเวลาบอกไว้ว่าเหมาะกับอะไร และทำไมได้คะแนนเท่านั้น</p>
+<p class="small muted">เลขศาสตร์ ดูทั้งวันอย่างเดียว จึงไม่อยู่ในแถบนี้</p>
+<h3>แต่ละศาสตร์ทั้งวัน</h3>
+<p class="small muted">แถบสีบอกว่าแต่ละช่วงดีแค่ไหนสำหรับ “เรื่องสำคัญ” อยากดูเรื่องอื่น กด “เปลี่ยนตัวเลือก” ด้านบน</p>
 <div class="gd-culture">
 <h4 class="gd-culture-name">เอเชียตะวันออก<!-- --> <span class="today-term">中 · 한 · 日</span>
 </h4>
 <div class="gd-art">
 <div class="gd-art-head">
-<b>ปฏิทินและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade fair">พอใช้</span>
+<b>ปฏิทินจีนและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->21:00–23:00, 23:00–24:00, 19:00–21:00<span class="today-term">癸亥 hour: Yellow Path hour (天德), Water hour helps you · 甲子 hour: Yellow Path hour (金匮), Water hour helps you · 壬戌 hour: Yellow Path hour (金匮)</span>
 </div>
 <div class="gd-slots">
@@ -2276,7 +2276,7 @@
 </span>
 <span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ไม่ดี: ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน">
+<span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ไม่ดี: ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน">
 </span>
 <span class="gd-seg fair" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
@@ -2339,7 +2339,7 @@
 <li class="poor">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน</span>
+<span class="gd-slot-label">ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน</span>
 <span class="today-term">丁巳 Snake hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Black Path hour, 勾陈 Hooked Array; clashes the day (日破); almanac: nothing suitable; Fire is weak for you</span>
 </li>
@@ -2401,36 +2401,36 @@
 <div class="gd-art-head">
 <b>ญี่ปุ่น</b> <span class="today-term">六曜 九星</span> <span class="grade excellent">ดีมาก</span>
 </div>
-<div class="small">วันนี้ดีมากสำหรับ “เรื่องสำคัญทั่วไป”</div>
+<div class="small">วันนี้ดีมากสำหรับเรื่องสำคัญ</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->any time of day<span class="today-term">大安 is good all day</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg good" style="left:0%;width:4.166666666666666%" title="00:00–01:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:0%;width:4.166666666666666%" title="00:00–01:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -2444,42 +2444,42 @@
 <li class="good">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">子の刻 (Rat hour), from 23:00 the night before</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">丑の刻 (Ox hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">寅の刻 (Tiger hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">卯の刻 (Rabbit hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">辰の刻 (Dragon hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">巳の刻 (Snake hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
@@ -2487,49 +2487,49 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">午の刻 (Horse hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">未の刻 (Goat hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">申の刻 (Monkey hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">酉の刻 (Rooster hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">戌の刻 (Dog hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">亥の刻 (Pig hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">23:00<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">子の刻 (Rat hour), on to 01:00</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
@@ -2541,20 +2541,20 @@
 <div class="gd-art-head">
 <b>เกาหลี</b> <span class="today-term">택일</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg poor" style="left:0%;width:5.555555555555555%" title="00:00–01:20 ไม่ดี: ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง">
 </span>
 <span class="gd-seg poor" style="left:5.555555555555555%;width:8.333333333333332%" title="01:20–03:20 ไม่ดี: ยามนี้ชงกับวันเกิดของคุณ คนอื่นอาจใช้ได้ แต่ถ้าเป็นเรื่องสำคัญของคุณ เลื่อนไปยามอื่นก่อน">
 </span>
-<span class="gd-seg poor" style="left:13.88888888888889%;width:8.333333333333332%" title="03:20–05:20 ไม่ดี: ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่">
+<span class="gd-seg poor" style="left:13.88888888888889%;width:8.333333333333332%" title="03:20–05:20 ไม่ดี: ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่">
 </span>
 <span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 พอใช้: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
 <span class="gd-seg fair" style="left:30.555555555555557%;width:8.333333333333332%" title="07:20–09:20 พอใช้: ดีกับคนทั่วไป แต่ไม่ค่อยดีกับคุณ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg poor" style="left:38.88888888888889%;width:8.333333333333332%" title="09:20–11:20 ไม่ดี: ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน">
+<span class="gd-seg poor" style="left:38.88888888888889%;width:8.333333333333332%" title="09:20–11:20 ไม่ดี: ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน">
 </span>
 <span class="gd-seg good" style="left:47.22222222222222%;width:8.333333333333332%" title="11:20–13:20 ดี: ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง">
 </span>
@@ -2596,7 +2596,7 @@
 <li class="poor">
 <span class="gd-slot-time">03:20<!-- -->–<!-- -->05:20</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่</span>
+<span class="gd-slot-label">ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่</span>
 <span class="today-term">인시 甲寅時 (Tiger hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->흑도시 천뢰 天牢 (Heavenly Prison)</span>
 </li>
@@ -2617,7 +2617,7 @@
 <li class="poor">
 <span class="gd-slot-time">09:20<!-- -->–<!-- -->11:20</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน</span>
+<span class="gd-slot-label">ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน</span>
 <span class="today-term">사시 丁巳時 (Snake hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->흑도시 구진 勾陳 (Hooked Array); 귀인시 (nobleman hour of the day stem); clashes the day 亥 (일파)</span>
 </li>
@@ -2679,34 +2679,34 @@
 <div class="gd-art-head">
 <b>ฮวงจุ้ย</b> <span class="today-term">玄空飛星</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 พอใช้: ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ">
 </span>
-<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่">
+<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่">
 </span>
 <span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 ดี: ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก">
 </span>
-<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า">
+<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น">
 </span>
 <span class="gd-seg fair" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 พอใช้: ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง">
 </span>
-<span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ไม่ดี: ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน">
+<span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ไม่ดี: ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน">
 </span>
 <span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ">
 </span>
-<span class="gd-seg poor" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ไม่ดี: ดาว 5 ห้าเหลือง ดาวร้ายที่สุด: อย่าเริ่มอะไรเลย">
+<span class="gd-seg poor" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ไม่ดี: ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่">
 </span>
-<span class="gd-seg fair" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 พอใช้: ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักแบบนุ่มนวล">
+<span class="gd-seg fair" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 พอใช้: ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป">
 </span>
 <span class="gd-seg fair" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 พอใช้: ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ">
 </span>
-<span class="gd-seg fair" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 พอใช้: ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่">
+<span class="gd-seg fair" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 พอใช้: ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่">
 </span>
 <span class="gd-seg good" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 ดี: ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก">
 </span>
-<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า">
+<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -2727,7 +2727,7 @@
 <li class="fair">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่</span>
+<span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่</span>
 <span class="today-term">丑 Ox hour, star 2 二黑</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->二黑 sickness star</span>
 </li>
@@ -2741,7 +2741,7 @@
 <li class="good">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า</span>
+<span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น</span>
 <span class="today-term">卯 Rabbit hour, star 9 九紫</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
@@ -2755,7 +2755,7 @@
 <li class="poor">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน</span>
+<span class="gd-slot-label">ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน</span>
 <span class="today-term">巳 Snake hour, star 7 七赤</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->七赤 robbery star; hour breaker, clashes the day 亥</span>
 </li>
@@ -2770,14 +2770,14 @@
 <li class="poor">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดาว 5 ห้าเหลือง ดาวร้ายที่สุด: อย่าเริ่มอะไรเลย</span>
+<span class="gd-slot-label">ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่</span>
 <span class="today-term">未 Goat hour, star 5 五黃</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->五黃 the Five Yellow</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักแบบนุ่มนวล</span>
+<span class="gd-slot-label">ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป</span>
 <span class="today-term">申 Monkey hour, star 4 四綠</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->四綠 gentle scholar star</span>
 </li>
@@ -2791,7 +2791,7 @@
 <li class="fair">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่</span>
+<span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่</span>
 <span class="today-term">戌 Dog hour, star 2 二黑</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->二黑 sickness star</span>
 </li>
@@ -2805,7 +2805,7 @@
 <li class="good">
 <span class="gd-slot-time">23:00<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า</span>
+<span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น</span>
 <span class="today-term">子 Rat hour, star 9 九紫 (late 子, the next day&#x27;s)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
@@ -2817,36 +2817,36 @@
 <div class="gd-art-head">
 <b>จื่อเวย</b> <span class="today-term">紫微</span> <span class="grade good">ดี</span>
 </div>
-<div class="small">วันนี้ดีสำหรับ “เรื่องสำคัญทั่วไป”</div>
+<div class="small">วันนี้ดีสำหรับเรื่องสำคัญ</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->03:00–05:00<span class="today-term">甲寅 hour: 廉貞 化祿</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 พอใช้: ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg poor" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
+<span class="gd-seg poor" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 ไม่ดี: ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้">
 </span>
-<span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
+<span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ">
 </span>
-<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 พอใช้: ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg poor" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
+<span class="gd-seg poor" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ไม่ดี: ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้">
 </span>
-<span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 พอใช้: ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
+<span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ">
 </span>
-<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 พอใช้: ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 พอใช้: ยามนี้อาจช่วยเรื่องนี้หรือติดขัดบ้าง แต่แค่นิดหน่อย ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 พอใช้: ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
+<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ไม่ดี: ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้">
 </span>
-<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
+<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ">
 </span>
-<span class="gd-seg poor" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
+<span class="gd-seg poor" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 ไม่ดี: ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้">
 </span>
-<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
+<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -2860,42 +2860,42 @@
 <li class="fair">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้</span>
 <span class="today-term">壬子 Rat hour in your 福德 Wellbeing (early 子)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="gd-slot-label">ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>
 <span class="today-term">癸丑 Ox hour in your 田宅 Property · 化忌</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->貪狼 化忌 on your 遷移</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>
 <span class="today-term">甲寅 Tiger hour in your 官祿 Career</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->廉貞 化祿</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้</span>
 <span class="today-term">乙卯 Rabbit hour in your 交友 Friends</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="gd-slot-label">ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>
 <span class="today-term">丙辰 Dragon hour in your 遷移 Travel · 化忌</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->廉貞 化忌 on your 遷移</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้</span>
 <span class="today-term">丁巳 Snake hour in your 疾厄 Health</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
@@ -2903,49 +2903,49 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>
 <span class="today-term">戊午 Horse hour in your 財帛 Wealth</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->貪狼 化祿</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ยามนี้อาจช่วยเรื่องนี้หรือติดขัดบ้าง แต่แค่นิดหน่อย ทำธุระประจำวันได้</span>
 <span class="today-term">己未 Goat hour in your 子女 Children</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->貪狼 化權</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้</span>
 <span class="today-term">庚申 Monkey hour in your 夫妻 Spouse</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="gd-slot-label">ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>
 <span class="today-term">辛酉 Rooster hour in your 兄弟 Siblings · 化忌</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->文昌 化忌 presses from 遷移</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>
 <span class="today-term">壬戌 Dog hour in your 命宮 Life</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->hour palace 命宮</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="gd-slot-label">ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>
 <span class="today-term">癸亥 Pig hour in your 父母 Parents · 化忌</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->貪狼 化忌 on your 遷移</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">23:00<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>
 <span class="today-term">甲子 Rat hour in your 田宅 Property (late 子, the next day&#x27;s first hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->廉貞 化祿</span>
 </li>
@@ -2961,40 +2961,40 @@
 <div class="gd-art-head">
 <b>ไทย</b> <span class="today-term">ฤกษ์</span> <span class="grade good">ดี</span>
 </div>
-<div class="small">วันนี้ดีสำหรับ “เรื่องสำคัญทั่วไป”</div>
+<div class="small">วันนี้ดีสำหรับเรื่องสำคัญ</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->06:00–07:30<span class="today-term">day watch 1, ruled by อังคาร Mars: your ศรี planet, เทวีฤกษ์</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg fair" style="left:0%;width:6.25%" title="00:00–01:30 พอใช้: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา">
+<span class="gd-seg fair" style="left:0%;width:6.25%" title="00:00–01:30 พอใช้: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา">
 </span>
 <span class="gd-seg fair" style="left:6.25%;width:6.25%" title="01:30–03:00 พอใช้: ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง">
 </span>
 <span class="gd-seg good" style="left:12.5%;width:6.25%" title="03:00–04:30 ดี: ยามพฤหัสบดี: เหมาะกับการเรียน ทำพิธี และขอพรครูบาอาจารย์หรือผู้ใหญ่">
 </span>
-<span class="gd-seg good" style="left:18.75%;width:6.25%" title="04:30–06:00 ดี: ยามจันทร์: เหมาะกับการขอร้องอย่างนุ่มนวล ความรัก และครอบครัว">
+<span class="gd-seg good" style="left:18.75%;width:6.25%" title="04:30–06:00 ดี: ยามจันทร์: เหมาะกับการขอความช่วยเหลือ ความรัก และครอบครัว">
 </span>
-<span class="gd-seg good" style="left:25%;width:6.25%" title="06:00–07:30 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก">
+<span class="gd-seg good" style="left:25%;width:6.25%" title="06:00–07:30 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน">
 </span>
 <span class="gd-seg good" style="left:31.25%;width:6.25%" title="07:30–09:00 ดี: ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง">
 </span>
 <span class="gd-seg good" style="left:37.5%;width:6.25%" title="09:00–10:30 ดี: ยามศุกร์: เหมาะกับความรัก ศิลปะ ความงาม เรื่องเงิน และซื้อของดี">
 </span>
-<span class="gd-seg good" style="left:43.75%;width:6.25%" title="10:30–12:00 ดี: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา">
+<span class="gd-seg good" style="left:43.75%;width:6.25%" title="10:30–12:00 ดี: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา">
 </span>
-<span class="gd-seg good" style="left:50%;width:6.25%" title="12:00–13:30 ดี: ยามจันทร์: เหมาะกับการขอร้องอย่างนุ่มนวล ความรัก และครอบครัว">
+<span class="gd-seg good" style="left:50%;width:6.25%" title="12:00–13:30 ดี: ยามจันทร์: เหมาะกับการขอความช่วยเหลือ ความรัก และครอบครัว">
 </span>
 <span class="gd-seg good" style="left:56.25%;width:6.25%" title="13:30–15:00 ดี: ยามเสาร์: เหมาะกับงานหนักที่ต้องอดทนและงานปิดท้าย ไม่เหมาะกับงานฉลอง">
 </span>
 <span class="gd-seg good" style="left:62.5%;width:6.25%" title="15:00–16:30 ดี: ยามพฤหัสบดี: เหมาะกับการเรียน ทำพิธี และขอพรครูบาอาจารย์หรือผู้ใหญ่">
 </span>
-<span class="gd-seg good" style="left:68.75%;width:6.25%" title="16:30–18:00 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก">
+<span class="gd-seg good" style="left:68.75%;width:6.25%" title="16:30–18:00 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน">
 </span>
-<span class="gd-seg good" style="left:75%;width:6.25%" title="18:00–19:30 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก">
+<span class="gd-seg good" style="left:75%;width:6.25%" title="18:00–19:30 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน">
 </span>
 <span class="gd-seg good" style="left:81.25%;width:6.25%" title="19:30–21:00 ดี: ยามเสาร์: เหมาะกับงานหนักที่ต้องอดทนและงานปิดท้าย ไม่เหมาะกับงานฉลอง">
 </span>
-<span class="gd-seg good" style="left:87.5%;width:6.25%" title="21:00–22:30 ดี: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา">
+<span class="gd-seg good" style="left:87.5%;width:6.25%" title="21:00–22:30 ดี: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา">
 </span>
 <span class="gd-seg good" style="left:93.75%;width:6.25%" title="22:30–24:00 ดี: ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง">
 </span>
@@ -3010,7 +3010,7 @@
 <li class="fair">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:30</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา</span>
+<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา</span>
 <span class="today-term">ยามกลางคืน Night watch 5 (พุธ Mercury), Monday&#x27;s night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->เทศาตรีฤกษ์</span>
 </li>
@@ -3031,14 +3031,14 @@
 <li class="good">
 <span class="gd-slot-time">04:30<!-- -->–<!-- -->06:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามจันทร์: เหมาะกับการขอร้องอย่างนุ่มนวล ความรัก และครอบครัว</span>
+<span class="gd-slot-label">ยามจันทร์: เหมาะกับการขอความช่วยเหลือ ความรัก และครอบครัว</span>
 <span class="today-term">ยามกลางคืน Night watch 8 (จันทร์ Moon), Monday&#x27;s night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->your เดช planet, เทศาตรีฤกษ์</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">06:00<!-- -->–<!-- -->07:30</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก</span>
+<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน</span>
 <span class="today-term">ยามกลางวัน Day watch 1 (อังคาร Mars)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->your ศรี planet, เทวีฤกษ์</span>
 </li>
@@ -3059,7 +3059,7 @@
 <li class="good">
 <span class="gd-slot-time">10:30<!-- -->–<!-- -->12:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา</span>
+<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา</span>
 <span class="today-term">ยามกลางวัน Day watch 4 (พุธ Mercury)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->เทวีฤกษ์</span>
 </li>
@@ -3067,7 +3067,7 @@
 <span class="gd-slot-time">12:00<!-- -->–<!-- -->13:30</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ยามจันทร์: เหมาะกับการขอร้องอย่างนุ่มนวล ความรัก และครอบครัว</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ยามจันทร์: เหมาะกับการขอความช่วยเหลือ ความรัก และครอบครัว</span>
 <span class="today-term">ยามกลางวัน Day watch 5 (จันทร์ Moon)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->your เดช planet, เทวีฤกษ์</span>
 </li>
@@ -3088,14 +3088,14 @@
 <li class="good">
 <span class="gd-slot-time">16:30<!-- -->–<!-- -->18:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก</span>
+<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน</span>
 <span class="today-term">ยามกลางวัน Day watch 8 (อังคาร Mars)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->your ศรี planet, เทวีฤกษ์</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">18:00<!-- -->–<!-- -->19:30</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก</span>
+<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน</span>
 <span class="today-term">ยามกลางคืน Night watch 1 (อังคาร Mars)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->your ศรี planet, เทวีฤกษ์</span>
 </li>
@@ -3109,7 +3109,7 @@
 <li class="good">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->22:30</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา</span>
+<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา</span>
 <span class="today-term">ยามกลางคืน Night watch 3 (พุธ Mercury)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->เทวีฤกษ์</span>
 </li>
@@ -3126,48 +3126,48 @@
 </div>
 <div class="gd-art">
 <div class="gd-art-head">
-<b>ฮินดู</b> <span class="today-term">मुहूर्त</span> <span class="grade good">ดี</span>
+<b>อินเดีย</b> <span class="today-term">मुहूर्त</span> <span class="grade good">ดี</span>
 </div>
-<div class="small">วันนี้ดีสำหรับ “เรื่องสำคัญทั่วไป”</div>
+<div class="small">วันนี้ดีสำหรับเรื่องสำคัญ</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->10:48–12:12<span class="today-term">clear of Rahu Kalam 15:02–16:27</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg good" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ดี: ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
+<span class="gd-seg good" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ดี: ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
 </span>
 <span class="gd-seg poor" style="left:0.8333333333333334%;width:6.597222222222222%" title="00:12–01:47 ไม่ดี: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
 </span>
-<span class="gd-seg good" style="left:7.430555555555555%;width:6.666666666666667%" title="01:47–03:23 ดี: ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มงานดี">
+<span class="gd-seg good" style="left:7.430555555555555%;width:6.666666666666667%" title="01:47–03:23 ดี: ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ">
 </span>
 <span class="gd-seg good" style="left:14.097222222222221%;width:6.597222222222222%" title="03:23–04:58 ดี: ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง">
 </span>
 <span class="gd-seg fair" style="left:20.694444444444443%;width:6.597222222222222%" title="04:58–06:33 พอใช้: ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 ไม่ดี: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่และเลี่ยงการรักษาตัว">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 ไม่ดี: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้">
 </span>
 <span class="gd-seg poor" style="left:33.19444444444444%;width:5.902777777777778%" title="07:58–09:23 ไม่ดี: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:5.902777777777778%" title="09:23–10:48 ไม่ดี: ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+<span class="gd-seg poor" style="left:39.09722222222222%;width:5.902777777777778%" title="09:23–10:48 ไม่ดี: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
-<span class="gd-seg good" style="left:45%;width:4.305555555555555%" title="10:48–11:50 ดี: ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
+<span class="gd-seg good" style="left:45%;width:4.305555555555555%" title="10:48–11:50 ดี: ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
 </span>
-<span class="gd-seg good" style="left:49.30555555555556%;width:1.5277777777777777%" title="11:50–12:12 ดี: ช่วงชนะราวเที่ยงวันท้องถิ่น เริ่มได้แทบทุกเรื่อง">
+<span class="gd-seg good" style="left:49.30555555555556%;width:1.5277777777777777%" title="11:50–12:12 ดี: ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง">
 </span>
-<span class="gd-seg poor" style="left:50.83333333333333%;width:5.902777777777778%" title="12:12–13:37 ไม่ดี: ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+<span class="gd-seg poor" style="left:50.83333333333333%;width:5.902777777777778%" title="12:12–13:37 ไม่ดี: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
-<span class="gd-seg poor" style="left:56.73611111111111%;width:5.902777777777778%" title="13:37–15:02 ไม่ดี: ช่วงสูญเสีย: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
+<span class="gd-seg poor" style="left:56.73611111111111%;width:5.902777777777778%" title="13:37–15:02 ไม่ดี: ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
 </span>
-<span class="gd-seg poor" style="left:62.638888888888886%;width:5.902777777777778%" title="15:02–16:27 ไม่ดี: ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+<span class="gd-seg poor" style="left:62.638888888888886%;width:5.902777777777778%" title="15:02–16:27 ไม่ดี: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
-<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 ไม่ดี: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่และเลี่ยงการรักษาตัว">
+<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 ไม่ดี: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:6.597222222222222%" title="17:52–19:27 ไม่ดี: ช่วงสูญเสีย: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:6.597222222222222%" title="17:52–19:27 ไม่ดี: ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
 </span>
-<span class="gd-seg good" style="left:81.04166666666667%;width:6.597222222222222%" title="19:27–21:02 ดี: ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
+<span class="gd-seg good" style="left:81.04166666666667%;width:6.597222222222222%" title="19:27–21:02 ดี: ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
 </span>
 <span class="gd-seg poor" style="left:87.63888888888889%;width:6.666666666666667%" title="21:02–22:38 ไม่ดี: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
 </span>
-<span class="gd-seg good" style="left:94.30555555555556%;width:5.694444444444445%" title="22:38–24:00 ดี: ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มงานดี">
+<span class="gd-seg good" style="left:94.30555555555556%;width:5.694444444444445%" title="22:38–24:00 ดี: ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -3181,7 +3181,7 @@
 <li class="good">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->00:12</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
+<span class="gd-slot-label">ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
 <span class="today-term">Labh choghadiya (gain), Monday&#x27;s night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->gain, good for business and study</span>
 </li>
@@ -3195,7 +3195,7 @@
 <li class="good">
 <span class="gd-slot-time">01:47<!-- -->–<!-- -->03:23</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มงานดี</span>
+<span class="gd-slot-label">ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ</span>
 <span class="today-term">Shubh choghadiya (auspicious), Monday&#x27;s night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->auspicious, good for ceremonies and starts</span>
 </li>
@@ -3216,7 +3216,7 @@
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:58</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่และเลี่ยงการรักษาตัว</span>
+<span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้</span>
 <span class="today-term">Rog choghadiya (illness)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->illness: avoided for new work</span>
 </li>
@@ -3230,14 +3230,14 @@
 <li class="poor">
 <span class="gd-slot-time">09:23<!-- -->–<!-- -->10:48</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
 <span class="today-term">Yamaganda</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yama&#x27;s period: no new starts</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">10:48<!-- -->–<!-- -->11:50</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
+<span class="gd-slot-label">ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
 <span class="today-term">Labh choghadiya (gain)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->gain, good for business and study</span>
 </li>
@@ -3245,49 +3245,49 @@
 <span class="gd-slot-time">11:50<!-- -->–<!-- -->12:12</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ช่วงชนะราวเที่ยงวันท้องถิ่น เริ่มได้แทบทุกเรื่อง</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง</span>
 <span class="today-term">Abhijit muhurta</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->the victorious midday muhurta, good for any start</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">12:12<!-- -->–<!-- -->13:37</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
 <span class="today-term">Gulika Kalam</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Gulika&#x27;s period (Saturn&#x27;s son): avoided for new starts</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">13:37<!-- -->–<!-- -->15:02</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงสูญเสีย: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
+<span class="gd-slot-label">ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
 <span class="today-term">Kaal choghadiya (loss)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->loss: avoided for new work</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">15:02<!-- -->–<!-- -->16:27</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
 <span class="today-term">Rahu Kalam</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Rahu&#x27;s period: no new starts</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">16:27<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่และเลี่ยงการรักษาตัว</span>
+<span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้</span>
 <span class="today-term">Rog choghadiya (illness)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->illness: avoided for new work</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->19:27</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงสูญเสีย: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
+<span class="gd-slot-label">ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
 <span class="today-term">Kaal choghadiya (loss), night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->loss: avoided for new work</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">19:27<!-- -->–<!-- -->21:02</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
+<span class="gd-slot-label">ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
 <span class="today-term">Labh choghadiya (gain), night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->gain, good for business and study</span>
 </li>
@@ -3301,7 +3301,7 @@
 <li class="good">
 <span class="gd-slot-time">22:38<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มงานดี</span>
+<span class="gd-slot-label">ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ</span>
 <span class="today-term">Shubh choghadiya (auspicious), night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->auspicious, good for ceremonies and starts</span>
 </li>
@@ -3317,62 +3317,62 @@
 <div class="gd-art-head">
 <b>ตะวันตก</b> <span class="today-term">☉ ☽</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->12:12–13:09<span class="today-term">hour of Jupiter</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
-<span class="gd-seg good" style="left:0.8333333333333334%;width:4.444444444444445%" title="00:12–01:16 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
+<span class="gd-seg good" style="left:0.8333333333333334%;width:4.444444444444445%" title="00:12–01:16 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ">
 </span>
-<span class="gd-seg good" style="left:5.277777777777778%;width:4.375%" title="01:16–02:19 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย">
+<span class="gd-seg good" style="left:5.277777777777778%;width:4.375%" title="01:16–02:19 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู">
 </span>
 <span class="gd-seg fair" style="left:9.652777777777779%;width:4.444444444444445%" title="02:19–03:23 พอใช้: ชั่วโมงพุธ: เหมาะกับการเขียน เซ็นเอกสาร ค้าขาย ส่งข่าว และเรียน">
 </span>
-<span class="gd-seg fair" style="left:14.097222222222221%;width:4.375%" title="03:23–04:26 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก">
+<span class="gd-seg fair" style="left:14.097222222222221%;width:4.375%" title="03:23–04:26 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ๆ และงานที่ต้องเจอคนมาก">
 </span>
-<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
+<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 ไม่ดี: ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
-<span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
+<span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี">
 </span>
-<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
+<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
-<span class="gd-seg good" style="left:50.83333333333333%;width:3.958333333333333%" title="12:12–13:09 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
+<span class="gd-seg good" style="left:50.83333333333333%;width:3.958333333333333%" title="12:12–13:09 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี">
 </span>
 <span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
-<span class="gd-seg good" style="left:58.75%;width:3.888888888888889%" title="14:06–15:02 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
+<span class="gd-seg good" style="left:58.75%;width:3.888888888888889%" title="14:06–15:02 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ">
 </span>
-<span class="gd-seg good" style="left:62.638888888888886%;width:3.958333333333333%" title="15:02–15:59 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย">
+<span class="gd-seg good" style="left:62.638888888888886%;width:3.958333333333333%" title="15:02–15:59 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู">
 </span>
 <span class="gd-seg fair" style="left:66.59722222222221%;width:3.958333333333333%" title="15:59–16:56 พอใช้: ชั่วโมงพุธ: เหมาะกับการเขียน เซ็นเอกสาร ค้าขาย ส่งข่าว และเรียน">
 </span>
-<span class="gd-seg fair" style="left:70.55555555555556%;width:3.888888888888889%" title="16:56–17:52 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก">
+<span class="gd-seg fair" style="left:70.55555555555556%;width:3.888888888888889%" title="16:56–17:52 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ๆ และงานที่ต้องเจอคนมาก">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
-<span class="gd-seg good" style="left:78.88888888888889%;width:4.375%" title="18:56–19:59 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
+<span class="gd-seg good" style="left:78.88888888888889%;width:4.375%" title="18:56–19:59 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี">
 </span>
 <span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
-<span class="gd-seg good" style="left:87.63888888888889%;width:4.444444444444445%" title="21:02–22:06 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
+<span class="gd-seg good" style="left:87.63888888888889%;width:4.444444444444445%" title="21:02–22:06 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ">
 </span>
-<span class="gd-seg good" style="left:92.08333333333333%;width:4.375%" title="22:06–23:09 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย">
+<span class="gd-seg good" style="left:92.08333333333333%;width:4.375%" title="22:06–23:09 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู">
 </span>
 <span class="gd-seg fair" style="left:96.45833333333333%;width:3.5416666666666665%" title="23:09–24:00 พอใช้: ชั่วโมงพุธ: เหมาะกับการเขียน เซ็นเอกสาร ค้าขาย ส่งข่าว และเรียน">
 </span>
@@ -3395,14 +3395,14 @@
 <li class="good">
 <span class="gd-slot-time">00:12<!-- -->–<!-- -->01:16</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ</span>
+<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ</span>
 <span class="today-term">Hour of Sun (night hour 7 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Sun suits this: honours, standing, dealing with superiors</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">01:16<!-- -->–<!-- -->02:19</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย</span>
+<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู</span>
 <span class="today-term">Hour of Venus (night hour 8 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Venus suits this: love, marriage, beauty, pleasure</span>
 </li>
@@ -3416,70 +3416,70 @@
 <li class="fair">
 <span class="gd-slot-time">03:23<!-- -->–<!-- -->04:26</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก</span>
+<span class="gd-slot-label">ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ๆ และงานที่ต้องเจอคนมาก</span>
 <span class="today-term">Hour of Moon (night hour 10 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon: journeys, the public, home matters</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">04:26<!-- -->–<!-- -->05:29</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
+<span class="gd-slot-label">ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (night hour 11 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">05:29<!-- -->–<!-- -->05:39</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ</span>
+<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี</span>
 <span class="today-term">Hour of Jupiter (night hour 12 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Jupiter suits this: gain, law, good fortune</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">05:39<!-- -->–<!-- -->06:33</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Jupiter (night hour 12 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:29</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Mars (day hour 1)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">07:29<!-- -->–<!-- -->08:26</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Sun (day hour 2)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">08:26<!-- -->–<!-- -->09:23</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Venus (day hour 3)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">09:23<!-- -->–<!-- -->10:19</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Mercury (day hour 4)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">10:19<!-- -->–<!-- -->11:16</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Moon (day hour 5)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">11:16<!-- -->–<!-- -->11:36</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
@@ -3487,14 +3487,14 @@
 <span class="gd-slot-time">11:36<!-- -->–<!-- -->12:12</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">12:12<!-- -->–<!-- -->13:09</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ</span>
+<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี</span>
 <span class="today-term">Hour of Jupiter (day hour 7)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Jupiter suits this: gain, law, good fortune</span>
 </li>
@@ -3508,14 +3508,14 @@
 <li class="good">
 <span class="gd-slot-time">14:06<!-- -->–<!-- -->15:02</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ</span>
+<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ</span>
 <span class="today-term">Hour of Sun (day hour 9)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Sun suits this: honours, standing, dealing with superiors</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">15:02<!-- -->–<!-- -->15:59</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย</span>
+<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู</span>
 <span class="today-term">Hour of Venus (day hour 10)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Venus suits this: love, marriage, beauty, pleasure</span>
 </li>
@@ -3529,21 +3529,21 @@
 <li class="fair">
 <span class="gd-slot-time">16:56<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก</span>
+<span class="gd-slot-label">ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ๆ และงานที่ต้องเจอคนมาก</span>
 <span class="today-term">Hour of Moon (day hour 12)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon: journeys, the public, home matters</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->18:56</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
+<span class="gd-slot-label">ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (night hour 1)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">18:56<!-- -->–<!-- -->19:59</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ</span>
+<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี</span>
 <span class="today-term">Hour of Jupiter (night hour 2)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Jupiter suits this: gain, law, good fortune</span>
 </li>
@@ -3557,14 +3557,14 @@
 <li class="good">
 <span class="gd-slot-time">21:02<!-- -->–<!-- -->22:06</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ</span>
+<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ</span>
 <span class="today-term">Hour of Sun (night hour 4)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Sun suits this: honours, standing, dealing with superiors</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">22:06<!-- -->–<!-- -->23:09</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย</span>
+<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู</span>
 <span class="today-term">Hour of Venus (night hour 5)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Venus suits this: love, marriage, beauty, pleasure</span>
 </li>
@@ -3583,31 +3583,31 @@
 <div class="gd-art-head">
 <b>เลขศาสตร์</b> <span class="today-term">1–9</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
-<p class="small muted gd-noslots">ศาสตร์นี้ดูทั้งวัน ไม่ได้แบ่งเป็นชั่วโมง</p>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
+<p class="small muted gd-noslots">ศาสตร์นี้ดูทั้งวัน ไม่แยกเป็นชั่วโมง</p>
 <button class="link-btn small">ทำไมได้คะแนนนี้</button>
 </div>
 </div>
-<p class="small muted">แต่ละศาสตร์ให้คะแนนชั่วโมงด้วยวิธีของตัวเอง ใช้เป็นความเชื่อไว้ประกอบการคิด ไม่ใช่คำสัญญาว่าจะเป็นอย่างนั้น</p>
+<p class="small muted">แต่ละศาสตร์มีวิธีให้คะแนนของตัวเอง เป็นความเชื่อส่วนบุคคล โปรดใช้วิจารณญาณ</p>
 <details class="today-details small">
 <summary>รายละเอียด: แต่ละศาสตร์นับชั่วโมงอย่างไร</summary>
-<p class="today-term">จีนและเกาหลีใช้สิบสองยามแบบจีน ไทยใช้ยามอัฐกาล ฮินดูใช้มุหูรตะและราหูกาล ตะวันตกใช้ชั่วโมงดาว ญี่ปุ่นใช้ช่วงเวลาของ 六曜 และจื่อเวยใช้ 流時</p>
+<p class="today-term">จีนและเกาหลีแบ่งวันเป็น 12 ยาม ไทยใช้ยามอัฐกาล อินเดียใช้มุหูรตะและราหูกาล ตะวันตกใช้ชั่วโมงดาว ญี่ปุ่นใช้ช่วงเวลาของ 六曜 และจื่อเวยใช้ 流時</p>
 </details>
 </details>
 <details class="today-luck">
 <summary>
 <h3>สีมงคลและเลขมงคลวันนี้</h3>
 </summary>
-<p class="small">คำนวณสำหรับ Po โดยเฉพาะ ทุกศาสตร์เทียบวันนี้กับดวงของคนนี้</p>
+<p class="small">คิดจากดวงของ Po โดยเฉพาะ</p>
 <section class="card luck-card">
 <h3>สีมงคลแบบไทยของคุณวันนี้<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
-<p class="luck-lead">วันนี้เด่นเรื่องเงิน โชคลาภ และเสน่ห์ ใส่สีของเรื่องที่อยากให้หนุนวันนี้ และเลี่ยงสีที่ขึ้นว่าห้ามใช้</p>
-<p class="small muted">คุณเกิดวันศุกร์ ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งศรีในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง โดยตัดสีกาลกิณีของวันนี้ออกแล้ว</p>
+<p class="luck-lead">วันนี้เด่นเรื่องเงิน โชคลาภ และเสน่ห์ ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง</p>
+<p class="small muted">คุณเกิดวันศุกร์ ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งศรีในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว</p>
 <table class="luck-table">
 <tbody>
 <tr class="avoid">
-<th scope="row">การงาน อำนาจ ชนะคู่แข่ง<span class="luck-term"> <!-- -->เดช</span>
+<th scope="row">การงาน อำนาจ และการแข่งขัน<span class="luck-term"> <!-- -->เดช</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -3616,11 +3616,11 @@
 </span>เหลือง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->2</span>
-<span class="small muted luck-why">วันนี้งดไว้ก่อน ดาวจันทร์เป็นดาวอับของวันนี้ (กาลกิณี)</span>
+<span class="small muted luck-why">วันนี้งดไว้ก่อน ดาวจันทร์ไม่ถูกโฉลกกับวันนี้ (กาลกิณี)</span>
 </td>
 </tr>
 <tr>
-<th scope="row">การเงิน โชคลาภ เสน่ห์<span class="luck-term"> <!-- -->ศรี</span>
+<th scope="row">การเงิน โชคลาภ และเสน่ห์<span class="luck-term"> <!-- -->ศรี</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -3633,7 +3633,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">ผู้ใหญ่เมตตา มีคนอุปถัมภ์<span class="luck-term"> <!-- -->มนตรี</span>
+<th scope="row">ผู้ใหญ่เมตตา มีคนคอยช่วย<span class="luck-term"> <!-- -->มนตรี</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -3646,7 +3646,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">สุขภาพ อายุยืน<span class="luck-term"> <!-- -->อายุ</span>
+<th scope="row">สุขภาพและอายุยืน<span class="luck-term"> <!-- -->อายุ</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -3659,7 +3659,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">ครอบครัว คู่ครอง คนรอบข้าง<span class="luck-term"> <!-- -->บริวาร</span>
+<th scope="row">ครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง<span class="luck-term"> <!-- -->บริวาร</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -3672,7 +3672,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">ทรัพย์สิน เงินเก็บ ความมั่นคง<span class="luck-term"> <!-- -->มูละ</span>
+<th scope="row">ทรัพย์สิน เงินเก็บ และความมั่นคง<span class="luck-term"> <!-- -->มูละ</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -3685,7 +3685,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">ความขยัน ความพากเพียร<span class="luck-term"> <!-- -->อุตสาหะ</span>
+<th scope="row">ความขยันและความอดทน<span class="luck-term"> <!-- -->อุตสาหะ</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -3698,7 +3698,7 @@
 </td>
 </tr>
 <tr class="avoid">
-<th scope="row">ห้ามใช้วันนี้<span class="luck-term"> <!-- -->กาลกิณี</span>
+<th scope="row">สีที่ควรเลี่ยงวันนี้<span class="luck-term"> <!-- -->กาลกิณี</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -3710,7 +3710,7 @@
 </span>เหลือง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->8, 2</span>
-<span class="small muted luck-why">ดาวราหูเป็นดาวอับ (กาลกิณี) ของคุณ ส่วนดาวจันทร์เป็นดาวอับของวันนี้</span>
+<span class="small muted luck-why">ดาวราหูไม่ถูกโฉลกกับคุณ (กาลกิณี) ส่วนดาวจันทร์ไม่ถูกโฉลกกับวันนี้</span>
 </td>
 </tr>
 </tbody>
@@ -3742,9 +3742,9 @@
 </table>
 </section>
 <section class="card luck-card">
-<h3>สีตามดาวแบบฮินดูของคุณวันนี้</h3>
+<h3>สีตามดาวแบบอินเดียของคุณวันนี้</h3>
 <p class="luck-lead">ดาวประจำวันนี้คือดาวอังคาร ช่วยคุณเฉพาะเรื่องความรัก จะทำเรื่องนั้นก็ใส่สีของดาวนี้ เรื่องอื่นใส่สีของดาวศุกร์</p>
-<p class="small muted">วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าเรือนที่ 7 และ 12 ของคุณ สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก</p>
+<p class="small muted">วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 7 และ 12 ของคุณ สีของดาวนี้จึงใช้เฉพาะเรื่องความรัก</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -3759,7 +3759,7 @@
 </span>ชมพูอ่อน</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->6</span>
-<span class="small muted luck-why">ดาวศุกร์ เจ้าเรือนของลัคนาของคุณ</span>
+<span class="small muted luck-why">ดาวศุกร์ เจ้าของลัคนาของคุณ</span>
 </td>
 </tr>
 <tr>
@@ -3771,7 +3771,7 @@
 </span>แดง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->9</span>
-<span class="small muted luck-why">ดาวอังคาร เจ้าวันนี้ เป็นเจ้าเรือนที่ 7 และ 12 ของคุณ เรือนที่ 12 ทำให้ไม่เหมาะจะใช้ทุกเรื่อง</span>
+<span class="small muted luck-why">ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 7 และ 12 ของคุณ ภพที่ 12 ทำให้ไม่เหมาะจะใช้ทุกเรื่อง</span>
 </td>
 </tr>
 </tbody>
@@ -3779,7 +3779,7 @@
 </section>
 <section class="card luck-card">
 <h3>เลขศาสตร์ของคุณวันนี้</h3>
-<p class="luck-lead">วันนี้เหมาะกับทำงานเป็นทีม เจรจา รับฟัง งานละเอียด และคุยเงียบ ๆ กับคู่ ไม่ค่อยเหมาะกับการปะทะและการรีบตัดสินใจ</p>
+<p class="luck-lead">วันนี้เหมาะจะทำงานเป็นทีม เจรจา รับฟัง ทำงานละเอียด หรือนั่งคุยกับคู่ ไม่ค่อยเหมาะกับการปะทะและการรีบตัดสินใจ</p>
 <p class="small muted">เลขวันส่วนตัวของคุณวันนี้คือ 2 คิดจากวันเกิดของคุณกับวันที่วันนี้</p>
 <table class="luck-table">
 <tbody>
@@ -3797,10 +3797,10 @@
 </tr>
 </tbody>
 </table>
-<p class="small muted">สีของเลขเป็นธรรมเนียมสมัยใหม่ และแต่ละตำราให้ไว้ไม่ตรงกัน</p>
+<p class="small muted">สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
 <p class="small">
-<a href="#read">ดูสีมงคลประจำตัวตลอดชีวิตในหน้าดวงฉัน</a>
+<a href="#read">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
 </p>
 </details>
 </div>
@@ -5075,7 +5075,7 @@
 </span>
 <span class="gd-seg fair" style="left:20.694444444444443%;width:6.597222222222222%" title="04:58–06:33 Fair: A moving period: good for travel; so-so for other things.">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 Poor: A period of illness: avoid new starts and medical treatment.">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 Poor: A period of illness: avoid new starts, and treatment that can wait.">
 </span>
 <span class="gd-seg poor" style="left:33.19444444444444%;width:5.902777777777778%" title="07:58–09:23 Poor: A period of unease: avoid new starts, though dealings with government can go ahead.">
 </span>
@@ -5091,7 +5091,7 @@
 </span>
 <span class="gd-seg poor" style="left:62.638888888888886%;width:5.902777777777778%" title="15:02–16:27 Poor: A bad period every Hindu almanac marks: don’t start anything important now.">
 </span>
-<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 Poor: A period of illness: avoid new starts and medical treatment.">
+<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 Poor: A period of illness: avoid new starts, and treatment that can wait.">
 </span>
 <span class="gd-seg poor" style="left:74.44444444444444%;width:6.597222222222222%" title="17:52–19:27 Poor: A period of loss: avoid new starts and spending.">
 </span>
@@ -5148,7 +5148,7 @@
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:58</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">A period of illness: avoid new starts and medical treatment.</span>
+<span class="gd-slot-label">A period of illness: avoid new starts, and treatment that can wait.</span>
 <span class="today-term">Rog choghadiya (illness)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->illness: avoided for new work</span>
 </li>
@@ -5205,7 +5205,7 @@
 <li class="poor">
 <span class="gd-slot-time">16:27<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate poor">Poor</span>
-<span class="gd-slot-label">A period of illness: avoid new starts and medical treatment.</span>
+<span class="gd-slot-label">A period of illness: avoid new starts, and treatment that can wait.</span>
 <span class="today-term">Rog choghadiya (illness)</span>
 <span class="gd-slot-why today-term">Why this rating: <!-- -->illness: avoided for new work</span>
 </li>
@@ -5743,8 +5743,8 @@
 <b>วันอังคารที่ 15 ธันวาคม 2569</b> <!-- -->· <!-- -->12:00 น. ที่กรุงเทพฯ<span class="muted"> · <!-- -->ของ London 1987</span>
 </p>
 <div class="today-adjust-row">
-<span class="small">ทำอะไร: เรื่องสำคัญทั่วไป</span>
-<button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">ปรับ</button>
+<span class="small">ดูวันสำหรับ: เรื่องสำคัญ</span>
+<button type="button" class="btn secondary today-adjust" aria-haspopup="dialog" aria-expanded="false">เปลี่ยนตัวเลือก</button>
 </div>
 <div class="today-now card grade-excellent">
 <div class="today-day">
@@ -5753,7 +5753,7 @@
 </p>
 </div>
 </div>
-<p class="today-advice">วันนี้ดีมากสำหรับ “เรื่องสำคัญทั่วไป” ถ้ามีเรื่องสำคัญ ทำวันนี้ได้เลย</p>
+<p class="today-advice">วันนี้ดีมากสำหรับเรื่องสำคัญ มีธุระสำคัญก็ทำวันนี้ได้เลย</p>
 <div class="today-right-now">
 <span class="today-label">ตอนนี้</span> <span class="gd-slot-rate good">ดี</span> <span class="small">11:00<!-- -->–<!-- -->13:09<!-- -->: 3 to 6 of 8 arts good, 2 to 4 poor</span>
 <span class="small today-use">ช่วงนี้เหมาะจะลงมือ</span>
@@ -5882,9 +5882,9 @@
 </li>
 </ul>
 </section>
-<h4>ทุกศาสตร์รวมกันตลอดวัน</h4>
+<h4>ทุกศาสตร์รวมกันทั้งวัน</h4>
 <div class="gd-slots">
-<p class="small muted">แต่ละช่วงนับศาสตร์ที่ให้ดี แล้วหักศาสตร์ที่ให้ไม่ดีออก</p>
+<p class="small muted">แต่ละช่วงเอาจำนวนศาสตร์ที่ว่าดี ลบด้วยจำนวนที่ว่าไม่ดี</p>
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair split" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 พอใช้: 3 of 8 arts good, 3 poor">
 </span>
@@ -6043,7 +6043,7 @@
 <h3>ตอนนี้ในแต่ละศาสตร์</h3>
 <ul class="today-arts">
 <li>
-<span class="today-art-name">ปฏิทินและดวงจีน</span>
+<span class="today-art-name">ปฏิทินจีนและดวงจีน</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="small">
 <b>ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง</b>
@@ -6054,7 +6054,7 @@
 <span class="today-art-name">ไทย</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="small">
-<b>ดาวเจ้ายามเป็นดาวอับของวันเกิดคุณ เลี่ยงเรื่องสำคัญทุกอย่าง</b>
+<b>ดาวเจ้ายามไม่ถูกโฉลกกับวันเกิดของคุณ เลี่ยงเรื่องสำคัญไปก่อน</b>
 <span class="today-term">ยามกลางวัน Day watch 5 (จันทร์ Moon) · กาลกิณี</span>
 </span>
 </li>
@@ -6062,7 +6062,7 @@
 <span class="today-art-name">ตะวันตก</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="small">
-<b>ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</b>
+<b>ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</b>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 </span>
 </li>
@@ -6070,7 +6070,7 @@
 <span class="today-art-name">ญี่ปุ่น</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="small">
-<b>ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</b>
+<b>ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</b>
 <span class="today-term">午の刻 (Horse hour)</span>
 </span>
 </li>
@@ -6085,7 +6085,7 @@
 <li>
 <span class="today-art-name">เลขศาสตร์</span>
 <span class="grade good">ดี</span>
-<span class="small muted">ทั้งวัน ศาสตร์นี้ไม่ได้แบ่งเป็นชั่วโมง</span>
+<span class="small muted">ทั้งวัน ศาสตร์นี้ไม่แยกเป็นชั่วโมง</span>
 </li>
 <li>
 <span class="today-art-name">ฮวงจุ้ย</span>
@@ -6099,30 +6099,30 @@
 <span class="today-art-name">จื่อเวย</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="small">
-<b>ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</b>
+<b>ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</b>
 <span class="today-term">戊午 Horse hour in your 財帛 Wealth · 化忌</span>
 </span>
 </li>
 <li>
-<span class="today-art-name">ฮินดู</span>
+<span class="today-art-name">อินเดีย</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="small">
-<b>ช่วงชนะราวเที่ยงวันท้องถิ่น เริ่มได้แทบทุกเรื่อง</b>
+<b>ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง</b>
 <span class="today-term">Abhijit muhurta</span>
 </span>
 </li>
 </ul>
-<p class="small muted">เลขศาสตร์ ดูทั้งวันอย่างเดียว จึงไม่ได้อยู่ในแถบรายชั่วโมง</p>
-<h3>แต่ละศาสตร์ตลอดวัน</h3>
-<p class="small muted">แถบสีให้คะแนนชั่วโมงของแต่ละศาสตร์สำหรับเรื่อง “เรื่องสำคัญทั่วไป” แตะ “ปรับ” ด้านบนเพื่อดูคะแนนสำหรับเรื่องอื่น แต่ละช่วงเวลาบอกไว้ว่าเหมาะกับอะไร และทำไมได้คะแนนเท่านั้น</p>
+<p class="small muted">เลขศาสตร์ ดูทั้งวันอย่างเดียว จึงไม่อยู่ในแถบนี้</p>
+<h3>แต่ละศาสตร์ทั้งวัน</h3>
+<p class="small muted">แถบสีบอกว่าแต่ละช่วงดีแค่ไหนสำหรับ “เรื่องสำคัญ” อยากดูเรื่องอื่น กด “เปลี่ยนตัวเลือก” ด้านบน</p>
 <div class="gd-culture">
 <h4 class="gd-culture-name">เอเชียตะวันออก<!-- --> <span class="today-term">中 · 한 · 日</span>
 </h4>
 <div class="gd-art">
 <div class="gd-art-head">
-<b>ปฏิทินและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade avoid">ควรเลี่ยง</span>
+<b>ปฏิทินจีนและดวงจีน</b> <span class="today-term">擇日</span> <span class="grade avoid">ควรเลี่ยง</span>
 </div>
-<div class="small">วันนี้ไม่เหมาะกับ “เรื่องสำคัญทั่วไป” ถ้าเลื่อนได้ควรเลื่อน</div>
+<div class="small">วันนี้ไม่เหมาะกับเรื่องสำคัญ ถ้าเลื่อนได้ควรเลื่อน</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->11:00–13:00, 07:00–09:00, 23:00–24:00<span class="today-term">戊午 hour: Yellow Path hour (青龙), Fire hour helps you · 丙辰 hour: Yellow Path hour (司命) · 甲子 hour: Yellow Path hour (金匮)</span>
 </div>
 <div class="gd-slots">
@@ -6137,7 +6137,7 @@
 </span>
 <span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน">
 </span>
-<span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ไม่ดี: ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน">
+<span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ไม่ดี: ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน">
 </span>
 <span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง">
 </span>
@@ -6200,7 +6200,7 @@
 <li class="poor">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน</span>
+<span class="gd-slot-label">ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน</span>
 <span class="today-term">丁巳 Snake hour</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Black Path hour, 勾陈 Hooked Array; clashes the day (日破); almanac: nothing suitable; Fire hour helps you</span>
 </li>
@@ -6262,36 +6262,36 @@
 <div class="gd-art-head">
 <b>ญี่ปุ่น</b> <span class="today-term">六曜 九星</span> <span class="grade excellent">ดีมาก</span>
 </div>
-<div class="small">วันนี้ดีมากสำหรับ “เรื่องสำคัญทั่วไป”</div>
+<div class="small">วันนี้ดีมากสำหรับเรื่องสำคัญ</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->any time of day<span class="today-term">大安 is good all day</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg good" style="left:0%;width:4.166666666666666%" title="00:00–01:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:0%;width:4.166666666666666%" title="00:00–01:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
-<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ">
+<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -6305,42 +6305,42 @@
 <li class="good">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">子の刻 (Rat hour), from 23:00 the night before</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">丑の刻 (Ox hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">寅の刻 (Tiger hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">卯の刻 (Rabbit hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">辰の刻 (Dragon hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">巳の刻 (Snake hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
@@ -6348,49 +6348,49 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">午の刻 (Horse hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">未の刻 (Goat hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">申の刻 (Monkey hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">酉の刻 (Rooster hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">戌の刻 (Dog hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">亥の刻 (Pig hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">23:00<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่น ๆ</span>
+<span class="gd-slot-label">ช่วงดี: เหมาะกับงานแต่ง เปิดกิจการ ย้ายบ้าน และการเริ่มเรื่องอื่นๆ</span>
 <span class="today-term">子の刻 (Rat hour), on to 01:00</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->大安: good all day</span>
 </li>
@@ -6402,20 +6402,20 @@
 <div class="gd-art-head">
 <b>เกาหลี</b> <span class="today-term">택일</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg poor" style="left:0%;width:5.555555555555555%" title="00:00–01:20 ไม่ดี: ยามไม่ดี: เลี่ยงการเดินทาง การผ่าตัด และเรื่องเสี่ยง">
 </span>
 <span class="gd-seg good" style="left:5.555555555555555%;width:8.333333333333332%" title="01:20–03:20 ดี: ยามดี: เหมาะกับการเรียน งานเอกสาร และการยื่นเรื่อง">
 </span>
-<span class="gd-seg poor" style="left:13.88888888888889%;width:8.333333333333332%" title="03:20–05:20 ไม่ดี: ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่">
+<span class="gd-seg poor" style="left:13.88888888888889%;width:8.333333333333332%" title="03:20–05:20 ไม่ดี: ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่">
 </span>
 <span class="gd-seg fair" style="left:22.22222222222222%;width:8.333333333333332%" title="05:20–07:20 พอใช้: ปฏิทินว่าไม่ดี แต่ยังมีอย่างอื่นช่วย ทำเรื่องเล็กๆ ได้">
 </span>
 <span class="gd-seg good" style="left:30.555555555555557%;width:8.333333333333332%" title="07:20–09:20 ดี: ยามดี: เหมาะกับธุระประจำวัน กลางวันดีกว่ากลางคืน">
 </span>
-<span class="gd-seg poor" style="left:38.88888888888889%;width:8.333333333333332%" title="09:20–11:20 ไม่ดี: ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน">
+<span class="gd-seg poor" style="left:38.88888888888889%;width:8.333333333333332%" title="09:20–11:20 ไม่ดี: ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน">
 </span>
 <span class="gd-seg good" style="left:47.22222222222222%;width:8.333333333333332%" title="11:20–13:20 ดี: ยามดี: เหมาะกับการเริ่มเรื่องใหม่ ทำธุรกิจ และเดินทาง">
 </span>
@@ -6457,7 +6457,7 @@
 <li class="poor">
 <span class="gd-slot-time">03:20<!-- -->–<!-- -->05:20</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่ง ๆ อย่าเริ่มอะไรใหม่</span>
+<span class="gd-slot-label">ยามไม่ดี: เรื่องมักติดขัด อยู่นิ่งๆ อย่าเริ่มอะไรใหม่</span>
 <span class="today-term">인시 甲寅時 (Tiger hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->흑도시 천뢰 天牢 (Heavenly Prison)</span>
 </li>
@@ -6478,7 +6478,7 @@
 <li class="poor">
 <span class="gd-slot-time">09:20<!-- -->–<!-- -->11:20</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน</span>
+<span class="gd-slot-label">ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน</span>
 <span class="today-term">사시 丁巳時 (Snake hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->흑도시 구진 勾陳 (Hooked Array); 귀인시 (nobleman hour of the day stem); clashes the day 亥 (일파)</span>
 </li>
@@ -6540,34 +6540,34 @@
 <div class="gd-art-head">
 <b>ฮวงจุ้ย</b> <span class="today-term">玄空飛星</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg fair" style="left:0%;width:4.166666666666666%" title="00:00–01:00 พอใช้: ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ">
 </span>
-<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่">
+<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่">
 </span>
 <span class="gd-seg good" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 ดี: ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก">
 </span>
-<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า">
+<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น">
 </span>
 <span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ดาว 8 ดาวขาวมงคล: เหมาะกับเรื่องเงิน อสังหาริมทรัพย์ และรายได้มั่นคง">
 </span>
-<span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ไม่ดี: ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน">
+<span class="gd-seg poor" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 ไม่ดี: ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน">
 </span>
 <span class="gd-seg good" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ดี: ดาว 6 ดาวขาวมงคล: เหมาะกับเรื่องอำนาจ เจ้านาย และงานราชการ">
 </span>
-<span class="gd-seg poor" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ไม่ดี: ดาว 5 ห้าเหลือง ดาวร้ายที่สุด: อย่าเริ่มอะไรเลย">
+<span class="gd-seg poor" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ไม่ดี: ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่">
 </span>
-<span class="gd-seg fair" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 พอใช้: ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักแบบนุ่มนวล">
+<span class="gd-seg fair" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 พอใช้: ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป">
 </span>
 <span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ไม่ดี: ดาว 3 ดาวทะเลาะ: เลี่ยงการทำสัญญา การโต้เถียง และคดีความ">
 </span>
-<span class="gd-seg fair" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 พอใช้: ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่">
+<span class="gd-seg fair" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 พอใช้: ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่">
 </span>
 <span class="gd-seg good" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 ดี: ดาว 1 ดาวขาวมงคล: เหมาะกับการงาน คนรู้จักใหม่ และความรัก">
 </span>
-<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า">
+<span class="gd-seg good" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 ดี: ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -6588,7 +6588,7 @@
 <li class="fair">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่</span>
+<span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่</span>
 <span class="today-term">丑 Ox hour, star 2 二黑</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->二黑 sickness star</span>
 </li>
@@ -6602,7 +6602,7 @@
 <li class="good">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า</span>
+<span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น</span>
 <span class="today-term">卯 Rabbit hour, star 9 九紫</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
@@ -6616,7 +6616,7 @@
 <li class="poor">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามที่แย่ที่สุดของวัน เพราะชงกับวัน เรื่องสำคัญให้เลื่อนไปก่อน</span>
+<span class="gd-slot-label">ยามที่ต้องระวังที่สุดของวัน เพราะชงกับวันนี้เอง เรื่องสำคัญให้เลื่อนไปก่อน</span>
 <span class="today-term">巳 Snake hour, star 7 七赤</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->七赤 robbery star; hour breaker, clashes the day 亥</span>
 </li>
@@ -6631,14 +6631,14 @@
 <li class="poor">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดาว 5 ห้าเหลือง ดาวร้ายที่สุด: อย่าเริ่มอะไรเลย</span>
+<span class="gd-slot-label">ดาว 5 ห้าเหลือง ดาวที่ต้องระวังที่สุด: อย่าเพิ่งเริ่มเรื่องใหม่</span>
 <span class="today-term">未 Goat hour, star 5 五黃</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->五黃 the Five Yellow</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักแบบนุ่มนวล</span>
+<span class="gd-slot-label">ดาว 4 ดาวบัณฑิต: เหมาะกับการเรียน สอบ งานเขียน และความรักที่ค่อยเป็นค่อยไป</span>
 <span class="today-term">申 Monkey hour, star 4 四綠</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->四綠 gentle scholar star</span>
 </li>
@@ -6652,7 +6652,7 @@
 <li class="fair">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงเรื่องรักษาตัวและการเริ่มเรื่องใหม่</span>
+<span class="gd-slot-label">ดาว 2 ดาวเจ็บป่วย: เลี่ยงการรักษาที่รอได้และการเริ่มเรื่องใหม่</span>
 <span class="today-term">戌 Dog hour, star 2 二黑</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->二黑 sickness star</span>
 </li>
@@ -6666,7 +6666,7 @@
 <li class="good">
 <span class="gd-slot-time">23:00<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและการออกหน้า</span>
+<span class="gd-slot-label">ดาว 9 ดาวที่ดีที่สุดในยุคนี้: เหมาะกับงานฉลองและเรื่องที่อยากให้คนเห็น</span>
 <span class="today-term">子 Rat hour, star 9 九紫 (late 子, the next day&#x27;s)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->九紫 ruling star of this 20-year period</span>
 </li>
@@ -6678,36 +6678,36 @@
 <div class="gd-art-head">
 <b>จื่อเวย</b> <span class="today-term">紫微</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->07:00–09:00<span class="today-term">丙辰 hour: 天同 化祿, 文昌 化科</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg good" style="left:0%;width:4.166666666666666%" title="00:00–01:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
+<span class="gd-seg good" style="left:0%;width:4.166666666666666%" title="00:00–01:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ">
 </span>
-<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:4.166666666666666%;width:8.333333333333332%" title="01:00–03:00 พอใช้: ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:12.5%;width:8.333333333333332%" title="03:00–05:00 พอใช้: ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
+<span class="gd-seg good" style="left:20.833333333333336%;width:8.333333333333332%" title="05:00–07:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ">
 </span>
-<span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
+<span class="gd-seg good" style="left:29.166666666666668%;width:8.333333333333332%" title="07:00–09:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ">
 </span>
-<span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 พอใช้: ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:37.5%;width:8.333333333333332%" title="09:00–11:00 พอใช้: ยามนี้อาจช่วยเรื่องนี้หรือติดขัดบ้าง แต่แค่นิดหน่อย ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg poor" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
+<span class="gd-seg poor" style="left:45.83333333333333%;width:8.333333333333332%" title="11:00–13:00 ไม่ดี: ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้">
 </span>
-<span class="gd-seg poor" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
+<span class="gd-seg poor" style="left:54.166666666666664%;width:8.333333333333332%" title="13:00–15:00 ไม่ดี: ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้">
 </span>
-<span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
+<span class="gd-seg poor" style="left:62.5%;width:8.333333333333332%" title="15:00–17:00 ไม่ดี: ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้">
 </span>
-<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ไม่ดี: ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้">
+<span class="gd-seg poor" style="left:70.83333333333334%;width:8.333333333333332%" title="17:00–19:00 ไม่ดี: ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้">
 </span>
-<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ">
+<span class="gd-seg good" style="left:79.16666666666666%;width:8.333333333333332%" title="19:00–21:00 ดี: ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ">
 </span>
-<span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:87.5%;width:8.333333333333332%" title="21:00–23:00 พอใช้: ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้">
 </span>
-<span class="gd-seg fair" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 พอใช้: ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้">
+<span class="gd-seg fair" style="left:95.83333333333334%;width:4.166666666666666%" title="23:00–24:00 พอใช้: ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -6721,42 +6721,42 @@
 <li class="good">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>
 <span class="today-term">壬子 Rat hour in your 福德 Wellbeing (early 子)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->天梁 化祿 supports from 遷移</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">01:00<!-- -->–<!-- -->03:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้</span>
 <span class="today-term">癸丑 Ox hour in your 田宅 Property</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">03:00<!-- -->–<!-- -->05:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้</span>
 <span class="today-term">甲寅 Tiger hour in your 官祿 Career</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">05:00<!-- -->–<!-- -->07:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>
 <span class="today-term">乙卯 Rabbit hour in your 交友 Friends</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->天機 化祿 supports from 官祿</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">07:00<!-- -->–<!-- -->09:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>
 <span class="today-term">丙辰 Dragon hour in your 遷移 Travel</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->天同 化祿; 文昌 化科</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">09:00<!-- -->–<!-- -->11:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามนี้ช่วยเรื่องนี้ได้นิดหน่อย หรือสะดุดนิดหน่อย ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ยามนี้อาจช่วยเรื่องนี้หรือติดขัดบ้าง แต่แค่นิดหน่อย ทำธุระประจำวันได้</span>
 <span class="today-term">丁巳 Snake hour in your 疾厄 Health</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->天同 化權; 巨門 化忌 presses from 官祿</span>
 </li>
@@ -6764,49 +6764,49 @@
 <span class="gd-slot-time">11:00<!-- -->–<!-- -->13:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>
 <span class="today-term">戊午 Horse hour in your 財帛 Wealth · 化忌</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->天機 化忌 presses from 官祿</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">13:00<!-- -->–<!-- -->15:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="gd-slot-label">ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>
 <span class="today-term">己未 Goat hour in your 子女 Children · 化忌</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->文曲 化忌 presses from 官祿</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">15:00<!-- -->–<!-- -->17:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="gd-slot-label">ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>
 <span class="today-term">庚申 Monkey hour in your 夫妻 Spouse · 化忌</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->天同 化忌 on your 命宮</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:00<!-- -->–<!-- -->19:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้</span>
+<span class="gd-slot-label">ยามนี้เรื่องนี้มักติดขัดและล่าช้า อย่าเพิ่งเริ่มตอนนี้</span>
 <span class="today-term">辛酉 Rooster hour in your 兄弟 Siblings · 化忌</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->巨門 化祿 supports from 官祿; 文昌 化忌 on your 命宮</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">19:00<!-- -->–<!-- -->21:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงคุณ เป็นเวลาดีที่จะลงมือ</span>
+<span class="gd-slot-label">ดาวของยามนี้หนุนตำหนักที่ดูแลเรื่องนี้ในดวงของคุณ เหมาะจะลงมือ</span>
 <span class="today-term">壬戌 Dog hour in your 命宮 Life</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->天梁 化祿 supports from 遷移; hour palace 命宮</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->23:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้</span>
 <span class="today-term">癸亥 Pig hour in your 父母 Parents</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
 <li class="fair">
 <span class="gd-slot-time">23:00<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ดาวของยามนี้ไม่แตะเรื่องนี้ ทำธุระประจำวันได้</span>
+<span class="gd-slot-label">ดาวของยามนี้ไม่เกี่ยวกับเรื่องนี้ ทำธุระประจำวันได้</span>
 <span class="today-term">甲子 Rat hour in your 田宅 Property (late 子, the next day&#x27;s first hour)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->no transformation touches this matter</span>
 </li>
@@ -6822,40 +6822,40 @@
 <div class="gd-art-head">
 <b>ไทย</b> <span class="today-term">ฤกษ์</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->07:30–09:00<span class="today-term">day watch 2, ruled by อาทิตย์ Sun: your มนตรี planet, เทวีฤกษ์</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg fair" style="left:0%;width:6.25%" title="00:00–01:30 พอใช้: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา">
+<span class="gd-seg fair" style="left:0%;width:6.25%" title="00:00–01:30 พอใช้: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา">
 </span>
 <span class="gd-seg good" style="left:6.25%;width:6.25%" title="01:30–03:00 ดี: ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง">
 </span>
 <span class="gd-seg good" style="left:12.5%;width:6.25%" title="03:00–04:30 ดี: ยามพฤหัสบดี: เหมาะกับการเรียน ทำพิธี และขอพรครูบาอาจารย์หรือผู้ใหญ่">
 </span>
-<span class="gd-seg poor" style="left:18.75%;width:6.25%" title="04:30–06:00 ไม่ดี: ดาวเจ้ายามเป็นดาวอับของวันเกิดคุณ เลี่ยงเรื่องสำคัญทุกอย่าง">
+<span class="gd-seg poor" style="left:18.75%;width:6.25%" title="04:30–06:00 ไม่ดี: ดาวเจ้ายามไม่ถูกโฉลกกับวันเกิดของคุณ เลี่ยงเรื่องสำคัญไปก่อน">
 </span>
-<span class="gd-seg good" style="left:25%;width:6.25%" title="06:00–07:30 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก">
+<span class="gd-seg good" style="left:25%;width:6.25%" title="06:00–07:30 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน">
 </span>
 <span class="gd-seg good" style="left:31.25%;width:6.25%" title="07:30–09:00 ดี: ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง">
 </span>
 <span class="gd-seg good" style="left:37.5%;width:6.25%" title="09:00–10:30 ดี: ยามศุกร์: เหมาะกับความรัก ศิลปะ ความงาม เรื่องเงิน และซื้อของดี">
 </span>
-<span class="gd-seg good" style="left:43.75%;width:6.25%" title="10:30–12:00 ดี: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา">
+<span class="gd-seg good" style="left:43.75%;width:6.25%" title="10:30–12:00 ดี: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา">
 </span>
-<span class="gd-seg poor" style="left:50%;width:6.25%" title="12:00–13:30 ไม่ดี: ดาวเจ้ายามเป็นดาวอับของวันเกิดคุณ เลี่ยงเรื่องสำคัญทุกอย่าง">
+<span class="gd-seg poor" style="left:50%;width:6.25%" title="12:00–13:30 ไม่ดี: ดาวเจ้ายามไม่ถูกโฉลกกับวันเกิดของคุณ เลี่ยงเรื่องสำคัญไปก่อน">
 </span>
 <span class="gd-seg good" style="left:56.25%;width:6.25%" title="13:30–15:00 ดี: ยามเสาร์: เหมาะกับงานหนักที่ต้องอดทนและงานปิดท้าย ไม่เหมาะกับงานฉลอง">
 </span>
 <span class="gd-seg good" style="left:62.5%;width:6.25%" title="15:00–16:30 ดี: ยามพฤหัสบดี: เหมาะกับการเรียน ทำพิธี และขอพรครูบาอาจารย์หรือผู้ใหญ่">
 </span>
-<span class="gd-seg good" style="left:68.75%;width:6.25%" title="16:30–18:00 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก">
+<span class="gd-seg good" style="left:68.75%;width:6.25%" title="16:30–18:00 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน">
 </span>
-<span class="gd-seg good" style="left:75%;width:6.25%" title="18:00–19:30 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก">
+<span class="gd-seg good" style="left:75%;width:6.25%" title="18:00–19:30 ดี: ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน">
 </span>
 <span class="gd-seg good" style="left:81.25%;width:6.25%" title="19:30–21:00 ดี: ยามเสาร์: เหมาะกับงานหนักที่ต้องอดทนและงานปิดท้าย ไม่เหมาะกับงานฉลอง">
 </span>
-<span class="gd-seg good" style="left:87.5%;width:6.25%" title="21:00–22:30 ดี: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา">
+<span class="gd-seg good" style="left:87.5%;width:6.25%" title="21:00–22:30 ดี: ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา">
 </span>
 <span class="gd-seg good" style="left:93.75%;width:6.25%" title="22:30–24:00 ดี: ยามอาทิตย์: เหมาะกับการติดต่อเจ้านายหรือราชการ เรื่องยศตำแหน่ง">
 </span>
@@ -6871,7 +6871,7 @@
 <li class="fair">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->01:30</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา</span>
+<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา</span>
 <span class="today-term">ยามกลางคืน Night watch 5 (พุธ Mercury), Monday&#x27;s night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->เทศาตรีฤกษ์</span>
 </li>
@@ -6892,14 +6892,14 @@
 <li class="poor">
 <span class="gd-slot-time">04:30<!-- -->–<!-- -->06:00</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดาวเจ้ายามเป็นดาวอับของวันเกิดคุณ เลี่ยงเรื่องสำคัญทุกอย่าง</span>
+<span class="gd-slot-label">ดาวเจ้ายามไม่ถูกโฉลกกับวันเกิดของคุณ เลี่ยงเรื่องสำคัญไปก่อน</span>
 <span class="today-term">ยามกลางคืน Night watch 8 (จันทร์ Moon), Monday&#x27;s night · กาลกิณี</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->your กาลกิณี planet, เทศาตรีฤกษ์</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">06:00<!-- -->–<!-- -->07:30</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก</span>
+<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน</span>
 <span class="today-term">ยามกลางวัน Day watch 1 (อังคาร Mars)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->เทวีฤกษ์</span>
 </li>
@@ -6920,7 +6920,7 @@
 <li class="good">
 <span class="gd-slot-time">10:30<!-- -->–<!-- -->12:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา</span>
+<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา</span>
 <span class="today-term">ยามกลางวัน Day watch 4 (พุธ Mercury)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->เทวีฤกษ์</span>
 </li>
@@ -6928,7 +6928,7 @@
 <span class="gd-slot-time">12:00<!-- -->–<!-- -->13:30</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ดาวเจ้ายามเป็นดาวอับของวันเกิดคุณ เลี่ยงเรื่องสำคัญทุกอย่าง</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ดาวเจ้ายามไม่ถูกโฉลกกับวันเกิดของคุณ เลี่ยงเรื่องสำคัญไปก่อน</span>
 <span class="today-term">ยามกลางวัน Day watch 5 (จันทร์ Moon) · กาลกิณี</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->your กาลกิณี planet, เทวีฤกษ์</span>
 </li>
@@ -6949,14 +6949,14 @@
 <li class="good">
 <span class="gd-slot-time">16:30<!-- -->–<!-- -->18:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก</span>
+<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน</span>
 <span class="today-term">ยามกลางวัน Day watch 8 (อังคาร Mars)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->เทวีฤกษ์</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">18:00<!-- -->–<!-- -->19:30</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการเจรจาสงบศึก</span>
+<span class="gd-slot-label">ยามอังคาร: เหมาะกับงานที่ต้องกล้าลงมือ กีฬา และการแข่งขัน ไม่เหมาะกับการคืนดีกัน</span>
 <span class="today-term">ยามกลางคืน Night watch 1 (อังคาร Mars)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->เทวีฤกษ์</span>
 </li>
@@ -6970,7 +6970,7 @@
 <li class="good">
 <span class="gd-slot-time">21:00<!-- -->–<!-- -->22:30</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย เขียนจดหมาย และทำสัญญา</span>
+<span class="gd-slot-label">ยามพุธ: เหมาะกับการพูดคุย ค้าขาย ส่งข้อความหรืออีเมล และทำสัญญา</span>
 <span class="today-term">ยามกลางคืน Night watch 3 (พุธ Mercury)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->เทวีฤกษ์</span>
 </li>
@@ -6987,48 +6987,48 @@
 </div>
 <div class="gd-art">
 <div class="gd-art-head">
-<b>ฮินดู</b> <span class="today-term">मुहूर्त</span> <span class="grade fair">พอใช้</span>
+<b>อินเดีย</b> <span class="today-term">मुहूर्त</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->10:48–12:12<span class="today-term">clear of Rahu Kalam 15:02–16:27</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
-<span class="gd-seg good" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ดี: ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
+<span class="gd-seg good" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ดี: ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
 </span>
 <span class="gd-seg poor" style="left:0.8333333333333334%;width:6.597222222222222%" title="00:12–01:47 ไม่ดี: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
 </span>
-<span class="gd-seg good" style="left:7.430555555555555%;width:6.666666666666667%" title="01:47–03:23 ดี: ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มงานดี">
+<span class="gd-seg good" style="left:7.430555555555555%;width:6.666666666666667%" title="01:47–03:23 ดี: ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ">
 </span>
 <span class="gd-seg good" style="left:14.097222222222221%;width:6.597222222222222%" title="03:23–04:58 ดี: ช่วงที่ดีที่สุด ทำได้ทุกเรื่อง">
 </span>
 <span class="gd-seg fair" style="left:20.694444444444443%;width:6.597222222222222%" title="04:58–06:33 พอใช้: ช่วงเคลื่อนไหว: เหมาะกับการเดินทาง เรื่องอื่นพอใช้">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 ไม่ดี: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่และเลี่ยงการรักษาตัว">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:5.902777777777778%" title="06:33–07:58 ไม่ดี: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้">
 </span>
 <span class="gd-seg poor" style="left:33.19444444444444%;width:5.902777777777778%" title="07:58–09:23 ไม่ดี: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:5.902777777777778%" title="09:23–10:48 ไม่ดี: ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+<span class="gd-seg poor" style="left:39.09722222222222%;width:5.902777777777778%" title="09:23–10:48 ไม่ดี: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
-<span class="gd-seg good" style="left:45%;width:4.305555555555555%" title="10:48–11:50 ดี: ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
+<span class="gd-seg good" style="left:45%;width:4.305555555555555%" title="10:48–11:50 ดี: ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
 </span>
-<span class="gd-seg good" style="left:49.30555555555556%;width:1.5277777777777777%" title="11:50–12:12 ดี: ช่วงชนะราวเที่ยงวันท้องถิ่น เริ่มได้แทบทุกเรื่อง">
+<span class="gd-seg good" style="left:49.30555555555556%;width:1.5277777777777777%" title="11:50–12:12 ดี: ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง">
 </span>
-<span class="gd-seg poor" style="left:50.83333333333333%;width:5.902777777777778%" title="12:12–13:37 ไม่ดี: ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+<span class="gd-seg poor" style="left:50.83333333333333%;width:5.902777777777778%" title="12:12–13:37 ไม่ดี: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
-<span class="gd-seg poor" style="left:56.73611111111111%;width:5.902777777777778%" title="13:37–15:02 ไม่ดี: ช่วงสูญเสีย: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
+<span class="gd-seg poor" style="left:56.73611111111111%;width:5.902777777777778%" title="13:37–15:02 ไม่ดี: ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
 </span>
-<span class="gd-seg poor" style="left:62.638888888888886%;width:5.902777777777778%" title="15:02–16:27 ไม่ดี: ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
+<span class="gd-seg poor" style="left:62.638888888888886%;width:5.902777777777778%" title="15:02–16:27 ไม่ดี: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้">
 </span>
-<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 ไม่ดี: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่และเลี่ยงการรักษาตัว">
+<span class="gd-seg poor" style="left:68.54166666666667%;width:5.902777777777778%" title="16:27–17:52 ไม่ดี: ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:6.597222222222222%" title="17:52–19:27 ไม่ดี: ช่วงสูญเสีย: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:6.597222222222222%" title="17:52–19:27 ไม่ดี: ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน">
 </span>
-<span class="gd-seg good" style="left:81.04166666666667%;width:6.597222222222222%" title="19:27–21:02 ดี: ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
+<span class="gd-seg good" style="left:81.04166666666667%;width:6.597222222222222%" title="19:27–21:02 ดี: ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน">
 </span>
 <span class="gd-seg poor" style="left:87.63888888888889%;width:6.666666666666667%" title="21:02–22:38 ไม่ดี: ช่วงกังวล: อย่าเริ่มเรื่องใหม่ แต่ติดต่อราชการได้">
 </span>
-<span class="gd-seg good" style="left:94.30555555555556%;width:5.694444444444445%" title="22:38–24:00 ดี: ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มงานดี">
+<span class="gd-seg good" style="left:94.30555555555556%;width:5.694444444444445%" title="22:38–24:00 ดี: ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ">
 </span>
 <span class="gd-now" style="left:50%">
 </span>
@@ -7042,7 +7042,7 @@
 <li class="good">
 <span class="gd-slot-time">00:00<!-- -->–<!-- -->00:12</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
+<span class="gd-slot-label">ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
 <span class="today-term">Labh choghadiya (gain), Monday&#x27;s night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->gain, good for business and study</span>
 </li>
@@ -7056,7 +7056,7 @@
 <li class="good">
 <span class="gd-slot-time">01:47<!-- -->–<!-- -->03:23</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มงานดี</span>
+<span class="gd-slot-label">ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ</span>
 <span class="today-term">Shubh choghadiya (auspicious), Monday&#x27;s night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->auspicious, good for ceremonies and starts</span>
 </li>
@@ -7077,7 +7077,7 @@
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:58</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่และเลี่ยงการรักษาตัว</span>
+<span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้</span>
 <span class="today-term">Rog choghadiya (illness)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->illness: avoided for new work</span>
 </li>
@@ -7091,14 +7091,14 @@
 <li class="poor">
 <span class="gd-slot-time">09:23<!-- -->–<!-- -->10:48</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
 <span class="today-term">Yamaganda</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Yama&#x27;s period: no new starts</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">10:48<!-- -->–<!-- -->11:50</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
+<span class="gd-slot-label">ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
 <span class="today-term">Labh choghadiya (gain)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->gain, good for business and study</span>
 </li>
@@ -7106,49 +7106,49 @@
 <span class="gd-slot-time">11:50<!-- -->–<!-- -->12:12</span>
 <span class="gd-slot-rate good">ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ช่วงชนะราวเที่ยงวันท้องถิ่น เริ่มได้แทบทุกเรื่อง</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ช่วงแห่งชัยชนะ ราวเที่ยงวันตามเวลาท้องถิ่น เริ่มได้แทบทุกเรื่อง</span>
 <span class="today-term">Abhijit muhurta</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->the victorious midday muhurta, good for any start</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">12:12<!-- -->–<!-- -->13:37</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
 <span class="today-term">Gulika Kalam</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Gulika&#x27;s period (Saturn&#x27;s son): avoided for new starts</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">13:37<!-- -->–<!-- -->15:02</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงสูญเสีย: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
+<span class="gd-slot-label">ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
 <span class="today-term">Kaal choghadiya (loss)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->loss: avoided for new work</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">15:02<!-- -->–<!-- -->16:27</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
+<span class="gd-slot-label">ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ อย่าเริ่มเรื่องสำคัญตอนนี้</span>
 <span class="today-term">Rahu Kalam</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Rahu&#x27;s period: no new starts</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">16:27<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่และเลี่ยงการรักษาตัว</span>
+<span class="gd-slot-label">ช่วงเจ็บป่วย: อย่าเริ่มเรื่องใหม่ และเลี่ยงการรักษาที่รอได้</span>
 <span class="today-term">Rog choghadiya (illness)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->illness: avoided for new work</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->19:27</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ช่วงสูญเสีย: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
+<span class="gd-slot-label">ช่วงเสียมากกว่าได้: อย่าเริ่มเรื่องใหม่และอย่าใช้เงินก้อน</span>
 <span class="today-term">Kaal choghadiya (loss), night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->loss: avoided for new work</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">19:27<!-- -->–<!-- -->21:02</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงได้ผลกำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
+<span class="gd-slot-label">ช่วงได้กำไร: เหมาะกับธุรกิจ ซื้อของ และการเรียน</span>
 <span class="today-term">Labh choghadiya (gain), night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->gain, good for business and study</span>
 </li>
@@ -7162,7 +7162,7 @@
 <li class="good">
 <span class="gd-slot-time">22:38<!-- -->–<!-- -->24:00</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มงานดี</span>
+<span class="gd-slot-label">ช่วงมงคล: เหมาะกับงานแต่ง งานพิธี และการเริ่มเรื่องดีๆ</span>
 <span class="today-term">Shubh choghadiya (auspicious), night</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->auspicious, good for ceremonies and starts</span>
 </li>
@@ -7178,62 +7178,62 @@
 <div class="gd-art-head">
 <b>ตะวันตก</b> <span class="today-term">☉ ☽</span> <span class="grade fair">พอใช้</span>
 </div>
-<div class="small">วันนี้กลาง ๆ สำหรับ “เรื่องสำคัญทั่วไป” เรื่องทั่วไปทำได้</div>
+<div class="small">วันนี้กลางๆ สำหรับเรื่องสำคัญ เรื่องทั่วไปทำได้</div>
 <div class="small">เวลาดีที่สุด:<!-- --> <!-- -->12:12–13:09<span class="today-term">hour of Jupiter</span>
 </div>
 <div class="gd-slots">
 <div class="gd-bar" aria-hidden="true">
 <span class="gd-seg poor" style="left:0%;width:0.8333333333333334%" title="00:00–00:12 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
-<span class="gd-seg good" style="left:0.8333333333333334%;width:4.444444444444445%" title="00:12–01:16 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
+<span class="gd-seg good" style="left:0.8333333333333334%;width:4.444444444444445%" title="00:12–01:16 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ">
 </span>
-<span class="gd-seg good" style="left:5.277777777777778%;width:4.375%" title="01:16–02:19 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย">
+<span class="gd-seg good" style="left:5.277777777777778%;width:4.375%" title="01:16–02:19 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู">
 </span>
 <span class="gd-seg fair" style="left:9.652777777777779%;width:4.444444444444445%" title="02:19–03:23 พอใช้: ชั่วโมงพุธ: เหมาะกับการเขียน เซ็นเอกสาร ค้าขาย ส่งข่าว และเรียน">
 </span>
-<span class="gd-seg fair" style="left:14.097222222222221%;width:4.375%" title="03:23–04:26 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก">
+<span class="gd-seg fair" style="left:14.097222222222221%;width:4.375%" title="03:23–04:26 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ๆ และงานที่ต้องเจอคนมาก">
 </span>
-<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
+<span class="gd-seg poor" style="left:18.47222222222222%;width:4.375%" title="04:26–05:29 ไม่ดี: ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
-<span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
+<span class="gd-seg good" style="left:22.84722222222222%;width:0.6944444444444444%" title="05:29–05:39 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี">
 </span>
-<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:23.541666666666668%;width:3.75%" title="05:39–06:33 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:27.291666666666664%;width:3.888888888888889%" title="06:33–07:29 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:31.180555555555557%;width:3.958333333333333%" title="07:29–08:26 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:35.138888888888886%;width:3.958333333333333%" title="08:26–09:23 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:39.09722222222222%;width:3.888888888888889%" title="09:23–10:19 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:42.986111111111114%;width:3.958333333333333%" title="10:19–11:16 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
+<span class="gd-seg poor" style="left:46.94444444444444%;width:1.3888888888888888%" title="11:16–11:36 ไม่ดี: ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้">
 </span>
-<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
+<span class="gd-seg poor" style="left:48.333333333333336%;width:2.5%" title="11:36–12:12 ไม่ดี: ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
-<span class="gd-seg good" style="left:50.83333333333333%;width:3.958333333333333%" title="12:12–13:09 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
+<span class="gd-seg good" style="left:50.83333333333333%;width:3.958333333333333%" title="12:12–13:09 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี">
 </span>
 <span class="gd-seg poor" style="left:54.79166666666667%;width:3.958333333333333%" title="13:09–14:06 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
-<span class="gd-seg good" style="left:58.75%;width:3.888888888888889%" title="14:06–15:02 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
+<span class="gd-seg good" style="left:58.75%;width:3.888888888888889%" title="14:06–15:02 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ">
 </span>
-<span class="gd-seg good" style="left:62.638888888888886%;width:3.958333333333333%" title="15:02–15:59 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย">
+<span class="gd-seg good" style="left:62.638888888888886%;width:3.958333333333333%" title="15:02–15:59 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู">
 </span>
 <span class="gd-seg fair" style="left:66.59722222222221%;width:3.958333333333333%" title="15:59–16:56 พอใช้: ชั่วโมงพุธ: เหมาะกับการเขียน เซ็นเอกสาร ค้าขาย ส่งข่าว และเรียน">
 </span>
-<span class="gd-seg fair" style="left:70.55555555555556%;width:3.888888888888889%" title="16:56–17:52 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก">
+<span class="gd-seg fair" style="left:70.55555555555556%;width:3.888888888888889%" title="16:56–17:52 พอใช้: ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ๆ และงานที่ต้องเจอคนมาก">
 </span>
-<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
+<span class="gd-seg poor" style="left:74.44444444444444%;width:4.444444444444445%" title="17:52–18:56 ไม่ดี: ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้">
 </span>
-<span class="gd-seg good" style="left:78.88888888888889%;width:4.375%" title="18:56–19:59 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ">
+<span class="gd-seg good" style="left:78.88888888888889%;width:4.375%" title="18:56–19:59 ดี: ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี">
 </span>
 <span class="gd-seg poor" style="left:83.26388888888889%;width:4.375%" title="19:59–21:02 ไม่ดี: ชั่วโมงอังคาร: ใจร้อนกันง่าย เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนกีฬาและงานใช้แรงทำได้">
 </span>
-<span class="gd-seg good" style="left:87.63888888888889%;width:4.444444444444445%" title="21:02–22:06 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ">
+<span class="gd-seg good" style="left:87.63888888888889%;width:4.444444444444445%" title="21:02–22:06 ดี: ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ">
 </span>
-<span class="gd-seg good" style="left:92.08333333333333%;width:4.375%" title="22:06–23:09 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย">
+<span class="gd-seg good" style="left:92.08333333333333%;width:4.375%" title="22:06–23:09 ดี: ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู">
 </span>
 <span class="gd-seg fair" style="left:96.45833333333333%;width:3.5416666666666665%" title="23:09–24:00 พอใช้: ชั่วโมงพุธ: เหมาะกับการเขียน เซ็นเอกสาร ค้าขาย ส่งข่าว และเรียน">
 </span>
@@ -7256,14 +7256,14 @@
 <li class="good">
 <span class="gd-slot-time">00:12<!-- -->–<!-- -->01:16</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ</span>
+<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ</span>
 <span class="today-term">Hour of Sun (night hour 7 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Sun suits this: honours, standing, dealing with superiors</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">01:16<!-- -->–<!-- -->02:19</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย</span>
+<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู</span>
 <span class="today-term">Hour of Venus (night hour 8 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Venus suits this: love, marriage, beauty, pleasure</span>
 </li>
@@ -7277,70 +7277,70 @@
 <li class="fair">
 <span class="gd-slot-time">03:23<!-- -->–<!-- -->04:26</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก</span>
+<span class="gd-slot-label">ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ๆ และงานที่ต้องเจอคนมาก</span>
 <span class="today-term">Hour of Moon (night hour 10 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon: journeys, the public, home matters</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">04:26<!-- -->–<!-- -->05:29</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
+<span class="gd-slot-label">ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (night hour 11 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">05:29<!-- -->–<!-- -->05:39</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ</span>
+<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี</span>
 <span class="today-term">Hour of Jupiter (night hour 12 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Jupiter suits this: gain, law, good fortune</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">05:39<!-- -->–<!-- -->06:33</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Jupiter (night hour 12 of Monday)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">06:33<!-- -->–<!-- -->07:29</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Mars (day hour 1)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">07:29<!-- -->–<!-- -->08:26</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Sun (day hour 2)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">08:26<!-- -->–<!-- -->09:23</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Venus (day hour 3)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">09:23<!-- -->–<!-- -->10:19</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Mercury (day hour 4)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">10:19<!-- -->–<!-- -->11:16</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Moon (day hour 5)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">11:16<!-- -->–<!-- -->11:36</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ดวงจันทร์ว่างราศี (void of course): เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
+<span class="gd-slot-label">ดวงจันทร์อยู่ในช่วงว่าง: เรื่องที่เริ่มตอนนี้มักไม่เป็นผล พักผ่อนหรือทำงานประจำได้</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon void of course: what starts now comes to nothing</span>
 </li>
@@ -7348,14 +7348,14 @@
 <span class="gd-slot-time">11:36<!-- -->–<!-- -->12:12</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
 <span class="gd-slot-label">
-<b class="gd-now-tag">ตอนนี้<!-- --> </b>ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
+<b class="gd-now-tag">ตอนนี้<!-- --> </b>ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (day hour 6)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">12:12<!-- -->–<!-- -->13:09</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ</span>
+<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี</span>
 <span class="today-term">Hour of Jupiter (day hour 7)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Jupiter suits this: gain, law, good fortune</span>
 </li>
@@ -7369,14 +7369,14 @@
 <li class="good">
 <span class="gd-slot-time">14:06<!-- -->–<!-- -->15:02</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ</span>
+<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ</span>
 <span class="today-term">Hour of Sun (day hour 9)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Sun suits this: honours, standing, dealing with superiors</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">15:02<!-- -->–<!-- -->15:59</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย</span>
+<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู</span>
 <span class="today-term">Hour of Venus (day hour 10)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Venus suits this: love, marriage, beauty, pleasure</span>
 </li>
@@ -7390,21 +7390,21 @@
 <li class="fair">
 <span class="gd-slot-time">16:56<!-- -->–<!-- -->17:52</span>
 <span class="gd-slot-rate fair">พอใช้</span>
-<span class="gd-slot-label">ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ ๆ และงานที่ต้องเจอคนมาก</span>
+<span class="gd-slot-label">ชั่วโมงจันทร์: เหมาะกับเรื่องบ้าน ครอบครัว เดินทางใกล้ๆ และงานที่ต้องเจอคนมาก</span>
 <span class="today-term">Hour of Moon (day hour 12)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Moon: journeys, the public, home matters</span>
 </li>
 <li class="poor">
 <span class="gd-slot-time">17:52<!-- -->–<!-- -->18:56</span>
 <span class="gd-slot-rate poor">ไม่ดี</span>
-<span class="gd-slot-label">ชั่วโมงเสาร์: ช้าและหนัก เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
+<span class="gd-slot-label">ชั่วโมงเสาร์: อะไรๆ ก็ช้า เรื่องนี้รอชั่วโมงอื่นดีกว่า ส่วนงานเก็บกวาดหรือปิดงานเก่าทำได้</span>
 <span class="today-term">Hour of Saturn (night hour 1)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Saturn is a malefic: delays, burdens, endings</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">18:56<!-- -->–<!-- -->19:59</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และพิธีการ</span>
+<span class="gd-slot-label">ชั่วโมงพฤหัส: เหมาะกับเรื่องเงิน กฎหมาย การขยายงาน การขอความช่วยเหลือ และงานพิธี</span>
 <span class="today-term">Hour of Jupiter (night hour 2)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Jupiter suits this: gain, law, good fortune</span>
 </li>
@@ -7418,14 +7418,14 @@
 <li class="good">
 <span class="gd-slot-time">21:02<!-- -->–<!-- -->22:06</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขอเรื่องจากเจ้านาย เรื่องหน้าตาและสุขภาพ</span>
+<span class="gd-slot-label">ชั่วโมงอาทิตย์: เหมาะกับการสัมภาษณ์งาน ขออะไรจากเจ้านาย เรื่องชื่อเสียงและสุขภาพ</span>
 <span class="today-term">Hour of Sun (night hour 4)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Sun suits this: honours, standing, dealing with superiors</span>
 </li>
 <li class="good">
 <span class="gd-slot-time">22:06<!-- -->–<!-- -->23:09</span>
 <span class="gd-slot-rate good">ดี</span>
-<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของฟุ่มเฟือย</span>
+<span class="gd-slot-label">ชั่วโมงศุกร์: เหมาะกับความรัก ศิลปะ งานเลี้ยง ความงาม และซื้อของหรู</span>
 <span class="today-term">Hour of Venus (night hour 5)</span>
 <span class="gd-slot-why today-term">เหตุผล: <!-- -->Venus suits this: love, marriage, beauty, pleasure</span>
 </li>
@@ -7444,31 +7444,31 @@
 <div class="gd-art-head">
 <b>เลขศาสตร์</b> <span class="today-term">1–9</span> <span class="grade good">ดี</span>
 </div>
-<div class="small">วันนี้ดีสำหรับ “เรื่องสำคัญทั่วไป”</div>
-<p class="small muted gd-noslots">ศาสตร์นี้ดูทั้งวัน ไม่ได้แบ่งเป็นชั่วโมง</p>
+<div class="small">วันนี้ดีสำหรับเรื่องสำคัญ</div>
+<p class="small muted gd-noslots">ศาสตร์นี้ดูทั้งวัน ไม่แยกเป็นชั่วโมง</p>
 <button class="link-btn small">ทำไมได้คะแนนนี้</button>
 </div>
 </div>
-<p class="small muted">แต่ละศาสตร์ให้คะแนนชั่วโมงด้วยวิธีของตัวเอง ใช้เป็นความเชื่อไว้ประกอบการคิด ไม่ใช่คำสัญญาว่าจะเป็นอย่างนั้น</p>
+<p class="small muted">แต่ละศาสตร์มีวิธีให้คะแนนของตัวเอง เป็นความเชื่อส่วนบุคคล โปรดใช้วิจารณญาณ</p>
 <details class="today-details small">
 <summary>รายละเอียด: แต่ละศาสตร์นับชั่วโมงอย่างไร</summary>
-<p class="today-term">จีนและเกาหลีใช้สิบสองยามแบบจีน ไทยใช้ยามอัฐกาล ฮินดูใช้มุหูรตะและราหูกาล ตะวันตกใช้ชั่วโมงดาว ญี่ปุ่นใช้ช่วงเวลาของ 六曜 และจื่อเวยใช้ 流時</p>
+<p class="today-term">จีนและเกาหลีแบ่งวันเป็น 12 ยาม ไทยใช้ยามอัฐกาล อินเดียใช้มุหูรตะและราหูกาล ตะวันตกใช้ชั่วโมงดาว ญี่ปุ่นใช้ช่วงเวลาของ 六曜 และจื่อเวยใช้ 流時</p>
 </details>
 </details>
 <details class="today-luck">
 <summary>
 <h3>สีมงคลและเลขมงคลวันนี้</h3>
 </summary>
-<p class="small">คำนวณสำหรับ London 1987 โดยเฉพาะ ทุกศาสตร์เทียบวันนี้กับดวงของคนนี้</p>
+<p class="small">คิดจากดวงของ London 1987 โดยเฉพาะ</p>
 <section class="card luck-card">
 <h3>สีมงคลแบบไทยของคุณวันนี้<span class="luck-term"> <!-- -->ทักษา</span>
 </h3>
-<p class="luck-lead">วันนี้เด่นเรื่องครอบครัว คู่ครอง และคนรอบข้าง ใส่สีของเรื่องที่อยากให้หนุนวันนี้ และเลี่ยงสีที่ขึ้นว่าห้ามใช้</p>
-<p class="small muted">คุณเกิดวันอังคาร ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งบริวารในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง โดยตัดสีกาลกิณีของวันนี้ออกแล้ว</p>
+<p class="luck-lead">วันนี้เด่นเรื่องครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง</p>
+<p class="small muted">คุณเกิดวันอังคาร ดาวประจำวันนี้คือดาวอังคาร ซึ่งอยู่ตำแหน่งบริวารในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว</p>
 <table class="luck-table">
 <tbody>
 <tr>
-<th scope="row">การงาน อำนาจ ชนะคู่แข่ง<span class="luck-term"> <!-- -->เดช</span>
+<th scope="row">การงาน อำนาจ และการแข่งขัน<span class="luck-term"> <!-- -->เดช</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -7481,7 +7481,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">การเงิน โชคลาภ เสน่ห์<span class="luck-term"> <!-- -->ศรี</span>
+<th scope="row">การเงิน โชคลาภ และเสน่ห์<span class="luck-term"> <!-- -->ศรี</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -7494,7 +7494,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">ผู้ใหญ่เมตตา มีคนอุปถัมภ์<span class="luck-term"> <!-- -->มนตรี</span>
+<th scope="row">ผู้ใหญ่เมตตา มีคนคอยช่วย<span class="luck-term"> <!-- -->มนตรี</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -7507,7 +7507,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">สุขภาพ อายุยืน<span class="luck-term"> <!-- -->อายุ</span>
+<th scope="row">สุขภาพและอายุยืน<span class="luck-term"> <!-- -->อายุ</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -7520,7 +7520,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">ครอบครัว คู่ครอง คนรอบข้าง<span class="luck-term"> <!-- -->บริวาร</span>
+<th scope="row">ครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง<span class="luck-term"> <!-- -->บริวาร</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -7533,7 +7533,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">ทรัพย์สิน เงินเก็บ ความมั่นคง<span class="luck-term"> <!-- -->มูละ</span>
+<th scope="row">ทรัพย์สิน เงินเก็บ และความมั่นคง<span class="luck-term"> <!-- -->มูละ</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -7546,7 +7546,7 @@
 </td>
 </tr>
 <tr>
-<th scope="row">ความขยัน ความพากเพียร<span class="luck-term"> <!-- -->อุตสาหะ</span>
+<th scope="row">ความขยันและความอดทน<span class="luck-term"> <!-- -->อุตสาหะ</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -7559,7 +7559,7 @@
 </td>
 </tr>
 <tr class="avoid">
-<th scope="row">ห้ามใช้วันนี้<span class="luck-term"> <!-- -->กาลกิณี</span>
+<th scope="row">สีที่ควรเลี่ยงวันนี้<span class="luck-term"> <!-- -->กาลกิณี</span>
 </th>
 <td>
 <span class="luck-swatches">
@@ -7568,7 +7568,7 @@
 </span>เหลือง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->2</span>
-<span class="small muted luck-why">ดาวจันทร์เป็นดาวอับ (กาลกิณี) ทั้งของคุณและของวันนี้</span>
+<span class="small muted luck-why">ดาวจันทร์ไม่ถูกโฉลกทั้งกับคุณและกับวันนี้ (กาลกิณี)</span>
 </td>
 </tr>
 </tbody>
@@ -7577,7 +7577,7 @@
 <section class="card luck-card">
 <h3>สีตามธาตุจีนวันนี้<span class="luck-term"> <!-- -->五行</span>
 </h3>
-<p class="luck-lead">ธาตุของวันนี้คือธาตุน้ำ ซึ่งไม่เข้ากับคุณ ใส่สีมงคลของคุณเองช่วยถ่วง และอย่าใส่สีของวันมากนัก</p>
+<p class="luck-lead">ธาตุของวันนี้คือธาตุน้ำ ซึ่งไม่เข้ากับคุณ ใส่สีมงคลของคุณช่วยได้ และอย่าใส่สีของวันมากนัก</p>
 <p class="small muted">วันนี้ในปฏิทินจีนคือวัน 癸亥 (เสาวัน 日柱) อักษรตัวแรก 癸 บอกธาตุของวัน แล้วนำไปเทียบกับธาตุที่เป็นคุณ (用神) ในดวงปาจื้อของคุณ</p>
 <table class="luck-table">
 <tbody>
@@ -7608,16 +7608,16 @@
 </span>น้ำเงินเข้ม</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->1, 6</span>
-<span class="small muted luck-why">ธาตุของวัน ซึ่งแรงอยู่แล้ววันนี้</span>
+<span class="small muted luck-why">เป็นธาตุของวันนี้ ซึ่งแรงอยู่แล้ว</span>
 </td>
 </tr>
 </tbody>
 </table>
 </section>
 <section class="card luck-card">
-<h3>สีตามดาวแบบฮินดูของคุณวันนี้</h3>
-<p class="luck-lead">ดาวประจำวันนี้คือดาวอังคาร ซึ่งหนุนคุณ ใส่สีของดาวนี้ได้เลย</p>
-<p class="small muted">วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าเรือนที่ 5 และ 10 ของคุณ วันนี้จึงหนุนคุณ</p>
+<h3>สีตามดาวแบบอินเดียของคุณวันนี้</h3>
+<p class="luck-lead">ดาวประจำวันนี้คือดาวอังคาร ซึ่งช่วยคุณ ใส่สีของดาวนี้ได้เลย</p>
+<p class="small muted">วันนี้เป็นวันของดาวอังคาร นับจากลัคนาของคุณ ดาวนี้เป็นเจ้าของภพที่ 5 และ 10 ของคุณ วันนี้ดาวจึงช่วยคุณ</p>
 <table class="luck-table">
 <tbody>
 <tr>
@@ -7629,7 +7629,7 @@
 </span>แดง</span>
 </span>
 <span class="luck-numbers">เลข<!-- --> <!-- -->9</span>
-<span class="small muted luck-why">ดาวอังคาร เจ้าวันนี้ เป็นเจ้าเรือนที่ 5 และ 10 ของคุณ</span>
+<span class="small muted luck-why">ดาวอังคาร เจ้าวันนี้ เป็นเจ้าของภพที่ 5 และ 10 ของคุณ</span>
 </td>
 </tr>
 </tbody>
@@ -7637,7 +7637,7 @@
 </section>
 <section class="card luck-card">
 <h3>เลขศาสตร์ของคุณวันนี้</h3>
-<p class="luck-lead">วันนี้เหมาะกับเรื่องบ้าน ครอบครัว การดูแล ความงาม ปรับความสัมพันธ์ และเลี้ยงรับรอง ไม่ค่อยเหมาะกับยุ่งเรื่องของคนอื่น</p>
+<p class="luck-lead">วันนี้เหมาะจะอยู่กับครอบครัว ดูแลบ้าน เสริมสวย ปรับความเข้าใจ หรือชวนคนมากินข้าว ไม่ค่อยเหมาะกับการยุ่งเรื่องของคนอื่น</p>
 <p class="small muted">เลขวันส่วนตัวของคุณวันนี้คือ 6 คิดจากวันเกิดของคุณกับวันที่วันนี้</p>
 <table class="luck-table">
 <tbody>
@@ -7655,10 +7655,10 @@
 </tr>
 </tbody>
 </table>
-<p class="small muted">สีของเลขเป็นธรรมเนียมสมัยใหม่ และแต่ละตำราให้ไว้ไม่ตรงกัน</p>
+<p class="small muted">สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน</p>
 </section>
 <p class="small">
-<a href="#read">ดูสีมงคลประจำตัวตลอดชีวิตในหน้าดวงฉัน</a>
+<a href="#read">ดูสีมงคลประจำตัวได้ในหน้าดวงของฉัน</a>
 </p>
 </details>
 </div>

@@ -194,7 +194,7 @@ export default function ExportPage() {
         <p className="small muted">
           {lang === 'th' ? (
             <>
-              ต้องการแค่ผังดวงจีนพร้อมบล็อกข้อมูลสำหรับเครื่อง (bazi-chart/v1) ใช่ไหม ใช้ปุ่ม <b>Copy for Claude</b> ในส่วนดวงจีนของ<a href="#read">แท็บอ่านดวง</a>
+              ต้องการแค่ผังดวงจีนพร้อมบล็อกข้อมูลสำหรับเครื่อง (bazi-chart/v1) ใช่ไหม ใช้ปุ่ม <b>Copy for Claude</b> ในส่วนดวงจีนของ<a href="#read">หน้าดวงของฉัน</a>
             </>
           ) : (
             <>

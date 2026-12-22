@@ -9,6 +9,7 @@ import { PILLAR_KO, sajuChart, type SajuChart } from './chart.ts'
 import { seun, type SeunYear } from './daeun.ts'
 import PeriodCards from '../../core/ui/PeriodCards.tsx'
 import { usePickedInView } from '../../core/ui/pickedInView.ts'
+import { yearIn } from '../../i18n/dates.ts'
 import { pick, useLang, type Lang } from '../../i18n/lang.ts'
 import { SAJU_WORDS } from './words.ts'
 import { SAJU_VIEW } from './plainView.ts'
@@ -226,7 +227,7 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
             return (
               <>
                 <span className="period-note muted">
-                  {p.startYear}–{p.endYear + 1}
+                  {yearIn(p.startYear, lang)}–{yearIn(p.endYear + 1, lang)}
                 </span>
                 <span>{v.age(p.ageMan)}</span>
                 <span className="period-note muted">만 {p.ageMan} · 세는 {p.ageKorean}</span>
@@ -264,7 +265,7 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
           <tbody>
             {shown.map((s) => (
               <tr key={s.year} className={`v-${s.verdict}${s.year === yNow ? ' this-year' : ''}`}>
-                <td>{s.year}</td>
+                <td>{yearIn(s.year, lang)}</td>
                 <td>
                   {v.sign(el(STEM_INFO[s.stem].element), w.animal[s.branch])} <span className="saju-term">{gzKo(s.stem, s.branch)}</span>
                 </td>
@@ -287,7 +288,7 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
         <p className="small muted">
           {lang === 'th' ? (
             <>
-              <b>เวลา:</b> หมอดูเกาหลีอ่านชั่วโมงเกิดตามเวลาสุริยะจริง (진태양시) นาฬิกาเกาหลีตั้งตามเส้นแวง 135°E แต่โซลอยู่ราว 127°E ดวงอาทิตย์ที่โซลจึงช้ากว่านาฬิกาประมาณ 32 นาที แอป 만세력 ของเกาหลีจึงเลื่อนเส้นแบ่งชั่วโมงไปช้าลงราว 30 นาที (23:30, 01:30 และต่อไปเรื่อย ๆ) แอปนี้แก้ให้แบบเดียวกันกับทุกสถานที่เกิด เมื่อเปิดเวลาสุริยะของดวงซาจูเกาหลีไว้ในข้อมูลเกิด (ถ้าไม่ได้ตั้งแยก จะใช้ค่าเดียวกับดวงจีน){' '}
+              <b>เวลา:</b> หมอดูเกาหลีดูยามเกิดตามเวลาสุริยะจริง (진태양시) นาฬิกาเกาหลีตั้งตามเส้นแวง 135°E แต่โซลอยู่ราว 127°E ดวงอาทิตย์ที่โซลจึงช้ากว่านาฬิกาประมาณ 32 นาที แอป 만세력 ของเกาหลีจึงให้แต่ละยามเริ่มช้าลงราว 30 นาที (23:30 น. 01:30 น. ไปเรื่อยๆ) แอปนี้แก้ให้แบบเดียวกันกับทุกสถานที่เกิด เมื่อเปิดเวลาสุริยะของดวงซาจูเกาหลีไว้ในข้อมูลวันเกิด (ถ้าไม่ได้ตั้งแยก จะใช้ค่าเดียวกับดวงจีน){' '}
               {i.useTrueSolarTime && i.time ? <>ดวงนี้เปิดไว้: {corr < 0 ? 'ช้ากว่า' : 'เร็วกว่า'}นาฬิกา {Math.abs(corr)} นาที</> : <>ดวงนี้ปิดไว้ จึงใช้เวลาตามนาฬิกา</>}
             </>
           ) : (
@@ -302,7 +303,7 @@ function SajuChartCard({ c, years, now, yNow, lang }: { c: SajuChart; years: Seu
         <p className="small muted">
           {lang === 'th' ? (
             <>
-              <b>สำนักที่เลือก:</b> แอปนี้ตามสำนัก 자평 (子平) ซึ่งเป็นสายหลักของเกาหลี คือ 양순음역 (ก้านหยินเดินช่วงชีวิตถอยหลัง) ก้านแฝงแบบ 월률분야 หา 용신 ด้วย 억부 (ชั่งกำลัง) ก่อน จะให้ 조후 (ปรับร้อนหนาว) นำก็ต่อเมื่อเกิดหน้าหนาวแล้วแทบไม่มีไฟ หรือเกิดหน้าร้อนแล้วแทบไม่มีน้ำ และแสดง 12신살 ทั้งจากกิ่งปีและกิ่งวัน
+              <b>ตำราที่ใช้:</b> แอปนี้ใช้ตำรา 자평 (子平) ซึ่งเป็นตำราหลักของเกาหลี คือ 양순음역 (ก้านหยินเดินช่วงชีวิตถอยหลัง) ก้านแฝงแบบ 월률분야 หา 용신 ด้วย 억부 (ชั่งกำลัง) ก่อน จะให้ 조후 (ปรับร้อนหนาว) นำก็ต่อเมื่อเกิดหน้าหนาวแล้วแทบไม่มีไฟ หรือเกิดหน้าร้อนแล้วแทบไม่มีน้ำ และแสดง 12신살 ทั้งจากกิ่งปีและกิ่งวัน
             </>
           ) : (
             <>

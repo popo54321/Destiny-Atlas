@@ -24,18 +24,18 @@ export const GRADE_WORD: Record<Grade, Tr> = {
   Avoid: { en: 'Avoid', th: 'ควรเลี่ยง' },
 }
 
-/** Year ahead's month words. Its Thai for hard (หนัก) differs from Compatibility's (ยาก). */
+/** Year ahead's month words. Its Thai for hard (ต้องระวัง, as for the days) differs from Compatibility's (ยาก). */
 export const YEAR_TONE_WORD: Record<Tone, Tr> = {
   good: { en: 'Good', th: 'ดี' },
-  mixed: { en: 'Mixed', th: 'กลาง ๆ' },
-  hard: { en: 'Hard', th: 'หนัก' },
-  neutral: { en: 'Not rated', th: 'ไม่ให้คะแนน' },
+  mixed: { en: 'Mixed', th: 'กลางๆ' },
+  hard: { en: 'Hard', th: 'ต้องระวัง' },
+  neutral: { en: 'Not rated', th: 'ไม่ได้บอกว่าดีหรือร้าย' },
 }
 
 /** Compatibility's words; the copied text uses the English in lower case. */
 export const MATCH_TONE_WORD: Record<MatchTone, Tr> = {
   good: { en: 'Good', th: 'ดี' },
-  mixed: { en: 'Mixed', th: 'กลาง ๆ' },
+  mixed: { en: 'Mixed', th: 'กลางๆ' },
   hard: { en: 'Hard', th: 'ยาก' },
 }
 
@@ -44,7 +44,7 @@ export const MATCH_TONE_WORD: Record<MatchTone, Tr> = {
  * word the Thai differently, so the two stay apart.
  */
 export const GOOD_DAYS_IN_GROUP = { bazi: { en: 'Almanac and Bazi', th: 'ปฏิทินจีนและดวงจีน' } } as const satisfies Record<string, Tr>
-export const TODAY_IN_GROUP = { bazi: { en: 'Almanac and Bazi', th: 'ปฏิทินและดวงจีน' } } as const satisfies Record<string, Tr>
+export const TODAY_IN_GROUP = { bazi: { en: 'Almanac and Bazi', th: 'ปฏิทินจีนและดวงจีน' } } as const satisfies Record<string, Tr>
 
 /** One language of a word table, for the word sets that hold plain strings. Thai falls back to English, as `tr` does. */
 export function wordsIn<K extends string>(table: Record<K, Tr>, lang: Lang): Record<K, string> {

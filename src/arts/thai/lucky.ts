@@ -29,14 +29,14 @@ const THAI_PLANET: Record<ThaiPlanet, Tr> = {
 
 /** The ทักษา places in the order the occasions are shown, with what each is worn for. */
 const THAI_PLACES: { place: S.TaksaPlace; occasion: Tr }[] = [
-  { place: 'เดช', occasion: { en: 'Work, authority and winning', th: 'การงาน อำนาจ ชนะคู่แข่ง' } },
-  { place: 'ศรี', occasion: { en: 'Money, luck and charm', th: 'การเงิน โชคลาภ เสน่ห์' } },
-  { place: 'มนตรี', occasion: { en: 'Help from elders and bosses', th: 'ผู้ใหญ่เมตตา มีคนอุปถัมภ์' } },
-  { place: 'อายุ', occasion: { en: 'Health and long life', th: 'สุขภาพ อายุยืน' } },
-  { place: 'บริวาร', occasion: { en: 'Family, partner and the people around you', th: 'ครอบครัว คู่ครอง คนรอบข้าง' } },
-  { place: 'มูละ', occasion: { en: 'Property, savings and stability', th: 'ทรัพย์สิน เงินเก็บ ความมั่นคง' } },
-  { place: 'อุตสาหะ', occasion: { en: 'Hard work and persistence', th: 'ความขยัน ความพากเพียร' } },
-  { place: 'กาลกิณี', occasion: { en: 'Avoid', th: 'ห้ามใช้' } },
+  { place: 'เดช', occasion: { en: 'Work, authority and winning', th: 'การงาน อำนาจ และการแข่งขัน' } },
+  { place: 'ศรี', occasion: { en: 'Money, luck and charm', th: 'การเงิน โชคลาภ และเสน่ห์' } },
+  { place: 'มนตรี', occasion: { en: 'Help from elders and bosses', th: 'ผู้ใหญ่เมตตา มีคนคอยช่วย' } },
+  { place: 'อายุ', occasion: { en: 'Health and long life', th: 'สุขภาพและอายุยืน' } },
+  { place: 'บริวาร', occasion: { en: 'Family, partner and the people around you', th: 'ครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง' } },
+  { place: 'มูละ', occasion: { en: 'Property, savings and stability', th: 'ทรัพย์สิน เงินเก็บ และความมั่นคง' } },
+  { place: 'อุตสาหะ', occasion: { en: 'Hard work and persistence', th: 'ความขยันและความอดทน' } },
+  { place: 'กาลกิณี', occasion: { en: 'Avoid', th: 'สีที่ควรเลี่ยง' } },
 ]
 
 function thaiRows(from: ThaiPlanet): LuckRow[] {
@@ -66,7 +66,7 @@ export function thaiPersonLuck(birthPlanet: ThaiPlanet): ArtLuck {
     rows: thaiRows(birthPlanet),
     note: {
       en: 'These hold every day of your life. For the colour to wear on a given day, see the Today tab, which sets your own ทักษา against that day’s planet.',
-      th: 'ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่แท็บวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น',
+      th: 'ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น',
     },
   }
 }
@@ -77,7 +77,7 @@ export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): Ar
   if (birthPlanet) {
     const bad = (S.taksa(birthPlanet) as Record<S.TaksaPlace, ThaiPlanet>)['กาลกิณี']
     rows.push({
-      occasion: { en: 'Your own colour to avoid, every day', th: 'สีอับของคุณเอง ห้ามใช้ทุกวัน' },
+      occasion: { en: 'Your own colour to avoid, every day', th: 'สีที่คุณควรเลี่ยงทุกวัน' },
       term: 'กาลกิณี',
       colours: [THAI_COLOUR[bad]],
       numbers: [bad],
@@ -91,7 +91,7 @@ export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): Ar
     term: 'ทักษา',
     lead: {
       en: 'The colour to wear today for each kind of matter. Pick the row for what matters most to you today, and skip the colour to avoid.',
-      th: 'สีที่ควรใส่วันนี้ แยกตามเรื่อง เลือกแถวของเรื่องที่สำคัญกับคุณที่สุดวันนี้ และเลี่ยงสีที่ห้ามใช้',
+      th: 'สีที่ควรใส่วันนี้ แยกตามเรื่อง เลือกแถวของเรื่องที่สำคัญกับคุณที่สุดวันนี้ และเลี่ยงสีที่ไม่ถูกโฉลก',
     },
     basis: {
       en: `Today is ruled by ${THAI_PLANET[dayPlanet].en}. Counting the ทักษา from it gives the colour for each occasion; this is the chart printed in Thai newspapers.`,
@@ -103,14 +103,14 @@ export function thaiDayLuck(dayPlanet: ThaiPlanet, birthPlanet?: ThaiPlanet): Ar
 
 /** What each ทักษา place means when today's planet lands on it in your own ทักษา. */
 const PLACE_TODAY: Record<S.TaksaPlace, Tr> = {
-  บริวาร: { en: 'a day for family, your partner and the people around you', th: 'วันนี้เด่นเรื่องครอบครัว คู่ครอง และคนรอบข้าง' },
-  อายุ: { en: 'a day to look after your health and energy', th: 'วันนี้เด่นเรื่องสุขภาพและกำลังวังชา' },
-  เดช: { en: 'a strong day for work, authority and winning', th: 'วันนี้เด่นเรื่องงาน อำนาจ และการเอาชนะ' },
+  บริวาร: { en: 'a day for family, your partner and the people around you', th: 'วันนี้เด่นเรื่องครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง' },
+  อายุ: { en: 'a day to look after your health and energy', th: 'วันนี้เหมาะกับการดูแลสุขภาพ' },
+  เดช: { en: 'a strong day for work, authority and winning', th: 'วันนี้เด่นเรื่องงาน อำนาจ และการแข่งขัน' },
   ศรี: { en: 'a lucky day for money and charm', th: 'วันนี้เด่นเรื่องเงิน โชคลาภ และเสน่ห์' },
-  มูละ: { en: 'a day for property, savings and laying foundations', th: 'วันนี้เด่นเรื่องทรัพย์สิน เงินเก็บ และการวางรากฐาน' },
+  มูละ: { en: 'a day for property, savings and laying foundations', th: 'วันนี้เด่นเรื่องทรัพย์สิน เงินเก็บ และการสร้างฐานะ' },
   อุตสาหะ: { en: 'a day that rewards hard work', th: 'วันนี้ความขยันจะได้ผล' },
   มนตรี: { en: 'a day when elders and bosses are on your side', th: 'วันนี้ผู้ใหญ่และหัวหน้าเมตตา' },
-  กาลกิณี: { en: 'your unlucky day: go carefully and put off big starts', th: 'วันนี้เป็นวันอับของคุณ ควรระวัง และเลื่อนการเริ่มเรื่องใหญ่ออกไป' },
+  กาลกิณี: { en: 'your unlucky day: go carefully and put off big starts', th: 'วันนี้ไม่ถูกโฉลกกับคุณ (กาลกิณี) ทำอะไรให้ระวัง เรื่องใหญ่เลื่อนไปก่อน' },
 }
 
 /**
@@ -127,17 +127,17 @@ function thaiPersonDayLuck(dayPlanet: ThaiPlanet, birthPlanet: ThaiPlanet): ArtL
     .filter((r) => !r.avoid)
     .map((r) =>
       r.numbers![0] === todayBad
-        ? { ...r, avoid: true, why: { en: `skip it today: ${THAI_PLANET[todayBad].en} is the day's unlucky planet (กาลกิณี)`, th: `วันนี้งดไว้ก่อน ดาว${THAI_PLANET[todayBad].th}เป็นดาวอับของวันนี้ (กาลกิณี)` } }
+        ? { ...r, avoid: true, why: { en: `skip it today: ${THAI_PLANET[todayBad].en} is the day's unlucky planet (กาลกิณี)`, th: `วันนี้งดไว้ก่อน ดาว${THAI_PLANET[todayBad].th}ไม่ถูกโฉลกกับวันนี้ (กาลกิณี)` } }
         : r,
     )
   rows.push({
-    occasion: { en: 'Avoid today', th: 'ห้ามใช้วันนี้' },
+    occasion: { en: 'Avoid today', th: 'สีที่ควรเลี่ยงวันนี้' },
     term: 'กาลกิณี',
     colours: [...new Map([myBad, todayBad].map((p) => [THAI_COLOUR[p].hex, THAI_COLOUR[p]])).values()],
     numbers: [...new Set([myBad, todayBad])],
     why: {
       en: myBad === todayBad ? `${THAI_PLANET[myBad].en} is the unlucky planet (กาลกิณี) both for you and for today` : `${THAI_PLANET[myBad].en} is your own unlucky planet (กาลกิณี); ${THAI_PLANET[todayBad].en} is today's`,
-      th: myBad === todayBad ? `ดาว${THAI_PLANET[myBad].th}เป็นดาวอับ (กาลกิณี) ทั้งของคุณและของวันนี้` : `ดาว${THAI_PLANET[myBad].th}เป็นดาวอับ (กาลกิณี) ของคุณ ส่วนดาว${THAI_PLANET[todayBad].th}เป็นดาวอับของวันนี้`,
+      th: myBad === todayBad ? `ดาว${THAI_PLANET[myBad].th}ไม่ถูกโฉลกทั้งกับคุณและกับวันนี้ (กาลกิณี)` : `ดาว${THAI_PLANET[myBad].th}ไม่ถูกโฉลกกับคุณ (กาลกิณี) ส่วนดาว${THAI_PLANET[todayBad].th}ไม่ถูกโฉลกกับวันนี้`,
     },
     avoid: true,
   })
@@ -147,11 +147,11 @@ function thaiPersonDayLuck(dayPlanet: ThaiPlanet, birthPlanet: ThaiPlanet): ArtL
     term: 'ทักษา',
     lead: {
       en: `${cap(PLACE_TODAY[where].en)}. Wear the colour for what you want help with today, and skip the colours marked to avoid.`,
-      th: `${PLACE_TODAY[where].th} ใส่สีของเรื่องที่อยากให้หนุนวันนี้ และเลี่ยงสีที่ขึ้นว่าห้ามใช้`,
+      th: `${PLACE_TODAY[where].th} ใส่สีของเรื่องที่อยากให้ดีวันนี้ และเลี่ยงสีที่เขียนว่าควรเลี่ยง`,
     },
     basis: {
       en: `You were born on a ${THAI_PLANET[birthPlanet].en} day. Today's planet, ${THAI_PLANET[dayPlanet].en}, sits in your ${where}. The colours below are your own ทักษา, with today's กาลกิณี taken out.`,
-      th: `คุณเกิดวัน${THAI_PLANET[birthPlanet].th} ดาวประจำวันนี้คือดาว${THAI_PLANET[dayPlanet].th} ซึ่งอยู่ตำแหน่ง${where}ในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง โดยตัดสีกาลกิณีของวันนี้ออกแล้ว`,
+      th: `คุณเกิดวัน${THAI_PLANET[birthPlanet].th} ดาวประจำวันนี้คือดาว${THAI_PLANET[dayPlanet].th} ซึ่งอยู่ตำแหน่ง${where}ในทักษาของคุณ สีด้านล่างนับจากทักษาของคุณเอง และตัดสีกาลกิณีของวันนี้ออกแล้ว`,
     },
     rows,
   }

@@ -52,14 +52,14 @@ export const HOME_SIGNS: readonly Sign[] = [
     names: { en: 'A mirror breaks', th: 'กระจกเงาแตก', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '破镜' }] },
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'A mirror stands for its owner’s shadow or spirit, so a mirror that breaks or cracks at home warns that someone in the house may have bad luck or get hurt, or that the family may quarrel.', th: 'กระจกเงาเปรียบเหมือนเงาหรือขวัญของเจ้าของ ถ้ากระจกในบ้านแตกหรือร้าว เป็นลางว่าคนในบ้านอาจมีเคราะห์ บาดเจ็บ หรือทะเลาะกัน' } },
-      { tradition: 'western', tone: 'bad', meaning: { en: 'Seven years of bad luck. In 18th-century England it was also said to foretell a death in the family.', th: 'จะโชคร้ายไปเจ็ดปี ในอังกฤษศตวรรษที่ 18 ยังเชื่อว่าเป็นลางว่าจะมีคนในครอบครัวตาย' } },
+      { tradition: 'western', tone: 'bad', meaning: { en: 'Seven years of bad luck. In 18th-century England it was also said to foretell a death in the family.', th: 'จะโชคร้ายไปเจ็ดปี ที่อังกฤษในคริสต์ศตวรรษที่ 18 ยังเชื่อว่าเป็นลางว่าจะมีคนในครอบครัวเสียชีวิต' } },
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'A broken mirror stands for a relationship breaking, so a mirror is a poor gift. The saying “a broken mirror made whole” (破镜重圆) comes from an old story of a couple who split a bronze mirror when they were forced apart, and found each other again by the two halves.', th: 'กระจกแตกหมายถึงความสัมพันธ์แตกหัก จึงไม่นิยมให้กระจกเป็นของขวัญ สำนวน “กระจกแตกกลับมาประกบกัน” (破镜重圆) มาจากเรื่องเก่าของสามีภรรยาที่ถูกพรากจากกัน ทั้งคู่หักกระจกทองแดงคนละครึ่ง แล้วได้กลับมาพบกันเพราะกระจกสองซีกนั้น' } },
     ],
     undo: [
       { tradition: 'thai', text: { en: 'Sweep up every piece and throw them away out of sight, and don’t keep broken glass at home. Light incense and pray, give alms the next morning and pour water to share the merit (กรวดน้ำ), then buy a new mirror.', th: 'เก็บเศษให้หมดแล้วทิ้งให้พ้นตา อย่าเก็บกระจกแตกไว้ในบ้าน จุดธูปขอพร รุ่งเช้าใส่บาตรแล้วกรวดน้ำอุทิศให้เจ้ากรรมนายเวร จากนั้นซื้อกระจกบานใหม่' } },
       { tradition: 'western', text: { en: 'Gather up the pieces and bury them by moonlight.', th: 'เก็บเศษกระจกไปฝังตอนกลางคืนใต้แสงจันทร์' } },
     ],
-    known: { en: 'In England the belief is on record from 1777, and “seven years” first appears in print in 1813. The story that it goes back to the Romans is often told but has no early records behind it.', th: 'ในอังกฤษมีบันทึกความเชื่อนี้ตั้งแต่ปี 1777 และคำว่า “เจ็ดปี” เพิ่งพบในสิ่งพิมพ์ปี 1813 เรื่องที่เล่ากันว่ามาจากชาวโรมันไม่มีหลักฐานเก่ารองรับ' },
+    known: { en: 'In England the belief is on record from 1777, and “seven years” first appears in print in 1813. The story that it goes back to the Romans is often told but has no early records behind it.', th: 'ในอังกฤษมีบันทึกความเชื่อนี้ตั้งแต่ ค.ศ. 1777 และคำว่า “เจ็ดปี” เพิ่งพบในสิ่งพิมพ์เมื่อ ค.ศ. 1813 เรื่องที่เล่ากันว่ามาจากชาวโรมันไม่มีหลักฐานเก่ารองรับ' },
     sources: [S.sanookMirror, S.wikiMirror, S.wordMirror, S.scMirror, S.chinaGuide, S.zhMirror, S.arts],
   },
   {
@@ -86,10 +86,10 @@ export const HOME_SIGNS: readonly Sign[] = [
     topic: 'home',
     names: { en: 'You break a plate, bowl or glass', th: 'ทำจานชามแก้วแตก', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '碎碎平安' }] },
     readings: [
-      { tradition: 'chinese', tone: 'mixed', meaning: { en: 'Breaking a bowl or plate, above all at Chinese New Year, is said to break your luck for the year. Saying “broken pieces, peace” (碎碎平安), which sounds like “peace year after year” (岁岁平安), turns it into a good sign.', th: 'ทำถ้วยชามแตก โดยเฉพาะช่วงตรุษจีน ถือว่าโชคทั้งปีแตกไปด้วย แต่ถ้าพูดว่า “碎碎平安” (แตกเป็นชิ้น ๆ แต่ปลอดภัย) ซึ่งเสียงพ้องกับ “岁岁平安” (ปลอดภัยทุกปี) ก็กลายเป็นลางดี' } },
+      { tradition: 'chinese', tone: 'mixed', meaning: { en: 'Breaking a bowl or plate, above all at Chinese New Year, is said to break your luck for the year. Saying “broken pieces, peace” (碎碎平安), which sounds like “peace year after year” (岁岁平安), turns it into a good sign.', th: 'ทำถ้วยชามแตก โดยเฉพาะช่วงตรุษจีน ถือว่าโชคทั้งปีแตกไปด้วย แต่ถ้าพูดว่า “碎碎平安” (แตกเป็นชิ้นๆ แต่ปลอดภัย) ซึ่งเสียงพ้องกับ “岁岁平安” (ปลอดภัยทุกปี) ก็กลายเป็นลางดี' } },
       { tradition: 'western', where: { en: 'Germany', th: 'เยอรมนี' }, tone: 'good', meaning: { en: 'On the night before a wedding (Polterabend) guests smash china for the couple’s luck: “shards bring luck”. Glass and mirrors are not broken.', th: 'คืนก่อนแต่งงาน (โพลเทอร์อาเบนด์) แขกจะทุบเครื่องกระเบื้องให้คู่บ่าวสาวโชคดี “เศษแตกนำโชค” แต่ไม่ทุบแก้วหรือกระจก' } },
-      { tradition: 'western', where: { en: 'Greece', th: 'กรีซ' }, tone: 'good', meaning: { en: 'Smashing plates was a party custom, at its height in the 1960s and 1970s; today it lives on mostly at weddings, often with plaster plates.', th: 'การทุบจานเป็นธรรมเนียมงานรื่นเริงที่นิยมที่สุดช่วงทศวรรษ 1960 ถึง 1970 ทุกวันนี้เหลือในงานแต่งงานเป็นหลัก และมักใช้จานปูนปลาสเตอร์' } },
-      { tradition: 'western', where: { en: 'Jewish weddings', th: 'งานแต่งงานชาวยิว' }, tone: 'neutral', meaning: { en: 'The groom breaks a glass underfoot. It is not about luck: it recalls the destruction of the Temple in Jerusalem, so that joy is tempered.', th: 'เจ้าบ่าวเหยียบแก้วให้แตก ไม่ได้เกี่ยวกับโชค แต่เพื่อระลึกถึงพระวิหารในเยรูซาเลมที่ถูกทำลาย ให้ความยินดีมีความสำรวม' } },
+      { tradition: 'western', where: { en: 'Greece', th: 'กรีซ' }, tone: 'good', meaning: { en: 'Smashing plates was a party custom, at its height in the 1960s and 1970s; today it lives on mostly at weddings, often with plaster plates.', th: 'การทุบจานเป็นธรรมเนียมงานรื่นเริงที่นิยมที่สุดช่วง ค.ศ. 1960 ถึง 1979 ทุกวันนี้เหลือในงานแต่งงานเป็นหลัก และมักใช้จานปูนปลาสเตอร์' } },
+      { tradition: 'western', where: { en: 'Jewish weddings', th: 'งานแต่งงานชาวยิว' }, tone: 'neutral', meaning: { en: 'The groom breaks a glass underfoot. It is not about luck: it recalls the destruction of the Temple in Jerusalem, so that joy is tempered.', th: 'เจ้าบ่าวเหยียบแก้วให้แตก ไม่ได้เกี่ยวกับโชค แต่เพื่อระลึกถึงพระวิหารในเยรูซาเลมที่ถูกทำลาย จะได้ดีใจกันแต่พอดี' } },
     ],
     undo: [{ tradition: 'chinese', text: { en: 'Say 碎碎平安 straight away. If it happens on New Year’s Day, wrap the pieces in red paper, say something lucky and throw them out after the fifth day of the new year (破五).', th: 'พูด “碎碎平安” ทันที ถ้าแตกวันชิวอิด ให้ห่อเศษด้วยกระดาษแดง พูดคำมงคล แล้วรอทิ้งหลังวันที่ห้าของปีใหม่ (破五)' } }],
     sources: [S.chinaTimes, S.supertaste, S.polterabend, S.plates, S.jewishWedding],
@@ -98,8 +98,8 @@ export const HOME_SIGNS: readonly Sign[] = [
     id: 'shoes-on-table',
     topic: 'home',
     names: { en: 'You put new shoes on the table', th: 'วางรองเท้าใหม่บนโต๊ะ' },
-    readings: [{ tradition: 'western', where: { en: 'Britain, above all the North of England', th: 'อังกฤษ โดยเฉพาะทางเหนือ' }, tone: 'bad', meaning: { en: 'Bad luck: a death, or a bad day, a quarrel or losing your job.', th: 'โชคร้าย อาจมีคนตาย หรือวันนั้นจะซวย มีเรื่องทะเลาะ หรือตกงาน' } }],
-    known: { en: 'One story says that when a miner died at work, his shoes were put on the table as a mark of respect, so doing it at other times seemed to tempt fate. Others say shoes are simply dirty. No story is proven.', th: 'เรื่องหนึ่งเล่าว่าเมื่อคนงานเหมืองตายจากอุบัติเหตุ จะวางรองเท้าของเขาไว้บนโต๊ะเพื่อไว้อาลัย การวางรองเท้าบนโต๊ะในเวลาอื่นจึงเหมือนท้าโชคชะตา บางคนว่าแค่เพราะรองเท้าสกปรก ยังไม่มีเรื่องไหนพิสูจน์ได้' },
+    readings: [{ tradition: 'western', where: { en: 'Britain, above all the North of England', th: 'อังกฤษ โดยเฉพาะทางเหนือ' }, tone: 'bad', meaning: { en: 'Bad luck: a death, or a bad day, a quarrel or losing your job.', th: 'โชคร้าย อาจมีคนเสียชีวิต หรือวันนั้นจะเจอแต่เรื่องไม่ดี มีเรื่องทะเลาะ หรือตกงาน' } }],
+    known: { en: 'One story says that when a miner died at work, his shoes were put on the table as a mark of respect, so doing it at other times seemed to tempt fate. Others say shoes are simply dirty. No story is proven.', th: 'เรื่องหนึ่งเล่าว่าเมื่อคนงานเหมืองเสียชีวิตในที่ทำงาน จะวางรองเท้าของเขาไว้บนโต๊ะเพื่อไว้อาลัย การวางรองเท้าบนโต๊ะในเวลาอื่นจึงเหมือนท้าโชคชะตา บางคนว่าแค่เพราะรองเท้าสกปรก ยังไม่มีเรื่องไหนพิสูจน์ได้' },
     sources: [S.shoesTable],
   },
   {
@@ -108,8 +108,8 @@ export const HOME_SIGNS: readonly Sign[] = [
     names: { en: 'You stand chopsticks upright in rice', th: 'ปักตะเกียบในชามข้าว', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: '立て箸' }] },
     readings: [
       { tradition: 'japanese', tone: 'bad', meaning: { en: 'It looks like the bowl of rice with chopsticks standing in it that is set beside the dead (枕飯). Passing food from chopsticks to chopsticks is avoided too, because mourners pass the bones after a cremation that way.', th: 'ดูเหมือนข้าวที่ปักตะเกียบไว้ตั้งข้างศพ (枕飯) การส่งอาหารจากตะเกียบถึงตะเกียบก็ห้ามเช่นกัน เพราะเป็นวิธีที่ญาติส่งต่อกระดูกหลังเผาศพ' } },
-      { tradition: 'chinese', tone: 'bad', meaning: { en: 'It looks like the incense burned to feed the dead.', th: 'ดูเหมือนธูปที่จุดเซ่นคนตาย' } },
-      { tradition: 'korean', tone: 'bad', meaning: { en: 'It looks like the food offered at an ancestor’s grave.', th: 'ดูเหมือนอาหารที่ตั้งเซ่นที่หลุมศพบรรพบุรุษ' } },
+      { tradition: 'chinese', tone: 'bad', meaning: { en: 'It looks like the incense burned to feed the dead.', th: 'ดูเหมือนธูปที่จุดไหว้ผู้ล่วงลับ' } },
+      { tradition: 'korean', tone: 'bad', meaning: { en: 'It looks like the food offered at an ancestor’s grave.', th: 'ดูเหมือนอาหารที่ตั้งไหว้บรรพบุรุษที่ฮวงซุ้ย' } },
     ],
     undo: [{ tradition: 'japanese', text: { en: 'Simply lay the chopsticks down across the bowl or on their rest.', th: 'วางตะเกียบลงพาดชามหรือบนที่วางตะเกียบ' } }],
     sources: [S.nippon, S.chopsticks],
@@ -120,7 +120,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     names: { en: 'Someone gives you a clock or a watch', th: 'ได้นาฬิกาเป็นของขวัญ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '送钟' }] },
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'A watch for a partner is avoided: if it stops or breaks, people fear the relationship will end.', th: 'ไม่นิยมให้นาฬิกาคนรัก เพราะกลัวว่าถ้านาฬิกาหยุดเดินหรือพัง ความรักจะจบลงด้วย' } },
-      { tradition: 'chinese', tone: 'bad', meaning: { en: '“Give a clock” (送钟) sounds the same as “see someone to their death” (送终), so a clock is a taboo gift, above all for older people.', th: '“ให้นาฬิกา” (送钟) ออกเสียงเหมือน “ส่งคนตาย” (送终) นาฬิกาจึงเป็นของขวัญต้องห้าม โดยเฉพาะกับผู้สูงอายุ' } },
+      { tradition: 'chinese', tone: 'bad', meaning: { en: '“Give a clock” (送钟) sounds the same as “see someone to their death” (送终), so a clock is a taboo gift, above all for older people.', th: '“ให้นาฬิกา” (送钟) ออกเสียงเหมือน “ส่งท่านในวาระสุดท้าย” (送终) นาฬิกาจึงเป็นของขวัญต้องห้าม โดยเฉพาะกับผู้สูงอายุ' } },
     ],
     undo: [PAY_TH, { tradition: 'chinese', text: { en: 'The person who receives it pays a small sum, so it is a purchase, not a gift.', th: 'ผู้รับจ่ายเงินเล็กน้อย ถือว่าซื้อ ไม่ใช่ได้เป็นของขวัญ' } }],
     sources: [S.thairathGifts, S.fauxPas, S.koreaTimes, S.chinaGuide],
@@ -132,7 +132,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     readings: [
       { tradition: 'thai', tone: 'bad', meaning: { en: 'Knives, scissors and fragile glass are poor gifts for a partner: they stand for cutting the bond, or love that breaks easily.', th: 'มีด กรรไกร และของแก้วที่แตกง่าย ไม่ควรให้คนรัก เพราะหมายถึงตัดขาด หรือความรักที่แตกง่าย' } },
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'It suggests you want to cut the relationship.', th: 'สื่อว่าอยากตัดความสัมพันธ์' } },
-      { tradition: 'western', tone: 'bad', meaning: { en: 'A knife as a gift cuts the friendship between giver and receiver.', th: 'มีดเป็นของขวัญจะตัดมิตรภาพระหว่างผู้ให้กับผู้รับ' } },
+      { tradition: 'western', tone: 'bad', meaning: { en: 'A knife as a gift cuts the friendship between giver and receiver.', th: 'ให้มีดเป็นของขวัญ เชื่อว่าจะตัดมิตรภาพระหว่างคนให้กับคนรับ' } },
     ],
     undo: [PAY_TH, { tradition: 'western', text: { en: 'Give a coin back as “payment” for the knife.', th: 'ให้เหรียญคืนเป็น “ค่ามีด”' } }],
     sources: [S.thairathGifts, S.koreaTimes, S.chinaGuide, S.knife, S.fox],
@@ -142,7 +142,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     topic: 'home',
     names: { en: 'Someone gives you shoes', th: 'ได้รองเท้าเป็นของขวัญ' },
     readings: [
-      { tradition: 'thai', tone: 'bad', meaning: { en: 'Shoes given to a partner may make them walk away, and the couple split up.', th: 'ให้รองเท้าคนรัก เขาจะเดินจากไป แล้วเลิกกัน' } },
+      { tradition: 'thai', tone: 'bad', meaning: { en: 'Shoes given to a partner may make them walk away, and the couple split up.', th: 'ถ้าให้รองเท้าคนรัก เชื่อกันว่าเขาจะเดินจากไป แล้วเลิกกัน' } },
       { tradition: 'chinese', tone: 'bad', meaning: { en: 'Shoes (鞋, xié) sound like “evil” (邪), and suggest the person will walk away; partners avoid giving them.', th: 'รองเท้า (鞋 เสียง “เสีย”) ออกเสียงคล้าย “สิ่งชั่วร้าย” (邪) และสื่อว่าอีกฝ่ายจะเดินจากไป คู่รักจึงเลี่ยง' } },
       { tradition: 'korean', tone: 'bad', meaning: { en: 'Some Koreans believe shoes as a gift mean your partner will leave you.', th: 'คนเกาหลีบางส่วนเชื่อว่าให้รองเท้าแล้วคนรักจะทิ้งไป' } },
     ],
@@ -159,8 +159,8 @@ export const HOME_SIGNS: readonly Sign[] = [
   {
     id: 'gift-pears',
     topic: 'home',
-    names: { en: 'Someone gives you pears', th: 'ได้ลูกแพร์เป็นของขวัญ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '送梨' }] },
-    readings: [{ tradition: 'chinese', tone: 'bad', meaning: { en: 'Pear (梨, lí) sounds like “part” (离, lí), so pears hint at family or friends drifting apart. Mandarin oranges are the safe fruit to give.', th: 'ลูกแพร์ (梨 หลี) ออกเสียงเหมือน “จากกัน” (离 หลี) จึงสื่อว่าครอบครัวหรือเพื่อนจะแยกจากกัน ส้มเป็นผลไม้ที่ให้ได้ไม่ต้องกังวล' } }],
+    names: { en: 'Someone gives you pears', th: 'ได้สาลี่หรือลูกแพร์เป็นของขวัญ', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '送梨' }] },
+    readings: [{ tradition: 'chinese', tone: 'bad', meaning: { en: 'Pear (梨, lí) sounds like “part” (离, lí), so pears hint at family or friends drifting apart. Mandarin oranges are the safe fruit to give.', th: 'สาลี่ (梨 หลี) ออกเสียงเหมือน “จากกัน” (离 หลี) จึงสื่อว่าครอบครัวหรือเพื่อนจะแยกจากกัน ส้มเป็นผลไม้ที่ให้ได้ไม่ต้องกังวล' } }],
     sources: [S.koreaTimes, S.chinaGuide],
   },
   {
@@ -179,11 +179,11 @@ export const HOME_SIGNS: readonly Sign[] = [
     topic: 'home',
     names: { en: 'The number 13, and Friday the 13th', th: 'เลข 13 และวันศุกร์ที่ 13' },
     readings: [
-      { tradition: 'western', tone: 'bad', meaning: { en: 'Thirteen is unlucky: many buildings have no 13th floor, and 13 people at a table means one will die within the year. Friday the 13th is an unlucky day.', th: 'เลข 13 เป็นเลขอัปมงคล หลายตึกไม่มีชั้น 13 และถ้านั่งโต๊ะกัน 13 คน จะมีคนหนึ่งตายภายในปีนั้น วันศุกร์ที่ 13 เป็นวันโชคร้าย' } },
+      { tradition: 'western', tone: 'bad', meaning: { en: 'Thirteen is unlucky: many buildings have no 13th floor, and 13 people at a table means one will die within the year. Friday the 13th is an unlucky day.', th: 'เลข 13 เป็นเลขไม่เป็นมงคล หลายตึกไม่มีชั้น 13 และเชื่อว่าถ้านั่งโต๊ะเดียวกัน 13 คน จะมีคนหนึ่งเสียชีวิตภายในปีนั้น วันศุกร์ที่ 13 เป็นวันโชคร้าย' } },
       { tradition: 'western', where: { en: 'Spanish- and Greek-speaking countries', th: 'ประเทศที่พูดภาษาสเปนและกรีก' }, tone: 'bad', meaning: { en: 'The unlucky day is Tuesday the 13th instead.', th: 'วันโชคร้ายคือวันอังคารที่ 13 แทน' } },
       { tradition: 'western', where: { en: 'Italy', th: 'อิตาลี' }, tone: 'mixed', meaning: { en: 'Friday the 17th is the unlucky day, and 13 is mostly a lucky number.', th: 'วันศุกร์ที่ 17 คือวันโชคร้าย ส่วนเลข 13 ส่วนใหญ่ถือเป็นเลขดี' } },
     ],
-    known: { en: 'Friday and 13 were each thought unlucky on their own, and were joined only in the 19th century; the first mention in English is from 1869.', th: 'แต่เดิมวันศุกร์กับเลข 13 ต่างคนต่างไม่ดี เพิ่งถูกนำมารวมกันในศตวรรษที่ 19 การกล่าวถึงครั้งแรกในภาษาอังกฤษพบในปี 1869' },
+    known: { en: 'Friday and 13 were each thought unlucky on their own, and were joined only in the 19th century; the first mention in English is from 1869.', th: 'แต่เดิมวันศุกร์กับเลข 13 ต่างคนต่างไม่ดี เพิ่งนำมารวมกันในคริสต์ศตวรรษที่ 19 ในภาษาอังกฤษพบครั้งแรกเมื่อ ค.ศ. 1869' },
     sources: [S.thirteen, S.friday13],
   },
   {
@@ -192,7 +192,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     names: { en: 'Lucky numbers: 9 and 8', th: 'เลขมงคล 9 และ 8', local: [{ lang: { en: 'Chinese', th: 'จีน' }, text: '八' }] },
     readings: [
       { tradition: 'thai', tone: 'good', meaning: { en: 'Nine (เก้า, kao) sounds like “step forward” (ก้าว, kao), so it means progress. It also stands for the nine planets of Thai astrology.', th: 'เก้าเสียงพ้องกับ “ก้าว” หมายถึงความก้าวหน้า และยังหมายถึงดาวนพเคราะห์ทั้งเก้า' } },
-      { tradition: 'chinese', tone: 'good', meaning: { en: 'Eight (八, bā) sounds like “prosper” (發, fā), so it is very lucky: the Beijing Olympics opened on 8 August 2008 at 8:08 in the evening.', th: 'แปด (八 ปา) ออกเสียงคล้าย “รุ่งเรือง” (發 ฟา) จึงเป็นเลขมงคลมาก โอลิมปิกปักกิ่งเปิดวันที่ 8 เดือน 8 ปี 2008 เวลา 20:08 น.' } },
+      { tradition: 'chinese', tone: 'good', meaning: { en: 'Eight (八, bā) sounds like “prosper” (發, fā), so it is very lucky: the Beijing Olympics opened on 8 August 2008 at 8:08 in the evening.', th: 'แปด (八 ปา) ออกเสียงคล้าย “รุ่งเรือง” (發 ฟา) จึงเป็นเลขมงคลมาก โอลิมปิกปักกิ่งเปิดวันที่ 8 เดือน 8 ค.ศ. 2008 เวลา 20:08 น.' } },
     ],
     sources: [S.thairathNine, S.numerology],
   },
@@ -201,7 +201,7 @@ export const HOME_SIGNS: readonly Sign[] = [
     topic: 'home',
     names: { en: 'Which way your head points in bed', th: 'นอนหันหัวไปทางไหน', local: [{ lang: { en: 'Japanese', th: 'ญี่ปุ่น' }, text: '北枕' }] },
     readings: [
-      { tradition: 'thai', tone: 'bad', meaning: { en: 'Don’t sleep with your head to the west: it is the way of the sunset and of the life after death, and people fear bad luck from the spirits of the dead.', th: 'ห้ามนอนหันหัวไปทางทิศตะวันตก เพราะเป็นทิศพระอาทิตย์ตกและทิศของโลกหลังความตาย คนโบราณกลัวจะโชคร้ายจากวิญญาณคนตาย' } },
+      { tradition: 'thai', tone: 'bad', meaning: { en: 'Don’t sleep with your head to the west: it is the way of the sunset and of the life after death, and people fear bad luck from the spirits of the dead.', th: 'ห้ามนอนหันหัวไปทางทิศตะวันตก เพราะเป็นทิศพระอาทิตย์ตกและทิศของโลกหลังความตาย คนโบราณกลัวว่าวิญญาณผู้ล่วงลับจะทำให้โชคร้าย' } },
       { tradition: 'japanese', tone: 'bad', meaning: { en: 'Don’t sleep with your head to the north (北枕): the dead are laid that way, as the Buddha lay, head to the north and face to the west, when he died.', th: 'ห้ามนอนหันหัวไปทางทิศเหนือ (北枕) เพราะเป็นท่าวางศพ ตามท่าที่พระพุทธเจ้าทรงหันพระเศียรไปทางทิศเหนือและหันพระพักตร์ไปทางทิศตะวันตกตอนปรินิพพาน' } },
       { tradition: 'indian', tone: 'bad', meaning: { en: 'Vastu, the Indian art of building, advises against sleeping with your head to the north, said to bring poor sleep and headaches. East is best, then south.', th: 'วาสตุ ศาสตร์การสร้างบ้านของอินเดีย ห้ามนอนหันหัวไปทางทิศเหนือ เชื่อว่าจะนอนไม่หลับและปวดหัว ทิศตะวันออกดีที่สุด รองลงมาคือทิศใต้' } },
       { tradition: 'chinese', tone: 'mixed', meaning: { en: 'In feng shui it depends on you: your birth year gives your own health direction, and that is the way to point your head. The Lucky home page shows yours, under “Your good directions”. Some writers say north is best for everyone, but for about half of people it is one of their bad directions.', th: 'ฮวงจุ้ยว่าขึ้นกับแต่ละคน ปีเกิดบอกทิศสุขภาพประจำตัว ให้หันหัวไปทางนั้น ดูทิศของคุณได้ที่หน้าบ้านมงคล หัวข้อ "ทิศดีของคุณ" บางตำราว่าทิศเหนือดีที่สุดสำหรับทุกคน แต่คนราวครึ่งหนึ่งมีทิศเหนือเป็นทิศไม่ดี' } },

@@ -101,7 +101,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
     when: b('The 23rd day of the third Chinese lunar month, in April or May.', 'วันที่ 23 เดือน 3 ตามปฏิทินจีน ตรงกับเมษายนหรือพฤษภาคม'),
     whatFor: b(
       'Mazu keeps sailors and travellers safe. She was a girl from the coast of Fujian, and Chinese people who crossed the sea took her with them. In Taiwan people walk more than 300 km with her statue around this day.',
-      'เจ้าแม่ทับทิมคุ้มครองคนเดินเรือและคนเดินทาง ตำนานว่าท่านเป็นหญิงสาวชายฝั่งฮกเกี้ยน คนจีนที่ข้ามทะเลมาก็นำความนับถือท่านมาด้วย ที่ไต้หวันคนเดินแห่รูปเคารพกันไกลกว่า 300 กิโลเมตรในช่วงนี้',
+      'เจ้าแม่ทับทิมคุ้มครองคนเดินเรือและคนเดินทาง ตำนานเล่าว่าท่านเป็นหญิงสาวชายฝั่งฮกเกี้ยน คนจีนที่ข้ามทะเลมาก็นำความนับถือท่านมาด้วย ที่ไต้หวันคนเดินแห่รูปเคารพกันไกลกว่า 300 กิโลเมตรในช่วงนี้',
     ),
     offerings: [FRUIT_TEA],
     whatToDo: [b('Visit a shrine to Mazu and ask for a safe journey, for you or for someone far away.', 'ไปไหว้ที่ศาลเจ้าแม่ทับทิม ขอให้ตัวเองหรือคนที่อยู่ไกลเดินทางปลอดภัย'), b('Look for the shrine’s parade: many hold one around the day.', 'ดูว่าศาลเจ้ามีขบวนแห่ไหม หลายแห่งจัดช่วงวันนี้')],
@@ -141,7 +141,7 @@ export const CHINESE_GOD_DAYS: Festival[] = [
     when: b('The ninth day of the ninth Chinese lunar month, in October. In Thailand it falls at the end of the vegetarian festival.', 'วันที่ 9 เดือน 9 ตามปฏิทินจีน มักตรงกับเดือนตุลาคม ในไทยตรงกับช่วงท้ายเทศกาลกินเจ'),
     whatFor: b(
       'An old day for climbing a hill to leave bad luck behind. Families visit graves, and in China and Taiwan it is also a day to spend with grandparents.',
-      'วันเก่าแก่ที่คนขึ้นเขาเพื่อหนีเคราะห์ หลายครอบครัวไปไหว้หลุมศพบรรพบุรุษ ในจีนและไต้หวันยังเป็นวันของผู้สูงอายุ ลูกหลานไปหาปู่ย่าตายาย',
+      'วันเก่าแก่ที่คนขึ้นเขาเพื่อหนีเคราะห์ หลายครอบครัวไปไหว้ฮวงซุ้ยบรรพบุรุษ ในจีนและไต้หวันยังเป็นวันของผู้สูงอายุ ลูกหลานไปหาปู่ย่าตายาย',
     ),
     offerings: [b('Double Ninth cake, chrysanthemum tea or wine, and fruit.', 'ขนมฉงหยาง ชาหรือเหล้าดอกเบญจมาศ และผลไม้')],
     whatToDo: [b('Walk up a hill or a high place with your family.', 'ชวนครอบครัวเดินขึ้นเขาหรือที่สูง'), b('Visit or call your grandparents.', 'ไปหาหรือโทรหาปู่ย่าตายาย')],

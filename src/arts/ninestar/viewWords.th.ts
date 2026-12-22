@@ -2,6 +2,6 @@
 import type { NinestarViewWords } from './viewWords.types.ts'
 
 export const TH: NinestarViewWords = {
-  nineStarKi: 'ดาวเก้าดวง',
+  nineStarKi: 'เก้าดาว',
   profileReading: 'คำทำนายดวงกำเนิด',
 }

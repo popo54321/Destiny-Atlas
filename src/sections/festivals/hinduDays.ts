@@ -61,7 +61,7 @@ export const HINDU_DAYS: Festival[] = [
     names: { en: 'Rama Navami, birthday of Rama', th: 'รามนวมี (วันประสูติพระราม)', local: [hi('राम नवमी')] },
     culture: 'indian',
     when: when('The ninth day of the growing Moon in the month of Chaitra, in March or April.', 'ขึ้น 9 ค่ำ เดือนไจตระ ตรงกับมีนาคมหรือเมษายน'),
-    whatFor: b('The birthday of Rama, the hero of the Ramayana, whom Thais know from the Ramakien. People think about being fair and keeping one’s word.', 'วันประสูติพระราม ตัวเอกของรามายณะ ที่คนไทยรู้จักจากรามเกียรติ์ คนนิยมใช้วันนี้คิดเรื่องความยุติธรรมและการรักษาคำพูด'),
+    whatFor: b('The birthday of Rama, the hero of the Ramayana, whom Thais know from the Ramakien. People think about being fair and keeping one’s word.', 'วันประสูติพระราม ตัวเอกของรามายณะ ที่คนไทยรู้จักจากรามเกียรติ์ วันนี้คนนิยมคิดทบทวนเรื่องความยุติธรรมและการรักษาคำพูด'),
     offerings: [FLOWERS_LAMP, b('Panaka, water sweetened with jaggery, shared with everyone who comes.', 'ปานกะ น้ำหวานจากน้ำตาลอ้อย แจกให้ทุกคนที่มา')],
     whatToDo: [b('Read or listen to a part of the Ramayana.', 'อ่านหรือฟังรามายณะสักตอน'), b('Watch a parade, or share a free meal at a temple.', 'ไปดูขบวนแห่ หรือกินอาหารที่วัดแจก')],
     avoid: [FASTING],
@@ -122,7 +122,7 @@ export const HINDU_DAYS: Festival[] = [
   },
   {
     id: 'dhanteras',
-    names: { en: 'Dhanteras, the first day of Diwali', th: 'ธันเตรัส วันแรกของดิวาลี', local: [hi('धनतेरस')] },
+    names: { en: 'Dhanteras, the first day of Diwali', th: 'ธนเตรัส วันแรกของดิวาลี', local: [hi('धनतेरस')] },
     culture: 'indian',
     when: when('The 13th day of the shrinking Moon, about two days before Diwali.', 'แรม 13 ค่ำ ก่อนวันดิวาลีประมาณ 2 วัน'),
     whatFor: b('The day to open the home to Lakshmi, goddess of wealth. Families clean, light lamps and buy something made of metal for luck.', 'วันเปิดบ้านรับพระแม่ลักษมี เทวีแห่งโชคลาภ ครอบครัวทำความสะอาดบ้าน จุดตะเกียง และซื้อของที่เป็นโลหะเพื่อความเป็นมงคล'),

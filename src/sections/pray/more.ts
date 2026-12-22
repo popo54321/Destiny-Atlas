@@ -10,7 +10,7 @@ import type { Place } from './types.ts'
 const b = (en: string, th: string): Both => ({ en, th })
 
 const FREE = b('Free.', 'ไม่เสียค่าเข้า')
-const NOT_KNOWN = b('The hours are not known. Go in daylight.', 'ยังไม่ทราบเวลาเปิดปิด ควรไปตอนกลางวัน')
+const NOT_KNOWN = b('The hours are not known. Go in daylight.', 'ยังไม่รู้เวลาเปิดปิดแน่ชัด ควรไปตอนกลางวัน')
 const NO_MEAT = b('Don’t offer meat, or any food made with it.', 'ไม่ถวายเนื้อสัตว์หรือของคาว')
 const LEGS_AND_SHOULDERS = b('No shorts, short skirts, sleeveless tops or see-through clothes.', 'ไม่ใส่กางเกงขาสั้น กระโปรงสั้น เสื้อแขนกุด หรือผ้าบางมองทะลุ')
 const FEET = b('Don’t point your feet at the Buddha image, and don’t climb on it for a photo.', 'ไม่ชี้เท้าไปทางพระพุทธรูป และไม่ปีนขึ้นไปถ่ายรูป')
@@ -23,7 +23,7 @@ export const MORE: Record<string, More> = {
     hours: b('Every day, about 6:00 to 22:00.', 'ทุกวัน ราว 06:00–22:00 น.'),
     fee: b('Free. The offerings and the dancers are paid for separately.', 'ไม่เสียค่าเข้า ค่าของไหว้และค่ารำจ่ายแยก'),
     getThere: b('BTS Chit Lom, then a short walk along the skywalk to the Ratchaprasong crossing.', 'ลง BTS ชิดลม เดินตามสกายวอล์กไปทางแยกราชประสงค์ไม่ไกล'),
-    dont: [NO_MEAT, b('Don’t promise more than you can give. People believe a vow to Phra Phrom has to be kept.', 'ไม่บนเกินกว่าที่ทำได้ คนเชื่อกันว่าบนกับพระพรหมแล้วต้องแก้ให้ครบ')],
+    dont: [NO_MEAT, b('Don’t promise more than you can give. People believe a vow to Phra Phrom has to be kept.', 'ไม่บนเกินกว่าที่ทำได้ เชื่อกันว่าบนกับพระพรหมแล้วต้องแก้ให้ครบ')],
     visitNote: undefined,
   },
   'trimurti-shrine': {
@@ -93,7 +93,7 @@ export const MORE: Record<string, More> = {
   'ai-khai-wat-chedi': {
     hours: b('Every day, about 8:00 to 18:00.', 'ทุกวัน ราว 08:00–18:00 น.'),
     fee: FREE,
-    dont: [b('Don’t ask for several things at once. One visit, one wish.', 'ไม่ขอหลายเรื่องพร้อมกัน ไปหนึ่งครั้งขอเรื่องเดียว'), b('Don’t promise what you can’t give. People believe Ai Khai expects the vow to be kept.', 'ไม่บนเกินกว่าที่ทำได้ คนเชื่อกันว่าบนไอ้ไข่แล้วต้องแก้ตามที่พูด')],
+    dont: [b('Don’t ask for several things at once. One visit, one wish.', 'ไม่ขอหลายเรื่องพร้อมกัน ไปหนึ่งครั้งขอเรื่องเดียว'), b('Don’t promise what you can’t give. People believe Ai Khai expects the vow to be kept.', 'ไม่บนเกินกว่าที่ทำได้ เชื่อกันว่าบนไอ้ไข่แล้วต้องแก้ตามที่พูด')],
     thanks: [
       b('Light 1 stick of incense, say what you promised, and leave it. People give rooster statues, red drink, pastries, toys or firecrackers, whatever they named.', 'จุดธูป 1 ดอก บอกสิ่งที่บนไว้ แล้วถวาย ที่คนนำมาแก้บนมีไก่ปูนปั้น น้ำแดง ขนมเปี๊ยะ ของเล่น และประทัด ตามที่แต่ละคนบนไว้'),
       b('Set off firecrackers only at the place the temple has set aside, and let the staff help.', 'จุดประทัดเฉพาะจุดที่วัดจัดไว้ และให้เจ้าหน้าที่ช่วย'),
@@ -122,7 +122,7 @@ export const MORE: Record<string, More> = {
     hours: b('Every day, about 8:00 to 18:00.', 'ทุกวัน ราว 08:00–18:00 น.'),
     fee: b('200 baht for visitors from abroad (price seen in December 2026). Free for Thai people.', 'คนไทยไม่เสียค่าเข้า ชาวต่างชาติ 200 บาท (ราคาเมื่อเดือนธันวาคม 2569)'),
     getThere: b('MRT Sanam Chai, walk to Tha Tien pier, then a two-minute ferry across the river (5 baht).', 'ลง MRT สนามไชย เดินไปท่าเตียน แล้วนั่งเรือข้ามฟากราวสองนาที (5 บาท)'),
-    dont: [LEGS_AND_SHOULDERS, b('Don’t sit or stand on the walls and figures of the prang for a photo.', 'ไม่ขึ้นไปนั่งหรือยืนบนกำแพงและรูปปั้นขององค์ปรางค์เพื่อถ่ายรูป')],
+    dont: [LEGS_AND_SHOULDERS, b('Don’t sit or stand on the walls and figures of the prang for a photo.', 'ไม่ขึ้นไปนั่งหรือยืนบนกำแพงและรูปปั้นขององค์พระปรางค์เพื่อถ่ายรูป')],
     visitNote: undefined,
     sources: [MORE_SRC.watArunGuide],
   },
@@ -148,7 +148,7 @@ export const MORE: Record<string, More> = {
     howToPray: [
       b('Buy a set at the temple, or bring your own eight black things.', 'ซื้อชุดของไหว้ที่วัด หรือเตรียมของดำ 8 อย่างไปเอง'),
       b('Light the black incense, say your name, and ask Rahu to take the bad luck away and bring good luck.', 'จุดธูปดำ บอกชื่อตัวเอง แล้วขอให้พระราหูปัดเป่าเรื่องไม่ดี และให้พบเรื่องดีๆ'),
-      b('When the incense has burned down, take the food home to eat or leave it on the temple’s table.', 'เมื่อธูปหมดดอก จะลากลับไปกินหรือวางไว้ที่โต๊ะของวัดก็ได้'),
+      b('When the incense has burned down, take the food home to eat or leave it on the temple’s table.', 'เมื่อธูปหมดดอก จะลาของไหว้กลับไปกินหรือวางไว้ที่โต๊ะของวัดก็ได้'),
     ],
     offerings: [
       b('Eight black things, for example black grapes, black coffee, century eggs, black sticky rice, black beans, grass jelly, coconut-ash pudding and a black soft drink.', 'ของดำ 8 อย่าง เช่น องุ่นดำ กาแฟดำ ไข่เยี่ยวม้า ข้าวเหนียวดำ ถั่วดำ เฉาก๊วย ขนมเปียกปูน และน้ำอัดลมสีดำ'),
@@ -208,7 +208,7 @@ export const MORE: Record<string, More> = {
   // Abroad.
   'shwedagon-pagoda': {
     hours: b('Every day, 4:00–22:00. Last entry is at 21:45.', 'ทุกวัน 04:00–22:00 น. เข้าได้ถึง 21:45 น.'),
-    fee: b('Visitors from abroad pay at the gate. Reports of the price run from 10,000 to 20,000 kyat.', 'ชาวต่างชาติรวมคนไทยเสียค่าเข้าที่ประตู ราคาที่พบมีตั้งแต่ 10,000 ถึง 20,000 จ๊าต'),
+    fee: b('Visitors from abroad pay at the gate. Reports of the price run from 10,000 to 20,000 kyat.', 'คนไทยต้องเสียค่าเข้าที่ประตู ราคาที่พบมีตั้งแต่ 10,000 ถึง 20,000 จ๊าต'),
     dont: [b('No shoes and no socks, from the foot of the stairs.', 'ไม่ใส่รองเท้าและถุงเท้า ตั้งแต่เชิงบันได'), LEGS_AND_SHOULDERS],
     visitNote: b('The stone floor gets very hot at midday, so go early or in the evening. Look up the travel advice for Myanmar first.', 'พื้นหินร้อนมากตอนเที่ยง ไปเช้าหรือเย็นจะสบายกว่า ดูประกาศเรื่องการเดินทางไปเมียนมาก่อน'),
     sources: [MORE_SRC.shwedagonHours, MORE_SRC.yangon],

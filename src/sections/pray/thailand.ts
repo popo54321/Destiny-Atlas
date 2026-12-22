@@ -28,7 +28,7 @@ export const THAI_PLACES: Place[] = [
     askFor: ['work', 'money', 'luck', 'love', 'health', 'children', 'visa', 'house'],
     why: b(
       'The shrine went up in 1956 while the Erawan Hotel was being built, after accidents on the site. It is one of the busiest shrines in Bangkok. People say each face looks after something different: the first work and study, the second money and property, the third health, love and family, the fourth luck and children. People going to the United States on a work and travel visa also pray here before the visa interview.',
-      'ตั้งขึ้นในปี พ.ศ. 2499 ตอนสร้างโรงแรมเอราวัณ หลังเกิดอุบัติเหตุในที่ก่อสร้างหลายครั้ง เป็นศาลที่คนไปไหว้มากที่สุดแห่งหนึ่งในกรุงเทพฯ เชื่อกันว่าแต่ละพักตร์ดูแลคนละเรื่อง พักตร์แรกการงานและการเรียน พักตร์ที่สองเงินทองและบ้านที่ดิน พักตร์ที่สามสุขภาพ คู่ครอง และครอบครัว พักตร์ที่สี่โชคลาภและการมีลูก คนที่จะไปทำงานที่อเมริกาแบบเวิร์กแอนด์ทราเวลก็มาไหว้ก่อนสัมภาษณ์วีซ่า',
+      'ตั้งขึ้นในปี พ.ศ. 2499 ตอนสร้างโรงแรมเอราวัณ หลังเกิดอุบัติเหตุในที่ก่อสร้างหลายครั้ง เป็นศาลที่คนไปไหว้มากที่สุดแห่งหนึ่งในกรุงเทพฯ เชื่อกันว่าแต่ละพักตร์ดูแลคนละเรื่อง พักตร์แรกการงานและการเรียน พักตร์ที่สองเงินทองและบ้านที่ดิน พักตร์ที่สามสุขภาพ ความรัก และครอบครัว พักตร์ที่สี่โชคลาภและการมีลูก คนที่จะไปทำงานที่อเมริกาแบบเวิร์กแอนด์ทราเวลก็มาไหว้ก่อนสัมภาษณ์วีซ่า',
     ),
     howToPray: [
       b('Buy a set of incense, candles and flowers at the stall by the gate.', 'ซื้อชุดธูปเทียนดอกไม้ที่ซุ้มข้างประตู'),
@@ -438,7 +438,7 @@ export const THAI_PLACES: Place[] = [
     kind: 'buddhist-temple',
     country: 'thailand',
     region: b('Bangkok Yai, Bangkok (Thonburi side)', 'เขตบางกอกใหญ่ กรุงเทพฯ (ฝั่งธนบุรี)'),
-    deity: b('The main Buddha image in the chapel, below the temple’s tall spire (prang)', 'พระประธานในพระอุโบสถ ใต้พระปรางค์องค์ใหญ่'),
+    deity: b('The main Buddha image in the chapel, below the temple’s tall spire (prang)', 'พระประธานในพระอุโบสถ ใกล้พระปรางค์องค์ใหญ่'),
     askFor: ['work', 'study', 'visa'],
     why: b(
       'Arun means dawn, so people come to ask for a bright start: progress at work and in study. People say early morning is the best time to pray here. Thai students going abroad to work pray here for work to go well overseas.',
@@ -530,7 +530,7 @@ export const THAI_PLACES: Place[] = [
     country: 'thailand',
     region: b('Dan Sai, Loei', 'อ.ด่านซ้าย จ.เลย'),
     address: 'Man Riverbank, Dan Sai, Loei',
-    deity: b('A chedi built in the 1500s when the kingdoms of Ayutthaya and Lan Xang swore friendship', 'พระธาตุที่สร้างขึ้นในพุทธศตวรรษที่ 21 เมื่ออยุธยากับล้านช้างทำสัญญาเป็นไมตรีกัน'),
+    deity: b('A chedi built in the 1500s when the kingdoms of Ayutthaya and Lan Xang swore friendship', 'พระธาตุที่สร้างขึ้นในพุทธศตวรรษที่ 22 เมื่ออยุธยากับล้านช้างสาบานเป็นไมตรีกัน'),
     askFor: ['love'],
     why: b(
       'The name means “the chedi of two loves”, so people come to ask for love and a good life together.',

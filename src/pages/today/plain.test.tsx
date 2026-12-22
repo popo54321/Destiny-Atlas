@@ -76,7 +76,7 @@ describe('Today in plain words', () => {
 describe('hour words from the Good days list', () => {
   it('moves the art’s terms into the note', () => {
     expect(plainUse('ยามนี้นำอุปสรรคและความล่าช้า (化忌) มาที่เรื่องนี้ อย่าเริ่มตอนนี้')).toEqual({ text: 'ยามนี้นำอุปสรรคและความล่าช้า มาที่เรื่องนี้ อย่าเริ่มตอนนี้', terms: ['化忌'] })
-    expect(plainUse('ดาวเจ้ายามเป็นกาลกิณีของวันเกิดคุณ เลี่ยงเรื่องสำคัญทุกอย่าง')).toEqual({ text: 'ดาวเจ้ายามเป็นดาวอับของวันเกิดคุณ เลี่ยงเรื่องสำคัญทุกอย่าง', terms: ['กาลกิณี'] })
+    expect(plainUse('ดาวเจ้ายามไม่ถูกโฉลกกับวันเกิดของคุณ (กาลกิณี) เลี่ยงเรื่องสำคัญไปก่อน')).toEqual({ text: 'ดาวเจ้ายามไม่ถูกโฉลกกับวันเกิดของคุณ เลี่ยงเรื่องสำคัญไปก่อน', terms: ['กาลกิณี'] })
     expect(plainUse('This planet is your กาลกิณี, the unlucky one for your birth day: avoid anything important.').text).toBe('This planet is the unlucky one for your birth day: avoid anything important.')
     expect(plainUse('A lucky hour (morning).')).toEqual({ text: 'A lucky hour (morning).', terms: [] })
   })

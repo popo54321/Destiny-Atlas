@@ -6,13 +6,13 @@ import { LUNAR_MONTH_TH } from '../../arts/vedic/texts.th.ts'
 const thd = (n: number) => String(n).split('').map((c) => THAI_DIGIT[Number(c)]).join('')
 
 export const TH: MonthGridWords = {
-  culture: { thai: 'ไทย', chinese: 'จีน', japanese: 'ญี่ปุ่น', korean: 'เกาหลี', indian: 'ฮินดู', western: 'ตะวันตก' },
+  culture: { thai: 'ไทย', chinese: 'จีน', japanese: 'ญี่ปุ่น', korean: 'เกาหลี', indian: 'อินเดีย', western: 'ตะวันตก' },
   smallDate: {
     thai: 'วันข้างขึ้นข้างแรมแบบไทย',
     chinese: 'วันตามปฏิทินจันทรคติจีน',
     japanese: 'ชื่อวันดีวันร้ายที่ปฏิทินญี่ปุ่นพิมพ์ไว้ พร้อมโน้ตสั้นๆ ว่าดีตอนไหน',
     korean: 'วันตามปฏิทินจันทรคติเกาหลี (เดือน.วัน)',
-    indian: 'วันข้างขึ้นข้างแรมแบบฮินดู',
+    indian: 'วันข้างขึ้นข้างแรมแบบอินเดีย',
     western: 'รูปร่างของดวงจันทร์คืนนั้น',
   },
 
@@ -38,7 +38,7 @@ export const TH: MonthGridWords = {
   jaKey: 'คำเล็กๆ ในช่องวันแปลว่าอะไร',
 
   inShort: (w, d) => `${w ? 'ขึ้น' : 'แรม'} ${d}`,
-  inFull: (w, d, m, extra) => `${w ? 'ขึ้น' : 'แรม'} ${d} ค่ำ เดือน${m}${extra ? ' (เดือนแทรก)' : ''} ตามปฏิทินฮินดู`,
+  inFull: (w, d, m, extra) => `${w ? 'ขึ้น' : 'แรม'} ${d} ค่ำ เดือน${m}${extra ? ' (เดือนแทรก)' : ''} ตามปฏิทินอินเดีย`,
   inMonths: LUNAR_MONTH_TH,
   inSpecial: {
     Ekadashi: { label: 'เอกาทศี', note: 'เอกาทศี วันขึ้นหรือแรม 11 ค่ำ ชาวฮินดูหลายคนถือศีลอดหรืองดกินธัญพืช' },

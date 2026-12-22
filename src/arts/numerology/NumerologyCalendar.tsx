@@ -6,6 +6,7 @@ import { useActivePerson } from '../../people/usePerson.ts'
 import { isUnfilled } from '../../people/people.ts'
 import { ageOn, cycleAt, cycleLabel, dateNumbers, label, personalMonth, personalYear, single, universalMonth, universalYear, type DateNumbers, type YMD } from './numerology.ts'
 import { numerologyMonth, type NumDay } from './calendarDays.ts'
+import { yearIn } from '../../i18n/dates.ts'
 import { pick, tr, useLang } from '../../i18n/lang.ts'
 import { NUMEROLOGY_WORDS, type NumerologyWords } from './words.ts'
 import { NU_CAL } from './plainCalendar.ts'
@@ -62,7 +63,7 @@ export default function NumerologyCalendar({ day: hook }: { day?: CalendarDayHoo
       <MonthStep year={ym.year} month={ym.month} onChange={set} />
       <div className="controls">
         <label>
-          {pick(W).year} <NumberInput value={ym.year} min={1800} max={2200} size={6} onValue={(year) => set({ year })} />
+          {pick(W).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
           {pick(W).month}
@@ -84,7 +85,7 @@ export default function NumerologyCalendar({ day: hook }: { day?: CalendarDayHoo
               {pick(W).forLifePathPersonal(me.name, label(me.date.lifePath))} <b>{cycleLabel(py)}</b>
               {pick(W).personalMonth(w.yearThemeLc(py.value))}
               <b>{cycleLabel(pm)}</b>
-              {tr({ en: `, ${w.personalMonth[pm.value]}.`, th: ` ${w.personalMonth[pm.value]}` })}
+              {tr({ en: `, ${w.personalMonth[pm.value]}.`, th: ` เหมาะจะ${w.personalMonth[pm.value]}` })}
             </>
           )}
         </p>
@@ -127,7 +128,7 @@ export function DayDetail({ d, me, w }: { d: NumDay; me: Me | null; w: Numerolog
   return (
     <section className="detail">
       <h3>
-        {d.date.day} {MONTHS[d.date.month - 1]} {d.date.year}
+        {d.date.day} {MONTHS[d.date.month - 1]} {yearIn(d.date.year)}
       </h3>
       <p>
         <b>{pick(W).forEveryone}</b> {pick(W).generalMood(u.suits)}{' '}

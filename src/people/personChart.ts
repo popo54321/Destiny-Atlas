@@ -45,7 +45,7 @@ const pillarText = (c: ChartResult, k: 'day' | 'hour') => {
  *  Each note leads with everyday words; the pillars (辛未 day, 癸巳 hour) go in `term`, shown in small grey type. */
 export function timeNotes(form: FormState, ziHourRule: ZiHourRule, lang: Lang = 'en'): TimeNotes {
   const t = tFor(lang)
-  if (form.timeUnknown) return { solar: { text: t('Birth time unknown, so this setting has no effect.', 'ไม่ทราบเวลาเกิด ตัวเลือกนี้จึงไม่มีผล') } }
+  if (form.timeUnknown) return { solar: { text: t('Birth time unknown, so this setting has no effect.', 'ไม่รู้เวลาเกิด ตัวเลือกนี้จึงไม่มีผล') } }
   const out: TimeNotes = {}
   const slot = (b: string) => (lang === 'th' ? HOUR_RANGE_TH[b] : HOUR_RANGE[b])
   const hourName = (b: string) => t(`${b} ${BRANCH_INFO[b as Branch].animal} hour`, `ยาม ${b} ${ANIMAL_TH[b]}`)

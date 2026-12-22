@@ -73,7 +73,7 @@ describe('the shell on a computer', () => {
 
   it.each([
     ['en', ['Today', 'Me', 'Calendar', 'Together', 'More'], 'Settings', 'Skip to the page'],
-    ['th', ['วันนี้', 'ดวงฉัน', 'ปฏิทิน', 'สมพงษ์', 'เพิ่มเติม'], 'ตั้งค่า', 'ข้ามไปที่เนื้อหา'],
+    ['th', ['วันนี้', 'ดวงของฉัน', 'ปฏิทิน', 'ดวงคู่', 'เพิ่มเติม'], 'ตั้งค่า', 'ข้ามไปที่เนื้อหา'],
   ] as const)('draws the sidebar in place of the header and the bottom bar, in %s', (lang, labels, last, skip) => {
     show('today', 1280, lang)
     expect(box.querySelector('.app')?.classList.contains('layout-computer')).toBe(true)

@@ -17,7 +17,7 @@ export const ZIWEI_TOGETHER_TH: ZiweiTogetherWords = {
   stars: zwStars,
   life: 'ตัวคุณ (命宮)',
   lifeValue: (gz, m) => `${named(m)} (${m.stars.join(' ')} · ${gz})`,
-  body: 'ช่วงหลังของชีวิตเอนไปทาง (身宮)',
+  body: 'ช่วงหลังของชีวิตเน้นเรื่อง (身宮)',
   palace: (p) => `${area(p)} (${p})`,
   bureau: 'กลุ่มธาตุ (五行局)',
   bureauValue: (b) => `ธาตุ${ZW.bureau[b.n]} (${b.name})`,

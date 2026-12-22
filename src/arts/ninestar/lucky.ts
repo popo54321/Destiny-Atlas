@@ -23,9 +23,9 @@ function nineStarLuck(honmei: number, starName: string | Tr): ArtLuck {
     title: { en: 'Nine Star Ki 九星', th: 'เก้าดาว 九星' },
     basis: { en: `Your main star is ${name.en}. Its name carries its colour and its number.`, th: `ดาวประจำปีเกิดของคุณคือ ${name.th ?? name.en} ชื่อดาวบอกทั้งสีและเลขของดาว` },
     rows: [
-      { occasion: { en: 'Every day, your own star', th: 'ทุกวัน ดาวของคุณเอง' }, colours: [NS_COLOUR[honmei]], numbers: [honmei], why: { en: 'the colour in your star’s name', th: 'สีในชื่อดาวของคุณ' } },
+      { occasion: { en: 'Every day, your own star', th: 'ทุกวัน ดาวของคุณเอง' }, colours: [NS_COLOUR[honmei]], numbers: [honmei], why: { en: 'the colour in your star’s name', th: 'สีตามชื่อดาวของคุณ' } },
       {
-        occasion: { en: 'Support and recovery', th: 'มีคนหนุน ฟื้นตัว' },
+        occasion: { en: 'Support and recovery', th: 'ให้มีคนช่วยและฟื้นแรง' },
         colours: [...new Map(feeders.map((s) => [NS_COLOUR[s].hex, NS_COLOUR[s]])).values()],
         numbers: feeders,
         why: { en: 'stars whose element feeds yours (相生)', th: 'ดาวที่ธาตุหนุนธาตุของคุณ (相生)' },

@@ -140,13 +140,13 @@ describe('Calendar month grid', () => {
 
   it('opens a day in Thai, with the Thai date first for a Thai choice', () => {
     show('th', 'family:south')
-    expect(pills()).toEqual(['ไทย', 'ฮินดู'])
+    expect(pills()).toEqual(['ไทย', 'อินเดีย'])
     act(() => cell(24).click())
     const s = sheet()!
     expect(s.querySelector('h3')!.textContent).toBe('วันพฤหัสบดีที่ 24 ธันวาคม 2569')
     expect(s.textContent).toContain('ไทย: ขึ้น 15 ค่ำ เดือนอ้าย')
     expect(s.textContent).toContain('วันพระ หลายคนไปวัด')
-    expect(s.textContent).toContain('ฮินดู: ขึ้น 15 ค่ำ เดือนมารคศีรษะ ตามปฏิทินฮินดู')
+    expect(s.textContent).toContain('อินเดีย: ขึ้น 15 ค่ำ เดือนมารคศีรษะ ตามปฏิทินอินเดีย')
     expect(s.textContent).not.toContain('ปฏิทินจีนสำหรับคุณ')
     act(() => button('ปิด').click())
     expect(sheet()).toBeNull()

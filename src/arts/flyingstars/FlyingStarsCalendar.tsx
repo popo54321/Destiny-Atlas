@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import MonthStep from '../../calendar/MonthStep.tsx'
+import { yearIn } from '../../i18n/dates.ts'
 import { KEYS, useMonthState } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { activityWord } from '../../core/almanac/almanac.ts'
@@ -79,7 +80,7 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
       <MonthStep year={ym.year} month={ym.month} onChange={set} />
       <div className="controls">
         <label>
-          {pick(W, lang).year} <NumberInput value={ym.year} min={1800} max={2200} size={6} onValue={(year) => set({ year })} />
+          {pick(W, lang).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
           {pick(W, lang).month}
@@ -93,8 +94,8 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
       {!ok && <p className="error">{pick(W, lang).yearRange}</p>}
       {th ? (
         <p className="small muted">
-          แต่ละวันบอกดาวเหินประจำวันที่อยู่กลางผัง (日家紫白) เทพประจำวันในตงซู (建除十二神) และบอกว่าปฏิทินหนุนการย้ายบ้าน งานก่อสร้าง หรือการเริ่มงานหรือไม่ ป้ายสีเขียวคือสิ่งที่ปฏิทินหนุนในวันนั้น: <span className="fs-leg good">ย้าย</span> ย้ายบ้าน <span className="fs-leg good">สร้าง</span> รีโนเวตหรือขุดดิน <span className="fs-leg good">เริ่ม</span> เปิดกิจการหรือเริ่มงาน ส่วน <span className="fs-leg bad">เลี่ยง</span> คือวันปะทะเดือน (破) และวันที่ปฏิทินปิดทุกเรื่อง กดที่วันเพื่อดูว่าควรเลี่ยงอะไร วันนี้มีกรอบสีเข้ม
-          {me && <> มุมสีแดงคือวันที่ชงกับปีนักษัตรของ{me.name ? me.name : 'คุณ'} (ปี{w.animal[BRANCHES.indexOf(me.yearBranch)]}) อย่าทำเรื่องใหญ่ในวันนั้น</>}
+          แต่ละวันเหมาะกับอะไร ดูจากป้าย <span className="fs-leg good">ย้าย</span> ย้ายบ้าน <span className="fs-leg good">สร้าง</span> รีโนเวตหรือขุดดิน <span className="fs-leg good">เริ่ม</span> เปิดกิจการหรือเริ่มงาน <span className="fs-leg bad">เลี่ยง</span> วันที่ไม่ควรเริ่มเรื่องใหญ่ กดที่วันเพื่อดูรายละเอียด
+          {me && <> มุมสีแดงคือวันที่ชงกับปีนักษัตรของ{me.name ? ` ${me.name} ` : 'คุณ '}(ปี{w.animal[BRANCHES.indexOf(me.yearBranch)]}) อย่าทำเรื่องใหญ่ในวันนั้น</>}
         </p>
       ) : (
         <p className="small muted">
@@ -138,7 +139,7 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
             {tr(
               {
                 en: 'Five Yellow (五黃, yellow squares) and the Sickness Star (二黑, grey squares) are the two stars to keep quiet. Do not start renovation or drilling in their sectors, nor where the Grand Duke (太歲), the Year Breaker (歲破), the Month Breaker (月破) or the Three Killings (三煞) fall. Sectors are measured from the centre of the home, south at the top.',
-                th: 'ห้าเหลือง (五黃 ช่องสีเหลือง) และดาวโรค (二黑 ช่องสีเทา) เป็นสองดาวที่ต้องปล่อยให้สงบ อย่าเริ่มรีโนเวตหรือเจาะผนังในมุมของสองดาวนี้ และในมุมที่ไท้ส่วย (太歲) ทิศปะทะปี (歲破) ทิศปะทะเดือน (月破) หรือสามสังหาร (三煞) ตกอยู่ ทุกมุมวัดจากกลางบ้าน ทิศใต้อยู่ด้านบน',
+                th: 'ช่องสีเหลือง (ห้าเหลือง 五黃) และช่องสีเทา (ดาวโรค 二黑) คือมุมที่ควรให้สงบไว้ อย่าเริ่มรีโนเวตหรือเจาะผนังตรงนั้น รวมถึงมุมของไท้ส่วย (太歲) ทิศปะทะปี (歲破) ทิศปะทะเดือน (月破) และทิศที่ห้ามหันหลังให้ (三煞) ทุกมุมวัดจากกลางบ้าน ทิศใต้อยู่ด้านบน',
               },
               lang,
             )}
@@ -151,7 +152,7 @@ export default function FlyingStarsCalendar({ day: hook }: { day?: CalendarDayHo
                 {th ? (
                   <>
                     <p>
-                      <b>ปี {thaiYear(y.solarYear)}:</b> 五黃 อยู่{where(y.afflictions.five)} 二黑 อยู่{where(y.afflictions.two)} ไท้ส่วย 太歲 อยู่ที่ {y.afflictions.taiSui.zh} ({Math.round(y.afflictions.taiSui.centre)}°) ทิศปะทะปี 歲破 อยู่ที่ {y.afflictions.breaker.zh} สามสังหาร 三煞 อยู่{where(y.afflictions.sanSha.palace)} ({y.afflictions.sanSha.mountains}) ที่โต๊ะทำงาน อย่าหันหน้าเข้าหาไท้ส่วย และอย่านั่งหันหลังให้สามสังหาร
+                      <b>ปี {thaiYear(y.solarYear)}:</b> 五黃 อยู่{where(y.afflictions.five)} 二黑 อยู่{where(y.afflictions.two)} ไท้ส่วย 太歲 อยู่ที่ {y.afflictions.taiSui.zh} ({Math.round(y.afflictions.taiSui.centre)}°) ทิศปะทะปี 歲破 อยู่ที่ {y.afflictions.breaker.zh} สามสังหาร 三煞 อยู่{where(y.afflictions.sanSha.palace)} ({y.afflictions.sanSha.mountains}) เวลาทำงานให้นั่งหันหลังให้ไท้ส่วย หรือหันหน้าไปทางสามสังหาร
                     </p>
                     <p>
                       <b>เดือนนี้:</b> 五黃 อยู่{where(m.afflictions.five)} 二黑 อยู่{where(m.afflictions.two)} ทิศปะทะเดือน 月破 อยู่ที่ {m.afflictions.breaker.zh} 三煞 ประจำเดือนอยู่{where(m.afflictions.sanSha.palace)}
@@ -195,7 +196,7 @@ function HomeNote({ h, y, m, w, lang }: { h: Home; y: Overlay; m: Overlay; w: Fl
     const at = (p: Palace) => (p === 'C' ? 'กลางบ้าน' : `ทิศ${P[p]} (ดาวกำเนิด ${c.mountainStars[p]}/${c.facingStars[p]})`)
     return (
       <p>
-        <b>{h.name}:</b> เลข 5 ประจำปีอยู่{at(y.afflictions.five)} เลข 5 ประจำเดือนอยู่{at(m.afflictions.five)} เลข 2 ประจำเดือนอยู่{at(m.afflictions.two)} ดาวที่ดีที่สุดตอนนี้ (ดาวประจำยุค {ruling}) เดือนนี้จรไป{visit === 'C' ? 'กลางบ้าน' : `ทิศ${P[visit]}`}
+        <b>{h.name}:</b> เลข 5 ประจำปีอยู่{at(y.afflictions.five)} เลข 5 ประจำเดือนอยู่{at(m.afflictions.five)} เลข 2 ประจำเดือนอยู่{at(m.afflictions.two)} ดาวที่ดีที่สุดตอนนี้ (ดาวประจำยุค {ruling}) เดือนนี้อยู่{visit === 'C' ? 'กลางบ้าน' : `ทิศ${P[visit]}`}
       </p>
     )
   }
@@ -243,7 +244,7 @@ export function DayDetail({ d, clash, w, lang }: { d: FsDay; clash: boolean; w: 
       <p className="small">
         {th ? (
           <>
-            ดาวประจำวันเลข <b style={{ color: STARS[d.star].hex }}>{d.star}</b> อยู่กลางผัง ดาวประจำวันมีผลเบา ใช้กับงานเล็กและธุระใกล้ ๆ และมีผลมากที่สุดเมื่อเพิ่มเลข 5 หรือ 2 ให้มุมที่มีเลขนั้นอยู่แล้ว
+            ดาวประจำวันเลข <b style={{ color: STARS[d.star].hex }}>{d.star}</b> อยู่กลางผัง ดาวประจำวันมีผลแค่เล็กน้อยกับงานเล็กๆ และธุระใกล้ๆ แต่จะมีผลมากขึ้นถ้าตรงกับมุมที่มีเลข 5 หรือ 2 อยู่แล้ว
           </>
         ) : (
           <>

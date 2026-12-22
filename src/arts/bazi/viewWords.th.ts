@@ -1,4 +1,5 @@
 // The Thai words of the Bazi reading views. The English is in viewWords.ts.
+import { thaiYear } from '../../i18n/thai.ts'
 import type { BaziViewWords } from './viewWords.types.ts'
 
 export const TH: BaziViewWords = {
@@ -17,15 +18,15 @@ export const TH: BaziViewWords = {
   showTheTenYears: 'ดูสิบปีในวัยจรนี้',
   age: 'อายุ',
   now: 'ตอนนี้',
-  periodTapHelp: 'แตะช่วงไหนก็ได้เพื่อดูทีละปีในช่วงนั้น คำบนคือเรื่องเด่นของห้าปีแรก คำล่างคือเรื่องเด่นของห้าปีหลัง สีเขียวคือช่วงที่ดีสำหรับคุณ สีทองคือมีทั้งดีและไม่ดี สีแดงคือช่วงที่ต้องออกแรงมาก',
-  yearByYear: (startYear, endYear) => `ทีละปี ${startYear}–${endYear}`,
+  periodTapHelp: 'กดช่วงไหนก็ได้เพื่อดูทีละปี คำบนคือเรื่องเด่นของ 5 ปีแรก คำล่างคือของ 5 ปีหลัง สีเขียวคือช่วงดี สีทองคือกลางๆ สีแดงคือช่วงที่ต้องระวัง',
+  yearByYear: (startYear, endYear) => `ทีละปี ${thaiYear(Number(startYear))}–${thaiYear(Number(endYear))}`,
   yearlyPillarsIn: 'ปีจร 流年 ในวัยจร',
   year: 'ปี',
   overall: 'ภาพรวม',
   whatToExpect: 'สิ่งที่น่าจะเกิด',
-  detailsForBaziReaders: 'รายละเอียดสำหรับคนที่อ่านดวงจีนเป็น',
+  detailsForBaziReaders: 'รายละเอียดสำหรับคนที่ดูดวงจีนเป็น',
   notes: 'หมายเหตุ',
-  noCommonSymbolicStars: 'ดวงนี้ไม่มีดาวที่พบบ่อย',
+  noCommonSymbolicStars: 'ดวงนี้ไม่มีดาวพิเศษที่พบกันบ่อย',
   noCombinationsOrClashes: 'เสาในดวงของคุณไม่มีการประสานหรือการชงกัน',
   mingGua: 'เลขกัว',
   profileReading: 'คำทำนายดวงกำเนิด 八字批命',

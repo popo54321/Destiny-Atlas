@@ -75,7 +75,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     country: 'singapore',
     region: b('Telok Ayer, Singapore', 'ย่านเตล็อกอาเยอร์ สิงคโปร์'),
     address: 'Near Telok Ayer MRT, Singapore',
-    deity: b('Several Chinese gods: Tsai Shen Yeh (god of wealth), Nezha, Guanyin, Guan Yu, and Tao Bo, the goddess who looks after fate', 'เทพจีนหลายองค์ ไฉ่ซิงเอี๊ย (เทพแห่งโชคลาภ) เทพนาจา เจ้าแม่กวนอิม เทพกวนอู และพระแม่เต๋าบ้อ ผู้ดูแลโชคชะตา'),
+    deity: b('Several Chinese gods: Tsai Shen Yeh (god of wealth), Nezha, Guanyin, Guan Yu, and Tao Bo, the goddess who looks after fate', 'เทพจีนหลายองค์ ไฉ่ซิงเอี๊ย (เทพแห่งโชคลาภ) เทพนาจา เจ้าแม่กวนอิม เทพเจ้ากวนอู และพระแม่เต๋าบ้อ ผู้ดูแลโชคชะตา'),
     askFor: ['luck', 'money'],
     why: b(
       'A small shrine with many gods under one roof, among them the god of wealth and the goddess of fate. People come here to ask for luck and money.',
@@ -98,7 +98,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     askFor: ['children'],
     why: b(
       'A sacred cave going back to the 11th century, on the list of places waiting to be named a UNESCO World Heritage Site. Couples who want a baby come here. People wash their face and hands with the water of the pools for good fortune, or pray to the goddess Hariti, whom local people ask for children.',
-      'ถ้ำศักดิ์สิทธิ์ที่มีมาตั้งแต่ศตวรรษที่ 11 อยู่ในรายชื่อที่รอขึ้นทะเบียนมรดกโลกของยูเนสโก คู่รักที่อยากมีลูกนิยมมาที่นี่ คนใช้น้ำในสระล้างหน้าล้างมือเพื่อความเป็นสิริมงคล หรือไปไหว้พระแม่หาริตี ที่คนท้องถิ่นมาขอลูก',
+      'ถ้ำศักดิ์สิทธิ์ที่มีมาตั้งแต่คริสต์ศตวรรษที่ 11 อยู่ในรายชื่อที่รอขึ้นทะเบียนมรดกโลกของยูเนสโก คู่รักที่อยากมีลูกนิยมมาที่นี่ คนใช้น้ำในสระล้างหน้าล้างมือเพื่อความเป็นสิริมงคล หรือไปไหว้พระแม่หาริตี ที่คนท้องถิ่นมาขอลูก',
     ),
     howToPray: [b('Wash your face and hands with the water from the pools in the courtyard, in front of the cave. Don’t drink it.', 'ใช้น้ำจากสระที่ลานหน้าถ้ำล้างหน้าล้างมือ เพื่อความเป็นสิริมงคล ไม่ควรดื่ม'), b('Or pray at the statue of Hariti, to the left of the cave.', 'หรือไหว้ขอพรที่รูปพระแม่หาริตี ทางซ้ายของถ้ำ'), ONE_WISH],
     offerings: [b('Flowers, if you like. No special offering is needed.', 'ดอกไม้ ถ้าต้องการ ไม่ต้องมีของไหว้พิเศษ')],
@@ -161,7 +161,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     askFor: ['safety', 'work', 'money'],
     why: b(
       'Its oldest hall dates from 1488, and the temple is part of Macau’s UNESCO World Heritage Site. Legend says a young woman called Ling Ma crossed the sea in a storm that sank every boat but hers, then vanished on landing, so people built the temple to her as the sea goddess. Today people ask for safe travel and a smooth life, and for work and money; it suits anyone starting something new or changing jobs. A large rock here is said to bring money if you rub a banknote on it and carry the note with you.',
-      'หอที่เก่าที่สุดสร้างเมื่อ ค.ศ. 1488 และวัดเป็นส่วนหนึ่งของมรดกโลกของมาเก๊า ตำนานเล่าว่าหญิงสาวชื่อหลิงม่าข้ามทะเลแล้วเจอพายุ เรือลำอื่นจมหมด เหลือแต่ลำที่นางนั่ง พอถึงฝั่งนางก็หายไป คนจึงเชื่อว่านางเป็นเทพธิดาแห่งท้องทะเลและสร้างวัดถวาย ทุกวันนี้คนมาขอให้เดินทางปลอดภัย ชีวิตราบรื่น และขอเรื่องงานกับเงิน เหมาะกับคนที่กำลังเริ่มอะไรใหม่หรือย้ายงาน ในวัดมีหินก้อนใหญ่ เชื่อกันว่าถ้าเอาธนบัตรไปลูบแล้วพกติดตัว เงินทองจะไหลมา',
+      'หอที่เก่าที่สุดสร้างเมื่อ พ.ศ. 2031 และวัดเป็นส่วนหนึ่งของมรดกโลกของมาเก๊า ตำนานเล่าว่าหญิงสาวชื่อหลิงม่าข้ามทะเลแล้วเจอพายุ เรือลำอื่นจมหมด เหลือแต่ลำที่นางนั่ง พอถึงฝั่งนางก็หายไป คนจึงเชื่อว่านางเป็นเทพธิดาแห่งท้องทะเลและสร้างวัดถวาย ทุกวันนี้คนมาขอให้เดินทางปลอดภัย ชีวิตราบรื่น และขอเรื่องงานกับเงิน เหมาะกับคนที่กำลังเริ่มอะไรใหม่หรือย้ายงาน ในวัดมีหินก้อนใหญ่ เชื่อกันว่าถ้าเอาธนบัตรไปลูบแล้วพกติดตัว เงินทองจะไหลมา',
     ),
     howToPray: [INCENSE, ONE_WISH, b('Rub a banknote on the big rock and keep it in your wallet.', 'เอาธนบัตรลูบหินก้อนใหญ่ แล้วเก็บไว้ในกระเป๋าสตางค์')],
     offerings: [INCENSE_SET],
@@ -179,7 +179,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     askFor: ['protection', 'work'],
     why: b(
       'An old Chinese temple built in 1750. People believe Guan Yu protects them, keeps bad things away and gives them authority, so local people, business owners and people in positions of power have come here for a long time.',
-      'วัดจีนเก่าแก่ของมาเก๊า สร้างเมื่อ ค.ศ. 1750 เชื่อกันว่าเทพเจ้ากวนอูคุ้มครอง ปัดเป่าสิ่งไม่ดี และเสริมอำนาจบารมี คนท้องถิ่น นักธุรกิจ และคนที่ทำงานในสายอำนาจจึงมาไหว้กันมานาน',
+      'วัดจีนเก่าแก่ของมาเก๊า สร้างเมื่อ พ.ศ. 2293 เชื่อกันว่าเทพเจ้ากวนอูคุ้มครอง ปัดเป่าสิ่งไม่ดี และเสริมอำนาจบารมี คนท้องถิ่น นักธุรกิจ และคนที่มีตำแหน่งสูงจึงมาไหว้กันมานาน',
     ),
     howToPray: [INCENSE, ONE_WISH],
     offerings: [INCENSE_SET],
@@ -240,7 +240,7 @@ export const ASIA_MORE_PLACES: Place[] = [
     howToPray: [
       b('Walk in through the Kaminarimon gate and along Nakamise Street to the main hall.', 'เดินผ่านประตูคามินาริมอน ตามถนนนากามิเซะ ไปที่วิหารหลัก'),
       b('Drop a coin in the box, put your hands together and make your wish.', 'หยอดเหรียญลงกล่อง พนมมือ แล้วอธิษฐาน'),
-      b('Draw a fortune slip (omikuji) for an answer to your question.', 'เสี่ยงเซียมซี (โอมิคุจิ) ถามคำถามในใจ'),
+      b('Draw a fortune slip (omikuji) for an answer to your question.', 'เสี่ยงเซียมซี (โอมิกุจิ) ถามคำถามในใจ'),
     ],
     offerings: [COINS, b('People also take home a lucky charm (omamori) for study, work or health.', 'คนนิยมเช่าเครื่องรางโอมาโมริกลับไป เสริมเรื่องเรียน งาน หรือสุขภาพ')],
     etiquette: [TEMPLE_DRESS, QUIET],

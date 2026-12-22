@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import MonthStep from '../../calendar/MonthStep.tsx'
+import { yearIn } from '../../i18n/dates.ts'
 import { KEYS, useMonthState } from '../../core/store/index.ts'
 import NumberInput from '../../shared/NumberInput.tsx'
 import { usePerson } from '../../people/usePerson.ts'
@@ -60,7 +61,7 @@ export default function ZiweiCalendar({ day: hook }: { day?: CalendarDayHook }) 
       <MonthStep year={ym.year} month={ym.month} onChange={set} />
       <div className="controls">
         <label>
-          {pick(W).year} <NumberInput value={ym.year} min={1800} max={2200} size={6} onValue={(year) => set({ year })} />
+          {pick(W).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
           {pick(W).month}
@@ -80,7 +81,7 @@ export default function ZiweiCalendar({ day: hook }: { day?: CalendarDayHook }) 
       {c && who && (
         <p className="small muted">
           {lang === 'th'
-            ? `ของ${who.name}${who.isMe ? '' : ' (คนที่เปิดอยู่ในหน้าคำทำนาย ถ้าตั้งใครเป็น "ฉัน" ไว้ ปฏิทินจะยึดคนนั้น)'} แต่ละวันตกอยู่ในตำหนักหนึ่งของดวง (流日) นับจากตำหนักของเดือน (流月) ก้านฟ้าของวันเปลี่ยนดาวสี่ดวงให้เป็นดาวแปร คือ 化祿 (ลาภ) 化權 (อำนาจ) 化科 (ชื่อเสียง) และ 化忌 (อุปสรรค) ขอบสีเขียวคือวันดี ที่ลาภมาถึงตำหนักของวันและไม่มีอุปสรรคทับ ขอบสีแดงคือวันที่ต้องระวัง ส่วนใหญ่เพราะอุปสรรคตกที่ตำหนักของวัน ปฏิทินนี้เป็นแนวทางง่าย ๆ ที่ใช้วิธีตามตำรา`
+            ? `ปฏิทินของ ${who.name}${who.isMe ? '' : ' (คนที่เปิดอยู่ในหน้าคำทำนาย ถ้าตั้งใครเป็น "ฉัน" ไว้ ปฏิทินจะใช้ดวงของคนนั้น)'} แต่ละวันตกอยู่ในตำหนักหนึ่งของดวง (流日) นับจากตำหนักของเดือน (流月) ก้านฟ้าของวันเปลี่ยนดาวสี่ดวงให้เป็นดาวแปร คือ 化祿 (ลาภ) 化權 (อำนาจ) 化科 (ชื่อเสียง) และ 化忌 (อุปสรรค) ขอบสีเขียวคือวันดี เพราะลาภมาถึงตำหนักของวันและไม่มีอุปสรรค ขอบสีแดงคือวันที่ต้องระวัง ส่วนใหญ่เพราะอุปสรรคตกที่ตำหนักของวัน ปฏิทินนี้เป็นแนวทางง่ายๆ ตามตำรา`
             : `For ${who.name}${who.isMe ? '' : ' (the person on the reading page; mark someone as "me" to fix the calendar to them)'}. Each day falls in one palace of the chart (流日), counted from the month's palace (流月). The day's heavenly stem turns four stars into 化祿 (gain), 化權 (authority), 化科 (recognition) and 化忌 (obstacle). A green edge marks a good day, where gain reaches the day's palace and no obstacle sits on it; a red edge marks a day to take care, mainly where the obstacle lands on the day's palace. This is a simple guide built on the classical method.`}
         </p>
       )}
@@ -133,13 +134,13 @@ export function DayDetail({ d, c, lang }: { d: FlowDay; c: ZiweiChart; lang: Lan
   return (
     <section className="detail">
       <h3>
-        {d.date.day} {months[d.date.month - 1]} {d.date.year}
+        {d.date.day} {months[d.date.month - 1]} {yearIn(d.date.year, lang)}
       </h3>
       <p className={d.feel === 'good' ? 'good-text' : d.feel === 'caution' ? 'bad-text' : ''}>
-        <b>{feel}.</b> {zc.focus(w.palace[dayPalace].theme)}
+        <b>{th ? feel : `${feel}.`}</b> {zc.focus(w.palace[dayPalace].theme)}
       </p>
       <p className="small">
-        {zc.why} {d.why.length ? (th ? thaiList(d.why.map(w.dayReason)) : `${d.why.map(w.dayReason).join('; ')}.`) : th ? 'ทั้งลาภและอุปสรรคไม่ได้แตะตำหนักของวัน' : 'neither gain nor obstacle touches the day\'s palace.'}
+        {zc.why} {d.why.length ? (th ? thaiList(d.why.map(w.dayReason)) : `${d.why.map(w.dayReason).join('; ')}.`) : th ? 'ไม่มีทั้งลาภและอุปสรรคที่ตำหนักของวัน' : 'neither gain nor obstacle touches the day\'s palace.'}
       </p>
       <Tech art={zc.art}>
         {th ? (

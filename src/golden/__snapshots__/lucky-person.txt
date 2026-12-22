@@ -10,7 +10,7 @@
     },
     "note": {
       "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab, which sets your own ทักษา against that day’s planet.",
-      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่แท็บวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น"
+      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น"
     },
     "rows": [
       {
@@ -29,7 +29,7 @@
         ],
         "occasion": {
           "en": "Work, authority and winning",
-          "th": "การงาน อำนาจ ชนะคู่แข่ง"
+          "th": "การงาน อำนาจ และการแข่งขัน"
         },
         "term": "เดช",
         "why": {
@@ -53,7 +53,7 @@
         ],
         "occasion": {
           "en": "Money, luck and charm",
-          "th": "การเงิน โชคลาภ เสน่ห์"
+          "th": "การเงิน โชคลาภ และเสน่ห์"
         },
         "term": "ศรี",
         "why": {
@@ -77,7 +77,7 @@
         ],
         "occasion": {
           "en": "Help from elders and bosses",
-          "th": "ผู้ใหญ่เมตตา มีคนอุปถัมภ์"
+          "th": "ผู้ใหญ่เมตตา มีคนคอยช่วย"
         },
         "term": "มนตรี",
         "why": {
@@ -101,7 +101,7 @@
         ],
         "occasion": {
           "en": "Health and long life",
-          "th": "สุขภาพ อายุยืน"
+          "th": "สุขภาพและอายุยืน"
         },
         "term": "อายุ",
         "why": {
@@ -125,7 +125,7 @@
         ],
         "occasion": {
           "en": "Family, partner and the people around you",
-          "th": "ครอบครัว คู่ครอง คนรอบข้าง"
+          "th": "ครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง"
         },
         "term": "บริวาร",
         "why": {
@@ -149,7 +149,7 @@
         ],
         "occasion": {
           "en": "Property, savings and stability",
-          "th": "ทรัพย์สิน เงินเก็บ ความมั่นคง"
+          "th": "ทรัพย์สิน เงินเก็บ และความมั่นคง"
         },
         "term": "มูละ",
         "why": {
@@ -173,7 +173,7 @@
         ],
         "occasion": {
           "en": "Hard work and persistence",
-          "th": "ความขยัน ความพากเพียร"
+          "th": "ความขยันและความอดทน"
         },
         "term": "อุตสาหะ",
         "why": {
@@ -197,7 +197,7 @@
         ],
         "occasion": {
           "en": "Avoid",
-          "th": "ห้ามใช้"
+          "th": "สีที่ควรเลี่ยง"
         },
         "term": "กาลกิณี",
         "why": {
@@ -219,7 +219,7 @@
     },
     "note": {
       "en": "The favourable elements come from a first reading of chart strength; a full Bazi reading may refine them. Korean Saju uses the same five elements.",
-      "th": "ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น การอ่านดวงจีนแบบเต็มอาจปรับได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
+      "th": "ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น ถ้าดูดวงจีนแบบเต็มอาจเปลี่ยนได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
     },
     "rows": [
       {
@@ -308,7 +308,7 @@
         ],
         "occasion": {
           "en": "Money and deals",
-          "th": "การเงิน ค้าขาย"
+          "th": "การเงินและค้าขาย"
         },
         "why": {
           "en": "Wood is your Wealth element (財), and it helps your chart",
@@ -339,7 +339,7 @@
         ],
         "occasion": {
           "en": "Career, rank and exams of authority",
-          "th": "การงาน ตำแหน่ง ความก้าวหน้า"
+          "th": "การงาน ตำแหน่ง และการสอบ"
         },
         "why": {
           "en": "your Influence element (官) is Fire. Fire feeds the Earth you already have plenty of, so use Wood instead",
@@ -370,7 +370,7 @@
         ],
         "occasion": {
           "en": "Study, support and health",
-          "th": "การเรียน ผู้อุปถัมภ์ สุขภาพ"
+          "th": "การเรียน คนคอยช่วย และสุขภาพ"
         },
         "why": {
           "en": "your Resource element (印) is Earth. You already have plenty of Earth, so use Wood instead",
@@ -401,7 +401,7 @@
         ],
         "occasion": {
           "en": "Speaking, selling and creative work",
-          "th": "การพูด การขาย งานสร้างสรรค์"
+          "th": "การพูด การขาย และงานสร้างสรรค์"
         },
         "why": {
           "en": "Water is your Output element (食傷), and it helps your chart",
@@ -432,7 +432,7 @@
         ],
         "occasion": {
           "en": "Love and marriage",
-          "th": "ความรัก การแต่งงาน"
+          "th": "ความรักและการแต่งงาน"
         },
         "why": {
           "en": "Wood is your spouse star, Wealth (財), and it helps your chart",
@@ -487,7 +487,7 @@
     "art": "vedic",
     "basis": {
       "en": "From the lords of your houses, counted from the lagna. Numbers are the planets’ numbers in Indian numerology.",
-      "th": "มาจากดาวเจ้าเรือนต่าง ๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
+      "th": "มาจากดาวเจ้าของภพต่างๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
     },
     "rows": [
       {
@@ -513,11 +513,11 @@
         ],
         "occasion": {
           "en": "Every day, all-round luck",
-          "th": "ทุกวัน เสริมดวงโดยรวม"
+          "th": "ทุกวัน เสริมดวงทั่วไป"
         },
         "why": {
           "en": "Venus (Shukra) rules your first house",
-          "th": "ดาวศุกร์เป็นเจ้าเรือนลัคนา"
+          "th": "ดาวศุกร์เป็นเจ้าลัคนา"
         }
       },
       {
@@ -551,11 +551,11 @@
         ],
         "occasion": {
           "en": "Luck and blessings",
-          "th": "โชค บุญบารมี"
+          "th": "โชคและบุญบารมี"
         },
         "why": {
           "en": "Mercury (Budha) and Saturn (Shani), lords of the 5th and 9th houses",
-          "th": "ดาวพุธและดาวเสาร์ เจ้าเรือนที่ 5 และ 9"
+          "th": "ดาวพุธและดาวเสาร์ เจ้าของภพที่ 5 และ 9"
         }
       },
       {
@@ -581,11 +581,11 @@
         ],
         "occasion": {
           "en": "Work and career",
-          "th": "การงาน อาชีพ"
+          "th": "การงานและอาชีพ"
         },
         "why": {
           "en": "Saturn (Shani) rules the 10th house",
-          "th": "ดาวเสาร์เป็นเจ้าเรือนที่ 10"
+          "th": "ดาวเสาร์เป็นเจ้าของภพที่ 10"
         }
       },
       {
@@ -616,7 +616,7 @@
         },
         "why": {
           "en": "Mercury (Budha) and Jupiter (Guru), lords of the 2nd and 11th houses. Keep yellow for money only, not every day: Jupiter also rules your 8th house",
-          "th": "ดาวพุธและดาวพฤหัสบดี เจ้าเรือนที่ 2 และ 11 ใช้สีเหลืองเฉพาะเรื่องการเงิน ไม่ใช่ทุกวัน เพราะดาวพฤหัสบดีเป็นเจ้าเรือนที่ 8 ด้วย"
+          "th": "ดาวพุธและดาวพฤหัสบดี เจ้าของภพที่ 2 และ 11 ใช้สีเหลืองเฉพาะเรื่องการเงิน ไม่ใช่ทุกวัน เพราะดาวพฤหัสบดีเป็นเจ้าของภพที่ 8 ด้วย"
         }
       },
       {
@@ -650,24 +650,24 @@
         ],
         "occasion": {
           "en": "Love and marriage",
-          "th": "ความรัก การแต่งงาน"
+          "th": "ความรักและการแต่งงาน"
         },
         "why": {
           "en": "Mars (Mangala) rules the 7th house; Venus stands for love in every chart. Keep red for love only, not every day: Mars also rules your 12th house",
-          "th": "ดาวอังคารเป็นเจ้าเรือนที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง ใช้สีแดงเฉพาะเรื่องความรัก ไม่ใช่ทุกวัน เพราะดาวอังคารเป็นเจ้าเรือนที่ 12 ด้วย"
+          "th": "ดาวอังคารเป็นเจ้าของภพที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง ใช้สีแดงเฉพาะเรื่องความรัก ไม่ใช่ทุกวัน เพราะดาวอังคารเป็นเจ้าของภพที่ 12 ด้วย"
         }
       }
     ],
     "title": {
       "en": "Hindu planet colours",
-      "th": "สีตามดาวแบบฮินดู"
+      "th": "สีตามดาวแบบอินเดีย"
     }
   },
   {
     "art": "western",
     "basis": {
       "en": "From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.",
-      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล ตรงนี้จึงไม่มีเลข"
+      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้"
     },
     "rows": [
       {
@@ -708,7 +708,7 @@
         ],
         "occasion": {
           "en": "First impressions, your rising sign",
-          "th": "ภาพลักษณ์ภายนอก ตามลัคนา"
+          "th": "ความประทับใจแรก ตามลัคนา"
         },
         "why": {
           "en": "Gemini rising is ruled by Mercury",
@@ -741,7 +741,7 @@
         ],
         "occasion": {
           "en": "Love and charm",
-          "th": "ความรัก เสน่ห์"
+          "th": "ความรักและเสน่ห์"
         },
         "why": {
           "en": "Venus rules love in every chart",
@@ -767,11 +767,11 @@
         ],
         "occasion": {
           "en": "Money and growth",
-          "th": "การเงิน การเติบโต"
+          "th": "การเงินและความก้าวหน้า"
         },
         "why": {
           "en": "Jupiter, the greater benefic, rules increase",
-          "th": "ดาวพฤหัส ดาวศุภเคราะห์ใหญ่ ดูแลความงอกเงย"
+          "th": "ดาวพฤหัสเป็นดาวดีดวงใหญ่ ดูแลเรื่องโชคลาภและความก้าวหน้า"
         }
       }
     ],
@@ -806,7 +806,7 @@
         },
         "why": {
           "en": "the colour in your star’s name",
-          "th": "สีในชื่อดาวของคุณ"
+          "th": "สีตามชื่อดาวของคุณ"
         }
       },
       {
@@ -840,7 +840,7 @@
         ],
         "occasion": {
           "en": "Support and recovery",
-          "th": "มีคนหนุน ฟื้นตัว"
+          "th": "ให้มีคนช่วยและฟื้นแรง"
         },
         "why": {
           "en": "stars whose element feeds yours (相生)",
@@ -861,7 +861,7 @@
     },
     "note": {
       "en": "Number colours are a modern custom and vary between books.",
-      "th": "สีของเลขเป็นธรรมเนียมสมัยใหม่ และแต่ละตำราให้ไว้ไม่ตรงกัน"
+      "th": "สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน"
     },
     "rows": [
       {
@@ -883,7 +883,7 @@
         },
         "why": {
           "en": "the number of your whole life",
-          "th": "เลขของทั้งชีวิต"
+          "th": "เลขที่ใช้ได้ทั้งชีวิต"
         }
       },
       {
@@ -927,7 +927,7 @@
     },
     "note": {
       "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab, which sets your own ทักษา against that day’s planet.",
-      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่แท็บวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น"
+      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น"
     },
     "rows": [
       {
@@ -946,7 +946,7 @@
         ],
         "occasion": {
           "en": "Work, authority and winning",
-          "th": "การงาน อำนาจ ชนะคู่แข่ง"
+          "th": "การงาน อำนาจ และการแข่งขัน"
         },
         "term": "เดช",
         "why": {
@@ -970,7 +970,7 @@
         ],
         "occasion": {
           "en": "Money, luck and charm",
-          "th": "การเงิน โชคลาภ เสน่ห์"
+          "th": "การเงิน โชคลาภ และเสน่ห์"
         },
         "term": "ศรี",
         "why": {
@@ -994,7 +994,7 @@
         ],
         "occasion": {
           "en": "Help from elders and bosses",
-          "th": "ผู้ใหญ่เมตตา มีคนอุปถัมภ์"
+          "th": "ผู้ใหญ่เมตตา มีคนคอยช่วย"
         },
         "term": "มนตรี",
         "why": {
@@ -1018,7 +1018,7 @@
         ],
         "occasion": {
           "en": "Health and long life",
-          "th": "สุขภาพ อายุยืน"
+          "th": "สุขภาพและอายุยืน"
         },
         "term": "อายุ",
         "why": {
@@ -1042,7 +1042,7 @@
         ],
         "occasion": {
           "en": "Family, partner and the people around you",
-          "th": "ครอบครัว คู่ครอง คนรอบข้าง"
+          "th": "ครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง"
         },
         "term": "บริวาร",
         "why": {
@@ -1066,7 +1066,7 @@
         ],
         "occasion": {
           "en": "Property, savings and stability",
-          "th": "ทรัพย์สิน เงินเก็บ ความมั่นคง"
+          "th": "ทรัพย์สิน เงินเก็บ และความมั่นคง"
         },
         "term": "มูละ",
         "why": {
@@ -1090,7 +1090,7 @@
         ],
         "occasion": {
           "en": "Hard work and persistence",
-          "th": "ความขยัน ความพากเพียร"
+          "th": "ความขยันและความอดทน"
         },
         "term": "อุตสาหะ",
         "why": {
@@ -1114,7 +1114,7 @@
         ],
         "occasion": {
           "en": "Avoid",
-          "th": "ห้ามใช้"
+          "th": "สีที่ควรเลี่ยง"
         },
         "term": "กาลกิณี",
         "why": {
@@ -1136,7 +1136,7 @@
     },
     "note": {
       "en": "The favourable elements come from a first reading of chart strength; a full Bazi reading may refine them. Korean Saju uses the same five elements.",
-      "th": "ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น การอ่านดวงจีนแบบเต็มอาจปรับได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
+      "th": "ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น ถ้าดูดวงจีนแบบเต็มอาจเปลี่ยนได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
     },
     "rows": [
       {
@@ -1232,11 +1232,11 @@
         ],
         "occasion": {
           "en": "Money and deals",
-          "th": "การเงิน ค้าขาย"
+          "th": "การเงินและค้าขาย"
         },
         "why": {
           "en": "your Wealth element (財) is Metal. Handling Metal takes strength from your own element, Fire, which is light in your chart, so use Wood instead",
-          "th": "ธาตุทรัพย์ (財) ของคุณเป็นธาตุทอง การคุมธาตุทองต้องใช้แรงของธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
+          "th": "ธาตุทรัพย์ (財) ของคุณเป็นธาตุทอง การคุมธาตุทองต้องดึงแรงจากธาตุไฟซึ่งเป็นธาตุประจำตัวของคุณและยังมีแรงน้อย จึงใช้ธาตุไม้แทน"
         }
       },
       {
@@ -1263,7 +1263,7 @@
         ],
         "occasion": {
           "en": "Career, rank and exams of authority",
-          "th": "การงาน ตำแหน่ง ความก้าวหน้า"
+          "th": "การงาน ตำแหน่ง และการสอบ"
         },
         "why": {
           "en": "your Influence element (官) is Water. Water presses on your own element, Fire, which is light in your chart, so use Wood instead",
@@ -1294,7 +1294,7 @@
         ],
         "occasion": {
           "en": "Study, support and health",
-          "th": "การเรียน ผู้อุปถัมภ์ สุขภาพ"
+          "th": "การเรียน คนคอยช่วย และสุขภาพ"
         },
         "why": {
           "en": "Wood is your Resource element (印), and it helps your chart",
@@ -1325,7 +1325,7 @@
         ],
         "occasion": {
           "en": "Speaking, selling and creative work",
-          "th": "การพูด การขาย งานสร้างสรรค์"
+          "th": "การพูด การขาย และงานสร้างสรรค์"
         },
         "why": {
           "en": "your Output element (食傷) is Earth. Earth draws strength out of your own element, Fire, which is light in your chart, so use Wood instead",
@@ -1356,7 +1356,7 @@
         ],
         "occasion": {
           "en": "Love and marriage",
-          "th": "ความรัก การแต่งงาน"
+          "th": "ความรักและการแต่งงาน"
         },
         "why": {
           "en": "your spouse star, Influence (官) is Water. Water presses on your own element, Fire, which is light in your chart, so use Wood instead",
@@ -1411,7 +1411,7 @@
     "art": "vedic",
     "basis": {
       "en": "From the lords of your houses, counted from the lagna. Numbers are the planets’ numbers in Indian numerology.",
-      "th": "มาจากดาวเจ้าเรือนต่าง ๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
+      "th": "มาจากดาวเจ้าของภพต่างๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
     },
     "rows": [
       {
@@ -1437,11 +1437,11 @@
         ],
         "occasion": {
           "en": "Every day, all-round luck",
-          "th": "ทุกวัน เสริมดวงโดยรวม"
+          "th": "ทุกวัน เสริมดวงทั่วไป"
         },
         "why": {
           "en": "Moon (Chandra) rules your first house",
-          "th": "ดาวจันทร์เป็นเจ้าเรือนลัคนา"
+          "th": "ดาวจันทร์เป็นเจ้าลัคนา"
         }
       },
       {
@@ -1468,11 +1468,11 @@
         ],
         "occasion": {
           "en": "Luck and blessings",
-          "th": "โชค บุญบารมี"
+          "th": "โชคและบุญบารมี"
         },
         "why": {
           "en": "Mars (Mangala) and Jupiter (Guru), lords of the 5th and 9th houses",
-          "th": "ดาวอังคารและดาวพฤหัสบดี เจ้าเรือนที่ 5 และ 9"
+          "th": "ดาวอังคารและดาวพฤหัสบดี เจ้าของภพที่ 5 และ 9"
         }
       },
       {
@@ -1491,11 +1491,11 @@
         ],
         "occasion": {
           "en": "Work and career",
-          "th": "การงาน อาชีพ"
+          "th": "การงานและอาชีพ"
         },
         "why": {
           "en": "Mars (Mangala) rules the 10th house",
-          "th": "ดาวอังคารเป็นเจ้าเรือนที่ 10"
+          "th": "ดาวอังคารเป็นเจ้าของภพที่ 10"
         }
       },
       {
@@ -1540,7 +1540,7 @@
         },
         "why": {
           "en": "Sun (Surya) and Venus (Shukra), lords of the 2nd and 11th houses",
-          "th": "ดาวอาทิตย์และดาวศุกร์ เจ้าเรือนที่ 2 และ 11"
+          "th": "ดาวอาทิตย์และดาวศุกร์ เจ้าของภพที่ 2 และ 11"
         }
       },
       {
@@ -1581,11 +1581,11 @@
         ],
         "occasion": {
           "en": "Love and marriage",
-          "th": "ความรัก การแต่งงาน"
+          "th": "ความรักและการแต่งงาน"
         },
         "why": {
           "en": "Saturn (Shani) rules the 7th house; Venus stands for love in every chart. Keep black and dark blue for love only, not every day: Saturn also rules your 8th house",
-          "th": "ดาวเสาร์เป็นเจ้าเรือนที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง ใช้สีดำและสีน้ำเงินเข้มเฉพาะเรื่องความรัก ไม่ใช่ทุกวัน เพราะดาวเสาร์เป็นเจ้าเรือนที่ 8 ด้วย"
+          "th": "ดาวเสาร์เป็นเจ้าของภพที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง ใช้สีดำและสีน้ำเงินเข้มเฉพาะเรื่องความรัก ไม่ใช่ทุกวัน เพราะดาวเสาร์เป็นเจ้าของภพที่ 8 ด้วย"
         }
       },
       {
@@ -1608,20 +1608,20 @@
         },
         "why": {
           "en": "Mercury (Budha), lord of the 6th, 8th or 12th house",
-          "th": "ดาวพุธ เจ้าเรือนที่ 6 8 หรือ 12"
+          "th": "ดาวพุธ เจ้าของภพที่ 6 8 หรือ 12"
         }
       }
     ],
     "title": {
       "en": "Hindu planet colours",
-      "th": "สีตามดาวแบบฮินดู"
+      "th": "สีตามดาวแบบอินเดีย"
     }
   },
   {
     "art": "western",
     "basis": {
       "en": "From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.",
-      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล ตรงนี้จึงไม่มีเลข"
+      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้"
     },
     "rows": [
       {
@@ -1662,7 +1662,7 @@
         ],
         "occasion": {
           "en": "First impressions, your rising sign",
-          "th": "ภาพลักษณ์ภายนอก ตามลัคนา"
+          "th": "ความประทับใจแรก ตามลัคนา"
         },
         "why": {
           "en": "Leo rising is ruled by the Sun",
@@ -1695,7 +1695,7 @@
         ],
         "occasion": {
           "en": "Love and charm",
-          "th": "ความรัก เสน่ห์"
+          "th": "ความรักและเสน่ห์"
         },
         "why": {
           "en": "Venus rules love in every chart",
@@ -1721,11 +1721,11 @@
         ],
         "occasion": {
           "en": "Money and growth",
-          "th": "การเงิน การเติบโต"
+          "th": "การเงินและความก้าวหน้า"
         },
         "why": {
           "en": "Jupiter, the greater benefic, rules increase",
-          "th": "ดาวพฤหัส ดาวศุภเคราะห์ใหญ่ ดูแลความงอกเงย"
+          "th": "ดาวพฤหัสเป็นดาวดีดวงใหญ่ ดูแลเรื่องโชคลาภและความก้าวหน้า"
         }
       }
     ],
@@ -1760,7 +1760,7 @@
         },
         "why": {
           "en": "the colour in your star’s name",
-          "th": "สีในชื่อดาวของคุณ"
+          "th": "สีตามชื่อดาวของคุณ"
         }
       },
       {
@@ -1778,7 +1778,7 @@
         ],
         "occasion": {
           "en": "Support and recovery",
-          "th": "มีคนหนุน ฟื้นตัว"
+          "th": "ให้มีคนช่วยและฟื้นแรง"
         },
         "why": {
           "en": "stars whose element feeds yours (相生)",
@@ -1799,7 +1799,7 @@
     },
     "note": {
       "en": "Number colours are a modern custom and vary between books.",
-      "th": "สีของเลขเป็นธรรมเนียมสมัยใหม่ และแต่ละตำราให้ไว้ไม่ตรงกัน"
+      "th": "สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน"
     },
     "rows": [
       {
@@ -1821,7 +1821,7 @@
         },
         "why": {
           "en": "the number of your whole life",
-          "th": "เลขของทั้งชีวิต"
+          "th": "เลขที่ใช้ได้ทั้งชีวิต"
         }
       },
       {
@@ -1865,7 +1865,7 @@
     },
     "note": {
       "en": "These hold every day of your life. For the colour to wear on a given day, see the Today tab, which sets your own ทักษา against that day’s planet.",
-      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่แท็บวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น"
+      "th": "ชุดนี้ใช้ได้ตลอดชีวิต ส่วนสีเสื้อประจำแต่ละวัน ดูได้ที่หน้าวันนี้ ซึ่งเทียบทักษาของคุณกับดาวประจำวันนั้น"
     },
     "rows": [
       {
@@ -1884,7 +1884,7 @@
         ],
         "occasion": {
           "en": "Work, authority and winning",
-          "th": "การงาน อำนาจ ชนะคู่แข่ง"
+          "th": "การงาน อำนาจ และการแข่งขัน"
         },
         "term": "เดช",
         "why": {
@@ -1908,7 +1908,7 @@
         ],
         "occasion": {
           "en": "Money, luck and charm",
-          "th": "การเงิน โชคลาภ เสน่ห์"
+          "th": "การเงิน โชคลาภ และเสน่ห์"
         },
         "term": "ศรี",
         "why": {
@@ -1932,7 +1932,7 @@
         ],
         "occasion": {
           "en": "Help from elders and bosses",
-          "th": "ผู้ใหญ่เมตตา มีคนอุปถัมภ์"
+          "th": "ผู้ใหญ่เมตตา มีคนคอยช่วย"
         },
         "term": "มนตรี",
         "why": {
@@ -1956,7 +1956,7 @@
         ],
         "occasion": {
           "en": "Health and long life",
-          "th": "สุขภาพ อายุยืน"
+          "th": "สุขภาพและอายุยืน"
         },
         "term": "อายุ",
         "why": {
@@ -1980,7 +1980,7 @@
         ],
         "occasion": {
           "en": "Family, partner and the people around you",
-          "th": "ครอบครัว คู่ครอง คนรอบข้าง"
+          "th": "ครอบครัว แฟนหรือคู่ชีวิต และคนรอบข้าง"
         },
         "term": "บริวาร",
         "why": {
@@ -2004,7 +2004,7 @@
         ],
         "occasion": {
           "en": "Property, savings and stability",
-          "th": "ทรัพย์สิน เงินเก็บ ความมั่นคง"
+          "th": "ทรัพย์สิน เงินเก็บ และความมั่นคง"
         },
         "term": "มูละ",
         "why": {
@@ -2028,7 +2028,7 @@
         ],
         "occasion": {
           "en": "Hard work and persistence",
-          "th": "ความขยัน ความพากเพียร"
+          "th": "ความขยันและความอดทน"
         },
         "term": "อุตสาหะ",
         "why": {
@@ -2052,7 +2052,7 @@
         ],
         "occasion": {
           "en": "Avoid",
-          "th": "ห้ามใช้"
+          "th": "สีที่ควรเลี่ยง"
         },
         "term": "กาลกิณี",
         "why": {
@@ -2074,7 +2074,7 @@
     },
     "note": {
       "en": "The favourable elements come from a first reading of chart strength; a full Bazi reading may refine them. Korean Saju uses the same five elements.",
-      "th": "ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น การอ่านดวงจีนแบบเต็มอาจปรับได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
+      "th": "ธาตุที่เป็นคุณมาจากการประเมินกำลังดวงเบื้องต้น ถ้าดูดวงจีนแบบเต็มอาจเปลี่ยนได้อีก ดวงเกาหลี (ซาจู) ใช้ห้าธาตุชุดเดียวกัน"
     },
     "rows": [
       {
@@ -2177,7 +2177,7 @@
         ],
         "occasion": {
           "en": "Money and deals",
-          "th": "การเงิน ค้าขาย"
+          "th": "การเงินและค้าขาย"
         },
         "why": {
           "en": "Metal is your Wealth element (財), and it helps your chart",
@@ -2208,7 +2208,7 @@
         ],
         "occasion": {
           "en": "Career, rank and exams of authority",
-          "th": "การงาน ตำแหน่ง ความก้าวหน้า"
+          "th": "การงาน ตำแหน่ง และการสอบ"
         },
         "why": {
           "en": "Water is your Influence element (官), and it helps your chart",
@@ -2239,7 +2239,7 @@
         ],
         "occasion": {
           "en": "Study, support and health",
-          "th": "การเรียน ผู้อุปถัมภ์ สุขภาพ"
+          "th": "การเรียน คนคอยช่วย และสุขภาพ"
         },
         "why": {
           "en": "your Resource element (印) is Wood. Wood feeds the Fire you already have plenty of, so use Water instead",
@@ -2277,7 +2277,7 @@
         ],
         "occasion": {
           "en": "Speaking, selling and creative work",
-          "th": "การพูด การขาย งานสร้างสรรค์"
+          "th": "การพูด การขาย และงานสร้างสรรค์"
         },
         "why": {
           "en": "Earth is your Output element (食傷), and it helps your chart",
@@ -2315,7 +2315,7 @@
         ],
         "occasion": {
           "en": "Love and marriage",
-          "th": "ความรัก การแต่งงาน"
+          "th": "ความรักและการแต่งงาน"
         },
         "why": {
           "en": "Metal is your spouse star, Wealth (財), and it helps your chart",
@@ -2370,7 +2370,7 @@
     "art": "vedic",
     "basis": {
       "en": "Birth time unknown, so the houses are counted from the Moon’s sign. Numbers are the planets’ numbers in Indian numerology.",
-      "th": "ไม่ทราบเวลาเกิด จึงนับเรือนจากราศีที่ดวงจันทร์อยู่ ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
+      "th": "ไม่รู้เวลาเกิด จึงนับภพจากราศีที่ดวงจันทร์อยู่ ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย"
     },
     "rows": [
       {
@@ -2389,11 +2389,11 @@
         ],
         "occasion": {
           "en": "Every day, all-round luck",
-          "th": "ทุกวัน เสริมดวงโดยรวม"
+          "th": "ทุกวัน เสริมดวงทั่วไป"
         },
         "why": {
           "en": "Jupiter (Guru) rules your first house",
-          "th": "ดาวพฤหัสบดีเป็นเจ้าเรือนลัคนา"
+          "th": "ดาวพฤหัสบดีเป็นเจ้าลัคนา"
         }
       },
       {
@@ -2420,11 +2420,11 @@
         ],
         "occasion": {
           "en": "Luck and blessings",
-          "th": "โชค บุญบารมี"
+          "th": "โชคและบุญบารมี"
         },
         "why": {
           "en": "Mars (Mangala) and Sun (Surya), lords of the 5th and 9th houses",
-          "th": "ดาวอังคารและดาวอาทิตย์ เจ้าเรือนที่ 5 และ 9"
+          "th": "ดาวอังคารและดาวอาทิตย์ เจ้าของภพที่ 5 และ 9"
         }
       },
       {
@@ -2443,11 +2443,11 @@
         ],
         "occasion": {
           "en": "Work and career",
-          "th": "การงาน อาชีพ"
+          "th": "การงานและอาชีพ"
         },
         "why": {
           "en": "Mercury (Budha) rules the 10th house",
-          "th": "ดาวพุธเป็นเจ้าเรือนที่ 10"
+          "th": "ดาวพุธเป็นเจ้าของภพที่ 10"
         }
       },
       {
@@ -2492,7 +2492,7 @@
         },
         "why": {
           "en": "Saturn (Shani) and Venus (Shukra), lords of the 2nd and 11th houses. Keep white and pale pink for money or love only, not every day: Venus also rules your 6th house",
-          "th": "ดาวเสาร์และดาวศุกร์ เจ้าเรือนที่ 2 และ 11 ใช้สีขาวและสีชมพูอ่อนเฉพาะเรื่องการเงินหรือความรัก ไม่ใช่ทุกวัน เพราะดาวศุกร์เป็นเจ้าเรือนที่ 6 ด้วย"
+          "th": "ดาวเสาร์และดาวศุกร์ เจ้าของภพที่ 2 และ 11 ใช้สีขาวและสีชมพูอ่อนเฉพาะเรื่องการเงินหรือความรัก ไม่ใช่ทุกวัน เพราะดาวศุกร์เป็นเจ้าของภพที่ 6 ด้วย"
         }
       },
       {
@@ -2526,11 +2526,11 @@
         ],
         "occasion": {
           "en": "Love and marriage",
-          "th": "ความรัก การแต่งงาน"
+          "th": "ความรักและการแต่งงาน"
         },
         "why": {
           "en": "Mercury (Budha) rules the 7th house; Venus stands for love in every chart. Keep white and pale pink for money or love only, not every day: Venus also rules your 6th house",
-          "th": "ดาวพุธเป็นเจ้าเรือนที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง ใช้สีขาวและสีชมพูอ่อนเฉพาะเรื่องการเงินหรือความรัก ไม่ใช่ทุกวัน เพราะดาวศุกร์เป็นเจ้าเรือนที่ 6 ด้วย"
+          "th": "ดาวพุธเป็นเจ้าของภพที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง ใช้สีขาวและสีชมพูอ่อนเฉพาะเรื่องการเงินหรือความรัก ไม่ใช่ทุกวัน เพราะดาวศุกร์เป็นเจ้าของภพที่ 6 ด้วย"
         }
       },
       {
@@ -2553,20 +2553,20 @@
         },
         "why": {
           "en": "Moon (Chandra), lord of the 6th, 8th or 12th house",
-          "th": "ดาวจันทร์ เจ้าเรือนที่ 6 8 หรือ 12"
+          "th": "ดาวจันทร์ เจ้าของภพที่ 6 8 หรือ 12"
         }
       }
     ],
     "title": {
       "en": "Hindu planet colours",
-      "th": "สีตามดาวแบบฮินดู"
+      "th": "สีตามดาวแบบอินเดีย"
     }
   },
   {
     "art": "western",
     "basis": {
       "en": "From the traditional ruling planets and their colours. Most Western astrologers use no lucky numbers, so none are given.",
-      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล ตรงนี้จึงไม่มีเลข"
+      "th": "มาจากดาวเจ้าราศีแบบดั้งเดิมและสีของดาว โหรตะวันตกส่วนใหญ่ไม่ใช้เลขมงคล จึงไม่มีเลขให้"
     },
     "rows": [
       {
@@ -2621,7 +2621,7 @@
         ],
         "occasion": {
           "en": "Love and charm",
-          "th": "ความรัก เสน่ห์"
+          "th": "ความรักและเสน่ห์"
         },
         "why": {
           "en": "Venus rules love in every chart",
@@ -2647,11 +2647,11 @@
         ],
         "occasion": {
           "en": "Money and growth",
-          "th": "การเงิน การเติบโต"
+          "th": "การเงินและความก้าวหน้า"
         },
         "why": {
           "en": "Jupiter, the greater benefic, rules increase",
-          "th": "ดาวพฤหัส ดาวศุภเคราะห์ใหญ่ ดูแลความงอกเงย"
+          "th": "ดาวพฤหัสเป็นดาวดีดวงใหญ่ ดูแลเรื่องโชคลาภและความก้าวหน้า"
         }
       }
     ],
@@ -2686,7 +2686,7 @@
         },
         "why": {
           "en": "the colour in your star’s name",
-          "th": "สีในชื่อดาวของคุณ"
+          "th": "สีตามชื่อดาวของคุณ"
         }
       },
       {
@@ -2712,7 +2712,7 @@
         ],
         "occasion": {
           "en": "Support and recovery",
-          "th": "มีคนหนุน ฟื้นตัว"
+          "th": "ให้มีคนช่วยและฟื้นแรง"
         },
         "why": {
           "en": "stars whose element feeds yours (相生)",
@@ -2733,7 +2733,7 @@
     },
     "note": {
       "en": "Number colours are a modern custom and vary between books.",
-      "th": "สีของเลขเป็นธรรมเนียมสมัยใหม่ และแต่ละตำราให้ไว้ไม่ตรงกัน"
+      "th": "สีของเลขเป็นของสมัยใหม่ แต่ละตำราให้ไว้ไม่ตรงกัน"
     },
     "rows": [
       {
@@ -2755,7 +2755,7 @@
         },
         "why": {
           "en": "the number of your whole life",
-          "th": "เลขของทั้งชีวิต"
+          "th": "เลขที่ใช้ได้ทั้งชีวิต"
         }
       },
       {

@@ -66,7 +66,7 @@ export function saveOptions(o: Options): void {
 export function exportPerson(r: PersonResult | null, names: NameEntry): { person?: ExportPerson; error?: string } {
   if (!r) return {}
   const { person: p, name: label, chart, error } = r
-  if (!chart) return { error: `${label}: ${error ?? tr({ en: 'the birth details are incomplete.', th: 'ข้อมูลเกิดยังไม่ครบ' })}` }
+  if (!chart) return { error: `${label}: ${error ?? tr({ en: 'the birth details are incomplete.', th: 'ข้อมูลวันเกิดยังไม่ครบ' })}` }
   return { person: { id: p.id, name: label, chart, names } }
 }
 

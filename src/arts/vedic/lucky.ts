@@ -71,7 +71,7 @@ function onlyNote(ps: Graha[], firstSign: number): Tr {
   const two = ps.map((p) => ({ p, r: vedicRole(p, firstSign), cs: GRAHA_COLOURS[p].filter((c) => !everyday.has(c.hex)) })).filter((x) => x.r.role === 'only' && x.cs.length)
   return {
     en: two.map(({ p, r, cs }) => `. Keep ${colourNames(cs).en} for ${r.matters.map((m) => m.en).join(' or ')} only, not every day: ${shortEn(p)} also rules your ${ordinals(r.hard)} house`).join(''),
-    th: two.map(({ p, r, cs }) => ` ใช้${colourNames(cs).th}เฉพาะเรื่อง${r.matters.map((m) => m.th).join('หรือ')} ไม่ใช่ทุกวัน เพราะดาว${GRAHA_NAME[p].th}เป็นเจ้าเรือนที่ ${r.hard.join(' และ ')} ด้วย`).join(''),
+    th: two.map(({ p, r, cs }) => ` ใช้${colourNames(cs).th}เฉพาะเรื่อง${r.matters.map((m) => m.th).join('หรือ')} ไม่ใช่ทุกวัน เพราะดาว${GRAHA_NAME[p].th}เป็นเจ้าของภพที่ ${r.hard.join(' และ ')} ด้วย`).join(''),
   }
 }
 
@@ -91,26 +91,26 @@ export function vedicLuck(firstSign: number, lagnaKnown: boolean): ArtLuck {
   const bad = [...new Set([lord(6), lord(8), lord(12)])].filter((p) => vedicRole(p, firstSign).role === 'avoid')
   const [money2, work, love7] = [onlyNote(money, firstSign), onlyNote([lord(10)], firstSign), onlyNote(love, firstSign)]
   const rows: LuckRow[] = [
-    grahaRow({ en: 'Every day, all-round luck', th: 'ทุกวัน เสริมดวงโดยรวม' }, [l1], { en: `${GRAHA_NAME[l1].en} rules your first house`, th: `ดาว${GRAHA_NAME[l1].th}เป็นเจ้าเรือนลัคนา` }),
-    grahaRow({ en: 'Luck and blessings', th: 'โชค บุญบารมี' }, [...new Set([lord(5), lord(9)])], { en: `${names([...new Set([lord(5), lord(9)])]).en}, lords of the 5th and 9th houses`, th: `ดาว${names([...new Set([lord(5), lord(9)])]).th} เจ้าเรือนที่ 5 และ 9` }),
-    grahaRow({ en: 'Work and career', th: 'การงาน อาชีพ' }, [lord(10)], { en: `${GRAHA_NAME[lord(10)].en} rules the 10th house${work.en}`, th: `ดาว${GRAHA_NAME[lord(10)].th}เป็นเจ้าเรือนที่ 10${work.th}` }),
-    grahaRow({ en: 'Money', th: 'การเงิน' }, money, { en: `${names(money).en}, lord${money.length > 1 ? 's' : ''} of the 2nd and 11th houses${money2.en}`, th: `ดาว${names(money).th} เจ้าเรือนที่ 2 และ 11${money2.th}` }),
-    grahaRow({ en: 'Love and marriage', th: 'ความรัก การแต่งงาน' }, love, {
+    grahaRow({ en: 'Every day, all-round luck', th: 'ทุกวัน เสริมดวงทั่วไป' }, [l1], { en: `${GRAHA_NAME[l1].en} rules your first house`, th: `ดาว${GRAHA_NAME[l1].th}เป็นเจ้าลัคนา` }),
+    grahaRow({ en: 'Luck and blessings', th: 'โชคและบุญบารมี' }, [...new Set([lord(5), lord(9)])], { en: `${names([...new Set([lord(5), lord(9)])]).en}, lords of the 5th and 9th houses`, th: `ดาว${names([...new Set([lord(5), lord(9)])]).th} เจ้าของภพที่ 5 และ 9` }),
+    grahaRow({ en: 'Work and career', th: 'การงานและอาชีพ' }, [lord(10)], { en: `${GRAHA_NAME[lord(10)].en} rules the 10th house${work.en}`, th: `ดาว${GRAHA_NAME[lord(10)].th}เป็นเจ้าของภพที่ 10${work.th}` }),
+    grahaRow({ en: 'Money', th: 'การเงิน' }, money, { en: `${names(money).en}, lord${money.length > 1 ? 's' : ''} of the 2nd and 11th houses${money2.en}`, th: `ดาว${names(money).th} เจ้าของภพที่ 2 และ 11${money2.th}` }),
+    grahaRow({ en: 'Love and marriage', th: 'ความรักและการแต่งงาน' }, love, {
       en: `${GRAHA_NAME[lord(7)].en} rules the 7th house; Venus stands for love in every chart${love7.en}`,
-      th: `ดาว${GRAHA_NAME[lord(7)].th}เป็นเจ้าเรือนที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง${love7.th}`,
+      th: `ดาว${GRAHA_NAME[lord(7)].th}เป็นเจ้าของภพที่ 7 และดาวศุกร์เป็นตัวแทนความรักในทุกดวง${love7.th}`,
     }),
   ]
   // White belongs to both the Moon and Venus: a colour already offered above is never on this list too.
   const used = new Set(rows.flatMap((x) => x.colours.map((c) => c.hex)))
-  const avoid = grahaRow({ en: 'Avoid', th: 'ไม่ควรใช้' }, bad, { en: `${names(bad).en}, lord${bad.length > 1 ? 's' : ''} of the 6th, 8th or 12th house`, th: `ดาว${names(bad).th} เจ้าเรือนที่ 6 8 หรือ 12` }, true)
+  const avoid = grahaRow({ en: 'Avoid', th: 'ไม่ควรใช้' }, bad, { en: `${names(bad).en}, lord${bad.length > 1 ? 's' : ''} of the 6th, 8th or 12th house`, th: `ดาว${names(bad).th} เจ้าของภพที่ 6 8 หรือ 12` }, true)
   avoid.colours = avoid.colours.filter((c) => !used.has(c.hex))
   if (avoid.colours.length) rows.push(avoid)
   return {
     art: 'vedic',
-    title: { en: 'Hindu planet colours', th: 'สีตามดาวแบบฮินดู' },
+    title: { en: 'Hindu planet colours', th: 'สีตามดาวแบบอินเดีย' },
     basis: lagnaKnown
-      ? { en: 'From the lords of your houses, counted from the lagna. Numbers are the planets’ numbers in Indian numerology.', th: 'มาจากดาวเจ้าเรือนต่าง ๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' }
-      : { en: 'Birth time unknown, so the houses are counted from the Moon’s sign. Numbers are the planets’ numbers in Indian numerology.', th: 'ไม่ทราบเวลาเกิด จึงนับเรือนจากราศีที่ดวงจันทร์อยู่ ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' },
+      ? { en: 'From the lords of your houses, counted from the lagna. Numbers are the planets’ numbers in Indian numerology.', th: 'มาจากดาวเจ้าของภพต่างๆ นับจากลัคนา ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' }
+      : { en: 'Birth time unknown, so the houses are counted from the Moon’s sign. Numbers are the planets’ numbers in Indian numerology.', th: 'ไม่รู้เวลาเกิด จึงนับภพจากราศีที่ดวงจันทร์อยู่ ส่วนเลขคือเลขประจำดาวในเลขศาสตร์อินเดีย' },
     rows,
   }
 }
@@ -120,8 +120,8 @@ function vedicDayLuck(weekday: number): ArtLuck {
   const p: Graha = (['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'] as Graha[])[weekday]
   return {
     art: 'vedic',
-    title: { en: 'Hindu colour of the day', th: 'สีประจำวันแบบฮินดู' },
-    basis: { en: `Each weekday belongs to a planet; today is ${GRAHA_NAME[p].en}’s day.`, th: `แต่ละวันมีดาวเจ้าวัน วันนี้เป็นวันของดาว${GRAHA_NAME[p].th}` },
+    title: { en: 'Hindu colour of the day', th: 'สีประจำวันแบบอินเดีย' },
+    basis: { en: `Each weekday belongs to a planet; today is ${GRAHA_NAME[p].en}’s day.`, th: `แต่ละวันมีดาวประจำวัน วันนี้เป็นวันของดาว${GRAHA_NAME[p].th}` },
     rows: [grahaRow({ en: 'Wear today, for any purpose', th: 'ควรใส่วันนี้ ใช้ได้ทุกเรื่อง' }, [p], { en: `${GRAHA_NAME[p].en} rules the day`, th: `ดาว${GRAHA_NAME[p].th}เป็นเจ้าวัน` })],
   }
 }
@@ -141,30 +141,30 @@ function vedicPersonDayLuck(weekday: number, firstSign: number, lagnaKnown: bool
   const bad = role === 'avoid'
   const only = role === 'only'
   const matter: Tr = { en: matters.map((m) => m.en).join(' or '), th: matters.map((m) => m.th).join('หรือ') }
-  const from = lagnaKnown ? { en: 'your lagna', th: 'ลัคนาของคุณ' } : { en: 'your Moon sign (birth time unknown)', th: 'ราศีจันทร์ของคุณ (ไม่ทราบเวลาเกิด)' }
+  const from = lagnaKnown ? { en: 'your lagna', th: 'ลัคนาของคุณ' } : { en: 'your Moon sign (birth time unknown)', th: 'ราศีจันทร์ของคุณ (ไม่รู้เวลาเกิด)' }
   const ruled: Tr = houses.length
-    ? { en: `rules your ${ordinals(houses)} house${houses.length > 1 ? 's' : ''}`, th: `เป็นเจ้าเรือนที่ ${houses.join(' และ ')} ของคุณ` }
-    : { en: 'rules none of your houses', th: 'ไม่ได้เป็นเจ้าเรือนใดของคุณ' }
+    ? { en: `rules your ${ordinals(houses)} house${houses.length > 1 ? 's' : ''}`, th: `เป็นเจ้าของภพที่ ${houses.join(' และ ')} ของคุณ` }
+    : { en: 'rules none of your houses', th: 'ไม่ได้เป็นเจ้าของภพไหนของคุณ' }
   const rows: LuckRow[] = [
     good
       ? grahaRow({ en: 'Wear today', th: 'ควรใส่วันนี้' }, [p], { en: `${GRAHA_NAME[p].en}, today's planet, ${ruled.en}`, th: `ดาว${GRAHA_NAME[p].th} เจ้าวันนี้ ${ruled.th}` })
-      : grahaRow({ en: 'Wear today', th: 'ควรใส่วันนี้' }, [l1], { en: `${GRAHA_NAME[l1].en}, the lord of ${from.en}`, th: `ดาว${GRAHA_NAME[l1].th} เจ้าเรือนของ${from.th}` }),
+      : grahaRow({ en: 'Wear today', th: 'ควรใส่วันนี้' }, [l1], { en: `${GRAHA_NAME[l1].en}, the lord of ${from.en}`, th: `ดาว${GRAHA_NAME[l1].th} เจ้าของ${from.th}` }),
   ]
   if (bad) rows.push(grahaRow({ en: 'Leave aside today', th: 'วันนี้ไม่ควรใช้' }, [p], { en: `${GRAHA_NAME[p].en}, today's planet, ${ruled.en}`, th: `ดาว${GRAHA_NAME[p].th} เจ้าวันนี้ ${ruled.th}` }, true))
   if (only)
     rows.push(
       grahaRow({ en: `Only for ${matter.en} today`, th: `วันนี้ใช้เฉพาะเรื่อง${matter.th}` }, [p], {
         en: `${GRAHA_NAME[p].en}, today's planet, ${ruled.en}; the ${ordinals(hard)} is why it is not an everyday colour`,
-        th: `ดาว${GRAHA_NAME[p].th} เจ้าวันนี้ ${ruled.th} เรือนที่ ${hard.join(' และ ')} ทำให้ไม่เหมาะจะใช้ทุกเรื่อง`,
+        th: `ดาว${GRAHA_NAME[p].th} เจ้าวันนี้ ${ruled.th} ภพที่ ${hard.join(' และ ')} ทำให้ไม่เหมาะจะใช้ทุกเรื่อง`,
       }),
     )
   const pn = { en: shortEn(p), th: GRAHA_NAME[p].th }
   const ln = { en: shortEn(l1), th: GRAHA_NAME[l1].th }
   return {
     art: 'vedic',
-    title: { en: 'Hindu colour for you today', th: 'สีตามดาวแบบฮินดูของคุณวันนี้' },
+    title: { en: 'Hindu colour for you today', th: 'สีตามดาวแบบอินเดียของคุณวันนี้' },
     lead: good
-      ? { en: `Today's planet, ${pn.en}, is on your side. Wear its colour.`, th: `ดาวประจำวันนี้คือดาว${pn.th} ซึ่งหนุนคุณ ใส่สีของดาวนี้ได้เลย` }
+      ? { en: `Today's planet, ${pn.en}, is on your side. Wear its colour.`, th: `ดาวประจำวันนี้คือดาว${pn.th} ซึ่งช่วยคุณ ใส่สีของดาวนี้ได้เลย` }
       : bad
         ? { en: `Today's planet, ${pn.en}, does not suit you. Wear the colour of ${ln.en} instead, and leave ${pn.en}'s colour aside.`, th: `ดาวประจำวันนี้คือดาว${pn.th} ซึ่งไม่เข้ากับคุณ ใส่สีของดาว${ln.th}แทน และงดสีของดาว${pn.th}ไว้ก่อน` }
         : only
@@ -172,7 +172,7 @@ function vedicPersonDayLuck(weekday: number, firstSign: number, lagnaKnown: bool
           : { en: `Today's planet, ${pn.en}, is neither good nor bad for you, so wear the colour of your own planet, ${ln.en}.`, th: `ดาวประจำวันนี้คือดาว${pn.th} ไม่ดีไม่ร้ายกับคุณ จึงใส่สีของดาวประจำตัวคุณ คือดาว${ln.th}` },
     basis: {
       en: `Today is ${GRAHA_NAME[p].en}'s day. Counted from ${from.en}, it ${ruled.en}, so ${good ? 'the day is on your side' : bad ? 'its colour does not suit you today' : only ? `its colour is for ${matter.en} only` : 'it is neutral for you'}.`,
-      th: `วันนี้เป็นวันของดาว${GRAHA_NAME[p].th} นับจาก${from.th} ดาวนี้${ruled.th} ${good ? 'วันนี้จึงหนุนคุณ' : bad ? 'สีของดาวนี้จึงไม่เหมาะกับคุณวันนี้' : only ? `สีของดาวนี้จึงใช้เฉพาะเรื่อง${matter.th}` : 'จึงเป็นกลางกับคุณ'}`,
+      th: `วันนี้เป็นวันของดาว${GRAHA_NAME[p].th} นับจาก${from.th} ดาวนี้${ruled.th} ${good ? 'วันนี้ดาวจึงช่วยคุณ' : bad ? 'สีของดาวนี้จึงไม่เหมาะกับคุณวันนี้' : only ? `สีของดาวนี้จึงใช้เฉพาะเรื่อง${matter.th}` : 'จึงเป็นกลางกับคุณ'}`,
     },
     rows,
   }

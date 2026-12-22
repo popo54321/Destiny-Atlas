@@ -11,7 +11,8 @@ import { KARANA_GLOSS, SPECIAL_TEXT, YOGA_GLOSS } from './texts.ts'
 import { KARANA_GLOSS_TH, KARANA_NAME_TH, LUNAR_MONTH_TH, SPECIAL_NAME_TH, SPECIAL_TH, TARA_TH, VARA_TH, WEEKDAY_TH, YOGA_GLOSS_TH, YOGA_NAME_TH, tithiNameTh } from './texts.th.ts'
 import { NAKSHATRA_TH } from 'suriyayatra'
 import { useLang, getLang, pick } from '../../i18n/lang.ts'
-import { thaiList } from '../../i18n/thai.ts'
+import { yearIn } from '../../i18n/dates.ts'
+import { thaiList, thaiYear } from '../../i18n/thai.ts'
 import { VD_CAL } from './plainCalendar.ts'
 import { CAL_WORDS } from '../../calendar/plainDay.ts'
 import Tech from '../../calendar/Tech.tsx'
@@ -35,7 +36,7 @@ const CAUTION_TH: Record<string, string> = {
 }
 /** Chandra Bala in Thai, from the house the day's Moon is in. */
 const chandraTh = (cb: { house: number; good: boolean | null }) =>
-  cb.house === 8 ? 'จันทราษฏมะ (ดวงจันทร์อยู่ภพที่ 8) เป็นวันที่อ่อนไหวที่สุดของเดือน' : cb.good ? 'ดวงจันทร์มีกำลัง' : cb.good === false ? 'ดวงจันทร์อ่อนกำลัง' : 'ดวงจันทร์กำลังปานกลาง'
+  cb.house === 8 ? 'จันทราษฏมะ (ดวงจันทร์อยู่ราศีที่ 8) เป็นวันที่อ่อนไหวที่สุดของเดือน' : cb.good ? 'ดวงจันทร์มีกำลัง' : cb.good === false ? 'ดวงจันทร์อ่อนกำลัง' : 'ดวงจันทร์มีกำลังพอใช้'
 /** "ขึ้น 4 ค่ำ" or "แรม 15 ค่ำ": the Thai way to name a lunar day. */
 const tithiDay = (t: number) => `${t <= 15 ? 'ขึ้น' : 'แรม'} ${((t - 1) % 15) + 1} ค่ำ`
 const placeTh = (name: string) => (name === BANGKOK.name ? 'กรุงเทพฯ' : name === 'birth place' ? 'สถานที่เกิด' : name)
@@ -82,7 +83,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
       <MonthStep year={ym.year} month={ym.month} onChange={set} />
       <div className="controls">
         <label>
-          {pick(W).year} <NumberInput value={ym.year} min={1800} max={2200} size={6} onValue={(year) => set({ year })} />
+          {pick(W).year} <NumberInput value={yearIn(ym.year, lang)} min={yearIn(1800, lang)} max={yearIn(2200, lang)} size={6} onValue={(y) => set({ year: y - yearIn(0, lang) })} />
         </label>
         <label>
           {pick(W).month}
@@ -101,7 +102,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
               write(KEYS.vedicCalendarPlace, e.target.value)
             }}
           >
-            {me?.place && <option value="person">{th ? `${placeTh(me.place.name)} (สถานที่เกิดของ${me.name})` : `${me.place.name} (${me.name}’s birth place)`}</option>}
+            {me?.place && <option value="person">{th ? `${placeTh(me.place.name)} (สถานที่เกิดของ ${me.name})` : `${me.place.name} (${me.name}’s birth place)`}</option>}
             <option value="bangkok">{pick(W).bangkok}</option>
           </select>
         </label>
@@ -109,7 +110,7 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
       {!ok && <p className="error">{pick(W).yearRange}</p>}
       <p className="small muted">
         {th
-          ? `เวลาทั้งหมดเป็นเวลาของ${placeTh(place.name)} (${place.timeZone}) วันแบบฮินดูนับจากพระอาทิตย์ขึ้นถึงพระอาทิตย์ขึ้นวันถัดไป แต่ละช่องจึงบอกดิถี (วันทางจันทรคติ) และฤกษ์ (ที่อยู่ของดวงจันทร์) ตอนพระอาทิตย์ขึ้น เดือนจันทรคติ (แบบอมานตะ นับจากวันดับถึงวันดับ): ${months.join(' ')}`
+          ? `เวลาทั้งหมดเป็นเวลาของ${placeTh(place.name)} (${place.timeZone}) วันแบบอินเดียนับจากพระอาทิตย์ขึ้นถึงพระอาทิตย์ขึ้นวันถัดไป แต่ละช่องจึงบอกวันทางจันทรคติ (ดิถี) และกลุ่มดาวที่ดวงจันทร์อยู่ (นักษัตร) ตอนพระอาทิตย์ขึ้น เดือนจันทรคติ (แบบอมานตะ นับจากวันดับถึงวันดับ): ${months.join(' ')}`
           : `Times are for ${place.name} (${place.timeZone}). Each Hindu day runs from sunrise to sunrise, so each square shows the tithi (lunar day) and nakshatra (Moon’s mansion) at sunrise. Lunar month${months.length > 1 ? 's' : ''} (amanta, new moon to new moon): ${months.join(', ')}.`}
       </p>
       <div className="vd-legend">
@@ -118,8 +119,8 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
         <span><i className="vd-key gen-bad" /> {pick(W).avoidNewStartsEmpty}</span>
         {me && (
           <>
-            <span><i className="vd-key good" /> {th ? `ดีสำหรับ${me.name} (ตาราพละและจันทรพละดีทั้งคู่)` : `good for ${me.name} (Tara Bala and Chandra Bala both strong)`}</span>
-            <span><i className="vd-key bad" /> {th ? `ยากสำหรับ${me.name} (ฤกษ์ไม่ดี หรือดวงจันทร์อยู่ภพที่ 8)` : `difficult for ${me.name} (bad star or Moon 8th)`}</span>
+            <span><i className="vd-key good" /> {th ? `วันดีของ ${me.name} (ตาราพละและจันทรพละดีทั้งคู่)` : `good for ${me.name} (Tara Bala and Chandra Bala both strong)`}</span>
+            <span><i className="vd-key bad" /> {th ? `วันที่ ${me.name} ต้องระวัง (กลุ่มดาวไม่ดีกับดวง หรือดวงจันทร์อยู่ราศีที่ 8)` : `difficult for ${me.name} (bad star or Moon 8th)`}</span>
           </>
         )}
         <span><b className="vd-mark holy">{pick(W).ekadashi}</b> {pick(W).fastingDayAndOther}</span>
@@ -157,8 +158,8 @@ export default function VedicCalendar({ day: hook }: { day?: CalendarDayHook }) 
           <h3>วิธีอ่านปฏิทินนี้</h3>
           <ul className="small">
             <li>ดิถี: วันทางจันทรคติ คือช่วงที่ดวงจันทร์เดินห่างจากดวงอาทิตย์เพิ่มขึ้น 12° ข้างขึ้นเรียกศุกลปักษ์ ข้างแรมเรียกกฤษณปักษ์ ในช่องเขียนแบบไทยว่าขึ้นหรือแรมกี่ค่ำ</li>
-            <li>ราหูกาล: ช่วงไม่ดีที่ปฏิทินฮินดูทุกฉบับระบุไว้ ยาวหนึ่งในแปดของช่วงกลางวัน ตำแหน่งเปลี่ยนไปตามวันในสัปดาห์ ทางอินเดียใต้เลี่ยงการเริ่มเรื่องสำคัญในช่วงนี้</li>
-            <li>ตาราพละ: นับฤกษ์ของวันจากฤกษ์เกิดของคุณ ส่วนจันทรพละ: นับราศีของดวงจันทร์วันนั้นจากราศีดวงจันทร์ตอนเกิด โหรอินเดียดูทั้งสองอย่างก่อนหาฤกษ์ดี (มุหูรตะ)</li>
+            <li>ราหูกาล: ช่วงไม่ดีที่ปฏิทินอินเดียทุกฉบับระบุไว้ ยาวหนึ่งในแปดของช่วงกลางวัน ตำแหน่งเปลี่ยนไปตามวันในสัปดาห์ ทางอินเดียใต้เลี่ยงการเริ่มเรื่องสำคัญในช่วงนี้</li>
+            <li>ตาราพละ: นับกลุ่มดาวที่ดวงจันทร์อยู่วันนั้นจากกลุ่มดาวตอนคุณเกิด ส่วนจันทรพละ: นับราศีของดวงจันทร์วันนั้นจากราศีดวงจันทร์ตอนเกิด โหรอินเดียดูทั้งสองอย่างก่อนหาฤกษ์ (มุหูรตะ)</li>
             <li>เอกาทศีนับตามดิถีตอนพระอาทิตย์ขึ้น (แบบสมารตะ) ตำแหน่งดาวใช้อยนางศ์ลาหิรี วันที่จึงตรงกับปัญจางค์อินเดียส่วนใหญ่ แต่ปฏิทินบางท้องถิ่นอาจกำหนดวันเทศกาลต่างไปหนึ่งวัน</li>
           </ul>
         </section>
@@ -272,12 +273,12 @@ export function DayDetailTh({ d, place, me }: { d: PanchangDay; place: Place; me
   return (
     <section className="detail">
       <h3>
-        {WEEKDAY_TH[d.weekday]}ที่ {d.date.day} {MONTHS_TH[d.date.month - 1]} {d.date.year}
+        {WEEKDAY_TH[d.weekday]}ที่ {d.date.day} {MONTHS_TH[d.date.month - 1]} {thaiYear(d.date.year)}
       </h3>
-      {d.general === 'good' && <p className="good-text"><b>{CAL_WORDS.th.inShort}</b> วันดีสำหรับเริ่มเรื่องใหม่ ข้างขึ้นแรมและบรรยากาศของวันดีทั้งคู่ และตอนเช้าไม่มีช่วงอัปมงคล</p>}
+      {d.general === 'good' && <p className="good-text"><b>{CAL_WORDS.th.inShort}</b> วันดี เหมาะจะเริ่มเรื่องใหม่</p>}
       {d.cautions.length > 0 && (
         <p className="bad-text">
-          <b>{CAL_WORDS.th.inShort}</b> {d.general === 'avoid' ? 'วันนี้ไม่ควรเริ่มเรื่องสำคัญ' : 'ระวังเล็กน้อยถ้าจะเริ่มเรื่องใหม่'} <span className="cal-term">ตอนพระอาทิตย์ขึ้นมี{thaiList(d.cautions.map((c) => CAUTION_TH[c] ?? c))}</span>
+          <b>{CAL_WORDS.th.inShort}</b> {d.general === 'avoid' ? 'วันนี้ไม่ควรเริ่มเรื่องสำคัญ' : 'ถ้าจะเริ่มเรื่องใหม่ให้ระวังหน่อย'} <span className="cal-term">ตอนพระอาทิตย์ขึ้นมี{thaiList(d.cautions.map((c) => CAUTION_TH[c] ?? c))}</span>
         </p>
       )}
       {d.general !== 'good' && d.cautions.length === 0 && <p><b>{CAL_WORDS.th.inShort}</b> {vc.plain}</p>}
@@ -292,7 +293,7 @@ export function DayDetailTh({ d, place, me }: { d: PanchangDay; place: Place; me
       </div>
       {pd && me && (
         <p className={`personal v-${pd.feel === 'good' ? 'favourable' : pd.feel === 'bad' ? 'challenging' : 'mixed'}`}>
-          <b>สำหรับ{me.name}:</b> {TARA_TH[pd.tara].text} {pd.cb.house === 8 ? vc.moon.eighth : pd.cb.good ? vc.moon.good : pd.cb.good === false ? vc.moon.bad : vc.moon.neutral}{' '}
+          <b>สำหรับ {me.name}:</b> {TARA_TH[pd.tara].text} {pd.cb.house === 8 ? vc.moon.eighth : pd.cb.good ? vc.moon.good : pd.cb.good === false ? vc.moon.bad : vc.moon.neutral}{' '}
           <span className="cal-term">
             ตาราที่ {pd.tara + 1} {TARA_TH[pd.tara].name} ({TARA_TH[pd.tara].en}) ดวงจันทร์อยู่ราศีที่ {pd.cb.house} นับจากราศีดวงจันทร์ตอนเกิด: {chandraTh(pd.cb)}
           </span>
@@ -314,9 +315,9 @@ export function DayDetailTh({ d, place, me }: { d: PanchangDay; place: Place; me
             ))}
           </li>
           <li>
-            <b>ฤกษ์</b> (ดาวที่ดวงจันทร์อยู่):{' '}
+            <b>นักษัตร</b> (กลุ่มดาวที่ดวงจันทร์อยู่):{' '}
             {d.nakshatras.map((x, i) => (
-              <span key={i}>{then(i)}{NAKSHATRA_TH[x.index]} (เจ้าฤกษ์คือดาว{GRAHA_TH[nakLord(x.index)]}){until(x)}</span>
+              <span key={i}>{then(i)}{NAKSHATRA_TH[x.index]} (เจ้านักษัตรคือดาว{GRAHA_TH[nakLord(x.index)]}){until(x)}</span>
             ))}
           </li>
           <li>

@@ -3,6 +3,7 @@ import { BRANCH_INFO, ELEMENT_CN, STEM_INFO, type TenGod } from '../../core/ganz
 import { assessPillar, flowYears } from './flow.ts'
 import { lifeStage, type ChartResult } from '../../chart/engine/chart.ts'
 import ChartAnalysisView from './ChartAnalysisView.tsx'
+import { shortDate, yearIn } from '../../i18n/dates.ts'
 import { pick, useLang } from '../../i18n/lang.ts'
 import { BAZI_WORDS, type BaziWords } from './words.ts'
 import { flowNoteFacts, relFacts } from './reading.ts'
@@ -69,7 +70,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
           · {w.polEl(dm.polarity, dm.element)}
           {ui.dayAndHourPillars}
           {chart.input.useTrueSolarTime ? ui.trueSolarTime : ui.clockTime}{' '}
-          {u.year}-{pad2(u.month)}-{pad2(u.day)}
+          {lang === 'th' ? shortDate(u, 'th') : `${u.year}-${pad2(u.month)}-${pad2(u.day)}`}
           {chart.input.time && ` ${pad2(u.hour)}:${pad2(u.minute)}`}
           {chart.solarCorrectionMinutes !== 0 &&
             (pick(W, lang).minFromClock(chart.solarCorrectionMinutes > 0 ? '+' : '', chart.solarCorrectionMinutes))}
@@ -204,9 +205,14 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
             </div>
           ))}
         </div>
-        <p className="small muted">
-          {ui.visibleStemsAndBranches}
-        </p>
+        {lang === 'th' ? (
+          <details className="tech">
+            <summary>{ui.detailsForBaziReaders}</summary>
+            <p className="small muted">{ui.visibleStemsAndBranches}</p>
+          </details>
+        ) : (
+          <p className="small muted">{ui.visibleStemsAndBranches}</p>
+        )}
       </section>
 
       {(
@@ -215,7 +221,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
           {lang === 'th' ? (
             <p className="small muted">
               ช่วงสิบปีแรกของคุณเริ่มหลังเกิด {chart.luck.startAfter.years} ปี {chart.luck.startAfter.months} เดือน{' '}
-              {chart.luck.startAfter.days} วัน ราววันที่ {chart.luck.startDate.year}-{pad2(chart.luck.startDate.month)}-{pad2(chart.luck.startDate.day)} แล้วเปลี่ยนช่วงใหม่ทุกสิบปี
+              {chart.luck.startAfter.days} วัน ราววันที่ {shortDate(chart.luck.startDate, 'th')} แล้วเปลี่ยนช่วงใหม่ทุกสิบปี
               (วัยจรของคุณ{chart.luck.forward ? 'เดินหน้า' : 'เดินถอยหลัง'})
             </p>
           ) : (
@@ -241,7 +247,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
               return (
                 <>
                   <span className="period-note muted">
-                    {l.startYear}–{l.endYear + 1}
+                    {yearIn(l.startYear, lang)}–{yearIn(l.endYear + 1, lang)}
                   </span>
                   <span>
                     {ui.age} {l.startAge}
@@ -289,7 +295,7 @@ export default function ChartView({ chart, currentYear }: { chart: ChartResult; 
                     {years.map((y) => (
                       <tr key={y.year} className={y.year === currentYear ? 'this-year' : ''}>
                         <td>
-                          {y.year}{' '}
+                          {yearIn(y.year, lang)}{' '}
                           <span className="muted">
                             {ui.age} {y.age}
                           </span>

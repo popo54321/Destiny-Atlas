@@ -81,7 +81,7 @@ describe('a day read ahead', () => {
     expect(en).toContain('Lucky colours and numbers for the day')
     for (const t of ['Today overall', 'Right now', 'gd-now', 'Next good stretch']) expect(en).not.toContain(t)
     const th = html(<DayReading iso="2026-12-20" />, 'th')
-    for (const t of ['ภาพรวมของวัน', 'เวลาตามกรุงเทพฯ', 'สีมงคลและเลขมงคลของวันนั้น']) expect(th).toContain(t)
+    for (const t of ['ภาพรวมของวัน', 'เวลาของกรุงเทพฯ', 'สีมงคลและเลขมงคลของวันนั้น']) expect(th).toContain(t)
     for (const t of ['ภาพรวมวันนี้', 'ตอนนี้ในแต่ละศาสตร์', 'The day overall']) expect(th).not.toContain(t)
   })
 
