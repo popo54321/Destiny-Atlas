@@ -66,3 +66,10 @@ h2 .today-term, h3 .today-term, .gd-culture-name .today-term, .gd-art-head .toda
 }
 /* "Why this rating?" under each art: a finger-sized button. */
 .today-page .link-btn { min-height: 2.75rem; }
+
+/* Today's festivals and holy days (ROADMAP J39). */
+.today-fests { margin: 1rem 0; padding: 0.2rem 0 0.2rem 0.9rem; border-left: 4px solid var(--border); }
+.today-fests h3 { margin: 0 0 0.3rem; font-size: 1.05rem; }
+.today-fests ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.today-fests li { display: grid; }
+.today-fests a { color: var(--heading); display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; min-height: 2.75rem; }

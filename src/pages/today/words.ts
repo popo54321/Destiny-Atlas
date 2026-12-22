@@ -68,6 +68,11 @@ const EN: TodayPageWords = {
   artsDiffer: 'The arts you chose each see today in their own way:',
   theDayHourByHour: 'The day, hour by hour',
   eachArtSaysDay: 'What each art says about the day',
+  festTitle: 'Festivals and holy days',
+  festToday: 'Today',
+  festTomorrow: 'Tomorrow',
+  festIn: (n) => `In ${n} days`,
+  festMore: (n) => `${n} more in Festivals and offerings`,
 }
 
 export const TODAY_PAGE_WORDS = { en: EN, th: TH }

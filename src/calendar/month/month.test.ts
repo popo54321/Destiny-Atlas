@@ -6,6 +6,8 @@ vi.hoisted(() => {
 })
 import { chineseDay, gridKey, tradMonth, DATE_CULTURES } from './dates.ts'
 import { festivalCultures, monthFestivals, shortName } from './festivals.ts'
+import { festivalDates } from '../../sections/festivals/dates.ts'
+import { isoOf } from '../../core/time/index.ts'
 import { dateCultures, dotArts, dotOf, startCulture } from './choice.ts'
 import { MONTH_GRID_WORDS } from './words.ts'
 import type { RowResult } from '../../core/agree/index.ts'
@@ -109,26 +111,35 @@ describe('festivals on the grid', () => {
     const dec = monthFestivals(2026, 12, ['chinese', 'japanese'])
     expect(dec.get('2026-12-22')!.map((f) => f.festival.id)).toEqual(['dongzhi'])
     expect(dec.get('2026-12-31')!.map((f) => f.festival.id)).toEqual(['omisoka'])
+    // Thailand has no festival this month; its holy days come from the date in the cell, not from here.
     expect(monthFestivals(2026, 12, ['thai']).size).toBe(0)
     // Chinese New Year 2027: the shopping day (4 February), the eve and New Year's Day (6 February).
     const feb = monthFestivals(2027, 2, ['chinese'])
     expect(['2027-02-04', '2027-02-05', '2027-02-06'].map((d) => feb.get(d)?.[0])).toMatchObject([
       { festival: { id: 'chinese-new-year' }, starts: true },
-      { festival: { id: 'chinese-new-year' }, starts: false },
-      { festival: { id: 'chinese-new-year' }, starts: false },
+      { festival: { id: 'chinese-new-year' }, starts: true },
+      { festival: { id: 'chinese-new-year' }, starts: true },
     ])
   })
 
   it('shows only the festival calendars in the choice, the dates shown first', () => {
-    expect(festivalCultures('japanese', ['chinese', 'japanese', 'korean'])).toEqual(['japanese', 'chinese'])
-    expect(festivalCultures('western', ['western'])).toEqual([])
-    expect(festivalCultures('thai', ['chinese', 'japanese', 'korean', 'thai', 'indian', 'western'])).toEqual(['thai', 'chinese', 'japanese', 'indian'])
+    expect(festivalCultures('japanese', ['chinese', 'japanese', 'korean'])).toEqual(['japanese', 'chinese', 'korean'])
+    expect(festivalCultures('western', ['western'])).toEqual(['western'])
+    expect(festivalCultures('thai', ['chinese', 'japanese', 'korean', 'thai', 'indian', 'western'])).toEqual(['thai', 'chinese', 'japanese', 'korean', 'indian', 'western'])
   })
 
   it('shortens a festival’s name for a day cell', () => {
-    const f = monthFestivals(2026, 12, ['japanese']).get('2026-12-31')![0].festival
+    const f = monthFestivals(2026, 12, ['japanese']).get('2026-12-31')![0]
     expect(shortName(f, 'en')).toBe('Ōmisoka')
     expect(shortName(f, 'th')).toBe('โอมิโซกะ')
+  })
+
+  it('marks Ekadashi on the same days as the Festivals page', () => {
+    for (let m = 1; m <= 12; m++) {
+      const grid = tradMonth('indian', 2027, m, 'en').filter((d) => d.label === 'Ekadashi').map((d) => d.iso)
+      const page = festivalDates('ekadashi', 2027).map((d) => isoOf(d.start)).filter((d) => Number(d.slice(5, 7)) === m)
+      expect(grid).toEqual(page)
+    }
   })
 })
 

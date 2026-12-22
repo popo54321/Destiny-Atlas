@@ -10,7 +10,7 @@ import { A } from '../../astro/ephemeris.ts'
 import { localToUtc } from '../../chart/engine/time.ts'
 import { addDays, type YMD } from '../../core/time/date.ts'
 import { amantaMonth } from '../../arts/vedic/panchang.ts'
-import { panchangIndices, sunMoon } from '../../arts/vedic/vedic.ts'
+import { nakshatraOf, panchangIndices, sunMoon } from '../../arts/vedic/vedic.ts'
 
 const DAY = 86_400_000
 const MIN = 60_000
@@ -48,22 +48,40 @@ interface Span {
   end: number
 }
 
-/** The lunar day `tithi` of the (not leap) month `month` whose days fall around Gregorian `year`. */
-function tithiSpans(year: number, month: Month, tithi: Tithi): Span[] {
-  const out: Span[] = []
+interface Lunation {
+  /** The new moon it starts at. */
+  start: number
+  month: Month
+  /** A leap month (adhika), which repeats the name of the month after it. */
+  leap: boolean
+}
+const lunationCache = new Map<number, Lunation[]>()
+
+/** The lunar months from the November before `year` to the February after it. */
+function lunations(year: number): Lunation[] {
+  let out = lunationCache.get(year)
+  if (out) return out
+  out = []
   let nm = A.SearchMoonPhase(0, new Date(Date.UTC(year - 1, 10, 15)), 40)!.date.getTime()
   const stop = Date.UTC(year + 1, 1, 15)
   while (nm < stop) {
     const m = amantaMonth(nm + 6 * 3_600_000)
-    if (m.month === month && !m.adhika) {
-      const start = tithi === 1 ? nm : A.SearchMoonPhase((tithi - 1) * 12, new Date(nm + MIN), 35)!.date.getTime()
-      const end = A.SearchMoonPhase((tithi * 12) % 360, new Date(start + MIN), 35)!.date.getTime()
-      out.push({ start, end })
-    }
+    out.push({ start: nm, month: m.month, leap: m.adhika })
     nm = A.SearchMoonPhase(0, new Date(nm + DAY), 40)!.date.getTime()
   }
+  lunationCache.set(year, out)
   return out
 }
+
+/** The lunar day `tithi` of one lunar month. */
+function tithiIn(l: Lunation, tithi: Tithi): Span {
+  const start = tithi === 1 ? l.start : A.SearchMoonPhase((tithi - 1) * 12, new Date(l.start + MIN), 35)!.date.getTime()
+  const end = A.SearchMoonPhase((tithi * 12) % 360, new Date(start + MIN), 35)!.date.getTime()
+  return { start, end }
+}
+
+/** The lunar day `tithi` of the (not leap) month `month` whose days fall around Gregorian `year`. */
+const tithiSpans = (year: number, month: Month, tithi: Tithi): Span[] => lunations(year).filter((l) => l.month === month && !l.leap).map((l) => tithiIn(l, tithi))
 
 const within = (s: Span, t: number) => t >= s.start && t < s.end
 
@@ -78,7 +96,7 @@ function daysOf(s: Span): SunDay[] {
   return out
 }
 
-type Kala = 'sunrise' | 'midday' | 'afternoon' | 'evening' | 'midnight'
+type Kala = 'sunrise' | 'morning' | 'midday' | 'afternoon' | 'evening' | 'moonrise' | 'midnight'
 
 /** The moment of the day each rule looks at. */
 function moment(d: SunDay, kala: Kala): number {
@@ -86,12 +104,17 @@ function moment(d: SunDay, kala: Kala): number {
   switch (kala) {
     case 'sunrise':
       return d.rise + MIN
+    case 'morning':
+      return d.rise + len * 0.25
     case 'midday':
       return d.rise + len * 0.5
     case 'afternoon':
       return d.rise + len * 0.7
     case 'evening':
       return d.set + 72 * MIN
+    case 'moonrise':
+      // Indian almanacs count from the Moon's centre with no refraction, about five minutes after its edge shows.
+      return (A.SearchRiseSet(A.Body.Moon, DELHI, 1, new Date(d.set - 6 * 3_600_000), 1.1)?.date.getTime() ?? d.set) + 5 * MIN
     case 'midnight':
       return (d.set + d.nextRise) / 2
   }
@@ -171,21 +194,105 @@ function makarSankranti(year: number): YMD {
   return hi > sunDay(day).set ? addDays(day, 1) : day
 }
 
+/** Each time the Moon crosses a star (0 Ashwini … 26 Revati) that starts or ends while the Sun is in a sign (0 Aries). */
+function starSpans(year: number, sign: number, star: number): Span[] {
+  const HOUR = 3_600_000
+  const inSign = (t: number) => Math.floor(sunMoon(t).sun / 30) === sign
+  const hasStar = (t: number) => nakshatraOf(sunMoon(t).moon).index === star
+  /** The change between a moment without the star and one with it (or the other way), to the minute. */
+  const edge = (lo: number, hi: number, at: boolean) => {
+    while (hi - lo > MIN) {
+      const mid = (lo + hi) / 2
+      if (hasStar(mid) === at) hi = mid
+      else lo = mid
+    }
+    return hi
+  }
+  const out: Span[] = []
+  // The Sun enters sidereal Aries in the middle of April, and a sign takes a month.
+  const from = Date.UTC(year, (sign + 3) % 12, 10)
+  for (let t = from; t < from + 45 * DAY; t += 6 * HOUR)
+    if (!hasStar(t - 6 * HOUR) && hasStar(t)) {
+      const start = edge(t - 6 * HOUR, t, true)
+      const end = edge(start + 18 * HOUR, start + 30 * HOUR, false)
+      if (inSign(start) || inSign(end)) out.push({ start, end })
+    }
+  return out
+}
+
+/**
+ * Thaipusam: the day of the star Pusam nearest the full moon of the Tamil month
+ * Thai (the Sun in Capricorn), among the days when the star holds in daylight.
+ * If the star comes twice in the month, the later one.
+ */
+function thaipusam(year: number): YMD | null {
+  const s = starSpans(year, 9, 7).at(-1)
+  if (!s) return null
+  const full = dayOf(istDate(A.SearchMoonPhase(180, new Date(s.start - 14 * DAY), 35)!.date.getTime()))
+  const gap = (d: SunDay) => Math.abs(full - dayOf(d.date))
+  return daysOf(s)
+    .filter((d) => s.start < d.set && s.end > d.rise)
+    .reduce((a, d) => (gap(d) < gap(a) ? d : a)).date
+}
+const dayOf = (d: YMD) => Date.UTC(d.year, d.month - 1, d.day) / DAY
+
+/** Thiruvonam, the main day of Onam: the star Shravana at sunrise in the month Chingam (the Sun in Leo), the later one if it comes twice. */
+function onam(year: number): YMD | null {
+  const spans = starSpans(year, 4, 21).filter((s) => Math.floor(sunMoon(s.end).sun / 30) === 4)
+  return spans.length ? pick(spans[spans.length - 1], 'sunrise') : null
+}
+
 /** What the Hindu dates are called by. */
-export type HinduRule = 'makar-sankranti' | 'maha-shivaratri' | 'holi' | 'raksha-bandhan' | 'janmashtami' | 'ganesh-chaturthi' | 'navaratri' | 'dussehra' | 'diwali'
+export type HinduRule =
+  | 'makar-sankranti'
+  | 'vasant-panchami'
+  | 'thaipusam'
+  | 'maha-shivaratri'
+  | 'holi'
+  | 'ugadi'
+  | 'rama-navami'
+  | 'hanuman-jayanti'
+  | 'akshaya-tritiya'
+  | 'guru-purnima'
+  | 'raksha-bandhan'
+  | 'onam'
+  | 'janmashtami'
+  | 'ganesh-chaturthi'
+  | 'navaratri'
+  | 'dussehra'
+  | 'karva-chauth'
+  | 'dhanteras'
+  | 'diwali'
+  | 'chhath'
 
 /** The first day of a Hindu festival in a Gregorian year (null if it falls outside the year). */
 export function hinduDate(rule: HinduRule, year: number): YMD | null {
   switch (rule) {
     case 'makar-sankranti':
       return makarSankranti(year)
+    case 'vasant-panchami':
+      return forYear(year, 10, 5, (s) => pick(s, 'morning'))
+    case 'thaipusam':
+      return thaipusam(year)
     case 'maha-shivaratri':
       return forYear(year, 10, 29, (s) => pick(s, 'midnight'))
     case 'holi':
       // The bonfire evening; the colours are the day after.
       return forYear(year, 11, 15, holikaDahan)
+    case 'ugadi':
+      return forYear(year, 0, 1, (s) => pick(s, 'sunrise'))
+    case 'rama-navami':
+      return forYear(year, 0, 9, (s) => pick(s, 'midday'))
+    case 'hanuman-jayanti':
+      return forYear(year, 0, 15, (s) => pick(s, 'sunrise'))
+    case 'akshaya-tritiya':
+      return forYear(year, 1, 3, (s) => pick(s, 'morning'))
+    case 'guru-purnima':
+      return forYear(year, 3, 15, (s) => pick(s, 'sunrise'))
     case 'raksha-bandhan':
       return forYear(year, 4, 15, rakshaBandhan)
+    case 'onam':
+      return onam(year)
     case 'janmashtami':
       return forYear(year, 4, 23, (s) => pick(s, 'sunrise'))
     case 'ganesh-chaturthi':
@@ -194,7 +301,62 @@ export function hinduDate(rule: HinduRule, year: number): YMD | null {
       return forYear(year, 6, 1, (s) => pick(s, 'sunrise'))
     case 'dussehra':
       return forYear(year, 6, 10, dussehra)
+    case 'karva-chauth':
+      return forYear(year, 6, 19, moonrise)
+    case 'dhanteras':
+      return forYear(year, 6, 28, (s) => pick(s, 'evening'))
     case 'diwali':
       return forYear(year, 6, 30, (s) => pick(s, 'evening'))
+    case 'chhath':
+      // The evening offering; the festival runs from two days before to the morning after.
+      return forYear(year, 7, 6, (s) => pick(s, 'sunrise'))
   }
+}
+
+/** The holy days that come round every lunar month. */
+export type HinduMonthly = 'ekadashi' | 'pradosh' | 'sankashti'
+
+/** One of them: its day, the lunar month it falls in and whether the Moon is growing. */
+export interface HinduMonthDay {
+  date: YMD
+  month: Month
+  leap: boolean
+  waxing: boolean
+}
+
+/**
+ * Ekadashi as householders keep it (Smarta): the day it holds at sunrise. If it
+ * holds two sunrises, the second. If the 12th lunar day after it is over before
+ * another sunrise, there would be no time to break the fast, so the day before.
+ */
+function ekadashi(s: Span): YMD {
+  const held = daysOf(s).filter((d) => within(s, d.rise))
+  if (!held.length) return pick(s, 'sunrise')
+  const day = held[held.length - 1]
+  if (held.length > 1) return day.date
+  const twelfth = A.SearchMoonPhase((Math.round(A.MoonPhase(new Date(s.end)) / 12) * 12 + 12) % 360, new Date(s.end + MIN), 5)!.date.getTime()
+  return twelfth < day.nextRise ? addDays(day.date, -1) : day.date
+}
+
+/** Pradosh: the day the 13th lunar day covers most of the evening, from sunset for 2 hours 24 minutes. */
+function pradosh(s: Span): YMD {
+  const covered = (d: SunDay) => Math.min(s.end, d.set + 144 * MIN) - Math.max(s.start, d.set)
+  return daysOf(s).reduce((a, d) => (covered(d) > covered(a) ? d : a)).date
+}
+
+/** The fourth waning day at moonrise; if the Moon rises on neither day while it lasts, the day it ends. */
+const moonrise = (s: Span): YMD => (daysOf(s).some((d) => within(s, moment(d, 'moonrise'))) ? pick(s, 'moonrise') : istDate(s.end))
+
+const MONTHLY: Record<HinduMonthly, { tithis: Tithi[]; day: (s: Span) => YMD }> = {
+  ekadashi: { tithis: [11, 26], day: ekadashi },
+  pradosh: { tithis: [13, 28], day: pradosh },
+  sankashti: { tithis: [19], day: moonrise },
+}
+
+/** Every one of a monthly holy day in a Gregorian year, in date order. */
+export function hinduMonthly(kind: HinduMonthly, year: number): HinduMonthDay[] {
+  const { tithis, day } = MONTHLY[kind]
+  return lunations(year)
+    .flatMap((l) => tithis.map((t) => ({ date: day(tithiIn(l, t)), month: l.month, leap: l.leap, waxing: t <= 15 })))
+    .filter((d) => d.date.year === year)
 }
