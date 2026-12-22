@@ -7,6 +7,8 @@ import { AGREE_WORDS } from '../../core/agree/index.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
 import { bestOf, gradeWord } from './choices.ts'
+import { todayIso } from '../../calendar/monthShift.ts'
+import { thatDay } from '../../i18n/thatDay.ts'
 import TermText from './TermText.tsx'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 
@@ -22,7 +24,8 @@ export default function BestDays({ days, searched, lang }: { days: DayResult[]; 
       ) : (
         <ol className="gd-best-list">
           {best.map((d) => {
-            const one = d.arts.length === 1 ? d.arts[0] : null
+            const only = d.arts.length === 1 ? { reasons: d.arts[0].reasons.slice(0, 1), best: d.arts[0].best } : null
+            const one = only && d.iso !== todayIso() ? thatDay(only) : only
             return (
               <li key={d.iso} className={`grade-${d.grade.toLowerCase()}`}>
                 <span className="gd-best-head">

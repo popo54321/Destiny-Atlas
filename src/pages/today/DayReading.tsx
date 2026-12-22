@@ -193,7 +193,7 @@ export function DayReading({ iso: day, head, after, wide = false }: { iso?: stri
       )}
     </>
   )
-  const luck = <DayLuck pick={pick} person={person} whoName={who ? personLabel(who.person, who.index, lang) : undefined} date={date} weekday={weekday} arts={lens.arts} />
+  const luck = <DayLuck pick={pick} person={person} whoName={who ? personLabel(who.person, who.index, lang) : undefined} date={date} weekday={weekday} arts={lens.arts} today={live} />
 
   return (
     <div className="calendar good-days today-page">

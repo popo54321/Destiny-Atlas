@@ -40,7 +40,9 @@ export default function Board({ chart, marks = {}, selected, onSelect, centre }:
   const v = ZIWEI_VIEW[lang]
   const star = (st: StarPlacement) => <Star key={st.name} s={st} plain={starPlain(st.name, w, v, lang)} hua={st.hua && v.hua[st.hua]} bright={brightWord(st, v)} />
   return (
-    <div className="zw-board-wrap">
+    <>
+    <p className="small muted zw-slide">{v.slide}</p>
+    <div className="zw-board-wrap" role="region" aria-label={v.board} tabIndex={0}>
       <div className="zw-board">
         {GRID.map(({ pos, row, col }) => {
           const p = chart.palaces[pos]
@@ -90,5 +92,6 @@ export default function Board({ chart, marks = {}, selected, onSelect, centre }:
         <div className="zw-centre">{centre}</div>
       </div>
     </div>
+    </>
   )
 }

@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { ART_NAMES, type ArtDay } from '../../calendar/gooddays/types.ts'
 import { type Lang, pick } from '../../i18n/lang.ts'
+import { todayIso } from '../../calendar/monthShift.ts'
+import { thatDay } from '../../i18n/thatDay.ts'
 import AlmanacDetails from './AlmanacDetails.tsx'
 import { artInGroup, gradeWord } from './choices.ts'
 import SlotTimeline from './SlotTimeline.tsx'
@@ -8,8 +10,9 @@ import TermText from './TermText.tsx'
 import { GOODDAYS_PAGE_WORDS as W } from './words.ts'
 
 /** One art's verdict on a day: best time, the hours, its reasons and, for the almanac, its full details. */
-export default function ArtBlock({ a, iso, showName, waking, lang }: { a: ArtDay; iso: string; showName: boolean; waking: boolean; lang: Lang }) {
+export default function ArtBlock({ a: day, iso, showName, waking, lang }: { a: ArtDay; iso: string; showName: boolean; waking: boolean; lang: Lang }) {
   const [open, setOpen] = useState(false)
+  const a = iso === todayIso() ? day : { ...thatDay(day), almanac: day.almanac }
   const al = a.almanac
   return (
     <div className="gd-art">

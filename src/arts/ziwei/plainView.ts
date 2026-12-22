@@ -8,6 +8,9 @@ import type { Lang } from '../../i18n/lang.ts'
 import { PLAIN_LUCK } from '../bazi/plainLuck.ts'
 
 export interface ZiweiViewWords {
+  /** The board's name, and the line over it on a phone, where it is wider than the screen. */
+  board: string
+  slide: string
   /** A short everyday name for each palace, for the board. */
   box: Record<PalaceName, string>
   aux: Record<string, string>
@@ -34,6 +37,8 @@ export interface ZiweiViewWords {
 }
 
 const EN: ZiweiViewWords = {
+  board: 'The board of twelve boxes',
+  slide: 'Slide the board sideways to see all twelve boxes. Tap a box to read it.',
   box: {
     命宮: 'You', 兄弟: 'Siblings', 夫妻: 'Love', 子女: 'Children', 財帛: 'Money', 疾厄: 'Health',
     遷移: 'Away from home', 交友: 'Friends', 官祿: 'Work', 田宅: 'Home', 福德: 'Peace of mind', 父母: 'Parents',
@@ -65,6 +70,8 @@ const EN: ZiweiViewWords = {
 }
 
 const TH: ZiweiViewWords = {
+  board: 'ผังสิบสองช่อง',
+  slide: 'ปัดผังไปด้านข้างเพื่อดูให้ครบสิบสองช่อง แตะช่องไหนก็ได้เพื่ออ่าน',
   box: {
     命宮: 'ตัวคุณ', 兄弟: 'พี่น้อง', 夫妻: 'ความรัก', 子女: 'ลูก', 財帛: 'เงิน', 疾厄: 'สุขภาพ',
     遷移: 'นอกบ้าน', 交友: 'เพื่อน', 官祿: 'งาน', 田宅: 'บ้าน', 福德: 'ความสุขใจ', 父母: 'พ่อแม่',

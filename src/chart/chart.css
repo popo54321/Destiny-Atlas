@@ -67,7 +67,7 @@ button.link { border: 0; background: none; padding: 0; color: var(--accent); tex
 tr.this-year { background: color-mix(in srgb, var(--accent) 7%, transparent); }
 .void { color: var(--muted); font-style: italic; }
 
-.time-options { display: grid; gap: 0.6rem; max-width: 34rem; }
+.time-options { display: grid; gap: 0.6rem; flex: 1 1 100%; }
 .option-block { display: grid; gap: 0.25rem; }
 .explain summary { cursor: pointer; color: var(--accent); }
 .explain p { margin: 0.35rem 0; }

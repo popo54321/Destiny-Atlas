@@ -6,6 +6,9 @@ const THAI_END = /[฀-๿]$/
 /** "ของสมชาย", but "ของ Tester": a space before a name that is not in Thai letters. */
 export const thaiOf = (name: string | number) => `ของ${THAI_START.test(String(name)) ? '' : ' '}${name}`
 
+/** "สำหรับสมชาย", but "สำหรับ Po". */
+export const thaiFor = (name: string) => `สำหรับ${THAI_START.test(name) ? '' : ' '}${name}`
+
 /**
  * "ก ข และค" in Thai. Items with spaces inside (dates, two-word names) are
  * kept apart with commas, which reads more clearly than spaces alone.

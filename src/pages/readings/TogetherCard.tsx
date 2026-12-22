@@ -31,7 +31,7 @@ export default function TogetherCard({ group, together, onJump }: { group: Group
               <button className="link together-jump" onClick={() => onJump(a.id)}>
                 {a.name}
               </button>{' '}
-              <span className="native">{a.native}</span>
+              {a.native !== a.name && <span className="native">{a.native}</span>}
             </h3>
             <p className="together-headline">{a.headline}</p>
             {a.facts.length > 0 && (

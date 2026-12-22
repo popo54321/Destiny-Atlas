@@ -5,6 +5,8 @@ import { isPersonal, nameDay, nameIn } from '../../calendar/gooddays/named.ts'
 import { oneSided, rankPairs, type PairDay, type PairWhy, type Stretch } from '../../calendar/gooddays/pair.ts'
 import { longDate } from '../../i18n/dates.ts'
 import { pick, type Lang } from '../../i18n/lang.ts'
+import { todayIso } from '../../calendar/monthShift.ts'
+import { thatDay } from '../../i18n/thatDay.ts'
 import ArtBlock from './ArtBlock.tsx'
 import { artInGroup, gradeWord } from './choices.ts'
 import { PAIR_WORDS } from './pairWords.ts'
@@ -33,7 +35,7 @@ function OneSide({ name, d, why: bad, plus, many, lang }: { name: string; d: Pai
       {why ? (
         <>
           {many && <span className="muted">{artInGroup(why.art, lang)} </span>}
-          <TermText s={nameIn(why.text, name, lang)} />
+          <TermText s={nameIn(d.iso === todayIso() ? why.text : thatDay(why.text), name, lang)} />
         </>
       ) : (
         !good && p.nothingSpecial
@@ -71,7 +73,7 @@ function PairItem({ d, names, hours, lang }: { d: PairDay; names: Names; hours: 
       {both && (many || shared) ? (
         shared && (
           <span className="small">
-            <TermText s={shared} />
+            <TermText s={d.iso === todayIso() ? shared : thatDay(shared)} />
           </span>
         )
       ) : (

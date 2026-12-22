@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 // The back-to-the-top button: hidden near the top, shown further down, and
 // back at the top when tapped.
-import { afterEach, describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import BackToTop from './BackToTop.tsx'
@@ -43,5 +43,18 @@ describe('BackToTop', () => {
     }) as typeof window.scrollTo
     act(() => button.click())
     expect(asked).toBe(0)
+  })
+  it('leaves the text alone once the page is still, and comes back when it moves', () => {
+    vi.useFakeTimers()
+    Object.defineProperty(window, 'innerHeight', { value: 800, configurable: true })
+    root = createRoot(box)
+    act(() => root!.render(<BackToTop />))
+    scrollTo(3000)
+    expect(box.querySelector('.to-top')).not.toBeNull()
+    act(() => void vi.advanceTimersByTime(3100))
+    expect(box.querySelector('.to-top')).toBeNull()
+    scrollTo(3010)
+    expect(box.querySelector('.to-top')).not.toBeNull()
+    vi.useRealTimers()
   })
 })
